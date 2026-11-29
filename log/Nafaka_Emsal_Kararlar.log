@@ -1,0 +1,51 @@
+Dosya        : Nafaka_Emsal_Kararlar.pdf
+Sayfa        : 2505 (incelenen: 5–2505) | Üretici: LibreOffice 24.2 | Başlık: Nafaka Emsal Kararlar
+Metin        : sayfa başına ortanca 2964 karakter; yalnız görselden oluşan sayfa: 0/2501
+Yer imi      : 87 (ilki s. 5: §1. GENEL HÜKÜMLER)
+İçindekiler  : bulunamadı
+Üst/altbilgi (atılacak): 'Sayfa # / #'×2501
+Gövde stili  : 11.5
+Başlık adayları (stil → düzey | satır sayısı | ilk örnek):
+      16b → 1 [yer imi] |     15 | s.5: §1. GENEL HÜKÜMLER
+      13b → 2 [yer imi] |     47 | s.5: I. NAFAKANIN NİTELİĞİ VE TÜRLERİ
+      12b → 3 [yer imi] |     37 | s.234: A. TEDBİR NAFAKASININ ŞARTLARI (TMK m. 169)
+    11.5b → 4 |   4008 | s.5: AYM 04.06.2026 tarihli, 2025/156 E., 2026/131 K.:
+Paragraf     : satır sonu boşluk %81, sağ kenara dayanan %81 → kip: space
+Örneklem (15 sayfa): 0 görsel, 0 tablo
+Uyarılar     : yok
+Sonuç        : UYGUN
+=== convert (start-page 5 )
+Yazıldı      : ara/Nafaka_Emsal_Kararlar/Nafaka_Emsal_Kararlar.md (8.2 MB)
+Sayfa aralığı: 5–2505
+Başlıklar    : h1: 14, h2: 42, h3: 31, h4: 4008 | paragraf: 18259 | liste maddesi: 0 | aralıktaki yer imi: 87
+Başlık eşlemi: {'16b': 1, '13b': 2, '12b': 3, '11.5b': 4} | paragraf kipi: space
+Atılan satır : üst/altbilgi 2501, --drop 0, içindekiler 0, döndürülmüş 0
+  üst/altbilgi: 'Sayfa # / #'×2501
+Not          : dosya 2 MB'ı aşıyor; --split-level ile bölümlere ayırmayı düşün
+=== verify
+Karşılaştırma motoru: pdftotext -raw | sayfa 5–2505
+Karakter (boşluksuz) : PDF 6523054 | MD 6523054
+Bilerek atılan, karşılaştırma dışı: üst/altbilgi 2501 satır / 33919 karakter
+  üst/altbilgi: 'Sayfa # / #'×2501
+PDF'te olup MD'de olmayan : 0 yer, 0 karakter
+MD'de olup PDF'te olmayan : 0 yer, 0 karakter
+Tek karakter farkı        : 0
+Sonuç: TAM EŞLEŞME — fark oranı %0.0000
+Not: bu denetim metnin eksiksizliğini ölçer; paragraf sınırlarını, başlık düzeylerini, sözcük arası boşlukları ve bilerek atılan satırların doğru seçilip seçilmediğini ölçmez.
+=== exit 0
+=== yapi satirlar
+# ek/<ad>.satirlar.tsv ile sınıflandırmadan önce değiştirilen kaynak satırları
+# satır	kaynakta	yerine
+(yok)
+=== yapi basliklar
+# kural 0 (ek/<ad>.basliklar.tsv), 6 (rakamsız BÜYÜK HARF -> KONU) ve 7 (hiçbir kalıba uymayan) kararları
+# satır	düzey	sınıf	kural	metin
+(yok)
+=== yapi
+kod: nafaka
+KONU: 87  KUNYE: 4008  ALT: 0  GOVDE: 0
+metinsiz künye: 0  konu notu: 0  tekrar (tekrar_sira > 0): 453
+dosya: 236  bayt: 8400977  en büyük dosya: 47795
+tür: aym=16  bam=2  yargitay=3990
+bayrak: (yok)
+KVKK maskesi (ek/maske.tsv): 92 değişiklik, 68 kayıt

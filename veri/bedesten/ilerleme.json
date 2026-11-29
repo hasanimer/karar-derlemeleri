@@ -1,0 +1,314 @@
+{
+ "toplam_kunye": 173163,
+ "islenen": 173163,
+ "yuzde": 100.0,
+ "baglanti_toplam": 156270,
+ "baglanti_mrfg_id": 149503,
+ "baglanti_malpraktis_repo_sync": 6395,
+ "baglanti_bedesten_arama": 372,
+ "bedesten_kontrol_edilen": 6575,
+ "bedesten_kontrol": {
+  "tutar": 6575
+ },
+ "olasi": 4743,
+ "eslesmedi": 11080,
+ "cok_aday": 152,
+ "hatali_kunye": 49,
+ "kapsam_disi": 869,
+ "nedenler": {
+  "2_aday": 152,
+  "alinti_kismen_uyuyor": 7,
+  "alinti_uyusmuyor": 8,
+  "alinti_yok": 1171,
+  "esas_veya_tarih_uyusmuyor": 420,
+  "hatali_kunye": 49,
+  "kapsam_disi": 869,
+  "kisa_alinti": 16,
+  "metin_numarasi_farkli": 194,
+  "metinde_karar_no_yok": 3355,
+  "veri_setinde_anahtar_yok": 10652
+ },
+ "tur": {
+  "aym": {
+   "kapsam_disi": 690
+  },
+  "bam": {
+   "eslesmedi": 5800,
+   "hatali_kunye": 16,
+   "kesin": 24199,
+   "olasi": 3585
+  },
+  "danistay": {
+   "cok_aday": 1,
+   "eslesmedi": 222,
+   "kesin": 3241
+  },
+  "ilk-derece": {
+   "kapsam_disi": 4
+  },
+  "uyusmazlik": {
+   "kapsam_disi": 30
+  },
+  "yabanci": {
+   "kapsam_disi": 145
+  },
+  "yargitay": {
+   "cok_aday": 151,
+   "eslesmedi": 5058,
+   "hatali_kunye": 33,
+   "kesin": 128830,
+   "olasi": 1158
+  }
+ },
+ "derleme": {
+  "adi-ortaklik": {
+   "eslesmedi": 81,
+   "kesin": 2263,
+   "olasi": 77
+  },
+  "arabuluculuk-c1": {
+   "eslesmedi": 15,
+   "hatali_kunye": 1,
+   "kapsam_disi": 9,
+   "kesin": 91,
+   "olasi": 4
+  },
+  "arabuluculuk-c2": {
+   "eslesmedi": 202,
+   "kapsam_disi": 15,
+   "kesin": 1086,
+   "olasi": 1079
+  },
+  "arabuluculuk-c3": {
+   "eslesmedi": 393,
+   "kapsam_disi": 1,
+   "kesin": 437,
+   "olasi": 147
+  },
+  "arabuluculuk-c4": {
+   "eslesmedi": 11,
+   "kapsam_disi": 2,
+   "kesin": 81,
+   "olasi": 3
+  },
+  "arabuluculuk-c5": {
+   "eslesmedi": 30,
+   "hatali_kunye": 1,
+   "kapsam_disi": 2,
+   "kesin": 34
+  },
+  "arabuluculuk-c6": {
+   "eslesmedi": 6,
+   "kapsam_disi": 1,
+   "kesin": 1
+  },
+  "arabuluculuk-c7": {
+   "eslesmedi": 2,
+   "kesin": 2
+  },
+  "arabuluculuk-c8": {
+   "eslesmedi": 2,
+   "kesin": 5
+  },
+  "arsa-payi": {
+   "cok_aday": 4,
+   "eslesmedi": 460,
+   "kapsam_disi": 78,
+   "kesin": 7274,
+   "olasi": 139
+  },
+  "arsa-payi-ilk": {
+   "eslesmedi": 32,
+   "kesin": 39,
+   "olasi": 1
+  },
+  "borclar-genel": {
+   "cok_aday": 5,
+   "eslesmedi": 220,
+   "kesin": 3451,
+   "olasi": 76
+  },
+  "bosanma": {
+   "cok_aday": 60,
+   "eslesmedi": 462,
+   "hatali_kunye": 14,
+   "kesin": 26574,
+   "olasi": 27
+  },
+  "cisg": {
+   "eslesmedi": 1,
+   "kesin": 20,
+   "olasi": 1
+  },
+  "ecrimisil": {
+   "cok_aday": 1,
+   "eslesmedi": 85,
+   "hatali_kunye": 1,
+   "kesin": 3302,
+   "olasi": 7
+  },
+  "el-atma": {
+   "cok_aday": 1,
+   "eslesmedi": 239,
+   "hatali_kunye": 1,
+   "kesin": 6038,
+   "olasi": 11
+  },
+  "fidic": {
+   "kapsam_disi": 88,
+   "kesin": 15
+  },
+  "is-hukuku": {
+   "eslesmedi": 107,
+   "kesin": 207,
+   "olasi": 1
+  },
+  "ispat": {
+   "cok_aday": 10,
+   "eslesmedi": 1209,
+   "kapsam_disi": 101,
+   "kesin": 6488,
+   "olasi": 282
+  },
+  "istihkak": {
+   "cok_aday": 8,
+   "eslesmedi": 94,
+   "kapsam_disi": 17,
+   "kesin": 3054,
+   "olasi": 21
+  },
+  "itiraz": {
+   "cok_aday": 6,
+   "eslesmedi": 1493,
+   "kesin": 9092,
+   "olasi": 567
+  },
+  "kadastro": {
+   "cok_aday": 2,
+   "eslesmedi": 75,
+   "kesin": 312
+  },
+  "kamulastirma": {
+   "eslesmedi": 49,
+   "kapsam_disi": 11,
+   "kesin": 194
+  },
+  "kat-mulkiyeti": {
+   "cok_aday": 4,
+   "eslesmedi": 62,
+   "kesin": 5617,
+   "olasi": 28
+  },
+  "kira": {
+   "cok_aday": 6,
+   "eslesmedi": 681,
+   "hatali_kunye": 27,
+   "kapsam_disi": 2,
+   "kesin": 13953,
+   "olasi": 280
+  },
+  "mal-rejimi": {
+   "cok_aday": 2,
+   "eslesmedi": 59,
+   "hatali_kunye": 1,
+   "kesin": 3694,
+   "olasi": 1
+  },
+  "malpraktis": {
+   "eslesmedi": 3,
+   "kapsam_disi": 352,
+   "kesin": 6395
+  },
+  "menfi-tespit": {
+   "cok_aday": 2,
+   "eslesmedi": 1875,
+   "kapsam_disi": 18,
+   "kesin": 10373,
+   "olasi": 1258
+  },
+  "miras": {
+   "cok_aday": 5,
+   "eslesmedi": 351,
+   "hatali_kunye": 3,
+   "kesin": 7287,
+   "olasi": 67
+  },
+  "muris-muvazaasi": {
+   "eslesmedi": 6,
+   "kesin": 45,
+   "olasi": 38
+  },
+  "nafaka": {
+   "eslesmedi": 142,
+   "kapsam_disi": 16,
+   "kesin": 3850
+  },
+  "ortakligin-giderilmesi": {
+   "cok_aday": 1,
+   "eslesmedi": 29,
+   "kapsam_disi": 1,
+   "kesin": 3135
+  },
+  "sikayet": {
+   "cok_aday": 19,
+   "eslesmedi": 570,
+   "kesin": 9214,
+   "olasi": 100
+  },
+  "sinirli-ayni-haklar": {
+   "cok_aday": 4,
+   "eslesmedi": 295,
+   "kapsam_disi": 24,
+   "kesin": 5225,
+   "olasi": 113
+  },
+  "tahkim": {
+   "cok_aday": 2,
+   "eslesmedi": 808,
+   "kapsam_disi": 85,
+   "kesin": 5482,
+   "olasi": 159
+  },
+  "tanima-tenfiz": {
+   "cok_aday": 3,
+   "eslesmedi": 170,
+   "kapsam_disi": 10,
+   "kesin": 2471,
+   "olasi": 80
+  },
+  "tapu-tescil": {
+   "eslesmedi": 93,
+   "kapsam_disi": 3,
+   "kesin": 352,
+   "olasi": 7
+  },
+  "tasarrufun-iptali": {
+   "cok_aday": 4,
+   "eslesmedi": 430,
+   "kapsam_disi": 16,
+   "kesin": 8474,
+   "olasi": 147
+  },
+  "temel-ilkeler": {
+   "cok_aday": 2,
+   "eslesmedi": 128,
+   "kesin": 326,
+   "olasi": 13
+  },
+  "trafik": {
+   "cok_aday": 1,
+   "eslesmedi": 61,
+   "kapsam_disi": 17,
+   "kesin": 180,
+   "olasi": 4
+  },
+  "yukleniciden-satin-alan": {
+   "eslesmedi": 49,
+   "kesin": 137,
+   "olasi": 5
+  }
+ },
+ "kaynak": "hf:mrfg/turkish-court-decisions@e9062174adcdee8386b94cebd01df7264268e86b + hasanimer/malpraktis-emsal-kararlar-skill@fd5824a",
+ "url_bicimi": "https://mevzuat.adalet.gov.tr/ictihat/{documentId}",
+ "son_checkpoint": "41 derleme tamamlandı (2026-11-29T08:13:30); 156,270 kesin Bedesten bağlantısı uygulandı"
+}

@@ -1,0 +1,51 @@
+Dosya        : Tasarrufun_Iptali_Emsal_Kararlar.pdf
+Sayfa        : 6103 (incelenen: 5–6103) | Üretici: LibreOffice 24.2 | Başlık: Tasarrufun İptali Davalarına İlişkin Emsal Kararlar
+Metin        : sayfa başına ortanca 2857 karakter; yalnız görselden oluşan sayfa: 0/6099
+Yer imi      : 67 (ilki s. 5: §1. DAVANIN NİTELİĞİ VE DAVA ŞARTLARI)
+İçindekiler  : bulunamadı
+Üst/altbilgi (atılacak): 'Sayfa # / #'×6099
+Gövde stili  : 11.5
+Başlık adayları (stil → düzey | satır sayısı | ilk örnek):
+      16b → 1 [yer imi] |     13 | s.5: §1. DAVANIN NİTELİĞİ VE DAVA ŞARTLARI
+      13b → 2 [yer imi] |     73 | s.5: I. DAVANIN NİTELİĞİ: ŞAHSİ DAVA VE CEBRİ İCRA YETKİSİ
+    11.5b → 3 |   9071 | s.5: AYM 28.03.2024 tarihli, 2020/35644 Başvuru No.:
+Paragraf     : satır sonu boşluk %76, sağ kenara dayanan %77 → kip: space
+Örneklem (15 sayfa): 0 görsel, 0 tablo
+Uyarılar     : yok
+Sonuç        : UYGUN
+=== convert (start-page 5 )
+Yazıldı      : ara/Tasarrufun_Iptali_Emsal_Kararlar/Tasarrufun_Iptali_Emsal_Kararlar.md (19.4 MB)
+Sayfa aralığı: 5–6103
+Başlıklar    : h1: 11, h2: 56, h3: 9071 | paragraf: 54317 | liste maddesi: 0 | aralıktaki yer imi: 67
+Başlık eşlemi: {'16b': 1, '13b': 2, '11.5b': 3} | paragraf kipi: space
+Atılan satır : üst/altbilgi 6099, --drop 0, içindekiler 0, döndürülmüş 0
+  üst/altbilgi: 'Sayfa # / #'×6099
+Not          : dosya 2 MB'ı aşıyor; --split-level ile bölümlere ayırmayı düşün
+=== verify
+Karşılaştırma motoru: pdftotext -raw | sayfa 5–6103
+Karakter (boşluksuz) : PDF 15422026 | MD 15422025
+Bilerek atılan, karşılaştırma dışı: üst/altbilgi 6099 satır / 84291 karakter
+  üst/altbilgi: 'Sayfa # / #'×6099
+PDF'te olup MD'de olmayan : 1 yer, 1 karakter
+MD'de olup PDF'te olmayan : 0 yer, 0 karakter
+Tek karakter farkı        : 0
+  EKSİK [1] …LACAKLILARDANMALKAÇIRMAKİÇİNDA▶-
+Sonuç: KABUL EDİLEBİLİR (her farkı oku ve açıkla) — fark oranı %0.0000
+Not: bu denetim metnin eksiksizliğini ölçer; paragraf sınırlarını, başlık düzeylerini, sözcük arası boşlukları ve bilerek atılan satırların doğru seçilip seçilmediğini ölçmez.
+=== exit 0
+=== yapi satirlar
+# ek/<ad>.satirlar.tsv ile sınıflandırmadan önce değiştirilen kaynak satırları
+# satır	kaynakta	yerine
+(yok)
+=== yapi basliklar
+# kural 0 (ek/<ad>.basliklar.tsv), 6 (rakamsız BÜYÜK HARF -> KONU) ve 7 (hiçbir kalıba uymayan) kararları
+# satır	düzey	sınıf	kural	metin
+(yok)
+=== yapi
+kod: tasarrufun-iptali
+KONU: 67  KUNYE: 9071  ALT: 0  GOVDE: 0
+metinsiz künye: 0  konu notu: 0  tekrar (tekrar_sira > 0): 2886
+dosya: 527  bayt: 19921712  en büyük dosya: 46195
+tür: aym=15  bam=796  danistay=104  uyusmazlik=1  yargitay=8155
+bayrak: mahkeme_cikarim=1
+KVKK maskesi (ek/maske.tsv): 776 değişiklik, 551 kayıt

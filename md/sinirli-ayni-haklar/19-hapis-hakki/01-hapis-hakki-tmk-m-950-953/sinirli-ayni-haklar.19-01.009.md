@@ -1,0 +1,125 @@
+---
+derleme: "Sınırlı Ayni Haklara İlişkin Emsal Kararlar"
+kod: sinirli-ayni-haklar
+surum: ""
+derleyen: "Av. Hakan Dimdik (x.com/hakandimdik)"
+konu:
+  - "§19. HAPİS HAKKI"
+  - "I. HAPİS HAKKI (TMK m. 950-953)"
+bolum: "19-01"
+parca: "9/9"
+sira: "5358-5364"
+karar_sayisi: 7
+onceki: "sinirli-ayni-haklar.19-01.008.md"
+kaynak_pdf: "https://drive.google.com/file/d/1HWLGun89fFpE3wSweHvxXye0oi9KHDr7/view"
+uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."
+---
+
+# I. HAPİS HAKKI (TMK m. 950-953)
+
+> Av. Hakan Dimdik, "Sınırlı Ayni Haklara İlişkin Emsal Kararlar" › §19. HAPİS HAKKI › I. HAPİS HAKKI (TMK m. 950-953) · parça 9/9 · sıra 5358-5364. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+
+## İstanbul BAM 12. HD 2020/190 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577049100)
+
+İLK DERECE MAHKEMESİ KARARI: Mahkemece;... ile ... arasında herhangi bir navlun sözleşmesi imzalanmadığı ...' taşımayı ... gemisi ile fiilen yaptığı fiili taşıyıcı ile navlun sözleşmesini ... nin yaptığı ve navlun ücretini ödediği, ... nin ... ile herhangi bir navlun sözleşmesi bulunmadığı taşımayı başkasına karşı üstlendiği , dolayısıyla her iki şirketin Kurtuba'dan navlun alacağı bulunmadığı bu nedenle yük üzerinde hapis hakkı bulunmadığı gerekçesiyle ; talep eden vekilinin talebinin kabulü ile Çin'in Shangai Limanından ...
+
+…
+
+Ltd. nin düzenlediği ... nolu konşimento tahtında ... tarafından, ... isimli gemi ile Çin Shangai'dan İstanbul Ambarlı Limanına yapılmıştır. Fiili taşıyan ... gemisi işleteni ... acentesi ... ile navlun sözleşmesi yapan ve fiili taşıyana navlun bedelini ödeyen ... A.Ş dir. ... ile tedbir talebinde bulunan ... ile arasında bir navlun sözleşmesi yapılmamış ise de talebe konu yükün taşınması konusunda dava dışı ... A.Ş taşıma işleri komisyoncusu olarak ... ile anlaşmış ve ... taşımayı üstlenmiştir. ... A.Ş. ; fiili taşıyana karşı taşıtan , ... ve ...'a karşı ise taşıyan konumundadır.Taşıyan TTK nun 1201(1) navlun sözleşmesinden doğan bütün alacakları için Türk Medeni Kanunun 950 ile 953.madeleri uyarınca eşya üzerinde hapis hakkına sahiptir. (2)Hapis hakkı sadece üzerinde hapis hakkı kullanılan eşyanın taşındığı yolculuktan doğan alacakları teminat altına alır. Hapis hakkı kanunda gösterilen şartların gerçekleşmesi ile kendiliğinden doğar. Alacaklı hapis hakkının ileri sürülmesi ile birlikte alacaklı eşyayı teslimden kaçınmak (alıkoymak) ve ilerleyen aşamada eşyanın paraya çevrilmesini sağlamak imkanlarına kavuşmaktadır.
+Ancak hapis hakkı ileri sürülmediği takdirde ise hapis hakkı hüküm doğurmayacaktır.(Dr.Metin Uğur Aytekin (Taşıyanın navlun sözleşmesinden doğan hakları ..s: 187) ... yük alıcısının ordino almak üzere kendisine başvurulmaması ve yükün sahte ordinolar ile çekilmeye çalışıldığı şüphesi ile yaptığı suç duyurusu üzerine Sulh Ceza Hakimliğince ceza soruşturması kapsamında konteynerlere el koyma kararı verilmiştir. Ancak karşı yan ...'nin yolculuk nedeniyle meydana gelen alacakları için TTK'nun 1201 vd.maddeleri uyarınca usulüne uygun bir hapis hakkı ileri sürmediği, taşıma zincirine dahil olan taşıtanı şikayet etme yoluna gittiği anlaşılmaktadır.
+
+Buna göre usulune uygun şekilde ileri sürülmeyen hapis hakkı mevcut olmasına göre mahkemece zararın artmaması için tedbiren yükün alıcısına teslimine karar verilmesinde ve konteynerin teslim şekline göre tedbir kararının infazı için Gümrük Müdürlügü'ne yazı yazılmasında bir isabetsizlik bulunmamıştır.Ancak; ihtiyati tedbir kararına itiraz edenin varsa navlun alacağı için genel hükümlere göre dava açma hakkı mevcut olduğu halde elde ki ihtiyati tedbir talebi incelenirken navlun alacağı bulunmadığına yönelik bir tesbit yapılması doğru görülmemiştir. Taşıyanın navlun alacağı ve hapis hakkı bulunup bulunmadığı, hapis hakkının ihtilaflı alacaklar için de ileri sürülebileceği nazara alındığında yaklaşık ispata dayalı inceleme yapılmak zorunda olan ihtiyati tedbire ilişkin dosyada inceleme konusu yapılamayacağı, taşıyanın navlun alacağı ve hapis hakkı bulunmadığına ilişkin tesbitlere yer verilmesi doğru görülmemiş ,gerekçenin bu kısmı karardan çıkartılarak, yazılı gerekçe ile sonucu itibariyle doğru olan itirazın reddine ilişkin ek karara ilişkin istinaf başvurusunun reddine karar verilmiştir.
+
+HÜKÜM: Yukarıda açıklanan nedenlerle: Karşı taraf ... A.Ş. vekilinin istinaf başvurusunun HMK 'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
+
+## İstanbul BAM 12. HD 2020/121 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/569372000)
+
+İLK DERECE MAHKEMESİ KARARI: Mahkemece, kasa evrakının incelenmesinde ... Ltd.
+
+…
+
+Kullanılmakla sona eren bir hak olmayan hapis hakkı ,koşulları mevcut olduğu ve kullanımına engel bir sebeb bulunmadığı sürece borçlunun ayni hakka dayalı her talebine karşı alacaklı tarafından ileri sürülebilecektir. Ancak hapis hakkının şartlarında noksanlığa sebeb olan ya da alacağın başka bir şekilde teminat altına alınması sonucunu doğuran bazı durumlarında hapis hakkı da son ermektedir. Somut olayda ;mahkemece teminat alınmak koşuluyla hapsolunan eşya yük alıcılarına teslim edilmiştir. Hapis hakkı kullanılan eşyanın paraya çevrilmesinin ön şartı alacak için yeterli teminat gösterilmemiş olmasıdır. Buna göre teminat gösterilmesi durumunda hapis hakkının sona erip ermediği hususunda yasal düzenlemeler de açıklık olmasa da doktrinde ağırlıklı görüş hapis hakkının sona ereceği yolundadır. Yine alacaklının teminat üzerinde ne gibi bir hakkı olduğuna dair bir düzenleme yok ise de alacaklının kanuni rehin hakkı bulunduğu doktrin de savunulmaktadır.
+(Taşıyanın navlun sözleşmesinden doğan hakları ve teminatları Dr.Metin Uğur Aytekin ) Tüm anlatılanlardan taşıyan tarafından ileri sürülen hapis hakkına karşı teminat gösterilmesine dair özel düzenleme olan TTK 1202 ile ayrıca ,taşıyan tarafından yeterli teminat gösterildiği takdirde ,borçlu tarafından taşıyanın çekişmeli alacakları için yatırılan teminatın çekilebileceğine ilişkin düzenleme nedeniyle eşyanın taşıyanın zilyetliğinde uzun süre beklemesi nedeniyle doğabilecek zararların engellenmesi amaçlanmış olup ; yeterli teminat gösterildiğinde hapis hakkının sona erdiği gözönüne alındığında yük alıcıları tarafından gösterilen teminatın hapis hakkının yerine geçtiği, bu nedenle de HMK 397.madde kapsamına tabii bulunmadığı sonucuna varılmaktadır.Uygulama da ihtiyati tedbir olarak genel olarak adlandırılsa da teminat gösterilmesi taşıyanın çekişmeli alacağına ilişkin olup,HMK 394.maddesinde yazılı ihtiyati tedbir kapsamında değildir. Buna göre yük alıcısının süresinde dava açılmaması nedeniyle ihtiyati tedbir kararının kalktığı ve teminatın yatırana iadesi gerektiğine yönelik istinaf nedenleri yerinde değildir.
+Yatırılan teminatın alacaklıya ödenip ödenmeyeceği kesinleşmiş yargı kararı ile belirlenecektir.
+
+…
+
+HÜKÜM: Yukarıda açıklanan nedenlerle: İhtiyati tedbir isteyen vekilinin istinaf başvurusunun HMK 'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
+
+## İstanbul BAM 17. HD 2019/1844 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/542438000)
+
+Yasanın 296. maddesinde, kesin mühletin sözleşmeler bakımından sonuçları üst başlığı ile ilk fıkrada, sözleşmenin karşı tarafın konkordato projesinden etkilenip etkilenmediğine bakılmaksızın, borçlunun taraf olduğu ve işletmenin faaliyetinin devamı için önem arz eden sözleşmelerde yer alıp da borçlunun konkordato talebinde bulunmasının sözleşmeye aykırılık teşkil edeceğine, haklı fesih sebebi sayılacağına yahut borcu muaccel hale getireceğine ilişkin hükümlerin borçlunun konkordato yoluna başvurmasında uygulanmayacağına yer verilmiştir. Bu düzenlemeler ve konkordatonun amacı göz önünde tutulduğunda, iflas erteleme taleplerinde olduğu gibi maddi hukuka ilişkin tedbirlerin alınamayacağına dair kabul şekli yerinde değildir.Kredi kuruluşları, kredi sözleşmelerinde yer alan hükümlere dayanarak müşterinin gerek havale, gerekse de kendisine ciro edilen senetlerin tahsili suretiyle hesabına gelen paralara bloke koyarak kredi müşterisine ödeme yapmaktan kaçınmaktadır. Müşterinin hesabına yatırılan, hesabında bulunan veya hesabına gelen para üzerindeki hakkı alacak hakkıdır. Alacak hakkının hapis hakkına konu olmayacağı kabul edilmektedir (Çetiner, Bigehan : Hapis Hakkı, İstanbul 2010).
+Bankanın müşterisinden olan borcu ile bankanın müşteriye olan borcu para borcu olduğundan, şartları varsa banka takas hakkından yararlanabilir ( TBK 139). Ancak bu durumda her iki borcun muaccel olması gerekir. Bankanın hapis hakkına dayanarak müşterinin hesabında bulunan para üzerinde hapis hakkı uygulaması İİK 295. madde hükmüne aykırıdır. Hapis hakkı da (23. HD 17.06.2016,2015- 8717/1691 ) bir tür rehin hakkı olup, (İİK 23) rehinli alacaklının rehin konusu şeyi muhafaza altına almasının İİK 295. maddesinde yer alan, muhafaza altına alınmama hükmüne aykırılık oluşturur. Bunun neticesinde, bankanın müşterinin hesabında bulunan paraya hapis hakkı kapsamında bloke koyması, muaccel olmayan alacağı ile takas etmesi tedbiren önlenebilir.
+
+…
+
+H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere;1-Davacı vekilinin istinaf taleplerinin KABULÜNE, 2-İstanbul 2. Asliye Ticaret Mahkemesinin 2018/1235 esas 13/02/2019 tarihli ara kararı ile talep konusu hakkında bu aşamada bir karar verilmesine yer olmadığına dair kararın HMK'nın 353.1/b.2 ve 341/1 maddeleri gereğince KALDIRILMASINA …
+
+## İstanbul BAM 15. HD 2019/1090 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/526692200)
+
+Davacı vekili, müvekkilinin tekstil boyama işi karşılığında davalıdan 323.810,40 TL alacağı bulunduğunu, davalının ödeme yapmadığı gibi, müvekkili nezdinde bulunan ürürleri de almadığını, alacağın tahsili için girişilen icra takibine itiraz edildiğini belirterek, İstanbul ... İcra Müdürlüğü'nün ... sayılı icra takibine yapılan itirazın iptaline takibin devamına, %20'den az olmamak üzere icra inkar tazminatının davalıdan tahsiline karar verilmesini istemiştir.
+
+…
+
+Maddesine göre rehinle temin edilmiş bir alacağının borçlusunun iflasa tabi şahıslardan olsa bile alacaklının yanlız rehnin paraya çevrilmesi yoluyla takip yapabileceği, dava konusu olayda davalının asıl borçlu olduğu, davacı tarafın usulüne uygun şekilde hapis hakkını kullandığı, İİK 23.maddesine göre taşınır rehnine dönüştüğü, bu nedenle İİK 45.maddesine istinaden alacaklının önce rehnin paraya çevrilmesi yoluyla takip başlatması gerektiği, ancak davacı bu kurala uymayarak davalı hakkında genel haciz yoluyla takip başlattığı gerekçesiyle, önce rehne müracaat koşulunun yerine getirilmemesi nedeniyle davanın usulden reddine karar verilmiştir.
+Davacı vekili istinaf dilekçesinde; mahkemenin hapis hakkının kullanıldığı değerlendirilen ihtarnamede aralarında hapis hakkının da bulunduğu yasal seçeneklere başvurabileceğinin belirtildiğini, müvekkilince gönderilen e-postada sadece ihtarnameye göndermede bulunduğu, ayrıca hapis hakkı kullanılacağının belirtilmediğini, icra dosyasına sunulan 18/01/2018 tarihli dilekçe ile İİK çerçevesinde takibin bir sefere mahsus olarak değiştirerek rehnin paraya çevrilmesi yoluyla takibe dönüştürülmesi talep edilmiş ise de bu talebin icra memurunca ve şikayetin ise icra hukuk mahkemesince reddedildiğini, davanın 20.11.2017 tarihinde açıldığını, takip yolunun değiştirilmesine dair dilekçenin ise 18.01.2018 tarihli olup, davaya bir etkisinin söz konusu olmayacağını, malların şirket yetkilisinin gelmeyip bir kamyon şoförünü göndermesi ve onun da tam ve eksiksiz aldığına dair kabulde bulunmaması nedeniyle iade edilemediğini, ödeme emrinde takibat hakkına itiraz edilmediğini, davanın usulden reddine karar vermesinin hatalı olduğunu belirterek, yerel mahkeme kararının kaldırılmasına karar verilmesini istemiştir. Davacı tarafından davalıya karşı başlatılan İstanbul ...
+
+…
+
+İstanbul 18. Asliye Ticaret Mahkemesi'nin 01/11/2018 tarih, 2017/1014 Esas, 2018/1165 Karar sayılı kararının KALDIRILMASINA …
+
+## İstanbul BAM 12. HD 2019/673 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/499297500)
+
+…
+
+: Talep, ticari mal satım sözleşmesinin feshi ve satış bedeli olarak verilen çeklerin iptali ile uğranılan zararı tazmini, ayrıca hapis hakkı tesisi istemiyle açılan davada, dava konusu çeklerin 3.kişilere ödenmesinin önlenmesi yönünde ihtiyati tedbir kararı verilmesi istemine ilişkindir.İlk derece mahkemesinin 01.03.2019 tarihli (04.03.2019 gerekçeli ara karar yazım tarihli) ara kararı ile yukarıda açıklanan gerekçelerle ihtiyati tedbir talebinin ve hapis hakkı talebinin reddine karar verilmiştir. HMK 389.maddesi uyarıca tüm koşulların mevcut olması halinde ancak uyuşmazlık konusu hakkında ihtiyati tedbir kararı verilebilir.Somut olayda, davacı iş bu davayı açmadan önce Bakırköy 5.Asliye Ticaret Mahkemesi’nin 2019/83 D.İş. Sayılı dosyası üzerinden de aynı taleplerde bulunmuş, Mahkemenin 20.02.2019 tarihli 2019/83 D.İş. 2019/107 K. sayılı kararı ile çeklerin davalı tarafından ibrazı halinde ödenmesinin önlenmesi yönündeki ihtiyati tedbir talebinin kabulüne karar verilmiş olup, iş bu davadaki ihtiyati tedbir talebi dava konusu çeklerin 3.kişilerce ibrazı halinde ödenmelerinin önlenmesine yöneliktir.
+Ne var ki, davada taraf olmayan 3.kişileri etkileyecek ve kambiyo senetlerinin mücerretliği, devir, ciro ve hamilin iyi niyetli iktisabına ilişkin yasal karineleri bertaraf edecek şekilde tedbir kararı verilmeyeceğinden, ilk derece mahkemesinin sonucu itibariyle doğru olan kararında bir isabetsizlik görülmemiştir. Öte yandan TMK’nun 950/1.maddesinde düzenlenmiş olan “hapis hakkı”, kanuni şartların gerçekleşmesi halinde alacaklıya zilyetliğinde bulunan ve geri verilmesi gerekli olan borçluya ait taşınır malları ve kıymetli evrakı geri vermeyerek, alacağının teminatı olarak alıkoyma ve paraya çevirme yetkisi veren bir ayni hak olup, davacı iş bu davada satış sözleşmesine konu olup zilyetliği kendisinde bulunan 3 adet makine üzerinde hapis hakkı şeklinde bir ayni hak tesisi isteminde bulunmuştur.
+O halde ihtiyati tedbir talebi niteliğinde olmayıp dava konusu olan hapis hakkı tesisi istemine ilişkin olarak davanın başında hatalı olarak tesis edilen ara karara karşı istinaf yolu açık değildir.Yukarıda açıklanan nedenlerle davacı vekilinin ihtiyati tedbir istemine yönelik istinaf başvurusunun esastam reddine, hapis hakkı tesisi istemine yönelik istinaf başvurusunun usulden reddine yönelik aşağıdaki şekilde hüküm kurulmuştur.
+
+HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin ihtiyati tedbir istemine yönelik istinaf başvurusunun HMK 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
+
+## İstanbul BAM 12. HD 2018/1265 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/448529600)
+
+İLK DERECE MAHKEMESİ KARARI: ...'ın talebi üzerine mahkeme,27.04.2018 tarih ve 2018/116 değişik iş esas ,2018/118 karar sayılı kararla,"Emtianın ve konişmentonun talep edene teslimi talebinin reddine,TTK.'nın 1202 maddesi gereğince talep eden ... tarafından 29.585,44- usd teminat karşılığında gemide bulunan yükün TBK' nun 107 ve 109. maddeleride nazara alınarak Poliport Limanında boş bir antreponun tevdii mahalli olarak tayin edilmesine,"karar verilmiştir. Akabinde, karşı taraf ...Ltd'nin talebiyle,mahkemece,30.04.2018 tarihli kararla ,27.04 2018 tarihli kararı tavzih ederek,tevdi mahallini Beldeport Limanı olarak değiştirmiştir.
+
+…
+
+Alacaklı donatanın Gebze ....icra dairesinin ...esas sayılı dosyasında 2.5.2018 tarihinde TTK nun 1201 ve İİK 270.maddesi uyarınca hapis hakkını kullandığı anlaşılmakla ,yükün alıcılarına teminat karşılığında teslimi işlemleri niteliği itibariyle ihtiyati tedbir kararına ilişkin olmakla ,donatanın navlun alacağı bulunup bulunmadığı ,hapis hakkının mevcut olup olmadığı ,uygun kullanılıp kullanılmadığı hususları ihtiyati tedbire ilişkin dosyada inceleme konusu olmayacaktır.HMK 390/3 maddesi uyarınca ihtiyati tedbir talep eden taraf dilekçesinde dayandığı ihtiyati tedbir sebebini ve türünü açıkça belirtmek ve davanın esası yönünden kendisinin haklılığını yaklaşık olarak ispat zorundadır.
+Tüm dosya kapsamına göre,deniz taşıması kapsamında, donatan ...’in taraflar arasındaki sözleşmenin 11. maddesi gereği yüklemenin tamamlanmasının ardından 6 iş günü içerisinde ödenmesi gereken navlunun 29.585,4-usd kısmının ödenmediği dolayısıyla bakiye navlun alacağının olduğu konusunda ve yine son ara karar tarihi itibarıyla 356.500 -usd demuraj bedeli alacağı olabileceği konusunda yaklaşık ispat noktasında kanaat oluşturacak delil bulunmaktadır.TTK.nun 1128 maddesi ile bu maddenin atıf yaptığı 1201 maddelerinde hapis hakkı düzenlenmiştir. TTK.nun 1201 maddesine göre,taşıyan,navlun sözleşmesinden doğan bütün alacaklar için eşya üzerinde hapis hakkına sahiptir. Demuraj bedeli de bu alacaklardandır.
+
+…
+
+Talepte bulunan, karşı yan ve yük alıcıları vekillerinin istinaf başvurularının HMK 'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
+
+## İstanbul BAM 13. HD 2018/269 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/397786900)
+
+Davalı vekili cevap dilekçesi ile, davacı ...'ın müvekkili bankaya 13/1/2014 tarihinde keşide ettiği ihtarname üzerine, konu ile ilgili olarak banka Teftiş Kurulu tarafından derhal inceleme başlatıldığını ve...ın 22/2/2012-6/2/2013 tarihleri arasında 21 adet DCD işlemi yaptığını, anılan işlemlerden 16.404 EUR ve 16.605 USD, 23.270 TL brüt prim elde ettiğini, sadece 1 işlemden 38.000 TL zarar ettiğini, müşterinin DCD işlemlerine ilişkin ıslak imzalı sonuç formlarının, rehin sözleşmesinin var olduğunu, DCD işlemi dışında 24 adet opsiyon işlemi yaptığını bunlardan 3 adet düz, 21 adet single barrier knock-out tip egzotik opsiyon olduğunu, opsiyon işlemlerinden 25.940 USD ve 56.746 EUR brüt prim ödemesi aldığını, 21 adet alt bariyerli egzotik opsiyon işleminden 18 adedinin opsiyon vadesi içinde bariyer seviyesinin altında olması nedeniyle hükümsüz kaldığını, ancak 3 adedinin kurlarda yaşanan yukarı yönlü hareketler nedeni ile bariyer seviyesine değmediğini ve geçerliliğini koruduğunu, teminatı aşma noktasına geldiğinde tamamlama çağrısı yapıldığını, ancak müşterinin teminat tamamlama çağrısına olumsuz cevap verdiğini, bu nedenle bankanın pozisyonları 1.386.000.-TL tahsil ederek
+kapadığını, tüm ıslak imzalı opsiyon işlem sonuç formu ve rehin sözleşmelerinin klase edildiğini, müşteriden risk bildirim formu alındığını, müşterinin kar elde ettiği hiçbir işleme itiraz etmemesine rağmen zararı olduğunda bankanın yanlış yönlendirme iddiasında bulunarak haksız ve iyi niyete aykırı talepte bulunduğunu, dava konusu işlemlerin hesaptan para çıkışını gerektiren ödeme işlemleri değil, türev işlem piyasalarında yüksek getiri amacıyla yapılan vadeli yatırım işlemleri olduğunu, Özel bankacılık Adana Şubesinin büyük montanlı mevduat ve yatırım müşterisi olan davacı tarafın aynı zamanda türev işlemler konusunda bilgi sahibi ve tecrübeli bir yatırımcı olduğunu, Opsiyon işlemlerinde ...'ın cüz'i bir aracılık komisyonu dışında bir menfaatinin bulunmadığını, zarar doğduğunda davacı taraftan tahsil edilen işlem tutarının, işlemin diğer bacağı olan opsiyon alıcısı yurt dışındaki bankaya transfer ettiğini, bankanın yurt dışı banka ile müşteriler arasında aracılık işlevi gördüğünü, müvekkili bankanın cüzi bir komisyon karşılığı yıllardır çalıştığı büyük montanlı mevduat müşterisi olan davacı tarafı risk altına sokacağının düşünülemeyeceğini, 2012 yılından beri müvekkil banka
+aracılığıyla benzer işlemler yapan müşterinin mükerrer kereler türev işlemler gerçekleşİtirdiğini, dava konusu işlemler ile kur riski altına girdiğini, kurun yükselişe geçmesi ile zararın meydana geldiğini, zarar tablosunun ortaya çıkması ile kendi talimatı ile gerçekleşen işlemlerde yanlış yönlendirildiğini iddia eden davacının mesnetsiz iddialarını senetle ispatlaması gerektiğini, davacının itirazda bulunma sebebinin, döviz kurlarındaki yükseliş nedeniyle oluşan zararını bertaraf etmek olduğunu, banka şube müdürü tarafından müşteri zarar etmeye başlayıp paniklediğinde teminat tamamlama çağrısı yapıldığında müşteri memnuniyeti gereği müşteriye yapılması gerekenin izah olunduğunu, bu mailin sanki yapılan işlemlerin nedeni gibi delil olarak gösterilmesinin izahtan vareste bir tutum olduğunu, davacı tarafın Kaldıraçlı Alım Satım İşlemleri ve Bu İşlemleri Gerçekleştirebilecek Kurumlara İlişkin Esaslar Hakkındaki Tebliğ ve Yatırım Hizmetleri ve Faaliyetleri ile Yan Hizmetlere İlişkin Esaslar Hakkında Tebliğde geçen muhtelif maddelere dayandığı, bu düzenlemenin ... tarafından yapılan opsiyon işlemleri sözleşmesini kapsamadığını ve üstelik işlem tarihinde ve rapor tarihinde de henüz
+yürürlüğe girmemiş bir düzenleme olduğunu, davacı tarafın zarar ettiği İşlemlerin tamamen kendi iradesi ile verdiği opsiyon talimatlarının sonucu yatırım kararından ibaret olduğunu, banka tarafından zarar ettirildiği iddiasının, avukat olan ancak işlemleri bilmediğini iddia eden, oysa ki zarar edince gayet tüm mevzuat ve işlem riskinin farkına varan davacının iddialarının mesnetsiz olduğunu, asla riske girmek istemediğini belirten davacının risk bildirim formunu imzalamasının iddiasının mesnetsiz olduğunun apaçık kanıtı olduğunu belirterek, davanın reddini yargılama gideri ve vekalet ücretinin davalıya yükletilmesini talep etmiştir.
+
+…
+
+Anılan mutabakat Müşteri imzasını içeren işlem sonuç formunun Banka tarafından imzalanması ve işlem sonuç formunun Banka tarafından imzalandığının Müşteriye teyit edilmesi anında tesis edilmiş olur...", 2.5 maddesinde " ...işlem sonuç formunda belirtilen tutarda dayanak varlığı vade tarihinde, işlem sonuç formunda belirtilen döviz ya da Türk Lirası tutar üzerinden Bankadan satun alma (call opsiyonu) veya Bankaya satma (put opsiyonu) konusunda Müşteri ile Banka arasında mutabakat tesis edilmiş olur.", 2.6 maddesinde " ... her bir Opsiyon İşlemi için Banka, müşteriye talebine uygun olarak derhal iadeli taahhütlü posta ile/noterden veya imza karşılığı elden veya işbu Sözleşmenin V.Maddesi ile düzenlene Faks talimatı başlıklı maddede belirtilen faks numarasından faks çekerek Müşteriye işlem sonuç formunu gönderecektir/teslim edecektir.", Müşterinin İşlemden Vazgeçmesi başlıklı 5.
+Maddesinde "Müşterinin herhangi bir sebeple vade tarihinden önce opsiyon işleminden vazgeçtiğini bildirmesi durumunda o günkü piyasa koşullarına göre tek taraflı olarak Banka tarafından değerlendirilecek yeni bir opsiyon primi hesaplanır ve Müşterinin ilgili hesabından re'sen tahsil edilerek, opsiyon işlemiyle ilgili teminat faiz vermeden kapatılarak, opsiyon işlemi sona erer. Müşteri bu hususları peşinen ve gayrıkabilirücu kabul etmiştir", Bankanın Teminat, Rehin ve Hapis Hakkı başlıklı 6. Maddesinde "banla muaccel olmuş ve olacak tüm alacaklarının teminatı oluşturmak amacı ile müşteriye ait hali hazırda mevcut veya ileride mevcut olacak her türlü alacak, mevduat hesapları, bloke hesaplar, havaleler, nakit, kıymetli evrak üzerinde rehin ve hapis hakkını haiz olduğu gibi herhangi bir gerekçe göstermeksizin hesaplar arasında virman işlemlerini resen yapabilir ve müşteriden her türlü ek teminat talep edebilir, her türlü alacağını nezdinde bulunabilecek her türlü rehinli hak ve alacaktan, menkul kıymetten peşinen tahsil edebilir.
+
+Banka söz konusu rehin ve hapis hakkının yanı sıra takas ve mahsup haklarını da kullanabilecektir..." hükümlerine yer verilmiş, Tezgahüstü Türev Araçlar Risk Bildirim Formu ile "tezgahüstü piyasalarda türev amaçlı alım satım işlemleri sonucunda kar elde edebileceğiniz gibi zarar riskiniz de bulunmaktadır, tezgahüstü türev araç işlemleri sonucunda sağlanacak getiri kadar karşılaşılması muhtemel zararın miktarı da çok yüksek tutarda olabilir. Bunun yanı sıra Müşteri, İşlem başlangıcında sayısal olarak ortaya konulamayan miktarlarda zarara maruz kalabilir... Piyasa riskine ilişkin değerlendirme yapılması tamamen bu riske maruz kalan tarafların sorumluluğu altındadır. Anlaşma hükümleri çerçevesinde, tezgahüstü türev araç işleminin vadesi içerisinde, tarafların hiç birinin (aracılık eden kurumlar da dahil) işlemin karşı tarafına ya da taraflarına piyasa ve fiyat hareketleri hakkında bilgi verme zorunluluğu bulunmamaktadır... tezgahüstü türev araç işlemlerini düşük miktarda özkavnak ile gerçekleştirmek mümkündür.
+Bununla birlikte, tezgahüstü türev araçlarının sahip olduğu kaldıraç oranlan dikkate alındığında belirli şartlar altında (olumsuz piyasa gelişmeleri, karsı taraf ödeyememe riski vb) alınan teminatlar dahi işlemin sonuçlandırılması için gerekli olan parasal tutarı kısmen karşılayacak seviyede olmayabilir..." şeklinde uyarılar yapılmış, yine Özel Bankacılık Hizmetleri Sözleşmesi'nin Sermaye Piyasası İşlemleri Risk Bildirim Formu Önemli Açıklama Bölümü Risk Bildirimi Başlıklı Kısmı ile "işlem yapacağınız aracı kuruluş ile imzalanacak 'Çerçeve Sözleşmesinde belirtilen hususlara ek olarak, aşağıdaki hususları anlamanız çok önemlidir. "sermaye piyasası işlemleri çeşitli oranlarda risklere tabidir.
+
+…
+
+Davacı vekilinin istinaf başvurusunun HMK 353/1-b1 maddesi uyarınca ESASTAN REDDİNE …

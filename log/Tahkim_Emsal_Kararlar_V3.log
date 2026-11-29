@@ -1,0 +1,110 @@
+Dosya        : Tahkim_Emsal_Kararlar_V3.pdf
+Sayfa        : 4882 (incelenen: 7–4882) | Üretici: LibreOffice 24.2 | Başlık: Tahkime İlişkin Emsal Kararlar
+Metin        : sayfa başına ortanca 3058 karakter; yalnız görselden oluşan sayfa: 0/4876
+Yer imi      : 166 (ilki s. 7: §1. TAHKİM SÖZLEŞMESİ)
+İçindekiler  : bulunamadı
+Üst/altbilgi (atılacak): 'Sayfa # / #'×4876
+Gövde stili  : 11.5
+Başlık adayları (stil → düzey | satır sayısı | ilk örnek):
+      16b → 1 [yer imi] |     15 | s.7: §1. TAHKİM SÖZLEŞMESİ
+      13b → 2 [yer imi] |     78 | s.7: I. TAHKİM SÖZLEŞMESİNİN NİTELİĞİ VE ASIL SÖZLEŞMEDEN
+      12b → 3 [yer imi] |     89 | s.7: A. TÜRK MAHKEME KARARLARI
+    11.5b → 4 |   6711 | s.7: AYM 05.02.2025 tarihli, 2019/30936 Başvuru No.:
+Paragraf     : satır sonu boşluk %82, sağ kenara dayanan %83 → kip: space
+Örneklem (15 sayfa): 0 görsel, 0 tablo
+Uyarılar     : yok
+Sonuç        : UYGUN
+=== convert (start-page 7 )
+Yazıldı      : ara/Tahkim_Emsal_Kararlar_V3/Tahkim_Emsal_Kararlar_V3.md (16.4 MB)
+Sayfa aralığı: 7–4882
+Başlıklar    : h1: 12, h2: 65, h3: 89, h4: 6656 | paragraf: 33919 | liste maddesi: 0 | aralıktaki yer imi: 166
+Başlık eşlemi: {'16b': 1, '13b': 2, '12b': 3, '11.5b': 4} | paragraf kipi: space
+Atılan satır : üst/altbilgi 4876, --drop 0, içindekiler 0, döndürülmüş 0
+  üst/altbilgi: 'Sayfa # / #'×4876
+Not          : dosya 2 MB'ı aşıyor; --split-level ile bölümlere ayırmayı düşün
+=== verify
+Karşılaştırma motoru: pdftotext -raw | sayfa 7–4882
+Karakter (boşluksuz) : PDF 13186858 | MD 13186858
+Bilerek atılan, karşılaştırma dışı: üst/altbilgi 4876 satır / 67175 karakter
+  üst/altbilgi: 'Sayfa # / #'×4876
+PDF'te olup MD'de olmayan : 0 yer, 0 karakter
+MD'de olup PDF'te olmayan : 0 yer, 0 karakter
+Tek karakter farkı        : 0
+Sonuç: TAM EŞLEŞME — fark oranı %0.0000
+Not: bu denetim metnin eksiksizliğini ölçer; paragraf sınırlarını, başlık düzeylerini, sözcük arası boşlukları ve bilerek atılan satırların doğru seçilip seçilmediğini ölçmez.
+=== exit 0
+=== yapi satirlar
+# ek/<ad>.satirlar.tsv ile sınıflandırmadan önce değiştirilen kaynak satırları
+# satır	kaynakta	yerine
+(yok)
+=== yapi basliklar
+# kural 0 (ek/<ad>.basliklar.tsv), 6 (rakamsız BÜYÜK HARF -> KONU) ve 7 (hiçbir kalıba uymayan) kararları
+# satır	düzey	sınıf	kural	metin
+313	4	KUNYE	7	ABD Yüksek Mahkemesi, Buckeye Check Cashing, Inc. v. Cardegna, 546 U.S. 440 (2006), 21.02.2006
+325	4	KUNYE	7	ABD Yüksek Mahkemesi, Prima Paint Corp. v. Flood & Conklin Mfg. Co., 388 U.S. 395 (1967), 12.06.1967
+2711	4	KUNYE	7	ABD New York Güney Bölgesi Federal Mahkemesi, GT Commodities LLC v. IXM S.A., 24 Civ. 8499 (LGS), 05.08.2025 (CISG-online No. 7553)
+9065	4	KUNYE	7	Birleşik Krallık Yüksek Mahkemesi, Mozambik Cumhuriyeti v Privinvest Shipbuilding SAL (Holding) \[2023] UKSC 32, 20.09.2023
+9077	4	KUNYE	7	İrlanda Yüksek Mahkemesi (High Court), Narooma Ltd v Health Service Executive \[2020] IEHC 315, 26.06.2020 (CISG-online No. 7176)
+9089	4	KUNYE	7	ABD Yüksek Mahkemesi, Moses H. Cone Memorial Hospital v. Mercury Construction Corp., 460 U.S. 1 (1983), 23.02.1983
+9943	4	KUNYE	7	ABD Yüksek Mahkemesi, GE Energy Power Conversion France SAS v. Outokumpu Stainless USA, LLC, 590 U.S. 432 (2020), 01.06.2020
+9957	4	KUNYE	7	Birleşik Krallık Yüksek Mahkemesi, Dallah Real Estate and Tourism Holding Co v Pakistan Hükümeti Din İşleri Bakanlığı \[2010] UKSC 46, 03.11.2010
+9969	4	KUNYE	7	ABD Yüksek Mahkemesi, Arthur Andersen LLP v. Carlisle, 556 U.S. 624 (2009), 04.05.2009
+11181	4	KUNYE	7	ABD Yüksek Mahkemesi, Morgan v. Sundance, Inc., 596 U.S. 411 (2022), 23.05.2022
+13077	4	KUNYE	7	Singapur Temyiz Mahkemesi, Anupam Mittal v Westbridge Ventures II Investment Holdings \[2023] SGCA 1, 06.01.2023
+13089	4	KUNYE	7	Birleşik Krallık Yüksek Mahkemesi, Kabab-Ji SAL (Lübnan) v Kout Food Group (Kuveyt) \[2021] UKSC 48, 27.10.2021
+13101	4	KUNYE	7	Singapur Yüksek Mahkemesi (High Court), BCY v BCZ \[2016] SGHC 249, 09.11.2016
+13113	4	KUNYE	7	İngiltere ve Galler Temyiz Mahkemesi, Sulamérica Cia Nacional de Seguros S.A. v Enesa Engenharia S.A. \[2012] EWCA Civ 638, 16.05.2012
+15119	4	KUNYE	7	ABD Yüksek Mahkemesi, Mitsubishi Motors Corp. v. Soler Chrysler-Plymouth, Inc., 473 U.S. 614 (1985), 02.07.1985
+15131	4	KUNYE	7	ABD Yüksek Mahkemesi, Scherk v. Alberto-Culver Co., 417 U.S. 506 (1974), 17.06.1974
+16853	4	KUNYE	7	Privy Council (Cayman Adaları), FamilyMart China Holding Co Ltd v Ting Chuan (Cayman Islands) Holding Corporation \[2023] UKPC 33
+16865	4	KUNYE	7	Singapur Temyiz Mahkemesi, Tomolugen Holdings Ltd v Silica Investors Ltd \[2015] SGCA 57, 26.10.2015
+16877	4	KUNYE	7	İngiltere ve Galler Temyiz Mahkemesi, Fulham Football Club (1987) Ltd v Richards \[2011] EWCA Civ 855, 21.07.2011
+17997	4	KUNYE	7	Privy Council (Britanya Virjin Adaları), Sian Participation Corp v Halimeda International Ltd \[2024] UKPC 16
+21659	4	KUNYE	7	Birleşik Krallık Yüksek Mahkemesi, Micula v Romanya \[2020] UKSC 5, 19.02.2020
+21673	4	KUNYE	7	ICSID, Tulip Real Estate and Development Netherlands B.V. v Türkiye Cumhuriyeti, ICSID Case No. ARB/11/28, İptal Komitesi kararı, 30.12.2015
+21687	4	KUNYE	7	ICSID, Kılıç İnşaat İthalat İhracat Sanayi ve Ticaret Anonim Şirketi v Türkmenistan, ICSID Case No. ARB/10/1, hakem kararı, 02.07.2013
+21701	4	KUNYE	7	ICSID, Saba Fakes v Türkiye Cumhuriyeti, ICSID Case No. ARB/07/20, hakem kararı, 14.07.2010
+21713	4	KUNYE	7	ICSID, Cementownia “Nowa Huta” S.A. v Türkiye Cumhuriyeti, ICSID Case No. ARB(AF)/06/2, hakem kararı, 17.09.2009
+21725	4	KUNYE	7	ICSID, Bayındır İnşaat Turizm Ticaret ve Sanayi A.Ş. v Pakistan İslam Cumhuriyeti, ICSID Case No. ARB/03/29, yetki kararı, 14.11.2005
+21737	4	KUNYE	7	ICSID, PSEG Global Inc. ve diğerleri v Türkiye Cumhuriyeti, ICSID Case No. ARB/02/5, yetki kararı, 04.06.2004
+21749	4	KUNYE	7	ICSID, Salini Costruttori S.p.A. ve Italstrade S.p.A. v Fas Krallığı, ICSID Case No. ARB/00/4, yetki kararı, 23.07.2001
+24709	4	KUNYE	7	ABD Yüksek Mahkemesi, Smith v. Spizzirri, 601 U.S. 472 (2024), 16.05.2024
+24721	4	KUNYE	7	ABD Yüksek Mahkemesi, Coinbase, Inc. v. Bielski, 599 U.S. 736 (2023), 23.06.2023
+28333	4	KUNYE	7	Birleşik Krallık Yüksek Mahkemesi, UniCredit Bank GmbH v RusChemAlliance LLC \[2024] UKSC 30, 18.09.2024
+28345	4	KUNYE	7	İngiltere ve Galler Temyiz Mahkemesi, Deutsche Bank AG v RusChemAlliance LLC \[2023] EWCA Civ 1144
+28357	4	KUNYE	7	Birleşik Krallık Yüksek Mahkemesi, AES Ust-Kamenogorsk Hydropower Plant LLP v Ust-Kamenogorsk Hydropower Plant JSC \[2013] UKSC 35, 12.06.2013
+28905	4	KUNYE	7	ABD Yüksek Mahkemesi, ZF Automotive US, Inc. v. Luxshare, Ltd., 596 U.S. 619 (2022), 13.06.2022
+29973	4	KUNYE	7	Birleşik Krallık Yüksek Mahkemesi, Jivraj v Hashwani \[2011] UKSC 40, 27.07.2011
+30537	4	KUNYE	7	Kanada British Columbia Yüksek Mahkemesi, Fotmer Corporation, S.A. v. Tilray Brands, Inc., 2023 BCSC 1323, 27.06.2023 (CISG-online No. 6425)
+30549	4	KUNYE	7	Birleşik Krallık Yüksek Mahkemesi, Halliburton Company v Chubb Bermuda Insurance Ltd \[2020] UKSC 48, 27.11.2020
+30973	4	KUNYE	7	İngiltere ve Galler Yüksek Mahkemesi (Ticaret Mahkemesi), Essar Oilfields Services Ltd v Norscot Rig Management Pvt Ltd \[2016] EWHC 2361 (Comm), 15.09.2016
+30987	4	KUNYE	7	ICSID, Libananco Holdings Co. Limited v Türkiye Cumhuriyeti, ICSID Case No. ARB/06/8, ön meselelere ilişkin karar, 23.06.2008
+31089	4	KUNYE	7	ABD Yüksek Mahkemesi, Henry Schein, Inc. v. Archer & White Sales, Inc., 586 U.S. 63 (2019), 08.01.2019
+31101	4	KUNYE	7	ABD Yüksek Mahkemesi, BG Group plc v. Arjantin Cumhuriyeti, 572 U.S. 25 (2014), 05.03.2014
+31113	4	KUNYE	7	ABD Yüksek Mahkemesi, Rent-A-Center, West, Inc. v. Jackson, 561 U.S. 63 (2010), 21.06.2010
+31125	4	KUNYE	7	ABD Yüksek Mahkemesi, Howsam v. Dean Witter Reynolds, Inc., 537 U.S. 79 (2002), 10.12.2002
+31137	4	KUNYE	7	ABD Yüksek Mahkemesi, First Options of Chicago, Inc. v. Kaplan, 514 U.S. 938 (1995), 22.05.1995
+33689	4	KUNYE	7	ABD Yüksek Mahkemesi, Lamps Plus, Inc. v. Varela, 587 U.S. 176 (2019), 24.04.2019
+33701	4	KUNYE	7	ABD Yüksek Mahkemesi, Epic Systems Corp. v. Lewis, 584 U.S. 497 (2018), 21.05.2018
+33713	4	KUNYE	7	ABD Yüksek Mahkemesi, AT&T Mobility LLC v. Concepcion, 563 U.S. 333 (2011), 27.04.2011
+33725	4	KUNYE	7	ABD Yüksek Mahkemesi, Stolt-Nielsen S.A. v. AnimalFeeds International Corp., 559 U.S. 662 (2010), 27.04.2010
+68011	4	KUNYE	7	İngiltere ve Galler Yüksek Mahkemesi (Ticaret Mahkemesi), Nijerya Federal Cumhuriyeti v Process & Industrial Developments Ltd \[2023] EWHC 2638 (Comm), 23.10.2023
+68023	4	KUNYE	7	Almanya Federal Yüksek Mahkemesi (BGH), I ZB 77/17 sayılı karar, 09.05.2018 (CISG-online No. 3307)
+68035	4	KUNYE	7	ABD Yüksek Mahkemesi, Oxford Health Plans LLC v. Sutter, 569 U.S. 564 (2013), 10.06.2013
+68047	4	KUNYE	7	İngiltere ve Galler Yüksek Mahkemesi (Ticaret Mahkemesi), Terna Bahrain Holding Co WLL v Al Shamsi \[2012] EWHC 3283 (Comm)
+68059	4	KUNYE	7	ABD Yüksek Mahkemesi, Hall Street Associates, L.L.C. v. Mattel, Inc., 552 U.S. 576 (2008), 25.03.2008
+70215	4	KUNYE	7	ABD Yüksek Mahkemesi, Badgerow v. Walters, 596 U.S. 1 (2022), 31.03.2022
+71299	4	KUNYE	7	Almanya Stuttgart Eyalet Yüksek Mahkemesi (OLG), 1 Sch 3/24 sayılı karar, 13.05.2025 (CISG-online No. 7451)
+72821	4	KUNYE	7	Almanya Frankfurt am Main Eyalet Yüksek Mahkemesi (OLG), 26 Sch 12/24 sayılı karar, 12.06.2025 (CISG-online No. 7573)
+72833	4	KUNYE	7	Birleşik Krallık Yüksek Mahkemesi, General Dynamics United Kingdom Ltd v Libya Devleti \[2021] UKSC 22, 25.06.2021
+74409	4	KUNYE	7	İngiltere ve Galler Yüksek Mahkemesi (Ticaret Mahkemesi), Yukos Capital S.a.r.l. v OJSC Oil Company Rosneft \[2014] EWHC 2188 (Comm), 03.07.2014
+76347	4	KUNYE	7	Birleşik Krallık Yüksek Mahkemesi, IPCO (Nigeria) Ltd v Nigerian National Petroleum Corporation \[2017] UKSC 16, 01.03.2017
+78657	4	KUNYE	7	İngiltere ve Galler Yüksek Mahkemesi (Ticaret Mahkemesi), Emirates Trading Agency LLC v Prime Mineral Exports Private Ltd \[2014] EWHC 2104 (Comm), 01.07.2014
+=== yapi
+kod: tahkim
+KONU: 166  KUNYE: 6536  ALT: 120  GOVDE: 0
+metinsiz künye: 0  konu notu: 0  tekrar (tekrar_sira > 0): 2753
+dosya: 476  bayt: 16884689  en büyük dosya: 45784
+tür: aym=19  bam=1852  danistay=65  uyusmazlik=6  yabanci=60  yargitay=4534
+bayrak: mahkeme_cikarim=6
+KVKK maskesi (ek/maske.tsv): 164 değişiklik, 113 kayıt

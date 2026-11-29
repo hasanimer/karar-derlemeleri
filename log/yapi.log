@@ -1,0 +1,44 @@
+yapi.py --dogrula
+sürüm 2026.11.28
+
+[TAMAM] 1. gidiş-dönüş: parça dosyalarından kurulan (sınıf, başlık, boşluksuz gövde) dizisi = ara/ (NFC, ek/<ad>.satirlar.tsv düzeltmeleri ve ek/maske.tsv maskesi uygulanmış girdi)
+    karşılaştırmadan önce girdide değiştirilen satır: 3
+    kira satır 9531: '- Yargıtay 8. HD 2017/15084 K.:' -> '#### Yargıtay 8. HD 2017/15084 K.'
+    kira satır 50469: 'A. ARABULUCULUK ŞARTI SAĞLANMIŞ OLMAZ' -> '### A. ARABULUCULUK ŞARTI SAĞLANMIŞ OLMAZ'
+    kira satır 50503: 'B. ARABULUCULUK ŞARTI SAĞLANMIŞ OLUR' -> '### B. ARABULUCULUK ŞARTI SAĞLANMIŞ OLUR'
+    KVKK maskesi (ek/maske.tsv): 3514 satır, uygulanan değişiklik 5164, kayıt 3554; derleme başına: borclar-genel=7 (7 kayıt)  kira=225 (155 kayıt)  adi-ortaklik=36 (32 kayıt)  arsa-payi=329 (240 kayıt)  fidic=3 (2 kayıt)  tapu-tescil=1 (1 kayıt)  kadastro=4 (4 kayıt)  kamulastirma=1 (1 kayıt)  kat-mulkiyeti=63 (50 kayıt)  el-atma=313 (215 kayıt)  ecrimisil=82 (63 kayıt)  ortakligin-giderilmesi=204 (142 kayıt)  sinirli-ayni-haklar=307 (218 kayıt)  bosanma=77 (58 kayıt)  mal-rejimi=212 (150 kayıt)  miras=434 (290 kayıt)  nafaka=92 (68 kayıt)  itiraz=159 (117 kayıt)  sikayet=259 (182 kayıt)  menfi-tespit=371 (244 kayıt)  istihkak=235 (150 kayıt)  tasarrufun-iptali=776 (551 kayıt)  malpraktis=355 (207 kayıt)  is-hukuku=1 (1 kayıt)  ispat=341 (222 kayıt)  tanima-tenfiz=93 (65 kayıt)  arabuluculuk-c1=2 (1 kayıt)  arabuluculuk-c2=15 (3 kayıt)  arabuluculuk-c3=2 (1 kayıt)  arabuluculuk-c4=1 (1 kayıt)  tahkim=164 (113 kayıt)
+    KONU 2498  KUNYE 173163  ALT 342  GOVDE 39  boşluksuz karakter 250772827
+[TAMAM] 2/6. boyut ve ad sınırları (md/ dosya <= 49.500 bayt, gövde satırı <= 1.300, dizin/veri <= 45 MB, adlar [a-z0-9._-], yol <= 200, dizin <= 150 girdi)
+    parça dosyası 9174  toplam 322701732 bayt  ortanca 39285  en büyük 47910  en küçük 1111  en uzun gövde satırı 1200  en uzun yol 177  en kalabalık dizin 116
+[TAMAM] 3/4/5. konular.tsv yolları var; dizin/kararlar satırları dosyadaki '## künye' satırını gösteriyor; TSV = JSONL = karar_sayisi; kimlikler tekil; JSONL şeması
+    kayıt 173163  (karar 173163, konu notu 0)  tekil kimlik 173163  boş başlık (yol boş) 5
+[TAMAM] 7. kılavuz ve dizin boyutları (AGENTS.md <= 6.500, dizin/derlemeler.md <= 30.000, 00-icindekiler*.md <= 48.000, llms.txt <= 2.000, TALIMAT.txt <= 1.400 karakter, ornek.jsonl < 400.000)
+    AGENTS.md 6483 bayt  dizin/derlemeler.md 25365 bayt  llms.txt 1309 bayt  veri/ornek.jsonl 382376 bayt  TALIMAT.txt 1258 karakter  README.md 21460 bayt  en büyük 00-icindekiler 24972 bayt
+[HATA] 8. iki üretim bayt bayt aynı (ayrı süreç, farklı PYTHONHASHSEED; sha256) (21 hata)
+    karşılaştırılan dosya 9341, farklı 23
+[TAMAM] 9. KVKK maskesi: ek/maske.tsv'nin her satırı o es değerli bir kayıtta bulundu; maskelenen dizgi o kayıtların md/ bloğunda ve JSONL metninde yok
+    maskeli es değerli kayıt 3554  (değişiklik sayıları 1. denetimin altında)
+
+HATALAR:
+8 iki üretim arasında fark: veri/bedesten/PROGRESS.md
+8 iki üretim arasında fark: veri/bedesten/README.md
+8 iki üretim arasında fark: veri/bedesten/dogrulanmis.jsonl
+8 iki üretim arasında fark: veri/bedesten/eslesmeler/parti-01.jsonl
+8 iki üretim arasında fark: veri/bedesten/eslesmeler/parti-02.jsonl
+8 iki üretim arasında fark: veri/bedesten/eslesmeler/parti-03.jsonl
+8 iki üretim arasında fark: veri/bedesten/eslesmeler/parti-04.jsonl
+8 iki üretim arasında fark: veri/bedesten/eslesmeler/parti-05.jsonl
+8 iki üretim arasında fark: veri/bedesten/eslesmeler/parti-06.jsonl
+8 iki üretim arasında fark: veri/bedesten/eslesmeler/parti-07.jsonl
+8 iki üretim arasında fark: veri/bedesten/eslesmeler/parti-08.jsonl
+8 iki üretim arasında fark: veri/bedesten/eslesmeler/parti-09.jsonl
+8 iki üretim arasında fark: veri/bedesten/ilerleme.json
+8 iki üretim arasında fark: veri/bedesten/ornekler/parti-01.md
+8 iki üretim arasında fark: veri/bedesten/ornekler/parti-02.md
+8 iki üretim arasında fark: veri/bedesten/ornekler/parti-03.md
+8 iki üretim arasında fark: veri/bedesten/ornekler/parti-04.md
+8 iki üretim arasında fark: veri/bedesten/ornekler/parti-05.md
+8 iki üretim arasında fark: veri/bedesten/ornekler/parti-06.md
+8 iki üretim arasında fark: veri/bedesten/ornekler/parti-07.md
+8 ... toplam 23 farklı dosya
+Sonuç: 21 HATA

@@ -1,0 +1,49 @@
+Dosya        : Dava_Sarti_Arabuluculuk_Emsal_Kararlar_Cilt_4.pdf
+Sayfa        : 72 (incelenen: 3–72) | Üretici: LibreOffice 24.2 | Başlık: -
+Metin        : sayfa başına ortanca 3232 karakter; yalnız görselden oluşan sayfa: 0/70
+Yer imi      : 13 (ilki s. 3: TÜKETİCİ UYUŞMAZLIKLARINDA DAVA ŞARTI ARABULUCULUK)
+İçindekiler  : bulunamadı
+Üst/altbilgi (atılacak): 'Sayfa # / #'×70
+Gövde stili  : 11.5
+Başlık adayları (stil → düzey | satır sayısı | ilk örnek):
+      16b → 1 [yer imi] |      2 | s.3: TÜKETİCİ UYUŞMAZLIKLARINDA DAVA ŞARTI
+      13b → 2 [yer imi] |     14 | s.3: I. GENEL ESASLAR
+    11.5b → 3 |     97 | s.3: Yargıtay 3. HD 2026/2099 K.:
+Paragraf     : satır sonu boşluk %0, sağ kenara dayanan %90 → kip: margin
+Örneklem (15 sayfa): 0 görsel, 0 tablo
+Uyarılar     : yok
+Sonuç        : UYGUN
+=== convert (start-page 3  )
+Yazıldı      : md/Dava_Sarti_Arabuluculuk_Emsal_Kararlar_Cilt_4/Dava_Sarti_Arabuluculuk_Emsal_Kararlar_Cilt_4.md (0.2 MB)
+Sayfa aralığı: 3–72
+Başlıklar    : h1: 1, h2: 12, h3: 97 | paragraf: 251 | liste maddesi: 0 | aralıktaki yer imi: 13
+Başlık eşlemi: {'16b': 1, '13b': 2, '11.5b': 3} | paragraf kipi: margin
+Atılan satır : üst/altbilgi 70, --drop 0, içindekiler 0, döndürülmüş 0
+  üst/altbilgi: 'Sayfa # / #'×70
+=== verify
+Karşılaştırma motoru: pdftotext -raw | sayfa 3–72
+Karakter (boşluksuz) : PDF 187896 | MD 187896
+Bilerek atılan, karşılaştırma dışı: üst/altbilgi 70 satır / 693 karakter
+  üst/altbilgi: 'Sayfa # / #'×70
+PDF'te olup MD'de olmayan : 0 yer, 0 karakter
+MD'de olup PDF'te olmayan : 0 yer, 0 karakter
+Tek karakter farkı        : 0
+Sonuç: TAM EŞLEŞME — fark oranı %0.0000
+Not: bu denetim metnin eksiksizliğini ölçer; paragraf sınırlarını, başlık düzeylerini, sözcük arası boşlukları ve bilerek atılan satırların doğru seçilip seçilmediğini ölçmez.
+=== exit 0
+=== yapi satirlar
+# ek/<ad>.satirlar.tsv ile sınıflandırmadan önce değiştirilen kaynak satırları
+# satır	kaynakta	yerine
+(yok)
+=== yapi basliklar
+# kural 0 (ek/<ad>.basliklar.tsv), 6 (rakamsız BÜYÜK HARF -> KONU) ve 7 (hiçbir kalıba uymayan) kararları
+# satır	düzey	sınıf	kural	metin
+(yok)
+=== yapi
+kod: arabuluculuk-c4
+KONU: 13  KUNYE: 97  ALT: 0  GOVDE: 0
+metinsiz künye: 1  konu notu: 0  tekrar (tekrar_sira > 0): 1
+dosya: 13  bayt: 245665  en büyük dosya: 45680
+tür: aym=2  bam=22  yargitay=73
+bayrak: (yok)
+KVKK maskesi (ek/maske.tsv): 1 değişiklik, 1 kayıt

@@ -1,0 +1,52 @@
+Dosya        : Istihkak_Emsal_Kararlar.pdf
+Sayfa        : 1861 (incelenen: 4–1861) | Üretici: LibreOffice 24.2 | Başlık: İstihkak Davaları Emsal Kararlar
+Metin        : sayfa başına ortanca 2824 karakter; yalnız görselden oluşan sayfa: 0/1858
+Yer imi      : 46 (ilki s. 4: §1. GENEL HÜKÜMLER)
+İçindekiler  : bulunamadı
+Üst/altbilgi (atılacak): 'Sayfa # / #'×1858
+Gövde stili  : 11.5
+Başlık adayları (stil → düzey | satır sayısı | ilk örnek):
+      16b → 1 [yer imi] |      9 | s.4: §1. GENEL HÜKÜMLER
+      13b → 2 [yer imi] |     44 | s.4: I. İSTİHKAK DAVASININ NİTELİĞİ VE TÜRLERİ
+    11.5b → 3 |   3194 | s.4: AYM 30.03.2023 tarihli, 2019/5680 Başvuru No.:
+Paragraf     : satır sonu boşluk %77, sağ kenara dayanan %77 → kip: space
+Örneklem (15 sayfa): 0 görsel, 0 tablo
+Uyarılar     : yok
+Sonuç        : UYGUN
+=== convert (start-page 4 )
+Yazıldı      : ara/Istihkak_Emsal_Kararlar/Istihkak_Emsal_Kararlar.md (5.8 MB)
+Sayfa aralığı: 4–1861
+Başlıklar    : h1: 8, h2: 38, h3: 3194 | paragraf: 15944 | liste maddesi: 0 | aralıktaki yer imi: 46
+Başlık eşlemi: {'16b': 1, '13b': 2, '11.5b': 3} | paragraf kipi: space
+Atılan satır : üst/altbilgi 1858, --drop 0, içindekiler 0, döndürülmüş 0
+  üst/altbilgi: 'Sayfa # / #'×1858
+Not          : dosya 2 MB'ı aşıyor; --split-level ile bölümlere ayırmayı düşün
+=== verify
+Karşılaştırma motoru: pdftotext -raw | sayfa 4–1861
+Karakter (boşluksuz) : PDF 4648643 | MD 4648641
+Bilerek atılan, karşılaştırma dışı: üst/altbilgi 1858 satır / 24914 karakter
+  üst/altbilgi: 'Sayfa # / #'×1858
+PDF'te olup MD'de olmayan : 2 yer, 2 karakter
+MD'de olup PDF'te olmayan : 0 yer, 0 karakter
+Tek karakter farkı        : 0
+  EKSİK [1] …LACAKLILARDANMALKAÇIRMAKİÇİNDA▶-
+  EKSİK [1] …LACAKLILARDANMALKAÇIRMAKİÇİNDA▶-
+Sonuç: KABUL EDİLEBİLİR (her farkı oku ve açıkla) — fark oranı %0.0000
+Not: bu denetim metnin eksiksizliğini ölçer; paragraf sınırlarını, başlık düzeylerini, sözcük arası boşlukları ve bilerek atılan satırların doğru seçilip seçilmediğini ölçmez.
+=== exit 0
+=== yapi satirlar
+# ek/<ad>.satirlar.tsv ile sınıflandırmadan önce değiştirilen kaynak satırları
+# satır	kaynakta	yerine
+(yok)
+=== yapi basliklar
+# kural 0 (ek/<ad>.basliklar.tsv), 6 (rakamsız BÜYÜK HARF -> KONU) ve 7 (hiçbir kalıba uymayan) kararları
+# satır	düzey	sınıf	kural	metin
+(yok)
+=== yapi
+kod: istihkak
+KONU: 46  KUNYE: 3194  ALT: 0  GOVDE: 0
+metinsiz künye: 0  konu notu: 0  tekrar (tekrar_sira > 0): 705
+dosya: 162  bayt: 6005141  en büyük dosya: 46953
+tür: aym=16  bam=167  danistay=31  uyusmazlik=1  yargitay=2979
+bayrak: (yok)
+KVKK maskesi (ek/maske.tsv): 235 değişiklik, 150 kayıt

@@ -1,0 +1,87 @@
+---
+derleme: "Tahkime İlişkin Emsal Kararlar"
+kod: tahkim
+surum: "V3"
+derleyen: "Av. Hakan Dimdik (x.com/hakandimdik)"
+konu:
+  - "§1. TAHKİM SÖZLEŞMESİ"
+  - "II. YAZILI ŞEKİL ŞARTI (HMK m. 412, MTK m. 4)"
+  - "A. TÜRK MAHKEME KARARLARI"
+bolum: "01-02-01"
+parca: "13/13"
+sira: "210-214"
+karar_sayisi: 5
+onceki: "tahkim.01-02-01.012.md"
+kaynak_pdf: "https://drive.google.com/file/d/10GP9NTdKF6QKnFl1o1VBSQwsADBhtday/view"
+uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."
+---
+
+# A. TÜRK MAHKEME KARARLARI
+
+> Av. Hakan Dimdik, "Tahkime İlişkin Emsal Kararlar" › §1. TAHKİM SÖZLEŞMESİ › II. YAZILI ŞEKİL ŞARTI (HMK m. 412, MTK m. 4) › A. TÜRK MAHKEME KARARLARI · parça 13/13 · sıra 210-214. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+
+## İstanbul BAM 12. HD 2020/184 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/569654100)
+
+İLK DERECE MAHKEMESİ KARARI : Mahkemece, ''2'' nolu davalı ...'nın tahkim itirazının incelendiğini, ''2'' nolu davalı ...'nın tahkim itirazının süresinde ve yerinde olduğu gerekçesiyle kabulü ile; HMK 116/2 maddesi gereğince bu davalıya yönelik davanın usulden reddine, davalı ... yönünden dosyanın tefriki ile mahkemede ayrı bir esasa alınmasına, yargılamaya bu esas üzerinden devam edilmesine karar verilmiştir.
+
+…
+
+AŞ arasında imzalanmıştır. Protokolde ;" iş bu protokolün ... AŞ ile ile ... arasında akdedilmiş bulunan 30.5.2016 tarihli 28600 sözleşme numaralı satış sözleşmesi esas alınarak akdedilmiştir.Finansmana uygun olarak ve ...'un talebi üzerine 215.000-euro'nun talebi üzerine ekipmanın finansörü ... olacaktır. 215.000-euro tutarındaki ticari fatura ... adına kesilecektir.Ödeme koşulları 30.5.2016 tarihli sözleşmede kararlaştırılan şekilde olacaktır.Tüm diğer koşullar 30.5.2016 tarihli sözleşmedeki gibi olacaktır. Alıcı iş bu vesile ile teklifte yazılı bulunan hüküm ve şartları kabul ve taahhüt eder ve burada ve eklerde belirtilen hüküm ve koşullarla bağlı olmayı kabul eder"denilmiştir. Buna göre satıcı ,alıcı ve finansal kiralama şirketi 30.5.2016 tarihli satış sözleşmesi hükümlerinin uygulanmasını kabul etmiş bulunmaktadır. Davacı vekilinin finansal kiralayanın tahkim anlaşmasına taraf olmadığı iddialarının bu protokl nedeniyle dayanağı bulunmamaktadır.Üçlü protokolde ilişkinin her üç yanı tahkim şartını kabul etmiştir.
+Davacının yetkili kişilerce imzalanmadığı itirazı ise tahkim şartı 30.5.2016 tarihli sözleşmede öngörüldüğünden 27.6.2016 tarihli sözleşmede şirket yetkilisinin imzası olmadığına yönelik itirazlar sonuca etkili görülmemiştir. 6361 sayılı kanunun 18 maddesinde; finansal kiralama sözleşmesi; kiralayanın, kiracının talebi ve seçimi üzerine üçüncü bir kişiden veya bizzat kiracıdan satın aldığı veya başka suretle temin ettiği veya daha önce mülkiyetine geçirmiş bulunduğu bir malın zilyetliğini, her türlü faydayı sağlamak üzere kira bedeli karşılığında, kiracıya bırakmasını öngören sözleşmedir. "olarak tanımlanmıştır. Buna göre ; davacının satıcı ile satış sözleşmesi akdetmesinde yasal bir engel bulunmayıp ,finansal kiralayanın bizzat kiracıdan mülkiyeti iktisap edebilmesi mümkün olduğundan finansörü olduğu ekipmanın mülkiyetini davacı ile akdedilen finansal kiralama sözleşmesine göre iktisap etmiş olacağından ;davacı vekilinin alıcı finansal kiralama şirketi ile satıcı davalı arasında tahkim şartı bulunmadığı itirazları dinlenebilir görülmemiştir. Gerek HMK ,gerekse Milletlerarası Tahkim Kanunu tahkim yeri Türkiye bulunan uyuşmazlıklarda uygulanmaktadır.
+
+Geçerli bir tahkim şartı bulunup bulunmadığı hususunda Türkiye'nin taraf olduğu Newyork Sözleşmesi hükümlerine bakılmalıdır. Tarafların sözleşme veya sözleşme dışı bir hukuki ilişkiden doğmuş veya doğabilecek uyuşmazlıkların tamamının veya bir kısmının çözümünü hakem veya hakem kuruluna bırakılması hususunda yaptıkları anlaşmalar tahkim sözleşmesi olarak adlandırılmakta olup yalnızca iki tarafın iradeleriyle tasarrufta bulunabilecekleri konularda tahkim sözleşmesi yapılabilir. İster bağımsız bir tahkim sözleşmesi şeklinde isterse bir tahkim şartı şaklinde yapılsın tahkim sözleşmesinin geçerliliği için aranan temel unsurlar geçerli bir tahkim iradesinin varlığı ve yazılı şekil şartıdır. Tahkim sözleşmesinin tabi olduğu şekil 1958 tarihli New York Sözleşmesi'nin 2. maddesinde düzenlenmiştir.
+Buna göre geçerli tahkim şartından bahsedebilmek için taraflarca imzalanmış yazılı bir anlaşma, karşılıklı mektup teatisi veya telgraf aranmaktadır.Sözleşme uyarınca davacı tarafından satın alınmış bulunan emtianın ayıplı olduğundan bahisle emtianın ayıp nedeniyle iadesi ve zararlarının tazmini talebinin belirli bir uyuşmazlığa ilişkin olması ,özel hukuk uyuşmazlığı niteliğinde olması nedeniyle tahkim şartının geçerli bir tahkim şartı uyarınca uyuşmazlığın ICC tahkimde çözümü gerekmektedir. Öte yandan davacı taraf İktisadi Müesseselerde Mecburi Türkçe Kullanılması Hakkında 805 sayılı Yasanın 1.maddesine dayanmakta, yabancı dilde yapılan tahkim sözleşmesinin hükümsüz olduğunu savunmaktadır. 805 sayılı Yasanın 1.maddesine göre "Türk tabiiyetindeki her nevi şirket ve müesseseler, Türkiye dahilindeki her nevi muamele, mukavele, muhabere, hesap ve defterlerini Türkçe tutmağa mecburdurlar". Anılan Yasanın 2.maddesine göre ise bu zorunluluk, yabancı şirket ve müesseseler için, Türk müesseseleri ile Türkiye uyruğunda olan kişiler ile muhabere, muamele ve temaslarına ve devlet kurumlarına ibraz zorunluluğunda bulundukları evrak ve defterlerine hasredilmiştir.
+
+Somut olaya döndüğümüzde, tahkim şartını içeren sözleşmenin bir tarafının yabancı şirket olması nedeniyle 805 sayılı yasanın 1.maddesinin uygulama olanağının bulunmadığı kanaatine varıldığından, davacının bu konudaki istinaf nedenleri yerinde olmadığı gibi ,ilk derece yargılamasında ileri sürülmeyen bu hususa yönelik istinaf nedeni yerinde değildir. O halde ilk derece mahkemesince, yasal sürede yapılan tahkim ilk itirazlarının kabulü ile davanın usulden reddi yönünde verilen kararda sonucu itibariyle isabetsizlik görülmemiş ise de gerekçeli kararın gerekçesi itibariyle hükmün HMK 353/b-2 kapsamında kaldığı yargılamada eksiklik bulunmamakla beraber kanunun olaya uygulanmasında hata edilipte yeniden yargılama yapılmasına ihtiyaç duyulmadığı takdirde veya kararın gerekçesinde hata edilmiş ise düzelterek yeniden esas hakkında hüküm verilmesi zorunlu olduğundan hükmün gerekçesi yeniden yazıldığından hükmün kaldırılarak tahkim ilk itirazının kabulü ile davanın usulden reddine karar vermek gerekmiştir.
+
+HÜKÜM : Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun KABULÜNE, İstanbul 16. Asliye Ticaret Mahkemesi'nin 2018/507 Esas-2019/273 Karar sayılı ve 04/04/2019 tarihli kararının, HMK.'nun 353(1)b-2 maddesi gereği KALDIRILMASINA; "2'' nolu davalı ... & ...'nın tahkim itirazının kabulü ile; HMK 116-(1) b maddesi gereğince bu davalıya yönelik davanın usulden REDDİNE …
+
+## İstanbul BAM 5. HD 2019/917 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/499848600)
+
+Bununla birlikte asliye mahkemelerinden sayılan ticaret mahkemelerinin görev alanına 6545 sayılı Yasa ile değişik 5235 sayılı yasanın 5/4 maddesi ile ekleme yapılmıştır. İş bu 5/4.madde "12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri yasanına ve 21/6/2001 tarihli ve 4686 sayılı Milletlerarası Tahkim yasasına göre yapılan tahkim yargılamasında; tahkim şartına ilişkin itirazlara, iptal davalarına, hakemlerin seçimi ve reddine yönelik davalar ile yabancı hakem kararlarının tanıma ve tenfizine yönelik davalara, ilişkin tüm yargılama safhaları, bir başkan ve iki üye ile toplanacak heyetçe yürütülür ve sonuçlandırılır..." hükmünü içermektedir.Böylelikle 5235 sayılı yasanın 5/4 maddesi ile MÖHUK 51 kapsamına göre görevli ve yetkili mahkemenin İstanbul Anadolu 9. Asliye Ticaret Mahkemesi olduğu anlaşıldığından, ilgili mahkemece yargılamaya devam edilmesi gerekirken, yazılı şekilde karar verildiğinden, davalı ... Sistemleri İnş.San. ve Tic.Ltd.Şti. Adına ...'nun istinaf itirazının kabulüne dair aşağıdaki şekilde karar verilmiştir.
+
+…
+
+2-6100 sayılı HMK 353/1-a-3. maddesi uyarınca İstanbul 9. Asliye Ticaret Mahkemesinin 07/09/2017 tarih ve 2017/898-688 sayılı görevsizlik kararının KALDIRILMASINA …
+
+## İstanbul BAM 13. HD 2019/748 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/500325700)
+
+DELİLLERİN DEĞERLENDİRİLMESİ: HMK'nın 355. maddesine göre istinaf incelemesi; istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırılık görüldüğü takdirde ise resen gözetilmek suretiyle yapılmıştır.Talep, doğalgaz alım satımına yönelik sözleşme hükümlerine aykırı fatura düzenlendiği iddiasıyla, sözleşme uyarınca verilen teminat mektuplarının nakde çevrilmesinin önlenmesi yönünde verilen ihtiyati tedbir kararına itiraza ilişkindir. İlk derece mahkemesince talep uygun görülerek kabul edilmiş, ancak itiraz üzerine yukarıda açıklanan gerekçelerle ihtiyati tedbir kararına itirazın reddine karar verilmiştir.
+Dosya kapsamında mevcut belgelerden, 11.12.2018 tarihli ihtiyati tedbir kararının yasal sürede uygulandığı, ihtiyati tedbir talep eden tarafın sözleşmenin 16.maddesi hükmüne dayanarak 21.12.2018 tarihinde ...’da tahkim davası açtığı, akabinde karşı tarafın 26.12.2018 tarihinde ihtiyati tedbir kararına itiraz ettiği anlaşılmaktadır.Bu durumda HMK 390. ve 414/5,422,426 maddeleri hükümleri dikkate alınarak ihtiyati tedbir kararına itirazın, tahkim davasında hakem kurulunca değerlendirilmesi için dosyanın ...’a gönderilmesi gerekirken, yazılı şekilde karar verilmesi doğru görülmemiş, açıklanan bu gerekçelerle ihtiyati tedbire itiraz eden vekilinin istinaf nedenleri incelenmeksizin ek kararın kaldırılmasına ve itiraz karara bağlanmak üzere tahkim kuruluna gönderilmesi yönünde karar verilmek üzere dosyanın mahkemesine gönderilmesi gerektiği kanaatine varılarak aşağıdaki hüküm kurulmuştur.
+
+HÜKÜM : Yukarıda açıklanan nedenlerle; 1-İstanbul Anadolu 7. Asliye Ticaret Mahkemesi'nin 07/02/2019 tarih ve 2018/9276 D.iş 2018/9276 Karar sayılı ek kararının HMK 353/1-a3 maddesi uyarınca KALDIRILMASINA …
+
+## İstanbul BAM 14. HD 2018/129 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/393926900)
+
+Davalı vekili, çarterpartinin ve gerekse tahkim yargılamasının tarafı dava dışı ... olup, davanın tahkim yargılamasının tarafı olmayan şirket tarafından açıldığını, bu nedenle davacının aktif husumet ehliyetinin bulunmadığını, kabul anlamına gelmemek kaydıyla tahkim yargılamasına konu çarter partide tahkim şartına yer verilmiş ise de, sözleşmeyi paraflayan ... olup, bu kişinin müvekkili şirket adına tahkim sözleşmesini imza etmek konusunda özel yetkisinin bulunmadığını, bu bakımdan geçerli bir tahkim sözleşmesinden bahsedilemeyeceğini, kaldı ki garantör konumundaki müvekkili yönünden tahkim şartının bağlayıcılığının bulunmadığını, davanın maktu harç yatırılarak açıldığını, oysaki davanın nisbi harca tabi olduğunu, tenfize konu hakem kararının müvekkili şirkete tebliğ edilmediğini, savunma ve kanun yolu hakkının kısıtlandığını, geçerli olmayan tahkim sözleşmesi çerçevesinde ve yalnızca garantör sıfatı bulunan müvekkili şirket hakkında hakem kararının tenfizinin kamu düzenine aykırı olduğunu belirterek davanın reddine karar verilmesini istemiştir.
+
+…
+
+İlk derece mahkemesince yapılan yargılama ve toplanan deliler sonucunda; davayı açan ....Ltd Şti'nin hakem kararının tarafı olmadığı nedeni ile davanın husumet yokluğundan reddi talep edildikten sonra davacı vekili tarafından davanın sehven bu şirket adına açıldığı beyan edilerek HMK 124.maddesi gereğince tarafı değişikliği talebinde bulunulmuş olup, her iki yanca dosyaya sunulan vekaletnamelerden Marshall Adalarında kurulu ... şirketi ile ticaret merkezi İstanbul'da bulunan ....Ltd Şti'nin iki ayrı şirket olduğu, ancak ikisinin de .... isimli kişi tarafından temsil edildiği ve ... logosunun Türkiye'de kurulu şirket adına tescilli olduğu, hakem kararında da "İstanbul" ibaresinin yer aldığı nedeni ile tenfiz davasının sehven ....
+
+…
+
+Davacı vekilinin istinaf dilekçesine karşı beyanlarında özetle; tenfiz şartlarının somut olayda gerçekleştiğini, davalının itirazlarının karşılandığını, istinaf sebeplerinin yerinde olmadığını belirterek istinaf başvurusunun reddine karar verilmesini istemiştir.
+
+…
+
+Taraflar arasında imzalanan sözleşmede tahkim yeri olarak Londra’nın gösterildiği ve İngiliz Kanunlarının geçerli olacağı belirtildikten sonra ayrıca Gencon 94 formunda gemi kiralama sözleşmesinin geçerli olacağı öngörülmüştür. Gencon 94 formu, II. Bölüm 19 (a) maddesinde ise; “Bu gemi kiralama sözleşmesi, İngiliz kanunlarına tabidir ve ona göre yorumlanacaktır ve bu gemi kiralama sözleşmesinden kaynaklanan tüm ihtilaflar, 1950 ve 1979 Tahkim Kanunları ve o an için geçerli olan yasal tadiller ya da yeniden yapılan kanunlara uygun olarak Londra’da tahkime götürülecektir. Taraflar tek bir hakem üzerinde anlaşmaya varmadıkça, her bir taraf tarafından birer hakem tayin edilecek ve bu şekilde tayin edilen hakemler bir üçüncü hakemi tayin edeceklerdir. Bu şekilde oluşturulan üç kişilik tahkim heyeti ya da onların ikisinin kararı kesin olacaktır. Bir taraf tarafından diğer tarafın hakeminin yazılı olarak tayin edildiğinin alınması halinde o taraf da kendi hakemini on dört gün içinde tayin edecektir. Bunu yapmaması durumunda tayin edilmiş olan tek hakemin kararı kesin olacaktır.” denilmiştir.
+Buna göre, davacı tarafça hakem belirlenmiş ve fakat hakem seçimi için haberdar edilen davalının hakem tayin etmediği görülmüştür. Öte yandan “kararı vermiş bulunan hakem veya hakemlerin “tarafsızlığı” hakkında şüphe yaratacak unsurların bulunması genel ahlaka ve kamu düzenine aykırılık sebebiyle hakem kararının tenfizini engelleyebilir (Prof. Dr. Ergin Nomer, Prof. Dr. Cemal Şanlı, Devletler Hususi Hukuku, Beta, 18. Baskı, sh.524, 525). Bu bağlamda, tenfize konu hakem kararının tek hakemle sonuca bağlanmasında aykırılık olmadığı gibi dava konusu uyuşmazlıkta hakemin tarafsızlık ve bağımsızlığını ortadan kaldıracak somut herhangi delil ortaya konulmamıştır.
+
+…
+
+HMK 353/1.b.1.maddesi uyarınca, istinaf başvurusunun esastan reddine …
+
+## Ankara BAM 22. HD 2017/978 K.
+
+4686 sayılı Milletlerarası Tahkim Kanununun 4. Maddesinde “-Tahkim anlaşması, tarafların, sözleşmeden kaynaklansın veya kaynaklanmasın aralarında mevcut bir hukukî ilişkiden doğmuş veya doğabilecek uyuşmazlıkların tümünün veya bazılarının tahkim yoluyla çözülmesi konusunda yaptıkları anlaşmadır. Tahkim anlaşması, asıl sözleşmeye ko tahkim şartı veya ayrı bir sözleşme ile yapılabilir. Tahkim anlaşması yazılı şekilde yapılır. Yazılı şekil şartının yerine getirilmiş sayılması için, tahkim anlaşmasının taraflarca imzalanmış yazılı bir belgeye veya taraflar arasında teati edilen mektup, telgraf, teleks, faks gibi bir iletişim aracına veya elektronik ortama geçirilmiş olması ya da dava dilekçesinde yazılı bir tahkim anlaşmasının varlığının iddia edilmesine davalının verdiği cevap dilekçesinde itiraz edilmemiş olması gerekir. Asıl sözleşmenin bir parçası hâline getirilmek amacıyla tahkim şartı içeren bir belgeye yollama yapılması hâlinde de geçerli bir tahkim anlaşması yapılmış sayılır. Tahkim anlaşması, tarafların tahkim anlaşmasına uygulanmak üzere seçtiği hukuka veya böyle bir hukuk seçimi yoksa Türk hukukuna uygun olduğu takdirde geçerlidir.
+Tahkim anlaşmasına karşı, asıl sözleşmenin geçerli olmadığı veya tahkim anlaşmasının henüz doğmamış olan bir uyuşmazlığa ilişkin olduğu itirazında bulunulamaz.” Şeklinde düzenlenmiştir. Aynı kanunun 5. Maddesinde – Tahkim anlaşmasının konusunu oluşturan bir uyuşmazlıkta dava mahkemede açılmışsa; karşı taraf, tahkim itirazında bulunabilir. Tahkim itirazının ileri sürülmesi ve tahkim anlaşmasının geçerliliğine ilişkin uyuşmazlıkların çözülmesi, Hukuk Usulü Muhakemeleri Kanununun ilk itirazlara ilişkin hükümlerine tâbidir. Tahkim itirazının kabulü halinde, mahkeme davayı usulden reddeder. Yine 4686 sayılı Milletlerarası Tahkim kanunun 7/H. Maddesinde “ Hakem veya hakem kurulu, tahkim anlaşmasının mevcut veya geçerli olup olmadığına ilişkin itirazlar da dahil olmak üzere, kendi yetkisi hakkında karar verebilir. Bu karar verilirken, bir sözleşmede yer alan tahkim şartı, sözleşmenin diğer hükümlerinden bağımsız olarak değerlendirilir.
+Hakem veya hakem kurulunun asıl sözleşmenin hükümsüzlüğüne karar vermesi, kendiliğinden tahkim anlaşmasının hükümsüzlüğü sonucunu doğurmaz.” Denilmiştir Dosya kapsamına göre davalının HMK ' nun 117. maddesi gereğince yasal süresi içerisinde sözleşmede belirtilen tahkim şartı uyarınca tahkim itirazında bulunduğu, taraflar arasında tanzim edilen sözleşmenin 8. maddesinde, anlaşmazlıkların 4686 sayılı Milletlerarası Tahkim Kanunu hükümlerine göre çözümleneceğinin belirtildiği, tahkim sözleşmesinin sözleşmede yer alan diğer hükümlerden bağımsız olarak değerlendirilmesi gerektiği, tahkim sözleşmesinin tarafları bağlayacağı nitelikte bulunduğu, davalının da HMK' nun 116-1-b ve 117. maddeleri gereğince süresinde ve usulüne uygun olarak tahkim itirazında bulunduğu mahkemece verilen tahkim itirazının kabulü ile 4686 sayılı yasanın 5/1 maddesi uyarınca davanın usulden reddine dair verilen kararında usul ve esas yönünden yasaya aykırı bir yön bulunmamasına göre davacı vekilinin istinaf başvurusunun HMK.nun 3531-b1 maddesi gereğince esastan reddine karar vermek gerekmiştir.

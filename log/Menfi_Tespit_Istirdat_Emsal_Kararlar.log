@@ -1,0 +1,50 @@
+Dosya        : Menfi_Tespit_Istirdat_Emsal_Kararlar.pdf
+Sayfa        : 10208 (incelenen: 5–10208) | Üretici: LibreOffice 24.2 | Başlık: Menfi Tespit, İstirdat ve Borçtan Kurtulma Davalarına İlişkin Emsal Kararlar
+Metin        : sayfa başına ortanca 3167 karakter; yalnız görselden oluşan sayfa: 0/10204
+Yer imi      : 78 (ilki s. 5: §1. MENFİ TESPİT DAVASI (İİK m. 72))
+İçindekiler  : bulunamadı
+Üst/altbilgi (atılacak): 'Sayfa # / #'×10204
+Gövde stili  : 11.5
+Başlık adayları (stil → düzey | satır sayısı | ilk örnek):
+      16b → 1 [yer imi] |     12 | s.5: §1. MENFİ TESPİT DAVASI (İİK m. 72)
+      13b → 2 [yer imi] |     92 | s.5: I. DAVANIN NİTELİĞİ VE HUKUKİ YARAR
+    11.5b → 3 |  13526 | s.5: AYM 11.12.2025 tarihli, 2025/198 E., 2025/255 K.:
+Paragraf     : satır sonu boşluk %84, sağ kenara dayanan %84 → kip: space
+Örneklem (15 sayfa): 0 görsel, 0 tablo
+Uyarılar     : yok
+Sonuç        : UYGUN
+=== convert (start-page 5 --split-level 2 )
+Yazıldı      : md/Menfi_Tespit_Istirdat_Emsal_Kararlar/Menfi_Tespit_Istirdat_Emsal_Kararlar.md (35.6 MB)
+Sayfa aralığı: 5–10208
+Başlıklar    : h1: 10, h2: 68, h3: 13526 | paragraf: 65187 | liste maddesi: 1 | aralıktaki yer imi: 78
+Başlık eşlemi: {'16b': 1, '13b': 2, '11.5b': 3} | paragraf kipi: space
+Atılan satır : üst/altbilgi 10204, --drop 0, içindekiler 0, döndürülmüş 0
+  üst/altbilgi: 'Sayfa # / #'×10204
+Bölünmüş     : 68 dosya → md/Menfi_Tespit_Istirdat_Emsal_Kararlar/bolumler
+=== verify
+Karşılaştırma motoru: pdftotext -raw | sayfa 5–10208
+Karakter (boşluksuz) : PDF 28539535 | MD 28539535
+Bilerek atılan, karşılaştırma dışı: üst/altbilgi 10204 satır / 152174 karakter
+  üst/altbilgi: 'Sayfa # / #'×10204
+PDF'te olup MD'de olmayan : 0 yer, 0 karakter
+MD'de olup PDF'te olmayan : 0 yer, 0 karakter
+Tek karakter farkı        : 0
+Sonuç: TAM EŞLEŞME — fark oranı %0.0000
+Not: bu denetim metnin eksiksizliğini ölçer; paragraf sınırlarını, başlık düzeylerini, sözcük arası boşlukları ve bilerek atılan satırların doğru seçilip seçilmediğini ölçmez.
+=== exit 0
+=== yapi satirlar
+# ek/<ad>.satirlar.tsv ile sınıflandırmadan önce değiştirilen kaynak satırları
+# satır	kaynakta	yerine
+(yok)
+=== yapi basliklar
+# kural 0 (ek/<ad>.basliklar.tsv), 6 (rakamsız BÜYÜK HARF -> KONU) ve 7 (hiçbir kalıba uymayan) kararları
+# satır	düzey	sınıf	kural	metin
+(yok)
+=== yapi
+kod: menfi-tespit
+KONU: 78  KUNYE: 13526  ALT: 0  GOVDE: 0
+metinsiz künye: 0  konu notu: 0  tekrar (tekrar_sira > 0): 3336
+dosya: 958  bayt: 36661082  en büyük dosya: 45489
+tür: aym=17  bam=9205  danistay=51  uyusmazlik=1  yargitay=4252
+bayrak: mahkeme_cikarim=1
+KVKK maskesi (ek/maske.tsv): 371 değişiklik, 244 kayıt

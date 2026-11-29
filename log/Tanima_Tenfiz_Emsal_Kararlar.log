@@ -1,0 +1,52 @@
+Dosya        : Tanima_Tenfiz_Emsal_Kararlar.pdf
+Sayfa        : 1863 (incelenen: 4–1863) | Üretici: LibreOffice 24.2 | Başlık: Tanıma ve Tenfiz Emsal Kararlar
+Metin        : sayfa başına ortanca 2985 karakter; yalnız görselden oluşan sayfa: 0/1860
+Yer imi      : 57 (ilki s. 4: §1. GENEL HÜKÜMLER)
+İçindekiler  : bulunamadı
+Üst/altbilgi (atılacak): 'Sayfa # / #'×1860
+Gövde stili  : 11.5
+Başlık adayları (stil → düzey | satır sayısı | ilk örnek):
+      16b → 1 [yer imi] |     11 | s.4: §1. GENEL HÜKÜMLER
+      13b → 2 [yer imi] |     59 | s.4: I. TANIMA İLE TENFİZİN FARKI: KESİN HÜKÜM ETKİSİ
+    11.5b → 3 |   2734 | s.4: AYM 17.02.2016 tarihli, 2013/2758 Başvuru No.:
+Paragraf     : satır sonu boşluk %81, sağ kenara dayanan %82 → kip: space
+Örneklem (15 sayfa): 0 görsel, 0 tablo
+Uyarılar     : yok
+Sonuç        : UYGUN
+=== convert (start-page 4 )
+Yazıldı      : ara/Tanima_Tenfiz_Emsal_Kararlar/Tanima_Tenfiz_Emsal_Kararlar.md (6.1 MB)
+Sayfa aralığı: 4–1863
+Başlıklar    : h1: 10, h2: 47, h3: 2734 | paragraf: 13323 | liste maddesi: 0 | aralıktaki yer imi: 57
+Başlık eşlemi: {'16b': 1, '13b': 2, '11.5b': 3} | paragraf kipi: space
+Atılan satır : üst/altbilgi 1860, --drop 0, içindekiler 0, döndürülmüş 0
+  üst/altbilgi: 'Sayfa # / #'×1860
+Not          : dosya 2 MB'ı aşıyor; --split-level ile bölümlere ayırmayı düşün
+=== verify
+Karşılaştırma motoru: pdftotext -raw | sayfa 4–1863
+Karakter (boşluksuz) : PDF 4899955 | MD 4899953
+Bilerek atılan, karşılaştırma dışı: üst/altbilgi 1860 satır / 24942 karakter
+  üst/altbilgi: 'Sayfa # / #'×1860
+PDF'te olup MD'de olmayan : 2 yer, 2 karakter
+MD'de olup PDF'te olmayan : 0 yer, 0 karakter
+Tek karakter farkı        : 0
+  EKSİK [1] …RAK”YABANCIMAHKEMEKARARININDOĞ▶-
+  EKSİK [1] …RAK”YABANCIMAHKEMEKARARININDOĞ▶-
+Sonuç: KABUL EDİLEBİLİR (her farkı oku ve açıkla) — fark oranı %0.0000
+Not: bu denetim metnin eksiksizliğini ölçer; paragraf sınırlarını, başlık düzeylerini, sözcük arası boşlukları ve bilerek atılan satırların doğru seçilip seçilmediğini ölçmez.
+=== exit 0
+=== yapi satirlar
+# ek/<ad>.satirlar.tsv ile sınıflandırmadan önce değiştirilen kaynak satırları
+# satır	kaynakta	yerine
+(yok)
+=== yapi basliklar
+# kural 0 (ek/<ad>.basliklar.tsv), 6 (rakamsız BÜYÜK HARF -> KONU) ve 7 (hiçbir kalıba uymayan) kararları
+# satır	düzey	sınıf	kural	metin
+(yok)
+=== yapi
+kod: tanima-tenfiz
+KONU: 57  KUNYE: 2734  ALT: 0  GOVDE: 0
+metinsiz künye: 0  konu notu: 0  tekrar (tekrar_sira > 0): 944
+dosya: 172  bayt: 6272583  en büyük dosya: 46804
+tür: aym=10  bam=593  danistay=1  yargitay=2130
+bayrak: (yok)
+KVKK maskesi (ek/maske.tsv): 93 değişiklik, 65 kayıt

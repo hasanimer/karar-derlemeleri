@@ -1,0 +1,94 @@
+---
+derleme: "Tahkime İlişkin Emsal Kararlar"
+kod: tahkim
+surum: "V3"
+derleyen: "Av. Hakan Dimdik (x.com/hakandimdik)"
+konu:
+  - "§8. İÇ TAHKİMDE İPTAL DAVASI (HMK m. 439)"
+  - "IV. KAMU DÜZENİNE AYKIRILIK"
+  - "A. TÜRK MAHKEME KARARLARI"
+bolum: "08-04-01"
+parca: "14/14"
+sira: "4687-4692"
+karar_sayisi: 6
+onceki: "tahkim.08-04-01.013.md"
+kaynak_pdf: "https://drive.google.com/file/d/10GP9NTdKF6QKnFl1o1VBSQwsADBhtday/view"
+uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."
+---
+
+# A. TÜRK MAHKEME KARARLARI
+
+> Av. Hakan Dimdik, "Tahkime İlişkin Emsal Kararlar" › §8. İÇ TAHKİMDE İPTAL DAVASI (HMK m. 439) › IV. KAMU DÜZENİNE AYKIRILIK › A. TÜRK MAHKEME KARARLARI · parça 14/14 · sıra 4687-4692. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+
+## İstanbul BAM 14. HD 2020/74 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/569485600)
+
+Yabancı hakem kararlarının Türkiye’de icra edilebilmesi, tenfiz prosedürüne tabi olduğundan, New York Sözleşmesine göre tenfiz şartlarının gerçekleşip gerçekleşmediğinin incelenmesine gelince; yabancı hakem kararlarının tenfizini engelleyen haller New York Sözleşmesinin (V). maddesinde düzenlenmiştir. Sözleşmenin (V). maddesindeki şartlardan bir kısmını tenfiz mahkemesi re’sen dikkate almak zorundadır. Diğer şartları ise tarafların iddia ve ispat etmesi gerekir. Mahkeme tarafından re’sen dikkate alınacak şartlar şunlardır: 1- Hakem kararının konusunu teşkil eden uyuşmazlığın tanıma veya tenfiz istenilen ülkenin hukukuna göre tahkim yoluyla çözümünün mümkün olmaması, 2- Hakem kararının kamu düzenine aykırı olmasıdır.
+Taraflarca iddia ve ispat edilecek tenfiz engelleri ise 1- Tahkim anlaşmasının taraflarının ehliyetsiz olması veya tahkim anlaşmasının geçersiz olması, 2- Hakkında hakem kararının tenfizi istenen tarafın hakem seçiminden veya tahkim yargılamasından usulen haberdar edilmemiş olması veya delillerini sunma imkânından mahrum edilmesi, 3- Hakem kararının, tahkim anlaşmasında yer almayan bir hususa ilişkin olması veya tahkim anlaşmasının sınırlarını aşması, 4- Hakemlerin seçimi veya hakemlerin uyguladıkları usulün, tarafların anlaşmasına, böyle bir anlaşma yok ise hakem hükmünün verildiği yer hukukuna aykırı olması, 5-Hakem kararının tabi olduğu veya verildiği yer hukuku hükümlerine göre kesinleşmemiş veya icra kabiliyeti kazanmamış veya verildiği yer mahkemesi tarafından iptal edilmiş olmasıdır (Nuray Ekşi, "Yargıtay Kararları Işığında ICC Hakem Kararlarının Türkiye’de Tanınması ve Tenfizi", 25.11.2008 tarihinde İstanbul Sanayi Ticaret Odasında yapılan ICC Tahkimine İlişkin Milletlerarası Seminer'de sunulan tebliğ, Ankara Barosu Dergisi, Yıl:67, sayı:1,Kış 2009, sh.58,59).
+5718 Sayılı Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanunun 60-63. maddelerinde yabancı hakem kararlarının tenfizi düzenlenmiştir. Buna göre, “kesinleşmiş” ve “icra kabiliyeti kazanmış” veya “taraflar için bağlayıcı olan” yabancı hakem kararlarının tenfiz şartları, New York Sözleşmesi'ne paralel olarak düzenlenmiştir.
+
+MÖHUK'un 60/1. maddesinde "Kesinleşmiş ve icra kabiliyetini kazanmış veya taraflar için bağlayıcı olan yabancı hakem kararları tenfiz edilebilir." Aynı Yasa'nın 61. maddesine ve New York Sözleşmesi'nin IV. maddesine göre ise yabancı bir hakem kararının tenfizini isteyen tarafın dilekçesine tahkim sözleşmesi veya şartının aslı yahut usulüne göre onanmış örneğini, hakem kararının usulen kesinleşmiş ve icra kabiliyeti kazanmış veya taraflar için bağlayıcılık kazanmış aslı veya usulüne göre onanmış örneğini, sayılan belgelerin tercüme edilmiş ve usulen onanmış örneklerini eklemek zorundadır. Davacı vekili açmış olduğu iş bu davada, tahkim sözleşmesinin aslının onanmış sureti ile tercümesini, yabancı hakem kararının apostil şerhli ve tercümesi yapılmış belge örneklerini ibraz etmiş, bu belge asılları mahkeme kasasında muhafaza altına alınmıştır. Yukarıda açıklandığı üzere, MÖHUK'un 60. maddesine göre kesinleşmiş ve icra kabiliyetini kazanmış veya taraflar için bağlayıcı olan yabancı hakem kararları tenfiz istenebilir. MÖHUK'un 62. maddesinin 1.
+Fıkrasının (h) bendi uyarınca, hakem kararı tabi olduğu veya verildiği ülke hukuku hükümlerine veyahut tabi olduğu usule göre kesinleşmemiş yahut icra kabiliyeti veya bağlayıcılık kazanmamış veya verildiği yerin yetkili mercii tarafından iptâl edilmiş ise tenfiz mahkemesinin bu kararın tenfizi talebini reddetmesi gerekir. Yabancı hakem kararlarının tenfizinde aslolan, verildiği ülkede dahi henüz bağlayıcı, kabili icra, geçerli olmayan hakem kararlarının, tenfizin talep edildiği ülkede icra olunmamasıdır. Bu durumda, dava konusu tenfizi istenen hakem kararına karşı verildiği yer ülkesinde iptal davası açılmadığı ihtilafsız olduğuna göre, hakem kararının kesinleşmiş olduğu tarafların da kabulündedir. Davalılar vekili, tenfize konu hakem kararının yargılama giderlerine ilişkin bölümlerinin kamu düzenine aykırı olduğunu savunmuştur. Yukarıda açıklandığı üzere, gerek New York Sözleşmesi'nin V. maddesine gerekse HÖHUK'un 62/1.b maddesine göre, hakem kararının, tenfiz ülkesinin kamu düzenine aykırı olmaması gerekir.
+
+Aksi takdirde tenfiz isteminin reddine karar verilmelidir.Kamu düzeni kavramı pozitif hukukta tanımı yapılmış bir kavram değildir. Kavram, öğretide ve yargı kararlarında tanımlanmaya çalışılmıştır. Yargıtay İçtihadı Birleştirme Büyük Genel Kurulunun 2010/1 E.- 2012/1 K. sayılı, 10.02.2012 tarihli içtihadı birleştirme kararında, kamu düzeni kavramı şöyle tanımlanmıştır: "...Kamu düzeni, niteliği gereği zamana, yere göre değişen, içeriğinin tesbiti zor bir her somut olaya göre değişiklik gösteren bir kavramdır. İlmi açıklamalara ve yargısal kararlara rağmen gelişen hukuk sistemlerinde bile tanımı olmamasına rağmen 'toplumun temel yapısını ve çıkarlarını koruyan kuralların bütünü' olarak tanım yapılabilir. Kamu düzeni kavramının müdahale alanı son derece geniş ve yoruma müsaittir. Hükmün gerekçesiz oluşundan dolayı kamu düzeni kavramından hareket ederek, yabancı ilamın verilmesinde işlenen usulün, uygulanan hukukun, ilamın icrasının meydana getireceği sonuçların incelenmesi suretiyle, bir kararın kamu düzenine aykırı bulunarak tenfizi mümkün olmayacaktır demek çok ağır bir neticeyi yaratmak olacaktır.
+Türk kamu düzeninin ihlalini gerektirecek haller çoğunlukla emredici bir hükmün açıkca ihlali halinde düşünülecektir. Fakat her emredici hükmün ihlali halinde veya her emredici hükmü ihlal eden bir yabancı kararın Türk kamu düzenine aykrı bulunduğunu söylemek olanaklı değildir. O halde, iç hukuktaki kamu düzeninin çerçevesi, Türk hukukunun temel değerlerine, Türk genel adap ve ahlak anlayışına, Türk kanunlarının dayandığı temel adalet anlayışına, Türk kanunlarının dayandığı genel siyasete, Anayasada yer alan temel hak ve özgürlüklere, milletlerarası alanda geçerli ortak prensip ve özel hukuka ait iyiniyet prensibine dayanan kurallara, medeni toplulukların müştereken benimsedikleri ahlak ilkeleri ve adalet anlayışının ifadesi olan hukuk prensiplerine, toplumun medeniyet seviyesine, siyasi ve ekonomik rejimine, insan hak ve özgürlüklerine aykırılık şeklinde çizilebilir. İç hukukta kamu düzeninin, tarafların uymak zorunda oldukları, kamu hukukundan ve özel hukuktan doğan ancak tarafların üzerinde serbestçe tasarruf edemeyecekleri kurallar olarak anlaşılması gerekir.".
+
+## İstanbul BAM 43. HD 2020/55 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/597004800)
+
+İLK DERECE MAHKEMESİ KARARI ÖZETİ: Mahkemece;15/03/2018 tarihinde yayımlanarak yürürlüğe giren 7101 sayılı yasayla değişik 6100 sayılı HMK'nın 410. Maddesi, aynı yasanın 60.
+
+…
+
+GEREKÇE: Dava, İl Hal hakem heyeti kararına itiraza ilişkindir. Davacı taraf,İl Hal hakem heyetinin 16.10.2018 tarihli 2018/173 nolu kararının iptali ile 77.402.08 TL alacağın davalıdan tahsilini istemektedir. İlk derece mahkemesince hakem kararları iptalinin Bölge Adliye Mahkemeleri tarafından sonuçlandırılacağı gerekçesiyle davanın görev yönünden usulden reddine karar verilmiş, bu karara karşı davacı vekiline karşı yasal süresi içerisinde istinaf kanun yoluna başvurulmuştur. İstinaf incelemesi HMK'nın 355. Maddesi uyarınca, istinaf başvuru nedenleri ve kamu düzenine aykırılık nedeniyle sınırlı olarak tutulmuştur.
+5957 sayılı yasanın 10/1.maddesinde, "Üreticiler ile meslek mensupları arasında veya meslek mensuplarının kendi aralarında bu Kanunun uygulanmasıyla ilgili olarak ortaya çıkan uyuşmazlıklara çözüm bulmak amacıyla il merkezlerinde bir hal hakem heyeti oluşturulacağı.." Aynı maddenin 5.fıkrasında da, Değeri "117.394,36 TL" (\*) altında bulunan uyuşmazlıklarda, hal hakem heyetlerine başvurunun zorunlu olduğu,bu uyuşmazlıklarda heyetin vereceği kararlar ilam hükmünde bulunduğu ve kararların 2004 sayılı İcra ve İflas kanununun ilamların yerine getirilmesi hakkındaki hükümlerine göre yerine getirileceği, tarafların, bu kararlara karşı on beş gün içinde hal hakem heyetinin bulunduğu yerde ticarî davalara bakmakla görevli asliye ticaret mahkemesine itiraz edebilecekleri, itirazın, hal hakem heyeti kararının icrasını durdurmayacağı,ancak, talep edilmesi şartıyla hâkim, hal hakem heyeti kararının icrasını tedbir yoluyla durdurabileceği, Hal hakem heyeti kararlarına yapılan itiraz üzerine asliye ticaret mahkemesinin vereceği kararın kesin olduğu açıklanmıştır.
+Görüldüğü üzere 5957 sayılı yasada il hakem heyetlerinin kararlarına karşı itiraz yolu gösterilmiş ve görevli mahkemenin asliye ticaret mahkemesi olduğu ifade edilmiştir. HMK da düzenlenen hakem kararlarının iptali müessesi ile yukarıda bahsi geçen yasanın hüküm altına aldığı il hakem heyeti kararına itirazın aynı mahiyette olmadığı görülmektedir. İl hakem heyeti özel yasasına göre kurulan, görevleri ve ne şekilde oluşturulacağı yasasında ayrıntılı açıklanan, kamu gözetiminde olan bir oluşumdur. HMK da tanımlanan hakem kararları ise tahkim yargılaması sonucunda verilen kararlar niteliğinde olup, istisna tutulanlar hariç olmak üzere tarafların serbestçe tasarruf edebileceği konularda tahkim sözleşmesi yaptıkları veya sözleşmede tahkim şartına yer verdikleri durumlarda başvurulabilecek bir yargılama türü olduğu ve bu yargılama sonucunda verilen kararların iptalinin HMK 439. maddesi uyarınca tahkim yeri Bölge Adliye Mahkemesinde görüleceği açıktır.
+Somut olayda, uyuşmazlığa konu karar, HMK kapsamında tahkim yargılaması sonucu verilen hakem kararı olmadığı gibi özel yasasında itirazın hangi mahkemeye yapılacağının açıkça düzenlenmiş olup, eldeki davaya konu hal hakem heyeti tarafından verilen karara karşı yapılan itirazda Asliye Ticaret Mahkemesi görevlidir.Buna göre mahkemece davanın görev dava şartı yokluğu nedeniyle usulden reddine karar verilmesi doğru bulunmamıştır. Açıklanan nedenlerle davacının istinaf başvurusunun kabulü ile kararın kaldırılmasına, davanın yeniden görülmesi için dosyanın kararı veren mahkemeye gönderilmesine karar verilmiştir.
+
+HÜKÜM: Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin istinaf başvurusunun KABULÜNE, İstanbul Anadolu 7.Asliye Ticaret Mahkemesinin 2018/1342 Esas 2019/1469 Karar sayılı 17/12/2019 tarihli hükmünü HMK.353(1)a- 6 maddesi gereğince, KALDIRILMASINA …
+
+## İstanbul BAM 15. HD 2019/1530 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/547298300)
+
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ : Dava, hakem kurulu kararının iptali istemine ilişkin olup, mahkemece 7101 Sayılı Kanun ile değişik 6100 Sayılı HMK'nın 410, 439, 114/1-b ve 115/2 maddeleri gereğince hakem kurulu kararına karşı açılan iptal davalarında bölge adliye mahkemelerinin görevli olduğundan davanın usul yönünden reddine karar verilmiş, karara karşı, davacı vekilince istinaf talebinde bulunulmuştur.Hakem kurulu kararının iptali davalarının 7101 Sayılı Yasa ile değişik HMK 439/1 maddesine göre Bölge Adliye Mahkemesinde görülmesi gerekir. Bu nedenlerle, mahkemece davanın usul yönünden reddine karar verilmesi yerinde olmuştur. Mahkemece, dosyanın görevli bölge adliye mahkemesine gönderilmesine dair ayrıca karar verilmemiş ise de, görevsizlik kararının doğal sonucu olarak dosyanın mahkemenin yargı çevresinde bulunduğu İstanbul Bölge Adliye Mahkemesi'ne gönderilmesi gerektiğinden, bu husus istinaf sebebi yapılmamış, eleştirmekle yetinilmiştir.
+Açıklanan nedenlerle, 6100 sayılı HMK'nın 355. madde hükmü uyarınca istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak ve kamu düzeni gözetilerek yapılan istinaf incelemesi sonucunda, dosya kapsamına, kararın dayandığı delillerle yasaya uygun gerektirici nedenler ve ileri sürülen istinaf sebeplerine göre, mahkeme kararında usul ve esas yönünden yasaya aykırılık bulunmadığı anlaşılmakla, davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b-1. bendi gereğince esastan reddine karar verilmesi gerekmiştir.
+
+## İstanbul BAM 9. HD 2019/221 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/490296800)
+
+Uyuşmazlık Hakem Heyeti'nce, başvuru sahibinin talebinin kabulü ile ... plakalı araçta 18.07.2018 tarihli kaza sebebiyle oluşan değer kaybına ilişkin 4.672,50 TL'nin davalıdan alınarak başvuru sahibine verilmesine, alacağa 06.09.2018 tarihinden itibaren yasal faiz işletilmesine, fazlaya ilişkin talebin reddine karar verilmiş ve bu karara karşı davacı vekili tarafından istinaf başvurusunda bulunulmuştur.Davacı vekili istinaf başvurusu dilekçesinde:
+Davalıya sigortalı araç sürücüsünün kazanın oluşumunda %75 kusurlu olduğunu, davalı şirkete değer kaybı bedeli ve ekspertiz ücretinin tahsiline ilişkin ihtarda bulunulduğunu, ancak herhangi bir ödeme yapılmadığını, Uyuşmazlık Hakeminin kararında aynı olaya ilişkin tarafları ve konusu aynı olan hasar bedeli talepli dosyanın bulunduğunu, bu başvuruların usul ekonomisi gereği birlikte yapılması gerekirken ayrı dosyalarda talep edildiğinden bahisle başvuru sahibi lehine vekalet ücreti takdirine yer olmadığına karar verildiğini, oysa bahsi geçen dosyaların konusunun birbirinden farklı olduğunu, 2018/71243 esas sayılı dosyanın hasar onarım bedeline ilişkin olduğunu, 2018/72019 esas sayılı dosyanın ise değer kaybı bedeline ilişkin olduğunu belirterek kamu düzenine aykırılık nedeniyle HMK'nın 439/2-ğ maddesi gereğince iptal edilmesini talep etmiştir.Dava, trafik kazası sonucu hasarlanan araç değer kaybı bedelinin zarara neden olan aracın ZMS sigortacısından tazmini taleplidir. HMK'nın 355. maddesi kapsamında istinaf itirazları ve kamu düzenine ilişkin hususlarla sınırlı olarak yapılan inceleme sonunda:
+Öncelikle, sigorta sözleşmesinden doğan uyuşmazlıkların çözümlenmesine yönelik olarak sigorta tahkime ilişkin usulü düzenleyen özel kanun niteliğindeki 5684 sayılı Sigortacılık Kanunu'nun 30. maddesinde yer alan tahkim usulüne ve yargı yollarına yönelik düzenleme, HMK'nın 407 vd. maddelerinde düzenlenen tahkim usulü ve yargı yollarını gösteren düzenlemeye göre özel nitelikte bir düzenlemedir. 5684 sayılı Sigortacılık Kanunu'nun 30. maddesinde hakem kararlarına karşı açıkça temyiz kanun yolu düzenlenmiş olup ayrıca hakem kararının iptaline ilişkin HMK'nın 439. maddesine atıf yapılmamıştır.
+
+…
+
+KARAR: Gerekçesi yukarıda açıklandığı üzere :1-Davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
+
+## İstanbul BAM 17. HD 2019/37 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/465307500)
+
+Her ne kadar, ilk kararda bir kısım incelemeler yapılmış ise de, söz konusu inceleme, Yargıtay tarafından dosyanın istinafa tabi olduğu gerekçesiyle ilk derece mahkemesine iade edilmesi ve ilk derece mahkemesinin ise dosyayı yeniden mahkememize göndermesi ve henüz Yargıtay tarafından mahkeme kararımıza ilişkin direnmeye konu bozma kararı verilmiş olmamasıdır. Her ne kadar, benzer ifadelere bozma ilamında değinilmiş ise de, öncelikle tarafların veya mahkemelerin iradesi ile mahkemelerin görevi belirlenmeyip, kanunla belirlendiğinden ve bu sebeple görevin kamu düzenine ilişkin olup, taraflar yönünden usulü kazanılmış hak oluşturmayacağından, yargılamanın her aşamasında mahkemenin görevli olup olmadığına dair dava şartının diğer dava şartları gibi resen incelenmesi gerekeceğinden söz konusu ifadelerin de yerinde olmadığı kanaatine varılmıştır.Kaldı ki, Sigortacılık Kanunu kapsamında, sigorta tahkim komisyonunun vermiş olduğu kararların temyiz incelemesini Sigortacılık Kanunun 30/12.maddesi gereğince Yargıtay 11.Hukuk Dairesi tarafından gerçekleştirilmektedir.
+Hatta Dairemizin incelemiş olduğu ve temyiz edilen sigorta tahkim dosyalarına dair kararlarda, 2018/3710 Esas, 2018/6637 Karar ve 24.10.2018 tarihli ve 2017/5281 Esas, 2018/3189 Karar ve 26.04.2018 tarihli emsal ilamlar da belirtildiği üzere “....6100 sayılı HMK’nun 362 ve 341. maddeleri gereği İtiraz Hakem Heyetinin verdiği kararın 5684 sayılı Sigorta Kanunun 30/12. maddesine göre temyize tabi olması nedeniyle İstanbul Bölge Adliye Mahkemesinin...karar sayılı kararının kaldırılmasına, tarafların vermiş oldukları istinaf başvuru dilekçesinin temyiz dilekçesi olduğu kabul edilerek temyiz incelemesinin yapılmasına ...” şeklinde karar verilmektedir. Tek başına bu uygulama dahi, yasanın uygulanmasında çelişki yarattığını göstermektedir. Ve kimi zaman bu durum, yargılamaların gereksiz yere uzamasınada neden olabilmektedir.
+
+…
+
+a)İstanbul Anadolu 1. Asliye Ticaret Mahkemesinin 2016/3359 D.İş Esas, 2016/3359 D.İş Karar ve 08/11/2016 tarihli kararı ile saklanmasına karar verilen, Sigorta Tahkim Komisyonu İtiraz Hakem Heyetinin 08/08/2016 tarih ve K-itiraz hakem heyetinin 2016/İHK - 2001 sayılı kararının KALDIRILMASINA …
+
+## İstanbul BAM 16. HD 2018/2046 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/435556400)
+
+Davalı vekili cevap dilekçesinde özetle; hakem kararının, hukuk usulüne, hakkaniyet ve nesafet kurallarına aykırı olarak verildiğini, tahkim yargılamasının hem de maddi ve şekil usul hukukunun tüm ilkelerine aykırı olarak tarafların savunma hakkını yok sayacak nitelikte olduğunu, bu nedenle başta HMK olmak üzere geçerli bir tahkim sözleşmesi olmaksızın hiçbir usulü hükme riayet edilmeksizin sözlü yargılama ile icra niteliği olmayan bir karara dayanarak ikame edilen davanın reddine karar verilmesini talep etmiştir.
+
+…
+
+İstanbul 12. İcra Hukuk Mahkemesinin 2015/115 esas sayılı dosyasında davalı borçlu tarafından davacı alacaklı aleyhine açılan davada, davaya konu hakem kararının ilam niteliğinde olduğu, bu nedenle takibin ilamlı takip başlatılması gerekirken kamu düzenine aykırı olarak başlatıldığı, İstanbul ... İcra Dairesinin ...esas sayılı takip dosyasının iptalinin talep edildiği, alacaklı tarafından davanın kabul edilmesi nedeniyle İstanbul ... İcra Dairesinin....esas sayılı takip dosyasının iptaline karar verildiği ve verilen kararın 22.05.2015 tarihinde kesinleştiği görülmüştür.
+
+…
+
+6100 sayılı HMK.'nın 353/1-b-1 maddesi gereğince yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE …
