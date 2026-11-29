@@ -4,61 +4,61 @@
     {
       "alan": "Borçlar ve sözleşmeler",
       "baslik": "Borçlar Genel Hukukuna İlişkin Emsal Kararlar",
-      "bayt": 772552,
+      "bayt": 772554,
       "dosya": "kararlar/borclar-genel.jsonl.gz",
       "kayit": 3752,
       "kod": "borclar-genel",
       "md": "md/borclar-genel/",
       "sayfa": 1112,
-      "sha256": "efaa6d15173edd1865064893d71c06c7b79d11abe2d1bf6d4dcc713b9adb1870",
+      "sha256": "b60b95a1554cf43ff1eda3af8d55ac53c287730a53d65e3447f744fc0caf6901",
       "surum": null
     },
     {
       "alan": "Borçlar ve sözleşmeler",
       "baslik": "Özel Hukukun Temel İlkelerine İlişkin Emsal Kararlar",
-      "bayt": 173219,
+      "bayt": 173223,
       "dosya": "kararlar/temel-ilkeler.jsonl.gz",
       "kayit": 469,
       "kod": "temel-ilkeler",
       "md": "md/temel-ilkeler/",
       "sayfa": 154,
-      "sha256": "a82fd021c6d2d63b62624e1413f32e583c903bd5b97984aba13ef3eecaddc77e",
+      "sha256": "3040433e6571ae6f859ba4f792ff49768c0fa795732510ada3fea11f090d8a53",
       "surum": null
     },
     {
       "alan": "Borçlar ve sözleşmeler",
       "baslik": "Kira Hukuku Emsal Kararlar",
-      "bayt": 5723203,
+      "bayt": 5723202,
       "dosya": "kararlar/kira.jsonl.gz",
       "kayit": 14949,
       "kod": "kira",
       "md": "md/kira/",
       "sayfa": 5668,
-      "sha256": "0baed784f7000a755ac687533365dff500614182e64674cc4d0d2bb24cc962a9",
+      "sha256": "b66f6807503c3f7e7fdaba38589661945d8a827bd74d4206c632206b79756d3e",
       "surum": "V7"
     },
     {
       "alan": "Borçlar ve sözleşmeler",
       "baslik": "Adi Ortaklığa İlişkin Emsal Kararlar",
-      "bayt": 1754553,
+      "bayt": 1754548,
       "dosya": "kararlar/adi-ortaklik.jsonl.gz",
       "kayit": 2421,
       "kod": "adi-ortaklik",
       "md": "md/adi-ortaklik/",
       "sayfa": 1490,
-      "sha256": "0d534eead77472778128c82c5f1e155a842dbb9c3859f5326b463db9a882ccf0",
+      "sha256": "b2135edbe7678404d28a6bf9bb8a181e723ad0cc1c9e5c991b31e987a1c4fdb2",
       "surum": null
     },
     {
       "alan": "Borçlar ve sözleşmeler",
       "baslik": "Arsa Payı Karşılığı İnşaat Sözleşmesi ve Kentsel Dönüşüme İlişkin Emsal Kararlar",
-      "bayt": 6024142,
+      "bayt": 6024151,
       "dosya": "kararlar/arsa-payi.jsonl.gz",
       "kayit": 7955,
       "kod": "arsa-payi",
       "md": "md/arsa-payi/",
       "sayfa": 6051,
-      "sha256": "30c22bfe5bc66708b191dcdad234e1abefde121103cd554475e7f2729d000e80",
+      "sha256": "54f75f5117aafd5c8253bae1a79ca3c0f0e1086d688ee6a05e8326fbfd6e55d9",
       "surum": null
     },
     {
@@ -136,13 +136,13 @@
     {
       "alan": "Taşınmaz ve eşya hukuku",
       "baslik": "Kadastro Hukukuna İlişkin Emsal Kararlar",
-      "bayt": 127454,
+      "bayt": 127455,
       "dosya": "kararlar/kadastro.jsonl.gz",
       "kayit": 389,
       "kod": "kadastro",
       "md": "md/kadastro/",
       "sayfa": 134,
-      "sha256": "5ab2dafa943e26c01adc40a975739d38ec96bada209f6a70ed6c8678ebc43a3c",
+      "sha256": "56c28976aacd35ccec48294f83ccf66284da7848d0072403802e1ef84b847343",
       "surum": null
     },
     {
@@ -208,13 +208,13 @@
     {
       "alan": "Taşınmaz ve eşya hukuku",
       "baslik": "Sınırlı Ayni Haklara İlişkin Emsal Kararlar",
-      "bayt": 3479578,
+      "bayt": 3479579,
       "dosya": "kararlar/sinirli-ayni-haklar.jsonl.gz",
       "kayit": 5661,
       "kod": "sinirli-ayni-haklar",
       "md": "md/sinirli-ayni-haklar/",
       "sayfa": 3746,
-      "sha256": "c3e4668310f6c10b753d728143bd374601f9c7e55d639260ac8e26fab1e326a6",
+      "sha256": "2d1ae85a61170f84015f62387572bc33aa05b57c0d85c6a02a1f4b4cf2b4b651",
       "surum": null
     },
     {
@@ -250,7 +250,7 @@
       "kod": "miras",
       "md": "md/miras/",
       "sayfa": 3253,
-      "sha256": "678db3fdda293ab12167aca1bdd37a41990ef5f77561fdacc59e6150f76d1a60",
+      "sha256": "9ae22794e8140e6ccac7a04d9c53f6fbc3da42a885a3f9b6908563f25628a29c",
       "surum": "V2"
     },
     {
@@ -268,13 +268,13 @@
     {
       "alan": "İcra ve iflas hukuku",
       "baslik": "Takibe İtiraz, İtirazın Kaldırılması ve İtirazın İptaline İlişkin Emsal Kararlar",
-      "bayt": 8683040,
+      "bayt": 8683042,
       "dosya": "kararlar/itiraz.jsonl.gz",
       "kayit": 11158,
       "kod": "itiraz",
       "md": "md/itiraz/",
       "sayfa": 8475,
-      "sha256": "f48b4c26bc161d982471db30bff189fdd48820a98d60695d144698c7d61b9860",
+      "sha256": "6dde11c7a0913cea2a36dfdfbf2b76288da5978c809b1f5ff2d8b8cea303a6bd",
       "surum": null
     },
     {
@@ -292,13 +292,13 @@
     {
       "alan": "İcra ve iflas hukuku",
       "baslik": "Menfi Tespit, İstirdat ve Borçtan Kurtulma Davalarına İlişkin Emsal Kararlar",
-      "bayt": 10341146,
+      "bayt": 10341154,
       "dosya": "kararlar/menfi-tespit.jsonl.gz",
       "kayit": 13526,
       "kod": "menfi-tespit",
       "md": "md/menfi-tespit/",
       "sayfa": 10208,
-      "sha256": "1716a41a2871b46ae5a25ef8b7e8ff08bc106479e4394805bdcbf66d6c6d461a",
+      "sha256": "60ffbfefecbdc90710a7f705bfb7c075798cebd050e4bb3a6fff1803fa5d328a",
       "surum": null
     },
     {
@@ -316,13 +316,13 @@
     {
       "alan": "İcra ve iflas hukuku",
       "baslik": "Tasarrufun İptali Davasına İlişkin Emsal Kararlar",
-      "bayt": 5425988,
+      "bayt": 5425984,
       "dosya": "kararlar/tasarrufun-iptali.jsonl.gz",
       "kayit": 9071,
       "kod": "tasarrufun-iptali",
       "md": "md/tasarrufun-iptali/",
       "sayfa": 6103,
-      "sha256": "8335f7d55ac709526e9d4e95ef2630a0306e12a1ce8064c62a41383e745048af",
+      "sha256": "e3f34054cee4b2dde167792ce766b67ac876f7e7bccb7c3a5db7bfb8458f5779",
       "surum": null
     },
     {
@@ -364,25 +364,25 @@
     {
       "alan": "Usul hukuku",
       "baslik": "Medenî Usul Hukukunda İspata İlişkin Emsal Kararlar",
-      "bayt": 6221043,
+      "bayt": 6221054,
       "dosya": "kararlar/ispat.jsonl.gz",
       "kayit": 8090,
       "kod": "ispat",
       "md": "md/ispat/",
       "sayfa": 6354,
-      "sha256": "91891e5198291db22d10a980fd8cd3fcfd1679eede5d659ea9996bdbf43668a6",
+      "sha256": "aa6ad978abce6844818ccfc015f30e7aa9228b24fdd079ce502a77ddbc49bb23",
       "surum": null
     },
     {
       "alan": "Usul hukuku",
       "baslik": "Tanıma ve Tenfize İlişkin Emsal Kararlar",
-      "bayt": 1735534,
+      "bayt": 1735543,
       "dosya": "kararlar/tanima-tenfiz.jsonl.gz",
       "kayit": 2734,
       "kod": "tanima-tenfiz",
       "md": "md/tanima-tenfiz/",
       "sayfa": 1863,
-      "sha256": "b82bd2606a14257a11bf53933c3b3fbdf04c7afdb5609bf5409070487160d7ea",
+      "sha256": "61a5bdf874b6e872b26c982e10b2b287ba9cddf7e087a64c17e9547b8f9576a7",
       "surum": null
     },
     {
@@ -412,13 +412,13 @@
     {
       "alan": "Arabuluculuk ve tahkim",
       "baslik": "Dava Şartı Arabuluculuğa İlişkin Emsal Kararlar — Cilt 3",
-      "bayt": 531831,
+      "bayt": 531835,
       "dosya": "kararlar/arabuluculuk-c3.jsonl.gz",
       "kayit": 978,
       "kod": "arabuluculuk-c3",
       "md": "md/arabuluculuk-c3/",
       "sayfa": 600,
-      "sha256": "3cbf7a9824ab69dc326cf1f96482f5d1c4df0484b3b09c9d8af183bb22124b3a",
+      "sha256": "634bde608bf8a3aa3444d706f6c1484d40164f531b7e5c963299aad003482f1f",
       "surum": "Cilt 3"
     },
     {
@@ -484,13 +484,13 @@
     {
       "alan": "Arabuluculuk ve tahkim",
       "baslik": "Tahkime İlişkin Emsal Kararlar",
-      "bayt": 4725329,
+      "bayt": 4725325,
       "dosya": "kararlar/tahkim.jsonl.gz",
       "kayit": 6536,
       "kod": "tahkim",
       "md": "md/tahkim/",
       "sayfa": 4882,
-      "sha256": "145eb4b5250b5e4565c684577c03738bebf8d0d062436cf0fbfd95b7aa3e7c25",
+      "sha256": "f5e247cc76e124d0b47ab1b39c33b886393167faa6c09318f4b1466a0316a9aa",
       "surum": "V3"
     }
   ],

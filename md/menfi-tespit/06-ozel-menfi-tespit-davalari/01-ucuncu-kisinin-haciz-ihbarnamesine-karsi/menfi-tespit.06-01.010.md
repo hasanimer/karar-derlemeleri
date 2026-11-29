@@ -128,6 +128,8 @@ GEREĞİ DÜŞÜNÜLDÜ/Gerekçe uyarınca;1/Karar başlığında bilgileri yaz�
 
 ## Bursa BAM 5. HD 2024/542 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1211077400)
+
 Mahkemece yapılan yargılama sonucunda; Yapılan yargılama ve toplanan delillerden, davacı tarafından davalı aleyhine açılan menfi tespit istemli davada, davalı vekili tarafından davayı kabul ettiklerine dair kabul dilekçesi sunduklarını, kabul dilekçesi kapsamında; açılan davayı kabul ettiklerini, ... 20.
 
 …

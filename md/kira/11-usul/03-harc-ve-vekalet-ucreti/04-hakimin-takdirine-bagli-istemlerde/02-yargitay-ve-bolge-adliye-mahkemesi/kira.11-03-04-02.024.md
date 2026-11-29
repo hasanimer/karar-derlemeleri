@@ -44,11 +44,15 @@ Geçici iş göremezlik tazminatı bakımından da müterafik kusur indirimi yap
 
 ## Bursa BAM 13. HD 2024/487 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1212226000)
+
 Bununla birlikte, 6098 sayılı TBK 51 ve 52 maddelerinden kaynaklanan hakkaniyet ve takdiri indirimler nedeniyle, davanın kısmen reddedilmesi halinde, indirimden dolayı
 
 reddedilen kısım için diğer taraf yararına vekalet ücreti takdiri cihetine gidilmemiştir (Yargıtay 4 HD 2021/6857 E-2021/10530 K sayılı ilam).
 
 ## Bursa BAM 13. HD 2024/445 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209219600)
 
 6098 Sayılı TBK 51 ve 52 maddelerinden kaynaklanan hakkaniyet ve takdiri indirimler nedeniyle, davanın kısmen reddedilmesi halinde, indirimden dolayı reddedilen kısım için diğer taraf yararına vekalet ücreti takdiri cihetine gidilmemiştir (Yargıtay 4 HD 2021/6857 E-2021/10530 K sayılı ilam) .
 
@@ -151,6 +155,8 @@ Sigorta A.Ş'ne 31,000.00 TL rücu ödemesi yapılması ve davalı ZMM sigortac�
 davalılar yararına vekalet ücretine hükmedilmesinde bir hata yok ise de, değer kaybı tazminatı istemiyle sigorta şirketi aleyhine açılan davanın, poliçe limitinin tükenmiş olması nedeniyle reddine karar verilmesi ile birlikte, davacıların poliçe limitinin tükendiğini bilemeyecek olmaları gözetilerek davalı ... şirketi yararına vekalet ücretine hükmedilmemesi gerekirken, vekalet ücretine hükmedilmesi hatalı olmuş olup, bu hususa ilişkin davacılar vekilinin istinaf başvurusu yerinde bulunmuştur. Ancak hatalı bu uygulamanın düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden, bu hususa münhasır olmak üzere ilk derece mahkemesinin kararının kaldırılması ve HMK'nın 353/1-b/2.maddesi hükmü gereğince yeniden hüküm tesisi gerekmiştir.
 
 ## Bursa BAM 13. HD 2023/2112 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207578900)
 
 Bununla birlikte, 6098 sayılı TBK 51 ve 52 maddelerinden kaynaklanan hakkaniyet ve takdiri indirimler nedeniyle, davanın kısmen reddedilmesi halinde, indirimden dolayı reddedilen kısım için diğer taraf yararına vekalet ücreti takdir edilmeyecek(Yargıtay 4 HD 2021/6857 E-2021/10530 K sayılı ilam) olmakla, reddedilen kısım yönünden davalı lehine vekalet ücreti takdir edilmemiştir.
 

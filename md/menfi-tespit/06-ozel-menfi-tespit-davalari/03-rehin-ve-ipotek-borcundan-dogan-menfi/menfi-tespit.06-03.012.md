@@ -95,6 +95,8 @@ Bu durumda gerekçeli karar 11/02/2021 tarihinde tebliğ edilen davalı ....A.Ş
 
 ## Bursa BAM 5. HD 2021/1039 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1215779900)
+
 Mahkemece, davacının sunduğu sözleşmenin doğru olduğu kabul edilse bile davacı taraf davasını ispat edemediği, ticari defter ve kayıtlarını gerçeğe uygun biçimde tutmadığı, şirketten davalıya bir ödeme yapıldığı dahi net biçimde ortaya konmadığı, davacı taraf sözleşmeye dayalı olarak devrettiğini ileri sürdüğü otomobili......... isimli bir kişiye devrettiği, bu kişinin davalı şirketle bağlantısı tam olarak tespit edilmeden, davacının sözleşmedeki edimini yerine getirdiğini söylemek doğru olmayacağı, öte yandan 03/11/2015 tarihli bilirkişi raporunda açıklandığı üzere davalıya hangi malın teslimi için ne zaman başvuruda bulunulduğu, davalının edimini yerine getirmekte temerrüde düştüğü de ispatlanamadığından bahisle davanın reddine dair karar verildiği görülmüştür.
 
 …
@@ -161,6 +163,8 @@ Ankara 13. Asliye Ticaret Mahkemesi'nin 28/12/2017 tarih ve ....Karar sayılı k
 HÜKÜM : Gerekçesi yukarıda açıklandığı üzere;Davalı tarafın istinaf nedenleri yerinde görülmemekle birlikte Dairemizce yapılan tahkikat işlemleri doğrultusunda gerekçenin yukarıdaki şekilde düzeltilmek üzere ilk derece mahkemesinin kararının kaldırılarak yeniden hüküm verilmesi gerektiğinden; ilk derece mahkemesinin istinafa konu kararının kaldırılmasına …
 
 ## Bursa BAM 1. HD 2021/493 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1213371200)
 
 Davalı .......
 

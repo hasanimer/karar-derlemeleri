@@ -123,6 +123,8 @@ Yerel mahkeme kararının esası incelenmeksizin ORTADAN KALDIRILMASINA ve davan
 
 ## Bursa BAM 10. HD 2022/1694 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1210428000)
+
 Davacı vekili dava dilekçesinde özetle; davalı yüklenici Kooperatifin diğer arsa sahipleri davalılar ........'e ait taşınmaza üzerine arsa payı karşılığı sözleşme gereği inşaatı üstlendiğini, ancak davalı kooperatifin üstlendiği inşaat işlerini taşeronluk sözleşmesi ile davacı tarafından yerine getirildiğini, davacı şirketin sözleşme borcunu yerine getirip inşaatı teslim etmesine rağmen davalı Kooperatiften alacağını alamadığını, davalı kooperatifin üzerinde mal varlığı olmadığı için kendi alacaklarını tahsil edemediklerini, icra takibinin sonuçsuz tahsili için davalı kooperatifin diğer davalı arsa sahipleri uhdesinde kalan daireleri üzerine alması gerektiğini, durum böyle olması gerekir iken arsa sahipleri tarafından kooperatif hesabına satış yapılarak mal kaçırıldığını bu nedenle ..... parseldeki .......'a kayıtlı ....... bölüme ilişkin tapunun iptali ile davalı .......... adına tesciline karar verilmesini dava ve talep etmiştir.
 
 …

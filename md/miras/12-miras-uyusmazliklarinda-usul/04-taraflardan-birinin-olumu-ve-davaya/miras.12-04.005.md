@@ -146,6 +146,8 @@ Hal böyle olunca da ilk derece mahkemesi tarafından davacının mirasçıları
 
 ## Bursa BAM 5. HD 2021/102 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1212411000)
+
 Dava, trafik kazasından kaynaklanan tazminat istemine ilişkindir.
 
 …

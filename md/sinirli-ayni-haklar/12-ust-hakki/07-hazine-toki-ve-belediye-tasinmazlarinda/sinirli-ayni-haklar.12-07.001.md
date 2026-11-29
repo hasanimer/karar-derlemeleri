@@ -80,6 +80,8 @@ belirlendiği ve bu hakkın tapuya tescil edildiği görülmüş olup, resmi sen
 
 ## Danıştay İdare Dava Daireleri Kurulu 2024/1677 E., 2024/3143 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1156024800)
+
 Kıyı ve sahil şeritlerinden yararlanmada öncelikle kamu yararının gözetileceğine dair Anayasa ve Kıyı Kanunu hükümleri doğrultusunda ayrım gözetilmeksizin tüm deniz, tabii ve suni göl ve akarsularda onaylı kıyı kenar çizgisinin değiştirilmesi istemiyle kamu kurum ve kuruluşları ve tüm ilgililer tarafından yapılması öngörülen bir itiraz usulüne yer verilmişken, dava konusu Yönetmelik kuralı ile meskun olmayan ve henüz tapu iptal davası açılmamış Hazine taşınmazlarının bulunduğu kıyı alanları ile 2634 sayılı Turizm Teşvik Kanunu kapsamında kültür ve turizm koruma ve gelişim bölgesi ve/veya turizm merkezi ilan edilerek ilgili Bakanlıklarca kesin tahsis, kesin izin ve/veya üst hakkı verilmiş ve turizm işletmesi belgesi almış yapıların bulunduğu kıyı alanlarına mahsus olmak üzere "mevcut onaylı kıyı kenar çizgisine" yönelik yeni bir itiraz yolunun getirildiği, bu kuralın objektif kriterler çerçevesinde, kamu yararı ve hizmet gerekleri dikkate alınarak Yönetmeliğe eklendiği hususunun idarece ortaya konulamadığı, aksine kuralın Kıyı Kanunu hükümlerine aykırı uygulamaları teşvik edebileceği, kıyıların korunmasına aykırı uygulamalara yol açabileceği, kıyıların daraltılması sonucunu
 doğurabileceği, bu durumun ise kıyılardan yararlanmada önceliği kamuya veren Anayasa ve Kanun hükümleriyle bağdaşmayacağı, …
 
@@ -88,6 +90,8 @@ doğurabileceği, bu durumun ise kıyılardan yararlanmada önceliği kamuya ver
 Dava konusu işlemin iptaline ilişkin Danıştay Dördüncü Dairesinin temyize konu 06/03/2024 tarih ve E:2023/11480 …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2024/1337 E., 2024/3139 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1147138100)
 
 KARŞI TARAFIN SAVUNMASI : Davacı tarafından, dava konusu Yönetmelik değişikliği ile kıyı kenar çizgilerinin değiştirilmesi hususunda Hazine taşınmazlarının bulunduğu kıyı alanlarına ve kültür ve turizm koruma ve gelişim bölgesi ve/veya turizm merkezi ilan edilerek ilgili Bakanlıklarca kesin tahsis, kesin izin ve/veya üst hakkı verilmiş ve turizm işletme belgei almış yapıların bulunduğu kıyı alanlarına ayrıcalık tanındığı, bu alanlarda yeni bir kıyı kenar çizgisi tespiti yapılmasının önünün açıldığı, kıyıların doğal yapısının bozulacağı, bu durumun doğal sonucu olarak kıyı kenar çizgisinin denize yaklaşması nedeniyle kıyı alanlarının daralacağı, kıyı olması nedeniyle devletin hüküm ve tasarrufu altında olan alanların Hazinenin özel mülkiyetine geçebileceği ve bu alanların üçüncü kişilere satılmasının da mümkün hale geleceği, düzenlemenin eşitlik ilkesine ve kıyı ve sahil şeritlerinden yararlanmada öncelikle kamu yararının gözetileceği ilkesine aykırı olduğu belirtilerek istemin reddi gerektiği savunulmaktadır.
 

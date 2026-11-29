@@ -101,6 +101,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Usûl ve yasaya uygun 
 
 ## Bursa BAM 13. HD 2023/1295 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199502700)
+
 Davacı vekili dilekçesinde, müvekkilinin maliki olduğu.... İlçesi .........caddesi üzerinde bulunan .... nolu taşınmazın yan tarafında bulunan imar yolunda davalı tarafça yapılan okul inşaaatı nedeni ile 14.09.2018 tarihinde meydana gelen çökme sonucu bu taşınmaza ait elektrik, su tesisatı alt yapılarının hasar gördüğünü, taşmazda kiracı olarak bulunan ..........'nin sigorta şirketi olan .......... ekspertizi tarafından yapılan hasar tespitinde davalının gerekli önlemleri almaması, istinat duvarı yapmaması sebebi ile çökmenin meydana geldiğinin tespit edildiğini, kiracı ....... tarafından karşı tarafa söz konusu zararın karşılanması amacı ile .... ...
 
 …

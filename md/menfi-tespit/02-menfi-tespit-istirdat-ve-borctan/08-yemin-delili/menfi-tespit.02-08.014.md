@@ -36,6 +36,8 @@ davanın kabulüne ilişkin kararda kamu düzenine aykırı herhangi bir husus b
 
 ## Bursa BAM 14. HD 2024/1744 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1219445200)
+
 Davacı vekili, müvekkilinin ... senesinde ... ile ticari ilişkide bulunduğunu, bu ticari ilişki nedeni ile eser sözleşmesi akdedildiğini ve tarafların arasındaki ticaretin noktalandığını, tarafların ticaretleri sırasında müvekkilinin işlerinin geçici olarak bozulduğunu ve müvekkilinin ...'a 15.000,00 TL borcu kaldığını, bu borç sebebiyle tarafların 03.06.... düzenleme tarihli bono imzalandığını ve ... tarihini de ödeme günü olarak kararlaştırıldığını, nihayetinde müvekkilinin ...'a borcunu ödediğini, ...'ın müvekkiline senedi kaybettiğini söylediğinden de senedi geri alamadığını, davalının müvekkili ile arasında ticari ilişkiden dolayı müvekkilinden herhangi bir alacağı kalmamasına rağmen senedi kaybettiğini söylemesine karşın anılan senedin ödeme gününü tahrif ettiğini ve oğlu ...'a muvazalı şekilde devrettiğini, ve takip başlatıldığını, davaya konu senedin zaman aşımına uğradığını, bu nedenle de senedin kambiyo senedi vasfını kaybettiğini, vade tarihinden itibaren 3 yıllık zamanaşımı süresinin çoktan geçtiğini, takibe konu edilen alacağın takip tarihinde zaten zamanaşımına uğradığını, davacının hafriyat işi ile uğraştığını ve borcun da ... yılında ... ile aralarında yaptıkları
 eser sözleşmesinden kaynaklandığını, eser sözleşmelerinde alacağın 5 yıllık zamanaşımına tabi olduğunu, zamanaşımı def’ini ileri sürdüklerini, beyan ederek davanın kabulüne, müvekkilinin borçlu olmadığının tespiti ile ... ....
 

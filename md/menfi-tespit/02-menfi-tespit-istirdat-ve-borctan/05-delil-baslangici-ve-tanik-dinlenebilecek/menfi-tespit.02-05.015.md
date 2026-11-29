@@ -54,6 +54,8 @@ Davacılar vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b
 
 ## Bursa BAM 5. HD 2021/917 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1214947200)
+
 Davalı ... vekili cevap dilekçesinde özetle; açılan davayı kabul etmediğini, 30/12/2009 tarih 50.000,00 TL ve 30/01/2010 tarih 50.000,00 TL bedelli çeklerin karşılıksız çıkması nedeniyle bedelsiz kaldığını ve iade edilerek karşılığında 200.000,00 TL bedelli çekin alındığını, ödeme olarak ayrıca............'e ait 30/12/2009 keşide tarihli 10.000,00 TL bedelli çek ile ödeme yapıldığını, 200.000,00 TL bedelli çekin teminat olarak alınmadığından davanın reddini talep etmiştir.
 
 …

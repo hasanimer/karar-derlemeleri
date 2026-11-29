@@ -204,6 +204,8 @@ Mahkemece 02/11/2023 tarihli ara karar ile, İİK 72/3 maddesi uyarınca icra ve
 
 ## Bursa BAM 5. HD 2024/1740 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1217832300)
+
 Davacı vekili, müvekkili şirketin davalı şirkete makine sattığını ve bu satışa istinaden fatura düzenlediğini, davalının faturaya itiraz etmediğini, davalı tarafın faturaya ilişkin ödemeler yaptığını ancak icra takibine konu kısmını vadesi gelmesine rağmen ödemediğini ileri sürerek ... ... Müdürlüğünün ... Esas sayılı dosyasına davalı şirket tarafından yapılan haksız itirazın iptali ile icra inkar tazminatına hükmedilmesini talep etmiştir.
 
 Davalı vekili, davacı tarafa müvekkilince 14/02/... tarihinde ... TL, 30/03/... tarihinde ..

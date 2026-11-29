@@ -165,6 +165,8 @@ Ankara 4. Asliye Ticaret Mahkemesi'nin 12/12/2022 tarih ve 2022/807 Esas - 2022/
 
 ## Bursa BAM 7. HD 2023/1625 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207033400)
+
 Davalı vekili cevap dilekçesinde, taraflar arasındaki sözleşmeye göre davanın ticaret mahkemesinde değil tüketici mahkemelerinde açılması gerektiğini, davanın ticaret mahkemesinde açılmasının kabulü halinde ise arabuluculuk yoluna gidilmediğini, çevre yönetimi hizmeti alım sözleşmesi gereği davacının üstlendiği iş esnasında davacının görevi olduğu halde atıksu deşarjı konulu çevre izin belgesinin alınmaması nedeni ile yapılan denetim sonrası bu belgenin bulunmamasının gerekçe gösterilerek kesilen para cezasının ödenmek zorunda kalınması nedeniyle bu bedelin davacıdan tahsili istendiğini, taraflar arasında akdedilen sözleşmenin 4.maddesinde açıkça davacının yapmakla yükümlü olduğu görevlerin belirlendiğini beyanla davanın usulden aksi halde esastan reddine karar verilmesini talep etmiştir.
 
 Mahkemece, taraflar arasında çevre yönetimi hizmet alım sözleşmesi bulunduğu, davalının sözleşme kapsamında ödeme edimini yerine getirmesine rağmen davacının çevresel konularda alması gerekli izin, lisans ve belgeleri alma, güncelleme veya yenileme çalışmalarını yürütme görevini tam ve eksiksiz yerine getirmediği bu nedenle yapılan denetimde davalıya idari para cezası kesildiği, davalıya uygulanan idari yaptırım kararında davacı şirketin sorumlu ve kusurlu olduğu gerekçesiyle davanın reddine karar verilmiştir.

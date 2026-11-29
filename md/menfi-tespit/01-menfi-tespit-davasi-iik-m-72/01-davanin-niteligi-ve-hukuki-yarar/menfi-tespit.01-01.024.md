@@ -119,6 +119,8 @@ HMK'nın 353/1-a.6 md. gereğince, KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin i
 
 ## Bursa BAM 7. HD 2023/1640 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206878200)
+
 Davalı usulüne uygun dava dilekçesi tebliğine rağmen cevap dilekçesi sunmamış, yargılamaya katılmamıştır.
 
 …

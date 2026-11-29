@@ -157,6 +157,8 @@ Ankara 7. Asliye Ticaret Mahkemesi'nin 14/12/2023 gün ve 2023/394 Esas 2023/891
 
 ## Bursa BAM 5. HD 2024/663 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1216443500)
+
 Mahkemece, dosya kapsamı deliller ve alınan bilirkişi raporları uyarınca; sözleşmede yer alan yetki kaydı uyarınca yetki itirazını yerinde olmadığı, incelenen taraf ticari defter ve kayıtlarının 32.902,61 TL miktarlı iade faturası haricinde uyumluluk arz ettiği, söz konusu iade faturasının davacı defterlerinde kayıtlı olmadığından ispat yükünün davalı taraf üzerinde olduğu ve her iki davalının 378.464,67 TL tutarındaki alacaktan davacıya karşı sorumluluğunun bulunduğu, asıl davada davacı takip öncesi işlemiş faiz talep etmişse de takipten önce ihtarnamenin davalı şirkete tebliğine ilişkin tebliğ şerhi ibraz edilmediğinden takip öncesi işlemiş faiz yönünden talep yerinde görülmemiş, alacak likit olduğundan davacı yararına icra inkar tazminatına da hükmedilerek asıl davanın kısmen, birleşen davanın tam kabulüne karar verilmiştir.
 
 …

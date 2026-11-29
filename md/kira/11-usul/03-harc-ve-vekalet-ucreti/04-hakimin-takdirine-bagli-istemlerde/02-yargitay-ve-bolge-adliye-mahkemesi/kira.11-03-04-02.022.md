@@ -160,6 +160,8 @@ kullanılmayan gider avansının yatıran tarafa iadesine,"Asıl davada davalıd
 
 ## Bursa BAM 13. HD 2024/2096 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1218835700)
+
 Bununla birlikte, 6098 sayılı TBK 51 ve 52 maddelerinden kaynaklanan hakkaniyet ve takdiri indirimler nedeniyle, davanın kısmen reddedilmesi halinde, indirimden dolayı reddedilen kısım için diğer taraf lehine vekalet ücreti takdir edilemeyecek olup (Yargıtay 4 HD .../6857 E-.../10530 K sayılı ilam) TBK 51 ve 52 maddeleri kapsamında yapılan indirim sebebiyle davalı ...... Ltd Şti lehine müterafik kusur indirimi kapsamında reddedilen miktar yönünden vekalet ücreti takdiri cihetine gidilmemiştir.
 
 ## Ankara BAM 26. HD 2024/1274 K.

@@ -142,6 +142,8 @@ Bunun yanında Kanunun 83. maddesinde de taraflardan birini tüketicinin oluştu
 
 ## Bursa BAM 5. HD 2024/202 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208983500)
+
 Davacı vekili talep dilekçesinde özetle; davalı borçlu ile müvekkili şirket arasında kömür başta olmak üzere çeşitli madenlerin alım, satımı ve işlenmesi konusunda uzun süreden beri sözleşme bulunduğunu ve ticari ilişkileri olduğunu, müvekkilinin üzerine düşen tüm edimleri gereği gibi ve zamanında yerine getirdiğini, davalı borçlunun takibe ve davaya konu cari hesaptan kaynaklı olarak satım konusu malları teslim almasına rağmen herhangi bir ödeme yapmadığını,cari hesap tablosu doğrultusunda tanzim edilen mutabakat mektubunun da davalı şirket mail adresinden müvekkiline iletildiğini, davalı şirketin 26.01.2023 tarihi itibariyle müvekkiline 399.086,34TL borçlu olduğunu mutabakat mektubuyla bildirdiğinden bu miktara eş değerli cari hesap tablosunu ve tabloya dayanak faturaları da kabul ettiğini, müvekkili firmanın, davalı şirket aleyhinde başlattığı ... 14.
 
 …

@@ -90,6 +90,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun K
 
 ## Bursa BAM 7. HD 2024/1934 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1218756500)
+
 Davalı vekili cevap dilekçesinde, davacı 13.05.... tarihli sözleşmeden doğan yükümlülüklerini yerine getirmediğinden ... .... Noterliği'nin ... tarih ... yevmiye nolu ihtarnamesi ile eksikliklerin giderilmesinin ihtar edildiğini, ihtarın gereği yerine getirilmediğinden ... ....
 
 …

@@ -20,6 +20,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay İBK 20.05.2004 tarihli, 2003/1 E., 2004/1 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16203700)
+
 MK.nun 81/B (TMK.nun 117). maddesi geriye doğru yürüyemeyeceği için, bu değişikliğin yeni kanunun yürürlük gününe kadar oluşan kazanılmış hakları etkilemesi mümkün değildir. O halde 903 sayılı Kanunun yürürlüğe girdiği 13.7.1967 tarihine kadar kazanma koşulları oluşmuş ise zilyed; kazandırıcı zamanaşımından yararlanabileceği görüşü ifade edilmiştir. (Oğuzman / Seliçi, Eşya Hukuku, 1988, sh:428, Ozanalp, A.N., Tapulama Kanunu Şerhi, 1976, sh: 383, Prof Dr. Hatemi, Hüseyin, Medeni Hukuk Tüzel Kişileri, İstanbul, 1979 c: 1, sh: 729 vd., HGK. 5.2.1975 gün, 1972/7-1424 E, 1975/127 K). Bu konuda gerek uygulamada ve gerekse öğretide görüş birliği olduğu söylenebilir.
 
 ## Yargıtay HGK 2026/260 K.

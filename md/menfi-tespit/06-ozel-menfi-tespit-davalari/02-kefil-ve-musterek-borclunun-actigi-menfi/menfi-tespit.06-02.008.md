@@ -58,6 +58,8 @@ Yukarıda yapılan açıklamalardan sonra somut olaya gelindiğinde ise; Davacı
 
 ## Bursa BAM 5. HD 2024/569 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1216358000)
+
 Davalı ... vekili, müvekkilinin davacılardan ...AŞ'nin ... Bankasından kullandığı krediye kefil olduğunu, kredinin teminatı olarak ...'e ait taşınmazın ipotek verildiğini, alacaklı bankaya kefil sıfatıyla ödeme yapan müvekkilinin ipoteği temlik aldığını, müvekkili tarafından başlatılan icra takibine davacı tarafından itiraz edilerek işbu menfi tespit davasının açıldığını, 21/01/2011 tarihli sözleşmede Bursa 5.
 
 …

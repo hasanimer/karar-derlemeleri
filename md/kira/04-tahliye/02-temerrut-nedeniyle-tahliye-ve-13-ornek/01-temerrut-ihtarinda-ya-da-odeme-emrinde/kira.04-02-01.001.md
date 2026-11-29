@@ -31,6 +31,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2015/1456 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/146829500)
+
 Somut olayda davaya konu kiralananın Derince Devlet Hastanesi acil servisinde kantin ve çay ocağı olarak kullanılmak üzere kiralandığı anlaşılmaktadır. Davaya konu taşınmazın çatılı iş yeri olması dikkate alınarak 30 günlük ödeme süresinin verilmediği anlaşılmakla davalıya gönderilen ihtar so-nuç doğurmaz. Bu durumda kiraya verenin feshi haksızdır.
 
 3 Bu suüre adî/genel kirada en az 10 gün, ürün/hasılat kirasında en az 60 gündür.

@@ -33,6 +33,8 @@ H Ü K Ü M: Yukarıda açıklanan gerekçe ile: 1-6100 sayılı HMK.'nın 353/1
 
 ## Bursa BAM 5. HD 2024/247 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204634800)
+
 Davalılar vekili cevap dilekçesi ile; açılan davayı kabul etmediklerini, davanın hukuki yarar yokluğu ve taraf sıfatının olmaması nedeniyle reddinin gerektiğini, işletme devrinden dolayı davacının icra takibindeki miktar kadar borçlu olduğunu belirterek davanın reddini talep etmiştir.
 
 …

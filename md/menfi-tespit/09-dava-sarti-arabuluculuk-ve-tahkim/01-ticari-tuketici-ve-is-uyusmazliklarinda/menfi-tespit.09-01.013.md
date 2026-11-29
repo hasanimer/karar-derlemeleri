@@ -99,6 +99,8 @@ Taraf vekillerinin ilk derece mahkemesi kararına ilişkin istinaf başvurusunun
 
 ## Bursa BAM 5. HD 2024/639 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1217569100)
+
 Davacılar vekili dava dilekçesinde özetle; Balıkesir 4. İcra Müdürlüğü'nün 2023/225 esas sayılı ve Balıkesir İcra Müdürlüğü’nün 2023/64270 esas sayılı icra takip dosyaları ile muvazaalı icra takibi yapılmış olması sebebiyle ... Ticaret Anonim Şirketi'nin borçlu olmadığının tespit edilerek muvazaalı olarak herhangi bir alacak olmadan, herhangi bir hukuki belge sunulmadan, alacaklı ve borçlu sıfatlarının aynı olduğu düşünülmeden, takip alacaklısı olarak görünen ...'nun ve ...’nun borçlu olarak gösterilen yönetim kurulu üyesi ve başkanı olduğu hususu göz ardı edilen, pay sahibi/ortağı olduğukları ... hakkında yapılan takipler ile ilgili davanın kabulüne Balıkesir 4.
 
 …
@@ -150,6 +152,8 @@ Dava, menfi tespit istemine ilişkindir.
 Buna göre Mahkemece, yargılamanın HMK'da düzenlenen usul kurallarına uygun olarak yapılmış olmasına, kamu düzenine aykırılık hallerinin bulunmamasına, dosya kapsamındaki bilgi, belge ve toplanan deliller değerlendirilip yasal düzenlemelere uygun isabetli, yeterli gerekçeyle karar verilmiş olmasına ve özellikle ticari davalarda menfi tespit istemi yönünden zorunlu arabuluculuk dava şartının 01.09.2023 tarihinde getirilmiş olmasına, davacının bu tarihten önceki başvurusu üzerine belirlenen arabuluculuk ücretine kendisinin katlanması gerekmesine, takip haksız ise de kötüniyetle yapılmış olduğunun kanıtlanamamasına; dava konusu senedin arka tarafında atılı beş imza sahibinin birlikte senedi lehdardan 1/5 hak sahibi olarak ciro almalarına, birbirlerine kambiyo senedi yönünden icra takibi hakları olmamasına, birbirlerine karşı genel hükümlere dayalı talepte bulunabilecek olmalarına göre ileri sürülen istinaf sebepleri dikkate alındığında mahkeme kararında usul ve esas yönünden hukuka aykırılık olmadığından taraf vekillerinin istinaf başvurusunun HMK'nin 353/1.b.1. maddesi uyarınca esastan reddine karar verilmesi gerekmiştir.
 
 ## Bursa BAM 5. HD 2024/362 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1211233500)
 
 Davacılar vekili, müvekkili ... Mühendislik...AŞ'nin ısıtma ve soğutma sistemleri, satış ve pazarlaması yaptığını, diğer müvekkili ... ... AŞ'nin de Koçoğlu Mühendislik AŞ'nin grup şirketlerinden biri olduğunu, her iki müvekkili şirketin davalı taraf markasının bayiliğini ayrı ayrı yaptığını ve ticari ilişkinin sona erdiğini, ...
 

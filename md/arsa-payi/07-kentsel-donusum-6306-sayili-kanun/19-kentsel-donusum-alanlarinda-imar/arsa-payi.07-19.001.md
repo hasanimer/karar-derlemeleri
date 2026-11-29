@@ -163,6 +163,8 @@ Benzer biçimde, 3194 sayılı Kanun'un 37. maddesinin 2. fıkrasında, herhangi
 
 ## Danıştay İDDK 2024/1415 E., 2024/3473 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196419900)
+
 İmar planlarına karşı, 2577 sayılı Kanun'un 11. maddesi kapsamında başvuru için, 3194 sayılı Kanun'un 8/b maddesi ile özel bir itiraz süresi getirildiği, imar planlarına karşı, bir aylık askı süresi içinde itirazda bulunulması ve bu başvuruya idari dava açma süresinin başlangıç tarihi olan son ilan tarihinden itibaren 30 gün içinde cevap verilmeyerek isteğin reddedilmiş sayılması halinde, bu tarihi takip eden 60 günlük dava açma süresi içinde veya son ilan tarihini izleyen 60 gün içinde cevap verilmek suretiyle isteğin reddedilmesi halinde bu cevap tarihinden itibaren 60 günlük dava açma süresi içinde idari dava açılabileceği, imar planlarına askı süresi içinde bir itirazda bulunulmamış ise davanın, 2577 sayılı Kanun'un 7. maddesi uyarınca imar planının son ilan tarihini izleyen günden itibaren 60 gün içinde açılması gerektiği, …
 
 Uyuşmazlık konusu olayda; imar planına askı süresi içinde itiraz edildiğine göre, dava açma süresinin İdari Yargılama Usulü Kanunu'nun 11. maddesi kapsamında belirlenmesi gerektiği, bu bakımdan, yapılan itiraza otuz gün içinde bir cevap verilmemiş ise, itirazın zımnen reddedilmiş olması nedeniyle ilan tarihinin son gününü izleyen altmış gün içinde davanın açılması gerektiği, …

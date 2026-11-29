@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Bursa BAM 5. HD 2024/1824 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1218001200)
+
 Davalı vekili cevap dilekçesi ile; dava konusu olayda davalı kurumun bir kusurunun olmadığını, zararın sigortalı iş yerinin iç tesisatından kaynaklandığını, yönetmelik gereği abonelerin iç tesisatın tekniğine uygun ve çalışır durumda bulundurulmamasından ve su kayıplarından sorumlu olduğunu, dava dışı sigortalının gerekli tedbirleri almadığını, depoda izolasyan yapılmadığını, ekspertiz raporunun objektif olmadığını, sigortalının ürünleri yüksek bir yerde depo etmesi gerekirken bodrum katta muhafaza ettiğini, bodrum katta ürünlerin altına palet dahi konulmaksızın istiflendiğini, davacı ile sigortalı arasında prim karşılığı bir sigorta sözleşmesi bulunduğunu, yani aslında davacının bir zararı olmamasına rağmen işbu davayı ikame ettiğini, müvekkili aleyhine ... ....
 
 …

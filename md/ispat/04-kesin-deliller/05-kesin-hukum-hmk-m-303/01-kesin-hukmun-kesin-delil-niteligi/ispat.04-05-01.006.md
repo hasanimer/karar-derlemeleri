@@ -246,6 +246,8 @@ Davacı vekilinin ilk derece mahkemesi kararına ilişkin istinaf başvurusunun 
 
 ## Bursa BAM 13. HD 2024/2096 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1218835700)
+
 Davacılar vekili dilekçesinde, 05.04.... tarihinde ...'ın sevk ve idaresindeki ... plakalı kamyonun yolun sol şeridinden sağ şeridine doğru hatalı bir şekilde manevra yapması sonucunda, müteveffa ... ...'un sürdüğü ... plakalı motosiklet kamyonetin arka kısmına çarparak, ölümlü trafik kazası meydana geldiğini, davalı ...' ın kusurlu bulunarak taksirli adam öldürme ve yaralama suçundan hapis cezası aldığını, kararın istinaf aşamasında olduğunu, sigorta şirketine yapılan başvuru sonucunda davacılar için ... tarihinde toplamda 201.238,01-TL'lik ödeme yapıldığını, bakiye destekten yoksun kalma tazminatı için arabuluculuk aşamasında anlaşma sağlanamadığını, bu sebeple fazlaya ilişkin talep ve dava hakları saklı kalmak kaydıyla, şimdilik ... adına 5.000-TL, ... adına 5.000-TL olmak üzere toplam 10.000-TL'lik destekten yoksun kalma tazminatının olay tarihi olan 05.04.... tarihinden itibaren işleyecek yasal faizi ve Anayasa Mahkemesinin ilgili kararı uyarınca (...
 
 …

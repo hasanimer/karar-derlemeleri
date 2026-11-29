@@ -42,6 +42,8 @@ Davacı vekili istinaf dilekçesinde özetle; Mahkemenin hak düşürücü süre
 
 ## Bursa BAM 14. HD 2023/2123 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1210181100)
+
 Davacı-Karşı Davalı vekili, müvekkili firmanın Türkiye’nin her yerine lojistik hizmeti veren bir firma olduğunu, hizmeti verebilmesi için sahip olduğu tırlara lastik alımı için davalı taraf ile anlaştığını yaklaşık 200.000 adet lastik satın alındığını ancak lastiklerin kalitesinde sorunlar yaşandığını, bu hususun defatle davalı tarafa iletilmesine rağmen çözüm getirilmediğini müvekkilinin sık sık lastikleri değiştirmek zorunda kalması ve aksayan işlerinden dolayı maddi zararının meydana geldiğini, müvekkilinin yaşadığı zarar nedeniyle davalıya ........ seri numaralı 37.712,80 TL tutarlı fiyat farkı faturasının düzenlendiğini ancak davalı tarafça söz konusu faturanın kabul edilmeyerek faturanın iade edildiğini, garanti kapsamında bulunan lastiklerin hasarı nedeniyle uğranılan zararın giderilmesi için ... ...İcra Müdürlüğü’nün .../... esas sayılı icra dosyası ile faturaya dayalı icra takibi başlattıklarını, davalının söz konusu icra takibine itiraz ile takibi durdurduğunu, yapılan itirazın haksız ve yerinde olmadığı ileri sürerek itirazın iptali ve alacağın % 20’sinden aşağı olmayacak şekilde icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
 …

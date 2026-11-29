@@ -124,9 +124,13 @@ Keza, müteselsil borçluluğu düzenleyen 6098 Sayılı TBK un 162 ve devamı m
 
 ## Bursa BAM 13. HD 2024/417 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209605200)
+
 Müteselsil borçlulardan birinin alacaklıya karşı sürebileceği def'iler varsa bunu diğer borçlulardan bağımsız olarak ileri sürmesi mümkün olup, bu defi sonucu kurtulduğu borç miktarını diğer müteselsil borçlulara karşı da ileri sürebilir. Bu def'iler BK 143. maddesinde gösterilen ve şahsi ilişkiler veya müteselsil borcun sebep veya konusundan doğan def'iler olup bunların dışında ileri sürülen def'iler müteselsil borçlular arasındaki rücu hakkını kaldırmaz. TBK şimdiye kadar sözü edilen düzenlemeleri alacaklıya karşı dış ilişkilerle ilgili olup, borcun ödenmesinden sonra müteselsil borçlular arasındaki iç ilişkilerde TBK 165. maddesinde düzenlenmiştir. Buna göre müteselsil borçlular arasında aksine bir sözleşme bulunmadığı takdirde borçlulardan biri diğer borçluların durumunu ağırlaştıramaz.
 
 ## Bursa BAM 13. HD 2024/362 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209605900)
 
 Müteselsil borçlulardan birinin alacaklıya karşı sürebileceği def'iler varsa bunu diğer borçlulardan bağımsız olarak ileri sürmesi mümkün olup, bu defi sonucu kurtulduğu borç miktarını diğer müteselsil borçlulara karşı da ileri sürebilir. Bu def'iler BK 143. maddesinde gösterilen ve şahsi ilişkiler veya müteselsil borcun sebep veya konusundan doğan def'iler olup bunların dışında ileri sürülen def'iler müteselsil borçlular arasındaki rücu hakkını kaldırmaz. TBK şimdiye kadar sözü edilen düzenlemeleri alacaklıya karşı dış ilişkilerle ilgili olup, borcun ödenmesinden sonra müteselsil borçlular arasındaki iç ilişkilerde TBK 165. maddesinde düzenlenmiştir. Buna göre müteselsil borçlular arasında aksine bir sözleşme bulunmadığı takdirde borçlulardan biri diğer borçluların durumunu ağırlaştıramaz.
 

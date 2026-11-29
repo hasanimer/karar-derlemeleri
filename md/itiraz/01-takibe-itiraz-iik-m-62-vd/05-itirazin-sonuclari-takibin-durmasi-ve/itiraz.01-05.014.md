@@ -172,6 +172,8 @@ f)Davalı hakkında düzenlenen 12/09/2018 tarihli ve 463,26 TL bedelli Harç Ta
 
 ## Bursa BAM 5. HD 2021/788 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1215494600)
+
 Davalı vekili vermiş olduğu cevap dilekçesi ile; icra takibine itiraz edildiğini, itiraz kaldırılmadan iflas davasının açıldığına dair ilanların yapılmasının aykırı olduğunu, davanın satış vaadi sözleşmesine dayalı olarak açıldığını, bunun da yargılamayı gerektirdiğinden ve davalı şirketin hukuki durumu netleşmeden iflas davası açılmasının yerinde olmadığını, davanın yetkisiz mahkemede açıldığını, sözleşmede İstanbul Mahkemelerinin yetkili olduğunun belirlendiğini, kesin yetki kuralı olduğunu, bunun davacı tarafından aynı alacak için ipoteğin paraya çevrilmesi suretiyle icra takipleri yaptığını, bu takiplere yönelik İstanbul ....Asliye Ticaret Mahkemesinin .......
 
 …

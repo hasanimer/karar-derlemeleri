@@ -30,6 +30,8 @@ ilişkin hükmün düzeltilmesine karar verilmesini talep etmiştir.Davalı veki
 
 ## Bursa BAM 13. HD 2024/1792 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1217481800)
+
 Davada maddi tazminat talebinin 318.363,40 TL olduğu, taşınmazın satışı sebebiyle uğranılan zararın müterafik kusur indirimi sonucunda 141.600,00 TL; kira bedeli alacağının 83.265,00 TL olarak belirlendiği, böylelikle maddi tazminat talebi yönünden 224.865,00 TL yönünden kabul, 93.498,40 TL yönünden red kararı verildiği, AAÜT 13 maddesi gereği
 
 kabul edilen ve reddedilen kısmlar yönünden taraflar lehine vekalet ücreti ve yargılama gideri takdirinin gerektiği, ancak 6098 sayılı TBK 51 ve 52 maddelerinden kaynaklanan hakkaniyet ve takdiri indirimler nedeniyle, davanın kısmen reddedilmesi halinde, indirimden dolayı reddedilen kısım için diğer taraf lehine vekalet ücreti takdir edilemeyecek olup (Yargıtay 4 HD 2021/6857 E-2021/10530 K sayılı ilam), kabul edilen miktar üzerinden davacı lehine fazla miktarda vekalet ücreti takdiri isabetsiz olmuştur. Davalı vekilinin bu yoldaki istinaf sebebi yerindedir.

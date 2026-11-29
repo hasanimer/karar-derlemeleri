@@ -70,6 +70,8 @@ Davacılar vekili istinaf dilekçesinde; davalı tarafça zamanaşımı itirazı
 
 ## Bursa BAM 1. HD 2021/493 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1213371200)
+
 Bir başka hukuki sorun da iş ortaklığı biçiminde tanımlanan davalı şirketler arasındaki adi ortaklık halidir. Davacı tarafın sözleşmeden kaynaklanan alacak haklarına ilişkin talepleri ancak adi ortaklığa karşı ileri sürülebilir. Buna karşılık ipoteğin yalnızca ......... lehine verildiği ve ipoteğin de anılan şirket tarafından paraya çevrilerek bedelin tahsil edildiği kabul edilirse ipoteğin haksız biçimde paraya çevrilmesinden kaynaklanan alacak hakkı sadece ....... aleyhine ileri sürülebilir. Bu durum da hukuki tartışmaya açıktır. Zira ipotek adı geçen şirket lehine değil şirketin yetkilisi ......... adına verilmiştir. Nitekim ipoteğin paraya çevrilmesi yoluyla takip ......... tarafından başlatılıp sonuçlandırılmıştır.
 
 ## Ankara BAM 24. HD 2021/456 K.

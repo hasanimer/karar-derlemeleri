@@ -238,6 +238,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 9. HD 2012/36911 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1212544000)
+
 Davacı, davalı tarafça Toplu İş Sözleşmesi ve İş Kanunu hükümleri çerçevesinde hak etmiş olduğu 2003 yılı Ekim, Kasım Aralık, 2004 yılı Ocak ,Şubat, Mart aylarına ait toplam 3.189,93 TL ücret alacağının, 12.097,50 TL ikramiye alacağının, toplam 2.000 TL değerindeki iş sözleşmesi gereğince verilmesi gereken sosyal yardımların ödenmediğini, bu alacaklarının tahsiline ilişkin Nevşehir 2. İcra Müdürlüğünün 2008/6197 Esas sayılı dosyası üzerinden başlatılan icra takibinin davalının itirazı sonucu sonuçsuz kaldığını ileri sürerek, ikramiye, ücret ve sosyal yardım alacaklarının tahsilini istemiştir.
 
 …

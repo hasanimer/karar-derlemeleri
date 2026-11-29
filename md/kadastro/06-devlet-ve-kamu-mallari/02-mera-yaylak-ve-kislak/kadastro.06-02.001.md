@@ -20,6 +20,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay İBK 20.05.2004 tarihli, 2003/1 E., 2004/1 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16203700)
+
 Hak düşürücü sürenin kamu mallarına etkisi; Hak düşürücü sürenin kamu mallarına etkisi tartışma konusu olmuş ve Yargıtay İçtihatları Birleştirme Büyük Genel Kurulu; 8.5.1987 gün ve 1986/3 E, 1987/4 sayılı kararı ile, "766 sayılı Tapulama Kanununun 35. maddesi uyarınca sınırlandırılan taşınmaz mallar hakkında aynı Kanunun 31/2. maddesinde öngörülen on yıllık hak düşürücü sürenin uygulanması gerektiği" kabul edilmiştir. Bundan şu sonucu çıkarmak mümkündür. Anılan Kanunun 35. maddesinde yer alan Mera, Yaylak, Kışlak, Otlak, Genel Harman Yeri, Panayır ve Pazar yerleri gibi taşınmazların kişi adına tespit ve tescili halinde, bu tescil aleyhine açılacak dava 31. maddedeki süreye tabi olmadan her zaman açılabilecektir. Uygulama da bu doğrultudadır.
 
 ## Yargıtay HGK 2024/311 K.

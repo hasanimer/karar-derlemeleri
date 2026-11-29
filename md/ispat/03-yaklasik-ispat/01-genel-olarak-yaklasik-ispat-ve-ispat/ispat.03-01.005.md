@@ -39,6 +39,8 @@ Yukarıda yazılı Yargıtay 19. HD.'nin emsal içtihatları ve Ankara BAM 22. H
 
 ## Bursa BAM 14. HD 2024/649 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1212536300)
+
 Mahkemece, dosyaya sunulan delillerden alacağın varlığının yaklaşık ispat vasıtaları ile ispatlanamadığından ve şartları oluşmadığı gerekçesiyle, ihtiyati haciz talebinin reddine karar verilmiştir.
 
 …
@@ -71,9 +73,13 @@ Davacı vekili dava dilekçesi ile; davalı ... Tarım Ürünleri ve Taşımacı
 
 ## Bursa BAM 5. HD 2024/404 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1212207800)
+
 Bu kapsamda; borçlu olunmadığının tespiti istemine yönelik ileri sürülen olgular, satıma konu domates hasat makinesi ile ilgili değişik iş dosyasında yapılan keşif ve alınan rapor, davalıya keşide edilen ayıp ihbarına yönelik noter ihtarnamesi ve mevcut delil durumu itibariyle talep edilen tedbir için yaklaşık ispat koşulunun gerçekleştiği, tedbir kararının taraflar yönünden verildiği, nitekim dava konusu senedin hamili 3. kişi tarafından icra takibine konu yapıldığı, mahkemenin gerekçesi ile hükmü arasında çelişkinin bulunmadığı, bu nedenle mahkemenin tedbir talebinin kabulü kararı ile bu karara yönelik itirazın reddi kararında isabetsizliğin bulunmadığı, aksi yöndeki davalı istinaf sebeplerinin yerinde olmadığı değerlendirilmiştir.
 
 ## Bursa BAM 5. HD 2024/300 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209060800)
 
 İlk derece mahkemesince 05/10/2023 tarihli ara kararıyla; takdir olunan teminat mukabilinde davalının taşınır ve taşınmaz malları ile 3. Kişilerdeki hak ve alacakları üzerine 3.000.000,00 TL tutarında ihtiyati haciz konulmasına karar verilmiştir.
 
@@ -82,6 +88,8 @@ Bu kapsamda; borçlu olunmadığının tespiti istemine yönelik ileri sürülen
 Somut olayda; davacı şirket tarafından davalı ortağa ödünç olarak verilen paranın tahsilinin istendiği, iddia, savunma ve toplanan deliller ve özellikle davalıya borç verildiği yazılı olan banka dekontu ve şirket yönetim kurulu karar defteri içeriği göz önünen alındığında bu aşama itibariyle alacağın varlığı ve miktarı konusunda yaklaşık ispat olgusunun gerçekleştiği, uyuşmazlık para alacağından kaynaklanmakta olup TBK m.89 ve HMK m.10 gereğince davacı alacaklı şirketin ikametgahı mahkemesi de yetkili olduğu hep birlikte değerlendirildiğinde, ilk derece mahkemesinin ihtiyati hacze itirazın reddine karar verilmesind usul ve yasaya aykırılık görülmemiştir.
 
 ## Bursa BAM 5. HD 2024/299 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209067000)
 
 İlk derece mahkemesince, tedbirin reddine karar verilmiştir.
 

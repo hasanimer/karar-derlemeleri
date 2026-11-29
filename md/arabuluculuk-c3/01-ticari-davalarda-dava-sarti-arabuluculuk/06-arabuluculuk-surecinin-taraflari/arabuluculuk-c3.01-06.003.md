@@ -47,6 +47,8 @@ Olduğunu, şirket birleşmesiyle anılan şirketin yeni ünvanının davacı ..
 
 ## Bursa BAM 13. HD 2023/1272 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200625700)
+
 Davacı vekili ara buluculuk masraflarının tamamının davalılardan tahsiline karar verilmesi gerekirken yarısının müvekkilinden tahsil edilmesinin hatalı olduğunu beyanla istinaf isteminde bulunmuştur. Somut uyuşmazlıkta, tarafların dava şartı olan arabuluculuk kapsamında arabuluculuk faaliyetinde bulundukları, davalı tarafın sürece katıldığı ve sürecin sonunda anlaşamadıkları görülmektedir.
 İlk Derece Mahkemesince yapılan yargılama sonunda arabuluculuk giderinin talep edilen ve kabul edilen miktar yönünden yarısının davacıdan tahsiline karar verilmiş olup 6325 sayılı Kanun'un 18/A maddesinin on bir ila on dördüncü fıkraları uyarınca, arabuluculuk gideri yargılama gideri olup anlaşmaya varılamaması hâlinde ileride haksız çıkacak taraftan tahsil olunmak üzere Adalet Bakanlığı bütçesinden karşılanmakta hükmü ile 6100 sayılı Kanun’un "Yargılama giderlerinden sorumluluk" kenar başlıklı 326. maddesinin ikinci fıkrasına göre davada iki taraftan her biri kısmen haklı çıkarsa mahkeme, yargılama giderlerini tarafların haklılık oranına göre paylaştırır hükmü dikkate alındığından ilk derece mahkemesince davacının talep ettiği manevi tazminat miktarının yarısının kabulüne karar verilmesi karşısında arabuluculuk giderinin tarafların haklılık durumuna göre paylaştırılmasında isabetsizlik bulunmadığından davacı vekilinin bu husustaki istinaf isteminin de reddi gerekmiştir.
 

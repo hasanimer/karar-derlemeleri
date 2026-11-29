@@ -138,6 +138,8 @@ Davacı taraf davalı şirket tarafından yapılan tahakkukun fahiş olduğu idd
 
 ## Bursa BAM 5. HD 2024/362 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1211233500)
+
 Davacılar vekili, müvekkili ... Mühendislik...AŞ'nin ısıtma ve soğutma sistemleri, satış ve pazarlaması yaptığını, diğer müvekkili ... ... AŞ'nin de Koçoğlu Mühendislik AŞ'nin grup şirketlerinden biri olduğunu, her iki müvekkili şirketin davalı taraf markasının bayiliğini ayrı ayrı yaptığını ve ticari ilişkinin sona erdiğini, ...
 
 …

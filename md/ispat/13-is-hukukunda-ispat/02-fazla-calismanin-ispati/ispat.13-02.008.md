@@ -44,6 +44,8 @@ SONUÇ: Temyiz olunan kararın yukarıda yazılı sebeplerden BOZULMASINA …
 
 ## Yargıtay 9. HD 2012/33328 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1224565500)
+
 Davacı vekili, iş sözleşmesi kıdem ve ihbar tazminatları ödenerek feshedilen davacı işçinin bu tazminatlarının aldığı ücrete ve ücretin eklerine göre eksik ödendiğini, işyerinde ücret dışında yol, harcırah, 3 ayda bir yarım ikramiye ödemesi olduğunu ve bayramlarda erzak yardımı yapıldığını, ayrıca kullanmadığı yıllık izinleri bulunduğunu, fazla mesai ve tatil çalışmaları yaptığını, karşılığı ücretlerin ödenmediğini belirterek, fark kıdem ve ihbar tazminatı ile yıllık ücretli izin, fazla mesai ve tatil çalışmaları karşılığı ücret alacaklarının davalı işverenden tahsiline karar verilmesini talep etmiştir.
 
 …

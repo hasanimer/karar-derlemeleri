@@ -146,6 +146,8 @@ Kırkağaç Asliye Hukuk Mahkemesince, davanın taşınır rehninin fekki ve kam
 
 ## Bursa BAM 1. HD 2024/2016 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1219486400)
+
 Davacı vekili; davalı-alacaklı ... tarafından diğer davalı hakkında yapılan icra takibi sırasında davacıya İİK'nun 89. maddesi gereğince haciz ihbarnamesi gönderildiğini, 1. ve 2. haciz ihbarnamelerine sehven itirazda bulunulmadığını fakat takip borçlusu ...'e herhangi bir borçlarının bulunmadığını ileri sürerek İİK'nun 89. maddesi gereğince menfi tespit kararı verilmesini talep ve dava etmiştir.
 
 …

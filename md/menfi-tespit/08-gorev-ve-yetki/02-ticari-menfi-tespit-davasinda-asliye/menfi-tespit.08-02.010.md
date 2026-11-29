@@ -231,4 +231,6 @@ Davaya Antalya 6. Asliye Hukuk Mahkemesi'nce bakılması gerektiği halde davan�
 
 ## Bursa BAM 4. HD 2024/944 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1216274600)
+
 Somut olayda; davanın borçlu olmadığının tespiti talebine ilişkin olarak 05/11/2020 tarihinde açıldığı, ... esas sayılı dosyada takip talebinin kambiyo senetlerine özgü takip olduğu, takibe konu senetle ilgili TTK hükümlerinin tartışılması ve değerlendirilmesi gerektiğinden görevli mahkemenin ticaret mahkemesi olduğu, bu sebeple asliye ticaret mahkemesinin yargı yeri olarak belirlenmesi gerektiği anlaşılmıştır.

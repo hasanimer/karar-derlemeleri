@@ -105,6 +105,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin İdare M
 
 ## Danıştay 3. D. 2021/3333 E., 2024/5119 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1168143400)
+
 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun'un "Üçüncü şahıslardaki menkul malların, alacak ve hakların haczi" başlıklı 5479 sayılı Kanunun 5. maddesiyle değişik 79. maddesinin birinci fıkrasında, hamiline yazılı olmayan veya cirosu kabil senede dayanmayan alacaklar ile maaş, ücret, kira vesaire gibi her türlü hakların ve fiilen tutanak düzenlemek suretiyle haczi kabil olmayan üçüncü şahıslardaki menkul malların haczi, borçlu veya zilyet olan veyahut alacak ve hakları ödemesi gereken gerçek ve tüzel kişilere, kurumlara haciz keyfiyetinin tebliği suretiyle yapılacağı, üçüncü fıkrasında haciz bildirisi tebliğ edilen üçüncü şahsın borçlu olmadığı veya malın yedinde bulunmadığı veya haczin tebliğinden önce borcun ödendiği veya malın tüketildiği ya da kusuru olmaksızın telef olduğu iddiasında ise durumu, haciz bildirisinin kendisine tebliğinden itibaren yedi gün içinde tahsil dairesine yazılı olarak bildirmek zorunda olduğu, üçüncü şahsın süresinde itiraz etmemesi halinde, mal elinde ve borç zimmetinde sayılacağı ve hakkında bu Kanun hükümlerinin tatbik olunacağı kurala bağlanmıştır.
 
 ## Danıştay 3. D. 2023/3941 E., 2024/45 K.

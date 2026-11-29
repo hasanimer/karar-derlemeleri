@@ -39,6 +39,8 @@ AŞ’nin yüklenicisi olduğu kat karşılığı inşaat sözleşmesine konu bi
 
 ## Bursa BAM 10. HD 2021/977 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1216749300)
+
 İlk derece mahkemesince; davacı vekilinin ihtiyati tedbir istemine ilişkin dosya kapsamı itibariyle, tedbir talebinin haklılığına dair, yaklaşık ispata elverişli delil bulunmadığı gerekçesiyle ihtiyati tedbir talebinin reddine karar verilmiştir.
 
 Davacı vekili istinaf dilekçesinde özetle; arsa sahiplerinden ...'ya karşı Bursa ..... Asliye Ticaret Mahkemesi'nin ....... E. sayılı dosyasında görülen tapu iptali ve tescil davasında taraflarınca dava konusu bağımsız bölümün el değiştirmesinin önlenmesi amacıyla taşınmaz üzerinde ihtiyati tedbir kararı verilmesinin talep edildiğini, 03.03.2021 tarihli tensip tutanağında yer alan (10) nolu ara karar ile: "İhtiyati tedbir talebinin %15 teminat ile kabulüne" karar verildiğini, taraflarınca dava dilekçesinde işbu davaya emsal Bursa ....

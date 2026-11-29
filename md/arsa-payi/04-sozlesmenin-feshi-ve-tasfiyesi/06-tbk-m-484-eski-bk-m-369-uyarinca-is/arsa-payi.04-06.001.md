@@ -235,6 +235,8 @@ A.Ş. ile kooperatif arasındaki sözleşmeler ve ek protokollerin TBK'nın 484.
 
 ## Bursa BAM 14. HD 2024/1701 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1217592300)
+
 Davacı vekili, dava dışı ... ile davalı şirket arasında önceki yükleniciler tarafından yarım bırakılan inşaat işlerin yapılmasına dair kat karşılığı inşaat sözleşmesi düzenlendiğini, müvekkilinin de mimar olup davalı yüklenici ile söz konusu inşaatın ruhsatının alınması ve imalatının yapılması için gerekli mimari, statik, elektrik, makine projelerinin hazırlanması, zemin etüdü ve harita uygulama sorumluluğu dosyalarının hazırlanması işlerini yüklendiğini ve bu işleri tamamlayıp teslim ederek inşaat ruhsatının alınmasını sağladığını, iş bedeli karşılığından yapılacak inşaatın C Bloğunda bulunan 13 ve 21 nolu dairelerin mülkiyetlerinin verilmesi kararlaştırıldığını, 13 nolu daireyi teslim etmiş ise de ... ili ... parselde bulunan gayrimenkulün C Blok 21 nolu bağımsız bölümü teslim etmediğini ileri sürerek, mülkiyetin hala davalılardan birinin üzerine ise müvekkiline devrini, iyi niyetli 3. kişilere devredilmesi sebebiyle müvekkiline devri mümkün değilse gayrimenkulün bedelinin tespiti ile bu bedelin dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan alınarak müvekkiline verilmesini talep ve dava etmiştir.
 
 …

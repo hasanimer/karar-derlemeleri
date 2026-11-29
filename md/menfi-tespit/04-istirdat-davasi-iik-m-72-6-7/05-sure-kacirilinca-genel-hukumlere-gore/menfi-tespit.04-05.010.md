@@ -70,6 +70,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Usûl ve yasaya uygun 
 
 ## Bursa BAM 4. HD 2021/1131 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1214874100)
+
 Davacı vekili dava dilekçesinde; müvekkilinin haksız olarak, haciz ve icra baskısı altında yapmış olduğu ödemenin görünürde münfesih şirket nam ve hesabına işlem yaparken perde arkası teorisi gereğince davalı avukat ...'in kendi nam ve hesabına işlem yaptığı, bu nedenle de sebepsiz zenginleşme hükümleri dahilinde istirdatına ilişkin iş bu davanın açılmasının zaruri olduğunu, ödemeleri yapılan 28/01/2016 keşide tarihli ....çek numaralı 10.000,00 TL bedelli, 08/03/2016 keşide tarihli ...... çek numaralı 15.000,00 TL bedelli, 20/04/2016 keşide tarihli ... çek numaralı 15.000,00 TL bedelli ......Şubesi'ne ait çekler ile .......l'in ........ nolu hesabına 29/12/2016 tarihinde saat 13:14'te yapılan 20.000,00 TL ile davalarının ve taleplerinin kabulü ile çek ödemesi ve nakit olarak ödenen toplam 60.000,00 TL'nin taraflarına iadesine, ödeme tarihi itibariyle işlemiş ve işleyecek faiz ile yargılama giderleri ile ücreti vekaletin karşı tarafa yükletilmesine karar verilmesini talep etmiştir.
 
 …
@@ -117,6 +119,8 @@ E. sayılı dosyası ile tahsilde tekerrür olmamak kaydıyla 20.000 TL asıl al
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Usûl ve yasaya uygun İstanbul 1. Asliye Ticaret Mahkemesi'nin 28/09/2016 tarih ve 2014/1310 E. 2016/652 K. Sayılı kararına karşı davacılar vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Bursa BAM 1. HD 2021/493 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1213371200)
 
 Davalı .......
 

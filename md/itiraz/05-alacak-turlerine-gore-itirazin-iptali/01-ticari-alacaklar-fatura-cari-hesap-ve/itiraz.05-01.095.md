@@ -47,6 +47,8 @@ H Ü K Ü M: Yukarıda açıklanan gerekçe ile: Davalı karşı davacı vekilin
 
 ## Bursa BAM 7. HD 2021/1768 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1218098300)
+
 Davalı vekili cevap dilekçesinde, takibe konu faturalardan 05/03/2015 tarihli, 699844 nolu 3.704,08.-TL'lik fatura borcunun ödendiğini, 31/08/2015 tarihli 336375 nolu 479,14.-TL bedelli fatura ile 26/02/2016 tarihli 626563 nolu 3.322,17.-TL bedelli faturaların ise karşılıksız olduğunu, müvekkil tarafından bu faturaların karşılığında mal ve hizmet alınmadığını, icra takibi ile müvekkilinin faturalardan haberdar olduğunu, bu sebeple fatura içeriklerine ve bedellerine de ayrıca itiraz ettiklerini, borcun kalan 3.976,16.-TL'lik kısmına karşılık ise müvekkil aracına takılmak üzere gönderilen sıfır farın takılmadığını ve alacaklının uhdesinde kaldığını ayrıca bunun dışında tarafların arasındaki ilişkiden kaynaklı müvekkilinin alacaklarının mevcut olduğunu beyanla davanın reddini istemiştir.
 
 Mahkemece, tarafların cari hesap çalıştıkları, 31.12.2016 tarihi itibari ile davacı defter ve kayıtlarına göre davacının davalıdan 4.141,56.-TL alacaklı olduğunun tespit edildiği, davalının aralarındaki sözlü anlaşma gereği aracına takılmak üzere gönderilen sıfır farın takılmadığı ve davacı nezdinde kaldığı iddiasını ispat edemediği, davalının alacaklarını ispata yarar bir bilgi ve belge de sunamadığından bu savunmaların dikkate alınmadığını, bilirkişi raporu ve tanık anlatımlarına göre icra takibine konu faturalar sebebi ile davacının davalıdan 7.942,86.-TL alacaklı olduğu gerekçesi ile bu miktar üzerinden itirazın iptaline, alacağın likit olması nedeniyle %20 oranında icra inkar tazminatının kabulüne karar verilmiştir.
