@@ -203,6 +203,8 @@ Davacının istinaf başvurusunun KABULÜ ile İzmir 6.Asliye Ticaret Mahkemesin
 
 ## Bursa BAM 14. HD 2024/445 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1210660500)
+
 Davacı vekili, taraflar arasında akdedilen ... Konutlar Konut Blokları ...
 
 …

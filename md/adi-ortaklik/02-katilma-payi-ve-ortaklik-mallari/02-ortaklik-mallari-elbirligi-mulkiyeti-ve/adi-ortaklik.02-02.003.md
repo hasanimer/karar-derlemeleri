@@ -42,6 +42,8 @@ A.Ş' nin istinaf talebi hakkında HMK 353/1-a-3.-6. Maddeleri uyarınca duruşm
 
 ## Bursa BAM 14. HD 2024/1696 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1217590000)
+
 Dava, eser sözleşmesinden kaynaklı fatura alacağının tahsili talebi için başlatılan icra takibine vaki itirazın iptali ile icra inkar tazminatının tahsili talebine ilişkindir.
 
 …

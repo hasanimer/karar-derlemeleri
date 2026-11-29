@@ -145,6 +145,8 @@ Temyize konu ... Bölge İdare Mahkemesi .... İdare Dava Dairesinin ... tarih v
 
 ## Danıştay 6. D. 2021/2681 E., 2024/5503 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1176172400)
+
 İSTEMİN ÖZETİ:Şırnak ili, Merkez ilçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmazı da kapsayan alanda 6306 sayılı Afet Riski Altındaki Alanların Dönüştürülmesi Hakkında Kanunun 6.maddesi, 5233 sayılı Terör ve Terörle Mücadeleden Doğan Zararların Karşılanması Hakkında Kanunun Geçici 6. Maddesi ve 1 Numaralı Cumhurbaşkanlığı Kararnamesinin 102. Maddesinin 1. fıkrasının (k) bendi uyarınca Çevre ve Şehircilik Bakanlığına verilen yetkilere istinaden Çevre ve Şehircilik Bakanlığınca ...tarihli, ... sayılı işlem ile onaylanan 3194 sayılı Kanununun 18. maddesi uyarınca yapılan parselasyon işleminin iptali istemiyle açılan davanın reddi yolunda... İdare Mahkemesince verilen ... tarih ve E:..., K:...sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
 
 …
@@ -193,6 +195,8 @@ planın iptaline kararı verilmiş ise de, dosyanın incelenmesinden, Evreşe Be
 hususları davalı idarece gözetilerek, yargı kararı da uygulanmak suretiyle bölgenin dava konusu edilen işlem ile yeniden planlandığı, daha önceki çevre düzeni planında “kentsel gelişme alanı” belirlenen yaklaşık 4 ha'lık alanın “tarım alanı”, ... Bankası A.Ş. Tarafından 12/06/1990 ve 30/05/1997 tarihlerinde onaylanan imar planı sınırları içerisinde yer alan yaklaşık 175 hektarlık alanın “kentsel gelişme alanı”, yaklaşık 68 hektarlık alanın “kentsel meskun (yerleşik) alan” ve yaklaşık 47 hektarlık alanın ise ”sanayi ve depolama alanı” olarak ayrıldığı görülmüştür.
 
 ## Danıştay 10. D. 2021/6972 E., 2024/4232 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1124521200)
 
 Öte yandan, 4706 sayılı Hazineye Ait Taşınmaz Malların Değerlendirilmesi ve Katma Değer Vergisi Kanununda Değişiklik Yapılması Hakkında Kanun'un "Kamu kurum ve kuruluşlarının yükümlülükleri ve diğer hükümler" başlıklı 7. maddesinin 2. fıkrasında; "Bu Kanunun uygulamasına ilişkin esas ve usuller ile 3 üncü madde, 4 üncü maddenin (d) bendi ve 5 inci maddenin altıncı fıkrasında yer alan hükümlerin uygulanmayacağı yerleri belirlemeye,(...) Bakanlık yetkilidir." hükmü yer almış, Kanunun 4 üncü maddesinin onikinci fıkrasına dayanılarak, 26/4/2012 tarihi itibarıyla belediye ve mücavir alan sınırları içinde yer alan ve imar planı bulunmayan veya imar planında tarımsal amaca ayrılan Hazineye ait tarım arazilerinin satışına ilişkin usul ve esasların belirlenmesi amacıyla hazırlanmış olan, 31.12.2017 tarih ve 30287 sayılı Resmî Gazete'de yayımlanan 382 sayılı Milli Emlak Genel Tebliği'nin; "Satışa konu edilmeyecek Hazineye ait tarım arazileri" başlıklı 6. maddesinde de; "(1) Hazineye ait tarım arazilerinden;
 Hatay ili sınırları içerisinde bulunanlar ile Çanakkale İlinin Bozcaada ve Gökçeada ilçeleri sınırları içerisinde bulunanlar satışa konu edilmez.(...)." kuralı ile aynı doğrultuda düzenleme yapılmış, 20. maddesinde de; bu Tebliğde hüküm bulunmayan hallerde Milli Emlak Genel Tebliği (Sıra No: 355)’nin bu Tebliğe aykırı olmayan ilgili hükümlerinin uygulanacağı kurala bağlanmıştır.

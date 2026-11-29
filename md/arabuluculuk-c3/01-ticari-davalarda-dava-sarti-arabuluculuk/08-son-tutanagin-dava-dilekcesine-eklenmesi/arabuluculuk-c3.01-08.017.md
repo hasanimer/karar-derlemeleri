@@ -52,6 +52,8 @@ Somut olayda; davacı tarafça eldeki çek istirdadına ilişkin davanın 7445 s
 
 ## Bursa BAM 13. HD 2024/254 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209209400)
+
 6325 Sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanununa "Dava Şartı Olarak Arabuluculuk" başlığı ile 18/A maddesi eklenmiş olup, 6325 sayılı HUAK 18/A-2 maddesinde" Davacı, arabuluculuk faaliyeti sonunda anlaşmaya varılamadığına ilişkin son tutanağın aslını veya arabulucuk tarafından onaylanmış bir örneğini dava dilekçesine eklemek zorundadır. Bu zorunluluğa uyulmaması halinde mahkemece davacıya, son tutanağın bir haftalık kesin süre içinde mahkemeye sunulması gerektiği, aksi takdirde davanın usulden reddedileceği ihtarını içeren davetiye gönderilir. İhtarın gereği yerine getirilmez ise dava dilekçesi karşı tarafa tebliğe çıkarılmaksızın davanın usulden reddine karar verilir. Arabulucuya başvurulmadan dava açıldığının anlaşılması hâlinde her hangi bir işlem yapılmaksızın davanın, dava şartı yokluğu sebebiyle usulden reddine karar verilir." düzenlemesi bulunmaktadır.
 
 Bu düzenlemelere göre, 01/01/2019 tarihinden sonra konusu bir miktar paranın ödenmesi talebi ile açılan ticari davalarda dava öncesi uyuşmazlıkla ilgili arabulucuya başvurulup, anlaşılamaması halinde son tutanağın aslının veya arabulucu tarafından onaylanmış bir örneğinin dava dilekçesine eklenmesi zorunludur. Arabulucuya başvurulmadan doğrudan dava açıldığının anlaşılması halinde herhangi bir işlem yapılmaksızın davanın, dava şartı yokluğundan usulden reddine karar verilecektir.

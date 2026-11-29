@@ -87,6 +87,8 @@ HÜKÜM: Gerekçesi Yukarıda Açıklandığı Üzere 1-Davalı vekilinin istina
 
 ## Bursa BAM 5. HD 2024/1599 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1217663900)
+
 Davalı vekili cevap dilekçesinde özetle: takibin yetkisiz icra müdürlüğünde açıldığından davanın reddi ile takibin yetkili icra müdürlüğü olan ...İcra Müdürlüklerinde açılması gerektiğini, davalının ... ... isimli bir işyerinde işletme olduğunu, işyeri için kömür alımı yaptığını, davalı müvekkilinin ekli sözleşmede görüleceği üzere 01/04/2010 tarihinden bu yana ...e faaliyet gösteren dava dışı -... isimli şahıstan kömür aldığını, davacı şirketin de, Şimşekler Kömür'ün aracılık hizmeti için toptan kömür aldığı firmalardan biri olduğunu, müvekkili 2010 senesinden bu yana kömürü Şimşekler Kömür'den aldığını, siparişi üzerine gelen kömürün ödemesi de ...'e yapıldığını, davalı müvekkili ile davacı yan arasında olduğu iddia edilen ticari ilişki aslında ... ile davalı yan arasında mevcut olduğunu, müvekkilinin davacı yan ile bu zamana kadar hiçbir ticari ilişkisi olmadığı gibi tarafların birbirlerini dahi tanımadığını, müvekkilinin davacı yana bugüne kadar hiçbir kömür siparişi olmadığını, kömür ödemelerini ...'e yaptığını, bu husus ticari defterlerin incelenmesi ile de açıklığa kavuşacağını, takibe ve davaya konu edilen mallar müvekkiline teslim edilmediğini, takibe ve davaya konu edilen
 bir kısım fatura da kapalı olarak tabir edilen şekilde düzenlenmiş faturalar olduğunu, davanın ...'e ihbar edilmesini, fazlaya ilişkin hakları saklı kalmak kaydıyla süresi içinde yapılan öncelikli olarak yetki itirazının ve usulü itirazlarının kabulü ile davanın reddine, icra takibine, fatura ve cari hesap ekstrelerine, borca, faize, icra harç ve masraflarına ve tüm fer'ilerine karşı itirazlarının kabulü ile davanın reddine, takibin iptaline, davacı hakkında % 20 den az olmamak şartıyla kötüniyet tazminatına, vekalet ücreti ve yargılama giderine hükmedilmesini talep etmiştir.
 
@@ -129,6 +131,8 @@ Asliye Ticaret mahkemesinin 2018/702 e. Dosyası ile görülen dava sözleşmeni
 HÜKÜM:Yukarıda açıklanan nedenlerle: 1-Davalı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Bursa BAM 14. HD 2024/1571 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1217605100)
 
 Davacı vekili, taraflar arasında buhar kazanına ateş tuğlası ve refrakter uygulaması işine ilişkin akdedilen sözleşme uyarınca müvekkilinin işi tamamladığını, ancak karşılığında düzenlenen faturanın 50.000,00 TL’lik kısmının davalı tarafından ödenmediğini, alacağın tahsili için başlatılan icra takibinin ise davalının haksız itirazı ile durduğunu ileri sürerek itirazın iptali ile takibin devamına karar verilmesini talep ve dava etmiştir.
 

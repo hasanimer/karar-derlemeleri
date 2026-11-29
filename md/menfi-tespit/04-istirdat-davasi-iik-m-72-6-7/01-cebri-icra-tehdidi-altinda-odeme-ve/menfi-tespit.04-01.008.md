@@ -233,6 +233,8 @@ Davalı vekilinin istinaf itirazlarının KISMEN KABULÜNE; İzmir 2. Asliye Tic
 
 ## Bursa BAM 4. HD 2024/866 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1216282000)
+
 Davanın açıldığı İnegöl 1.Asliye Hukuk Mahkemesince, davacı tarafından, İnegöl İcra Dairesinin ...Es. sayılı icra takip dosyasından gönderilen haciz ihbarnameleri nedeniyle borçlu olmadığının tespiti ile icra tehdidi altında ödenen miktarın tahsili istemiyle iş bu dava açılmış olup, davacıya haciz ihbarnamelerinin gönderildiği icra dosyasının incelenmesinde takibin kambiyo senedine dayalı yapılmış kambiyo takibi olduğu gerekçesiyle davaya Bursa Asliye Ticaret Mahkemesince bakılması gerektiğinden bahisle görevsizlik kararı verilmiş, Bursa 3. Asliye Ticaret Mahkemesince ise, 3.kişinin açmış olduğu istirdat davasında görevli mahkemenin asliye hukuk mahkemeleri olduğu gerekçesiyle karşı görevsizlik kararı vermiş, her iki karar da istinaf edilmeksizin kesinleşmiş olduğundan dosya merci tayini için dairemize gönderilmiştir.
 
 ## Antalya BAM 7. HD 2024/645 K.

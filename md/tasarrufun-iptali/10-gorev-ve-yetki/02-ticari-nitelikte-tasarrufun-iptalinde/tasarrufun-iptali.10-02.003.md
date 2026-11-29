@@ -132,6 +132,8 @@ Davanın açıldığı Karşıyaka 1.Asliye Hukuk Mahkemesince, dava sıra cetve
 
 ## Bursa BAM 10. HD 2021/474 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1214244700)
+
 Davacı vekili dava dilekçesi ile; davacı tarafından Bursa ... İcra Müdürlüğü'nün .../... esas sayılı dosyası ile borçlu YGT Dekorasyon ......... aleyhine yapılan icra takibi sırasında haczedilen menkul mallar ile 3. kişilerdeki alacaklara ......... Mimarlık Tasarım İnşaat Sanayi ve Ticaret Ltd.
 
 …

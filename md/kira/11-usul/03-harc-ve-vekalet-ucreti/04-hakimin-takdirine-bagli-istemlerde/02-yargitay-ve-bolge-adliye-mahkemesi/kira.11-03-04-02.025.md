@@ -103,6 +103,8 @@ tahsil edilerek hazineye irat kaydına,b)İstinaf talebi kabul edildiğinden dav
 
 ## Bursa BAM 13. HD 2023/1383 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199525100)
+
 Kabule göre de, 6098 sayılı TBK 51 ve 52 maddelerinden kaynaklanan hakkaniyet ve takdiri indirimler nedeniyle, davanın kısmen reddedilmesi halinde, indirimden dolayı reddedilen kısım için diğer taraf yararına vekalet ücreti takdir edilmeyecektir. (Yargıtay 4 HD 2021/6857 E-2021/10530 K sayılı ilam) .
 
 ## Erzurum BAM 3. HD 2023/876 K.

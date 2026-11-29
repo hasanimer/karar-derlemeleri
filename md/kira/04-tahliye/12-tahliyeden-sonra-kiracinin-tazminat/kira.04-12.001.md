@@ -209,6 +209,8 @@ yapılmasından itibaren yaklaşık olarak 1 yıl sonra teslim edildiğini belir
 
 ## Bursa BAM 5. HD 2024/1619 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1217828800)
+
 Dosya kapsamına göre ; Milli Eğitim Bakanlığı Okul Aile Birliği Yönetmeliğinin sözleşme ve tarafların yükümlülükleri başlıklı 21. maddesinde, "okul kantin ihalesi sonucunda üzerinde ihale kalan istekli ile okul aile birliği arasında yönetmelik ekinde yer alan kiralama sözleşmesinin imzalanacağı, işbu kira sözleşmesinin özel şartlar başlığında düzenlenen hükümde ise okul kantin ihalelerinde, kiracının değişmesi halinde bir önceki kiracı tarafından yapılan tesis masrafları için tespit edilen tutarın ihale üzerinde kalan ve sözleşme imzalayan yeni kantin işleticisi tarafından, eski kiracıya ödenmesi gerektiğinin" yer aldığı, bu maddenin uygulamasına dair sözleşmenin özel şartlar 1. maddesinde ise; "kiracının değişmesi durumunda kantine kiracı tarafından yapılan tüm tesis masraflarının, kullanım süresi ve amortisman da dikkate alınarak okul, birlik, varsa ilgili oda temsilcisinin ve gerektiğinde bilirkişi katılımıyla oluşturulan komisyonca takdir edilen meblağın, eski kiracıya yeni kiracı tarafından ödenmesi", şeklinde düzenlenmiş olduğu, somut olayda davacının ... Lisesinin eski kantin işletmecisi, davacının ise aynı okulun yeni kantin işletmecisi olduğu anlaşılmaktadır.
 
 ## İstanbul BAM 3. HD 2023/666 K.

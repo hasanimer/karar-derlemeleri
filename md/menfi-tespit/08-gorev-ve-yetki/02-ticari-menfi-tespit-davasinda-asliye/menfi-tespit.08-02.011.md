@@ -33,6 +33,8 @@ H Ü K Ü M: Yukarıda açıklanan gerekçe ile: 1-6100 sayılı HMK.'nın 353/1
 
 ## Bursa BAM 4. HD 2024/863 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1216347600)
+
 Davacı dava dilekçesinde; davalı takip alacaklısının Bursa 11. İcra Müdürlüğünün ... Esas sayılı dosyası üzerinden 89/3 haciz ihbarnamesi gönderimi sağlayarak tarafını borçlu saydığını, alacaklı yana borcunun bulunmadığını, borcu kabul etmediğini, söz konusu borçla bir ilgilisinin bulunmadığını, borçlu sayılmasının ve aleyhe işlem yapılmasının haksız ve hukuka aykırı olduğunu, izah edilen nedenlerle, davasının kabulü ile 89/3'e dayalı olarak aleyhine kesinleştirilen icra takibinde borcu olmadığının tespit edilmesini, davalının haksız ve kötü niyetli icra takibinin durdurulmasını, yargılama giderleri ve vekalet ücretinin karşı tarafa yükletilmesine karar verilmesini talep etmiştir.
 
 …
@@ -52,6 +54,8 @@ Kayseri 10. Asliye Hukuk Mahkemesince, ihtilafın taraflar arasındaki iddia olu
 Samsun Asliye Ticaret Mahkemesi'nce, davacıların murisin terekesinin borca batık olduğu ve murisin mirasını reddettikleri gerekçesi menfi tespit davası açtıkları, tarafların tacir olduğuna ilişkin bir iddia yahut delil bulunmadığı, davanın nisbi ticari dava olarak nitelendirilemeyeceği, uyuşmazlığın bononun TTK kapsamındaki şartlarına ilişkin olmadığı, buna göre davanın mutlak ticari dava olarak nitelendirilmesinin de mümkün olmadığı, bu nedenle borca batık terekeye ilişkin mirasın reddi hükümlerinin incelenmesi gerekeceğinden davanın ticari olmadığı gerekçesiyle karşı görevsizlik kararı verilmiştir.
 
 ## Bursa BAM 4. HD 2024/768 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1210670800)
 
 Davacı vekili dava dilekçesinde; ...../..... mahallesinde bulunan ..... ismiyle maruf kulübün müstecir kiracısı olduğunu, işyerini ..... ..... isimli şahıstan 01/09/2018 tarihinde kiraladığını, aralarında sözleşme imzaladığını, böyle işyerleri kiralanırken adet olduğu üzere teminat olarak açığa senet imzaladığını, kira karşılığı olarak Melih'in akrabası olan ve asıl mülk sahibi olarak bildiği ..... ..... 50.000TL nakit, .....
 
@@ -137,6 +141,8 @@ Buna göre davacının tacir olmadığı elde edilen delillerden anlaşılmış 
 Asliye Ticaret Mahkemesi ile Asliye Hukuk Mahkemesi ve diğer hukuk mahkemeleri arasındaki ilişki görev ilişkisi olup, bu durumda göreve ilişkin usul hükümleri uygulanır. Görevle ilgili düzenlemeler kamu düzenine ilişkin olup taraflar ileri sürmese dahi yargılamanın her aşamasında re'sen gözetilir. Görevle ilgili hususlarda kazanılmış hak söz konusu olmaz. Mahkeme duruşma yapmadan, yani taraflara tebligat yapıp onları dinlemeden dosya üzerinden de görevsizlik kararı verebilir. Taraflar da yargılama bitinceye kadar görev itirazında bulunabilirler. Görev itirazı yapılmış ise veya yapılmamış olsa bile re'sen mahkeme, ilk önce görevli olup olmadığını inceleyip, karara bağlamalıdır. T.T.K.'nun 14.maddesine göre “bir ticari işletmeyi kısmen dahi olsa kendi adına işleten kimseye tacir denir.” Aynı Yasa'nın 17.maddesi hükmünce de; “iktisadi faaliyeti nakdi sermayesinden ziyade bedeni çalışmasına dayanan ve kazancı ancak geçimini sağlamaya yetecek derecede az olan sanat ve ticaret sahipleri tacir değildir.” düzenlemesi yer almaktadır.
 
 ## Bursa BAM 5. HD 2024/617 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1217585200)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : İlk derece mahkemesince, davanın mahiyeti ve yasa maddesi ile getirilen tarafların arabuluculuk yolu ile üzerinde müzakere edip anlaşmaları mümkün bulunan bir miktar alacağa ilişkin olması nedeni ile iş bu dava hakkında dava açılmadan önce arabuluculuğa başvurulmuş olması dava şartı olarak öngörülmüş olup; davacı yanca arabuluculuk yoluna başvurulmaksızın iş bu davanın açılmış olduğu anlaşılmakla, davanın dava şartı yokluğundan usulden reddine karar verilmiştir.
 

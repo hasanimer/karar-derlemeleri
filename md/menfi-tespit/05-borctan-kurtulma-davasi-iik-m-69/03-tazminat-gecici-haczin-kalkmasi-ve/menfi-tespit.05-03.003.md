@@ -81,6 +81,8 @@ Dairemizin 19/07/2023 tarih ve ... Esas,...Karar, ...Harç sayılı harç tahsil
 
 ## Bursa BAM 5. HD 2024/1616 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1217694400)
+
 Mahkemece; "taraf defterleri üzerinde yapılan inceleme sonucunda düzenlenen 09.05.2021 tarihli bilirkişi raporunda, taraf defterlerinin tasdiklerinin zamanında yapıldığı, sahibi lehine delil vasfında oldukları, davacı ile davalı arasında mal alım satımına dair ticari ilişkinin mevcut olduğu, davacının ticari defter ve kayıtlarına göre, davalı şirketten ... TL alacaklı olduğunun görüldüğü, davalının ticari defter ve kayıtlarında davacı şirketin, davalı şirketten ...
 
 …
@@ -117,6 +119,8 @@ Davalı vekili cevap dilekçesinde, davacının araç satış bedeli olarak veri
 Haciz haksız ve bundan maddi zarar doğmuşsa, alacaklı kusurlu olmasa dahi, zarar görene maddi tazminat ödemekle yükümlüdür. Buna karşılık, haksız haciz kararı olan alacaklının kusursuz sorumluluğu sadece maddi tazminat bakımından geçerli olup, manevi tazminat yönünden TBK’nın 49.maddesindeki koşulların oluşması gerekir. Bu maddeye dayalı sorumluluk ise, kusura dayalıdır. Bu itibarla, alacaklının kötüniyetli veya iyiniyetli olup olmadığı da sonuca etkili olup, ağır olmasa da kusurlu olması da gerekmektedir. (Bkz. Prof. B. Kuru, İcra ve İflas Hukuku, Ankara, 1993, Cilt 3, Sh.2583 v.d).
 
 ## Bursa BAM 14. HD 2023/2123 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1210181100)
 
 Davacı-Karşı Davalı vekili, müvekkili firmanın Türkiye’nin her yerine lojistik hizmeti veren bir firma olduğunu, hizmeti verebilmesi için sahip olduğu tırlara lastik alımı için davalı taraf ile anlaştığını yaklaşık 200.000 adet lastik satın alındığını ancak lastiklerin kalitesinde sorunlar yaşandığını, bu hususun defatle davalı tarafa iletilmesine rağmen çözüm getirilmediğini müvekkilinin sık sık lastikleri değiştirmek zorunda kalması ve aksayan işlerinden dolayı maddi zararının meydana geldiğini, müvekkilinin yaşadığı zarar nedeniyle davalıya ........ seri numaralı 37.712,80 TL tutarlı fiyat farkı faturasının düzenlendiğini ancak davalı tarafça söz konusu faturanın kabul edilmeyerek faturanın iade edildiğini, garanti kapsamında bulunan lastiklerin hasarı nedeniyle uğranılan zararın giderilmesi için ... ...İcra Müdürlüğü’nün .../... esas sayılı icra dosyası ile faturaya dayalı icra takibi başlattıklarını, davalının söz konusu icra takibine itiraz ile takibi durdurduğunu, yapılan itirazın haksız ve yerinde olmadığı ileri sürerek itirazın iptali ve alacağın % 20’sinden aşağı olmayacak şekilde icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 

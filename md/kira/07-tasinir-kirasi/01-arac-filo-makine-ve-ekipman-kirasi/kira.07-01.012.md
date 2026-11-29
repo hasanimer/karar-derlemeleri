@@ -76,6 +76,8 @@ Diğer taraftan; “kaza tarihi itibariyle serbest piyasadaki 2. El piyasa rayi�
 
 ## Bursa BAM 13. HD 2023/2056 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207574600)
+
 14/11/2019-14/11/2020 tarihleri arasında geçerli ....... Genişletilmiş Kasko Poliçesi, .......... başlıklı 6. maddesinde kiralama sözleşmesinin ve KABİS (Kiralık Araç Bilgi Sistemi) kaydının bulunması zorunlu olup, aksi halde meydana gelen hasarlarda hasar bedeli üzerinden %75 oranında muafiyet uygulanacağı belirtilmiş, KABİS'in, hem aracı kiralayan kişinin kişisel bilgilerinin hem de aracın bilgilerinin dijital ortamda Emniyet Genel Müdürlüğü'ne bildirilmesini sağlayan sistem olarak tanımlanmıştır.
 
 ## İstanbul BAM 55. HD 2023/528 K.

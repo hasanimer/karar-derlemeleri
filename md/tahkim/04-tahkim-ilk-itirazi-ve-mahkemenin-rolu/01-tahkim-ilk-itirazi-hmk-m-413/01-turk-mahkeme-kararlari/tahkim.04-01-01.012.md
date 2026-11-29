@@ -87,6 +87,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunu
 
 ## Bursa BAM 14. HD 2024/445 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1210660500)
+
 Davacı vekili, taraflar arasında akdedilen ... Konutlar Konut Blokları ...
 
 …
@@ -98,6 +100,8 @@ Davalı, tahkim ilk itirazında bulunduklarını, delil tespiti raporu ile davac
 Yukarıda da açıklandığı üzere davalı taraf tahkim ilk itirazında bulunmuş olup, mahkemece öncelikle söz konusu itirazın değerlendirilmesi gerekirken, bu hususta herhangi bir değerlendirmede bulunulmadan işin esasına girilerek karar verilmesi doğru görülmemiştir.
 
 ## Bursa BAM 14. HD 2024/379 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1210650300)
 
 Davacı vekili, taraflar arasında akdedilen ... Konutlar Konut Blokları ...
 

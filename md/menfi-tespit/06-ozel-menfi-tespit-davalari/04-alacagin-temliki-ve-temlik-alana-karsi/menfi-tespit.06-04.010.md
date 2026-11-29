@@ -192,6 +192,8 @@ Davalının istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddes
 
 ## Bursa BAM 5. HD 2024/1747 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1218005900)
+
 Davacı vekili, müvekkili aleyhine ... ....İcra Müdürlüğünün ... Esas sayılı dosyası ile kambiyo senetlerine mahsus haciz yolu ile icra takibi başlatıldığını, takibe konu çekler üzerindeki imzaların müvekkilinin eli ürünü olmadığı ileri sürerek icra takibinden dolayı müvekkilinin davalıya borçlu olmadığının tespiti ile takibin iptaline karar verilmesini, davalı aleyhine %...'den aşağı olmamak üzere kötü niyet tazminatına hükmedilmesini talep etmiştir.
 
 Davalı ... Bankası AŞ vekili, dava dışı ......

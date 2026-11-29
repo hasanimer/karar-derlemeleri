@@ -57,6 +57,8 @@ H Ü K Ü M: Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin istinaf istem
 
 ## Bursa BAM 5. HD 2024/503 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1212205200)
+
 Yukarıda anılan ilke ve esaslar çerçevesinde somut olayın değerlendirilmesinde; ihtiyati haciz talebine konu kambiyo senedinin bononun tüm unsurlarını taşıdığı, her ne kadar borçlular vekilince teminat olarak verilen bononun bedel hanesinde tahrifat yapıldığı ve beyaza imzalı bononun sonradan anlaşmaya aykırı doldurulduğu ileri sürülmüşse de, bu hususlar açılacak bir menfi tespit davasının konusu olabilecek nitelikte olup, İİK m.265’de sınırlı sayıda sayılan sebeplerden olmadığı, somut olayda yaklaşık ispatın sağlandığı nazara alındığında, mahkemece ihtiyati haciz kararı verilmesi ve bu karara yapılan itirazın reddine karar verilmesinde usul ve yasa aykırılık görülmemiştir.
 
 ## İstanbul BAM 16. HD 2024/437 K.

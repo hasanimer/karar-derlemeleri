@@ -20,6 +20,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay İBK 20.05.2004 tarihli, 2003/1 E., 2004/1 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16203700)
+
 Ancak, tarafların iradesi dışında kanunla vakıf yararına getirilen bu güvencenin (teminatın) taşınmaz yükü mü (gayrimenkul mükellefiyeti mi) yoksa gayrimenkul ipoteği mi yani kanuni ipotek hakkı mı olduğu tartışma konusu olmuştur. Bilindiği üzere bir alacağın ödenmesini güvence altına almaları bakımından her iki mülkiyetin gayri ayni hakları birbirlerine çok benzemektedirler. Nevarki, gayrimenkul ipoteğinde, ipotekli borç senedi ile irad senedi dışında kalan ipotek hakkının bağımsız bir varlığı olamaz, ipotek hakkı ancak alacak hakkının fer'i olur. İpoteklerde ana hak kişiler arasında bir hukuki bağdan doğan şahsi bir borç münasebetidir, ipotekte ayni hak amaç değil, bir emniyet sağlama çağrısıdır. Gayrimenkul mükellefiyetinde ise, ayni hak ana haktır. Yüklü gayrimenkul mükellefiyetine bağlı bulunan bir şeyi yapmaya veya vermeye ilişkin olan bir borç, o gayrimenkul ile emniyet altına alınmış olur. Ayrıca sorumluluk bakımından da taşınmaz yükü ile ipotek hakkı arasında fark vardır. İpotek hakkında taşınmaz, ana borcu güvence altına alır.
 Sorumluluk taşınmazın değeri ile sınırlı değildir, ipotek konusu taşınmazın değeri, borcu tamamen ödemeye yetmezse bile, ana borcun ödenmeyen kısmı için asıl borçlunun borçluluğu sürer. Taşınmaz yükümünde ise, borçluluk yüklü taşınmaz ile sınırlıdır. (Bertan, Dr.Suat, Ayni Haklar Ankara 1976, c. 2,sh: 1576-1577)
 

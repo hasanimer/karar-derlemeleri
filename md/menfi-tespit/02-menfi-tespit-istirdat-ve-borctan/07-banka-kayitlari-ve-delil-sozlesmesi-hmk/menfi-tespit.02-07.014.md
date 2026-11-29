@@ -190,6 +190,8 @@ Karar sayılı ilamında da ifade edildiği üzere çeke uygulanacak poliçe hü
 
 ## Bursa BAM 5. HD 2024/1632 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1217692800)
+
 Davacı vekili beyanlarında; davacı tarafından davalıya ... USD bedelli çek verildiğini, bu çekin davalı ... tarafından tahsile verilerek tahsil edildiğini, çekin veriliş amacının davacının dava dışı ... Ltd.
 
 …

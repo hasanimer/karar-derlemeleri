@@ -56,6 +56,8 @@ Takibe konu kira sözleşmesinde kira bedelinin net mi yoksa brüt mü olduğu b
 
 ## Bursa BAM 13. HD 2024/1792 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1217481800)
+
 14/03/2023 tarihli bilirkişi raporu ve 07/06/2023 tarihli ek raporda davacının ticari faaliyetini sürdürmek için 01/11/2013 tarihinden dava tarihine kadar ödenmesi gereken kira bedelinin tespiti hususunda yöntemince rapor alındığı, kira bedelinin 120.818,15 TL'ye tekabül ettiği, kaldırma kararında işaret edildiği üzere hükmedilecek bedelden 6098 sayılı TBK 52 maddesi kapsamında müterafik kusur indirimi yapılmasının gerekeceği, %20 oranında yapılacak indirimin somut olayın özelliklerine uygun düştüğü, böylelikle davacının kira bedeli kapsamında zarar miktarının 96.654,52 TL olacağı, ancak davanın kismi dava olarak açılıp 07/11/2018 tarihinde bu kalem yönünden talebin 83.265,00 TL olarak ıslah edildiği, 03/04/2023 tarihili ıslah dilekçesi ile (ikinci ıslah dilekçesi) talebin 116.363,40 TL 'ye çıkarıldığı, HMK 176/2 maddesi kapsamında 03/04/2023 tarihli (ikinci) ıslah dilekçesine kıymet verilmeyerek 83.265,00 TL üzerinden ve kira ilişkisine uygun dönem sonu belirlenip faiz işletilerek hüküm kurulduğu anlaşılmakla davalı vekilinin kira alacağı talebi yönünden istinaf sebebi yerinde değildir.
 
 ## İzmir BAM 6. HD 2024/1250 K.

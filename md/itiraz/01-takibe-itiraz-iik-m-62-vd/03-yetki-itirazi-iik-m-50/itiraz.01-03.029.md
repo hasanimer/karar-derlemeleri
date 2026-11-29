@@ -158,6 +158,8 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; Davalı vekilinin isti
 
 ## Bursa BAM 13. HD 2024/257 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209318400)
+
 Davalı vekili cevap dilekçesi ile; müvekkili hakkında ... ... 15.İcra Müdürlüğü'nün ...
 
 …

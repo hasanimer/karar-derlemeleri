@@ -179,6 +179,8 @@ Davacı vekili istinaf başvuru dilekçesinde özetle: Kesinleşen yabancı mahk
 
 ## Bursa BAM 5. HD 2024/1729 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1217822700)
+
 Davacı vekili beyanlarında; taraflar arasında .. Bölgesi ...Yargı Konseyi ... İstinaf Mahkemesi Başkanlığı ... ....
 
 …

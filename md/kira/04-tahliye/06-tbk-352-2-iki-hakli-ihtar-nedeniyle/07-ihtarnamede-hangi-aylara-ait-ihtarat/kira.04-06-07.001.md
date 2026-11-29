@@ -27,6 +27,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2018/5354 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/427128300)
+
 Muaccel kira alacakları bölünerek ayrı icra takibine konu edilemeyeceğinden bu şekilde bölünerek icraya konulan kira alacakları iki haklı ihtar şartını yerine getirmez.
 
 ## İstanbul BAM 36. HD 2021/1779 K.

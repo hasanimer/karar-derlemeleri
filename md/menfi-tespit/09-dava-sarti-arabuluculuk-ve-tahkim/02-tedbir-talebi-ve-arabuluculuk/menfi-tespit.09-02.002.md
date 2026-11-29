@@ -64,6 +64,8 @@ H Ü K Ü M: Yukarıda açıklanan gerekçe ile: 1-6100 sayılı HMK.'nın 353/1
 
 ## Bursa BAM 5. HD 2024/639 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1217569100)
+
 Davacılar vekili dava dilekçesinde özetle; Balıkesir 4. İcra Müdürlüğü'nün 2023/225 esas sayılı ve Balıkesir İcra Müdürlüğü’nün 2023/64270 esas sayılı icra takip dosyaları ile muvazaalı icra takibi yapılmış olması sebebiyle ... Ticaret Anonim Şirketi'nin borçlu olmadığının tespit edilerek muvazaalı olarak herhangi bir alacak olmadan, herhangi bir hukuki belge sunulmadan, alacaklı ve borçlu sıfatlarının aynı olduğu düşünülmeden, takip alacaklısı olarak görünen ...'nun ve ...’nun borçlu olarak gösterilen yönetim kurulu üyesi ve başkanı olduğu hususu göz ardı edilen, pay sahibi/ortağı olduğukları ... hakkında yapılan takipler ile ilgili davanın kabulüne Balıkesir 4.
 
 …

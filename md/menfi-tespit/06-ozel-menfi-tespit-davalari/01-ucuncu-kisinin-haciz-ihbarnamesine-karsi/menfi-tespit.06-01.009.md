@@ -213,6 +213,8 @@ Davacı vekilinin ilk derece mahkemesi kararına ilişkin istinaf başvurusunun 
 
 ## Bursa BAM 4. HD 2024/863 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1216347600)
+
 Davacı dava dilekçesinde; davalı takip alacaklısının Bursa 11. İcra Müdürlüğünün ... Esas sayılı dosyası üzerinden 89/3 haciz ihbarnamesi gönderimi sağlayarak tarafını borçlu saydığını, alacaklı yana borcunun bulunmadığını, borcu kabul etmediğini, söz konusu borçla bir ilgilisinin bulunmadığını, borçlu sayılmasının ve aleyhe işlem yapılmasının haksız ve hukuka aykırı olduğunu, izah edilen nedenlerle, davasının kabulü ile 89/3'e dayalı olarak aleyhine kesinleştirilen icra takibinde borcu olmadığının tespit edilmesini, davalının haksız ve kötü niyetli icra takibinin durdurulmasını, yargılama giderleri ve vekalet ücretinin karşı tarafa yükletilmesine karar verilmesini talep etmiştir.
 
 …

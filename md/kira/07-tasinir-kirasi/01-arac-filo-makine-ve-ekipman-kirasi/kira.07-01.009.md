@@ -161,4 +161,6 @@ kullanılmadığının değerlendirilmesinden sonra sonucuna göre karar verilme
 
 ## Bursa BAM 13. HD 2024/1923 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1217416900)
+
 Araç mahrumiyet bedeli, ihtiyaçları için aracı kullanamamaktan doğan bu süre içinde davacının aynı nitelikteki araç için (ikame araç) ödemesi gereken bedeldir. (Yargıtay 17.HD 2016/2072 E- 2018/11712 K sayılı ilam), 31/10/2019 tarihli bilirkişi ek raporunda, araç onarım süresi 20 gün olarak belirlenmiş ve emsal araç kiralama bedeli günlük 450,00 TL olarak belirlenmiş olup, gerek onarım süresi, gerekse emsal araç kiralama bedeli hasarın niteliğine ve piyasa şartlarına uygun düşmekle, bilirkişi raporuna itibar edilmesinde isabetsizlik bulunmamaktadır. Davalılar vekilinin bu yoldaki istinaf sebebi yerinde değildir.

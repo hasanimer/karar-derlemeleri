@@ -93,6 +93,8 @@ Konusu kalmayan dava hakkında karar verilmesine yer olmadığına ilişkin İda
 
 ## Danıştay 13. D. 2021/4727 E., 2024/4309 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182747000)
+
 Her ne kadar davacı şirket tarafından, dava konusu idari para cezası tutanağında, kanunen bulunması gereken zorunlu unsurları içermemesi nedeniyle usul yönünden hukuka aykırılık bulunduğu yolunda iddialarda bulunulmuş ise de, davacı şirkete gönderilen... tarih ve ... sayılı yazı ve ekleri incelendiğinde, söz konusu işlemde idari para cezasını gerektiren fiilin, kanuni dayanağının, fiilin işlendiği yerin, tarihinin, idari para cezası tutarının, iptal davası açılabilmesi için gerekli sürenin, tahsil ve tahsilata ilişkin olarak 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun'un uygulanacağının belirtildiği bilgi ve belgelerin gönderildiği anlaşıldığından ve haberleşme sektöründe faaliyet gösterenlerin mevzuata uymasını denetlemek ve/veya denetletmek, konu ile ilgili esasları belirlemek, aykırılık halinde mevzuatın öngördüğü işlemleri yapmak ve yaptırımları uygulamak davalı idarenin görevleri arasında olduğundan, bu iddialara itibar edilmediği;
 
 …
@@ -100,6 +102,8 @@ Her ne kadar davacı şirket tarafından, dava konusu idari para cezası tutana�
 Açıklanan nedenlerele, dava konusu işlemler hukuka uygun olmadığından, davanın reddi yolundaki İdare Mahkemesi kararına yönelik istinaf başvurusunun reddine ilişkin temyize konu Bölge İdare Mahkemesi kararının bozulmasına karar verilmesi gerektiği oyu ile karara katılmıyorum.
 
 ## Danıştay 13. D. 2019/17 E., 2024/4194 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1125986400)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen... tarih ve E:..., K:... sayılı kararda; Fona borçlu ...Yapı Endüstri A.Ş.'ye ait olan ve ... ili, ... ilçesi, ...
 

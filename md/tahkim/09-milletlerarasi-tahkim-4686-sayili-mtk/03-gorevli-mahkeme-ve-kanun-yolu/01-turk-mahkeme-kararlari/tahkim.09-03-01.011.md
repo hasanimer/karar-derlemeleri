@@ -102,6 +102,8 @@ mümkün olan konularda bilirkişiye başvurulamaz.” Keza aynı ilke 6754 say�
 
 ## Bursa BAM 7. HD 2021/983 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1216083100)
+
 Davacı tarafından, davalı aleyhine açılan davanın yapılan yargılaması sırasında ... vekili tarafından ileri sürülen hakemin reddi talebinin reddine dair verilen ek karara süresi içinde ........ vekili tarafından istinaf kanun yoluna başvurulması üzerine yapılan ön inceleme sonunda;
 
 …

@@ -217,4 +217,6 @@ Somut olayda, incelenen dosya kapsamına göre; dava dosyasına sunulan kanıtla
 
 ## Bursa BAM 13. HD 2023/2123 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209583800)
+
 Somut olayda, maddi hasarlı trafik kazası sebebiyle Sigorta Tahkim Komisyonuna yapılan başvuru neticesinde 5.303,24 TL tutarında alacağın tespit edildiği, davalı sigorta şirketine yapılan başvuruya rağmen davacı tarafa bir ödeme yapılmadığı, mahkemeden ihtiyati haciz talep edildiği, mahkemenin 31/07/2023 tarihli kararı ile alacaklı vekilinin ihtiyati haciz isteminin talep olunan alacak miktarı gözetilerek koşulları oluşmadığından reddine karar verildiği , kararın usul ve yasaya uygun olduğu anlaşılmıştır.

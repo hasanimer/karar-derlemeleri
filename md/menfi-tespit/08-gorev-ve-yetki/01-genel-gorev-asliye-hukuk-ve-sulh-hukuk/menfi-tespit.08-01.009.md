@@ -73,6 +73,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle;1-Davacı vekilinin istinaf başvurusu
 
 ## Bursa BAM 15. HD 2024/950 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1217613700)
+
 Davacı vekili dava dilekçesi ile ; ... İcra Dairesinin E. Sayılı dosyası ile davalı alacaklı olan ... ... ve Madeni Yağlar Tic.
 
 …
@@ -138,6 +140,8 @@ Bu durumda ilk derece mahkemesince, davacının takip borçlusu olmaması bu ned
 2-6100 Sayılı HMK'nın 353/1-a-3 maddesi gereğince Antalya 4. Asliye Ticaret Mahkemesinin 26/04/2023 tarih ve ... Esas - ... Karar sayılı KARARININ KALDIRILMASINA …
 
 ## Bursa BAM 4. HD 2024/863 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1216347600)
 
 Davacı dava dilekçesinde; davalı takip alacaklısının Bursa 11. İcra Müdürlüğünün ... Esas sayılı dosyası üzerinden 89/3 haciz ihbarnamesi gönderimi sağlayarak tarafını borçlu saydığını, alacaklı yana borcunun bulunmadığını, borcu kabul etmediğini, söz konusu borçla bir ilgilisinin bulunmadığını, borçlu sayılmasının ve aleyhe işlem yapılmasının haksız ve hukuka aykırı olduğunu, izah edilen nedenlerle, davasının kabulü ile 89/3'e dayalı olarak aleyhine kesinleştirilen icra takibinde borcu olmadığının tespit edilmesini, davalının haksız ve kötü niyetli icra takibinin durdurulmasını, yargılama giderleri ve vekalet ücretinin karşı tarafa yükletilmesine karar verilmesini talep etmiştir.
 
@@ -207,6 +211,8 @@ MAHKEME KARARI: İstanbul 1. Asliye Ticaret Mahkemesi'nin 01/11/2023 tarihli 202
 H Ü K Ü M: Yukarıda açıklanan nedenlerle:1-Davalılar vekilinin istinaf isteminin kabulü ile, 6100 sayılı HMK'nın 353/1-a-6 maddesi gereğince, İSTANBUL 1. ASLİYE TİCARET MAHKEMESİ'nin 01/11/2023 tarihli 2023/337 E. - 2023/657 K. sayılı kararının KALDIRILMASINA …
 
 ## Bursa BAM 5. HD 2024/664 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1216448400)
 
 Davalı vekili cevap dilekçesi ile; takibe konu borcun ihtirazi kayıt ileri sürülmeksizin ödendiğini, müvekkilinin işlettiği otele getirilen müşterilere yönelik davacıların aktif rol üstlendiğini, ödemeleri şirket adına değil, bizzat kendi hesapları üzerinden yaptıklarını, davalının muhtelif tarihlerde davacılara hizmet verdiğini, davacıların kısmen ödeme yaptığını, davacı borçluların haksız ve yersiz olarak açtığı davanın konusuz kaldığından karar verilmesine yer olmadığına, mahkememiz aksi yönde ise davanın reddine, davacı borçluların %40'tan aşağı olmamak üzere inkar tazminatına mahkum edilmesine, yargılama giderleri ve vekalet ücretinin karşı tarafa yükletilmesine karar verilmesini talep etmiştir.
 

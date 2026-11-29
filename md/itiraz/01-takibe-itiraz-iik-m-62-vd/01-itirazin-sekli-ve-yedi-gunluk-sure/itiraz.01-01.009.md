@@ -189,6 +189,8 @@ Bu nedenle davacının bu davalı borçlu yönünden itirazın iptaline karar ve
 
 ## Bursa BAM 5. HD 2024/396 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1210788500)
+
 İlk derece mahkemesince, yukarıda açıklanan gerekçe doğrultusunda, davanın kısmen kabulüne karar verilmiş, bu karara karşı davacı vekili tarafından istinaf başvurusunda bulunulmuştur.
 
 …

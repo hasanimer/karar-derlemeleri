@@ -33,6 +33,8 @@ Somut olayda: Davacının dayandığı 01.08.1969 başlangıç tarihli ve 2 yıl
 
 ## Yargıtay 3. HD 2017/793 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/296837000)
+
 Somut olayda: Davacının dayandığı 01.08.1969 başlangıç tarihli ve 2 yıl süreli kira sözleşmesi hususunda taraflar arasında uyuşmazlık bulunmamaktadır. Bu durumda kiralanan TBK.nun konut ve çatılı işyeri kirası hükümlerine tabi olup, **TBK 347. maddesi uyarınca tahliye davası her dönemin sonunda açılabilecektir**. Son uzama yılı dava tarihine nazaran 01.08.2015 tarihinde sona ermiş olup 05.09.2014, 18.09.2014, 30.09.2014 keşide tarihli feshi ihbar 01.08.2015-01.08.2016 dönemi için süresinde yapılmış ise de
 
 31.07.2015 tarihinde açılan dava süresinde değildir. Davanın en erken dönem sonu olan 01.08.2015 tarihinden sonra (bu tarih dahil) açılması gerekir.

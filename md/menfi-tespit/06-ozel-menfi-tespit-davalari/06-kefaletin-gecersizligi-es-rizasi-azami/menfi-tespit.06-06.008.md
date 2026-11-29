@@ -103,6 +103,8 @@ Türk Borçlar Kanunu'nun 581 ve devamı maddelerinde; kefalet sözleşmesinin d
 
 ## Bursa BAM 5. HD 2021/100 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1212422500)
+
 Davalı vekili cevap dilekçesinde özetle; davacının davada hukuki yararı bulunmadığını, zira .... ......Asliye Ticaret mahkemesi dosyasında kredideki kefalet nedeniyle davalıya borçlu olmadığının kabulüne karar verildiğini, kararın kesinleştiğini, dava konusu senedin görüldüğünde vadeli senet olduğunu, kanunda öngörülen sürelerin geçerek zamanaşımına uğradığını, bu nedenle kambiyo senedi vasfını yitirdiğini, davacı aleyhine başlatılmış bir takip bulunmadığını, davacının bankaya başvurmak suretiyle senet ile ilgili sorumluluğunun bulunup bulunmadığını teyit etmeyi talep edebilecekken davayı açmakta hukuki yararı bulunmadığını, aleyhine kötü niyet tazminatına hükmolunmasını talep etmiştir.
 
 …

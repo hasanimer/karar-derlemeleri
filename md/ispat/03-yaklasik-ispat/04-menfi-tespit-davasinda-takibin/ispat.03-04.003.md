@@ -48,6 +48,8 @@ Davalı vekilinin ilk derece mahkemesi kararına ilişkin istinaf başvurusunun 
 
 ## Bursa BAM 5. HD 2024/333 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209067500)
+
 İlk derece mahkemesince, talebin kabulüne karar verilmiş olup, karara karşı talep eden vekili tarafından istinaf başvurusunda bulunulmuştur.
 
 …

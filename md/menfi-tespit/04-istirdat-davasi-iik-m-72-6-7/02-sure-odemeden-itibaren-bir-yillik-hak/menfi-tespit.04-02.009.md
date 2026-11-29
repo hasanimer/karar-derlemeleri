@@ -96,6 +96,8 @@ Tüm dosya kapsamı bir bütün olarak değerlendirildiğinde; her ne kadar dava
 
 ## Bursa BAM 5. HD 2024/558 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1210716300)
+
 Davalı vekili cevap dilekçesi ile; görev ve zamanaşımı itirazı ile birlikte müvekkilinin takip alacağını 29/08/2013 tarihinde ..... ..... isimli kişiye temlik ettiğini, dava tarihi itibariyle alacağının kalmadığından husumet itirazlarının bulunduğunu, senet üzerindeki imzanın murise ait olduğu konusundaki şüphesinin keşideci kardeşi tarafından giderilmesi sebebiyle takip yaptığını, davacıların takipten, bonodan ve murise ait hesaptan tahsil edilen paradan çok öncesinden haberdar olduklarını belirterek davanın reddine karar verilmesini talep etmiştir.
 
 …

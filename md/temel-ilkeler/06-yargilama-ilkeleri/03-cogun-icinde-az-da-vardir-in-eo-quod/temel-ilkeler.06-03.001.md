@@ -26,6 +26,8 @@ Fıkrada ayrık durum öngörülmediğinden, davacı tarafından açılan dava i
 
 ## Yargıtay İBK 20.05.2004 tarihli, 2003/1 E., 2004/1 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16203700)
+
 2762 sayılı VK.nundan çok sonra yürürlüğe giren 3402 sayılı Kadastro Kanununun 12/3. fıkrasında öngörülen on yıllık hak düşürücü süre, en geniş ve en kapsamlı "ayni hak olan mülkiyet hakkının bile ortadan kaldırılması sonucunu doğururken, mülkiyet hakkına oranla daha çok dar kapsamlı, çok daha az yetkileri içeren bir sınırlı (fer'i) ayni hak olan taşınmaz yükünün hak düşürücü süre dışında kaldığının kabulüne olanak bulunmamaktadır." Zira çoğun içinde az da vardır.
 
 ## Yargıtay HGK 2019/1217 K.

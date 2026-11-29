@@ -117,6 +117,8 @@ gerekmiştir.
 
 ## Bursa BAM 5. HD 2021/955 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1215487200)
+
 Davacı vekili, davalı ile müvekkili arasında ticari ilişki bulunduğunu, alım satım ilişkisi kapsamında iade edilen çeklerden dolayı icra takibi yapıldığını, cari hesap ekstresine göre davalının müvekkiline ödenmemiş borcu bulunduğunu, davalının 182.500 TL çek alacağı bulunmasına karşılık, davacıya 10.11.2015 tarihine kadar ödemesi gereken 252.216,82 TL borcu bulunduğunu, bakiye alacaklarının 69.716,82 TL olduğunu, iade edilen çekler bahane edilerek haksız takip yapıldığını ileri sürerek, davalıya borçlu olmadıklarının tespitini, Bursa ... İcra Müdürlüğünün ...... ve ....... sayılı takiplerin iptalini, kötüniyet tazminatının tahsilini talep ve dava etmiştir.
 
 Davalı vekili, menfi tespit davası açılması için gereken bir yıllık zamanaşımı süresinin dolduğunu, çeklerin ticari ilişki kapsamında verildiğini davacının ispatlayacağını, kambiyolarda mücerretlik ilkesinin bulunduğunu, senede karşı iddiaların senetle ispatlanması gerektiğini, davacının borçlu olduğunu ikrar ettiğini belirterek, davanın reddini, icra inkar tazminatının tahsilini istemiştir.
@@ -130,6 +132,8 @@ Mahkemece, davacının ticari defterlerine göre çeklerin cari hesap karşılı
 Somut olayda, davacı taraf, cari hesaptan kaynaklanan alacağına dayanarak, davalının çeke dayalı icra takiplerinden dolayı takas mahsup kapsamında menfi tespit istemli dava açtığı, davacının takas mahsuba dayalı alacağını ispatlaması gerektiği, davacı defterlerinin dayanak belgelerle doğrulanmadığı sürece tek başına delil olarak kabul edilemeyeceği, dava dilekçesinde münhasıran davalı defterine de dayanılmadığı, dava dilekçesinde yemin deliline dayanıldığı, davacı vekiline yemin delilini kullanıp kullanmadığı hatırlatılarak, neticesine göre bir karar vermek gerekirken, yazılı şekilde hüküm tesisi doğru olmadığından, davalı vekilinin istinaf başvurusunun kabulüne, mahkemenin kararının kaldırılmasına, dosyanın ilk derece mahkemesine gönderilmesine, istinaf karar içeriğine göre davacı vekilinin istinaf başvurusunun şimdilik incelenmesine yer olmadığına karar verilmiştir.
 
 ## Bursa BAM 5. HD 2021/917 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1214947200)
 
 Davalı ... vekili cevap dilekçesinde özetle; açılan davayı kabul etmediğini, 30/12/2009 tarih 50.000,00 TL ve 30/01/2010 tarih 50.000,00 TL bedelli çeklerin karşılıksız çıkması nedeniyle bedelsiz kaldığını ve iade edilerek karşılığında 200.000,00 TL bedelli çekin alındığını, ödeme olarak ayrıca............'e ait 30/12/2009 keşide tarihli 10.000,00 TL bedelli çek ile ödeme yapıldığını, 200.000,00 TL bedelli çekin teminat olarak alınmadığından davanın reddini talep etmiştir.
 

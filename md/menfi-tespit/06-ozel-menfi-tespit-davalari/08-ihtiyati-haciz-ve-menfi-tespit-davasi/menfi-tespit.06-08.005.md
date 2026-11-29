@@ -165,6 +165,8 @@ Bu kapsamda talep eden borçlunun itiraz anında muteber icra takibi bulunmadı�
 
 ## Bursa BAM 13. HD 2024/1736 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1217424000)
+
 Davalı vekili cevap dilekçesinde; davanın genel mahkeme olan Asliye Hukuk Mahkemesinde görülmesi gerekmekte olup; davaya karşı görev itirazlarının olduğunu, davayı kesinlikle kabul etmemekle birlikte; müvekkili şirket tarafından mahkeme ilamları dayanak gösterilmek suretiyle icra takip işlemi yapılmış olması sebebiyle davanın Adalet Bakanlığına yöneltilmesi gerektiğinden davanın husumet nedeniyle usulden reddine karar verilmesi ve davacı tarafın iş bu davaya ilişkin iddialarını idare mahkemesinde adalet bakanlığına husumet yönelterek açacağı tam yargı davasına konu etmesi gerektiğini,...
 
 …

@@ -212,6 +212,8 @@ Dava dilekçesi, delil tespiti raporu ve cevap dilekçesi dikkate alındığınd
 
 ## Bursa BAM 10. HD 2021/49 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1213348000)
+
 Davacı teminat yatırmadığından ihtiyati haczin uygulanmadığı, davacı teminatın yatırması ile ihtiyaten haciz konulması için yeniden ihtiyati haciz kararı verilmesini talep etmiştir.
 
 Mahkemenin 12/08/2020 tarihli ara kararı ile; dosyaya celp edilen Bursa ...... Asliye Hukuk Mahkemesinin .../... Değişik İş dosyasında düzenlenen delil tespiti dosyası, Bursa .... Sulh Hukuk Mahkemesinin ... Sulh Hukuk Mahkemesinde düzenlenen .../... delil tespiti dosyası, Bursa .... Asliye Hukuk Mahkemesinin .../.... Değişik iş sayılı delil tespiti dosyası, davalının sunduğu tapu kaydı ve yangın tespit tutanağı ile haksız fiilin gerçekleşmesinde davalıların kusuruna yönelik yaklaşık ispata yeter delilin bulunmadığı, dosyaya celp edilen kusur raporları arasında çelişkinin bulunduğundan alacağın varlığı ile muacceliyete ilişkin ihtiyati haczin yasal koşullarının gerçekleşmediği kanaatiyle ihtiyati haciz talebinin reddine karar verilmiştir.

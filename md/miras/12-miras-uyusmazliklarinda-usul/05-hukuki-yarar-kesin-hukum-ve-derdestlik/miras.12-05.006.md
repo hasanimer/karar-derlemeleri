@@ -31,6 +31,8 @@ Taraflarca düzenlenen sözleşmede irade serbestiyeti çerçevesinde devir bede
 
 ## Bursa BAM 13. HD 2023/1830 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203890000)
+
 Dava; davacı sigorta şirketi tarafından, zarar gören hak sahiplerine ödenen tazminatın ZMMS poliçesi kapsamında sigortalı mirasçıları olan davalılardan rücuen tazmini istemine ilişkindir.
 
 …

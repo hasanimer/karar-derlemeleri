@@ -112,6 +112,8 @@ Karar sayılı kararının Dairemizce Re'sen kaldırılmasına, 6100 sayılı HM
 
 ## Bursa BAM 5. HD 2021/1035 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1215772400)
+
 Mahkemece, davacı vekilinin dava dilekçesinde talep etmiş olduğu ihtiyati tedbir talebinin İİK'nın 72/2. maddesine yönelik olduğu, dava dilekçesi, tüm dosya kapsamı dikkate alınarak yaklaşık ispat koşullarının gerçekleştiği kanaatine varıldığından bahisle dava değerinin %15'i olan 61,200,00 TL teminat mahkeme veznesine depo edildiğinde icra takibinin dava tarihi olan 07/04/2021 tarihinden önce başlatılmaması kaydıyla davalı tarafça başlatılacak icra takiplerinin tedbiren durdurulmasına, her ne kadar davacı vekili tarafından hesap kat etme ve tahsilat işlemlerinin de tedbiren durdurulması talep edilmiş ise de davalı banka tarafından hesap kat ihtarı tanzim edilmesinin hesap kat ihtarnamesinde belirlenen miktarın tahsil edilmesine dair işlem yapılması anlamına gelmeyeceği, tahsilat işlemleri talebinin ise somutlaştırılmadığı tespit edildiğinden işbu taleplere yönelik ihtiyati tedbir taleplerinin reddine dair karar verildiği görülmüştür.
 
 …

@@ -120,6 +120,8 @@ HÜKÜM: Ayrıntısı ve gerekçesi yukarıda açıklandığı üzere:Davalı ve
 
 ## Bursa BAM 13. HD 2024/271 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209535900)
+
 Davalı vekili cevap dilekçesinde; ara buluculuk dava şartı yerine getirilmeden dava ikame edilmiş olması nedeniyle davanın usulden reddi gerektiğini, açılan davayı kabul etmediklerini, davacı .... Turizm Gıda San.ve Tic.Ltd.Şti., "....Balıkesir” adresinde bulunan .... ....
 
 …

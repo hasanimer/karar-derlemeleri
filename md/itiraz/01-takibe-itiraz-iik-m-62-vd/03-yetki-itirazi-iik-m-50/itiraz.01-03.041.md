@@ -45,6 +45,8 @@ Ankara 10. Asliye Ticaret Mahkemesi'nin 27/03/2019 tarihli ... Karar sayılı ka
 
 ## Bursa BAM 7. HD 2021/514 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1214167800)
+
 Davacı vekili dava dilekçesinde, taraflar arasında mal alışverişine ilişkin cari hesap ilişkisi bulunduğunu, cari ilişkiye dayanılarak yapılan icra takibinde davalının borca ve yetkiye itiraz ettiğini, borcun para borcuna ilişkin olması nedeniyle alacaklı davalının yerleşim yerinin yetkili olması nedeniyle icra dairesinin yetkisine yapılan itirazın haksız olduğunu, davacının davalının sipariş ettiği ürünlerin sipariş formuna uygun şekilde üretilerek irsaliyeli fatura düzenlenerek ambar firması ile davalıya gönderildiğini, malların davalı firma çalışanına teslim edilmesine rağmen hiçbir gerekçe ileri sürülmeksizin iade edildiğini, söz konusu malların sipariş üzerine üretilen özel mallar olması nedeniyle başka bir yerde kullanılmasının mümkün olmadığını, bedellerinin de ödenmediğini, davalıya gönderilen ihtarnameye ve yapılan takibe rağmen bedellerinin ödenmediğini, itirazın haksız olduğunu belirterek Bursa .....
 
 …
@@ -93,6 +95,8 @@ Karşı tarafın akdi ilişkiyi inkâr etmesi halinde tacir, öncelikle akdi ili
 sözleşmedeki edimini ifa ettiği gözetildiğinde emsal yargıtay kararında belirtildiği üzere, sekiz günlük süre içinde itiraz edildiği taktirde, fatura içeriğinin sözleşmeye uygun olduğunu ispat külfeti faturayı veren tarafa ait iken, sekiz günlük sürenin geçmesinden sonra itiraz edilmesi halinde, fatura içeriğinin sözleşmeye uygun olmadığını ispat külfeti faturayı alan tarafa ait olacaktır. Davalı, dava dışı işçinin ücret bordrosuna göre aylık brüt ücretinin 2.793,68 TL, davacı ise ekli tabloya göre 5.587,00 TL olduğu iddia ederek sözleşmede kararlaştırılan oran üzerinden hizmet bedeli alacağı talep etmiştir. Takibe dayanak yapılan faturalar sözleşmede belirlenen oran üzerinden hesaplanmıştır. Davalının yasal 8 günlük süre içerisinde faturalara itiraz etmemesi nedeniyle fatura içeriğini yani hesaplamaya esas alınan dava dışı işçinin brüt aylık ücretinin 5.587,00 TL olduğu kabul edilmiş sayılacağından davalının istinaf nedenleri yerinde görülmemiştir. Açıklanan nedenlerle ilk derece mahkemesinin kararında usul ve yasaya aykırı bir yön bulunmadığından, HMK 353/1.b.1 bendi uyarınca davalı vekilinin istinaf başvusunun esastan reddine karar verilmiş aşağıdaki şekilde hüküm kurulmuştur.
 
 ## Bursa BAM 7. HD 2021/465 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1214237800)
 
 Davacı vekili dava dilekçesinde, davacının davalı borçluyla aralarındaki ticari ilişkiye istinaden toplamda 54.480,00.-TL tutarında mal satışı yaptığını, davalının davacı şirkete cari hesabın 37.760,00.-TL’sını ödemek için çek gönderdiğini söylemesine rağmen davacı şirketçe bahse konu çekin bulunamadığını, bunun üzerine davacının bahse konu çek için zayi belgesi verilmesi talebiyle mahkemeye başvurduğunu, Bursa ....
 

@@ -160,6 +160,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusun
 
 ## Bursa BAM 7. HD 2024/719 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1217612900)
+
 Davalı ... cevap dilekçesinde, ödeme emri tebliğ edilmediğini, davacıya borcu olmadığını, alacak konusu senedin zamanaşımına uğradığını, senedin kambiyo senedi vasfında olmadığını belirterek davanın reddini talep etmiştir.
 
 …

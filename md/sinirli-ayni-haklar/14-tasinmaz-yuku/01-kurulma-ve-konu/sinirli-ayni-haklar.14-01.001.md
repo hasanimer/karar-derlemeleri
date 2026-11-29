@@ -43,6 +43,8 @@ ilişkinin kurulduğu tarih itibarıyla yürürlükte olan kanun hükümlerine u
 
 ## Yargıtay İBK 20.05.2004 tarihli, 2003/1 E., 2004/1 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16203700)
+
 VK.nun 26, 27, 28, 29, 30 ve 31. maddeleri mukataalı ve icareteyali vakıf malların tasfiyesine yönelik olup, bir yandan bu tür vakıfların yeniden kurulması yasaklanırken, diğer yandan önceki hukuk döneminde kurulmuş olan bu türden vakıfların sona erdirilmesi amaçlanmıştır. O halde bu tür vakıf taşınmaz mallar kamu malı niteliğinde kabul edilse idi, hiç kuşkusuz bunların doğrudan Devlet mülkiyetine geçmesini sağlayacak bir düzenleme getirmesi gerekirdi. 2762 sayılı VK.nun 29. maddesinde açıklanan taviz bedeli; bugünkü hukuk karşısında gerek uygulamada ve gerekse öğretide "taşınmaz yükü" olarak nitelendirilmektedir. (TMK.nun m. 839, MK.nun m. 764). Ancak taviz bedeli nedeniyle mevcudiyeti kabul edilen taşınmaz yükünün, TMK.nun 731 (MK.nun 657). maddesi kapsamında bir yasal kısıtlama sayılmasına olanak yoktur.
 
 ## Yargıtay HGK 2010/692 K.

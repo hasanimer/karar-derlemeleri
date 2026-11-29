@@ -143,6 +143,8 @@ Açıklanan nedenlerle, dava konusu 6306 sayılı Kanun’un Uygulama Yönetmeli
 
 ## Danıştay İDDK 2024/1415 E., 2024/3473 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196419900)
+
 Uyuşmazlık konusu olayda; imar planına askı süresi içinde itiraz edildiğine göre, dava açma süresinin İdari Yargılama Usulü Kanunu'nun 11. maddesi kapsamında belirlenmesi gerektiği, bu bakımdan, yapılan itiraza otuz gün içinde bir cevap verilmemiş ise, itirazın zımnen reddedilmiş olması nedeniyle ilan tarihinin son gününü izleyen altmış gün içinde davanın açılması gerektiği, …
 
 Belirtilen süreler geçtikten sonra cevap verilmesi halinde dava açma hakkının ihya olduğundan söz edilemeyeceği, zira İdari Yargılama Usulü Kanunu'nun 10. maddesinin 2. fıkrasında, yetkili idari mercilerce dava açma süresi geçtikten sonra verilen cevap üzerine tebliğ tarihini izleyen günden itibaren altmış gün içinde dava açılabileceği belirtildiği halde 11. maddesinde, davanın açılmaması veya davanın süreden reddi hallerinde, sonradan yetkili mercilerce cevap verilmesi durumunda, işlemin tebliğinden itibaren altmış gün içinde davanın açılabileceğine dair bir hüküm bulunmadığı, dolayısıyla yetkili mercilerce ne zaman cevap verileceği belli olmayan bir durumda, dava süresinin yorum yoluyla süresi belirsiz bir zamana kadar uzatılmasının mümkün olmadığı, …
