@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2022/1351 E., 2023/3612 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/995614200)
+
 Davacı tarafından, davaya konu plan değişikliklerinin nüfus ve trafik yoğunluğunu arttıracağı, nüfus artışı ile beraber sosyal donatı ihtiyacı oluşacağı, mevcutta alandaki sosyal donatı alanlarının zaten yetersiz olduğu, uyuşmazlık konusu plan değişiklikleri ile donatı alanlarının daha da azalacağı, idarelerince 21.07.2014 tarihinde onaylanan 1/5000 ölçekli nazım imar planında olduğu gibi anılan taşınmazlara kentsel hizmet alanı fonksiyonu verilmesi gerektiği ileri sürülmüştür.
 
 …
@@ -34,6 +36,8 @@ Bu karara karşı yapılan istinaf başvurusu üzerine, … Bölge İdare Mahkem
 karşısında, Mahkeme kararına dayanak alınan bilirkişi raporunda yer verilen tespitlerin dava konusu plan değişikliğini kusurlandırmayacağı sonucuna varıldığından, dava konusu plan kararlarında şehircilik ilkeleri, planlama esasları ve kamu yararına aykırı olmadığı gerekçesiyle istinaf isteminin kabulüne, anılan İdare Mahkemesi kararının kaldırılmasına ve davanın reddine karar verilmiş ve bu karar temyiz edilmeksizin kesinleşmiştir.
 
 ## Danıştay 6. D. 2021/9302 E., 2023/2147 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/986761900)
 
 Temyize konu kararda;
 Danıştay Altıncı Dairesinin bozma kararına uyularak aynı bilirkişi heyeti aracılığıyla mahallinde yeniden yaptırılan keşif ve bilirkişi incelemesi sonucunda düzenlenen bilirkişi raporu ile dosyada yer alan bilgi ve belgelerin birlikte değerlendirilmesinden, 1/5000 ölçekli nazım imar planında ve 1/100.000 ölçekli çevre düzeni planında tarım alanı kullanımında kalan, Ankara İl Tarım Müdürlüğünün görüş yazısında vasfı mutlak tarım arazisi olarak belirlenen taşınmazın çevresinde farklı kanuni düzenlemelere göre yapılmış bulunan altyapıların ve diğer taşınmazların durumunun uyuşmazlık konusu alanın kullanımını değiştirmeyeceği, bu alanın çok yakınında sanayi tesisi bulunmadığı, benzinlik, un fabrikası vb. bazı küçük tesislerin mevcut olduğu, bu tesislerin özel istisnalar kapsamında var olduğu, kaldı ki salt bunların var oluşunun uyuşmazlık konusu taşınmazın tarımsal niteliğine herhangi bir etkisinin bulunmadığı, taşınmaza kurulmak istenilen tesisin hem burdaki toprakların hem civardaki toprakların hem de hakim rüzgar yönünde daha büyük alanların ve canlıların olumsuz etkilenmesine neden olabileceği, civardaki mevcut yapıların uyuşmazlık konusu alanının tarım amaçlı kullanıma engel
@@ -50,6 +54,8 @@ Fakültesinde "doçent" ünvanlı olan iki öğretim üyesinin "profesör" ünva
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin temyize konu ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2022/1679 E., 2022/5928 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/808161800)
 
 Temyize konu kararda; … İdare Mahkemesi'nin E:… esas sayılı dosyasında alınan bilirkişi raporu ile dava dosyasındaki bilgi ve belgeler değerlendirildiğinde, uyuşmazlık konusu "…" projesi ve bu projeye ilişkin dava konusu … tarih ve … sayılı "Çevresel Etki Değerlendirmesi Olumlu" kararının her bir uzmanlık alanı yönünden ilgili mevzuat kapsamında ayrı ayrı değerlendirildiği, değerlendirme yapılırken projenin ilgili alana yönelik olası etkilerinin çok yönlü olarak tartışıldığı, bu kapsamda projenin ilgili alanlar yönünden muhtemel veya kaçınılmaz olumlu/olumsuz etkileri ve bu etkilerin boyutunun "sürdürülebilir kalkınma" ve "sürdürülebilir çevre" ilkeleri ile birlikte değerlendirildiği, sonuç olarak projenin ve dava konusu "Çevresel Etki Değerlendirmesi Olumlu" kararının - hem her bir uzmanlık alanı yönünden ayrı ayrı hem de multidisipliner bir yaklaşımla genel olarak- işletme öncesi, işletme sırası ve işletme sonrasındaki dönem bağlamında ilgili teknik mevzuatı yönünden ve bilimsel açıdan uygun olduğunun belirtildiği görülmekle dava konusu … tarih ve … sayılı "Çevresel Etki Değerlendirmesi Olumlu" kararında hukuka ve mevzuata aykırılık bulunmadığı sonucuna varılmıştır.
 
@@ -68,6 +74,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin temyize kon ... İdar
 
 ## Danıştay 6. D. 2019/1283 E., 2022/3380 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785518800)
+
 Temyize konu kararda; dosyadaki bilgi ve belgeler ile yerinde yaptırılan keşif ve bilirkişi incelemesi sonucu düzenlenen bilirkişi raporunun birlikte değerlendirilmesinden, parselin araziye oturumunda aplikasyon hatası olmadığı, taşınmazın satışından sonra kullanımını değiştirmek amacıyla onaylanan imar planı değişikliklerinde kademeli birliktelik bulunmadığı ve plan yapımına dair esasların yerine getirilmediği, ayrıca dava konusu alanda bulunan ağaçlandırılmış alanın birçok farklı yöntemle korunmasının imar mevzuatı hükümlerine, şehircilik ilkelerine, planlama esaslarına ve kamu yararına uygun olduğu anlaşıldığından, alana ilişkin 1/5000 ölçekli nazım imar planında hukuka uyarlık görülmediği, davacı idarenin imar planı değişiklik talebinin davalı idare tarafından belediye meclisine sunulması ve talep hakkında meclis tarafından karar verilmesi gerekirken talebin imar ve şehircilik müdürlüğü tarafından reddedilmesine ilişkin … tarih ve … sayılı işlemde yetki yönünden hukuka uyarlık bulunmadığı sonucuna varılmıştır.
 
 …
@@ -81,6 +89,8 @@ Yargılama aşamasında, ...
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize konu …. İdare Mahkemesinin … tarih ve E:…
 
 ## Danıştay 6. D. 2020/10439 E., 2022/2476 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/783934700)
 
 …
 
@@ -102,6 +112,8 @@ Dava konusu işlemlerin iptaline ilişkin Mahkeme kararına yönelik olarak yap�
 
 ## Danıştay 6. D. 2018/9405 E., 2021/4612 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/680074500)
+
 Sakarya ili, Arifiye ilçesi, … Mahallesi, … sayılı parselin kamulaştırılmasına ilişkin büyükşehir belediye başkanlığı işlemi, bu işlemin dayanağı olan Sakarya 1. Organize Sanayi Bölgesi ilave alanı yer seçimi işlemi ile bu alanın tarım alanından çıkarılarak OSB genişleme alanına dahil edilmesine ilişkin 1/5000 ölçekli nazım imar planı ile 1/1000 uygulama imar planı revizyonunun iptali istemiyle açılan davanın reddi yolundaki ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararına karşı yapılan istinaf başvurusunun reddine dair … Bölge İdare Mahkemesi … İdari Dava Dairesince verilen … tarih ve E:…, K:… sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
 
 …
@@ -113,6 +125,8 @@ Dosyadaki bilgi ve belgelerden; temyize konu idare mahkemesi kararında; aynı d
 Bu itibarla; İdare Mahkemesince, yukarıda belirtilen eksikliklerin giderilmesi amacıyla gerekirse mahallinde keşif de yapılmak suretiyle yeni bir bilirkişi incelemesi yapılması gerekmekte iken, herhangi bir teknik inceleme içermeyen bilirkişi raporuna dayanılarak davanın reddine ilişkin … İdare Mahkemesinin … tarih ve E:…
 
 ## Danıştay 6. D. 2018/799 E., 2021/4611 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/679674800)
 
 Sakarya ili, Arifiye ilçesi, … Mahallesi, … sayılı parselin kamulaştırılmasına ilişkin büyükşehir belediye başkanlığı işlemi, Bilim, Sanayi ve Teknoloji Bakanlığının … tarih ve … sayılı kamu yararı kararı, bu işlemlerin dayanağı olan Sakarya 1. Organize Sanayi Bölgesi ilave alanı yer seçimi işlemi ile bu alanı kapsayan 1/5000 ölçekli nazım imar planı ve 1/1000 ölçekli uygulama imar planı revizyonu ve alanın tarım alanından çıkarılmasına ilişkin 1/5000 ölçekli nazım imar planı değişikliğinin iptali istemiyle açılan davanın reddi yolundaki … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararına karşı yapılan istinaf başvurusunun reddine dair … Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen … tarih ve E:…, K:… sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
 
@@ -126,6 +140,8 @@ Bu itibarla; İdare Mahkemesince, yukarıda belirtilen eksikliklerin giderilmesi
 
 ## Danıştay 6. D. 2021/658 E., 2021/1197 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/661180900)
+
 Temyize konu kararda; dosyadaki bilgi ve belgeler ile bilirkişi raporunda yer alan tespit ve açıklamalar birlikte değerlendirildiğinde, dava konusu projenin, önemli çevresel etkilerinin olacağı, nitekim, gerek canlı ve bitki çeşitliliği ve gerekse de Kula ilçesinin ve projenin uygulanacağı sahanın tarımsal ve orman potansiyeli ile projenin olası etkileri dikkate alındığında, bilirkişi raporunda da vurgulanmış risk ve etkiler sebebiyle ÇED sürecinin işletilmesi ve neticede ortaya çıkan duruma göre iş ve işlemlerin gerçekleştirilmesi gerektiği sonucuna varılmıştır.
 
 …
@@ -138,6 +154,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize 
 
 ## Danıştay 6. D. 2017/4287 E., 2020/13498 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/644140800)
+
 İstanbul Büyükşehir Belediye Meclisinin … tarih ve … sayılı kararı ile kabul edilen İstanbul İli … (…) ve … (…) İlçelerinde III. Köprü İstanbul Boğazı Geçişi 1/5000 Ölçekli Nazım ve 1/1000 Ölçekli Uygulama İmar Planının iptali istemiyle açılan davanın reddi yolundaki … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararına karşı yapılan istinaf başvurusunun reddine dair … Bölge İdare Mahkemesi … İdari Dava Dairesince verilen … tarih ve E:…, K:… sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
 
 …
@@ -149,6 +167,8 @@ DANIŞTAY TETKİK HAKİMİ …'IN DÜŞÜNCESİ : Dosyanın incelenmesinden; İd
 … Bölge İdare Mahkemesi … İdari Dava Dairesince verilen … tarih ve E:…, K:… sayılı karar ve dayandığı gerekçe hukuk ve usule uygun olup bozulmasını gerektirecek bir sebep bulunmadığından, anılan kararın ONANMASINA …
 
 ## Danıştay 6. D. 2017/7547 E., 2020/12883 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/640087600)
 
 İdare Mahkemesince; yerinde yaptırılan keşif ve bilirkişi incelemesi üzerine düzenlenen raporun ve dosyanın birlikte değerlendirilmesinden, sit bölgeleri arasında kalmış, sitleri doğrudan etkileyen bir konumda bulunan uyuşmazlık konusu taşınmazın da içinde kaldığı etkileşim geçiş alanında, yapılan düzenlemelerin gerekçesi olarak, etkileşim geçiş alanı tarihi sit alanları arasında koruma kullanma esasları yerine ağırlıklı olarak mülkiyet sorunlarının çözümü şeklinde bir yaklaşım benimsendiği, ancak plana esas teşkil eden 15.09.2010 tarih ve 3770 sayılı koruma bölge kurul kararı ile daha önceki kurul kararları dikkate alındığında plandaki meselenin tarihi sit alanları ile tescilli yapılar ve menzil taşlarının bulunduğu koruma alanlarındaki düzenlemeler olduğu, buna karşın planda belirlenen 14 adet tarihi sit alanı ile etkileşim geçiş alanı arasındaki ilişkileri açıklayan, koruma-kullanma geliştirme ilkelerini belirleyen yaklaşımların ayrı ayrı değerlendirmelerinin bulunmadığı, planlama alanının geneline ilişkin özellikle mülkiyet sorunu üzerinden değerlendirmelerin yer aldığı, dava konusu taşınmazın da içinde kaldığı 13/08/2012 tarihli 1/5000 ölçekli Okmeydanı Tarihi Sit Alanları
 Koruma Amaçlı ve Etkileşim Geçiş Sahası Nazım İmar Planı’nın 2863 sayılı Kültür ve Tabiat Varlıkları Koruma Kanunu ile belirlenen koruma esaslarına, şehircilik ilkelerine, plan yapım ve yöntem tekniklerine uygun bulunmadığı sonucuna ulaşıldığı gerekçesiyle dava konusu işlemin iptaline karar verilmiştir.
@@ -168,6 +188,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin …
 
 ## Danıştay 6. D. 2018/223 E., 2020/12882 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/638211400)
+
 İdare Mahkemesince; yerinde yaptırılan keşif ve bilirkişi incelemesi üzerine düzenlenen raporun ve dosyanın birlikte değerlendirilmesinden, sit bölgeleri arasında kalmış, sitleri doğrudan etkileyen bir konumda bulunan uyuşmazlık konusu taşınmazın da içinde kaldığı etkileşim geçiş alanında, yapılan düzenlemelerin gerekçesi olarak, etkileşim geçiş alanı tarihi sit alanları arasında koruma kullanma esasları yerine ağırlıklı olarak mülkiyet sorunlarının çözümü şeklinde bir yaklaşımıyla benimsendiği, ancak plana esas teşkil eden 15.09.2010 tarih ve 3770 sayılı Koruma bölge kurul kararı ile daha önceki kurul kararları dikkate alındığında esas olarak bu plandaki meselenin tarihi sit alanları ile tescilli yapılar ve menzil taşlarının bulunduğu koruma alanlarındaki düzenlemeler olduğu görüldüğü, buna karşın planda belirlenen 14 adet tarihi sit alanı ile etkileşim geçiş alanı arasındaki ilişkileri açıklayan, koruma-kullanma geliştirme ilkelerini belirleyen yaklaşımların ayrı ayrı değerlendirmelerin bulunmadığı, buna karşın planlama alanının geneline ilişkin özellikle mülkiyet sorunu üzerinden değerlendirmelerin yer aldığı, bu yönü ile dava konusu taşınmazın da içinde kaldığı uyusmazlık
 konusu 13/08/2012 tarihli 1/5000 ölçekli Okmeydanı Tarihi Sit Alanları Koruma Amaçlı ve Etkileşim Geçiş Sahası Nazım İmar Planı’nın 2863 sayılı Kültür ve Tabiat Varlıkları Koruma Kanunu ile belirlenen koruma esaslarına, şehircilik ilkelerine, plan yapım ve yöntem tekniklerine uygun bulunmadığı sonucuna ulaşıldığı gerekçesiyle dava konusu işlemin iptaline karar verilmiştir.
 
@@ -180,6 +202,8 @@ konusu 13/08/2012 tarihli 1/5000 ölçekli Okmeydanı Tarihi Sit Alanları Korum
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin …
 
 ## Danıştay 6. D. 1989/1633 E., 1990/1385 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17815300)
 
 Yalnızca Orsenka 2 yapı kooperatifine ait parsellere ilişkin olup mevzii plan niteliğindeki ıslah imar planlarının, plan yapmak için yetki belgesi bulunan bir şehir plancısı tarafından hazırlanarak belediye meclisince onaylanmasında yukarıda açıklanan yasa ve yönetmelik hükümlerine aykırılık bulunmadığından, idare mahkemesince keşif ve bilirkişi incelemesi yaptırılarak dava konusu ıslah imar planının esası hakkında karar verilmesi gerekirken yukarıda yazılı gerekçe ile planının iptal edilmesinde isabet görülmemiştir.
 

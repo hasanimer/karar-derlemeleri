@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2022/8329 E., 2025/4305 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188493200)
+
 Denizli ili, Pamukkale ilçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmaza ait yapı kayıt belgesinin iptali üzerine yapılan denetim neticesinde ruhsata aykırı olarak bodrum ve zemin katında arka bahçe mesafesini doldurulduğu ve asma kat oluşturulduğu, çatı katında ise yeni bağımsız bölümler oluşturulduğu ve çatı alanının tamamının kullanıldığından bahisle, 3194 sayılı İmar Kanununun 32. maddesi uyarınca işlem yapılmasına ve aynı Kanunun 42. maddesi uyarınca 555.460,86-TL idari para cezası verilmesine ilişkin ... tarih ve ... sayılı Pamukkale Belediye Encümeni kararının iptali istenilmiştir.
 
 …
@@ -45,6 +47,8 @@ Davanın yukarıda özetlenen gerekçeyle yıkım yönünden davanın reddine �
 Yukarıda anılan 2577 sayılı Kanunun 46. maddesinde, Bölge İdare mahkemesinin temyiz incelemesine tabi tutulacak kararları sınırlı olarak sayılmış olup bakılan davanın konusunun ruhsatsız imalatın yıkımına ilişkin işlem ile yapı tatil zaptı işlemlerinin olduğu ve temyize konu edilen kısmın ruhsatsız imalatın yıkımına ilişkin işlem olduğu da dikkate alındığında, Bölge İdare Mahkemesi İdari Dava Dairesince yapılan istinaf incelemesi neticesinde verilen kararının bozulması istemiyle yapılan temyiz başvurusunun incelenmesine hukuken olanak bulunmamaktadır.
 
 ## Danıştay 4. D. 2025/973 E., 2025/2895 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173184300)
 
 İstanbul ili Beşiktaş ilçesi ... Mahallesi ... Sokak No:... ... ada ... sayılı parsel üzerindeki yerde ... tarih ve ... sıra sayılı yapı tatil tutanağı ile tespit edilen imara aykırılıklar ile birlikte binanın tamamının 2960 sayılı Boğaziçi Kanunu'nun 13. maddesinin 1. fıkrasının (a) bendi uyarınca yıktırılmasına ilişkin İstanbul Büyükşehir Belediye Encümeninin ... tarih ve ...-... sayılı kararının iptali istenilmiştir.
 
@@ -76,13 +80,19 @@ Temyize konu ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin ... tarih ve
 
 ## Danıştay 6. D. 2022/6241 E., 2025/1267 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207387200)
+
 Bu durumda, davacı tarafından temyize konu kararın yapı tatil tutanağına ve yıkıma ilişkin kısmı ile para cezasının 156.173,41-TL'lik kısmının temyiz edildiği, dava konusu yapı tatil tutanağı ile yıkım işleminin 2577 sayılı Kanunun 46. maddesinde sayılan temyize tabi dava konuları arasında bulunmadığı ve dava konusu para cezasının temyiz edilen kısmı olan 156.173,41-TL'nin 2022 yılı için belirlenen temyiz sınırının altında kaldığı, kaldı ki temyiz edilen kısmın dava tarihi itibarıyla da temyiz sınırının da altında kaldığı dikkate alındığında, temyize konu Bölge İdare Mahkemesi kararının bozulması istemiyle yapılan temyiz isteminin incelenmesine hukuken olanak bulunmamaktadır.
 
 ## Danıştay 6. D. 2023/5525 E., 2025/538 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202388000)
+
 Bu durumda, uyuşmazlığın yapının yıktırılmasına ve 1.422.889,20-TL idari para cezası verilmesine yönelik işlemden kaynaklandığı, davacı tarafından kararın redde ilişkin kısmının yani yapının yıktırılmasına ilişkin kısmının temyiz edildiği, yapının yıktırılmasına ilişkin işlemin 2577 sayılı Kanunun 46. maddesinde sayılan temyize tabi dava konuları arasında bulunmadığı dikkate alındığında, işbu davaya ilişkin olarak verilen İdare Mahkemesi kararına yönelik istinaf başvurusunun reddine ilişkin Bölge İdare Mahkemesi kararının bozulması istemiyle yapılan temyiz isteminin incelenmesine hukuken olanak bulunmamaktadır.
 
 ## Danıştay 6. D. 2024/4146 E., 2025/203 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1140439700)
 
 Danıştay Altıncı Dairesince verilen 28/02/2024 tarihli, E:2023/7297, K:2024/1377 sayılı kararın, 2577 sayılı İdari Yargılama Usulü Kanununun 54. maddesi uyarınca düzeltilmesi istenilmektedir.
 
@@ -110,13 +120,19 @@ Açıklanan nedenlerle, ... İdare Mahkemesince verilen ... tarihli, E:..., K:..
 
 ## Danıştay 6. D. 2023/3702 E., 2024/7931 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194860500)
+
 Bu durumda, uyuşmazlığın temyiz incelemesine konu kısmının yıkım ve 6.218,09-TL'lik idari para cezası verilmesine yönelik işlemden kaynaklandığı, yıkım işleminin 2577 sayılı Kanunun 46. maddesinde sayılan temyize tabi dava konuları arasında bulunmadığı ve idari para cezasının ise 2023 yılı için belirlenen temyiz parasal sınırının altında kaldığı dikkate alındığında, işbu davaya ilişkin olarak verilen Bölge İdare Mahkemesi kararının bozulması istemiyle yapılan temyiz başvurusunun incelenmesine hukuken olanak bulunmamaktadır.
 
 ## Danıştay 6. D. 2022/7333 E., 2024/7874 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190758900)
+
 Bu durumda, uyuşmazlığın yıkım ve 385.125,65-TL idari para cezası verilmesi işlemlerinden kaynaklandığı, mahkeme kararının idari para cezasına ilişkin kısmına yönelik istinaf kanun yoluna başvurulmadığından anılan kısmın kesinleştiği, yıkım işleminin ise 2577 sayılı Kanunun 46. maddesinde sayılan temyize tabi dava konuları arasında bulunmadığı dikkate alındığında, işbu davaya ilişkin olarak verilen Bölge İdare Mahkemesi kararının bozulması istemiyle davacı tarafından yapılan temyiz başvurusunun incelenmesine hukuken olanak bulunmamaktadır.
 
 ## Danıştay 6. D. 2022/2287 E., 2024/7587 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190758100)
 
 Dosyanın incelenmesinden, Antalya ili, Kemer ilçesi, ... Mahalle, ... ada, ... parsel sayılı taşınmazda ruhsatsız yapı yapıldığından bahisle 3194 sayılı Kanunun 32. maddesi uyarınca yapının yıkımına, aynı Kanunun 42. maddesi uyarınca 430.807,53-TL para cezası verilmesine ilişkin ... tarih ve ... sayılı Kemer Belediye Encümeni kararının iptali istemiyle açılan davada; ... İdare Mahkemesince dava konusu encümen kararının para cezasına ilişkin kısmının iptali, yıkıma ilişkin kısmı yönünden ise davanın reddi yolunda verilen ... tarihli, E:..., K:... sayılı karara karşı davacı tarafından dava konusu kararın yıkıma ilişkin kısmı yönünden istinaf başvurusunda bulunulduğu, yapılan istinaf başvurusunun ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen ... tarihli, E:..., K:... sayılı kararıyla reddedildiği ve davalı idare tarafından istinaf yoluna başvurulmadığından, kararın para cezasına ilişkin kısmının kesinleştiği ve uyuşmazlığın yıkıma ilişkin kısım yönünden devam ettiği görülmüştür.
 
@@ -124,9 +140,13 @@ Bu durumda, gelinen aşamada temyiz istemine konu kararın 3194 sayılı Kanunun
 
 ## Danıştay 6. D. 2023/488 E., 2024/7007 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185989400)
+
 Bu durumda, uyuşmazlığın yapı tatil tutanağı, yıkım ve 814.984,52-TL'lik idari para cezası verilmesine yönelik işlemden kaynaklandığı, davacı tarafından kararın redde ilişkin kısmının yani yapı tatil tutanağı, yıkım işlemi ile idari para cezasının 165.798,93-TL’lik kısmının temyiz edildiği, yapı tatil tutanağı ile yıkım işleminin 2577 sayılı Kanunun 46. maddesinde sayılan temyize tabi dava konuları arasında bulunmadığı ve davacı tarafından temyiz edilen idari para cezasının 165.798,93-TL’lik kısmının ise 2022 yılı için belirlenen temyiz sınırının altında kaldığı (2577 sayılı Kanunun Ek 1. maddesine göre 2022 yılı için temyiz sınırı 261.000,00-TL) dikkate alındığında, işbu davaya ilişkin olarak verilen İdare Mahkemesi kararına yönelik istinaf başvurularının reddine ilişkin Bölge İdare Mahkemesi kararının, ... tarih ve ... sayılı yapı tatil tutanağına ve yıkıma ilişkin kısmı ile para cezasının 165.798,93-TL'lik kısmının bozulması istemiyle yapılan temyiz başvurusunun incelenmesine hukuken olanak bulunmamaktadır.
 
 ## Danıştay 6. D. 2024/6453 E., 2024/6919 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184554100)
 
 Davalı Yıldırım Belediye Başkanlığı tarafından; savunma verilmemiştir.
 
@@ -135,6 +155,8 @@ Davalı Yıldırım Belediye Başkanlığı tarafından; savunma verilmemiştir.
 Bu durumda, uyuşmazlığın temyiz incelemesine konu kısmın yıkım ve 595.281,68-TL idari para cezası işlemlerinden kaynaklandığı, yıkım işleminin 2577 sayılı Kanunun 46. maddesinde sayılan temyize tabi dava konuları arasında bulunmadığı ve idari para cezasının ise 2024 yılı için belirlenen temyiz sınırının altında kaldığı dikkate alındığında, işbu davaya ilişkin olarak verilen İdare Mahkemesi kararına yönelik istinaf başvurularının reddine ilişkin Bölge İdare Mahkemesi kararının bozulması istemiyle taraflarca yapılan temyiz isteminin incelenmesine hukuken olanak bulunmamaktadır.
 
 ## Danıştay 13. D. 2024/2986 E., 2024/4906 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1110576400)
 
 Muğla Büyükşehir Belediye Başkanlığınca 12/08/2024 tarihinde gerçekleştirilen "Muğla İli, Menteşe İlçesi, ... Mahallesi, ... ada, ... parsel numaralı, ‘Bir Bodrum Bir Zemin Bir Asma ve Dört Normal Katlı İşhanı, Beş Katlı Betonarme Bina ve Arsa’ nitelikli taşınmaz üzerinde bulunan ‘2.564,33 m² İnşaat Alanlı 1. Blok B+5 Katlı ve 2.829,51 m² İnşaat Alanlı 2.
 
@@ -161,11 +183,15 @@ Bu itibarla, söz konusu binaların yıkımı işinin hurda bedeli karşılığ�
 
 ## Danıştay 6. D. 2024/1422 E., 2024/3546 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161192500)
+
 Dosyanın incelenmesinden, Ankara ili, Pursaklar ilçesi, ... ada, ... parsel sayılı taşınmaz üzerinde bulunan yapıda mimari projesine aykırı imalatlar yapıldığından bahisle 3194 sayılı İmar Kanununun 32. maddesine göre tebliğ tarihinden itibaren 30 gün içerisinde mimari projeye aykırılıkların giderilmesi, süresi içerisinde mimari projeye aykırılıkların proje tadilatı yapılarak veya aykırı imalatların yıkılarak onaylı ruhsat ve eki projelere uygun hale getirilmediği takdirde yapı için yıkım kararı alınmasına ve 3194 sayılı İmar Kanununun 42. maddesi uyarınca davacıya yapı müteahhidi sıfatıyla 802.650,01-TL imar para cezası uygulanmasına ilişkin Pursaklar Belediye Encümeninin ... tarih ve ... sayılı işleminin iptali istemiyle açılan davada, dava konusu işlemin idari para cezasına ilişkin kısmının iptali, yapı için yıkım kararı alınmasına ilişkin kısmı yönünden davanın reddi yolundaki ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı karara karşı davacı tarafından yapılan istinaf başvurusunun reddine dair ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen ... tarih ve E:..., K:... sayılı kararın, davacı tarafından temyiz edildiği anlaşılmıştır.
 
 Yukarıda anılan 2577 sayılı Kanunun 46. maddesinde, bölge idare mahkemesinin temyiz incelemesine tabi tutulacak kararları sınırlı olarak sayılmış olup bakılan davanın konusunun, 3194 sayılı Kanunun 42. maddesi uyarınca davacıya yapı müteahhidi sıfatıyla 802.650,01-TL imar para cezası verilmesi ve yapı için yıkım kararı alınmasına yönelik işlem olduğu, Mahkemece dava konusu işlemin idari para cezasına yönelik kısmının iptaline ilişkin kısmına karşı istinaf başvurusunda bulunulmadığından anılan kısmın kesinleştiği, temyize konu kısmın ise dava konusu işlemin yapı için yıkım kararı alınmasına yönelik kısmı olduğu, gelinen aşamada dava konusu işlemin yapı için yıkım kararı alınmasına yönelik davanın reddine ilişkin Mahkeme kararına karşı yapılan istinaf başvurusu üzerine Bölge İdare Mahkemesi İdari Dava Dairesince verilen kararın kesin olarak verilmesi gereken dava konularına ilişkin olduğu, dolayısıyla temyiz istemine konu edilmesine anılan Kanun kapsamında imkan bulunmadığı sonucuna ulaşılmıştır.
 
 ## Danıştay 6. D. 2023/3073 E., 2024/1817 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1058055500)
 
 Antalya ili, Manavgat ilçesi, … Mahallesi, … ada, … parsel sayılı taşınmaz üzerinde bulunan otel yapısında tespit edilen ruhsat ve eki projesine aykırılıkların 3194 sayılı İmar Kanunu'nun 32. maddesi gereğince, ruhsata bağlanması için bir ay süre verilmesine ruhsata bağlanmaması veya yıkılmaması halinde yıktırılmasına ve aynı Kanunun 42. maddesi uyarınca toplam 3.887.669,12-TL para cezası verilmesine ilişkin … tarih ve … sayılı Manavgat Belediye Encümeni kararının iptali istenilmiştir.
 
@@ -190,6 +216,8 @@ Kararın, 3194 sayılı Kanunun 42. maddesinin 2. fıkrasının (ç) bendi uyar�
 Davanın yukarıda özetlenen gerekçeyle reddine Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun gerekçe eklenmek suretiyle reddi yolundaki temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının, 3194 sayılı Kanunun 42. maddesinin 2. fıkrasının (ç) bendi uyarınca verilen para cezasına ilişkin kısmı yönünden oybirliğiyle, diğer kısımları yönünden ise oyçokluğuyla BOZULMASINA …
 
 ## Danıştay 6. D. 2022/4250 E., 2023/4507 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/990829900)
 
 Dava konusu işlemin iptali yolunda … İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı karar, taraflarca temyiz edilmektedir.
 

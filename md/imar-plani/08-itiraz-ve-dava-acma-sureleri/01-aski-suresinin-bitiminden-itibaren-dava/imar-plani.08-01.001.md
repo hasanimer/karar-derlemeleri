@@ -105,6 +105,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2022/3302 E., 2025/5543 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205053700)
+
 Mersin ili, Toroslar ilçesi, ... Mahallesi, ... ada, ... ve ... parsel ile ... ada, ... parsel sayılı taşınmazların bulunduğu alanda 1/5000 ölçekli nazım imar planı yapılmasına ilişkin Mersin Büyükşehir Belediye Meclisinin ... tarih ve ... sayılı kararının iptali istenilmiştir.
 
 …
@@ -130,6 +132,8 @@ Bununla birlikte, 1/1000 ölçekli uygulama imar planının uygulama işlemi nit
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin İdare Mahkemesi kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:...
 
 ## Danıştay 6. D. 2024/6207 E., 2025/2654 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163704200)
 
 Trabzon ili, Yomra ilçesi, ... Mahallesi, ... ada, ... sayılı parseli kapsayan alanda Yomra Belediye Meclisi'nin ... tarih ve ... sayılı kararı ile kabul edilerek Trabzon Büyükşehir Belediye Meclisi'nin ... tarih ve ... sayılı kararı ile onaylanan 1/1000 ölçekli revizyon ve ilave uygulama imar planının ve dayanağı 1/5000 ölçekli nazım imar planının iptali istenilmiştir.
 
@@ -179,6 +183,8 @@ Davanın reddine ilişkin Danıştay Altıncı Dairesinin temyize konu 15/10/202
 
 ## Danıştay 6. D. 2024/5468 E., 2024/8005 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194409500)
+
 İstanbul ili, Beşiktaş İlçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmazı da kapsayan alanda 30/11/2022 tarihinde onaylanan Kentsel Dönüşüm ve Gelişim Alanına İlişkin 1/5000 ölçekli Koruma Amaçlı Nazım İmar Planı ile 1/1000 ölçekli Koruma Amaçlı Uygulama İmar Planı Değişikliği ve anılan planlarda taşınmaza verilen fonksiyonlar ile plan notlarının "ibadet alanı" ve "zemin altı otopark" alanına ilişkin kısımların iptali istemiyle açılan davanın süre aşımı nedeniyle reddi yolundaki ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararına karşı yapılan istinaf başvurusunun reddine dair ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen ... tarih ve E:... K:... sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
 
 …
@@ -190,6 +196,8 @@ Bakılan uyuşmazlıkta da, davacı tarafından askı süresi içerisinde itiraz
 ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen ... tarih ve E:... K:... sayılı karar ve dayandığı gerekçe hukuk ve usule uygun olup bozulmasını gerektirecek bir sebep bulunmadığından, anılan kararın ONANMASINA …
 
 ## Danıştay 6. D. 2024/641 E., 2024/7547 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1147437700)
 
 Eskişehir İli, Tepebaşı İlçesi, ... Mahallesi, ... ada, ... ve ... parsel sayılı taşınmazları kapsayan alana ilişkin ...tarihli ve ... sayılı Eskişehir Büyükşehir Belediye Meclisi kararı ile onaylanan 1/5000 ölçekli nazım imar planı değişikliğinin iptali istenilmiştir.
 
@@ -213,6 +221,8 @@ Anayasanın 40. maddesi ile bireylerin yargı ya da idari makamlar önünde hakl
 Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile anılan kararının kaldırılarak yukarıda özetlenen gerekçeyle davanın süre aşımı nedeniyle reddi yolundaki temyize konu ... Bölge İdare Mahkemesi... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2024/6496 E., 2024/7495 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190943700)
 
 Mersin ili, Yenişehir ilçesi, ... Mahallesi ... imar pafta, ... ada, ... parsel sayılı taşınmazı kapsayan alana ilişkin Mersin Büyükşehir Belediye Meclisinin ... tarih ve ... sayılı kararıyla kabul edilen Mersin ili, Akdeniz-Toroslar-Yenişehir ve Mezitli ilçeleri 1/5000 ölçekli İlave ve Revizyon Nazım İmar Planı Yenişehir Kesimi Revizyonunun iptali istemiyle açılan davada, dava konusu işlemin iptali yolundaki... İdare Mahkemesinin ... tarih ve E:..., K:...sayılı kararına karşı davalı tarafından yapılan istinaf başvurusunun kabulü ile anılan mahkeme kararının kaldırılarak davanın süre aşımı nedeniyle reddi, davacı tarafından yapılan istinaf başvurusunun değişik gerekçeyle reddine dair ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen ...tarih ve E:..., K:... sayılı kararın, davacı tarafından usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
 

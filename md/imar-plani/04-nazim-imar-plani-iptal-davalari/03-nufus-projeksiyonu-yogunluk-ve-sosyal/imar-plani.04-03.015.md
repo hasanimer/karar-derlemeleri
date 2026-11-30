@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 1997/2722 E., 1998/1549 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17488500)
+
 …
 
 … İdare Mahkemesinin … günlü,E:… K:… sayılı kararının usul ve yasaya aykırı olduğu öne sürülerek bozulması istenilmektedir.
@@ -38,6 +40,8 @@ Açıklanan nedenlerle … İdare Mahkemesinin … günlü, E:…, K:… sayıl�
 
 ## Danıştay 1. D. 1996/111 E., 1996/131 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17572900)
+
 İmar Planı Yapılması ve Değişikliklerine ait Esaslara Dair Yönetmeliğin 21 nci maddesi, imar planlarında bulunan sosyal ve teknik alt yapı alanlarının kaldırılması, küçültülmesi veya yerinin değiştirilmesine dair plan değişikliklerinin zorunlu olmadıkça yapılamayacağı, böyle bir durumda değişiklik yapılabilmesi için plandaki durumu değişecek olan sosyal ve teknik alt yapı alanındaki tesisi gerçekleştirecek ilgili yatırımcı Bakanlığın yada kuruluşların görüşünün alınacağı, bu gibi alanların kaldırılabilmesinin ancak bu tesislerin hizmet götürdüğü bölge içinde eşdeğer yeni bir alanın ayrılması suretiyle yapılabileceği, 22 nci maddesi; imar planında verilmiş kat adedinin artırılması sonucu, nüfus yoğunluğunun artırılmasını öngören imar planı değişikliklerinde, fazlalaşan nüfusun ihtiyacı olan sosyal ve teknik alt yapı alanlarının yönetmelik ekinde yer alan standartlara göre artırılacağı, 24 üncü maddesi ise; herhangi bir amaca ayrılmış olan bir alanın kullanışının değiştirilmesi konusunda nazım plan ana kararlarını bozucu fonksiyonel değişikliklerin plan değişikliği yoluyla yapılamayacağı, yeni belirlenen kullanışın ihtiyacı olan sosyal ve teknik altyapı alanlarının yönetmelik eki
 tabloda belirtilen standartlara ve nüfus şartı aranmaksızın otopark yönetmeliği hükümlerine uygun olarak birlikte düzenleneceği, nazım plan ana kararlarının değiştirilmesinin ancak imar planının yeniden yapılmasıyla mümkün olabileceği, hükmünü taşımaktadır.
 
@@ -46,6 +50,8 @@ Dosyanın incelenmesinden ve idare temsilcilerinin açıklamalarından; … Bele
 Öte yandan, … Büyükşehir Belediye Meclisinin 1/5000 ölçekli … Nazım İmar Planı değişikliğine ilişkin kararının ise; uygulama imar planında yapılan değişiklikten sonra, bu planın büyükşehir belediye başkanınca onanmasına olanak sağlamak amacına yönelik ve açıklanan kurallara aykırı olarak yapı adalarının yoğunluğu ve konut alanı arttırılmak ve eğitim …
 
 ## Danıştay 6. D. 1993/1285 E., 1994/169 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17817600)
 
 Dava, Ankara, ..., ..., ... ve ... Mahallesinde bulunan davacıya ait taşınmazın yol ve park alanına ayrılmasına ilişkin ıslah imar planının iptali istemiyle açılmış; İdare Mahkemesince, ....
 İdare Mahkemesinin aynı konuya ilişkin olarak 1991/568 esas sayılı dosyada yaptırdığı keşif ve bilirkişi incelemesi sonucu düzenlenen raporun ve dosyada yer alan bilgi ve belgelerin birlikte incelenmesinden, planın ıslah imar planı kurallarına göre oluşturulmadığı, ıslah imar planlarının 1985 yılı ve öncesindeki imar mevzuatına aykırı ve sağlıksız oluşmuş, yapılaşma alanlarının düzenlenmesi için 2981 sayılı Yasa kurallarına göre oluşturulması gerektiği, yasal olarak hak elde etmiş olan hak sahiplerinin hisselenme ve parselasyon sistemlerinin oluşturulmadığı, dava konusu alanın Ankara kent yerleşmesi ile bağlantısında ana plan kararlarını etkileyen özellikleri var ise tüm alanın imar planı kurallarına göre plan hiyerarşisi doğrultusunda planlanması gerekirken bunun yapılmadığı ve ıslah imar planında planlama esaslarına, şehircilik ilkelerine ve kamu yararına uyarlık bulunmadığının anlaşıldığı gerekçesiyle davacıya ait taşınmaza ilişkin kısmının iptaline karar verilmiş, bu karar davalı belediye vekili tarafından temyiz edilmiştir.

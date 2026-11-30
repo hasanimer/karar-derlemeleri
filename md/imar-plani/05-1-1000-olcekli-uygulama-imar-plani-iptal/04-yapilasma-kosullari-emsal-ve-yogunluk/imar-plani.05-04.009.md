@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2019/482 E., 2022/8697 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/857874300)
+
 Hacılar Belediye Meclisi'nin … tarih ve … sayılı kararı ile onaylanan 1/5000 ölçekli nazım imar planı ve 1/1000 ölçekli uygulama imar planı revizyonunun Kırıkale ili, Mekez ilçesi, Kırıkkale-Konya Karayolu'nun doğusundaki 700 hektarlık (kırıkkale orta anadolu rafineri alanı) alana ilişkin kısmının iptali istenilmiştir.
 
 …
@@ -46,6 +48,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2019/745 E., 2022/8384 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/867058900)
+
 Kocaeli İli, ... İlçesi, … Mahallesi, … pafta, … ada, … ve … parsel sayılı taşınmazların maliki olan davacı tarafından, Körfez ve Sanayi Mahalleri sınırları dahilinde yaklaşık 465 ha büyüklüğe sahip alanı 1. derece merkezi iş alanı ve yoğunluğu yapı düzeni ve fonksiyonu yenilenecek alan (MİA) olarak belirleyen İzmit Belediye Meclisinin … tarih ve … sayılı kararıyla kabul edilip Kocaeli Büyükşehir Belediye Meclisinin … tarih ve … sayılı kararıyla onaylanan 1/1000 ölçekli planının ve bu plana yapılan itirazın reddine ilişkin … tarih ve … sayılı Kocaeli Büyükşehir Belediye Meclisi kararının iptali istenilmiştir.
 
 …
@@ -65,6 +69,8 @@ tespitler hükme esas alınarak davanın reddi yolunda verilen … tarihli, K:�
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi … İdari Dava Dairesinin … tarih ve E:…
 
 ## Danıştay 6. D. 2019/1076 E., 2022/8250 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/892687000)
 
 Ankara İli, Altındağ İlçesi, … Mahallesi, … ada, … ve … parsel sayılı taşınmazlara yönelik olarak Altındağ Belediye Meclisinin … tarih ve … sayılı kararı ile kabul edilerek, Ankara Büyükşehir Belediye Meclisinin … tarih ve … sayılı kararı ile onaylanan 1/5000 ölçekli nazım ve 1/1000 ölçekli uygulama imar planı değişikliklerinin iptali istenilmiştir.
 
@@ -86,6 +92,8 @@ Dava konusu işlemin iptali yolundaki İdare Mahkemesi kararına yönelik olarak
 
 ## Danıştay 6. D. 2019/20614 E., 2022/7804 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/852784800)
+
 Dava, Antalya ili, Manavgat ilçesi, … Mahallesi, … ada, … sayılı parsel üzerindeki yapının geleneksel yapı olarak belirlenmesine ilişkin Antalya Kültür Varlıklarını Koruma Bölge Kurulunun … tarih ve … sayılı kararı ile uygun bulunan Side Antik Kenti 1/1000 ölçekli koruma amaçlı revizyon uygulama imar planının iptali istemiyle açılmıştır.
 
 …
@@ -103,6 +111,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin ... İdare Mahkemesin
 …, K:… sayılı kararının 2577 sayılı Kanunun 49. maddesi uyarınca BOZULMASINA …
 
 ## Danıştay 6. D. 2020/10040 E., 2022/7566 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/846103200)
 
 Karaman ili, Merkez, ... Mahallesi ... ada, ... parsel sayılı taşınmazı kapsayan alanda Karaman Belediye Meclisinin ... tarih ve ... sayılı kararı ile kabul edilen Karaman 1/1000 ölçekli 6. Etap Revizyon ve İlave Uygulama İmar Planı ile askıda yapılan itirazın reddine dair ... tarih ve... sayılı belediye meclisi kararının iptali istenilmiştir.
 
@@ -124,6 +134,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize 
 
 ## Danıştay 6. D. 2021/3312 E., 2022/7510 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/846560300)
+
 Bu doğrultuda, Danıştay Altıncı Dairesinin 30/11/2017 tarih ve E:2011/9112, K:2017/10269 sayılı, 30/11/2017 tarih ve E:2011/9113, K:2017/10271 sayılı, 30/11/2017 tarih ve E:2012/2472, K:2017/10272 sayılı, 30/11/2017 tarih ve E:2012/2974, K:2017/10273 sayılı, 30/11/2017 tarih ve E:2012/2976, K:2017/10274 sayılı, 30/11/2017 tarih ve E:2013/2072, K:2017/10275 sayılı, 30/11/2017 tarih ve E:2013/4832, K:2017/10270 sayılı, 06/11/2018 tarih ve E:2014/3595, K:2018/8855 sayılı kararları ile, yukarıda detaylarına yer verilen bilirkişi raporu hükme esas alınarak; dava konusu imar planlarında öngörülen yapılaşma koşulları nedeniyle A bölgesinde hava sirkülasyonunun olumsuz etkileneceği, Ankara ilinin mevcut hava kirliliği probleminin hem bölgede hem de kent genelinde artacağı, dolayısıyla kentin hava kalitesinin olumsuz yönde etkileneceği anlaşıldığından, anılan imar planları ile A bölgesinde öngörülen yapılaşma koşullarının bu yönüyle şehircilik ilkeleri, planlama esasları ve kamu yararına aykırı olduğu, B Bölgesi yönünden yapılan değerlendirmede, bu bölgenin jeolojik, hidrojeolojik, çevresel ve meteorolojik veriler bakımından uygun alan olmadığı, gerekli önlemler alınmaksızın yapılaşmaya
 açılmasının can ve mal güvenliği açısından büyük risk taşıdığı anlaşıldığından, dava konusu imar planlarının B Bölgesine ilişkin kısmında da hukuka uyarlık bulunmadığı, C Bölgesi yönünden yapılan değerlendirmede ise, içerisinde jeolojik ve jeoteknik veriler bakımından yerleşime uygun olmayan alanların yapılaşmasına olanak verilen kısmı hariç olmak üzere, alanın yapılaşmaya kapalı park ve rekreasyon alanı kullanımlarına ayrılması yönünden hukuka aykırılık bulunmadığı sonucuna varıldığından, dava konusu imar planlarının A ve B Bölgelerine ilişkin kısmı ile C bölgesinde yerleşime uygun olmayan alan notasyonu ile gösterilmesine rağmen yapılaşma öngörülen alanlar yönünden iptaline, diğer kısımlar yönünden davanın reddine karar verilmiş, bu kararlar Danıştay İdari Dava Daireleri Kurulunun 06/11/2019 tarih ve E:2018/2327, K:2019/5053 sayılı, 06/11/2019 tarih ve E:2018/2547, K:2019/5054 sayılı, 06/11/2019 tarih ve E:2018/2559, K:2019/5055 sayılı, 06/11/2019 tarih ve E:2018/2575, K:2019/5057 sayılı, 06/11/2019 tarih ve E:2018/2567, K:2019/5056 sayılı, 06/11/2019 tarih ve E:2018/2253, K:2019/5052 sayılı kararları ile onanarak kesinleşmiştir.
 
@@ -132,6 +144,8 @@ açılmasının can ve mal güvenliği açısından büyük risk taşıdığı a
 Açıklanan nedenlerle, dava konusu imar planı değişikliklerinin A ve B bölgelerine ilişkin kısmı ile C Bölgesinde yerleşime uygun olmayan alan notasyonu ile gösterilmesine rağmen yapılaşma öngörülen alanlara ilişkin kısmı yönünden oyçokluğuyla kararın düzeltilmesi isteminin reddine, dava konusu imar planı değişikliklerinin C Bölgesinde park ve rekreasyon alanı işlevine ayrılan kısmı yönünden oybirliğiyle kararın düzeltilmesi isteminin kabulü ile ... İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararın BOZULMASINA …
 
 ## Danıştay 6. D. 2020/3343 E., 2022/7457 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/848821700)
 
 Davacıların hissedarı oldukları İstanbul İli, Tuzla İlçesi, … Mahallesi, … parsel sayılı taşınmaz ve komşuluğundaki bir kısım tescil dışı alana ilişkin 1/1000 ölçekli uygulama imar planı değişikliği teklifinin onaylanması yolundaki Tuzla Belediye Meclisinin … tarihli, … sayılı kararının reddi ile meri plan şartlarının korunmasına dair İstanbul Büyükşehir Belediye Meclisinin … tarihli, … sayılı kararının iptali istenilmiştir.
 
@@ -159,6 +173,8 @@ Davanın reddine ilişkin Mahkeme kararına karşı yapılan istinaf başvurusun
 … sayılı kararın BOZULMASINA …
 
 ## Danıştay 6. D. 2021/3798 E., 2022/6633 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/811890900)
 
 Adana ili, Seyhan ilçesi ... Mahallesi, ... ada, ... parsel sayılı taşınmazın imar planında "yol alanı" olarak belirlenmesine rağmen uzun yıllar kamulaştırılmaması nedeniyle mülkiyet hakkının kısıtlandığı ileri sürülerek ıslah suretiyle 608.411,43-TL tazminatın yasal faiziyle birlikte ödenmesine karar verilmesi istenilmiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2022/368 E., 2023/7305 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1031741600)
+
 Davalı idarenin dava konusu cins değişikliği, ifraz ve terk yapılmasına ilişkin işlemi yapma hususunda yetkisinin bulunmadığı, dava konusu taşınmazın bir kısmının, İmar Kanununun "Arsa ve Arazi Düzenlemesi" başlıklı 18. maddesi ve İmar Kanunun 18.maddesi Uyarınca Yapılacak Arsa ve Arazi Düzenlemesi ile ilgili Yönetmeliğin "Düzenleme Ortaklık Payından Fazla Çıkan Miktarın Sağlanması" başlıklı 32.maddesinin işlem tarihinde yürürlükte bulunan hali uyarınca değerlendirilerek düzenleme ortaklık payının yasal düzeye çekilebilmesi amacıyla yol ve ilkokul alanı olarak tahsisi için muvafakat verilmesine ilişkin davacının başvurusunun reddi üzerine işlemin iptali istemiyle ... Valiliğine karşı açılan davada, işlemin iptaline dair İdare Mahkemesi kararının …Bölge İdare Mahkemesi … İdari Dava Dairesince kaldırılarak davanın reddine yönelik verilen kararın Danıştay Altıncı Dairesinin 31.03.2021 tarihli, E:2018/6560, K:2021/4857 sayılı kararı ile bozularak işlemin iptaline karar verilmesine rağmen yargı kararını uygulamaktan kaçınmak amacıyla dava konusu işlemin tesis edildiği, ileri sürülmüştür.
 
 …
@@ -45,6 +47,8 @@ Bu durumda, düzenleme sahasında umumi hizmetlere ayrılan miktarın düzenleme
 Hazine ve Maliye Bakanlığı Özelleştirme İdaresi Başkanlığı Gayrimenkul İşlemleri Proje Grup Başkanlığının …tarihli, …sayılı işlemi yönünden DAVANIN REDDİNE …
 
 ## Danıştay 6. D. 2019/16542 E., 2023/6752 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008746800)
 
 Ankara ili, Çankaya ilçesi, …Mahallesi … ada, .. parsel sayılı taşınmazın bulunduğu alanda 1/5000 nazım imar planı değişikliğinin kabul edilmesine ilişkin Ankara Büyükşehir Belediye Meclisinin … tarih ve … sayılı kararının iptali istenilmiştir.
 
@@ -76,6 +80,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2022/7772 E., 2023/6215 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1006021700)
+
 Dava konusu düzenleme nedeniyle, yol boyu ticaret olarak teşekkül ettiği belirlenen konut alanlarında çok farklı fonksiyonlarda çeşitli kullanım alanlarının yapılabileceği, düzenlemede, lokanta, pastane vb. gibi farklı fonksiyonlara sahip bu kullanım alanlarının, alanın asıl işlevi olan konutlara olumsuz etkilerinin göz önüne alınmadığı, hangi binalarda ne tür tesis ve işletme yapılabileceğine dair kriterin belirlenmediği, oysa söz konusu tesis ve işletmelerin konutlara olumsuz etki etmemesi bakımından, tesis ve işletmelerin binaların projelerinde yer alması gibi bir kriterin belirlenmesi gerektiği, 01/0/2013 tarih ve 28664 sayılı Resmi Gazete'de yayımlanan Planlı Alanlar Tip İmar Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmeliğin benzer düzenlemeleri içeren hükümlerinin iptali istemiyle açılan davada, Danıştay Altıncı Dairesinin 26/06/2016 tarih ve E:2013/6220 sayılı kararıyla, "Yol boyu ticaret bölgesi olarak teşekkül etmiş konut kullanımına ayrılan parsellerde müstakil olarak yüksek nitelikli konut (rezidans), yurt; kurs, anaokulu, özel eğitim tesisi, kreş, ticari katlı otopark, sosyal ve kültürel tesis gibi binalar yapılabilir." düzenlemesinin iptaline karar verildiği
 ileri sürülmüştür.
 
@@ -96,6 +102,8 @@ Dava konusu düzenlemenin yukarıda iptaline karar verilen ibareleri dışındak
 
 ## Danıştay 6. D. 2021/10290 E., 2023/6028 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998017700)
+
 Parçacıl biçimde hazırlanan dava konusu imar planı değişikliklerinin; üst ölçekli plan kararlarının bütünlüğünü bozucu ve yoğunluk artırıcı nitelikte ve bütünüyle hatalı bir işlem olduğu, ayrıcalıklı imar hakkı yaratması nedeniyle kamu yararına aykırı, plan açıklama raporlarının yetersiz ve özensiz olduğu, yoğun konut dokusu içinde ‘’turizm-ticaret-konut’’ ihtiyacının neden ve nasıl doğduğuna ilişkin raporlarda hiçbir açıklama bulunmadığı, imar planı değişiklerini zorunlu kılacak teknik ve nesnel gerekçeleri bulunmadığı, bu değişikliklere esas olacak herhangi bir kurum görüşünün alınmadığı, imar planı değişikliği ile azaltılan kamusal alana eşdeğer bir alan ayrılmadığı, sosyal ve teknik altyapı alanlarının azaltıldığı, artırılan nüfusun gerektirdiği sosyal ve teknik altyapı alanlarının ise ayrılmadığı, bu sebeplerle dava konusu imar planı değişikliklerinin hukuka ve mevzuata aykırı olduğu belirtilerek iptaline karar verilmesi gerektiği ileri sürülmüştür.
 
 …
@@ -110,6 +118,8 @@ Yukarıda yer alan yönetmelik maddesi ve dava konusu imar planlarına ait plan 
 Mekansal Planlar Yapım Yönetmeliği'nin 21. maddesinin 10. fıkrasında, imar planlarında ticaret+turizm+konut karma kullanım alanlarında konut kullanımına da yer verilmesi halinde konut kullanım oranları belirlenerek, konut kullanımının gerektirdiği sosyal ve teknik altyapı alanlarının ayrılmasının zorunlu olduğunun hüküm altına alındığı, anılan hüküm uyarınca dava konusu imar planlarında da ticaret-turizm-konut alanlarında konut kullanımlarının bu alanlardaki parselin toplam emsalinin %90'ını aşamayacağının düzenlendiği, ayrıca planlama alanının bir kısmının sosyal altyapı alanı olarak ayrıldığı görüldüğünden, (5.865,52 m2 park alanı, 2.098,72 m2 sağlık alanı, 102,27 m2 trafo alanı ve 8.679,78 m2 yol), bilirkişilerce dava konusu imar planı değişiklikleri ile alana getirildiği belirtilen 207 kişilik ilave kalıcı nüfusun çevredeki sosyal donatı dengesini bozmadığı, donatı alanları açısından ilave bir artış gerektirmediği ve ihmal edilebilir boyutta olduğu sonucuna ulaşılmıştır.
 
 ## Danıştay 6. D. 2021/10650 E., 2023/3728 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/990467700)
 
 …
 
@@ -128,6 +138,8 @@ Bakılan davada, İdare Mahkemesince mahallinde yaptırılan keşif ve bilirkiş
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize konu … İdare Mahkemesinin … tarih ve E:…
 
 ## Danıştay 6. D. 2019/15920 E., 2023/3222 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/988001800)
 
 Sakarya ili, Serdivan ilçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmaza ilişkin olarak Serdivan Belediye Meclisi'nin ... tarih ve ... sayılı kararı ile kabul edilen 1/1000 ölçekli uygulama imar plan değişikliği'nin reddine ilişkin Sakarya Büyükşehir Belediye Meclisi'nin ... tarih ve ... sayılı kararının iptali istenilmiştir.
 
@@ -148,6 +160,8 @@ Bu durumda, uyuşmazlık konusu imar planı değişikliğinin bölgenin ihtiyac�
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:...
 
 ## Danıştay 6. D. 2020/2034 E., 2023/1908 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/986952700)
 
 Davacı, TMMOB Şehir Plancıları Odasının kamu kurumu niteliğinde bir meslek örgütü olduğu ve dava açma ehliyetinin bulunduğu, dava konusu imar planı değişikliği kararlarının hiçbir bilimsel, teknik, nesnel gerekçesinin bulunmadığı, 1/25000 ölçekli 2023 Başkent Ankara Nazım İmar Planının üst ölçekli plan olduğu, dava konusu imar planı değişikliklerinin planı ele alış biçimi ve yaklaşımı, yapılan yetersiz analiz ve sentez çalışmaları ve bütünlükten yoksun planlama kararları bakımından üst ölçekli plan ile çeliştiği, planların kademeli birliktelik ilkesine aykırı olduğu, üst ölçekli planın bölge için belirlediği mekânsal plan kararlarının hiçe sayıldığı, parsel ölçeğinde plan değişikliği yapılmasının planlama ilkelerine aykırı olduğu, dava konusu imar planı değişiklikleri kamu yararı göz ardı edilerek onaylandığından çok fazla sorun barındırdığı, kent bütünü ölçeğinde, gerekli ve yeterli analizler yapılmaksızın gerçekleştirilen böylesi parçacı plan uygulamalarının plan ana kararlarını, sürekliliğini, bütünlüğünü bozucu nitelikte olduğu ve yoğun nüfüs ve konut kullanımı öngörüsünün hangi gerekçelere dayandığı, niçin yoğunluk artışı yapıldığına dair herhangi bir bilimsel ve çevresel
 etüde dayalı teknik gerekçenin olmadığı, plan değişikliği ile oluşturulan yeni kullanımın çevresiyle kurduğu ilişkinin, yapı yoğunluğunun irdelenmediği, yakın çevresindeki ulaşım-dolaşım sistemine etkileri, kent bütününe etkisi ve zorunlu alt yapı alanlarının dağılımına etkileri gibi zorunlu teknik çalışma ve değerlendirmelerin yapılmadığı, plan değişikliğine konu parselin bulunduğu bölgenin mevcut trafik yüküne ilave gelecek trafik yükünün hesaplanmadığı, çevre fonksiyonlarla ilişkilerine ve doğacak altyapı gereksinimlerine ilişkin hiçbir değerlendirmenin yapılmadığı, Mekansal Planlar Yapım Yönetmeliğindeki düzenlemelerin göz ardı edildiği, dava konusu imar planı değişikliğinde nüfus artışının getireceği trafik yükünün, sosyal donatı, otopark ihtiyacı ve altyapı ihtiyacının gözetilmediği, dava konusu işlemin mevzuata, şehircilik ilkeleri, planlama esasları ve kamu yararına aykırı olduğu belirtilerek iptaline karar verilmesi istenilmiştir.

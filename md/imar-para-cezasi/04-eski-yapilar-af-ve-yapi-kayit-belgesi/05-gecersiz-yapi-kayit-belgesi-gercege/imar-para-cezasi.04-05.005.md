@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 10. D. 2020/6499 E., 2024/4230 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1124521000)
+
 Davacı tarafından, 3194 sayılı İmar Kanunu'nun Geçici 16. maddesinin 7. ve 8. fıkrasında, Yapı Kayıt Belgesi sahiplerine, talepleri üzerine yapıların üzerinde bulunduğu ve Hazine ile belediyeye ait olan taşınmazların rayiç bedel üzerinden satılacağı hususunun düzenlendiği, Yapı Kayıt Belgesi Verilmesine Dair Usul ve Esaslar Tebliği'nin 5. maddesinin 1. fıkrasında, yapının maliyet bedeli belirlenirken (g) bendinde; istinat duvarı, dolgu alanı, havuz, spor sahaları ve bina niteliğinde olmayan yapılar için 150,00 TL/m² esas alınmak suretiyle hesap yapılacağının belirtildiği, anılan Tebliğin 7. maddesinin 1. ve 4. fıkraları uyarınca, özel kanunlar kapsamında kalan taşınmazlar dışındaki taşınmazların Çevre ve Şehircilik Bakanlığına tahsis edilmesi ve Bakanlık tarafından üzerinde yapı kayıt belgesi bulunan yapı sahiplerine satılması gerektiği, Tebliğin "Yapı Kayıt Belgesi düzenlenemeyecek yapılar" başlıklı 8. maddesinin 1. fıkrasında, kesinleşmiş planlar neticesinde sosyal donatı olarak belirlenmiş ve Maliye Bakanlığınca aynı amaçla değerlendirilmek üzere ilgili kurumlara tahsis edilmiş Hazineye ait taşınmazlar üzerinde bulunan yapılar hakkında yapı kayıt belgesi düzenlenemeyeceğinin
 hüküm altına alındığı, buna göre, imar planlarında sosyal donatı alanına ayrılmış olmasına rağmen taşınmazın, Maliye Bakanlığınca bu amacı gerçekleştirecek kurumlara tahsis edilmemiş olması durumunda taşınmazların satışı konusunda herhangi bir kısıtlamanın söz konusu olamayacağı, bu nedenlerle dava konusu Tebliğ hükümlerinin dayanak Kanuna aykırı olduğu, Kanunda yer almayan kısıtlamalara yer verildiği ileri sürülmektedir.
 
@@ -63,6 +65,8 @@ Davanın yukarıda özetlenen gerekçeyle reddi yolundaki ... İdare Mahkemesini
 
 ## Danıştay 9. D. 2022/2156 E., 2024/3642 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1051664400)
+
 Davacı kooperatif adına, İstanbul ili Ümraniye ilçesi ... Mahallesi ... parselde kaytılı taşınmaza ilişkin tahakkuk ettirilen 2005-2018 yıllarına ait bina vergisi, taşınmaz kültür varlıklarının korunmasına ait katkı payı ile bunlara ilişkin gecikme faizinin kaldırılması istemine ilişkindir.
 
 …
@@ -87,6 +91,8 @@ Uyuşmazlıkta; her ne kadar, davacı kooperatifin uyuşmazlığa konu taşınma
 
 ## Danıştay İdare Dava Daireleri Kurulu 2024/725 E., 2024/3369 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197115900)
+
 …
 
 ... İdare Mahkemesinin... tarih ve E:..., K:... sayılı kararıyla; yerinde yaptırılan keşif ve bilirkişi incelemesi sonucu düzenelenen rapor ile dosyadaki bilgi ve belgelerin birlilkte değerlendirilmesinden, plan notu değişikliği sürecinde kurul görüşünün alınarak Dünya Miras Alanları ile Eminönü bölgesinin söz konusu plan notunun dışında tutulduğu ve plan notu değişikliğine konu Fatih ilçesinde yapı stokunun büyük bir çoğunluğunun eski yapılardan oluştuğu ve bu yapı stoğunun ekonomik ömrünü tamamlamış olması sebebiyle can ve mal emniyeti açısından sorun teşkil ettiği göz önünde bulundurulduğunda söz konusu alanla ilgili imar planı plan notunda yeniden düzenlemeye gidilmesinin kamu yararına uygun olduğu sonuç ve kanaatine varıldığı gerekçesiyle davanın reddine karar verilmiştir.
@@ -100,6 +106,8 @@ hedeflerinin gerçekleştirilmesine engel teşkil etmediği, 3194 sayılı İmar
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin ... İdare Mahkemesi kararına yönelik olarak yapılan istinaf başvurusunun yukarıda özetlenen gerekçeyle kabulü, kararın kaldırılması, dava konusu işlemin iptali yolundaki ... Bölge İdare Mahkemesi... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı ısrar kararının ONANMASINA …
 
 ## Danıştay 13. D. 2022/1266 E., 2024/3231 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170446300)
 
 …
 
@@ -117,6 +125,8 @@ Davanın yukarıda özetlenen gerekçeyle reddi yolundaki ... İdare Mahkemesi'n
 
 ## Danıştay İdare Dava Daireleri Kurulu 2024/706 E., 2024/3003 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192760200)
+
 İmar Kanunu'nun Geçici 16. maddesi ile 31/12/2017 tarihinden önce mevzuata aykırı şekilde inşa edilen yapıların tespit edilerek afet risklerine hazırlık yapılmasının amaçlandığı ve bu kapsamda yapı sahibinin beyanı esas alınarak yapıların kayıt altına alınması yönteminin benimsendiği, yapı kayıt belgesi ile yapının yeniden yapılması veya kentsel dönüşüm uygulamasına karar verilene kadar ilgililere bazı haklar tanındığı, …
 
 …
@@ -124,6 +134,8 @@ Davanın yukarıda özetlenen gerekçeyle reddi yolundaki ... İdare Mahkemesi'n
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Danıştay Dördüncü Dairesinin temyize konu 19/12/2023 tarih ve E:2023/12216, K:2023/7108 sayılı kararının ONANMASINA …
 
 ## Danıştay 6. D. 2022/9156 E., 2024/2982 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1072535800)
 
 Dava konusu hazineya ait Muğla ili, Marmaris ilçesi, … Mahallesi, eski …, …, … ve … sayılı taşınmazların tevhidi sonucu oluşan … parsel sayılı taşınmazın tapu kaydında " bu parsel üzerinde … nolu parsel 229.71 m2 tecavüzlüdür" şerhinin bulunduğu, … sayılı taşınmazın maliki olduğu, 1972 yılında düzenlenen kadastro paftasında … sayılı parsel ile … sayılı parsel arasında yol olduğu, 1985 tarihinde aradaki yolun ihdas suretiyle … ve … sayılı parsel olarak tescil edildiği, 1986 yılında … sayılı parselin Martı Otel tarafından satın alındığı, Martı Otele ait eski … parsel sayılı taşınmaz ile … parsel sayılı taşınmazın tevhidi sonucu … sayılı parselin oluştuğu, 1985 yılı ölçü teknikleri ile anılan işlemlerin yapıldığı daha sonraki tarihlerde ölçü tekniklerinin değiştiği ve bu durumun sınır ve koordinatlarda kaymalara sebep olduğu, 2022 yılında yapılan dava konusu tevhid işleminin de yeni ölçü tekniklerine göre yapıldığı, … sayılı parselin … sayılı parsele tecavüzünün bulunmadığı varsa bile 20 m2'lik bir tecavüz olduğu, tevhid işleminin yanıltıcı olduğu iptaline karar verilmesi gerektiği ileri sürülmüştür.
 
@@ -139,6 +151,8 @@ parselin 212,05. m2'sinin zeminde … sayılı parselin kullanımında olduğunu
 
 ## Danıştay 13. D. 2022/3763 E., 2024/2294 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107623700)
+
 Dava konusu karar ve talimatların orman ve mera alanlarında bulunan yapılar için alınan yapı kayıt belgelerine istinaden elektrik ve doğalgaz bağlatma taleplerinin kabulüne ilişkin olduğu, bu doğrultuda ülke genelinde uygulamaya geçildiği, Tarım ve Orman Bakanlığı'nın 21/01/2019 tarih ve 3807618 sayılı yazısı ile Mera Kanunu kapsamında kalan alanlarda yapı kayıt belgesi düzenlenmemesi gerektiği, bu alanlarda yapılan yapıların işgal ve tecavüz olarak değerlendirilerek ilgili mevzuatınca suça konu olacağının bildirildiği, Mera Kanunu uyarınca mera tahsis değişikliği yapılmadan mera alanının kullanımının mümkün olmadığı, bu nedenle davalı Bakanlıkların karar ve talimatlarının hukuka aykırı olduğu, "Yapı Kayıt Belgesi Verilmesine İlişkin Usul ve Esaslar" başlıklı Tebliğin 6. ve 7. maddelerinin iptali ile söz konusu Tebliğin dayanağı olan 3194 sayılı İmar Kanunu'na eklenen Geçici 16. maddesinin Anayasa'ya aykırı olduğundan bahisle iptali için Anayasa Mahkemesi'ne başvurulması istemli açılan davada, Danıştay Savcısının taleplerin kabulü yolundaki görüşüne rağmen davanın Danıştay Altıncı Dairesi'nin 03/12/2020 tarih ve E:2019/17473, K:2020/12030 sayılı kararıyla reddedildiği, davalı
 Bakanlıkların hiç vakit kaybetmeden işe koyulduğu, ancak gerek Danıştay kararı gerekse de Tarım ve Orman Bakanlığı görüşü dikkate alındığında 3194 sayılı Kanun'un Geçici 16. maddesinin mera ve ormanlara uygulanmasının mümkün olmadığı, bu nedenle dava konusu işlemlerin iptali gerektiği, zira bu talimatların uygulanması ile özel kanunların hiçe sayıldığı ve kaçak yapı sahiplerine imar affı getirilerek kazanılmış hak oluşturulduğu; ehliyet yönünden, kendilerinin alanına ilişkin tek meslek odası olduğu, üyelerinin tüm toplumsal, ekonomik ve mesleki sorunları ile doğrudan ilgilenmekle ve ülkemizin tarımsal kaynaklarının, topraklarının korunması için gereken her türlü girişimde bulunmakla yükümlü olduğu, sair mevzuatta bu hususlarda ziraat mühendislerine yetki ve görev verildiği, toprakların kaybına neden olacak her türlü düzenlemenin karşısında olunduğu ileri sürülmektedir.
 
@@ -153,6 +167,8 @@ yapılar/bağımsız bölümler/aykırılıklar için usulüne uygun olarak belg
 Dava konusu işlemlerin İPTALİNE …
 
 ## Danıştay 13. D. 2024/574 E., 2024/2132 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1167455200)
 
 …
 
@@ -170,6 +186,8 @@ Davanın yukarıda özetlenen gerekçeyle reddi yolundaki ... İdare Mahkemesi'n
 
 ## Danıştay 13. D. 2023/1439 E., 2024/1673 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117007500)
+
 Uyuşmazlık konusu taşınmazın üzerinde yer alan yapıların (ahır, kömürlük, hayvan yetiştirme yeri, vb.) 31/12/2017 tarihinden önce inşa edildiği, bu hususun birçok kez tespit edilerek tutanağa bağlandığı, 2013-2017 yıllarında ecrimisil tahakkuk ettirildiği, söz konusu taşınmaza yönelik 19/06/2019 tarihli yapı kayıt belgesinin düzenlendiği, bu taşınmazın tarafına satılmasına yönelik birçok kez başvuruda bulunulduğu, dava konusu işlemle dava konusu taşınmazın satın alınması hakkının elinden alındığı, satışı yapılamayacak taşınmazın özelleştirme kapsam ve programına alınmasının hukuka aykırı olduğu ileri sürülmektedir.
 
 …
@@ -177,6 +195,8 @@ Uyuşmazlık konusu taşınmazın üzerinde yer alan yapıların (ahır, kömür
 3194 sayılı Kanun'un Geçici 16. maddesinin uygulanmasına ilişkin olarak 06/06/2018 tarih ve 30443 sayılı Resmî Gazete'de yayımlanan Yapı Kayıt Belgesi Verilmesine İlişkin Usul ve Esaslar'ın "Amaç ve kapsam" başlıklı 1. maddesinde, bu Usul ve Esaslar'ın amacının, 3194 sayılı Kanun'un Geçici 16. maddesi uyarınca yapı kayıt belgesi verilmesine ilişkin usul ve esasları düzenlemek olduğu, işbu Usul ve Esaslar'ın, yapı kayıt belgesi müracaatına, yapı kayıt belgesi bedelinin hesaplanması ve ödenmesine, yapı kayıt belgesi verilen Hazine'ye ait taşınmazların satışına, yapı kayıt belgesi düzenlenmeyecek yapılar ile bu belgenin düzenlenmesi safhasında yalan beyanda bulunanlar hakkında yapılacak işlemlere ilişkin hususları kapsadığı belirtilmiş; "Hazineye ve belediyeye ait taşınmazlar üzerindeki yapılar" başlıklı 7. maddesinin 1. fıkrasında, "Yapı Kayıt Belgesi alınan yapıların Hazineye ait taşınmazlar üzerine inşa edilmiş olması hâlinde, bu taşınmazlardan özel kanunları kapsamında kalan ve bu özel kanunlara göre değerlendirilmesi gerekenler dışında kalanlar Bakanlığa tahsis edilir. (...)" kuralı yer almıştır.
 
 ## Danıştay 6. D. 2021/10206 E., 2024/1540 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047291900)
 
 Dosyanın incelenmesinden; İstanbul ili, Bahçelievler ilçesi, …
 Mahallesi, … pafta, … ada, … parsel sayılı mülkiyeti davacılara (yapı kayıt belgesi alındığı tarihte muris …'e) ait ve imar planında "park" alanında kalan taşınmazın üzerindeki birbirine bitişik halde bulunan yapılar için her bir parselde kalan kısım için hepsi 18.09.2018 tarihli olmak üzere 4 ayrı yapı kayıt belgesi düzenlendiği, ancak Çevre ve Şehircilik İl Müdürlüğü görevlilerince yapı yerinde 11/10/2018 tarihinde yapılan incelemede yapılan tamir ve tadilat ile yapının taşıyıcı kaidelerinin değiştirildiği ve bu inşai faaliyetin basit onarım olmadığı tespiti üzerine tesis edilen İstanbul Valiliği Çevre ve Şehircilik İl Müdürlüğünün … tarih ve … sayılı işlemiyle; … ada, … ve … sayılı parseller için düzenlenen yapı kayıt belgelerinin iptal edildiği, yapı kayıt belgelerinin iptaline ilişkin işlemlerin iptali talebiyle açılan davalarda İstanbul Bölge İdare Mahkemesi Beşinci Dava Dairesince "kesinleşmiş planlar neticesinde sosyal donatı alanı olarak belirlenmiş taşınmaz üzerinde bulunan yapılar hakkında Yapı Kayıt Belgesi düzenlenemeyeceğinden, dava konusu edilen Yapı Kayıt Belgelerinin iptaline ilişkin işlemlerde hukuka aykırılık bulunmadığı" gerekçesiyle davaların reddine karar

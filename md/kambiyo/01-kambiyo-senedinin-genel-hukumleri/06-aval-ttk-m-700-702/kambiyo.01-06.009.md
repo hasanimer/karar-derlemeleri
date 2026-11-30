@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 44. HD 2026/277 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194506300)
+
 Davacı vekili dava dilekçesinde özetle; Davalı .... Anonim Şirketi, dava dışı ... Limited Şirketi, ...Anonim Şirketi ve ...
 
 …
@@ -42,6 +44,8 @@ Usûl ve yasaya uygun İstanbul 9. Asliye Ticaret Mahkemesi'nin 23/09/2025 tarih
 
 ## İstanbul BAM 16. HD 2026/274 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195632100)
+
 Davacı vekili dava dilekçesinde özetle; Müvekkili tarafından davalı borçlu aleyhine İstanbul .... İcra Müdürlüğünün ... esas sayılı icra takibi başlatıldığını, davalının ödeme emrine itiraz ederek icra takibini durudurduğunu, davalı ile müvekkili arasındaki ticari iş ilişkisi nedeniyle düzenlenen senede konu borcun ödenmesi gerekirken bugüne kadar herhangi bir ödeme yapmadığını, takibe konu senette davalı ...'nin müşterek ve müteselsil borçlu olarak imzası bulunduğunu, yapılan itirazın haklı bir sebebe dayanmadığını ileri sürerek yapılan itirazın iptaline ve davalının dava değerinin %20' sinden aşağı olmamak üzere icra inkar tazminatına mahkum edilmesini talep ve dava etmiştir.
 
 Davalı vekili cevap dilekçesinde özetle; İcra takibine konu dayanak senedin, ... ...... Şti' nin sahibi bulunduğu .......
@@ -60,6 +64,8 @@ başvurulmasının da mümkün bulunmaması karşısında açılan davanın redd
 
 ## İstanbul BAM 43. HD 2026/147 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194729900)
+
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu 22/10/2025 tarihli ara kararı veren ilk derece Mahkemesince ihtiyati tedbir talebi hakkında yapılan inceleme ve değerlendirme sonunda, "Somut olayda, yukarıda yer verildiği üzere, yasal düzenleme kapsamında davacının haklılığını yaklaşık olarak ispat eden bir delilin işbu ara karar tarihi itibariyle sunulmadığı anlaşılmaktadır. Açıklanan yasal düzenlemeler kapsamında, dosyanın bulunduğu aşama itibariyle, HMK'nın 390/3. maddesinde düzenlenen yaklaşık ispat koşulu gerçekleşmediğinden ve davanın bulunduğu aşama itibariyle davacının iddiaları yargılamayı gerektirdiğinden davacı vekilinin ihtiyati tedbir talebinin reddine" karar verilmiştir.
 
 …
@@ -73,6 +79,8 @@ Yaklaşık ispat şartı gerçekleşmediğine göre mahkemece ihtiyati tedbir ta
 İhtiyati tedbir talep eden davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 22. HD 2026/89 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194535100)
 
 Mahkemece toplanan delillere ve tüm dosya kapsamına göre, keşideci ve avalist tarafından borcun vadesinde ödenmediği ve alacağın rehinle de temin edilmediği gerekçesiyle 12/03/2025 tarihinde teminat karşılığı ihtiyati haciz talebinin kabulüne yönelik karar verilmiştir.
 

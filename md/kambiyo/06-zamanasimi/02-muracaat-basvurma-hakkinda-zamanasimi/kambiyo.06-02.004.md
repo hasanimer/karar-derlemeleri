@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 19. HD 2007/7496 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/889489500)
+
 Davalı cevap dilekçesinin 2. sayfa 4. bölüm II. satırda “davacıya vermiş olduğu çek ile borcunu ifa ettiğini” aynı sayfanın 16. satırında da “ müvekkilimiz borcunu ödemiş bulunmaktadır. “ 3. sayfanın 16. satırında da “ eğer kambiyo senedi olan çek süresinde muhataba ibraz edilip karşılıksız çıksa idi ciranta olan müvekkilimin sorumluluğu devam ederdi.
 
 …
@@ -29,6 +31,8 @@ Davalı cevap dilekçesinin 2. sayfa 4. bölüm II. satırda “davacıya vermi�
 cc) Çekte zamanaşımına uğramasına göre müracaat hakkının düşmesinin temel ilişkiye dayanan davacının davası için uygun bir gerekçe olmadığı açıktır. Belirlenen bağlama ve kırılma noktalarına göre davanın reddi yönündeki sayın çoğunluğun kararına gerekçeli karşı görüşüm ve oyumdur.
 
 ## Yargıtay 12. HD 2007/6636 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/72826600)
 
 İcra takibinin dayanağı olan 28.06.2005 keşide tarihli çekin ibraz süresi TTK'nun 708/1.maddesi gereğince 08.07.2005 tarihinde sona ermektedir. TTK'nun 726.maddesi gereğince hamilin, cirantalarla keşideci ve diğer çek borçlularına karşı haiz olduğu müracaat hakları (ibraz müddetinin) bitiminden itibaren 6 ay geçmekle zamanaşımına uğrar. Zamanaşımının kesilip kesilmediğinin TTK'nun 730/18.maddesinin göndermesiyle uygulanması gereken aynı Kanun'un 662.maddesi gereğince incelenmesi gereklidir.
 
@@ -38,6 +42,8 @@ SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararın
 
 ## Yargıtay 12. HD 2007/1436 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/73314000)
+
 Somut olayda, takip yapan alacaklının çekin lehtarı olup, çek bedelini, kendisinin sorumlu olduğu cirantaya 15.02.2006 tarihinde ödediği takip talebine ekli ibranameden anlaşılmaktadır. Çekin lehdarı olan alacaklı, çek keşidecisi olan müşteki borçlu hakkında 31.07.2006 tarihinde takibe başlamış olup, bu durumda zamanaşımı süresi cirantaya ödemenin yapıldığı 15.02.2006 tarihinden başlayacağından, takip tarihi itibari ile 6 aylık sürenin dolmadığı tespit edilmiştir.
 
 …
@@ -46,11 +52,15 @@ SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararın
 
 ## Yargıtay 12. HD 2006/11741 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/67133900)
+
 TTK.nun 726.maddesi gereğince hamilin cirantalarla, keşideci ve diğer çek borçlularına karşı haiz olduğu müracaat hakları ibraz müddetinin bitiminden itibaren 6 ay geçmekle zamanaşımına uğrar. Açıklanan yasa maddesi karşısında somut olayın incelenmesinde 22.07.2005 keşide tarihli çekin TTK.nun 708.maddesi gereğince 10 günlük ibraz süresi 01.08.2005 tarihinde dolacaktır. Bu tarihten itibaren 6 aylık sürenin son günü olan 01.02.2006 tarihinde başlatılan takip süresindedir. O halde, Mahkemesince itirazın reddi yerine çekin zamanaşımına uğradığından bahisle icranın geri bırakılmasına karar verilmesi isabetsizdir.
 
 SONUÇ :Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK.366. ve HUMK.428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 19. HD 2006/2488 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/890001500)
 
 Davalı vekili, çeklerin yasal müracaat hakkını kaybettikten sonra bir yıllık zamanaşımı süresi içinde davanın açılmadığını bildirerek davanın reddini istemiştir.
 
@@ -113,6 +123,8 @@ Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 
 
 ## Ankara BAM 22. HD 2026/630 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208104300)
+
 Dava çek bedelini ödeyen hamilin kendisinden önceki ara cirantaya ödediği bedelin rücu istemine ilişkindir.
 
 …
@@ -139,6 +151,8 @@ Sebepsiz zenginleşme talebinde bulunulabilmesi için, hâmilin müracaat hakkı
 
 ## İstanbul BAM 13. HD 2026/471 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200907600)
+
 Davacı vekili dava dilekçesinde özetle; davalılar ile dava dışı takip borçluları aleyhine, .... İcra Müdürlüğü’nün... E. sayılı dosyası nezdinde ilamsız icra takibi başlatıldığını, davalıların takibe haksız itiraz ettiklerini, davalı ... tarafından ticari alışverişten dolayı davacıya takip dayanağı çekin verildiğini, takibe itiraz etmeyen diğer borçluların da çek için kefil olduklarını, çekin ibrazında karşılıksız çıktığını, ancak ödeme hususunda davacının oyalandığını, davacının davalı şirket ve diğer takip borçluları ile devam eden ticari ilişkisi nedeniyle ve ekonomik güçlük içerisinde olduklarını düşünerek çeki takibe koymadığını, ancak davalılar ve takip borçlularının davacının tahsilat yapmasını engellemek amacıyla, keşideci ....
 
 …
@@ -152,6 +166,8 @@ Sonuç itibariyle, dava dosyası içerisindeki bilgi ve belgelere göre, mahkeme
 Davacının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 15. HD 2026/100 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201141300)
 
 …
 
@@ -178,6 +194,8 @@ olarak takip başlattığının ispatlanamadığı ve bu sebeple davacının kö
 
 ## Sakarya BAM 7. HD 2025/2007 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184037300)
+
 Davalı vekili cevap dilekçesinde özetle; Davalı itirazın iptali davalarının İcra İflas Kanununun 67.maddesi gereğince itirazın öğrenilmesinden itibaren 1 yıllık yasal süre içinde açılması gerektiğini, bunun hak düşürücü süre olup hakimlikçe resen dikkate alınması gerektiğini, davanın hak düşürücü süre yönünden reddine karar verilmesi gerektiğini, davacı alacaklıya borcu bulunmadığını, ayrıca takibe konu çek üzerinde tarih kısmında tahrifat yapıldığını, çekin yasal özelliğini kaybettiğini, tarihin kim tarafından değiştirildiği hakkında bilgisinin bulunmadığını, bu hususların icra dosyasına yapılan itirazda açıkça belli olduğunu, icra dosyasında çeklerin 2013 tarihli olduğunu, çeklerin 3 yıllık zaman aşımına tabi olduğunu, alacağın zaman aşımına uğradığını, gönderilen ödeme emrinde borcun sebebinin belli olmadığını, bu nedenle açılan takibinde geçersiz olduğunu belirterek davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -198,6 +216,8 @@ Dava konusu çekin vade tarihinden itibaren 3+1 yıllık keşideciye başvurma s
 
 ## İstanbul BAM 16. HD 2025/719 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1155794500)
+
 MAHKEME KARARI: İstanbul 2.Asliye Ticaret Mahkemesi'nin 25/04/2023 tarihli 2022/105 E. - 2023/369K. sayılı kararıyla; "...Somut olayda, TTK'nun 818. maddesi delaletiyle çeklerde de uygulama imkanı bulunan TTK'nun 732.
 Maddesinde ise, hamilin, zamanaşımı süreleri geçtikten sonra 1 yıl içinde keşideciye karşı sebepsiz zenginleşmeye dayalı olarak talep hakkı yönünden yapılan değerlendirmede de davacı keşideci yönünden ibraz süresinin bitiminden itibaren 3 yıl geçmekle zamanaşımına uğrayan takibe dayanak çekler yönünden, davalının TTK m.732 kapsamında sebepsiz zenginleşme iddiasına dayalı bir davası da uyuşmazlık konusu olmadığından ispat külfetinin davalı alacaklıda olduğu sabittir.Bu haliyle davanın dava konusu çeklerin konu edildiği kambiyo takibi niteliğindeki ... sayılı takip dosyası yönünden ibraz süresinin bitiminden itibaren 3 yıl geçmiş olduğundan ve ilamsız takip yoluyla yine aynı çeklerin dayanak yapıldığı ... dosyasında takibe konu çeklerin zamanaşımına uğradıktan sonra ilamsız icra takibine konu edildiği, zamanaşımına uğramış çekin kambiyo vasfını yitirdiği, zamanaşımına uğramış çeklerin adi senet niteliği taşımadığı, davalının takip konusu çeklerin yazılı delil başlangıcı sayılacağına ilişkin iddiası bulunmadığı, çeklerin asıl borç ilişkisine dayanak yapıldığına dair iddiası veya dosyaya sunmuş olduğu bir delili bulunmadığı, zamanaşımına uğrayan bu çeklerin tek başına ilamsız icra
 takibine konu edinilemeyeceği (İzmir Bölge Adliye Mahkemesi 17. Hukuk Dairesinin 2019/1627 Esas, 2022/1492 Karar sayılı ilamı) de gözetilerek davacının davalıya İİK 72. Maddesi uyarınca borçlu olmadığının tespitine, davalı tarafın kötüniyetli olduğu dosya kapsamındaki delillerle sabit olmadığından davacının kötüniyet tazminatı talebinin reddine karar verilmiş ve aşağıdaki şekilde hüküm kurulmuştur. Ancak dava konusu ... takip dosyası hakkında ise İstanbul 3. İcra Hukuk Mahkemesi tarafından 2020/14 esas 2020/506 karar sayılı ilamı ile zamanaşımı nedeniyle icranın geri bırakılmasına karar verildiği ilgili kararın İstanbul BAM 21. HD. 2021/951 Esas 2021/3448 sayılı karar ilamı ile kesinleştiği anlaşılmaktadır. Bu takdirde bu takip yönünden menfi tespit davası açılmasında hukuki yarar olup olmadığının ayrıca tetkiki gerekir. ... dosyası hakkında İstanbul 3. İcra Hukuk Mahkemesi tarafından 2020/14 esas 2020/506 karar sayılı ilamı ile zamanaşımı nedeniyle icranın geri bırakılmasına karar verilip, bu karar kesinleştiğinden artık davacının iddiasına konu takip zaten geri bırakılmış olduğundan, bu takip nedeniyle menfi tespit iddiasında bulunmasında bu aşamada hukuki yararı bulunmamaktadır.
@@ -208,6 +228,8 @@ takibine konu edinilemeyeceği (İzmir Bölge Adliye Mahkemesi 17. Hukuk Dairesi
 H Ü K Ü M:Yukarıda açıklanan gerekçe ile:1-6100 sayılı HMK.'nın 341/2. maddesi uyarınca davacı vekilinin ... sayılı dosyası ile ilgili açılan davanın usulden reddine dair kararına karşı yaptığı istinaf başvurusunun USULDEN REDDİNE, 6100 sayılı HMK.'nın 353/1-b-1 maddesi gereğince davacı vekilinin kötüniyet tazminatına ilişkin yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2025/434 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1124401900)
 
 MAHKEME KARARI: İstanbul 18. Asliye Ticaret Mahkemesi'nin 05/12/2024 tarihli, 2024/696 E.-2024/872 K. sayılı kararı ile; somut olay bakımından inceleme yapıldığında dava konusu ilamsız icra takibine dayanak yapılmış olan çekte davacının ara ciranta, davalının ise çekin ciro yoluyla hamili konumunda olduğu, davacı ve davalı arasında dava dışı bir cirantanın daha bulunduğu, çekin keşide tarihinin 30/07/2012 tarihi olduğu, 03.02.2012 tarih ve 28193 (mükerrer) sayılı Resmi Gazete yayımlanarak yürürlüğe giren 6273 Sayılı Kanunun 7. maddesiyle değişik 6762 Sayılı TTK 'nun 726. maddesinde; "Hamilin; cirantalarla keşideci ve diğer çek borçlularına karşı haiz olduğu müracaat hakları ibraz müddetinin bitiminden itibaren üç yıl geçmekle müruruzamana uğrar.
 Çek borçlularından birinin diğerine karşı haiz olduğu müracaat hakları bu çek borçlusunun çeki ödediği veya çekin dava yolu ile kendisine karşı dermeyan edildiği tarihten itibaren üç yıl geçmekle müruruzamana uğrar" düzenlemesi gereğince, çeklerde 6 ay olan zamanaşımı süresinin 3 yıla çıkarıldığı, bu kapsamda çekin ibraz edildiği 30/07/2012 tarihinden itibaren 3 yıllık süre göz önünde bulundurulduğunda 30/07/2015 tarihi itibari ile takibe konu çekin zamanaşımına uğradığı, bu hususta taraflar arasında uyuşmalık bulunmadığı, davalı tarafından davacı aleyhine bu sebeple ilamsız icra takibi yapıldığı, davalı tarafça davacı aleyhine takibe girişilmiş olan tarih itibariyle 10 yıllık genel zamanaşımı süresinin dolmadığı beyan edilmiş ise de bu genel zamanaşımı süresinin göz önünde bulundurulabilmesi için davacı ve davalı arasında bir temel ilişkinin bulunması gerektiği, somut olayda davacının, çekte ciro yoluyla hamil olup ara ciranta konumunda olduğu, davalının ise takip alacaklısı son hamil olup davacı ile davalı arasında temel ilişki bulunmadığı, çekin keşidecisi ise yargılamada taraf olmadığı, bu sebeple davalı her ne kadar aralarındaki temel ilişkiye dayanarak çeki ciro yolu ile

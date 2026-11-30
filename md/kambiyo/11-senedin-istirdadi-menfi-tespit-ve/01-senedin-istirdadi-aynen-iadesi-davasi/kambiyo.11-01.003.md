@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 44. HD 2025/532 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1140026000)
+
 İlk Derece Mahkemesi Kararı:Mahkemece; "Davacı ....Şti. tarafından davalı ... Ltd.Şti.’ne açılan menfi tespit davasının Kabulü ile; Davaya konusu, davacı Davacı ....Şti. 'nin, keşidecisi olduğu ...
 
 …
@@ -33,6 +35,8 @@ Davalı vekilinin İstinaf başvurusunun HMK 353/1-b-1 maddesi gereğince esasta
 HÜKÜM:Gerekçesi yukarıda açıklandığı üzere;1-Davalı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2025/504 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1140527500)
 
 İLK DERECE MAHKEMESİ KARARI (2018/51 Esas): İstanbul 16.Asliye Ticaret Mahkemesi'nin 05.10.2021 tarih ve 2018/51 Esas - 2021/651 Karar sayılı kararıyla; "...imza inkarı mutlak def'ilerden olup, herkese karşı ileri sürülebileceği, mahkememizce ve yukarıda anılan icra hukuk mahkemesince alınan bilirkişi raporları uyarınca çekte 1.ciranta ... Tic.
 
@@ -49,6 +53,8 @@ Dış Tic.A.Ş. tarafından ispat edilmesi gerektiği, kötüniyet ve ağır kus
 -BİRLEŞEN DAVADA: -Davalı ...'nin birleşen dosya yönünden mahkemenin 31/03/2022 T.li ek kararına yönelik istinaf isteminin kabulüyle, mahkemenin 31.02.2022 tarihli ek kararının bu davalıyla ve birleşen dosya ile sınırlı olarak HMK 353/1-b-2, 3 maddeleri gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 16. HD 2025/293 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1119832600)
 
 Asliye Ticaret Mahkemesinin 2022/57 E. 2022/867 K. Sayılı 23.12.2022 tarihli ilamının bozularak kaldırılmasına, davanın reddine, lehlerine tazminata hükmedilmesine, vekalet ücreti ve yargılama giderlerinin karşı taraf üzerine bırakılmasına karar verilmesini talep etmiştir.Davacı vekili katılma yoluyla sunduğu istinaf dilekçesinde; 26/04/2022 tarihli duruşmada davalıya tebliğ edilen tam ıslah dilekçelerinde; yapılan yargılama neticesinde müvekkilinin dava konusu keşideci ... Turizm Ticaret Ltd. Şti. tarafından müvekkili şirket emrine keşide edilen ...
 T.A.Ş./Manavgat Şubesi ... seri no.lu 31/12/2021 vade tarihli 13.900,00-TL’lik çalıntı çekten dolayı İİK 72. maddesi uyarınca borçlu olmadığının tespiti ile 6102 Sayılı TTK 792. maddesi uyarınca çekin istirdadına karar verilmesi talep edilmiş ise de, ilk derece Mahkemesinin bu husus göz ardı ederek davayı menfi tespit davası olarak sonuçlandırdığını, Mahkeme kararında tam ıslah dilekçelerine hiç değinilmediğini, 6100 Sayılı HMK 180. maddesine aykırı olarak ıslah dilekçelerindeki 6102 Sayılı TTK 792. maddesi uyarınca çekin istirdadı taleplerinin değerlendirilmediğini, bu nedenle kararın eksik, hatalı ve hukuka aykırı olduğunu, Zayi olan çekin istirdadı talebiyle açılan işbu davada, ispat yükü davacı olarak taraflarında olup, yukarıda açıklandığı üzere, dava konusu çeki elinde bulunduran ... A.Ş.’nin hem kötüniyetli, hem de iktisabında ağır kusurlu olduğunu, Detaylı şekilde izah edildiği üzere, davalı şirketin dava konusu çeki iktisabında ağır kusurlu olduğunu, somut olayda davalı ...
@@ -74,6 +80,8 @@ TTK'nın 792.maddesi kapsamında açılan çekin iadesine ilişkin eldeki davada
 
 ## İstanbul BAM 15. HD 2024/483 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1038068100)
+
 O halde, mahkemece Anayasa'nın 141. maddesinin 3. fıkrası ile ona koşut düzenleme içeren HMK’nın 297. ve 26. maddelerindeki hükümler gözetilmek suretiyle, davacının talep ettiği tüm kalemler yönünden değerlendirme yapılıp olumlu veya olumsuz bir karar verilmesi ve talepler hakkında verilecek kararın gerekçesinin açıklanması suretiyle, yapılacak inceleme ve araştırma sonucuna uygun karar verilmesi gerekirken, bu hususlar üzerinde durulmaksızın eksik inceleme sonucu davacı yanın bedelsiz kalan bononun iadesine yönelik değerlendirme yapılmadan ve hüküm oluşturulmadan yazılı şekilde karar verilmesi hatalı olmuştur. Ayrıca, davacı tarafından dava dilekçesinde; davalı şirketten olan alacakları için 100.000,00 TL ve bedelsiz kalan bononun iadesi talep edilmiş olup, 100.000,00 TL dava değeri gösterilmek suretiyle dava açıldığı, sözleşme gereğince bedelsiz kaldığı belirtilerek bono'nun iade talebine ilişkin harcın yatırılmamış olduğu anlaşılmaktadır. 492 sayılı Harçlar Kanunu'nun 16/4 maddesi uyarınca, eksik yatırılan harçlar yönünden Kanun'un 30.
 Maddesi gereğince işlem yapılması; buna göre, harcın eksik yatırılması halinde yalnız o oturum için yargılamaya devam olunarak, takip eden oturuma kadar noksan değer üzerinden peşin karar ve ilam harcının davacı tarafa tamamlattırılması gerekmektedir. Buna rağmen harcın tamamlanmaması halinde ise davaya devam olunmayacaktır. 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 150. maddesinde gösterilen süre içinde dosyanın işleme konulması noksan olan harcın ödenmesine bağlıdır. Mahkemece, bedelsiz kalan bono miktarı davacı taraf beyanı alınmak suretiyle belirlenmek suretiyle, eksik harcın tamamlanması için yukarıda değinilen şekilde usuli işlem yapılmaksızın ve eksik harç tamamlanmadığı halde yargılamaya devamla hüküm kurulması da hatalı olmuştur.
 
@@ -82,6 +90,8 @@ Maddesi gereğince işlem yapılması; buna göre, harcın eksik yatırılması 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Taraf vekillerinin istinaf başvurusunun KISMEN KABULÜNE, 2-İstanbul 13. Asliye Ticaret Mahkemesi'nin 15/12/2022 tarih, 2018/561 Esas, 2022/905 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 43. HD 2024/315 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043521400)
 
 01/03/2016 tarihli ürün satış bayilik sözleşmesinin 8.1 maddesinde, siparişte KDV hariç tutarda %50 peşin, kalan tutarın KDV dahil tutarın gümrükten çekilirken ödemesinin yapılacağı, 8.2 maddesinde diğer ödeme sistemlerinin kullanılabileceği, 8.4 maddesinde ise, bayinin, firmadan yapacağı özel proje ve ürün satın almalarında firmanın talebi üzerine firma adına 600.000,00 TL tutarında 2 yıl süreli banka teminat mektubu, firma ortaklarından en az bir tanesinin kefaletli firma senedi veya çekini vermeyi peşinen kabul ve taahhüt ettiği düzenlenmiştir. Teminat bonosundan söz edilebilmesi için, ya bonoyu düzenleyen kişinin temel ilişkiden kaynaklanan ediminin (cezai şart öngörülen durumlar dışında) doğrudan doğruya belirli bir para borcunun ödenmesi olmaması yani paradan başka bir edim olması, ya da alacaklının uğrayacağı muhtemel zararları güvenceye bağlamak amacı ile bonoyu vermiş olması gerekir.
 Bir borç ilişkisi gereği taraflardan biri lehine bir para alacağı doğacağı kesin ise ve bu sözleşmede doğacak alacakların tahsili için bir kambiyo senedi verileceği öngörülmüş ise bu kambiyo senedinin teknik anlamda teminat gayesiyle değil, ifa uğruna (ifa amacıyla) verildiğinin kabulü gerekir. Çoğu hâlde, alacaklı, temel ilişkiden doğan alacağının ifası uğruna, kambiyo senedine dayalı alacağın takibi daha kolay olduğu için ya da senedi iskonto ettirerek vadeden önce alacağına kavuşmak olanağını elde etmek için borçludan bir kambiyo senedi vermesini ister. Bu senet ifa uğruna, temel borcun ifasını teminen düzenlenmiş olduğundan, alacaklı öncelikle bu senede dayanarak icra takibi yapmak isteyecektir. Teminat senedi verilmesi durumunda ise, ya temel ilişkide bir alacağın doğup doğmadığı kesin değildir, ya da senedi düzenleyen kişinin borcu, paradan başka bir edimdir.Somut olayda, davacı(birleşen dosya davacısı) teslim edilen ürünler için verildiği ve ürün bedeli ödendikçe senetlerin geri alındığının ileri sürülmesine göre davalı(birleşen dosya davalısı) tarafın savunmasına konu senetlerin teminat olarak değil ifa uğruna verildiği anlaşılmaktadır.
@@ -95,6 +105,8 @@ KARAR:Yukarıda açıklanan nedenlerle: 1-Asıl ve birleşen davada davacı ile 
 
 ## İstanbul BAM 14. HD 2023/2086 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/979522500)
+
 Asıl davacı, dava konusu çeki birleşen davacı olan ... AŞ'den ciro yoluyla almış, çek elindeyken kaybolmuş ve asıl davacının elinden çıkmıştır. Asıl davacı, çekte kendisine atfen atılmış olan imzanın sahte olduğunu ileri sürmüş, mahkemece asıl davacı şirket yetkililerinin imza örnekleri toplanmış, alınan 14.12.2015 tarihli bilirkişi raporuna göre çekteki asıl davacı şirket yani ciranta imzasının asıl davacı şirketin yetkilileri ... eli ürünü olmadığı tespit edilmiştir. Asıl davada davacı vekili, çekin müvekkilinin rızası hilafına elinden çıktığını ve çekteki ciro imzasının müvekkiline ait olmadığını ileri sürerek, çekin iadesini ve davacının davalılara borçlu olmadıklarının tespitini istemiştir.Düzenleyenin imzası çekin zorunlu unsurlarındandır. Bir kişinin kambiyo borcundan sorumlu tutulabilmesi için keşideci, aval veren veya ciranta sıfatıyla gerçek bir imzasının bulunması gerekir. İmza sahteliği mutlak defi olup tüm çek alacaklılarına karşı ileri sürülebilir.
 Asıl davacı cirantayı çek borçlusu haline getirecek olan imza olup, imzanın asıl davacıya ait olmadığının anlaşılması karşısında asıl davacının çek ve takip dosyası nedeniyle asıl ve birleşen davada davalı ...'a karşı borçlu olmadığı tespiti yerinde olmuştur. Ancak 6762 sayılı TTK''nın 589. maddesindeki "Bir poliçe, poliçe ile borçlanmaya ehil olmayan kimselerin imzasını, sahte imzaları, mevhum şahısların imzalarını yahut imzalayan veya namlarına imzalanmış olan şahısları herhangi bir sebep dolayısıyla ilzam etmeyen imzaları taşırsa, diğer imzaların sıhhatine bu yüzden halel gelmez" hükmü ile 6762 sayılı TTK'nın 598.maddesindeki '' Bir poliçeyi elinde bulunduran kimse, son ciro beyaz ciro olsa dahi kendi hakkı müteselsil ve birbirine bağlı cirolardan anlaşıldığı takdirde salahiyetli hamil sayılır. Çizilmiş cirolar bu hususta yazılmamış hükmündedir. Bir beyaz ciroyu diğer bir ciro takibederse son ciroyu imzalıyan kimse, poliçeyi beyaz ciro ile iktisab etmiş sayılır.
 
@@ -107,6 +119,8 @@ Mahkemece, bu birleşen davacılar yönünden de davanın kabulüne, davalı ...
 HÜKÜM: Yukarıda açıklanan gerekçelerle; HMK'nın 353/1.b.2. maddesi uyarınca, asıl ve birleşen davalı ... vekilinin istinaf başvurusunun kabulü ile ilk derece mahkemesinin istinafa konu kararının kaldırılmasına …
 
 ## Sakarya BAM 7. HD 2023/1927 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/969848300)
 
 Davacı vekilinin dava dilekçesinde özetle; davacının çeki kaybetmesi sonucu Sakarya Asliye Ticaret Mahkemesinin 2021/849 Esas sayılı dosyasında çekin iptalini istediğini, çek hakkında ödemeden men kararı verildiğini, çeki haksız şekilde zilyetliğinde taşıyan davalının müdahil olması sonucu dosyada istirdat davası açılması için taraflarına 2 haftalık kesin süre verildiğini, ciro silsilesinin sakat olduğunu, çek ile ilgili ödenmeme yasağının tedbiren devamını, herhangi bir icra ile karşılanmaması adına çekler ile ilgili açılabilecek icra takiplerinin açılmaması ve açılan var ise durdurulması yönünde ihtiyati tedbir kararı verilmesine, dava konusu edilen Denizbank 23/11/2021 keşide tarihli, seri ... numaralı çekin istirdatına ve davacıya iadesine, karar verilmesini talep ve dava etmiştir.
 
@@ -123,6 +137,8 @@ Maddesi uyarınca, çekin istirdadı davası açmak üzere süre verildiği, dav
 
 ## Sakarya BAM 7. HD 2023/1569 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/950844800)
+
 Davacı vekilinin dava dilekçesinde özetle; 02/12/2022 Tarihli tarihli verilen "...1 - Davacı vekilinin ihtiyati tedbir talebinin kabulü ile; İİK 72/3 MAddesi gereğince 7.500,00-TL nakdi teminat yatırılması ya da bu miktarda kesin ve süresiz teminat mektubu sunulması karşılığında Sakarya 3. İcra Müdürlüğü'nün 2022/14906 Esas sayılı dosyasında "icra veznesindeki paranın alacaklıya tedbiren ödenmemesine..." dair kararı yine mahkemenin 16/05/2023 tarihli ara kararı ile kaldırıldığını, her ne kadar bu kararın davacı banka tarafından istinaf edilmiş ise de istinaf inceleme aşamasının ve devam eden yargılama sürecinde tedbirin kalkmasından dolayı davacı talep eden bankanın mağduriyetinin söz konusu olacağından dolayı yeniden tedbir talebinde bulunma gereğinin duyulduğunun, tüm bu nedenlerle; dilekçe ekinde sunmuş oldukları Trabzon Bölge Adliye Mahkemesi 4.
 
 …
@@ -136,6 +152,8 @@ Dosyanın incelemesinde; davacının, ... tarafından tahsil amacıyla kendisine
 dairemizin kararı üzerine ilk derece mahkemesinin 16/05/2023 tarihli ara kararıyla tedbirin kaldırıldığı, davacı vekilinin 23/05/2023 tarihli dilekçesiyle tedbir talep etmesi üzerine ilk derece mahkemesince dairemizin kararına ve dosya kapsamına uygun olarak tedbir talebinin reddine karar verildiği, ilk derece mahkemesi kararında usul ve yasaya, dosya kapsamı delillere aykırı bir yön bulunmadığı değerlendirilmiştir.
 
 ## İstanbul BAM 13. HD 2023/1429 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/940492700)
 
 Dava, çek nedeniyle borçlu olmadığının tespiti talebine ilişkindir.
 
@@ -154,10 +172,14 @@ HÜKÜM: Yukarıda açıklanan nedenlerle;1-Davacının istinaf başvurusunun 61
 
 ## İstanbul BAM 13. HD 2023/1146 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/914331500)
+
 DELİLLERİN DEĞERLENDİRİLMESİ: Dava, keşidecisi ... San. ve Tic. A.Ş. olan, ... Çakmak Şubesi'ne ait 25/04/2019 keşide tarihli, ... numaralı 4.747,36 TL bedelli çekin iadesi istemi ile açılan istirdat davasıdır.İlk derece mahkemesince yapılan yargılama sonucunda 14/02/2023 tarih ve 2022/167 Esas - 2023/104 Karar sayılı kararı ile ; " 1-Davacının davasının KABULÜ İLE; -Davacının ... bank Çakmak Şubesi'ne ait, 25/04/2019 keşide tarihli, ... nolu 4.747,36 TL bedelli çekin yasal hamili olduğunun tespiti ile çekin davalıdan alınarak davacıya verilmesine... " karar verilmiş, verilen ilk derece mahkemesi kararına karşı davalı vekili tarafından istinaf kanun yoluna başvurulmuştur. 29906 Sayılı Resmi Gazetede yayınlanarak 02/12/2016 tarihinde yürürlüğe giren 6763 sayılı kanunun 41.maddesi ile değişik HMK'nın 341/2madde hükmü uyarınca miktar ve değeri 3.000,00-TL'yi geçmeyen mal varlığına ilişkin davalar kesin olup, yeniden değerleme oranındaki artış sonucu yerel mahkeme hükmünün verildiği 2023 yılı için HMK'nın 341/2. maddesindeki kesinlik sınırı 17.830,00.TL olmuştur.
 Dava dosyası incelendiğinde; dava dilekçesinde ve tevzi formunda dava değerinin 4.747,36.TL olarak belirtildiği ve davaya konu çek bedelinin 4.747,36 TL olduğu, mahkemece yapılan yargılama sonucunda 14/02/2023 tarihli karar ile dava konusu 25/04/2019 keşide tarihli, ... nolu 4.747,36 TL bedelli çekin istirdadı yönünde davanın kabulüne karar verildiği ve verilen karara karşı davalı vekili tarafından istinaf kanun yoluna başvurulduğu anlaşılmış olup; istinafa konu edilen '' 4.747,36 TL.'' miktar itibariyle ilk derece mahkemesi kararı kesin niteliktedir. Miktar olarak kesin nitelikteki karar ile ilgili olarak yerel mahkemece karara karşı kanun yolunun açık olduğunun belirtilmesinin de sonuca bir etkisi bulunmamaktadır. Bu nedenle, davalının istinaf başvurusunun 6100 Sayılı HMK'nın 341. ve 352/1. maddeleri gereğince usulden reddine karar verilmesi gerektiği kanaatine varılarak aşağıdaki hüküm kurulmuştur.
 
 ## İstanbul BAM 12. HD 2023/1067 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/912856100)
 
 Zira temel borç ilişkisi kendi hukukuna, kambiyo ilişkisi de kendi hukukuna tabidir.Emre yazılı senetlerin iptali ve iadesi, TTK 778.maddenin yollamasıyla poliçelere ilişkin genel düzenleme olan TTK 757 vd. maddelerinde düzenlenmiştir. Buna göre iradesi dışında senet elinden çıkan kişi senedin iptalini isteyebilmekte ve senet bulunduğu takdirde TTK 763.madde uyarınca iade davası açma yetkisine sahip olmaktadır. Davacı tarafından istirdadı talep edilen 26.08.2016 tanzim tarihli 01.09.2017 vadeli 500.000- TL , 01.09.2018 vadeli 500.000- TL, 01.09.2019 vadeli 500.000- TL olan bonoların düzenleyenin davacının ortağı ve yetkilisi olduğu ... Ltd Şti ve lehdarının yine Davacının ortağı ve yetkilisi olduğu ... Mal.
 Ltd Şti ve cirantasının Davacı ... olduğu, bonoların hırsızlık sonucu sahibinin rızası dışında elinden çıktığı iddiasıyla İstanbul Anadolu 1 ATM'nin 2017/795 E sayılı dosyası ile senet iptali davası açıldığı, sıralı bonolardan ilki olan 26.08.2016 tanzim tarihli 01.09.2017 vadeli 500.000-TL bedelli bononun Davalılardan ... tarafından cirolanarak T.İş Bankasına ibrazı sonucu ödememe yasağı kapsamı uyarınca ödenmediğinin tespit edildiği, bunun üzerine diğer vadesi gelmeyen bonoların da mahkemeye ibraz edildiği ve davalılar tarafından müdahale talep edildiği, bunun üzerine mahkemece verilen süre içinde senetlerin istirdadı için davanın açıldığı anlaşılmaktadır. Davacı taraf, senetlerin irade dışında hırsızlık eylemi sonucu çalındığını, bonoların davacının boşandığı eşine tazminat ödemek maksadıyla düzenlendiğini, davalıların senetleri ellerinde bulundurmaları için hiçbir hukuki nedenin olmadığını, gerçek hamil olan davacıya senetlerin iadesi gerektiğini ileri sürmüş, davalılar ise taraflar arasında şahsi ve ticari alacak borç ilişkisiolduğunu, bonoların tanıklar huzurunda düzenlenip davacı tarafça teslim edildiğini savunmuşlardır.
@@ -167,6 +189,8 @@ Ltd Şti ve cirantasının Davacı ... olduğu, bonoların hırsızlık sonucu s
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun kabulüne, İstanbul Anadolu 9. Asliye Ticaret Mahkemesi'nin 2017/1279 Esas - 2020/366 Karar sayılı 16/09/2020 tarihli kararının, HMK.'nun 353(1)b-2 gereği KALDIRILMASINA; "1-Davanın Davalı ... San. Tic. A.Ş.yönünden pasif husumet yokluğundan reddine …
 
 ## İstanbul BAM 16. HD 2023/614 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/880320300)
 
 İLK DERECE MAHKEMESİ KARARI: İstanbul 11.Asliye Ticaret Mahkemesi'nin 16.11.2020 tarih ve 2018/709 Esas - 2020/725 Karar sayılı kararıyla; " Çekin istirdadı için davalının kötüniyetle veya ağır kusurlu olarak hareket ettiğinin ispatı gerekir. Ne var ki davacı tarafından bu yönde bir delil sunulmamıştır.
 

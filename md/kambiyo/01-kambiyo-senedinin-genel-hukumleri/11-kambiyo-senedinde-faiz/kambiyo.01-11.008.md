@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 21. HD 2024/47 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985283700)
+
 Davalı tarafa dava dilekçesinin tebliğ edildiği, davaya karşı cevap verilmediği görülmüştür.
 
 …
@@ -54,6 +56,8 @@ Tarafların istinaf başvuru taleplerinin ESASTAN REDDİNE …
 
 ## İzmir BAM 17. HD 2023/2341 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/983960400)
+
 Davacı vekili; davalılardan ... Şti tarafından diğer davalı ... lehine keşide edilen ve lehtar tarafından davacı bankaya ciro edilen çek üzerinde tahrifat yapıldığından 15/07/2013 tarihindeki takasta işlem görmediği ve bu hususun çek arkasına şerh düşüldüğü, bu nedenle çek bedelinin tahsili için davalılar hakkında davaya konu icra takibinin başlatıldığında bahisle davalıların icra takibine vaki haksız ve hukuka aykırı itirazlarının iptali ile icra inkar tazminatının davalılardan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -71,6 +75,8 @@ istinaf sebepleri yerinde görülmemiştir.
 
 ## İzmir BAM 17. HD 2023/2332 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/987195000)
+
 Davacı vekili istinaf dilekçesinde özetle; müvekkili hakkında yapılan takibin haksız ve kötü niyetli olduğunu, çeklerin çalıntı olduğunun ilgili bankaya derhal bildirildiğini ve savcılığa da suç duyurusunda bulunulduğunu, icra alacaklısı bankanın çek ibrazı esnasında bu durumu öğrendiğini, çalıntı olduğu ile ilgili savcılık tarafından da çekin basıldığı bankaya ayrıca bilgi verildiğini, bu haliyle çalıntı çek hakkında işlem yapılmasının kötü niyetli olduğunu, manevi tazminata hükmedilmesinin gerektiğini, müvekkili şirket hakkında yapılan işlemler nedeniyle müvekkilinin mağdur olduğunu, haksız haciz halinde uygun bir tazminata hükmedilmesinin Yargıtayın yerleşik kararlarında kabul edildiğini, ayrıca çalıntı çek nedeniyle mağdur olan müvekkili aleyhinde vekalet ücretine hükmedilmesinin de usul ve yasaya aykırı olduğunu, müvekkilinin üstüne düşen bildirimlerde bulunduğunu, çekin çalıntı olduğunun ibraz esnasında öğrenilebilir hale getirdiğini, sonrasında imzası kendisine ait olmayan bir çek yüzünden haciz işlemlerine maruz kaldığını, icrada bir dosyanın görülmesi nedeniyle kredi notunun düşürüldüğünü, bu olaylar sebebiyle maddi ve manevi zarar oluştuğunu belirterek yerel mahkemenin
 kötüniyet tazminatı ve manevi tazminat yönünden verdiği kararın kaldırılarak talepleri doğrultusunda davanın kabulüne karar verilmesini istinaf başvuru sebebi olarak ileri sürmüştür.
 
@@ -85,6 +91,8 @@ oluşmadığından reddine karar verilmiş, hüküm taraf vekillerince temyiz ed
 
 ## İstanbul BAM 12. HD 2023/1992 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/997352400)
+
 İLK DERECE MAHKEME KARARI :
 Mahkemece, dava dilekçesinde 229.040-Euro alacağın tahsili talep edilmiş ise de kredilerin TL krediler olduğu, sadece ipoteğin euro limitli ve genel kredi sözleşmesinin limitlerinin de euro cinsinden olduğu,asıl borçlu davalı şirket adına çıkartılan hesap kat ihtarı tebligatı bila tebliğ iade edilmiş ise de, İİK 68/b maddesindeki düzenleme gereğince, asıl borçlunun temerrüde düşürüldüğü, böylelikle TBK 586'ya göre, müteselsil kefile başvurulabilmesi için asıl borçlunun ifada gecikmesiyle ihtarın sonuçsuz kalması şartının gerçekleştiği, kefillerin takipten önce temerrüde düşmediği, çek yapraklarının depo edilmesine ilişkin genel kredi sözleşmelerinde hüküm bulunmadığı, muhatap bankanın kendisine henüz ibraz edilmeyen hamile ödemekle yükümlü bulunduğu çek yaprağı bedelinin depo edilmesini müşterisinden isteyebilmesinin ancak müşteri ile muhatap banka arasında bu konuda bir sözleşme hükmü bulunmasına bağlı olduğu, temerrüt faizi oranının genel kredi sözleşmesi uyarınca bilirkişi tarafından %70 oranında hesaplanmasına rağmen dava dilekçesindeki taleple bağlı kalınarak %60 oranında temerrüt faizinin uygulanması gerektiği ve 02/05/2019 tarihli bilirkişi raporunun hüküm kurmaya elverişli
 olduğu gerekçesiyle, davanın kısmen kabulü ile 286.068,46-TL asıl alacağın davalı şirket açısından bu miktarın tamamından ve 05/09/2011 tarihinden itibaren işleyecek faiziyle, diğer davalılar açısından ise 233.146,01-TL kısmı açısından sınırlı miktarda sorumlu olmak üzere dava tarihinden itibaren %60 temerrüt faizi ve %5 BSMV'si ile birlikte davalılardan müteselsilen tahsili ile davacıya verilmesine, fazla istemin reddine karar verilmiştir.
@@ -95,6 +103,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: 1-Temlik eden davacı ... A.Ş. vekil
 
 ## İstanbul BAM 16. HD 2023/1935 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/987689400)
+
 İNCELEME İstanbul ... İcra Müdürlüğü'nün ... Sayılı dosyanın incelenmesinde; alacaklısı ... A.Ş. tarafından, borçlular ... Limited Şirketi, ..., ... A.Ş., ... A.Ş. ve ... Limited Şirketi Aleyhine 39.300,00-TL çek alacağı, 137,55-TL Değişen oranlarda reeskont-Avans faizi, 117,90-TL Komisyon ve 3.930,00-TL çek tazminatı olmak üzere toplam 3.485,45-TL alacağın faizi ile tahsili talebi ile icra takibi başlatıldığı, davacı yanca icra dosyasına 14/11/2019 tarihinde 49.474,00 TL ödeme yapıldığı anlaşılmıştır. Dava ve takip konusu ... Sİvas Şubesine ait 30.10.2019 Tarih ve 39.300TL bedelli ... seri nolu çekte keşidecinin dava dışı ....LTD ŞTİ, lehtar-cirantanın ... olduğu sırasıyla diğer cirantaların ... AŞ, ... AŞ, ...Ltd Şti,..., ... adına vekaleten ... Sİrkeci şubesi ciroları olduğu, çek hakkında ödmee yasağı olduğunun şerh edildiği görülmüştür. İstanbul Cumhuriyet Başsavcılığı'nın 2019/158300 soruşturma sayılı dosyasına konu ifade suretleri dosyadadır.Mali Müşavir, Nitelikli Hesap Uzmanı ve Bankacı bilirkişi raporunda özetle; "...Davacı tarafın ve davalı ... Tic. Ltd. Şti.
 27.05.2021 tarihli defter inceleme günü gelmedikleri, yerinde inceleme talebinin bulunmadığı, ticari defter kayıtları veya belgeleri üzerinden inceleme yapılamadığı, Davalı ... A.Ş.'nin 2019-2020 yıllarına ait yaşal defterlerini usulüne uygun tuttuğunu ve sahibi lehine delil niteliği taşıdığı, davacı tarafın ticari defter ve kayıtları, davacı tarafın dosya muhteviyatına ticari defter ve kayıtlarını sunmadığı, davalılara herhangi bir borç veya alacak bakiyesinin bulunup bulunmadığının tespit edilemediği, davacı ve diğer davalıya herhangi bir borç veya alacak bakiyesinin bulunup bulunmadığının tespit edilemediği, davalı ... A.Ş. ticari defter ve kayıtları, davalı tarafın 2019-2020 yıllarında davacı tarafa herhangi bir borç veya alacak bakiyesinin bulunmadığı, imzasının sahte olduğu kanıtlanmadığı sürece mevcut delil durumuna göre ciro zincirinde bir kopukluk olmadığı gibi, davalı faktoring şirketinin kötü niyetli ya da ihtisapta ağır kusurlu olduğu da ispatlanamadığına göre, davalı faktoring şirketinin yetkili meşru hamil sıfatı bulunduğu kanısı edinildiği..." şeklinde görüş beyan edilmiştir.
 
@@ -103,6 +113,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: 1-Temlik eden davacı ... A.Ş. vekil
 HÜKÜM: Gerekçesi ayrıntılı kararda açıklandığı üzere;1-Davacı vekilinin istinaf başvurusunun KISMEN KABULÜNE,2- 6100 sayılı HMK.'nın 353/1-b-2 maddesi gereğince İstanbul 21. Asliye Ticaret Mahkemesi'nin 2020/43 Esas, 2022/292 Karar sayılı kararının KALDIRILMASINA …
 
 ## Ankara BAM 21. HD 2023/1857 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/979376400)
 
 Davalılar vekili cevap dilekçesinde özetle; açılan davayı kabul etmediklerini dava dışı asıl borçlu ... İnş.
 
@@ -117,6 +129,8 @@ Hukuk Dairesinin emsal içtihatları da gözetildiğinde ve taraflar arasında i
 651.467,47 TL x %36,72 x 343 / 36.500 = 224.800,18 TL olacağı, %5 BSMV'sinin 13.032,90 TL olduğu, çek tazmin ödemesinden kaynaklı olarak bankanın talep edebileceği temerrüt faizinin ise 6.6626,68 TL x %36,72 x 41 / 36.500 = 273,33 TL ve %5 BSMV'si 13,67 TL olacağı, KMH'dan kaynaklı olarak icra takip tarihi itibariyle banka alacağının bankacı bilirkişinin raporunda belirttiği üzre 414,95 TL işlemiş temerrüt faizi, 20,75 TL %5 BSMV olmak üzere 435,70 TL olduğu, takip tarihi itibariyle davacı bankanın davalı ...'tan 651.467,47 TL asıl alacak, 261.346,19 (260.657,91 TL + 273,33 TL + 414,95 TL=) temerrüt faizi, 13.067,32 TL (13.032,90 TL + 13,67 TL + 20,75 TL=) %5 BSMV ve 1.258,70 TL ihtarname masrafı olmak üzere toplam 927.138,68 TL alacaklı olduğu, davalı ...'un takip tarihi itibariyle temerrüte düştüğü, bankacı bilirkişi tarafından yapılan hesaplamaya göre takip tarihi itibariyle 651.467,47 TL asıl alacak, 122.818,80 TL işlemiş faiz, 6.140,94 TL BSMV, 1.258,70 TL ihtarname masrafı olmak üzere toplam 781.685,91 TL alacağı bulunduğu anlaşılmakla açılan davanın Dairemizce tespit edilen miktar üzerinden kabulü gerekirken yazılı şekilde hüküm kurulmuş olması usul ve yasaya aykırıdır.
 
 ## Ankara BAM 22. HD 2023/1778 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981642100)
 
 Davalı vekili cevap dilekçesinde özetle; senedin teminat senedi olmadığını, nakit karşılığında senedin düzenlendiğini, davacının beyanının talil niteliğinde olup yazılı delille ispat edilmesi gerektiğini, süresinde itiraz etmemekle takip tarihine kadarki faiz oranının kesinleştiğini savunarak davanın reddine ve %40 tazminata karar verilmesini istemiştir.
 

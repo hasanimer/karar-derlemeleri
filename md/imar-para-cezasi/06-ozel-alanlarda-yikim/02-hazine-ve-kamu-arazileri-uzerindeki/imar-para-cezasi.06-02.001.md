@@ -44,6 +44,8 @@ Aktarılan mevzuat kurallarının birlikte değerlendirilmesinden, 3194 sayılı
 
 ## Danıştay İdare Dava Daireleri Kurulu 2024/2163 E., 2025/804 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1171625200)
+
 …
 
 ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; davacının tahliyeye ilişkin bildirimler üzerine ve en geç tahliyenin gerçekleştiği tarih itibarıyla ticari faaliyetin devamı sağlamak adına iş yerlerini başka yere taşıyabilecekken bunu yapmadığı, kendi mülkiyetinde bulunmayan iş yerlerinin herhangi bir sebeple tahliyesi halinde ticari faaliyetlerinin başka bir yerde devamına engel bir durumun olmadığı, ... bayiilik sözleşmesinde tarafların onayı ile iş yeri adresinin değiştirilebileceğinin belirtildiği dikkate alındığında idareye izafe edilecek kusur durumu ve nedensellik bağı gibi etmenlerin tayini yönünden işlem ile zarar arasındaki illiyet bağının kesildiği, illiyet bağının kesilmesinin davacıdan kaynaklandığı, ayrıca idarece iş yerinin tahliyesinin icrasının tahliye işlemine açılan davada ilk derece mahkemesinin ret kararı üzerine gerçekleştirildiği hususu da gözetildiğinde iddia edilen zararın davacının kendi iradi eyleminden veya eylemsizliğinden kaynaklandığı sonucuna varıldığı gerekçesiyle davanın reddine karar verilmiştir.
@@ -67,6 +69,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin İdare Mahkemesi kara
 
 ## Danıştay 6. D. 2022/592 E., 2024/8049 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160264200)
+
 …
 
 ...
@@ -88,6 +92,8 @@ Davanın yukarıda özetlenen gerekçeyle süre aşımı nedeniyle reddine iliş
 
 ## Danıştay 4. D. 2023/5380 E., 2024/7125 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1133890500)
+
 …
 
 ...İdare Mahkemesince verilen ...tarih ve E:..., K:... sayılı kararda; Mahkemece mahallinde keşif ve bilirkişi incelemesi yapılması sonucunda düzenlenen raporda; davacı tarafından fuzulen işgal edilen 2.500,00 m²'lik taşınmaz için 2019 yılı itibarıyla yıllık ecrimisil birim bedeli 70,00 TL/m² olarak belirlendiği, 2019 yılı yıllık toplam ecrimisil bedeli 70,00 TL/m² x 2.500,00 m² = 175.000,00 TL olarak belirlendiği, Maliye Bakanlığınca yayımlanan "yeniden değerleme oranları" uygulanmak suretiyle hesaplanan ecrimisil bedellerinin; 2018 yılı için: (175.000,00 TL / 1,2373) = 141.437,00 TL, 2017 yılı için (141.437,00 TL / 1,1447) = 123.558,14 TL olduğu, yapılan hesaplamalar sonucu 01/02/2017 - 08/11/2017 tarihleri arasındaki dönem için ecrimisil tutarının toplam 95.414,00 TL olduğu" şeklinde görüş ve kanaate yer verildiği görüldüğünden, bilirkişilerce yapılan değerlendirmelerin bilimsel olarak makul olduğu göz önüne alınarak, dava konusu ecrimisil ihbarnamesinin ve dayanağı komisyon kararının 95.414,00-TL’lik kısmının hukuka uygun olduğu, bu tutarı aşan 56.633,90-TL'lik kısmında ise hukuka uyarlık bulunmadığı sonucuna varılmıştır.
@@ -101,6 +107,8 @@ Yukarıda yer verilen 2886 ve 3194 sayılı Kanunların ilgili madde hükümleri
 Davacının temyiz isteminin kabulü ile temyize konu kararın, redde ilişkin kısmının BOZULMASINA …
 
 ## Danıştay 4. D. 2023/5498 E., 2024/7120 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1133892100)
 
 …
 
@@ -116,6 +124,8 @@ Temyize konu ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin ...tarih ve 
 
 ## Danıştay 4. D. 2023/12482 E., 2024/6933 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131238100)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:..., K:.. sayılı kararda; dava konusu ecrimisil isteme yetkisinin davalı belediyeye ait olduğu Devletin hüküm ve tasarrufu altında bulunan taşınmazın, 05/11/2015 ile 31/10/2020 tarihleri arası davacı şirket tarafından 162,50 m²'lik kısmının kullanıldığının sabit olduğundan yukarıda anılan yasa ve yönetmelik hükümleri uyarınca bu kullanım nedeniyle davacıdan ecrimisil istenebileceği anlaşılmakla, dava konusu ecrimisil ihbarnamesinin yaptırılan keşif ve bilirkişi incelemesi sonucunda belirlenen 424.170,49-TL'lik kısmında hukuka aykırılık, bu tutarı aşan 1.463.594,37-TL'lik kısmında ise hukuka uyarlık bulunmadığı sonucuna varılmıştır.
@@ -129,6 +139,8 @@ Temyize konu ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin ...tarih ve 
 Temyize konu ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 4. D. 2023/4869 E., 2024/6688 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1130550300)
 
 İdare Mahkemesince verilen kararda; tapuda tescil dışı bırakılan ve belediye adına terkin edilemeyecek olan yol gibi yerlerin Devletin hüküm ve tasarrufu altında bulunması nedeniyle bu nitelikteki bir yerin fuzulen işgal edilmesi halinde ecrimisilin ancak Hazine tarafından istenecek olması, bir başka deyişle davalı idarenin yolda yer alan aydınlatma direkleri üzerine yerleştirilen baz istasyonları nedeniyle ecrimisil isteme yetkisinin bulunmaması sebebiyle dava konusu işlemde hukuka uyarlık bulunmadığı sonucuna varılmıştır. Belirtilen gerekçelerle dava konusu işlemin iptaline karar verilmiştir.
 
@@ -146,6 +158,8 @@ Temyize konu ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararın
 
 ## Danıştay 4. D. 2023/6571 E., 2024/4350 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1087905600)
+
 …
 
 .... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; 5393 sayılı Belediye Kanunu'nun 15. maddesi ve 2886 sayılı Devlet İhale Kanunu'nun 75. ve 85. maddelerine yer verilerek, mahallinde yapılan keşif ve bilirkişi incelemesi neticesinde düzenlenen rapora göre, ecrimisil ihbarnamesine konu edilen tutarın 621.682,92 TL’lik kısmının hukuka uygun olduğu, bu tutarı aşan 751.150,48 TL'lik kısmında ise hukuka uygunluk bulunmadığı gerekçesiyle, dava konusu ecrimisil ihbarnamesinin 751.150,48 TL'lik kısmının iptaline, ihbarnamenin 621.682,92 TL'lik kısmı yönünden ise davanın reddine karar verilmiştir.
@@ -162,6 +176,8 @@ Temyize konu ... Bölge İdare Mahkemesi .... İdare Dava Dairesinin ... tarih v
 
 ## Danıştay 10. D. 2021/966 E., 2024/4233 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1124521300)
+
 Davacı tarafından, 3194 sayılı İmar Kanunu'nun Geçici 16. maddesi ile Usul ve Esaslar'da, üzerinde yapı kayıt belgeli yapı bulunan Hazineye ait taşınmazların yapı maliklerine satışına ilişkin herhangi bir sınırlamaya yer verilmediği, bu konuda üst normlara aykırı olarak sınırlamalar getiren dava konusu Tebliğ hükümlerinin, normlar hiyerarşisi, haklı beklenti, kanuni idare prensipleri ile Anayasa'nın 35. maddesine aykırı olduğu gibi, idareye sınırları belirsiz bir takdir alanı bırakması nedeniyle hukuki güvenlik ilkesini de ihlal ettiği ileri sürülmektedir.
 
 …
@@ -174,6 +190,8 @@ Bir başka anlatımla, "yapı kayıt belgesi alınması" ile "yapı kayıt belge
 Nitekim, 3194 sayılı Kanun'un Geçici 16. maddesinde ifade edilen "doğrudan satış" ibaresinden maksat, Hazineye ait taşınmazın koşulsuz ve şartsız yapı malikine satılması değil, ihaleye çıkılmaksızın, yani başka istekli aranmaksızın yapı malikine satılmasıdır.
 
 ## Danıştay 10. D. 2020/6499 E., 2024/4230 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1124521000)
 
 Davacı tarafından, 3194 sayılı İmar Kanunu'nun Geçici 16. maddesinin 7. ve 8. fıkrasında, Yapı Kayıt Belgesi sahiplerine, talepleri üzerine yapıların üzerinde bulunduğu ve Hazine ile belediyeye ait olan taşınmazların rayiç bedel üzerinden satılacağı hususunun düzenlendiği, Yapı Kayıt Belgesi Verilmesine Dair Usul ve Esaslar Tebliği'nin 5. maddesinin 1. fıkrasında, yapının maliyet bedeli belirlenirken (g) bendinde; istinat duvarı, dolgu alanı, havuz, spor sahaları ve bina niteliğinde olmayan yapılar için 150,00 TL/m² esas alınmak suretiyle hesap yapılacağının belirtildiği, anılan Tebliğin 7. maddesinin 1. ve 4. fıkraları uyarınca, özel kanunlar kapsamında kalan taşınmazlar dışındaki taşınmazların Çevre ve Şehircilik Bakanlığına tahsis edilmesi ve Bakanlık tarafından üzerinde yapı kayıt belgesi bulunan yapı sahiplerine satılması gerektiği, Tebliğin "Yapı Kayıt Belgesi düzenlenemeyecek yapılar" başlıklı 8. maddesinin 1. fıkrasında, kesinleşmiş planlar neticesinde sosyal donatı olarak belirlenmiş ve Maliye Bakanlığınca aynı amaçla değerlendirilmek üzere ilgili kurumlara tahsis edilmiş Hazineye ait taşınmazlar üzerinde bulunan yapılar hakkında yapı kayıt belgesi düzenlenemeyeceğinin
 hüküm altına alındığı, buna göre, imar planlarında sosyal donatı alanına ayrılmış olmasına rağmen taşınmazın, Maliye Bakanlığınca bu amacı gerçekleştirecek kurumlara tahsis edilmemiş olması durumunda taşınmazların satışı konusunda herhangi bir kısıtlamanın söz konusu olamayacağı, bu nedenlerle dava konusu Tebliğ hükümlerinin dayanak Kanuna aykırı olduğu, Kanunda yer almayan kısıtlamalara yer verildiği ileri sürülmektedir.
@@ -192,6 +210,8 @@ Bir başka anlatımla, "yapı kayıt belgesi alınması" ile "yapı kayıt belge
 Nitekim, 3194 sayılı Kanun'un Geçici 16. maddesinde ifade edilen "doğrudan satış" ibaresinden maksat, Hazineye ait taşınmazın koşulsuz ve şartsız yapı malikine satılması değil, ihaleye çıkılmaksızın, yani başka istekli aranmaksızın yapı malikine satılmasıdır.
 
 ## Danıştay 6. D. 2020/6441 E., 2024/3582 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1086934300)
 
 İstanbul İli, ... İlçesi, ... Mahallesi, ... ada,... parsel sayılı taşınmazı kapsayan 30/01/2017 onay tarihli 1/1000 ölçekli Okmeydanı Tarihi Sit Alanları Koruma Amaçlı ve Etkileşim Geçiş Sahası Uygulama İmar Planı'nın iptali istenilmiştir.
 

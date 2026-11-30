@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 16. HD 2023/637 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/882102400)
+
 DELİLLER: Dosya arasında bulunan İstanbul ...İcra Müdürlüğünün ... esas sayılı dosyasının incelenmesinde; alacaklı ... Bankası AŞ tarafından ... Tic Ltd Şti, ..., ..., ... aleyhine 13/03/2013 düzenleme tarihli 2.500.000,00TL bedelli bir adet bonoya dayanılarak 1.989.908,89TL üzerinden, kambiyo senetlerine özgü takip başlattığı görülmüştür. Dosya arasında bulunan İstanbul 22.İcra Hukuk Mahkemesinin 2017/1100 esas sayılı dosyasının incelenmesinde; borçlu ... tarafından alacaklı ... Bankası AŞ aleyhine imzaya itiraz talebinde bulunulduğu, yaptırılan bilirkişi incelemesi sonucu tanzim olunan 15/08/2018 tarihli bilirkişi raporunda; inceleme konusu 2.500.000TL bedelli senedin ön yüzündeki ... isim yazısı altındaki 1 adet "...
 Tic Ltd Şti kaşesi alt kısmındaki 2 adet imzanın, davacı ...'ın eli ürünü olmadıklarının belirtildiği, yargılama sonucunda mahkemenin 2017/1100 esas 2018/736 karar sayılı 20/09/2018 tarihli kararı ile imzaya itirazın kabulüne, borçlu yönünden takibin durdurulmasına karar verildiği, kararın davalı tarafça istinaf edildiği, İstanbul BAM 22.Hukuk Dairesinin 2018/3242 esas 2019/851 karar sayılı 30/04/2019 tarihli kararı ile istinaf başvurusunun esastan reddine karar verildiği anlaşılmıştır. Davalı banka vekili tarafından, istinaf mahkemesi kararının temyiz edildiği ve Yargıtay 12.Hukuk Dairesinin 2019/11196 esas 2020/5789 karar sayılı 29/06/2020 tarihli ilamı ile; aval şerhinin mutlaka poliçe, bono veya alonj üzerine yazılması gerektiği, somut olayda bononun keşidecisinin ... Ltd. Şti. Lehtarının ... Bankası A.Ş.
 Olduğu, muteriz borçlu ...'ın ise bono üzerinde imzasının bulunmadığının anlaşıldığı, bu durumda muteriz borçlu ... tarafından senet dışına atılan imzanın aval olarak kabulünün mümkün olmadığı, mahkemece bu hususun resen nazara alınarak, şikayetçi borçlu yönünden takibin iptali yerine, işin esasının incelenerek takip dayanağı bonodaki imzanın borçluya ait olmadığı gerekçesiyle takibin durdurulmasının isabetsiz olduğu, ancak aleyhe bozma yasağı nedeniyle bu hususun bozma nedeni yapılmadığı, iptal kararının yasal dayanağının İİK 170/a maddesi olması gerekirken ve bu madde de tazminat öngörülmediğinden borçlu yararına tazminata ve para cezasına hükmedilmesinin yerinde olmadığı gerekçesiyle, kararın düzeltilerek onandığı ve mahkeme kararından %20 tazminat ve %10 para cezasına ilişkin kısmın çıkarıldığı, düzeltilerek onama üzerine hükmün 08/09/2020 tarihinde kesinleştiği görülmüştür.İstanbul 22.İcra Hukuk Mahkemesinin 2017/1100 esas sayılı dosyasında takip konusu senet üzerinde yaptırılan bilirkişi incelemesi sonucu tanzim olunan bilirkişi raporuna göre bonodaki imzanın davacının eli ürünü olmadığının tespit edildiği görülmüştür.Davacı vekilinin dava dilekçesi ekinde;
@@ -33,6 +35,8 @@ H Ü K Ü M: Yukarıda açıklanan gerekçe ile:1-6100 sayılı HMK.'nın 353/1-
 
 ## İstanbul BAM 8. HD 2022/1280 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/814867900)
+
 6100 sayılı HMK 355. maddesi gereğince, İstinaf edenlerin sıfatına, istinafların kapsam ve nedenleriyle kamu düzenine ilişkin olup resen gözetilmesi gereken hususlara hasren yapılan inceleme ve değerlendirme sonucunda; Dava; tasarrufun iptali istemine ilişkindir. Somut olayda, davalı ... tarafından, davacı şirket aleyhine, 09.10.2009 tarihli, 1.200.00,00-TL bedelli çek için İstanbul ... İcra Müdürlüğü'nün ... Esas sayılı dosyasında kambiyo senetlerine özgü icra takibi yapıldığı, davacı şirket tarafından İstanbul 1. İcra Hukuk Mahkemesi'nde imzaya itiraz davası açıldığı, Mahkemenin 18/10/2011 tarih ve 2011/991 Esas, 2011/1026 Karar sayılı kararı ile davanın kabulü ile icra takibinin davacı yönünden durdurulmasına, takibe kötü niyetle devem eden davalı -alacaklının takibe konu asıl alacağın %40 oranında icra inkar tazminatı ile sorumlu tutulmasına, buna göre 480.000,00-TL icra inkar tazminatının davalıdan tahsiline karar verildiği; kararın temyiz edilmesi üzerine Yargıtay 12. HD'nin 18.10.2012 tarih ve 2012/21363 Esas, 2012/30224 Karar sayılı kararı ile icra inkar tazminatının asıl alacağın %20 sinden fazla olamayacağı gerekçesiyle bozulduğu, bozma sonrası dosyanın İstanbul 1.
 İcra Hukuk Mahkemesi'nin 2013/471 Esasını aldığı, bozmaya uyularak yapılan yargılama sonunda İstanbul 1. İcra Hukuk Mahkemesi'nin 2013/471 Esas, 2014/71 Karar sayılı kararı ile, takibin durdurulması yönünde karar kesinleşmiş olduğundan yeniden karar verilmesine yer olmadığına , takibe kötü niyetle devam eden davalı-alacaklının asıl alacağın %20 'si oranında inkar tazminatı ile sorumlu tutulmasına, 240,000,00-TL'nin davalıdan alınarak davacıya verilmesine karar verildiği, kararın 29.09.2014 tarihinde kesinleştiği anlaşılmıştır.Eldeki davada davacı vekili, İstanbul ... İcra Müdürlüğünün ... Esas ( yeni esas ...) ilamlı icra takibi sonrası, davalı borçlu ...'nın 17/01/2011 tarihinde ... Ltd Şti'ndeki hissesini annesi olan diğer davalıya bila bedel devrettiğini, devrin muvazaalı olduğunu ileri sürerek hisse devri şeklinde yapılan tasarrufun iptaline ve devredilen hissenin davalı ... adına tesciline karar verilmesini istemiştir.
 
@@ -41,6 +45,8 @@ H Ü K Ü M: Yukarıda açıklanan gerekçe ile:1-6100 sayılı HMK.'nın 353/1-
 HÜKÜM: Gerekçe uyarınca; 1-Davacı vekilinin istinaf başvurusunun yukarıda açıklanan nedenlerle KABULÜ ile, İstanbul 9. Asliye Ticaret Mahkemesi'nin 27/12/2016 tarih ve 2016/ 347 Esas, 2016/ 868 Karar sayılı kararının HMK.m.353/1-a/6 hükmü uyarınca KALDIRILMASINA …
 
 ## Gaziantep BAM 11. HD 2022/1187 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/781808100)
 
 Davalı vekili, dava dilekçesinde dava değerinin 460.000,00 TL olduğu belirtilmesine rağmen dava harcının eksik yatırmak suretiyle dava değerinin 10.000,00 TL olarak gösterildiğini, davacı tarafça eksik harcın tamamlanmadığını, eksik harcın ikmali için verilen kesin süre içinde 400.000,00 TL'lik kısım için davanın açılmamış sayılmasına karar verilmesi gerektiğini, davacıların .....
 
@@ -51,6 +57,8 @@ Mahkemece, davacılar vekiline 02.03.2018 tarihli celsede 400.000,00 TL'nin harc
 Dosyadaki kayıt ve belgelerden; davacılar aleyhine ... İcra Dairesi'nin ... esas sayılı icra takip dosyası ile, dava dışı alacaklı ... tarafından ...TL asıl alacak ile......TL işlemiş temerrüt faizi olmak üzere toplam.......TL alacağın tahsili amacıyla ...tarihinde kambiyo senetlerine özgü haciz yolu ile ilamsız icra takibi başlatıldığı, takip dayanağının ...... keşide,...vade tarihli, ... TL bedelli, lehtarı davalı ..., borçluları davacılar olan lehtar tarafından ......e ciro edilen bono olduğu, icra takibinin derdest bulunduğu, iş bu takip dosyasına konu alacağın ... Noterliği'nin ... tarih ve ... yevmiye numaralı alacağın devri sözleşmesi ile, takip alacaklısı ... tarafından davalı ...'a devredildiği, davacıların iş bu takip dosyası sebebiyle borçlu olmadıklarının tespiti ile, takibin iptalini ve takip dosyasında yapılan tahsilatların istirdatına ve kötüniyet tazminatına karar verilmesini iş bu dava ile talep ettikleri anlaşılmıştır.
 
 ## İstanbul BAM 16. HD 2022/1176 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/784310100)
 
 MAHKEME KARARI: Bakırköy 4. Asliye Ticaret Mahkemesi'nin 09.12.2019 tarihli 2018/936 E. - 2019/1091 K. sayılı kararıyla; "...teminat senedi itirazında dayanak bononun hangi ilişkinin teminatı olduğunun yazılı bir belge ile ispatlanmasının zorunlu olduğu (HGK.'nun 14/03/2001 Tarih ve 2001/12-233 sayılı - yine HGK.'nun 20/06/2001 Tarih ve 2001/12-496 sayılı kararları), takip dayanağı senedin teminat senedi olduğu iddiasının, hangi ilişkinin teminatı olduğu senet üzerine yazılmak suretiyle ya da takip dayanağı senede açık atıf yapan İİK'nın 169/a-1 maddesinde yazılı nitelikte bir belge ile ispatlanmasının gerektiği (HGK'nun 06.03.2013 tarih ve 2012/12-768 E., 2013/312 K. ve 20.06.2001 tarih ve 2001/12-496 sayılı kararları), davacı tarafın takibe dayanak senede ilişkin imza ve kaşe inkarında bulunmadığı, dava dışı ...
 San.A.Ş.' ye teminat amacı ile boş olarak verildiğini iddia ettiği,buna ilişkin dava dışı şirket ile akdedilen sözleşmeyi ibraz ettiği, sözleşmenin 19a maddesinde teminat içeriğinde doğrudan dava konusu bonoya atıf yapılmadığı, kaldı ki bononun üzerinde de teminat amacı ile verildiğine ilişkin delil bulunmadığı....Yemin niteliği itibariyle en son başvurulan ve kesin nitelikteki delillerden olduğu, davalının yeminli beyanı karşısında davacının davasını ispatlayamadığından fakat kötüniyeli olarak takibe geçildiği de anlaşılamadığı" gerekçesiyle, davanın ve kötüniyet tazminatı talebinin reddine karar verilmiştir.
@@ -69,6 +77,8 @@ Esas sayılı dosyası aracılığıyla kambiyo senetlerine mahsus haciz yoluyla
 
 ## İstanbul BAM 14. HD 2021/1244 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/696572600)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Mahkememizce yapılan değerlendirmede; davacının İstanbul ...
 
 …
@@ -86,6 +96,8 @@ KARAR :Gerekçesi yukarıda açıklandığı üzere;1-HMK'nın 353/1.a.6. maddes
 
 ## İstanbul BAM 43. HD 2021/508 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/652948100)
+
 …
 
 : Talep, çeke dayalı olarak başlatılan icra takibinde yapılan imza inkarının icra mahkemesince kabul edilerek takip alacaklısının kötüniyet tazminatı ödemesine karar verilmesi nedeniyle, buna ilişkin kararın icraya konulduğu takip dosyasının dava sonuna kadar tehir edilmesi yönünde ihtiyati tedbir kararı verilmesi, istemidir.İstinafa gelen uyuşmazlık temelde, tedbir talebinin uyuşmazlık konusu olup olmadığı noktasındadır. İhtiyati tedbir talep eden eden-davacı tarafından, davalı şirket hakkında 08.03.2017 tarihinde ... ait ... ve .... numaralı çekler ile ilgili olarak İstanbul ....İcra Müdürlüğü'nün ... Esas sayılı dosyası ile icra takibi başlatılmıştır. Ancak davalı şirket tarafından takip konusu çeklerdeki imzaya itiraz edilmesi üzerine İstanbul 20. İcra Hukuk Mahkemesi'nin 2017/165 E. Sayılı dosyası ile davalı şirket yönünden takibin durdurulmasına karar verilmiş ve davacı takip alacaklısı şirketin asıl alacak olan 39.000-TL üzerinden %20 oranında kötü niyet tazminatı ödemesine hükmedilmiştir. İcra mahkemesince hükmedilen tazminat ve yargılama giderleri ile ilgili olarak davacı şirket aleyhinde Bakırköy .... İcra Müdürlüğü ... E.
@@ -95,6 +107,8 @@ Maddesi uyarınca kamu düzenine aykırılık ve istinaf dilekçesinde belirtile
 KARAR : Yukarıda ayrıntısı ile açıklanan nedenlerle;1-İhtiyati tedbir talep eden-davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2021/251 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/641356900)
 
 …
 
@@ -107,6 +121,8 @@ Davacılar arasında gösterilen ... davacı ...'nun şahıs işletmesi olduğu 
 HÜKÜM :Yukarıda açıklanan nedenlerle: Davacılar ve davalı vekilinin istinaf başvurularının HMK 'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 3. HD 2020/66 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/574225900)
 
 İcra Müdürlüğünün ... esas sayılı takip dosyasına konu kambiyo senedi sebebi ile davalıya borçlu olmadığının tespitine,davacının kötüniyet tazminatı isteminin kabülü ile takip konusu alacak miktarının %20 si oranında hesaplanan 1.584,51-T' nin davalıdan alınarak davacıya verilmesine karar verilmiştir. Sözkonusu kararı davalı vekili istinaf etmiştir.Davacı tarafça sözleşmenin sonraki sezon için yenilendiği, bu sebeple önceki sezon sözleşme yapılırken alınan açık senedin iade edilmediği ,eylül ve ekim ayları ödemelerine dair kredi kartı slipleri bulunduğu,aynı tarihte yayının aktivasyonuna dair rapor olduğu, mahkemenin bu delilleri değerlendirmediği, eksik inceleme ile karar verdiği ileri sürülmüştür. ...nun 355. maddesi uyarınca, ileri sürülen istinaf sebepleri ile sınırlı olarak yapılan inceleme sonucunda; dava dayanağı takip dosyasında, davalı tarafından davacı aleyhine 03/07/2012 tarihinde başlatılan kambiyo senetlerine mahsus haciz yolu takip olup, takip dayanağı keşidecisi ..., lehtarı davalı olan, 01/10/2011 düzenleme tarihli, 01/12/2011 ödeme tarihli, 9560,00 TL miktarlı , malen kaydı taşıyan senettir.
 Dava konusu olayda, davalının ... bayilerinden olduğu, bayilik ilişkisi gereğince işyerlerine ticari (content) paket satışı yaptığı, futbol ligi yayın hizmeti verdiği, davacının kahvehane işletmesi için, taraflar arasında 2010-2011 sezonu için ... Ticari Abonelik Sözleşmesi yapıldığı ,bu sözleşme ile davacı tarafından boş olarak imzalanan senedin davalıya verildiği hususları anlaşmazlık konusu değildir. Davalı da senedin açık senet olduğunu, 2011-2012 sezona ait bakiye borç için doldurularak icraya konu edildiğini beyan etmiştir. İlk sözleşme borcunun tamamının davacı tarafından ödendiği, ikinci sözleşme için ayrıca senet alınmadığı, yenilenen sözleşme kapsamında verilen yayın hizmetinin ödenmeyen borcu için ilk sözleşme kapsamında alınan senedin bakiye borç için doldurularak takibe konu edildiği davalı tarafça savunulmaktadır.

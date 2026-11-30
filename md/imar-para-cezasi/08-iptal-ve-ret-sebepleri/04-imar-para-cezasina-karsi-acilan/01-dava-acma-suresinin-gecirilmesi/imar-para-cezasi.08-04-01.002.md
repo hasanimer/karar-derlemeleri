@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2023/1032 E., 2025/1369 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152317100)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; uyuşmazlık konusu taşınmazın bağımsız bölümlerinde ruhsat eki mimari projesine aykırılıklar yapıldığından bahisle, 3194 sayılı İmar Kanununun 42. maddesi uyarınca 399.802,49-TL idari para verilmesine ilişkin Beyoğlu Belediye Encümeninin ... tarih ve ... sayılı kararının ve dayanağı ... tarih ve ... sayılı yapı tatil tutanağının iptali istemiyle ... İdare Mahkemesinin ... esas sayılı dosyasında davacının da içerisinde bulunduğu kişilerce, ayrı bir davanın açıldığının anlaşıldığı, bu durumda; ... İdare Mahkemesinin ... sayılı esasına kayıtlı dava ile tarafları, konusu ve sebepleri aynı olan bu davanın esasının derdestlik nedeniyle incelenmesine hukuken olanak bulunmadığı sonucuna varılmıştır.
@@ -43,6 +45,8 @@ Yukarıda özetlenen gerekçeyle davanın derdestlik nedeniyle incelenmeksizin r
 
 ## Danıştay İdare Dava Daireleri Kurulu 2024/1688 E., 2025/165 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1155439200)
+
 Üyeler ..., ... ve ...'nin; bireysel işleme yönelik olarak, 04/03/1997 tarihli Bahçelievler Kaymakamlık Makamı oluruyla 21/03/1991 tarih ve 91/1779 sayılı Bakanlar Kurulu kararı eki Ateşli Silahlar ve Bıçaklar ile Diğer Aletler Hakkında Yönetmeliğin 4. maddesi uyarınca davacıya meskende silah bulundurma ruhsatı verildiği, davacı tarafından 09/02/2007 tarihinde silah bulundurma ruhsatının yenilenmesi talebiyle başvurulduğu, yapılan araştırmada, 3167 sayılı Çekle Ödemelerin Düzenlenmesi ve Çek Hamillerinin Korunması Hakkında Kanuna muhalefet suçundan davacı hakkında ağır para cezasına mahkumiyet yolunda verilen 4 farklı karar sebebiyle adı geçen Yönetmeliğin 16. maddesinin birinci fıkrasının (e) bendi uyarınca Büyükçekmece Kaymakamlık Makamının 15/03/2007 tarihli oluru ile başvurusunun reddedildiği, daha sonra davacı tarafından 14/12/2018 tarihli dilekçe ile silah taşıma/bulundurma ruhsatı almasına engel bir durumun bulunup bulunmadığının sorulması ve varsa bu engelin kaldırılmasının istenilmesi üzerine, İstanbul Valiliği İl Jandarma Komutanlığınca tesis edilen bila tarihli işlemin iptali istenilmiş ise de, davacı tarafından Büyükçekmece Kaymakamlık Makamının 15/03/2007 tarihli oluru
 ile başvurusunun reddine dair işlemin tebliğinden itibaren dava açma süresi içinde dava açılması gerekirken, bu süre geçirildikten yaklaşık 11 yıldan fazla bir süre sonra davalı idareye yapılan 14/12/2018 tarihli başvurunun 2577 sayılı Kanun'un 10. maddesi kapsamında bir başvuru olarak değerlendirilemeyeceği, bu nedenle başvurunun reddine ilişkin işlemin iptali istemiyle 19/02/2019 tarihinde açılan işbu davanın süre aşımı nedeniyle esasının incelenmesine imkân bulunmadığı yönündeki usule ilişkin oylarına karşılık, davacının başvurusunun 2577 sayılı Kanun'un 10. maddesi kapsamında bir başvuru olduğu ve bu başvurunun reddi üzerine açılan davanın süresinde olduğuna oyçokluğu ile karar verilerek, işin esasına geçildi.
 
@@ -52,9 +56,13 @@ Anılan kararın iptale ilişkin kısmının ONANMASINA …
 
 ## Danıştay 6. D. 2023/5052 E., 2024/7579 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190761400)
+
 Uyuşmazlıkta dava konusu encümen kararının 392.868,90-TL'lik para cezasına ilişkin kısmının iptali, 3.224,18-TL'lik para cezasına ilişkin kısmı yönünden davanın reddi ile yapı tatil tutanağına ilişkin kısmı yönünden davanın süre aşımı nedeniyle reddi yolundaki İdare Mahkemesi kararına karşı yalnızca davacı tarafından istinaf yoluna başvurulduğu, davalı idare tarafından istinaf isteminde bulunulmadığı, dava konusu encümen kararının 392.868,909-TL'lik para cezasına ilişkin kısmının iptali yönünde verilen kararın kesinleştiği, ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen ... tarih ve E:..., K:... sayılı kararın davacı tarafından temyiz edildiği anlaşılmaktadır.
 
 ## Danıştay 7. D. 2022/3848 E., 2023/4631 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1040470500)
 
 …
 
@@ -73,6 +81,8 @@ DANIŞTAY TETKİK HÂKİMİ …'IN DÜŞÜNCESİ : Davacının İnternet vergi d
 … Bölge İdare Mahkemesi Vergi Dava Dairesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2020/5900 E., 2023/4307 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/992477100)
 
 …
 
@@ -98,10 +108,14 @@ Davanın yukarıda özetlenen gerekçeyle kısmen reddine, kısmen incelenmeksiz
 
 ## Danıştay 13. D. 2023/2096 E., 2023/3364 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1029470700)
+
 Dosyanın incelenmesinden, davacıya ait otogaz istasyonunda tüp dolumuna yarayan aparat bulundurulduğundan ve tüp dolumu yapıldığından bahisle Enerji Piyasası Düzenleme Kurulu'nun (Kurul) … tarih ve … sayılı kararı ile 280.000,00-TL idarî para cezası verildiği, söz konusu işlemin iptali istemiyle açılan davanın Dairemizin 17/12/2012 tarih, E:2010/3251, K:2012/3822 sayılı kararıyla reddedildiği, kararın temyiz edilmesi üzerine Danıştay İdari Dava Daireleri Kurulu'nun 23/10/2013 tarih, E:2013/3119, K:2013/3198 sayılı kararıyla temyiz talebinin reddine karar verildiği, anılan idarî para cezasının kesinleşmesinden sonra Şefaatli Malmüdürlüğü'nce davacıya gönderilen 19/12/2019 tarih ve ... sayılı ödeme emrinin iptali istemiyle açılan davanın Mahkemelerinin … tarih ve E:…, K:.. sayılı kararıyla süre aşımı nedeniyle reddine karar verildiği, akabinde davacı tarafından 08/02/2022 tarihli dilekçe ile idarî para cezasının kesinleşmiş olduğu 23/10/2013 tarihinden itibaren 7 yıl süre geçmiş olduğu, yerine getirme zaman aşımı süresinin dolmuş olduğundan bahisle kesinleşen idarî para cezasının terkin edilmesi talebiyle 08/02/2022 tarihinde Şefaatli Kaymakamlığı Mal Müdürlüğü'ne başvuruda
 bulunulduğu, söz konusu başvurunun … tarih ve E…. sayılı işlemle reddedilmesi üzerine, bu işlemin iptali istemiyle bakılan davanın açıldığı, … İdare Mahkemesi'nin … tarih ve E:…, K:… sayılı kararıyla davanın reddine karar verildiği; davacı tarafından yapılan istinaf başvurusu … Bölge İdare Mahkemesi ... İdari Dava Dairesi'nin … tarih ve E:…, K:… sayılı kararı reddedilerek 2577 sayılı Kanun'un değişik 46. maddesi uyarınca 30 (otuz) gün içinde Danıştay'a temyiz yolu açık olmak üzere karar verildiği, bunun üzerine davacı tarafından temyiz başvurusunda bulunulduğu anlaşılmıştır.
 
 ## Danıştay 6. D. 2022/8620 E., 2022/11839 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/867159600)
 
 Davanın reddi yolundaki ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararına karşı yapılan istinaf başvurusunun reddine dair … Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen … tarih ve E:…, K:… sayılı kararın, davacı tarafından temyiz edilmesi üzerine, 2577 sayılı Kanunun 48/6. maddesi uyarınca temyiz isteminin reddi yolundaki … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:…, Temyiz No:… sayılı kararın, davacı tarafından temyiz edilmesi üzerine, temyiz isteminin süre aşımı nedeniyle reddi yolundaki .. Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:
 
@@ -118,6 +132,8 @@ Yukarıda özetlenen gerekçeyle … Bölge İdare Mahkemesi ... İdari Dava Dai
 
 ## Danıştay 6. D. 2022/7941 E., 2022/9843 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919253500)
+
 Danıştay Altıncı Dairesince verilen 27/04/2022 tarih ve E:2020/9413, K:2022/5218 sayılı kararın, 2577 sayılı İdari Yargılama Usulü Kanununun 54. maddesi uyarınca düzeltilmesi istenilmektedir.
 
 …
@@ -127,6 +143,8 @@ Mahallesi, … ada … parsel sayılı taşınmazda ruhsata aykırı imalat yap�
 ayrıntılı bir şekilde düzenlenerek tutanağa bağlanan herhangi bir tespitin de bulunmadığı, bu durumda, dava konusu yapıda mevcut haliyle ruhsat ve eklerine aykırı bir imalatın bulunup bulunmadığı hususunda gerekli inceleme ve araştırma yapılmadan tesis edilen işlemin hukuka aykırı olduğu sonucuna varıldığı gerekçesiyle … tarih ve … sayılı Encümen kararının iptali yolundaki İdare Mahkemesi kararının taraflarca temyiz edilmesi üzerine, Danıştay Altıncı Dairesinin 27/04/2022 tarih ve E:2020/9413, K:2022/5218 sayılı kararı ile işlemlerden … tarih ve … sayılı Encümen kararına ilişkin kısmının onanması, … tarih ve … sayılı Encümen kararına ilişkin kısmının ise bu işleme süresi içinde dava açılmadığı, davanın bu kısmının esasının incelenmesine olanak bulunmadığı, süre aşımı nedeniyle reddedilmesi gerektiği gerekçesiyle bozulması üzerine, davalı idare tarafından kararın düzeltilmesi isteminde bulunulduğu anlaşılmaktadır.
 
 ## Danıştay 6. D. 2021/5505 E., 2022/8786 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/864373200)
 
 …
 
@@ -143,6 +161,8 @@ Uyuşmazlıkta; davanın yapı tatil tutanağına ilişkin kısmı yönünden da
 
 ## Danıştay 6. D. 2021/6966 E., 2022/1213 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/763205600)
+
 Trabzon İli, Ortahisar İlçesi, …Mahallesi, …ada, …parsel sayılı taşınmazda ruhsata aykırı imalat yapıldığından bahisle düzenlenen …tarihli, …sayılı ve …tarihli, …sayılı yapı tatil tutanakları ile 3194 sayılı İmar Kanununun 42. maddesi uyarınca 72.435,57.-TL para cezası verilmesine ve İmar Kanununun 32. madde hükümlerinin uygulanmasına ilişkin …tarihli, …sayılı Ortahisar Belediye Encümeni kararının, bu kararın davacı şirket adına tashihine ilişkin …tarihli, …sayılı Ortahisar Belediye Encümeni kararının ve anılan encümen kararları ile para cezasının bildirimine ilişkin …tarih ve …sayılı Yapı Kontrol Müdürlüğü işleminin iptali istemiyle açılan davada; dava konusu Ortahisar Belediye Encümeninin 28/05/2015 tarih ve 395 sayılı kararının iptali, diğer işlemler yönüyle davanın reddi yolundaki İdare Mahkemesi kararının Danıştay Altıncı Dairesinin 26/11/2019 tarih ve E:2019/6174, K:2019/12301 sayılı kararıyla yıkıma ilişkin kısmının onanması, yapı tatil tutanaklarına, para cezasına, …tarih ve …sayılı Ortahisar Belediye Encümeni kararına ilişkin kısmının ise bozulması üzerine, bozma kararına uyularak, davanın …tarihli, …sayılı ve …tarihli, …sayılı yapı tatil tutanaklarına ilişkin kısmı
 yönünden süre aşımı nedeniyle reddi, dava konusu …tarih ve …sayılı Ortahisar Belediye Encümeni kararının 3194 sayılı İmar Kanununun 32. maddesi uyarınca verilen yıkıma ilişkin kısmı hakkında verilen iptal (doğrusu ret) kararı onandığından hüküm kurulmasına yer olmadığı ve dava konusu …tarih ve …sayılı Ortahisar Belediye Encümeni kararının aynı Kanununun 42/2. hükmü uyarınca verilen 72.435,57-TL imar para cezasının 8.521,83-TL'lik kısmının iptali, 63.913,74-TL'lik kısmının ise reddi; kararın verildiği tarihte yürürlükte olan Avukatlık Asgari Ücret Tarifesi uyarınca belirlenen 2.040,00-TL avukatlık ücretinin davacıdan alınarak davalı idareye verilmesi yolunda …İdare Mahkemesince verilen …tarih ve E:…, K:…sayılı kararın, taraflarca usul ve hukuka aykırı olduğu ileri sürülerek, davacı tarafından ayrıca vekalet ücreti ve yargılama giderleri yönünden bozulması istenilmektedir.
 
@@ -157,6 +177,8 @@ aşımı nedeniyle reddi, dava konusu …tarih ve …sayılı Ortahisar Belediye
 …İdare Mahkemesince verilen …tarih ve E:…, K:…sayılı karar ve dayandığı gerekçe hukuk ve usule uygun olup, bozulmasını gerektirecek bir sebep bulunmadığından, temyiz istemlerinin reddi ile anılan kararın DÜZELTİLEREK ONANMASINA …
 
 ## Danıştay 7. D. 2021/4313 E., 2022/422 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/783923400)
 
 …
 
@@ -178,6 +200,8 @@ Bu durumda, davacının İnternet vergi dairesi portalı üzerinden tebliğe ç�
 
 ## Danıştay 6. D. 2021/5690 E., 2021/8492 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/691955300)
+
 …
 
 ... İdare Mahkemesinin … tarihli, E…., K:… sayılı kararının; usul ve yasaya uygun olmadığı ileri sürülerek bozulması istenilmektedir.
@@ -188,6 +212,8 @@ Uyuşmazlıkta; davalı idare vekili tarafından verilen ve 29/03/2021 tarihinde
 İdare Mahkemesince verilmiş olan … tarih ve E:…, K:… sayılı kararın yukarıda belirtilen kısmının da kesin hüküm halini almış olması karşısında, davalı idarenin temyiz isteminin incelenmesine olanak bulunmadığı sonucuna varılmıştır.
 
 ## Danıştay 6. D. 2019/21276 E., 2021/4500 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/678134100)
 
 Ankara İli, Altındağ ilçesi, …
 Mahallesi, … ada .. sayılı parselde bulunan taşınmazda mimari projeye aykırı imalatlar yapıldığından bahisle düzenlenen … günlü, … sayılı yapı tatil zaptı ile 3194 sayılı İmar Kanununun 32. maddesi uyarınca söz konusu yapının 1 ay içinde mevzuata uygun hale getirilmesi aksi halde yıkımına ve aynı Kanunun 42. maddesi uyarınca 240.472,25-TL idari para cezası verilmesine dair … tarih ve … sayılı Ankara Büyükşehir Belediye Encümen kararının iptali istemiyle açılan davada, dava konusu yapı tatil zaptına ilişkin kısmının süre aşımı yönünden davanın reddi, yıkıma ilişkin kısmı ile para cezasının 119.266,63 TL'ye ilişkin kısmı yönünden davanın reddi, para cezasının 121.205,62 TL'ye ilişkin kısmının ise iptali yolundaki İdare Mahkemesi kararının, iptale ilişkin kısmının temyiz edilmesi üzerine, Danıştay Ondördüncü Dairesinin 16/04/2018 tarih ve E:2015/8804, K:2018/2670 sayılı kararıyla davacı şirketin tüzel kişiliğinin ortadan kalkması sebebiyle 2577 sayılı İdari Yargılama Usulü Kanunun 26. maddesi uyarınca temyiz edilen kısmın bozulması üzerine, bozma kararına uyularak, dava konusu para cezasının 121.205,62 TL'ye ilişkin kısmı yönünden dava dilekçesinin iptali yolunda …
@@ -202,6 +228,8 @@ Dosyanın incelenmesinden; İdare Mahkemesince dava konusu yapı tatil zaptına 
 Davalı idarenin temyiz isteminin reddi ile temyize konu ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararının ONANMASINA …
 
 ## Danıştay 6. D. 2019/17892 E., 2021/3796 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/668125700)
 
 Aykırılıklar nedeniyle yapı tatil tutanağı tanzim edilip yapının, ruhsat müddetinden itibaren beş yıl içinde bitirilemediğinden dolayı yapı ruhsatının hükümsüz kaldığı, keza Anayasa Mahkemesi kararı ile yapı ruhsatının dayanağı 3194 sayılı İmar Kanununun 47. maddesi iptal edildiğinden aykırılıkların mer'i mevzuata göre tekrar ruhsata bağlanamayacağı gerekçesiyle tutanak düzenlendiği ve binanın tamamının yıkımına karar verildiği ve davalı idarenin 1/1000 ölçekli Boğaziçi Sahil Şeridi ve Öngörünüm Bölgesi Uygulama İmar Planında "koruya katılacak alanda" kalan ve korunması gerekli kültür varlığı uygulaması dışında hiçbir yapı yapılamayacağı öngörülen alanda verilen ruhsatın verilmesine dayanak oluşturan 3194 sayılı Yasanın 47/g maddesi yürürlükte bulunmadığından bu ruhsatların yenilenmesi ve temdidinin de mümkün olmadığı savı yerinde ve artık dayanağı kalmayan ruhsata dayalı olarak bu alanda yapılanma olanağı mümkün olmamakla, bir başka ifadeyle, Anayasa Mahkemesinin iptal kararının Resmi Gazetede yayımlanmasından sonra yapımına devam edilen/yapılan yapıların mevzuata aykırı yapı kabul edilip kazanılmış haktan söz edilemeyeceği açık olmakla birlikte, ruhsat müddeti içinde Anayasa
 Mahkemesinin iptal kararının Resmi Gazetede yayımlandığı tarihe kadar inşaatına başlanıp korunması gereken seviyeye gelmiş yapıların bu tarihe (18/04/1987) kadar yapılmış olan kısmının kazanılmış hak kapsamında değerlendirilmesi gerektiği, keza iptal edilen 3194 sayılı İmar Kanununun 47. maddesinde koru alanlarının boğaziçi öngörünüm bölgesindeki konut inşaatına dair esaslara tabi olduğu belirtildiğinden, plan yönüyle de yapılaşmaya engel bir durumun söz konusu olmadığı sonucuna varıldığı, …

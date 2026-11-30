@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 2. D. 2001/21 E., 2001/745 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17666700)
+
 Şikayetçi …'in hissedarı bulunduğu … Büyükçekmece İlçesi … pafta, … parselde bulunan binanın, deniz kenarında ve kumluk alanda kaldığı gerekçesiyle … inci Tapulama Mahkemesinin … gün ve E:…, K:… sayılı kararı ile tapulama dışında bırakılması sonucunda, … Belediye Meclisinin … gün ve … sayılı kararıyla bu parselin de bulunduğu alanda 2981 sayılı İmar Affı Kanununun 10/b-c maddesi uyarınca parselasyon uygulaması yapılarak sözkonusu yerin Devletin hüküm ve tasarrufu altında bulunan yerlerden olması nedeniyle tescil dışı bırakılan yer olarak İmar Planına işlenip … gün ve … sayılı Belediye Encümeni kararıyla da bu parsel üzerinde bulunan binanın yıkımının kararlaştırılması üzerine şikayetçi …'in bu Belediye Encümeni kararına karşı … nci İdare Mahkemesine açtığı davada mahkemenin; 2942 sayılı Kamulaştırma Kanunu hükümleri uyarınca kamulaştırma işlemi yapılmadan yıkım işleminin uygulanamayacağına ilişkin … gün ve E:
 
 …, K:… sayılı iptal kararından sonra haklarında soruşturma izni verilmeyen …, …, …, …, ile …'nun katıldığı Belediye Encümeninin … gün ve … sayılı kararıyla 3194 sayılı İmar Kanununun 32 nci maddesi uyarınca … parseldeki binanın yıkılması ve enkaz bedelinin ilgililere ödenmesi kararlaştırılıp Belediye Başkanı …'ün de onaylaması ve talimatı nedeniyle binanın 8.11.1999 tarihinde yıkıldığı, bu arada Belediye Encümeninin bu yıkım kararına karşı … parselde bulunan binanın ortaklarından …'ın … ncı İdare Mahkemesine açtığı davada mahkemenin … gün ve E:… sayılı Yürütmenin Durdurulması İsteminin Reddine, … Bölge İdare Mahkemesinin … gün ve YD İtiraz No: … sayılı …
@@ -28,25 +30,35 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 2. D. 2001/157 E., 2001/659 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17665300)
+
 Mülkiyeti … ile …'ya ait … Mahallesi, … Sokak, … pafta,… ada ve … no'lu parsel üzerine yapılan binanın ruhsata bağlanamayan (kaçak) ilave kısımlarının yıkımı konusunda Belediye Encümenince … gün ve …, … gün ve … sayı ile alınan kararların, hakkında soruşturma izni verilenlerin göreve gelmelerinden 10 yıl önce alınmasının yanında, İlçede hakkında yıkım kararı alınan 2407 adet kaçak yapının bulunması nedeniyle teknik olanaklar dahilinde kararların gereğinin yerine getirileceği dosya kapsamından anlaşıldığından, …, …, …, ile … tarafından yapılan itirazların kabulü ile … gün ve … sayılı kararın itiraz edenler yönünden kaldırılmasına 16.03.2001 tarihinde oyçokluğu ile karar verildi.
 
 Ayrışık Oy: Mülkiyeti … ile …'ya ait … Mahallesi, … Sokak, … pafta, … ada ve … no'lu parsel üzerine yapılan binanın kaçak kısımlarının yıkımı konusunda Belediye Encümenince … gün ve …, … gün ve … sayı ile alınan yıkım kararlarının uygulanmaması üzerine, yakınıcı … Vekili Avukat … tarafından Belediye Başkanlığına 16.01.1998 tarihli dilekçenin verilmesine rağmen, haklarında soruşturma izni verilenlerce soruşturmanın sona erdiği 21.06.2000 tarihi itibariyle sözkonusu kararların gereğinin yapılmadığı anlaşıldığından, yapılan itirazların reddi gerekeceği görüşü ile aksi yönde alınan çoğunluk kararına katılmıyorum.
 
 ## Danıştay 2. D. 2000/2940 E., 2000/3384 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17648100)
+
 Danacılar Mahallesi, … pafta, … adada yapılmakta olan inşaatın, aynı yer … parselde bulunan yakınıcı taşınmazına tecavüzlü olmadığının 30.7.1999 günlü bilirkişi raporu ile tesbit edildiği ve açılan davanın devam ettiği, Belediyece sözkonusu inşaatın yapı tatil zabtı düzenlenip durdurulduğu ve ruhsatsız olduğu için Encümene sevkedilerek 3194 sayılı İmar Kanununun 32 nci maddesi uyarınca yıkım, 42 nci maddesi uyarınca da para cezasına ilişkin karar alındığı, kararın para cezasına ilişkin kısmının uygulandığı, ancak sürmekte olan dava sonuçlanıncaya kadar yıkım işleminin uygulanmasının ertelendiği, açıklanan nedenlerle kaçak inşaata göz yumulduğundan sözedilemiyeceği anlaşıldığından itirazın kabulü ile İçişleri Bakanınca verilen … gün ve … sayılı kararın kaldırılmasına 6.10.2000 tarihinde oybirliği ile karar verildi.
 
 ## Danıştay 2. D. 2000/2548 E., 2000/3279 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17645200)
+
 Ayrışık Oy: … mevkiinde bulunan arsalar üzerinde ruhsatsız inşaata başlayan kooperatifler hakkında İmar Kanunun 32 ve 42 nci madde hükümlerine göre yıkım ve para cezası verilmesine karar verildiği, yıkım kararlarının yerine getirilmesi görevinin Gecekondu ve Sosyal Konutlar Müdürlüğüne ait olduğu öte yandan, geniş bir alanda yapılan toplu konut inşaatlarının, personel yetersizliği nedeniyle denetimlerinde aksamalar olduğu anlaşıldığından, itirazların kabulü ile yetkili merci kararının kaldırılması gerektiği görüşü ile aksine verilen çoğunluk kararına katılmıyorum.
 
 ## Danıştay 2. D. 2000/2333 E., 2000/3104 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17638700)
 
 …
 
 … İlçesi, … Mahallesi, … pafta, … ada ve … no'lu parseldeki inşaatın tasdikli projesine aykırı olarak yapılması nedeniyle 3194 sayılı İmar Kanununun 32 nci maddesi uyarınca yıktırılmasının gerektiği yakınıcı … tarafından iddia edilmiş ise de, sözkonusu şikayet üzerine belediye görevlilerince 15.3.1999 tarihli yapı tespit ve tatil zaptı düzenlenip inşaatın mühürlenerek durdurulduğu, 14.4.1999 tarihli Encümen kararı ile de anılan Kanun'un 42 nci maddesi uyarınca inşaatın ruhsat ve eklerine aykırı kısımları için para cezası uygulandığı, ayrıca mevcut bilirkişi raporuna göre de; aykırılıkların tadilat projesi ile giderilebileceği anlaşıldığından, …, … ile … için soruşturma izni verilmemesine yönelik … gün ve … sayılı karara karşı yapılan yakınıcı itirazının reddine, dosyanın İçişleri Bakanlığına gönderilmesine 11.09.2000 tarihinde oybirliği ile karar verildi.
 
 ## Danıştay 6. D. 1996/5705 E., 1997/5196 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17515000)
 
 …
 

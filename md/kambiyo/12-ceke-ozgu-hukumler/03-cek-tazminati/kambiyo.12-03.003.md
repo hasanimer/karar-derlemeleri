@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Sakarya BAM 7. HD 2025/1982 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182113800)
+
 Davacı vekili dava dilekçesinde özetle;
 Müvekkilinin uzun yıllardır Fransa da ikamet ettiğini, davalının da müvekkilinin öz kardeşi olduğunu, yıllardır Fransa’da ikamet ettiğini, davalının 11 yılı aşkın süredir müvekkiline husumet beslediğini, kendisini sürekli ölümle tehdit ettiği gibi davalı tarafın, müvekkilini maddi ve manevi olarak zarara uğrattığını, davalı ... tarafından, müvekkili tarafından düzenlendiği iddia edilen, 13/02/2014 düzenleme tarihli, 13/02/2015 ödeme tarihli 200.000,00 TL‘lik bono ile ilgili, Kandıra İcra Müdürlüğü’nün 2018/47 E sayılı icra dosyası ile kambiyo senetlerine özgü haciz yoluyla müvekkili hakkında icra takibi başlatıldığını, takibe konu senedin, müvekkili tarafından verilmediğini, senedin ve senetteki imzanın sahte olduğunu, müvekkilinin davalıya herhangi bir borcunun bulunmadığı ile ilgili Kandıra İcra Hukuk Mahkemesi 2018/9 E sayılı dosya ile dava açıldığını ve Kandıra Cumhuriyet Başsavcılığı’na 2021/21 Soruşturma sayılı dosya ile de müvekkili adına suç duyurusunda bulunulduğunu, Kandıra İcra Müdürlüğü’nün 2018/ 47 E sayılı icra dosyası ile davalı ... tarafından icra takibine konu edilen 200.000,00 TL’lik bonodan dolayı senetteki imzanın müvekkili ...’a ait olmaması, imza müvekkiline
 ait olsa dahi senedin sahte ve karşılıksız olduğunu, müvekkilinin borçlu olmadığının tespitini, senedin iptali ve teminatsız olarak dava dilekçesindeki taleplerinin kabulü ile, teminat ödenmesine karar verilmesi halinde, yatırılacak teminatın dava sonuna kadar alacaklıya ödenmemesine, alacaklının kötü niyetli olduğu dikkate alınarak, takip konusu alacağın kapak hesabının %20 sinden az olmamak üzere kötü niyet tazminatı ödenmesine karar verilmesini talep ve dava etmiştir.
@@ -38,6 +40,8 @@ Olaya ilişkin yasal düzenlemeler ve yargı içtihatları değerlendirilecek ol
 
 ## İstanbul BAM 18. HD 2025/1819 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178277400)
+
 Şti. aleyhine 24.07.2025 günlü ve 5223 seri nolu 750.000,00 TL bedelli çeke dayalı olarak kambiyo senetlerine özgü haciz yoluyla icra takibi başlatıldığı, 737.000,00 TL çek alacağı, 2.250,00 TL çek komisyonu, 73.735,00 TL çek tazminatı ve 8.939,11 TL faiz olmak üzere toplam 822.274,11 TL alacağın tahsilinin talep edildiği, takip dayanağı çekin davalı ... emrine düzenlenmiş olup, arka kısmında ... tarafından imzalanarak ... adına ciro edildiğinin görüldüğü, ... tarafından da dava dışı ...'ya ciro edilmiş olup her ikisinin imzasının bulunduğu, 25.07.2025 tarihinde ödeme için bankaya sunulduğunda karşılığının bulunmadığı belirtilerek bankanın sorumlu olduğu miktarın hamile ödendiği, takibin derdest olduğu anlaşılmıştır. İstanbul 19. İcra Müdürlüğünün ... Esas sayılı icra dosyasının incelenmesinde; alacaklı ... tarafından 05.08.2025 tarihinde borçlu ... ... ... Reklam San. ve Tic. Ltd.
 Şti. aleyhine 10.06.2025 günlü ve 5222 seri nolu 600.000,00 TL bedelli çeke dayalı olarak kambiyo senetlerine özgü haciz yoluyla icra takibi başlatıldığı, 587.347,00 TL çek alacağı, 1.800,00 TL çek komisyonu, 58.734,00 TL çek tazminatı ve 39.979,83 TL faiz olmak üzere toplam 687.861,53 TL alacağın tahsilinin talep edildiği, takip dayanağı çekin davalı ... emrine düzenlenmiş olup, arka kısmında ... tarafından imzalanarak ... adına ciro edildiğinin görüldüğü, ... tarafından 11.06.2025 tarihinde ödeme için bankaya sunulduğunda, karşılığının bulunmadığı belirtilerek bankanın sorumlu olduğu miktarın hamile ödendiği, takibin derdest olduğu anlaşılmıştır. 6100 sayılı HMK'nın 389 - 391 maddelerinde ihtiyati tedbir kararının usul ve esasları düzenlenmiş olup bu yasal düzenlemeye göre; HMK m. 389- "(1) Mevcut durumda meydana gelebilecek bir değişme nedeniyle hakkın elde edilmesinin önemli ölçüde zorlaşacağından ya da tamamen imkânsız hâle geleceğinden veya gecikme sebebiyle bir sakıncanın yahut ciddi bir zararın doğacağından endişe edilmesi hâllerinde, uyuşmazlık konusu hakkında ihtiyati tedbir kararı verilebilir.
 (2) Birinci fıkra hükmü niteliğine uygun düştüğü ölçüde çekişmesiz yargı işlerinde de uygulanır." HMK m.
@@ -50,6 +54,8 @@ Olaya ilişkin yasal düzenlemeler ve yargı içtihatları değerlendirilecek ol
 Bu değerlendirmeler ile talep konusu uyuşmazlığa ilişkin yasal düzenlemeler doğrultusunda; ihtiyati haciz talep edenin istinaf başvurusunun HMK m.353/1-b-1 uyarınca oy birliğiyle esastan reddine karar verilmesi sonuç ve kanaatine varılmakla aşağıdaki hüküm kurulmuştur.
 
 ## İstanbul BAM 17. HD 2025/1522 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183697800)
 
 Davalı ... ... Ortaklığı Anonim Şirketi vekili cevap dilekçesinde özetle; yangının meydana geldiği tarih ile davanın açıldığı tarih dikkate alındığında dava konusu talebin zaman aşımına uğradığını, bu itibarla davanın öncelikle zaman aşımı nedeni ile usülden reddine karar verilmesi gerektiğini, dava konusu taşınmazın 06.09.2013 tarih ve ÇT-048 nolu kira sözleşmesi ile ...
 
@@ -68,6 +74,8 @@ Zira iş sahibinin, işin yapılması sırasında yüklenici üzerinde emir ve t
 
 ## Sakarya BAM 7. HD 2025/1511 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1171039300)
+
 Davalı vekilinin sunmuş olduğu cevap dilekçesinde özetle; Kocaeli 1. Asliye Ticaret Mahkemesi'nin 2019/54 E.
 
 …
@@ -85,6 +93,8 @@ nedeniyle davalı müflis şirketten alındığı, çek bedelinin ödenmediği, 
 
 ## İstanbul BAM 44. HD 2025/1479 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184200300)
+
 İcra Hukuk Mahkemesinin 2021/455 Esas sayılı dosyasında alınan ve işbu dosyada da hükme dayanak edilen ATK raporunda keşide tarihindeki paraf imzanın keşideci borçlunun eli ürünü olduğu ya da olmadığı yönünde kesin bir görüş bildiriminde bulunulmadığı, bu durumda, keşide tarihindeki düzenlemeye ilişkin keşideci borçlunun onayı olmadığından söz konusu değişikliğin geçerli olmadığı anlaşılmıştır. 6102 sayılı Kanun'un 796 ve 808. maddeleri gereğince çekin yasada belirlenen sürede muhatap bankaya veya takas odasına ibrazı veya ödemeden imtina keyfiyetinin resmî bir protesto vesikası ile saptanması zorunludur. Aksi hâlde hamil müracaat hakkını kaybeder. Bir başka anlatımla, böyle bir çek kambiyo senedi vasfını taşımayan (adi havale) belge niteliğini alır. Bu husus Yargıtay Hukuk Genel Kurulu'nun 08.04.2015 tarihli ve 2013/12-2013 Esas, 2015/1182 Karar sayılı kararında da benimsenmiştir.
 Somut olay incelendiğinde; davalı tarafından, borçlular aleyhine çeke dayalı olarak başlatılan kambiyo senetlerine özgü haciz yoluyla takipte ciranta olan davacı çekteki keşide tarihinin tahrif edildiğini, çekin kambiyo vasfının bulunmadığını ileri sürerek takibin iptalini ve çek nedeniyle borçlu olmadığının tespitini talep etmiştir. Takip dayanağı çekin dava dışı lehtarın cirosuyla borçlu davacıya geçtiği anlaşılmıştır. Çekin keşide tarihinde tahrifat yapıldığı iddiası keşideci tarafından ileri sürülmese dahi, çekin geçerliliği mutlak def'i mahiyetindeki bu iddiaya bağlı olduğundan herkes tarafından ileri sürülebileceğinden, çekin kambiyo vasfının etkilenmediğine yönelik istinaf isteminin yerinde olmadığı, ATK raporunun yeterli ve hukuka uygun olduğu anlaşılmakla hükme esas alınmasında aykırılık bulunmadığı anlaşılmıştır.Somut olayda; Davacı ... TEKSTİL San. ve Dış Tic.Ltd.Şti.nin ticari defterlerinde, davaya konu çekte kendi cirantasından sonra ciranta dava dışı ...... Halı Elektrik Elektronik Plastik San. İç ve Dış Tic.Ltd.Şti. ile herhangi bir ticari ilişkisinin bulunmadığı, Davalı ... ... PLASTİK VE YAZILIM SANAYİ TİC.LTD.
 ŞTİ.nin Şirket ortağının %100 hisse ile ... olduğu, ...'ın aynı zamanda davalı ... ... PLASTİK AN.
@@ -100,6 +110,8 @@ Usûl ve yasaya uygun İstanbul 15. Asliye Ticaret Mahkemesi'nin 11/04/2023 tari
 
 ## İstanbul BAM 43. HD 2025/1294 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174912700)
+
 İcra Müdürlüğünün ... esas sayılı dosyasında 20.000 TL asıl alacak, 128,22 TL işlemiş faiz, 2.000 TL %10 tazminat, 60,00 TL komisyon, 123,90 TL ihtiyati haciz masrafı, 606,00 TL ihtiyati haciz vekalet ücreti olmak üzere toplam 22.918,12 TL alacağın tahsili istemiyle 20.09.2019 tarihinde kambiyo senetlerine özgü haciz yoluyla takip başlatılmış, dava dışı takip borçlusu keşideci tarafından 25.09.2019 tarihinde icra dosyasına 28.116,06 TL yatırılmıştır.Somut olayda davacı, alacağına karşılık düzenlendiğini iddia ettiği dava konusu çekin 30.04.2019 tarihinde şirket aracının camı kırılıp bagaj içerisindeki çanta ile birlikte çalınmak sureti ile elinden rızası dışında çıktığını, bu suretle çek alacağından mahrum kaldığını, cebri icra baskısı altında ödeme yapmak zorunda kalan keşidecinin ödediği çek tazminatı, icra masrafları ve icra dosyası ferilerini cari hesap alacağından mahsup ettiğini beyan ederek çek bedeli ile icra dairesine ödenen feriler toplamı 28.116 TL'nin davalılardan tahsiline karar verilmesini talep etmiştir.
 Türk Ticaret Kanunu'nun (TTK) 790. maddesi uyarınca, cirosu kabil bir çeki elinde bulunduran kişi, son ciro beyaz ciro olsa bile kendi hakkı birbirine bağlı cirolardan anlaşıldığı takdirde yetkili hamil sayılır.
 
@@ -111,6 +123,8 @@ Karşı ispat faaliyeti için delil sunan taraf, ispat yükünü üzerine almı�
 KARAR : Yukarıda ayrıntısı ile açıklanan nedenlerle;1-Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 40. HD 2025/927 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1154794100)
 
 Diğer yandan, davacı ...'in davaya konu trafik kazasında bedensel yaralanmasından kaynaklanan zararının, gelirinin asgari ücret düzeyinde olduğu kabul edilerek, olası yaşam süresi yönünden TRH - 2010 Yaşam Tablosu dikkate alınarak, ileride elde edecekleri gelirin peşin değerinin de, gelirin her yıl için %10 arttırılıp %10 iskonto edilerek belirlenmesi suretiyle, progressive rant hesabına göre Kanuna ve Yargıtay'ın süreklilik gösterilen kararlarına uygun biçimde belirlendiğinin anlaşılması karşısında, HMK'nin 279'uncu maddesine uygun düzenlenen ve dosya kapsamına uygun somut olgu ve ölçütlere dayanan, yeterli gerekçeyi de taşıyan aktüerya uzmanı bilirkişinin raporunun hükme esas alınmasında hukuka aykırılık bulunmadığı kabul edilmiş; 5/4/2017 tarihli "ibraname, mutabakatname ve tazminat makbuzu" başlıklı belgenin davacı ... vekili tarafından, fazlaya ilişkin her türlü talep ve dava haklarının korunduğuna ilişkin çekince ile (ihtirazi kayıt) konularak imzalanması; hükme esas alınan aktüerya hesap uzmanı bilirkişi raporunda ise davalı ...
 Sigorta AŞ tarafından 18/4/2017 günü ödenen tazminatın güncellenerek, hesaplanan sürekli iş göremezlik tazminatından mahsup edildiğinin anlaşılması karşısında bu konulara yönelen istinaf nedenleri yerinde görülmemiş; kazaya karışan ... plakalı kamyonetin ZMSS poliçesini düzenleyen davalı ...
@@ -124,6 +138,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere; 1-Davalı ... Sigorta AŞ v
 
 ## İstanbul BAM 45. HD 2025/816 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160414000)
+
 Anonim Şirketi yönünden;Şirketin 27/12/2022 tarihi itibariyle rayiç Öz kaynaklarının (-) 19.338.369,57 TL borca batık olduğu, 26/12/2020 tarih ve 31346 sayılı RG'de yayınlanan 6102 sayılı Türk Ticaret Kanunu'nun 376ıncı maddesinin (borca batıklık durumunun) Uygulanmasına İlişkin Usul ve Esaslar Hakkında Tebliğde Değişiklik Yapılmasına Dair Tebliğ'de yer alan düzenleme uyarınca yapılan hesaplamaya göre toplam 1.771.991,16 TL'lik kalemin borca batıklık hesaplamasında elimine edilebilir giderler olarak dikkate alınması neticesinde rayiç özkaynaklarının (-) 17.566.378,41 TL olduğu, iflas bilançosuna göre şirketin iflas yoluyla tasfiyesi durumunda varlıklarının piyasa rayiçlerinin çok altında 92.289.873,74 TL olarak satışının gerçekleşeceğinin değerlendirildiği, toplam borç tutarının ise 167.472.830,96 TL olduğu, bu tutardan 155.822.826,89 TL'sinin konkordatoya tabi borç olduğu, 11.650.004,07 TL'sinin ise rehinli ve imtiyazlı olduğu, olası bir iflas halinde alacaklıların alacaklarının ancak %51,75 oranında karşılanabileceği,Konkordato kaynaklarının; hazır değerler 2.960.183,60 TL, alacak tahsili 35.000.000,00 TL, stok azaltımı 80.000.000,00 TL, araç satışı 8.350.000,00 TL, faaliyetin
 devamı ile öngörülen kar 9.068.559,18 TL, ortaklara ait taşınmazların satışı 35.000.000,00 TL olmak üzere kaynaklar toplamının 169.678.742,78 TL olduğu, konkordatoya tabi borç tutarının 155.822.826,89 TL, imtiyazlı borçların (personel, vergi, sgk) 6.842.303,65 TL, rehinli borçların 4.807.700,42 TL olduğu, bu durumda kalan tutarın 2.205.911,82 TL olacağı belirtilmiş, Konkordatonun tasdiki halinde, konkordatoya tabi borçların %100'ünün, konkordatonun tasdikini takip eden aydan başlayarak 6 ay ödemesiz geçecek süreden sonra, 3'er aylık periyotlarla ve 16 eşit taksit halinde, faizsiz, hiçbir icra takip fer'isi ve çek tazminatı ödenmeksizin (yapılan ödeme oranında keşide edilen karşılıksız çeklerin iade edilmesi kaydıyla) ödenmesi teklif edilmiş ayrıca rehinli borçların İİK 308/h maddesi uyarınca kesin mühlet içerisinde müzakere ederek ödemesinin öngörüldüğü ifade edilmiştir.Komiser heyeti raporları;Mahkemece SMMM Bağımsız Denetçi ..., Finans Uzmanı ... ve Hukukçu ... komiser olarak atanmıştır.- Komiser heyetinin 15/03/2023 tarihli raporu;
 
@@ -132,6 +148,8 @@ devamı ile öngörülen kar 9.068.559,18 TL, ortaklara ait taşınmazların sat
 H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere;1-Konkordato talep eden ... yönünden istinaf başvurusunun şimdilik incelenmesine YER OLMADIĞINA, 2-Konkordato talep eden ... Anonim Şirketi yönünden istinaf başvurusunun KABULÜ ile Bakırköy 2. Asliye Ticaret Mahkemesi'nin 2022/1192 E. 2024/598 K. sayılı 05/06/2024 tarihli kararının 6100 sayılı HMK'nın 353/1.a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 43. HD 2025/694 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159817500)
 
 …
 
@@ -143,6 +161,8 @@ TTK 810 maddesinde de hamilin ibraz tarihinden itibaren işleyecek faizi ile kom
 HÜKÜM:Yukarıda açıklanan nedenlerle:1-Davalı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2025/516 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1144504600)
 
 Dava, taraflar arasındaki taşıma sözleşmesi kapsamında davacının davalıya verdiği ve tahsili için icra takibi başlatılmış çekten dolayı borçlu olunmadığının tespiti istemine ilişkindir.
 

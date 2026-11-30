@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2021/3612 E., 2021/12084 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/719586500)
+
 Danıştay Altıncı Dairesince verilen 22.12.2020 tarihli, E:2020/491, K:2020/13281 sayılı kararın, davanın reddi kısmının onanmasına ilişkin bölümü davacı vekili tarafından, iptale ilişkin kısmının onanmasına dair bölümü davalı İstanbul Büyükşehir Belediye Başkanlığı ile Fatih Belediye Başkanlığı vekili tarafından 2577 sayılı İdari Yargılama Usulü Kanununun 54. maddesi uyarınca düzeltilmesi istenilmektedir.
 
 …
@@ -35,6 +37,8 @@ açıklama raporu ile bir bütün olan nazım ve uygulama imar plânlarının ge
 Açıklanan nedenlerle, .... İdare Mahkemesince verilen ...tarih ve E:..., K:...sayılı " 1/1000 ölçekli Fatih Tarihi Yarımada Koruma Amaçlı Uygulama İmar Planına yapılan itirazın zımnen reddine ilişkin işlemin iptali, uygulama imar planı notunun I-20 sayılı maddesi yönünden davanın reddi" yolunda .... İdare Mahkemesince verilen ...tarih ve E:..., K:...sayılı kararın uygulama imar planı notunun I-20 sayılı maddesi yönünden BOZULMASINA …
 
 ## Danıştay 6. D. 2014/10352 E., 2021/11916 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/798284500)
 
 Dava konusu İzmir-Manisa Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planının, aşağıda ayrıntısı yazılı itirazlar ile dava dilekçesinde sayılan plan hükümleri yönünden şehircilik ilkeleri, planlama esasları ve kamu yararına aykırı olduğundan iptali gerektiği iddia edilmektedir.
 
@@ -54,6 +58,8 @@ Dava konusu A ( Genel itirazlar yönünden), B-5, B-7,B- 10,B-11, B-14 (Evka Kon
 
 ## Danıştay 6. D. 2015/5095 E., 2021/11915 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/800844600)
+
 Dava konusu İzmir-Manisa Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planının, aşağıda ayrıntısı yazılı itirazlar ile dava dilekçesinde sayılan plan hükümleri yönünden şehircilik ilkeleri, planlama esasları ve kamu yararına aykırı olduğundan iptali gerektiği iddia edilmektedir.
 
 …
@@ -71,6 +77,8 @@ Görece Mahallesinde günübirlik turizm tesis alanı lekesinin batısında tar�
 Dava konusu A (Genel iddialar yönünden), B- 4, B-8, B-10, B-16, B-17, B-18, B- 22, B-23, B-25, B-29, B- 30, B-32, B-33, B-35, B-36, B- 37, B- 39, B- 40, (Üniversite alanına ilişkin kısım yönünden), B-41, B- 45, B- 49, B- 54, B- 55, B-57, B-59, B-61, B-63, B- 64, B-70, B-72, B-73, B-74 (Fuar alanı dışında kalan kısımlar yönünden), B-76, B-82, B- 83, B-85, B-86, B-87, B-90, B-91, B- 93, B-94, B-97, B- 100, B- 104, B-105 sayılı itirazlar ile C-1, C-2, C-5 , C-7, C-8, C-10, C-11, C-12, C-16, C-17 sayılı plan hükümlerine ilişkin kısımlar yönünden oybirliğiyle DAVANIN REDDİNE …
 
 ## Danıştay 6. D. 2021/6308 E., 2021/11601 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/772804500)
 
 Mersin ili, Mezitli ilçesi, ... Mahallesi, ... ada ... parsel sayılı taşınmazın "tarım alanı" olarak belirlenmesine yönelik Akdeniz-Toroslar-Yenişehir-Mezitli İlçeleri 1/5000 ölçekli revizyon nazım imar planının kabulüne ilişkin Mersin Büyükşehir Belediye Meclisi'nin ... tarih ve ... sayılı kararının iptali istenilmiştir.
 
@@ -96,6 +104,8 @@ Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile an�
 
 ## Danıştay 6. D. 2015/5099 E., 2021/11347 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/730318800)
+
 Davaya konu planın aşağıda her bir başlık ayrıntılı olarak yer verilen iddialar doğrultusunda şehircilik ilkelerine, planlama esaslarına ve kamu yararına aykırı olduğu ileri sürülmektedir.
 
 …
@@ -110,6 +120,8 @@ Kyme antik kentinin doğusunda bulunan ve Tarım İl Müdürlüğünce zeytinlik
 Aliağa İlçesi, Çakmaklı Köyü'nde, 1/25000 ölçekli İzmir Büyükşehir Bütünü Çevre Düzeni Planında Ağaçlandırılacak Alan ve 3. Derece Doğal Sit Alanında bulunan alan, 1/100000 ölçekli Çevre Düzeni Planında termik santral alanı ve liman alanı olarak düzenlenmiştir. Davacı idarenin planı da incelendiğinde burada liman alanı görülmektedir. Liman arkasında 3. Derece doğal sit alanı ve ağaçlandırılacak alan da gösterilmiştir. Davaya konu 1/100.000 ölçekli planda da bu bölgede liman alanı ve doğal sit alanı ilgili notasyon ile gösterilmiş ancak ağaçlandırılacak alan planlanmamıştır. Ayrıca burada ve köyün güneyinde termik santral alanı planlanmıştır.
 
 ## Danıştay 6. D. 2019/279 E., 2021/11305 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/717485500)
 
 İnşaat işi yüklenicisi olduğu komşu taşınmazda 2 blok halinde 10 katlı inşaat yaptığı, dava konusu taşınmazın Sağlık Bakanlığına tahsisli statüsüne güvenerek, bu alanın orman olarak kalacağı ve büyüyüp gelişeceği düşüncesi ile kat karşılığı inşaat sözleşmesi yaptığı, inşa edeceği konutlara değer katan bir durum olarak reklamlarında kullandığı, dava konusu imar planı değişiklikleri nedeniyle davacının dairelerine değer katan yeşil alan ortadan kalkacağından, dairelerin satılma potansiyelinin düşeceği ve müşterilere yapılan yeşil alan vaadi boşa çıkacağından ticari olarak zarar göreceği, bölgede dava konusu taşınmaz dışında bu büyüklükte yeşil alanın mevcut olmadığı, dava konusu imar planı değişiklikleri ile taşınmazın büyük kısmı konut alanına çevrildiğinden ve yükseklik serbest bırakıldığından, taşınmazda oluşacak nüfus yoğunluğunun çok fazla olacağı, dolayısıyla taşınmazda ayrılan park alanının ancak taşınmazda oluşacak nüfusa hizmet edebileceği, kamuya açık alan niteliğinde olamayacağı, uyuşmazlık konusu taşınmazda öngörülen yapı ve nüfus yoğunluğunu karşılayacak miktarda donatı alanı ayrılmadığı, taşınmazın cepheli olduğu çevre yolunun karşı cephesinde büyük bir hastane
 kompleksinin bulunduğu, söz konusu hastane yapılırken taşınmazın sağlık ormanı olarak düşünülerek ağaçlandırıldığı, taşınmazda yaşları 10 ila 15 arasında değişen yaklaşık 1.000 adet çam ağacı bulunduğu, hem hastalar hem de bölgede yaşayanlar için temiz hava ve manzara yaratılması açısından taşınmazın yeşil alan statüsünün korunmasında kamu yararı bulunduğu, ileri sürülmektedir.
@@ -127,6 +139,8 @@ Konut kullanımı kararı, üst 1/100.000 ölçekli çevre düzeni planında bö
 1\. 2577 sayılı İdari Yargılama Usulü Kanununun "İvedi yargılama usulü" başlıklı 20/A maddesi kapsamında kalan DAVANIN REDDİNE …
 
 ## Danıştay 6. D. 2020/2086 E., 2021/11145 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/702598800)
 
 İstanbul İli, Kadıköy İlçesi, … (…) Mahallesi, … Pafta, … ada, … parsel sayılı taşınmazı kapsayan alana ilişkin 11.01.2016 onay tarihli 1/5000 ölçekli nazım imar planı ile 1/1000 ölçekli uygulama imar planı değişikliğinin iptali istenilmiştir.
 
@@ -146,6 +160,8 @@ Bu durumda, dava konusu 1/5000 ölçekli nazım imar planı ile 1/1000 ölçekli
 Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile anılan kararının kaldırılarak yukarıda özetlenen gerekçeyle dava konusu işlemin iptali yolundaki temyize konu …Bölge İdare Mahkemesi … İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2019/16133 E., 2021/11029 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/771683800)
 
 …
 
@@ -169,6 +185,8 @@ Dava konusu üst ölçekli plan olan 1/25.000 ve 1/5000 ölçekli nazım imar pl
 Açıklanan nedenlerle, ... İdare Mahkemesince verilen ... tarihli, E:..., K:... sayılı kararın BOZULMASINA …
 
 ## Danıştay 6. D. 2019/20049 E., 2021/10756 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/743351000)
 
 İstanbul İli, Fatih İlçesi, ... (...) Mahallesi, ... ada, ... parsel sayılı taşınmazın kullanım amacını "İstanbul Üniversitesi alanı" olarak öngören 30.12.2011 tarihli 1/5000 ölçekli Fatih Tarihi Yarımada Koruma Amaçlı Nazım İmar Planı ile 04.10.2012 tarihli 1/1000 ölçekli Fatih Tarihi Yarımada Koruma Amaçlı Uygulama İmar Planının, anılan yerin kamulaştırılması amacıyla İstanbul Üniversitesi Yönetim Kurulunca alınan ... tarihli, ... sayılı kamu yararı kararının ve kamulaştırma işleminin iptali istenilmiştir.
 
@@ -196,6 +214,8 @@ Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile an�
 
 ## Danıştay 6. D. 2018/6139 E., 2021/10541 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/701626600)
+
 Gaziantep İli Şahinbey İlçesi ... Mahallesi ... pafta, ... ada, … parsel sayılı taşınmazı kapsayan alanda Gaziantep Büyükşehir Belediye Meclisinin … tarih ve ... sayılı kararı ile kabul edilen 1/5000 ölçekli nazım imar plan değişikliği ile söz konusu karara yapılan itirazın reddine ilişkin … tarih ve … sayılı belediye meclisi kararının iptali iptali istenilmiştir.
 
 …
@@ -220,17 +240,23 @@ Yukarıda özetlenen gerekçeyle dava konusu işlemin iptali yolunda verilen ...
 
 ## Danıştay 6. D. 2021/6079 E., 2021/10475 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/716257100)
+
 Uyuşmazlık bu çerçevede ele alındığında, Hazine ve Maliye Bakanlığı Özelleştirme İdaresi Başkanlığı tarafından hazırlanan 1/100.000 ölçekli çevre düzeni planı, 1/25.000 ölçekli nazım imar planı, 1/5000 ölçekli nazım imar planı ile 1/1000 ölçekli uygulama imar planı değişikliği işlemleri 2577 sayılı Kanun'un 20/A maddesinde öngörülen ivedi yargılama usulü kapsamına girmekte olup, her ne kadar söz konusu maddede, 30 günlük özel dava açma süresi öngörülmüş ise de; Anayasa'nın 40. maddesi gereğince, kanunlarda özel başvuru yolu ve dava açma süresi öngörüldüğü hallerde bunun ilgililere açıkça ve ayrıca bildirilmesi gerektiği kuşkusuzdur.
 
 Diğer taraftan bu süreler içerisinde dava açılmamış olmakla birlikte, imar planlarının uygulanmasına yönelik bir işlem (parselasyon, ifraz, tevhid, imar durumu vb.) tesis edilmesi halinde, uygulama işlemine karşı yasal dava açma süresi içinde dayanağı imar planlarına karşı da yeniden dava açma hakkı bulunduğu kabul edilmektedir.
 
 ## Danıştay 6. D. 2021/7308 E., 2021/9948 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/697922300)
+
 Öte yandan, yukarıdaki bölümde detaylarına yer verilen yasal düzenlemeler uyarınca, dava konusu 1/100.000 ölçekli İzmir-Manisa Planlama Bölgesi Çevre Düzeni Planının, birden çok idare mahkemesinin yetki alanına giren düzenleyici işlem niteliğinde olması nedeniyle, ilk derece mahkemesi olarak Danıştay'da görülecek davalar arasında olduğu, 1/5000 ölçekli nazım imar planı değişiklik teklifinin reddedilmesine ilişkin İzmir Büyükşehir Belediye Meclisinin ... tarih ve ... sayılı kararı ile bu doğrultuda Seferihisar Belediye Başkanlığı İmar ve Şehircilik Müdürlüğünce tesis edilen ... tarih ve ... sayılı işleme karşı açılan davanın ise ilk derece olarak taşınmazın bulunduğu yer idare mahkemesinde görülmesi gerektiği, bu nedenle ayrı yargı yerlerince değerlendirilerek sonuçlandırılması gereken söz konusu işlemler arasında 2577 sayılı Kanunun 5. maddesinde öngörülen biçimde maddi veya hukuki yönden bağlılık bulunmadığından, aynı dilekçeyle dava açılmasına olanak bulunmadığı sonucuna varılmıştır.
 
 Bu itibarla, 2577 sayılı Kanunun 3. maddesine uygun olarak düzenlenmeyen yenileme dilekçesinin, iptaline karar verilmesi istenilen işlemlerin hiçbir tereddüte yer vermeyecek açıklıkta belirtilerek yeniden düzenlenmesi …
 
 ## Danıştay 6. D. 2019/15940 E., 2021/9551 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/700852100)
 
 İstanbul İli, Küçükçekmece ilçesi, … Mahallesi, … pafta, … parsel sayılı taşınmaza ilişkin 18/10/2015 onay tarihli 1/1000 ölçekli Sefaköy Halkalı Caddesi Çevresi Revizyon Uygulama İmar Planı ve plan notlarına askı süresi içerisinde yapılan itirazların değerlendirilmesinden sonra hazırlanan … tarih ve … plan işlem numaralı 1/1000 ölçekli Revizyon Uygulama İmar Planı ve plan notu değişikliğinin iptali istenilmiştir.
 

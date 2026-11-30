@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay İdare Dava Daireleri Kurulu 2023/717 E., 2024/2323 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184178100)
+
 Bu nedenle, uyuşmazlık konusu alanda Antalya Batı Çevre Yolu ve ilave imar planı yapılmasına ilişkin zorunluluk halinin gerçekleştiği, yol ve ilave imar planı için alternatif alan bulunmadığı ve Karayolları Genel Müdürlüğü ile İçişleri Bakanlığınca usulüne uygun kamu yararı kararlarının alındığı görülmekle 5403 sayılı Kanun'un 13. maddesine uygun olan dava konusu işlemin iptali yolundaki İdare Mahkemesi kararında hukuka uyarlık bulunmadığı sonucuna varılarak ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararının bozulmasına karar verilmiştir.
 
 …
@@ -30,6 +32,8 @@ Bu nedenle, uyuşmazlık konusu alanda Antalya Batı Çevre Yolu ve ilave imar p
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin ...İdare Mahkemesinin temyize konu ... tarih ve E:...
 
 ## Danıştay 6. D. 2022/7666 E., 2024/1052 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1051625900)
 
 …
 
@@ -49,6 +53,8 @@ Dava konusu işlemlerin yukarıda özetlenen gerekçeyle iptaline ilişkin …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2021/2951 E., 2024/396 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1065046900)
+
 Anılan çevre düzeni planı tadilatının iptali istemiyle açılan davada, Dairelerinin 09/03/2015 tarih ve E:2013/7744 sayılı kararıyla, "Kaçkar Dağları gibi özellikli ve korunması gereken bir alanda yeterli inceleme ve araştırma yapılıp, gerekli plan hükümleri düzenlenerek ve alanın tanımlanması gerekirken alt ölçekli planları yönlendirecek herhangi bir karar içermeden kış sporları alanı gösterimi getirilip, plan notları ile ulaşıma yönelik tesisler ve günübirlik ve/veya konaklama tesisleri planlanmasında şehircilik ilkelerine, planlama esaslarına ve kamu yararına uyarlık bulunmadığı" gerekçesiyle yürütmenin durdurulması isteminin kabulüne karar verildiği, söz konusu karara yapılan itirazın Danıştay İdari Dava Daireleri Kurulunun 15/10/2015 tarih ve YD İtiraz No:2015/1025 sayılı kararıyla reddedildiği, sonrasında Dairelerinin 29/05/2017 tarih ve E:2013/7744 K:2017/4141 sayılı kararı ile iptaline karar verildiği, anılan kararın Danıştay İdari Dava Daireleri Kurulunun 18/12/2019 tarih ve E:2018/1421, K:2019/6617 sayılı kararı ile onandığı, …
 
 …
@@ -56,6 +62,8 @@ Anılan çevre düzeni planı tadilatının iptali istemiyle açılan davada, Da
 Temyize konu Daire kararının diğer kısımlarının ise, Yeşil Yol Projesine, 2B Orman Alanlarına, Kış Sporu ve Kayak Merkezine, Plan paftalarında, "turizm tesis alanı, günü birlik turizm alanı, mesire alanları gibi turizm ve rekreatif amaçlı kullanımların" gösterilmemesine ve Havaalanı hususuna ilişkin kısmı yönünden oyçokluğuyla, kalan kısmının oybirliğiyle ONANMASINA …
 
 ## Danıştay 6. D. 2020/8357 E., 2024/121 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047842300)
 
 …
 
@@ -74,6 +82,8 @@ Temyize konu Daire kararının diğer kısımlarının ise, Yeşil Yol Projesine
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2023/1936 E., 2024/95 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1050105800)
 
 …
 
@@ -95,6 +105,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin ... İda
 
 ## Danıştay İdare Dava Daireleri Kurulu 2023/862 E., 2024/93 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1058887200)
+
 …
 
 … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla …
@@ -106,6 +118,8 @@ Dosyanın ve yerinde yaptırılan keşif ve bilirkişi incelemesi neticesinde d�
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin … İdare Mahkemesinin temyize konu … tarih ve E:…
 
 ## Danıştay 6. D. 2020/11242 E., 2023/10210 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047070100)
 
 …
 
@@ -122,6 +136,8 @@ belirlenmesini zorunlu kılan nedenler olup olmadığının somut bir şekilde o
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin, …. İdare Mahkemesince … tarih ve E:…, K:… sayılı kararının 2577 sayılı Kanunun 49. maddesi uyarınca BOZULMASINA …
 
 ## Danıştay 6. D. 2019/12803 E., 2023/9320 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043560900)
 
 …
 
@@ -146,6 +162,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine yönelik olarak yapılan istin
 
 ## Danıştay 6. D. 2021/1422 E., 2023/9279 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044694500)
+
 …
 
 ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararda; yerinde yaptırılan keşif bilirkişi incelemesi sonrası düzenlenen rapor ile dosyadaki bilgi ve belgelerin birlikte değerlendirilmesinden, planlamaya konu alandaki nüfus için gerekli olan dini tesis alanı ve kapasitesine ilişkin analiz, araştırma ve sonuçların bulunmadığı, alanın içinde nüfus ve yapı yoğunluğu artışının değerlendirilmediği, dava konusu parselin kuzeybatısında 22.000,00m²'lik cami alanı üzerinde bulunan caminin giriş kapısının, dava konusu taşınmaza 270 metre mesafede bulunduğu ve yaklaşık 50.000,00 kişilik bir nüfusun ibadet ihtiyacını karşılayacak nitelikte olduğu, dava konusu plan değişikliği ile öngörülen 380 kişi/ha nüfus yoğunluğu ve Mekansal Planlar Yapım Yönetmeliğinin 12.
@@ -165,6 +183,8 @@ Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile an�
 
 ## Danıştay 6. D. 2020/5905 E., 2023/8053 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1045874200)
+
 Dava konusu alanların öncesinde Serik Belediye Başkanlığı'na tahsis edildiği ancak süresi içinde tahsise yönelik iş ve işlemler gerçekleştirilmeyerek uyuşmazlık konusu alanda kaçak yapılaşma başladığından tahsis işleminin iptal edildiği, alandan halkın maksimum yararlanmasına yönelik plan değişikliği yapıldığı, günübirlik alan kullanımı yanında turizm tesis alanı olarak planlanmasında kamu yararı bulunduğu, bu alanın turizm sektörü adına Belek Turizm Merkezinin marka değerine katkı sağlayacağı ve turizm faaliyetlerinin üstün kamu yararı taşıdığı, alanda bulunan fıstık çamı ağaçlarının korunmasına yönelik plan hükümleri getirildiği, taraflarınca halkın faydalanmasına açık, girişi ücretsiz olan halk plajının hizmete açıldığı, yine alanın doğusunda Kadriye Halk Plajı ve Mesire Alanın hizmete açıldığı, Serik ilçesinde yaşayanların bu alanlardan yararlandığı, oluşturulan turizm tesis alanı için mevzuata uygun olarak yapılaşma koşulları getirildiği, Tarım ve Orman Bakanlığı'nın dava konusu plan değişikliğine ilişkin askı süresi içinde itirazı bulunmadığı savunulmaktadır.
 
 …
@@ -177,6 +197,8 @@ Ayrıca Kültür ve Turizm Bakanlığı Plan İnceleme Kurulunun … tarihli, �
 Dava konusu Kültür ve Turizm Bakanlığı Plan İnceleme Kurulunun … tarihli, … sayılı kararı doğrultusunda Kültür ve Turizm Bakanlığı tarafından 28.01.2020 tarihinde onaylanan 1/100.000 ölçekli Antalya-Isparta-Burdur Planlama Bölgesi Çevre Düzeni Planı değişikliğinin İPTALİNE …
 
 ## Danıştay 6. D. 2019/16542 E., 2023/6752 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008746800)
 
 Davalı … Büyükşehir Belediye Başkanlığı tarafından: Davacı mesek odasının davayı açmakta meşru ve güncel bir menfaati bulunmadığından davanın ehliyet yönünden reddi gerektiği, 2577 sayılı İdari Yargılama Usulü Kanununa aykırı olarak yapılan keşif ve bilirkişi incelemesine, davacıyı temsilen teknik personel …'ın ve Ankara Şubesi Sekreteri …'ın katıldığı, bu nedenle keşfin yenilenmesi gerektiği, dava konusu parselde mevcutta yer alan binanın TRT stüdyosu olarak kullanıldığı, davacı TMMOB Mimarlar Odası tarafından söz konusu binanın korunması gerekli kültür varlığı olarak tescilinin sağlanması istemiyle Kültür ve Turizm Bakanlığı Ankara 1 nolu Kültür Varlıklarını Koruma Bölge Kurulu Müdürlüğüne başvuruda bulunulduğu, ancak kurulun … tarih ve … sayılı kararı ile yapının korunacak eser olarak tesciline gerek olmadığı kararı verildiği, müdahiller tarafından yapılan plan değişikliği teklifinin Ankara Büyükşehir Belediye Meclisinin … tarih ve …
 
@@ -192,6 +214,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2019/21470 E., 2023/6031 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1005591700)
+
 …
 
 … İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararda; mahallinde yaptırılan keşif ve bilirkişi incelemesi sonucunda hazırlanan bilirkişi raporundaki tespitler ile dava dosyasında yer alan diğer tüm bilgi ve belgelerin birlikte değerlendirilmesinden, planlama alanının ortasında, kuzeyinde hazineye ait ... ada, ... parsel ile şahıslara ait ... ada ... parsel, batısında hazineye ait ... ada, ... parsel sayılı taşınmazların bulunduğu, önceki imar planlarında ''rekreaktif alan'' kullanımında kalmakta iken dava konusu imar planlarında ''belediye hizmet alanı'' olarak planlanan tescil harici alanda hangi belediye hizmetlerinin yer alacağının belirsiz bırakıldığı, bu alanların kuzey tarafında da aynı şekilde belirsiz bırakılan iki belediye hizmet alanının daha bulunduğu, söz konusu fonksiyon altında hangi hizmetlerin yer alacağının belirtilmemesinin şehircilik ilkelerine, planlama esaslarına ve imar mevzuatına aykırı olduğu sonucuna ulaşıldığından, dava konusu 1/1000 ölçekli uygulama imar planı ile 1/5000 ölçekli nazım imar planının bu alana ilişkin kısmının iptaline, planlama alanın kuzeyinde, ... ilçesi, ...
@@ -206,6 +230,8 @@ Bu itibarla, söz konusu alanın içeriğinin 1/5000 ölçekli nazım imar plan�
 Davalı idare tarafından; dava konusu 1/5000 ölçekli nazım imar planında planlama alanının ortasında ''belediye hizmet alanı'' olarak planlanan tescil harici taşınmaza ilişkin kısım yönünden iptaline dair İdare Mahkemesi kararına karşı yapılan istinaf başvurusunun reddine ilişkin bölüm hakkındaki temyiz isteminin kabulüne …
 
 ## Danıştay 6. D. 2022/6595 E., 2023/3632 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/976186300)
 
 Bursa ili, Osmangazi İlçesi, … Mahallesi, … ada, … parsel, … ada, … parsel, … ada, … ve … parsel, … ada, … parsel sayılı taşınmazların Bursa Büyükşehir Belediye Meclisinin … tarih ve … sayılı kararıyla "Merkezi İş Alanı" olarak belirlenmesine ilişkin 1/25.000 ve 1/5000 ölçekli nazım imar planı değişiklikleri, 1/1000 ölçekli uygulama imar planı değişikliği ile anılan planlara yapılan itirazın zımnen reddine ilişkin işlemin iptali istemiyle açılan davada, Danıştay Altıncı Dairesinin 19.11.2018 tarih ve E:2016/7961, K:2018/9361 sayılı bozma kararına uyularak dava konusu işlemlerin iptali yolunda … İdare Mahkemesince verilen … tarih ve E:… , K:… sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
 

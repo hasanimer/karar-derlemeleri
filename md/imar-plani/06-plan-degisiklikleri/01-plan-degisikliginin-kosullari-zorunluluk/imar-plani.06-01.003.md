@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 13. D. 2022/3204 E., 2024/2048 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1106412800)
+
 Maliki olduğu taşınmazın KAKS (emsal) aynı kalmak şartıyla TAKS 0,375 yapılaşma şartının kaldırılmasına yönelik 1/1000 ölçekli plan değişikliği için ... Belediye Başkanlığı’na başvurulduğu, plan değişikliği talebi ile ekindeki plan tadilatı dosyasının Belediye Meclisi kararları ile uygun görülerek onaylandığı, ...
 Belediyesi’nce İmar Planı Değişikliğine Dair Değer Artış Payı Hakkında Yönetmelik (Yönetmelik) hükümleri gereği değer artış payı alınacağının bildirildiği, arsanın değer artış payının hesaplanması için 29/03/2022 tarihli davalı idare yazısına istinaden hesaplama yapıldığı, söz konusu Yönetmeliğin 4. maddesinin birinci fıkrasının (ç) bendi gereği değer artış payının Sermaye Piyasası Kurulu (SPK)’nun yayınladığı tarifeye göre 2 değerleme uzmanı için değerleme ücretinin 2.976,00-TL olarak belirlenmesi gerekirken Genelgeye göre 17.558,40-TL olarak belirlendiği, Yönetmelik hükümleri değiştirilmeksizin Belediye Başkanlıklarına gönderilen davaya konu Genelge ile TDUB ile yapılan toplantı ve görüşmeleri gerekçe göstererek SPK tarifesindeki KDV dahil ücretin 5 katı+%18 artırılarak yaklaşık 6 kat değer artış payından kaynaklı değerleme işlemlerinin Genelgeye göre yapılacağının bildirildiği, Bakanlığa bağlı Mekansal Planlama Genel Müdürlüğü ile TDUB’nin üst norm olan Yönetmeliğe aykırı ve/veya Yönetmelikte belirlenen üst sınırı aşacak şekilde ücret belirleme yetkisinin ve bu yönde bir talimat verme yetkisinin bulunmadığı, işlemde kamu yararı ve amaç yönünden de hukuka aykırılık bulunduğu,
 Yönetmelikte atıf yapılan ve 29/03/2022 tarihine kadar serbest piyasa koşullarına göre uygulanmakta olan ücretlerin 5 kat + KDV oranında fahiş miktarlarda artırılmasının arsa sahibini, müteahhiti ve en önemlisi de bu arsada yapılacak binadan barınma amaçlı olarak konut alacak kişilere yansıyacak olan maliyetler nedeniyle sade vatandaşı büyük külfet altına soktuğu, kamu otoritesinden dolayı bürokratik işlemlerin sonuçlanması için bu ücretin yatırılmasının şart olduğu, pratikte Yönetmeliğe uygun olarak yayınlanan tarifedeki ücretten kaynaklı bir sorun olmadığı, SPK tarafından yayımlanan asgari ücret tarifesine göre birçoğu ...
@@ -39,6 +41,8 @@ belirlenen ücretin bilirkişi ücret tarifesinin de 5 katından fazla olduğu, 
 Ek Madde 8"de, "(Ek:14/2/2020-7221/12 md.) Plan değişiklikleri, plan ana kararlarını, sürekliliğini, bütünlüğünü sosyal ve teknik altyapı dengesini bozmayacak şekilde ve teknik gerekçeleri sağlamak şartıyla yerleşmenin özelliğine uygun olarak yapılır. Plan değişikliği tekliflerinde ihtiyaç analizini içeren sosyal ve teknik altyapı etki değerlendirme raporu hazırlanarak planı onaylayacak idareye sunulur. ... Taşınmaz maliklerinin tamamının talebi üzerine ada bazında yapılacak imar planı değişikliği sonucunda değerinde artış olan arsanın artan değerinin tamamı değer artış payı olarak alınır. Değer artış payı bedelinin tespitinde 2942 sayılı Kanun'un 11. maddesinde belirtilen bedel tespit esasları gözetilir.
 
 ## Danıştay 6. D. 2021/4593 E., 2024/1954 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1063017000)
 
 Dava, Isparta İli, Merkez, … Köyü, … parsel sayılı taşınmazın "spor tesis alanı" olarak belirlenmesine ilişkin Isparta İl Genel Meclisinin … tarihli, … sayılı kararıyla onaylanan 1/5000 ölçekli nazım imar planı ve 1/1000 ölçekli uygulama imar planı değişikliğine yapılan itirazın reddi yönündeki … tarihli, … sayılı il genel meclisi kararının iptali istemiyle açılmıştır.
 
@@ -60,6 +64,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin …
 
 ## Danıştay 6. D. 2023/7317 E., 2024/1490 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1053834100)
+
 Ankara ili, Gölbaşı ilçesi, ... Mahallesi, ... ada, ... sayılı parselin bir kısmına yönelik 1/25000 ölçekli nazım imar plan değişikliği, 1/5000 ölçekli nazım imar planı ve 1/1000 ölçekli uygulama imar planının iptali istenilmiştir.
 
 …
@@ -79,6 +85,8 @@ Bu durumda, dava konusu parsele yönelik 1/25000 ölçekli nazım imar planı de
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…
 
 ## Danıştay İdare Dava Daireleri Kurulu 2024/381 E., 2024/1066 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1136900300)
 
 …
 
@@ -102,6 +110,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Danışt
 
 ## Danıştay 6. D. 2023/2758 E., 2024/840 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1054942100)
+
 Ankara İli, Çankaya İlçesi, … (…) Mahallesi, … ada, … parsel sayılı taşınmaza yönelik 1 numaralı Cumhurbaşkanlığı Kararnamesi hükümleri uyarınca 06.12.2019 tarihli, 288571 sayılı Bakanlık işlemiyle re'sen onaylanan 1/25000 ölçekli nazım imar planı, 1/5000 ölçekli nazım imar planı ve 1/1000 ölçekli uygulama imar planı değişikliğinin iptali istenilmiştir.
 
 …
@@ -117,6 +127,8 @@ düzenlemesi yer almakta iken 14/2/2020 tarih ve 7221 sayılı Yasanın 12.madde
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun gerekçeli reddi yolundaki temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…
 
 ## Danıştay İdare Dava Daireleri Kurulu 2023/1936 E., 2024/95 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1050105800)
 
 İzmir ili, Karşıyaka ilçesi, ... Mahallesi, ... ada ... parsel sayılı taşınmaza yönelik imar planı değişikliği yapılarak, anılan taşınmazın "ibadet yeri tercihli konut alanı" olarak planlanması istemiyle yapılan başvurunun reddine ilişkin Karşıyaka Belediye Meclisinin ... tarih ve ... sayılı kararının iptali istenilmiştir.
 
@@ -140,6 +152,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin ... İda
 
 ## Danıştay 6. D. 2023/885 E., 2023/10155 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047992900)
+
 Davacı, dava konusu imar planları ile uyuşmazlık konusu parsele getirilen kullanım kararının … sayılı parsel ile birlikte ele alınarak değerlendirilmesi gerektiğini, her iki parsele yönelik olarak yapılan plan değişiklikleri sonucunda parçacı müdahalelerle üst ölçekli plan kararlarına aykırı, plan bütünlüğünü bozucu kullanım kararları geliştirildiğini, dava konusu parselde "taşıt yolu" kullanım kararı geliştirilmesinde kamu yararı bulunmadığı, şehircilik ilkelerine, planlama esaslarına ve kamu yararına aykırı olan işlemin iptaline karar verilmesi gerektiğini ileri sürmektedir.
 
 …
@@ -149,6 +163,8 @@ Davacı, dava konusu imar planları ile uyuşmazlık konusu parsele getirilen ku
 Dava konusu planda, 1/25.000 Ölçekli Başkent Ankara Nazım İmar Planı Uygulamaya yönelik Çerçeve Plan Koşullarının “Eşik Sentezi” başlıklı 6.1 sayılı maddesinde belirtilen ve Eşik Sentezinin 1/5.000 ölçekli nazım imar planı yapımı aşamasında kentsel ve çevresel tüm tehlike ve riskleri içeren ve kentsel gelişme eğilim ve öncelikleriyle çakıştıran biçimde yapılmasına yönelik amir hükme uyulmamış olmasının eksiklik olduğu, yine Mekânsal Plan Yapım Yönetmeliğinin 26.maddesinin 7.fıkrasında belirtilen kentsel teknik altyapı etki değerlendirmesine ilişkin bir analizin yapılmadığı ve rapor üretilmediği, …
 
 ## Danıştay 6. D. 2020/293 E., 2023/9890 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047164100)
 
 Adana İli, Çukurova İlçesi, … Mahallesi, … ada, … parsel sayılı taşınmaza ilişkin Çukurova Belediye Meclisinin … tarih ve … sayılı kararıyla kabul edilen 1/1000 ölçekli uygulama imar planı değişikliği ile Adana Büyükşehir Belediye Meclisinin … tarihli … sayılı ve … tarihli … sayılı kararları ile onaylanan 1/5000 ölçekli nazım imar planı değişikliğinin iptali istenilmiştir.
 
@@ -171,6 +187,8 @@ Bu durumda, uyuşmazlık konusu … ada, … parsel sayılı taşınmaza ilişki
 Davanın yukarıda özetlenen gerekçeyle kısmen derdestlik nedeniyle reddine kısmen reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2022/7313 E., 2023/8575 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1046495900)
 
 Trabzon ili, Ortahisar ilçesi, … mahallesi, … ada, … parsel sayılı taşınmazın bulunduğu alanda, imar planı değişikliği (ölçek belirtilmeksizin) yapılmasına ilişkin mülga Trabzon Belediye Meclisinin … tarih ve …sayılı kararı ile … tarih ve …sayılı kararının iptali istenilmiştir.
 
@@ -196,6 +214,8 @@ Davacıların temyiz isteminin Trabzon Belediye Meclisinin … tarih ve … say�
 
 ## Danıştay 6. D. 2022/2446 E., 2023/8464 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044711200)
+
 Dava konusu imar planı değişikliklerine yaptıkları itirazların tam olarak karşılanmadığı, imar planı değişiklikleri ile planlanan ''sağlık tesis alanı'' ve ''rekreasyon alanının'' kaldırılan alanlara eşdeğer nitelikte olmadığı, önceki planlarda yer alan park alanlarının küçültüldüğü ve bu alanlarının bir kısmının kültürel tesis alanı, sağlık tesis alanı ve teknik altyapı alanı olarak planlandığı, tüm bu işlemlerin Mekansal Planlar Yapım Yönetmeliği'nin 26. maddesine aykırı olduğu, plan değişikliği ile önerilen gelişme alanlarının getireceği nüfus ve taşıt yoğunluğunun göz önünde bulundurularak ulaşım kademelenmesi yapılması ve hazırlanan her ölçekteki imar planı veya değişikliklerinin ulaşım master planının öngördüğü ulaşım sistemine entegre olacak şekilde düzenlenmesi gerektiği, dava konusu imar planı değişiklikleriyle önceki planda planlama alanının güneyinde bulunan belediye hizmet alanı (sosyal tesis alanı) ile lise alanı ve rekreasyon alanı ile lise alanı arasında planlanan 7 metre enkesitli yolların kaldırıldığı, alan içerisinde kuzey - güney istikametindeki 15 metre enkesitli yolun genişliğinin ise 12 metreye düşürüldüğü, bu yolun alanda önerilen gelişme konut alanlarının
 getireceği nüfus yoğunluğunu karşılayabilecek kapasitede olmadığı, dava konusu imar planı değişikliklerinin plan ana kararlarını, sürekliliğini, bütünlüğünü, sosyal ve teknik altyapı dengesini, altyapı ve ulaşım sistemini bozacak nitelikte, kamu yararı gözetilmeden, teknik ve nesnel gerekçelere dayandırılmadan, sadece mülkiyet durumu gözetilerek, alanda nüfus ve yapı yoğunluğunu artıracak şekilde yapıldığı ve şehircilik ilkelerine, planlama esaslarına, kamu yararına ve mevzuat hükümlerine uygun olmadığından iptaline karar verilmesi istenilmektedir.
 
@@ -210,6 +230,8 @@ Bilirkişi raporunda; '' - Sağlık tesisine burada gereksinim olmadığından h
 \- Rekreasyon alanının kaldırılması, yüzölçümünün büyük oranda azaltılarak kentsel gelişme alanı ve bu kapsamda konut alanı olarak planlanması için bir plan değişikliği yapılması yönünde ise hiçbir zorunluluk bulunmamaktadır.'' tespitlerine yer verilmiştir.
 
 ## Danıştay 6. D. 2020/5905 E., 2023/8053 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1045874200)
 
 Dava konusu alanların öncesinde Serik Belediye Başkanlığı'na tahsis edildiği ancak süresi içinde tahsise yönelik iş ve işlemler gerçekleştirilmeyerek uyuşmazlık konusu alanda kaçak yapılaşma başladığından tahsis işleminin iptal edildiği, alandan halkın maksimum yararlanmasına yönelik plan değişikliği yapıldığı, günübirlik alan kullanımı yanında turizm tesis alanı olarak planlanmasında kamu yararı bulunduğu, bu alanın turizm sektörü adına Belek Turizm Merkezinin marka değerine katkı sağlayacağı ve turizm faaliyetlerinin üstün kamu yararı taşıdığı, alanda bulunan fıstık çamı ağaçlarının korunmasına yönelik plan hükümleri getirildiği, taraflarınca halkın faydalanmasına açık, girişi ücretsiz olan halk plajının hizmete açıldığı, yine alanın doğusunda Kadriye Halk Plajı ve Mesire Alanın hizmete açıldığı, Serik ilçesinde yaşayanların bu alanlardan yararlandığı, oluşturulan turizm tesis alanı için mevzuata uygun olarak yapılaşma koşulları getirildiği, Tarım ve Orman Bakanlığı'nın dava konusu plan değişikliğine ilişkin askı süresi içinde itirazı bulunmadığı savunulmaktadır.
 

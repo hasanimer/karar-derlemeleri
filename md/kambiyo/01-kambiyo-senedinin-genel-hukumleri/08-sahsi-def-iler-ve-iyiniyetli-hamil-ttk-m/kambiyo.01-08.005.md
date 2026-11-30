@@ -187,6 +187,8 @@ Ayrıca davalı vekilinin yargılama giderleri ve vekâlet ücretine yönelik is
 
 ## İstanbul BAM 16. HD 2026/695 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208529300)
+
 Davalı ... vekili cevap dilekçesinde özetle; Müvekkili firma ile ... arasındaki dosyada mübrez faturada detayları yazdığı üzere poşet ve koli ticareti gerçekleştiğini, karşılığında keşidecisinin davacı ... ... olan 20/06/2020 Vade Tarihli ve 350.000,00 TL Bedelli çekin müvekkiline verildiğini, müvekkilinin çekin son yetkili hamili olduğunu, çekin vadesi geldiğinde bankaya ibraz edildiğinde "Küçükçekmece Cumhuriyet Savcılığı Hazırlık Bürosu 2020/23589 CBS Soruşturma dosyası tarafından ÇEK ASLI İSTENDİĞİNDEN" gerekçesi ile çekin işleme alınmadığını ve el konulduğunu, Müvekkilinin yasal alacağının tahsilinin engellenmesi üzerine ilgili bankadan çek suretinin alındığını ve Bakırköy 7.Asliye Ticaret Mahkemesinin 2020/159 D.İş sayılı dosyası ile İhtiyati Haciz talebinde bulunulduğunu, Bakırköy 16.
 
 …

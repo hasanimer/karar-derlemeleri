@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2021/2650 E., 2023/2436 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/992779100)
+
 İstanbul İli, Sarıyer İlçesi, ... Mahallesi, ... pafta, ... ada, ... parsel sayılı taşınmaz üzerinde bulunan binada izinsiz imalat yapıldığından bahisle, ruhsata bağlanamayacağı anlaşılan binanın tamamının 2960 sayılı Boğaziçi Kanunu'nun 13/b maddesi uyarınca yıkımına ilişkin İstanbul Büyükşehir Belediye Encümeni'nin … tarihli ve …-… sayılı kararının iptali talep edilmiştir.
 
 …
@@ -44,6 +46,8 @@ Yukarıda özetlenen gerekçeyle davanın reddine ilişkin ... İdare Mahkemesi'
 …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2022/3286 E., 2023/1290 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/997452400)
 
 İstanbul ili, Beşiktaş ilçesi, … Mahallesi, …Caddesi, … pafta, … ada, … parsel sayılı taşınmaz üzerinde bulunan Akmerkez Alışveriş Merkezinin projeye aykırı kısımların 3194 sayılı İmar Kanunu'nun 32. maddesi uyarınca yıkımına ilişkin Beşiktaş Belediye Encümeninin … tarih ve … sayılı kararı uyarınca 17/01/2018 tarihinde yıkım yapılacağının bildirilmesine ve projeye aykırı kısımların eşyadan tahliye edilmesinin istenilmesine ilişkin … tarih ve … sayılı Beşiktaş Belediye Başkanlığı işleminin iptali istenilmiştir.
 
@@ -69,6 +73,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin İdare M
 
 ## Danıştay 6. D. 2020/322 E., 2022/9271 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859104900)
+
 Antalya İli, Kepez İlçesi, … Mahallesi, … ada, … parselde bulunan taşınmazda ruhsata aykırı imalat yapıldığından bahisle, 3194 sayılı İmar Kanununun 32. maddesi uyarınca yıkımına ve 42. maddesi uyarınca davacıya 134.106,83-TL idari para cezası verilmesine ilişkin Kepez Belediyesi Encümeninin … tarih ve … nolu kararının iptali istenilmiştir.
 
 …
@@ -91,6 +97,8 @@ Davanın yukarıda özetlenen gerekçeyle karar verilmesine yer olmadığına il
 
 ## Danıştay 6. D. 2022/4100 E., 2022/7824 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/911305600)
+
 Sakarya İli, Ferizli İlçesi, … Mahallesi, … pafta, … parsel sayılı taşınmaz üzerinde ruhsatsız yapı inşa edildiğinden bahisle 3194 sayılı İmar Kanununun 42. maddesi uyarınca davacıya 3.638,86-TL para cezası verilmesine ve anılan yapının aynı Kanununun 32. maddesi gereğince bir ay içerisinde yıkılmasına ilişkin … günlü, … sayılı Ferizli Belediye Encümeni kararının iptali istenilmiştir.
 
 …
@@ -111,6 +119,8 @@ Belediye Encümeni kararının onanarak kesinleşen yıkıma ve para cezasına i
 
 ## Danıştay 6. D. 2022/2390 E., 2022/6754 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/790039300)
+
 …
 
 … İdare Mahkemesince verilen … tarih ve E:… , K:… sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
@@ -127,6 +137,8 @@ Açıklanan nedenlerle; … İdare Mahkemesince verilen … tarih ve E:… , K:�
 
 ## Danıştay 6. D. 2021/6442 E., 2022/6619 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/787797700)
+
 Ankara İli, Çankaya İlçesi, ...Mahallesi, ...ada, ...parsel sayılı taşınmazda ruhsat ve eki mimari projesine aykırı ilaveler yapıldığından bahisle, 3194 sayılı İmar Kanununun 32. maddesi uyarınca yıkımına ve yıkım tarihinden bir gün önce yapının elektrik ve suyunun kesilmesine ilişkin 30/04/2015 tarih ve 2902.13 sayılı ve aynı Kanunun 42. maddesi uyarınca para cezası verilmesine ilişkin ...tarih ve ...sayılı Çankaya Belediye Encümeni kararlarının iptali istemiyle açılan davada, dava konusu işlemin yıkıma ilişkin kısmı yönünden davanın reddi, para cezasına ilişkin kısmı yönünden iptali yolundaki İdare Mahkemesi kararının Danıştay Altıncı Dairesinin 11/03/2020 tarih ve E:2019/4584, K:2020/3579 sayılı kararı ile para cezası verilmesine ilişkin Encümen kararına yönelik kısmının değişik gerekçe ile onanması, yıkıma ilişkin Encümen kararının bina sağ yan cephe parsel sınırına yapılan bahçe duvarının üzerine 2,20 m yüksekliğinde demir parmaklık yapılmasına, bina arka cephe parsel sınırına sağ köşede 4,65 m, sol köşede 2,40 m yüksekliğinde 28,50 m uzunluğunda duvar+demir parmaklık yapılmasına ilişkin kısmının onanması, yıkıma ilişkin Encümen kararının bina sağ yan cephe parsel sınırına
 22,00 m uzunluğunda 2,45 m yüksekliğinde bahçe duvarı yapılması imalatına ilişkin kısmının bozulması üzerine, bozma kararına uyularak dava konusu işlemin iptali yolunda .... İdare Mahkemesince verilen ...tarih ve E:..., K:...sayılı kararın, taraflarca usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
 
@@ -142,6 +154,8 @@ Davalı idarenin temyiz isteminin reddi ile temyize konu .... İdare Mahkemesinc
 
 ## Danıştay 6. D. 2020/8453 E., 2022/6317 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/789882300)
+
 Ankara İli, Çankaya İlçesi, … Mahallesi, …ada, …parsel sayılı taşınmazdaki yapıların, ruhsat ve eki mimari projesine aykırı olarak inşa edildiğinden bahisle, söz konusu imalatların, 3194 sayılı İmar Kanunu'nun 32. maddesi uyarınca en geç bir ay içerisinde mevzuata uygun hale getirilmesine, aksi takdirde yıkımına ve aynı Kanun'un 42. maddesi uyarınca davacı şirkete 5.259.310,31-TL para cezası verilmesine ilişkin Ankara Büyükşehir Belediye Encümeninin …tarih ve …sayılı kararının iptali istenilmiştir.
 
 …
@@ -155,6 +169,8 @@ Bu durumda; yıkıma konu ofislerin, dava devam ederken kaldırıldığı ve ala
 …İdare Mahkemesinin …tarih ve E:…, K:…sayılı kararının; fazladan oluşturulan 2564 m² lik tesisat kat alanının, A ve B blok çatılarına, fazladan ayrılan 293 adet otopark yeri nedeniyle emsal harici yapılan 2.707,32 m2 alanın, 3. bodrum katta A-Y4 aksları ile 11-16 aksları arasında yapılan 750,41 m²’lik sığınak alanının yıkımına ilişkin kısmının ONANMASINA …
 
 ## Danıştay 6. D. 2021/4747 E., 2022/3798 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/771512900)
 
 İstanbul İli, Beşiktaş İlçesi, ... Mahallesi, ... Caddesi, ... pafta, ... ada, ... parsel sayılı taşınmaz üzerinde bulunan binada ruhsat ve eki projesinde demontabl malzeme ile gösterilen zemin teraslarının, 05/07/2017 tarihli yapı tatil tutanağında belirtilen işletmeler tarafından yan bölmeler yapılması ve koridor geçişlerinin kapatılması suretiyle "özel kullanım alanı" haline getirildiğinden bahisle, tespite konu bağımsız bölümlerin 2960 sayılı Boğaziçi Kanunu'nun 13. maddesi uyarınca projesine uygun hale getirilmesine ve yıkımına ilişkin Beşiktaş Belediye Encümeninin ... tarih ve .. sayılı kararı uyarınca, tespite konu binanın 17/02/2018 tarihinde saat 06.00'da yıkılacağının ve projeye aykırı kısımların nüfus ve eşyadan tahliye edilerek gerekli tedbirlerin alınması gerektiğinin bildirilmesine ilişkin Beşiktaş Belediye Başkanlığı İmar ve Şehircilik Müdürlüğünün ... tarih ve ... sayılı işleminin iptali istenilmiştir.
 
@@ -179,6 +195,8 @@ Bu durumda; yıkım tarihinin ve taşınmazın yıkım tarihinde nüfus ve eşya
 Dava konusu işlemin iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kararda belirtilen gerekçe ile reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:...
 
 ## Danıştay 6. D. 2020/5783 E., 2022/2351 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/764780500)
 
 Ankara İli, Çankaya İlçesi (… Mahallesi, dava konusu işlemin tesis edildiği tarihte Yenimahalle İlçesine bağlı olmakla birlikte; 06/12/2012 tarih ve 28489 sayılı Resmi Gazete'de yayımlanan 6360 sayılı Kanun'un ilk mahalli idareler genel seçiminin yapıldığı 30/03/2014 tarihinde yürürlüğe giren 2. maddesinin 42. fıkrası uyarınca, … Mahallesinin çevre yolu içinde kalan kısımları, Çankaya İlçesine bağlanmıştır.) … Mahallesi, … ada, … parsel sayılı taşınmazın "park alanı" içinde kalan kısmında bulunan mevcut yapıların ruhsatsız olduğunun tespiti ile söz konusu yapıların yıkılmaması veya ıslah edilmemesi halinde 3194 sayılı İmar Kanunu'nun 32. ve 42. maddelerine göre yasal işlem uygulanacağına ilişkin … tarihli, … sayılı tutanağın iptali istenilmiştir.
 
@@ -207,6 +225,8 @@ Uyuşmazlıkta; davalı idare elemanlarınca düzenlenen 22/06/2012 tarihli, 238
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin temyize konu …. İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2021/1732 E., 2022/1404 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/754062700)
 
 Aydın İli, Didim İlçesi, … Mahallesi, …. Sokak, … sayılı parselde bulunan taşınmaza ilişkin düzenlenen yapı ruhsatlarının … Belediye Başkanlığının … tarih ve … sayılı işlemi ile iptal edilerek … günlü yapı tatil zaptı ile inşaat mühürlenmesine rağmen, … ve … tarihlerinde yapılan kontrollerde mührün fekkedilerek inşai faaliyetlere devam edildiğinin tespit edildiğinden bahisle tekerrür hükmü uygulanmak suretiyle 3194 sayılı İmar Kanununun 42. maddesinin ikinci fıkrası uyarınca toplam 148.755,86-TL idari para cezası verilmesine dair 31/03/2016 tarih ve 403 sayılı … Belediye Encümeni kararının iptali istemiyle açılan davada; davanın 3194 sayılı Kanunun 42. maddesinin ikinci fıkrası uyarınca belirlenen temel para cezası ile C/5 ve 9 alt bentleri uyarınca artırım uygulanmasına ilişkin kısmının reddi, C/8 altbendi uyarınca artırım uygulanmasına ilişkin kısmının ise iptali yolundaki …. İdare Mahkemesinin … tarih ve E:.., K:… sayılı kararına karşı davacılar tarafından yapılan istinaf başvurusunun reddine dair … Bölge İdare Mahkemesi ….
 İdari Dava Dairesince verilen … tarih ve E:…, K:… sayılı kararın, Danıştay Altıncı Dairesinin 25/06/2019 tarih ve E:2019/13376, K:2019/6368 sayılı kararıyla, kararın, davacılardan …, … ve … ilişkin kısmı ile 3194 sayılı Kanunun 42. maddesinin ikinci fıkrası uyarınca belirlenen temel para cezası ve C/5 ve 9 alt bentleri uyarınca artırım uygulanmasına ilişkin kısmının onanması, idari para cezasına 3194 sayılı Kanunun 42. maddesinin altıncı fıkrası uyarınca tekerrür uygulanmasına ilişkin kısmı ile davacılardan … İnşaat Turizm Elektrik Tarım San. ve Tic.

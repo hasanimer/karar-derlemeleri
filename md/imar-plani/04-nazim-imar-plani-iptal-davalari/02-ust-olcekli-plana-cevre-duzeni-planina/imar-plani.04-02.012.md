@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2018/9227 E., 2022/9230 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858910300)
+
 Hazırlanma ve amacı açısından hukuk dışı ve aynı konuda karar verilmiş yargı kararlarına rağmen düzenlendiği için yok hükmünde olan, kararları ve plan açıklama raporuyla ekolojik açıdan ciddi sakıncalar taşıyan, hukuka, şehircilik ve planlama ilkelerine ve kamu yararına açıkça aykırı olan dava konusu Edirne ili, Uzunköprü ilçesinde Uzunköprü Karma Organize Sanayi Bölgesi planlanmasına yönelik Çevre ve Şehircilik Bakanlığınca 27.07.2018 tarihinde onaylanan 1/100.000 ölçekli Trakya Alt Bölgesi Ergene Havzası Çevre Düzeni Planı ile 1/25.000 ölçekli Edirne İl Çevre Düzeni Planı ve plan hükümlerinde yapılan değişiklikler ile anılan plan değişikliklerine 3.09.2018 tarihli dilekçe ile yapılan itirazın iptali gerektiği ileri sürülmüştür.
 
 …
@@ -41,6 +43,8 @@ uygun olarak düzenlendiği gerekçesine yer verilmiştir. Anılan kararın bak�
 Dava konusu Edirne ili, Uzunköprü ilçesinde Uzunköprü Karma Organize Sanayi Bölgesi planlanmasına yönelik Çevre ve Şehircilik Bakanlığınca 27.07.2018 tarihinde onaylanan 1/100.000 ölçekli Trakya Alt Bölgesi Ergene Havzası Çevre Düzeni Planı ile 1/25.000 ölçekli Edirne İl Çevre Düzeni Planı ve plan hükümlerinde yapılan değişiklikler ile davacının anılan plan değişikliklerine 3.09.2018 tarihli dilekçe ile yaptığı itirazın zımnen reddine ilişkin işlemin İPTALİNE …
 
 ## Danıştay 6. D. 2022/1312 E., 2022/9222 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/881121300)
 
 Ankara ili, Etimesgut ilçesi, ... Mahallesi, 1/25.000 ölçekli nazım imar planı değişikliği teklifinin onaylanmasına ilişkin Ankara Büyükşehir Belediye Meclisinin ... tarih ve ... sayılı sayılı kararının iptali istenilmiştir.
 
@@ -65,6 +69,8 @@ Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile an�
 
 ## Danıştay 6. D. 2021/7561 E., 2022/8840 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/896484100)
+
 Uyuşmazlığın niteliği gereği, taraf iddiaları hukuki değerlendirme bölümünde belirtilmiştir.
 
 …
@@ -80,6 +86,8 @@ Uyuşmazlığın niteliği gereği, taraf savunmaları hukuki değerlendirme bö
 Adıyaman-Şanlıurfa-Diyarbakır Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planının Konuklu beldesi hariç dava konusu gelişme alanlarına ilişkin kısmı (İtiraz-19) yönünden İPTALİNE …
 
 ## Danıştay 6. D. 2019/16837 E., 2022/8321 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/857542100)
 
 Sakarya ili, Taraklı ilçesi, … mevki, … pafta, … ve … parsel sayılı taşınmazları kapsayan alanda Sakarya Büyükşehir Belediye Meclisi'nin … tarih ve … sayılı kararı ile kabul edilen Taraklı İlçe Merkezi 1/5000 ölçekli Revizyon Nazım İmar Planının iptali istenilmiştir.
 
@@ -108,6 +116,8 @@ Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile an�
 
 ## Danıştay 6. D. 2022/5226 E., 2022/8189 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/855461700)
+
 İzmir İli, Karabağlar İlçesi, …Mahallesi, …ada, …parsel sayılı taşınmaz üzerinde Toplu Konut İdaresi tarafından yapılması planlanan "816 Konut, 2 adet Ticaret Merkezi ve 1 adet Cami inşaatları ile Alt Yapı ve Çevre Düzenlemesi Projesi' ile ilgili İzmir Valiliği Çevre ve Şehircilik İl Müdürlüğü tarafından verilen … tarih ve E.… sayılı "Çevresel Etki Değerlendirmesi Gerekli Değildir' kararının iptali istenilmiştir.
 
 …
@@ -128,6 +138,8 @@ Bu nedenle, "Toplu Konut Projesine esas alınan uygulama imar planı ile vaziyet
 Dava konusu işlemin iptali yolundaki … İdare Mahkemesinin … tarih ve E:…, K:… sayılı temyize konu kararının yukarıda belirtilen gerekçe ile ONANMASINA …
 
 ## Danıştay 6. D. 2019/2182 E., 2022/8076 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/857292400)
 
 Gaziantep ili, Şehitkamil ilçesi, … Mahallesi, …, …, …, … uygulama imar paftalarını kapsayan alana yönelik yapılan 1/1000 ölçekli uygulama imar planı değişikliğinin itirazlar üzerine yeniden onaylanmasına ilişkin Şehitkamil Belediye Meclisinin … tarihli, … sayılı Gaziantep Büyükşehir Belediye Meclisinin … tarihli, … sayılı kararı ve bu karara yapılan itirazın reddine ilişkin Şehitkamil Belediye Meclisinin … tarihli, … sayılı kararı ve Gaziantep Büyükşehir Belediye Meclisinin … tarihli, … sayılı kararı ile Gaziantep Büyükşehir Belediye Meclisinin … tarihli, … sayılı kararıyla onaylanan dayanak 1/25.000 ölçekli ve 1/5.000 ölçekli nazım imar planı değişikliklerinin iptali istenilmiştir.
 
@@ -151,6 +163,8 @@ Dava konusu işlemlerin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahke
 
 ## Danıştay 6. D. 2019/14342 E., 2022/7968 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/849920200)
+
 Bursa İli, İnegöl İlçesi, … Mahallesi, … ada, … ve … parsel sayılı taşınmazlara ilişkin İnegöl Belediye Meclisinin … tarih ve … sayılı kararıyla uygun bulunarak Bursa Büyükşehir Belediye Meclisinin … tarih ve … sayılı kararıyla onaylanan 1/1000 ölçekli uygulama imar planı değişikliği ile Bursa Büyükşehir Belediye Meclisinin … tarih ve … sayılı kararıyla onaylanan 1/5000 ölçekli nazım imar planı değişikliğinin iptali istenilmiştir.
 
 …
@@ -172,6 +186,8 @@ kullanılan dini tesis alanı bulunması nedeniyle mevcut yoğunluğun azaltılm
 Dava konusu işlemlerin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…
 
 ## Danıştay 6. D. 2019/1311 E., 2022/7768 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847742300)
 
 Kırşehir ili, Özbağ ilçesi, … ada, … parsel sayılı taşınmazı kapsayan alanda yapılan parselasyon işlemine karşı yapılan itirazın reddine ilişkin … tarih ve … sayılı işlem ile dayanağı 06.06.2014 onay tarihli 1/1000 ölçekli uygulama imar planının iptali istenilmiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2019/142 E., 2022/6872 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/820302000)
+
 Antalya ili, Muratpaşa ilçesi, ... Mahallesi, ... ada, ... sayılı parselin konut alanından LPG ikmal akaryakıt ve servis istasyonu alanına dönüştürülmesine ilişkin Muratpaşa Belediye Meclisinin ... tarihli, ... sayılı kararı ile uygun bulunan ve Antalya Büyükşehir Belediye Meclisinin ... tarihli, ... nolu kararı ile değiştirilerek onanan 1/1000 ölçekli uygulama imar planı değişikliği kararı ile dayanağı Antalya Büyükşehir Belediye Meclisinin ... tarihli, ... sayılı kararı ile onanan 1/5000 ölçekli nazım imar planı değişikliğinin iptali istenilmiştir.
 
 …
@@ -42,6 +44,8 @@ Bu durumda, uygulama imar planının üst ölçekli planı olan nazım imar plan
 Kısmen dava konusu işlemin iptali, kısmen dava hakkında karar verilmesine yer olmadığına ilişkin ... İdare Mahkemesince verilen ... tarihli, E:..., K:... sayılı kararın 2577 sayılı Kanunun 49. maddesi uyarınca BOZULMASINA …
 
 ## Danıştay 6. D. 2020/7622 E., 2022/4127 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/791697100)
 
 Burdur ili, Bucak ilçesi, ...Mahallesi, ...ada, ...parsel sayılı taşınmaza ilişkin 1/5000 ölçekli nazım imar planı ile 1/1000 ölçekli uygulama imar planı değişikliklerinin onaylanmasına ilişkin Bucak Belediye Meclisinin ...tarihli, ...ve ...sayılı kararlarının iptali istenilmiştir.
 
@@ -64,6 +68,8 @@ Davanın yukarıda özetlenen gerekçeyle davanın kısmen reddine, kısmen ehli
 
 ## Danıştay 6. D. 2020/6204 E., 2022/1771 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/787271700)
+
 Bursa ili, Yıldırım İlçesi, ... Mahallesi, ... ada, ... parsel, ... ada, ... parsel, ... ada, ..., ... ve ... parsel sayılı taşınmazlara ilişkin Bursa Büyükşehir Belediye Meclisinin ... tarih ve ... sayılı kararı ile kabul edilen 1/5000 ölçekli nazım imar planı değişikliği ile 1/1000 ölçekli uygulama imar planı değişikliğinin iptali istenilmiştir.
 
 …
@@ -84,6 +90,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2019/18604 E., 2022/1598 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/775422900)
+
 Ankara ili, Gölbaşı ilçesi, Tuluntaş Koparan Kentsel Gelişim Projesi 1.Etap 1/5000 ölçekli nazım imar planının ve tadilen onaylanan 1/1000 ölçekli imar planına ilişkin Ankara Büyükşehir Belediyesi Meclisinin ... tarih ve ... sayılı kararının iptali istenilmiştir.
 
 …
@@ -99,6 +107,8 @@ Ankara ili, Gölbaşı ilçesi, Tuluntaş Koparan Kentsel Gelişim Projesi 1.Eta
 2\. ... İdare Mahkemesinin ... tarih ve E:... , K:... sayılı kararının 2577 sayılı Kanunun 49. maddesi uyarınca BOZULMASINA …
 
 ## Danıştay 6. D. 2019/20763 E., 2022/1433 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/767108900)
 
 Ankara İli, Yenimahalle İlçesi, ... Mahallesi, ... ada, ... parsel sayılı davacının hissedarı olduğu taşınmazın imar planında "kentsel rekreasyon alanı" olarak ayrılarak mülkiyet hakkının kısıtlandığından bahisle uğranıldığı ileri sürülen 305.250,00-TL taşınmaz bedelinin dava tarihinden itibaren işleyecek yasal faizi ile birlikte ödenmesine karar verilmesi istenilmiştir.
 
@@ -124,6 +134,8 @@ K.... sayılı kararı ile davadan feragat nedeniyle davanın esası hakkında k
 Davanın yukarıda özetlenen gerekçeyle reddi yolundaki ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı temyize konu kararının yukarıda belirtilen gerekçe ile ONANMASINA …
 
 ## Danıştay 6. D. 2019/13443 E., 2021/13398 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/738321500)
 
 Kültür ve Turizm Bakanlığı Plan İnceleme ve Değerlendirme Kurulunun … tarihli, … sayılı kararı doğrultusunda 27.01.2016 tarihinde 2634 sayılı Turizmi Teşvik Kanunun 7.maddesi uyarınca onaylanan Muğla ili, Marmaris ilçesi, Armutalan Mahallesi 1/5000 ölçekli Nazım ve 1/1000 ölçekli Uygulama İmar Planı Revizyonunun iptali istenilmiştir.
 
@@ -151,6 +163,8 @@ Dava konusu işlemlerin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahke
 
 ## Danıştay 6. D. 2018/4511 E., 2021/12866 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/740425300)
+
 …
 
 . Ankara İli, Altındağ İlçesi, ...Mahallesi, ...ada ,...parsel sayılı taşınmazın imar planında "idari tesis /sağlık alanı" olarak ayrılmasına rağmen çok uzun bir süredir kamulaştırma yapılmadığı, mülkiyet hakkının belirsiz bir süreyle olarak kısıtlandığından bahisle 109.910,00 TL(Islah edilmiş haliyle) tazminatın yasal faiziyle birlikte ödenmesine karar verilmesi istemiyle açılmıştır.
@@ -177,6 +191,8 @@ Tazminat isteminin kabulüne ilişkin .... İdare Mahkemesince verilen ...tarihl
 
 ## Danıştay 6. D. 2018/3819 E., 2021/12656 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/740411700)
+
 Batman ili, Merkez ilçesi, ...Köyü, ...ada, ...parsel sayılı taşınmazın imar planında kullanım kararının "park alanı" olarak değiştirilmesine ilişkin ...tarihli, ...sayılı Batman Belediyesi Meclisi kararının iptali istenilmiştir.
 
 …
@@ -198,6 +214,8 @@ Mahkeme kararının usul ve hukuka aykırı olduğu, bozulması gerektiği ileri
 Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile anılan kararının kaldırılarak yukarıda özetlenen gerekçeyle davanın reddi yolunda temyize konu ...Bölge İdare Mahkemesi .... İdari Dava Dairesinin ...tarih ve E:..., K:...sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2019/2269 E., 2021/12537 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/752275500)
 
 Yozgat İli, Merkez İlçesi, … Mahallesi … , … adayı kapsayan alanda 1/1000 ölçekli uygulama imar planı ve 1/5000 ölçekli nazım imar planı değişiklikleri yapılmasına ilişkin Yozgat Belediye Meclisinin … tarih ve … sayılı kararının iptali istenilmiştir.
 
@@ -225,6 +243,8 @@ görüldüğünden dava konusu plan değişikliklerinde şehircilik ilkeleri ve 
 Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile anılan kararının kaldırılarak yukarıda özetlenen gerekçeyle davanın reddi yolundaki temyize konu … Bölge İdare Mahkemesi … İdari Dava Dairesinin… tarih ve E:… , K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2018/4267 E., 2021/12277 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/738322200)
 
 İstanbul İli, Beyoğlu İlçesi ve Şişli İlçesi sınırları içerisinde Okmeydanı semtini de kapsayan İstanbul Büyükşehir Belediye Meclisinin … tarih ve … sayılı kararıyla onaylanan Okmeydanı Tarihi Sit Alanları Koruma Amaçlı Etkileşim Geçiş Sahasına ilişkin 1/5000 ölçekli Nazım İmar Planının iptali istenilmiştir.
 

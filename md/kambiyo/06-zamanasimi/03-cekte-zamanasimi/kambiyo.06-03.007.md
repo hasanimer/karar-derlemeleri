@@ -47,6 +47,8 @@ Davacılar vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b
 
 ## İstanbul BAM 12. HD 2026/686 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204771900)
+
 Dava, bir adet çeke dayalı icra takibine vaki itirazın iptali istemine ilişkindir.
 
 İcra takibine konu bir adet çekin tüm unsurlarını taşıdığı, 30.11.2018 keşide tarihinden itibaren yasal sürede 04.12.2018 tarihinde muhataba ibraz edildiği ,kanuni karşılık tutarının banka tarafından ödenerek kalan kısım için karşılıksız şerhi yazıldığı anlaşılmaktadır.TTK nın 814(1). maddesine göre çekin ibraz süresinin bitiminden itibaren üç yıllık zamanaşımı süresi içinde icra takibine konu edilmesi gerekir.Davacı alacaklı 22.11.2020 tarihinde icra takibi başlatmıştır.Çekin üç yıllık süre içinde takibe konulduğu,zamanaşımına uğramadığı, çekin kambiyo vasfını taşıdığı anlaşılmaktadır.
@@ -58,6 +60,8 @@ alacaklının talebi %9 yasal faiz olup, yasal faizin fahiş olduğuna ilişkin 
 Davalılar vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 22. HD 2026/630 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208104300)
 
 Dava çek bedelini ödeyen hamilin kendisinden önceki ara cirantaya ödediği bedelin rücu istemine ilişkindir.
 
@@ -73,6 +77,8 @@ Buna göre somut olayda dava dışı çek hamili tarafından Ankara 17 .icra Mü
 
 ## İstanbul BAM 13. HD 2026/569 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200280500)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili şirket aleyhine ......İcra Müdürlüğü’nün ... E sayılı takip dosyasında kambiyo senetlerine mahsus örnek 10 ödeme emri düzenlenerek gönderildiğinin öğrenildiğini, ödeme emrinin henüz müvekkiline tebliğ edilmediğini, takipten 01.06.2018 tarihinde .... İcra Müdürlüğü’nün ... talimat nolu dosyası ile uygulanan ihtiyati haciz nedeniyle haberdar olunduğunu ve icra takip dosyasında inceleme yapıldığını, icra takip dosyasının dayanağını oluşturan ...
 
 …
@@ -86,6 +92,8 @@ evresinde talebe bağlı kalınmaksızın Savcılık aracılığıyla re'sen top
 Davacının istinaf başvurusunun KABULÜ ile; İstanbul ..... Asliye Ticaret Mahkemesi'nin .../02/2023 Tarih ve 2018/.... Esas - 2023/.. Karar sayılı kararının HMK'nın 353/1-a6 maddesi uyarınca KALDIRILMASINA …
 
 ## Adana BAM 9. HD 2026/512 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201909900)
 
 Yerel mahkemece verilen karar ile; Davacı bankanın yetkili hamil olduğu istem konusu evrakın ziyaa uğradığı kanaatine varılmıştır. Yapılan ilanlara karşılık evrak mahkememize sunulmamıştır.
 
@@ -109,11 +117,15 @@ Mahkemece dava konusu 24 adet senet için zamanaşımı süresinin geçtiğinden
 
 ## İstanbul BAM 37. HD 2025/2285 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1167022000)
+
 K A R A R İstanbul 33. Asliye Hukuk Mahkemesince, "...Dava, menfi tespit talebine yöneliktir. Kambiyo senetleri ve çek TTK'da düzenlendiğinden, çeke dayalı olarak açılan davalar TTK 4. Madde gereğince mutlak ticari dava olduğundan, zamanaşımına uğramış dahi olsa çekten dolayı açılacak menfi tespit davalarının Asliye Ticaret Mahkemesi'nde görülmesi gerektiği..." gerekçesiyle görevsizlik kararı verilmiştir. İstanbul 20. Asliye Ticaret Mahkemesi ise, "... her ne kadar Asliye Hukuk Mahkemesince davanın ticari dava olduğu belirtilerek görevsizlik kararı verilmişse de; davanın ilamsız icra yoluyla davacı aleyhine ... Bankası A.Ş.'nin 31.12.2015 tarih ...
 Seri numaralı 32.000,00 TL bedelli çekten kaynaklı icra takibine dayalı olarak menfi tespit istemine ilişkin olduğu, icra takibinin ilamsız icra takibi olduğu, davacının ve davalının tacir olduğuna dair dosya kapsamında evrak bulunmadığı, çekin keşide edildiği tarih itibariyle zamanaşımı süresinin dolmuş olduğu ve delil başlangıcı niteliğinde olan senedin kambiyo senedi vasfını kaybetmiş bulunduğu, bu durumda davanın mutlak ticari dava sayılamayacağı, somut olayda 6102 sayılı TTK hükümlerinin uygulanamayacağı ve uyuşmazlığın çözümünde Asliye Ticaret Mahkemelerinin görevli olmadığı..." gerekçesiyle görevsizlik yönünde karar vermiştir. 6102 sayılı Türk Ticaret Kanununun 4/1. maddesinde her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları ve çekişmesiz yargı işlerinin ticari dava ve ticari dava ve ticari nitelikte çekişmesiz yargı işi sayılacağı hüküm altına alınmış, maddenin (a) bendinde bu kanunda öngörülen hususlardan doğan hukuk davaları ile çekişmesiz yargı işlerinin ticari dava ve çekişmesiz yargı işi sayılacağı belirtilmiştir.
 Buna göre, bir uyuşmazlığın ticari dava nitelikte olabilmesi için, her iki tarafın da ticari işletmesini ilgilendirmesi yahut aynı maddenin alt bentlerinde düzenlenen istisnalardan birine dahil olması gerekmektedir. Somut olayda, davalının dayandığı çek zamanaşımına uğramış ise de gerek çek üzerinde "tacir çeki" olduğunun yazıyor olması ile çekin düzenleme tarihi olarak gözüken tarihte davacının ticaretle iştigal ettiğine dair beyanı ve gerekse GİB ve SGK kayıt sorgulamasına göre davalının vergi kaydına göre kumaş toptan ticareti ile iştigal etmesi ile tekstil ürün alım satımına dair bir iş yeri kaydının olması ve diğer bir ticari iştigaline dair de "...Tekstil İthalat İhracat Ticaret-..." şeklinde ticari ad ve ünvanının bulunmasından anlaşıldığı üzere tacir konumunda olduğu nazara alındığında nisbi nitelikteki ticari davaya bakmak görevi asliye ticaret mahkemesine ait bulunmaktadır.
 
 ## Sakarya BAM 7. HD 2025/2007 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184037300)
 
 Davalı vekili cevap dilekçesinde özetle; Davalı itirazın iptali davalarının İcra İflas Kanununun 67.maddesi gereğince itirazın öğrenilmesinden itibaren 1 yıllık yasal süre içinde açılması gerektiğini, bunun hak düşürücü süre olup hakimlikçe resen dikkate alınması gerektiğini, davanın hak düşürücü süre yönünden reddine karar verilmesi gerektiğini, davacı alacaklıya borcu bulunmadığını, ayrıca takibe konu çek üzerinde tarih kısmında tahrifat yapıldığını, çekin yasal özelliğini kaybettiğini, tarihin kim tarafından değiştirildiği hakkında bilgisinin bulunmadığını, bu hususların icra dosyasına yapılan itirazda açıkça belli olduğunu, icra dosyasında çeklerin 2013 tarihli olduğunu, çeklerin 3 yıllık zaman aşımına tabi olduğunu, alacağın zaman aşımına uğradığını, gönderilen ödeme emrinde borcun sebebinin belli olmadığını, bu nedenle açılan takibinde geçersiz olduğunu belirterek davanın reddine karar verilmesini talep etmiştir.
 
@@ -129,6 +141,8 @@ Diğer yandan; bonoya ilişkin zamanaşımı süresinin geçmesiyle birlikte bon
 
 ## İzmir BAM 11. HD 2025/1934 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188834500)
+
 Dava, kambiyo senedinden kaynaklanan alacak nedeniyle başlatılan icra takibine vaki itirazın iptali istemine ilişkin olup, ilk derece mahkemesince yukarıda yazılı gerekçeyle davanın kabulüne karar verilmiştir.
 
 …
@@ -140,6 +154,8 @@ Bilindiği üzere, kambiyo hukuku yönünden takip yapma imkanının olmaması i
 Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2025/1543 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187046700)
 
 Davalı vekili cevap dilekçesinde özetle; arabuluculuk dava şartının usulüne uygun yerine getirilmediğini,, görevsizlik kararının kesinleşmesi akabinde yasal süre içinde dosyanın görevli mahkemeye gönderilmesine yönelik bir talebin olmadığını, itirazın iptali davasında icra inkar tazminatına hükmedilmesi şartlarının bulunmadığını savunarak, davanın reddini istemiştir.
 
@@ -159,6 +175,8 @@ Yukarıda bahsi geçen icranın geri bırakılması kararına göre, 19/04/2011-
 Davacı vekilinin istinaf isteminin KABULÜNE, 2-Davalı vekilinin istinaf isteminin KISMEN KABULÜNE, 3-Bakırköy 5.Asliye Ticaret Mahkemesi'nin 11/01/2024 gün ve 2022/592 Esas, 2024/44 Karar sayılı kararının 6100 sayılı HMK'nın 353/1-a-6 maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 43. HD 2025/1520 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182912000)
 
 Davalı vekili cevap dilekçesinde özetle; "Dava dilekçesinde müvekkil şirket'in unvanı doğru şekilde belirtilmemiştir. davacı taraf arabuluculuk tutanaklarının asıllarını sayın mahkemenize sunmamıştır. Dava dilekçesi ekinde sunulduğu iddia edilen çek fotokopileri tarafımıza tebliğ edilmemiştir.davaya konu çeklerin dayanağı olan bir hukuki ilişki yoktur.
 

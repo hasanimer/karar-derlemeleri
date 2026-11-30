@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2023/2607 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/994264300)
+
 Davacı; davalı yüklenici şirket ile 12.05.2014 tarihinde haricen imzalanan taşınmaz satış vaadi sözleşmesi ile daire satın aldığını, satış bedelinin 2 taksit halinde ödenmesinin kararlaştırıldığını ve 15.7.2014 vade tarihli 100.000,00 TL bedelli, 10.8.2014 tarihli 115.000,00 TL bedelli iki adet emre muharrer bono verildiğini, sözleşme imzalandıktan sonra davalı ile anlaşarak sözleşmenin sona erdirildiğini, bonoların geri iade edilmesi gerekirken davalı şirket tarafından diğer davalı bankaya ciro edildiğini ve söz konusu bonolara istinaden davalı banka tarafından aleyhine icra takibi başlatıldığını, söz konusu bonoların teminat amaçlı verildiğini ileri sürerek; bonoların geçersizliğinin tespiti ile borçlu olunmadığının tespitine karar verilmesini istemiştir.
 
 …
@@ -35,6 +37,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 Sayılı Hukuk Muhakemele
 
 ## Yargıtay 12. HD 2023/2244 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/891662500)
+
 Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; dayanak senetlerin kambiyo vasfına haiz olduğu, davacı tarafça her ne kadar takip dayanağı senetlerin tüketici kapsamında dava dışı ...-Koza....A.Ş.'ye verildiği ve tamamının ödendiği iddia edilmiş ise de ödeme husususun senedi ciro yolu ile teslim alan yetkili hamil davalı-alacaklıya karşı ileri sürülmesinin mümkün olmadığı, mahkemece davanın reddine yönelik olarak verilen kararın usul ve yasaya uygun olduğu gerekçesiyle davacının istinaf talebinin HMK 353/1/b/1 maddesi gereğince esastan reddine karar verilmiştir.
 
 …
@@ -42,6 +46,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; d
 Temyiz olunan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 370. maddeleri uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2023/803 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/980629300)
 
 Davacı; bir konut projesi kapsamında dava dışı yüklenici şirketle 09.05.2018 tarihli Düzenleme Şeklinde Gayrimenkul Satış Vaadi ve İnşaat Yapım Sözleşmesi imzaladığını ve toplam 1.250.000 TL olan satış bedelinin 500.000 TL'sini peşin ödediğini, kalan 750.000 TL için 15.12.2018, 15.05.2019 ve 15.11.2019 vade tarihli 3 adet 250.000'er TL bedelli bono düzenlediğini, 15.05.2019 vade tarihli bononun davalıya ciro edildiğini, tüketici senedinin nama yazılı olmaması sebebiyle geçerli olmadığını ileri sürerek; 250.000 TL bedelli ve 15.05.2019 vade tarihli bononun geçersizliğinin tespiti ile iptaline ve davalıya borçlu olmadığının tespitine karar verilmesini talep etmiştir.
 
@@ -60,6 +66,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 Sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2023/686 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/980341400)
+
 Davalılar, davaya cevap vermemişlerdir.
 
 …
@@ -73,6 +81,8 @@ Davacı vekilinin Bölge Adliye Mahkemesi kararına yönelik temyiz itirazının
 …
 
 ## Yargıtay 3. HD 2022/9154 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/846420300)
 
 Davalı ...Ş. ve davalı ... Yapı İnşaat Tic.
 
@@ -90,6 +100,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davalının sair temyiz 
 
 ## Yargıtay 3. HD 2022/8989 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/854894400)
+
 Davalılar; ... ve ... İnşaat A.Ş. yönünden sözleşmeye taraf olmadıklarından davanın husumet nedeniyle reddi gerektiğini, davacının kötüniyetli olduğunu, yüklenici şirketten kaynaklanmayan ruhsat gecikmelerinden sorumlu tutulamayacağını ve ayrıca sözleşmede geç teslimin sonuçlarının da düzenlendiğini, davanın haksız olduğunu savunarak davanın reddini istemişlerdir.
 
 Davacı birleşen 2016/1981 Esas sayılı davada; gayrımenkul satış sözleşmesi uyarınca verilen senetlerin tüketici senedi olduğunu, haklarında ihtiyati tedbir kararı da bulunduğunu, 30/07/2016 tarihli ve 45.000 TL bedelli senedin davalı tarafça muvazaalı olarak devralındığını ve takibe konu edildiğini iddia ederek; davalıya borçlu olmadığının tespitini ve lehine kötü niyet tazminatına karar verilmesini talep etmiştir.
@@ -104,6 +116,8 @@ uygun olduğu gerekçesiyle, tarafların istinaf başvurularının esastan reddi
 SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle 6100 sayılı HMK'nın 373 üncü maddesinin birinci fıkrası uyarınca temyiz olunan bölge adliye mahkemesi kararının KALDIRILMASINA …
 
 ## Yargıtay 3. HD 2022/8803 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/864783600)
 
 Davacılar vekili, davacılardan Tülay'ın, davalılardan ... Arazi Geliştirme İnşaat Sanayi Ticaret A.Ş. ile 16.12.2017 tarihli "Düzenleme Şeklinde Gayrimenkul Satış Vaadi Ve inşaat Yapım Sözleşmesi" imzalayıp, bu sözleşme uyarınca davalı şirketin ...
 
@@ -124,6 +138,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davalının tüm temyiz 
 
 ## Yargıtay 11. HD 2022/3478 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/790041100)
+
 Davacı vekili, davalının müvekkili aleyhine kambiyo senedine dayalı takip yaptığını, takip konusu bononun dava dışı lehtar şirkete gayrimenkul satım sözleşmesi nedeniyle verildiğini, bu sözleşmenin geçersiz olduğunu, davalının bu durumu bilerek ve kötüniyetli olarak senedi iktisap ettiğini ileri sürerek takip nedeniyle müvekkilinin davalıya borçlu olmadığının tespitini, kötüniyet tazminatının davalıdan tahsilini talep ve dava etmiştir.
 
 Davalı vekili, müvekkilinin meşru hamil olduğunu, taraflar arasında temel ilişki bulunmadığından dava konusu iddianın müvekkiline karşı ileri sürülemeyeceğini savunarak davanın reddini ve kötüniyet tazminatının davacıdan tahsilini istemiştir.
@@ -143,6 +159,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz isteminin kabul
 
 ## Yargıtay 3. HD 2022/1575 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/740667600)
+
 Davalı, uyuşmazlığın hakem heyeti sınırında kaldığını, arabuluculuğa başvuru zorunluluğu olduğunu, alacak taleplerinin zamanaşımına uğradığını, sözleşmeden de açıkça görüleceği üzere Cumartesi günleri 13:30 ile 18:30 arası ve Pazar günleri 12:00 ile 13:30 arasında eğitim alması yönünde tarafların mutabık kaldığını, yeterli sayıda kayıt olmadığından hafta içi akşam saatlerinde derslere devam edebileceğinin söylendiğini, çalıştığı için derslere katılamayacağını bildirdiğini ve kaydının iptal edilmesini talep ettiğini, iptal talebine ilişkin işlem yapılacağının bildirildiğini, davacı kurumdan hiçbir zaman eğitim almadığını, bir saat bile olsa derslere katılmadığını, alınmayan eğitim bedelinin zorla tahsil edilmeye çalışıldığını, kursa katılamamasında kusuru bulunmadığını savunarak davanın usulden ve esastan reddini dilemiştir.
 
 Mahkemece, dava ve takip konusu senet metninde "bono" kelimesi yer almakla birlikte menfi emre kaydı bulunmadığı, Yargıtay Hukuk Genel Kurulu'nun E.2014/12.403 K.2014/682 21.05.2014 tarihli ; "... Bazı kıymetli evrak vardır ki, Kanun bunları, aksine bir kayıt taşımadıkları takdirde, emre yazılı saymıştır. Bunlar, belli bir şahıs namına yazılı olsa ve emre kaydı ihtiva etmese bile, kanun hükmü gereği emre yazılı kıymetli evrak sayılır. Böyle senetleri, ancak emre yazılı olmadıklarını "açıkça" belirtmek suretiyle nama yazılı olarak düzenlemek mümkündür. Bu belirtme, senede "menfi emre kaydı" konarak yapılır..." kararı gereğince takibe dayanak bononun emre yazılı olarak ve sözleşmede belirlenen her bir taksit için ayrı ayrı düzenlenmesi gerekirken açık yasa hükmüne aykırı olarak toplam bedel üzerinden düzenlendiği, bu senedin 4077 sayılı Kanun gereğince davacı tüketici yönünden geçersiz olduğu ve davalı aleyhine başlatılan takibin haksız olduğu gerekçesiyle davanın reddine karar verilmiştir.
@@ -155,6 +173,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle Adalet Bakanlığı’nın kanun yarar�
 
 ## Yargıtay 11. HD 2022/570 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/745864200)
+
 Mahkemece, 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 201. maddesi uyarınca senede karşı ileri sürülecek her türlü iddianın senetle ispat edilmesi gerektiği, davacının kambiyo senedinin hüküm ve kuvvetini ortadan kaldıracak yazılı bir belge sunamadığı gerekçesiyle davanın reddine karar verilmiş, hüküm tarafların istinaf etmemesi üzerine kesinleşmiştir.
 
 …
@@ -162,6 +182,8 @@ Mahkemece, 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 201. maddesi uyarınca 
 Somut uyuşmazlıkta dava konusu kambiyo senetlerinin taraflar arasındaki ev eşyası alım-satımı nedeniyle düzenlendiği, dava tarihi itibariyle 6502 sayılı Yasa'nın yürürlükte olduğu, davacının ticari veya mesleki olmayan amaçlarla hareket etmesi nedeniyle tüketici, dava konusu satım işleminin de tüketici işlemi sayıldığı, yukarıda belirtilen yasa hükümleri uyarınca davaya bakma hususunda tüketici mahkemelerinin görevli olduğu anlaşılmaktadır. Bu durumda kanun yararına bozma talebinin kabulüne karar verilmesi gerekirken yazılı şekilde istemin reddine karar verilmesi doğru olmadığından sayın çoğunluğun görüşüne karşıyım.
 
 ## Yargıtay 3. HD 2021/6897 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/697523200)
 
 Davacılar vekili asıl dosya dava dilekçesinde; yükleniciden satın aldığı daire karşılığında anahtar tesliminde ödenmesi gereken 10.000,00 TL'lik senet yönünden yüklenicinin yükümlülüklerini yerine getirmediğinden davalıya borçlu olmadığının tespitine karar verilmesini istemiştir.
 
@@ -180,6 +202,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davalının sair temyiz 
 
 ## Yargıtay 3. HD 2021/4944 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/687108800)
+
 Davacı; davalılardan ... ile imzaladığı 14.07.2012 tarihli adi yazılı gayrımenkul satış sözleşmesi uyarınca kalan 17.900 TL borcu için 20.000 TL bedelli ve diğer kısımları boş olan senet imzalatıldığını, davalı ... tarafından aleyhine bu bonoya dayalı olarak icra takibi başlattığını, davalı ... ile arasında herhangi bir hukuki ya da ticari ilişki olmadığını, takibe konu senedin teminat senedi olduğunu, senette lehtar olarak ismi yazılı davalı ...’in davalı ... ile gizli ortak olduğunu, ...’e sözleşme borcu için 6.000 TL daha ödeme yaptığını ve bunun senede yazıldığını, daha sonra kardeşinin senet borcundan mahsup edilmek üzere bu davalının hesabına toplamda 10.000 TL yatırdığını, kalan 1.900 TL borcun ise elden ödendiğini, iyiniyetli olarak .... senedi geri istemediğini, senedin Mehmet tarafından kötüniyetli doldurulduğunu ve ciro edildiğini, ... ile ... arasında vekalet ilişkisi olduğunu, lehtar kısmı boş bırakılan senedin geçersiz olduğunu belirterek senet nedeniyle borçlu olmadığının tespitine ve lehine kötüniyet tazminatına hükmedilmesini istemiştir.
 
 Davalı ...; iyi niyetli hamil olduğunu, keşideci ile lehtar arasındaki ilişkiyi bilemeyeceğini, senet bedelinin senette adı olmayan kişiye ödendiği savunmasının kendisini bağlamayacağını, senedin kambiyo senedi olmakla bu definin kendisine karşı ileri sürülmesinin mümkün olmadığını belirterek davanın reddini istemiştir.
@@ -197,6 +221,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davalı ...’in temyiz 
 
 ## Yargıtay 6. HD 2021/987 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/700123200)
+
 Davalı ... savunmasında, dava konusu senetlerin kötü niyetle cirolandığı beyanının haksız ve mesnetsiz olduğunu, müvekkili şirketin dava konusu senetleri ...'ndan cirolamadığını, aksine dava konusu senetlerden 30/11/2014 vade tarihli 10.000,00 TL, 30/12/2014 vade tarihli 15.000,00 TL ve 30/01/2015 vade tarihli 15.000,00 TL bedelli senetlerin müvekkili şirketin bayisi olan ....
 
 …
@@ -210,6 +236,8 @@ Somut olayda dava konusu senetlerin tüketici senedi olması sebebiyle davacı k
 SONUÇ: Yukarıda açıklanan nedenlerle davalı Polisan vekilinin karar düzeltme isteminin kabulü ile kapatılan 15. Hukuk Dairesinin 25.05.2021 T. ve 2020/2153 E., 2021/2209 K. sayılı onama ilamının kaldırılmasına …
 
 ## Yargıtay 13. HD 2020/1065 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579235400)
 
 Davalı ... davanın reddini dilemiş, diğer davalı ... Emlak Med.
 
@@ -226,6 +254,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalı ...'nın temyiz itira
 
 ## Yargıtay 13. HD 2020/523 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/599347900)
+
 Davacı, davalı tarafından hakkında başlatılan kambiyo senetlerine özgü haciz yolu icra takibine konu edilen 17/3/2007 tanzim ve 19/4/2007 vade tarihli 2.700,00 TL bedelli bono nedeniyle davalıya borçlu olmadığının tespitini, takibe konu senedin ve takibin iptali ile davalının alacağın %20'sinden az olmamak üzere tazminata mahkûm edilmesini talep etmiştir.
 
 Davalı, davanın reddini dilemiştir.
@@ -240,6 +270,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalının sair t
 
 ## Yargıtay 13. HD 2019/7274 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/514683100)
+
 Davalılar, davanın reddini dilemişlerdir.
 
 Mahkemece, davanın kabulü ile davacı tarafça tanzim edilen 29.11.2013 tanzim 10.08.2014 vade tarihli 50.000,00 TL ve 29.11.2013 tanzim 15.12.2014 vade tarihli 5.000,00 TL bedelli bonoların davacı yönünden geçersizliğinin tespitine, davacının bedele yönelik davasının kabulüne, 55.000,00 TL.'nin dava tarihinden işleyecek yasal faizi ile birlikte davalı ... Türk Katılım Bankasından alınarak davacıya verilmesine karar verilmiş; hüküm, davalı ...
@@ -253,6 +285,8 @@ Buna göre davaya konu senetler, davalı Bankaya TTK 688 anlamında tahsil için
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalının sair temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 12. HD 2019/6701 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/514230800)
 
 Somut olayda, satışa konu taşınmazın tapu kaydı incelendiğinde, taşınmazın dava dışı “... ... İnşaat Gayrimenkul Danışmanlık Turizm Sanayi ve Ticaret Ltd. Şti.” adına kayıtlı iken borçluya devredildiği, adi yazılı taşınmaz satış sözleşmesinin ise alacaklı ve borçlu arasında yapıldığı, sözleşme metninde takibe konu bonoya dair herhangi bir atfın olmadığı, kambiyo senetlerinin illetten mücerret olduğu ve bono üzerindeki bilgilerden de tüketici senedi olduğunun anlaşılamadığı, bu hali ile senedin 6502 sayılı kanun kapsamında verildiğinin dar yetkili icra mahkemesince tespitinin mümkün olmadığı, takibe konu senedin tüketici sözleşmesi kapsamında verildiğinin ispatlanamadığı, bu nedenle bononun ödeme aracı olarak ve tüketici sözleşmesi kapsamı dışında verildiği gözetilmek suretiyle borca itirazın İİK'nın 169/a maddesi kapsamında değerlendirilerek oluşacak sonuca göre karar verilmesi gerekirken, yazılı gerekçe ile hüküm tesisi isabetsiz olup bozmayı gerektirmiştir.
 

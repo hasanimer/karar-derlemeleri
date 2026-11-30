@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 16. HD 2023/440 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/877272600)
+
 G E R E K Ç E: İmza inkarına dayalı Menfi Tespit davasında ilk derece mahkemesince davanın kabulüne, davacının İstanbul Anadolu ...İcra Müdürlüğünün ... E.sayılı dosyasına borçlu olmadığının tespitine, %20 oranında kötüniyet tazminatına ve takibin iptaline karar verildiği, davalı vekilinin istinaf başvurusunda bulunduğu anlaşılmıştır. 6100 sayılı HMK 211.maddesinde; sahtelik incelemesinin hangi sıra ile yapılacağının düzenlendiği, dosya kapsamında bilirkişinin incelemeye esas aldığı 6 adet belgeden 4 adedinin 2014-2015 yıllarına ait olduğu, sadece 21/12/2010 tarihli ... Bankası Provizyon işlemi dekont aslının senedin 05/02/2011 tanzim tarihinden önceye ait olduğu, bilirkişi raporunda mukayese imzalar arasında yapılan karşılaştırmada başlangıç ve bitiş hareketlerinde benzerlikler, ara gramalarında farklılıklar görüldüğünün belirtildiği, sonuç olarak ... adına davaya konu senette atılan imzaların mukayese imzalar ile benzerlik göstermediği ve imzaların davacının eli ürünü olmadığı kanaatinin bildirildiği anlaşılmıştır.
 Davalı tarafça rapora itiraz edildiği, senet tarihi öncesi ve yakın tarihli belgelerin celbinden sonra Adli Tıp Kurumundan rapor alınmasını talep ettiği, taraflar arasında davacının keşideci, davalının lehdarı olduğu 10.000 TL bedelli 31.10.2006 keşide tarihli çekin bankaya ibraz edilerek karşılıksız kaşesi vurulduğu, davalı tarafça bu çek aslının da celbinin talep edildiği, mahkemenin çek aslının bankadan istemesine rağmen ara karardan gerekçesiz şekilde rûcu ettiği görülmüştür. Dava imza sahteliği nedeniyle Menfi Tespit davası olmakla tanık dinlenilmemesinin sonuca etkili olmadığı, menfi tespit davalarında ispat yükünün davalı alacaklıya ait olduğu, davalı vekilinin davacı tarafın süresinde imzalarının bulunduğu belgelerin bildirilmediği, sonradan bildirilen belgelerin incelenmesine muvafakatlarının bulunmadığına yönelik istinaf sebebinin de yerinde olmadığı, ancak davalı tarafça yargılamada aynı taraflar arasında düzenlenen ...
 Bankası Kadıköy Şubesine ait 31.10.2006 tarihli 10.000 TL bedelli çek aslının celbi ile davacının çekin tanzim tarihinden önceye ait ve yakın tarihli imzalarını içeren belge asıllarının toplanmasını, Adli Tıp Kurumundan rapor alınmasını talep ettiği halde, senedin keşide tarihinden önceye ait tek bir belge üzerinde inceleme yapılması, yeteri kadar mukayeseye esas imza örneği toplanmadan eksik inceleme ile karar verilmesi yerinde görülmediğinden, davalı vekilinin istinaf başvurusunun kabulüne, mahkeme kararının kaldırılmasına, dosyanın davacının senedin keşide tarihinden önceye ait imzalarını içeren belge asıllarının, mümkünse ileri sürülen çek aslının getirtilerek yeniden rapor alındıktan sonra karar verilmek üzere mahkemesine gönderilmesine karar verilmiştir.
@@ -29,6 +31,8 @@ Bankası Kadıköy Şubesine ait 31.10.2006 tarihli 10.000 TL bedelli çek aslı
 H Ü K Ü M: Yukarıda açıklanan nedenlerle: 1-Davalı vekilinin istinaf isteminin kabulü ile, 6100 sayılı HMK'nın 353/1-a-6 maddesi gereğince, İSTANBUL ANADOLU 2. ASLİYE TİCARET MAHKEMESİ'nin 03/11/2020 tarihli 2015/210 E. - 2020/643 K. sayılı kararının KALDIRILMASINA …
 
 ## Adana BAM 9. HD 2023/46 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/879376400)
 
 Davacı vekili, müvekkilinin davalı bankaya ... ... ... adlı şahıstan ciro yoluyla aldığı 16 adet 1.290,00.TL'nin üzeri bedelleri içeren ... ... Ticari Merkez Şube başlıklı çekin tahsili için başvurduğunu, ancak söz konusu çekler bankada karşılıksız olduğundan çekteki bedel müvekkile ödenmediğini, çeklerin her bir bedelinin 1.290,00.TL olduğundan 15/07/2016 tarihinde ... 4.
 
@@ -54,6 +58,8 @@ olabileceği yönünde inceleme ve kontrol yapma yükümlülüğü olmadığı, 
 
 ## Kayseri BAM 6. HD 2022/2274 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/824080300)
+
 Davalı vekilinin icra takibindeki itirazları ise özetle; takipte bahsedilen ve yapıldığı iddia edilen ödemelerin müvekkili firmanın alacaklı bulunduğu ...Ltd.Şti ile ... arasında yapılan ticarette ilişkin olan alacağın tahsili amacı ile gerçekleştiği, dosya alacaklısı görünen ...'ın ...' na borçlu olması sebebiyle ...'ın bu borcunu ... Ltd.
 
 …
@@ -66,6 +72,8 @@ Bir bilirkişinin kamu yönetimi öğretim görevlisi temel vasfında olduğunu,
 KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 05/07/2022 tarih ve 2019/637 E - 2022/596 K sayılı nihai kararının usul ve esas yönünden hukuka uygun olduğu anlaşılmakla davacı vekilinin asıl ve birleşen davalar yönünden yaptığı istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2022/2138 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/844064600)
 
 …
 
@@ -90,6 +98,8 @@ Gıda Elektronik İnşaat Otomotiv şirketinin ticari defter ve belgeleri üzeri
 
 ## Gaziantep BAM 11. HD 2022/1748 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/836971800)
+
 İLK DERECE MAHKEMESİ KARARI: Davacıdan mal alımına ilişkin davalı şirkete nakit ve çek bedeli olarak ... TL ödeme yapıldığı, davalı şirket tarafından mal teslimi yapılmadığı, davalı şirketin çektiği ihtarname ile bu hususu kabul ettiği, avans olarak verilen çeklerin bedelsiz kaldığı, davalı bankanın bedelsiz kalan çekleri çek istihbarat formuna göre teminat cirosu ile devraldığı, çeklerde rehin cirosunun mümkün olmadığı, cironun geçersiz olduğu, davalı bankanın yetkili hamil olamayacağı gerekçesiyle davanın kabulü ile davalı şirketin ......
 
 …
@@ -109,6 +119,8 @@ Tüm bu açıklamalar ışığında; davacı keşidecinin davalı hamil temlik e
 
 ## İstanbul BAM 12. HD 2022/1711 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/836395900)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, taraflar arasındaki uyuşmazlığın, 30/09/2017 tarihinde anlaşılmış kur farkından kaynaklı 12.629,90-usd borcuna karşılık olarak davalı tarafça 07/11/2017 tarihinde davacı tarafa verilen 24/06/2018 keşide tarihli 45.055,38-TL meblağlı çekin TL'ye çevrilirken, faturanın kesildiği 30/09/2017 tarihinin mi yoksa çek bedelinin fiilen ödendiği 24/06/2018 tarihinin kurun mu baz olarak alınacağı noktasında olduğu, çek ile yapılan ödemelerde ödeme tarihinin çekin alacaklısına teslim tarihi sayılması gerektiği,davacının,çeki ABD doları üzerinden değil de 45.055,38-TL olarak (faturanın kesildiği 30/09/2017 tarihindeki kur karşılığı) teslim aldığı, verilen çeki kabul ettiği, davacının ABD Doları üzerinden olan alacağını 45.055,38-TL'lik çeki tahsil ederek bakiye alacağı kalmadığı gerekçesiyle, davanın reddi ile koşulları olmadığından kötü niyet tazminatı isteminin reddine karar verilmiştir.
 
 …
@@ -121,6 +133,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusun
 
 ## İstanbul BAM 44. HD 2022/1650 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/837168700)
+
 Gerek doktrinde ve gerekse de uygulamada “imzanın sahte olması”, “senet metninde sahtekârlık (tahrifat) yapılmış olması”, “borçlunun borçlanma ehliyetinin bulunmaması”, “senette zorunlu şekil koşullarının bulunmaması”, “imza sahibinin temsil yetkisinin bulunmaması”, “senedin zamanaşımına uğramış bulunması” gibi def'iler senedin hükümsüzlüğüne yönelik olup her hamile (iyiniyetli olsa dahi) karşı ileri sürülebilen mutlak defi olarak kabul edilmektedir. Sahtelik iddiası mutlak defilerden olup herkese karşı ileri sürülebileceğinden, davalının ''çekleri dava dışı firmasından faktoring sözleşmesi ile aldığı'' yönündeki savunması dinlenemez. Bu sebeple davalı vekilinin aksi yöndeki savunması yerinde görülmemiştir. İmza incelemesinde öncelikle senedin keşide tarihinden öncesine ilişkin borçlunun uygulamaya elverişli imzalarını taşıyan belgeler, keşide tarihine en yakın tarihli olanından başlayarak bilirkişice mukayeseye esas alınmalıdır.
 Senedin keşide tarihinden öncesine ilişkin belge bulunamazsa daha sonraki tarihli belgeler, uygulamaya elverişli imza örneği taşıyan herhangi bir belge temin edilemez ise, borçlunun duruşmada alınan medari tatbik imza ve yazı örnekleri üzerinden inceleme yapılmalıdır. Dosyaya sunulan, bilimsel ve teknik yönden denetime elverişli bilirkişi raporunda, dava konusu çekler üzerindeki imzaların davacının eli ürünü olmadığı tespit edilmiş, Mahkemece söz konusu raporun hükme esas alınmasında bir isabetsizlik görülmemiştir. Sahtelik iddiası mutlak defilerden olup herkese karşı ileri sürülebileceğinden, davalının ''çekleri dava dışı firmasından faktoring sözleşmesi ile aldığı'' yönündeki savunması dinlenemez. Bu sebeple davalı vekilinin aksi yöndeki savunması yerinde görülmemiştir.
 
@@ -130,6 +144,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1- Usûl ve yasaya uygun �
 
 ## İstanbul BAM 16. HD 2022/1589 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/812083800)
+
 DELİLLER: Yargılama sırasında alınan 04/10/2019 tarihli bilirkişi raporunda; "...Dava konusu Çeklerin ileri tarihli olduğunun davalılar tarafından delillerle ispatlanması gerektiği, ispat edilemediği için davalı ...'nün vekaletten azledildikten sonra çeklerin keşide edildiğinin kabul edilmesi gerektiği, Keşide tarihinin vekalet azlinden sonraki tarihi taşıması, azlin Noterden yapılması ve gazetede ilan edilmesi ile çekin yetkisiz temsilci eli ile tanzim edilmiş olduğunun anlaşılması nedeniyle çek'in “yetkisiz temsilci tarafından keşide edilmiş çek" olarak yorumlanması gerektiği ve bu nedenle davacının sorumlu tutulamayacağı, davacının çek nedeniyle sorumlu olmaktan kurtulsa dahi imzaların bağımsızlığı ilkesi uyarınca, çek üzerinde imzası bulunan (avalist, ciranta gibi) diğer kişilerin sorumluluklarının devam edeceği" yolunda görüş bildirildiği görülmüştür.
 Davacı şirket tarafından 12/03/2015 tarihli vekaletname ile ...'nün vekil tayin edildiği, daha sonra davacı şirket tarafından 14/10/2015 tarihli azilname ile adı geçenin vekillikten azledildiği ve azilnamenin 15/10/2015 tarihinde vekile tebliğ edildiği, ayrıca davacı şirket tarafından bu hususun gazetelerde ilan edildiğine dair belgelerin dosyaya sunulduğu görülmüştür. Dava dışı ... Bank tarafından mahkemeye gönderilen cevabi yazıda dava konusu çekin 06/08/2015 tarihinde bankaya ibraz edildiğinin bildirildiği görülmüştür. Dava dosyasının incelenmesinde tefrik ile gelmiş olması nedeniyle dava dilekçesine asıl davanın dava dilekçesine rastlanılamadığı anlaşılmakla tefrik kararı verdiği anlaşıla Bakırköy 5. ATM'nin 2016/193 E. Sayılı dosyasındaki dava dilekçesinin bir örneği dosya içerisine UYAP'tan mahkemesi kanalı ile celp edilmiştir.
 
@@ -138,6 +154,8 @@ Davacı şirket tarafından 12/03/2015 tarihli vekaletname ile ...'nün vekil ta
 HÜKÜM: Yukarıda açıklanan nedenlerle;1-Asıl ve Birleşen davada Davacı vekilinin istinaf talebinin HMK'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Kayseri BAM 6. HD 2022/1587 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/782945000)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ:Tekmil dosya mündericatı birlikte değerlendirildiğinde;
 "...Dosya kapsamına göre talebe dayanak yapılan çekin keşide tarihinin henüz gelmemiş yani ileri tarihli olması, çekin arkasında işbu çekin muhatap bankasına ibraz edildiğine ve karşılığının bulunmadığına dair herhangi bir ibraz şerhinin olmaması, 6273 Sayılı Yasa ile yapılan değişiklik nedeniyle eklenen geçici 3. maddesinin 5. bendine göre 31/12/2020 tarihine kadar, üzerinde yazılı düzenleme tarihinden önce çekin ödenmek için muhatap bankaya ibrazının da geçersiz olması (5941 Sayılı Çek Kanunu'nda 28/11/2017 tarihli ve 7061 sayılı Kanunun 100 üncü maddesiyle bu fıkrada yer alan "31/12/2017" ibaresi "31/12/2020" olarak değiştirilmiştir.) ve özellikle aynı yasanın 3. maddesinin 8. bendine göre, üzerinde yazılı bulunan düzenleme tarihinden önce ibraz edilen çekin karşılığının TTK'nun 707. maddesi uyarınca kısmen veya tamamen ödenmemiş olması halinde, bu çekle ilgili hukuki takip yapılamaması, ileri düzenleme tarihli çekle ilgili olarak hukuki takip yapılabilmesi için, çekin üzerindeki düzenleme tarihine göre kanuni ibraz süresi içinde bankaya ibraz edilmesi ve karşılıksızdır işlemine tabi tutulmasının şart olması, İİK'nun 257/2. maddesinde yazılı koşulların gerçekleşiğini ispat
@@ -153,6 +171,8 @@ HUKUKİ NİTELENDİRME, DELİLLERİN VE İSTİNAF SEBEPLERİNİN DEĞERLENDİRİ
 KAYSERİ 1. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 18/05/2022 tarih ve 2022/217 D. İş Esas-2022/216 D. İş Karar sayılı kararının usul ve esas yönünden hukuka uygun olduğu anlaşılmakla ihtiyati haciz talep eden vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2022/1486 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/802985400)
 
 …
 

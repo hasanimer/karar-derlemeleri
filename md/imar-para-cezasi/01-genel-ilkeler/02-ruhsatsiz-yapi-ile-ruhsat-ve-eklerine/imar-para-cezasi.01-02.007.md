@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay CGK 2015/105 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/110983500)
+
 İmar kirliliğine neden olma suçu TCK'nun 184. maddesinde düzenlenmiştir. Aynı maddenin 5. fıkrası 'kişinin ruhsatsız ya da ruhsata aykırı olarak yaptığı veya yaptırdığı binayı imar planına veya ruhsatına uygun hale getirmesi halinde mahkum olunan cezanın bütün sonuçları ile ortadan kaldırılacağını' da düzenlemiştir. Bu hali ile fiil özel bir etkin pişmanlık hali ve kamu zararının giderimi yöntemini benimsemiştir. Düzenlenen bu maddeye göre kamu zararının öngörülen biçimlerde giderilmesi halinde hükmolunan ceza zaten bütün sonuçları ile birlikte ortadan kaldırılmak durumundadır. CMK'nun 231. maddesinde düzenlenen hükmün açıklanmasının geri bırakılması koşullarından bir tanesi de kamu zararının giderilmiş olmasıdır. Sanığın imar durumuna aykırı hususu gidermemesi halinde durumun eski hale getirilebilmesi adına kamunun yapacağı maddi masraf olacağı, bu hususun kamunun maddi zararı olarak ortaya çıkmış olduğu açık olup, giderilmeyen bu zarar nedeniyle hükmün açıklanmasının geri bırakılmasına karar verilmesinin olanaklı olmadığı düşünülmektedir” gerekçesiyle önceki hükümde direndiğini belirtmiş, ancak herhangi bir hüküm kurmamıştır.
 
 …
@@ -30,6 +32,8 @@ Eskişehir 6. Asliye Ceza Mahkemesinin 14.03.2013 gün ve 982-194 sayılı diren
 
 ## Yargıtay CGK 2014/525 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/84010500)
+
 Kanunun 184. maddesinin beşinci fıkrasına göre kişinin, ruhsatsız ya da ruhsata aykırı olarak yaptığı veya yaptırdığı binayı imar plânına ve ruhsatına uygun hale getirmesi halinde kamu davası açılmayacak, açılmış olan kamu davası düşecek ve mahkûm olunan ceza bütün sonuçlarıyla ortadan kalkacak, diğer bir ifadeyle fail, anılan fıkra uyarınca etkin pişmanlık hükmünün gereklerini yerine getirdiği takdirde hakkında cezaya hükmolunmayacaktır.
 
 …
@@ -37,6 +41,8 @@ Kanunun 184. maddesinin beşinci fıkrasına göre kişinin, ruhsatsız ya da ru
 Sonucu itibariyle isabetli olan Bakırköy 28. Asliye Ceza Mahkemesinin 07.05.2013 gün ve 75-601 sayılı direnme hükmünün ONANMASINA …
 
 ## Yargıtay CGK 2013/621 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77471000)
 
 Görüldüğü üzere, uyuşturucu ya da uyarıcı maddelerin ruhsatsız veya ruhsata aykırı olarak yurt dışından ülke içine sokulması durumunda 5237 sayılı TCK'nun 188. maddesinin 1. fıkrasında düzenlenen uyuşturucu ya da uyarıcı maddelerin ithali suçu oluşacaktır. Uyuşturucu ya da uyarıcı maddenin, gümrük kapısından ya da gümrük kapısı dışındaki kara, deniz ve hava sınırlarının herhangi bir yerinden ülkeye geçirilmesinin bir önemi olmayıp, yurt dışından Türkiye siyasi sınırları içerisine sokulmuş olması suçun oluşması için yeterlidir.
 
@@ -52,6 +58,8 @@ Bu itibarla, sanıklar A.. ve M.. hakkındaki hükmün, "suç konusu uyarıcı m
 
 ## Yargıtay 4. CD 2025/11628 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1168702100)
+
 5237 sayılı Kanun'un 184/5. maddesinde düzenlenen "kişinin, ruhsatsız ya da ruhsata aykırı olarak yaptığı veya yaptırdığı binayı imar plânına ve ruhsatına uygun hale getirmesi halinde, bir ve ikinci fıkra hükümleri gereğince kamu davası açılmaz, açılmış olan kamu davası düşer, mahkum olunan ceza bütün sonuçlarıyla ortadan kalkar. " şeklindeki düzenleme ve sanığın 04.12.2024 tarihli temyiz dilekçesinde suça konu binanın depremde tamamen yıkıldığını beyan etmesi karşısında, mahkemesince suça konu binanın depremde yıkılıp yıkılmadığı araştırılarak sonuca göre ayrıca sanık hakkında TCK'nın 184/5. maddesinin uygulanma koşulları oluşup oluşmadığı tartışılarak sanığın hukuki durumunun belirlenmesi gerektiğinden karar bu yönüyle hukuka aykırı görülmüştür …
 
 …
@@ -60,6 +68,8 @@ Gerekçe bölümünde açıklanan nedenlerle Yerel Mahkeme kararına yönelik sa
 
 ## Yargıtay 4. CD 2025/7973 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163131600)
+
 5237 sayılı Kanun'un 184/5. maddesinde düzenlenen "kişinin, ruhsatsız ya da ruhsata aykırı olarak yaptığı veya yaptırdığı binayı imar plânına ve ruhsatına uygun hale getirmesi halinde, bir ve ikinci fıkra hükümleri gereğince kamu davası açılmaz, açılmış olan kamu davası düşer, mahkum olunan ceza bütün sonuçlarıyla ortadan kalkar. " şeklindeki düzenleme ve sanığın aşamalarda suça konu binayı 2015-2016 yıllarında yaptığını savunması, 23.05.2016 havale tarihli bilirkişi raporuna göre suça konu yapının 31.12.2017 tarihinden önce yapıldığının anlaşılması, Antalya Valiliği Çevre Şehircilik ve İklim Değişikliği İl Müdürlüğünün 08.02.2023 tarihli yazısına göre yapı kayıt belgesinin aktif olduğunun belirtilmesi karşısında, sanık hakkında 5237 sayılı Kanun'un 184/5. maddesi uyarınca düşme kararı verilmesi gerektiğinin gözetilmemesi, …
 
 …
@@ -67,6 +77,8 @@ Gerekçe bölümünde açıklanan nedenlerle Yerel Mahkeme kararına yönelik sa
 Gerekçe bölümünde açıklanan nedenlerle Yerel Mahkeme kararına yönelik sanık ve katılan vekilinin temyiz istekleri yerinde görüldüğünden hükmün, 1412 sayılı Kanun'un 321. maddesi gereği, Tebliğnameye uygun olarak, oy birliğiyle BOZULMASINA …
 
 ## Yargıtay 4. CD 2024/8880 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1066321200)
 
 İlk Derece Mahkemesince sanık hakkında imar kirliliğine neden olma suçundan 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 184 üncü maddesinin birinci fıkrası ile 62 nci ve 52 nci maddeleri uyarınca 6.000 TL adli para cezası ile cezalandırılmasına karar verilmiştir.
 
@@ -80,6 +92,8 @@ Gerekçe bölümünde açıklanan nedenle katılan vekilinin temyiz istemi yerin
 
 ## Yargıtay 8. CD 2024/7557 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1091685900)
+
 B.1. 5237 sayılı Kanun'un 188 inci maddesinin beşinci fıkrasının uygulanabilmesi için aynı Kanun'un 188 inci maddesinin üçüncü fıkrasında öngörülen "uyuşturucu veya uyarıca maddeleri ruhsatsız veya ruhsata aykırı olarak ülke içinde satma, satışa arz etme, başkalarına verme, sevk etme, nakletme, depolama, satın alma, kabul etme, bulundurma" şeklindeki suçun seçimlik hareketlerinden birinin, üç veya daha fazla kişi tarafından müşterek fail olarak birlikte gerçekleştirilmesi, bir başka anlatımla müşterek faillerin "aynı yönde" hareket etmeleri ve bir olay üzerine "aynı amaç" doğrultusunda üç veya daha fazla sanığın iradelerinin birleşmesi gerektiği, …
 
 …
@@ -87,6 +101,8 @@ B.1. 5237 sayılı Kanun'un 188 inci maddesinin beşinci fıkrasının uygulanab
 Gerekçe bölümünün (B) bendinde açıklanan nedenlerle sanıklar ve müdafilerinin temyiz istemleri yerinde görüldüğünden Gaziantep Bölge Adliye Mahkemesi 5. Ceza Dairesinin, 01.12.2022 tarihli ve 2022/2815 Esas, 2022/2185 Karar sayılı kararının 5271 sayılı Kanun’un 302 nci maddesinin ikinci fıkrası gereği, Tebliğname'ye aykırı olarak, oy birliğiyle BOZULMASINA …
 
 ## Yargıtay 12. CD 2024/7513 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108560200)
 
 Mahkemece, sanık savunması, bilirkişi raporu ile tüm dosya kapsamı birlikte değerlendirildiğinde; sanığın ... Mahallesi, ...
 
@@ -99,6 +115,8 @@ Yargılama sürecindeki işlemlerin usûl ve kanuna uygun olarak yapıldığı, 
 
 ## Yargıtay 4. CD 2023/21326 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/944787100)
+
 18/05/2018 tarih ve 30425 sayılı Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 7143 sayılı Kanun'un 16 ncı maddesi ile 3194 sayılı İmar Kanunu'na eklenen geçici 16 ncı maddesinde, ruhsatsız veya ruhsat ve eklerine aykırı yapıların kayıt altına alınması ve imar barışının sağlanması amacıyla yapı kayıt belgesi verilebileceği hükme bağlanmış olup, dosyadaki tapu kaydına göre dava konusu yerin 3. derece doğal sit alanı içinde kaldığının anlaşılması karşısında;
 2863 sayılı Kanun kapsamında kalan yere tezahürü bulunmayan bahse konu düzenlemenin, imar kirliliğine neden olma suçunun unsurlarını etkilemeyeceği, zira, yapı kayıt belgesi verilmesinin, ruhsatsız veya ruhsat ve eklerine aykırı yapıların kayıt altına alınmasını sağlamakla birlikte, korunması gerekli taşınmaz kültür ve tabiat varlıkları ve koruma alanları ile sit alanlarında, kültür varlıkları yönünden koruma bölge kurullarından, tabiat varlıkları ve doğal sit alanları yönünden Çevre ve Şehircilik İl Müdürlüklerinden izin alınmaksızın gerçekleştirilen inşai ve fiziki müdahaleleri hukuka uygun hale getirmeyeceği anlaşılmakla yerinde görülmeyen gerekçeyle sanık hakkında yapı kayıt belgesi alındığından bahisle açılan kamu davasının düşmesine karar verilmesi, …
 
@@ -108,9 +126,13 @@ Gerekçe bölümünde açıklanan nedenle Yerel Mahkemenin kararına yönelik ka
 
 ## Yargıtay 10. CD 2023/10049 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/976204700)
+
 İlk Derece Mahkemesince kabul edilen olay ve olgular ile hukuki nitelendirme ve uygulama konusunda, Bölge Adliye Mahkemesince, hükümde isabetsizlik görülmediği gerekçesi ile istinaf başvurusunun esastan reddine karar verilmiştir.
 
 ## Yargıtay 7. HD 2022/2954 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/763679900)
 
 Davacı vekili, davalının .... Noterliği’nin 07.02.1996 tarihli satış vaadi sözleşmesiyle ile dava konusu dükkanı dava dışı ...’e satmayı vaat ettiğini, satış vaadi sözleşmesi sonrasında yapılan kadastro çalışmaları sonrasında taşınmazın 166 ada 13 parsel olarak tapuya kaydedildiğini, dava dışı ...’in ... Noterliği’nin 19.08.1997 tarihli, satış vaadi sözleşmesiyle dükkanı davacıya satmayı vaat ettiğini, satış bedelini nakden ve tamamen ödediğini, dükkanın sözleşme tarihinden beri davacı tarafından kullanıldığını, davalının taşınmazı tapuda devretmediği gibi meni müdahale davası açtığını belirterek tapu iptali ve tescil talebinde bulunmuştur.
 
@@ -131,6 +153,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalılar vekilinin temyiz itirazını
 
 ## Yargıtay 4. CD 2021/29895 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/717949900)
+
 TCK'nın 184/5. maddesinin uygulanabilmesi için kişinin, ruhsatsız ya da ruhsata aykırı yaptığı veya yaptırdığı binayı imar planına ve ruhsatına uygun hale getirmesi ya da imar planına ilişkin aykırılığın giderilmesi gerekir.
 Katılan ...’nin 02/02/2016 tarihli cevabi yazısında suça konu yapıyla ilgili olarak yıkımın gerçekleştirildiği ancak buna rağmen suça konu inşaata devam edildiğinin belirtilmesi ile yıkım tutanağında yıkımın kısmi olarak gerçekleştirildiğinin bildirilmesi karşısında, yalnızca sanık müdafisinin dosyaya sunmuş olduğu fotoğraflarla ile yetinilerek yapıların bina vasfında olmadığı şeklinde karar verilemeyeceği hususu da dikkate alınarak, mahallinde yapılacak keşif neticesinde alınacak uzman bilirkişi raporuyla, suça konu yapının bina vasfında olup olmadığı, 13/02/2015 tarihli yapı tatil tutanağında belirtilen aykırılıkların tamamen ortadan kaldırılıp kaldırılmadığı, kaldırılmış ise katılan Belediyenin yıkımdan sonra da inşaata devam edildiği şeklindeki yazısı göz önüne alınıp devam eden inşaatın imar kirliliğine neden olup olmadığının tespit edilmesinden sonra sanığın hukuki durumunun belirlenmesi gerekirken eksik araştırma ve yetersiz gerekçe ile karar verilmesi, …
 
@@ -139,6 +163,8 @@ Hükümden sonra 18/05/2018 tarih ve 30425 sayılı Resmi Gazete'de yayımlanara
 Bozmayı gerektirmiş ve katılan ... vekilinin temyiz nedenleri yerinde görüldüğünden tebliğnameye aykırı olarak, HÜKMÜN BOZULMASINA …
 
 ## Yargıtay 15. HD 2021/65 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/634363400)
 
 Dava, eser sözleşmesinin bir türü olan arsa payı karşılığı inşaat sözleşmesi gereğince tapu iptâli ve tescil istemine ilişkindir.
 
@@ -161,16 +187,22 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalılar vekillerinin karar düzeltme
 
 ## Yargıtay 18. CD 2020/591 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/576988900)
+
 TCK'nın 184/5. maddesinde yer verilen “Kişinin, ruhsatsız ya da ruhsata aykırı olarak yaptığı veya yaptırdığı binayı imar planına ve ruhsatına uygun hale getirmesi halinde, bir ve ikinci fıkra hükümleri gereğince kamu davası açılmaz, açılmış olan kamu davası düşer, mahkum olunan ceza bütün sonuçlarıyla ortadan kalkar.” şeklindeki düzenleme karşısında, sanığın daha önceden ruhsatsız olarak yapmış olduğu yapıyı ruhsata uygun hale getirmesi nedeniyle sanık hakkında düşme kararı verilmesi gerekirken, yazılı şekilde hüküm kurulması, …
 
 Kanuna aykırı, sanık ... müdafii ve O Yer Cumhuriyet Savcısının temyiz iddiaları yerinde görüldüğünden, hükmün bu nedenle BOZULMASINA …
 
 ## Yargıtay 18. CD 2019/6893 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/517087600)
+
 Etkin pişmanlıkla ilgili bu genel açıklamalardan sonra uyuşmazlık konusu bakımından ruhsatsız ve ruhsata aykırı yapılar ile ilgili 3194 sayılı İmar Kanunu'ndaki düzenlemelerin de gözden geçirilmesi gerekmektedir. Ruhsat alınmadan ya da ruhsat ve eklerine aykırı yapı yapılması durumunda idarenin hangi eylem ve işlemlerde bulunacağı İmar Kanunu'nun 32. maddesinde düzenlenmiş olup; idarece yapının ruhsatsız ya da ruhsat ve eklerine aykırı yapılmış olduğunun herhangi bir şekilde öğrenilmesi durumunda hemen inşaatın mevcut halinin tespit edilip yapının mühürlenerek inşaatın durdurulacağı hüküm altına alınmıştır. İdare, yapının ruhsatsız ya da ruhsat ve eklerine aykırı yapılmış olduğunu tespit ettiği takdirde inşaatın ne şekilde ruhsat veya eklerine aykırı olduğunu tutanağa geçirecek ve yapının durdurulmasına ilişkin düzenlenen bu tutanağın bir sureti yapıya asılacaktır. Askı tarihinde yapı sahibine karar tebliğ edilmiş sayılır. Bu tarihten başlamak üzere yapı sahibine ruhsat alması ya da yapıyı ruhsata uygun hale getirmesi için 1 ayı geçmemek kaydı ile süre verilir.
 Yapı sahibi bu sürede ruhsat alır ya da yapıyı ruhsata uygun hale getirirse ilgili idareden mührün kaldırılarak inşaata devam edebilmesi için izin ister. İlgili idare yaptığı incelemede eksikliklerin giderildiği kanaatine ulaşırsa mührün kaldırılmasına ve inşaata devam edilmesine izin verir. İnşaat mühürlendikten sonra herhangi bir nedenle inşaata devam olunması halinde, sağlam bırakılmış olsa bile mühür sökülmüş (fek edilmiş) sayılır ve Türk Ceza Kanunu'nun mühür fekkine ilişkin hükümleri uygulanır. Yapı sahibi, idarenin kendisine verdiği süre içerisinde ruhsat almaz ya da yapıyı ruhsat ve eklerine uygun hale getirmez ise varsa ruhsat iptal edilir, ruhsata aykırı veya ruhsatsız yapılan bina, belediye encümeni veya il idare kurulu kararını müteakip, belediye veya valilikçe yıktırılır ve masrafı yapı sahibinden tahsil edilir. İmar Kanunu'nun 32. maddesi uyarınca yapı sahibi yerine idarece yapılan yıkımın masraflarının tahsili imar para cezası niteliğinde olmayıp, bu nedenle yapı sahibinden sadece yapılan masrafların bedeli istenebilir.
 
 ## Yargıtay 18. CD 2018/6909 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/434184200)
 
 İstem yazısında: “5237 sayılı Türk Ceza Kanunu’nun 184/5. maddesinin “Kişinin, ruhsatsız ya da ruhsata aykırı olarak yaptığı veya yaptırdığı binayı imar plânına ve ruhsatına uygun hale getirmesi halinde, bir ve ikinci fıkra hükümleri gereğince kamu davası açılmaz, açılmış olan kamu davası düşer, mahkum olunan ceza bütün sonuçlarıyla ortadan kalkar.” şeklindeki düzenlendiği, dosya kapsamına göre, sanığın inşaat ruhsatı almadan kaçak inşaat yapmak şeklinde kabul edilen eyleminden verilen mahkumiyet kararının kesinleşmesini müteakip, 25/07/2017 tarihli dilekçesi ekinde ibraz ettiği Akkuş Belediye Başkanlığı İmar ve Şehircilik Müdürlüğü'nün 23/06/2017 tarihli ve 2470 sayılı yazısı ile yargılamaya konu yapı ruhsatının 25/07/2017 tarihi itibarıyla alınmış olduğunun bildirilmesi karşısında, mahkum olunan cezanın bütün sonuçları ile birlikte ortadan kaldırılmasına karar verilmesi gerekirken, yazılı şekilde karar verilmesinde isabet görülmemiştir.” Denilmektedir.
 
@@ -179,6 +211,8 @@ Yapı sahibi bu sürede ruhsat alır ya da yapıyı ruhsata uygun hale getirirse
 Akkuş Asliye Ceza Mahkemesi'nin 25/07/2017 tarihli ve 2015/94 esas, 2017/48 karar sayılı ek kararının, 5271 sayılı CMK’nın 309. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 15. HD 2018/2952 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/431768200)
 
 Dava, Kat Karşılığı İnşaat Sözleşmesi'ne aykırılık sebebiyle arsa sahibi tarafından açılan iskan ruhsatının alınabilmesi için nama ifaya izin ve masrafların tahsili, alacak ve kira gelir kaybı istemine ilişkin olup, mahkemece davanın kısmen kabulüne dair verilen karar, taraf vekillerince temyiz edilmiştir.
 
@@ -197,12 +231,16 @@ SONUÇ: Yukarıda yazılı nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 18. CD 2016/2494 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/219274900)
+
 TCK'nın 184/5. maddesinin uygulanabilmesi için kişinin, ruhsatsız ya da ruhsata aykırı yaptığı veya yaptırdığı binayı imar planına ve ruhsatına uygun hale getirmesi gerekir. Sanık müdafinin 24.10.2013 tarihli celse de, suça konu imalatlara dair izin alındığı yönündeki savunması, bu savunmayı destekleyen karardan sonra Antalya 4.
 Asliye Hukuk Mahkemesine yaptırılan tespit neticesinde alınan bilirkişi raporu ile Antalya Tabiat Varlıklarını Koruma Bölge Komisyonunun “suça konu güneşlenme platformu uygulama projesinin falezlerin topografik doğal yapısına zarar vermeyecek şekilde yapılması ayrıca talep edilen alanın falezler üzerinde taşıyıcı görevi yapan temel alanlarındaki beton kütlelerin, falezlerin doğal yapısına uygun aynı taş malzeme ile gizlenmesi, çelik konstrüksiyon yapının falezlerin doğal rengine uygun olarak boyanması, platformun korkulukları, zemin kaplaması ile merdiven korkuluklarının ahşap malzemeden yapılması koşuluyla projenin tasdikinin uygun olduğu” yönündeki 07.05.2012 ve 21.05.2012 tarihli kararları karşısında, mahallinde yapılacak keşif neticesinde alınacak uzman bilirkişi raporuyla, yapılan imalatların Antalya Tabiat Varlıklarını Koruma Bölge Komisyonunun 07.05.2012 ve 21.05.2012 tarihli kararlarına uygun hale getirilip getirilmediğinin tespit edilmesinden sonra sanığın hukuki durumunun belirlenmesi gerekirken eksik araştırma ve yetersiz gerekçe ile karar verilmesi, …
 
 Kanuna aykırı ve sanık ... müdafinin temyiz nedenleri yerinde görüldüğünden tebliğnameye uygun olarak HÜKÜMLERİN BOZULMASINA …
 
 ## Yargıtay 23. HD 2016/2154 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/237639900)
 
 Davacılar vekili, davalıların babası arsa sahibi.... ile 29.12.1988 tarihinde, bir kısım müvekkillerinin murisi ...nün ortağı....nin aralarında arsa payı karşılığı inşaat yapım sözleşmesi imzaladıklarını, daha sonra....'nin hissesini diğer bir kısım müvekkilerinin murisi....'ye devrettiğini, bu devir işleminin arsa sahibi ....'ın muvafakatiyle gerçekleştiğini, böylece muris....'nün birlikte ortak çalışarak binayı bitirip teslim ettiklerini, kat irtifakında bütün bağımsız bölümlerin arsa sahibi.... adına tescil edildiğini, yüklenicilerin hak ettikleri bağımsız bölümlerin tescillerini kendi üzerine yapamadıklarını, hangilerine müşteri çıkmışsa o müşteriye arsa sahibi üzerinden satış yapıldığını, yüklenicilerin bu konuda arsa sahibine güvendiklerini, arsa sahibi .... vefat edince kendisine kalan bağımsız bölümler ile henüz yükleniciler adına tescil işlemi yapılamış olan ve sözleşmeye göre yüklenicilere ait olan 1, 2 ve 3 bağımsız bölüm no'lu üç adet dükkan vasıflı taşınmazların davalı mirasçılara veraset ve intikal yoluyla geçtiğini, tapu sicilinde davalılar adına kayıtlı olan bu taşınmazların gerçek malikinin müvekkilleri olduğunu ileri sürerek, bu üç bağımsız bölümün tapu
 kayıtlarının iptali ile müvekkilleri adına tescilini talep ve dava etmiştir.

@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2020/10933 E., 2021/4062 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/668853200)
+
 İstanbul ili, Arnavutköy ilçesi, … Mahallesi, … Mevkii, … sayılı parseli kapsayan alanda İstanbul Büyükşehir Belediye Meclisinin … tarih ve … sayılı kararı ile onaylanan 1/5000 ölçekli nazım imar planı ile … tarih ve … sayılı kararı ile onaylanan 1/5000 ölçekli nazım imar planı değişikliğinin iptali istemiyle açılmıştır.
 
 …
@@ -43,6 +45,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin ... İdare Mahkemesin
 
 ## Danıştay İdare Dava Daireleri Kurulu 2021/155 E., 2021/1138 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685464400)
+
 Kırklareli ili, Lüleburgaz ilçesi, …Mahallesi, … ada, … parsel sayılı taşınmaza ilişkin Hazine ve Maliye Bakanlığı Özelleştirme İdaresi Başkanlığı tarafından hazırlanarak 02/01/2020 tarih ve 642 sayılı Cumhurbaşkanlığı kararı ile onaylanan 1/5000 ölçekli nazım ve 1/1000 ölçekli uygulama imar planının iptali istenilmiştir.
 
 …
@@ -58,6 +62,8 @@ Dosyada bulunan bilgi ve belgelerin incelenmesinden; Danıştay Altıncı Daires
 Davanın yukarıda özetlenen gerekçeyle süre aşımı nedeniyle reddine ilişkin Danıştay Altıncı Dairesinin temyize konu 04/11/2020 tarih ve E:2020/6562, K:2020/10361 sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2017/1196 E., 2020/11602 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/636767700)
 
 İstanbul Büyükşehir Belediye Meclisinin … tarihli, … sayılı kararıyla kabul edilen 1/5000 ölçekli TEM Güneyi Nazım İmar Planı ile aynı belediye meclisinin … tarihli, … sayılı kararıyla değiştirilerek onaylanan 1/1000 ölçekli Esenyurt TEM Güneyi 1. Etap Uygulama İmar Planının, İstanbul ili, Esenyurt ilçesi, Kıraç Mahallesi, … sayılı parsele (yeni … ada, … sayılı parsel) ilişkin kısmının iptali istenilmiştir.
 
@@ -76,6 +82,8 @@ Temyize konu kararda; dosyanın ve yerinde yaptırılan keşif ve bilirkişi inc
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize konu … İdare Mahkemesinin … tarih ve E: …
 
 ## Danıştay 14. D. 2015/4044 E., 2016/707 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1164528800)
 
 …
 

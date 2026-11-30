@@ -30,6 +30,8 @@ Yoksa alacaklının genel haciz yolu veya iflas yoluyla takip yapabilmesi mümk�
 
 ## Yargıtay HGK 2023/825 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/948067600)
+
 1\. 2004 sayılı Kanun’un 45 inci maddesinin birinci fıkrası “önce rehne müracaat zorunluluğu” olarak ifade edilen kuralı düzenlemektedir. İcra ve İflas hukuku sistemimize göre kural olarak alacağı rehinle temin edilmiş olan alacaklı, borcun ödenmemesi hâlinde öncelikle rehnin paraya çevrilmesi yolu ile takip yapmak zorundadır. İcra ve iflas hukukunda kural önce rehnin paraya çevrilmesi yoluyla takip yapılması olmakla birlikte, bu kuralın istisnaları da bulunmaktadır. 2004 sayılı Kanun’un 45 inci maddesinin üçüncü fıkrası ile 167 nci maddesinin birinci fıkrası uyarınca alacağı bir kambiyo senedine bağlı olan alacaklı alacak rehinle temin edilmiş olsa bile, doğruca kambiyo senetlerine mahsus haciz veya (borçlu iflasa tabi ise) iflas yoluna başvurabilir. 2004 sayılı Kanun’un 45 inci maddesinin üçüncü fıkrası hükmü nedeniyle ayrıca 167 nci maddesinin birinci fıkrasında “alacak rehinle temin edilmiş olsa bile” ibaresine yer verilmesi sadece bir tekrardan ibarettir.
 
 Alacaklının alacağı hem rehin ile teminat altına alınmış hem de kambiyo senedine bağlanmış ise alacaklı sıra gözetilmeksizin rehnin paraya çevrilmesi yolu ile takip yollarına veya kambiyo senetlerine özgü haciz yolu ile takip yollarından birine başvurabilir. 2004 sayılı Kanun’un 45 inci maddesinde önce rehne başvurulması kuralına yer verildikten sonra istisnalarına yer verilmiş olması karşısında, aynı anda tahsilde tekerrür etmemek kaydıyla da olsa aynı alacaktan dolayı aynı borçluya karşı her iki takibe de aynı anda başvurulabileceği sonucuna varılamaz. Bu durumda alacaklı her iki takip yolundan birini tercih etmek bakımından serbesttir. Dolayısıyla alacaklı bu takip yollarından birini tercih ederek takip başlattığında bu icra takibi devam ederken aynı alacak için “tahsilde tekerrür olmamak” kaydı içerse bile diğer takip yoluna başvuramaz. Aksi halde aynı alacak için aynı borçluya karşı derdest bir icra takibi var iken mükerrer olarak ikinci bir takibin yapılması söz konusu olur. İcra takibinin türleri farklı olsa bile her iki icra takibindeki para alacağı da aynı hukuki ilişkiden doğmuş olduğundan mükerrerlik meydana gelir.
@@ -60,6 +62,8 @@ VI. SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlar
 
 ## Yargıtay 12. HD 2025/6790 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186617000)
+
 Yapılan temyiz incelemesinde şikayet eden ... ...Şti.'nin de aralarında bulunduğu bir kısım borçlular aleyhine genel kredi sözleşme tarihi ve miktarı ile düzenleme tarihi ve miktarı aynı olan senede dayalı olarak 25.09.2018 tarihinde "tahsilde ve takipte tekerrür oluşturmamak" kaydı ile kambiyo senetlerine mahsus haciz yoluyla takip başlatıldığı, 11.08.2021 tarihinde de şikayet eden ... ...Şti.'ne karşı kambiyo takibine konu senet ile aynı tarih ve miktarlı Genel Kredi Sözleşmesine dayalı olarak tahsilde tekerrür olmamak şartı ile ipoteğin paraya çevrilmesi yoluyla takip başlatıldığı, İlk Derece ve Bölge Adliye Mahkemesi değerlendirmesinin aksine her iki takipte de "tahsilde tekerrür olmamak" kaydının bulunduğu, Genel Kredi Sözleşmesine ve ipotek belgesine göre şikayet eden şirketin asıl borçlu ve ipotek veren olduğu, kambiyo takibine konu senette de keşideci durumunda olduğu, tüm deliller birlikte değerlendirildiğinde aynı alacağa ilişkin iki ayrı takibin başlatıldığı anlaşılmakta olup, alacaklının İİK'nın 45. maddesi gereği var olan tercih hakkını ilk önce kambiyo takibinden yana kullandıktan sonra rehnin paraya çevrilmesi yoluyla takip başlatamayacağından, İlk Derece
 Mahkemesince şikayetin kabulüne karar vermek gerekirken, belirtilen şekilde karar verilmesi bozmayı gerektirmiştir.
 
@@ -69,9 +73,13 @@ Ankara 3. İcra Hukuk Mahkemesinin 08.07.2024 tarih ve 2024/376 Esas-2024/872 Ka
 
 ## Yargıtay 12. HD 2025/5875 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175556400)
+
 Somut olayda İİK’nun 45/3 maddesine aykırı olacak alacaklı tercih hakkını kambiyo takibinden yana kullandıktan sonra aynı alacaklıyla ilgili başlatılan ipotekli takip derdest olup bu takip yapmasında hukuki yararı olmadığı ve kamu düzenine ilişkin süresiz şikayete tabi olduğu Yargıtay’ın yerleşik içtihatlarının bir gereğidir. O halde bu hususun ihale öncesi şikayet yolu ile ileri sürülmese de kamu düzenine ilişkin kararı nedeniyle ihalenin feshi gerekir.
 
 ## Yargıtay 11. HD 2025/4792 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177090400)
 
 Davacı vekili dava dilekçesinde; davalı şirket, müvekkili banka ile imzalanan genel kredi sözleşmesine istinaden kullanmış olduğu kredi borçlarını zamanında ödemediği için hesapların kat edildiğini, anılan sözleşmeyi diğer davalının müteselsil kefil olarak imzaladığını, müteselsil kefilin diğer davalı şirketin ortak ve yetkilisi olması nedeniyle eş rızasına gerek bulunmadığını; sözleşme kapsamında davalı şirkete taksitli ticari kredi kullandırıldığını borçların geri ödemesinin aksaması üzerine hesaplar kat edilerek borçlulara ihtarnamenin keşide edilmesine rağmen herhangi bir ödeme yapılmaması üzerine İstanbul Anadolu 21. İcra Müdürlüğü'nün 2019/23351 E. sayılı icra dosyası üzerinden takibe geçildiğini, itirazın haksız olduğunu, tahsilde tekerrür olmamak kaydıyla davalılar hakkında genel haciz yolu ile takip yapıldığını, şirket hakkında İstanbul 10.
 
@@ -92,6 +100,8 @@ VI. SONUÇ: Yukarda (1) numaralı bentte açıklanan nedenlerle davacı vekilini
 
 ## Yargıtay 3. HD 2025/987 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157786900)
+
 Davacı vekili; davalı banka tarafından dava dışı ..... San. ve Tic.
 
 …
@@ -110,6 +120,8 @@ Açıklanan nedenlerle dava konusu ipoteğin konut kredisinin teminatı olduğu 
 
 ## Yargıtay 11. HD 2024/4576 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044675800)
+
 Davacı vekili dava dilekçesinde; müvekkili banka ile dava dışı ... Yapı San. Ltd Şti. arasında imzalanan genel kredi ve Business Card (Ticari Kredi Kartı) sözleşmelerine istinaden asıl borçlu şirkete kredi tahsis edildiğini, davalının kredi lehtarı şirketin yetkilisi olup, kredi sözleşmelerini müteselsil kefil sıfatı ile imzaladığını, kredi geri ödemelerinin aksaması ve borcun ödenmemesi üzerine, hesabın kat edilerek borçlulara ihtarname keşide edildiğini, alacağın tahsili için girişilen icra takibinin itiraz sonucu durduğunu ileri sürerek itirazın iptaline ve takibin devamına karar verilmesini talep etmiştir.
 
 …
@@ -127,6 +139,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 12. HD 2024/516 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1019727000)
+
 Somut uyuşmazlığın incelenmesinde; alacaklı tarafından asıl borçlu ve ipotek veren sıfatı ile şikayetçi borçlu hakkında 13.11.2020 tarihinde ipoteğin paraya çevrilmesi yolu ile ilamlı icra takibi başlatıldığı, şikayet konusu İstanbul ... 17. İcra Müdürlüğünün 2021/14982 esas sayılı kambiyo senetlerine özgü takip dosyası ile şikayetçi borçlu ... hakkında 01.09.2021 tarihinde bonoya dayalı kambiyo senetlerine mahsus haciz yolu ile takibe geçildiği, takip talebinde de “İstanbul ... 17. İcra dairesinin 2020/22357 esas sayılı dosyası ile tahsilde tekerrür etmemek kaydı ile” ibarelerinin yazılı olduğu, İstanbul ... 17.
 İcra müdürlüğünün 2020/22357 esas sayılı takip dosyasının ipoteğin paraya çevrilmesi yolu ile ilamlı takip niteliğinde bulunduğu ve halen derdest olduğu gözetildiğinde; yukarıda anılan kanun hükümleri uyarınca borç ipotek ile temin edilmiş olsa bile elinde kambiyo senedi bulunan alacaklı, kambiyo senetlerine mahsus haciz yolu ile takip yapabilirse de öncelikle ipoteğin paraya çevrilmesi yoluyla takibe geçildiğinden alacaklı tercih hakkını bu takip türünden yana kullanmış olup bu kural önce başlatılan ipoteğin paraya çevrilmesi yoluyla takipte ipotek limiti olan 500.000,00 TL ile sınırlı olmak kaydıyla takibin başlatıldığı, kambiyo senetlerine özgü haciz yolu ile takip talebine konu alacağın ise 15.000.000,00 TL olup bu takip talebinde ipoteğin paraya çevrilmesi yolu ile takibin yapıldığı İstanbul ... 17.
 İcra Müdürlüğünün 2021/14982 sayılı dosyası ile tahsilde tekerrür etmeme kaydının konulduğu için ipotekli takibe konu 500.000,00 TL ipotek limiti kadar mükerrerlik (derdestlik) söz konusu olduğu anlaşılmakla, kambiyo senetlerine mahsus haciz yolu ile takibin mükerrer olan 500.000,00 TL'lik kısmı için iptali gerekir iken takibin tamamen iptali şeklinde hüküm tesiri isabetsiz olup bozmayı gerektirmiştir. Şu hale göre her iki takibe konu alacağın kredi sözleşmesinden kaynaklandığı çekişmesiz olup, alacağın ipotekle temin edilen kısmı ipotek limiti olan 500.000,00 TL olup, bu miktar yönünden yapılan kambiyo senedine dayalı takibin, ipoteğin paraya çevrilmesi yolu ile takip karşısında mükerrer (derdest) olduğundan ve takibin bu miktar kadar kısmının iptali gerekmekte iken takibin tümden iptali şeklinde yazılı şekilde hüküm tesisi isabetsiz olup bozmayı gerektirmiştir.
@@ -135,6 +149,8 @@ SONUÇ: Alacaklının temyiz itirazlarının kısmen kabulü ile yukarıda yazı
 
 ## Yargıtay 12. HD 2024/275 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998969800)
+
 Her ne kadar daha önce başlatılan ipotekli takip, takip konusu ipotekli taşınmazların ihalesi sonucunda rehin açığı belgesi ile 16.02.2022 tarihinde kapatılmış ise de; mükerrerliğin, şikayete konu icra takibi tarihi itibariyle değerlendirilmesi gerektiği tabii olup, şikayet konusu kambiyo takibinin 03.01.2018 tarihinde başlatıldığı görülmekle, bu tarihte ipotekli taşınmazların henüz satılmadığı ve ipotekli takibin sona ermediği anlaşıldığından, alacaklının tercih hakkını ipotekli takip türünden yana kullandığının ve aynı borca ilişkin olarak başlatılan kambiyo takibinin mükerrer olduğunun kabulü gerekir. Aksi halde aynı alacak için aynı borçluya karşı derdest bir icra takibi var iken mükerrer olarak ikinci bir takibin yapılması söz konusu olur. Bu husus kamu düzeni ile ilgili olup süresiz şikayete tabidir. Nitekim 20.01.2023 tarih ve 2021/2 E. - 2023/1 K. sayılı Yargıtay İçtihadı Birleştirme kararında da aynı husus benimsenmiştir.
 
 …
@@ -142,6 +158,8 @@ Her ne kadar daha önce başlatılan ipotekli takip, takip konusu ipotekli taş�
 SONUÇ : Şikayetçi borçluların temyiz itirazlarının kısmen kabulü ile yukarıda yazılı nedenlerle 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesinin göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 373/1. maddesi uyarınca, İstanbul Bölge Adliye Mahkemesi 21. Hukuk Dairesinin 27.12.2022 tarih ve 2022/2145 E. - 2022/3912 K. sayılı kararının KALDIRILMASINA ve İstanbul 18. İcra Hukuk Mahkemesinin 24.3.2022 tarih ve 2021/904 E. - 2022/390 K. sayılı kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2023/6536 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/994553700)
 
 Davacı vekili dava dilekçesinde; müvekkili ... ve oğlu ... 'ın davalı ... San. ve Tic.
 
@@ -163,6 +181,8 @@ Mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 12. HD 2023/5600 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/949573400)
+
 Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; alacaklı banka tarafından 24.05.2017 ve 26.05.2017 tarihli genel kredi sözleşmeleri ve ihtarnameye dayalı olarak müşterek borçlu ve müteselsil kefiller aleyhine 17.12.2018 tarihinde genel haciz yoluyla ilamsız takip başlatıldığı, ayrıca ... 4.
 İcra Müdürlüğü’nün 2018/11641 Esas sayılı dosyasında 17.09.2018 tarihinde ipoteğin paraya çevrilmesi yoluyla takibe geçildiği, bu takip dosyasında yer alan ve davacı tarafından delil olarak dosyaya sunulan ipotek resmi senetlerinde, dava dışı taşınmaz maliki tarafından şikayetçi borçlunun davalı banka ile yapmış olduğu veya yapacağı ...borçlu, keşideci,....kefil,...ve sair sıfatlarla imzasını havi olarak işleme kabul ettiği ...sözleşme....gibi her türlü sebepten doğmuş ve doğacak borçlarının teminatı olarak ipotekler tesis edildiği, şikayetçi borçlunun kefalet borcunun, bu ipoteklerin teminatı kapsamında olduğu, İİK'nın 45. maddesinin amir hükmü gereği hakkında öncelikle rehnin paraya çevrilmesi yoluyla takip yapılmasının zorunlu olduğu, amir yasa hükmü karşısında sözleşmede yer alan aksi düzenlemenin hüküm ifade etmeyeceği, İlk Derece Mahkemesince borçlunun şikayetinin kabulü ile takibin iptaline karar verilmesi gerekirken şikayetin reddine karar verilmesinin isabetsiz olduğu gerekçesi ile istinaf başvurusunun kabulü ile kararın HMK 353/1-b(2) maddesi uyarınca kaldırılmasına, davanın kabulü ile ... 1.
 İcra Müdürlüğünün 2018/15597 Esas sayılı dosyasında yürütülen genel haciz yoluyla ilamsız takibin iptaline karar verilmiştir.
@@ -173,6 +193,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanun ile deği�
 
 ## Yargıtay 12. HD 2023/5458 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009509800)
+
 Alacaklı tarafından borçlular aleyhine ipoteğin paraya çevrilmesi yoluyla başlatılan ilamsız icra takibine karşı borçluların icra mahkemesine başvurularında; aynı alacağa dayalı olarak alacaklı tarafından şikayete konu ipotekli takipten önce ... İcra Müdürlüğünün 2021/974 E. ve 2021/976 E. sayılı dosyalarında sırasıyla kambiyo senetlerine mahsus ve genel haciz yoluyla ilamsız icra takipleri başlatılması nedeniyle işbu ipotekli takibin mükerrer olduğunu ve sair şikayetlerini ileri sürerek takibin iptali ile tapunun 7 parselinde kayıtlı 1, 2 ve 3 bağımsız bölüm numaralı taşınmazlardaki ipoteklerin kaldırılmasını talep ettikleri, İlk Derece Mahkemesince, mükerrerlik iddiasının borca itiraz niteliğinde olduğu gerekçesiyle takibin şekline göre icra müdürlüğünde ileri sürülmesi gerektiği belirtilerek istemin reddine hükmedildiği, kararın şikayetçi borçlu tarafından istinaf edilmesi üzerine Bölge Adliye Mahkemesince aynı gerekçeyle başvurunun esastan reddine karar verildiği, kararın şikayetçi borçlular tarafından temyiz edildiği görülmüştür.
 
 …
@@ -180,6 +202,8 @@ Alacaklı tarafından borçlular aleyhine ipoteğin paraya çevrilmesi yoluyla b
 SONUÇ :Şikayetçi borçluların temyiz itirazlarının kısmen kabulü ile yukarıda yazılı nedenlerle 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesinin göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 373/1. maddesi uyarınca, ... Bölge Adliye Mahkemesi 12. Hukuk Dairesinin 07.10.2022 tarih ve 2022/957 E. - 2022/2107 K. sayılı kararının KALDIRILMASINA ve ... İcra Hukuk Mahkemesinin 01.02.2022 tarih ve 2021/94 E. - 2022/49 K. sayılı kararının BOZULMASINA …
 
 ## Yargıtay 12. HD 2023/4291 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919155300)
 
 Yargıtay İçtihadı Birleştirme Büyük Genel Kurulu'nun 20.01.2023 tarihli ve 2021/2 Esas 2023/1 Karar sayılı kararı ile de rehinle teminat altına alınmış ve ayrıca kambiyo senedine de bağlanmış alacağın tahsili amacıyla, borçlu aleyhine tahsilde tekerrür olmamak kaydı ile aynı anda ve sıra gözetilmeksizin hem rehnin paraya çevrilmesi yolu ile, hem de kambiyo senetlerine mahsus haciz yolu ile takip yapılamayacağı yönünde karar verilmiş olduğunun anlaşılmasına, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, uyuşmazlığa uygulanması gereken hukuk kuralları ile hukuki ilişkinin nitelendirilmesine, dava şartlarına, yargılama ve ispat kuralları ile kararda belirtilen gerekçelere göre usul ve kanuna uygun olup alacaklının temyiz dilekçesinde ileri sürülen nedenler kararın bozulmasını gerektirecek nitelikte görülmemiştir.
 
@@ -189,6 +213,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanun ile deği�
 
 ## Yargıtay 12. HD 2023/4019 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/940369000)
+
 İİK'nın 45. maddesinde rehinle temin edilmiş bir alacağın borçlusunun iflasa tabi şahıslardan olsa bile alacaklının yalnız rehnin paraya çevrilmesi yoluyla takip yapabileceği, poliçe ve emre muharrer senetlerle çekler hakkındaki 167. madde hükmünün mahfuz olduğu, söz konusu 167. maddede ise; alacağı çek, poliçe veya emre muharrer senede müstenit olan alacaklının, alacak rehinle temin edilmiş olsa bile, kambiyo senetlerine mahsus haciz yoluyla takipte bulunabileceği düzenlenmiştir.
 
 …
@@ -197,6 +223,8 @@ Ankara Bölge Adliye Mahkemesi 18. Hukuk Dairesinin 16.09.2022 tarih ve 2022/125
 
 ## Yargıtay 12. HD 2023/3771 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/925118000)
+
 Taraflar arasındaki kambiyo senedine özgü takipte usulsüz tebligat şikayeti, yetki, borca, faiz oranına, faize itiraz ile İİK'nın 45. maddesi uyarınca şikayetten dolayı yapılan yargılama sonunda İlk Derece Mahkemesince davanın kısmen kabulü ile yetkiye ve borca yönelik itirazın reddine, ödeme emrinin tebliğ tarihinin 29.07.2019 olarak düzeltilmesine, işlemiş faiz tutarının 2.136,99 TL olarak düzeltilmesine, 40.000,00 TL tazminatın davacıdan alınarak davalıya verilmesine, takibin devamına karar verilmiştir.
 
 …
@@ -204,6 +232,8 @@ Taraflar arasındaki kambiyo senedine özgü takipte usulsüz tebligat şikayeti
 Temyiz olunan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanunun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 370. maddeleri uyarınca ONANMASINA …
 
 ## Yargıtay 12. HD 2023/3315 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/932215700)
 
 Davalı alacaklı cevap dilekçesinde; şikayetçilere çıkarılan ihtarnamelerin usulüne uygun olarak tebliğ edildiğini, limit aşımı dışındaki şikayet nedenlerinin icra emrinin tebliğinden itibaren 7 günlük süreye tabi olduğunu ve süresi içerisinde ileri sürülmediğinden süre aşımından reddi gerektiğini, noter aracılığı ile keşide edilmeyen cevabi ihtarnamenin İİK’nın 150/ı maddesine aranan noter ihtarnamesi yerine geçemeyeceğinden itiraz edilmiş sayılamayacağını, kaldı ki hesap katına itirazın ilamlı takip başlatılmasına engel olmayacağını, dayanak belgelerin noter onaylı suretlerinin takip talebine eklendiğini savunarak şikayetin süreden ve esastan reddini talep etmiştir.
 

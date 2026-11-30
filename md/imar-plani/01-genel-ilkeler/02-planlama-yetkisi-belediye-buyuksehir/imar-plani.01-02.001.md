@@ -48,6 +48,8 @@ Uyuşmazlıkta, davacının imar plan değişikliği teklifinin belediye meclisi
 
 ## Danıştay 6. D. 2023/5089 E., 2025/4857 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190584300)
+
 Trabzon ili, Ortahisar ilçesi, ... Mahallesi, ... ada, .. parsel ve ... ada ... parsel sayılı taşınmazı kapsayan alanda Ortahisar Belediye Meclisinin ... tarih ve ... sayılı kararı ile kabul edilen ve Trabzon Büyükşehir Belediye Meclisinin ... tarih ve ... sayılı kararıyla onaylanan 1/1000 ölçekli ilave revizyon uygulama imar planına yapılan itirazın uygun bulunmasına dair Ortahisar Belediye Meclisinin ... tarih ve ... sayılı kararının uygun bulunmayarak reddi yolundaki Trabzon Büyükşehir Belediye Meclisinin ... tarih ve ... sayılı kararının iptali istenilmiştir.
 
 …
@@ -90,6 +92,8 @@ Dosyanın incelenmesinden, uyuşmazlığa konu işin yapılacağı alana ilişki
 
 ## Danıştay 6. D. 2022/8705 E., 2025/1983 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161366200)
+
 İmar Yasası'nın 10. maddesiyle, imar planlarının yürürlüğe girmesinden itibaren üç ay içinde imar planlarının uygulanmasını sağlamak için beş yıllık imar programlarının hazırlanması görevi yetkili idarelere yüklenmiş olup, bu yükümlülüğün imar mevzuatında belirlenen süreler içerisinde yerine getirilmemesi durumunda taşınmaz maliklerinin katlanması beklenen külfetlerin malik aleyhine ağırlaşması söz konusu olacağından Anayasa ve uluslararası sözleşmelerle korunan mülkiyet hakkı ihlal edilmiş olur.
 
 Yukarıda yer verilen Yasa hükümlerine ve yargı kararlarına göre taşınmazı uzun yıllar imar programına almayan, imar planını fiilen hayata geçirmeyen, parselasyon, kamulaştırma veya takas yoluna başvurmayan idarenin, malikin taşınmaz üzerindeki tasarruf hakkını belirsiz süre ile kullanılamaz hale getirdiği açıktır. Bu durumda, malikin mülkiyet hakkının özüne uygun şekilde yararlanma olanağı kalmadığından taşınmaz malikinin mülkiyet hakkının hukuksal nedene dayanmadan, idarece engellendiğinin kabul edilmesi gerekir.
@@ -99,6 +103,8 @@ Yukarıda yer verilen Yasa hükümlerine ve yargı kararlarına göre taşınmaz
 Parselasyon yapılması istemiyle 26/09/2022 tarihinde yapılan başvurunun zımnen reddine ilişkin dava konusu işlemin İPTALİNE …
 
 ## Danıştay 6. D. 2022/5831 E., 2025/1081 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1153013400)
 
 1 sayılı Cumhurbaşkanlığı Kararnamesi'nin 102. maddesi ve 3194 sayılı İmar Kanunu'nun 9. maddesi uyarınca re'sen onaylanan Ankara ili, Çankaya ilçesi, ... Mahallesi, ... ada ... sayılı parselin bir kısmı ile ... ada ... sayılı parsel ile ... ada ... sayılı planlama alanın kuzeyinde yer alan tescil harici bir kısım park alanının rekreasyon alanı olarak belirlenmesine ilişkin 1/5000 ölçekli nazım imar planı ve 1/1000 ölçekli uygulama imar değişikliğinin iptali istenilmiştir.
 
@@ -137,6 +143,8 @@ Dava konusu İstanbul İli, Kartal İlçesi, ... Mahallesi, ... ada, ... parsel 
 
 ## Danıştay 6. D. 2024/4231 E., 2025/349 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1145584600)
+
 …
 
 ... İdari Dava Dairesince verilen ... tarih ve E:..., K:... sayılı kararının temyizen incelenerek bozulması istenilmektedir.
@@ -162,12 +170,16 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 10. D. 2020/4913 E., 2024/1896 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1084047200)
+
 Büyük ova koruma alanlarının belirlenmesi ve korunmasına ilişkin usûl ve esaslar yönetmelikle düzenlenir." kuralına yer verilmiş; görülmekte olan dava açıldıktan sonra, 28/10/2020 tarihli 7255 sayılı Kanun'un 22. maddesiye anılan maddeye, "Bu madde kapsamında izin verilen yerler, yeniden izin alınmaksızın bu amaç dışında kullanılamaz ve planlanamaz." cümlesi eklenmiş; Kanun'un Geçici 6. maddesinde de, "19/7/2005 tarihinden önce onaylanmış 1/5000 veya 1/1000 ölçekli imar planları veya arsa vasfı kazanmış parseller ile bu maddenin yürürlüğe girdiği tarihten önce belirlenen onaylı köy ve/veya mezraların yerleşik alanı ve civarı ile yerleşik alanlar izinli kabul edilir." kuralına yer verilmiştir.
 
 5403 sayılı Toprak Koruma ve Arazi Kullanımı Kanununda öngörülen toprak ve arazi varlığının belirlenmesi, tarım arazilerinin sınıflandırılması, geliştirilmesi, zorunlu hallerde amaç dışı kullanımına izin verilmesi, toprağın ve tarımsal üretim gücü yüksek büyük ovaların belirlenerek korunması, toprak koruma plan ve projelerinin hazırlanması ve uygulanması, erozyona duyarlı alanların belirlenmesi, toprak koruma kurulunun teşekkülü, görevleri, çalışmaları ile çevre öncelikli sürdürülebilir kalkınma ilkesine uygun olarak arazilerin planlı kullanımını sağlayacak usul ve esasları belirlemek amacıyla 09/12/2017 tarih ve 30265 sayılı Resmî Gazete'de yayımlanarak yürürlüğe giren Tarım Arazilerinin Korunması, Kullanılması ve Planlanmasına Dair Yönetmelik'in "Tarım arazilerinin amaç dışı kullanım talebi" başlıklı 13. maddesinin 1. fıkrasında, "Nazım imar, uygulama imar, ilave imar ve revizyon imar planları, köy yerleşim planları ile köy yerleşik alan sınırlarının tespitine yönelik çalışmalara başlanmadan önce; planlamayı yapacak kamu kurum/kuruluşları ve/veya plan yapma yetkisine sahip kamu kurum/kuruluşlarınca yetkilendirilen plan müellifleri tarafından, valiliklere başvurulur."
 düzenlemesine; 2. fıkrasında, "Gerçek veya tüzel kişiler tarafından, tarım arazilerinin amaç dışı kullanım talepleri için, söz konusu arazinin mücavir alan sınırları içerisinde olması durumunda belediyelere, mücavir alan sınırları dışında olması durumunda ise il özel idarelerine veya diğer plan yapma yetkisine sahip kuruluşlara başvurulur. Bu başvurular ilgili kuruluşlar tarafından il müdürlüğüne intikal ettirilir." düzenlemesine; "Büyük ovalarda tarım arazilerinin amaç dışı kullanımı" başlıklı 19. maddesinde, "(1) Bakanlar Kurulu kararı ile büyük ova koruma alanı olarak belirlenen alanlarda bulunan tarım arazileri amacı dışında kullanılamaz. Ancak alternatif alan bulunmaması, kurul veya kurullarca uygun görüş bildirilmesi şartıyla;
 
 ## Danıştay 6. D. 2020/2401 E., 2024/674 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1052829100)
 
 Aydın ili, Didim İlçesi, … Mevkii, … parsel sayılı taşınmazın imar durumuna ilişkin … tarih ve … sayılı Didim Belediye Başkanlığı İmar ve Şehircilik Müdürlüğü işleminin ve bu işlemin dayanağı olan … tarih ve … sayılı Didim Belediye Meclisi kararı ile onaylanan 1/1000 ölçekli uygulama imar planı ile 1/5.000 ölçekli nazım imar planının iptali istenilmiştir.
 
@@ -192,6 +204,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2023/885 E., 2023/10155 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047992900)
+
 Davacı, dava konusu imar planları ile uyuşmazlık konusu parsele getirilen kullanım kararının … sayılı parsel ile birlikte ele alınarak değerlendirilmesi gerektiğini, her iki parsele yönelik olarak yapılan plan değişiklikleri sonucunda parçacı müdahalelerle üst ölçekli plan kararlarına aykırı, plan bütünlüğünü bozucu kullanım kararları geliştirildiğini, dava konusu parselde "taşıt yolu" kullanım kararı geliştirilmesinde kamu yararı bulunmadığı, şehircilik ilkelerine, planlama esaslarına ve kamu yararına aykırı olan işlemin iptaline karar verilmesi gerektiğini ileri sürmektedir.
 
 …
@@ -204,6 +218,8 @@ C. Plan Değişikliğinin Çevre ve İmar Bütünlüğünü ve Sosyal Donatı De
 
 ## Danıştay 6. D. 2022/1741 E., 2023/7304 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1026721900)
+
 Planlama alanının bitişiğinde yer alan davacının maliki olduğu …Mahallesi, … parsel sayılı taşınmazların dava konusu plan değişikliklerine dahil edilerek bütüncül şekilde planlama yapılması gerekirken, plan onama sınırı dışında bırakılmalarının imar mevzuatına, şehircilik ilkelerine ve planlama esaslarına aykırı olduğu, ayrıca dava konusu plan değişikliklerine konu edilen …Mahallesi, … parsel sayılı taşınmaz üzerinde uzun yıllardır davacı tarafından kullanılan konut, ahır ve müştemilatların bulunduğu, bu yapılar için hazineye ecrimisil ödendiği ve yapı kayıt belgesi alındığı, davacının satın alma hakkının bulunduğu yapı kayıt belgeli bu alana dava konusu plan değişiklikleriyle yeşil alan kullanımı getirilmek suretiyle mülkiyet hakkının ihlal edildiği, davanın reddine karar verilmesi gerektiği ileri sürülmektedir.
 
 …
@@ -215,6 +231,8 @@ Planlama alanının bitişiğinde yer alan davacının maliki olduğu …Mahalle
 Uyuşmazlığın … Mahallesi, … parsel sayılı taşınmazlara yönelik kısmı bakımından DAVANIN REDDİNE …
 
 ## Danıştay 6. D. 2022/5244 E., 2023/7131 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1023048900)
 
 İstanbul ili, Fatih ilçesi, ... Mahallesi, … pafta, … ada, … parsel sayılı taşınmazı kapsayan alanda 1/5000 ölçekli nazım imar planı değişikliği yapılmasına ilişkin … tarihli, … sayılı İstanbul Büyükşehir Belediye Meclisi kararının iptali istenilmiştir.
 

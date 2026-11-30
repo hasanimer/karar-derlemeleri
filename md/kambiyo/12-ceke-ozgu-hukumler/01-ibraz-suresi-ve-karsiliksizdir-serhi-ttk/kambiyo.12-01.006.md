@@ -22,17 +22,23 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 12. HD 2006/13325 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/71241300)
+
 Bu durumda TTK’nun 708. maddesi uyarınca ibraz süresi 10 gün olup 18.4.2005 ibraz tarihi itibariyle TTK.nun 708. ve 720. maddeleri gereğince alacaklı bu çek yönünden müracaat hakkını kaybetmiştir. Mahkemece bu hususun İİK’nun 170/a maddesine göre kendiliğinden gözönüne alınarak sözü edilen çek yönünden de takibin iptaline karar verilmesi gerekirken bu konuda olumlu veya olumsuz bir hüküm tesis edilmemesi doğru görülmemiştir.
 
 SONUÇ : Borçlu vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İ.İ.K. 366 ve H.U.M.K.’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2006/13000 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/71264100)
+
 Takip konusu çekte iki keşide tarihi bulunmaktadır. İlk keşide tarihine göre de süresinde muhatap bankaya ibraz edilmemiştir. Bu durum Mahkemeninde kabülündedir. İİK.nun170/a-2.maddesi hükmü aynen; "İcra Mahkemesi, müddetinde yapılan şikayet veya itiraz dolayısı ile, usulü dairesinde kendisine intikal eden işlerde takibin müstenidi olan kambiyo senedinin bu vasfı haiz olmadığı veya alacaklının kambiyo hukuku mucibince takip hakkının bulunmadığı hususlarını resen nazara alarak bu fasla göre yapılan takibi iptal edebilir" hükmünü içermektedir. Yasal bu düzenleme karşısında takibin iptali yerine yazılı gerekçe ile ödeme emrinin iptaline karar verilmesi isabetsizdir.
 
 SONUÇ :Borçlu vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK.366. ve HUMK.428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 19. HD 2006/12016 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/912070100)
 
 Davacı vekili, inşaat ve devlet ihaleleri seköründe faaliyette bulunan şirketin istikrarlı olmayan devlet politikaları ile mali durumunun bozulduğunu, 15.8.2005 tarihli ara bilançoya göre borca batık hale geldiğini, devlet ihaleleriyle alınan işler ve diğer işlerle mali durumunu düzeltebileceğini ileri sürerek iflasın 1 yıl süreyle ertelenmesine karar verilmesini talep ve dava etmiştir.
 
@@ -45,6 +51,8 @@ Mahkemece davacı şirketin borca batık durumda olduğu, Çevik Kuvvet ve Özel
 SONUÇ: Yukarıda (1) nolu bendde açıklanan nedenlerle diğer temyiz itirazlarının reddine, (2) nolu bendde açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 12. HD 2006/6693 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/75573100)
 
 Alacaklının takibe dayanak yaptığı çeklerin asılları muhatap bankada olduğundan bahisle dosyaya ibraz edilmemiştir. Ancak çek asıllarının bankadan istenmesi üzerine, çeklerin bulunamadığı, bulunduğunda bilgi verileceği, muhatap bankadan alınan cevaptan anlaşıldığına göre ve dayanak fotokopilerinde de çekin ön ve arka yüzünün onaylı fotokopisinin dahi bulunmadığı, sadece çeklerin ön yüzlerinin fotokopisinin olduğu görülmekle, bu durumda, İİK'nun 167/2. maddesi gereğince mahkemece ödeme emrinin iptaline karar vermek gerekirken yazılı şeklide şikayetin reddine karar verlimesi isabetsizdir.
 
@@ -147,6 +155,8 @@ Somut olayda davalı ... şirketi davaya konu çekin lehtarı olduğu, davacın�
 
 ## İstanbul BAM 12. HD 2026/686 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204771900)
+
 Dava, bir adet çeke dayalı icra takibine vaki itirazın iptali istemine ilişkindir.
 
 İcra takibine konu bir adet çekin tüm unsurlarını taşıdığı, 30.11.2018 keşide tarihinden itibaren yasal sürede 04.12.2018 tarihinde muhataba ibraz edildiği ,kanuni karşılık tutarının banka tarafından ödenerek kalan kısım için karşılıksız şerhi yazıldığı anlaşılmaktadır.TTK nın 814(1). maddesine göre çekin ibraz süresinin bitiminden itibaren üç yıllık zamanaşımı süresi içinde icra takibine konu edilmesi gerekir.Davacı alacaklı 22.11.2020 tarihinde icra takibi başlatmıştır.Çekin üç yıllık süre içinde takibe konulduğu,zamanaşımına uğramadığı, çekin kambiyo vasfını taşıdığı anlaşılmaktadır.
@@ -158,6 +168,8 @@ alacaklının talebi %9 yasal faiz olup, yasal faizin fahiş olduğuna ilişkin 
 Davalılar vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2026/259 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196136400)
 
 Davalı ... ... A.Ş.vekili cevap dilekçesinde özetle; Davalı şirketin işbu davaya konu, 21/07/2012 keşide tarihli, davacılardan ...... .Ltd.Şti. keşideli ve 16.800,00.-TL bedelli çeki , diğer davalı, ... ...
 
@@ -183,6 +195,8 @@ Bu durumda, taraflar arasındaki uyuşmazlık kambiyo senedi niteliğindeki çek
 
 ## İstanbul BAM 12. HD 2025/2166 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186727200)
+
 …
 
 : Dava; davalı tarafça düzenlenen bir adet fatura karşılığı malın teslim edilmediği gibi karşılığında verilen çekin bedeli tahsil edilmesine rağmen iade edilmediği ileri sürülerek ödenen bedelin iadesi için davalı aleyhine başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.Menfi tespit (istirdat) davasında kural olarak, hukuki ilişkinin varlığını ispat yükü davalı/alacaklıdadır ve alacaklı hukuki ilişkinin (borcun) varlığını kanıtlamak durumundadır. Borçlu bir hukuki ilişkinin varlığını kabul etmiş, ancak bu hukuki ilişkinin senette görülenden farklı bir ilişki olduğunu ileri sürmüşse bu kez, hukuki ilişkinin kendisinin ileri sürdüğü ilişki olduğunu ispat külfeti davacı borçluya düşmektedir. Zira davacı borçlu senedin bir hukuki ilişkiye dayanmadığını değil, başka bir hukuki ilişkiye dayandığını ileri sürmekte; temelde bir hukuki ilişkinin varlığını kabul etmektedir.Eldeki dava, mal karşılığı verdiği çekten dolayı borçlu olmadığı halde ödemek zorunda kaldığını ileri sürerek ödediği bedelin iadesi için istirdat talep etmiştir.Bilindiği gibi, kural olarak çek bir ödeme aracı olup, mevcut bir borcun tasfiyesi amacıyla verilmektedir.
@@ -193,6 +207,8 @@ Bu durumda, taraflar arasındaki uyuşmazlık kambiyo senedi niteliğindeki çek
 Davacı vekilinin istinaf başvurusunun HMK 'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2025/1863 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183948500)
 
 …
 
@@ -207,6 +223,8 @@ Bas...AŞ nin davalıdan 15.000-TL alacaklı olduğu,120 Alıcılar Hesabında a
 Davalı vekilinin istinaf başvurusunun kabulüne; Bakırköy 7. Asliye Ticaret Mahkemesi'nin 09/11/2022 Tarih 2021/125 Esas 2022/1044 Karar sayılı kararın HMK'nun 353(1)b-2 gereği KALDIRILMASINA; "Davalının Bakırköy 12.İcra Dairesinin... esas sayılı takibe itirazının 3.524 …
 
 ## İstanbul BAM 12. HD 2025/1851 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183885800)
 
 Dava, ticari satım sözleşmesi kapsamında verildiği ileri sürülen bir adet çekin süresi içerisinde bankaya ibraz edilmemesi akabinde başlatılan ilamsız icra takibine davalının itirazının iptali istemine ilişkindir.
 

@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2019/16679 E., 2022/6874 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/830765200)
+
 …
 
 …
@@ -47,6 +49,8 @@ Davanın reddi yolundaki mahkeme kararına karşı yapılan istinaf başvurusunu
 
 ## Danıştay 6. D. 2018/4922 E., 2022/4985 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/807774600)
+
 Diğer taraftan, dava konusu Temakent Kentsel Dönüşüm ve Gelişim Proje Alanı ile benzer özellikler taşıyan komşuluğundaki yaklaşık 300 ha büyüklüğündeki alanın Ballıkuyumcu Kentsel Dönüşüm ve Gelişim Proje Alanı ilan edilmesine ilişkin Ankara Büyükşehir Belediye Meclisinin …tarih ve …sayılı kararına karşı davacılar tarafından açılan diğer bir davada, Danıştay Altıncı Dairesinin 30/04/2014 tarih ve E:2010/9722, K:2014/3458 sayılı kararında, alanın boş durumda olması nedeniyle çözülecek problem bulunmadığı, gelişme alanı niteliğinde olan alanda iyi veya kötü koşullu yapılaşma bulunmadığından daha iyi barınma olanağı sağlanması gibi bir amacın söz konusu olmadığı, kentsel dönüşüm kararının, kent sorunlarına çözüm bulma amacıyla değil, yeni konut projesinin hayata geçirilmesi amacıyla alındığı, oldukça büyük mülkiyetlerden oluşan alanda, mülkiyet deseninin iyi yönlendirilmesi halinde plan çalışmaları ile sağlıklı kentsel alanlar oluşturulmasının mümkün olduğu, 1/25.000 ölçekli nazım imar planında büyük kısmı toplu konut alanı ve gelişme konut alanı gösteriminde kalan, çok küçük bir kısmında kentsel dönüşüm alanı lejant lekesi bulunan alanın imar planı kararları doğrultusunda
 geliştirilmesi gerekirken, kentsel dönüşüm ilan edilerek bu doğrultuda plan kararları üretilmesinin amaç unsuru yönünden hukuka aykırı olduğu gerekçesiyle dava konusu işlemin iptaline karar verildiği, bu kararın Danıştay İdari Dava Daireleri Kurulunun 05/12/2016 tarih ve E:2014/4045, K:2016/3266 sayılı kararıyla onandığı ve kararın düzeltilmesi isteminin de Danıştay İdari Dava Daireleri Kurulunun 24/12/2018 tarih ve E:2017/850, K:2018/5711 sayılı kararıyla reddedildiği görülmektedir.
 
@@ -57,6 +61,8 @@ Yukarıda özetlenen gerekçeyle alanın Temakent Kentsel Dönüşüm ve Gelişi
 İdare Mahkemesince verilen …tarih ve E:…, K:…sayılı kararın, dava konusu kentsel dönüşüm kararına ilişkin kısım yönünden ONANMASINA …
 
 ## Danıştay 6. D. 2018/7107 E., 2022/4273 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/807774300)
 
 …
 
@@ -77,6 +83,8 @@ alanı işlevinin korunduğu, küçük kısmının ise terminal alanını destek
 Yukarıda yer verilen gerekçeyle dava konusu işlemin iptali yolundaki Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulüne, anılan kararın kaldırılmasına …
 
 ## Danıştay 6. D. 2021/7709 E., 2022/4193 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/775732600)
 
 …
 
@@ -100,6 +108,8 @@ Davanın yukarıda özetlenen gerekçeyle kabulüne ilişkin Mahkeme kararına y
 
 ## Danıştay 6. D. 2019/16021 E., 2022/3803 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/801780900)
+
 …
 
 … Bölge İdare Mahkemesi … İdari Dava Dairesince verilen … tarih ve E:…, K:… sayılı kararının kısmen incelenmeksizin redde ilişkin kısmının davacı vekili; kısmen gerekçeli reddine ilişkin kısmının ise davalı ve davalı yanında müdahil vekili tarafından temyizen incelenerek bozulması istenilmektedir.
@@ -117,6 +127,8 @@ Davanın yukarıda özetlenen gerekçeyle kabulüne ilişkin Mahkeme kararına y
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun Bursa İli …
 
 ## Danıştay 6. D. 2018/3042 E., 2022/3510 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/807774700)
 
 …
 
@@ -139,6 +151,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay İdare Dava Daireleri Kurulu 2021/2369 E., 2022/3313 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/879095700)
+
 Mekansal Planlar Yapım Yönetmeliği eki plan gösterimlerinde ayrı lejantlarla gösterilen, farklı fonksiyonlara karşılık gelen, ulaşım başta olmak üzere sosyal ve teknik altyapıya getireceği yük birbirinden farklı olan kullanımların, yer seçimi kararlarının imar planı kapsamında ayrı ayrı değerlendirilmesi gerektiği kuşkusuzdur.
 
 …
@@ -146,6 +160,8 @@ Mekansal Planlar Yapım Yönetmeliği eki plan gösterimlerinde ayrı lejantlarl
 Danıştay Altıncı Dairesinin temyize konu 26/04/2021 tarih ve E:2019/19213, K:2021/6069 sayılı kararının iptale ve davanın reddine ilişkin kısımlarının ONANMASINA …
 
 ## Danıştay 6. D. 2020/1500 E., 2022/2682 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/762430300)
 
 …
 
@@ -167,6 +183,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin İdare Mahkemesi kara
 
 ## Danıştay 6. D. 2018/1526 E., 2022/2600 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/786592900)
+
 Davacıların yönetiminde bulunan konut sitesinin kurulu olduğu İstanbul ili, Tuzla ilçesi, … Mahallesi, … ada, …, … ve … parsel sayılı taşınmazların bulunduğu alanda … Bakanlığının … tarihli, … sayılı Oluru ile onaylanan 1/5000 ölçekli … Otoyolu … ilçesi … - … Geçişine İlişkin Nazım İmar Planı Değişikliği ile 1/1000 ölçekli … Otoyolu … ilçesi … - … Geçişine İlişkin Uygulama İmar Planı Değişikliğinin iptali istemiyle açılan davada, davanın reddi yolundaki ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararına karşı yapılan istinaf başvurusunun gerekçeli olarak reddine dair … Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen 27/12/2017 tarih ve E:2017/1883, K:2017/1320 sayılı kararın usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
 
 …
@@ -178,6 +196,8 @@ Bu durumda, gerekirse yeniden mahallinde yaptırılacak keşif ve bilirkişi inc
 … Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen … tarih ve E:…, K:… sayılı karar ve dayandığı gerekçe hukuk ve usule uygun olup bozulmasını gerektirecek bir sebep bulunmadığından, anılan kararın ONANMASINA …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2022/1123 E., 2022/1783 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/815482500)
 
 Davacı tarafından, dava konusu imar planı değişikliğinin herhangi bilimsel, nesnel veya teknik bir gerekçeye dayanmadığı, kamu yararına uygun olmadığı, yeni planda plan değişikliği ile kaldırılan donatı alanları kadar yer ayrılmadığı, yeni kullanımla birlikte getirilen nüfus için herhangi bir sosyal donatı alanı ayrılmadığı, plan bütünlüğünün bozulduğu, belirtilen bu hususların bilirkişi raporlarıyla da sabit olduğu ancak Daire tarafından bilirkişi raporlarına itibar edilmediği ileri sürülmektedir.
 
@@ -194,6 +214,8 @@ Davalı idare tarafından, Danıştay Altıncı Dairesince verilen kararın usul
 DAVA KONUSU İŞLEMLERİN İPTALİNE …
 
 ## Danıştay 6. D. 2018/1790 E., 2022/1453 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/762181600)
 
 …
 
@@ -216,6 +238,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2018/3659 E., 2022/1402 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/762235400)
+
 …
 
 .... İdare Mahkemesince verilen ...tarih ve E:..., K:...sayılı kararda; yerinde yaptırılan keşif ve bilirkişi incelemesi üzerine düzenlenen rapor ile dosyada yer alan bilgi ve belgelerin birikte değerlendirilmesinden, uyuşmazlığa konu alanın orman kadastrosu kapsamında Devlet ormanı alanında yer aldığı, 6831 sayılı Orman Kanununun 6. maddesinde; “Devlet ormanlarına ve Devlet ormanı sayılan yerlere ait her çeşit işler Orman Genel Müdürlüğünce yapılır ve yaptırılır.” hükmünün bulunduğu, dolayısıyla, Devlet ormanı, tanımı gereğince kendi içinde bir bütünlük gösterdiği, orman alanlarının imar planlama sınırı içine alınması veya farklı bir işlev öngörülmesinin orman alanının bütünlüğünü olumsuz yönde etkileyeceği hususları göz önünde bulundurulduğunda, dosya kapsamında düzenlenen bilirkişi raporunun hükme esas alınabilecek mahiyette bulunmadığı sonucuna ulaşıldığından imar planı değişikliklerinin Orman Kanununun 17/4. maddesi kapsamında ...tarih ve ...sayılı olurla izin verilen ulaşım yolu hariç olmak üzere kalan kısmının hukuka aykırı olarak tesis edildiği gerekçesiyle iptaline karar verilmiştir.
@@ -234,11 +258,15 @@ Davanın yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına y�
 
 ## Danıştay 6. D. 2020/8101 E., 2022/1098 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/762940000)
+
 Bu itibarla dava konusu taşınmaza uyuşmazlık konusu planda konut alanı kullanımı verilip verilemeyeceği incelemesinin yapılması ve uyuşmazlığın bu doğrultuda çözüme kavuşturulması gerekirken, davacının istemini karşılamayan ve talep sonucunu aşacak biçimde davacının taşınmazının taşkına maruz alan ve önlemli alan 3(ÖA3) lejantı içerisinde olmasının tek başına yeterli olmadığı ayrıca kullanım kararı tayin edilmemesi gerekçesiyle dava konusu imar planının iptaline karar verilmesinde isabet bulunmamaktadır.
 
 … İdare Mahkemesince verilen … tarihli, E:…, K:… sayılı kararın BOZULMASINA …
 
 ## Danıştay 6. D. 2019/20413 E., 2022/553 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/801165900)
 
 …
 
@@ -258,6 +286,8 @@ Davalı idare ve davalı yanında müdahil … Yapım Yatırım ve İşletme A.�
 Ankara Büyükşehir Belediyesi Belediye Meclisinin … tarih ve … sayılı kararı ile onaylanan 1/5000 ölçekli nazım imar planı değişikliği ile Çankaya Belediye Meclisinin … tarih ve … sayılı kararı ile kabul edilip Ankara Büyükşehir Belediye Meclisinin … tarih ve … sayılı kararı ile onaylanan 1/1000 ölçekli uygulama imar planı değişikliği plan notlarından 4, 5, 6, 12, 15 ve 17 sayılı plan notlarına ilişkin kısmı yönünden BOZULMASINA …
 
 ## Danıştay 6. D. 2018/2938 E., 2022/118 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/815544600)
 
 Yönetmeliğin gerek yukarıda içeriğine yer verilen düzenlemesi, gerekse Ek-2-a ve Ek-2-b 1/1000 ve 1/5000 ölçekli plan lejantlarına göre, trafik yolu olan 10,00 metre ve üzerindeki en kesitli yolların ulaşım sistemlerini ve problemlerinin çözümünü gösterecek olan 1/5000 ölçekli nazım imar planında yer alması gerekirken, daha dar en kesitli olan yaya yolunun (7,00 metrelik) ise üst ölçekli nazım imar planında yer almadan da 1/1000 ölçekli uygulama imar planında gösterilmesi mümkündür.
 

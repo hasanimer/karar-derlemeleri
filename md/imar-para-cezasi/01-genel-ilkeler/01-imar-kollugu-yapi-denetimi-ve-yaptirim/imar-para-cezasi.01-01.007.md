@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2022/3571 E., 2022/7006 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/831210500)
+
 Davanın kısmen kabulü, kısmen reddi yolundaki İdare Mahkemesi kararına karşı istinafa başvurulması üzerine, … Bölge İdare Mahkemesi … İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararıyla, davalı idarelerin istinaf başvurusunun kabulü, mahkeme kararının kaldırılması, dava dosyasının mahkemesine gönderilmesi üzerine, … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla, davacının maddi tazminat talebinin kısmen kabulü ile 250.628,00-TL maddi tazminatın kusurları oranında, 150.376,80-TL'lik (%60) kısmının … Büyükşehir Belediye Başkanlığı'ndan, 75.188,40-TL'lik (%30) kısmının … Bakanlığı'ndan, 25.062,80-TL'lik kısmının da (%10) … Belediye Başkanlığı'ndan alınarak davacıya verilmesine, davacının fazlaya ilişkin 39.372,00-TL tazminat talebi yönünden davanın reddine, davacının 10.000,00-TL manevi tazminat talebinin kabulü ile, kabul edilen manevi tazminatın kusurları oranında, 6.00,00-TL'lik (%60) kısmının …Büyükşehir Belediye Başkanlığı'ndan, 3.000,00-TL'lik (%30) kısmının … Bakanlığı'ndan ve 1.000,00-TL'lik kısmının da (%10) … Belediye Başkanlığı'ndan alınarak davacıya verilmesine karar verilmiştir.
 
 …
@@ -38,6 +40,8 @@ Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kısmen kabulü
 
 ## Danıştay 6. D. 2020/8453 E., 2022/6317 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/789882300)
+
 Öte yandan; davacı vekilinin, 5216 sayılı Büyükşehir Belediye Kanunu'nun 11. maddesinde öngörülen usule uyulmadığı iddiasına ilişkin olarak ise; anılan Kanun hükümleri uyarınca, büyükşehir belediyesi tarafından belirlenen ruhsatsız veya ruhsat ve eklerine aykırı yapıların, gerekli işlem yapılmak üzere ilgili belediyeye bildirileceği, belirlenen imara aykırı uygulamanın, ilgili belediye tarafından üç ay içinde giderilmemesi halinde, büyükşehir belediyesinin 3194 sayılı İmar Kanunu'nun 32. ve 42. maddelerinde belirtilen yetkilerini kullanma hakkını haiz olduğu, ilçe belediyelerince yükümlülüklerin yerine getirilmemesi veya eksik olarak yerine getirilmesi halinde, artık bu konudaki yetkinin büyükşehir belediyelerine geçeceği, bu bağlamda, ilçe belediyelerince eksik uygulama yapılmış olması durumunda yeniden bir üç aylık süre verilmesinin de gerekmediği, bu itibarla; davalı idarenin 5216 sayılı Kanun'un 11. maddesi gereğince yapmış olduğu bildirim üzerine, Çankaya Belediye Başkanlığınca herhangi bir işlem yapılmadığı, İmar Kanunu'nun 42. maddesinin ise eksik uygulandığı, ayrıca, ilçe belediyesince söz konusu yapılara ilişkin olarak yapılacak herhangi bir işlem kalmadığı bildirilerek,
 bu konudaki iradenin ortaya konulduğu, bu aşamadan sonra davalı idare tarafından yeniden bir tespit yapılıp Çankaya Belediye Başkanlığına süre verilmesine gerek bulunmadığı, kaldı ki dava konusu işlemin tesis edildiği tarihte zaten üç aylık sürenin de geçmiş olduğu anlaşıldığından, 5216 sayılı Kanun'un 11. maddesinde öngörülen usulün yerine getirildiği sonucuna varıldığı belirtilerek, davacı vekilinin aksi yöndeki iddiasına itibar edilmemiştir.
 
@@ -46,6 +50,8 @@ bu konudaki iradenin ortaya konulduğu, bu aşamadan sonra davalı idare tarafı
 …İdare Mahkemesinin …tarih ve E:…, K:…sayılı kararının; fazladan oluşturulan 2564 m² lik tesisat kat alanının, A ve B blok çatılarına, fazladan ayrılan 293 adet otopark yeri nedeniyle emsal harici yapılan 2.707,32 m2 alanın, 3. bodrum katta A-Y4 aksları ile 11-16 aksları arasında yapılan 750,41 m²’lik sığınak alanının yıkımına ilişkin kısmının ONANMASINA …
 
 ## Danıştay 6. D. 2021/3322 E., 2022/5636 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/793001600)
 
 Dosyanın ve yerinde yaptırılan keşif ve bilirkişi incelemesi sonucu düzenlenen rapor ile davacı tarafından dosyaya sunulan teknik raporun birlikte değerlendirilmesinden, dava konusu işlemle iptal edilen yapı ruhsatlarının emsal alanı bakımından 18.01.1993 tarihli ıslah imar planına uygun olduğu, bina yüksekliği yönünden ise uygun olmadığı, ancak taşınmaz içinde plan kararları bağlamında bir emsal fazlasının oluştuğu, bu emsal fazlasının kullanılabilmesi için ilave kata gereksinim olduğu, bu bağlamda eğimden kazanılan katların ve çatı piyes alanlarının bağımsız bölümlere dönüştürülmesi ile bu sorunun aşılabileceği, bu durumun da taşınmazı da kapsayan alanda yapılan 15.02.2010 onay tarihli 1/1000 ölçekli uygulama imar planı ile çözüldüğü, kot yerinin tespitine ilgili belediye başkanlığının yetkili olduğu ve davacı tarafından mülga ...
 Belediye Başkanlığının belirlediği kota uygun olarak inşaatın tamamlandığı, yapının 15.02.2010 onay tarihli 1/1000 ölçekli uygulama imar planına uygun bulunduğu, 2008 yılında yapı kullanma izni verilen yapıdaki bağımsız bölümlerin on yılı aşan bir süredir fiilen kullanıldığı anlaşıldığından yapı ruhsatlarının iptaline ve yapının mühürlenmesine ilişkin dava konusu işlemlerde imar mevzuatına ve hukuka uyarlık bulunmadığı sonucuna varılmıştır.
@@ -61,6 +67,8 @@ hukuka aykırılık bulunmadığı sonucuna varılarak, bu sebeple davanın redd
 Dava konusu işlemin iptaline ilişkin .... İdare Mahkemesinin .... tarih ve E.... K:... sayılı kararının yukarıda belirtilen gerekçeyle …
 
 ## Danıştay 6. D. 2022/1565 E., 2022/5497 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/815608500)
 
 …
 
@@ -80,6 +88,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 8. D. 2022/5734 E., 2022/5264 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/865332500)
+
 Buna göre, farklı yargı kollarının incelemesine tabi olan dava konusu düzenleyici işlemler ile İstanbul Büyükşehir Belediyesi Encümen kararlarıyla tesis edilen idari para cezasına karşı tek dilekçe ile dava açılması hukuken mümkün olmadığından, dava dilekçesinin 2577 sayılı Kanunun 5. maddesine uygun bulunmadığı sonucuna varılmıştır.
 
 …
@@ -87,6 +97,8 @@ Buna göre, farklı yargı kollarının incelemesine tabi olan dava konusu düze
 2\. 2577 sayılı Kanun'un 15/5. maddesi hükmüne göre dilekçenin reddi üzerine yeniden verilen dilekçede de aynı yanlışlıklar yapıldığı takdirde davanın reddine karar verileceğinin davacıya bildirilmesine …
 
 ## Danıştay 2. D. 2021/13343 E., 2022/4436 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/868242800)
 
 …
 
@@ -108,6 +120,8 @@ Davalı idare tarafından; bahse konu işyerinin gazino olarak faaliyet gösterd
 
 ## Danıştay 6. D. 2019/11775 E., 2022/4082 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/773690000)
+
 …
 
 …. İdare Mahkemesince verilen …. tarih ve E:…, K:…, sayılı kararda; dava konusu işlemde hukuka aykırılık bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
@@ -126,6 +140,8 @@ Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kısmen kabulü
 
 ## Danıştay 6. D. 2021/213 E., 2022/3788 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/787384000)
+
 Temyize konu kararda; davanın reddi yolundaki İdare Mahkemesi kararının Danıştay Altıncı Dairesinin 19/11/2019 tarih ve E:2019/5550, K:2019/11620 sayılı kararıyla bozulması üzerine bozma kararına uyularak dava konusu taşınmazda ruhsatsız inşaat yapıldığı hususu davalı idare görevlilerince mahallinde yapılan inceleme neticesinde tespit edilmişse de, söz konusu ruhsatsız yapıyla ilgili olarak 3194 sayılı Kanunun 32. maddesi çerçevesinde işlem tesis etme yetkisinin Palandöken Belediyesine ait olduğu, bu nedenle davalı idarece tespit edilen aykırılığın, 5216 sayılı Yasanın 11. maddesi hükmü uyarınca Palandöken Belediyesine bildirilerek aykırılığın giderilmesi için adı geçen belediyeye üç ayı geçmemek üzere süre verilmesi ve bu süre zarfında bahse konu aykırılığın giderilmediğinin tespit edilmesi halinde, ancak o zaman 3194 sayılı İmar Kanununun 32. ve 42. maddelerinde belirtilen yetkilerin kullanılması gerekirken, belirtilen bu yasal prosedür işletilmeksizin, ilçe belediyesinin yetkili olduğu durum ve aşamada, 3194 sayılı Kanunun 32. maddesi hükmü uyarınca yapının mühürlenmesi ve aynı Kanunun 42. maddesi uyarınca para cezası verilmesi yetkisinin doğrudan kullanılması suretiyle tesis
 edilen işlemlerde yetki unsuru yönünden hukuka uyarlık bulunmadığı gerekçesiyle dava konusu işlemlerin iptaline karar verilmiştir.
 
@@ -142,6 +158,8 @@ Dosyanın incelenmesinden, ... İli, Palandöken İlçesi, … Mahallesi, … ad
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptali yolunda …. İdare Mahkemesinin .. tarih ve E:…, K:… sayılı temyize konu kararının yukarıda belirtilen gerekçe ile ONANMASINA …
 
 ## Danıştay 6. D. 2019/13725 E., 2022/2928 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/762645100)
 
 …
 
@@ -165,6 +183,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2020/10550 E., 2022/2845 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/765887400)
+
 Davacı şirket tarafından söz konusu dava açılmadan önce imar para cezasına konu yapılar için 3194 sayılı Kanunun Geçici 16. maddesi gereği yapı kayıt belgeleri düzenlendiği, buna istinaden imar para cezasına konu encümen kararının iptalinin talep edildiği, fakat davalı idarece iptal kararı verilmediği gibi kendilerine imar para cezasının tahsili amacıyla ödeme emri gönderildiği, alınan yapı kayıt belgelerinin tüm geçerlilik şartlarını ihtiva ettiği ve iptali yönünde herhangi bir işlem olmadığından hale geçerli olduğu, yapı kayıt belgesine konu yapıların 27/07/2017 tarih ve 14/11/2017 tarihli ekspertiz raporlarından da görüldüğü üzere anılan Kanunun Geçici 16. maddesinin yürürlük tarihi olan 31/12/2017 tarihinden önce yapıldığının açık olduğu, yapı durdurma tutanağının 1 ve 2 numarası ile tespit edilen aykırılıklar davacı şirket tarafından tespitten hemen sonra giderildiği, 3 numaralı aykırılık açısından 1380 m² olarak tespit edilen yerlere ilişkin yapı kayıt belgesi alındığı ileri sürülerek Bölge İdare Mahkemesi İdari Dava Dairesi kararının bozulması gerektiği ileri sürülmektedir.
 
 …
@@ -178,6 +198,8 @@ Buna göre; yapı kayıt belgesinin anılan Kanun maddesinde belirtilen usul ve 
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi … İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2021/3087 E., 2022/2399 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/762731900)
 
 Dava konusu işlemin kısmen iptali, kısmen davanın reddi yolundaki İdare Mahkemesi kararının Danıştay Altıncı Dairesinin 01/10/2019 tarih ve E:2019/6457, K:2019/8306 sayılı kararı ile kısmen onanması, kısmen bozulması üzerine, kısmen bozma kararına uyularak, encümen kararının; 3194 sayılı İmar Kanunu'nun 42. maddesinin 2. fıkrasının (c) bendinin 5. alt bendi uyarınca artırım uygulanmasına ilişkin kısmının hukuka aykırılık bulunmadığı, 13. alt bendi uyarınca artırım uygulanmasına ilişkin kısmının ise hukuka aykırı olduğu sonucuna varılmıştır.
 
@@ -197,6 +219,8 @@ Yukarıda özetlenen gerekçeyle verilen temyize konu ... İdare Mahkemesinin �
 
 ## Danıştay İdare Dava Daireleri Kurulu 2022/1143 E., 2022/1979 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/854626400)
+
 …
 
 … İdare Mahkemesinin … tarih ve E:… , K:… sayılı kararıyla …
@@ -210,6 +234,8 @@ Kabahatler Kanunu’nun, idarî yaptırım kararlarına karşı kanun yoluna ili
 Davanın yukarıda özetlenen gerekçeyle görev yönünden reddine ilişkin temyize konu … İdare Mahkemesinin … tarih ve E:… , K:… sayılı ısrar kararının ONANMASINA …
 
 ## Danıştay 8. D. 2019/7745 E., 2022/1809 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/808202700)
 
 …
 
@@ -228,6 +254,8 @@ Dava; …plakalı özel halk otobüsünün maliki ve işleticisi olan davacı ta
 Açıklanan nedenlerle; …İdare Mahkemesinin temyize konu kararının bozulmasına …
 
 ## Danıştay 8. D. 2017/7513 E., 2022/1334 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/748458100)
 
 Davacı Su ve Kanalizasyon İdaresi tarafından, kanalizasyon işlerinin yapımı sırasında ilçe belediyesi sınırındaki çeşitli asfalt zeminlere zarar verilmesi nedeniyle AYKOME Yönetmeliğine göre hesaplanan 2.451.850,73 TL kazı tahrip ücretinin tahakkukuna ilişkin … gün ve … sayılı … Belediyesi Encümen kararı ile bu meblağın tahsiline ilişkin … tarihli ödeme emrinin iptali istenilmiştir.
 
@@ -249,6 +277,8 @@ Temyize konu … Bölge İdare Mahkemesi …. İdari Dava Dairesinin … tarih v
 
 ## Danıştay 2. D. 2021/4225 E., 2022/125 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/750287800)
+
 Davacının Ankara ili, Çankaya ilçesi, … …. İş Merkezinde işlettiği işyerinin 4. katında olan sinemaya ait bilet satış gişelerinin, 3. katta bulunan kullanım alanına konularak Kabahatler Talimatnamesi'nin 11/a maddesine aykırı davranıldığından bahisle 1608 sayılı Kanun'un 1. maddesi uyarınca 143,00-TL idari para cezası ile cezalandırılmasına ve olumsuzluğun kaldırılması için azami 24 saat verilmesine, bu süreyi takiben olumsuzluğunu gidermediği takdirde işyerinin mühürlenerek faaliyetten menine yönelik 24/06/2010 günlü, 2027 sayılı Ankara Büyükşehir Belediye Encümeni kararının iptali istenilmektedir.
 
 …
@@ -264,6 +294,8 @@ Bu durumda; büyükşehir belediyesi olan yerlerde sıhhi işletme niteliğindek
 …. İdare Mahkemesince verilen ve hüküm fıkrası itibarıyla hukuka uygun bulunan … günlü, E:…, K:.. sayılı kararın yukarıda belirtilen gerekçeyle ONANMASINA …
 
 ## Danıştay 6. D. 2019/21490 E., 2021/13815 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/732815100)
 
 …
 

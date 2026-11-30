@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2024/4505 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1124983600)
+
 Davacı vekili; müvekkilinin çiftçilik ve hayvan alım satım işiyle uğraştığını, davalıya 13.05.2010 tarihinde satmış olduğu 5 büyükbaş hayvan karşılığında kendisinden 13.000,00 TL bedelli bono aldığını, davalının hayvanları teslim almasına rağmen bonoda yazılı bedeli halen ödemediğini ileri sürerek; 13.000,00 TL’nin satış tarihinden itibaren işleyecek ticari faiziyle birlikte davalıdan tahsilini istemiştir.
 
 …
@@ -37,6 +39,8 @@ Temyiz olunan Mahkeme kararının 6100 sayılı Kanun'un Geçici 3 üncü maddes
 
 ## Yargıtay 3. HD 2022/1288 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/740790800)
+
 Davacı, alacaklı olduğu 1.000,00-TL miktarlı 03/03/2014 tanzim tarihli ve 04/10/2014 vade tarihli, 1.000,00 TL miktarlı 03/03/2014 tanzim tarihli ve 04/09/2019 vade tarihli, 1.000,00 TL miktarlı 03/03/2014 tanzim tarihli ve 04/12/2014 vade tarihli, 1.000,00 TL miktarlı 03/03/2014 tanzim tarihli ve 04/11/2014 vade tarihli senetleri Antalya 12. İcra Müdürlüğünün 2019/6573 esas sayılı dosyası ile ilamsız icra takibine koyduğunu, borçlu davalıların icra takibine itiraz ettiklerini, borçluların dilekçelerinde takibe konu edilen bonoların zamanaşımı süresinin dolduğunu, kambiyo vasfı özelliğini yitirdiğini, icra takibine konu edilemeyeceğini beyan ettiklerini, davalıların imzaya itirazının bulunmadığını, yapılan itiraz sonrasında arabuluculuk müessesine başvurulduğunu, uzlaşma sağlanamadığını belirterek Antalya 12.
 
 …
@@ -52,6 +56,8 @@ Adalet Bakanlığının 09/12/2021 tarihli yazısında; zamanaşımına uğramı
 SONUÇ: Yukarıda 1.bentte açıklanan nedenlerle Adalet Bakanlığı’nın kanun yararına bozma talebinin reddine, 2. bentte açıklanan nedenlerle Adalet Bakanlığı’nın kanun yararına bozma talebinin kabulü ile kararın sonuca etkili olmamak üzere KANUN YARARINA BOZULMASINA …
 
 ## Yargıtay 13. HD 2020/799 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/570836300)
 
 Davacı, dava dışı ... ... ile aralarındaki ticari ilişkiden kaynaklanan alacağı nedeniyle ... ...’ün davalı ...'na fatura karşılığında satış yaptığı ürün bedeli için düzenlenen ve ... ...'ün lehtarı olduğu 550.000,00 TL'lik bononun lehtar tarafından alacağına karşılık tarafına ciro edildiğini, cironun alacağın temliki hükmünde olduğunu, bu bonoya dayalı ... 12. İcra Müdürlüğünün 2017/7702 Esas sayılı dosyası üzerinden başlatılan icra takibinde davalı ile aralarında gerçekleşen anlaşma nedeniyle 380.000,00 TL ödeme yapıldığını, ödemenin icra dosyasına bildirildiğini, kalanı için 496.000,00 TL bedelli senet düzenlendiğini, bu senede karşılık da akdi ... ... ve senedi avalist olarak imzalayan ...'dan kısmi tahsilat yapıldığını, kalan alacağın tahsili için bu kez ...
 
@@ -70,6 +76,8 @@ SONUÇ: Yukarıda yazılı nedenle ek kararın ONANMASINA …
 
 ## Yargıtay 20. HD 2017/977 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/301343500)
+
 Dava, çek iptali talebine ilişkindir.
 
 …
@@ -82,6 +90,8 @@ Somut olayda dava, kambiyo senedi özelliklerini taşıyan çekten kaynaklanmakt
 
 ## Yargıtay 20. HD 2016/12499 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/282451600)
+
 Dava, menfi tespit istemine ilişkindir.
 
 …
@@ -89,6 +99,8 @@ Dava, menfi tespit istemine ilişkindir.
 Asliye Hukuk Mahkemesi ise; taraflar arasındaki uyuşmazlığın kaynağının bono olması ve kambiyo senetlerine özgü haciz yolu ile icra takibi yapılması nedeniyle mutlak ticari dava niteliğinde olan uyuşmazlığın asliye ticaret mahkemesi tarafından çözümlenmesi gerektiği gerekçesiyle görevsizlik kararı vermiştir.
 
 ## Yargıtay 20. HD 2016/11912 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/280896500)
 
 Dava, menfi tespit istemine ilişkindir.
 
@@ -100,11 +112,15 @@ sayılı dosyası ile de sözleşmede yazılı 32.000 TL nin ferileri ile birlik
 
 ## Yargıtay 20. HD 2015/11593 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/160415200)
+
 Dava, itirazın iptali istemine ilişkindir.
 
 Asliye Ticaret Mahkemesince, uyuşmazlığın sebepsiz zenginleşmeden kaynaklandığı, uyuşmazlıkta TTK'nın kambiyo senetlerine ilişkin hükümlerinin uygulanma imkanının olmadığını, davacının tacir olmadığı gibi davanın mutlak ticari dava niteliğinde olmadığı gerekçesiyle görevsizlik yönünde hüküm kurulmuştur.
 
 ## Yargıtay 20. HD 2015/9059 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/134224700)
 
 Dava, menfi tespit istemine ilişkindir.
 
@@ -116,6 +132,8 @@ Sulh Hukuk Mahkemesince ise, somut olayda, davacıların, bonoların icra takibi
 
 ## Yargıtay 20. HD 2015/6736 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/137383900)
+
 Dava, menfi tespit istemine ilişkindir.
 
 Asliye ticaret mahkemesince; davalı tacir olmadığından davanın ticari nitelik taşımadığı, temel ilişkinin de Borçlar Kanununda düzenlenen karz akdinden kaynaklandığından davanın genel mahkemelerde çözümlenmesi gerektiğinden bahisle görevsizlik yönünde hüküm kurulmuştur.
@@ -123,6 +141,8 @@ Asliye ticaret mahkemesince; davalı tacir olmadığından davanın ticari nitel
 Asliye hukuk mahkemesi ise; menfi tesbit davasına konu olan bonolara dayanılarak kambiyo senetlerine özgü takip yapıldığı, kambiyo senetlerinin TTK'nında düzenlendiği, TTK'nın 4/1-a maddesi gereği Ticaret Kanununda düzenlenen hususlarda görevli mahkemenin ticaret mahkemesi olduğu, ayrıca ödünç para verme işlerine ilişkin düzenlemelerde öngörülen hususların ticari dava sayıldığı gerekçesiyle görevsizlik kararı vermiştir.
 
 ## Yargıtay 17. HD 2012/14984 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/789578400)
 
 Afyonkarahisar 1. Sulh Hukuk Mahkemesi, görevli mahkemenin dava edilen çekin miktarına göre belirlenmesi gerektiği, dava konusu çekte herhangi bir bedel bulunmadığının çek fotokopisinden ve davacı vekilinin beyanından anlaşıldığı, HUMK m. 8 de sulh hukuk mahkemesinin görevine giren işlerin açık bir şekilde belirtildiği, dava konusu çekte bedel belirtilmemesi nedeniyle m.8/2 nin uygulanma yeri bulunmadığı, davaya genel görevli mahkeme olan Asliye Hukuk Mahkemesinin bakması gerektiği gerekçesiyle görevsizlik kararı vermiştir …
 
@@ -159,11 +179,15 @@ Talep edenin ihtiyati hacze dayanak ettiği senet incelendiğinde ayrıca ve aç
 
 ## İstanbul BAM 37. HD 2026/915 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204383200)
+
 İstanbul 39. Asliye Hukuk Mahkemesince, "...davalı alacaklı tarafından dava dışı borçluya karşı kambiyo senedine istinaden yapılmış bir takip olduğu, bu itibarla ticari iş niteliğindeki takip dosyasından gönderilen ihbarnameye karşı açılan menfi tespit davasının ticaret mahkemesinde görülmesi gerektiği anlaşılmakla ve yine davalı-alacaklı tarafından dava dışı borçlu ... aleyhine başlatılan İstanbul 9. İcra Müdürlüğünün ... Esas sayılı Kambiyo Senetlerine Mahsus İcra Takibi dayanağının kambiyo senedinin Ticaret Kanununda düzenlenmiş olması nedeniyle, çekten kaynaklanan davaların, tarafların tacir olup olmadıklarına bakılmaksızın Asliye Ticaret Mahkemesinde görülüp sonuçlandırılması gerektiği..." gerekçesiyle görevsizlik kararı verilmiştir.
 
 İstanbul 4. Asliye Ticaret Mahkemesi ise, "... İİK 89/III maddesine istinaden gönderilen haciz ihbarnamesine karşı açılan menfi tespit davalarında, tarafların tacir olmasının veya temel ilişkinin ticari nitelikte bulunmasının veyahut borcun temelini oluşturan senedin kambiyo senedi niteliğinde olmasının, görevin belirlenmesinde bir etkisinin bulunmadığına ve görevli mahkemenin, davanın tarafları arasında doğrudan bir ilişki bulunmaması ve uyuşmazlığın takip hukukundan kaynaklanması nedeniyle, asliye hukuk mahkemesi olduğuna..." gerekçesiyle görevsizlik yönünde karar vermiştir.
 
 ## İstanbul BAM 37. HD 2026/887 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204382100)
 
 Dava, Tazminat (Haksız Fiilden Kaynaklanan) talebine ilişkindir.
 
@@ -214,6 +238,8 @@ TTK. 4. maddesinde; uyuşmazlığın Türk Ticaret Kanunu'nda düzenlenen bir hu
 
 ## İstanbul BAM 14. HD 2025/1920 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188014400)
+
 Müeccel alacaklarda ise kural olarak ihtiyati haciz istenemeyecek ise de borçlunun belli bir adresinin olmaması veya borçlunun taahhütlerinden kurtulmak amacıyla mallarını gizlemeye, kaçırmaya veya kendisi kaçmaya hazırlanır yahut kaçar ya da bu amaçla alacaklının haklarını ihlal eden hileli işlemlerde bulunması halinde vadesi gelmemiş alacaklarda da ihtiyati haciz kararı verilebilir. Sözü edilen maddede bunun dışında herhangi bir koşul öngörülmemiştir.İİK'nın 265/1. maddesi hükmü uyarınca ise borçlu, kendisi dinlenmeden verilen ihtiyati haciz kararına, ihtiyati haczin dayandığı sebeplere, mahkemenin yetkisine ve teminata karşı; huzuriyle yapılan hacizlerde haczin tatbiki, aksi hâlde haciz tutanağının kendisine tebliği tarihinden itibaren yedi gün içinde mahkemeye müracaatla itiraz edebilir.İİK'nın 258. maddesi ''İhtiyati hacze 50 nci maddeye göre yetkili mahkeme tarafından karar verilir'' hükmünü içermektedir.Görüldüğü üzere, söz konusu hükümde yetkili mahkeme gösterildiği halde, görevli mahkeme konusunda açık bir düzenleme bulunmamaktadır.Dava açıldıktan sonra, dava konusu alacak için yalnız davaya bakan mahkemeden ihtiyati haciz istenir.
 Alacak davası açılmadan önce ihtiyati haciz kararı için hangi mahkemenin görevli olduğu İİK'nın 258.maddesinde açıkça belirtilmiş değildir. Bu maddede sadece genel olarak mahkemeden söz edildiğine göre görev konusunda HMK'nın göreve ilişkin hükümleri uygulanacak demektir ( Prof Dr. ..., İcra ve İflas Hukuku El Kitabı, 2.Baskı, 2013, Ankara, s.1041). Belirtildiği üzere maddede sadece genel olarak mahkemeden söz edildiğine göre, görev konusunda HMK'nın göreve ilişkin hükümleri uygulanacaktır (Yargıtay 11. HD'nin 23.09.2013 tarihli ve 2013/11461 E., 2013/16263 K. sayılı; 19. HD'nin 24.06.2015 tarihli ve 2014/19016 E., 2015/9335 K. sayılı kararları). İİK'nın 265/1 hükmü uyarınca mahkemenin yetkisi bir itiraz sebebi ise de, HMK'nın 1 hükmü uyarınca göreve ilişkin kurallar, kamu düzenindendir ve 114/1-c hükmüne göre de mahkemenin görevli olması bir dava şartıdır.
 
@@ -226,10 +252,14 @@ KARAR:Yukarıda açıklanan gerekçelerle;HMK'nın 353/1.b.2 ve İİK'nın 265/s
 
 ## Samsun BAM 2. HD 2025/1759 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186218600)
+
 Çarşamba 5.Asliye Hukuk Mahkemesi kararında özetle; " Dava, davalılar hakkında kambiyo senetlerine mahsus takip yolu ile icra takibine konu edilen senede dayalı alacağın aradan geçen zamana rağmen ödenmediğinden meydana gelen zararın tahsili istemine ilişkin olduğunu, taraflar arasındaki uyuşmazlığın kambiyo senetlerine özgü haciz yolu ile icra takibine konu edilen alacağın aradan geçen zamana rağmen ödenmediğinden meydana gelen zararın tahsili istemine ilişkin olduğu kambiyo senetleri, 6102 sayılı TTK'nın 670 ve devamı maddelerinde düzenlendiği, bu nedenle, TTK'da düzenlenmiş olan kambiyo senedinden kaynaklanan hukuk davaları, mutlak ticari dava olup, davaya bakma görevinin Asliye Ticaret Mahkemesine ait olduğu, HSK Genel Kurulunun 07/07/2021 tarihli ve 608 sayılı kararı ile Samsun Asliye Ticaret Mahkemelerinin yargı çevresinin Samsun ilinin mülki sınırları olarak belirlendiği ve kararın 01/09/2021 tarihinden itibaren uygulanmasına karar verildiği, eldeki davanın da TTK'nın 4.
 Maddesinde belirlenen ticari davalardan olduğu, davacı vekilince işbu davanın "Asliye Ticaret Mahkemesi" sıfatıyla açılmış bulunduğu, Mahkemelerin kanunla düzenlenen görev kuralları kamu düzenine ilişkin ve 6100 sayılı HMK'nun 114/1-c ve 115 maddeleri gereğince dava şartlarından olup davanın her aşamasında istek olmaksızın resen gözetileceği anlaşıldığından mahkemenin görevsizliğine" şeklinde görevsizlik kararı vermiştir.
 
 ## İstanbul BAM 37. HD 2025/1740 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1155281000)
 
 K A R A R İstanbul Anadolu 27. Asliye Hukuk Mahkemesince, "...Eldeki davanın dayanağı olan İstanbul Anadolu 10. İcra Müdürlüğü 2023/ 31936 Esas ( Eski Esas : 2022/7150 ) sayılı dosyasının dayanağının bono olduğu şu hali ile uyuşmazlığın 6102 sayılı Türk Ticaret Kanunu'nunda düzenlenen kambiyo senedinden(bono) kaynaklandığı, icra takibinin bonodan kaynaklanıyor olması nedeni ile davacının talebi hakkında karar verme görevinin Asliye Ticaret Mahkemesi olduğu..." gerekçesiyle görevsizlik kararı verilmiştir. İstanbul Anadolu 5.
 Asliye Ticaret Mahkemesi ise, "...dava dilekçesinden anlaşıldığı üzere, davacının iddialarının takip konusu bonoya değil, bononun geç tahsil edilmesine dayandığı, bu hali ile talebin alacak değil tazminat olup, maddi zarar diye tabir edilen kalemin aslında munzam zarar olduğu, davacının ayrıca alacağını geç tahsil etmesinden kaynaklı süreçte manevi zarar uğradığını iddia ettiği, bu kapsamda takibe esas bono ile ilgili taraflar arasında bir uyuşmazlık bulunmadığı, tarafların gerçek kişi olup, tazminat davası niteliğindeki davaya bakmakla görevli mahkemenin asliye hukuk mahkemesi olduğu değerlendirilmekle mahkememizin görevsizliğine..." gerekçesiyle görevsizlik yönünde karar vermiştir.6100 sayılı HMK'nın 2/1. maddesinde “Dava konusunun değer ve miktarına bakılmaksızın malvarlığı haklarına ilişkin davalarla, şahıs varlığına ilişkin davalarda görevli mahkeme, aksine bir düzenleme bulunmadıkça asliye hukuk mahkemesidir.” hükmüne yer verilmiştir. 6102 sayılı Türk Ticaret Kanunu'nun 5. maddesi uyarınca ticari davalar Asliye Ticaret Mahkemelerince görülerek karara bağlanır.

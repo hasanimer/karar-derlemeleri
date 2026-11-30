@@ -73,6 +73,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2025/4173 E., 2025/5047 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186083500)
+
 İzmir ili, Urla ilçesi, ... Mahallesi, Karapınar Mevkiindeki kısmi yapılaşmaya yönelik tespitler doğrultusunda Urla Belediye Meclisinin ... tarih ve ... sayılı kararına istinaden İzmir Büyükşehir Belediye Meclisinin ... tarih ve ... sayılı kararıyla onaylanan 1/5000 ölçekli nazım imar planı değişikliğinin iptali istenilmiştir.
 
 …
@@ -96,6 +98,8 @@ Bu noktada tekrar belirtmek gerekir ki “kısmi yapılaşma" bir durum tespitin
 Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile anılan kararının kaldırılarak yukarıda özetlenen gerekçeyle davanın reddi yolundaki temyize konu ... Bölge İdare Mahkemesi .... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2023/1143 E., 2025/2808 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185821900)
 
 Ankara ili, Gölbaşı ilçesi, ... ve ... Mahallelerini kapsayan alanda Yaylabağ Toplu Konut Alanı ilanına yönelik 1/5000 ölçekli nazım imar plan değişikliğinin tadilen onaylanmasına dair Ankara Büyükşehir Belediye Meclisinin... tarihli ve ... sayılı kararının iptali istemiyle açılmıştır.
 
@@ -135,6 +139,8 @@ Bölge İdare Mahkemesince, davacı taşınmazının kullanım kararının deği
 
 ## Danıştay İdare Dava Daireleri Kurulu 2023/2719 E., 2025/440 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1150719600)
+
 …
 
 ... ili, ... ilçesi, ... ada, ...parsel sayılı taşınmaz ile ... ve ... sayılı sayılı adaların bulunduğu alanda ... Büyükşehir Belediye Meclisinin ...tarih ve ... sayılı kararı ile onaylanan 1/25.000 ve 1/5.000 ölçekli nazım imar plan değişikliklerinin iptali istenilmiştir.
@@ -167,6 +173,8 @@ Temyize konu kararın ... ada, ... sayılı parsel ve bu parselin bitişiğinde 
 
 ## Danıştay İdare Dava Daireleri Kurulu 2025/30 E., 2025/434 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1151139300)
+
 …
 
 ... ili, ... ilçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmaza yönelik olarak Hazine ve Maliye Bakanlığı Özelleştirme İdaresi Başkanlığınca hazırlanan ve 10/03/2021 tarih ve 31419 sayılı Resmi Gazete'de yayımlanan 09/03/2021 tarih ve 3599 sayılı Cumhurbaşkanı Kararı ile onaylanan 1/100.000 ölçekli çevre düzeni planı değişikliği, 1/25.000 ölçekli nazım imar planı değişikliği, 1/5000 ölçekli nazım imar planı değişikliği ve 1/1000 ölçekli uygulama imar planı değişikliğinin iptali istenilmiştir.
@@ -182,6 +190,8 @@ Temyize konu kararın ... ada, ... sayılı parsel ve bu parselin bitişiğinde 
 Daire kararının redde ilişkin kısmının BOZULMASINA …
 
 ## Danıştay 6. D. 2024/4231 E., 2025/349 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1145584600)
 
 …
 
@@ -207,6 +217,8 @@ Değişikliği Bakanlığına gönderilen planların onama süreçlerinin uzamas
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun gerekçeli reddi yolundaki temyize konu ... İdari Dava Dairesince verilen ... tarih ve E:...
 
 ## Danıştay 6. D. 2023/242 E., 2025/60 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1140742900)
 
 Adana ili, Çukurova ilçesi, ... mevki, ... ada, ... parsel sayılı taşınmazı kapsayan alanda Adana Büyükşehir Belediye Meclisi'nin ... tarih ve ... sayılı kararı ile kabul edilen 1/5000 ölçekli nazım imar planı ile Çukurova Belediye Meclisi'nin... tarih ve ... sayılı kararı ile kabul edilerek Adana Büyükşehir Belediye Meclisi'nin ... tarih ve ... sayılı kararı ile onaylanan 1/1000 ölçekli uygulama imar planının iptali istenilmiştir.
 

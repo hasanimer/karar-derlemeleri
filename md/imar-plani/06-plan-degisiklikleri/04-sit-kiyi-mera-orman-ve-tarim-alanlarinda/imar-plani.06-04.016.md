@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2018/2578 E., 2021/10233 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/705734500)
+
 Dava konusu plan değişikliği için teknik ve zorunlu sebep bulunmadığı, plan değişikliği ile getirilen kömüre dayalı termik santralin çevre açısından kirletici olduğu ve insan sağlığını tehlikeye attığı, 2009 tarihli Trakya Alt Bölgesi Ergene Havzası Çevre Düzeni Planı ile Ergene Havzasındaki kirliliği önlemek için getirilen ilkelere aykırı olduğu, Danıştay Altıncı Dairesinin Trakya planlamasına dair daha önce verilmiş olan yargı kararlarına aykırı olduğu bu nedenlerle iptali gerektiği ileri sürülmüştür.
 
 …
@@ -38,6 +40,8 @@ Tekirdağ İli, Çerkezköy İlçesinde "enerji üretim alanı" planlanmasına y
 
 ## Danıştay 6. D. 2017/365 E., 2021/10221 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/705735200)
+
 Dava konusu plan değişikliği ile getirilen kömüre dayalı termik santralin çevre açısından kirletici olduğu ve insan sağlığını tehlikeye attığı, 2009 tarihli Trakya Alt Bölgesi Ergene Havzası Çevre Düzeni Planı ile Ergene Havzasındaki kirliliği önlemek için getirilen ilkelere aykırı olduğu, bu nedenlerle dava konusu işlemlerin iptali gerektiği ileri sürülmüştür.
 
 …
@@ -53,6 +57,8 @@ Vize ve Çerkezköy’de termik santral yapımına olanak tanıyan plan değişi
 2 Çevre ve Şehircilik Bakanlığı tarafından 27.10.2016 tarihinde onaylanan Trakya Alt Bölgesi Ergene Havzası 1/100.000 ölçekli çevre düzeni planının 2.10.31.1 sayılı ve 1/25.000 ölçekli Tekirdağ il çevre düzeni planının 2.46 sayılı plan notlarında yapılan değişikliğin İPTALİNE …
 
 ## Danıştay 6. D. 2017/4782 E., 2021/10174 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/704660600)
 
 Davacı tarafından;
 1/100.000 ölçekli çevre düzeni planında termik santral gibi büyük sanayi yatırımları için Filyos Vadisi bölgesi ayrılmışken ekolojik açıdan korunma, tarım ve turizme dayalı bir gelişme öngörülen bölgede bahse konu termik santral projesi için 1/100.000 ölçekli çevre düzeni planı değişikliği yapılmasının kamu yararına aykırılık teşkil ettiği, termik santral için öngörülen alanın kent merkezine yaklaşık 4 km mesafede olduğu, söz konusu termik santralin başta Amasra ve yakın çevresinde olmak üzere ciddi ekolojik tahribatlara neden olacağı, bu ekolojik tahribatın bölge ekonomisinin büyük oranda dayandığı tarım ve turizm sektörünü olumsuz etkileyeceği, parçacıl nitelikte yapılan değişiklikle 1/100.000 ölçekli çevre düzeni planı bütünlüğünün bozulduğu, söz konusu planlama faaliyeti yürütülürken kamu kurum ve kuruluşları tarafından verilen görüşlerin dikkate alınmadığı, gerek plan notu gerekse plan açıklama raporunda termik santralin inşa edileceği alanın yer seçiminde hangi kriterlere dikkat edildiği, bu alanın hangi bilimsel değerlendirmelere göre planlandığı yönünde veri bulunmadığı, orman alanı niteliğinde olan tarım ve turizme dayalı gelişmenin önerildiği doğal karakteri büyük oranda
@@ -76,6 +82,8 @@ Davalı ve davalı yanında müdahil tarafından bilirkişi raporuna yapılan it
 
 ## Danıştay 6. D. 2019/20646 E., 2021/8361 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686923800)
+
 Tebligatların yapılmadığı, savunma hakkının ihlal edildiğii kararda acelelik halinin ne olduğunun ortaya konulmadığı, sebep öğesinin bölgedeki her parsel için ayrı ayrı oluşturulması gerektiği, mülkiyet hakkının ihlal edildiği, sonuç itibariyle acelelik halinin bulunmadığı ileri sürülmektedir.
 
 …
@@ -86,6 +94,8 @@ kazandırılmasına yönelik çalışmaların yapılması ve alanda terör örg�
 altyapı uygulamalarına başlanıldığı ve altyapı uygulamalarının bütüncül bir şekilde gerçekleştirilebilmesi için alan bütününde çalışma imkanının sağlanmasının gerektiği hususları gözetildiğinde riskli alan olarak ilan edilen sınırlar içerisinde dönüşümün ivedilikle gerçekleştirilebilmesini sağlamak üzere alan sınırları dahilinde bulunan taşınmazlardan, hazırlanacak Kentsel Dönüşüm Projesi kapsamında malikleri ile anlaşma sağlanamayanların 2942 sayılı Kamulaştırma Kanunu uyarınca Çevre ve Şehircilik Bakanlığı tarafından acele kamulaştırılması gerektiği, saptamalarına yer verildiği anlaşılmıştır.
 
 ## Danıştay 6. D. 2021/663 E., 2021/7353 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/681908100)
 
 İstanbul İli, … İlçesi, … Mahallesi, … pafta, … ada, … parsel sayılı taşınmazın 12.07.2013 t.t’li 1/1000 ölçekli Paşaköy Deresi ve Kolları ile Yakın Çevresine Ait Uygulama İmar Planı değişikliğinde kamusal alanlara ayrılmak ve uzun yıllar kamulaştırılmamak suretiyle mülkiyet haklarının kısıtlandığından bahisle uğranıldığı ileri sürülen 30.000,00-TL (ıslah sonrası 52.440.000,00-TL) maddi zararın dava tarihinden itibaren işleyecek yasal faiziyle birlikte tazminine karar verilmesi istenilmiştir.
 
@@ -109,6 +119,8 @@ Davanın yukarıda özetlenen gerekçeyle kabulüne ilişkin Mahkeme kararına y
 
 ## Danıştay 6. D. 2018/8314 E., 2021/7045 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/787030100)
+
 …
 
 ... İdare Mahkemesince verilen ... tarihli, E:... , K:... sayılı kararın, davacılar tarafından redde ilişkin kısmının davalı Bakanlık tarafından iptale ilişkin kısmının usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
@@ -130,6 +142,8 @@ Bu itibarla, uyuşmazlık incelendiğinde, 13.12.2010 tarihinde onaylanan 1/2500
 2\. 2577 sayılı Kanun'un 49. maddesine uygun bulunan davalı idarenin temyiz isteminin kabulüne, kararın taşınmazın tarımsal alan vasıfının değiştirilmesi isteminin reddi yönünden dava konusu işlemin iptaline ilişkin kısmının BOZULMASINA …
 
 ## Danıştay 10. D. 2016/394 E., 2021/6536 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/746393400)
 
 Dava; İstanbul ili, Sarıyer ilçesi, … Mahallesinde bulunan ve gerçek kişiler adına kayıtlı iken Milli Savunma Bakanlığı tarafından kamulaştırılmak suretiyle Hazine adına tescil edilen ve Milli Savunma Bakanlığı'na tahsisi yapılan 34 adet taşınmazın Milli Savunma Bakanlığı ile Toplu Konut İdaresi Başkanlığı arasında yapılan protokolle Toplu Konut İdaresi Başkanlığı'na devrinin uygun görülmesine ilişkin Genelkurmay Başkanlığı'nın … tarih ve … sayılı işlemi ile bu taşınmazların Toplu Konut İdaresi Başkanlığı'na devrine ilişkin Hazine ve Maliye Bakanlığı'nın … tarih ve … sayılı olur işleminin; orman niteliğinde olan bu alanda konut yapılmasına sebep olacak işlemlerin açıkça Anayasa'ya aykırı olduğu iddialarıyla iptali istemine ilişkindir.
 
@@ -153,6 +167,8 @@ Bakılan davada, Anayasa'nın 169. maddesi ile 6831 sayılı Orman Kanunu hükü
 Davanın reddine ilişkin temyize konu ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2019/12927 E., 2021/5920 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/677135400)
 
 Muğla İli, Bodrum İlçesi, … Mahallesi, … pafta, … parsel sayılı taşınmazda inşa edilen yapıların, Çevre ve Şehircilik Bakanlığının, yapı ruhsatının dayanağı 1/5000 ve 1/1000 ölçekli Koruma Amaçlı İmar Planlarının askı itirazlarının değerlendirme süreçlerinin Bakanlıkça tamamlanmadığı ve kesinleşmediği, bu nedenle uygulamaların durdurulması gerektiğinin bildirimine ilişkin … günlü, … sayılı yazısına istinaden, 3194 sayılı İmar Kanununun 32. maddesi uyarınca Bodrum Belediye Başkanlığınca mühürlenmesine ilişkin 03/05/2013 tarihli yapı tatil tutanağının iptali istenilmiştir.
 

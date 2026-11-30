@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay İdare Dava Daireleri Kurulu 2024/2487 E., 2024/2967 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1135318500)
+
 …
 
 ... ili, ... ilçesi, ...... Mahallesi, ... ada, ... parsel sayılı taşınmaza ilişkin olarak Özelleştirme İdaresi Başkanlığı tarafından hazırlanan ve 12/04/2023 tarih ve 7074 sayılı Cumhurbaşkanı kararı ile onaylanan 1/5000 ölçekli nazım ve 1/1000 ölçekli uygulama imar planının iptali istenilmiştir.
@@ -41,6 +43,8 @@ Yargı kararında; parselde yaşaması öngörülen nüfus yoğunluğunun hesap 
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Danıştay Altıncı Dairesinin temyize konu 15/05/2024 tarih ve E:2023/4571 …
 
 ## Danıştay 6. D. 2020/3353 E., 2023/9600 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1042724500)
 
 Tokat ili, Erbaa ilçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmazda bulunan binanın kat maliklerinden olan davacı tarafından, komşu ... parsel sayılı taşınmaza bitişik nizam yapılaşma şartları getirilmesine ilişkin Erbaa Belediye Meclisi'nin … tarih ve … sayılı kararıyla onaylanan imar planı değişikliğinin, bu plan değişikliğinin iptal edilmesi yönünde yapılan başvurunun reddine dair … tarih ve … sayılı işlemin ve komşu taşınmaza verilen … tarih ve … sayılı yapı ruhsatının iptali istenilmiştir.
 
@@ -71,6 +75,8 @@ Dava konusu işlemlerin yukarıda özetlenen gerekçeyle iptaline ilişkin temyi
 
 ## Danıştay 6. D. 2020/9828 E., 2023/8883 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044693900)
+
 Trabzon ili, Sürmene ilçesi, … mahallesi, … ada …, …, …, … ve … parsel sayılı taşınmazları da kapsayan alanda yapılan Trabzon Büyükşehir Belediye Meclisinin … tarih ve … sayılı kararıyla onaylanan Sürmene İlçesi Merkez ve Mahalleleri 1/5000 ölçekli Revizyon Nazım İmar Planı ve bu planın dayanağı aynı belediye meclisinin … tarih ve … sayılı kararıyla onaylanan 1/25.000 ölçekli nazım imar planının iptali istenilmiştir.
 
 …
@@ -97,6 +103,8 @@ Davanın yukarıda özetlenen gerekçeyle kısmen reddine, dava konusu işlemin 
 
 ## Danıştay 6. D. 2021/621 E., 2023/7945 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1028045300)
+
 Kocaeli ili, Gebze ilçesi, … Mahallesi, … ada, … parsel sayılı taşınmazı kapsayan alanda Gebze Belediye Meclisi’nin … tarih ve … sayılı kararı ile kabul edilerek Kocaeli Büyükşehir Belediye Meclisi’nin … tarih ve … sayılı kararı ile onaylanan 1/1000 ölçekli revizyon uygulama imar planının iptali istenilmiştir.
 
 …
@@ -122,6 +130,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2021/1804 E., 2023/7939 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1030164200)
+
 Kocaeli ili, Gebze ilçesi, … Köyü, … ada, … parsel sayılı taşınmazı kapsayan alanda Gebze Belediye Meclisi’nin … tarih ve … sayılı kararı ile kabul edilerek Kocaeli Büyükşehir Belediye Meclisi’nin … tarih ve … sayılı kararı ile onaylanan 1/1000 ölçekli imar planı ile emsal yapılaşma yoğunluğunun 1,5 olarak belirlenmesine ve konut yapılaşma koşulunun kaldırılmasına dair 4.2.10 sayılı plan notunun iptali istenilmiştir.
 
 …
@@ -144,6 +154,8 @@ kullanımların kentsel mekanda nereye, ne şekilde uygulanacağı bilinemeyece�
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun açıklamalı reddi yolundaki temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen … tarih ve E:…
 
 ## Danıştay 6. D. 2022/7772 E., 2023/6215 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1006021700)
 
 Dava konusu düzenleme nedeniyle, yol boyu ticaret olarak teşekkül ettiği belirlenen konut alanlarında çok farklı fonksiyonlarda çeşitli kullanım alanlarının yapılabileceği, düzenlemede, lokanta, pastane vb. gibi farklı fonksiyonlara sahip bu kullanım alanlarının, alanın asıl işlevi olan konutlara olumsuz etkilerinin göz önüne alınmadığı, hangi binalarda ne tür tesis ve işletme yapılabileceğine dair kriterin belirlenmediği, oysa söz konusu tesis ve işletmelerin konutlara olumsuz etki etmemesi bakımından, tesis ve işletmelerin binaların projelerinde yer alması gibi bir kriterin belirlenmesi gerektiği, 01/0/2013 tarih ve 28664 sayılı Resmi Gazete'de yayımlanan Planlı Alanlar Tip İmar Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmeliğin benzer düzenlemeleri içeren hükümlerinin iptali istemiyle açılan davada, Danıştay Altıncı Dairesinin 26/06/2016 tarih ve E:2013/6220 sayılı kararıyla, "Yol boyu ticaret bölgesi olarak teşekkül etmiş konut kullanımına ayrılan parsellerde müstakil olarak yüksek nitelikli konut (rezidans), yurt; kurs, anaokulu, özel eğitim tesisi, kreş, ticari katlı otopark, sosyal ve kültürel tesis gibi binalar yapılabilir." düzenlemesinin iptaline karar verildiği
 ileri sürülmüştür.

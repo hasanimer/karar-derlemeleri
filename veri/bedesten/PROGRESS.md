@@ -1,32 +1,33 @@
 # Bedesten eşleştirme ilerlemesi
 
-Makine okunur hâli: `ilerleme.json`. 41 derlemedeki 173.163 kaydın tamamı işlenmiştir (`parti-01.jsonl` .. `parti-18.jsonl`).
+Makine okunur hâli: `ilerleme.json`. 44 derlemedeki 190,047 kaydın tamamı işlenmiştir (`parti-01.jsonl` .. `parti-20.jsonl`).
 
 | | sayı |
 |---|---:|
-| Toplam künye | 173,163 |
-| İşlenen | 173,163 (%100.00) |
-| Toplam Bedesten bağlantısı (`kesin`) | 156,417 (%90.33) |
-| — `mrfg_id` (HF Bedesten eşleşmesi) | 149,503 |
+| Toplam künye | 190,047 |
+| İşlenen | 190,047 (%100.00) |
+| Toplam Bedesten bağlantısı (`kesin`) | 170,791 (%89.87) |
+| — `mrfg_id` (HF Bedesten eşleşmesi) | 163,877 |
 | — `malpraktis_repo_sync` (teyitli malpraktis reposu) | 6,395 |
 | — `bedesten_arama` (resmî arama + YargıPro) | 519 |
-| Olası (bağlantı yok) | 4,743 |
-| Eşleşmeyen | 10,933 |
-| Birden çok aday | 152 |
-| Hatalı/eksik künye | 49 |
-| Kapsam dışı (AYM, yabancı, Uyuşmazlık, ilk derece) | 869 |
+| Bedesten'de kontrol edilen (örnek) | 6,762 (tutar 6762) |
+| Olası (bağlantı yok) | 5,076 |
+| Eşleşmeyen | 12,765 |
+| Birden çok aday | 163 |
+| Hatalı/eksik künye | 58 |
+| Kapsam dışı (AYM, yabancı, Uyuşmazlık, ilk derece) | 1,194 |
 
 ## Mahkeme türüne göre (bağlantılı / toplam)
 
 | tür | bağlantılı |
 |---|---:|
-| aym | 0 / 690 (%0.0) |
-| bam | 24,315 / 33,600 (%72.4) |
-| danistay | 3,253 / 3,464 (%93.9) |
+| aym | 0 / 982 (%0.0) |
+| bam | 25,856 / 36,230 (%71.4) |
+| danistay | 9,986 / 11,086 (%90.1) |
 | ilk-derece | 0 / 4 (%0.0) |
-| uyusmazlik | 0 / 30 (%0.0) |
+| uyusmazlik | 0 / 63 (%0.0) |
 | yabanci | 0 / 145 (%0.0) |
-| yargitay | 128,849 / 135,230 (%95.3) |
+| yargitay | 134,949 / 141,537 (%95.3) |
 
 ## Derlemeye göre (bağlantılı / toplam)
 
@@ -49,11 +50,14 @@ Makine okunur hâli: `ilerleme.json`. 41 derlemedeki 173.163 kaydın tamamı iş
 | ecrimisil | 3,302 / 3,396 (%97.2) |
 | el-atma | 6,038 / 6,290 (%96.0) |
 | fidic | 15 / 103 (%14.6) |
+| imar-para-cezasi | 3,643 / 4,198 (%86.8) |
+| imar-plani | 5,311 / 6,019 (%88.2) |
 | is-hukuku | 207 / 315 (%65.7) |
 | ispat | 6,497 / 8,090 (%80.3) |
 | istihkak | 3,054 / 3,194 (%95.6) |
 | itiraz | 9,109 / 11,158 (%81.6) |
 | kadastro | 316 / 389 (%81.2) |
+| kambiyo | 5,420 / 6,667 (%81.3) |
 | kamulastirma | 194 / 254 (%76.4) |
 | kat-mulkiyeti | 5,617 / 5,711 (%98.4) |
 | kira | 13,971 / 14,949 (%93.5) |

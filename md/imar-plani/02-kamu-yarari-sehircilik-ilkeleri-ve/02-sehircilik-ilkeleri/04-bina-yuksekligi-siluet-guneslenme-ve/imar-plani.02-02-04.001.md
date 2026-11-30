@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2022/4813 E., 2023/7129 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1022859800)
+
 Temyize konu kararda; koruma kurulunca kayıp eserlere yönelik ihya kararı alınırken, ihya edilecek yapıların ihyaları ve rekonstrüksiyonlarının sağlam verilere dayalı koruma mevzuatı ile evrensel koruma ilkeleri ve yüksek kurul ilke kararları doğrultusunda bilimsel verilere dayalı olarak onaylanan projelere göre yapılabileceği, kayıp kültür varlıklarının koruma bölge kurulu kararı doğrultusunda ihya kararının gerçekleştirilebilmesi için taşınmaz üzerinde yer alan eski eserlere ilişkin ilgili kurum ve kuruluş arşivlerinden her türlü görsel ve yazılı bilgi ve belgenin toplanması, değerlendirilmesi gerektiği, sürecin öncelikle Koruma Kurulu tarafından ihya edilecek korunması gerekli kültür varlığına ilişkin gerekli inceleme ve araştırmayı yaptıktan sonra ihyaya karar vermesi ve bu kararın imar planında işlenmesi suretiyle gerçekleştirilmesi gerektiği, uyuşmazlıkta belediye tarafından koruma kurulu tarafından herhangi bir inceleme yapılmadan ihyaya karar verilerek imar planına işlenmesinde hukuka uyarlık bulunmadığı sonucuna varılarak dava konusu işlemin iptaline karar verilmiştir.
 
 …
@@ -32,6 +34,8 @@ Bu durumda İdare Mahkemesince, … tarihli, … sayılı ilke kararı ve dava k
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize konu ... İdare Mahkemesinin … tarih ve E:…
 
 ## Danıştay 6. D. 2020/2033 E., 2021/13720 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/758059500)
 
 …
 
@@ -54,6 +58,8 @@ planlarının onaylandığı, bu nedenle Danıştay Altıncı Dairesince 26/11/2
 Dava hakkında yukarıda özetlenen gerekçeyle dava konusu işlemin iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi … İdari Dava Dairesinin … tarih ve E:…
 
 ## Danıştay 6. D. 2016/820 E., 2020/13231 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/647631300)
 
 Temyize konu kararda; ... parsel sayılı taşınmazın dava konusu 1/5000 ölçekli mevzii nazım imar planında 28 MGW elektrik enerjisi üretmek üzere güneş enerjisi santrali alanı olarak planlandığı, 1/5000 ölçekli nazım imar planının dayanağı olan üst ölçekli … tarihli, … sayılı büyükşehir belediye meclisi kararı ile kabul edilen 1/25000 ölçekli nazım imar planında bölgenin "orman alanı" olarak görüldüğü, 1/25000 ölçekli nazım imar planı notları incelendiğinde, güneş enerji santralinin ormanlık alanlarda yapılabilecek tesisler arasında sayılmadığı, sadece tarım ve hayvancılıkla ilgili yapıların yer alabileceği ve bunların alt ölçekli planlarda belirleneceğinin belirtildiği, Mekansal Planlar Yapım Yönetmeliğinin, nazım imar planı lejandlarını gösteren Ek-1/ç maddesinde "Enerji, Üretim, Dağıtım ve Depolama" lejantları ile "Orman Alanı" lejandının farklı olduğu, taşınmazın 1/5000 ölçekli nazım imar planında güneş enerjisi santrali, 1/25000 ölçekli nazım imar planında ise orman alanı olarak planlandığı, 1/5000 ölçekli nazım imar planının üst ölçekli plana aykırı olduğu sonucuna varılmıştır.
 

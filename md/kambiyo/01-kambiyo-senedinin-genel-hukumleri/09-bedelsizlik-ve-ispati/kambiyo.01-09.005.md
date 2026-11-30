@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 44. HD 2026/320 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196149700)
+
 Davalı tarafın davaya cevap vermediği tespit edilmiştir.
 
 …
@@ -37,6 +39,8 @@ Dosyanın tetkikinde; dava konusu olan Bakırköy 8. İcra Müdürlüğünün ..
 Bakırköy 5. Asliye Ticaret Mahkemesinin 11/10/2023 tarih, 2022/1023 E. 2023/822 K. sayılı kararının HMK'nın 353/1-a-6. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 43. HD 2026/289 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202689200)
 
 …
 
@@ -74,6 +78,8 @@ Sanayi ve Ticaret Ltd.Şti." müdürlük görevinin tedbiren kaldırılarak yeri
 
 ## İstanbul BAM 44. HD 2026/275 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194446600)
+
 Davacı vekili dava dilekçesinde özetle; Müvekkilinin aralarındaki ticari ilişki sebebiyle davalıya 2.000 USD bedelli 20.02.2020 vade tarihli senet düzenlediğini, senet bedelinin tamamının müvekkili tarafından davalı yana belirli taksitler halinde ödendiğini, en son ödemenin yapıldığı 2021 Ekim ayında dolar kurunun 8 TL civarında olduğunu, buna göre o tarihte borcun toplam TL karşılığı 16.000 TL olduğunu, müvekkilinin 10 Ekim 2021 tarihi itibari ile, geçmişte yaptığı ödemelerle birlikte toplam 20.000 TL davalıya ödeme yaptığının görüldüğünü, bu 20.000 TL'nin, o tarihte kur karşılığı olan 16.000 TL'nin çok üzerinde bir rakam olmasına rağmen davalı tarafın faiz istediği için müvekkilince buna ek 5.000 TL daha ödendiğini, o dönemin kuru ile ödemelerin tam ifa edildiğini, borçların müvekkili tarafından ödenmesinin akabinde davalı tarafça müvekkiline senedin yırtıp atıldığı bilgisi verildiğini, müvekkilinin de ticari ilişki içinde bulunduğu davalının beyanına güvendiğini, davalının, müvekkillerinin hiçbir borcu bulunmamasına rağmen 2.000-USD tutarındaki senedi iade etmeyerek kötüniyetli olarak İstanbul Anadolu 22.
 
 …
@@ -94,6 +100,8 @@ hukuka uygun olmadığı anlaşılmakla, kararın 6100 Sayılı HMK'nın 353/1-a
 
 ## İstanbul BAM 12. HD 2026/205 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192074700)
+
 Buna karşılık davalının kardeşi... ise işbu davada tanık sıfatıyla alınan beyanında, davacıdan olan alacağına karşılık davacının aracını kardeşi adına kendisinin devir aldığını kabul etmiştir.Davalı hakkında bedelsiz senedi kullanma suçundan dolayı açılan kamu davasında ise mahkemece; senet borcuna karşılık katılana ait aracın sanığın kardeşi...'a devredildiği, taraflar arasında alacak verecek ilişkisi kalmadığına dair protokol düzenlendiği, protokol gereği verilen senedin katılanın eşine iade edilmesi gerektiği, sanığın ise gerçek senedi iade etmek yerine, keşide yeri ve ödeme tarihi yazılmadığı için resmi belge haline gelmemiş senet görünümü verilen belgeyi müştekinin eşine iade ettiği, uhdesinde tuttuğu gerçek senedi de bedelsiz kaldığı halde takibe koyduğu gerekçesiyle, isnat olunan suçtan cezalandırılmasına ve hükmün açıklanmasının geri bırakılmasına karar verildiği anlaşılmaktadır Davalı hakkında ceza yargılamasında mahkumiyet hükmü verilmişse de, CMK’nın 231. maddesinde düzenlenen hükmün açıklanmasının geri bırakılması, kurulan hükmün sanık hakkında bir hukuki sonuç doğurmamasını ifade eder.
 Bu nedenle somut olayda davalı hakkında açıklanması geri bırakılan mahkûmiyet hükmü, TBK'nın 74. maddesi anlamında mahkumiyet hükmü ve maddi olguların belirlenmesi yönünden hukuk hakimini bağlayıcı olduğu da kabul edilemez. Ancak davalı söz konusu yargılamada ve işbu davadaki savunmasında davacının eşi adına kayıtlı aracın işbu dava konusu senede dayalı borca karşılık devredilmediğini, devrin kardeşinin davacıdan olan alacağı karşılığında kardeşine yapıldığını ileri sürmüşse de, davalının kardeşi bizzat mahkemedeki ifadesinde aracın davalı kardeşinin davacıdan olan alacağı karşılığında kardeşi adına kendisine devredildiğini kabul etmiştir. Bu durumda taraflar arasındaki sözleşme hükmü gereği aracın devri ile birlikte dava ve takip konusu borcun ödendiğinin kabulü gerekmekte olup, bono bedelsiz hale gelmiştir. Davalı tarafından davacının kendisine başkaca borçlarının da olduğu ileri sürülmüşse de, taraflar arasındaki sözleşmede açıkça araç devri ile birlikte borcun sona ereceğinin kabulü karşısında bu savunmaya da itibar edilmemiştir.
 
@@ -102,6 +110,8 @@ Bu nedenle mahkemece davanın kabulüne karar verilmesinde bir isabetsizlik gör
 HÜKÜM:Yukarıda açıklanan nedenlerle:Davalı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2026/176 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193357200)
 
 DAVACILAR VEKİLİNCE İLERİ SÜRÜLEN İSTİNAF SEBEPLERİ:Mahkemenin İstanbul 26.
 
@@ -118,6 +128,8 @@ davacıların bonoların bedelini ödediğine veya bonoların bedelsiz kaldığ�
 Davacıların istinaf başvurularının KABULÜ ile;İstanbul 13. Asliye Ticaret Mahkemesi'nin 30/12/2022 tarihli,s 2014/1634 Esas ve 2022/959 Karar sayılı kararının HMK'nın 297, 353/1-a6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 14. HD 2026/107 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192871800)
 
 Davacı vekili, dava dilekçesinde özetle; Davalı ... tarafından, müvekkili ... ve diğer borçlular.... Şti., ... ve...hakkında 24/10/2016 tanzim tarihli 30/04/2017 vade tarihli ve 350.000,00 TL bedelli senet ile ilgili alacaklı olduğu iddiası ile Bakırköy.... ... Müdürlüğünün ...
 
@@ -140,6 +152,8 @@ Buna karşılık senet üzerinde asıl borç ilişkisine atıf yapan veya ödeme
 HMK'nın 353/1.b.1. maddesi uyarınca, davacı vekilinin istinaf başvurusunun esastan reddine …
 
 ## Diyarbakır BAM 11. HD 2025/1339 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192594100)
 
 Keşideci temel ilişkide borçlu olmadığını, örneğin satılan malın teslim edilmediğini ya da aldatıldığını öne sürerek muhatap bankanın lehtara çek bedelini ödemesini engelleyemez. Muhatap banka keşideci ile lehtar arasındaki temel borç ilişkisini araştırmak zorunda olmadığı gibi, çekin bedelsiz olduğunu bilse bile kendiliğinden ödemeyi durdurma yetkisini haiz değildir. Keşideci de çekle işleyen hesabındaki parasını çekerek hukuken kendisini koruma olanağına sahip bulunmamaktadır. Çünkü, bu durumda kendisi karşılıksız çek çekmenin bütün sonuçlarına maruz kalır. Keşidecinin yapacağı yegane şey, çekin bankaya ibrazından önce mahkemeye başvurarak muhatap banka tarafından çek bedelinin lehtara ödenmesini önleme hususunda ihtiyatî tedbir kararı verilmesini istemek ve bu taleple birlikte, ya da tedbir kararından sonra ihtiyatî tedbiri tamamlayan merasime ilişkin süre içinde menfî tespit davası açmaktır (Bkz. Türk, Ahmet: Kambiyo Senedi Borçlusu Tarafından Açılan Bedelsizliğe ve Hükümsüzlüğe Dayalı Menfi Tespit Davalarının Gösterdiği Özellikler, Dokuz Eylül Üniversitesi Hukuk Fakültesi Dergisi, Cilt: 7 Özel Sayı, 2005, s. 327).
 Aksi takdirde bedelsiz olduğu iddia edilen çek banka tarafından lehtara ödenecek ve keşideci bundan zarar görecektir. Başka bir koruma yolu da bulunmadığına göre, bu hususta ihtiyatî tedbir kararı verilebileceği kuşkusuzdur (Reisoğlu, Seza: Türk Hukukunda ve Bankacılık Uygulamasında Çek, 2. Bası, Ankara 1998, s. 97).

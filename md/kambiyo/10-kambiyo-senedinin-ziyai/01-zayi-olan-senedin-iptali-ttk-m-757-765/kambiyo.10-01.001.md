@@ -37,6 +37,8 @@ Davacı vekilinin temyiz itirazlarının kabulüyle direnme kararının Özel Da
 
 ## Yargıtay HGK 2024/212 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1039007400)
+
 Davacı vekili; müvekkili şirketin sipariş usulü ile davalı şirketten krema (ham yağ) satın aldığını, bu kapsamda Ziraat Bankası A.Ş'ye ait 0012038 seri numaralı 07.10.2015 keşide tarihli 150.000,00 TL bedelli ve Türk Ekonomi Bankası A.Ş'ye ait 7128900 seri numaralı 07.10.2015 keşide tarihli 150.000,00 TL bedelli iki adet çekin davalıya verildiğini, sipariş maksatlı olarak önceden verilen çeklere karşılık kremaların müvekkiline teslim edilmediğini ileri sürerek müvekkilinin söz konusu çekler nedeniyle davalıya borçlu olmadığının tespitine karar verilmesini talep etmiştir.
 
 Davalı, usulüne uygun tebligata rağmen davaya cevap vermemiştir.
@@ -52,6 +54,8 @@ Dairemizin yerleşik uygulamalarına (11.04.2018 T. ve 2016/15070 E. – 2018/25
 Birleşen dava yönünden davacı vekilinin temyiz itirazlarının reddi ile direnme kararının ONANMASINA …
 
 ## Yargıtay HGK 2024/82 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008178400)
 
 Davacı vekili; müvekkilinin siparişe konu mal karşılığı davalı şirkete avans olarak 06.09.2016 ve 15.09.2016 keşide tarihli her biri 156.900,00 TL bedelli çekleri teslim ettiğini, davalı şirketin siparişe konu demir malzemelerini eksiksiz teslim edeceğini ve teslim edememesi durumunda çeklerin bedelsiz kalacağını taahhüt etmesine rağmen mal teslimini gerçekleştirmeden çekleri diğer davalı bankaya kullandığı kredilerin teminatı olarak teslim ettiğini, bedelsiz kalan çeklerin rehin cirosuyla devri nedeniyle davalı bankanın herhangi bir hak talebinde bulunamayacağını ileri sürerek bedelsiz kalan çekler nedeniyle müvekkilinin borçlu olmadığının tespitine karar verilmesini istemiş, yargılama sırasında çeklerin bedelinin ödenmesi sebebiyle bu bedelin davalı bankadan istirdadına karar verilmesini talep etmiştir.
 
@@ -69,6 +73,8 @@ Davalı banka vekili cevap dilekçesinde; çeklerin temlik cirosuyla müvekkilin
 
 ## Yargıtay HGK 2022/1490 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858783600)
+
 Davacılar vekili dava dilekçesinde; davalı tarafından 11.000 Dolar bedelli bononun dayanak yapılarak müvekkilleri ... ve diğer müvekkillerinin murisi ... hakkında Ankara 3. İcra Müdürlüğünün 2004/7566 E. sayılı dosyasında icra takibi yapıldığını, söz konusu bonoda davalının senedi tahsil cirosu ile devralan hamil olduğunu, senedi davalıya ciro eden dava dışı ...'ın senetteki 1.000 Dolar ibaresini 11.000 Dolar olarak tahrif ederek sahtecilik ve dolandırıcılık suçlarını işlediği gerekçesiyle Ankara 4.
 
 …
@@ -81,6 +87,8 @@ Menfi tespit ve istirdat talebine konu senedin düzenlenme tarihi ve dava tarihi
 
 ## Yargıtay HGK 2022/300 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/782231200)
+
 Şahsi def'îler, emre yazılı senetlerdeki borç taahhüdünün objektif mevcudiyetine hiçbir etkisi olmayan borçlunun belli bir alacaklı ile arasındaki hukukî münasebetten doğan def’îlerdir. Bu mahiyetleri dolayısı ile de sadece doğrudan doğruya ilişkileri bulunan kişiler arasında dermeyan olunabilir. Şikâyetçi borçlunun lehtar şirketin sözleşme hükümlerini yerine getirmediği için lehtara karşı borçlu olmadığı yönündeki şahsi def’îyi ancak 6102 sayılı TTK’nın 818. maddesinin göndermesiyle çekler hakkında da uygulanması gereken aynı Kanun’un 687. maddesi kapsamında hamilin çeki iktisap ederken bile bile borçlunun zararına hareket etmiş olmasına bağlı olarak ileri sürebilir. Şikâyetçinin bu maddeler kapsamında icra mahkemesine yaptığı bir başvuru bulunmamaktadır. 6102 sayılı TTK’nın 708. maddesi uyarınca takip dayanağı çek yasal süresinde ibraz edilmediğinden aynı Kanun’un 808. maddesi uyarınca hamil cirantalara, düzenleyen ve diğer çek borçlularına karşı başvuru hakkını kullanamayacağından İİK’ya göre kambiyo senetlerine özgü haciz yolu ile takip yoluna başvuramaz.
 Ancak İİK’nın 170/a maddesinin son fıkrası hükmü uyarınca borç kısmen kabul edildiğinden aynı maddenin 2. fıkrasının olayda uygulanması ve takibin bu nedenle iptali mümkün değildir.
 
@@ -91,6 +99,8 @@ O hâlde borçlunun bedelde tahrifat ile ilgili borca itirazının incelenmesi g
 Takibi yapan çek lehtarı ilk hamil olsa idi keşideci borçlu, alacaklı ile aralarındaki hukukî ilişkinin varlığını beyan etmiş ve İİK 170/a/3 madde anlamında temel ilişkiye dayalı olarak borcu kabul etmiş sayılacağı için takibin iptaline karar verilmesi mümkün değil ise de somut olayda takip …
 
 ## Yargıtay HGK 2021/1513 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/724676700)
 
 Davacı vekili dava dilekçesinde; müvekkili tarafından keşide edilen 30.11.2011 keşide tarihli 10.000TL ve 30.12.2011 keşide tarihli 10.000TL bedelli çeklerin 24.12.2010 tarihinde müşterisi olan dava dışı ... Halı Mefruşat Tic.
 
@@ -111,6 +121,8 @@ Bu havalenin yazılı şekilde yapılması, belli şekil şartlarını içermesi
 Çekteki lehdarın ciro imzasının lehdar şirket yetkilisine ait olmadığına dair bu dosyadaki bilirkişi raporu 22/01/2014 tarihlidir. Antalya 4. İcra Hukuk Mahkemesi’nin 2012/527 E., 2012/873 K. sayılı kararı, alacaklı vekilinin takip dayanağı çeklerdeki imzanın ... Ltd. Şti. yetkilisine ait olduğunu kanıtlama yükümlülüğünü, kesin süre içerisinde bilirkişi giderini yatırmaması nedeniyle imza itirazını kabul etmiş sayıldığına dair karar olup; imzanın aidiyeti bakımından kesin hüküm olarak nazara alınamayacağı gibi Antalya 2. İcra Hukuk Mahkemesi’nin 2012/569 E., 2013/938 K. sayılı kararı Yargıtay 12. Hukuk Dairesi’nce, hamil bankanın çeki iktisap ederken bile bile borçlu zararına iktisap ettiğinin takip hukuku açısından geçerli yazılı bir belge ile kanıtlanamadığı gerekçesiyle bozulmuş, bozmaya uyulduktan sonra keşidecinin davalı bankaya karşı açtığı lehdarın imzasının sahteliği ve ciro zincirinde kopukluk gerekçesiyle takibin iptaline ilişkin itirazın reddine karar verilip onanmak suretiyle kesinleşmiştir. Lehdarın imzasının geçersiz …
 
 ## Yargıtay HGK 2014/218 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/84051000)
 
 Dava, takibin iptali istemine ilişkindir.
 
@@ -154,6 +166,8 @@ TTK'nın 818/1-c maddesi hükmü gereğince çeklerde de uygulanacak aynı Kanun
 
 ## Yargıtay 11. HD 2025/4318 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1167293100)
+
 Davacı vekili dava dilekçesinde; müvekkilinin ortağı ve yöneticisi olduğu şirkete ait okul binasının davalı ...'ya ait okula kiraya verildiğini, kira sözleşmesi ile birlikte düzenleyeni ..., avalisti .. .., lehdarı ... olan 26.11.2016 tanzim tarihli 210.000,00 TL bedelli ve 396.000,00 TL bedelli bonoların müvekkiline verilmek üzere davalıya teslim edildiğini; ancak davalının senetleri müvekkiline vermediğini, senetlerin davalıdan alınıp müvekkiline verilmesi için dava açılması zorunluluğu doğduğunu, senetler vade tarihi taşımasa da kambiyo senedi vasfında olduğunu ileri sürerek zayi olan senetlerin müvekkiline iadesine karar verilmesini talep etmiştir.
 
 …
@@ -174,9 +188,13 @@ VI. SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlar�
 
 ## Yargıtay 5. HD 2025/3112 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1134429000)
+
 Çeke dayalı takip ve davalarda muhatap bankanın bulunduğu yer ödeme yeri sayıldığından ve somut uyuşmazlıkta 6102 sayılı Kanun'un 757 nci maddesine uygun olarak ödeme yeri olan Batman'da davacının dava açarak yetkili mahkemeyi seçmiş olduğu anlaşıldığına göre, davanın Batman 3. Asliye Hukuk Mahkemesinde (Asliye Ticaret Mahkemesi sıfatıyla) görülüp sonuçlandırılması gerekmektedir.
 
 ## Yargıtay 12. HD 2024/3712 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1061455500)
 
 Alacaklı tarafından çeke dayalı olarak kambiyo senetlerine mahsus haciz yoluyla başlatılan takipte, keşideci borçlunun icra mahkemesine başvurusunda; icra takibine dayanak çekin kendisi ile dava dışı lehtar arasında düzenlenen protokole binaen teminat olarak verildiğini ve teminat senedi olduğunu, her ne kadar bu iddiaların, protokolde taraf olmayan alacaklı cirantaya karşı ileri sürülmesi mümkün değil ise de; TTK’nın 659/2. maddesi gereğince senedi iktisap ederken bile bile borçlu aleyhine hareket eden hamile karşı ileri sürülebileceğini, lehtar ve alacaklı ciranta arasında organik bağ bulunduğunu,alacaklının iyi niyetli olmadığını ileri sürerek takibin iptalini talep ettiği, ilk derece mahkemesince,ileri sürülen iddiaların dar yetkili icra mahkemesince değerlendirilmesinde, alacaklının kötü niyetli olduğunu ispata yeterli olmadığı gerekçesiyle borca itirazın reddine karar verildiği, borçlu tarafından ilk derece mahkemesi kararına karşı istinaf yoluna başvurulması üzerine, bölge adliye mahkemesince istinaf başvurusunun esastan reddine karar verildiği, kararın borçlu tarafından temyiz edildiği anlaşılmıştır.
 
@@ -188,6 +206,8 @@ Ankara 13. İcra Hukuk Mahkemesinin 22/03/2022 tarih ve 2022/3 E. - 2022/185 K. 
 
 ## Yargıtay 12. HD 2024/479 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/999767800)
+
 TTK'nın 818/1. maddesinin (c) bendinin göndermesiyle çekler hakkında da uygulanması gereken TTK'nın 678. maddesinde; "Temsile selahiyeti olmadığı halde bir şahsın temsilcisi sıfatıyla bir poliçeye imzasını koyan kişi, o poliçeden dolayı bizzat sorumludur..." hükmü yer almaktadır. Borçlunun atmış olduğu imzadan sorumluluğu için senet üzerinde imzasının bulunması yeterli olup, ayrıca isminin yazılı olması da gerekli değildir.
 
 …
@@ -195,6 +215,8 @@ TTK'nın 818/1. maddesinin (c) bendinin göndermesiyle çekler hakkında da uygu
 SONUÇ: Alacaklının temyiz itirazlarının kabulü ile İstanbul Bölge Adliye Mahkemesi 20. Hukuk Dairesinin 07.12.2022 tarih ve 2021/3437 E. 2022/3352 K. sayılı kararının yukarıda yazılı nedenlerle 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 373/2. maddeleri uyarınca BOZULMASINA …
 
 ## Yargıtay 11. HD 2023/2188 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/932698300)
 
 Davacı vekili dava dilekçesinde; 05.04.2017 vade tarihli 222.185,00 TL bedeli bononun tahsil edilmek üzere davacı banka şubesine teslim edildiğini, bononun borçlusu olan davalıya ihtarname gönderildiğini, davalının banka şubesine gelerek bonoyu ödemek istediğini söylediği sırada banka çalışanının elinden bonoyu alarak yırttığını, olayın adli mercilere intikal ettiğini belirterek bononun zayi nedeni ile iptali ile bono bedelinin davalıdan tahsilini talep etmiştir.
 
@@ -212,6 +234,8 @@ mevcut eksikliğin giderildiği gerekçesiyle davalı vekilinin istinaf başvuru
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2022/6349 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/838356800)
 
 Davacılar vekili, dava konu 3 adet çekin keşideci şirket tarafından müvekkili şirkete olan borçlarını ifa amacıyla verildiğini, müvekkili şirketin çekleri diğer müvekkili ...’a ciro ettiğini, ...’ın ise çekleri Finansbank Turgutlu Şubesine ciro etmek suretiyle teslim ettiğini ancak anılan bankanın çeklerde keşide yeri bulunmadığından bahisle çekleri kabul etmediğini, bunun üzerine durumun keşideci şirkete bildirildiğini ve çeklerin Finansbank tarafından keşideci şirket yetkilisine teslim edildiğini ancak banka çalışanlarının bu işlem esnasında müvekkillerine ait ciroları iptal etmeyi unuttuklarını, keşideci şirket ve bu şirketin ortaklarından olan davalının bu durumdan yararlanarak keşide yerini sonradan eklemek ve davalıyı son ciranta olarak göstermek suretiyle çekleri ibraz ettiklerini, davalıyla müvekkilleri arasında çek düzenlenmesini gerektirir bir ticari ilişki bulunmadığını ileri sürerek, müvekkillerinin anılan çeklerden dolayı borçlu olmadığının tespitine karar verilmesini istemiştir.
 
@@ -231,6 +255,8 @@ SONUÇ: Yukarda açıklanan nedenlerle davacılar vekilinin temyiz isteminin kab
 
 ## Yargıtay 11. HD 2022/941 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/745795900)
+
 Davacı vekili dava dilekçesinde; Bakırköy 2. İcra Dairesi'nin 2014/166 esas sayılı dosyasında davacıların davalı borçlulardan alacaklı olduğunu, davalıların müvekkillerinin iyi niyetinden yararlanarak çekin ön yüzüne not yazdıklarını, söz konusu çekten kaynaklı borcun ödenmediğini belirterek itirazın iptalini takibin devamını icra inkar tazminatına tüm harç masraf ve ücreti vekaletin davalılar üzerinde bırakılmasını talep etmiştir.
 
 Davalı vekili cevap dilekçesinde; dava konusu borcun ödenmiş olduğunu, takibe konu çekin hukuki vasfını kaybetmiş olduğunu belirterek davanın reddini, kabul anlamına gelmemek üzere fahiş faiz talebinin reddini davacı aleyhine kötü niyet tazminatına hükmedilmesini, yargılama giderleri ve ücreti vekaletin karşı tarafa yükletilmesini talep etmiştir.
@@ -243,6 +269,8 @@ Dava ve takip konusu çekin ön yüzüne hamil tarafından düşülen kayıt, TT
 
 ## Yargıtay 5. HD 2021/13519 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/706253600)
+
 Dava, kıymetli evrak (çek) iptali istemine ilişkindir.
 
 …
@@ -250,6 +278,8 @@ Dava, kıymetli evrak (çek) iptali istemine ilişkindir.
 6102 sayılı TTK'nın 757. maddesinde iradesi dışında poliçe elinden çıkan kişinin, ödeme veya hamilin yerleşim yerindeki asliye ticaret mahkemesinden, muhatabın poliçeyi ödemekten men edilmesini isteyebileceği hükme bağlanmıştır. Anılan düzenleme aynı Yasa'nın 818. maddesi uyarınca çek iptali taleplerinde de uygulanacaktır.
 
 ## Yargıtay 12. HD 2021/3753 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/682183900)
 
 TTK 757.maddesinde "İradesi dışında poliçe elinden çıkan kişi, ödeme veya hamilin yerleşim yerindeki asliye ticaret mahkemesinden, muhatabın poliçeyi ödemekten menedilmesini isteyebilir. Mahkeme, ödemeyi meneden kararında muhataba, vadenin gelmesi üzerine poliçe bedelini tevdi etmeye izin verir ve tevdi yerini gösterir." şeklinde olup çeklerin de bu madde hükmüne tabi olduğu TTK 818(1)-s bendinde düzenlenmiştir.
 
@@ -260,6 +290,8 @@ Borçlu tarafından ... 7.Asliye Ticaret Mahkemesi' ne başvurularak takibe konu
 SONUÇ: Borçlunun temyiz itirazlarının kabulü ile, ... Bölge Adliye Mahkemesi 18. Hukuk Dairesinin 06.03.2020 tarih ve 2018/1701 E. - 2020/473 K. sayılı kararının yukarıda yazılı nedenlerle, 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 373/2. maddeleri uyarınca BOZULMASINA …
 
 ## Yargıtay 11. HD 2021/868 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/647379200)
 
 Davalı vekili, kambiyo senetlerinin sebepten ari olduğunu, bu çekin davalının eski kayınpederi tarafından söz verilen ve istekleri doğrultusunda boşanmanın gerçekleşmesi halinde daha sonra ödenecek bedel karşılığı verildiğini, çekte davalının sadece alonj üzerinde imzasının bulunduğunu, davalının bu çekin verilmesi nedeniyle mağdur olup dolandırıldığını, bu çek nedeniyle maddi ve manevi tazminat davaları açmadığı gibi çocuğunun velayetini de davacının oğluna bıraktığını savunarak davanın reddini istemiştir.
 
@@ -277,11 +309,15 @@ Bir çekin keşidecisi çek yaprağı üzerinde imzaları olan lehtar ve ciranta
 
 ## Yargıtay 19. HD 2019/2060 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/504066600)
+
 Dava; zayi nedeniyle kambiyo senedinin iptali nedeniyle açılan davanın yargılaması esnasında hamilin ortaya çıkması üzerine davacıya verilen mehil üzerine açılmış olan çek istirdatı davasıdır. Bu davada ispatlanacak olan vaka çeki zayi ettiğini iddia eden tarafın elinden rıza dışı çıktığını ve sonuçta hamilin eline geçmekle beraber davacının hamile nazaran üstün hakkı olduğunu ispatlamasına bağlıdır. Davacı bunu ispatladığı takdirde çekin son meşru hamili olacağından doğal olarak çekin kendisine iadesi gerekmektedir. Yerel mahkeme kararının açıklanan bu gerekçelerle onanması gerekirken bozma ilamının 2 nolu bendi gereğince bozulduğu görülmekle davacının karar düzeltme talebinin kabulü gerekmiştir.
 
 SONUÇ:Yukarıda açıklanan nedenlerle davacı vekilinin karar düzeltme talebinin kabulüne, Dairemizin 27.04.2017 gün ve 2016/2469 E. - 2017/3394 K. sayılı bozma ilamının kaldırılmasına …
 
 ## Yargıtay 20. HD 2019/1865 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/493345200)
 
 Dava, kıymetli evrak iptali istemine ilişkindir.
 

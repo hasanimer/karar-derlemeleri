@@ -35,6 +35,8 @@ sınırları içerisinde kalan kısımların eski hale getirilmesi yönünde kar
 
 ## Yargıtay 5. HD 2025/15767 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197829100)
+
 Davacı vekili dava dilekçesinde özetle; davalıların ortak alana diğer maliklerden ve yetkili mercilerden izin almadan yapı inşa ettiklerini, yapılan yapıların imara ve mimari projeye uygun olmaması nedeniyle .. Belediye Encümeninden yıkım kararı çıktığını, bu nedenlerle de davalıların yapmış oldukları imara ve mimari projeye aykırı yapının kal'ine eski haline iadesine karar verilmesini talep etmiştir.
 
 …
@@ -50,6 +52,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile h�
 Davalı ... vekilinin temyiz itirazlarının reddi ile usul ve kanuna uygun olan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 5. HD 2025/9151 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1172099000)
 
 Davacılar vekili dava dilekçesinde özetle; ... ili, ..., ... Mahallesi 7862 ada 9 parselde bulunan tapuya kayıtlı ana taşınmaz üzerinde bulunan, 5 numaralı bağımsız bölümüne çatı piyesi şeklinde olan dairenin altının normal daire konumuna getirilerek, imara, kanuna ve usule aykırı olarak yapılan ve ana taşınmazın kat mülkiyetine geçmesine engel teşkil edecek ve ana taşınmaza zarar verecek şekilde yapılan müdahalenin önlenmesine, çatı piyesinde yapmış olduğu katın kaldırılarak eski hale getirilmesine, eski hale getirme kararına hükmedildiği takdirde ve buna uyulmaması halinde 634 sayılı Kat Mülkiyeti Kanunu'un (634 sayılı Kanun) 25 inci maddesi uyarınca davalının müstakil bölümü üzerindeki mülkiyet hakkının satılmak suretiyle sonlandırılmasına karar verilmesini talep etmiştir.
 
@@ -68,6 +72,8 @@ Davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul
 
 ## Yargıtay 3. HD 2025/5973 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190149600)
+
 Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; 3194 sayılı İmar Kanunun geçici 16. maddesine dayanılarak 06.06.2018 tarihli resmi gazetede yayınlanarak yürürlüğe giren Yapı Kayıt Belgesi Verilmesine İlişkin Usul ve Esaslara İlişkin Tebliğ'in 5. maddesinin 2. fıkrasında; "Yapı malikleri; a)Yapı ruhsatı veya yapı kullanma izni bulunmayan yapılardaki aykırılıklarda, birinci fıkranın (c) bendi uyarınca yapının tamamı için hesaplanan Yapı Kayıt Belgesi bedeline, kendi bağımsız bölümünün kullanım durumuna göre eşit olarak katılmak zorundadır. Yapı ruhsatı veya yapı kullanma izni bulunmayan yapılardaki aykırılıklarda, Yapı Kayıt Belgesi bedelinin tamamı ödenmeden Yapı Kayıt Belgesi düzenlenmez. Yapı Kayıt Belgesi bedelinin tamamını ödeyen yapı maliki genel hükümler çerçevesinde diğer yapı maliklerinden kendi paylarına düşen miktarı talep etme hakkına sahiptir." düzenlemesinin yer aldığı, davacıların maliki oldukları 4 67... parsel sayılı taşınmaz üzerinde yapılan ... isimli otel ve üzerinde bulunduğu 5 nolu parselin davacıların %50 oranında, davalının da %50 oranında hissedarı olduğu ... Otelcilik İnş. Turizm Tic.
 A.Ş. adına tapuya kayıt ve tescil edildiği, taraflar arasındaki 02/03/2021 tarihli sözleşme gereğince ... isimli otel ve üzerinde bulunduğu 5 nolu parselin bu defa 03/05/2021 tarihinde davacılar adına tapuda devir ve tescil edildiği, 3194 sayılı Kanunun geçici 16. maddesi gereğince yapı kayıt belgesi bedelinden yapı malikinin sorumlu olduğu, davalının hiçbir zaman 4 67... numaralı parsel ve üzerindeki otelin maliki olmadığı, bu nedenle davalının yapı kayıt belgesi bedelinden sorumlu bulunmadığı, davalı tarafından maliki bulunmadığı taşınmaz için yetkilisi bulunduğu şirket adına yapı kayıt belgesi alınması için başvuru yapılmış olmasının ve dahi davalı adına yapı kayıt belgesi düzenlenmesinin sonucu değiştirmeyeceği, davacıların 1 48... numaralı parsel için ... tarafından tahakkuk ettirilen irtifak bedelinin tahsili talebi yönünden, taraflar arasındaki sözleşmenin (5.) maddesinde, devir tarihinden önceki dönemde var ise ... adına ... tarafından uygulanan ecrimisil bedelinden davalının sorumlu olacağının düzenlenmiş olduğu, 7 nolu parselin dava dışı ... Yat. Dan. Org. Tur. ve Tic. A.Ş. adına tahsisli olması ve irtifak hakkından tahsis sahibi olan ... Yat. Dan. Org. Tur. ve Tic.
 A.Ş. sorumlu olması ve taraflar arasındaki sözleşme gereğince de davalının irtifak hakkı bedelinden kişisel olarak bir sorumluluğunun bulunmadığı, verilen kararın usul ve yasaya uygun olduğu gerekçesiyle, istinaf başvurusunun esastan reddine karar verilmiş, karara karşı, süresi içinde davacılar vekili temyiz isteminde bulunmuştur.
@@ -78,6 +84,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370/1 h�
 
 ## Yargıtay 12. CD 2025/3994 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1138829900)
+
 Mülkiyeti sanık ...'a ait olan Muğla Kültür ve Tabiat Varlıklarını Koruma Bölge Kurulunun 21.07.2011 tarihli ve 7377 sayılı kararı ile tescili devam ettirilen 3.derece doğal sit alanında kalan .... Mahallesi 320 ada 3 nolu parsel sayılı taşınmazda Datça belediyesi ekiplerince yapılan kontrollerde 19.09.2021 tarihinde ölçüleri tam olarak belli olmayan bina inşa edildiğinin tespit edildiği ve 24.10.2019 tarihinde tutulan yapı durum tespit tutanağında yapının yıkılmış olduğunun belirtildiği, Çevre Şehircilik Müdürlüğü ekiplerince tutulan 11.11.2019 tarihli yapı durum tespit tutanağı uyarınca yapılan incelemeler sonucunda sanığın yapı kayıt belgesi almak amacıyla fotoğrafını sisteme yüklemiş olduğu yapının ve google earth vasıtasıyla tespit edilen yapıların yıktırıldığının, belirtilen parselde taş duvarlar haricinde yapı bulunmadığının belirtildiği, her ne kadar yapının yıkıldığı belirtilmiş ise de, sanığın parselin etrafının tamamını taş duvar çekmek ve üzerine tel çit çevirmek suretiyle izinsiz inşai ve fiziki müdahalede bulunduğu iddiası ile sanığın 2863 sayılı yasanın 65/1 maddesi uyarınca cezalandırılması talebi ile kamu davası açıldığı, anlaşılmıştır.
 
 …
@@ -85,6 +93,8 @@ Mülkiyeti sanık ...'a ait olan Muğla Kültür ve Tabiat Varlıklarını Korum
 Yargılama sürecindeki işlemlerin usûl ve Kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç vasfı ile yaptırımların doğru biçimde belirlendiği anlaşıldığından, sanık tarafından öne sürülen temyiz sebepleri ve 5271 sayılı CMK'nın 289/1. maddesi ile sınırlı olarak yapılan temyiz incelemesi sonucunda hukuka aykırılık görülmediğinden 5271 sayılı Kanun’un 302/1. maddesi gereği, Tebliğnameye uygun olarak, oy birliğiyle TEMYİZ İSTEMLERİNİN ESASTAN REDDİ İLE HÜKMÜN ONANMASINA …
 
 ## Yargıtay 5. HD 2025/3981 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1143587800)
 
 Davacı vekili dava dilekçesinde özetle; İstanbul ili, Kartal ilçesi, ...
 
@@ -103,6 +113,8 @@ Asıl davada davalılar- karşı davada davacılar ... vd. vekili ile karşı da
 
 ## Yargıtay 4. CD 2025/1390 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1124305400)
+
 Bozma üzerine yapılan yargılamada, Mahkemece sanığın imar barışından faydalanıp faydalanmadığı hususunda bilgi talep edilmesi üzerine ...'nın cevabi yazısında kendilerine sunulmuş herhangi bir yapı kayıt belgesi bulunmadığı bildirilmiş ise de; sanığın ilk sunduğu eksik ve hatalı bilgilere dayalı olarak düzenlendiği tespit edilen belgeden sonra 06.01.2022 tarihli ve 6040765 başvuru numaralı güncellenmiş yeni bir yapı kayıt belgesi sunması ve temyiz dilekçesine eklenen 25/01/2023 tarihli ve 410 numaralı Belediye Encümen kararında, suça konu taşınmaza ilişkin yapı kayıt belgesi alınmış olması nedeniyle uygulanan idari para cezası ve yıkım kararının iptal edildiğinin belirtilmesi karşısında; sanığın hukuki durumunun tereddüte mahal bırakmayacak şekilde belirlenmesi bakımından, anılan yapı kayıt belgesi ve Encümen kararının, Çevre ve Şehircilik Bakanlığı ile ilgili Belediyeden sorularak sonucuna göre sanığın hukuki durumunun tayin edilmesi zorunluluğu bozmayı gerektirmiştir.
 
 …
@@ -110,6 +122,8 @@ Bozma üzerine yapılan yargılamada, Mahkemece sanığın imar barışından fa
 Gerekçe bölümünde açıklanan nedenlerle, Yerel Mahkemenin kararına yönelik sanığın temyiz isteği yerinde görüldüğünden HÜKMÜN, 1412 sayılı Kanun’un 321. maddesi gereği, tebliğnameye uygun olarak, oy birliğiyle BOZULMASINA …
 
 ## Yargıtay 6. HD 2025/1269 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161441000)
 
 Davacı vekili dava dilekçesinde; müvekkili ile davalı arasında akdedilen 22.04.1998 tarihli arsa payı karşılığı inşaat sözleşmesinin mahkemece geriye etkili feshine karar verildiğinden, müvekkil kooperatifin ...'nin taşınmazları üzerinde yaptığı imalat bedellerinin 2010 yılı ikinci yarısı itibariyle belirlenerek ve belirlenecek rakama % 18 nispetinde KDV eklenerek ve sözleşme gereği arsalar için ödediği emlak vergilerinin 1998 yılından bu yana yeniden değerleme yapılarak faiziyle birlikte davalıdan alınarak müvekkiline ödenmesine karar verilmesini talep etmiştir.
 
@@ -131,6 +145,8 @@ Temyiz olunan İlk Derede Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 4. CD 2024/6623 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1055803400)
+
 Katılan vekilinin temyiz isteği; 7143 sayılı Kanun'un 16 ncı maddesi, 3194 sayılı İmar Kanunu'na eklenen geçici 16 ncı madde ile Çevre ve Şehircilik Bakanlığı’nın yayınladığı yapı kayıt belgesi verilmesine ilişkin usul ve esaslarla ilgili imar barışı yönetmeliğinde, imar barışından faydalanarak yapı kayıt belgesi alanlar hakkında, imar kirliliğine neden olma suçunun oluşmayacağına ve suça konu ruhsatsız yapının, yapı kayıt belgesi ile ruhsatlı hale geleceğine ilişkin hüküm bulunmadığına, sadece yapı kayıt belgesi verilen yapılarla ilgili alınmış yıkım kararları ile idari para cezalarının iptal edileceğinin belirtildiğine, kaçak inşaat yapanlar hakkında açılan kamu davalarının düşürüleceğine ilişkin hukuki bir düzenleme yapılmadığına, dolayısıyla verilen kararın usul ve yasalara aykırı olduğuna, vesaire ilişkindir.
 
 …
@@ -138,6 +154,8 @@ Katılan vekilinin temyiz isteği; 7143 sayılı Kanun'un 16 ncı maddesi, 3194 
 Gerekçe bölümünde açıklanan nedenle Yerel Mahkemenin kararında katılan vekili tarafından öne sürülen temyiz sebepleri ve dikkate alınan sair hususlar yönünden herhangi bir hukuka aykırılık görülmediğinden, temyiz sebeplerinin reddiyle HÜKMÜN, Tebliğname'ye uygun olarak, oy birliğiyle ONANMASINA …
 
 ## Yargıtay 4. CD 2024/4218 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1045182700)
 
 Yerel Mahkemece bozma üzerine sanık hakkında imar kirliliğine neden olma suçundan, 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 184 üncü maddesinin birinci fıkrası ile 62 nci maddesi ve 50 nci maddesinin birinci fıkrasının (a) bendi uyarınca 6000 TL adli para cezası ile cezalandırılmasına karar verilmiştir.
 
@@ -151,11 +169,15 @@ Gerekçe bölümünde açıklanan nedenlerle Yerel Mahkemenin kararında sanık 
 
 ## Yargıtay 6. HD 2024/2999 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1098082500)
+
 Kamu düzenine aykırılık halleri ile uyulan bozma ilamının içeriği ve usuli kazanılmış hak ilkesinin re'sen gözetildiği; kararın dayandığı gerektirici sebepler ve delillerin takdirinde bir isabetsizlik bulunmadığı, yine; yapı kayıt belgesinin alınmasının binayı iskan almaya uygun şekilde imara uygun hale getirmediğinden yüklenicinin edimini ifa etmiş sayılamayacağı, alınan teknik bilirkişi kurulu raporunda 14 parselin 15 parselden ayrı olarak yıkılamayacağının açıkça belirtildiği, tadilat projesi ile binadaki projeye aykırılıkların giderilmesi ihtimali bulunmakta ise de mahkemece verilen kesin sürelere rağmen 15 parsel maliklerinin tümünün muvafakat vermemesi sebebiyle bu hususta yükleniciye süre verilmediği anlaşıldığından, birleşen dosyalarda davalı yüklenici Sevteks Şirketi vekilinin temyiz sebepleri yerinde görülmemiştir.
 
 SONUÇ: Yukarıda açıklanan nedenlerle mahkeme kararına ilişkin birleşen dosyalarda davalı yüklenici Sevteks şirketi vekilinin tüm temyiz sebeplerinin reddiyle usul ve kanuna uygun bulunan kararın ONANMASINA …
 
 ## Yargıtay 6. HD 2024/1438 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1094540700)
 
 İlk derece mahkemesi kararına karşı davalılar vekilince istinaf yoluna başvurulması üzerine, İzmir Bölge Adliye Mahkemesi 20. Hukuk Dairesi tarafından davalılar vekilin istinaf başvurusunun esastan reddine, eksik harç yönünden ilk derece mahkemesi kararı re'sen kaldırılarak davanın kabulüne karar verilmiştir.
 
@@ -167,6 +189,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle İzmir Bölge Adliye Mahkemesi 20. Huku
 
 ## Yargıtay 4. CD 2024/1264 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009617700)
+
 Katılan Kurum vekilinin temyiz isteğinin, 3194 sayılı İmar Kanunu'nun 16 ncı maddesinde sadece yıkım kararları ile idari para cezalarının iptal edileceğinden bahsedildiğinden sanığın cezalandırılması gerektiğine, yapı kayıt belgesinin hukuka uygunluk sebebi olduğuna dair Türk Ceza Kanunu'nda herhangi bir düzenleme bulunmadığına bu ve resen görülecek nedenlerle hükmün bozulması talebine yönelik olduğu anlaşılmıştır.
 
 …
@@ -174,6 +198,8 @@ Katılan Kurum vekilinin temyiz isteğinin, 3194 sayılı İmar Kanunu'nun 16 nc
 Gerekçe bölümünde açıklanan nedenle Yerel Mahkemenin kararına yönelik katılan Kurum vekilinin temyiz isteği yerinde görüldüğünden hükmün, 1412 sayılı Kanun’un 321 inci maddesi gereği BOZULMASINA …
 
 ## Yargıtay 3. HD 2024/691 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1011150400)
 
 Davacı vekili; davacı adına kayıtlı taşınmaza yapı kayıt belgesi ile su aboneliği tesis edildiğini, Anamur Belediye Başkanlığının 04.04.2019 tarihinde söz konusu yapıyı 3194 sayılı İmar Kanunu hükümlerine göre mühürlediğini ve akabinde yapı hakkında yıkım kararı verdiğini, bu kararlar hakkında idare mahkemesinde idari işlemin iptali davaları açtıklarını, derdest olan davalarda kesinleşmiş nihai bir kararın bulunmadığını, yürütmeyi durdurma kararının da bulunmadığını, buna rağmen müvekkilinin içme suyunun 27.09.2019 tarihinde davalı idareye bağlı ekiplerce kesildiğini, içme suyunun kesileceğine dair herhangi bir tebliğ yapılmadığını, müvekkilin borcunun bulunmadığını belirterek, taşınmazın su aboneliğine yapılan haksız müdahalenin men'ine karar verilmesini talep etmiştir.
 
@@ -191,6 +217,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 7. HD 2023/6071 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/987909700)
+
 Davacı vekili dava dilekçesinde; 115 ada 52 parsel sayılı taşınmazın davacı Hazine adına kayıtlı olduğunu, davalının bu taşınmazda iki katlı kaçak inşaat yapmak suretiyle haksız işgalci konumunda bulunduğunu belirterek, el atmanın önlenmesine ve yapıların yıkılmasına karar verilmesini talep etmiştir.
 
 …
@@ -206,6 +234,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile, k
 Temyiz olunan, İlk Derece Mahkemesi kararına karşı istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının ORTADAN KALDIRILMASINA …
 
 ## Yargıtay 3. HD 2021/9989 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/700718200)
 
 Davacı, davalı ...'ın müteahhit, diğer davalıların murisi...'ın arsa sahibi olarak imzaladıkları kat karşılığı inşaat sözleşmesi ile inşa edilen taşınmazdaki müteahhidin payına düşen 8 nolu daireyi davalı müteahhit ... ile yapmış olduğu Beyoğlu 32. Noterliğinin 23584 numaralı 09.07.1998 tarihli Gayrimenkul Satış Vaadi Sözleşmesi ile satın aldığını, bina inşaatının bitimi ile arsa payının tapuda devir ve ferağ edileceğinin davalı ... tarafından taahhüt edildiğini, müteahhidin daireyi kararlaştırıldığı gibi kaba inşaat halinde teslim ettiğini ancak imar mevzuatını ihlal ederek, binayı kaçak yapı durumuna soktuğundan iskan iznini alamadığını ve kat mülkiyetine geçilemediğini, davalı müteahhide defalarca müracaat etmesine rağmen dairenin tapusunun devredilmemesi üzerine davalı müteahhit ve diğer davalı arsa sahipleri aleyhine İstanbul 6.
 
@@ -225,6 +255,8 @@ Mahkemece, bu bozma ilamına uyularak, davacının verilen süreler içinde iska
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacının sair temyiz itirazlarının reddine, 2. bentte açıklanan nedenlerle hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 18. CD 2019/10878 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/532304000)
 
 İstem yazısında; “3194 sayılı İmar Kanunu'na 7143 sayılı Kanun'un 16. maddesi ile eklenen geçici 16. maddesinde yer alan, "Afet risklerine hazırlık kapsamında ruhsatsız veya ruhsat ve eklerine aykırı yapıların kayıt altına alınması ve imar barışının sağlanması amacıyla, 31/12/2017 tarihinden önce yapılmış yapılar için Çevre ve Şehircilik Bakanlığı ve yetkilendireceği kurum ve kuruluşlara 31/10/2018 tarihine kadar başvurulması, bu maddedeki şartların yerine getirilmesi ve 31/12/2018 tarihine kadar kayıt bedelinin ödenmesi halinde Yapı Kayıt Belgesi verilebilir ... Yapı Kayıt Belgesi yapının kullanım amacına yöneliktir. Yapı Kayıt Belgesi alan yapılara, talep halinde ilgili mevzuatta tanımlanan ait olduğu abone grubu dikkate alınarak geçici olarak... bağlanabilir. Yapı Kayıt Belgesi verilen yapılarla ilgili bu Kanun uyarınca alınmış yıkım kararları ile tahsil edilemeyen idarî para cezaları iptal edilir. ... Yapı Kayıt Belgesi, yapının yeniden yapılmasına veya kentsel dönüşüm uygulamasına kadar geçerlidir. Yapı Kayıt Belgesi düzenlenen yapıların yenilenmesi durumunda yürürlükte olan imar mevzuatı hükümleri uygulanır.
 Yapının depreme dayanıklılığı hususu malikin sorumluluğundadır." şeklindeki düzenleme değerlendirildiğinde şüpheliye 7143 sayılı Kanun gereği yapı kayıt belgesi verilmiş olmasının idarî yaptırımlar bakımından bazı muafiyetler sağlamasına mukabil ceza sorumluluğunu etkileyen bir ciheti bulunmadığı, yapı kayıt belgesinin 5237 sayılı Türk Ceza Kanunu'nun 184. maddesi anlamında yapı ruhsatiyesi olarak mütalaa edilemeyeceği, ayrıca bu belgenin fiili suç olmaktan da çıkarmadığı, sonuç olarak yapı kayıt belgesinin bulunup bulunmadığı hususunun iddianamenin iadesi sebepleri arasında değerlendirilemeyeceği kanaatiyle, itirazın kabulü yerine, yazılı şekilde reddine karar verilmesinde isabet görülmemiştir.” denilmektedir.

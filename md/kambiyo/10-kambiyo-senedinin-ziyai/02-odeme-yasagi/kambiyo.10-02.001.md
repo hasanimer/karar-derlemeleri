@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2019/591 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/520433200)
+
 Mahkemece yapılan yargılama; toplanan deliller neticesinde, davalı ... şirketinin sunduğu temlike konu olan Akare Ltd. Şti'nin Marka Moda...
 
 …
@@ -43,6 +45,8 @@ SONUÇ: Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının
 
 ## Yargıtay HGK 2016/906 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/232813100)
+
 Davalı vekili; davacı firmanın çeklerinden sahte olanlarla ilgili cumhuriyet başsavcılıklarına başvuru yapıldığını, davaya konu çek ile ilgili de Pendik şubesi tarafından çekin arkasına "işbu çekin keşideci imzası tutmamakta olup, keşideci tarafından TTK 711/3 maddesine istinaden ödeme yasağı konulmuştur" ibaresi yazıldığını, bu yazıya rağmen şubede bulunan yoğunluk nedeniyle var olan karmaşadan ötürü karşılıksız kaşesi vurularak hamiline teslim edildiğini, aynı çekin aslının 29/08/2009 tarihinde Halkbankası aracılığıyla ibraz edildiğini ve ödeme yapıldıktan sonra 28.000 TL bedelli çekin sahte olduğunun anlaşıldığını, sahte çekin iğfal kabiliyetinin bulunduğunu, müvekkilinin karşılıksız kaşesi vurmasına rağmen davacının bu davayı açmakta hukuki yararı bulunmadığını, zira bu davayı açmadan yapması gereken ve yasaların keşideciye tanıdığı bir çok hakkı kullanmadığını, ayrıca davacının bu olay nedeniyle bir zararının bulunmadığı, manevi tazminat talebi yönünden de koşullarının oluşmadığını savunarak davanın reddine karar verilmesini istemiştir.
 
 …
@@ -55,6 +59,8 @@ SONUÇ: Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının
 
 ## Yargıtay 12. HD 2015/29659 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/193721900)
+
 Takip tarihi itibariyle uygulanması gereken 6102 sayılı TTK'nun 783/3. maddesine göre; "Muhatap nezdinde karşılığı kısmen veya tamamen bulunmayan bir çek düzenleyen kişi, çekin karşılıksız kalan bedelinin %10'unu ödemekle yükümlü olduktan başka, hamilin bu yüzden uğradığı zararı da tazmin eder".
 
 Çeki keşide eden kimsenin, bu çekin karşılığı olan miktarı, ibraz süresi içerisinde muhatap banka nezdinde bulundurması zorunludur. Somut olayda takip dayanağı 26.12.2014 tarih 153.900,00 TL bedelli çekin, 26.12.2014 tarihinde bankaya ibrazında banka tarafından “.... Asliye Ticaret Mahkemesi'nin ödeme yasağı kararı bulunmaktadır” şerhi düşüldüğü görülmektedir. Her ne kadar muhatap banka tarafından, mahkemeye hitaben gönderilen 16.04.2015 tarihli cevabi yazıda çekin ibraz tarihinde karşılığının bulunmadığının bildirildiği görülmekte ise de karar tarihinde gönderilen 04.05.2015 tarihli yazı ile de ilk cevapta karşılığı bulunmadığı bilgisinin sehven belirtildiği, çekin ibraz tarhinde hesapta yeterli karşılığının bulunduğunun bildirildiği görülmüştür. Üçüncü kişi tarafından alınan ödeme yasağı kararı nedeniyle müşteki borçlu tarafından karşılığı bulundurulan çek bedelinin ödenmemesinden dolayı borçlunun çek tazminatından sorumlu tutulması düşünülemez.
@@ -64,6 +70,8 @@ Takip tarihi itibariyle uygulanması gereken 6102 sayılı TTK'nun 783/3. maddes
 SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2014/18567 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/87198800)
 
 Takip tarihi itibariyle uygulanması gereken 6102 Sayılı TTK'nun 783/3. maddesine göre; "Muhatap nezdinde karşılığı kısmen veya tamamen bulunmayan bir çek düzenleyen kişi, çekin karşılıksız kalan bedelinin %10'unu ödemekle yükümlü olduktan başka, hamilin bu yüzden uğradığı zararı da tazmin eder".
 
@@ -75,6 +83,8 @@ SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararın�
 
 ## Yargıtay 11. HD 2014/1336 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/102022000)
+
 Mahkemece, dosya kapsamına göre; ihtiyati haciz kararına itirazının kabulüne, çekle ilgili verilen 19/06/2013 tarihli ihtiyati tedbirin K. K.
 
 …
@@ -85,9 +95,13 @@ SONUÇ: Yukarıda (1) ve (2) numaralı bentte açıklanan nedenlerle, ihtiyati h
 
 ## Yargıtay 17. HD 2012/14848 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/797870400)
+
 Bu durumda, kıymetli evrakın (Çeklerin) kaybolması nedeniyle iptaline ve çekler hakkında ödeme yasağı konulmasına ilişkin uyuşmazlık, 6102 sayılı TTK'nın 5. maddesi gereğince Ticaret Mahkemesi sıfatıyla Asliye Hukuk Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
 
 ## Yargıtay 11. HD 2012/14707 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1021659500)
 
 Mahkemece dosya üzerinden yapılan inceleme sonucunda, dava konusu çek üzerinde Kadıköy 1. Asliye Ticaret Mahkemesi'nin 2012/943 Esas sayılı dosyası ile ödeme yasağı bulunduğu gerekçesiyle, talebin reddine karar verilmiştir.
 
@@ -99,9 +113,13 @@ SONUÇ : Yukarıda açıklanan nedenlerle ihtiyati haciz talep eden vekilinin te
 
 ## Yargıtay 17. HD 2012/12207 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/793088700)
+
 Bu durumda, kıymetli evrakın (çek ve senedin) zayii nedeniyle iptaline ve çekler hakında ödeme yasağı konulmasına ilişkin uyuşmazlık, 6100 sayılı HMK'nın 01.10.2011 tarihinde yürürlüğe girmesinden sonra ve 6102 sayılı TTK ve 6335 sayılı Yasanın yürürlüğe girmesinden önce açılan çekişmesiz yargı işi niteliğinde olup Sulh Hukuk Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
 
 ## Yargıtay 11. HD 2012/10905 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1061758300)
 
 Mahkemece, iddia, toplanan deliller ve dosya kapsamına göre, Z5884830 nolu çekle ilgili Bursa 13. İcra Müdürlüğü’nde takibe konulduğu, itiraz üzerine davanın Bursa 4.
 
@@ -112,6 +130,8 @@ Mahkemece, iddia, toplanan deliller ve dosya kapsamına göre, Z5884830 nolu çe
 SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2011/568 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009669200)
 
 Davacı vekili, davalı şirket tarafından keşide edilen çekin son olarak müvekkili şirkete ciro edildiğini, müvekkili şirketin söz konusu çeki tahsil amacıyla yasal sürede muhatap bankaya ibraz ettiğini, ancak davalı keşideci şirketin ödeme yasağı konulmasını istemesi nedeniyle muhatap banka tarafından çek bedelinin ödenmediğini, ödemeden men talimatının yasal nedene dayanmayıp, tamamen şahsi ve keyfi nedenlere dayandığını, dava konusu çeke dayalı olarak yapılan icra takibine itiraz olmayıp takibin kesinleştiğini, karşılıksız çek keşide etmek suçundan yapılan suç duyurusu hakkında ödemeden men yasağı kaldırılmadan şikayet hakkının doğmayacağı gerekçesiyle takipsizlik kararı verildiğini ileri sürerek, ödemeden men talimatının kaldırılmasına karar verilmesini talep ve dava etmiştir.
 
@@ -134,6 +154,8 @@ mahkemece verilecek ihtiyati tedbir ya da ödeme yasağı kararı ceza davasın�
 SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile kararın davalı yararına BOZULMASINA …
 
 ## Yargıtay 12. HD 2007/11849 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/72583800)
 
 Takip dayanağı 14.03.2006 keşide tarihli çekin TTK.’nun 708.maddesinde öngörülen 10 günlük yasal süre içinde muhatap bankaya ibraz edildiği görülmüştür. Çekin TTK’nun 692.maddesinde yazılı tüm şartları içerdiği ve kambiyo vasfını taşıdığı anlaşılmıştır. Çekin 16.03.2006 tarihinde ibrazında muhatap banka tarafından İstanbul 11.Asliye Ticaret Mahkemesi’nin 09.03.2007 tarih ve 2007/150 esas nolu ödeme yasağı kararına istinaden (ki bu kararda takip alacaklısı da taraf değildir) işlem yapılmadığı şerhinin bulunduğu görülmüştür. İstanbul 11.Asliye Ticaret Mahkemesi tarafından çek hakkında ödeme yasağı konulmuşsa da çek karşılığını alamayan alacaklı hamilin İİK’nun 167.ve sonraki maddelerinde yer verilen kambiyo senetlerine mahsus yol ile takip yapmaya hakkı vardır. Mahkemece şikayetin reddi yerine yazılı gerekçeyle kabulü isabetsizdir.
 

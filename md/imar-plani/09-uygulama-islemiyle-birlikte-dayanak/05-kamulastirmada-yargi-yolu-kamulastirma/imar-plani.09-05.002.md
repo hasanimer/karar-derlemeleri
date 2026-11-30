@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay İdare Dava Daireleri Kurulu 2022/3100 E., 2022/3711 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/872433100)
+
 Danıştay İdari Dava Daireleri Kurulunca verilen ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararının, ısrara ilişkin kısmının onanmasına, uyuşmazlığın esası hakkında karar verilmesi için dosyanın Danıştay Altıncı Dairesine gönderilmesine ilişkin 23/06/2022 tarih ve E:2022/646, K:2022/2306 sayılı karara karşı, davalı idare kararın düzeltilmesi isteminde bulunmaktadır.
 
 …
@@ -37,6 +39,8 @@ Danıştay İdari Dava Daireleri Kurulunca verilen ... İdare Mahkemesinin ... t
 Davanın yukarıda özetlenen gerekçeyle kabulüne ilişkin ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2021/10078 E., 2022/1005 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/787011500)
 
 …
 
@@ -62,6 +66,8 @@ Dava konusu işlemin, yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme
 
 ## Danıştay 6. D. 2019/20542 E., 2022/508 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/805229200)
+
 2942 sayılı Kamulaştırma Kanunu'na 6745 sayılı Yasa ile eklenen Ek Madde 1'in 1. fıkrası uyarınca "taşınmazın kamulaştırılmasından sorumlu idare" Milli Eğitim Bakanlığı olduğundan, Bursa Büyükşehir Belediye Başkanlığı ve Nilüfer Belediye Başkanlığı hasım mevkiinden çıkartılmak suretiyle davanın kabulüne, 3.857.016,78 TL nin davalı idarece davacıya ödenmesine, faiz isteminin ise incelenmeksizin reddi yolundaki İdare Mahkemesi kararının Danıştay Altıncı Dairesinin 31/10/2016 tarih ve E:2016/4668, K:2016/6226 sayılı kararıyla bozulması üzerine bozma kararına uyularak, konusu kalmayan dava hakkında karar verilmesine yer olmadığı yolundaki İdare Mahkemesi kararının Danıştay Altıncı Dairesinin 10/10/2018 tarih ve E:2018/2431, K:2018/7664 sayılı kararıyla yeniden bozulması üzerine, bozma kararına uyularak, davanın kabulüne, 3.857.016,78-TL'nin davalı idarece davacıya ödenmesine, faiz isteminin ise incelenmeksizin reddine karar verilmiştir.
 
 …
@@ -78,6 +84,8 @@ Davanın yukarıda özetlenen gerekçeyle kısmen kabulüne, kısmen incelenmeks
 
 ## Danıştay 6. D. 2021/8303 E., 2021/14597 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/746780300)
+
 Temyize konu kararda; davanın kısmen kabulü, kısmen reddi yolundaki İdare Mahkemesi kararının Danıştay Altıncı Dairesinin 30/12/2016 tarih ve E:2016/884, K:2016/10072 sayılı kararıyla bozulması üzerine bozma kararına uyularak dava hakkında karar verilmesine yer olmadığı yolundaki İdare Mahkemesi kararının Danıştay Altıncı Dairesinin 30/10/2018 tarih ve E:2018/8406, K:2018/8623 sayılı kararıyla bozulması üzerine bozma kararına uyularak davacıların hukuki kısıtlama nedeniyle uğranılan zarardan kaynaklı tazminat isteminin davalılardan İstanbul Büyükşehir Başkanlığı ve Milli Eğitim Bakanlığı yönünden kabulü ile, taşınmaz için belirlenen 5.396.036,10-TL tazminat tutarının; yol alanında kalan kısmının bedeli olan 964.878,26-TL yönünden;
 5.000,00-TL'lik kısmının dava tarihi olan 15/01/2013 tarihinde itibaren işleyecek yasal faizi ile birlikte, kalan 959.878,26-TL'lik kısmının ise ıslah dilekçesinin Mahkememiz kayıtlarına girdiği tarih olan 06/05/2021 tarihinden itibaren işleyecek yasal faizi ile birlikte kamulaştırmadan sorumlu olan davalı İstanbul Büyükşehir Belediye Başkanlığı tarafından (taşınmazın davacıları hissesine isabet eden kısmının her türlü takyidattan ari bir şekilde tapudan terkini ve davalı idarelere teslimi ve tescili şartıyla) davalı idarece davacılara ödenmesine, Ortaöğretim Tesis alanında kalan kısmının bedeli olan 4.431.157,84-TL yönünden;
 5.000,00-TL'lik kısmının dava tarihi olan 15/01/2013 tarihinde itibaren işleyecek yasal faizi ile birlikte, kalan 4.426.157,84-TL'lik kısmının ise ıslah dilekçesinin Mahkememiz kayıtlarına girdiği tarih olan 06/05/2021 tarihinden itibaren işleyecek yasal faizi ile birlikte kamulaştırmadan sorumlu olan davalı Milli Eğitim Bakanlığı tarafından (taşınmazın davacıları hissesine isabet eden kısmının her türlü takyidattan ari bir şekilde tapudan terkini ve davalı idarelere teslimi ve tescili şartıyla) davalı idarece davacılara ödenmesine, davacının fazlaya ilişkin tazminat isteminin ise reddine, diğer davalı Küçükçekmece Belediye Başkanlığı açısından ise davanın reddine karar verilmiştir.
@@ -91,6 +99,8 @@ Temyize konu kararda; davanın kısmen kabulü, kısmen reddi yolundaki İdare M
 Davanın yukarıda özetlenen gerekçeyle kısmen kabulüne, kısmen reddine ilişkin temyize konu .... İdare Mahkemesinin ...tarih ve E:..., K:...sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2021/8392 E., 2021/14171 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/736009200)
 
 …
 
@@ -106,6 +116,8 @@ Davanın yukarıda özetlenen gerekçeyle kabulüne ilişkin, ... İdare Mahkeme
 
 ## Danıştay 6. D. 2017/1523 E., 2021/14165 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/735981900)
+
 …
 
 ... İdare Mahkemesince; davacıların taşınmazlarının 15.02.2008-29.07.2008 tt.li 1/1000 ölçekli E-5 kuzeyi UİP'de "Ortaöğretim Tesis Alanında" kaldığı, parselde imar uygulamasının yapılmadığı, kadastral parsel olduğu, belediye sınırlarında ve belediye hizmetlerinden faydalandığı, davacılara ait taşınmazın mülkiyet haklarının ihlal edilmesi sonucunu doğuracak şekilde uzun süre imar programlarına alınmadan ve kamulaştırılmadan bekletildiği görüldüğünden, davacıların kamulaştırmaz el atma nedeniyle uğradığı zararın davalı idare tarafından ödenmesi gerektiği gerekçesiyle davanın 557.200,00-TL'lik kısmının kabulüne, geriye kalan 238.800,00-TL'lik kısmının reddine, 557.200,00-TL'nin dava açma tarihi olan 27.07.2011 tarihinden itibaren işleyecek yasal faiziyle birlikte davacılara ödenmesine karar verilmiştir.
@@ -120,6 +132,8 @@ Davanın yukarıda özetlenen gerekçeyle kısmen kabulüne, kısmen reddine ili
 
 ## Danıştay 6. D. 2020/4903 E., 2021/13280 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/726060300)
+
 Dava konusu istem: Ankara ili, Çankaya ilçesi, ...Mahallesi, ...ada, ...sayılı parselde yer alan taşınmazın, yürürlükteki imar planlarında "Okul alanı" olarak ayrıldığı halde amacına uygun olarak kamulaştırılmadığından bahisle mülkiyet hakkının süresi belirsiz şeklide kısıtlandığı ileri sürülerek kamulaştırılmasız el atma tazminatı olarak fazlaya ilişkin hakları saklı tutulmak kaydıyla 2.200-TL'nin (Islah edilmiş haliyle 225.720,00-TL) kamulaştırma işlemlerinde uygulanan en yüksek faiz oranında adli yargı yerinde açılmış olan ilk dava tarihinden itibaren işletilecek faiziyle birlikte tahsiline karar verilmesi istenilmiştir.
 
 …
@@ -127,6 +141,8 @@ Dava konusu istem: Ankara ili, Çankaya ilçesi, ...Mahallesi, ...ada, ...sayıl
 Davanın yukarıda özetlenen gerekçeyle kabulüne ilişkin temyize konu .... İdare Mahkemesinin ...tarih ve E:...K:...sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2021/7886 E., 2021/11683 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/720490600)
 
 Temyize konu kararda; davanın kabulü yolundaki İdare Mahkemesi kararının Danıştay Altıncı Dairesinin 24/11/2016 tarih ve E:2016/7385, K:2016/7716 sayılı kararıyla bozulması üzerine bozma kararına uyularak, konusu kalmayan dava hakkında karar verilmesine yer olmadığı yolundaki İdare Mahkemesi kararının Danıştay Altıncı Dairesinin 22/10/2018 tarih ve E:2018/1207, K:2018/8405 sayılı kararıyla tekrar bozulması üzerine bozma kararına uyularak, Osmangazi Belediye Başkanlığı'nın hasım mevkiinden çıkarılmasına, davacının tazminat isteminin kabulüne, davalı Bursa Büyükşehir Belediye Başkanlığı'nca 728.574,45-TL bedelin 10.000,00-TL'lik kısmının adli yargıda dava açma tarihi olan 25.08.2011 tarihinden itibaren, 718.574,45-TL kısmının ise ıslah dilekçesinin anılan idareye tebliğ edildiği 07.01.2016 tarihinden itibaren işletilecek yasal faizi ile birlikte davacıya ödenmesine karar verilmiştir.
 
@@ -144,6 +160,8 @@ Davanın yukarıda özetlenen gerekçeyle kabulüne ilişkin, ... İdare Mahkeme
 
 ## Danıştay 6. D. 2016/8838 E., 2020/13545 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/643123400)
+
 Bu durumda, İdare Mahkemesince, taşınmazlar hakkında verilen fonksiyona göre kamulaştırmadan sorumlu idare belirlenerek, ek rapor alınması suretiyle taşınmazın ilk dava olan adli yargıda açılan dava tarihindeki değerinin hesaplatılması veya gerekiyorsa aralarında gayrimenkul değerleme uzmanının da bulunduğu bir bilirkişi kurulunca, taşınmazın ilk dava olan adli yargıda açılan dava tarihindeki cins ve nevi, yüzölçümü, kıymetini etkileyecek bütün nitelik ve unsurları, her unsurun ayrı ayrı değeri, varsa vergi beyanı, varsa resmi makamlarca yapılmış kıymet takdirleri, taşınmazın mevkii ve şartlarına göre ve olduğu gibi kullanılması halinde getireceği net geliri, özel amacı olmayan emsal (uyuşmazlığa konu taşınmazın çevresinin imar planındaki kullanım biçimi, yapılaşma koşulları ve konumları açısından benzer özellikleri olan taşınmazlar arasından seçilmeli, davaya konu taşınmaz kadastro parseli ise; emsal alınacak taşınmaz da kadastro parseli olmalı ya da emsal parsel imar parseli ise, emsal taşınmazda kesilen düzenleme ortaklık payı oranı ölçüsünde davaya konu taşınmaz bedeli düşülerek taşınmazın gerçek bedeli belirlenmeli) satışlara göre satış değeri, bedele etki eden tüm kanuni
 veriler, imar verileri, taşınmazın özgün nitelik ve kullanım şekli, değeri etkileyen hak ve yükümlülükleri, gayrimenkul üzerinde ayni ve şahsi ittifak hakları ve gayrimenkul mükellefiyetleri vb. bedelin tespitinde etkili olacak diğer objektif ölçülerin belirlenmesi suretiyle taşınmaz bedeli tespit edilerek uyuşmazlığın esası hakkında yeniden karar verilmesi gerekmektedir.
 
@@ -153,6 +171,8 @@ Açıklanan nedenlerle, .... İdare Mahkemesinin ... tarih ve E:..., K:... sayı
 
 ## Danıştay 6. D. 2016/12490 E., 2020/13531 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/641944900)
+
 Dosyanın incelenmesinden, uyuşmazlıkta konusu taşınmazın imar planında 17 meterelik yol, yeşil alan ve trafo alanında kaldığı, dosyada yer alan bilirkişi raporunda yol ve yeşil alanın kamulaştırmasında .. Büyükşehir Belediye Başkanlığının sorumlu olduğu, …
 Büyükşehir Belediye Başkanlığı tarafından alınan kamulaştırma kararının(vazgeçilmiş) da bu hususu teyit ettiği halde, İdare Mahkemesince yol ve yeşil alan için hem ilçe belediyesi hem de büyükşehir belediyesinin hasım mevkiine alınarak tazminat ödenmesine karar verildiği, yine taşınmazın imar planında trafo alanı olarak ayrılan kısmı için kamulaştırmadan sorumlu olan olan idarenin hasım mevkiine alınmadığı taşınmazın ne kadarının trafo alanında kaldığının tespit ettrilmediği, dava ilk olarak adli yargıda 12.12.2012 tarihinde açıldığı, anılan davada görev ret kararının 24.10.2013 tarihinde kesinleşmesinden itibaren otuz günlük süre içerisinde 6.11.2013 tarihinde idari yargıda dava yenilendiğinden olduğundan yani anılan davanın devamı niteliğinde bir dava olduğundan, adli yargıdaki dava açma tarihindeki taşınmaz değerinin hesaplanması suretiyle bedele hükmedilmesi gerekmekte iken idari yargıdaki yenilenme tarihi esas alınarak bu tarihteki bedele ve anılan tarihten başlatılarak faize hükmedildiği görülmüştür.
 
@@ -161,6 +181,8 @@ Büyükşehir Belediye Başkanlığı tarafından alınan kamulaştırma kararı
 Açıklanan nedenlerle, … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2016/4604 E., 2020/11310 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/662495500)
 
 Temyize konu kararda; dava konusu taşınmazın 1987 yılından itibaren 1/1000 ölçekli uygulama imar planlarında semt spor sahası olarak ayrıldığı, davacının başvurusu üzerine 3194 sayılı İmar Kanununun 10. maddesi hükmü uygulanmak suretiyle maliki oldukları taşınmazın davalı belediyece imar programına alınması, bu program dahilinde geciktirilmeksizin yatırımcı kuruluş olan Muratpaşa Belediye Başkanlığınca kamulaştırılması gerektiği, ancak Yasada belirtilen beş yıllık sürenin geçmesine rağmen kamulaştırma işlemlerinin yapılmayarak kamulaştırmadan vazgeçildiği, bu nedenlerle vazgeçmeye ilişkin … tarih ve … sayılı belediye encümeni kararında hukuka uyarlık bulunmadığı sonucuna varılmıştır.
 
@@ -177,6 +199,8 @@ MADDİ OLAY : Antalya İli, Muratpaşa İlçesi, ...Mahallesi, ...ada, … parse
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize konu ...İdare Mahkemesinin … tarih ve E:…
 
 ## Danıştay 6. D. 2018/619 E., 2020/7179 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/629282600)
 
 Temyize konu kararda; Danıştay Altıncı Dairesinin 3/10/2016 tarihli ve E:2015/8342, K:2016/4961 sayılı bozma kararına uyularak taşınmaza fiilen el atılmadığı hususunun Yargıtay kararıyla tespit edildiği, … Asliye Hukuk Mahkemesi'nce (Kamulaştırma Kanununun 10.maddesi gereği) verilen … tarihli, E:.., K:… sayılı karar ile davanın kabulüne davacılar adına kayıtlı payların iptali ile davalı idare adına tapuya kayıt ve tesciline karar verildiği, bu kararın Yargıtay … Hukuk Dairesinin … tarihli, E:…, K:… sayılı karar düzeltme isteğinin reddi üzerine kesinleştiği, taşınmaza fiili el atma durumunun sözkonusu olmadığı ve tescilin kesinleştiği tarih olan 18/3/2013 tarihinden sonra 23/1/2014 tarihinde açılan davada uyuşmazlığın görüm ve çözüm yerinin adli yargı olduğu sonucuna ulaşılmıştır.
 

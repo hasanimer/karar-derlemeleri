@@ -105,6 +105,8 @@ Yukarıda aktarılan mevzuat hükümlerinin değerlendirilmesinden; yalnızca 31
 
 ## Danıştay 4. D. 2025/873 E., 2025/4844 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194695400)
+
 İstanbul ili, Sarıyer ilçesi, ... Mahallesi, ... ada, ... sayılı parselde yer alan taşınmaz üzerinde ruhsatız şekilde esaslı iç ve dış tadilat yapıldığına ilişkin... tarih ve ... sıra numaralı yapı tatil tutanağı dayanak alınarak, anılan tutanakta belirtilen aykırılıkların 2960 sayılı Boğaziçi Kanunu'nun 13. maddesi uyarınca yıktırılmasına ilişkin ... tarih ve ...-... sayılı İstanbul Büyükşehir Belediye Encümen kararının iptali istenilmiştir.
 
 …
@@ -129,6 +131,8 @@ Bu durumda, yıkım işleminin yapıya ilişkin ve yapıyı esas alan nitelikte 
 Temyize konu ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 4. D. 2025/707 E., 2025/4208 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173910200)
 
 İstanbul İli, Beykoz İlçesi, ... Mahallesi, ... Sokak, No:..., ... pafta, ... ada, ... parsel sayılı yerde ruhsat ve eklerine aykırı olarak imalatta bulunulduğundan bahisle 2960 sayılı Boğaziçi Kanunu hükümleri uyarınca tanzim edilen, ... tarihli, ... sayılı ... nolu Yapı Tatil Tutanağına istinaden söz konusu yapının 2960 sayılı Boğaziçi Kanunu'nun 13 (a) maddesine göre yıkımına ilişkin ... tarih ve ... sayılı yazı ile bildirilen Büyükşehir Belediye Encümeni'nin ... tarih ve ... sayılı kararının iptali istenilmiştir.
 

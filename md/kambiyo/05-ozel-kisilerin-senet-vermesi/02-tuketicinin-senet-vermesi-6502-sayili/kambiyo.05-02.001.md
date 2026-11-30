@@ -26,6 +26,8 @@ Nitekim Kanunun 4/5. maddesine ilişkin gerekçesinde de, “Beşinci fıkrada y
 
 ## Yargıtay HGK 2021/805 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/676678900)
+
 Davacılar vekili, müvekkili ...’un davalı şirketten taksitle cep telefonu satın aldığını, buna ilişkin davalı ile taksitli satış sözleşmesi düzenlendiğini, bu sözleşmeyi diğer davacı ...’nin de kefil olarak imzaladığını, satın alınan cep telefonu ile ilgili olarak düzenlenen muacceliyet sözleşmesindeki gecikme faizi ve cezai şarta ilişkin hükümlerin haksız şart oluşturduğunu, sözleşmeye istinaden düzenlenen beş adet bononun nama yazılı olmadığını, sözleşmenin ve bononun yok hükmünde olduğunu ileri sürerek borca ilişkin ödeme yapılmaması üzerine başlatılan kambiyo senetlerine özgü icra takibinden dolayı davacıların borçlu olmadığının tespitine, taksitli satış sözleşmesi ve bonoların geçerli kabul edilmesi durumunda ise haksız şart niteliğindeki muacceliyet sözleşmesinin iptaline ve % 40'tan aşağı olmamak üzere tazminata karar verilmesini talep etmiştir.
 
 …
@@ -38,6 +40,8 @@ Somut olayda ise, Mahkemece verilen ilk kararda davacı ... yönünden sözleşm
 
 ## Yargıtay HGK 2020/374 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/615795300)
+
 İstanbul 15. İcra (Hukuk) Mahkemesince 26.02.2013 tarihli ve 2013/2 E., 2013/242 K. sayılı kararı ile önceki gerekçeye ek olarak; tüketiciden alınan taksit senetlerinin alt ilişkiden bağımsız olarak dolaşmasını önlemek için mutlaka nama yazılması gerektiğinden hükümsüzlüğüne ilişkin defi ve itirazların da emredici yasal düzenlemeler olarak herkese karşı ileri sürülebileceği gerekçesiyle direnme kararı verilmiştir.
 
 …
@@ -46,9 +50,13 @@ Alacaklı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel
 
 ## Yargıtay HGK 2016/1063 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/274486100)
+
 Hukuk Genel Kurulu önüne gelen uyuşmazlık borçlu ile üçüncü kişi arasında resmi şekle uygun olmaksızın akdedilen taşınmaz satış sözleşmesi gereği düzenlenen bononun (mülga 4077 sayılı Tüketicinin Korunması Hakkında Kanunun 6/A maddesi kapsamındaki) geçersizliğinin hamile karşı ileri sürülüp sürülemeyeceği ve bu çerçevede keşideci borçlu tarafından, bonoyu ciro ederek elinden çıkarmış bulunan lehdara karşı açılan menfi tespit davası sonucunda verilen kararın, davada taraf olmayan hamil hakkında hüküm doğurup doğurmayacağı noktasında toplanmaktadır.
 
 ## Yargıtay HGK 2014/685 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/84138200)
 
 Bu durumda TTK.nun 599.maddesi hükmü gereği keşideci borçlunun, lehtara karşı ileri sürebileceği defileri (senedin tüketici senedi olarak verilmesi nedeni ile 4077 sayılı Tüketici'nin Korunması Hakkında Kanun'un 6/A maddesi gereğince nama yazılı düzenlenmesi gerektiği iddiasını) takip alacaklısına karşı ileri süremeyeceği hususu nazara alınarak istemin reddi yerine takibin iptaline dair verilen mahkeme kararı isabetsizdir...)
 
@@ -57,6 +65,8 @@ Bu durumda TTK.nun 599.maddesi hükmü gereği keşideci borçlunun, lehtara kar
 Tüm bu nedenlerle, keşideci (tüketici) yönünden yerel mahkemece verilen direnme kararı usul ve yasaya uygun olup, tüketici yönünden onanması gerekirken, aksine düşüncelerle bozulmasına dair sayın çoğunluğun değerli görüşüne katılamıyorum.
 
 ## Yargıtay HGK 2014/235 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/84040700)
 
 Davacı (borçlu) keşideci vekili; takibe konu senedin Tüketicinin Korunması Hakkında Kanunun (TKHK) kapsamında düzenlenerek KC Construction AŞ.'ne verildiğini, TKHK'nun 6/A maddesi gereğince bu tür senetlerin nama yazılı olarak düzenlenmesi gerektiğini, oysa takibe konu senedin emre yazılı olarak düzenlendiğinden geçersiz olduğunu, bu durumun herkese karşı ileri sürülebileceğini ve re’sen dikkate alınması gerektiğini belirterek takibin iptaline karar verilmesini talep etmiştir.
 
@@ -74,6 +84,8 @@ Tüm bu nedenlerle, keşideci (tüketici) yönünden yerel mahkemece verilen dir
 
 ## Yargıtay HGK 2014/224 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/84048100)
+
 Somut olayda takip alacaklısının kötüniyetli olduğu iddia ve ispat edilmediği gibi senet metninde de tüketici sözleşmesi nedeniyle verildiğine ilişkin bir ibare bulunmadığı anlaşılmaktadır. Ayrıca muteriz borçlu tarafından takip dayanağı senetteki imzaya itiraz edilmediği gibi borcun ödendiği de ispat edilmemiştir.
 
 …
@@ -81,6 +93,8 @@ Somut olayda takip alacaklısının kötüniyetli olduğu iddia ve ispat edilmed
 S O N U Ç : Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında ve yukarıda gösterilen ilave nedenlerden dolayı 6217 sayılı Kanunun 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2014/207 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/84063600)
 
 Dava, takibin iptali istemine ilişkindir.
 
@@ -134,6 +148,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2025/5050 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187876000)
+
 Davacı vekili; davalılardan .. .. İnşaat A.Ş. (..
 
 …
@@ -149,6 +165,8 @@ Dava tarihi itibariyle uyuşmazlığa uygulanması gereken 06.03.2003 tarihinde 
 Temyiz olunan Mahkeme kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Geçici 3. maddesi atfıyla 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun (1086 sayılı Kanun) 428. maddesi uyarınca davacı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2025/3270 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157924400)
 
 Davacı vekili; müvekkilinin, davalı ... İnşaat A.Ş. ile 18.10.2017 tarihli gayrimenkul satış vaadi sözleşmesi imzalayarak ...
 
@@ -166,6 +184,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının hüküm fıkrasının (1) numa
 
 ## Yargıtay 3. HD 2025/3236 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157893900)
+
 Davacı vekili; müvekkili ile davalılardan ... Ltd. Şti.'nin 02.08.2019 tarihinde taşınmaz devri konusunda anlaştıklarını, sözleşmeye istinaden, müvekkiline ait bir adet villanın devredildiğini, kapora olarak 70.000,00 TL'nin elden ödendiğini, kalan tutar için de davalı ...
 
 …
@@ -182,6 +202,8 @@ isteminde bulunmuşlardır.
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 371.maddesi uyarınca davalılar yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2025/2967 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157230800)
 
 Davacılar vekili; müvekkilleri ile davalı ... Yapı şirketi arasında adi yazılı şekilde 19.04.2018 tarihli Düzenleme Şeklinde Gayrimenkul Satış Vaadi ve İnşaat Yapım Sözleşmesi imzalandığını, taşınmazın satışında davalı şirket yetkililerinin, ... Yapı şirketinin
 
@@ -201,6 +223,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2025/2939 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159235000)
+
 Davacı vekili; davalı ...
 
 …
@@ -216,6 +240,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla: ta
 Temyiz olunan Bölge Adliye Mahkemesi ek kararının 6100 sayılı Kanun'un 370 inci maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2025/1377 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1154742400)
 
 Davacı vekili; müvekkilinin, davalılardan Neo Yapı A.Ş. ile 19.09.2017 tarihinde gayrimenkul satış vaadi ve inşaat yapım sözleşmesi imzaladığını, satın aldığı dava konusu taşınmazın peşinat tutarı olan 90.000,00 TL'yi ödediğini, yine vadesi gelmiş olan 15.12.2017, 15.03.2018 ve 15.06.2018 tarihli bonolara ilişkin toplam 99.000,00 TL ödeme yaptığını ancak davalı şirketin işlerinin bozulması nedeniyle taşınmazı teslim etme imkanının bulunmadığını ileri sürerek; öncelikle sözleşme konusu taşınmazın üzerindeki her türlü takyidattan ari olarak adına adına tescilini, bu talebin kabul edilmemesi halinde ödenen toplam 189.000,00 TL’nin ödeme tarihinden itibaren işleyecek en yüksek mevduat faiziyle birlikte davalı şirketten tahsilini, bu bedelin 99.000,00 TL’sinin davalı şirket tarafından verilen senetler nedeniyle davalı bankaya ödenmiş olması nedeniyle davalılardan müştereken tahsilini istemiştir.
 
@@ -233,6 +259,8 @@ verilmiş; karara karşı, süresi içinde davalı Banka temyiz isteminde bulunm
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370/1 maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2025/987 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157786900)
 
 Davacı vekili; davalı banka tarafından dava dışı ..... San. ve Tic.
 
@@ -252,6 +280,8 @@ Açıklanan nedenlerle dava konusu ipoteğin konut kredisinin teminatı olduğu 
 
 ## Yargıtay 11. HD 2024/4361 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1058355600)
+
 Davalı şirket vekili cevap dilekçesinde; görev itirazında bulunarak davacının kendi irade ve talebi ile sonuçlandırdığı işleme ilişkin olarak geçersizliğin ileri sürülmesinin hakkın kötüye kullanımı niteliğinde olduğunu, davacının talebi ve tarafların rızası ile sözleşmenin uygulandığını savunarak davanın reddini istemiştir.
 
 …
@@ -264,11 +294,15 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 12. HD 2024/4022 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1063074400)
+
 Takibe konu senedin nama yazılı düzenlenmiş olup tüketici senedi olduğu, bu hususun lehtara karşı açılmış olan menfî tespit davasında kabul edildiği, bu durumda lehtarın cirosunun TBK'nın 186 ve 188 maddeleri uyarınca alacağın temliki hükmünde olduğu keşidecinin lehtara karşı ileri sürebileceği def'ileri yetkili hamile karşı da ileri sürebileceği anlaşılmaktadır. Keşideci de lehtarla arasındaki hukuki ilişki olan Kat Karşılığı Sözleşmesinin fesh edildiğine ilişkin şahsi def'isini de cirantaya da karşı ileri sürebileceği anlaşılmıştır.
 
 Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 5311 Sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 Sayılı HMK'nın 370. maddeleri uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2024/3017 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107416300)
 
 Davacı vekili; müvekkilinin davalılardan ... Gayrimenkul Yatırım Ortaklığı A.Ş. (...
 
@@ -285,6 +319,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; he
 Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2024/2577 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1098717400)
 
 Davacı vekili; müvekkilinin davalı ... Ticaret A.Ş. (...
 

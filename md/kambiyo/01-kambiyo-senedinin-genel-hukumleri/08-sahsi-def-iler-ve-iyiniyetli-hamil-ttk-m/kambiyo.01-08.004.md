@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 19. HD 2013/9767 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/572283100)
+
 Davacı vekili, müvekkili ile davalılardan ... Otomotiv Ltd. Şti.' nin davalının ithal edeceği oto yedek parçalarının satın alınması hususunda sözleşme yaptıklarını, müvekkilinin davalı ...
 
 …
@@ -38,11 +40,15 @@ SONUÇ:Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 12. HD 2012/16680 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/60852900)
+
 TTK.nun 730. maddesinin göndermesiyle çekler hakında da uygulanması gereken aynı kanunun 599. maddesi gereğince, 2. ciranta olan borçlu, 3. ciranta D.B.Ltd. Şti ile kendi arasındaki şahsi def'ileri iyiniyetli hamile karşı ileri süremez. Çek bedelinin borçlu tarafından alacaklı banka nezdinde ve 3. cirantaya ödenmek üzere havale yapılması, alacaklı hamil bankanın kötüniyetli olduğunu göstermemektedir, zira çeke ciro yolu ile sahip olan hamil bankanın havalenin kime ve ne için gönderildiğini incelemek ve bilmek gibi bir yükümlülüğü bulunmamaktadır. Bu durumda aynı maddede yer alan ve alacaklının çeki devralırken kötüniyetli olduğu hususu da ispat edilmediğine göre, borca itirazın reddi gerekirken kabulü yönünde hüküm tesisi isabetsizdir.
 
 SONUÇ :Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK.'nun 366. ve HUMK.'nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 19. HD 2012/16158 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/819053500)
 
 Davacılar vekili, müvekkilleri hakkında davalı yanca bonoya dayalı olarak icra takibine girişildiğini, takibe konu bonoda müvekkili davacı ...'in keşideci, diğer davacı ... Jant Otomotiv San Ltd. Şti'nin lehtar, davalının ise hamil olduğunu, kesinleşen takipte müvekkili davacı ...'in haciz baskısı altında borcu kabul ettiğini, oysa davalı alacaklı tarafça kaşeli ve imzalı cari hesap dökümüne göre davalı alacaklının müvekkillerinden icra takibine konu edilen miktarda alacağı olmadığını, müvekkili şirketin davalıya müşteri senetleriyle 11.300,00-TL ödeme yaptığını, bu ödemenin davalının cari hesap ekstresinde kayıtlı olduğunu, davalı yanca müvekkil şirketin rıza ve muvafakati olmadan dava dışı ...
 
@@ -58,6 +64,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davalı yararına BOZULMASINA 
 
 ## Yargıtay 19. HD 2012/13671 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/808615700)
+
 Davacı vekili, davalının müvekkiline olan borcu sebebiyle 20.12.2004 keşide tarihli iki adet bono düzenlediğini, ancak senetlerin vadesinde ödenmediğini, borçlunun müvekkilini oyaladığını, alacağın tahsili için girişilen icra takibine haksız olarak itiraz edildiğini ileri sürerek, itirazın iptaline, takibin devamına, %40 icra inkar tazminatının davalıdan tahsiline karar verilmesini talep ve dava etmiştir.Davalı, 20.12.2004 tarihinde dava dışı.’den . plakalı aracı satın aldığını, aynı tarihli sözleşmede de belirtildiği gibi dava konusu senetleri .’ye verdiğini, ancak eşi rıza göstermediği için ertesi gün arabayı .’ye teslim ettiğini, senetleri ’nin vermediğini, 02.06.2008 tarihli ihtarname ile de senetlerin istendiğini, bu aracın ... tarafından resmen satın alındığını, bu olaydan iki yıl sonra ’den başka bir araç (. plakalı) satın aldığını, davanın reddi gerektiğini savunmuştur.Mahkemece, yapılan yargılama, toplanan deliller neticesinde davacının iki adet senede dayanarak giriştiği icra takibinde davalının borcu ödediğinden bahisle itiraz ederek takibi durdurduğu, senetlerdeki imzalara davalının bir itirazının olmadığı, davalı yanın İİK’nun 68.maddesinde belirtilen bir delil
 sunmadığı, senetlerin içeriğinde bedelin nakden alındığının açıkça belirtildiği nazara alındığında davalının senet karşılığında aldığı aracı geri iade ettiğine dair savunmasının da geçersiz olduğu gerekçeleri ile davanın kabulüne, itirazın iptaline, takibin devamına, asıl alacağın %40’ı oranındaki icra inkar tazminatının davalıdan tahsiline karar verilmiş, hüküm davalı tarafından temyiz edilmiştir.
 
@@ -66,6 +74,8 @@ sunmadığı, senetlerin içeriğinde bedelin nakden alındığının açıkça 
 2918 sayılı Karayolları Trafik Kanunu’nun 20/d maddesi gereğince trafikte kayıtlı araçların noter dışı satış ve devirleri geçersizdir. Geçersiz, satışlarda herkesin aldığını aynen geri vermesi gerekir. Somut olayda davalı ile dava dışı. arasındaki harici oto satış sözleşmesi geçersiz olduğuna ve araç da iade edildiğine göre anılan sözleşme uyarınca verilen senetlerin de iadesi gerekir. Kural olarak keşideci ile lehtar arasındaki hukuki ilişkiden doğan şahsi def’iler ciro yolu ile senede hamil olan iyiniyetli 3.kişilere karşı ileri sürülemez ise de dava konusu olayda davacı, senet lehtarı.’nin oğlu olup babası ile davalı arasındaki harici oto satış sözleşmesini ve geçersiz olan bu sözleşme nedeniyle senetlerin iadesi gerektiğini bilebilecek durumda bulunduğundan iyiniyetli hamil olduğu kabul edilemez. Bu durumda mahkemece davanın reddi gerekirken, yazılı gerekçelerle kabulü yerinde görülmemiştir.SONUÇ:Yukarıda açıklanan nedenlerle hükmün davalı yararına BOZULMASINA, peşin harcın istek halinde iadesine, 26.09.2012 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 12. HD 2012/4229 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/61941600)
 
 Takip dayanağı belgeler kambiyo senedi niteliğinde bono olduğundan olaya TTK.nun 690. maddesi göndermesi ile 661., 662. ve 663. maddelerinin uygulanması gerekir. TTK nun 690.maddesi yollaması ile bonolarda da uygulanması gereken aynı Kanunun 661. maddesinde, poliçeyi kabul edene (bonolarda keşideciye) karşı açılacak davaların vadenin geldiği tarihten itibaren üç yıl geçmekle zamanaşımına uğrayacağı öngörülmüştür. Takip dayanağı bonoların vade tarihleri ve takip tarihi olan 11.11.2010 tarihi birlikte değerlendirildiğinde, dayanak bonoların keşidecisi olan borçlu hakkında 3 yıllık zamanaşımı süresinin geçmediği anlaşılmaktadır.
 
@@ -77,6 +87,8 @@ SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yu
 
 ## Yargıtay 12. HD 2011/14709 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/62211200)
+
 Mahkemece, hamil tarafından yapılan takiple ilgili olarak, ilk ciranta borçlu nın başvurusu üzerine verilen ve takip alacaklısının taraf olmadığı "zayi nedeniyle çek iptali kararı" ve bu karar üzerine keşidecinin ilk cirantaya ödeme yapmış olması gerekçe gösterilerek takibin iptaline karar verildiği görülmektedir.
 
 …
@@ -86,6 +98,8 @@ TTK.nun 690.maddesinin göndermesi ile bonolar hakkında da uygulanması gereken
 SONUÇ :Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK.366. ve HUMK.428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 19. HD 2011/5149 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/810881700)
 
 Davalı ... Ltd.Şti. vekili, dava konusu çeklerin muntazam ciro silsilesi yoluyla müvekkili şirkete geçtiğini, müvekkilinin iyiniyetli hamil olduğunu, müvekkilinden önceki cirantaların ve keşidecinin çek bedelinin ödenmesinden müvekkiline karşı sorumlu olduklarını bildirerek davanın reddi gerektiğini savunmuştur.
 
@@ -105,6 +119,8 @@ Mahkemece, yapılan incelemede ciro imzasının ciranta olan şirketin yetkilisi
 
 ## Yargıtay 11. HD 2011/4338 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1019149600)
+
 Davacı vekili, müvekkili ile davalı ... arasında 09.02.2004 tarihinde imzalanan sözleşmeye göre müvekkiline dükkan, atölye binası, arsa, makine ve teçhizat devredileceğini, müvekkilinin de buna mukabil ...’e 1.500 Euro nakit para ve tarihsiz 28.500 Euro bedelli senet verdiğini, sözleşmenin 4. maddesin de ise şirket hisse devrinin kararlaştırıldığını sözleşmeye konu atölye binası ve arsanın dava dışı ... ...’in borcundan dolayı hacizli olduğunun, tapunun müvekkiline devrinden sonradan anlaşıldığını, müvekkilinin verdiği vadesiz senedin davalı ... tarafından anlaşmaya aykırı olarak doldurulup kendi edimini yerine getirmeden senedi kötüniyetle davalı ...’a ciro edilip bu davalı tarafından kötüniyetli olarak icra takibi başlatıldığını, sonra da davalı ...’ın talimatı ile alacağın davalı ...’a temlik edildiğini, müvekkiline ait gayrımenkullerin icra dosyasında satışının yapıldığını, müvekkilinin zarara uğradığını ileri sürerek, müvekkilinin icra dosyasında borçlu olmadığının tespitine, gayrimenkulün müvekkiline iadesine, müvekkilinin satılan diğer gayrimenkulünün satışı nedeni ile uğradığı zararın tazminine, dosyaya yatan paranın kendisine ödenmesine, davalıların %40 kötüniyet
 tazminatına mahkum edilmesine karar verilmesini talep ve dava etmiştir.
 
@@ -119,6 +135,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalılar ... vekili ve ...’in karar
 
 ## Yargıtay 12. HD 2010/31998 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/59451900)
+
 T.T.K.nun 690. maddesi göndermesi ve bonolarda da uygulanması gerekli T.T.K.nun 592 maddesi uyarınca açık bono düzenlenmesi mümkündür. Tamamen doldurulmamış bononun, tedavüle çıkarken anlaşmalara aykırı olarak doldurulduğu yasal biçimde (yazılı belge ile) kanıtlanmadığı sürece, bono üzerinde yazılı vade, tanzim gibi tarihler gerçekliğini ve varlığını korur. Mahkemenin kabulünün aksine takibe konu senet üzerindeki yazıların farklı kalem ve el ürünü olduğunun anlaşılması açık bononun varlığına delil teşkil etmez. Borçlu vekilinin açık bono düzenlendiği yönündeki iddiaları yasal biçimde kanıtlanamadığından takibin bu nedenle iptali mümkün değildir.
 
 Diğer yandan, itiraz dilekçesi ekindeki sözleşmelerde takip alacaklısı Ö. taraf değildir. Adı geçen hamilin senedi lehtar M.'in cirosu ile eline geçirdiği ve yetkili hamil olduğu görülmektedir. TTK'nın 690. maddesinin göndermesi ile bonolar hakkında da uygulanması gereken aynı Kanun'un 599. maddesi gereğince, keşideci borçlu lehtara karşı ileri sürebileceği şahsi def'ilerini iyiniyetli hamile karşı ileri süremez. Hamil ve takip alacaklısı Ö.'in bonoyu iktisap ederken bile bile borçlunun zararına hareket ettiğinin ispat edilmesi gerekir. Davacı M. tarafından davalı B. hakkında Seydişehir Asliye Hukuk Mahkemesi'nin 2009/63 Esas sayılı dosyası'nda taraflar arasındaki kat karşılığı inşaat sözleşmesine aykırılık iddiasıyla açılan alacak davasında, takip alacaklısı Ö.'in davacı M.'in delil listesinde tanık olarak gösterilmiş olması onun bilerek borçlunun zararına hareket ettiğinin delili olamaz. Ayrıca bu dosyada takip yapan alacaklı Ö.'in kendisini bağlayıcı bir beyanı ve imzası da bulunmamaktadır. Borçlunun kötüniyet iddiası sabit olmadığından istemin reddi yerine kabulü ile takibin iptaline karar verilmesi isabetsizdir.
@@ -126,6 +144,8 @@ Diğer yandan, itiraz dilekçesi ekindeki sözleşmelerde takip alacaklısı Ö.
 SONUÇ :Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK.366. ve HUMK.428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2010/24905 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/62451900)
 
 Bononun kambiyo senedi vasfını taşıması ve bonoda sorumluluğun doğması için, tanzim edenin imzasını ihtiva etmesi yeterli olup (TTK.nun 687.maddesi), bononun ön yüzündeki ikinci imzanın atılması zorunlu olmadığından atılan ikinci imza aval olarak değerlendirilir (TTK.nun 690,614/1.maddeleri). İkinci imzanın sorumluluğu için ad ve soyadının yazılı olması zorunlu değildir.
 
@@ -135,11 +155,15 @@ SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararın
 
 ## Yargıtay 12. HD 2010/15371 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/64453800)
+
 Diğer yandan mahkemece, takip dayanağı senedin, 25.12.2008 tarihli sözleşme kapsamında verilmiş teminat senedi olduğundan bahisle itirazın kabulüne karar verilmişse de, dava dilekçesi ekindeki sözleşmede takip alacaklısı M. taraf değildir. Adı geçen hamilin, senedi lehtar O.S cirosu ile eline geçirdiği ve yetkili hamil olduğu görülmektedir. TTK'nun 690. maddesinin göndermesi ile bonolar hakkında da uygulanması gereken aynı Kanun'un 599. maddesi gereğince, keşideci borçlu, lehtara karşı ileri sürebileceği şahsi def'ilerini iyiniyetli hamile karşı ileri süremez. Hamil ve takip alacaklısı M. bonoyu iktisap ederken bile bile borçlunun zararına hareket ettiği de iddia ve ispat edilemediğine göre, istemin reddi yerine kabulü ile takibin durdurulmasına karar verilmesi isabetsizdir.
 
 SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 19. HD 2010/3658 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/814999900)
 
 Davacı, ... Gıda şirketinde eleman olarak çalışmaya başladığında yaptığı iş gereği para tahsil ettiğinden şirketin kendisinden güvence olarak senet aldığını, bononun lehtar hanesinde matbu olarak ismi geçen ...’nin imzasını taşıyan sözleşme başlıklı belgeden de anlaşılacağı üzere bunun teminat senedi olduğunun sabit bulunduğu, dava konusu bonodaki ilk ciranta imzasının lehtar ...’ye ait gibi göründüğünü, ancak dava dışı bu şahsın bonodaki ciranta imzasının kendisine ait olmadığını belirttiğini, bononun davalının eline nasıl geçtiğini bilmediğini ileri sürerek icra takibine konu edilen teminat bonosundan dolayı borçlu bulunmadığının tespitine karar verilmesini talep ve dava etmiştir.
 
@@ -153,11 +177,15 @@ SONUÇ:Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA �
 
 ## Yargıtay 12. HD 2009/4188 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/66941400)
+
 Mahkemece her ne kadar borçlu şirketin dava dışı diğer borçlu H. E...'e karşı açmış olduğu ve alacaklının taraf olmadığı, çek iptal kararı gerekçe gösterilerek takibin iptaline karar verilmiş ise de, bu karar davada taraf olmayan iyiniyetli üçüncü kişileri bağlamaz. Bu husus ticari senetlerin güvenli tedavül etmesinin de tabii sonucudur. Verilen bu karar, çeki ciro ile eline geçiren alacaklının başlattığı takipte ona karşı ileri sürülemez. TTK'nun 730.maddesinin göndermesiyle çekler hakkında da uygulanması gereken aynı Kanun'un 599.maddesi gereğince borçlu "...şahsi def'ileri iyi niyetli hamile karşı ileri süremez. Aynı maddede yer alan ve alacaklının çeki devralırken bile bile borçlunun zararına olarak devraldığı yolunda bir iddia ve delile rastlanmadığına göre, borçlunun şikayetinin reddine karar vermek gerekirken kabulüne karar verilmesi isabetsizdir.
 
 SONUÇ :Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK.366. ve HUMK.428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2008/18826 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/71733100)
 
 TTK.nun 690. maddesinin göndermesi ile bonolar hakkında da uygulanması gereken aynı kanunun 588. maddesine göre (bono bedeli hem yazı hem de rakamla gösterilipte iki bedel arasında fark bulunursa yazı ile gösterilen bedele itibar olunur.) takibe dayanak bonoların incelenmesinde; rakamla yazılan kısım ile yazı ile yazılan bedel arasında farklılıklar bulunduğu görülmektedir. Mahkemece borçlunun bu itirazları incelenerek oluşacak sonuca göre bir karar vermek gerekirken eksik inceleme ile yazlı şekilde hüküm kurulması isabetsizdir.
 
@@ -171,6 +199,8 @@ SONUÇ : Borçlu vekilinin temyiz itirazlarının kabulü ile mahkeme kararını
 
 ## Yargıtay 12. HD 2007/20938 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/73592400)
+
 TTK.nun 690. maddesi gönderilmesiyle bonolarda da uygulanması gereken TTK.nun 599. maddesi hükmüne göre keşideci senet lehdarı ile arasında olan münasebete dayanarak bu defileri iyiniyetli hamile karşı ileri süremez. Bu nedenle mahkemece lehtar ile keşideci arasındaki münasebet sonucu ödeme aracı olarak düzenlendiği kabul edilen Küçükçekmece 1. İcra Müdürlüğü’nün 2006/13994 esas sayılı dosyada takip konusu yapılan 11 adet bonoya ilişkin olarak alacaklının takip yapmasında yasaya uymayan bir yön yoktur. Mahkemece bu bonolara ilişkin olarak itirazın reddi yerine kabulüne karar verilmesi isabetsizdir. Ancak bu takip dosyasına ilişkin olarak takip konusu yapılan 07.07.2006 vade tarihli 2.500 YTL bedelli 12 no’lu bonoda tanzim tarihinin bulunmadığı anlaşılmakla TTK.nun 688/6 maddesi gereğince bonoda tanzim tarihinin gösterilmiş olması dayanak belgenin kambiyo senedi vasfını taşıması için zorunlu unsur olduğundan, tanzim tarihi olmayan bu bonoya dayanarak kambiyo senetlerine mahsus yolla takip yapılması mümkün bulunmadığından mahkemece bu bonoya ilişkin takibin iptali kararı sonucu itibariyle doğrudur.
 
 Lehtar alacaklı tarafından Küçükçekmece 1. İcra Müdürlüğü’nün 2006/9891 esas sayılı takip dosyasında 12 adet bono ile ilgili olarak borçlu hakkında kambiyo senetlerine mahsus takipte borçlu; söz konusu senetlerin C. Ş.’e verildiğini ancak bu bonoların karşılığında kendi aralarında protokol yaptıkları kalan bakiye borç için 24 adet bono düzenlediklerini bonoların karşılığının 2006 yılında ödeneceğini belirtmiştir. Borçlunun bu iddiası ödemeye ilişkin olmayıp, takip konusu bonoların eksik kalan borcun ödenmesi sebebi ile verildiğine ilişkindir. Borçlu bu durumda vermiş olduğu takip konusu bonoları ödediğini İİK. 68. madde kapsamında bir belge ile kanıtlamak zorundadır. Alacaklının da yargılama sırasında borcun ödendiğine ilişkin bir kabulü bulunmadığına göre borçlunun da ödeme iddiasını yazılı bir belge ile kanıtlamadığı anlaşıldığından, borçlu itirazının bu bonolar yönünden de reddine karar vermek gerekirken, takibin iptaline karar verilmesi isabetsizdir.
@@ -179,12 +209,16 @@ SONUÇ : Alacaklı vekilinin temyiz itirazlarının kısmen kabulü ile mahkeme 
 
 ## Yargıtay 12. HD 2007/14146 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/74704700)
+
 Mahkemece her ne kadar takibe konu çekle ilgili Denizli Asliye Ticaret Mahkemesince verilen tedbir kararı nedeniyle borçlu hakkındaki takibin iptaline karar verilmiş ise de; karara esas alınan Denizli 3. Asliye Hukuk Mahkemesinin 2006/79 Esas sayılı menfi tespit davasının incelenmesinde; şikayetçi borçlu şirket tarafınan dava dışı çek lehtarı borçlu konumundaki (3. kişi) ............................................ hakkında davanın açıldığı ve anılan mahkemece 02.02.2006 tarihli tensip ara kararı ile borçlu (davacı) şirketin ihtiyati tedbir isteğinin kabulü ile %15 teminat mukabilinde dava konusu çeklerin icra takibine konu edilmemesi bakımından ihtiyati tedbir konmasına, icra müdürüklerine yazılmasına, dava konusu çekler üzerine ödeme yasağı konmasına, ilgili banka şubelerine bildirilmesine..." karar verildiği görülmektedir. Takip alacaklısı ........................yukarıda özetlenen menfi tespit davasında taraf olmadığı için verilen bu tedbir kararı çeki ciro ile eline geçiren alacaklının başlattığı takipte ona karşı ileri sürülemez.
 TTK.nun 730. maddesinin göndermesiyle çekler hakında da uygulanması gereken aynı kanunun 599. maddesi gereğince borçlu, lehtarla kendi arasındaki şahsi def'ileri iyiniyetli hamile karşı ileri süremez. Aynı maddede yer alan ve alacaklının çeki devralırken kötüniyetli olduğu hususu da iddia ve ispat edilmediğine göre borçlunun bu isteminin reddi ile sair (faize yönelik) itirazının incelenmesi ve oluşacak sonuca göre karar verilmesi gerekirken yazılı biçimde hüküm tesisi isabetsizdir.
 
 SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 19. HD 2007/11163 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/890786500)
 
 Davacı vekili, lehtarı dava dışı ... A.Ş., keşidecisi müvekkili şirket olan 22.07.1999 keşide tarihli 500.000.000.-TL. bedelli, 21.08.1999 keşide tarihli 500.000.000.-TL. bedelli 18.09.1999 keşide tarihli 432.360.000.-TL. bedelli çeklere dayalı olarak davalının icra takibine giriştiğini ileri sürerek çeklerden dolayı müvekkilinin davalıya borçlu olmadığına karar verilmesini talep ve dava etmiştir.
 
@@ -198,6 +232,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün temyiz eden davalı yararına 
 
 ## Yargıtay 12. HD 2007/7113 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/73088000)
+
 19.07.2005 tarihli Oto Satış Sözleşmesinin taraflar arasında, takip alacaklısı, hamil ...’nin adı geçmediğinden işbu sözleşmenin içeriğinin adı geçen yönünden bağlayıcı olduğunu söylemek mümkün değildir. Bu itibarla, icra mahkemesince sözleşme içeriği irdelenmek suretiyle, takibin borçlu keşideci H. E. yönünden iptaline karar verilmesi doğru değildir. TTK.’nun 690.maddesi göndermesi ile 599.maddesine göre lehdara karşı ileri sürülebilecek defiilerin alacaklı iyiniyetli hamile karşı ileri sürülmesi mümkün bulunmamaktadır. Alacaklının bile bile borçlunun zararına hareket ettiği de kanıtlanmamıştır. Keşideci, lehtarla arasındaki sözleşmeye dayalı şahsi defiilerini yetkili hamile karşı ileri süremez.
 
 …
@@ -206,6 +242,8 @@ SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararın
 
 ## Yargıtay 12. HD 2007/114 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/72372400)
+
 TTK'nun 730/5.maddesinin göndermesi ile çekler hakkında da uygulanması gereken aynı Kanun'un 599. maddesi gereğince, her ne kadar, şahsi def'iler hamile karşı ileri sürülemez ise de; aynı maddede (meğer ki hamil, poliçeyi iktisap ederken, bile bile borçlunun zararına hareket etmiş olsun) hükmüne yer verilmiştir.
 
 …
@@ -213,6 +251,8 @@ TTK'nun 730/5.maddesinin göndermesi ile çekler hakkında da uygulanması gerek
 SONUÇ : Borçlu vekilinin karar düzeltme isteminin kabulü ile Dairemizin 2006/15981-18794 - 10.10.2006 tarihli düzeltilerek onama kararının kaldırılmasına ve mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2006/15534 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/75686900)
 
 Takip alacaklısı hamil konumundadır. Çek keşidecisi ile lehtar arasındaki temel borç ilişkisinden kaynaklanan defiiler, iyiniyetli hamile karşı ileri sürülemez. Hamilin bilerek borçlunun zararına hareket etmiş olduğu da iddia ve ispat edilmiş değildir. (TTK.nun 730/5 göndermesi ile çeklerde de uygulanan 599.maddesi hükmü uyarınca)
 

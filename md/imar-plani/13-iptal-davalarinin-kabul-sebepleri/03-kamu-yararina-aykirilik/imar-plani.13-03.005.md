@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2020/2024 E., 2023/1907 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/987473700)
+
 …
 
 \- Dava konusu plan değişikliklerinin gerekçesi olarak eski bir tarihte onaylanmış bir planın varlığı ve alana ilişkin 1/5000 ölçekli planın olmayışının gösterildiği.
@@ -33,6 +35,8 @@ yükselten çeşitli ekolojik işlevler sunduğu, Plan Açıklama Raporu’nda y
 Bu itibarla, uyuşmazlıkta, dava konusu işlem tesis edilirken yürürlükte olan ancak işlemin dava konusu edilmesinden sonraki bir tarihte hukuka aykırılığı yargı kararı ile tespit edilerek iptaline karar verilen ana planın bir kısmında değişiklik yapılmasına yönelik dava konusu 1/100.000 ölçekli çevre düzeni planı değişikliğinin hüküm ifade etmediği ve bu nedenle davanın bu kısmı hakkında karar verilmesine yer olmadığına karar verilmesi gerektiği sonucuna ulaşılmıştır.
 
 ## Danıştay 6. D. 2021/7196 E., 2023/201 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/922384700)
 
 Temyize konu kararda; mahallinde yaptırılan keşif ve bilirkişi incelemesi sonucunda düzenlenen ilk bilirkişi raporu, ek bilirkişi raporu ve Danıştay Altıncı Dairesinin bozma kararına uyularak mahallinde yeniden yaptırılan keşif ve bilirkişi incelemesi sonucunda düzenlenen bilirkişi raporu ile dosyada yer alan bilgi ve belgelerin birlikte değerlendirilmesinden, taşınmaz için yapı ruhsatının düzenlendiği tarihte yürürlükte olan 1/1.000 ölçekli uygulama imar planında taşınmaza yönelik herhangi bir yapılaşma koşulu öngörülmediği, ruhsata aykırı şekilde yapıldığı tespit edilen imalatlar binanın yerleşimi, kat adedi ve kat yüksekliğinde herhangi bir değişiklik meydana getirmediğinden, dava konusu işlemin tesis edildiği tarihte yürürlükte bulunan Planlı Alanlar Tip İmar Yönetmeliğinde belirlenen bina çekme mesafelerine, kat adedine, kat yüksekliğine, bina cephesine aykırılık oluşturmadığı, yapılan ilavelerin yapı bütünlüğünü bozmadığı anlaşıldığından, taşınmazda ruhsatsız şekilde yapılan ilave imalatlar için yapı ruhsatı düzenlenmesinde teknik olarak bir sakınca bulunmadığı sonucuna varılmıştır.
 
@@ -51,6 +55,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize 
 
 ## Danıştay 6. D. 2020/9654 E., 2023/178 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/928587200)
+
 Danıştay İdari Dava Daireleri Kurulunun bozma kararına uyularak İdare Mahkemesince verilen kararda; mahallinde yaptırılan keşif ve bilirkişi incelemesi sonucunda düzenlenen bilirkişi raporu ve ek rapor ile dosyada yer alan bilgi ve belgelerin birlikte değerlendirilmesinden, yapının ruhsat ve eklerine uygun olduğu, kullanılmasında fen bakımından mahzur bulunmadığı, yapı kullanma izni verilmesi istemiyle yapılan başvurunun kanunda öngörülen şartları taşıdığı, bu nedenle başvurunun reddine yönelik dava konusu işlemde hukuka uyarlılık bulunmadığı sonucuna varılmıştır.
 
 …
@@ -62,6 +68,8 @@ Bu itibarla, taşınmazın mevcut tarımsal niteliği, bölgede onaylı üst kad
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin ... İdare Mahkemesinin … tarih ve E:…
 
 ## Danıştay 6. D. 2020/1450 E., 2023/24 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/925616200)
 
 Davaya konu planın aşağıda her bir başlıkta ayrıntılı olarak yer verilen iddialar doğrultusunda şehircilik ilkelerine, planlama esaslarına ve kamu yararına aykırı olduğu ileri sürülmektedir.
 
@@ -75,6 +83,8 @@ Davaya konu planın kararın içeriğinde ayrıntılı olarak yer verilen savunm
 alt ölçekli plan çalışmalarında alanın özelliği gözönünde bulundurularak gerekli koruma ve kullanma tedbirlerinin alınacağı, bu nedenle bu hususa ilişkin hukuka aykırılık bulunmadığı sonucuna ulaşılmıştır.
 
 ## Danıştay 6. D. 2020/4112 E., 2022/12215 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/889362800)
 
 …
 
@@ -98,6 +108,8 @@ Dava konusu işlemin iptali yolundaki Mahkeme kararına yönelik olarak yapılan
 
 ## Danıştay 6. D. 2022/7580 E., 2022/12051 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/935095000)
+
 Uyuşmazlığa konu olayda kısmi yapılaşma oluşmuş ise de, dava konusu 10.12.2012 onay tarihli 1/5000 ölçekli Silivri Merkez Sahil Bölgesi Nazım İmar Planında kıyı bölgesinin, Kıyı Kanunu uyarınca ve 1/100.000 ölçekli çevre düzeni planının amaç, hedef ve stratejileri doğrultusunda, tüm alt bölgeye ve İstanbul ölçeğine hizmet verecek şekilde kamunun kullanımına açık rekreatif-yeşil alan olarak belirlenmesi, kıyı alanlarında düzenlenecek rekreaktif alanların yerleşimin iç kısımları ve diğer yeşil alanlar ile bağlantısının sağlanması ve bölgede ihtiyaç duyulacak donatı alanlarının sağlanmasının hedeflendiği ve bu kapsamda uyuşmazlık konusu taşınmazın sahil şeridi içinde kalan kısmına genel yeşil alan işlevi getirildiği anlaşıldığından, anılan plan değişikliğinde bu yönüyle mevzuata, üst ölçekli plan kararlarına, şehircilik ve planlama ilkeleri ile kamu yararına aykırılık bulunmamaktadır.
 
 …
@@ -105,6 +117,8 @@ Uyuşmazlığa konu olayda kısmi yapılaşma oluşmuş ise de, dava konusu 10.1
 Yukarıda özetlenen gerekçeyle taşınmazın 18. madde uygulama sınırı içerisinde belirlenmesi ile 5 sayılı plan notu yönünden dava konusu işlemin iptali, taşınmaza getirilen genel yeşil alan ve 12 metre genişliğinde yol alanı işlevi ile taşınmazın önlemli alan-1 sınırı içinde belirlenmesi yönünden konusu kalmayan dava hakkında karar verilmesine yer olmadığı yolunda ... İdare Mahkemesince verilen ... tarih ve E:... , K:... sayılı kararın, taşınmazın 18. madde uygulama sınırı içinde belirlenmesi ve 12 metre genişliğinde yol alanı işlevine ayrılması ile 5 sayılı plan notuna ilişkin kısmı yönünden ONANMASINA …
 
 ## Danıştay 6. D. 2020/10741 E., 2022/11786 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885648800)
 
 …
 
@@ -128,6 +142,8 @@ Davanın reddi yolunda verilen İdare Mahkemesi kararına yönelik olarak yapıl
 
 ## Danıştay 6. D. 2021/2376 E., 2022/10709 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/876353400)
+
 Danıştay Altıncı Dairesinin 15/06/2020 tarih ve E:2020/1449, K:2020/5369 sayılı kararıyla önceki plan hükmünün iptaline karar verildiği ve dava konusu 1/100.000 ölçekli çevre düzeni planı değişikliği ile yeniden düzenlenen plan hükmü de bu iptal kararı üzerine tesis edildiği halde önceki plan hükmü ile aynı içerikte ve dolayısıyla bahsi geçen yargı kararına aykırı olduğu ileri sürülmektedir.
 
 …
@@ -146,6 +162,8 @@ Dava konusu Çevre ve Şehircilik Bakanlığının 03/12/2020 tarihli işlemiyle
 
 ## Danıştay 6. D. 2020/9913 E., 2022/10703 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/872757500)
+
 Dava konusu parsel üzerinde ...
 Polipropilen Üretim Tesisi Yatırımı Projesine başlanılmak üzere alınan ÇED Olumlu kararının yargı kararı ile iptaline karar verildiği, ÇED olumlu kararına dayanılarak Cumhurbaşkanlığı tarafından Endüstri Bölgeleri Kanununun 4/ç hükmü uyarınca özel endüstri bölgesi ilan edildiği, bu işlemin iptali istemiyle açılan davanın derdest olduğu, anılan Cumhurbaşkanlığı kararının 1/100.000 ölçekli Adana-Mersin Çevre Düzeni Planına işlenmesi amacıyla yapılan dava konusu değişikliğin, çevre düzeni planının ana stratejik kararlarına aykırı olduğu, mer'i alt ölçekli plan kararlarını olumsuz etkilediği gibi Cumhurbaşkanlığı yatırım programında bulunan belediye projelerinin gerçekleştirilmesine engel teşkil ettiği, polipropilen tesisi yatırım kararının çevredeki tarım alanları ve yerleşim bölgeleri açısından yaşamsal tehlike yarattığı, bu haliyle çevreyle ilgili uluslararası sözleşmelere de aykırı olduğu, Mersin Büyükşehir Belediyesinin yetki ve sorumluluğundaki alanda, yerleşim alanlarına çok yakın, doğal çevreye geniş oranda etki edecek riskli bir tesisin kurulmasının önünün açıldığı, alanda serbest bölge ve enerji depolama alanı kullanım kararlarının getirilmesinin daha uygun olduğu, özel
 endüstri bölgesi kullanım kararının bu ihtiyaçları yanıtsız bırakması nedeniyle uygun olmadığı, yatırım kararının çevreye kümülatif etkilerinin değerlendirilmediği, hukuka aykırı olan dava konusu ÇDP değişikliğinin iptaline karar verilmesi gerektiği ileri sürmektedir.
@@ -163,6 +181,8 @@ Dava konusu 1/100.000 ölçekli çevre düzeni planı değişikliğinin ÇED olu
 Dava konusu işlemin İPTALİNE …
 
 ## Danıştay 6. D. 2019/1474 E., 2022/10283 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/865291500)
 
 …
 
@@ -184,6 +204,8 @@ belirtilmesi üzerine İdare Mahkemesince anılan karar hükme esas alınarak da
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddine dair temyize konu …Bölge İdare Mahkemesi …İdari Dava Dairesinin …tarih ve E:…, K:…sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2019/21933 E., 2022/10274 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885488600)
 
 …
 

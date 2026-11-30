@@ -39,6 +39,8 @@ kaldırılarak yeniden esas hakkında hüküm kurulmak suretiyle davanın kısme
 
 ## Yargıtay HGK 2023/825 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/948067600)
+
 1\. 2004 sayılı Kanun’un 45 inci maddesinin birinci fıkrası “önce rehne müracaat zorunluluğu” olarak ifade edilen kuralı düzenlemektedir. İcra ve İflas hukuku sistemimize göre kural olarak alacağı rehinle temin edilmiş olan alacaklı, borcun ödenmemesi hâlinde öncelikle rehnin paraya çevrilmesi yolu ile takip yapmak zorundadır. İcra ve iflas hukukunda kural önce rehnin paraya çevrilmesi yoluyla takip yapılması olmakla birlikte, bu kuralın istisnaları da bulunmaktadır. 2004 sayılı Kanun’un 45 inci maddesinin üçüncü fıkrası ile 167 nci maddesinin birinci fıkrası uyarınca alacağı bir kambiyo senedine bağlı olan alacaklı alacak rehinle temin edilmiş olsa bile, doğruca kambiyo senetlerine mahsus haciz veya (borçlu iflasa tabi ise) iflas yoluna başvurabilir. 2004 sayılı Kanun’un 45 inci maddesinin üçüncü fıkrası hükmü nedeniyle ayrıca 167 nci maddesinin birinci fıkrasında “alacak rehinle temin edilmiş olsa bile” ibaresine yer verilmesi sadece bir tekrardan ibarettir.
 
 Alacaklının alacağı hem rehin ile teminat altına alınmış hem de kambiyo senedine bağlanmış ise alacaklı sıra gözetilmeksizin rehnin paraya çevrilmesi yolu ile takip yollarına veya kambiyo senetlerine özgü haciz yolu ile takip yollarından birine başvurabilir. 2004 sayılı Kanun’un 45 inci maddesinde önce rehne başvurulması kuralına yer verildikten sonra istisnalarına yer verilmiş olması karşısında, aynı anda tahsilde tekerrür etmemek kaydıyla da olsa aynı alacaktan dolayı aynı borçluya karşı her iki takibe de aynı anda başvurulabileceği sonucuna varılamaz. Bu durumda alacaklı her iki takip yolundan birini tercih etmek bakımından serbesttir. Dolayısıyla alacaklı bu takip yollarından birini tercih ederek takip başlattığında bu icra takibi devam ederken aynı alacak için “tahsilde tekerrür olmamak” kaydı içerse bile diğer takip yoluna başvuramaz. Aksi halde aynı alacak için aynı borçluya karşı derdest bir icra takibi var iken mükerrer olarak ikinci bir takibin yapılması söz konusu olur. İcra takibinin türleri farklı olsa bile her iki icra takibindeki para alacağı da aynı hukuki ilişkiden doğmuş olduğundan mükerrerlik meydana gelir.
@@ -190,12 +192,16 @@ Davalı ...Ş. vekilinin, davalı ... Ulaşım Toplu Taşıma A.Ş. vekilinin ve
 
 ## Yargıtay 11. HD 2026/324 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199134100)
+
 …
 
 durumda davalı bankanın da sorumlu tutulamayacağı anlaşılmakla asıl davada davalı ... ve davalı banka yönünden davanın reddi gerektiği, birleşen İstanbul 9. Asliye Ticaret Mahkemesi’nin 2005/307 E. sayılı dosyası yönünden; davalılar ... Gıda Oto. San. Tic. Ltd. Şti. ve ... T.A.Ş. hakkında, karşılıksız kalan 27.02.2005 keşide tarihli, 809 no.lu 56.498,40 TL tutarlı bloke şerhli çekten dolayı, çek bedeli tutarı üzerinden açılan davada; davaya konu 809 no.lu 56.498,40 TL tutarlı bloke şerhli çekten dolayı, dava konusu çeke bloke kaydı vermiş olan bankanın çek keşidecisinin ödemeden men talimatına dayanarak çeki ödemeden kaçınamayacağından davalılar ... Gıda Oto. San. Tic. Ltd. Şti. ve ... T.A.Ş.’nin söz konusu 56.498,40 TL tutarlı bloke şerhli çekin ibraz tarihi olan 27.02.2005 tarihinden itibaren işleyen avans faizi ile birlikte müştereken ve müteselsilen sorumlulukları bulunduğu, Birleşen İstanbul 11.
 Asliye Ticaret Mahkemesi’nin 2006/42 E. sayılı dosyası yönünden; davaya konu sahte bloke şerhli 6 adet çekten kaynaklanan 808.000,00 TL’lık tutar 2019/616 E. sayılı dosyası ile de alacak davası olarak talep edilmiş olunduğundan, tahsilde tekerrür olmamak kaydıyla, davacı firmanın davalılardan; ... Gıda Oto. San. Tic. Ltd. Şti. asıl borçlu olarak söz konusu tutarın tamamından sorumlu oldukları gerekçesiyle asıl davanın kısmen kabulü ile tahsilde tekerrür olmamak kaydıyla 2.213.514,76 TL'nin davalılar ... Gıda Oto. San. Tic. Ltd. Şti., ..., ...'ndan 22.02.2005 tarihinden itibaren işleyen avans faizi ile birlikte müştereken ve müteselsilen tahsili ile davacıya verilmesine, fazla istemin reddine, davalı ... ve ... aleyhine açılan davanın reddine, birleşen davaların kabulüne karar verilmiş, hüküm asıl davada davacı vekili, birleşen 2005/307 E. sayılı davada davalı banka vekili ve asıl ve birleşen davalarda davalı şirket vekilince temyiz edilmiş, Dairemizin 08.07.2025 tarihli 2024/5419 E., 2025/4972 K. sayılı ilamı ile onanmış, davacı vekili karar düzeltme isteminde bulunmuştur.
 
 ## Yargıtay 11. HD 2026/281 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196611400)
 
 Davacı vekili dava dilekçesinde; taraflar arasında imzalanan 10.06.2014 tarihli Akaryakıt Bayilik Sözleşmesi ile davalıya bayilik verildiğini, müvekkili şirket tarafından istasyonun işletilmesi amacıyla ayrıca yatırım yapıldığını, davalının asgari alım taahhüdünü yerine getirilmediğini, bu sebeple sözleşmede öngörüldüğü şekilde müvekkili lehine 57,500,00 USD erken fesihten kaynaklanan cezai şart alacağının doğduğunu, müvekkilinin bayiilik sözleşmesinin 20. maddesinde öngörülen krediyi davalıya sağladığını, ancak davalının takip tarihine kadar geri ödenmesi gereken 173.120,33 TL kredi ve 352,21 TL tutarında vadesi geçmiş açık cari hesaptan kaynaklanan borçlarını ödemediğini, haklı fesih nedeniyle davalının 33.906,84 TL kredi borcunun muaccel hale geldiğini, ihtarname ile 207.027,07 TL cari hesap, 196.335,00 USD cezai şart alacağı davalıya bildirilmesine rağmen ödeme yapılmadığından ... .
 
@@ -230,6 +236,8 @@ Davalılar ... ile ...
 Asıl ve birleşen davada ... ve ... vekili ile asıl ve birleşen dava davalı ... Akü vekillerinin yüzlerine karşı, diğerlerinin yokluğunda gerekçeli kararın tebliğinden itibaren 2 haftalık süre içerisinde Yargıtayda temyiz kanun yolu açık olmak üzere bağımsız ve tarafsız Antalya 3. İş Mahkemesi tarafından verilen karar açıkça okunup usulen anlatıldı." yazılarak hükmün bu şekliyle DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 10. HD 2025/17166 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196397800)
 
 Davacı vekili dava ve birleşen dava dilekçesinde özetle; sigortalının 16.05.2012 tarihinde meydana gelen iş kazasında sürekli iş göremezliğe uğradığını iddia ederek maddi ve manevi tazminat isteminde bulunmuştur.
 

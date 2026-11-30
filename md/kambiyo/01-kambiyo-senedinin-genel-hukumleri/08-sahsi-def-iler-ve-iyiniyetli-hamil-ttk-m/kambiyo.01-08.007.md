@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 14. HD 2026/30 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190273700)
+
 Davalı vekili savunmasında özetle; davacı tarafın müvekkili şirketten makine alımı yaptığını ve makine alımına ilişkin taahhütte bulunduğunun dilekçe ekinde sunmuş oldukları 09.01.2019 tarihli sözleşme ile ispatlanmakta olduğunu, davacı tarafından müvekkili şirkete verilmiş bulunan 31.12.2019 tarihli çekin herhangi bir mal alımı için verilmemiş olduğunu, müvekkili şirkete o tarihte bulunan mevcut borçların mahsubu için verildiğini, hatta müvekkili şirket tarafından davacı tarafa 27.12.2019 tarihinde '' - 719.878,52-TL tutarındaki borcun 7 gün içerisinde ödenmesi, aksi taktirde cari hesaptan kaynaklanan borç için yasal yollara başvurulacağının ihtar edildiğini, mevcut cari borçların ihtar edildiğini, davacı tarafın ve müvekkili şirketin muavin defterleri incelendiğinde görüleceği üzere, müvekkili şirketle aralarında bulunanan cari hesap ilişkisinde temerrüde düştüğünü ve dava konusu 150.000,00- TL'lik çeki de mevcut borca ilişkin verdiğinin davada açık olduğunu, davanın reddi gerektiğini, dava dayanağı icra takibinin, kambiyo senedi olan çeke ilişkin olduğunu, borçlu davacının borçlu olmadığına ilişkin iddiasının, HMK m.
 
 …
@@ -39,6 +41,8 @@ Ayrıca bir temel alacağın varlığına karine teşkil eden kambiyo senedinin 
 HMK'nın 353/1.b.1. maddesi uyarınca, davalı vekilinin istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 43. HD 2026/4 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191647100)
 
 Davalı ...'ya dava dilekçesi ve tensip tutanağı tebliğ edilmiş, ancak davalı tarafça davaya cevap verilmemiştir.
 
@@ -69,6 +73,8 @@ Somut olayda karşı taraflar, ihtiyati haciz talebine konu çekin, keşideci ş
 
 ## İzmir BAM 11. HD 2025/1800 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183188800)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma ve tüm dosya kapsamına göre, TTK'nun 687 maddesinde “Poliçeden dolayı kendisine başvurulan kişi, düzenleyen veya önceki hamillerden biriyle kendi arasında doğrudan doğruya varolan ilişkilere dayanan def’ileri başvuran hamile karşı ileri süremez; meğer ki, hamil, poliçeyi iktisap ederken bile bile borçlunun zararına hareket etmiş olsun.” hükmüne yer verildiği, bu hüküm uyarınca davacının öncelikle alacaklı olan .../...'a karşı borçlu olmadığını ispat etmesi, daha sonra da hamil olan davalı bankanın senedi iktisap ederken bile bile borçlunun zararına hareket etmiş olduğunu ispatlaması gerektiği, somut olayda davacı tarafça mahkemeye bu yönde herhangi bir yazılı delil sunulmadığından ispatlanamayan davanın reddine karar verilmiştir.
 
 …
@@ -82,6 +88,8 @@ Bedelsizlik iddiası, 6102 sayılı Türk Ticaret Kanunu'nun 687 maddesi anlamı
 Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2025/1751 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185878800)
 
 Davacı vekili tarafından davalı aleyhine açılan iş bu davanın dava dilekçesinde özetle;
 Davalının Silivri İcra Müdürlüğünün ...esas saylı icra takip dosyası ile müvekkili aleyhine kambiyo senetlerine mahsus haciz yolu ile takibe girişildiğini, ancak müvekkili aleyhine başlatılan takibin haksız olduğunu, müvekkilinin davalıya karşı bir borcu bulunmadığını, müvekkilinin yaklaşık 1 yıl önce rent a car işi ile iştigal eden davalıdan araba kiraladığını, araba kiralanırken de müvekkiline kira sözleşmesinin fark etmesini engellemek için devamı olarak boş bono imzalatıldığını, senedin üst tarafı fiziken kontrol edildiğinde bir kağıdın devamı olduğu ancak koparıldığının açıkça anlaşılacağını, müvekkilinin araç kira bedelini ödediğini, akabinde aracı teslim ettiğini, alacaklının aynı aracı sonrasında başka bir kişiye kiraya verdiğini, kiralayan yeni kişinin araca zarar verdiğini ve alacaklıya borçlandığını, alacaklı kiralayan yeni kişiden alacağını tahsil edemediği için boş senedi doldurduğunu ve müvekkilini aleyhine kötü niyetli olarak icra takibi başlattığını, bu nedenlerle davanın kabulü ile birlikte alacaklı olan tarafa borçlu olunmadığının tespitine, davalının alacaklı olmamasına karşı kötü niyetli olarak devam ettiği icra takibine karşı müvekkiline %20 oranında kötü niyet

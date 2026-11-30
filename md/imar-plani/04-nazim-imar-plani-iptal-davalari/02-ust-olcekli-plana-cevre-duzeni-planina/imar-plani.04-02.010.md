@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2019/21470 E., 2023/6031 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1005591700)
+
 …
 
 … ili, … ilçesi, … ve … Köyleri sınırları içerisinde tespit edilen yeni kıyı kenar çizgisi ve sedde projesinin gerisinde kalan alanlara yönelik ... Belediye Meclisi'nin ... tarih ve ... sayılı kararı ile kabul edilen 1/5000 ölçekli nazım imar planı ile 1/1000 ölçekli uygulama imar planının hazineye ait taşınmazlara ilişkin kısmı ile bu planlara yapılan itirazın reddine ilişkin ... Belediye Meclisi'nin … tarih ve … sayılı kararının iptali istenilmiştir.
@@ -42,6 +44,8 @@ Bu itibarla, söz konusu alanın içeriğinin 1/5000 ölçekli nazım imar plan�
 Davalı idare tarafından; dava konusu 1/5000 ölçekli nazım imar planında planlama alanının ortasında ''belediye hizmet alanı'' olarak planlanan tescil harici taşınmaza ilişkin kısım yönünden iptaline dair İdare Mahkemesi kararına karşı yapılan istinaf başvurusunun reddine ilişkin bölüm hakkındaki temyiz isteminin kabulüne …
 
 ## Danıştay 6. D. 2023/1323 E., 2023/5811 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1000137600)
 
 İstanbul ili, Başakşehir ilçesi, … Mahallesi, … pafta, … sayılı parselin kamulaştırılmasına ilişkin … tarihli, … sayılı Başakşehir Belediye Encümeni kararı ile dayanağı 1/1000 ölçekli uygulama ve 1/5000 ölçekli nazım imar planının iptali istenilmiştir.
 
@@ -68,6 +72,8 @@ Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile an�
 
 ## Danıştay 6. D. 2021/6551 E., 2023/5638 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1003184600)
+
 Dava konusu 1/100.000 ölçekli ve 1/25.000 ölçekli çevre düzeni planları ile koruma amaçlı ilave 1/5000 ölçekli nazım ve 1/1000 ölçekli uygulama imar planı ve değişikliğinin şehircilik ilkelerine, planlama esaslarına, imar mevzuatına, koruma kullanma dengesine ve kamu yararına aykırı olduğu, imar planı paftasında kıyı kenar çizgişinin belirsiz olduğu, jeolojik etüt raporu doğrultusunda yerleşime uygunluk açısından yerleşime uygun olmayan alanlar ile önlemli alan olarak tariflenen alanların mevzuata aykırı olarak gösteriminin yapılmadığı, uyuşmazlık konusu … ada, … parsel sayılı taşınmazın bütüncül plan çalışmasının içinde değerlendirilmeyerek parsel bazlı plan değişikliğine konu edildiği, Kıyı Kanunu kapsamında planlama alanının ilk 50 metresine doğal karakteri korunacak alan kullanımı getirilerek Kıyı Kanununa aykırı hareket edildiği daha önce onaylı plandaki ağaçlandırılacak alanların yapılan plan değişikliği ile kaldırılmasına rağmen Mekânsal Planlar Yapım Yönetmeliğinin 26. maddesi kapsamında eş değer alan ayrılmadığı, bu nedenlerle iptali gerektiği ileri sürmektedir.
 
 …
@@ -85,6 +91,8 @@ Dava konusu Hazine ve Maliye Bakanlığı Özelleştirme İdaresi Başkanlığı
 
 ## Danıştay 6. D. 2023/573 E., 2023/5519 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998484400)
+
 Uyuşmazlığa konu taşınmazların 1/5000 ölçekli nazım ve 1/1000 ölçekli uygulama imar planlarında sanayi alanında kaldığı, taşınmazlarda bulunan un fabrikası ve çırçır fabrikasının işyeri açma ve çalışma ruhsatlarının bulunduğu, bu durum göz ardı edilerek yapılan plan değişikliğinin hukuka aykırı olduğu ileri sürülmektedir.
 
 …
@@ -96,6 +104,8 @@ Davanın süresinde açılmadığı, dava konusu plan değişikliği işleminin 
 Çevre düzeni planlarının leke plan olmaları nedeniyle uygulama imar planları gibi değerlendirilmeyeceği gerektiğinde şüphe bulunmamaktadır. Yukarıda belirtilen hususlar ışığında, çevre düzeni planları, bölgesel nitelikte genel arazi kullanım kararları getirmekte olup stratejik bir plan olması sebebiyle sadece fiziki kullanım kararları içermemektedir. Dolayısıyla, dava konusu 1/100.000 ölçekli çevre düzeni planında belirlenen arazi kullanım kararları, niteliği itibarıyla çevre kirliliğinin oluşmadan önce önlenebilmesi ve sağlıklı çevrenin oluşturulmasına yönelik hedef, ilke, strateji ve politikaları sağlayacak plan kararları olup bu yönüyle söz konusu plana dayanılarak yapılacak 1/5000 ve 1/1000 ölçekli imar planlarında öngörülen ve parsel bazında fiziki kullanım durumunu belirleyen arazi kullanım kararlarından farklılık arz ettiği kuşkusuzdur.
 
 ## Danıştay 6. D. 2022/9015 E., 2023/5008 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1002026300)
 
 İzmir İli, Aliağa İlçesi, ... Mahallesinde, ... Gübre Sanayi AŞ tarafından yapılması planlanan "İskele Kapasite Artışı ve Dip Taraması Projesi" ile ilgili olarak, Çevre, Şehircilik ve İklim Değişikliği Bakanlığı tarafından verilen 28/01/2022 tarihli, 6550 sayılı ''Çevresel Etki Değerlendirmesi (ÇED) Olumlu'' kararının iptali istenilmiştir.
 
@@ -124,6 +134,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize 
 
 ## Danıştay İdare Dava Daireleri Kurulu 2023/2608 E., 2023/3373 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1055923400)
+
 Muğla ili, Datça ilçesi, … Mahallesi, … ada, … parsel sayılı taşınmaza ilişkin olarak Özelleştirme İdaresi Başkanlığınca hazırlanan ve 05/04/2021 tarih ve 3778 sayılı Cumhurbaşkanı Kararı ile onaylanan 1/100.000 ve 1/25.000 ölçekli çevre düzeni planı değişikliği, 1/5.000 ölçekli ilave koruma amaçlı nâzım imar planı ve değişikliği, 1/1.000 ölçekli ilave koruma amaçlı uygulama imar planı ve değişikliğinin iptali istenilmiştir.
 
 …
@@ -141,6 +153,8 @@ Alt ölçekli imar planları yönünden uyuşmazlık ele alındığında;
 bir diğer ifade ile çevre-imar bütünlüğünü bozan şekilde ayrıcalıklı yapılaşma hakkı tanınmayıp aksine, etrafa oranla inşaat alanının hem parsel özelinde, hem de parselin kendi içerisinde (30.562,00 m²'den 24.415,93 m²'ye) düşürüldüğü, bu hali ile yoğunluk arttıran ve kentsel ulaşım sistemini etkileyen bir durumun da söz konusu olmadığı, taşınmazın sahil şeridinde (ilk 100 metre) kalan kısmının Kıyı Kanunu ve Kıyı Kanununun Uygulanmasına Dair Yönetmelik hükümlerine uygun olarak planlandığı, doğal sit alanında kalan kısımların "doğal niteliği korunacak alan" olarak koruma mevzuatına uygun belirlendiği, zeytin ağaçları olan kısmın "özel ürün arazisi (zeytinlik)" olarak ayrıldığı, park, otopark, yol ve günübirlik tesis alanı kullanımlarının ise kamusal nitelikte fonksiyonlar olduğu dikkate alındığında, özel çevre koruma bölgesinde kalan alan açısından, bu alanın özelliklerini tehdit edici yönde ve tahribata yol açacak yoğunlukta yapılaşma kararı getirilmediği, bölgesel bütünlük ve sürdürülebilir kalkınma amacı ile uyumlu şekilde planlama yapıldığı anlaşılmaktadır.
 
 ## Danıştay 6. D. 2019/15920 E., 2023/3222 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/988001800)
 
 Sakarya ili, Serdivan ilçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmaza ilişkin olarak Serdivan Belediye Meclisi'nin ... tarih ve ... sayılı kararı ile kabul edilen 1/1000 ölçekli uygulama imar plan değişikliği'nin reddine ilişkin Sakarya Büyükşehir Belediye Meclisi'nin ... tarih ve ... sayılı kararının iptali istenilmiştir.
 
@@ -162,6 +176,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2019/13905 E., 2023/2902 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/987017800)
+
 İzmir İli, Çeşme İlçesi, …, … ada, … parsel sayılı taşınmazın "turizm alanı", "park ve yeşil alan" olarak belirlenmesine ilişkin İzmir Büyükşehir Belediye Meclisinin … tarih ve … sayılı kararı ile kabul edilen 1/5000 ölçekli ilave nazım imar planının iptali istenilmiştir.
 
 …
@@ -179,6 +195,8 @@ kamu yararına aykırı olduğu sonucuna varılmıştır.
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…
 
 ## Danıştay 6. D. 2019/1084 E., 2023/2316 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/992777800)
 
 Ankara İli, Gölbaşı İlçesi, ... Mahallesi, ... ada, … sayılı davacıların maliki oldukları taşınmazın doğusundan geçen ... Caddenin (… Yolunun) 20 metreye çıkarılmasına ilişkin olarak Ankara Büyükşehir Belediye Meclisinin … tarih ve … sayılı kararı ile kabul edilen "Gölbaşı, Taşpınar Kızılcaşar Mahalleleri ve Çevresi 1/5000 ölçekli Nazım İmar Planı" ve aynı tarih ve … sayılı Büyükşehir Belediye Meclisi kararıyla kabul edilen "Gölbaşı Taşpınar Kızılçaşar ve İncek Kentsel Dönüşüm ve Gelişim Proje Alanı Doğu Etabı 1/1000 ölçekli Uygulama İmar Planı" ile yol genişletme ve asfaltlama çalışması yapılacağından davacılara ait yapının yıkımına ilişkin işlemin iptali istenilmiştir.
 
@@ -199,6 +217,8 @@ Bu durumda, üst ölçekli plan olan 1/25000 ölçekli nazım imar planında yer
 Anılan kararın yıkım kararına ilişkin kısmının ONANMASINA …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2023/1278 E., 2023/1275 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/999639200)
 
 Antalya ili, Kaş ilçesi, … Mahallesine ilişkin olarak … tarih ve … sayılı Antalya Büyükşehir Belediye Meclisi kararıyla onaylanan 1/25.000 ölçekli çevre düzeni planının iptali istenilmiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2025/1584 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179828200)
+
 Davacı vekili istinaf dilekçesinde özetle;Yerel Mahkemede görülen işbu davanın İstanbul 10. İcra Müdürlüğünün E.... sayılı dosyasına yönelik menfi tespit istemli olduğunu,Davalı alacaklı tarafın aynı zamanda İstanbul 18. İcra Müdürlüğünün E.... sayılı dosyasından aynı alacağa ilişkin takip yaptığını ve davaya konu İstanbul 10.
 
 …
@@ -44,9 +46,13 @@ Davacının ve davalının istinaf başvurusunun KISMEN KABULÜ İLE,-İSTANBUL 
 
 ## Ankara BAM 22. HD 2025/1456 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183038200)
+
 Yargılama neticesinde mahkemece davalı bankanın Çek Kanunu uyarınca üzerine düşen yükümlülükleri yerine getirmediği, bu suretle davacının zararına neden olduğu gerekçesiyle tahsilde tekerrüre yol açmamak kaydı ile davanın kabulüne karar verilmiş, hükme karşı davalı vekilince istinaf yasa yoluna başvurulmuştur.
 
 ## İstanbul BAM 14. HD 2025/1284 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160542800)
 
 Mahkemece belirtilen şekilde bir inceleme yapılmadan genel kredi sözleşmesinden kaynaklı ilamsız takip yönünden davanın kısmen kabulüne karar verilmesine rağmen, tahsilde tekerrür olmamak üzere aynı alacak yönünden başlatılan kambiyo takibi yönünden davanın reddine karar verilmiştir. Bu durumda takip alacaklısı kambiyo takibine devam ederek, mahkemece belirlenen banka alacağından daha fazla alacağı tahsil edebilir. Tahsilde tekerrür olmamak üzere başlatılan takiplerde biri yönünden menfi tespit talebinin kabulüne karar verilip, diğerinin reddine karar verilmesi halinde, borçlunun reddedilen dosyadaki borcun tamamından sorumlu tutulabileceği dikkate alınarak ortada infazı kabil bir karar bulunduğundan söz edilemeyecektir. Bu nedenle yukarıda belirtilen açıklamalara göre talebin açıklatılarak davacıların talepleri hakkında bir karar verilmesi gerekirken, taleple ilgisi olmayacak şekilde karar verilmesi nedeniyle ilk derece mahkemesi kararının kaldırılmasına karar verilmiştir.
 Açıklanan bu gerekçelerle, HMK'nın 353/1.a.6 maddesi uyarınca dosya üzerinden yapılan istinaf incelemesi sonucunda, esasa dair istinaf nedenleri incelenmeksizin, ilk derece mahkemesinin istinafa konu kararının kaldırılmasına ve davanın yukarıdaki açıklamalar ışığında yeniden görülmesi için dosyanın kararı veren ilk derece mahkemesine gönderilmesine dair aşağıdaki şekilde karar verilmiştir.
@@ -71,6 +77,8 @@ Belirtmek gerekir ki; emsal olarak davalı tarafça sunulan yine Dairemizin ... 
 
 ## İstanbul BAM 13. HD 2025/1022 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160544200)
+
 Alacaklı banka tarafından davalılar hakkında toplam 90.857,38 TL. alacağın eklentileri ile birlikte ödetilmesi istemiyle İstanbul 15 Asliye Ticaret Mahkemesi'nin 19.09.2014 tarihli 2014/399 D.iş sayılı ihtiyati haciz kararı ve 29.09.2010 tanzim, 25.09.2013 vade tarihli, 300.000,00 TL bedelli bir adet "bono" ya davalı ... ve ... sayılı dosyalar ile tahsilde tekerrür olmamak üzere icra takibi başlatılmıştır.Davalı banka vekilinin gerek cevap dilekçesindeki beyanı, gerekse birleşen davaya konu icra takibinin asıl davaya konu icra takibine esas borca tahsilde tekerrür olmamak üzere başlatıldığına ilişkin kayda göre davalı bankanın, birleşen dava konusu bononun kredi sözleşmelerinin teminatı olarak alındığını kabul ettiği anlaşılmıştır.HMK 282 maddesinde "Hakim bilirkişinin oy ve görüşünü diğer delillerle birlikte serbestçe değerlendirir," yasal düzenlemesi yer almaktadır.
 Birleşen dosya davalısı banka vekilinin birleşen davaya yönelik ileri sürülen istinaf sebepleri yargılama aşamasında verilen cevap ve beyan dilekçeleri ile de ileri sürülmüş, ilk derece mahkemesince bilirkişi heyetinden alınan raporda ve mahkemece verilen hüküm gerekçesinde bu iddialar ve itirazlar değerlendirilmiştir. İlk derece mahkemesine sunulan deliller, bilirkişi rapor içeriğindeki tespitler ışığında, davalı bankanın alacaklı olduğunu iddia ettiği kredilerin 28.12.2011 ve 23.10.2012 tarihli genel kredi sözleşmesinden kaynaklandığının bilirkişi raporu ile tespit edildiği, sözleşmenin yapıldığı tarihte yürürlükte bulunan 818 sayılı BK'nun 484. Maddesi gereğince, 28.12.2011 tarihli sözleşmede herhangi bir tutar bulunmadığından davacılar ... ile... bakımından geçersiz olduğu, 23.10.2012 tarihli kredi sözleşmesinde ise davacılar ... ile ...'in kefaletlerinin bulunmadığı, bu hali ile davalı bankanın genel kredi sözleşmelerinden kaynaklı birleşen dava davacılarından alacaklı olmadığının tespit edildiği, bu tespite göre bu kredilerin teminatı olarak verilen bonodan kaynaklı olarak da birleşen dosya davacılarının davalı bankaya borçlu olmadıkları anlaşılmakla;
 
@@ -79,6 +87,8 @@ Birleşen dosya davalısı banka vekilinin birleşen davaya yönelik ileri sür�
 HÜKÜM: Yukarıda açıklanan nedenlerle;1-Davalı / karşı davacı / birleşen dosya davacılar vekilinin asıl ve birleşen davaya yönelik istinaf başvurularının HMK'nın 353/1-b1 maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2025/720 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158230400)
 
 İcra Dairesi’nin ... sayılı dosyasında mübrez takip talebi incelendiğinde alacaklının talebinin;
 
@@ -94,6 +104,8 @@ tahsilde tekerrür olmamak, fazlaya ilişkin her türlü talep, takip ve dava ha
 HÜKÜM:Yukarıda açıklanan nedenlerle;1-Davalının istinaf başvurusunun KABULÜ ile;İstanbul Anadolu 11. Asliye Ticaret Mahkemesi'nin 13/05/2022 tarih ve 2019/790 Esas ve 2022/314 Karar sayılı kararının HMK'nın 353/1-a6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2025/679 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1140405400)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi 10/11/2021 tarih ve 2012/222 Esas- 2021/741 Karar sayılı kararında;"Davacıların dava dilekçesindeki dayanmış olduğu hangi vakıaların hangi deliller ile ispatlayacağı noktasında açık bir somutlaştırma olmadığı, davacıların açmış olduğu dava ile talep ettiği hukuki korumanın ne olduğu sonuç itibariyle açıklanmış olduğu halde davacıların maddi ve hukuki açıdan taleplerine dayanak olan hususlar ile ilgili belirsizlik görüldüğünden bu noktada açıklama yapılması için davacılara 20/06/2019 tarihinden itibaren ve tekrarlanan şekilde açıklama yapmaları amacı ile yeniden süre ve imkan tanınmıştır.Bu çerçevede 08/04/2021 tarihli duruşmada açıklayıcı beyan dilekçesi sunulmamış olsa dahi davacılar vekili "dava ve takibe konu senedin kambiyo senedi olmadığına ilişkin bir dava açtıklarını, davayı açan vekilin dava dilekçesinin net olmasa bile ıslah dilekçesi ile taleplerini açık açık belirttiğini, bu davanın konusunun icra takibine konu emre muarrer senet olmadığına ilişkin bulunduğunu, bu senedin kötü niyetle takibe konulduğunu, kötü niyet meselesi mahkemeler tarafından resen dikkate alınmak ve araştırılmak zorunda olduğunu, kötü niyet
 ile ilgili 14.
@@ -115,6 +127,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle;1-Davacıların istinaf başvurusunun 6
 
 ## İstanbul BAM 12. HD 2025/636 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1140355300)
+
 Dava, davacının aval verdiği bonoya dayalı olarak başlatılan ve kesinleşen kambiyo senedine dayalı takipte yapılan ödemenin istirdatı istemine ilişkindir.
 
 …
@@ -128,6 +142,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunu
 
 ## İstanbul BAM 14. HD 2025/357 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131975500)
+
 Noterliğinde 15.12.2017 tarihinde noter ihtarnamesinin düzenlendiği,ihtarnamede, şirkete kredilerin tahsis edildiği, 15.12.2017 tarihi itibari ile borç tutarının ayrı ayrı ne kadar olduğunun ve ayrıca teminat mektubu ile çek karnesinden kaynaklanan depo bedeli ile sorumluluk miktarlarının belirtilerek 24 saat içerisinde ödenmesinin talep edildiği, talep dilekçesinde; kredilerden ve Türk Lirası borçlardan kaynaklanan 769.525,77 TL'nin nakden, gayri nakdi kredilerden kaynaklanan 140.400,00 TL'nin depo edilmesi, Çek Kanununa tabi 17 adet iade edilmemiş karşılıksız çek sebebi ile 23.970,00 TL'nin nakden depo edilmesinin belirtildiği, aynı ihtarnamede ... ve ...'ın maliki bulunduğu taşınmazdan dolayı teminat olarak taşınmazın ipotek edildiğinden borçtan ayrıca sorumlu oldukları ve yine...'nun başka bir taşınmaz yönünden borca ilişkin verdiği ipotek nedeni ile sorumlu olduğu hususlarına yer verildiği, müteselsil kefillerin sorumlu olduğu kredilerin ayrı ayrı numaraları ile birlikte teminat mektup ve iade edilmeyen karşılıksız çıkan çeklerden ve müteselsilen sorumlu olduklarının belirtildiği, davacı banka tarafından davalı kefiller hakkında ... sayılı dosyasında 19.01.2018 tarihinde
 tahsilde tekerrür olmamak, fazlaya ilişkin haklar saklı kalmak kaydı ile banka tarafından kredi sözleşmelerine bağlı olarak şirket lehine tesis edilen kredilerden kaynaklanan 15.12.2017 tarihli ihtarnameye konu ticari kredilerden kaynaklanan toplan 655.696,84 TL asıl alacak ile ferileri olmak üzere 684.280,65 TL alacağın tahsili amacı ile ilamsız icra takibi başlattığı, takip talebinde yıllık %48 faiz oranında temerrüt faizi talep edildiği, davacı banka tarafından... sayılı dosyasında ise 29.01.2018 tarihinde bu kez dava dışı şirket ile birlikte davalılar..., ... ve dava dışı ... aleyhine ipoteğin paraya çevrilmesi yolu ile icra takibi başlattığı, takip talebinde tahsilde tekerrür olmamak kaydına yer verildiği, davalıların itirazı üzerine davacı vekili tarafından ... sayılı dosyasında davalı kefiller hakkında başlatılan ilamsız icra takibine itiraz üzerine İİK 67.maddesi gereğince bir yılık hak düşürücü süre içerisinde iş bu itirazın iptali davasını açılmış olduğu, dava dilekçesinde ... ödemesi ile ilgili herhangi bir açıklamaya yer verilmediği, yargılama aşamasında davalı borçlulardan ...'a gönderilen ödeme emrine yasal süresi içerisinde itiraz edilmemiş olduğunun icra müdürlüğü
 tarafından bildirildiği anlaşılmıştır.İlk derece mahkemesince deliller toplanmış ve 06.01.2018 tarihli bilirkişi raporu, 21.03.2019 tarihli ek bilirkişi raporu ile 05.07.2019 tarihli 2.ek bilirkişi raporu alınmıştır.
@@ -137,6 +153,8 @@ tarafından bildirildiği anlaşılmıştır.İlk derece mahkemesince deliller t
 KARAR:Yukarıda açıklanan gerekçelerle;1-HMK'nın 353/1.a.6 maddesi uyarınca, ilk derece mahkemesinin istinafa konu kararının kaldırılmasına …
 
 ## Ankara BAM 21. HD 2025/94 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1123637000)
 
 Davacı; kredi asıl borçlusu olan ... San. ve Tic. Ltd.
 
@@ -152,6 +170,8 @@ Ankara 7.İcra Müdürlüğü'nün 2019/7843 takip sayılı dosyasının incelen
 
 ## İstanbul BAM 13. HD 2024/2053 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1105309900)
+
 Bir kimse bir kredi borcuna kefil olduğu hâlde, gerçekte bir kredi tahsisinin söz konusu olmaması, kredi olarak zikredilen hususun aslında bir borca katılmadan ibaret bulunması hâlinde, kefil olunan belli ferdileştirilmiş borç tahakkuk etmemiş demektir (Reisoğlu, Seza: Türk Kefalet Hukuku, Ankara 2013, s:36 vd.). Taraflar arasındaki sözleşme içeriği gözetildiğinde davalı kefillerin gayri nakdi kredi niteliğindeki çek taahhüt bedelini depo etmeleri noktasında davalı kefiller aleyhine açık, belirli ve bağlayıcı bir düzenlemenin mevcut olmadığı anlaşılmakla gayrinakdi çek taahhüt bedeli yönünden davalı kefillerin herhangi bir sorumluluğunu bulunmadığı kabul edilmiş, bu yöne ilişkin davalı kefiller aleyhine açılmış olan talebin reddolunması gerekmiştir. Nitekim "Yargıtay uygulamasında da kefillerin gayri nakdi kredilerin depo olunmasından sorumlu tutulabilmesi için sözleşmede açık ve net bir şekilde düzenleme bulunması gerektiği benimsenmektedir." (Yargıtay 19. HD 2016/6902E. 2017/7727K.sayılı ilamı) O halde bu kalem yönünden kefiller aleyhine açılan dava reddolunmuştur.
 Bilindiği üzere İİK.m.67/f.2 hükmüne göre itirazın iptali davalarında davalı borçlunun itirazının haksızlığına karar verilmesi karşısında borçlunun; takibinde haksız ve kötü niyetli olması halinde ise alacaklı tazminata mahkum edilir. Bu nedenle talebe konu olan nakdi krediler yönünden davacının haklı davalıların ise haksız bulunduğu miktarlar dikkate alınarak hükmedilen toplam miktarın %20'sine isabet eden icra inkar tazminatının -diğer davalılar dikkate alındığında tahsilde tekerrür olmamak üzere- tahsili ile tek olarak davacıya verilmesine gerekmiştir. Yapılan açıklamalar karşısında davacının davalılardan ... ile davalı kefil ... yönünden açtığı davada -davalı kefil ... dikkate alındığında tahsilde tekerrür olmamak üzere-davacının davasının kısmen kabulüne, nakdi krediler bakımından; ticari nitelikli krediler bakımından; İstanbul ...İcra Müdürlüğü'nün ... E.sayılı takip dosyasına konu alacak miktarlarından 648.827,77-TL asıl alacak;
 
@@ -162,6 +182,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; Davacının istinaf başvurusunun KIS
 …
 
 ## İstanbul BAM 14. HD 2024/1564 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1088455300)
 
 San. ve Tic.Ltd.Şti.arasında imzalanan Genel Kredi Sözleşmesi ve çek taahhütnamesine istinaden, davacı banka nezdinde TL cinsi bir vadesiz ticari mevduat hesabı açıldığı ve bu hesap üzerinden dava dışı kredi lehtarı şirkete çek karnesi verilmiş olduğu, davacı bankanın depo isteyebileceği çek yaprakları ile davacı bankanın sunmuş olduğu “ Çek Statü raporlarına “ göre belirtilen çek yapraklarının bankaya halen ibraz edilmediği ya da iade edilmediği ve/veya karşılıksız işlemine tabi tutulup da yasal yükümlülük tutarları (garanti bedeli) talep edilmediği, bahse konu çek yapraklarının karışık ve düzensiz olarak dosyaya sunulduğu, bu nedenle seri noları bazında bir ayrıştırma yapılamadığı, güncel olarak bedeli depo edilebilecek çek bedeli toplamını 57.390,00 TL olduğu, davacı bankanın takip talebinde 81.510,00 TL depo talebinde bulunduğu, bu durumda 24.120,00 TL fazla talebin yerinde olmadığı, kefalet sözleşmesinin (1). maddesi:
 Genel Kredi Sözleşmesinin 6-7- sayfasında kefalet hükümlerinin düzenlendiği, “ Kefiller, kefaletin, müşterinin bankaya mevcut ve doğacak anapara ve akdi faizini, bilcümle işlemiş işleyecek temerrüt faizlerini, fonları, komisyonları, her türlü masrafları, vergi ve resimleri, dış işlemlerde kur artışı nedeniyle ortaya çıkacak ilave miktarları, kanuni takip giderlerini ve avukatlık ücretlerini, bu tutarları, müşterinin tabi olduğu usul ve esaslar dahilinde ödemeyi kabul ve taahhüt ederler." düzenlenmesinin mevcut olduğunu, kefalet sözleşmesinin (2.1) maddesi:” TBK'nun 582 m. Gereği müteselsil kefaletin, doğmuş ve doğacak tüm borçları kapsayacağı “; şeklinde bir düzenleme yapıldığı, kefalet sözleşmesinin yukarıda belirtilen (1) ve (2.1) m. altında kefilin sorumlu olabileceği nakdi kredilerin tanımı her ne kadar yapılmakta ise de, gayrinakdi çek bedeli kredisinin depo edilmesinden kefilin sorumlu olacağına dair açık bir düzenleme bulunmadığı, davacı/alacaklı banka ile dava dışı kredi lehtarı ...

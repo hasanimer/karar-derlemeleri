@@ -21,9 +21,13 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 13. D. 2025/492 E., 2025/1117 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206576500)
+
 2577 sayılı Kanun'un "İdari davalarda genel yetki" başlıklı 32. maddesinin birinci fıkrasında, "Göreve ilişkin hükümler saklı kalmak şartıyla, bu Kanun'da veya özel kanunlarda yetkili idare mahkemesinin gösterilmemiş olması hâlinde, yetkili idare mahkemesi, dava konusu olan idarî işlemi veya idarî sözleşmeyi yapan idarî merciin bulunduğu yerdeki idare mahkemesidir."; 34. maddesinin birinci fıkrasında, "İmar, kamulaştırma, yıkım, işgal, tahsis, ruhsat ve iskan gibi taşınmaz mallarla ilgili mevzuatın uygulanmasında veya bunlara bağlı her türlü haklara veya kamu mallarına ilişkin idarî davalarda yetkili mahkeme taşınmaz malların bulunduğu yer idare mahkemesidir." kuralına yer verilmiştir.
 
 ## Danıştay 13. D. 2024/2977 E., 2024/5413 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191973200)
 
 Davacının 1567 sayılı Türk Parasının Kıymetini Koruma Hakkında Kanun'un 3. maddesinin birinci fıkrası uyarınca toplamda 1.026.935,00-TL idari para cezasıyla cezalandırılmasına ilişkin Alanya Cumhuriyet Başsavcılığının ... tarih ve ... karar sayılı idari yaptırım kararının ve bu kararın kaldırılmasına yönelik olarak yapılan 12/09/2023 tarihli başvurunun zımnen reddine yönelik işlemin iptali istenilmiştir.
 
@@ -45,6 +49,8 @@ Davanın yukarıda özetlenen gerekçeyle görev yönünden reddine ilişkin İd
 
 ## Danıştay 8. D. 2021/2265 E., 2024/2610 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1072880700)
+
 …
 
 ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla; uyuşmazlığın davacı şirket adına kesilen 40.590,000 TL idari para cezası bakımından; anılan kurs için kurum açma izni başvurusu bulunmakla beraber kurum açılış işlemleri sonuçlanmadan ve işyeri açma ve çalıştırma ruhsatı bulunmadan yapılan denetimlerde izinsiz olarak faaliyette bulunulduğu sabit olduğu, dava konusu işlemin bu kısmında hukuka aykırılık görülmediği gerekçesiyle reddine; uyuşmazlığın anılan kursun kapatılması bakımından; 12/11/2018 tarihli başvuru üzerine taahhüdün yerine getirilmesi kaydıyla Kocaeli Valiliği'nin … tarih ve E… sayılı kararıyla verilen mühürleme işleminin durdurulmasına karar verildiği ve akabinde Milli Eğitim Bakanlığı'nın … tarih ve E… sayılı işlemiyle davacı şirket adına işyeri açma ve çalıştırma ruhsatının düzenlendiği, dava konusu işlemin bu kısmı açısından konusuz kalan davanın esası hakkında karar verilmesine yer olmadığına karar verilmiştir.
@@ -64,6 +70,8 @@ D.İş sayılı kararıyla görevsizlik yönünden reddedildiği, bu karara kar�
 … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … gün ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 8. D. 2020/7595 E., 2023/7826 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1045308700)
 
 Ankara ili, Gölbaşı ilçesi sınırları dahilinde S:… ruhsat sayılı maden sahası bulunan davacı tarafından, 2016 yılı için talep edilen 21.116,00 TL maden işletme ruhsat bedeli ve 21.116,00 TL idari para cezasına dair davalı idarenin … tarih ve … sayılı işleminin iptali istenilmiştir.
 
@@ -91,6 +99,8 @@ b) Dava konusu işlemin, 2016 yılı için talep edilen … TL maden işletme ru
 
 ## Danıştay 2. D. 2022/4652 E., 2023/1863 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/992444400)
+
 …
 
 … İdare Mahkemesinin Danıştay İkinci Dairesinin 09/09/2021 günlü, E:2021/297, K:2021/2494 sayılı bozma kararına uyulmak suretiyle verdiği temyize konu kararıyla; 2577 sayılı İdarî Yargılama Usulü Kanunu'nun 15. maddesinin 1. fıkrasının (a) bendi gereğince davanın görev yönünden reddine karar verilmiştir.
@@ -108,6 +118,8 @@ Uyuşmazlıkta; 5326 sayılı Kanun’un 16. maddesinde belirtilen idari yaptır
 2\. ... İdare Mahkemesince verilen … günlü, E:…, K:… sayılı kararın, 2577 sayılı İdari Yargılama Usulü Kanunu'nun temyize konu kararın verildiği tarih itibarıyla yürürlükte olan haliyle 49. maddesinin 1/c fıkrası uyarınca BOZULMASINA …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2022/679 E., 2023/1500 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/997426300)
 
 Davacının denetçi belgesinin iptal edilerek, üç yıl süreyle herhangi bir yapı denetim veya laboratuvar kuruluşunda idari veya teknik bir görev almaması ve başka bir yapı denetim veya laboratuvar kuruluşunun ortağı olmaması için Çevre ve Şehircilik Bakanlığınca kaydının tutulmasına dair … tarih ve … sayılı işlemin iptali istenilmiştir.
 
@@ -137,6 +149,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin İdare M
 
 ## Danıştay 8. D. 2018/2377 E., 2023/572 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/907684000)
+
 …
 
 ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararının hukuka aykırı olduğu öne sürülerek, 2577 sayılı Kanunun 49. maddesi uyarınca temyizen incelenerek bozulması istenilmektedir.
@@ -150,6 +164,8 @@ Olayda ... Köyü Muhtarlığı adına 11/07/2005 tarihli vergi/ceza tahakkuk ih
 Açıklanan nedenlerle; ... İdare Mahkemesinin temyize konu kararının bozulmasına …
 
 ## Danıştay 6. D. 2021/9480 E., 2021/12591 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/726086700)
 
 Temyize konu kararda; dava konusu işlemin iptali yolundaki İdare Mahkemesi kararının Danıştay Ondördüncü Dairesinin 16/04/2014 tarih ve E:2012/5443, K:2014/4766 sayılı kararıyla bozulması üzerine bozma kararına uyularak dava konusu işlemin iptali yolundaki İdare Mahkemesi kararının Danıştay Altıncı Dairesinin 03/03/2020 tarih ve E:2019/9363, K:2020/3001 sayılı kararıyla bozulması üzerine bozma kararına uyularak, 3194 sayılı Kanun'un 42. maddesi uyarınca idari para cezası verilebilmesi için, idarece düzenlenen yapı tatil tutanağının imara aykırılıkları somut ve ayrıntılı olarak belirtecek şekilde düzenlenmesi gerektiği, imar mevzuatına uygun olmayan aykırılıkların neler olduğunun açık ve net bir şekilde ortaya konulmadan idari para cezası verilemeyeceğinin kuşkusuz olduğu, dava konusu olayda, davalı idarece yapılan 1. ve 2. tespitte belirlenen imara aykırılıkların aynı olmadığı, farklılıklar arzettiği açık olup imara aykırılıkların neler olduğu ve buna paralel olarak fazladan yapılan inşaat alanının tereddüte yer bırakmayacak açıklık ve netlikte ortaya konulmadan para cezası verilmesi ve dayanak para cezasına istinaden düzenlenen dava konusu ödeme emri düzenlenmesi işleminde hukuka
 uyarlık bulunmadığı gerekçesiyle dava konusu ödeme emrinin iptaline karar verilmiştir.
@@ -175,6 +191,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize 
 
 ## Danıştay 2. D. 2021/15789 E., 2021/1390 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/669578000)
+
 İtirazda sebep gösterilmesi şarttır. Sebep gösterilmeyen itirazlar yapılmamış sayılır. Ticaret ve sanattan men kararıyla para cezasını vermediğinden dolayı hapse değiştirme hükmünün infazı itirazın neticesine kadar geri bırakılır.” hükmü yer almakta iken, maddenin 1. fıkrasının Anayasaya aykırılığı iddiasıyla Anayasa Mahkemesine itiraz yoluna başvurulmuş olup, Anayasa Mahkemesinin 22/12/2006 günlü, E:2001/26, K:2006/119 sayılı kararıyla, “… haklı nedenlerin ve kamu yararının bulunması halinde idari işlemlere yönelik itirazları inceleme görevi yasa koyucu tarafından adli yargıya bırakılabilir. Bu çerçevede, belediyelerce uygulanan kimi idari yaptırımlara karşı, belediye teşkilatının yaygınlığına paralel bir idari yargı teşkilatlanmasının söz konusu olmaması nedeniyle sulh ceza mahkemelerine başvuru olanağı tanımasının hak arama özgürlüğünü kolaylaştırıcı nitelikte olduğu, bu suretle kısa sürede sonuç alınmasını olanaklı kıldığı ve sayılan hususların sözü edilen itirazları inceleme görevinin adli yargıya bırakılmasının haklı nedenini oluşturduğu ….” gerekçesiyle dava reddedilmiştir.
 
 …
@@ -182,6 +200,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize 
 … İdare Mahkemesince verilen … günlü, E:…, K:… sayılı kararın davanın reddine ilişkin kısmının …
 
 ## Danıştay 2. D. 2021/820 E., 2021/827 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/669862800)
 
 Dava; … Caddesi, … Sokak, … - … adresinde bulunan ve davacıya ait olan çok katlı otoparkın, işyeri açma ve çalıştırma ruhsatı olmadan ticari faaliyet gösterdiği gerekçesiyle 143,00 TL idari para cezası ile cezalandırılmasına ve ruhsat alınması için 15 gün süre verilmesine, bu süre sonunda ruhsat almadan faaliyet gösterdiği takdirde mühürlenerek faaliyetten men edilmesine ilişkin ... günlü, ... sayılı işlemin iptali istemiyle açılmıştır.
 
@@ -203,6 +223,8 @@ Dava konusu otoparkın belediye bünyesinde kurulacak bir işletme ile işlettir
 
 ## Danıştay 6. D. 2020/3489 E., 2020/8385 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/630418100)
+
 Öte yandan; 2577 sayılı İdari Yargılama Usulü Kanununun "İdari davalarda genel yetki" başlıklı 32. maddesinde; "(1) Göreve ilişkin hükümler saklı kalmak şartıyla bu Kanunda veya özel kanunlarda yetkili idare mahkemesinin gösterilmemiş olması halinde, yetkili idare mahkemesi, dava konusu olan idari işlemi veya idari sözleşmeyi yapan idari merciin bulunduğu yerdeki idare mahkemesidir. (2) Bu Kanunun uygulanmasında yetki kamu düzenindendir." hükmüne; "Taşınmaz Mallara İlişkin Davalarda Yetki” başlıklı 34. maddesinde; "İmar, kamulaştırma, yıkım, işgal, tahsis, ruhsat ve iskan gibi taşınmaz mallarla ilgili mevzuatın uygulanmasında veya bunlara bağlı her türlü haklara veya kamu mallarına ilişkin idari davalarda yetkili idare mahkeme taşınmaz malların bulunduğu yer idare mahkemesidir." hükmüne yer verilmiştir. Aynı Kanunun 43/1-a maddesinde de; görevsizlik sebebiyle gönderilen dosyalarda Danıştayın, davayı görevi içinde görmezse dosyanın yetkili ve görevli mahkemeye gönderilmesine karar vereceği, aynı maddenin 3.fıkrasında ise bu kararların kesin olduğu, hüküm altına alınmıştır.
 
 Dosyanın incelenmesinden; … İli, …İlçesi, … Mahallesi, … ada, …parsel sayılı, mülkiyeti Hazineye ait taşınmazdaki yapı için 3194 sayılı İmar Kanununun Geçici 16. maddesi uyarınca yapı kayıt belgesi alındığından bahisle, aynı Kanun hükmü uyarınca taşınmazın tarafına satılması istemiyle davacı tarafından yapılan başvurunun reddine ilişkin İstanbul Valiliği Çevre ve Şehircilik İl Müdürlüğü Anadolu Yakası Milli Emlak Dairesi Başkanlığının … tarih ve … sayılı işlemi ile bu işlemin dayanağı olarak gösterilen, söz konusu taşınmazın bulunduğu alanın tabiat parkı olarak ayrılmasına ve ilanına ilişkin Orman Bakanlığının … tarih ve … sayılı işleminin iptali istemi ile bakılmakta olan davanın açıldığı anlaşılmaktadır.
@@ -221,6 +243,8 @@ Açıklanan nedenlerle, Danıştay Başsavcılığı tarafından yapılan kanun 
 
 ## Danıştay 14. D. 2011/6523 E., 2012/383 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/45387400)
+
 Danıştay Altıncı Dairesinin verilen 20.04.2010 günlü, E:2008/11269, K:2010/3998 sayılı kararının, dilekçede belirtilen nedenlerle düzeltilmesi istenilmektedir.
 
 …
@@ -237,6 +261,8 @@ Açıklanan nedenlerle, … İdare Mahkemesinin … günlü, E:.., K:… sayıl�
 
 ## Danıştay 14. D. 2011/10527 E., 2011/312 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/45479900)
+
 …
 
 … İdare Mahkemesinin … günlü, E:…, K:… sayılı kararının, usul ve yasaya aykırı olduğu ileri sürülerek bozulması istenilmektedir.
@@ -250,6 +276,8 @@ Açıklanan nedenlerle, … İdare Mahkemesinin … günlü, E:.., K:… sayıl�
 Açıklanan nedenlerle, … İdare Mahkemesinin … günlü, E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2002/5869 E., 2003/3727 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18238700)
 
 …
 

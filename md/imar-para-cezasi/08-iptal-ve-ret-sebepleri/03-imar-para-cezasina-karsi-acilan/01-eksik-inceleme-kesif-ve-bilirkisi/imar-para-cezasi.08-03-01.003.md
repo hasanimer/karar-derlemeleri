@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2021/7572 E., 2023/3004 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/987018800)
+
 …
 
 ... İdare Mahkemesince verilen … tarih ve E:..., K:… sayılı kararda; dosyada mevcut bilgi ve belgeler ile içeriği bilirkişi raporunun birlikte değerlendirilmesinden, yapılan imalatların otopark yeri (9.50x73.00=693.99 m2) ve teras çatı (1.300.40 m2) dava konusu imalatların, ruhsata tabi olduğu ve verilen süre içinde giderilmediği anlaşıldığından, yıkıma yönelik tesis edilen dava konusu işlemde hukuka ve mevzuata aykırılık bulunmadığı, davacı adına 322.875.53 TL imar para cezası verilmesine ilişkin kısmı incelendiğinde; dava konusu parselin "Kamu Alanı" dışında olduğu ve davalı idarenin, yapılan tadilatlardan dolayı çevre ve görüntü kirliliğine sebebiyet verdiğine dair herhangi bir açıklamada bulunmadığı ve belirtilen artışın uygulanamayacağı görüldüğünden, 3194 sayılı Kanunun 42. maddesinin 2. fıkrasındaki arttırım nedenleri uygulanmak suretiyle toplam imar para cezasının 322.875.53-TL olarak uygulanmasında hukuka uyarlık bulunmadığı sonucuna varılmıştır.
@@ -45,6 +47,8 @@ Yukarıda özetlenen gerekçeyle dava konusu işlemin kısmen iptaline …
 
 ## Danıştay 6. D. 2021/1726 E., 2023/2803 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/987192200)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; aykırılıktan etkilenen alanın 1566m² ve yapı grubu sınıfının IV/A olduğu belirtilerek temel para cezasına ilişkin hesaplama yapıldığı, yapı tatil zaptında tespiti yapılan 25 m² ebatlarındaki prefabrik malzemeden yapılmış ofis binasının ana yapının fonksiyon ve niteliklerine uygun olarak ana yapı ile bağlantılı olmadığı, dolayısıyla kendi yapı grubu ve sınıfı üzerinden para cezası hesaplanması gerektiği, dosya içeriğinde bulunan resimlerden söz konusu yapının yapı gurubu ve sınıfının da I/A olduğu anlaşıldığından, söz konusu farklılığın temel cezayı etkileyen nitelikte olduğu dikkate alındığında, hatalı yapı sınıf ve grubu üzerinden para cezası verilmesine ilişkin dava konusu encümen kararında hukuka uyarlık bulunmadığı, öte yandan, davalı idarece ara kararına verilen cevapta dava konusu para cezasının indirimli şekilde 29.08.2019 tarihinde 150.707,32-TL olarak davacı tarafından ödendiğinin belirtildiği görüldüğünden, 150.707,32-TL'nin davacıya ödenmesi gerektiği sonucuna varılmıştır.
@@ -62,6 +66,8 @@ Bu durumda, 3194 sayılı İmar Kanununun 42/2. maddesinin (a) bendi uyarınca t
 Yukarıda özetlenen gerekçeyle dava konusu işlemin iptaline …
 
 ## Danıştay 6. D. 2022/1590 E., 2023/1858 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/991101200)
 
 …
 
@@ -82,6 +88,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2021/7499 E., 2022/12195 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/888849900)
+
 …
 
 …İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararda; Çevre Kanununa Göre Verilecek İdarî Para Cezalarında İhlalin Tespiti ve Ceza Verilmesi İle Tahsili Hakkında Yönetmelik'in yapılan ihlallerin tespiti ile denetim ve tespit tutanaklarının düzenlenmesine ilişkin maddeleri uyarınca kanuna aykırı olarak malzeme alınması şeklinde ortaya çıkan ihlalin, denetim görevlilerince denetim mahallinde yapılacak ayrıntılı tespitlerle gerektiğinde arazi üzerinde teknik ve bilimsel ölçüler kullanılmak suretiyle somut bir şekilde ortaya konması zorunlu iken, kimler tarafından ve ne miktarda malzeme alındığının ayrıntılı ve teknik verilere dayalı olarak açıkça ortaya konulmadan verilen idari para cezasında hukuka uyarlık bulunmadığı sonucuna varılmıştır.
@@ -99,6 +107,8 @@ Niteliği belirtilen bu eylem neticesinde verilen para cezasının miktarının 
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi … İdari Dava Dairesinin … tarih ve E:…
 
 ## Danıştay 6. D. 2021/5046 E., 2022/11704 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/882105900)
 
 …
 
@@ -118,6 +128,8 @@ kararına karşı yapılan istinaf başvurusunun reddine dair temyize konu Bölg
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi … İdari Dava Dairesince verilen … tarih ve E:…
 
 ## Danıştay 6. D. 2021/5727 E., 2022/11541 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/878183800)
 
 …
 
@@ -139,6 +151,8 @@ Dava konusu işlemlerin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahke
 
 ## Danıştay 6. D. 2019/11775 E., 2022/4082 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/773690000)
+
 …
 
 …. İdare Mahkemesince verilen …. tarih ve E:…, K:…, sayılı kararda; dava konusu işlemde hukuka aykırılık bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
@@ -156,6 +170,8 @@ Bu durumda; davaya konu yapıların 3194 sayılı İmar Kanununun 27. maddesi ka
 Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kısmen kabulü, kısmen reddi ile anılan kararının kaldırılarak yukarıda özetlenen gerekçeyle dava konusu işlemin iptali yolundaki temyize konu … Bölge İdare Mahkemesi …. İdari Dava Dairesinin … tarih ve E:…., K:.. sayılı kararının BOZULMASINA …
 
 ## Danıştay 13. D. 2022/12 E., 2022/3638 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/850519200)
 
 …
 
@@ -183,6 +199,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin İdare Mahkemesi kara
 
 ## Danıştay 6. D. 2020/5783 E., 2022/2351 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/764780500)
+
 Davanın incelenmeksizin reddi yolundaki İdare Mahkemesi kararının Danıştay Ondördüncü Dairesinin 14/10/2014 tarih ve E:2013/3525, K:2014/8232 sayılı kararıyla bozulması üzerine, bozma kararına uyularak davanın reddi yolundaki İdare Mahkemesi kararının Danıştay Altıncı Dairesinin 24/04/2019 tarih ve E:2019/4016, K:2019/3036 sayılı kararıyla bozulması üzerine, bozma kararına uyularak verilen temyize konu İdare Mahkemesi kararında, Ankara İli, Çankaya İlçesi, …
 Köyü, … ada, … parsel nolu, 12,642,00 m2 yüzölçümlü imar parseli üzerinde 17 adet villa yapılmak üzere 21/05/1998 tarihinde yapı ruhsatı alındığı, yapı ruhsatı uyarınca 17 adet villanın temelinin atıldığı, daha sonra bu temellerden birinin bitirilerek iskan ruhsatının alındığı, 16 villanın ise temelinin olduğu gibi kaldığı, … ada, … parsel numaralı taşınmaz üzerine villa yapmaktan vazgeçilip Yenimahalle Belediye Başkanlığına başvurularak, çok katlı imar değişikliği yapılmasının istenildiği, Yenimahalle Belediye Başkanlığınca … numaralı parselden 1.640,00 m2 alanın "yeşil alan" olarak kamuya terk edilmesi halinde talebin uygun görüleceğinin belirtildiği, davacı tarafından bu durumun kabul edilmesi üzerine, … ada, … parsel numaralı 11.002,00 m2 yüzölçümlü imar tapusunun davacıya verildiği, yeşil alan olarak terk edilen 1.640,00 m2 üzerinde ise iskanı alınmış olan dava konusu edilen villanın bulunduğu; dava konusu tutanakta belirtilen yapıların yukarıda yer alan Kanun hükümlerine göre ruhsatsız yapılabilecek basit tamir ve tadil niteliğinde olmayıp, ruhsat alınarak inşa edilmesi zorunlu, diğer bir deyişle ruhsata tabi esaslı tamir ve tadilat niteliğinde yapı olduğu; davacı tarafından,
 mülkiyeti kendine ait olduğu dönemde ruhsat alınarak yapılması nedeniyle dava konusu edilen yapının (villa) kamuya terk edilen alan içerisinde kaldığından enkaz bedeli ödenmeden kaldırılamayacağı ileri sürülmekte ise de; davacı tarafından tespite konu yapıların bulunduğu alanın çok katlı imar değişikliği karşılığında yeşil alana bırakılmasını kabul ettiği ve buna istinaden de … ada, … parsel nolu 11.002,00 m2 yüzölçümlü imar tapusunun davacıya verildiği ve davacının yapıların bulunduğu alana ilişkin bir tasarruf hakkının kalmadığı görüldüğünden, söz konusu alana yönelik tesis edilen dava konusu işlemde hukuka aykırılık bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
@@ -205,6 +223,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin temyize konu …. İd
 
 ## Danıştay 6. D. 2021/925 E., 2021/13814 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/732783900)
+
 …
 
 .... İdare Mahkemesince verilen ...tarih ve E:..., K:...sayılı kararda; ....İdare Mahkemesi'nin E:...dosyasında yaptırılan keşif ve bilirkişi incelemesi sonucu düzenlenen bilirkişi raporu esas alınarak uyuşmazlık konusu yapının eski haline getirilmesine ilişkin ...tarih ve ...sayılı encümen kararı kısmı yönünden davanın reddine, dava konusu para cezasına ilişkin ...gün ve ...sayılı encümen kararının 86.855,16-TL'lik kısmının iptaline; 926.455,86-TL'lik kısmı bakımından ise davanın reddine karar verilmiştir.
@@ -222,6 +242,8 @@ Bu durumda; bahsi geçen kira sözleşmeleri getirtilerek, para cezası yönünd
 Davanın yukarıda özetlenen gerekçeyle kısmen reddine, kısmen iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ...Bölge İdare Mahkemesi .... İdari Dava Dairesinin ...tarih ve E:...
 
 ## Danıştay 6. D. 2019/10387 E., 2020/12696 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/637618800)
 
 Davanın süre aşımı nedeniyle reddi yolunda verilen … İdare Mahkemesinin … günlü, E:…, K:… sayılı kararının Danıştay Ondördüncü Dairesinin 26/05/2016 günlü, E:2014/9851, K:2016/4463 sayılı kararı ile bozulması üzerine, bozma kararı uyularak, encümen kararının usul ve hukuka uygun bulunduğu gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -242,6 +264,8 @@ yağmurdan korunmak amacıyla, basit tadilat ve tamirat niteliğinde, ruhsat ger
 Yukarıda özetlenen gerekçeyle davanın reddine ilişkin temyize konu … İdare Mahkemesinin … tarih ve E:…
 
 ## Danıştay 6. D. 2019/5601 E., 2020/10643 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/632389700)
 
 Temyize konu kararda, davacı tarafından, 28/04/2016 tarihinde yapılan duruşmada dava dosyasına eklenen Maliye ve Gümrük Bakanlığı Takdir Komisyonu'nun ... tarih ve ... sayılı kararında, uyuşmazlık konusu yapının 1982 yılında inşa edildiği hususunun tespit edildiği, 14/11/1975 tarihli, 15142 sayılı Resmi Gazete'de yayımlanan (6785/1605 sayılı) "İmar Kanununun Ek 7 ve 8 inci Maddelerine İlişkin Yönetmelik"in 1.03 üncü maddesi kapsamında kalan, ancak kıyı içermeyen köy ve mezraların yerleşik alanlarında yapılmış yapıların imar mevzuatına uygun inşa edilmiş yapılar olarak kabul edileceği düzenlemesi uyarınca, 1982'de inşa edildiği tespit edilen dava konusu yapının imar mevzuatına uygun inşa edilerek kullanma izni almış yapı kapsamında olduğu, bu bağlamda, dava konusu yıkım ve para cezası verilmesine yönelik encümen kararında hukuka uyarlık bulunmadığı sonucuna varılmıştır.
 

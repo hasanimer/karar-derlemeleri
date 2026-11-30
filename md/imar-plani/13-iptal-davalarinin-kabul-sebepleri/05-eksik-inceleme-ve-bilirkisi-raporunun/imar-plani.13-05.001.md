@@ -67,6 +67,8 @@ Yukarıda özetlenen gerekçeyle imar planları yönünden davanın reddine …
 
 ## Danıştay 6. D. 2023/9144 E., 2025/5258 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202402900)
+
 …
 
 ...
@@ -87,6 +89,8 @@ Davanın reddi yolundaki Mahkeme kararına yönelik olarak yapılan istinaf baş
 
 ## Danıştay 6. D. 2021/8243 E., 2025/5257 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202684400)
+
 Temyize konu kararın usul ve hukuka aykırı olduğu iddiasıyla bozulması gerektiği ileri sürülmektedir.
 
 …
@@ -98,6 +102,8 @@ Bu itibarla, eksik incelemeye dayalı olarak, dava konusu nazım imar planında,
 Dava konusu nazım imar planında, davacılara ait taşınmazın "dere koruma bandı alanı" ve "kıyı boyunca yer alan yeşil alan" belirlenmesine ilişkin kısmı yönünden davanın reddine …
 
 ## Danıştay 6. D. 2025/2866 E., 2025/4938 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188900400)
 
 Temyize konu kararın usul ve hukuka aykırı olduğu iddiasıyla bozulması gerektiği ileri sürülmektedir.
 
@@ -112,6 +118,8 @@ bozulmuştur.
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2023/308 E., 2025/4760 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194848900)
 
 …
 
@@ -133,6 +141,8 @@ Mahkeme kararına yönelik olarak yapılan davacının istinaf başvurusunun kab
 
 ## Danıştay 6. D. 2025/548 E., 2025/4601 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189065900)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda;
@@ -152,6 +162,8 @@ Davanın reddi yolundaki Mahkeme kararına yönelik olarak yapılan istinaf baş
 
 ## Danıştay 6. D. 2021/9567 E., 2025/4594 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202759200)
+
 …
 
 ... İdare Mahkemesince verilen... tarih ve E:..., K:...sayılı kararda; dava dosyasında yer alan bilgi ve belgeler ile bilirkişi raporunun birlikte değerlendirilmesinden; dava konusu alanda yapılan parselasyon işleminde DOP oranının mevzuata uygun olarak belirlendiği, düzenleme sınırının imar mevzuatı çerçevesinde doğru bir şekilde geçirildiği, uygulama sonucunda davacılara taşınmazlarının bulunduğu bölgeden en yakın parselin verilmediği, ancak bu durumun kentsel dönüşüm alanı ilan edilen bölgede 5393 sayılı Belediye Kanununun 73. maddesinde anlaşma sağlanamayan maliklere ayrı ada ve parselden yer verilmesine olanak sağlayan düzenlemeden kaynaklandığı, anlaşma sağlanamayan maliklerin uygulama sahasının orta kısmında ayrı bir ada ve parselde toplandığı, yapılan dağıtımın Belediye Kanununun 73. maddesine uygun olduğu, dava konusu 1/1000 ölçekli uygulama imar planının da şehircilik ilkelerine, planlama esaslarına, bölge ihtiyaçlarına ve kamu yararına uygun olduğu sonucuna varıldığından, dava konusu işlemlerde yasaya ve hukuka aykırılık bulunmadığı sonucuna varılmıştır.
@@ -169,6 +181,8 @@ Uygulama imar planına ilişkin olarak ise, Mahkeme tarafından, dava konusu kad
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi... İdari Dava Dairesinin ... tarih ve E:..., K:...sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2022/2135 E., 2025/4264 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188162100)
 
 Danıştay Altıncı Dairesinin 06/06/2017 tarih ve E:2014/5361, K:2017/4559 sayılı bozma kararına uyularak ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; dava dosyasındaki bilgi ve belgeler ile yerinde yaptırılan keşif ve bilirkişi incelemesi sonucunda düzenlenen bilirkişi raporunun birlikte değerlendirilmesinden, davanın Antalya ili, Kaş ilçesi, ...
 Mahallesi sınırları içerisinde bulunan ve davacının da hissesi bulunan 17.250,00 m2 parselin üç ayrı parsele bölünerek ifrazı için yapılan başvurunun reddine ilişkin Yeşilköy Belediye Başkanlığı’nın ... tarihli ve ... sayılı yazısıyla bildirilen ... tarihli ve ... sayılı Yeşilköy (Kaş) Belediye Encümeni kararı ile bu kararın dayanağı olan 1/1000 ölçekli uygulama imar planı notunun 4.15. sayılı maddesinde yer alan “bu alanlarda minimum parsel büyüklüğü 10.000 metrekaredir” hükmü yönünden; dava konusu işleme dayanak olan 1/1000 ölçekli uygulama imar planının bakılmakta olan dava devam ederken 2017 yılında yürürlükten kaldırılmasına ve yeni bir imar planı tesis edilmesine karşın "bu alanlarda minimum parsel büyüklüğü 10.000 metrekaredir" hükmünün yeni planda da geçerliliğini koruduğu, dolayısıyla Mahkemesince 2017 yılında yapılan 1/1000 ölçekli uygulama imar planının hukuka uygunluğunun incelenmesi gerektiği sonucuna varılarak, dosyadaki bilgi ve belgeler ile yukarıda belirtilen bilirkişi raporunun incelenmesinden ifraz sonrası oluşacak parsel büyüklüğünün 10.000 m2'nin altında olmasının toprağın verimliliğini etkilemeyeceği, getirilen bu hükmün 5403 sayılı Kanun ile çevre ve
@@ -203,6 +217,8 @@ Temyize konu kararın usul ve hukuka aykırı olduğu iddiasıyla bozulması ger
 
 ## Danıştay 6. D. 2022/7053 E., 2025/3788 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191449800)
+
 (Kapatılan) ... İdare Mahkemesince verilen ... tarih ve E:..., K:... kararda; İmar Kanunu'nun 8. maddesinin e fıkrası ve Mekansal Planlar Yapım Yönetmeliğinin 8. maddesi uyarınca planların hazırlanması safhasında istenilmesi gereken ve planlama çalışmalarına altlık teşkil edecek olan bilgi ve görüşün planlar onaylandıktan sonra istenildiği; yine Yönetmeliğin 26. maddesinin 3. fıkrasının (a) bendi kapsamında, dava konusu taşınmazın bulunduğu alanda tesisi gerçekleştirecek olan ilgi yatırımcı Bakanlık veya kuruluşun görüşünün alınmadığı anlaşıldığından planların hazırlanması safhasında istenilmesi gereken ve planlama çalışmalarına altlık teşkil edecek olan bilgi ve görüş temin edilmeksizin, yine dava konusu taşınmazın sağlık tesisi alanı olan fonksiyonun park alanı olarak değiştirilmesi hususunda Sağlık Bakanlığından/İl Sağlık Müdürlüğünden görüş alınmaksızın tesis edilen dava konusu işlemde hukuka uygunluk bulunmadığı sonucuna varılmıştır.
 
 …
@@ -218,6 +234,8 @@ Bu itibarla, eksik incelemeye dayalı olarak ve dava konusu planlar plan değiş
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin... tarih ve E:...
 
 ## Danıştay 6. D. 2021/10750 E., 2025/3527 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188041700)
 
 …
 
@@ -240,6 +258,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin İdare Mahkemesi kara
 …
 
 ## Danıştay 6. D. 2022/9380 E., 2025/3382 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183706800)
 
 …
 

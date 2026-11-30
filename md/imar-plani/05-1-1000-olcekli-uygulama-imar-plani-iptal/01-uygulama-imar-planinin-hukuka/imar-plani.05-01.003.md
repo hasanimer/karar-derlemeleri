@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2020/3113 E., 2024/1210 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1052832500)
+
 Seyhan İlçe Belediye Başkanlığı tarafından, Seyhan Belediye Meclisinin … tarih ve … sayılı kararıyla kabul edilen 1/1000 ölçekli uygulama imar planının 20 metre ve üstü yol cepheleri için minimum parsel çekme mesafesinin 7 metre olarak belirlenmesine ilişkin plan notunun, minimum parsel çekme mesafesinin 10 metre olarak değiştirilmek suretiyle tadilen onanmasına ilişkin Adana Büyükşehir Belediyesi Meclisinin … tarih ve … sayılı işlemi ile 10 metre çekme mesafesine yönelik plan askı süresi içerisinde yapılan itirazların kabulü ile çekme mesafesinin 5 metre olarak belirlenmesine ilişkin Seyhan Belediye Meclisinin … tarih ve … sayılı kararının çekme mesafelerinin tekrar 10 metre olarak değiştirilmek suretiyle tadilen onanmasına ilişkin Adana Büyükşehir Belediyesi Meclisinin … tarih ve … sayılı kararının iptali istenilmiştir.
 
 …
@@ -43,6 +45,8 @@ Bu doğrultuda, dava konusu uygulama imar planıyla getirilmek istenilen minimum
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…
 
 ## Danıştay 6. D. 2023/7461 E., 2024/623 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1052572000)
 
 Kocaeli ili, Dilovası ilçesi, …Mahallesi, …ada, …parsel, …ada, …, …ve …parsel, …ada, …parsel, …ada, …parsel, …ada, …ve …parsel, …ada, …parsel, …ada, …parsel, …pafta, …parsel ile …parsel sayılı taşınmazları kapsayan alanda Dilovası Belediye Meclisi'nin …
 
@@ -74,6 +78,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize 
 
 ## Danıştay 6. D. 2020/11325 E., 2023/10212 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047526600)
+
 Mersin İli, Toroslar İlçesi, … Köyü, … ada, … parsel sayılı taşınmazın üzerinde bulunan kısıtlılığın kaldırılması istemiyle 03.04.2014 tarihinde yapılan başvurunun zımnen reddine ilişkin işlemin iptali istemiyle açılmıştır.
 
 …
@@ -94,6 +100,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin …
 
 ## Danıştay 6. D. 2021/3500 E., 2023/8013 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043566600)
+
 Plan kararlarının oluşumunda güncel kurum görüşlerinin alınmadığı, planlara altlık teşkil edecek yeterli verilerin ve bilgilerin toplanmadığı, analiz çalışmasının yapılmadığı, planların bölgeye ilave nüfus getirdiğinden sosyal donatı alanlarında ilave yüke sebep olduğu, ilçenin onaylı plan ana kararları, sürekliliği ve bütünlüğü ile uyuşmadığı, parsel bazında nüfus yoğunluğu getirdiği, rant amaçlı bir noktasal düzenleme ile kentin belirli bir bölümüne nüfus yüklemesi yapıldığı ileri sürülmüştür.
 
 …
@@ -105,6 +113,8 @@ Bu durumda, … parsel sayılı taşınmaza yönelik olarak 18.04.2019 tarihli, 
 1\. 2577 sayılı İdari Yargılama Usulü Kanununun "İvedi yargılama usulü" başlıklı 20/A maddesi kapsamında kalan DAVANIN REDDİNE …
 
 ## Danıştay 6. D. 2020/2018 E., 2023/7540 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1028470900)
 
 Düzce ili, Merkez, … Mahallesi, … mevkii, … ada, … parsel (eski … parsel) sayılı taşınmazın bulunduğu alanda … tarihli, … sayılı belediye meclisi kararı ile kabul edilen 1/1000 ölçekli revizyon uygulama imar planının ve … tarihli, … sayılı belediye encümeni kararı ile kabul edilen parselasyon işleminin iptali istenilmiştir.
 
@@ -127,6 +137,8 @@ Dava konusu imar planı ile uyuşmazlık konusu parselin güneyinde bulunan ve h
 Dava konusu işlemlerin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…
 
 ## Danıştay 6. D. 2020/556 E., 2023/4779 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/993094900)
 
 …
 
@@ -153,6 +165,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2021/10836 E., 2023/4704 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/993580500)
+
 …
 
 … İli, … İlçesi, … Mahallesi, … pafta, … ada, … parsel sayılı taşınmaza ilişkin 04.10.2012 tarihinde onaylanan ... İlçesi ... Kentsel Tarihi, Kentsel Arkeolojik, 1. Derece Arkeolojik Sit Alanı 1/1000 ölçekli Koruma Amaçlı Uygulama İmar Planının iptali istenilmiştir.
@@ -175,6 +189,8 @@ Mahkeme kararına yönelik olarak yapılan istinaf talebinin kabulü ile, ... İ
 
 ## Danıştay 6. D. 2019/18255 E., 2023/4035 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/990471100)
+
 Bursa ili, Gemlik ilçesi, …Mahallesi, …ada, … sayılı; …ada, … sayılı; … ada, … sayılı; … ada, … sayılı; parsellerin bulunduğu alanda yol genişletme amaçlı olarak hazırlanan ve Gemlik Belediye Meclisinin … tarihli ve … sayılı kararı ile uygun bulunarak Bursa Büyükşehir Belediye Meclisinin … tarihli ve …sayılı kararı ile onaylanan 1/1000 ölçekli uygulama imar planı değişikliğinin iptali istenilmiştir.
 
 …
@@ -195,6 +211,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2022/4721 E., 2023/3336 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/994157600)
+
 Mülkiyet hakkının ihlal edildiği, olağanüstü durumların ve amaçlanan kamu yararının somut olarak ortaya konulmadığı, davaya konu taşınmazın kamulaştırılmasında kamu yararının bulunmadığı, somut olayda gerek kamu yararının, gerekse aceleliği gerektiren sebeplerin ortaya konulmadığı ileri sürülmektedir.
 
 …
@@ -206,6 +224,8 @@ Bu durumda; yukarıda yer verilen 3194 sayılı İmar Kanununun 3. maddesi uyar�
 Dava konusu işlemin uyuşmazlığa konu parsele ilişkin kısmının İPTALİNE …
 
 ## Danıştay 6. D. 2020/2998 E., 2023/2777 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/987419800)
 
 Bursa ili, Mudanya ilçesi, … Köyü, … ada, …parsel sayılı taşınmazı kapsayan alanda Mudanya Belediye Meclisinin … tarih ve … sayılı kararı kabul edilen ve Bursa Büyükşehir Belediye Meclisinin … tarih ve … sayılı kararı ile onaylanan 1/1000 ölçekli Çağrışan-Göynüklü Revizyon İmar Planı ile bu plan doğrultusunda Mudanya Belediye Encümeninin … tarih ve … sayılı kararı kabul edilen ve Bursa Büyükşehir Belediye Encümeninin … tarih ve … sayılı kararı ile onaylanan parselasyon işleminin iptali istemiyle açılmıştır.
 
@@ -226,6 +246,8 @@ Bu doğrultuda, dava konusu parselasyon işleminin dayanağı olan 1/1000 ölçe
 Dava konusu parselasyon işleminin yukarıda özetlenen gerekçeyle iptaline …
 
 ## Danıştay 6. D. 2019/14172 E., 2023/1678 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985329300)
 
 Adana İli, Yüreğir İlçesi, … Mahallesi, … ada, … parsel sayılı hazineye ait taşınmazın da bulunduğu alana yönelik hazırlanan Yüreğir Belediye Meclisinin … tarih ve … sayılı kararı ve Adana Büyükşehir Belediye Meclisinin … tarih ve … sayılı kararıyla onaylanan 1/1000 ölçekli uygulama imar planı değişikliğinin iptali istenilmiştir.
 
@@ -248,6 +270,8 @@ Bu durumda, planların kademeli birlikteliği ilkesi göz ardı edilerek nazım 
 Mahkeme kararına yönelik yapılan istinaf başvurusunun kabulü ile anılan kararının kaldırılarak yukarıda özetlenen gerekçeyle davanın reddi yolundaki temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2021/3238 E., 2023/1612 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/986698400)
 
 Kıyı Kanununun Geçici maddesinde 17.04.1990 tarihinin baz alındığı, dava konusu Yönetmelik maddesinde 11.07.1992 tarihinin baz alınmasının Kanun'a açık aykırılık oluşturduğu, Kanun'da kısmen yapılaşma kavramının detaylarının belirtilmediği, ilgili Yönetmelikte kısmı yapılaşma kavramının çok geniş yorumlandığı, bu durumun Anayasanın kıyıların korunmasına yönelik hüküm ve amaçlarına aykırı durum oluşturduğu, Kıyı Kanunu Geçici maddesinin kanun tasarısında bulunmadığı, daha sonradan Kanuna eklendiği, Geçici madde ile kıyılarda yapılaşmanın önünün açıldığı, dava konusu Yönetmelik maddesinin dayanağı olan Kıyı Kanununun Geçici maddesinin Anayasa aykırı olduğu ileri sürülmektedir.
 

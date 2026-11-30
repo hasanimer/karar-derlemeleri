@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2021/7392 E., 2025/3111 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183657100)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; Mersin İli, Mezitli İlçesi, ...
@@ -45,6 +47,8 @@ Davalı idarenin temyiz isteminin reddine, temyize konu kararın ..., ... ve ...
 
 ## Danıştay İdare Dava Daireleri Kurulu 2025/1806 E., 2025/2970 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203144200)
+
 Davacı tarafından, dosya kapsamında yer alan bilirkişi raporunun dikkate alınmadığı, oysa dava konusu değişikliğin imar mevzuatına aykırı olduğu gibi tarım alanlarının kaybına da neden olacağı, alanda ilave kentsel alanına ihtiyaç bulunmadığı, parçacıl nitelikte değişiklik yapılmasının kamu yararına da aykırı olduğu ileri sürülmektedir.
 
 …
@@ -56,6 +60,8 @@ Davacı tarafından, dosya kapsamında yer alan bilirkişi raporunun dikkate al�
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Danıştay Altıncı Dairesinin temyize konu 19/03/2025 tarih ve E:2020/11356, K:2025/1529 sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2022/1437 E., 2025/2845 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183311700)
 
 …
 
@@ -71,6 +77,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2022/8328 E., 2025/2247 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163016900)
+
 Dosyanın incelenmesinden, mülkiyeti Hazineye ait, kamunun kullanımına tahsis edilerek "üniversite eğitim ve dinlenme alanı" olarak ayrılan ve üzerinde Dokuz Eylül Üniversitesi Öğrenci Eğitim ve Dinlenme Tesisleri bulunan, tapu kaydında tarla niteliğinde ve 17.677,52 metrekare büyüklüğündeki, İzmir ili, Seferihisar ilçesi, ...
 Mahallesi, ... ada, ... sayılı parselin 09/07/2021 tarihli ve 4264 sayılı Cumhurbaşkanlığı kararı ile özelleştirme kapsam ve programına alındığı,1/100.000 ölçekli İzmir-Manisa Çevre Düzeni Planında “tercihli kullanım alanı”, 1/25.000 ölçekli İzmir-Seferihisar-Doğanbey Termal Turizm Merkezi Nazım İmar Planı’nda “düşük yoğunluklu konut alanı” olarak planlanan uyuşmazlık konusu ... ada, ... sayılı parselin, Kültür ve Turizm Bakanlığı Yatırım ve İşletmeler Genel Müdürlüğü Plan İnceleme ve Değerlendirme Kurulu'nun ... tarih ve ... sayılı kararı doğrultusunda, 2634 sayılı Turizmi Teşvik Kanunu'nun 7.maddesi uyarınca Kültür ve Turizm Bakanlığı'nca 30/05/2016 tarihinde onaylanan İzmir - Seferihisar - Doğanbey Termal Turizm Merkezi Tevsii - Seferihisar Kesimi 1/5000 ölçekli Nazım İmar Planı Değişikliği kapsamında, "üniversite eğitim ve dinlenme alanı" olarak ve Bakanlıkça 30/05/2016 tarihinde onaylanan İzmir-Seferihisar-Doğanbey Termal Turizm Merkezi Tevsii - Seferihisar Kesimi 1/1000 ölçekli Uygulama İmar Planı Değişikliği 2.
 Bölge kapsamında kuzey ve güneyden 10 m, doğu ve batıdan 5 m çekme mesafeli "üniversite eğitim ve dinlenme alanı" ile “15 m genişliğinde taşıt yolu" ve “7 metre genişliğinde yaya yolu” olarak planlandığı, Hazine ve Maliye Bakanlığı Özelleştirme İdaresi Başkanlığı tarafından hazırlanan ve 02/06/2022 tarihli, 5643 sayılı Cumhurbaşkanlığı Kararı ile onaylanan 1/5000 ölçekli nazım imar planı değişikliğinde uyuşmazlık konusu ... ada, ... sayılı parselin büyük bir kısmı “ticaret-turizm alanı”, küçük bir kısmı ise “park alanı” olarak planlandığı, imar yolları yönünden önceki plana kıyasla bir değişiklik yapılmadığı, Hazine ve Maliye Bakanlığı Özelleştirme İdaresi Başkanlığı tarafından hazırlanan ve 02/06/2022 tarihli, 5643 sayılı Cumhurbaşkanlığı Kararı ile onaylanan 1/1000 ölçekli uygulama imar planı değişikliğinde ise ... ada, ... sayılı parsel "ticaret+turizm alanı”, “15 m genişliğinde taşıt yolu” ve “7 metre genişliğinde yaya yolu” ile “park alanı” olarak planlandığı, imar yolları yönünden önceki plana kıyasla bir değişiklik yapılmadığı,... ada, ... sayılı parsele ilişkin olarak Hazine ve Maliye Bakanlığı Özelleştirme İdaresi Başkanlığı tarafından hazırlanan ve 02/06/2022 tarihli,
@@ -82,6 +90,8 @@ Dava konusu imar planlarının diğer kısımları yönünden DAVANIN REDDİNE �
 
 ## Danıştay 6. D. 2022/5881 E., 2025/1885 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161481300)
+
 Usule ilişkin, davanın süresinde açılmadığı, davacıların davayı açmada hukuki yararı bulunmadığı, esasa ilişkin olarak; değişikliğin Söke Belediye Başkanlığı tarafından talep edildiği, değişiklik öncesi ilgili kurum ve kuruluşlardan görüş alındığı, projeye yönelik ekosistem değerlendirme raporu hazırlandığı, Danıştay Altıncı Dairesinin 30/06/2021 tarihli, E:2021/2376 sayılı Aydın-Muğla-Denizli Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planının 8.22.
 
 …
@@ -90,6 +100,8 @@ Bununla birlikte, dava konusu çevre düzeni planının 4.49 sayılı plan notun
 koruma bölge kurulu tarafından alınmış kararlar ile bu plandan önce onaylanmış koruma amaçlı imar planları yürürlükte olduğu, 8.7.4 sayılı plan notunda bu plan kapsamındaki doğal, arkeolojik, tarihi, kentsel ve kentsel-arkeolojik sit alanlarında (planda gösterilmiş ya da gösterilememiş) 2863 sayılı Kültür ve Tabiat Varlıklarını Koruma Kanunu ile 1 numaralı Cumhurbaşkanlığı Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesi ve ilgili Yönetmelikleri uyarınca hazırlanan bilimsel araştırma raporuna uygun olarak değişiklik olması durumunda (sit alanlarının adlarının, derecelerinin veya sınırlarının değiştirilmesi); belirlenen yeni durum dikkate alınarak, ilgili koruma bölge kurulu veya tabiat varlıklarını koruma merkez ve bölge komisyonu tarafından alınan kararlar, ilke kararları ve bu planın ilke ve esasları çerçevesinde bu planda değişikliğe gerek olmaksızın koruma amaçlı imar planları hazırlanabileceği, bilimsel araştırma raporu sonucuna göre sit statüsünün tamamen kaldırılması durumunda, mevcut arazi kullanım kararlarına uygun olarak bu planın ilgili plan hükümlerinin uygulanacağı düzenlemelerine yer verilmiştir.
 
 ## Danıştay 6. D. 2021/2528 E., 2025/1821 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1162163000)
 
 …
 
@@ -119,6 +131,8 @@ yaratacağı çarpan etkisi ile bölgede açığa çıkacak konut, sosyo-kültü
 
 ## Danıştay 6. D. 2020/11196 E., 2025/785 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1153902800)
+
 Planlama alanının bir kısmının 1/100.000 ölçekli çevre düzeni planında Mihalıççık-Çatacık planlama bölgesi içerisinde kaldığı, bu plana ait plan uygulama hükümlerinde; planlama alt bölgelerindeki gösterimlerin sadece planın algılanmasını kolaylaştırmak amacıyla hazırlandığı 1/100.000 plan kararı niteliğinde değerlendirilemeyeceği hükmünün yer aldığı, plan açıklama raporunda ise Mihalıççık-Çatacık planlama bölgesinde 1/25.000 ölçekli nazım imar planlarını yapma ve onama yetkisinin Çevre ve Orman Bakanlığı'na ait olduğu belirtilerek ormanlık ve engebeli bir arazi alanına sahip olan planlama alanının koruma kullanma dengesine dayalı mevcut gelişiminin devam ettirilmesinin temel ilkelerden biri olduğuna, kaplıcaların, ormanın ve su kaynaklarının bölgede yer alması nedeniyle bölgede turizm tesis alanı önerilmesi, yaban hayatı koruma sahasının bir kısmını da içerisinde barındıran bölgenin potansiyelinin korunması açısından bölgede kirletici sanayinin yer almaması gerektiğine dair açıklamalara yer verildiği, Ankara ve Eskişehir il mülki sınırları içerisinde yer alan planlama alanında il sınırı net olmadığından Eskişehir 1/100.000 ölçekli Çevre Düzeni planı plan hükmü gereği İçişleri
 Bakanlığı'ndan il sınırı konusunda alınması gereken görüşün alınmadığı, Kültür ve Turizm Bakanlığı Müzeler Genel Müdürlüğü'nün; Eskişehir Kültür Varlıklarını Koruma Bölge Kurulu'nun 05.06.2013 tarihli kararı gereği I. derece arkeolojik sit alanı içerisinde kalan tescili Hakimtepe Frig kale ve yerleşiminın 1/5000 ölçekli nazım imar planına işlenmesi gerektiğine dair görüşünün uygulanmadığı, Mihalıççık-Dümrek mahalle yolunun bir kısmının sular altında kalacak olması nedeniyle öngörülen yeni yol güzergahı ile ilgili Belediyelerinden nihai görüşün alınmadığı, dava konusu imar planlarının yeterli araştırma ve analiz yapılmadan, ilçe belediyesinden ve belediyelerinden görüş alınmadan onaylandığı, dava konusu imar planlarının imar mevzuatına, şehircilik ilkelerine ve planlama esaslarına aykırı olduğu iddia edilerek iptaline karar verilmesi istenilmektedir.
 
@@ -133,6 +147,8 @@ Gürsöğüt Barajı ve HES projesi kapsamında hazırlanan dava konusu 1/5000 n
 
 ## Danıştay İdare Dava Daireleri Kurulu 2023/1646 E., 2025/711 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1164314000)
+
 Davacı tarafından, Danıştay Altıncı Dairesince verilen kararın temyiz edilen kısımlarının usul ve hukuka uygun bulunduğu ve temyiz dilekçelerinde öne sürülen nedenlerin, kararın temyiz edilen kısımlarının bozulmasını gerektirecek nitelikte olmadığı belirtilerek temyiz istemlerinin reddi gerektiği savunulmaktadır.
 
 …
@@ -144,6 +160,8 @@ Bu doğrultuda İmar Kanunu'na 05/12/2024 tarih ve 7534 sayılı Kanun'un 9. mad
 2\. .. TL yapı ruhsatı hizmet bedeli ve bu bedelin peşin ödenmeyen kısmına karşılık banka teminat mektubu istenmesine ilişkin işlemler ile dayanağı Çevre ve Şehircilik Bakanlığı Döner Sermaye İşletmesi Müdürlüğü 2018 Yılı Birim Fiyat Listesinin davacı şirketten yapı ruhsatı hizmet bedeli ve banka teminat mektubu istenmesine ilişkin işlemlere dayanak teşkil eden 752, 757, 762, 767, 813 ve 833 sıra sayılı maddelerinin iptali, 2018 Yılı Birim Fiyat Listesinin bu maddeler dışında dava konusu edilen diğer maddeleri yönünden davanın reddi, davacıdan istenilen yapı ruhsatı hizmet bedelinin ilk taksiti olarak ödenen ... TL yönünden davanın kabulü, ... TL’nin ödeme tarihinden itibaren işletilecek yasal faiziyle birlikte tazminine ilişkin Danıştay Altıncı Dairesinin 28/09/2022 tarih ve E:2020/375, K:2022/8231 sayılı kararının temyize konu iptal ve kabule ilişkin kısmının BOZULMASINA …
 
 ## Danıştay 6. D. 2021/2685 E., 2025/703 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1145415100)
 
 …
 

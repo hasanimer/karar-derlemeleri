@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2023/8 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919400900)
+
 Davalı vekili; senet bedellerinin ödenmesi konusunda davacı ile senet borçluları ve üçüncü kişiler arasında 09.03.2007 tarihli protokol düzenlendiğini, bu protokole göre senet bedellerinin Hastuğ Toprak San. ve Tic. AŞ adına ...
 
 …
@@ -32,6 +34,8 @@ Davalı vekili; senet bedellerinin ödenmesi konusunda davacı ile senet borçlu
 Hemen belirtilmelidir ki dava konusu bonoların düzenleme tarihlerinin 09.03.2007 tarihli protokolden çok önce 15.04.2005 tarihi olduğu, ayrıca 09.03.2007 tarihli protokol incelendiğinde dava konusu bonoların anılan protokolün teminatı olmasının mümkün olmadığı anlaşılmaktadır. Ayrıca dava konusu bonoların 09.03.2007 tarihli protokolün teminatı olmadığı Bölge Adliye Mahkemesi ile Özel Dairenin de kabulündedir. Her ne kadar Tekirdağ İcra Hukuk Mahkemesinin 15.01.2014 tarihli ve 2013/374 Esas, 2014/20 Karar sayılı kararı ile dava konusu bonoların 09.03.2007 tarihli protokolün teminatı niteliğinde olduğu gerekçesiyle takibin iptaline karar verilmiş ve bu karar Yargıtay 12. Hukuk Dairesince onanmış ise de icra mahkemeleri dar yetkili yargı yerleri olup …
 
 ## Yargıtay HGK 2021/1181 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/715930600)
 
 Davacı vekili dava dilekçesinde; müvekkili şirketin inşa ettiği Kandilli Hasbahçe Evlerinde bulunan 9, 20 ve 21 nolu üç adet villanın satışı konusunda davalı ... ile 29.12.2004 tarihli üç ayrı sözleşme imzalandığını, sözleşmelerin 4. maddesi uyarınca taşınmazların davalı ...'a şap, sıva aşamasında kabası bitmiş olarak teslim edilmesine ve 30.12.2004 tarihinde tapularının devredilmesine rağmen, sözleşmelerin 14. maddesine göre iskân ruhsatının teminatı olarak davalıya verilen her biri 50.000USD değerinde toplam 150.000USD bedelli teminat senetleri için diğer davalı ... Dekorasyon San. ve Tic.
 
@@ -68,6 +72,8 @@ VI. SONUÇ: Yukarda (1) numaralı bentte açıklanan nedenlerle davalı vekilini
 
 ## Yargıtay 12. HD 2025/4064 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152130400)
+
 Alacaklı tarafından bonoya dayalı olarak kambiyo senetlerine özgü haciz yolu ile icra takibine başlandığı, borçlunun icra mahkemesine yaptığı başvuruda, takibe konu bononun teminat olarak verildiğini ve alacaklıya bir borçları olmadığını ileri sürerek takibin iptalini istediği, mahkemece, sunulan protokol kapsamında takibe konu bononun teminat senedi olduğundan bahisle davanın kabulü ile takibin iptaline karar verildiği, İlk Derece Mahkemesi kararına karşı alacaklı tarafından istinaf kanun yoluna başvurulması üzerine, Bölge Adliye Mahkemesince, takip konusu bononun teminat senedi olarak alacaklıya verildiğinin borçlu tarafından protokole dayalı olarak ispatlandığının açık olduğu ancak senedin, teminat senedi olduğu iddiasının İcra ve İflas Kanunu'nın 169/a maddesi kapsamında borca itiraz olduğu ve aynı Kanun'un 169/a-5. maddesi uyarınca itirazın kabulü halinde takibin durmasına karar verileceğinden alacaklının istinaf başvurusunun kısmen kabulü ile İlk Derece Mahkemesi kararının kaldırılması ile takibin durdurulmasına karar verildiği görülmektedir.
 
 Kambiyo senetlerine mahsus haciz yolu ile icra takibine dayanak yapılan senedin, senet dışındaki belgeye istinaden teminat olduğuna ilişkin iddia, İİK'nın 169. maddesi uyarınca borca itiraz niteliğinde olup, aynı Kanun'un 168/5. maddesi uyarınca ödeme emrinin tebliğ tarihinden itibaren yasal beş günlük süre içinde icra mahkemesine yapılması gerekir. Bu süre hak düşürücü niteliktedir ve mahkemece re'sen gözetilmelidir.
@@ -78,6 +84,8 @@ gereken 6100 sayılı HMK'nın 373/2. maddeleri uyarınca BOZULMASINA …
 
 ## Yargıtay 12. HD 2025/1041 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1135801300)
+
 Bonoya dayalı olarak kambiyo senetlerine mahsus haciz yolu ile başlatılan icra takibinde; borçluların icra mahkemesine başvurusunda, takip konusu bononun, taraflar arasında akdedilen gayrimenkul satış vaadi sözleşmesi nedeniyle verildiğini, teminat senedi olduğunu ve borçlarının bulunmadığını ileri sürerek takibin iptalini talep ettikleri, İlk Derece Mahkemesince itirazın kabulüne, anılan takibin İİK’nun 169/a-5. maddesi uyarınca davacı yönünden durdurulmasına ve yasal şartlar oluşmadığından tazminat talebinin reddine karar verildiği, alacaklı tarafından istinaf yoluna başvurulması üzerine, Bölge Adliye Mahkemesince, istinaf başvurusunun kabulü ile ilk derece mahkemesi kararının kaldırılmasına, borca itiraz ve kambiyo şikâyetlerinin reddine, takip durdurulmadığından borçlular aleyhine tazminata hükmedilmesine yer olmadığına karar verildiği, kararın borçlular tarafından temyiz edildiği görülmektedir.
 
 6102 Sayılı Türk Ticaret Kanunu'nun 776/1. maddesinin (b) bendinde bono veya emre yazılı senedin kayıtsız ve şartsız belirli bir bedeli ödemek vaadini içermesi gerektiği, 777. maddesinde de bu unsuru içermeyen bir senedin bono sayılmayacağı hükme bağlanmıştır.
@@ -87,6 +95,8 @@ Bonoya dayalı olarak kambiyo senetlerine mahsus haciz yolu ile başlatılan icr
 Borçluların temyiz itirazlarının kabulü ile Ankara Bölge Adliye Mahkemesi 32. Hukuk Dairesi’nin 05.06.2024 tarih ve 2023/1566 E. - 2024/957 K. sayılı kararının yukarıda yazılı nedenlerle, 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 373/2. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 11. HD 2024/8746 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112721800)
 
 Davalı vekili cevap dilekçesinde; dava dışı ... Karabükspor Kulübü Derneği ile müvekkili şirket arasında aktedilen faktoring sözleşmelerine istinaden adı geçen spor kulübünün Türkiye Futbol Federasyonu (TFF) da dahil olmak üzere doğmuş ve doğacak alacakları karşılığında spor kulübüne muhtelif tarihlerde finansman sağlandığını, adı geçen spor kulübünün içinde bulunduğu sportif ve mali koşullar nedeniyle finansmana konu edilen alacaklarının tahakkuk ve tahsili imkanının büyük ölçüde ortadan kalktığını ve bu durum beraberinde müvekkili şirketin alacağının tahsili imkanının da tehlikeye düştüğünü, bunun üzerine Beşiktaş 19.
 
@@ -103,6 +113,8 @@ VI. SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacının te
 
 ## Yargıtay 12. HD 2024/3712 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1061455500)
+
 Alacaklı tarafından çeke dayalı olarak kambiyo senetlerine mahsus haciz yoluyla başlatılan takipte, keşideci borçlunun icra mahkemesine başvurusunda; icra takibine dayanak çekin kendisi ile dava dışı lehtar arasında düzenlenen protokole binaen teminat olarak verildiğini ve teminat senedi olduğunu, her ne kadar bu iddiaların, protokolde taraf olmayan alacaklı cirantaya karşı ileri sürülmesi mümkün değil ise de; TTK’nın 659/2. maddesi gereğince senedi iktisap ederken bile bile borçlu aleyhine hareket eden hamile karşı ileri sürülebileceğini, lehtar ve alacaklı ciranta arasında organik bağ bulunduğunu,alacaklının iyi niyetli olmadığını ileri sürerek takibin iptalini talep ettiği, ilk derece mahkemesince,ileri sürülen iddiaların dar yetkili icra mahkemesince değerlendirilmesinde, alacaklının kötü niyetli olduğunu ispata yeterli olmadığı gerekçesiyle borca itirazın reddine karar verildiği, borçlu tarafından ilk derece mahkemesi kararına karşı istinaf yoluna başvurulması üzerine, bölge adliye mahkemesince istinaf başvurusunun esastan reddine karar verildiği, kararın borçlu tarafından temyiz edildiği anlaşılmıştır.
 
 6102 sayılı TTK'nun 818/1-e maddesi göndermesiyle çekler hakkında da uygulanması gereken aynı Kanun'un 687/1. maddesi gereğince; kural olarak, çekten dolayı kendisine müracaat olunan kimse, keşideci veya önceki hamillerden biriyle kendi arasında doğrudan doğruya var olan ilişkilere dayanan def'ileri, müracaatta bulunan hamile karşı ileri süremez. Bu kuralın istisnası da aynı fıkrada düzenlenmiş olup, buna göre, hamil, çeki iktisap ederken bile bile borçlunun zararına hareket etmiş ise, borçlu, keşideci veya önceki hamillerle arasındaki hukuki ilişkiden kaynaklanan def'ileri müracaatta bulunan hamile karşı da ileri sürebilecektir.
@@ -113,10 +125,14 @@ Ankara 13. İcra Hukuk Mahkemesinin 22/03/2022 tarih ve 2022/3 E. - 2022/185 K. 
 
 ## Yargıtay 12. HD 2024/3363 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1060412300)
+
 Alacaklı tarafından iki adet bonoya dayalı olarak kambiyo senetlerine mahsus haciz yolu ile icra takibine başlandığı, örnek 10 numaralı ödeme emri tebliği üzerine borçlunun yasal sürede İcra Mahkemesine yaptığı başvuruda takip dayanağı senetlerin teminat olarak verildiğini ileri sürerek takibin iptalini istediği, mahkemece davanın reddine karar verildiği, iş bu kararın şikayetçi borçlu tarafından temyiz edilmesi üzerine, Dairemizin 20.11.2012 tarih ve 2012/16358 E.-2012/33803 K. sayılı ilamı ile onandığı, borçlu tarafından karar düzeltme yoluna başvurulduğu, Dairemizin 11.03.2013 tarih ve 2013/1505 E.-2013/8638 K. sayılı ilamı ile borçlunun karar düzeltem isteminin kısmen kabulü ile icra takibinin dayanağı olan 08.08.2011 tarihli senet yönünde takibin iptali gerektiği gerekçesi ile onama ilamının kaldırılıp mahkeme kararının bozulduğu, bozma kararı üzerine Mahkemece bozma kararına uyularak anılan senet yönünden takibin iptaline, diğer senet yönünden şikayetin reddine karar verildiği, iş bu kararın taraflarca temyiz edilmesi üzerine, Dairemizin 31.10.2013 tarih 2013/24530 E, 2013/33825 K sayılı ilamı ile onandığı, onama ilamının şikayetçi borçluya tebliğ edildiği, karar düzeltme
 yoluna başvurulmadığı bu kez şikayetçi borçlu tarafından yargılamanın yenilenmesi yoluna başvurulduğu, mahkemece yargılamanın yenilenmesi talebinin reddine karar verildiği, bu kararın şikayetçi borçlu tarafından temyiz edilmesi üzerine Dairemizin 16.06.2015 tarih 2015/7115 E, 2015/16871 K sayılı ilamı ile onandığı, şikayetçi borçlu tarafından karar düzeltme yoluna başvurulduğu, iş bu başvurunun da Dairemizin 23.11.2015 tarih 2015/24386 E, 2015/29018 K sayılı ilamı ile reddedildiği, şikayetçi borçlunun 13.02.2024 tarihli dilekçesi ile maddi hata sebebiyle HMK'nın 304 ve 305 maddeleri gereğince Dairemizin 11.03.2013 tarih ve 2013/1505 E.-2013/8638 K. sayılı bozma ilamının altında düzeltme yapılmasının talep edildiği ve dosyanın Dairemize gönderildiği görülmektedir.
 
 ## Yargıtay 3. HD 2024/847 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044181900)
 
 Davacı vekili; davalının müvekkiline ait taşınmazın satışı konusunda aracılık ettiğini, satış sırasında satıcı olan müvekkilinden ve alıcı dava dışı...'ndan sözleşmeden cayılmaması amacıyla 500.000,00 TL'er bedelli senet aldığını, satış yapıldıktan sonra alıcıya ait senedi iade etmesine rağmen müvekkiline ait senedi iade etmeyip takibe koyduğunu, taraflar yükümlülüklerini yerine getirdiğinden senetlerin kullanımını gerektirecek bir durumun kalmadığını, davalı tarafça sahtecilik yapıldığını, taraflar arasındaki ilişkiyi, senetlerin ne suretle verildiğini bilen tanıklarının bulunduğunu, yaptıkları harici araştırmalar sonucu şüphelinin bu yol ile birçok kişiyi mağdur ettiğini öğrendiklerini, davacının davalı tarafa borcu olmadığı gibi, borçlu olmasını da gerektirecek bir durumun söz konusu olmadığını belirterek, işbu takip nedeni ile borçlu olmadığının tespitini ve davalı kötü niyetli olduğundan %20'den aşağı olmamak üzere kötü niyet tazminatına hükmedilmesini istemiştir.
 
@@ -138,6 +154,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının davacı yararına BOZULMASINA 
 
 ## Yargıtay 12. HD 2022/12649 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/844995600)
+
 Alacaklı tarafından başlatılan kambiyo senetlerine mahsus haciz yoluyla takipte, borçlunun takip konusunu senedin teminat senedi olduğunu beyan ederek takibin iptali istemiyle mahkemeye başvurduğu, Mahkemece davanın reddine karar verildiği, karara karşı alacaklı ve borçluların istinaf yoluna başvurdukları, Bölge Adliye Mahkemesince, takip borçlularının yetkiye yönelik itirazı üzerine ... 7. İcra Hukuk Mahkemesi’nin 2019/249 E. 2019/247 K. sayılı dosyasında verilen 13/11/2019 tarihli karar ile yetki itirazının kabulüne karar verildiği, kararın kesinleşme tarihinin ise 06/02/2020 tarihi olduğu, alacaklı vekili tarafından HMK'nun 20. maddesinde öngörülen iki haftalık yasal süre geçtikten sonra, 05/03/2020 tarihinde dosyanın yetkili Kozan İcra Dairesi'ne gönderilmesinin talep edildiğinden bahisle İlk Derece Mahkemesi kararı kaldırılarak, Kozan İcra Dairesi'nin 2020/770 E sayılı dosyasından yürütülen takibin açılmamış sayılmasına karar verildiği, alacaklının HMK’nun 20. maddesine göre süresinde dosyanın yetkili yere gönderilmesini talep ettiğini ileri sürerek kararı temyiz ettiği anlaşılmaktadır.
 
 …
@@ -145,6 +163,8 @@ Alacaklı tarafından başlatılan kambiyo senetlerine mahsus haciz yoluyla taki
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile, ... Bölge Adliye Mahkemesi 10. Hukuk Dairesi'nin 02.06.2022 tarih ve 2021/1559 E. - 2022/1599 K. sayılı kararının yukarıda yazılı nedenlerle, 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 373/2. maddeleri uyarınca BOZULMASINA …
 
 ## Yargıtay 12. HD 2022/10005 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/819789900)
 
 Alacaklı tarafından, borçlu hakkında kambiyo senetlerine mahsus haciz yolu ile başlatılan takipte; borçlunun, takip konusu senedin teminat senedi olduğunu ileri sürerek takibin iptali ile tazminata hükmedilmesini talep ettiği, İlk Derece Mahkemesince, istemin reddine hükmedildiği, karara karşı borçlu tarafından istinaf yoluna başvurulması üzerine Bölge Adliye Mahkemesi'nce alacaklı vekilinin duruşmadaki beyanı ile senedin teminat amacıyla verildiğini ikrar ettiğinden bahisle istinaf başvurusunun 6100 sayılı HMK'nun 353/1-b-2. maddesi uyarınca kabulüne, kararın kaldırılmasına,davanın kabulü ile İİK 168/a-5 maddesi gereğince icra takibinin borçlu yönünden durdurulmasına ve tazminata hükmedildiği görülmektedir.
 
@@ -154,6 +174,8 @@ SONUÇ : Alacaklının temyiz isteminin kısmen kabulü ile Gaziantep Bölge Adl
 
 ## Yargıtay 12. HD 2021/10946 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/718686500)
+
 Kambiyo senetlerine mahsus haciz yolu ile takipte borçlunun, takip konusu bononun teminat amacıyla verildiğini, bankanın sonradan vade tarihini doldurduğunu belirterek takibin iptali talebiyle icra mahkemesine başvurduğu, İlk Derece Mahkemesince takibin iptaline karar verildiği, alacaklı tarafından istinaf yoluna başvurulması üzerine, Bölge Adliye Mahkemesince; alacaklı yanın takibe konu senedin kredi borcu nedeniyle ve tahsilinde kredi borcundan düşülmek üzere davalı bankaya teslim edildiği yönündeki beyanı, borçluların kredi sözleşmesinde kefil olmaları, dayanak senedin üst tarafında matbu olarak "Anadolubank" yazılı olması ve takibe konu senet 290.000,00 TL olarak düzenlenmiş olup genel kredi sözleşmesi 500.000,00 TL yönünden yapılmış ise de, kat ihtarının 307.881,64 TL ana para yönünden gönderildiği gerekçeleriyle takip dayanağı bononun taraflar arasındaki sözleşme gereğince teminat olarak verildiğinden bahisle ilk derece mahkemesi kararının kaldırılmasına, takibin davacı borçlular yönünden İİK 169/a-5 maddesi gereğince durdurulmasına, karar verildiği anlaşılmaktadır.
 
 …
@@ -161,6 +183,8 @@ Kambiyo senetlerine mahsus haciz yolu ile takipte borçlunun, takip konusu bonon
 SONUÇ: Alacaklının temyiz itirazlarının kabulü ile, ... Bölge Adliye Mahkemesi 8. Hukuk Dairesi'nin 26/03/2021 tarih, 2020/1144 E. 2021/871 K. sayılı kararının yukarıda yazılı nedenlerle, 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 373/2. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2021/8429 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/695679600)
 
 Kambiyo senetlerine mahsus haciz yoluyla takipte, borçluların icra mahkemesine başvurularında, sair iddialarının yanında takibe dayanak bononun finansal kiralama sözleşmesi gereği verilmiş teminat senedi olduğunu belirterek takibin iptalini talep ettikleri, mahkemece borca itirazın reddine, işlemiş faize itirazın kısmen kabulüne karar verildiği, kararın borçlular tarafından istinaf edilmesi üzerine Bölge Adliye Mahkemesince faktoring şirketlerinin 6361 sayılı Yasanın 9/2. maddesine ve yönetmeliğin 8/1. maddesi hükümlerine uygun olarak temlik almadıkları kambiyo senetlerinde yetkili hamil olamayacakları gerekçesiyle istinaf başvurusunun esastan kabulüne, mahkeme kararının kaldırılmasına ve şikayetin kabulüyle takibin iptaline karar verildiği, kararın alacaklı tarafından temyiz edildiği görülmektedir.
 
@@ -172,6 +196,8 @@ SONUÇ : Alacaklının temyiz itirazlarının kabulü ile ... Bölge Adliye Mahk
 
 ## Yargıtay 11. HD 2021/128 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/647680100)
+
 Kayseri Bölge Adliye Mahkemesince, tüm dosya kapsamı, mevcut delil durumu ve ileri sürülen istinaf sebeplerine göre, davacı asıl davadaki cezai şart talebini 02.06.2018 tarihli ilk protokolün 6. maddesine dayandırmasına karşın, yargılama devam ederken tarafların 25.12.2018 tarihli ikinci protokol ile ipoteğin kaldırılma tarihini 07.01.2019 tarihine erteledikleri, sonrasında ise 14.01.2019 tarihinde taşınmaz üzerindeki ipoteğin kaldırıldığı, bu şekilde yargılama devam ederken düzenlenen ikinci protokol nedeniyle, asıl davada davacının cezai şart talebinin dayanağını teşkil eden ilk protokol hükümlerinin somut olayda uygulanma imkanının ortadan kalktığı, davacının ikinci protokole dayanan herhangi bir cezai şart talebinin de bulunmadığı, mahkemece konusu kalmayan asıl davanın esası hakkında karar verilmesine yer olmadığına karar verilmesi gerekirken davanın reddine karar verilmesinin hatalı olduğu; birleşen dava açısından ise, Kayseri 6.
 İcra Müdürlüğü'nün 2018/11216 Esas sayılı dosyasında takip konusu yapılan bononun teminat bonosu olduğunun tarafların kabulünde olduğu, söz konusu bononun neyin teminatı olarak düzenlendiğinin protokollerde belirtildiği, ayrıca yargılama devam ederken 14.01.2019 tarihinde taşınmaz üzerindeki ipoteğin kaldırıldığı dikkate alındığında birleşen davada mahkemece davacıların menfi tespit talebinin kabulünde herhangi bir isabetsizlik bulunmadığı, ancak mahkemece menfi tespit talebinin kabulüyle yetinilmesi gerekirken ayrıca takibin iptaline de karar verilmesinin usul ve yasaya aykırı olduğu, taraflar arasında düzenlenen 25.12.2019 tarihli protokolün 3. maddesinde tarafların ve vekillerinin birbirinden yargılama gideri ve vekalet ücreti istemeyeceklerinin kararlaştırıldığı, yine Kayseri 6.
 İcra Müdürlüğü'nün 2018/11216 Esas sayılı dosyasındaki icra takibinden vazgeçilebilmesinin "vazgeçme-tahsil harcının davalı tarafça ödenmesi" koşuluna bağlanmasına karşın, söz konusu harcın davalı tarafça ödendiği hususunda dosyaya ibraz edilen herhangi bir belgenin bulunmadığı da dikkate alındığında birleşen davada cezai şart isteminin de yerinde olmadığı, asıl ve birleşen davalarda 25.12.2019 tarihli protokolün 3. maddesi uyarınca taraflar lehine yargılama gideri ve vekalet ücretine hükmolunmaması gerektiği gerekçesiyle, davacı birleşen davada davalının istinaf başvurusunun kabulü ile ilk derece mahkemesi kararının kaldırılmasına, asıl davanın konusuz kalması nedeniyle davanın esası hakkında bir karar verilmesine yer olmadığına, birleşen davanın kısmen kabulüyle, davacıların Kayseri 6. İcra Müdürlüğü'nün 2018/11216 esas sayılı dosyasında takibe konu 02.06.2018 düzenleme, 30.09.2018 ödeme tarihli 185.000,00 TL bedelli bonodan dolayı davalıya borçlu olmadığının tespitine, davacıların cezai şart alacağına ilişkin taleplerinin reddine karar verilmiştir.
@@ -181,6 +207,8 @@ Kayseri Bölge Adliye Mahkemesince, tüm dosya kapsamı, mevcut delil durumu ve 
 SONUÇ: Yukarda açıklanan nedenlerle, asıl davada davacı-birleşen davada davalı vekili ve katılma yoluyla asıl davada davalılar-birleşen davada davacılar vekilinin temyiz istemlerinin reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1. maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 12. HD 2020/9626 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/620582800)
 
 Alacaklı tarafından bonoya dayalı olarak kambiyo senetlerine mahsus haciz yolu ile başlatılan takipte, borçluların örnek 10 numaralı ödeme emrinin tebliği üzerine yasal süresi içerisinde icra mahkemesine başvurusunda, sair itirazları yanında, takip dayanağı senedin ön yüzüne yazılan kayıt sebebiyle senedin kambiyo vasfı niteliği taşımadığını, senedin teminat senedi olduğunu ileri sürerek takibin iptalinin talep edildiği, ilk derece mahkemesince, senedin ön yüzünde yazılı ibare ile senedin hangi hukuki işlemin teminatı olduğunun anlaşıldığı ve alacaklının takibe bu hukuki işleme dayanarak giriştiğinin tespit edildiği gerekçesi ile takibin iptaline karar verildiği, alacaklı tarafından istinaf yoluna başvurulması üzerine, Bölge Adliye Mahkemesince, borçluların başvurusunun İİK’nin 169. maddesi kapsamında borca itiraz niteliğinde olması nedeni ile takibin durdurulmasına karar verilmesi gerekirken ilk derece mahkemesince takibin iptali yönünde karar verilmesinin isabetsiz olduğu gerekçesi ile ilk derece mahkemesi kararının HMK’nin 355. maddesi uyarınca kaldırılmasına ve takibin durdurulmasına karar verildiği görülmüştür.
 
@@ -192,6 +220,8 @@ SONUÇ: Borçluların temyiz itirazlarının kabulü ile ... Bölge Adliye Mahke
 
 ## Yargıtay 12. HD 2020/8391 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/614701900)
+
 Alacaklı tarafından bonoya dayalı olarak kambiyo senetlerine mahsus haciz yolu ile başlatılan takipte borçlunun ödeme emri tebligatı usulsüzlüğü şikayeti ile birlikte vadesi gelmeyen bonolara dayanılarak icra takibi yapılamayacağını ve takibe dayanak yapılan bonoların teminat olarak verildiğini belirterek takibin iptaline karar verilmesi talebiyle İcra Mahkemesi'ne başvurduğu, mahkemece davanın kısmen kabul kısmen reddine karar verildiği, kararın taraflarca temyizi üzerine Dairemizce; tebliğ tarihinde borçlunun tebligat yapılan adresinin, iş yeri mi yoksa konut mu olduğunun, tebligatı alan kişi ile birlikte oturup oturmadığının, birlikte çalışıp çalışmadığının araştırılması gerektiğinden bahisle kararın bozulduğu, bozma nedenine göre de alacaklının sair temyiz itirazları ile borçlunun temyiz isteminin bu aşamada incelenmesine yer olmadığına karar verildiği görülmektedir.
 
 …
@@ -199,6 +229,8 @@ Alacaklı tarafından bonoya dayalı olarak kambiyo senetlerine mahsus haciz yol
 SONUÇ: Alacaklının karar düzeltme isteminin kısmen kabulü ile Dairemizin 05/03/2020 tarih ve 2020/1609 Esas – 2020/2248 Karar sayılı onama ilamının kaldırılmasına …
 
 ## Yargıtay 12. HD 2020/1909 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/580158100)
 
 Kambiyo senetlerine mahsus haciz yolu ile takipte borçluların, takip konusu senedin teminat amacıyla verildiğini belirterek takibin iptali talebiyle icra mahkemesine başvurdukları, ilk derece mahkemesince, şikayetin reddine karar verildiği, borçlular tarafından istinaf yoluna başvurulması üzerine, Bölge Adliye Mahkemesi’nce takip dayanağı senedin taraflar arasındaki sözleşme gereğince teminat olarak verildiği ve alacağın tahsilinin yargılamayı gerektirdiğinden bahisle borçluların istinaf başvurusunun kabulü ile ilk derece mahkemesi kararının kaldırılmasına, istemin kabulüne ve muteriz borçlular yöünden İİK’nun 170/a maddesi gereğince takibin iptaline hükmedildiği anlaşılmıştır.
 

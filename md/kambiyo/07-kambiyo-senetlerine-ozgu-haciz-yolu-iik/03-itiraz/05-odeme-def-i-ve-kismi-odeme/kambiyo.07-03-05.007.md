@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 44. HD 2025/10 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1104370300)
+
 İLK DERECE MAHKEMESİ KARARI Tekirdağ Asliye Ticaret Mahkemesi (3 Numaralı Kalem) 09/02/2022 tarihli 2021/984 Esas-2022/113 Karar sayılı kararıyla; "Yüksek Yargıtay Hukuk Genel Kurulu içtihadında da değinildiği üzere temel borç ilişkisinden doğan def'îlerin, temel borç ilişkisi ile kambiyo ilişkisinin taraflarının aynı olması ve bile bile borçlu zararına hareket edilmesi hâlleri dışında, kambiyo ilişkisinde senedi elinde bulunduran yetkili hamile karşı ileri sürülemeyeceğinden ve davacı tarafça davalı bankanın çeki kötüniyetle iktisap ettiğine ilişkin yazılı bir delil de sunulmadığından iddiasını ispat edemediği" gerekçesiyle ; davanın reddine karar verilmiştir.
 
 …
@@ -34,6 +36,8 @@ A.Ş 'ye ödeme yapması davacının hamile karşı çekten kaynaklanan sorumlul
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Usûl ve yasaya uygun Tekirdağ Asliye Ticaret Mahkemesi'nin 09/02/2022 tarih ve 2021/984 E., 2022/113 K. sayılı kararına karşı davacı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Kayseri BAM 6. HD 2024/2504 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1096758300)
 
 Davalı vekilinin cevap dilekçesinden özetle; davacı yanın talebinin haksız ve yasal dayanaktan yoksun olduğunu, sigorta poliçesinde İMM bedeli ve maddi ayrımı yapılmaksızın olay başına azami 150.000-TL olarak belirlendiğini, davacıya 150.000,00-TL ödendiğini, bu limitin üzerinde bir bedelin davalı şirketten talep edilmesinin mümkün olmadığını, davacının belirsiz alacak davası açmakta hukuki menfaati bulunmadığını, davacının ileri sürdüğü beyan ve belgeler göz önünde bulundurulduğunda belirlenebilecek asgari tutarın 200,00-TL olmadığının açık olduğunu, hasar tarihinde aracın güncel değerinin 150.000-TL olarak tespit edildiği ve sigortalı davalı şirket ile imzalanan mutabakat çerçevesinde söz konusu miktar davacı yana ödendiğini ve davanın haksız ve yasal dayanaktan yoksun olduğunu, davalı sigorta şirketinin herhangi bir sorumluluğunun bulunmadığını, bu nedenlerle davanın reddini, yargılama giderleri ile vekalet ücretinin davacı üzerinde bırakılmasını talep etmiştir.
 
@@ -50,6 +54,8 @@ KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 15/02/2024 tari
 
 ## İzmir BAM 11. HD 2024/2105 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1102777100)
+
 DAİREMİZİN KALDIRMA KARARI : Dairemizin 24.09.2021 tarih 2021/1034 E. 2021/1057 K. sayılı ilamı ile, davacı tarafından davalı banka aleyhine, eldeki davanın konusunu da oluşturan 03.12.2018 tarihli 15.000,00 TL tutarlı çekin kıymetli evrak iptali davasında verilen ödeme yasağına rağmen davalı banka tarafından dava dışı üçüncü kişiye ödendiği iddiasına dayanılarak, çek bedelinin davalıdan tahsili istemiyle açılan İzmir 5. Asliye Ticaret Mahkemesi'nin 2020/114 E. 2020/323 K. sayılı dosyasında yapılan yargılama sonucunda, davanın arabuluculuğa başvurulmadan açıldığı gerekçesiyle TTK'nın 4/a ve 6325 sayılı Yasanın 18/a maddesi uyarınca dava şartı yokluğu nedeniyle usulden reddine karar verildiği, kararın taraflarca istinaf edilmemesi üzerine 15.12.2020 tarihinde kesinleştiği; davacı tarafça 19.10.2020 tarihinde aynı hukuki nedenlere dayanılarak bu kez eldeki davanın açıldığı, ilk derece mahkemesince dava tarihi itibariyle İzmir 5. Asliye Ticaret Mahkemesi'nin 2020/114 E. 2020/323 K. sayılı dosyasında verilen kararın kesinleşmemiş olduğu gerekçesiyle davanın derdestlik dava şartı nedeniyle reddine karar verildiği anlaşılmaktadır.
 HMK'nın 114/1. maddesi gereğince aynı davanın daha önceden açılmış ve halen görülmekte olmaması dava şartı ise de, HMK'nın 115/2. maddesinde, dava şartı noksanlığının giderilmesi mümkün ise bunun tamamlanması için mahkemece ilgili tarafa kesin süre verileceği düzenleme altına alınmıştır. Derdestlik söz konusu olduğunda mahkemece, önceki dava dosyası getirtilerek hangi aşamada olduğunun ve kesinleşip kesinleşmediğinin araştırılması, kesinleşmediğinin tespit edilmesi halinde ise kesinleşmesi için HMK’nın 115/2 maddesine göre işlem yapılması gerekir. (Yargıtay 11. Hukuk Dairesi'nin 2020/6133 E. 2021/4044 K. sayılı ilamında belirtildiği üzere) somut olayda, davacı tarafça İzmir 5. Asliye Ticaret Mahkemesi'nin 2020/114 E.
 2020/323 K. sayılı dosyasında verilen red kararının eldeki davanın açılmasından sonra kesinleşmiş olmakla, dava şartı noksanlığı giderildiğinden, ilk derece mahkemesince işin esasına girilmesi, taraf delilleri toplanarak varılacak sonuca göre bir karar verilmesi gerekirken, davanın derdestlik dava şartı nedeniyle reddine karar verilmesi doğru görülmemiş, 6100 sayılı Hukuk Muhakemeleri Kanununun 353/1-a-4 maddesi uyarınca istinaf başvurusunun kabulüne ve ilk derece mahkemesi kararının kaldırılmasına karar verilmiştir.
@@ -59,6 +65,8 @@ HMK'nın 114/1. maddesi gereğince aynı davanın daha önceden açılmış ve h
 Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2024/1948 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1110304600)
 
 İLK DERECE MAHKEME KARARI: Mahkemece; taraflar arasındaki ticari ilişkinin 30.03.2013 tarihinde davalının verdiği çekler ve davacının 01.04.2013 tarihinde tanzim ettiği faturalar kapsamında başladığı, alınan bilirkişi raporuna göre davalı ...'in davacıya toplam 6.983.604,58-TL borcu bulunduğu, davalı ...'in cevap dilekçesi ekinde sunduğu 30.03.2013 tarihli ... no'lu tahsilat makbuzunun 2.000.000-TL tutarındaki çeklerin davacıya verilişine ilişkin olduğu ve çeklerin alınışının davacı kayıtlarında yer aldığı, davalı ... tarafından cevap dilekçesi ekinde sunulan 1.500.000-TL çek alımına ilişkin davacı tahsilat makbuzundaki 1.500.000-TL ödemenin 2015 yılı kayıtlarında davalı alacağı olarak kaydedildiği, davalı ...'ın isim ve imzasına havi kefaletnamenin kendisi tarafından imzalandığı, eş rızasının da bulunduğu görülmekle kefaletin geçerli olduğu, davacı tarafından davalılar ... ve ... ile rehin veren olarak ... şirketine keşide edilen Beyoğlu ... Noterliğinin 22.09.2017 tarihli ihtarnamesi ile borcun ödenmesinin ihtar edildiği, yine davacı tarafından davalılar ... ve ...’a keşide edilen Beşiktaş ...
 Noterliğinin 08.11.2018 tarihli ihtarnamesi ile borcun ödenmesinin ihtar edildiği, ihtarnamede davalılara tebliğden itibaren 5 gün süre verildiği, ihtarnamenin davalı ...e tebliğ edilemediği, davalı ...'ye ise 14/11/2018 tarihinde tebliğ edildiği, davalı ...'ın 22/11/2018 tarihinde ve davalı ...'in dava tarihinde temerrüde düştüğü, kefilin, müteselsil kefil sıfatıyla veya bu anlama gelen herhangi bir ifadeyle yükümlülük altına girmeyi kabul etmişse alacaklının, borçluyu takip etmeden veya taşınmaz rehnini paraya çevirmeden kefili takip edebileceği, ancak bunun için borçlunun ifada gecikmesi ve ihtarın sonuçsuz kalması veya açıkça ödeme güçsüzlüğü içinde olması gerektiği, dava konusu kefaletnamenin geçerli bir kefaletname olduğu, gönderilen ihtarnameyle davalı kefilin temerrüde düştüğü, dolayısıyla kefaletten kaynaklanan sorumluluğu doğduğu, davalı kefilin sorumluluğunun müteselsil sorumluluk olduğu, bu bakımdan temerrüt tarihi itibari ile kefalet miktarı olan 2.000.000-TL’ye kadar sorumluluğunun bulunduğu, davacının 20.11.2018 tarihi itibariyle davalı ...’den toplam 6.983.604,58 TL alacaklı olduğu, davalılar tarafından borcun ödendiğine dair bir ödeme belgesi sunulmadığı
@@ -86,6 +94,8 @@ Davalı ... ve ... vekili cevap dilekçesinde özetle; Müvekkillerinin kardeş 
 
 ## İstanbul BAM 12. HD 2024/1511 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1076288200)
+
 İLK DERECE MAHKEME KARARI: Mahkemece; dava konusu çekin dava dışı keşideci tarafından davacıya verildiğine dair çek makbuzu ve fatura örneğinin davacı tarafından dosyaya sunulduğu, alınan bilirkişi raporunda, davacı ticari defterlerinde çekin davalıya ödeme olarak verildiğine dair bir kayıt bulunmadığı, davalının ticari defterlerinde ise davacıdan alınan ödeme olarak kaydedildiği, dava tarihi itibariyle davalının davacıdan 77.625,19-TL alacaklı olduğu,taraflar arasında süregelen ticari ilişki bulunduğu,ticari ilişkinin banka havaleleri, çek girişleri ve çek iadelerinden oluştuğu, davalı tarafından davacı şirket adına düzenlenen herhangi bir fatura bulunmadığı, tarafların ticari ilişkisinin karşılıklı ödeme olarak şekillendiğinin belirtildiği, bilirkişi raporunda belirlendiği üzere, taraflar arasında ticari ilişki bulunduğu, dava konusu çekin davacının rızası dışında elinden çıktığının veya davalı ... tarafından çekin hırsızlandığının ispat edilemediği gerekçesiyle, davanın reddine karar verilmiştir.
 
 …
@@ -93,6 +103,8 @@ Davalı ... ve ... vekili cevap dilekçesinde özetle; Müvekkillerinin kardeş 
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 20. HD 2024/1373 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1076183700)
 
 Davalı vekili cevap dilekçesinde özetle; müvekkili tacir olmadığı için görevli mahkemenin Asliye Hukuk Mahkemeleri olması sebebiyle göreve; takibi yapan icra dairesinin ve müvekkilinin yerleşim yeri Torbalı olduğundan yetkili mahkemenin Torbalı Mahkemeleri olması sebebiyle yetkiye;
 239.600,71 TL bakiyenin 01/07/2019 tarihinde dosyaya ödendiği ve bu sebeple dava tarihinde 1 yıllık süre geçtiği için hak düşürücü süreye itiraz ettiklerini, davacı/borçlu tarafça icra dosyasına kısmi ödeme yapıldığını, borcun tamamı ödenmeden istirdat davası açılamayacağını, şirketin eski yönetim kurulu başkanı ve üyelerinin hileli olarak kambiyo senetleri düzenlediği iddiasının müvekkili ile hiçbir ilgisi bulunmadığını, müvekkilinin alacağına karşılık keşide tarihinde şirket yetkilisi tarafından müvekkiline senet verildiğini, şirket yetkililerinin şirkete ait alacakları kendi uhdelerinde tutmaları ihtimali durumunda bunun müvekkili ile bir bağlantısı olmayacağını, müvekkilinin, şirket ile iş yaptığı düşüncesiyle hareket etmiş olup yetkililerin kötü niyetli olduğu iddia edilen davranışlarından mesul olmadığını, davacı tarafın bu iddialarını eski şirket yetkililerine yöneltmesi gerektiğini, ancak buna rağmen eski şirket yetkililerine karşı açılmış bir dava yahut yapılmış bir suç duyurusu bulunmadığını, müvekkilinin şirket yetkililerinden aldığı senede dayalı olarak takip başlattığını ve senede dayalı olarak başlattığı takibin kötü niyetli/haksız hiçbir yanı bulunmadığını,
@@ -114,6 +126,8 @@ Davacı vekilinin İzmir 7. Asliye Ticaret Mahkemesi'nin 2020/312 Esas - 2021/71
 
 ## İzmir BAM 21. HD 2024/1281 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1058892300)
+
 Davacı vekili, davacının, yıllar önce ekonomik durumunun kötü olması nedeniyle davalıdan borç olarak aldığı 10.000,00TL karşılığında senet verdiğini, davacının aldığı borçları peyderpey ödemesine karşın borcun bitmediğini, senedin de iade edilmediğini, bir süre sonra davalının senedin zamanaşımına uğradığını söyleyip, üzerine faiz miktarını da ekleyerek 35.000,00TL bedelli başka bir senet imzalattığını, davacı tarafından, davalıya; 2009 yılında emekli olduğunda 5.000,00TL, 02.04.2018 tarihinde 20.000,00TL, 11.06.2018 tarihinde 10.000,00TL ve davalının memleketine gitmesi gereken bir durumda da 5.000,00TL olmak üzere toplam 40.000,00TL ödeme yaptığı halde senedin iade edilmediğini ileri sürerek; İzmir 21. İcra Müdürlüğü'nün 2018/9750 E. sayılı dosyasına konu borç nedeniyle davacının borçlu olmadığının tespitine kararı verilmesini istemiştir.
 
 …
@@ -130,9 +144,13 @@ Karar sayılı kararına yönelik istinaf başvurusunun, HMK'nin 353/1-b.1 madde
 
 ## İzmir BAM 23. HD 2024/1170 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1039230300)
+
 Muğla Asliye Ticaret Mahkemesince, her ne kadar görevsizlik kararı veren mahkemece, borçlu olunmadığının tespiti talep edilen araç satım bedelinden kalan 40.000,00 TL'lik miktar için düzenlenen senet nedeni ile işbu dava mutlak ticari dava olarak nitelendirilmişse de yukarıda açıklandığı üzere senedin, hesabına kısmi ödeme yapılan araç sahibinin eşi adına ve araç satışı üzerine yapılan ödeme sonrası kalan borç miktarı kadar düzenlenmiş olması ayrıca bu hususun görevsizlik kararını veren Yatağan Asliye Hukuk Mahkemesi'nin 20/02/2023 tarihli celsesinde beyanı alınan ... tarafından doğrulanması, hem dosya içeriğinden hem de senet lehdarının duruşmada alınan beyanından, senedin araç satımından bağımsız düzenlenmediği ve araç satışına ilişik olarak düzenlendiği anlaşıldığından işbu davanın kambiyo senedinden kaynaklanan mutlak ticari davalardan olmadığının tespit edildiğini, mutlak ve nispi ticari davalardan olmayan işbu davaya yönelik karşı görevsizlik kararı verilmiştir.
 
 ## İstanbul BAM 16. HD 2024/1162 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043536300)
 
 G E R E K Ç E: Dava; süresinde bankaya ibraz edilmeyen çeke dayalı olarak ciro yolu ile hamil olan davacı tarafından davalı keşideci ve lehtara karşı TTK'nın 732. maddesi gereği başlatılan ilamsız icra takibine vaki itirazın İİK'nın 67. maddesi gereği iptali istemine ilişkindir. Mahkemece davalı ... hakkında açılan davanın reddine, davalı ... Limited Şirketi hakkındaki davanın kabulüne karar verilmiş, karara karşı davacı vekili ile davalı şirket vekili tarafından istinaf kanun yoluna başvurulmuştur. İstinaf incelemesi, HMK'nın 355. maddesi gereğince, ileri sürülen istinaf başvuru nedenleri ve kamu düzeni yönüyle sınırlı olarak yapılmıştır.Süresinde ibraz edilmeyen çekler yönünden taraflar arasında temel ilişki bulunması halinde böyle bir çeke yazılı delil başlangıcı olarak dayanılabilir ve alacaklı alacağını her türlü delille kanıtlayabilir.
 Taraflar arasında temel ilişki bulunmaması halinde ise hamil keşideciye karşı sebepsiz zenginleşme nedeniyle alacak talebinde bulunabilir.Davacı vekilinin istinaf talebi incelendiğinde; davacının sebepsiz zenginleşme nedeniyle yalnızca keşideciden talepte bulunabileceği, bu nedenle lehtar ciranta olan davalı ... hakkındaki davanın reddine karar verilmesinde hukuka aykırılık bulunmadığı, hakkındaki dava reddedilen davalı lehine vekalet ücretine hükmedilmesinin yerinde olduğu, hükmedilen vekalet ücretinin karar tarihinde yürürlükte olan Avukatlık Asgari Ücret Tarifesi uyarınca doğru hesaplandığı anlaşılmakla, davacı vekilinin istinaf taleplerinin reddine karar verilmiştir.Davalı vekilinin istinaf talepleri incelendiğinde; davalı keşideci ...
@@ -155,6 +173,8 @@ Mahkemece taraf ticari defterleri üzerinden bilirkişi incelemesi yapılmasına
 
 ## Ankara BAM 27. HD 2024/1028 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1103233300)
+
 Davacı vekili: Taraflar arasındaki ticari ilişki kapsamında 944.000,00TL bedelli fatura alacağının tahsili için davalı hakkında İstanbul Anadolu 5.İcra Müdürlüğü’nün 2020/10449 sayılı dosyasında başlatılan takipte davalı tarafından yetkiye ve borca itiraz edildiğini, davalının itirazlarının yerinde olmadığını, takibe konu irsaliyeli faturalara davalının bir itirazı olmadığı gibi faturaların tamamının davalı ticari defterlerinde kayıtlı olduğunu, davalının faize, faiz oranına itirazı bakımından ise takip öncesi faiz açısından bir taleplerinin bulunmadığını, takip sonrası ise ticari avans faiz talebinin yasaya uygun olduğunu belirterek, davanın kabulü ile İstanbul Anadolu 5.
 
 …
@@ -166,6 +186,8 @@ Bu kapsamda davalı tarafça işin karşılığı bedele yönelik 02.03.2020 ke�
 Ankara 4. Asliye Ticaret Mahkemesinin 09.11.2022 gün ve 2021/87 E., 2022/859 K. sayılı kararının HMK’nın 353/1-a.6 maddesi gereğince kaldırılmasına …
 
 ## İzmir BAM 17. HD 2024/776 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1017620400)
 
 Davacı vekili istinaf dilekçesinde özetle;
 Yerel Mahkeme tarafından verilen kararda, davacı müvekkili şirketin davalı şirketin alacaklısı olduğunun tespit edildiğini, buna rağmen davanın kısmen kabul edilmiş ve hesaplamanın bu kabul üzerinden gerçekleştirildiğini, ancak müvekkili şirkete ait 01.01.2016-31.12.2016 yıllarına ait mizan kayıtlarında da 120.01.015 ... olarak açılmış olan alacak hesabında davalı şirketin, müvekkili şirkete 84.733,08.-TL borcu olduğu ve buna karşılık 36.763,93.-TL’lik borç ödediğinin görüldüğünü, bu bağlamda davalı şirketin 47.969,15.-TL’lik borç bakiyesi bulunduğunu, aynı zamanda, bilirkişiler tarafından müvekkili şirketin ticari defter ve kayıtları üzerinde yapılan inceleme neticesinde de müvekkili şirketin davalı şirketten alacaklı olduğunun tespit edildiğini, müvekkil şirkete ait ticari defter ve kayıtların incelenmesinin akabinde ... tarafından tanzim edilen 14.08.2018 tarihli bilirkişi raporunda da davalının müvekkili şirkete 47.969,15 TL’lik tutarında borçlu bulunduğu hususunun tespit edildiğini, davalı şirket tarafından mahkemeye sunulan ve taraflarınca kabulü mümkün olmayan 8 adet makbuzu düzenleyen ...'ın müvekkili şirketin ne yetkilisi ne de çalışanı sıfatında olmadığının Kadıköy SGM ve

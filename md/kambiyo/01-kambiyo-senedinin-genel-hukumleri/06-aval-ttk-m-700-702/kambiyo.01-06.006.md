@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 12. HD 2016/11684 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/232398400)
+
 TTK.'nun 780/1. maddesinin (f) bendine göre; takip konusu belgenin çek vasfını taşıması için "düzenleyenin imzasını" ihtiva etmesi zorunludur. Anılan maddede sorumluluk için sadece imzadan söz edilmiş, birden fazla imzanın bulunması koşul olarak kabul edilmemiştir. TTK.'nun 818/1. maddesinin (g) bendi göndermesi ile çekler hakkında da uygulanması gereken aynı Kanun'un 701/1. maddesi uyarınca ise, aval şerhinin, çek veya alonj üzerine yazılır. Sözü edilen maddenin üçüncü fıkrası gereğince de, muhatabın veya düzenleyenin imzaları hariç olmak üzere, çekin ön yüzüne atılan her imza aval şerhi sayılır.
 
 Somut olayda, takibe dayanak çekte keşideci olarak ''... ......''nin adının yazılı olduğu ,anılan çekin tek imza ile keşide edildiği ve başkaca atılmış herhangi bir imza mevcut olmadığı görülmektedir. Öte yandan, dosya kapsamında yer alan ..... Ticaret Sicil Müdürlüğü'nün 02.07.2015 tarihli cevabi yazısından borçlu ...'ın söz konusu şirketin müdürü olduğu ve adı geçen borçlunun çek altındaki imzayı inkar etmediği anlaşılmaktadır. Bu durumda, çekin keşideci bölümünde bulunan imzanın şirket adına atılmış olduğunun kabulü zorunludur. Öyleyse, çekte muteriz borçlunun şahsını bağlayan imzası bulunmadığına göre; takip dayanağı çekten dolayı şahsen sorumluluğunun olmadığı da açıktır.
@@ -32,6 +34,8 @@ SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukar
 
 ## Yargıtay 19. HD 2016/10639 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/212803700)
+
 Mahkemece, bono da imzası bulunan ...'nin kefil olduğu ve eşinin muvafakatına dair belge ibraz edilmediği gerekçesiyle ihtiyati haciz talebinin ... yönünden reddine, .. yönünden kabulüne karar verilmiş, karar ihtiyati haciz talep eden vekilince temyiz edilmiştir.
 
 Borçlu .... bononun ön yüzüne keşideci ile birlikte imzalamıştır. 6102 sayılı Türk Ticaret Kanunu 701. maddesi 3. bendi muhatabın veya düzenleyenin imzaları hariç olmak üzere poliçenin yüzüne atılan her imza aval şerhi sayılır, hükmünü içermektedir. Yine ...K'nun avale ilişkin hükümlerini düzenleyen ilgili maddelerinde aval verenin eşinin rızasının bulunması gerektiği yönünde bir düzenleme de bulunmamaktadır. Bu durumda ihtiyati haciz talep edenin isteminin borçlu avalist ... yönünden de kabulü gerekirken hukuki tavsihte hataya düşülerek yazılı şekilde karar verilmesi doğru görülmemiştir.
@@ -39,6 +43,8 @@ Borçlu .... bononun ön yüzüne keşideci ile birlikte imzalamıştır. 6102 s
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2016/5650 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/231435500)
 
 Davalı tarafından davaya cevap verilmemiş, davalı vekili yargılama sırasında, davacının ispat yükünü yerine getirmediğini ,dava konusu senetlere ilişkin davadan sonra ödeme yapıldığını belirterek, davacı tarafın borcunun kapanması nedeni ile yargılama giderlerinin davacılar üzerine bırakılmasını istemiştir.
 
@@ -51,6 +57,8 @@ Ayrıca dava konusu bonolarda davacıların hem dava dışı ... Köy Tarımsal 
 SONUÇ: Yukarıda açıklanan nedenlerle, hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2016/5061 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/233009700)
 
 Davacı vekili, müvekkilinin bonoya dayalı olarak başlattığı takibin davalıların itirazı üzerine durduğunu ileri sürerek itirazın iptaline ve %20 tazminata hükmedilmesini talep ve dava etmiştir.
 
@@ -68,6 +76,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davacının diğer temy
 
 ## Yargıtay 19. HD 2016/4357 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/212164800)
+
 Davalı vekili, davacının adının bononun tanzimi sırasında yazıldığını, davacının hem yetkilisi olduğu şirket adına hem de kefil olarak imza attığını, kaldı ki imzalardan birinin kaşenin altındaki boşluğa atıldığını, davacının benzer şekilde imzaladığı dava konusu dışındaki bir bonoya dayalı olarak başlattıkları icra takibinde davacının icra müdürlüğüne borcu kabul edip ödeme taahhüdünde bulunduğu, davacının kötüniyetli olduğunu bildirerek, davanın reddini istemiştir.
 
 Mahkemece, toplanan delillere göre, borçlu şirket temsilcisi davacının bonodan dolayı şahsen sorumlu olması için borçlu şirket kaşesi dışında senet üzerinde açığa atılmış bir imzanın bulunması gerektiği, dava konusu bonoda keşideci şirket yetkilisi olan davacının her iki imzasının da şirket kaşesi üzerine atıldığı, bu itibarla davacının şahsen sorumlu olmadığı, imzaların şirket adına atılmış olduğu, davalının iddia ettiği diğer icra dosyasındaki senetle ilgili kabul beyanı olmasının dava konusu takibi etkilemeyeceği gerekçeleriyle davanın kabulüne karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
@@ -79,6 +89,8 @@ Bu da ikinci imzanın aval için atıldığının göstergesidir. ...'un isminin
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2016/4240 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/230111300)
 
 Davacı vekili, müvekkilinin, yetkilisi olduğu şirketin davalıya olan borcu nedeniyle dava konusu bonoyu yetkilisi olduğu şirketi temsilen davalı şirket namına düzenleyip, şirketi temsilen imzalayarak verdiğini, bononun vadesinde ödenmemesi üzerine müvekkilini sorumlu göstermek kastıyla senedin kefil bölümüne sonradan müvekkilinin ad ve soyadı yazılarak takibe konulduğunu, müvekkilinin şirket kaşesi dışında açığa atılı bir imzasının bulunmadığını, aval olgusundan söz edilemeyeceğini, bonodan dolayı müvekkilinin davalıya borcu olmadığını iddia ederek borçlu olmadıklarının tespiti ile davalının tazminata mahkum edilmesini talep ve dava etmiştir.
 
@@ -94,6 +106,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle hükmün davalı yararına BOZULMASINA
 
 ## Yargıtay 12. HD 2016/3294 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/218696500)
+
 İİK'nun 50. maddesi göndermesiyle uygulanması gereken HMK'nun yetkiye ilişkin hükümleri uyarınca; bonoya dayalı olarak, borçlunun ikametgahının bulunduğu yerdeki genel yetkili icra dairesinde (HMK. 6.md.), bonoda öngörülen ödeme yerinde ancak, TTK'nun 689/3. maddesine göre ödeme yeri gösterilmeyen bonoda, tanzim yerinin ödeme yeri olduğunun kabulü gerekeceğinden, bononun tanzim yerinde icra takibi yapılabilir.
 
 Somut olayda, takip dayanağı bonoda tanzim yeri...olup itiraz eden borçlu avalistlerin bonodaki adreslerinin Kadıköy/İstanbul olduğu görülmektedir. Her ne kadar bonoda ...'e ilişkin yetki şartı bulunduğu, keşideci şirket ile lehtar şirketin tacir sıfatını haiz oldukları anlaşılmış ise de HMK'nun 17. maddesi gereğince, tacirler arasında düzenlenen yetki sözleşmesi lehtar ile keşideci borçlu arasında geçerlidir. İtiraz eden avalistler tacir olmadıklarından HMK'nun 17. maddesi uyarınca yapılan yetki sözleşmesi avalistleri bağlamaz.
@@ -103,6 +117,8 @@ Somut olayda, takip dayanağı bonoda tanzim yeri...olup itiraz eden borçlu ava
 SONUÇ : Borçlular ... ve ...'ın temyiz itirazlarının kabulü ile mahkeme kararının yukarıda (2) nolu bentte yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 19. HD 2016/2079 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/214963000)
 
 Davacı, davalı tarafından aleyhine yürütülen... sayılı dosyasında borcun sebebi olarak karzen ifadesinin belirtildiğini, davalıya borçlu olmadığını, davalının iddia ettiği karz ilişkisinin 6 aylık zamanaşımına tabi olduğunu ve zamanaşımı süresinin dolduğunu, davalının alacak belgesine sahip olmadığını ileri sürerek, takip nedeniyle davalıya borçlu bulunmadığının tespitini ve davalının %40 kötü niyet tazminatına mahkum edilmesini talep ve dava etmiştir.
 
@@ -116,6 +132,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2016/2034 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/229016200)
+
 Davalılar vekili, senet bedelinin müvekkillerince davacı lehdara ödendiği halde bedelsiz hale gelen senedin davacı tarafından iade edilmeyerek müvekkilleri aleyhine takibe konu edildiğini, tefecilik suçu ile ilgili olarak müvekkillerince davacı hakkında suç duyurusunda bulunulduğunu ve bu hususdaki davanın da derdest olduğunu bildirerek davanın reddini savunmuştur.
 
 Mahkemece, davalıların yemin teklifi üzerine davacı asil tarafından eda edilen yemin içeriği de gözetilerek davalılarca ödeme savunmasının kanıtlanamadığı gerekçesiyle davanın kabulüne, davalılar tarafından yapılan takibe itirazın iptaliyle, takibin devamına, asıl alacağın % 40'ı oranındaki icra inkar tazminatının davalılardan tahsiline karar verilmiş, hüküm davalılar vekilince temyiz edilmiştir.
@@ -128,6 +146,8 @@ SONUÇ : Yukarıda (1) nolu bentte açıklanan nedenlerle davalılardan ...'ın 
 
 ## Yargıtay 19. HD 2016/2030 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/229181600)
+
 Davalılar, senedin zamanaşımına uğradığını, ancak bedelini davacının avukatına ödediklerini, buna rağmen iade edilmeyerek bedelsiz hale gelen senedin takibe konu edildiğini bildirerek, davanın reddini istemişlerdir.
 
 Mahkemece, davalıların ödeme savunmalarını yazılı delillerle kanıtlayamadıkları gerekçesiyle davanın kabulüne, davalıların itirazlarının iptaline, takibin devamına, asıl alacak tutarı 30.000,00 TL' nin % 20'si oranındaki icra inkar tazminatının davalılardan tahsiline karar verilmiş, hüküm davalılardan ... tarafından temyiz edilmiştir.
@@ -137,6 +157,8 @@ Dava ve takip konusu bonoda davalılardan ... avalist olarak yer almaktadır. Bo
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün davalı ... yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2016/1578 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/216249300)
 
 Mahkemece tüm dosya kapsamına göre; 20/03/2015 vade tarihli 30/03/2015 ödeme günlü 11.419,82 TL bedelli bononun... Yapı İnşaat Dekorasyon Sanayi ve Ticaret Ltd.
 
@@ -152,6 +174,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle ihtiyati haciz talep eden/alacaklı veki
 
 ## Yargıtay 12. HD 2016/1092 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/216526700)
+
 Alacaklı tarafından bir adet bonoya dayalı olarak kambiyo senetlerine mahsus haciz yoluyla icra takibine başlandığı, örnek 10 numaralı ödeme emrinin tebliği üzerine keşideci borçlunun yasal sürede icra mahkemesine başvurarak imzaya itiraz ettiği, mahkemece HMK'nun 150/5. maddesi uyarınca dosyanın işlemden kaldırıldığı tarihten başlayarak üç ay içinde davanın yenilenmemesi sebebiyle davanın açılmamış sayılmasına karar verildiği anlaşılmaktadır.
 
 TTK'nun 776/1-f maddesi gereğince senette tanzim yerinin yazılı olması gereklidir. Aynı Kanun'un 777/4. maddesine göre ise tanzim edildiği yer gösterilmeyen bir bononun, tanzim edenin adının yanında yazılı olan yerde tanzim edilmiş sayılacağı hükme bağlanmıştır. Tanzim yeri olarak idari birim adı (kent, ilçe, bucak, köy gibi) yazılması yeterli olup ayrıca adres gösterilmesi zorunlu bulunmamaktadır. Senette bulunması zorunlu olan tanzim yeri ve tanzim edenin adresi senet keşidecisi için gerekli olup, TTK'nun 702. maddesi hükmüne göre, kimin için taahhüt altına girmiş ise, tıpkı onun gibi senetteki borçtan sorumlu olan avalistlerin adreslerinin senette yazılı olması hali yukarıda açıklanan zorunluluğu gidermez.
@@ -161,6 +185,8 @@ Somut olayda takibe dayanak yapılan senette TTK'nun 776/1-f maddesinde zorunlu 
 SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 19. HD 2016/956 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/228215000)
 
 Davalı vekili, davacı iddialarının doğru olmadığını zira davaya konu senedi keşideci olarak imzalayan ...'ın senette avalist olarak yer alan davacı şirketin yetkilisi olup davacı ünvanı yazılı ve iki imza atılmış şekilde senedin verildiğini ve avalist olarak davacının da sorumlu bulunduğunu bildirerek, davanın reddini savunmuş ve % 40 oranında tazminatın davacıdan tahsilini istemiştir.
 
@@ -178,11 +204,15 @@ SONUÇ : Yukarıda açıklanan nedenlerle hükmün asıl ve birleşen dosya dava
 
 ## Yargıtay 12. HD 2015/32805 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/187758300)
+
 Hal böyle olunca, borçlu ...ni üzerinde avale ilişkin bir imzası bulunmayan bu senetten dolayı alacaklıya borçlu olmadığı sabit ve borca itirazı kabul edildiğine göre, mahkemece İİK'nun 169/a- 6 maddesi uyarınca borca itirazın kabulü halinde takibin durması yerine iptaline karar verilmesi isabetsiz olup, kararın bu nedenle bozulması gerekir ise de; yapılan yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden kararın düzeltilerek onanması yoluna gidilmiştir.
 
 SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile ... İcra Hukuk Mahkemesi'nin 28.05.2014 tarih ve 2013/674 E., 2014/534 K. sayılı kararının hüküm bölümünde yer alan "…takibin iptaline …
 
 ## Yargıtay 12. HD 2015/31753 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/184714300)
 
 6102 sayılı ...'nun 778. maddesinin göndermesi ile uygulanması gereken aynı Kanun'un 702. maddesinin birinci bendine göre, aval veren kişi kimin için taahhüt altına girmiş ise aynen onun gibi sorumlu olur. Bu hükümden anlaşılması gereken, aval veren ile lehine aval verilenin sorumluluklarının (şartı ve derecesinin) aynı olduğudur. Aval verenin sorumluluğu, şekil ve ehliyet yönünden geçerli bir aval beyanının varlığına bağlıdır. Bu husus ...'nun 702. maddesinin ikinci bendinde; "aval veren kişilerin teminat altına aldığı borç şekle ait noksandan başka bir sebepten dolayı batıl olsa da aval verenin taahhüdü geçerlidir" hükmü ile açıklanmaktadır. Bu hükümden, lehine aval verilen bono borçlusunun borcu, şekil noksanlığından başka bir nedenle bâtıl olsa bile, aval verenin taahhüdünün geçerli olduğu anlaşılmaktadır.
 
@@ -191,6 +221,8 @@ SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile ... İcra Huku
 SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2015/31577 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/184261200)
 
 Takip dayanağı bononun tanzim tarihi itibariyle uygulanması gereken 6762 sayılı...'nun 688 /6. maddesi hükmüne göre, bonoda tanzim tarihinin bulunması zorunludur. Ancak bu tarihin gerçeğe uygun olması gerekmez. Düzenlenme tarihinin yeri konusunda kanunda bir açıklık olmayıp, tarih kural olarak senet metninin dışında sağ üst köşesinde belirtilir. Bundan başka bir yere örneğin keşidecinin imzasının yanına atılmasıda mümkündür. Ancak her halde bu tarihin düzenlenme tarihi olduğu açıkca anlaşılmalıdır. (Prof. Dr. ..., Kıymetli Evrak Hukuku ( Ankara; ... Yayınevi,1997) Sayfa 467).
 
@@ -202,6 +234,8 @@ SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararın�
 
 ## Yargıtay 12. HD 2015/30197 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/163975700)
+
 İcra takibinin dayanağı olan bonoda alacaklının lehtar olup, borçlunun ise keşideci lehine aval veren olduğu görülmektedir. Bu durumda, lehtar ile imzaya itirazı kabul edilen avalist doğrudan ilişki içinde olduğundan, aval imzasının adı geçene ait olup olmadığını bilebilecek durumdadır. Aval imzasının, borçlunun eli ürünü olduğunu kontrol etmeden ya da imzanın huzurunda atılmasını sağlamadan bonoyu alan alacaklı, imzaya itirazı kabul edilene karşı başlattığı takipte en azından ağır kusurlu kabul edileceğinden tazminat ile sorumlu tutulması gerekir.
 
 …
@@ -210,16 +244,22 @@ SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukar
 
 ## Yargıtay 12. HD 2015/28619 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/402027000)
+
 Alacaklı tarafından iki adet bonoya dayalı olarak kambiyo senetlerine mahsus haciz yoluyla icra takibine başlandığı, örnek (10) numaralı ödeme emrinin tebliği üzerine borçlunun yasal sürede icra mahkemesine yaptığı başvuruda, dayanak bonoda bulunan imzayı şirket temsilcisi sıfatıyla şirket adına attığını, bonodan sorumlu olmadığını ileri sürerek borca itirazda bulunduğu, mahkemece itirazın reddine karar verildiği anlaşılmaktadır.Dairemizin yerleşik içtihatlarına göre, senetten dolayı sorumluluk için tek imza yeterli olup, şirket yetkilisi tarafından da olsa, şirket kaşesi olmadan ya da şirket kaşesi dışına atılan ikinci imza, aval olarak kabul edilir ve bu imza sahibi borçtan şahsen sorumlu olur. Ancak her iki imza da şirket kaşesi üzerine atılmışsa, burada artık aval olgusundan söz edilemez.Somut olayda takip konusu bonoların ön yüzünde bulunan her iki imzanın da keşideci şirket kaşesi üzerine şirket yetkilisi ve borçlu ... tarafından atıldığı görülmektedir. Buna göre atılan ikinci imza aval şerhi olarak kabul edilemez.
 Başka bir anlatımla her iki imza da borçlu şirket yetkilisi ... tarafından şirket yetkilisi sıfatıyla borçlu şirketin kaşesi üzerine atılmış olup, bu durumda şirket yetkilisi ... borçtan sorumlu tutulamaz.O halde mahkemece adı geçenin borca itirazının kabulü ile hakkındaki takibin İİK'nun 169/a-5 maddesi gereğince durdurulmasına karar verilmesi gerekirken, yazılı gerekçeyle hüküm kurulması isabetsizdir.SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428.
 
 ## Yargıtay 12. HD 2015/27757 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/405527100)
 
 Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlular tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :Alacaklı tarafından bonoya dayalı olarak başlatılan kambiyo senetlerine mahsuz haciz yolu ile takipte borçlu avalistlerin yetkiye itiraz ettiği, mahkemece bonoda kararlaştırılan yetki anlaşması geçerli olup, avalistleri bağladığı gerekçesi ile yetki itirazının reddine karar verildiği görülmektedir.İİK.nun 50. maddesi göndermesiyle uygulanması gereken HMK'nun yetkiye ilişkin hükümleri uyarınca;bonoya dayalı olarak, borçlunun ikametgahının bulunduğu yerdeki genel yetkili icra dairesinde (HMK. 6.md.), bonoda öngörülen ödeme yerinde ancak, TTK'nun 689/3. maddesine göre ödeme yeri gösterilmeyen bonoda, tanzim yerinin ödeme yeri olduğunun kabulü gerekeceğinden, bononun tanzim yerinde icra takibi yapılabilir.
 
 Somut olayda takip dayanağı bonoda tanzim yerinin ...olduğu, itiraz eden avalistlere ... adresinde ödeme emri tebliğ edildiği, tanzim eden ve lehtar şirketin tacir sıfatını haiz oldukları anlaşılmaktadır. HMK'nun 17. maddesi gereğince tacirler arasında düzenlenen yetki sözleşmesi lehtar ile tanzim eden borçlu arasında geçerlidir.İtiraz eden avalistler tacir olmadıklarından HMK'nun 17. maddesi uyarınca yapılan yetki sözleşmesi kendilerini bağlamaz.O halde mahkemece borçlular yönünden yetki itirazının kabulü gerekirken yazılı gerekçe ile reddine karar verilmesi isabetsizdir.SONUÇ: Borçluların temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 19. HD 2015/17351 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/138732700)
 
 Davacı vekili, müvekkilinin 5.2.2009 tanzim 10.10.2009 vade tarihli 40.000 TL bedelli bononun son cirantası-hamili olduğunu, bononun borçluları davalılar aleyhine girişilen genel haciz yolu ile takibe haksız olarak itiraz edildiğini, dayanak senedin zamanaşımına uğradığını, bu nedenle kambiyo senetlerine özgü takibe konu yapıldığını, senette “nakten” kaydının bulunduğunu, zamanaşımı süresinin 10 yıl olduğunu ileri sürerek, itirazın iptali ile takibin devamına, %20 icra inkar tazminatının davalılardan tahsiline karar verilmesini talep ve dava etmiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2025/3103 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181234100)
+
 Davacı vekili dava dilekçesinde; ... . İcra Müdürlüğü’nün 2022/10228 Esas sayılı dosyasında borçlu davalı şirketine karşı girişilen kambiyo senetlerine mahsus iflas yolu ile takipte, davalı tarafın yasal süresi geçmiş olmasına rağmen borcunu ödemediğini, davalı aleyhine yapılan takibin kesinleştiğini, borçlu davalının itiraz ve şikayet hakkının da kalmadığını, mahkemece verilecek depo kararına rağmen borcunu ödememesi halinde davalı şirketin iflasına karar verilmesini talep etmiştir.
 
 …
@@ -39,6 +41,8 @@ Kural olarak, kambiyo senetleri ve onlardan biri olan bono ilişkisine esas teş
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2024/4505 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1124983600)
 
 Davacı vekili; müvekkilinin çiftçilik ve hayvan alım satım işiyle uğraştığını, davalıya 13.05.2010 tarihinde satmış olduğu 5 büyükbaş hayvan karşılığında kendisinden 13.000,00 TL bedelli bono aldığını, davalının hayvanları teslim almasına rağmen bonoda yazılı bedeli halen ödemediğini ileri sürerek; 13.000,00 TL’nin satış tarihinden itibaren işleyecek ticari faiziyle birlikte davalıdan tahsilini istemiştir.
 
@@ -58,6 +62,8 @@ Temyiz olunan Mahkeme kararının 6100 sayılı Kanun'un Geçici 3 üncü maddes
 
 ## Yargıtay 3. HD 2024/3138 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1095191700)
+
 Davacı vekili; davalı tarafından müvekkili davacı aleyhinde icra takibi başlatıldığını, davalının icra takibini keşidecisi ..., lehtarı ..., tediye tarihi 30.11.2011 olan 12.500,00 TL bedelli iki adet zamanaşımına uğramış bonoya dayandırdığını ancak davalının senetlerin yetkili hamili, müvekkilinin de senetlerin borçlusu olmadığını, zamanaşımına uğramış bir bononun hamilinin senet bedelinin ödenmesini ancak keşidecisinden talep edebileceğini, müvekkili tarafından bankada ciro yapıldıktan sonra davalı lehine yapılmış herhangi bir ciro bulunmaksızın davalının senetleri ele geçirdiğini, kambiyo senedi vasfını yitirmiş olan senetlerde yazılı hakkın ancak alacağın temliki yoluyla devredilebileceğini ancak alacağın temliki sonucunu doğuran bir cironun senette yer almadığını ileri sürerek; icra takibi tutarında borçlu olmadığının tespitine ve davalının tazminata hükmedilmesini talep etmiştir.
 
 …
@@ -74,6 +80,8 @@ Temyiz olunan Mahkeme kararının 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu
 
 ## Yargıtay 3. HD 2024/1400 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1061109900)
+
 Davacı vekili; davalı ve dava dışı ...ile birlikte Çayyolu Gordion Alışveriş Merkezi inşaatında taşeronluk üstlendiklerini, iş yapılırken alınan tüm hak edişlerin davalının banka hesabına yatırıldığını, işin bitimine müteakip elde edilen kârın taraflarca paylaşılma yoluna gidildiğini, davalının hesabına yatan paraları harcaması nedeniyle davacının alacağını ödeyemediğini, karşılığında Ankara 23. İcra Müdürlüğünün 2009/5935 E. sayılı dosyasına konu senedi ciro ederek davacıya verdiğini, takip sırasında 6.000,00 TL ödeme yapıldığını ancak Ankara 12.
 
 …
@@ -87,6 +95,8 @@ Her ne kadar davaya konu işbu senet kambiyo senedi vasfını haiz olmayıp teme
 Davacı vekilinin asıl davada faiz türüne yönelik temyiz itirazlarının kabulü ile temyiz olunan kararın hüküm fıkrasının (1) numaralı bendinde yer alan “yasal faizi” ibaresinin çıkartılarak yerine ''avans faizi” ibaresinin yazılması suretiyle hükmün DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 11. HD 2023/5014 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/960601500)
 
 Davacılar vekili, müvekkili şirketin aldığı bir ihale kapsamında iş makinelerinin ve diğer araçlarının akaryakıtlarının davalıdan alınacağının kararlaştırıldığını, ileride alınacak akaryakıt için 300.000,00 TL tutarındaki bononun teminat amacıyla davalıya verildiğini, süreç içinde alınan akaryakıt bedellerinin nakit ve çek ile davalıya ödendiğini, davalının toplamda 586.742,27 TL'lik kestiğini, müvekkilinin ise toplam 337.000,00 TL ödeme yaptığını, istihkaklarını zamanında alamayan müvekkilinin fatura ödemelerinde aksaklık yaşadığı için 400.000,00 TL tutarındaki çeki davalıya verdiğini, davalının da bu çeklere dayalı Erdemli İcra Müdürlüğünün 2009/4458 E. sayılı dosyası ile takip başlattığını, müvekkilinin takip dosyasına 398.812,86 TL’nin üzerinde ödeme yaptığını, icra takibi devam ederken davalının teminat amaçlı 300.000,00TL tutarındaki senedi de üzerine malen kaydını yazıp Erdemli İcra Müdürlüğünün 2010/3542 E. sayılı dosyası ile takibe koyduğunu, davacıların böyle bir borcunun bulunmadığını ileri sürerek Erdemli İcra Müdürlüğünün 2010/3542 E. sayılı dosyasına konu 300.000,00 TL tutarındaki bono nedeniyle müvekkillerinin borçlu olmadığının tespitini talep etmiştir.
 
@@ -103,6 +113,8 @@ Davalı vekili, davaya konu senette teminat olduğuna dair bir ibarenin yer alma
 Mahkeme kararının ONANMASINA …
 
 ## Yargıtay 11. HD 2022/8251 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/875738900)
 
 Davalı vekili, YSF şirketinin borçlarını devralan davacı ile taraflar arasındaki protokole göre davalının cari hesap borcuna karşılık olarak davacı şirketin dava dışı kurumdan olan 228.889.16 TL alacağının müvekkili şirkete temlik edilmesinin hüküm altına alındığını, bunun üzerine bu hak ve alacaklarını temlik ettiğini, aynı protokole göre diğer şirketinin yani davacı şirketin borcuna karşılık 6 adet senedi de verdiğini, borcun ödenmemesi üzerine takip başlatıldığını ve halen borcun ödenmediğini, YSF şirketinin borçlarını devralan davacının müvekkili şirkete Dolar hesabından 73.733.74 USD, Euro hesabından 28.657.73 Euro ve Türk Lirası hesabından da 185.000.- TL borcunun olduğunu, YSF'den devralınan bu borcun davacı şirket tarafından halen ödenmediğini, savunarak, davanın reddini karar verilmesini talep etmiştir.
 
@@ -124,6 +136,8 @@ Buna göre tarafların bononun düzenleme sebepleri bakımından ileri sürdükl
 SONUÇ: Yukarıda açıklanan nedenlerle, davacının temyiz isteminin kabulü ile İlk Derece Mahkemesince verilen karara yönelik istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının BOZULARAK KALDIRILMASINA …
 
 ## Yargıtay 9. HD 2022/5115 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/765641300)
 
 Davacı vekili dava dilekçesinde özetle, davalı ...Ş.’nin 26 Haziran 1984 tarihinden bu yana metal işkolunda faaliyet gösteren bir işveren sendikası olan Türkiye Metal Sanayicileri Sendikası'nın (MESS) üyesi olduğunu, bu çerçevede söz konusu üyenin ilgili kanun ve tüzük hükümleri gereği üyelik aidatını Sendikaya zamanında ödemekle yükümlü olduğunu, MESS Üyelik Aidatı, Grev ve Lokavt Yardım Fonu Yönetmeliği'nin “Aylık üyelik aldatı” başlıklı 2. maddesinde de, üyelerden Sendika gayelerini tahakkuk ettirmek ve faaliyetlerini karşılamak üzere Yönetmelik'te belirlenen usul ve esaslar dairesinde aylık üyelik aidatı tahsil edileceği hususuna yer verildiğini, MESS Anatüzüğü'nün “Üyelik aidatı” başlıklı geçici maddesi ile aylık üyelik aidatının, üyenin bir takvim ayı içinde hizmet erbabına yapmış olduğu ve vergi dairesine muhtasar beyanname ile beyan ettiği aylık ücret ödemeleri toplamının binde altısı olarak düzenlendiğini, davalının, müvekkil sendikaya olan ve MESS Anatüzüğü ile MESS Üyelik Aidatı, Grev ve Lokavt Yardım Fonu Yönetmeliği’nde belirtilen esaslar çerçevesinde hesap edilen aylık üyelik aidatı borçlarına karşılık olarak toplam yedi adet senet/bono tanzim ettiğini ancak toplam
 217.650,00 TL tutarındaki bu senetleri ödemediğini, ödenmeyen aylık üyelik aidat borçlarından dolayı ...
@@ -148,6 +162,8 @@ Temyiz olunan, İlk Derece Mahkemesi kararına karşı istinaf başvurusunun esa
 
 ## Yargıtay 9. HD 2021/11145 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686528100)
+
 Davacı, asıl davada ... 6. İcra Müdürlüğünün 2014/3715 esas sayılı takip dosyasında takibe konulan ...
 
 …
@@ -170,6 +186,8 @@ Temyiz olunan kararın, yukarıda yazılı sebepten BOZULMASINA …
 
 ## Yargıtay 13. HD 2020/4713 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/583792300)
+
 Davacı, ... 11.
 
 …
@@ -187,6 +205,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle kararın davalı yararına BOZULMASINA 
 
 ## Yargıtay 13. HD 2019/10435 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/563960400)
+
 Davacı, davalıdan aldığı 01.02.2010 vadeli senedin vade tarihinde ödenmediğini, davalının iş bu senetteki imzanın kendisine ait olmadığından bahisle itirazda bulunduğunu, halen dahi alacağını tahsil edemediğini ve mağdur olduğunu bu nedenle davalıdan bu senet sebebi ile alacağının tespiti ile alacağının davalıdan tahsiline karar verilmesini istemiştir.
 
 Davalı, davanın reddini dilemiştir.
@@ -202,6 +222,8 @@ Mahkemece, zamanaşımına uğrayan bononun yazılı delil başlangıç niteliğ
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan kararın davalı yararına BOZULMASINA …
 
 ## Yargıtay 17. HD 2019/5474 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/525060100)
 
 Davacı vekili, müvekkili bankanın borçlular ..., ... ve ... Çelik Ltd. Şti.'nden alacakları dolayısıyla İskenderun 4.
 
@@ -226,6 +248,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 19. HD 2018/5565 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/466239500)
+
 Davacı, davalı firma ile mobilya imalatı ve teslimi konusunda 14.04.2014 tarihli sipariş formunda belirtildiği üzere 24.750,00 TL’ye anlaştıklarını, davalı firmaya 6 adet senet verdiğini, senetler tanzim edilirken davalı firmanın talebi üzerine kefil olarak senedin lehtar kısmına dava dışı ... Ltd.
 
 …
@@ -244,6 +268,8 @@ SONUÇ : Yukarıda belirtilen nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2018/3970 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/449707300)
+
 Davacı vekili, 10.03.2010 keşide tarihli 4.700,00 TL bedelli çeke dayalı davalı aleyhine icra takibi başlattığını,davalının itiraz ettiğini, itirazının haksız olduğunu ileri sürerek davalının icra takibine itirazının iptalini ve davalı aleyhine %20’den aşağı olmamak üzere icra inkar tazminatına hükmedilmesini talep ve dava etmiştir.
 
 Davalı, davaya cevap vermemiştir.
@@ -256,6 +282,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 20. HD 2018/3916 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/426934000)
+
 Dava, alacak istemine ilişkindir.
 
 …
@@ -263,6 +291,8 @@ Dava, alacak istemine ilişkindir.
 Türk Ticaret Kanununun 661. maddesi uyarınca zamanaşımına uğramış bir bonoda yazılı alacak, temel ilişkiye dayanılmak suretiyle talep edilebilir. O ilişkiden doğan bir alacağın bulunduğu ve alacak miktarını kanıtlama yükümlülüğü de davacı tarafa aittir. Hukuk Genel Kurulunun 04.04.2007 gün ve 2007/13-153 E.-2007/183 K. sayılı kararında da benimsendiği gibi "Zamanaşımına uğrayan ve imzası inkar edilmeyen bono, temel borç ilişkisi bakımından yazılı delil başlangıcı niteliğindedir." Buna göre, zamanaşımına uğramış bir bono, kambiyo senedi vasfını yitireceğinden, eldeki uyuşmazlığın da kambiyo senedinden kaynaklandığı kabul edilemeyecektir. Bu durumda davanın mutlak ticari nitelikte bulunmamasına ve temel ilişkiden kaynaklı olarak alacak talep edildiğine göre uyuşmazlığın, genel hükümler çerçevesinde asliye hukuk mahkemesinde görülüp sonuçlandırılması gerekmektedir.
 
 ## Yargıtay 19. HD 2017/1425 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/394663600)
 
 Davacı vekili, davalıdan alacağı olan iki adet senedin tahsili için ... 7. İcra Müdürlüğünün 2009/28255 E. sayılı dosyası ile kambiyo senetlerine mahsus icra takibi başlatılmış ise de; borç ödenmediği gibi borçlu tarafından takip sonrası zaman aşımı nedeniyle istem üzerine ...
 

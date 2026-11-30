@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2022/7053 E., 2025/3788 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191449800)
+
 Giresun İli, Piraziz ilçesi,..., ..., ... ada, ... parsel sayılı taşınmazın sağlık tesis alanı olan kullanım şeklinin park alanı olarak değiştirilmesini de içeren 1/5000 ölçekli revizyon nazım ve 1/1000 ölçekli revizyon uygulama imar planlarına yapılan itirazın reddine ilişkin Piraziz Belediye Meclisinin ... tarihli, ... sayılı kararının iptali istenilmiştir.
 
 …
@@ -81,6 +83,8 @@ kullanımlarının büyük bir kısmının iptaline karar verildiği hususu da d
 
 ## Danıştay 6. D. 2021/6943 E., 2025/2608 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161414400)
+
 Bursa ili, Gemlik ilçesi, ... Mahallesi, ..., ..., ..., ..., ..., ..., ..., ..., ... ve ... sayılı parselleri kapsayan alanda 3194 sayılı İmar Kanununun 18. ve 2981 sayılı Kanunun EK-1 maddesi uyarınca parselasyon yapılmasına ilişkin ... tarih ve ... sayılı büyükşehir belediye encümeni kararının iptali istenilmiştir.
 
 …
@@ -101,6 +105,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2021/9621 E., 2025/2572 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163925800)
+
 Özelleştirme Yüksek Kurulunun ... tarih ve ... sayılı kararının süresinin dolduğu, 20.08.2020 tarihli 2836 sayılı Cumhurbaşkanlığı kararı ile onaylanan çevre düzeni ve imar planlarına askı süresi içinde yapılan itirazların yasal süresi içerisinde değerledirilmediği, 245 gün sonra değerlendirilerek itirazların kısmen kabul kısmen reddedillerek alınan 22.04.2021 tarihli, 3905 sayılı Cumhurbaşkanı kararının Mekansal Planlar Yapım Yönetmeliğinin 33. maddesinin 5. fıkrasına aykırı olduğu, dava konusu parsellerin doğal ve arkeolojik sit alanında olmasına rağmen özelleştirme kapsamına alındığı, mera vasfında olan taşınmazların yapılaşmaya açılamayacağı, uyuşmazlık konusu imar planı değişikliklerinde nüfus projeksiyonlarının bulunmadığı, ilavesi olan imar planlarındaki yol şemasına aykırı yol kullanımı getirildiği, plan yapım yeterliği ve karnesi bulunmayan ... Müteahhitlik Anonim Şirketi tarafından hazırlandığı bu nedenlerle iptali gerektiği ileri sürülmektedir.
 
 …
@@ -120,6 +126,8 @@ Dava konusu işlemin İPTALİNE …
 
 ## Danıştay 6. D. 2021/6833 E., 2025/2337 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161824800)
+
 Aydın-Muğla-Denizli Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planının usule ve mevzuata uygun olmadığı, Mülga Çevre Düzeni Planlarına Dair Yönetmelik'te 1/50.000 ve 1/100.000'de “Doğal Karakteri Korunacak Alanlar” gösterimlerine yer verildiği, oysa ki ilan edilen çevre düzeni planında “Doğal ve Ekolojik Yapısı Korunacak Alan” denildiği anılan gösterimin Yönetmelikte bulunmadığı, mevzuat dışına çıkılarak üretildiği, dava dilekçesi ekinde sunulan uzman görüşünde belirtildiği üzere alanın Ege Bölgesi Bodrum Yarımadası Önemli Doğa Alanı (ÖDA NO: ...) sınırları içinde olmadığı, önemli doğa alanının sınırları içinde yer almış olsa dahi, önemli doğa alanının Türkiye için ulusal veya uluslararası ölçekte yasal bir bağlayıcılığı olmaması nedeni ile ilgili karara yasal bir dayanak olarak sunulmasının açıkça hukuka aykırı olduğu, alanın hali hazırda 3. derece doğal sit alanı stalüsünde olduğu, plan kararı ile bu statünün üzerinde, bu statüyü geçersiz kılacak bir koruma kararı getirilmesinin bu kararın da bilimsel yöntemlerle değil şehir ve bölge plancılarının teklifi ile onay mercilerinin inisiyatifi ile alınmış olmasının şehircilik ilkeleri ve planlama esaslarına aykırı olduğu, alanın
 bilimsel ve ekolojik çalışmalar yapılmadan “Doğal ve Ekolojik Yapısı Korunacak Alan” kararıyla yapılaşmaya tamamen kapatıldığı, dava dilekçesi ekinde bilimsel değerlendirme raporunda da görüleceği üzere davaya konu alanın, tür kompozisyonu ve habitat durumu, ulusal ve uluslararası ekolojik kriterler açısından “Doğal ve Ekolojik Yapısı Korunacak Alan” özelliği göstermediği ve alanla ilgili herhangi bilimsel ekolojik bir çalışma yapılmadan ve doğal değerleri ortaya konulmadarı (nesli tehlike altında, endemik, nadir türlerin varlığı) “Doğal ve Ekolojik Yapısı Korunacak Alan” olarak ilan edilerek mülkiyet hakkının kısıtlandığından dava konusu çevre düzeni planının taşınmazları yönünden iptali gerektiği ileri sürülmüştür.
 
@@ -136,6 +144,8 @@ oluşabilecek nüfus ve yapı yoğunluğunun aşırı ısınmaya sebep olacağı
 Çevre düzeni planlarının leke plan olmaları nedeniyle uygulama imar planları gibi değerlendirilmeyeceği gerektiğinde şüphe bulunmamaktadır. Ancak çevre düzeni planı ile getirilen bölgesel kullanım kararların mekansal plan kademelenmesinde üst sırada bulunduğu ve imar planlarını yönlendirici etkisi göz önünde bulundurularak çevre mevzuatı ve planlama esaslarına uygun kararlar olup olmadığının denetlenmeye elverişli şekilde gerekçeleriyle somut olarak ortaya konulması yasal zorunluluktur.
 
 ## Danıştay 6. D. 2022/8328 E., 2025/2247 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163016900)
 
 Uyuşmazlığa konu alana yönelik olarak dava konusu imar planlarında belirlenen fonksiyonların alanın kendi içerisinde ve çevresi ile birlikte ulaşım kademelenmesi yönünden incelenerek, belirlenen yol kullanımlarının planlama esasları ve şehircilik ilkeleri yönünden uygunluğuna ilişkin değerlendirmeler açısından;
 
@@ -172,6 +182,8 @@ Dava konusu işlemin iptali ile ödenen ... TL tutarın davacılara iadesine ili
 
 ## Danıştay İdare Dava Daireleri Kurulu 2025/692 E., 2025/1084 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1172641200)
+
 Şanlıurfa ili, ... ilçesi, ... Mahallesi, ... ada ... (yeni ... ada, ... ve ... ile ... ada ...) parsel sayılı taşınmaza ilişkin olarak 09/04/2021 tarih ve 3804 sayılı Cumhurbaşkanı kararı ile onaylanan 1/5000 ölçekli nazım ve 1/1000 ölçekli uygulama imar planının iptali istenilmiştir.
 
 …
@@ -191,6 +203,8 @@ Davaya konu plan değişikliği işlemleri, önerilen kullanım kararları açı
 Dava konusu işlemin İPTALİNE …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2025/30 E., 2025/434 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1151139300)
 
 …
 

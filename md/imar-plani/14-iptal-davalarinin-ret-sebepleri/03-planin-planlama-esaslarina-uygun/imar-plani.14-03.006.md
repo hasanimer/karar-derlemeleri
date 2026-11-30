@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2023/4025 E., 2023/9708 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043285300)
+
 Uyuşmazlık konusu taşınmazın Antalya-Burdur-Isparta Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planında tercihli kullanım alanı olarak planlandığı getirilen kullanım kararının üst ölçekli plan kararlarına aykırı olduğu, taşınmazın zeytinlik alan ve tarım alanı özelliklerini göstermediği, zeytinlik alanı olarak belirlenmesinin kamu yararına, planlama esaslarına ve şehircilik ilkelerine aykırı olduğu ileri sürülmüştür.
 
 …
@@ -36,6 +38,8 @@ Antalya-Burdur-Isparta Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Plan
 “Tescilli Kültür Varlığı Koruma Alanı (KA)” olarak işlenmesinin şehircilik ilkelerine ve planlama esaslarına uygun olduğu ifade edilmiştir.
 
 ## Danıştay 6. D. 2022/7729 E., 2023/9707 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043305300)
 
 Uyuşmazlık konusu taşınmazın Antalya-Burdur-Isparta Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planında tercihli kullanım alanı olarak planlandığı getirilen kullanım kararının üst ölçekli plan kararlarına aykırı olduğu, taşınmazın zeytinlik alan ve tarım alanı özelliklerini göstermediği, zeytinlik alanı olarak belirlenmesinin kamu yararına, planlama esaslarına ve şehircilik ilkelerine aykırı olduğu ileri sürülmüştür.
 
@@ -52,6 +56,8 @@ olduğu ifade edilmiştir.
 
 ## Danıştay 6. D. 2023/5271 E., 2023/9138 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1091094500)
+
 …
 
 ... ili, ... ilçesi, ... (...) Mahallesi, ... ada, ... parsel sayılı taşınmazın bulunduğu alanda ... Büyükşehir Belediye Meclisinin ... tarihli, ... sayılı kararı ile onaylanan 1/5000 ölçekli... Koruma Amaçlı Nazım İmar planı ve ... Belediye Meclisinin ... tarihli, ... sayılı kararı ile onaylanan 1/1000 ölçekli ... Koruma Amaçlı Uygulama İmar Planının, anılan yerin kamulaştırılması amacıyla ... Üniversitesi Yönetim Kurulunca alınan ... tarihli, ... sayılı kamu yararı kararının ve kamulaştırma işleminin iptali istemiyle açılan davanın reddine ilişkin... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararına karşı yapılan istinaf başvurusunun Danıştay Altıncı Dairesinin 06/10/2021 tarih ve E:2019/786, K:2021/10749 sayılı bozma kararına uyularak, kabulü ile anılan mahkeme kararının kaldırılması, dava konusu işlemlerin iptali yolunda ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen ... tarihli, E:..., K:... sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
@@ -65,6 +71,8 @@ DANIŞTAY TETKİK HAKİMİ ...'IN DÜŞÜNCESİ: Dosyanın incelenmesinden, dava
 ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen ... tarihli, E:..., K:... sayılı karar ve dayandığı gerekçe hukuk ve usule uygun olup bozulmasını gerektirecek bir sebep bulunmadığından, anılan kararın ONANMASINA …
 
 ## Danıştay 6. D. 2022/1491 E., 2023/8458 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044813800)
 
 …
 
@@ -85,6 +93,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2023/4248 E., 2023/7120 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1021884400)
+
 …
 
 ... İdare İdare Mahkemesinin ... tarihli, E: ..., K:... sayılı kararında; yerinde yaptırılan keşif ve bilirkişi incelemesi sonucu düzenlenen rapor ile dosyadaki bilgi ve belgelerin birlikte değerlendirilmesinden, davaya konu plan notu ilavesini içeren imar planı değişikliğinin, 1980’li yılların başında onaylanan ve kısmi değişikliklerle halen yürürlükte olan imar planlarındaki yapılaşma koşullarını bazı parseller özelinde farklılaştıran ve bu kapsamda plan bütünlüğünü bozan 1985 ve 1986 tarihli işlemlerin devamı niteliğinde olduğu, bu yönüyle yapılan plan değişikliğinin Mekânsal Planlar Yapım Yönetmeliğinin 26. maddesinin 1. bendinde yer alan, "imar planı değişikliklerinin plan ana kararlarını, sürekliliğini, bütünlüğünü, sosyal ve teknik altyapı dengesini bozmayacak nitelikte olması” yönündeki planlama ilkesine ve plan bütünlüğünü etkileyecek nitelikte olduğu, aynı yapı adası içerisinde yer alan parseller arasında yapılaşma hakları açısından farklılıklar oluşturması nedeniyle planlamanın eşitlik ilkesine aykırılık teşkil ettiği sonucuna varılmıştır.
@@ -102,6 +112,8 @@ Uyuşmazlığa bu açıdan bakıldığında, önceki imar planı notu ile yapıl
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:...
 
 ## Danıştay 6. D. 2021/1046 E., 2023/6645 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009164300)
 
 Temyize konu kararda;
 Dairemizin 08/10/2019 tarih ve E:2015/10399,K:2019/8711 sayılı bozma kararına uyularak mahallinde yaptırılan keşif ve bilirkişi incelemesi sonucu düzenlenen bilirkişi ve ek bilirkişi raporu ile dava dosyasındaki bilgi ve belgelerin incelenmesinden, uyuşmazlık konusu taşınmazında içinde yer aldığı mevcut durumda yüksek katlı yapılaşmaların bulunduğu bölgenin bir kısmının yüksek ve orta yoğunluklu konut alanı olarak planlanmasına karşın davacının taşınmazının az yoğunluklu konut alanı olarak planlandığı, dava konusu taşınmazın bulunduğu alan ve çevresinde planlanan konut alanlarına yönelik öngörülen yoğunluk kararlarının üst ölçekli plan kararlarına, plan bütünlüğüne, şehircilik ilkelerine, planlama tekniklerine, planlamanın hakkaniyet ve eşitlik ilkelerine aykırı olduğu, öngörülen yoğunluk kararları açısından ölçekler arası tutarlılığın sağlanamadığı, doğal veriler, mevcut yapılı çevre, işlevsel kurgu, ulaşım şeması, mülkiyet dokusu kadastral durum, mekanın algı, biçim ve estetiğine bağlı değişkenler ile ilişkilendirilmiş bir yoğunluk dağılımı kurgusu oluşturulamadığı, taşınmaz ve çevresinde herhangi bir fiili, hukuki, bilimsel ve teknik zorunluluk bulunmamasına rağmen birbirine
@@ -123,6 +135,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize 
 
 ## Danıştay 6. D. 2020/10044 E., 2023/6371 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1005388400)
+
 Manisa ili, Yunusemre İlçesi, … Mahallesi, …, …, …, …, …, …, …, …; … Mahallesi, …; … Mahallesi, … ve … Mahallesi, … parsel sayılı taşınmazların tarım alanı olarak belirlenmesine ilişkin 10.10.2018 tarihinde onaylanan İzmir-Manisa Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planı değişikliği ile anılan plana davacı tarafından askı süresi içinde yapılan 12.11.2018 tarihli itirazın zımnen reddine dair işlemin iptali istenilmektedir.
 
 …
@@ -136,6 +150,8 @@ artmadığı, davacının itirazına konu Muradiye Mahallesinin nüfusunun yakla
 1369 sayılı parselin mutlak tarım arazisi niteliğinde olmasına karşın, dava konusu plan değişikliği ile parsele ilişkin "tarım arazisi" kararının "kentsel gelişme alanı"na dönüştürülmesinin imar mevzuatına aykırı olduğu; uyuşmazlığa konu diğer parsellerin ise dikili tarım arazisi ve mutlak tarım arazilerinden oluştuğu, parselleri çevreleyen diğer araziler ile bir tarımsal bütünlük oluşturduğu, parsellerin tarım dışı amaçla kullanımının planlanmasının uygun olmadığı, parsellerin bulunduğu alan ve yakın çevresinde kentin bu yöne büyümesini sağlayacak kentsel arazi kullanımı öngörülmediği, bölgede "kentsel gelişme alanı" öngörülmüş olmasının rasyonel bir dayanağının bulunmadığı, bu büyüklükteki "kentsel gelişme alanı"nın yapılaşması durumunda Manisa merkez kent lekesi ve bu alan arasındaki verimli tarım toprakları üzerinde büyük bir yapılaşma baskısı oluşacağı, bu çerçevede bölgede kentsel yerleşim lekesinin mevcut imar planı kararları ile sınırlandırılması amacı ile yapılan plan değişikliğinin şehircilik ilkelerine, planlama esaslarına, plan bütünlüğüne, imar mevzuatına uygun olduğu belirtilmiştir.
 
 ## Danıştay 6. D. 2019/17448 E., 2023/6157 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1005387100)
 
 …
 
@@ -159,6 +175,8 @@ Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile an�
 
 ## Danıştay 6. D. 2019/16947 E., 2023/6156 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1005386600)
+
 …
 
 ... İdare İdare Mahkemesince verilen … tarih ve E:…, K:…, sayılı kararda; yerinde yapılan keşif ve bilirkişi incelemesi sonucu hazırlanan rapor ile dosyada yer alan bilgi ve belgelerin değerlendirilmesi sonucunda, bilirkişi raporunda yeşil alan ve sosyal donatı alanlarının azaltılması nedeniyle planın genelinin şehircilik ilkelerine ve planlama esaslarına uygun olmadığı belirtilmiş ise de davacı parselinin yeşil alan olarak planlı olduğu gözetildiğinde bilirkişi raporunda yeşil alan ve sosyal donatı alanlarının azaltıldığı gerekçesiyle dava konusu plan değişikliğinin hukuka aykırı olduğu sonucuna itibar edilmediği, davacının parseli yönünden yapılan değerlendirmede, dava konusu 1/25.000 ölçekli nazım imar planı değişikliğinin plan kademelenmesi içerisinde yürürlükte olan 1/100.000 ölçekli çevre düzeni planına ve şehircilik ilkelerine, planlama esaslarına, kamu yararına, hukuka ve mevzuata uygun olduğu sonucuna ulaşıldığı gerekçesiyle davanın reddine karar verilmiştir.
@@ -177,6 +195,8 @@ Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile an�
 
 ## Danıştay İdare Dava Daireleri Kurulu 2021/2198 E., 2023/3137 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1052434100)
+
 "Bu planın onayından sonra ihtiyaç duyulabilecek olan sanayi alanları, planın koruma-kullanma dengelerini gözeten ilke kararlarını desteklemek amacıyla tarımsal toprak niteliğinin düşük olduğu alanlarda Sanayi ve Ticaret Bakanlığının ve ilgili kurum ve kuruluşların uygun görüşleri alınarak Organize Sanayi Bölgesi niteliğinde geliştirilebilecek olup plan değişikliği yapılması zorunludur. Bu alanda bertaraf tesisleri inşa edilmeden işletme izni verilmez" şeklindeki hükmün, davalı idarenin savunması ve plan notunun içeriği birlikte değerlendirildiğinde, şehircilik ilkelerine ve planlama esaslarına uygun olduğu, …
 
 …
@@ -184,6 +204,8 @@ Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile an�
 Temyize konu anılan kararın, Antalya iline ilişkin nüfus kabulleri ile Antalya ili, Doğu Alanya Planlama Alt Bölgesinde yer alan Tosmur, Mahmutlar, Cikcilli Beldelerinde belirlenen yerleşme alanları dışında kalan kısımlarının ONANMASINA …
 
 ## Danıştay 6. D. 2022/3465 E., 2023/139 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/894916500)
 
 …
 

@@ -36,6 +36,8 @@ Diğer açılardan DAVANIN REDDİNE …
 
 ## Danıştay 6. D. 2022/7773 E., 2023/6218 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008284400)
+
 Dava konusu düzenlemelerin, kararın içeriğinde ayrıntısına yer verilen iddialarla iptali gerektiği ileri sürülmüştür.
 
 …

@@ -54,6 +54,8 @@ yargı davaları kapsamında idari yargı merciince çözümlenmesi gerektiğine
 
 ## Danıştay 6. D. 2022/6975 E., 2023/6829 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1011769100)
+
 Mersin ili, Akdeniz ilçesi, … Mahallesi, … pafta, … ada, … sayılı parselin 1/1000 ölçekli uygulama imar planında tahsis edildiği yeşil alan kullanımından çıkarıltılarak taşınmaz üzerindeki kısıtlılığın kaldırılması, bunun mümkün olmaması halinde kamulaştırılması istemiyle yapılan başvurunun zımnen reddine ilişkin işlemin iptali istemiyle açılmıştır.
 
 …
@@ -79,6 +81,8 @@ Bu durumda, mülkiyet hakkının özünü zedeleyen uygulamaların İmar Kanunun
 
 ## Danıştay 6. D. 2022/3671 E., 2022/10516 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/864530000)
+
 Antalya İli, Muratpaşa İlçesi, … Mahallesi, … ada, … parsel sayılı 1/1000 ölçekli uygulama imar planında "kreş alanı" olarak belirlenen taşınmaza imar planı değişikliği yapılarak yapılaşma izni verilmesi veya kamulaştırılması istemiyle davalı idarelere yapılan başvurularının Muratpaşa Belediye Başkanlığı tarafından reddi ve Antalya Büyükşehir Belediye Başkanlığı ve Antalya İl Özel İdaresi tarafından zımnen reddine ilişkin işlemlerin iptali istenilmiştir.
 
 …
@@ -99,6 +103,8 @@ Mahkeme kararının usul ve hukuka aykırı olduğu ileri sürülmektedir.
 Davanın taşınmazın kamulaştırılması talebiyle yapılan başvurunun reddine ilişkin kısmı yönünden karar verilmesine yer olmadığına dair temyize konu … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2021/7461 E., 2022/10466 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/864530800)
 
 Davacının hissedarı olduğu taşınmazın, imar planında umumi hizmetlere ve resmi kurumlara ayrılmak suretiyle mülkiyet hakkının özüne dokunacak şekilde tasarrufunun hukuken kısıtlandığından bahisle taşınmaz bedeline karşılık olmak üzere uğranıldığı ileri sürülen maddi zararın yasal faiziyle birlikte tazmini istenilmiştir.
 
@@ -127,6 +133,8 @@ Bu duruma göre temyize konu kararın "görevli yargı yeri" yönünden bozulmas
 
 ## Danıştay 6. D. 2022/4354 E., 2022/9177 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/860941900)
+
 Bursa İli, Nilüfer İlçesi, … Mahallesi, … ada, …, … ve … sayılı parsellerin kamulaştırılması ya da tahsis amacı dışına çıkarılması istemiyle davalı idarelere yapılan başvurunun reddi yolunda Nilüfer İlçe Milli Eğitim Müdürlüğü’nün … tarih ve … sayılı işlemi ile Nilüfer Belediye Başkanlığı’nın … tarih ve … sayılı işleminin iptali istenilmiştir.
 
 …
@@ -146,6 +154,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin ... İdare Mahkemesin
 …, K:… sayılı kararının, dava konusu taşınmazların tahsis amacı dışına çıkarılması isteminin reddi işlemi yönünden davanın reddine ilişkin kısmının ONANMASINA …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2021/2907 E., 2022/1884 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/810775900)
 
 Antalya İli, Konyaaltı İlçesi, ...Mahallesi, ...ada, ...parsel sayılı taşınmazın, uygulama imar planında rekreasyon alanı olarak ayrılmasına rağmen, kullanım amacı doğrultusunda kamulaştırılmamasından kaynaklanan hukuki el atma nedeniyle, mülkiyet hakkının süresi belirsiz şekilde kısıtlandığından bahisle fazlaya ilişkin hakları saklı kalmak üzere taşınmazın değerine karşılık (ıslah ile) 2.562.274,56-TL'nin yasal faizi ile birlikte ödenmesine karar verilmesi istenilmiştir.
 
@@ -173,6 +183,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin .... İdare Mahkemesi
 
 ## Danıştay İdare Dava Daireleri Kurulu 2021/3641 E., 2022/803 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/768501600)
+
 Karabük ili, Safranbolu ilçesi, ... Mahallesi, ... ada, .. parsel sayılı taşınmazın maliki olan davacı tarafından, söz konusu taşınmazın kuzey doğu ve kuzey batı istikametlerinde bulunan imar yollarının açılması istemiyle yapılan 27/09/2018 tarihli başvurunun reddine ilişkin davalı idarenin ... tarih ve ... sayılı işleminin iptali istenilmiştir.
 
 …
@@ -198,6 +210,8 @@ Bu nedenle, İmar Kanunu'nun 10. maddesi uyarınca; imar planının yürürlüğ
 Dava konusu işlemin iptaline ilişkin ... İdare Mahkemesi kararına yönelik istinaf başvurusunun reddi yolundaki ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin temyize konu ... tarih ve E:...
 
 ## Danıştay 6. D. 2019/13443 E., 2021/13398 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/738321500)
 
 Kültür ve Turizm Bakanlığı Plan İnceleme ve Değerlendirme Kurulunun … tarihli, … sayılı kararı doğrultusunda 27.01.2016 tarihinde 2634 sayılı Turizmi Teşvik Kanunun 7.maddesi uyarınca onaylanan Muğla ili, Marmaris ilçesi, Armutalan Mahallesi 1/5000 ölçekli Nazım ve 1/1000 ölçekli Uygulama İmar Planı Revizyonunun iptali istenilmiştir.
 

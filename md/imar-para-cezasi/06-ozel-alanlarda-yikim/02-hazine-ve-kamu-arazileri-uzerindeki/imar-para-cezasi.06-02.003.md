@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 13. D. 2015/5078 E., 2021/3927 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/731945300)
+
 …
 
 ... İdare Mahkemesi'nce verilen kararda; davacı tarafından taşınmazı satın alma istemiyle 01/02/2013 tarihinde başvuruda bulunulduğu, Milli Emlak Müdürlüğü'nce taşınmazın, davacı tarafından bina yapılmak suretiyle işgal edildiği hususunun mahallinde tespit edildiği, taşınmazda bulunan yapıya ilişkin yapı ruhsatı, abonelik kaydı bulunup bulunmadığı hususları ile binanın yapılış tarihinin araştırıldığı, ... Elektrik Dağıtım A.Ş.'nce aboneliğin 20/12/2010 tarihinde başladığının bildirildiği, mahallinde yapılan inceleme sonucu düzenlenen teknik raporda binanın 2010 yılında yapıldığının tespit edildiği, taşınmaz üzerinde bulunan iki katlı betonarme ev ve ahırın inşaat bedelinin ilgili kurumlarla yazışma yapılmak suretiyle tespit edilerek muhammen bedelin belirlendiği, ihale ilanının yapılarak, davacıya ihale tarih, saat ve bedel bilgilerini içeren yazının tebliğ edildiği, davacı tarafından ihalenin iptali istemiyle bakılan davanın açıldığı, …
@@ -34,6 +36,8 @@ Davalı idare tarafından, Mahkemece, Anayasa Mahkemesi'nin 4706 sayılı Kanun'
 Kanun gerekçesinde itiraz konusu kuralın, Kanun’un yürürlük tarihinden sonra Hazine taşınmazları üzerinde kaçak yapılaşmanın önlenmesi amacıyla kabul edildiği belirtilmiştir. Bu nedenle, kuralın mülkiyet hakkını kamu yararı amacıyla sınırlandırdığında kuşku bulunmamaktadır.
 
 ## Danıştay 10. D. 2001/4196 E., 2004/3809 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18259200)
 
 Hazinenin İzmir Büyükşehir Belediyesi ile hissedar olduğu taşınmazının belediye tarafından, hazine hissesine isabet eden kısım da dahil olmak üzere iş merkezi yapılmak suretiyle işgal edildiğinden bahisle 16.4.1998 - 25.10.1999 tarihleri arasındaki dönem için 26.183.624.000 TL. ecrimisil istenilmesine ilişkin işlemin iptali istemiyle açılan dava sonucunda, dava konusu işlemin iptaline karar veren ... İdare Mahkemesinin … tarih ve E:
 
@@ -54,15 +58,21 @@ Açıklanan nedenlerle, 2577 sayılı Yasanın 49. maddesi uyarınca davalı ida
 
 ## Danıştay 2. D. 2000/457 E., 2001/1098 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17675400)
+
 Hakkında soruşturma izni verilen …'in, … Belediyesi hudutları içinde mülkiyeti Büyükşehir Belediyesi ile Hazineye ait ve imar planında belediye hizmet alanı olarak planlanan … ada, … ve … nolu parseller ile yine mülkiyeti Büyükşehir Belediyesine ait ve imar planında spor tesisi alanı olarak belirlenen … nolu parselde … Belediyesinin izni ile ucuz halk pazarı oluşturmak için ruhsatsız olarak inşa edilen 390 adet barakadan haberdar olması üzerine … Belediye Başkanlığına yazılar yazarak bunların kaldırılmasını istediği, bilahare sözkonusu kaçak barakaların boşaltılması için müdahalenin meni ve ecrimisil davası açtığı, dolayısıyla Büyükşehir Belediye Başkanı olarak sorumluluğunun gereğini yerine getirdiği anlaşıldığından, itirazın kabulü ile İçişleri Bakanı tarafından soruşturma izni verilmesine ilişkin … gün ve … sayılı kararın adı geçene ilişkin kısmının kaldırılmasına oybirliği ile, … Belediyesindeki görevliler …, … ile …'in, mülkiyeti Büyükşehir Belediyesi ve Hazineye ait olan … ada, … ve … nolu ve … nolu parsellerde ucuz halk pazarı kurma talebi … Belediyesinin … gün ve … sayılı kararı ile reddedildiği halde anılan yerde kaçak yapılaşmaya gözyumarak, …
 Büyükşehir Belediyesinin bahsi geçen barakaların yıkılması yolundaki istemlerini yerine getirmedikleri dosyadaki bilgi ve belgelerden anlaşıldığından, İçişleri Bakanı tarafından haklarında soruşturma izni verilmesine ilişkin … gün ve … sayılı karara karşı yaptıkları itirazların reddine, dosyanın … Cumhuriyet Başsavcılığına, kararın bir örneğinin İçişleri Bakanlığına gönderilmesine 20.4.2001 tarihinde oyçokluğu ile karar verildi.
 
 ## Danıştay 2. D. 2001/413 E., 2001/1097 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17675300)
+
 Haklarında soruşturma izni verilen …, … ile …'nın, 6831 sayılı Orman Kanununun 3302 sayılı Yasa ile değişik 2/b maddesinin uygulanması sonucu orman sınırları dışına çıkarılan ve … Asliye Hukuk Mahkemesinin … gün ve … sayılı kararı ile …
 Dairesinin … gün ve … sayılı ilamı gereğince hazine adına tesciline karar verilen ve … gün ve … yevmiye nolu işlem ile hazine adına tescil edilen Yavuztürk Mahallesi, … pafta, … ada, … nolu parselde mülkiyet ihtilafı bulunması nedeniyle bu parsel üzerinde meydana gelen kaçak yapılaşmadan ve bunların yıkılmamasından dolayı herhangi bir sorumluluklarının bulunmadığı dosyadaki bilgi ve belgelerden anlaşıldığından, itirazların kabulü ile İçişleri Bakanı tarafından soruşturma izni verilmesine ilişkin … gün ve … sayılı kararın adı geçenlere ilişkin kısmının kaldırılmasına, … ile …'ın üstlerine atılan suçun TCK'nun 230 uncu maddesine ilişkin olduğu ve bu durumları ile 4616 sayılı 23 Nisan 1999 Tarihine Kadar İşlenen Suçlardan Dolayı Şartla Salıverilmeye, Dava ve Cezaların Ertelenmesine Dair Kanununun 1 inci maddesinin 4 üncü bendinin 1 inci fıkrası kapsamında bulunduğu anlaşıldığından, anılan Kanunun 1 inci maddesinin 4 üncü bendi uyarınca soruşturmanın ertelenmsine, dosyanın aynı bendin ikinci fıkrası gözönünde bulundurularak saklanması için yerine çevrilmesine 20.4.2001 gününde oybirliği ile karar verildi.
 
 ## Danıştay 2. D. 2001/214 E., 2001/800 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17668100)
 
 1-a maddesinden hakkında soruşturma izni verilen …, … ile …'in, 3621 sayılı Kıyı Kanunu kapsamında kalan ve Devletin hüküm ve tasarrufu altında bulunan bazı taşınmazların üzerindeki 24 işgalden 21 adeti ile ilgili olarak anılan Kanunun 13, 14 ve 15 inci maddeleri hükümleri uyarınca 3194 sayılı İmar Kanununun 32 ve 42 nci maddeleri hükümlerine göre yıkım ve para cezası kararları aldıkları, diğer 3 işgalle ilgili olarak da; … Sitesinde yerinde yapılan kontrolde iskelenin görülmemesi, … A.Ş ile ilgili … Kaymakamlığının 3091 sayılı Kanun uyarınca herhangi bir tecavüz ve müdahalenin bulunmadığına ilişkin tesbiti sonrası Malmüdürlüğü talebinin reddine dair vermiş olduğu … gün ve … sayılı kararın varlığı, …
 A.Ş. hakkında iki işlem dosyası olduğu ve aynı müdahaleden bahsedildiğinin zannedilmesi nedeniyle herhangi bir işlem yapmadıkları, dolayısıyla bu konuda bir ihmallerinin bulunmadığı, 1-b maddesinden adı geçen görevlilerin işgal edilen hazinenin özel mülkiyetinde veya devletin hüküm ve tasarrufu altında bulunan taşınmaz malları tahliye etme görevinin 2886 sayılı Devlet İhale Kanununun 75 inci maddesi hükmü uyarınca ve 74 üncü maddesine dayanılarak çıkartılan Devlete Ait Taşınmazmal Satış, Trampa, Kiraya Verme, Mülkiyetin Gayri Ayni Hak Tesis, Ecrimisil ve Tahliye Yönetmeliğinin 77 nci maddesi hükmü gereğince sözkonusu işgallerin bulunduğu yer mülki idare amirine ait olduğu ve bu işgallerle ilgili olarak …
@@ -72,9 +82,13 @@ Ayrışık Oy: 1-b maddesinden haklarında soruşturma izni verilen …, … ile
 
 ## Danıştay 2. D. 2000/3234 E., 2001/241 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17659200)
+
 1 inci maddeden …'e ait ruhsatsız inşaatın yıkımına ve adıgeçene para cezası verilmesine dair encümen kararının, sözkonusu inşaatında bulunduğu bölgede imar uygulamalarına başlanması nedeniyle, bu uygulamaların sonucuna göre durumun yeniden değerlendirilmek üzere iptal edildiği, 2 nci maddeden, …, … ve … Mahalleleri ile … mevkiinde hazine arazisi üzerine yapılan kaçak yapılardan 38'nin mülkiyeti hakkında kesinleşmiş mahkeme kararı bulunmakta ise de, belediyenin bu davalarda taraf olmadığı, mahkeme kararlarının icra yoluyla uygulanabileceği ve belediyenin bu alanlarda yeni kaçak yapılara izin vermediği anlaşıldığından, adıgeçenlerin itirazlarının kabulü ile haklarında soruşturma izni verilmesine ilişkin İçişleri Bakanının … gün ve … sayılı kararının kaldırılmasına 25.1.2001 gününde oybirliği ile karar verildi.
 
 ## Yargıtay HGK 2023/1135 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/976365900)
 
 Davacı vekili dava dilekçesinde, müvekkilinin 1975 yılında ... İli, ...
 
@@ -92,6 +106,8 @@ Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2005/135 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76641900)
+
 Mahkemece, diğer isteklerin kabulüne, ecrimisil istemi bakımından mahkemenin görevsizliğine karar verilmiştir.
 
 …
@@ -103,6 +119,8 @@ Somut olayda, sadece ecrimisil isteği yer almamış onun yanında, el atmanın 
 S O N U Ç : Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarıda ve Özel Daire bozma kararında gösterilen nedenlerden dolayı HUMK.nun 429.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 3. HD 2025/5817 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188894300)
 
 Davacı vekili; müvekkili ile Okul Aile Birliği arasında 06.10.2011 tarihli kira sözleşmesi düzenlendiğini, okul binasının yıkılmasından sonra müvekkilinin kira sözleşmesi uyarınca aynı alanda yaptığı 2 adet halı saha ve eklentilerinin de yıkıldığını, davalının müvekkilinin taşınmaza yapmış olduğu sabit tesis masraflarının kira sözleşmesinin özel şartlar (1.) maddesi uyarınca ödemesi gerektiğini ileri sürerek; fazlaya ilişkin hakları saklı kalmak kaydıyla, sabit tesis masraflarının toplam bedeli olan 1.558,810,20 TL maddi zararın, ticari temerrüt faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -122,6 +140,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 5. HD 2024/4987 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1056363200)
+
 Davalı idare vekili cevap dilekçesinde özetle; davaya konu taşınmazın 24 nolu Orman Kadastro Komisyon Başkanlığının 15.08.1985 tarihli askı tutanağı ile askıya çıkarılan 2B alanları içerisinde yer almakta olduğunu, daha sonra Kartal 3.
 
 …
@@ -138,6 +158,8 @@ Dosya içindeki bilgi ve belgelerden;... Kaymakamlığının 03.02.2017 tarihli 
 
 ## Yargıtay 8. HD 2023/5612 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/968664600)
+
 Kadastro sırasında, ... ili Merkez ilçesi ... Mahallesi çalışma alanında bulunan 69 ada 10 parsel ... 424,00 metrekare yüzölçümündeki taşınmaz, miktar fazlası olarak ...'nın işgalinde olduğu şerhi verilerek Hazine adına tespit edilmiştir. ... ve diğerlerinin itirazı üzerine; 01.09.1972 tarihli 134 ... Ek Komisyon kararı ile; 69 ada 9 parsele uygulanan tapunun 10 parseli de içine aldığına ilişkin itirazlarının yerinde görülmediği, tapu kaydının 69 ada 8 parsel içerisinde kaldığı, mükerrer bir tapu kaydı olduğu, hatta Artin vereselerine ait nısıf hissenin bile 1926 tarihinde yapılan tahkikat sırasında 8 parselin içinde kaldığı, 9 ve 10 parselin ...'dan Hazineye kalması gereken yerler olduğu, bu nedenle itirazların reddi ile daha önce 9 ve 10 parsellere ait verilen kararın bu yönden bozularak 2613 SK 22/C, E, D fıkraları gereğine ... adına tesciline, 10 parsel üzerindeki kerpiç evin Abbas oğlu ...'ya ait olduğunun beyanlar hanesinde gösterilmesine karar verilmiştir. Davacı ... tarafından ... aleyhine 03.11.1965 tarihinde ...
 Asliye Hukuk Mahkemesinde tapu kaydına dayanılarak men'i müdahale ve taşınmazın üzerinde bulunan evin kal'i davası açıldığı, kadastro tutanağının düzenlenmesi üzerine ... Asliye Hukuk Mahkemesinin 1969/163-1970/282 E-K ... ilamı ile görevsizlik kararı verildiği, kadastro çalışmaları ve itirazlar sonucunda Ek Komisyon kararı ile taşınmazın Hazine adına tespit gördüğü, 69 ada 10 parselin üzerinde bulunan kerpiç evin Abbas oğlu ...'nun olduğu ve işgalinde olduğunun beyanlar hanesine şerh verildiği, Komisyon kararından sonra ... Asliye Hukuk Mahkemesi (Kadastro Mahkemesi Sıfatıyla) 1972/241 Esasında dava açıldığı, davanın takip edilmemesi sebebiyle 1977/106 Karar ile davanın açılmamış sayılmasına karar verildiği, sonrasında da dava konusu 69 ada 10 parsel ... taşınmazın malik hanesinin davalı gözüktüğü, sonrasında 3194 ... İmar Kanunu'nun (3194 ... Kanun) 18 inci madde uygulaması sonucu oluşan parselin malik hanesinin davalı gözüktüğü anlaşılmıştır.
 
@@ -146,6 +168,8 @@ Asliye Hukuk Mahkemesinde tapu kaydına dayanılarak men'i müdahale ve taşınm
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 ... Kanun'un 370 inci maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 8. HD 2014/1182 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/98567000)
 
 Davacı Hazine vekili 18.03.2008 havale tarihli dava dilekçesinde özetle: davalının Devletin hüküm ve tasarrufu altındaki yere dilekçe ekinde ekli tespit tutanağı ve fotoğraf suretlerinden anlaşılacağı üzere ev ve müştemilatı inşa ederek haksız yere tecavüz ettiğini ileri sürerek müdahalesinin önlenmesi ve muhtesatların kaline karar verilmesini talep ve dava etmiştir.
 
@@ -161,11 +185,15 @@ Davacı Hazine vekilinin temyiz itirazları açıklanan nedenlerle yerindedir. K
 
 ## Yargıtay 4. CD 2013/21267 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/973785600)
+
 Kaçak yapı tespit tutanağı, keşif ve bilirkişi raporu, katılan belediyenin yazılarına göre sanığın belediye sınırlarında kalan hazine arazisine, izinsiz olarak tek katlı bina yapmaktan ibaret eyleminin, TCK’nın 184/1. maddesine uyan imar kirliliğine neden olma suçunu oluşturup oluşturmadığı tartışılıp değerlendirilmeden, anılan Kanun’un 154/1. maddesindeki değişiklik nedeniyle hakkı olmayan yere tecavüz suçunun unsurlarının oluşmadığı biçimindeki, kanuni olmayan gerekçe ile beraat kararı verilmesi, …
 
 Kanuna aykırı, O Yer Cumhuriyet Savcısının temyiz nedenleri ile tebliğnamedeki düşünce yerinde görüldüğünden HÜKMÜN BOZULMASINA …
 
 ## Yargıtay 17. HD 2013/4379 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/574712000)
 
 Dava konusu ev enkazının üzerinde bulunduğu taşınmazın, borçlu ... tarafından 5.5.1984 ve 9.11.1993 tarihli zilyetli devir sözleşmeleriyle dava dışı kişilerden satın alındığı dosya içindeki sözleşmelerin kapsamı ile sabittir. Yine dosya içeresindeki 25.6.1990 tarihli milli emlak şefi ve memuru, inşaat ustası bilirkişinin imzasını taşıyan 25.6.1990 tarihli tespit tutanağı borçlunun haczin yapıldığı (482 parseldeki) taşınmaza tecavüz ettiği, bu tespit üzerine Milli Emlak Müdürlüğü tarafından Antalya Gelir İdaresi Müdürlüğü'ne yazılan 27.6.1990 tarihli yazı üzerine, Hazine arazisi üzerine kaçak yapı yapan borçlu ... hakkında ceza davası açıldığı anlaşılmaktadır. Bu taşınmaz üzerindeki ev ve otelin elektrik aboneliği için TEK'na 1.8.1994 tarihli dilekçe ile borçlu başvuruda bulunmuş abonelik sözleşmesinde 11.6.1996 tarihinde borçlu ile imzalanmıştır.
 
@@ -175,6 +203,8 @@ SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenlerle davalı alacaklı vekili
 
 ## Yargıtay 4. CD 2012/22235 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/979277100)
+
 1-27.2.2009 tarihli encümen kararında suça konu yerin hazine arazisi üzerine yapılan kaçak yapı niteliğinde olduğunun belirtilmesi karşısında, binanın yapıldığı yerin hazineye ait olup olmadığı, belediye mücavir alanı içerisinde kalıp kalmadığının araştırılması ve hazineye ait olduğunun anlaşılması durumunda ise suçtan zarar görme ihtimalinden dolayı hazineye davaya katılma hakkı verilmesi için duruşma gününün bildirilmesi gerektiği gözetilmeden, eksik inceleme ile hüküm kurulması, …
 
 Kabule göre, sabıkasız olup hakkında lehe hükümler uygulanan sanığa atılı imar kirliliğine neden olma suçunun kişilere ve katılan belediyeye karşı doğrudan bir zarara yol açtığının kanıtlanmamış bulunması ve ruhsatsız yapının eski hale getirilmesinin ise ancak TCK'nın 184/5. maddesinde öngörülen etkin pişmanlık hükmünün uygulanması bakımından gözetilebilmesi karşısında, CMK'nın 231/6-b bendinde öngörülen sanığın yeniden suç işleyip işlemeyeceği hususunun değerlendirilmesi gerekirken, "yapının eski hale getirilme olanağının bulunması ve kamusal zararın giderilmemesi" biçimindeki yasal ve yeterli olmayan gerekçeyle hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi, …
@@ -182,6 +212,8 @@ Kabule göre, sabıkasız olup hakkında lehe hükümler uygulanan sanığa atı
 Yasaya aykırı ve sanık ...'in temyiz nedenleri ile tebliğnamedeki düşünce yerinde görüldüğünden HÜKMÜN BOZULMASINA …
 
 ## Yargıtay 13. HD 2012/6254 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/752761200)
 
 Davalılar, davanın reddini dilemişlerdir.
 
@@ -199,6 +231,8 @@ SONUÇ: Yukarıda l.bentte açıklanan nedenlerle davalıların sair temyiz itir
 
 ## Yargıtay 3. HD 2010/17301 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/973624200)
+
 Davalı cevap dilekçesinde, dava dışı Gazi Üniversitesi İktisadi ve İdari Bilimler Fakültesi Dekanlığı ile yapılan protokol hükümlerine göre bu yerden ücretsiz yararlanması gerektiği ileri sürülerek davanın reddine karar verilmesi savunulmuştur.
 
 Mahkemece, dava konusu alacağın 2886 sayılı yasanın 75 vd maddeleri gereğince 6183 sayılı yasaya göre tahsilinin gerektiği gerekçesi ile davanın yargı yolu yönünden reddine karar verilmiş, hüküm, süresinde davacı Hazine vekili tarafından temyiz edilmiştir.
@@ -213,6 +247,8 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 20. HD 2007/12554 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/900606300)
+
 18.12.1997 tarihinde yapılan kadastro sırasında ... Köyü 276 ada 3 parsel sayılı 379,41 m2 yüzölçümündeki taşınmaz tahdit içinde iken 59 nolu orman kadastro komisyonunca 6831 Sayılı Yasanın 1744 Sayılı Yasa ile değişik 2. madde uygulaması ile orman rejimi dışına çıkarıldığı ve 27.12.1996 tarih 510 sayfada 464 parsel numarası ile Hazine adına kayıtlı olduğu, Tapu Kadastro Genel Müdürlüğünün genelgesi uyarınca fiili kullanım durumuna göre tespit yapılması istenildiğinden söz edilerek bahçe niteliği ile Hazine adına tespit edilmiştir. 464 parselin ifrazından oluşan 276 ada 3 parsel sayılı taşınmaz bahçe niteliği ile hükmen Hazine adına tapuda kayıtlı olup tapu kaydının beyanlar hanesine "6831 Sayılı Yasanın 2/B madde uygulaması ile orman rejimi dışına çıkarılmıştır, Ziraat vekaletine tahsislidir, bu parsel üzerindeki kargir bina ...’e aittir, askeri alanda kalmaktadır ve ...’ün tasarrufundadır” şerhleri konulmuştur. Davacı Hazine, çekişmeli 276 ada 3 parsel sayılı taşınmazında içinde bulunduğu ...
 Devlet Ormanının 402 parsel numarası ile tapuda kayıtlı iken 10.10.1972 tarihinde Milli Savunma Bakanlığı ile imzalanan Taahhüt Senedi ile 2565 Sayılı Askeri Yasak Bölgeler ve Güvenlik Bölgeleri Yasası gereğince Milli Savunma Bakanlığına tahsis edilerek 99 yıllığına 15.Füze Üs Komutanlığı İkmal Birliğinin Kullanımına bırakıldığı, etrafında da askeri güvenlik bölgesi tesis edildiği, ... Devlet Ormanının çekişmeli taşınmazında içinde bulunduğu bir bölümünün 6831 Sayılı Yasanın 2/B madde uygulamasıyla orman rejimi dışına çıkarıldığı, orman rejimi dışına çıkarılan yerlerin 464, 465 ve 467 parsel numaralarını aldığı, davaya konu taşınmazın 464 parselin ifrazından oluştuğu ve orman rejimi dışına çıkarılan alanlarda yapılan arazi kadastrosu sırasında bahçe niteliği ile 276 ada 3 parsel numarası ile Hazine adına tespit edildiği halde, kamu malı niteliğinde olan çekişmeli taşınmazın davalı Tarafından işgal edilerek kullanıldığı, davalının 2924 Sayılı Yasanın 11. maddesinde öngörülen şartları taşımadığını, davalının el atmasının önlenmesi, üzerindeki muhdesatın yıkımı, kütüğün beyanlar hanesindeki zilyetlik şerhinin silinmesi istemiyle dava açmıştır.
 Mahkemece, davanın kabulüne, davalının dava konusu taşınmaz üzerindeki elatmasının önlenmesine, taşınmazın boş olarak davacı idareye teslimine, taşınmaz üzerindeki binanın yıkımına, dikilen ağaçların sökülmesine, tapu kaydının beyanlar hanesindeki davalının tasarrufunda bulunduğuna ilişkin şerhin iptaline karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
@@ -223,6 +259,8 @@ Hazine adına tespit edildiğine, orman sınırları içinde ve ... Devlet Orman
 
 ## Yargıtay 20. HD 2007/8714 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/908996200)
+
 Kadastro sırasında ... Köyü 467 parsel sayılı 74.120 m2 yüzölçümündeki taşınmaz, senetsiz ve belgesizden ham ... niteliği ile Hazine adına tespit edilmiş, ... ... ve ... tarafından açılan davanın reddedilmesi üzerine hükmen tespit gibi Hazine adına tescil edilmiştir. Davacı Hazine, çekişmeli taşınmazın orman olarak kullanılmak üzere Orman Genel Müdürlüğüne tahsis edildiği, davalılar tarafından taşınmazın işgal edilerek üzerine ev yapıldığı, meyve ağaçları dikildiği, davalıların elatmalarının önlenmesi ve üzerindeki bina ile ağaçların kal’i (yıkımı) istemiyle dava açmıştır. Orman Yönetimi, çekişmeli taşınmazın orman sayılan yerlerden olduğu ve Milli Emlak Genel Müdürlüğü tarafından orman olarak kullanılmak üzere Orman Genel Müdürlüğüne tahsis edildiği iddiasıyla davaya katılmıştır. Mahkemece, davanın kabulüne, davalıların dava konusu taşınmazın ... bilirkişiler tarafından düzenlenen krokili raporda; (A), (A1), (A2), (B), (B1), (B2), (B3), (C), (C1), (D), (D1) ve (E) işaretlenen bölümlerine yönelik elatmalarının önlenmesine ve bu yerler üzerinde bulunan bina ve ağaçların yıkımına karar verilmiş, hüküm davacı Hazine ve davalılardan ..., ..., ... ve ... tarafından temyiz edilmiştir.
 Hazine 03.05.2007 havale tarihli dilekçe ile temyiz isteminden vazgeçmiştir. Temyizden vazgeçme, 4353 Sayılı Yasanın 34. maddesi uyarınca Maliye Bakanlığı Başhukuk Müşavirliği ve Muhakemat Genel Müdürlüğü tarafından onaylanmıştır.
 
@@ -231,6 +269,8 @@ Hazine 03.05.2007 havale tarihli dilekçe ile temyiz isteminden vazgeçmiştir. 
 2\) 2. bendde açıklanan nedenlerle, davalı gerçek kişilerin temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA …
 
 ## Yargıtay 1. HD 2004/2156 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16347800)
 
 Davacı, kayden maliki bulunduğu imar planında "Belediye Hizmet Atanı" olarak ayrılan 4 parsel sayılı taşınmazına davalının ev ve bahçe yapmak suretiyle müdahalede bulunduğunu iteri sürüp, elatmanın önlenmesi, yapıların yıkımı ve tazminatın tahsiline karar verilmesini istemiştir.
 

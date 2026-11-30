@@ -111,6 +111,8 @@ Dava konusu işlemin ... ada, ... parsel sayılı taşınmaz ve ... ada, ... ve 
 
 ## Danıştay 6. D. 2023/3921 E., 2025/4824 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188877000)
+
 …
 
 ...
@@ -131,6 +133,8 @@ Uyuşmazlıkta, dava konusu taşınmazları kapsayan alana yönelik Tunceli Bele
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi... İdari Dava Dairesinin ... tarih ve E:...
 
 ## Danıştay 6. D. 2023/5305 E., 2025/3808 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191481700)
 
 …
 
@@ -153,6 +157,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2019/12045 E., 2025/3758 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191416700)
+
 Çevre, Şehircilik ve İklim Değişikliği Bakanlığı tarafından 10/10/2018 tarihinde onaylanan İzmir-Manisa Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planının aşağıda ayrıntısı yazılı nedenlerle iptali istenilmektedir.
 
 …
@@ -169,6 +175,8 @@ Dava konusu planın diğer kısımlarına yönelik DAVANIN REDDİNE …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2025/1806 E., 2025/2970 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203144200)
+
 Davacı tarafından, dosya kapsamında yer alan bilirkişi raporunun dikkate alınmadığı, oysa dava konusu değişikliğin imar mevzuatına aykırı olduğu gibi tarım alanlarının kaybına da neden olacağı, alanda ilave kentsel alanına ihtiyaç bulunmadığı, parçacıl nitelikte değişiklik yapılmasının kamu yararına da aykırı olduğu ileri sürülmektedir.
 
 …
@@ -181,6 +189,8 @@ planlama hükümlerine aykırı olduğu, plan değişikliği ile, tarım alanı 
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Danıştay Altıncı Dairesinin temyize konu 19/03/2025 tarih ve E:2020/11356, K:2025/1529 sayılı kararının BOZULMASINA …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2025/1807 E., 2025/2968 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203146900)
 
 Davacı tarafından, dosya kapsamında yer alan savcı düşüncesi ile bilirkişi raporunun dikkate alınmadığı, oysa dava konusu değişikliğin imar mevzuatına aykırı olduğu gibi tarım alanlarının kaybına da neden olacağı, alanda ilave kentsel alanına ihtiyaç bulunmadığı ileri sürülmektedir.
 
@@ -195,6 +205,8 @@ edilmesinin mümkün olduğu hususları dikkate alındığında, dava konusu ala
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Danıştay Altıncı Dairesinin temyize konu 19/03/2025 tarih ve E:2020/10713, K:2025/1528 sayılı kararının BOZULMASINA …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2025/509 E., 2025/2029 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188901800)
 
 …
 
@@ -231,6 +243,8 @@ Bölge İdare Mahkemesince, davacı taşınmazının kullanım kararının deği
 ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen ... tarihli, E:..., K:... sayılı kararın iptale ilişkin kısmının dayandığı gerekçe hukuk ve usule uygun olup bozulmasını gerektirecek bir sebep bulunmadığından, anılan kararın temyiz edilen bölümünün ONANMASINA …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2025/2540 E., 2025/1893 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189318600)
 
 Özelleştirme programındaki kuruluşlara ait veya özelleştirilmek üzere özelleştirme programına alınan arsa ve arazilerde, ilgili kuruluşlardan gerekli görüş alınmak suretiyle her ölçekteki imar planı değişiklikleri yapmak yetkisinin Özelleştirme İdaresi Başkanlığında olduğu, bu plan ve plan değişikliklerinin çevre ve imar bütünlüğünü bozmayacak şekilde yapılması gerekmekle birlikte, 3194 sayılı İmar Kanunu'nun 9. maddesinin 2. fıkrasında verilmiş olan yetkiye istinaden Özelleştirme İdaresi Başkanlığınca yalnızca özelleştirme kapsamına alınan taşınmazlarda imar planı değişikliği yapılabildiği hususunun göz önünde bulundurulması gerektiği, …
 

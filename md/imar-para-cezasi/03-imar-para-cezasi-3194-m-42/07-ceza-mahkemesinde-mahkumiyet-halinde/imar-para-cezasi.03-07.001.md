@@ -20,6 +20,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2019/9584 E., 2020/10547 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/633037700)
+
 Dava konusu istem: ... İli, ... İlçesi, ... Mahallesi, ... mevkiinde davacı tarafından ruhsatsız yapı yapıldığından bahisle 3194 sayılı İmar Kanununun 32. maddesi uyarınca anılan yapının bir ay içinde uygun hale getirilmesine (yıkılmasına), aksi halde yıkım işleminin belediyece gerçekleştirilerek yıkım masraflarının yapı sahibinden tahsil edilmesine ve aynı Kanunun 42. maddesi uyarınca ...-TL imar para cezası verilmesine ilişkin ... tarih ve ... sayılı encümen kararının iptali istenilmiştir.
 
 …

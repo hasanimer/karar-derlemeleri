@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2016/8548 E., 2020/9638 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/634698700)
+
 Temyize konu kararda; davanın konusu 1/5000 ölçekli revizyon nazım imar planı ve 1/1000 ölçekli revizyon uygulama imar planı olarak alınarak, yerinde yaptırılan keşif ve bilirkişi incelemesi sonucunda düzenlenen raporda, şehircilik ilkelerine ve kamu yararına uygun olduğu belirtilen …
 
 plan revizyonlarında, taşınmaz ile demiryolu arasında öngörülen 7 metrelik yolun, taşınmazın dere tarafında 10 metre olarak belirlenmesinin yolun sürekliliği ilkesine uygun olmadığı belirtilmiş ise de bu yolun, demiryolu tarafında genişliği 7 metre olan ve demir yolu boyunca bir hat olarak devam eden yol ile taşınmazın köşe noktasında kesiştiği, 10 metrelik yolun 7 metre genişlikte bir hat olarak demir yolu boyunca koruma bandı niteliğinde belirlenen yolun devamı niteliğinde olmadığı, taşınmazın dere tarafında olduğu anlaşıldığından plan bütünlüğünü bozmadığı, planlamadaki fonksiyonları sakatlar nitelikte olmadığı, taşınmaz ile toplu taşıma ve demir yolu güzergahı arasında koruma bandı niteliğinde yol olarak belirlenmesinin kamu yararına, şehircilik ilkelerine ve planlama tekniğine uygun olduğu, 1/5000 ölçekli nazım imar planında 7 ve 10 metrelik yaya yolu belirtilmemiş olmasının şehircilik ilkeleri ile planlama esaslarına aykırılık oluşturmayacağı, 1/5000 ölçekli nazım imar planı ve 1/1000 ölçekli uygulama imar planı revizyonu ile taşınmaz için kısmen ticaret alanı, kısmen yol fonksiyonu öngörüldüğü, üst ölçekli 1/50.000 ölçekli çevre düzeni planında bölgenin ticaret alanı olarak
@@ -31,6 +33,8 @@ belirlendiği, plan hiyerarşisine ve plan kararlarının sürekliliği ilkesine
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin temyize konu ... İdare Mahkemesinin … tarih ve E: …, K: … sayılı kararının BOZULMASINA …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2019/3120 E., 2020/3145 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/672692700)
 
 Davacı tarafından; dava konusu imar planlarının hukuka aykırlığının, Dairelerince yerinde yaptırılan keşif ve bilirkişi incelemesi sonucu düzenlenen raporda açıkca ortaya konulduğu,
 
@@ -47,6 +51,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Danıştay Altıncı 
 
 ## Danıştay 14. D. 2017/589 E., 2017/2258 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/344362400)
+
 Düşüncesi : 2577 sayılı Kanunun 2. maddesi uyarınca davacının davacıların açmakta menfaati bulunmadığından, aynı Kanunun 14. maddesinin 3. fıkrasının (c) bendi ve 15. maddesinin 1. fıkrasının (b) bendi uyarınca davanın ehliyet yönünden reddi gerektiği düşünülmektedir.
 
 …
@@ -54,6 +60,8 @@ Düşüncesi : 2577 sayılı Kanunun 2. maddesi uyarınca davacının davacılar
 Bu durumda; dava konusu riskli alan sınırları içerisinde davacılara ait taşınmazın bulunmadığı dikkate alındığında, davacılar ile mülkiyet bağı veya hukuki ilgisi bulunmadığı açık olan taşınmazların riskli alan olarak ilan edilmesinin, davacıların meşru, kişisel ve güncel menfaatini etkilemediği, kaldı ki davacıların iddia ettiği gibi dava konusu işlemin plan bütünlüğünü bozduğu iddiasının bu aşamada incelenemeyeceği, bu durumun riskli alan ilanından sonra davacıların da katılabileceği belediye meclisi tarafından oluşturulacak imar planlarının ilanından sonra dava konusu edilmesi halinde inceleneceği, dolayısıyla belediye meclis üyelerinin riskli alan ilan edilmesine ilişkin Bakanlar Kurulu Kararının iptalini istemekte, meşru, kişisel ve güncel menfaat ilişkisinin bulunmadığı anlaşıldığından, davanın ehliyet yönünden reddi gerektiği sonucuna varılmıştır.
 
 ## Danıştay 6. D. 1998/7240 E., 1999/6551 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17341700)
 
 …
 
@@ -68,6 +76,8 @@ Dosyanın incelenmesinden, … İli, ... İlçesi, ... Köyü, ... Kavşağı Me
 Açıklanan nedenlerle, dava konusu işlemin İPTALİNE …
 
 ## Danıştay 6. D. 1996/469 E., 1996/5824 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17851400)
 
 …
 

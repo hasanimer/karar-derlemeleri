@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay İdare Dava Daireleri Kurulu 2025/250 E., 2025/1086 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1172643700)
+
 Bu durumda, dava konusu nazım imar planı ve uygulama imar planının birbirinin kopyası biçiminde hazırlanmasının mevzuatta öngörülen plan yapım yöntem ve tekniklerine uygun olmadığı, uyuşmazlık konusu alana ticaret-konut ve ticaret-turizm-konut olmak üzere karma kullanım kararları getirilirken oldukça yüksek ve belirsiz oranda (%90) konut kullanımına izin verildiğinden, yerleşik nüfusun belirli olmaması nedeniyle ihtiyaç olan sosyal donatı alanı miktarının hesaplanmasını dava konusu imar planları ile olanaksız kıldığı, uygulama imar planında kullanım kararlarının somutlaştırılması gerekirken yapılmayıp ve hatta sosyal donatı hesabı yapılmasını engelleyecek nitelikte ucu açık emsal kullanımı düzenlemesinde ve plan açıklama raporunda imar mevzuatına, şehircilik ilkelerine ve planlama esaslarına uyarlık bulunmadığı gerekçesiyle, …
 
 …
@@ -30,6 +32,8 @@ Bu durumda, dava konusu nazım imar planı ve uygulama imar planının birbirini
 Temyize konu Daire kararının, 1/100.000 ölçekli çevre düzeni planı değişikliğine ilişkin kısmının yukarıda belirtilen gerekçe ile ONANMASINA …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2025/692 E., 2025/1084 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1172641200)
 
 Davacı tarafından, dosyadaki teknik bilirkişi raporunun dikkate alınmadığı, önceki yargı kararının gereğinin yerine getirilmediği, dava konusu imar planlarının imar mevzuatında hükme bağlanan hususlara aykırı olarak tesis edildiği ileri sürülmektedir.
 
@@ -47,6 +51,8 @@ uyarınca kaba bir hesapla 750 konut üretiminin mümkün olabileceği, TÜİK v
 Dava konusu işlemin İPTALİNE …
 
 ## Danıştay 6. D. 2021/9305 E., 2025/717 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160067100)
 
 …
 
@@ -103,6 +109,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Danıştay Altıncı 
 
 ## Danıştay 6. D. 2021/10799 E., 2025/299 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1154401000)
+
 Mülkiyeti hazineye ait İzmir ili, Menderes ilçesi, ... Mahallesi, ... ada, ... ve ... parsel sayılı taşınmazlara ilişkin Özelleştirme İdaresince hazırlanan ve 12.11.2021 tarihli ve 31657 sayılı Resmi Gazete'de yayımlanan 11.11.2021 tarihli, 4769 sayılı Cumhurbaşkanı kararı ile onaylanan 1/5000 ölçekli nazım imar planı ve 1/1000 ölçekli uygulama imar planının iptali istenilmektedir.
 
 …
@@ -120,6 +128,8 @@ Bilirkişi raporunda; "Plan açıklama raporunun dava konusu planlama alanını 
 
 ## Danıştay 6. D. 2024/4090 E., 2025/284 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1153137700)
+
 …
 
 ...
@@ -136,6 +146,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2021/6318 E., 2025/144 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1140150100)
+
 Uyuşmazlığa konu imar planı değişikliğinden önceki imar planlarının iptali yolunda Danıştay İdari Dava Daireleri Kurulunun 08/07/2020 günlü, E:2020/1087 ve K:2020/1384 sayılı kararında belirtilen hususların yerine getirilmediği, dava konusu imar planı değişikliğinin iptal edilen imar planlarının bir benzeri olduğu, iptal kararının gerekçelerini yerine getirmeden onaylandığı, söz konusu değişikliğin üst ölçekli planlara, mevzuata, şehircilik ilkeleri ve kamu yararına aykırı olduğu ileri sürülerek iptaline ve yürütmesinin durdurulmasına karar verilmesi istenilmektedir.
 
 …
@@ -145,6 +157,8 @@ mevcut/planlı kapasitesiyle karşılaştırılarak planlama yapılması gerekme
 saptaması yapılması durumu söz konusu olsa bile burada bir konut bölgesi geliştirilmesi yönünde bir zorunluluk bulunmadığı, tespit ve değerlendirmelerine yer verilmiştir.
 
 ## Danıştay 6. D. 2020/6677 E., 2024/8158 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159650300)
 
 …
 
@@ -174,6 +188,8 @@ Dava konusu işlemin 1 numaralı plan notu bakımından iptali, diğer kısımla
 
 ## Danıştay 6. D. 2024/5789 E., 2024/7761 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194407600)
+
 Danıştay Altıncı Dairesinin 25/10/2021 tarihli, E:2020/3878, K:2021/11781 sayılı bozma kararına uyularak ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen ... tarih ve E:..., K:... sayılı istinaf isteminin kısmen reddine, kısmen kabulüne yönelik kararın, dava konusu işlemin iptaline ilişkin kısımları yönünden davalı idare, davanın reddine ilişkin kısımları yönünden davacı tarafından, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
 
 …
@@ -190,6 +206,8 @@ Danıştay Altıncı Dairesinin 25/10/2021 tarihli, E:2020/3878, K:2021/11781 sa
 
 ## Danıştay 6. D. 2021/8994 E., 2024/7462 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1135297900)
+
 İmar planı değişikliğinin parçacıl nitelikte olduğu, 1/25.000 ölçekli Başkent Ankara Nazım İmar Planına aykırı olduğu, taşınmazın E: 0.50 ticaret alanından E:2,00 konut alanına alınmasına ilişkin bilimsel ve nesnel gerekçelerin bulunmadığı, komşu parselde emsal 0,50 yapılaşma koşullarında kreş ve idari ve sosyal tesis bulunduğu, planlamanın çevresiyle uyumlu olmadığı, yeterli sosyal donatı alanı ayrılmadığı, kentsel teknik altyapı etki değerlendirmesi raporu bulunmadığı, şehircilik ilkelerine, planlama esaslarına aykırı olduğu ileri sürülerek dava konusu imar planlarının iptali istenilmiştir.
 
 …
@@ -204,6 +222,8 @@ yeşil-açık alan ilişkisinin ve yaya-araç dolaşımının nasıl çözülece
 imar planında ise parsele giriş-çıkış konusuna ilişkin planlama ve tasarım yapılmadığından taşıt sistemi ve dolaşımı açısından uygulama imar planındaki ulaşım şemasının yetersiz kaldığı tespit ve değerlendirmelerine yer verilmiştir.
 
 ## Danıştay 6. D. 2020/7431 E., 2024/7362 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1130679300)
 
 …
 

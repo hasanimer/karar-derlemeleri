@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2024/1098 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018145400)
+
 Davacı vekili dava dilekçesinde; müvekkilinin davalı şirketin keşideci, davalı ... kişinin ise avalist olarak imzaladığı çeke dayalı alacağının tahsili için davalılar aleyhine Malatya İcra Müdürlüğünün 2017/29556 E. sayılı icra dosyası ile icra takibi başlatıldığını, borçluların takibe itiraz ettiğini, davalı ... kişinin diğer davalı şirketin yetkilisi olduğunu, davalı şirketin müvekkilinden yem satın aldığını, karşılığında borcun ödenmemesi üzerine bu borcun yapılandırılarak her biri 418.950,00 TL bedelli 4 adet çekin müvekkiline verildiğini, bu çeklerden üçünün dava konusu icra takibine konu edildiğini, davalının içinde bulunduğu durum sebebiyle Malatya 6.
 
 …
@@ -39,6 +41,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 .
 
 ## Yargıtay 12. HD 2023/4423 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/940459600)
+
 Kefil hakkında takip yapılamayacağı iddiası yönünden yapılan incelemede; itiraz eden borçlu ...'nun takip dayanağı bonoyu aval veren olarak imzaladığı, bono üzerine "kefil" ibaresi konsa dahi bu, aval olarak nitelendirilir ve aval veren, bononun diğer borçlusu ile birlikte müteselsilen sorumlu olur (TTK.702). TTK'nın 724. maddesi hükmü gereğince kambiyo senetlerinde müteselsil borçluluk esası olduğundan, bu tür senetlerde imzası olan herkes, hamile karşı müteselsilen sorumlu olacağı, bu açıklamalar doğrultusunda Türk Ticaret Kanunu'nda özel hükümler olması nedeniyle kambiyo senetlerinde BK'nın kefalete ilişkin hükümleri uygulanamayacağı, aval veren borçlu ... hakkında icra takibi yapılamayacağı talebinin bu nedenle yerinde görülmediği, …
 
 Diğer itirazların incelenmesindeyapılan hesaplamaya göre faiz talebinde fazlalık bulunmadığı, senetteki ciroların yazı yaşının tayinine yönelik talebin dar yetkili icra mahkemesinde incelenemeyeceği, borca veya imzaya itirazın incelenmesi sırasında sahtelik iddiasına dayalı olarak genel mahkemelerde açılan davaları bekletici mesele yapamayacağı, İcra mahkemeleri, genel olarak icra ve iflas takibi sırasında doğan uyuşmazlıkları sınırlı ve biçimsel olarak incelemeye ve karara bağlamaya yetkili olup, genel mahkemeler gibi geniş yetkili olmadığı, bu mahkemelerde kural olarak tanık dinlenemez, yemin teklif edilemez, bilirkişi incelemesine başvurulamayacağı, borca itirazın İİK.'nın 169/a maddesi, imzaya itirazın ise aynı kanunun 170. maddesi kapsamında incelenmesi gerektiği, tanık dinlenmesi yönündeki istinaf talebinin yerinde görülmediği,16/02/2022 tarihli mahkeme tensip ara kararı ile takibin durdurulmasına karar verildiğinden davacı borçlu aleyhine asıl alacağın %20'si oranında icra inkar tazminatına hükmedilmesinde bir isabetsizlik bulunmadığı gerekçeleri ile istinaf kanun yolu başvurusunun esastan reddine hükmedilmiştir.
@@ -48,6 +52,8 @@ Diğer itirazların incelenmesindeyapılan hesaplamaya göre faiz talebinde fazl
 Temyiz olunan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanunun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 370. maddeleri uyarınca ONANMASINA …
 
 ## Yargıtay 12. HD 2023/3937 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/940455000)
 
 Davalı alacaklı cevap dilekçesinde; takibe konu senetlerin kambiyo senedi vasfını taşıdığını, aval hakkında TBK’daki kefalete ilişkin hükümlerin uygulanamayacağını, geçerliliği için eş rızasının aranmayacağını, senetlerin üzerindeki imzaların şikayetçi borçluları bağladığını savunarak şikayet ve itirazların reddi ile şikayetçi borçlular aleyhine tazminata hükmedilmesini talep etmiştir.
 
@@ -62,6 +68,8 @@ tarihinden takip tarihine kadar faiz istenmesinde yasaya aykırılık bulunmadı
 Temyiz olunan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2023/3635 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/954313500)
 
 Davalı vekili cevap dilekçesinde; senet borçlusu ...'ün borca herhangi bir itirazı bulunmazken, senet kefili ve diğer borçlusu olan davacının huzurdaki davayı kötüniyetli olarak açtığını, senet tanzim tarihinde ...'ün şirket yetkilisi olduğunu, davacı tarafın takibe, borca, ödeme emrine ve borcun ferilerine yönelik süresi içerisinde bir itirazı bulunmadığını, icra takibinin itiraz olmaksızın kesinleştiğini savunarak davanın reddini istemiştir.
 
@@ -78,6 +86,8 @@ Bu durumda, dava dışı temsilci ... ...'ün dava konusu bonoyu, şirket yetkil
 Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2023/2693 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/932858500)
 
 Davacılar vekili dava dilekçesinde; müvekkilleri tarafından davalılara teminat olarak verilen üç adet bono sebebiyle müvekkillerinin borçlu olmadığının tespitine karar verilmesini talep etmiştir.
 
@@ -101,6 +111,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 12. HD 2023/1665 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/893969800)
+
 Davacı borçlular vekili dava dilekçesinde: Takibe dayanak çekte borçlu şirket adına atılan imzanın şirket yetkilisi ...’a ait olmadığını, çek üzerindeki aval imzasının da ...’a ait olmadığını beyan ederek imzaya ve borca itirazlarının kabulüne, takibin iptaline, kötü niyetli alacaklının takip konusu alacağın yüzde yirmisinden aşağı olmamak üzere tazminata ve alacağın yüzde onu oranında para cezasına mahkum edilmesine karar verilmesini talep etmiştir.
 
 …
@@ -114,6 +126,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanun ile deği�
 
 ## Yargıtay 12. HD 2023/1599 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/888030500)
+
 Davalı vekili cevap dilekçesinde; yetki itirazına ilişkin olarak; faktoring borçlusu şirket ile müvekkili faktoring şirketi arasında imzalanan sözleşmenin 21. maddesi ile protokolün 8. maddesine göre yetkili İcra Müdürlüğünün ... olarak kararlaştırıldığını, borcun ifa yerinin de TBK'nın 89. maddesi uyarınca ... olduğunu, müvekkili şirket ile Tümsağ ...A.Ş arasında factoring sözleşmesi akdedildiğini, sözleşme borcuna istinaden şirket yetkilisi ... tarafından müvekkiline takibe konu bono niteliğindeki senetleri verdiğini, müvekkil şirketin yetkili ve meşru hamil olduğunu, dava konusu bononun ciro silsilesinin kopuk olmadığını, davacının imza, zamanaşımı ve sair itirazlarının yersiz ve haksız olduğunu belirterek davanın reddi ile davacı aleyhine takip konusu alacağın %20'sinden aşağı olmamak üzere icra inkar tazminatına ve takip konusu alacağın %10'u oranında para cezasına hükmedilmesini istemiştir.
 
 …
@@ -125,6 +139,8 @@ Davalı vekili cevap dilekçesinde; yetki itirazına ilişkin olarak; faktoring 
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2023/789 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/906940200)
 
 Davacı vekili dava dilekçesinde; müvekkili aleyhine davalı tarafça 250.000,00 TL bedelli senede dayalı olarak takip başlatıldığını, icra takibine konu senedin borçlu bölümünde yer alan Somtaş Taşımacılık Tic. Ltd. Şti.'nin kaşesi üzerine yetkilisi tarafından çift imza atılarak düzenlendiğini, müvekkilinin isminin senede kefil olarak sonradan ilave edilmek suretiyle borçlu sıfatının kazandırıldığını, dava konusu senedin lehtar dava dışı AL-CE Motorlu Taşıtlar Ltd.
 
@@ -148,6 +164,8 @@ Mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2022/7903 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/880746600)
+
 Davacı vekili, davalı tarafından, davacının şahsı ve temsile yetkili olduğu Resital Tur Seyahat Acentalığı ve Taşımacılık Turizm Tic. Ltd. Şti. aleyhine 01/02/2016 keşide tarih ve 12.000,00 Euro tutarlı çek dayanak kılınmak suretiyle Alanya 2.
 
 …
@@ -166,6 +184,8 @@ SONUÇ: Yukarda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin sa
 
 ## Yargıtay 12. HD 2022/7619 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785512200)
+
 TTK'nun 776/1-g maddesi gereğince, takip konusu belgenin kambiyo vasfını taşıması için "senedi tanzim edenin imzasını" ihtiva etmesi zorunludur. Anılan maddede sorumluluk için sadece imzadan söz edilmiş, birden fazla imzanın bulunması koşul olarak öngörülmemiştir. TTK'nun 818. maddesi göndermesiyle çekler hakkında da uygulanması gereken aynı Kanun'un 678. maddesi gereğince şirket yetkilisinin şirket kaşesi dışında senet üzerine atmış olduğu imza bizatihi kendisini sorumlu kılar.
 
 Öte yandan, TTK'nun 818. maddesi göndermesi ile çekler hakkında da uygulanması gereken aynı Kanun'un 701 ve 702. maddeleri gereğince, keşideci imzası dışında bononun ön yüzüne konulan her imza aval şerhi sayılır. ... için sadece imza yeterli olup, ayrıca ad ve soyadın yazılması gerekli değildir. Dolayısı ile sorumluluk doğması için keşidecinin atacağı tek imza yeterli olup, senet ön yüzündeki ikinci imzanın atılması zorunluluğu olmadığından şirket kaşesi dışına atılan imza aval olarak değerlendirilir (HGK'nun 05/10/2011 tarih ve 2011/12-480 sayılı kararı).
@@ -178,6 +198,8 @@ Alacaklının temyiz itirazlarının kabulü ile, ... Bölge Adliye Mahkemesi 10
 
 ## Yargıtay 12. HD 2022/7066 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/783677400)
+
 6102 sayılı Türk Ticaret Kanunu'nun 776/1-f maddesi uyarınca; senette düzenlenme yerinin yazılı olması gereklidir. Aynı Kanun'un 777/4. maddesinde ise; düzenlendiği yer gösterilmeyen bir bononun, düzenleyenin adının yanında yazılı olan yerde düzenlenmiş sayılacağı hükme bağlanmıştır. Hukuk Genel Kurulu'nun 02.10.1996 gün ve 1996/12-590 sayılı kararında da benimsendiği üzere tanzim yeri olarak idari birim adının (kent, ilçe, ..., köy gibi) yazılması zorunlu ve yeterlidir. Ancak aval verenin adresi düzenleme yeri sayılamaz. Aval verenin adresinin senette yazılı olması bu eksikliği gidermez.
 
 Öte yandan, keşide yeri unsuru bulunmayan dayanak belge bono olarak kabul edilemeyeceğinden, TTK'nun 776/1-f maddesinde öngörülen koşulu taşımayan bu belgeye dayanarak borçlu hakkında kambiyo senetlerine özgü haciz yolu ile takip yapılması da mümkün değildir.
@@ -187,6 +209,8 @@ Alacaklının temyiz itirazlarının kabulü ile, ... Bölge Adliye Mahkemesi 10
 Borçlunun temyiz isteminin kabulü ile, yukarıda yazılı nedenlerle 5311 sayılı Kanun ile değişik İİK’nun 364/2.maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK’nun 373/1. maddesi uyarınca ... Bölge Adliye Mahkemesi 12. Hukuk Dairesinin 10.11.2021 tarih ve 2021/335 E. 2021/2524 K. sayılı istinaf talebinin reddine ilişkin kararının KALDIRILMASINA ve ... 1. İcra Hukuk Mahkemesinin 05/11/2020 tarih ve 2018/1102 E. 2020/472 K. sayılı kararının (BOZULMASINA)
 
 ## Yargıtay 3. HD 2022/1288 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/740790800)
 
 Davacı, alacaklı olduğu 1.000,00-TL miktarlı 03/03/2014 tanzim tarihli ve 04/10/2014 vade tarihli, 1.000,00 TL miktarlı 03/03/2014 tanzim tarihli ve 04/09/2019 vade tarihli, 1.000,00 TL miktarlı 03/03/2014 tanzim tarihli ve 04/12/2014 vade tarihli, 1.000,00 TL miktarlı 03/03/2014 tanzim tarihli ve 04/11/2014 vade tarihli senetleri Antalya 12. İcra Müdürlüğünün 2019/6573 esas sayılı dosyası ile ilamsız icra takibine koyduğunu, borçlu davalıların icra takibine itiraz ettiklerini, borçluların dilekçelerinde takibe konu edilen bonoların zamanaşımı süresinin dolduğunu, kambiyo vasfı özelliğini yitirdiğini, icra takibine konu edilemeyeceğini beyan ettiklerini, davalıların imzaya itirazının bulunmadığını, yapılan itiraz sonrasında arabuluculuk müessesine başvurulduğunu, uzlaşma sağlanamadığını belirterek Antalya 12.
 
@@ -208,6 +232,8 @@ SONUÇ: Yukarıda 1.bentte açıklanan nedenlerle Adalet Bakanlığı’nın kan
 
 ## Yargıtay 12. HD 2022/731 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/731471400)
+
 Alacaklı tarafından, bonoya dayalı olarak kambiyo senetlerine özgü haciz yoluyla icra takibine başlandığı, örnek 10 numaralı ödeme emrinin tebliği üzerine borçlu şirketin ve avalist ...'ün yasal sürede icra mahkemesine başvurarak takibe dayanak senetteki keşideci ve avalist imzalarının şirket yetkililerine ve avaliste ait olmadığını ileri sürerek imzaya itiraz ettikleri, mahkemece yaptırılan bilirkişi incelemesi sonucunda istemin reddine hükmedildiği, kararın borçlular tarafından temyizi üzerine Dairemizce, hükme esas alınan bilirkişi raporunun imzaların aidiyeti konusunda hüküm kurmaya elverişli olmadığı belirtilerek, yeniden üç kişilik bir bilirkişi heyetinden rapor alınarak sonuca gidilmesi gerektiğinden bahisle bozulduğu, bozma üzerine devam edilen yargılamada mahkemece üç kişilik bilirkişi heyetinden 08.8.2016 ve 19.8.2020 tarihli raporların alındığı, 19.8.2020 tarihli heyet raporuna dayanılarak imza itirazının kabulü ile takibin muteriz borçlular yönünden durdurulmasına ve alacaklı aleyhine tazminat ve para cezasına hükmedilmesine karar verildiği, kararın alacaklı tarafından temyiz edildiği görülmektedir.
 
 Kambiyo senetlerine dayalı olarak başlatılan takiplerde imzaya itiraz İİK'nun 170. maddesinde düzenlenmiş olup, bu maddenin üçüncü fıkrasında, icra mahkemesince imza incelemesinin aynı Kanun'un 68/a maddesinin dördüncü fıkrasına göre yapılması gerektiğine işaret edilmektedir.
@@ -217,6 +243,8 @@ Kambiyo senetlerine dayalı olarak başlatılan takiplerde imzaya itiraz İİK'n
 SONUÇ :Alacaklının temyiz isteminin kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2021/7525 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/699481700)
 
 Takip dayanağı bonoların tanzim tarihleri itibariyle uygulanması gereken 6762 sayılı TTK'nun 688. maddesindeki unsurları tam olarak taşımaları nedeniyle kambiyo senedi niteliğinde bulundukları anlaşılmaktadır. Bu durumda, takip konusu bonolar yönünden, 6762 sayılı TTK'nun 690. maddesi göndermesiyle aynı Kanun'un 661. maddesinin uygulanması gerekir. TTK'nun 661/l maddesi gereğince, poliçeyi kabul eden muhataba (bonoyu düzenleyen keşideciye) karşı başlatılacak takiplerde zamanaşımı süresi vadeden itibaren üç yıldır.
 
@@ -230,6 +258,8 @@ SONUÇ : Borçluların temyiz isteminin kabulü ile yukarıda yazılı nedenlerl
 
 ## Yargıtay 12. HD 2021/6304 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/668342600)
+
 Alacaklılar tarafından bonoya dayalı olarak kambiyo senetlerine mahsus haciz yolu ile icra takibine başlandığı, borçlu keşideci ... ve aval veren ... adına örnek (10) numaralı ödeme emrinin tebliği üzerine, borçluların İİK'nun 168/4. maddesinde öngörülen (5) günlük yasal sürede icra mahkemesine başvurarak senetler üzerindeki keşideci ve aval veren imzasına itiraz ettikleri, mahkemece alınan bilirkişi raporu doğrultusunda itirazın kabulü ve takibin durdurulması yönünde verilen kararın alacaklılar tarafından istinafı üzerine Bölge Adliye Mahkemesince istinaf talebinin esastan reddine karar verildiği, kararın alacaklılar tarafından temyiz edildiği görülmektedir.
 
 …
@@ -237,6 +267,8 @@ Alacaklılar tarafından bonoya dayalı olarak kambiyo senetlerine mahsus haciz 
 SONUÇ : Alacaklıların temyiz itirazlarının kabulü ile yukarıda yazılı nedenlerle 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesinin göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 373/1. maddesi uyarınca, ... Bölge Adliye Mahkemesi 20. Hukuk Dairesi'nin 19.11.2020 tarih ve 2020/75 E. - 2020/2257 K. sayılı kararının KALDIRILMASINA ve ... Anadolu 4. İcra Hukuk Mahkemesi'nin 17.10.2019 tarih ve 2018/304 E. - 2019/626 K. sayılı kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2021/6209 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/715231800)
 
 Davacı vekili; müvekkilinin, davalı şirketin keşideci, İsmail’in ise avalist olarak imzaladığı çeke dayalı alacağının tahsili için davalılar aleyhine Malatya İcra Dairesi'nin 2017/29556 Esas sayılı icra dosyası ile icra takibine geçildiğini, borçluların takibe itiraz ettiğini ileri sürerek, itirazın iptali ile icra takibinin devamına, %20’den az olmamak üzere icra inkar tazminatına karar verilmesini talep etmiştir.
 
@@ -254,6 +286,8 @@ Somut olayda; davacı tarafından süresinde bankaya ibraz edilmemesi nedeniyle 
 SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin davalı Seher ... Ltd. Şti. yönünden temyiz istemlerinin reddi ile Bölge Adliye Mahkemesince davalı şirket yönünden verilen kararın HMK'nın 370/1. maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 12. HD 2021/5392 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/662018500)
 
 Somut ol...; takibe dayanak bononun ve şikayet dilekçesinin birlikte değerlendirilmesinde; keşidecinin ... ... olduğu, “... Otomotiv İnş.San.Tic.Ltd.Şti.” ve devamındaki "...şeklindeki yazıların keşideci ... ...’ın adresini belirtmeye yönelik olduğu anlaşılmakla şikayetçi şirket ... Otomotiv İnş.San.Tic.Ltd.Şti.nin bonoda avalist olarak yer aldığının kabulü mümkün değildir.
 

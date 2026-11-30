@@ -35,6 +35,8 @@ B. Anayasa’nın 35. maddesinde güvence altına alınan mülkiyet hakkının �
 
 ## Danıştay 6. D. 2022/612 E., 2024/7083 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131080900)
+
 …
 
 ... İli, ... İlçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmazda kıyı kenar çizgisi önünde ruhsatsız yapılar yapıldığından bahisle, 3194 sayılı İmar Kanununun 32. maddesi uyarınca ruhsatsız yapıların yıkımına ilişkin ... tarih ve ...... sayılı ve aynı Kanunun 42. maddesinin 2. fıkrası uyarınca 717.905,15-TL idari para cezası verilmesine ilişkin... tarih ve ... sayılı ... Belediye Encümeni kararlarının iptali istenilmiştir.
@@ -59,6 +61,8 @@ Yukarıda özetlenen gerekçeyle kısmen işlemin iptali, kısmen davanın reddi
 
 ## Danıştay 6. D. 2021/8018 E., 2022/3933 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/768252500)
+
 İstanbul İli, Gaziosmanpaşa İlçesi, … Mahallesi, … pafta, … ada, … sayılı parselde bulunan taşınmazın maliki olan davacı tarafından; 3194 sayılı İmar Kanununun 42. maddesi uyarınca … günlü ve … sayılı …. Belediye Encümeni kararı ile verilen para cezasının kaldırılması yolunda yapılan … günlü başvurunun reddine ilişkin … tarih ve … sayılı … Belediye Başkanlığı Yapı Kontrol Müdürlüğü işleminin iptali istenilmiştir.
 
 …
@@ -81,6 +85,8 @@ Konusu kalmayan dava hakkında karar verilmesine yer olmadığı yolundaki ... �
 
 ## Yargıtay CGK 2022/720 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/864752500)
+
 Özel Daire ile Yargıtay Cumhuriyet Başsavcılığı arasında oluşan ve Ceza Genel Kurulunca çözümlenmesi gereken uyuşmazlık; imar kirliliğine neden olma suçundan sanığın 7143 sayılı Kanun uyarınca yapı kayıt belgesi alma hakkına sahip olup olmadığının tespiti bakımından eksik araştırma ile hüküm kurulup kurulmadığının belirlenmesine ilişkin ise de; sanığın, Ulusal Yargı Ağı Projesi (UYAP) sisteminden alınan güncel nüfus kaydında, Yargıtay Cumhuriyet Başsavcılığı itirazından sonra 03.08.2022 tarihinde öldüğü bilgisine yer verilmesi karşısında, Yargıtay İç Yönetmeliği'nin 27. maddesi gereğince öncelikle bu hususun değerlendirilmesi gerekmektedir.
 
 …
@@ -89,6 +95,8 @@ Yerel Mahkemece imar kirliliğine neden olma suçundan sanık ... hakkında TCK�
 
 ## Yargıtay CGK 2021/444 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/703173900)
+
 Özel Daire ile Yerel Mahkeme arasında oluşan ve Ceza Genel Kurulunca çözümlenmesi gereken uyuşmazlık; sanığa atılı imar kirliliğine neden olma suçunun unsurları itibarıyla oluşup oluşmadığının belirlenmesine ilişkin ise de Yargıtay İç Yönetmeliği’nin 27. maddesi uyarınca öncelikle dava zamanaşımının gerçekleşip gerçekleşmediğinin değerlendirilmesi gerekmektedir.
 
 …
@@ -96,6 +104,8 @@ Yerel Mahkemece imar kirliliğine neden olma suçundan sanık ... hakkında TCK�
 1- ... 4. Asliye Ceza Mahkemesinin 05.02.2015 tarihli ve 809-101 sayılı direnme kararına konu hükmünün gerçekleşen dava zamanaşımı nedeniyle BOZULMASINA …
 
 ## Yargıtay CGK 2020/529 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/636524700)
 
 Osmangazi Belediyesi İmar İşleri Müdürlüğü Yapı Kontrol ve Takip Bürosu görevlilerince 12.03.2009 tarihinde Osmangazi ilçesi Gülbahçe Mahallesi...1271 ada 19 parselde yapılan kontrolde, sanık ... tarafından ruhsatsız olarak 135 m2 alanda zemin katın temel-kolon betonlarının döküldüğü, tabliye ve kiriş kalıplarının çakıldığı ve demir donatılarının bağlanırken görülmesi üzerine aynı tarihli yapı tespit ve tatil zaptının düzenlendiği, 02.04.2009 tarihinde aynı yerde yapılan kontrolde; ilk tutanağa riayet edilmediği, zemin ve birinci normal katın kaba inşaatı tamamlanıp sıvasının yapıldığı belirlenerek ikinci zaptın düzenlendiği, söz konusu eylemler nedeniyle Bursa Cumhuriyet Başsavcılığının 16.02.2012 tarihli iddianamesi ile zincirleme şekilde imar kirliliğine neden olma suçundan kamu davası açıldığı, Bursa 8.
 Asliye Ceza Mahkemesince yapılan yargılama sonucunda, sanık hakkında TCK’nın 184/1 ve 62. maddeleri uyarınca 10 ay hapis cezası ile cezalandırılmasına ve herhangi bir yükümlülük öngörülmeksizin CMK’nın 231. maddesi uyarınca hükmün açıklanmasının geri bırakılmasına karar verildiği, bu kararın 05.06.2012 tarihinde kesinleştiği, 01.10.2012 tarihinde ise yine aynı adreste yapılan kontrolde daha önceki fen zabıtlarına riayet edilmeyip inşaata devam edildiği, zemin ve birinci normal katın sıvalarını tamamlandığı, kapı pencere doğramaları takılarak binanın meskûn hâle getirildiği görülerek üçüncü kez yapı tespit ve tatil tutanağı düzenlenen sanık hakkında 25.12.2012 tarihli iddianame ile imar kirliliğine neden olma suçundan kamu davasının açıldığı, …
@@ -106,6 +116,8 @@ Bursa 12. Asliye Ceza Mahkemesinin 24.05.2016 tarih ve 198-438 sayılı direnme 
 
 ## Yargıtay CGK 2020/466 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/627229100)
+
 Sanıkların aşamalarda birbirlerini suçlayarak haklarında imar kirliliğine neden olma suçundan kamu davası açılmasına yol açan ifadelerinin savunmalarını zayıflatacak nitelikte olması, bu durumun anılan suçtan mahkûm olan sanıklar arasında menfaat çatışmasına sebebiyet vermesi ve sanıkların aynı müdafilerin hukuki yardımından yararlanmalarının savunmalarında zafiyet oluşturması nedeniyle savunmalarının farklı müdafiler tarafından üstlenilmesinin sağlanması gerektiği nazara alınmadan Yerel Mahkemece duruşmaya devam edilerek hüküm kurulmasının, CMK’nın 152, 1136 sayılı Avukatlık Kanunu’nun 38 ve Avukatlık Meslek Kuralları’nın 35. maddelerine aykırı olduğu ve bunun AİHS'nin 6. maddesinde asgari şartları belirtilen adil yargılanma ilkesini ihlal ettiği kabul edilmelidir.
 
 …
@@ -113,6 +125,8 @@ Sanıkların aşamalarda birbirlerini suçlayarak haklarında imar kirliliğine 
 Sanıklar ... ve ... hakkında Bursa 8. Asliye Ceza Mahkemesinin 04.05.2016 tarih ve 130-430 sayılı direnme kararına konu hükümlerinin, sanıklar arasında menfaat çatışması bulunması ve bu nedenle ortak müdafilerin hukuki yardımından yararlanmalarının sanıkların savunmalarında zafiyet oluşturduğunun gözetilmemesi nedeniyle diğer yönleri incelenmeksizin BOZULMASINA …
 
 ## Yargıtay CGK 2020/39 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579317900)
 
 "...Bina diğer adı ile yapının Türk Dili Sözlüğünde tanımının 'Barınmak veya başka amaçlarla kullanılmak için yapılmış her türlü mimarlık eseri, bina' şeklinde yapıldığı, sanıkların faaliyetlerinin sonucunda ortaya çıkan eserin bina niteliğinde olduğunda tereddüt bulunmadığı, sanıkların iş bu inşai faaliyeti gerçekleştirirken almış oldukları yapı ruhsatına da aykırı hareket ettiklerinin hem yapı tatil tutanağı ve hem de yapılan keşif sonucu alınan bilirkişi raporu ile saptandığı, dolayısıyla suçun tereddütsüz sabit olduğu, TCK'nın 184/1. maddesinin ruhsata aykırı yapılanmayı cezalandırdığı, ortada bina niteliğinde bir inşai faaliyetin bulunduğu, bu faaliyet neticesinde binanın bazı bölümlerinde ruhsata aykırı hareket edildiği, yüksek dairenin bozma kararında binanın ruhsata aykırı bölümlerinde yapılan her faaliyetin ayrı ayrı bina niteliğinin bulunmasının gerektiği anlaşılmakta ise de bu değerlendirmenin kuşkusuz hukuka aykırı olacağı, zira kanun koyucunun bir bina inşaasında ruhsata aykırı bölümlerin ayrı ayrı bina vasfında olması gerektiğini aramadığı, inşa edilen bina vasfındaki bir yapıda ruhsata aykırılıkları imar kirliliği ve yasak inşai faaliyet olarak gördüğü, dolayısıyla
 garaj giriş kapısının yapılmamış olmasının yapılmamış bir şeyin bina niteliğinde olamayacağı görüşünün TCK'nın 184. maddesine açıkça aykırı olduğu, zira imar kirliliğinin inşa edilen binada ruhsata aykırı olarak eklenti yapmak suretiyle meydana getirilebileceği gibi, ruhsata tabi bir eklentiyi inşa etmemek suretiyle meydana getirilebileceği, bu hâlde inşa edilen binada, ruhsata aykırı olarak inşa edilmesi gereken bir bölümün inşa edilmemesinin topyekün binanın ruhsata aykırı inşa edildiği anlamına geleceğinde tereddüt olamayacağı, kaldı ki açık çıkmaların kapatılmasının ruhsata aykırı bir inşai faaliyet olduğu, iş bu faaliyet ile sanıkların daha fazla kullanım alanını hukuka aykırı olarak kazandıkları, bu kazanımında inşai faaliyet ile gerçekleştiği değerlendirilmiş, iş bu nedenlerle yüksek dairenin bu bozma nedenine iştirak olunamamış,
@@ -131,6 +145,8 @@ Bakırköy 28. Asliye Ceza Mahkemesinin 19.06.2013 tarihli ve 176-751 sayılı d
 
 ## Yargıtay CGK 2019/702 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/570113300)
+
 TCK’nın 184. maddesinin beşinci fıkrasındaki hükümden yararlanılabilmesi için kişinin ruhsatsız ya da ruhsata aykırı olarak yaptığı veya yaptırdığı binayı imar planına ve ruhsatına uygun hale getirmesi gerekmektedir. Ruhsat alacak ya da ruhsatına uygun hale getirecek kişi, hakkında soruşturma yapılan ya da hakkında kamu davası açılmış olan veya yargılanıp ceza almış olan kişi ya da kişilerdir.
 
 Ruhsatsız yapının 3194 sayılı İmar Kanunu’nun 32. maddesi uyarınca belediye görevlilerince yıkılması durumunda imar kirliliğine neden olma suçundan sanık hakkında doğrudan salt yıkımın gerçekleştiğinden bahisle TCK 184. maddesinin beşinci fıkrasının uygulanması mümkün değildir. Zira bu halde etkin pişmanlığın zorunlu unsuru olan sanık tarafından ortaya konulmuş hiçbir aktif davranış bulunmamaktadır. Ruhsatsız yapının yıkılması idarenin bir görevi olup sanıktan bağımız olarak idare tarafından gerçekleştirilen yıkım nedeniyle yıkıma karşı çıkılmamış olsa bile anılan düzenleme uyarınca kamu davasının düşürülmesine karar verilmesi etkin pişmanlık müessesesinin ruhuna ve maddenin konuluş amacına aykırı olacaktır.
@@ -145,6 +161,8 @@ Bursa 13. Asliye Ceza Mahkemesinin 29.01.2015 tarihli ve 844-62 sayılı direnme
 
 ## Yargıtay CGK 2019/672 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/570010500)
+
 Her ne kadar Yargıtay 4 Ceza Dairesinin 22/10/2004 tarihli bozam ilamında daha önceden hakkında Bursa Cumhuriyet Başsavcılığınca 02/04/2012 tarihinde 2012/13260 sayılı ek kovuşturmaya yer olmadığın dair karar verilen ... hakkında imar kirliliğine neden olma suçundan suç duyurusunda bulunulup dava açıldığı takdirde bu davayla birleştirilmesi ve tüm kanıtların birlikte değerlendirilerek sonucuna göre karar verilmesi gerektiği noktasına daha önceden vermiş olduğumuz beraat kararı bozulmuş ise de mahkememizce yapılan yargılama sonrasında ... yönünden toplanılan deliller neticesinde sanığın üzerine atılı 14/04/2009 tarihinde imar kirliliğine neden olma suçunu işlemediği noktasında mahkememizde tam bir kanaat oluşturduğundan" gerekçesiyle bozma kararına direnerek önceki hüküm gibi sanığın beraatına karar vermiştir.
 
 …
@@ -152,6 +170,8 @@ Her ne kadar Yargıtay 4 Ceza Dairesinin 22/10/2004 tarihli bozam ilamında daha
 Bursa 8. Asliye Ceza Mahkemesinin 31.12.2014 tarihli ve 808-762 sayılı direnme kararına konu hükmünün, suça konu binanın, suç tarihinde kim tarafından yaptırıldığının ve bu doğrultuda sanığın hukuki durumunun tespiti bakımından eksik araştırmaya dayalı olarak kurulması isabetsizliğinden BOZULMASINA …
 
 ## Yargıtay CGK 2019/348 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/519912600)
 
 Osmangazi Belediyesi İmar İşleri Müdürlüğü Yapı Kontrol ve Takip Bürosu görevlilerince 02.07.2008 tarihinde Osmangazi ilçesi Bağlarbaşı Mahallesi ... adresinde yapılan kontrolde, sanık ...’ın ruhsatsız olarak 90 metrekare alanda mevcut zemin kat üzerine 1. normal katın kolon-tabliye betonlarını döktüğü ve tuğla duvarlarını ördüğü görülerek aynı tarihli yapı tespit ve tatil zaptının düzenlendiği, söz konusu eylem nedeniyle Bursa Cumhuriyet Başsavcılığının 25.02.2010 tarihli iddianamesi ile imar kirliliğine neden olma suçundan kamu davası açıldığı, Bursa 14.
 Asliye Ceza Mahkemesince yapılan yargılama sonucunda, sanığın TCK’nın 184/1 ve 62. maddeleri uyarınca 1 yıl 8 ay hapis cezası ile cezalandırılmasına ve CMK’nın 231. maddesi uyarınca hükmün açıklanmasının geri bırakılmasına karar verildiği, bu kararın kesinleştiği, 11.10.2008 tarihinde ise yine aynı adreste yapılan kontrolde 02.07.2008 tarihli ve 15-712 sayılı 1. fen zaptına riayet etmeyip "2. normal katın kolon tabliye betonlarını döktüğü, tuğla duvarlarını ördüğü" belirlenerek 29-1422 sayılı yapı tespit ve tatil tutanağı düzenlenen sanık hakkında 13.09.2011 tarihli iddianame ile imar kirliliğine neden olma suçundan kamu davasının açıldığı olayda;
@@ -162,12 +182,16 @@ Bursa 13. Asliye Ceza Mahkemesinin 25.12.2014 tarihli ve 791-813 sayılı direnm
 
 ## Yargıtay CGK 2018/540 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/456648200)
+
 3194 sayılı İmar Kanunu’nun 2, 5 ve 19. maddelerinde, "belediye sınırları" tabirinin yanı sıra ayrıca "mücavir alandan" da bahsedilmesi karşısında, her iki kavram arasında farklılık olduğunun ve kanun koyucunun 5237 sayılı TCK’da "özel imar rejimine tabi olan yerler" ve "belediye sınırları" terimlerini bilinçli olarak seçtiği kabul edilmelidir. Hükmün gerekçesinde de "Bu madde hükümlerinin uygulanma alanı ile ilgili sınırlama getirilmiştir" denilmektedir. Kaldı ki, yürürlükten kaldırılan 09.07.1956 tarihli ve 6785 sayılı önceki İmar Kanunu’nun 47. maddesinde "Belediye hudutlarına mücavir bulunan… sahalarda" denilmek suretiyle de mücavir alanın belediye sınırları dışında olduğu, ancak bu sahaların İmar Kanunu hükümlerine tabi olduğuna yönelik bir düzenleme getirilmişti. Dolayısıyla belediye sınırları içerisindeki alanlar ile özel imar rejimine tabi olan yerler haricindeki alanlar bu suçla korunmak istenen hukuki yararın dışında tutulmuştur. Belediye sınırları dışına bazı belediyecilik hizmetlerinin götürülmesi veya imar mevzuatı bakımından bir yerin belediyenin yetki sınırları içerisinde olması, buranın kendiliğinden belediye sınırları içerisinde olduğu anlamına gelmez.
 Nitekim, 3194 sayılı İmar Kanunu’nun 11. maddesinden anlaşılacağı üzere bir alanda belediye kurulup belediyenin seçilmiş organlarının iş başına gelmesi bu alan içindeki köylerin idari varlığının ve tüzel kişiliğinin sona ermesine yol açacaktır. Ancak, bir köyün mücavir alan sınırlarına alınması köyün idari ve tüzel kişiliğinin sona erdiği anlamına gelmemektedir.
 
 Ceza hukukunda "kanunilik ilkesinin" bir sonucu olarak, özel bir imar rejimi bulunmayan belediye mücavir alanı içerisinde, kişilerin ruhsatsız veya ruhsata aykırı olarak bina yapması veya yaptırması durumunda imar kirliliğine neden olma suçu işlenmiş olmayacaktır. Ruhsatsız yapılaşmanın sadece belediye sınırlarında veya özel imar rejimine tabi yerlerde ceza hukuku anlamında takip edilmesi, kapsam dışı bırakılan alanlar bakımından bir korumasızlığı akla getirse de bu yerlerde gerçekleştirilen inşaat faaliyetleri açısından bir sorumsuzluk söz konusu olmayıp, sadece Türk Ceza Kanunu açısından suç oluşmamakta, ancak 3194 sayılı İmar Kanunu hükümleri uyarınca, gerektiğinde ruhsatsız veya ruhsata aykırı yapının mühürlenmesi, yıkılması ve idari para cezası uygulamaları söz konusu olabilecektir (Murat Kaplan, İmar Kirliliğine Neden Olma Suçu, Doktora Tezi, Antalya, 2016, s. 200-201).
 
 ## Yargıtay CGK 2018/165 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/431838100)
 
 …
 
@@ -178,6 +202,8 @@ Ceza hukukunda "kanunilik ilkesinin" bir sonucu olarak, özel bir imar rejimi bu
 Tunceli Asliye Ceza Mahkemesinin görevi kötüye kullanma suçundan verilen 03.06.2011 tarihli ve 91-157 sayılı mahkûmiyet hükmünün, "Sanık ... hakkında imar kirliliğine neden olma suçundan zamanaşımı süresi içerisinde kamu davası açılması mümkün görülmüştür." açıklamasının eklenmesi suretiyle ONANMASINA …
 
 ## Yargıtay CGK 2018/47 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/406620600)
 
 2863 Sayılı Kültür ve Tabiat Varlıklarına Koruma Kanunu ile TCK'nun 184/1. maddesiyle korunan hukuki değerler farklı olduğu nedenle normatif öncelik ilkesi uygulanmaz.
 
@@ -191,6 +217,8 @@ Muğla 2. Asliye Ceza Mahkemesinin15.09.2009 gün ve 463-813 sayılı hükmünü
 
 ## Yargıtay CGK 2016/393 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/289450800)
+
 Özel Daire çoğunluğu ile yerel mahkeme arasında oluşan ve Ceza Genel Kurulunca çözümlenmesi gereken uyuşmazlık; imar kirliliğine neden olma suçundan sanık hakkında eksik araştırma ile hüküm kurulup kurulmadığının belirlenmesine ilişkin ise de, Yargıtay İç Yönetmeliğinin 27. maddesi uyarınca öncelikle, aleyhe olan bozma kararına karşı sanığın beyanı alınmadan direnme hükmü verilip verilemeyeceğinin değerlendirilmesi gerekmektedir.
 
 …
@@ -199,8 +227,12 @@ Bursa 13. Asliye Ceza Mahkemesinin 18.12.2014 gün ve 738-757 sayılı direnme h
 
 ## Yargıtay CGK 2015/96 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/110662300)
+
 Özel Daire tarafından hükmün; "Daha önce kasıtlı bir suçtan mahkumiyeti bulunmayan sanığa yükletilen, kendi arsasına bina yapmak suretiyle imar kirliliğine neden olma suçunda, kamunun uğradığı maddi bir zararın bulunmaması karşısında, sanığın CMK'nın 231/6-b maddesi uyarınca kişilik özellikleri ile duruşmadaki tutum ve davranışları göz önünde bulundurularak yeniden suç işleyip işlemeyeceği hususunda bir değerlendirme yapılmadan, 'kamu zararının giderilmemiş bulunması nedeniyle' biçimindeki yasal ve yeterli olmayan gerekçe ile hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi" isabetsizliğinden bozulmasından sonra yerel mahkemece önceki hükümde yer almayan; "...TCK'nun 184/5. maddesindeki düzenlemenin varlığı, CMK'nun 231/5. maddesinin uygulanmasına engel teşkil etmemektedir. Bu düzenlemeler birbirinden bağımsızdır. Suçun niteliği, suçun işleniş biçimi ve değişik yasal gerekçeler dikkate alınarak TCK'nun 184/5. maddesindeki düzenlemenin varlığına rağmen buradaki etkin pişmanlık koşulları gerçekleşmediği halde hükmün açıklanmasının geri bırakılmasına veyahut verilecek cezanın ertelenmesine karar verilmesi olanaklıdır.
 
 ## Yargıtay CGK 2014/409 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/83989500)
 
 Sanığın imar kirliliğine neden olma suçundan 7.300 Lira adli para cezasıyla cezalandırılmasına karar verilen somut olayda Özel Daire ile Yargıtay Cumhuriyet Başsavcılığı arasında oluşan ve Ceza Genel Kurulunca çözümlenmesi gereken uyuşmazlık; yerel mahkeme hükmünün "sanık hakkında 5237 sayılı TCK'nun 52/4. maddesinin uygulanıp uygulanmayacağının tartışılmaması" isabetsizliğinden bozulmasının yerinde olup olmadığının belirlenmesine ilişkindir.

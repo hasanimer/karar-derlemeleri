@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 12. HD 2015/13316 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/173567600)
+
 Alacaklı tarafından borçlu aleyhine çeke dayalı olarak kambiyo senetlerine mahsus haciz yoluyla takip başlatıldığı, borçlunun icra mahkemesine yaptığı başvuruda sair şikayet nedeni ile birlikte, takip dayanağı çekin taraflarınca önceden bankaya ibraz edildiğini dolayısıyla sonradan, alacaklı tarafından, çekin bankaya ibrazının mümkün olmadığını, ibraz kaydı geri alınsa bile kendilerinin cirosu olmadığından ciro zincirinin bozulduğunu, takibe konu çekin karşılıksız çıkması üzerine keşideci şirkete verilmek üzere alacaklıya teslim edildiğini, buna yönelikte belge tanzim edildiğini bu nedenle alacaklının takip hakkı bulunmadığını ileri sürdüğü görülmektedir. Mahkeme, borçlunun gösterdiği belge içeriğinin alacaklı tarafça kabul edildiği ve buna göre de çekte geçerli bir cirodan bahsedilemeyeceğinden şikayetçi borçlu yönünden takibin iptaline karar vermiştir.
 
 5941 sayılı Çek Kanunu'nun 3/4 maddesi “(4) Hamilin talepte bulunması hâlinde, karşılıksızdır işlemi; çekin arka yüzüne tahsil için bankaya ibraz edildiği tarih, hesap durumu, bankanın yükümlülüğü çerçevesinde ödediği miktar ve ibraz eden gerçek kişinin adı ve soyadı yazılmak, bu kişinin tüzel kişi adına bedeli tahsil etmesi hâlinde bu husus belirtilmek ve bu kişi ile birlikte banka yetkilisi tarafından imzalanmak suretiyle yapılır. Banka tarafından ödenen miktar düşüldükten sonra karşılıksız kalan tutar açıkça belirtilir. Hamilin …
@@ -31,6 +33,8 @@ Alacaklı tarafından borçlu aleyhine çeke dayalı olarak kambiyo senetlerine 
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 11. HD 2015/13038 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/148413600)
 
 Mahkemece, iddia ve dosya kapsamına göre; talebe konu borcun rehinle temin edilmediği ve vadesinde ödenmediğinin anlaşıldığı, bu nedenle nakti alacaklar yönünden talebin yerinde bulunduğu, ihtiyati hacze konu 43 adet çeke ilişkin 46.800,00 TL yönünden çekin ibraz edilip edilmediğine dair herhangi bir belge sunulmadığı, buna yönelik talebin yerinde olmadığı gerekçesiyle talebin kısmen kabul kısmen reddine karar verilmiştir.
 
@@ -46,6 +50,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle ihtiyati haciz isteyen (alacaklı) vekil
 
 ## Yargıtay 19. HD 2015/9733 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/190800200)
+
 Mahkemece yapılan yargılamada toplanan delillere göre; ihtiyati haciz talebinde bulunan tarafın kambiyo senedi vasfı bulunan 4 adet çeke dayalı olarak talepte bulunduğu, alacağın belirli olduğu gerekçesiyle itirazın reddine karar verilmiş, hüküm itiraz eden vekili tarafından temyiz edilmiştir.
 
 …
@@ -58,9 +64,13 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün ihtiyati haciz kararına itira
 
 ## Yargıtay 19. Ceza Dairesi 2015/6488 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/122619700)
+
 03.02.2012 tarih ve 28193 (Mükerrer) sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6273 sayılı “Çek Kanununda Değişiklik Yapılmasına Dair Kanun"un 6. maddesiyle 5941 sayılı Çek Kanunu'na eklenen geçici 3. maddenin 7. fıkrası uyarınca, aynı kanunla değişik 5941 sayılı “Çek Kanunu”na göre işlem yapılmak üzere, dava dosyasının hükmü veren mahkemeye gönderilmesi için Yargıtay Cumhuriyet Başsavcılığı'na İADESİNE, 03/11/2015 tarihinde oybirliğiyle karar verildi.
 
 ## Yargıtay 23. HD 2015/5944 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/119723300)
 
 Davacı vekili, taraflar arasında imzalanan genel kredi sözleşmesi ve bireysel bankacılık hizmet sözleşmesine istinaden müflis şirkete kullandırılan çek taahhüt kredisi kapsamında verilen çek defteri nedeniyle davalı şirketin borçlu bulunduğunu, borçlu firma ve kefillerine 15.04.2010 tarihinde ihtarname keşide edilerek kredi hesabının kat edildiğini ve borçlarının muaccel kılındığını, şarta bağlı alacaklar henüz müvekkili bankadan talep edilmemiş ise de talep edildiğinde ödenme riski bulunan, iflas idaresi tarafından reddedilen 26.500,00 TL ödenme riski tutarının, dava tarihinde 56.000,00 TL'ye yükseldiğini ileri sürerek, 56.000,00 TL'nin şarta bağlı olarak İİK'nın 196. maddesi gereği %72 oranında işleyecek faizi ile birlikte iflas masasına kayıt ve kabulünü talep etmiştir.
 
@@ -80,6 +90,8 @@ SONUÇ: Yukarıda (1) no'lu bentte açıklanan nedenle, davacı vekilinin diğer
 
 ## Yargıtay 11. HD 2015/5887 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/397572600)
+
 Davalı vekili; dava konusu çekin ibraz süresinin bitiminden itibaren 6 aylık zaman aşımı süresi geçtikten sonra dava açıldığını, davaya konu çeke ilişkin keşideci tarafından ödemeden men talimatı verildiğini, çekin ödemeden men talimatı sebebiyle karşılıksız işlemi görmüş bir çek olmadığı gibi çek aslının da müvekkili bankaya ibraz edilmediğinden müvekkilinin Çek Kanunu'nun 10. maddesinde belirtilen asgari yasal yükümlülük miktarını ödeme yükümlülüğünün bulunmadığını savunarak, davanın reddini istemiştir.
 
 Mahkemece iddia, savunma ve tüm dosya kapsamına göre, dava konusu çekin ibraz süresi içerisinde yürürlükte bulunan 6762 sayılı TTK'nın 711/son maddesi uyarınca, davalı Bankanın, keşidecinin men yetkisini kullanması nedeniyle, ödeme yapmamasında yasaya aykırı bir yön bulunmadığı, dolayısıyla keşidecinin kendisine verilen yasal yetkiyi kullanmak suretiyle, davalı Bankayı ödemeden men ettiği, bu durumda davalı Bankanın da aralarındaki sözleşme gereğince, çek bedelini ve buna ilişkin yasal sorumluluk bedelini hamile ödememesinde yasaya aykırı bir yön bulunmadığı gerekçesiyle, davanın reddine karar verilmiş; miktar itibariyle temyiz sınırının altında olan bu karar aleyhine Adalet Bakanlığı’nın yazısı üzerine Yargıtay Cumhuriyet Başsavcılığı tarafından kanun yararına bozma talebinde bulunulmuştur.
@@ -93,6 +105,8 @@ Gerek 3167 sayılı Yasa'nın 3/1. maddesi ve gerekse de 5941 sayılı Çek Kanu
 SONUÇ : Yukarıda açıklanan nedenlerle Yargıtay Cumhuriyet Başsavcılığı'nın HUMK.nun 427/6 ncı maddesine dayalı kanun yararına bozma isteğinin kabulü ile yerel mahkeme hükmünün sonuca etkili olmamak üzere BOZULMASINA …
 
 ## Yargıtay 23. HD 2015/5209 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/201206900)
 
 Davacı vekili, ...'ye devredilen.... ve ....'nin müflis şirketten genel kredi sözleşmelerine dayalı olarak düzenlenen teminat mektuplarına dayalı, cari nakti risk, nakti risk ve çek yaprakları nedeniyle alacaklarının bulunduğunu, davalı iflas masasının talebi reddettiğini ileri sürerek, 53.608,64 TL nakit alacak ile 146,988,45 TL gayrı nakti alacağın masaya kayıt ve kabulüne karar verilmesini talep ve dava etmiştir.
 
@@ -115,6 +129,8 @@ SONUÇ: Yukarıda (1) no'lu bentte açıklanan nedenle, davalı müflis şirket 
 
 ## Yargıtay 19. Ceza Dairesi 2015/2696 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/133945900)
+
 Karşılıksız çek düzenleme suçundan sanık A.. K..'un, 3167 sayılı Çek Kanunu'nun 16/1. maddesi (iki kez) uyarınca 25,000,00.- Türk lirası ve 15,000,00.- Türk lirası adli para cezası ile cezalandırılmasına, çek düzenleme ve çek hesabı açmaktan men edilmesine dair, İstanbul 3. Asliye Ceza Mahkemesinin 12/04/2010 tarihli ve 2009/1389 Esas, 2010/128 Karar sayılı kararının sanık müdafii tarafından temyiz edilmesi üzerine hükümden sonra 31/01/2012 tarihli 6273 sayılı 5941 sayılı Çek Kanununda Değişiklik Yapılmasına Dair Kanun ile yapılan değişiklik sonucu yaptırım idari yaptırıma dönüşmüş olduğundan dosyanın iadesine ilişkin Yargıtay Cumhuriyet Başsavcılığının 10/03/2012 tarihli ve 10-2010/298185 sayılı yazıları üzerine mahkemesince yeniden yapılan değerlendirme sonucu 6273 sayılı Çek Kanununda Değişiklik Yapılmasına Dair Kanun ile değişik 5941 sayılı Çek Kanunu'nun 5. maddesi uyarınca sanığın çek düzenleme ve çek hesabı açmaktan yasaklanmasına ilişkin, İstanbul 3. Asliye Ceza Mahkemesinin 11/04/2012 tarihli ve 2012/367 Esas, 2012/216 Karar sayılı kararına sanık müdafii tarafından yapılan itirazın reddine dair, İstanbul 19.
 Ağır Ceza Mahkemesinin 04/07/2014 tarihli ve 2014/718 değişik iş sayılı kararı aleyhine Yüksek Adalet Bakanlığının 27/11/2014 gün ve 71142 sayılı kanun yararına bozma istemini içeren yazısı ekindeki dava dosyası Yargıtay Cumhuriyet Başsavcılığının 10/12/2014 gün ve KYB.2014-392416 sayılı ihbarnamesi ile daireye verilmekle okundu.
 
@@ -126,6 +142,8 @@ Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayana
 
 ## Yargıtay 19. Ceza Dairesi 2015/2356 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/132745400)
+
 Karşılıksız çek düzenleme eyleminden kabahatli H..Halı Mobilya Mefruşat Ticaret Ltd. Şti. hakkında 5941 sayılı Çek Kanunu’nun 6273 sayılı Kanun ile değişik 5. maddesi uyarınca çek düzenleme ve çek hesabı açmaktan yasaklanmasına dair Adana 2. Sulh Ceza Mahkemesinin 26/04/2012 tarihli ve 2012/102 esas, 2012/1472 sayılı kararı aleyhine Yüksek Adalet Bakanlığının 05/05/2014 gün ve 30052 sayılı kanun yararına bozma istemini içeren yazısı ekindeki dava dosyası Yargıtay Cumhuriyet Başsavcılığının 21/05/2014 gün ve KYB.2014-182488 sayılı ihbarnamesi ile daireye verilmekle okundu.
 
 …
@@ -134,6 +152,8 @@ Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayana
 
 ## Yargıtay 19. Ceza Dairesi 2015/2353 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/132748400)
+
 Karşılıksız çek düzenleme eyleminden kabahatli K.. Aksesuar - Eşya Elektrik İnş. Taah. San. ve Tic. Ltd. Şirketi hakkında 5941 sayılı Çek Kanunu’nun 6273 sayılı Kanun ile değişik 5/1. maddesi uyarınca (dört defa) çek düzenleme ve çek hesabı açmaktan yasaklanmasına dair Adana 2. Sulh Ceza Mahkemesinin 01/03/2012 tarihli ve 2012/177 esas, 2012/728 karar sayılı kararı aleyhine Yüksek Adalet Bakanlığının 20/05/2014 gün ve 34247 sayılı kanun yararına bozma istemini içeren yazısı ekindeki dava dosyası Yargıtay Cumhuriyet Başsavcılığının 30/05/2014 gün ve KYB. 2014-193529 sayılı ihbarnamesi ile daireye verilmekle okundu.
 
 …
@@ -141,6 +161,8 @@ Karşılıksız çek düzenleme eyleminden kabahatli K.. Aksesuar - Eşya Elektr
 Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden, Adana 2. Sulh Ceza Mahkemesinin 01/03/2012 tarihli ve 2012/177 esas, 2012/728 karar sayılı kararının CMK’nın 309/4-d. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 19. HD 2015/575 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/190464100)
 
 2- 20.12.2009 tarih ve 27438 sayılı Resmi Gazetede Yayımlanan 14.12.2009 tarih ve 5941 sayılı Kanun’un (9.) maddesiyle yürürlükten kaldırılan 3167 Sayılı Çekle Ödemelerin Düzenlenmesi ve Çek Hamillerinin Korunması Hakkında Kanun’un (6/son) maddesinde; “Takas odaları aracılığıyla ibraz edilmiş çekler için, 10’uncu maddede belirlenen sorumluluk miktarı dahil kısmi ödeme yapılmaz…..” denilmiştir.
 
@@ -154,11 +176,15 @@ SONUÇ: Yukarıda (1) ve (2) nolu bentlerde belirtilen nedenlerle hükmün daval
 
 ## Yargıtay 12. HD 2014/31136 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/86715600)
+
 5941 sayılı Çek Kanunu'nun Geçici 3. maddesinin 5. bendinde; “31/12/2017 tarihine kadar, üzerinde yazılı düzenleme tarihinden önce çekin ödenmek için muhatap bankaya ibrazı geçersizdir” hükmü yer almaktadır. Belirtilen bu yasal düzenleme uyarınca, takip dayanağı çekin üzerinde yazılı olan 03.03.2013 keşide tarihinden önce 04.02.2013 tarihinde yapılan ibrazı geçersizdir. Usulüne uygun olarak geçerli bir şekilde ibraz edilmeyen çeke dayalı olarak kambiyo senetlerine mahsus haciz yoluyla takip yapılamaz. Borçlunun icra mahkemesine yaptığı başvuru üzerine mahkemece takibin, İİK'nun 170/a maddesi uyarınca iptaline karar verilmesi gerekirken, tahrifattan önceki keşide tarihine göre çekin yeniden bankaya ibrazının gerektiğine ilişkin yerinde olmayan gerekçe ile iptaline karar verilmesi isabetsiz ise de, sonuçta istem kabul edilerek takip iptal edildiğinden, sonucu doğru mahkeme kararının onanması gerekmiştir.
 
 SONUÇ :Alacaklının temyiz itirazlarının reddi ile sonucu doğru mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK'nun 438. maddeleri uyarınca (ONANMASINA)
 
 ## Yargıtay 12. HD 2014/28725 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/87389300)
 
 5941 sayılı Çek Kanunu, etkisi sadece bu kanunla sınırlı olmak üzere, tacir çeki-tacir olmayan çek ayrımı yapmış ve “tacir çeki” olarak nitelenen yeni bir çek çeşidi getirmiştir. Buna göre, kişinin bir ticari ilişki çerçevesinde ve tacir sıfatıyla düzenleyeceği çekin yalnızca tacir kişiye özgü çek olması gerekir. 5941 sayılı kanunda tacir olsun veya olmasın, bir tüzel kişi adına çek düzenleyen gerçek kişinin ad ve soyadının düzenlenen çek üzerinde açıkça yazılmasını sağlamaya yönelik düzenleme yapılmıştır. Aynı kanunun 2/8.maddesinde, tüzel kişi adına çek düzenleyen kişinin adı ve soyadı, düzenlenen çek üzerine açıkça yazılır hükmü düzenlenmiş olup tüzel kişi adına çeki düzenleyen gerçek kişinin adı ve soyadı, çek yaprağı üzerine matbu olarak kaşe basılmak suretiyle veya el yazısıyla yazılabilir.
 
@@ -167,6 +193,8 @@ Somut olayda, takip konusu çekte açık ve görünür şekilde çekin dava dı�
 SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 11. HD 2014/17774 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/357079600)
 
 Davacı vekili, müvekkilinin bir mermer ticaretine binaen dava dışı ...dan davalı bankaya ait 25.000 TL bedelli çeki aldığını, çekin ibrazında karşılığının çıkmadığını, ayrıca hesap sahibi şirket ile keşideci firmanın aynı olmadığının anlaşıldığını, gerçekte hesabın Atasoylar firmasına ait iken çekin üzerinde ...firmasının isminin yazıldığını, bankanın gerekli sorumluluğu yerine getirmeyerek müvekkilinin zararına neden olduğunu ileri sürerek 25.000 TL'nin tahsilini talep ve dava etmiştir.
 
@@ -183,6 +211,8 @@ Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesind
 SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin tüm temyiz itirazlarının reddi ile usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 19. HD 2014/16694 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107488000)
 
 Dava, çek sorumluluk bedelinin tahsili için başlatılan ilamsız icra takibine vaki itirazın iptali ile % 20 oranında icra inkar tazminatı istemidir.
 
@@ -202,6 +232,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 11. HD 2014/11284 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/102123500)
+
 Davacı vekili, müvekkiline alışveriş karşılığında verilen çekin karşılıksız çıktığını, yapılan takibin de semeresiz kaldığı gibi keşideci hakkında Bakırköy 2. Asliye Ticaret Mahkemesi tarafından iflas kararı verildiğini, davalı bankanın dava dışı keşideciye çek karnesi verirken gerekli araştırma ve incelemeleri yapmadığını, basiretli davranmadığını, gelişi güzel verilen çek karnesinden keşide edilen çek nedeniyle müvekkilinin zarara uğradığını, davalı bankanın çek karnesi verdiği kişi olan Y. S. hakkında karşılıksız çek keşide etmek suçundan dava olduğunu bu dava sırasında ... isimli kişinin kimlik bilgileri kullanılmak suretiyle çek karnesi alındığının anlaşıldığını ileri sürerek şimdilik 10.000 TL ile yapılan giderlere istinaden 1.000 TL'nın faizi ile davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, müvekkilinin tüm araştırmaları ve incelemeleri yaparak ilgili firmaya çek karnesi verdiğini, firmanın iflas tarihinin çok daha sonra olduğunu, firmanın yaptırılan istihbaratlarının çek karnesi vermeye uygun olduğunu savunarak davanın reddine karar verilmesini istemiştir.
@@ -219,9 +251,13 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 14. Ceza Dairesi 2014/8524 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/310709400)
+
 03.02.2012 tarih ve 28193 (Mükerrer) sayılı Resmî Gazete'de yayımlanan 6273 sayılı “Çek Kanununda Değişiklik Yapılmasına Dair Kanunun 6. maddesiyle 5941 sayılı Çek Kanununa eklenen geçici 3. maddenin 7. fıkrası uyarınca, aynı Kanunla değişik 5941 sayılı Çek Kanununa göre işlem yapılmak üzere, dava dosyasının hükümleri veren mahkemeye GÖNDERİLMESİ için Yargıtay Cumhuriyet Başsavcılığına iadesine, 23.06.2014 tarihinde oybirliğiyle karar verildi.
 
 ## Yargıtay 19. HD 2014/6147 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107158800)
 
 Davalı vekili; cevap dilekçesinde; akdolunan sözleşmede çek tutarlarının depo edileceğine yönelik bir hüküm bulunmadığı gibi, takibe konu 49 adet çekten 33 adedinin takipten sonra davadan önce bankaya iade edildiğini kalan 16 adet çek bakımından ise iptal davası açıldığını ve bu davanın sonucunun beklenmesi gerektiğini bildirerek davanın reddini savunmuş ve %40 oranında tazminatın tahsilini istemiştir.
 

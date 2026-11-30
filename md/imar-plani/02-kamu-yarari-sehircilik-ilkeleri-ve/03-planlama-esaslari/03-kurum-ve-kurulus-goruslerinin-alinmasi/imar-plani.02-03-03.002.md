@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2022/390 E., 2025/4185 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191419000)
+
 Dava konusu çevre düzeni planı değişikliği ile 1/100.000 ölçekli Mersin-Adana Planlama Bölgesi Çevre Düzeni Planı ana kararlarına aykırı olarak 143.05 hektarlık alanda özel güvenlik bölgesi kullanımı getirildiği, yaklaşık 29 hektarlık kamuya ait park ve yeşil alan ve belediye hizmetlerinde kullanılmak üzere planlanan yaklaşık 2 hektarlık belediye hizmet alanının özel güvenlik bölgesi alanına dahil edilerek kamusal alanların ortadan kaldırıldığı, ayrıca serbest bölgenin genişleme alanı için planlanan yaklaşık 36 hektarlık alanın özel güvenlik bölgesi sınırına dahil edilerek Mersin'in iş dünyasının ticaret hacminin kısıtlandığı, Mersin serbest bölgenin genişlemesinin durdurulduğu, serbest bölge otoyol bağlantısının devamı şeklinde Mersin limanına kadar uzatılması planlanan 50 metre en kesitli taşıt yolunun özel güvenlik bölgesi sınırının içine dahil edilerek ulaşıma yönelik kısıtlama getirildiği, yapımı planlanan Mersin Serbest Bölge Mezitli raylı sistem ile çakıştığı, raylı sistem planlamasını olumsuz etkileyeceği, dava konusu plan değişikliğinin somut bir gerekçesinin bulunmadığı, gerekli ve zorunlu çalışmalar yapılmaksızın plan değişikliği yapılmasının kentin bütününü etkileyen
 tek taraflı kararlar alınmasının usul ve yasaya uygun olmadığı, hem serbets bölge hem de Mersin Uluslararası Limanı için yeni depolama alanlarına ihtiyaç bulunduğu, özel güvenlik bölgesi kararının bu ihtiyacın önüne engel oluşturacağı, uyuşmazlık konusu alanın özel endüstri bölgesi olarak planlanmasına ilişkin Çevre, Şehircilik ve İklim Değişikliği Bakanlığının 29.05.2020 tarihli 1/100.000 ölçekli Mersin-Adana Planlama Bölgesi Çevre Düzeni Planı değişikliğine karşı açılan davada, Danıştay İdari Dava Daireleri Genel Kurulunun 3.11.2021 tarihli YD İtiraz No:2021/654 sayılı kararı ile Danıştay Altıncı Dairesince verilen yürütmenin durdurulması isteminin reddine ilişkin 17/05/2021 tarih ve E:2020/9913 sayılı kararın kaldırılmasına, Mersin ili, Akdeniz ilçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmazın bulunduğu alana ilişkin Çevre, Şehircilik ve İklim Değişikliği Bakanlığınca 29/05/2020 tarihinde onaylanan Mersin-Adana Planlama Bölgesi 1/100.000 ölçekli çevre düzeni planı değişikliğinin yürütülmesinin durdurulmasına karar verildiği alanda endüstri bölgesi kullanım kararı bulunmadığı bu nedenlerle dava konusu işlemin iptaline karar verilmesi gerektiği ileri sürülmüştür.
 
@@ -40,6 +42,8 @@ Dolayısıyla hedef ve politikalara göre kaynakların kullanılması ve korunac
 Özel güvenlik bölgesi ilan edilen dava konusu taşınmazın 1/100.000 ölçekli çevre düzeni plan paftasında "askeri yasak ve güvenlik bölgesi" lejantında gösterilmesi bakımından dava konusu işlemin İPTALİNE oy çokluğuyla …
 
 ## Danıştay 6. D. 2022/2802 E., 2025/4151 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202726600)
 
 …
 
@@ -89,6 +93,8 @@ DAVA KONUSU İŞLEMİN İPTALİNE …
 
 ## Danıştay 6. D. 2022/7053 E., 2025/3788 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191449800)
+
 (Kapatılan) ... İdare Mahkemesince verilen ... tarih ve E:..., K:... kararda; İmar Kanunu'nun 8. maddesinin e fıkrası ve Mekansal Planlar Yapım Yönetmeliğinin 8. maddesi uyarınca planların hazırlanması safhasında istenilmesi gereken ve planlama çalışmalarına altlık teşkil edecek olan bilgi ve görüşün planlar onaylandıktan sonra istenildiği; yine Yönetmeliğin 26. maddesinin 3. fıkrasının (a) bendi kapsamında, dava konusu taşınmazın bulunduğu alanda tesisi gerçekleştirecek olan ilgi yatırımcı Bakanlık veya kuruluşun görüşünün alınmadığı anlaşıldığından planların hazırlanması safhasında istenilmesi gereken ve planlama çalışmalarına altlık teşkil edecek olan bilgi ve görüş temin edilmeksizin, yine dava konusu taşınmazın sağlık tesisi alanı olan fonksiyonun park alanı olarak değiştirilmesi hususunda Sağlık Bakanlığından/İl Sağlık Müdürlüğünden görüş alınmaksızın tesis edilen dava konusu işlemde hukuka uygunluk bulunmadığı sonucuna varılmıştır.
 
 …
@@ -106,6 +112,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2019/12045 E., 2025/3758 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191416700)
+
 Çevre, Şehircilik ve İklim Değişikliği Bakanlığı tarafından 10/10/2018 tarihinde onaylanan İzmir-Manisa Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planının aşağıda ayrıntısı yazılı nedenlerle iptali istenilmektedir.
 
 …
@@ -121,6 +129,8 @@ Yukarıda ifade edildiği üzere dava konusu planla gösterilen kentsel gelişme
 Dava konusu planın diğer kısımlarına yönelik DAVANIN REDDİNE …
 
 ## Danıştay 6. D. 2021/5718 E., 2025/3732 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191444900)
 
 Dava konusu taşınmazın 6831 sayılı Kanunun 2/B maddesi kapsamında olduğu ve tapunun beyanlar hanesinde 3402 sayılı Kanunun Ek-4. maddesi uyarınca adlarına kullanıcı şerhi verildiği, yasal süre içinde doğrudan satın alma başvurusunda bulunulduğu, dikili tarım arazisinin turizm amaçlı kullanımına ayrılamayacağı, tarım dışı amaçla kullanılmasının yasal olarak mümkün olmadığı, tarım alanı olarak kullanılmasında yarar görülmesi nedeniyle 2/B maddesi kapsamında orman sınırları dışına çıkarılarak hazine adına tescil edildiği, mevcut durumda taşınmazın narenciye bahçesi olarak kullanıldığı, planlar ile emsal 0,40 belirlenerek alanın yapılaşmaya açıldığı, taşınmazın çevresinin tüm kıyı boyunca turizm tesisleri ile kaplı olduğu, uyuşmazlık konusu alanın bölgenin tek yeşil alanı olduğundan korunması gerektiği, tarım alanı olarak korunmasının ülke turizmine anılan özeliliği nedeniyle daha fazla katkı sunacağı, planla getirilen fonksiyonların mevzuata ve hukuka aykırı olduğu ileri sürülerek iptali istenilmektedir.
 
@@ -139,6 +149,8 @@ Antalya ili, Kemer ilçesi, ... Mahallesi, ... parsel sayılı taşınmazı kaps
 …
 
 ## Danıştay 6. D. 2021/10343 E., 2025/3710 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188053600)
 
 …
 
@@ -161,6 +173,8 @@ Zorunlu hallerde böyle bir değişiklik yapılabilmesi için: a) İmar planınd
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen ...tarih ve E:..., K:...sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2021/10750 E., 2025/3527 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188041700)
 
 …
 
@@ -201,6 +215,8 @@ HUKUKİ DEĞERLENDİRME: İdari Dava Dairesince, dava konusu imar planlarının 
 Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kısmen kabulü ile anılan kararın Rize Belediye Başkanlığı'nın 23/12/2020 tarihli işlemi yönünden kaldırılarak yukarıda özetlenen gerekçeyle temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının iptale ilişkin kısmının BOZULMASINA …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2025/1806 E., 2025/2970 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203144200)
 
 Bu durumda; dava konusu çevre düzeni planı değişikliğinin ilgili kurumlardan alınan görüşlere uygun olarak çevredeki kullanımlar göz önünde bulundurularak yapılmış olduğu, dikili tarım arazisi ve mutlak tarım arazisi olan yerler ile orman arazilerinin kurum görüşleri doğrultusunda planlama alanı kapsamı dışına alındığı ve plan sınırının buna göre belirlendiği, kentsel gelişme alanlarının tamamının alt ölçekli planlarda yerleşime açılacağı anlamına gelmediği, kamu yatırımlarına ve değişen verilere bağlı olarak planın güncellenmesine dair yeterli ve geçerli sebeplere dayalı olarak dava konusu taşınmazları kapsayan yaklaşık 25 hektarlık alanın, "kentsel gelişme alanı" olarak belirlenmesinde, çevre düzeni planının ilke, hedef ve stratejileri ile planlama esaslarına ve imar mevzuatına aykırlık bulunmadığı gerekçesiyle, …
 

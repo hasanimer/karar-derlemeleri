@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 27. HD 2026/323 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199990100)
+
 Davacılar vekili; davacılardan ... Gıda ve Kimya A.Ş. tarafından 19/10/2017 tarihinde ... Yatırım İnşaat Enerji Madencilik Tarım San.
 
 …
@@ -43,6 +45,8 @@ Asıl ve birleşen 2018/776 Esas sayılı davada davalı ... vekilinin istinaf b
 
 ## İstanbul BAM 3. HD 2026/218 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189771200)
+
 Davalı vekili cevap dilekçesinde özetle; teminat senedinin şartlarının oluşmadığını, senedin teminat senedi olarak kabulünün mümkün olmadığını, bir senedin teminat kapsamında verilip verilmediğinin Yargıtay içtihatları ve doktrinde belirli çerçeve dahilinde ele alınmakta olduğunu, bilindiği üzere, teminat senedi bir anlaşma uyarınca işin, verilen sözün, mal veya hizmetin eksiksiz tamamlanacağını, taahhüdün sorun olmadan yerine getirileceğini, verilen taahhütlerin yerine getirilmediği takdirde, nasıl bir sorumlulukla karşı karşıya kalacağını beyan eden tarafın imzaladığı şartlı-bedeli senede denmekte olduğunu, yani teminat senedinin; bir işin, taahhüdün, alım-satımın veya hizmetin kararlaştırıldığı şekilde tamamlanacağının, aksi halde senette yazan parasal miktarın ödeneceğinin taahhüt edildiği yazılı belge olduğunu, bir senedin teminat senedi vasfını taşıyabilmesi için; ya senet metninde açık olarak teminatın hangi hususta verildiği belirtilmesinin ya da ayrı bir sözleşmeyle söz konusu teminat senedine atıf yapılarak senedin teminat senedi olduğunun belirlenebilir olması sağlanması gerektiğini, senet üzerine yazılacak olan ‘’teminattır’’ ibaresinin tek başına senede teminat senedi
 olma hüviyetini kazandırmadığını, teminat senedidir, devredilemez, ciro edilemez ibareleri tek başına geçersiz, hiç yazılmamış kabul edildiğini, bu hususlarda Yargıtay Hukuk Genel Kurulunun ilamlarının mevcut olduğunu, davacının, 50.000 USD lik bir senedin varlığını ve bu senedin teminat olarak verildiğini iddia etmekte olduğunu, davacının iddiasını destekler yazılı delil bulunmadığını, huzurdaki davanın menfi tespit talepli iddia olunan senedin hükümsüzlüğüne ilişkin olduğunu, senedin teminat senedi olduğunun iddia eden taraf Hukuk Muhakemeleri Kanunu’na göre iddiasını ispatlamakla mükellef olduğunu, Yargıtay 15.
 
@@ -52,6 +56,8 @@ olma hüviyetini kazandırmadığını, teminat senedidir, devredilemez, ciro ed
 gerekçesiyle davanın reddine karar verilmiştir. 15.11.2022 tarihli sözleşmenin nicelenmesinde, sözleşmede işin bitiminde 50.000,00 USD tutarlı 22.03.2027 tarihli esnedin verileceğinin düzenlenmiş olduğu, davaya konu senedin ise tarihlerinin örtüşmediği, bu haliyle davacının senedin teminat senedi olduğu yönündeki iddiasının kanıtlayamadığı anlaşılmakla mahkemece yazılı şekilde karar verilmesi isabetli bulunmuştur. Bu itibarla, ilk derece mahkemesince verilen kararın mahkemenin vakıa ve hukuki değerlendirmesi bakımından usul ve esas yönünden yasaya aykırı bir durum bulunmamasına göre, davacının istinaf başvurusunun HMK 353/1-b-1 maddesi uyarınca reddine karar verilmesi gerekmiştir …
 
 ## İstanbul BAM 43. HD 2026/197 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193891000)
 
 Talep, bonoya dayalı alacağın tahsili amacıyla keşideci hakkında ihtiyati haciz talebine ilişkindir. Mahkemece ihtiyati haciz talebinin kabulüne karar verilmiş, alacağın rehinle temin edilmiş olması ve bononun teminat için verildiğine yönelik itirazları üzerine 05/12/2025 tarihli ek karar ile itirazın reddine karar verilmiş, karara karşı itiraz edenler vekilince istinaf yasa yoluna başvurmuştur. İhtiyati haciz, alacaklının bir para alacağının zamanında ödenmesini güvence altına almak için mahkeme kararı ile borçlunun mallarına geçici olarak el konulmasıdır. İhtiyati haciz talep edebilmek için, İİK'nın 257/1. maddesine göre alacağın para alacağı olması, vadesi gelmiş ve rehinle temin edilmemiş olması ya da İİK'nın 257/2. maddesindeki şartların bulunması gerekir. İhtiyati hacze karar vermenin ön koşulu İİK 258(1) maddesi ikinci cümlesinde de belirlendiği üzere ihtiyati haciz sebeplerinin varlığının istekçi tarafından mahkemede kanaat oluşturacak şekilde dosyaya sunulmasıdır. Bu anlamda ihtiyati haczin olağan haciz yolu olmaması nedeniyle her vadesi gelen alacak ya da ilamla hükmedilmiş bir alacak doğrudan ihtiyati haciz kararına konu olmaz.
 İstekte bulunanın alacağın varlığı ile borçlunun mal varlığına önceden el konulmasını gerektiren nedenlere ilişkin ikna edici nitelikte ihtiyati haciz sebeplerini bildirmesi ve bu konudaki delil ve belgelerini istemine ekli olarak sunması zorunludur. Nitekim yasanın 260 (3) maddesinde de ihtiyati haciz kararında haciz konulmasının sebebinin yazılmak zorunda olduğu gösterilmiştir. Bu düzenlemeden ister vadesi gelsin ister gelmesin olağan haciz yolu dışında ihtiyati haciz kararı vermeyi gerektirir nedenlerin kararda gösterilmesinin zorunlu olduğu, bu bağlamda talep eden tarafın bu nedenleri dosyaya sunması gerektiğinin arandığı açıktır.İİK.'nın 45. maddesine göre, rehinle temin edilmiş bir alacağın borçlusu iflâsa tabi şahıslardan olsa bile alacaklı yalnız rehnin paraya çevrilmesi yolu ile takip yapabilir. Ancak rehinin tutarı borcu ödemeye yetmezse alacaklı kalan alacağını iflâs veya haciz yolu ile takip edebilir.
@@ -69,6 +75,8 @@ Mahkemece ihtiyati haciz kararına itirazın reddine karar verilmesinde bir isab
 
 ## İzmir BAM 8. HD 2026/173 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189102900)
+
 Dava; bonoya dayalı olarak başlatılan icra takibinde borçlu olmadığının tespiti- takibin iptali istemidir.
 
 Davacı vekili Karacasu Asliye Hukuk Mahkemesine verdiği dava dilekçesinde özetle; davacının davalıdan 2018 yılının Kasım ayında toplam 185.300,00 TL borç aldığını, bir ay içersinde aldığı borç tutarını 200.000,00 TL olarak geri ödemesi gerektiğini, davalının, davacının ... Bankasındaki hesabına 26.11.2018 tarihinde 47.500,00 TL, 27.11.2018 tarihinde 80.000,00 TL, 28.11.2018 tarihinde 57.800,00 TL ödeme gerçekleştirdiğini, ödeme yapması sonrasında sürekli olarak müvekkilini aranarak, tehditlerde bulunduğunu, müvekkilinden senet vermesi veya müvekkili adına kayıtlı .... İlçesi,...
@@ -81,10 +89,14 @@ Dosyanın gönderildiği Aydın Asliye Ticaret Mahkemesince de, takibe konu bono
 
 ## Ankara BAM 27. HD 2026/154 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196091700)
+
 İcra Dairesi'nin 2022/6418 sayılı dosyasında 23.04.2022 tarihinde takibe konu ettiği 15.01.2021 düzenleme tarihli 25.05.2021 ödeme vadeli 43.733,00 TL'lik ve 22.01.2021 düzenleme tarihli ve 15.07.2021 ödeme vadeli senetlerin de kesin hesap borcuna mahsuben verilmiş olduğu...'' kanaat edilmiş olsa da, mahkeme tarafından belirtilen teminat senedi ifadesinin tamamen gerçek dışı olup, işbu ibarenin kabulünün mümkün olmadığını, nitekim yapılmayan bir işe istinaden senet verilmeyeceğinin alenen ortada olup, davacı ...
 İnşaattan alınan senetlerin hakediş ödemesi için müvekkili şirkete verilen çeklerin ödenmemesinden dolayı verildiğini, müvekkili şirket tarafından eksik yazılan kısımların sorumluluklarında olmadığının belirtmiş olmasına rağmen iyi niyet gösterilerek tekrar yapıldığına ilişkin faturaların da dosyaya ibrazının sağlandığını, daha öncede belirtildiği üzere uyuşmazlığa konunun davada ve davacının itirazına dayanak gösterdiği ve 07.01.2019 tarihinde taşeron sözleşmesinde takibe dayanak yapılan senede doğrudan bir atıfta bulunulmadığı gibi, senedin teminat senedi olarak verildiğine dair bir kaydın da sözleşmede yer almadığının görüleceğini, bu nedenle davacının iddiasını yazılı bir belge ile ispat edemediği ve davalı müvekkili yönünden de takip dayanağı bononun teminat senedi olduğuna yönelik bir beyanının bulunmadığının gözetilerek, mahkemece kurulan hükmün kabulünün mümkün olmadığını, Ankara 27. İcra Müdürlüğü'nün 2022/6418 sayılı dosyasına konu edilen 15.01.2021 tanzim ve 25.05.2021 vade tarihli 43.733,00 TL bedelli ve 22.01.2021 tanzim ve 15.07.2021 vade tarihli 120.000,00 TL bedelli senetler olup, davacı tarafa senetlerle ilgili Ankara 35.
 
 ## İstanbul BAM 14. HD 2026/121 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194494800)
 
 Davalı vekili savunmasında özetle; Davacı taraf ile müvekkili şirket arasında 15.05.2018 tarihli Makine Alım Sözleşmesi imzalandığını, sözleşme ile davacı şirketin 2 Adet Otomatik
 
@@ -104,6 +116,8 @@ HMK'nın 353/1.b.1 maddesi uyarınca, davalı vekilinin istinaf başvurusunun es
 …
 
 ## Kayseri BAM 6. HD 2025/2503 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186006500)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilinin kardeşi olan davalı ... tarafından müvekkili ... aleyhine; 06/10/2013 Tanzim Tarihli, 07/02/2022 Vade Tarihli 150.000,00 TL miktarlı, bonoya dayanılarak Kayseri Genel İcra Müdürlüğünün ... E. sayılı dosyası ile, 24/01/2012 Tanzim Tarihli, 07/02/2022 Vade Tarihli 100.000,00-TL miktarlı diğer bonoya dayanılarak Kayseri Genel İcra Müdürlüğünün...Esas sayılı dosyası ile kambiyo senetlerine mahsus yolla iki ayrı icra takibi başlatılmış olup iş bu takipler kesinleşmiş ve müvekkilinin mallarına hacizler işlendiğini, takibe konu senetlerin bir borç senedi olmayıp bankaya kredi borcuna kefalet amacıyla verilmiş bir teminat senedi/hatır senedi hükmünde olduğunu, müvekkilinin takibe konu senetlerden dolayı davalıya hiçbir borcu bulunmadığını belirterek müvekkilinin Kayseri Genel İcra Müdürlüğü'nün ... Esas ve ...
 
@@ -125,6 +139,8 @@ Kayseri 1.Asliye Ticaret Mahkemesi'nin istinafa konu edilen 15/09/2025 tarih ve 
 
 ## Sakarya BAM 7. HD 2025/2225 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190373200)
+
 İlk derece mahkemesince yapılan yargılama ve tüm dosya kapsamı birlikte değerlendirildiğinde; " ... Davanın REDDİNE, İcra takibinin durdurulması için infaz edilmiş ihtiyati tedbir kararı olmadığından davalı lehine tazminata hükmedilmesine yer olmadığına ...
 
 …
@@ -136,6 +152,8 @@ Kat 10 nolu çatı piyesli meskeni ileride babasının borcuna teminat olması i
 Dava konusu bononun teminat senedi olduğunu iddia eden davacının öncelikle bu iddiasını HMK’nın 201. maddesi uyarınca yazılı delille ispatlaması gerekmektedir.
 
 ## İstanbul BAM 13. HD 2025/2107 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187034600)
 
 Davacılar vekili istinaf dilekçesinde özetle; müvekkil ... Nakliyat Şirketi'nin davalı ile yapmış olduğu acentelik sözleşmesi doğrultusunda Hatay İli ...
 
@@ -152,6 +170,8 @@ Davaya konu bononun, ticari defter ve belgelerde kayıtlı olup olmamasının bo
 Davacıların istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2025/1958 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188094300)
 
 Davacı tarafından düzenlenen ve davalı defterinde kayıtlı olan faturaların denetlenmesi bakımından, davacı şirketin kuruluş aşamasında gösterdiği faaliyet alanlarının değerlendirilmesine gerek bulunmamaktadır. İtirazın iptali davasında davacı, mal ve hizmet teslimini kanıtlamakla yükümlüdür. Aynı şekilde davalı da takas mahsup kapsamında davacı şirketten alacaklı olduğunu ve düzenlediği faturaların gerçek bir ticari ilişkiye dayalı olduğunu kanıtlamakla yükümlü olduğundan davalı vekilinin bu yönlere ilişkin istinaf başvuru nedenleri yerinde görülmemiştir.Davanın esası bakımından değerlendirme yapılırken öncelikle birleşen davaya yönelik istinaf başvurusunun incelenmesi gerekmiştir. Birleşen davada davalı tarafından ... sayılı dosyasında, 30.04.2016 tarihli, keşidecisi davalı şirket olan ve davacı emrine düzenlenmiş çekin teminat çeki olduğunu ve çekin muamelesiz şekilde iade edilmesi gerekirken, çek aslının iade edilmediğini, çek bedelinin keşideci tarafından ödendiğini ileri sürerek takip başlatmıştır.
 Davacı şirket ve şirket yetkilisi haklarında başlatılan ve kesinleşen takip nedeniyle menfi tespit isteminde bulunmuşlardır.Öncelikle davalının teminat iddiası yerinde olsa dahi tüzel kişiliğin kendi borçlarından sorumlu olacağı ve şirket yetkilisinin ayrıca tüzel kişinin borçlarından kural olarak sorumlu olmayacağı açık olduğundan, sadece bu yönüyle birleşen davada davacı olan ...'un menfi tespit istemi yerindedir.Takibe ekli çek fotokopisinde aynı zamanda davacı şirket yetkilisi olan ...'un "Teslim aldım muamelesiz iade edilecektir" ibaresini yazarak imzalaması nedeniyle çekin teminat çeki niteliğinde olduğu savunulmuştur. Belirtilen ibare bu çekin teminat amacıyla alındığını göstermektedir. Ancak çekte veya başka bir sözleşmede çekin hangi borcun teminatı olduğu hususunda bir açıklama yapılmadığı gibi, çek borcunun keşideci olan davalı tarafından ödenmiş olması ile bu teminat fonksiyonunun esası itibariyle işlevsiz kaldığı anlaşılmaktadır.

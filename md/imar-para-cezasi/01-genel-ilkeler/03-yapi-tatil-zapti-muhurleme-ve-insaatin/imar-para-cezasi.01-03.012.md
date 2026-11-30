@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2022/2977 E., 2023/7048 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1021935500)
+
 Bursa ili, Yıldırım ilçesi, … Mahallesi, eski … ada, ... parsel, … ada, … parsel, … ada, … parsel ve … ada, … parsel sayılı taşınmazlar için düzenlenen 29.07.1998 tarihli yapı ruhsatı ve dayanağı 1/1000 ölçekli uygulama imar planının iptal edilmesi ve devam eden yıllarda maliklerin ruhsat talepleri ile kooperatifçe yapılan 20.02.2014 tarihli yapı ruhsatı talebinin zımnen reddedilmesi sonrasında uğranıldığı ileri sürülen fazlaya ilişkin hakları saklı kalmak kaydıyla 100.000,00 TL (ıslah sonrası 1.989.452,52 TL) maddi zararın başvuru tarihinden itibaren işleyecek yasal faiziyle birlikte ödenmesine karar verilmesi istenilmiştir.
 
 …
@@ -45,6 +47,8 @@ Davanın yukarıda özetlenen gerekçeyle, davacının 1.989.452,52 TL maddi taz
 
 ## Danıştay 4. D. 2023/6802 E., 2023/6745 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1046989400)
+
 Ankara ili, Keçiören ilçesi, … Caddesi No:…, adresinde, "Lokanta" faaliyet konulu işyeri açma ve çalışma ruhsatıyla faaliyette bulunan ... isimli işletmenin işyeri açma ve çalışma ruhsatının … tarih ve … sayılı Başkanlık Olur'u ile iptal edilmesi nedeniyle, ruhsatsız durumdaki işyerinin 1608 sayılı Kanun'un 1. maddesi uyarınca faaliyetten men edilmesine ilişkin Keçiören Belediye Encümeni'nin … tarih ve … sayılı kararının iptali istenilmiştir.
 
 …
@@ -60,6 +64,8 @@ Bu durumda; 22/01/2016 tarihli yapı tatil tutanağında tespit edilen mimari pr
 Temyize konu … Bölge İdare Mahkemesi … İdare Dava Dairesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 4. D. 2023/7589 E., 2023/6737 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047984400)
 
 Davacı şirket tarafından, beton santrali olarak faaliyet göstermek üzere tanzim edilen … tarih ve … sayılı ruhsatın iptalinden dönülmesi talebine dair 18/05/2022 tarihli başvurusunun reddine ilişkin işlemin, İşyeri Açma ve Çalışma Ruhsatının iptaline ilişkin … tarih ve …sayılı Uşak Belediye Başkanlığı işleminin ve bunların bildirimine ilişkin … tarih ve … sayılı Uşak Belediye Başkanlığı Zabıta Müdürlüğü işleminin iptali istenilmiştir.
 
@@ -87,6 +93,8 @@ Temyize konu …Bölge İdare Mahkemesi … İdare Dava Dairesinin … tarih ve 
 
 ## Danıştay 4. D. 2023/8055 E., 2023/6334 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047497000)
+
 Davacı tarafından, Bursa ili, Mudanya ilçesi, … Mahallesi, … Sokağı, 1 numaralı adreste bulunan ve çay bahçesi (kafe) faaliyet konulu işyeri açma ve çalışma ruhsatının iptal edilmesine ilişkin Mudanya Belediye Başkanlığının … tarih ve … sayılı kararının iptali istenilmiştir.
 
 …
@@ -113,6 +121,8 @@ Temyize konu … Bölge İdare Mahkemesi ... İdare Dava Dairesinin … tarih ve
 
 ## Danıştay 6. D. 2023/545 E., 2023/4437 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/995633500)
+
 Ankara İli, Gölbaşı İlçesi, … Mahallesi, … ada, … sayılı parselde kayıtlı taşınmaz üzerinde bulunan 18 adet yapının ruhsatsız olduğundan bahisle 3194 sayılı İmar Kanunu'nun 42. maddesi uyarınca 354.470,48 TL idari para cezası verilmesine ve yapıların 1 ay içinde ruhsatlandırılmazsa anılan Kanun'un 32. maddesi uyarınca yıkımına ilişkin … tarih ve … sayılı Gölbaşı Belediye Encümeni kararının iptali istenilmiştir.
 
 …
@@ -132,6 +142,8 @@ Yukarıda yer verilen hükmün değerlendirilmesinden; ruhsat alınmadan veya ru
 Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun dava konusu işlemin para cezasına ilişkin kısmı yönünden istinaf başvurusunun reddi, yıkımına ilişkin kısmı yönünden istinaf başvurusunun kabulü ile; İdare Mahkemesi kararının yıkıma ilişkin kısmının kaldırılarak yıkımına ilişkin kısmı yönünden davanın reddi yolundaki temyize konu … Bölge İdare Mahkemesi … İdari Dava Dairesinin … tarihli, E:… , K:… sayılı kararının, temyiz edilen yıkıma ilişkin kısmının BOZULMASINA …
 
 ## Danıştay 6. D. 2020/5900 E., 2023/4307 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/992477100)
 
 Konya İli, Meram İlçesi, …Mahallesi, … pafta, … ada, … parsel sayılı taşınmazda bulunan binanın zemin katındaki dükkanda ruhsat ve eklerine aykırı ilave imalatlar yapıldığından bahisle, 3194 sayılı İmar Kanunu'nun 32. maddesi uyarınca düzenlenen … tarih ve … sayılı Yapı Tatil Zaptının; Yapı Tatil Zaptı tebliği konulu, ilave imalatların 1 aylık süre içerisinde mevzuata uygun hale getirilmesine ilişkin Meram Belediye Başkanlığı Yapı Kontrol Müdürlüğünün … tarih ve … sayılı işleminin; aynı Kanunu'nun 42. maddesi uyarınca para cezası verilmesine ilişkin … tarih ve … sayılı Meram Belediyesi Encümeni kararının; anılan işlemlerin dayanağını teşkil ettiğinden bahisle, Konya Büyükşehir Belediyesi Şehir Estetiği Yönetmeliği'nin 17/02/2017 tarihinde değişiklik yapılan 17. maddesinin iptaline karar verilmesi istenilmiştir.
 
@@ -159,6 +171,8 @@ Davanın yukarıda özetlenen gerekçeyle kısmen reddine, kısmen incelenmeksiz
 
 ## Danıştay 6. D. 2021/9222 E., 2023/4306 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/991107700)
+
 …
 
 … İli, … İlçesi, … Mahallesi, … ada, … parsel sayılı taşınmazda zemin ve 3 normal katlı ruhsatsız yapı yapıldığının tespit edilerek mühürlendiğinden bahisle 3194 sayılı İmar Kanununun 32. maddesi uyarınca ruhsatsız yapının yıkımına ve davacıya aynı Kanunun 42. maddesi uyarınca 302.099,26 TL para cezası verilmesine ilişkin … tarihli ve … sayılı Çatalca Belediye Encümeni Kararının iptali istenilmiştir.
@@ -182,6 +196,8 @@ Dosyanın incelenmesinden; davacının maliki olduğu İstanbul İli, Çatalca �
 Davanın kısmen reddi, kısmen dava konusu işlemin para cezasına ilişkin kısmının iptali yolunda …. İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararın iptale ilişkin kısmına yönelik olarak davalı idare tarafından yapılan istinaf başvurusunun reddi yolundaki … Bölge İdare Mahkemesi …. İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının yukarıda belirtilen gerekçe ile ONANMASINA …
 
 ## Danıştay 6. D. 2021/408 E., 2023/4301 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/991816200)
 
 İstanbul İli, Üsküdar İlçesi, … Mahallesi, … pafta, … ada, … parsel sayılı taşınmazda imara aykırı inşai faaliyette bulunulduğundan bahisle, 2960 sayılı Boğaziçi Kanunu'nun 13 (d) maddesi uyarınca söz konusu aykırılıkların yıktırılarak projesine uygun hale getirilmesine ilişkin … tarih ve …sayılı İstanbul Büyükşehir Belediye Encümeni kararının iptali istenilmiştir.
 

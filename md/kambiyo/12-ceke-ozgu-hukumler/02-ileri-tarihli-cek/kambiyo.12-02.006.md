@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 16. HD 2025/1307 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182301000)
+
 Davacı vekili dava dilekçesinde özetle; Müvekkilinin yetkili hamili ve lehtarı olduğu 31/10/2021 keşide tarihli ve 0011232 seri nolu, 40.000,00 TL bedelli çeki kaybettiğini, İstanbul 1.
 
 …
@@ -34,6 +36,8 @@ Asıl Dava; Sahtelik iddiasına dayalı olarak icra tehdidi altında ödenen bed
 Asıl davada davalı vekilinin, asıl davaya yönelik istinaf talebinin HMK'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2025/1280 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182246600)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili şirketin şirket merkezinde 09/11/2018 gerçekleşen hırsızlık sonrası müvekkili şirkete ve aynı adreste faaliyet gösteren ... Gıda ve Tekel Ürünleri Tic.AŞ'ye ait çok sayıda çekin çalındığını, gerçekleşen hırsızlık olayında boş olarak çalınan çekler arasında yer alan ... A.Ş.
 
@@ -58,11 +62,15 @@ Birleşen davada davalı ... vekilinin istinaf isteminin kısmen kabulüne, 2- �
 
 ## İstanbul BAM 17. HD 2025/1243 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179531600)
+
 İİK'nın 294/4. maddesinde mühlet sırasında talep edilen takasın İİK 200 ve 201 . maddelerine tabi olacağı belirtilmiş ve bu maddelerin uygulanmasında geçici mühlet kararının ilan tarihi esas alınacağı hükme bağlanmıştır. Alacaklıların takas hakları bu bent gereğince sınırlandırılmış ve alacaklıların ancak iflasta takası düzenleyen hükümler gereğince takası işletebileceği belirtilmiştir. ( Selçuk Öztek / Ali Cem Budak, Müjgan Tunç Yücel, Serdar Kale, Bilgehan Yeşilova, Yeni konkordato Hukuku, 2. Baskı, Ankara 2019 s. 349) Anılan düzenlemeler doğrultusunda takasın mümkün olabilmesi için öncelikle, takas talebinde bulunan alacaklının (bankanın) alacağının muaccel olması gerekir. (TBK 139.m) Ayrıca alacağı muaccel hale gelen bankanın borcunun da geçici mühlet kararının ilandan önce doğmuş olması halinde takas mümkündür. Alacağı muaccel olan banka, geçici mühletin ilanından önce borçlunun mevduatında bulunan para üzerinde takas hakkını kullanabilecekken, mühlet ilanından sonra borçlunun mevduatına gelen para üzerinde takas hakkını kullanamayacaktır.Yargıtay 6.
 HD'nin 2022/1251 Esas, 2022/1999 Karar sayılı kararında, poliçe ve bononun aksine çekte rehin cirosu yapılmasına cevaz verilmediği, bunun sebebinin çekin bir kredi aracı değil de ödeme aracı olarak düşünülmüş olması olduğu, çekin görünürde temlik cirosu ile devredilmiş olmasına rağmen gizli rehin cirosu ile devredildiği anlaşılıyor ise bu cironun geçersiz olacağı ve bankanın gizli rehin cirosu ile aldığı çekin yetkili hamili olarak hak talebinde bulunamayacağı, çekin temlik cirosu ile devredildiği kabul edilmiş olması halinde davacı şirketin geçici mühletin ilanından önce davalıya ciro ettiği ve mühlet ilanından sonra muaccel olan ileri tarihli çekten kaynaklanan devrin, İİK'nın 294/6. maddesi uyarınca geçersiz olacağı, bu çözümün aynı zamanda konkordato müessesinin ruhuna da uygun olduğu, bu durumda, gerek temlik cirosu ve gerekse temlik cirosu görünümünde gizli rehin cirosu yoluyla bankaya devredilen çek bedellerinin davalı banka tarafından konkordato talep eden şirket lehine komiserin kontrolünde bulunan hesaba aktarılması gerektiğine değinilmiştir.Bu durumda 2004 sayılı İİK 287. maddedeki mahkemenin borçlunun malvarlığının muhafazası için gerekli gördüğü bütün tedbirleri alır
 düzenlemesi de göz önünde bulundurularak, konkordatonun amacı ile aykırı düşmeyecek olan, borçlu şirket tarafından geçici mühlet tarihinden önce bankalara verilen çeklerin, geçici mühlet tarihi olan 24.06.2025 tarihinden itibaren geçerli olmak üzere bankalar tarafından banka alacağına takas ve mahsubunun önlenmesine, tahsil edilen çek bedellerinin komiser denetiminde şirket hesaplarına aktarılmasına karar verilmesi gerekirken, talebin reddi doğru olmadığından, karara muhalif kaldığımı bildiririm.
 
 ## İstanbul BAM 13. HD 2025/1205 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160769500)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi 25/10/2022 tarih ve 2020/769 Esas- 2022/709 Karar sayılı kararında;"Dava; Davacı ile davalılar arasında akdedilen ticari satım sözleşmesine konu malın geç teslim edilmesi sebebiyle cezai şart alacağının tahsili talebine ilişkindir...Çek bir ödeme vasıtası olsa da ileri tarihli çek keşide etmek suretiyle yapılan ödemenin vadeli ödeme anlamına geldiği kabul edilmektedir. Somut olayda da, taraflar arasındaki sözleşmede peşinat ödemesinin ileri tarihli çekler ile yapılacağı kararlaştırılmış olup, teslim edilen çeklerden sonuncusunun keşide tarihi 30.07.2018 tarihidir.
 
@@ -89,6 +97,8 @@ Somut olayda da çeklerin tanzim ve ibraz tarihi itibari ile keşideci şirket y
 
 ## Ankara BAM 22. HD 2025/1113 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177109300)
+
 Davacı; davaya konu çekin yetkisiz temsilci tarafından azilnameden sonra keşide edildiğini, ayrıca temsile yetkili olduğu dönemde münferiden temsile yetkili olmadığı ve bedel olarak da sınırlı yetkisi olduğu müvekkilinin yetkisiz temsilci tarafından keşide edilen çek nedeni ile sorumlu olmadığını iddia etmiş, lehtar davalı vekili ise; çekin ileri tarihli olarak ve yetkili temsilci tarafından düzenlendiğini, ciro yoluyla hamil de iyiniyetli hamil olduğunu savunmuştur.
 
 …
@@ -96,6 +106,8 @@ Davacı; davaya konu çekin yetkisiz temsilci tarafından azilnameden sonra keş
 Dava konusu çek 31/12/2020 keşide tarihlidir. Keşide tarihi itibariyle şirketin yetkili temsilcisinin temsil kabiliyeti sona ermiştir. Ancak dosya içeriğinde bulunan dava dışı bankaya ait çek teslim bordrosu sureti uyarınca çekin 25/11/2020 tarihinde bankaya teslim edildiği anlaşılmakla birlikte, bu husus dava konusu çekin ileri tarihli düzenlendiğini ispatlamaya yeterli değildir. Somut olayda ispat külfeti davacı tarafta olup mahkemece çek teslim bordrosunu düzenleyen ilgili bankaya yazı yazılarak belgenin içeriğinin doğruluğu soruşturularak, davacı şirketin yetkili temsilcisinin azilden önce çeki keşide ederek tedavüle sürdüğü ve çekin ileri tarihli olarak keşide edilip edilmediği araştırıldıktan sonra ileri tarihli olduğu ve azil tarihinden önce çek keşide etme yetkisinin bulunduğu dönemde düzenlendiğinin anlaşılması üzerine bu kez temsilcinin yetkisinin sınırlarının tartışılması gerekir.
 
 ## İstanbul BAM 15. HD 2025/1032 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177158000)
 
 Esas sayılı dosyası incelendiğinde, takip tarihinin 09.09.2019 olduğu, takip tutarının 28.577,95 EURO olduğu anlaşılmaktadır.Bilirkişi raporu ve ek rapor incelendiğinde, davacı şirketin kayıtlarına göre, davalı şirkete 30.06.2014 tarihli 117.286,10 EURO, 31.07.2014 tarihli 47.176,40 EURO ve 31.12.2014 tarihli 78.824,00 EURO tutarında olmak üzere toplamda 243.286,50 EURO tutarında fatura düzenlediği, davalıdan muhtelif tarihlerde toplamda 214.708,55 EURO tahsilat yaptığı, en son ödemenin 31.08.2015 tarihli 18.940,54 EURO ve 15.444,78 EURO tutarlarında çekler ile yapıldığı, bu tarihten sonra davacıya herhangi bir ödeme yapılmadığı, cari hesap bakiyesinin 28.577,95 EURO olarak kaldığı, davalı şirketin defter ve kayıtlarında da her üç faturanın defter ve kayıtlara işlenmiş olduğu, davacıya farklı zamanlarda ödeme yapıldığı, davalı şirketin davacıya en son 19.01.2015 davalı defter kayıt tarihli ve 88 yevmiyeli kayıt maddesi ile ileri tarihli iki adet çek verdiği, bu ileri tarihli çeklerin 31.7.2015 tarihli 15.673,98 EURO ve 31.08.2015 tarihli 18.940,54 EURO olduğu, bu iki çek nedeniyle davalı kayıtlarında 156.500 TL'nin davacıya olan cari hesap borcuna mahsup edildiği, davalı tarafından
 davacıya yapılan ödemelere ilişkin her iki taraf ticari defter ve kayıtlarının birbirini doğruladığı, taraf kayıtları arasındaki farklılığın kur farkı uygulamasından kaynaklandığı, davacı kayıtlarına göre takip tarihi itibariyle davacının davalıdan bakiye alacak tutarının 28.577.95 EURO, davalı kayıtlarına göre ise 71.751.058 TL'nın 25.353.73 EUR'ya isabet ettiği tespit edilmiştir.Davalı, her ne kadar zamanaşımı def'inde bulunmuş ise de, olayımızda zamanaşımı süresinin dolmadığı anlaşılmıştır. Zira, kural olarak eser sözleşmelerinde zamanaşımı süresi işin teslimi ile başlar. Olayımızda ise iki ayrı sözleşme ilişkisi mevcut olup, bu sözleşmelerde iş bedelinin hangi tarihlerde ve ne şekilde ödeneceği hüküm altına alınmıştır. Bir başka deyişle, ödeme yapılacak vadeler belirlenmiştir.
@@ -120,6 +132,8 @@ Sonuç olarak, davacı vekilinin istinaf başvurusunun esastan kabulü ile İlk 
 
 ## İstanbul BAM 14. HD 2025/599 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1135596400)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Davacının kur farkına alınacağına dair dava dilekçesi ekinde yazılı delil sunmadığı, yine ticari defterlerinide sunmayarak ticari teamül olduğunu da ispatlayamadığı, bilirkişi incelemeleri sonrası sunulan fotokopilerin davanın basit yargılama usulüne tabi olması nedeniyle iddianın genişletilmesi kapsamında kaldığı, yine fatura içeriklerinden ödemelerin çekler ile yapıldığı, anlaşılması nedeniyle kur farkı istenemeyeceğinden, davacı tarafçı kur farkı alacağı doğduğu ispatlanmadığı..." gerekçesiyle davanın reddine, karar verilmiştir. Bu karara karşı, davacı vekilince istinaf başvurusunda bulunulmuştur.
 
 …
@@ -132,6 +146,8 @@ Sayılı ilamı ile 'Dosyaya ibraz edilen satım konusu mallara ilişkin bazı f
 HÜKÜM: Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.b.1 maddesi uyarınca, davacı vekilinin istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 17. HD 2025/365 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127302500)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemenin 29.01.2025 tarihli ara kararı ile; talebe konu çeklerin teminat çeki olarak verildiği hususunun ispat edilemediğinden borçlular vekilinin tüm taleplerinin reddine karar verilmiştir.
 

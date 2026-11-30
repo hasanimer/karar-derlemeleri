@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 13. D. 2022/3231 E., 2023/2071 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/930272900)
+
 Dava konusu düzenlemeler nedeniyle döviz bürolarının çalışamaz hâle geldiği, 1567 sayılı Kanun'un 4. maddesinde yapılan değişiklik ile davalı idareye tanınan yetkinin çok geniş olduğu, hangi işlemlerden ne kadar ücret alınacağına yönelik bir belirleme yapılmadığı, bu kapsamda söz konusu düzenlemenin Anayasa'ya aykırı olduğu, Yönetmeliğin dava konusu düzenlemeleriyle, 1567 sayılı Kanun ile davalı idareye verilen yetkilerin aşıldığı, ödenmiş sermaye miktarında yapılan değişikliğin ölçüsüz olduğu, Türkiye genelinde faaliyet bölgeleri oluşturularak adres değişikliğinin sınırlandırılmasının çalışma ve teşebbüs hürriyetine aykırı olduğu, hisse devir ve unvan değişikliği işlemlerinden önce Bakanlıktan izin alınacak olmasının hukuka aykırı olduğu, kamera kayıt sistemine yönelik düzenlemelerin şirketlere ek külfet getireceği, kimlik ibrazına yönelik düzenlemenin kişisel verilerin korunması ilkesine aykırı olduğu, şirketlerin temsil yetkisinin kısıtlanmasının hukuka aykırı olduğu, işletmelerin gayrimenkul edinmesi kısıtlanarak mülkiyet hakkına müdahalede bulunulduğu, denetimler esnasında işlemlerin geçici durdurulması yönünde ihdas edilen düzenleme nedeniyle işletmelerin kazanç kaybı
 yaşayacağı, mevzuatta davalı idareye bu yönde düzenleme yapma yetkisi veren bir kuralın bulunmadığı, şube açma yetkisinin dava konusu düzenlemelerle sınırlandırılamayacağı, yetkili müesseselerin faaliyet izinlerinin iptal edilmesine yönelik düzenlemelerin kanunîlik ilkesine aykırı olduğu ileri sürülmektedir.
 
@@ -46,6 +48,8 @@ Bu itibarla, 2018-32/45 sayılı Tebliğ ile öngörülen yükümlülüklerinin 
 
 ## Danıştay 7. D. 2020/985 E., 2023/1336 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919543400)
+
 Davacı adına tescilli ... tarih ve ... sayılı serbest dolaşıma giriş beyannamesi muhteviyatı eşyanın kıymetinin eksik beyan edildiğinden bahisle tahakkuk ettirilen ek gümrük ve katma değer vergisi üzerinden hesaplanarak karara bağlanan para cezalarının, dayanağı olan ek tahakkukun mahkeme kararıyla iptal edildiğinden bahisle, ödenme tarihi olan 30/09/2014 tarihinden itibaren işleyecek yasal faiziyle birlikte 4458 sayılı Gümrük Kanununun 211. maddesi uyarınca iadesi isteminin reddine ilişkin karara vaki itirazın reddine dair işlemin iptali istemiyle dava açılmıştır.
 
 …
@@ -61,6 +65,8 @@ Davacı hakkında karara bağlanan para cezasının 06/10/2008 tarihinde tebliğ
 Bu itibarla, Mahkemece 08/06/2004 tarihli beyanname muhteviyatı eşyaya ilişkin ek tahakkukların 05/05/2008 tarihinde tebliğ edildiği, beraatle sonuçlanan ceza davasının açıldığı ve beyannamenin tescil tarihinden itibaren üç yıllık zamanaşımı süresi geçirildikten sonra tebliğ edilen para cezasının zamanaşımına uğradığı gerekçesiyle dava konusu işlemin iptaline karar verilmiş ise de, iadesi istenilen gümrük ve katma değer vergilesi para cezasının dayanağını oluşturan ek tahakkukların, zamanaşımı süresi geçirildikten sonra davacıya tebliğ edildiği anlaşıldığından, zamanaşımına uğrayan tahakkuklara dair para cezasının iadesi istemiyle 4458 sayılı Kanun'un 211. maddesi uyarınca yapılan başvurunun reddine dair işlemi iptal eden temyize konu kararda sonucu itibarıyla isabetsizlik görülmemiştir.
 
 ## Danıştay İdare Dava Daireleri Kurulu 2023/69 E., 2023/1095 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1003290000)
 
 Kangal Belediye Başkanlığının … tarih ve … sayılı işleminin, bu işleme karşı yapılan itirazın reddine dair Kangal Belediye Başkanlığının … tarih ve … sayılı işleminin ve bu işlemlerin dayanağı olan yıkım ve para cezası verilmesine yönelik Kangal Belediye Encümeninin … tarih ve … sayılı kararının iptali istenilmiştir.
 
@@ -86,6 +92,8 @@ Davanın yukarıda özetlenen gerekçeyle incelenmeksizin reddine ilişkin İdar
 
 ## Danıştay 6. D. 2020/473 E., 2022/9082 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/860641800)
+
 Antalya İli, Manavgat İlçesi, … Mahallesi, … ada, … ve … parsel sayılı taşınmazlarda ruhsat ve eklerine aykırı yapı yapıldığından bahisle davacıya … tarih ve … sayılı Manavgat Belediye Encümeni kararıyla verilen 254.951,42-TL para cezasının tebliğine ilişkin 31.05.2018 tarihli tebliğ ilmühaberi işleminin iptaline karar verilmesi iptali istenilmiştir.
 
 …
@@ -108,6 +116,8 @@ Davanın yukarıda özetlenen gerekçeyle incelenmeksizin reddine ilişkin Mahke
 
 ## Danıştay 13. D. 2021/247 E., 2022/3837 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/937112000)
+
 Sigortalı olarak çalıştığı, bu işten elde ettiği kazancını değerlendirmek amacıyla kişisel olarak yatırımlar yaptığı, borsayı takip ederek, zaman zaman çeşitli hisse senetlerini alıp sattığı, 07/01/2021 tarih ve 2021/2 sayılı SPK bülteninde dava konusu idarî para cezasının ilan edildiği, ilan metninde idarî para cezasına karşı itirazda bulunulabilecek yer ve başvuru süresinin belirtilmediği, bu durumun Anayasa'nın 40. maddesine aykırı olduğu, 6362 sayılı Kanun'un 105. maddesinin birinci fıkrasında idarî para cezası verilmeden önce ilgiliden savunma alınacağı kuralına yer verilmesine karşın davalı idarece, savunma alınmaksızın ve hiçbir gerekçe gösterilmeksizin dava konusu işlemin tesis edildiği, dava konusu idarî para cezasının üst sınırdan verildiği, davalı idarece hangi gerekçe ile alt sınırdan uzaklaşıldığının açıklanamadığı, 03/01/2019 tarih ve 2019/1 sayılı Kurul Bülteni'nde yayımlanan 6362 sayılı Kanun'da ve Kurul'un yönetmelik ve tebliğlerinde yer alan yeniden değerlemeye tabî tutarların 2019 yılı için tespit edilmesine dair ... tarih ve ... sayılı Kurul kararının kurallar hiyerarşisine aykırı olduğu, 6362 sayılı Kanun'da idarî para cezaları için öngörülen alt ve üst
 sınırların hukukî ve somut bir gerekçeye dayanmaksızın arttırıldığı, bu kararın keyfî olduğu, idarî işlemlerin öngörülebilirliğini ortadan kaldırdığı, dava konusu idarî para cezasının ölçülü olmadığı, ekonomik gücünün dikkate alınmadığı, aynı Kanun maddeleri uyarınca kendisi ile birlikte beş kişi hakkında işlem tesis edildiği; ancak diğer kişilere verilen idarî para cezası miktarlarının farklı olmasının eşitlik ilkesine aykırı olduğu, dava konusu Tebliğ kapsamında pay piyasasının arz ve talebi ile fiyatı hakkında yanıltıcı izlenim uyandırma kastı ile hareket edilmediği, tek amacın kişisel yatırım olduğu, aynı dönemde başka hisse senetlerinin de alınıp satıldığı, alanında uzman bilirkişiler tarafından piyasa bozucu eylemlerin bulunup bulunmadığı yönünde bir değerlendirme yapılmak suretiyle karar verilmesi gerektiği, elde edildiği iddia edilen maddi menfaatin yanlış hesaplandığı, dava konusu Tebliğ kuralının, kanunîlik, hukukî güvenilirlik, öngörülebilirlik ve istikrar ilkelerine aykırı olduğu, 6362 sayılı Kanun'un 104. maddesinde yer alan düzenlemenin, dava konusu Tebliğ ile oldukça genişletildiği, muğlak ve ucu açık bir hâle getirildiği, bu durumun Anayasa'nın 2. ve 7. maddelerine
 aykırı olduğu ileri sürülmektedir.
@@ -125,6 +135,8 @@ Her ne kadar davacı tarafından, dava konusu işleme karşı başvuruda bulunul
 sınırdan 38.308,00-TL idarî para cezası uygulanmasına karar verildiği, bu kapsamda, grup üyelerinin elde etmiş olduğu menfaat dikkate alınarak her bir grup üyesi hakkında farklı miktarda idarî para cezası uygulanmasının eşitlik ve ölçülülük ilkesine aykırı olmadığı; öte yandan, anılan Tebliğ kapsamında idarî para cezasına konu fiillerin işlendiği sübut bulduğundan davacının yatırım amacıyla hareket edildiği iddiasının mesnetsiz olduğu; ayrıca, dosyada yer alan bilgi ve belgelerden uyuşmazlık konusu olay açıklığa kavuştuğundan bilirkişi incelemesi yapılmasına gerek olmadığından davacının bu konudaki iddialarına itibar edilmemiştir.
 
 ## Danıştay 13. D. 2022/2087 E., 2022/3198 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/818851400)
 
 Davacının yönetim kurulu üyesi olduğu … Yatırım Ortaklığı Anonim Şirketi’nin (…) Menkul Kıymet Yatırım Ortaklıklarına İlişkin Esaslar Tebliği’nin (Seri:III, No:48.5) 24. maddesinin 1. fıkrasının (a) bendi ihlâlinin 29. maddede düzenlenen süre içerisinde giderilmediğinden bahisle davacı hakkında 38.308,00-TL idarî para cezası tesis edilmesine yönelik … tarih ve … sayılı Sermaye Piyasası Kurulu (Kurul) kararının iptali istenilmiştir.
 
@@ -150,6 +162,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin İdare Mahkemesi kara
 
 ## Danıştay 8. D. 2020/5713 E., 2022/1087 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/767412400)
+
 Dava konusu Yönetmeliğin 5. maddesinin 2. fıkrasında yer alan " ..haklarında bu suçlardan dolayı kovuşturma bulunmaması.." ibaresi yönünden anılan ibarenin masumiyet karinesine aykırılık teşkil ettiği, 6. maddesinin 7. fıkrası yönünden önceki yönetmelikte yer alan kuş uçuşu ibaresinin kaldırıldığı, yürürlük tarihinde faaliyette bulunan yurtlar için muafiyete yönelik geçiş hükmüne yer verilmediği, mevcut kurumlara süre verilse dahi yerine getirilmesi mümkün olmayan bir kriter olması nedeniyle hukuka ve kazanılmış haklara aykırılık teşkil ettiği, ayrıca Yönetmeliğin dayanağı olan Kanun'da 100 metre şartının bulunmadığı, 7. maddesi yönünden bu kural ile açılış için gerekli asgari kontenjan şartının azaltıldığı ancak hangi bilimsel kriter ile asgari kontenjan şartının konulduğunun anlaşılamadığı , 13. maddesinin 2. fıkrası yönünden kurum açılışı için yurt müdürünün bulunmasının aynı sektörde rekabet içinde olan ve bu nedenle de yurt müdürü ile yapılan incelemenin kurumların açılışının hukuka aykırı şekilde geciktirilmesine ve engellenmesine neden olabileceği, 21. maddesinin 1. fıkrasının (a) bendi yönünden örgün ve yaygın eğitim alan öğrenciler arasındaki ayrımın Anayasa’nın eşitlik
 ilkesine aykırı olduğu ve dayanak Kanun'da böyle bir ayrıma gidilmediği, 23. maddesinin 1. fıkrasında yer alan "..yüz yüze eğitimi gerektiren derslere katılmak için.." ibaresi yönünden maddenin bütününde örgün eğitim kayıt şartının getirildiği ve bu şarta Kanunda ye verilmediği, aynı maddenin 4. fıkrasının hayatın olağan akışına aykırı olduğu, internet üzerinden kullanılan programların bile bazen günlerce çalışmaması ve ceza hükümlerinin birlikte değerlendirilmesi sonucunda uygulanmasının zor olacağı, aynı maddenin 6. fıkrası yönünden geçici barınmanın bir ayla sınırlanmasının nedeninin anlaşılamadığı, 35. maddesinin 4. fıkrasının muğlak bir düzenleme olduğu, 39. maddesinin 2. fıkrası yönünden objektif ve tarafsız bir denetim komisyonu kurulması gerekirken rakip olabilecek bir kurum müdürünün komisyona alınmasının hukuka aykırı olduğu, 41. maddesi yönünden özel öğrenci barınma hizmeti veren kurumlarda çalışanların devlet memuru veya kamu işçisi olmadığı, İş Kanunu'na tabi işçi olarak çalıştıkları ve İş Kanunu'nda görevden uzaklaştırma tedbirine yer verilmediği, 42. maddesinin 3. fıkrası yönünden anılan düzenlemenin eksik olduğu, aynı maddenin 8. fıkrasında yer alan "..cezanın
 verildiği günde yürürlükte bulunan.." ibaresi yönünden bu ibarenin genel Kanun olan Kabahatler Kanunu'na aykırı olduğu, idari para cezasının fiilin işlendiği tarihteki asgari ücret esas alınarak verilmesi gerektiği, 11. fıkrasında yer alan "..ilgili kurum ve kuruluşlarca.." ibaresi yönünden bu ibarenin muğlak olduğu, idareye geniş bir alan tanıdığı, "..Eksikliklerin, öğrencilerin barınması esnasında can güvenliğini tehlikeye düşürmesi durumunda .." ibaresi yönünden ise bu ibarenin de muğlak olduğu ve bu kararı kimin vereceğinin belli olmadığı, Geçici 1. maddesinin 1. fıkrası yönünden yeterince geçiş hükümlerini barındırmadığı ve kazanılmış hakların ihlal edildiği, aynı maddenin 2. fıkrası yönünden ise tespiti kimin yapacağının belirsiz olduğu iddia edilmektedir.
@@ -171,6 +185,8 @@ Yükseköğrenim Özel Barınma Hizmetleri Yönetmeliği'nin 42. maddesinin 8. f
 Yükseköğrenim Özel Barınma Hizmetleri Yönetmeliği'nin Geçici 1. maddesinin 1. fıkrasının gerekçede oyçokluğuyla İPTALİNE …
 
 ## Danıştay 7. D. 2021/4313 E., 2022/422 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/783923400)
 
 Davacı adına tescilli … , … , … , … sayılı serbest dolaşıma giriş beyannameleri muhteviyatı eşya için zorunlu olmasına karşın gözetim belgesi ibraz edilmediğinden bahisle 4458 sayılı Gümrük Kanunu'nun 235. maddesinin 1. fıkrasının (c) bendi uyarınca karara bağlanan para cezasına vaki itirazın usulden reddine dair işlemin iptali istemiyle dava açılmıştır.
 

@@ -30,6 +30,8 @@ Kambiyo senedinin lehtara verilmesinden sonra senet metninde yapılan değişikl
 
 ## İzmir BAM 11. HD 2026/914 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208619100)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, 01.09.2021 keşide tarihli, keşidecisinin davacı olduğu, 96.000 TL bedelli bono üzerinde yer alan lehtar kısmının ve vade kısmının çizili olduğu, lehtar kısmında dava dışı üçüncü kişi konumundaki şirketin adı çizilmek suretiyle davalının adının yazıldığı, bu işlemde düzenleyenin imzasının bulunmadığı, aynı şekilde vade tarihinin de çizilerek yeni tarih yazıldığı, burada da düzenleyenin imzasının bulunmadığı, bu sebeple senet metninde düzenleyenin rızası dışında tahrifat yapıldığının kabulü gerektiği, senedin ön yüzündeki değişikliğin geçerli olduğu kabul edilse bile, senetteki ilk ciro lehtara ait olmayacağından yine senette şüphe uyandıracak bir hususun mevcut olduğu, davalı tarafça senet ilişkisinin somut delillerle ispat edilemediği gerekçesiyle davanın kabulüne, davacının takibe konu senetten dolayı davalıya borçlu olmadığının tespitine, senet bedeli olan 96.000,00 TL'nin %20'si oranında icra inkar tazminatının davalıdan alınarak davacıya verilmesine karar verilmiştir.
 
 …
@@ -108,6 +110,8 @@ Usûl ve yasaya uygun İstanbul .... Asliye Ticaret Mahkemesi'nin ..../10/2024 t
 
 ## İstanbul BAM 16. HD 2026/651 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203684700)
+
 Mahkemece davanın kabulüne karar verilmiş, karara karşı davalı vekili tarafından istinaf talebinde bulunulmuştur.
 
 …
@@ -121,6 +125,8 @@ kapsamında icra tehdidi altında davacı tarafından davalıya ödenen paranın
 
 ## İstanbul BAM 16. HD 2026/647 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203682900)
+
 MAHKEME KARARI:İstanbul 19. Asliye Ticaret Mahkemesi 16/02/2022 tarihli 2021/357 E. - 2022/154K.sayılı kararıyla; "...tüm yargılamalar neticesinde, her ne kadar İstanbul 30. İcra Müdürlüğünün ... Esas sayılı icra dosyasının incelenmesinden; alacaklı ... tarafından borçlu ... aleyhine 75.000,00 TL bono, 225,00 TL bono komisyonu, 22.832,87 TL işlemiş faiz olmak üzere toplam 98.057,87 TL üzerinden, 05/02/2015 düzenleme tarihli, 05/05/2015 vade tarihli 75.000,00 TL bedelli bono nedeniyle icra takibi başlatılmış ise de; davacının imza ve yazı örnekleri alınmış, emsal imza asıl evrakları celbedilmiş, dava konusu senet üzerindeki imzanın davacının eli ürünü olup olmadığı, davaya konu senette tahrifat olup olmadığı, sonradan senet haline getirilip getirilmediği hususlarında yönünden Adli Tıp Kurumu Fizik İhtisas Dairesi vasıtası ile imza incelemesi yapılmış;
 Adli Tıp Kurumu Fizik İhtisas Dairesinin 20/12/2021 tarihli raporunda sonuç ve özet olarak; 'İnceleme konusu senedin üst bölümünde yer alan yazılar ile imzaların aynı kalem ile yazılmış olduğu, inceleme konusu senet mutat matbu senetlerden olmayıp, üst kenarının forme kesim olmadığı, alt kenarının standart A4 kağıt ölçüsü ile uyumlu olduğu, "Adı Soyadı-Adresi-Telefon" bilgilerini ve imza yazılarını içeren bölümler ile bu bölümler arasında yer alan senedin ödeme günü, bedeli, içeriği ve düzenleme tarihine ait yazılar bulunan bölümün aynı paralel hattı takip etmedikleri ve senet metninin bilgisayar ve ekipmanı aracılığıyla oluşturulmuş diğer yazılara göre daha küçük puntolorla sıkıştırılmış olarak farklı zamanlarda farklı toner dağılımına sahip bilgisayar ve ekipmanı yardımıyla oluşturulmuş olduğu, dolayasıyla senedin evvelce mevcut yazı ve imzalardan yararlanılarak oluşturulmuş olduğu' yönünde rapor tanzim edildiği, bu doğrultuda dava ve icra takibine konu senedin tahrifata uğratıldığı, yapılan bu işlemin senedin imza kullanılmak suretiyle sonradan doldurulduğunun tespit edildiği ve böylece davacının senette sahtecilik iddiasının sübuta erdiği anlaşıldığı bu haliyle davacının
 davasını kanıtlar nitelikte olduğu ve davacı tarafın iddiasının mahkememizce sübut bulduğu anlaşılmış olup bonodaki sahtecilik iddiasının, herkese karşı ileri sürülebilen mutlak def'ilerden olmakla, hüküm kurmaya elverişli nitelikte Adli Tıp Kurumu Fizik İhtisas Dairesi raporu doğrultusunda davanın kabulü ile davacının İstanbul 30. İcra Müdürlüğünün ... Esas sayılı takip dosyasına dayanak teşkil eden senetten ötürü davalıya borçlu olmadığının tespitine, senet bedeli olan 75.000,00-TL'nin %20'si oranındaki 15.000,00-TL kötü niyet tazminatının davalıdan alınarak davacıya verilmesine karar vermek gerekmiş ve aşağıdaki şekilde hüküm tesis edilmiştir.
@@ -130,6 +136,8 @@ davasını kanıtlar nitelikte olduğu ve davacı tarafın iddiasının mahkemem
 1-6100 sayılı HMK.'nın 353/1-b-1 maddesi gereğince davalının yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2026/637 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203910200)
 
 Davalı ... davaya cevap vermemiştir.
 
@@ -150,6 +158,8 @@ Dava konusu çekin keşide tarihinin 31/11/2019 iken 30/11/2018 olarak tahrif ed
 1-6100 sayılı HMK.'nın 353/1-b-1 maddesi gereğince davalı ... AŞ. vekilinin yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE …
 
 ## Ankara BAM 22. HD 2026/636 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207802700)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilin, davalı ...’e olan 4.600,00 TL nakit borcu için 2015 yılında 5.000,00 TL tutarlı senet imzaladığını ve ismi geçen davalıya verdiğini, senette sadece rakam kısmının doldurulduğunu, davacının 4.600,00 TL'lik borcu PTT havalesi ile davalı ...’e gönderdiğini ve borcu kapattığını, ancak davalı ...'in senedi iade etmediğini, 2018 yılı Mart ayında müvekkilin diğer davalı ... vekili tarafından arandığını ve 56.000,00 TL tutarındaki senet nedeniyle Ankara 29.
 
@@ -206,6 +216,8 @@ Bakırköy ... Asliye Ticaret Mahkemesi'nin .../02/2025 tarih, 2024/..... E. 202
 
 ## Ankara BAM 22. HD 2026/585 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207813600)
+
 Davacılar vekili dava dilekçesinde özetle; müvekkil ...
 
 …
@@ -221,6 +233,8 @@ Mahkemece, toplanan delillere ve tüm dosya kapsamına göre, davacı ...'nin ic
 O halde, yukarıda yapılan açıklamalar doğrultusunda, davanın dayanağı çekin en altında düzenleyen kısmında keşideci imzası ile keşide tarihi altında paraf imzası bulunduğu anlaşılmakla birlikte, davacı yanın dava dilekçesi ile tahrifat/sahtecilik iddiasına dayandığı dikkate alınarak, 6100 sayılı HMK'nın 31. maddesinde düzenlenen hakimin davayı aydınlatma görevi kapsamında davacılar vekiline 28/08/2020 tarihli tarihli dava dilekçesi açıklattırılarak, söz konusu sahtecilik/tahrifat iddiasının hangi hukuksal nedene dayandığı (keşide tarihi ve/veya imza) hususunun sorulması ve bu itibarla hukuki ilişkinin açıklığa kavuşturulması ile davacı tarafça imza inkarında (paraf imzası dahil) bulunulması durumunda söz konusu talebin incelenmesi ve bu doğrultuda değerlendirme yapılması, çek üzerindeki imzanın (paraf imzası dahil) kabulü halinde ise keşidecinin sorumluluğunun tartışılması ve hasıl olacak sonuca uygun karar verilmesi gerekmektedir.
 
 ## Ankara BAM 22. HD 2026/572 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208103200)
 
 Mahkemece toplanan deliller ve benimsenen bilirkişi raporu doğrultusunda; asıl davaya konu değerlendirmede, asıl davaya konu ... Siteler Şubesi'nin 11/04/2019 keşide tarihli keşidecisi davacı, lehtarının ise ...
 

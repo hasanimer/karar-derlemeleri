@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2016/2336 E., 2021/6643 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/770408700)
+
 Çevre ve Şehircilik Bakanlığının 16/11/2015 tarihli işlemiyle onaylanan İzmir-Manisa Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planının iptali istenilmektedir.
 
 …
@@ -38,6 +40,8 @@ Plan Hükümleri Raporu’nun 7.36 sayılı hüküm maddesinin 7.36. Taşkın Al
 Diğer kısımlar yönünden oybirliğiyle DAVANIN REDDİNE …
 
 ## Danıştay 6. D. 2016/1831 E., 2021/6641 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/770438100)
 
 Çevre ve Şehircilik Bakanlığının 16/11/2015 tarihli işlemiyle onaylanan İzmir-Manisa Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planının iptali istenilmektedir.
 
@@ -58,6 +62,8 @@ Diğer kısımlar yönünden DAVANIN REDDİNE …
 
 ## Danıştay 6. D. 2018/6809 E., 2021/6564 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/692309600)
+
 …
 
 ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararına karşı yapılan istinaf başvurusunun reddine dair … Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen … tarih ve E:…, K:… sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
@@ -73,6 +79,8 @@ Sitesinde ikamet eden davacılar tarafından; kendilerine ait taşınmaz üzerin
 Açıklanan nedenlerle, … Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen … tarih ve E:…, K:… sayılı kararın BOZULMASINA …
 
 ## Danıştay 6. D. 2018/9217 E., 2021/6408 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/677134600)
 
 Aydın İli, Kuşadası İlçesi, … Mahallesi, … sayılı parsel sayılı taşınmazı kapsayan alanda 3194 sayılı İmar Kanununun 18. maddesi uyarınca parselasyon yapılmasına ilişkin … tarih ve … sayılı Kuşadası Belediye Encümeni kararı ile bu kararı onaylayan … tarih ve … sayılı Aydın Büyükşehir Belediye Encümeni kararının iptali istenilmiştir.
 
@@ -96,6 +104,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize 
 
 ## Danıştay 6. D. 2017/3629 E., 2021/6375 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685524600)
+
 Uyuşmazlık konusu 1/100.000 ölçekli Mersin-Adana Çevre Düzeni Planının, aşağıda başlıklar halinde detaylı olarak yer verilen iddialar ile hukuka aykırı olduğu ileri sürülerek iptali istenilmektedir.
 
 …
@@ -115,6 +125,8 @@ Bu kullanımlar haricindeki tüm kullanımlar için imar planı yapılması zoru
 
 ## Danıştay 6. D. 2016/8130 E., 2021/3965 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/668166300)
+
 …
 
 … İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
@@ -128,6 +140,8 @@ Ada özelinde yapılan imar planı değişikliğiyle uyuşmazlık konusu alandak
 Açıklanan nedenlerle, ... İdare Mahkemesince verilen … tarihli, E:…, K:… sayılı kararın BOZULMASINA …
 
 ## Danıştay 6. D. 2018/390 E., 2021/3902 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/676451900)
 
 Antalya ili, Manavgat ilçesi, ... köyü, ... mevkii, ... parsel sayılı taşınmazı kapsayan alanda 2634 sayılı Turizmi Teşvik Kanunu'nun 7. maddesi uyarınca Kültür ve Turizm Bakanlığı'nca 02.08.2013 tarihinde onaylanan 1/25000 ölçekli Doğu Antalya Çenger Turizm Merkezi Çevre Düzeni Planı Revizyonu, 1/5000 ölçekli revizyon ve ilave nazım imar planı ve 1/1000 ölçekli revizyon ve ilave uygulama imar planının iptali istenilmiştir.
 
@@ -147,6 +161,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin, ... İdare Mahkemesi
 
 ## Danıştay 6. D. 2019/1369 E., 2021/2015 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/650489000)
+
 3194 sayılı İmar Kanununun 8.maddesi ve Anayasanın 127.maddesi uyarınca imar planı yapma yetkisinin belediyelerde olduğu, bu kurala sınırlı bazı hallerde istisna getirildiği, plan bütünlüğü dikkate alınarak yörenin tümünün çevre, ulaşım, trafik gibi ilişkileri kapsamlı bir biçimde ele alınarak planlanma yapılmadığı, imar planı değiştirilerek ticaret alanı kullanım kararı getirilmesi ile inşaat alanı ve kat adedinin artırılmasının yaya sirkülasyonu ve trafik yükünü artıracağı, sosyal kültürel donatı ve altyapı alanını azaltıcı plan değişikliği yapılmasının Mekansal Planlar Yapım Yönetmeliğinin 26.maddesine ve üst ölçekli 1/25000 ölçekli çevre düzeni planı plan notlarına aykırı olduğu, önceki imar planı kararlarının kapsadığı … ada, … ve … sayılı parsellerin dava konusu imar planı değişikliği ile kapsam dışı bırakılmasının planlama ilkelerine aykırı olduğu ileri sürmektedir.
 
 …
@@ -161,6 +177,8 @@ Davanın süresinde açılmadığı, davacının dava açma ehliyetinin bulunmad
 
 ## Danıştay 6. D. 2017/6598 E., 2021/1984 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/665806300)
+
 Dava konusu taşınmaz için Özelleştirme İdaresi Başkanlığı’nın 2009 tarihli planlarının iptali istemiyle İstanbul Büyükşehir Belediye Başkanlığınca, ve Bakırköy Belediye Başkanlığınca açılan davalarda; Danıştay Altıncı Dairesi’nin 11.06.2013 tarihli, E:2009/7639, K:2013/4090 sayılı kararı ve Danıştay Altıncı Dairesi’nin 26.10.2011 tarihli, E:2009/2437, K: 2011/3992 sayılı kararları ile 1/5000 ölçekli ve 1/1000 ölçekli imar planı değişikliklerinin iptaline karar verildiği, kararların henüz kesinleşmediği, yeni imar planı değişikliğinin anılan kararlar göz ardı edilerek iptal edilen planla aynı doğrultuda yapıldığı, 14.01.2009 onanlı 1/5000 ölçekli ve 1/1000 ölçekli imar planı değişikliklerinde teknik altyapı alanı olarak ayrılmış alanın ticaret alanına ayrılmasının plan bütünlüğünü bozucu, donatı alanını azaltıcı nitelikte olması nedeniyle bölgede yürürlükte bulunan planlarla uyumlu olmadığı, ticaret fonksiyonunun yapı ve trafik yoğunluğunu artırıcı nitelik taşıdığı ve artan yoğunluğun ihtiyacı olan teknik altyapı alanlarının ayrılmadığı, şehircilik ve planlama ilkelerine aykırı nitelik taşıdığı dava konusu işlemin iptaline karar verilmesi gerektiği ileri sürülmüştür.
 
 …
@@ -173,6 +191,8 @@ Davaya konu taşınmazın bulunduğu alanda imar planı yapma yetkisinin Özelle
 KAKS:1,25 yapılaşma koşulları getirilerek çevredeki yüksek yoğunluklu konut alanlarından daha az yapılaşma şartları getirildiği, otopark ihtiyacının parsel içerisinde çözümlenebileceği, diğer taraftan özelleştirme programına alınan kuruluşa ait olması nedeniyle 3194 sayılı Yasanın 9. maddesinin 2. fıkrasında verilmiş olan yetkiye istinaden Özelleştirme İdaresince yalnızca dava konusu parsel ile sınırlı bir alanda yapılan imar planı değişikliğinde bu alanda sosyal teknik altyapı alanı ayrılmasının mutlaka gerekli ve zorunlu olmadığı gibi, yapılan bu değişikliğin sosyal ve teknik alt yapı dengesini etkileyecek oranda olmadığı, bu nedenlerle üst ölçekli çevre düzeni planı kararlarına, şehircilik ve planlama esasları ile kamu yararına uygun ve çevre imar bütünlüğü ile uyumlu olan işlemde hukuka aykırılık bulunmadığı sonucuna ulaşılmıştır.
 
 ## Danıştay İdare Dava Daireleri Kurulu 2021/1396 E., 2021/1449 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/789702300)
 
 İzmir İli, Urla İlçesi, … Mahallesi, … ada, …, … ve … sayılı parseller ile … ada, … ve … sayılı parsellere yönelik Özelleştirme Yüksek Kurulunun … tarih ve … sayılı kararıyla onaylanan 1/100.000 ve 1/25.000 ölçekli çevre düzeni planı değişiklikleri ile 1/5.000 ölçekli nazım ve 1/1.000 ölçekli uygulama imar planı değişikliklerinin iptali istenilmiştir.
 
@@ -195,6 +215,8 @@ Bu nedenle, dava konusu imar planı değişiklikleri kapsamında, "Eğitim Alan�
 Dava konularından 1/5.000 ölçekli nazım imar planı değişikliğinin 8 sayılı plan notu ile 1/1.000 ölçekli uygulama imar planı değişikliğinin 6 sayılı plan notunun İPTALİNE …
 
 ## Danıştay 6. D. 2019/20408 E., 2021/575 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/676887900)
 
 Erzurum ili, Palandöken ilçesi, … Mahallesi, … ada, … parsel sayılı taşınmazın yapılaşma koşulunun değiştirilmesine ilişkin Palandöken Belediye Meclisinin … tarih ve … sayılı kararının reddine dair Erzurum Büyükşehir Belediye Meclisinin … tarih ve … sayılı kararının iptali istenilmiştir.
 
@@ -219,6 +241,8 @@ Uyuşmazlık konusu olayda, temyize konu kararda Palandöken Belediye Meclisinin
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize konu … İdare Mahkemesinin … tarih ve E:…
 
 ## Danıştay İdare Dava Daireleri Kurulu 2019/3021 E., 2021/119 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/669165000)
 
 İstanbul ili, ... ilçesi, ... mahallesi, ... ada, ... parselin bir kısmı ve ... parsel ile ... ada, …,…, … parseller ve ... ada ... parselin bir kısmı ve ... ada, ... parselin güneyindeki sınır ile yeni oluşan kıyı kenar çizgisi arasında kalan tescil dışı alana ilişkin … tarih ve … sayılı İstanbul Büyükşehir Belediye Meclisi kararı ile onaylanan 1/1000 ölçekli Uygulama İmar Planı ile söz konusu planın dayanağı olan … tarih ve … sayılı İstanbul Büyükşehir Belediye Meclis kararı ile onaylanan 1/5000 ölçekli Nazım İmar Planının iptali istenilmiştir.
 

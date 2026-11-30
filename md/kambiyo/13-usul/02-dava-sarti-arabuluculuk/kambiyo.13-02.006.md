@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Erzurum BAM 3. HD 2024/1663 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1083779900)
+
 Davalı cevap dilekçesi sunmamıştır.
 
 …
@@ -45,6 +47,8 @@ Tüm dosya kapsamı itibariyle, dava kambiyo senedine dayalı menfi tespit davas
 
 ## İstanbul BAM 44. HD 2024/1479 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1066234700)
+
 İLK DERECE MAHKEMESİ KARARI İlk Derece Mahkemesince; arabuluculuğa başvurulmadığı gerekçesiyle davanın usûlden reddine karar verilmiştir.
 
 …
@@ -56,9 +60,13 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davacı vekilinin istin
 
 ## İzmir BAM 14. HD 2024/1443 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1078269000)
+
 İstemde bulunan (Borçlu) vekili tarafından karşı tarafın eser sözleşmesi kapsamında verilen teminat senedine dayalı olarak icra takibi başlattığı, karşı tarafın ayrıca senette tahrifat yaptığı iddiasıyla zorunlu arabuluculuk süreci ve dava ikame edilinceye kadar hak kaybına uğramaması için İİK 72/3 maddesi uyarınca Manisa İcra Dairesi'nin 2023/111331 Esas sayılı dosyasına yatırılacak olan paranın alacaklıya ödenmemesi konusunda tedbir kararı verilmesini talep ettiği, …
 
 ## Sakarya BAM 7. HD 2024/1418 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1076362500)
 
 İlk derece mahkemesince; "...Davanın 6100 sayılı HMK'nın 114/2 ve 115/2. maddeleri gereğince USULDEN REDDİNE, ..." şeklinde hüküm kurulmuştur.
 
@@ -72,6 +80,8 @@ Dosya kapsamı yukarıdaki kanun maddeleri ışığında değerlendirildiğinde;
 
 ## İstanbul BAM 12. HD 2024/1340 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1066562200)
+
 İLK DERECE MAHKEME KARARI: Mahkemece; davalının açtığı çek iptali davasında mahkemece tedbir kararı verildiği, davalının istirdat davaları açtığı, çek iptali davasında davanın konusuz kalması nedeniyle karar verilmesine yer olmadığına karar verildiği, HMK nın 399. madde uyarınca, lehine ihtiyati tedbir kararı verilen tarafın, ihtiyati tedbir talebinde bulunduğu anda haksız olduğu anlaşılır yahut tedbir kararı kendiliğinden kalkar ya da itiraz üzerine kaldırılır ise haksız ihtiyati tedbir nedeniyle uğranılan zararı tazminle yükümlü olacağı, İstanbul ... İcra Dairesinin ... esas sayılı dosyası ile İstanbul ...
 İcra Dairesinin ... esas sayılı dosyasında davacı hakkında haciz işlemlerinin yapıldığı, davacı tarafça dava dilekçesinde belirtilen icra dosyalarında ödeme yapıldığı, davacının bu çeklerin keşidecisi olduğu, ... bankasına yazılan yazı cevabında, çeklerin ibraz süresi içerisinde çek tutarını karşılayacak miktarda bakiye bulunduğunun belirtildiği, davalının açtığı istirdat davalarının arabuluculuk dava şartı gerçekleşmediğinden reddine karar verildiği, taraflar arasında eser sözleşmesi nedeniyle çeklerin davalı tarafa verildiği, mail yazışmaları ve hak edişlere ilişkin diğer belgelerde dava dışı ... isminin yer aldığının görüldüğü, dava dilekçesinde belirtilen 5 adet çekin ticari işlerde ciro edilerek tedavül gördüğü, davalıya verilen çeklerin ciro edilerek kullanılması nedeniyle ödeme yasağına ilişkin tedbir talebinin haksız olduğu, davacının çeklerin ibraz sürelerinde hesabında çek miktarlarını karşılayacak miktarda bakiye bulunması sebebiyle takibe konu çek miktarlarından fazla olarak ödenen miktar talebinin yerinde olduğu, davacı hakkında icra dosyalarında haciz işleminin uygulanmış olması ile ticari itibarının zedelendiği ve manevi tazminat şartlarının oluştuğu gerekçesiyle,
 davanın kısmen kabulü ile 39.784,22-TL maddi tazminat ve 40.000-TL manevi tazminatın davalıdan alınarak davacıya verilmesine, fazla istemin reddine karar verilmiştir.
@@ -81,6 +91,8 @@ davanın kısmen kabulü ile 39.784,22-TL maddi tazminat ve 40.000-TL manevi taz
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 22. HD 2024/1313 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1083894100)
 
 Davalı vekili cevap dilekçesinde özetle; müvekkili ile davacılar ... ... ve ... arasında 18/12/2018 tarihli protokol başlıklı sözleşme imzalandığını, davacının fesih ihbarına müvekkili tarafından cevap verilmediğini, sözleşmenin feshi için fesih ihbarının yeterli olmadığını, tarafların fesih sözleşmesi imzalamaları ya da mahkeme kanalı ile sözleşmeyi feshetmeleri gerektiğini, sözleşme usulünce feshedilmediğinden halen yürürlükte olduğunu, senetten teminat ibaresinin yazmasının senedin teminat senedi olarak kabulü için yeterli olmadığını, protokol ile davacılardan teminat senedi alınmadığını, sözleşmede franchise alan sıfatının 3 kişiye ait olduğunu, bu kişilerden birinin de ...olup bu kişinin davacı olarak davada yer almadığını, 3 kişinin birlikte kullanabileceği hakkı sözleşmede imzası bulunan 2 kişinin kullanamayacağını, husumet eksikliği nedeniyle davanın reddi gerektiğini, davacı şirketin sözleşmede taraf olmadığını, senette avalist olarak yer aldığını, bu nedenle sözleşmeye dayanamayacağını, davacıların iddia ettiği kusurları kabul etmediklerini, davadan önce arabuluculuk dava şartının yerine getirilmediğini savunarak davanın reddine ve kötüniyet tazminatına karar verilmesini
 istemiştir.
@@ -95,6 +107,8 @@ Uyuşmazlık, davanın arabuluculuk dava şartına tabi olup olmadığı, takibe
 
 ## İstanbul BAM 16. HD 2024/1277 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1049501700)
+
 DAİREMİZİN KARARI: Dairemizin 09/07/2020 tarih ve 2020/1128 Esas, 2020/1247 karar sayılı ilamı ile; "TTK'nın 5/A maddesine göre, konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmadan önce arabulucuya başvurulmuş olması dava şartı ise de; menfi tespit ve çek istirdat davaları alacak davası mahiyetinde değerlendirilemeyecek olup somut olay yönünden davacı tarafın arabulucuya başvuru zorunluluğu bulunmamaktadır. Açıklanan nedenle davacı vekilinin istinaf isteminin kabulü ile HMK'nin 353/(1).a.6.maddesi uyarınca kararın kaldırılmasına"şeklinde karar vermiştir.
 
 …
@@ -102,6 +116,8 @@ DAİREMİZİN KARARI: Dairemizin 09/07/2020 tarih ve 2020/1128 Esas, 2020/1247 k
 HÜKÜM: Yukarıda açıklanan nedenlerle;1-Davacı vekilinin istinaf talebinin KISMEN KABULÜNE,2-İstanbul 13. Asliye Ticaret Mahkemesi'nin 28/12/2022 tarih, 2020/375 Esas - 2022/944 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2024/1273 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1076341000)
 
 Her ne kadar takipten önce iptal kararı davalılara bildirildiğine ilişkin dosya sunulmuş bilgi ve belge bulunmadığı ve iptal kararı takip dosyasına eklenmemiş ise de takipten sonra taraflar arasında arabuluculuk görüşmelerine başlanmış olup müzakereler sonucunda anlaşmaya varılamadığı, açılan dava ile davanın reddi talep ettikleri görülmüştür. Bu nedenle davalıların açılan davadan önce söz konusu çekin zayi olduğunu, arabulucuk görüşmelerinde öğrendikleri kabul edilmekle çek bedeli yönünden vaki itirazın iptaline, kabul edilen miktar üzerinden yargılama giderlerine hükmedilmesinde hukuka aykırılık görülmemiştir. Davalılar vekilinin diğer bir istinaf nedeni; reddedilen işlemiş faiz üzerinden kötüniyet tazminatına karar verilmesini talep etmişlerdir. İİK 67/2 maddesinde "...borçlunun itirazının haksızlığına karar verilirse borçlu; takibinde haksız ve kötü niyetli görülürse alacaklı; diğer tarafın talebi üzerine iki tarafın durumuna, davanın ve hükmolunan şeyin tahammülüne göre, red veya hükmolunan meblağın yüzde yirmisinden aşağı olmamak üzere, uygun bir tazminatla mahkum edilir." düzenlemesi yer almaktadır. İcra ve İflas Kanunu'nun 67.
 Maddesi'nde düzenlenen ve uygulamada “kötüniyet tazminatı” olarak adlandırılagelen tazminat türü, sadece ve ancak, yukarıdaki açıklamalar çerçevesinde takibe girişmekte kötüniyetli bulunduğu borçlu tarafından açıkça kanıtlanmış olan ya da öyle olduğu ayrıca kanıtlanmasına gerek bulunmaksızın dosya kapsamından açıkça anlaşılabilen alacaklıya yönelik bir yaptırım niteliğindedir. Bu itibarla işlemiş faiz talebi reddedilen davacı alacaklı, İİK'nın 67. Maddesi anlamında “haksız” ise de, kötüniyetli olarak kabul edilebilmesine ve dolayısıyla, bu iki koşulun birlikte gerçekleşmesini açıkça şart koşan söz konusu hüküm çerçevesinde tazminatla sorumlu tutulmasına hukuken olanak yoktur. Tersinin kabulü, hak arama özgürlüğünü düzenleyen Anayasa'nın 36. Maddesi hükmüne de aykırı düşer. Hal böyle olunca, takipten önce davalıların temerrüde düşürüldüğü davacı tarafça ispatlanamamasının, davacının açıkça kötüniyetli olduğunu göstermeyeceğinden davalıların bu yöndeki istinaf nedeni yerinde görülmemiştir.
@@ -112,6 +128,8 @@ H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere, 1-Davalılar vekilinin i
 
 ## Adana BAM 9. HD 2024/1227 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1050354400)
+
 Davacı vekili dava dilekçesi ile;
 Müvekkili şirket ile davalı arasında anlaşma yapıldığını, davalı şirketin anlaşma konusu malları müvekkili şirkete teslim etmesi gerektiğini, müvekkilinin davalıya mal karşılığı olarak ... numaralı 200.000,00.TL bedelli, ... numaralı 200.000,00.TL bedelli, ... numaralı 150.000,00.TL bedelli ve ... numaralı 200.000,00.TL bedelli 4 adet avans çeki verdiğini, anlaşma konusu malların müvekkiline teslim edilmediğini, çeklerden 02/10/2023 tarihli çekin tahsil edildiğini ve müvekkili yönünden geri dönüşü olmayan zararların meydana geldiğini, anlaşmayla ilgili olarak tüm vecibelerin müvekkili şirketçe yerine getirildiğini ancak davalı tarafın edimlerini yerine getirmediğini, davalı şirkette yetkili olarak çekleri teslim ettikleri kişilere taraflarınca hiç bir şekilde ulaşılamadığını, müvekkillerinin mağdur olduğunu ve zarara uğradığını belirterek, davalarının kabulü ile borçlu olmadıklarının tespitine, söz konusu çeklerin icra takibine konulmasını önlemek amacıyla teminatlı veya teminatsız olarak icra takibine konulmaması ve ödenmemesi yönünde ihtiyati tedbir kararı koyularak ödenmemesini ve bu konuda ilgili bankaya müzekkere yazılmasını, akabinde dava konusu çekin iptalini ve yargılama
 giderleri ile vekalet ücretinin davalı üzerinde bırakılmasını talep etmiştir.
@@ -121,6 +139,8 @@ giderleri ile vekalet ücretinin davalı üzerinde bırakılmasını talep etmi�
 Somut olayda, tarafların tacir olduğu, uyuşmazlığın kambiyo senedinden kaynaklandığı dolayısıyla, ticari dava olduğu ve Ticaret Mahkemesi'nin görevli olduğu, davanın 01/09/2023 tarihinden sonra açıldığı ve dava tarihi itibariyle menfi tespit davalarının zorunlu arabuluculuğa tabi olduğu anlaşılmaktadır.
 
 ## İstanbul BAM 16. HD 2024/1009 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1037230800)
 
 İLK DERECE MAHKEMESİ KARARI: İlk derece mahkemesince yapılan yargılama sonucunda; dava konusu bono üzerinde tahrifat ve ekleme yapılıp yapılmadığı hususunda bilirkişi incelemesi yaptırıldığı ve bilirkişi incelemesi sonrasında senetteki "1" rakamı ve "on" sözcüğünün, bu bölümlerdeki "3100 - üç bin yüz" sayı ve yazıları ile aynı anda yazılmadıkları, sonradan yapıldığı ve davacının eli ürünü olmadığının tespit edildiği, davacının dava konusu senetteki miktar kadar davalıya borçlu olmadığı gerekçesiyle, davacının davalıya borçlu olmamasına davaya konu icra takip dosyasındaki takipte icra tehdidi altında ödediği 23.831,77-TL nin ödeme tarihi olan 17/09/2019 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsili ile davacıya verilmesine karar verilmiştir.
 
@@ -133,6 +153,8 @@ GEREKÇE: Dava, bono bedelinin mükerrer tahsil edildiği iddiasına dayalı ist
 HÜKÜM: Gerekçesi ayrıntılı kararda açıklandığı üzere; 1-Davalı vekilinin istinaf isteminin kısmen kabulüne, 2- Bakırköy 4. Asliye Ticaret Mahkemesi'nin 19/07/2022 gün ve 2021/296 E. 2022/709K.sayılı kararının 6100 sayılı HMK'nın 353/1-a-6 maddesi gereğince KALDIRILMASINA …
 
 ## Sakarya BAM 7. HD 2024/778 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1027441400)
 
 Davalı vekili cevap dilekçesinde özetle; davalının işbu dosyadaki davacı tarafa herhangi bir borcu bulunmadığını, davalının herhangi bir borcu olmamasına rağmen, davacı tarafın haksız ve kötü niyetli olarak işbu davayı ikame ettiğini, bu sebeple başlatılan icra takibini, takibe konu borcu, borca işlemiş ve işleyecek olan faizi, masraf ve ferilerini de kabul etmediklerini, Gebze İcra Müdürlüğü'nün 2023/8894 Esas sayılı dosyasına konu bonodan dolayı davalının davacıya borçlu olmadığının tespitine, 2023/8894 Esas sayılı icra dosyasına konu takibin iptaline, davacının takibe konu alacağın en az %20'si oranında kötü niyet tazminatına çarptırılmasına, bu tazminatın davacıdan alınarak davalıya verilmesine, yargılama gideri ve vekalet ücretlerinin davalıya yükletilmesine karar verilmesini talep etmiştir.
 
@@ -163,6 +185,8 @@ Somut olayda davacının kambiyo senedinde tahrifat yapıldığı iddiasıyla bo
 
 ## İstanbul BAM 14. HD 2024/422 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1011934800)
+
 İNCELEME VE GEREKÇE Dava, TTK'nın 792. maddesi uyarınca çek istirdatı istemine ilişkindir. İlk derece mahkemesince yapılan yargılama sonucunda dava şartı yokluğundan davanın usulden reddine, karar verilmiş; bu karara karşı, davacı vekilince, yasal süresi içinde istinaf başvurusunda bulunulmuştur. İstinaf incelemesi, HMK'nın 355. maddesi uyarınca, ileri sürülmüş olan istinaf nedenleriyle ve kamu düzeni yönüyle sınırlı olarak yapılmıştır. 7155 sayılı Kanun ile 6102 sayılı Türk Ticaret Kanunu’na eklenen ve 01/01/2019 tarihinde yürürlüğe giren 5/A maddesi ile getirilen “Kanunun 4 üncü maddesinde ve diğer kanunlarda belirtilen ticari davalardan, konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır.” hükmü uyarınca, konusu bir miktar para alacağı olan talepler hakkındaki ticari davalarda dava açmadan önce arabuluculuğa başvurmak zorunlu hale getirilmiş, yani arabuluculuğa başvurmak dava şartı haline getirilmiş bulunmaktadır.
 05.04.2023 tarihli Resmi Gazetede yayımlanarak yürürlüğe giren 7445 sayılı Kanunun 31.maddesi ile TTK'nın 5/A maddesinde değişiklik yapılarak, "6102 sayılı Kanunun 5/A maddesinin birinci fıkrasında yer alan “paranın ödenmesi olan alacak ve tazminat talepleri hakkında” ibaresi “para olan alacak, tazminat, itirazın iptali, menfi tespit ve istirdat davalarında,” şeklinde değiştirilmiştir." düzenlemesi getirilmiştir. Somut olayda ise uyuşmazlık TTK'nın 792. maddesi uyarınca çek istirdatı istemine ilişkin olup, konusu bir miktar para alacağı olmadığı gibi itirazın iptali ya da menfi tespit talebine ilişkin bir talep değildir. Dava devam ederken çekin bedelinin davalı tarafça tahsil edilmesi hâlinde davanın çek bedelinin istirdatına dönüşmesi durumunda da sonuç değişmeyecektir. Zira çekin istirdatı, davadaki asli taleptir. Bu yasal düzenlemenin yürürlükte olduğu dönemde çek istirdatı talebinin TTK'nın 5/A maddesi gereğince arabuluculuk dava şartına tabi olmadığı açıktır.
 Mahkemece davanın esasına ilişkin deliller toplanarak işin esası incelenmesi gerekirken, dava şartı yokluğundan davanın usulden reddine karar verilmesi yerinde görülmediğinden, davacı vekilinin istinaf başvurusunun kabulüne karar vermek gerekmiştir. Açıklanan bu gerekçelerle, HMK'nın 353/1.a.4 maddesi uyarınca dosya üzerinden yapılan inceleme sonucunda, ilk derece mahkemesince dava şartlarının yanlış değerlendirilerek karar verildiği anlaşıldığından, ilk derece mahkemesinin istinafa konu kararının kaldırılmasına dair aşağıdaki karar verilmiştir.
@@ -171,6 +195,8 @@ KARAR: Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.a.4. maddesi uyarı
 
 ## Ankara BAM 22. HD 2024/392 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018770000)
+
 Dava, menfi tespit istemine ilişkindir.
 
 …
@@ -178,6 +204,8 @@ Dava, menfi tespit istemine ilişkindir.
 Buna göre Mahkemece, yargılamanın HMK'da düzenlenen usul kurallarına uygun olarak yapılmış olmasına, kamu düzenine aykırılık hallerinin bulunmamasına, dosya kapsamındaki bilgi, belge ve toplanan deliller değerlendirilip yasal düzenlemelere uygun isabetli, yeterli gerekçeyle karar verilmiş olmasına ve özellikle ticari davalarda menfi tespit istemi yönünden zorunlu arabuluculuk dava şartının 01.09.2023 tarihinde getirilmiş olmasına, davacının bu tarihten önceki başvurusu üzerine belirlenen arabuluculuk ücretine kendisinin katlanması gerekmesine, takip haksız ise de kötüniyetle yapılmış olduğunun kanıtlanamamasına; dava konusu senedin arka tarafında atılı beş imza sahibinin birlikte senedi lehdardan 1/5 hak sahibi olarak ciro almalarına, birbirlerine kambiyo senedi yönünden icra takibi hakları olmamasına, birbirlerine karşı genel hükümlere dayalı talepte bulunabilecek olmalarına göre ileri sürülen istinaf sebepleri dikkate alındığında mahkeme kararında usul ve esas yönünden hukuka aykırılık olmadığından taraf vekillerinin istinaf başvurusunun HMK'nin 353/1.b.1. maddesi uyarınca esastan reddine karar verilmesi gerekmiştir.
 
 ## İstanbul BAM 13. HD 2024/143 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/989637100)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 23/11/2023 tarih 2023/424 D.İş - 2023/424 Karar sayılı kararında; "Temel ilişkinin tarafları yönünden çek bir ödeme vasıtası olup, kural olarak mevcut bir borcun ifası amacıyla verildiği kabul edilir.
 
@@ -191,6 +219,8 @@ Bankası ... seri numaralı 30.11.2023 tarihli 1.910.000-TL bedelli ve ... ... s
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-İhtiyati tedbir talep eden vekili tarafın istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Kayseri BAM 6. HD 2023/1942 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/958795200)
 
 Davalı vekili cevap dilekçesinde özetle; Öncelikle davacının açılmasında hukuki yarar olmadığını, müvekkili şirketin birçok ticari işlem gerçekleştiğini, her kambiyo senedi yönünden borcun doğumuna sebebiyet veren hukuki ilişkiyi araştırmasının beklenemeyeceğini, dava konusu çek için imza itirazının bulunmadığının ve davacının ikrar ettiği üzere dava konusu çekin kambiyo senedi vasfına sahip olduğunu, TTK'da kambiyo senetlerinin devri için ciro ve zilyetliğinin getirilmesinin yeterli olduğunu belirtildiğini, müvekkili şirketin iyi niyetli hamili ve hak sahibi olduğu çekin tahsili için hukuki haklarının kullandığını belirterek haksız ve hukuki dayanaktan yoksun davanın reddine kötü niyetli olarak yapılan itiraz nedeniyle %20 kötüniyet tazminatına hükmedilmesini, yargılama gideri ve vekalet ücretinin davacı tarafa yükletilmesini talep etmiştir.
 

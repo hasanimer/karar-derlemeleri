@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Kayseri BAM 1. HD 2023/155 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/860612000)
+
 Davacı vekili dava dilekçesinde özetle; müvekkilinin ekonomik sıkıntı çekmekte iken borçlarını ödeyebilmek amacıyla kredi çekmek istediğini ancak kredi sicili bozuk olduğu için bankalardan kredi alamadığını, davalının öz kardeşi olan dava dışı ...'dan borç paralar aldığını, karşılığında boş senetler imzaladığını, dava dışı ...'ın yırttığını, yırtılan senetlerin davalı tarafından doldurularak müvekkili aleyhine Kayseri Genel İcra Müdürlüğünün ... esas esas sayılı dosyası ile icra takibi başlatıldığını, müvekkilinin davalı ...'yı tanımadığını, açılan davanın kabulü ile müvekkilinin davalıya borçlu olmadığının tespitine Kayseri Genel İcra Dairesinin ... esas sayılı dosyasına konu senetlerin ve takibin iptaline, müvekkilinden haksız şekilde tahsil edilen miktarın ticari faizi ile birlikte istirdadına, davalının müvekkiline karşı haksız ve kötü niyetle icra takibi başlatmış olması sebebi ile ferileri dahil toplam icra dosyasındaki alacağın %20'sinden aşağı olmamak üzere tazminata mahkum edilmesine, öncelikle icra takibinin durdurulması, reddi halinde icra dosyasına girecek paranın davalıya ödenmemesi için dava sonuçlanıncaya kadar ihtiyati tedbir kararı verilmesine karar verilmesini
 talep ve dava etmiştir.
 
@@ -35,6 +37,8 @@ Taraflar arasındaki uyuşmazlığın kaynağı bono senedi olduğuna ve davalı
 
 ## İzmir BAM 11. HD 2023/146 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/857118200)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece duruşma açılarak yapılan inceleme neticesinde, borçlular hakkında verilen ihtiyati haciz kararında herhangi bir isabetsizlik bulunmadığından, her iki borçlu yönünden yapılan itirazın reddine karar verilmiştir.
 
 …
@@ -47,6 +51,8 @@ Taraflar arasındaki uyuşmazlığın kaynağı bono senedi olduğuna ve davalı
 
 ## İstanbul BAM 44. HD 2022/1849 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/844625200)
+
 Poliçe ve emre muharrer senetlerle çekler hakkındaki 167 nci madde hükmü mahfuzdur. İpotekle temin edilmiş faiz ve senelik taksit alacaklarında, alacaklının intihabına ve borçlunun sıfatına göre, rehinin paraya çevrilmesi veya haciz yahut iflas yollarına müracaat olunabilir.” Hükmünü içermektedir. İ.İ.K.'nun 45. maddesi asıl borçlular ile ilgili olarak düzenlenmiş olup, alacağı rehinle temin edilen bir kimsenin "rehni veren" hakkında doğrudan doğruya genel haciz yolu ile takibe geçilmesini önlemekte ve rehinle temin edilmiş bir alacağın borçlusu iflasa tabi şahıslardan olsa bile, alacaklının yalnız rehnin paraya çevrilmesi yoluyla takip yapabileceğine ilişkin bulunmaktadır. Hemen belirtelim ki, İ.İ.K.'nun 45. maddesi borçlu için getirilmiş bir kural olup, kefiller hakkında uygulanmaz. Borçlar Kanunu'nun 487.maddesinde açıklanan şekilde kefil, borçlu ile beraber müteselsil kefil ve müşterek-müteselsil borçlu sıfatı ile veya bu gibi diğer bir sıfatla borcun ifasını deruhte etmiş ise; alacaklı, asıl borçluya müracaat ve rehinleri nakde tahvil ettirmeden evvel, kefil aleyhine takibat icra edebilir.
 Yani müşterek borçlu-müteselsil kefil, ipoteği kendi kefaletini de karşılayacak şekilde borca yetecek miktarda vermişse, alacaklı sadece İ.İ.K.'nun 45.maddesi göre, rehnin paraya çevrilmesi yoluyla takip yapabilir. Aksine olarak ipotek, sadece borçlu lehine yada kredi sözleşmesindeki borç için verilmişse kefilin kendi kefaletini karşılamayan arta kalan borç miktarı için alacaklı İ.İ.K.'nun 45.maddesine başvurma zorunluluğu olmadan, Borçlar Kanunu'nun 487.maddesine göre tüm alacak için tahsilde tekerrür olmamak kaydı ile genel haciz yoluyla takip yapabilir. Açıklanan sebeplerle davacının, mükerrer icra takibi yapıldığı iddiası yerinde görülmemiştir. Diğer yandan, Mahkemece alacak hesabına ilişkin bilirkişi incelemesi yaptırılmış, buna ilişkin kök rapor dosyaya celbedilmiştir. Bilirkişi raporunda, 30.04.2007 tarihinde kat ihtarının tüm borçlulara tebliği ile davacı hakkında da temerrüt olgusunun gerçekleştiği kabulü ile hesaplama yapılmıştır. Mahkemece ek rapor aldırılmasına karar verilmiş, 1.
 
@@ -55,6 +61,8 @@ Yani müşterek borçlu-müteselsil kefil, ipoteği kendi kefaletini de karşıl
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1- Usûl ve yasaya uygun Kocaeli 1. Asliye Ticaret Mahkemesi'nin 27/04/2022 tarih ve 2021/306 E., 2022/277 K. sayılı kararına karşı taraf vekillerince yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## Erzurum BAM 3. HD 2022/1737 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/822134500)
 
 Davalı vekili 09/08/2021 havale tarihli cevap dilekçesinde özetle; davacı asilin ..... barosuna bağlı serbest avukat olarak çalıştığını, avukatlık mesleğini icra eden davacının kötü niyetli hareket ettiğine dava dilekçesinin dahi tek başına kanıt olacağını, kefalet ilişkisi TBK'nın 15.
 
@@ -72,6 +80,8 @@ Davacı vekilinin istinaf isteminin KABULÜ ile, Erzurum Asliye Ticaret Mahkemes
 
 ## İstanbul BAM 44. HD 2022/1353 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/815442100)
+
 Şu kadar ki, takibe esas olan akdin yapıldığı icra dairesi de takibe yetkildir …
 
 …
@@ -84,6 +94,8 @@ Davacı vekilinin istinaf isteminin KABULÜ ile, Erzurum Asliye Ticaret Mahkemes
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davacı vekilinin istinaf isteminin KABULÜ ile; 2- İstanbul 1. Asliye Ticaret Mahkemesi'nin 21/06/2022 tarih, 2022/221 E. 2022/608 K. Sayılı Kararının 6100 Sayılı HMK'nın 353/1-a/3. maddesi gereğince KALDIRILMASINA …
 
 ## Erzurum BAM 3. HD 2022/1020 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/771533000)
 
 Davalı vekili cevap dilekçesinde özetle; çeklerin rehin cirosu ile devir edildiğinin ispatının davacı tarafa ait olduğunu, dava dışı ... Plastik firmasının çeki bankaya devir ederken bedeli " rehin" veyahut "bedeli teminattır" şeklinde ihtirazı kayıt koymadığını, bu nedenle beyaz ciro ile devrin rehin cirosu olarak kabul edilmesinin mümkün olmadığını, davacının kazanmış olduğu Karşıyaka Asliye Ticaret Mahkemesi'nin 2017/83 Esas sayılı dava dosyasının müvekkilini bağlamayacağını, ihtiyati tedbir kararı verilebilmesi için davacı tarafça % 115 teminat yatırılması gerektiğini belirterek davanın reddine karar verilmesini talep etmiştir.
 
@@ -102,6 +114,8 @@ Dava; iki adet çekten dolayı borçlu olmadığının tespiti ile çeklerin ipt
 Davalı vekili tarafından yapılan istinaf kanun yolu başvurusunun KABULÜ İLE, Erzurum Asliye Ticaret Mahkemesi'nce verilen 21/02/2019 tarih ve 2017/447 Esas, 2019/79 Karar sayılı hükmün HMK'nın 355, 353/(1)-b-2. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 12. HD 2022/844 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/771218800)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; alacaklının ihtiyati haciz isteminin alacak miktarı kadar kabulüne karar verilmiştir. İTİRAZ: İhtiyati hacze itiraz eden borçlular vekili; taraflar arasındaki ilişkinin kredi sözleşmesine dayandığını, sözleşmede Karadağ Cumhuriyeti hukukunun uygulanmasının kararlaştırıldığını, talep eden bankanın yurt dışında yerleşik olduğunu, bu nedenle Türk hukukuna göre verilen ihtiyati haciz kararının kaldırılması gerektiğini, talep eden bankanın ...
 

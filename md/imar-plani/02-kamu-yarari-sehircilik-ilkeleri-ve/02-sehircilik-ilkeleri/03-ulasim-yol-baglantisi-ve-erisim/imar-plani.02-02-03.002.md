@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2022/7666 E., 2024/1052 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1051625900)
+
 …
 
 ...
@@ -41,6 +43,8 @@ Dava konusu işlemlerin yukarıda özetlenen gerekçeyle iptaline ilişkin …
 
 ## Danıştay 6. D. 2023/1765 E., 2024/593 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1052402100)
+
 Temyize konu kararda; dosyanın ve yerinde yaptırılan keşif ve bilirkişi incelemesi sonucu düzenlenen raporun birlikte değerlendirilmesinden, dava konusu taşınmazın bulunduğu alanın ve çevresinin geçmişten gelen tarihi dokunun bir sonucu olarak, kendine özgü bir geleneksel kentsel mekan kavramına giren mahalle, geniş meydan olgusuna uymayan yapıya sahip olduğu, dava konusu işlemle fiilen var olan bir meydanın daha fazla genişletildiği, bölgenin tarihi yapısı dikkate alındığında geleneksel dokunun bozulacağı, kendi kimliğinden uzaklaştıracak bir etki yaratacağı, taşınmazın mülkiyetinin vakıf adına kayıtlı olduğu, getirilen kullanım kararlarının vakıflar mevzuatına uygun olmadığı gerekçesiyle dava konusu planın planlama tekniklerine, şehircilik ilkelerine, kamu yararına ve mevzuata uygun olmadığı sonucuna varılmıştır.
 
 …
@@ -57,6 +61,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize 
 
 ## Danıştay İdare Dava Daireleri Kurulu 2021/2951 E., 2024/396 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1065046900)
+
 Anılan çevre düzeni planı tadilatının iptali istemiyle açılan davada, Dairelerinin 09/03/2015 tarih ve E:2013/7744 sayılı kararıyla, "Kaçkar Dağları gibi özellikli ve korunması gereken bir alanda yeterli inceleme ve araştırma yapılıp, gerekli plan hükümleri düzenlenerek ve alanın tanımlanması gerekirken alt ölçekli planları yönlendirecek herhangi bir karar içermeden kış sporları alanı gösterimi getirilip, plan notları ile ulaşıma yönelik tesisler ve günübirlik ve/veya konaklama tesisleri planlanmasında şehircilik ilkelerine, planlama esaslarına ve kamu yararına uyarlık bulunmadığı" gerekçesiyle yürütmenin durdurulması isteminin kabulüne karar verildiği, söz konusu karara yapılan itirazın Danıştay İdari Dava Daireleri Kurulunun 15/10/2015 tarih ve YD İtiraz No:2015/1025 sayılı kararıyla reddedildiği, sonrasında Dairelerinin 29/05/2017 tarih ve E:2013/7744 K:2017/4141 sayılı kararı ile iptaline karar verildiği, anılan kararın Danıştay İdari Dava Daireleri Kurulunun 18/12/2019 tarih ve E:2018/1421, K:2019/6617 sayılı kararı ile onandığı, …
 
 …
@@ -64,6 +70,8 @@ Anılan çevre düzeni planı tadilatının iptali istemiyle açılan davada, Da
 Temyize konu Daire kararının diğer kısımlarının ise, Yeşil Yol Projesine, 2B Orman Alanlarına, Kış Sporu ve Kayak Merkezine, Plan paftalarında, "turizm tesis alanı, günü birlik turizm alanı, mesire alanları gibi turizm ve rekreatif amaçlı kullanımların" gösterilmemesine ve Havaalanı hususuna ilişkin kısmı yönünden oyçokluğuyla, kalan kısmının oybirliğiyle ONANMASINA …
 
 ## Danıştay 6. D. 2023/4437 E., 2024/60 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1055194700)
 
 İstanbul ili, Kadıköy ilçesi, … Mahallesi, … Sokak, No:… adresinde ikamet eden davacı tarafından, 20.02.2022 tarihinde onaylanan 1/5000 ölçekli Ataşehir ilçesi, …Mahallesi ve … Çevresi Nazım İmar Planının iptali istemiyle açılan davanın ehliyet yönünden reddi yolundaki … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararına karşı yapılan istinaf başvurusunun reddine dair … Bölge İdare Mahkemesi … İdari Dava Dairesince verilen … tarih ve E:…, K:… sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
 
@@ -76,6 +84,8 @@ DANIŞTAY TETKİK HAKİMİ…'IN DÜŞÜNCESİ: Davacının, uyuşmazlığa konu
 … Bölge İdare Mahkemesi … İdari Dava Dairesince verilen … tarihli, E:…, K:… sayılı karar ve dayandığı gerekçe hukuk ve usule uygun olup bozulmasını gerektirecek bir sebep bulunmadığından, anılan kararın ONANMASINA …
 
 ## Danıştay 6. D. 2019/13370 E., 2023/5127 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1002015700)
 
 Davacı tarafından, davaya konu plan değişikliğinin alanı parsel bazında ele aldığı, bütünlükçü bir analizden yoksun olduğu, davaya konu plan değişikliğinde yer alan 6 sayılı plan notu ile ticaret alanlarında kullanım belirsizliği oluşturulduğu, nazım imar planı ölçeğinin kapsamı ve diline uygun olmayan plan notlarının Mekansal Planlar Yapım Yönetmeliğine aykırı olduğu ileri sürülmektedir.
 
@@ -97,6 +107,8 @@ Dava konusu 1/1000 ölçekli uygulama imar planı değişiklikliğine ait 6 say�
 
 ## Danıştay 6. D. 2020/7753 E., 2022/10483 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/873660800)
+
 …
 
 ...
@@ -114,6 +126,8 @@ ile tarım arazilerinde belirlenen maksimum yapılaşma koşullarının çok üz
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:...
 
 ## Danıştay 6. D. 2019/150 E., 2022/8271 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/872432100)
 
 …
 
@@ -135,6 +149,8 @@ Dava konusu 1/5000 ölçekli nazım ve 1/1000 ölçekli uygulama imar planı de�
 
 ## Danıştay 6. D. 2020/5265 E., 2022/8074 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/855164900)
+
 …
 
 …
@@ -155,6 +171,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2018/5309 E., 2022/6654 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/818396400)
+
 …
 
 …
@@ -172,6 +190,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2019/19242 E., 2022/6150 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/824234100)
+
 Dava konusu 1/5000 ölçekli nazım ve 1/1000 ölçekli uygulama imar planının arazinin bulunduğu bölgenin amaç ve işlevine uygun olmadığı, diğer parsellere nazaran eşitliksiz bir durum yarattığı bu nedenle iptaline karar verilmesi gerektiği, davalı idare tarafından satışa çıkartılan ... ada ... parsel sayılı taşınmazın mevcut vasfıyla 3. kişilere satılması halinde kazanılmış hak iddiaları gündeme geleceği, farklı ve yeni mağduriyetler yaratılacağı, aynı zamanda satış sonunda bölgede konut amacıyla inşaat faaliyetlerinin başlamasının da bölgenin kültür ve turizm dokusuna telafisi güç ve intkansız zararlar yaratacak nitelikte olduğu, bu nedenlerle dava konusu işlemin iptali istenilmektedir.
 
 …
@@ -186,6 +206,8 @@ Dava konusu 1/5000 ölçekli nazım imar planı yönünden davanın oy çokluğu
 
 ## Danıştay 6. D. 2018/4922 E., 2022/4985 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/807774600)
+
 Bu itibarla, uyuşmazlık konusu …parsel sayılı taşınmaza getirilen konut dışı kentsel çalışma alanı işlevi ve yapılaşma koşullarının bölgenin dokusu ile uyumlu olup olmadığı, yakın çevresi ile ilişkisi, öngörülen asgari parsel büyüklüğünün ve taşınmazın konumunun söz konusu işlev için uygun olup olmadığı, mevcut ulaşım ve altyapı sisteminin kapasitesinin taşınmazda oluşacak kullanıcı yoğunluğunu karşılayıp karşılayamayacağı ve nihai olarak dava konusu imar planı değişikliklerinin taşınmaza ilişkin kısmının imar mevzuatına, şehircilik ilkelerine, planlama tekniklerine ve kamu yararına uygun olup olmadığının, davacının iddiaları da göz önünde bulundurularak, konusunda uzman bilirkişi heyeti aracılığıyla mahallinde keşif ve bilirkişi incelemesi yaptırılmak suretiyle değerlendirilmesi ve elde edilecek sonuca göre yeniden bir karar verilmesi gerekmektedir.
 
 …
@@ -195,6 +217,8 @@ Yukarıda özetlenen gerekçeyle alanın Temakent Kentsel Dönüşüm ve Gelişi
 İdare Mahkemesince verilen …tarih ve E:…, K:…sayılı kararın, dava konusu kentsel dönüşüm kararına ilişkin kısım yönünden ONANMASINA …
 
 ## Danıştay 6. D. 2018/4351 E., 2022/4882 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/792518500)
 
 …
 

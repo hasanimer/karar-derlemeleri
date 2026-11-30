@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 4. CD 2025/2717 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1126996400)
+
 Tüm dosya kapsamı, katılanın beyanları, yapı tatil tutanağı, müzekkere cevapları, bilirkişi raporu, Yapı Kayıt belgesinin iptaline ilişkin İdare Mahkemesi kararı ve kesinleşme şerhine göre, sanığın atılı suçu işlediği yönünde Mahkemenin takdir ve gerekçesinde hukuka aykırılık bulunmadığı anlaşılmıştır.
 
 …
@@ -30,6 +32,8 @@ Gerekçe bölümünde açıklanan nedenlerle Yerel Mahkemece verilen hükümde s
 
 ## Yargıtay 4. CD 2025/2654 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1126878300)
+
 Sanığın savunması, tanıkların anlatımları, bilirkişi raporu, tutanaklar ve tüm dosya kapsamı karşısında, sanığın üzerine atılı suçu işlediğine ve alınan yapı kayıt belgesinin geçerli olmadığına dair Mahkemenin takdir ve gerekçesinde bir isabetsizlik bulunmadığı anlaşılmış ve Tebliğnamenin bozma isteyen görüşüne iştirak edilmemiştir.
 
 …
@@ -37,6 +41,8 @@ Sanığın savunması, tanıkların anlatımları, bilirkişi raporu, tutanaklar
 Gerekçe bölümünde açıklanan nedenlerle Yerel Mahkemenin kararında sanık müdafii tarafından öne sürülen temyiz sebepleri ve dikkate alınan sair hususlar yönünden herhangi bir hukuka aykırılık görülmediğinden temyiz sebeplerinin reddiyle hükmün, Tebliğname'ye aykırı olarak, oy birliğiyle ONANMASINA …
 
 ## Yargıtay 12. CD 2025/2446 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1137760300)
 
 Türkiye Cumhuriyeti Anayasasının 141 ve 5271 sayılı CMK'nın 230. maddeleri gereğince mahkeme kararlarının denetime olanak verecek biçimde açık ve gerekçeli olmasının zorunlu olduğu, bu kapsamda gerekçe bölümünde iddia ve savunmada ileri sürülen görüşlerin belirtilmesi, mevcut delillerin tartışılarak değerlendirilmesi, hükme esas alınıp reddedilen delillerin açıkça gösterilmesi, ulaşılan kanaat ve sanığın suç oluşturduğu sabit görülen fiili ile bunun hukuki nitelendirmesinin yapılması suretiyle delillerle sonuç arasında bağ kurulması gerekmektedir. İlk derece mahkemesince belirtilen şekilde hiç bir değerlendirme yapılmaksızın Dairemizin 2018/410 Esas, 2018/1444 Karar sayılı kararına atıf yapılarak sanık hakkında açılın kamu davalarının düşmesine karar verilmiştir. Dairemizin 2018/410 Esas, 2018/1444 Karar sayılı kararı incelendiğinde İmar Kirliliğine Neden olmak suçundan yargılanan sanığın hüküm tarihinden sonra yürürlüğe giren 7134 sayılı Yasa gereğince yapı kayıt belgesi alıp almadığının araştırılması için dosyanın iadesine ilişkin olduğu, görülmekte olan dava ile farklı nitelikte bulunduğu görülmüştür.
 Kararın CMK'nın 230. maddesi gereğince gerekçe içermemesi bozma nedeni değil ise de inceleme konusu kararın açık, denetlenebilir olmamasının, …
@@ -47,6 +53,8 @@ Kanuna aykırı olup, sanığın temyiz istemi yerinde görüldüğünden İzmir
 
 ## Yargıtay 4. CD 2025/2076 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1125145600)
+
 Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede, sanığın bozma sebebi dışındaki temyiz sebepleri ile başkaca nedenler yerinde görülmemiştir. Ancak; Dosyada mevcut tapu kaydında, davaya konu imalatların bulunduğu taşınmazda sanığın babası ...'ın malik sıfatının bulunması ve temyiz dilekçe ekinde, ... tarafından bu taşınmazda yer alan bağımsız bölüm için alınmış yapı kayıt belgesi fotokopisinin sunulması karşısında, suça konu taşınmaz ile ilgili usulüne uygun bir şekilde yapı kayıt belgesi alınıp alınmadığı ve alınmış ise belgenin davaya konu edilen inşaatların tamamını kapsayıp kapsamadığı hususları tereddüte yer vermeyecek şekilde saptandıktan sonra, sanığın hukuki durumunun belirlenmesi gerektiğinin gözetilmemesi, …
 
 …
@@ -54,6 +62,8 @@ Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler v
 Gerekçe bölümünde açıklanan nedenle, Yerel Mahkemenin kararına yönelik sanığın temyiz isteği yerinde görüldüğünden, HÜKMÜN, 1412 sayılı Kanun’un 321. maddesi gereği, Tebliğname’ye aykırı olarak, oy birliğiyle BOZULMASINA …
 
 ## Yargıtay 12. CD 2025/1856 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1125942700)
 
 Sanık müdafinin temyiz isteği; kararın usul ve yasaya aykırı olduğuna, eksik incelemeye dayalı alındığına, sanığın mükerrer cezalandırıldığına, verilen cezada lehe hükümler uygulanmadığına, yapı kayıt belgesi alındığına ilişkindir.
 
@@ -63,6 +73,8 @@ Hukuka aykırı olup, açıklanan nedenle Fethiye 5.Asliye Ceza Mahkemesinin kar
 
 ## Yargıtay 12. CD 2025/1855 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1125943200)
+
 Sanık müdafinin temyiz isteği; kararın katılan vekili tarafından yalnızca vekalet ücretinden dolayı istinaf edilmesine rağmen Bölge Adliye Mahkemesince sanık aleyhine sonuç doğuracak şekilde hüküm kurulmasının usul ve yasaya aykırı olduğuna, bilirkişi raporunun eksik olduğuna, yeni imalatlar olmadığına, yapı kayıt belgesi alındığına , resen tespit olunacak nedenlere, ilişkindir.
 
 …
@@ -70,6 +82,8 @@ Sanık müdafinin temyiz isteği; kararın katılan vekili tarafından yalnızca
 Yargılama sürecindeki işlemlerin usûl ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç vasfı ile yaptırımların doğru biçimde belirlendiği anlaşıldığından, sanık müdafinin yerinde görülmeyen diğer temyiz sebeplerinin reddiyle, hükümde Yargıtay tarafından düzeltilmesi mümkün görülen, gün karşılığı adli para ceza miktarı hesaplanırken 3000 gün karşılığı adli para cezası yerine 2000 gün karşılığı olarak yazılması dışında bir hukuka aykırılık bulunmadığınan,Antalya Bölge Adliye Mahkemesi 10. Ceza Dairesinin kararının, 5271 sayılı CMK'nın 302/2. maddesi gereği BOZULMASINA …
 
 ## Yargıtay 12. CD 2025/1844 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1130621900)
 
 Yerel mahkemece ... Oteli'ne ilişkin imar kirliliğine neden olma eylemi ile ilgili olarak yapılan keşif ve bilirkişi incelemesinde, inşaat bilirkişisi tarafından düzenlenen 16.12.2019 tarihli rapor içeriğine göre; otelin çatıdaki inşaat alanının artırılması ve kullanım amacının değiştirilmesi, çatı altında ve bina izdüşüm alanı içerisinde olması nedeni ile yeni bir bina olarak değerlendirilemeyeceği, ilave yapı olarak değerlendirilmesi gerektiği, imar kirliliği suçunu oluşturmayacağı yönündeki mütalaasına yerel mahkemece değer izafe edilerek, sanığın üzerine atılı imar kirliliğine neden olma ve mühür bozma suçları yönünden beraatine karar verilmiştir.
 
@@ -84,6 +98,8 @@ Hukuka aykırı olup, sanık müdafinin temyiz istemi yerinde görüldüğünden
 
 ## Yargıtay 4. CD 2025/1565 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1123883700)
+
 Davaya konu yerde sanık adına alınan bir yapı kayıt belgesi bulunmadığına ilişkin Muğla Valiliği Çevre ve Şehircilik İl Müdürlüğü'nün 24.03.2021 tarihli yazısı, sanık savunması, tanık beyanları ve tüm dosya kapsamında sanığın üzerine atılı imar kirliliğine neden olma suçundan mahkûmiyetine dair Mahkemenin takdir ve gerekçesinde hukuka aykırılık görülmemiştir.
 
 …
@@ -91,6 +107,8 @@ Davaya konu yerde sanık adına alınan bir yapı kayıt belgesi bulunmadığın
 Gerekçe bölümünde açıklanan nedenlerle Yerel Mahkemenin kararında sanık müdafii tarafından öne sürülen temyiz sebepleri ve dikkate alınan sair hususlar yönünden herhangi bir hukuka aykırılık görülmediğinden temyiz sebeplerinin reddiyle hükmün, Tebliğname'ye uygun olarak, oy birliğiyle ONANMASINA …
 
 ## Yargıtay 4. CD 2025/1562 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1123881200)
 
 Katılan vekilinin temyiz istemi; kararın hatalı ve hukuka aykırı olduğuna, yapı kayıt belgesindeki yer ise imara konu yerin aynı olduğu hususunda tespit olmadığına, sanıkların imar barışından faydalanmalarının suçu ortadan kaldırmayacağına, kararın bozulmasına vesaire yöneliktir.
 
@@ -100,6 +118,8 @@ Gerekçe bölümünde açıklanan nedenle Yerel Mahkemenin kararında, katılan 
 
 ## Yargıtay 4. CD 2025/1390 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1124305400)
+
 Bozma üzerine yapılan yargılamada, Mahkemece sanığın imar barışından faydalanıp faydalanmadığı hususunda bilgi talep edilmesi üzerine ...'nın cevabi yazısında kendilerine sunulmuş herhangi bir yapı kayıt belgesi bulunmadığı bildirilmiş ise de; sanığın ilk sunduğu eksik ve hatalı bilgilere dayalı olarak düzenlendiği tespit edilen belgeden sonra 06.01.2022 tarihli ve 6040765 başvuru numaralı güncellenmiş yeni bir yapı kayıt belgesi sunması ve temyiz dilekçesine eklenen 25/01/2023 tarihli ve 410 numaralı Belediye Encümen kararında, suça konu taşınmaza ilişkin yapı kayıt belgesi alınmış olması nedeniyle uygulanan idari para cezası ve yıkım kararının iptal edildiğinin belirtilmesi karşısında; sanığın hukuki durumunun tereddüte mahal bırakmayacak şekilde belirlenmesi bakımından, anılan yapı kayıt belgesi ve Encümen kararının, Çevre ve Şehircilik Bakanlığı ile ilgili Belediyeden sorularak sonucuna göre sanığın hukuki durumunun tayin edilmesi zorunluluğu bozmayı gerektirmiştir.
 
 …
@@ -107,6 +127,8 @@ Bozma üzerine yapılan yargılamada, Mahkemece sanığın imar barışından fa
 Gerekçe bölümünde açıklanan nedenlerle, Yerel Mahkemenin kararına yönelik sanığın temyiz isteği yerinde görüldüğünden HÜKMÜN, 1412 sayılı Kanun’un 321. maddesi gereği, tebliğnameye uygun olarak, oy birliğiyle BOZULMASINA …
 
 ## Yargıtay 4. CD 2025/1361 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127121100)
 
 Sanığın eylemi hakkında, 2863 sayılı Kanun'un 65. maddesinin ve 5237 sayılı Kanun'un 184/1. maddesinin birlikte değerlendirilerek 5237 sayılı Kanun'un 44. maddesi gereğince daha ağır ceza öngören imar kirliliğine neden olma suçundan ceza verildiğinin tespiti karşısında sanığın yapı kayıt belgesi almış olmasının eylemi hukuka uygun hale getirmeyeceği anlaşılarak, tebliğnamedeki görüşe iştirak edilmemiştir.
 
@@ -116,6 +138,8 @@ Gerekçe bölümünde açıklanan nedenlerle, Yerel Mahkemenin kararında sanık
 
 ## Yargıtay 4. CD 2025/1222 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127214600)
+
 Sanığın temyiz dilekçesi ile birlikte yargılamaya konu ruhsatsız yapıya ilişkin almış olduğu yapı kayıt belgesini ibraz etmiş olması karşısında, yalnızca sanık adına bir başvuruda bulunulup bulunulmadığının tespiti ile yetinilmeyip, dava konusu taşınmaz ile ilgili usulüne uygun olarak yapı kayıt belgesi alınıp alınmadığının Çevre, Şehircilik ve İklim Değişikliği İl Müdürlüğü'nden sorularak sonucuna göre sanığın hukuki durumunun değerlendirilmesinde zorunluluk bulunması bozmayı gerektirmiştir.
 
 …
@@ -123,6 +147,8 @@ Sanığın temyiz dilekçesi ile birlikte yargılamaya konu ruhsatsız yapıya i
 Gerekçe bölümünde açıklanan nedenle Yerel Mahkemenin kararına yönelik sanığın temyiz isteği yerinde görüldüğünden HÜKMÜN,1412 sayılı Kanun’un 321. maddesi gereği, Tebliğname’ye uygun olarak, oy birliğiyle BOZULMASINA …
 
 ## Yargıtay 4. CD 2025/1133 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127002800)
 
 Katılan vekilinin temyiz istemi, yapı kayıt belgesi verilmesinin suçun unsurunu ortadan kaldırmadığına, eksik inceleme ile verilen kararın bozulması gerektiğine yöneliktir.
 
@@ -132,6 +158,8 @@ Gerekçe bölümünde açıklanan nedenle, Yerel Mahkemenin kararına yönelik k
 
 ## Yargıtay 4. CD 2025/1072 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127249400)
+
 Tüm dosya kapsamı, 01.06.2015 tarihli yapı tatil zaptı, keşif zaptı ve bilirkişi raporuna göre suça konu yere ruhsatsız olarak bina yapıldığı, Çevre ve Şehricilik Bakanlığı tarafından suça konu yere ilişkin yapı kayıt belgesi gönderilmiş ise de, tapu kaydında suça konu yerin Ramazanzade Vakfı adına kayıtlı olması karşısında, sanığın üzerine atılı imar kirliliğine neden olma suçunu işlediğinden bahisle hakkında mahkumiyet kararı verilmesine ilişkin Yerel Mahkemenin takdir ve gerekçesinde bir isabetsizlik görülmemiştir.
 
 …
@@ -139,6 +167,8 @@ Tüm dosya kapsamı, 01.06.2015 tarihli yapı tatil zaptı, keşif zaptı ve bil
 Gerekçe bölümünde açıklanan nedenlerle Yerel Mahkemenin kararında sanık tarafından öne sürülen temyiz sebepleri ve dikkate alınan sair hususlar yönünden herhangi bir hukuka aykırılık görülmediğinden temyiz sebeplerinin reddiyle hükmün, Tebliğname'ye uygun olarak, oy birliğiyle ONANMASINA …
 
 ## Yargıtay 4. CD 2025/1021 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129201800)
 
 Kocaeli Çevre Şehircilik ve İklim Değişikliği İl Müdürlüğünün suça konu taşınmaz için düzenlenmiş herhangi bir yapı kayıt belgesi bulunmadığına ilişkin yazısı, sanık savunması ve yapı tatil zaptı doğrultusunda sanığın üzerine atılı imar kirliliğine neden olma suçundan mahkûmiyetine dair Mahkemenin takdir ve gerekçesinde hukuka aykırılık görülmemiştir.
 
@@ -148,6 +178,8 @@ Gerekçe bölümünde açıklanan nedenlerle Yerel Mahkemenin kararında sanık 
 
 ## Yargıtay 4. CD 2025/956 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129022600)
+
 Sanık müdafiinin temyiz dilekçesi ekinde fotokopi şeklinde yapı kayıt belgesi sunmuş olması karşısında, ilgili bakanlıktan suça konu bina ile ilgili usule uygun olarak yapı kayıt belgesi alınıp alınmadığı araştırılarak sonucuna göre hüküm kurulması gerektiğinden, karar hukuka aykırı görülmüştür.
 
 …
@@ -155,6 +187,8 @@ Sanık müdafiinin temyiz dilekçesi ekinde fotokopi şeklinde yapı kayıt belg
 Gerekçe bölümünde açıklanan nedenle Yerel Mahkeme kararında sanık müdafiinin temyiz isteği yerinde görüldüğünden hükmün, 1412 sayılı Kanun'un 321. maddesi gereği, tebliğnameye uygun olarak, oy birliğiyle BOZULMASINA …
 
 ## Yargıtay 12. CD 2025/894 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117818300)
 
 İlk derece mahkemesince sanık hakkında 2863 sayılı Kanuna aykırılık suçundan 5271 sayılı CMK'nın 223/2-a bendi uyarınca beraat kararı verilmiş, katılan vekilinin istinaf başvurusunun kabulü ile 5271 sayılı CMK'nın 280/1-g bendi uyarınca duruşmalı yapılan inceleme neticesinde aynı Kanun’un 280/2. fıkrası uyarınca İlk Derece Mahkemesi kararının kaldırılması ile sanığın 2863 sayılı Kanun'un 65/1 cümle, 5237 sayılı TCK'nın 62, 52/2-4 ve 53. maddeleri uyarınca mahkumiyetine karar verilmiş, Yargıtay Cumhuriyet Başsavcılığınca tanzim olunan temyiz isteminin esastan reddi ile hükmün onanması görüşünü içerir tebliğname ile dava dosyası Daireye tevdii edilmiştir.
 
@@ -168,6 +202,8 @@ Yargılama sürecindeki işlemlerin usûl ve Kanuna uygun olarak yapıldığı, 
 
 ## Yargıtay 4. CD 2025/752 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1126151300)
+
 Sanık müdafiinin temyiz isteği; sanığın suça konu yerle ilgili yapı kayıt belgesi aldığı, bu hususun belediye yerine Çevre ve Şehircilik İl Müdürlüğü'ne sorulması gerektiği, hükmün açıklanmasının geri bırakılması kararı verilmemesinin hukuka aykırı olduğu, hükmün bozulması gerektiği ve vesaireye ilişkindir.
 
 …
@@ -175,6 +211,8 @@ Sanık müdafiinin temyiz isteği; sanığın suça konu yerle ilgili yapı kay�
 Gerekçe bölümünde belirtilen nedenlerle Yerel Mahkeme kararına yönelik sanık müdafiinin temyiz isteği yerinde görüldüğünden hükmün, 1412 sayılı Kanun'un 321. maddesi gereği, Tebliğnameye uygun olarak oy birliğiyle BOZULMASINA …
 
 ## Yargıtay 12. CD 2025/615 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1118050300)
 
 Bölge Adliye Mahkemesince, sanık hakkında Gebze ilçesi ... Mahallesi 4038 Sk. 151 Ada 153 nolu parselde kaçak ve ruhsatsız olarak beton ... üzerine sabitlenmiş iki adet konteynır yapılması eylemine ilişkin Gebze Cumhuriyet Başsavcılığı'nın 2019/6693 esas sayılı iddianamesi ile "imar kirliliğine neden olma" suçundan kamu davası açıldığı, yapılan yargılama sonucunda yapı kayıt belgesi aldığından bahisle sanık hakkında düşme kararı verildiği, kararın Sakarya Bölge Adliye Mahkemesi 6. Ceza Dairesi'nin 18/01/2021 gün ve 2020/1564 E- 2021/136 K. sayılı kararı ile esastan reddine karar verilerek kesinleştiği, bu aşamada aynı olayla ilgili 30/07/2018 tarihli Gebze Belediyesi İmar ve Şehircilik Müdürlüğü'nün yapı durdurma tutanağına istinaden Kocaeli Çevre ve Şehircilik İl Müdürlüğü'nce sanığın düşme kararı verilen izinsiz yapılarına ilişkin bu kez yapıların birinci derece doğal sit alanı bulunduğundan bahisle sanık hakkında 2863 sayılı Yasanın 65 maddesi kapsamında suç duyurusunda bulunulduğu, Gebze Cumhuriyet Başsavcılığı'nca aynı hususta sanık hakkında düşme kararı verildiğinden bahisle kovuşturmaya yer olmadığına dair karar verildiği, Gebze 1. Sulh Ceza Hakimliği'nin 2020/139 D.
 İş sayılı kararı ile her iki davayı konu suçların farklı olduğundan bahisle kararın kaldırıldığı, bu kez Gebze Cumhuriyet Başsavcılığı'nın 2020/2850 Esas sayılı iddianamesi ile sanık hakkında 2863 sayılı Yasanın 65/1 maddesi kapsamında kamu davası açıldığı, yapılan yargılama sonucunda sanığın neticeten 1 yıl 8 ay hapis ve 3.000,00 TL adli para cezası ile cezalandırılıp hapis cezasının ertelenmesine karar verildiği anlaşılmış ise de; sanık hakkında TCK'nın 184. maddesi kapsamında verilen düşme kararına konu yapı ile cezalandırılmasına karar verildiği 2863 sayılı Yasaya Muhalefet suçuna konu yapının aynı yapılar olduğu, her iki davanın Gebze Belediyesi Çevre ve Şehircilik Müdürlüğünün 14/2018 sayılı 30/07/2018 tarihli yapı durdurma tutanağına istinaden açıldığı, benzer konuda Yargıtay 12.
@@ -185,6 +223,8 @@ Ceza Dairesi'nin 2014/9933 E- 2015/2809 K. sayılı ilamında belirtilen TCK nı
 Yargılama sürecindeki işlemlerin usûl ve Kanun'a uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı anlaşıldığından, katılan vekili tarafından öne sürülen temyiz sebepleri ve 5271 sayılı CMK'nın 289/1. maddesi ile sınırlı olarak yapılan temyiz incelemesi sonucunda hukuka aykırılık görülmediğinden 5271 sayılı Kanun’un 302/1. maddesi gereği, Tebliğnameye aykırı olarak, oy birliğiyle TEMYİZ İSTEMİNİN ESASTAN REDDİ İLE HÜKMÜN ONANMASINA …
 
 ## Yargıtay 12. CD 2025/610 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117748000)
 
 Yerel Mahkemece yürütülen yargılama neticesinde; sanığın yapı kayıt belgesi aldığı gerekçesiyle her iki suçtan açılan kamu davasının ayrı ayrı düşürülmesine karar verildiği anlaşılmıştır.
 
@@ -198,6 +238,8 @@ Sanığa isnat edilen ve daha ağır bir suçu oluşturma ihtimali bulunmayan ..
 
 ## Yargıtay 4. CD 2025/329 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1122707500)
+
 Dosya arasında fotokopi şeklinde yapı kayıt belgelerinin bulunması karşısında, ilgili bakanlıktan suça konu bina ile ilgili usule uygun olarak yapı kayıt belgesi alınıp alınmadığının araştırılarak, sonucuna göre hüküm kurulması gerekliliği, …
 
 …
@@ -205,6 +247,8 @@ Dosya arasında fotokopi şeklinde yapı kayıt belgelerinin bulunması karşıs
 Gerekçe bölümünde açıklanan nedenle Yerel Mahkemenin kararına yönelik sanık müdafii ve katılan vekilinin temyiz istekleri yerinde görüldüğünden hükmün, 1412 sayılı Kanun'un 321. maddesi gereği, tebliğnameye uygun olarak, oy birliğiyle BOZULMASINA …
 
 ## Yargıtay 4. CD 2025/112 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1122358100)
 
 Sanığın temyiz istemi özetle; yapı kayıt belgesi aldığına, üzerine atılı suçu işlemediğine, eksik inceleme ve gerekçeyle verilen kararın bozulmasına ilişkindir.
 
@@ -214,6 +258,8 @@ Gerekçe bölümünde açıklanan nedenlerle Yerel Mahkemenin kararında sanık 
 
 ## Yargıtay 4. CD 2025/56 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1122266700)
+
 Sanık müdafiinin temyiz isteği, yerel mahkemenin yeterli, ayrıntılı ve hukuka uygun adaletli yargılama yapmadığına, imar barışı konusunda araştırma bulunmadığına, belediyenin sanığı mağdur ettiğine, sanığın suç teşkil edecek eylemi olmadığından, kararın bozularak beraatine karar verilmesi gerektiğine vesaire ilişkindir.
 
 …
@@ -221,6 +267,8 @@ Sanık müdafiinin temyiz isteği, yerel mahkemenin yeterli, ayrıntılı ve huk
 Gerekçe bölümünde açıklanan nedenlerle Yerel Mahkemenin kararına yönelik sanık müdafiinin temyiz isteği yerinde görüldüğünden hükmün, 1412 sayılı Kanun'un 321. maddesi gereği BOZULMASINA …
 
 ## Yargıtay 4. CD 2025/36 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1122229800)
 
 Tüm dosya kapsamı, 30.09.2014 tarihli yapı tatil zaptı, belediyenin cevabi yazıları ve ekli suça konu yere ilişkin fotoğraflar, keşif zaptı ve bilirkişi raporu, Çevre ve Şehircilik İl Müdürlüğünün cevabi yazısına ekli yapı kayıt belgesine göre, sanık hakkında imar kirliliğine neden olma suçundan 5237 sayılı Kanun'un 184 üncü maddesinin beşinci fıkrası uyarınca verilen düşme kararına yönelik sanık müdafiinin temyiz isteği yerinde görülmemiştir.
 
@@ -230,6 +278,8 @@ Gerekçe bölümünde açıklanan nedenlerle Yerel Mahkemenin kararında sanık 
 
 ## Yargıtay 4. CD 2024/17701 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108881200)
+
 Katılan Kurum vekilinin temyiz isteğinin, hükmün usul ve yasaya aykırı olduğuna, sanığın sit alanında imara aykırı inşaat yapmak suretiyle atılı suçu işlediğine, yeterli inceleme yapılmadan sadece yapı kayıt belgesine dayanılarak eksik inceleme ile hükmün verildiğine, sit alanlarında yapı kayıt belgesi alınmasının sanığın cezalandırılmasına engel olamayacağına, imar barışının tarihinin uzatıldığı bu nedenle öncelikle durma kararı verilmesi gerektiğine, bu nedenlerle hükmün usul ve yasaya aykırı olduğuna, bozulması talebine ilişkin olduğu anlaşılmıştır.
 
 …
@@ -237,6 +287,8 @@ Katılan Kurum vekilinin temyiz isteğinin, hükmün usul ve yasaya aykırı old
 Gerekçe bölümünde açıklanan nedenlerle katılan Kurum vekilinin temyiz istemi yerinde görüldüğünden, Bölge Adliye Mahkemesi Ceza Dairesi kararının 5271 sayılı Kanun’un 302/2. maddesi gereği, Tebliğname’ye aykırı olarak, oy birliğiyle BOZULMASINA …
 
 ## Yargıtay 4. CD 2024/17419 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112129800)
 
 Sanığın temyiz istemi özetle; sunduğu yapı kayıt belgesi dikkate alınmaksızın, cezalandırılması için her türlü şüpheden uzak ve kesin deliller bulunmaksızın hakkında verilen mahkumiyet kararının yine hakkında hükmün açıklanmasının geri bırakılması hükümlerinin uygulanmamasının kanuna ve hakkaniyete aykırı olduğuna ilişkindir.
 
@@ -248,6 +300,8 @@ Gerekçe bölümünde açıklanan nedenlerle Bölge Adliye Mahkemesi Ceza Daires
 
 ## Yargıtay 4. CD 2024/16933 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109699400)
+
 Sanık müdafiinin temyiz isteği özetle;eksik inceleme yapıldığına, lehe hükümlerin uygulanmadığına, sanığın imar barışından faydalanarak yapı ruhsatı aldığına, usul ve yasaya aykırı olan kararın bozulmasına ilişkindir.
 
 …
@@ -255,6 +309,8 @@ Sanık müdafiinin temyiz isteği özetle;eksik inceleme yapıldığına, lehe h
 Gerekçe bölümünde açıklanan nedenle sanık müdafiinin temyiz istemi yerinde görüldüğünden, Bölge Adliye Mahkemesi kararının 5271 sayılı Kanun'un 302. maddesi gereği BOZULMASINA …
 
 ## Yargıtay 4. CD 2024/12661 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1080685200)
 
 …
 
@@ -266,6 +322,8 @@ Gerekçe bölümünde açıklanan nedenlerle Yerel Mahkemenin kararında sanık 
 
 ## Yargıtay 4. CD 2024/12549 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1089188300)
+
 Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan inelemede; sanık müdafiinin temyiz dilekçesi ekinde fotokopi şeklinde yapı kayıt belgesi sunmuş olması karşısında, sunulan belgenin doğruluğu ile suça konu yerdeki eksikliğe ilişkin olarak düzenlenip düzenlenmediği araştırılarak, sonucuna göre sanığın hukuki durumunun yeniden değerlendirilmesi gerektiğinden, karar hukuka aykırı görülmüştür.
 
 …
@@ -274,6 +332,8 @@ Gerekçe bölümünde açıklanan nedenle Yerel Mahkemenin kararına yönelik sa
 
 ## Yargıtay 4. CD 2024/12163 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1084425600)
+
 Sanık ve müdafiinin temyiz sebepleri özetle, kararın usûl ve yasaya aykırı olduğuna, atılı suçun işlenmediğine, iddianameye konu edilmeyen eylemden ceza verildiğine, yapı kayıt belgesinin alındığına ve resen belirlenecek nedenlere ilişkindir.
 
 …
@@ -281,6 +341,8 @@ Sanık ve müdafiinin temyiz sebepleri özetle, kararın usûl ve yasaya aykır�
 Gerekçe bölümünde açıklanan nedenle, Yerel Mahkemenin kararına yönelik O yer Cumhuriyet savcısı ile sanık ve müdafiinin temyiz istekleri yerinde görüldüğünden HÜKMÜN, 1412 sayılı Kanun’un 321. maddesi gereği, Tebliğname’ye uygun olarak, oy birliğiyle BOZULMASINA …
 
 ## Yargıtay 4. CD 2024/11356 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1103479100)
 
 Somut olayda, Erdek ilçesi Şahinburgaz mahallesi Köycivarı mevkii 104 ada 8 parselde yer alan taşınmaz ile ilgili olarak imar kirliliğine neden olduğundan bahisle şüpheli hakkında soruşturmaya başlandığı, bahse konu yapı ile ilgili olarak Erdek Belediyesince 08/04/2016 tarihinde yapı tatil zaptı ve anılan zabıt dayanak gösterilerek 19/10/2016 tarihli encümen kararı ile malik ... hakkında 12.630,02 Türk lirası idari para cezası düzenlendiği, malik hakkında Erdek Cumhuriyet Başsavcılığının 19/10/2021 tarihli ve 2021/513 soruşturma sayılı dosyası üzerinden ek kovuşturmaya yer olmadığına dair karar verildiği, her ne kadar söz konusu yapıya ilişkin olarak 14/09/2018 tarihli yapı kayıt belgesi örneği dosyaya sunulmuş ise de, dosyada mevcut 20/05/2021 tarihli bilirkişi raporu ile anılan yapının kaçak ve ruhsatsız olarak inşaa edildiği ve ruhsata bağlanmasının mümkün olmadığının belirtilmesi karşısında, 3621 sayılı Kanun'a aykırı olup olmadığı, kıyı kenar çizgisi içinde kalıp kalmadığı hakkında bir araştırma yapılmadığı, dolayısıyla yapı kayıt belgesinin de geçerliliğinin devam edip etmediğinin tespit edilmediği anlaşılmakla, belirtilen hususlar bakımından soruşturmanın genişletilmesine
 karar verilmesi, sonucuna göre kovuşturmaya yer olmadığına dair kararın esası hakkında bir değerlendirme yapılması gerekirken, yazılı şekilde itirazın reddine karar verilmesinde isabet görülmemiştir.”
@@ -291,6 +353,8 @@ Bandırma Sulh Ceza Hâkimliği'nin 10.02.2022 tarihli ve 2021/3608 değişik i�
 
 ## Yargıtay 4. CD 2024/9663 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1084564400)
+
 Bölge Adliye Mahkemesince, yapı tatil zabıtları ve bilirkişi raporlarına göre tuğla ve duvar örülerek salon ve odaya ilave edilmek suretiyle kapalı alan kazanıldığı ve suça konu imalatın bina niteliğinde olduğu, bir kısım bağımsız bölümler için yapı kayıt belgesi alınmış ise de diğer bağımsız bölümler için aykırılığın kaldırılmadığı ve yapı kayıt belgesi alınmadığı, böylece sanığın üzerine atılı suçu işlediği kabul edilerek İlk Derece Mahkemesince verilen beraat hükmü kaldırılarak sanığın mahkûmiyetine karar verilmiştir.
 
 …
@@ -299,6 +363,8 @@ Gerekçe bölümünde açıklanan nedenlerle sanık müdafiinin temyiz istemi ye
 
 ## Yargıtay 4. CD 2024/9504 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1083783400)
+
 1\. 7143 sayılı Kanunla eklenen 3194 sayılı İmar Kanunu'nun geçici 16 ncı maddesi gereğince "Çevre ve Şehircilik Bakanlığı ve yetkilendireceği kurum ve kuruluşlara 31.10.2018 tarihine kadar başvurulması, bu maddedeki şartların yerine getirilmesi ve 31.12.2018 tarihine kadar kayıt bedelinin ödenmesi halinde yapı kayıt belgesi verilebilir.” şeklindeki düzenleme karşısında ilgili bakanlıktan suça konu bina ile ilgili usule uygun yapı kayıt belgesi alıp almadığı sorulmadan ve sanığın aynı olay ile ilgili olarak önceden yargılanıp ceza aldığını beyan etmesi karşısında; bu husus ile ilgili olarak araştırma yapılmadan eksik araştırma ve inceleme sonucu hüküm kurulması, …
 
 …
@@ -306,6 +372,8 @@ Gerekçe bölümünde açıklanan nedenlerle sanık müdafiinin temyiz istemi ye
 Gerekçe bölümünde açıklanan nedenlerle Yerel Mahkemenin kararına yönelik sanığın temyiz isteği yerinde görüldüğünden HÜKMÜN, 1412 sayılı Kanun’un 321 inci maddesi gereği Tebliğname’ye uygun olarak, oy birliğiyle BOZULMASINA …
 
 ## Yargıtay 4. CD 2024/9364 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1067488800)
 
 Sanık hakkında yapılan yargılama sonucunda; imara aykırılığın katılan belediyenin imar planı içerisinde yer alıp, meskenin çatı katında projesine aykırı olarak kat yüksekliğinde ahşap sundurma ile bina eklentisi yapılarak kapatılan ve yeni kullanım alanı oluşturulan kısmın toplam alanının yaklaşık 78 m2 olduğu, söz konusu imalatın üstü kapalı ve eşyaların korunduğu ruhsata tabi yerlerden olup ruhsat almasının bu haliyle mümkün olmayan bina niteliğinde bulunduğu, imar kirliliğine neden olma suçunun unsurlarının oluştuğu kabul edilerek sanığın mahkumiyetine hükmedilmiş, Dairemizin bozma kararı üzerine sanığın yapı kayıt belgesi almadığı tespit edilmiştir.
 

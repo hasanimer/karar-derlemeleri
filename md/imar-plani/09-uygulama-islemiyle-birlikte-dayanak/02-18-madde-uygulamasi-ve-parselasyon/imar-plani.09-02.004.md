@@ -38,6 +38,8 @@ Davacılar tarafından, taşınmazlarının bulunduğu alanda yapılan parselasy
 
 ## Danıştay 6. D. 2024/3907 E., 2025/3806 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191560000)
+
 Kocaeli İli, Kartepe İlçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmazı kapsayan alanda, 3194 sayılı İmar Kanununun 18. maddesi uyarınca parselasyon işlemi yapılmasına ilişkin Kartepe Belediye Encümeninin ... tarihli, ... sayılı kararı ile bu kararın onaylanmasına yönelik Kocaeli Büyükşehir Belediye Encümeninin...1 tarihli, ... sayılı kararının ve bu işlemin dayanağı olan 1/1000 ölçekli uygulama imar planının, 1/5000 ölçekli ve 1/25.000 ölçekli nazım imar planının ve 1/50.000 ölçekli çevre düzeni planının kabul edilmesine ilişkin Kocaeli Büyükşehir Belediye Meclisinin ... tarihli, ... sayılı kararının iptali istenilmiştir.
 
 …
@@ -83,6 +85,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2021/7976 E., 2025/3500 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188035300)
+
 Isparta İli, Merkez, ... Köyü, ...Mevkii, ..., ..., 2488 parsel sayılı taşınmazlar ile ... ada ... parsel, ... ada,... parsel, ... ada ... parsel, ... ada ... parsel, ... ada ... parsel, ... ada ... parsel, ... ada ... parsel , ... ada ..., ... parsel, ... ada ... parsel, ... ada ... parsel, ... ada ... parsel, ... ada ... parsel, ... ada ... parsel, ... ada ... parsel, ... ada ..., ... parsel, ... ada ..., ..., ... parsel, ... ada ... parsel, ... ada ... parsel ve ... ada ... parsel sayılı taşınmazları kapsayan alanda 3194 sayılı Kanunun 18. maddesi uyarınca Isparta İl Encümeninin ... tarih ve ... sayılı kararı ile kabul edilen parselasyon işleminin iptali istenilmiştir.
 
 …
@@ -103,6 +107,8 @@ Parselasyon işlemi ile kadastral mülkiyet dokusu imar planlarında belirlenen 
 Davanın yukarıda özetlenen gerekçeyle kısmen reddine, kısmen süre aşımı nedeniyle reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu Konya Bölge İdare Mahkemesi ... İdari Dava Dairesinin ...tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 13. D. 2025/419 E., 2025/3400 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199534300)
 
 Akçakale Belediye Başkanlığınca survey bedeli olarak 2022 yılı için düzenlenen 921.036,80-TL tutarlı, ... tarih ve ... sayılı tahakkuk icmali ve tahakkuk fişinin iptali istenilmiştir.
 
@@ -143,6 +149,8 @@ taşınmazların tamamının Muğla Kültür ve Tabiat Varlıklarını Koruma Ku
 
 ## Danıştay 6. D. 2021/10549 E., 2025/3281 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190534200)
+
 İstanbul ili, Kartal ilçesi, ... Mahallesi, ... ada, ... sayılı parseli kapsayan alanda parsel sınırlarının yeniden düzenlenmesine yönelik parselasyon yapılması istemiyle yapılan 28/09/2020 tarihli başvurunun zımnen reddine dair işlemin iptali istenilmiştir.
 
 …
@@ -162,6 +170,8 @@ Temyize konu kararın usul ve hukuka aykırı olduğu iddiasıyla bozulması ger
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:... K:... sayılı kararının yukarıda belirtilen gerekçeyle ONANMASINA …
 
 ## Danıştay 6. D. 2022/2650 E., 2025/3014 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183342300)
 
 Samsun ili, İlkadım ilçesi, ... Mahallesi, ... ada, ... parsel sayılı davacıya ait taşınmazı kapsayan alanda 3194 sayılı Kanunun 18. maddesi ve 2981/3290 sayılı Kanunun Ek-1 maddesi uyarınca Samsun Büyükşehir Belediye Encümeninin ... tarih ve ... sayılı kararıyla kabul edilerek, ... tarih ve ... sayılı kararı ile onaylanan parselasyon işleminin iptali istenilmiştir.
 
@@ -185,6 +195,8 @@ aktarılan kanunun 7/1-(b) maddesindeki koşulların oluştuğuna dair bilgi ve 
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:...
 
 ## Danıştay 6. D. 2025/1238 E., 2025/2987 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183091400)
 
 Devlet Ormanı niteliğinde bulunan Mersin ili, Yenişehir ilçesi, ... Mahallesi, ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ... parsel sayılı taşınmazlar ile Mersin İli, Mezitli İlçesi, ... Mahallesi ..., ... ve ... parsel sayılı taşınmazları kapsayan alanda Yenişehir Belediye Meclisinin ... tarih ve ... sayılı kararı ile kabul edilen Yenişehir III.
 
@@ -217,6 +229,8 @@ Davacı tarafından, 3194 sayılı İmar Kanunu 18. maddesinin uygulanamaması h
 ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı karar ve dayandığı gerekçe hukuk ve usule uygun olup, bozulmasını gerektirecek bir sebep bulunmadığından, temyiz isteminin reddi ile anılan kararın ONANMASINA …
 
 ## Danıştay 6. D. 2024/2491 E., 2025/2531 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163425200)
 
 Bolu ili, Merkez, ... Mahallesi, ... Mevkii, ... ada, ... parsel (eski ... ve ... parsel) sayılı taşınmazın da bulunduğu alanda 3194 sayılı İmar Kanununun 18. maddesi uyarınca parselasyon yapılmasına ilişkin ... tarihli, ... sayılı Bolu Belediye Encümeni kararının iptali istenilmiştir.
 

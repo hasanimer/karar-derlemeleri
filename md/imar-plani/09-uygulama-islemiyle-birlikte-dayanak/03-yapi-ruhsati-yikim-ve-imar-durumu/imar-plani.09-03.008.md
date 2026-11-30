@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 10. D. 2015/766 E., 2020/3223 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/673008800)
+
 Van ili, Tuşba ilçesi, … mahallesi, … mevkii, … pafta, … nolu parsel üzerinde evi bulunan davacı tarafından, davalı idarece Van-Özalp-İran Hududu Devlet yolu genişletme çalışmaları sırasında yol seviyesinin yükseltilmesi ve duvar örülmesi nedeniyle taşınmazda değer kaybı meydana geldiği ileri sürülerek fazlaya ilişkin hakları saklı kalmak kaydıyla 32.405,40 TL maddi zararın eylem tarihinden itibaren işleyecek yasal faiziyle birlikte ödenmesine karar verilmesi istenilmiştir.
 
 …
@@ -42,6 +44,8 @@ Davanın kabulüne ilişkin temyize konu ... İdare Mahkemesinin … tarih ve E:
 
 ## Danıştay İdare Dava Daireleri Kurulu 2019/1945 E., 2020/1971 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/789496400)
+
 01/06/2013 tarih ve 28664 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Planlı Alanlar Tip İmar Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmeliğin 1. maddesinin 2. fıkrasının, 7. maddesi ile eklenen fıkranın; 8, 9, 10. maddelerinin; 12. maddesi ile Yönetmeliğin 14.maddesinin 2.fıkrasına eklenen (a) bendinin, (ab) alt bendinin, (b) bendinin, (ba) alt bendinin, (c) bendinin, (ç) bendinin, 3.fıkrasına eklenen (a) bendinin, (b) bendinin, (ç) bendinin, (e) bendinin ve (f) bendinin; Yönetmeliğin 16.maddesini değiştiren 14. maddesinin 1, 2, 4 ve 14. bentlerinin; 15 ve 16. maddelerinin; Yönetmeliğin 24.maddesinin 1.fıkrasına "kentsel dönüşüm ve gelişme alanları hariç" ibaresini ekleyen 21. maddesinin; 24 ve 26. maddelerinin; Yönetmeliğin 32.maddesinin 1.fıkrasını değiştiren 29. maddesinin; 31, 32, 39 ve 40. maddelerinin; Yönetmeliğin 57.maddesini değiştiren 42. maddesinin; Yönetmeliğin 58.maddesini değiştiren 43. maddesinin; Yönetmeliğin 59.maddesini değiştiren 44. maddesinin ve geçici 4. maddesinin iptali istenilmiştir.
 
 …
@@ -57,6 +61,8 @@ Kaldı ki, ruhsat süresi içerisinde yapılan yenileme taleplerinde, ilk ruhsat
 Anılan kararın, dava konusu Yönetmeliğin diğer kısımları yönünden ONANMASINA …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2020/915 E., 2020/1808 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/636368500)
 
 Aydın İli, ... Mahallesinde bulunan kent meydanına yönelik 1/1000 ölçekli uygulama imar planı değişikliğine ilişkin ... tarih ve ... sayılı Aydın (Büyükşehir) Belediye Meclis kararı ile bu imar planı çerçevesinde uygulanan ticari projenin ve kent meydanında inşa edilecek birtakım yapıların 30 yıl süre ile işletilmesine ilişkin 27/10/2011 tarihli ihalenin iptali istenilmiştir.
 
@@ -84,6 +90,8 @@ Davanın yukarıda özetlenen gerekçeyle kısmen süre aşımı nedeniyle, kıs
 
 ## Danıştay 13. D. 2016/718 E., 2017/1174 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/343673800)
+
 Davanın süresinde açılmadığı, taşınmaza ilişkin tanıtım dokümanında gerek taşınmaz üzerindeki işgale ilişkin gerekse imar planına ilişkin bilgilere yer verildiği, Özelleştirme Yüksek Kurulu kararı ile davacıya satışı yapılan taşınmaza ilişkin sözleşmenin imzalanması için davacının 27.06.2014 tarihinde, saat 15.00'te idarede hazır bulunmasının istenildiği, ancak davacının 09.06.2014 tarihli dilekçesiyle işgale ve plana ilişkin hususları öne sürerek yeni bir süre verilmesini, ödeme koşullarının yeniden belirlenmesini, aksi durumda teminatın iadesini talep ettiği, 4046 sayılı Özelleştirme Uygulamaları Hakkında Kanun kapsamında bulunan taşınmazın bulunduğu alanda yapılan 1/5000 ölçekli nazım imar planı ve 1/1000 ölçekli uygulama imar plan değişikliğine ilişkin 18.01.2013 tarih ve 2013/10 sayılı Özelleştirme Yüksek Kurulu kararının iptali istemiyle Muğla İdare Mahkemesi'nde açılan davada üç kez yürütmenin durdurulması isteminde bulunulduğu, bu istemlerin tümünün reddedildiği, onaylanan planların askıya çıkarılarak kesinleştirildiği, 3943 numaralı parsele ait tapunun beyanlar hanesindeki şerhin gerekçelerinin plan değişikliği ve uygulamalar ile ortadan kaldırıldığı, ihale şartnamesinde,
 teklif sahiplerinin ihaleye konu taşınmaza ilişkin her türlü incelemeyi yaparak ve tüm bilgi ve belgeleri bilerek teklif verdiklerini, taşınmazı olduğu şekliyle satın aldıklarını ve sonradan açık veya gizli ayıp sebebiyle herhangi bir talepte bulunmayacaklarını kabul, beyan ve taahhüt ettikleri hükmünün yer aldığı; davacının yükümlülüğünü yerine getirmemesi üzerine tesis edilen dava konusu işlemde hukuka aykırılık bulunmadığı belirtilerek, davanın reddi gerektiği savunulmaktadır.
 
@@ -95,9 +103,13 @@ Açıklanan nedenlerle, dava konusu işlemin İPTALİNE …
 
 ## Danıştay 1. D. 2012/835 E., 2012/967 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/45394400)
+
 Maliye Hazinesine ait ... ili Merkez ... Mahallesi ... ada ... ve ... nolu parsellere ilişkin, ...Belediyesi'nin ... tarih ve ... nolu Encümen Kararı ile kamulaştırma kararı alınmış olup, ilgili idareye dava konusu yerin imar planında otopark ve toplu taşıma merkezi alanına rastladığı ve bedeli de ödenmek suretiyle kamulaştırılmasına karar verildiği belirtilmiş olup mal sahibi idare tarafından devre muvafakat edilmediği gibi henüz bir cevap alınamamıştır. Bu nedenle Maliye Hazinesine ait ... Mahallesi ... ada ... ve ... nolu parsellerin müvekkil belediye adına devri için Kamulaştırma Kanunun 30. maddesi uyarınca iş bu davayı açma zarureti doğmuştur.
 
 ## Danıştay 6. D. 2008/2223 E., 2009/11137 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18422700)
 
 …
 
@@ -116,6 +128,8 @@ GSM baz istasyonunun imar planında yola ayrılan alanda yapılması nedeniyle y
 Açıklanan nedenlerle, ... İdare Mahkemesinin ... günlü, E:..., K:... sayılı kararının, kaldırılmasına ilişkin bölümünün ONANMASINA …
 
 ## Yargıtay HGK 2007/951 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76869200)
 
 Mahkemece davanın kısmen karar verilmiş, hüküm davalı idare vekilince temyiz edilmiştir.
 

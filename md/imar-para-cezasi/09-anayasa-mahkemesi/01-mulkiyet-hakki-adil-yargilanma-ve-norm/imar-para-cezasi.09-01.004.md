@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 13. D. 2021/2344 E., 2024/1652 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1092849500)
+
 Bayilik lisansı sahibi davacı şirketin dağıtıcısı haricinde akaryakıt ikmali yaptığının tespit edildiğinden bahisle 5015 sayılı Petrol Piyasası Kanunu'nun 19. maddesinin birinci fıkrasının (f) bendinin (3) numaralı alt bendi uyarınca 125.000,00-TL idari para cezası verilmesine ilişkin ... tarih ve ... sayılı Enerji Piyasası Düzenleme Kurulu (Kurul) kararının iptali istenilmiştir.
 
 …
@@ -48,6 +50,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin İdare M
 
 ## Danıştay 6. D. 2021/504 E., 2023/4004 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/990672700)
+
 Uyuşmazlığa konu maddenin 1.fıkrasının alt bentlerinde; üçte iki çoğunluk kararıyla ilgili konuların ve bu karar doğrultusunda yapılan anlaşmaya katılmayan maliklerin arsa paylarının satışına geçilmeden önce yapılacak işlemlerin düzenlendiği, bu düzenlemelerde dayanağı 6306 sayılı Kanuna aykırı bir hususun bulunmadığı, yapının değerinin hangi kriterlere göre ve kim tarafından belirleneceğinin Yönetmeliğin 15/A maddesinin 3. fıkrasında belirtildiği de dikkate alındığında, Sermaye Piyasası Kuruluna kayıtlı olarak faaliyet gösteren lisanslı değerleme kuruluşlarına tespit ettirilen arsa payının değerine ilişkin belgelerin bağlayıcı değil, yol gösterici olduğu, riskli yapının yıkılmış olduğuna bakılmaksızın satışın yapılabilmesinin malikin mülkiyet hakkını ihlal etmeyeceği gibi bu durumun belirsizlik oluşturmayacağı, ayrıca iptale konu 2.fıkrada ise; idare tarafından, satış aşamasına gelmiş arsa payının 6306 sayılı Yasa kapsamında satışa tabi olduğuna ilişkin belirtme konulmak suretiyle söz konusu payın başka kişilere devredilmesinin ve benzeri işlemlere maruz bırakılmasının önüne geçilmesinin amaçlandığı, böylece idare tarafından yapılacak satış işleminin güvenilir bir şekilde
 tamamlanacağı, mülkiyet hakkı karışıklıklarının önleneceği ve 6306 sayılı Kanunun 1.maddesinde belirtilen fen ve sanat norm ve standartlarına uygun, sağlıklı ve güvenli yaşama çevrelerine kavuşmak için girişilen kentsel dönüşümün ise sürüncemede kalmasına izin verilmeden devam ettirebileceği sonucuna ulaşılmıştır.
 
@@ -58,6 +62,8 @@ Dava konusu Bursa Valiliği Çevre ve Şehircilik İl Müdürlüğünün … gü
 …
 
 ## Danıştay 13. D. 2019/2017 E., 2022/881 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/755588900)
 
 Bayilik lisansı sahibi davacıya ait akaryakıt istasyonunda 29/05/2014 tarihinde yapılan denetimde, dağıtıcısı haricinde akaryakıt ikmali yapıldığının tespit edildiğinden bahisle 5015 sayılı Petrol Piyasası Kanunu'nun 19. maddesinin yedinci fıkrası uyarınca 72.751,00-TL idari para cezası verilmesine ilişkin ...tarih ve ...sayılı Enerji Piyasası Düzenleme Kurulu (Kurul) kararının iptali istenilmiştir.
 
@@ -83,6 +89,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin İdare M
 
 ## Danıştay 13. D. 2010/3479 E., 2012/3012 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/45633200)
+
 Davacıya ait akaryakıt istasyonunda yapılan denetim sonucu, davacının üçüncü şahıslar mali sorumluluk sigortası yaptırma yükümlülüğünü yerine getirmediğinin tespit edilmesi üzerine, 5015 sayılı Kanun'un 15. maddesi ve Petrol Piyasası Lisans Yönetmeliği'nin 49. maddesinin birinci fıkrasına aykırılık nedeniyle, anılan Kanun'un 19. maddesinin üçüncü ve dördüncü fıkrası uyarınca verilen idarî para cezasında Kanuna aykırılık bulunmadığı belirtilerek, davanın reddi gerektiği savunulmaktadır.
 
 …
@@ -98,6 +106,8 @@ ihlalinin yasaklandığı; kanun önünde eşitliğin, herkesin her yönden ayn�
 Açıklanan nedenlerle; dava konusu Enerji Piyasası Düzenleme Kurulu'nun … tarih ve … kararının iptaline …
 
 ## Danıştay 6. D. 1989/2323 E., 1989/2227 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18062900)
 
 Öte yandan; Anayasa Mahkemesince ... günlü, E:... K:... sayılı karar ile 2981 sayılı Yasanın 3290 sayılı Yasanın 7.maddesiyle değiştirilen 14.maddesinin (f) bendinin itiraz konusu hükmüne ilişkin incelemenin "..... Boğazı Sahil şeridi ve öngörünüm bölgeleri.." ibaresiyle sınırlı olarak yapılmasına, sınırlama kararı uyarınca incelenen ibarenin Anayasaya aykırı olduğuna ve iptaline, keza sözü edilen ibarenin iptali, hemen bu ibareden sonra gelen "ile..." bağlacının ve ayrıca 3290 sayılı Yasanın Geçici 3.maddesinin dördüncü tümcesinde yer alan "... ve..." ibaresinin de uygulanmaması sonucunu doğurduğundan iptaline karar verilmiştir.
 Anılan kararda 3290 sayılı Yasanın geçici 3.maddesiyle, 3194 sayılı Yasanın iptal edilen geçici 7.maddesinde süreyi kaçırmış olmaları nedeniyle yararlanamayanlara yeni bir hak tanındığı, böylece itiraz konusu istisna hükmüyle Boğazların af kapsamına alınmış olduğu, ... sahil şeridi yönünden itiraz konusu imar affıına ilişkin ibarenin Anayasanın 43.maddesinin ikinci fıkrasına aykırı bulunduğu, Mahkemenin 3194 sayılı İmar Yasasının 47.ve geçici 7. maddesinin birinci fıkrasının iptaline ilişkin ... günlü kararında belirtilen gerekçenin burada da geçerliğini sürdürdüğü, ... öngörünüm bölgesinin2960 sayılı Yasa karşısında; Anayasanın 43.maddesi uyarınca yararlanmada öncelik tanınan kıyı ve sahil şeridi ile aynı hukuksal rejime bağlı tutulduğunu gösterdiği itiraz konusu kuralın öngörünüm bölgesini de kapsayan içeriğiyle Anayasanın 2.maddesine aykırı düştüğü, keza ... öngörünüm bölgesindeki kaçak yapılara yasallık kazandırılmasının Anayasanın 56.maddesine de aykırı olduğu belirtilmiştir.
@@ -117,6 +127,8 @@ Yargıtay 4. Ceza Dairesinin 01.10.2024 tarihli ve 35627-11531 sayılı bozma ka
 
 ## Yargıtay CGK 2021/62 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/660530100)
+
 Bandrol yükümlülüğüne aykırılık suçundan farklı olarak manevi, mali veya bağlantılı hak sahiplerinin haklarına tecavüz suçlarının soruşturulması ve kovuşturulması şikâyete tabi bulunduğundan itiraz konusu kural yalnızca hak sahibinin şikâyetçi olması durumunda uygulama alanı bulabilecektir. Bu durumda hak sahibinin hukuka aykırı fiil sebebiyle şikâyetçi olmaması hâlinde fail hakkında bandrol yükümlülüğüne aykırılık sebebiyle hapis ve adli para cezası birlikte uygulanacak iken hak sahibinin şikâyetçi olması durumunda itiraz konusu kural gereğince fail hakkında seçimlik olarak hapis veya adli para cezasına hükmedilebilecek; cezalar daha hafif olarak belirlenebilecek; 71. maddenin üçüncü fıkrasındaki şartların gerçekleşmesi hâlinde ise failin cezasında indirim yapılması veya faile ceza vermekten vazgeçilmesi de mümkün olabilecektir. Bu durumda suçtan zarar görenin tatmini sağlanamayacağı gibi şikâyet hakkının kullanılması, fiilin yarattığı etkinin daha yoğun olduğunu göstermesine rağmen failin daha lehine bir hukuki sonuç doğuracak ve şikâyet olmasa idi hükmedilecek cezadan daha hafif bir cezanın verilmesine veya belirli durumlarda ceza vermekten vazgeçilmesine sebebiyet verecektir.
 
 …
@@ -124,6 +136,8 @@ Bandrol yükümlülüğüne aykırılık suçundan farklı olarak manevi, mali v
 İzmir 1. Fikrî ve Sınai Haklar Ceza Mahkemesinin 06.11.2017 tarihli ve 191-256 sayılı direnme kararına konu hükmünün, hüküm tarihinden sonra 17.07.2020 tarihli ve 31188 sayılı Resmî Gazete’de yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 12.06.2020 tarihli ve 74-29 sayılı kararı ile 5846 sayılı Kanun’un 81. maddesinin on üçüncü fıkrasının iptal edilmesi nedeniyle sanık hakkında yeniden bir değerlendirme yapılmasında zorunluluk bulunması nedeniyle diğer yönleri incelenmeksizin BOZULMASINA …
 
 ## Yargıtay CGK 2016/369 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/281103000)
 
 "Yargıtay 12. CD'nin bozma ilamında belirttiği '2863 sayılı Kanunun 7. maddesinde 6498 sayılı Kanun ile getirilen değişikliğin amacının, korunması gerekli taşınmaz kültür ve tabiat varlığı ya da sit alanı olarak tescil kararlarının, ilgililerince öğrenilmesini sağlamak olduğu, başka bir deyişle tek yapı ölçeğindeki kültür ve tabiat varlıkları yönünden tebliğ, sit alanları yönünden Resmi Gazete'de yayım ve internet üzerinden duyuru kurallarının, kişilerin, sahip oldukları taşınmazların durumunu bilmelerini ve ona göre hareket etmelerini sağlama amacı taşıdığı, belirtilen kuralların 2863 sayılı Kanunun 65. maddesinde düzenlenen suçun oluşumu için şekil şartı niteliği bulunmayıp, aksi yöndeki kabulün 6498 sayılı Kanunun amacına da ters düşeceği'nin yapılan değerlendirilmesinde; 6498 sayılı Kanun toplamda 5 maddeden ibarettir. Bunlardan 4 ve 5. maddeleri yayım ve yürütümdür. 3. maddesi 2863 sayılı Kanunun 65. maddesini düzenlemektedir. 1 ve 2. maddesi ise 2863 sayılı Yasanın 7 ve 8. maddesini (tebligatları içeren maddeleri) düzenlemiştir. Bu Kanunun amacını 12.
 CD'nin içtihadında belirttiği 'tek yapı ölçeğindeki kültür ve tabiat varlıkları yönünden tebliğ; sit alanları yönünden Resmi Gazete'de yayım ve internet üzerinden duyuru kurallarının, kişilerin, sahip oldukları taşınmazların durumunu bilmelerini ve ona göre hareket etmelerini sağlama amacı taşıdığı' şeklinde yorumlamak kanunu dar yorumlamaktır. Kanun koyucunun bu düzenleme ile sadece maliklere yönelik bir düzenleme yapmadığı, Resmi Gazete'de yayım ve internet sitesinde ilan yaptırmak suretiyle tüm gerçek ve tüzel kişiler (bu bölgede oturan- oturmayan) için düzenleme yaptığı, bu bölgenin sit alanı olduğunu, bu alana dair tüm tasarrufların sit hükümleri kurallarınca yapılması gerektiğini duyurmak istediği, böyle yaparak ayrıca 5237 sayılı TCK'nun 2. ve 4. maddelerindeki amacı gerçekleştirmeyi istediği, haliyle belirtilen kuralların, 2863 sayılı Kanunun 65. maddesinde düzenlenen suçun oluşumu için şekil şartı niteliğinde bulunduğu ortaya çıkmaktadır. Dolayısıyla kanunun yaptırım uygulanması için aradığı şekil şartını taşımayan sanığın durumu nedeniyle beratine karar verilmesi gerekmektedir.
@@ -141,6 +155,8 @@ Pazar (Rize) 1. Asliye Ceza Mahkemesinin 14.10.2015 gün ve 505-527 sayılı dir
 …
 
 ## Yargıtay 15. HD 2019/2479 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/518684300)
 
 Mahkemece yapılan yargılama neticesinde, davanın kabulü ile; sözleşmenin feshi ile davalı adına kayıtlı tapu kaydının iptâli ve davacılar adına payları oranında tesciline karar verilmiş, verilen kararın istinaf edilmesi üzerine ... Bölge Adliye Mahkemesi 15.
 
@@ -160,6 +176,8 @@ edimin ifa edilmesi hususunda gereği yerine getirilmemiştir. Yapı kayıt belg
 
 ## Yargıtay 1. HD 2015/7174 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/139707000)
+
 Dava, çaplı taşınmaza elatmanın önlenmesi, yıkım ve ecrimisil isteklerine ilişkindir.
 
 Davalılar, yargılama sırasında savunma yolu ile temliken tescil istemişlerdir.
@@ -173,6 +191,8 @@ Hal böyle olunca, eldeki davadaki istek Türk Medeni Kanununun 683.maddesine da
 Davacının değinilen yönler itibariyle temyiz itirazları yerindedir. Kabulü ile hükmün açıklanan nedenlerden ötürü (6100 sayılı Yasanın geçici 3.maddesi yollaması ile) 1086 sayılı HUMK'un 428.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 1. HD 2012/805 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/78883100)
 
 Davacı, paydaşı olduğu 7 sayılı imar parselini davalının yapılanmak suretiyle işgal ettiğini ileri sürerek, elatmanın önlenmesine ve yıkıma karar verilmesini istemiş, karşı davanın reddini savunmuştur.
 

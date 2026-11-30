@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2023/6274 E., 2025/2456 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1164515500)
+
 Eskişehir ili, Tepebaşı ilçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmaza ilişkin olarak maliki tarafından yapılan başvurunun reddine ilişkin ... tarih ve ... sayılı Tepebaşı Belediye Başkanlığı İmar ve Şehircilik Müdürlüğü işleminin iptali istenilmiştir.
 
 …
@@ -44,6 +46,8 @@ Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile an�
 
 ## Danıştay 6. D. 2023/3863 E., 2025/2373 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161326800)
+
 Mardin ili, Kızıltepe ilçesi, ... Köyü ... ada, ..., ... ve ... parsel sayılı taşınmazları kapsayan alanda Mardin Büyükşehir Belediye Encümeninin ... tarihli ve ... sayılı kararıyla kabul edilen 1/5000 ölçekli revizyon nazım imar planı ile 1/1000 ölçekli revizyon uygulama imar planının dava konusu taşınmazlara ilişkin kısmının iptali istenilmiştir.
 
 …
@@ -65,6 +69,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2023/7744 E., 2025/2163 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161768100)
+
 Dava konusu düzenlemelerin, kararın içeriğinde ayrıntısına yer verilen iddialarla iptali gerektiği ileri sürülmüştür.
 
 …
@@ -84,6 +90,8 @@ Dairemizce yapılan değerlendirmede, 3194 sayılı İmar Kanununun 5. maddesind
 3\. 12.08.2023 tarih ve 32277 sayılı Resmi Gazete'de yayınlanan Planlı Alanlar İmar Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmeliğin 3. maddesi ile Planlı Alanlar İmar Yönetmeliğine eklenen Geçici 6. maddenin İPTALİNE …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2025/509 E., 2025/2029 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188901800)
 
 Ankara ili, Yenimahalle ilçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmaza yönelik... tarih ve ... sayılı Ankara Büyükşehir Belediye Meclisi kararı ile kabul edilen 1/5000 ölçekli nazım imar planı değişikliğinin iptali istenilmiştir.
 
@@ -107,6 +115,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin İdare Mahkemesi kara
 
 ## Danıştay 6. D. 2021/10402 E., 2025/2011 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163705500)
+
 Antalya ili, Kumluca ilçesi, ... Mahallesi, ... Mevki, ... ada, ... parsel sayılı taşınmazı kapsayan alanda Kumluca Belediye Meclisinin ... tarihli, ... sayılı kararıyla kabul edilen ve Antalya Büyükşehir Belediye Meclisinin ... tarihli, ... sayılı kararıyla onaylanan 1/1000 ölçekli uygulama imar planı değişikliğinin iptali istenilmiştir.
 
 …
@@ -127,6 +137,8 @@ koşulları bakımından belirsizliklerin giderilmesinin ve imar bütünlüğün
 Davanın yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:...
 
 ## Danıştay 6. D. 2025/23 E., 2025/1980 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163307400)
 
 Ankara İli, Etimesgut İlçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmazlara ilişkin Çevre, Şehircilik ve İklim Değişikliği Bakanlığının ... tarihli, ... sayılı işlemiyle onaylanan 1/10.000 ölçekli koruma amaçlı nazım imar planı ve 1/1000 ölçekli koruma amaçlı uygulama imar planının iptali istenilmektedir.
 
@@ -149,6 +161,8 @@ Bu durumda, planlama alanının niteliğine, çevre kullanım kararlarına ve ya
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun gerekçeli reddi yolundaki temyize konu Bölge İdare Mahkemesi ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen ... tarih ve E:...
 
 ## Danıştay 6. D. 2023/2146 E., 2025/1713 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161539100)
 
 Davacılar tarafından, Antalya ili, Alanya ilçesi, ... Mahallesi ... ada ... parsel sayılı taşınmaza ilişkin olarak yapılan 1/25.000 ölçekli Doğu Antalya Çevre Düzeni Planı, 1/5.000 ölçekli nazım imar planı, 1/1.000 ölçekli uygulama imar plan değişikliği talebinin reddine ilişkin ... tarih E... sayılı Kültür ve Turizm Bakanlığı Yatırım ve İşletmeler Genel Müdürlüğü işleminin iptaline karar verilmesi istenilmiştir.
 

@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 5. HD 2013/3726 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/265701200)
+
 Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
 
 Mahkemece, idari yargı görevli olduğundan bahisle mahkemenin görevsizliğine karar verilmiş; hüküm, davacılar vekilince temyiz edilmiştir.
@@ -34,6 +36,8 @@ Yargıtay Hukuk Genel Kurulunun benzer konudaki 15.12.2010 gün ve 2010/5 - 662/
 Davacılar vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U....nun 428. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 5. HD 2013/3504 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/265863100)
 
 Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
 
@@ -49,6 +53,8 @@ Davalı idare vekilinin temyiz itirazları yerinde olduğundan hükmün açıkla
 
 ## Yargıtay 5. HD 2013/3225 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/522222500)
+
 Mahkemece davanın pasif husumet yokluğu nedeniyle reddine karar verilmiş; hüküm, davacı vekilince temyiz edilmiştir.
 
 Dava konusu taşınmazların 2003 ve 21.04.2010 tarihli kesinleşmiş 1/1000 ölçekli imar planında ilköğretim tesis alanında kaldığı, ancak fiilen el atılmadığı anlaşılmış ise de Yargıtay Hukuk Genel Kurulu'nun benzer konudaki 15.12.2010 gün ve 2010/5-662/651 sayılı kararı da gözetilerek imar planında okul, yol, park ve hastane gibi kamuya özgülenen alan olarak ayrılan taşınmazlara fiillen el atılmamış olsa dahi 3194 sayılı İmar Kanununun 10. maddesinin amir hükmü uyarınca 1/1000 ölçekli uygulama imar planının kesinleştiği tarihten itibaren 5 yıl içinde davalı idarece ayrılma amacına uygun olarak kamulaştırma görevininn yerine getirilmemesi ve malikin mülkiyet hakkının süresi belirsiz şekilde kısıtlanması nedeniyle taşınmaz bedeli ödenmelidir.
@@ -58,6 +64,8 @@ Dava konusu taşınmazların 2003 ve 21.04.2010 tarihli kesinleşmiş 1/1000 öl
 Davacı vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U.M.K.nun 428. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 5. HD 2013/1582 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/242526500)
 
 Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
 
@@ -73,6 +81,8 @@ Davacı vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan ne
 
 ## Yargıtay 5. HD 2012/26204 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/628458500)
+
 Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
 
 Mahkemece; idari yargının görevli olduğundan bahisle, dava dilekçesinin görev yönünden reddine karar verilmiş; hüküm, davacı vekilince temyiz edilmiştir.
@@ -87,6 +97,8 @@ Davacı vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan ne
 
 ## Yargıtay 5. HD 2012/24395 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1022291900)
+
 Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
 
 …
@@ -98,6 +110,8 @@ Yapılan incelemede; dava konusu taşınmazın 1/1000 ölçekli İmar Planı kap
 Davacılar vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U....nun 428. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 5. HD 2012/23967 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/662309400)
 
 Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
 
@@ -111,11 +125,15 @@ Açıklanan nedenlerle, davalı idare vekilinin temyiz itirazları yerinde olmad
 
 ## Yargıtay 5. HD 2012/23947 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1022341600)
+
 Yapılan incelemede; dava konusu 1080 sayılı parselin imar uygulaması ile şuyulandığı 20065 ada 1 parsel sayılı taşınmaz 06.05.1998 tarihli imar uygulaması kapsamında oyun alanında (yapı yasağı olan su kaynağı koruma alanında) kaldığı, ancak fiilen el atılmadığı anlaşılmış ise de, Yargıtay Hukuk Genel Kurulu'nun 15.12.2010 günü ve 2010/5-662/651 sayılı kararı da gözetilerek, imar planında park, yol ve okul alanı gibi kamu hizmetine ayrılmış bulunan yerlere el atılmamış olsa dahi 3194 sayılı İmar Kanununun 10. maddesinin amir hükmü uyarınca 1/1000 ölçekli imar planının kesinleştiği tarihten itibaren 5 yıl içinde, ayrılma amacına uygun olarak kamulaştırma görevinin yerine getirilmemesi ve malikin mülkiyet hakkının süresi belirsiz şekilde kısıtlanması nedeniyle taşınmaz bedelinin ödenmesi gerektiği anlaşılmıştır.
 
 Dava konusu 20065 ada, 1 parsel sayılı taşınmazın yüz ölçümü ve etrafının ana arterle çevrili olması nedeniyle, Antalya ... sorumlu olacağından, işin esasına girilerek hüküm kurulması gerektiğinden bahisle kararın bozulması gerekirken, onandığı bu kez yapılan incelemede anlaşılmakla; davacılar vekilinin karar düzeltme isteminin bu yönden kabulüne, Dairemizin 21.04.2011 gün 2011/2506-7078 sayılı onama ilamının kaldırılması ve hükmün yukarda açıklanan nedenle H.U....nun 428. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 5. HD 2012/22891 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/658732100)
 
 Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
 
@@ -131,11 +149,15 @@ Hükmün böylece DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 5. HD 2012/21525 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/655953400)
+
 Bu durumda; 1/1000 ölçekli imar planında Eğitim Tesisleri Alanı olarak ayrılan ve üzerine Lise binası yapılması tasarlanan dava konusu taşınmaz ile ilgili olarak; Yargıtay Hukuk Genel Kurulunun benzer konudaki 15.12.2010 gün ve 2010/5-662/651 sayılı kararı da gözetilerek, 3194 sayılı İmar Kanununun 10. maddesinin amir hükmü uyarınca, 1/1000 ölçekli uygulama imar planının kesinleştiği tarihten itibaren 5 yıl içerisinde yatırımcı kuruluş olan Milli Eğitim Bakanlığınca, ayrılma amacına uygun olarak kamulaştırma görevinin yerine getirilmemesi ve malikin mülkiyet hakkının süresi belirsiz şekilde kısıtlanması nedeniyle; açılan davada husumetin Milli Eğitim Bakanlığına yönetilmesi gerektiği gözetilerek, davaya dahil edilmesi sağlanıp, işin esasına girilerek yapılacak değerlendirmeye göre davanın kabulüne, ... Valiliğine İzafeten İl Özel İdare Müdürlüğü aleyhinde açılan davanın ise husumet yönünden reddine karar verilmesi gerekirken, mahkemece yazılı şekilde hüküm kurulduğu ve kararın Dairemizce husumet yönünden de bozulması gerekirken, bu hususun bozma konusu yapılmadığı bu kez yapılan incelemede anlaşıldığından, …
 
 Davalı idare vekilinin karar düzeltme talebinin kabulüne, Dairemizin 04.10.2011 gün ve 2011/5500-15515 sayılı bozma kararının kaldırılarak hükmün yukarıda yazılı gerekçelerle BOZULMASINA …
 
 ## Yargıtay 5. HD 2012/20292 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1023399600)
 
 Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
 
@@ -151,6 +173,8 @@ Davalı idare vekilinin temyiz itirazları yerinde olduğundan hükmün açıkla
 
 ## Yargıtay 5. HD 2012/11726 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/501423500)
+
 Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
 
 Mahkemece, davanın reddine karar verilmiş; hüküm, davacı vekilince temyiz edilmiştir.
@@ -165,6 +189,8 @@ Davacılar vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan
 
 ## Yargıtay 5. HD 2012/6293 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/534197800)
+
 Yapılan incelemede; dava konusu taşınmazın 28.10.1982 tarihinde imar planı içine alınarak 15.11.1982 tarihinde kesinleştiği, imar planında tamamı konut alanı iken 21.05.1986 tarih ve 36 sayılı Belediye Meclis kararı ile parselin batısının 7 m2'lik yol olarak imar planı tadilatının onaylanıp, kesinleştiği, ancak fiilen el atma olmadığı anlaşılmış ise de; Yargıtay Hukuk Genel Kurulunun benzer konudaki 15.12.2010 gün ve 2010/5-662/651 sayılı kararı da gözetilerek 1/1000'lik imar planına göre parsel ortasından 7 m2'lik imar yolu geçmekte; parsel kısmen günü birlik kullanım alanında, kısmen T.K.A. (Tercihli Kullanım Alanı) kısmen de yolda kalmakta olup, yapı yapılacak konumda olmadığından fiilen el atılmamış olsa dahi 3194 sayılı İmar Kanununun 10. maddesinin amir hükmü uyarınca 1/1000 ölçekli uygulama imar planının kesinleştiği tarihten itibaren 5 yıl içerisinde davalı belediyece ayrılma amacına uygun olarak kamulaştırma görevinin yerine getirilmemesi ve malikin mülkiyet hakkının süresi belirsiz şekilde kısıtlanması nedeniyle taşınmaz bedeli ödenmelidir.
 
 …
@@ -172,6 +198,8 @@ Yapılan incelemede; dava konusu taşınmazın 28.10.1982 tarihinde imar planı 
 Davacı vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U....nun 428. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 5. HD 2011/22518 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044554800)
 
 Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
 
@@ -182,6 +210,8 @@ Dava konusu taşınmazın 12.04.2009 tasdik tarihinde onanan 1/1000 ölçekli Av
 Davacı vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün ONANMASINA …
 
 ## Yargıtay 5. HD 2011/21159 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1038250600)
 
 Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
 
@@ -197,6 +227,8 @@ Kendi adına asaleten diğer davacı adına vekaleten temyiz eden Avukat ....’
 
 ## Yargıtay 5. HD 2011/17493 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1023844400)
+
 Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili ile manevi tazminat istemine ilişkindir.
 
 Mahkemece davanın kısmen kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
@@ -211,6 +243,8 @@ Davacı vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan ne
 
 ## Yargıtay 5. HD 2011/15516 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1032403100)
+
 Dava, kamulaştırmasız el atılan taşınmaz bedelinin istemine ilişkindir.
 
 Mahkemece, davanın reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
@@ -222,6 +256,8 @@ Yapılan incelemede; dava konusu taşınmazlardan 8 nolu parselin tamamının, 9
 Davacı vekilinin temyiz itirazları yerinde olduğundanyukarıda açıklanan nedenlerle hükmün açıklanan nedenlerle H.U....nun 428. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 5. HD 2011/15515 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1030514000)
 
 Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
 
@@ -237,6 +273,8 @@ Davacı vekilinin temyiz itirazları yerinde olduğundan hükmün yukarıda aç�
 
 ## Yargıtay 5. HD 2011/12492 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1024096500)
+
 Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
 
 Mahkemece İzmir Büyükşehir Belediye Başkanlıgı hakkındaki davanın husumetten reddine, Bornova Belediye Başkanlıgı aleyhine açılan davanın kabulüne karar verilmiş, hüküm davacılar vekili ile davalı ... Belediye Başkanlıgı vekilince temyiz edilmiştir.
@@ -248,6 +286,8 @@ Dava konusu taşınmazın 05.01.1982 tasdik tarihli 1/1000 ölçekli İmar Plan�
 Davalı ... Belediye Başkanlığı vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U.M.K.nun 428. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 5. HD 2011/8502 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1024497900)
 
 Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
 

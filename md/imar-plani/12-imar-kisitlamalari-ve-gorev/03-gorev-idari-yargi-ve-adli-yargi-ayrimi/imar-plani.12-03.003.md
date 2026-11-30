@@ -57,6 +57,8 @@ SONUÇ : Davanın çözümünde İDARİ YARGININ görevli olduğuna, bu nedenle 
 
 ## Yargıtay HGK 2025/352 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163319900)
+
 Davacı vekili dava dilekçesinde; müvekkiline ait Ağrı ili Doğubayazıt ilçesi... Mahallesi İshakpaşa Sarayı Altı mevkiinde bulunan 169 ada 6 parsel sayılı taşınmaza idare tarafından hukuken el atıldığını, taşınmazın Erzurum Kültür ve Tabiat Varlıklarını Koruma Bölge Kurulu'nun 20.09.2000 tarihli ve 1027 sayılı kararıyla Birinci Derece Arkeolojik Sit Alanı ilan edilmesiyle müvekkilinin mülkiyet hakkını kullanamaz duruma geldiğini ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla kamulaştırmasız el atmadan kaynaklı 500,00 TL tazminat ile 500,00 TL ecrimisilin davalıdan tahsiline karar verilmesini talep etmiş, 28.05.2018 havale tarihli ıslah dilekçesi ile tazminat talebini artırmış, yargılama sırasında davacı vekilinin ecrimisil talebinden vazgeçtiklerine dair beyanı üzerine ecrimisil istemi tefrik edilmiştir.
 
 …
@@ -72,6 +74,8 @@ Bu itibarla kamulaştırmasız el atma olgusu gerçekleşmiş olup, taşınmazı
 Davalı idare vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 371. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2023/1135 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/976365900)
 
 Davacı vekili dava dilekçesinde, müvekkilinin 1975 yılında ... İli, ...
 
@@ -89,6 +93,8 @@ Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2022/1445 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/848345800)
+
 Davacılar vekili dava dilekçesinde; müvekkillerinin ... ili ... ilçesi, ... Mahallesi 4470 ada 3 parselde kayıtlı taşınmazda hissedar olduklarını, kayıtları belirtilen taşınmazın davalı belediyece 3194 sayılı Kanun’un 18. maddesi uygulaması sonucu oluşan bir parsel olduğunu, müvekkilleri ve murislerinin söz konusu taşınmazda hissedar yapılmadan önce 2981 sayılı Kanun uygulaması yapılarak müvekkillerine ait taşınmaz hisselerinden yol payı kesilerek ferdi tapular verildiğini, 2981 sayılı Kanun uygulaması sonucunda müvekkillerine davalı belediyece tahsis ve tescil edilen ferdi tapulu taşınmazlarla ilgili davalı belediyece bu kez 3194 sayılı Kanun’un 18. maddesi uygulaması yapıldığını, önceki oluşan taşınmazların kaydının kapatılarak ...
 
 …
@@ -104,6 +110,8 @@ Yargıtay 5. Hukuk Dairesinin 29.11.2018 tarihli ve 2017/9649 E. 2018/22816 K. s
 Davacılar vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerle 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Geçici 3. maddesine göre uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2021/1703 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/737189200)
 
 4\.
 
@@ -122,6 +130,8 @@ C bendinde (§55-56) gösterilen gerekçelerle (3) numaralı uyuşmazlık yönü
 
 ## Yargıtay HGK 2021/1393 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/724692700)
+
 4\.
 
 …
@@ -138,6 +148,8 @@ Direnme yoluyla Hukuk Genel Kurulu önüne gelen uyuşmazlık; kamulaştırması
 
 ## Yargıtay HGK 2021/497 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686674100)
+
 Davacılar vekili dava dilekçesi ile; müvekkillerinin Kadıköy ilçesi, Erenköy mahallesi 435 ada 53 parsel sayılı taşınmazın malikleri olduğunu, Şemsettin Günaltay Caddesinin genişletilmesi sırasında davalı idarenin taşınmazın bir kısmına kamulaştırma yapmadan el koyduğunu, taşınmazın ticaret+konuteksenli yapılaşmanın olduğu bir bölgede bulunduğunu, el atılan alan nedeniyle geriye kalan kısımda da bir değer kaybı oluştuğunu ileri sürerek fazlaya ilişkin hakları sakları kalmak üzere 8.000,00TL nin faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş, 11.06.2012 havale tarihli ıslah dilekçesi ile davasını 79.972,40TL olarak ıslah etmiştir.
 
 …
@@ -153,6 +165,8 @@ Davalı idare vekili cevap dilekçesi ile; 5999 sayılı Kanun uyarınca önceli
 B bendinde (§18-29) belirtilen gerekçelerle davacılar vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında açıklanan gerekçe ve nedenlerden dolayı 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesine göre uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2016/123 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/185626000)
 
 Mahkemece, davanın kabulüne karar verilmiş; hüküm, davalı idare vekilince temyiz edilmiştir.
 
@@ -174,6 +188,8 @@ Mülkiyet hakkına kamusal yarar sebep gösterilerek getirilen sınırlama, mali
 
 ## Yargıtay HGK 2015/1773 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/114495600)
+
 Mahkemece; idari yargının görevli olduğundan bahisle dava dilekçesinin görev yönünden reddine karar verilmiş; hüküm, davacı vekilince temyiz edilmiştir.
 
 …
@@ -190,6 +206,8 @@ SONUÇ : Davacı vekilinin temyiz itirazlarının reddi ile direnme kararının 
 
 ## Yargıtay HGK 2015/1479 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/115272200)
+
 Mahkemece, davaya bakmanın idari yargının görevi dahilinde olduğu kabul edilerek, dava dilekçesinin görev yönünden reddine karar verilmiş; hüküm, davacılar vekilince temyiz edilmiştir.
 
 …
@@ -202,6 +220,8 @@ S O N U Ç : Davacılar vekilinin temyiz itirazlarının kabulü ile, direnme ka
 
 ## Yargıtay 5. HD 2020/2320 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/593521500)
+
 Ayrıca emsal niteliğindeki Uyuşmazlık Mahkemesinin 11.04.2016 tarih ve 2016/180E-224K. sayılı kararında ''...tek bir imar planı kapsamında yol ve park olarak ayrıldığı ve bu itibarla tek bir taşınmaza tek bir imar planı kapsamında yapılan el atmanın, taşınmazın tamamı için bir bütün olarak ele alınması ve değerlendirilmesi gerektiğinin'' belirtildiği gözetildiğinde, idarece fiili el atma ile imar uygulanmasına başlandığı nazara alındığında proje bütünlüğü gereği de adli yargının görevli olduğu ve dava konusu taşınmaza yol yapılmak suretiyle fiilen imar uygulamasına başlanıldığından, proje bütünlüğü göz önüne alınarak taşınmazın konut alanı dışında kalan kısmının bedeline hükmedilmesi gerektiği bu kez yapılan incelemede anlaşılmakla, …
 
 …
@@ -210,6 +230,8 @@ Mahkeme kararının açıklanan nedenle davacı vekilinin temyizi doğrultusunda
 
 ## Yargıtay 5. HD 2018/11376 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/429583400)
+
 Bu kapsamda;2004 sayılı İcra İflas Kanunu'nun 67. maddesinde “Takip talebine itiraz edilen alacaklı, itirazın tebliği tarihinden itibaren bir sene içinde mahkemeye başvurarak, genel hükümler dairesinde alacağın varlığını ispat suretiyle itirazın iptalini dava edebilir”hükmüne yer verildiğinden itirazın iptali davaları açıkça adli yargının görev alanı içine girmektedir.Ne var ki; 11.06.2013 tarihinde yürürlüğe giren 6487 sayılı yasanın 21. maddesi uyarınca Kamulaştırma Kanununun geçici 6. maddesinde yapılan değişiklik ile; “Uygulama imar planlarında umumi hizmetlere ve resmî kurumlara ayrılmak suretiyle veya ilgili kanunların uygulamasıyla tasarrufu kısıtlanan taşınmazlar hakkında, 3/5/1985 tarihli ve 3194 sayılı İmar Kanununda öngörülen idari başvuru ve işlemler tamamlandıktan sonra idari yargıda dava açılabilir. Bu madde hükümleri karara bağlanmamış veya kararı kesinleşmemiş tüm davalara uygulanır.” hükmü getirilmiştir.Öte yandan Anayasa Mahkemesi’nin 25.09.2013 gün 2013/93 Esas, 2013/101 Karar sayılı ilamında da;
 “Kamulaştırmasız el atmadan söz edilebilmesi için taşınmaz zilyetliğinin idareye geçmesi ve taşınmazın fiilen kamu hizmetine tahsis edilmiş olması gerektiği; imar kısıtlamalarında taşınmazın zilyetliğinin malikte kalmaya devam etmekte olup, yalnızca malikin tasarruf yetkisinin, ilgili mevzuattan kaynaklanan bazı kısıtlamalara maruz kaldığı, bu nedenle imar kısıtlamalarından kaynaklanan tazminat davalarının idari yargıda açılabileceği” kabul edilmiştir.Somut olayda; dava konusu taşınmazlar, imar planında ilköğretim, ortaöğretim ve kreş alanı olarak ayrılmış ise de; dosya içindeki delil ve belgelere ve özellikle fen bilirkişisinin raporuna göre davacı vekilinin yazılı beyanına göre taşınmazlara davalı idarelerce fiilen el atılmadığı anlaşılmıştır.Her ne kadar; itirazın iptali davasının görülme yeri adli yargı ise de, hukuki el atmaya ilişkin uyuşmazlığın esasının idari yargıda çözümlenmesinin yasal zorunluluk olduğu ve oradan alınacak ilamla alacaklının alacağına öncelikle kavuşabileceği hususları gözetildiğinde davacının, itirazın iptali davasını açmakta “hukuki yararı” nın bulunmadığı bu hususun dava şartı (HMK'114/h md.) olup mahkemece resen gözetilmesi (HMK'115/1 md.) gerektiği
 gibi 25.08.2017 tarihinde yürürlüğe giren 694 sayılı KHK'nın 9.maddesi dikkate alınarak karar verilmesi gerekirken, yazılı şekilde karar verilmesi, …
@@ -217,6 +239,8 @@ gibi 25.08.2017 tarihinde yürürlüğe giren 694 sayılı KHK'nın 9.maddesi di
 Doğru görülmemiştir.Davalı ... Bakanlığı vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenle HUMK’nun 428.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 5. HD 2016/10164 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/198403400)
 
 Dava kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
 
@@ -232,6 +256,8 @@ Davacılar vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan
 
 ## Yargıtay 18. HD 2014/16951 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107179800)
+
 Somut olayda idarenin icra yetkisini hukuka aykırı olarak kullanması olarak nitelendirilebilecek fiili el atma durumu söz konusu olmadığına göre, uygulamada 3194 sayılı İmar Kanunu'nun ilgili maddeleri uyarınca tek yanlı idari işlemle düzenlenen imar planları ve bu planlara dayanılarak yapılan işlemlerin idari nitelik taşıdığı, söz konusu imar planlarının zamanında uygulamaya geçirilmemesi durumunun da idari eylem olarak nitelendirilmiş olup, buna benzer uyuşmazlıklarla ilgili olarak açılan davalarda, görev itirazında bulunulması ve olumlu görev uyuşmazlığı çıkması üzerine durumun Uyuşmazlık Mahkemesi tarafından değerlendirildiği ve 09.04.2012 gün 2011/238E.–2012/63K. ve 2012/41 E- 2012/77 K. sayılı kararlarında fiili el atmanın bulunmadığı durumlarda idari yargı yerinin görevli bulunduğuna karar verildiği anlaşılmıştır.
 
 …
@@ -239,6 +265,8 @@ Somut olayda idarenin icra yetkisini hukuka aykırı olarak kullanması olarak n
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 5. HD 2014/9433 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/300757900)
 
 Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
 

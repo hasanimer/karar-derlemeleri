@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 9. HD 2022/5756 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/774805000)
+
 Davacı vekili dava dilekçesinde; davacının 04.09.2012 – 01.03.2015 tarihleri arasında davalıya ait işyerinde tamirci olarak çalıştığını, iş sözleşmesinin davacı tarafından haklı sebeple feshedildiğini, ancak davacıya işten atılma baskısıyla birtakım belgeler imzalatıldığını, söz konusu belgeleri kabul etmediklerini ileri sürerek kıdem tazminatı alacağının hüküm altına alınmasını istemiştir.
 
 …
@@ -37,6 +39,8 @@ Bu noktada belirtmek gerekir ki, işçinin kıdem tazminatına hak kazanıp kaza
 Adalet Bakanlığının 6100 sayılı Kanun’un 363 üncü maddesinin birinci fıkrasına dayalı kanun yararına temyiz isteminin kabulü ile kararın sonuca etkili olmamak üzere KANUN YARARINA BOZULMASINA …
 
 ## Yargıtay 9. HD 2022/4799 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/780549900)
 
 Davalı vekili, cevap dilekçesinde; 12.08.2008 tarihinde imzalanmış olan Acentelik Sözleşmesi ve ekleri uyarınca, müvekkil şirketin Altındağ Şubesinin acente olarak işletilmek üzere davacıya devredildiğini, işbu davanın, davacı ile müvekkil şirket arasında akdedilmiş olan acentelik sözleşmesinden kaynaklanmakta olup TTK md.5 vd. hükümleri uyarınca Asliye Ticaret Mahkemelerinin görevli olduğunu, müvekkil şirket ile arasında akdedilen acentelik sözleşmesi uyarınca acentenin borcuna istinaden senedi kabul ettiğini, iddiaların haksız mesnetsiz olduğunu savunarak davanın reddini talep etmiştir.
 
@@ -54,6 +58,8 @@ SONUÇ: Temyiz olunan, İlk Derece Mahkemesi kararına karşı istinaf başvurus
 
 ## Yargıtay 9. HD 2021/16748 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/719703800)
+
 Davacı vekili, davacının davalıya ait iş yerinde kılavuz kaptan olarak 854 sayılı ...
 
 …
@@ -70,6 +76,8 @@ SONUÇ: Temyiz olunan, İlk Derece Mahkemesi kararına karşı istinaf başvurus
 
 ## Yargıtay 10. HD 2021/10715 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/698730500)
+
 Mahkemece, (kapatılan) 21. Hukuk Dairesi'nin bozmasına uyularak ilamında belirtildiği şekilde davanın reddine karar verilmiştir.
 
 …
@@ -81,6 +89,8 @@ Dosyadaki kayıt ve belgelerden; davacının davalıya ait işyerinden hizmet bi
 SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 10. HD 2021/10353 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/705482300)
 
 İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın kısmen kabulüne dair verilen karara karşı taraf vekilleri tarafından istinaf yoluna başvurulması üzerine, ... Bölge Adliye Mahkemesi ...
 
@@ -98,6 +108,8 @@ Kararın temyizi üzerine ise çoğunluk görüşü ile prime esas kazancın tes
 
 ## Yargıtay 9. HD 2020/7608 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/632534600)
+
 Davalı ...
 
 …
@@ -109,6 +121,8 @@ Tarafların bu çek hakkındaki dosyada halihazırda mevcut beyanları ve dosyad
 SONUÇ: Temyiz olunan kararın yukarıda yazılı sebepten BOZULMASINA …
 
 ## Yargıtay 9. HD 2020/4380 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/588765400)
 
 Davacı işçi, 30.07.2008 vade tarihli, tanzim tarihi bulunmayan 75.000.00 TL bedelli senet (bono) ile 30.08.2008 vade ve 11.07.2008 tanzim tarihli 75.000.00 TL bedelli bonolorın davacıdan ceza ve hapis yatırma tehdidiyle, manevi baskı ve ikrah altında alınmış senetler olduğunu ileri sürerek, bu senetlerin karşılığında borçlu bulunmadığının tesbitine ve geçersiz senetler için ödenen bedellerin ödeme tarihinden itibaren iadesine karar verilmesini talep ve dava etmiştir.
 
@@ -123,6 +137,8 @@ Kararı yasal süresi içinde davalı vekili temyiz etmiştir. Dairemizin 2013/8
 Temyiz olunan kararın yukarıda yazılı sebepten dolayı BOZULMASINA …
 
 ## Yargıtay 22. HD 2019/18795 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/544109600)
 
 Davacı, davalı tarafça ...3. İcra Müdürlüğünün 2014/2035 takip sayılı dosyasıyla 50.000,00 TL’lik kambiyo senetlerine özgü alacak takibi yapıldığını, ancak böyle bir borcunun bulunmadığını belirterek borcu olmadığının tespitini talep etmiştir.
 
@@ -144,6 +160,8 @@ SONUÇ: Temyiz olunan kararın, yukarıda yazılı sebeplerle BOZULMASINA …
 
 ## Yargıtay 22. HD 2019/17972 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/545632500)
+
 Davacı şirket vekili, davalı işçinin önceki işverenler ve kendi dönemlerinde geçen çalışmaları için hak ettiği kıdem tazminatı konusunda anlaştığı ve bu kapsamda davalıya 43.692,84 TL karşılığı 4 adet çek ve bono ile ödeme yaptıktan sonra kıdem tazminatı hesabında hata yapıldığı, işe giriş çıkış tarihleri arasında kesintisiz çalışmış gibi hesap yapıldığı, oysa davalının kıdeme esas çalışma süresinin 1703 gün karşılığı 11.481,51 TL kıdem tazminatı ödenmesi gerektiği anlaşıldığından çek ve bonoların iadesi ihtarname ile istenmiş ise de iade edilmediği,bu nedenle davalıya verilen çek ve bonolar nedeniyle 32.211,33 TL yönünden borçlu olmadıklarının tespiti ile çek ve senetlerin iptaline karar verilmesini talep etmiştir.
 
 …
@@ -164,6 +182,8 @@ SONUÇ:Temyiz olunan kararın, yukarıda yazılı sebeplerden dolayı BOZULMASIN
 
 ## Yargıtay 22. HD 2019/15608 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/542332100)
+
 Davacı vekili, davalıya ait işyerinde 24.06.2006 tarihinde satış müdürü olarak göreve başlayan müvekkili işçiden beyaza imza attırılmak sureti ile teminat senedi alındığını, aynı zamanda senette kefil bulunmasının istendiğini, davacının kayınpederi olan diğer davacı ...’un kefil olarak gösterildiğini, işe girdikten beş ay sonra bir takım usulsüzlükler tespit etmesi üzerine davacının şirketten ayrıldığını, çeşitli bahaneler ile oyalayarak senedin geri verilmediğini, üç yıl sonra boşlukları doldurularak 50000 TL borçlandırıldığını, senedin tanzim tarihinin 26.05.2006 işe girmeden önce borç vermiş gibi gösterildiğini, aralarında işçi işveren ilişkisi dışında ticari hiçbir ilişki olmadığı gibi senedin borç karşılığı verilmediğini, ... 5.
 
 …
@@ -179,6 +199,8 @@ Mahkemece, ... 5.
 Sonuç: Temyiz olunan hükmün yukarıda açıklanan sebeplerden BOZULMASINA …
 
 ## Yargıtay 9. HD 2019/9694 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/509658700)
 
 Yerel mahkemece, davanın kabulüne karar verilmiştir.
 
@@ -201,6 +223,8 @@ Bölge Adliye Mahkemesi’nin temyiz edilen kararının BOZULARAK ORTADAN KALDIR
 
 ## Yargıtay 9. HD 2019/4535 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/480969500)
+
 Davacı vekili; davacının davalı işyerinde 20.03.19996-28.04.2009 tarihleri arasında restorant şefi olarak çalıştığını, haksız işten çıkarılması nedeniyle ... İş Mahkemesi'nin 2009/148 E. sayılı dosyası ile işçilik alacaklarına ilişkin dava açtığını, davanın lehlerine sonuçlanması nedeni ile ...İcra Müdürlüğü'nün 2011/6378 E. sayılı dosyası ile takibe geçtiklerini, davalının tehiri icra kararı talep ettiğini, ... İcra Müdürlüğü'nün ...
 
 …
@@ -221,6 +245,8 @@ Temyiz olunan kararın yukarıda yazılı sebeplerden dolayı BOZULMASINA …
 
 ## Yargıtay 19. HD 2019/1147 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/500205100)
+
 Davalı ... Petr.
 
 …
@@ -232,6 +258,8 @@ Dava iş akdinin güvencesi olarak verildiği iddia edilen senet nedeniyle borç
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2019/1144 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/500174200)
 
 Davalı vekili,takibe konu senedin ... Mobilya Gıda İnş.
 
@@ -246,6 +274,8 @@ Dava,işçi işveren ilişkisinden dolayı teminat amacıyla verildiği iddia ed
 SONUÇ:Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 22. HD 2018/28018 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/472758900)
 
 Davacı vekili, davacının iş sözleşmesinin davalı işveren tarafından haklı bir sebep olmadan feshedilmesi üzerine işçilik alacaklarının tahsili amacıyla dava açtığını, davalı tarafından işe başlarken teminat senedi olarak alınan boş senedin 6.000TL olarak doldurulduğunu ve davacı hakkında haksız ve hukuka aykırı olarak icra takibi başlatıldığını ileri sürerek takibe konu senetten dolayı borçlu olmadığının tespiti ile alacağın yüzde yirmisinden az olmamak üzere kötüniyet tazminatına hükmedilmesini talep etmiştir.
 
@@ -263,6 +293,8 @@ Mahkemece işin esasına yönelik herhangi bir araştırma yapılmaksızın, sal
 Sonuç: Temyiz olunan hükmün yukarıda açıklanan sebeplerden BOZULMASINA …
 
 ## Yargıtay 9. HD 2018/16465 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/449494500)
 
 Davacı vekili, davacının davalıya ait işyerinde 07/01/2005-Eylül 2007 ve 16/07/2008-04/12/2014 tarihleri arasında 2 dönem halinde çalıştığını son görevinin Satış ve Pazarlama Müdürlüğü olduğunu ve haksız olarak işten çıkarıldığını, kendisinin sisteme girme ve kota yükseltme yetkisinin olmadığını kotayı aşan işlemlerin sadece patronun onayıyla yapılabileceğini iddia ederek, işe iadesine karar verilmesini talep etmiştir.
 
@@ -285,6 +317,8 @@ Mahkemenin kararının BOZULARAK ORTADAN KALDIRILMASINA …
 
 ## Yargıtay 21. HD 2018/9141 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/467100600)
+
 Davalı Kurum vekili cevap dilekçesinde özetle,kurumun resmi kayıtlarının esas alınması gerektiğini, yasal dayanaktan yoksun davanın reddini talep etmiştir.
 
 …
@@ -304,6 +338,8 @@ G ) SONUÇ : Temyiz olunan ........ Mahkemesi kararının, yukarıda yazılı se
 
 ## Yargıtay 22. HD 2018/8862 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/422136600)
+
 Mahkemece, senede karşılık belge ibraz edilmediği, dinlenen davacı tanıklarının davacının iddiasını yeterince destekleyen ifadelerde bulunmadıkları gerekçesiyle davanın reddine karar verilmiştir.
 
 …
@@ -319,6 +355,8 @@ SONUÇ: Temyiz olunan kararın yukarıda yazılı sebeplerden BOZULMASINA …
 
 ## Yargıtay 13. HD 2018/5320 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/423869500)
+
 Davacı, davalının işyerinde işçi olarak çalıştığını, işe girerken kendisinden teminat seneti alındığını, senet karşılığında bir borcu bulunmadığını, ancak senedin doldurularak davalı yanca icra takibine konulduğunu ileri sürerek, borçlu olmadığının tespiti ile davalının haksız ve kötüniyetli takip yapmış olması nedeniyle kötüniyet tazminatına mahkum edilmesini istemiştir.
 
 Davalı, senedin davacıya elden verilen para borcu sebebiyle düzenlendiğini, teminat senedi olmadığını, savunarak davanın reddini dilemiştir.
@@ -330,6 +368,8 @@ Dava, icra takibine konu bonodan dolayı borçlu olunmadığının tespitine ili
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 22. HD 2018/198 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/406450500)
 
 Davacı vekili, müvekkili işçinin davalıya ait işyerinde tır şoförü olarak çalıştığını, iş sözleşmesinin haklı sebep olmadan işverence feshedildiğini, işçilik alacaklarının ödenmediğini ileri sürerek, kıdem tazminatı, ihbar tazminatı, yıllık izin ücreti, aylık ücret, sefer primi, fazla çalışma ile ulusal bayram ve genel tatil ücreti alacaklarının hüküm altına alınmasını talep etmiştir.
 

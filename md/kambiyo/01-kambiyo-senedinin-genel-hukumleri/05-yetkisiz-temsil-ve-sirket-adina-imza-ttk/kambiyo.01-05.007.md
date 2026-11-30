@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2025/1082 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1171097900)
+
 Davalı vekili cevap dilekçesinde özetle; müvekkilinin reklam anlaşması yaptığı şirketin ... Pazarlama ve Dış Tic.
 
 …
@@ -39,6 +41,8 @@ Somut olayda söz konusu e-postaları gönderen kişinin davalı şirket yetkili
 Davalı tarafın istinaf başvurusunun 6100 sayılı HMK'nın 353/1.b.1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2025/1036 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161941900)
 
 Bu davalarda, kural olarak, davacının iddiası çoğu kez tüm senet ilgililerine karşı öne sürülebilen mutlak def'ilere dayanmaktadır.Gerek doktrinde ve gerekse uygulamada “imzanın sahte olması”, “senet metninde sahtekarlık (tahrifat) yapılmış olması”, “borçlunun borçlanma ehliyetinin bulunmaması”, “senette zorunlu şekil koşullarının bulunmaması”,“imza sahibinin temsil yetkisinin bulunmaması”,“senedin zamanaşımına uğramış bulunması” vb. defiler senedin hükümsüzlüğüne yönelik olup, her hamile (iyiniyetli olsa dahi) karşı ileri sürülebilen mutlak def’i olarak kabul edilmektedir.Menfi tespit davasında kural olarak, hukuki ilişkinin varlığını ispat yükü davalı alacaklıdadır.Menfi tespit davasında borçlu borçlanma iradesinin bulunmadığını, borcun varlığını inkar ediyorsa bu durumlarda ispat yükü davalı durumunda olmasına karşın alacaklıya düşmektedir.6098 sayılı TBK'nın 547-548.maddesine göre, Ticari temsilci, işletme sahibinin, ticari işletmeyi yönetmek ve işletmeye ilişkin işlemlerde ticaret unvanı altında, ticari temsil yetkisi ile kendisini temsil etmek üzere, açıkça ya da örtülü olarak yetki verdiği kişidir.İşletme sahibi, ticari temsilcilik yetkisi verildiğini ticaret siciline tescil
 ettirmek zorundadır; ancak ticari işletme sahibinin ticari temsilcinin fiillerinden sorumluluğu, tescilin yapılmış olmasına bağlı değildir.Ticari temsilci, iyiniyetli üçüncü kişilere karşı, işletme sahibi adına kambiyo taahhüdünde bulunmaya ve onun adına işletmenin amacına giren her türlü işlemleri yapmaya yetkili sayılır. Temsil yetkisi, bir şubenin işleriyle sınırlandırılabileceği gibi, birden çok kişinin birlikte imza atmaları koşuluyla da sınırlandırılabilir. Bu durumda, diğerlerinin katılımı olmaksızın temsilcilerden birinin imza atmış olması, işletme sahibini bağlamaz. ... sayılı dosyasında, davalı tarafından davacı şirket aleyhine 28.04.2021 tarihinde kambiyo senetlerine mahsus haciz yoluyla takibe geçildiği, 447.000 USD Asıl Alacak , 6.674,38USD İşlemiş Faiz alacağı olmak üzere toplam 453.674,38 USD alacağın tahsili talep olunan takip dayanağı senedin ;

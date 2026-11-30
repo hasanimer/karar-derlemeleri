@@ -89,6 +89,8 @@ Satışı ve değerlendirilmesi yapılacak taşınmazların, ilgili kuruluşlar�
 
 ## Danıştay İDDK 2014/63 E., 2016/1023 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/247290100)
+
 …
 
 .... İdare Mahkemesi'nin ... günlü, E:..., K:.... sayılı ısrar kararının, temyizen incelenerek bozulması davalı idare tarafından istenilmektedir.

@@ -107,6 +107,8 @@ Temyiz isteminin reddi gerektiği savunulmuştur.
 
 ## Danıştay 6. D. 2022/9429 E., 2025/2238 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160855700)
+
 Denizli ili, Pamukkale ilçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmaz üzerinde ruhsata ve projesine aykırı yapı yapıldığının tespit edildiğinden bahisle, 3194 sayılı İmar Kanunu'nun 32. maddesi uyarınca işlem tesis edilmesine ve aynı Kanunun 42. maddesinin 2. fıkrasının (a) ve (ç) bentleri uyarınca toplam 268.405,37-TL idari para cezası verilmesine ilişkin ... tarih ve ... sayılı Pamukkale Belediye Encümeni kararının ve bu kararın dayanağı ... tarih ve ... sayılı yapı tatil tutanağının iptali istenilmiştir.
 
 …
@@ -130,6 +132,8 @@ Kararın; yapı tatil tutanağına ve 3194 sayılı İmar Kanunun 32. maddesi uy
 
 ## Danıştay 6. D. 2022/7825 E., 2025/2237 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160852400)
+
 Denizli ili, Pamukkale ilçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmaz üzerinde ruhsata ve projesine aykırı yapı yapıldığının tespit edildiğinden bahisle, 3194 sayılı İmar Kanunu'nun 32. maddesi uyarınca işlem tesis edilmesine ve aynı Kanunun 42. maddesinin 2. fıkrasının (a) ve (ç) bentleri uyarınca toplam 268.405,37-TL idari para cezası verilmesine ilişkin ... tarih ve ... sayılı Pamukkale Belediye Encümeni kararının ve bu kararın dayanağı ... tarih ve ... sayılı yapı tatil tutanağının iptali istenilmiştir.
 
 …
@@ -151,6 +155,8 @@ Bu durumda; idari dava dairesince dava konusu işlemde bir ay içinde aykırıl�
 Kararın; para cezasına ilişkin kısmının yukarıda belirtilen gerekçe ile ONANMASINA …
 
 ## Danıştay 6. D. 2022/9180 E., 2025/1645 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1149159300)
 
 Antalya ili, Alanya ilçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmaz üzerinde ruhsata ve projesine aykırı yapı yapıldığının tespit edildiğinden bahisle, 3194 sayılı İmar Kanunu'nun 32. maddesi uyarınca aykırılıkların ruhsata bağlanabilmesi için bir ay süre verilmesine, verilen süre içerisinde ruhsat ve eklerine uygun hale getirilmemesi halinde aykırılıkların yıktırılmasına ve aynı Kanunun 42. maddesinin 2. fıkrasının (a) ve (ç) bentleri uyarınca toplam 1.267.313,11-TL idari para cezası verilmesine ilişkin … tarih ve …. sayılı Alanya Belediye Encümeni kararının, bu kararın dayanağı 16/06/2021 tarihli yapı tatil tutanağının, … tarih ve …. sayılı tahakkuk fişinin ve anılan işlemlerin bildirilmesine dair 07/07/2021 tarihli tebliğ işleminin iptali istenilmiştir.
 

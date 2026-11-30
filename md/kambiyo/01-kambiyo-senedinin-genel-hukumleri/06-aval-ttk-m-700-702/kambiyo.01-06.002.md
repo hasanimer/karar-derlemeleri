@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 12. HD 2025/5173 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170125600)
+
 Takip dayanağı bononun düzenlenme tarihi itibari ile yürürlükte olup olayda uygulanması gereken 6102 sayılı Türk Ticaret Kanunu'nun 776/1-g maddesi gereğince, takip konusu belgenin kambiyo vasfını taşıması için …
 
 …
@@ -37,6 +39,8 @@ SONUÇ : Borçluların temyiz itirazlarının kabulü ile Kayseri Bölge Adliye 
 
 ## Yargıtay 12. HD 2025/1689 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127095200)
+
 TTK'nın 778. maddesinin göndermesi ile bonolar hakkında da uygulanması gereken aynı Kanunun 701. maddesi gereğince; keşideci imzası dışında bononun ön yüzüne konulan her imza aval şerhi sayılır. Aval için sadece imza yeterli olup, ayrıca ad ve soyadın yazılması gerekmez. Aval veren kimse, kimin için taahhüt altına girmiş ise tıpkı onun gibi sorumlu olur. Ancak atılan imzaların aval veren sıfatıyla sorumluluk doğurması için, senet metni içine dahil olması zorunludur. Senet metni dışına atılmış imzaların aval şerhi sayılmayacağının kabulü gerekir.
 
 Somut olayda, takibe konu bonunun incelenmesinde; borçlulardan ...'ın imzasının, bononun sol ön yüzünde bono metni dışında kalacak şekilde atılmış olduğu görülmektedir. Bu halde, yukarıdaki açıklamalar ışığı altında, senet metni dışına atılmış imzaların, düzenleyen lehine aval veren sıfatı ile atıldığının ve imza sahibinin de aval veren sıfatı ile sorumlu olduğunun kabulü mümkün değildir.
@@ -47,6 +51,8 @@ SONUÇ: Alacaklının temyiz isteminin kısmen kabulü ile; İstanbul Bölge Adl
 
 ## Yargıtay 12. HD 2025/832 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127086700)
+
 Her ne kadar Bölge Adliye Mahkemesinin gerekçeli kararında, takibin başlatılmasından bir gün sonra ek takip talebi sunularak, takip talebine uygun olacak şekilde tek bir ödeme emri düzenlenmesi nedeniyle takibe yeni bir borçlunun eklenmesi talebinin HMK’nın 124/4. maddesi gereğince kabul edilebilir olduğuna işaret edilerek şikayetin reddine hükmedilmiş ise de; takip konusu bonoları elinde bulunduran alacaklının, bonoların üzerinde avalist olarak yazılı olan borçluyu ilk takip talebinde göstermemesinin, alacaklının kusuruna dayanmayıp kabul edilebilir bir yanılgıdan kaynaklandığı ya da dürüstlük kuralına aykırı olmadığı söylenemez. Aksinin kabulü, takip hukukunun mantığına da aykırı düşecek olup, alacaklı tarafından, takipte taraf olarak gösterilmeyen avalist hakkında yeni bir takip başlatılarak, mevcut iki takibin birleştirilmesi yoluna gidilebileceği de tabiidir.
 
 …
@@ -54,6 +60,8 @@ Her ne kadar Bölge Adliye Mahkemesinin gerekçeli kararında, takibin başlatı
 Borçlunun temyiz itirazlarının kabulü ile İstanbul Bölge Adliye Mahkemesi 21. Hukuk Dairesinin 12.11.2024 tarih ve 2023/2367 E. - 2024/3060 K. sayılı kararının yukarıda yazılı nedenlerle, 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 373/2. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 11. HD 2025/770 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1133862100)
 
 Davacılar vekili dava dilekçesinde; müvekkili ... diğer davacı şirketin yetkilisi ve sahibi olduğunu, davalının ise şirketin müdürü, sigortalı çalışanı ve müvekkilinin ceza evinde kaldığı dönemde vasisi olduğunu, ceza evinden çıktıktan sonra mal alımı için dava dışı şirkete senet bırakıldığını, ödeme yapıldıktan sonra senedin aynen geri alındığını ve davalının uhdesinde saklandığını, senedin teminat amacıyla verildiğini, senet hamilinin davalı olmadığını, vade ve bedelin sonradan davalı tarafından doldurulduğunu, davalı ile aralarında ticari ilişki bulunmadığından senedin malen verilmesinin bir anlamı olmadığını, davalı tarafından aleyhine kambiyo senetlerine özgü haciz yoluyla icra takibi başlatıldığını belirterek takip dosyası dolayısıyla davalıya borçlu olmadığının tespitine ve davalı aleyhine kötü niyet tazminatına hükmedilmesine karar verilmesini talep etmiştir.
 
@@ -81,6 +89,8 @@ VI. SONUÇ: Yukarıda açıklanan nedenlerle davalının temyiz itirazlarının 
 
 ## Yargıtay 11. HD 2025/707 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131094100)
+
 Davacı vekili dava dilekçesinde; davalı tarafından müvekkil aleyhine 50.000,00 euro miktarlı bonoya dayalı olarak icra takibine girişildiğini, müvekkilin takip alacaklısına böyle bir borcu bulunmadığını, müvekkilinin davalı ve senedin lehtarı olan davalının babası müteveffa ... ile birlikte Hollanda ülkesinde bir takım gayri resmi işler yaptıklarını, müvekkilinin davalının babası ... ile birlikte bir bono arkasına akit yaptıklarını, bu akitten açıkça görüldüğü üzere icra takibine konu senedin şarta bağlı olarak tanzim edildiğini ve özellikle de bir zaman belirlendiğini, davalının babası ... tarafından söz konusu senedin uzun yıllar işleme alınmadığını ancak ... ’nin (24.11.2020) vefatından 3 ay sonra takibe konu senedin davalı tarafından babasının cirosunu taklit edilmek suretiyle ve senedin vade kısmı sonradan 30.10.2018 tarihi olarak doldurularak işleme konulduğunu, senedin zamanaşımına uğradığını, söz konusu para borcu bir an kabul edilse dahi, o dönemde müvekkilinin üzerinde yakalanan ve yargılaması yapılan suç niteliğinde devlet tarafından müsaderesi gereken paranın eksik borç niteliği taşıdığını ileri sürerek müvekkilinin davalıya borcu olmadığının tespitine, haksız ve
 kötüniyetli takibin iptaline, takip nedeniyle davalının kötüniyet tazminatına mahkum edilmesine karar verilmesini talep etmiştir.
 
@@ -104,6 +114,8 @@ VI. SONUÇ: Yukarda açıklanan nedenlerle, davalı vekilinin temyiz itirazları
 
 ## Yargıtay 12. HD 2024/10569 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108951400)
+
 Hal böyle olunca Bölge Adliye Mahkemesinin " takibe konu bononun dava dışı borçlu Öz ... Ltd. Şti. tarafından düzenlendiği, davacı borçlu ...’ın anılan bonoyu aval veren sıfatı ile imzaladığı ve imzasına yönelik bir itirazının bulunmadığı, takibin dava dışı borçlu şirket ile birlikte davacı borçlu avalist aleyhine başlatıldığı, buna göre, lehine aval verilen keşideci borçlu şirketin imzası sahte olsa bile aval veren davacı borçlunun bonodan ... sorumluluğu imzaların istiklali ilkesi gereğince devam edeceği" şeklindeki gerekçesi, iş bu temyiz incelemesi yapılan somut olaya uygun düşmediği nedenle doğru bulunmamıştır.
 
 …
@@ -111,6 +123,8 @@ Hal böyle olunca Bölge Adliye Mahkemesinin " takibe konu bononun dava dışı 
 Borçlunun temyiz itirazlarının reddi ile sonucu doğru Bölge Adliye Mahkemesi kararının yazılı nedenlerle 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 370. maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/9303 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1124488700)
 
 Davacı vekili dava dilekçesinde; takibe konu bononun, müvekkili ile dava dışı ...'nın dava dışı şirkette ortak oldukları dönemde ...'nın şirkete verdiği borç karşılığı teminat olarak tanzim edildiğini, şirket kaşesinin müvekkili ve diğer yetkili tarafından imzalandığını, bononun bilahare ... tarafından davalıya ciro edildiğini, davalının, müvekkili, lehtar ve şirket aleyhine takip başlattığını, haciz işlemleri sırasında müvekkiline dayatılan hisse devri protokolü ile müvekkilinin bila bedel hisselerini dava dışı ...'ya devretmesi karşılığı takipten vazgeçilmişse de, aynı bonoya dayanılarak muvazaalı olarak bu sefer sadece müvekkili aleyhine takip başlatıldığını, müvekkilinin şirket kaşesi üzerinde şirket temsilcisi olarak tek imzası dışında başkaca imzasının, dolayısıyla aval durumunun olmadığını, borcun şirkete ait olduğunu, kefalete dair imzasın kaydın bonoya sonradan yazıldığını, dava dışı ... tarafından, davalıya yapılan cironun gerçek bir borca yönelik olup olmadığının araştırılması gerektiğini, icra dosyalarındaki sürecin muvazaa iddialarını ortaya koyduğunu, davalının bahsettiği 15.05.2018 tarihli sözleşmedeki imzanın müvekkiline ait olmadığını, kaldı ki müvekkilinin kefil
 olarak göründüğü sözleşmenin, kefalete ilişkin 6098 sayılı Türk Borçlar Kanunu hükümlerine aykırı olduğunu ileri sürerek, müvekkilinin Balıkesir İcra Müdürlüğünün 2020/318 sayılı dosyasındaki takipten dolayı borçlu olmadığının tespiti ile kötü niyet tazminatına karar verilmesini talep etmiştir.
@@ -138,6 +152,8 @@ Menfi tespit davasının konusunun, para alacağına ilişkin olması nedeniyle 
 
 ## Yargıtay 11. HD 2024/8974 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1105816600)
+
 Davacı vekili asıl dava dilekçesinde; taraflar arasındaki ticari ilişki sebebiyle davacının davalıdan fatura alacağı bulunduğunu, faturalarda vadenin 120 gün olarak yazılı olmasına rağmen ödeme yapılmadığını, buna göre faiz hesabı yapılarak davalı hakkında başlatılan icra takibine davalının haksız olarak itiraz ettiğini ileri sürerek itirazın iptaline, takibin devamına ve davalı aleyhine icra inkâr tazminatına karar verilmesini talep etmiştir.
 
 …
@@ -156,6 +172,8 @@ VI.SONUÇ: Yukarıda açıklanan nedenlerle, asıl davada davalı vekili ve birl
 
 ## Yargıtay 11. HD 2024/8746 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112721800)
+
 Davalı vekili cevap dilekçesinde; dava dışı ... Karabükspor Kulübü Derneği ile müvekkili şirket arasında aktedilen faktoring sözleşmelerine istinaden adı geçen spor kulübünün Türkiye Futbol Federasyonu (TFF) da dahil olmak üzere doğmuş ve doğacak alacakları karşılığında spor kulübüne muhtelif tarihlerde finansman sağlandığını, adı geçen spor kulübünün içinde bulunduğu sportif ve mali koşullar nedeniyle finansmana konu edilen alacaklarının tahakkuk ve tahsili imkanının büyük ölçüde ortadan kalktığını ve bu durum beraberinde müvekkili şirketin alacağının tahsili imkanının da tehlikeye düştüğünü, bunun üzerine Beşiktaş 19.
 
 …
@@ -171,6 +189,8 @@ VI. SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacının te
 
 ## Yargıtay 11. HD 2024/6301 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1078053400)
+
 Davalı vekili cevap dilekçesinde; kefaletin, borçlu şirketin ortağı olup olmamakla ilgili bir husus olmayıp şirket hissesinin devredilmiş olmasının kefaleti sonlandıran bir sebep olarak kabul edilmeyeceğini, davacı taraf müvekkili banka ile akdettiği sözleşme ile bu haklarından peşinen feragat etmiş olduğundan kefaletten tek taraflı bir irade beyanıyla vazgeçmesinin mümkün olmadığını, Yargıtayın konuya ilişkin içtihatlarının da aynı yönde olduğunu, keşide edilen ihtara rağmen borcun ödenmediğini, davacı tarafın iddialarının aksine icra takibine konu bononun tüm unsurları taşıyan geçerli bir kambiyo senedi niteliğinde olduğunu ve icra takibinin de davacının itirazı olmadan kesinleştiğini belirterek davanın reddini savunmuştur.
 
 …
@@ -182,6 +202,8 @@ Yargıtay Hukuk Genel Kurulunun 01.03.2023 tarihli ve 2022/11-221 E. 2023/134 K.
 Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2024/4451 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1061024700)
 
 Davacı vekili dava dilekçesinde; davalı ile müvekkili şirket arasında ticari ilişki bulunduğunu, buna istinaden mal alış verişinde bulunduklarını, müvekkilinin ön alım amacı ile davalı yana senetler verdiğini, ön alım niyeti ile verilen senetlerin davalı yanca 30.09.2011 tarihinde İstanbul 31.
 
@@ -198,6 +220,8 @@ Davalı vekili cevap dilekçesinde; davacı ile müvekkili arasındaki ticari il
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/1734 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1021563900)
 
 Davacı vekili dava dilekçesinde, müvekkilinin davalı hakkında ... 4. İcra Müdürlüğünün 2017/11260 sayılı dosyasında ilamsız icra takibi başlattığını, aynı icra müdürlüğünün 2017/3056 sayılı dosyasında icra baskısıyla alacaklı vekiline 128.000,00 TL ödeme yapıldığını, davalının takibe itirazının haksız olduğunu ileri sürerek itirazın iptali ile icra inkâr tazminatına karar verilmesini talep etmiştir.
 

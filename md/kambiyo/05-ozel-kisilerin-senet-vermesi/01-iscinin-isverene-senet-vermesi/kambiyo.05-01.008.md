@@ -31,6 +31,8 @@ Bu nedenle HMK nun 114/1-c maddesi ve HMK nun 115/2. maddesi gereğince dava şa
 
 ## Ankara BAM 27. HD 2023/1083 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/960573100)
+
 Davalı vekili; davalılarca aynı konuda, aynı hukuki sebep ile aynı iddia ve olgulara dayalı olarak daha önce de menfi tespit davası açıldığını, açılan davada Ankara 4.
 
 …
@@ -40,6 +42,8 @@ Asliye Ticaret Mahkemesinin derecatan geçerek kesinleşen dava dosyasındaki ta
 Davacının iş bedeline yönelik alacak talebine ilişkin yapılan değerlendirmede ise; davaya konu 02/03/2009 tarihli sözleşmenin iş sahibinin ... olup yüklenicisinin ... olduğu, yine ilk açılan davada davalı ... tarafından 23/03/2011 tarihli celsede yemin beyanında bulunulmuş olup davalı tarafından senetlerin ödünç sözleşmesi karşılığında alındığı, 02/03/2009 tarihli sözleşmenin teminatı olmadığı, şirket hissedarı da olmadığı şeklinde yemin edildiği, ilk dava yönünden taraflar arasında sözleşme ilişkisi olmadığına yönelik yapılan tespitin eldeki dava bakımından da kesin delil teşkil ettiği, bu nedenle taraflar arasındaki sözleşme ilişkisinin ispatlanamadığı gerekçesiyle; iş bedeli alacağı yönünden de davanın reddine karar verilmiştir.
 
 ## Ankara BAM 27. HD 2023/880 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/929757200)
 
 Davalı vekili cevap dilekçelerinde, açılan davanın haksız ve hukuka aykırı olduğunu, öncelikle Ankara 15.
 
@@ -52,6 +56,8 @@ Dairemizin bu kararından sonra yapılan yargılama sonucunda Mahkemece, dosya i
 Davalı vekilinin istinaf başvurusunun HMK 353/1-b.1 madde gereğince ESASTAN REDDİNE …
 
 ## Bursa BAM 4. HD 2023/656 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/879562400)
 
 Davacı vekili dava dilekçesinde; Gemlik İcra Dairesi 2020/333 E. Sayılı dosya kapsamında müvekkil aleyhine başlatılan icra takibine ilişkin örnek no:7 ödeme emri taraflarına 19.03.2020 tarihinde tebliğ edildiğini, Ödeme emrine karşı süresi içerisinde itiraz edilmiş olup ayrıca icra takibine karşı Gemlik İcra Hukuk Mahkemesi'nde borca itiraz davası açıldığını , Gemlik İcra Hukuk Mahkemesi'nde açılan 2020/39 E.
 
@@ -74,6 +80,8 @@ Davalı ...'ün İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun E
 
 ## Ankara BAM 22. HD 2022/1993 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/850541500)
+
 Mahkemece; karşı tarafın borçlu/lar olduğu, para borcunun rehinle temin edilmediği ve vadesinin geçmesine rağmen ödenmediği, bu hali ile İİK'nin 257. maddesindeki şartların oluştuğu gerekçesiyle İİK'nin 258/2. maddesi uyarınca tarafların dinlenmesine gerek olmaksızın ihtiyati haciz talebinin kabulüne karar verilmiştir.
 
 …
@@ -81,6 +89,8 @@ Mahkemece; karşı tarafın borçlu/lar olduğu, para borcunun rehinle temin edi
 Uyuşmazlığa konu edilen senetlerin işçi işveren ilişkisi nedeniyle düzenlendiği davacı yanca iddia edilmektedir. Bu durumda uyuşmazlığın İş Hukuku kurallarına göre çözümlenmesi gerektiği ve talebin İş Mahkemesinin görevine girdiği gözetilmeksizin yazılı olduğu şekilde itirazın reddine karar verilmesi doğru değildir.
 
 ## Kayseri BAM 6. HD 2022/1561 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/781433200)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ:İlk derece mahkemesi tarafından yapılan yargılama sonucunda; "......Somut olayda tanık beyanlarının değerlendirilmesine, davalı tanıkları uyumlu bir şekilde davacının evine davalı ... 'un inşaat malzemesi götürdüklerini beyan ettikleri anlaşılmıştır. Davacı tanıklarından ... 'nın çekin yasal hamil iddiası bulunduğundan beyan esas alınmamış ve diğer tanık beyanında ise davacının evine yapılabilecek ek işlerden kaynaklı haberi olamayacağı düşünüldüğünden davacı davasını ispatlayamadığından davanın reddine karar verilmiştir.
 
@@ -115,6 +125,8 @@ Hal böyle olunca, davacı işçi .... in davalı iş veren şirketin zararları
 
 ## İstanbul BAM 44. HD 2022/1396 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/814127600)
+
 Somut olayda, davalı tarafından davacı aleyhine İstanbul ...İcra Dairesi'nin ... takip sayılı dosyası ile 24.000 TL ve 30.000 TL bedelli iki adet bono sebebi ile toplan 54.000 TL alacak için kambiyo senetlerine mahsus haciz yolu ile takibe giriştiği, takip konusu bonolarda davacı yanın keşideci, davalının ise lehtar olduğu, bonolarda malen kaydının bulunduğu, 24.000 TL bedelli bononun 07.08.2020 vade tarihli , 30.000 TL bedelli bononun ise 14.08.2020 vade tarihli olduğu görülmüştür. ... Davacının iddiası, alacağı ev için kendisine kredi verilmemesi sebebi ile o dönem patronu olan davalının kredi kullanarak söz konusu evi kendi adına aldığı, davacının kredi taksitlerinin bir kısmını davalı yanda yaptığı çalışmalar ile maaşından ödendiği bakiye kısımların ise davalı tarafından borç olarak ödendiği, davalının iş yerini kapatması sebebi ile davacının davalıya ait iş yerinden ayrıldığı, davacının işçilik alacaklarının ödenmesini talep etmesi üzerine davalının banka kredilerinden doğan borcu sebebi ile davacıdan dava konusu senetleri aldığı, davacının borcuna karşılık elden ödemeler yaptığı ve ...
 Bankası'ndan almış olduğu kredi ile davalıya olan bakiye borcunu kapatarak evin tapusunu üzerine aldığını, ancak davalının senetleri iade etmediği, davalı ise yatırım amaçlı olarak aldığı evi davacı yana kiraladığı işlerinin kötüye gitmesi sebebi ile evi ve dükkanı satılığa çıkardığı, davacı ile evin işçilik alacaklarına mahsuben ve bakiye bedel ödenmesi karşılığında satışı konusunda anlaştıkları davacı tarafından senetlerin bu amaçla verildiği, bedel olarak anlaşılan 300.000 TL'nin davacı tarafından 135.000 TL'sinin banka kredisi, 91.000 TL'sinin işçilik alacaklarına mahsuben ,20.000 TL'sinin banka kanalı ile ödendiği bakiye kısım olan 54.000 TL için dava konusu senetlerin verildiğini savunmuştur. Kural olarak menfi tespit davalarında ispat yükü davalı olan alacaklıdadır. Ancak davacı tarafından bonodaki keşideci imzası inkar edilmemiştir. Bonoya karşı ileri sürülen iddiaların yazılı delille kanıtlanması gerekir.
 
@@ -123,6 +135,8 @@ Bankası'ndan almış olduğu kredi ile davalıya olan bakiye borcunu kapatarak 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Usûl ve yasaya uygun İstanbul 11. Asliye Ticaret Mahkemesi'nin 27/04/2021 tarih ve 2020/445 E., 2021/318 K. sayılı kararına karşı davacı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Sakarya BAM 5. HD 2022/1292 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/810154000)
 
 Davalı - birleşen davacı vekili cevap dilekçesinde özetle; vekil eden şirketin 02.01.2018 tarihli ... Makina A.Ş.’ye ait TOSB TAYSAD Organize Sanayi Bölgesi fabrika binası ve ofis binası sözleşmesi ile yapım işini üstlendiğini, projenin tamamlanması ve fabrika ve ofis binalarının camlarının takılması sonrasında davacı ile vekil eden şirketin; ... Makina A.Ş.’ye ait TOSB TAYSAD Organize Sanayi Bölgesi fabrika binası ve ofis binasında yer alan camların temizlenmesi konusunda anlaşma yaptıklarını, sözleşme gereğince bahse konu fabrika ve ofis katlarının bulunduğu binadaki camların davacı şirket tarafından temizlendiğini, camların temizlenmesi ve binaların asıl işveren ... Makina A.Ş.’ye teslim edilmesinden sonra, asıl işveren ... Makina yetkilileri tarafından yapılan inceleme sonrasında binaların camlarında derin çizikler olduğu yönündeki ayıp ihbarı yapıldığını, vekil eden şirket tarafından ayıp ihbarından sonra binanın alt katındaki camlar hakkında Gebze 1.
 
@@ -135,6 +149,8 @@ Davalı - birleşen davacı vekili cevap dilekçesinde özetle; vekil eden şirk
 Hizmet temini sözleşmelerinde hizmet veren taraf işçi veya hükmü şahıs olabilir. Her işveren gibi kamu kuruluşları da işyerlerinde görülen kimi işleri veya işyerinin bir bölümünü başka işverenlere devredebilirler. Ancak böyle bir devir durumunda işçi çalıştıran işverenin emir ve talimat verme hakkı tamamen kendisine ait olmalıdır. Bu durumda hizmet alım sözleşmesinden bahsedilebilir. Gerçekten, hizmet alım sözleşmelerinde işçilerin işe alınması, çalışma şartları ve biçimi, işçi sayısı gibi işverenin yönetim hakkına giren konularda, sözleşmenin bir tarafının diğer tarafın hak ve yetkilerini sınırladığı görülmektedir.
 
 ## Ankara BAM 27. HD 2022/870 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/811446400)
 
 Ankara 7.
 Asliye Ticaret Mahkemesi'nce yapılan inceleme sonucunda; somut olayda; davacı işçiler tarafından keşide edilerek, davalı şirkete verilen bononun, davalı tarafından icra takibine konu edildiği ve davacıların borçlu olmadığından bahisle menfi tespit istemli işbu davanın açıldığı, ticaret mahkemesinin görev alanının, TTK’nın. 4. ve 5. maddelerinde ayrıntılı şekilde düzenlendiği, her iki tarafı tacir ve ticari işletme ile ilgili olan uyuşmazlıklar ve kanunda özel olarak sayılan konular ve sözleşmelerden kaynaklanan uyuşmazlıklarda ticaret mahkemelerinin görevli ve yetkili olduğu, davacıların tacir olmadığı, davacı...in 15/08/2017, davacı ...'in 06/09/2017 tarihinde davalı şirkette SGK girişlerinin yapıldığı, davalı şirketin işçisi olarak çalışmaya başladıkları, davacıların 4 gün işe gelmediğinden bahisle davalı şirket tarafından davacıların 16/01/2020-17/01/2020- 18/01/2020 ve 20/01/2020 tarihlerinde amirlerden/işverenden yazılı veya sözlü izin almaksızın ve haklı bir neden bildirmeksizin mesaiye gelmedikleri ve bu hususta mazeret bildirmedikleri belirtilerek, 4857 sayılı İş Yasası'nın 25/2 ve 109. maddeleri gereği savunma yapmaları için davacılara ihtarname keşide edildiği, her ne
@@ -162,6 +178,8 @@ Kayseri 1. Asliye Ticaret Mahkemesi'nin 2018/485 Esas 2019/436 Karar sayılı 07
 
 ## Adana BAM 9. HD 2022/205 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/733622400)
+
 Dava; bonodan kaynaklanan menfi tespit istemine ilişkindir.
 
 Davacılar vekili dava dilekçesinde, davacılar hakkında Adana 13. İcra Müdürlüğü'nün 2019/... Esas Sayılı dosyası ile icra takibi başlatıldığını, takibe konu bononun teminat senedi olarak verildiğini belirterek davacıların borçlu olmadığının tespitine karar verilmesini talep etmiştir.
@@ -174,6 +192,8 @@ Somut olayda, davanın konusunun davalı tarafça icra takibine konu edilen 15.0
 
 ## İstanbul BAM 44. HD 2022/155 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/722468200)
+
 Ticaret Limited Şirketi'nden hırsızlık iddiası ile işten çıkarıldığı sırada, tarafından açılacak herhangi bir işçilik alacağı davasında kendisini garantiye almak için davalı tarafça depoya kilitlenmek suretiyle bono ve içeriğini bilmediği bir kısım evraklara imza attırıldığından, hırsızlık olayı ile ilgisi olmadığından, imzalatılan bono dayanak gösterilerek başlatılan İstanbul ... İcra Müdürlüğü'nün ...E sayılı takip dosyasından dolayı davalı tarafa borçlu olmadığının tespitine ilişkindir. Mahkemece, davanın, davalı işveren tarafından işçi alacaklarına ilişkin almış olduğu teminat senedinden borçlu olmadığının tespitine ilişkin olduğu, senedin teminat senedi olduğu iddiası işçi ile işveren veya işveren vekilleri arasında, iş ilişkisi nedeniyle doğan bir uyuşmazlık olduğu, uyuşmazlığın çözümünde iş mahkemeleri görevli olacağından davanın görev şartı yokluğu nedeni ile usulden reddine karar verilmiş olup karar yukarıdaki sebeplerle istinaf edilmiştir. İş Mahkemelerinin görev alanını belirleyen 5521 Sayılı İş Mahkemeleri Yasası'nın 1. maddesinde;
 " İş Kanunu'na göre işçi sayılan kimselerle ( o kanunu değiştiren 2. maddenin Ç, D ve E fıkralarında istisna edilen işlerde çalışanlar hariç) işveren veya işveren vekilleri arasında iş aktinden veya İş Kanunu'na dayanan her türlü hak iddialarından doğan hukuk uyuşmazlıklarının çözülmesi ile görevli olarak lüzum görülen yerlerde iş mahkemeleri kurulur." düzenlemesi mevcuttur. Yasal düzenleme uyarınca bir davanın iş mahkemesinde görülebilmesi için, davanın iş akdinden veya iş kanunundan doğması, taraflarının işçi ve işveren veya işveren vekili olması gerekir. Yargıtay 7 HD'nin 30/04/2015 tarihli 2015/4788-7757 esas ve karar sayılı kararında da belirtildiği üzere; tüzel kişiler, soyut birer varlık olduklarından iradesini oluşturacak ve oluşan iradeyi açıklayacak organları vardır. Limited şirketin icra işlerini yapmak ve ortaklığı temsil etmek üzere ortaklığa müdür veya müdürler atanabilir. Limited ortaklık sözleşmesinde ortaklığın idare ve temsili ayrıntılı biçimde gösterilebilir. Sözleşmede aksi kararlaştırılmış olmadıkça, ortaklar hep birlikte müdür sıfatıya ortaklık işlerini idare ve temsile yetkilidir.
 
@@ -185,6 +205,8 @@ Başsavcılığı'nın 2020/141597 soruşturma numaralı kovuşturmaya yer olmad
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Usûl ve yasaya uygun İstanbul 14. Asliye Ticaret Mahkemesi'nin 15/09/2021 tarih ve 2021/563 E. 2021/748 K. sayılı kararına karşı Davalı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İzmir BAM 20. HD 2022/135 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/726605700)
 
 Davacı/ihtiyati tedbir isteyen vekili dava ve talep dilekçesinde özetle; dava dışı ...'a teminat maksatlı boş olarak verilen ancak sonradan 10.12.2018 tanzim ve 10.12.2019 vade tarihli, 50.000,00 Euro ya da Eauru birimli olarak doldurulan senedin para birimi anlaşılamadığından öncelikle şekil şartı yokluğundan iptaline, para birimi netleştiği takdirde her ne olursa olsun boş olarak verilen senedin teminat senedi olduğunun ve karşılıksız olduğunun, bu senetten dolayı davalıya müvekkilin borcu bulunmadığının tespitine, senedin iptaline ve ayrıca cebri icra takibi tehdidi altında bulundukları bu senedin icra takibine konu yapılmaması için ihtiyati tedbir kararı verilmesini talep etmiştir.
 
@@ -217,6 +239,8 @@ Davacı aval veren ile davalı şirket arasında işçi-işveren ilişkisi bulun
 Davacının istinaf talebinin KABULÜ ile; Konya Asliye ... Ticaret Mahkemesi'nin 02/05/2019 tarih ... Esas ... Karar sayılı KARARININ KALDIRILMASINA …
 
 ## İstanbul BAM 37. HD 2021/2151 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/710591700)
 
 K A R A R Dava, menfi tespit talebine ilişkindir. İstanbul 11. İş Mahkemesince, tarafların arasında işçi işveren ilişkisinin bulunmadığı, davanın bonoya dayalı menfi tespit talebine ilişkin olduğu, görevli mahkemenin asliye ticaret mahkemesi olduğu gerekçesiyle görevsizlik kararı vermiştir. İstanbul 16. Asliye Ticaret Mahkemesin, uyuşmazlığın işçi işveren ilişkisinden kaynaklandığı gerekçesiyle görevsizlik yönünde hüküm kurulmuştur. 4857 sayılı İş Kanununun 1/2. maddesinde “Bu Kanun, 4. maddedeki istisnalar dışında kalan bütün işyerlerine, bu işyerlerinin işverenleri ile işveren vekillerine ve işçilerine faaliyet konularına bakılmaksızın uygulanır.” hükmüne yer verilmiştir. İş Mahkemeleri, 7036 sayılı Kanun ile kurulmuş olan istisnai nitelikte özel mahkemelerdir. 5510 sayılı Kanunun 101. maddesi bu kanunun uygulanmasından doğan uyuşmazlıkların iş mahkemelerinde görüleceğini hükme bağlamıştır. Buna göre bir davanın iş mahkemesinde görülebilmesi için taraflar arasında işçi ve işveren ilişkisinin bulunması ve uyuşmazlığın bu ilişkiden kaynaklanması gerekmektedir. Somut uyuşmazlıkta, davacı müvekkilinin davalı ...’ın yetkilisi olduğu ...
 A.Ş’de 01.06.2015 - 04.01.2016 tarihleri arasında satış danışmanı olarak çalıştığını, işe başlamadan önce işveren tarafından işe giriş şartı olarak müvekkiline teminat olarak boş bonoya imza attırıldığını, müvekkilinin iş akdi feshedilmesine rağmen bononun iade edilmediğini, 07.01.2016 tanzim tarihli boş bononun üzeri davalı tarafından doldurularak müvekkili aleyhine İstanbul ... İcra Müdürlüğü'nün ... Esas sayılı dosyası ile icra takibi başlatıldığını, müvekkilinin işyerinde işçi olduğunu ve müvekkilinden alınan boş bonodan dolayı müvekkilinin borçlu olmadığının tespiti ile İstanbul ... İcra Müdürlüğü'nün ... Esas sayılı dosyasından yapılan takibin iptaline karar verilmesini talep etmiştir. Dosya kapsamına göre, davacının 01/06/2015 tarihli işe giriş bildirgesi ile ... sicil numaralı dava dışı ... A.Ş’de işe girişinin bildirildiği ve prim tahakkuklarının yapıldığı, 04/01/2016 tarihi itibariyle işten ayrılışının bildirildiği, davalının yetkilisi olduğu işyerinin 506 sayılı Kanun kapsamında olduğu, taraflar arasında işçi işveren ilişkisi bulunduğu anlaşıldığından davanın iş mahkemesinde görülmesi gerekmektedir.

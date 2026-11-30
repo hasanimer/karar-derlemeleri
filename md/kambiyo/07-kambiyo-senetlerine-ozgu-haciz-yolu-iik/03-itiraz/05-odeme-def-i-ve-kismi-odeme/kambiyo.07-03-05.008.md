@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 23. HD 2024/604 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1016087300)
+
 Davacı, davalının ...'dan satın aldığı beyaz eşya vs ev eşyalarının satış bedeline karşılık düzenlediği senetlere kendisinin kefil olduğunu, davalının senet borçlarını ödememesi üzerine alacaklı tarafından keşideci ve kefil hakkında başlatılan Konya 13. İcra Müdürlüğünün 2013/9305 sayılı icra takibi nedeniyle dosya borcunu ödemek zorunda kaldığını, ödediği bedelin davalıdan tahsili için başlattığı Datça İcra Müdürlüğünün 2020/28 sayılı icra takibine davalının itiraz ettiğini ileri sürerek davalının vaki itirazının iptaline karar verilmesini talep ve dava etmiştir.
 
 …
@@ -33,6 +35,8 @@ Somut olayda; dava, davacının kefil, davalının keşidecisi bulunduğu bono b
 Her ne kadar davacı kendi defter kayıtlarına göre davalıdan 65.127,51 TL tutarında alacaklı olarak gözükmekteyse de, tahsilat makbuzlarının ve bononun davacı defterlerinde kayıtlı olmadığı, anılan gerekçelerle bono ve tahsilat makbuzlarındaki bedellerin davacı alacağından mahsup edilmesinin gerektiği, bono ve tahsilat makbuzlarına ilişkin ödemeler toplamının 65.380,00 TL olduğu, bu tutarın davacı alacağından mahsubu neticesinde davacının bakiye alacağının kalmadığının sabit olduğu sonucuna varıldığından..." gerekçesiyle davanın reddine karar verilmiştir.
 
 ## İstanbul BAM 16. HD 2024/455 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1010762500)
 
 İNCELEME Dava konusu ... numaralı , 08.08.2017 Tarihli çekte; keşideci “... Tic. Ltd. Şti.”, lehtar davalı ...'tır. Davacı ... Ticaret Limited Şirketi, İstanbul Ticaret Sicili Müdürlüğü'nde ... sicil numarasıyla kayıtlı olup davacı şirketin sermayesi 100.000 TL olan sermayesinin; 99.975 TL'lik kısmı ...'a, 25. TL'lik kısmı davalı ...'a aittir. Davacı şirketin kuruluş ana sözleşmesinin 8 inci maddesine göre; ilk on yıl için şirket ortaklarından ... şirket müdürü olarak seçilmiş, 9. maddesine göre de; kendisine münferiden temsil ve ilzam yetkisi verilmiştir. Mahkemece mali bilirkişiden kök ve ek rapor alınmış daha sonra heyete hukukçu bilirkişi de eklenerek 2.ek rapor alınmıştır. -Son heyette ..., Adli Tıp Öğretim Üyesi ...ile Öğretim üyesi Prof Dr ... müşterek rapor sunmuştur.
 Kök rapordaki mali tespitler ve 2.ek rapordaki son tespitlere göre; mali bilirkişnin önceki görüşünde değişiklik olmadığı (Davacı şirketin sermayesi 100.000.- TL. sı iken, elde ettiği kârlar ile öz kaynakları her yıl sürekli olarak artmış ve 2017 senesinde 12.091.187,53 TL'ye kadar yükseldiği, şirketin varlıkları, her zaman borçlarını karşılamaya rahatça yetecek düzeyde olmuş, son iki yılda borçların, varlıkların yaklaşık yarısı kadar olduğu, Öz kaynaklarının, sermayenin 121 katı olduğu, bu yönden bakılacak olursa davacı şirketin, davalıdan borç alması için bir ihtiyacı bulunmadığı, dava konusu çekin de kaydı olmadığı, ancak, 2012 senesinden itibaren davacı şirket ile davalı arasında bir cari hesap oluştuğu, bu cari hesap kayıtlarına göre; davacı, davalı şirkete paralar vermiş, paralar almış, şirket için ödemeler yaptığı, Sene sonunda oluşan bakiye, şirket yöneticisi ...'ın hesabına aktarıldığı, söz konusu kayıtlara göre 2016 senesi sonu itibarıyla davalının, davacı şirketten olan alacağının 1.424.293,53 TL olduğu, tediye makbuzu ile borcun kapandığı,) Tediye makbuzu başlıklı belgedeki imzanın davalı imzaları ile benzerlik gösterdiği, Açığa atılan imzanın anlaşmaya aykırı
@@ -66,6 +70,8 @@ Taraflar vekilinin istinaf taleplerinin KABULÜ ile; Konya .. Asliye Ticaret Mah
 
 ## İstanbul BAM 12. HD 2024/336 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1007234300)
+
 GEREKÇE: Dava,icra takibine konu çek nedeniyle borçlu olmadığının tespiti talebine ilişkindir.Davacı tarafça düzenlenen dava konusu 30.11.2017 keşide tarihli 100.000-TL' bedelli çekin davalı ...- ... tarafından verilen 1.8.2013 tarihli tahsilat makbuzu ile davacıdan teslim alındığı, çekin keşide tarihi 30.11.2014 iken üstü paraflanıp çizilerek 2017 tarihi olarak düzeltildiği, davacının aynı tahsilat makbuzuyla ,İstanbul 3. ATM nin 2017/611 esas sayılı dosyasında ... tarafından icra takibine konu edilen 30.10.2016 tarihli çek için menfi tesbit davası açıldığı anlaşılmaktadır.Elde ki dava ile İstanbul 3 ATM nin 2017/611 esas sayılı dosya aynı hukuki ilişki nedeniyle aynı tarihli tahsilat makbuzuyla davalı ...'e verilen çek nedeniyle açılan menfi tesbit davaları birbiri ile bağlantılıdır.
 HMK nın 166/2 .madde kapsamında farklı yargı çevresinde açılan davada ; davalılar tarafından ilk açılan dava ile birleştirme talep edilmemiştir.İlk derece mahkemesince eldeki davadan daha önceki tarihde açıldığı anlaşılan İstanbul 3 ATM nin 2017/611 esas sayılı dava dosyasında verilecek karar bu davanın neticesini etkiler durumdadır.Anılan davanın neticelenmesinin beklenilmesi gerekirken bağlantı gözetilmeden karara bağlanması doğru bulunmamıştır. Aynı hukuki nedene dayalı açılan davalar da birbiri ile çelişkili kararların çıkması hukuki güvenlik ilkesini ihlal edeceğinden karara yönelik esasa ilişkin istinaf sebebleri incelenmeden kararın kaldırılması gerekmektedir.Nitekim eldeki dava da davanın reddine karar verilmiş iken ,İstanbul 3 ATM nin 2017/611 esas sayılı dava dosyasında davanın kısmen kabulüne karar verildiği,halen istinaf aşamasında olduğu ,ilgili dosyanın incelenmesinden anlaşılmıştır.
 İstinaf sebebi olarak ileri sürülmese de ;aynı ticari ilişki nedeniyle verildiği ileri sürülen her iki çek hakkında açılan davalar da çelişik kararlar çıkmaması için ilk açılan davanın neticesinin beklenilmesi gerekmektedir.Bu husus; kamu düzeni ile ilgili görüldüğünden daha evvelki tarihde açılan İstanbul 3 ATM nin 2017/611 esas sayılı dava dosyasının neticesinin beklenilmesi gerektiği sonucuna varılmakla davacı vekilinin istinaf başvurusunun kabulü ile kararın kaldırılmasına,dava yeniden görülmek üzere dava dosyasının kararı veren mahkemeye gönderilmesine karar verilmiştir.
@@ -73,6 +79,8 @@ HMK nın 166/2 .madde kapsamında farklı yargı çevresinde açılan davada ; d
 HÜKÜM:Yukarıda açıklanan nedenlerle:Davacı vekilinin istinaf başvurusunun kabulüne; Bakırköy 5. Asliye Ticaret Mahkemesi'nin 02/02/2021 Tarih, 2018/649 Esas - 2021/76 Karar sayılı kararının HMK 353(1)a-6 gereği KALDIRILMASINA; "Davanın yeniden görülmek üzere dosyanın kararı veren mahkemeye gönderilmesine" Yatırılan 59 …
 
 ## Ankara BAM 35. HD 2024/328 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1010623500)
 
 Davacı vekili dava dilekçesinde; 06/01/2014 tarihinde davalı sigorta şirketine trafik sigorta poliçesiyle sigortalı ... plakalı aracın yapmış olduğu tek taraflı trafik kazasında araçta yolcu olarak bulunan davacının yaralandığını, sigorta şirketi tarafından %13 maluliyete göre 31/10/2019 tarihinde yapılan 47.249,28 TL ödemenin yetersiz olduğunu, ibranamede fazlaya ilişkin haklarını saklı tuttuklarını, maluliyetinin daha fazla olduğunu belirtilerek, belirsiz alacak olarak şimdilik 1.500 TL maddi tazminatın (açıklama dilekçesi ile sürekli işgöremezlik nedeniyle iş gücü-efor kaybı için 700 TL, kazanç kaybı için 700 TL ve ekonomik geleceğin sarsılmasından kaynaklanan zarar için 100 TL) kaza tarihinden itibaren avans faiziyle davalıdan tahsiline karar verilmesini talep etmiş, ıslah dilekçesi ile bilirkişi raporu gereğince talebini 29.511,81 TL’ye yükseltmiştir.
 
@@ -91,6 +99,8 @@ Yerleşik Yargıtay uygulamalarında; davadan önce yapılan ödemelerin makbuz 
 Davalı vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 23. HD 2024/319 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1002409300)
 
 Davalı iflas idaresi vekili davacı alacağının kayıtlarda yer almadığını, davacının kooperatife ortak olmadığını ve ispat yükü üzerinde bulunan davacının alacağının varlığını ispatlaması gerektiğini bildirerek davanın reddini savunmuştur.
 
@@ -125,6 +135,8 @@ Maddesinde belirtilen kötüniyet tazminatı şartlarının gerçekleşmediği g
 
 ## İstanbul BAM 16. HD 2024/243 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/992220300)
+
 DAİREMİZİN KARARI: Dairemizin 2017/2874 Esas 2019/2329 Karar sayılı, 01/11/2019 Tarihli ilamı ile; "Mahkemece davalı tarafın ödeme savunması kabul edilerek davanın reddine karar verilmiş ise de; davacılar vekili aşamalardaki beyanında 3 adet çeke ilişkin tahsilat makbuzundaki imzayı ve 4.600,80 TL bedelli makbuzdaki imzayı kabul etmediklerini belirtmiş, keza davalı vekili cevap dilekçesinde 3 adet çekin tahsilat makbuzunun şirket temsilcisi olmayan temsilcinin damadı ...'ın şirket elamanına teslim edildiğini beyan etmiştir. Mahkemenin 01/06/2015 tarihli duruşmasında ise; imzanın şirket yetkilisine ait olmadığının ihtilafsız olduğu ve bu nedenle imza incelemesinin gerekli olmadığı da açıkça yazılmıştır. 3 adet çekin davacı şirketin defterinde kayıtlı olmadığı, ... Bankası'nın cevabi yazısına göre; ilgili çeklerin ibraz bilgilerinin de bulunmadığı dikkate alındığında mahkemenin 3 adet çek bedelinin doğrudan alacaktan mahsup edilmesi hatalıdır.
 Bununla birlikte 25/12/2011 tarihli 4.600,80 TL bedelli makbuz fotokopisindeki imza davacı tarafça kabul edilmemiş olup bu hususta mahkemece herhangi bir değerlendirme yapılmadan karar verilmiş olması nedeniyle davacı vekilinin bu yöndeki istinaf istemi de yerindedir. Davacı şirketin ticari defterlerinde kayıtlı olmayan ilgili ödeme yönünden makbuz aslının ibrazı için davalı tarafa süre verilerek imza incelemesi hususunda bilirkişi incelemesi yaptırıldıktan sonra tüm delillerin incenelerek, neticeten davalının tüm borcun ödendiği iddiası yönünden delil listesinde yemin deliline dayanmış olmakla yemin hususunun değerlendirilmesi gereklidir. Davacılar vekili, netice-i talebinde alacağın tespiti ve itirazın kaldırılması talebinde bulunmuştur. Mahkemece, itirazın iptaline ilişkin değerlendirilme yapılmış ise de; takip konusu alacak ile dava konusu harçlandırılmış alacak miktarları farklıdır.
 Açıklanan nedenle neticeten toplanacak delillere göre; davanın itirazın iptali davası mahiyetinde olduğu ve dava şartı olan husumetin değerlendirilmesi gerekli olmakla istinaf isteminin bu yönlerden kabulüne, ilk derece mahkemesinin kararın HMK'nın 353/1-a-(6) maddesi gereğince kaldırılmasına karar vermek gerekmiştir. " şeklindeki gerekçe ile ilk derece mahkemesinin kararının kaldırılmasına karar verilmiştir.
@@ -134,6 +146,8 @@ Açıklanan nedenle neticeten toplanacak delillere göre; davanın itirazın ipt
 HÜKÜM: Gerekçesi ayrıntılı kararda açıklandığı üzere; 1-Davalı vekilinin istinaf isteminin KISMEN KABULÜNE, 2- İstanbul 6. Asliye Ticaret Mahkemesi'nin 13/10/2022 Tarihli, 2019/601 Esas, 2022/739K sayılı ilamının HMK 353.1.b.2 maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 16. HD 2024/163 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/990464800)
 
 İLK DERECE MAHKEMESİ KARARI: İstanbul 6. Asliye Ticaret Mahkemesi'nin 09/07/2020 tarih ve 2018/463 Esas - 2020/410 Karar sayılı kararıyla; "...Toplanan deliller ve tüm dosya kapsamına göre; davacının keşidecisi olduğu takip ve dava konusu üç ayrı bononun elden ödenmeleri nedeniyle bedelsiz bulunduklarını iddia ettiği, takip ve dava konusu bono bedellerinin ödendiklerinin ancak yazılı delil ile ispat edilebileceği, yazılı delil sunamayan davacının dava dilekçesinde yemin deliline de dayanmadığı ve ödeme olgusunu ispat edemediği anlaşılmakla davanın reddine" karar verilmiştir.
 
@@ -146,6 +160,8 @@ Mahkemece istinaf kararına uygun olarak davacı tarafa verilen sürenin ardınd
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacı vekilinin istinaf talebinin HMK'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Sakarya BAM 7. HD 2024/88 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/986614900)
 
 Davalı vekili cevap dilekçesinde özetle; davacının bakiye alacağının olduğunu iddia ettiğini, ancak bu iddianın kötü niyetli bir mükerrer tahsil amacından öteye gidemediğini, davacı tarafa hak ettiği ödemelerin tümünün eksiksiz olarak yapıldığını, ödeme belgelerinin ibraz edileceğini beyanla davanın reddine, reddolunan miktarın %20 sinden az olmamak üzere davacı aleyhine kötü niyet tazminatına hükmedilmesine karar verilmesini talep etmiştir.
 
@@ -162,6 +178,8 @@ Davacı vekili cevap dilekçesinde özetle; davalının tüm dosya kapsamında 2
 Dosyanın incelenmesinde; davacının 28/04/2018 tarih ve ... seri numaralı 23.600,00 TL bedelli fatura bedelinin ödenmediğinden bahisle icra takibi başlattığı, başlatılan takipteki ödeme emrine davalının süresinde itiraz ettiği, davacının anılan itirazın iptali için eldeki davayı açtığı, davalı tarafın verdiği cevap dilekçesinde fatura konusu ilişkiyi kabul edip ödeme iddiasında bulunduğu, ödeme belgelerini dosyaya sunduğu, ödeme belgelerinden olan makbuzların ödeyen ve tahsil eden kısımlarında davacının adının yazması nedeniyle mahkemece kabul edilmediği, yine ödemeye ilişkin olduğu belirtilen çekin ve çekteki davacıya ait olduğu iddia edilen ilk ciroya ait imzanın davacı tarafça kabul edilmemesi üzerine yapılan imza incelemesinde imzanın davacı şirketin yetkilisine ait olmadığının tespit edildiği, tarafların ticari defterlerinde faturanın kayıtlı olması, anılan belgelerden başka ödemeye ait kayıt olmaması nedeniyle mahkemece davanın kabulüne karar verildiği, karara karşı davalı tarafın istinaf yasa yoluna başvurduğu görülmüştür.
 
 ## İstanbul BAM 12. HD 2024/30 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/980809400)
 
 GEREKÇE: Talep iki adet karşılıksız çeke dayalı ihtiyati haciz istemine ilişkindir. Karşı yan borçlu ...Ltd. Şti. tarafından keşide edilen iki adet çek lehdar ...AŞ tarafından beyaz ciro ile ciro edildikten sonra çek arkasında alacaklı banka Avcılar-Cihangir şubesi tarafından karşılıksız işlemi yapıldığı ve çeklerin ihtiyati haciz talep eden alacaklı banka elinde olduğu, her iki çekin muhatap bankasının ... Bankası-Şemikler şubesi olduğu anlaşılmaktadır. İncelenmesi gereken hukuki sorun çeklerin alacaklıya geçerli bir şekilde ciro edilip edilmediği, bu suretle alacaklının yetkili hamil olup olmadığıdır.6102 sayılı TTKnın 789.4 maddesi "Muhatap lehindeki ciro yalnız makbuz hükmündedir; meğer ki, muhatabın birden fazla şubesi olup da ciro, çekin üzerine çekildiği şubeden başka bir şube üzerine yazılmış bulunsun.” hükmünü amir olup, anılan madde uyarınca muhatabın birden fazla şubesi bulunup da ciro muhatap banka şubesinden başka bir şube üzerine yapılmışsa muhataba yapılan cironun geçerli sayılacaktır.Lehdar ...AŞ'nin beyaz cirosu temlik cirosu hükmünde olduğundan ihtiyati haciz isteyen bankanın yetkili hamil olduğunun kabulü gerekir.
 İlk derece mahkemesince; muhatap bankanın Şemikler şubesi olduğu dikkate alınarak anılan şube dışındaki cironun geçerli olduğunun kabulü ile ihtiyati haciz talebinin kabulü gerekirken talebin reddine karar verilmesi doğru görülmemiştir. (Yargıtay 11 HD nin 02/03/2022 tarihli 2020/7207 esas,2022/1433 karar sayılı ilamı aynı yöndedir.) Açıklanan nedenlerle iki adet karşılıksız şerhi taşıyan çekler nedeniyle kanaat verici delil sunulduğunun kabulü gerektiğinden kararın kaldırılarak 6741 sayılı Kanun'un 4. Maddesinin verdiği yetkiye istinaden 24/01/2017 tarih ve 2017/9756 karar sayılı Bakanlar Kurulu kararnamesinin ekinde yayınlanan karar ile Varlık Fonu'na devredilen ... Bankası A.Ş. 6741 sayılı kanunun 8/2.maddesi uyarınca teminattan muaf tutulduğundan teminatsız olarak ihtiyati haciz kararı verilmiştir.

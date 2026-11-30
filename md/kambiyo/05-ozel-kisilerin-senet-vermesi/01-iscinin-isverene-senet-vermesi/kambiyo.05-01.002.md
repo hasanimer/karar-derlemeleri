@@ -38,6 +38,8 @@ Davalı vekili cevap dilekçesinde; zamanaşımı def'inde bulunduklarını, dav
 
 ## Yargıtay 9. HD 2025/8097 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179887000)
+
 Davacı vekili dava dilekçesinde; müvekkilinin davalı ...'nin alt işverenliğini yürüten firmalarda çalıştığını, davacının tek ve asıl işverenin davalı Şirket olduğu hususunun mahkeme kararları ile kesinleştiğini, alt işveren değiştiği hâlde davacının asıl işverene ait işyerinde çalışmasını sürdürdüğünü, kesinleşen muvazaa nedeniyle asıl işverenin işçilerinin yararlandırıldığı ücretten ve sosyal haklardan yararlandırılması gerektiği hâlde müvekkilinin bu ücretten yararlandırılmadığını, müvekkilinin olması gereken ücretinin davalı işyerinde çalışan aynı kıdeme sahip kişinin ücreti (temel ücret, ikramiye, prim, alışveriş çekleri, yemek, servis vb. sosyal haklar) esas alınarak hesaplama yapılması gerektiğini ileri sürerek ücret farkı, kıdem tazminatı, fazla çalışma, ulusal bayram genel tatil, hafta tatili ücreti alacaklarının davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -54,6 +56,8 @@ Davalı vekili cevap dilekçesinde; açılan davayı kabul etmediklerini, husume
 
 ## Yargıtay 9. HD 2025/4404 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1172325800)
+
 Davacı vekili dava dilekçesinde; müvekkiline işe girerken zorla boş senetler imzalatıldığını, 2014 yılı Nisan ayında işten çıkartıldıktan sonra zorla imzalatılan 30.07.2012 düzenleme ve 31.03.2014 vade tarihli 2.000,00 Euro bedelli ve 30.07.2012 düzenleme ve 31.03.2014 vade tarihli 25.000,00 Euro bedelli senetler gerekçe gösterilerek davalı tarafça müvekkili aleyhinde İstanbul 37. İcra Müdürlüğünün 2014/11352 Esas sayılı dosyası ile icra takibi yapıldığını, davalıya karşı borçlu olmadığını ileri sürerek müvekkilinin İstanbul 37. İcra Müdürlüğünün 2014/11352 Esas sayılı dosyası ile takip dosyasına konu edilen senetler nedeniyle borçlu olmadığının tespitine ve davalı aleyhine %20'den aşağı olmamak üzere kötüniyet tazminatına hükmedilmesini talep etmiştir.
 
 …
@@ -69,6 +73,8 @@ Davalı vekili cevap dilekçesinde; davacının iş sözleşmesinin davacı sefe
 Davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 9. HD 2024/16254 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108068400)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
@@ -90,6 +96,8 @@ Temyiz olunan İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 9. HD 2024/15664 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1105912000)
+
 Davacı vekili dava dilekçesinde; davalı ile müvekkili davacı arasında iş ilişkisi bulunduğunu ve davacının davalıya ait işyerinde 2016 yılına kadar ücret ve prim karşılığı çalıştığını, işverenin davacıdan işe girişte açık bono düzenlemesini istediğini, davacının da kuyumcu olarak faaliyet gösteren işyerlerindeki yaygın uygulama nedeni ile boş senet olarak tabir edilen imzalı bonoyu işyeri sahibine teslim ettiğini, işten ayrılan davacıya yeniden birlikte çalışma teklifinde bulunan davalının görüşme sırasında işe girerken imzaladığı bonoyu uzatarak doldurmasını istediğini, davacının buna itiraz etmesi üzerine, davalı ve yanında bulunan T.Ç'nin tehdit ve baskıları nedeni ile bonoyu imzalamak zorunda kaldığını, davacının senet lehdarı olarak görünen T.Ç'yi tanımadığını ve aralarında herhangi bir ticari alışveriş de olmadığını ileri sürerek icra takibine konu bono nedeni ile davacının borçlu olmadığının tespitine karar verilmesini ve davalı aleyhine icra inkar tazminatına hükmedilmesini talep etmiştir.
 
 …
@@ -106,6 +114,8 @@ Somut olayda davacının, davalıya ait kuyumcu olarak faaliyet gösteren işyer
 
 ## Yargıtay 9. HD 2024/9901 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1054733600)
+
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
 …
@@ -117,6 +127,8 @@ Somut olayda davacının, davalıya ait kuyumcu olarak faaliyet gösteren işyer
 Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 9. HD 2024/3546 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1048628300)
 
 Davacı vekili dava dilekçesinde; davacının 29.10.2016 tarihinde ... ... ve ... kardeşlerin işini yapmaya başladığını, Şirketin o dönemdeki ünvanının ... Estetik Sağlık Güzellik Merkezleri Turz. İnş.
 
@@ -135,6 +147,8 @@ reddine karar verilmiştir.
 
 ## Yargıtay 10. HD 2023/9842 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/983333000)
+
 Davacılar vekili dava dilekçesinde özetle; davalı iş yerinde çalışmakta iken araç içerisinde kalp krizi geçirerek 02.09.2010 tarihinde yaşamını yitiren davacıların murisi ...'ın davacı ...'ın icra takipleri nedeni ile 28.04.2016 tarihinde resmi olarak boşandıklarını ancak kaza tarihine kadar karı koca olarak birlikte yaşamayı sürdürdüklerini, sonraki süreçte ortak çocuk sahibi olduklarını, uluslararası tır sürücüsü olan desteğin asgari ücretle çalışmadığını, ayrıca sefer başına 600 USD aldığını, ayda ortalama 3 sefer yaptığını, davalının davacı ...'ın hesabına 11 ay boyunca 500,00 TL yatırdığını, davacıların desteğin yaşamını yitirmesi nedeniyle uğradıkları zararlar için fazlaya ilişkin haklarını saklı tutarak, belirsiz alacak davası olarak; davacı ... için 50.000,00 TL, diğer davacıların her biri için 10.000,00 TL destek yoksun kalma tazminatı ile davacı ... için 30.000,00 TL, diğer davacıların her biri için 20.000,00 TL manevi tazminatın kaza tarihi itibariyle işletilecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini istemiştir.
 
 …
@@ -150,6 +164,8 @@ Davalı vekili cevap dilekçesinde özetle; davaya konu istemlerin zaman aşım�
 Temyiz olunan, Bölge Adliye Mahkemesi kararının davacı ve davalı vekillerinin temyiz itirazları kısmen kabul edilerek bu aşamada sair temyiz itirazları incelenmeksizin esastan BOZULMASINA …
 
 ## Yargıtay 10. HD 2023/9101 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985884300)
 
 Davacı vekili dava dilekçesinde, müvekkilinin davalı şirketler tarafından yürütülen iş kapsamında 30.07.2011 tarihinde iş kazası geçirmesi nedeniyle fazlaya ilişkin talep hakkı saklı kalmak üzere 10.000 TL maddi ve 150.000 TL manevi tazminatın kaza tarihinden faiziyle davalı ...şirketinin işin sahibi, Nordex Şirketinin yüklenici, ...Şirketinin taşeron olarak müştereken ve müteselsilen sorumlu olduklarını beyanla iş bu davalılardan tahsilini talep etmiştir.
 
@@ -167,6 +183,8 @@ Temyiz olunan, Mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 9. HD 2023/9067 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/932495000)
+
 Davacı vekili dava dilekçesinde; müvekkilinin davalı ... Elektrik Dağıtım AŞ (Akdeniz AŞ) ve alt işveren ... Den Enerji Dağıtım ve Perakende Satış Hizmetleri AŞ’de (...
 
 …
@@ -182,6 +200,8 @@ Davalı ...
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 9. HD 2023/3465 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/907485700)
 
 Davacı vekili dava dilekçesinde, müvekkilinin dava dışı Kuzey Kürk Deri Tekstil İnşaat AŞ de (Kuzey AŞ) deri teknikeri olarak 08.08.2006 tarihinde çalışmaya başlamış olduğunu, ancak işe başladığı tarihte kendisinden bir adet teminat senedi alındığını, yaklaşık 10 yıl çalıştıktan sonra işyerinden ayrıldığını, senedin iadesini istemesine rağmen iade edilmediğini, senedin imha edildiğinin söylendiğini, ... sözleşmesi sona erdikten sonra işçilik alacaklarının tahsili istemi ile açtığı davanın kabulüne karar verilmesi ve bu kararı icra takibine konu yapması üzerine boş olarak alınan teminat senedinin düzenleme tarihinin 15.04.2015, ödeme tarihinin 17.09.2018, bedelinin 100.000,00 USD olarak doldurularak davalı tarafından takibe konulduğunu, müvekkili tarafından boş olarak imzalanan senedin farklı kalem, farklı el yazısı ile doldurulmuş olduğunu, senetteki lehdarın davalı Şirketin Yönetim Kurulu başkanı olduğunu, işverence teminat senedinin Mahkemece hüküm altına alınan işçilik alacaklarının tahsilini engellemek amacıyla takibe konulduğunu iddia ederek ...
 
@@ -199,6 +219,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 9. HD 2023/2717 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/896397900)
+
 Davacılar vekili dava dilekçesinde; müvekkili Bedri'nin 15.12.2009, diğer davacı eşi Gülin'in ise 01.03.2013 tarihinden ... sözleşmelerinin haksız olarak feshedildiği 17.07.2018 tarihine kadar davalının sahibi olduğu eczanede çalıştıklarını, davalının eczane işyeri içerisinde çok pahalı ilaç ve ekipmanlar oluşu sebebiyle herhangi bir zarar oluşmasını teminat altına alacağından bahisle müvekkillerine 250.000,00 TL'lik bonoyu imzalattığını, müvekkillerinin miktarı yazılı fakat düzenleme ve vade tarihi boş olarak söz konusu bonoyu imzaladıklarını ve işvereni olan davalıya verdiklerini, davalının müvekkillerini işten çıkardığını, davacı ...'den "sizin hakkınızı yiyecek değilim, kaç yıldır beraberiz" diyerek istifa dilekçesi aldığını, aradan iki yıl geçtikten sonra müvekkillerinin evlerine gelen tebligat ile davalının karşılığı olmayan bu senetlerden bir tanesini icra takibine konu ettiğini öğrendiklerini ileri sürerek davalarının kabulü ile müvekkillerinin ...
 
 …
@@ -214,6 +236,8 @@ Davalı vekili cevap dilekçesinde; davacıların davalı müvekkiline olan bor�
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 9. HD 2022/10516 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/832824800)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
@@ -238,6 +262,8 @@ Taraf vekillerinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile us
 
 ## Yargıtay 9. HD 2022/8147 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/798584600)
+
 Davalı...Turizm İnşaat Yemek Temizlik Hizmetleri Petrol Ürünleri Sanayi ve Ticaret Ltd. Şti. ve davalı ... ortak vekili cevap dilekçesinde; davanın haksız ve mesnetsiz olduğunu, müvekkili Şirketin söz konusu senetle herhangi bir ilgisinin olmadığını, davacının müvekkili işyerinde sadece bir çalışan olduğunu, işyerinde çalışanlardan boş senet alınmasının söz konusu olmadığını savunarak davanın reddini istemiştir.
 
 …
@@ -249,6 +275,8 @@ Tüm bu maddi ve hukuki olgulara göre, davalılar, davalılardan Salih ile dava
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 9. HD 2022/8083 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/793865900)
 
 Davacı vekili dava dilekçesinde; davalının, müteveffa Y.K.'nın işvereni olduğunu, müteveffanın davalının ortağı ve yetkilisi olduğu ...Demir Çelik Ltd.
 
@@ -265,6 +293,8 @@ Dinlenen tanık beyanları ve tüm dosya kapsamından ; işçi ve işverenin tar
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 9. HD 2022/6740 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/791911700)
 
 Davacı vekili dava dilekçesinde; davacının uzun yıllar davalı Şirkette süt toplama görevini yerine getirdiğini, davacının sabahın erken saatlerinden gece yarılarına kadar bayram tatili olmaksızın çalıştığını, 31.07.2016 tarihinde işten çıkarıldığını, işten çıkmasına müteakip İNG Bankasından alacaklısı davalı, borçlusu davacı, kefili davacının abisi ... olan 20.04.2012 düzenleme, 28.11.2016 ödeme tarihli, 121.720,00 TL'lik senede ilişkin ödememe protestosunun tebliğ edildiğini, davacının bu senedi meblağ ve vade yazılmaksızın imzaladığını, davalı Şirkete 121.720,00 TL'lik bir borcunun bulunmasına imkân olmadığını, sigortalı bir çalışanın işverenine bu denli yüksek miktarlı bir borç bırakmasının hayatın olağan akışına aykırı olduğunu, davalının bu senedi icraya koymasının zaten asgari ücretle çalışan ve zor geçinen davacı için geri dönüşü mümkün olmayan zararlar doğuracağını ileri sürerek; davalıya borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
 

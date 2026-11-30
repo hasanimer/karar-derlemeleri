@@ -109,6 +109,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2024/3905 E., 2025/5530 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205054800)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; İdare Mahkemesince yerinde yaptırılan keşif ve bilirkişi incelemesi neticesinde düzenlenen raporun ve dosyanın incelenmesinden; 1/5000 ölçekli nazım imar planının dava konusu taşınmaza yönelik plan kararlarının üst kademedeki 1/100.000 ölçekli çevre düzeni planına aykırılık taşımadığı, planlama ilkeleri ve şehircilik esaslarına ve plan hiyerarşisine uygun olduğu, öte yandan, dava konusu parselin Asliye Hukuk Mahkemesi kararlarıyla orman tahdit sınırları dışına çıkarılmasına karar verilmiş olmasının söz konusu taşınmazın yeniden imar planı değişikliğine konu olamayacağı anlamına gelmeyeceği, kamu yararı ve şehircilik ilkeleri gözetilerek yeniden planlama yapılabileceği değerlendirildiğinde davaya konu imar planlarının şehircilik ilkelerine, planlama esaslarına, kamu yararına ve ilgili mevzuata uygun olduğu neticesine varıldığı gerekçesiyle davanın reddine karar verilmiştir.
@@ -128,6 +130,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin İdare Mahkemesi kara
 …
 
 ## Danıştay 6. D. 2025/1434 E., 2025/5215 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201912400)
 
 …
 
@@ -170,6 +174,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2024/1312 E., 2025/4651 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188664500)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; davacılar ve diğer parsel malikleri tarafından açılan davalarda verilen kararların hilafına davalı idarece aynı alana ilişkin imar planları yapılmak suretiyle hakkında verilen yargı kararı uygulanmayarak, davacıların hukuk devletine olan inancının zedelendiği, manevi yönden zarara uğrattığı açık olmakla, manevi tatmin aracı olmasından dolayı zenginleşmeye yol açmaması hususu dikkate alınarak, idarenin ağır kusuru nedeniyle her bir davacı için takdiren 10.000,00-TL, toplam 940.000,00-TL manevi tazminat isteminin kabulü gerektiği sonucuna varılmıştır.
@@ -187,6 +193,8 @@ Uyuşmazlık konusu olayda, uyuşmazlığın gelişimi dikkate alındığında, 
 Dava konusu tazminat isteminin kabulüne dair Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile anılan kararının kaldırılarak yukarıda özetlenen gerekçeyle davanın reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen ... tarih ve E:..., K:...sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2022/2802 E., 2025/4151 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202726600)
 
 …
 
@@ -209,6 +217,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine dair Mahkeme kararına yöneli
 
 ## Danıştay İdare Dava Daireleri Kurulu 2025/1806 E., 2025/2970 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203144200)
+
 Davacı tarafından, dosya kapsamında yer alan bilirkişi raporunun dikkate alınmadığı, oysa dava konusu değişikliğin imar mevzuatına aykırı olduğu gibi tarım alanlarının kaybına da neden olacağı, alanda ilave kentsel alanına ihtiyaç bulunmadığı, parçacıl nitelikte değişiklik yapılmasının kamu yararına da aykırı olduğu ileri sürülmektedir.
 
 …
@@ -220,6 +230,8 @@ Davacı tarafından, dosya kapsamında yer alan bilirkişi raporunun dikkate al�
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Danıştay Altıncı Dairesinin temyize konu 19/03/2025 tarih ve E:2020/11356, K:2025/1529 sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2024/7446 E., 2025/1841 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1153834600)
 
 …
 

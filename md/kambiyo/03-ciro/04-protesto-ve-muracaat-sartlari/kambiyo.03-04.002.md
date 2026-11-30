@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 12. HD 2023/4441 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/918995800)
+
 Davalı alacaklı cevap dilekçesinde; takibe dayanak bonodaki ciro silsilesinin düzgün olduğunu, borca itiraz ve şikayetin kötü niyetli olarak yapıldığını savunarak şikayetin reddi ile borçlular aleyhine tazminata hükmedilmesini talep etmiştir.
 
 …
@@ -36,6 +38,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanunun ile değ
 
 ## Yargıtay 12. HD 2023/4413 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/927730900)
+
 Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı yazılı kararı ile; süresi içerisinde yapılmış olan borca yada imzaya itirazda, alacaklının kambiyo takibi yapma yetkisi olup olmadığı hususunun mahkemece re'sen değerlendirilmesi gerektiği, buna göre de İlk Derece Mahkemesince protesto yönünden re'sen yapılan incelemenin yerinde olduğu, borçlunun borcu kabulüne ilişkin bir beyanı da bulunmadığından İİK'nın 170/a-2. maddesi gereğince İlk Derece Mahkemesi kararının isabetli olduğu gerekçeleriyle, alacaklının istinaf başvurusunun esastan reddine hükmedilmiştir.
 
 …
@@ -43,6 +47,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı yazılı kararı ile; sü
 Temyiz olunan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanunun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 370. maddeleri uyarınca ONANMASINA …
 
 ## Yargıtay 10. HD 2023/3778 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/929385400)
 
 Davacı vekili dava dilekçesinde, davacı hakkında, işyerinde ... isimli kişinin çalıştığı iddiasıyla "sözde" sigortalının çalışmaya başladığı tarihten önce 29.02.2012 tarihli işe giriş bildirgesi ile 29.01.2014 tarihli işten ayrılış bildirgesinin Sosyal Güvenlik Kurumuna verilmediği gerekçesiyle, SGK tarafından 35.915,00 TL idari para cezası kesildiğini, müvekkilinin idari para cezasının kaldırılması için kuruma talepte bulunduğunu, ancak talebin reddedildiğini, müvekkili tarafından yasal süresi içerisinde idari para cezasının kaldırılması için Kayseri 2.
 
@@ -60,6 +66,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 12. HD 2023/2995 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/927432000)
+
 Davalı 3. kişi istinaf başvuru dilekçesinde; 170/a'nın yollaması ile 168/4 uyarınca işbu dolayısıyla davanın esas yönünden şikayet-itiraz beş gün içerisinde ileri sürülmediğinden haksız olduğunu beyan ederek, aktif dava takip yetkisinin taraflarına ait olduğunu ve İlk Derece Mahkemesine aşamalarda verdikleri müdahale dilekçeleri de göz önünde bulundurularak, ilk derece mahkemesi kararının davalının dava takip yetkisi eksiliğinden kaldırılmasına davanın reddini talep etmiştir.
 
 …
@@ -72,6 +80,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 12. HD 2023/2794 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/897817700)
+
 Hükme esas alınan bilirkişi raporuna göre takibe konu senetler üzerindeki imzaların şirket yetkilisi ... elinden çıktığının sabit olduğu, keşide edene takip yapılabilmesi için protesto çekilmesine gerek olmadığı ve borca itirazın İİK'nun 169. Maddesince sayılan belgelerle ispat edilemediği anlaşıldığından davanın reddi ile şartları oluşmadığından tazminat talebinin reddine karar verilmiştir.
 
 …
@@ -79,6 +89,8 @@ Hükme esas alınan bilirkişi raporuna göre takibe konu senetler üzerindeki i
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 12. HD 2023/2319 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/891651600)
 
 Davalı alacaklı vekili cevap dilekçesinde, alacaklının iyi niyetli 3. kişi olarak senetleri iktisap ettiğini, lehtara karşı ileri sürülebilecek defilerin alacaklı şirkete karşı ileri sürülemeyeceğini, bonoda aval veren keşideci gibi sorumlu olduğundan kendisine protesto gönderilmesi gerekmediğini, kefalet için eş rızası da gerekmediğini, senetlerin vasıflarında eksiklik bulunmadığını, faiz taleplerinde de fazlalık bulunmadığını belirterek itirazın reddine karar verilmesini talep etmiştir.
 
@@ -92,6 +104,8 @@ sözleşmede belirtilen senetlerden beşinin vade tarihleri ile miktarlarının 
 Temyiz olunan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanunun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 370. maddeleri uyarınca ONANMASINA …
 
 ## Yargıtay 12. HD 2023/419 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/873475500)
 
 Davacı borçlular vekili dava dilekçesinde; davalı bankanın müvekkillerinin senet borçlusu ve kefili olduğu 27.06.2012 tanzim, 25.08.2020 vade tarihli ve 150.000 TL bedelli kambiyo senedinin, senet lehtarı ... isimli şahıs tarafından kendilerine ciro edilmek suretiyle temüllük edildiğini belirterek Marmaris 3. Asliye Hukuk Mahkemesinin 2020/104 Değişik İş sayılı dosyasından ihtiyati haciz kararı aldığını, ihtiyati haciz kararına istinaden Marmaris 1.
 
@@ -111,6 +125,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 12. HD 2023/131 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/870049300)
+
 Davacı borçlu ciranta vekili itiraz dilekçesinde; takibe konu 15 adet bonoda yer alan ciro imzalarının borçluya ait olmadığını, borcunun bulunmadığını ileri sürerek borca ve imzaya itirazlarının kabulünü talep etmiştir.
 
 …
@@ -127,6 +143,8 @@ Somut olayda, takibe konu bonolarda şikayette bulunan borçlunun ciranta olduğ
 
 ## Yargıtay 12. HD 2022/13636 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/853504600)
+
 Somut olayda; alacaklı tarafından 14/11/2019 tanzim tarihli, 20/02/2020 vade tarihli 100.000,00USD bedelli bonoya dayalı olarak takip başlatıldığı, şikayetçinin lehtar olduğu, yetkili hamil olan alacaklının lehtar hakkında takip yapabilmesi için bononun keşidecisine ödememe protestosu göndermesinin zorunlu olduğu, temyiz incelemesi için Dairemize gönderilen icra takip dosyası fotokopisi içinde ödememe protestosunun bulunmadığı, bu nedenle Dairemizce protestonun taranarak uyap üzerinden gönderilmesi için müzekkere yazıldığı, 07.12.2022 tarihli müzekkere yanıtı ekinde gönderilen ödememe protestosunun takibe dayanak bonoya ilişkin olmadığı, 28/02/2020 vadeli başka bir bonoya ilişkin olduğu görülmüştür.
 
 …
@@ -134,6 +152,8 @@ Somut olayda; alacaklı tarafından 14/11/2019 tanzim tarihli, 20/02/2020 vade t
 SONUÇ : Borçlunun temyiz isteminin kısmen kabulü ile yukarıda yazılı nedenlerle 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesinin göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 373/1. maddesi uyarınca, İstanbul Bölge Adliye Mahkemesi 21. Hukuk Dairesinin 04/03/2022 tarih ve 2021/1968 E. 2022/627 K. sayılı kararının (KALDIRILMASINA)
 
 ## Yargıtay 3. HD 2022/8803 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/864783600)
 
 Davacılar vekili, davacılardan Tülay'ın, davalılardan ... Arazi Geliştirme İnşaat Sanayi Ticaret A.Ş. ile 16.12.2017 tarihli "Düzenleme Şeklinde Gayrimenkul Satış Vaadi Ve inşaat Yapım Sözleşmesi" imzalayıp, bu sözleşme uyarınca davalı şirketin ...
 

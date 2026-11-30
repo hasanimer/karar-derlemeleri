@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 4. HD 2023/13081 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1116799800)
+
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kabulüne karar verilmiştir.
 
 …
@@ -42,6 +44,8 @@ Değerlendirme bölümünde açıklanan sebeplerle davalı ... vekilinin temyiz 
 
 ## Yargıtay 12. HD 2023/9406 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/993269900)
+
 Takip dayanağı çeklerin arka yüzlerinin incelenmesinde; birinci cirantanın kaşe ve imzasının üst kısmında, " Alkoçlar Otelcilik ve Turizm AŞ. Tarafından Tantur Turizm Seyahat AŞ.’ne çek 27.08.2019 tarihinde imzalanan ‘ Konaklama Sözleşmesine’ istinaden cirolanmıştır" ibarelerinin yazılı olduğu görülmüştür. Anılan ibareler, çekin teminat senedi olduğunu göstermektedir. Ayrıca bir sözleşme bulunması gerekmediği gibi, bu suretle şikayetçi borçlunun sunulan sözleşmede taraf olmamasının da sonuca etkili olmadığının kabulü gerekir.
 
 Bu durumda, takibe konu belgeler, TTK'nın 780/1-b maddesinde belirtilen kayıtsız şartsız muayyen bir bedeli ödemek vaadini içermediğinden kambiyo senedi vasfında değildir. Alacağın tahsil edilip edilmeyeceği yargılamayı gerektireceğinden Bölge Adliye Mahkemesince, İİK'nın 170/a maddesinin 2. fıkrası gereğince takibin iptaline karar verilmesi gerekirken yazılı gerekçe ile istemin reddi isabetsizdir.
@@ -52,6 +56,8 @@ Borçlunun temyiz itirazlarının kabulü ile Antalya Bölge Adliye Mahkemesi 12
 
 ## Yargıtay 12. HD 2023/4552 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/926043700)
+
 Şikayetçi borçluya karşı müracaat borçlusu durumunda olan cirantanın çeki ciro yoluyla eline geçirmesi ve yeniden tedavüle koyarak başkasına ciro etmesi mümkün ise de çekin, keşideci tarafından ciro edildikten sonra, lehtar ciranta tarafından tekrar keşideciye ciro edilmesi ve keşidecinin de 6102 sayılı TTK'nın 788. maddesi koşullarında yeniden çeki tedavüle çıkararak ciro etmesi halinde, ikinci tedavülden önceki ikinci lehtar cirantanın sorumluluğu kalmadığından, lehtar ciranta hakkında takip yapılamayacağı, zira keşideci, çeki yeniden tedavüle çıkarmakla, ciro etmeden önceki durumuna döndüğünden lehtar cirantanın sorumluluk zinciri içinde yer almasının mümkün olmadığı, somut olayda çek davacı lehtar ciranta tarafından keşideciye değil farklı bir şirket olan Baha İnşaat Taşımacılık Turizm Temizlik Petrol Ürünleri Ticaret ve Sanayi Limited Şirketi'ne ciro edildiğinden geriye ciro söz konusu olmadığı, davacı borçlunun bu yöndeki şikayetinin yerinde olmadığı belirtilmek suretiyle;
 
 …
@@ -59,6 +65,8 @@ Borçlunun temyiz itirazlarının kabulü ile Antalya Bölge Adliye Mahkemesi 12
 Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2023/3905 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/933327600)
 
 Davacı vekili dava dilekçesinde; müvekkilinin, eski eşi...aracılığıyla tanıştığı ...'e dövize çevirmek maksatıyla Nisan-Mayıs 2013 tarihlerinde 200.000,00TL para verdiğini, ödemenin yapıldığı tarihte ...'in ... Gayrımenkul ile...Döviz şirketlerinin tek başına sahibi ve yetkilisi olduğunu, bu ödemenin bir kısmının davalı...Döviz hesabına yatırıldığını, para ödenmeyince yapılan uzun görüşmeler neticesinde dava konusu ileri tarihli çekin alındığını, vadesi geldiğinde müvekkili tarafından takibe konu çekin ibrazında çekteki imzanın şirket yetkilisine ait olmadığı gerekçesiyle ödenmediğini, bunun üzerine eski eşi ve... hakkında suç duyurusunda bulunduklarını, çekin keşide tarihi eski bir tarih olup...'un...Döviz'in yetkilisi olduğu dönemde keşide edildiğini, söz konusu çekin kambiyo takibine konulduğunu,...Döviz tarafından Büyükçekmece 1.
 
@@ -78,6 +86,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 11. HD 2023/1256 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/931076200)
+
 Davacı vekili dava dilekçesinde, davacı ile davalı ... Tekstil Halı San.Tic.Ltd.Şti. arasında mal alım satım ilişkisi bulunduğunu, mal karşılığı olarak davalı şirkete 100.000,00 TL meblağlı çeki vererek anlaşma gereği yükümlülüğünü yerine getirmediğini, çek karşılığı malları teslim tarihine kadar müvekkiline göndermediğini, davacının da anlaşmayı iptal ederek çeki istediğini, davalı ...
 
 …
@@ -95,6 +105,8 @@ Kıymetli evrakı devralan hamil, poliçeyi kötüniyetle iktisap etmiş olduğu
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2022/7691 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858409100)
 
 Davacı vekili, davacı kooperatifin eski başkan ve başkan yardımcıları olan ...ve ... tarafından imzalanarak düzenlenen 21.05.2007 tanzim, 30.07.2007 vade tarihli, borçlusu davacı kooperatif, alacaklısı davalılardan ...'e ait olan Evren Müzik ... Ltd. Şti. olan 125.000,00 TL bedelli bir adet karşılıksız senedin davalı ...'e verildiğini, davalı ...'in senedi önce şirket yetkilisi olarak kendi adına, sonra da ... isimli şahsa ciroladığını, ...'nın da senedi ...'a ciro ettiğini ve bu şahıs tarafından icra takibi başlatıldığını, icra takibi aşamasında iken de senetle ilgili menfi tespit davası devam etmekte iken, bu sefer 04.05.2012 tarihinde ... isimli şahsa temlik yapıldığını, Eskişehir 3.
 
@@ -115,6 +127,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalılar ..., ... ve ... vekilinin te
 
 ## Yargıtay 12. HD 2022/5295 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/783825100)
+
 6102 sayılı TTK'nın 778. maddesinin göndermesiyle bonolar hakkında da uygulanması gereken aynı Kanun'un 681/1. maddesi uyarınca; "Her poliçe (bono) açıkça emre yazılı olmasa da ciro ve zilyetliğin geçirilmesi yoluyla devredilebilir." Aynı Kanunun 686/1. maddesinde ise; “(1) Bir poliçeyi elinde bulunduran kişi, son ciro beyaz ciro olsa da kendi hakkı müteselsil ve birbirine bağlı cirolardan anlaşıldığı takdirde, yetkili hamil sayılır. Çizilmiş cirolar bu hususta yazılmamış hükmündedir. Bir beyaz ciroyu diğer bir ciro izlerse son ciroyu imzalayan kişi, poliçeyi beyaz ciro ile iktisap etmiş sayılır.” hükmü yer almaktadır.
 
 Buna göre bonoda ilk cironun lehtara ait olması zorunludur. Ciroların birbirine bağlı olması, her şeyden önce ilk cironun lehtar tarafından yapılmasıyla mümkündür.
@@ -125,6 +139,8 @@ SONUÇ : Borçluların temyiz isteminin kısmen kabulü ile yukarıda yazılı n
 
 ## Yargıtay 11. HD 2022/3454 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/774149900)
+
 Dava konusu çek, tedavül görmek suretiyle keşideci sıfatını taşıyan Karışım Kozmetik Ltd. Şti.’ne ciro edilmekle alacaklı borçlu sıfatı birleştiğinden keşideci, kendinden önceki ciranta ve lehdar konumunda olan kişilere müracaat edemese de keşidecinin yeniden ciro etmek suretiyle çeki tedavüle sürmesi sonucu hamil pozisyonuna gelen davalı Er-Sa Kimyevi Maddeler Ltd. Şti.'ne karşı, çekte imzası bulunan keşideci-lehdar ve cirantaların müşterek müteselsil sorumlu oldukları gözetilerek davanın reddi yoluna gidilmesi gerekirken somut herhangi bir tarih, esas ve karar numarası zikredilmeksizin emsal Yargıtay kararlarından bahsedilerek yazılı şekilde hüküm kurulması doğru olmamış hükmün bozulması gerekmiştir.
 
 …
@@ -132,6 +148,8 @@ Dava konusu çek, tedavül görmek suretiyle keşideci sıfatını taşıyan Kar
 Yapılan yargılama ve saptanan somut uyuşmazlık bakımından uygulanması gereken hukuk kuralları gözetildiğinde İlk Derece Mahkemesince verilen kararda bir isabetsizlik olmadığının anlaşılmasına yapılan istinaf başvurusunun HMK 353/b-1 maddesi uyarınca Bölge Adliye Mahkemesince esastan reddine ilişkin kararın usul ve yasaya uygun bulunmasına …
 
 ## Yargıtay 6. HD 2022/1999 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/766306400)
 
 Davacı vekili, davacı müvekkilinin mahkemeden konkordato talep ettiğini ve mahkemece geçici mühlet tedbirlerine hükmedildiğini, konkordato isteminden evvel davalı bankaya ciro ederek 2 adet çek vermiş olduğunu, davalı bankanın konkordato tedbirlerine muhalefet edecek şekilde 2 adet çeki tahsil ederek kredi borçlarına mahsup ettiğini, tahsil edilen çek tutarlarından oluşan alacaklarının tahsili amacıyla davalı aleyhine ilamsız icra takibi başlatıldığını, başlatılan takiplere davalının itiraz etmesiyle durduğunu, dava konusu çeklerin yetkili hamilinin davacı müvekkilleri olduğunu, ancak davalı bankanın tahsil ettiği çek bedellerini konkordato komiserliğinin kontrolündeki hesabına yatırılmasıı gerekirken yatırmadığını öne sürerek davalının Konya 3. İcra Müdürlüğü'nün 2018/13709 E. sayılı ve Konya 3. İcra Müdürlüğü'nün 2018/13712 E.
 
@@ -151,6 +169,8 @@ SONUÇ: Yukarıda (1) no.lu bentte açıklanan nedenlerle, davacı vekilinin tem
 
 ## Yargıtay 11. HD 2022/1433 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/749635600)
+
 Davacı vekili, müvekkili banka müşterisi M.G.T. Marmara Global Tekstil Tic. San.
 
 …
@@ -169,6 +189,8 @@ SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin temyiz itir
 
 ## Yargıtay Ceza Genel Kurulu 2022/116 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/791191500)
+
 Kartal 2. Ağır Ceza Mahkemesinin 2010/5 esas sayılı dosyasında; keşideci ..., çeki işleme koyan ... ile ciranta olarak çeki imzalayan ... yargılanmışlar, mahkum olmuşlar ve mahkumiyet hükmü Yargıtay 15. Ceza Dairesinin 06/10/2011 gün ve 2011/25161-3568 sayılı kararı ile onanmıştır. Onanan bu dosyanın gerekçesi 'Sanık ...'un ... Dış Ticaret Şirketinde çalışmakta iken, diğer sanıklar ... ve ... ile birlikte ortak hareket ederek sanık ...'in ... Dış Ticaret Şirketi ile herhangi bir alışverişi ya da borç olmadığı halde yetkilisi olduğu ... Turizm Bakliyat İnşaat Dek. Tic. Ltd. Şti'ne ait, çeki keşide ettiği, bu çeki ...'a verdiği, ...'un çekin arkasına yetkili olmadığı halde sahte olarak ... Dış Ticaret kaşesi vurup imzayalarak daha sonra ...'a ulaştırdığı, çekin TTK'nun 711/3 maddesi uyarınca ödemeden men talimatı ile donatıldığı, çekin sanki bu senaryoyu bilmeyen olarak gösterilen ... tarafından bankaya ibraz edildiği, ...'ın bu sahteliğin içinde olduğu halde avukatı aracılığıyla çeki takibe koydurduğu, sanıkların suçlarının sabit olduğu' yönündedir.
 
 …
@@ -177,6 +199,8 @@ Ceza davaları yönünden yapılan incelemede ise belirtilen iki dosyanın ilgil
 
 ## Yargıtay 12. HD 2021/9566 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/700807600)
+
 Şikayetçi borçluya karşı müracaat borçlusu durumunda olan ilk cirantanın çeki ciro yoluyla eline geçirmesi ve yeniden tedavüle koyarak başkasına ciro etmesi mümkün ise de çekin, ilk ciranta tarafından ciro edildikten sonra, ikinci ciranta tarafından tekrar ilk cirantaya ciro edilmesi ve ilk cirantanın da 6102 sayılı TTK'nun 788. maddesi koşullarında yeniden çeki tedavüle çıkararak ciro etmesi halinde, ikinci tedavülden önceki ikinci cirantanın sorumluluğu kalmadığından, ikinci ciranta hakkında takip yapılamaz. Bu durumda, keşideci ,lehtar ciranta ve ilk cirantanın takip alacaklısına karşı sorumluluğu vardır. Zira ilk ciranta, çeki yeniden tedavüle çıkarmakla, ciro etmeden önceki durumuna döndüğünden ikinci cirantanın sorumluluk zinciri içinde yer alması mümkün değildir.
 
 …
@@ -184,6 +208,8 @@ Ceza davaları yönünden yapılan incelemede ise belirtilen iki dosyanın ilgil
 SONUÇ: Borçlunun temyiz itirazlarının kabulü ile, yukarıda yazılı nedenlerle 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesinin göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 373/1. maddesi uyarınca, Antalya Bölge Adliye Mahkemesi 12. Hukuk Dairesi’nin 03.02.2021 tarih ve 2020/1554 E.-2021/230 K. sayılı istinaf isteminin esastan reddine ilişkin kararının KALDIRILMASINA …
 
 ## Yargıtay 11. HD 2021/868 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/647379200)
 
 Davalı vekili, kambiyo senetlerinin sebepten ari olduğunu, bu çekin davalının eski kayınpederi tarafından söz verilen ve istekleri doğrultusunda boşanmanın gerçekleşmesi halinde daha sonra ödenecek bedel karşılığı verildiğini, çekte davalının sadece alonj üzerinde imzasının bulunduğunu, davalının bu çekin verilmesi nedeniyle mağdur olup dolandırıldığını, bu çek nedeniyle maddi ve manevi tazminat davaları açmadığı gibi çocuğunun velayetini de davacının oğluna bıraktığını savunarak davanın reddini istemiştir.
 
@@ -203,6 +229,8 @@ TTK’da alonj ile ilgili bir tanım yapılmamakta, ancak 6102 sayılı TTK’n�
 
 ## Yargıtay 12. HD 2020/9127 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/620496500)
+
 Çek, keşideci tarafından lehtar lehine düzenlenip, keşide edildikten sonra, lehtar tarafından tekrar keşideciye ciro edilmesi halinde, keşidecinin 6102 sayılı TTK'nun 788. maddesi koşullarında yeniden çeki tedavüle çıkararak ciro etmesi durumunda, ikinci tedavülden önceki lehtarın sorumluluğu kalmadığından, lehtar hakkında takip yapılamaz. Bu durumda, keşideci ile takip alacaklısı hamil arasında sorumluluk vardır. Zira keşideci, çeki yeniden tedavüle çıkarmakla, lehtar adına keşide etmeden önceki durumuna döndüğünden lehtarın sorumluluk zinciri içinde yer alması mümkün değildir.
 
 Bu açıklamalardan sonra, somut olayın incelenmesinde; takip dayanağı çekte ilk cironun lehta... Yağ ve Kimyasallar San Tic. A.Ş'ye ait olduğu, bundan sonraki cironun... Petrol ... A.Ş.' ye (keşideci) ait olduğu, daha sonra keşideci tarafından tekrar ciro edildiği ve ibrazdan önce takip alacaklısı... Kimya Dış Ticaret Ltd. Şti'nin cirosu bulunduğu görülmekle, çek tedavüle çıktıktan sonra ödenerek keşideciye döndükten sonra tekrar tedavüle çıktığından ikinci tedavülden önceki lehtarın sorumluluğu açıklandığı üzere bulunmamakta, ancak keşideci ile takip alacaklısı hamil arasında sorumluluk bulunmaktadır. Zira keşideci çeki yeniden tedavüle sokmakla lehtar adına keşide etmeden önceki durumuna dönmüştür. Çek ilk kez tedavüle çıktığı sırada ciranta olarak çek arkasında unvan ve imzaları yer alan kişiler yönünden değil, keşideci ile hamil arasında bir sorumluluk olduğundan, alacaklı ciranta tarafından çek lehdarı (ilk ciranta) hakkında takip yapılamayacağının kabulü gerekir …
@@ -213,6 +241,8 @@ SONUÇ : Borçlunun temyiz isteminin kabulü ile ... Bölge Adliye Mahkemesi 8. 
 
 ## Yargıtay 11. HD 2020/5848 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/626508900)
+
 İlk derece mahkemesince yapılan yargılama sonunda, davalı bankanın şubesi tarafından davaya konu çekin ibraz işlemlerinin Türkiye Cumhuriyeti Merkez Bankası Bankalararası Takas Odaları Merkezi Yönetmeliği'ne uygun olarak yapıldığı anlaşıldığından dava dışı ... Eskişehir Şubesinin ve davalı ...' nın yetkili hamil olduğunun kabulü gerektiği gerekçesiyle davanın reddine karar verilmiş, hükme karşı davacı vekili tarafından istinaf kanun yoluna başvurulmuştur.
 
 Bölge Adliye Mahkemesince, dava konusu çekin davacı şirket tarafından dava dışı Çağ Yapı Ltd. Şti. lehine keşide edildiği, çekin arka yüzünde lehtar şirketin beyaz cirosunun bulunduğu, davalı şirkete ait cironun hemen altında davalı bankanın Eskişehir şubesi tarafından yapılan takas işlemi ile karşılıksızdır kaşesinin yer aldığı, daha sonra muhatap bankanın çek sorumluluk bedelini ödediğine ilişkin kaşenin bulunduğu, bunun da altında davalı bankanın Eskişehir şubesinin beyaz cirosunun bulunduğunun anlaşıldığı, bu hali ile davalı bankanın kredi ilişkisi kapsamında çekin alındığı yönündeki savunmasının değerlendirilmesinde çekin yetkili hamili olduğu düşünülebilir ise de; davalı banka ve dava dışı muhatap banka tarafından mahkemeye gönderilen yazılarda davaya konu çekin dava dışı çek lehtarı Çağ Yapı Ltd.
@@ -222,6 +252,8 @@ Bölge Adliye Mahkemesince, dava konusu çekin davacı şirket tarafından dava 
 Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle muhakeme hukukuna ve maddi hukuka uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 11. HD 2020/5620 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/630516100)
 
 Davalı Özrenk Boya ve Gaziantep Boya Ltd. Şti. cevap sunmamıştır.
 

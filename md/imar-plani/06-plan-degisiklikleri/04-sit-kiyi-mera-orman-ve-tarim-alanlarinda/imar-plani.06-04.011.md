@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2020/1191 E., 2022/12390 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/899997000)
+
 Davacıların hissedarı oldukları Antalya İli, Alanya İlçesi, … Mahallesi, … ada, … (yeni … ada, … parsel) sayılı taşınmazın “park alanı”ndan çıkartılmasına yönelik 1/5000 ölçekli nazım ve 1/1000 ölçekli uygulama imar planı değişiklikleri yapılması istemiyle yapılan başvurunun reddine ilişkin Kültür ve Turizm Bakanlığının … tarihli, … sayılı işlemi ve aynı Bakanlığın 07/03/2008 tarihli işlemiyle onaylanan taşınmazı kapsayan 1/5000 ölçekli nazım ve 1/1000 ölçekli uygulama imar planlarının iptali istenilmiştir.
 
 …
@@ -46,6 +48,8 @@ Yine yukarıda yer verilen Yönetmelik maddelerine göre sahil şeritlerinin kı
 
 ## Danıştay 6. D. 2022/6831 E., 2022/12255 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/889986900)
+
 Davanın reddine karar verilmesi gerektiği savunulmaktadır.
 
 …
@@ -53,6 +57,8 @@ Davanın reddine karar verilmesi gerektiği savunulmaktadır.
 Yukarıda belirtilen hükümler uyarınca, Kıyı Kanununun Uygulanmasına Dair Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik'e ilişkin uyuşmazlığın Danıştay Altıncı Dairesinde, imar planlarına ilişkin uyuşmazlığın ise 2577 sayılı İdari Yargılama Usulü Kanununun 34. maddesine göre taşınmazın bulunduğu yer idare mahkemesinde çözümlenmesi gerektiğinden, ayrı yargı yerlerince değerlendirilerek sonuçlandırılması gereken söz konusu işlemlere karşı aynı dilekçeyle dava açılmasına olanak bulunmamaktadır.
 
 ## Danıştay 6. D. 2022/7580 E., 2022/12051 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/935095000)
 
 İstanbul İli, Silivri İlçesi, ... Mahallesi, ... pafta, ... parsel sayılı taşınmaza yönelik 10.12.2012 onay tarihli 1/5000 ölçekli Silivri Merkez Sahil Bölgesi Nazım İmar Planı değişikliği ile plan notlarının genel hükümler başlıklı 3. ve 5. maddelerinin iptali istenilmektedir.
 
@@ -76,6 +82,8 @@ Yukarıda özetlenen gerekçeyle taşınmazın 18. madde uygulama sınırı içe
 
 ## Danıştay 6. D. 2021/3250 E., 2022/12017 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885542300)
+
 Büyükşehir belediye meclisi üyesi olan davacılar tarafından, 06.04.2016 tarihli, 46 sayılı ilçe belediye meclisi kararı ile kabul edilen ve … tarihli, … sayılı büyükşehir belediye meclisi kararı ile onaylanan 2. Etap 1/1000 ölçekli Üsküdar Boğaziçi Gerigörünüm ve Etkilenme Bölgeleri Koruma Amaçlı Revizyon Uygulama İmar Planının iptali istenilmiştir.
 
 …
@@ -95,6 +103,8 @@ Kanunun yürürlüğe girdiği tarihte Boğaziçi gerigörünüm ve etkilenme b�
 Davalılar ve davalılar yanında müdahilin temyiz istemlerinin kısmen kabulüne, temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının, dava konusu işlemin iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun …
 
 ## Danıştay 6. D. 2020/8247 E., 2022/11739 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/880837200)
 
 İstanbul İli, Beykoz İlçesi, … Mahallesi, … pafta, … ada, … parsel sayılı taşınmaz üzerinde bulunan mevcut yapılara ilave ruhsatsız tek katlı yeni yapı yapıldığının tespit edildiğinden bahisle, 2960 sayılı Boğaziçi Kanununa göre İstanbul Büyükşehir Belediye Başkanlığı tarafından düzenlenen … tarihli, … sayılı yapı tatil tutanağı ile anıların yapıların yıkımına ilişkin işlemin iptali istenilmiştir.
 
@@ -119,6 +129,8 @@ Yukarıda özetlenen gerekçeyle yapı tatil tutanağı yönünden davanın redd
 
 ## Danıştay 6. D. 2019/21017 E., 2022/10706 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/873724000)
+
 Davacı tarafından ... sitenin ortasında yer alan dava konusu taşınmazın, sitenin kurulduğu tarihten bu yana, site kat malikleri ile yine kat maliklerince kurulan … Derneği tarafından özenle yeşillendirildiği, yöreye özgü yüzlerce endemik bitki ve ağaçların bu alana dikildiği, hepsinin tek tek belgelendirildiği, toplam 800 adet ağacın, söz konusu bölgeyi ormana çevirdiği ve yöre sakinlerinin oksijen kaynağı haline geldiği, plan değişikliği ile yeşil alanın yok edilerek yapı yoğunluğunun arttırıldığı, plan değişikliklerinin Mekansal Planlar Yapım Yönetmeliğine, şehircilik ve planlama ilkelerine aykırı olduğu ileri sürülerek dava konusu işlemin iptali istenilmiştir.
 
 …
@@ -134,6 +146,8 @@ Tatil Sitesinin ilgili Yönetmelikteki “kısmi yapılaşma” tanımına uydu�
 1\. 2577 sayılı İdari Yargılama Usulü Kanununun "İvedi yargılama usulü" başlıklı 20/A maddesi kapsamında kalan DAVANIN REDDİNE …
 
 ## Danıştay 6. D. 2018/5406 E., 2022/10276 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/896400900)
 
 Ankara İli, Çankaya İlçesi, … Mahallesi, … ada, … ve … parsel sayılı 82.474,00 m² yüzölçümlü taşınmazlara yönelik olarak 644 sayılı Kanun Hükmünde Kararname hükümleri ile 3194 sayılı Yasanın 9. maddesi uyarınca Çevre ve Şehircilik Bakanlığı tarafından … tarih ve … sayılı Olur ile onaylanan 1/5000 ölçekli nazım imar planı ve 1/1000 ölçekli uygulama imar planı ile dayanağı 1/25.000 ölçekli nazım imar planının iptali istenilmiştir.
 
@@ -160,6 +174,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2019/14753 E., 2022/9928 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/867099700)
+
 Mersin ili, Mezitli ilçesi, … Mahallesi, … ve … parsel sayılı taşınmazların "turizm tesis alanı" olarak işlevlendirilmesine ilişkin 1/1000 ölçekli uygulama imar planı değişikliği ve 1/5000 ölçekli nazım imar planı değişikliğinin onaylanmasına dair … tarihli, … sayılı Mersin Büyükşehir Belediye Meclisi kararının iptali istenilmiştir.
 
 …
@@ -177,6 +193,8 @@ Bu itibarla konusunda uzman bilirkişilerden oluşturulacak bilirkişi heyetiyle
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin …
 
 ## Danıştay 6. D. 2018/9602 E., 2022/7482 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/908213900)
 
 Ankara ili, Yenimahalle ilçesi, … Mahallesi … ada, … parsel sayılı taşınmazın "askeri alan (devlet mezarlığı)" ve "orman alanı" olarak ayrıldığı davalı Çevre ve Şehircilik Bakanlığı'nın 24.08.2016 tarih ve 9173 sayılı oluru ile 644 sayılı Kanun Hükmünde Kararname'nin 13/A maddesine göre re'sen onaylanan 1/5000 ölçekli koruma amaçlı nazım imar planı ve 1/1000 ölçekli koruma amaçlı uygulama imar planının iptali istemiyle açılan davada, dava konusu işlemin iptali yolunda verilen ... İdare Mahkemesinin … tarihli, E:…, K:… sayılı kararına karşı yapılan istinaf başvurusunun kabulü ile anılan mahkeme kararının kaldırılmasına ve davanın reddi yolunda … Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen … tarihli, E:…, K:… sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
 

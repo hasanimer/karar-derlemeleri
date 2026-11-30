@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 8. D. 2021/1541 E., 2025/5684 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170234100)
+
 …
 
 ...
@@ -44,6 +46,8 @@ Bu durumda, yukarıda açıklanan nedenlerle dava konusu idari para cezalarını
 2\. ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... gün ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 13. D. 2023/735 E., 2025/334 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209622300)
 
 …
 
@@ -69,6 +73,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin İdare Mahkemesi kara
 
 ## Danıştay 13. D. 2024/3317 E., 2025/225 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204179300)
+
 …
 
 ... İdare Mahkemesi'nce verilen ... tarih ve E:..., K:... sayılı kararda; 13/12/2020 tarihinde Uşak şehrini besleyen tek doğal gaz hattı olan davacı dağıtım şirketine ait çelik borunun hasar görmesi nedeniyle gazsız kalan dağıtım şebekesinin gazlanarak abonelere doğal gaz temininin yeniden sağlanması çalışmaları sırasında 14-15 Aralık tarihlerinde üç farklı adreste doğal gaz kaynaklı patlama meydana geldiği, söz konusu olaylar ile alakalı olarak davalı idare ve dağıtım şirketlerinin yatırımlarını inceleme ve raporlama hususunda yetkilendirilmiş dava dışı ... firmasının yetkilileri tarafından 13-17 Aralık tarihleri arasında yerinde yapılan inceleme ve denetim neticesinde, davalı idare tarafından ... tarihli "İnceleme ve Seyahat Raporu" ve ... firması tarafından ... sayılı "Durum Tespit Raporu"nun düzenlendiği, anılan raporlar kapsamında davalı idarece soruşturma başlatıldığı ve yapılan soruşturma sonucunda davacı şirket hakkında 14/12/2020 tarihinde meydana gelen 3. patlama ile alakalı olarak dağıtım şebekesinde çalışma koşullarının gerektirdiği mesleki eğitimi almış yeterli sayıda personel görevlendirilmediğinden bahisle dava konusu Kurul kararının tesis edildiği …
@@ -85,6 +91,8 @@ tarihinden itibaren işleyecek yasal faiziyle birlikte iadesine karar verilmesi 
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin İdare Mahkemesi kararına yönelik istinaf başvurusunun gerekçeli olarak reddi yolundaki ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:...
 
 ## Danıştay 4. D. 2024/582 E., 2024/7954 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1143014300)
 
 …
 
@@ -110,6 +118,8 @@ Temyize konu ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin ... tarih ve
 
 ## Danıştay 13. D. 2022/2211 E., 2024/4149 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178828400)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; dava konusu ödeme emrinin dayanağını teşkil eden ve davacı şirkete, sözleşmeli bayisi olan akaryakıt istasyonunda 30/06/2011 tarihine kadar otomasyon sistemi kurma yükümlülüğünü yerine getirmediğinden bahisle verilen idari para cezasının iptali istemiyle açılan davanın ... İdare Mahkemesinin ... tarih ve E:..., K:...... sayılı kararı ile reddedildiği, bu karara karşı yapılan istinaf başvurusunun reddi yönündeki ... Bölge İdare Mahkemesi ...İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının da temyiz incelemesi sonucunda Danıştay Onüçüncü Dairesinin 04/07/2019 tarih ve E:2019/9, K:2019/2394 sayılı kararı ile onanarak kesinleştiği, davacı şirket tarafından ileri sürülen hukuka aykırılık iddialarının ödeme emri aşamasında ileri sürülebilecek kanunda tahdidi olarak sayılan iddialardan olmadığı anlaşıldığından, kesinleşen kamu alacağının tahsili amacıyla düzenlenen ödeme emrinde hukuka aykırılık bulunmadığı sonucuna varılmıştır.
@@ -122,6 +132,8 @@ anlaşıldığından davacının bu iddialarına itibar edilmemiştir.
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin İdare Mahkemesi kararına yönelik istinaf başvurusunun reddi yolundaki ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı temyize konu kararında, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde sayılan bozma nedenlerinden hiçbirisi bulunmadığından, anılan kararın ONANMASINA …
 
 ## Danıştay 13. D. 2023/443 E., 2024/2326 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1094014100)
 
 Dağıtım lisansı sahibi davacı şirkete, dağıtım şebekesinde çalışma koşullarının gerektirdiği mesleki eğitimi almış yeterli sayıda personel görevlendirmediğinden bahisle 4646 sayılı Doğal Gaz Piyasası Kanunu'nun 9. maddesinin birinci fıkrasının (b) bendi uyarınca 957.406,00-TL idari para cezası verilmesine ilişkin ... tarih ve ... sayılı Enerji Piyasası Düzenleme Kurulu (Kurul) kararının iptali ve söz konusu cezanın ödenilen kısmının ödeme tarihinden itibaren işleyecek yasal faiziyle birlikte iadesine karar verilmesi istenilmiştir.
 
@@ -147,6 +159,8 @@ Dava konusu işlemin iptaline ve ...-TL'nin ödeme tarihinden itibaren işleyece
 
 ## Danıştay 4. D. 2023/8196 E., 2023/6020 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1042423400)
+
 …
 
 ... İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararda; işletme içerisinde hijyenin olmadığı, temiz olarak bulunmadığı, işletme içinde bayanların üzerin değiştirebileceği yerin olduğu, bayanların konsomatris olarak çalıştığı, işyeri açma ve çalışma ruhsatına aykırı faaliyette bulunduğunun tespit edildiği belirtilerek, işyerinin iş yeri açma ve çalışma ruhsatında belirtilen faaliyet konusuna uygun hale getirilmesi için Başkanlık makamının 15/10/2020 tarihli yazıyla 15 gün süre verilmesi sonrasında 28/10/2020 tarihinde, eksikliklerin giderilmesi için verilen süre dolmadan yapılan denetim üzerine eksiklikler giderilmediğinden dolayı işlem tesis edilmesinde hukuka uyarlık bulunmadığı sonucuna varılmıştır.
@@ -166,6 +180,8 @@ Temyize konu … Bölge İdare Mahkemesi ... İdare Dava Dairesinin … tarih ve
 
 ## Danıştay 13. D. 2018/2154 E., 2023/2765 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1016056500)
+
 …
 
 ... İdare Mahkemesi'nce verilen … tarih ve E:…, K:… sayılı kararda; davacı şirkete ait "…" adresli internet sitesine davalı idarece 03/09/2014 tarihinde erişim sağlandığı, erişim sağlanan site sayfalarının görüntülerinin alındığı, sitede, online canlı yardım bölümüne, online katalog bölümüne ve bu bölüm içinde, alkollü içki markaları ile satış fiyatlarına, bunların görsellerine ve açıklamalarına, şarap mahzeni bölümüne ve bu bölümde alkollü içki görselleri ve fiyatlarına, "arkadaşıma gönder" seçeneğine yer verildiğinin tespit edildiği, davacı tarafından da bu erişimin gerçeği yansıtmadığı ispat edilemediğinden, internet sitesinde tüketicilere yönelik alkollü içki ürünleri satış sistemi kurmak fiilinin işlendiği ve böylece 4733 sayılı Kanun'un 8. maddesinin beşinci fıkrasının (k) bendinin ihlâl edildiğinin sabit olduğu …
@@ -177,6 +193,8 @@ Temyize konu … Bölge İdare Mahkemesi ... İdare Dava Dairesinin … tarih ve
 Yukarıda özetlenen gerekçeyle dava konusu işlemin kısmen iptaline …
 
 ## Danıştay 13. D. 2021/2765 E., 2023/2133 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/920155800)
 
 …
 

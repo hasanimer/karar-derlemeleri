@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 15. HD 2016/1643 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/194988700)
+
 Dava, eser sözleşmesinden kaynaklanan menfi ve müspet zararın tazminine ilişkin olup, davalı davanın reddini savunmuş, mahkemece davanın kısmen kabulüne dair verilen karar, taraf vekillerince temyiz edilmiştir.
 
 Davacı vekili, müvekkili ile davalı ... Başkanlığı arasında, belediye sınırlarında bulunan ve kıyıdan dolgu yapılmak suretiyle kazanılan alan üzerine düğün salonu, lokanta ve çay bahçesi yapılıp ...-... tarihleri arasında ... yıl süreyle işletilmesi ve süre sonunda devredilmesi hususunda ... tarihli sözleşme imzalandığını, tesisin işletilmesi aşamasında Hazine tarafından müvekkiline karşı ... Asliye Hukuk Mahkemesi'nin ...
@@ -44,11 +46,15 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacının tüm temyiz itira
 
 ## Yargıtay 18. CD 2016/1454 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/218704200)
+
 Ruhsatsız veya ruhsata aykırı olarak bina yapma eylemi TCK’nın 184/1. maddesinde düzenlenmiş, müeyyide olarak da bir yıldan beş yıla kadar hapis cezası öngörülmüştür. Aynı maddenin 4. fıkrasında ise; “Üçüncü fıkra hariç, bu madde hükümleri ancak belediye sınırları içinde veya özel imar rejimine tâbi yerlerde uygulanır.” hükmüne yer verilmiştir.
 
 3194 sayılı Kanun’un 5. maddesinde mücavir alan; “imar mevzuatı bakımından belediyelerin kontrol ve mesuliyeti altına verilmiş olan alanlardır.” şeklinde tanımlanmış, sınırlarının belirlenmesi ise aynı kanunun 45. maddesinde, “Mücavir alan sınırları belediye meclisi ve il idare kurulu kararına dayanarak vilayetlerce Bakanlığa gönderilir. Bakanlık bunları inceleyerek aynen veya değiştirerek tasdik etmeye veya değiştirilmek üzere iadeye yetkilidir, mücavir alanın ilgili belediye sınırına bitişik olması gerekmez. Ayrıca, bu alanlar köyleri de ihtiva edebilir. Mücavir alandan çıkarılma da aynı usule tabidir. Bakanlık gerekli gördüğü hallerde mücavir alana alma ve çıkarma hususunda resen karar verebilir.” şeklinde düzenlenmiştir.
 
 ## Yargıtay 4. CD 2014/28636 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/95312100)
 
 TCK'nın 184/1. maddesinde ''Yapı ruhsatiyesi alınmadan veya ruhsata aykırı olarak bina yapan veya yaptıran'' kişilerin cezalandırılacağının düzenlenmesi ve sanığın, suça konu ruhsatsız inşaatın imzalamış olduğu kat karşılığı inşaat sözleşmesi ile müteahhit H.. A.. tarafından yapıldığını, inşaatın yapımı ile ilgilisinin bulunmadığını savunması karşısında; H. A.. hakkında suç duyurusunda bulunulması ve eğer müteahhit hakkında dava açılması halinde hukuki ve fiili irtibat nedeniyle davaların birleştirilip, TCK'nın 184. maddesinde düzenlenen imar kirliliğine neden olma suçunun 12.10.2004 tarihinde yürürlüğe girmiş olması hususu da gözetilerek sonucuna göre sanığın hukuki durumunun belirlenmesi gerekirken, eksik inceleme sonucu hüküm kurulması, …
 
@@ -56,17 +62,23 @@ Kanuna aykırı ve katılan G.. B.. vekilinin temyiz nedenleri yerinde görüld�
 
 ## Yargıtay 4. CD 2014/27314 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/95486900)
+
 TCK’nın 184/5. maddesinde yer alan "kişinin ruhsatsız ya da ruhsata aykırı olarak yaptığı veya yaptırdığı binayı imar planına ve ruhsatına uygun hale getirmesi halinde, birinci ve ikinci fıkra hükümleri gereğince kamu davası açılmaz, açılmış olan kamu davası düşer, mahkum olunan ceza bütün sonuçlarıyla ortadan kalkar" biçimindeki düzenleme ve sanık tarafından sunulan 16 Ocak 2013 tarihli temyiz dilekçesinde, inşaatı yıktığını ve kullanılmaz durumda olduğunu ancak yerel mahkeme tarafından keşif yapılmadığının belirtilmesi karşısında, sanığın söz konusu inşaatı eski hale getirip getirmediği araştırılarak, TCK'nın 184/5. maddesinin uygulama olanağının tartışılması zorunluluğu, …
 
 Kanuna aykırı ve sanık C.. D.. ve katılan Manisa Belediye Başkanlığı vekilinin temyiz nedenleri yerinde görüldüğünden tebliğnameye kısmen uygun olarak, HÜKMÜN BOZULMASINA …
 
 ## Yargıtay 4. CD 2013/20724 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/986310500)
+
 Sabıkası bulunmayan sanıklara yükletilen kendi arazilerine ruhsata aykırı bina yapmak suretiyle imar kirliliğine neden olma suçunun kişilere ve kamu idaresine karşı doğrudan bir zarara yol açtığının kanıtlanmamış bulunması ve ruhsatsız yapının eski hale getirilmesinin ise ancak TCK'nın 184/5 maddesinde öngörülen etkin pişmanlık hükmünün uygulanması bakımından gözetilebilmesi karşısında, sanıklar hakkında CMK'nın 231. maddesinde düzenlenen koşulların bu doğrultuda değerlendirilmesi gerekirken, "ruhsata aykırı binayı her zaman ruhsata bağlayarak cezayı tüm sonuçları ile ortadan kaldırma imkanı tanındığı" biçimindeki, yasal olmayan gerekçeyle hükmün açıklanmasının geri bırakılması hükümlerinin uygulanmaması, …
 
 Kanuna aykırı sanıklar ..., ... ve ... müdafiinin temyiz nedenleri ile tebliğnamedeki düşünce yerinde görüldüğünden HÜKÜMLERİN BOZULMASINA …
 
 ## Yargıtay 4. CD 2013/14227 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/975579800)
 
 Dairemiz kararlarında "özel imar rejimine tabi yerler"; 2960 sayılı Boğaziçi Kanunu, 2634 sayılı Turizmi Teşvik Kanunu, 2863 sayılı Kültür ve Tabiat Varlıklarını Koruma Kanun, 4562 sayılı Organize Sanayi Bölgeleri Kanunu gibi özel imar düzenlemeleri ve kısıtlamaları getiren yerler şeklinde anlaşılmaktadır. Nitekim 3194 sayılı İmar Kanunu'nun 4. maddesinde, belirtilen nitelikteki özel kanun hükümlerinin geçerliliği kabul edilmiştir.
 
@@ -78,11 +90,15 @@ Dairemizce verilen 27/03/2012 gün ve 2010/15293 esas, 2012/7059 sayılı bozma 
 
 ## Yargıtay 4. CD 2013/2882 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/969976600)
+
 Sabıkası bulunmayan sanığa yükletilen, kendisine ait arsaya ruhsata aykırı ilave kat yapmak suretiyle imar kirliliğine neden olma suçunun kişilere veya kamu idaresine karşı doğrudan bir zarara yol açmaması ve ruhsatsız yapının eski hale getirilmesinin ise ancak TCK'nın 184/5. maddesinde öngörülen etkin pişmanlık hükmünün uygulanması bakımından gözetilebilmesi karşısında, sanık hakkında CMK'nın 231. maddesinde düzenlenen hükmün açıklanmasının geri bırakılması hususunun uygulanma koşullarının bu doğrultuda değerlendirilmesi gerekirken, suçtan kaynaklanan zararın giderilmediği, suça konu yapıyı yıkmadığı, ruhsat almadığı biçimindeki yasal olmayan gerekçeyle hükmün açıklanmasının geri bırakılması hükümlerinin uygulanmaması, …
 
 Yasaya aykırı ve sanık ... müdafiinin temyiz nedenleri yerinde görüldüğünden tebliğnamedeki onama düşüncesinin reddiyle HÜKMÜN BOZULMASINA …
 
 ## Yargıtay 4. CD 2013/2374 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/974674700)
 
 Sanığın suça konu binanın yapımına 2004 yılının 10. ayında başlayarak 11. ayında bitirdiğini savunması, TCK'nın 184/1. maddesinde düzenlenen ruhsatsız veya ruhsata aykırı bina yapılması suçunun da 12/10/2004 tarihinde yürürlüğe girmiş olması karşısında, inşaatın yapım tarihinin tespiti açısından, mahallinde araştırma yapılıp, abonelik sözleşmeleri de incelenerek, sonucuna göre doğru suç tarihi de saptandıktan sonra sanığın hukuki durumunun belirlenmesi gerekirken, eksik soruşturma ve yetersiz gerekçe ile hüküm kurulması, …
 
@@ -92,6 +108,8 @@ Yasaya aykırı ve sanık ...'nın temyiz nedenleri ile tebliğnamedeki düşün
 
 ## Yargıtay 4. CD 2012/32506 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1002610100)
+
 Ruhsata aykırı yapılan bir kısım tadilatların İmar Kanunu'nun 32 ve 42. maddeleri uyarınca idari yaptırıma tabi bulunması, TCK'nın 184/1. maddesinde yapı ruhsatiyesi alınmadan veya ruhsata aykırı olarak bina yapan veya yaptıran kişinin eyleminin suç sayılması karşısında, sanığın ruhsatlı olan dairesinin balkonunu kapatarak odaya katması şeklindeki eyleminin, anılan maddede öngörülen "ruhsatsız veya ruhsata aykırı bina yapma" suretiyle imar kirliliğine neden olma suçunu ne şekilde oluşturduğu açıklanmadan, yetersiz gerekçeyle hükümlülük kararı verilmesi, …
 
 …
@@ -100,11 +118,15 @@ Yasaya aykırı ve sanık ...'in temyiz nedenleri ile tebliğnamedeki düşünce
 
 ## Yargıtay 4. CD 2012/27781 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/991354800)
+
 TCK'nın 184/1. maddesinde düzenlenen ruhsatsız veya ruhsata aykırı bina yapma suçunun, aynı maddenin 4. fıkrası uyarınca, belediye sınırları içinde veya özel imar rejimine tabi yerlerde uygulanabileceği, bilirkişi raporlarına göre sanık köy muhtarının, köy tüzel kişiliğine ait 1394 numaralı parsel içerisine yaptırdığı, iki adet binanın bulunduğu yerin belediyenin mücavir alanında kaldığı ve özel imar rejimine tabi olmadığının belirtilmesi karşısında, sanığın eyleminin TCK'nın 154/2 maddesi kapsamında değerlendirilip değerlendirilemeyeceği tartışılmaksızın, unsurları itibariyle oluşmayan imar kirliliğine neden olma suçundan hüküm kurulması, …
 
 Yasaya aykırı ve sanık ...'in temyiz nedenleri yerinde görüldüğünden, tebliğnamedeki onama düşüncesinin reddiyle, HÜKMÜN BOZULMASINA yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine …
 
 ## Yargıtay 4. CD 2012/25016 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/987964100)
 
 Sanığın suça konu binanın eski olduğunu, yıprandığı için tadilat yaptırdığını savunması, ruhsatsız veya ruhsata aykırı bina yapılması suçunu düzenleyen TCK'nın 184/1. maddesinin 12.10.2004 tarihinde yürürlüğe girmiş olması karşısında, inşaatın yapım tarihinin tespiti açısından, mahallinde araştırma yaptırılıp, abonelik sözleşmeleri de incelenerek, sonucuna göre sanığın hukuki durumunun belirlenmesi gerekirken, eksik araştırma ve yetersiz gerekçe ile hüküm kurulması, …
 
@@ -114,6 +136,8 @@ Yasaya aykırı ve sanık ...'ın temyiz nedenleri ile tebliğnamedeki düşünc
 
 ## Yargıtay 4. CD 2012/24767 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/979793600)
+
 1-5237 sayılı TCK'nın 184/1. maddesinde düzenlenen ruhsatsız ya da ruhsata aykırı bina yapılması suçunda, inşaata fiilen başlanılmasıyla suçun tamamlanmış olacağı, bundan dolayı sanığın ruhsatsız olarak yaptığı birinci katın kaba inşaatının bitirilerek, dış sıvasının yapımı sırasında tutanak düzenlenmiş olması karşısında; aynı Yasanın teşebbüse ilişkin 35. maddesinin uygulanmayacağının gözetilmemesi, …
 
 Sanığa yükletilen imar kirliliğine neden olma suçunda, kamunun uğradığı maddi (somut) bir zarar bulunmadığı ve TCK'nın 184/5. maddesindeki etkin pişmanlık düzenlemesinin, hükmün açıklanmasının geri bırakılması hükümlerinin uygulanmasına engel oluşturmayacağı gözetilmeden, yasal olmayan gerekçeyle sanık hakkında CMK'nın 231/5. maddesinin uygulanmasına yer olmadığına karar verilmesi, …
@@ -122,17 +146,23 @@ Yasaya aykırı, sanık ... müdafiinin temyiz nedenleri ile tebliğnamedeki dü
 
 ## Yargıtay 4. CD 2012/21400 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/980889100)
+
 5237 sayılı TCK'nın 184. maddesinin 1. fıkrasında düzenlenen ruhsatsız ya da ruhsata aykırı bina yapılması suçunda, inşaata fiilen başlamasıyla suçun tamamlanmış olacağı, teşebbüse ilişkin hükümlerin bu suçta uygulanmayacağı, sanığın belediye sınırları içinde kalan mesken halindeki bodrum zemin kat üzerine kolonların betonlarının dökülüp etrafının 1 metre yüksekliğinde tuğla ile örüldüğünün belirtilmesi karşısında 3194 sayılı İmar Yasası uyarınca yapı ruhsatiyesi alınmadan bina yapımına başlanmakla TCK'nın 184. maddesinin 1. fırkasındaki imar kirliliğine neden olma suçunun oluşacağı gözetilmeden yasal olmayan gerekçeyle beraat kararı verilmesi, …
 
 Yasaya aykırı ve katılan ... vekilinin temyiz nedenleri ile tebliğnamedeki düşünce yerinde görüldüğünden HÜKMÜN BOZULMASINA …
 
 ## Yargıtay 4. CD 2011/23842 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/992735600)
+
 TCK'nın 184/5.maddesinde yer alan "kişinin ruhsatsız ya da ruhsata aykırı olarak yaptığı veya yaptırdığı binayı imar planına ve ruhsata uygun getirmesi halinde, bir ve ikinci fıkra hükümleri gereğince kamu davası açılmaz, açılmış olan kamu davası düşer, mahkum olunan ceza bütün sonuçlarıyla ortadan kalkar" biçimindeki düzenlemeye göre; ... tarafından yıkılan binada, sanığın yıkım giderlerini ödeyip ödemediği sorularak giderlerin sanık tarafından karşılandığının belirlenmesi durumunda, düşme kararı verileceği gözetilmeden, eksik araştırma ve yetersiz gerekçe ile karar verilmesi, …
 
 Yasaya aykırı ve katılan ... vekilinin temyiz nedenleri yerinde görüldüğünden, tebliğnameye uygun olarak HÜKMÜN BOZULMASINA …
 
 ## Yargıtay 4. CD 2011/8408 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/43405600)
 
 Özel imar rejimine tabi yerler ise; belirli bir idari sınıra bağlı kalınmaksızın, ekonomik, kültürel, doğal ya da başka özellikleri gereğince ve kamu yararı nedeniyle İmar Kanunu’ndan farklı bir şekilde veya tamamlayıcı ve koruyucu nitelikteki imar usul ve esaslarının özel bir kanunla düzenlendiği yerleri ifade etmektedir. Bu nedenle özel imar rejimine tabi yerlerdeki ruhsatsız bina yapılması, yaptırılması eylemlerinin suç sayılması için belediye sınırları içinde olması değil, özel imar rejimine tabi bir yerde olup olmadığı ölçütü aranacaktır. Bu hususun da ilgili belediye veya valilikten sorularak saptanması gerekmektedir.
 

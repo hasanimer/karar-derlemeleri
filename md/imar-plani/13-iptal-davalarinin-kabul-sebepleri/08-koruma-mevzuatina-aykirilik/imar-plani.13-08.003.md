@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2020/3791 E., 2021/14084 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785349100)
+
 İstanbul İli, Beykoz İlçesi, … Mahallesi, … pafta … ve … sayılı parseller ile … ada … parsele ilişkin olarak Çevre ve Şehircilik Bakanlığının … tarih ve … sayılı oluru ile onaylanan ve 22/05/2017-20/06/2017 tarihleri arasında askıya çıkarılan 1/5000 ölçekli koruma amaçlı nazım imar planı ve 1/1000 ölçekli koruma amaçlı uygulama imar planlarının iptali istenilmiştir.
 
 …
@@ -41,6 +43,8 @@ gözeterek hazırlanmadığı, koruma amaçlı imar planlarının bütüncül ol
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … İdari Dava Dairesinin … tarih ve E:…
 
 ## Danıştay 6. D. 2021/663 E., 2021/7353 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/681908100)
 
 İstanbul İli, … İlçesi, … Mahallesi, … pafta, … ada, … parsel sayılı taşınmazın 12.07.2013 t.t’li 1/1000 ölçekli Paşaköy Deresi ve Kolları ile Yakın Çevresine Ait Uygulama İmar Planı değişikliğinde kamusal alanlara ayrılmak ve uzun yıllar kamulaştırılmamak suretiyle mülkiyet haklarının kısıtlandığından bahisle uğranıldığı ileri sürülen 30.000,00-TL (ıslah sonrası 52.440.000,00-TL) maddi zararın dava tarihinden itibaren işleyecek yasal faiziyle birlikte tazminine karar verilmesi istenilmiştir.
 
@@ -63,6 +67,8 @@ belirlenmesi suretiyle taşınmaz bedeli tespit edilerek uyuşmazlığın esası
 Davanın yukarıda özetlenen gerekçeyle kabulüne ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2021/62 E., 2021/522 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/673634900)
 
 Davacıya ait Muğla İli, Bodrum İlçesi, … Mahallesi, … Mevkii, … pafta, … parsel sayılı taşınmazı "Doğal ve Ekolojik Yapısı Korunacak Alan" kullanımında bırakan ve Çevre ve Orman Bakanlığının 09/03/2011 tarihli Oluru ile onaylanan Aydın-Muğla-Denizli Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planının iptali istenilmiştir.
 

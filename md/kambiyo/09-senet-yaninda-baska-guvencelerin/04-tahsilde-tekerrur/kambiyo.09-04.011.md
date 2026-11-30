@@ -33,6 +33,8 @@ bankanın yükümlülüğünde olduğundan KGF tarafından davadan sonra yapıla
 
 ## İstanbul BAM 12. HD 2024/309 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1017106700)
+
 Buna göre, mahkemece bilirkişi raporuna dayanılarak tespit edilen 529.837-TL cari hesap alacağından mahsup edilmiş olan 200.000-TL çek bedeline ilişkin önceki (+) kaydın, sonraki (-) kayıtla nötürlendiği tespit edilmiştir. Ancak bilirkişi bu işlemin muhasebe uygulamalarına uygun olmadığını belirtmiştir. Fakat muhasebe ilkelerine aykırı olarak yapılan kayıt açık hesapda doğan borca etkisi olmadığından, davanın çözümü için davacının davalıdan senet alınmayan ne kadar açık hesap alacağı olduğunun tespiti gerekmektedir. "Mevcut bir borç için kambiyo taahhüdünde bulunulması, tahsilde tekerrüre yer vermeyecek biçimde alacağın temel ilişkide talebine engel değildir." (Yargıtay kapatılan 19. HD'nin 2016/10886 E., 2699 K. sayılı ve 16/06/2016 tarihli; 2014/11052 E.,17097 K. sayılı ve 27/11/2016 tarihli ilamları).
 Mahkemece kambiyo takibine konu edilen çek, mükererrer olacağından ilamsız takibe konu açık hesap alacağından düşülmesi gerektiği gerekçesiyle karar verilmişse de,çeke dayalı ayrı bir icra takibi başlatılması tahsilde tekerrür olmamak üzere başlatılan temel ilişkiye dayalı icra takibine engel teşkil etmeyecektir.Tahsilde tekerrür olmamak kaydı ile icra takipleri aynı zamanda yürütülecektir. Davacı asıl davaya konu icra takibinde % 9,75 orandan 441.510-TL için 01/08/2017 tarihinden itibaren 79 gün için 9.317,07-TL,kalan miktar için 13/10/2017 tarihinden itibaren 6 gün için 141,57-TL olmak üzere toplam 9.458,64-TL işlemiş faiz talep etmiştir.Davacı davalıyı 20/07/2017 tarihli ve 10/10/2017 tarihli ihtarnamelerle temerrüde düşürdüğünden,davacı talep olunan miktar kadar işlemiş faize hak kazandığı hesaplanmakla asıl davada davaya konu icra takibine itirazın iptaline karar verilmesi gerekmektedir.
 İcra inkar tazminatının ise itiraz edilen asıl alacak ve işlemiş faizi içerecek şekilde toplam alacak üzerinden hesaplanıp hükmedilmesi gerekirken ,sadece asıl alacak üzerinden haesaplanması doğru değil ise de ,karar bu yönüyle istinaf edilmeyip kesinleştiğinden, davacı yararına yine asıl alacak üzerinden %20 oranda hesaplanan icra inkar tazminatı hesaplanmıştır.
@@ -43,6 +45,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusun
 
 ## İstanbul BAM 14. HD 2024/226 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1004894300)
+
 Esas sayılı dosyasında 01.10.2019 tarihinde yine aynı bedel üzerinden 30.000,00 TL tahsili amacıyla ilamsız icra takibi başlatıldığı, takipteki tutarın araç alımından kalan bakiye tutar olarak gösterilmiş olduğu, davacının iş bu davayı davalı tarafın muaccel herhangi bir borcu bulunmadığı gerekçesiyle açmış olduğu anlaşılmıştır. Mahkemece, tarafların iddia ve savunmaları alındıktan ve dosyaya icra dosya örnekleri ibraz edildikten sonra, yukarıda yer verilen gerekçelere istinaden davanın kısmen kabulüne karar verilmiştir. 12.11.2020 tarihli tashih şerhi ile davanın 9.200,00 TL kısmı yönünden alacağın muaccel olmaması nedeniyle borçlu olmadığının tespitine, fazla talebin reddine şeklinde hüküm değiştirilmiştir. Mahkemece, ticari defter ve kayıtlar üzerinde veya başka bir şekilde inceleme yaptırılarak bilirkişi raporu alınmamıştır. Ticari ilişki kapsamında düzenlenen bonoların vadeleri mahkemece resen değerlendirilerek borç ve alacak miktarları tespit edilmiştir. Yargılama aşamasında davalı tarafça davacı hakkında 10.01.2020 tarihinde 10.400,00 TL iki adet senet alacağı nedeniyle, tahsilde tekerrür olmamak kaydı ile İstanbul ... İcra Müdürlüğünün ...
 Esas sayılı dosyasında kambiyo senetlerine mahsus haciz yoluyla icra takibi başlatmıştır. Davacının iddiası davalı tarafça mükerrer tahsilatlar yapıldığı, davalı alacaklının elindeki kambiyo senetlerine rağmen ilamsız icra takibi başlattığı, söz konusu takiplerde hukuki yararın olmadığına ilişkindir. Davacı, dava dilekçesinde ve delilleri arasında ticari defter ve kayıtlara, ayrıca bilirkişi incelemesi ve diğer delillere dayanmıştır. Taraflar tacir olduğuna ve ticari defterlere de delil olarak dayandığına göre (kaldı ki mahkeme ticari davalarda defterlerin incelenmesine resen de karar verebilir (TTK m.83 f.1) uyuşmazlığın çözümünde ticari defterlerin incelenmesi gerekmektedir. Çünkü taraflar arasındaki araç alım satımına ilişkin sözleşme düzenlendiği ve bu kapsamda senetler düzenlendiği iddiası mevcuttur. Davacı tarafça düzenlenen her bir senet bedeli 5.200,00 TL dir. Davalı alacaklı tarafından ayrı ayrı 30.000,00 TL olarak iki ayrı genel haciz yoluyla icra takibi başlatılmıştır.
 
@@ -51,6 +55,8 @@ Takip sebebi olarak her ikisinde de aynı beyana yer verilmiştir. Alacak sebebi
 KARAR:Yukarıda açıklanan gerekçelerle;1-HMK'nın 353/1.a.6 maddesi uyarınca, ilk derece mahkemesinin istinafa konu kararının kaldırılmasına …
 
 ## İstanbul BAM 13. HD 2023/1970 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984625600)
 
 Dava, genel kredi ve kefalet sözleşmelerine dayalı alacağın tahsili amacıyla başlatılan ilamsız takibe vaki itirazın iptali istemine ilişkindir.
 

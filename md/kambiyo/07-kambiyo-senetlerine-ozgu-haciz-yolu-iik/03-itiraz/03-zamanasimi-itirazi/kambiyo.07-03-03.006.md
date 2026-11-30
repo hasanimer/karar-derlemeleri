@@ -23,11 +23,15 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 37. HD 2025/162 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1110357900)
+
 K A R A R:Büyükçekmece 1. Asliye Hukuk Mahkemesince, "...davacının dava dilekçesi ekinde kambiyo senedi sunduğu ve icra dosyasındaki takibin kambiyo senedine dayalı olduğu, bu nedenle dava kambiyo senedine dayalı itirazın iptali davası olup TTK 4. Maddesi uyarınca mutlak ticari dava olduğu..." gerekçesiyle görevsizlik kararı verilmiştir.Bakırköy 2. Asliye Ticaret Mahkemesi ise, "...Somut olayın incelenmesinde talep zamanaşımına uğramış bonoya dayalı olarak başlatılan icra takibine itirazın iptali istemine ilişkindir. Davacı ve davalı tarafın gerçek kişi ticari işletme kaydının bulunmadığı ve tutmakla mükellef oldukları ticari defter ve belgenin bulunmadığı dosya kapsamı ile sabittir. Taraflar arasındaki uyuşmazlığın TTK m.4/1'de belirtilen mutfak ticari dava niteliğinde olmadığı..." gerekçesiyle görevsizlik yönünde karar vermiştir.
 6100 sayılı HMK'nın 2/1. maddesinde “Dava konusunun değer ve miktarına bakılmaksızın malvarlığı haklarına ilişkin davalarla, şahıs varlığına ilişkin davalarda görevli mahkeme, aksine bir düzenleme bulunmadıkça asliye hukuk mahkemesidir.” hükmüne yer verilmiştir.6102 sayılı Türk Ticaret Kanunu'nun 5. maddesi uyarınca ticari davalar Asliye Ticaret Mahkemelerince görülerek karara bağlanır. Aynı Kanun'un TTK' nın 4/1. maddesine göre, her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları ile tarafların tacir olup olmadıklarına bakılmaksızın bu Kanunda öngörülen hususlardan doğan hukuk davaları ticari dava sayılır.Kambiyo senedinden kaynaklanan davalarda göreve ilişkin değerlendirme yapılırken senedin düzenlenmesine esas temel hukuki ilişki ve tarafların sıfatına da bakılması gerekmektedir.
 Somut olayda, zamanaşımına uğradığı hususunda uyuşmazlık bulunmayan davaya konu senedin, iddia olunduğu üzere, davacı ile emlakçı olan davalının birlikte yapmış oldukları taşınmaz al-sat işi nedeniyle düzenlendiği, senedin verilmesine esas uyuşmazlık, bu haliyle mutlak ticari dava niteliğinde olmadığı gibi sözleşmeye konu işin, kural olarak taraflara tacir sıfatını kazandıracak nitelikte bir iş olmadığı, diğer yandan davanın taraflarının gerçek kişi olduğu, ticaret sicil ve tacir olduklarını gösterir vergi mükellefiyet kayıtlarının bulunmadığı ve alacağın varlığı, TTK kapsamında değil, genel hükümlere göre belirleneceği nazara alındığında, uyuşmazlığın genel görevli mahkeme olan asliye hukuk mahkemesinde görülüp sonuçlandırılması gerekmektedir.
 
 ## Kayseri BAM 6. HD 2025/64 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108976800)
 
 Davalı vekili cevap dilekçesinde özetle; Davacı tarafın ikame ettiği dava usul ve yasaya aykırı olup bu sebeple de reddi gerekmekte olduğunu, davacı taraf açtığı dava kapsamında dava şartı arabuluculuk yoluna başvurmadan dava açmış olup bu sebeple de açılan davanın dava şartı yokluğundan reddine karar verilmesi gerekmekte olduğunu, davacı tarafın açtığı dava kapsamında icra takibinin tedbiren durdurulmasını talep etmiş olmasına rağmen dava kapsamında davacı tarafın takibin durdurulmasını tedbiren talep edemeyeceğini, zira eldeki dava takipten sonra açılmış bir menfi tespit davası olup bu tür davalarda tedbiren takibin durdurulmasına karar verilemeyeceğini, bu kapsamda Yargıtay 3.
 
@@ -49,6 +53,8 @@ Dosyanın yapılan ön incelemesinde; HMK'nın 344, 348 maddesine göre istinaf 
 
 ## İstanbul BAM 44. HD 2025/27 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1104951600)
+
 E. sayılı dosyasının incelenmesinde davalı alacaklı tarafından davacı borçlu ve diğer takip borçluları aleyhine 15/09/2012 tarih ve 5.700,00 TL bedelli çeke dayalı olarak 30/11/2012 tarihinde kambiyo senetlerine özgü icra takibi başlatıldığı, 14/01/2019 tarihinde dosyanın yenilenerek davacı borçluya yenileme emri tebliğ edildiği, davacı borçlu tarafından ihtirazı kayıtla 15/02/2019 tarihinde dosya kapak hesabı borcunun ödenerek, ödeme emrinin usulsüz tebliğ edildiği ve borçlu olmadıkları ve alacağın zamanaşımına uğradığı iddiasıyla icra hukuk mahkemesinde dava açıldığı görülmektedir. İstanbul Anadolu 15.
 İcra Hukuk Mahkemesinin 27/02/2019 tarihli , 2019/204 Esas, 2019/154 Karar sayılı ilamında 27/02/2019";"Takip konusu çekin vade tarihi 15/09/2012 olup, takibin başlatıldığı 30/11/2012 tarihinden davacı şirkete ödeme emrinin tebliğe çıkarıldığı tarihe kadar davacı yönünden herhangi bir işlemin yapılmadığı, TTK 750.maddede sayılmış olan zamanaşımını kesen sebepler, davalı tarafından ileri sürülmediğinden ve dosyada da bu yönde bir bilgi ve belge bulunmadığından takip konusu çekin davacı borçlu yönünden zamanaşımına uğradığı anlaşılmaktadır. bu nedenlerle zamanaşımı itirazı yerinde görüldüğünden iik 169/a-5. maddesi gereğince takibin durdurulmasına, ödeme emri tebligatının usulsüzlüğünün ve öğrenme tarihinin 13/02/2019 olduğunun tespitine," kesin olmak üzere karar verilmiştir. Davacı, İstanbul Anadolu 15. İcra Hukuk Mahkemesi 2019/204 Esas, 2019/154 Karar sayılı, 27/02/2019 tarihli kesin kararı ile usulsüz tebligat şikayeti ve zamanaşımı itirazı kabul edilip takibin durmasına karar verilmesine rağmen karar öncesi haciz baskısı altında İstanbul Anadolu ... İcra Müdürlüğü ...
 Esas sayılı dosyasına 15.02.2019 tarihinde ödenmek zorunda kaldıkları 11.417,68 T.L.'den18.02.2019'da karşı tarafa gönderilen 10.729,08 T.L.'nin 18.02.2019 tarihinden itibaren ticari avans faizi ile beraber tahsilini talep etmiş, mahkemece, "Somut olayda davacı taraf aleyhine yapılan kambiyo senetlerine mahsus haciz yolu ile takibin usulsüz tebligat sonucu kesinleştiği akabinde davacı tarafça icra hukuk mahkemesine şikayet yoluna başvurularak ; İstanbul Anadolu 15.
@@ -58,6 +64,8 @@ Esas sayılı dosyasına 15.02.2019 tarihinde ödenmek zorunda kaldıkları 11.4
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1- Davacı vekilinin istinaf isteminin KABULÜ ile, 2- İstanbul Anadolu 12. Asliye Ticaret Mahkemesinin 25/03/2022 tarih, 2020/447 E., 2022/218 K. Sayılı kararının 6100 Sayılı HMK'nın 353/1-b-2. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 43. HD 2024/1781 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1100606300)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "Dava, zamanaşımına uğramış bonoya dayalı başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.
 
@@ -76,6 +84,8 @@ Maddesi uyarınca dava açılması gereken 1 yıllık zamanaşımı süresi de d
 KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2024/1628 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1074865500)
 
 İlk Derece Mahkemesi Kararı: Mahkemece; "Davanın REDDİNE," karar verilmiştir.
 
@@ -112,6 +122,8 @@ Nitekim, davaya konu borcun takip sırasında ödenerek davanın istirdata davas
 
 ## Ankara BAM 22. HD 2024/1366 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1087339000)
+
 Davacı vekili; davaya konu çek, kambiyo senedi olarak değil, yazılı delil başlangıcı olarak kabul edilmeli ve genel zamanaşımı olan 10 yıllık zamanaşımı süresi göz önüne alınması gerektiği, Çek niteliğinden (kambiyo senedi vasfından) yoksun bir evrak/senet (yazılı delil başlandıgıcı) için zamanaşımı süresi, TTK 814 maddesine göre değil, TBK'nun 146.maddesine göre uygulanması gerektiğini, mahkemenin TTK 814. maddesindeki 3 yıllık zamanaşımına göre davanın reddine karar vermesinin hatalı olduğunu belirterek ilk derece mahkemesinin kararının kaldırılarak davanın kabulüne karar verilmesini istemiştir.
 
 …
@@ -126,6 +138,8 @@ Somut olayda, dava konusu çek süresinde bankaya ibraz edilmiş ve alacağın t
 
 ## İstanbul BAM 13. HD 2024/912 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1036095600)
+
 İcra Müdürlüğü'nün ... esas sayılı dosyası da dahil olmak üzere birden fazla icra dosyası hakkında Bakırköy 6 ATM'nin2022/351 esas sayılı dosyasında menfi tespit davası açıldığı, yapılan yargılama sonucunda, davacının açıkça dava konusu icra takipleri nedeniyle ibra edildiği, yapılan ibra nedeniyle de davacının dava konusu icra takipleri nedeniyle sorumluluğunun bulunmadığı sonucuna varılarak menfi tespit davasının kabul edildiği bu dosyanın istinaf aşamasında olduğu, İİK'nın 33-a maddesine göre ;"İlamın zamanaşımına uğradığı veya zamanaşımının kesildiği veya tatile uğradığı iddiaları icra mahkemesi tarafından resmi vesikalara müsteniden incelenerek icranın geri bırakılmasına veya devamına karar verilir. Alacaklı, icranın geri bırakılması kararının kesinleştiğinin kendisine tebliğinden sonra, zamanaşımının vakı olmadığını ispat sadedinde ve 7 gün içinde umumi mahkemelerde dava açabilir. Aksi takdirde icrası istenen ilamın zamanaşımına uğradığı hususu kesin hüküm teşkil eder. İcranın devamına karar verilmesi halinde 33 üncü maddenin son fıkrası burada da uygulanır " İİK'nın 71 maddesine göre;
 "Borçlu, takibin kesinleşmesinden sonraki devrede borcun ve ferilerinin itfa edildiğini yahut alacaklının kendisine bir mühlet verdiğini noterden tasdikli veya imzası ikrar edilmiş bir belge ile ispat ederse, takibin iptal veya talikini her zaman icra mahkemesinden istiyebilir. Borçlu, takibin kesinleşmesinden sonraki devrede borcun zamanaşımına uğradığını ileri sürecek olursa, 33 a. Maddesi hükmü kıyasen uygulanır." İİK 170/b maddesine göre; "61 inci maddenin ikinci, üçüncü, dördüncü ve beşinci fıkraları ve 62 ilâ 72 nci maddeler bu fasıl hükümlerine aykırı olmadıkça, kambiyo senetlerine mahsus haciz yolu ile takip hakkında da uygulanır." 6102 sayılı TTK'da kambiyo senetlerine ilişkin zamanaşımının ;
 
@@ -137,6 +151,8 @@ Somut olayda, dava konusu çek süresinde bankaya ibraz edilmiş ve alacağın t
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 37. HD 2024/222 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984973600)
 
 Asliye Hukuk Mahkemesi görevsizlik kararı verilmiş ise de icra takibine konu senetler incelendiğinde keşidecisinin davalı, lehtarının davacı, 02/02/2013 vade tarihli 9.000 USD, 05/10/2012 vade tarihli 2.750 USD, 05/08/2012 vade tarihli 1.500 USD, 05/09/2012 vade tarihli 1.500 USD bedelli senetler olduğu, icra takibinin 17/02/2016 tarihinde başlatıldığı, icra takibi başlatıldığı tarihte TTK'nun 749.maddesinde düzenlenen üç yıllık zamanaşımı süresinin geçtiği, zamanaşımına uğrayan bononun kambiyo senedi vasfını yitireceği, temel borç ilişkisi bakımından yazılı delil başlangıcı niteliğinde olacağı, davacı tarafından da icra takibinin kambiyo senetlerine özgü icra takibi olarak başlatılmadığı, davacı, davalı ve temlik iddiasına ilişkin olarak dava dışı ... yönünden tacir olup olmadıklarına ilişkin vergi dairelerine ve ticaret sicil müdürlüklerine yazılan müzekkerelere cevap verildiği, müzekkere cevaplarından davacı, davalı ve dava dışı ...'ın tacir sıfatının bulunmadığının anlaşıldığı, temel uyuşmazlık yönünden davanın TTK.nun 4. maddesi kapsamında mutlak veya nispi ticari dava olmadığı buna göre davanın genel hükümlere göre Asliye Hukuk Mahkemesi tarafından görülüp sonuçlandırılması
 gerektiği..." gerekçesiyle görevsizlik yönünde hüküm kurmuştur. 6100 sayılı HMK'nın 2/1. maddesinde “Dava konusunun değer ve miktarına bakılmaksızın malvarlığı haklarına ilişkin davalarla, şahıs varlığına ilişkin davalarda görevli mahkeme, aksine bir düzenleme bulunmadıkça asliye hukuk mahkemesidir.” hükmüne yer verilmiştir. 6335 sayılı Kanun'un 2. maddesi ile değişik 6102 sayılı Türk Ticaret Kanunu'nun 5. maddesi uyarınca ticari davalar Asliye Ticaret Mahkemelerince görülerek karara bağlanır. Aynı Kanun'un TTK' nın 4/1. maddesine göre, her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları ile tarafların tacir olup olmadıklarına bakılmaksızın bu Kanunda öngörülen hususlardan doğan hukuk davaları ticari dava sayılır.Somut olayda, davacı vekili, aynen "davalı, dava dışı ... Şube ile ... plakalı taksi ve plaka kiralaması üzerine anlaşma yapmış, ardından ... ile aynı aracın %50'lik kısmı için anlaşma yapıp sözleşme imzalamıştır.

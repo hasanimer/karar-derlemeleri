@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 8. D. 2023/3843 E., 2024/7172 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1139568300)
+
 Davacı tarafından; Erzurum ili, Çat ilçesi sınırları dahilinde ve davacı uhdesinde bulunan S:... sayılı IV. Grup İşletme ruhsat sahasından HES enerji iletim hattı geçirilmesine ilişkin, davalı idarenin ... tarih, E:... sayılı "ER:... no ile 380 kV Erzurum- Alpaslan 2 HES Enerji İletim Hattı Projesi Özel İzin Alanı" işleminin iptali istenilmiştir.
 
 …
@@ -42,6 +44,8 @@ Davacı tarafından, istemin reddi gerektiği savunulmuştur.
 2\. ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... gün ve E:..., K:... sayılı kararının yukarıda belirtilen gerekçeyle ONANMASINA …
 
 ## Danıştay 6. D. 2020/8392 E., 2024/6631 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1126972200)
 
 Ankara ili, Yenimahalle ilçesi, Atatürk Orman Çifliği, ... ve ... sayılı parsellere yönelik Çevre ve Şehircilik Bakanlığının ... tarihli ve ... sayılı kararıyla onaylanan "Göksu - Kardelen Mahallesi Bağlantı Yolu" 1/10.000 koruma amaçlı nazım imar planı değişikliği ile 1/1000 ölçekli koruma amaçlı uygulama imar planının iptali istenilmiştir.
 
@@ -65,6 +69,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin İdare Mahkemesi kara
 
 ## Danıştay 6. D. 2024/4230 E., 2024/6214 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108484300)
+
 Temyize konu kararda; yerinde yaptırılan keşif ve bilirkişi incelemesi sonucunda düzenlenen rapor ile dosyada yer alan bilgi ve belgelerin birlikte değerlendirilmesinden, dava konusu yapıya ait arşiv ve dava dosyasındaki bilgi ve belgeler ile uydu fotoğrafları incelendiğinde, yapıda sanat tarihi açısından önem arz eden geleneksel mimariye ait tarihi özelliğinin, estetik değerin, süslemenin veya süsleme elemanlarının görülmediği, ayakta kalan antik dönem yapıları ile daha geç dönemde yapılmış ... özelindeki tescilli olan kültür varlığı niteliğindeki yapıların cephelerindeki mimari görünümün taklit edilerek uygulama yapıldığı anlaşıldığından, parselde yer alan yapının geleneksel yapı olarak belirlenmesine ilişkin dava konusu ... Antik Kenti 1/1000 ölçekli koruma amaçlı revizyon uygulama imar planında hukuka ve mevzuata uyarlık bulunmadığı sonucuna varılmıştır.
 
 …
@@ -81,6 +87,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize 
 
 ## Danıştay 6. D. 2020/11172 E., 2024/5548 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1176303600)
+
 Samsun ili, İlkadım ilçesi, ... Mahallesi, ... ada, ... sayılı parsele ilişkin ... tarih ve ... sayılı büyükşehir belediye meclisi kararıyla onaylanan 1/5000 ölçekli nazım imar planı ile 1/1000 ölçekli uygulama imar planı değişikliğinin iptali istemiyle açılan davada, dava konusu işlemin iptali yolundaki ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararına karşı yapılan istinaf başvurusunun gerekçeli reddine dair ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen ... tarih ve E:..., K:... sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
 
 …
@@ -90,6 +98,8 @@ Samsun ili, İlkadım ilçesi, ... Mahallesi, ... ada, ... sayılı parsele ili�
 ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen ... tarih ve E:..., K:... sayılı karar ve dayandığı gerekçe hukuk ve usule uygun olup bozulmasını gerektirecek bir sebep bulunmadığından, anılan kararın ONANMASINA …
 
 ## Danıştay 6. D. 2023/4888 E., 2024/5141 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1172461200)
 
 Çanakkale İli, Eceabat İlçesi, ... Köyü, ... ada, ... parsel sayılı taşınmazı kapsayan alanda Gelibolu Tarihi Alanı Kültür ve Tabiat Varlıklarını Koruma Komisyonunun ... tarih ve ... sayılı kararıyla uygun bulunup, Kültür ve Turizm Bakanlığının ... tarih ve ... sayılı oluru ile onaylanan Kilitbahir Köy Yerleşim Alanı 1/5000 ölçekli Koruma Amaçlı Nazım İmar Planı ve 1/1000 ölçekli Koruma Amaçlı Uygulama İmar Planının iptali istemiyle açılan davanın reddi yolundaki ...İdare Mahkemesinin... tarih ve E:..., K:... sayılı kararına karşı yapılan istinaf başvurusunun reddine dair ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen... tarih ve E:..., K:... sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
 
@@ -102,6 +112,8 @@ hükümlerince belirtilen koşullara aykırılık teşkil etmediği, planın bü
 ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen ... tarih ve E:..., K:... sayılı karar ve dayandığı gerekçe hukuk ve usule uygun olup bozulmasını gerektirecek bir sebep bulunmadığından, anılan kararın ONANMASINA …
 
 ## Danıştay 13. D. 2023/2718 E., 2024/4999 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1136885400)
 
 Öncelikle adli yargıda dava açıldığı ve davanın görev yönünden reddine karar verilmesi üzerine 30 günlük süre içerisinde bakılan davanın açıldığı, İhale Şartnamesi ve Tanıtım Dokümanı'nda taşınmazın niteliği, imar durumu gibi değerini etkileyen tüm hususların açıklandığı, taşınmazın konut alanında bulunduğunun belirtildiği, turizm yatırımları olan bir şirket olduğundan taşınmazı da bu alanda yatırım yapmak amacıyla satın almak istenildiği, ihalenin üzerinde kaldığı, ancak imar planına karşı açılan davalarda verilen kararlar sonucunda söz konusu alanın plansız yer haline geldiği, imar durumunun turizm yatırımı yapmaya uygun olması değerlendirilerek ihalede yüksek bir bedel teklifinde bulunulduğu, ancak sözleşme imzalanarak devir gerçekleşmeden önce imar planına karşı açılan davada imar planlarının esastan iptaline karar verildiği, yargı kararı gereği imar planının aynı nitelikte yeniden yapılmasının imkansız hale geldiği, bu durumun ihale koşullarında esaslı bir değişiklik oluşturduğu ve tamamen kendisi dışında gerçekleşen bu hukuki duruma katlanmasının beklenemeyeceği, idari işlemlerin hukuka uygunluk karinesinden yararlandığı, ihaleye mevcut imar planları hukuka uygun kabul
 edilerek teklif verildiği, davanın varlığından haberdar olunmasının kesinlikle bu davaların sonucunda ortaya çıkacak olumsuz sonuçların kabul edileceği anlamına gelmediği, aksine davaya müdahil olunmasının imar durumunun korunmasına yönelik çaba gösterilmesi ve taşınmazı satın alma konusundaki irade ve iyi niyeti gösterdiği, ayrıca davalı idarece şartnameye, imar planlarına karşı açılmış/açılacak davaların hukuki sonuçlarının kendilerini bağlamayacağına dair bir hüküm ekleyebilecek olduğu, hiçbir basiretli tacirin imar durumunun olumsuz şekilde sonuçlanacağını bile bile teklif vermeyeceği, hayatın olağan akışına aykırı olduğu, elbette davanın lehe sonuçlanacağına bir garanti verilemeyeceği, ancak olumsuz sonuçlanan bir davanın sonuçlarının da görmezden gelinemeyeceği, ihalenin iptal edilerek yeni koşullara ve taşınmazın yeni imar durumuna göre tekrarlanması gerekirken, sözleşme imzalamaya zorlanmasının haklı bir yasal dayanağı ve nedeni olmadığı, haksız şekilde bir yaptırıma maruz kaldığı, kamu yararı bulunmadığı ileri sürülmektedir.
@@ -120,6 +132,8 @@ Tepesi'nin güneyindeki alanların, dava konusu çevre düzeni planında turizm 
 Beldesine ait sit alanları hariç 3038 hektar büyüklüğündeki alanı kapsayan revizyon+ilave 1/5000 ölçekli nazım imar planı ve 1/1000 ölçekli uygulama imar planlarının imar mevzuatına, planlama tekniklerine, şehircilik ilkelerine ve kamu yararına uygun olmadığı" gerekçesiyle söz konusu işlemlerin iptaline karar verildiği, anılan karara karşı yapılan temyiz başvurusu üzerine Danıştay Altıncı Dairesinin 12/10/2023 tarih ve E:2022/9183, K:2023/7402 sayılı kararıyla, "... Dava konusu planlama alanının 28/05/2009 tarih ve 27241 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Bakanlar Kurulu Kararı ile “..., ... ...-...
 
 ## Danıştay 6. D. 2023/2023 E., 2024/4850 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107622500)
 
 İstanbul ili, Beykoz ilçesi, ... mevkii, ... parsel sayılı taşınmazda inşa edilen yapıda set altı kapalı otopark yapılmasına ilişkin tadilat ruhsatı talebinin reddine yönelik Beykoz Belediye Başkanlığı İmar ve Şehircilik Müdürlüğünün ... tarih ve ... sayılı işlemi ile bu işleme dayanak gösterilen 22/07/2004 tarihli 1/1000 ölçekli ...-...-... ... Mevkii Koruma Amaçlı Uygulama İmar Planının 10 sayılı plan notunun iptali istenilmiştir.
 
@@ -143,6 +157,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin İdare M
 
 ## Danıştay 13. D. 2024/603 E., 2024/4827 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1123983300)
+
 İstanbul'da doğal ve kırsal alanların korunmasına, iklim krizi ve buna bağlı sorunların çözümüne yönelik olarak farklı ölçek ve kapsamlarda çeşitli programların yürütüldüğü, bu çalışmalardan olan İstanbul Vizyon 2050 Strateji Belgesi kapsamında belirlenen amaçlar içerisinde "doğal değerleri korumak, iyileştirmek ve onarmak, kentin iklim değişikliğine uyum kapasitesini ve yurttaşların iklim krizi mücadelesine katılımı artırmak" hususlarının yer aldığı, bu amaçlar altında öncelikle kuzey ormanları olmak üzere parçalanmış ekosistemlerin bütünleştirilmesi, bütünleşik kıyı alanları yönetimi yaklaşımı ile kıyı ve deniz ekosistemlerinin korunması, yapılaşmış kentsel alan içerisindeki biyo-kültürel alanların korunması, deniz ve kıyılardaki kirliliğin etkin atık yöntemiyle azaltılması hedeflerinin belirlendiği, İstanbul Doğal ve Kırsal Alanları Strateji Belgesi "Koru İstanbul"un tanıtımının 09/11/2023 tarihinde gerçekleştirildiği, bölge kapsamında vurgulanan ana temalar içinde doğal alanlarda sahip olunan bio çeşitliliği korumak ve yaşatmak, İstanbul'un doğal ve kırsal alanlarını iyileştirmek, tahrip olmuş alanları rehabilite ederek orman kırsal alan bütünlüğüne kazandırmak temalarının
 bulunduğu, ...'un İstanbul'da bulunan 222 kırsal mahalle arasında bulunduğu ve orman köyü statüsünde yer aldığı, köyden mahalle statüsüne alınan orman köyleri ve kırsal yerleşimlerdeki imar hareketlerinin tehdit ve tahrip unsuru olarak tanımlandığı İstanbul Doğal ve Kırsal Alanları Strateji Belgesi Raporundaki Projelerin Mekansallaştırılması Haritası'nda parselin bulunduğu bölgenin "kırsal nitelikli yerleşmelere yönelik projeler", "orman alanlarına yönelik projeler", "orman köylerine yönelik projeler" olarak tanımlanan özellikli bir ekosistem içerisinde yer aldığı, raporda bölgenin tehdit ve tahrip altında olduğunun vurgulandığı ve Şile kıyılarının özel statülü alanlar ve koruma alanları olarak tanımlandığı, Koru İstanbul kapsamında Şile kıyı alanlarına büyük önem verildiği, büyük kısmı 1. sahil şeridi ve 2. sahil şeridi içerisinde yer alan Şile ilçesi, ...
 Mahallesi, ... ada, ... parselin içerisinde oluşabilecek tehdit ve tahrip etkenlerinin engellenmesi ve söz konusu parsel ve çevresinin kırsal alan niteliğinin korunması hususlarının gözetilmesi gerektiği, parselin sahil şeridi dışında yer alan kısmında üretilecek plan kararlarının kuzey ormanları üzerinde yapılaşma baskısı oluşturma potansiyeli taşıdığı, İstanbul'un doğal ve kırsal alanlarını iyileştirmek, tahrip olmuş alanları rehabilite ederek orman ve kırsal alan bütünlüğünü kazandırmak amacına aykırı olan kararın gözden geçirilmesi gerektiği, ... Mahallesi ..., ..., ..., ... ve ... sayılı parsellerin 2. derece doğal sit alanı sınırları içerisinde ve kamusal donatı alanında kaldığı ileri sürülmüştür.
@@ -153,6 +169,8 @@ Bu itibarla, davacı tarafından söz konusu taşınmazların özelleştirme kap
 Derece Doğal Sit Alanı" içerisinde bulunsa da, bu durumun özelleştirme kapsam ve programına alınmalarına engel teşkil etmediği, özelleştirme sürecindeki işlemlerin taşınmazların sit alanı özelliği dikkate alınarak yapılacak hukuki ve teknik çalışmalara göre tesis edileceği, taşınmazların kullanımında sit alanları ile ilgili mevzuatın öngördüğü kurallara riayet edilmesi gerektiğinin açık olduğu ve 4046 sayılı Kanun'un genel gerekçesine, Kanun'da belirtilen ekonomide verimlilik artışı ve kamu giderlerinde azalma sağlama şeklindeki genel amaç ile Hazineye ait taşınmazların özelleştirme uygulamaları kapsamında değerlendirilmesinde geçerli olan kamuya gelir elde etme şeklindeki özel amaca ve özelleştirme ilkelerine uygun olduğu dikkate alındığında, dava konusu Cumhurbaşkanı kararında hukuka aykırılık bulunmamaktadır.
 
 ## Danıştay 6. D. 2022/6721 E., 2024/4728 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1115505800)
 
 Davacı tarafından, 2015 yılında onaylanan Balıkesir-Çanakkale Planlama Bölgesi 1/100.000 ölçekli çevre düzeni planına karşı dava açıldığı, Danıştay Altıncı Dairesince Kocaçeşme bölgesindeki tercihli kullanım alanı ve turizm tesis alanı ile Evreşe bölgesindeki gelişme alanı ile sanayi ve depolama alanına ilişkin iptal kararı verildiği, iptal kararı üzerine onaylanan plan değişikliğinde anlamlı bir değişiklik yapılmadığı, Kocaçeşme bölgesinde tarımsal potansiyelin araştırılmadığı, turizm dinamiğinin incelenmediği, Evreşe bölgesinde yalnızca 4 hektar tarım alanı ayrıldığı ve geri kalan alanda aynı plan kararlarının korunduğu, iptal gerekçelerinin tam olarak yerine getirilmediği ileri sürülmektedir.
 
@@ -166,6 +184,8 @@ Buna göre; davalı idarece, dava süreci içerisinde yargı kararı gereğince,
 
 ## Danıştay 6. D. 2020/11180 E., 2024/4234 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1093605100)
+
 Davacı tarafından mülkiyeti kendisine ait olan ve Spil Dağı Milli Parkı sınırları içerisinde bulunan taşınmazına kıl çadır kurulmasına, çocuklar için oyun bahçesi ve hobit evleri kurulmasına izin verilmediği, Spil Dağı Milli Parkı içersinde yer alan At Alanı mevkiinde oteller ve restoranların yapıldığı, yine taşınmazına 540 metre uzaklıkta taş ocağı işletilmesine izin verildiği, bu durumun Anayasanın eşitlik ilkesine ve mülkiyet hakkına aykırı olduğu bu nedenlerle dava konusu işlemin iptaline karar verilmesi gerektiği ileri sürülmüştür.
 
 …
@@ -173,6 +193,8 @@ Davacı tarafından mülkiyeti kendisine ait olan ve Spil Dağı Milli Parkı s�
 Anılan uzun devreli gelişme planının Genel Hükümler başlıklı 3.1 sayılı plan notunda: bu plan ve plan notlarında yer almayan konularda, 2873 sayılı Milli Parklar Kanunu, 3194 sayılı İmar Kanunu, 2565 sayılı Askeri Yasak Bölgeler ve Güvenlik Bölgeleri Kanunu, 2872 sayılı Çevre Kanunu, 2863 sayılı Kültür ve Tabiat Varlıklarını Koruma Kanunu ile Koruma Yüksek Kurulunun ilke kararları, 2634 sayılı Turizmi Teşvik Kanunu, 6831 sayılı Orman Kanunu, 4915 sayılı Kara Avcılığı Kanunu, 4342 sayılı Mera Kanunu, 3083 sayılı Sulama Alanlarında Arazi Düzenlemesine Dair Tarım Reformu Kanunu, 1380 sayılı Su Ürünleri Kanunu, 7269 sayılı Umumi Hayata Müessir Afetler Dolayısıyla Alınacak Tedbirlerle Yapılacak Yardımlara Dair Kanun, 5403 sayılı Toprak Koruma ve Arazi Kullanım Kanunu, 167 sayılı Yeraltı Suları Hakkında Kanun ile bu kanunların ilgili yönetmelikleri, Bitki Genetik Kaynaklarının Toplanması Muhafazası ve Kullanılması Hakkında Yönetmelik ile diğer ilgili kanun ve yönetmeliklere uyulması zorunlu olduğu düzenlenmiştir.
 
 ## Danıştay 6. D. 2021/1151 E., 2024/2016 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1063016700)
 
 Antalya İli, Gazipaşa İlçesi, … Mahallesi, … ada, … parsel sayılı taşınmazı da kapsayan alanda 3194 sayılı İmar Kanununun 18.maddesi uyarınca Gazipaşa Belediye Encümeninin … tarih ve … sayılı kararıyla onaylanan parselasyon işleminin ve dayanağı Kültür ve Turizm Bakanlığınca 28.06.2007 tarihinde onaylanan 1/1000 ölçekli koruma amaçlı uygulama ve 1/5000 ölçekli koruma amaçlı nazım imar planlarının iptali istenilmiştir.
 

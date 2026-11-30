@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 4. D. 2025/934 E., 2025/5143 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191109000)
+
 İstanbul İli, Beykoz İlçesi, ... Mahallesi, ... pafta, ... ada, ..., ... ve ... parsel sayılı taşınmazlarda ruhsat ve eki mimari projesine aykırı olarak inşai faaliyet yapıldığından bahisle, 2960 sayılı Boğaziçi Kanununun 11. ve 12. maddelerine istinaden davalı idare tarafından düzenlenen ... tarihli, ... sayılı yapı tatil tutanağı ile tutanakla tespit edilen ruhsata aykırı imalatların anılan Kanunun 13. maddesi uyarınca yıkımına ilişkin İstanbul Büyükşehir Belediye Encümeninin ... tarihli, ... sayılı kararının ve ... tarihli, ... sayılı İstanbul Büyükşehir Belediye Encümeni kararının davacının hissesine isabet eden (719.312,78 TL / 60 x 56) 671.358,59 TL para cezasına ilişkin kısmının iptali talep edilmiştir.
 
 …
@@ -47,6 +49,8 @@ Temyize konu ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin ... tarih ve
 
 ## Danıştay 6. D. 2023/8517 E., 2025/4960 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188725800)
+
 İstanbul İli, Şişli İlçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmazda bulunan ... kapı numaralı binada, ruhsata ve projesine aykırı imalat yapıldığından bahisle, 3194 sayılı İmar Kanunu'nun 42. maddesi uyarınca 286.113,19 TL para cezası verilmesine ilişkin ... tarih ve ... sayılı Şişli Belediye Encümeni kararının iptali istenilmiştir.
 
 …
@@ -64,6 +68,8 @@ Bu durumda; davacıya 18.037,85 TL para cezası verilmesine dair ... tarih ve ..
 Kararın, aynı Kanunun 42. maddesinin 6. fıkrası uyarınca tekerrür uygulanmasına (...-TL) ilişkin kısmının yukarıda belirtilen gerekçe ile ONANMASINA …
 
 ## Danıştay 6. D. 2022/8004 E., 2025/4317 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188495600)
 
 Antalya ili, Manavgat ilçesi, ...
 Mahallesi, ... ada, ... parsel sayılı taşınmaz üzerinde bulunan otelde ruhsata aykırı imalatlar yapıldığından bahisle 3194 sayılı İmar Kanununun 32. maddesi uyarınca düzenlenen 26/06/2020 tarihli inşaat durdurma zaptı ile mühürlenen yapıda davacı şirketçe mühür fekki yapılarak ilave imalatlar yapıldığından bahisle aynı Kanunun 32. maddesi uyarınca düzenlenen ... tarih, ... cilt ve ... sayfa nolu inşaat durdurma zaptının, söz konusu ruhsata aykırı uygulamaların ruhsata bağlanabilmesi için mühür fekki tutanağının tanzim tarihi olan 14/07/2020 tarihinden itibaren yapı sahibine 15 (on beş) gün süre verilmesine, verilen süre içerisinde imar mevzuatına uygun hale getirilmediği takdirde ilgilisince yıkılmasına, aksi halde Belediye tarafından yıktırılmasına ve aynı Kanunun 42. maddesi uyarınca davacıya toplam 3.351.519,60 TL idari para cezası verilmesine ilişkin ... tarih ve ... sayılı Manavgat Belediye Encümeni kararının ve söz konusu ruhsata aykırı uygulamaların yıkılmadığının tespit edildiğinden bahisle 20/08/2020 tarihinde belediye tarafından söz konusu aykırı uygulamaların yıkımının yapılacağının bildirimine ilişkin ... tarih ve E.... sayılı Manavgat Belediye Başkanlığı Yapı Kontrol
@@ -89,6 +95,8 @@ Yukarıda özetlenen gerekçeyle dava konusu encümen kararının yıkıma iliş
 
 ## Danıştay 6. D. 2022/9181 E., 2025/4307 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188186900)
+
 Antalya ili, Muratpaşa ilçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmazda 18/12/2020 tarihinde yapılan denetimde ruhsata aykırı yapılaşma olduğunun tespiti sonrası yapı tatil zaptındaki 265 m² olarak belirtilen kapalı kullanım alanının ölçümlerinin hatalı olduğuna yönelik itiraz üzerine davalı idarece yapılan kontrolde söz konusu alanın 202.53 m² olduğunun tespitine istinaden ... tarih ve ... sayılı Encümen kararında 265 m² üzerinden hesaplanan para cezasının iptal edilerek; 202,53 m² üzerinden 3194 sayılı İmar Kanununun 42. maddesi uyarınca 820.643,07-TL idari para cezası verilmesine ilişkin ... tarih ve ... sayılı Muratpaşa Belediye Encümeni kararının ve bu karara istinaden düzenlenen Muratpaşa Belediyesi Yapı Kontrol Müdürlüğünün ... tarih ve ... sayılı işleminin iptali istenilmiştir.
 
 …
@@ -113,6 +121,8 @@ Yukarıda özetlenen gerekçeyle yapı kontrol müdürlüğü işlemi yönünden
 
 ## Danıştay 6. D. 2022/2270 E., 2025/3400 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183707600)
+
 Muğla ili, Bodrum ilçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmazda bulunan (A) ve (G) blokta ruhsatsız imalatlar yapıldığından bahisle, 3194 sayılı İmar Kanununun 42. maddesinin 2. fıkrası uyarınca 594,972,57-TL idari para cezası verilmesine ilişkin ... tarih ve ... sayılı Bodrum Belediye Encümeni kararının iptali istenilmiştir.
 
 …
@@ -133,6 +143,8 @@ Bu durumda; dava konusu encümen kararında bahsi geçen 4.739,81 m² aykırıl�
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2022/4254 E., 2025/3395 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191052000)
 
 Kars ili, Merkez, ... Mahallesi, ... ada, ... parsel sayılı taşınmazda ruhsatsız yapı yapıldığından bahisle, 3194 sayılı İmar Kanununun 42. maddesi uyarınca verilmesi gereken 415.632,75-TL idari para cezasından, daha önce 24/10/2019 tarih ve 263 sayılı Belediye Encümen kararıyla verilen 91.866,93-TL cezanın mahsubu suretiyle kalan tutar olan 323.765,82-TL idari para cezası ile cezalandırılmasına ilişkin Kars Belediye Encümeninin ... tarih ve ... sayılı kararının iptali istenilmiştir.
 

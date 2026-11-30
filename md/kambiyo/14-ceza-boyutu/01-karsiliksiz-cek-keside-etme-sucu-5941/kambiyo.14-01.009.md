@@ -21,10 +21,14 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 17. HD 2024/1209 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1039567300)
+
 Yine davacıların davalı olarak gösterdikleri davalı ... Şti. yönünden açılan davada ... Ltd. Şti.’nin ticari kayıtlarında ... Şti.’nin defter ve kayıtlarına göre de, ... Ltd. Şti.’nin 701.944,33 TL borçlu olduğu, 31.12.2009 tarihi itibariyle mevcut olan bu alacak için ... Ltd. Şti.’nin İzmir 7. İcra Müdürlüğünün 2009/18517 Esas ve 2009/18518 Esas sayılı dosyalarıyla takip yaptığı, takiplerde 200.400,00 TL karşılıksız çek ve 500.000,00 TL bedelli karşılıksız çeke istinaden takiplerin yapıldığı, yapılan incelemede ... Ltd. Şti.’nin kesmiş olduğu 200.400,00 TL tutarlı faturada teslim alanını imzası bulunmayan satış gösterildiği, 500.000,00 TL tutarlı - 08.10.2009 keşide tarihli çeke ve diğer çeke 09.10.2009 tarihinde bankadan karşılıksız kaşesi vurulduğu, ... Ltd. Şti.’nin 10.06.2009- 30.06.2009- 31.08.2009- 16.09.2009 ve 29.09.2009 tarihlerinde ... Ltd. Şti.’ne aynı tutarlı çeklerin hem verildiği hem de geri alındığı, bu çeklerin ... Ltd.
 Şti. ile aynı tarih ve yevmiye fişlerinin içerisinde 3 firma arasında kayıtlar oluşturularak hatır çeki açıklamalarının yazıldığı, alınan en son bilirkişi raporunda önceki raporlardan farklı olarak görüş değiştirilerek çek iade bordrosu incelenmesi ile 200.400 TL tutarlı çekin icra takibi yapılmasına karşın ... Ltd. Şti. tarafından borçlu ... Ltd. Şti.’ne iade edilmesi nedeniyle 31.12.2009 tarihi itibari ile alacağının 516.344,30 TL olduğunun tespit edildiği, böylece İzmri 7. İcra Müdürlüğünün 2009/18518 E sayılı dosyası yönünden talep edilen 500.000 TL’lik çeke istinaden istenen 527.744,70 TL alacağın varlığının kabulü gerektiği belirtilerek ... Ltd. Şti.’ne karşı açılan davanın kısmen kabulü ile İzmir 7. İcra Müdürlüğünün 2009/18517 E sayılı dosyasında sıra cetvelinde ayrılan payının terkini ile yargılama gideri ve vekâlet ücreti dâhil olmak üzere öncelikle İzmir 1. ATM’nin 2009/791 ve 2009/792 E sayılı dosya davacıları, ... ve ...’ın alacağının garameten karşılanması için tahsisine, artan kısmın ... Ltd. Şti.’ne ödenmesine, davacıların İzmir 7. İcra Müdürlüğünün 2009/18518 E sayılı dosya yönünden alacakları bulunmadığından davanın reddine karar vermek gerekmiştir.
 
 ## İstanbul BAM 12. HD 2024/902 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1058401200)
 
 …
 
@@ -43,6 +47,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusun
 
 ## İstanbul BAM 13. HD 2024/822 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1033744100)
+
 Kıymetli Evrak Hukuku Esasları, 5941 Sayılı Çek Kanununun Yorumu ile Gözden Geçirilmiş 21. Baskı, İstanbul, 2013, Vedat Kitapçılık, s.
 372), çek yaprakları boş olarak kaybedilmiş dahi olsa kötü niyetli üçüncü kişiler tarafından doldurularak kıymetli evrak vasfını haiz gerçek bir çek gibi işlem görebileceği riski nazara alındığında müvekkilinin ciddi zarara uğrayacağından belirtilen çeklerin iptaline hükmedilmesi gerektiğini, Ticari hayatta sıklıkla kullanılan kıymetli evraktan biri olan çeke itibar edilmesi, kişilerin mülkiyet haklarının gözetilmesi ve işlem güvenliğinin sağlanması bakımından keşidecinin de boş çek yaprakları bakımından iptal davası açabileceğinin kabul edilmesi gerektiğini; doktrinde bu yönde görüşlerin de çoğunlukta olduğunu; zayi edilen boş çek yapraklarının ele geçirenler tarafından doldurularak, bankaya ibraz edildiğinde ödenmemelerinin mümkün olduğunu ancak, görünüşte çek vasfı kazandırılan senetlerin bedeli keşideciden istenebilecek hale geldiğinde, artık ödenmeleri gerekeceğini; bu durumda keşidecinin uzun yargılama sürelerini gerektiren menfı tespit davası açarak hukuken korunmasını beklemenin mağduriyetlere yol açabileceğinden çeke olan güveni sarsacağını; bu nedenle, yukarıdaki şartlar gerçekleştiğinde keşidecinin de zayi edilen boş çek yapraklarının iptal için dava açma hakkının olması
 gerektiğinin savunulduğunu (Gürühan, C., Çekin Zayi Olması ve Iptali, Ankara, 2011, Adalet Basım Yayın Ltd Şti. s.
@@ -56,6 +62,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6
 
 ## İstanbul BAM 12. HD 2024/611 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1038604000)
+
 İlgili genel müdür hakkında açılan savcılık soruşturmasında hukuki mahiyette denilmek suretiyle takipsizlik kararı verilmiştir.Davacı şirketçe genel müdürün görevine son verildiği, şikayete konu edildiği anlaşılmaktadır.Davacı şirketin yetkili temsilcileri tarafından imzalanmayan protokol davacıyı bağlayıcı nitelikde değildir.İcra Hukuk Mahkemesince ,anılan kıymetli evrak vasfı taşıyan karşılıksız çeklerin anılan protokole bağlı olarak borcun yenilenerek yeniden senetler alındığı gerekçesiyle kambiyo takibini iptal etmesi sonucunda açılan alacak davasında mahkemenin genel hükümlere göre yaptığı yargılamada protokolün geçerli olup olmadığını incelemesi mümkündür.İcra Hukuk Mahkemesi kararları takip hukuku bakımından etkili ise de kesin hüküm gücü bulunmamaktadır.Borcuna karşılık ,karşılıksız çekleri verdiğine karşı çıkmayan davalının ,çek keşide tarihlerinden 1 yıl süre geçmeden eldeki asıl davaya konu edildiği anlaşılmakla çek bedellerinden ,çek komisyonu ve karşılıksız çek tazminatından sorumlu tutulmasında isabetsizlik bulunmamıştır. Kambiyo takibi iptal edilen ,elinde kıymetli evrak vasfında çekleri olan davacının başvurabileceği başka bir hukuki yol da bulunmamaktadır.
 Davacının eldeki davayı açmasında hukuki yararı mevcuttur.Davalı vekilinin aksi yöndeki istinaf sebebi yerinde bulunmamaktadır.
 
@@ -65,6 +73,8 @@ kısım bakımından vekalet ücreti takdir edilmemesi ,davacı yargı giderinin
 HÜKÜM: Yukarıda açıklanan nedenlerle: 1-Davalı vekilinin asıl davaya yönelik istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2024/353 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009579200)
 
 Davalılar vekili cevap dilekçesinde özetle; açılan davayı kabul etmediklerini, TTK'nın Limited Şirkete ilişkin hükümleri gereği ortakların münferiden dava açma hakları bulunmadığını, öncelikle genel kurul yapılması ve Şirket adına dava açma kararının alınması gerektiğini, davalılardan ...'ın Şirket yetkilisi olmasının bu duruma engel teşkil etmediğini, zira, müvekkili ...'ın, dava konusu taşınmazlar bakımından işlemin tarafı olmadığını, müvekkili ...'ın her ne kadar işlemde imzası var ise de;
 "Şirket yetkilisi" olarak Şirket nam ve hesabına işlem gerçekleştirdiğini, dolayısıyla müvekkili ...'ın iş bu davada taraf olmaması nedeniyle davanın bu müvekkili yönünden pasif husumet yokluğu nedeniyle usulden reddi gerektiğini, dava konusu satış işleminde muvazaa söz konusu olmadığını, müvekkili ...'ın zor durumlarla mücadele edebilmek için oldukça yoğun uğraşlar verdiğini, şirkete finansman kaynağı yaratabilmek için uğraştığını, şirketi kendisinin ve eşinin aktif ve pasif malvarlığı ile desteklemek zorunda kaldığını, bu bağlamda müvekkili adına kayıtlı Bodrum'da bulunan yazlık niteliğinde 3.500.000,00 TL civarında değeri bulunan taşınmazı sırf hızlıca satılabilmesi için 2.350.000,00 TL'ye sattığını, 500.000,00 TL civarında bir kısım taşınmazın kendi borcuna ödendiğini, 1.750.000,00 TL 'lik kaynağın ...'ya aktarıldığını, bu sebeple şirkete ait taşınmazların, müvekkilleri aileye ait taşınmazın satılarak şirket için ödemiş olduğu paraya karşılık olarak ...'a devredildiğini, müvekkillerinin halen daha şirketin faydasına hareket ederek, ...'a ait olmasına rağmen dava konusu taşınmazlardan iki tanesini ...'nın alacaklıları ...

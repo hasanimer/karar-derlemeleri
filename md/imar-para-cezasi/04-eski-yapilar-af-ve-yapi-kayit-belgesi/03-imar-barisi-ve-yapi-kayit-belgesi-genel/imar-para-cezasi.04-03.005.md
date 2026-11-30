@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2019/18759 E., 2021/4367 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/670153900)
+
 İstanbul İli, Ümraniye İlçesi, ... pafta, ... ada, ... parsel sayılı taşınmaz üzerinde ruhsatsız yapı yapıldığından bahisle, 3194 sayılı İmar Kanununun 32. maddesi uyarınca yıkımına ve aynı Kanunun 42. maddesi uyarınca 45.042,25 TL idari para cezası verilmesine ilişkin ... günlü, ... sayılı ve ... günlü, ... sayılı Çekmeköy Belediye Encümeni kararlarının iptali istemiyle açılan davanın reddi yolundaki İdare Mahkemesi kararının Danıştay Ondördüncü Dairesinin 25/04/2017 tarih ve E:2012/10293, K:2017/2655 sayılı kararıyla; yıkıma ve 3194 sayılı Kanunun 42. maddesinin 2. fıkrasının (a) bendi uyarınca belirlenen temel para cezası ile (c) bendinin 7., 8. ve 12. alt bentlerine ilişkin kısmının onanması, idari para cezasının 42. maddenin 2. fıkrasının (c) bendinin 4., 6. ve 13. alt bentlerine ilişkin kısmının bozulması sonrasında, taraflarca yapılan karar düzeltme isteminin kısmen kabul edilerek, Danıştay Ondördüncü Dairesinin 27/12/2018 günlü, E:2018/138, K:2018/8260 sayılı kararıyla; temyiz incelemesi neticesinde verilen kararın yıkıma ilişkin kısmının kaldırılarak bozulması üzerine, bozma kararına uyularak, dava hakkında karar verilmesine yer olmadığı yolunda ...
 İdare Mahkemesince verilen ... tarih ve E: ..., K: ... sayılı kararın, yargılama giderleri ve vekalet ücretine ilişkin kısmının usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
 
@@ -38,6 +40,8 @@ giderlerini ödemesinin hakkaniyet ilkesi gereği olduğu, yine bu doğrultuda v
 
 ## Danıştay 13. D. 2020/2682 E., 2021/2208 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/675060400)
+
 Öncelikle, usule ilişkin olarak, 08/04/2019 tarihinde gerçekleştirilen ihalenin iptali istemiyle açılan davanın süresinde olmadığı, dava dilekçesinde dava konusu idarî işlemin tebliğ tarihinin gösterilmediği, öğrenme tarihi belirtilmek suretiyle düzenlenen dilekçenin zorunlu kanuni unsurları taşımadığı, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 15/b maddesi uyarınca davanın reddine karar verilmesi gerektiği ileri sürülmüştür.
 
 …
@@ -47,6 +51,8 @@ Bu itibarla, ihaleye konu taşınmazın özelleştirme kapsam ve programına al�
 taşınmazları değerlendirmek suretiyle kamuya gelir elde etme amacına uygun olarak gerçekleştirilen satış ihalesinde hukuka aykırılık bulunmadığı sonucuna varılmıştır.
 
 ## Danıştay 6. D. 2019/22013 E., 2021/1143 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/650453700)
 
 Gümüşhane ili, Merkez ilçesi, … Mahallesi, … ada, … parsel sayılı mera vasfındaki taşınmaz üzerinde ev ve ahır niteliğinde yapılarının bulunduğu ve bu yapılara ilişkin yapı kayıt belgesi düzenlendiği, daha sonra anılan taşınmazın kendisine satılması istenildiği ve imar barışı uyarınca yapılan düzenlemelere göre de taşınmazın edinilmesi mümkün olduğu halde, mera vasfındaki taşınmazın özel kanun kapsamında kaldığından satışının yapılamayacağının kendisine bildirildiği, bu hususun eşitliğe aykırı olduğu, zira belediyelere ait taşınmazlar üzerinde yer alan yapılar nedeniyle, belediyeler tarafından taşınmazların yapı sahiplerine satılabileceği, ancak hazine taşınmazları üzerinde yapısı olan vatandaşların taşınmazları edinemeyecekleri, oysa İmar Kanununda da hazine taşınmazlarının satışı yönünden herhangi bir ayrım yapılmadığı, bu nedenle iptali istenen hükümlerin eşitliğe ve İmar Kanununa aykırı olduğu ileri sürmektedir.
 
@@ -63,6 +69,8 @@ Bu yapıların tespitinin hızlı şekilde yapılabilmesini teminen, İmar Kanun
 Diğer yandan, doğal, tarihi ve arkeolojik sit alanları, kültür varlıkları, ormanlar, meralar ve kıyılar gibi korunması gereken alanlar, ilgili özel kanunlar ve düzenlemeler ile korunduklarından, bu alanlarda yapı kayıt belgesi düzenlenmiş olması, özel hükümlerin uygulanmasına engel teşkil etmemektedir.
 
 ## Danıştay 6. D. 2019/11812 E., 2020/9489 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/625055200)
 
 …
 
@@ -86,6 +94,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin .... İdare Mahkemesi
 
 ## Yargıtay 4. CD 2025/12599 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1169106700)
+
 İlk Derece Mahkemesince sanıklar hakkında imar kirliliğine neden olma suçundan verilen mahkûmiyet hükümlerine yönelik olarak Bölge Adliye Mahkemesi Ceza Dairesince istinaf başvurusunun esastan reddine karar verilmiştir.
 
 …
@@ -100,6 +110,8 @@ Kabule göre; İlk Derece Mahkemesince kaçak olarak mutfak yapıldığının ka
 Gerekçe bölümünde açıklanan nedenlerle Cumhuriyet savcısının temyiz istemi yerinde görüldüğünden, yukarıda tarih ve sayısı belirtilen incelemeye konu Bölge Adliye Mahkemesi Ceza Dairesi kararının, 5271 sayılı Kanun’un 302/2. maddesi gereği, Tebliğname’ye uygun olarak, oy birliğiyle BOZULMASINA …
 
 ## Yargıtay 5. HD 2025/8558 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190514700)
 
 Davacı vekili dava dilekçesinde özetle;davalılardan ...'ın İstanbul ili, .... ilçesi, ... köyü, 1232 parsel sayılı taşınmazda bulunan ...sitesi 181 nolu bağımsız bölüm maliki olduğunu, davalının imar projesine aykırı olarak haksız ve hukuka aykırı olarak 634 sayılı Kat Mülkiyeti Kanunu'na (634 sayılı Kanun) aykırı bir biçimde dairenin balkonlarını kapattığını, bahisle yapılan müdahalenin eski hale getirmesine karar verilmesini talep etmiştir.
 
@@ -120,6 +132,8 @@ Davalılar vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle u
 
 ## Yargıtay 4. CD 2025/6784 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1142960700)
+
 Sanık hakkında 25.06.2018 tarihli tutanak ile ruhsatsız zemin üzerine 1 kat kaçak yapı yaptığının tespit edilmesi ve 19.12.2018 tarihli yapı kayıt belgesinin bu yapıya ilişkin olması, 20.03.2019 tarihli tutanak ile sanığın 1 kat daha yaptığının belirlendiğinden üçüncü katın yapı kayıt belgesinden sonra yapıldığının sabit olması karşısında; İlk Derece Mahkemesinin sanığın mahkumiyetine dair kanaatinin hatalı olmadığı gözetilmeksizin yazılı şekilde karar verilmesi hukuka aykırı bulunmuştur.
 
 …
@@ -127,6 +141,8 @@ Sanık hakkında 25.06.2018 tarihli tutanak ile ruhsatsız zemin üzerine 1 kat 
 Gerekçe bölümünde açıklanan nedenlerle Bölge Adliye Mahkemesi Ceza Dairesi kararına yönelik Cumhuriyet savcısının temyiz istemi yerinde görüldüğünden HÜKMÜN, 5271 sayılı Kanun'un 302/2. maddesi gereği, Tebliğname'ye uygun olarak, oy birliğiyle BOZULMASINA …
 
 ## Yargıtay 4. CD 2025/5673 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1145413700)
 
 İmara aykırılığın giderildiğinin, İzmir Valiliği Çevre, Şehircilik ve İklim Değişikliği İl Müdürlüğü'nün 09.06.2021 tarih ve 10523 sayılı yazıları ile doğrulanarak yapı kayıt belgesinin yazıları ekinde gönderilmesi, düşme kararının yasal dayanağı olan 5237 sayılı Kanun'un 184/5. maddesinde; kişinin ruhsata aykırı olarak yaptığı veya yaptırdığı binayı imar planına ve ruhsata uygun hale getirmesi halinde açılan kamu davasının düşmesine karar verileceğinin düzenlenmesi ve sunulan yapı kayıt belgesinin suça konu aykırılığın tamamını kapsadığının anlaşılması karşısında, Mahkemenin düşme kararına dair inanç ve takdirinde hukuka aykırılık bulunmamıştır.
 
@@ -136,6 +152,8 @@ Gerekçe bölümünde açıklanan nedenlerle, Bölge Adliye Mahkemesi Ceza Daire
 
 ## Yargıtay 4. CD 2025/1390 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1124305400)
+
 Bozma üzerine yapılan yargılamada, Mahkemece sanığın imar barışından faydalanıp faydalanmadığı hususunda bilgi talep edilmesi üzerine ...'nın cevabi yazısında kendilerine sunulmuş herhangi bir yapı kayıt belgesi bulunmadığı bildirilmiş ise de; sanığın ilk sunduğu eksik ve hatalı bilgilere dayalı olarak düzenlendiği tespit edilen belgeden sonra 06.01.2022 tarihli ve 6040765 başvuru numaralı güncellenmiş yeni bir yapı kayıt belgesi sunması ve temyiz dilekçesine eklenen 25/01/2023 tarihli ve 410 numaralı Belediye Encümen kararında, suça konu taşınmaza ilişkin yapı kayıt belgesi alınmış olması nedeniyle uygulanan idari para cezası ve yıkım kararının iptal edildiğinin belirtilmesi karşısında; sanığın hukuki durumunun tereddüte mahal bırakmayacak şekilde belirlenmesi bakımından, anılan yapı kayıt belgesi ve Encümen kararının, Çevre ve Şehircilik Bakanlığı ile ilgili Belediyeden sorularak sonucuna göre sanığın hukuki durumunun tayin edilmesi zorunluluğu bozmayı gerektirmiştir.
 
 …
@@ -144,6 +162,8 @@ Gerekçe bölümünde açıklanan nedenlerle, Yerel Mahkemenin kararına yöneli
 
 ## Yargıtay 4. CD 2025/752 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1126151300)
+
 18.05.2018 tarih ve 30425 sayılı Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 7143 sayılı Kanun'un 16. maddesinde "Çevre ve Şehircilik Bakanlığı ve yetkilendireceği kurum ve kuruluşlara 31.10.2018 tarihine kadar başvurulması, bu maddedeki şartların yerine getirilmesi ve 31.12.2018 tarihine kadar kayıt bedelinin ödenmesi halinde Yapı Kayıt Belgesi verilebilir." şeklindeki düzenleme karşısında, sanığın yapı kayıt belgesini alması için gerekli başvuruyu yaptığını belirtmesi ve sanık müdafiinin temyiz dilekçesinde suça konu yerle ilgili yapı kayıt belgesi alındığını belirtip bir örneğini eklemesi karşısında, ilgili bakanlıktan suça konu yapı ile ilgili usule uygun yapı kayıt belgesi alıp alınmadığının sorulması gerekirken katılan kurum belediyeye sorularak eksik inceleme sonucu karar verilmesi, …
 
 …
@@ -151,6 +171,8 @@ Gerekçe bölümünde açıklanan nedenlerle, Yerel Mahkemenin kararına yöneli
 Gerekçe bölümünde belirtilen nedenlerle Yerel Mahkeme kararına yönelik sanık müdafiinin temyiz isteği yerinde görüldüğünden hükmün, 1412 sayılı Kanun'un 321. maddesi gereği, Tebliğnameye uygun olarak oy birliğiyle BOZULMASINA …
 
 ## Yargıtay 6. HD 2025/704 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1145726600)
 
 Davalı vekili cevap dilekçesinde; müvekkili ile davacı arasında imzalanan 03.07.2009 tarihli devir sözleşmesinin kanuni şekil ve şartlara uyulmadan düzenlendiğini, davada talep edilen 240.000,00 TL ile 100.000,00 € cezai şartın bu sözleşmelerde hüküm altına alındığını, sözleşmenin geçersiz olduğunu, müvekkili ile diğer davalı ... arasında imzalanan 25.03.2009 gün 04213 yevmiye no'lu sözleşme ile müvekkilinin sadece diğer davalı ...'ya karşı sorumluluk yüklendiğini, davacının feshini istediği akde dayalı olarak cezai şart talep edemeyeceğini, davacının ya akdi feshedip olumsuz zarar talep etmesi ya da akti feshetmeyip cezai şart talep etmesi gerektiğini, davacı ile diğer davalı arasında imzalanan sözleşme uyarınca inşaa edilecek 35 adet bağımsız bölümden 18 adedinin arsa sahibine, 17 adetinin ise yükleniciye ait olacağının kararlaştırıldığını, müvekkilinin 25.03.2009 tarihli sözleşmeyle yüklendiği edimleri süresi olan 15.12.2009 tarihi itibariyle yerine getirdiğini, ancak davacının inşaatları teslim almaktan imtina ettiğini, müvekkilinin mahkeme kanalı ile inşaatların iskâna hazır hale geldiğini tespit ettirdiğini ve davacıya anahtarları teslim hususunda noter kanalı ile 11.12.2009
 tarihinde ihtarname keşide ettiğini, davacının daha önce açtığı davada cezai şart talep ettiğini, bu davadan feragat ettiği için aynı nedenlerle cezai şart talep etmesinin mümkün olmadığını, davacının sözleşme uyarınca en az 15 bağımsız bölümün devrini vermesi gerekirken, 12 bağımsız bölümün devrini yaptığını, bu nedenle temerrüde düştüğünü, açılan davanın MK'nın 2. maddesine ve hakkaniyet ilkelerine aykırı olduğunu savunarak reddini istemiştir.
@@ -169,6 +191,8 @@ Bu durumda mahkemece yapılacak iş, yapı kayıt belgesi de eklenerek binanın 
 
 ## Yargıtay 4. CD 2024/11356 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1103479100)
+
 İncelenen dosyada; atılı suçlara konu taşınmaz ile ilgili olarak, her ne kadar söz konusu yapıya ilişkin olarak 14.09.2018 tarihli yapı kayıt belgesi örneği dosyaya sunulmuş ise de, dosyada mevcut bilirkişi raporunda, anılan yapının kaçak ve ruhsatsız olarak inşaa edildiği ve ruhsata bağlanmasının mümkün olmadığının belirtilmesi karşısında, 3621 sayılı Kanun'a aykırı olup olmadığı, kıyı kenar çizgisi içinde kalıp kalmadığı hakkında bir araştırma yapılmadığı, dolayısıyla her iki suç bakımından yapı kayıt belgesinin de geçerliliğinin devam edip etmediğinin tespit edilmediği anlaşılmakla, merciince itirazın kabulüne karar verilmesi yerine reddedilmesi hukuka aykırı bulunmuştur.
 
 …
@@ -176,6 +200,8 @@ Bu durumda mahkemece yapılacak iş, yapı kayıt belgesi de eklenerek binanın 
 Bandırma Sulh Ceza Hâkimliği'nin 10.02.2022 tarihli ve 2021/3608 değişik iş sayılı kararının, 5271 sayılı Kanun’un 309. maddesi gereği, oy birliğiyle KANUN YARARINA BOZULMASINA …
 
 ## Yargıtay 4. CD 2024/9653 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1084487800)
 
 3194 sayılı İmar Kanunu’nun geçici 16. maddesinde, sit alanı, kıyı, orman ve mera gibi özel kanunlara tabi olan ve yapılaşmanın kesin olarak yasaklandığı alanlarda bulunan yapıların imar barışından faydalanamayacağına ilişkin herhangi bir hüküm bulunmamaktadır. Ancak İmar Kanunu"nun "istisnalar" başlıklı 4. maddesi "2634 sayılı Turizmi Teşvik Kanunu, 2863 sayılı Kültür ve Tabiat Varlıklarını Koruma Kanunu, bu Kanun'un ilgili maddelerine uyulmak kaydı ile 2960 sayılı İstanbul Boğaziçi Kanunu ve 3030 sayılı Büyük Şehir Belediyelerinin Yönetimi Hakkında Kanun ile diğer özel kanunlar ile belirlenen veya belirlenecek olan yerlerde, bu Kanun'un özel kanunlara aykırı olmayan hükümleri uygulanır." hükmünü içermektedir. Buna göre özel yasalarla korunan alanlarda, İmar Kanunu hükümleri özel kanunlara aykırı değil ise uygulama alanı bulacaktır.
 Ayrıca Anayasa'nın "Tarih, Kültür ve Tabiat Varlıklarının Korunması" başlıklı 63., "Ormanların Korunması ve Geliştirilmesi" başlıklı 169., " Kıyılardan Yararlanma" başlıklı 43., "Tarım ve Hayvancılık ve Bu Üretim Dallarında Çalışanların Korunması" başlıklı 45. maddeleri, özel tahsis kararı olmadan imar barışı kapsamında yer almayan, kesin yapılaşma yasağı bulunan yerleri düzenlemektedir. 4342 sayılı Mera Kanunu'nun 4. maddesine göre "Mera, yaylak ve kışlakların kullanma ... bir veya birden çok köy veya belediyeye aittir. Bu yerler Devletin hüküm ve tasarrufu altındadır. Mera, yaylak ve kışlaklar; özel mülkiyete geçirilemez, amacı dışında kullanılamaz, zaman aşımı uygulanamaz, sınırları daraltılamaz." 3621 sayılı Kıyı Kanunu'nun 5 ve 6.maddelerinde "Kıyılar, Devletin hüküm ve tasarrufu altındadır. Kıyılar, herkesin eşit ve serbest olarak yararlanmasına açıktır. Kıyı, herkesin eşitlik ve serbestlikle yararlanmasına açık olup, buralarda hiçbir yapı yapılamaz; duvar, çit, parmaklık, telörgü, hendek, kazık ve benzeri engeller oluşturulamaz. Kıyı ve sahil şeritlerinden yararlanmada öncelikle kamu yararı gözetilir." biçiminde açıkça yapılaşma yasağına yer verilmiştir.
@@ -190,6 +216,8 @@ Gerekçe bölümünde açıklanan nedenlerle katılanlar vekillerinin temyiz ist
 
 ## Yargıtay 4. CD 2024/9504 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1083783400)
+
 1\. 7143 sayılı Kanunla eklenen 3194 sayılı İmar Kanunu'nun geçici 16 ncı maddesi gereğince "Çevre ve Şehircilik Bakanlığı ve yetkilendireceği kurum ve kuruluşlara 31.10.2018 tarihine kadar başvurulması, bu maddedeki şartların yerine getirilmesi ve 31.12.2018 tarihine kadar kayıt bedelinin ödenmesi halinde yapı kayıt belgesi verilebilir.” şeklindeki düzenleme karşısında ilgili bakanlıktan suça konu bina ile ilgili usule uygun yapı kayıt belgesi alıp almadığı sorulmadan ve sanığın aynı olay ile ilgili olarak önceden yargılanıp ceza aldığını beyan etmesi karşısında; bu husus ile ilgili olarak araştırma yapılmadan eksik araştırma ve inceleme sonucu hüküm kurulması, …
 
 …
@@ -198,6 +226,8 @@ Gerekçe bölümünde açıklanan nedenlerle Yerel Mahkemenin kararına yönelik
 
 ## Yargıtay 4. CD 2024/7648 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1059587100)
+
 Aşamalarda aldırılan bilirkişi raporlarında, suça konu depo inşaatının uydu görüntülerinden 02.06.2012 ile 21.07.2013 tarihleri arasında yapıldığının belirtilmesi, dosya arasında bulunan ve Mudanya Belediye Başkanlığı İmar ve Şehircilik Müdürlüğü'nün 23.03.2020 tarihli yazı ekinde sunulan teknik raporda, komisyon tarafından mahallinde yapılan inceleme ve araştırmada site sakinlerinin beyanlarından suça konu imalatların 31.12.2017 tarihinden önce yapılan imalatlardan olduğu, 21.07.2013 ve 10.11.2017 tarihli uydu görüntülerinden de söz konusu imalatların mevcut olduğunun gözlemlendiğinin belirtilmesi ve sanık tarafından alınan güncel yapı kayıt belgesinin dosyaya sunulması karşısında; delillerin değerlendirilmesinde hataya düşülerek yapı kayıt belgesinin suça konu imalatları kapsayıp kapsamadığı araştırılmayarak eksik incelemeyle yazı şekilde hüküm kurulması nedeniyle karar hukuka aykırı bulunmuştur.
 
 …
@@ -205,6 +235,8 @@ Aşamalarda aldırılan bilirkişi raporlarında, suça konu depo inşaatının 
 Gerekçe bölümünde açıklanan nedenlerle sanık müdafiinin temyiz istemi yerinde görüldüğünden Bölge Adliye Mahkemesi kararının 5271 sayılı Kanun'un 302 nci maddesinin ikinci fıkrası gereği, Tebliğname'ye aykırı olarak, oy birliğiyle BOZULMASINA …
 
 ## Yargıtay 4. CD 2024/7096 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1056735800)
 
 İlk Derece Mahkemesince kurulan hükme yönelik sanık müdafii tarafından istinaf başvurusu sonucunda, yukarıda tarih ve sayısı bildirilen incelemeye konu İzmir Bölge Adliye Mahkemesi 6.
 
@@ -217,6 +249,8 @@ Sanık hakkında kurulan hükme yönelik temyiz sebeplerinin incelenmesinde, dos
 Gerekçe bölümünde açıklanan nedenlerle İzmir Bölge Adliye Mahkemesi 6. Ceza Dairesinin kararında katılan Kurum vekilince öne sürülen temyiz sebepleri ve 5271 sayılı Kanun'un 289 uncu maddesinin birinci fıkrası ile sınırlı olarak yapılan temyiz incelemesi sonucunda hukuka aykırılık görülmediğinden, 5271 sayılı Kanunun 302 nci maddesinin birinci fıkrası gereği, Tebliğname'ye uygun olarak, oy birliğiyle TEMYİZ İSTEMİNİN ESASTAN REDDİ İLE HÜKMÜN ONANMASINA …
 
 ## Yargıtay 4. CD 2024/6628 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1055876100)
 
 Sanık savunması, Çevre ve Şehircilik İl Müdürlüğü'nün 29.07.2021 tarihli cevabi yazısı, yapı kayıt belgesi çıktısı ve tüm dosya kapsamı dikkate alındığında, kurulan hükümde, Yargıtay tarafından düzeltilmesi mümkün görülen "5237 sayılı Kanun'un 184 üncü maddesinin beşinci fıkrası ve 5271 sayılı Kanun'un 223 üncü maddesinin sekizinci fıkrası uyarınca kamu davasının 'DÜŞMESİNE' yerine 'DÜŞÜRÜLMESİNE' karar verilmesi" hususu dışında bir hukuka aykırılık görülmemiştir.
 

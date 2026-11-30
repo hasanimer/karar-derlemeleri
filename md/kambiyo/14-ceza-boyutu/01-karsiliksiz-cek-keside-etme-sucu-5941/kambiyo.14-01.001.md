@@ -34,6 +34,8 @@ Mahkemece yapılan ve başvurucu ile müdafiinin katılmadığı 22/5/2018 tarih
 
 ## Yargıtay HGK 2024/82 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008178400)
+
 Davacı vekili; müvekkilinin siparişe konu mal karşılığı davalı şirkete avans olarak 06.09.2016 ve 15.09.2016 keşide tarihli her biri 156.900,00 TL bedelli çekleri teslim ettiğini, davalı şirketin siparişe konu demir malzemelerini eksiksiz teslim edeceğini ve teslim edememesi durumunda çeklerin bedelsiz kalacağını taahhüt etmesine rağmen mal teslimini gerçekleştirmeden çekleri diğer davalı bankaya kullandığı kredilerin teminatı olarak teslim ettiğini, bedelsiz kalan çeklerin rehin cirosuyla devri nedeniyle davalı bankanın herhangi bir hak talebinde bulunamayacağını ileri sürerek bedelsiz kalan çekler nedeniyle müvekkilinin borçlu olmadığının tespitine karar verilmesini istemiş, yargılama sırasında çeklerin bedelinin ödenmesi sebebiyle bu bedelin davalı bankadan istirdadına karar verilmesini talep etmiştir.
 
 …
@@ -50,6 +52,8 @@ Başka bir ifadeyle; 5941 sayılı Çek Kanunu'nun 8 inci maddesinin üçüncü 
 
 ## Yargıtay HGK 2022/1494 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858790900)
+
 Çek Kanunu'nun 5. maddesi, hamile değil bankaya bir yükümlülük yüklemektedir. Dolayısıyla, bankanın bu yükümlüğünü ihlâlinden, hamil aleyhine bir sonucun doğması düşünülemez. Buna bağlı olarak Çek Kanunu'nun 5. madde hükmü bir düzen hükmü olup, bankanın hükümde öngörülen yükümlülüklerini (hamilin imzasını almak, çekin ön ve arka yüzü fotokopisini çekmek, bu fotokopiyi saklamak) yerine getirmemesinin yaptırımı, 15. madde uyarınca para cezasıdır. O hâlde, çekin bankaya ibrazı sırasında 5. maddede öngörülen imzayı atmayan hamilin, artık bu sıfatını kaybettiği düşüncesiyle, takibe geçmeden önce imza atmak için çekin arkasında yer arama veya bunun yerine takip talebine çek tevdi bordrosunu ekleme çabası, yersiz ve gereksizdir. Çeki elinde bulunduranın veya icra takibi yapanın yetkili/meşru hamil sıfatı 5. maddede sözü geçen imzanın atılıp atılmadığı dikkate alınmadan 6762 sayılı TTK'nın 702. maddesine göre (ayrıca bkz. m. 713) tayin ve tespit edilecektir.
 Dolayısıyla, çekin bankaya ibrazı sırasında Çek Kanunu'nun 5. maddesi hükmünde öngörülen imzayı atmayan hamil, müracaat hakkını kullanabileceği gibi çeki (gecikmiş) ciroyla da devredebilir (6762 sayılı TTK m. 705) ve böyle bir devir hâlinde sözü edilen imzanın bulunmaması ciro zincirinde kopukluk yaratmaz (Kırca, İsmail: Çek Hukukuna İlişkin Muhtelif Sorunlar, Bankacılar Dergisi, sayı 71, 2009, s. 97-98).
 
@@ -62,6 +66,8 @@ Bu durumda takibe konu çeki M.T.B. İç ve Dış Tic. Ltd. Şti.’den temlik c
 Alacaklı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında belirtilen nedenlerden dolayı 5311 sayılı Kanun ile değişik İİK’nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 371. maddeleri uyarınca BOZULMASINA …
 
 ## Yargıtay HGK 2022/990 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/794717200)
 
 Davacı vekili dava dilekçesinde; müvekkili şirket ile davalı ... Değerli Madenler Oto.
 
@@ -79,6 +85,8 @@ Davalı ... vekilinin temyiz itirazlarının kabulü ile direnme kararının Öz
 
 ## Yargıtay HGK 2019/1176 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579497800)
+
 Yerel Mahkemece; çeki takibe koyan bankanın lehtar veya ciranta olarak çeki elinde bulundurmadığı, dolayısı ile çekin hamili olmadığı, alacaklı bankanın sadece çeki takasa sunan aracı banka olduğu, çekin alacaklı bankaya yetkili hamil tarafından ibraz edildiği ve alacaklının bu ibraz üzerine muhatap bankaya vekâleten çekin karşılıksız olup olmadığını sorgulayarak karşılıksız kaşesi vurduğu, bu durumun alacaklı bankayı çekin yasal hamili konumuna getirmeyeceği, alacaklının çeki beyaz ciro olarak elinde bulundurduğu kabul edilse bile karşılıksız kaşesindeki ifadeye göre bunun da kabulünün mümkün olmadığı gerekçesiyle evrak üzerinden davanın (şikâyetin) kabulü ile takibin iptaline karar verilmiştir.
 
 …
@@ -92,6 +100,8 @@ Yukarıda açıklanan ilke ve kurallar ışığında takip konusu çeki beyaz ci
 SONUÇ: Alacaklı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay HGK 2018/1336 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/457002700)
 
 Davacı vekili, davalılardan ..... Stor ve Ahşap Parke San. ve Tic. Ltd.
 
@@ -120,6 +130,8 @@ S O N U Ç: Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararı
 
 ## Yargıtay HGK 2018/1320 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/421401200)
+
 Davalı taraf davalının Alpino şirketine genel müdürlük onayı ile kredi kullandırdığını, firmanın kredisinin 50.000,00 TL den 250.000,00-TL ye genel müdürlük onayı ile çıkarıldığını, Bayfa şirketi ile ilgili olarak da bu firmaya verilen kredide de şube müdürünün hiçbir kararının mevcut olmadığını belirterek davanın reddini savunmuştur.
 
 Mahkemece, bankacılık sektöründe verilen kredilerin bir bölümünün dönmemesi piyasa koşullarına bağlı olduğundan ve tüm verileri inceleyip bilirkişi heyetince de davalı tarafından verilen kredinin dönmemesinin ekonomik krizden kaynaklandığı tespit edildiğinden yine dosyada yer alan bilgilerden davalının müdür olduğu ve bankada çalıştığı dönemde olumsuz her hangi bir durumunun olmadığı, kredinin tahsili konusunda gerekli çabayı gösterdiği, yine kredinin genel müdürlük onayı ile verildiği, teminatların da genel müdürlükçe bilinen teminatlardan olduğu bunun bilinmesine rağmen soruşturma açılana kadar her hangi bir müdahalede bulunulmadığı gibi davalının banka müdürü olarak geçirdiği teftişlerde de bunun tenkit konusu yapılmadığı davalı ile kredi kullandırılan firma arasında her hangi bir menfaat birlikteliğine de dosya kapsamında rastlanmadığından davalının verilen kredinin dönmemesi nedeni ile tazminatı gerektirir her hangi bir kusurlu davranışı da tespit edilmediği gerekçesiyle davanın reddine karar verilmiştir.
@@ -141,6 +153,8 @@ S O N U Ç: Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararı
 
 ## Yargıtay HGK 2016/427 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/233329700)
+
 Davalı banka vekili, davanın reddi ile %40 tazminatın davacıdan tahsili gerektiğini savunmuştur.
 
 Mahkemece, yapılan yargılama, toplanan deliller neticesinde, davacının, dava ve takip konusu 5 adet çeki bankaya ibraz ettiği, çeklerden yalnızca bir tanesinin takas odasına ibraz edildiği, bankanın hukuken sorumlu olduğu 3167 sayılı Yasa’nın 10.maddesinde belirtilen sorumluluk tutarını ödemediği, bankanın asıl hamile karşı ödeme sorumluluğu bulunduğundan takas odasına ibrazın bankanın sorumluluğunu kaldırmayacağı gerekçesiyle davanın kabulü ile icra takip dosyasında itirazın iptali ile takibin devamına, alacak likit olduğundan davacı lehine icra inkar tazminatına hükmedilmesine karar verilmiş, hüküm davalı banka vekili tarafından temyiz edilmiştir.
@@ -158,6 +172,8 @@ Hukuk Genel Kurulu'ndaki görüşmeler sırasında bir kısım üyelerce; uyuşm
 S O N U Ç : Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarıda gösterilen ilave gerekçe ve Özel Daire bozma kararında gösterilen nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay HGK 2014/658 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/84469500)
 
 Davalı 3.kişi vekili, müvekkili ile borçlu arasında akdedilen kredi sözleşmesi nedeniyle, borçlunun şube nezdinde doğmuş ve doğacak, vadesi gelmiş veya gelecek tüm hak ve alacaklarının müvekkili bankaya rehinli olduğunu, 24.7.2009 tarihli “Nakit Teminat İçin Bloke ve Rehin Talimat Mektubu” gereğince, rehin, hapis, takas ve mahsup haklarının bulunduğunu ve davanın reddi gerektiğini savunmuştur.
 
@@ -179,6 +195,8 @@ SONUÇ: Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının
 
 ## Yargıtay 7. Ceza Dairesi 2022/7710 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/753879200)
+
 İçtihat Metni"Karşılıksız çek düzenleme suçundan sanık ...'in, 5941 sayılı Çek Kanunu'nun 5/1 ve 5237 sayılı Türk Ceza Kanunu'nun 52/2. maddeleri gereğince 33.720,00 Türk Lirası adlî para cezası ile cezalandırılmasına, adli para cezasının anılan Kanun'un 52/4. maddesi uyarınca birer ay ara ile 2 eşit taksit halinde tahsiline dair ... İcra Ceza Mahkemesi'nin 24/10/2017 tarihli ve 2017/765 esas, 2017/742 sayılı kararı aleyhine Yüksek Adalet Bakanlığı'ndan verilen 26/07/2021 tarihli kanun yararına bozma istemini içeren dava dosyası Yargıtay Cumhuriyet Başsavcılığı'nın 23/09/2021 tarihli ve KYB. 2021/95100 sayılı ihbarnamesi ile daireye verilmekle okundu.
 
 …
@@ -186,6 +204,8 @@ SONUÇ: Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının
 Yargıtay Cumhuriyet Başsavcılığı'nın kanun yararına bozma istemine dayanan ihbarnamesi içeriğindeki hususlar yerinde görüldüğünden, ... İcra Ceza Mahkemesinin 24.10.2017 tarih, 2017/765 Esas – 2017/742 Karar sayılı kararının 5271 sayılı CMK'nun 309/4-a maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 7. Ceza Dairesi 2022/3444 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/735528000)
 
 İçtihat Metni"Çekle ilgili karşılıksızdır işlemi yapılmasına sebebiyet verme suçundan sanık ...'ın, 5941 sayılı Çek Kanunu'nun 5/1 ve 5237 sayılı Türk Ceza Kanunu'nun 52/2. maddeleri gereğince 197.970,00 Türk Lirası adli para cezası ile cezalandırılmasına, 5941 sayılı Kanunun 5/1. maddesi uyarınca tensiple verilen çek düzenleme ve çek hesabı açmaktan yasaklama kararının devamına dair ... İcra Ceza Mahkemesinin 12/03/2020 tarihli ve 2019/894 Esas, 2020/503 sayılı kararı aleyhine Yüksek Adalet Bakanlığından verilen 23/11/2020 tarihli kanun yararına bozma istemini içeren dava dosyası Yargıtay Cumhuriyet Başsavcılığının 05/01/2021 tarihli ve KYB. 2020/107875 sayılı ihbarnamesi ile daireye verilmekle okundu.
 
@@ -195,6 +215,8 @@ Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayana
 
 ## Yargıtay 7. Ceza Dairesi 2022/3431 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/733424400)
+
 İçtihat Metni"Karşılıksız çek keşide etmek suçundan sanık ...'in 5941 sayılı Çek Kanunu'nun 5/1 ve 5237 sayılı Türk Ceza Kanunu'nun 52. maddeleri gereğince 198.720,00 Türk lirası adlî para cezası ile cezalandırılmasına, 5941 sayılı Kanun'un 5/1. maddesi uyarınca çek düzenleme ve çek hesabı açma yasağı konulmasına dair ... İcra Ceza Mahkemesinin 24/10/2017 tarihli ve 2017/815 esas, 2017/728 sayılı kararı aleyhine Yüksek Adalet Bakanlığından verilen 22.10.2020 tarihli kanun yararına bozma istemini içeren dava dosyası Yargıtay Cumhuriyet Başsavcılığının 10.11.2020 tarihli ve KYB. 2020-98660 sayılı ihbarnamesi ile daireye verilmekle okundu.
 
 …
@@ -202,6 +224,8 @@ Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayana
 Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayanan ihbarnamesi içeriğindeki hususlar yerinde görüldüğünden, ... İcra Ceza Mahkemesinin 24.10.2017 tarih, 2017/815 Esas – 2017/728 Karar sayılı kararının 5271 sayılı CMK'nun 309/4-b maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 7. Ceza Dairesi 2022/2242 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/732828600)
 
 İçtihat Metni"Karşılıksız çek keşide etmek suçundan sanık ...’nin, 5941 sayılı Çek Kanunu’nun 5/1 ve 5237 sayılı Türk Ceza Kanunu’nun 52/2. maddeleri gereğince 19.000,00 Türk lirası adli para cezası ile cezalandırılmasına, çek hesabı açmaktan yasaklanmasına dair ... Asliye Ceza Mahkemesinin 11/02/2010 tarihli ve 2009/840 esas, 2010/133 sayılı kararını müteakip, 6273 sayılı Çek Kanununda Değişiklik Yapılmasına Dair Kanun’un 3. maddesi ile değişik 5941 sayılı Çek Kanunu'nun 5. maddesi kapsamında yapılan uyarlama yargılaması sonucunda bu kez adı geçen sanığın beraatine, karşılıksız çıkan her bir çekle ilgili olarak çek düzenleme ve çek hesabı açmaktan yasaklanmasına dair aynı Mahkemenin 21/03/2012 tarihli ve 2012/282 esas, 2012/282 sayılı kararına yönelik itirazın reddine ilişkin ... Ağır Ceza Mahkemesinin 07/06/2012 tarihli ve 2012/1562 değişik iş sayılı kararı aleyhine Yüksek Adalet Bakanlığından verilen 21/10/2020 tarihli kanun yararına bozma istemini içeren dava dosyası Yargıtay Cumhuriyet Başsavcılığının 04/11/2020 tarihli ve KYB. 2020-96400 sayılı ihbarnamesi ile daireye verilmekle okundu.
 
@@ -211,15 +235,21 @@ Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayana
 
 ## Yargıtay 11. HD 2022/1818 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/740243200)
+
 Dava; 5941 sayılı Çek Kanunu’nun 5. maddesi gereğince karşılıksız çek keşide etmek suçundan dolayı Erdemli İcra Ceza Mahkemesi’nin 2016/278 Esas sayılı dosyasından davacı hakkında verilen cezalandırma kararının Antalya Bölge Adliye Mahkemesi 10. Ceza Dairesi’nin 2018/1372 E. – 2018/1271 K. sayılı kararı ile kaldırılması nedeniyle Erdemli İcra Ceza Mahkemesinin yargılama faaliyetinden ötürü hakimin hukuki sorumluluğuna dayalı maddi ve manevi tazminat istemine ilişkindir.
 
 ## Yargıtay 11. HD 2022/675 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/729349300)
 
 Dava; 5941 sayılı Çek Kanunu’nun 5. maddesi gereğince karşılıksız çek keşide etmek suçundan dolayı Erdemli İcra Ceza Mahkemesi’nin 2016/278 Esas sayılı dosyasından davacı hakkında verilen cezalandırma kararının Antalya Bölge Adliye Mahkemesi 10. Ceza Dairesi’nin 2018/1372 E. – 2018/1271 K. sayılı kararı ile kaldırılması nedeniyle Erdemli İcra Ceza Mahkemesinin yargılama faaliyetinden ötürü hakimin hukuki sorumluluğuna dayalı maddi ve manevi tazminat istemine ilişkindir.
 
 5941 sayılı çek Kanunu’nun 5. maddesinde; karşılıksız çek keşide etme suçundan dolayı açılan davaların icra mahkemesinde görüleceği ve İcra ve İflas Kanunu'nun 347, 349, 350, 351, 352 ve 353 üncü maddelerinde düzenlenen yargılama usulüne ilişkin hükümlerin uygulanacağına dair düzenleme yapılmış olup, Yargıtay 1. Başkanlık Kurulu'nun İş Bölümüne İlişkin 02.07.2021 tarih 2021/211 sayılı kararı gereğince 2004 sayılı İcra ve İflas Kanunu’nun 16. Babında 331 ila 354’üncü maddeleri arasında düzenlenen suçlar ve kabahatler hakkında verilen hüküm ve kararları inceleme yetkisi Yargıtay 12. Hukuk Dairesine ait olacağı belirtilmiştir. Dairemizin görevi ise, 5941 sayılı Çek Kanunu'ndan kaynaklanan alacak davalarına ilişkindir. Bu durumda uyuşmazlığın niteliğine göre 5941 sayılı Kanunu’nun 5. maddesi ve gerekse Yargıtay 1. Başkanlık Kurulunun İş Bölümüne İlişkin kararı dikkate alındığında Erdemli İcra Ceza Mahkemesi hakiminin yargılama faaliyetinden ötürü açılan davayı inceleyip karara bağlama yetkisi belirgin şekilde Dairemizin iş bölümü alanına girmemektedir.
 
 ## Yargıtay Ceza Genel Kurulu 2022/116 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/791191500)
 
 Merkez Bankasının 16.02.2011 tarihli ve 04531 sayılı yazısına göre; mülga 3167 sayılı Çekle Ödemelerin Düzenlenmesi ve Çek Hamillerinin Korunması Hakkında Kanun’un 16. ve 5941 sayılı Çek Kanunu’nun 5. maddesi kapsamında en son 03.01.2011 tarihine kadar bankalara yapılan duyurulara göre güncel ve arşiv kayıtlarında yapılan araştırma sonucunda, ... ve adı geçen Şirketler hakkında çek hesabı açma ve çek keşide etme yasağına ilişkin herhangi bir bilgi bulunmadığı, …
 
@@ -234,6 +264,8 @@ Ceza davaları yönünden yapılan incelemede ise belirtilen iki dosyanın ilgil
 
 ## Yargıtay 7. Ceza Dairesi 2021/10945 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/694236900)
+
 …
 
 ...5941 sayılı Kanun'un 5/1. maddesi gereği sanığın 5 gün adli para cezasıyla cezalandırılmasına, verilen adli para cezasının TCK'nun 52/2. maddesi gereği, sanığın ekonomik ve diğer şahsi halleri göz önünde bulundurularak, günlüğü 100 TL'den paraya çevrilmesiyle 2.000 TL adli para cezasıyla cezalandırılmasına, Çek Kanunu'nun 5. maddesine göre verilecek ceza, çek bedelinin karşılıksız kalan miktarından az olmayacağından sanığın neticeten 18.590 TL adli para cezasıyla cezalandırılmasına, …
@@ -243,6 +275,8 @@ Ceza davaları yönünden yapılan incelemede ise belirtilen iki dosyanın ilgil
 Yargıtay (Kapatılan) 19. Ceza Dairesi 01.02.2021 gün ve 2019/29105 Esas, 2021/801 sayılı kararının son paragrafında kanun yararına bozulmasına karar verilen "... Günlüğü 100 TL'den paraya çevrilmesiyle 2.000 TL adli para cezasıyla cezalandırılmasına..." kısmında geçen 2.000 TL ibaresinin çıkartılarak …
 
 ## Yargıtay 1. Ceza Dairesi 2021/7522 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/659752400)
 
 Karşılıksız çek düzenleme suçundan sanık ...’ın 5941 sayılı Çek Kanunu'nun 5/1 ve 5237 sayılı Türk Ceza Kanunu'nun 52/2. maddesi gereği 199.095,85 Türk lirası adli para cezası ile cezalandırılmasına dair ... 2. İcra Ceza Mahkemesinin 14/06/2017 tarihli ve 2016/418 esas, 2017/331 sayılı kararını müteakip, 5941 sayılı Kanun'un 5/1. fıkra 2. cümlesinin Anayasa Mahkemesince iptal edilmesi üzerine yapılan uyarlama yargılaması sonrasında sanığın 5941 sayılı Çek Kanunu'nun 5/1 ve 5237 sayılı Türk Ceza Kanunu'nun 52/2. maddesi gereği 198.710,00 Türk lirası adli para cezası ile cezalandırılmasına ilişkin anılan Mahkemenin 24/09/2018 tarihli ve 2016/418 esas, 2017/331 sayılı ek kararı ile ilgili olarak;
 

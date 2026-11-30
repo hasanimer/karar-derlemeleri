@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2021/9272 E., 2023/3114 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/987792900)
+
 İzmir İli, Bornova İlçesi, … Mahallesi, … ada, … parsel sayılı davacıya ait "tarla ve zeytinlik" vasıflı taşınmazda ruhsatsız yapılar yapıldığından bahisle, 3194 sayılı İmar Kanununun 32. maddesi uyarınca yapının yıkımına ve aynı Kanunun 42. maddesi uyarınca 217.444,97-TL idari para cezası verilmesine ilişkin … tarih ve … sayılı Bornova Belediye Encümeni kararının iptali istenilmiştir.
 
 …
@@ -38,6 +40,8 @@ Yukarıda belirtilen mevzuat hükümleri ve uyuşmazlık birlikte değerlendiril
 Mahkeme kararına yönelik olarak yapılan davalı istinaf başvurusunun kısmen reddi, kısmen kabulü ile anılan kararının kaldırılarak davanın reddi, davacının istinaf başvurusunun ise reddi yolundaki temyize konu … Bölge İdare Mahkemesi … İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2022/6110 E., 2023/3027 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/986765100)
 
 …
 
@@ -61,6 +65,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay İdare Dava Daireleri Kurulu 2023/7 E., 2023/8 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/999224100)
+
 Olayda; III. derece arkeolojik sit alanı ilan edilen taşınmazda yapılan yapı hakkında, yapı kayıt belgesi alındığı ve iptal edilmediğinden, kesin yapı yasağı bulunmayan, koruma kurulundan izin alınmak suretiyle de olsa yapı yapılabilecek bir alanda (III. derece arkeolojik sit) ruhsatlı bina üzerine, ruhsatsız yapılan ilave yaşama alanı için yapı kayıt belgesinin geçerli sayılarak, işleme konu yapının korunması gerekirken, yerin salt III. derece arkeolojik sit alanında kaldığından bahisle, yapı kayıt belgeli imalatın, belediyesince yıkılması yolunda alınan koruma bölge kurulu kararında hukuki isabet bulunmadığı gerekçesiyle, istinafa konu kararın kaldırılmasına ve dava konusu işlemin iptaline kesin olarak karar verilmiştir.
 
 …
@@ -69,6 +75,8 @@ Açıklanan nedenlerle kurallar Anayasa’nın 56. ve 63. maddelerine aykırıd�
 
 ## Danıştay 13. D. 2021/4699 E., 2022/2603 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/798212600)
+
 …
 
 .... İdare Mahkemesi'nce verilen kararda; 3194 sayılı İmar Kanunu'na eklenen Geçici 16. madde ile 31/12/2017 tarihinden önce yapılmış yapılar için başvurulması, bu maddedeki şartların yerine getirilmesi ve yapı kayıt bedelinin de ödenmesi şartıyla ruhsatsız veya ruhsata aykırı yapılara yapı kayıt belgesi verilebileceği, yapının belediyelere ait taşınmazlar üzerine inşa edilmiş olması hâlinde, yapı kayıt belgesi sahipleri ile bunların kanuni veya akdi haleflerinin talepleri üzerine bedeli ilgili belediyesine ödenmek kaydıyla taşınmazların rayiç bedel üzerinden belediyelerce doğrudan satılacağının kurala bağlandığı, buna göre belediyeye ait bir taşınmaz üzerinde ruhsatsız olarak inşa edilen yapıya ilişkin 3194 sayılı Kanun'un Geçici 16. maddesi kapsamında yapı kayıt belgesi alınması hâlinde yapı kayıt belgesi sahibi ya da bunların akdi veya kanuni mirasçılarının talep etmesi durumunda kayıt altına alınan yapının bulunduğu arazi parçasının satılması konusunda belediyeye takdir yetkisi verilmediği …
@@ -76,6 +84,8 @@ Açıklanan nedenlerle kurallar Anayasa’nın 56. ve 63. maddelerine aykırıd�
 Olayda, davacı tarafından Balıkesir ili, Ayvalık ilçesi, Namık Kemal Mahallesi ... ada, ... parsel numaralı taşınmaz üzerinde bulunan konut niteliğinde 51 m²'lik yapı için ... düzenleme tarih ve ......no'lu yapı kayıt belgesi alındığı, davalı idare tarafından yapılan savunmada yapı kayıt belgesi alınan taşınmazın sit alanında kaldığı ileri sürülmüş ise de, Mahkemenin ... tarihli ara kararı ile söz konusu taşınmazın sit alanında bulunduğuna dair belgelerin istenilmesi üzerine ... tarihinde sunulan cevabi yazıda ... tarih ve ... sayılı Balıkesir Kültür Tabiat Varlıkları Koruma Kurulu kararıyla onaylanan ... Adası Kentsel sit alanı imar planlarının iptal edildiğinin bildirildiği, yine yapı kayıt belgesinin geçerliliğinin Mahkemenin ... tarihli ara kararı ile sorulması üzerine ... Müdürlüğü'nün ... tarih ve E-...sayılı yazılarından yapı kayıt belgesinin iptal edilmediğinin bildirildiği;
 
 ## Danıştay 6. D. 2021/7150 E., 2021/10188 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/698296600)
 
 Antalya İli, Kemer İlçesi, ... Mahallesi, ... parsel sayılı taşınmaz üzerinde yer alan yapıda ruhsatsız imalatlar yapıldığından bahisle 3194 sayılı İmar Kanununun 42. maddesi uyarınca temel para cezasına artırım nedenleri de uygulanmak suretiyle toplam 1.185.768,16-TL imar para cezası verilmesine ve aynı Kanunun 32. maddesi uyarınca aykırılığın belirtilen süre içerisinde giderilmediğinden bahisle ruhsatsız imalatların yapı sahibi tarafından yıkılmasına, yapı sahibi tarafından yasal hale getirilmediği takdirde yıkımın Belediye ekipleri tarafından gerçekleştirilerek yıkım masraflarının yapı sahibinden tahsil edilmesine ilişkin ... tarih ve ... sayılı Kemer Belediye Encümeni kararının iptali istemiyle açılan davada; dava konusu işlemin;
 "her ne kadar davalı idarece dava konusu yapıların ruhsatsız olduğundan bahisle davacı şirket adına imar para cezası verilerek yapıların yıkımı kararlaştırılmış ise de; davacı tarafından anılan aykırılıklar için 7143 sayılı Kanun ile 3194 sayılı Kanunu'na eklenen 16. maddenin 4. uyarınca alınan yapı kayıt belgesi alındığı, bu kapsamda yapıların 31/12/2017 tarihinden önce yapıldığı hususunda şüphe bulunmadığı gibi davalı idarece bu durumun kabul edildiği, ayrıca bilirkişi raporunda belirtildiği üzere dava konusu ruhsatsız yapılara dair aykırılıktan etkilenen alanın yapı kayıt belgeleri ile örtüştüğü, bu durumun keşif sırasında bilirkişiler tarafından yapılan ölçümlerde de tespit edildiği gibi davalı idarece de kabul edildiği dikkate alındığında, anılan maddenin "Yapı kayıt belgesi verilen yapılarla ilgili bu Kanun ve 2960 sayılı Kanun uyarınca alınmış yıkım kararları ile tahsil edilemeyen idari para cezaları iptal edilir." hükmü karşısında imar barışı kapsamında kalan dava konusu yapılar için tesis edilen dava konusu encümen kararında hukuka uyarlık bulunmadığı" gerekçesiyle iptali yolundaki ...

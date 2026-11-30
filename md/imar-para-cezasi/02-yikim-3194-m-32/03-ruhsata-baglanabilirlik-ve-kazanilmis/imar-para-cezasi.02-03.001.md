@@ -45,6 +45,8 @@ Yukarıda özetlenen gerekçeyle maddi tazminat isteminin kısmen kabulü ile ..
 
 ## Danıştay 6. D. 2022/1644 E., 2025/4962 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190461200)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; uyuşmazlığa konu taşınmazın davacı tarafından 22/06/2017 tarihinde satın alındığı, otel olarak kullanılan taşınmazın kira sözleşmesi ile kiraya verildiği, otelin davacıya devri öncesi yine otel kullanımında olduğu, her ne kadar davacı tarafından imara aykırı uygulamaların tarafınca yapılmadığı iddia edilmiş ise de, bu durumu doğrulayan kesin ve inandırıcı delilin dava dosyasına sunulmadığı, tespit edilen ruhsata ve projesine aykırı yapılaşmaların davacı uhdesinde değerlendirilmesi gerektiğinden iddiasına itibar edilmediği, aykırılıkların ruhsat gerektiren yapı vasfında olduğu, davacıya verilen süre içerisinde aykırılıkları gidermediğinin dava dosyası içerisinde yer alan fotoğraf ve belgelerden anlaşıldığı, usulüne uygun olarak tutulan yapı tatil zaptına binaen imara aykırı izinsiz uygulamaların 1 ay süre içerisinde ruhsat ve eklerine uygun hale getirilmesi, aksi halde yıtrırılması yolunda tesis edilen dava konusu işlemde hukuka aykırılık bulunmadığı, temel para cezası ve artırımlar ile (ç) bendi uyarınca verilen para cezasında hukuka aykırılık bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
@@ -58,6 +60,8 @@ Dava konusu... tarih ve ... sayılı belediye encümeni kararı ile, taşınmazd
 Davacıya ...-TL para cezası verilmesine ilişkin kısmının BOZULMASINA …
 
 ## Danıştay 4. D. 2025/361 E., 2025/4823 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194883400)
 
 …
 
@@ -77,6 +81,8 @@ Mahkemece yapının ruhsatsız ve imara aykırı olduğunun kabul edilmesi durum
 Temyize konu ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının, yıkıma ilişkin kısmı yönünden ONANMASINA …
 
 ## Danıştay 6. D. 2022/8004 E., 2025/4317 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188495600)
 
 Antalya ili, Manavgat ilçesi, ...
 Mahallesi, ... ada, ... parsel sayılı taşınmaz üzerinde bulunan otelde ruhsata aykırı imalatlar yapıldığından bahisle 3194 sayılı İmar Kanununun 32. maddesi uyarınca düzenlenen 26/06/2020 tarihli inşaat durdurma zaptı ile mühürlenen yapıda davacı şirketçe mühür fekki yapılarak ilave imalatlar yapıldığından bahisle aynı Kanunun 32. maddesi uyarınca düzenlenen ... tarih, ... cilt ve ... sayfa nolu inşaat durdurma zaptının, söz konusu ruhsata aykırı uygulamaların ruhsata bağlanabilmesi için mühür fekki tutanağının tanzim tarihi olan 14/07/2020 tarihinden itibaren yapı sahibine 15 (on beş) gün süre verilmesine, verilen süre içerisinde imar mevzuatına uygun hale getirilmediği takdirde ilgilisince yıkılmasına, aksi halde Belediye tarafından yıktırılmasına ve aynı Kanunun 42. maddesi uyarınca davacıya toplam 3.351.519,60 TL idari para cezası verilmesine ilişkin ... tarih ve ... sayılı Manavgat Belediye Encümeni kararının ve söz konusu ruhsata aykırı uygulamaların yıkılmadığının tespit edildiğinden bahisle 20/08/2020 tarihinde belediye tarafından söz konusu aykırı uygulamaların yıkımının yapılacağının bildirimine ilişkin ... tarih ve E.... sayılı Manavgat Belediye Başkanlığı Yapı Kontrol
@@ -102,6 +108,8 @@ Yukarıda özetlenen gerekçeyle dava konusu encümen kararının yıkıma iliş
 
 ## Danıştay 6. D. 2022/6599 E., 2025/4312 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188346000)
+
 Konya ili, Selçuklu ilçesi, ... Mahallesi, ... Organize Sanayi Bölgesi sınırları içerisinde bulunan ... pafta, ... ada, ... parsel sayılı taşınmaz üzerinde ruhsata aykırı yapılar yapıldığından bahisle, 3194 sayılı İmar Kanununun 32. maddesi uyarınca bir ay içinde ruhsatlandırılmasına, ruhsatlandırıldığında mührün kalkmasına, ruhsatlandırılmadığı takdirde yıkılmasına, yapı sahibince yıkılmaması durumunda Konya Organize Sanayi Bölge Müdürlüğünce yıkılarak masrafın tahsiline ve 3194 sayılı Kanunun 42. maddesi uyarınca davacıya 119.990,40-TL idari para cezası verilmesine ilişkin ... tarih ve ... sayılı Selçuklu Belediye Encümeni kararının iptali istenilmiştir.
 
 …
@@ -122,6 +130,8 @@ Anılan yapı tatil zaptının davalı idareye intikal ettirilmesi üzerine 3194
 Dava konusu işleminin para cezasına ilişkin kısmının yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulüne …
 
 ## Danıştay 4. D. 2025/1986 E., 2025/4109 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191077900)
 
 Davacı tarafından, Edirne ili, Keşan ilçesi, ... Sahili, ... Mevkii, ... pafta, ... parselde kayıtlı sitenin ... bloğunda bulunan yer için düzenlenen işyeri açma ve çalışma ruhsatının iptal edilmesi istemiyle yaptığı başvurunun reddine ilişkin Keşan Belediye Başkanlığı'nın ... tarih ve ... sayılı işleminin ve ...tarih ve ... sayılı işyeri açma ve çalışma ruhsatının iptali istenilmiştir.
 
@@ -148,6 +158,8 @@ yapı kullanma izin belgesi aranmaksızın ruhsatlandırılır." hükmüne yer v
 Temyize konu ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin ...tarih ve E:..., K:... sayılı kararının esasta oybirliği ve usulde Başkan ... ve Üye ...'nin karşı oyu ve oyçokluğuyla BOZULMASINA …
 
 ## Danıştay 6. D. 2025/1658 E., 2025/3970 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191590100)
 
 1997 yılında 164 m² için para cezası verildiği, dava konusu para cezasının 164 m² yönünden mükerrer olduğu, kalan kısmın ise 164 m² olan tek katlı yapının etrafını çevreleyen ve parseli etrafında ki yollardan ayıran yine 1997 tarihinde yapılan bahçe duvarı üzerinin, İstanbul İmar Yönetmeliği 1.19. maddesi hükmü uyarınca alınan izinle 2009 yılında kapatıldığı ve bu suretle 432,59 m² ilave mekan oluşturulduğundan hukuka aykırı olduğu, bahçe duvarı üzerinin örtülmesi için İstanbul İmar Yönetmeliği 1.19. maddesi uyarınca izin alındığı, 2013 yılında tespit tutanağı tutulan yapıya, 2020 yılında yürürlüğe giren 3194 sayılı Kanunun 42. maddesinin 2. fıkrasının (ç) bendi uyarınca ilave para cezası uygulanmasının yasal olmadığı, yasanın geçmişe yürütülemeyeceği, para cezasının zamanaşımına uğradığı, 2013 tarihli tespit tutanağı ile tespit edilen aykırılıklar nedeniyle 2013 yılı birim değerinin kullanılması gerekirken 2023 yılına ilişkin birim değerinin kullanılmasının hatalı olduğu, davalı idare tarafından verilen yasal iznin dikkate alınmadığı belirtilerek temyize konu kararın usul ve hukuka aykırı olduğu iddiasıyla bozulması gerektiği ileri sürülmektedir.
 
@@ -197,6 +209,8 @@ Hakkında yıkım kararı verilen ruhsata aykırı imalatların, dava devam eder
 Temyize konu ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının Üye ..., Üye ...'un karşı oyları ve oyçokluğu ile BOZULMASINA …
 
 ## Danıştay 4. D. 2025/1647 E., 2025/3244 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173179800)
 
 …
 

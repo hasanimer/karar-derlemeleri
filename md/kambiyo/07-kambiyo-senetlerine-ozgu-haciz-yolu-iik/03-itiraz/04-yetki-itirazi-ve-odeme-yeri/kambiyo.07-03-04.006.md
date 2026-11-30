@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2023/381 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/875296000)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, davalının icra takibine süresi içinde yetki itirazında bulunduğu, yapılan yargılama sonucunda, İcra Hukuk Mahkemesi tarafından, davanın kabulüne, Bakırköy ... icra Müdürlügü'nün yetkisizliğine, Gaziantep İcra Müdürlüklerinin yetkili olduguna'' dair karar verildiği, dolayısı ile Gaziantep İcra Müdürlüklerinin münhasıran yetkili olduğu, takibin yetkisiz icra dairesinde başlatıldığı anlaşılmakla yetkili icra dairesinde usulüne uygun bir icra takibi yapılmadığından geçersiz takibe dayalı olarak açılan menfi tespit davasının usulden reddine karar verilmiştir.
 
 …
@@ -34,6 +36,8 @@ Davalı cevap süresi içinde yetki itirazında bulunmadığı takdirde mahkemen
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun kabulüne; Bakırköy 7. Asliye Ticaret Mahkemesi'nin 30/09/2022 Tarih 2022/304 Esas 2022/876 Karar sayılı kararın HMK'nun 353(1)a-3 gereği KALDIRILMASINA; "Davanın yeniden görülmek üzere dosyanın kararı veren mahkemeye gönderilmesine" Davacı tarafça yatırılan 80 …
 
 ## İstanbul BAM 13. HD 2021/1850 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/711130100)
 
 Dava, davacı ile davalı şirket arasında imzalanan ve diğer davalınında garantör olarak imzaladığı bayilik sözleşmesi uyarınca cari hesap borcuna karşılık verilen 2 ayrı çekin karşılıksız çıkması nedeniyle cari hesaptan kaynaklanan bu alacağın tahsili istemine ilişkindir.
 
@@ -48,6 +52,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalıların istinaf başvuruları
 
 ## İstanbul BAM 44. HD 2021/1624 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/715780900)
+
 GEREĞİ DÜŞÜNÜLDÜ: İhtiyati haciz isteyen tarafından 09/07/2021 tarihli dilekçede ekli; ... Bankası ... Bozüyük Şubesi'ne ait, 27/06/2021 keşide tarihli, 83.000,00 TL bedelli çek aslına istinaden 83.000,00 TL alacaklı olduğunu vadesinde borçlunun/borçluların borçlarını ödemediğini, borçlunun/borçluların, borcuna ve masraflarına yeterli miktarda taşınır, taşınmaz malları ile üçüncü şahıslardaki hak ve alacakları üzerine ihtiyati haciz kararı verilmesini talep etmiştir. İlk derece mahkemesinin 12/07/2021 tarihli kararıyla; %15 teminat karşılığında verilen ihtiyati haciz kararına karşı ...Ltd. Şti. tarafından itiraz edildiği görülmüştür. İhtiyati hacze itiraz eden...Ltd. Şti. vekili itiraz dilekçesi ile; müvekkili borçlunun Örnek 10 ödeme emrini 19.08.2021 tarihinde tebliğ almış olduğunu, söz konusu Örnek 10 ödeme emrinin mahkememizin 12.07.2021 tarih ve ...
 Değişik İş nolu ihtiyati haciz kararına dayanmakta olduğunu, yasal süresi içinde yetki itirazında bulunuyor olduklarını, İİKmd.258’de “ihtiyati hacze 50.maddeye göre yetkili mahkeme tarafından karar verilir” denildiğini, ihtiyati hacizin müvekkili tarafından keşide edilen çeke dayanmakta olduğunu, çekte yetki kuralı gereği ihtiyati haczin çekin keşide yeri, muhatap bankanın bulunduğu yer ya da borçlunun ikametgahının bulunduğu yer mahkemelerinin birinden verilmesi gerektiğini, (Yargıtay 12. HD. sinin 01.06.2000 tarih 8561 Esas 9007 Karar). İhtiyati hacze konu çekin keşide yerinin Bozüyük olup muhatap bankanın da ...bank Bozüyük Şubesi olduğunu, bunun yanında borçlu şirketin merkezinin de Bozüyük’te bulunmakta olduğunu, bu sebeple söz konusu çeke dayalı olarak ihtiyati haciz kararının ancak Bozüyük Asliye Ticaret Mahkemesi tarafından verilebileceğini, yine icra müdürlüğünün yetkisine itiraz etmek üzere Bakırköy 5.İcra Hukuk Mahkemesi 2021/717 Esas no ile de dava açılmış bulunduğunu beyanla; yetki itirazlarının kabulü ile mahkememizin yetkisiz olması sebebi ile 12.07.2021 tarih...
 Değişik İş nolu ihtiyati haciz kararının iptaline karar verilmesini, yargılama giderlerinin hüküm altına alınmasını talep etmiştir.
@@ -57,6 +63,8 @@ Değişik İş nolu ihtiyati haciz kararının iptaline karar verilmesini, yarg�
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Usûl ve yasaya uygun Bakırköy 2. Asliye Ticaret Mahkemesi'nin 12/07/2021 tarih ve 2021/200 D.İş., 2021/202 K. sayılı kararına karşı, karşı taraf vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2021/890 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/680429000)
 
 Dava, İİK'nun 154 vd maddelerinde düzenlenmiş olan, iflas yoluyla takip sonucu, borçlunun icra takibine itirazı nedeniyle açılan itirazın kaldırılması ve iflas davasıdır.
 
@@ -71,6 +79,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davalının istinaf b
 
 ## İstanbul BAM 17. HD 2020/264 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/572425000)
+
 Dava, İflas yolu ile başlatılan icra takibine karşı yapılan itiraz üzerine açılan itirazın kaldırılması ve iflas davasıdır.
 
 …
@@ -83,6 +93,8 @@ Ancak İflas yolu ile takipte yetkili merciinin, borçlunun muamele merkezinde b
 merkezinin bulunduğu yer icra dairesi, diğeri ise yetki sözleşmesi ile yetkili kılınan icra dairesidir. Her ne kadar taraflar arasında düzenlenen sözleşmede, anlaşmazlıklarda Soma icra daireleri ve mahkemeleri yetkili kılınmışsa da takibe konu çeke açıkça atıf bulunmadığı görülmüştür. Nitekim Yargıtay Hukuk Genel Kurulu 02/04/2019 tarih 2017/12-741 Esas 2019/382 Karar sayılı ilamında belirttiği gibi " Alacaklı takip talebinde yazılı para alacağının dayanağı olarak sözleşmeyi değil, çekleri gösterdiği için borçluya kambiyo senetlerine özgü haciz yolu ile takip başlatıldığından, taraflar arasında mevcut sözleşmede yazılı yetki şartına göre yetkili icra dairesi belirlenemez. İcra dairesinin yetkisi takip talep tarihi ve takibe ekli kambiyo senedi esas alınarak tespit edilir. " Bu sebeple takibin şekli ve dayanağı göz önüne alındığında taraflar arasında olan sözleşmede yazılı yetki şartı yetkili icra dairesini belirlemede dikkate alınmaz. Sonuç olarak takibin yetkili icra dairesinde başlatılmaması nedeniyle davanın reddine dair verilen kararın usul ve yasaya uygun olduğundan davacı vekilinin istinaf başvurusunun esastan reddine karar verilmiş aşağıdaki şekilde hüküm kurulmuştur.
 
 ## İstanbul BAM 16. HD 2019/2484 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/541491300)
 
 …
 

@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2025/1658 E., 2025/3970 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191590100)
+
 1997 yılında 164 m² için para cezası verildiği, dava konusu para cezasının 164 m² yönünden mükerrer olduğu, kalan kısmın ise 164 m² olan tek katlı yapının etrafını çevreleyen ve parseli etrafında ki yollardan ayıran yine 1997 tarihinde yapılan bahçe duvarı üzerinin, İstanbul İmar Yönetmeliği 1.19. maddesi hükmü uyarınca alınan izinle 2009 yılında kapatıldığı ve bu suretle 432,59 m² ilave mekan oluşturulduğundan hukuka aykırı olduğu, bahçe duvarı üzerinin örtülmesi için İstanbul İmar Yönetmeliği 1.19. maddesi uyarınca izin alındığı, 2013 yılında tespit tutanağı tutulan yapıya, 2020 yılında yürürlüğe giren 3194 sayılı Kanunun 42. maddesinin 2. fıkrasının (ç) bendi uyarınca ilave para cezası uygulanmasının yasal olmadığı, yasanın geçmişe yürütülemeyeceği, para cezasının zamanaşımına uğradığı, 2013 tarihli tespit tutanağı ile tespit edilen aykırılıklar nedeniyle 2013 yılı birim değerinin kullanılması gerekirken 2023 yılına ilişkin birim değerinin kullanılmasının hatalı olduğu, davalı idare tarafından verilen yasal iznin dikkate alınmadığı belirtilerek temyize konu kararın usul ve hukuka aykırı olduğu iddiasıyla bozulması gerektiği ileri sürülmektedir.
 
 …
@@ -34,6 +36,8 @@ Uyuşmazlıkta; uyuşmazlığa konu aykırılığın yapı niteliğinde olduğu,
 Yukarıda özetlenen gerekçeyle davanın reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun gerekçeli reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin... tarih ve E:...
 
 ## Danıştay 4. D. 2025/721 E., 2025/3435 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191107800)
 
 …
 
@@ -56,6 +60,8 @@ Temyize konu ... Bölge İdare Mahkemesi... İdare Dava Dairesinin ... tarih ve 
 
 ## Danıştay 4. D. 2025/631 E., 2025/3136 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190781200)
+
 …
 
 ...
@@ -72,6 +78,8 @@ Temyize konu ... Bölge İdare Mahkemesi... İdare Dava Dairesinin ... tarih ve 
 
 ## Danıştay 6. D. 2024/7622 E., 2025/3057 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183839500)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; İmar Kanunu'nun 27. maddesine eklenen yeni düzenleme ve anılan düzenlemenin gerekçesi ile Planlı Alanlar İmar Yönetmeliğinin 19. maddesine eklenen yeni hüküm birlikte değerlendirildiğinde; tarımsal üretimin artırılması amacıyla seraların ruhsatsız olarak yapılabilmesine imkan tanındığından 3194 sayılı İmar Kanunu'nun 32 ve 42. maddelerinde belirtilen yaptırımların dayanağının ortadan kalktığı, bu durum karşısında davacı "lehine" olan hükümlerin uygulanması gerektiği;
@@ -87,6 +95,8 @@ Dosyanın incelenmesinden; 1/1000 ölçekli imar planında "turizm tesis alanı"
 2\. ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının davalının istinaf başvurusunun kısmen kabulüne, temel para cezası ve yapı tatil tutanağı yönünden İdare Mahkemesi kararının kaldırılarak bu kısım yönünden davanın reddine ilişkin kısmının ONANMASINA; istinaf başvurusunun kısmen reddi ile İmar Kanunu'nun 42. maddesinin 2. fıkrasının c/8 bendindeki artırım sebebi yönünden dava konusu işlemin yukarıda belirtilen gerekçeyle iptaline ilişkin kısımının ise BOZULMASINA …
 
 ## Danıştay 6. D. 2022/7593 E., 2025/2405 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161455200)
 
 …
 
@@ -108,6 +118,8 @@ Dava konusu işlemlerin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahke
 
 ## Danıştay İdare Dava Daireleri Kurulu 2024/400 E., 2024/2557 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184416900)
+
 …
 
 ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla …
@@ -120,6 +132,8 @@ yönelik kısmının iptaline, İmar Kanunu'nun 32. maddesi uyarınca yapıları
 Yukarıda özetlenen gerekçeyle davanın yıkıma ilişkin kısmının reddine, imar para cezasına ilişkin kısmının iptaline ilişkin ... İdare Mahkemesinin kararına yönelik yapılan istinaf başvurusunun imar para cezası yönünden gerekçeli reddi yolundaki ...Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:...
 
 ## Danıştay 4. D. 2023/8055 E., 2023/6334 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047497000)
 
 …
 
@@ -145,6 +159,8 @@ Temyize konu … Bölge İdare Mahkemesi ... İdare Dava Dairesinin … tarih ve
 
 ## Danıştay 6. D. 2021/1546 E., 2023/5422 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1000133400)
+
 Pendik Belediye Encümeninin ... tarihli, ... sayılı kararı ile 3194 sayılı Kanun'un 42. maddesi uyarınca verilen para cezasının 91.619,31-TL'lik kısmının iptali; para cezasının 618.789,87-TL'llik kısmı ile tespite konu yapıların aynı Kanun'un 32. maddesi uyarınca yıkımına ve Pendik Belediye Encümeninin ... gün ve ... sayılı sayılı kararına ilişkin kısımlar yönünden ise davanın reddi yolunda İdare Mahkemesi kararına karşı yapılan istinaf başvurusunun, … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararı ile kabul edilerek, dava dosyasının tekemmül ettirilmeden işin esasına yönelik karar verildiği gerekçesiyle İdare Mahkemesi kararının kaldırılması ve dava dosyasının İdare Mahkemesine gönderilmesi üzerine, ...
 İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararda, tespite konu yapılar hakkında daha önce düzenlenen yapı tatil tutanakları ile en son düzenlenen … tarih ve … sayılı yapı tatil tutanağına göre; ... ada ... parsel (eski ... ada, ... parsel) sayılı parselde inşa edilmesi için B1 ve B2 Bloklar hakkında verilen yapı ruhsatlarıyla, yapı ruhsatında belirtilen parsel yerine, ... ada, ... parsel (eski ... ada, ... parsel) sayılı taşınmaz üzerine inşaat yapıldığı ve anılan Bloklar'da mevcut ruhsata aykırı şekilde fazla kat inşa edildiği, C Blok'un ise tamamen ruhsatsız yapıldığının saptandığı; İdare Mahkemesinin 25/12/2017 tarihli ara kararına cevaben verilen dilekçede, tespite konu yapıların ruhsata bağlanması amacıyla yapı sahibi tarafından davalı idareye yapılmış bir başvurunun bildirilemediği, bu nedenle, Pendik Belediye Encümeninin ... tarih ve ... sayılı kararının 3194 sayılı Kanun'un 32. maddesi uyarınca tespite konu yapıların yıkımına yönelik tesis edilen kısmında hukuka aykırılık bulunmadığı sonucuna varılmıştır.
 
@@ -168,6 +184,8 @@ Davanın reddi yolundaki İdare Mahkemesi kararına yönelik olarak yapılan ist
 
 ## Danıştay 6. D. 2021/10300 E., 2023/5420 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998036800)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:..., K:.. sayılı kararda; 3194 sayılı İmar Kanunu'nun 32. ve 42. maddelerinde düzenlenen mühürleme, yıkım ve para cezasından müteşekkil idari yaptırımların "ruhsat almaksızın veya ruhsat ve eklerine aykırı" yapılar için öngörüldüğü, dolayısıyla 3194 sayılı İmar Kanunu'nun 27. maddesine eklenen yeni düzenleme ve anılan düzenlemenin gerekçesi ile Planlı Alanlar İmar Yönetmeliği'nin 19. maddesine eklenen yeni hüküm birlikte değerlendirildiğinde; tarımsal üretimin artırılması amacıyla seraların ruhsatsız olarak yapılabilmesine imkan tanındığından, 3194 sayılı İmar Kanunu'nun 32 ve 42. maddelerinde belirtilen yaptırımların dayanağının ortadan kalktığı, bu durum karşısında davacı "lehine" olan hükümlerin uygulanması gerektiği;
@@ -189,6 +207,8 @@ Bu durumda; dava konusu işlemin tesis edildiği tarih itibarı ile ruhsatsız y
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:...
 
 ## Danıştay 6. D. 2023/545 E., 2023/4437 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/995633500)
 
 …
 

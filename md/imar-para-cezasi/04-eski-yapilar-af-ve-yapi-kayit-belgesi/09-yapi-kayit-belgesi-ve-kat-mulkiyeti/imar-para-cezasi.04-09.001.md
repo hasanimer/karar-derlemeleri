@@ -47,6 +47,8 @@ Anılan İdare Dava Dairesi kararının, 3194 sayılı İmar Kanununun 42. madde
 
 ## Danıştay 4. D. 2025/1986 E., 2025/4109 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191077900)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda;
@@ -67,6 +69,8 @@ Temyize konu ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin ...tarih ve 
 
 ## Danıştay 4. D. 2023/13186 E., 2025/2915 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161970600)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; uyuşmazlıkta, dava konusu yere ilişkin 27/08/1997 tarihli yapı ruhsatının bulunduğu, söz konusu yapı ruhsatı incelendiğinde yapının A blok, B blok, C blok ve D bloktan oluştuğu, A bloğun konut ve dükkan olmak üzere 44 bağımsız bölümden oluştuğu, B bloğun 1 dükkandan oluştuğu, C bloğun 1 konuttan oluştuğu, D bloğun 1 konuttan oluştuğu, ... parsel üzerinde bulunan A Blok ve B-C-D blokların birbirinden bağımsız olduğu, B-C-D blokların müstakil yapı olduğu, yapıya ilişkin yönetim planında diğer blokların B, C, D blokların dükkan veya daire olarak kullanılmasına A Blok sakinlerinin müdahale hakkı olmadığının belirtildiği, bu durumda davacıların temel iddiasının; kat malikleri kurulunca alınmış bir karar olmaması hususuna dayandırıldığı, dava konusu taşınmaza ilişkin yönetim planında A Blok ve B-C-D blokların birbirinden bağımsız olduğu, B-C-D blokların müstakil yapı olduğu, yapıya ilişkin yönetim planında diğer blokların B, C, D blokların dükkan veya daire olarak kullanılmasına A Blok sakinlerinin müdahale hakkı olmadığının belirtildiği; dolayısıyla, ...
@@ -85,6 +89,8 @@ Dava konusu "hediyelik eşya ve giyim mağazası" ruhsatı verilen işyerinin de
 Temyize konu ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 4. D. 2024/1914 E., 2025/1242 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159690100)
 
 …
 
@@ -108,6 +114,8 @@ Temyize konu ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin... tarih ve 
 
 ## Danıştay 4. D. 2024/1350 E., 2025/533 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204740600)
+
 …
 
 ... İdare Mahkemesince verilen... tarih ve E:..., K:...sayılı kararla;
@@ -126,6 +134,8 @@ Temyize konu ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin ... tarih ve
 
 ## Danıştay İdare Dava Daireleri Kurulu 2024/572 E., 2025/59 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159248500)
+
 …
 
 ... İdare Mahkemesi'nin ... tarih ve E:..., K:... sayılı kararıyla …
@@ -141,6 +151,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin İdare Mahkemesi kara
 
 ## Danıştay İdare Dava Daireleri Kurulu 2023/1997 E., 2024/1359 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1096537100)
+
 Dosyanın incelenmesinden, davacının paylı maliki bulunduğu taşınmazda bulunan ruhsatsız yapı hakkında, 3194 sayılı İmar Kanunu'nun Geçici 16. maddesi uyarınca yapı kayıt belgesi düzenlendiğinden bahisle, davacı tarafından, cins değişikliği yapılması istemiyle Seyhan Kaymakamlığı Tapu Müdürlüğüne yapılan 25/07/2019 tarihli başvurunun, uyuşmazlık konusu tarla vasıflı taşınmaz üzerinde başvuru sahibi dışında başka hissedarların da bulunduğu, bunun yanı sıra parsel içerisinde başka yapıların da mevcut olduğu, dolayısıyla taşınmaz üzerinde diğer hissedarların muvafakati alınmadan ve parsel içindeki diğer yapılara ilişkin yapı kayıt belgesi sunulmadan cins değişikliği ve kat mülkiyeti kurulamayacağı gerekçesi ile reddedilmesine yönelik dava konusu işlemde hukuka aykırılık bulunmadığı gerekçesiyle, …
 
 …
@@ -149,11 +161,15 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Danıştay Altıncı 
 
 ## Danıştay İdare Dava Daireleri Kurulu 2023/47 E., 2024/8 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1114432800)
+
 Yine, Dairelerinin 26/04/2023 ve 06/06/2023 tarihli ara kararları ile, dava konusu belediye meclisi kararında, Yapı Kayıt Belgesine göre satışı talep edilen yapıların alanlarının ifrazının mümkün olmadığı, hisseli olarak satılması halinde kamu zararı doğacağı, Belediyenin kalacak olan hisse üzerinde ilgililerinin muvafakati olmadan tasarrufta bulunamayacağı ve parsel dışında kalan diğer gecekonduların sorununun çözülemeyeceği belirtildiğinden, sözü edilen hususlara yönelik tüm bilgi ve belgelerle, yapı kayıt belgesine konu yapının bulunduğu taşınmaza ilişkin 1/1000 ölçekli imar plan pafta örneğinin gönderilmesi davalı idareden istenilmiş olup, ara kararına cevaben gönderilen bilgi ve belgelerden, dava konusu taşınmazın 17/012015 tarihli 1/1000 ölçekli Fatih ve Ahmet Yesevi Mahalleleri Uygulama İmar Planında K1 rumuzlu Konut Alanı olarak planlandığı, taşınmazın 14.817,04 m² olduğu, taşınmaz üzerinde bulunan 40 adet gecekondudan 28’inin sahibine, enkaz bedeli de ödenerek, dava konusu 8681 ada 16 parsel ile 8686 ada 10 parselden 110’ar m² arsa tahsisi yapıldığı, dava konusu gecekondu gibi bahse konu parselde 12 adet yapı kaldığı, bunların tamamına ... ada ... parselden arsa tahsis
 edilmesi durumunda parselin geri kalan kısmının başka gecekonduların sorununun çözümü için kullanılamayacağı, nitekim hiçbir gecekondu sahibinin, fiilen içerisinde başkasına ait yapının ve tapuda da 3. kişilere ait hissenin olduğu bir taşınmazdan arsa tahsisinin yapılmasını kabul etmediği, pratikte bu durum sıkça karşılaşılan bir sorun olarak ortaya çıktığından üzerinde işgal olmayan bir parselden arsa tahsisi yaparak gecekondu sorununun çözülmesinin, bu kapsamda ... ada ... parsel üzerindeki gecekonduların peyderpey mevzuat çerçevesinde tasfiye edilerek, ilçenin muhtelif bölgelerinde bulunan başka gecekondulara da buradan arsa tahsisinin yapılabilmesinin önündeki engellerin kaldırılmasının amaçlandığı, ... Mahallesi, ...
 Sokak No:... adresinde bulunan gecekondu sahibi davacıya, bulunduğu yerin imar plan ve şartlarına göre ifrazının yapılarak müstakil parsel oluşturmaya uygun olmaması nedeniyle, yine aynı parselin boş kısmından arsa tahsis edilmesinin teklif edildiği, gecekondusunun tasfiyesine karşılık yine aynı parselin üzeri boş olan 2090 m²’lik kısmından 110 m² taşınmaz satışının yapılmasının teklif edildiği, dava konusu parselin mevzuat kapsamında gecekondu önleme bölgesinde kalmadığının ara kararına cevaben davalı idarece bildirildiği, …
 
 ## Danıştay 4. D. 2023/12216 E., 2023/7108 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1049366900)
 
 İşyeri Açma ve Çalışma Ruhsatlarına İlişkin Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik’in 15. maddesi ile ana Yönetmelik’e eklenen, "Bu maddenin yürürlüğe girdiği tarihte ticari amaca yönelik verilen yapı kayıt belgesine sahip yapılarda açılmak istenen iş yerleri, faaliyet konusu itibarıyla ruhsatlandırma için gerekli olan can ve mal güvenliği ile ilgili bu Yönetmeliğin ve ilgili diğer mevzuatın amir hükümlerinde belirtilen şartları taşıması halinde yapının yeniden yapılmasına veya kentsel dönüşüm uygulamasına kadar yapı kullanma izin belgesi aranmaksızın ruhsatlandırılır." şeklindeki geçici 7. maddeyle, belediyelere, görev ve sorumluluklarında olmayan yükümlülükler yüklendiği ve belediyeler açısından işlem yapılamaz bir durumun oluştuğu, oysa ki 7143 sayılı Kanunla 3194 sayılı İmar Kanunu'na eklenen geçici madde 16.'da "...Yapı Ruhsatı alıp da yapı kullanma izin belgesi almamış veya yapı ruhsatı bulunmayan yapılarda, Yapı Kayıt Belgesi ile maliklerin tamamının muvafakatinin bulunması ve imar planlarında umumi hizmet alanlarına denk gelen alanların terk edilmesi halinde yapı kullanma izin helgesi aranmaksızın cins değişikliği ve kat mülkiyeti tesis edilebilir." hükmünün
 getirildiği, 06/06/2018 tarih ve 30443 sayılı Resmî Gazete’de yayımlanan Yapı Kayıt Belgesi Verilmesine İlişkin Usul ve Esaslar’ın 6. maddesinde; “Yapı Kayıt Belgesi verilen yapılarda işyeri açma ve çalışma ruhsatı yapı kullanma izin belgesi aranmaksızın verilir.” denildiği, 9. maddesinde; “Yapı Kayıt Belgesi, yapının yeniden yapılmasına veya kentsel dönüşüm uygulamasına kadar geçerlidir.
@@ -164,6 +180,8 @@ getirildiği, 06/06/2018 tarih ve 30443 sayılı Resmî Gazete’de yayımlanan 
 (...) Yapı ruhsatı alıp da yapı kullanma izin belgesi almamış veya yapı ruhsatı bulunmayan yapılarda, Yapı Kayıt Belgesi ile maliklerin tamamının muvafakatinin bulunması ve imar planlarında umumi hizmet alanlarına denk gelen alanların terk edilmesi halinde yapı kullanma izin belgesi aranmaksızın cins değişikliği ve kat mülkiyeti tesis edilebilir. Bu durumda, ikinci fıkrada belirtilen bedelin iki katı ödenir. (...) " hükmüne yer verilmiştir.
 
 ## Danıştay 4. D. 2023/7862 E., 2023/6092 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1070676800)
 
 …
 

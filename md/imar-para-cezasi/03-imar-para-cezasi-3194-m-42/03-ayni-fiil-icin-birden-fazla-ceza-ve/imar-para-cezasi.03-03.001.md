@@ -100,6 +100,8 @@ Temyize konu ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin ... tarih ve
 
 ## Danıştay 8. D. 2021/6134 E., 2025/6115 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182656000)
+
 Davacı şirket tarafından, Adana İli, Ceyhan İlçesi sınırları içerisinde S:... (ER:...) sayılı ruhsatlı sahada bulunan maden ocağına ait ruhsatının iptaline ve 108.686,00 TL idari para cezası verilmesine ilişkin ... gün ve ... sayılı işleminin iptali istenilmiştir.
 
 …
@@ -125,6 +127,8 @@ Sulh Ceza Mahkemesi'nin eksik araştırma ve hatalı değerlendirmesi sonucu iti
 
 ## Danıştay 8. D. 2021/6133 E., 2025/6113 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183157600)
+
 Davacı şirket tarafından, Adana İli, Ceyhan İlçesi sınırları içerisinde S:... sayılı ruhsatlı sahada bulunan maden ocağına ait ruhsatının iptaline ve 139.740,00 TL idari para cezası verilmesine ilişkin ... gün ve ... sayılı işleminin iptali istenilmiştir.
 
 …
@@ -140,6 +144,8 @@ Bu durumda, mevzuat hükümleri uyarınca idari para cezasının uygulanmasında
 b) Dava konusu işlemin, Maden Kanunu'nun 10. maddesinin 4. fıkrası maddesi uyarınca ...- TL idari para cezası verilmesine ilişkin kısmı yönünden BOZULMASINA …
 
 ## Danıştay 6. D. 2023/308 E., 2025/4760 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194848900)
 
 Zonguldak ili, Merkez, ... Mahallesi, ... ada, ... ve ... parsel sayılı taşınmazlarda 100 m2 ve 1164 m2 olmak üzere toplam 1264 m2 ruhsatsız yapı yapıldığından bahisle 3194 sayılı İmar Kanununun 42. maddesi uyarınca toplam 312.894,56 TL imar para cezası verilmesine ilişkin ... tarih ve ... sayılı Zonguldak Belediye Encümeni kararının iptali istenilmiştir.
 

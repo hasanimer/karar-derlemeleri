@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 13. D. 2023/2982 E., 2023/4504 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1031866300)
+
 4733 sayılı Tütün ve Alkol Piyasası Düzenleme Kurumu Teşkilat ve Görevleri Hakkında Kanun'un 8. maddesi 5. fıkrasının (ı) bendi uyarınca verilen 54.360,00-TL idari para cezasının davacıdan tahsili amacıyla düzenlenen … tarih ve … sayılı ödeme emrinin iptali istenilmiştir.
 
 …
@@ -51,6 +53,8 @@ Mahkeme tarafından, her ne kadar dava konusu ödeme emrine dayanak idari para c
 
 ## Danıştay 6. D. 2021/9897 E., 2023/4392 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/994856600)
+
 İstanbul ili, Fatih ilçesi, ... Mahallesi, ... ada, ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ... ve ...parsel sayılı taşınmazlarda bulunan ...'da restorasyon tadilat projesine aykırı imalatlar yapıldığından bahisle, düzenlenen ... günlü, ... cilt/sahife numaralı yapı tatil tutanağı ile tespit edilen tadilat projesine aykırı imalatların kaldırılarak yapının, 3194 sayılı Kanun'un 32. maddesi uyarınca projesine uygun hale getirilmesine ilişkin Fatih Belediye Encümeninin ... günlü, ... sayılı kararı ile aynı Kanun'un 42. maddesinin ikinci fıkrası uyarınca yapı müteahhidi sıfatıyla davacı şirkete 1.143.190,59-TL idari para cezası verilmesine ilişkin Fatih Belediye Encümeninin ... günlü, ... sayılı kararı ile anılan encümen kararlarının dayanağı niteliğindeki ... günlü, ... cilt/sahife numaralı yapı tatil tutanağının iptali istenilmektedir.
 
 …
@@ -68,6 +72,8 @@ Bunun üzerine, anılan encümen kararları ve bu kararların dayanağı niteli�
 Yukarıda özetlenen gerekçeyle kısmen davanın reddine …
 
 ## Danıştay 6. D. 2020/5900 E., 2023/4307 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/992477100)
 
 Konya İli, Meram İlçesi, …Mahallesi, … pafta, … ada, … parsel sayılı taşınmazda bulunan binanın zemin katındaki dükkanda ruhsat ve eklerine aykırı ilave imalatlar yapıldığından bahisle, 3194 sayılı İmar Kanunu'nun 32. maddesi uyarınca düzenlenen … tarih ve … sayılı Yapı Tatil Zaptının; Yapı Tatil Zaptı tebliği konulu, ilave imalatların 1 aylık süre içerisinde mevzuata uygun hale getirilmesine ilişkin Meram Belediye Başkanlığı Yapı Kontrol Müdürlüğünün … tarih ve … sayılı işleminin; aynı Kanunu'nun 42. maddesi uyarınca para cezası verilmesine ilişkin … tarih ve … sayılı Meram Belediyesi Encümeni kararının; anılan işlemlerin dayanağını teşkil ettiğinden bahisle, Konya Büyükşehir Belediyesi Şehir Estetiği Yönetmeliği'nin 17/02/2017 tarihinde değişiklik yapılan 17. maddesinin iptaline karar verilmesi istenilmiştir.
 
@@ -99,6 +105,8 @@ Davanın yukarıda özetlenen gerekçeyle kısmen reddine, kısmen incelenmeksiz
 
 ## Danıştay 6. D. 2021/9272 E., 2023/3114 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/987792900)
+
 İzmir İli, Bornova İlçesi, … Mahallesi, … ada, … parsel sayılı davacıya ait "tarla ve zeytinlik" vasıflı taşınmazda ruhsatsız yapılar yapıldığından bahisle, 3194 sayılı İmar Kanununun 32. maddesi uyarınca yapının yıkımına ve aynı Kanunun 42. maddesi uyarınca 217.444,97-TL idari para cezası verilmesine ilişkin … tarih ve … sayılı Bornova Belediye Encümeni kararının iptali istenilmiştir.
 
 …
@@ -117,6 +125,8 @@ Bornova Belediyesince … tarihli ve … sayılı yazısı ile, yapı kayıt bel
 Mahkeme kararına yönelik olarak yapılan davalı istinaf başvurusunun kısmen reddi, kısmen kabulü ile anılan kararının kaldırılarak davanın reddi, davacının istinaf başvurusunun ise reddi yolundaki temyize konu … Bölge İdare Mahkemesi … İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 2. D. 2021/10771 E., 2023/2900 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1003942600)
 
 Dava; davacı şirket tarafından işletilen ve İzmir ili, Urla ilçesi, … Köyü, No:… adresinde ve tapunun … pafta, … parselinde faaliyet gösteren "Sahil-Kafe Restaurant" isimli içkili lokantanın işyeri açma ve çalışma ruhsatının iptal edilerek işyerinin kapatılmasına ilişkin … günlü, … olur sayılı işleminin iptali istemiyle açılmıştır.
 
@@ -138,6 +148,8 @@ Davalı idare tarafından; ruhsatsız ve izinsiz olarak yapılan …, … ve …
 
 ## Danıştay 8. D. 2019/1824 E., 2023/2828 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1002826300)
+
 Davacıya ait … plakalı aracın 2918 sayılı Karayolları Trafik Kanununun Ek 2/3.maddesi uyarınca altmış gün süre ile trafikten men edilmesine ilişkin … tarih ve … sayılı işlemin iptali istenilmiştir.
 
 …
@@ -158,6 +170,8 @@ Olayda düzenlenen tutanakta, otogardan alınan yolcuların Edirne'ye götürül
 
 ## Danıştay 6. D. 2021/4319 E., 2023/2808 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/987420200)
+
 Antalya İli, Manavgat İlçesi, … Mahallesi, … ada, … parsel sayılı taşınmazda ruhsat eki mimari projeye aykırı yapı yapıldığından bahisle 3194 sayılı İmar Kanununun 32. maddesi uyarınca taşınmazın ruhsata uygun hale getirilmesi için 1 ay süre verilmesine, verilen süre içerisinde imar mevzuatına uygun hale getirilmemesi halinde aykırılıkların davalı idarece giderilmesine ve aynı Kanunun 42. maddesi uyarınca 538.228,15-TL idari para cezası verilmesine ilişkin Manavgat Belediye Encümeni'nin … tarih ve … sayılı kararının iptali istenilmiştir.
 
 …
@@ -177,6 +191,8 @@ Bu durumda; Antalya İli, Manavgat İlçesi, … Mahallesi … ada …parsel say
 Yukarıda özetlenen gerekçeyle davanın reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi … İdari Dava Dairesinin … tarih ve E:…
 
 ## Danıştay 6. D. 2021/2741 E., 2022/10950 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/871268100)
 
 Batman ili, Merkez, …mahallesi, …sokak, No:…ve …, …ada, … ve … parsel sayılı taşınmaz üzerinde bulunan yapıda 3194 sayılı İmar Kanunu'nun 32. maddesine aykırı hareket edildiğinden bahisle anılan Kanunun 42. maddesi uyarınca 112.724,54-TL imar para cezası verilmesine ilişkin Batman Belediye Encümeni'nin … tarihli ve … sayılı kararı ile tekerrür hükümleri uygulanmak suretiyle 450.898,18-TL imar para cezası verilmesine ve 3194 sayılı Kanunun 32. maddesi uyarınca, aykırılığın belirtilen süre içerisinde giderilmediğinden bahisle fazladan yapılan inşaatın yıktırılmasına, yapı sahibi tarafından yıktırılmadığı takdirde yapının Belediye ekipleri tarafından yıkılarak yıkım masraflarının yapı sahibinden tahsil edilmesine ilişkin Batman Belediye Encümeninin … tarihli ve … sayılı kararının iptali istenilmiştir.
 
@@ -203,6 +219,8 @@ Yukarıda özetlenen gerekçeyle dava konusu işlemin kısmen iptaline …
 
 ## Danıştay 6. D. 2020/9418 E., 2022/7060 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/803097700)
+
 Adana İli, Çukurova İlçesi, .. Mahallesi, ... ada, ... parsel sayılı taşınmaz üzerindeki yapının yapı denetim kuruluşunun hizmet sözleşmesinin feshi üzerine %44 seviyesindeyken mühürlenmesi sonrasında, mühür fekki yapılarak yapının %75 seviyesine yapı denetimsiz olarak getirildiğinden bahisle 3194 sayılı Kanunun 42. maddesi uyarınca 317.179,45 TL idari para cezası verilmesine ilişkin ... Belediye Encümeninin ... tarih ve ... sayılı işleminin iptali istenilmiştir.
 
 …
@@ -223,6 +241,8 @@ Dosyanın incelenmesinden; Adana İli, Çukurova İlçesi, ... Mahallesi, ... ad
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi .... İdari Dava Dairesinin ... tarih ve E:...
 
 ## Danıştay 6. D. 2021/8788 E., 2022/1844 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/762681300)
 
 İstanbul İli, Sultangazi İlçesi, … Mahallesi, … ada, … parsel sayılı taşınmaz üzerinde ruhsatsız yapı yapıldığından bahisle 3194 sayılı İmar Kanununun 32. maddesi uyarınca anılan ruhsatsız yapının yıkımına ilişkin 03/12/2019 tarih ve 1104 sayılı … Belediye Encümeni kararının ve aynı Kanunun 42/2. maddesi uyarınca 192.808,96-TL para cezası verilmesine ilişkin … tarih ve … sayılı Encümen kararı ile verilen yasal süre içerisinde aykırılığın giderilmediğinden bahisle anılan Kanunun 42/3. maddesi uyarınca 13.947,39-TL para cezası verilmesine ilişkin … tarih ve … sayılı encümen kararının iptali istenilmiştir.
 

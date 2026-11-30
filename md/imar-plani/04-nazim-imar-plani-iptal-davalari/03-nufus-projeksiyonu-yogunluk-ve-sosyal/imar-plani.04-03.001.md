@@ -121,6 +121,8 @@ Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile an�
 
 ## Danıştay 6. D. 2024/1312 E., 2025/4651 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188664500)
+
 İstanbul ili, Eyüpsultan ilçesi, ... Mahallesinde bulunan ... yerleşkesinde parsel maliki olan davacılar tarafından, ... yerleşkesine yönelik olarak Çevre, Şehircilik ve İklim Değişikliği Bakanlığınca 04.09.2018 tarihinde onaylanan 1/5000 ölçekli nazım imar planı ve 1/1000 ölçekli uygulama imar planının ... İdare Mahkemesinin ... tarihli, E:..., K:... sayılı kararı ile alanda davalı idarenin imar planı yapma yetkisinin bulunmadığı gerekçesiyle iptaline karar verilmesine rağmen, yine davalı idarece uyuşmazlık konusu alanda 05.09.2019 tarihinde 1/5000 ölçekli nazım imar planı ve 1/1000 ölçekli uygulama imar planının onaylanarak yargı kararının uygulanmaması nedeniyle uğranıldığı ileri sürülen manevi zarara karşılık her bir davacı için 10.000,00-TL olmak üzere toplam 940.000,00-TL tazminatın dava tarihinden itibaren işleyecek yasal faizi ile birlikte ödenmesine karar verilmesi istemiyle açılmıştır.
 
 …
@@ -143,6 +145,8 @@ Dava konusu tazminat isteminin kabulüne dair Mahkeme kararına yönelik olarak 
 
 ## Danıştay 6. D. 2022/9140 E., 2025/4270 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188575100)
+
 Dava konusu taşınmazların 10/04/2017 onay tarihli İzmir Kuzey Bölgesi 1/25.000 ölçekli Nazım İmar Planında "mera alanı" olarak belirlenen bölgede kaldığı, ilgili kurum görüşleri ve planlanan güneş enerjisi santrali alanlarının 4342 sayılı Mera Kanununun da dikkate alınarak belirlenmesi gerektiği, dava konusu üst ölçekli planın alt ölçekli planları yönlendirici etkisi bulunduğundan yapılan planlamanın baskılayıcı yönünün bulunması nedeniyle şehircilik esaslarına, planlama ilkelerine, imar mevzuatına, koruma kullanma dengesine ve kamu yararına aykırı olduğundan iptaline karar verilmesi gerektiği ileri sürülmektedir.
 
 …
@@ -154,6 +158,8 @@ Kuru marjinal tarım arazisinde kalan taşınmazların mera vasfının bulunmad�
 Çevre düzeni planı bölgesel nitelikte genel arazi kullanım kararları üretmekte ve plan kararlarının kurumlardan ve arazi çalışmalarından elde edilen veriler, nüfus projeksiyonları ve yerel idarelerin imar planları, bölgesel yatırım kararları, koruma statülü alanlar, ulaşım ağları gibi plana girdi sağlayan verilerin değerlendirilmesi sonucunda oluşturulması gerekmekte olup değişen verilere bağlı olarak planın güncellenmesini gerektiren konularda yasaya uygun biçimde planda değişiklik yapılabileceği açıktır.
 
 ## Danıştay 6. D. 2024/3924 E., 2025/4164 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191562500)
 
 Ankara İli, Etimesgut İlçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmazı kapsayan 1/1000 ölçekli uygulama imar planı değişikliğinin kabulüne ilişkin ... tarihli, ... sayılı Yenimahalle Belediye Meclisi kararı ile bu kararın onaylanmasına dair ... tarihli, ... sayılı Ankara Büyükşehir Belediye Meclisi kararının ve genel 1/5000 ölçekli nazım imar planı notu oluşturulmasına yönelik... tarihli, ... sayılı Ankara Büyükşehir Belediye Meclisi kararının iptali istenilmiştir.
 
@@ -172,6 +178,8 @@ Nitekim, Mekansal Planlar Yapım Yönetmeliğinin 5. maddesinin (i) bendi uyarı
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun gerekçeli reddi yolundaki temyize konu ... Bölge İdare Mahkemesi .... İdari Dava Dairesinin ... tarih ve E:...
 
 ## Danıştay 6. D. 2022/6951 E., 2025/3971 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191449200)
 
 Ankara İli, Etimesgut İlçesi, ... Mahallesi, ... ada,... parsel sayılı taşınmazın "spor alanı" olan kullanımının "özel spor alanı" olarak belirlenmesine ilişkin 1/1000 ölçekli uygulama imar planı değişikliğinin kabulüne dair ...tarihli, ... sayılı Yenimahalle Belediye Meclisi kararı ile anılan kararın onaylanmasına ilişkin ... tarihli, ... sayılı Ankara Büyükşehir Belediye Meclisi kararının, genel nazım imar planı notunun kabulüne dair ... tarihli, ... sayılı Ankara Büyükşehir Belediye Meclisi kararının ve davaya konu taşınmazın ifrazına yönelik ... tarihli, ... sayılı Yenimahalle Belediye Encümeni kararı ile anılan kararın onaylanmasına dair ... tarihli, ... sayılı Ankara Büyükşehir Belediye Encümeni kararının iptali istenilmiştir.
 

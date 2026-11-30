@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2022/8597 E., 2023/3028 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/987515500)
+
 Antalya ili, Kepez ilçesi, …Mahallesi, … ada, … parsel sayılı taşınmaz üzerinde bulunan binada ruhsat ve eki projesine aykırı imalatlar yapıldığından bahisle, tespite konu yapının, 3194 sayılı İmar Kanunu'nun 32. maddesi uyarınca ruhsatlandırılması veya ruhsatlı projesine uygun hale getirilmesi için bir ay süre verilmesine, verilen süre içerisinde ruhsatlandırılmaması veya ruhsatlı projesine uygun hale getirilmemesi durumunda yıkımına ve yıkım masraflarının yapı sahibinden tahsil edilmesine; aynı Kanun'un 42. maddesinin ikinci fıkrası uyarınca yapı sahibine 264.699,48-TL idari para cezası verilmesine ilişkin Kepez Belediye Encümeninin … tarih ve … sayılı kararının iptali istenilmiştir.
 
 …
@@ -49,6 +51,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2022/6110 E., 2023/3027 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/986765100)
+
 …
 
 …. İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararda; dava konusu işleme konu olan yapıların ...ve Anıtlar Yüksek Kurulunun … tarihli, … sayılı kararı ile tespit ve ilan edilen … Alanında, aynı Kurulun … tarihli, … sayılı kararı ile ilan edilen Beşiktaş Gerigörünüm ve Etkilenme Bölgesinde kaldığı, anılan binaların, sit alanında olması nedeniyle imar düzenlemeleri bakımından özel Kanuna tabi alanda yer aldığı, 2863 sayılı Kanun kapsamında sit alanında bulunan yapılar üzerinde yapılacak her türlü inşai faaliyetin ve taşınmaz üzerinde yapılacak cins değişikliğinin ilgili koruma kurulu kararına tabi olduğu hususunda duraksama bulunmadığı; bu bağlamda, Türkiye Cumhuriyeti Anayasasının 63. maddesi, 2863 sayılı Kanun hükümleri ile 3194 sayılı İmar Kanunu'nun 4. maddesi uyarınca, 2863 sayılı Kanun kapsamında …
@@ -71,6 +75,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2021/11211 E., 2023/2925 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/987490200)
+
 Bunun üzerine, ... İdare Mahkemesi'nin … tarih ve E:…, K:… sayılı kararıyla, yapı tatil tutanağı yönünden; yasaya ve hukuka uygun düzenlendiği gerekçesiyle, yıkım ve yıkıma ilişkin bildirim işlemi yönünden ise; Yapı Kayıt Belgesi Verilmesine İlişkin Usul ve Esaslar Hakkındaki Tebliğ'in "Yapı kayıt belgesi düzenlenemeyecek yapılar" başlıklı 8. maddesinin 2. fıkrasında, yapı kayıt belgesi düzenlenemeyecek yapılar için bu belgenin düzenlendiğinin tespit edilmesi durumunda, yapı kayıt belgesinin iptal edileceği, bu belgenin sağlamış olduğu hakların geri alınacağının hükme bağlandığı, somut uyuşmazlığa bakıldığında, … parselde mevcut iskanlı binanın … nolu bağımsız bölümünde yapı kayıt belgesi alındıktan sonra kayıt altına alınan aykırılıklara ek olarak ortak alan olan bahçeye çekme mesafesi boyunca kış bahçesi yapıldığı ve hali hazırda kullanıldığının tespit edildiği, çekme mesafesi üzerine yapıldığı sabit olan yapıların ruhsatsız olduğu ve Geçici 16.madde ile sağlanan haklardan da yararlanma imkânı bulunmadığı gerekçesiyle, davanın reddine karar verilmiştir.
 
 …
@@ -78,6 +84,8 @@ Bunun üzerine, ... İdare Mahkemesi'nin … tarih ve E:…, K:… sayılı kara
 Yukarıda özetlenen gerekçeyle davanın reddi yolunda verilen İdare Mahkeme kararına yönelik yapılan istinaf başvurusunun reddine ilişkin … Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen … tarih ve E:…, K:… sayılı kararın BOZULMASINA …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2023/7 E., 2023/8 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/999224100)
 
 Geçici 16. maddenin gerekçesinde; “Afet risklerine hazırlık kapsamında ruhsatsız, ruhsat ve eklerine aykırı veya imar mevzuatına aykırı yapıların kayıt altına alınması ile dönüşüm projelerine finans sağlanarak dönüşümün daha hızlı ve etkin yapılması amacıyla 31/12/2017 tarihinden önce yapılmış yapıların, yapı sahiplerinin müracaatları üzerine ve beyanına göre hazırlanacak Yapı Kayıt Sistemine işlenmesi, bu yapılara su, elektrik ve doğalgaz bağlanabilmesi, yargı ve belediyelerdeki iş yükünün azaltılabilmesi için alınmış yıkım kararlarından ve tahsil edilmeyen para cezalarından vazgeçilmesi, maliklerin yarısının muvafakatinin bulunması hâlinde yapı kullanma izin belgesi aranmaksızın cins değişikliği ve kat mülkiyetinin tesis edilebilmesi, Yapı Kayıt Belgesinden elde edilecek gelirin genel bütçeye gelir kaydedilmesi, bu gelirin de şehirlerin yeniden inşası ve imarında kullandırılması yönünde düzenleme yapıldığı” belirtilmiştir.
 
@@ -156,6 +164,8 @@ Davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 5. HD 2025/17514 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203023700)
+
 Davacı vekili dava dilekçesinde özetle; davalının bağımsız bölümünün içerisinde son katta, salon önündeki terasta, bodrum katında 170 m² ruhsatlı binada mimari projeye aykırı yatay taşmalar yaparak binayı büyüttüğünü, ilave yapılan yerlerin sitenin ortak alanı olduğunu, bu ilaveler yapılırken müvekkilinin muvafakatinin alınmadığını, proje üzerinde değişiklik yapılmasının kat maliklerinin muvafakatını gerektirdiğini, davalının kaçak olarak yapılan bodrum katı kiraya verdiğini, alınan kiranın site yönetiminin kasasına ait olduğunu belirterek elatmanın önlenmesine ve eski hale getirilmesine karar verilmesini talep etmiştir.
 
 …
@@ -172,6 +182,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile da
 
 ## Yargıtay 5. HD 2025/16394 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198579800)
+
 Davacı vekili dava dilekçesinde özetle; davalının 2015 yılının başında pasajın ortak alanında bulunan ve diğer dükkanlara ulaşmak için kullanılan alanın önemli bir kısmına eklentiler yapmak suretiyle dükkanını genişlettiğini, davacı müvekkiline ait dükkanın10 metre genişliğindeki büyük vitrin camı ile 3 metre genişliğinde olan pasajın doğu giriş kapısının ortadan kaldırılıp dubrin tuğla ile sıfıra sıfır örülüp kapatıldığını, PVC doğrama ile ön cepheden 2.4 m x 7.5 m x 3.6 m x 7.3 m boyutlarında bir alanı dükkanına dahil ettiğini, davalının, müvekkiline ait taşınmazın girişe bakan tarafını tamamen kapattığını ve müvekkiline ait dükkanın arka planda kaldığını, tüm bu eylemlerle birlikte tüm maliklerin acil ve olağanüstü hallerde kullanacağı sığınak davalı tarafından depo haline getirildiğini belirterek davalı tarafından meydana getirilmiş fiili durumun sonlandırılarak eski hale getirilmesine karar verilmesini talep etmiştir.
 
 …
@@ -187,6 +199,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile da
 İlk Derece Mahkemesi kararının; (1) numaralı bentte yer alan "bu süre zarfında yerine getirilmemesi halinde kararın icraen infazına "kısmının hükümden çıkartılmak sureti ile DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 5. HD 2025/15770 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197836200)
 
 Davacı vekili dava dilekçesinde özetle; davalı tarafça .. ili, .. ilçesi, .. Mahallesi 2 25... parsel'de tapuya kayıtlı 19 nolu bağımsız bölümde imar mevzuatına aykırı ve müvekkilin mülkiyet hakkına tecavüz ile komşuluk ilişkilerine de zarar veren ve ortak alana müdahale niteliği taşıyan imalatlar açışından müdahalenin men'ine ve eski haline getirilmesine karar verilmesini talep etmiştir.
 
@@ -205,6 +219,8 @@ almaya elverişli olup mahkeme kararının doğru olduğu, ayrıca, 634 sayılı
 
 ## Yargıtay 5. HD 2025/15767 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197829100)
+
 Davacı vekili dava dilekçesinde özetle; davalıların ortak alana diğer maliklerden ve yetkili mercilerden izin almadan yapı inşa ettiklerini, yapılan yapıların imara ve mimari projeye uygun olmaması nedeniyle .. Belediye Encümeninden yıkım kararı çıktığını, bu nedenlerle de davalıların yapmış oldukları imara ve mimari projeye aykırı yapının kal'ine eski haline iadesine karar verilmesini talep etmiştir.
 
 …
@@ -220,6 +236,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile h�
 Davalı ... vekilinin temyiz itirazlarının reddi ile usul ve kanuna uygun olan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 5. HD 2025/15763 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197822400)
 
 Davacı vekili dava dilekçesinde özetle; davalının maliki olduğu taşınmazın üst bahçesini istinat duvarını ve altındaki toprağı kaldırarak oda haline getirdiğini ve ana bağımsız bölüm ile birleştirdiğini belirterek taşınmazın eski hale iadesini, haksız, kötü niyetli ve ısrarlı eylemleriyle dava açılmasına neden olan davalının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (6100 sayılı Kanun) 329 uncu maddesinin 1 inci fıkrası uyarınca KDV dahil 6.125,00 TL ödemeye mahkum edilmesini talep etmiştir.
 

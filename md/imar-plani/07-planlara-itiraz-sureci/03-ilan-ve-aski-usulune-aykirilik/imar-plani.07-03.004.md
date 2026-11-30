@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2019/75 E., 2021/10904 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/717989800)
+
 …
 
 …İdare Mahkemesince verilen …tarih ve E:…, K:…sayılı kararda; 30/10/2017-30/11/2017 tarihleri arasında askıya çıkarılarak ilan edilen dava konusu imar planına yapılan itirazın son ilan tarihi olan 30/11/2017 tarihinden itibaren altmış gün içerisinde cevap verilmeyerek reddi söz konusu olduğundan bu tarihi izleyen 60 günlük yasal dava açma süresi içinde açılması gerekirken bu süre geçirildikten sonra yeni bir dava açma süresi başlatmayan itirazın reddine ilişkin Kocaeli Büyükşehir Belediye Meclisinin …tarih ve …sayılı kararının tebliği üzerine 06/07/2018 tarihinde açılan davanın imar planına dair kısmının süre aşımı nedeniyle, imar izni verilmesine karar verilmesi istemine ilişkin kısmının ise idari yargı merciilerinin idari işlem niteliğinde karar veremeyecekleri nedeniyle esasının incelenemeyeceği sonucuna varıldığı gerekçesiyle reddine karar verilmiştir.
@@ -43,6 +45,8 @@ Davanın yukarıda özetlenen gerekçeyle kısmen süre aşımı nedeniyle reddi
 
 ## Danıştay 6. D. 2019/20889 E., 2021/8443 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686039500)
+
 Danıştay Altıncı Dairesince verilen 18/04/2019 tarihli, E:2014/8078, K:2019/2947 sayılı kararın, 2577 sayılı İdari Yargılama Usulü Kanununun 54. maddesi uyarınca düzeltilmesi istenilmektedir.
 
 …
@@ -59,6 +63,8 @@ Açıklanan nedenlerle, … İdare Mahkemesinin … tarih ve E:…, K:… sayıl
 
 ## Danıştay 6. D. 2019/12927 E., 2021/5920 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/677135400)
+
 Davacı tarafından, yapı tatil tutanağının usulüne uygun olarak düzenlenmediği, yapıların ruhsatlı olmasına ve herhangi bir ruhsata aykırılığın da söz konusu olmamasına karşın, dayanağı koruma amaçlı imar planlarının davalı Bakanlık tarafından onaylanarak kesinleşmediğinden bahisle mühürleme işlemi tesis edildiği, ancak, Torba Koruma Amaçlı İmar Planının iptali istemiyle açılan davada, dava konusu işlemin iptali yolundaki ... İdare Mahkemesi kararının, Danıştay Altıncı Dairesinin 27/10/2014 tarihli, E:2013/7598 ve K:2014/6306 sayılı kararıyla; planların usulüne uygun olarak yürürlüğe girdiği, planlara yapılan itirazların uygulamasını durdurmayacağı, koruma amaçlı imar planlarının Bakanlıkça onaylamasına yetki veren mevzuatın ise planların yürürlüğe girmesinden sonra yürürlüğe girdiği gerekçesiyle bozulduğu belirtilerek, dava konusu işlemde hukuka uyarlık bulunmadığı ve davanın reddi yolundaki İdare Mahkemesi kararının bozulması gerektiği ileri sürülmektedir.
 
 …
@@ -73,6 +79,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin temyize konu ... İda
 
 ## Danıştay 6. D. 2020/10584 E., 2021/5613 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/681238800)
+
 TARAFLARIN İDDİALARI :
 1- Davacılar tarafından; proje sebebiyle orman alanının zarar göreceği, bilirkişi raporunda mayıs, haziran, temmuz, ağustos, eylül ve ekim ayları için bırakılacağı bildirilen su miktarlarının yeterli olmadığı ve bu miktarların kadim su hakları eklenerek raporda belirtilen miktarda olması gerektiğinin belirtildiği, Mahkemece su hakkı ile ilgili bu eksikliğin dikkate alınmadığı, Harşit Vadisinin sağ ve sol yanında bulunan şertvari arazilerdeki su kullanım haklarına da raporda yer verilmediği, Harşit Çayı üzerinde 9 adet HES projesinin bulunduğu, bu tesislerin kümülatif anlamda bölgede yaratabileceği çevresel ve ekolojik problemlerin de ayrıca değerlendirilmesi gerektiği, projelerin kümülatif etkilerinin değerlendirilmediği, bilirkişi raporunda enerji nakil hatlarının ÇED raporunda değerlendirilmemiş olmasının eksiklik olduğu belirtilmesine rağmen Mahkemece bu hususun değerlendirilmediği, nihai ÇED raporunda yer altı sularına ilişkin değerlendirme yapılmadığı, meteorolojik verilere ilişkin itirazlarının karşılanmadığı, meteorolojik verilerin yanlış yerden alındığı, bilirkişi raporunda flora çalışmasının yetersizliğine vurgu yapılmakla birlikte, fauna yönünden bilirkişi heyetinin eksik
 teşkil edildiği, bilirkişi heyeti tarafından imar planları yönünden eksiklik bulunduğunun kabul edildiği, bilirkişinin proje sonrasında alanda rehabilitasyon çalışması yapılabileceği ve bu nedenle olumsuz etkinin tahammül edilebilir düzeyde olduğu değerlendirmesine katılınmadığı, rehabilitasyon projesinin bulunmadığı, hafriyat döküm alanının gösterilmediği, Mahkemece ek bilirkişi raporunun karara esas alınabilecek nitelikte görüldüğü ve itirazların yerinde görülmediği belirtilmesine rağmen, bilirkişi raporunun aksi yönünde karar verildiği, kümülatif etki çalışmasının nihai ÇED raporunda gösterilmesi gerektiği, nihai ÇED raporunda kümülatif etki incelemesi yapılmadığından, bilirkişi heyeti tarafından kümülatif etki yönünden görüş bildirilmediği, bilirkişi incelemesinin yeterli uzmanlık alanları gözetilmeden yapıldığı, projenin nihai ÇED raporundaki en önemli çevresel etkenlerden olan faunaya etkileri yönünden bilirkişi raporunda inceleme yapılmamasının büyük eksiklik olduğu, Mahkemenin projenin önemli ünitelerinin dava aşamasında yapılmış olmasının baskısı ile karar verdiği, Giresun'da yaşanan sel felaketiyle ilgili teknik raporda sele yol açan sebeplerden birisinin HES'ler
@@ -83,6 +91,8 @@ olduğunun belirtildiği ve Orta ve Doğu Karadeniz genelinde HES yapımına son
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin temyize konu ... İdare Mahkemesinin ... tarih ve E: ..., K: ... sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2018/5535 E., 2021/1536 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/669417300)
 
 Danıştay Altıncı Dairesinin 20/11/2013 tarihli, E:2013/3753, K:2013/7165 sayılı bozma kararına uyularak ...
 İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararı ile, davaya konu taşınmaza ilişkin yapılan/yapılacak koruma imar planları düzenirken vakıf kültür varlıklarıyla ilgili hususlarda Vakıflar Genel Müdürlüğünün olumlu görüşünün alınması gerektiği, Genel Müdürlüğe ve mazbut vakıflara ait taşınmaz mallarla ilgili olarak belediyeler ile diğer kamu kurum ve kuruluşlarınca yapılan uygulama imar ve parselasyon planlarının, askıya çıkarılmadan önce ilgili idareler tarafından Genel Müdürlüğe bildirilmesinin zorunlu olduğu, Mazbut vakıf taşınmazlarında akar niteliğini koruyacak şekilde imar düzenlemesi yapılması gerektiği ve akar nitelikli vakıf taşınmazlara, imar planlarında park, çocuk bahçesi gibi akar niteliği olmayan fonksiyonlar verilemeyeceğinin 5737 sayılı Kanun ve Vakıflar Yönetmeliğinin 180. maddesi ile hüküm altına alındığı görüldüğünden bildirim ve olumlu görüş alınmaksızın yapılan ve söz konusu taşınmazın parklar ve dinlenme alanı olarak düzenlenmesine ilişkin dava konusu planda hukuka uyarlık bulunmadığı gerekçesiyle (temyiz yolu açık olmak üzere karar verilmesi gerekirken istinaf yolu açık olmak üzere) dava konusu işlemin iptaline karar verilmiş, bu karara karşı davalı
@@ -95,6 +105,8 @@ idarece yapılan istinaf başvurusu kabul edilerek … İdare Mahkemesinin … t
 2577 sayılı Kanunun 49. maddesine uygun bulunan davalı idarenin temyiz isteminin kabulü ile dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize konu ... İdare Mahkemesinin … tarih ve E:…
 
 ## Danıştay 2. D. 2021/4583 E., 2021/821 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/673743500)
 
 Bozma kararına uyulmak suretiyle … İdare Mahkemesince verilen … günlü, E:…, K:… sayılı kararı ile; dava konusu işyeri açma ve çalıştırma ruhsatının, Mahkemenin E:2014/703, K:2014/892 sayılı kararıyla iptal edilmesinden sonra yeniden işyeri açma ve çalıştırma ruhsatının verilmesi istemiyle yapılan başvurunun reddi üzerine … İdare Mahkemesi'nin E:
 
@@ -117,6 +129,8 @@ Belediye Meclisi'nin … günlü ve … sayılı kararıyla kabul edilen imar pl
 
 ## Danıştay 6. D. 2015/8583 E., 2020/14077 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/677105300)
+
 Dava konusu işlemde, kararın içeriğinde ayrıntılı olarak yer verilien iddialar doğrultusunda, şehircilik ilkelerine, planlama esaslarına ve kamu yararına uyarlık bulunmadığı ileri sürülmüştür.
 
 …
@@ -136,6 +150,8 @@ Dairemizce yapılan değerlendirmede: Davaya konu 7.34. sayılı plan hükmünde
 
 ## Danıştay 6. D. 2017/981 E., 2020/12033 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/635008500)
+
 İdare Mahkemesince, davanın konusu taşınmaz üzerinde günübirlik tesis yapma isteminin reddine ilişkin işlem olarak anılarak taşınmazın … Nehri taşkın sahası içinde kaldığı, yapılaşmanın …Bölge Müdürlüklerinin uygun görüşü ile mümkün olduğu, anılan uygun görüşün … Genel Müdürlüğünce verilmediğinin anlaşıldığı, bu nedenle dava konusu işlemde hukuka aykırılık bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
 Daire kararının özeti: Davacının temyiz başvurusu üzerine Danıştay Altıncı Daire since, davacının istemi, taşınmazı üzerinde günübirlik tesis kurma talebi şeklinde özetlenmiş ise de, davacının davalı idareye yaptığı 02.06.2010 tarihli başvuru dilekçesinde ve dava dilekçesinde, günübirlik tesis kurma amacına yönelik olarak plan değişikliği yapılmasını istediği, bu durumda, davanın konusu günübirlik tesis kurmak amacına yönelik plan değişikliği isteminin reddine ilişkin işlem olduğundan anılan plan değişikliğinin kamu yararına, şehircilik ilkelerine ve planlama esaslarına uygun olup olmadığının incelenmesi suretiyle dava hakkında karar verilmesi gerektiğinden temyize konu karar hukuk ve usule aykırı bulunmuş ve kararın bozulmasına karar verilmiştir.
@@ -145,6 +161,8 @@ Daire kararının özeti: Davacının temyiz başvurusu üzerine Danıştay Alt�
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin, … İdare Mahkemesinin … tarihli, E:…, K:… sayılı kararının 2577 sayılı Kanunun 49. maddesi uyarınca BOZULMASINA …
 
 ## Danıştay 6. D. 2013/6220 E., 2018/10656 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1150938800)
 
 Dava konusu edilen yönetmelik hükümlerinin 08.09.2013 tarihli Resmi Gazetede yayımlanan yönetmelikle değiştirilenleri açısından dava hakkında karar verilmesine yer olmadığına karar verilmesi gerektiği, diğer kısımları açısından ise davanın reddi gerektiği savunulmuştur.
 
@@ -159,6 +177,8 @@ Bakanlar Kurulunca yetkilendirilen alanlar ile merkezi idarenin yetkisi içindek
 
 ## Danıştay 10. D. 2011/7033 E., 2015/4313 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/212661900)
+
 29/2/2012 tarihlinde, ….... Gölü Yaban Hayatı Geliştirme Sahası Yönetim ve Gelişme Planının onaylandığı ve söz konusu planın 11. maddesinin 3. fıkrasında, sahanın ilanından önce yapılan imar planlarına ait yerleşme alanlarının Yaban Hayatı Geliştirme Sahası dışında bırakıldığı, ancak YHGS sınırları içerisinde kalan yerleşim alanları için imar planı yapılmaksızın hiçbir inşai faaliyete izin verilmeyeceği belirtilmiştir.
 
 …
@@ -166,6 +186,8 @@ Bakanlar Kurulunca yetkilendirilen alanlar ile merkezi idarenin yetkisi içindek
 Açıklanan nedenlerle, yasal dayanaktan yoksun bulunan DAVANIN REDDİNE …
 
 ## Danıştay 6. D. 2010/12920 E., 2011/2120 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/45485700)
 
 …
 
@@ -181,6 +203,8 @@ Açıklanan nedenlerle; davanın reddi yolundaki .... İdare Mahkemesince verile
 
 ## Danıştay 6. D. 1996/4797 E., 1997/767 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18269100)
+
 …
 
 ....İdare Mahkemesinin ... günlü, E:... K:... sayılı kararının usul ve yasaya aykırı olduğu öne sürülerek bozulması istenilmektedir.
@@ -194,6 +218,8 @@ Açıklanan nedenlerle, ....İdare Mahkemesinin ... günlü, E:... K:... sayıl�
 
 ## Danıştay 6. D. 1986/1261 E., 1987/341 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17810900)
+
 İMAR PLANININ İPTALİ İSTEMİYLE AÇILAN DAVADA, MEVZUATIN BELİRLEDİĞİ KRİTERLERE UYULUP UYULMADIĞININ İNCELENMESİ, GEREKİRSE BU KONUDA BİLİRKİŞİ İNCELEMESİ YAPILMASI GEREKTİĞİNDEN, MAHKEMECE BU ŞEKİLDE BİR İNCELEME YAPILMAKSIZIN PLANA YÖNELİK DAVANIN REDDİNDE İSABET GÖRÜLMEDİĞİ HK. \< …
 
 …
@@ -201,6 +227,8 @@ Açıklanan nedenlerle, ....İdare Mahkemesinin ... günlü, E:... K:... sayıl�
 Açıklanan nedenlerle eksik incelemeye dayalı İdare Mahkemesi kararının bozulmasına …
 
 ## Yargıtay 5. HD 2023/1943 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/890624800)
 
 Davacı vekili dava dilekçesinde özetle; Bursa ili, ... ilçesi, ... Mahallesi 1027 ada 5 parsel (yeni 21 parsel) sayılı taşınmaza kamulaştırma yapılmaksızın yaya kaldırımı, asfalt, yol yapılmak suretiyle el atıldığını, dava konusu yerin imar planında kent içi terminal alanında kaldığını belirterek kamulaştırmasız el atılan taşınmaz bedelinin davalı idareden tahsilini talep etmiştir.
 

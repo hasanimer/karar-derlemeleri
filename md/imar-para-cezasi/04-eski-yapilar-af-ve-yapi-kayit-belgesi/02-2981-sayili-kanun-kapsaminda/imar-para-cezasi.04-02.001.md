@@ -107,6 +107,8 @@ Temyize konu ... Bölge İdare Mahkemesi .... İdare Dava Dairesinin ... tarih v
 
 ## Danıştay 4. D. 2025/1067 E., 2025/2774 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160719400)
+
 İstanbul ili, Üsküdar ilçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmaz üzerinde ruhsatsız yapılar yapıldığının, 2960 sayılı Boğaziçi Kanunu'nun 11. maddesi uyarınca tespit edilmesine ve söz konusu yapıların mühürlenmesine ilişkin ... tarihli ve ... sayılı yapı tatil tutanağı ile anılan tutanak dayanak alınarak tespite konu yapıların, 2960 sayılı Kanun'un 13. maddesinin birinci fıkrasının (a) bendi uyarınca yıkımına ilişkin İstanbul Büyükşehir Belediye Encümeninin ... tarih ve ...-... sayılı kararı ve söz konusu karar uyarınca bahse konu imalatların (15) gün içerisinde yıkımının yapılması gerektiği, aksi halde elektrik, su ve doğalgazın kesilerek yıkımın işleminin idarece yapılacağı ve yıkım masraflarının 2960 sayılı Kanun'un 13. maddesi uyarınca %20 fazlasıyla tahsil edileceğinin bildirilmesine ilişkin İstanbul Büyükşehir Belediye Başkanlığı Boğaziçi İmar Müdürlüğünün ... tarih ve ... sayılı işleminin iptali istenilmiştir.
 
 …
@@ -131,6 +133,8 @@ Anılan İdare Dava Dairesi kararının İstanbul Büyükşehir Belediye Encüme
 
 ## Danıştay 6. D. 2021/556 E., 2024/7753 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1135063300)
+
 Tekirdağ ili, Çerkezköy ilçesi, ... Mahallesi, ... Mevkii, ... sayılı parseli kapsayan alanda mülga Karaağaç Belediye Encümeninin ... tarihli, ... sayılı ve ... tarihli, ... sayılı kararı ile 3194 sayılı İmar Kanunu 18. madde ile 2981 sayılı Kanunun Ek 1. maddesi uyarınca kabul edilen parselasyon işleminin iptali istenilmiştir.
 
 …
@@ -152,6 +156,8 @@ Binalı veya binasız bu arsa ve arazilerden, maddede ifade edilen 3194 sayılı
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2022/907 E., 2022/8541 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/857116200)
 
 Ankara İli, Altındağ İlçesi, … Mahallesi, … ada, … parsel sayılı hisseli taşınmaz üzerinde bulunan davacıya ait ruhsatsız yapının imar planında park ve yol alanında kaldığından bahisle belediyece yıkıldığından bahisle yapı ve müştemilat bedeli olarak 552.458,86 TL'nin 16.09.2015 tarihinden itibaren, bedel tespit gideri olarak da 713,00 TL'nin 02.07.2014 tarihinden itibaren işletilecek yasal faiziyle birlikte ödenmesine karar verilmesi istenilmiştir.
 

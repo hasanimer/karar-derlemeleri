@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 8. D. 2025/890 E., 2025/8613 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195472400)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; uyuşmazlıkta, davalı idare tarafından sunulan savunma dilekçesi ekinde yer alan tebliğ belgesinin incelenmesinden; dava konusu ... tarih ve ... sayılı Tekirdağ Büyükşehir Belediye Encümeni kararının, davacı şirkete usulüne uygun olarak 09/12/2023 tarihinde tebliğ edildiği, kaldı ki davacı şirket tarafından da söz konusu encümen kararının içeriğinde yer alan 1.295,00-TL idari para cezasının ... tarihinde ... nolu makbuzla ödendiği, dolayısıyla söz konusu encümen kararınından haberdar olduğu, mevzuat hükümleri uyarınca, tebliğ tarihi olan 09/12/2023 tarihinden itibaren 60 günlük süre içerisinde davanın açılması gerekirken, bu süre geçirildikten sonra 22/02/2024 tarihinde açılan davanın süre aşımı nedeniyle esasının incelenmesi olanağı bulunmadığı sonucuna varıldığı gerekçesiyle davanın süre aşımı nedeniyle reddine karar verilmiştir.
@@ -91,6 +93,8 @@ Anılan İdare Dava Dairesi kararının, para cezası verilmesine ilişkin encü
 
 ## Danıştay 6. D. 2022/7920 E., 2025/5173 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201802700)
+
 …
 
 ... İdare Mahkemesince verilen...tarih ve E:..., K:... sayılı kararda; yerinde yaptırılan keşif ve bilirkişi incelenmesi sonucunda düzenlenen bilirkişi raporu ile birlikte dosyanın incelenmesinden; 06/06/2020 tarihli yapı tatil zaptı yönünden, yapı tatil zaptının hukuka uygun olduğu gerekçesiyle davanın reddine; Mudanya Belediyesi Yapı Kontrol Müdürlüğünün... tarih ve ... sayılı işlemi yönünden, belediye başkanı tarafından tesis edilen işlemde "yetki unsuru" yönünden hukuka uygunluk bulunmadığı gerekçesiyle işlemin iptaline; Mudanya Belediye Encümeninin... tarih ve ... sayılı kararının 1 (bir) ay süre verilmesine ilişkin kısmı yönünden, imalatların yapı mahiyetinde olduğu ve ruhsatsız olarak inşa edildiği, hukuka aykırılık bulunmadığı gerekçesiyle davanın reddine;
@@ -105,6 +109,8 @@ Bu itibarla; davacıya gerek dava konusu işlemde, gerekse dava konusu işlemin 
 Dava konusu işlemin yukarıda özetlenen gerekçeyle yapı tatil zaptı ile encümen kararının 1 (bir) ay süre verilmesine ilişkin kısmı yönünden davanın reddine …
 
 ## Danıştay 6. D. 2024/7703 E., 2025/5010 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188983000)
 
 …
 
@@ -124,6 +130,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2023/8517 E., 2025/4960 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188725800)
+
 …
 
 ...
@@ -139,6 +147,8 @@ TARAFLARIN İDDİALARI : 1- Davacı tarafından; dava konusu belediye encümeni 
 Kararın, aynı Kanunun 42. maddesinin 6. fıkrası uyarınca tekerrür uygulanmasına (...-TL) ilişkin kısmının yukarıda belirtilen gerekçe ile ONANMASINA …
 
 ## Danıştay 4. D. 2025/686 E., 2025/3364 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173909000)
 
 …
 
@@ -163,11 +173,15 @@ Temyize konu ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin ... tarih ve
 
 ## Danıştay İdare Dava Daireleri Kurulu 2024/68 E., 2025/61 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196486200)
+
 Uyuşmazlıkta, dava konusu işlem ile verilen idari para cezasına esas hesaplama raporunda; atfına yer verilen (ç) bendi hükmü uyarınca aykırılığa konu 144 m² alan ile bu alanın bulunduğu arsa veya arazinin emlak vergisine esas asgari metrekare birim değerinin çarpımı ile bulunan para cezasının ilave edildiğinin belirtildiği, dava konusu işlemde anılan bent uyarınca verilen idari para cezası miktarının ve idari para cezasının ilgilisine tebliğinden itibaren bir ay içinde aykırılığın giderilmesi ve yapının mevzuata uygun hale getirilmesi durumunda ise (ç) bendi uyarınca ilave edilen para cezasının tahsil edilmeyeceği hususuna yer verilmediği, dolayısıyla anılan hususta davacıya gerekli ikazın yapılmadığı görüldüğünden, dava konusu idari para cezasının anılan bent kapsamında yapılan ilave artırıma isabet eden 23.040,00-TL'lik kısmında hukuka ve mevzuata uyarlık bulunmadığı,
 
 …
 
 ## Danıştay 13. D. 2021/2550 E., 2024/4786 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1119030700)
 
 …
 
@@ -181,6 +195,8 @@ Anonim Şirketin’de (...) herhangi bir temsil ve ilzam yetkisinin, icrai yetki
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin İdare Mahkemesi kararına yönelik istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesi uyarınca BOZULMASINA …
 
 ## Danıştay 7. D. 2022/3336 E., 2024/4229 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127369900)
 
 …
 
@@ -213,6 +229,8 @@ Yönetmeliğin davaya konu 7. maddesinin 1. fıkrasında yer alan "tahsilat sür
 
 ## Danıştay 7. D. 2022/3476 E., 2024/4044 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1110691800)
+
 …
 
 ... Vergi Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; ek tahakkuk ve ceza kararının, davacı şirketin elektronik tebligat adresine tebliğ edilmesi ve 4458 sayılı Gümrük Kanunu'nun 242. maddesine göre itiraz ve itiraz üzerine tesis edilecek olumsuz işleme karşı idari yargı mercilerine başvurma haklarının kullandırılması gerekirken, 213 sayılı Vergi Usul Kanunu'na göre Gelir İdaresi Başkanlığınca verilen e-tebligat adresine gönderildiğinin anlaşıldığı, dolayısıyla, anılan kararların usulüne uygun olarak tebliğ edildiğinin kabulüne olanak bulunmadığı, bu durumda, davacının usulsüz tebligatı öğrendiğini belirttiği tarihten itibaren süresi içerisinde Gümrük Bölge Müdürlüğüne yapılan itirazın esasının incelenmesi gerektiği gerekçesiyle dava konusu işlemin iptaline karar verilmiştir.
@@ -241,6 +259,8 @@ kısıtlı ve eski oluşu ile yoğun bakım personelinin giriş çıkışlarınd
 
 ## Danıştay 7. D. 2023/2407 E., 2024/3394 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1110519200)
+
 …
 
 ... Vergi Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla, ödeme emrinin dayanağı para cezası kararının 30/11/2021 tarihinde davacının 213 sayılı Vergi Usul Kanunu'na göre oluşturulan GİB tebligat adresine gönderildiği, 7201 sayılı Tebligat Kanunu hükümlerine göre tebliğ edilmeyen söz konusu kararın usulüne uygun olarak tebliğ edildiğinin kabulüne olanak bulunmadığı, bu durumda, usulüne uygun olarak tebliğ edilmeyerek henüz kesinleşmeyen para cezasının tahsili amacıyla düzenlenen ödeme emrinde hukuka uyarlık bulunmadığı gerekçesiyle dava konusu işlemin iptaline karar verilmiştir.
@@ -256,6 +276,8 @@ Davacının, internet vergi dairesi portalı üzerinden tebligat adresine ulaşt
 kamuya geçirilmesine dair kararda hukuka uyarlık bulunmadığından, karardaki tutarın tahsili amacıyla düzenlenen ödeme emrinde davacı tarafından ileri sürülen iddiaların "borcum yoktur" kapsamında değerlendirilmesi icap ettiğinden, ödeme emrinde hukuka uyarlık, yukarıda belirtilen gerekçeyle ödeme emrini iptal eden vergi mahkemesi kararına yönelik istinaf başvurusunu anılan gerekçeyle reddeden Vergi Dava Dairesi kararında sonucu itibarıyla isabetsizlik bulunmadığı düşünülmektedir.
 
 ## Danıştay 13. D. 2023/3303 E., 2024/2453 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1094014000)
 
 …
 

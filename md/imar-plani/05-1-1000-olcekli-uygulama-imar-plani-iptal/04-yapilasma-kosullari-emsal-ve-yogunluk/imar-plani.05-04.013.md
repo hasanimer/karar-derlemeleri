@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2020/2033 E., 2021/13720 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/758059500)
+
 Çevre ve Şehircilik Bakanlığının … tarih ve … sayılı oluru ile onaylanan Kuşadası Kumsal-Dolfen-Park ve Liman (Kruvaziyer) amaçlı 1/5000 ölçekli nazım imar planı ve 1/1000 ölçekli uygulama imar planı ile plan notlarının iptali istenilmiştir.
 
 …
@@ -46,6 +48,8 @@ Dava hakkında yukarıda özetlenen gerekçeyle dava konusu işlemin iptaline il
 
 ## Danıştay 6. D. 2018/7581 E., 2021/13463 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/731012900)
+
 Danıştay Altıncı Dairesince verilen 07/05/2018 tarihli, E:2016/7476, K:2018/4395 sayılı kararın, 2577 sayılı İdari Yargılama Usulü Kanununun 54. maddesi uyarınca düzeltilmesi istenilmektedir.
 
 …
@@ -67,6 +71,8 @@ Bu itibarla, yargı kararı tam anlamıyla uygulanmayarak yapılan dava konusu i
 … İdare Mahkemesince verilen … tarihli, E:… , K:… sayılı karar ve dayandığı gerekçe hukuk ve usule uygun olup, bozulmasını gerektirecek bir sebep bulunmadığından, temyiz isteminin reddi ile anılan kararın ONANMASINA …
 
 ## Danıştay 6. D. 2019/13443 E., 2021/13398 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/738321500)
 
 Kültür ve Turizm Bakanlığı Plan İnceleme ve Değerlendirme Kurulunun … tarihli, … sayılı kararı doğrultusunda 27.01.2016 tarihinde 2634 sayılı Turizmi Teşvik Kanunun 7.maddesi uyarınca onaylanan Muğla ili, Marmaris ilçesi, Armutalan Mahallesi 1/5000 ölçekli Nazım ve 1/1000 ölçekli Uygulama İmar Planı Revizyonunun iptali istenilmiştir.
 
@@ -93,6 +99,8 @@ Dava konusu işlemlerin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahke
 
 ## Danıştay 6. D. 2021/9921 E., 2021/13345 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/736168600)
+
 Dava konusu imar planı değişiklikleri ile öngörülen kullanım türleri ve yüksek yapı yoğunluğu dikkate alındığında, mevcut yerleşim yerlerini ve ulaşım ağlarını olumsuz etkileyeceğinin açık olduğu, imar planı ile öngörülen kullanımların da E-5 gibi yoğun olan alanı daha da yoğun hale getireceğinin de açık olduğu, dava konusu plan değişikliklerin bölgeye ait plan bütünlüğü içinde değerlendirilmesi gerekirken, bunun dışına çıkılarak yoğun yapılaşma hakkı tesisine gidilmesinin planlama esasları, şehircilik ilkeleri aykırı bir düzenleme olduğu ileri sürülmektedir.
 
 …
@@ -115,6 +123,8 @@ bölge, yakın çevresindeki arazinin kullanım kararları ile bölgenin tüm ö
 
 ## Danıştay 6. D. 2020/5847 E., 2021/13302 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/731050300)
+
 Kararın içeriğinde belirtilen iddialarla dava konu işlemin iptali gerektiği ileri sürülmektedir.
 
 …
@@ -126,6 +136,8 @@ Kararın içeriğinde yer verilen hususlarla davanın reddi gerektiği savunulma
 Öte yandan, dava konusu millet bahçeleri rehberi ile millet bahçelerinde inşa edilebilmesi imkanı getirilen yapıların yer seçimi, alansal büyüklüğü, yapılaşma koşulları, tasarımı gibi hususların söz konusu alanda yetkili belediye meclislerince onaylanacak 1/5000 ölçekli nazım ve 1/1000 ölçekli uygulama imar planları ile belirlenmesi gerektiği açık olup bu imar planlarına karşı dava açılması durumunda anılan hususların şehircilik ilkeleri, planlama esasları, kamu yararı ve imar mevzuatı yönünden yargısal denetiminin yapılacağı tabiidir.
 
 ## Danıştay 6. D. 2018/8033 E., 2021/13019 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/730898700)
 
 …
 
@@ -155,6 +167,8 @@ Dava konusu işlemerin iptali yolundaki … İdare Mahkemesince verilen … tari
 
 ## Danıştay 6. D. 2019/19814 E., 2021/12783 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/744505200)
+
 Ankara İli, Çankaya İlçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmaza yönelik 1/1000 ve 1/5000 ölçekli imar planı değişikliklerinin kabulüne ilişkin Ankara Büyükşehir Belediye Meclisinin ... tarih ve ... sayılı kararının iptali istenilmiştir.
 
 …
@@ -172,6 +186,8 @@ Dosyanın incelenmesinden, 1/1000 ve 1/5000 ölçekli imar planı değişiklikle
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ...Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:...
 
 ## Danıştay 6. D. 2018/5506 E., 2021/12266 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/729483100)
 
 Dava Çorum ili, Merkez ilçesi, ... Mahallesi ... ada, ... parsel sayılı taşınmazın bulunduğu alanda 1/5000 ölçekli nazım ve 1/1000 ölçekli uygulama imar planlarında değişiklik yapılması talebinin reddine dair ... tarih ve ... sayılı Çorum Belediye Meclisi kararının iptali istemiyle açılmıştır.
 
@@ -193,6 +209,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin …
 
 ## Danıştay 6. D. 2021/3612 E., 2021/12084 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/719586500)
+
 Danıştay Altıncı Dairesince verilen 22.12.2020 tarihli, E:2020/491, K:2020/13281 sayılı kararın, davanın reddi kısmının onanmasına ilişkin bölümü davacı vekili tarafından, iptale ilişkin kısmının onanmasına dair bölümü davalı İstanbul Büyükşehir Belediye Başkanlığı ile Fatih Belediye Başkanlığı vekili tarafından 2577 sayılı İdari Yargılama Usulü Kanununun 54. maddesi uyarınca düzeltilmesi istenilmektedir.
 
 …
@@ -210,6 +228,8 @@ kesinleşmiştir.
 Açıklanan nedenlerle, .... İdare Mahkemesince verilen ...tarih ve E:..., K:...sayılı " 1/1000 ölçekli Fatih Tarihi Yarımada Koruma Amaçlı Uygulama İmar Planına yapılan itirazın zımnen reddine ilişkin işlemin iptali, uygulama imar planı notunun I-20 sayılı maddesi yönünden davanın reddi" yolunda .... İdare Mahkemesince verilen ...tarih ve E:..., K:...sayılı kararın uygulama imar planı notunun I-20 sayılı maddesi yönünden BOZULMASINA …
 
 ## Danıştay 6. D. 2016/4761 E., 2021/11912 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/730226300)
 
 Dava konusu İzmir-Manisa Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planının, aşağıda ayrıntısı yazılı itirazlar ile şehircilik ilkeleri, planlama esasları ve kamu yararına aykırı olduğundan iptali gerektiği iddia edilmektedir.
 

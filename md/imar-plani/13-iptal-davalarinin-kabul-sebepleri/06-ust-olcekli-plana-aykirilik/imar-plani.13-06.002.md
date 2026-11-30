@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 13. D. 2023/2718 E., 2024/4999 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1136885400)
+
 Öncelikle adli yargıda dava açıldığı ve davanın görev yönünden reddine karar verilmesi üzerine 30 günlük süre içerisinde bakılan davanın açıldığı, İhale Şartnamesi ve Tanıtım Dokümanı'nda taşınmazın niteliği, imar durumu gibi değerini etkileyen tüm hususların açıklandığı, taşınmazın konut alanında bulunduğunun belirtildiği, turizm yatırımları olan bir şirket olduğundan taşınmazı da bu alanda yatırım yapmak amacıyla satın almak istenildiği, ihalenin üzerinde kaldığı, ancak imar planına karşı açılan davalarda verilen kararlar sonucunda söz konusu alanın plansız yer haline geldiği, imar durumunun turizm yatırımı yapmaya uygun olması değerlendirilerek ihalede yüksek bir bedel teklifinde bulunulduğu, ancak sözleşme imzalanarak devir gerçekleşmeden önce imar planına karşı açılan davada imar planlarının esastan iptaline karar verildiği, yargı kararı gereği imar planının aynı nitelikte yeniden yapılmasının imkansız hale geldiği, bu durumun ihale koşullarında esaslı bir değişiklik oluşturduğu ve tamamen kendisi dışında gerçekleşen bu hukuki duruma katlanmasının beklenemeyeceği, idari işlemlerin hukuka uygunluk karinesinden yararlandığı, ihaleye mevcut imar planları hukuka uygun kabul
 edilerek teklif verildiği, davanın varlığından haberdar olunmasının kesinlikle bu davaların sonucunda ortaya çıkacak olumsuz sonuçların kabul edileceği anlamına gelmediği, aksine davaya müdahil olunmasının imar durumunun korunmasına yönelik çaba gösterilmesi ve taşınmazı satın alma konusundaki irade ve iyi niyeti gösterdiği, ayrıca davalı idarece şartnameye, imar planlarına karşı açılmış/açılacak davaların hukuki sonuçlarının kendilerini bağlamayacağına dair bir hüküm ekleyebilecek olduğu, hiçbir basiretli tacirin imar durumunun olumsuz şekilde sonuçlanacağını bile bile teklif vermeyeceği, hayatın olağan akışına aykırı olduğu, elbette davanın lehe sonuçlanacağına bir garanti verilemeyeceği, ancak olumsuz sonuçlanan bir davanın sonuçlarının da görmezden gelinemeyeceği, ihalenin iptal edilerek yeni koşullara ve taşınmazın yeni imar durumuna göre tekrarlanması gerekirken, sözleşme imzalamaya zorlanmasının haklı bir yasal dayanağı ve nedeni olmadığı, haksız şekilde bir yaptırıma maruz kaldığı, kamu yararı bulunmadığı ileri sürülmektedir.
 
@@ -39,6 +41,8 @@ Tepesi'nin güneyindeki alanların, dava konusu çevre düzeni planında turizm 
 Beldesine ait sit alanları hariç 3038 hektar büyüklüğündeki alanı kapsayan revizyon+ilave 1/5000 ölçekli nazım imar planı ve 1/1000 ölçekli uygulama imar planlarının imar mevzuatına, planlama tekniklerine, şehircilik ilkelerine ve kamu yararına uygun olmadığı" gerekçesiyle söz konusu işlemlerin iptaline karar verildiği, anılan karara karşı yapılan temyiz başvurusu üzerine Danıştay Altıncı Dairesinin 12/10/2023 tarih ve E:2022/9183, K:2023/7402 sayılı kararıyla, "... Dava konusu planlama alanının 28/05/2009 tarih ve 27241 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Bakanlar Kurulu Kararı ile “..., ... ...-...
 
 ## Danıştay 6. D. 2022/7834 E., 2024/3244 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1072535000)
 
 Mülkiyeti davalı yanında müdahil olan … Tarım Ürünleri Tohumculuk ve Motorlu Araçlar Gıda Taahhüt San. ve Tic. Ltd.
 
@@ -63,6 +67,8 @@ Dosyanın incelenmesinden, her ne kadar İdare Mahkemesince, dava konusu imar pl
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…
 
 ## Danıştay 6. D. 2022/427 E., 2024/340 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1058278500)
 
 Bartın ili, Merkez, … Mahallesi, … ada, … parsel sayılı taşınmazın bulunduğu alanda 1/5000 ölçekli revizyon+ilave nazım imar planı ve 1/1000 ölçekli revizyon+ilave uygulama imar planının kabulüne ilişkin Bartın Belediye Meclisinin … tarih ve … sayılı kararının iptali istenilmiştir.
 
@@ -89,6 +95,8 @@ Bakılan uyuşmazlıkta, üst ölçekli 1/5000 revizyon-ilave nazım imar planı
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun açıklamalı reddi yolundaki temyize konu … Bölge İdare Mahkemesi … İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2020/10072 E., 2023/9636 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043280700)
 
 İzmir ili, Çiğli ilçesi, ... Mahallesi, 3.Derece Doğal Sit Alanına ilişkin hazırlanan ve davalı Bakanlığın … tarihli, … sayılı işlemi ile onaylanarak 13/02/2017-14/03/2017 tarihleri arasında askıya çıkarılan 1/5000 ölçekli koruma amaçlı nazım imar planının iptali istenilmiştir.
 
@@ -117,6 +125,8 @@ Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile an�
 
 ## Danıştay 6. D. 2020/9828 E., 2023/8883 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044693900)
+
 Trabzon ili, Sürmene ilçesi, … mahallesi, … ada …, …, …, … ve … parsel sayılı taşınmazları da kapsayan alanda yapılan Trabzon Büyükşehir Belediye Meclisinin … tarih ve … sayılı kararıyla onaylanan Sürmene İlçesi Merkez ve Mahalleleri 1/5000 ölçekli Revizyon Nazım İmar Planı ve bu planın dayanağı aynı belediye meclisinin … tarih ve … sayılı kararıyla onaylanan 1/25.000 ölçekli nazım imar planının iptali istenilmiştir.
 
 …
@@ -144,6 +154,8 @@ Dairemizce yapılan değerlendirmede, dava konusu 1/5000 ölçekli nazım imar p
 Davanın yukarıda özetlenen gerekçeyle kısmen reddine, dava konusu işlemin kısmen iptaline ilişkin Mahkeme kararının iptale ilişkin kısmına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…
 
 ## Danıştay 6. D. 2021/4809 E., 2023/8015 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044808800)
 
 Dava konusu imar planı kararlarının planların kademeli birlikteliği ilkesine uygun olmadığı, dava konusu planlarla getirilen emsal değerlerinin bölge açısından hedeflenen yapılaşma özelliklerine aykırı olduğu, planların, kıyı şeridinde yer alan bölgede yüksek yoğunluklu yapılaşmanın önünü açtığı, dava konusu 1/100.000 ölçekli çevre düzeni planı değişikliğinin kentin diğer plan kararları ile çelişen, koruma-kullanma dengesini sağlamayan bir plan olduğu ve Mekansal Planlar Yapım Yönetmeliğinin "Genel Planlama Esasları" hükümlerine aykırı olduğu, planların yapımı sırasında ilgili kurumlardan görüş alınmadığı, planların, Mekansal Planlar Yapım Yönetmeliğinin gösterim teknikleri hükümlerine ve Kıyı Kanunu hükümlerine aykırı olduğu, plan değişiklikleri ile ana yaya aksı niteliğindeki yolun işlevinin yok edildiği, yaya ulaşımı ve kamusal alan sürekliliğinin ve erişebilirliğinin kesintiye uğratıldığı, dava konusu 1/1000 ölçekli uygulama imar planı değişikliği ile kamu kullanımına ayrılan alanların azaltıldığı ileri sürülmüştür.
 

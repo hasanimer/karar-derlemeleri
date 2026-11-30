@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 10. D. 2024/4575 E., 2025/4191 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190774000)
+
 …
 
 ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; dava dosyasının incelenmesinden; Elektrik Üretim A.Ş.
@@ -42,6 +44,8 @@ Ayrıca; Elektrik Üretim A.Ş. Yönetim Kurulunun ... tarih ve ... sayılı kar
 2\. ... Bölge İdare Mahkemesi... İdari Dava Dairesinin ...tarih ve E:..., K:...sayılı temyize konu kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2022/390 E., 2025/4185 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191419000)
 
 Dava konusu çevre düzeni planı değişikliği ile 1/100.000 ölçekli Mersin-Adana Planlama Bölgesi Çevre Düzeni Planı ana kararlarına aykırı olarak 143.05 hektarlık alanda özel güvenlik bölgesi kullanımı getirildiği, yaklaşık 29 hektarlık kamuya ait park ve yeşil alan ve belediye hizmetlerinde kullanılmak üzere planlanan yaklaşık 2 hektarlık belediye hizmet alanının özel güvenlik bölgesi alanına dahil edilerek kamusal alanların ortadan kaldırıldığı, ayrıca serbest bölgenin genişleme alanı için planlanan yaklaşık 36 hektarlık alanın özel güvenlik bölgesi sınırına dahil edilerek Mersin'in iş dünyasının ticaret hacminin kısıtlandığı, Mersin serbest bölgenin genişlemesinin durdurulduğu, serbest bölge otoyol bağlantısının devamı şeklinde Mersin limanına kadar uzatılması planlanan 50 metre en kesitli taşıt yolunun özel güvenlik bölgesi sınırının içine dahil edilerek ulaşıma yönelik kısıtlama getirildiği, yapımı planlanan Mersin Serbest Bölge Mezitli raylı sistem ile çakıştığı, raylı sistem planlamasını olumsuz etkileyeceği, dava konusu plan değişikliğinin somut bir gerekçesinin bulunmadığı, gerekli ve zorunlu çalışmalar yapılmaksızın plan değişikliği yapılmasının kentin bütününü etkileyen
 tek taraflı kararlar alınmasının usul ve yasaya uygun olmadığı, hem serbets bölge hem de Mersin Uluslararası Limanı için yeni depolama alanlarına ihtiyaç bulunduğu, özel güvenlik bölgesi kararının bu ihtiyacın önüne engel oluşturacağı, uyuşmazlık konusu alanın özel endüstri bölgesi olarak planlanmasına ilişkin Çevre, Şehircilik ve İklim Değişikliği Bakanlığının 29.05.2020 tarihli 1/100.000 ölçekli Mersin-Adana Planlama Bölgesi Çevre Düzeni Planı değişikliğine karşı açılan davada, Danıştay İdari Dava Daireleri Genel Kurulunun 3.11.2021 tarihli YD İtiraz No:2021/654 sayılı kararı ile Danıştay Altıncı Dairesince verilen yürütmenin durdurulması isteminin reddine ilişkin 17/05/2021 tarih ve E:2020/9913 sayılı kararın kaldırılmasına, Mersin ili, Akdeniz ilçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmazın bulunduğu alana ilişkin Çevre, Şehircilik ve İklim Değişikliği Bakanlığınca 29/05/2020 tarihinde onaylanan Mersin-Adana Planlama Bölgesi 1/100.000 ölçekli çevre düzeni planı değişikliğinin yürütülmesinin durdurulmasına karar verildiği alanda endüstri bölgesi kullanım kararı bulunmadığı bu nedenlerle dava konusu işlemin iptaline karar verilmesi gerektiği ileri sürülmüştür.
@@ -87,6 +91,8 @@ DAVA KONUSU İŞLEMİN İPTALİNE …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2025/2931 E., 2025/2978 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203381900)
+
 Bu durumda, dava konusu çevre düzeni planında, Danıştay Altıncı Dairesinin E:2007/548 sayılı dosyasında verilen karar doğrultusunda ülkemizin de taraf olduğu Akdeniz’de Özel Koruma Alanları ve Biyolojik Çeşitliliğe İlişkin Protokol hükümleri gözetilerek, planlama bölgesi bütününde koruma-kullanma dengesinin oluşturulması gereken alanlardaki yapılaşmalarda keyfiliklerin önlenmesi ve azami ölçüde korumanın sağlanması için alt ölçekli plan kararlarına esas olacak yapılaşma şartlarını ortaya koyan genel arazi kullanım kararlarının öngörülmesi karşısında; yoğun yapılaşmanın neden olduğu doğa tahribatı ve su arzı yetersizliği gibi sorunlarla karşı karşıya kalmış doğal ve ekolojik dengesinin korunması gerektiği açık olan Bodrum Yarımadası bütününün bir parçası olan uyuşmazlık konusu parsellerin "doğal ve ekolojik yapısı korunacak alan" olarak planlanmasında şehircilik ilkelerine, planlama esaslarına ve kamu yararına aykırılık görülmediği, …
 
 …
@@ -96,6 +102,8 @@ Davanın reddine ilişkin Danıştay Altıncı Dairesinin temyize konu 28/04/202
 …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2025/1806 E., 2025/2970 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203144200)
 
 Davacı tarafından, dosya kapsamında yer alan bilirkişi raporunun dikkate alınmadığı, oysa dava konusu değişikliğin imar mevzuatına aykırı olduğu gibi tarım alanlarının kaybına da neden olacağı, alanda ilave kentsel alanına ihtiyaç bulunmadığı, parçacıl nitelikte değişiklik yapılmasının kamu yararına da aykırı olduğu ileri sürülmektedir.
 
@@ -108,6 +116,8 @@ ayrıca dava konusu plan kararları ile kamu yatırımı yerseçimine ilişkin o
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Danıştay Altıncı Dairesinin temyize konu 19/03/2025 tarih ve E:2020/11356, K:2025/1529 sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2021/9523 E., 2025/2571 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163926000)
 
 Muğla ili, Bodrum ilçesi, ... Mahallesi, ... ada ..., ..., ..., ..., ..., ..., ..., ..., ... sayılı parsellere yönelik 23.04.2021 tarihli, 31463 sayılı Resmi Gazetede yayımlanan 22.04.2021 tarihli, 3905 sayılı Cumhurbaşkanlığı kararıyla kabul edilen 1/100.000 ölçekli çevre düzeni planı, 1/25.000 ölçekli nazım imar planı, 1/5000 ölçekli koruma amaçlı nazım imar planı ile 1/1000 ölçekli koruma amaçlı uygulama imar planı değişikliklerine yapılan itirazın reddine ilişkin 08.09.2021 tarihli, 4488 sayılı Cumhurbaşkanlığı kararının iptali istenilmektedir.
 
@@ -125,6 +135,8 @@ Dava konusu işlemin İPTALİNE …
 
 ## Danıştay 6. D. 2021/7144 E., 2025/2569 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163926400)
+
 Davacı sitenin hemen bitişiğinde yer alan bölgelere Özelleştirme İdaresi Başkanlığınca yapılmış olan müdahalenin sitenin ve haliyle taşınmaz maliklerinin mülkiyet hakkını sınırladığı kamu yararı bulunmadığı, zira Özelleştirme İdaresi Başkanlığınca hazırlanmış olan 1/1.000 ölçekli koruma amaçlı uygulama imar planına göre, sitenin mevcut yolunun iptal edildiği, buraya kısmen günübirlik tesis alanı, kısmen de park alanı yapıldığı, Muğla ili, Bodrum ilçesi, ... Mahallesinde sayısız park alanı olduğu, yine civarda pek çok günübirlik tesis alanı bulunduğu göz önünde bulundurulduğunda, Özelleştirme İdaresi Başkanlığınca mülkiyet hakkına yapılmış olan bu müdahalenin kamu yararı şartını taşımadığı sitede mülkiyet hakkına ölçüsüz bir müdahale olduğu bu nedenlerle dava konusu işlemin iptali gerektiği ileri sürülmektedir.
 
 …
@@ -141,6 +153,8 @@ Dava konusu işlemin İPTALİNE …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2025/2533 E., 2025/1892 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190135000)
+
 Bilirkişi raporunda, uyuşmazlık konusu imar planlarının planlama esaslarına şehircilik ilkelerine ve kamu yararına uygun olmadığı değerlendirilmiş ise de; dava konusu parselin kıyı kenar çizgisinden itibaren kara yönünde yatay olarak ilk 100 metrelik alanda başka bir deyişle sahil şeridinde yer aldığı ve dava konusu plan değişikliklerinden önce Seferihisar Belediye Başkanlığı İmar ve Şehircilik Müdürlüğünün ... tarih ve ... sayılı tespit raporu ile kısmi yapılaşma tespiti yapıldığı, bu tespitte dava konusu parselde 11 Temmuz 1992 tarihinden önce kısmi yapılaşmanın tamamlandığı sonucuna ulaşıldığından dava konusu parselin Kıyı Kanunu ve Uygulama Yönetmeliği'nin sahil şeridinin birinci ve ikinci kısmına ilişkin hükümlerine tabi olmadığı, davaya konu taşınmazın bulunduğu alanda imar planı yapma yetkisinin Özelleştirme Yüksek Kuruluna ait olduğu, plan kararlarına ilişkin ilgili kurum ve kuruluşların görüşlerinin alındığı, 3194 sayılı İmar Kanunu'nun 9. maddesinin 2. fıkrasında verilmiş olan yetkiye istinaden özelleştirmenin amacına uygun olarak taşınmazın verimli olarak kullanımının sağlanması için parsel bazlı değişiklik yapıldığı, dava konusu plan değişikliklerinin üst ölçekli
 planlara aykırılık oluşturmadığı, çevre ve imar bütünlüğü yönünden değerlendirildiğinde ise; bilirkişi raporunda da ifade edildiği gibi dava konusu plan değişikliği ile önerilen “ticaret-turizm alanı” kullanımından “turizm alanı” kullanım kararının ve genel olarak tanımlanan yapılaşma koşullarının bölge karakteri itibarıyla yakın çevresi ile uyumlu olduğu, belirtilen kısımlara ilişkin olarak ayrıcalıklı haklar verilerek çevre ve imar bütünlüğünün bozulmadığı, bu nedenlerle dava konusu imar planı değişikliklerinde şehircilik ilkelerine, planlama esaslarına ve kamu yararına aykırılık bulunmadığı, …
 
@@ -150,12 +164,16 @@ Daire kararının, 1/5000 ölçekli nazım imar planı ve 1/1000 ölçekli uygul
 
 ## Danıştay 13. D. 2024/2594 E., 2025/1840 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1176531000)
+
 Öncelikle usule ilişkin olarak, Yat Limanının 1989 yılından beri özel sektör kuruluşu olan ... A.Ş. tarafından işletildiği ve özelleştirme işleminin bizzat Kadıköy Belediyesi tarafından yapıldığı, Kadıköy sahil bölgesinde yüzlerce özel sektör işletmesi tarafından tüm halka hizmet sunulurken ve bunlara davacıların sıfatları itibarıyla ilişki bulunan Kadıköy Belediyesi tarafından ruhsat verilmişken Yat Limanının özel bir işletme tarafından işletilmesi durumunda Anayasal hakların korunamayacağının iddia edilmesinin kabul edilebilir olmadığı, bu açıdan bakıldığında davacıların davayı açmakta hukuki menfaatleri bulunmadığı, davanın süresi içinde açılıp açılmadığının tespit edilerek süresinde açılmamışsa süre aşımı nedeniyle reddi gerektiği ileri sürülmüştür.
 
 Esasa ilişkin olarak ise, imar planlarının iptali için açılan davaların reddedildiği ve kararların temyiz incelemesinden geçerek kesinleştiği, yargı kararı ile hukuka uygun bulunan imar planlarının uygulanmasının kamu yararına aykırı olacağının iddia edilmesinin yerinde olmadığı, imar planlarının askıya çıkarıldığı, Yat Limanı işletmeciliği açısından halkın yat limanına çekilmesi ve kullanımının sağlanmasının en önemli amaçların başında geldiği, işletmecilik açısında Uluslararası Gemi ve Liman Tesis Güvenliği kuralları haricinde halkın kullanımının engellenmesinin söz konusu olmadığı, 06/11/2017 tarih ve 1/1000 ölçekli plan hükümleri ile açık ve yeşil alanların korunması ve halkın kıyı kullanımının engellenmemesinin sağlandığı, tüm çalışma ve işlemlerin, halkın kullanımını değiştiren veya daraltan değil bilakis halkın erişim ve kullanımını teşvik eden ve artıran bir yaklaşım ve uygulama ile oluşturulduğu, imar planlarının liman alanının II. derece doğal sit ve III. derece arkeolojik sit alanı içinde ve koruma alanı kapsamında olduğu dikkate alınarak hazırlandığı, tüm teknik ve bilimsel çalışmaların eksiksiz olarak yerine getirildiği, Yat Limanının ÇED Yönetmeliği kapsamı dışında
 olduğu, uygulama projesi onayı aşamasında ÇED raporunun isteneceği, uygulama öncesinde ve her aşamada gerekli onayların alınacağı, ihalenin yeni bir marina inşaatına ilişkin olmadığı, amacın Yat Limanının alt yapı ve üst yapı yatırımlarının yapılması, teknik ve hukuki sorunlarına çözüm üretilmesi olduğu, şu anda olduğu gibi ihale sonrasında da halkın kullanımına açık olmaya devam edeceği, ihalenin 4046 sayılı Kanun ve ilgili mevzuata uygun olarak yürütüldüğü, ihale ilanının 06/04/2024 tarih ve 32412 sayılı Resmi Gazete'de ile tirajı yüksek gazetelerde yayımlandığı, ihaleye gerçek ve tüzel kişiler ile ortak girişimlerin katılma imkanı bulunduğu, ihale şartnamesi ve tanıtım dokümanının satın alınmasında kısıtlayıcı bir düzenleme bulunmadığı, gerekli basın açıklamalarının yapıldığı, ihalenin sonuçlandırıldığı, sözleşme imzalama sürecinin devam ettiği, işletme süresi sonunda Yat Limanının tüm yatırımları ile birlikte bedelsiz olarak kamuya iade edileceği, dava konusu işlemin hukuka uygun olduğu savunulmuştur.
 
 ## Danıştay İdare Dava Daireleri Kurulu 2025/838 E., 2025/1695 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184047500)
 
 Davalı idare tarafından, Erzincan Valiliğince, genel imar düzeni ve temel altyapı hizmetlerinin gerekli kılması nedeniyle Erzincan ili, Merkez ilçesine bağlı Yaylabaşı Belde Belediyesi ile bazı belediye ve köylerin tüzel kişiliğinin kaldırılarak Erzincan Belediyesi sınırları içine katılmasının uygun olacağının belirtilmesi üzerine Danıştay Birinci Dairesinin olumlu görüşü alınarak tesis edilen dava konusu Kararname'de hukuka aykırılık bulunmadığı, 5393 sayılı Belediye Kanunu'nda tüzel kişiliği sona erdirilecek belediyenin görüşünün alınması gibi zorunluluğun olmadığı ileri sürülmektedir.
 
@@ -174,6 +192,8 @@ Dava konusu müşterek kararnamenin Yaylabaşı Belde Belediyesine ilişkin kıs
 
 ## Danıştay İdare Dava Daireleri Kurulu 2024/2217 E., 2025/1681 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188665900)
+
 Dairelerince uyuşmazlığın çözümü için istinabe yoluyla keşif ve bilirkişi incelemesi yaptırılmasına karar verildiği ve 10/04/2023 (Kararda sehven 10/05/2023 yazılmıştır.) tarihinde yapılan keşif sonucunda düzenlenen bilirkişi raporunda özetle; "Dava konusu Cumhurbaşkanı Kararı tesis edilirken, 5393 sayılı Belediye Kanunu'nun 11. maddesinde öngörülen mesafe koşulu dikkate alındığında, idareler arası meskûn saha uzaklığının 5000 m’den daha az olduğu, Damar Köyü merkezi ile Murgul Belediyesi arasındaki karayolu mesafesinin 10 km, kuş uçuşu uzaklığın 4 km olduğu, ancak meskûn sahasının belediye sınırına olan uzaklığı 208 m olduğundan mesafe açısından Damar Köyünün tüzel kişiliğinin kaldırılarak Murgul Belediyesi sınırları içine alınmasının uygun olduğu;
 Damar Köyünün kanalizasyon, içme suyu, yol ve çevre hizmetlerinin eksik olmasından dolayı sorunlar yaşandığından İl Özel İdaresi hizmetleri yerine Murgul Belediyesinin yakından hizmet üretmesinin mümkün göründüğü, köy tüzel kişiliği sınırlarında daha iyi hizmet verilebilmesi için Murgul Belediyesi sınırları içine katılmasının uygun olacağı, Murgul Belediye ve imar planı sınırının güneyi ile Damar Mahallesinin kuzey sınırının çakıştığı, Murgul ilçe merkezine ait yürürlükteki imar planlarında, kentsel gelişme alanının Damar sınırına kadar dayandığı, meri imar planında Damar Mahallesi sınırına yakın kısımda sanayi alanı, küçük sanayi sitesi gibi çalışma alanları ile ağırlıklı olarak eğitim tesisleri, belediye hizmet alanı, kültürel tesis, idari hizmet alanı, park gibi sosyal ve teknik altyapı alanları ile konut alanlarının planlandığı, Murgul Belediyesince hazırlanan imar planları ve uygulamaları da dikkate alınarak, anılan yerin gelişmesi ve çevre ile bütünleşmesi yönlerinden köy tüzel kişiliğinin korunmasında kamu yararı bulunmadığı ve hizmet gereklerine uygun düşmediği, ...
 Mahallesinin, Murgul imar planı sınırı bitişiğinde olduğu ve Damar kentinin gerek maden sektöründeki çalışanların çokluğu gerekse turizm potansiyeli dikkate alındığında imar planının hazırlanmasında fayda olduğu, ... Mahallesinde yapılaşmanın kontrollü ve planlı olması için de bitişiğindeki Murgul Belediyesi tarafından planlanması ve yapılaşmanın kontrol altında tutulmasının planlama ilkelerine ve tekniğine uygun olduğu" görüşlerinin yer aldığı, …
@@ -183,6 +203,8 @@ Mahallesinin, Murgul imar planı sınırı bitişiğinde olduğu ve Damar kentin
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Danıştay Sekizinci Dairesinin temyize konu 02/04/2024 tarih ve E:2020/2035, K:2024/2024 sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2024/5620 E., 2025/1671 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152316000)
 
 …
 

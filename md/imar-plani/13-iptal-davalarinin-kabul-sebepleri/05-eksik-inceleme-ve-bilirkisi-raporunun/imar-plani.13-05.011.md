@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 10. D. 2015/4644 E., 2020/3219 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/673233200)
+
 …
 
 ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla; dava konusu taşınmazın bulunduğu bölgede yapılan bölünmüş yol yapım çalışmasında yol kotunun yükseltilmesinin dava konusu taşınmazın ticari amaçla kullanılmasını ve yoldan faydalanmasını olumsuz yönde etkileyeceği ve ayrıca taşınmazın ticari amaçla kullanılması için dolgu yapılıp yol kotuna getirilmesi ve bunun getireceği ek maliyet birlikte göz önüne alındığında taşınmazda değer düşüklüğünün oluşacağı açık olup, meydana gelen değer düşüklüğünün kusursuz sorumluluk ilkesi uyarınca davalı idarece tazmini gerektiğinden, taşınmazın bedeli üzerinden hesaplanan ve değer kaybı olarak bulunan 125.550,00 TL maddi zararın davalı idareye başvuru tarihinden itibaren hesaplanacak yasal faiziyle birlikte davacıya ödenmesi, öte yandan taşınmaz üzerinde bulunan ev ve müştemilatın yola bağlantısı devam ettiğinden dolayı, evlerde bir değer düşüklüğü meydana gelmediği, evlere ilişkin maddi tazminat istemi ile fazlaya ilişkin tazminat isteminin reddine karar verilmiştir.
@@ -34,6 +36,8 @@ Bakılan davada, uyuşmazlığa konu taşınmazın işaretlendiği 1/1000 ölçe
 Davanın kısmen kabulüne, kısmen reddine ilişkin temyize konu ... İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararın BOZULMASINA …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2020/915 E., 2020/1808 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/636368500)
 
 …
 
@@ -56,6 +60,8 @@ Bu durumda, İdare Mahkemesince, dava konusu edilen ticari projenin niteliği ta
 Davanın yukarıda özetlenen gerekçeyle kısmen süre aşımı nedeniyle, kısmen ehliyet yönünden reddine ilişkin .... İdare Mahkemesinin temyize konu ... tarih ve E:..., K:... sayılı ısrar kararının BOZULMASINA …
 
 ## Yargıtay 5. HD 2025/9988 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173534300)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; asıl davanın kabulüne ve birleştirilen davanın kısmen kabulüne karar verilmiştir.
 

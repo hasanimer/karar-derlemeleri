@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 4. CD 2024/157 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/990873000)
+
 Sanığın 29.02.2016 tarihli duruşmada suça konu yapının belediye görevlilerince yıkıldığını beyan etmesi, ...'nın 16.03.2016 tarihli cevabi yazısında yıkım işleminin belediye ekipleri tarafından yapıldığının belirtilmesi ve 5237 sayılı Kanun'un 184 üncü maddesinin beşinci fıkrasının uygulanabilmesi için kaçak yapının sanık tarafından yıkılması, yapının belediyece yıkılmış olması halinde ise yıkım giderlerinin sanık tarafından karşılanmış olmasının gerekmesi karşısında, yargılamaya konu olayda yıkım masraflarının sanık tarafından karşılanıp karşılanmadığı şüpheye yer bırakmayacak şekilde tespit edildikten sonra sanığın hukuki durumunun tayini yerine eksik kovuşturma ile yazılı şekilde hüküm kurulduğundan karar hukuka aykırı bulunmuştur.
 
 …
@@ -29,6 +31,8 @@ Sanığın 29.02.2016 tarihli duruşmada suça konu yapının belediye görevlil
 Gerekçe bölümünde açıklanan nedenle Yerel Mahkeme kararına yönelik katılan vekilinin temyiz isteği yerinde görüldüğünden HÜKMÜN, 1412 sayılı Kanun’un 321 inci maddesi gereği, Tebliğname’ye aykırı olarak, oy birliğiyle BOZULMASINA …
 
 ## Yargıtay 7. HD 2023/3066 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/916108400)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kabulüne karar verilmiştir.
 
@@ -50,11 +54,15 @@ Davalı tarafın mahkeme kararına yönelik temyiz itirazının kabulü ile mahk
 
 ## Yargıtay 4. CD 2021/28140 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/711541100)
+
 TCK’nın 184/5. maddesinde yer alan “kişinin ruhsatsız ya da ruhsata aykırı olarak yaptığı veya yaptırdığı binayı imar planına ve ruhsata uygun getirmesi halinde, bir ve ikinci fıkra hükümleri gereğince kamu davası açılmaz, açılmış olan kamu davası düşer, mahkum olunan ceza bütün sonuçlarıyla ortadan kalkar” biçimindeki düzenlemeye göre; ... Belediye Başkanlığı tarafından yıkılan binada,sanığın TCK’nın 184/5. maddesindeki düzenlemeden faydalanabilmesi için, yıkım masraflarını karşılayıp karşılamadığı ve sanığa yıkım masrafları açısından katılan ... tarafından bildirimde bulunulup bulunulmadığı belirlenmeden, eksik inceleme ile yazılı şekilde hüküm kurulması, …
 
 Kanuna aykırı ve sanık ... müdafisinin temyiz nedenleri yerinde görüldüğünden tebliğnameye aykırı olarak HÜKMÜN BOZULMASINA …
 
 ## Yargıtay 4. CD 2021/19450 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/665224800)
 
 Suça konu yapının bulunduğu taşınmazın tapu kaydının getirtilmesi, şikayete konu taşınmazın bulunduğu yerde uzman bilirkişi aracılığıyla keşif yapılmak suretiyle bilirkişi raporu aldırılması, tutanak tanıkları ve komşu taşınmazlarda bulunanların tanık olarak dinlenmesi, suça konu inşaatın yıkılıp yıkılmadığı, yıkılmış ise şüpheli tarafından yıkılıp yıkılmadığı araştırılarak yıkım işlemlerinin ilgili belediye tarafından gerçekleştirilmiş olması halinde, şüphelinin TCK’nın 184/5. maddesindeki düzenlemeden faydalanabilmesi için, yıkım masraflarını karşılayıp karşılamadığı ve şüpheliye yıkım masrafları açısından müşteki Belediye tarafından bildirimde bulunulup bulunulmadığının belirlenmesi gerektiğinin anlaşılması karşısında, bu araştırmalar yapılmadan eksik soruşturma sonucu kovuşturmaya yer olmadığına dair karar verilmesi ve bu karara yapılan itirazın reddedilmesi hukuka aykırıdır.
 
@@ -64,17 +72,23 @@ Antalya 1. Sulh Ceza Hâkimliğinin 13/05/2020 tarihli ve 2020/1268 değişik i�
 
 ## Yargıtay 18. CD 2020/4675 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/576223200)
+
 Yıkım masraflarının sanıklar tarafından karşılanmadığının ve suçun sübuta erdiğinin anlaşılması durumundaysa, hükümden sonra 18/05/2018 tarih ve 30425 sayılı Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 7143 sayılı Kanun'un 16. maddesi ile 3194 sayılı İmar Kanunu’na eklenen geçici 16. maddesi uyarınca sanığın hukuki durumunun yeniden belirlenmesi zorunluluğu, …
 
 Bozmayı gerektirmiş ve katılan İSKİ Genel Müdürlüğü vekilinin temyiz nedenleri yerinde görüldüğünden, tebliğnameye aykırı olarak, HÜKÜMLERİN BOZULMASINA …
 
 ## Yargıtay 18. CD 2020/4330 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/576689800)
+
 Suça konu imalatın yıkım işlemlerinin ilgili belediye tarafından gerçekleştirilmiş olması karşısında, sanığın TCK’nın 184/5. maddesindeki düzenlemeden faydalanabilmesi için, binanın yıkılması amacıyla belediyeye bir başvurusu olup olmadığı, yıkım masraflarını karşılayıp karşılamadığı ve sanığa yıkım masrafları açısından katılan ... tarafından bildirimde bulunulup bulunulmadığının araştırılmaması, …
 
 Kanuna aykırı, katılan ... vekilinin temyiz nedenleri yerinde görüldüğünden, tebliğnameye uygun olarak, HÜKMÜN BOZULMASINA …
 
 ## Yargıtay 8. HD 2019/11776 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/564400500)
 
 Davacı, maliki olduğu 477 ada 3 parsel sayılı taşınmaza komşu parsele inşa edilen binanın taşkın olduğunu ileri sürerek davalıların elatmalarının önlenmesine ve davalılar mirasbırakanı tarafından inşa edilen yapının yıkılmasına karar verilmesini istemiştir.
 
@@ -92,6 +106,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalı ... vekilinin temyiz itirazlar�
 
 ## Yargıtay 18. CD 2019/6893 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/517087600)
+
 Sanığın Fethiye ilçesinde işletmekte olduğu işyerinde imar yasasına aykırı ruhsatsız ek imalat yaparak imar kirliliğine neden olduğunun tespiti üzerine hakkında kamu davası açılmış. Sanık yargılama aşamasında imara aykırı yaptığı imalatın yıkılması için Belediye Başkanlığına başvurmuş ve yıkım masrafını ödemeye hazır olduğunu bildirerek belediyenin belirlediği yıkım masrafını da belediye veznesine yatırmıştır. Yüksek Yargıtay 18. Ceza Dairemizin sayın çoğunluğu ile aramızda bu kabul konusunda bir uyuşmazlık yoktur. Sayın çoğunluk ile aramızdaki uyuşmazlık etkin pişmanlık iradesi gösterip yıkım için Belediyeye başvuran, belirlenen yıkım bedelini de Belediye veznesine yatıran sanığın TCK'nın 184/5. maddesindeki etkin pişmanlık hükmünden yararlanıp yararlanamayacağı noktasındadır.
 
 …
@@ -99,6 +115,8 @@ Sanığın Fethiye ilçesinde işletmekte olduğu işyerinde imar yasasına ayk�
 aykırı yapı yapılması durumunda idarenin hangi eylem ve işlemlerde bulunacağı İmar Kanunu'nun 32. maddesinde düzenlenmiş olup; idarece yapının ruhsatsız ya da ruhsat ve eklerine aykırı yapılmış olduğunun herhangi bir şekilde öğrenilmesi durumunda hemen inşaatın mevcut halinin tespit edilip yapının mühürlenerek inşaatın durdurulacağı hüküm altına alınmıştır. İdare, yapının ruhsatsız ya da ruhsat ve eklerine aykırı yapılmış olduğunu tespit ettiği takdirde inşaatın ne şekilde ruhsat veya eklerine aykırı olduğunu tutanağa geçirecek ve yapının durdurulmasına ilişkin düzenlenen bu tutanağın bir sureti yapıya asılacaktır. Askı tarihinde yapı sahibine karar tebliğ edilmiş sayılır. Bu tarihten başlamak üzere yapı sahibine ruhsat alması ya da yapıyı ruhsata uygun hale getirmesi için 1 ayı geçmemek kaydı ile süre verilir. Yapı sahibi bu sürede ruhsat alır ya da yapıyı ruhsata uygun hale getirirse ilgili idareden mührün kaldırılarak inşaata devam edebilmesi için izin ister. İlgili idare yaptığı incelemede eksikliklerin giderildiği kanaatine ulaşırsa mührün kaldırılmasına ve inşaata devam edilmesine izin verir. İnşaat mühürlendikten sonra herhangi bir nedenle inşaata devam olunması halinde …
 
 ## Yargıtay 12. HD 2019/5564 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/505928600)
 
 Alacaklı tarafından borçlu hakkında ilamlı icra takibine başlandığı, borçlunun icra mahkemesine başvurusunda; ilamda belirtilen yıkım şartı yerine getirilmediğinden kendisinden yıkım bedeli olan 28.000 TL'nin istenemeyeceğini ileri sürerek takibin iptalini talep ettiği, mahkemece, ilamda belirtilen yıkım bedelinin, şartları oluşmadığından istenemeyeceği gerekçesi ile şikayetin kabul edildiği, kararın alacaklıca temyizi üzerine Dairemizin 27.9.2018 tarih ve 2018/3726 E. - 2018/8795 K. sayılı ilamı ile; şikayete konu takibin ... 1. İcra Müdürlüğü'nün 2015/4664 E. sayılı takip dosyası olup, bu takip konusunun ise takip dayanağı ilamda hükmedilen 17.200,00 TL vekalet ücretinin bakiyesi olan 6.690,00 TL vekalet ücreti alacağı olduğu belirtilerek şikayetin reddi gerektiğinden bahisle bozulduğu, borçlu tarafından karar düzeltme talebinde bulunularak, şikayet dilekçesinde takip dosya numarasının sehven yanlış yazıldığı, şikayet konusunun ... 1. İcra Müdürlüğü'nün 2015/5534 E. sayılı takip dosyası olup bu takibin konusunun da takip dayanağı ilamda hükmedilen yıkım bedeli alacağı olduğu ifade edilmek suretiyle mahkeme kararının onanmasının istendiği görülmektedir.
 
@@ -108,11 +126,15 @@ SONUÇ : Borçlunun karar düzeltme isteminin kabulü ile Dairemizin 27.9.2018 t
 
 ## Yargıtay 18. CD 2018/1894 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/405499500)
+
 Sanıkların TCK’nın 184/5. maddesindeki düzenlemeden faydalanabilmesi için, binanın yıkılması amacıyla belediyeye bir başvurusu olup olmadığı, yıkım masraflarını karşılayıp karşılamadığı ve sanıklara yıkım masrafları açısından Belediye Başkanlığı tarafından bildirimde bulunulup bulunulmadığı araştırılmadan, eksik inceleme ve yetersiz gerekçeyle yazılı şekilde düşme kararları verilmesi, …
 
 Kanuna aykırı ve katılan ... vekilinin temyiz nedenleri yerinde görüldüğünden, tebliğnameye uygun olarak, HÜKÜMLERİN BOZULMASINA …
 
 ## Yargıtay 14. HD 2017/2820 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/362777200)
 
 Dava meraya elatmanın önlenmesi, yıkım ve tazminat isteğine ilişkindir.
 
@@ -131,6 +153,8 @@ Yapılan yargılamaya, toplanan delillere göre davalıların yaylaya el atmalar
 SONUÇ: Yukarıda yazılı nedenlerle temyiz itirazının kabulü ile hüküm sonucunun 5. bendinde yer alan "5-Eski hale getirme ve yıkım bedelinin bilirkişi raporuna göre 2.200,00 TL olduğunun tespitine, bu bedelin yıkıma katlanacak olan kişi tarafından karşılanmasına,'' sözcüklerinin çıkarılmasına, yine hükme 9. bent olarak "Davalılar kendilerini vekil ile temsil ettirdiklerinden karar tarihinde yürürlükte olan Avukatlık Asgari Ücret Tarifesi uyarınca 1.500,00 TL yargılama giderinin davacıdan tahsili ile davalılara verilmesine", sözcüklerinin eklenmesine, hükmün DÜZELTİLMİŞ bu şekli ile ONANMASINA …
 
 ## Yargıtay 1. HD 2015/10471 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/138679000)
 
 Davacı, kayden paydaşı olduğu, 228 parsel sayılı taşınmazda fiili taksim nedeniyle kendisine özgülenen bölüme davalının sera yapmak suretiyle müdahale ettiğini ileri sürerek, elatmanın tespiti, yıkım ve taşınmazın payları oranında taksim edilmesi isteğinde …
 
@@ -152,11 +176,15 @@ Bu durumda, mahkemece yıkım masrafının hüküm altına alınması gerekirken
 
 ## Yargıtay 4. CD 2014/26863 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/251443400)
+
 Sanık hakkında TCK'nın 184/5. maddesinin uygulanabilmesi için kaçak yapıyı kendisinin yıkmış olması ya da belediyece yıkılmış olması halinde yıkım masraflarını ödemiş olmasının gerektiği, yargılamaya konu olayda sanığın 10.12.2012 tarihli duruşmada, kaçak yapının belediye görevlileri tarafından yıkıldığını ileri sürmesi karşısında, sanığın yıkım masraflarını ödeyip ödemediği araştırıldıktan sonra hukuki durumunun tayini yerine eksik kovuşturma sonucu hüküm kurulması, …
 
 Kanuna aykırı ve sanık ... müdafiinin temyiz nedenleri yerinde görüldüğünden tebliğnamedeki onama düşüncesinin reddiyle HÜKMÜN BOZULMASINA …
 
 ## Yargıtay 14. HD 2014/5413 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/105790500)
 
 Dava ve birleştirilen dava, imar planında yeşil alan (park) olarak ayrılan taşınmazda davalı belediyenin diğer davalı şirkete beton santrali yapılması amacıyla tahsis ettiği kısma elatmanın önlenmesi ve bu kısım üzerindeki davalı şirkete ait beton santralinin kal'i istemine ilişkindir.
 
@@ -176,6 +204,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalı şirket vekilinin di�
 
 ## Yargıtay 1. HD 2013/17276 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/254903100)
+
 Davacı, maliki olduğu 2070 parsel sayılı taşınmaza davalıların taşkın yapılanmak suretiyle müdahale ettiğini ileri sürerek, elatmanın önlenmesi, yıkım ve ecrimisile karar verilmesini istemiştir.
 
 Davalılar, davanın reddini savunmuş, savunma yoluyla temliken tescil talebinde bulunmuşlardır.
@@ -188,11 +218,15 @@ Ne var ki, yıkım gideri infazı ve infaz aşamasını ilgilendirdiğinden bu h
 
 ## Yargıtay 4. CD 2012/26449 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/989424600)
+
 Suça konu ruhsatsız binanın, iddianame düzenlenmeden önce 24/07/2007 tarihinde belediye görevlilerince yıkıldığına dair tutanak ve aynı yöndeki sanık savunması karşısında, yıkım giderlerinin sanık tarafından karşılanıp karşılanmadığı araştırılarak, sonucuna göre CMK'nın 231.maddesindeki hükmün açıklanmasının geri bırakılması hükümlerinin uygulanıp uygulanmayacağının tartışılması gerekirken, yasal olmayan gerekçe ile anılan maddenin uygulanmasına yer olmadığına karar verilmesi, …
 
 Yasaya aykırı ve sanık ...'in temyiz nedenleri ile tebliğnamedeki düşünce yerinde görüldüğünden, HÜKMÜN BOZULMASINA yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine …
 
 ## Yargıtay 3. HD 2012/26087 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/484783600)
 
 Mahkemece, davanın kısmen kabulüne karar verilmiştir.Başkasının taşınmazına, temelli ve kalıcı nitelikte yapı yapılması durumunda, Medeni Kanunun 684 ve 718. maddelerinin hükümleri gereğince yapı üzerinde veya altında bulunduğu taşınmazın tamamlayıcı parçası (mütemmim cüz'ü) haline geleceğinden ana taşınmazın mülkiyetine tabi olur.
 
@@ -207,6 +241,8 @@ somut olayda davacının kötü niyetli olduğu kabul edilerek, asgari levazım 
 
 ## Yargıtay 14. HD 2012/11913 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/536924200)
+
 Mahkemece davalı ...’ye karşı açılan davanın konusuz kalması nedeniyle karar verilmesine yer olmadığına, davalı ...'e karşı açılan davanın kabulüne karar verilmiştir.
 
 …
@@ -216,6 +252,8 @@ Somut olayda; mahkemece yapılan keşif sonucu düzenlenen bilirkişi raporuna g
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan kararın BOZULMASINA …
 
 ## Yargıtay 1. HD 2012/5201 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/941567600)
 
 Davacılar, asıl ve birleşen davada maliki oldukları 4 parsel sayılı taşınmaza bitişik 5 nolu parseldeki davalılara ait binanın tecavüzlü olduğunu ileri sürerek, haksız müdühalenin meniyle taşkın olan kısmın kal'ine karar verilmesini istemişlerdir.
 
@@ -231,6 +269,8 @@ Ancak, 3194 sayılı Yasanın uygulanmasından kaynaklanan bir sonuçla davalı 
 
 ## Yargıtay 15. HD 2011/6355 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/764991200)
+
 Davalı yüklenici, davacıya ait taşınmaza sözleşme konusu inşaatın yapılmasına 3194 Sayılı İmar Yasası gereğince olanak bulunmadığını ve bu sebeple jandarma görevlilerince inşaatın durdurulduğunu ve ayrıca inşaatın yapımına ekonomik gücünün de yetmediğini ve bu sebeplerle inşaatı yapmadığını savunmuştur.
 
 …
@@ -243,9 +283,13 @@ SONUÇ: Yukarıda 1. bentte belirtilen sebeplerle davalı vekilinin sair temyiz 
 
 ## Yargıtay 18. HD 2011/5916 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/800229500)
+
 İcra ve İflas Yasasının 30.maddesinde bir işin yapılmasına (yerine getirilmesine) ilişkin ilamların ne şekilde infaz edileceği açıkça hükme bağlanmış olup; mahkemece projeye aykırılıkların eski hale getirilmesine ve bunun için kendisine uygun bir süre verilmesine karar verilmesiyle yetinilmesi gerekirken, davalının hüküm gereğini yerine getirmemesi halinde pergolenin davacı tarafından kaldırılarak yıkım giderinin davalıdan tahsiline de karar verilmek suretiyle infaz aşamasında yapılacak işleri de kapsar biçimde hüküm kurulmuş olması doğru değil ise de bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden hüküm fıkrasının 2 nolu bendinde yer alan “7 gün içerisinde davalı tarafça pergole kaldırılmadığı takdirde davacı tarafından kaldırılmak suretiyle yıkım giderinin davalıdan tahsiline” sözcüklerinin metinden çıkartılması suretiyle hükmün düzeltilmesine ve düzeltilmiş bu şekli ile ONANMASINA, 02.05.2011 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 14. HD 2011/4025 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/760063900)
 
 Davalı, davanın reddini savunmuş, birleşen davasında Türk Medeni Kanununun 724. maddesine dayanarak temliken tescil veya taşan kısımlar için irtifak tesisini istemiştir.
 
@@ -261,6 +305,8 @@ SONUÇ: Yukarıda 1.bentte yazılı nedenle davalı ve birleşen davanın davac�
 
 ## Yargıtay 15. HD 2009/6251 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/855204900)
+
 Mahkemece verilen 2002/108 Esas 2005/743 Karar sayılı önceki hüküm, Dairemizin 2006/2594 Esas ve 2006/5396 Karar sayılı ilâmı ile bozulmuştur. Mahkemece, bozma ilâmına uyulduğu halde ilâmda açıklandığı üzere; hangi davalı adına ne miktarda payın iptâline karar verildiğinin açık olarak gösterilmemesi sebebiyle hükmün yerine getirilmesinde tereddüt yaratacağı ve Küçükçekmece 3.
 
 …
@@ -272,6 +318,8 @@ Diğer yandan, Küçükçekmece 3. Asliye Hukuk Mahkemesi’nin 2002/2041 Esas s
 SONUÇ: Yukarıda (1.) bendde belirtilen nedenlerle temyiz eden davalı-karşı davacılar vekili ile yüklenici ... davalı ... vekilinin sair temyiz itirazlarının reddine; (2.) bendde açıklanan sebeplerle diğer temyiz itirazlarının kabulüne ve kararın anılan temyiz edenler yararına BOZULMASINA …
 
 ## Yargıtay 1. HD 2008/11271 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/78390300)
 
 Davacı, maliki bulunduğu 30 sayılı parseli davalının yapılaşmak suretiyle işgal ettiğini, davalı ile yıllar önce birbirlerinin taşınmazını kullanmak üzere anlaştıklarını, davalıya ait 31 parseli meyve bahçesi haline dönüştürdüğünü, kum çukurunu doldurup tarıma elverişli hale getirdiğini, davalının ise 30 sayılı parsele mevzuata ve taşınmazın niteliğine aykırı yapılar yaptığını, kullanım konusunda aralarında ihtilaf çıktığını ileri sürerek, elatmanın önlenmesi, yıkım ve faydalı ve zorunlu masrafların tahsilini istemiştir.
 
@@ -288,6 +336,8 @@ Mahkemece, davanın kabulüne karar verilmiştir.
 Ne var ki; “yıkım ya da yıkım masrafları” şeklindeki terditli isteklerden yıkıma karar verilmekle yetinilmesi gerekirken, bozma ilamına yanlış anlam yüklenerek, infazda gözetilecek olan yıkım masraflarının hükme dahil edilip 15.000.-YTL. yıkım masrafına da karar verilmesi isabetsizdir. Davalının bu yöne değinen temyiz itirazı yerindedir. Kabulüyle, hükmün açıklanan nedenden ötürü HUMK.'nun 428.maddesi gereğince BOZULMASINA, alınan peşin harcın temyiz edene geri verilmesine, 5.11.2008 tarihinde oybirliğiyle karar verildi.
 
 ## Yargıtay 14. HD 2008/6391 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/846290800)
 
 Davacı, davalının malik olduğu 6919 parsel sayılı taşınmaza yaptığı inşaatın tehlike ve irtifak hakkına aykırılık oluşturacak biçimde olduğundan elatmanın önlenmesi ile tecavüzlü kısmın yıkılmasını ve yıkıntıların kaldırılmasını istemiştir.
 
@@ -309,6 +359,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazların�
 
 ## Yargıtay 14. HD 2007/1832 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/849545700)
+
 Davalı aynı yer hakkında maden dairesinden işletme ruhsatı alındığını esasen dava konusu taşınmazların mera niteliği taşımadığını, açılan davanın reddini savunmuştur.
 
 Mahkemece davalının meraya elatmasının kal sureti ile men’ine 2.219.00 YTL tazminatın davalıdan tahsiline karar verilmiş, hükmü taraflar temyiz etmiştir.
@@ -326,6 +378,8 @@ Diğer taraftan İcra ve İflas Kanununun 30.maddesi hükmünce bir işin yapıl
 SONUÇ: Yukarıda 1 bentte açıklanan nedenlerle davacın bütün davalının diğer temyiz itirazlarının reddine, hükmün 2. bent uyarınca davalı yararına BOZULMASINA …
 
 ## Yargıtay 14. HD 2006/13330 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/857651900)
 
 Davacı, davalının köy yoluna duvar yaparak müdahale ettiğini, vaki elatmanın önlenmesini ve duvarın kal’ini istemiştir.
 

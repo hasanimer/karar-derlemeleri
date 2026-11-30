@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2018/2747 E., 2022/1748 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/764723700)
+
 Özel Çevre Koruma Kurumu Başkanlığının ... gün ve ... sayılı kararı ile onaylanan ve yapılan itirazlar üzerine revize edilerek ... gün, ... sayılı yazı ile dağıtımı yapılan Dalaman Yat Limanı ve Deniz Otobüsü Yanaşma Yeri 1/5000 ölçekli revizyon nazım imar planının iptali istenilmiştir.
 
 …
@@ -41,6 +43,8 @@ Planların kademeli birlikteliği ilkesi" gereğince, dava konusu çevre düzeni
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:...
 
 ## Danıştay 6. D. 2018/831 E., 2022/1742 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/780719700)
 
 Muğla ili … alanını kapsayan 1/25.000 ölçekli çevre düzeni planının iptali istenilmiştir.
 
@@ -69,6 +73,8 @@ Davanın reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf ba�
 
 ## Danıştay 6. D. 2021/2609 E., 2022/1607 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/802023400)
+
 Ankara İli, Sincan, Gölbaşı ve Etimesgut İlçeleri kapsamında, Güneybatı Ankara Planlama Bölgesi 1/25.000 ölçekli nazım imar planı revizyonunun kabulüne ilişkin Ankara Büyükşehir Belediye Meclisi'nin … tarih ve … sayılı kararının iptali istenilmektedir.
 
 …
@@ -93,6 +99,8 @@ Diğer taraftan; Mekansal Planlar Yapım Yönetmeliğinin 19.maddesinin 3.fıkra
 
 ## Danıştay 6. D. 2018/5888 E., 2022/1495 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/762535800)
+
 …
 
 … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararına karşı yapılan istinaf başvurusunun reddine dair … Bölge İdare Mahkemes…İdari Dava Dairesince verilen … tarih ve E:…, K:… sayılı kararın temyizen incelenerek bozulması istenilmektedir.
@@ -104,6 +112,8 @@ Bu durumda, İdare Mahkemesince bahsi geçen 1/25000 ölçekli il çevre düzeni
 Açıklanan nedenlerle… Bölge İdare Mahkemesi … İdari Dava Dairesince verilen … tarih ve E:…, K:… sayılı kararın BOZULMASINA …
 
 ## Danıştay 6. D. 2018/1450 E., 2022/1367 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/762303600)
 
 İstanbul İli, Maltepe İlçesi, ...Mahallesi, ...ada, ...parsel sayılı taşınmazı da kapsayan 10.12.2012 onay tarihli 1/1000 ölçekli uygulama imar planı ile anılan imar planına yapılan itirazın zımnen reddine ilişkin işlemin iptali istenilmiştir.
 
@@ -131,6 +141,8 @@ Dava konusu işlemlerin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahke
 
 ## Danıştay 10. D. 2017/1288 E., 2022/410 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/764441400)
+
 Davacı tarafından; taşınmazlarının 23/12/2016 onay tarihli, 1/25.000 ölçekli nazım imar planı kapsamına alındığı, taşınmazları ile aynı nitelikte olan çevredeki taşınmazların imara açıldığı ve konut alanı olarak kullanıldığı, bu nedenle taşınmazlarının büyük ova sınırına dahil edilmesinin mağduriyetine sebep olduğu, taşınmazlarında tarım ve hayvancılık yapılmasının çevresini olumsuz etkilediği, taşınmazlarının büyük ova kapsamına alınmasının imar planlarına ilişkin mevzuat hükümleriyle çeliştiği ileri sürülmektedir.
 
 …
@@ -138,6 +150,8 @@ Davacı tarafından; taşınmazlarının 23/12/2016 onay tarihli, 1/25.000 ölç
 Dosyanın incelenmesinden; uyuşmazlık konusu taşınmazların "2. sınıf sulu mutlak tarım arazisi" niteliğinde olduğu, 1/100.000 ölçekli çevre düzeni planında tarım alanında yer aldığı, 23/12/2016 onay tarihli 1/25.000 ölçekli nazım imar planında da G rumuzlu tarım alanı, 1/5.000 ölçekli nazım imar planında ise tarımsal niteliği korunacak alan olarak belirlendiği, dava konusu Bakanlar Kurulu kararının eki listede yer alan "Eskişehir İnönü Ovası" sınırları içerisinde kaldığı ve taşınmazların bulunduğu bölgenin yapılaşma baskısı altında olduğu görülmektedir.
 
 ## Danıştay İdare Dava Daireleri Kurulu 2022/142 E., 2022/391 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/750751000)
 
 Özelleştirme Yüksek Kurulu'nun … tarih ve … sayılı kararıyla onaylanan, İzmir ili, … ilçesi, … Mahallesi, … ada, … parsel sayılı taşınmaza ilişkin 1/1000 ölçekli uygulama ve 1/5000 ölçekli nazım imar planı değişikliğinin iptali istenilmiştir.
 
@@ -156,6 +170,8 @@ Batı Aksı; tarımsal potansiyeli zengin ve turizm potansiyeli yüksek bir böl
 Davanın reddine ilişkin Danıştay Altıncı Dairesinin 05/10/2021 tarih ve E:2018/3375, K:2021/10601 sayılı kararının, yukarıda belirtilen gerekçeyle ONANMASINA …
 
 ## Danıştay 6. D. 2018/8935 E., 2021/13018 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/730235800)
 
 Dava, Tekirdağ İli, Çorlu İlçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmazın bulunduğu alanda Çorlu Belediye Meclisinin ... tarihli, ... sayılı kararıyla onaylanan 1/1000 ölçekli revizyon-ilave uygulama imar planının anılan taşınmazına ilişkin kısmının iptali istemiyle açılmıştır.
 
@@ -177,6 +193,8 @@ Dava konusu işlemerin iptali yolundaki ... İdare Mahkemesince verilen ... tari
 
 ## Danıştay 6. D. 2018/1418 E., 2021/12318 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/717249100)
+
 Danıştay Altıncı Dairesinin 13/10/2014 tarih ve E:2013/5052, K:2014/5934 sayılı bozma kararına uyularak, … İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
 
 …
@@ -191,6 +209,8 @@ Açıklanan nedenlerle, … İdare Mahkemesince verilen … tarih ve E:…, K:�
 
 ## Danıştay 6. D. 2020/3589 E., 2021/12231 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/747344900)
+
 Yukarıda anılan mevzuat hükümlerinin birlikte değerlendirilmesinden, üst ölçekli planların mevcut olması halinde alt ölçekteki planların söz konusu planlara aykırı hükümler taşıyamayacağı, diğer bir anlatımla taşınmazla ilgili bölgede 1/25.000, 1/50.000 veya 1/100.000 ölçekli çevre düzeni planı bulunması halinde alt ölçekli nazım imar planlarının ve bu doğrultuda hazırlanacak olan uygulama imar planlarının imar hukuku ve planlama ilkeleri uyarınca ve plan hiyerarşisi gereği üst ölçekli çevre düzeni planlarına uygun olarak hazırlanması gerektiği sonucuna varılmaktadır.
 
 Ölçekleri itibariyle 1/25.000 ölçekli çevre düzeni planları bölgesel, 1/5000 ölçekli nazım imar planı ise 1/25.000 ölçekli planlarına göre daha lokal ve detay kararlar içermekte, bununla birlikte 1/25.000 ölçekli çevre düzeni planları içerik olarak kavramsal-mekansal kararlarla birlikte, ağırlıklı olarak plan bölgesinin sosyo-ekonomik yapısına yönelik temel stratejiler ihtiva etmekte, gelişim şemasını ve tüm kentliyi etkileyecek kararlar barındırmakta, 1/5000 ölçekli nazım imar planları ise mekan ve coğrafi özellikler (topoğrafya, ulaşım şeması, temel arazi kullanım kararları, kentsel hizmet alanları, sosyal ve teknik altyapı alanlar vb.) belirlemektedir. 1/25.000 ölçekli çevre düzeni planlarının alt ölçekli nazım imar planını yönlendirebilecek kadar detaylı olması, alt ölçekli imar planının sağlayacağı detay zenginliğine izin verecek ölçüde esnek olması gerekmektedir. Bu durum karşısında 1/25.000 ölçekli çevre düzeni planlarında doğrudan arazide uygulama yapılacak detayda arazi kullanım kararının öngörülmesi yerine temel kullanımların yer alabileceği olası alanlar belirlenmektedir.
@@ -202,6 +222,8 @@ Dosyanın incelenmesinden, Bölge İdare Mahkemesi kararında üst ölçekli 1/2
 Açıklanan nedenlerle, 2577 sayılı Kanunun 49. maddesine uygun bulunan davalının temyiz isteminin kabulüne, dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun anılan gerekçe ile reddi yolundaki temyize konu ... İdari Dava Dairesince verilen ... tarihli …
 
 ## Danıştay 6. D. 2020/1502 E., 2021/12206 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/720095200)
 
 İstanbul ili, Çekmeköy ilçesi, …Mahallesi, … pafta, … parsel sayılı taşınmazı kapsayan alanda 12.12.2014 tarihinde onaylanan 1/5000 ölçekli Ömerli Mahallesi Merkez ve Koçullu Köyü Nazım İmar Planının iptali istenilmiştir.
 

@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 4. D. 2023/7280 E., 2024/1180 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1060331200)
+
 Bursa İli, Mudanya İlçesi, … Mahallesi, … Caddesi, No:… adresinde faaliyette bulunan ve davacı tarafından işletilen "… " ünvanlı işyeri hakkında düzenlenen … tarih ve … sayılı işyeri açma ve çalışma ruhsatının iptaline ilişkin … tarih ve … sayılı Mudanya Belediye Başkanlığı işleminin iptali istenilmiştir.
 
 …
@@ -51,6 +53,8 @@ Temyize konu … Bölge İdare Mahkemesi … İdare Dava Dairesinin …tarih ve 
 
 ## Danıştay 6. D. 2022/7943 E., 2024/981 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1051622800)
+
 Olayda, ... İdare Mahkemesince davanın reddine dair verilen … tarihli, E:…, K:… sayılı kararın Danıştay Altıncı Dairesinin 13.11.2018 tarih ve E:2012/2146, K:2018/9117 sayılı kararı ile"davalı idareden davaya konu taşınmazın bulunduğu alana ilişkin 1/1000 ölçekli Boğaziçi Öngörünüm Bölgesi Uygulama İmar Planı ve dayanağı nazım imar planı ve lejantları ile imar plan notlarının getirtilerek ve yerinde keşif ve bilirkişi incelemesi yaptırılarak duraksamaya yer olmayacak şekilde uyuşmazlık konusu taşınmazın fonksiyonu (konut alanında kalıp kalmadığı) ve taşınmaza uygulanacak plan notlarının belirlenmesi, buna göre davaya konu taşınmazın uygulama imar planı, yapı ruhsatı ve dayanağı koruma kurul kararlarının 2960 sayılı Boğaziçi Kanununa, 2863 sayılı Kanun ve bu Kanuna göre çıkarılan Yönetmelikte belirtilen kriterlere, Kültür ve Tabiat Varlıkları Koruma Yüksek Kurulu ilke kararlarına, 3194 sayılı İmar Kanununa, şehircililk ilkeleri, planlama esasları ve kamu yararına uygun olup olmadığı hakkında düzenlenecek olan rapor değerlendirilerek yeniden karar verilmesi gerekmektedir." gerekçesi ile bozulmasına karar verilmiştir.
 
 …
@@ -59,6 +63,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin temyize konu ... İda
 
 ## Danıştay İdare Dava Daireleri Kurulu 2023/7 E., 2023/8 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/999224100)
+
 Öte tarafından, davacı tarafın "yapı kayıt belgesi" alınması sebebiyle davanın konusuz kaldığı iddiası incelendiğinde, yapı kayıt belgesinin; 3194 sayılı Kanun kapsamında ruhsatsız veya ruhsat ve eki projelerine aykırı olarak imal edilen yapılara geçici hukuki koruma sağlamak üzere verilen bir belge olduğu, 2863 sayılı Kanun kapsamında kalan alanlarda imal edilen yapılara havi bir düzenleme olmadığı, 2863 sayılı Kanun'un tarihi ve kültürel mirasların korunmasına yönelik özel düzenleme içerdiği, bu Kanun uyarınca, bu alanlar içerisinde izin alınmadan yapılan inşai faaliyetler için yapı kayıt belgesi düzenlenemeyeceği, tarihi ve kültürel alan olduğuna karar verilip sit alanı olarak belirlenen bu alanlar için verilen yapı kayıt belgelerinin, tesis edilen dava konusu işlemlerin geri alınması, iptal edilmesi veya hukuka aykırı hale gelmesi sonucunu doğurmayacağı gerekçesiyle davanın reddine karar verilmiştir.
 
 …
@@ -66,6 +72,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin temyize konu ... İda
 Açıklanan nedenlerle kurallar Anayasa’nın 56. ve 63. maddelerine aykırıdır. İptalleri gerekir." gerekçesiyle, 3194 sayılı İmar Kanunu’nun geçici 16. maddesinin dördüncü fıkrasına eklenen “…ve 2960 sayılı Kanun…” ibaresinin iptaline karar verilmiştir.
 
 ## Danıştay 6. D. 2022/6819 E., 2022/11696 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/922471000)
 
 Bakılan davanın, İstanbul ili, Beykoz ilçesi, … Mahallesi, … ada, … parsel sayılı tescilli taşınmaz üzerinde … başvuru numarası ile alınan … başvuru tarihli ve … belge numaralı yapı kayıt belgesinin, uyuşmazlık konusu yapının 31/12/2017 tarihinden sonra yapılmış olduğundan bahisle iptal edilmesine ilişkin … tarih ve E. … sayılı İstanbul Valiliği Çevre ve Şehircilik İl Müdürlüğü işleminin (… tarih ve E. … sayılı işlemle bildirilmiştir) iptali istemiyle açıldığı; ...
 İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararında, uyuşmazlık konusu taşınmazın Gayrimenkul Eski Eserler ve Anıtlar Yüksek Kurulunun 1974 tarihli kararıyla sit alanı olarak ilan edildiği ve İstanbul 3 Numaralı Kültür Varlıkları Koruma Bölge Kurulunun 2005 tarihli kararıyla "korunması gerekli kültür varlığı" olarak tescil edildiği ve koruma grubunun "1. grup" olarak belirlendiği, uygulama imar planında "Göksü Kasrı Koruma ve Kültür Alanı" olarak belirlenen alanda kalması nedeniyle, sosyal donatı niteliği taşıdığı; öte yandan, 2960 sayılı Boğaziçi Kanunu uyarınca "boğaziçi etkilenme bölgesi"nde bulunduğu, buradaki yapılarla ilgili 2960 ve 2863 sayılı Kanun hükümlerinin uygulanacağı, her iki Kanun'un da "özel kanun niteliği"nde bulunması ve anılan Kanun hükümlerine tabi taşınmazlar üzerinde yapılaşmalar açısından 3194 sayılı Kanun'un Geçici 16. maddesinin uygulanma imkanının bulunmaması ve sosyal donatı alanlarındaki yapıların yapı kayıt belgesinin korunmasından yararlanamaması hususları birlikte dikkate alındığında; uyuşmazlık konusu yapı hakkında düzenlenen yapı kayıt belgesinin iptal edilmesine ilişkin hukuka aykırılık bulunmadığı sonucuna varılarak davanın reddine karar
@@ -76,6 +84,8 @@ verildiği; anılan karara karşı davacı tarafından yapılan istinaf başvuru
 bildirilmiştir) iptali istemiyle açıldığı; anılan taşınmazın 2960 sayılı Boğaziçi Kanunu uyarınca "boğaziçi alanı etkilenme bölgesi"nde kaldığı belirtilmekte ise de; davalı idarenin yapı kayıt belgesini iptal etmesine yönelik dava konusu işlemi tesis etme gerekçesinin, uyuşmazlık konusu taşınmazın 2960 sayılı Kanun uyarınca boğaziçi etkilenme bölgesinde kalmasından kaynaklanmadığı, yapının 31/12/2017 tarihinden sonra yapıldığından bahisle, yapı kayıt belgesinin iptal edildiği görülmektedir. Kaldı ki, Dairemizce temyizen incelenen E:2022/3949 sayılı dosyada; 3194 sayılı Kanun'un Geçici 16. maddesinin onbirinci fıkrası uyarınca, dava konusu taşınmazın, "18/11/1983 tarihli ve 2960 sayılı Boğaziçi Kanununda tanımlanan Boğaziçi sahil şeridi ve öngörünüm bölgesi içinde ekli kroki ile listede sınır ve koordinatları gösterilen alan" içerisinde bulunduğu ve belirtilen alanda yer alan taşınmazlar hakkında, anılan Kanun maddesi uyarınca yapı kayıt belgesi düzenlenmesine olanak bulunmadığı gerekçesiyle iptal edilmesine ilişkin İstanbul Valiliği Çevre ve Şehircilik İl Müdürlüğü işleminin iptali istemiyle görülen davanın reddine dair İdare Mahkemesi kararına karşı yapılan istinaf başvurusunun …
 
 ## Danıştay 13. D. 2021/4699 E., 2022/2603 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/798212600)
 
 …
 
@@ -93,6 +103,8 @@ Belediye Başkanlığı'nın ... tarih ve ... sayılı yazısı ile, ... belge n
 kurulu kararlarının uygulanabilmesi için yapı kayıt belgesinin iptal edilmesine gerek olmayacağı, yıkım işlemi gerçekleştirildikten sonra Müdürlüğe bilgi verilmesi durumunda yapı kayıt belgesi hakkında Yapı Kayıt Belgesi Verilmesine İlişkin Usul ve Esasların "Yapı kayıt belgesinin geçerlilik süresi" başlıklı 9. maddesindeki kurala göre işlem yapılacağı, dolayısıyla kurul kararlarının Belediyeye dağıtım yapılmasına müteakiben 2863 sayılı Kanun kapsamında işlem yapılması, karar alınan parsellerde yapı kayıt belgesi olsa bile bu yapı kayıt belgelerinin 2863 sayılı Kanun kapsamında alınan kararları durdurmadığı, bununla ilgili olarak 2863 sayılı Kanun'a tâbi alanlarda yapı kayıt belgelerinin geçerliliği hakkında daha fazla yazışmaya mahal verilmeden kurulca alınan kararların uygulanmasının gerektiği bildirilmiştir.
 
 ## Danıştay 6. D. 2019/13443 E., 2021/13398 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/738321500)
 
 Kültür ve Turizm Bakanlığı Plan İnceleme ve Değerlendirme Kurulunun … tarihli, … sayılı kararı doğrultusunda 27.01.2016 tarihinde 2634 sayılı Turizmi Teşvik Kanunun 7.maddesi uyarınca onaylanan Muğla ili, Marmaris ilçesi, Armutalan Mahallesi 1/5000 ölçekli Nazım ve 1/1000 ölçekli Uygulama İmar Planı Revizyonunun iptali istenilmiştir.
 
@@ -119,6 +131,8 @@ Dava konusu işlemlerin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahke
 
 ## Danıştay 6. D. 2019/2481 E., 2020/12782 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/644810400)
+
 Dava konusu Yönetmeliğin "Kapsam" başlıklı 2. maddesinde yer alan "doğal sit alanları hariç" ifadesiyle, doğal sit alanlarının, 2863 sayılı Yasa'ya aykırı olarak, koruma amaçlı imar planlarının kapsamı dışında bırakıldığı; 6. maddesinin (d) bendinde yer alan "ihtiyaç duyulması halinde" ifadesiyle, koruma amaçlı imar planı hazırlanırken 2863 sayılı Yasa uyarınca belirlenmesi zorunlu olan etkileşim geçiş sahalarının belirlenmesinin koruma bölge kurullarının inisiyatifine bırakıldığı; aynı maddenin (g) bendinde yer alan "... koruma amaçlı imar planları parsel ölçeğindeyapılabilir." ifadesiyle Sit Alanlarında Kalan Taşınmazların Hazine Taşınmazları İle Değiştirilmesi Hakkında Yönetmelik'te parsel bazında planlama yapılmasını gerektiren herhangi bir düzenlemeye yer verilmediği, söz konusu düzenlemeyle parçacıl planlama anlayışı getirildiği ve bunun sit alanlarının bütününü kapsayacak şekilde plan hazırlanması esasına aykırı olduğu; esas Yönetmelik'in 6.
 
 …
@@ -143,6 +157,8 @@ Yönetmeliğin 1, 4, 15 ve 17. maddeleri ile, Ana Yönetmeliğin 2. maddesine ek
 
 ## Danıştay 6. D. 2004/4692 E., 2005/998 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17955500)
+
 …
 
 ....İdare Mahkemesinin ... günlü, E:..., K:... sayılı kararının usul ve yasaya aykırı olduğu ileri sürülerek bozulması istenilmektedir.
@@ -162,6 +178,8 @@ Dava konusu olayda ise, davalı idarece davacı tarafından ruhsatsız olarak ya
 Açıklanan nedenlerle ....İdare Mahkemesinin ... günlü, E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Yargıtay 8. HD 2020/7464 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/623042200)
 
 Davacı vekili, davalının 528 ada 1 parselde kayıtlı tescilsiz taşınmaz üzerine izinsiz yapı yaptığını, ... Kültür ve Tabiat Varlıklarını Koruma Bölge Kurulu'nun 29.09.2009 tarihli ve 2461 sayılı kararına rağmen izinsiz uygulamayı kaldırma yönünde bir işlem yapmadığını, söz konusu tescilsiz taşınmazın kentsel sit alanı içinde kalmakta olduğunu açıklayarak, izinsiz yapılaşmanın kaldırılmasını talep etmiştir.
 

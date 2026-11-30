@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 2. D. 2021/14593 E., 2022/711 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/758743600)
+
 Dava; Uşak ili, Banaz ilçesi, … Mahallesi, … ada … ve … parsel sayılı taşınmazların maliki olan davacı tarafından, aynı ada içerisinde yer alan davalı yanında müdahil şirket … Petrol Ürünleri Sanayi ve Ticaret Limited Şirketi'ne ait olan … sayılı parsel üzerindeki işyeri için düzenlenen … günlü, … sayılı işyeri açma ve çalışma ruhsatının iptali istemiyle açılmıştır.
 
 …
@@ -36,6 +38,8 @@ Bu durumda; söz konusu iş yeri için düzenlenen yapı kayıt belgesinin iptal
 … Bölge İdare Mahkemesi … İdari Dava Dairesince verilen … günlü, E:…, K:… sayılı kararın, 2577 sayılı İdari Yargılama Usulü Kanunu'nun temyize konu kararın verildiği tarih itibarıyla yürürlükte olan haliyle 49. maddesinin 1/b fıkrası uyarınca BOZULMASINA …
 
 ## Danıştay 6. D. 2021/8761 E., 2021/13250 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/726039600)
 
 Mersin İli, Erdemli İlçesi, ... Mahallesi, ... Motel'in kuzeyinde bulunan taşınmazda ruhsatsız yapı yapıldığından bahisle, 3194 sayılı İmar Kanununun 32. maddesi uyarınca söz konusu yapının mevzuata uygun hale getirilmesi için ilgilisine 1 aylık süre verilmesine, aksi halde yıkımına ve aynı Kanunun 42. maddesi uyarınca davacıya 69.858,00-TL imar para cezası verilmesine ilişkin ... tarih ve ... sayılı Erdemli Belediye Encümeni kararının iptali istenilmiştir.
 
@@ -56,6 +60,8 @@ Bu durumda, İdare Mahkemesince; davaya konu aykırılıkların Yapı Kayıt Bel
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize konu ... İdare Mahkemesinin ... tarih ve E: ...
 
 ## Danıştay 6. D. 2019/21268 E., 2021/6220 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/677593500)
 
 Ankara İli, Çankaya İlçesi, ... Mahallesi, ... ada, … sayılı parsel sayılı taşınmazda bulunan yapıda ruhsat ve eki projesine aykırı imalatlar yapıldığından bahisle 3194 sayılı İmar Kanununun 42. maddesi uyarınca davacıya para cezası verilmesine ilişkin ... tarihli, ... sayılı Çankaya Belediye Encümeni kararı ile dayanağı ... tarihli, ... sayılı yapı tatil tutanağının iptali istenilmiştir.
 
@@ -83,6 +89,8 @@ Davanın yukarıda özetlenen gerekçeyle konusu kalmayan dava hakkında karar v
 
 ## Danıştay 6. D. 2019/10020 E., 2020/11686 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/784952300)
+
 Ankara İli, Yenimahalle İlçesi, … Mahallesi, … ada, … parsel sayılı taşınmazda ruhsat ve eklerine aykırı imalatlar yapıldığından bahisle, 3194 sayılı İmar Kanununun 32. maddesi uyarınca yıkımına ve aynı Kanunun 42. maddesi uyarınca idari para cezası verilmesine ilişkin …. tarihli, …. sayılı … Belediye Encümeni kararının iptali istenilmiştir.
 
 …
@@ -109,6 +117,8 @@ Gerekçe bölümünde açıklanan nedenle sanık müdafinin temyiz istemi yerind
 
 ## Yargıtay 4. CD 2022/2880 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/732824700)
+
 3194 sayılı İmar Kanunu'na 7143 sayılı Kanun'un 16. maddesi ile eklenen geçici 16. maddesinde "Afet risklerine hazırlık kapsamında ruhsatsız veya ruhsat ve eklerine aykırı yapıların kayıt altına alınması ve imar barışının sağlanması amacıyla, 31/12/2017 tarihinden önce yapılmış yapılar için Çevre ve Şehircilik Bakanlığı ve yetkilendireceği kurum ve kuruluşlara 31/10/2018 tarihine kadar (31/12/2018 tarihine kadar uzatılmıştır) başvurulması, bu maddedeki şartların yerine getirilmesi ve 31/12/2018 tarihine kadar kayıt bedelinin ödenmesi halinde Yapı Kayıt Belgesi verilebilir. Yapı Kayıt Belgesi yapının kullanım amacına yöneliktir. Yapı Kayıt Belgesi alan yapılara, talep halinde ilgili mevzuatta tanımlanan ait olduğu abone grubu dikkate alınarak geçici olarak su, elektrik ve doğalgaz bağlanabilir. Yapı Kayıt Belgesi verilen yapılarla ilgili bu Kanun uyarınca alınmış yıkım kararları ile tahsil edilemeyen idari para cezaları iptal edilir. Yapı Kayıt Belgesi, yapının yeniden yapılmasına veya kentsel dönüşüm uygulamasına kadar geçerlidir. Yapı Kayıt Belgesi düzenlenen yapıların yenilenmesi durumunda yürürlükte olan imar mevzuatı hükümleri uygulanır.
 Yapının depreme dayanıklılığı hususu malikin sorumluluğundadır." şeklinde düzenlemelere yer verilmiştir.
 
@@ -122,11 +132,15 @@ Yapının depreme dayanıklılığı hususu malikin sorumluluğundadır." şekli
 
 ## Yargıtay 8. CD 2020/18782 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/631853400)
+
 3194 sayılı İmar Kanunu'na 7143 sayılı Kanun'un 16. maddesi ile eklenen geçici 16. maddesinde yer alan, "Afet risklerine hazırlık kapsamında ruhsatsız veya ruhsat ve eklerine aykırı yapıların kayıt altına alınması ve imar barışının sağlanması amacıyla, 31/12/2017 tarihinden önce yapılmış yapılar için Çevre ve Şehircilik Bakanlığı ve yetkilendireceği kurum ve kuruluşlara 31/10/2018 tarihine kadar (31/12/2018 tarihine kadar uzatılmıştır) başvurulması, bu maddedeki şartların yerine getirilmesi ve 31/12/2018 tarihine kadar kayıt bedelinin ödenmesi halinde Yapı Kayıt Belgesi verilebilir ... Yapı Kayıt Belgesi yapının kullanım amacına yöneliktir... Yapı Kayıt Belgesi verilen yapılarla ilgili bu Kanun uyarınca alınmış yıkım kararları ile tahsil edilemeyen idari para cezaları iptal edilir. ... Yapı Kayıt Belgesi, yapının yeniden yapılmasına veya kentsel dönüşüm uygulamasına kadar geçerlidir.
 Yapı Kayıt Belgesi düzenlenen yapıların yenilenmesi durumunda yürürlükte olan imar mevzuatı hükümleri uygulanır..." şeklindeki hüküm nazara alındığında,Anılan düzenleme ile 31/12/2017 tarihinden önce yapılmış ruhsatsız veya ruhsat ve eklerine aykırı yapıların kayıt altına alınması ve imar barışının sağlanmasının amaçlandığı, Çevre ve Şehircilik Bakanlığının Yapı Kayıt Belgesi verilmesine ilişkin usul ve esaslara ilişkin tebliğinin 6/6. maddesi uyarınca, inşaat hâlindeki yapılardan 31/12/2017 tarihi itibariyle bitmiş olan kısımlar için ilave inşaat alanı ihdas etmemek şartıyla yapı kayıt belgesi verileceği ve yapı kayıt belgesi verilen kısımların eksik inşaat işlerinin tamamlanabileceği, suça konu yapının resimlerinin incelenmesinde ise yapımı devam eden yeni nitelikte bina olduğu, bununla birlikte 31/10/2018 tarihli Çevre ve Şehircilik İl Müdürlüğünün yazısında şüpheliye verilen yapı kayıt belgesinin usulüne uygun olmadığından bahisle iptal edildiğinin belirtildiği ve şüpheliye yapılan ihtara rağmen kaçak yapının yıkılmadığı gibi ruhsatlandırılmasına ilişkin de herhangi bir başvurunun yapılmadığı cihetle, şüphelinin üzerine atılı suça ilişkin delillerin takdir ve değerlendirmesinin
 mahkemesince incelenmesi gerektiği gözetilmeksizin, kovuşturmaya yer olmadığına dair karara yönelik itirazın kabulü yerine, yazılı şekilde reddine karar verilmesinde isabet görülmediğinden bahisle 5271 sayılı CMK.nun 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 24/12/2019 gün ve 2019/17406 sayılı kanun yararına bozma istemine atfen Yargıtay Cumhuriyet Başsavcılığının 02/01/2020 gün ve KYB/2019-135849 sayılı ihbarnamesi ile Dairemize tevdii kılınmakla incelendi.
 
 ## Yargıtay 18. CD 2020/9545 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/602367600)
 
 3194 sayılı İmar Kanunu'na 7143 sayılı Kanun'un 16. maddesi ile eklenen geçici 16. maddesinde yer alan, "Afet risklerine hazırlık kapsamında ruhsatsız veya ruhsat ve eklerine aykırı yapıların kayıt altına alınması ve imar barışının sağlanması amacıyla, 31/12/2017 tarihinden önce yapılmış yapılar için Çevre ve Şehircilik Bakanlığı ve yetkilendireceği kurum ve kuruluşlara 31/10/2018 tarihine kadar (31/12/2018 tarihine kadar uzatılmıştır) başvurulması, bu maddedeki şartların yerine getirilmesi ve 31/12/2018 tarihine kadar kayıt bedelinin ödenmesi halinde Yapı Kayıt Belgesi verilebilir ... Yapı Kayıt Belgesi yapının kullanım amacına yöneliktir. Yapı Kayıt Belgesi alan yapılara, talep halinde ilgili mevzuatta tanımlanan ait olduğu abone grubu dikkate alınarak geçici olarak su, elektrik ve doğalgaz bağlanabilir. Yapı Kayıt Belgesi verilen yapılarla ilgili bu Kanun uyarınca alınmış yıkım kararları ile tahsil edilemeyen idari para cezaları iptal edilir. ... Yapı Kayıt Belgesi, yapının yeniden yapılmasına veya kentsel dönüşüm uygulamasına kadar geçerlidir. Yapı Kayıt Belgesi düzenlenen yapıların yenilenmesi durumunda yürürlükte olan imar mevzuatı hükümleri uygulanır.
 Yapının depreme dayanıklılığı hususu malikin sorumluluğundadır." şeklindeki düzenleme nazara alındığında, 31/12/2017 tarihinden önce yapılan yapılar hakkında yapı kayıt belgesinin verilebileceği ve bu belgenin verilmesinde ilgililerin kendi yaptıkları fotoğraflamanın ve beyanların esas alındığı ancak Yıldırım Belediye Başkanlığının 05/03/2019 tarihli ve 1002 sayılı Encümen kararında belirtildiği üzere 04/03/2019 tarihinde yapılan incelemede şüphelinin ruhsatsız olarak 7x10 metre ebadında zemin betonunu attığının henüz ortada tamamlanmamış yapının tespiti yapıldığı ancak şüphelinin tamamlanmış bir yapı var gibi beyanda bulunarak bu şekilde yapı kayıt belgesi düzenlettirdiği, belediyece ilk tespitin 28/02/2019 tarihinde yapıldığı ve şüphelinin ise bu arsa üzerine işyeri yaparım düşüncesi ile zemin beton atıp üzerine çelik kontrüksiyon çatı yaptığını beyan ettiği anlaşıldığından, gereğinde uydu görüntüleri de alınmak suretiyle alanında uzman bilirkişiden kaçak yapının ne zaman yapıldığına dair bir rapor alınması ve 31/12/2017 tarihinden önce yapılıp yapılmadığı tespit edilemez ise bu defa tespit yapılan hali ile oturulması mümkün olmayan kaçak yapının yapımına 31/12/2017 tarihinden
@@ -137,6 +151,8 @@ sonra da devam edilip edilmediği hususunda araştırma yapılması gerektiği, 
 Şüpheli ... hakkındaki Bursa 1. Sulh Ceza Hâkimliğinin 04/10/2019 tarihli ve 2019/4799 değişik iş sayılı kararının, 5271 sayılı CMK’nın 309. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 15. HD 2018/2526 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/429732600)
 
 Davacılar 1-... 2-... 3-... ile davalılar 1-...
 
@@ -153,6 +169,8 @@ Kayıt Belgesi verilen yapılarla ilgili bu Kanun uyarınca alınmış yıkım k
 SONUÇ: Yukarıda açıklanan nedenlerle davalıların karar düzeltme talebinin kabulüyle Yargıtay 23. Hukuk Dairesi'nin 28.06.2016 gün, 2015/5971 Esas, 2016/4002 Karar sayılı ONAMA ilâmının kaldırılarak yerel mahkeme hükmünün yukarıda açıklanan gerekçelerle davacı yararına BOZULMASINA …
 
 ## İzmir BAM 21. HD 2021/314 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/634019600)
 
 İLK DERECE MAHKEMESİ KARARI ÖZETİ: Mahkemece, ihtiyati tedbir talebinin reddine karar verilmiştir.
 

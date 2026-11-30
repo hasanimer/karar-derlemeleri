@@ -43,6 +43,8 @@ V. SONUÇ: Yukarıda açıklanan nedenlerle Mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2025/4000 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1165205900)
+
 Davacı vekili dava dilekçesinde; davalı ... tarafından davacı aleyhine başlatılan icra takibine konu bononun 26.09.2008 tanzim, 12.11.2008 vade tarihli ve 325.000,00 YTL bedelli olup, üzerinde eski tarihli damga pulunun mevcut olduğunu, bononun rakam ile değer gösteren bölümünün son kısmındaki iki adet (00) rakamı ile yazı ve rakamla değer gösteren bölümlerdeki YTL harflerinin baş tarafındaki (Y) harflerinin bulundukları yere sonradan ilave edilmiş olduklarını, bono altındaki pulun eskiliği de nazara alındığında “TL” olarak düzenlenen bononun belirlenen ilaveler ile “YTL” şekline getirildiğini, davacının bono lehtarı ve hamil davalılarla hiçbir ticari ilişkisi olmadığını ileri sürerek bonodan dolayı borçlu olunmadığının tespitini talep etmiştir.
 
 …
@@ -67,6 +69,8 @@ V.SONUÇ: Yukarıda açıklanan nedenlerle davalı ... vekilinin temyiz itirazla
 
 ## Yargıtay 6. HD 2024/5154 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1123407600)
+
 İlk Derece Mahkemesince, menfi tespite ilişkin asıl ve birleşen davada, davacı tarafından dosyaya sunulan, davaya konu çeklerin bedelsiz olduğuna, herhangi bir davaya konu edilmemesine yönelik olarak taraflar arasında tanzim olunan sözleşme ilgili olarak davalı taraf ........- Fedaş Metalsan'ın sözleşme içeriği ve imzası ile ilgili beyanları alınmak üzere davalı yanın isticvabına karar verilmiş ise de, usulüne uygun olarak meşruhatlı isticvap davetiyesinin tebliğine rağmen davalının duruşmaya gelmemiş olduğu anlaşılmakla, HMK'nın 171. md gereğince sözleşmeyi ve içeriğini ikrar ettiği ve kendisi için bağlayıcı nitelik arz ettiği, Gençlik ve Spor Bakanlığı Yatırım ve İşletmeler Genel Müdürlüğünden gelen 09.10.2019 tarihli cevabi yazıda, ...Dicle Ltd.
 
 …
@@ -76,6 +80,8 @@ Kamu düzenine aykırılık hallerinin re'sen gözetildiği, istinaf nedenleriyl
 SONUÇ: Yukarıda açıklanan nedenlerle Diyarbakır Bölge Adliye Mahkemesi 4. Hukuk Dairesi kararına ilişkin asıl ve birleşen davada davacı vekilinin tüm temyiz sebeplerinin reddiyle usul ve kanuna uygun bulunan kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2024/3478 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1058669200)
 
 Davacı vekili dava dilekçesinde; davacı şirket ile davalı şirketler arasında imzalanan bayilik sözleşmesi gereğince, davalılar tarafından üretilen ürünlerin Fethiye bölgesinde satışı hususunda anlaştıklarını, alınacak ürünlerin bedellerine ilişkin değişik vade tarihli 14 adet çekin teminat olarak ... Tarım Gıda Tic. İth. ve İhr.
 
@@ -97,6 +103,8 @@ Mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2024/2544 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1051543900)
+
 Davacı vekili dava dilekçesinde; müvekkili şirketin temlik eden bankadan 17.04.2017 tarihinde kullandığı 2.000.000,00 TL meblağlı ticari kredi karşılığında icra takibine dayanak 10.04.2017 tanzim 27.09.2018 vade tarihli 2.600.000,00 TL senedin teminat amaçlı olarak verildiğini, 17.08.2018 tarihine kadar düzenli olarak ödenen kredi taksitlerinin ekonomik kriz sebebiyle yaşanan sıkıntı üzerine ödemesinin gecikmesi sonucunda banka tarafından kredi alacağının tahsili için işbu senede dayalı olarak 1.691.184,88 TL bedel üzerinden müvekkilleri keşideci ve kefiller aleyhine dava konusu kambiyo senetlerine özgü icra takibinin başlatıldığını, müvekkillerinin takip dayanağı senedin tanzim tarihi olan 10.04.2017 tarihinde alacaklı ile arasında hiçbir nakit alışverişinin bulunmadığını, müvekkilinin sadece 2.000,000,00 TL tutarında kredi kullandığını ve bu tutarın müvekkilinin hesaplarına 17.04.2017 tarihinde intikal ettiği gözetildiğinde senedin tanzim tarihi itibarı ile ortada bir borç olmadığının anlaşılacağını, senetteki borç tutarının 2.600.000,000 TL'den 1.691.184,88 TL'ye nasıl düşürüldüğünün de açıklanması gerektiğini, müvekkillerinin söz konusu senede yönelik herhangi bir ödemede
 bulunulduğunun iddia edilmesi halinde arada oluşan 908.815,12 TL tutarındaki ödeme dekontunun davalı bankadan istenmesi gerektiğini, kredinin teminatı olarak verilen senedin ayrı bir takip konusu yapılamayacağını, davalı bankanın müvekkiline ait hiçbir hesabı kat etmeksizin takip konusu senedi protesto ettirmeksizin takibe koymasının yargılamayı gerektiren ve mevcut ise gerçek borcun tespitini imkansız hale getirdiğini, takipte senede dayalı olarak 1.691.184,88 TL talep edilmiş ise de bu tutarın nasıl hesaplandığının bilinmediğini, zira taraflar arasında taksitli ticari kredi dışında, BCH, çek kredisi, artı para gibi farklı hesaplar bulunduğunu ileri sürerek 27.09.2018 ödeme 10.04.2017 tanzim tarihli 2.600.000,00 TL'lik senetten dolayı takip konusu yapılan 1.691.184,28 TL'lik kısımdan dolayı senedin iptali ile kambiyo senetlerine özgü başlatılan icra takibinin iptaline ve bu senet sebebiyle müvekkillerinin borçlu olmadıklarının tespitine, %20 kötü niyet tazminatına karar verilmesini talep etmiştir.
 
@@ -115,6 +123,8 @@ Bu durumda davacı tarafın dava konusu senede ilişkin teminat vasfının ispat
 Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2023/5694 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/977118200)
 
 Davalı ... vekili cevap dilekçesinde; müvekkilinin ortaklık sözleşmesindeki yükümlülüklerini yerine getirdiğini, bankalara toplam 140.000,00 TL ödeme yaptığını, araçlara da 75.000,00 TL masraf yaptığını, davacının asıl bu durumda müvekkiline 215.000,00 TL borçlu olduğunu, davacının borcuna karşılık olarak verdiği davaya konu senedin sözleşmede anılan teminat olarak geçen senetten farklı olduğunu, borç ödenmeyince de müvekkilinin diğer davalı ...'a olan borcuna istinaden senedi cirolayarak diğer davalıya verdiğini savunarak davanın reddini istemiştir.
 
@@ -135,6 +145,8 @@ gerekçesiyle bozulmuş, davacı vekili ile davalı ... vekilinin karar düzeltm
 Davalı ... vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2023/789 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/906940200)
 
 Davacı vekili dava dilekçesinde; müvekkili aleyhine davalı tarafça 250.000,00 TL bedelli senede dayalı olarak takip başlatıldığını, icra takibine konu senedin borçlu bölümünde yer alan Somtaş Taşımacılık Tic. Ltd. Şti.'nin kaşesi üzerine yetkilisi tarafından çift imza atılarak düzenlendiğini, müvekkilinin isminin senede kefil olarak sonradan ilave edilmek suretiyle borçlu sıfatının kazandırıldığını, dava konusu senedin lehtar dava dışı AL-CE Motorlu Taşıtlar Ltd.
 
@@ -159,6 +171,8 @@ Mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2022/7691 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858409100)
+
 Davacı vekili, davacı kooperatifin eski başkan ve başkan yardımcıları olan ...ve ... tarafından imzalanarak düzenlenen 21.05.2007 tanzim, 30.07.2007 vade tarihli, borçlusu davacı kooperatif, alacaklısı davalılardan ...'e ait olan Evren Müzik ... Ltd. Şti. olan 125.000,00 TL bedelli bir adet karşılıksız senedin davalı ...'e verildiğini, davalı ...'in senedi önce şirket yetkilisi olarak kendi adına, sonra da ... isimli şahsa ciroladığını, ...'nın da senedi ...'a ciro ettiğini ve bu şahıs tarafından icra takibi başlatıldığını, icra takibi aşamasında iken de senetle ilgili menfi tespit davası devam etmekte iken, bu sefer 04.05.2012 tarihinde ... isimli şahsa temlik yapıldığını, Eskişehir 3.
 
 …
@@ -178,6 +192,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalılar ..., ... ve ... vekilinin te
 
 ## Yargıtay 11. HD 2022/7311 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/856703600)
+
 Davalı şirket cevap dilekçesi sunmamıştır.
 
 …
@@ -194,6 +210,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacının sair t
 
 ## Yargıtay 11. HD 2022/384 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/730097900)
+
 Davacı vekili, davacı şirketin ithalatçısı olduğu optik ve güneş gözlüklerinin pazarlama ve satışı için ... ile bayilik anlaşması yaptığını, anlaşmaya göre bayinin, satıştan, satış bedelinin % 10’u oranında komisyon alacağının kararlaştırıldığını, ...’in, davacı şirketin bayisi sıfatı ile Hatay'da bulunan ...'na 195.000.-TL tutarında satış yaparak senetler aldığını, senetlerin ödeme zamanı geldiğinde ödemelerin yapılmadığını, 70.000.-TL tutarındaki malların iade edildiğini, bu senetlerden davaya konu iki adet senedin davacı lehtar tarafından bayi ...’in komisyon alacağı nedeniyle ...’e ciro edildiğini, ancak keşideci ile lehtar arasındaki anlaşmaya göre tahsilat yapılmadığı takdirde bayinin komisyon hakkı doğmayacağının kararlaştırıldığını, davacının, bayi ...’in senetleri ciro ettiği takip dosyasında alacaklı sıfatı ile yer alan davalı ... ile hiçbir ticari ilişkisi olmadığını, ciranta ...’in de bayi olmasından sebep yapmış olduğu satış işlemi doğrultusunda henüz komisyon hakkı doğmadığını ileri sürerek Hatay İcra Müdürlüğü’nün 2015/16415 E. sayılı dosyasından davalıya borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
 
 …
@@ -207,6 +225,8 @@ Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş
 SONUÇ:Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 19. HD 2020/1389 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/589032800)
 
 Davacı vekili, davacı şirket ile davalı ... Akaryakıt İnşaat Nakliye Gıda San ve Tic. A.Ş. arasında 01.09.2015 tarihinde Akaryakıt Alım Sözleşmesini imzaladığını, davalı şirketin piyasa şartlarından daha iyi şekilde iskonto sağlanmasından ötürü sözleşmede belirtilen çeklerin davalı şirkete teslim edildiğini, davalı firmanın ilk zamanlar akarkayıt teminini yerine getirdiğini ancak daha sonra ekonomik sıkıntılar nedeniyle yükümlülüğünü yerine getirmediği gibi kendisine verilen çekleri de iade etmediğini, dava konusu çeki de kullanmış olduğu krediye teminat olarak verdiğini ileri sürerek Denizbank Ostim Şubesine ait 8196720 no'lu 101.380,00 TL bedelli çek yönünden davacının borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
 
@@ -225,11 +245,15 @@ SONUÇ:Yukarıda açıklanan nedenlerle kararın BOZULMASINA …
 
 ## Yargıtay 12. HD 2019/7043 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/504604000)
+
 O halde mahkemece, borçlunun, TTK.nun 687/1. maddesinde belirtildiği üzere, alacaklı hamilin bonoyu iktisap ederken bile bile zararına hareket ettiğini ispat edemediği gözetilerek, İİK.nun l69-a/1. maddesinde öngörülen nitelikte bir belge ile de iddiasını ispatlayamadığından borçlunun itirazlarının reddine karar verilmesi gerekirken, kabulü yönünde hüküm tesisi isabetsiz olup bozmayı gerektirmiştir.
 
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2018/10707 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/462701300)
 
 Alacaklı tarafından çeke dayalı olarak başlatılan kambiyo senetlerine özgü haciz yolu ile ilamsız icra takibinde borçluların icra mahkemesine başvurularında sair itiraz ve şikayetleri ile birlikte menfi tespit davasında takibe konu çeke ilişkin ödeme yasağı şeklinde ihtiyati tedbir kararı verildiğini ileri sürerek takibin iptalini talep ettikleri, ... 2. İcra Hukuk Mahkemesinin 20/12/2016 tarihli ve 2015/773 Esas, 2016/720 Karar sayılı kararı ile davanın reddine karar verildiği, borçluların istinaf yoluna başvurmaları üzerine ... Bölge Adliye Mahkemesi 18. Hukuk Dairesinin 19/04/2017 tarihli ve 2017/461 Esas-2017/856 Karar sayılı kararı ile istinaf başvurusunun 6100 sayılı HMK'nin 353/1-b-1. maddesi uyarınca esastan reddine karar verildiği, anılan karara karşı temyiz yoluna başvurulduğu anlaşılmaktadır. Takibe konu çekin TTK hükümlerine uygun olarak şekli unsurları taşıdığı, keşidecisinin muteriz borçlulardan ... - ... İnş. Taah. Eml. Tur. Tic Ve Sani Ltd. Şti. İş Ortaklığı, aval verenin diğer muteriz borçlu ... olduğu, lehtarının ise ... Plastik Boru Sanayi A.Ş. olduğu, alacaklı bankanın ciranta konumunda yetkili hamil olduğu görülmektedir.
 

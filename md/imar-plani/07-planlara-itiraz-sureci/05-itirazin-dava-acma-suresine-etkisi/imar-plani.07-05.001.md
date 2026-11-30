@@ -210,6 +210,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2022/4932 E., 2025/5475 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189935900)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; yerinde yaptırılan keşif ve bilirkişi incelemesi üzerine düzenlenen rapor ile dosyadaki bilgi ve belgelerin birlikte değerlendirilmesinden, dava konusu 1/5000 ölçekli nazım imar planının, dava konusu taşınmaz yönünden üst kademesindeki 1/100.000 ölçekli çevre düzeni planı ile uyumlu olduğu, plan kademelenmesi ilkesine aykırılık taşımadığı, genel plan kararları ile tutarlı olarak dava konusu taşınmaz üzerinde gelişme öngörülmediği, dava konusu taşınmazın batısında daha yüksek kotta kalan alanlarda gelişme konut alanlarının öngörüldüğü, dava konusu taşınmaz üzerinde öngörülen park alanının, batısında yer alan diğer parklar ve ağaçlandırılacak alanlar ile bütünleştirilerek şehircilik ilkelerine ve kamu yararına uygun olarak açık yeşil alan sistemi öngörüldüğü, uyuşmazlık konusu 1/5000 ölçekli revizyon ve ilave nazım imar planının dava konusu taşınmaz yönünden, plan kademelenmesine, şehircilik ilkelerine, ilgili mevzuat hükümlerine ve kamu yararına uygun olduğundan dava konusu işlemde hukuka aykırılık bulunmadığı sonucuna varılmıştır.
@@ -227,6 +229,8 @@ Bu durumda, 01/04/2019-02/05/2019 tarihleri arasında askıya çıkarılarak ila
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının yukarıda belirtilen gerekçe ile ONANMASINA …
 
 ## Danıştay 6. D. 2023/249 E., 2025/4927 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201892600)
 
 …
 
@@ -246,10 +250,14 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2024/5995 E., 2025/4815 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190818400)
+
 Bu halde, davacı idare tarafından askı süresi içerisinde itiraz edildiğinden 2577 sayılı İdari Yargılama Usulü Kanununun 11. maddesine göre dava açma süresinin belirlenmesi gerekmektedir.
 27/04/2023 ile 29/05/2023 tarihleri arasında askıya çıkarılarak ilan edilen dava konusu 1/100.000 ölçekli çevre düzeni planı değişikliğine davacı idare tarafından askı süresi içerisinde 11/05/2023 tarihinde yapılan itirazın 30 günlük süre içerisinde 28/06/2023 tarihinde zımnen reddedilmesi üzerine bu süreyi izleyen 60 günlük süre içinde en son 07/09/2023 tarihinde (2577 Sayılı İdari Yargılama Usulü Kanununun 8. maddesinin 3. fıkrası uyarınca, dava açma süresinin son günü ara verme zamanına rastladığından, bu kanunda yazılı süreler, ara vermenin sona erdiği günü izleyen tarihten itibaren yedi gün uzamış sayılır.) dava açılması gerekirken, yeni bir dava açma süresi başlatmayan itirazın reddi yolundaki Çevre Şehircilik Bakanlığı Mekansal Planlama Genel Müdürlüğünün ... tarih ve ... sayılı kararına da itiraz edilmek suretiyle yapılan başvurunun reddi kararının 02/07/2024 tarihinde tebliği üzerine 19/08/2024 tarihinde açılan davanın süre aşımı nedeniyle inceleme olanağının bulunmadığı sonucuna varılmıştır.
 
 ## Danıştay 6. D. 2022/8632 E., 2025/4578 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189063800)
 
 …
 
@@ -268,6 +276,8 @@ Dosyanın incelenmesinden, Hatay ili, Antakya ilçesi, ... Mahallesi, ... ada, .
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin... tarih ve E:...
 
 ## Danıştay 6. D. 2023/7611 E., 2025/4401 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188451300)
 
 Mardin ili, Kızıltepe ilçesi, ... Mahallesi, ... ada ... parsel sayılı taşınmazı kapsayan alanda (674 sayılı KHK'nın 38. maddesi ile 5393 sayılı Belediye Kanununun 45. maddesine eklenen ek fıkra uyarınca) Mardin Büyükşehir Belediye Encümeninin ... tarih ve ... sayılı kararıyla kabul edilen 1/1000 ölçekli revizyon uygulama imar planı ile 1/5000 ölçekli revizyon nazım imar planının iptali istenilmiştir.
 

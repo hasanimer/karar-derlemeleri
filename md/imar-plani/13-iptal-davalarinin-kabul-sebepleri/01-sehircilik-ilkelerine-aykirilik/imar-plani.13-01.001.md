@@ -93,6 +93,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2022/1572 E., 2025/4937 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188899800)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; yerinde yaptırılan keşif ve bilirkişi incelemesi üzerine düzenlenen rapor ile dosyadaki bilgi ve belgelerin birlikte değerlendirilmesinden, her ne kadar yapı ruhsatının imar durumuna, dayanağı imar planı ve plan notları ile ilgili mevzuata uygun olduğu şeklinde tespitte bulunulmuş ise de; aynı raporda akaryakıt ve LPG istasyonu olarak yapılan plan değişikliğinin yer seçimi açısından mevzuata uygun olmadığının ifade edildiği, plan değişikliğinin kabulüne yönelik meclis kararları hukuka uygun bulunmadığından, hukuka aykırı şekilde yapılan plan değişikliğine dayalı olarak düzenlenen dava konusu yapı ruhsatında ve ruhsatın geri alınması yönünden yapılan başvurunun reddine ilişkin dava konusu işlemde hukuka uyarlık bulunmadığı sonucuna varılmıştır.
@@ -112,6 +114,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2024/5291 E., 2025/4838 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194840300)
+
 …
 
 ... İdare Mahkemesince verilen... tarih ve E:..., K... sayılı kararda; dosyada yer alan bilgi ve belgeler ile bilirkişi raporunun birlikte değerlendirilmesinden; davaya konu nazım ve uygulama imar planlarının kentin makroformu ve genel kullanım kararları itibarıyla üst ölçekli çevre düzeni planıyla uyumlu olduğu, eş zamanlı olarak hazırlanıp onaylanan 1/5000 ölçekli nazım imar planı ile 1/1000 ölçekli uygulama imar planının da dava konusu alan için getirilen mekânsal kullanım kararları (belediye hizmet alanı / katlı otopark alanı) bakımından birbiriyle uyumlu olduğu, davaya konu taşınmazın bulunduğu bölgede yalnızca konut kullanımları öngörülmediği, parselin yakın çevresinde en başta kamusal kullanımlar olmak üzere eğitim, sağlık ve idari tesis kullanımlarına da yer verildiği, halihazırda davaya konu taşınmazların zaten otopark amacıyla kullanıldığı ve bölgede bir ihtiyaç olduğu, dava konusu taşınmazların yürüme mesafesindeki yakın çevresinde yeterli büyüklüğe sahip başka bir otopark alanının ayrılmadığı, bu bölgede de yeni bir katlı otopark alanı ayrılması gerektiği anlaşıldığından, dava konusu işlemlerde hukuka aykırılık bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
@@ -130,6 +134,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2024/3762 E., 2025/4657 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188739900)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:... , K:... sayılı kararda; dava konusu işlemlerin ... İdare Mahkemesinin ... tarih ve E:... , K:... sayılı kararı ile iptal edilmesi karşısında bu yönüyle davanın esası hakkında karar verilmesi olanağı bulunmadığı gerekçesiyle konusu kalmayan davanın esası hakkında karar verilmesine yer olmadığına karar verilmiştir.
@@ -144,6 +150,8 @@ Bakılan davada, davacıların mülkiyetinde bulunan taşınmazların rezerv yap
 Konusu kalmayan dava hakkında karar verilmesine yer olmadığı yolunda verilen Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile anılan kararının kaldırılarak yukarıda özetlenen gerekçeyle davanın ehliyet yönünden reddi yolundaki temyize konu ... Bölge İdare Mahkemesi... İdari Dava Dairesinin ... tarih ve E:... , K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 8. D. 2020/5575 E., 2025/4454 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1166490300)
 
 …
 
@@ -169,6 +177,8 @@ ve inşaat alanı bağlamında dava konusu plana, Mesire Yerleri Uygulama Tebli�
 
 ## Danıştay 6. D. 2024/5253 E., 2025/4078 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188070600)
+
 …
 
 ... İdare Mahkemesinin ... tarihli, E:..., K:... sayılı kararında; yerinde yaptırılan keşif ve bilirkişi incelemesi sonucu düzenlenen rapor ile dosyadaki bilgi ve belgelerin birlikte değerlendirilmesinden, davacıya ait Afyonkarahisar ili ...
@@ -184,6 +194,8 @@ Sonuç olarak; dava konusu imar planı revizyonunun, özel statüye tabi alanda,
 Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile anılan kararının kaldırılarak yukarıda özetlenen gerekçeyle davanın reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2022/9380 E., 2025/3382 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183706800)
 
 …
 

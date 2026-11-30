@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2020/9654 E., 2023/178 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/928587200)
+
 Davacıların maliki olduğu Karaman İli, Kırbağı İlçesi, … ada, … parsel sayılı taşınmazın üzerindeki yapılar için kullanma izni verilmesi istemiyle yapılan başvurunun reddine ilişkin Karaman Belediye Başkanlığı İmar ve Şehircilik Müdürlüğünün … tarih ve … sayılı işleminin iptali istenilmektedir.
 
 …
@@ -38,6 +40,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin ... İda
 
 ## Danıştay 6. D. 2021/10305 E., 2023/159 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/895183300)
+
 Usule ilişkin olarak; davanın süre aşımı nedeniyle reddine karar verilmesi gerektiği, esas ilişkin olarak ise; dava konusu çevre düzeni planının şehircilik ilkelerine, planlama esaslarına ve kamu yararına uygun olduğu belirtilerek davanın reddi gerektiği savunulmaktadır.
 
 …
@@ -47,6 +51,8 @@ Anılan maddelerin birlikte değerlendirilmesinden, imar planlarına karşı, 25
 İmar mevzuatı uyarınca, kapsadığı bölgedeki yapılaşma biçimi ile koşullarını ve arazinin fiziksel kullanımını belirleyen imar planları olduğuna göre, planda getirilen yapılaşma koşullarının esas alınması suretiyle taşınmazın imar planındaki durumunu gösteren imar durumu belgesinin düzenlenmesi ve imar planına uygun olarak düzenlenmiş olan imar durum belgesi esas alınarak da yapı ruhsatının verilmesi gerekmektedir. Bu ifadede imar planından kastedilenin 1/1000 ölçekli uygulama imar planı olduğu göz önünde bulundurulduğunda, yapı ruhsatının ancak alana ilişkin hazırlanan 1/1000 ölçekli uygulama imar planına göre hazırlanan imar durum belgesine göre düzenlenebileceği açıktır.
 
 ## Danıştay İdare Dava Daireleri Kurulu 2023/7 E., 2023/8 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/999224100)
 
 …
 
@@ -63,6 +69,8 @@ Korunması gerekli taşınır ve taşınmaz kültür varlıkları ile ilgili iş
 Açıklanan nedenlerle kurallar Anayasa’nın 56. ve 63. maddelerine aykırıdır. İptalleri gerekir." gerekçesiyle, 3194 sayılı İmar Kanunu’nun geçici 16. maddesinin dördüncü fıkrasına eklenen “…ve 2960 sayılı Kanun…” ibaresinin iptaline karar verilmiştir.
 
 ## Danıştay 6. D. 2019/940 E., 2022/12182 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/890592400)
 
 Davacı tarafından, komşu parsel olan İstanbul ili, Bağcılar İlçesi, …Mahallesi, …ada, … parsel sayılı taşınmaz üzerinde yer alan yapının, 3194 sayılı İmar Kanununa ve projesine uygun olup olmadığının tespit edilerek uygun olmaması durumunda yapı ruhsatının iptal edilmesi istemiyle 21.01.2014 tarihinde davalı idareye yapılan başvurunun zımnen reddine ilişkin işlemin iptali istenilmiştir.
 
@@ -84,6 +92,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin temyize konu … İda
 
 ## Danıştay 6. D. 2019/18946 E., 2022/10453 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/871195500)
+
 İzmir İli, Torbalı İlçesi, … Mahallesi, … ada, … parsel sayılı taşınmaza ilköğretim okulu binası yapılması amacıyla düzenlenen … tarihli, … sayılı yapı ruhsatının iptali istemiyle açılmıştır.
 
 …
@@ -99,6 +109,8 @@ Bu durumda, tesis edildiği tarihte taşınmazın bulunduğu alanda yürürlükt
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin …
 
 ## Danıştay 6. D. 2019/18566 E., 2022/9926 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/861344500)
 
 …
 
@@ -118,6 +130,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin …
 
 ## Danıştay 6. D. 2018/8848 E., 2022/8947 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859134700)
+
 Davalı belediyece sebepsiz ve amaçsız olarak kentsel dönüşüm kararı alınarak başkalarına rant sağlamak için kentsel dönüşüm alanı ilan edildiği, mahallenin gecekondu mahallesi olmadığı, kentsel dönüşüm ilanından sonra 6.5 yıl geçmesine rağmen yıkımların tamamlanmadığı, taşınmazın bulunduğu mahallenin yaşanabilir bir durumda olmadığı, ıssız bir hale geldiği, davalı belediyenin gayrimenkul sahiplerine kentsel dönüşüm ve gelişim alanında haklarını vermek için teklifte bulunmadığı, 10 km uzaktaki toplu konutlardan yer verildiği, kentsel dönüşüm kararının sebep ve amaç yönünden 5393 sayılı Kanunun 73. maddesine aykırı olduğu, davacıların taşınmazı ve diğer taşınmazlarda depreme dayanıklılık konusunda inceleme yapılmadığı, mülkiyet hakkının ve sağlıklı bir çevrede yaşama hakkının ihlal edildiği ileri sürülerek dava konusu işlemin iptali istenilmektedir.
 
 …
@@ -127,6 +141,8 @@ Davalı belediyece sebepsiz ve amaçsız olarak kentsel dönüşüm kararı alı
 \- Dönüşüm alanında uygulanacak planların hazırlanmamış olması nedeni ile planlama süreci tamamlandıktan sonra gerçekleşecek durumun mevcut durum ve imar planlarında ayrılan kullanımlar ve çevredeki imar durumu ile uyumu konusunda bir değerlendirme yapılmasının mümkün olmadığı, bu nedenle de belirlenen kullanımın şehircilik ilkelerine, planlama esaslarına ve kamu yararına uygunluğunun değerlendirilemeyeceği, …
 
 ## Danıştay 6. D. 2021/7355 E., 2022/7583 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/848822600)
 
 Davacıya ait Mersin İli, Yenişehir İlçesi, … Mahallesi, … ada, … parsel sayılı taşınmazda bulunan bağımsız bölümün deniz cephesinde yer alan Mersin Yat Limanında yapılan ilave inşaat ve tadilatlar için Mersin Valiliğince verilen … tarihli, … sayılı yapı ruhsatları ve dayanağı olan Çevre ve Şehircilik Bakanlığının … tarihli, … sayılı işlemiyle onaylanan 1/1000 Ölçekli Mersin - Yenişehir Kıyı Dolgu Alanı Uygulama İmar Planı Notu Değişikliğinin iptali istenilmiştir.
 
@@ -152,6 +168,8 @@ Temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve
 
 ## Danıştay 6. D. 2019/652 E., 2022/6970 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/831209600)
+
 Danıştay Altıncı Dairesinin 12/09/2018 tarih ve E:2014/4041, K:2018/6679 sayılı kararının 2577 sayılı İdari Yargılama Usulü Kanununun Geçici 8. maddesi uyarınca uygulanmasına devam edilen anılan Kanunun 54. maddesi uyarınca düzeltilmesi istenilmektedir.
 
 …
@@ -165,6 +183,8 @@ Yukarıda yer verilen Kanun hükümlerinden ruhsatı düzenleme yetkisinin beled
 Açıklanan nedenlerle, … İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararın BOZULMASINA …
 
 ## Danıştay 6. D. 2020/7759 E., 2022/6418 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/812074400)
 
 Hatay ili, Belen ilçesi, … Mevki, … sayılı parselin üzerinde bulunan yapı için düzenlenen … tarih ve … sayılı yapı ruhsatı ile dayanağı … tarih ve … sayılı belediye meclisi kararıyla onaylanan 1/1000 ölçekli uygulama imar planı ile 1/5000 ölçekli nazım imar planının iptali istenilmiştir.
 
@@ -190,6 +210,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2020/2842 E., 2022/5729 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/787436900)
+
 Burdur ili, Bucak ilçesi, … Devlet Hastanesi inşaatı için davalı idarece düzenlenen … tarihli, … sayılı yapı ruhsatı ile bu ruhsatın dayanağı olan 1/1000 ölçekli uygulama imar planı değişikliği ve 1/5000 ölçekli nazım imar planı değişikliğinin onaylanmasına ilişkin 01.06.2010 tarihli, 87 sayılı Bucak Belediye Meclisi kararının iptali istenilmiştir.
 
 …
@@ -212,6 +234,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize 
 
 ## Danıştay 6. D. 2018/3362 E., 2022/5062 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/789394300)
+
 Danıştay Altıncı Dairesinin 23/05/2016 tarih ve E:2015/682, K:2016/3060 sayılı bozma kararına uyularak verilen … İdare Mahkemesinin … tarih ve E:… , K:… sayılı kararına karşı yapılan istinaf başvurusunun reddine dair … Bölge İdare Mahkemesi … İdari Dava Dairesince verilen 12/02/2018 tarih ve E:… , K:… sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
 
 …
@@ -225,6 +249,8 @@ Danıştay Altıncı Dairesinin 23/05/2016 tarih ve E:2015/682, K:2016/3060 say�
 Açıklanan nedenlerle, … Bölge İdare Mahkemesi … İdari Dava Dairesince verilen … tarih ve E:… , K:… sayılı kararın KALDIRILMASINA …
 
 ## Danıştay 6. D. 2018/3234 E., 2022/1900 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/762684600)
 
 Antalya ili, … ilçesi, …. derece doğal sit alanı içerisinde bulunan … ada, … sayılı parsele ait … tarih ve … sayılı yapı ruhsatı ve bu yapı ruhsatına ilişkin mimari projenin onaylanmasına dair … Tabiat Varlıklarını Koruma Bölge Komisyonunun … tarih ve … sayılı kararı ile bu ruhsatın dayanağı olan taşınmazın "resmi kurum alanından" "kısmen günübirlik tesis alanı, kısmen rekreaktif alana" dönüştürülmesine ilişkin Çevre ve Şehircilik Bakanlığının … tarih ve … sayılı oluru ile onaylanan 1/5000 ölçekli koruma amaçlı nazım imar planı ile 1/1000 ölçekli koruma amaçlı uygulama imar planı değişikliğinin iptali istenilmiştir.
 
@@ -250,6 +276,8 @@ Davalı … Belediye Başkanlığı tarafından savunma verilmemiştir.
 Anılan kararın 1/5000 ölçekli koruma amaçlı nazım imar planı ile 1/1000 ölçekli koruma amaçlı uygulama imar planı değişikliğine ilişkin kısmının yukarıda belirtilen gerekçe ile ONANMASINA …
 
 ## Danıştay 6. D. 2018/2710 E., 2022/161 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/750524100)
 
 …
 

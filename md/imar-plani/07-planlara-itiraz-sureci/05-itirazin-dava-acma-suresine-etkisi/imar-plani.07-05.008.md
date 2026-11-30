@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2020/3599 E., 2021/12078 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/716970500)
+
 Temyize konu … İdare Mahkemesince verilen … tarihli, E:… , K:… sayılı kararda; idare mahkemesince yerinde yaptırılan keşif ve bilirkişi incelemesi sonucu düzenlenen rapor ile dosyadaki bilgi ve belgeleri birlikte değerlendirilmesinden, dava konusu 1/1000 ölçekli uygulama imar planı değişikliğinden önce yürürlükte bulunan imar planında bulunup da uzunca bir süre parselasyon olmadan sokak olarak fiilen kullanıldığı anlaşılan, 10 metre en kesitli iki adet yaya yolunun 6 metreye düşürülmesinde zaruret bulunmadığı, yolların kentsel açıklık olarak, yapılı kentsel çevre içerisinde güneşlenme, rüzgar ve hava sirkülasyonunu sağlayan etmenlerden olması nedeniyle dava konusu plan değişikliğinin sürdürülebilir, yaşanılabilir, sağlıklı bir kentsel çevre oluşturmak gayesine uygun olmadığı, … tarihli, … sayılı belediye meclisi kararı ile kabul edilen uygulama imar planı değişikliğinde hukuka, şehircilik ilkeleri ve planlama esaslarına uyarlık bulunmadığı sonucuna varılmıştır.
 
 …
@@ -41,6 +43,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2018/6345 E., 2021/11526 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/717275300)
+
 İdare Mahkemesince, dava dosyasında bulunan bilgi ve belgeler ile bilirkişi raporunun birlikte değerlendirilmesinden, 1/5000 ölçekli nazım imar planının dava konusu taşınmaza ilişkin kısmının üst ölçekli plan olan 1/100.000 ölçekli İstanbul Çevre Düzeni Planına aykırı olduğu, alanda geliştirilen yapılaşma koşullarının, alanın bütünlüğü ve kentsel yerleşmenin mevcut ve gelecekteki durumuna nasıl etkileri olacağının ayrıntılı olarak irdeleneceği, seçeneklerin ortaya konacağı ve her seçeneğin alan bütünü içindeki olası sonuçlarının tartışılacağı bir plan revizyonu sürecinin işletilmesi gerekmeksine karşın bu sürecin dava konusu plan değişikliği sürecinde gerçekleşmediği sonucuna varılmıştır.
 
 …
@@ -50,6 +54,8 @@ Bu durumda dava konusu imar planlarına yapılan itiraz son askı tarihini izley
 Açıklanan nedenlerle, … İdare Mahkemesince verilen … tarihli, E:…, K:… sayılı kararın BOZULMASINA …
 
 ## Danıştay 6. D. 2019/11940 E., 2021/10930 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/717349100)
 
 …
 
@@ -73,6 +79,8 @@ Davanın yukarıda özetlenen gerekçeyle süre aşımı nedeniyle reddine iliş
 
 ## Danıştay 6. D. 2019/75 E., 2021/10904 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/717989800)
+
 …
 
 …İdare Mahkemesince verilen …tarih ve E:…, K:…sayılı kararda; 30/10/2017-30/11/2017 tarihleri arasında askıya çıkarılarak ilan edilen dava konusu imar planına yapılan itirazın son ilan tarihi olan 30/11/2017 tarihinden itibaren altmış gün içerisinde cevap verilmeyerek reddi söz konusu olduğundan bu tarihi izleyen 60 günlük yasal dava açma süresi içinde açılması gerekirken bu süre geçirildikten sonra yeni bir dava açma süresi başlatmayan itirazın reddine ilişkin Kocaeli Büyükşehir Belediye Meclisinin …tarih ve …sayılı kararının tebliği üzerine 06/07/2018 tarihinde açılan davanın imar planına dair kısmının süre aşımı nedeniyle, imar izni verilmesine karar verilmesi istemine ilişkin kısmının ise idari yargı merciilerinin idari işlem niteliğinde karar veremeyecekleri nedeniyle esasının incelenemeyeceği sonucuna varıldığı gerekçesiyle reddine karar verilmiştir.
@@ -95,6 +103,8 @@ Davanın yukarıda özetlenen gerekçeyle kısmen süre aşımı nedeniyle reddi
 
 ## Danıştay 6. D. 2019/17975 E., 2021/10803 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/717621000)
+
 …
 
 … İdare Mahkemesince verilen … tarih ve E:… , K:… sayılı kararda; dava konusu 15.02.2013 onay tarihli … ve … Mahalleleri 1/5000 ölçekli Nazım İmar Planının 03.07.2013-01.08.2013 tarihleri arasında askıya çıkarılarak ilan edildiği, Büyükçekmece Belediye Meclisince 16/12/2016 tarihinde kabul edilen …
@@ -113,6 +123,8 @@ Büyükçekmece Belediye Meclisinin … tarih ve … sayılı kararı ile kabul 
 Davanın yukarıda özetlenen gerekçeyle süre aşımı nedeniyle reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi … İdari Dava Dairesinin … tarih ve E:… , K:… sayılı kararının yukarıda yer verilen gerekçeyle ONANMASINA …
 
 ## Danıştay 6. D. 2019/14334 E., 2021/10795 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/705745600)
 
 …
 
@@ -133,6 +145,8 @@ Davanın yukarıda özetlenen gerekçeyle süre aşımı nedeniyle reddine iliş
 
 ## Danıştay 6. D. 2020/10933 E., 2021/4062 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/668853200)
+
 …
 
 ... İdare Mahkemesince; dosyadaki bilgi ve belgeler ile bilirkişi raporu birlikte değerlendirildiğinde, dava konusu parsele getirilen fonksiyonun üst ölçekli planlara, plan kararlarına, yoğunluk, ulaşım, çevresel etkiler, yapılaşma, sosyal donatı gibi unsurlara uygun olduğu görüldüğünden, dava konusu parsele ilişkin nazım imar planlarında hukuka ve mevzuata aykırılık bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
@@ -151,6 +165,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin ... İdare Mahkemesin
 
 ## Danıştay 6. D. 2019/17995 E., 2021/2913 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/669653400)
+
 Ankara ili, Çankaya ilçesi, … Mahallesi, … ada, … sayılı parseli kapsayan alanın, "raylı toplu taşıma istasyon alanı" kullanımından "ticari rekreasyon alanı" kullanımına dönüştürülmesine ilişkin Çankaya Belediye Meclisinin … tarih ve … sayılı kararı ile kabul edilip Ankara Büyükşehir Belediye Meclisinin … tarih ve … sayılı kararı ile onaylanan 1/1000 ölçekli uygulama imar planının iptali istemiyle açılan davanın süre aşımı nedeniyle reddi yolundaki ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararına karşı yapılan istinaf başvurusunun reddine dair … Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen … tarih ve E:…, K:… sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
 
 …
@@ -160,6 +176,8 @@ Dava konusu imar planının 28.03.2018 tarihinden itibaren bir ay süreyle ilan 
 … Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen … tarih ve E:…, K:… sayılı karar ve dayandığı gerekçe hukuk ve usule uygun olup bozulmasını gerektirecek bir sebep bulunmadığından, anılan kararın ONANMASINA …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2020/3042 E., 2021/2893 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/726274900)
 
 Davacı tarafından, Danıştay Altıncı Dairesi nezdinde açılan diğer davalar kapsamında, dava konusu taşınmazları da kapsayan, Çevre ve Şehircilik Bakanlığı tarafından 08/10/2015 tarihinde onaylanan 1/100.000 ölçekli Trakya Alt Bölgesi Ergene Havzası Revizyon Çevre Düzeni Planı değişikliği ile 1/25.000 ölçekli Tekirdağ İl Çevre Düzeni Planı değişikliğinin iptaline karar verildiğinden, dava konusu taşınmazlar yönünden de anılan planların iptali gerektiği, bu kararlarda söz konusu planların sürdürülebilirlik ilkesi, planlama esasları ve kamu yararı ile hukuka uygun olmadıklarının tespit edildiği, bu nedenle Daire kararının bozulması gerektiği ileri sürülmektedir.
 
@@ -179,9 +197,13 @@ Davanın reddine ilişkin Danıştay Altıncı Dairesinin temyize konu 12/05/202
 
 ## Danıştay 6. D. 2021/207 E., 2021/2830 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/676895800)
+
 Bu durumda, ivedi yargılama usulüne tabi olan dava konusu imar planı değişikliklerine askı süresi içerisinde yapılan itiraz dava açma süresini uzatmayacağından, söz konusu planların askı süresinin son günü olan 08/10/2020 tarihinden itibaren işletilecek 30 günlük dava açma süresinin son günü hafta sonuna denk geldiğinden en son 09/11/2020 tarihinde dava açılması gerekirken 08/12/2020 tarihinde açılan davada süre aşımı bulunmaktadır.
 
 ## Danıştay İdare Dava Daireleri Kurulu 2021/2986 E., 2021/2595 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/722596600)
 
 …
 
@@ -205,6 +227,8 @@ Bu durumda, imar planına askıda yapılan itiraza askı süresinin son günün�
 
 ## Danıştay İdare Dava Daireleri Kurulu 2021/3080 E., 2021/2542 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/738696900)
+
 Davacı tarafından, davanın ivedi yargılama usulü kapsamında görülemeyeceği, ilan-askı sürecinde idarelerince yapılan itirazların zımnen reddi üzerine açılan davanın süresinde olduğu, işin esasının incelenmesi gerektiği ileri sürülmektedir.
 
 …
@@ -221,6 +245,8 @@ Davanın yukarıda özetlenen gerekçeyle süre aşımı nedeniyle reddine iliş
 
 ## Danıştay İdare Dava Daireleri Kurulu 2021/2949 E., 2021/2541 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/739115200)
+
 Yukarıda yer verilen açıklamalar doğrultusunda, 1/5000 ölçekli nazım imar planına yönelik askı tarihinin son günü olan 09/12/2020 tarihini, 1/1000 ölçekli uygulama imar planına yönelik olarak ise askı süresinin son günü olan 11/12/2020 tarihini izleyen altmış günlük dava açma süreleri içerisinde açılması gerekirken, yeni bir dava açma süresi başlatmayan itirazın reddi yolunda tesis edilen ve 10/04/2021 tarih ve 31450 sayılı Resmi Gazete'de yayımlanan işlem üzerine 15/04/2021 tarihinde açılan davanın süre aşımı nedeniyle incelenme olanağının bulunmadığı, …
 
 …
@@ -229,6 +255,8 @@ Davanın yukarıda özetlenen gerekçeyle süre aşımı nedeniyle reddine iliş
 
 ## Danıştay İdare Dava Daireleri Kurulu 2021/815 E., 2021/968 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/700135500)
+
 Davacı tarafından, dava konusu imar planlarının ilan askı tutanaklarında dava açma sürelerine ilişkin herhangi bir bilgiye yer verilmediği, imar planlarına yapılacak itirazları düzenleyen 3194 sayılı Kanun'un 8. maddesinin uygulanması gerektiği, 2577 sayılı Kanun'un 20/A maddesinde belirtilen uyuşmazlıklarda aynı Kanun'un 11. maddesinin uygulanmamasının hukuka aykırı olduğu, temyize konu Daire kararının bozulması gerektiği ileri sürülmektedir.
 
 …
@@ -236,6 +264,8 @@ Davacı tarafından, dava konusu imar planlarının ilan askı tutanaklarında d
 Bu durumda, dava konusu çevre düzeni planı ve imar planı değişikliklerine davacı tarafından 28/09/2020 tarihinde yapılan itirazın, son askı tarihi olan 11/10/2020 tarihinden itibaren başlayacak 60 günlük cevap verme süresi içerisinde cevap verilmemek suretiyle zımnen reddi üzerine, zımnen ret tarihini takip eden 60 günlük dava açma süresi içerisinde 15/12/2020 tarihinde açılan davada süre aşımı bulunmadığından, uyuşmazlığın esasının incelenerek bir karar verilmesi için Daire kararının bozulması gerektiği oyuyla, karara katılmıyorum.
 
 ## Danıştay İdare Dava Daireleri Kurulu 2020/1848 E., 2021/802 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/695191200)
 
 …
 
@@ -251,6 +281,8 @@ Davanın yukarıda özetlenen gerekçeyle iptaline ilişkin … İdare Mahkemesi
 
 ## Danıştay 6. D. 2018/1693 E., 2021/325 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/660499300)
+
 …
 
 ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararına karşı yapılan istinaf başvurusunun reddine dair … Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen … tarih ve E:…, K:… sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
@@ -265,6 +297,8 @@ Açıklanan nedenlerle, … Bölge İdare Mahkemesi … İdari Dava Dairesince v
 
 ## Danıştay 6. D. 2019/112 E., 2020/13786 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/632927400)
+
 …
 
 … İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararda; mahallinde yaptırılan keşif ve bilirkişi incelemesi sonucunda düzenlenen bilirkişi raporu ile dosyada yer alan bilgi ve belgelerin birlikte değerlendirilmesinden, dava konusu 1/5000 ölçekli nazım imar planı değişikliğinin üst 1/25.000 ölçekli nazım imar planı ana kararlarına uygun olmasına rağmen, yaratılan ek nüfusun ihtiyacı olan sosyal donatı alanlarının (sağlık, eğitim ve dini tesis alanlarının) ayrılmaması nedeniyle imar mevzuatına, şehircilik ilkelerine ve planlama esaslarına aykırı olduğu sonucuna varılmıştır.
@@ -278,6 +312,8 @@ Yukarıdaki bölümde yer verilen yasal düzenlemeler uyarınca, imar planların
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi … İdari Dava Dairesinin … tarih ve E:…
 
 ## Danıştay 6. D. 2019/21606 E., 2020/12488 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/637089100)
 
 Tekirdağ ili, Ergene ilçesi, … Mahallesi, … Mevkii, … sayılı parselin maliki olan davacı tarafından, Ergene Belediye Meclisinin … tarih ve … sayılı kararı ile kabul edilen ve Tekirdağ Büyükşehir Belediye Meclisinin … tarih ve … sayılı kararı ile onaylanan 1/1.000 ölçekli … Konut Dışı Kentsel Çalışma Alanı (3. Etap) Revizyon Uygulama İmar Planının kendi parseline ilişkin kısmı ile imar planına karşı yapılan itirazın reddine dair Ergene Belediye Meclisinin … tarih ve … sayılı kararının iptali istenilmiştir.
 
@@ -300,6 +336,8 @@ Bu hale göre, dava konusu uygulama imar planına yapılan itirazların bir kıs
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun davanın süre aşımı nedeniyle reddi yolundaki temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2016/6638 E., 2020/9201 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/632355300)
 
 Kocaeli ili, İzmit ilçesi, … Köyü, … mevkii … parsel sayılı taşınmazı kapsayan alanda İzmit Belediye Meclisinin … tarih ve … sayılı kararı kabul edilerek Kocaeli Büyükşehir Belediye Meclisinin … tarih ve … sayılı kararı ile onaylanan 1/1000 ölçekli uygulama imar planının ve daha sonra anılan imar planında revizyon yapılmasına dair İzmit Belediye Meclisinin … tarih ve … sayılı kararının onaylanmasına ilişkin Kocaeli Büyükşehir Belediye Meclisinin … tarih ve … sayılı kararının iptali istenilmiştir.
 
@@ -325,6 +363,8 @@ Davanın yukarıda özetlenen gerekçeyle reddi yolundaki ... İdare Mahkemesini
 
 ## Danıştay 6. D. 2016/6269 E., 2020/9189 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/632840300)
+
 Temyize konu kararda; dosyanın ve yerinde yaptırılan keşif ve bilirkişi incelemesi neticesinde düzenlenen raporun birlikte değerlendirilmesinden, parselasyon işleminin temel amacının alandaki 50 metre ve üzeri genişliğindeki erişme kontrollü yolun (Van Çevre Yolunun) kamuya kazandırılması olduğu, ancak bu yolun sadece uygulamanın yapıldığı bölgenin ihtiyaçlarına yönelik olarak önerilmeyip tüm kente hizmet edecek nitelikte bir yol olduğu, uygulama ile kesilen düzenleme ortaklık payının bu yol için kullanılmasının uygun olmadığı, daha önce yola terk yapılan parsellerde, ilk parselin ifrazından alınan terk oranının düzenleme ortaklık payı (DOP) hesabında dikkate alınmaması nedeniyle DOP ve kamu ortaklık payına (KOP) ilişkin hesaplamanın hatalı yapıldığı ve yapılan hatanın tüm taşınmazları olduğu gibi dava konusu parseli de etkilediği, uygulama alanında imar parsellerinin ortasından geçen içme suyu hattı nedeniyle imar planı koşullarına aykırı parseller oluşturulduğu, düzenleme sonrasında oluşan … ada, … sayılı imar parselinin tamamı davacıların kadastral taşınmazı sınırları içinde oluşturulabilecekken bir kısmının sınır dışında oluşturulması nedeniyle parselasyon işleminde dağıtım
 ilkelerine, dayanak imar planına ve hukuka uyarlık bulunmadığı, dava konusu edilen ilave ve revizyon imar planlarının, 1/100.000 ölçekli Muş-Bitlis-Van Çevre Düzeni planına uygun olduğu, davacılarının taşınmazının 1/5000 nazım ve 1/1000 ölçekli imar planlarında kentsel gelişme alanı kapsamında kısmen konut, kısmen yol, kısmen park alanında kaldığı, dava konusu parsel ve yakın çevresine ilişkin olarak öngörülen plan kararlarının şehircilik ilkelerine, planlama esaslarına ve kamu yararına uygun olduğu; öte yandan dava konusu edilen işlemlerin Çevre ve Şehircilik Bakanlığı tarafından tesis edildiği ve davalı belediyeler tarafından ilan edilmeleri dışında başkaca bir işlem yapılmadığı dikkate alındığında vekalet ücreti ve yargılama giderlerinin davalı Çevre ve Şehircilik Bakanlığı üzerinde bırakılması gerektiği sonucuna varılmıştır.
 
@@ -341,6 +381,8 @@ Bu itibarla, 2577 sayılı Kanunun 11. maddesi kapsamındaki askıda itiraz neti
 Davanın yukarıda özetlenen gerekçeyle imar planları yönünden reddine, parselasyon işlemi açısından iptaline ilişkin temyize konu ... İdare Mahkemesinin … tarih ve E:…
 
 ## Danıştay İdare Dava Daireleri Kurulu 2020/1376 E., 2020/1718 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/633280100)
 
 Bu durumda, ivedi yargılama usulüne tabi olan dava konusu imar planlarına askı süresi içerisinde yapılan itiraz dava açma süresini uzatmayacağından, söz konusu imar planlarının en son askı tarihi olan 14/06/2019 tarihinden itibaren işletilecek 30 günlük dava açma süresinin son günü hafta sonuna denk geldiğinden en son 15/07/2019 tarihinde açılması gerektiği halde, 30/07/2019 tarihinde açılan davada süre aşımı bulunduğu gerekçesiyle davanın süre aşımı yönünden reddine karar verilmiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2021/9749 E., 2022/9884 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/872826200)
+
 Davacı tarafından, 1/100.000 ölçekli çevre düzeni planının ölçeği itibariyle genel kararların üretildiği leke plan niteliğinde olduğu, taşınmazlarının çevre düzeni planında "Doğal ve Ekolojik Yapısı Korunacak Alanlar" lejantında bırakılmasını gerektirecek hiçbir topoğrafik ve jeolojik özelliğinin bulunmadığı, plan yapılırken yeterli inceleme ve araştırmaların yapılmadığı, dolayısıyla plan değişikliği yapılması istemiyle yapılan başvurunun reddine dair işlemde hukuka uyarlık bulunmadığı sürülmektedir.
 
 …
@@ -38,6 +40,8 @@ Dava konusu Çevre Düzeni Planıyla parsel bazında kararlar üretilmeyip, Dan�
 
 ## Danıştay 6. D. 2019/12049 E., 2022/8905 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/886273900)
+
 Atatürk Orman Çiftliği (AOÇ) 1. derece doğal ve tarihi sit alanları arasında kalan ve TSK Ormanı ile çevrili olan taşınmazların, parsel bütünlüğü açısından ağaçlandırılacak alan olarak devam ettirilmesinin daha uygun bir planlama yaklaşımı olacağı, dava konusu 1/100.000 ölçekli çevre düzeni planı değişikliğinde öngörülen birinci derece yolun, planlama alanını bölmek dışında bir işlevi ve gerekliliği olmadığı, alana yapılaşma kararı getirilmesinin, mevcut durumda Eskişehir Yolunda ve bölgede yoğun olan trafik yükünü daha da olumsuz etkileyeceği, bölgedeki altyapı ve otopark ihtiyacı gözetilmeden planlama yapıldığı, taşınmazların yakın çevresi ile ilişkisi incelenmeden, yüksek yoğunlukla yapılaşma öngörüldüğü, bu durumun çevresindeki AOÇ alanları ve orman alanları üzerinde yapılaşma baskısı yapacağı ve doğal yapısını bozucu etkiler yaratacağı, çevredeki konut alanlarının yüksekliklerinin 2 kat olduğu, dava konusu taşınmazlara getirilen 10 kat yüksekliğin çevre yapılarla uyumsuz olduğu, plan değişikliğinin bilimsel, teknik, nesnel gerekçelere dayanmadığı, 2007 yılında onaylanan 1/25.000 ölçekli 2023 Başkent Ankara Nazım İmar Planında kurgulanan bütün-parça ilişkisini bozduğu, kamu
 yararı amacı taşımadığı ileri sürülmektedir.
 
@@ -52,6 +56,8 @@ Dava konusu 1/100.000 ölçekli çevre düzeni planı değişikliğinin oyçoklu
 …
 
 ## Danıştay 6. D. 2020/10589 E., 2022/7175 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/830709300)
 
 Plan uygulama hükümlerinin V.21. maddesinde yapılan değişiklikle nehir, akarsu, çay vb. su kaynaklarının yataklarından itibaren getirilmiş olan 100 metrelik alanda sanayi vb. kirletici yapılaşma yasağının fiilen ortadan kaldırıldığı, yapılan değişiklikle bu mesafenin, Bartın Irmağı ve Yenice Çayı için 15 metreye, Bartın Çayı, Soğanlı Çayı, Devrek Çayı, Kozcağız Çayı, Araç Çayı, Arıt Çayı ve Gökırmak Çayı için 10 metreye, diğer dereler için ise 7 metreye indirildiği; böylesi bir değişikliğin planda var olan koruma ilkelerine açıkça aykırı olmasının yanı sıra, ülkemizin ender doğal güzelliklerinden biri olan bölgede doğal alanların tahribatını arttıracak nitelik taşıdığı ileri sürülmüştür.
 
@@ -70,6 +76,8 @@ Sonuç itibariyle dava, kısmen ret, kısmen karar verilmesine yer olmadığı, 
 
 ## Danıştay 8. D. 2019/5886 E., 2022/6466 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/987225700)
+
 Davaya konu olan taşınmazların mera vasıflı olup, kendi köylerinin ihtiyacı olduğu, alternatif iskan alanlarının temin edilebileceği, meralarının başka bir köy halkına tahsisinin nizalara sebep olabileceği öne sürülmektedir.
 
 …
@@ -77,6 +85,8 @@ Davaya konu olan taşınmazların mera vasıflı olup, kendi köylerinin ihtiyac
 Her ne kadar; davacılar tarafından, taşınmazların mera vasıflı olup, kendi köylerinin ihtiyacı olduğu, alternatif iskan alanlarının temin edilebileceği, meralarının başka bir köy halkına tahsisinin nizalara sebep olabileceği, Bozkır Barajı Yapımından Etkilenen Ailelerin Belirlenecek Yeni Yerleşim Alanlarına Nakilleri, Hak Sahiplikleri ve Borçlandırılmalarına İlişkin Usul ve Esaslarının belirlenmesine ilişkin Bakanlar Kurulu Kararı ile düzenlemesinin hukuku ve kamu yararına aykırı olduğu iddia edilmekte ise de; İskan Kanunu hükümleri uyarınca; taşınmazları kamu hizmetinin ifası sebebiyle kamulaştırmaların, tarımsal iskanının mümkün olduğu; iskana konu taşınmazların yeri ve büyüklüğüne Çevre Bakanlığı'nın, hazırlayacağı projeye uygun olarak karar vereceği, hak sahiplerinin de mahalli iskan komisyonunca tespit edileceği açık olup; uygulama imar planı kapsamında ihtiyaç duyulan mera vasıflı taşınmazın iskan amacıyla kullanılabileceği anlaşılmaktadır.
 
 ## Danıştay 6. D. 2018/3527 E., 2022/6422 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/812073700)
 
 …
 
@@ -96,6 +106,8 @@ Davanın yukarıda özetlenen gerekçeyle kısmen reddine, kısmen iptaline ili�
 
 ## Danıştay 6. D. 2019/19242 E., 2022/6150 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/824234100)
+
 Dava konusu 1/5000 ölçekli nazım ve 1/1000 ölçekli uygulama imar planının arazinin bulunduğu bölgenin amaç ve işlevine uygun olmadığı, diğer parsellere nazaran eşitliksiz bir durum yarattığı bu nedenle iptaline karar verilmesi gerektiği, davalı idare tarafından satışa çıkartılan ... ada ... parsel sayılı taşınmazın mevcut vasfıyla 3. kişilere satılması halinde kazanılmış hak iddiaları gündeme geleceği, farklı ve yeni mağduriyetler yaratılacağı, aynı zamanda satış sonunda bölgede konut amacıyla inşaat faaliyetlerinin başlamasının da bölgenin kültür ve turizm dokusuna telafisi güç ve intkansız zararlar yaratacak nitelikte olduğu, bu nedenlerle dava konusu işlemin iptali istenilmektedir.
 
 …
@@ -108,6 +120,8 @@ Dava konusu 1/5000 ölçekli nazım imar planı yönünden davanın oy çokluğu
 
 ## Danıştay 6. D. 2018/889 E., 2022/5450 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785536800)
+
 Uyuşmazlıkta, müteveffa davacı tarafından belde sakini sıfatıyla kamu yararına aykırı olduğu ileri sürülerek dava konusu edilen imar planlarının niteliği gereği çevre, tarihi ve kültürel değerlerin korunması açısından tüm belde sakinlerini ilgilendirdiği ve bu kapsamda ilgililerin bu işlemin iptalini isteyebileceği açık ise de, bakılan davanın parsel maliki sıfatıyla açılmaması nedeniyle davacının vefat etmesi üzerine terekeye devredilebilecek kişisel bir hak ihlali bulunmadığından, hemşeri sıfatıyla menfaat ihlali gereğince açılan davanın takip hakkının mirasçılara geçtiğinin kabulüne olanak bulunmamaktadır.
 
 …
@@ -115,6 +129,8 @@ Uyuşmazlıkta, müteveffa davacı tarafından belde sakini sıfatıyla kamu yar
 Açıklanan nedenlerle, ... İdare Mahkemesince verilen … tarihli, E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2019/13880 E., 2022/4811 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/792521700)
 
 …
 
@@ -134,6 +150,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2018/1566 E., 2022/4032 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/788023000)
+
 Sonrasında Tavşanlı Belediye Meclisinin … tarih ve … sayılı kararı ile kabul edilen 1/1000 ölçekli uygulama imar planı değişikliği ile tersane alanının bir kısmı otopark alanı olarak planlanmıştır. Davacı tarafından, yeşil alan olarak bedelsiz terk edilen taşınmazın otopark alanına dönüştürülmesinde kamu yararı bulunmadığı bu nedenle taşınmazın kendisine geri verilmesi istemiyle 02.03.2012 tarihinde yapılan başvuru Tavşanlı Belediye Başkanlığının 26.03.2012 tarihli işlemi ile reddedilmiştir.
 
 …
@@ -141,6 +159,8 @@ Sonrasında Tavşanlı Belediye Meclisinin … tarih ve … sayılı kararı ile
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptali yolundaki ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı temyize konu kararının ek gerekçe ile ONANMASINA …
 
 ## Danıştay 6. D. 2019/14335 E., 2022/3807 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/801133600)
 
 …
 
@@ -160,6 +180,8 @@ Nitekim davacı tarafından, güncel jeolojik etüt raporları hazırlanmadan da
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu… Bölge İdare Mahkemesi … İdari Dava Dairesinin … tarih ve E:…
 
 ## Danıştay 6. D. 2018/4250 E., 2022/3762 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/798991700)
 
 …
 
@@ -183,6 +205,8 @@ Davanın reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf ba�
 
 ## Danıştay 6. D. 2020/928 E., 2022/3739 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/772168800)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; osyadaki bilgi ve belegelerin incelenmesi sonucunda, tarımsal üretim amacı dışında kullanılamayacak nitelikte kuru mutlak tarım arazisi olduğu anlaşılan dava konusu parselin tarım dışı amaçla ve tarımsal bütünlüğü bozacak şekilde 3194 sayılı İmar Kanununun 8. maddesinin birinci fıkrasının (c) bendi ile 5403 sayılı Kanunun 13. maddesi hükümlerine aykırı olarak planlanmasına ilişkin 1/1.000 ölçekli uygulama imar planında hukuka uyarlık bulunmadığı, her ne kadar; davalı idareler tarafından, dava konusu parselin 1/25.000 ölçekli çevre düzeni planında gelişme ve konut alanları içinde kaldığı ve 26.10.1999 tarihinde Büyükyoncalı Belediyesi tarafından onaylanan 1/5.000 ölçekli nazım imar planı içinde olduğu, dolayısıyla 1999 yılından bu yana tarım dışı kullanım amacıyla planlandığından kurum görüşü alınmasının zorunlu olmadığı iddia edilmiş ise de;
@@ -203,6 +227,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2020/939 E., 2022/3738 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/772156200)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; dosyadaki bilgi ve belegelerin incelenmesi sonucunda, tarımsal üretim amacı dışında kullanılamayacak nitelikte özel ürün arazisi olduğu anlaşılan dava konusu parselin tarım dışı amaçla ve tarımsal bütünlüğü bozacak şekilde 3194 sayılı İmar Kanununun 8. maddesinin birinci fıkrasının (c) bendi ile 5403 sayılı Kanunun 13. maddesi hükümlerine aykırı olarak planlanmasına ilişkin 1/1.000 ölçekli uygulama imar planında hukuka uyarlık bulunmadığı, her ne kadar; davalı idareler tarafından, dava konusu parselin 1/25.000 ölçekli çevre düzeni planında gelişme ve konut alanları içinde kaldığı ve 26.10.1999 tarihinde Büyükyoncalı Belediyesi tarafından onaylanan 1/5.000 ölçekli nazım imar planı içinde olduğu, dolayısıyla 1999 yılından bu yana tarım dışı kullanım amacıyla planlandığından kurum görüşü alınmasının zorunlu olmadığı iddia edilmiş ise de;
@@ -221,6 +247,8 @@ Yukarıda anılan tespitler dosyadaki bilgi ve belgeler birlikte değerlendirild
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... İdari Dava Dairesinin ... tarihli …
 
 ## Danıştay 6. D. 2019/19461 E., 2022/3499 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/801441200)
 
 …
 

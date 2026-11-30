@@ -40,6 +40,8 @@ Dava konusu İstanbul İli, Kartal İlçesi, ... Mahallesi, ... ada, ... parsel 
 
 ## Danıştay İdare Dava Daireleri Kurulu 2025/30 E., 2025/434 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1151139300)
+
 …
 
 ... ili, ... ilçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmaza yönelik olarak Hazine ve Maliye Bakanlığı Özelleştirme İdaresi Başkanlığınca hazırlanan ve 10/03/2021 tarih ve 31419 sayılı Resmi Gazete'de yayımlanan 09/03/2021 tarih ve 3599 sayılı Cumhurbaşkanı Kararı ile onaylanan 1/100.000 ölçekli çevre düzeni planı değişikliği, 1/25.000 ölçekli nazım imar planı değişikliği, 1/5000 ölçekli nazım imar planı değişikliği ve 1/1000 ölçekli uygulama imar planı değişikliğinin iptali istenilmiştir.
@@ -58,6 +60,8 @@ Ayrıca davaya konu işlemlerden 1/5000 ve 1/1000 ölçekli nazım ve uygulama i
 Daire kararının redde ilişkin kısmının BOZULMASINA …
 
 ## Danıştay 6. D. 2023/3660 E., 2025/59 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1137459000)
 
 Adana ili, Çukurova ilçesi, ... ada, ... parsel sayılı taşınmazı kapsayan alanda Adana Büyükşehir Belediye Meclisi'nin ... tarih ve ... sayılı kararıyla onaylanan 1/5000 ölçekli nazım imar planının iptali istenilmiştir.
 
@@ -103,6 +107,8 @@ Dava konusu işlemin 1 numaralı plan notu bakımından iptali, diğer kısımla
 
 ## Danıştay 6. D. 2021/6894 E., 2024/7339 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152323200)
+
 Zonguldak ili, Çaycuma ilçesi, ... Beldesi, ... Mahallesi, ... parsel sayılı taşınmaza komşu ... parsel sayılı taşınmazın bulunduğu alanda hazırlandığı ileri sürülen parselasyon planları ve taşınmaz için düzenlenen ... tarih ve ... sayılı yapı ruhsatı ile bu işlemlerin dayanağı 1/1000 ölçekli uygulama ve 1/5000 ölçekli nazım imar planı revizyonlarının kabulüne ilişkin ... tarih ve ... sayılı belediye meclisi kararının iptali istenilmiştir.
 
 …
@@ -125,6 +131,8 @@ Bu karar, Danıştay Altıncı Dairesinin 21/05/2024 tarih ve E:2019/20157, K:20
 Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile anılan kararının kaldırılarak yukarıda özetlenen gerekçeyle davanın reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2024/6523 E., 2024/6266 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1115315600)
 
 Bilecik ili, Bozüyük ilçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmazın bulunduğu alanda Bozüyük Belediye Meclisinin ... tarihli, ... sayılı kararıyla onaylanan 1/5000 ölçekli revizyon nazım imar planı ve 1/1000 ölçekli revizyon uygulama imar planının iptali istenilmiştir.
 
@@ -151,6 +159,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2022/6770 E., 2024/5510 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127738700)
+
 Uyuşmazlık konusu taşınmaza ilişkin 13.11.2018 tarih ve 342 sayılı Cumhurbaşkanlığı kararı ile onaylanan 1/5000 ölçekli nazım imar planı ile 1/1000 ölçekli uygulama imar planının yargı kararıyla iptaline karar verildiği, söz konusu yargı kararının gerekleri yerine getirilmeyerek iptal edilen imar planlarının bir benzerinin yapıldığı, dava konusu imar planlarının, İzmir Büyükşehir Bütünü 1/25.000 ölçekli Çevre Düzeni Planının genel ilke ve stratejileri ile plan uygulama hükümlerine, üst ölçekli planlara, planların kademeli birlikteliği ilkesine aykırı olduğu, kurumlarınca verilen görüş dikkate alınmaksızın planlama bölgesi için uzun vadeli olarak öngörülen planlama stratejilerine aykırı bir işlem tesis edildiği, uyuşmazlık konusu parsel gibi gibi kent merkezinde kalan, kamuya ait, kentin olası gereksinimlerinin karşılanması için büyük önem arz eden bu alanların kamusal niteliklerini yitirmesi halinde yeniden kazanımı için yüksek kamulaştırma bedelleri ödenmesi gerekeceğinden bu tür alanların korunması gerektiği, dava konusu imar planlarının şehircilik ilkelerine, planlama esaslarına ve kamu yararına aykırı olduğu ileri sürülerek iptali istenilmiştir.
 
 …
@@ -160,6 +170,8 @@ Ayrıca, özelleştirme programına alınan taşınmazların bulunduğu alanda h
 Bu durumda, her ne kadar dava konusu imar planlarının 1/25.000 ölçekli çevre düzeni planına ait ''Plan Uygulama Hükümlerinin'' 6.13 sayılı maddesinde yer alan; “Her türlü sosyal, kültürel donatı alanı ve teknik altyapı mevzuatla belirlenmiş standartlara uygun olarak alt ölçekli planlarda belirlenecektir. Bu planda gösterilmiş olsun ya da olmasın alt ölçekli planlarda var olan sosyal kültürel donatı ve teknik altyapı alanlarını azaltıcı plan değişikliği yapılamaz...” hükmüne aykırı olduğu ileri sürülmüş ise de özelleştirme idaresine münhasır olarak kanun ile tanınan yetkinin plan hükmü ile sınırlandırılması mümkün olmadığından, söz konusu plan hükmünün görülmekte olan uyuşmazlıkta ihmal edilmesi gerekmektedir.
 
 ## Danıştay 6. D. 2022/6721 E., 2024/4728 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1115505800)
 
 Davacı tarafından, 2015 yılında onaylanan Balıkesir-Çanakkale Planlama Bölgesi 1/100.000 ölçekli çevre düzeni planına karşı dava açıldığı, Danıştay Altıncı Dairesince Kocaçeşme bölgesindeki tercihli kullanım alanı ve turizm tesis alanı ile Evreşe bölgesindeki gelişme alanı ile sanayi ve depolama alanına ilişkin iptal kararı verildiği, iptal kararı üzerine onaylanan plan değişikliğinde anlamlı bir değişiklik yapılmadığı, Kocaçeşme bölgesinde tarımsal potansiyelin araştırılmadığı, turizm dinamiğinin incelenmediği, Evreşe bölgesinde yalnızca 4 hektar tarım alanı ayrıldığı ve geri kalan alanda aynı plan kararlarının korunduğu, iptal gerekçelerinin tam olarak yerine getirilmediği ileri sürülmektedir.
 
@@ -174,6 +186,8 @@ iptaline kararı verilmiş ise de, dosyanın incelenmesinden, Evreşe Beldesi ye
 hususları davalı idarece gözetilerek, yargı kararı da uygulanmak suretiyle bölgenin dava konusu edilen işlem ile yeniden planlandığı, daha önceki çevre düzeni planında “kentsel gelişme alanı” belirlenen yaklaşık 4 ha'lık alanın “tarım alanı”, ... Bankası A.Ş. Tarafından 12/06/1990 ve 30/05/1997 tarihlerinde onaylanan imar planı sınırları içerisinde yer alan yaklaşık 175 hektarlık alanın “kentsel gelişme alanı”, yaklaşık 68 hektarlık alanın “kentsel meskun (yerleşik) alan” ve yaklaşık 47 hektarlık alanın ise ”sanayi ve depolama alanı” olarak ayrıldığı görülmüştür.
 
 ## Danıştay 6. D. 2020/7802 E., 2024/4372 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1093567900)
 
 Aydın ili, Söke ilçesi, ... Mahallesi, ... ada, ... sayılı parselin bulunduğu alanda Söke Belediye Meclisinin ... tarihli, ... sayılı kararı ile uygun görülen ve Aydın Büyükşehir Belediye Meclisinin ... tarihli, ... sayılı kararı ile onaylanan 1/1000 ölçekli uygulama imar planının iptali istenilmiştir.
 
@@ -190,6 +204,8 @@ Aydın ili, Söke ilçesi, ... Mahallesi, ... ada, ... sayılı parselin bulundu
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun gerekçeli olarak reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarihli ve E:...
 
 ## Danıştay 6. D. 2022/7834 E., 2024/3244 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1072535000)
 
 Mülkiyeti davalı yanında müdahil olan … Tarım Ürünleri Tohumculuk ve Motorlu Araçlar Gıda Taahhüt San. ve Tic. Ltd.
 

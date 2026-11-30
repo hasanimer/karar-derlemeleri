@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2020/2033 E., 2021/13720 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/758059500)
+
 …
 
 …
@@ -44,6 +46,8 @@ Dava hakkında yukarıda özetlenen gerekçeyle dava konusu işlemin iptaline il
 
 ## Danıştay 6. D. 2018/5428 E., 2021/12642 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/747354700)
+
 …
 
 ...
@@ -64,6 +68,8 @@ Mahkeme kararına yönelik olarak yapılan davalının istinaf başvurusunun red
 
 ## Danıştay 6. D. 2018/442 E., 2021/12339 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/769820000)
+
 Danıştay Altıncı Dairesince verilen 22/06/2017 tarihli, E:2015/7080, K:2017/5165 sayılı kararın, 2577 sayılı İdari Yargılama Usulü Kanununun 54. maddesi uyarınca düzeltilmesi istenilmektedir.
 
 …
@@ -77,6 +83,8 @@ Danıştay Altıncı Dairesince verilen 22/06/2017 tarihli, E:2015/7080, K:2017/
 2....İdare Mahkemesince verilen ...tarihli E:..., K:...sayılı kararın BOZULMASINA …
 
 ## Danıştay 6. D. 2016/3931 E., 2021/11914 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/730227200)
 
 Dava konusu İzmir-Manisa Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planının, aşağıda ayrıntısı yazılı itirazlar ile şehircilik ilkeleri, planlama esasları ve kamu yararına aykırı olduğundan iptali gerektiği iddia edilmektedir.
 
@@ -94,6 +102,8 @@ Bu konu bir yana, farklı arazi kullanımlarının nerelerde, nasıl, ne ölçü
 Diğer kısımlar yönünden DAVANIN REDDİNE …
 
 ## Danıştay 6. D. 2020/5228 E., 2021/11779 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/724818700)
 
 …
 
@@ -115,6 +125,8 @@ değişikliği: Koruma amaçlı imar planı ana kararlarını, sürekliliğini, 
 
 ## Danıştay 6. D. 2015/5099 E., 2021/11347 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/730318800)
+
 Davaya konu planın aşağıda her bir başlık ayrıntılı olarak yer verilen iddialar doğrultusunda şehircilik ilkelerine, planlama esaslarına ve kamu yararına aykırı olduğu ileri sürülmektedir.
 
 …
@@ -126,6 +138,8 @@ Davaya konu planın kararın içeriğinde ayrıntılı olarak yer verilen savunm
 \- 2014 yılında ilk defa onaylanan bir çevre düzeni planının güncel nüfus verilerini kullanmamasının kabul edilebilir bir yaklaşım olmadığı, bu yaklaşım biçiminin, davaya konu planda davalıyı yanlış, gereksinimden fazla/az gelişme alanı belirleme kararlarına itmesi bakımından sorunlu bir yaklaşım olduğu, bu tür bir yaklaşım biçiminin sadece yanlış alan büyüklüklerinin hesaplanmasını beraberinde getirmeyeceği, aynı zamanda örneğin gereksinimden fazla alanların yapılaşmaya açılması ile bölgedeki doğal varlıklar, kültürel ve tarihi alanlar ve tarım arazilerinin korunması açısından da bir tehdit oluşturacağı, alt ölçek planları yönlendirmesi beklenen üst ölçek çevre düzeni planlarının güncel verileri kullanarak plan kararlarını almasının kamu yararı adına en doğru kararların üretilmesi için bir zorunluluk olduğu, nitekim Mekansal Planlar Yönetmeliği’nin 19. Maddesi çevre düzeni planlarının hazırlanması sürecinde ilgili kurum ve kuruluşlardan (en güncel) demografik verilerin elde edilmesini şart koştuğu …
 
 ## Danıştay 6. D. 2019/20889 E., 2021/8443 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686039500)
 
 Danıştay Altıncı Dairesince verilen 18/04/2019 tarihli, E:2014/8078, K:2019/2947 sayılı kararın, 2577 sayılı İdari Yargılama Usulü Kanununun 54. maddesi uyarınca düzeltilmesi istenilmektedir.
 
@@ -143,6 +157,8 @@ Açıklanan nedenlerle, … İdare Mahkemesinin … tarih ve E:…, K:… sayıl
 
 ## Danıştay 6. D. 2018/8260 E., 2021/5852 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/677135500)
+
 İdare Mahkemesince, mülkiyet hakkını kullanabilmek için kısıtlılığının kaldırılması ya da taşınmazın kamulaştırılması talebinde bulunduğu anlaşılmakta ise de; esasen davacının uyuşmazlık konusu taşınmazı edindiği tarih itibarı ile taşınmaz için kısıtlılık durumunun mevcut olduğu, mülkiyet hakkının geçmişte belirli bir süre engellenmiş olma durumunun eski malikler açısından gerçekleşmiş olmasına karşın, 14/04/2014 tarihli satış işlemi sonucu mülkiyet sahibi olan davacı açısından kısıtlılık halinden kaynaklanan ve kısıtlılığın kaldırılmasını veya kamulaştırılmasını gerektirir mağduriyetinin henüz bulunmadığının açık olduğu bu nedenle dava konusu işlemde hukuka aykırılık bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
 Daire kararının özeti: Davacının temyiz başvurusu üzerine Danıştay Altıncı Dairesince, temyize konu karar hukuk ve usule aykırı bulunmuş ve ilgililerin herhangi bir süre kısıtlamasıyla karşı karşıya kalmaksızın her zaman 2577 sayılı İdari Yargılama Usulü Kanununun 10. maddesi kapsamında imar planı değişikliği yapılması istemiyle başvuruda bulunabileceği, bu istemlerinin idarelerce şehircilik ve planlama ilkeleri, kamu yararı, çevredeki nüfus, yoğunluk ve donatı dengesi yönünden irdelenmesi gerektiği, taşınmaza ayrıldığı amaç için ihtiyaç bulunmadığı sonucuna varıldığı takdirde imar planı değişikliği yapılmasının mümkün olduğu, İdare Mahkemesince, gerekirse yerinde keşif ve bilirkişi incelemesi yaptırılmak suretiyle uyuşmazlık konusu taşınmazın imar planında belediye hizmet alanı olarak ayrılmasının şehircilik ilkelerine, planlama esaslarına ve kamu yararına uygun olup olmadığı, taşınmazın imar planındaki kısıtlılığının kaldırılıp kaldırılamayacağı yönünden irdeleme yapıldıktan sonra karar verilmesi gerektiği gerekçesiyle kararın bozulmasına karar verilmiştir.
@@ -152,6 +168,8 @@ Daire kararının özeti: Davacının temyiz başvurusu üzerine Danıştay Alt�
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin, … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararının 2577 sayılı Kanunun 49. maddesi uyarınca BOZULMASINA …
 
 ## Danıştay 6. D. 2019/1655 E., 2021/5480 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/677162500)
 
 …
 
@@ -165,6 +183,8 @@ Açıklanan nedenlerle, … Bölge İdare Mahkemesi ... İdari Dava Dairesince v
 
 ## Danıştay 6. D. 2017/8345 E., 2021/2580 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/681914000)
+
 Danıştay Altıncı Dairesince verilen 11/07/2017 tarih ve E:2012/4778, K:2017/5727 sayılı kararın, 2577 sayılı İdari Yargılama Usulü Kanununun 54. maddesi uyarınca düzeltilmesi istenilmektedir.
 
 …
@@ -176,6 +196,8 @@ Kaldı ki, dava konusu 1/5000 ölçekli nazım ve 1/1000 ölçekli uygulama imar
 Açıklanan nedenlerle, İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2017/5561 E., 2021/1462 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/786966500)
 
 …
 
@@ -190,6 +212,8 @@ plan raporunda bu kullanım kararlarının yer seçimi kriterleri ve büyüklük
 Açıklanan nedenlerle, … Bölge İdare Mahkemesi …. İdari Dava Dairesince verilen …… tarihli, E:…., K:…. sayılı kararın "belediye hizmet alanı"na ilişkin kısmının ONANMASINA …
 
 ## Danıştay 6. D. 2017/2671 E., 2020/13236 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/647633700)
 
 …
 
@@ -211,6 +235,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2019/21505 E., 2020/9124 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/781925100)
+
 …
 
 … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararında; davacı şirketin maliye hazinesiyle yaptığı kat karşılığı inşaat sözleşmesine istinaden, mevcut imar planına uygun şekildeki imar durumu ve yapı ruhsatı talebinin haklı sebepler olmaksızın geciktirildiği, bazı tadilat ruhsatı talepleri ile yapı kullanma izin belgesi taleplerinin, … Bölge İdare Mahkemesi … İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararı ile sabit olduğu üzere haksız olarak yerine getirilmediği, bu nedenle davacının, tadilat ruhsatı ve yapı kullanma izni verilmesi istemiyle Çevre Şehircilik İl Müdürlüğüne başvurmak zorunda kaldığı, ilgili Bakanlıkça verilen tadilat ruhsatı ve yapı kullanma izinin iptali istemiyle davalı belediye tarafından açılan davanın netice olarak reddine karar verildiği, bu karara karşı yapılan istinaf başvurusunun reddi yolunda verilen …
@@ -226,6 +252,8 @@ Söz konusu 23.05.2008 onay tarihli 1/5000 ölçekli nazım imar planı değişi
 Yukarıda özetlenen gerekçeyle maddi tazminat isteminin … TL'lik kısmının kabulüne, fazlaya ilişkin maddi tazminat istemi ile manevi tazminat isteminin reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının, maddi tazminat isteminin kabulüne ilişkin kısmının BOZULMASINA …
 
 ## Danıştay 6. D. 2019/20539 E., 2020/7699 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/636178300)
 
 …
 
@@ -249,6 +277,8 @@ Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile an�
 
 ## Danıştay İdare Dava Daireleri Kurulu 2019/2067 E., 2020/3639 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/677566800)
+
 Bu nedenlerle 1/5000 ölçekli nazım ve 1/1000 ölçekli uygulama imar planlarının şehircilik ilkelerine, planlama esaslarına ve kamu yararı ilkesine uygun olmadığının anlaşıldığı ve bu durumda; dava konusu imar planlarının iptali gerektiği sonucuna varıldığı gerekçesiyle 22/01/2007 tarih ve 2007/11712 sayılı Bakanlar Kurulu kararı yönünden davanın reddine, dava konusu 1/5000 ve 1/1000 ölçekli imar planlarının iptaline karar verilmiştir.
 
 …
@@ -256,6 +286,8 @@ Bu nedenlerle 1/5000 ölçekli nazım ve 1/1000 ölçekli uygulama imar planlar�
 Yukarıda özetlenen gerekçeyle 22/01/2007 tarih ve 2007/11712 sayılı Bakanlar Kurulu kararı yönünden davanın reddine …
 
 ## Danıştay 6. D. 2011/6103 E., 2014/3563 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/94045900)
 
 …
 
@@ -270,6 +302,8 @@ Her ne kadar taşınmazın kullanımı yönünden uyuşmazlığa konu uygulama i
 Açıklanan nedenlerle, .... İdare Mahkemesince verilen ...tarihli, E:..., K:...sayılı kararın BOZULMASINA …
 
 ## Danıştay 6. D. 1995/7412 E., 1996/3658 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17586400)
 
 …
 

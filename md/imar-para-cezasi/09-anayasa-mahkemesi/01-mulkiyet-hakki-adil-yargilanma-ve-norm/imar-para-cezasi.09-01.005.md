@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 2. HD 2025/544 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1126682800)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ:Mahkemece; "1-Davacı tarafından davalı aleyhine açılan elatmanın önlenmesine ilişkin davanın KABULÜ ile, İstanbul İli, Tuzla İlçesi, ... Mah. ... ada, ... parsel maliki davalının davacıya ait İstanbul İli, Tuzla İlçesi, ...
 
 …
@@ -38,6 +40,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle:1-Davalı vekilinin istinaf başvurusun
 
 ## İstanbul BAM 12. HD 2024/1649 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1087401300)
+
 …
 
 : Dava, alacaklı bankalar ile borçlular arasında düzenlenmiş protokol uyarınca borçlulara ait taşınmazların alacaklı bankalara devir edilerek bedeli protokolün alacaklı bankalar arasında paylaştırılmak üzere, davalı yönetici banka tarafından gerçekleştirilen satışın düşük bedel ile yapıldığından davacının uğradığını iddia ettiği zararının tahsili istemine ilişkindir. Dava dışı ...
@@ -52,6 +56,8 @@ Davacı tarafça sunulan 09/03/2012 tarihli aktif değerleme raporunda, davaya k
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin ve davalı vekilinin istinaf başvurularının kabulüne, İstanbul 1. Asliye Ticaret Mahkemesi'nin 2015/495 Esas - 2021/786 Karar sayılı 16/11/2021 tarihli kararının HMK'nın 353(1)b-2 maddesi gereği KALDIRILMASINA; "Davanın kısmen kabulüne …
 
 ## İstanbul BAM 15. HD 2019/798 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/510551900)
 
 Maddesinin değiştirilen hükümlerinin Anayasa'ya aykırı bularak iptal etmesi ve bu nedenle yapı ruhsatlarının iptal edilmesi üzerine inşaatın kaçak duruma düştüğü, iskan alınamadığı ve yıkıldığı, davalının belediye ile birlikte hareket ederek davacının zarara uğramasına sebep olduğu belirtilerek zararların tahsili istenmiş, mahkemece Anayasa Mahkemesi kararının açıklanmasından sonra sözleşme yapılıp ruhsat alındığından inşaat ruhsatlarının kamu düzenine aykırı olduğu, nitekim idarece ruhsatların iptal edildiği, bu nedenle sözleşmenin yerine getirilmesinin sözleşmenin yapıldığı andan itibaren hukuken imkansız olduğu ve taraflara hak ve borç doğurmayacağı belirtilerek davanın reddine karar verilmiştir. Anayasa Mahkemesi kararı 11/12/1986 tarihli olup, taraflar arasındaki sözleşme 12/10/1987 tarihinde yapılmış, yapı ruhsatları da 10/04/1987 tarihinde alınmış, iptal kararı ise ruhsatların verildiği tarihten sonra 18/04/1987 tarihinde ilan edilmiştir. Dosya kapsamından yapı ruhsatlarının belediyece 17/08/1989 tarihinde iptal edildiği anlaşılmaktadır. 3194 sayılı yasanın 47.
 Maddesinde yapılan değişiklik sonucunda Boğaziçi ön görünüm bölgesinde belirlenen kısıtlılıklar çerçevesinde konut yapımına olanak tanınmış ise de Anayasa Mahkemesi tarafından anılan normun iptaline karar verilmiş ve söz konusu bölge yeniden imara kapatılmıştır. Taraflar arasındaki sözleşmenin iptal kararının yayınlanmasından sonra imzalandığından ve imar mevzuatı kamu düzenine ilişkin olduğundan sözleşmenin başlangıcından itibaren hukuken imkansız olduğu ve taraflar yararına sonuç doğurmayacağı açıktır. Bu durumda, yapılan inşaat kaçak durumda olduğundan ekonomik değer ifade etmez. Taraflar ancak menfi zararlarını talep edebilir ise de, davacı menfi zararlarını ispatlayamadığından mahkemece davanın reddine karar verilmesi yerinde olmuştur.

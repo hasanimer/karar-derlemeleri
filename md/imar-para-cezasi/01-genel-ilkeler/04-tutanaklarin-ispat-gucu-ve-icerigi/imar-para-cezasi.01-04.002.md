@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2022/8004 E., 2025/4317 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188495600)
+
 Antalya ili, Manavgat ilçesi, ...
 Mahallesi, ... ada, ... parsel sayılı taşınmaz üzerinde bulunan otelde ruhsata aykırı imalatlar yapıldığından bahisle 3194 sayılı İmar Kanununun 32. maddesi uyarınca düzenlenen 26/06/2020 tarihli inşaat durdurma zaptı ile mühürlenen yapıda davacı şirketçe mühür fekki yapılarak ilave imalatlar yapıldığından bahisle aynı Kanunun 32. maddesi uyarınca düzenlenen ... tarih, ... cilt ve ... sayfa nolu inşaat durdurma zaptının, söz konusu ruhsata aykırı uygulamaların ruhsata bağlanabilmesi için mühür fekki tutanağının tanzim tarihi olan 14/07/2020 tarihinden itibaren yapı sahibine 15 (on beş) gün süre verilmesine, verilen süre içerisinde imar mevzuatına uygun hale getirilmediği takdirde ilgilisince yıkılmasına, aksi halde Belediye tarafından yıktırılmasına ve aynı Kanunun 42. maddesi uyarınca davacıya toplam 3.351.519,60 TL idari para cezası verilmesine ilişkin ... tarih ve ... sayılı Manavgat Belediye Encümeni kararının ve söz konusu ruhsata aykırı uygulamaların yıkılmadığının tespit edildiğinden bahisle 20/08/2020 tarihinde belediye tarafından söz konusu aykırı uygulamaların yıkımının yapılacağının bildirimine ilişkin ... tarih ve E.... sayılı Manavgat Belediye Başkanlığı Yapı Kontrol
 Müdürlüğü işleminin iptali istenilmiştir.
@@ -45,6 +47,8 @@ Bakılan dosya ile Dairemizin E.2023/2271 sayılı dosyasının birlikte incelen
 Yukarıda özetlenen gerekçeyle dava konusu encümen kararının yıkıma ilişkin kısmı ile yıkımın yapılacağının bildirimine ilişkin işlem yönünden iptaline …
 
 ## Danıştay 4. D. 2025/696 E., 2025/3137 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190780200)
 
 İstanbul ili, Sarıyer ilçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmaz üzerinde ruhsatsız yapı yapıldığının, 2960 sayılı Boğaziçi Kanunu'nun 11. ve 12. maddeleri uyarınca tespitine ve söz konusu yapının mühürlenmesine ilişkin ... tarih ve ... sıra no'lu yapı tatil tutanağı dayanak alınarak, tespite konu yapının 3194 sayılı İmar Kanunu'nun 32. maddesi uyarınca yıkımına ve aynı Kanun'un 42. maddesinin üçüncü fıkrası uyarınca davacıya 5.698,92-TL idari para cezası verilmesine ilişkin... tarih ve ... sayılı Sarıyer Belediye Encümeni kararının iptali istenilmiştir.
 
@@ -75,6 +79,8 @@ Temyize konu ... Bölge İdare Mahkemesi... İdare Dava Dairesinin ... tarih ve 
 
 ## Danıştay 4. D. 2025/631 E., 2025/3136 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190781200)
+
 İstanbul ili, Sarıyer ilçesi, Reşitpaşa Mahallesi, ... ada, ... parsel sayılı taşınmaz üzerinde ruhsatsız yapı yapıldığının, 2960 sayılı Boğaziçi Kanunu'nun 11. ve 12. maddeleri uyarınca tespitine ve söz konusu yapının mühürlenmesine ilişkin ...tarih ve ... sıra no'lu yapı tatil tutanağı ile 3194 sayılı İmar Kanunu'nun 42. maddesinin ikinci fıkrası uyarınca davacıya 26.235.478,85-TL idari para cezası verilmesine ilişkin ... tarih ve ... sayılı Sarıyer Belediye Encümeni kararının iptali istenilmiştir.
 
 …
@@ -99,6 +105,8 @@ Temyize konu ... Bölge İdare Mahkemesi... İdare Dava Dairesinin ... tarih ve 
 
 ## Danıştay 6. D. 2022/7593 E., 2025/2405 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161455200)
+
 Çanakkale ili, Ayvacık ilçesi, ... Köyü, ... ada, ..., ..., ..., ..., ... ve ... parsel sayılı taşınmazlar üzerinde ruhsatsız yapılar yapıldığından bahisle, 3194 sayılı İmar Kanununun 42. maddesi uyarınca 309.951,39-TL idari para cezası verilmesine ilişkin ... tarih ve ... sayılı Çanakkale İl Özel İdaresi İl Encümeni kararı ile aynı Kanunun 32. maddesi gereğince anılan yapıların yıkımına ilişkin ... tarih ve ... sayılı Çanakkale İl Özel İdaresi İl Encümeni kararının iptali istenilmiştir.
 
 …
@@ -120,6 +128,8 @@ Temyize konu kararın usul ve hukuka aykırı olduğu iddiasıyla bozulması ger
 Dava konusu işlemlerin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:...
 
 ## Danıştay İdare Dava Daireleri Kurulu 2025/2656 E., 2025/1952 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191083700)
 
 Hatay ili, Dörtyol ilçesi, ... Mahallesi, ... ada, ... ve ... parsel sayılı taşınmazlar üzerinde ruhsatsız 9320 m²'lik antrepo yapıldığından bahisle, anılan yapının 3194 sayılı İmar Kanunu'nun 32. maddesi uyarınca yıkımına ve aynı Kanun'un 42. maddesi uyarınca davacı şirkete 1.431.750,39-TL idari para cezası verilmesine dair ... tarih ve ... sayılı Dörtyol Belediye Encümeni kararının iptali istenilmiştir.
 
@@ -149,6 +159,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin İdare M
 
 ## Danıştay 6. D. 2022/6690 E., 2025/1951 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1149158600)
+
 1/5000 ölçekli nazım imar planında 1. derece doğal sit alanında kalan Bursa ili, Osmangazi ilçesi, ... Mahallesi, ... ada, ...-... parsel sayılı taşınmazlar üzerinde ruhsatsız yapı yapıldığının tespit edildiğinden bahisle, 3194 sayılı İmar Kanunu'nun 32. maddesi uyarınca yapının belediye tarafından yıktırılmasına ve yıkım masraflarının yapı sahibinden alınmasına ve aynı Kanunun 42. maddesinin 2. fıkrasının (a) ve (ç) bentleri uyarınca toplam 1.683.411,00-TL idari para cezası verilmesine ilişkin ... tarih ve ... sayılı Osmangazi Belediye Encümeni kararının para cezası verilmesine ilişkin kısmının ve bu kararın dayanağı … tarih ve … sayılı yapı tatil tutanağının iptali istenilmiştir.
 
 …
@@ -173,6 +185,8 @@ Yapı tatil tutanağı ile aykırılıkların tespit edilmesi amaçlandığında
 Kararın, yapı tatil tutanağına ilişkin kısmının BOZULMASINA …
 
 ## Danıştay 4. D. 2024/504 E., 2025/1019 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1149518100)
 
 İstanbul ili, Ataşehir ilçesi, ... Mahallesi, ... Caddesi, No:... adresinde ''açık alan mermer granit deposu'' olarak faaliyet gösterilen işyeri için düzenlenen … tarih ve … sayılı işyeri açma ve çalışma ruhsatının iptal edilmesine ilişkin … tarih ve … sayılı Başkanlık Olur işlemi ile bu işleme istinaden söz konusu işyerinin 29/12/2022 tarihinde mühürlenerek faaliyetten men edilmesine ilişkin işlemin iptali istenilmiştir.
 
@@ -200,6 +214,8 @@ konusu işyerinin 29.12.2022 tarihinde mühürlenerek faaliyetten men edilmesi �
 Temyize konu ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 8. D. 2019/2959 E., 2024/3489 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1075619100)
 
 Davacı adına kayıtlı ... plakalı aracın, 2918 sayılı Karayolları Trafik Kanunu'nun Ek 2/3-a maddesi uyarınca 60 gün süreyle trafikten men edilmesine ilişkin ... tarih ve ... sayılı işlem ile davacıya 2.628,00-TL idari para cezası verilmesine ilişkin ... tarih ve ... sayılı işlemin iptali istenilmiştir.
 

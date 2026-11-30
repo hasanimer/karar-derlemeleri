@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2013/10882 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1007828100)
+
 Mahkemece, dosya üzerinden yapılan inceleme sonucunda, ihtiyati haciz isteminin kabulüne karar verilmiştir.
 
 …
@@ -33,6 +35,8 @@ Mahkemece, dosya üzerinden yapılan inceleme sonucunda, ihtiyati haciz istemini
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle, itiraz eden vekilinin temyiz itirazlarının kabulü ile hükmün anılan taraf yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2013/10255 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/521346000)
 
 Mahkemece, dosya kapsamına göre, İİK.’nun 258. maddesinin İİK’nun 50. maddesine yollamasına göre ihtiyati hacizlerde HMK’nun yetkiye ilişkin hükümlerinin kıyasla uygulanacağı, kambiyo senedinden doğan borçların aranılacak borç olup, borçlunun ikametgahının bulunduğu yerde takip yapılması gerektiği, ihtiyati hacze konu çek ve icra takip dosyası incelendiğinde cirantalardan ...’ün yerleşim yerinin ... olduğu ve HMK’nun 7/2 maddesi uyarınca alacaklının borçlulardan birinin adresinde takip yapma yetkisi bulunduğu gerekçesi ile ihtiyati haciz kararının yetkisizlik nedeniyle kaldırılması talebinin reddine karar verilmiştir.
 
@@ -46,6 +50,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle ihtiyati hacze itiraz eden borçlular v
 
 ## Yargıtay 12. HD 2013/1891 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/55228700)
+
 27.10.2011 keşide tarihli çek yönünden mahkemece yetki itirazının kabulüne karar verilmesi yerinde ise de, somut olayda, özel hüküm olması sebebiyle uygulanması gereken İİK.nun 261. maddesindeki "Alacaklı, ihtiyati haciz kararının verildiği tarihten itibaren on gün içinde kararı veren mahkemenin yargı çevresindeki icra dairesinden kararın infazını istemeye mecburdur. Aksi halde ihtiyati haciz kararı kendiliğinden kalkar" şeklindeki düzenlemeye uygun olarak, İstanbul 13. Asliye Ticaret Mahkemesi'nden 21.10.2011 keşide tarihli çek hakkında alınan ihtiyati haciz kararının aynı yer icra müdürlüğünde infaza konulmasında ve dolayısıyla 21.10.2011 keşide tarihli çek yönünden takibe başlanmasında yasaya aykırı bir yön bulunmamaktadır. Bu nedenle mahkemece yetki itirazının 21.10.2011 keşide tarihli çek yönünden reddi ile borçlunun söz konusu çeke ilişkin sair itirazlarının incelenerek sonucuna göre karar verilmesi gerekirken yazılı gerekçe ile 21.10.2011 keşide tarihli çek yönünden de yetki itirazının kabulüne dair hüküm tesisi isabetsizdir.
 
 …
@@ -53,6 +59,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle ihtiyati hacze itiraz eden borçlular v
 SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 11. HD 2012/9669 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1060539400)
 
 Mahkemece, ihtiyati haciz talep edenin Sinop Cumhuriyet Savcılığı'ndaki beyanında senetteki yetkili yer olarak Sinop ibaresini kendisinin yazdığını bildirdiği, ihtiyati haciz kararı verilen ( borçlu ) ... aleyhine verilen değişik iş sayılı ihtiyati haciz kararının yetkisiz mahkemeden verildiği gerekçesiyle ihtiyati haciz kararının İİK'nun 266. maddesi uyarınca kaldırılmasına karar verilmiştir.
 
@@ -66,6 +74,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle, ihtiyati haciz kararı talep eden vekil
 
 ## Yargıtay 11. HD 2012/8640 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1059494800)
+
 Mahkemece, tüm dosya kapsamına göre; keşide yeri ve borçlunun ikametgahının Gebze'de bulunduğu, bonoda kararlaştırılan yetkili mahkemenin Gebze mahkemeleri olduğu gerekçesiyle, ihtiyati haciz kararına itirazın yetki yönünden kabulüne, Kocaeli 2. Asliye Ticaret Mahkemesinin 27.09.2011 gün 2011/67 D.İş ve 2011/67 D.İş karar sayılı ihtiyati haciz kararının kaldırılmasına, mahkemenin yetkisizliğine, dosyanın yetkili ve görevli Gebze Asliye Hukuk (Asliye Ticaret) Mahkemesine gönderilmesine karar verilmiştir.
 
 …
@@ -76,6 +86,8 @@ Mahkemece, tüm dosya kapsamına göre; keşide yeri ve borçlunun ikametgahın�
 SONUÇ: Yukarıda açıklanan nedenlerle ihtiyati haciz isteyen vekilinin temyiz itirazlarının kabulüyle hükmün ihtiyati haciz isteyen yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2011/16427 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1039484000)
 
 Davacı vekili, borçlu tarafından müvekkiline verilen çekin süresinde ibrazında karşılığının çıkmadığını, alacağının rehinle de teminat altına alınmadığını ileri sürerek, İİK'nın 257. maddesindeki şartların gerçekleşmesi nedeniyle borçlular hakkında ihtiyati haciz kararı verilmesini talep ve dava etmiştir.
 
@@ -88,6 +100,8 @@ Dosyada bulunan bilgi ve belgelerin incelenmesinden, ihtiyati haciz isteğine ko
 SONUÇ: Yukarıda açıklanan nedenlerle, ihtiyati haciz isteyen vekilinin temyiz itirazlarının kabulü ile kararın BOZULMASINA …
 
 ## Yargıtay 11. HD 2011/15721 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1034287200)
 
 Mahkemece ihtiyati haciz isteminin kabulüne karar verilmiş, borçlu vekili mahkemenin yetkili olmadığından bahisle ihtiyati haciz kararının kaldırılmasını talep etmiş, alacaklı vekili ise itirazın süresinde olmadığı gibi çekin ibraz yerinin Konya olması nedeniyle mahkemenin yetkili olduğunu ileri sürmüştür.
 
@@ -103,6 +117,8 @@ SONUÇ: Yukarıda açıklanan nederlerle borçlu vekilinin temyiz itirazlarını
 
 ## Yargıtay 11. HD 2011/5958 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1023541000)
+
 Mahkemece, iddia ve dosyadaki belgelere göre, ihtiyati haciz isteminin kabulüne, borca yetecek miktar için ihtiyati haciz karar verilmiştir.
 
 …
@@ -112,6 +128,8 @@ Mahkemece, iddia ve dosyadaki belgelere göre, ihtiyati haciz isteminin kabulün
 SONUÇ: Yukarıda açıklanan nedenlerle ihtiyati haciz isteyen vekilinin temyiz itirazlarının kabulü ile hükmün ihtiyati haciz isteyen yararına BOZULMASINA …
 
 ## Yargıtay 12. HD 2010/30728 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/57050900)
 
 İhtiyati haciz kararını alan alacaklı bu kararı İİK.un 261. maddesi uyarınca 10 günlük süre içerisinde icra ettirir ve İİK.un 264/1. maddesi uyarınca yasal 7 günlük süre içerisinde genel haciz yolu ile takibini başlatması gerekir.Bu yasal süre içerisinde takibe geçilmez ise alınan ihtiyati haciz kararı kendiliğinden kalkar.Borçlu bu takibe karşı süresiiçerisinde icra müdürlüğüne itirazda bulunur ise bu itiraz ile takip duracağı için alacaklı yasal süre içerisinde duran takibin devamını sağlayabilmek için icra mahkemesinde itirazın kaldırılmasını ister, şayet bu istem icra mahkemesince rededilir ise reddin tebliği tarihi itibarı ile 7 günlük süre içerisinde alacak davası açar ise ihtiyati haciz devam eder aksi halde ihtiyati haciz düşer.Yukarıda belirttiğimiz gibi yasa koyucu bunu genel haciz yolu ile yapılan takibe ilişkin olarak bu yasal düzenlemeyi yapmıştır.Somut olayımızda yapılan takip kambiyo senetlerine mahsus haciz yolu ile başlatılmış olup alınan ihtiyati haczin devamlılığını sağlıyan bu takip icra mahkemesince iptal edilmiş olup ihtiyati haczin dayanağı kalmadığından ihtiyati haciz düşer.Zira,kambiyo senetlerine özgü yol ile yapılan takipte itiraz İİK.un 169. maddesi
 uyarınca takibi durdurmayacağı için İİK.un 264/2. maddesinde belirtilen prosedürün bu takipte uygulanması düşünülemez …
@@ -125,11 +143,15 @@ durdurmayacaktır. Bu nedenle 18 kez değiştirilmiş olan İİK.unda 168. 169.1
 
 ## Yargıtay 12. HD 2010/13685 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17019100)
+
 Alacaklı tarafından takip konusu bonolarla ilgili olarak Türkoğlu Asliye Hukuk Mahkemesi'nin 08/06/2009 tarih ve 2009/14-14 D.iş sayılı ihtiyati haciz kararına dayanılarak kambiyo senetlerine mahsus haciz yolu ile takip yapılmıştır. Dayanak bonolardan 05/07/2009 vade tarihli bononun, takip tarihinde henüz vadesinin gelmemiş olduğu anlaşılmaktadır. Dosya kapsamından ihtiyati haciz kararının İİK'nun 257/2. bendindeki şartlar gereği alındığı anlaşıldığından HGK'nun 13/10/2004 tarih ve 2004/12-454 sayılı kararında da belirtildiği üzere, takip konusu senetle ilgili olarak muacceliyet şartının gerçekleştiğinin kabulü gerekeceğinden itirazın reddi yerine yazılı şekilde hüküm tesisi isabetsizdir.
 
 SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK'nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 11. HD 2010/7144 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1023854400)
 
 Mahkemece ihtiyati haciz kararına karşı itiraz üzerine duruşma açılarak yapılan inceleme ve dosya kapsamına göre, 11.12.2009 tarihli haciz sırasında borçlu şirket sekreterinin hazır bulunduğu, itirazın süresinde yapılmadığı, firmanın Tuzla'da üretim yeri olduğuna dair cevaba borçlunun itiraz etmediği gerekçesiyle itirazın reddine karar verilmiştir.
 
@@ -141,6 +163,8 @@ Borçlunun üretim yaptığı fabrikanın Tuzla’da olması nedeniyle mahkemeni
 SONUÇ: Yukarıda (1) ve (2) numaralı bentte açıklanan nedenlerle itiraz eden vekilinin temyiz itirazının kabulü ile kararın itiraz eden yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2010/5344 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018721200)
 
 Mahkemece; duruşma açılarak yapılan inceleme sonucu alacaklının ikametgahındaki mahkemenin Borçlar Kanunu’nun 73 ncü maddesi uyarınca yetkili mahkeme olup, taraflar arasında kararlaştırılan yetkili mahkemenin genel yetkili mahkemenin yetkisini ortadan kaldırmayacağı sonucuna varılarak, muterizin yetkiye dair itirazının reddine, esas yönünden ise dava açmakta muhtariyetine karar verilmiştir.
 

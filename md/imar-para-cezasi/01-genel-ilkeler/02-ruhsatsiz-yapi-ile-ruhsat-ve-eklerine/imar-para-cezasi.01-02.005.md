@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2021/4990 E., 2021/7803 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/682177700)
+
 İzmir İli, Bayraklı İlçesi, … Mahallesi, … ada, … parsel sayılı taşınmazdaki yapının terasına ruhsatsız baz istasyonu yapıldığından bahisle, 3194 sayılı İmar Kanununun 32. maddesi uyarınca anılan baz istasyonunun yıkımına ve aynı Kanunun 42. maddesi uyarınca para cezası verilmesine ilişkin Bayraklı Belediye Encümeni'nin … günlü, … sayılı kararının iptali istemiyle açılmıştır.
 
 …
@@ -40,6 +42,8 @@ Olayda; İzmir İli, Bayraklı İlçesi, … Mahallesi, … Mahallesi, … ada, 
 Dava konusu işlemin iptaline ilişkin ... İdare Mahkemesinin … tarih ve E:…
 
 ## Danıştay 6. D. 2019/17963 E., 2021/7534 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/682454000)
 
 Sivas İli, Gemerek İlçesi, … Mahallesi, … ada, … parsel sayılı taşınmaz üzerinde ruhsatsız inşaat yapıldığından bahisle anılan yapının 3194 sayılı İmar Kanununun 32. maddesi uyarınca 30 gün içerisinde mevzuata uygun hale getirilmesine, aksi takdirde yıkılmasına ve aynı Kanunun 42. maddesi uyarınca …'a 23.772,80 TL para cezası verilmesine ilişkin … günlü, … sayılı Yeniçubuk Belediye Encümeni kararı ile bu kararın davacıya bildirilmesine ilişkin … günlü, … sayılı Yeniçubuk Belediye Başkanlığı Fen İşleri Müdürlüğü işleminin iptali istenilmiştir.
 
@@ -66,6 +70,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize 
 
 ## Danıştay 2. D. 2021/18252 E., 2021/5145 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/756643900)
+
 Dava; Antalya ili, Konyaaltı ilçesi, ... Köyü ... yolu güzergahında, ticari amaçlı hayvan beslediği tespit edilen davacıya, belediye encümeni tarafından 2 kere idari para cezası verildiği, ancak faaliyete devam edildiğinin belirlenmesi üzerine faaliyetten men edilmesine ve Belediye Zabıta Tembihnamesi'nin 54.maddesinin 3. fıkrası uyarınca para cezası verilmesine ilişkin ... günlü, ... sayılı encümen kararının iptali istemiyle açılmıştır.
 
 …
@@ -89,6 +95,8 @@ Buna göre, kanunilik ilkesi gereğince, 5392 sayılı Belediye Kanunu'nda beled
 2\. ... İdare Mahkemesince verilen ... günlü, E:..., K:... sayılı kararın iptale ilişkin kısmının yukarıdaki açıklama ile ONANMASINA …
 
 ## Danıştay 6. D. 2019/11449 E., 2020/13161 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/640008000)
 
 Ankara İli, Çankaya İlçesi, Karakusunlar Mahallesi, … ada, … sayılı parselde bulunan taşınmaz üzerinde mimari projesine aykırı yapı yapıldığından bahisle 3194 sayılı İmar Kanununun 32. maddesi uyarınca yapının mühürlenerek durdurulmasına ilişkin Ankara Büyükşehir Belediye Başkanlığı İmar ve Şehircilik Daire Başkanlığınca düzenlenen … tarih ve … sayılı yapı tatil zaptının iptali istenilmiştir.
 
@@ -116,6 +124,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptali yolundaki ... İdar
 
 ## Danıştay 6. D. 2019/9151 E., 2020/13015 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/642020300)
+
 Balıkesir İli, Burhaniye İlçesi, … Mahallesi, … pafta, … ada, … sayılı parsel, … Turistik Tesisleri İşletmesi içerisinde, krokide A ile gösterilen 121,907m²’lik ve B ile gösterilen 46,766m²’lik yapıların kıyı kenar çizgisinin deniz yönünde bulunan devletin hüküm ve tasarrufundaki alan içerisinde kaldığından bahisle, 3194 sayılı İmar Kanununun 32. maddesi uyarınca mühürlenmesine ilişkin 11/06/2010 tarihli yapı tatil tutanağının iptali istenilmiştir.
 
 …
@@ -135,6 +145,8 @@ Ancak temyize konu Mahkeme kararının "Bununla birlikte; yapı tatil tutanağı
 Davanın reddine ilişkin temyize konu … İdare Mahkemesinin … tarih ve E: …, K: … sayılı kararının DÜZELTİLEREK ONANMASINA …
 
 ## Danıştay 6. D. 2019/10333 E., 2020/11897 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/784949000)
 
 İzmir İli, Konak İlçesi, … ada, … sayılı parsel sayılı taşınmaz üzerinde bulunan yapıda sac sundurma çatı katı ilavesi yapıldığından bahisle, sundurma imalatı (teras alanı) ile sundurma içinde yer alan kapalı alan için 3194 sayılı İmar Kanununun 42. maddesinin 2. fıkrasının (a) ve (c) bentleri uyarınca, demir profil çatı örtüsü için de aynı fıkranın (b) ve (c) bentleri uyarınca para cezası verilmesine ilişkin … tarih ve … sayılı ve aynı Kanunun 32. maddesi uyarınca anılan kısımların yıkımına ilişkin … tarih ve … sayılı Konak Belediye Encümeni kararlarının iptali istenilmiştir.
 
@@ -156,6 +168,8 @@ Dava konusu olayda; her ne kadar İdare Mahkemesince, 51,20 m2 teras alanı olar
 Yukarıda özetlenen gerekçeyle kısmen davanın reddine …
 
 ## Danıştay 6. D. 2019/10391 E., 2020/11632 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/636764200)
 
 İzmir İli, Buca İlçesi, … ada … sayılı parselde ruhsatsız yapı yapıldığından bahisle, 3194 sayılı İmar Kanununun 42. maddesi uyarınca 39.564,00- TL idari para cezası verilmesine ilişkin … tarih ve … sayılı Buca Belediye Encümeni kararının iptali istenilmiştir.
 
@@ -181,6 +195,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize 
 
 ## Danıştay 6. D. 2019/7114 E., 2020/7678 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/621434700)
+
 3194 sayılı İmar Kanunun 42. maddesi ve 3621 sayılı Kıyı Kanununun 15. maddesi uyarınca ruhsatsız yapı yapıldığından bahisle yapı sahibi olan davacı şirkete toplam 100.473,92 TL para cezaları verilmesine ilişkin 12.02.2014 günlü, 104 sayılı ... Belediye Encümeni kararının iptali istenilmiştir.
 
 …
@@ -201,6 +217,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin temyize konu ... İda
 
 ## Danıştay 8. D. 2019/362 E., 2020/5604 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/639653300)
+
 …
 
 .... İdare Mahkemesinin ... tarih ve E:..., K:… sayılı kararının hukuka aykırı olduğu öne sürülerek, 2577 sayılı Yasanın 49. maddesi uyarınca temyizen incelenerek bozulması istemidir.
@@ -214,6 +232,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin temyize konu ... İda
 Açıklanan nedenlerle; .... İdare Mahkemesinin temyize konu kararının yukarıda yer verilen gerekçe ile onanmasına …
 
 ## Danıştay 14. D. 2014/3988 E., 2017/2044 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/344240300)
 
 İdare Mahkemesinin …. günlü, E:, K: sayılı kararının; usul ve yasaya uygun olmadığı ileri sürülerek bozulması istenilmektedir.
 
@@ -230,6 +250,8 @@ Düşüncesi :Temyiz isteminin kabulü ile Mahkeme kararının bozulması gerekt
 Açıklanan nedenlerle; İdare Mahkemesinin … günlü, E:, K: sayılı kararının BOZULMASINA …
 
 ## Danıştay 14. D. 2014/11817 E., 2017/508 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/342513400)
 
 …
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2025/1059 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158099100)
+
 Kayseri Şubesi, 31/07/2023 tarihli, 50.000,00-TL bedelli, Keşidecisi ... olan, ... seri nolu çekin istirdadına ilişkin davanın açılmış olup davanın usulden reddine karar verildiğini, 7155 sayılı Kanun ile 6102 sayılı TTK'na eklenen eklenen ve 01.01.2019 tarihinde yürürlüğe giren 5/A maddesi ile getirilen "Kanunun 4'üncü maddesinde ve diğer kanunlarda belirtilen ticari davalardan, konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır..." hükmü uyarınca konusu bir miktar para alacağı olan talepler hakkındaki ticari davalarda dava açmadan önce ara buluculuğa başvurmanın dava şartı haline getirildiğini; somut olayda ise uyuşmazlık TTK' ye eklenen 792. maddesi uyarınca çek istirdadı istemine ilişkin olup konusu bir miktar para alacağı olmadığını; dava devam ederken çekin bedelinin davacı tarafça tahsili edilmesi halinde davanın çek bedelinin istirdadına dönüşmesinde de durumun değişmeyeceğini; çek bedelinin istirdatı isteminin, çek istirdadı isteminin kabul edilmesine bağlı olduğunu ve terditli bir talep olarak ileri sürülmekte olduğunu, Çek istirdadı davalarının Arabuluculuk dava şartına tabi
 olmaldığını; iş bu davanın Arabuluculuk şartına tabi tutulması gibi bir uygulamanın ne doktrinde ne de yargı içtihatlarında kabul görmediğini; müvekkilinin talebi bir çekin hukuka aykırı biçimde elinde bulundurulan kişiden iadesine yönelik olup, herhangi bir parasal edim ya da tazminat niteliği taşımamakta olduğunu, Bu hususta müvekkili şirket tarafından iş bu davaya konu çek ile aynı kargoda çalınan ve mevcut durumda ... Limited Şirketinin uhdesinde bulunan diğer bir çek ile ilgili de İstanbul Anadolu 11.
 
@@ -60,6 +62,8 @@ davacı tarafından davalı aleyhine açılan işbu menfi tespit davası yönün
 
 ## İstanbul BAM 55. HD 2025/817 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129402300)
+
 GEREĞİ GÖRÜŞÜLDÜ DÜŞÜNÜLDÜ; İstinaf isteminde usul işlemleri tamam olduğundan, ilk derece mahkemesinin dosyasındaki bütün belgeler ve dosya hakkındaki dairemiz üyesince düzenlenen rapor incelendi, istinaf başvuru dilekçesinin ve davanın esası istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılan inceleme sonunda dosyada dairemizce karar verilmesi için eksiklik bulunmadığı anlaşıldı. İstinaf sebepleri:
 Davacılar vekili, süresinde sunduğu istinaf başvuru dilekçesinde, Davanın konusunun tarafların üzerine anlaşabileceği bir husus olmayıp belgenin kambiyo vasfına haiz olup olmadığının tespiti ancak mahkemece yapılacağından arabuluculuğa başvurulmadığından bahisle davanın usulen reddine karar verilmesinin usul, yasa ve hakkaniyete aykırı olduğunu, müvekkillerinin normalde araç kira sözleşmesine imza attıklarını, ardından aşağıda fotoğrafı sunulan bu araç kiralama sözleşmesinin alt kısmının bono şeklide düzenlenmiş olduğunu, sonrasında sözleşmenin alt kısmının kesilerek ve vade ve miktar kısımlarının sonradan doldurularak, yani evrakta sahtecilik yapılarak icraya konu edildiğini anladıklarını, bu dolandırıcılık suçuna ilişkin davalı firma yetkilileri hakkında İstanbul Anadolu Cumhuriyet Başsavcılığına da Şikayette bulunulmuş olup şikayetleri hakkında 2024/131697 Soruşturma numarası ile Savcılık soruşturmasının halen daha devam etmekte olduğunu, müvekkillerin kambiyo senedi düzenleme arzu ve iradesi bulunmadığını, bu suretle takip ve dava konusu belgenin hukuka aykırı bir şekilde oluşturularak sahte bir şekilde düzenlendiğini, yerel mahkemeden bu hususun tespitinin istendiğini, yani
 dava konusu belgenin kambiyo vasfına haiz olup olmadığının Ticaret Mahkemesince tespitinin gerektiği zorunluluk olup bu hususun tarafların özgür iradesi ile üzerine anlaşabileceği bir husus teşkil etmediğini, dava konusu talebin zorunlu arabuluculuk kapsamında değerlendirilemeyeceğini belirterek kararın kaldırılmasını talep etmiştir.
@@ -74,6 +78,8 @@ KARAR: Mahkemece "...Açıklanan tüm bu yasal düzenlemeler gereğince, ticari 
 
 ## İstanbul BAM 16. HD 2025/736 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1146513200)
+
 MAHKEME KARARI: İstanbul 5.Asliye Ticaret Mahkemesi'nin 09/01/2025 tarihli 2024/568 E. - 2025/14 K. sayılı kararıyla; "...Somut olayda; dava, kambiyo senedinden kaynaklı icra takibinde borçlu olunmadığının tespitine ilişkin menfi tespit davası olup, mutlak ticari dava niteliğinde olduğu, davadan önce arabuluculuğa başvurulduğuna dair bir beyan veya son tutanak örneğinin dava dilekçesi ve ekinde yer almadığı gibi davacı vekili tarafından sunulan dava dilekçesinde menfi tespit davasının arabuluculuğa tabi olmadığının bildirildiği, ancak 28/3/2023 tarihli ve 7445 sayılı Kanunun 31 maddesi ile değişik TTK'nın 5/A maddesi uyarınca menfi tespit davaları açısından da zorunlu arabuluculuk durumunun söz konusu olduğu ve davacının arabuluculuğa başvurmadan doğrudan dava açtığı anlaşılmakla 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanununun m.18/A-f.2 hükmü gereğince davanın dava şartı yokluğu nedeni ile usulden reddine..." karar verilmiştir.
 
 …
@@ -81,6 +87,8 @@ MAHKEME KARARI: İstanbul 5.Asliye Ticaret Mahkemesi'nin 09/01/2025 tarihli 2024
 H Ü K Ü M: Yukarıda açıklanan gerekçe ile: 1-6100 sayılı HMK.'nın 353/1-b-1 maddesi gereğince davacı vekilinin yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2025/633 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1136481300)
 
 Dava, yaramalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -94,6 +102,8 @@ Bu durumda dava, TTK'da düzenlenmiş olan sigorta hukukuna dayandığından TTK
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/4. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 43. HD 2025/385 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1126581400)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda,"...Davacı alacaklıya 7155 S.Y nın 23 maddesinde 6325 S.Y 4.
 
@@ -114,6 +124,8 @@ KARAR: Yukarıda açıklanan nedenlerle; 1-Davacı vekilinin istinaf başvurusun
 Eldeki davanın bonoya dayalı olarak başlatılan icra takibinden dolayı borçlu olunmadığının tespitine ilişkin olduğu, davanın mutlak ticari dava olduğu, menfi tespit davalarında arabuluculuk başvurusunun zorunlu olduğuna ilişkin düzenlemenin yürürlük tarihinin 01/09/2023 tarihi olarak düzenlendiği, davanın bu tarihten önce açıldığı, davanın açıldığı tarih itibariyle menfi tespit davalarında arabuluculuk başvurusunun zorunlu olmadığı, mahkemece davanın esasına girilerek yargılama yapılması gerekirken karardaki gerekçelerle dava şartı yokluğu nedeniyle davanın usulden reddine karar verilmesinin usul ve yasaya aykırı olduğu anlaşılmakla, davacının istinaf başvuru talebinin kabulü ile HMK 353/1.a.4 maddesi gereğince ilk derece mahkemesi kararının kaldırılmasına, davanın yeniden görülmesi için dava dosyasının kararı veren mahkemeye gönderilmesine ilişkin aşağıdaki şekilde hüküm kurulmuştur.
 
 ## Ankara BAM 22. HD 2025/339 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1137514000)
 
 Davalı vekili cevap dilekçesinde özetle; davanın niteliği gereği arabuluculuk dava şartına tabi olduğunu, arabuluculuk yoluna başvuru yapılmadığından davanın usulden reddi gerektiğini, davacının iddialarını ispat edemediğini, çekin ticari ilişki kapsamında toptan satış ödemesi olarak alındığını savunarak davanın reddine karar verilmesini istemiştir.
 
@@ -148,6 +160,8 @@ Davacı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun
 
 ## Ankara BAM 27. HD 2025/94 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1116974700)
+
 Davacı vekili; davalı ile müvekkili arasında ev yapımı konusunda bila tarihli sözleşme akdedildiğini, sözleşme kapsamında davalıya sözleşmenin imzalanması ile birlikte 290.000 TL ödeme yapıldığını ve 30/09/2023 - 15/10/2023 keşide tarihli toplam 700.000,00 TL'lik iki adet çek verildiğini, davalı tarafın sözleşmede kararlaştırıldığı üzere Haziran 2023 ayında işe başlaması gerekirken, imalata başlamadığını, yapılan görüşmelerin neticesiz kalması sebebiyle keşide edilen ihtara rağmen davalının aldığı nakit ödemeyi ve çekleri iade etmediğini, tüm bu nedenlerle davalıya verilen 290.000,00 TL peşinatın davalının temerrüde düştüğü 23/09/2023 tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini, sözleşme kapsamında davalıya verilen ve karşılıksız kalan, müvekkili şirketin kesidecisi bulunduğu ...
 
 …
@@ -180,6 +194,8 @@ Bu durum karşısında, mahkemece arabuluculuk tutanağının ibrazı için veri
 
 ## Adana BAM 9. HD 2024/1950 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1094660300)
+
 Yerel mahkemece 20/09/2024 tarihli ek karar ile; taraf dinlenmeden ihtiyati tedbir kararı verilmesi itirazı yönünden;
 6100 sayılı HMK'nın 390 maddesi uyarınca talep edenin haklarının derhal korunmasında zorunluluk olması halinde karşı tarafı dinlemeden ihtiyati tedbir verilebileceğinden verilen ve talep edilen ihtiyati tedbirin niteliği dikkate alınarak karşı taraf dinlenilmeksizin karar verilmiş bulunmasının tarafın savunma hakkının kısıtlanması niteliğini taşımadığından bu itirazın yerinde bulunmadığı, zorunlu arabuluculuk itirazı yönünden; zorunlu arabuluculuğun sadece dava için dava şartı olup yasada ihtiyati tedbir yönünden zorunlu arabuluculuk şartının yasada ön görülmediği, görev itirazı yönünden; ihtiyati tedbir talep edilen alacağın dayanağının kambiyo senetleri olması nedeniyle kambiyo senedinden kaynaklanan uyuşmazlıklarda Ticaret Mahkemeleri görevli olduğundan mahkememizin görevinde bulunduğu, yetki itirazı yönünden; aleyhine ihtiyati tedbir talep edilenler vekilinin itiraz dilekçesinde görevli ve yetkili mahkeme gösterilmediği, ayrıca kamu düzenine ilişkin kesin yetkinin de olmaması nedeniyle itirazda yetkili mahkeme gösterilmediğinden bu itirazında yerinde olmadığı, İhtiyati tedbir kararı verilebilmesi için HMK'nın 390/3 maddesinde belirtildiği üzere tam değil yaklaşık ispatın
 yeterli olacağı, kambiyo senetlerinin kıymetli evrak niteliğinde olması itirazları yönünden ise; bu itirazın yasada sınırlı sayılan itirazlar arasında yer almadığı anlaşıldığından aleyhine ihtiyati tedbir istenilenler vekilinin mahkememizin ...
@@ -190,6 +206,8 @@ HMK'nın 389. maddesine göre, mevcut durumda meydana gelebilecek bir değişme 
 
 ## İstanbul BAM 16. HD 2024/1715 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1082532000)
+
 MAHKEME KARARI: İstanbul 11. Asliye Ticaret Mahkemesi'nin 06/12/2022 tarihli 2020/235E. - 2022/1084K. sayılı kararıyla; "...davacı aleyhine yapılan icra takibinin haksız olduğu anlaşılmış ancak davalı takip alacaklısı ...'ın dava konusu çeki kendisinden önceki cirantadan, ciro yolu ile devir aldığı. Davacı ile aralarında doğrudan çek düzenlenmediği ve davalının icra takibini yapmakta kötüniyetli olduğuna dair bir kanıt sunulmadığı anlaşıldığından davacının tazminat isteminin reddine, menfi tespit davası zorunlu arabuluculuk dava şartına tabi davalardan olmaması nedeni ile bakanlık bütçesinden ödenen arabulucu ücretinin davacıdan tahsiline karar verilerek aşağıda ki şekilde hüküm kurulmuştur.
 
 …
@@ -197,6 +215,8 @@ MAHKEME KARARI: İstanbul 11. Asliye Ticaret Mahkemesi'nin 06/12/2022 tarihli 20
 H Ü K Ü M: Yukarıda açıklanan gerekçe ile: 1-6100 sayılı HMK.'nın 353/1-b-1 maddesi gereğince davalı vekilinin yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE …
 
 ## Sakarya BAM 7. HD 2024/1710 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1104628800)
 
 Davacı vekili dava dilekçesinde özetle; muris ...'ın 26/12/2019 tarihinde vefat ettiğini, ölümünden önce Halk Bankası A.Ş. Uzunçarşı Şubesinden kooperatif kredisi çektiğini, çekmiş olduğu kredi ile kendisine davalı sigorta şirketi tarafından 10/01/2018 tarihinde Uzun Süreli Hayat Sigortası yapıldığını, poliçe başlangıç tarihi 10/01/2018 olup 5 yıl geçerlilik süresinin olduğunu, murisin söz konusu poliçenin primlerini ödediğini, sigorta kapsamında ölümü halinde poliçede belirtilen teminat miktarı kadar lehtar olan kanuni mirasçılarına ödeneceğini, murisin davalı bankanın Uzunçarşı Şubesi tarafından bakiye kredi borcunun ödenmesi talebi üzerine murisin mirasçıları olan davalılarca Sakarya 1.
 

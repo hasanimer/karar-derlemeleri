@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2010/11504 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043696200)
+
 Davacı vekili, müvekkili iflas idaresinin yaptığı araştırma sonucunda, davalıların müflis bankaya anapara, faiz ve BSMV olarak toplam 567.680,21 USD tutarında borçlarının olduğunun anlaşıldığını, zira müflis bankanın borçlusu dava dışı İltaş A.Ş.’nin bankaya olan kredi borcunu, davalıların İstanbul İcra Müdürlüğü’nün 1991/19863 Esas sayılı dosyasında İcra Müdürlüğü huzurunda banka ile yaptıkları 30.06.1994 tarihli borç ödeme protokolü ile toplam 1.800.000 USD olarak üstlendiklerini, 30.06.1994 tarihinden itibaren her ayın 30 ncu günü 45.000 USD olarak ödemeyi beyan, kabul ve taahhüt ettiklerini, taşınmazlarını da davalıların davacıya ipotek ettiklerini, taksitlerin tamamının ödenmediğini ileri sürerek, bakiye anapara, faiz ve BSMV olarak toplam 567.680,21 USD’ın faizi ve BSMV’si ile birlikte tahsilini talep ve dava etmiştir.
 
 Davalı vekili, asıl borçlunun açtığı menfi tespit davasının sonucunun beklenmesi gerektiğini, yenilenen takibin zamanaşımı nedeniyle geri bırakılmasına dair icra mahkemesi kararının bulunduğunu, davacının faiz ve BSMV alacağı yönünde protokolde bir hüküm bulunmadığını, TTK'nun 661 nci maddesi uyarınca bono zamanaşımı olan 3 yılın dolduğunu, son ödemenin 1994 yılında yapıldığını, yeni bir sözleşme (tecdit) yapılmadığını, mevcut borcun ödenmesine yönelik taksitle ödeme taahhüdünün yenileme olmadığını, zamanaşımına uğramış borç için takibin yenilenmesi talebinde bulunulduğunu savunarak davanın reddini istemiştir.
@@ -41,6 +43,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle, davalılar vekilinin d
 
 ## Yargıtay 12. HD 2009/1390 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/66884200)
+
 Bononun vadesinde keşideciye (tanzim edene) ibrazı ile borçlu mütemerrit olur. Senedin vadesinde anılan kanun gereği ibraz olunmadığı ahvalde, keşideci borçlu TTK.nun 624.maddesi gereği masraf ve hasar hamile ait olmak üzere bono bedelini notere tevdi ederek borçtan kurtulur. Bu gereği yerine getirmeyen keşideci bononun vadesinde senedin ödenmek üzere kendisine ibraz olunmadığı, vadenin sonradan gerçeğe aykırı olarak doldurulduğuna ilişkin iddiası merciide tartışma konusu yapılamaz.
 
 Bonoyu düzenleyen keşideci o bononun asli borçlusu olarak bonoda yazılı borcun tamamını ödemek zorundadır. TTK.nun 614.maddesi gereği bonoda kefilde aval veren konumunda olup, hamile karşı borcun tamamından keşideci gibi sorumludur. İbrazında ödenmeyen bononun borçlusu mütemeri olacağından hamilin müracaat borçlularına başvurabilme hakkı doğar.... Ne varki bu hakkında kullanılması için TTK.nun 626.maddesindeki süre ve sartlarda senet keşidecisinin protesto edilmesi zorunludur. Aksi halde TTK.nun 642.maddesine göre hamili keşideci dışındaki müracaat borçlularına ('lehtar ve cirantalara) karşı sahip olduğu müracaat hakkını kaybeder. Ancak bu durum keşideci ve kefilin sorumluluğunu ortadan kaldırmaz.
@@ -53,17 +57,23 @@ SONUÇ :Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararın�
 
 ## Yargıtay 12. HD 2008/16310 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/71286900)
+
 TTK.nun 690. maddesinin göndermesiyle bonolar hakkında da uygulanması gereken 626. ve 642. maddeleri gereğince keşideci protesto edilmediği takdirde hamil, ancak lehtar ve varsa diğer cirantalara karşı müracaat hakkını kaybeder. Somut olayda, lehtar şirket keşideci borçluyu takip ettiğinden bu durumda borçlunun protesto edilmemiş olması, hakkında takip yapılmasına engel değildir. (Ayrıca TTK.nun 614. maddesi gereği bonoda kefil, (aval veren) hamile borcun tamamından keşideci gibi sorumlu olup, kefilin takip edilmesi için protesto şart değildir.) Mahkemece yukarıda belirtilen gerekçelerle bu husustaki şikayetin reddi ile borçlunun diğer itiraz nedenleri incelenerek oluşacak sonuca göre bir karar vermek gerekirken yazılı şekilde hüküm tesisi isabetsizdir.
 
 SONUÇ : Borçlu vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İ.İ.K. 366 ve H.U.M.K.’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2008/9156 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16651100)
+
 İcra kefilinin taahhüdü kambiyo taahhüdü niteliğinde bulunmadığından kambiyo senetlerine mahsus haciz yoluyla takipteki dayanak belgenin TTK'nun hükümleri gereğince uygulanması gereken 6 aylık zamanaşımına tabi değildir. İcra kefilinin borcunun kaynağı icra kefaletinden kaynaklandığı bu nedenle İİK'nun 38.maddesinde belirtilen ilam niteliğinde bulunduğu tartışmasız olup, bu gibi hallerde İİK'nun 39.maddesinde belirtilen 10 yıllık zamanaşımına tabi olduğu gözetilmeksizin icra kefili hakkında da icranın geri bırakılmasına karar verilmesi isabetsizdir.
 
 SONUÇ : Alacaklı vekilinin temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK'nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2008/4023 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/71426000)
 
 TTK.nun 613. maddesine göre bononun yüzüne konulan her imza aval niteliğinde olduğundan ve bono üzerine "kefil" ibresi konsa dahi bu, aval olarak nitelendirileceğinden, takip dayanağı senedi kefil sıfatıyla imzalayan muteriz borçluda aval veren sıfatını taşır.
 
@@ -74,6 +84,8 @@ TTK'nun 614.maddesi hükmüne göre aval veren kimin için taahhüt altına girm
 SONUÇ :Borçlu vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK.366. ve HUMK.428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2007/5240 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/71886400)
 
 Hamil, muayyen bir günde ödenmesi gereken poliçeyi (bonoyu) bu tarihte ve bu tarihi takip eden iki iş günü içinde ibraz edebilir. (Prof.Dr. Fırat Öztan Kıy.Ev.Huk. S.674) Gerçekten TTK.nun 615/4 maddesi gereği bononun vadesi muayyen bir gün olarak tesbit olunması halinde, bonoyu tanzim eden keşideci borçlu ödeme zamanında senedin kimin elinde olduğunu bilemeyeceğinden senet hamili TTK.nun 620.maddesi gereği ödenmek üzere bonoyu keşideciye ibraza mecburdur.Bononun vadesinde keşideciye (tanzim edene) ibrazı ile borçlu mütemerrit olur. Senedin vadesinde anılan kanun gereği ibraz olunmadığı ahvalde, keşideci borçlu TTK.nun 624.maddesi gereği masraf ve hasar hamile ait olmak üzere bono bedelini notere tevdi ederek borçtan kurtulur. Bu gereği yerine getirmeyen keşideci borçlunun vadesinde senedin ödenmek üzere kendisine ibraz olunmadığı,vadenin sonradan gerçeğe aykırı olarak doldurulduğuna ilişkin iddiası mercide tartışma konusu yapılamaz.
 
@@ -86,6 +98,8 @@ Vadesinde ibraz olunup da ödenmeyen bononun hamili TTK.nun 637/11. Maddesi gere
 SONUÇ :Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK.366. ve HUMK.428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2007/1283 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/73166500)
 
 Takip konusu bonoda keşideci borçlu olarak A..A..kefil olarak da A. B.nin adı yazılı olduğu ve her ikisi bakımından imzalarının bulunduğu, keşideci borçlu yönünden ise TTK. 688/6. maddesi hükmüne göre tanzim yerinin bulunmadığı, sadece kefil olarak bu bonoyu imzalayan A.B.'nin adresinin Tekirdağ olarak yazılı olduğu görülmektidir. Bu durumda tanzim yeri mevcut olmadığından aynı kanunun 689/son maddesinde öngörülen keşidecinin adı ve soyadı yanında yazılı ve idari birim olarak kabulü mümkün bir yer ismi de bulunmamaktadır. HGK'nın 02.10.1996 tarih ve 1996/12-590-1996/650 karar sayılı kararında da belirtildiği üzere bu durumda dayanak belge kambiyo senedi vasfını taşımaz. Anılan eksiklik mahkemece resen nazara alınarak, İİK'nun 170/a-2 maddesi gereğince takibin iptaline karar verilmesi gerekir. Ayrıca, takip konusu senette muteriz borçlu A. B. aval veren konumunda olup, TTK'nın 614. maddesi hükmüne göre, kimin için taahhüt altına girmiş ise tıpkı onun gibi sorumludur. Lehine aval verilen kimse mutlaka bir bono borçlusu olmalıdır.
 İş bu belgede borçlu olarak gözüken ...'ın imza itirazı kabul edilip, onun yönünden takip durdurulduğundan bonoda sorumlu olarak görülmeyen bir kimse için verilen aval geçersizdir. (prof. Dr. Fırat Özlen-Kıymetli Evrak Hukuk Sahife 802) O halde her iki yönden takibin iptaline karar verilmesi gerekirken yazılı nedenlerle itirazın reddi isabetsizdir.

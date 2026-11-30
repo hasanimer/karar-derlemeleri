@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2019/9114 E., 2020/10018 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/782793600)
+
 Temyize konu kararda; para cezası verilmesine ilişkin encümen kararının iptali, yıkıma ilişkin encümen kararı yönünden ise davanın reddi yolunda verilen İdare Mahkemesi kararının temyiz edilen iptale ilişkin kısmının Danıştay Ondördüncü Dairesinin 24/03/2015 tarih ve E:2014/234, K:2015/2189 sayılı kararıyla bozulması üzerine, bozma kararına uyularak dava konusu yıkım ve para cezası verilmesine ilişkin encümen kararlarının iptaline karar verilmiştir.
 
 …
@@ -39,6 +41,8 @@ Uyuşmazlıkta; İstanbul İli, Ataşehir İlçesi, … Mahallesi, … pafta, �
 Dava konusu işlemlerin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize konu … İdare Mahkemesinin … tarih ve E:…
 
 ## Danıştay 6. D. 2019/9109 E., 2020/10012 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/626716600)
 
 Temyize konu kararda; dava konusu işlemin iptali yolundaki İdare Mahkemesi kararının Danıştay Ondördüncü Dairesinin 21/04/2015 tarih ve E:2013/8970, K:2015/3130 sayılı kararıyla bozulması üzerine, bozma kararına uyularak, uyuşmazlık konusu taşınmaz üzerinde bulunan 50 adet dubleks konut niteliğindeki binada, imar mevzuatına aykırılıkların 06/09/2006 tarihli yapı tatil tutanağı ile tespit edildiği; anılan tutanak esas alınarak davacı hakkında …Belediye Encümeninin 28/09/2006 tarih ve 76/734 sayılı kararı ile 3194 sayılı Kanun'un 32. ve 42. maddeleri uyarınca işlem yapıldığı;
 31/12/2006 tarihli yıl sonu yapı seviye tespit tutanaklarında yapıların gerçekleşme oranının %70 olarak belirlendiği; öte yandan dava konusu işlemin dayanağı niteliğinde olan ve 02/03/2011 tarihinde davalı idare elemanlarınca düzenlenen yapı tatil tutanağında ise, inşaat seviyesinin belirtilmediği, davalı idare tarafından dava dosyasına inşaat seviyesinin arttığına yönelik herhangi bir bilgi ve belge sunulmadığı, davacı tarafından sunulan raporlarda inşaat seviyesinin 2006 yılından bu yana değişmediğinin beyan edildiği, bu bağlamda inşaat seviyesinde değişim olduğuna dair davalı idare tarafından yapılmış herhangi bir tespit bulunmaksızın tekraren yıkıma ve para cezası verilmesine yönelik mükerrer olarak tesis edilen dava konusu encümen kararında hukuka uyarlık bulunmadığı sonucuna varılmıştır.
@@ -59,11 +63,15 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize 
 
 ## Danıştay 6. D. 2020/5096 E., 2020/8366 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/629290500)
+
 Dosyanın incelenmesinden, Balıkesir İli, Edremit İlçesi, …
 Mahallesi, … pafta, … ada, … parsel sayılı taşınmazda ruhsata aykırı imalat yapıldığından bahisle, 3194 sayılı İmar Kanununun 32. maddesi uyarınca aykırılıkların yıkılması, yıkılmadığı takdirde Belediye tarafından yıktırılarak yıkım masrafının davacıdan alınmasına ve aynı Kanunun 42. maddesinin 3. fıkrası uyarınca para cezası verilmesine ilişkin … günlü, … sayılı Edremit Belediye Encümeni kararının iptali istemiyle açılan davada, dava konusu encümen kararının para cezası verilmesine ilişkin kısmının iptali, yıkıma ilişkin kısmı yönünden ise davanın reddi yolundaki İdare Mahkemesi kararının Danıştay Ondördüncü Dairesinin 02/10/2018 tarih ve E:2016/9126, K:2018/5826 sayılı kararıyla bozulması üzerine bozma kararına uyularak, dava konusu encümen kararının ruhsata aykırı imalatın yıkılması, yıkılmaması halinde yıkımın davalı idarece gerçekleştirilmesine ilişkin kısmının iptali, para cezası yönünden davanın reddine karar verildiği, bu kararın davalı idare tarafından temyizen incelenerek bozulmasının istenildiği, ancak istemde bulunulurken gerekli posta ücretinin eksik yatırıldığı, Dairemizce 2577 sayılı İdari Yargılama Usulü Kanununun 48/6. maddesi uyarınca eksik olan …-TL posta
 ücretinin 7 gün içinde yatırılması, aksi halde temyiz isteminden vazgeçilmiş sayılacağı hususunu içeren 30/06/2020 tarihli tezkerenin yazıldığı ve bu tezkerenin usulüne uygun olarak 05/07/2020 tarihinde tebliğ edildiği, verilen süre içerisinde eksik posta ücretinin yatırılmadığı görüldüğünden, yukarıda anılan Kanun hükmü uyarınca temyiz isteminin incelenmesine yasal olanak bulunmamaktadır.
 
 ## Danıştay 10. D. 2016/5204 E., 2020/5419 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/647591300)
 
 …
 
@@ -77,6 +85,8 @@ Dava konusu işlemin iptaline ilişkin … İdare Mahkemesinin … tarih ve E:�
 
 ## Danıştay 1. D. 2014/380 E., 2014/327 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/83894800)
+
 Belediye Encümeninin 3.11.2009 tarihli kararıyla ruhsatsız inşa edilen söz konusu yapı için yıkım kararı alınmasına karşın imar para cezası verilmemesi nedeniyle Belediye Encümeni üyelerinin cezai sorumlulukları bulunduğu belirtilmiş ise de, yapı tatil zaptının 8.9.2009 tarihinde tutulduğu ve Encümen kararının 3.11.2009 tarihinde tesis edildiği, bu tarihte imar para cezası verilmesine dayanak teşkil eden yasal düzenlemenin Anayasa Mahkemesince iptal edilmiş olduğu ve iptal kararının yürürlüğe girdiği, yeni düzenlemenin ise henüz yürürlüğe konulmadığı, bu nedenle anılan tarih itibarıyla yapıyla ilgili olarak imar para cezası verilmesinin yasal dayanağı bulunmadığı, bu itibarla 3.11.2009 tarihli Encümen kararına katılan ..., ..., ...ve ...'a isnat edilen eylemin, haklarında soruşturma yapılmasını gerektirecek nitelikte bulunmadığı anlaşıldığından, adı geçenlerin itirazlarının kabulüyle İçişleri Bakanının... tarih ve Mül.Tef.Ku.Bşk....sayılı kararının; ..., ..., ... ve ... için soruşturma izni verilmesine ilişkin kısmının kaldırılmasına, …
 
 ## Danıştay 14. D. 2012/4887 E., 2013/704 K.
@@ -88,6 +98,8 @@ Düşüncesi : Dava; ruhsatsız yapı nedeniyle söz konusu yapının hissedarı
 Açıklanan nedenlerle, Danıştay Başsavcılığı tarafından yapılan kanun yararına temyiz isteminin kabulü ile İstanbul6.İdareMahkemesince verilen 29.09.2011 günlü, E:2011/1874, K:2011/1355 sayılı kararın, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 51. maddesi uyarınca, hükmün hukuki sonuçlarına etkili olmamak üzere KANUN YARARINA BOZULMASINA …
 
 ## Danıştay 14. D. 2011/10344 E., 2012/9955 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/45633500)
 
 …
 
@@ -103,9 +115,13 @@ Açıklanan nedenlerle, … İdare Mahkemesinin … günlü, E:…, K:… sayıl
 
 ## Danıştay 2. D. 2001/917 E., 2001/1951 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17635800)
+
 Belediye Encümenince … tarihinde … İlçesi, … Mahallesi, … Sokak, … Pafta, … Ada, … Parsel sayılı taşınmaz üzerinde inşaat ruhsatına aykırı olarak yapılan inşaata 3194 sayılı İmar Kanununun 32 ve 42 nci maddeleri uyarınca yıkım ve para cezası uygulanmasına ilişkin karar verildiği, ancak İdarenin mali ve teknik imkansızlıkları nedeniyle yıkma işleminin gerçekleştirilemediği, bilahare işin 22.01.2001 tarihinde ihale edildiği anlaşıldığından, … ve …'in itirazlarının kabulü ile haklarında soruşturma izni verilmesine ilişkin İçişleri Bakanının … gün ve … sayılı kararının kaldırılmasına 6.7.2001 gününde oybirliği ile karar verildi.
 
 ## Danıştay 6. D. 1994/319 E., 1994/1037 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17820000)
 
 YIKIM VE PARA CEZASINA İLİŞKİN ENCÜMEN KARARINA KARŞI ADLİ YARGI YERİNDE AÇILAN DAVA SONUCU SULH CEZA MAHKEMESİNCE YIKIMA İLİŞKİN KARARIN GÖREVLERİ DAHİLİNDE OLUP OLMADIĞI HUSUSUNUN AÇIKLANMASININ GEREKMEDİĞİ YÖNÜNDE VERİLEN KARARIN GÖREV RET KARARI NİTELİĞİNDE OLDUĞU, BU DURUM GÖZÖNÜNE ALINMAKSIZIN İDARE MAHKEMESİNCE VERİLEN SÜRE RET KARARINDA İSABET BULUNMADIĞI HK.\< …
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2021/5726 E., 2023/6452 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008500600)
+
 Dosyanın incelenmesinden, 07/09/2016 tarih ve 29824 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6745 sayılı Kanun ile 2942 sayılı Kamulaştırma Kanununa eklenen Ek 1. maddenin birinci fıkrasında belirlenen 5 yıllık süre dolmadan, uzlaşma ve idari başvuru süreci tamamlanmadan açılan işbu davada işin esası hakkında karar verilmesine hukuken olanak bulunmadığı gerekçesiyle dava hakkında karar verilmesine yer olmadığına yolundaki İdare Mahkemesi kararının, davanın davacıların taşınmazına hukuken el atılmasından değil, imar planında yol ve yeşil alanda kalan ve 3194 sayılı İmar Kanununun 32. maddesi uyarınca yıkılmasına karar verilen yapı, eklenti ve tesisler ile ağaç bedellerinin ödenmemesinden doğduğu ileri sürülen zararın tazmini isteminden kaynaklandığı gerekçesiyle; kaldırılması, dosyanın İdare Mahkemesine gönderilmesine dair verilen … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararı üzerine; ...
 İdare Mahkemesinin … tarih, E:…, K:… sayılı kararıyla, davacıların mülkiyetinde bulunan dava konusu taşınmazın hukuka aykırı şekilde yıkıldığı gerekçesiyle maddi tazminat isteminin kısmen kabulü, fazlaya ilişkin maddi tazminat ile manevi tazminat istemleri yönünden davanın reddine karar verildiği; … Bölge İdare Mahkemesi ...
 İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararı ile de; yapılan imar uygulaması ile davacılara taşınmazdaki payları oranında başka taşınmazdan tahsis yapıldığı, taşınmaz üzerinde bulunan yapının ruhsatsız olduğu ve yapı kullanma izninin de bulunmadığı hususları göz önüne alınarak yapının (bilirkişi raporu ile tespit edilen bedelin %10'u tutarındaki) enkaz bedelinin tazmin sorumluluğunun doğduğunu kabul etmenin hakkaniyete uygun düşeceği gerekçesiyle 2577 sayılı İdari Yargılama Usulü Kanununun 45. maddesinin 4. fıkrası uyarınca davalı idarenin istinaf başvurusunun kabulüne, Mahkeme kararının "maddi tazminat isteminin kısmen kabulü ile 379.292,10 TL tazminatın dava tarihi olan 13/08/2015 tarihinden itibaren işleyecek yasal faiziyle birlikte davalı idarelerce davacılara ödenmesine" ilişkin kısmının kaldırılması, kaldırılan bu kısım hakkında 2577 sayılı Yasa'nın 45/4. maddesi uyarınca yapılan inceleme sonucunda davanın reddine, davacıların istinaf başvurularının reddine karar verildiği anlaşılmaktadır.
@@ -31,6 +33,8 @@ Dosyanın incelenmesinden, 07/09/2016 tarih ve 29824 sayılı Resmi Gazete'de ya
 Mahkeme kararına yönelik olarak yapılan istinaf başvurularının kısmen kabulü, kısmen reddi, sonuç olarak davanın reddi yolundaki temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2022/7773 E., 2023/6218 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008284400)
 
 Dava konusu düzenlemelerin, kararın içeriğinde ayrıntısına yer verilen iddialarla iptali gerektiği ileri sürülmüştür.
 
@@ -48,6 +52,8 @@ Davanın, kararın içeriğinde ayrıntısına yer verilen açıklamalarla reddi
 
 ## Danıştay 6. D. 2022/7771 E., 2023/6217 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008278900)
+
 Uyuşmazlığa konu elektronik haberleşme istasyonlarının imar mevzuatına göre yapı niteliğinde olduğu, dava konusu park alanında bulunan baz istasyonunun 40 metre yükseklikte kule olduğu, bu nedenle baz istasyonlarının kurulumu için imar planı kararı ve yapı ruhsatı gerektiği, bu tür yapıların imar mevzuatı denetimi dışına çıkarılarak imar hukuku yönünden denetimsiz bir alan oluşturulmaya çalışıldığı, Anayasa Mahkemesi kararına aykırı olarak yönetmelikte yapılan düzenlemenin hukuka aykırı olduğu, Danıştay Altıncı Dairesinin yürütmenin durdurulmasına ilişkin kararına rağmen aynı düzenlemenin yapıldığı ileri sürülmektedir.
 
 …
@@ -60,6 +66,8 @@ Getirilen istisnai düzenlemenin, dayanağı 3194 sayılı İmar Kanunu'nun 26. 
 Dava konusu Planlı Alanlar İmar Yönetmeliğinin 62. maddesinin 1 ve 3. fıkraları ile Manavgat Belediye Başkanlığının … tarih ve … sayılı işleminin İPTALİNE …
 
 ## Danıştay 6. D. 2023/694 E., 2023/5915 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1004821600)
 
 …
 
@@ -81,6 +89,8 @@ Davanın yukarıda özetlenen gerekçeyle parselasyon işlemleri yönünden ipta
 
 ## Danıştay 6. D. 2022/7176 E., 2023/5891 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1005577600)
+
 …
 
 … İdare Mahkemesince verilen … tarih ve E:…, K:…, sayılı kararda; dava dosyasındaki bilgi ve belgeler ile bilirkişi raporunun birlikte değerlendirilmesinden, mülkiyeti hazineye ait ve konut alanında olan taşınmazın dava konusu plan değişikliğiyle sosyal tesis alanı olarak belirlendiği, söz konusu değişiklik ile taşınmazın bulunduğu bölgede belirlenen kullanımın erişilebilirlik açısından ve sosyal donatı alanlarının arttırılması ile standartların yükseltilmesi anlamında kamu yararına, şehircilik ilkelerine, planlama esaslarına ve mevzuata uygun olduğu sonucuna varılmıştır.
@@ -99,6 +109,8 @@ Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile an�
 
 ## Danıştay 6. D. 2021/2882 E., 2023/4966 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/994864400)
+
 Dava konusu imar planına karşı yapılan itirazın askı süresi içinde olmasına karşın değerlendirilmeye alınmadığı, uyuşmazlık konusu alanın 2002 onay tarihli 1/1000 ölçekli uygulama imar planında konut alanı olarak planlandığı, 2009 onay tarihli 1/25000 ölçekli nazım imar planında kentsel gelişme alanında kaldığı, önceki imar planlarında konut alanı olarak planlanarak arsa vasfı kazındığı dava konusu edilen 07/07/2020 tarihli İzmir-Manisa Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planı değişikliği ile ağaçlandırılacak alan olarak planlanarak mülkiyet hakkının ihlal edildiği öne sürülmüştür.
 
 …
@@ -112,6 +124,8 @@ Mevkii, … ada, … parsel sayılı taşınmaza ilişkin 07/07/2020 tarihli İz
 dava konusu taşınmazın da içerisinde bulunduğu yaklaşık 49 hektarlık alanın, imar uygulamaların tamamlandığı belirtilerek İzmir-Manisa Planlama Bölgesi 1/100.000 Ölçekli Çevre Düzeni Planında "kentsel gelişme alanı" olarak planlanması talep edilmesi nedeniyle 1/100.000 Ölçekli Çevre Düzeni Planında "kentsel gelişme alanı" olarak düzenlendiği ve taşınmazın halihazırda kentsel gelişme alanı sınırları içerisinde yer alması nedeniyle davacının talebine esas uyuşmazlık konusunun ortadan kalktığı anlaşılmıştır.
 
 ## Danıştay 6. D. 2020/7577 E., 2023/4797 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/995105100)
 
 İdare Mahkemesince; Yerinde yaptırılan keşif ve bilirkişi incelemesi üzerine düzenlenen bilirkişi raporu ile dosyadaki bilgi ve belgelerin birlikte değerlendirilmesinden, dava konusu 1/1000 ölçekli Alsancak Liman Arkası ve Salhane Bölgesi Uygulama İmar Planı ile 11 sayılı maddesinde yer alan plan notları ve 1/5000 ölçekli Yeni Kent Merkezi Nazım İmar Planı Revizyonunun üst ölçekli plan kararlarına, İmar Kanunu, şehircilik ilkeleri, planlama esasları ve kamu yararına uygun olması nedeniyle hukuka aykırılık bulunmadığı sonucuna varıldığı gerekçesiyle davanın reddine, davacının talebinin reddine ilişkin Konak Belediye Başkanlığının 30.04.2013 tarihli işlemine konu talebin yargılama sırasında yerine getirildiği anlaşıldığından davanın bu kısmı hakkında karar verilmesine yer olmadığına karar verilmiştir.
 
@@ -129,6 +143,8 @@ Dosyanın incelenmesinden idare mahkemesi kararında "dava kısmen ret, kısmen 
 
 ## Danıştay 2. D. 2021/3991 E., 2023/3824 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1025569900)
+
 Davalı idare tarafından, mahkeme kararlarının yerine getirilmesinin yasal bir zorunluluk olduğu gibi, yapılan başvuruları yasal süresi içerisinde değerlendirip usul ve yasaya göre işlem tesis etmenin de idare için aynı şekilde zorunlu olduğu, davacı şirketin yapmış olduğu ruhsat başvurunun bu kapsamda ele alınıp, başvuru tarihindeki koşullar dikkate alınarak işlem tesis edildiği, dava konusu alanın yargı kararı neticesinde plansız alan konumuna geldiği, idarenin plan yapma yetkisini kullanmaması gibi bir durumun söz konusu olmadığı, alanın plansız alan konumuna gelmesi üzerine idare tarafından Samsun Büyükşehir Belediye Meclisinin … günlü,… sayılı kararı ile 1/1000, 1/5000 ve 1/50000 ölçekli plan değişiklikleri yapıldığı, dolayısıyla davacının idarenin plan yapma yetkisini kullanmadığı yönündeki iddiasının yerinde olmadığı, davacı tarafından ruhsatsız çalışmaya devam edilmesinin mevzuata aykırı olduğu ileri sürülmektedir.
 
 …
@@ -141,6 +157,8 @@ Uyuşmazlıkta; işyerinin bulunduğu alana ilişkin imar planlarının onaylanm
 … İdare Mahkemesince verilen … günlü, E:…, K:… sayılı kararın, 2577 sayılı İdari Yargılama Usulü Kanunu'nun temyize konu kararın verildiği tarih itibarıyla yürürlükte olan haliyle 49. maddesinin 1/b fıkrası uyarınca BOZULMASINA …
 
 ## Danıştay 6. D. 2023/652 E., 2023/3120 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/988351100)
 
 Ankara İli, Etimesgut İlçesi, …Mahallesi, … ada, … parsel sayılı taşınmazın, imar planında "ortaöğretim alanı" olarak planlanmasına rağmen uzun süredir kamulaştırılmaması nedeniyle mülkiyet hakkının süresi belirsiz şekilde kısıtlandığından bahisle taşınmaz bedeline karşılık olarak 400.000,00-TL tazminatın yasal faiziyle birlikte ödenmesine karar verilmesi istemiyle açılan dava hakkında karar verilmesine yer olmadığı yolundaki İdare Mahkemesi kararına karşı yapılan istinaf başvurusunun reddi yolundaki … Bölge İdare Mahkemesi … İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının Danıştay Altıncı Dairesinin 30/10/2018 tarih ve E:2017/7338, K.2018/8576 sayılı kararıyla bozulması üzerine, bozma kararına uyularak … Bölge İdare Mahkemesi … İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararıyla tarafların istinaf başvurularının kabulü ile mahkeme kararının kaldırılarak yeniden karar verilmek üzere dosyanın mahkemesine gönderilmesi üzerine, davanın reddi yolundaki … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararına karşı yapılan istinaf başvurularının reddine dair …Bölge İdare Mahkemesi …
 İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının Danıştay Altıncı Dairesinin 19/01/2022 tarih ve E:2021/416, K:2022/413 sayılı kararıyla yargılama giderleri ve vekalet ücretine ilişkin kısmının bozulması, tazminat isteminin reddine ilişkin kısmının onanması üzerine, bozma kararına uyularak davacılar tarafından yargılama gideri ve vekalet ücretine ilişkin yapılan istinaf başvurusunun kabulü ile bu kısmın kaldırılmasına dair … Bölge İdare Mahkemesi … İdari Dava Dairesince verilen … tarih ve E:…, K:… sayılı kararın, davalı idare tarafından vekalet ücreti ve yargılama giderleri yönünden, davacılar tarafından esas yönünden usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
@@ -155,6 +173,8 @@ Dosyanın incelenmesinden; Ankara İli, Etimesgut İlçesi, … Mahallesi, … a
 Davalı idarenin temyiz isteminin reddi ile temyize konu … Bölge İdare Mahkemesi … İdari Dava Dairesince verilen … tarih ve E:…, K:… sayılı kararının ONANMASINA …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2023/294 E., 2023/2942 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1089723500)
 
 …
 
@@ -173,6 +193,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin .... İd
 
 ## Danıştay 6. D. 2019/13360 E., 2023/2335 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/992778400)
+
 …
 
 ... İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararda; sosyal altyapı (spor tesisi) alanında kalan dava konusu parselin hizmet etki alanı kapsamında önceki fonksiyonuna eşdeğer bir alan ayrılmadığı, alanda mesleki ve teknik öğretim tesisi ihtiyacı nedeniyle fonksiyon değişikliği yapıldığı belirtilmiş ise de, Milli Eğitim Bakanlığının bu yönde bir talebi ve/veya olumlu bir görüşünün bulunmadığı, plan değişikliği ile yapılaşmaya açılan alanın taşkın önleme yapılaşma bandı içerisinde kaldığı dikkate alınarak zemin yapısı ile ilgili teknik bir araştırmanın yapılmadığı anlaşıldığından, dava konusu imar planı değişikliklerinin kabulüne ilişkin büyükşehir belediye meclisi kararında hukuka ve mevzuata uyarlık bulunmadığı sonucuna varılmıştır.
@@ -187,6 +209,8 @@ Dava konusu işlemin iptaline ilişkin İdare Mahkemesi kararına yönelik yapı
 
 ## Danıştay 13. D. 2023/313 E., 2023/2280 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009969100)
+
 …
 
 …İdare Mahkemesi'nce verilen kararda;
@@ -200,6 +224,8 @@ Uyuşmazlıkta, her ne kadar davacı tarafından satış işlemlerinin hukuka ay
 Davanın yukarıda özetlenen gerekçeyle reddi yolundaki …İdare Mahkemesi'nin …tarih ve E:…, K:…sayılı temyize konu kararında, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde sayılan bozma nedenlerinden hiçbirisi bulunmadığından anılan Mahkeme kararının ONANMASINA …
 
 ## Danıştay 6. D. 2022/3193 E., 2023/2219 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/986958900)
 
 Davanın kısmen kabulü, kısmen reddi yolundaki İdare Mahkemesi kararının Danıştay Altıncı Dairesinin 08/06/2021 tarih ve E:2017/2117, K:2021/7758 sayılı kararı ile bozulması üzerine, bozma kararına uyularak, dava konusu taşınmazın davalı idare tarafından kamulaştırılması nedeniyle davanın konusu kalmadığından karar verilmesine yer olmadığına karar verilmiştir.
 

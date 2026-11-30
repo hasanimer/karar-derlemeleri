@@ -157,6 +157,8 @@ Dava çek iptaline ilişkin olup, mahkemece; davacının keşideci, yani çek he
 
 ## Adana BAM 9. HD 2026/1102 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207151600)
+
 Dava, zayi sebebiyle kıymetli evrak iptali istemine ilişkindir.
 
 Davacı vekili dava dilekçesinde özetle; müvekkili tarafından 600.000,00.TL bedelli kambiyo senedi düzenlendiğini ve dava dışı ...'a verildiğini, senet bedelinin müvekkili tarafından tahsil edildiğini, bu nedenle senedin müvekkiline teslim edildiğini ancak senedin müvekkilinin zilyetliğine geçtikten sonra kaybedildiğini, senedin alacaklı kısmının boş olduğunu, bu nedenle öncelikle teminatsız olarak ödeme yasağı konulmasına ve neticede ilgili kambiyo senedinin iptaline karar verilmesini talep etmiştir.

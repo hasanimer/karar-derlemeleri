@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay İdare Dava Daireleri Kurulu 2019/3344 E., 2021/790 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/789510100)
+
 Plan hükümlerinin "Yenilenebilir Enerji Üretim Alanları" başlıklı 8.37. maddesinde; "Yenilenebilir enerji üretim alanlarında, ilgili kurum ve kuruluşlardan alınan izinler ve Enerji Piyasası Düzenleme ve Denetleme Kurulunca verilecek lisans kapsamında, Çevre ve Şehircilik Bakanlığı'nın uygun görüşü alınması koşuluyla, bu planda değişikliğe gerek kalmaksızın, ilgili kurum ve kuruluş görüşler doğrultusunda hazırlanan imar planlarının ilgili idaresince onaylanmasını müteakip uygulamaya geçilir. Sayısal ortamda bilgi Bakanlığa gönderilir. Kurulmuş kurulacak tesislerde, ilgili mevzuat çerçevesinde çevresel tüm önlemlerin alınması zorunludur." düzenlemesinin yer aldığı, …
 
 …
@@ -30,6 +32,8 @@ Temyize konu kararın, dava konusu planın yukarıda belirtilen kısım dışın
 
 ## Danıştay İdare Dava Daireleri Kurulu 2019/1450 E., 2021/659 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/789505700)
+
 1/100.000 ölçekli Çevre Düzeni Planının Plan Uygulama Hükümlerinin 8.18.5.1 sayılı maddesinde "Enerji üretim alanlarında ilgili kurum ve kuruluşlardan alınan izinler ve/veya enerji piyasası düzenleme kurumunca verilecek lisans kapsamında, bu planda değişikliğe gerek kalmaksızın, imar planlarının ilgili kurum ve kuruluş görüşleri doğrultusunda ilgili idaresince onaylanmasını müteakip uygulamaya geçilir. Onaylı imar planları, sayısal ortamda, bilgi için Bakanlığa gönderilir." hükmüne yer verilmiştir.
 
 …
@@ -37,6 +41,8 @@ Temyize konu kararın, dava konusu planın yukarıda belirtilen kısım dışın
 Kararın, dava konusu planın iptaline yönelik hüküm fıkrasının ONANMASINA itiraz 22 ve 25 (Sindelhöyük kullanım kararı-Kızılırmak'ın kuzeyindeki küçük sanayi sitesi) yönünden oyçokluğuyla …
 
 ## Danıştay 6. D. 2018/5903 E., 2021/244 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/647881000)
 
 Davanın süresinde açılmadığı, davacının dava açma ehliyetinin bulunmadığı, özelleştirme programında bulunan taşınmazlara yönelik her tür ve ölçekteki plan yapma yetkisinin Özelleştirme İdaresi Başkanlığına, onaylama yetkisinin ise Özelleştirme Yüksek Kuruluna ait olduğu, İzmir ili, 38.
 
@@ -49,6 +55,8 @@ Dava dosyasında bulunan bilgi ve belgeler ile bilirkişi raporunun birlikte de�
 1\. 2577 sayılı İdari Yargılama Usulü Kanununun "İvedi yargılama usulü" başlıklı 20/A maddesi kapsamında kalan DAVANIN REDDİNE …
 
 ## Danıştay 6. D. 2015/8583 E., 2020/14077 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/677105300)
 
 Dava konusu işlemde, kararın içeriğinde ayrıntılı olarak yer verilien iddialar doğrultusunda, şehircilik ilkelerine, planlama esaslarına ve kamu yararına uyarlık bulunmadığı ileri sürülmüştür.
 
@@ -67,6 +75,8 @@ Sayılı maddesinde Mahalli Çevre Kurulu kararı ile enerji üretim ve depolama
 Özel kanunlara tabi alanlara ilişkin Plan Uygulama Hükümlerinin 7.12., Termik santrallere ilişkin Plan Açıklama Raporunun 9.4.2.1. ve Plan Uygulama Hükümlerinin 8.3. , 8.23.4., 7.34., 8.14.7., 8.7.4., ... paftası Çanakkale İlinde; ...'nin batısındaki tercihli kullanım alanları ile turizm tesis alanı, ... ve ... arası sulak alan sınırı içindeki gelişme alanı, ... Gelişme Alanı ve Sanayi ve Depolama Bölgesi, ... Paftası; Karakadılar–Durali arası sanayi alanı, ... Paftası; Gönen Barajı Koruma Kuşakları içinde Pazarköy gelişme alanı, ... Paftası; Balıkesir İli, Susurluk Barajı Kuşaklarında Kepsut gelişme alanının Mutlak Koruma Alanı içinde kalan kısım yönlerinden oybirliği, Plan Uygulama Hükümlerinin, 7.35. maddesi yönünden oyçokluğu ile İPTALİNE …
 
 ## Danıştay 6. D. 2017/4396 E., 2020/13581 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/643521000)
 
 İdare Mahkemesince yerinde yaptırılan keşif ve bilirkişi incelemesi neticesinde düzenlenen raporun ve dosyanın incelenmesinden; dava konusu koruma amaçlı imar planlarında koruma kurulu onayı bulunmadığı, bu durumun imar mevzuatına, Kültür ve Tabiat Varlıklarını Koruma Yüksek Kurulu ilke kararlarına ve Koruma Amaçlı imar Planları ve Çevre Düzenleme Projelerinin Hazırlanması, Gösterimi, Uygulaması, Denetimi ve Müelliflerine ilişkin Usul ve Esaslara Ait Yönetmelik hükümlerine aykırı olduğu, dava konusu koruma amaçlı imar planlarının açıklama raporunda, ilgili kurum ve kuruluşlardan görüş alındığı belirtildiği halde raporda, kurum görüşlerinin olumlu ya da olumsuz ne yönde olduğu hususunda bir açıklama bulunmadığı, alandaki arkeolojik değerlerin korunarak kentsel doku ile bütünlük arz edecek şekilde özel bir şekilde planlanma gerektiği, ancak uyuşmazlık konusu koruma amaçlı imar planlarının koruma planı niteliği bulunmadığı, planda yer alan tescilli anıtsal yapılar, tescilli sivil mimarlık örnekleri yapıları, kayıp anıtsal yapılar, kalıntı alanları gibi koruma alanlarının, imar adalarının bütünü içerisindeki fonksiyon alanlarında sadece bulunduğu yer itibariyle gösterildiği, anılan
 planın açıklama raporunda dava konusu planın amacının, alanda çöküntüye uğramış ve ruhsatsız eklentilerle alanın geleneksel gabarisini ve ölçeğini bozmuş, köhneleşmiş yapılaşmaların yeniden yapılandırılması olduğu ve 6306 sayılı Kanun ve ilgili mevzuat kapsamında, zemin ve doğal yapısı bakımından risk taşıyan, yapılaşma dokusu ve kalitesi açısından riskli olan Küçükçekmece Merkez Bölgesinin dönüştürülmesi olduğunun belirtildiği, ancak plan amacı ile çelişecek şekilde, koruma amacına yönelik bir yaklaşım sergilenmediği, bunun aksine yapılaşma yoğunluğunu arttırıcı ve söz konusu alanın tarihi kimliği ile özdeşleşmeyen, alanın kimliğini bozucu plan kararlarının getirildiği, dava konusu koruma amaçlı imar planlarında Ticaret +Hizmet+ Konut alanı kullanımlı imar adalarında belirlenen Emsal:2.25 yoğunluk değerinin yüksek olduğu, ayrıca yapıların maksimum yükseklik değerlerinin de belirtilmediği, bölge için plan raporunda belirtilen tarihi, kültürel, mimari öz değerlerin korunarak tarihi ve kültürel kimliği ile özdeşleşen kayıp anıtsal eserlerin ve önemli sivil mimarlık örneklerinin tarihi dokuya entegre edilmesi yönündeki ilkesel yaklaşımların plan paftalarına yansıtılmadığı sonucuna
@@ -87,6 +97,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2015/5974 E., 2020/13035 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/673461700)
+
 Davaya konu planın aşağıda her bir başlıkta ayrıntılı olarak yer verilen iddialar doğrultusunda şehircilik ilkelerine, planlama esaslarına ve kamu yararına aykırı olduğu ileri sürülmektedir.
 
 …
@@ -102,6 +114,8 @@ Dairemizce yapılan değerlendirmede; 5.36 sayılı plan notunda "Bu plan kapsam
 Dava konusu 1/100000 ölçekli Çevre Düzeni Planının Antalya merkez yerleşmesi ile havaalanı arasındaki ... bölgesi, Antalya ... bölgesi, Antalya Batı Çevre Yolu olarak tanımlanan bölgede ... ve ... Çayları arası Antalya ..., Antalya ... ve Antalya ... ve ..., Isparta ...-... Beldesi, Antalya ...-...-..., ...'ün güneyinde bulunan 2B alanlarının tercihli kullanımına ilişkin plan kararları ile 9.7 sayılı plan notu bakımından oybirliğiyle, 5.36 plan notu bakımından oyçokluğuyla İPTALİNE …
 
 ## Danıştay 6. D. 2016/1179 E., 2020/13032 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/667509200)
 
 Davaya konu planın aşağıda her bir başlık ayrıntılı olarak yer verilen iddialar doğrultusunda şehircilik ilkelerine, planlama esaslarına ve kamu yararına aykırı olduğu ileri sürülmektedir.
 
@@ -121,6 +135,8 @@ Dava konusu 1/100000 ölçekli Çevre Düzeni Planının Isparta Şarkikaraağa�
 
 ## Danıştay 6. D. 2016/11578 E., 2020/11503 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/636249400)
+
 Temyize konu kararda; dava konusu taşınmazın Antalya-Burdur-Isparta Planlama Bölgesi 1/100000 ölçekli Çevre Düzeni Planında "tercihli kullanım alanı" olarak belirlendiği, tercihli kullanım alanının, turizm tesis alanları veya kentsel yerleşme alanı olarak kullanılacak alanlar olarak tanımlandığı, dava konusu taşınmazın tarım alanı olarak belirlenmesinin üst ölçekli plana aykırı olduğu sonucuna varılmıştır.
 
 …
@@ -137,6 +153,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize 
 
 ## Danıştay 6. D. 2016/4424 E., 2020/11296 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/633526400)
+
 Temyize konu kararda; davacılara ait taşınmazın kamulaştırma bedelinin çok yüksek bulunması nedeniyle imar planında okul alanından çıkarılması için … Bakanlığınca davalı idareye başvuruda bulunulması, bu sebepten dolayı kamu yararının kaldırılarak kamulaştırılmasından vazgeçilmesi ve söz konusu yerde 4.200 m² civarında bir ilköğretim alanın düzenleme ortaklık payı (DOP) kesintisi ile karşılandığının belirtilmesi karşısında davacılara ait taşınmaza ilk öğretim alanı için ihtiyaç kalmadığı sonucuna varıldığından, davacıların imar planı değişikliği isteminin reddine ilişkin dava konusu işlemde hukuka uyarlık görülmediği sonucuna varılmıştır.
 
 …
@@ -152,6 +170,8 @@ Temyiz edilen kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulm
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize konu … İdare Mahkemesinin … tarih ve E:…
 
 ## Danıştay 6. D. 2016/1548 E., 2020/10861 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/782804100)
 
 Temyize konu kararda; dava dosyasındaki mevcut bilgi ve belgeler ile mahallinde yaptırılan keşif ve bilirkişi incelemesi neticesinde hazırlanan bilirkişi raporunun birlikte değerlendirilmesinden; plan hükümlerine ilişkin değerlendirmede;
 “Bu plan kapsamındaki alanlarda ihtiyaç olması halinde, güvenlik, resmi-idari, sağlık, eğitim vb. sosyal donatı alanları, kentsel yeşil-rekreasyon, su deposu, trafo, arıtma tesisleri, teknik altyapı alanları, çevre kirliliğinin önlenmesi amacı ile kent veya bölgeye yönelik her türlü atık bertaraf tesisleri ve bunlarla entegre geri kazanım tesisleri, karayolu, denizyolu, enerji üretimi ve iletimine ilişkin kullanımlar için bu planın koruma, gelişme ve planlama ilkeleri doğrultusunda ilgili mevzuat, kurum ve kuruluşların görüşleri dikkate alınarak, çevre düzeni planı değişikliğine gerek olmaksızın, alt ölçekli imar planlarında düzenleme yapılabilir ve onaylanabilir.” şeklinde olan 4.15 sayılı plan hükmünde listelenen (sosyal donatı alanı, idari tesis alanı, entegre geri kazanım tesisi, karayolu, denizyolu gibi) bazı fonksiyonların turizm merkezi olarak gelişmesi istenen ve doğal niteliği gereği koruma hedefleri doğrultusunda ele alınması gereken bir alan için kullanım yoğunluğunu artırıcı olduğu, diğer taraftan, sosyal donatı alanı, rekreasyon alanı, teknik altyapı tesisi gibi fonksiyonların da çevre düzeni planı ölçeğinde karar verilmesi gerekli fonksiyonlar olarak
@@ -171,6 +191,8 @@ Turizm Merkezi bütününe yönelik olması itibariyle uygun olduğu, dava konus
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize konu ... İdare Mahkemesinin … tarih ve E:…
 
 ## Danıştay 6. D. 2016/435 E., 2020/9588 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/628644800)
 
 Temyize konu kararda; dosyadaki bilgi ve belgeler ile yerinde yaptırılan keşif ve bilirkişi incelemesi sonucu düzenlenen raporun birlikte değerlendirilmesinden, plan raporunda, mevcut eğitim tesislerinin metrekare bazında kişi başına düşen eğitim tesis alanı analizinde ilköğretim ve ortaöğretim tesisleri ayrıştırılmayarak birlikte hesaplandığı, ortaöğretim tesisleri lejandına göre yapılması planlanan eğitim tesisinin ortaokul mu yoksa lise mi olarak kullanılacağı tespit edilemediğinden Mekansal Planlar Yapım Yönetmeliğinindeki standartların sağlanıp sağlanamadığına dair hesaplama her iki değer üzerinden de yapıldığı, her iki fonksiyonda da kişi başına düşmesi gereken alan miktarının yetersiz olduğu, davaya konu taşınmazın bulunduğu bölgede başka bir ortaöğretim tesisi de yer aldığından erişilebilirlik açısından ortaöğretim alanına ihtiyaç olmadığı, aynı zamanda plan raporundan dava konusu taşınmazın bulunduğu mahallede bir ortaöğretim tesisinin var olduğu ancak kullanılmadığının belirtildiği, Milli Eğitim Bakanlığının kurum görüşünün plan sürecinde iletilmediği ve plan raporunda yer almadığı, donatının hizmet etki alanının erişilebilirliği olumsuz etkilediği, buna karşın söz konusu
 okul alanıyla eşdeğer hizmet etki alanında dava konusu taşınmazın da içinde yer aldığı alanın okul alanı olarak işaretlendiği, bu durumda aynı hizmet etki alanı içerisinde neden iki adet okul işaretlendiğinin gerekçesinin anlaşılamadığı, dava konusu planda hukuka uyarlık bulunmadığı sonucuna varılmıştır.
@@ -193,6 +215,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize 
 
 ## Danıştay 6. D. 2013/9073 E., 2020/2277 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/677083500)
+
 Dava konusu işlemin aşağıda ayrıntısı yazılı nedenlerle şehircilik ilkelerine, planlama esaslarına ve kamu yararına aykırılık bulunmadığı ileri sürülerek iptaline karar verilmesi gerektiği ileri sürülmektedir.
 
 …
@@ -209,6 +233,8 @@ Bu itibarla, davacının davaya konu 1/25.000 ölçekli çevre düzeni planına 
 Diğer açılardan DAVANIN REDDİNE …
 
 ## Danıştay 6. D. 2013/6220 E., 2018/10656 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1150938800)
 
 Dava konusu edilen yönetmelik hükümlerinin 08.09.2013 tarihli Resmi Gazetede yayımlanan yönetmelikle değiştirilenleri açısından dava hakkında karar verilmesine yer olmadığına karar verilmesi gerektiği, diğer kısımları açısından ise davanın reddi gerektiği savunulmuştur.
 

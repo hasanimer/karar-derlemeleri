@@ -41,6 +41,8 @@ Usûl ve yasaya uygun Bakırköy .... Asliye Ticaret Mahkemesinin .../12/2023 ta
 
 ## İstanbul BAM 13. HD 2026/624 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203688600)
+
 Davacı dava dilekçesinde özetle ... İcra müdürlüğü ...E., .... İcra müdürlüğü...
 
 …
@@ -79,6 +81,8 @@ Usûl ve yasaya uygun İstanbul Anadolu .... Asliye Ticaret Mahkemesinin ..../12
 
 ## Sakarya BAM 7. HD 2026/600 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203720200)
+
 Davalı vekili cevap dilekçesinde özetle; davacı tarafın, davalı ile aralarında kömür teslimi ve nakliyesi konusunda satım sözleşmesi ile anlaştıklarını iddia ettiğini, davada ispat yükünün ise borçlu olmadığını iddia eden borçluya ait olduğunu ancak dava dilekçesinde söz konusu sözleşme sunulmadığı gibi davacının soyut beyanlarından öteye geçmediğini, davalı ile davacı taraf arasında hiçbir şekilde kömür alım satımına ve nakliyesine ilişkin olarak sözleşme yapılmadığını, davalının, davacıya hiç bir şekilde ve hiç bir nedenden kaynaklanan borcu da bulunmadığını, davacı tarafın kötü niyetli ve hukuki dayanaktan yoksun haksız kazanç sağlamak amacıyla iş bu davayı açtığını, yine davacı tarafça kömür alım satımına ilişkin sözleşme sunulmamasının yanında, 15 ton kömürün kendilerine teslim edildiğine dair dosyaya ne bir irsaliye ne de bir fatura ibraz etmediğini, davalı ile aralarında iddia edildiği gibi bir ticari alış veriş ya da taahhüt bulunmadığını, davanın reddine karar verilmesi durumunda alacağın %20'sinden aşağı olmamak üzere tazminata hükmedilmesine karar verilmesini talep etmiştir.
 
 …
@@ -93,6 +97,8 @@ Karşılıklı borç yükleyen sözleşmelerde, temel borç ilişkisindeki para 
 
 ## İstanbul BAM 44. HD 2026/589 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203577700)
+
 İLK DERECE MAHKEMESİ KARARI:İlk derece mahkemesi 2022/255 esas, 2022/826 karar sayılı, 18/10/2022 tarihli kararı ile; "Tüm dosya kapsamına göre davacı vekilinin 01.06.2020 tanzim tarihli, 28.08.2020 vade tarihli 172.000,00-TL tutarlı bono sebebiyle başlatılan icra takibinde, davacı ile davalı İstanbul ili Ümraniye İlçesi ... Mevkii 4434 parsel sayılı 12/100 arsa paylı 2.
 
 …
@@ -105,6 +111,8 @@ Menfi tespit davalarında kural olarak alacaklı olduğunu ispat yükü davalı 
 
 ## İstanbul BAM 12. HD 2026/586 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205007300)
+
 Çekin hatır için verildiği iddiası çekin bedelsizliğine ilişkin olup, davacı davalının uhdesinde bulunan çekin iptalini isteyerek davacıya borçlu olmadığının mahkeme kararıyla belirlenmesini ve çekin bu nedenle iptalini talep etmektedir. Çek davalının uhdesinde olduğundan davacının hukuki koruma talep etmekte menfaati bulunduğu açıktır. Davacının çekin elinden rıza dışı çıktığına ve zayi olgusuna dayalı bir iddiası bulunmamaktadır. Bu durumda somut olayla ilgisi olmadığı halde kıymetli evrakın zayi nedeniyle iptaline davalarında keşidecinin dava açmakta hukuki yararı bulunmadığına ilişkin gerekçe ile davanın reddine karar verilmesi doğru değildir.
 
 …
@@ -112,6 +120,8 @@ Menfi tespit davalarında kural olarak alacaklı olduğunu ispat yükü davalı 
 Davacı vekilinin istinaf başvurusunun kabulüne; İstanbul Anadolu 11. Asliye Ticaret Mahkemesi'nin 2026/151 Esas - 2026/164 Karar sayılı 17/02/2026 tarihli kararının, HMK'nın 353(1)a-4-6 gereği KALDIRILMASINA;
 
 ## İstanbul BAM 44. HD 2026/467 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201929200)
 
 Tekstil arasında 2017 yılından süre gelen ticari ilişkinin mevcut olduğunu, 2017 yılından faturaların tanzim edildiği, bununla beraber ticari defterlere faturaların çek şeklinde bir açıklamayla kayıt yapıldığının görüldüğü, ancak, kayıt detaylarından, sunulan faturalardan ve Bs formlarından çek gibi kayıt yapılan işlemlerin faturalara ilişkin olduğunun anlaşıldığınu, bununla beraber ... şirketinin Ba-Bs formlarında ... şirketi adına düzenlenmiş olan faturaların yer almadığının görüldüğünü, icra dosyasında mübrez dava konusu işyerlerinin bulunduğu binaya ilişkin kira sözleşmesi fotokopisi incelendiğinde, sözleşmenin binanın 1, 2, 3, 5 ve 6'ıncı katları için düzenlendiğini, sözleşmenin başlangıç tarihinin 1.1.2020 olduğu, sözleşmenin "genel şartlar" başlıklı kısmının 6'ıncı maddesinde, kiracının kiralananı kısmen veya tamamen üçüncü kişilere kiralayamayacağı, alt kiraya veremeyeceği, devir ve temlik edemeyeceğinin belirtildiğini, davacı vekili ile yapılan görüşmede, 1 no.lu katın müvekkili tarafından davalı ... şirketine alt kiralamasının yapıldığını beyan edildiği, bunun üzerine, davalı vekilinden bu kiralamaya ilişkin sözleşmenin ibrazı istenmişse de, beklenik makul süre içerisinde
 bu belge ibraz edilmediği, ancak ibraz edilen vergi yoklamalarında ilk etapta (18.10.2019 - 5.2.2019 döneminde) ...'nın 1 iç kapı no.lu yerde, 19.2.2019-30.6.2020 tarihi arasında 2 iç kapı no.lu yerde bulunduğu, 30.6.2020 tarihinde resen terkinin yapıldığı" belirtilmiştir.Bakırköy 5. İcra Mahkemesi'nin ... sayılı istihkak davasında, davacı üçüncü kişi tarafından mülkiyet karinesinin aksinin güçlü deliller ile ispat edilemediği" gerekçesiyle davanın reddine karar verildiği görülmüştür.Bakırköy 5. İcra Mahkemesi'nin ... sayılı istihkak davasında,18/06/2020 tarihli hacze ilişkin açıldığı ve mahkemece karar verilmesine yer olmadığına karar verilmiştir.İstanbul 11. Asliye Ticaret Mahkemesi'nin 2020/286 esas sayılı dosyasında; dava dışı ... Tekstil tarafından davalı ...'a yöneltilen davaya konu edilen çekin istirdadına ilişkin davanın reddine karar verildiği, kararın kesinleştiği anlaşılmıştır. GOP 6.
@@ -125,6 +135,8 @@ Kişinin borcunun üstlenilmesi niteliğinde olduğu, bu nedenle senedin bedelsi
 Usûl ve yasaya uygun Bakırköy 7. Asliye Ticaret Mahkemesi'nin 29/09/2023 tarih ve 2020/408 E., 2023/942 K. sayılı kararına karşı davacı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 15. HD 2026/461 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208365600)
 
 Davalı ... .... Ltd.
 
@@ -146,6 +158,8 @@ Kambiyo senetleri kural olarak soyut borç ikrarı içerdiğinden, menfi tespit 
 
 ## İstanbul BAM 44. HD 2026/455 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202208800)
+
 Çalışma ortamında ... ile ...konuşuyorlardı. ...'ün bir miktar parası varmış. Yatırım amaçlı kamyon almak ve işletmek istiyordu. Ancak (...) belgesi almak için elindeki parası yeterli değildi. En az 7 kamyonu olan (...) belgesini alabiliyordu. ...'ın ise o tarih itibari ile 5 tane kamyonu vardı. ... elindeki birikimine 1 tane kamyon alıp ...'ın (...) belgesinden faydalanmak istediğini söylüyordu. ...'ın da kabul etmesi üzerine ... plaka sayılı kamyonunu ...'ın adına devretti. Karşılığında da kendisini güvence altına almak için açık senet verdi. Aralarında herhangi bir sözleşme yapıp yapmadıklarını bilmiyorum. Senedin teminat senedi olup olmadığını bilmiyorum. Senedin düzenlenmiş halini gördüm. Üzerinde sadece isim ve imza vardı. Başka bir yazı yoktu. Ben bütün bunları ... ve ... konuşurlarken duydum. ...Şti'ndeki işimden de 2014 Eylül ayında ayrıldım. Sonrasında aralarındaki ilişkiyi veya husumete ilişkin görgüye dayalı bir bilgim yoktur. Yukarıda da belirttiğim gibi aralarında herhangi bir yazılı sözleşme yapıldı ise bilgim yoktur. Ben ...'ı iş arkadaşı olarak yüzeysel tanırım.
 Kendisinin telkin altında kalabilecek bir insan olup olmadığını, israf ve savurganlık içerisinde olup olmadığını, herhangi bir kötü alışkanlığı olup olmadığını, insanların tesiri altında kalabilecek birisi olup olmadığını bilmiyorum. Ben sefer dönüşü dinlenip çay içerken kendisi ile oturup konuşurduk, sohbet ederdik, kendisi ile tanışıklığım bu kadardı. İş arkadaşlığından ibarettir. Bu hususta başka bir söyleyeceğim yoktur. Diyeceklerim bundan ibarettir.'' demiştir.Davacı hakkında Bakırköy 9. Sulh Hukuk Mahkemesi'nin 07/04/2022 tarihli 2020/999 Esas, 2022/496 Karar sayılı kararı ile, ...'ın TMK'nun 406. maddesi uyarınca kısıtlanmasına karar verildiği anlaşılmıştır.Dava takip konusu senedin hata hile sonucu serbest iradeyle imzalanmadığı iddiası yönünden irade fesadı nedeniyle hükümsüzlük mutlak def'ine, senetlerin bedelsiz olduğu iddiası yönünden ise şahsi defi'ye dayalı olarak açılmıştır.Kambiyo senetleri temel hukukî ilişkiden bağımsız bir nitelik taşır ve soyut bir borç ikrarı içerir. Bu kapsamda bono; ödeme vaadi niteliğinde bir kambiyo senedidir.
 
@@ -161,6 +175,8 @@ Usûl ve yasaya uygun Tekirdağ Asliye Ticaret Mahkemesi'nin 09/11/2023 tarih ve
 
 ## Diyarbakır BAM 11. HD 2026/370 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202533600)
+
 Davalı taraf davaya cevap vermemiştir.
 
 …
@@ -172,6 +188,8 @@ Kambiyo senetlerine ilişkin menfi tespit davalarında bedelsizlik iddiasının 
 1-) Davalı vekilinin istinaf isteminin KABULÜNE, İlk Derece Mahkemesinin yukarıda anılan kararının 6100 sayılı HMK'nın 353/1-a-6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2026/339 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200281500)
 
 Davacılar vekili asıl davaya ilişkin dava dilekçesinde özetle; dava konusu icra dosyasında ....- ...ve ortağı da borçlu sıfatıyla takip talebinde belirtilmişse de, adi ortaklığın tüzel kişiliği olmadığından aktif ve pasif dava ehliyeti bulunmadığını, bu nedenle, iş bu davada ".... –...ve ortağı"nın davacı olarak gösterilmediğini, tüzel kişiliği bulunmayan adi ortaklık hakkında başlatılan takibin iptaline karar verilmesi gerektiğini, menfi tespit davalarının arabuluculuğa tabi olmaması nedeniyle 2 iş bu dava arabulucuya başvurulmaksızın dava açıldığını, davalı alacaklı ile müvekkilleri arasında 04.10.2018 tarihinde satım sözleşmesi tanzim edildiğini, iş bu sözleşme ile, davalı alacaklı ...- .... ......... Makinası ile, ...-......
 

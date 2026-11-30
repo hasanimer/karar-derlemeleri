@@ -37,6 +37,8 @@ Temyiz olunan İlk Derece Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri
 
 ## Yargıtay 6. HD 2023/4165 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1019185300)
+
 Davalı vekili cevap dilekçesinde özetle; bugüne kadar sözleşmede belirlenen iş planına aykırı davranarak işi kesin teslime sunmayan, işin gecikmesine sebebiyet vererek davalı şirketi ciddi oranda zarara sokan davacı şirkete, davalı şirket tarafından sözleşme konusu işlerin yapımında gecikme olmasına karşın sözleşme ile belirlenen bedeller üzerinde fazlaya ilişkin hakları saklı kalmak koşulu ile 3.295.965,90 TL ödeme yapıldığını, davacı ile davalı şirket defter ve kayıtları incelendiği görüleceği üzere davacının alması gerektiği halde almadığı sarf malzemeleri, ödemesi gerektiği halde ödemediği işçilik ücretlerinin davalı şirket tarafından ödendiğini, tarafların yükümlülükleri sözleşme ile açıkça belirlenmiş olmasına karşın davacının sözleşme ile belirlenen yükümlülüklerini açıkça ihlal ettiğini, davalının davacıdan alacaklı olduğunu, sözleşme ile belirlenen sürelere riayet etmeyen, işi geçici ve kesin kabule sunmayan, yapmış olduğu iş ile ilgili hak edilen tutar üzerinde kendisine ödeme yapılan, sözleşme ile üstlenilmiş olduğu işleri davalı şirket tarafından yerine getirilen davacı tarafça hakkaniyetten uzak ikame edilen işbu davanın reddi gerektiğini, ayrıca davaya konu
 sözleşmenin 17. maddesi gereğince geciken her gün için 400,00 TL cezai şarta hükmedileceği taraflarca kararlaştırıldığını, halihazırda yükümlülüklerini yerine getirmeyerek sözleşme ile belirlenen sürenin uzamasına sebebiyet veren davacı taraf hakkında sözleşme ile belirlenen cezai şart tutarını talep etme haklarını saklı tuttuklarını belirterek, haksız davanın reddine karar verilmesini talep etmiştir.
 
@@ -57,6 +59,8 @@ kısmen kabulüne, davacının, davalıdan bu tutarı talep etmekte haklı oldu�
 
 ## Yargıtay 3. HD 2023/2171 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/963539100)
+
 Davacı; davalı ile ortak olarak düğün salonu işletmek üzere anlaşmaya vardığını, söz konusu ortaklık için davaya konu 60.000,00 TL bedelli çeki davalıya verdiğini, bu hususun davalının da kabulünde olduğunu, yine ortaklık için bir kısım masraflar yaptığını, ortaklık gerçekleşmediği takdirde çekin kendisine iade edileceğinin kararlaştırıldığını, davalının ortaklığa konu düğün salonunun kullanımına dair sözleşmeyi dava dışı şirketle ... başına imzaladığını öğrendiğini, sözleşmeye kendisinin taraf olmadığını, davalının kendisini işletmeye ortak yapmadığını ileri sürerek; ortaklık gerçekleşmediği için davalıya verdiği çekten dolayı borçlu olmadığının tespiti ile çekin iadesini talep etmiştir.
 
 …
@@ -73,6 +77,8 @@ Temyiz olunan Mahkeme kararının 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu
 
 ## Yargıtay 15. HD 2015/5651 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/124739700)
+
 Davacı, taraflar arasındaki sözleşmeye göre davalının Zarf Tipi Ambalaj Makinası yapımını üstlendiğini, süresinde tamamlanmış olarak teslim edilmediği için sözleşmeden dönüldüğünü belirterek sözleşme gereğince verilen 44.500,00 TL nakit paranın tahsili ve sözleşme bedeli olarak verilen ve karşılıksız çıkan 10.000,00 TL bedelli müşteri çekinin iadesini istemiş, davalı makinanın tamamlanıp teslim edildiğini ancak davacının isteği üzerine revize edilmek üzere geri alınıp revize edildiği halde davacının makinayı almayarak temerrüde düştüğünü, ödenmeyen bedel bulunduğunu belirterek davanın reddini savunmuş, mahkemece; davanın kabulüne karar verilmiştir.
 
 …
@@ -85,6 +91,8 @@ SONUÇ: Yukarıda yazılı nedenlerle hükmün temyiz eden davalı yararına BOZ
 
 ## Yargıtay 15. HD 2014/3843 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/105827900)
+
 Yüklenici tarafından açılan asıl davada 27.01.2012 tanzim, 28.05.2012 vade tarihli 20.000,00 TL miktarlı bononun teminat olarak verildiği iddia edilerek bu bononun iadesi de istenmiş, mahkemece sözü edilen senedin davacı yüklenici tarafından davalı işsahibine teminat olarak verildiğinin kanıtlanamadığı gerekçesi ile istem reddedilmiştir. Senedin aslı davalı işsahibinde olup dosyaya ibraz edilmemiştir. Davacı yüklenici tarafından dosyaya ibraz edilen senet fotokopisinin arkasında senedin sözleşme konusu işlerin sözleşmede belirtilen tarihte bitirilmemesi halinde tahsil edilmesi amacı ile verilmiş teminat senedi olduğuna dair açıklama bulunmaktadır. Bu açıklamadan senedin seçimlik cezanın teminatı olarak verildiği anlaşılmaktadır. Seçimlik cezanın talep edilebilmesi için sözleşmenin feshedilmemiş olması gerekir. Sözleşmede aksine hüküm bulunmadığından fesih halinde seçimlik ceza talep edilemez. Sözleşme, 05.03.2012 tarihli ihtar ile davalı iş sahibi tarafından feshedildiğine göre teminat işlevi kalmayan senedin de davacı yükleniciye iadesi gerekirken dosya kapsamına uygun düşmeyen gerekçelerle bu kalem istemin reddi doğru olmamıştır.
 
 …
@@ -92,6 +100,8 @@ Yüklenici tarafından açılan asıl davada 27.01.2012 tanzim, 28.05.2012 vade 
 SONUÇ: Yukarıda 1. bentte yazılı nedenlerle taraf vekillerinin sair temyiz itirazlarının reddine, kararın 2. bentte yazılı nedenlerle davacı-karşı davalı yüklenici, 3. bentte yazılı nedenlerle davalı-karşı davacı işsahibi yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2012/13406 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/806899800)
 
 Dava, menfi tespit davasıdır.
 
@@ -105,6 +115,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 6. HD 2012/8607 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1053840300)
+
 Davada dayanılan ve hükme esas alınan 7.11.2006 başlangıç tarihli ve yirmialtı ay süreli araç kiralama sözleşmesi konusunda taraflar arasında uyuşmazlık bulunmamaktadır. Sözleşmenin özel şartlarında yer alan fesih ve teminat bölümünün 3. maddesinde, kiracının bu sözleşmeden kaynaklanan yükümlülüklerine karşılık 36.530 TL tutarında senet vereceği kararlaştırılmıştır. Bu şart geçerli olup tarafları bağlar. Davacı kiracı da sözleşmenin anılan maddesi gereğince teminat niteliğindeki 36.530 TL bedelli senedi davalı kiralayana teslim etmiştir. Açılan işbu davada, davacı, taraflar arasında sona eren sözleşmeden kaynaklanan diğer alacak kalemlerinin yanı sıra sözleşme hükümlerini yerine getirmiş olması nedeniyle anılan senedin iadesini, mümkün değilse senet dolayısıyla borçlu olmadığının tespitini ve iptalini istemiştir. Yargılama sırasında dava konusu edilen senet davalı tarafından 6.10.2009 tarihli oturumda davacıya teslim edilmiştir. Bu nedenle mahkemece de senet hakkındaki dava konusuz kaldığından bu konuda bir karar verilmesine yer olmadığına hükmedilmiştir.
 Sözleşmedeki özel düzenlenmeden söz konusu senedin bir teminat senedi olduğu, sona eren sözleşme gereği edimlerini yerine getiren davacıya iade edilmesi gerektiği anlaşılmaktadır. Keza davalı tarafından da durum bu şekilde kabul edilerek senet iade edilmiştir. Mahkeme ise yargılama sonunda vermiş olduğu hükümde tüm dava yönünden davacı yararına 3.886.56 TL nispi vekalet ücretine hükmederken dava konusu edilen senet yönünden bir vekalet ücreti takdir etmemiştir. Avukatlık Asgari Ücret Tarifesi’nin 6. maddesine göre anlaşmazlığın davanın konusuz kalması, feragat, kabul ve sulh nedenleriyle delillerin toplanmasına ilişkin ara kararı gereğinin yerine getirilmesinden önce giderilmesi halinde tarife hükümleri ile belirlenen ücretlerin yarısına, karar gereğinin yerine getirilmesinden sonra giderilmesi halinde tamamına hükmolunur. Vekalet ücretinin hangi taraf yararına takdir olunacağının belirlenmesi için öncelikle uyuşmazlıkta hangi tarafın haklı olduğunun saptanması gerekir.
 Bunun için gerekirse yargılamaya devam olunarak toplanan deliller doğrultusunda davanın haksız açılıp açılmadığı ya da davalının davanın açılmasına sebebiyet verip vermediği tespit edildikten sonra Avukatlık Asgari Ücret Tarifesi’nin yukarıda açıklanan düzenlemesi gereğince vekalet ücreti takdiri icap eder. Dosya kapsamı itibariyle davacının söz konusu senedin iadesini isteme hakkının olduğunun anlaşılmasına rağmen mahkemenin, yapmış olduğu değerlendirme sonucu bu konudaki dava haksız açılmış gibi hüküm fıkrasında davacı yararına Avukatlık Asgari Ücret Tarifesi’nin 6. maddesi hükmü gereğince nispi vekalet ücreti takdir etmemesi ve yargılama giderlerini de buna göre bölüştürmemesi doğru görülmediğinden hükmün vekalet ücreti ve yargılama giderlerine hasren bozulması gerekmiştir …
@@ -112,6 +124,8 @@ Bunun için gerekirse yargılamaya devam olunarak toplanan deliller doğrultusun
 SONUÇ: Davacı vekilinin temyiz itirazlarının kabulü ile hükmün yukarıda (2) No’lu bentte yazılı nedenlerle vekalet ücreti ve yargılama giderlerine hasren BOZULMASINA ve Yargıtay duruşması için kendisini vekille temsil ettiren davacı yararına takdir olunan 900 TL vekalet ücretinin davalıdan alınarak davacıya verilmesine …
 
 ## Yargıtay 11. HD 2012/1937 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047563900)
 
 Davalı vekili, davanın yanlızca kötüniyetli veya senedi iktisabında ağır kusuru bulunan kimselere karşı açılabileceğini, sahte imzanın diğer imzaların sıhhatini etkilemeyeceğini belirterek davanın reddini istemiştir.
 
@@ -127,6 +141,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazların�
 
 ## Yargıtay 19. HD 2011/13576 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/809060200)
+
 Davacı vekili asıl davasında müvekkil şirkette meydana gelen hırsızlık sonucu kasadaki 215 adet çekin çalındığını, savcılık soruşturmasının devam ettiğini, bu çekler hakkında İstanbul 9. Asliye Ticaret Mahkemesi’nde 01.11.2005 tarihinde 2005/455 E. ile, İstanbul 10. Asliye Ticaret Mahkemesi’nde 07.11.2005 tarihinde 2005/451 E. ile çek iptalleri davaları açtığını, davalının 2005/455 E.sayılı dosyada 17 adet çek için müdahalede bulunduğunu, davalının bir factoring şirketi olup, çeklerin çalıntı olduğunu ve üzerinde ödeme yasağını bilerek aldığı için kötüniyetli bulunduğunu ileri sürerek 17 adet çekin müvekkili şirkete istirdadını talep ve dava etmiştir.
 
 …
@@ -138,6 +154,8 @@ Asıl dava ve birleşen dava, davacı şirket kasasından çalındığı iddia e
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün taraflar yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2006/12353 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/912081300)
 
 Davacı vekili, müvekkilinin 30.11.2004 tarihli sözleşme ile davalıya ait işletmeyi devir aldığını ve devir bedeli olarak iki adet çek verdiğini, çekleri gününde ödeyemediğini, sözleşmeye göre çeklerin ödenmemesi halinde akdin sona ermesinin ve çeklerin iadesinin kararlaştırıldığını, ancak davalının çekleri iade etmediğini iddia ederek, borçlu olmadıklarının tespitini ve çeklerin iadesini talep ve dava etmiştir.
 

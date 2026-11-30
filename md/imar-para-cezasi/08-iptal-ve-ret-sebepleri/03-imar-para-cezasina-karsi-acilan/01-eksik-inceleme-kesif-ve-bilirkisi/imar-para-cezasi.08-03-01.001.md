@@ -137,6 +137,8 @@ Temyize konu ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin ... tarih ve
 
 ## Danıştay 6. D. 2022/1644 E., 2025/4962 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190461200)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; uyuşmazlığa konu taşınmazın davacı tarafından 22/06/2017 tarihinde satın alındığı, otel olarak kullanılan taşınmazın kira sözleşmesi ile kiraya verildiği, otelin davacıya devri öncesi yine otel kullanımında olduğu, her ne kadar davacı tarafından imara aykırı uygulamaların tarafınca yapılmadığı iddia edilmiş ise de, bu durumu doğrulayan kesin ve inandırıcı delilin dava dosyasına sunulmadığı, tespit edilen ruhsata ve projesine aykırı yapılaşmaların davacı uhdesinde değerlendirilmesi gerektiğinden iddiasına itibar edilmediği, aykırılıkların ruhsat gerektiren yapı vasfında olduğu, davacıya verilen süre içerisinde aykırılıkları gidermediğinin dava dosyası içerisinde yer alan fotoğraf ve belgelerden anlaşıldığı, usulüne uygun olarak tutulan yapı tatil zaptına binaen imara aykırı izinsiz uygulamaların 1 ay süre içerisinde ruhsat ve eklerine uygun hale getirilmesi, aksi halde yıtrırılması yolunda tesis edilen dava konusu işlemde hukuka aykırılık bulunmadığı, temel para cezası ve artırımlar ile (ç) bendi uyarınca verilen para cezasında hukuka aykırılık bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
@@ -150,6 +152,8 @@ Bu durumda; yapı tatil tutanağı ile tespit edilen yapıların davacının ote
 Davacıya ...-TL para cezası verilmesine ilişkin kısmının BOZULMASINA …
 
 ## Danıştay 6. D. 2023/8173 E., 2025/4958 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188683200)
 
 …
 
@@ -170,6 +174,8 @@ Bu durumda; yapı tatil tutanağının davalı idarenin teknik elemanı (fen ele
 Yukarıda özetlenen gerekçeyle dava konusu işlemlerin iptaline ve ödenen ... TL'nin davacıya iadesine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi... İdari Dava Dairesinin ... tarih ve E:...
 
 ## Danıştay 6. D. 2023/308 E., 2025/4760 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194848900)
 
 …
 
@@ -209,6 +215,8 @@ Temyize konu ... Bölge İdare Mahkemesi ...İdare Dava Dairesinin ... tarih ve 
 
 ## Danıştay 6. D. 2022/2270 E., 2025/3400 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183707600)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; uyuşmazlığa konu imalatlara ilişkin düzenlenen ... tarihli ve ... numaralı yapı kayıt belgesinin sonradan güncelleme yoluyla yenilenen ... tarihli ve ... numaralı yapı kayıt belgesinin "(A) ve (G) blokta 31/12/2017 tarihinden sonra ilave inşaat alanı ihdas edilmiş olması" gerekçesiyle Muğla Valiliği Çevre ve Şehircilik İl Müdürlüğü Yapı Kayıt Belgesi Değerlendirme Komisyonunun ... tarihli ve ... sayılı kararıyla iptal edildiği; uyuşmazlığa konu imalatların ruhsat gerektiren esaslı değişiklikler olduğu ve anılan imalatların tespitine ve mühürlenmesine ilişkin 16/09/2019 tarihli yapı tatil tutanağının iptali istemiyle açılan davanın ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla reddedildiği ve bu karara karşı davacı tarafından yapılan istinaf başvurusunun ... Bölge İdare Mahkemesi ...
@@ -247,6 +255,8 @@ Yukarıda özetlenen gerekçeyle dava konusu para cezasının ...-TL'ye ilişkin
 
 ## Danıştay 6. D. 2022/6640 E., 2025/3040 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187767400)
+
 …
 
 ... İdare Mahkemesince verilen... tarih ve E:..., K:... sayılı kararda;
@@ -266,6 +276,8 @@ Temyize konu kararın usul ve hukuka aykırı olduğu iddiasıyla bozulması ger
 Dava konusu işlemlerin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:...
 
 ## Danıştay 6. D. 2022/750 E., 2024/7084 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1130781700)
 
 …
 

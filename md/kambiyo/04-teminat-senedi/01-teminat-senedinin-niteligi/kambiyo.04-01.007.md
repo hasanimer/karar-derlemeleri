@@ -164,4 +164,6 @@ Dairemizce yapılan inceleme sonucunda; dosyadaki belgelere, kararın dayandığ
 
 ## Ankara BAM 22. HD 2026/364 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202578100)
+
 Davacı şirket ile birleşen davada davalı şirket arasında imzalanan 01/03/2013 tarihli sözleşmenin Teminatlar başlıklı 16.maddesinde; "İşbu sözleşme gereği Taşeronun faaliyeti esnasında ve faaliyet kaynaklı olarak resmi kurum ve kuruluşlar ile özel ve tüzel kişi ve kişilerin uğrayabileceği zarar ve ziyan yanı sırada oluşabilecek ceza ve harç tazminat vs. giderlerin karşılanması ve taşeron kaynaklı üretim aksamalarında dolayı ...'in uğrayabileceği zararları teminat altına almak üzere taşeron ...'e 200.000,00 TL bedelli bir seneti teminat senedi olarak verecektir. Ayrıca işbu teminat senedi sözleşme maddelerine uyulmaması durumunda da geçerli olup ayrıca bir ikaz veya ihtar gerek olmaksızın işleme konulacak şekildedir. " hükmünün bulunduğu görülmüştür.

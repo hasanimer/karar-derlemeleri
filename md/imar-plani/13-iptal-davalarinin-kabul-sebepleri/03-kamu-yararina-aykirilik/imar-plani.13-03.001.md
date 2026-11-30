@@ -102,6 +102,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2023/5789 E., 2025/5785 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189941900)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; dosyadaki bilgi ve belgeler ile bilirkişi raporundaki tespitlerin birlikte değerlendirilmesinden; davaya konu alandaki ilkokulun çevresinde 500 metrelik yürüme mesafesi içerisinde planlı ya da mevcut başka ilkokul alanının bulunmaması nedeniyle söz konusu ilkokul alanının yürüme mesafeleri ve hizmet etki alanı açısından uygun konumlandırıldığı, halihazırdaki durumda dahi kişi başına düşmesi gereken ilkokul alanı miktarı sağlanamamışken davaya konu parselin başka kullanımlara dönüştürülmesinin ilkokul alanı standartlarını daha fazla düşüreceği, Zile İlçesi meri imar planlarında davaya konu edilen ... ada ... parselin eğitim tesisleri alanı (ilkokul alanı) ve yol olarak planlanmış olmasının üst ölçekli plan kararlarıyla çelişmediği, planların kademeli birlikteliği …
@@ -163,6 +165,8 @@ Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile an�
 
 ## Danıştay 6. D. 2025/2977 E., 2025/5207 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205704600)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; yerinde yaptırılan keşif ve bilirkişi incelemesi sonucu düzenlenen rapor ile dosyadaki bilgi ve belgelerin incelenmesinden;
@@ -179,6 +183,8 @@ Dava dilekçesinin incelenmesinden ise dilekçenin açıklamalar kısmında dava
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun ... ada …
 
 ## Danıştay 6. D. 2025/4173 E., 2025/5047 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186083500)
 
 …
 
@@ -199,6 +205,8 @@ Bu durumda, plan değişikliğine konu alanda yapıldığı tarihteki mevzuata u
 Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile anılan kararının kaldırılarak yukarıda özetlenen gerekçeyle davanın reddi yolundaki temyize konu ... Bölge İdare Mahkemesi .... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2024/4269 E., 2025/4662 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188866300)
 
 …
 

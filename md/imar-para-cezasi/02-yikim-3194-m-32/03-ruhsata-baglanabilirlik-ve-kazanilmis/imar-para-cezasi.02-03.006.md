@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 14. D. 2014/8119 E., 2017/1558 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/341315400)
+
 …
 
 ... 1. İdare Mahkemesinin ..... günlü, E:....., K:...... sayılı kararının; taraflarca aleyhlerine olan kısımların usul ve yasaya uygun olmadığı ileri sürülerek bozulması istenilmektedir.
@@ -43,6 +45,8 @@ Açıklanan nedenlerle; ..... 1. İdare Mahkemesinin ..... günlü, E:..... K:..
 
 ## Danıştay 14. D. 2014/9839 E., 2017/156 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/333984200)
+
 …
 
 ... İdare Mahkemesinin günlü, sayılı kararının; usul ve yasaya uygun olmadığı ileri sürülerek bozulması istenilmektedir.
@@ -64,6 +68,8 @@ Açıklanan nedenlerle; İdare Mahkemesinin sayılı kararının temyize konu pa
 
 ## Danıştay 6. D. 2012/6627 E., 2013/4485 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/54715500)
+
 …
 
 .... İdare Mahkemesince verilen ... tarihli, E:..., K:... sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
@@ -78,6 +84,8 @@ Mevkii, ... ada, … parsel sayılı taşınmaz üzerine yapılan yapının, ruh
 Açıklanan nedenlerle, .... İdare Mahkemesince verilen ... tarihli, E:..., K:... sayılı kararın BOZULMASINA …
 
 ## Danıştay 14. D. 2011/9985 E., 2011/272 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/45479300)
 
 …
 
@@ -96,6 +104,8 @@ Açıklanan nedenlerle, … İdare Mahkemesinin … günlü, E:…, K:… sayıl
 
 ## Danıştay 6. D. 2006/780 E., 2008/941 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18322800)
+
 …
 
 ... İdare Mahkemesinin ... günlü, E:..., K:... sayılı kararının iptale ilişkin kısmının usul ve yasaya aykırı olduğu ileri sürülerek bozulması istenilmektedir.
@@ -109,6 +119,8 @@ Olayda, yapıların ruhsata bağlanıp bağlanmayacağı bu davanın konusu olma
 Açıklanan nedenlerle, ... İdare Mahkemesinin ... günlü, E:..., K:... sayılı kararının temyiz edilen kısmının yukarıda belirtilen gerekçeyle ONANMASINA …
 
 ## Danıştay 6. D. 2005/1641 E., 2005/5523 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17293100)
 
 …
 
@@ -124,6 +136,8 @@ Açıklanan nedenlerle ... İdare Mahkemesinin ... günlü, E:..., K:... sayıl�
 
 ## Danıştay 6. D. 2003/2824 E., 2004/6883 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17989700)
+
 …
 
 .... İdare Mahkemesinin ... günlü, E:..., K:... sayılı kararının usul ve yasaya aykırı olduğu ileri sürülerek bozulması istenilmektedir.
@@ -137,6 +151,8 @@ Anılan hükümlerin birlikte değerlendirilmesinden, bir yapının ruhsatsız y
 Açıklanan nedenlerle, .... İdare Mahkemesinin … günlü, E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 8. D. 2004/3323 E., 2004/4280 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17933300)
 
 Davacının, … Mahallesi … Sok. … İşhanı No:… adresinde işletmeye açmak istediği işyeri için ruhsat verilmesi istemiyle 17.6.2002 tarihinde yaptığı başvurunun reddine ilişkin davalı idare … Müdürlüğü işleminin iptali istemiyle açılan davada; davacının kiralamış olduğu işyerinde tespit edilen projeye aykırılıklar nedeniyle 3194 sayılı Yasanın 32. maddesi uyarınca yıktırılmasına ilişkin 13.7.1995 gün ve … sayılı Belediye Encümen kararı mevcut ise de, işyeri açma ve çalışma ruhsatı verilirken davacının beyanı esas alınarak verilecek ruhsat sonrasında yapılacak kontrolde İşyeri Açma ve Çalışma Ruhsatlarına İlişkin Yönetmeliğin 7/c maddesinde sayılan şartların aranabileceği ve bu koşullarda görülecek aksaklığın giderilmesi için söz konusu yönetmelikte öngörülen süre verilerek yapılacak kontrol sonrasında gerekli işlemlerin yapılması gerekirken davacının kiraladığı işyerinde tespit edilen projeye aykırılıklar nedeniyle işyerinin İmar Kanunu'nun 32. maddesi uyarınca yıktırılmasına yönelik Belediye Encümen kararı bulunduğundan bahisle tesis edilen işlemde hukuka uyarlık bulunmadığı gerekçesiyle iptal eden ...
 İdare Mahkemesinin … gün ve E:…, K:… sayılı kararının, hukuka aykırı olduğu öne sürülerek, 2577 sayılı Yasanın 49. maddesi uyarınca temyizen incelenerek bozulması istemidir.
@@ -155,9 +171,13 @@ Açıklanan nedenlerle; ... İdare Mahkemesi kararının bozulmasına ve yeniden
 
 ## Danıştay 2. D. 2001/411 E., 2001/1083 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17674800)
+
 Haklarında soruşturma izni verilen … ile …'ün, … A.Ş. tarafından ruhsatsız olarak yapımına başlandığı tespit edilen fabrika inşaatına, 3194 sayılı İmar Kanununun 32 ve 42 nci maddeleri hükümlerini uyguladıkları, sözkonusu inşaatın ruhsata bağlanabilecek nitelikte olması dolayısıyla kamu zararına yol açmamak amacıyla yıkılması yoluna gitmedikleri; fabrika sahipleri tarafından yapı ruhsatı için yapılan başvuru üzerine anılan yerin 3194 sayılı İmar Kanunun 18 inci maddesi uyarınca imar uygulamasına tabi tutulmadığı ve Çevresel Etkileri Önemsizdir Raporu alınamaması nedeniyle yapının ruhsata bağlanmasının sürüncemede kaldığı, bu arada inşaat kaçak olarak tamamlanmış ise de, daha sonra belirtilen eksikliklerin giderilmesi üzerine 4562 sayılı Organize Sanayi Bölgesi Kanunun 4 üncü maddesinin 5 inci fıkrasına göre Organize Sanayi Bölgesince … gün ve … sayılı yapı ruhsatının da verildiği anlaşıldığından, itirazlarının kabulü ile haklarında soruşturma izni verilmesine ilişkin İçişleri Bakanı kararının kaldırılmasına 19.4.2001 gününde oybirliği ile karar verildi.
 
 ## Danıştay 2. D. 2001/246 E., 2001/773 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17667300)
 
 Dosyadaki bilgi ve belgelerin incelenmesinden; İçişleri Bakanı tarafından 1 inci maddeden …, …, …, ile … 2 nci maddeden … ile …, 3 üncü maddeden …, …, …, …, …, …, …, …, …, …, …, …, …, …, …, …, …, …, …, …, …, …, …, …, …, …, …, …, …, ile … hakkında soruşturma izni verilmemesine ilişkin … gün ve … sayılı karara karşı itiraz eden …'nin, 1136 sayılı Avukatlık Kanunu'na tabi bir avukat olmaması nedeniyle …'nin vekili olarak kabul edilemeyeceği için sözkonusu itirazının; 4483 sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun'un 9 uncu maddesi hükmü uyarınca incelenmesine hukuken olanak bulunmadığından incelenmeksizin reddine, 2 nci maddeden … Mahallesi, …
 Caddesi, … pafta, … ada ve … parsel sayılı taşınmaz üzerinde … gün ve … sayılı Yapı Ruhsatı ile … tarafından 3030 sayılı Kanun Kapsamı Dışında Kalan Belediyeler Tip İmar Yönetmeliği'nin 28 inci maddesi hükmüne aykırı biçimde ön ve yan bahçe mesafelerine uyulmadan yapılan yapının, 25.5.1998 tarihli Yapı Tatil Tutanağı ile mühürlenerek durdurulduğu, … gün ve … sayılı Encümen Kararı ile; adıgeçene para cezası verildiği ve yapının ruhsata uygun hale getirilmesi için 1 aylık süre tanındığı, para cezasının 8.7.1998 tarihinde tahsil edildiği, ancak sözkonusu aykırılığın giderilmemesi üzerine … gün ve … sayılı Encümen Kararı ile; yapının 3194 sayılı İmar Kanunu'nun 32 nci maddesi hükmü uyarınca yıkımına karar verildiği fakat adıgeçenin talebi üzerine; … gün ve … sayılı Encümen Kararı ile; sözkonusu taşınmazın … ada ve … parsel sayılı taşınmaz ile tevhid ve ifraz edilmesine kadar yıkım işleminin durdurulduğu, …'nin bu encümen kararına itiraz etmesi üzerine … gün ve … sayılı Encümen Kararı ile; itiraz konusu encümen kararının iptal edildiği,adıgeçenin yapıyı kendisinin yıktıracağını bunun içinde 20 günlük ek süreye ihtiyacı olduğunu belirtmesi üzerine, … gün ve … sayılı Encümen Kararı ile;
@@ -167,12 +187,16 @@ yönünden ise oyçokluğu ile karar verildi.
 
 ## Danıştay 6. D. 1991/2063 E., 1992/4063 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17750800)
+
 Dosyanın incelenmesinden, Bayındırlık ve İskan Bakanlığının 20.4.1990 günlü, 4 sayılı genelgesinde; enerji, sulama, tabii kaynaklar, ulaştırma ve benzeri hizmetlerle ilgili tesisler ve müştemilatın ruhsatlandırılıp, ruhsatlandırılmaması hususunda, mevcut imar planında işlenen ve yapı niteliği taşımayan, karayolu, demiryolu, tünel, köprü, menfez, baraj, hidroelektrik santralı, sulama ve su taşıma hatları, silo gibi tesislerin ve bunların müştemilatı niteliğinde olan kontrol kulübesi, trafo, eşanjör, eleyatör, konveyör gibi yapıların ruhsata tabi olmayacağının belirtildiği, bu durumda dava konusu lojman inşaatlarının, termik santralun müştemilatı olmadığı, bu nedenle, Belediye ve Mücavir Alan Sınırları İçinde ve Dışında PLanı Bulunmayan Alanlarda Uygulanacak İmar Yönetmeliğinin 37.maddesinin 3.fıkrası kapsamında değerlendirilemeyeceği, söz konusu yapıların doğrudan elektrik üretimi ve hizmetiyle ilgili olmadığı ve bu şekliyle müştemilat niteliği taşımayan yapılar için İmar Kanununa göre ruhsat alınması gerektiği açık olup, söz konusu taşınmaz için ruhsat alınmasına gerek olmadığı, ilgili idareye inşaat başlanıldığının bildirilmesinin yeterli olduğu gerekçesiyle dava konusuu işlemin
 iptali yolundaki İdare Mahkemesi kararında isabet görülmemiştir.
 
 Açıklanan nedenlerle ... İdareMahkemesinin ... günlü, ... sayılı kararının bozulmasına karar verildi.
 
 ## Danıştay 6. D. 1988/2982 E., 1990/954 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17860700)
 
 Dava dosyasının incelenmesinden davacının inşaat yaptığı, bu inşaatın yola tecavüzlü olması ve söz konusu parselin imar planında park alanın da kalması nedeniyle 5.11.1986 tarihinde mühürlenerek durdurulduğu, durdurma saptının 7.11.1986 tarihinde davacıya tebliğ edildiği, inşaatın ruhsata bağlanması mümkün olmadığından yıktırılması istendiği davacı tarafından yıktırılmaması üzerine 22.1.1987 günlü encümen kararı ile yıktırılmasına karar verildiği ve 5.2.1987 tarihinde belediye ekiplerince yıkıldığı, davacının daha sonra 11.2.1987 günlü başvurusu ile 3290 sayılı yasaya göre ruhsat isteminde bulunduğu, isteminin reddedilmesi üzerine de bu davanın açıldığı hususlarının anlaşıldığı, bu durum karşısında imar planında park alanında kalan parselde ve yola tecavüzlü şekilde yapılan inşaatın ruhsata bağlanmasının mümkün olmadığı, inşaatın 2981 sayılı Yasa kapsamında kalıp kalmadığının tesbit edilebilmesi amacıyla mahallinde yaptırılan keşif ve bilirkişi incelemesi sonucu düzenlenen raporda yıktırılan inşaatın beton kalıntılarından hangi tarihte yapıldığının tespit edilemeyeceği, diğer bilirkişi tarafından düzenlenen raporda da inşaatın dosyada bulunan belgelere göre 10.11.1985 tarihinden
 sonra yapıldığı hususlarının belirtildiği, anılan raporların ve dosyadaki bilgi ve belgelerin birlikte incelenmesinden inşaatın sözü edilen tarihten sonra yapıldığı ve 2981 sayılı Yasa kapsamında kalmadığı sonucuna varıldığı gerekçesiyle dava reddedilmiş, karar davacı vekili tarafından temyiz edilmiştir.
@@ -182,6 +206,8 @@ sonra yapıldığı hususlarının belirtildiği, anılan raporların ve dosyada
 Dava konusu işlemin iptali istemi ile açılan davanın yukarıda özetlenen gerekçeyle reddi yolundaki temyize konu İdare Mahkemesi kararında, 2577 sayılı İdari Yargılama Usulü Kanununun 49.maddesinin 1.fıkrasında sayılan bozma nedenlerinden hiçbirisi bulunmadığımdan, bozma istemi yerinde görülmeyerek anılan mahkeme kararının onanmasına karar verildi.
 
 ## Danıştay 6. D. 1984/782 E., 1984/2968 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17847400)
 
 Sözü edilen işlemin tesis edildiği tarihte yürürlükte bulunan 2805 sayılı İmar ve Gecekondu Mevzuatına Aykırı Olarak Yapılan Yapılara Uygulanacak İşlemler ve 6785 sayılı İmar Kanununun Bir Maddesinin Değiştirilmesi Hakkında Kanunun 11.maddesinde, imar mevzuatına aykırı yapılarla gecekondular için yapının bulunduğu yerin valilik veya belediyelerine maddede belirtilen esaslara göre başvurulacağı; 12.maddesinde, başvuru işlemleri usulüne uygun tamamlanmış yapıların tespit işlemlerinin 6785 sayılı İmar Kanununun ilgili hükümlerine göre valilik veya belediyeler tarafından oluşturulacak teknik ekiplerce mahallinde öncelik sırasına göre yapılacağı, bu Kanun kapsamına girip de 11.maddedeki süreler içinde başvurusu yapılmayan yapıların Valilik veya belediyelerce elektrik, su ve benzeri kayıtlar üzerinde inceleme yapılarak ve ayrıca mahallinde araştırılarak belirleneceği ve bu maddede belirtilen esaslara göre tesbit edileceği; 14.maddesinde, yapılan tesbitlere göre değerlendirme sonuçları hakkında belediye encümeni veya il idare kurullarınca karar verilmesi gerektiği;
 15.maddesinde, değerlendirme sonuçu kendi parseli içinde olan, imar mevzuatına aykırı yapıların yola veya imar yoluna veya kıyı kenar çizgisine veya 18.maddede belirtilen karayolları yaklaşma sınırına tecavüz durumları yapının tecavüzlü bölümlerini yıktırılıp tecavüz durumu giderildikten ve ayrıca komşu parsele tecavüzlü olanların taraflar arasında anlaşma sağlanarak gerekli işlemlerin tamamladıktan, fen ve sağlık kurullarına ve bu kanunda belirtilen diğer hususlara uygunluğu belirlendikten sonra durumlarına göre muhafazalarına veya ıslah edilerek muhafazalarına karar verileceği, bunlardan inşa halindeki yapıların kat tavan betonu dökülmemiş veya kat tavanı kapatılmamış bölümleri için imar mevzuatına uygun hale getirilmesi kaydı ile inŞaata devam izni verileceği belirtilmiş, 18.maddesinde yıkılacak olan yapılar sayılmıştır.
@@ -199,6 +225,8 @@ proje olup olmadığı hususları ayrıntılı şekilde sorularak, var ise tüm 
 Kanuna aykırı olup, katılan vekilinin temyiz istemi yerinde görüldüğünden İzmir Bölge Adliye Mahkemesi 30. Ceza Dairesinin kararının 5271 sayılı CMK'nın 302/2. maddesi gereği, Tebliğname’ye aykırı olarak, oy birliğiyle BOZULMASINA …
 
 ## Yargıtay 15. HD 2015/457 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/181837900)
 
 3194 sayılı İmar Yasası'nın 21. maddesi hükmü uyarınca, bazı istisnalar dışında, bütün yapılar için belediye veya valiliklerden yapı ruhsatı alınması zorunludur. Yapı ruhsatı ise, ancak projelerine, imar plânı ve yönetmeliğine göre ve resim ve harçları incelenerek verilir. Ruhsatsız veya ruhsat ve eklerine aykırı olarak inşa edilen yapılarda ruhsata aykırılık giderilemiyorsa, 3194 sayılı Yasa'nın 32. maddesi hükmü gereğince, ilgili belediye veya valilikçe inşaat derhal durdurulur ve yasal hale getirilmesi olanaksız ise veya ruhsat veya eklerine ya da imar mevzuatına aykırılık öncelikle yüklenici tarafından giderilemiyorsa bu hali ile yapılan yapının yıktırılmasına karar verilir ve anılan Yasa'nın 42. maddesi hükmü gereğince de yapı sahibine ve yükleniciye ceza yaptırımı uygulanır. İmar Kanunu'ndaki bu düzenlemeler kamu düzenine ilişkin olup mahkemelerce re'sen gözetilmelidir. Emredici hukuk kurallarını içeren 3194 sayılı İmar Yasası hükümlerine göre; yapı ile yapıma izin arasında çok sıkı bir ilişki kurulmuştur. Bu bağı daha inşaata başlamadan alınması zorunlu yapı ruhsatı ile başlamakta ve inşaatın devamı sırasında denetim yolu ile sürmekte ve oturma izni ile de sona ermektedir.
 Az yukarıda açıklandığı üzere; iskân izni alınması yükümlülüğü İmar Yasası'nın 30. maddesi hükmü gereğince, davalı iş sahibine ait ise de; yukarıda özetle açıklanan hukuksal sebeplerle, inşaatın imar mevzuatına uygun şekilde tamamlanması yükümlülüğü yüklenicinin edimleri kapsamındadır.

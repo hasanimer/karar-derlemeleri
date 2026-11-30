@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2025/1658 E., 2025/3970 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191590100)
+
 İstanbul ili, Fatih ilçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmaz üzerinde bulunan otelin bitişiğindeki tescil dışı alana ruhsatsız olarak yapıldığı tespit edilen 432,59 m² büyüklüğündeki yapı için 3194 sayılı İmar Kanunu'nun 42. maddesinin 2. fıkrasının (a) ve (ç) bentleri uyarınca toplam 56.221.542,03-TL idari para cezası verilmesine ilişkin... tarih ve ... sayılı İstanbul Büyükşehir Belediye Encümeni kararının iptali istenilmiştir.
 
 …
@@ -50,6 +52,8 @@ Yukarıda özetlenen gerekçeyle davanın reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 4. D. 2025/721 E., 2025/3435 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191107800)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; dava dosyası içeriği bilgi ve belgeler ile bilirkişi raporu birlikte değerlendirilmesi sonucunda, İstanbul ili, Sarıyer ilçesi, ... Mahallesi, ... Sokak No:... adresinde, tapuda ... ada, ... parsel sayılı taşınmaz üzerinde yer alan Zemin Kat+ 2 Normal Kat+Çekme Katı bulunan betonarme mesken fonksiyonlu yapı yerinde tespit edildiği, söz konusu yapıya ait herhangi bir yapı ruhsatının bulunmadığı, ... tarih ve ... sayılı ...
@@ -68,6 +72,8 @@ Dava dosyasının incelenmesinden; İstanbul ili, Sarıyer ilçesi, ... Mahalles
 Temyize konu ... Bölge İdare Mahkemesi... İdare Dava Dairesinin ... tarih ve E:..., K... sayılı kararının esas yönünden oybirliğiyle, gerekçe yönünden Üye ...'nin karşı oyu ve oyçokluğuyla BOZULMASINA …
 
 ## Danıştay 4. D. 2025/675 E., 2025/3363 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173906000)
 
 …
 
@@ -91,6 +97,8 @@ Temyize konu ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin ... tarih ve
 
 ## Danıştay 6. D. 2024/5290 E., 2025/3031 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183502600)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; olayda, her ne kadar davacı şirketin dosyaya sunduğu 08.02.2022 tarihli uzman görüşünde dava konusu taşınmazdaki aykırılıkların yapının taşıyıcı sistemini etkilemediği yönünde görüş belirtilmiş ise de, ara karar ile taşınmazın mahallinde keşif ve bilirkişi incelemesi sonucunda hazırlanan 28.12.2021 tarihli bilirkişi raporu ile İstanbul Çevre Şehircilik Müdürlüğünce gönderilen 21.06.2022 tarihli ek raporda dava konusu taşınmazdaki aykırılıkların yapının taşıyıcı sistemini etkilediği yönünde görüş belirtildiği, davanın konusu olan uyuşmazlık itibarıyla söz konusu raporun hükme esas alınabilecek nitelikte ve yeterlilikte görüldüğü, hem bilirkişiler tarafından yapılan tespitler hem de dosya yer alan diğer tüm bilgi belgeler dikkate alındığında, davaya konu aykırılıkların taşınmazın taşıyıcı sistemini etkilediği dolayısıyla, davacı şirkete bir yıl yeni iş almaktan men cezası verilmesine ilişkin dava konusu işlemde hukuka aykırılık bulunmadığı sonucuna varılmıştır.
@@ -109,6 +117,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 4. D. 2025/747 E., 2025/2896 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173299000)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; davaya konu yapıdaki esaslı tadilatların ne şekil ve nitelikte olduğuna dair açık ve somut tespitler içermeyen, 3194 sayılı Kanun hükmü uyarınca verilecek para cezasına dayanak olabilecek elverişliliğe ve yeterliliğe sahip olmayan, 2960 sayılı Kanunda öngörülen usule uygun düzenlenmeyen ... tarih ve ... sayılı yapı tatil tutanağına dayalı olarak tesis edilen dava konusu işlemde hukuka uyarlık bulunmadığı sonucuna varılmıştır. Belirtilen gerekçelerle dava konusu işlemin iptaline karar verilmiştir.
@@ -126,6 +136,8 @@ Dairemizin 2025/973 esasına kayıtlı dosyası ile birlikte bakılan dosyanın 
 Temyize konu ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 4. D. 2025/973 E., 2025/2895 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173184300)
 
 İstanbul ili Beşiktaş ilçesi ... Mahallesi ... Sokak No:... ... ada ... sayılı parsel üzerindeki yerde ... tarih ve ... sıra sayılı yapı tatil tutanağı ile tespit edilen imara aykırılıklar ile birlikte binanın tamamının 2960 sayılı Boğaziçi Kanunu'nun 13. maddesinin 1. fıkrasının (a) bendi uyarınca yıktırılmasına ilişkin İstanbul Büyükşehir Belediye Encümeninin ... tarih ve ...-... sayılı kararının iptali istenilmiştir.
 
@@ -170,6 +182,8 @@ Temyize konu ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin ... tarih ve
 
 ## Danıştay 4. D. 2025/1067 E., 2025/2774 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160719400)
+
 …
 
 ... İdare Mahkemesince verilen .. tarih ve E:..., K:... sayılı kararda; dava dosyasında bulunan bilgi ve belgeler ile yaptırılan keşif sonucunda düzenlenen bilirkişi raporunun birlikte değerlendirilmesinden; dava konusu ... tarihli ve ... sayılı yapı tatil tutanağının davalı idare görevlilerince yerinde yapılan denetim sonucunda yapı mahalline asıldığına yönelik şerh konulduğu ve ayrıca anılan tutanağın mahalle muhtarlığına bırakıldığı, ilgili mevzuat uyarınca idare görevlilerince düzenlenen yapı tatil tutanağının yapı yerine asılmasıyla tebliğ edilmiş sayılacağından, bahse konu tutanağın iptali istemiyle 18/04/2023 tarihini izleyen günden itibaren 60 gün içerisinde dava açılması gerekirken, bu tarih geçtikten sonra 18/07/2023 tarihinde açılan işbu davanın belirtilen kısmının süre aşımı nedeniyle esasının incelenmesine olanak bulunmadığı sonucuna varılmıştır.
@@ -199,6 +213,8 @@ anlaşılmakla; söz konusu ruhsatsız imalatlar nedeniyle davacı adına cezala
 Temyize konu ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının ONANMASINA …
 
 ## Danıştay 6. D. 2024/1988 E., 2025/1956 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152324500)
 
 Dava konusu işlemin, zemin katın yıkımına ilişkin kısmı yönünden iptali, 2. katın yıkımı yönünden ise davanın reddi yolundaki İdare Mahkemesi kararının Danıştay Ondördüncü Dairesinin 12/06/2014 tarih ve E:2012/3138, K:2014/6783 sayılı kararıyla bozulması üzerine, bozma kararına uyularak dava konusu işlemin iptali yolundaki İdare Mahkemesi kararının bozulmasına dair Danıştay Ondördüncü Dairesinin 12/10/2017 tarih ve E:2015/3611, K:2017/5263 sayılı bozma kararına uyularak 7143 sayılı Kanununla 3194 sayılı İmar Kanununa eklenen Geçici 16. maddesi uyarınca alınan yapı kayıt belgesine istinaden dava konusu işlemin iptali yolundaki İdare Mahkemesi kararının bozulmasına yönelik Danıştay Altıncı Dairesinin 27/05/2021 tarih ve E:2019/20073, K:2021/7275 sayılı bozma kararına uyularak verilen temyize konu kararda;
 Mahkemelerince mahallinde yaptırılan keşif ve bilirkişi incelemesi sonucunda düzenlenen bilirkişi raporunda özetle, zemin kat inşa tarihi tespit edilemediği yönünde kanaat ve değerlendirmeye yer verildiği, bilirkişi kök ve ek raporları ile dosya kapsamında mevcut tüm bilgi ve belgelerin incelenmesi neticesinde; davacıların murisi tarafından yapılan davaya konu yapının ruhsat gerektirdiği halde ruhsatsız olarak yapıldığı hususunun sabit olduğu ve davacılar tarafından yapının 6785 sayılı Mülga İmar Kanununun yürürlüğe girdiği 17 Ocak 1957 tarihinden önce yapıldığına ilişkin hukuken geçerli bir belge sunulamadığı, bu hususun mahallinde yapılan bilirkişi incelemesi ile de tespit edilemediği görüldüğünden dava konusu işlemde hukuka aykırılık olmadığı gerekçesiyle davanın reddine karar verilmiştir.

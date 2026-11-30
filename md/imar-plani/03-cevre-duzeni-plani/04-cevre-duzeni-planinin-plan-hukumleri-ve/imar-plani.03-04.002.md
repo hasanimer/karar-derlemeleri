@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2020/5285 E., 2024/7974 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159894900)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; imar planlarının ölçeğinin gerektirdiği plan diline ve tekniğine uygun olarak hazırlandığı, ... Gölbaşı Termik Santrali Alanı için ÇED olumlu raporu alınırken mevzuatta belirtilen konular ile ilgili kurum ve kuruluşlardan veriler elde edilip bu veriler kapsamında analiz, etüt ve araştırmaların yapıldığı, sağlık koruma bantlarının gösterildiği, imar planına esas onaylı jeolojik-jeoteknik etüt raporları doğrultusunda yerleşime uygun olan ve olmayan alan sınırlarının plan paftalarında gösterildiği, insan sağlığı ve güvenliği üzerinde doğrudan veya dolaylı olumsuz etkileri olan enerji nakil hatları, dere koruma kuşakları, taşkın risk alanları, afete maruz alanlar ve benzeri alanlara ilişkin kurum ve kuruluş görüşleri doğrultusunda plan notlarının belirlendiği, ...
@@ -45,6 +47,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2023/2293 E., 2024/6769 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1116702200)
+
 Davacı tarafından, dava konusu plan değişikliği ile koruma-kullanma dengesinin sağlanmadığı, eko-turizm alanı olarak planlanan alanların çoğunun zeytinlik alanı olduğu, 3573 sayılı Kanuna göre toplam yapılaşmanın zeytinlik alanının %10'unu geçemeyeceği, dava konusu plan notlarıyla getirilen yapılaşma koşullarının belirsiz ve mülkiyet hakkını sınırlayıcı olduğu ileri sürülmektedir.
 
 …
@@ -57,6 +61,8 @@ Uyuşmazlığa konu çevre düzeni planının plan notlarında, eko-turizm alanl
 
 ## Danıştay 6. D. 2022/6770 E., 2024/5510 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127738700)
+
 Uyuşmazlık konusu taşınmaza ilişkin 13.11.2018 tarih ve 342 sayılı Cumhurbaşkanlığı kararı ile onaylanan 1/5000 ölçekli nazım imar planı ile 1/1000 ölçekli uygulama imar planının yargı kararıyla iptaline karar verildiği, söz konusu yargı kararının gerekleri yerine getirilmeyerek iptal edilen imar planlarının bir benzerinin yapıldığı, dava konusu imar planlarının, İzmir Büyükşehir Bütünü 1/25.000 ölçekli Çevre Düzeni Planının genel ilke ve stratejileri ile plan uygulama hükümlerine, üst ölçekli planlara, planların kademeli birlikteliği ilkesine aykırı olduğu, kurumlarınca verilen görüş dikkate alınmaksızın planlama bölgesi için uzun vadeli olarak öngörülen planlama stratejilerine aykırı bir işlem tesis edildiği, uyuşmazlık konusu parsel gibi gibi kent merkezinde kalan, kamuya ait, kentin olası gereksinimlerinin karşılanması için büyük önem arz eden bu alanların kamusal niteliklerini yitirmesi halinde yeniden kazanımı için yüksek kamulaştırma bedelleri ödenmesi gerekeceğinden bu tür alanların korunması gerektiği, dava konusu imar planlarının şehircilik ilkelerine, planlama esaslarına ve kamu yararına aykırı olduğu ileri sürülerek iptali istenilmiştir.
 
 …
@@ -66,6 +72,8 @@ Dava konusu taşınmaza getirilen arazi kullanım kararlarının, planların kad
 kamu kullanımı ve mülkiyetindeki bir taşınmazın özel mülkiyete konu olmasının kamu yararını zedeleyeceği, getirilen nüfus ve yoğunluğun ulaşım sistemi ve teknik alt yapı üzerindeki etkisini değerlendirmeye yönelik bir analiz ve açıklama bulunmadığı; sonuç olarak, dava konusu imar planlarının imar mevzuatı, üst ölçekli planlar ile planların kademeli birlikteliği ilkesi, şehircilik ilkeleri, planlama esasları ve kamu yararı açısından uygun olmadığı..." saptama ve görüşlerine yer verilmiştir.
 
 ## Danıştay 6. D. 2022/225 E., 2024/5085 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107622600)
 
 …
 
@@ -86,6 +94,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2021/9649 E., 2024/5066 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127489700)
+
 Davacı tarafından özet olarak uzun devreli gelişme planına konu olan alanın değerli bir ekosistem içinde bulunduğu, anılan alanda inşai faaliyetler başlatılarak akabinde insan ve araç trafiğinin daha yoğunlaşacağı, bu kitlesel hareketliliğin olumsuz etkilerinin böylesi değerli bir ekosistemi, doğa, yaşam alanını geri dönülmez şekilde yok edeceği ileri sürülerek dava dilekçesinde ve aşağıda hukuki değerlendirme kısmında tek tek başlıklar halinde değerlendirilen iddialarla dava konusu planın hukuka aykırı olduğu, iptali gerektiği ileri sürülmektedir.
 
 …
@@ -94,6 +104,8 @@ Davacı tarafından özet olarak uzun devreli gelişme planına konu olan alanı
 Bu davada Danıştay Altıncı dairesince verilen yürütmenin durdurulması isteminin kabulü yolundaki yargı kararının gereğinin yerine getirilmesi amacıyla, kış spor alanları ve kayak merkezi gösteriminden vazgeçilerek, plan üzerindeki buna ilişkin sembol ile ilgili plan lejantı kaldırılmış, "Kış Sporu ve Kayak Merkezi"ne ilişkin plan hükmünde, “alanın varsa koruma statüsü veya sit derecesine göre” karar verileceği bölümü çıkarılarak 4.2.21.4 "Kış Sporu ve Kayak Merkezi: Kayak yapılması amacıyla farklı noktalar arasında ulaşıma yönelik teleferik, telesiyej, teleski, telekabin gibi mekanik düzenlemeler ile konaklama tesislerinin yer alabileceği alanlardır." hükmü getirilmiştir.
 
 ## Danıştay 6. D. 2020/11301 E., 2024/4863 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1111997400)
 
 Davacı tarafından, dava konusu çevre düzeni planı değişikliğinin Aliağa ilçesi kentsel gelişiminin 1/25.000 ölçekli çevre düzeni planında “ağaçlandırılacak alan” olarak belirlenmiş olan yöne doğru parçacı sıçramalar ile ilerlemesine öncülük edebilecek nitelikte olduğu ve bu ilerlemenin doğal yapı üzerinde olumsuz etkilere neden olacağı, plan açıklama raporu incelendiğinde, ... parsel sayılı taşınmazda devlet hastanesi yapılacak olması göz önünde bulundurularak, ... parsel sayılı taşınmaz için 1/5000 ve 1/1000 ölçekli planların hazırlandığı, yapılacak olan devlet hastanesine yakın olduğu için hastane çalışanlarına ve hastalara en yakın donatı alanlarına sahip yerleşim alanı olacağının belirtildiği ancak bahsi geçen hastane alanına ilişkin onaylı imar planlarının bulunmadığı, yer seçiminin gerçekleşmesi durumunda bile ihtiyaç duyulacak hizmetlerin karşılanabilmesi için yakın çevrede mevcutta bulunan planlı alanlar olduğu göz önünde bulundurulduğunda, üst ölçekli planlarda da belirlenmemiş yeni bir alanın sadece mülkiyet eksenli olarak planlanmasının planlama mevzuatına açıkça aykırı olduğu, 1/25.000 ölçekli çevre düzeni planında belirlenen kentsel kullanım kararı getirilen alanlar
 dışında kalan ... parsel sayılı taşınmazı da içeren planlama alanında ilave nüfus getirecek yeni bir plan hazırlanmasına ihtiyaç bulunmadığı, bölge nüfusunun ihtiyaç duyduğu alanların (konut, ticaret, donatı alanları vb.) 1/100.000 ve 1/25.000 ölçekli çevre düzeni planlarında belirlenen kentsel yerleşim alanlarından karşılanması gerektiği, bu haliyle plan bütünlüğünü ve plan ana kararlarını bozucu nitelikte olduğu ileri sürülmektedir.
@@ -110,6 +122,8 @@ Davalı tarafından, dava konusu bölgenin 1985 yılında onaylanan planlarda ta
 
 ## Danıştay 6. D. 2024/567 E., 2024/4390 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1091722200)
+
 7.8 sayılı plan notu yönünden, özel kanunlara tabi alanlarda ileride yapılacak değişiklikleri, ölçeği ve kapsamı göz önünde bulundurulmadan tüm değişikliklere yönelik plan değişikliğini işlevsiz bırakmanın şehircilik ve planlama ilkeleri ile bağdaşmayacağı, özel kanunlara yönelik sınır değişikliklerinin kapsamının bugünden bilinemeyeceği, olası bir sınır değişikliğinin planlama alanındaki diğer arazi kullanımlarını da etkileyebileceği, sınır değişikliği yapıldığı zaman plan değişikliğine gerek olup olmadığına mevzuat ve şehircilik ve planlama ilkeleri doğrultusunda karar verilebileceği, 8.36.7, 8.37 sayılı plan notu yönünden, yenilenebilir enerji üretim alanlarında, çevre düzeni planı değişikliği yapılmaksızın imar planları ile uygulamaya geçilebildiği, Mekânsal Planlar Yapım Yönetmeliği, 4, maddede çevre düzeni planlarının tanımlandığı üzere, söz konusu maddenin şehircilik ve planlama ilkelerine aykırı olduğu, mevzuat ile de bağdaşmadığı, yenilenebilir enerji üretim alanı olan hidroelektrik santrallerin (HES) özellikle Karadeniz Bölgesinde, havza ölçeğinde, planlama yapılmadan proje bazlı değerlendirmeler sonucunda hayata geçirilmesinin neden olduğu çevresel tahribatlar göz önünde
 bulundurulduğunda, 1/100.000 ölçekli Çevre Düzeni Planında bu tip arazi kullanım kararlarının değerlendirilmesi gerektiği, dolayısıyla, anılan maddedeki "Bu planda değişikliğe gerek kalmaksızın" bölümünün iptal edilmesi gerektiği, 8.20.1.7 sayılı plan notu yönünden, 1/100.000 ölçekli Kırşehir-Nevşehir-Niğde-Aksaray Çevre Düzeni Planına karşı açılan ve Danıştay Altıncı Dairesinin E:2011/7413 sayılı dosyası kapsamında alınan bilirkişi raporunda söz konusu maddenin mutlak tarım arazilerinde yapılaşmış alanların yayılmasını teşvik edici nitelikte olduğu ve ülkenin nitelikli tarım topraklarının kaybına yol açacağının belirtildiği, dolayısıyla dava konusu maddenin "mutlak tarım arazisi" bölümünün iptal edilmesi gerektiği ileri sürülmektedir.
 
@@ -122,6 +136,8 @@ bulundurulduğunda, 1/100.000 ölçekli Çevre Düzeni Planında bu tip arazi ku
 Anılan planın 7.8 sayılı plan notu yönünden DAVANIN REDDİNE …
 
 ## Danıştay 6. D. 2023/8417 E., 2024/4319 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1093593800)
 
 …
 
@@ -144,6 +160,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2023/1984 E., 2024/4281 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1093614100)
+
 Davalı tarafından, usul yönünden, derdestlik nedeniyle davanın incelenmeksizin reddine karar verilmesi gerektiği, davanın süresinde açılmadığı; esas yönünden, Karayolları Genel Müdürlüğü tarafından yürütülen çalışmalar sonucunda yol güzergahının belirlendiği, planın şematik olduğu ve kesin güzergahın alt ölçekli planlar ile belirleneceği, 23.06.2014 tarihinden bu yana planda değişiklik yapılmadığı, 2018 tarihli plan değişikliklerine davacıların itirazlarının olmadığı savunularak davanın reddi gerektiği ileri sürülmüştür.
 
 …
@@ -151,6 +169,8 @@ Davalı tarafından, usul yönünden, derdestlik nedeniyle davanın incelenmeksi
 Bu durumda 1/100.000 ölçekli çevre düzeni planının niteliği ve plan notları dikkate alındığında, anılan planlarda belirlenen kentsel kullanım alanlarının tamamının yapılaşmaya açılacağı çıkarımının yapılamayacağı, bu sınırların ölçeğin gerektirdiği üzere gelişmenin yönünü gösterecek şekilde şematik olduğu ve kentsel yerleşik alanların yapılaşmaya açılması ya da yeşil alan gibi sosyal donatı alanlarına ayrılmasına ilişkin belirlemelerin alt ölçekli planlarda yapılabileceği kuşkusuzdur.
 
 ## Danıştay 6. D. 2020/4019 E., 2024/3512 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1087359800)
 
 Davacı tarafından, idare mahkemesi tarafından iki farklı bilirkişi raporu olmasına rağmen anılan raporlar arasındaki çelişki giderilmeden karar verildiği bu nedenle idari dava dairesi kararının bozulması gerektiği ileri sürülmektedir.
 
@@ -177,6 +197,8 @@ Daire kararının, 8.22.3 sayılı plan notu yönünden yukarıda belirtilen ger
 
 ## Danıştay 6. D. 2019/1497 E., 2024/2352 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1072295100)
+
 Dava konusu planın aşağıda her bir başlık için ayrıntılı olarak yer verilen iddialar doğrultusunda şehircilik ilkelerine, planlama esaslarına ve kamu yararına aykırı olduğu ileri sürülmektedir.
 
 …
@@ -188,6 +210,8 @@ Hukuki dayanaktan yoksun olduğu ileri sürülen davanın aşağıda ayrıntıs�
 Liman geri sahalarına gelince, dava konusu çevre düzeni planınında liman ve liman geri sahası aynı lejantta tek bir gösterimde düzenlenmiş, plan notlarının 8.18.2.1 sayılı maddesinde, "Bu planda limanlar, yat limanları, çekek yerleri ve balıkçı barınakları büyüklüklerine bağlı olarak alansal veya sembolik olarak gösterilmiştir." kuralına, 8.18.2.2 sayılı maddesinde "Bu alanlarda yapılaşma koşulları; 3621 sayılı Kıyı Kanunu ve ilgili yönetmelikleri çerçevesinde hazırlanacak alt ölçekli planlarda belirlenecektir." kuralına, 8.18.2.3 sayılı maddesinde, "Bu alanlardaki uygulamalarda varsa bütünleşik kıyı alanı planı kararları dikkate alınacaktır." kuralına yer verilmiş, 8.18.3.1 sayılı maddesinde, liman geri sahalarında limanın kullanımına yönelik açık ve kapalı depolama tesisleri yapılabileceği, bu alanlarda hiçbir koşulda sanayi tesisleri yer alamayacağı, üretim yapılamayacağı düzenlenmiştir.
 
 ## Danıştay İdare Dava Daireleri Kurulu 2022/3124 E., 2024/1787 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1122989400)
 
 Planların kademeli olarak uyumlu olması gereği karşısında imar planlarının ve il bütünü için yapılacak çevre düzeni planlarının bölge veya havza bazındaki çevre düzeni planlarına uygun olmasının yasal bir zorunluluk olduğu, planlama esaslarının temelinde öncelikle üst ölçekli planların yapılması ve sonrasında alt ölçekli planların buna uygun olarak hazırlanıp onaylanmasının yer aldığı, ancak ülkemizde bölge ve havza kapsamında yapılan çevre düzeni planlarının yapılmaya başlanmasının çok eski tarihlere dayanmadığı, bu nedenle, çevre düzeni planlarının onayından önce onaylanmış planların hukuki statüsüne ilişkin çevre düzeni planlarında plan notları getirilmesi ihtiyacı doğduğu, özellikle plan notları ile çevre düzeni planının onayından önce onaylanmış bulunan imar planlarının belirli koşullar altında geçerli olduğunun kabul edilmesinin kazanılmış hakların korunması amacıyla öngörüldüğü, dava konusu çevre düzeni planında da bu yönde düzenleme yapıldığı, ayrıca onaylı imar planlarında bu planın ilkeleri ve nüfus kabulleri doğrultusunda uygulama yapılmasının sağlanmasına ilişkin plan notu getirildiği, söz konusu düzenlemenin amacının ise, henüz uygulama yapılmamış alanlarda bu çevre
 düzeni planı ile sağlanmak istenen genel, bütünsel ve sürdürülebilir kararlarla, nüfusun yerleşme alanlarında dengeli dağılımı, korunması gereken alanların yapılaşmadan uzak tutulması gibi planlamanın mümkün olduğunca zedelenmesinin önüne geçilmesi olduğu, …

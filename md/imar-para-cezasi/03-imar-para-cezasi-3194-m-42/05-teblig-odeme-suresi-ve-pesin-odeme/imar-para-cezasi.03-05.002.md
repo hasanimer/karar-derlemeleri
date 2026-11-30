@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay İdare Dava Daireleri Kurulu 2024/68 E., 2025/61 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196486200)
+
 …
 
 in özeti: Antalya ili, Kemer ilçesi, ... Mahallesi, ... ada, ... sayılı parselde imar mevzuatına aykırı imalat yapıldığından bahisle düzenlenen 02/02/2023 tarihli yapı tatil zaptının, 3194 sayılı İmar Kanunu'nun 42. maddesi kapsamında davacının toplam 95.372,79 TL tutarında para cezasıyla tecziyesine ilişkin ... tarih ve ... sayılı Belediye Encümeni kararının ve davacının bu cezaya yaptığı itirazın reddi ile 3194 sayılı Kanun'un 32. maddesi hükmü gereği yapı sahibince mevzuata aykırılıkların yıkılmasına, yapı sahibince yıkılmaması durumunda idarece yıkılarak masrafların tahsiline ilişkin ... tarih ve ... sayılı Belediye Encümeni kararının iptali istenilmiştir.
@@ -54,6 +56,8 @@ Yönetmeliğin davaya konu 7. maddesinin 1. fıkrasında yer alan "tahsilat sür
 
 ## Danıştay 7. D. 2022/3476 E., 2024/4044 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1110691800)
+
 Davacı adına tescilli ... tarih ve ... sayılı, ... tarih ve ... sayılı, ... tarih ve ... sayılı, ... tarih ve ... sayılı, ... tarih ve ... sayılı serbest dolaşıma giriş beyannameleri ile Hindistan'dan ithal edilen eşyanın Hindistan menşeli olduğunun ispat edilemediğinden bahisle, Çin Halk Cumhuriyeti menşeli eşyalar için uygulanan dampinge karşı vergi ve anılan verginin matraha ilave edilmesi suretiyle hesaplanan katma değer vergisi ile 4458 sayılı Gümrük Kanunu'nun 234. maddesinin 1. fıkrasının (a) bendi uyarınca karara bağlanan para cezasına vaki itirazın süre yönünden reddine ilişkin işlemin iptali istemiyle dava açılmıştır.
 
 …
@@ -73,6 +77,8 @@ Bu durumda, davacının internet vergi dairesi portalı üzerinden tebliğe çı
 2.... Bölge İdare Mahkemesi ... Vergi Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 8. D. 2020/3575 E., 2024/3748 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1080700900)
 
 Muğla ili, Köyceğiz ilçesi hudutları dahilindeki S:... sayılı IV (a) grubu maden işletme ruhsatı sahibi davacı hakkında işletme ruhsatına ilişkin ruhsat yürürlük tarihinden itibaren üç yıl içinde işletme izni alınmadığından bahisle 3213 sayılı Maden Kanunu'nun 24. maddesinin 11. fıkrası uyarınca ruhsat yürürlük tarihinden 19.03.2015 tarihine kadar olan dönem için 62.743,00TL, 19.03.2015-19.03.2016 tarihine kadar olan dönem için 62.743,00 TL, 19.03.2016 tarihinden 19.03.2017 tarihine kadar olan dönem için 62.743,00 TL olmak üzere toplam 188.229,00 TL idari para cezası verilmesi ile 2017 yılı işletme ruhsat bedeli ödenmediğinden bahisle Maden Kanunu'nun 13. maddesinin 1. fıkrası uyarınca 25.098 TL olmak üzere davacıya toplam 213.327,00 TL idari para cezası verilmesi ile 2013, 2014, 2015 yılı işletme ruhsat harç borçları ile 2016 ve 2017 yılı işletme ruhsat bedellerinin %70'lik kısımlarının (sırasıyla 14.781,00 TL ve 15.347,00 TL ) tahsili için ilgili vergi dairesine bildirimde bulunulmasına ilişkin Maden ve Petrol İşleri Genel Müdürlüğü'nün ... tarihli ... sayılı işleminin iptali ile ruhsat iptal tarihinin 19.03.2015 olarak düzeltilmesi istenilmiştir.
 
@@ -102,6 +108,8 @@ b) Dava konusu işlemin, 2013, 2014, 2015 yılları işletme ruhsat harç borçl
 
 ## Danıştay 13. D. 2020/2816 E., 2024/2057 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1093777400)
+
 Enerji Piyasası Düzenleme Kurulu'nun (Kurul) ... tarih ve ... kararıyla verilen 1.000.000,00-TL idari para cezasının tahsili amacıyla düzenlenen ... tarih ve ... dosya numaralı ödeme emrinin iptali istenilmiştir.
 
 …
@@ -125,6 +133,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin İdare M
 
 ## Danıştay 7. D. 2022/4667 E., 2024/1459 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1082021300)
+
 Davacı adına 2017 ve 2018 yıllarında tescilli 16 adet serbest dolaşıma giriş beyannamesi muhteviyatı eşyaya ilişkin olarak gözetim uygulaması nedeniyle fazladan ödenen vergilerin mahkeme kararıyla iade edilmesi üzerine davacı tarafından gözetim belgesi ibraz edilmediğinden bahisle 4458 sayılı Gümrük Kanunu'nun 235. maddesinin 1. fıkrasının (c) bendi uyarınca karara bağlanan para cezası ve aynı maddenin 4. fıkrası uyarınca alınan eşyanın gümrüklenmiş değerinin kamuya geçirilmesine dair karar uyarınca kamu borcunun tahsili amacıyla düzenlenen ödeme emrinin iptali istemiyle dava açılmıştır.
 
 …
@@ -144,6 +154,8 @@ Bu durumda, davacının İnternet vergi dairesi portalı üzerinden tebliğe ç�
 2.... Bölge İdare Mahkemesi ... Vergi Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 13. D. 2019/3643 E., 2024/1381 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1089528100)
 
 Rekabet Kurulu'nun (Kurul) ... tarih ve ... sayılı kararıyla davacı şirkete verilen idari para cezasının tahsiline yönelik olarak düzenlenen 8.583.681,22-TL tutarlı ... tarih ve ... takip numaralı ödeme emrinin iptali istenilmiştir.
 
@@ -169,6 +181,8 @@ Davalı idare tarafından, savunma verilmemiştir.
 Davanın reddine ilişkin İdare Mahkemesi kararına yönelik istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi .... İdari Dava Dairesi'nin ... tarih ve E:... K:2... sayılı kararının yukarıda belirtilen GEREKÇEYLE ONANMASINA …
 
 ## Danıştay 4. D. 2023/11602 E., 2023/7549 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1051125000)
 
 Erzurum İli, Pasinler İlçesinde bulunan davacı şirkete ait "İncebel Regülatörü ve HES" tesisinde 24/04/2019 tarihinde yapılan denetimde, aylara göre bırakılması taahhüt edilen can suyunun eksik bırakıldığının tespit edilmesi üzerine, söz konusu fiilin mevcut biyolojik çeşitliliğin ve sulak alanların ekolojik dengesinin tahribatı olarak değerlendirilmesi nedeniyle 2872 sayılı Çevre Kanunu'nun 9. maddesinin 1. fıkrasının (a) bendinin ihlal edildiğinden bahisle, aynı Kanun'un 20. maddesinin 1. fıkrasının (k) bendi ile 2. fıkrası uyarınca 180.489,00-TL para cezası verilmesine ilişkin … tarih ve … sayılı Tarım ve Orman Bakanlığı 13.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 19. HD 2010/12703 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/813740500)
+
 Davacılar vekili, müvekkillerinden ...’ın bankadan kredi almak istediğini, kredinin davalı tarafından bankadan alınıp müvekkiline verildiğini, müvekkili ...’ın davalıya bir adet bono verdiğini, davalının senede şirketin ismini yazarak takibe geçtiğini, senedin sonradan doldurulduğunu ve şirket kaşesinin daha sonra senede ilave edildiğini ileri sürerek icra takibinin iptaline, borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili cevabında, davacının iddiasının gerçek dışı olduğunu, senet düzenlenirken davacı ...’ın senedi imzaladıktan sonra müvekkiline verdiğini, müvekkilinin talebi üzerine şirket kaşesini senede vurduğunu, takip konusu senedin kambiyo senedi niteliğinde olduğunu belirterek davanın reddini istemiştir.
@@ -34,6 +36,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 12. HD 2010/12598 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/66000100)
+
 TTK. nun 322. maddesi gereğince, şirket kaşesi ile birlikte atılan imzanın şirketi sorumlu kılabilmesi için, imzanın şirketi borç altına sokmaya yetkili kişiler tarafından atılması zorunludur. Ayrıca, TTK. nun 730/3. maddesi gereğince çekler hakkında da uygulanması gereken aynı Kanun'un 590. maddesi gereğince “temsile selahiyetli olmadığı halde” temsilci sıfatı ile imza eden kişinin çekten dolayı şahsen sorumlu olduğunun kabulü gerekir. Bu nedenle, alacaklı, borçlu şirketi temsile yetkisi bulunmadığı halde, şirket adına çekleri ciro ettiğini iddia ettiği yetkisiz kişi hakkında takip yapabilir. Ancak bunun için alacaklı tarafından, yetkisiz temsilci hakkında usulüne uygun takip talebi düzenlenip, harç yatırılarak takip başlatılması zorunludur. Somut olayda 25.05.2007 tarihli takip talebinde, V. Ç.borçlu olarak gösterilmediğinden, hakkında usulüne uygun takip talebi bulunmayan adı geçene, daha sonra tebliğ edilen ödeme emri yok hükmünde olup, her hangi bir sonuç doğurmaz.
 
 …
@@ -41,6 +45,8 @@ TTK. nun 322. maddesi gereğince, şirket kaşesi ile birlikte atılan imzanın 
 SONUÇ :Borçlu vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK.366. ve HUMK.428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2010/3950 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/65364100)
 
 634 sayılı Yasanın 35. maddesinde yöneticinin görevleri ayrı ayrı gösterilmistir. Bu görevler anagayrimenkulun yönetimi ile ilgili olup, yonetimin gerektirdigi ortak giderlerı yapmak yetkisini de içermektedir. Yönetici yasadan aldığı temsil yetkisine dayanarak çeşitli sözleşmeler kurulabilir. İşte bu sözleşmeden doğan uyuşmazlıklarda yönetici dava açabileceği gibi, yöneticiye karşı da dava açılabilir. Şu hususta belirtilmelidir ki yönetici vekaletname ile tayin edilen bir vekil gibi değildir. Yasal bir temsilci olup yetkisini yasadan almaktadır. Bu sıfatla yaptığı sözleşmeden dolayı kendisine husumet yöneltilebilir. Öte yandan kat malikinin veya kat malikleri kurulunun ayrı bir tüzel kişiliğinin bulunmaması, yöneticinin özel kanundan doğan temsil yetkisini ortadan kaldırmaz. Sonuç olarak denilebilir ki, yöneticinin temsil yetkisine giren işlerden dolayı ücüncu kişilerle yaptığı sozleşmelerden dogan uyusmazlıklarda, aktıf ve pasif dava(icra takibi) ehliyeti bulunmaktadır. Aksinin benimsenmesi durumunda ise, bu kez üçüncü kişilerin yönetici ile sözleşme yapmaktan kaçınacakları ve bundan kat maliklerinin zarar görecekleri kuşkusuzdur.
 Somut olayda takip dayanağı çekin alacaklı ile yönetim arasında düzenlenen sözleşmeden kaynaklanan edimin yerine getirilmesi(ödeme) amacıyla verildiği tarafların kabulünde olduğuna göre bu çekin tahsili amacıyla yönetim aleyhinde icra takibi yapılmasında yasaya aykırılık yoktur.
@@ -51,6 +57,8 @@ SONUÇ :Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararın�
 
 ## Yargıtay 12. HD 2009/9825 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/68882300)
+
 TTK.nun 688/7. maddesi gereğince, takip konusu belgenin kambiyo senedi vasfını taşıması için (....senedi tanzim edenin imzasını) ihtiva etmesi zorunludur. Anılan maddede sorumluluk için sadece imzadan sözedilmiş, pul üzerinde ve açıkta birden fazla imzanın bulunması koşul olarak kabul edilmemiştir. Somut olayda takip borçlularının 22.01.2008 tarihinde icra dairesine verdikleri itiraz dilekçesinde, senet altındaki imzaya itiraz etmiş olmalarına rağmen, vekilleri aracılığı ile icra mahkemesine verdikleri 10.4.2008 tarihli dilekçede, senetteki şirket kaşesi üzerindeki imzaların borçlu şirket yetkilisi K. A..'e ait olduğunu, bu nedenle imzaya itirazlarından vazgeçtiklerini bildirdikleri görülmektedir. AdI geçenin, borçlu bölümünde şirket kaşesi üzerindeki imzadan ayrı ikinci bir imzası da bulunduğuna göre borçtan şahsen sorumlu olduğunun kabulü gerekir.
 
 …
@@ -58,6 +66,8 @@ TTK.nun 688/7. maddesi gereğince, takip konusu belgenin kambiyo senedi vasfın�
 SONUÇ :1-Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK.366. ve HUMK.428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2008/13332 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/71143500)
 
 Alacaklının kambiyo senetlerine mahsus haciz yoluyla başlattığı takipte örnek 10 ödeme emri borçluya 4.2.2006 tarihinde tebliğ edilmiş, borçlu yasal süreden sonra 7.5.2007 tarihinde İcra Mahkemesine ödeme emri tebliğinin usul ve yasaya aykırı olduğunu ileri sürmüş, usulsüz tebliğe de 30.4.2007 tarihinde iş yerinde yapılan hacizle haberdar olduğunu ve icra takibine dayanak senedin icra kasasına alınmadığını da şikayet yoluyla bildirmiştir. Bu durumda öncelikle yapılması gerekli iş tebliğ işleminin usulüne uygun olup olmadığı yönünden şikayeti inceleyerek şikayetin süresinde olduğunun tespiti halinde senet aslı icra kasasına alınmamış ise ödeme emrinin iptaline karar vermekle yetinmek gerekirken yazılı şekilde sonuca gidilmesi doğru değildir.
 Zira İİK.nun 168/1. maddesinde icra müdürü senedin kambiyo senedi olduğunu ve vadesinin geldiğini görürse borçluya senet sureti ile birlikte hemen bir ödeme emri gönderir hükmü karşısında icra müdürünün anılan maddedeki denetimi yapmaması halinde borçluya kambiyo senetlerine mahsus haciz yoluna ilişkin ödeme emri gönderilmesi halinde borçlunun İİK.nun 168/3.maddesinde belirtildiği gibi 5 gün içinde bu eksikliği İcra Mahkemesi nezdinde ileri sürme hakkı tanınmıştır. Bu 5 günlük hak düşürücü süre İİK.nun 168/1.maddesi gerekçe yapılarak şikayet süresiz olarak kabul edilemez. Bu durumda Mahkemece yukarıda açıklanan gerekçelerle öncelikle tebligatın usulsüzlüğüne ilişkin şikayeti inceleyip oluşacak sonuca göre bir karar vermek gerekirken kamu düzenine ilişkin hak düşürücü süreler ber taraf edilerek süresiz şikayet hakkı olduğundan bahisle yazılı şekilde sonuca gidilmesi doğru değildir.
@@ -70,6 +80,8 @@ SONUÇ :Borçlu vekilinin karar düzeltme isteminin kabulü ile Dairemiz bozma k
 
 ## Yargıtay 12. HD 2008/4893 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/72337700)
+
 Takip dayanağı bononun borçlu şirketin münferit temsilcisi N. K. tarafından şirket kaşesi üzerine ve açığa imza atılmak suretiyle düzenlendiği anlaşılmaktadır. TTK.nun 690. maddesi göndermesiyle bonolar hakkında uygulanması gereken aynı kanunun 589. maddesi gereğince, şirketin münferit temsilcisinin şirket kaşesi dışında senet üzerinde atmış olduğu diğer imzanın kendisini sorumluluktan kurtaracağı düşünülemez. Senet üzerinde iki adet imza bulunması nedeniyle ve bu imzanın da inkar edilmediği de gözetlerek imzalardan birinin N. K. adına atıldığının kabulü gerekir.
 
 …
@@ -77,6 +89,8 @@ Takip dayanağı bononun borçlu şirketin münferit temsilcisi N. K. tarafında
 SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İ.İ.K. 366 ve H.U.M.K.’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 19. HD 2008/94 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885921500)
 
 Dava, davacı şirketin münferiden temsile yetkili ... tarafından şirket adına açılan ve davalıya borçlu olunmadığının belirlenmesini içeren menfi tespit davasıdır.
 
@@ -93,6 +107,8 @@ Mahkemece yapılan yargılama sonucu, davalının ibraz ettiği ve şirket kaşe
 SONUÇ:Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 12. HD 2007/5548 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/72334000)
 
 TTK.nun 688/7. maddesine göre, takip konusu belgenin kambiyo senedi niteliğini taşıması için (... senedi tanzim edenin imzasını)içermesi zorunludur. Anılan maddede sorumluluk için sadece imzadan söz edilmiş, pul üzerinde ve açıkta birden fazla imzanın bulunması koşul olarak kabul edilmemiştir. Takibe dayanak bonoda keşideci borçlunun şirket kaşesi üzerinde ve ayrıca pul üzerinde olmak üzere iki imza bulunmaktadır. O halde, borçlu şirket temsilcisi olan kişinin, şirket kaşesi yanındaki imzadan ayrı, ikinci bir imzası daha bulunduğuna göre, imzalardan birinin şirket, diğerinin de imza sahibi şahsı adına atılmış olduğunun ve borçtan şahsen de sorumlu olduğunun kabulü zorunludur. Zira senetteki borçtan sorumlu olmak için keşidecinin tek imzası yeterli olup birden fazla imza atılmasına gerek yoktur.
 
@@ -174,6 +190,8 @@ O halde mahkeme yapılacak iş; daha önceki ilamımızda belirtildiği gibi dav
 
 ## İzmir BAM 11. HD 2026/584 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203048600)
+
 Dava, kambiyo takibine konu bonodan kaynaklı menfi tespit istemine ilişkin olup, ilk derece mahkemesince yukarıda yazılı gerekçeyle davanın kabulüne karar verilmiştir.
 
 …
@@ -200,6 +218,8 @@ Dava, yetkisiz kişinin keşide ettiği çeke dayalı olarak yetkisiz temsilci h
 
 ## Kayseri BAM 6. HD 2026/571 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197906000)
+
 TTK m. 371/3 uyarınca temsil yetkisinin birlikte kullanılmasına ilişkin tescil ve ilan edilmiş sınırlamalar üçüncü kişilere karşı ileri sürülebilir niteliktedir. Kambiyo senetleri bakımından temsil ve yetki rejimi çok daha katı yorumlanır; şirket adına kambiyo taahhüdünde bulunabilmek için temsil koşullarının eksiksiz sağlanması gerekir. TTK m. 678 ve bonolar bakımından TTK m. 778 gereğince, temsile yetkisi olmadığı hâlde temsilci sıfatıyla kambiyo senedine imza atan kişi, o kambiyo taahhüdünden bizzat ve şahsen sorumlu olur; şirket adına geçerli bir borç doğmaz. Bu nedenle senetlerin şirketi bağladığı ve şirket aleyhine ihtiyati haciz koşullarının oluştuğu kabul edilemez.
 
 …
@@ -207,6 +227,8 @@ TTK m. 371/3 uyarınca temsil yetkisinin birlikte kullanılmasına ilişkin tesc
 KAYSERİ 1. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 25/12/2025 tarihli , 2025/755 D. İş E. - 2025/754 D. İş K. sayılı ek kararına karşı, itiraz eden karşı taraf borçlu ... LİMİTED ŞİRKETİ vekilince yapılan istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2026/488 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203981500)
 
 Davacı vekili ; müvekkili şirketin tek imza yetkilisinin 2021 yılı Ağustos ayında itibaren Ukrayna asıllı ... olduğunu, şirket kayıtlarında yer almayan birtakım senetler üzerinden şirket ile hiçbir ticari ilişkisi bulunmayan kişilerce alacak iddiasında bulunulduğunu, davalı tarafından takibe konu 08/11/2019 tanzim ve 08/02/2020 vade tarihli 24.200 USD bedelli senede dayanılarak Bakırköy 7. Asliye Ticaret Mahkemesi’nin 2021/324 D.İş sayılı dosyasıyla ihtiyati haciz kararı alındığını, bu kararın Bakırköy 12. İcra Müdürlüğü’nün ... sayılı dosyasında icraya konulduğunu, senedin sahte olduğunu , müvekkili şirketin söz konusu senet nedeniyle davalılara borçlu olmadığını ileri sürerek davanın kabulünü talep etmiştir.Bakırköy 12.
 
@@ -224,6 +246,8 @@ Bakırköy 5. Asliye Ticaret Mahkemesi'nin 10/07/2023 tarih, 2021/1014 E. 2023/6
 
 ## İstanbul BAM 44. HD 2026/172 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192701200)
+
 Davalı vekili cevap dilekçesinde özetle; müvekkilinin 6361 Sayılı Finansal Kiralama, Faktoring ve Finansman Şirketleri Kanunu kapsamınsa lisanslı olarak Faktoring Hizmeti vermekte olduğunu, dava konusu çekin bankaya ibrazı ve sonrasında icra takibine konu edilmesi sürecinde davacı şirket ortakları ... ... ve ... ...'in bilgilendirildiğini, sonrasında çek bedeli ödenmediği için müvekkilinin çeki icra takibine koyduğunu, davacı, yapmakta olduğu inşaatın ... yapımına ilişkin ticari bir iş ilişkisi içerisinde ciranta ...'e bu çeki verdiğini, ancak yaşadıkları uyuşmazlık sebebiyle çekteki imzaya itiraz ettiğini, çek yaprağının sanki iradeleri dışında ellerinden çıkmış ve doldurulmuş gibi bir izlenim oluşturmaya çalışıldığını, Müvekkilinin müşterisi ... - ... ...
 
 …
@@ -235,5 +259,7 @@ Yetkisini aşan temsilci için de hüküm böyledir.'' şeklindeki düzenlemesi 
 Usûl ve yasaya uygun Bakırköy 1. Asliye Ticaret Mahkemesinin 03/10/2023 tarih ve 2020/879 E., 2023/889 K. sayılı kararına karşı, davalı vekili tarafından yapılan istinaf talebinin HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2026/121 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196276600)
 
 Şti'nin ... ile ticari ilişkisi olmadığı, söz konusu faturanın kendilerine teslim edilmediğinin not olarak yazılıp şirket kaşesinin vurularak kaşe üzerinin imzalandığı görülmüştür.Bu tesbitlere göre birleşen davaya konu çekin davacının uhdesinde iken çalındığı ve birleşen dosya davalısı ...'ın iyiniyetli hamil olmadığı tesbit edilmekle, mahkemece birleşen dava yönünden davanın kabulüne karar verilmesi gerekirken reddine karar verilmesi yerinde görülmemiştir.Sonuç olarak; dosya kapsamı, mahkemenin kabul ve gerekçesi ve istinaf sebepleri gözetildiğinde; davacı vekilinin istinaf başvurusunun kısmen kabulü ile ilk derece mahkemesi kararının HMK 353/1-b2 maddesi uyarınca kaldırılması ve dairemizce asıl davada; Davalı ... yönünden açılan davanın esastan reddine, davalı ... yönünden açılan davanın pasif husumetten reddine, birleşen dava yönünden davanın kabulüne yönelik yeniden karar verilmesi gerektiği kanaatine varılarak aşağıdaki hüküm kurulmuştur.

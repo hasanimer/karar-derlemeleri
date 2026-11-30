@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2024/1843 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1093123300)
+
 Asliye Ticaret Mahkemesi'nin 2019/389 Esas sayılı konkordato dosyasının celp edilmesini ve dosyada asıl borç için tasdik edilen ödeme planı, konkordato projesi ve ihtiyati haciz talep eden bankanın 01.08.2019 tarihli alacak kayıt belgesi niteliğindeki müdahillik talebi incelendiğinde haklılığın ortaya çıkacağını, ayrıca tarafların ticari defterlerinin bilirkişi incelemesiyle incelenmesini ve asıl borcun alacaklıya ödendiğine ilişkin inceleme yapılmasını da talep ettiklerini, bu hususlar incelenmeden borçlu olmayan müvekkili aleyhine ihtiyati haciz kararı verilemeyeceğini; Kefalete dayanak gösterilen senedin teminat senedi olduğunu ve kambiyo vasfına haiz olmadığını, senedin teminat senedi olduğunun genel kredi sözleşmesinde belirtildiğini, ihtiyati hacze konu 31.03.2017 tarihli senedin, alacaklı banka ile ... San. Ve Tic. Ltd.
 Şirketi arasında akdedilmiş olan 31.03.2017 tarihli Genel Kredi Sözleşmesi'ne teminat olarak gösterilmesi için düzenlendiğini, her ne kadar senedin metninde ilgili sözleşmenin teminatı niteliğinde olduğuna ilişkin bir ibare bulunmasa da sözleşmenin içeriği incelendiğinde senedin sözleşmeye teminat olduğunun ve senetle ilgili bilgiler verildiğinin anlaşıldığını, senet düzenleme tarihi ile sözleşme tarihinin de aynı olduğunu, dolayısıyla senet teminat senedi niteliği taşıdığından ve kambiyo senedi niteliğine haiz olmadığından bu senede dayanılarak ihtiyati haciz kararı verilemeyeceğini ve icraya konu edilemeyeceğini, bu hususta yerleşik Yargıtay kararlarının bulunduğunu; İhtiyati hacze konu senedin teminat senedi olduğuna ilişkin tek delil olan ve incelenmesi talep edilen 31.03.2017 tarihli Genel Kredi Sözleşmesi kendileri tarafından ibraz edilemediğini, müvekkilinin yetkilisi olduğu ... San. Ve Tic. Ltd.
 
@@ -29,6 +31,8 @@ Asliye Ticaret Mahkemesi'nin 2019/389 Esas sayılı konkordato dosyasının celp
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Muterizin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2024/1842 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1095498700)
 
 …
 
@@ -43,6 +47,8 @@ Davacı vekili yazı ve imza yaşı tesbiti yapılması gerektiğini ileri sürm
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2024/1504 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1073626800)
 
 Şti. tarafından ciro edilerek davacı bankaya verildiği, süresinde ibraz edilmeyerek kambiyo vasfını yitirmesi nedeniyle davacı tarafından davalı aleyhine başlatılan ilamsız icra takibine konu edildiği, çekin temlik cirosu ile devredildiği, üzerinde rehin cirosu yapıldığına dair bir ibarenin olmadığı anlaşılmıştır. Davacı taraf, ilk dava dilekçesinde çekin dava dışı kredi borçlusu .... Şti. tarafından teminat amaçlı olarak verildiğini beyan etmişken, davasını tamamen ıslah ederek sunduğu yeni dava dilekçesinde çekin borca mahsuben, ödeme amacıyla verildiğini iddia etmiştir. Davanın tamamen ıslahı ile dava sebebinin değiştirilmesi mümkün ise de, dava dilekçesi ile ikrar edilen bir vakıanın değiştirilmesi mümkün değildir. Nitekim husus HMK'nın 179. maddesinde ıslahın etki etmeyeceği işlemler başlığı altında düzenlenmiştir. Buna göre gerek davacı tarafın kendi beyanı, gerekse davacı bankaya yazılan yazıya verilen 02.11.2020 tarihli cevapta bildirildiği üzere dava konusu çek, dava dışı şirket tarafından davacı bankaya kredi borçlarına teminat olarak verilmiştir.
 Öte yandan davalı taraf, ilk ve davanın tamamen ıslahı üzerine verdiği cevap dilekçesinde çekin, dava dışı şirket tarafından davacıya teminat amacıyla verildiği, davacının yetkili hamil olmadığı ve TTK'nın 732. maddesinde düzenlenen sebepsiz zenginleşme hükümlerine dayanamayacağına dair bir savunma sebebi ileri sürmemiştir. Mahkemece de kabul edildiği üzere çeke uygulanacak poliçe hükümlerinin sayıldığı 6102 sayılı TTK'nın 818. maddesinde aynı Kanun'un 689. maddesine atıfta bulunulmadığı için çekte rehin cirosu yapılması mümkün değildir. Çekte açık veya gizli (örtülü) rehin cirosu geçersizdir. Bununla birlikte Yargıtay Hukuk Genel Kurulu'nun 2023/11-589 Esas, 2024/212 Karar sayılı ve 24.04.2024 tarihli ilamı ile Yargıtay 11. Hukuk Dairesi'nin 2023/2142 Esas, 2024/5411 Karar sayılı ve 01.07.2014 tarihli emsal ilamında açıklandığı üzere; diğer kambiyo senetlerinde olduğu gibi çekte de teminat amacıyla inançlı temlik cirosu yapılabilir.
@@ -72,6 +78,8 @@ Araç mahrumiyet zararına ve araçta oluşan diğer zararlara ilişkin istinaf 
 
 ## İstanbul BAM 12. HD 2024/1267 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1066496800)
+
 Dava, bedelsiz kaldığı halde rehin cirosu ile davalı bankaya devredildiği ileri sürülen çekler nedeniyle borçlu olunmadığının tespiti istemine ilişkindir.
 
 …
@@ -90,6 +98,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunu
 
 ## İzmir BAM 11. HD 2024/1055 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1032685400)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, davacı banka ile davalı ... ... San Tic A.Ş. arasında genel kredi ilişkisinin bulunduğu, davaya konu edilen İzmir 17.
 
 …
@@ -106,6 +116,8 @@ isabetsizlik görülmemesine göre, ilk derece mahkemesince verilen kararda bir 
 Davacının istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2024/691 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1020596100)
 
 İlk Derece Mahkemesi Kararı: Mahkemece; "1-Kanıtlanamayan Davanın Reddine, 2-Davalının Koşulları Oluşmayan Tazminat Talebinin Reddine " karar verilmiştir.
 

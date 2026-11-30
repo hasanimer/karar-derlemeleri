@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2014/10295 E., 2020/14079 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/673462600)
+
 Hukuki dayanaktan yoksun olduğu ileri sürülen davanın aşağıda ayrıntısı yazılı nedenlerle reddi gerektiği savunulmaktadır.
 
 …
@@ -32,6 +34,8 @@ Her mekansal planının bir araştırma raporunun bulunması yasal bir zorunlulu
 Diğer kısımlar yönünden DAVANIN REDDİNE …
 
 ## Danıştay 6. D. 2015/8583 E., 2020/14077 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/677105300)
 
 Dava konusu işlemde, kararın içeriğinde ayrıntılı olarak yer verilien iddialar doğrultusunda, şehircilik ilkelerine, planlama esaslarına ve kamu yararına uyarlık bulunmadığı ileri sürülmüştür.
 
@@ -49,6 +53,8 @@ Dairemizce yapılan değerlendirmede; Davaya konu golf alanlarının uluslararas
 
 ## Danıştay 6. D. 2016/3775 E., 2020/13588 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/663316200)
+
 Çevre düzeni planına aykırı nazım imar planı ile bu plana uygun olarak yapılmış uygulama imar planının birlikte dava konusu edilmesi halinde, nazım imar planının üst ölçekli çevre düzeni planına aykırı olması, uygulama imar planının ise dayanağı nazım imar planının hukuka aykırı olduğunun ortaya konulması nedeniyle iptaline karar verilmesi gerekmektedir.
 
 …
@@ -56,6 +62,8 @@ Dairemizce yapılan değerlendirmede; Davaya konu golf alanlarının uluslararas
 Açıklanan nedenlerle, … İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararın BOZULMASINA …
 
 ## Danıştay 6. D. 2016/820 E., 2020/13231 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/647631300)
 
 Temyize konu kararda; ... parsel sayılı taşınmazın dava konusu 1/5000 ölçekli mevzii nazım imar planında 28 MGW elektrik enerjisi üretmek üzere güneş enerjisi santrali alanı olarak planlandığı, 1/5000 ölçekli nazım imar planının dayanağı olan üst ölçekli … tarihli, … sayılı büyükşehir belediye meclisi kararı ile kabul edilen 1/25000 ölçekli nazım imar planında bölgenin "orman alanı" olarak görüldüğü, 1/25000 ölçekli nazım imar planı notları incelendiğinde, güneş enerji santralinin ormanlık alanlarda yapılabilecek tesisler arasında sayılmadığı, sadece tarım ve hayvancılıkla ilgili yapıların yer alabileceği ve bunların alt ölçekli planlarda belirleneceğinin belirtildiği, Mekansal Planlar Yapım Yönetmeliğinin, nazım imar planı lejandlarını gösteren Ek-1/ç maddesinde "Enerji, Üretim, Dağıtım ve Depolama" lejantları ile "Orman Alanı" lejandının farklı olduğu, taşınmazın 1/5000 ölçekli nazım imar planında güneş enerjisi santrali, 1/25000 ölçekli nazım imar planında ise orman alanı olarak planlandığı, 1/5000 ölçekli nazım imar planının üst ölçekli plana aykırı olduğu sonucuna varılmıştır.
 
@@ -77,6 +85,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize 
 
 ## Danıştay 6. D. 2016/1548 E., 2020/10861 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/782804100)
+
 Temyize konu kararda; dava dosyasındaki mevcut bilgi ve belgeler ile mahallinde yaptırılan keşif ve bilirkişi incelemesi neticesinde hazırlanan bilirkişi raporunun birlikte değerlendirilmesinden; plan hükümlerine ilişkin değerlendirmede;
 “Bu plan kapsamındaki alanlarda ihtiyaç olması halinde, güvenlik, resmi-idari, sağlık, eğitim vb. sosyal donatı alanları, kentsel yeşil-rekreasyon, su deposu, trafo, arıtma tesisleri, teknik altyapı alanları, çevre kirliliğinin önlenmesi amacı ile kent veya bölgeye yönelik her türlü atık bertaraf tesisleri ve bunlarla entegre geri kazanım tesisleri, karayolu, denizyolu, enerji üretimi ve iletimine ilişkin kullanımlar için bu planın koruma, gelişme ve planlama ilkeleri doğrultusunda ilgili mevzuat, kurum ve kuruluşların görüşleri dikkate alınarak, çevre düzeni planı değişikliğine gerek olmaksızın, alt ölçekli imar planlarında düzenleme yapılabilir ve onaylanabilir.” şeklinde olan 4.15 sayılı plan hükmünde listelenen (sosyal donatı alanı, idari tesis alanı, entegre geri kazanım tesisi, karayolu, denizyolu gibi) bazı fonksiyonların turizm merkezi olarak gelişmesi istenen ve doğal niteliği gereği koruma hedefleri doğrultusunda ele alınması gereken bir alan için kullanım yoğunluğunu artırıcı olduğu, diğer taraftan, sosyal donatı alanı, rekreasyon alanı, teknik altyapı tesisi gibi fonksiyonların da çevre düzeni planı ölçeğinde karar verilmesi gerekli fonksiyonlar olarak
 değerlendirildiğinden 4.15 sayılı plan hükmünün planlama esasları ve kamu yararına uygun olmadığı, özel hükümler bölümü altında turizm tesis alanlarının yapılaşma koşullarını “Golf tesisi yapılması halinde E:0.05’tir” şeklinde belirleyen 5.2. sayılı plan hükmünün, … Turizm Merkezi’nin içerisinde golf tesislerinin yerinin net olarak belirlenmediği ve plan tekniğinde gösterim olarak belirtilmediği dikkate alındığında planlama esasları ve kamu yararına aykırı olduğu sonucuna varılmıştır.
@@ -96,6 +106,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize 
 
 ## Danıştay 6. D. 2013/9073 E., 2020/2277 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/677083500)
+
 Dava konusu işlemin aşağıda ayrıntısı yazılı nedenlerle şehircilik ilkelerine, planlama esaslarına ve kamu yararına aykırılık bulunmadığı ileri sürülerek iptaline karar verilmesi gerektiği ileri sürülmektedir.
 
 …
@@ -113,6 +125,8 @@ Diğer açılardan DAVANIN REDDİNE …
 
 ## Danıştay 6. D. 2012/7445 E., 2017/11743 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1075354800)
+
 Dava konusu işlemde şehircilik ilkelerine, planlama esaslarına ve kamu yararına aykırılık bulunmadığı ileri sürülerek davanın reddi gerektiği savunulmaktadır.
 
 …
@@ -125,6 +139,8 @@ Bilirkişi Kurulumuz, çevresel etkileri olabilecek sanayi alanı ile etkileri o
 Açıklanan nedenlerle, dava konusu Zonguldak-Bartın-Karabük planlama bölgesi 1/100.000 ölçekli Çevre Düzeni Planının Filyos Vadisinin belirlenen bölgesel çalışma alınına ilişkin kısmının ve Bartın İlinde belirlenen bölgesel çalışma alanına ilişkin kısmının iptaline; aşağıda dökümü yapılan toplam 5.640 …
 
 ## Danıştay 10. D. 2003/3210 E., 2003/3771 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18004500)
 
 Dava, … İli, … İlçesi, … Beldesi, … Mevkii, … ada, … numaralı parselin toplu konut alanı içerisine alınmasına ilişkin … İli Toplu Konut Komisyonunun 16.10.2001 tarihli kararı ile bu kararın onanmasına ilişkin … Valiliğinin 17.10.2001 tarihli işleminin iptali istemiyle açılmıştır.
 

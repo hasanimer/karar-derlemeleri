@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2022/5194 E., 2025/5477 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205347400)
+
 İzmir ili, Çiğli ilçesi, ... Mahallesi, ... Mevkii, ... pafta, ... parsel sayılı taşınmazı kapsayan alanda Çiğli Belediye Meclisinin ... tarihli, ... sayılı kararıyla kabul edilen İzmir Büyükşehir Belediye Meclisinin ... tarihli ... sayılı kararıyla onaylanan 1/1.000 ölçekli ... Mahallesi Revizyon Uygulama İmar Planı ve dayanağı 1/5000 ölçekli Harmandalı Nazım İmar Planı ile ve imar durum belgesi verilmesi talebinin reddine ilişkin Çiğli Belediye Başkanlığı İmar ve Şehircilik Müdürlüğünün ... tarihli, ... sayılı işleminin iptali istenilmiştir.
 
 …
@@ -68,6 +70,8 @@ Dava konusu plan kararlarından Seferihisar İlçesi, Doğanbey Termal Turizm Me
 
 ## Danıştay 6. D. 2022/1572 E., 2025/4937 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188899800)
+
 Hatay ili, Defne ilçesi, ... Mahallesi, ... ve ... parsel sayılı taşınmazların maliki tarafından, komşu parseller olan Hatay ili, Defne ilçesi, ... Mahallesi, ..., ..., ... ve ... sayılı parsellere yönelik 1/1000 ölçekli uygulama imar planında akaryakıt-LPG satış istasyonu alanı kullanımı getirilmesine ilişkin Defne Belediye Meclisinin ... tarihli, ... sayılı kararı, anılan kararı onaylayan Hatay Büyükşehir Belediye Meclisinin ... tarihli, ... sayılı kararı ve Defne Belediyesi tarafından düzenlenen ... tarihli, ... sayılı yapı ruhsatı ile ruhsatın geri alınmasına ilişkin yapılan başvurunun reddine dair ... tarihli, ... sayılı işlemin iptali istenilmiştir.
 
 …
@@ -87,6 +91,8 @@ Temyize konu kararın usul ve hukuka aykırı olduğu iddiasıyla bozulması ger
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen ... tarih ve E:...
 
 ## Danıştay 6. D. 2024/5291 E., 2025/4838 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194840300)
 
 Tunceli ili, Merkez, ... Mahallesi, ... ada ...parsel sayılı taşınmazları kapsayan alanda Tunceli Belediye Meclisinin...tarih ve ... sayılı kararları ile kabul edilen 1/5000 ölçekli ilave ve revizyon nazım imar planı, 1/1000 ölçekli ilave ve revizyon uygulama imar planı ile bu planlara yapılan itirazların reddine ilişkin Tunceli Belediye Meclisinin... tarih, ... sayılı ve... tarih, ... sayılı kararlarının iptali istenilmiştir.
 
@@ -110,9 +116,13 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2024/6052 E., 2025/4814 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190366900)
+
 Bu itibarla, Çevre, Şehircilik ve İklim Değişikliği Bakanlığınca 16/11/2015 tarihinde onaylanan 1/100.000 ölçekli İzmir-Manisa Planlama Bölgesi Çevre Düzeni Planınına karşı son askı tarihinden itibaren 60 gün içinde dava açılması gerekirken, bu süreler geçirilerek, dava konusu imar planının uygulama işlemi niteliğinde olmayan 1/25.000 ölçekli İzmir Büyükşehir Bütünü Çevre Düzeni Planı değişikliğinin İzmir Büyükşehir Belediye Meclisinin ... tarih ve ... sayılı kararıyla onaylanması üzerine ... İdare Mahkemesi kayıtlarına ... tarihinde giren dilekçe ile açılan davanın süre aşımı nedeniyle incelenme olanağı bulunmamaktadır.
 
 ## Danıştay 6. D. 2022/4483 E., 2025/4679 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203678300)
 
 Plan değişikliği yapılmasını gerektiren nesnel ve teknik gerekçelerin olmadığı, tek parsele yönelik parçacıl planlama yapılamayacağı, dava konusu taşınmazın Kunduz Barajı uzun mesafeli koruma alanında kalmasına rağmen DSİ'nin olumlu görüşünün alınmadığı, ağaçlandırılacak alan kullanımında kalan bölgenin endüstri alanı planlanmasının alanın doğal bütünlüğüne aykırı olduğu, uyuşmazlık konusu alanın mera vasfında olduğundan Mera Kanununa aykırı planlama yapıldığı ileri sürülmektedir.
 
@@ -130,6 +140,8 @@ Mahallesi, ... mevkiinde, ... ada ve... parsel sayılı 1.021.000 m² yüz ölç
 Cumhurbaşkanlığı kararı ile “... Makine Enerji Taahhüt Sanayi ve Ticaret Anonim Şirketine Münferit Yatırım Yeri” olarak tahsis edilmesine, 4737 sayılı Endüstri Bölgeleri Kanunu’nun 4/C maddesi gereğince karar verildiği, bu kapsamda, çevre düzeni planında yaklaşık 102,1 ha. alanda “endüstri bölgesi” olarak düzenleme yapılması gereksinimi ortaya çıktığı belirtilerek plan değişikliği gerekçeleri ortaya koyulmuştur.
 
 ## Danıştay 6. D. 2024/7340 E., 2025/4609 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188156600)
 
 İstanbul ili, Esenyurt ilçesi, ... Mahallesi, eski ... ve ... sayılı parselleri (yeni ... ada, ... parsel) kapsayan alanda İstanbul Büyükşehir Belediye Meclisinin ... tarih ve ... sayılı kararıyla onaylanan 1/1000 ölçekli Esenyurt 3. Etap TEM Güneyi Uygulama İmar Planının iptali istenilmiştir.
 
@@ -167,6 +179,8 @@ rüzgar enerji santrali yapılması öngörülebileceğinden dava konusu imar pl
 ... Bölge İdare Mahkemesi .... İdari Dava Dairesince verilen ... tarih ve E:... K:... sayılı karar ve dayandığı gerekçe hukuk ve usule uygun olup bozulmasını gerektirecek bir sebep bulunmadığından, anılan kararın ONANMASINA …
 
 ## Danıştay 6. D. 2023/4148 E., 2025/4319 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188427200)
 
 Trabzon İli, Merkez, ... Mahallesi, ... ada, ... parsel sayılı taşınmaza ilave yapılaşma hakkı verilmesine ilişkin imar planı değişikliği ile anılan değişiklik uyarınca verilen yapı ruhsatının mahkeme kararıyla iptal edilmesi nedeniyle verilen yıkım kararı üzerine 3. kat ve çatı katının yıkılacağından bahisle uğranıldığı ileri sürülen 86.249,84-TL zararın tazmini istenilmiştir.
 

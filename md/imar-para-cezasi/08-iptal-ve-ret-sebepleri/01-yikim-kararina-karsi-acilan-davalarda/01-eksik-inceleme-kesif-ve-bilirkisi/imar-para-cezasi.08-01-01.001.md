@@ -142,6 +142,8 @@ Anılan İdari Dava Dairesi kararının, dava konusu işlemin yıkıma ilişkin 
 
 ## Danıştay 6. D. 2023/8173 E., 2025/4958 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188683200)
+
 …
 
 ...
@@ -161,6 +163,8 @@ Bu durumda; yapı tatil tutanağının davalı idarenin teknik elemanı (fen ele
 Yukarıda özetlenen gerekçeyle dava konusu işlemlerin iptaline ve ödenen ... TL'nin davacıya iadesine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi... İdari Dava Dairesinin ... tarih ve E:...
 
 ## Danıştay 6. D. 2023/308 E., 2025/4760 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194848900)
 
 …
 
@@ -232,6 +236,8 @@ Yukarıda özetlenen gerekçeyle dava konusu para cezasının ...-TL'ye ilişkin
 
 ## Danıştay 6. D. 2024/4146 E., 2025/203 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1140439700)
+
 Danıştay Altıncı Dairesince verilen 28/02/2024 tarihli, E:2023/7297, K:2024/1377 sayılı kararın, 2577 sayılı İdari Yargılama Usulü Kanununun 54. maddesi uyarınca düzeltilmesi istenilmektedir.
 
 …
@@ -243,6 +249,8 @@ Bu durumda; imar affı başvurularının tespit ve değerlendirme işlemlerinin 
 Açıklanan nedenlerle, ... İdare Mahkemesince verilen ... tarihli, E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2022/3343 E., 2023/4499 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/995632800)
 
 Dava konusu işlemin, davacının 306,83 m² alan için para cezası ile cezalandırılmasına ilişkin kısmı ile yıkıma ilişkin kısmı yönünden davanın reddine, 40,00 m²'lik alanın dükkan ile birleştirilerek depo olarak kullanılması nedeni ile ceza verilmesine ilişkin kısmı yönünden ise, cezaların şahsiliği ilkesi gereği, para cezasının 40,00 m² lik depoya isabet eden kısmı yönünden işlemin iptali yolunda ... İdare Mahkemesince verilen ... tarih ve E:... , K:... sayılı kararın, Danıştay Altıncı Dairesinin 18/02/2020 tarih, E:2019/4350, K:2020/2021 sayılı kararıyla yıkım yönünden onanması, para cezası yönünden bozulması üzerine, bozma kararına uyularak dava dosyasında yer alan bilgi ve belgeler ile bilirkişi raporunda yer verilen tespitler doğrultusunda, Ankara İli, Elmadağ İlçesi, ... Mahallesi'nde tapunun ... ada, ... parseli ile ... parselinde aykırılıktan etkilen toplam 346,83 m² yapı inşa edildiği ve yapının ruhsatsız olarak yapıldığı görüldüğünden, 3194 sayılı İmar Kanunu'nun 42. maddesi uyarınca davacı şirkete 30.176,98 TL idari para cezası verilmesine ilişkin işlemde hukuka aykırılık bulunmadığı sonucuna varıldığı gerekçesiyle para cezası yönünden davanın reddine karar verilmiştir.
 

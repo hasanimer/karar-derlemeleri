@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2025/6335 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207680200)
+
 Dairece verilen 25.06.2019 tarihli ilamla; tarafların asıl davaya yönelik sair temyiz itirazlarının reddine karar verildikten sonra, asıl dava bakımından karar tarihinden sonra yürürlüğe girip geçmişe etkili sonuçlar doğuran ve usuli kazanılmış hakkın istisnasını oluşturan 3194 sayılı İmar Kanunu'na Geçici 16. maddenin eklenmesine dair, 7143 sayılı Kanunun 16. maddesinde düzenlenen İmar Barışı Yasası uyarınca eldeki davada inceleme ve değerlendirme yapılması, bu kapsamda yapılan değerlendirme neticesinde dava konusu binaların yasal hale getirilmediğinin belirlenmesi halinde ise; daha önce 161,12 m² olup, kiracı tarafından yaptırılan 351 m² binanın 189,88 m² kısmının imara aykırı oluşturduğu belirtilmekle, kiracı tarafından mevcut binanın yıkıldığı, yeni yapılan binanın ruhsatsız olarak inşa edildiği tespit edildiğine göre, 351 m² binanın tamamının imara aykırı olduğunun kabulü gerektiği, binanın kısmen imara uygun kabul edilmesinin hiçbir yasal dayanağı bulunmadığından binanın 161,12 m² kısmının değerine hükmedilmesinin doğru olmadığı, bekçi kulübesinin kiracı tarafından inşa edilmeyip eski halini koruduğu kabul edildiği halde 3.690,00 TL harcama yapıldığına ilişkin bilirkişi
 raporunda açıklama olmadığı, bekçi kulübesinde yapılan zorunlu ve faydalı masrafların nelerden ibaret olduğunun ayrıntılı ve denetime elverişli şekilde tespit edilerek oluşacak sonuca göre bir karar verilmesi gerektiği, zorunlu ve faydalı imalat bedeli olarak hükmedilen kalemler arasında yer alan elektrik tesisatı ile ısıtma ve sıhhi tesisat bedeli kalemleri yönünden ruhsatsız olarak inşa edilen binalar için bu kalem masraflar talep edilemeyeceğinden ruhsatsız yapılan binalar yönünden tesisat masraflarının düşülmesi gerektiği; birleşen dava bakımından ise 11 aylık kira bedeli dava konusu olup kiracı tarafından 01.07.2010 tarihinden başlayan 11 aylık kira bedelinin ödenmesine ilişkin 18.03.2015 düzenleme tarihli, 12.800 Euro bedelli senet verildiği, bu ödemenin temyiz aşamasında olan davanın sonunda davacı lehine doğacak alacaktan mahsup edileceği, dava sonunda davacının haklı olmadığı veya kiralayanın alacağından eksik alacak doğarsa senedin eksik kalan kira alacağı için takip konusu yapılabileceğinin belirtildiği, bu senet borcun ikrarı niteliğinde olmakla zamanaşımını kestiğinden dava tarihi itibariyle yeniden başlayan zamanaşımı süresi henüz dolmadığından, zamanaşımı nedeniyle
 davanın reddine karar verilmesinin hatalı olduğu gerekçesiyle, karar bozulmuştur.
@@ -31,6 +33,8 @@ davanın reddine karar verilmesinin hatalı olduğu gerekçesiyle, karar bozulmu
 Temyiz olunan Mahkeme kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Geçici 3. maddesi atfıyla 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun (1086 sayılı Kanun) 428. maddesi gereğince taraflar yararına BOZULMASINA …
 
 ## Yargıtay 10. HD 2023/10048 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/952250700)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kabulüne karar verilmiştir.
 
@@ -52,6 +56,8 @@ Davalı Kurum vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi i
 
 ## Yargıtay 3. HD 2019/5789 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/514773600)
+
 Davalı kiraya veren, davanın reddini istemiştir.
 
 …
@@ -67,6 +73,8 @@ Mahkemece asıl davada 18/02/2016 tarihli karar ile davanın kısmen kabulü ile
 SONUÇ: Yukarıda birinci bentte açıklanan nedenler ile asıl davaya yönelik tarafların sair temyiz itirazlarının reddine, ikinci bentte açıklanan nedenlerle davacı- birleşen dosya davalısı kiracı yararına, üçüncü, dördüncü, beşinci bentte açıklanan nedenlerle davalı-birleşen dosya davacısı kiraya veren yararına asıl davada verilen hükmün, altıncı bentte açıklanan nedenlerle davalı-birleşen dosya davacısı lehine birleşen davada verilen hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA …
 
 ## İzmir BAM 4. HD 2023/1115 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/893295000)
 
 Davacı vekili dava dilekçesinde özetle; davalı ... Yönetimi tarafından 17 Şubat 2023 tarih ve 2023/483 sayılı yazıyla bildirilen müvekkiline ait ... ada ... parselde imara aykırı sundurma olduğu iddiasıyla, araç parkı gölgeliğinin 30 gün içinde kaldırılması aksi takdirde başkaca bir izin ve ruhsat verilmeyeceğini ve yıkımı için Çevre Şehircilik ve İklim Değişikliği Bakanlığına bildirim yapılacağı yönündeki işlemin iptal edilmesi ve sundurmanın 30 gün içinde kaldırılmadığı takdirde uygulanacağı bildirilen hizmet kesintisinin uygulamasının yürütmesinin dava süresince durdurulmasına karar verilmesini talep ve dava etmiştir.
 

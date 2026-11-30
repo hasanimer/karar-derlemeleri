@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2025/354 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163275200)
+
 Davacılar vekili; müvekkili ile davalı ... arasında 05.03.2014 ilâ 31.12.2015 tarihlerini kapsar şekilde sigorta poliçesi düzenlendiğini, müvekkili şirkete ait otel inşaatında 25.11.2014 tarihinde meydana gelen kazada bir işçinin yaralandığını ve sonrasında vefat ettiğini, tedavi ve cenaze masraflarından ayrı olarak müvekkilinin müteveffanın mirasçılarına 200.000,00 TL tazminat ödediğini, bu meblağ ve sair giderler dışında zararları da bulunmakla birlikte taraflar arasındaki poliçede davalının sorumluluğunun ferdi kaza başına 50.000 Euro ile sınırlandırıldığını ileri sürerek 50.000 Euronun aynen döviz cinsinden ödeneceği tarihteki kur karşılığının ve olay tarihinden itibaren işletilecek avans faizinin davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -35,9 +37,13 @@ Euro cinsinden bir yıl vadeli mevduat hesabına uygulanan en yüksek faizi ile 
 
 ## Yargıtay HGK 2025/332 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157255300)
+
 Yabancı para alacağının TL karşılığının gösterilmesi zorunluluğu (İİK 58/2 bent 3) hükmü, ilâmsız icra takibine ilişkin bir hüküm olup yollama maddesi olan İİK 170/b maddede kambiyo senetlerine mahsus haciz yolu ile takip hakkında uygulanacak hükümler arasında sayılmamış ise de bu hükmün kambiyo takibi bakımından da uygulanacağı uygulamada kabul edilmektedir.
 
 ## Yargıtay HGK 2025/59 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131602200)
 
 Önemle belirtmek gerekir ki Hukuk Genel Kurulunun 21.06.2000 tarihli ve 2000/12-1011 Esas ve 2000/1076 Karar sayılı kararında bononun tanzim tarihinin 30.02.1997 olarak yazılması hâlinde senedin kambiyo vasfının ortadan kalkacağının kabulünün aşırı şekilcilik olup hak kaybına neden olacağı, tanzim tarihinin bu şekilde gösterildiği hâllerde bunun yanılgıdan kaynaklandığının ve tanzim tarihinin Şubat ayının son günü olarak yazıldığının kabulü gerektiği, bu eksikliğin bononun niteliğini etkilemediği vurgulanmıştır.
 Hukuk Genel Kurulunun 08.03.2023 tarihli ve 2021/12-862 Esas ve 2023/174 Karar sayılı kararında da 6102 sayılı Kanun'un 776/1-b maddesine göre bononun kayıtsız ve şartsız belirli bir bedeli ödemek vaadini içermesi gerektiği, bedelin belirli olması şartının senette bedelle birlikte para biriminin de belirtilmesiyle gerçekleşeceği, kambiyo senetlerine özgü haciz yolu ile takibe dayanak senedin bedel bölümüne rakamla 2.250.000 yazıldıktan sonra yanına Amerikan Doları yazıldığı, senet metninde bedelin yazı ile belirtilen kısmına da iki milyon iki yüz elli bin Amerikan Doları yazıldığı, dolayısıyla yazı ve rakam ile belirlenen bedelin aynı olduğu, para biriminin de senet metninde ve üst kısımına açıkça Amerikan Doları olarak belirtildiği, para birimleri arasında herhangi bir çelişki bulunmadığı gibi bonodaki bedel ve para birimi konusunda tahrifat iddiasının da bulunmadığı, takibe dayanak bononun 2.250.000 Amerikan Doları olarak düzenlendiğinin ve senedin kambiyo vasfının bulunduğunun kabulü gerektiği, matbu senetteki TL ve Türk Lirası yazılarının ise hukuki sonuç doğurmayacağı, aksinin kabulünün aşırı şekilcilik olup hak kaybına neden olacağı benimsenmiştir.
@@ -101,6 +107,8 @@ Sunulan 11.07.2019,31.05.2019, 10.06.20 19... .03.2019 tarihli dekontlar incelen
 
 ## Yargıtay 12. HD 2026/634 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203033400)
+
 Somut olayda, alacaklı tarafından yabancı para alacağının (EURO) tahsili amacıyla kambiyo senetlerine mahsus haciz yoluyla takip başlatıldığı, borçlunun asıl ve birleşen davalarla, usulsüz tebliğ şikayeti ile imzaya ve borca itirazda bulunduğu, İstanbul 22. İcra Hukuk Mahkemesinin 16.09.2021 tarih ve 2019/981 E.
 2021/664 K. sayılı kararı ile “usulsüz tebliğ şikayetinin kabulüne, ödeme emri tebliğ tarihinin 17.10.2012 olarak düzeltilmesine, imzaya itirazın reddi ile takip konusu alacağın %20'si oranında tazminatın borçlu mirasçılardan alınarak alacaklıya verilmesine, borca itirazın asıl alacak yönünden reddine, işlemiş faiz ve işleyecek faiz oranı yönünden kısmen kabulü ile işlemiş faizin 274,25 EURO olarak düzeltilmesine, asıl alacağa takip tarihinden itibaren 25.09.2013 tarihine kadar %3,85 oranı üzerinden, sonrasında ise Devlet Bankalarının bir yıl vadeli EURO cinsinden mevduatlara fiilen uyguladıkları en yüksek faiz oranları üzerinden birer yıllık devreler halinde faiz uygulanmasına” karar verildiği, anılan kararın, Dairemizin 2021/11199 E. - 2021/11114 K. sayılı onama, 2022/3450 E. - 2022/6976 K. sayılı karar düzeltme isteminin reddi ilamları ile 08.06.2022 tarihinde kesinleştiği, alacaklı tarafından ilamla hükmedilen icra inkar tazminatının yabancı para alacağı (EURO) olarak, fiili ödeme günündeki TCMB efektif satış kuru esas alınarak hesaplanan Türk Lirası karşılığı ile, tahsilinin talep edildiği görülmüş olup İcra mahkemesince tazminata hükmedilirken yalnızca tazminat oranı
 belirtildiğinden, takibe konu yabancı para alacağı (EURO) üzerinden hüküm kurulduğu ve anılan kararın bu haliyle kesinleştiği anlaşılmaktadır.
@@ -111,6 +119,8 @@ belirtildiğinden, takibe konu yabancı para alacağı (EURO) üzerinden hüküm
 
 ## Yargıtay 12. HD 2026/109 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200918100)
+
 Somut olayda, alacaklı tarafından takip talebinde 70.000,00 EURO fiili ödeme tarihi bono bedeli, 1.946,58 EURO fiili ödeme tarihi işlemiş faiz olmak üzere toplam 71.946,58 EURO fiili ödeme tarihi toplam alacağın tahsilinin talep edildiği, takip talebinde ve ödeme emrinde EURO cinsinden alacağın TL karşılığı gösterilmediği gibi, takip talebi ve ödeme emrinde 'fiili ödeme tarihi'' ibaresi yazılmış ise de bu tarihteki Türk Lirası karşılığının istendiğinin belirtilmediği, dolayısıyla alacaklının takip talebinde EURO olarak talep edilen alacağın aynen tahsilini istediği anlaşılmaktadır.
 
 …
@@ -118,6 +128,8 @@ Somut olayda, alacaklı tarafından takip talebinde 70.000,00 EURO fiili ödeme 
 Mudanya İcra Hukuk Mahkemesinin 03.04.2024 tarih ve 2023/ 17... /76 Karar sayılı kararının (BOZULMASINA)
 
 ## Yargıtay 4. HD 2025/11673 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206275700)
 
 Davacı vekili dava dilekçesinde; 18.05.2006 tarihinde ...
 
@@ -135,6 +147,8 @@ Yukarıda (2) ve (3) numaralı bentlerde açıklanan nedenlerle davalı Güvence
 
 ## Yargıtay 12. HD 2025/8317 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201382900)
+
 Somut olayda, alacaklı tarafından yabancı para alacağının tahsili için itiraz eden borçlu aleyhine Büyükçekmece 3. İcra Dairesinin 2018/ 21127 Esas sayılı dosyası ile kambiyo senetlerine mahsus haciz yolu ile ilamsız takip başlatıldığı, fiziken imzalı 12.10.2018 icra müdürü havale tarihli takip talebinde yabancı para alacağının TL karşılığının gösterildiği ancak ödeme emrinde yabancı para alacağının TL karşılığının ve harca esas değerinin gösterilmediği anlaşılmaktadır.
 
 …
@@ -142,6 +156,8 @@ Somut olayda, alacaklı tarafından yabancı para alacağının tahsili için it
 Yukarıda yazılı nedenlerle İstanbul Bölge Adliye Mahkemesi 20. Hukuk Dairesinin 10.07.2025 tarihli ve 2025/1423 E.-2025/2133 K. sayılı kararının yukarıda yazılı nedenlerle, 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 373/2. maddeleri uyarınca BOZULMASINA …
 
 ## Yargıtay 9. HD 2025/7455 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204027200)
 
 Davacı vekili dava dilekçesinde; müvekkilinin 29.10.2016 tarihinde ... ve ... kardeşlerin işini yapmaya başladığını, Şirketin o dönemdeki unvanının ... Turz. İnş.
 
@@ -159,6 +175,8 @@ Temyiz olunan İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2025/5227 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204958200)
+
 Mahkemece bozmaya uyularak verilen karar, davacı vekili, asıl davada davalı gerçek kişiler vekili ile birleşen davada davalı ... vekili tarafından temyiz edilmiş ve incelemenin duruşmalı yapılması birleşen davada davalı ... vekili tarafından istenilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 04.11.2025 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 
 …
@@ -175,6 +193,8 @@ Temyiz olunan Mahkeme kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Ge
 
 ## Yargıtay 12. HD 2025/4734 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1164752400)
+
 Alacaklı tarafından bonoya dayalı olarak kambiyo senetlerine mahsus haciz yolu ile başlatılan takipte, şikayetçilerin icra mahkemesine başvurusunda, takip talebinde ve ödeme emrinde yabancı paranın TL karşılığının bulunmadığı ileri sürülerek takibin iptalinin talep edildiği, İlk Derece Mahkemesince, hem takip talebinde hem de ödeme emrinde yabancı para alacağının TL karşılığının gösterilmemesi nedeni ile şikayetin kabulü ile takibin iptaline karar verildiği, alacaklı tarafından istinaf kanun yoluna başvurulması üzerine, Bölge Adliye Mahkemesince, istinaf başvurusunun esastan reddine karar verildiği görülmüştür.
 
 …
@@ -182,6 +202,8 @@ Alacaklı tarafından bonoya dayalı olarak kambiyo senetlerine mahsus haciz yol
 Alacaklının temyiz itirazlarının kabulü ile yukarıda yazılı nedenlerle 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesinin göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 373/1. maddesi uyarınca, Trabzon Bölge Adliye Mahkemesi 4. Hukuk Dairesinin istinaf talebinin esastan reddine ilişkin 20/02/2025 tarih ve 2024/1420 E.-2025/312 K. sayılı kararının KALDIRILMASINA …
 
 ## Yargıtay 11. HD 2025/3967 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1164056300)
 
 Davacı vekili asıl dava dilekçesinde; taraflar arasında imzalanan 13.01.2017 tarihli sözleşme kapsamında 718.535,00 euro bedelli ürünün davalıya satıldığını, ürünlerin müvekkilince davalıya sigortalı ve sağlam olarak teslim edildiğini, davalının sözleşmenin imzalanmasından sonra ürünlerin bir yıllık garanti dönemi için sözleşme değerinin %10'u kadar 71.487,25 euro tutarında teminat mektubu istemesi üzerine satış hacmi dikkate alınarak Ziraat Bankası tarafından müvekkilinin talebi ile 71.487,25 euro bedelli teminat mektubunun davalıya verildiğini, davalının müvekkiline ayıp ve arıza bildiriminde bulunmadığını, ancak bu mektubun davalı şirket tarafından haksız ve mesnetsiz olarak garantinin ihlal edildiğinden bahisle nakde çevrilmeye çalışıldığını ileri sürerek dava konusu teminat mektubu nedeni ile müvekkilinin davalıya borçlu olmadığının tespitine karar verilmesini talep etmiştir.
 
@@ -201,9 +223,13 @@ VI.SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, asıl davada d
 
 ## Yargıtay 12. HD 2025/1840 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1137060000)
+
 Senet düzenlenirken matbu senetteki TL ve Türk Lirası yazılarının çizilerek yabancı para biriminin yazılmasının tahrifat olarak kabul edilmeyeceği Yargıtay HGK'nın 08.03.2023 tarih ve 2021/862 E., 2023/174 K. sayılı kararı ile Yargıtay 12. Hukuk Dairesinin yerleşik içtihatlarında kabul edilmektedir. Ancak ne var ki takibe dayanak bonoda bu para birimlerinin hiçbirinin üstü çizili olmadığından bu içtihatların uygulanmasını gerektiren bir durum bulunmamaktadır. TTK'nın 776 maddesinin (b) bendine göre bononun kayıtsız şartsız muayyen bir bedeli ödeme vaadi içermesi gerekir.
 
 ## Yargıtay 9. HD 2024/16254 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108068400)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
@@ -225,6 +251,8 @@ Temyiz olunan İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2024/6931 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1078586900)
+
 Davalı ... vekili cevap dilekçesinde; davacının, müvekkilinin babası ... ile yaşadığını, bu birliktelikten bir çocukları olduğunu, daha sonra davacının başka birisiyle yaşamaya başladığını, bu birliktelik sırasında ...'nın davacı şirketteki hisselerinden bir kısmını bedelsiz olarak verdiğini, satmadığını, takibe konulan çeklerle ilgili olarak çekin bir ödeme vasıtası olduğunu, müvekkilinin ilgili çekleri şirketin nakit ihtiyacından dolayı verdiği nakitler karşılığında aldığını, şirketin taşınmaz mal varlığı çok olan ancak nakit yönden sıkışık olan bir şirket olduğunu, takibe konu çekler şirketin borçlarından dolayı veya davacının şirketteki hisseleri alırken vermesi gereken bedel karşılığı düzenlenmiş olduğunu düşündüklerini, fakirlik iddiası ile ilgili olarak 750.000,00 TL'lik hisseyi satın aldığını iddia eden kişinin fakirlik iddiasının inandırıcı olmadığını savunarak davanın reddini istemiştir.
 
 …
@@ -238,6 +266,8 @@ isteminin kabulünün yerinde olduğu, kötü niyet tazminatının ancak takip a
 V. SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz isteminin reddi ile Bölge Adliye Mahkemesince verilen kararın 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/5215 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1077255900)
 
 Davacı vekili dava dilekçesinde; müvekkilinin davalıya verdiği senede ilişkin borcunu banka kanalıyla ödediğini, 03.07.2019 tarihli havale ödemesinin senet borcuna ilişkin olduğunu, senetlerin düzenleme tarihinden sonra vade tarihinden önce açıklamasız havale yoluyla ödenmesi durumunda ödemenin senet borcuna yönelik karine teşkil ettiğini, taraflar arasında davaya konu senetten başkaca herhangi bir ticari veya alacak verecek ilişkisi bulunmadığını, müvekkili borcunu ödemesine rağmen davalının müvekkili hakkında takibe giriştiğini, davalının kötü niyetli olduğunu ileri sürerek müvekkilinin dava konusu takibe dayanak teşkil eden senetten dolayı borçlu olmadığının tespitine, alacaklının %20'den aşağı olmamak üzere kötü niyet tazminatına mahkum edilmesine ve senesin iptaline karar verilmesini talep etmiştir.
 

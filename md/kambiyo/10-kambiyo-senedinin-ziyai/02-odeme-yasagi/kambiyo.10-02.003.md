@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Kayseri BAM 6. HD 2025/1432 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157582900)
+
 HMK 389.maddesi (1) Mevcut durumda meydana gelebilecek bir değişme nedeniyle hakkın elde edilmesinin önemli ölçüde zorlaşacağından ya da tamamen imkânsız hâle geleceğinden veya gecikme sebehiyle bir sakıncanın yahut ciddi hir zararın doğacağından endişe edilmesi hâllerinde,uyuşmazlık konusu hakkında ihtiyati tedbir kararı verilebilir.(2) Birinci fikra hükmü niteliğine uygun dü, üği işmesiz yurgı işlerinde de uygulanır. maddesi gereğince yasal şartların ölüştüğü ak kabülü ile teminatsız. olarak gerek görülmesi halinde teminat mukabilinde ;Keşidecisi davacı müvekkil şirket Jehdarı ...Ltd.Şti , Keşide yeri Kayseri, Keşide Tarihi 31.05.2025 olan , Halkbank ...Şubesine ait ... seri numaralı 1.500.000,00 TL bedelli çek yönünden 31.05.2025 tarihinden önce,çekin ödenmemesi, karşılıksız işlemi yapılmaması ve talen konusu çeke ilişkin icra takihi yapılamayacağına yönelik ihtiyati tedhir kararı verilmesi...SONUÇ VE İSTEM 1 Yukarıda arz ve izah ettiğimiz nedenler dikkate alınarak ihtiyati tedbir talebimizin kabulü iie oncelikle teminatsız olarak aksi kanaat hasıl olması halinde teminat mukabilinde ;
 3.gerçek ve tüzel kişiler ile cirantaları da kapsar şekilde keşidecisi davacı müvekkil şirket lehdarı ...Ltd.Şti , Keşide yeri Kayseri, Keşide Tarihi 31.05.2025 olan , Halkbank ...Şubesine ait ... seri numaralı 1.500.000,00 TL bedelli çek yönünden 31.05.2025 tarihinden önce,çekin ödenmemesi, karşılıksız işlemi yapılmaması ve talen konusu çeke ilişkin icra takihi vamlamayacağına yönelik ihtiyati tedbir kararı verilmesini, kararı müteakip ivedilikle ilgili bankaya ve icra müdürlüğüne müzekkere yazılmasını yargılama gideri ile ücreti vekaletin karşı tarafa yükletilmesine karar verilmesi..." talebine ilişkindir.
 
@@ -36,6 +38,8 @@ KAYSERİ 1. ASLİYE TİCARET MAHKEMESİNİN 27/05/2025 tarihli, 2025/301 D.İş 
 
 ## İzmir BAM 17. HD 2025/1381 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1166079000)
+
 Davacı vekili talep dilekçesinde özetle: davalı tarafından müvekkil aleyhine haksız şekilde icra takibi başlattığını, mahkememizce söz konusu çekler yönelik zayi davasında tedbir kararının devam ettiğini, anılan çeklerin icraya konulması riskinin bulunduğunu, müvekkilin davalıya böyle bir borcunun bulunmadığını, tüm bu nedenlerle Gaziantep İcra Müdürlüğünün 2024/118175 sayılı dosyasının tedbiren durdurulmasını talep etmiştir.
 
 …
@@ -47,6 +51,8 @@ Dairemizin 2024/1460 Esas sayılı dosyasında, taraflar arasında görülen çe
 Aydın Asliye Ticaret Mahkemesi'nin 2024/469 Esas sayılı ihtiyati tedbir isteminin reddine ilişkin olarak verilen 23/05/2025 tarihli ARA KARARININ, usul ve esas yönünden hukuka uygun bulunduğundan davacı vekilinin istinaf kanun yolu başvurusunun HMK'nın 353/(1)- b-1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## Kayseri BAM 6. HD 2025/1334 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157371200)
 
 Davacı vekili istinaf başvuru dilekçesinde özetle; Yerel mahkeme tarafından hukuka ve hakkaniyete aykırı şekilde karar verilerek davanın ispatlanamadığı gerekçesiyle asıl ve birleşen davanın reddi yönünde hüküm kurulduğunu, gerekçe kısmında ise ticari defterlere kambiyo senedinin işlenmesinin mecburi olmadığının son ciro beyaz ciro dahi olsa mücerretlik ilkesi nedeniyle tahsil edilebilir olduğunun ileri sürüldüğünü, fakat ilgili karara katılmanın mümkün olmadığını, zira mevcut olaylarında söz konusu çeklerin çalındığını ve çeki ibraz eden kişi/kişiler tarafından bu durumun bilindiğini, müvekkiline ait keşidecisi ... Ltd. Şti (Vergi No:...) olan, Ziraat Bankası ...
 
@@ -64,6 +70,8 @@ KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 17/04/2025 tari
 
 ## Tekirdağ BAM 4. HD 2025/1125 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179192600)
+
 Davacı vekili sunduğu ihtiyati tedbir talepli dava dilekçesinde; inşaat işleri için davalı şirketle iki farklı proje için sözleşme yapıldığını, davalının yüklendiği edimleri yerine getirmesi için 14 adet çekin davalının resmi yetkilisi .........'a elden imza karşılığında verildiğini, sözleşme ve çek teslim tutanaklarından anlaşılacağı üzere ileriye dönük davalının taahhütlerine karşılık tüm çeklerin davalıya verildiğini, davalının çeklere istinaden üstlendiği edimleri yerine getirmediğini, çeklerin bir kısmının haciz baskısı altında ödendiğini, bunlara ilişkin ayrıca istirdat davası açılacağını, henüz ödenmeyen çekler hakkında bu davanın açıldığını, davalı Şirket yetkilisinin Mahkemeye müracaat ederek "Çeklerin iradesi dışında kaybolduğunu veya çalındığını beyanla bu davaya konu çekler hakkında ihtiyati tedbir" talep ettiğini, Mahkemenin ........
 
 …
@@ -75,6 +83,8 @@ Mahkemece, yaklaşık ispat koşulunun sağlanmadığı gerekçesi ile davacı v
 İhtiyati tedbirin reddine ilişkin inceleme konusu ara kararda; 3.kişileri kapsar şekilde ödeme yasağı konulmasının reddine karar verilmiş olup, Mahkeme hükmünün isabetli olduğu değerlendirilmiştir. Zira kamu güvenine mazhar olan kambiyo senedi niteliğindeki çekler ibraz edildiğinde ödenmesi gereken (nakit gibi) belgedir.
 
 ## İstanbul BAM 15. HD 2025/1124 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1176011900)
 
 İİK'nın 257. maddesinde; rehinle temin edilmemiş ve vadesi gelmiş bir para borcu alacaklısının, borçlunun yedinde veya üçüncü şahısta olan taşınır ve taşınmaz mallarını ve alacaklarıyla diğer haklarını ihtiyaten haczettirebileceği, vadesi gelmemiş borçtan dolayı ancak borçlunun belirli bir yerleşim yerinin bulunmaması veya mallarını gizleme, kaçırma, kaçma gibi alacaklının haklarını ihlal eden eylemlerde bulunması halinde ihtiyati haciz kararı verilebileceği düzenlenmiştir. Aynı kanunun 258. maddesinde; ihtiyati haciz talep eden tarafın, öncelikle dilekçesinde dayandığı ihtiyati haciz sebebini belirtmesi ve davanın esası yönünden kendisinin haklılığını yaklaşık olarak ve yasal delillerle ispat etmesi gerektiği belirtilmiştir. Uyuşmazlık, 6098 Sayılı Türk Borçlar Kanunu'nun 470 ve devamı maddelerinde düzenlenen eser sözleşmesinden kaynaklanmaktadır.
 İstinaf eden davacı, davalı ile aralarındaki sözleşme uyarınca davalının yapmakla yükümlü olduğu edimleri yerine getirmediğini, iş bedelini davalıya işin başında çek verilmek suretiyle ödeyen davacının zarara uğradığını belirterek davalıya ciro edilen çeke ilişkin ödeme yasağı kararı verilmesini, ayrıca ödeme yasağı dışında söz konusu çek asıllarının davacıya iadesini, davacının menkul ve gayrimenkul malları ile üçüncü şahıslardaki hak ve alacaklarının İİK’nun 257/1. maddesi uyarınca şimdilik dava değeri ile sınırlı olmak kaydıyla ihtiyaten haczine karar verilmesini talep etmiştir.Uyuşmazlıkta; ihtiyati haciz talebine konu dava konusu alacağın davanın esasına girerek yargılamayı gerektirmesi, ihtiyati haciz kararının dava sonucunu belirleyecek yahut davanın esasını çözecek mahiyette olamayacağı ve İİK md.257'de düzenlenen şartların oluşmadığı gerekçesiyle ihtiyati haciz talebinin reddine karar verilmesi isabetli olmuştur.

@@ -72,6 +72,8 @@ TBK 56. madesine göre bir olaydan zarar gören kişinin çektiği acıları bir
 
 ## İstanbul BAM 12. HD 2026/691 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203037600)
+
 İLK DERECE MAHKEME KARARI: Mahkemece; taraflar arasında 23/07/2014 tarihli 500.000-TL tutarlı genel kredi sözleşmesi akdedildiği, dava dışı ... ve ...' in işbu sözleşmede kefaletleri bulunduğu,davalı alacaklıya, borçlusu ....Şti., kefilleri ... ve ...olan, 30.03.2016 vadeli ve 500.000- TL bedelli senedin verildiği, üçüncü şahıs ... adına kayıtlı taşınmaz üzerinde 06.08.2014 tarihinde davalı banka lehine 1.200.000-TL tutarında ipotek tesis edildiği,bono ve banka lehine tesis edilen ipoteğe istinaden davalı banka tarafından davacı şirkete, 07.08.2014 tarihinde yıllık %20,60 faiz oranlı 610-KL-38331 no.lu 100.000-TL tutarlı kredi kullandırıldığı,hesabın 31.03.2016 tarihinde kat edildiği, kat tarihi itibariyle davacı asıl borçlu şirketin davalı bankaya toplam 110.414,09-TL nakit borcu bulunduğu, davalı banka tarafından davacı asıl borçlu ile ipotek borçlusu adına gönderilen ihtarnamenin 05/04/2016 tarihinde tebliğ edildiği, 07/04/2016 tarihinde temerrüde düştükleri , aynı kredi borcu nedeniyle davalı banka tarafından; davacı şirket ile dava dışı kefiller ... ve ...aleyhine, ...
 İcra Dairesinin ... esas sayılı dosyası ile 113.216,27 TL asıl alacak için 14.04.2016 tarihinde, kambiyo takibi başlatıldığı,kambiyo takibinin 31.08.2023 tarihinde yapılan kapak hesabı ile 113.216,27 TLsi asıl alacak, 87.708,49- TL'si işlemiş faiz ve ferileri ile toplam 229.549,48- TLnin icra dosyasına ödendiği,ayrıca, davacı şirket ile ipotek borçlusu ... aleyhine, İstanbul GSİ Dairesinin ... esas sayılı dosyasından;
 104.805,93- TL asıl alacak, 334.288,64-tl işlemiş faiz, 16.714,44-TL BSMV ve 10.601,78-TL masraf olmak üzere toplam 466.410,79- TL alacak tutarı üzerinden 04.08.2023 tarihinde ipoteğin paraya çevrilmesi yolu ile icra takibi başlatıldığı, Yargıtay İçtihadı BBGKnın 20/01/2023 tarih, 2021/2 esas-2023/1 karar sayılı ilamında;" rehinle teminat altına alınmış ve ayrıca kambiyo senedine de bağlanmış alacağın tahsili amacıyla, borçlu aleyhine tahsilde tekerrür olmamak kaydı ile aynı anda ve sıra gözetilmeksizin hem rehnin paraya çevrilmesi yolu ile, hem de kambiyo senetlerine mahsus haciz yolu ile takip yapılamayacağı"nın karar bağlandığı davalı banka tarafından, YİBK tarihinden sonra davacı şirket ve ipotek borçlusu aleyhine rehinle teminat altına alınmış ve ayrıca kambiyo senedine de bağlanmış alacak olmasına rağmen borçlu aleyhine tahsilde tekerrür olmamak kaydı ile ipoteğin paraya çevrilmesi yolu ile icra takibi başlatıldığı, ...
@@ -82,6 +84,8 @@ TBK 56. madesine göre bir olaydan zarar gören kişinin çektiği acıları bir
 Asıl ve birleşen davada davalı vekilinin asıl ve birleşen davaya yönelik istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2026/690 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203692900)
 
 Davacı tarafından; davalı ... Ticaret AŞ. lehine kredi hesapları açıldığını ve işbu kredinin kullandırıldığını, işbu kredi borçlarının ödenmemesi üzerine kredi hesapları kat edilerek hesap kat ihtarnamesi ve ekli hesap özeti keşide edilerek usulüne uygun olarak tebliğ edildiğini, ihtarnamenin tebliğine rağmen tanınan süre içerisinde borcun ödenmediğini ileri sürmüş, davalı ise; şirkete kullandırılan kredinin taksitli kredi olduğunu, taksitli kredilerde akdi ve temerrüt faiz, kullandırma anında taksit tablosunun açıkça belirtildiğini, BSMV oranına değil miktarına itiraz ettiklerini, muaccel ve muayyen bir alacak bulunmadığını, aynı alacak için Adana 2. İcra Müdürlüğü'nün 2018/...
 
@@ -144,6 +148,8 @@ Davacı iflas idare memurları vekilinin ilk derece mahkemesi kararına ilişkin
 
 ## Ankara BAM 24. HD 2026/635 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204766000)
+
 MAHKEME KARARI: Mahkemece; davacının davalılar ... ve ... Restaurant Gıda Turizm İnşaat Sanayi ve Ticaret Limited Şirketi'ne yönelik davasının kısmen kabulü ile davalı ... yönünden keşidecisi ... lehtarı ... olan 04.08.2018 keşide tarihli 850.000,00 TL bedelli senet nedeniyle tahsilde tekerrür olmamak kaydıyla 2.468.725,00 TL'nin dava tarihinden itibaren işleyecek avans faizi ile birlikte davalılar ... ve ... Restaurant Gıda Turizm İnşaat Sanayi ve Ticaret Limited Şirketi'nden tahsili ile davacıya ödenmesine, davacının davalılar ... ve ... Restaurant Gıda Turizm İnşaat Sanayi ve Ticaret Limited Şirketi'ne yönelik fazlaya ilişkin talebinin reddine, davacının diğer davalılara yönelik davasının reddine karar verilmiş, hükme karşı davacı vekili tarafından istinaf talebinde bulunulmuş, 29/01/2026 tarihli ek karar ile HMK 344 maddesi uyarınca bir haftalık kesin süre içerisinde eksik istinaf gider avansının tamamlanmadığı gerekçesiyle, davacı vekilinin istinaf başvuru talebinin yapılmamış sayılmasına karar verilmiş, ek karara karşı da davacı vekili tarafından istinaf kanun yoluna başvurulmuştur.
 
 …
@@ -184,6 +190,8 @@ Her ne kadar davacı tarafça dava dilekçesinin talep sonucu kısmında menfi t
 
 ## İstanbul BAM 8. HD 2026/510 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205833000)
+
 Davalı ...
 
 …
@@ -191,6 +199,8 @@ Davalı ...
 b/Tahsilde tekerrür olmamak üzere- 29/12/2012 tarihinde meydana gelen trafik kazası sebebiyle geçici iş göremezlik maddi zararı 6.386,50-TL + sürekli iş göremezlik maddi zararı 290.031,32-TL olmak üzere toplam 296.417,82-TL maddi tazminatın davalı...A.Ş. yönünden evrakların tamamlanma tarihini takip eden sekiz iş günü sonu olan 13/05/2013 tarihinden itibaren, diğer davalılar ...ve ... yönünden kaza tarihi olan 29/12/2012 tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsili ile davacıya verilmesine, sigorta şirketinin poliçe limiti ile sorumlu olmasına, …
 
 ## İstanbul BAM 8. HD 2026/508 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203917800)
 
 Davacı vekili dava dilekçesinde özetle; 02/10/2013 günü davalı ... şirketine sigortalı, ... plakalı aracın, davalı... şirketine sigortalı ... plakalı araçla çarpışması sonucu yaralamalı ve maddi hasarlı trafik kazası meydana geldiğini ve müvekkilinin ağır derecede yaralandığını, kaza nedeniyle bedeni zararın tazmini için ... 1.
 
@@ -203,6 +213,8 @@ Davalı... A.Ş. vekili cevap dilekçesinde özetle; 02/10/2013 tarihli kazaya k
 b-Davalı... A.Ş. Ve ... A.Ş.'ye açılan davanın KABULÜ ile; 34.554,06-TL tedavi gideri alacağının davalı... yönünden temerrüt tarihi olan 14/02/2014 tarihinden itibaren (poliçe teminat limitiyle sınırlı kalmak kaydıyla), davalı ... Kooperatif yönünden (poliçe limitiyle sınırlı kalmak kaydıyla) dava tarihinden itibaren işleyecek yasal faiziyle birlikte tahsilde tekerrür oluşturmamak kaydıyla adı geçen davalılardan müştereken ve müteselsilen tahsili ile davacıya ödenmesine karar verilmiş, karara karşı davacı ve davalı vekilleri tarafından ayrı ayrı istinaf yasa yoluna başvurulmuştur.
 
 ## İstanbul BAM 12. HD 2026/478 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205041900)
 
 Mahkemece davacı ...'in davası bakımından tefrik kararı verilerek her iki davacı açısından ayrı ayrı yargılama yapılarak karar verilmiş, kararların istinafı üzerine İstanbul BAM 14. Hukuk Dairesinin 2021/1193 esas 2024/1351 karar sayılı ilamı ve Dairemizin 2022/38 esas 2024/1486 karar sayılı ilamları ile, her iki davanın birlikte görülmesi gerektiğinden bahisle ilk derece mahkemesi kararları kaldırılmış olup, mahkemece kaldırma kararları doğrultusunda davalar birleştirilerek işbu istinaf incelemesi konusu karar verilmiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 17. HD 2025/746 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152621400)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece; taraflar arasındaki sözleşme, alınan bilirkişi raporu ve tüm dosya kapsamı incelendiğinde; davacı ile davalı ... arasında tek yetkili otel kontenjan, fiyat tanıtım sözleşmesi imzalandığı, bu sözleşme uyarınca davalının, 01.05.2020-31.10.2020 tarihleri arasında davacıya 20 adet oda tahsis edeceği, davacının da davaya konu senetleri davalıya ön ödeme olarak vereceği ve davacının bu sözleşmedeki ediminin ödeme yapma şeklinde tanımlandığı, davacı, her ne kadar covid salgını nedeniyle mücbir sebebin varlığını ileri sürerek aralarındaki sözleşmeyi 20.04.2020 tarihinde feshetmiş ve iş bu davayı ikame etmiş ise de fesih tarihi itibariyle davalının oda tahsis etme yükümlülüğünün henüz doğmadığı, davalı covid salgını ile ilgili bir kısıtlama olmaksızın oda tahsis ettiğinde davacının ödeme yükümlülüğünün niteliği gereği covid salgınından etkilenmeyeceği, ayrıca covid salgını nedeniyle alınan önlemlerde otellerin faaliyetlerinin tamamen durması gibi durumun söz konusu olmadığı, tedbirler kapsamında rezervasyon ve konaklama işlemlerinin devam ettiği, sözleşmeye konu 2020 yaz sezonunda da otellerde gerekli önlemler alınarak misafir kabul edildiği, bu
 nedenle davacının sözleşmeyi feshinin haklı olmadığı gerekçesi ile davanın reddine karar verilmiştir.
 
@@ -40,6 +42,8 @@ O halde mahkemece takip itirazsız olarak kesinleştiğinden talep edilen faizde
 
 ## Ankara BAM 22. HD 2025/685 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1153528800)
+
 Davacılar Tasfiye halinde ... Pazarlama Tic. San.
 
 …
@@ -53,6 +57,8 @@ Teminat senedi nedeniyle alacağın talep edilebilmesi için alacağın varlığ
 Pazarlama şirketlerinin 31/01/2018 tarihinde temerrüde düştüğü, ana paraxfaiz oranıxgün sayısı/36.500 formülü kullanılmak suretiyle yıllara göre değişen avans faizi oranları da dikkate alınarak temerrüt tarihinden takip tarihi olan 16/07/2018 tarihine kadar senet bedeli olan 1.000.000,00 TL asıl alacak için davalı ... yönünden 521 gün üzerinden 138 gün için %9,75 ve 383 gün için %19,50 faiz üzerinden toplam işlemiş faizin 241.479,45 TL olduğu, davalı ... yönünden 520 gün üzerinden 137 gün için %9,75 ve 383 gün için %19,50 faiz üzerinden toplam işlemiş faizin 241.212,33 TL olduğu, davalı ... yönünden 535 gün üzerinden 152 gün için %9,75 ve 383 gün için %19,50 faiz üzerinden toplam işlemiş faizin 245.219,18 TL olduğu, davalılar ... Yapı ve ... Pazarlama şirketleri yönünden yönünden 521 gün üzerinden 158 gün için %9,75 ve 383 gün için %19,50 faiz üzerinden toplam işlemiş faizin 244.150,69 TL olduğu hesaplanmakla) birleşen itirazın iptali davasının 1.000.000,00 TL asıl alacak ile hesaplanan işlemiş faiz miktarları üzerinden kısmen kabulüne yönelik HMK 353/1-b-2 maddesine göre aşağıdaki şekilde karar verilmiştir.
 
 ## İzmir BAM 20. HD 2025/682 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157530900)
 
 Davacılar vekili dava dilekçesinde özetle; davalı ... Tic Ltd Şirketine ait ... plakalı aracın davacıların murisi ...'nın maliki olduğu ve yolcu olarak bulunduğu ... plakalı araca çarpması neticesinde trafik kazasının meydana geldiği, murisin ağır yaralanıp daha sonra vefat ettiği kaza ile ilgili İzmir 1. Ağır Ceza Mahkemesinin 2012/382 E-2013/501 K sayılı dosyasında yargılama yapıldığını, murisin aylık gelirinin 3.000-TL olduğunu, kaza sebebiyle ...
 
@@ -85,6 +91,8 @@ Mahkemece, "açılan dava, davacı banka tarafından genel kredi sözleşmesine 
 
 ## Ankara BAM 23. HD 2025/647 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158001200)
+
 Davacı vekili; müvekkili ile davalı sigorta şirketi arasında 10.09.2013-10.09.014 tarihleri için "İşveren Mali Mesuliyet Sigorta Poliçesi" imzalandığını, dava dışı işçinin 13.12.2013 tarihinde müvekkili nezdinde çalıştığı esnada iş kazası geçirdiğini ve işçi tarafından Ankara 4.
 
 …
@@ -97,6 +105,8 @@ Ankara 24. iş Mahkemesi'nin 20191330E. (Eski esas: 2016/755 E,) (istinaf Bilgil
 
 ## İzmir BAM 11. HD 2025/508 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1132244700)
+
 Davacı vekili bedel artırım dilekçesi ile hasar bedeli tazminatı talebini 36.000,00-TL'ye yükselterek, 36.000-TL hasar bedelinin davalıdan temerrüt tarihi olan 20.03.2019'dan itibaren işleyecek avans (ticari temerrüt) faizi ile tahsiline, AAÜT m.16/2-c gereği arabuluculuk vekalet ücretinin ve İzmir 7. Sulh Hukuk Mahkemesinin 2019/24 D.iş dosyası kapsamında takdir edilen 606-TL vekalet ücreti ve 700-TL yargılama giderinin yargılama giderleri arasında değerlendirilmesine karar verilmesini talep etmiştir.
 
 …
@@ -104,6 +114,8 @@ Davacı vekili bedel artırım dilekçesi ile hasar bedeli tazminatı talebini 3
 Esasen, haksız eylem nedeniyle meydana gelen zararda ihtar ve ihbara gerek olmaksızın, zararın doğduğu anda, başka bir anlatımla haksız eylem tarihinden itibaren zararın tamamı için temerrüt oluşmuş sayılır. Dolayısıyla, zarar gören, gerek kısmi davaya, gerekse sonradan açtığı ek davaya veya ıslaha konu ettiği kısma ilişkin olarak haksız eylem tarihinden itibaren temerrüt faizi isteme hakkına sahiptir. Davalı sigorta şirketi yönünden ise 2918 sayılı KTK'nun 99/1. maddesi ile ZMSS Genel Şartları'nın B.2. maddesi gereğince, rizikonun ihbar edildiği tarihten itibaren 8 iş günü içinde, sigortacının tazminatı ödeme yükümlülüğü bulunmaktadır. Bu sürenin sonunda ödememe halinde temerrüdün gerçekleştiği ve davalının temerrüt faizinden sorumlu olduğunun kabulü gerekecektir. Islah edilen miktar yönünden de temerrüt tarihinden itibaren faiz yürütülmelidir (Yargıtay 4. HD'nın 30.06.2022 tarih ve 2022/1725 E. - 2022/9741 K. Sayılı ilamı )
 
 ## Ankara BAM 31. HD 2025/506 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1145539800)
 
 Davacı vekili; taraflar arasında 17.05.2017 tarihinde ... Adalar arasında şehir parkı yapılması işi kapsamında sözleme aktedildiğini, davacı tarafından sözleşmeye konu işlerin eksiksiz olarak yapılmış olmasın rağmen karşı yanın sözleşmeden kalan bakiye bedeli ödemediği gibi 2.800.000,00 TL bedelli avans ödemelerine karşılık, 100.000,00 TL bedelli iş teminatı olarak düzenlenmiş 2 adet teminat çekini de iade etmediğini, alacağın tahsili amacıyla Kartal 4. Noterliğine 25.09.2018 tarihi 26523 yev nolu ihtarname ile bakiye bedelin ödenmesi teminat çeklerinin işlev tamamlandığından ve işin kabulünün de ihale makamınca yapılmış olduğundan iadesini talep edildiğini, karşı yanın cevabi ihtarname gönderdiğini, davacı tarafından ihtarname ile cevabi ihtarnamede yer alan iddialara tek tek yanıt verildiğini, son olarak karşı yanın Ankara 63.
 
@@ -114,6 +126,8 @@ Hukuk Dairesi ilamında işaret edilen asıl ve birleşen davada davalıların o
 tespitine yönelik A.1 seçeneği ve yapılan hesaplama ve 08.01.2024 tarihli ek rapor içeriği değerlendirilerek davacının davalılardan her iki yanın ticari defterlerinde kayıtlı olan toplam 3.304.000,00 TL iş bedelinden her iki yanın ticari defterlerinde kayıtlı olan 2.800.000,00 TL ödemenin mahsubu ile bakiye 504.000,00 TL alacağının bulunduğu tespit edilmiş asıl davada davacının ıslah talebi nazara alınarak 369.716,00 TL üzerinden açılan ve kanıtlanan davanın kabulüne, bakiye iş bedeli 134.284,00 TL yönünden ek dava mahiyetinde açılan ve kanıtlanan birleşen davanın kabulüne, asıl ve birleşen davada davacı ihtarnamesinin tebliği ve verilen 10 günlük sürenin sonu olan 09.10.2018 temerrüt tarihi esas alınarak avans faizi işletilmesine karar vermek gerekmiştir.
 
 ## Sakarya BAM 7. HD 2025/348 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129305200)
 
 Davalı tarafça, istinaf dilekçesine karşı cevap dilekçesi verilmemiştir.
 
@@ -141,6 +155,8 @@ Mahkemece, "... davacı banka ile davalı şirket arasında davaya konu Genel Kr
 
 ## İstanbul BAM 12. HD 2025/167 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1120460000)
+
 İLK DERECE MAHKEME KARARI: İstanbul 13. Tüketici Mahkemesi'nin 09/02/2021 tarihli 2020/94 esas 2021/34 karar sayılı görevsizlik kararı İst. BAM 19. HD'nin 21/04/2021 tarihli 2021/897-944 sayılı kararıyla kesinleşmiş olup, görevli mahkemece; davalının tacir sıfatının bulunduğu, kredi sözleşmesine ilişkin şartları basiretli bir tacir olarak incelemekle yükümlü olduğu, bankacılık hizmet sözleşmesi kapsamında davalının Tek hesap KMH kaynaklı 453,43-TL asıl borcunun bulunduğu, hesap kat ihtarının usulüne uygun tebliğ edildiği, 24.01.2019 tarihinde davalı borçlunun temerrüde düştüğü, akdi faiz oranının %27, temerrüt faiz oranının %30,24 olduğu, davacının talebinin kısmen ve taleple bağlı kalınarak kabul edilebileceği ve dolayısıyla 453,43-TL asıl alacak, 74,72 işlemiş faiz ve 0,57 BSMV olmak üzere 528,72-TL talep edebileceği, kredi kartı borcunun;
 3.418,10-TL olduğu, akdi faiz oranının %27 olduğu, hesap kat ihtarının sözleşmenin 11. maddesine aykırı olduğu ve temerrüdün 21.02.2019 takip tarihinden itibaren başlayacağı, işlemiş akdi faizin ise 255,38-TL, 4,98-TL BSMV taleple bağlı kalınarak kısmen kabul edilen toplam alacak kaleminin 3.678,46-TL'ye takip tarihinden itibaren asıl alacağa %33 temerrüt faiz oranının uygulanabileceği, çek taahhüt kredisinden kaynaklı takipten önce 4 adet çekin karşılıksız işlemi yapılarak çek sorumluluk bedellerinin bankaca ödendiği ve riskin gerçekleştiği toplam tutarın 6.400-TL olduğu, yıllık temerrüt faiz oranının %24,24 olduğu, temerrüdün 24.01.2019 tarihi itibarıyla gerçekleştiği, taleple bağlı kalınarak 129,30-TL işlemiş faiz ve 6,47-TL BSMV olmak üzere toplam 6.535,77-TL'nin talep edilebileceği, toplamda nakdi alacakların 10.742,95-TL olduğu, 6 adet çekle ilgili riskin devam ettiği gerekçesiyle davanın kısmen kabulüne, davalının itirazının kısmen iptali ile takibin nakde dönüşen 4 adet çek yaprak bedelinden kaynaklanan;
 6.400-TL asıl alacak, 129,30-TL işlemiş faiz, 6,47-TL BSMV yönünden takip tarihinden itibaren asıl alacağa işleyecek %24,24 temerrüt faizi ile birlikte, kredi kartından kaynaklanan; 3.418,10-TL asıl alacak 255,38-TL işlemiş faiz 4,98-TL BSMV yönünden takip tarihinden itibaren asıl alacağa işleyecek %33 temerrüt faizi oranı üzerinden, ... nolu tek hesaptan kaynaklanan; 453,43-TL asıl alacak 74,72-TL işlemiş faiz 0,57-TL BSMV yönünden takip tarihinden itibaren asıl alacağa işleyecek %30,24 temerrüt faizi oranı üzerinden takibin devamına, 12.180-TL çek yaprağı sorumluluk bedelinin davalı tarafından davacı tarafa verilmek üzere vadesiz banka hesabında depo edilmesine, takip sonrası ... ve ... seri nolu iki adet çeke ait bankaca 19.03.2019 ile 12.06.2019 tarihlerinde ödenmiş 2.030'ar TL sorumluluk bedellerinin tahsilinin icra infaz aşamasında dikkate alınmasına, 2.054,30-TL icra inkar tazminatının davalıdan alınarak davacıya ödenmesine karar verilmiştir.
@@ -151,6 +167,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunu
 
 ## İstanbul BAM 16. HD 2025/104 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109762500)
+
 HÜKÜM: Açıklanan yasal gerektirici nedenlere göre; 1-Davanın KABULÜNE, ... Yenibosna Çarşı Şubesine ait keşidecisi ... San. Tic. Ltd. Şti., lehtarı ... – ... olan ... Nolu 30/04/2014 vadeli 2.000,00 TL bedelli çek ile... Bankası Şemikler İzmir Şubesine ait keşidecisi ... Tic. Ltd. Şti. ve lehtarı ... olan ... Nolu 30/04/2014 vadeli 10.900,00 TL bedelli çeklerin istirdadı ile davacıya verilmesine, çekin istirdadının mümkün olmaması halinde çek bedellerinin dava tarihi olan 18/09/2014 tarihten itibaren işleyecek avans faizi ile birlikte davalıdan alınarak davacıya verilmesine..." karar verilmiştir.
 
 …
@@ -158,6 +176,8 @@ HÜKÜM: Açıklanan yasal gerektirici nedenlere göre; 1-Davanın KABULÜNE, ..
 Gerek 03.05.2024 tarihli bilirkişi ek raporunda, gerekse de yerel mahkeme kararında bu konuda kesinleşmiş bir ceza hükmü bulunmamasına rağmen davacı tarafın tüm beyan ve iddialarının esas alınmasının son derece sübjektif ve hatalı bir tutum olduğunu, Ayrıca hükme esas alınan eksik ve yetersiz inceleme ile tanzim olunan bilirkişi raporunda ".... temlik eden faktoring firmasının basiretli bir tacir olarak davranmadığı, gerekli dikkat ve özeni göstermediği.." ve bu nedenle raporun sonuç kısmında " davacının 2 çek ile ilgili talebinin yerinde olduğu..." yönündeki tespitinin HMK. 279 maddesi hükmüne açıkça aykırı olduğunu, temlik eden faktoring şirketi tarafından dava konusu çeklerin iktisabına ilişkin olarak sunulan belgeler yeterince incelenmeksizin, dava dışı ... - ... Ticaret iş ve işlemleri üzerinden aleyhe sonuca varılmasının da son derece hatalı olduğunu, yeterli inceleme yapılmaksızın davanın kabulüne karar verildiğini, kararın bu yönü ile de eksik ve hatalı olduğunu, Mahkemenin müvekkili temlik alan şirket aleyhine yargılama gideri ve vekalet ücreti takdirinin de hukuka aykırı olup, kararın bu yönden de kaldırılmasına karar verilmesini talep ettiklerini beyan ederek …
 
 ## Ankara BAM 21. HD 2025/96 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1123609900)
 
 Davacı vekili istinaf dilekçesinde özetle; ilk derece mahkemesi kararının hatalı olduğunu, taraflar arasındaki Kefalet sözleşmesinin 2.8. Maddesinde yer alan hükümlere göre kefillerin de depo bedelinden sorumlu olduklarını, yıllık kredi için uygulanan % 29 ile % 34 temerrüt faiz oranları bulunsa da TTK'nın 8. maddesine ve Tebliğ hükümlerine göre kredi sözleşmesinde faiz oranlarının serbestçe belirlenebileceğini, bu durumda TCMB'ye gönderilen en yüksek kredi faiz oranı % 36 ile bunun % 100 fazlası olan % 72 oranının temerrüt faizi olarak kabulü gerektiğini, bu oran dikkate alındığında davanın tam kabulü gerektiğini ileri sürmüştür.
 
@@ -167,6 +187,8 @@ Ankara 19. İcra Müdürlüğü'nün 2016/16615 Esas sayılı takip dosyasının
 İcra Dairesinin 2016/16616 Esas sayılı dosyasının incelenmesinde; davacı alacaklı banka tarafından, davalı kefiller hakkında, 19/08/2016 tarihinde, tahsilde tekerrür olmamak kaydıyla, 05/08/2014 keşide tarihli, 11/02/2016 vade tarihli 2.500.000-TL bedelli senede dayalı olarak 1.900.000-TL alacağın tahsili için Kambiyo Senetlerine Özgü Haciz Yolu ile takip başlatıldığı, Ankara 19. İcra Dairesinin 2016/16793 Esas sayılı dosyasının incelenmesinde; davacı alacaklı banka tarafından, davalı kefiller hakkında İpoteğin Paraya Çevrilmesi Yolu ile takip başlatıldığı anlaşılmaktadır.
 
 ## Ankara BAM 21. HD 2025/94 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1123637000)
 
 Davacı; kredi asıl borçlusu olan ... San. ve Tic. Ltd.
 

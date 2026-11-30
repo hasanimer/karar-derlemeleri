@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 44. HD 2025/907 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161003500)
+
 Maddesi uyarınca şikayet konusu yapılacağı, yazılı belge sunulmazsa iddianın borca itiraz kapsamında değerlendirileceği, davacı tarafça İİK 170/a. Maddesi kapsamında değerlendirme yapılabilecek bir anlaşma sunulmadığı, aynı zamanda ödeme belgesi de sunulmadığı, icra mahkemelerinin dar yetkili olması ve şekli inceleme ile karar vermesi gerektiği anlaşılmış olmakla davacı tarafın ispatlanamayan davasının reddine" karar verildiği , İstinaf başvurusunun usulden reddine karar verildiği ve temyiz üzerine Yargıtay 12. Hukuk Dairesi' nin 2021/2659 - 2021/3907 tarihli kararı ile onamak suretiyle 01/04/2021 tarihinde kesinleşmiş olduğu görülmüştür. Aynı şekilde İstanbul Anadolu 3. İcra Hukuk Mahkemesi'nin 2021/200 Esas - 2022/130 Karar İle borçlu ... tarafından açılan borca itiraz davasının da istinaf incelemesinden geçerek reddedildiği anlaşılmaktadır.
 Davacı tarafın dayandığı 18/01/2018 tarihli protokolün aslının ibraz edilemediği, belgedeki imzanın davalı tarafından inkar edildiği, belgeye dayanan davacının imzanın davalıya ait olduğunu ispat ile mükellef olduğu, fotokopi belge üzerinden imzanın aidiyeti tespit edilemeyeceğinden söz konusu protokolün uyuşmazlığın çözümü bakımından delil vasfının bulunmadığı anlaşılmıştır. Kambiyo senetleri temel hukukî ilişkiden bağımsız bir nitelik taşır ve soyut bir borç ikrarı içerir. Aksi belirtilmediği durumlarda, kambiyo senedinin mevcut asıl borç ilişkisinden doğan alacağın ifasını teminen, bu alacağın ifasının gerçekleştirilmesi uğruna düzenlendiği kabul edilir. İhdas nedeni belirtilen senedin talil edilmesi halinde bu iddianın yazılı delil ile kanıtlanması gereklidir. Senedin teminat amaçlı verildiğinin kabul edilebilmesi için, neyin teminatı olarak verildiğinin senet metninden veya 2004 Sayılı Kanun'un 169/a maddesinde öngörülen bir belge ile teminat senedi olduğunun kanıtlanması gerekir. (Yargıtay Hukuk Genel Kurulunun 24.02.2010 tarihli ve 2010/19-67 E., 2010/99 K.; 28.03.2018 tarihli ve 2017/12-1140 E., 2018/563 K.;
 11.02.2020 tarihli ve 2017/12-743 E., 2020/129 K. ile 15.09.2020 tarihli ve 2017/12-269 E., 2020/591 K. sayılı kararları) .
@@ -41,6 +43,8 @@ O halde mahkemece takip itirazsız olarak kesinleştiğinden talep edilen faizde
 
 ## İstanbul BAM 44. HD 2025/615 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1137981700)
+
 Dava İİK 72 maddesi uyarınca çekte imza inkarına dayalı menfi tespit istemine ilişkindir.
 
 …
@@ -55,6 +59,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Usûl ve yasaya uygun �
 
 ## İstanbul BAM 17. HD 2024/1116 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1074442600)
+
 İLK DERECE MAHKEMESİ KARARI:Mahkemece; davalı ...'in takipte taraf olmadığı ve bu davalıya husumet yöneltilemeyeceği, davalı şirket yönünden ise takibe konu çek ile ilgili davalı şirket tarafından davacı aleyhine açılan menfi tespit davasının reddedildiği ve davalı şirketin borçlu olduğunun tespit edildiği, yapılan kısmi ödemede dikkate alınarak davalı şirkete çıkartılan depo emrine rağmen borcun ödenmediği gerekçesiyle davalı ... yönünden davanın reddine davalı şirketin iflasına karar verilmiştir.
 
 …
@@ -68,6 +74,8 @@ emri çıkarılması gerekir. Somut olayda, mahkemece 509.500,00 TL asıl alacak
 
 ## İstanbul BAM 44. HD 2024/979 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1040041800)
+
 Karar: Takip dosyamızın kambiyo senetlerine mahsus takip olması, alacaklı tarafından daha önceden açılan bir ipoteğin paraya çevrilmesi yoluyla takibinin mevcut olması her ne kadar ipotek alacaklısı ise de takip dosyamızda kambiyo nedeniyle ipotek alacağını tahsil etmesi yasal olarak mümkün olmadığından alacaklı vekilinin satış bedelinin bu dosyadan taraflarına ödenmesi talebinin itiraz ve şikayet yolu açık olmak üzere reddine" gerekçesi ile karar verildiği anlaşılmıştır. İcra müdürlüğünün kararına karşı takip alacaklısı ... A.Ş. Vekilinin İstanbul 4. İcra Hukuk Mahkemesi'nin 2013/502 Esas sayılı dosyasında memur işleminin iptali talepli şikayet davası açtığı, mahkemenin 05/09/2013 tarihli, 2013/626 Karar sayılı kararıyla, müdürlük kararının usul ve yasaya uygun olduğundan bahisle reddine karar verildiği anlaşılmıştır. ... A.Ş. ile ... arasında; -...(...) nolu finansal kiralama sözleşmesinin Adana ...
 Noterliği'nin 17/03/2006 tarih ve ... yevmiye numarası ile düzenlendiği ve ... müşterek borçlu ve müteselsil kefil sıfatı ile imzaladığı, İstanbul/Bahçelievler Pafta: ..., Parsel: ... de kayıtlı taşınmazın ... arsa paylı 6 numaralı bağımsız bölümü üzerine 105.000,00 Euro tutarında ipotek tesis edilmesinin kararlaştırıldığı, -... nolu finansal kiralama sözleşmesinin Adana .... Noterliği'nin 08/08/2007 tarih ve ... yevmiye numarası ile düzenlendiği ve ... Tic. Ltd. Şti'nin müşterek borçlu ve müteselsil kefil sıfatı ile imzaladığı, -8001984 nolu finansal kiralama sözleşmesinin Adana .... Noterliği'nin 27/05/2008 tarih ve ... yevmiye numarası ile düzenlendiği ve ... Ldt. Şti'nin müşterek borçlu ve müteselsil kefil sıfatı ile imzaladığı anlaşılmıştır. ... A.Ş.'nin 15/10/2008 tarihinde Beşiktaş ....
 
@@ -76,6 +84,8 @@ Noterliği'nin 17/03/2006 tarih ve ... yevmiye numarası ile düzenlendiği ve .
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davalı-birleşen davada davacı ... A.Ş. vekili istinaf talebinin KISMEN KABULÜ ile,2- İstanbul 5. Asliye Ticaret Mahkemesi'nin 26/04/2022 tarih, 2021/428 E., 2022/309 K. Sayılı kararının 6100 Sayılı HMK'nın 353/1-b-2. maddesi gereğince birleşen dosya yönünden KALDIRILMASINA …
 
 ## Sakarya BAM 7. HD 2024/107 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/988898900)
 
 Davalı vekili cevap dilekçesinde özetle; imzanın davacı şirket temsilcisine ait olması nedeniyle davanın reddi talep etmiştir.
 
@@ -124,6 +134,8 @@ Davacılar vekilinin İlk Derece Mahkemesi ara kararına ilişkin istinaf başvu
 
 ## İstanbul BAM 44. HD 2023/1412 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/975174400)
+
 Esas sayılı dosyasına kefil olacağını beyan etmişken, haciz sırasında, müvekkilden 110 000,00 TL ve 20 000,00 TL bedelli senetler alındığını, müvekkilin davalı ile hiçbir ticari ilişkisi bulunmadığını ve senetlerin kefil olma iradesi ile alındığını, müvekkilin davalı ile hiçbir ticari ilişkisi bulunmadığından dava konusu olayda ispat yükünün davalı üzerinde olduğunu İstanbul Anadolu 6.Asliye Ticaret Mahkemesi 2016/605 Esas sayılı dosyasında davalının isticvap edilmesine karar verildiğini, 23.01.2018 tarihli duruşmada davalının kendi beyanı ile açıkça borç ilişkisi olmadığını kabul ve ikrar ettiğini, delil listelerinde İstanbul Anadolu 6.
 ATM'nin 2016/605 E sayılı dosyası gönderilmiş olmasına rağmen bu davanın hiçbir şekilde göz önüne alınmadığını, müvekkilin davalı ile mevcut bir ticari ilişkisi bulunmadığını ve davalının bu durumu açıkça ikrar etmesi sonucu mahkemenin davayı kabul etmesi gerektiğini, senetlerin irade sakatlığı neticesinde alındığı ve bu nedenle tanık dinletme olanağının tanınması gerektiği beyanlarının da ilk derece mahkemesince dikkate alınmadığını, HMK 203 maddesi gereği tanık dinletme imkanları bulunduğunu, 24.07.2014 tarihli haciz tutanağında, yeddiemin sıfatıyla bulunan ... ve olay günü orada bulunan ... dinlenmeden karar verilmesinin usul ve yasaya aykırı olduğunu, tüm bu nedenlerle istinaf başvurusunun kabulüne karar verilmesini talep etmiştir. İnceleme, 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun 355. maddesi hükmü uyarınca istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır. Dava, İİK72/3. Maddesi uyarınca icra takibinden sonra açılan Menfi Tespit davasıdır. Davacı tarafından dava dilekçesi ile İstanbul Anadolu ... İcra Müd. ...
 E. sayılı dosyasında borçlu ... kefil olması halinde haciz işlemi yapılmayacağı belirtilmek suretiyle müvekkiline haciz baskısı altında 110.000,00 TL bedelli ve 20.000,00 TL bedelli iki adet senede imza atmak zorunda bırakıldığını, 110.000,00 TL bedelli senedin İstanbul Anadolu ... İcra Müd. ... E. sayılı dosyasından takibe konulduğunu, bu icra dosyasına karşı İstanbul Anadolu 6.
@@ -140,6 +152,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1- Davacı vekilinin istin
 
 ## Ankara BAM 22. HD 2023/1180 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/945870100)
+
 Mahkemece, davalı/alacaklı tarafından davacılar/borçlular aleyhine Ankara 18. İcra Müdürlüğünün 2017/1294 Esas sayılı dosyası ile bonoya istinaden kambiyo senetlerine özgü haciz yoluyla icra takibi başlatıldığı, davacılarca her ne kadar takibe konu senedin teminat senedi olduğunu ve yukarıda belirtilen sözleşmelerin teminatı olarak verildiğini belirterek, söz konusu bono nedeniyle davacıların borçlu olmadığının tespitini talep etmiş ise de; gerek Ankara 1.
 
 …
@@ -150,6 +164,8 @@ Ciro edilemez." ibaresinin yer aldığı, senette yazılı bu ibarelerde senedin
 Ankara 1. İcra Hukuk Mahkemesinin 2017/98 esas sayılı dosyasında; bu senetler ve arkalarındaki yazı Emniyet Genel Müdürlüğü kriminal polis laboratuvarınca incelenmiş ve düzenlenen 02.12.2017 tarihli raporda senedin fotokopisinin ön ve arka yüzünün aslı ile birebir mukayese edildiğinde ön yüzdeki matbu sol kenar bölümleri ile arka yüzdeki bahse konu “Ankara Büyükşehir Belediyesi ile yapılan 12-12.2014 tarihli ... kentsel dönüşüm ve gelişim projesi arsa karşılığı konut sözleşmesine istinaden verilmiştir.” yazılarının bulunduğu bölümlerin kesilerek alındığını gösteren ebatsal farklılığın görülebildiği, senedin kenar kısmının daha önceki raporunda da belirtildiği üzere kesilmiş olması da dikkate alınarak senet fotokopisindeki bahçe konu yazıların taşıma olduğuna dair bir bulguyu gösterme diye ayrıca senet üzerinde kesilen kısmında ne zaman kesildiğine dair teknik incelemeye dayalı olarak herhangi bir kanaat beyanında bulunabilmesinin mümkün olmadığı belirtilmiştir .
 
 ## İstanbul BAM 16. HD 2023/648 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/881703600)
 
 DELİLLER: İstanbul Anadolu ...İcra Müd. ... E.sayılı dosyasına konu; 01/03/2012 tanzim tarihli 31/12/2012 ödeme tarihli 150.000 TL bedelli keşidecisi ..., alacaklısı ... olan nakden ödeme kaydı bulunan senedin üzerinde ciro edilemez kaydı bulunduğu, senet lehdarı tarafından 137.550 TL bono asıl alacağı 23.976, 25 TL işlemiş faiz ve 250,20 TL bono komisyonu olmak üzere toplam 161.776,45 TL alacağın tahsili talebiyle kambiyo senetlerine özgü takip başlatıldığı görülmüştür. İlk derece mahkemesinin 11/01/2017 tarihli 2016/1209 Esas sayılı kararıyla, %15 teminat karşılığında, icra veznesine yatırılacak paranın alacaklıya ödenmemesine ilişkin İİK 72/3 maddesi gereğince ihtiyati tedbir kararı verildiği anlaşılıyorsa da, davacı tarafça teminatın yatırılmadığı, tedbirin uygulanmadığı anlaşılmıştır. Davacı ...'ın 29/01/2016 tarihli şikayet dilekçesi ile ...'tan şikayetçi olduğu, kendisini şüphelinin hamile olduğunu çocuğu aldırması gerektiğini söylediğini, ilişkilerini etrafına ve ailesine söylemekle tehdit ederek zorla senet aldığını ileri sürdüğü, şüpheli sıfatıyla ifadesi alınan davalının ifadesinde;
 " senedin dostluk babında verilen hediye olduğu, aralarındaki ilişki nedeniyle olduğu, banka hesabına belirli aralılarla ödeme yapıldığını" beyan ettiği, soruşturma sonunda davalı hakkında takipsizlik kararı verildiği görülmüştür.

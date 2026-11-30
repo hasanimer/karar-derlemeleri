@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2024/6895 E., 2025/5311 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202731200)
+
 Şehir hastanesi için aradan 1,5 yıl gibi uzun bir süre geçmesine rağmen hiçbir girişimde bulunulmadığı, Gülderen Mahallesine Hatay Eğitim ve Araştırma Hastanesinin yapıldığı, Defne ilçesinde depremden sonra büyük bir hastane olarak Defne Devlet Hastanesinin açıldığı, Hatay ilinde özellikle konut sorunu yaşandığı, dava konusu işlemde yüksek kamu yararının bulunmadığı, acele kamulaştırma kararı alınan taşınmaz üzerinde ikamet ettiği konutunun bulunduğu ve başka ikamet edebileceği konutunun bulunmadığı, zemin etüdünün yapılmadığı, bölgenin zemin olarak hastane yapılmasına uygun olmadığı, aynı mahallede bulunan Hatay Eğitim ve Araştırma Hastanesi bölgenin ihtiyacının fazlasıyla karşıladığından dava konusu işlemde kamu yararının bulunmadığı, deprem nedeniyle ciddi anlamda konut ve barınma ihtiyacının bulunduğu, kamulaştırılacak bölgenin dere yatağı olduğu, mülkiyet hakkının ihlal edildiği belirtilerek dava konusu acele kamulaştırma kararının iptaline karar verilmesi gerektiği ileri sürülmektedir.
 
 …
@@ -29,6 +31,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 Kural olarak, sağlıklı kentleşme için, çevre düzeni planı ve varsa çevre düzeni planına uygun olarak hazırlanan nazım imar planı ve uygulama imar planı kararlarına uygun olarak yapı ruhsatı alınarak inşaat yapılması gerekmektedir. Ancak; Hatay ilinde 06/02/2023 tarihinde büyük bir deprem felaketinin yaşandığı ve büyük yıkıma yol açtığı, bu nedenle de ilin tamamının "Genel Hayata Etkili Afet Bölgesi" ilan edildiği dikkate alınarak, 24/02/2023 tarih ve 126 sayılı Cumhurbaşkanlığı Kararnamesi ile Çevre, Şehircilik ve İklim Değişikliği Bakanlığınca onaylanacak plan ve imar uygulamaları beklenmeksizin, jeolojik etüt raporu ve zemin etüt raporu doğrultusunda Çevre, Şehircilik ve İklim Değişikliği Bakanlığınca onaylanacak vaziyet planına ve düzenlenecek yapı ruhsatına uygulama yapılabileceği hükmü ile anılan kurala istisna getirilmiştir.
 
 ## Danıştay 6. D. 2025/4173 E., 2025/5047 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186083500)
 
 İzmir ili, Urla ilçesi, ... Mahallesi, Karapınar Mevkiindeki kısmi yapılaşmaya yönelik tespitler doğrultusunda Urla Belediye Meclisinin ... tarih ve ... sayılı kararına istinaden İzmir Büyükşehir Belediye Meclisinin ... tarih ve ... sayılı kararıyla onaylanan 1/5000 ölçekli nazım imar planı değişikliğinin iptali istenilmiştir.
 
@@ -78,6 +82,8 @@ Uyuşmazlıkta, davacılar tarafından, uyuşmazlık konusu taşınmaza verilen.
 Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile anılan kararının kaldırılarak yukarıda özetlenen gerekçeyle davanın reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2022/1721 E., 2025/4087 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188076600)
 
 Muğla ili, Bodrum ilçesi, ... Mahallesi, ... mevkii, ... pafta ... parsel sayılı taşınmazda yapılacak 1.589 m2 inşaat alanlı yapı için yapılan yapı ruhsatı yenilenmesi talebinin reddine ilişkin (Kapatılan) Yalıkavak Belediye Başkanlığının ... tarihli, ... sayılı işleminin iptali istenilmiştir.
 
@@ -143,6 +149,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay İdare Dava Daireleri Kurulu 2025/2931 E., 2025/2978 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203381900)
+
 Muğla ili, Bodrum ilçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmazı kapsayan alanda 25/08/2009 tarihinde onaylanan 1/100.000 ölçekli Aydın-Muğla-Denizli Planlama Bölgesi Çevre Düzeni Planının anılan taşınmaza yönelik kısmının iptali istenilmiştir.
 
 …
@@ -167,6 +175,8 @@ Davanın reddine ilişkin Danıştay Altıncı Dairesinin temyize konu 28/04/202
 
 ## Danıştay 6. D. 2023/6274 E., 2025/2456 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1164515500)
+
 Eskişehir ili, Tepebaşı ilçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmaza ilişkin olarak maliki tarafından yapılan başvurunun reddine ilişkin ... tarih ve ... sayılı Tepebaşı Belediye Başkanlığı İmar ve Şehircilik Müdürlüğü işleminin iptali istenilmiştir.
 
 …
@@ -189,6 +199,8 @@ Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile an�
 
 ## Danıştay 6. D. 2023/7744 E., 2025/2163 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161768100)
+
 Dava konusu düzenlemelerin, kararın içeriğinde ayrıntısına yer verilen iddialarla iptali gerektiği ileri sürülmüştür.
 
 …
@@ -206,6 +218,8 @@ esaslı tadilatta yürürlükteki imar planı ve mevzuat hükümlerine uyulacağ
 3\. 12.08.2023 tarih ve 32277 sayılı Resmi Gazete'de yayınlanan Planlı Alanlar İmar Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmeliğin 3. maddesi ile Planlı Alanlar İmar Yönetmeliğine eklenen Geçici 6. maddenin İPTALİNE …
 
 ## Danıştay 6. D. 2024/8166 E., 2025/1982 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163418400)
 
 İstanbul İli, Ataşehir İlçesi, ... Mahallesi, ... pafta, ... ada, ... parsel sayılı taşınmaza ilişkin İstanbul Büyükşehir Belediye Meclisinin ... tarihli, ... sayılı ve ... tarihli, ... sayılı kararlarıyla onaylanan 1/5000 ölçekli nazım imar planı değişikliğinin iptali istenilmiştir.
 
@@ -228,6 +242,8 @@ Anayasal güvence altındaki temel hak ve özgürlüklerden olan mülkiyet hakk�
 Davanın yukarıda özetlenen gerekçeyle süre aşımı nedeniyle reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2025/838 E., 2025/1695 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184047500)
 
 30/04/2017 tarih ve 30053 sayılı Resmi Gazete'de yayımlanan Erzincan ili, Merkez ilçesine bağlı Yaylabaşı Belde Belediyesi ile bazı belediye ve köylerin tüzel kişiliğinin kaldırılarak Erzincan Belediyesi sınırları içine katılmasının 5393 sayılı Belediye Kanunu'nun 11. maddesi uyarınca uygun görülmesine ilişkin ... tarih ve ... sayılı müşterek kararnamenin Yaylabaşı Belde Belediyesine ilişkin kısmının iptali istenilmiştir.
 

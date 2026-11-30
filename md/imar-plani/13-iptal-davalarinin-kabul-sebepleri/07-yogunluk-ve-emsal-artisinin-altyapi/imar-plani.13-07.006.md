@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2019/20763 E., 2022/1433 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/767108900)
+
 Ankara İli, Yenimahalle İlçesi, ... Mahallesi, ... ada, ... parsel sayılı davacının hissedarı olduğu taşınmazın imar planında "kentsel rekreasyon alanı" olarak ayrılarak mülkiyet hakkının kısıtlandığından bahisle uğranıldığı ileri sürülen 305.250,00-TL taşınmaz bedelinin dava tarihinden itibaren işleyecek yasal faizi ile birlikte ödenmesine karar verilmesi istenilmiştir.
 
 …
@@ -46,6 +48,8 @@ K.... sayılı kararı ile davadan feragat nedeniyle davanın esası hakkında k
 Davanın yukarıda özetlenen gerekçeyle reddi yolundaki ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı temyize konu kararının yukarıda belirtilen gerekçe ile ONANMASINA …
 
 ## Danıştay 6. D. 2018/1450 E., 2022/1367 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/762303600)
 
 İstanbul İli, Maltepe İlçesi, ...Mahallesi, ...ada, ...parsel sayılı taşınmazı da kapsayan 10.12.2012 onay tarihli 1/1000 ölçekli uygulama imar planı ile anılan imar planına yapılan itirazın zımnen reddine ilişkin işlemin iptali istenilmiştir.
 
@@ -73,6 +77,8 @@ Dava konusu işlemlerin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahke
 
 ## Danıştay İdare Dava Daireleri Kurulu 2021/153 E., 2022/958 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/772179400)
+
 İstanbul İli, Sancaktepe İlçesi, ...Mahallesi, ...Mevkii, ...ada, ...parsel sayılı taşınmaza ilişkin 24/04/2017 onay tarihli 1/5000 ölçekli nazım ve 1/1000 ölçekli uygulama imar planı değişikliklerinin iptali istenilmiştir.
 
 …
@@ -98,6 +104,8 @@ Ortak kullanıma konu alanlar tercihe bağlı olarak konut kitlesiyle bağımsı
 
 ## Danıştay 6. D. 2017/5438 E., 2022/235 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/757624600)
+
 …
 
 … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararına karşı yapılan istinaf başvurusunun reddine dair … Bölge İdare Mahkemesi … İdari Dava Dairesinin .. tarih ve E:
@@ -115,6 +123,8 @@ Açıklanan nedenlerle, …Bölge İdare Mahkemesi … İdari Dava Dairesinin �
 
 ## Danıştay 6. D. 2019/20467 E., 2022/65 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/751868600)
+
 Mahkeme kararının usul ve hukuka aykırı olduğu, bozulması gerektiği ileri sürülmektedir.
 
 …
@@ -130,6 +140,8 @@ Dava konusu 1/1000 ölçekli uygulama imar planı değişikliği ile ... ve ... 
 Açıklanan nedenlerle, 2577 sayılı Kanunun 49. maddesine uygun bulunan davalının ve davalı yanında müdahilin temyiz istemlerinin kabulüne, dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:...
 
 ## Danıştay 6. D. 2019/19814 E., 2021/12783 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/744505200)
 
 Ankara İli, Çankaya İlçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmaza yönelik 1/1000 ve 1/5000 ölçekli imar planı değişikliklerinin kabulüne ilişkin Ankara Büyükşehir Belediye Meclisinin ... tarih ve ... sayılı kararının iptali istenilmiştir.
 
@@ -148,6 +160,8 @@ Dosyanın incelenmesinden, 1/1000 ve 1/5000 ölçekli imar planı değişiklikle
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ...Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:...
 
 ## Danıştay 6. D. 2018/5428 E., 2021/12642 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/747354700)
 
 Iğdır İli, Merkez, ... Mahallesi, ... Mevkii,... ada, ... parsel sayılı taşınmazın imar yolu ve park olarak ayrılmasına ilişkin ... tarihli, ... sayılı Iğdır Belediye Meclisi Kararı ile kabul edilen 1/5000 ölçekli ilave ve revizyon nazım imar planı ile 1/1000 ölçekli 1. ve 2. etap uygulama imar planının ve anılan belediye meclisi kararına yapılan itirazın reddine ilişkin ... tarihli, ... sayılı Iğdır Belediye Meclisi kararının iptali istenilmiştir.
 
@@ -171,6 +185,8 @@ Mahkeme kararına yönelik olarak yapılan davalının istinaf başvurusunun red
 
 ## Danıştay 6. D. 2018/5506 E., 2021/12266 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/729483100)
+
 Dava Çorum ili, Merkez ilçesi, ... Mahallesi ... ada, ... parsel sayılı taşınmazın bulunduğu alanda 1/5000 ölçekli nazım ve 1/1000 ölçekli uygulama imar planlarında değişiklik yapılması talebinin reddine dair ... tarih ve ... sayılı Çorum Belediye Meclisi kararının iptali istemiyle açılmıştır.
 
 …
@@ -190,6 +206,8 @@ Dosyanın incelenmesinden; davacılar tarafından davalı belediyeye sunulan ve 
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin …
 
 ## Danıştay 6. D. 2018/3376 E., 2021/11098 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/717989900)
 
 22/02/2018 tarih ve 30340 sayılı Resmi Gazete'de yayımlanan Otopark Yönetmeliğinin; 3. maddesinin 1. fıkrasının b) bendinin "gerektiğinde binaların arka bahçeleri de kullanılarak" ibaresinin, 3. maddesinin 1. fıkrasının ı) bendinin, 3. maddesinin 1. fıkrasının k) bendinin "Yol, meydan, yeşil saha, parklar ile kamu kurum ve kuruluşlarına ait tahsisli taşınmazların bahçelerinin" ibaresinin, 4. maddesinin 1. fıkrasının ö) bendinin, 5. maddesinin 1. fıkrasının b) bendinin, 5. maddesinin 1. fıkrasının e) bendinin, 6. maddesinin 4. fıkrasının, geçici 3. maddesinin 2. fıkrasının iptali istenilmektedir.
 

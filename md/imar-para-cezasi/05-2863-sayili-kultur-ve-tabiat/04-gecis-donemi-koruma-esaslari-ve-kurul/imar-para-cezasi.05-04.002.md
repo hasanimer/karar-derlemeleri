@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2023/4040 E., 2024/1111 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1052431600)
+
 Temyize konu kararda; yerinde yaptırılan keşif ve bilirkişi incelmesi sonucu düzenlenen bilirkişi raporunun bozma kararından önce hazırlanan bilirkişi raporu ile benzer hususları içerdiği ve bazı değerlendirmelerin yapılmadığı görüldüğünden Mahkemece ayrıca dosyadaki bilgi ve belgelerin incelenmesi sonucu, davacıya ait taşınmazın, uyuşmazlığa konu planlar yürürlüğe girmeden önce yürürlükte bulunan 1993 tarihli imar planlarında da doğal karakteri korunacak alan (DKKA) kullanımında kaldığı, dolayısıyla taşınmazın fonksiyonunda herhangi bir değişikliğe gidilmediği, aksine plan değişikliyle çok sınırlı da olsa yapılaşma hakkı tanındığı, davacı tarafından iddia edilenin aksine davacının taşınmazının dışındaki taşınmazlar için getirilen yapılaşma hakkının da sınırlı olduğu ve dava konusu taşınmazın çevresinde doğal karakteri korunacak alan (DKKA) park gibi -dava konusu taşınmaza ilişkin kullanım kararına- benzer kullanımlara da yer verilmiş olduğu, dolayısıyla davacının taşınmazının diğer tüm taşınmazlardan ayrı bir değerlendirmeye tabi tutulduğu ve bu durumun eşitliğe aykırı olduğu yönündeki iddianın gerçeği yansıtmadığı anlaşıldığından, dava konusu imar planı değişikliğinde hukuka
 aykırılık görülmediği sonucuna varılmıştır.
 
@@ -40,6 +42,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize 
 
 ## Danıştay İdare Dava Daireleri Kurulu 2022/3385 E., 2024/262 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1058056600)
+
 Öte yandan; 2863 sayılı Kültür ve Tabiat Varlıklarını Koruma Kanunu'nun “Sit alanlarında geçiş dönemi koruma esasları ve kullanma şartları ile koruma amaçlı imar planı" başlıklı 17. maddesinin (a) bendinde; bir alanın koruma bölge kurulunca sit olarak ilanının, bu alanda her ölçekteki plan uygulamasını durduracağının ve maddede belirtilen süre ve usuller çerçevesinde, ilgili idarelerce, geçiş dönemi koruma esasları ve kullanma şartları belirlenmesinin ve koruma amaçlı imar planlarının görüşülerek onaylanmasının zorunlu olduğunun kurala bağlandığı, İlke Kararı'nın dava konusu C Bölümünün 4. fıkrasında, bu düzenlemeye uygun olarak olarak, kentsel yerleşik alanlarda ve kentsel dönüşüm alanlarında yapı yoğunluğunun, koruma amaçlı imar planlarında belirlenebileceği öngörüldüğünden, anılan düzenlemede belirsizlik bulunmadığı ve üst hukuk normuna uygun olduğu, …
 
 …
@@ -48,6 +52,8 @@ Anılan kararın, dava konusu edilen İlke Kararı'nın B Bölümünün 4. fıkr
 
 ## Danıştay İdare Dava Daireleri Kurulu 2021/1747 E., 2023/636 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1006188300)
+
 2863 sayılı Kanunun 17. maddesinde, sit alanlarında koruma amaçlı imar planı yapılıncaya kadar koruma bölge kurulu tarafından belirlenen geçiş dönemi koruma esasları ve kullanma şartlarına uygun olarak imar uygulamaları yapılabileceğinin düzenlendiği, dava konusu İlke Karararıyla; tescilsiz yapılardaki esaslı onarımlara ve yeni yapılanmalara sadece geçiş dönemi koruma esasları ve kullanma şartları belirlenmiş kentsel alanlarında ve sit alanındaki doku bütünlüğünü zedelemeyecek ve çevresi ile birlikte etüt edilerek hazırlanacak mimari projelerinin koruma bölge kurulunca uygun bulunması ön koşuluyla izin verildiği ve söz konusu İlke Kararının başlangıç bölümünde, geçiş dönemi koruma esasları ve kullanma şartları belirlenirken koruma amaçlı imar planı kararlarını etkileyebilecek nitelik ve yoğunluktaki uygulamalara izin verilmeyeceği, kentsel sitin doku özelliklerine bağlı olarak yoğunluk, kütle, konum, yükseklik, mimari özellikler, yapı malzemesi, renk ve benzeri koşulların tanımlanacağının da belirtildiği dikkate alındığında, düzenlemede hukuka aykırılık bulunmadığı, …
 
 …
@@ -55,6 +61,8 @@ Anılan kararın, dava konusu edilen İlke Kararı'nın B Bölümünün 4. fıkr
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Danıştay Altıncı Dairesinin temyize konu 28/12/2020 tarih ve E:2019/15168, K:2020/13872 sayılı kararının ONANMASINA …
 
 ## Danıştay 6. D. 2022/6561 E., 2022/9682 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/871246800)
 
 Arkeolojik Sitler Koruma ve Kullanma Koşullarına ilişkin 05.11.1999 tarihli, 658 sayılı ilke kararında, Arkeolojik Sit; insanlığın varoluşundan günümüze kadar ulaşan eski uygurlıkların yer altında, yer üstünde ve su altındaki ürünlerini, yaşadıkları devirlerin sosyal, ekonomik ve kültürel özelliklerini yansıtan her türlü kültür varlığının yer aldığı yerleşmeler ve alanlar olarak tanımlanmış, I.
 Derece Arkeolojik Sit alanlarının; korumaya yönelik bilimsel çalışmalar dışında aynen korunacak sit alanları olduğu belirtilmiş, bu alanlarda, kesinlikle hiçbir yapılaşmaya izin verilmemesine, imar planlarında aynen korunacak sit alanı olarak belirlenmesine, bilimsel amaçlı kazıların dışında hiçbir kazı yapılamayacağına, ancak; resmi ve özel kuruluşlarca zorunlu durumlarda yapılacak alt yapı uygulamaları için müze müdürlüğünün ve varsa kazı başkanının görüşüyle konunun koruma kurulunda değerlendirilmesine, yeni tarımsal alanların açılmamasına, yalnızca sınırlı mevsimlik tarımsal faaliyetlerin devam edebileceğine, koruma kurullarınca uygun görülmesi halinde seracılığa devam edilebileceğine, höyük ve tümülüslerde toprağın sürülmesine dayanan tarımsal faaliyetlerin kesinlikle yasaklanmasına, ağaçlandırmaya gidilmemesine, yalnızca mevcut ağaçlardan ürün alınabileceğine, taş, toprak, kum vb. alınmamasına, kireç, taş, tuğla, mermer, kum, maden vb. ocakların açılmamasına, toprak, curuf, çöp, sanayi atığı ve benzeri malzeme dökülmemesine, bu alanlar içerisinde yer alan ören yerlerinde gezi yolu düzenlemesi, meydan tanzimi, açık otopark, WC, bilet gişesi, bekçi kulübesi gibi ünitelerin
@@ -66,6 +74,8 @@ Derece Arkeolojik Sit alanlarının ise; koruma - kullanma kararları doğrultus
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin temyize konu ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2018/545 E., 2022/3799 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/766524400)
 
 …
 
@@ -83,6 +93,8 @@ Genel Müdürlükçe değerlendirilen itirazlar Bakanlık onayına sunulur." hü
 … Bölge İdare Mahkemesi … İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2020/1357 E., 2022/3162 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/787649800)
 
 Uyuşmazlığa konu İlke Kararının iptali istenilen düzenlemelerinin, yapılan incelemede aşağıda ayrıntısına yer verilen nedenlerle, hukuki belirlilik ve güvenlik ilkelerine, üst hukuk normlarıyla belirlenen koruma ilke ve esaslarına, kamu yararı ve hizmet gereklerine ve dayanağı Korunan Alanların Tespit Tescil ve Onayına İlişkin Usul ve Esaslara Dair Yönetmelik hükümlerine aykırı olduğu ileri sürülmüştür.
 
@@ -102,6 +114,8 @@ Yönetmelikteki düzenlemeler uyarınca, sürdürülebilir koruma ve kontrollü 
 
 ## Danıştay 13. D. 2021/4699 E., 2022/2603 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/798212600)
+
 …
 
 .... İdare Mahkemesi'nce verilen kararda; 3194 sayılı İmar Kanunu'na eklenen Geçici 16. madde ile 31/12/2017 tarihinden önce yapılmış yapılar için başvurulması, bu maddedeki şartların yerine getirilmesi ve yapı kayıt bedelinin de ödenmesi şartıyla ruhsatsız veya ruhsata aykırı yapılara yapı kayıt belgesi verilebileceği, yapının belediyelere ait taşınmazlar üzerine inşa edilmiş olması hâlinde, yapı kayıt belgesi sahipleri ile bunların kanuni veya akdi haleflerinin talepleri üzerine bedeli ilgili belediyesine ödenmek kaydıyla taşınmazların rayiç bedel üzerinden belediyelerce doğrudan satılacağının kurala bağlandığı, buna göre belediyeye ait bir taşınmaz üzerinde ruhsatsız olarak inşa edilen yapıya ilişkin 3194 sayılı Kanun'un Geçici 16. maddesi kapsamında yapı kayıt belgesi alınması hâlinde yapı kayıt belgesi sahibi ya da bunların akdi veya kanuni mirasçılarının talep etmesi durumunda kayıt altına alınan yapının bulunduğu arazi parçasının satılması konusunda belediyeye takdir yetkisi verilmediği …
@@ -115,6 +129,8 @@ Davacı tarafından, Çevre ve Şehircilik İl Müdürlüğü'nün yazılarıyla
 Dairemizin 21/12/2021 ile 21/03/2022 tarihli ara kararlarına verilen cevabi yazılar ve dosyada bulunan bilgi ve belgeler incelendiğinde, ihale konusu taşınmazın, ... Yüksek Kurulu'nun ... tarih ve A-... sayılı kararıyla kentsel sit ilan edilen ve ... Koruma Kurulu'nun ... tarih ve ... sayılı kararıyla sınırları belirlenen kentsel sit alanı bölgesi içinde kaldığı, Bursa Kültür ve Tabiat Varlıklarını Koruma Kurulu'nun ... tarih ve ... sayılı kararıyla Koruma Amaçlı İmar Planları uygun bulunan ... Adası 1/1000 ve 1/500 ölçekli koruma amaçlı imar planlarının ... İdare Mahkemesi'nin E:..., K:... sayılı kararıyla iptal edilmesi üzerine anılan kararın uygulanmasına yönelik olarak ... Kültür Varlıklarını Koruma Bölge Kurulu'nun (Kurul) ... tarih ve .... sayılı kararının alındığı, Kurul'un ... tarih ve ... sayılı kararı ile "Ayvalık İlçesi, ... (...) Adası Kentsel Sit Alanına İlişkin Geçiş Dönemi Koruma Esasları ve Kullanma Şartları"nın uygun olduğuna karar verildiği görülmektedir.
 
 ## Danıştay 6. D. 2021/9276 E., 2022/2047 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/764340300)
 
 Temyize konu kararda; dosyada mevcut bilgi ve belgeler ile yaptırılan keşif ve bilirkişi incelemesi sonucunda, İnşaat Yüksek Mühendisi, Jeoloji Yüksek Mühendisi, Harita Yüksek Mühendisi, Çevre Yüksek Mühendisi ve Ziraat Yüksek Mühendisinden oluşan heyet tarafından düzenlenen bilirkişi raporunun birlikte değerlendirilmesinden, faaliyet öncesi ve sonrası proje alanına ait termin planı haritası ve kesitlerinin, proje alanına ait çevre uyum planı haritası ve kesitlerinin ve imalat haritasının da bulunduğu Tokat ili, Zile ilçesi, Evrenköy Köyü ve civarında yapılması planlanan "Mermer Ocağı-… , …
 " projesi ile ilgili olarak, tarım arazileri, su kaynakları ile taşkın ve drenaj durumu, toz ve gürültü emisyonu, orman alanları, havzanın planlanması, yerleşim yerlerine yakınlık, hayvancılık faaliyetleri, ulaşım yolları, çevredeki bitki örtüsü ve doğal yaşam açısından Çevre Kanunu ve Çevresel Etki Değerlendirmesi Yönetmeliği kapsamında çevre üzerindeki olumsuz etkilerinin projenin uygulanması, izlenmesi ve kontrolünde sürdürülecek çalışmalarla alınacak önlemlerin ilgili mevzuat ve bilimsel esaslara göre kabul edilebilir düzeylerde olduğu, projenin bu hali ile işletilmesi durumunda fiziksel ve biyolojik çevresel değerlerin ve ekolojik dengenin tahribine, bozulmasına ve yok olmasına neden olmayacağı, çevreye olabilecek olumsuz yöndeki etkilerin önlenmesi ya da zararın çevreye zarar vermeyecek ölçüde en aza indirilmesi için gerekli önlemlerin alındığı, çevresel olumsuzluklara karşı alınacak önlemlere yönelik ilgili kurum ve kuruluşların görüşleri ile desteklenmiş proje tanıtım dosyasında verilen taahhütlerin, teknik ve bilimsel esaslara göre kabul edilebilir ve yeterli düzeyde olduğu, dava konusu işletmenin yerleşim yerlerine uzaklığı dikkate alındığında ilgili kurum ve kuruluşların
@@ -137,6 +153,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin temyize konu … İda
 
 ## Danıştay İdare Dava Daireleri Kurulu 2021/2703 E., 2022/1328 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/830673900)
+
 2863 sayılı Kanun'un "Sit alanlarında geçiş dönemi koruma esasları ve kullanma şartları ile koruma amaçlı imar plânı" başlıklı 17. maddesinin 648 sayılı KHK'nın 42. maddesiyle değiştirildiği ve söz konusu değişiklik ile, koruma amaçlı imar planlarının yapımı aşamasında, belediye, valilik ve ilgili kurumların, ilgili meslek odaları, sivil toplum kuruluşları ve plândan etkilenen hemşerilerin katılımı ile toplantılar düzenleme zorunluluğunun kaldırıldığı, dava konusu düzenlemenin ise, bu haliyle, 2863 sayılı Kanuna aykırı olmayıp söz konusu değişiklikle uyumlu olduğu sonucuna ulaşıldığı, bu durumda söz konusu değişiklikte hukuka aykırılık görülmediği, …
 
 …
@@ -144,6 +162,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin temyize konu … İda
 Davanın yukarıda özetlenen gerekçeyle kısmen reddi kısmen dava konusu işlemin iptali yolundaki Danıştay Altıncı Dairesinin temyize konu 15/12/2020 tarih ve E:2019/2481, K:2020/12782 sayılı kararının ONANMASINA …
 
 ## Danıştay 6. D. 2019/21100 E., 2021/4011 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/676964000)
 
 Riskli alan ilan edilen bölgenin kentsel sit alanı olarak belirlenen ve 22/06/2015 tarihli, 2015/7872 sayılı Bakanlar Kurulu Kararıyla ilan edilen yenileme alanı sınırları içinde kaldığı, alana ilişkin koruma amaçlı nazım ve uygulama imar planlarının yargı kararlarıyla iptal edildiği, iptal kararları üzerine, 2863 sayılı Kültür ve Tabiat Varlıklarını Koruma Kanununda öngörülen süre içinde bölgeye ilişkin koruma amaçlı imar planlarının hazırlanmadığı, anıtsal ve sivil mimarlık örneği olan yapıların oluşturduğu alanın, riskli alan ilan edilmesinin koruma mevzuatıyla bağdaşmadığı, öte yandan, 6360 sayılı Kanun ve Uygulama Yönetmeliğinin 5. maddesi uyarınca bir bölgenin riskli alan ilan edilebilmesi için alanın zemin yapısı veya üzerindeki yapılaşma sebebiyle can ve mal kaybı riski taşıdığının ayrıntılı, teknik raporla ortaya konulması gerektiği, ancak, dava konusu işlemin tesisinden önce anılan Kanun ve Yönetmelikte belirtilen analiz ve çalışmaların yapılmadığı belirtilerek, dava konusu işlemin Anayasa ile korunan sağlıklı ve dengeli bir çevrede yaşama hakkı ile mülkiyet hakkını ihlal ettiği ve işlemde kamu yararına ve hukuka uyarlık bulunmadığı ileri sürülmüştür.
 
@@ -157,6 +177,8 @@ Dosyanın incelenmesinden, Bakanlar Kurulunun 22.06.2015 günlü, 2015/7872 say�
 Dava konusu, 23/10/2019 tarihli, 1694 sayılı Cumhurbaşkanı Kararının İPTALİNE …
 
 ## Danıştay 6. D. 2017/650 E., 2021/3928 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/676340500)
 
 Kararın içeriğinde her bir başlık altında detaylı olarak yer verilecek iddialarda, özetle dava konusu işlemin hukuka aykırı olduğu ileri sürülmüştür.
 
@@ -175,6 +197,8 @@ Ancak uzatılan süre içerisinde geçiş dönemi koruma esasları ve kullanma �
 Dava konusu Yönetmeliğin 5. maddesinin 1. fıkrasının (d) bendine eklenen cümle bakımından ise oyçokluğuyla DAVANIN REDDİNE …
 
 ## Danıştay 6. D. 2017/4783 E., 2021/1096 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/663469900)
 
 Dava konusu düzenlemelerin kararın içeriğinde ayrıntısına yer verilen iddialarla iptali gerektiği ileri sürülmüştür.
 

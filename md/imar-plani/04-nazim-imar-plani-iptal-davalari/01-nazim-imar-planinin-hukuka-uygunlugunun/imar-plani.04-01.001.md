@@ -64,6 +64,8 @@ Davanın reddi yolundaki Mahkeme kararına yönelik olarak yapılan istinaf baş
 
 ## Danıştay 6. D. 2024/5563 E., 2025/5232 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202495100)
+
 İstanbul ili, Kartal ilçesi, ... Mahallesi, eski ... ada, ... parsel (yeni ... ada, ... parsel) sayılı taşınmaza yönelik 1/1000 ölçekli uygulama imar planında değişiklik yapılması istemiyle yapılan başvurunun zımnen reddedilmesine ilişkin işlemin iptali istenilmiştir.
 
 …
@@ -83,6 +85,8 @@ Bu durumda, davacı taşınmazından geçen yolun genişliği tespit edilmek sur
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2022/1910 E., 2025/4836 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194755500)
 
 Tunceli ili, Merkez, ... Mahallesi, ... ada, ... parsel sayılı taşınmazı kapsayan alanda Tunceli Belediye Meclisinin...tarih ve ... sayılı kararıyla kabul edilen 1/5000 ölçekli ilave ve revizyon nazım imar planı, 1/1000 ölçekli ilave ve revizyon uygulama imar planına yapılan itirazın reddine ilişkin Tunceli Belediye Meclisinin ... tarih ve ... sayılı kararının iptali istenilmiştir.
 
@@ -107,6 +111,8 @@ Uyuşmazlıkta; Bölge İdare Mahkemesince İdari Dava Dairesince 1/1000 ölçek
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile anılan karar kaldırılarak dava konusu işlemin iptali yolundaki temyize konu ... Bölge İdare Mahkemesi.... İdari Dava Dairesinin... tarih ve E:... K:... sayılı kararının 1/1000 ölçekli ilave revizyon uygulama imar planının 12 metre enkesitli taşıt yoluna ilişkin kısmının oyçokluğuyla ONANMASINA …
 
 ## Danıştay 6. D. 2025/633 E., 2025/2980 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183264200)
 
 Ankara İli, Mamak İlçesi, ... Mahallesi, ...- ...- ...- ...- ...- ... parseller ile ... parselin bir kısmına yönelik yapılan 1/1000 uygulama imar planı değişikliği ile 1/5000 ve 1/25000 nazım planı değişikliğine ilişkin ...tarih ve ... sayılı Ankara Büyükşehir Belediye Meclisi Kararının iptali istenilmiştir.
 
@@ -151,6 +157,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2024/1212 E., 2025/1121 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152838200)
+
 Gaziantep ili, Nurdağı ilçesi, ..., ...mevki, ... parsel sayılı taşınmazı kapsayan alanda Nurdağı Belediye Meclisi'nin ... tarih ve ... sayılı kararı ile kabul edilerek Gaziantep Büyükşehir Belediye Meclisi'nin ... tarih ve ... sayılı kararı ile onaylanan 1/1000 ölçekli ilave ve revizyon uygulama imar planına karşı yapılan itirazın reddine ilişkin Nurdağı Belediye Meclisi'nin... tarih ve ... sayılı işlemi ile bu kararın onaylanmasına dair Gaziantep Büyükşehir Belediye Meclisi'nin ... tarih ve ... sayılı kararının iptali istenilmiştir.
 
 …
@@ -168,6 +176,8 @@ Bakılan uyuşmazlıkta, dava konusu 1/1000 ölçekli uygulama imar planında ta
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurularının reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:...
 
 ## Danıştay 6. D. 2024/578 E., 2024/7354 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160234000)
 
 İstanbul İli, Beyoğlu İlçesi, ... Mahallesi, ... ada, ... (Eski ... ve ... parsel) parsel sayılı taşınmazı kapsayan alanda 21/12/2010 tarihinde onaylanan 1/1000 ölçekli Beyoğlu Kentsel Sit Alanı Koruma Amaçlı Uygulama İmar Planının iptali istenilmiştir.
 
@@ -187,6 +197,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize 
 
 ## Danıştay 6. D. 2021/917 E., 2024/5091 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1115505700)
+
 Dava konusu çevre düzeni planı değişikliği ve imar planlarının yapılaşma ve nüfus yoğunluğunu arttırıcı, parçacıl ve plan bütünlüğünü bozucu nitelikte oldukları, bu nedenle uyuşmazlık konusu taşınmazın bulunduğu alandaki sosyal ve teknik alt yapı alanlarının dengesinin bozulduğu, dava konusu alanda planlanan üniversite alanına Ankara ilinde ihtiyaç bulunmadığı, 1/25.000 ölçekli 2023 Başkent Ankara Nazım İmar Planında dava konusu alanın 3/4 'ünün ağaçlandırılacak alan, 1/4'ünün orman ve sanayi alanı olarak planlandığı, yapılan değişiklikle dava konusu alanın yarısının üniversite alanı diğer yarısının ise konut alanı olarak planlandığı, yeterli bilimsel inceleme, gerekli araştırma ve analiz çalışmalarının yapılmadığı, kurum görüşlerinin alınmadığı ve plan raporunun askıya çıkarılmadığı ileri sürülmüştür.
 
 …
@@ -204,6 +216,8 @@ Hem 1/100.000 ölçekli Çevre Düzeni Planı Değişikliğinde hem de 1/25.000 
 1\. 22/10/2020 tarihli ve 3133 sayılı Cumhurbaşkanlığı Kararı ile onaylanan ve 23/10/2020 tarihli, 31283 sayılı Resmi Gazetede yayımlanan 1/100.000 ölçekli çevre düzeni planı değişikliği, 1/25.000 ölçekli nazım imar planı, 1/5000 ölçekli nazım ve 1/1000 ölçekli uygulama imar planlarının İPTALİNE …
 
 ## Danıştay 6. D. 2024/2115 E., 2024/3639 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1086695800)
 
 İstanbul İli, ... İlçesi, ... Beldesi, ... Köyü sınırları içerisinde bulunan ve karar eki haritada gösterilen -mülkiyeti davacıya ait ..., ... pafta, ..., ... ve ... parsel sayılı taşınmazları da içeren- alandaki özel mülkiyete konu taşınmazların, 1164 sayılı Arsa Üretimi ve Değerlendirilmesi Hakkında Kanunun amaçları doğrultusunda değerlendirilmek üzere, 2942 sayılı Kanun uyarınca kamulaştırılmasına ilişkin TC Başbakanlık Toplu Konut İdaresi Başkanlığının ... tarihli, ... sayılı işleminin iptali istenilmektedir.
 
@@ -229,6 +243,8 @@ Bu durumda, dava konusu kamulaştırma işleminin, kamu yararı kararına dayal�
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin …
 
 ## Danıştay 6. D. 2020/1438 E., 2024/1063 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1051603300)
 
 İstanbul ili, Eyüp ilçesi, … Mahallesi, … ada, … parsel sayılı taşınmaza ilişkin İstanbul Büyükşehir Belediye Meclisinin ...tarihli, ... sayılı kararı ile onaylanan 1/5000 ölçekli Eyüp - Işıklar - İhsaniye Köyleri Nazım İmar Planının iptali istenilmiştir.
 

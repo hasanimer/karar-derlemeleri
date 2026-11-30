@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2019/21666 E., 2023/7279 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1024263100)
+
 1/1000 ölçekli revizyon uygulama imar planında "park alanı"nda kalan Hatay ili, Arsuz ilçesi, … Mahallesi, … ve … sayılı parsellerin imar planı değişikliği yapılarak park alanından "konut alanına" dönüştürülmesi istemiyle yapılan başvurunun zımnen reddine dair işlem ile … tarihli ve … sayılı mülga Gözcüler Belde Belediye Meclisinin kararı ile onaylanarak yürürlüğe giren 1/1000 ölçekli revizyon uygulama imar planının anılan taşınmazlara ilişkin kısmının iptali istenilmiştir.
 
 …
@@ -50,6 +52,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2019/16410 E., 2023/7058 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1022283900)
+
 Kocaeli İli, Başiskele İlçesi, … Mahallesi, … Mevkii, … pafta, … parsel sayılı taşınmazın da bulunduğu alanda Başiskele Belediye Meclisinin … tarih ve … sayılı kararı ile kabul edilen 1/1000 ölçekli ilave ve revizyon uygulama imar planı değişikliğinin iptali istenilmiştir.
 
 …
@@ -68,6 +72,8 @@ yolların arasında öngörülen park alanı plan kararının konum, büyüklük
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptali yolundaki ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı temyize konu kararının yukarıda yer verilen ek gerekçe ile ONANMASINA …
 
 ## Danıştay 6. D. 2022/4025 E., 2023/6656 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008743700)
 
 Osmaniye ili, Merkez, …Mahallesi, …ada, …parsel sayılı taşınmaza yönelik 1/1000 ölçekli uygulama imar planı değişikliği istemiyle yapılan başvurunun reddine ilişkin Osmaniye Belediye Meclisinin … tarih ve … sayılı kararının iptali istenilmiştir.
 
@@ -90,6 +96,8 @@ Bu durumda, dayanak 1/5000 ölçekli nazım imar planında gösterilmeyen uyuşm
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu …Bölge İdare Mahkemesi … İdari Dava Dairesinin … tarih ve E:…
 
 ## Danıştay 6. D. 2021/8663 E., 2023/5800 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998462900)
 
 3194 sayılı İmar Kanununun 18. maddesi ve 2981/3290 sayılı Kanunun Ek 1. maddesi uyarınca ... tarihli, ... sayılı ve ... tarihli, ... sayılı Tuzla Belediye encümeni kararlarıyla kabul edilen parselasyon işlemi ile dayanağı 01/06/2011 onay tarihli 1/1000 ölçekli Ömerli Havzası Tuzla İlçesi Tepeören Bölgesi Uygulama İmar Planı, 18/04/2014 onay tarihli Ömerli Havzası Tuzla İlçesi Tepeören Bölgesi Uygulama İmar Planı Değişikliği ve 29/05/2010 onay tarihli Ömerli Havzası Tuzla İlçesi Tepeören Bölgesi 1/5000 ölçekli nazım imar planının davacıların murisine ait İstanbul ili, Tuzla ilçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmaz yönünden iptali istenilmiştir.
 
@@ -119,6 +127,8 @@ Davanın yukarıda özetlenen gerekçeyle süre aşımı nedeniyle reddine iliş
 
 ## Danıştay 6. D. 2019/17643 E., 2023/5006 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/997447300)
+
 Gaziantep İli, Şahinbey İlçesi, … ve …Mahallelerini kapsayan alanlara yönelik 1/25.000 ölçekli nazım imar planı ve 1/5000 ölçekli nazım imar planında yapılan revizyonun kabulüne ilişkin Gaziantep Büyükşehir Belediye Meclisinin … tarih ve … sayılı kararı ile bu karar yapılan itirazın reddine ilişkin Gaziantep Büyükşehir Belediye Meclisinin … tarih ve … sayılı işlemin iptali istenilmiştir.
 
 …
@@ -144,6 +154,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2020/6177 E., 2023/4216 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/976875300)
+
 Kıyı Kanununun Uygulanmasına Dair Yönetmeliğin 4. maddesinde yer alan kısmi yapılaşma tanımının kazanılmış hakları ortadan kaldırdığı, Kıyı Mevzuatının genel koruma amaçları ile çeliştiği, kıyıların Anayasa ile korunduğu ancak yapılaşma konusunda getirilen kısıtlamalardan önceki mevzuata uygun olarak kazanılmış hakların korunduğu ancak Kıyı Kanununun Uygulanmasına Dair Yönetmeliğin 4.maddesinde kısmi yapılaşma ile ilgili getirilen düzenleme ile mevzuatın koruma için esas aldığı tarihten çok önce mevzuatına uygun olarak yapılmış yapılar korumadan yararlanamazken halen üzerinde yapı bulunmayan bazı parsellerin 11.07.1992 tarihinden önce imar planı olması halinde kısmi yapılaşma imtiyazından yararlandığı, maliki bulunduğu taşınmazda belediyenin zamanında uygulama imar planı yapmadığı için kısmi yapılaşma durumundan yararlanamadığı bu nedenle taşınmazının 1/5000 ölçekli nazım ve 1/1000 ölçekli uygulama imar planında yeşil alan ve günübirlik alan olarak belirlendiği bu durumun eşitlik ilkesine aykırı olduğu ileri sürülerek iptaline karar verilmesi istenilmektedir.
 
 …
@@ -153,6 +165,8 @@ Kıyı Kanununun Uygulanmasına Dair Yönetmeliğin 4. maddesinde yer alan kısm
 Uyuşmazlıkta dava konusu 1/5000 ölçekli nazım imar planının uygulması olan 1/1000 ölçekli uygulama imar planına karşı süresinde dava açılmamış olması nedeniyle davanın 1/5000 ölçekli nazım imar planı yönünden de süresinde açılmadığı açıktır.
 
 ## Danıştay 6. D. 2021/1283 E., 2023/2317 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/992778900)
 
 Ankara ili, Gölbaşı ilçesi, ... Mahallesinde bulunan ... Sitesinde ikamet eden davacılar tarafından, Ankara Büyükşehir Belediye Başkanlığı İmar Müdürlüğünün ... Sokağın 20 metreye çıkarılmasına yönelik işlemi ile bu işlemin dayanağı 1/5000 ölçekli nazım imar planının kabulüne ilişkin Ankara Büyükşehir Belediye Meclisinin … tarih ve … sayılı kararı ile 1/1000 ölçekli uygulama imar planlanın kabulüne ilişkin … tarih ve … sayılı kararının iptali istenilmiştir.
 
@@ -174,6 +188,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2019/21032 E., 2022/10881 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885956700)
+
 Kocaeli İli, Kartepe İlçesi, …Mahallesi,…parsel sayılı taşınmazı da kapsayan alanda yapılan 1/1000 ölçekli revizyon uygulama imar planının kabulüne ilişkin Kartepe Belediye Meclisinin … tarih ve …sayılı kararı ile 1/50.000 ölçekli çevre düzeni planı,1/25.000 ve 1/5000 ölçekli revizyon nazım imar planlarına yapılan itirazın reddine ilişkin Kocaeli Büyükşehir Belediye Meclisinin … tarih ve …sayılı kararının iptali istenilmiştir.
 
 …
@@ -193,6 +209,8 @@ Yukarıda yer verilen açıklamalar, mevzuat ve planların kademeli birliktelik 
 Yukarıda özetlenen gerekçeyle davanın reddi yolundaki temyize konu …Bölge İdare Mahkemesi … İdari Dava Dairesince verilen …… tarih ve E:…, K:… sayılı kararın, 1/50.000 ölçekli çevre düzeni planı ve 1/25.000 ölçekli nazım imar planına ilişkin kısmının ONANMASINA …
 
 ## Danıştay 6. D. 2021/9038 E., 2022/10880 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/880165700)
 
 Kocaeli İli, Kartepe İlçesi, ... Köyü, ... parsel sayılı taşınmazın konut alanı olarak planlanmasına yönelik yapılan 30.01.2019 tarihli 1/5000 ölçekli nazım imar planı ve 16.04.2019 tarihli 1/1000 ölçekli uygulama imar planı değişikliği teklifinin zımnen reddine ilişkin işlemler ile meri Kocaeli Büyükşehir Belediye Meclisinin ... tarih, ... sayılı, ... tarih, ... sayılı ve ... tarih, ... sayılı kararı ile onaylanan 1/5000 ölçekli revizyon nazım imar planı ve Kocaeli Büyükşehir Belediye Meclisinin ... tarih ve ... ve ... tarih ve ... sayılı meclis kararı ile onaylanan 1/1000 ölçekli uygulama imar planı revizyonunun iptali istenilmiştir.
 

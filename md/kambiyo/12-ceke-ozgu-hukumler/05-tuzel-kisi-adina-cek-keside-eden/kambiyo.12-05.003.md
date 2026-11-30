@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2022/6124 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/822780600)
+
 Davacı vekili; dava konusu edilen ve davacıdan tahsil edilen 30.07.2011 keşide tarihli ve 0203425 nolu 100.000,00 TL bedelli çekin, takip dosyasındaki diğer borçlu olan keşideci Öznar Narenciye Ltd. Şti.'ne iade edilen çek olduğunu, aradan 3 yıl geçtikten sonra, keşide tarihi değiştirilmek suretiyle borçlu şirket yetkilisi ... tarafından bu değişiklikler imzalanmak ve çek ciro edilmek suretiyle bir yakını tarafından takibe konu edildiğini, çek arkasında olan imzanın müvekkiline ait olmadığını, çekteki keşide tarihinin tahrif edildiğini, keşideci tarafından 30.07.2011 tarihinin çizildiğini onun yerine 21.07.2014 tarihi yazılarak imzalandığını, çekte birden fazla tarih bulunduğunu bu nedenle dava konusu çekin kambiyo senedi vasfında olmadığını ileri sürerek ödenen çek bedelinin istirdatına karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davanın reddini istemiştir.
@@ -105,6 +107,8 @@ Davalı temlik veren ... Faktoring A.Ş. vekili cevap dilekçesinde özetle; dav
 adına atılı olan imzaların şirket yetkilisi ...’ın eli ürünü olmadığı, ayrıca ... ... Bankası A. Ş. Manavgat Çarşı Şubesi'ne ait 6949307 numaralı ve 125.000,00 TL bedelli 31/10/2014 vade tarihli çek aslının, çeki elinde bulunduran son hamil davalı ... T.A.Ş. tarafından dosyaya ibraz edilmediği, bu haliyle davalı bankanın çekteki imzanın müflis davacı şirket yetkilisine ait olduğu hususunda ispat külfetini yerine getiremediği anlaşılmakla birlikte, dava konusu diğer çekler yönünden, bilirkişi ve ATK raporu ile çeklerin ön yüzündeki keşideci ... Dondurulmuş Gıda Dağ. Hayv. Tic. Ltd.
 
 ## Kayseri BAM 6. HD 2026/991 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206119100)
 
 Mahkemece yapılan yargılama sonucunda hükme esas alınan rapora göre takip dayanağı çekteki keşideci imzasının davacıya ait olmadığı, davacının çek bedeli ile sorumlu tutulamayacağı gerekçesiyle davanın kabulüne, davacının çek nedeniyle davalılara borçlu olmadığının tespitine karar verilmiş, hüküm davalı ... vekilince temyiz edilmiştir.
 
@@ -197,6 +201,8 @@ Somut olaya gelince; mahkemece davalı şirket yetkilisi hakkında bir soruştur
 
 ## İstanbul BAM 16. HD 2026/604 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203702600)
+
 Davacı vekili dava dilekçesinde özetle; Müvekkilinin lehtarı gözüktüğü ...Bankasının 1. Sanayi Sitesi şubesi İzmir şubesine ait 30/04/2023 vade tarihli 162.400,00 TL bedelli düzenleme yeri İzmir olan ... nolu çekin düzenlendiğini, müvekkilinin imzasının taklit edilerek sahte ciro ile çekin tedavüle konulduğunu, müvekkilinin çekten haberinin olmadığını, herhangi bir imza atmadığını, ödeme süresinin geçmesi üzerine müvekkilinin aleyhine icra takibi yapıldığını, İstanbul 36. İcra Müdürlüğünün ...
 
 …
@@ -216,6 +222,8 @@ herkese karşı ileri sürülebileceği nazara alındığında esasa etkili olma
 Davalı vekilinin istinaf talebinin HMK'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 27. HD 2026/505 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207856600)
 
 Davacı vekili özetle; müvekkili ile davalı şirket arasında ticari ilişki bulunduğunu, davalıya 2014 yılında 438.343,70 TL ödeme yapıldığını, davalının yaptığı iş bedelinin 229.087,40 TL olduğunu ve bu tutarda faturalar düzenlediğini, müvekkilinin cari hesap bakiyesinin 209.256,30 TL olduğunu, borcun ödenmemesi nedeniyle başlatılan 2017/7755 sayılı icra takibinin haksız itiraz sonucu durduğunu öne sürerek itirazın iptaline, takibin devamına ve icra inkar tazminatına karar verilmesini talep etmiştir.
 

@@ -33,6 +33,8 @@ Davacılar vekilinin temyiz itirazlarının kabulü ile direnme kararının Öze
 
 ## Yargıtay HGK 2023/105 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919416300)
+
 …
 
 ...Alacaklı yanca bonoya dayalı kambiyo senetlerine mahsus haciz yolu ile takip yapıldığı, borçlunun icra mahkemesine başvurusunda; takibe dayanak bononun teminat senedi olduğunu ve eşinin rızası olmadan imzaladığından bonodaki kefaletin geçerli olmadığını ileri sürerek, takibin ve ödeme emrinin iptalini talep ettiği, ... 5. İcra Hukuk Mahkemesinin 21.03.2017 tarih ve 2016/303 E-2017/241 K. sayılı kararı ile takibe dayanak senedin teminat senedi olmadığı ve kambiyo senetlerinde Türk Borçlar Kanunun kefalete ilişkin hükümlerinin uygulanamayacağı, kefaletin geçerli olması için eş rızasının gerekmediği gerekçesi ile davanın reddine karar verildiği, borçlu tarafından istinaf yoluna başvurulması üzerine; ... Bölge Adliye Mahkemesi 22. Hukuk Dairesinin 14/02/2018 tarih ve 2017/2687 E-2018/279 K. sayılı kararı ile istinaf istemi kabul edilerek, ilk derece mahkemesi kararının HMK’nın 353/1/b/3 maddesi gereğince kaldırıldığı ve takibin davacı borçlu yönünden İİK 170/a/2. maddesi gereğince iptaline karar verildiği anlaşılmaktadır.
@@ -44,6 +46,8 @@ Somut olayda takibe dayanak bononun zorunlu unsurları taşıdığı, kayıtsız
 Alacaklı vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarıda açıklanan değişik gerekçe ve nedenlerden dolayı 5311 sayılı Kanun ile değişik 2004 sayılı Kanun'un 364 üncü maddesinin ikinci fıkrasının göndermesiyle uygulanması gereken 6100 sayılı Kanun'un 371 inci maddeleri uyarınca BOZULMASINA …
 
 ## Yargıtay HGK 2022/1945 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/879516300)
 
 Davacı vekili, davalının müvekkiline ihtarname göndererek müvekkili tarafından işletilen ...
 
@@ -59,6 +63,8 @@ Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2022/82 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/747774600)
+
 Davacılar vekili dava dilekçesinde; müvekkillerinden ...’ın 2007 yılında Almanya’dan Türkiye ye geldiğini ve ticarete başladığını, 2009 yılında ... ... Tekstil San. ve Dış Tic.
 
 …
@@ -72,6 +78,8 @@ Bu kuralı teyit eden BK’nın 114. maddesinin 2. fıkrasına (TBK m. 133/2) g�
 Yalnızca kambiyo taahhüdünde bulunmak, yenilemeye karine teşkil etmese de, tarafların kambiyo taahhüdünün yenilemeyi gerektireceği hususunda anlaşmalarının mümkün olduğu belirtilmiştir. Böyle bir durumda kural olarak, yenilemeyi iddia eden kimse, bu yoldaki anlaşmayı ispatlamalıdır. Çekte düzenleyen ile lehtar arasındaki ilişki, eş söyleyişle bedel ilişkisi tahsil amaçlıdır, yani tahsil şartına bağlı bir ödeme teşebbüsüdür (Poroy/Tekinalp, s. 141, 332).
 
 ## Yargıtay HGK 2021/1051 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/720099300)
 
 Davacılar vekili; davalılar murisi ...'ın 2005 yılı Aralık ayından vefat ettiği tarihe kadar dava dışı...nk hesabından toplam 700.000TL bedelli üç adet hatır çeki verdiğini,...’ın vefatından sonra ise ...’a olan borçların ödenmesi konusunda 11.11.2010 tarihli protokol imzalandığını, protokol gereğince davacılar murisi adına kayıtlı taşınmazın 600.000TL değerinde kabul edilerek alacaklı ... devir edilerek hatır çeklerinin geri alındığını, murisin kefil olarak 600.000TL ödeme yapmasıyla alacaklının haklarına halef olduğunu ileri sürerek 600.000TL'nin taşınmazın devredildiği tarihten itibaren faiziyle birlikte davalılardan müteselsilen tahsiline karar verilmesini talep etmiştir.
 
@@ -89,6 +97,8 @@ Sonuç olarak hükmün yukarıda açıklanan nedenlerle değişik gerekçeyle bo
 
 ## Yargıtay HGK 2019/67 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/498814600)
+
 Borçlu şirketlerin yetkilisinin takip konusu çekte, keşideci ve kefil sıfatı ile imzasının olmadığına ilişkin itiraz, İİK'nun 169/a maddesinde düzenlenen borca itiraz niteliğinde olup, mahkemece, borca itirazın kabulü kararı ile birlikte aynı maddenin 6. fıkrası uyarınca borçlular lehine tazminata hükmedilmesi gerekirken, bu konudaki talebin reddi yönünde hüküm tesisi isabetsizdir …
 
 …
@@ -96,6 +106,8 @@ Borçlu şirketlerin yetkilisinin takip konusu çekte, keşideci ve kefil sıfat
 SONUÇ: Borçlu şirketler vekilinin temyiz itirazlarının reddi ile direnme kararının yukarıda açıklanan nedenlerle 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Geçici 3’üncü maddesine göre uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 429’uncu maddesi gereğince ONANMASINA …
 
 ## Yargıtay HGK 2018/1807 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/456655600)
 
 Mahkemece, iddia, savunma ve tüm dosya kapsamına göre, kefaletin Türk Borçlar Yasası'nda, avalin ise Türk Ticaret Yasası'nda düzenlendiği, farklı kurumlar olduğu, kefalete ilişkin hükümlerin kıyasen avalde uygulanamayacağı, itiraza dayanak gösterilen yasa maddesinin de aval için değil kefalet için düzenlendiği gerekçesiyle ihtiyati hacze itirazın reddine karar verilmiştir.
 
@@ -109,6 +121,8 @@ Burak Özen Kefalet Sözleşmesi, İstanbul 2012 Özen, s.50; Prof. Dr. Mustafa 
 S O N U Ç : İtiraz eden borçlular vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarıda gösterilen değişik nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay HGK 2017/1012 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/348447600)
 
 Yerel Mahkemece ...'ın takibin dayanağı olan bonolara kefil sıfatıyla imza koyduğu, bu yapılırken eşi olan diğer borçlu ...'ın yazılı rızasını alınmadığı; yasanın öngördüğü şartın yokluğu nedeniyle şikayetçi-borçlu ...’ın geçerli bir kefaleti bulunmadığı ve borçtan da sorumlu olmadığı gerekçesiyle şikayetin kabulü ile şikayet eden-borçlu hakkındaki takibin İcra ve İflas Kanunu'nun 169/a maddesi gereğince durdurulmasına karar verilmiştir.
 
@@ -168,6 +182,8 @@ VI. SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle temyiz olunan 
 
 ## Yargıtay 11. HD 2025/4792 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177090400)
+
 Davacı vekili dava dilekçesinde; davalı şirket, müvekkili banka ile imzalanan genel kredi sözleşmesine istinaden kullanmış olduğu kredi borçlarını zamanında ödemediği için hesapların kat edildiğini, anılan sözleşmeyi diğer davalının müteselsil kefil olarak imzaladığını, müteselsil kefilin diğer davalı şirketin ortak ve yetkilisi olması nedeniyle eş rızasına gerek bulunmadığını; sözleşme kapsamında davalı şirkete taksitli ticari kredi kullandırıldığını borçların geri ödemesinin aksaması üzerine hesaplar kat edilerek borçlulara ihtarnamenin keşide edilmesine rağmen herhangi bir ödeme yapılmaması üzerine İstanbul Anadolu 21. İcra Müdürlüğü'nün 2019/23351 E. sayılı icra dosyası üzerinden takibe geçildiğini, itirazın haksız olduğunu, tahsilde tekerrür olmamak kaydıyla davalılar hakkında genel haciz yolu ile takip yapıldığını, şirket hakkında İstanbul 10.
 
 …
@@ -190,6 +206,8 @@ Hukuk Dairesinin 2020/6052 E., 2021/3247 K. sayılı ilamında ve Yargıtay İç
 VI. SONUÇ: Yukarda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin diğer temyiz itirazlarının REDDİNE, (2) numaralı bentte açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile İlk Derece Mahkemesince verilen karara yönelik istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının BOZULARAK KALDIRILMASINA …
 
 ## Yargıtay 11. HD 2024/9303 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1124488700)
 
 Davacı vekili dava dilekçesinde; takibe konu bononun, müvekkili ile dava dışı ...'nın dava dışı şirkette ortak oldukları dönemde ...'nın şirkete verdiği borç karşılığı teminat olarak tanzim edildiğini, şirket kaşesinin müvekkili ve diğer yetkili tarafından imzalandığını, bononun bilahare ... tarafından davalıya ciro edildiğini, davalının, müvekkili, lehtar ve şirket aleyhine takip başlattığını, haciz işlemleri sırasında müvekkiline dayatılan hisse devri protokolü ile müvekkilinin bila bedel hisselerini dava dışı ...'ya devretmesi karşılığı takipten vazgeçilmişse de, aynı bonoya dayanılarak muvazaalı olarak bu sefer sadece müvekkili aleyhine takip başlatıldığını, müvekkilinin şirket kaşesi üzerinde şirket temsilcisi olarak tek imzası dışında başkaca imzasının, dolayısıyla aval durumunun olmadığını, borcun şirkete ait olduğunu, kefalete dair imzasın kaydın bonoya sonradan yazıldığını, dava dışı ... tarafından, davalıya yapılan cironun gerçek bir borca yönelik olup olmadığının araştırılması gerektiğini, icra dosyalarındaki sürecin muvazaa iddialarını ortaya koyduğunu, davalının bahsettiği 15.05.2018 tarihli sözleşmedeki imzanın müvekkiline ait olmadığını, kaldı ki müvekkilinin kefil
 olarak göründüğü sözleşmenin, kefalete ilişkin 6098 sayılı Türk Borçlar Kanunu hükümlerine aykırı olduğunu ileri sürerek, müvekkilinin Balıkesir İcra Müdürlüğünün 2020/318 sayılı dosyasındaki takipten dolayı borçlu olmadığının tespiti ile kötü niyet tazminatına karar verilmesini talep etmiştir.
@@ -217,6 +235,8 @@ Menfi tespit davasının konusunun, para alacağına ilişkin olması nedeniyle 
 
 ## Yargıtay 11. HD 2024/8746 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112721800)
+
 Davalı vekili cevap dilekçesinde; dava dışı ... Karabükspor Kulübü Derneği ile müvekkili şirket arasında aktedilen faktoring sözleşmelerine istinaden adı geçen spor kulübünün Türkiye Futbol Federasyonu (TFF) da dahil olmak üzere doğmuş ve doğacak alacakları karşılığında spor kulübüne muhtelif tarihlerde finansman sağlandığını, adı geçen spor kulübünün içinde bulunduğu sportif ve mali koşullar nedeniyle finansmana konu edilen alacaklarının tahakkuk ve tahsili imkanının büyük ölçüde ortadan kalktığını ve bu durum beraberinde müvekkili şirketin alacağının tahsili imkanının da tehlikeye düştüğünü, bunun üzerine Beşiktaş 19.
 
 …
@@ -231,6 +251,8 @@ verenin, keşidecinin bu yöndeki iddia, savunma ve def’ilerine dayanması da 
 VI. SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacının temyiz itirazlarının kabulü ile Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2024/6301 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1078053400)
 
 Davalı vekili cevap dilekçesinde; kefaletin, borçlu şirketin ortağı olup olmamakla ilgili bir husus olmayıp şirket hissesinin devredilmiş olmasının kefaleti sonlandıran bir sebep olarak kabul edilmeyeceğini, davacı taraf müvekkili banka ile akdettiği sözleşme ile bu haklarından peşinen feragat etmiş olduğundan kefaletten tek taraflı bir irade beyanıyla vazgeçmesinin mümkün olmadığını, Yargıtayın konuya ilişkin içtihatlarının da aynı yönde olduğunu, keşide edilen ihtara rağmen borcun ödenmediğini, davacı tarafın iddialarının aksine icra takibine konu bononun tüm unsurları taşıyan geçerli bir kambiyo senedi niteliğinde olduğunu ve icra takibinin de davacının itirazı olmadan kesinleştiğini belirterek davanın reddini savunmuştur.
 

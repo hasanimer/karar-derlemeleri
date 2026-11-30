@@ -114,6 +114,8 @@ Dava konusu imar planlarının diğer kısımlarına yönelik plan kararları y�
 
 ## Danıştay 8. D. 2023/3132 E., 2025/6843 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183640800)
+
 Davacılar tarafından Afyonkarahisar ili, Emirdağ ilçesi sınırları içerisinde bulunan 1.364,38 hektarlık alana ilişkin olarak ... Metal Madencilik Sanayi ve Ticaret Anonim Şirketine verilen ... sicil ve ... erişim numaralı IV. grup maden arama ruhsatının iptali istenilmiştir.
 
 …

@@ -42,6 +42,8 @@ Dava konusu işlemin 1 numaralı plan notu bakımından iptali, diğer kısımla
 
 ## Danıştay 6. D. 2023/4723 E., 2024/7766 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1135323100)
+
 …
 
 ... ili, ... ilçesi, ... Mahallesi, ... Mevkii, ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ...... ..., ..., ..., ..., ... parsel sayılı taşınmazlar ve çevresine yönelik Kültür ve Turizm Bakanlığı Plan İnceleme ve Değerlendirme Kurulunun ... tarihli, ... sayılı kararı ile uygun bulunarak onaylanan 1/1000 ölçekli uygulama ve 1/5000 ölçekli nazım imar planı değişikliklerinin iptali istenilmiştir.
@@ -71,6 +73,8 @@ Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile an�
 
 ## Danıştay 6. D. 2021/9371 E., 2024/6971 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1113688100)
+
 Edirne İli, ... İlçesi, ... Mahallesi, ... ada, ... ve ... parsel sayılı taşınmazların cephe aldığı imar yoluna ilişkin 1/1000 ölçekli uygulama imar planı ve 1/5000 ölçekli nazım imar planı değişikliklerine dair ...tarihli, ... sayılı İpsala Belediyesi Meclisi kararı ile anılan kararın dayanağı olduğu ileri sürülen ... tarihli, ... sayılı İpsala Belediyesi Meclisi kararının iptali istenilmiştir.
 
 …
@@ -91,6 +95,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin ... İda
 
 ## Danıştay 6. D. 2022/7203 E., 2024/4727 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1111607500)
+
 Davacı tarafından, eko-turizm alanları için belirlenen alanlarda tarım arazileri, orman alanları, ağaçlandırılacak alan vb. alanların da bulunduğunu, eko-turizm alanları için getirilen yapılaşma koşullarının bu alanlarda da uygulanacağı, maksimum inşaat alanı sınırlamasının olmadığı, bu durumun alanın doğal, ekolojik veya tarımsal varlığı üzerinde yapılaşma baskısı getireceği, ayrıca bu alanların % 45’lik kısmının Arazi ve Arsa Düzenlemeleri Hakkında Yönetmelik uyarınca umumi ve kamu hizmet alanlarına ayrılmasına ilişkin plan notu ile burada ayrılacak alanların sadece sınırlı bir bölgeye hizmet edeceği ve parçacıl planlama anlayışı oluşturacağı ileri sürülmektedir.
 
 …
@@ -106,6 +112,8 @@ Bununla birlikte, davaya konu plan değişikliği gerekçe raporunda, gelişen u
 Anılan plan notunun diğer kısımları yönünden DAVANIN REDDİNE …
 
 ## Danıştay 6. D. 2020/4753 E., 2024/3263 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1072529200)
 
 Davacının hissedarı olduğu Isparta İli, Yalvaç İlçesi, … Köyü, … parsel sayılı taşınmazın kullanım kararının "park alanı"ndan "konut alanı"na dönüştürülmesi istemiyle yapılan 1/1000 ölçekli uygulama imar planı değişikliği teklifinin reddine ilişkin Isparta İl Genel Meclisinin … tarih ve … sayılı kararının iptaline karar verilmesi istenilmiştir.
 
@@ -137,6 +145,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay İdare Dava Daireleri Kurulu 2024/1154 E., 2024/3080 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1147401300)
+
 Kocaeli ili, Karamürsel ilçesi, ... Mahallesi, ... ada, ... parsel sayılı (eski ... pafta, ... parsel) taşınmazı kapsayan alanda Karamürsel Belediye Meclisinin ... tarih ve ... sayılı kararı ile kabul edilerek Kocaeli Büyükşehir Belediye Meclisinin ... tarih ve ... sayılı kararı ile onaylanan Karamürsel ilçesi, Ereğli ve Tepeköy Mahalleleri 1/1000 ölçekli Uygulama İmar Planı Revizyonu ile bu planın dayanağı Kocaeli Büyükşehir Belediye Meclisinin ... tarih ve ... sayılı kararı ile kabul edilen 1/5000 ölçekli nazım imar planı revizyonunun iptali istenilmiştir.
 
 …
@@ -155,6 +165,8 @@ Dava konusu işlemin iptaline ilişkin İdare Mahkemesi kararına yönelik olara
 
 ## Danıştay 6. D. 2023/2469 E., 2024/3031 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1072536800)
+
 UYAP üzerinden yapılan incelemede, ... İdare Mahkemesinin E:… sayılı dosyasında açılan davanın, Bursa İli, Osmangazi İlçesi, … Mahallesi, … ada, … parsel sayılı, dava konusu taşınmazın hissedarı olan davacılardan ... tarafından, anılan taşınmazı kapsayan alanda yapılan ve Osmangazi Belediye Meclisinin … tarihli, … sayılı kararıyla onaylanarak Bursa Büyükşehir Belediye Meclisinin … tarihli, … sayılı kararıyla uygun bulunan Santral Garaj Mahallesi ve Yakın Çevresi Uygulama İmar Planı kapsamında kalan …, …, …, …, … adalara ilişkin 1/1000 ölçekli Uygulama İmar Planı Değişikliği ile bu işlemin dayanağını oluşturan Bursa Büyükşehir Belediye Meclisinin … tarih ve … sayılı kararıyla onaylanan Osmangazi İlçesi, Santral Garaj Mahallesi, Osmangazi Meydanı 1/5000 ölçekli Nazım İmar Planı Değişikliği ve Bursa Büyükşehir Belediye Meclisinin … tarih ve … sayılı kararıyla onaylanan 1/25000 ölçekli Nazım İmar Planı Değişikliğinin iptali istemiyle açıldığı; … İdare Mahkemesinin … tarih ve E:… sayılı kararıyla dava konusu nazım imar planlarının yürütülmelerinin durdurulmasına karar verildiği, söz konusu karara karşı yapılan itirazın … Bölge İdare Mahkemesi …
 İdari Dava Dairesinin … tarih ve Y.D İtiraz No:… sayılı kararıyla reddedildiği; Mahkemenin … tarih ve E:…, K:… sayılı kararıyla da, anılan işlemlerden 1/25000 ve 1/5000 ölçekli nazım imar planı değişiklikleri yönünden, Mahkemece yaptırılan keşif ve bilirkişi incelemesi sonucunda düzenlenen bilirkişi raporunda yer verilen tespitler doğrultusunda, söz konusu plan değişikliklerinde, mevcut plan kurgusu ile değişiklik yapılan alan çevresine yönelik olarak yürürlükte olan imar planı kararının öngördüğü mekan kurgusunun tamamen değiştirilmiş olduğu, yapılan bu köklü değişikliklere rağmen değişiklik öngörülen alana yönelik altyapı etkilerini değerlendiren ayrıntılı bir rapor hazırlanmadığı, bu durumun Mekansal Planlar Yapım Yönetmeliği hükümleriyle bağdaşmadığı ve sonuç olarak, söz konusu plan değişikliklerinin planlama esaslarına, şehircilik ilkelerine ve imar mevzuatına uygun olmadığı sonucuna ulaşıldığı gerekçesiyle;
 1/1000 ölçekli Uygulama İmar Planı Değişikliği yönünden ise, söz konusu işlemin dayanağını teşkil eden 1/25000 ve 1/5000 ölçekli Nazım İmar Planı Değişikliklerinin hukuka aykırı görülmüş olması sebebiyle anılan imar planı değişikliğinde de hukuka uyarlık bulunmadığı gerekçesiyle, anılan plan değişikliklerinin iptaline karar verildiği ve söz konusu kararın istinaf aşamasında olduğu görülmüştür.
@@ -167,6 +179,8 @@ Bununla birlikte, daha sonra, Santralgaraj Mahallesi ve Yakın Çevresi Uygulama
 Dava konusu 28/10/2022 tarih ve 31997 sayılı Resmi Gazetede yayımlanan 27/10/2022 tarih ve 6314 sayılı Cumhurbaşkanı Kararının İPTALİNE …
 
 ## Danıştay 6. D. 2021/3267 E., 2024/2925 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1075630600)
 
 Ankara İli, Çubuk İlçesi, ... Mahallesi, ... ada, ... ve ... parsel sayılı taşınmazları kapsayan alanda Çubuk Belediye Encümeninin ... tarihli, ... sayılı kararı ve ...tarihli, ... sayılı kararı ile kabul edilen ve Ankara Büyükşehir Belediye Encümeninin ...tarihli, ... sayılı kararı ve ... tarihli, ... sayılı kararıyla onaylanan ve Çubuk Belediye Encümeninin ... tarih ve ... sayılı kararıyla itirazların reddi üzerine kesinleşen ... etap sayılı parselasyon işlemi ile anılan parselasyonun dayanağı Çubuk Belediye Meclisinin ... tarih ve...sayılı kararıyla kabul edilen ve Ankara Büyükşehir Belediye Meclisinin ... tarih ve ... sayılı kararıyla onaylanan 1/1000 ölçekli revizyon uygulama imar planı ile Çubuk Belediye Meclisinin ... tarih ve ... sayılı kararıyla kabul edilen 1/5000 ölçekli nazım imar planının iptali istenilmiştir.
 

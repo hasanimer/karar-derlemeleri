@@ -54,6 +54,8 @@ Anılan İdare Dava Dairesi kararının, dava konusu işlemin, 3194 sayılı İm
 
 ## Danıştay 7. D. 2022/278 E., 2023/3691 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1028574900)
+
 Davacı şirket adına tescilli … tarih ve … sayılı beyanname muhteviyatı eşyadan kulaklık ve cam sileceği cinsi eşyaya ilişkin olarak 26/11/2009 tarihinde davalı idareye ödenen ve adli yargıda soruşturmaya başlanmış olması nedeniyle emanet hesabına alınan vergi ve cezaların, ... Ağır Ceza Mahkemesinde yapılan ceza yargılamasında eşyanın müsaderesine karar verildiğinden bahisle faiziyle birlikte geri verilmesi istemiyle yapılan başvurunun zımnen reddine dair işlemin iptali ile ödenen tutarın ödeme tarihinden itibaren hesaplanacak yasal faiziyle birlikte iadesi istemiyle dava açılmıştır.
 
 …
@@ -74,6 +76,8 @@ Bu durumda, Mahkemece, davacı şirket adına tescilli beyanname ile ithal edile
 
 ## Danıştay İdare Dava Daireleri Kurulu 2023/7 E., 2023/8 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/999224100)
+
 …
 
 in özeti: Manisa ili, Ahmetli ilçesi, …Mahallesi, … ada, … parsel sayılı taşınmazda bulunan izinsiz yapının müze denetiminde kaldırılmasına ilişkin daha önce verilen … tarih ve … sayılı ve … tarih ve … sayılı kararların geçerli olduğuna ilişkin İzmir 2 Numaralı Kültür Varlıklarını Koruma Bölge Kurulunun … tarih ve … sayılı kararının iptaline karar verilmesi istenilmiştir.
@@ -90,15 +94,21 @@ Açıklanan nedenlerle kurallar Anayasa’nın 56. ve 63. maddelerine aykırıd�
 
 ## Danıştay 6. D. 2021/4394 E., 2021/7302 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/689598900)
+
 Bakılan davanın, Bartın İli, Merkez İlçesi, …
 Mahallesi, … ada, … parsel sayılı taşınmaz üzerinde bulunan ve hakkında 3194 sayılı İmar Kanunu'nun geçici 16. maddesi uyarınca yapı kayıt belgesi düzenlenen yapının ruhsatsız olduğundan bahisle 2863 sayılı Kanun'un 9. maddesine aykırı olarak izinsiz olarak yapıldığı, söz konusu izinsiz uygulamaların 60 gün içerisinde kaldırılmasına, aksi takdirde 2863 sayılı Kanun'un 65. maddesi uyarınca yasal işlem başlatılacağının bildirilmesine ilişkin Karabük Kültür Varlıklarını Koruma Bölge Kurulunun … tarih ve … sayılı kararının, uyuşmazlık konusu yapının mevcudiyetini koruduğundan ve 2863 sayılı Kanun'un 9. maddesine aykırı ve izinsiz olarak yapıldığından bahisle, yapının sorumluları hakkında 2863 sayılı Kanun'un 65. maddesi uyarınca suç duyurusunda bulunularak yasal işlem başlatılmasına ilişkin Karabük Kültür Varlıklarını Koruma Bölge Kurulunun 28/06/2019 tarih ve 5314 sayılı kararının ve anılan Koruma Bölge Kurulu kararında belirtilen aykırılıkların ivedi olarak giderilmesi gerektiğinin bildirilmesine ilişkin Bartın Belediye Başkanlığı İmar ve Şehircilik Müdürlüğünün … tarih ve … sayılı işleminin iptali istemiyle açıldığı anlaşıldığından; bu uyuşmazlıkla ilgili bölge idare mahkemesi idari
 dava dairesince yapılan istinaf incelemesi neticesinde verilen kararın temyiz edilmesi yukarıda anılan Kanun kapsamında mümkün değildir.
 
 ## Danıştay 2. D. 2021/4377 E., 2021/5225 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/727763000)
+
 Antalya Tabiat Varlıklarını Koruma Bölge Kurulu Kurulunun, davacının işyerinin de bulunduğu bölgenin 3. Derece Doğal Sit alanında kaldığı, bu bölgede inşa edilen ruhsatsız yapıların 3194 sayılı İmar Kanunu'nun 32. maddesi uyarınca kaldırılmasının istenilmesi üzerine, Kaş Belediye Encümenince yıkım kararı alındığı, bu işleme açılan davada Mahkemenin dava konusu işlemin iptali yolunda verdiği kararın, Danıştay (Kapatılan) Ondördüncü Dairesinin 20/06/2017 günlü, E:2014/2387, K:2017/4197 sayılı kararıyla bozulduğu, bozma kararına uyan ... İdare Mahkemesince davanın süre aşımı nedeniyle reddine karar verildiği ve anılan kararın temyiz edilmeden kesinleştiği göz önünde bulundurulduğunda, dava konusu işyerinin işyeri açma ve çalışma ruhsatının varlığı kabul edilse dahi, işyerinin faaliyetinin sonlandırılmasına ilişkin dava konusu işlemin, işyeriyle ilgili yargı kararıyla kesinleşmiş yıkım kararı bulunduğundan davanın reddi yolunda verilen kararda bu yönüyle de hukuka aykırılık bulunmamaktadır.
 
 ## Danıştay 6. D. 2019/10597 E., 2020/12068 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/637237900)
 
 …
 
@@ -126,6 +136,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize 
 
 ## Danıştay 6. D. 2019/4429 E., 2020/8100 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/782648600)
+
 Ankara ili, Altındağ ilçesi, ... Mahallesi, ... ada, ... ve ... numaralı parsellerde bulunan taşınmazın tahliye ve tasfiye edilmesine aksi halde 3194 sayılı İmar Kanunun 32. ve 42. maddeleri uyarınca işlem yapılacağına ilişkin Ankara II Numaralı Kültür Varlıklarını Koruma Bölge Kurulunun ... günlü, ... sayılı kararının ve bu karar dayanak alınarak tesis olunan ... tarih ve ... sayılı Altındağ Belediye Başkanlığı İmar ve Şehircilik Müdürlüğü işleminin iptali istenilmiştir.
 
 …
@@ -143,6 +155,8 @@ Yukarıda yer verilen mevzuat hükmünün değerlendirilmesinden korunması gere
 4\. 2577 sayılı Kanunun (Geçici 8. maddesi uyarınca uygulanmasına devam edilen) 54. maddesinin 1. fıkrası uyarınca bu kararın tebliğ tarihini izleyen 15 gün içerisinde kararın düzeltilmesi yolu açık olmak üzere 23/09/2020 tarihinde kararın bozulmasına dair kısmının oyçokluğuyla …
 
 ## Danıştay 14. D. 2011/14794 E., 2013/1444 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/45627700)
 
 …
 
@@ -162,10 +176,14 @@ Açıklanan nedenlerle, … İdare Mahkemesi'nin … günlü, E:…, K:… sayı
 
 ## Danıştay 1. D. 2010/2077 E., 2011/134 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18458700)
+
 Dosyanın incelenmesinden, arkeolojik sit alanı ilan edilen yerlerde yapılan izinsiz inşaatlar hakkında gerekli işlemleri yapmadıkları iddiası ile ilgili olarak yapılan ön incelemede; Kültür ve Tabiat Varlıklarını Koruma Yüksek Kurulu kararıyla 1 ve 2 nci derece arkeolojik sit alanı ilan edilen …, Hayati …, … ve … Mahallelerinde kaçak yapılaşmaya göz yumulduğu ve bu kaçak yapılara ilişkin alınan yıkım kararlarının uygulanmadığı iddiasıyla ilgili olarak ön inceleme yapıldığı ve … ve … hakkında İçişleri Bakanı tarafından soruşturma izni verilmesine ilişkin … tarih ve Kont. Bşk…. sayılı kararın verildiği; ilgililer tarafından yapılan itirazın da Dairemizin 6.4.2010 tarih ve E:2010/364, K:2010/573 sayılı kararı ile reddedilerek kesinleştiği ve gerekli soruşturmanın yapılması amacıyla dosyanın … Cumhuriyet Başsavcılığına gönderildiği; bunun yanı sıra, … Mahallesinde, … ve …. tarafından yapılan izinsiz inşaatların yıkılmasına ilişkin …
 Kültür ve Tabiat Varlıklarını Koruma Bölge Kurulunca … tarih ve …sayılı kararın alındığı; bu karar uyarınca Belediye Encümeni tarafından adı geçen kişiler tarafından yapılan iki adet izinsiz inşaatın yıkılmasına ilişkin … tarih ve … sayılı kararın verildiği; bu yıkım kararının ilgililer tarafından uygulanmadığı gerekçesi ile … ve … hakkında soruşturma izni verilmesinin önerildiği; yetkili merci tarafından da adı geçen ilgililer hakkında … tarih ve Kont.Bşk. … sayılı soruşturma izninin verildiği; ancak, incelenen dosyada ilgililere isnat edilen bu eylemin tarihi ve niteliği itibariyle daha önce ön inceleme yapılan eylemin kapsamında kaldığından adı geçenler hakkında yetkili merci tarafından isnat edilen eylem nedeniyle herhangi bir karar verilmemesi gerekirken mükerrer karar verildiği anlaşıldığından, itirazların kabulüyle, İçişleri Bakanının … ve … hakkında soruşturma izni verilmesine ilişkin … tarih ve Kont.Bşk. … sayılı kararının kaldırılmasına, dosyanın İçişleri Bakanlığına, kararın bir örneğinin itiraz edenlere gönderilmesine 27.1.2011 tarihinde oybirliğiyle karar verildi.
 
 ## Danıştay 6. D. 2004/4692 E., 2005/998 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17955500)
 
 …
 
@@ -185,6 +203,8 @@ Açıklanan nedenlerle ....İdare Mahkemesinin ... günlü, E:..., K:... sayıl�
 
 ## Danıştay 2. D. 2001/496 E., 2001/1225 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17676600)
+
 Soruşturulacak Eylem : Sit alanı kapsamında olan Prens adalarında ormana, denize, sahillere, Devletin hüküm ve tasarrufu altında olup kamuya açık yerlere kaçak inşaat yapılmasına çöp ve moloz dökülmesine gözyummak, bu suretle meydana eden tecavüzlerin önlenmesi için 3194 sayılı Kanununun 32. ve 42. maddeleri gereğince Belediye Encümeninin aldığı kararları uygulamamak ve 3091 sayılı Kanun ile 2886 sayılı Kanunun 75. maddesi gereğince Kaymamaklıkça alınan kararlara uymamak.
 
 …
@@ -193,9 +213,13 @@ ve Tabiat Varlıklarını Koruma Kurulu Müdürlüğünden uygunluk kararı alı
 
 ## Danıştay 2. D. 2000/2957 E., 2000/3296 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17645800)
+
 Haklarında soruşturma izni verilen Belediye Başkanı … ile İmar Müdürü …'nin, … İlinde kentsel ve arkeolojik sit alanı olan … Yat Limanında bazı gayrimenkullerin kiracıları tarafından izinsiz uygulamalar yapıldığının … Kültür ve Tabiat Varlıkları Koruma Kurulunca tespit edilerek gereğinin yapılması belediyesinden istenmesine rağmen herhangi bir işlem yapmadıkları iddia edilmekte ise de, belediyece 24.7.1998 günlü yazı ile sözkonusu izinsiz uygulamaların kaldırılmasının gayrimenkullerin tasarruf hakkına sahip olan … A.Ş.'den istendiği, ayrıca bu izinsiz uygulamalar için belediye encümenince 11.3.1999 günü 3194 sayılı İmar Kanununa göre para cezası ve yıkma kararı verilerek bu kararın gereği için … A.Ş'ne bildirildiği, anlaşıldığından, itirazlarının kabulü ile … gün ve … sayılı Yetkili Merci Kararının kaldırılmasına 28.9.2000 gününde oybirliği ile karar verildi.
 
 ## Yargıtay 12. CD 2025/9002 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191527100)
 
 30.03.2015 tarihli yapı tatil zaptı ile sanığın III. Derece doğal sit alanında bulunan yapıda izinsiz müdahalelerde bulunduğu tespit edilerek inşaatın mühürlendiği, 28.04.2015 tarihli tespitte de; mühre rağmen inşaata devam edildiğinin tespit edildiği, sanığın III. Derece doğal sit alanında izinsiz olarak zincirleme biçimde müdahalelerde bulunduğu, eyleminin inşai müdahale niteliğinde olduğunun sabit olduğu anlaşılan dosya kapsamında;
 
@@ -207,6 +231,8 @@ Kanuna aykırı olup, katılan vekilinin temyiz istemi yerinde görüldüğünde
 
 ## Yargıtay 12. CD 2025/3387 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1143177700)
+
 5728 sayılı Kanun ile değişik 2863 sayılı Kanunun 74/2. maddesinde düzenlenen izinsiz araştırma yapma suçu ile 2863 sayılı Kanunun 6. maddesinde belirtilen kültür ve tabiat varlıklarında, bunların koruma alanlarında, tespit ve tescil edilmiş sit alanlarında araziye fiziki müdahale teşkil etmeyen toprak üstünde veya su altında kültür ve tabiat varlıklarının araştırılmasına yönelik eylemlerin yaptırım altına alındığı, somut durumda ise, araziye fiziki müdahale oluşturacak her hangi bir kazı izinin bulunmadığının belirlenmesi karşısında, mahkemece suça konu taşınmaz üzerinde fen ve arkeolog bilirkişi heyeti marifetiyle keşif yapılarak sanıklar tarafından izinsiz araştırma yapılan taşınmazın 2863 sayılı Kanunun 6. maddesi kapsamında korunması gerekli taşınmaz kültür ve tabiat varlığı niteliğinde bulunup bulunmadığının, sit alanı içerisinde yer alıp almadığının belirlenmesi ve sonucuna göre sanıkların hukuki durumunun takdir ve tayini gerektiği gözetilmeksizin hüküm kurulması,
 
 …
@@ -217,10 +243,14 @@ Kanuna aykırı olup, katılan vekilinin temyiz istemi yerinde görüldüğünde
 
 ## Yargıtay 4. CD 2025/1806 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1123462400)
+
 Bu kapsamda inceleme konusu dava dosyası değerlendirildiğinde; sanığın Konya İli, Meram İlçesi, Havzan Mahallesi 41465 ada 13 parselde "birinci derece arkeolojik sit alanı " içerisinde bulunan yerde ruhsatsız olarak bina inşa etmesi nedeniyle sanığın hukukî durumunun 5237 sayılı Kanunu'nun 44. maddesi uyarınca farklı nevi'den fikri içtima hükümleri kapsamında değerlendirilmesi ve fikri içtima hükümleri uyarınca da sanığın daha ağır hüküm içeren 2863 sayılı Kanuna muhalefet suçundan cezalandırılması gerektiği, 2863 sayılı Kanuna muhalefet suçunda Konya 19. Asliye Ceza Mahkemesinin 2022/603 esas sayılı dosyasında yargılama yapıldığı, dosyanın derdest olduğu, incelemeye konu dosyada sanık hakkında 5237 sayılı Kanun'un 184. maddesi uyarıca verilen mahkumiyet kararının istinaf edilmeksizin kesinleştiği anlaşıldığından Yargıtay Ceza Genel Kurulunun 15.03.2016 tarihli ve 2014/10-847 Esas, 2016/128 Karar sayılı ilâmında vurgulandığı üzere 2863 sayılı Kanuna muhalefet suçundan yargılaması devam eden Konya 19.
 Asliye Ceza Mahkemesinin 2022/603 esas sayılı dosyasında 2863 sayılı Kanun'un 65. maddesi uyarınca hüküm kurulması, kesinleşen hükümdeki cezanın sonuç cezadan indirilmesi, böylece yargılaması devam eden suça ilişkin cezanın belirlenmesi gerektiği anlaşıldığından Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma isteminin reddine karar vermek gerekmiştir.
 
 ## Yargıtay 12. CD 2025/641 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129978600)
 
 İlk derece mahkemesince sanığın 2863 sayılı Kanuna aykırılık suçundan, 2863 sayılı Kanun 65/1, TCK'nın 62, 53 ve 51. maddeleri uyarınca 1 yıl 8 ay hapis 80 TL adli para cezası ile cezlandırılmasına karar verilmiş, katılan vekilinin istinaf başvurusunun kabulü ile 5271 sayılı CMK'nın 280/1-g bendi uyarınca duruşmalı yapılan inceleme neticesinde aynı Kanun’un 280/2. fıkrası uyarınca İlk Derece Mahkemesi kararının kaldırılması ile sanığın 2863 sayılı Kanun 65/1, TCK'nın 62, 53 ve 51. maddeleri uyarınca 2 yıl 1 ay hapis 100 TL adli para cezası ile mahkumiyetine karar verilmiş, Yargıtay Cumhuriyet Başsavcılığınca tanzim olunan temyiz isteminin esastan reddi ile hükmün onanması görüşünü içerir tebliğname ile dava dosyası Daireye tevdii edilmiştir.
 

@@ -67,6 +67,8 @@ Yukarıda yapılan açıklamalar ışığında; bedelsizlik defi'nin lehtara kar
 
 ## İstanbul BAM 44. HD 2026/495 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203529800)
+
 Aksi belirtilmediği durumlarda, kambiyo senedinin mevcut asıl borç ilişkisinden doğan alacağın ifasını teminen, bu alacağın ifasının gerçekleştirilmesi uğruna düzenlendiği kabul edilir. Bu kapsamda bono; ödeme vaadi niteliğinde bir kambiyo senedidir.Dosya kapsamına göre dava konusu senedin TTK m.776 uyarınca zorunlu unsurları taşıyan bir bono niteliğinde olduğu anlaşılmaktadır. Her ne kadar davacı vekili yargılama sırasında senet üzerinde imza incelemesi yapılmasını talep etmiş ise de davanın imza inkarına dayalı açılmadığı , senet üzerinde bulunan imzanın keşideci sıfatıyla davacıya ait ancak bononun boş olarak imzalanıp verildiğini ve sonradan anlaşmaya aykırı şekilde doldurulduğunu ileri sürmüş olduğundan imza incelemesine gidilmediği yönündeki istinaf sebebi yerinde görülmemiştir.6102 sayılı Türk Ticaret Kanunu’nun 680. maddesinde, tedavüle çıkarılırken tamamen doldurulmamış bir poliçenin aradaki anlaşmalara aykırı şekilde doldurulması halinde bu durumun hamile karşı ileri sürülemeyeceği, ancak hamilin poliçeyi kötü niyetle iktisap etmiş olması veya iktisap sırasında ağır kusurunun bulunması halinde bu iddianın ileri sürülebileceği düzenlenmiştir.
 Senedin boş bırakılan kısımlarının anlaşmaya aykırı doldurulduğu iddiasının yazılı delille ispatlanması gerekir.Somut olayda davacı ..., bononun anlaşmaya aykırı şekilde doldurulduğunu ve bedelsiz olduğunu ileri sürmüş ancak bu iddialarını yazılı bir delille ispat edememiştir.
 
@@ -79,6 +81,8 @@ sürdüğü istinaf nedenlerinin yerinde olmadığı kanaatine varılmıştır.S
 Usûl ve yasaya uygun İstanbul Anadolu 12. Asliye Ticaret Mahkemesi'nin 22/05/2025 tarih ve 2024/366 E. 2025/386 K. sayılı kararına karşı davacı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2026/484 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203456700)
 
 Davacıların faaliyet adresi itibariyle Bahçe Asliye Hukuk Mahkemesi’ne yazılan talimat ile düzenlenen raporda, bilirkişiye verilen görev kapsamında 2016 yılı defterlerinin de incelenmesi gerektiği, ancak 2016 yılı defterlerinin sunulmadığı; taraflar arasındaki hesap hareketleri 2016’yı da kapsadığından ticari kayıtların denetime elverişli olmadığı ve yasal olarak lehine delil teşkil etmeyeceği belirtilmiştir.İstanbul Anadolu 23. İcra Müdürlüğü .... sayılı dosyasında, davalı ... tarafından davacılar ve Davalıları ... ve ... aleyhine kambiyo senetlerine özgü haciz yolu ile 136.800,00 TL bedelli, 17.11.2017 tanzim ve 15.01.2018 Vade Tarihli, bonoya dayalı toplam 178.393,76 TL nin tahsili için takip başlatıldığı, senedin keşidecisinin ... ...Şti., lehtarın .... Şti.;, olduğu , davacı yetkilisi ...'in kefil olduğu, senedin lehtar, ..., ... , ... , ... tafaından cirolandığı görülmüştür.Mahkemece;
 17.11.2017 tarihli Ek Protokol içeriğine göre, dava konusu senedin iş makinesi için değil aksesuar ve kova satışı karşılığında düzenlendiği , aksesuar/kova faturalarının taraflarca BA/BS formları ile vergi dairesine bildirildiği, davacının senedin iş makinesi devri için verildiği iddiasının ispatlanamadığı gerekçesiyle davanın reddine karar verilmiştir. Davacı vekili karara karşı istinaf yoluna başvurmuştur.Davacı taraf, senedin temel ilişki kapsamında bedelsiz kaldığını, senedin iş makinesi devrinin sağlanması amacıyla teminat olarak verildiğini, iş makinesi üzerindeki hacizlerin saklanması suretiyle iradesinin hile ile fesada uğratıldığını ve senedin son hamili bakımından da kötüniyet bulunduğunu ileri sürmüş; bu suretle senedin bedelsizliği sebebine dayanarak borçsuzluğun tespitini talep etmiştir. Bedelsizlik iddiası, kişisel defi niteliğindedir.
@@ -102,6 +106,8 @@ Davacı taraf somut olayda, senedin teminat senedi olduğu iddiasında olup, sen
 
 ## Adana BAM 9. HD 2026/383 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197795700)
+
 Davalı ... A.Ş vekili cevap dilekçesinde özetle; 21.05.2015 tarihli tensip tutanağının ihtiyati tedbire ilişkin kararından dönülerek ihtiyati tedbir kararının kaldırılmasını, bilirkişi raporuna itirazlarının ve yaptıkları açıklamalar doğrultusunda dava konusu çekin müvekkili bankaya kredi alacağının karşılığı olarak devredildiğinin kabulüne, müvekkili banka kayıtlarından temin ettikleri ve dosyaya sundukları belgeler ve itirazlar doğrultusunda bilirkişi heyetinden rapor alınmasını, müvekkili banka yönünden davanın reddini talep etmiştir.
 
 …
@@ -120,6 +126,8 @@ Bu düzenleme uyarınca, kişisel def’ilerin kural olarak hamile karşı ileri
 
 ## İstanbul BAM 14. HD 2026/261 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198970700)
+
 Davalı vekili, savunmasında özetle; söz konusu iş bu davada dava şartı olarak zorunlu arabulucuk başvurusu yapılmadığını, davacının iddialarının aksine dava konusu çekin çalındığını ve kargoya teslim edildiğini ispatlayamadığını, çekin kargoda çalınması suretiyle zayi edildiği iddiasının hayatın olağan akışına aykırı olduğunu, davacının kusurlu eylemiyle zarar oluşumuna tek başına sebebiyet vermediğini, bu sebeple davacının, oluşan zararın tamamından tek başına sorumlu olduğunu, iyi niyetli meşru hamil olan davalıya karşı iş bu davanın dinlenemeyeceğini, davalının kötü niyeti veya ağır kusuru bulunmadığını, davacının, çekin kötü niyetle iktisab edildiğini kesin delillerle ispat yükü altında olduğunu, çek iptali davasının takip alacaklısının takip hakkını engellemeyeceğini savunarak, davanın reddine ve % 20 oranında tazminata hükmedilmesini istemiştir.
 
 …
@@ -131,6 +139,8 @@ Davacı vekili; davacının dava konusu 30/03/2020 tarihli, ... ... şubesine ai
 Öte yandan, kambiyo senetlerinde kural olarak bedelsizlik iddiasının yazılı belge ile kanıtlanması gerekir. Bedelsizlik iddiası, TTK’nın 687. maddesi anlamında bir kişisel defidir. Bedelsizlik bir kişisel defi olduğundan, düzenleyen tarafından kural olarak ancak senet lehtarına karşı ileri sürülebilir. Çek, sebepten mücerret kıymetli evrak olup davalı cirantalar temel borç ilişkisinin tarafı olmadığından, TTK'nın 818/1.e maddesi atfıyla, aynı kanunun 687. maddesi uyarınca, temel ilişkideki defiler hamile karşı ileri sürülemez. Meğerki hamil, senedi iktisap ederken bile bile borçlunun zararına hareket etmiş olsun. Bu durumda hamilin, yani somut olayda davalıların kötü niyetini ispat yükü, davacılara aittir.
 
 ## İstanbul BAM 44. HD 2026/259 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196136400)
 
 Davalı ... ... A.Ş.vekili cevap dilekçesinde özetle; Davalı şirketin işbu davaya konu, 21/07/2012 keşide tarihli, davacılardan ...... .Ltd.Şti. keşideli ve 16.800,00.-TL bedelli çeki , diğer davalı, ... ...
 
@@ -145,6 +155,8 @@ yitirmiş olsa dahi adi belge niteliğindeki belgedeki borç miktarı kadar sebe
 ödemenin de icra takip dosyasına yansımadığı görülmüş olmakla davalı şirkete karşı borçlu olduğu; ayrıca hatır çeki kişisel defini de davalı iyiniyetli hamil davalıya yöneltemeyeceği belirtilmiştir.
 
 ## İstanbul BAM 44. HD 2026/258 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194464200)
 
 Davacı vekili dava dilekçesinde özetle; Davalı ile müvekkilinin bir araya gelerek, müvekkilinin “..." isimli mağazayı işletebilmesi için müvekkiline bayilik verilmesini kararlaştırdıkları, Davalı, bayilik görüşmelerinin başlaması esnasında, müvekkilden 600.000,00 TL tutarında teminat talep ettiği ve müvekkilinin de ...
 
@@ -166,6 +178,8 @@ Usûl ve yasaya uygun Bakırköy 4. Asliye ... Mahkemesi'nin 15/09/2025 tarih ve
 
 ## İstanbul BAM 16. HD 2026/85 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188934100)
+
 Dava, icra takibinden sonra açılan borçsuzluğun tespiti davasıdır.
 
 İlk derece mahkemesince davanın kabulüne karar verilmiş, karara karşı davalı vekili istinaf yargı yoluna başvurmuştur.
@@ -176,6 +190,8 @@ Dosya incelendiğinde; davaya konu bonoda lehtarın dava dışı ve davacı şir
 TTK 687. maddesi uyarınca senet metninden anlaşılan defiler iyiniyetli hamile karşı da ileri sürülebileceğinden, senet metninden anlaşılan temsilcinin kendisiyle işlem yapma yasağı sebebiyle bonodan dolayı borçlandırma işleminin davacı şirketi bağlamayacağı, hamilin bu hususu bilip bilmemesinin sonucuna etkili olmayacağı, ayrıca dava dışı...’nun dava konusu bonoyu, şirket yetkilisi olduğu dönemde keşide etmesi halinde şirket adına attığı borçlu imzasının, TTK 626. ve 629. maddeleri çerçevesinde müdürün şirkete özen ve bağlılık yükümlülüğü ile bağdaşmayacak şekilde yetkinin kötüye kullanılması ve temsil yetkisinin aşılması sureti ile atılmış olduğu, yetkisi sona erdikten sonra düzenlediyse yetkisiz olması sebebi ile borçlandırma işleminin geçersiz olacağı gözetildiğinde, Mahkemece davanın kabulüne karar verilmesi sonuç itibariyle doğruysa da, Mahkemece bu gerekçeyle davanın kabulüne karar verilmesi gerekirken, olaya uygun olmayan şekilde dava dışı...'nun davacı şirkete borçlu olduğu gerekçesiyle davanın kabulüne karar verilmesi doğru olmamıştır.
 
 ## Sakarya BAM 5. HD 2026/73 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188196900)
 
 Davalı vekili cevap dilekçesinde; senedin vadesi geldiğinde ödenmediği, davacı tarafın işbu senet bedelini ödememesi nedeniyle Kocaeli İcra Müdürlüğü'nün 2022/7245 Esas sayılı dosyası ile icra takibi başlatıldığı, takip kesinleştirilerek icra işlemlerine geçildiği, davacı/borçlunun dava konusu alacağın kaynağı olan senetten doğan borcunu ödemekten imtina ettiği, davacı tarafın müvekkilinin alacağının tahsilinin önüne geçmek adına yaptığı bu kötüniyetli ve muvazaalı olduğu açık olan temlik nedeniyle taraflarına Kocaeli 3.
 

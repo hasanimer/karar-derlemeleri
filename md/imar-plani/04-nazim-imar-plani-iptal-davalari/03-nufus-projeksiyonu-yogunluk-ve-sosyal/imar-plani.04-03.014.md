@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2019/15857 E., 2021/1733 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/681914900)
+
 Danıştay Altıncı Dairesince verilen 25/03/2019 tarih ve E:2014/8558, K:2019/1645 sayılı kararın, 2577 sayılı İdari Yargılama Usulü Kanununun 54. maddesi uyarınca düzeltilmesi istenilmektedir.
 
 …
@@ -31,6 +33,8 @@ Danıştay Altıncı Dairesince verilen 25/03/2019 tarih ve E:2014/8558, K:2019/
 Açıklanan nedenlerle, … İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararın BOZULMASINA …
 
 ## Danıştay 6. D. 2016/11119 E., 2021/1636 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/675897000)
 
 …
 
@@ -47,6 +51,8 @@ Dairemizce yapılan değerlendirmede; davacının, nazım imar planında kullan�
 Açıklanan nedenlerle, ... İdare Mahkemesince verilen ... tarihli, E: ..., K: ... sayılı kararın BOZULMASINA …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2021/258 E., 2021/1204 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/679296300)
 
 Sakarya İli, Adapazarı İlçesi, 2. Bölge ... Mevkii, ... ada, ... sayılı parselin "Belediye Hizmet Alanı" olarak belirlenmesine ilişkin ... tarih ve ... sayılı Büyükşehir Belediye Meclisi kararıyla onaylanan 1/5000 ölçekli nazım imar planı revizyonunun iptali istenilmiştir.
 
@@ -77,6 +83,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin .... İd
 
 ## Danıştay 6. D. 2017/4840 E., 2021/1114 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/673466900)
+
 Dava konusu düzenlemelerin iptali gerektiği ileri sürülmüştür.
 
 …
@@ -91,6 +99,8 @@ Yönetmeliğin 4.maddesinin 1.fıkrasının (ıııı) bendinde, Ticaret+Konut, 
 karma kullanım alanları tanımının, 4.maddesinin (yy) bendindeki "konut alanı" tanımının, 4.maddesinin (hhhh) bendindeki "ticaret alanı" tanımının, 4.maddesinin 1.fıkrasının (vvvv) bendinde yer alan "Yeşil alanlar: başlığı altındaki (2) Parklar" tanımının, 4. maddesinin (ü) bendindeki "eğitim tesis alanı" tanımındaki "özel" ibaresinin, (rrr) bendindeki "sağlık tesis alanı" tanımındaki "özel" ibaresinin, (aa) bendindeki "fenni mesul" tanımının, (şşş) bendindeki "sicil durum taahhütnamesi" tanımının, (fff) bendindeki "Mimari estetik komisyonu" tanımı ile Yönetmeliğin 66.maddesinin 1, 2, 5 ve 8.fıkralarının, 4.maddesinin 1.fıkrasının (vvv) bendindeki "Spor ve oyun alanları başlığı altındaki (1) Stadyum: tanımı" ile Yönetmeliğin 19.maddesinin 1.fıkrasının (e) bendinin, 4.maddesinin 1.fıkrasının (zzzz) bendindeki "Yüksek nitelikli konut (rezidans)" tanımı ile Yönetmeliğin 19.maddesinin 1.fıkrasının (a) bendinin, Yönetmeliğin 19.maddesinin 1.fıkrasının (c) bendinin 4.alt bendinin; 22.maddesinin 1.fıkrasının (i) bendindeki "silolar" ibaresi dışındaki kısmının, 19.maddesinin 1.fıkrasının (f) bendinin 1.alt bendinin yukarıda iptaline karar verilen ifadeleri dışındaki kısmının …
 
 ## Danıştay 13. D. 2017/2971 E., 2021/788 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/672593100)
 
 Dava konusu Kurul kararıyla, 115.469,31 m2 olan dolgu alanının 123.247,63 m2'ye çıkarıldığı, bölgenin II. ve III. derece sit alanı olma özelliği ve I. derece sit alanı komşuluğunda olma özelliklerinin göz ardı edildiği; imar planlarının kesinleşmediği ve kesinleşmeyen planlara göre ihaleye çıkıldığı, ihalenin iptal edilmesi gerektiği; dava konusu planlar ile yat limanı alanında konaklama tesisinin öngörülmesinin 1/100.000 ölçekli İstanbul Çevre Düzeni Planı'na aykırı olduğu, söz konusu planda turizm ve konaklama kullanımının bulunmadığı, kıyı alanında 15.000 m2 yoğun bir inşaat alanı oluşturulduğu, bölgenin karakteristik dokusunu bozmasının yanı sıra nüfus ve taşıt yoğunluğunu artırması yönünden Mekansal Planlar Yönetmeliği'nin 27. maddesinin (h) bendine aykırı olduğu, mevcut yapılaşmış duruma ilave olarak 8000 m2 inşaat yükü getirildiği, yer altında ise 510 araç kapasiteli otopark için 10.200 m2 inşaat alanına gerek olduğu, bu kapsamda jeolojik nedenlerle özel önlem alınacak alanlar niteliğindeki planlama alanının zemin yapısı dikkate alınmadan planların yapıldığı, planlar ile halkın kıyı kullanımını engelleyecek şekilde turizm fonksiyonu da eklenerek kıyı alanlarının yapılaşmaya
 açıldığı, yelken sporunun yoğun olarak yapıldığı alanın küçülmesine ve hava koridorunun kesilmesine neden olacağı, yat limanı alanının büyütülmesi ile deniz alanında ekolojik dengenin bozularak yosunlaşmanın artacağı, doğal su akımları ortadan kalkarak denizdeki oksijenin azalması ve doğal yaşamın tehlikeye girmesine neden olacağı ileri sürülmüştür.
@@ -111,6 +121,8 @@ Sonuç olarak, yüzer/su üstü platformlarının taşınmaz niteliğinde olmad�
 
 ## Danıştay 6. D. 2018/5903 E., 2021/244 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/647881000)
+
 Dava konusu planların, planların kademeli birlikteliği ilkesine aykırı olduğu, 1/1000 ölçekli uygulama imar planının Urla Belediye Başkanlığı tarafından 18/05/2018 tarihinde askıya çıkartıldığı, dava konusu 1/100.000 ve 1/25.000 ölçekli çevre düzeni planları ile 1/5000 ölçekli nazım imar planının İzmir Büyükşehir Belediye Başkanlığı tarafından 28/05/2018 tarihinde askıya çıkartıldığı, dolayısıyla 3194 sayılı İmar Kanununun 5.maddesinde yer alan nazım imar planının, uygulama imar planının hazırlanmasına esas olmak üzere düzenlenmesi koşulunun yerine getirilmediği, dava konusu nazım imar planı paftalarında "uygulama imar planı değişikliği" ifadesinin yer almasının imar mevzuatına aykırı olduğu, 3194 sayılı İmar Kanununa aykırı olarak imar planı değişikliklerinin parsel bazında yapılmadığı, plan değişikliği ile önerilen yeni kullanım biçimine duyulan ihtiyaç ve bu ihtiyacın dava konusu parsellerden karşılanmasının gerekliliğine ilişkin herhangi bir bilimsel gerekçe ve açıklamaya plan açıklama raporunda yer verilmediği, plan değişikliğinin alanın çevresi ile ilişkisi, işlevi, yapı yoğunluğu, kent bütününe etkisi, yerleşmenin gelişme potansiyeli, sektörel hedefleri ve alt yapıların
 dağılımı gibi etkenler göz önüne alınmaksızın gerçekleştirildiği, "turizm tesis alanının" "kentsel yerleşik alana" çevrilmesinin, alt ölçekte ise "kaplıca turizm alanı", "spor alanı" ve "eğitim tesis alanı" gibi kullanımların "günübirlik tesis alanı", "ticaret-turizm-konut alanı", "lise alanı" ve "park alanı" olarak planlanmasının kamu yararı arasındaki dengeleri kamu yararı aleyhine değiştirdiği, "kamusal alan" olarak ayrılan ve maddi değeri yüksek söz konusu parsellerin kullanım kararları daha da değerlendirilerek satılmak istenildiği, var olan kamu alanlarının bu şekilde elden çıkarılmasıyla ileride ihtiyaç olduğunda ya uygun alan bulunamayacağı ya da çok yüksek kamulaştırma bedellerinin ödenmesinin gerekeceği, yoğunluk artırıcı fonksiyonlar verilmesinin kentsel gelişmeyi olumsuz yönde etkileyeceği, dava konusu plan değişikliklerinin dayanağı gerekçenin bulunmadığı, Mekansal Planlar Yapım Yönetmeliğinin 26.maddesinin 2.fıkrası gereğince sosyal ve teknik altyapı alanlarının plan değişikliği ile azaltılamayacağı, alanda bulunan termal kaynağa ilişkin herhangi bir bilimsel çalışma, analiz veya korunmasına yönelik bir plan kararının bulunmadığı, dava konusu imar planı
 değişikliklerinin planlama ilkelerine, kamu yararına ve şehircilik bilimine aykırı olduğu, açıkça hukuka aykırı olan ve uygulanması halinde telafisi güç veya imkansız zararların doğması şartları gerçekleştiğinden işlemin iptaline karar verilmesi gerektiği ileri sürmektedir.
@@ -129,6 +141,8 @@ Davanın süresinde açılmadığı, davacının dava açma ehliyetinin bulunmad
 1\. 2577 sayılı İdari Yargılama Usulü Kanununun "İvedi yargılama usulü" başlıklı 20/A maddesi kapsamında kalan DAVANIN REDDİNE …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2020/164 E., 2021/118 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/822237800)
 
 …
 
@@ -155,6 +169,8 @@ Davacı tarafından, dava konusu imar planlarıyla getirilen yapılaşma şartla
 Davanın reddine ilişkin İdare Mahkemesi kararına yönelik olarak yapılan istinaf başvurusunun yukarıda özetlenen gerekçeyle kabulü, kararın kaldırılması, dava konusu işlemin iptali yolundaki ... Bölge İdare Mahkemesi .... İdare Dava Dairesinin temyize konu ... tarih ve E:..., K:.... sayılı ısrar kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2016/3945 E., 2020/10350 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/628600900)
 
 …
 
@@ -185,6 +201,8 @@ Dava konusu işlemin iptali yolundaki … İdare Mahkemesinin … tarih ve E:…
 
 ## Danıştay İdare Dava Daireleri Kurulu 2020/2 E., 2020/2370 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/637912700)
+
 Bursa ili, Osmangazi ilçesi, … Mahallesi, .. pafta, … sayılı parseli uygulama imar planı kapsamı dışında bırakan 1/1000 ölçekli Ovaakça Revizyon Uygulama İmar Planının kabulüne dair … tarih ve … sayılı Osmangazi Belediye Meclisi kararı ile bu kararın onaylanmasına dair … tarih ve … sayılı Bursa Büyükşehir Belediye Meclisi kararının iptali istenilmiştir.
 
 …
@@ -207,6 +225,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin ... İda
 
 ## Danıştay 6. D. 2013/1015 E., 2014/2428 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/83899400)
+
 …
 
 .... İdare Mahkemesince verilen ...tarihli, E:..., K:...sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
@@ -225,6 +245,8 @@ Açıklanan nedenlerle, ... İdare Mahkemesince verilen ...tarihli, E:..., K:...
 
 ## Danıştay 6. D. 2010/13189 E., 2013/4608 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/54783400)
+
 …
 
 .... İdare Mahkemesince verilen ... tarihli, E:..., K:... sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
@@ -240,6 +262,8 @@ Plan Yapımına Ait Esaslara Dair Yönetmelik'in 27/1. maddesinde: "İmar planı
 Açıklanan nedenlerle, .... İdare Mahkemesince verilen ... tarihli, E:..., K:... sayılı kararın BOZULMASINA …
 
 ## Danıştay 6. D. 2004/8103 E., 2007/580 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18288900)
 
 …
 
@@ -260,6 +284,8 @@ Anılan kurallar uyarınca, uyuşmazlık konusu yerde bulunan okul alanının bi
 Açıklanan nedenlerle ... İdare Mahkemesinin ... günlü, E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 1999/106 E., 2000/1020 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17743600)
 
 …
 

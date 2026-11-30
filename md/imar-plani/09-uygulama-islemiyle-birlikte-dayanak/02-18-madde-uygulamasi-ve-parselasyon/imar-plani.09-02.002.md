@@ -148,6 +148,8 @@ Davanın reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf ba�
 
 ## Danıştay 6. D. 2022/669 E., 2025/5791 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189941500)
+
 Samsun ili, Canik ilçesi, ... Mahallesi, ... ada ... parsel sayılı taşınmazı kapsayan alanda 1/5000 ölçekli nazım imar planı ile 1/1000 ölçekli uygulama imar planı değişikliğinin kabulüne ilişkin Samsun Büyükşehir Belediye Meclisinin ... tarih ve ... sayılı kararının iptali istenilmiştir.
 
 …
@@ -213,6 +215,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2022/1271 E., 2025/4935 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188904200)
+
 İzmir ili, Narlıdere ilçesi, ... Mahallesi, ... pafta, ... ada, ..., ... ve ... parsel sayılı davacıya ait taşınmazları da kapsayan alanın düzenleme sahası olarak belirlenmesine ilişkin ... tarihli, ... sayılı Narlıdere Belediye Encümeni kararının iptali istenilmiştir.
 
 …
@@ -232,6 +236,8 @@ Anılan yasa ve yönetmelik hükümlerinin birlikte değerlendirilmesinden, pars
 Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile anılan kararının kaldırılarak yukarıda özetlenen gerekçeyle davanın reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2023/249 E., 2025/4927 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201892600)
 
 Muğla ili, Fethiye ilçesi, ... Mahallesi, ... pafta, ... ada ... sayılı parselde faaliyet gösteren akaryakıt satış şirketinin hissedarı olan davacı tarafından, ... parsel sayılı taşınmazın kullanım amacının "akaryakıt ve lpg satış istasyonu ve showroom" olarak belirlenmesine ilişkin Karaçulha Belediye Meclisinin...tarihli, ... sayılı ... kararı ile kabul edilen 1/1000 ölçekli uygulama imar planı ve 1/5000 ölçekli nazım imar planı değişikliğinin iptali istenilmiştir.
 

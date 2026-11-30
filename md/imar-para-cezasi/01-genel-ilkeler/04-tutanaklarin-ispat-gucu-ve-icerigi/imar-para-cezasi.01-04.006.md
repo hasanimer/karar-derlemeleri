@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2019/17806 E., 2021/7532 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/681475600)
+
 Ordu İli, Ünye İlçesi, … Mahallesi, … ada, … parsel sayılı taşınmazdaki binada ruhsat ve eki projesine aykırı olarak ilave çatı katı inşa edildiğinden bahisle, 3194 sayılı İmar Kanununun 32. maddesi uyarınca söz konusu çatı katının yıkımına ilişkin Ünye Belediye Encümeninin … günlü, … sayılı kararının iptali istenilmiştir.
 
 …
@@ -44,6 +46,8 @@ Bu durumda; söz konusu ilave çatı katının ruhsat ve eki projesine aykırı 
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize konu … İdare Mahkemesinin … tarih ve E:…
 
 ## Danıştay 6. D. 2019/14659 E., 2021/7365 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/681956500)
 
 Manisa İli, Gölmarmara İlçesi, … Mahallesi,… pafta, … parsel sayılı davacı şirketin yapı denetimini yaptığı taşınmaz üzerinde ruhsat ve eki projesine aykırı olarak yapılar yapıldığından bahisle 3194 sayılı İmar Kanununun 32. maddesi uyarınca yapının mühürlenmesine ilişkin olarak düzenlenen 17.10.2014 günlü yapı tatil zaptı ile bu tutanağa dayanılarak anılan yapıların denetimini yapan kuruluş sıfatıyla davacıya 3194 sayılı İmar Kanununun 42. maddesi uyarınca 127.685,54 TL imar para cezası verilmesine ilişkin … günlü, … sayılı Gölmarmara Belediye Encümeni kararının iptali istenilmiştir.
 
@@ -68,6 +72,8 @@ Dava konusu işlemin iptali yolundaki … İdare Mahkemesinin … tarih ve E:…
 
 ## Danıştay 6. D. 2019/14303 E., 2021/3421 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/672987500)
+
 İstanbul İli, Silivri İlçesi, ... Mahallesi, ... Caddesi, ... ada, ... parsel sayılı davacı siteye ait taşınmazın sahil tarafında kamuya terkli alanlar üzerinde ruhsatsız olarak yapılan kafeterya, büfe ve müştemilatların 775 sayılı Gecekondu Kanunu uyarınca yıkılmasına ilişkin ... günlü, ... sayılı Silivri Belediye Encümeni kararının iptali istenilmiştir.
 
 …
@@ -88,6 +94,8 @@ MADDİ OLAY : Silivri Belediyesi teknik personeli tarafından düzenlenen 24.01.
 Davalı idarenin temyiz isteminin reddi ile ... İdare Mahkemesinin ... tarih ve E: ..., K: ... sayılı kararının ONANMASINA …
 
 ## Danıştay 6. D. 2019/18396 E., 2020/13120 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/642167400)
 
 İstanbul İli, Avcılar İlçesi, … Mahallesi, … pafta, … parsel sayılı taşınmazda bulunan yapıyla ilgili olarak 3194 sayılı İmar Kanunun 42. maddesi uyarınca … tarih ve … sayılı encümen kararı ile davacılara verilen imar para cezalarının iptali istenilmiştir.
 
@@ -113,6 +121,8 @@ Bu durumda; davacıya tanınan bir aylık süre beklenilmeden 3194 sayılı Kanu
 Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile anılan kararının kaldırılarak davanın reddi yolundaki temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının 3194 sayılı İmar Kanununun 42/2. fıkrasının uyarınca para cezası verilmesine ilişkin kısmının BOZULMASINA …
 
 ## Danıştay 6. D. 2019/10041 E., 2020/12697 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785656700)
 
 İstanbul İli, Avcılar İlçesi, … Mahallesi, … pafta, … ve … parsel sayılı taşınmazlar üzerinde ruhsatsız imalat yapıldığından bahisle, davacıya 3194 sayılı İmar Kanununun 42. maddesi uyarınca … TL para cezası verilmesine ilişkin … günlü, ... sayılı … Belediye Encümeni kararının iptali istenilmiştir.
 
@@ -140,6 +150,8 @@ Yukarıda özetlenen gerekçeyle davanın reddine ilişkin temyize konu …. İd
 
 ## Danıştay 6. D. 2019/10715 E., 2020/9785 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/782795600)
+
 Ankara ili, Etimesgut ilçesi, … ada, … parsel sayılı taşınmazda ruhsata aykırı imalatlar yapıldığından bahisle, 3194 sayılı İmar Kanununun 42/2. ve 3. maddeleri uyarınca olmak üzere toplamda … TL idari para cezası verilmesine ilişkin olarak düzenlenen …. tarih ve … sayılı … Belediye Encümeni kararının iptali istenilmiştir.
 
 …
@@ -160,6 +172,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 14. D. 2014/3988 E., 2017/2044 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/344240300)
+
 İdare Mahkemesinin …. günlü, E:, K: sayılı kararının; usul ve yasaya uygun olmadığı ileri sürülerek bozulması istenilmektedir.
 
 …
@@ -173,6 +187,8 @@ Düşüncesi :Temyiz isteminin kabulü ile Mahkeme kararının bozulması gerekt
 Açıklanan nedenlerle; İdare Mahkemesinin … günlü, E:, K: sayılı kararının BOZULMASINA …
 
 ## Danıştay 14. D. 2014/2263 E., 2017/163 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/341295600)
 
 İdare Mahkemesinin günlü, E, K: sayılı kararının; usul ve yasaya uygun olmadığı ileri sürülerek bozulması istenilmektedir.
 
@@ -196,6 +212,8 @@ Açıklanan nedenlerle;İdare Mahkemesinin günlü, E:, K: sayılı kararının 
 
 ## Danıştay 14. D. 2013/2651 E., 2015/1974 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186500700)
+
 …
 
 .... İdare Mahkemesinin ... günlü, E:..., K:... sayılı kararının; usul ve yasaya uygun olmadığı ileri sürülerek bozulması istenilmektedir.
@@ -215,6 +233,8 @@ Açıklanan nedenlerle, .... İdare Mahkemesinin ... günlü, E:..., K:... sayı
 
 ## Danıştay 14. D. 2013/2967 E., 2014/620 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/75156800)
+
 Danıştay Ondördüncü Dairesinin 29.11.2012 günlü, E:2011/11988, K:2012/8892 sayılı kararının, dilekçede belirtilen nedenlerle düzeltilmesi istenilmektedir.
 
 …
@@ -230,6 +250,8 @@ Bu durumda; tespit tutanakları ile belirlenen aykırılıklar nedeniyle para ce
 Açıklanan nedenlerle, … İdare Mahkemesinin … günlü; E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 2. D. 2000/351 E., 2001/1102 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17675500)
 
 Soruşturulacak Eylem : İçişleri Bakanlığının … gün ve … sayılı emirleri uyarınca kurulan İl İmar İzleme Komisyonunca tespit edilen ve Belediye Zabıta ile İmar Müdürlüğü teknik elemanlarınca Yapı Durdurma Zaptı düzenlenen 48 adet ruhsatsız ve ruhsata aykırı inşaat için 3194 sayılı İmar Kanununun 32 nci maddesinin uygulanmasını sağlamamak.
 

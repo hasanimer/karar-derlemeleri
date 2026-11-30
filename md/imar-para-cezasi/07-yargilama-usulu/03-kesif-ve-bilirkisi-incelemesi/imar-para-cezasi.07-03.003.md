@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2025/1658 E., 2025/3970 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191590100)
+
 İstanbul ili, Fatih ilçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmaz üzerinde bulunan otelin bitişiğindeki tescil dışı alana ruhsatsız olarak yapıldığı tespit edilen 432,59 m² büyüklüğündeki yapı için 3194 sayılı İmar Kanunu'nun 42. maddesinin 2. fıkrasının (a) ve (ç) bentleri uyarınca toplam 56.221.542,03-TL idari para cezası verilmesine ilişkin... tarih ve ... sayılı İstanbul Büyükşehir Belediye Encümeni kararının iptali istenilmiştir.
 
 …
@@ -49,6 +51,8 @@ Ruhsatsız veya ruhsatına aykırı imalat yapıldığı tespit edilen yapılar 
 Yukarıda özetlenen gerekçeyle davanın reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun gerekçeli reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin... tarih ve E:...
 
 ## Danıştay 4. D. 2025/721 E., 2025/3435 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191107800)
 
 İstanbul ili, Sarıyer ilçesi, ... Mahallesi, ... Sokak, No:..., ... ada, ... parselde bulunan taşınmazda ruhsat ve eki mimari projesine aykırı imalatlar yapıldığının tespit edilmesi üzerine 2960 sayılı Boğaziçi Kanununun 11. maddesine göre düzenlenen yapı tatil zaptına istinaden 3194 sayılı İmar Kanunu'nun 4. ve 42. maddesi uyarınca davacıya 98.505,50-TL para cezası verilmesine ilişkin İstanbul Büyükşehir Belediye Encümeni'nin ... tarih ve ... sayılı kararının iptali istenilmiştir.
 
@@ -94,6 +98,8 @@ Dava konusu işlemin ...-TL'lik kısmının iptaline …
 
 ## Danıştay 6. D. 2022/8818 E., 2025/2956 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183274300)
+
 Antalya İli, Manavgat İlçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmaz üzerinde ruhsatsız yapı yapıldığının tespit edildiğinden bahisle 3194 sayılı İmar Kanununun 42. maddesinin 2. fıkrası uyarınca 385.125,65-TL idari para cezası verilmesine ilişkin ... tarih ve ... sayılı Manavgat Belediye Encümeni kararına karşı açılan davada ... İdare Mahkemesince verilen ... tarih ve E: ..., K: ...ayılı karar üzerine davacıya 363.539,76-TL idari para cezası verilmesine dair ... tarih ve ...ayılı Manavgat Belediye Encümeni kararının iptali istenilmiştir.
 
 …
@@ -124,6 +130,8 @@ Yukarıda özetlenen gerekçeyle davanın reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 4. D. 2025/1601 E., 2025/1928 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1153495200)
+
 Traverten üretim faaliyeti ile iştigal eden davacı şirket tarafından, kurumuş Çamlık Deresi yatağından izinsiz kum ve çakıl malzeme alındığından bahisle 2872 sayılı Çevre Kanunu'nun 20/l ve Ek 1. maddesinin d bendi uyarınca 844.693,00 TL idari para cezası verilmesine dair ... Valiliği Çevre ve Şehircilik İl Müdürlüğü'nün ... tarih ve E... sayılı işleminin iptali istenilmiştir.
 
 …
@@ -150,6 +158,8 @@ Bu durumda; davalı idarece alınan kum- çakıl malzemesinin yanlış hesapland
 Anılan İdare Dava Dairesi kararının dava konusu idari para cezasının ... TL'sine ilişkin kısmının ise BOZULMASINA …
 
 ## Danıştay 6. D. 2023/3073 E., 2024/1817 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1058055500)
 
 Antalya ili, Manavgat ilçesi, … Mahallesi, … ada, … parsel sayılı taşınmaz üzerinde bulunan otel yapısında tespit edilen ruhsat ve eki projesine aykırılıkların 3194 sayılı İmar Kanunu'nun 32. maddesi gereğince, ruhsata bağlanması için bir ay süre verilmesine ruhsata bağlanmaması veya yıkılmaması halinde yıktırılmasına ve aynı Kanunun 42. maddesi uyarınca toplam 3.887.669,12-TL para cezası verilmesine ilişkin … tarih ve … sayılı Manavgat Belediye Encümeni kararının iptali istenilmiştir.
 

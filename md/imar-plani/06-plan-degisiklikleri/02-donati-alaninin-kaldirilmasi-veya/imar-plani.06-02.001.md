@@ -62,6 +62,8 @@ Dava konusu plan kararlarından Seferihisar İlçesi, Doğanbey Termal Turizm Me
 
 ## Danıştay 6. D. 2021/8655 E., 2025/3327 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183817900)
+
 İzmir ili, Buca ilçesi, ... mahallesi, ... ada, ... parsel, ... ada, ..., ..., ..., ..., ..., ... parsel, ... ada, ..., ..., ..., ..., ..., ..., ..., ..., .., ... parsel, ..., ada, ..., ..., ..., ..., ..., ... parsel, ..., ada, ..., ..., ... parsel, ... ada, ..., ..., ..., ..., ..., ..., ..., ..., ..., ... parsel ve ... ada, ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ... ve ... parsel sayılı taşınmazlara ilişkin İzmir Büyükşehir Belediye Meclisinin ... tarihli, ... sayılı kararıyla onaylanan 1/25000 ölçekli İzmir Büyükşehir Bütünü Çevre Düzeni Planı Değişikliğinin iptali istenilmiştir.
 
 …
@@ -82,6 +84,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2022/6770 E., 2024/5510 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127738700)
+
 Uyuşmazlık konusu taşınmaza ilişkin 13.11.2018 tarih ve 342 sayılı Cumhurbaşkanlığı kararı ile onaylanan 1/5000 ölçekli nazım imar planı ile 1/1000 ölçekli uygulama imar planının yargı kararıyla iptaline karar verildiği, söz konusu yargı kararının gerekleri yerine getirilmeyerek iptal edilen imar planlarının bir benzerinin yapıldığı, dava konusu imar planlarının, İzmir Büyükşehir Bütünü 1/25.000 ölçekli Çevre Düzeni Planının genel ilke ve stratejileri ile plan uygulama hükümlerine, üst ölçekli planlara, planların kademeli birlikteliği ilkesine aykırı olduğu, kurumlarınca verilen görüş dikkate alınmaksızın planlama bölgesi için uzun vadeli olarak öngörülen planlama stratejilerine aykırı bir işlem tesis edildiği, uyuşmazlık konusu parsel gibi gibi kent merkezinde kalan, kamuya ait, kentin olası gereksinimlerinin karşılanması için büyük önem arz eden bu alanların kamusal niteliklerini yitirmesi halinde yeniden kazanımı için yüksek kamulaştırma bedelleri ödenmesi gerekeceğinden bu tür alanların korunması gerektiği, dava konusu imar planlarının şehircilik ilkelerine, planlama esaslarına ve kamu yararına aykırı olduğu ileri sürülerek iptali istenilmiştir.
 
 …
@@ -93,6 +97,8 @@ Davalı idareler tarafından; bilirkişi raporuna itiraz edilerek, yargı karar�
 kuruluşlardan görüşler alınarak son halinin verildiği ileri sürülmüştür.
 
 ## Danıştay 6. D. 2022/995 E., 2024/5093 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1126357300)
 
 Dava konusu çevre düzeni planı değişikliği ve imar planlarının yapılaşma ve nüfus yoğunluğunu arttırıcı, parçacıl ve plan bütünlüğünü bozucu nitelikte oldukları, bu nedenle uyuşmazlık konusu taşınmazın bulunduğu alandaki sosyal ve teknik alt yapı alanlarının dengesinin bozulduğu, dava konusu alanda planlanan üniversite alanına ... ilinde ihtiyaç bulunmadığı, 1/25.000 ölçekli 2023 ... ... Nazım İmar Planında dava konusu alanın 3/4 'ünün ağaçlandırılacak alan, 1/4'ünün orman ve sanayi alanı olarak planlandığı, yapılan değişiklikle dava konusu alanın yarısının üniversite alanı diğer yarısının ise konut alanı olarak planlandığı, yeterli bilimsel inceleme, gerekli araştırma ve analiz çalışmalarının yapılmadığı, kurum görüşlerinin alınmadığı ve plan raporunun askıya çıkarılmadığı ileri sürülmüştür.
 
@@ -108,6 +114,8 @@ olduğu sonucuna ulaşılmıştır.
 1\. 02/12/2021 tarihli ve 4882 sayılı Cumhurbaşkanlığı Kararı ile onaylanan ve 03/12/2021 tarihli, 31678 sayılı Resmi Gazetede yayımlanan 1/100.000 ölçekli çevre düzeni planı değişikliği, 1/25.000 ölçekli nazım imar planı değişikliği, 1/5000 ölçekli nazım imar planı değişikliği ve 1/1000 ölçekli uygulama imar planı değişikliğinin İPTALİNE …
 
 ## Danıştay 6. D. 2020/9272 E., 2024/3254 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1071570900)
 
 Adana ili, Yüreğir ilçesi, … Mahallesi, … ada, … sayılı parseli kapsayan alana ilişkin … tarih ve … sayılı büyükşehir belediye meclisi kararıyla onaylanan 1/5000 ölçekli nazım imar planı revizyonunun iptali istenilmiştir.
 
@@ -128,6 +136,8 @@ Bu durumda, mahkemece dava konusu plan revizyonu öncesinde bölgede onaylanan i
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2021/4279 E., 2024/1587 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1057507600)
 
 Sinop ili, Türkeli ilçesi, … Mahallesi, … Mevkii, … ada … parsel sayılı ve … ada … parsel sayılı imar planında yeşil alan olarak belirlenmiş taşınmazların imar planında özgülendiği amacının değiştirilmesi veya kamulaştırma bedelinin ödenmesi istemiyle yapılan başvurunun zımnen reddine ilişkin işlemin iptali istemiyle açılmıştır.
 
@@ -150,6 +160,8 @@ Bu çerçevede, 2577 sayılı İdari Yargılama Usulü Kanununun 10. maddesine g
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin …
 
 ## Danıştay 6. D. 2019/18030 E., 2024/814 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1050410500)
 
 Mersin İli, Silifke İlçesi, ... Mahallesi, ... parsel sayılı taşınmazı kapsayan alanda 1/5000 ölçekli revizyon nazım imar planının, plan açıklama raporunun ve 1/1000 ölçekli revizyon uygulama imar planının kabulüne ilişkin ... Belediye Meclisinin … tarih ve … sayılı kararının iptali istenilmiştir.
 
@@ -181,6 +193,8 @@ Bu itibarla, dava konusu işlemin 1/1000 ölçekli revizyon uygulama imar planı
 Davanın yukarıda özetlenen gerekçeyle 1/5000 ölçekli nazım imar planı ve açıklama raporu ile 1/1000 ölçekli uygulama imar planının 7 metrelik yaya yolları kullanımına ilişkin kısmı yönünden reddi, 1/1000 ölçekli uygulama imar planının kaldırılan park alanı kullanımı yönünden iptali yolundaki Mahkeme kararına yönelik olarak yapılan istinaf başvurularının reddi yolundaki temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:… K:… sayılı kararının 1/5000 ölçekli imar planı ve açıklama raporu ile 1/1000 ölçekli uygulama imar planının 7 metrelik yaya yollarına ilişkin kısmının ONANMASINA …
 
 ## Danıştay 6. D. 2023/7461 E., 2024/623 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1052572000)
 
 Kocaeli ili, Dilovası ilçesi, …Mahallesi, …ada, …parsel, …ada, …, …ve …parsel, …ada, …parsel, …ada, …parsel, …ada, …ve …parsel, …ada, …parsel, …ada, …parsel, …pafta, …parsel ile …parsel sayılı taşınmazları kapsayan alanda Dilovası Belediye Meclisi'nin …
 

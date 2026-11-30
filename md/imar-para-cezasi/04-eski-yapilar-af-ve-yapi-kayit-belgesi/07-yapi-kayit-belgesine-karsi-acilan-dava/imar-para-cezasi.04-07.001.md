@@ -79,6 +79,8 @@ Savaşları Gelibolu Tarihi Alan Başkanlığı Kurulması Hakkında Kanunun 2. 
 
 ## Danıştay 4. D. 2025/2391 E., 2025/5165 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190934300)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; dava dosyasındaki bilgi ve belgeler ile bilirkişi raporundaki tespitler birlikte değerlendirildiğinde; toplulaştırma öncesi davacılara ait olan parsel ile toplulaştırma sonrası verilen parselin fiili ve hukuki durumunun gözetildiği, davacılara eski parseldeki hisselerine karşılık yerinden müstakil tahsis yapıldığı, davacılara ait ... parsel üzerinde şantiye yapılarının bulunduğu, davacılara ait bu şantiye ve trafo yapısının bir kısmının komşu müdahillere ait ... nolu parsel içerisinde bırakıldığı görülmekte ise de, ... parsel üzerindeki yapıya ait yapı kayıt belgesinin 29/08/2019 tarihinde alındığı, dava konusu toplulaştırma ilanına ise 22/07/2016 tarihinde çıkıldığı, toplulaştırma ilanına çıkıldığı tarihte henüz inşa edilmemiş olan bir yapının toplulaştırma işlemiyle başkası adına tescil edilmesi hususunun dava konusu toplulaştırma işlemini kusurlandırmayacağı açık olup Batman ili, Merkez, ...
@@ -98,6 +100,8 @@ Temyize konu ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin ... tarih ve
 
 ## Danıştay 13. D. 2024/525 E., 2025/1458 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1164762400)
+
 Murisi ... tarafından uyuşmazlığa konu taşınmaz üzerinde konut, kömürlük, bahçe ve müştemilat olmak üzere inşa edilen sair yapılar hakkında yapılan başvuru üzerine 27/10/2018 tarihli yapı kayıt belgesi düzenlendiği, murisi tarafından kullanılan 1.125,00 m2'lik alan için ecrimisil ödendiği, taşınmaz üzerindeki zilyetliğin uzun süredir meşru bir kullanıma ve hak sahipliğine dayandığı, hiçbir şekilde haksız şagil sıfatı bulunmadığı, zilyetlikten doğan haklardan yararlanıldığı, yükümlülüklerin de eksiksiz olarak yerine getirildiği, 3096 sayılı İmar Kanunu’nun Geçici 16. maddesinin yedinci fıkrası uyarınca 30/12/2012 tarihli dilekçe ile taşınmazın kendisine satışı için talepte bulunduğu, talebine cevap verilmemesi nedeniyle oluşan zımni ret işleminin iptali istemiyle...
 İdare Mahkemesinin ... sayılı esasına kayden dava açıldığı, yapılan araştırmada taşınmazın özelleştirme portföyüne dahil edildiğinin tespit edildiği, söz konusu işlemin meşru satın alma hakkı ile taşınmaz üzerindeki zilyetliğini açıkça ihlal ettiği, satış talebi tam ve gereği gibi yerine getirilmeden taşınmazın özelleştirme portföyüne alınmasının, kanundan doğan satın alma hakkını kullanılamaz hale getirdiği ileri sürülmektedir.
 
@@ -106,6 +110,8 @@ Murisi ... tarafından uyuşmazlığa konu taşınmaz üzerinde konut, kömürl�
 Ardından...tarih ve ... sayılı Çevre, Şehircilik ve İklim Değişikliği İl Müdürlüğü Olur'u ile, uyuşmazlığa konu taşınmaz özelleştirme kapsam ve programına alındığından, 3194 sayılı İmar Kanunu'nun Geçici 16. maddesi ve Yapı Kayıt Belgesi Verilmesine İlişkin Usul ve Esaslara uyarınca yapının, üçüncü kişilere ait özel mülkiyete konu taşınmazlar üzerinde olduğu tespit edilerek söz konusu yapı kayıt belgesinin iptal edildiği, ancak taşınmazın henüz Özelleştirme İdaresi Başkanlığı mülkiyetine geçmediği ve halen Maliye Hazinesi mülkiyetinde olduğu anlaşılarak ... tarih ve ... sayılı İl Müdürlüğü Olur'u ile yapı kayıt belgesinin tekrar aktifleştirildiği ve taşınmaz özelleştirme kapsam ve programına alındığından yapı kayıt belgesine istinaden herhangi bir işlem tesis edilmediği anlaşılmıştır.
 
 ## Danıştay İdare Dava Daireleri Kurulu 2025/207 E., 2025/1087 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1172047300)
 
 Davacı tarafından, savunma verilmemiştir.
 
@@ -138,6 +144,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Danıştay Altıncı 
 
 ## Danıştay İdare Dava Daireleri Kurulu 2024/572 E., 2025/59 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159248500)
+
 …
 
 ... İdare Mahkemesi'nin ... tarih ve E:..., K:... sayılı kararıyla …
@@ -153,9 +161,13 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin İdare Mahkemesi kara
 
 ## Danıştay 6. D. 2024/7033 E., 2024/8110 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195481700)
+
 Dava dilekçesinde açıkça belirtilmediğinden iptali istenilen Yapı Kayıt Belgesi Verilmesine İlişkin Usul ve Esaslar Hakkında Tebliğin hangi maddelerinin iptalinin talep edildiğinin sebepleri ile net olarak ortaya konulması ve iptali istenilen maddelerin davacı ile arasındaki menfaat ilişkisinin açıklığa kavuşturulması suretiyle dava dilekçesinin yeniden düzenlenmesi gerekmektedir.
 
 ## Danıştay 13. D. 2024/1808 E., 2024/4837 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1110572100)
 
 …
 
@@ -173,6 +185,8 @@ KARŞI TARAFIN SAVUNMASI : Davacı tarafından, dava konusu satıştan usulünce
 
 ## Danıştay İdare Dava Daireleri Kurulu 2024/398 E., 2024/1042 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1069914200)
+
 Bu durumda, imar planlarına karşı açılacak olan davaların, bu planlardan doğrudan meşru ve güncel menfaati ihlal edilen parsel malikleri tarafından açılabileceği, parselde zilyet veya parsel üzerindeki taşınmazlara ilişkin yapı kayıt belgesi bulunan kişilerin dava açma haklarının bulunmadığı, dava tarihi itibarıyla dava konusu taşınmazlarda mülkiyet ilişkisi bulunmayan davacının planlara karşı dava açmakta meşru ve güncel menfaatinin bulunmadığı gerekçesiyle davanın ehliyet yönünden reddine karar verilmiştir.
 
 …
@@ -180,6 +194,8 @@ Bu durumda, imar planlarına karşı açılacak olan davaların, bu planlardan d
 Davanın ehliyet yönünden reddine ilişkin Danıştay Altıncı Dairesinin temyize konu 02/11/2023 tarih E:2023/4206, K:2023/7867 sayılı kararının BOZULMASINA …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2023/1865 E., 2024/385 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108899500)
 
 Uyuşmazlıkta; davacı tarafından, yapı kayıt belgelerinin iptali istemiyle dava dışı üçüncü kişiler tarafından açılan davalarda, idari yargı mercilerince verilen iptal veya yürütmenin durdurulması kararlarının kesinleşmediği; bu bağlamda, yapı kayıt belgelerinin sistemden tamamen silinmesine neden olacak biçimde iptal edilmesine yönelik tesis edilen Muğla Valiliği Çevre ve Şehircilik İl Müdürlüğünün ... tarih ve E... sayılı işlemi ile anılan işlemin dayanağı niteliğindeki... tarih ve E... sayılı Çevre ve Şehircilik Bakanlığı Altyapı ve Kentsel Dönüşüm Hizmetleri Genel Müdürlüğü işleminde hukuka uyarlık bulunmadığı ileri sürülmekte ise de; dava konusu Bakanlık işleminde, yapı kayıt belgelerinin iptali istemiyle açılan davalarda, dava konusu işlemin (yapı kayıt belgesinin) "yürütülmesinin durdurulması" veya "iptali" yönünde karar verilmesi durumunda, söz konusu kararlara karşı itiraz/temyiz haklarının kullanılması ile birlikte yargı kararı uyarınca işlem yapılması adına "davaya konu edilen yapı kayıt belgesinin" sistem üzerinden iptal edilmesi gerektiğinin belirtildiği, bu bağlamda, yürütmenin durdurulması kararına karşı yapılan itirazın kabul edilerek yürütmenin durdurulması
 isteminin reddine karar verilmesi ya da istinaf/temyiz aşamalarında dava konusu işlemin iptali yolunda verilen idari yargı kararının bozulması gibi durumlarda, değişen duruma göre, yapı kayıt belgesinin tekrar aktif hale getirilmesine yönelik bir işlem tesis edilmesinin önünde bir engel bulunmadığı; ayrıca, idari yargı kararı uyarınca yapı kayıt belgesinin sistem üzerinden iptal edilebilmesi için, bu konuda (yürütmenin durdurulması veya dava konusu işlemin iptali yolunda) verilen idari yargı kararının kesinleşmesine gerek olmadığı, aksine idari yargı kararlarının icaplarının yerine getirilmesi için gecikmeksizin işlem tesis etmek zorunda olan idarenin, yargı kararın icaplarını, söz konusu kararın tebliğinden itibaren otuz günü aşmayacak bir zaman diliminde yerine getirmekle yükümlü kılındığı; dolayısıyla 3194 sayılı İmar Kanunu'nun geçici 16. maddesi kapsamında alınan yapı kayıt belgelerinin iptali istemiyle açılan davalarda, dava konusu işlemin (yapı kayıt belgesinin) "yürütülmesinin durdurulması" veya "iptali" yönünde karar verilmesi durumunda; söz konusu kararlara karşı itiraz/temyiz haklarının kullanılması ile birlikte yargı kararı uyarınca işlem yapılması adına "davaya konu
@@ -192,6 +208,8 @@ edilen yapı kayıt belgesinin" sistem üzerinden iptal edilmesi gerektiğini, 8
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Danıştay Altıncı Dairesinin temyize konu 02/03/2023 tarih ve E:2020/4990, K:2023/2160 sayılı kararının ONANMASINA …
 
 ## Danıştay 6. D. 2022/1741 E., 2023/7304 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1026721900)
 
 Planlama alanının bitişiğinde yer alan davacının maliki olduğu …Mahallesi, … parsel sayılı taşınmazların dava konusu plan değişikliklerine dahil edilerek bütüncül şekilde planlama yapılması gerekirken, plan onama sınırı dışında bırakılmalarının imar mevzuatına, şehircilik ilkelerine ve planlama esaslarına aykırı olduğu, ayrıca dava konusu plan değişikliklerine konu edilen …Mahallesi, … parsel sayılı taşınmaz üzerinde uzun yıllardır davacı tarafından kullanılan konut, ahır ve müştemilatların bulunduğu, bu yapılar için hazineye ecrimisil ödendiği ve yapı kayıt belgesi alındığı, davacının satın alma hakkının bulunduğu yapı kayıt belgeli bu alana dava konusu plan değişiklikleriyle yeşil alan kullanımı getirilmek suretiyle mülkiyet hakkının ihlal edildiği, davanın reddine karar verilmesi gerektiği ileri sürülmektedir.
 

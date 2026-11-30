@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2022/2446 E., 2023/8464 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044711200)
+
 Dava konusu imar planı değişikliklerine yaptıkları itirazların tam olarak karşılanmadığı, imar planı değişiklikleri ile planlanan ''sağlık tesis alanı'' ve ''rekreasyon alanının'' kaldırılan alanlara eşdeğer nitelikte olmadığı, önceki planlarda yer alan park alanlarının küçültüldüğü ve bu alanlarının bir kısmının kültürel tesis alanı, sağlık tesis alanı ve teknik altyapı alanı olarak planlandığı, tüm bu işlemlerin Mekansal Planlar Yapım Yönetmeliği'nin 26. maddesine aykırı olduğu, plan değişikliği ile önerilen gelişme alanlarının getireceği nüfus ve taşıt yoğunluğunun göz önünde bulundurularak ulaşım kademelenmesi yapılması ve hazırlanan her ölçekteki imar planı veya değişikliklerinin ulaşım master planının öngördüğü ulaşım sistemine entegre olacak şekilde düzenlenmesi gerektiği, dava konusu imar planı değişiklikleriyle önceki planda planlama alanının güneyinde bulunan belediye hizmet alanı (sosyal tesis alanı) ile lise alanı ve rekreasyon alanı ile lise alanı arasında planlanan 7 metre enkesitli yolların kaldırıldığı, alan içerisinde kuzey - güney istikametindeki 15 metre enkesitli yolun genişliğinin ise 12 metreye düşürüldüğü, bu yolun alanda önerilen gelişme konut alanlarının
 getireceği nüfus yoğunluğunu karşılayabilecek kapasitede olmadığı, dava konusu imar planı değişikliklerinin plan ana kararlarını, sürekliliğini, bütünlüğünü, sosyal ve teknik altyapı dengesini, altyapı ve ulaşım sistemini bozacak nitelikte, kamu yararı gözetilmeden, teknik ve nesnel gerekçelere dayandırılmadan, sadece mülkiyet durumu gözetilerek, alanda nüfus ve yapı yoğunluğunu artıracak şekilde yapıldığı ve şehircilik ilkelerine, planlama esaslarına, kamu yararına ve mevzuat hükümlerine uygun olmadığından iptaline karar verilmesi istenilmektedir.
 
@@ -35,6 +37,8 @@ Bilirkişi raporunda; ''Çevre Düzeni Planının tarımsal alan olarak koruduğ
 Çevre Düzeni Planının ana stratejisini, koruma-kullanma dengesini, tarım alanlarının korunması ve geliştirilmesi ilkesini, doğal yapının korunması için arazi bütünlüğünün sağlanması yönündeki ilkeleri zedelemektedir.'' tespitlerine yer verilmiştir.
 
 ## Danıştay 6. D. 2023/7621 E., 2023/8459 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043568400)
 
 Kahramanmaraş ili Elbistan ilçesi, … Mahallesi, … parsel sayılı taşınmazın bulunduğu alanda Kahramanmaraş Büyükşehir Belediye Meclisinin … tarihli, … ve … sayılı kararları ile kabul edilen 1/5000 ölçekli revizyon nazım imar planı ve 1/1000 ölçekli ilave-revizyon uygulama imar planı ve anılan planlara yapılan itirazın reddine ilişkin Kahramanmaraş Büyükşehir Belediye Meclisinin … tarihli, … sayılı kararının iptali istenilmiştir.
 
@@ -59,6 +63,8 @@ Bu durumda, Bölge İdare Mahkemesi İdari Dava Dairesince, 1/5000 ölçekli naz
 
 ## Danıştay 6. D. 2021/4809 E., 2023/8015 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044808800)
+
 Dava konusu imar planı kararlarının planların kademeli birlikteliği ilkesine uygun olmadığı, dava konusu planlarla getirilen emsal değerlerinin bölge açısından hedeflenen yapılaşma özelliklerine aykırı olduğu, planların, kıyı şeridinde yer alan bölgede yüksek yoğunluklu yapılaşmanın önünü açtığı, dava konusu 1/100.000 ölçekli çevre düzeni planı değişikliğinin kentin diğer plan kararları ile çelişen, koruma-kullanma dengesini sağlamayan bir plan olduğu ve Mekansal Planlar Yapım Yönetmeliğinin "Genel Planlama Esasları" hükümlerine aykırı olduğu, planların yapımı sırasında ilgili kurumlardan görüş alınmadığı, planların, Mekansal Planlar Yapım Yönetmeliğinin gösterim teknikleri hükümlerine ve Kıyı Kanunu hükümlerine aykırı olduğu, plan değişiklikleri ile ana yaya aksı niteliğindeki yolun işlevinin yok edildiği, yaya ulaşımı ve kamusal alan sürekliliğinin ve erişebilirliğinin kesintiye uğratıldığı, dava konusu 1/1000 ölçekli uygulama imar planı değişikliği ile kamu kullanımına ayrılan alanların azaltıldığı ileri sürülmüştür.
 
 …
@@ -71,6 +77,8 @@ Dolayısıyla dava konusu 1/5000 ölçekli nazım imar planının ve 1/1000 öl�
 2\. 1/5000 ölçekli nazım imar planının plan hükümlerinin 6. maddesinde ve 1/1000 ölçekli uygulama imar planı değişikliğinin plan hükümlerinin 4. maddesinde yer alan "Turizm (otel) alanlarında; aynı parsel bütününde kalan günübirlik turizm tesisleri parsel içinde yapılacak turizm tesislerinin tamamlayıcısı olabilir. İnşaat emsali imar parseli üzerinden hesaplanır. Ancak günübirlik gösterilen alanda yapılacak tesislerin toplam inşaat alanı günübirlik alanın %20'sini geçemez." kuralının ve 1/1000 ölçekli uygulama imar planı değişikliğinin, günübirlik tesis alanı ile otel alanı arasında yaya yolu geçirilmemesine ilişkin kısmının İPTALİNE …
 
 ## Danıştay 6. D. 2021/621 E., 2023/7945 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1028045300)
 
 Kocaeli ili, Gebze ilçesi, … Mahallesi, … ada, … parsel sayılı taşınmazı kapsayan alanda Gebze Belediye Meclisi’nin … tarih ve … sayılı kararı ile kabul edilerek Kocaeli Büyükşehir Belediye Meclisi’nin … tarih ve … sayılı kararı ile onaylanan 1/1000 ölçekli revizyon uygulama imar planının iptali istenilmiştir.
 
@@ -97,6 +105,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2021/9186 E., 2023/7707 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1022858000)
+
 Bingöl ili, Merkez, … mevkii, … parsel sayılı taşınmazı kapsayan alanda Bingöl Belediye Meclisinin … tarih ve … sayılı kararı ile kabul edilen 1/5000 ölçekli revizyon nazım imar planı ile bu plana yapılan itirazlar üzerine Bingöl Belediye Meclisinin … tarih ve … sayılı kararı ile yeniden onaylanan 1/5000 ölçekli nazım imar planı ve Bingöl Belediye Meclisinin … tarih ve … sayılı kararı ile kabul edilen 1/1000 ölçekli uygulama imar plan değişikliği ile Bingöl Belediye Encümeninin … tarih ve … sayılı kararı ile kabul edilen parselasyon işleminin iptali istenilmiştir.
 
 …
@@ -118,6 +128,8 @@ Bu durumda, uyuşmazlığa konu taşınmazın bulunduğu bölgede Bingöl Beledi
 Dava konusu işlemin yukarıda özetlenen gerekçeyle kısmen iptaline kısmen davanın incelenmeksizin reddine ilişkin Mahkeme kararının iptaline ilişkin kısmına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…
 
 ## Danıştay 6. D. 2019/16542 E., 2023/6752 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008746800)
 
 Ankara ili, Çankaya ilçesi, …Mahallesi … ada, .. parsel sayılı taşınmazın bulunduğu alanda 1/5000 nazım imar planı değişikliğinin kabul edilmesine ilişkin Ankara Büyükşehir Belediye Meclisinin … tarih ve … sayılı kararının iptali istenilmiştir.
 
@@ -149,6 +161,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2022/9416 E., 2023/6721 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1011770200)
+
 Uyuşmazlık konusu taşınmazın Antalya-Burdur-Isparta Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planında tercihli kullanım alanı olarak planlandığı getirilen kullanım kararının üst ölçekli plan kararlarına aykırı olduğu, taşınmazın zeytinlik alan ve tarım alanı özelliklerini göstermediği, zeytinlik alanı olarak belirlenmesinin kamu yararına, planlama esaslarına ve şehircilik ilkelerine aykırı olduğu ileri sürülmüştür.
 
 …
@@ -163,5 +177,7 @@ Planların kademeli birlikteliği ilkesi çerçevesinde her alt ölçekli planla
 Alt ölçekli planları denetleyen, yönlendiren ve esneklik çerçevesini çizen üst ölçekli planlar, kentin ana gelişme kararlarını ve arazi parçalarının genel kullanış biçimlerini ilke düzeyinde veren belgelerdir. Üst ölçekli plan niteliğinde olan çevre düzeni planında da bölgesel nitelikte genel arazi kullanım kararları getirilmekte ve getirilen bu kararlar çevre kirliliğinin oluşmadan önce önlenebilmesi ve sağlıklı bir çevrenin oluşturulmasına yönelik hedef, ilke, strateji ve politikaları sağlayacak nitelikte olmaktadır. Bu yönüyle söz konusu çevre düzeni planı, bu plana dayanılarak yapılacak ve arazi kullanımlarının fonksiyonel dağılımı ile genel yoğunluğunun belirlendiği nazım imar planı ve nazım imar planları esaslarına göre çizilen ve parsel bazında fiziki kullanım durumunun belirlendiği uygulama imar planı ile öngörülen arazi kullanım kararlarından farklılık arz etmektedir. Bu itibarla, alt ölçekli plan kararlarına esas olacak yapılaşma şartlarını ortaya koyan genel arazi kullanım kararlarının üretildiği çevre düzeni planının nazım ve uygulama imar planları gibi değerlendirilmesi mümkün değildir.
 
 ## Danıştay 6. D. 2023/2920 E., 2023/6053 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1004219000)
 
 Bu durumda, 13/01/2023 tarih ve 6700 sayılı Cumhurbaşkanlığı Kararı ile onaylanan 1/5000 ölçekli nazım imar planı ve 1/1000 ölçekli uygulama imar planı değişikliğinin dayanağı olduğu ileri sürülerek iptali ve yürütmesinin durdurulması istenen dayanak işlemlerin hangi işlemler olduğu, tarih ve sayısı ile değişiklikler bakımından üst ölçekli planın tarih ve sayısı ve bu planın hangi hükümlerinin iptali ve yürütmesinin durdurulması istenildiği açıkça belirtilmek suretiyle, 2577 sayılı Kanunun 3. maddesine uygun olarak yeniden dava açılması gerekmektedir.

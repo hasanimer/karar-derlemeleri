@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2022/9036 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/875905000)
+
 Davacı vekili, daha önce müvekkili ile ticari ilişkisi olan davalılardan ... Ltd. Şti.’nin talebi üzerine, 04/11/2014 tarihinde dava konusu çeki, herhangi bir mal veya hizmet alımı olmaksızın, ileride alınacak mallara avans niteliğinde düzenleyerek verdiğini, karşılığında da davalı firmanın çeklerini aldığını, davalı ...
 
 …
@@ -43,6 +45,8 @@ Yerel mahkeme kararının, davalı ... şirketi hakkındaki davanın da açıkla
 
 ## Yargıtay 11. HD 2022/4559 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/793341800)
+
 Davacılar vekili, davalının müvekkiline karşı İstanbul 36. İcra Müdürlüğü'nün 2012/25059 E. sayılı dosyasıyla kambiyo senetlerine özgü takip yoluyla icra takibi başlattığını, müvekkilinin bu senetten dolayı borçlu olmadığını, zira takip konusu senetlerin davalı şirkete hatır için verildiğini, bu hususun ticari defterlerle kanıtlanacağını, davalının müvekkiline verdiği herhangi bir paranın söz konusu olmadığını, 8.000,00 TL'yi geçen her türlü ödeme ve tahsilatların banka aracılığı ile yapılmasının zorunlu olduğunu, davalı şirket kayıtları incelendiğinde herhangi bir para çıkışının olmadığının görüleceğini belirterek anılan icra dosyası ve dayanak senetlerden davalıya borçlu olmadığının tespiti ve kötüniyet tazminatının davalıdan tahsiline karar verilmesini istemiştir.
 
 Davalı vekili, takip konusu alacağın her biri 200.000,00 USD bedelli bonodan kaynaklandığını, icra takibine geçildikten sonra takip borçlusu davacı şirketin yetkilisi ve diğer davacının kızı ...'nin dosya konusu borcu 31.12.2012 tarihine kadar geri ödeyeceklerini kabul ve taahhüt ettiklerini, icra dosyasında borcun kabul edilmesinden sonra böyle bir davanın dinlenemeyeceğini, davacı tarafından müvekkiline karşı Yalova 2. Asliye Hukuk Mahkemesi'nin 2014/647 E. sayılı dosyasında dava açıldığını ve anılan dosyada huzurdaki davaya dayanak icra dosyası olan İstanbul 36.
@@ -58,6 +62,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacılar vekilinin temyiz isteminin re
 …
 
 ## Yargıtay 11. HD 2021/5835 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/696238200)
 
 Davacı vekili, davalılardan Rsa Ltd. Şti. yetkilisi ...'ın davacı şirket yetkilisi ile aralarındaki samimiyete istinaden krediye ihtiyacı olduğunu, kredi alabilmek için bankanın kendisinden müşteri çeki talep ettiğini ve bu konuda kendisine yardımcı olmasını istediğini, davacı şirket yetkilisinin Çinli olup, Türkiyedeki ticaret hayatındaki tecrübesizliği nedeniyle davalı şirket yetkilisine bu çeki keşide ederek verdiğini, davalı şirketin bu çeki üçüncü kişi olan Durmazerler Ltd.
 
@@ -77,6 +83,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz isteminin reddi
 
 ## Yargıtay 11. HD 2021/3336 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/656492200)
+
 Davacı vekili, davacının, 26.09.2014 tarihinde, davalılardan Özrenk Boya .... Ltd. Şti.’ne ... ve ... nolu çekleri, Gaziantep Boya ...
 
 …
@@ -91,6 +99,8 @@ Davalı Gaziantep Boya Kimya Teks. San. ve Tic.
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2021/2912 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/667021100)
 
 Davacılar vekili, davalı bankanın davacıların murisi ... aleyhine kambiyo senetlerine dayalı icra takibi başlattığını, davacıların bu takipten murisin vefatından sonra kendilerine gönderilen muhtıra ile haberdar olduklarını, takibe konu bonolar üzerindeki murise atfen atılan imzaların murisin eli ürünü olmadığını ileri sürerek, davacıların takip nedeniyle davalıya borçlu olmadıklarının tespitini ve kötüniyet tazminatının davalıdan tahsilini talep ve dava etmiştir.
 
@@ -109,6 +119,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacılar vekilinin temyiz isteminin re
 
 ## Yargıtay 11. HD 2020/4474 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/625537800)
+
 İlk derece mahkemesince yapılan yargılama ve benimsenen bilirkişi raporuna göre, şüphelinin ... hakkında çeklere sahte imza atarak piyasaya sürmek suretiyle resmi belgede sahtecilik ve nitelikli dolandırıcılık suçundan dava açıldığı, mahkemece çeklerin keşidecisinin sanığın kayınvalidesi olması, keşidecinin hastalığı nedeniyle başından beri damadı olan sanığa bu konuda yetki verdiğinin anlaşılması, müştekinin bizzat beyanında kendi önünde sanığın kayınvalidesi adına çeki imzaladığını belirtmesi nedeniyle sahtecilik ve dolandırıcılık suçlarının oluşması için hilenin yeterli boyutta olmadığı ve eylemin hukuki nitelik arzettiği gerekçesiyle sanığın beraatine karar verildiği, asıl davada davacı şirketin incelenen ticari defterlerine göre faturaların ticari deftere kaydedildiği ve asıl davada davalı şirketten 104.035,32 TL alacağının bulunduğu, asıl davada davalı şirket ticari defterlerinde ise davacı şirkete ait bir kayıt bulunmadığı, dava konusu çeklerdeki keşideci ... imzasının ... tarafından ...’a vekaleten atıldığı, asıl davacı şirketin asıl davalı şirkete 108.000 TL bedelli 4 adet çek verildiği, bu çeklere istinaden 4.000 TL yapılan ödeme sonucu bakiye 104.000 TL alacağın kaldığı,
 asıl davalıların çeklerin hatır çeki olarak verildiğini ispatlayamadığı gerekçesiyle asıl davanın kabulüne, 104.000 TL alacağın dava tarihinden itibaren işleyecek avans faiziyle davalılardan müteselsilen tahsiline, birleşen davanın reddine karar verilmiş, hüküm asıl dava davalılar-birleşen dava davacılar vekili tarafından istinaf edilmiştir.
 
@@ -120,6 +132,8 @@ SONUÇ: (1) nolu bentte açıklanan nedenlerle asıl dava yönünden, davalılar
 
 ## Yargıtay 19. HD 2019/4278 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/558199500)
+
 Davalı vekili, davacıların keşideci ve lehtar olarak dava konusu çekin, boş hatır çeki olduğuna yönelik iddialarını yazılı delille ispatlamaları gerektiğini, icra takibinden önce dava açmayan davacıların icra takibi açılmasından sonra birlikte hareket ederek kötüniyetli olarak bu davayı açtıklarını savunarak davanın reddini istemiştir.
 
 İlk derece mahkemesince yapılan yargılama neticesinde, çekin kural olarak mevcut bir borcun tediyesi amacıyla verildiğinin kabulü gerektiği, çekin hatır ya da teminat için verildiği yolundaki iddianın yazılı delille kanıtlanması gerektiği, ispat yükünün davacıda olduğunu ancak davacının bu iddiasını herhangi bir yazılı delille ispat edemediği, davacının yemin deliline de dayanmadığı, ticari defter üzerinde bilirkişi incelemesi yapmanın sonuca etkili olmayacağı gerekçesiyle davanın reddine karar verilmiş, hüküm davacılar vekili tarafından istinaf edilmiştir.
@@ -129,6 +143,8 @@ Bölge Adliye mahkemesince yapılan yargılama neticesinde; davacının deliller
 Davalı vekilinin 20/05/2019 tarihli ek karara yönelik yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan ... BAM 9. Hukuk Dairesi'nin 20/05/2019 Tarih, 2018/946 E. 2019/306 K. sayılı ek kararın ONANMASINA …
 
 ## Yargıtay 19. HD 2018/4926 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/462461000)
 
 Davacı vekili tarafından, davacı ile davalı ... ... Ürünleri Sanayi Ticaret Limited Şirketi arasındaki demir alım satımı ile ilgili olarak davalının demiri davacıya teslim edeceği davalının bunun karşılığı ... Bankasına ait çeki davalı şirkete verdiği, davalı şirketin sözkonusu çeki Şekerbank ...
 
@@ -142,6 +158,8 @@ Dosyadaki yazılara, kararın dayandığı gerekçelere göre, davacı vekilinin
 
 ## Yargıtay 19. HD 2017/3506 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/392855700)
+
 Davalı şirkete, TK.nun 35.maddesi gereğince tebligat yapılmış, şirket davaya cevap vermemiş, yargılama aşamalarında da katılmamıştır.
 
 Mahkemece, toplanan deliller ve tüm dosya kapsamından, taraflar arasındaki uyuşmazlığın, dava konusu çekin hatır çeki olup olmadığı, başka bir ifade ile teminat amacıyla verilip verilmediği noktasında toplandığı, çek bir ödeme vasıtası olup, kural olarak mevcut bir borcun tediyesi amacıyla verildiğinin kabulü gerektiği dava konusu çekin hatır çeki ya da teminat amacıyla verilen bir çek olduğu yolundaki iddianın davacı tarafça yazılı delille kanıtlanması gerektiği, çek teslim tutanağında hatır çeki olarak yazılmasının tek başına karine teşkil etmeyeceği, davacının bu davayı açmakta hukuki yararının bulunmadığı gerekçesiyle davanın reddine karar verilmiş, hüküm süresi içinde davacı vekilince temyiz edilmiştir.
@@ -152,6 +170,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 12. HD 2016/3465 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/162338000)
+
 Alacaklı tarafından bonoya dayalı olarak kambiyo senetlerine mahsus haciz yolu ile icra takibine başlandığı, borçlunun icra mahkemesine başvurusunda, takibe konu bononun hatır senedi olarak verildiğini ileri sürerek borca itiraz ettiği, mahkemece, senette keşide yeri olmadığından, kambiyo vasfı bulunmadığı gerekçesiyle takibin iptaline karar verildiği görülmektedir.
 
 …
@@ -160,6 +180,8 @@ SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yu
 
 ## Yargıtay 12. HD 2015/28859 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/405428400)
+
 İmzaya itiraz dışında kalan diğer bütün itirazlar borca itiraz olarak değerlendirilir. Bu bağlamda, borçlunun borcu olmadığına ilişkin itirazı, takip konusu senedin karşılıksız olduğu (veya kaldığı), hatır senedi olduğu, teminat senedi olduğu, anlaşmaya aykırı doldurulduğu, kambiyo senedinde tahrifat yapıldığı, borçlunun senedin düzenlendiği tarihte temyiz kudretine sahip olmadığı, mirası reddetmiş olduğu veya mirasın hükmen reddedilmiş olduğu gibi sebeplere dayanan itirazlar borca itiraz niteliğindedir.” (Prof. Dr. Baki KURU; İcra ve İflas Hukuku El Kitabı, s.197, Kasım 2004-İstanbul)Borçlu tarafından imzaya itiraz edilmiş ise de, adı geçenin vekilinin 22/04/2015 tarihli duruşmada ayrıca senedin miktar kısmında tahrifat yapıldığı itirazında da bulunduğu görülmektedir.
 
 İİK'nun 170/b maddesi göndermesi ile kambiyo senetlerine mahsus haciz yolu ile takiplerde de uygulanması gereken aynı Kanun'un 63. maddesi hükmü uyarınca, borçlu senet metninden anlaşılan itiraz sebeplerini yargılama sırasında ileri sürebilir. Tahrifat yapıldığı iddiası da senet metninden anlaşılan sebepler kapsamında olup, yargılama sırasında ileri sürülmesi mümkündür.Bu itibarla tahrifat iddiasının mahkemece incelenmesi gerekir. Tahrifat itirazının incelenmesi ise HMK.nun 266. maddesi gereğince çözümü özel ve teknik bir bilgi gerektirdiğinden, hakim tarafından bilirkişi incelemesi yaptırılarak sonuca ulaşılması gerekir, inceleme yaptırılmaksızın tahrifatın olduğu ya da olmadığı sonucuna varılamaz.O halde mahkemece, HMK.nun 266. maddesi uyarınca borçlunun tahrifat iddiası yönünden bilirkişi incelemesi yaptırılarak oluşacak sonuca göre karar verilmesi gerekirken yazılı şekilde eksik inceleme ve yanılgılı değerlendirme ile hüküm tesisi isabetsizdir.
@@ -167,6 +189,8 @@ SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yu
 SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 19. HD 2015/15671 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/139261500)
 
 Davalı vekili, davanın reddini istemiştir.
 
@@ -182,6 +206,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin sair 
 
 ## Yargıtay 19. HD 2015/15286 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/193181400)
+
 Davalı ..., davaya cevap vermemiştir.
 
 Mahkemece yapılan yargılama sonucunda toplanan delillere göre davacı yanca takibe dayanak çekin hatır çeki olduğu yönündeki iddiasının usulüne uygun delillerle ispat edilemediği gibi bu iddianın davalı bankaya karşı da ileri sürülemeyeceği, buna karşın takibe dayanak çeklerden sadece 15.04.2009 keşide tarihli ... Şubesine ait 32.750,00 TL bedelli çek yönünden sebepsiz zenginleşme zamanaşımı süresinin dolduğu ve TTK 644 maddesi gereğince talepte bulunamayacağı gerekçesiyle dava konusu ...
@@ -195,10 +221,14 @@ Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, deli
 
 ## Yargıtay 12. HD 2015/10106 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/397832100)
+
 Sair temyiz itirazları yerinde değil ise de;Alacaklı tarafından bonoya dayalı olarak başlatılan kambiyo senetlerine mahsus haciz yoluyla takibe karşı borçlunun, dayanak senedin hatır senedi olarak verildiğini belirterek icra mahkemesine başvurduğu, mahkemece itirazın reddine dair verilen kararın Dairemizce, takibe konu senette iki vade bulunduğundan İİK'nun 170/a maddesi gereğince takibin iptaline karar verilmesi gerektiği gerekçesi ile bozulduğu, sonrasında mahkemenin, bozma doğrultusunda itiraz eden borçlu yönünden takibin iptaline ve alacaklı aleyhine tazminata karar verildiği anlaşılmaktadır.İİK'nun 170/a-2. maddesine göre, icra mahkemesinin süresinde yapılan şikayet ve itiraz dolayısıyla, usulüne uygun olarak kendisine intikal eden işlerde takibin dayanağı olan kambiyo senedinin bu vasfı haiz olmadığı veya alacaklının kambiyo hukuku mucibince takip hakkına sahip bulunmadığı hususlarını re'sen nazara alarak bu fasıla göre yapılan takibi iptal edebilir. Bu nedenle, mahkemece, öncelikle takibe konu senedin kambiyo vasfının bulunup bulunmadığının değerlendirilmesi zorunludur.
 Bu bağlamda, somut olayda, takip dayanağı senette iki vade bulunduğundan ve başvuru dilekçesindeki beyanlar İİK'nun 170/a-son kapsamında olmadığından takibin iptaline karar verilmesinde yasaya uymayan bir yön yoktur. Ancak, İİK'nun 170/a maddesinde tazminata ilişkin bir düzenleme yer almadığından alacaklı aleyhine tazminata hükmedilmesi isabetsiz olup, kararın bu nedenle bozulması gerekir ise de, anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması yoluna gidilmiştir.SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile ... İcra Mahkemesi'nin 14/10/2014 tarih ve 2014/130 E.-164 K. sayılı kararının hüküm bölümünün tazminata ilişkin ikinci bendinin karar metninden çıkarılarak düzeltilmesine ve mahkeme kararının düzeltilmiş şekli ile İİK'nun 366. ve HUMK’nun 438.
 
 ## Yargıtay 11. HD 2014/17355 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/353493500)
 
 Davalı vekili, davanın zamanaşımına uğradığını, çekin hatır çeki olarak verildiğini, davacının iftira suçundan mahkum olduğunu belirterek davanın reddini istemiştir.
 
@@ -211,6 +241,8 @@ Ancak, davacının dava konusu çeki hatır çeki olarak verdiği kabul edildiğ
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı vekilinin sair temyiz itirazlarının reddine; (2) numaralı bentte açıklanan nedenlerle, davalı vekilinin temyiz itirazının kabulü ile hüküm fıkrasının b bendinde yer alan ''05/02/2009 tarihinden'' ibaresinin hüküm fıkrasından çıkarılarak yerine ''dava tarihinden'' ibaresinin eklenmesine, kararın davalı yararına DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 19. HD 2014/9837 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107220800)
 
 Davacılar vekili, dava dilekçelerinde belirtilen 24 adet bononun davalılardan B. A.Ş. tarafından dava dışı T. İ.
 
@@ -230,6 +262,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 20. HD 2014/7366 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/387185200)
+
 Taraflar arasında görülen dava sırasında davacı vekili tarafından 24.04.2014 havale tarihli dilekçe ile özetle "...Hâkimin, 22.12.2011 tarihli duruşmada dava konusu senedin hatır senedi olarak verildiği ve anlaşmaya aykırı doldurulduğu gibi bedelsiz olduğunun ileri sürüldüğü iddiasının HMK 200 ve devamı maddeleri uyarınca yazılı delil ile ispat edilmesi gerektiği ve yazılı delil de sunulmadığından davacı vekilince iddiasını ispat için yazılı delil sunması veya davalı tarafa yemin teklif edip etmediğini açıklaması için iki haftalık kesin süre verdiğinden davanın reddedilebileceği hususunda gerekmediği halde görüşünü açıkladığı, daha sonra ise...Mahkemesinin 2012/1388 sayılı dosyasında çift vadeli senedin bono vasfında sayılamayacağından davanın reddi kararı üzerine hâkim tarafından tanık dinlenilmesine karar verildiği, hiçbir dilekçelerinin dikkate alınmadığı, 16.03.2014 tarihli oturumda ise takip konusu bononun teminat olarak verildiği, ortaklığın bozulması nedeniyle bedelsiz kaldığı, davalı tarafından doldurulmak suretiyle takibe konulduğu iddia edildiği, buna karşılık davalı tarafın söz konusu bononun ortaklığın tasfiyesi sonucu doğan alacakları için davacı tarafından
 verildiğinin savunulması karşısında ispat külfetinin davacı tarafta bulunduğu, ancak yazılı delile dayanmadığınan yemin deliline dayanılıp dayanılmadığının açıklaması şeklinde kurulan ara karar nedeniyle hâkimin tarafsızlığından şüphe duyulduğu, hâkim tarafından duruşma bitiminde dosyayı takip etmemiz yolunda nasihatta bulunulduğu ...” gerekçesiyle reddi hâkim yoluna başvurulmuştur.
 
@@ -239,9 +273,13 @@ Bu sebeple; hüküm fıkrasının 1. bendinin 2. paragrafında yer alan “HMK 4
 
 ## Yargıtay 12. HD 2014/3460 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/84870300)
+
 İnceleme konusu karar, bononun hatır senedi olduğu iddiasından kaynaklanan menfi tespit talebine ilişkin olup, yukarıda sözü edilen Yargıtay Büyük Genel Kurulu İş Bölümü kararına göre, belirgin biçimde Dairemizin inceleme alanı dışında kalmakta ve niteliği bakımından Yargıtay 19. Hukuk Dairesinin görevi içine girmektedir.
 
 ## Yargıtay 12. HD 2013/24758 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/52349200)
 
 Alacaklı tarafından çeke dayalı olarak kambiyo senetlerine mahsus haciz yolu ile icra takibine başlandığı, borçluya örnek 10 numaralı ödeme emri tebliği üzerine borçlunun çeklerin hatır çeki olarak verildiği iddiasıyla borca itiraz ederek takibin iptalini istediği, mahkemece iddiaların yazılı olarak ispatlanamadığı gerekçesi ile itirazın reddine karar verildiği anlaşılmıştır.
 

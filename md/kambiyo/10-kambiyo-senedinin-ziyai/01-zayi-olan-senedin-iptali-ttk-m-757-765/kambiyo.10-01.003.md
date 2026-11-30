@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2013/18769 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1040036600)
+
 Davalı vekili, dava konusu çeklerin müvekkili tarafından sahih ciro ile iyi niyetli olarak bir önceki ciranta ...’ndan 18.03.2009 ve 20.06.2009 tarihli 3 adet araç satış sözleşmesi nedeni ile alındığını, iyi niyetli davalının usule uygun olarak aldığı çekleri keşide tarihinde ilgili bankaya ibraz etmesiyle beraber, çeklerin hukuki ihtilaflı olduğunu öğrendiğini, bunu müteakiben davalının çekleri almış olduğu önceki ciranta ...'na iade ederek aralarındaki araç satış sözleşmesini feshettiğini, davalının yapmış olduğu işlem neticesinde dosyaya sunulan tutanağı imza altına alarak hukuki sorumluluğun tamamını eski cirantaya devrettiğini, TTK hükümleri gereğince borçtan mücerret olan kambiyo senetlerinde davalının iyi niyetinin korunması gerektiğini savunarak, davanın reddini istemiştir.
 
 Mahkemece, tüm dosya kapsamına, toplanan delillere ve düzenlenen bilirkişi raporuna göre, davaya konu ve davacı şirket rızası hilafına elinden çıkan çeklerin davacı şirket defter ve kayıtlarında yer aldığı, davacı şirkete ait ticari defterlerin usulüne uygun şekilde tutularak açılış ve kapanış tasdiklerinin yapılmış olduğu, bu haliyle sahibinin lehine yasal delil niteliğinde olup davaya ihbar edilen ...’ndan alındığı iddia edilen sözleşmelerin tarihlerinin 18.04.2009-28.05.2009 ve 20.06.2009 tarihleri olduğu, oysaki davaya konu çeklerin çalınma tarihi 12.08.2009 olduğu, bu durumun bir çelişki yarattığı gerekçesiyle, davanın kabulü ile, dava konusu çeklerden dolayı davacının davalıya borçlu olmadığının tespitine, ve çeklerin davacıya iadesine karar verilmiştir.
@@ -39,6 +41,8 @@ SONUÇ: Yukarda (1) nolu bentte açıklanan nedenlerle, davalı vekilinin temyiz
 
 ## Yargıtay 19. HD 2013/12850 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/533252400)
+
 Davacılar vekili, müvekkillerinden ... Besicilik Ltd Şti.'nin keşideci, diğer müvekkili ... Piliç A.Ş.'nin lehtar olduğu 19.08.2011 keşide tarihli 35.000 TL bedelli çekin kaybedildiğinin anlaşılması üzerine müvekkillerinden ...
 
 …
@@ -53,6 +57,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 17. HD 2013/10184 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/793493800)
+
 6102 sayılı Türk Ticaret Kanunu'nun 757. maddesinde “İradesi dışında poliçe elinden çıkan kişi, ödeme veya hamilin yerleşim yerindeki asliye ticaret mahkemesinden, muhatabın poliçeyi ödemekten menedilmesini isteyebilir.” hususları 818/s maddesinde ise” İptal hakkındaki 757 ila 763 üncü maddelerle 764 üncü maddenin birinci fıkrası; uygulanır” hususları düzenlenmiştir.
 
 …
@@ -61,6 +67,8 @@ Somut olayda uyuşmazlık konusu çekin ödeme yeri “Buldan” dır.Bu durumda
 
 ## Yargıtay 17. HD 2013/9069 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/615442600)
+
 Sulh Hukuk Mahkemesi, TTK nın 757 ve devamı maddelerinde düzenlenen kambiyo senetlerinin zayii nedeniyle iptaline ilişkin davaların ticari dava niteliğinde olması nedeniyle kıymetli evrakın zayi nedeniyle iptal davasında Asliye Hukuk Mahkemesinin görevli olduğu gerekçesiyle görevsizlik kararı vermiştir.
 
 …
@@ -68,6 +76,8 @@ Sulh Hukuk Mahkemesi, TTK nın 757 ve devamı maddelerinde düzenlenen kambiyo s
 Bu durumda, kıymetli evrakın zayii nedeniyle iptaline ve ödeme yasağı konulmasına ilişkin uyuşmazlık …
 
 ## Yargıtay 11. HD 2013/7541 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/508134100)
 
 Davacı vekili, Denizbank Kalecenter AVM .../... şubesine ait 30/09/2011 ödeme tarihli, ....000,00 TL bedelli çekin kaybolduğunu ileri sürerek, çekin iptaline karar verilmesini talep ve dava etmiştir.
 
@@ -87,9 +97,13 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 17. HD 2013/3991 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/550448000)
+
 01.07.2012 tarihinde yürürlüğe giren 6102 sayılı TTK.'nun 778/I-ı maddesi poliçenin iptale ilişkin 757 ilâ 763. madde hükümlerinin bono yönünden de uygulanacağı yönünde düzenleme sevk etmiş olup, 6102 sayılı TTK.'nun 757/I. maddesi ve 30.06.2012 tarihinde yayınlanarak yürürlüğe giren ve 6102 sayılı TTK.'nun 4 ve 5. maddelerinde değişiklik öngörün 6335 …
 
 ## Yargıtay 11. HD 2013/3334 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/487167800)
 
 Davacı vekili, dava dışı ...tarafından, dava dışı Hayat Et Ür. Ha. Gıda Mad.
 
@@ -107,9 +121,13 @@ SONUÇ: Yukarıda açıklanan nedenle, davacı vekilinin temyiz itirazının kab
 
 ## Yargıtay 17. HD 2013/2167 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/515302200)
+
 Dava tarihinden önce 01.07.2012 tarihinde yürürlüğe giren TTK'nun 818. Maddesi delaletiyle 757/1 maddesi uyarınca kıymetli evrakın (Çekin)zayii nedeniyle iptali isteminde görevli mahkemenin Asliye Ticaret Mahkemesi olduğu düzenlenmiştir. Her ne kadar 6100 sayılı HMK.nun 382.nci maddesinde, "çekişmesiz yargı işleri" düzenlenmiş, aynı maddenin 2.fıkrasının (e) bendinde, "Ticaret hukukundaki çekişmesiz yargı işleri" başlığı altında 6. madde olarak "kıymetli evrakın (Çekin) iptali"ne ilişkin taleplerin çekişmesiz yargı "işi" olduğu belirtilmiş ise de dava tarihinde yürürlükte olan TTK 757. maddesinin göreve ilişkin özel düzenlemesine göre uyuşmazlığın Asliye Ticaret Mahkemesi'nde çözümlenmesi gerekir.
 
 ## Yargıtay 11. HD 2012/14306 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1062596100)
 
 Mahkemece; toplanan deliller ve tüm dosya kapsamından, iptali istenen kıymetli evrakın verildiği muhatap bankanın bulunduğu yer mahkemesinin yetkili mahkeme olduğu gerekçesiyle, mahkemenin yetkisizliğine karar verilmiştir.
 
@@ -126,15 +144,21 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz isteminin kabu
 
 ## Yargıtay 17. HD 2012/12336 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/793561300)
+
 Zayii nedeni ile iptali talep edilen bono TTK.nun 688. Maddesinde düzenlenmiştir. TTK.nun 690. maddesi gereğince iptale yönelik olarak TTK.nun 669. ve 677 maddeleri kıyasen uygulanır. TTK.nun 669. maddesi ise poliçe elinden çıkan kimse ödeme yerindeki mahkemede dava açabilir.
 
 ## Yargıtay 17. HD 2012/11745 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/789007100)
 
 …
 
 .... Sulh Hukuk Mahkemesi ise 6100 sayılı HMK.nun 383. maddesinde çekişmesiz yargı işleri ile ilgili olarak aksine bir düzenleme bulunmadığı sürece Sulh Hukuk Mahkemelerinin görevli olacağının öngörüldüğünü ve ayrıca Türk Ticaret Kanunu'nun 669 ve devamı maddelerinde düzenlenen kambiyo senetlerinin zayi nedeniyle iptaline ilişkin davalarda Ticaret Mahkemelerinin görevli olduğu ve 1.7.2012 tarihinde yürürlüğe girecek olan 6102 Türk Ticaret Kanunu'nun 757/1 maddesinde bu tür işlerde Ticaret Mahkemelerinin görevli olduğu öngörüldüğünden bahisle göresizlik yönünde hüküm kurmuştur.
 
 ## Yargıtay 11. HD 2012/11717 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1061884800)
 
 Mahkemece, dosya üzerinden yapılan incelem sonucunda, boş çek yaprağının tedavüle konulmuş sayılamayacağı, tedavüle konulduğu takdirde talep sahibinin imzaya itiraz etmesinin söz konusu olabileceği gerekçesiyle tedbir talebinin reddine karar verilmiştir.
 
@@ -149,6 +173,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle davacı vekilinin temyiz isteminin kab
 
 ## Yargıtay 17. HD 2012/11615 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/797273400)
+
 Dava, zayii nedeni ile çek iptali ve ödeme yasağı konulması istemine ilişkindir.
 
 Diyarbakır 1. Sulh Hukuk Mahkemesince, TTK’nun 669. vd.maddelerinde düzenlenen kambiyo senetlerinin zayi nedeniyle iptaline ilişkin davalarda 6100 s. HMK’nun 383. maddesinde öngörülen aksine düzenleme bulunduğundan sulh hukuk mahkemelerinin değil ticaret mahkemeleri görevli olduğu gerekçesiyle görevsizlik verilmiştir.
@@ -156,6 +182,8 @@ Diyarbakır 1. Sulh Hukuk Mahkemesince, TTK’nun 669. vd.maddelerinde düzenlen
 Diyarbakır 2. Asliye Hukuk (Ticaret Mahkemesi Sıfatıyla) Mahkemesi Mahkemesi ise, davanın HMK'nun yürürlüğe girmesinden önce açıldığı, görevli mahkemenin iptali istenen çek bedeline göre belirlenmesi gerektiği, Dava konusu olayda ise iptali istenen çeklerin bedelinin bulunmadığı, bu nedenle dava tarihi itibarıyle Sulh Hukuk Mahkemesinin görev sınırı olan 7.780 TL'den az olduğu gerekçesiyle görevsizlik yönünde hüküm kurmuştur.
 
 ## Yargıtay 17. HD 2012/11614 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/798038000)
 
 Dava, kıymetli evrakın zayi nedeniyle iptali istemine ilişkindir.
 
@@ -165,9 +193,13 @@ Sivaslı Asliye Hukuk Mahkemesi (Ticaret Mahkemesi sıfatıyla) ise, 6100 Sayıl
 
 ## Yargıtay 17. HD 2012/11231 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/794992000)
+
 Mutki Sulh Hukuk Mahkemesi ise, TTK’nun 669 ve devamı maddelerinde düzenlenen kambiyo senetlerinin zayi nedeniyle iptaline ilişkin davalarda HMK’nun 383. maddesinde öngörülen aksine düzenleme bulunduğundan Sulh Hukuk Mahkemelerinin değil Ticaret Mahkemelerinin görevli olduğu gerekçesiyle görevsizlik görevsizlik kararı vermiştir.
 
 ## Yargıtay 11. HD 2012/10903 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1061756000)
 
 Mahkemece, iddia, toplanan deliller ve dosya kapsamına göre, TTK'nun 669 ve devamı maddeleri gereğince senedin iptalini sadece yetkili hamilin isteyebileceği, dava konusu senedin tahsil amacıyla bankaya verildiği, yetkili hamil olmayan davacı bankanın senedin iptalini isteme yetkisi bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -179,6 +211,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 17. HD 2012/6767 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/809074000)
+
 Antalya 2.Asliye Ticaret Mahkemesince, 6100 sayılı HMK'nun 382/2-e-6. maddesinde düzenlenen çekişmesiz yargı işlerinden biri olan ve ... şubesine ait olan çekin zayi nedeniyle çek iptali davasına bakmakla yetkili ve görevli mahkemenin HMK'nun 383. maddesi uyarınca Bursa Sulh Hukuk Mahkemesi olduğu bildirilerek görevsizlik kararı verilmiştir.
 
 …
@@ -186,6 +220,8 @@ Antalya 2.Asliye Ticaret Mahkemesince, 6100 sayılı HMK'nun 382/2-e-6. maddesin
 İstek, TTK.nun 669. maddesi uyarınca Antalya Altıparmak şubesine ait Altes Tour tarafından keşide edilen ... Bankasına ait çekin iptaline ilişkindir. Dava 6100 sayılı HMK yürürlüğe girmeden açılmış olup 6100 sayılı HMK'nun geçici 1. maddesinde “ Bu kanunun yargı yolu ve göreve ilişkin hükümleri …
 
 ## Yargıtay 19. HD 2012/6507 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/45503400)
 
 Davalı, davanın reddini istemiştir.
 
@@ -203,6 +239,8 @@ S o n u ç: Yukarıda açıklanan nedenlerle hükmün temyiz eden davacı yarar�
 
 ## Yargıtay 11. HD 2012/3817 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1049311800)
+
 Davacı vekili, taraflar arasında düzenlenen satış vaadi sözleşmesi gereği davalıya verilen 50.000 TL kapora karşılığında davalıdan 20.04.2008 tanzim, 20.03.2009 vade tarihli ve 50.000 TL bedelli bono alındığını, daire satışından vazgeçildiğini, ancak alınan bononun zayi edildiğini ileri sürerek senedin iptalini talep ve dava etmiştir.
 
 Davalı, kendisi tarafından davacıya verilen senedin iadesi halinde kapora olarak aldığı 50.000 TL'yi ödeyeceğini, ancak senedin tanzim tarihinin 12.05.2008 vade tarihinin ise 31.12.2008 olduğunu savunmuştur.
@@ -216,6 +254,8 @@ TTK'nun 688.maddesi yollaması ile bonolarda da uygulanması gereken aynı Yasa'
 SONUÇ: Yukarıda açıklanan nedenlerle davalının temyiz itirazlarının kabulü ile hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2011/2319 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1016470000)
 
 Davacı vekili, müvekkili şirketin hamili, Dinamik Radyo Televizyon A.Ş'nin keşidecisi ve Vakıfbank Güneşli Şubesi'nin muhatabı olduğu 10.08.2007 tarih, 98.320,24 USD tutarlı çekin tahsili için davalı bankaya tevdi edildiğini ancak davalının çeki kaybederek tahsil edemediğini, müvekkilinin çek bedelini geç tahsil etmesi nedeniyle faiz kaybı olduğu gibi sözleşmeyle yüklendiği edimi yerine getirememesi nedeniyle 15.033,20 TL iskonto iptal bedeli ödemek zorunda kaldığını ileri sürerek, 3.277 USD faiz kaybı ile davalının kusuru nedeniyle ödemek zorunda kaldığı 15.033,20 TL iskonta iptal bedelinin temerrüt faiziyle birlikte tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -237,6 +277,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarını
 
 ## Yargıtay 3. HD 2010/21077 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/978432600)
+
 Davacı vekili dava dilekçesinde, davalının borçlu olduğu 1.500 TL bedelli bononun kaybolduğunu ve mahkemece bononun iptaline karar verildiğini, iptal kararının bono yerine kaim olmak üzere faizi ile birlikte toplam 1.772 TL nın tahsili amacıyla başlatılan icra takibine vaki itirazın iptalini talep etmiştir.
 
 Davalı, usulüne uygun davetiye tebliğine rağmen duruşmalara gelmediği gibi cevap dilekçesi de vermemiştir.
@@ -255,6 +297,8 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 11. HD 2010/9603 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1030562000)
+
 Davacılar vekili, 10.000.000.000 TL bedelli ve 02.08.2004 tarihli çekin iptalinin istenildiğini, anılan çekin takibe konulduğunu, nama yazılı olan çekin çalınarak çek hamiline devredildiğini, müvekkilinin ciro imzasının sahte olduğunu ileri sürerek davalının elinde bulunan çekin istirdadına karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, müvekkilinin yerleşim yeri ve icra takibinin başlatıldığı yerin İzmir' de bulunduğunu, müvekkilinin iyiniyetli hamil olduğunu savunarak, davanın yetki ve esas yönünden reddini istemiş, % 40 oranında tazminatın tahsilini talep etmiştir.
@@ -271,6 +315,8 @@ SONUÇ: Yukarda (1) numaralı bentte açıklanan nedenlerle davacılar vekilinin
 
 ## Yargıtay 19. HD 2009/10421 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887543000)
+
 Davacı vekili müvekkilinin davalılardan alkollü içki satın aldığını ve teslim aldığı mal karşılığında üç adet çek keşide ederek verdiğini, içkilerin kaçak olması nedeniyle müvekkilinin göz altına alındığını ve içkilerin 20.000,-TL.lik kısmına 26.12.2005 tarihinde el konulduğunu ileri sürerek henüz ödenmemiş bulunan 236221 numaralı ve 31.12.2005 keşide tarihli çekin iptaline ve ödenmesinin durdurulmasına karar verilmesini talep ve dava etmiştir.
 
 …
@@ -284,6 +330,8 @@ Vakıaların sunulması taraflara, hukukî vasıflandırma ise hâkime aittir. T
 SONUÇ: Yukarıda 1 ve 2 sayılı bentlerde açıklanan nedenlerle, sonucu itibariyle yerinde bulunan hükmün, gerekçesi değiştirilerek ve düzeltilerek ONANMASINA …
 
 ## Yargıtay 19. HD 2009/4805 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887802900)
 
 Davalı davaya cevap vermemiştir.
 
@@ -299,6 +347,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle hükmün temyiz eden davacı yararına
 
 ## Yargıtay 13. HD 2008/11286 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/838150600)
+
 Davacı, 133 ada 5 nolu parseldeki taşınmazı 24.8.2004 tarihinde davalıya sattığını, karşılığında 1.10.2005 vade tarihli bono aldığını, davalının vade tarihinde 18.000 YTL. ödeme yaptığını, bakiye bedeli için yeni bir senet verdiğini ancak ödemediğini, yapılan takibe de haksız itiraz ettiğini ileri sürerek itirazın iptaline, %40 tazminatın tahsiline karar verilmesini istemiştir.
 
 Davalı, borcunun bulunmadığını savunarak, davanın reddini dilemiştir.
@@ -312,6 +362,8 @@ Davacı bakiye alacağı için davalıdan bono aldığını kabul ettiğine gör
 SONUÇ: Yukarıda açıklanan nedenlerle davacının karar düzeltme talebinin kabulü ile Dairemizin 12.2.2008 tarihli 2007/11242 esas 2008/1845 karar sayılı onama kararının kaldırılarak mahkeme kararının yukarıda açıklanan gerekçeyle davacı lehine BOZULMASINA …
 
 ## Yargıtay 11. HD 2002/6400 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16305600)
 
 Davacı vekili, müvekkilinin keşidecisi olduğu 24.3.1999 tanzim tarihli 5.8.1999 vadeli, 110.106,73 USD tutarındaki D... Bank Eminönü Şubesi tarafından aval verilen, muhatabı K.... Örme Sanayi A.Ş. olan T Bankası Eminönü Şubesi tarafından tasdikli poliçenin müvekkili şirket tarafından zayi edildiğini ileri sürerek poliçenin iptaline karar verilmesini talep ve dava etmiştir.
 

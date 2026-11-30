@@ -119,9 +119,13 @@ Temyize konu ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin ...tarih ve 
 
 ## Danıştay İdare Dava Daireleri Kurulu 2024/68 E., 2025/61 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196486200)
+
 Mevzuatta belirtilen şartları taşıdığı görülen dava konusu yapı tatil zaptında hukuka aykırılık bulunmadığı; yapı tatil tutanağında belirtilen ve 31/12/2017 tarihinden sonra inşa edilen 3. katın yapı kayıt belgesinin sağladığı haklardan faydalanamayacağı, dolayısıyla ruhsatsız yapının yıkılmasına yönelik tesis edilen işlemde aykırılık bulunmadığı, …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2024/572 E., 2025/59 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159248500)
 
 …
 
@@ -137,6 +141,8 @@ Kararda yer verilen mevzuat hükümlerinin değerlendirilmesinden; afet riskleri
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin İdare Mahkemesi kararına yönelik yapılan istinaf başvurusunun gerekçe eklenerek reddi yolundaki ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı temyize konu ısrar kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2018/5259 E., 2024/7589 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131019200)
 
 Yapı Kayıt Belgesi Verilmesine İlişkin Usul ve Esaslar" başlıklı Tebliğin 8. maddenin 2. fıkrasındaki, yatırılan bedelin geri alınmayacağı ibaresinin idari bir yaptırım olduğu ve tebliğ ile düzenlenmesinin mümkün olmadığı, 4. maddenin 1. fıkrasının 5. bendinde yer alan "...31.12.2017..." tarihinin eşitliğe aykırı olduğu, zira bu tarihten sonra yapımına başlanan, kanun ve tebliğe kadar yapılan yapılar için belge verilmemesinin eşitlik ilkesi ile bağdaşmayacağı, 5. maddenin 1. fıkrasının b bendinin 5 numaralı cümlesindeki "lüks binalardan" ibaresinden kastedilenin ne olduğunun anlaşılamadığı, hastaneler ile lüks binaların bir tutulmasının da sosyal devlet anlayışı ile bağdaşmadığı, 5. maddenin 2. fıkrasının a bendinde belirsizliklerin bulunduğu, yapı ruhsatı bulunduğu halde yapı kullanma izni belgesi bulunmayan yapılardan bahsedilmediği, bedele eşit olarak katılım zorunluluğunun adaletsizlik olduğu, zira her bağımsız bölümün ekonomik değerinin farklı olduğu, 6. maddenin 2. fıkrasında yer alan “geçici olarak” ibaresinin mevzuata aykırı olduğu, verilen yapı kayıt belgesinin sağladığı imkanların daimi olması gerektiği, 6. maddenin 3. fıkrasının eşitlik ilkesine aykırı olduğu, yakın
 zamanda yapısı yıkılan veya ceza ödeyen vatandaşlar açısından adaletsizlik oluştuğu, yine 3194 sayılı Kanunun 42. maddesi uyarınca para cezalarının denetim şirketine veya yapı sahibine uygulandığı halde, Tebliğ ile getirilen düzenlemelerde yapı denetim şirketlerinin durumunun düzenlenmediği, 6. maddenin 8. fıkrasının mevzuata aykırı olduğu, zira yapı kullanma izin belgesi alınmadan işyeri açma ve çalışma ruhsatı düzenlenemeyeceği, 7. maddesinin 1 numaralı bendinde taksitlendirme imkanı tanınırken 4 numaralı bendinde tanınmamasının eşitliğe aykırı olduğu, 9. maddenin 1. fıkrasının son cümlesinde sorumluluğun maliklere bırakılmasının hukuka aykırı olduğu, zira doğacak zarardan idarelerin sorumlu olması gerektiği, 10. maddenin 2. fıkrasında yer alan “yanlış beyanda” ibaresinin Türk Ceza Kanununa aykırı olduğu ileri sürülmüştür.
@@ -155,6 +161,8 @@ Yapı kayıt belgesinin ilgilinin beyanı üzerine düzenlendiği göz önünde 
 
 ## Danıştay 13. D. 2024/1402 E., 2024/4916 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187235200)
+
 …
 
 ... İdare Mahkemesince verilen... tarih ve E:... K:...sayılı kararda; davacı tarafından inşa edilen 3 adet yapının bulunduğu uyuşmazlığa konu ... ada, ... parsel sayılı taşınmazın 2008 yılında yapılan kadastro çalışması sonucunda orman sayılan yerlerden olduğunun tespit edildiği, davacı hakkında orman alanlarının işgali, ormandan faydalanma ve orman içine yerleşilmesi suçundan açılan ceza davasında ... Asliye Ceza Mahkemesinin... tarih ve E:... K:... sayılı kararı ile 2 yıl 6 ay hapis cezası ile cezalandırılmasına, anılan yerde bulunan taşınmazların 6831 sayılı Kanun'un 93. maddesi ile 5237 sayılı Kanun'un 54. maddesi uyarınca müsaderesine karar verildiği, anılan karara karşı yapılan istinaf başvurusu neticesinde ...
@@ -168,6 +176,8 @@ Davanın yukarıda özetlenen gerekçeyle reddi yolundaki ... İdare Mahkemesini
 
 ## Danıştay 6. D. 2023/4206 E., 2023/7867 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1034916300)
+
 Davacı tarafından; davaya konu mülkiyeti hazineye ait Bursa ili, Karacabey ilçesi, …
 Mahallesi, … parsel sayılı taşınmaz üzerinde 1962 yılında yapılan yapıların ve ahırının bulunduğunu, bu yapılar için 3194 sayılı İmar Kanununun geçici 16. maddesi uyarınca düzenlenen … tarihli,… belge numaralı ve … tarihli, … belge numaralı yapı kayıt belgelerini aldığı, bu kayıt belgelerinin anılan maddenin dokuzuncu fıkrası uyarınca Bursa Valiliği Çevre, Şehircilik ve İklim Değişikliği İl Müdürlüğünün (… tarih ve … sayılı yazısı ile bildirilen) … tarih ve E-… sayılı işlemi ile iptal edildiği, bu işlemin iptali ile bu işleme dayanak gösterilen ve ekli listede yer alan taşınmazların ve üzerilerinde bulunan yapıların (varlıkların) özelleştirme kapsam ve programına alınmasına yönelik olarak tesis edilen, 10/07/2021 tarih ve 31537 sayılı Resmi Gazete'de yayımlanan 09/07/2021 tarihli, 4264 sayılı Cumhurbaşkanı Kararının ilgili kısmının iptali istemiyle dava açıldığını, dava konusu taşınmazların bulunduğu alana ilişkin dava konusu 1/5000 ölçekli nazım imar planı ile 1/1000 ölçekli uygulama imar planı değişikliği yapıldığı, bu plan değişikliklerinde dava konusu planlama alanının orman alanı, Karacabey-Karadağ Ovakorusu Yaban Hayatı Geliştirme Sahası ve Kocaçay Deltası Sulak Alanı
 kapsamında kaldığı, dava konusu imar planı değişiklikleri ile getirilen fonksiyonların Orman Kanununa, Yaban Hayatı Koruma ve Geliştirme Sahaları ile ilgili Yönetmelik hükümlerine, Sulak Alanların Korunması Hakkındaki Yönetmelik hükümlerine aykırı olduğu ileri sürülerek iptaline karar verilmesi istenilmektedir.
@@ -178,6 +188,8 @@ Bu durumda, 3194 sayılı İmar Kanunun geçici 16.maddesiyle mevzuatımıza gir
 Bu durumda, imar planlarına karşı açılacak olan davaların, bu planlardan doğrudan meşru ve güncel menfaati ihlal edilen parsel malikleri tarafından açılabileceği, parselde zilyet veya parsel üzerindeki taşınmazlara ilişkin yapı kayıt belgesi bulunan kişilerin dava açma haklarının bulunmadığı anlaşıldığından dava tarihi itibarıyla dava konusu taşınmazlarda yukarıda belirtilen şekilde mülkiyet ilişkisi bulunmayan davacının planlara karşı dava açmakta meşru ve güncel menfaati bulunmadığından, davanın ehliyet yönünden reddi gerektiği sonucuna varılmıştır.
 
 ## Danıştay 6. D. 2020/1853 E., 2022/10048 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/918448600)
 
 İstanbul İli, Tuzla İlçesi, … Mahallesi, … pafta, … parsel sayılı taşınmazda ruhsatsız yapılar yapıldığından bahisle, 3194 sayılı İmar Kanununun 42. maddesi uyarınca 156.941,18-TL para cezası verilmesine ilişkin … tarih ve … sayılı Tuzla Belediye Encümeni kararının iptali istemiyle açılan davanın reddi yolundaki ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararına karşı yapılan istinaf başvurusunun reddine dair … Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen … tarih ve E:…, K:… sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
 

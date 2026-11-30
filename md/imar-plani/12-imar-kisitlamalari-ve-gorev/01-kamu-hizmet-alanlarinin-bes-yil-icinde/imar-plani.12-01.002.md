@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2020/4746 E., 2021/13178 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/723497700)
+
 İzmir İli, Buca İlçesi, …Mahallesi, … ada, … parsel sayılı taşınmazın imar planında umumi hizmetlere ve resmi kurumlara ayrılmak suretiyle mülkiyet hakkının özüne dokunacak şekilde tasarrufunun hukuken kısıtlandığı ileri sürülerek taşınmazın kamulaştırılması istemiyle yapılan başvurunun reddine ilişkin işlemin iptali istenilmiştir.
 
 …
@@ -43,6 +45,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin temyize konu … İda
 
 ## Danıştay 6. D. 2017/1831 E., 2021/6756 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/678260700)
+
 Danıştay Altıncı Dairesince verilen 09/11/2016 tarihli, E:2016/4294, K:2016/7120 sayılı kararın, 2577 sayılı İdari Yargılama Usulü Kanununun 54. maddesi uyarınca karşılıklı olarak düzeltilmesi istenilmektedir.
 
 …
@@ -56,6 +60,8 @@ işletilecek yasal faiziyle birlikte davalı idareden alınarak bilirkişi rapor
 … İdare Mahkemesince verilen … tarihli, E:…, K:… sayılı karar ve dayandığı gerekçe hukuk ve usule uygun olup, bozulmasını gerektirecek bir sebep bulunmadığından, temyiz isteminin reddi ile anılan kararın temyiz edilen kısmının ONANMASINA …
 
 ## Danıştay 6. D. 2016/11961 E., 2020/13828 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/643498900)
 
 …
 
@@ -81,6 +87,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin temyize konu ... İda
 
 ## Danıştay 6. D. 2016/4002 E., 2016/6990 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/856487100)
+
 …
 
 ... İdare Mahkemesince verilen … tarihli, E:…, K:… sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
@@ -94,6 +102,8 @@ Yukarıda yer verilen düzenlemeye göre; uygulama imar planlarında umumi hizme
 Açıklanan nedenlerle, ... İdare Mahkemesince verilen … tarihli, E:… K:… sayılı kararın BOZULMASINA …
 
 ## Danıştay 6. D. 2012/1904 E., 2013/6299 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/75116200)
 
 …
 
@@ -125,6 +135,8 @@ Beş yıllık imar programları sınırları içinde kalan alanlardaki kamu hizm
 SONUÇ : Davanın çözümünde ADLİ YARGININ görevli olduğuna, bu nedenle Yargıtay Cumhuriyet Başsavcısı’nın BAŞVURUSUNUN KABULÜ ile davalı Aliağa Belediye Başkanlığı vekilinin GÖREV İTİRAZININ REDDİNE ilişkin İzmir 2.İdare Mahkemesi’nin 13.11.2013 gün ve 2013/102 Esas sayılı KARARININ KALDIRILMASINA …
 
 ## Yargıtay HGK 2014/290 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/84194100)
 
 Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
 
@@ -160,6 +172,8 @@ Davacılar vekilinin temyiz itirazlarının kabulü ile temyiz olunan Bölge Adl
 
 ## Yargıtay 5. HD 2025/12226 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1176706600)
+
 Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla dava konusu taşınmazın imar planında " ilköğretim okul alanı " olarak tahsis edildiği, ancak taşınmaza fiilen el atılmadığı, 3194 sayılı İmar Kanunu'nun 10 uncu maddesi amir hükmü uyarınca, 1/1000 ölçekli Uygulama İmar Planının kesinleştiği tarihten itibaren 5 yıl içinde tahsis edilme amacına uygun olarak kamulaştırılmaması halinde, malikin mülkiyet hakkının süresi belirsiz şekilde kısıtlanacağından taşınmaz bedelinin ödenmesi gerektiği, buna göre davaya konu taşınmaza hukuken el atılmış olmakla, davalı idareye husumet yöneltilerek işin esasına girilip emsal karşılaştırması yapılması suretiyle değer biçilmesinde bir isabetsizlik bulunmadığı, İlk Derece Mahkemesi kararının usul ve kanuna uygun olduğu gerekçesiyle davalı idare vekili istinaf başvurusunun esastan reddine karar verilmiştir.
 
 …
@@ -167,6 +181,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla dav
 Davalı idare vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 5. HD 2025/11409 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1176183900)
 
 Davacı vekili dava dilekçesinde özetle; ... ili, ..., Mahallesi ... ada ... parsel sayılı davacının hissedarı olduğu taşınmaza davalı idare tarafından imar planında "kapalı otopark alanı " olarak ayrılmak suretiyle kamulaştırma yapılmadan hukuken el atıldığını, davacının mülkiyet hakkının kısıtlandığını ileri sürerek taşınmazın bedelinin davalı idareden tahsilini talep etmiştir.
 
@@ -185,6 +201,8 @@ Taraf vekillerinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usu
 
 ## Yargıtay 5. HD 2025/9364 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1172419300)
+
 Davacılar vekili dava dilekçesinde özetle; ... ili, ..., ... Mahallesi 4446 ada 2 parsel, 4524 ada 1 parsel, 4591 ada 1 parsel, 4430 ada 1 parsel ve ... ili, ..., ... Mahallesi 3485 ada 1 parsel, 3356 ada 6 parsel, 4262 ada 1 parsel, 3484 ada 3 parsel sayılı taşınmazlarda davacının hissedar olduğunu, taşınmazların uygulama imar planında sağlık tesisi, spor alanı ve eğitim alanında kaldığını, bir kısım taşınmazlara yol yapılmak suretiyle fiilen el atıldığını, fiilen el atılan kısmı dışında kalan fiilen kullanımı mümkün olmayan ve imar planı gereği de davalı idarelerin sorumluluğunda bulunan kısımlardan da yararlanmanın mümkün olmadığını, bu nedenle taşınmazın bu kısımlarının da proje bütünlüğü ilkesi de dikkate alınarak bedelinin davalı idarelerden tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -202,6 +220,8 @@ parselasyon yapılmayan taşınmaza kamu hizmeti için ihtiyaç duyduğunu doğr
 Davalı ... ve davalı ... vekillerinin temyiz itirazlarının kısmen kabulü ile temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 5. HD 2024/4206 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1053358200)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kabulüne karar verilmiştir.
 
@@ -224,6 +244,8 @@ Davalı idare vekilinin temyiz itirazları yerinde olduğundan Mahkeme kararın�
 
 ## Yargıtay 5. HD 2024/4146 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1053282000)
+
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
 …
@@ -245,6 +267,8 @@ Bir kısım davacı vekilinin temyiz itirazlarının kabulü ile Mahkeme kararı
 
 ## Yargıtay 5. HD 2013/13509 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/265788400)
+
 Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
 
 Mahkemece, davanın kabulüne karar verilmiş; hüküm, davalı idare vekilince temyiz edilmiştir.
@@ -257,6 +281,8 @@ Hükmün böylece DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 5. HD 2013/10063 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/287029900)
+
 Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
 
 Mahkemece, ... hakkındaki davanın husumet nedeniyle reddine, ... aleyhine açılan davanın kabulüne karar verilmiş; hüküm, davalı ... vekilince temyiz edilmiştir.
@@ -268,6 +294,8 @@ Mahkemece, ... hakkındaki davanın husumet nedeniyle reddine, ... aleyhine aç�
 Açıklanan nedenlerle, davalı ... vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün ONANMASINA …
 
 ## Yargıtay 5. HD 2013/9875 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/284088700)
 
 Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
 
@@ -283,6 +311,8 @@ Davacı ile davalılardan ... vekillerinin temyiz itirazları yerinde olduğunda
 
 ## Yargıtay 5. HD 2013/8927 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/283745900)
+
 Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
 
 Mahkemece, asıl ve birleştirilen davaların husumet nedeniyle reddine karar verilmiş; hüküm, davacılar vekilince temyiz edilmiştir.
@@ -297,6 +327,8 @@ Davacılar vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan
 
 ## Yargıtay 5. HD 2013/8813 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/283917500)
+
 Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
 
 Mahkemece, davanın kabulüne karar verilmiş, hüküm davalı idare vekilince temyiz edilmiştir.
@@ -310,6 +342,8 @@ Mahkemece, davanın kabulüne karar verilmiş, hüküm davalı idare vekilince t
 Hükmün böylece DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 5. HD 2013/6355 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/266183000)
 
 Dava, kamulaştırmasız el atılan taşınmazlar bedelinin tahsili istemine ilişkindir.
 

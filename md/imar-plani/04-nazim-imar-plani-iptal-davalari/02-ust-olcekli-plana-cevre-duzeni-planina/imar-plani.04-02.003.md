@@ -36,6 +36,8 @@ göre yine kanuni süresi içinde dava açılması gerektiği, davacıların zar
 
 ## Danıştay 6. D. 2019/12045 E., 2025/3758 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191416700)
+
 Çevre, Şehircilik ve İklim Değişikliği Bakanlığı tarafından 10/10/2018 tarihinde onaylanan İzmir-Manisa Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planının aşağıda ayrıntısı yazılı nedenlerle iptali istenilmektedir.
 
 …
@@ -53,6 +55,8 @@ Bu sınırlar değiştirilmez ve yeni yerleşim alanı teşkil edilemez” kural
 Dava konusu planın diğer kısımlarına yönelik DAVANIN REDDİNE …
 
 ## Danıştay 6. D. 2021/5718 E., 2025/3732 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191444900)
 
 Dava konusu taşınmazın 6831 sayılı Kanunun 2/B maddesi kapsamında olduğu ve tapunun beyanlar hanesinde 3402 sayılı Kanunun Ek-4. maddesi uyarınca adlarına kullanıcı şerhi verildiği, yasal süre içinde doğrudan satın alma başvurusunda bulunulduğu, dikili tarım arazisinin turizm amaçlı kullanımına ayrılamayacağı, tarım dışı amaçla kullanılmasının yasal olarak mümkün olmadığı, tarım alanı olarak kullanılmasında yarar görülmesi nedeniyle 2/B maddesi kapsamında orman sınırları dışına çıkarılarak hazine adına tescil edildiği, mevcut durumda taşınmazın narenciye bahçesi olarak kullanıldığı, planlar ile emsal 0,40 belirlenerek alanın yapılaşmaya açıldığı, taşınmazın çevresinin tüm kıyı boyunca turizm tesisleri ile kaplı olduğu, uyuşmazlık konusu alanın bölgenin tek yeşil alanı olduğundan korunması gerektiği, tarım alanı olarak korunmasının ülke turizmine anılan özeliliği nedeniyle daha fazla katkı sunacağı, planla getirilen fonksiyonların mevzuata ve hukuka aykırı olduğu ileri sürülerek iptali istenilmektedir.
 
@@ -74,6 +78,8 @@ Antalya ili, Kemer ilçesi, ... Mahallesi, ... parsel sayılı taşınmazı kaps
 
 ## Danıştay 6. D. 2021/9387 E., 2025/3484 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188081800)
+
 Hatay ili, Antakya ilçesi, ... Mahallesi, ... ada, ... ve ... parsel sayılı taşınmazların bulunduğu alanda mülga Odabaşı Belediye Meclisinin ... tarihli, ... sayılı kararıyla onaylanan 1/1000 ölçekli uygulama imar planının iptali istenilmiştir.
 
 …
@@ -93,6 +99,8 @@ Bu durumda; davacıların taşınmazlarının cephe aldığı yola ilişkin olar
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi...İdari Dava Dairesinin... tarih ve E:...
 
 ## Danıştay 6. D. 2022/9380 E., 2025/3382 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183706800)
 
 Erzurum İli, Yakutiye İlçesi, ... Mahallesi, ... ada, ... parsel sayılı -Kombina Kentsel Dönüşüm ve Gelişim Alanı içerisinde yer alan- taşınmaza ait rekreasyon alanı kullanım kararının konut alanına dönüştürülmesi yönündeki 1/1000 ölçekli uygulama imar planı değişikliğinin onaylanmasına ilişkin Erzurum Büyükşehir Belediye Meclisinin ... tarihli, ... sayılı kararının iptali istenilmiştir.
 
@@ -118,6 +126,8 @@ Dosyanın incelenmesinden, uyuşmazlık konusu taşınmazın Kombina Kentsel Dö
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:...
 
 ## Danıştay 6. D. 2023/1143 E., 2025/2808 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185821900)
 
 Ankara ili, Gölbaşı ilçesi, ... ve ... Mahallelerini kapsayan alanda Yaylabağ Toplu Konut Alanı ilanına yönelik 1/5000 ölçekli nazım imar plan değişikliğinin tadilen onaylanmasına dair Ankara Büyükşehir Belediye Meclisinin... tarihli ve ... sayılı kararının iptali istemiyle açılmıştır.
 
@@ -146,6 +156,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize 
 
 ## Danıştay 6. D. 2024/2831 E., 2025/2657 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163789300)
+
 Trabzon ili, Yomra ilçesi, ... Mahallesi, ... ada, ... sayılı parseli kapsayan alana yönelik olarak Yomra Belediye Meclisi’nin ... tarihli, ... sayılı kararı ile uygun görülerek Trabzon Büyükşehir Belediye Meclisi’nin ... tarihli, ... sayılı kararı ile onaylanan 1/1000 ölçekli ilave + revizyon uygulama imar planı doğrultusunda düzenlenen ... tarih ve ... sayılı imar durumu belgesi ile anılan 1/1000 ölçekli uygulama imar planına yapılan itirazın reddine ilişkin Trabzon Büyükşehir Belediye Meclisinin ... tarihli, ... sayılı kararının iptali istenilmiştir.
 
 …
@@ -168,6 +180,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2021/9621 E., 2025/2572 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163925800)
+
 Özelleştirme Yüksek Kurulunun ... tarih ve ... sayılı kararının süresinin dolduğu, 20.08.2020 tarihli 2836 sayılı Cumhurbaşkanlığı kararı ile onaylanan çevre düzeni ve imar planlarına askı süresi içinde yapılan itirazların yasal süresi içerisinde değerledirilmediği, 245 gün sonra değerlendirilerek itirazların kısmen kabul kısmen reddedillerek alınan 22.04.2021 tarihli, 3905 sayılı Cumhurbaşkanı kararının Mekansal Planlar Yapım Yönetmeliğinin 33. maddesinin 5. fıkrasına aykırı olduğu, dava konusu parsellerin doğal ve arkeolojik sit alanında olmasına rağmen özelleştirme kapsamına alındığı, mera vasfında olan taşınmazların yapılaşmaya açılamayacağı, uyuşmazlık konusu imar planı değişikliklerinde nüfus projeksiyonlarının bulunmadığı, ilavesi olan imar planlarındaki yol şemasına aykırı yol kullanımı getirildiği, plan yapım yeterliği ve karnesi bulunmayan ... Müteahhitlik Anonim Şirketi tarafından hazırlandığı bu nedenlerle iptali gerektiği ileri sürülmektedir.
 
 …
@@ -189,6 +203,8 @@ yapılmasının beklendiği, …
 Dava konusu işlemin İPTALİNE …
 
 ## Danıştay 6. D. 2023/5569 E., 2025/2379 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161463100)
 
 Edirne ili, Keşan ilçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmazın hisseli maliki olan davacı tarafından, taşınmaz üzerinde bulunan yurt ve iş yeri ruhsatlı yapının yurt olan kısmının ofis-büro olarak kullanılabilmesi için proje tadilat ruhsatı verilmesi talebiyle yapılan başvurunun reddine dair Keşan Belediye Başkanlığı İmar ve Şehircilik Müdürlüğünün ... tarih ve ... sayılı işlemi ile anılan işlemin dayanağı Keşan Belediye Meclisinin ... tarih ve ... sayılı kararıyla onaylanan 1/1000 ölçekli Keşan Merkez 1. Etap İlave ve Revizyon Uygulama İmar Planının taşınmaza ilişkin kısmının iptali istenilmiştir.
 

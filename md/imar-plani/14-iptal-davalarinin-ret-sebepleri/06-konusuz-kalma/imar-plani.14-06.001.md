@@ -185,6 +185,8 @@ Dava hakkında karar verilmesine yer olmadığına ilişkin Mahkeme kararına y�
 
 ## Danıştay 6. D. 2022/5194 E., 2025/5477 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205347400)
+
 Bu itibarla, dava konusu 1/1000 ölçekli ... Mahallesi Revizyon Uygulama İmar Planı yönünden davanın reddi, Harmandalı 1/5000 ölçekli Nazım İmar Planı yönünden konusu kalmayan dava hakkında karar verilmesine yer olmadığı, Çiğli Belediye Başkanlığı İmar ve Şehircilik Müdürlüğünün ... günlü, ... sayılı işleminin iptali yolunda ... İdare Mahkemesi kararının davanın reddine dair kısmı yönünden davacının istinaf başvurusunun kabulü, idare mahkemesi kararının anılan kısmının kaldırılmasına, dava konusu 1/1000 ölçekli uygulama imar planının dava konusu taşınmaza ilişkin kısmının iptaline; davalı Çiğli Belediye Başkanlığının, ... tarihli, ... sayılı işlemi yönünden verilen iptal kararına karşı yaptığı istinaf başvurusunun gerekçeli reddine, davalı İzmir Büyükşehir Belediye Başkanlığının istinaf başvurusunun reddine ilişkin temyize konu Bölge İdare Mahkemesi kararında isabet bulunmamaktadır.
 
 …
@@ -192,6 +194,8 @@ Bu itibarla, dava konusu 1/1000 ölçekli ... Mahallesi Revizyon Uygulama İmar 
 Dava konusu 1/1000 ölçekli ... Mahallesi Revizyon İmar Planı yönünden davanın reddine …
 
 ## Danıştay 6. D. 2022/1935 E., 2025/5373 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202362900)
 
 …
 
@@ -211,6 +215,8 @@ Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile an�
 
 ## Danıştay 6. D. 2025/1434 E., 2025/5215 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201912400)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; dava dosyasında bulunan bilgi ve belgeler ile ... İdare Mahkemesini E:... sayılı dosyasında yaptırılan keşif ve bilirkişi incelemesi neticesinde düzenlenen raporun birlikte incelenmesinden, dava konusu planların, …
@@ -224,6 +230,8 @@ Dava konusu imar planlarında uyuşmazlık konusu ... parsel sayılı taşınmaz
 Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile anılan kararın kaldırılarak yukarıda özetlenen gerekçeyle davanın kısmen reddi, kısmen de hüküm tesisine mahal olmadığı yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2023/4272 E., 2025/5156 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205703200)
 
 …
 
@@ -245,6 +253,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 …
 
 ## Danıştay 6. D. 2024/295 E., 2025/4990 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190994300)
 
 …
 

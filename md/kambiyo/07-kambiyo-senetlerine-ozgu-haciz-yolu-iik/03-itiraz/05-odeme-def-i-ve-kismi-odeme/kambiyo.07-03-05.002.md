@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2024/1957 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1051089500)
+
 Davacı vekili dava dilekçesinde; dava dışı Ekolteks Giyim San. ve Dış. Tic. Ltd.
 
 …
@@ -44,6 +46,8 @@ Davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 11. HD 2024/1507 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1020316900)
+
 Davacılar vekili dava dilekçesinde; davalının müvekkilleri aleyhine faturaya dayalı genel haciz yoluyla takip yaptığını, takip dayanağı fatura içeriğindeki malların davacılara teslim edilmediğini, irsaliyelerdeki imzaların davacı ...’a ait olmadığını, borçların şahsiliği ilkesi gereğince de davacı ...’ın takip dayanağı fatura bedelinden sorumlu tutulamayacağını, davalıdan alınan ürünlerin bedelinin ödendiğini, davalıya yapılan toplam 74.427,00 TL ödemeye dair dekontun bulunduğunu ileri sürerek müvekkillerinin davaya konu icra takibi nedeniyle davalıya borçlu olmadıklarının tespitine ve kötüniyet tazminatının davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -64,6 +68,8 @@ Ayrıca 17.09.2011 tarihli ve 91 nolu tahsilat makbuzunda tanımlanan çekin asl
 Davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 9. HD 2024/230 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998217600)
 
 Mahkemece Yargıtay Hukuk Genel Kurulu kararı üzerine yeniden yapılan yargılama sonucunda, davanın kısmen kabulüne karar verilmiştir.
 

@@ -39,6 +39,8 @@ Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul
 
 ## Yargıtay 5. HD 2025/12302 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177932700)
+
 Davacı vekili dava dilekçesinde özetle; dava konusu Antalya ili, ..., Mahallesi 4239 ada 1 parsel sayılı taşınmazın davalı idare tarafından kamulaştırma yapılmadığı hâlde, imar planında spor alanı olarak ayrıldığını, bu nedenle mülkiyet hakkının kısıtlandığını, taşınmaza hukuken el atıldığını ileri sürerek taşınmazın bedelinin davalı idareden tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -56,6 +58,8 @@ Kamu düzeni uyarınca Bölge Adliye Mahkemesi kararının hüküm fıkrasının
 
 ## Yargıtay 5. HD 2025/9765 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173761400)
+
 Rekreasyon Alanı" iken ... Büyükşehir Belediye Meclisinin 10.09.2013 tarihli ve 1623 sayılı kararı ile onanan 1/5000 ölçekli ... plan değişikliği sonucu parselin kulanım kararının "Piknik ve Eğlence (Rekreasyon) Alanına" dönüştürüldüğü, söz konusu ... planı değişikliğine istinaden yapılan 1/1000 ölçekli uygulama imar plan değişikliğinin ... Belediye Meclisinin 07.04.2017 tarihli ve 221 sayılı kararı ile uygun görüldüğü, ... Büyükşehir Belediye Meclisinin 14.06.2017 tarihli ve 1237 sayılı kararı ile onaylandığı, halihazırda 1/1000 ölçekli imar planı kapsamında taşınmazın "Piknik ve Eğlence (Rekreasyon) Alanı" kullanımında olduğu, taşınmazdaki bir kısım hissenin davalı ...
 Belediyesi tarafından kamulaştırılarak adına tescilinin sağlandığı ve davalı idare 2016 yılında paydaş olduğundan, fiili el atmanın bu şekilde gerçekleştiği, bu itibarla taşınmaza davalı idarece fiilen el atılmamış olsa dahi makul süre içinde imar planına uygun herhangi bir işlem tesis edilmediğinden kamulaştırmasız el atma olgusu gerçekleşmiş olup, arsa niteliğindeki taşınmaza emsal karşılaştırması yapılarak değer biçilmesinde ve dava konusu taşınmaza yakın bölgelerde açılan davalarda Daireye gelen dava dosyalarında benzer birim bedellerin Daire ve Yargıtay incelemesinden geçerek kesinleştiği anlaşıldığından İlk Derece Mahkemesinin vakıa ve hukuki değerlendirmesinde usul ve esas yönünden bir isabetsizlik görülmediği gerekçesiyle davalı idare vekilinin istinaf başvurusunun esastan reddine karar verilmiştir.
 
@@ -65,6 +69,8 @@ Davalı idare vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyl
 
 ## Yargıtay 5. HD 2025/9084 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1171728900)
+
 Hukuk Dairesinin 2017/25137 Esas, 2019/3309 Karar sayılı kararı) diğer taraftan Yargıtay 5. Hukuk Dairesinin içtihatları uyarınca hukuki el atmaya ilişkin tazminat davalarında vekâlet ücretinin maktu belirlenmesi gerekli ise de davalı vekilinin 29.02.2024 tarihli dilekçesi istinaf süresi içinde verilmediğinden bu yöne ilişkin istinaf istemleri Dairemizce incelenmediği, davaya konu taşınmazın niteliği gözetildiğinde hükme esas alınan bilirkişi raporunda taşınmazın vasfı arsa olarak kabul edilmek suretiyle emsal kıyaslaması suretiyle değer biçilmesinde bir usulsüzlük bulunmadığı, davanın kamulaştırmasız el atmaya yönelik tazminat istemi olması nedeniyle değerlendirmenin davanın açılış tarihine göre yapılıp, faize de dava tarihi itibarıyla hükmedilmesinde, taşınmazın imar planında lise alanında kalması nedeniyle husumetin davalıya yöneltilmesinde yargılama giderlerinin davalıdan tahsilinde, davacı yararına vekâlet ücreti takdir edilmesinde bir isabetsizlik bulunmadığından istinaf başvurusunun esastan reddine karar verimiştir.
 
 …
@@ -72,6 +78,8 @@ Hukuk Dairesinin 2017/25137 Esas, 2019/3309 Karar sayılı kararı) diğer taraf
 Davalı idare vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 5. HD 2025/8859 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1171334500)
 
 Davacı vekili dava dilekçesinde özetle; dava konusu ... ili, ..., ... Mahallesi 12681 ada 1 parsel sayılı taşınmaza davalı idare vekili tarafından imar planında belediye hizmet alanı olarak ayırmak suretiyle el atıldığını, müvekkilinin taşınmazı kullanamadığını, haksız el atma nedeniyle belirlenecek tazminatın davalı idareden tahsisine karar verilmesini talep etmiştir.
 
@@ -88,6 +96,8 @@ Mahallesi 12074 ada 5 parsel sayılı taşınmazın emsal kabul edilerek yapıla
 Taraf vekillerinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 5. HD 2025/5703 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1154769000)
 
 Davalı idare vekili cevap dilekçesinde özetle; davacının dava konusu taşınmazın mülkiyetini 2942 sayılı Kamulaştırma Kanunu'nun (2942 sayılı Kanun) 8 ve 10 uncu maddelerine göre kaybetmediğini, davacı tarafından belediye aleyhine kamulaştırmasız el atma davası açıldığını ve Ankara 2.Asliye Hukuk Mahkemesinin 2012/62 Esas nolu dosyasında verilen 09.10.2012 tarihli kararda dava konusu 60070 ada 1 parseldeki malik ...'a ait 201 m² hissenin idareleri adına tesciline karar verildiğini, davacı tarafından karara karşı kanun yoluna başvurulmadığını, anılan mahkeme kararına istinaden mahkemece hükmedilen bedelin davacı tarafa ödendiğini, bu sebeple davacının 2942 sayılı Kanun'un 23 üncü maddesine istinaden geri alma hakkının bulunmadığını, mahkemece idareleri adına tesciline hükmedilen taşınmazın tasarruf yetkisinin idarelerine ait olduğunu, kamulaştırmasız el atma davası kesinleşmediği için idare adına tescil işleminin yapılamadığını ve tapuda davacı adına görünmeye devam ettiğini, 60070 ada 1 parseldeki davacı hisselerinin 63455 ada 1 ile 63451 ada 1 parsele taşındığını, tüm bu sebeplerle davanın reddine karar verilmesini talep etmiştir.
 
@@ -106,6 +116,8 @@ Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul
 
 ## Yargıtay 5. HD 2025/4836 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1149443500)
+
 Davacı vekili dava dilekçesinde özetle; müvekkilinin maliki olduğu Bitlis ili, ... ilçesi, ... 1296 ada 7 parsel sayılı taşınmaza davalı idarenin talebi üzerine 2942 sayılı Kanun'un 31 inci maddesinin birinci fıkrasının (b) bendi gereğince şerh konulduğunu, davalı idare tarafından herhangi bir kamulaştırma işlemi yapılmadığını, müvekkilinin mülkiyet hakkını kısıtlayan ve hatalı olarak konulan bu şerhin terkinini talep etmiştir.
 
 …
@@ -122,6 +134,8 @@ Asliye Hukuk Mahkemesi'nin 20.11.2019 tarihli ve 2019/126 Esas, 2019/754 Karar s
 Davalı idare vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 5. HD 2025/96 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131284600)
 
 Davacılar vekili dava dilekçesinde özetle; dava konusu...ili, ...,...ahallesi 3607 ada 1 parsel sayılı taşınmazın uygulama imar planı ile "ilköğretim alanı" olarak kamuya tahsis edildiğini, ancak kamulaştırma yapılmadığından davacıların mülkiyet hakkının kısıtlandığını, bu nedenle taşınmaz bedelinin davalı idareden tahsiline karar verilmesini talep etmiştir.
 
@@ -141,6 +155,8 @@ Adı geçen davacılar ve davalı idare vekillerinin temyiz itirazlarının kabu
 
 ## Yargıtay 5. HD 2024/10182 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1122633400)
+
 Davacı vekili dava dilekçesinde özetle; Antalya ili, ..., ... Mahallesi 8402 ada 2 parsel sayılı taşınmazda davacının kendi adına kayıtlı payının bulunduğunu, taşınmazın bulunduğu yerdeki imar planının 01.04.1997 tarihinde yapıldığını, imar planında arsanın ilkokul alanı olarak planlandığını, davalı tarafından geçerli bir kamulaştırma uygulaması yapılmaksızın ve kamulaştırma bedeli ödenmeksizin taşınmaza fiilen el atılarak ilkokul yapıldığını beyanla şimdilik 10.000,00 TL kamulaştırmasız el atma tazminatının ve 100,00 TL ecrimisil bedelinin faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -156,6 +172,8 @@ Asliye Hukuk Mahkemesince hüküm altına alınan ecrimisil miktarı dikkate al�
 Davalı idare vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 5. HD 2024/8853 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1120005700)
 
 Davacı vekili dava dilekçesinde özetle; dava konusu Ankara ili, ..., Mutlu Mahallesi, 36934 ada 8 parsel sayılı taşınmaza davalı idarece fiili el atma olgusu gerçekleşecek şekilde kamulaştırmasız el atıldığından bahisle taşınmazın bedelinin davalı idareden tahsiline karar verilmesini talep etmiştir.
 
@@ -173,6 +191,8 @@ esas hakkında hüküm kurulmak suretiyle davanın kabulüne karar verilmiştir.
 Davalı idare vekilinin temyiz itirazlarının kısmen kabulü ile Bölge Adliye Mahkemesi kararının hüküm fıkrasının (7) numaralı bendinde yer alan ''199.400,00'' sayısının çıkartılarak, yerine ''17.900,00'' sayısının yazılması suretiyle DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 5. HD 2024/4217 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1053371900)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; asıl davanın takip edilmemesi nedeniyle açılmamış sayılmasına, birleştirilen davanın kabulüne karar verilmiştir.
 
@@ -193,6 +213,8 @@ Taraf vekillerinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile us
 
 ## Yargıtay 5. HD 2024/1753 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1028712200)
+
 Davacı vekili asıl ve birleştirilen dosyaların dava dilekçelerinde özetle, müvekkillerinin hissedarı bulunduğu Ankara ili, Yenimahalle ilçesi, ... İmar Mahallesi 63493 ada 2 parselde kayıtlı taşınmaza sayılı taşınmazın fiili el atma olgusu gerçekleşecek şekilde kamulaştırmasız el atıldığından bahisle taşınmazın bedelinin davalı idareden tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -208,6 +230,8 @@ Kaldı ki eldeki davada dava konusu taşınmaz 1/1000 ölçekli uygulama imar pl
 Davalı idare vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 5. HD 2024/114 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1016184900)
 
 Davacılar vekili asıl ve birleştirilen dava dilekçelerinde özetle; Ankara ili, Altındağ ilçesi, ... Mahallesi 602 ada 13 parsel sayılı taşınmaza yol geçirilmek suretiyle fiilen el atıldığından ecrimisil ile kamulaştırmasız el atmaya dayanan tazminat bedellerinin davalı idareden tahsiline karar verilmesini talep etmiştir.
 

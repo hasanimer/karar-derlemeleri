@@ -148,6 +148,8 @@ Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile an�
 
 ## Danıştay 6. D. 2023/4272 E., 2025/5156 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205703200)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; dava dosyasındaki bilgi ve belgeler ile mahallinde yaptırılan keşif ve bilirkişi incelemesi soncunda düzenlenen bilirkişi raporunun birlikte değerlendirilmesinden;
@@ -169,6 +171,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 …
 
 ## Danıştay 6. D. 2022/390 E., 2025/4185 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191419000)
 
 Dava konusu çevre düzeni planı değişikliği ile 1/100.000 ölçekli Mersin-Adana Planlama Bölgesi Çevre Düzeni Planı ana kararlarına aykırı olarak 143.05 hektarlık alanda özel güvenlik bölgesi kullanımı getirildiği, yaklaşık 29 hektarlık kamuya ait park ve yeşil alan ve belediye hizmetlerinde kullanılmak üzere planlanan yaklaşık 2 hektarlık belediye hizmet alanının özel güvenlik bölgesi alanına dahil edilerek kamusal alanların ortadan kaldırıldığı, ayrıca serbest bölgenin genişleme alanı için planlanan yaklaşık 36 hektarlık alanın özel güvenlik bölgesi sınırına dahil edilerek Mersin'in iş dünyasının ticaret hacminin kısıtlandığı, Mersin serbest bölgenin genişlemesinin durdurulduğu, serbest bölge otoyol bağlantısının devamı şeklinde Mersin limanına kadar uzatılması planlanan 50 metre en kesitli taşıt yolunun özel güvenlik bölgesi sınırının içine dahil edilerek ulaşıma yönelik kısıtlama getirildiği, yapımı planlanan Mersin Serbest Bölge Mezitli raylı sistem ile çakıştığı, raylı sistem planlamasını olumsuz etkileyeceği, dava konusu plan değişikliğinin somut bir gerekçesinin bulunmadığı, gerekli ve zorunlu çalışmalar yapılmaksızın plan değişikliği yapılmasının kentin bütününü etkileyen
 tek taraflı kararlar alınmasının usul ve yasaya uygun olmadığı, hem serbets bölge hem de Mersin Uluslararası Limanı için yeni depolama alanlarına ihtiyaç bulunduğu, özel güvenlik bölgesi kararının bu ihtiyacın önüne engel oluşturacağı, uyuşmazlık konusu alanın özel endüstri bölgesi olarak planlanmasına ilişkin Çevre, Şehircilik ve İklim Değişikliği Bakanlığının 29.05.2020 tarihli 1/100.000 ölçekli Mersin-Adana Planlama Bölgesi Çevre Düzeni Planı değişikliğine karşı açılan davada, Danıştay İdari Dava Daireleri Genel Kurulunun 3.11.2021 tarihli YD İtiraz No:2021/654 sayılı kararı ile Danıştay Altıncı Dairesince verilen yürütmenin durdurulması isteminin reddine ilişkin 17/05/2021 tarih ve E:2020/9913 sayılı kararın kaldırılmasına, Mersin ili, Akdeniz ilçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmazın bulunduğu alana ilişkin Çevre, Şehircilik ve İklim Değişikliği Bakanlığınca 29/05/2020 tarihinde onaylanan Mersin-Adana Planlama Bölgesi 1/100.000 ölçekli çevre düzeni planı değişikliğinin yürütülmesinin durdurulmasına karar verildiği alanda endüstri bölgesi kullanım kararı bulunmadığı bu nedenlerle dava konusu işlemin iptaline karar verilmesi gerektiği ileri sürülmüştür.
@@ -206,6 +210,8 @@ KARŞI TARAFIN SAVUNMASI : Davalı idare tarafından, ihalenin imar planlarını
 DAVA KONUSU İŞLEMİN İPTALİNE …
 
 ## Danıştay 6. D. 2022/7053 E., 2025/3788 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191449800)
 
 (Kapatılan) ... İdare Mahkemesince verilen ... tarih ve E:..., K:... kararda; İmar Kanunu'nun 8. maddesinin e fıkrası ve Mekansal Planlar Yapım Yönetmeliğinin 8. maddesi uyarınca planların hazırlanması safhasında istenilmesi gereken ve planlama çalışmalarına altlık teşkil edecek olan bilgi ve görüşün planlar onaylandıktan sonra istenildiği; yine Yönetmeliğin 26. maddesinin 3. fıkrasının (a) bendi kapsamında, dava konusu taşınmazın bulunduğu alanda tesisi gerçekleştirecek olan ilgi yatırımcı Bakanlık veya kuruluşun görüşünün alınmadığı anlaşıldığından planların hazırlanması safhasında istenilmesi gereken ve planlama çalışmalarına altlık teşkil edecek olan bilgi ve görüş temin edilmeksizin, yine dava konusu taşınmazın sağlık tesisi alanı olan fonksiyonun park alanı olarak değiştirilmesi hususunda Sağlık Bakanlığından/İl Sağlık Müdürlüğünden görüş alınmaksızın tesis edilen dava konusu işlemde hukuka uygunluk bulunmadığı sonucuna varılmıştır.
 

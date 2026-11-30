@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2016/4761 E., 2021/11912 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/730226300)
+
 Dava konusu İzmir-Manisa Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planının, aşağıda ayrıntısı yazılı itirazlar ile şehircilik ilkeleri, planlama esasları ve kamu yararına aykırı olduğundan iptali gerektiği iddia edilmektedir.
 
 …
@@ -33,6 +35,8 @@ Hukuki dayanaktan yoksun olduğu ileri sürülen davanın aşağıda ayrıntıs�
 Tarım arazilerinin sınıflandırılmasının, 5403 sayılı Toprak Koruma ve Arazi Kullanımı Kanununda öngörülen usullere göre yapılması kanun gereği olup, söz konusu sınıflandırmayı içeren arazi kullanım planları dava konusu plana altlık oluşturacak veriler kapsamındadır. Ancak veri olarak değerlendirilebilmesi için öncelikle dava konusu planlama alanının tamamının sınıflandırılmış olması gerekmekte, bunun yanı sıra söz konusu arazinin çevre düzeni planına işlenebilecek ölçülerde bölgesel kararlar niteliğinde olması gerekmektedir. Zira sınıflandırma parsel ölçeğinde dahi yapılabilmektedir. Bu bağlamda, dava konusu planda tarım arazilerinin sınıflandırılmamasında mevzuata ve çevre düzeni planı yapım yöntem ve tekniklerine aykırılık görülmemiştir.
 
 ## Danıştay 6. D. 2018/2578 E., 2021/10233 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/705734500)
 
 Dava konusu plan değişikliği için teknik ve zorunlu sebep bulunmadığı, plan değişikliği ile getirilen kömüre dayalı termik santralin çevre açısından kirletici olduğu ve insan sağlığını tehlikeye attığı, 2009 tarihli Trakya Alt Bölgesi Ergene Havzası Çevre Düzeni Planı ile Ergene Havzasındaki kirliliği önlemek için getirilen ilkelere aykırı olduğu, Danıştay Altıncı Dairesinin Trakya planlamasına dair daha önce verilmiş olan yargı kararlarına aykırı olduğu bu nedenlerle iptali gerektiği ileri sürülmüştür.
 
@@ -53,6 +57,8 @@ Tekirdağ İli, Çerkezköy İlçesinde "enerji üretim alanı" planlanmasına y
 
 ## Danıştay 6. D. 2018/1988 E., 2021/10231 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/704526500)
+
 Dava konusu plan değişikliği için teknik ve zorunlu sebep bulunmadığı, plan değişikliği ile getirilen kömüre dayalı termik santralin çevre açısından kirletici olduğu ve insan sağlığını tehlikeye attığı, 2009 tarihli Trakya Alt Bölgesi Ergene Havzası Çevre Düzeni Planı ile Ergene Havzasındaki kirliliği önlemek için getirilen ilkelere aykırı olduğu, Danıştay Altıncı Dairesinin Trakya planlamasına dair daha önce verilmiş olan yargı kararlarına aykırı olduğu bu nedenlerle iptali gerektiği ileri sürülmüştür.
 
 …
@@ -72,6 +78,8 @@ Tekirdağ ili, Çerkezköy ilçesinde termik santral yapılması amacıyla "ener
 
 ## Danıştay 6. D. 2017/365 E., 2021/10221 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/705735200)
+
 Dava konusu plan değişikliği ile getirilen kömüre dayalı termik santralin çevre açısından kirletici olduğu ve insan sağlığını tehlikeye attığı, 2009 tarihli Trakya Alt Bölgesi Ergene Havzası Çevre Düzeni Planı ile Ergene Havzasındaki kirliliği önlemek için getirilen ilkelere aykırı olduğu, bu nedenlerle dava konusu işlemlerin iptali gerektiği ileri sürülmüştür.
 
 …
@@ -88,6 +96,8 @@ Danıştay Altıncı Dairesinin E:2017/364 sayılı dosyasında yerinde yaptır�
 2 Çevre ve Şehircilik Bakanlığı tarafından 27.10.2016 tarihinde onaylanan Trakya Alt Bölgesi Ergene Havzası 1/100.000 ölçekli çevre düzeni planının 2.10.31.1 sayılı ve 1/25.000 ölçekli Tekirdağ il çevre düzeni planının 2.46 sayılı plan notlarında yapılan değişikliğin İPTALİNE …
 
 ## Danıştay 6. D. 2017/6600 E., 2021/10176 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/704662800)
 
 Davacı tarafından;
 1/100.000 ölçekli çevre düzeni planının E28 ve F28 sayılı paftalarına Filyos Serbest Bölgesinin işlendiğinin görüldüğü, bu paftaların serbest bölge olarak planlanan bölümünün iptal edilmesi gerektiği, Filyos vadisinin serbest bölge için doğru bir yer seçimi kararı olup olmadığının değerlendirilmesi gerektiği, Filyos vadisini her iki yandan sınırlayan tepelik alanların kireçsiz kahverengi orman toprakları ve kahverengi orman toprakları ile kaplanmış olduğu, Filyos çayı ve yan kollarının oluşturdukları vadi tabanlarını kaplayan alüvyal toprakların henüz oluşumlarını tamamlamamış ancak son derece verimli topraklar olduğu, bu nedenle vadi boyunca uzanan yerleşmelerin en önemli ziraat alanlarını meydana getirdikleri, dolayısıyla bölgedeki toprak yapısının bu alana yönelik arazi kullanım kararları geliştirilirken esas alınacak önemli bir kriter olduğu, bölgenin sel ve taşkına yönelik hassasiyetinin bulunduğu, vadideki arazi kullanım kararlarının doğal afet risklerini artıracak yönde değil, tam tersi riskleri en aza indirecek ve bölgenin iklim değişikliğine uyum ve dayanıklılığını artırıcı yönde olması gerektiği ancak dava konusu plan kararının bölgenin verimli ve kıt tarım arazilerinin
@@ -108,6 +118,8 @@ savunulmaktadır.
 
 ## Danıştay 6. D. 2017/691 E., 2021/10175 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/704658200)
+
 Davacı tarafından; daha önce çeşitli yargı kararlarıyla Filyos Deltasının sanayi amaçlı kullanılmasının uygun olmadığına karar verilmesine rağmen bu kararlar yok sayılarak bölgenin endüstri bölgesi olarak planlandığı, termik santralin neden olacağı hava kirliliğinin de katı atıkların karasal ve denizel alanları, turizm sektörünü nasıl etkileyeceğinin değerlendirilmediği, plan değişikliğinin iklim değişikliği, sürdürülebilirlik, stratejik planlama, kümülatif bakış açısı ve eşik değerler yönünden değerlendirildiğinde eksik ve yetersiz olduğu, çevre düzeni planı değişikliğinin, değişiklik öncesinde planlama bölgesinin bütünü için düzenlenen, planlamadaki ilke ve esasları ortaya koyan plan açıklama raporunda yer alan amaçlarla çeliştiği, çevre düzeni planı ana kararlarını, sürekliliğini ve bütünlüğünü bozduğu, bölgedeki turizm faaliyetini sonlandıracağı ve bölge ekonomisini derinden etkileyeceği, anılan değişikliğin sağlıklı çevrede yaşama hakkına, çevre mevzuatına, uluslararası mevzuata ve kamu yararına aykırılık teşkil ettiği ileri sürülmektedir.
 
 …
@@ -120,6 +132,8 @@ Termik santralin yapılması için daha önce sunulan alternatif alanların, ilg
 
 ## Danıştay 6. D. 2016/6417 E., 2021/9125 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685715300)
+
 …
 
 -Dava alanla ilgili 2016 onanlı üst ölçekli ve alt ölçekli planların; planlama sürecine bakıldığında; üst ölçekli 1980, 1995, 2006 ve 2009 onanlı Çevre Düzeni Planlarında alanın "Askeri Alan" olarak planlandığı, bu alanın devir edilmesindeki temel koşulun Askeri Tesisler Yapımı karşılığında olması ve 15.06.2009 onanlı 1/100.000 ölçekli İstanbul İl Çevre Düzeni Planı’daki hükümler doğrultusunda; dava konusu alanın "askeri alanlarda süre gelen işlevlerin, Milli Savunma Bakanlığı’nın programı dâhilinde askeri alan dışına çıkarılması halinde, bu alanların öncelikle eksik olan sosyal ve teknik altyapı (eğitim, sağlık, kültürel tesis, hal, mezarlık, yeşil alan vb.) alanları olarak kullanılacaktır." hükmüne aykırı plan kararları üretmesi, plan bütünlüğünden uzak üst ölçekli plan kararları ile uygun olmayan hükümler ve yapılaşma koşulları getirmesi, 2.20 emsal değerine sahip konut+ticaret alanları önerisinin, 1/100.000 ölçekli İstanbul İl Çevre Düzeni Planı’nda belirtilen orman alanlarının korunması ve ormana yönelik gelişme baskısının engellenmesine yönelik ilkeye aykırı olması ve orman alanları üzerinde baskıya neden olması, orman alanı komşuluğunda özel konumu nedeniyle, TAKS;
@@ -131,6 +145,8 @@ alan hesaplarının sağlanamamış olması (7171 nüfusa yönelik sosyal altyap
 Dava konusu Toplu Konut İdaresi Başkanlığı (TOKİ) tarafından hazırlanan, Çevre ve Şehircilik Bakanlığı tarafından 19.01.2016 tarihinde onaylanan İstanbul İli, Sarıyer İlçesi, (… ada …, …, …, … parsel, … ada … parsel, … ada …,… parsel, … ada … parsel sayılı taşınmazlar ve çevresindeki alanı kapsayan) Ayazağa Gecekondu Önleme Bölgesi, 1/100.000 ölçekli İÇDP-17092,2 plan işlem numaralı İstanbul İli Çevre Düzeni Planı değişikliği, 1/5.000 ölçekli NİP-17063 plan işlem numaralı Nazım İmar Planı ve 1/1.000 ölçekli ... plan işlem numaralı Uygulama İmar Planının İPTALİNE …
 
 ## Danıştay 6. D. 2021/1975 E., 2021/8424 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686064700)
 
 Temyize konu kararda; ÇED raporu içeriğinde yer alan tüm veri, bilgi, tespit ve değerlendirmelerin bütün halinde değerlendirilmesi sonucunda, ÇED raporuna yönelik hazırlanan bilirkişi raporunda tespit edilen hususlardan su kaynaklarına etki, depremsellik, flora üzerinde etki, tarım arazileri ve hayvancılık üzerinde etki ve atık yönetimine ilişkin değerlendirmelerin ÇED raporunu kusurlandırıcı nitelikte bulunmadığı ve hükme esas alınamayacağı, ÇED raporu kapsamında yapılan çalışmaların ve projenin olumsuz çevresel etkilerinin en aza indirilmesi için öngörülen önlemlerin yeterli olduğu, Çevresel Etki Değerlendirmesi Yönetmeliğinin Ek III kısmında sayılan çevresel etki değerlendirmesi genel formatının ihtiva etmesi gereken parametrelere uygun şekilde ÇED raporunda yeterince irdeleme yapıldığı sonucuna varılmıştır.
 
@@ -146,6 +162,8 @@ uyarınca izin alındığı/alınacağı ve yukarıda belirtilen imar planı de�
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin temyize konu ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2016/2336 E., 2021/6643 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/770408700)
 
 Çevre ve Şehircilik Bakanlığının 16/11/2015 tarihli işlemiyle onaylanan İzmir-Manisa Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planının iptali istenilmektedir.
 
@@ -164,6 +182,8 @@ Diğer kısımlar yönünden oybirliğiyle DAVANIN REDDİNE …
 
 ## Danıştay 6. D. 2016/1937 E., 2021/6642 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/713956800)
+
 16.11.2015 onay tarihli İzmir-Manisa Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planı değişikliğinin iptali istenilmektedir.
 
 …
@@ -181,6 +201,8 @@ bütünleşmediğini gösterdiği, bu nedenle İzmir Manisa Çevre Düzeni Plan�
 Diğer kısımlar yönünden DAVANIN REDDİNE …
 
 ## Danıştay 6. D. 2016/1831 E., 2021/6641 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/770438100)
 
 Çevre ve Şehircilik Bakanlığının 16/11/2015 tarihli işlemiyle onaylanan İzmir-Manisa Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planının iptali istenilmektedir.
 

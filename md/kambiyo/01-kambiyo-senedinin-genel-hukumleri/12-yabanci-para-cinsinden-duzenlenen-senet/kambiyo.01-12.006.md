@@ -38,6 +38,8 @@ Davacı vekilinin ilk derece mahkemesi kararına ilişkin istinaf başvurusunun 
 
 ## İzmir BAM 11. HD 2025/1311 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182903800)
+
 KALDIRMA KARARINDAN ÖNCEKİ İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, kaza tarihi olan 11.07.2018 tarihinde saat 10.55’te, davalı ZMMS poliçesini düzenleyen şirket sigortalısına ait aracı kullanan ...'ın idaresindeki ... plakalı araç ile davacıya ait arın karıştığı maddi hasarlı trafik kazasının oluşumunda davalı sigortalı araç sürücüsünün % 100 oranında asli kusurlu davacının ise kusursuz olduğu, davacı yana ait araçta yedek parça, boya ve işçilik olmak üzere 5.167,24 Euro tutarında zarar oluştuğu, kazanın ZMMS poliçesinin geçerli olduğu süre içerisinde gerçekleştiği, belirtilerek; davanın kabulüne karar verilmiştir.
 
 …
@@ -80,6 +82,8 @@ Davacılar vekilinin ilk derece mahkemesi kararına ilişkin istinaf başvurusun
 
 ## İstanbul BAM 12. HD 2025/889 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1148591800)
+
 İLK DERECE MAHKEME KARARI: Mahkemece, bir adet çeke ibraz şerhi yazan ...
 Bankası cevabına göre ... seri numaralı 27.12.2018 keşide tarihli 75.000-USD bedelli çekin 27.12.2018 tarihinde karşılığının olmadığı, karşılıksız kalan tutarın 74.697,48- USD olduğu belirtildiği, çekin arkasında ise 74.698,03- USD lik kısmı karşılıksız yazdığından, çekin arka yüzünde yazan miktarın esas alınarak çek tazminatı ve komisyon hesabı yapılması gerektiği, davacı şirketin tüm hesaplarının toplandığı ... ortak hesabında, ... seri numaralı 27.12.2018 keşide tarihli çek dışında kalan çeklerin ibraz tarihleri olarak 08.11.2018, 15.11.2018, 22.11.2018, 29.11.2018, 06.12.2018, 13.12.2018, 20.12.2018, 27.12.2018 tarihlerinde, çekle ilgili işlemlerin Kasım ve Aralık 2018 tarihlerinde yapıldığı, her çekin ibraz tarihi itibarıyla hesap bakiyesinin; döviz kuruna göre (ibraz tarihindeki TL hesap bakiyesinin aynı tarihteki 5,37 TL olarak tespit edilen döviz kuruna göre USD' ye çevrilerek) ... nolu çekin 14.008 USD'lik kısmının, ... nolu çekin 10.147,89 USD'lik kısmının karşılıksız olduğu, davacının karşılıksız kalan 74.698,03 USD+14.008 USD+10.147,89 USD=98.853,92 USD'nin %10 çek tazminatı olarak 9.885,3 USD'den dolayı sorumlu olduğu, kalan çekler nedeniyle hesapda yeterli meblağ
 olduğundan sorumluluğu bulunmadığı, buna göre talep edilen 60.000-USD-9.885,3 USD=50.114,67 USD çek tazminatından davacının borçlu olmadığı, takip talebinde 38.946,56 USD işlemiş faiz talep edildiği, 3095 sayılı yasanın 4/a maddesine göre işlemiş faizin12.305,14 USD hesaplandığı 26.641,42 USD fazla talep edildiği, fakat taleple bağlı kalınarak 18.695- USD işlemiş faizden borçlu olunmadığı gerekçesiyle 50.114,67.-USD çek tazminatı ve 18.695-USD işlemiş faiz toplamı 68.809,67-USD den borçlu olmadığının tespitine, takipden sonra asıl alacağa, 3095 sayılı yasanın 4/a maddesine göre faiz işletilmesine, fazla talep edilen faiz oranından sorumlu olmadığının tesbitine karar verilmiştir.
@@ -89,6 +93,8 @@ olduğundan sorumluluğu bulunmadığı, buna göre talep edilen 60.000-USD-9.88
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı ve davalı vekillerinin istinaf başvurularının İstanbul Anadolu 11.Asliye Ticaret Mahkemesi'nin 13/02/2025 Tarih 2022/599 Esas 2025/126 Karar sayılı kararın HMK'nun 353(1)a-4 gereği KALDIRILMASINA; "İİK 194 gereği işlem yapılmak üzere dosyanın kararı veren mahkemeye gönderilmesine" Dosya üzerinde yapılan inceleme sonunda HMK 362(1)-g maddesi uyarınca kesin olmak üzere oy birliği ile karar verildi.02/06/2025 …
 
 ## İzmir BAM 11. HD 2025/845 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1145047900)
 
 …
 
@@ -100,6 +106,8 @@ Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 
 
 ## İzmir BAM 17. HD 2025/750 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1133897900)
+
 Mahkememiz dosyasının yapılan incelemesinde; Mahkememizce 04/12/2024 tarihinde karşı taraf /borçlu itiraz eden ...'in menkul ve gayrimenkul malları ile 3. şahıslardaki hak ve alacakları üzerine ihtiyati haciz konulmasına dair karar verildiği, ihtiyati haciz talebine konu edilen belgenin 29/11/2024 ödeme tarihli 26/11/2024 tanzim tarihli 200.000-EURO bedelli 1 adet senet olduğu anlaşılmıştır.
 
 …
@@ -107,6 +115,8 @@ Mahkememiz dosyasının yapılan incelemesinde; Mahkememizce 04/12/2024 tarihind
 İzmir 3. Asliye Ticaret Mahkemesi'nin 2024/290 D.İş, 2024/288 Karar sayılı dosyasında ihtiyati hacize itirazın reddine dair verilen 10/01/2025 tarihli EK KARAR, usul ve esas yönünden hukuka uygun bulunduğundan ihtiyati hacze itiraz eden davalı vekilinin istinaf kanu yolu başvurusunun HMK'nın 353/(1)-b-1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2025/736 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1146513200)
 
 DELİLLER: İstanbul ... İcra Müdürlüğünün ... Esas sayılı takip dosyasının örneği incelendiğinde; alacaklının ..., borçlunun ... olduğu, 1.000,00 Euro asıl alacak olmak üzere toplam 1.005,92 Euro alacak için 30/01/2024 tarihinde kambiyo senetlerine mahsus icra takibine başlandığı, takip dayanağının 23/10/2023 tanzim, 08/12/2023 vade tarihli, 1.000,00 Euro bedelli bono olduğu tespit edilmiştir.Takibe konu bono örneği incelendiğinde; borçlunun ..., lehtarın ... olduğu, 23/10/2023 tanzim, 07/12/2023 ödeme tarihli, 1.000,00 Euro bedelli bono olduğu, tanzim yerinin İstanbul olduğu, bedelinin malen ahzolunduğunun yazıldığı tespit edilmiştir. Davacı tarafından dosyaya örneği sunulan "... SÖZLEŞMESİ" başlıklı sözleşme örneği incelendiğinde; imzasız olduğu, müşteri olarak adlandırılan kişinin adını ve kimlik bilgilerini içermediği, müşterinin Hırvatistan'da çalışması amacıyla alınması gereken çalışma izni kapsamında yapılacak işlemlerin gerçekleştirilmesi için hazırlandığı, müşterinin hizmet bedeli olarak sözleşmenin imzalandığı tarihten itibaren 1.000,00Euro ödeyeceğinin yazıldığı tespit edilmiştir.
 
@@ -154,6 +164,8 @@ Davacılar vekilinin ilk derece mahkemesi kararına ilişkin istinaf başvurusun
 
 ## Sakarya BAM 7. HD 2025/254 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1123538300)
+
 Davalı vekili cevap dilekçesinde özetle; müvekkillerinin davacının muhasebesinden sorumlu kişiler olmadıklarını, muhasebe bürosunda çalışan olduklarını, icra takibine konu borcu kabul etmediklerini, dilekçede açıklanan nedenlerle takibe yapılan itirazlarının haklılığı kabul edilerek takibin iptaline ve davanın davanın reddini talep etmiştir.
 
 …
@@ -190,9 +202,13 @@ Tüm bu açıklamalar ışığında somut olayın incelenmesinde; taraflar aras�
 
 ## İzmir BAM 20. HD 2025/70 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112192200)
+
 Dava, İİK 72. maddesi gereğince menfi tespit istemine ilişkindir. Uyuşmazlık, İzmir 10. İcra Müdürlüğü’nün 2020/2481 sayılı dosyasında icra takibine konu edilen 31/08/2016 düzenleme tarihli 30/11/2017 vade tarihli 20.000,00 USD bedelli bononun; 31/08/2017 düzenleme tarihli 30/11/2017 vade tarihli 23.330,00 Euro bedelli bononun; 31/08/2016 düzenleme tarihli 30/11/2017 vade tarihli 63.000,00 TL bedelli bononun ve 15/08/2018 düzenleme tarihli 15/10/2018 ödeme tarihli 40.000,00 USD bedelli bononun davacı tarafın ileri sürdüğü şekilde davacı tarafından dava dışı ...’a aralarındaki daire alım satımları nedeniyle teminat bonosu olarak mı verildiği, yoksa davalı tarafın savunduğu şekilde bu bonoların davalı tarafından davacıya nakit verilen paraların karşılığı olarak davacı tarafından düzenlenmiş bonolar mı olduğu, bonoların anlaşmaya aykırı olarak doldurulup doldurulmadığı, bu bonolardan 15/08/2018 düzenleme tarihli 15/10/2018 ödeme tarihli 40.000,00 USD bedelli olanın tarihlerinde oynama yapılıp yapılmadığı, bu bononun zaman aşımına uğrayıp uğramadığı, davacının, bu bonolar nedeniyle davalıya borcunun bulunup bulunmadığının tespitine ilişkindir.
 
 ## İstanbul BAM 16. HD 2025/56 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1103514900)
 
 GEREKÇE: Asıl ve birleşen dava, menfi tespit talebine ilişkindir.İnceleme, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır.İlk derece mahkemesince yapılan yargılama sonucunda, yukarıda yazlı şekilde asıl ve birleşen davanın kabulüne karar verilmiştir. Karar asıl ve birleşen davada davalı vekili tarafından istinaf edilmiştir.İlk derece mahkemesince asıl davaya konu 21.000-Euro'luk çek nedeniyle İstanbul 16. Ağır Ceza Mahkemesinin 2018/983 E. sayılı dosyada dolandırıcılık suçundan ceza verildiği tüm bu husular ve bu cirolardaki bilgileri sahteliği dikkate de alındığında hırsızlık iddiasına konu çekleri yeterli araştırma yapmadan iktisabında ağır kusurlu olduğu kanaatine varılmıştır.(Her ne kadar gerekçeli kararda ceza dosyasının esas numarası sehven 2018/983 olarak belirtilmişse de, asıl davada davacı vekili tarafından 22/12/2022 tarihli beyan dilekçesi ekinde ibraz edilen İstanbul 16.
 Ağır Ceza Mahkemesi kararının esas numarasının 2020/388 olduğu, kararda yazılı... numarasının mahkemenin kendi esas numarası olduğu görülmektedir.) Söz konusu ceza dosyası asıl davaya konu çeke ilişkin olup, bu ceza dosyasından verilen kararın kesinleşmesinin beklenilmemesi doğru görülmemiştir.Açıklanan nedenlerle asıl ve birleşen davada davalı vekilinin istinaf itirazının kısmen kabulü ile HMK’nın 353/1-a-6. maddesi gereğince yerel mahkeme kararının kaldırılmasına, davanın yeniden görülmesi için dosyanın kararı veren mahkemeye gönderilmesine, kaldırma sebep ve şekline göre sair istinaf itirazlarının bu aşamada incelenmesine yer olmadığına karar vermek gerekmiştir.
@@ -200,6 +216,8 @@ Ağır Ceza Mahkemesi kararının esas numarasının 2020/388 olduğu, kararda y
 HÜKÜM:Yukarıda açıklanan nedenlerle;1-Asıl ve birleşen davada davalı vekilinin istinaf isteminin kabulüne, 2-İstanbul 14.Asliye Ticaret Mahkemesi'nin 09/02/2023 gün ve 2018/983 Esas, 2023/111 Karar sayılı kararının 6100 sayılı HMK'nın 353/1-a-6 maddesi gereğince KALDIRILMASINA …
 
 ## Ankara BAM 31. HD 2025/25 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1104071500)
 
 Birleşen Ankara 11. Asliye Ticaret Mahkemesi 2020/346 Esas sayılı davasında menfi tespit talebine esas olan Ankara 3. İcra Müdürlüğünün 2019/17487 esas sayılı takip dosyasının tetkikinde; alacaklı ... tarafından borçlular ... İnş. ... Ltd. Şti., ... ..., ve ... Müh. ... Ltd. Şti. hakkında 100.000,00 Euro bedelli bonoya istinaden 226.429,50 TL asıl alacak ve işlemiş faiz, komisyon bedeli ile birlikte toplam 325.884,79 TL alacak talebi ile kambiyo senetlerine özgü haciz yolu ile takip başlatıldığı, takip borçlularından ... İnş. Ltd. Şti ve ... ... tarafından takip alacaklısı hakkında açılan Ankara 12. İcra Hukuk Mahkemesinin 2020/16 esas 2020/470 karar sayılı davada şikayetin kabulü ile takibin davacılar yönünden iptaline karar verildiği kararın işbu dava tarihi itibariyle kesinleşmemiş olduğu, takip alacaklısı vekilince icra dosyasına işbu dava tarihi olan 28.07.2020 tarihinde takipten vazgeçtiklerini bildirir dilekçe verildği görülmüş, takibe esas olan bononun tetkikinde; 04.04.2015 keşide tarihli 31.12.2016 vadeli 100.000 Euro bedelli bono da keşidecinin ... İnş. ... Ltd. Şti. aval verenin ... ..., lehdar/cirantanın ... Müh. ... Ltd.
 Şti. olduğu, lehtar cirosunda "bu senetle ilgili alacağımız 226.429,50 TL'dir" ibaresinin yazıldığı, sonraki cironun Sistem 2023 ... Ltd. Şti.'ne ait olduğu, hamilin ise ... olduğu anlaşılmıştır.
@@ -209,6 +227,8 @@ Birleşen Ankara 11. Asliye Ticaret Mahkemesi 2020/346 Esas sayılı davasında 
 Taraf vekillerinin istinaf başvurularının HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2024/2007 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1097944300)
 
 İLK DERECE MAHKEMESİ KARARI:İlk Derece Mahkemesince; "Mevcut olayımızda da takip talebi ve ödeme emrinde talep edilen yabancı para alacağının TL karşılığının açıkça belirtilmemesi sebebiyle geçerli bir takibin olmadığı, bu durumun davanın her aşamasında resen gözetilebileceğinden davanın dava şartı yokluğu nedeniyle reddine" şeklindeki gerekçeleri ile; Davanın dava şartı yokluğu nedeniyle reddine, şeklinde hüküm kurulmuştur.
 

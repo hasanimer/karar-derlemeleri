@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay İdare Dava Daireleri Kurulu 2023/249 E., 2023/487 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/908392300)
+
 Davacıya ait Mersin İli, Mezitli İlçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmazın "tarım alanı" olarak belirlenmesine ilişkin Mersin Büyükşehir Belediye Meclisinin ... tarih ve ... sayılı kararıyla onaylanan 1/5000 ölçekli Akdeniz -Toroslar - Yenişehir - Mezitli İlçeleri ilave ve revizyon nazım imar planı ve bu plana yapılan itirazın reddine ilişkin Mersin Büyükşehir Belediye Meclisinin ... tarih ve ... sayılı kararının iptali istenilmiştir.
 
 …
@@ -48,6 +50,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin İdare M
 
 ## Danıştay 6. D. 2019/12977 E., 2022/11623 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/882342100)
+
 İstanbul ili, Beyoğlu ilçesi, ...Mahallesinde riskli alan ilan edilen bölge için hazırlanan ve Çevre ve Şehircilik Bakanlığınca 06.03.2014 tarihinde onaylanan 1/5000 ölçekli nazım imar planı ve 1/1000 ölçekli uygulama imar planı değişikliğinin, ...sayılı ada yönünden iptali istenilmiştir.
 
 …
@@ -66,6 +70,8 @@ Bu durumda yerinde yeniden keşif ve bilirkişi incelemesi yaptırılmak suretiy
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin …
 
 ## Danıştay 6. D. 2021/9038 E., 2022/10880 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/880165700)
 
 Kocaeli İli, Kartepe İlçesi, ... Köyü, ... parsel sayılı taşınmazın konut alanı olarak planlanmasına yönelik yapılan 30.01.2019 tarihli 1/5000 ölçekli nazım imar planı ve 16.04.2019 tarihli 1/1000 ölçekli uygulama imar planı değişikliği teklifinin zımnen reddine ilişkin işlemler ile meri Kocaeli Büyükşehir Belediye Meclisinin ... tarih, ... sayılı, ... tarih, ... sayılı ve ... tarih, ... sayılı kararı ile onaylanan 1/5000 ölçekli revizyon nazım imar planı ve Kocaeli Büyükşehir Belediye Meclisinin ... tarih ve ... ve ... tarih ve ... sayılı meclis kararı ile onaylanan 1/1000 ölçekli uygulama imar planı revizyonunun iptali istenilmiştir.
 
@@ -92,6 +98,8 @@ Davanın yukarıda özetlenen gerekçeyle kısmen reddine, kısmen süre aşım�
 
 ## Danıştay 6. D. 2019/16131 E., 2022/10767 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/889728000)
+
 Gaziantep ili, Şehitkamil ilçesi, ... Mahallesi, ... Mevkii, ... parsel sayılı taşınmazın bulunduğu alanda 1/5000 ölçeklli ilave nazım imar planı yapılmasına ilişkin Gaziantep Büyükşehir Belediye Meclisinin ... tarih ve ... sayılı kararının iptali istenilmiştir.
 
 …
@@ -111,6 +119,8 @@ Davacının talebinin kabul edilmesi halinde nüfus artışına sebep olacak şe
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:...
 
 ## Danıştay 6. D. 2020/9736 E., 2022/10428 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/875253600)
 
 Davacı, dava konusu işlem ile kentsel gelişme alanı olarak planlanan alanın tamamının 3. derece doğal sit alanı, 35.000 m2'sinin 1. ve 3. derece arkeolojik sit alanı olduğu, alanda 3 adet tescilli anıt yapı bulunduğu, 2863 sayılı Kültür ve Tabiat Varlıklarını Koruma Kanununun "Kamulaştırma" başlıklı 15. maddesinin 1.fıkrasının (a) bendinde, kısmen veya tamamen gerçek ve tüzel kişiler mülkiyetine geçmiş olan korunması gerekli taşınmaz kültür ve tabiat varlıkları ile koruma alanlarının Kültür ve Turizm Bakanlığınca hazırlanacak programlara uygun olarak kamulaştırılacağının hüküm altına alındığı, davaya konu parsellerin halihazırda Maliye Hazinesine kayıtlı ve kamu elinde olduğu ve korunması gerekli kültür ve tabiat varlığı olarak tescilli olduğu halde yapılaşmaya açılarak özelleştirilecek olmasının 2863 sayılı Kanuna aykırı olduğu, 09.03.2011 onay tarihli Aydın-Muğla-Denizli Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planında yüzölçümü 1,1 milyon m2'nin üzerinde olan davaya konu 9 adet parselin yaklaşık 690.000m2'sinin “ağaçlandırılacak alan”, 290.000m2'sinin “bölge parkı/büyük kentsel yeşil alan” ve 70.000m2'sinin “arıtma tesisi” olarak, 30.000m2'sinin ise “doğal ve ekolojik
 yapısı korunacak alan” olarak belirlendiği, davaya konu işlemlerden çevre düzeni planı (ÇDP) değişikliğinde ağaçlandırılacak alanın 188.000 m2'ye düşürüldüğü, 885.000 m2 alanın kentsel gelişme alanı olarak planlanarak imara açıldığı;
@@ -133,6 +143,8 @@ alınması, yaşam alanını deniz kıyısına eriştiren eksenlerin kıyıdaki 
 1\. 2577 sayılı İdari Yargılama Usulü Kanununun "İvedi Yargılama Usulü" başlıklı 20/A maddesi kapsamında kalan dava konusu işlemin İPTALİNE …
 
 ## Danıştay 6. D. 2021/7410 E., 2022/10145 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/863906900)
 
 İstanbul İli, Avcılar İlçesi, … Mevkii, … pafta, … parsel sayılı taşınmaza yönelik Avcılar Belediye Meclisinin … tarihli, … sayılı kararı ve İstanbul Büyükşehir Belediye Meclisinin … tarihli, … sayılı kararıyla onaylanan 1/1000 ölçekli ... Mahallesinde Kalan Bölüme Ait 3.Etap Uygulama İmar Planının ve dayanağı İstanbul Büyükşehir Belediye Meclisinin … tarihli, … sayılı kararıyla onaylanan 1/5000 ölçekli Avcılar İlçesi Tem ve D-100 Karayolları Arası Nazım İmar Planının iptali istenilmiştir.
 
@@ -159,6 +171,8 @@ Dava konusu işlemlerin yukarıda özetlenen gerekçeyle iptaline ilişkin temyi
 
 ## Danıştay 6. D. 2021/5654 E., 2022/9968 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/873418700)
+
 İstanbul ili, Büyükçekmece ilçesi, ... Mahallesi, ... pafta, ... parsel sayılı taşınmazı kapsayan alanda İstanbul Büyükşehir Belediye Meclisinin ... tarih ve ... sayılı kararı ile onaylanan ... Mahallesi Güneyi 1/5000 ölçekli Nazım İmar Planı ile bu plana yapılan itirazın zımnen reddine ilişkin işlemin iptali istemiyle açılmıştır.
 
 …
@@ -174,6 +188,8 @@ Bu durumda, 1/100.000 ölçekli İstanbul İl Çevre Düzeni Planına ve bu plan
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin …
 
 ## Danıştay 6. D. 2020/3580 E., 2022/9327 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859013600)
 
 Davacılara ait İstanbul ili, Sarıyer ilçesi, … Mahallesi, … pafta, … ada, … ve … parsel sayılı taşınmazlara komşu alanda bulunan kamu hisselerinin diğer hisseler ile birlikte kat karşılığı inşaat sözleşmesine konu edilmesine, bu uygulama için belediye başkanlığı merciine onay verilmesine ve belediye encümenine yetki verilmesine dair … tarihli, … sayılı Şişli Belediye Meclis kararının ve bu kararın dayanağı olan 1/5000 ölçekli mevzii imar planının onayına ve değişikliğine ilişkin … tarihli, … sayılı ve … tarihli, …sayılı İstanbul Büyükşehir Belediye Meclis kararları ile 07.12.2007 onay tarihli 1/5000 ölçekli mevzii imar planı plan notu değişikliğinin iptali istenilmiştir.
 

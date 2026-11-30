@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2019/19133 E., 2021/6858 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/687438200)
+
 İstanbul İli, Bakırköy İlçesi, … Mahallesi, … pafta, … ada, … parsel sayılı taşınmazda ruhsat ve eki mimari projeye aykırı imalatlar yapıldığından bahisle 3194 sayılı İmar Kanununun 32. maddesi uyarınca yapı tatil tutanağı düzenlenmesine ilişkin … günlü, … cilt numaralı Bakırköy Belediye Başkanlığı İmar ve Şehircilik Müdürlüğü işleminin iptali istemiyle açılan davada, dava konusu işlemin iptali yolundaki İdare Mahkemesi kararının Danıştay Ondördüncü Dairesinin 28/02/2017 tarih ve E:2016/3504, K:2017/1108 sayılı kararıyla bozulması üzerine bozma kararına uyularak, davanın reddi yolunda … İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
 
 …
@@ -31,6 +33,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 ... İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı karar ve dayandığı gerekçe hukuk ve usule uygun olup, bozulmasını gerektirecek bir sebep bulunmadığından, temyiz isteminin reddi ile anılan kararın ONANMASINA …
 
 ## Danıştay 6. D. 2019/18780 E., 2021/5197 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/676893400)
 
 Para cezasına ilişkin encümen kararının iptali, yıkıma ilişkin encümen kararı yönünden ise davanın reddi yolunda verilen İdare Mahkemesi kararının redde ilişkin kısmının temyiz edilmesi üzerine Danıştay Ondördüncü Dairesinin 07/03/2019 tarih ve E:2018/2750, K:2019/1669 sayılı kararıyla bozulması üzerine bozma kararına uyularak, temyize konu karar ile konusu kalmayan dava hakkında karar verilmesine yer olmadığına karar verilmiştir.
 
@@ -50,6 +54,8 @@ Konusu kalmayan dava hakkında karar verilmesine yer olmadığı yolundaki … �
 
 ## Danıştay 2. D. 2021/211 E., 2021/4173 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/768448500)
+
 …
 
 .... İdare Mahkemesinin ...günlü, E...., K:...sayılı kararıyla; davacının işyerini ruhsatsız olarak çalıştırıldığı tespit edildiğinden, 1608 sayılı Yasa'nın 1. maddesinin 1. fıkrası uyarınca belediye meclisi ve encümenlerinin kendilerine kanun, nizam ve talimatnamelerin verdiği vazife ve yetki çerçevesinde verdikleri kararlara aykırı hareket edenlerle belediye kanun, nizam ve talimatnamelerinin men veya emrettiği fiileri işleyenlere veya yapmayanlara belediye encümenince Kabahatlar Kanunu'nun 32. maddesine göre para cezası verebileceği açık olduğundan, bu kapsamda verilen idari para cezasında hukuka aykırılık bulunmadığı gerekçesiyle 1608 sayılı Kanun'un 1. maddesi uyarınca davacıya 320,00-TL idari para cezası verilmesine ilişkin kısım yönünden davanın reddine;
@@ -66,6 +72,8 @@ KARŞI TARAFIN CEVABI : İmar barışı kapsamında yapı kayıt belgesi alınd�
 2\. ...Bölge İdare Mahkemesi .... İdari Dava Dairesince verilen ...günlü, E:..., K:...sayılı kararın, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinin 2/b fıkrası uyarınca BOZULMASINA …
 
 ## Danıştay 6. D. 2019/2355 E., 2021/2261 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/659858000)
 
 …
 
@@ -89,6 +97,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2020/8245 E., 2020/12071 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/637239600)
+
 …
 
 … İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararda; yıkıma ilişkin encümen kararı yönünden davanın reddine, para cezasına ilişkin encümen kararı yönünden ise 3194 sayılı Kanunun 42/2. maddesinin (a) bendi uyarınca hesaplanan temel para cezası ile aynı maddenin (c) bendinin 6.,8. ve 12. alt bentlerinin artırımlı uygulanmasına ilişkin kısmı yönünden kısmen davanın reddine; (c) bendinin 4. ve 13. alt bentlerinin artırımlı uygulanmasına ilişkin kısmı yönünden dava konusu işlemin iptaline karar verilmiştir.
@@ -111,6 +121,8 @@ Yukarıda özetlenen gerekçeyle dava konusu işlemin kısmen iptali, kısmen da
 
 ## Danıştay 6. D. 2019/10020 E., 2020/11686 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/784952300)
+
 Davanın reddine ilişkin kararın, Danıştay Ondördüncü Dairesinin 26/05/2016 tarihli, E:2014/1006, K:2016/4473 sayılı kararıyla; uyuşmazlığın çözümünün özel ve teknik bilgi gerektirdiği, yapı tatil zaptı ile tespit edilen tadilatların ruhsat ve eki projeye aykırı olup olmadığı, ruhsat gerektirip gerektirmediği, para cezasının usulüne uygun hesaplanıp hesaplanmadığı hususlarını açıklığa kavuşturmak amacıyla mahallinde keşif ve bilirkişi incelemesi yapılmak suretiyle karar verilmesi gerektiği gerekçesiyle bozulmuş, davalı idarenin kararın düzeltilmesi başvurusu üzerine ise, Danıştay Ondördüncü Dairesinin 02/02/2017 tarihli, E:2016/11291, K:2017/490 sayılı kararıyla;
 Danıştay Ondördüncü Dairesinin anılan kararının para cezasına ilişkin kısmı kaldırılarak, tüm imalatlar yönünden ayrım yapılmaksızın 3194 sayılı Kanunun 42. maddesinin 2. fıkrasının (a) bendine göre idari para cezası verildiği, ancak yapı tatil tutanağında belirtilen imalatlardan bir kısmının 42. maddenin 2. fıkrasının (b) bendine göre hesaplanması gerektiği, dava konusu işlemin para cezasına ilişkin kısmının hukuka uygun olmadığı gerekçesiyle bozulmasına, işlemin yıkıma ilişkin kısmı yönünden karar düzeltme isteminin ise reddine karar verilmiş, … İdare Mahkemesinin … tarihli, E:…, K:… sayılı kararıyla; bozma kararına uyularak dava konusu işlemin idari para cezasına ilişkin kısmının iptaline karar verilmiştir.
 
@@ -123,6 +135,8 @@ Bununla birlikte; davacının .. tarihinde Mahkeme kayıtlarına giren dilekçes
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize konu … İdare Mahkemesinin …. tarih ve E:….
 
 ## Danıştay 6. D. 2020/5899 E., 2020/10715 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/621146700)
 
 …
 
@@ -154,6 +168,8 @@ Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 4. CD 2024/9652 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1084487200)
+
 İmar Kanunu'nun geçici 16. maddesinde yer verilen imar barışı düzenlemesinin, kentsel dönüşüm uygulamalarının finansal kaynağını yaratmak üzere, imar düzenine aykırı yapıları kayıt altına alarak ve yapı sahiplerine kentsel dönüşüm uygulamasına kadar yapıyı geçici olarak kullanma imkanı sağlamak şeklindeki sınırlı amacı, aynı Kanun'un 4. maddesindeki özel kanunlarda belirlenen yerlerde İmar Kanunu'nun sadece özel kanunlara aykırı olmayan hükümlerinin uygulanabileceğine ilişkin amir hüküm ile Anayasa ve özel yasalardaki düzenlemeler dikkate alındığında, yapılaşmanın kesin olarak yasaklandığı yerlerin imar barışı kapsamı dışında kaldığı, Anayasa ve özel düzenlemeler ile ayrıca koruma altına alındığı için geçici 16. maddenin 9 ve 11. fıkralarında yapı kayıt belgesi alınamayacak alanlar arasında sayılmadığı, bu amir hükümlere aykırı olarak verilen yapı kayıt belgelerinin, ruhsatsız yapıların kayıt altına alınmasını sağlamakla birlikte mutlak korunması gerekli alanlarda kalan inşai ve fiziki müdahaleleri hukuka uygun hale getirmeyeceği ve imar kirliliğine neden olma suçunun oluşumunu engellemeyeceği gözetilmeden, Tahtalı Barajı dere mutlak koruma alanı içerisinde kalan taşınmaza bina
 yapan sanığın mahkumiyeti yerine yapı kayıt belgesi alındığından bahisle yasal ve yerinde görülmeyen gerekçeyle kamu davasının düşmesine karar verilmesi, hukuka aykırı bulunmuştur.
 
@@ -162,6 +178,8 @@ yapan sanığın mahkumiyeti yerine yapı kayıt belgesi alındığından bahisl
 Gerekçe bölümünde açıklanan nedenle katılanlar vekillerinin temyiz istemleri yerinde görüldüğünden Bölge Adliye Mahkemesi'nin kararının 5271 sayılı Kanun'un 302 nci maddesinin ikinci fıkrası gereği, Tebliğnameye aykırı olarak, oy birliğiyle BOZULMASINA …
 
 ## Yargıtay 4. CD 2024/7732 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1059684100)
 
 İlk Derece Mahkemesince, sanık hakkında, imar kirliliğine neden olma suçundan, 5271 sayılı Kanun'un 223 üncü maddesinin ikinci fıkrasının (a) bendi uyarınca beraatine karar verilmiştir.
 
@@ -175,6 +193,8 @@ Gerekçe bölümünde açıklanan nedenle, Adana Bölge Adliye Mahkemesi 5. Ceza
 
 ## Yargıtay 4. CD 2024/7676 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1059613300)
+
 Sanık müdafiinin temyiz isteği; kararın usul ve yasaya aykırı olduğuna, yapı kayıt belgesinin hukuka aykırı olarak iptal edildiğine, eksik araştırma ile karar verildiğine ve resen dikkate alınacak sebeplerle kararın bozulmasına ilişkindir.
 
 …
@@ -183,6 +203,8 @@ Gerekçe bölümünde açıklanan nedenlerle Yerel Mahkemenin kararında sanık 
 
 ## Yargıtay 4. CD 2024/7220 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1056851200)
+
 Dosya içerisindeki yapı kayıt belgesi ve tüm dosya kapsamı karşısında, sanık hakkında düşme kararı verilmesine ilişkin Mahkemenin takdir ve gerekçesinde hukuka aykırılık görülmemiştir.
 
 …
@@ -190,6 +212,8 @@ Dosya içerisindeki yapı kayıt belgesi ve tüm dosya kapsamı karşısında, s
 Gerekçe bölümünde açıklanan nedenlerle İzmir Bölge Adliye Mahkemesinin kararında katılan vekili tarafından öne sürülen temyiz sebepleri ve 5271 sayılı Kanun'un 289 uncu maddesinin birinci fıkrasıyla sınırlı olarak yapılan temyiz incelemesi sonucunda hukuka aykırılık görülmediğinden 5271 sayılı Kanun'un 302 nci maddesinin birinci fıkrası gereği, Tebliğnameye uygun olarak, oy birliğiyle TEMYİZ İSTEMİNİN ESASTAN REDDİ İLE HÜKMÜN ONANMASINA …
 
 ## Yargıtay 3. HD 2024/691 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1011150400)
 
 Davacı vekili; davacı adına kayıtlı taşınmaza yapı kayıt belgesi ile su aboneliği tesis edildiğini, Anamur Belediye Başkanlığının 04.04.2019 tarihinde söz konusu yapıyı 3194 sayılı İmar Kanunu hükümlerine göre mühürlediğini ve akabinde yapı hakkında yıkım kararı verdiğini, bu kararlar hakkında idare mahkemesinde idari işlemin iptali davaları açtıklarını, derdest olan davalarda kesinleşmiş nihai bir kararın bulunmadığını, yürütmeyi durdurma kararının da bulunmadığını, buna rağmen müvekkilinin içme suyunun 27.09.2019 tarihinde davalı idareye bağlı ekiplerce kesildiğini, içme suyunun kesileceğine dair herhangi bir tebliğ yapılmadığını, müvekkilin borcunun bulunmadığını belirterek, taşınmazın su aboneliğine yapılan haksız müdahalenin men'ine karar verilmesini talep etmiştir.
 
@@ -207,6 +231,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 4. CD 2023/21416 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/945576800)
+
 Sanık savunması, ... İmar ve Şehircilik Müdürlüğü'nün 19.02.2021 tarihli yazısı ve ekinde yer alan yapı kayıt belgesi, bilirkişi raporu ile tüm dosya kapsamı bütün olarak değerlendirildiğinde Yerel Mahkemenin inanç ve takdirinde hukuka aykırılık bulunmamıştır.
 
 …
@@ -215,6 +241,8 @@ Gerekçe bölümünde açıklanan nedenlerle Yerel Mahkemenin kararında katıla
 
 ## Yargıtay 4. CD 2023/21017 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/966977600)
+
 Sanığın, davaya konu taşınmaz üzerinde yapmış olduğu bina vasfındaki inşai faaliyetinden dolayı yapı kayıt belgesi alması karşısında, düşme kararı verilmesine ilişkin Mahkemenin takdir ve gerekçesinde hukuka aykırılık görülmemiş, katılan vekilinin temyiz nedenlerine de itibar edilmemiştir …
 
 …
@@ -222,6 +250,8 @@ Sanığın, davaya konu taşınmaz üzerinde yapmış olduğu bina vasfındaki i
 Gerekçe bölümünde açıklanan nedenle Yerel Mahkemenin kararında katılan ... vekili tarafından öne sürülen temyiz sebepleri ve dikkate alınan sair hususlar yönünden herhangi bir hukuka aykırılık görülmediğinden temyiz sebeplerinin reddiyle hükmün, Tebliğname'ye uygun olarak, oy birliğiyle ONANMASINA …
 
 ## Yargıtay 7. HD 2023/6071 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/987909700)
 
 Davacı vekili dava dilekçesinde; 115 ada 52 parsel sayılı taşınmazın davacı Hazine adına kayıtlı olduğunu, davalının bu taşınmazda iki katlı kaçak inşaat yapmak suretiyle haksız işgalci konumunda bulunduğunu belirterek, el atmanın önlenmesine ve yapıların yıkılmasına karar verilmesini talep etmiştir.
 

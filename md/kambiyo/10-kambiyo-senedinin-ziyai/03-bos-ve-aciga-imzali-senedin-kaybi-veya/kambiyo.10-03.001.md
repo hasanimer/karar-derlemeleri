@@ -32,6 +32,8 @@ e) Dünyadaki tüm ülkeler gibi, mehaz yasaların alındığı İsviçre, İtal
 
 ## Yargıtay HGK 2019/1395 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579206600)
+
 Davalı vekili, husumetin çek hamiline karşı yöneltilmesi ve hukuki yolların tüketilmesi gerektiğini, keşidecinin ödemeden men talimatı veremeyeceğini, davacının çek karnesini çaldırdığını bildirdiğini, ancak mahkeme kararı veya tedbir kararı ibraz etmediğini savunarak, davanın reddini istemiştir.
 
 Mahkemece, Dairemiz bozma ilamına uyularak, iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre, davacının, çekin çalındığı hususunda ilgili zabıta birimlerine müracaat ettiği, davalı bankaya da müracaat ederek önlem alınmasını istediği, 6762 sayılı TTK'nın 711/son maddesi yürürlükten kaldırıldığından davacının bahse konu başvuruları dışında şahsen yapabileceği bir şey olmadığı, bu nedenle davacıya müterafik kusur izafe edilemeyeceği, zararın davalı bankanın özen borcuna aykırı hareketinden kaynaklandığı gerekçesiyle davanın kabulü ile 3.110,00 TL'nin faiziyle tahsiline karar verilmiştir.
@@ -46,6 +48,8 @@ Yukarıda yapılan açıklamalar ışığında somut olay değerlendirildiğinde
 
 ## Yargıtay 11. HD 2023/1972 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/920386000)
+
 Davacı vekili dava dilekçesinde; Kızılay Derneği Marmara Afet Yönetimine ait Ziraat Bankası ... Şubesi nezdinde bulunan 1813389-6015 no.lu hesabın kapatılmak istenildiğini, bankanın, hesabın kapatılması için hesaba bağlı olan 18 adet çek yaprağının iadesini talep ettiğini, yapılan araştırma neticesinde söz konusu çeklerin bulanamadığını ve kaybolmak suretiyle zayi olduklarının anlaşıldığını ileri sürerek, davaya konu 18 adet çekin zayi nedeniyle iptaline karar verilmesini istemiştir.
 
 …
@@ -53,6 +57,8 @@ Davacı vekili dava dilekçesinde; Kızılay Derneği Marmara Afet Yönetimine a
 Mahkemenin yukarıda tarih ve sayısı belirtilen kararı ile senedin iptalini ancak senet üzerinde 6102 sayılı Türk Ticaret Kanunu'nun (6102 sayılı Kanun) 651 inci maddesinin ikinci fıkrası uyarınca hak sahibi olan kişinin talep edebileceği, somut olayda ise, iptal talep eden davacının senet üzerinde hak sahibi olan kişi değil, çek hesabı karşılığı çek karnesi verilen kişi olduğu ayrıca senedin zayi nedeniyle iptaline karar verilebilmesi için, iptali istenen senedin yasada öngörülen şekilde senet niteliğinde olması gerektiği, çekin şekil unsurların 6102 sayılı Kanunu’nun 780 inci maddesinde düzenlendiği, anılan düzenleme karşısında boş çek yaprağının senet niteliğinde olduğunun kabulünün mümkün olmadığı, belirtilen nedenlerle davacının aktif husumet ehliyetinin bulunmadığı gerekçesiyle, davanın aktif husumet yokluğundan reddine karar verilmiştir.
 
 ## Yargıtay 11. HD 2018/2362 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/419578300)
 
 Davacı vekili, müvekkiline ait çek defterinin bazı yapraklarının kaybolduğunu, boş çek yapraklarının kötüniyetli üçüncü kişilerin eline geçmesi halinde müvekkilinin zarara uğrayacağını ileri sürerek çek iptaline karar verilmesini talep ve dava etmiştir.
 
@@ -66,6 +72,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 11. HD 2016/9689 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/274814200)
+
 Davacı, ... ... ... Şubesi'ne ait çek koçanından 8 adet yaprağını kendisinin kullanıp ödediğini, diğer 16 adet boş çek yaprağını kaybettiğini, bu çek yapraklarının kötüniyetli kişilerin ellerine geçme ihtimalinin olduğunu, bu durumda malen ve hukuken sıkıntıya düşeceğini ileri sürerek çek yapraklarının iptali ile tedavülünün engellenmesine karar verilmesini talep ve dava etmiştir.
 
 Mahkemece tüm dosya kapsamına göre; davanın boş çek yaprakları için zayi nedeniyle iptal isteğine ilişkin olduğu, zayi nedeniyle iptal davası açma hakkının lehdar ve hamile tanınmış bir hak olduğu, davacının bu sıfatı taşımadığı, davacının çek keşidecisine karşı kambiyo senedine dayalı hakkının varlığını ispat etmek durumunda olan bir kişi olmadığının belirgin olduğu, talepte bulunanın taraf sıfatına sahip olmadığı gerekçesiyle davanın reddine karar verilmiştir.
@@ -77,6 +85,8 @@ Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesind
 SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacının bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 19. HD 2014/7164 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107004700)
 
 Davacı vekili, müvekkilinin davalıdan 08.11.2011 tarihinde tanesi 3.500,00 TL'den 8 adet dana aldığını, toplam 28.000,00 TL'nin 05.05.2012'de ödenmesi konusunda anlaşmaya varıldığını, okuma yazması olmayan müvekkilinin boş bonoya imza atıp davalıya verdiğini müvekkilinin iradesi hilafına aykırı olarak bonoya ödeme günü 15.04.2012 bedeli de 58.000 TL yazılmak suretiyle icra takibine konu yapıldığını, müvekkilinin okuma yazması olmadığı için tanık huzurunda imza, atması gerektiğini oysa bonoda tanık imzasının bulunmadığını ileri sürerek müvekkilinin 28.000 TL borç miktarını kabul etmesi nedeniyle geri kalan 30.000,00 TL'den borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
 
@@ -90,6 +100,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle hükmün davalı yararına BOZULMASINA �
 
 ## Yargıtay 11. HD 2012/5286 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1056390100)
+
 Davacı vekili, müvekkilinin Denizbank Ulus Şubesinden teslim aldığı çek karnesini kaybettiğini, müvekkili şirket tarafından bankaya ödemeden men talimatı verilmiş olsa da mezkur çek yapraklarının iadesi yapılmadan banka tarafından yeni çek karnesi verilmekten imtina edildiğini ileri sürerek, dava konusu çek yapraklarının kambiyo senedi vasfını kazanmadan zayi edilmiş olduğunun tespitini ve zayi edilen çeklerin iptalini talep ve dava etmiştir.
 
 Mahkemece, iddia ve dosya kapsamına göre; keşideci olan davacının bu davayı yasal olarak açamayacağı gerekçesiyle, davanın reddine karar verilmiştir.
@@ -102,6 +114,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 11. HD 2012/3821 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1049315600)
+
 Davacı şirket yetkilisi, davacı şirkete ait 6 adet çek yaprağının çalındığını iddia ederek çeklerin iptalini talep ve dava etmiştir.
 
 Mahkemece, iddia ve dosya kapsamına göre, zayi nedeniyle çek iptalinin keşideci tarafından istenemeyeceği, davacı keşidecinin aktif husumetinin bulunmadığı gerekçeleri ile davanın reddine karar verilmiştir.
@@ -112,6 +126,8 @@ SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacının bütün temyiz it
 
 ## Yargıtay 11. HD 2012/1810 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047276300)
+
 Davacı vekili, müvekkilinin T.İş Bankası'ndan aldığı boş çek yapraklarını kaybettiğini ileri sürerek, çeklerin iptalini talep ve dava etmiştir.
 
 Mahkemece, iddia ve dosya kapsamına göre, boş çeklerin kambiyo senedi vasfında olmadığı gerekçesiyle, davanın reddine karar verilmiştir.
@@ -121,6 +137,8 @@ Mahkemece, iddia ve dosya kapsamına göre, boş çeklerin kambiyo senedi vasfı
 Çekişmesiz yargı konusu olan ve kaybolduğu iddia edilen boş çek yapraklarının doldurulması halinde, davacı şirketin keşideci sıfatını taşıyacak olması nedeniyle, Dairemizin yerleşik uygulamasına göre, reddine karar verilmesi gereken bir davada, duruşma açılmasının sonuca etkisi olmayacaktır. Dolayısıyla, dosya üzerinde yapılan inceleme sonucu, davanın reddedilmiş olmasında, adil yargılanma hakkı ve hukuki dinlenilme hakkına aykırılıktan söz edilemeyecektir.
 
 ## Yargıtay 11. HD 2011/2981 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018174600)
 
 Davacı vekili, müvekkili şirketin işyerinde hırsızlık olayı olduğunu ve muhasebe elemanının kilitli çekmecesinin kilidi kırılarak içinde bulunan 36 adet boş çek yapraklarının çalındığını ileri sürerek, çeklerin ödenmemesi için tedbir kararı verilmesini ve çeklerin iptaline karar verilmesini talep etmiştir.
 
@@ -133,6 +151,8 @@ Dava, zayi nedeniyle iptal istemine ilişkin olup, mahkemenin kabulünün aksine
 SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının reddiyle sonucu itibariyle doğru bulunan kararın ONANMASINA …
 
 ## Yargıtay 12. HD 2008/6688 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/70536200)
 
 TTK.nun 688/7. maddesinde takip konusu belgenin kambiyo senedi niteliğini taşıması için (… senedi tanzim edenin imzasını) içermesi zorunludur. Anılan maddede sorumluluk için sadece imzadan söz edilmiş, birden fazla imzanın bulunması koşul olarak kabul edilmemiştir. Kaşe üzerine atılan imzanın borçlu şirket adına, açığa atılan imzanın ise şahsen atıldığının kabulü gerekir. Açığa atılan imzanın şirket yetkilisi tarafından atılmamış bulunması, imzayı atan şahsı sorumluluktan kurtarmaz. (TTK.nun 614. maddesi gereğince senedin ön yüzüne atılan keşideci imzası dışındaki imzalar aval hükmündedir.)
 
@@ -195,6 +215,8 @@ Davacı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun
 
 ## Kayseri BAM 6. HD 2026/828 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203435500)
+
 Davacı şirket yetkilisi tarafından ilk derece mahkemesine sunulan istinaf başvuru dilekçesinde özetle; 11/02/2026 tarihinde çantayla birlikte kaybetmiş olduğu boş 9 adet çek koçanının iptali ile işlemlerinin durdurulması talebine karşılık 2.Asliye Ticaret Mahkemesinin red kararının, açılmış olan hasımsız davanın usul yönünden red kararının kaldırılmasına, çek koçanlarının iptal edilmesini ve işlemlerin durdurulmasını talep etmiştir.
 
 …
@@ -211,6 +233,8 @@ Ayrıca, boş çek yaprakları da kıymetli evrak niteliğinde olmadığından, 
 
 ## Adana BAM 9. HD 2026/603 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201914700)
+
 Davacı vekili 04/08/2025 tarihli beyan dilekçesinde özetle, dava dilekçesi ekinde sunmuş olunan ... Bankası A.Ş. ... Şube Müdürü onaylı kaybolan çek koçanlarının içinde bulunan çeklerin boş olarak kaydedildiğini, çek seri numaralarına ait liste ile de anlaşılacağı üzere sıralı çekler olduğunu, ilgili liste Halkbankası ... şubesi tarafından müvekkile verilip kaşe imza ile onaylandığını, çeklerin müvekkili tarafından tedavüle sürülmeden önce boş halde kaybedildiğinden ilgili çeklerin ön ve arka yüzlerinin suretlerini mahkemeye fiziken sunmanın mümkün olmadığını, müvekkilinin iradesi dışında elinden çıkan çek koçanına ait çeklerin uygun bir teminat karşılığında ihtiyati tedbir kararı ile birlikte çeklerin iptaline karar verilmesini talep etmiştir.
 
 …
@@ -218,6 +242,8 @@ Davacı vekili 04/08/2025 tarihli beyan dilekçesinde özetle, dava dilekçesi e
 Somut olayda, davacı tarafından, çek koçanı içerisinde buluna çeklerin boş olarak kaybedildiğinin belirtildiği, boş çek yapraklarının çek vasfında olmadığı, kambiyo senedi vasfı bulunmayan boş çek yapraklarının iptalinin talep edilemeyeceği, kaldı ki, davacının keşideci olup, söz konusu çeklerin yetkili hamili de olmadığı, bu nedenle zayi nedeniyle çek iptali davası açamayacağı, mahkemece, davanın reddine ilişkin olarak verilen kararın usul ve yasaya uygun olduğu anlaşılmıştır.
 
 ## İzmir BAM 20. HD 2026/308 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201463600)
 
 Davalı vekili cevap dilekçesinde özetle; davacı-borçlu aleyhine başlatılan kambiyo senetlerine mahsus haciz yolu ile takip yapıldığını ve ödeme emri gönderildiğini, (2022/3878 - Manisa 1. İcra Dairesi - İcra Dosyası) öncelikle dava dilekçesinde belirtilen iddialarının tümünün geçersiz olduğunu, kambiyo senetleri illetten mücerret senetler olduğunu asıl borç ilişkisinden bağımsız bir borcu ifade ettiğini, davaya konu somut olayda imzaların Borçlu-Davacıya ait olduğunu, gerçek bir kambiyo borç ilişkisini içerdiğini, dava dilekçesinde bahsedilen İzmir 17.
 
@@ -236,9 +262,13 @@ Davacı vekilinin İzmir 7. Asliye Ticaret Mahkemesi'nin 2022/556 Esas - 2022/10
 
 ## Samsun BAM 3. HD 2026/234 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192262500)
+
 Dosya kapsamı birlikte değerlendirildiğinde; Davacı tarafça zayi olduğu iddia edilen dava konusu çek yapraklarının keşideci tarafından doldurulmamış boş çek yaprakları olduğu, keşide tarihi ve miktar kısımlarının boş olduğu, imza ve kaşe ihtiva etmediği, davacının beyanlarına göre mevcut hali ile dava konusu çeklerin TTK.'ndaki yasal unsurları taşımadıklarından, kambiyo senedi (çek) niteliğinde de sayılamadığı, davacının hamil değil, çek hesabı sahibi olduğu, hesap sahibinin boş çekler için ödeme yasağı talebinde bulunamayacağından talebin reddine dair mahkeme gerekçesinde isabetsizlik bulunmadığı, kararda usul ve yasaya aykırı bir yön bulunmadığı anlaşılmakla, davacı vekilinin istinaf kanun yolu başvurusunun HMK'nın 353/(1)-b-1. maddesi gereğince esastan reddine karar vermek gerekmiş, aşağıdaki şekilde hüküm kurulmuştur.
 
 ## Kayseri BAM 6. HD 2026/88 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187904500)
 
 Dolayısıyla mahkemece verilen usulden ret kararı hatalıdır. Çünkü banka mevzuatında çek defterini kesin olarak kapatma yetkisi mahkeme kararına bağlıdır. Bu sebeple kötüye kullanım riskinden dolayı, taciri koruma niteliğindeki iyi niyetli başvurumuzun ve dosyaya ilişkin ihtarname vs delillerimizin ve banka belgelerimizin incelenmeden usulden ret kararı vermesi hatalıdır. Bozulması gerekir. 2. Keşidecinin korunmaya değer hukuki menfaati bulunmaktadır. Aktif dava ehliyeti vardır.Boş çek yapraklarının kaybolması durumunda: Çek sonradan doldurularak haksız şekilde tedavüle sokulabilir, …
 
@@ -247,6 +277,8 @@ Dolayısıyla mahkemece verilen usulden ret kararı hatalıdır. Çünkü banka 
 KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 21/11/2025 tarih ve 2025/1051 E - 2025/986 K sayılı nihai kararının usul ve esas yönünden hukuka uygun olduğu anlaşılmakla davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Samsun BAM 3. HD 2025/1411 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183676400)
 
 Bu açıklamalar uyarınca somut olaya gelindiğinde; davacının, zayi nedeniyle iptali istenilen boş çek yağrağı kıymetli evrak niteliği taşımadığından bu madde kapsamında iptali istenemez.
 
@@ -265,6 +297,8 @@ Talep edenin ilk derece mahkemesi kararına ilişkin istinaf başvurusunun HMK'n
 
 ## İzmir BAM 17. HD 2025/1319 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163053600)
+
 Somut olayda; talep edenin bilgisi ve rızası dışında elinden çıkan yaklaşık boş çek yapraklarının kötü niyetli şahısların eline geçme ihtimali olduğundan, çek yapraklarının ihtiyati tedbir ile teminatsız 6 ay süre ile ödeme yasağı konulmasına dair tedbir kararı verilmesi talebi değerlendirildiğinde; davayı sonuçlandırıcı ve çözümleyici nitelikte ihtiyati tedbir kararı verilemeyeceği..." gerekçesi ile; İhtiyati tedbir talebinin reddine karar verilmiş, verilen bu karara karşı ihtiyati tedbir talep eden vekili tarafından istinaf kanun yoluna başvurulmuştur.
 
 …
@@ -272,6 +306,8 @@ Somut olayda; talep edenin bilgisi ve rızası dışında elinden çıkan yakla�
 İzmir 6. Asliye Ticaret Mahkemesi'nin 27.05.2025 tarih ve 2025/812 Değişik İş Esas 2025/812 D.İş Karar sayılı ihtiyati tedbir talebinin reddine ilişkin DEĞİŞİK İŞ KARAR, usul ve esas yönünden hukuka uygun bulunduğundan ihtiyati tedbir talep eden vekilinin istinaf kanun yolu başvurusunun HMK'nın 353/(1)-b-1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## Kayseri BAM 6. HD 2025/1211 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1156308200)
 
 Davacı vekili tarafından sunulan dava dilekçesinde özetle; Müvekkili şirketin, Türkiye İş Bankası A.Ş. ...Şubesinde bulunan ... ıban numaralı hesabı üzerinden çıkarılan ..., ..., ..., ... ve ... seri numaralı bedel kısmı ve keşide tarihi boş olan 1997 yılında basılmış kıymetli evrak niteliği olmayan 5 adet çekin kaybolduğunu, müvekkili şirketin 1997 yılındaki imzaya yetkili temsilcisi ...'ın ise vefat ettiğini, şu anda şirketi mirasçılarının yönettiğini, davaya konu çeklerin varlığının müvekkili şirket mevcut hissedarları tarafından banka hesabının kapatılmak istenmesi üzerine öğrenildiğini, şirket yetkilileri tarafından yapılan şirket için ve ...'ın evinde yapılan araştırmalarda dava konusu çekler bulunamadığını, T. İş Bankası A.Ş. ...Şubesi’nin ...
 

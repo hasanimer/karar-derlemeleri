@@ -57,6 +57,8 @@ karşılaştırması yapılarak değerinin tespit edilerek faizi ile birlikte da
 
 ## Yargıtay 5. HD 2025/18245 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206972100)
+
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; asıl ve birleştirilen davaların kabulüne karar verilmiştir.
 
 …
@@ -73,6 +75,8 @@ Belediyesi adına tapuya tesciline karar verilmesi gerekirken, bu kısımlardaki
 yapılan inceleme sonucunda; Mahkeme kararının hüküm fıkrasının (2) numaralı bendinin ikinci parargrafında yeralan “512,12” sayısının çıkartılmasına, yerine “1.705,91” sayısının, devamla (6) numaralı bendin, (a) harfli alt bendinde yeralan “ 9.200,00” sayısının çıkartılmasına, yerine “ 55.135,47” sayısının, (b) harfli alt bendinde yeralan “9.200,00” sayısının çıkartılmasına, yerine “23.029,37” sayısının, devamla mükerrer (2) numaralı bendin (a) harfli alt bendinin çıkartılmasına, yerine “Karar tarihi itibarıyla asıl dava yönünden alınması gerekli 25.438,31 TL harçtan peşin alınan 222,75 TL harcın mahsubu ile 25.215,56 TL bakiye karar ve ilam harcının davalı ...'ndan alınarak hazineye irat kaydına” cümlesinin, devamla (2) numaralı bendin birinci ve ikinci paragrafında tescile ilişkin bölümde yeralan “.. Bakanlığı” ibarelerinin çıkartılmasına, yerlerine ayrı ayrı olmak üzere “Hazine” kelimesinin yazılması, devamla karar başlığının davalı bölümünde (2) numara ile yeralan davalı ve vekillerinin karar başlığından çıkartılması ile karar başlığının asıl dava bölümünde yeralan “07.03.2016” tarihinin çıkartılması ile yerine “30.03.2011” tarihinin yazılması suretiyle DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 5. HD 2025/17499 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202949800)
 
 Davacı vekili dava dilekçesinde özetle; dava konusu .. ili, .. ilçesi, .. Mahallesi 396 62... parsel sayılı taşınmaza kamulaştırmasız elatıldığından, taşınmaz bedelinin davalı idareden tahsiline karar verilmesini talep etmiştir.
 
@@ -92,6 +96,8 @@ Davalı idare vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyl
 
 ## Yargıtay 5. HD 2025/16279 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200036600)
+
 Davacı vekili dava dilekçesinde özetle; davalı kurum tarafından kamulaştırılan .. ili, ..., ... 6 13... parsel sayılı taşınmazın kamulaştırma amacının ortadan kalktığını, bu nedenle söz konusu taşınmazın geri alım hakkının kullandırılmaması nedeniyle uğranılan zararın tazminini talep etmiştir.
 
 …
@@ -108,6 +114,8 @@ Büyükşehir Belediye Başkanlığının 247,72 m²lik payının, yine bu parse
 Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 5. HD 2025/15016 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194657600)
 
 Davacı vekili dava dilekçesinde özetle, müvekkilinin Ankara ili, ..., ... Mahallesi 480 41... parsel sayılı taşınmazda hissedar olduğunu, bu taşınmazın imar planında ''... alanı'' olarak ayrıldığından tasarruflarının kısıtlandığını, kamulaştırmasız el atılan taşınmaz bedelinin yasal faizi ile birlikte davalı idareden tahsiline karar verilmesini talep etmiştir.
 
@@ -129,6 +137,8 @@ reddine karar verilmiştir.
 
 ## Yargıtay 5. HD 2025/13578 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187014600)
+
 Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile dava konusu taşınmazın 2014 onay tarihli 1/5000 ölçekli ... Planında kentsel rekreasyon alanı olarak düzenlendiği ve buna bağlı olarak yapılan 1/1000 ölçekli Uygulama İmar Planı ve ... nolu parselasyon planı kapsamında “Kentsel Rekreasyon Alanı” kullanımında olduğu, Ankara 3. İdare Mahkemesinin 2014/2161-2016/5559 sayılı kararı ile ... planının iptal edildiği, ancak 1/1000 ölçekli Uygulama İmar Planının ayakta olduğu, Büyükşehir Belediye Encümeninin 11.02.2019 tarihli ve 146 sayılı kararı ile onaylanan 1/5000 ölçekli ... planında aynı kullanım amacına tahsis edildiği, taşınmazın halen 1/1000 ölçekli uygulama imar planında "kentsel rekreasyon" alanı kullanımında bulunduğu, taşınmazın ...
 Genel Müdürlüğü tarafından kamulaştırmaya tabi tutulması nedeniyle ifraz gördüğü ve aynı ada 15, 16... parsellere tescil edildiği, kanal olarak kamulaştırmaya tabi tutulan bölümlerin 638 04... ve 17 parsel numarasını aldığı, ifrazla oluşan 15 parselin imar planında Kentsel Rekreasyon alanında kalıp yüzölçümünün 31.302,92 m²’ye düştüğü, 1/1000 ölçekli Uygulama İmar Planı yürürlükte olan bir taşınmazın plansız duruma düştüğünden söz edilmesine hukuken olanak bulunmadığı, uzun yıllar programa alınmayan imar planının hayata geçirilmemesi nedeniyle kamulaştırma ya da takas cihetine gitmeyen davalı idarece, pasif ve suskun kalınmak ve işlem tesis edilmemek suretiyle taşınmaza müdahale edildiği; bu haliyle idarenin, mülkiyet hakkının özüne dokunan ve bu eylemi ile kamulaştırmasız el koyma olgusunun gerçekleştiğinin kabulü gerektiği, adli yargının görevli olduğu anlaşıldığından işin esasına girilerek dava konusu taşınmazın arsa niteliğinde kabulü ile taşınmaza emsal karşılaştırması yapılarak birbirlerine üstünlük oranları kıyaslanmak suretiyle, taşınmazın paydaşları tarafından açılan ve yargı denetiminden geçerek kesinleşen dava dosyalarında belirlenen bedellerle uyumlu biçimde zeminine
 değer biçilerek belirlenen bedelin davalı idareden tahsiline, dava konusu 15 parsel sayılı taşınmazdaki davacı payının iptali ile davalı idare adına tesciline dair kararda bir isabetsizlik görülmediğinden davalı idare vekilinin istinaf başvurusunun esastan reddine karar verilmiştir.
@@ -138,6 +148,8 @@ değer biçilerek belirlenen bedelin davalı idareden tahsiline, dava konusu 15 
 Davalı idare vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 5. HD 2025/12878 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190355200)
 
 Davacılar vekilleri asıl ve birleştirilen dava dilekçelerinde özetle; dava konusu Antalya ili, ..., Mahallesi 87 87... parsel sayılı taşınmaza imar planında, kısmen kreş gündüz bakımevi kısmen de trafo alanı olarak belirtildiğini trafo alanı olarak da fiilen el atıldığını, bu nedenle taşınmazdaki davacılara ait payların bedelinin dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalı idarelerden tahsiline karar verilmesini talep etmiştir.
 
@@ -156,6 +168,8 @@ kanunun 3 üncü Maddesiyle 04.11.1983 tarihli 2942 sayılı kamulaştırma kanu
 
 ## Yargıtay 5. HD 2025/11747 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178335000)
+
 Davacılar vekili asıl ve birleştirilen dava dilekçelerinde özetle; müvekkillerinin paydaşı olduğu Ankara ili, ..., ... Mahallesi 48815 ada 1 parsel sayılı taşınmazın imar planında kreş ve anaokulu olarak ayrıldığını; ancak bugüne kadar herhangi bir kamulaştırma işlemi yapılmadığını, müvekkillerinin mülkiyet ve tasarruf hakkının elinden alınmış olduğunu, davalı idareye yapılan başvurularının sonuçsuz kaldığını ileri sürerek tespit edilen bedelin taraflarına ödenmesine karar verilmesini talep etmiştir.
 
 …
@@ -172,6 +186,8 @@ payının iptali ile Hazine adına tapuya tesciline karar verilmesinde usul ve e
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 5. HD 2025/8886 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1171105600)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kabulüne karar verilmiştir.
 
@@ -193,6 +209,8 @@ Davalı idare vekilinin temyiz itirazlarının kısmen kabulü ile temyiz olunan
 
 ## Yargıtay 5. HD 2025/4754 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1149051000)
+
 Davacılar vekili dava dilekçesinde özetle; dava konusu Ankara ili, ..., Çukurca Mahallesi, 26796 ada 1 parsel sayılı taşınmaza imar planında lise alanı olarak ayrılmak suretiyle el atıldığını ve bedelinin yasal faizi ile birlikte davalı idareden tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -209,6 +227,8 @@ bendinin (1) inci alt bendi uyarınca esastan reddine karar verilmiştir.
 Davalı idare vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 5. HD 2025/3795 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1142950400)
 
 Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile dava konusu taşınmazın 1995 tarihinde onaylı 1/1000 ölçekli uygulama imar planında kullanımı “spor alanı” iken Etimesgut Belediye Meclisinin 09.11.2012 tarihli kararı ile uygun görülen ve Ankara Büyükşehir Belediye Başkanlığının 09.01.2013 tarihli ve 27 sayılı kararıyla tadilen onaylanan imar planında "piknik, dinlenme, eğlence (rekreasyon) ve spor alanı" olarak ayrıldığı, plan gereğince minimum ifraz koşulunun 2.500 m² olarak belirlendiği, davacının müstakil imar hakkının bulunmadığı, Gençlik ve Spor Bakanlığı Spor Genel Müdürlüğünün 26.12.2011 tarihli ve 10528 sayılı yazısı ve Ankara Valiliği Gençlik Hizmetleri ve Spor İl Müdürlüğünün 04.01.2012 tarihli ve 181 sayılı yazılarıyla ''dava konusu taşınmaz üzerine tesis yapılmak suretiyle herhangi bir kamulaştırma yapılmasının planlanmadığı, bu nedenle plan değişikliği yapılarak bu alanın spor alanı dışına çıkarılması'' yönündeki talepleri de dikkate alındığında kamulaştırma yetki ve sorumluluğunun davalı İlçe Belediyesinde olduğu açık olup yapılan keşif sonucu alınan bilirkişi raporuna göre taşınmaz üzerinde herhangi bir yapı ve tesisin bulunmadığının
 bildirildiği, bu yönüyle fiilen el atma olgusunun gerçekleşmediği anlaşılmış ise de uzun yıllar programa alınmayan imar planının hayata geçirilmemesi nedeniyle kamulaştırma ya da takas cihetine gitmeyen davalı idarece, pasif ve suskun kalınmak ve işlem tesis edilmemek suretiyle taşınmaza müdahale edildiği, bu hâliyle idarenin, mülkiyet hakkının özüne dokunan ve onu ortadan kaldıran bu eylemi ile kamulaştırmasız el koyma olgusunun gerçekleştiğinin kabulü ile 2942 sayılı Kamulaştırma Kanunu'nun (2942 sayılı Kanun) Ek-1 maddesi uyarınca taşınmazın aynına ilişkin bu davaya bakmanın adli yargının görevi dahilinde olduğunun kabulünde bir isabetsizlik bulunmadığı gibi, arsa niteliğindeki taşınmaza emsal karşılaştırması yapılarak, dava konusu taşınmaz ile emsallerin vergi değerleri de kıyaslanarak, dava konusu taşınmazın yakınında bulunan taşınmazların paydaşları tarafından açılan davalarda saptanan değerlerin Yargıtay 5.

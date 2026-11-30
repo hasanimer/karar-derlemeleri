@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2023/5941 E., 2025/4249 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187773900)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; dosyanın ve mahallinde yaptırılan keşif ve bilirkişi incelemesi sonucu düzenlenen raporun birlikte değerlendirilmesinden uyuşmazlığa konu nazım imar planı revizyonu ve ilavesi ile dava konusu parsele getirilen kullanım kararlarının üst ölçekli plan kararlarına, şehircilik ilkelerine, planlama esaslarına, imar mevzuatına ve kamu yararına uygun olduğu sonucuna varılmıştır.
@@ -39,6 +41,8 @@ DANIŞTAY TETKİK HAKİMİ ...'NIN DÜŞÜNCESİ : 21/07/2020-19/08/2020 tarihle
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının yukarıda yer verilen gerekçe ile ONANMASINA …
 
 ## Danıştay 6. D. 2023/8492 E., 2025/3965 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191496700)
 
 Mülkiyeti davacılara ait Bursa İli, Mudanya İlçesi, ... Mahallesi, ... ada, ... ve ... parsel sayılı (... Mahallesi, ... ada, ... ve... parsel sayılı) taşınmazları da kapsayan alanda 1/1000 ölçekli Güzelyalı Revizyon Uygulama İmar Planının kabulüne ilişkin Mudanya Belediyesi Meclisinin ... tarih ve... sayılı kararı ve bu kararın tadilen onaylanmasına dair Bursa Büyükşehir Belediye Meclisinin ... tarih ve ... sayılı kararı ile anılan kararlara karşı askı süresinde yapılan ... tarih ve ... sayılı itirazın zımnen reddine dair işlem ve Bursa İli, Mudanya İlçesi, ... ve ... Mahallelerinin bir kısmını kapsayan alana ilişkin 1/5000 ölçekli Güzelyalı Nazım İmar Planı değişikliğinin kabul edilmesine dair Bursa Büyükşehir Belediye Meclisinin ... tarih ve ... sayılı kararı ile bu karara karşı askı süresinde yapılan ... tarih ve ... sayılı itiraz ve...tarihinde yapılan ek itirazın zımnen reddine dair işlemin iptali istenilmiştir.
 
@@ -80,6 +84,8 @@ Danıştay içtihatları ile parselasyon, ruhsat, imar durumu ve kamulaştırma 
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi... İdari Dava Dairesinin... tarih ve E:...
 
 ## Danıştay 6. D. 2021/9454 E., 2025/3629 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188028600)
 
 Temyize konu kararın usul ve hukuka aykırı olduğu iddiasıyla bozulması gerektiği ileri sürülmektedir.
 
@@ -127,6 +133,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay İdare Dava Daireleri Kurulu 2025/2931 E., 2025/2978 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203381900)
+
 Davacı tarafından, hükme esas alınan bilirkişi raporu ve ek raporun teknik ve bilimsel açıdan dikkate alınamayacağı, dava dosyasına sunulan uzman görüşünün dikkate alınması gerekirken alınmadığı, komşu alanda yapılaşmanın mevcut olduğu, alanın doğal ve ekolojik niteliği korunacak alan vasfında olmadığı, belirtilen nedenlerle temyize konu kararın bozulması gerektiği ileri sürülmektedir.
 
 …
@@ -144,6 +152,8 @@ Davanın reddine ilişkin Danıştay Altıncı Dairesinin temyize konu 28/04/202
 …
 
 ## Danıştay 6. D. 2023/3790 E., 2025/2791 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186204400)
 
 Kayseri ili, Kocasinan ilçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmazın kamulaştırma amacı doğrultusunda fuar alanı ve kamu hizmeti alanı olarak planlanması istemiyle yapılan başvurunun reddine ilişkin Kayseri Büyükşehir Belediyesi İmar ve Şehircilik Daire Başkanlığının ... tarih ve E.... sayılı işlemi ile Kayseri Büyükşehir Belediye Meclisinin ... tarih ve ... sayılı kararıyla kabul edilen 1/5000 ölçekli nazım ve 1/1000 ölçekli uygulama imar planı değişikliğinin ve Kayseri Büyükşehir Belediye Encümeninin ... tarih ve ... sayılı kararıyla kabul edilen parselasyon işleminin iptali istenilmektedir.
 
@@ -171,6 +181,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2021/5221 E., 2025/2651 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163705000)
+
 …
 
 ...
@@ -190,6 +202,8 @@ Bu durumda, somut olayda davacı tarafından uyuşmazlık konusu imar planına i
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:...
 
 ## Danıştay İdare Dava Daireleri Kurulu 2025/294 E., 2025/1899 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191082500)
 
 …
 
@@ -214,6 +228,8 @@ uygulanmaya konulması ile birlikte uygulama işlemi üzerine işlem ile birlikt
 
 ## Danıştay İdare Dava Daireleri Kurulu 2025/2540 E., 2025/1893 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189318600)
+
 1/5000 ölçekli nazım imar planı değişikliğinin 16/06/2022-18/07/2022 tarihleri arasında, 1/1000 ölçekli uygulama imar planı değişikliğinin ise 21/06/2022-20/07/2022 tarihleri arasında askıya çıkarıldığı, 1/1000 ölçekli uygulama imar planı değişikliğinin askıdan indirildiği tarihi takip eden, İdari Yargılama Usulü Kanunu'nun 20/A maddesinin 2. fıkrasının (a) bendi uyarınca 30 günlük dava açma süresinin son günü olan 19/08/2022 tarihinin adli tatile denk gelmesi, yine 1/5000 ölçekli nazım imar planı değişikliklerinin askıdan indirildiği tarihi takip eden aynı 30 günlük dava açma süresinin son günü olan 17/08/2022 tarihinin adli tatile denk gelmesi nedeniyle en son 07/09/2022 tarihine kadar açılması gereken davanın, 01/09/2022 tarihinde kayda giren dilekçe ile açıldığı anlaşıldığından, davalı idarelerin süreaşımı itirazında isabet bulunmadığı, …
 
 …
@@ -221,6 +237,8 @@ uygulanmaya konulması ile birlikte uygulama işlemi üzerine işlem ile birlikt
 Daire kararının, 1/5000 ölçekli nazım imar planı ve 1/1000 ölçekli uygulama ima planı ile getirilen ticaret alanı fonksiyonunun iptaline ilişkin kısmının BOZULMASINA …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2024/2795 E., 2025/1762 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189313000)
 
 İdari Yargılama Usulü Kanunu'nda genel dava açma süresinin başlangıcına esas alınan 60 gün olan zımni ret sürelerinin 08/07/2021 tarih ve 7331 sayılı Kanun değişikliği ile 30 gün olarak değiştirildiği, son derece dağınık mevzuat karşısında idari işlemlerde kanun yolu, mercii ve sürelerin belirtilmesinin hak arama hürriyetinin etkin biçimde kullanılabilmesi açısından zorunlu olması nedeniyle Anayasa'nın 40. maddesi hükmü uyarınca 08/07/2021 tarihinden sonra tesis edilen imar planı ve parselasyon işlemlerinde askı tutanaklarında, itiraz başvurusu olması halinde zımni ret süresinin 30 gün olduğu, askıdan iniş tarihinden itibaren 30 gün olan zımni ret süresinin son gününü izleyen günden sonra genel dava açma süresinin başlayacağı hususunun belirtilmesi gerektiği, bu hususun askı tutanağında belirtilmemesi halinde zımni ret süresinin, ilgililerce de bilindiğinin kabulü gereken genel zımni ret süresi olan 60 gün olarak uygulanması gerektiği, …
 
@@ -244,6 +262,8 @@ Davanın yukarıda özetlenen gerekçeyle süre aşımı nedeniyle reddine iliş
 
 ## Danıştay 6. D. 2023/4044 E., 2025/1463 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161593200)
+
 …
 
 ...İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda;... İdare Mahkemesince verilen davanın süreaşımı nedeniyle reddine ilişkin ... tarihli, E:..., K:... sayılı kararın istinaf edilmesi üzerine ...İdari Dava Dairesince verilen... tarih ve E:..., K:... sayılı kararın Danıştay Altıncı Dairesinin 06.10.2021 tarihli, E:2019/21289, K:2021/10900 sayılı kararıyla bozulması üzerine bozma kararına uyularak istinaf başvurusunun kabulüne, süre ret kararının kaldırılarak dosyanın gönderilmesi üzerine, dava dosyasındaki bilgi ve belgelerin birlikte değerlendirilmesinden, uyuşmazlık konusu nazım imar planının üst ölçekli planı olan 1/100.000 ölçekli çevre düzeni planı değişikliğinin iptaline karar verildiği, üst ölçekli planın dava konusu 1/25000 ölçekli nazım imar planının doğrudan dayanağı olduğu, dava konusu nazım imar planının sebep unsuru bakımından hukuka aykırı hâle geldiği belirtilerek dava konusu işlemin iptaline, davacılardan ...nun ise vefat etmesi nedeniyle anılan davacı bakımından dava dosyasının işlemden kaldırılmasına karar verilmiştir.
@@ -261,6 +281,8 @@ Dosyanın incelenmesinden, Antalya Büyükşehir Belediye Meclisinin ... tarih v
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi .... İdari Dava Dairesinin... tarih ve E:...
 
 ## Danıştay 6. D. 2023/5135 E., 2025/1284 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1154304600)
 
 Dava konusu taşınmaz üzerinde düzenli dikilmiş çok sayıda ağaç ve dört adet yapının bulunduğu, uyuşmazlık konusu 1/5000 ölçekli nazım ve 1/1000 ölçekli uygulama imar plan değişikliğinin hazırlık aşamasında bölgede yaşayanların talep, istek ve itirazlarına yönelik anket çalışması yapılmadığı, plan değişikliğinin bilimsel ve teknik bir gerekçeye dayanmadığı, parsele özel ve yoğunluk artırıcı nitelik taşıdığı, taşınmazın bulunduğu mahallede konut ihtiyacı bulunduğuna ilişkin bir verinin bulunmadığı, plan değişikliğiyle artan nüfusun ihtiyacı olan sosyal ve teknik alt yapı alanının ayrılmadığı, yine tanımlanan nüfustan kaynaklanan trafik ve otopark sorunlarına yönelik herhangi bir öneri getirilmediği, eşdeğer alan ayrılmadığı, bölgenin genel plan kurgusunun parsel bazında yapılan plan değişikliğiyle bozulduğu, 6.2. sayılı plan notunda park alanında kapalı otopark yapılabileceğinin öngörüldüğü, planda park alanı ayrılmış şekilde gösterilmişse de konut alanının ihtiyacı olan otoparkın da park alanında yapılacağının anlaşıldığı ve kapalı otoparkın inşaat emsaline dahil olup olmadığının belirli olmadığı iddialarıyla dava konusu plan değişikliklerinin hukuka aykırı olduğu ileri sürülerek
 iptali istenilmektedir.

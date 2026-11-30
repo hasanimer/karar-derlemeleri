@@ -120,6 +120,8 @@ Temyize konu ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin ... tarih ve
 
 ## Danıştay 6. D. 2023/8816 E., 2025/5478 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205068300)
+
 İstanbul ili, Şile ilçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmaz maliki tarafından, komşu ... sayılı parsel için davalı idarece düzenlenen ... tarihli, ... sayılı yapı ruhsatı ile ... tarihli, ... sayılı yapı kullanma izin belgesinin iptali istenilmiştir.
 
 …
@@ -171,6 +173,8 @@ Temyize konu ... Bölge İdare Mahkemesi ...İdare Dava Dairesinin ... tarih ve 
 
 ## Danıştay 4. D. 2025/927 E., 2025/4935 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194682400)
+
 İstanbul İli, Sarıyer İlçesi, ... Mahallesi, ... pafta, ... ada, ... parsel sayılı taşınmazda bulunan bodrum kat, zemin kat, 1 normal kat ve çatı arası seviyesindeki binada, izinsiz olarak 8 m x 4 m ebatlarında beton döküldüğü, çatının mahyadan 1 m yükseltilerek çatı arası hacminin arttırıldığı, yapının tüm katlarında iç tadilat yapıldığı hususlarının tespit edilmesi üzerine, tespit edilen izinsiz imalatların 2960 sayılı Boğaziçi Kanununun 13. maddesi uyarınca yıkılmasına ilişkin İstanbul Büyükşehir Belediye Encümeninin... tarih ve ...-... sayılı kararının iptali istenilmiştir.
 
 …
@@ -199,6 +203,8 @@ Bu durumda; dava konusu encümen kararının çatının mahyadan 1 m yükseltile
 
 ## Danıştay 4. D. 2025/985 E., 2025/4929 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194887700)
+
 İstanbul ili, Beykoz ilçesi, ... Mahallesi, ... pafta, ... ada, ... parsel sayılı taşınmaz üzerindeki yapı ruhsatı bulunmayan (ruhsatsız) mevcut yapıda imar mevzuatına aykırı olarak esaslı iç ve dış tadilat yapıldığından bahisle, 2960 sayılı Boğaziçi Kanunu'nun 11. ve 12. maddeleri uyarınca düzenlenen... tarih ve ... sıra numaralı yapı tatil tutanağı ile davalı idare tarafından yapılan inceleme neticesinde, ... tarih ve ... sıra numaralı yapı tatil tutanağı ile hakkında imar mevzuatına aykırı imalatlar tespit edilen yapının yasallığına ilişkin herhangi bir belge bulunmadığının anlaşıldığından bahisle, tespite konu yapının tamamının 2960 sayılı Bogaziçi Kanunu'nun 13 maddesinin birinci fıkrasının (a) bendi uyarınca yıktırılmasına ilişkin ... tarih ve .../... sayılı İstanbul Büyükşehir Belediye Encümeni kararının iptali istenilmiştir.
 
 …
@@ -220,6 +226,8 @@ Bu durumda; her ne kadar dava konusu işlemin dayanağı niteliğindeki yapı ta
 Temyize konu ... Bölge İdare Mahkemesi .... İdare Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının temyiz edilen kısmının BOZULMASINA …
 
 ## Danıştay 6. D. 2023/4148 E., 2025/4319 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188427200)
 
 Trabzon İli, Merkez, ... Mahallesi, ... ada, ... parsel sayılı taşınmaza ilave yapılaşma hakkı verilmesine ilişkin imar planı değişikliği ile anılan değişiklik uyarınca verilen yapı ruhsatının mahkeme kararıyla iptal edilmesi nedeniyle verilen yıkım kararı üzerine 3. kat ve çatı katının yıkılacağından bahisle uğranıldığı ileri sürülen 86.249,84-TL zararın tazmini istenilmiştir.
 

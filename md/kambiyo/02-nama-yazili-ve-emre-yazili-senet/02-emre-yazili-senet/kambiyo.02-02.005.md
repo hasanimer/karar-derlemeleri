@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 14. HD 2024/1490 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1088883200)
+
 İcra Hukuk Mahkemesinin 2019/997 Esas sayılı dosyasında 02.10.2019 tarihli dava ile takibin taliki veya iptali talebinde bulunduğu, mahkemenin 2019/1040 Karar ve 02.12.2019 tarihli kararı ile davacının bono hamili olarak önceki cirantalara karşı borçlusu sıfatıyla iş bu davaya açmış ise de ne dava dosyasında ne de ekli icra takip dosyasında dava konusu bonoya ilişkin ödememe protestosunun keşide edildiğine ilişkin ne belgenin ne bilginin mevcut olduğu, TTK'nın 778. madde hükmü yollaması ile bonolarda uygulanması gereken yasanın 713. ve 714. madde hükümlerine göre ödemeden imtina hâlinde müracaat borçlusu olarak isimlendirilen keşideci dışındaki diğer senet borçlularına başvurulabilmesi için ödemeden imtinanın ödememe protestosu denilen resmî bir belge ile tespit edilmesinin zorunlu olduğu, hamilin bu belgeyi ibraz etmemiş olmasına göre müracaat borçlusu sıfatı taşıyan davalıya bonoya dayalı tahsil davası açmasının mümkün olmadığı, ...'e çekilmiş bir ödememe protestosunun mevcut olmadığı, bu nedenle ...'e müracaat hakkının bulunmadığı gerekçesiyle şikâyetin kabulüyle takibin ... yönünden iptaline karar verildiği, bu karara karşı istinaf kanun yoluna başvurulmadığı, bunun üzerine
 davacı tarafça davalı hakkında aynı senede dayanarak ... sayılı dosyasının 17.07.2020 tarihinde 90.000,00 TL asıl alacak üzerinden ilamsız icra takibi başlattığı, davalının icra takibine itiraz ettiği, itirazında ciranta ... AŞ'nin müvekkiline karşı olan edimlerini yerine getirmediğini, bu nedenle takibe, asıl alacağa, borca ve ferilerine itiraz ettiğini belirttiği, itiraz tarihinin 22.07.2020 olduğu, davacı tarafça itiraz üzerine İİK'nın 67. maddesi gereğince bir yıllık hak düşürücü süre içerisinde iş bu davanın açılmış olduğu anlaşılmıştır. Mahkemece, tarafların dilekçelerini dosyaya ibrazından sonra ön inceleme duruşması yapılarak aynı celsede yukarıda belirtilen gerekçelere istinaden karar verilmiştir.Dava konusu senetle ilgili olarak dava dışı ... Bankası AŞ ... şubesi tarafından 18.04.2019 tarihinde, Bakırköy ...Noterliği vasıtasıyla senet keşidecisine ödememe protestosu gönderildiği anlaşılmaktadır.
 
@@ -41,6 +43,8 @@ KARAR:Yukarıda açıklanan gerekçelerle;1-HMK'nın 353/1.a.6.maddesi uyarınca
 
 ## Kayseri BAM 6. HD 2024/692 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009328000)
+
 Davacı vekili dava dilekçesinde; müvekkilinin alacaklı olduğu ... 'dan alacağına karşılık dava konusu 30.06.2017 vade tarihli ve 200.000,00 TL bedelli emre muharrer senedi ve bu davanın konusu olmayan diğer iki adet emre muharrer senedi aldığını, müvekkilinin alacağına karşılık aldığı bu emre muharrer senetleri ticari ilişkide bulunduğu ... senet bedellerini senet borçlusu ... 'dan tahsil edileceğini, buna karşılık müvekkiline de karkas et verileceğini, senedi ciro ile devralan ... tarafından müvekkil ve borçlu ... aleyhine kambiyo senetlerine mahsus yol ile icra takibi başlatıldığını, davalıların ortak oldukları ortaklıktan ayrılırken dava konusu senedin davalı ...'ta kaldığını ifade ettiğini, bu konu ile ilgili olarak arabuluculuğa başvurulduğunu, ancak bir sonuç alınamadığını ileri sürerek müvekkilinin davalılara borçlu olmadığının tespitine karar verilmesi talep etmiştir.
 
 …
@@ -53,6 +57,8 @@ Limited Şirketi'ne ait 2015-2016 yıllarına ait ticari defterler incelendiğin
 karşılığında canlı hayvanı verdiğini ispat etmesi gerektiği, canlı hayvan verildiğinin ispatlanamadığı, bu hali ile takip dayanağı bononun karşılığı verilmediğinden ... yönünden davanın kabulü gerektiği, davalı ... yönünden ise ... takip dayanağı bonoda lehtar veya ciranta olmaması senette adının geçmemesi ve ...'ye canlı hayvan için senet verildiği de ispatlanamadığından ... yönünden davanın reddine karar vermek gerektiği gerekçesiyle davacının davalı ... hakkındaki davasının reddine, davacının davalı ... hakkındaki davasının kabulü ile Kayseri Genel İcra Dairesi'nin ... esas sayılı takip dosyasına konu edilen 30.06.2018 vade tarihli 200.000,00 TL bedelli bonodan dolayı davacının davalı ...'a borçlu olmadığının tespitine, davalı ... lehine dava değeri olan 200.000,00 TL'nin %20'si oranında tazminat bedelinin davacıdan alınarak davalı ...'ye verilmesine karar verilmiştir.
 
 ## İstanbul BAM 12. HD 2024/616 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1028055700)
 
 Dava, avans olarak verilen çekin bedelsizliği nedeniyle borçlu olmadığının tespiti istemine ilişkindir.
 
@@ -69,6 +75,8 @@ Kıymetli evrakın ya da ayrı bir kâğıdın üzerine yazılacak olan alacağ�
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davalı ... vekilinin istinaf başvurusunun HMK 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 17. HD 2023/2033 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984728600)
 
 Davacı vekili istinaf dilekçesinde özetle; davanın davacı aleyhine başlatılan Kemalpaşa İcra Müdürlüğü'nün 2016/3109 Esas sayılı takipten dolayı borçlu olmadığının tespiti amacıyla açılan menfi tespit davası olduğunu, davacının icra takibine konu senetten dolayı davalıya herhangi bir borcu olmadığını, senette asıl borçlu olarak görünen ...'a herhangi bir şekilde kefil olmadığını, davalı ...'ın o dönemde davacının aile dostu olup davacıdan kuracağı iş için vereceği senede kefil olmasını istediğini, ... tarafından senette oynama yapıldığını, kendisinin alacaklı, ...'ı senet borçlusu, davacıyı ise ...'ın kefili olarak gösterdiğini, davaya konu senet incelendiğinde üzerinde tahrifat yapıldığının açık olduğunu, senedin lehtar bölümünde karalama yapılarak davalının isminin yazıldığını, Yargıtay'ın yerleşik içtihatları gereğince üzerinde açık tahrifat bulunan senetlerde yapılan değişikliklerin yok hükmünde olduğunu, yapılan değişikliğin senedin taraflarınca paraf edilmesi gerektiğini, davaya konu olayda senedin lehtar kısmı karalanarak değişiklik yapıldığını, senette yapılan değişikliğin borçlu tarafından paraflanmadığı gibi, senedin lehtar kısmının tamamen karalanarak lehtar
 değiştirilmiş olduğu için senette yapılan değişikliğin yok hükmünde sayılarak senedin önceki haline getirilmesinin de mümkün olmadığını, senette yapılan karalama neticesinde önceki lehtara ilişkin bilgilerin tamamen kapatıldığını, bu nedenle bahse konu senedin geçersiz hale geldiğini, davacının ...'a kefil olması gibi bir durumun söz konusu olmadığını, ...'ı ... aracılığıyla tanıdığını, senette borçlu olarak görünen ...'ın kefillikten haberinin olmadığını beyan ettiğini, ayrıca tanık olarak dinlendiğini, davacının ...'a kefil olması gibi bir durumun söz konusu olmadığını, senedi ilk imzaladığı sırada davacının senette kefil olarak yer almadığını, diğer tanık ...'in ifadeleriyle davacının davalıya kefil olmak amacıyla senedi imzaladığı ancak daha sonra senet üzerinde tahrifat yapıldığına ilişkin iddiaların desteklediğini, mahkemenin eksik incelemeyle karar verdiğini, ortada hukuka uygun bir senet olmadığını, senette tanzim yeri bulunmadığını ve tanıklarının dinlenmediğini, bu nedenlerle İzmir 4.
@@ -95,6 +103,8 @@ Davacı vekilinin istinaf kanun yolu başvurusunun KABULÜ ile, İzmir 4. Asliye
 
 ## İstanbul BAM 13. HD 2023/1455 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/940156400)
+
 Banka tarafından yapılan idari soruşturma sonrası düzenlenen 19/04/2019 tarihli idari soruşturma raporunda; kamera kayıtları, ifadesine başvurulan banka çalışanlarının, çek keşidecisinin, davacı şirketin mali müşavirinin, davacı şirket yetkilisinin ve davacı şirket yetkilisi vekilinin alınan beyanları birlikte değerlendirildiğinde tarafların bankalarına karşı suiniyetli bir yaklaşım içerisinde olduğu, bankanın tarama ekranlarının hatalı çalışması sebebiyle çek ödeme işlemlerinde hesap şubesinden onay alınmasına ilişkin kontrol adımının zayıf olduğu değerlendirilmiş ve ciro eksikliğine rağmen çek bedelinin ibraz eden şahsa ödenmesi sebebiyle banka çalışanına kınama cezası önerilmiştir. Dava konusu ... Maltepe Şubesine ait, 08/03/2019 keşide tarihli, 500.000,00 TL bedelli çekin ... San. Tic. A.Ş. tarafından davacı emrine keşide edildiği, emre yazılı olduğu, arka yüzünde ilk cirantanın davalı şirket ... Ltd. Şti. Olduğu, sonraki cirantanın ... olduğu, çekin ... tarafından çekin bankanın Gimat Şubesine ibraz edilerek bedelinin tahsil edildiği görülmüştür. 6102 sayılı TTK'nın 788/1. maddesine göre;
 Açıkça "emre yazılı" kaydıyla veya bu kayıt olmadan belirli bir kişi lehine ödenmesi şart kılınan bir çek, ciro ve zilyetliğin geçirilmesiyle devredilebilir.Yine 6102 sayılı TTK'nın 790/1 maddesine göre; cirosu kabil bir çeki elinde bulunduran kişi, son ciro beyaz ciro olsa bile, kendi hakkı müteselsil ve birbirine bağlı cirolardan anlaşıldığı takdirde yetkili hamil sayılır. Çizilmiş cirolar yazılmamış hükmündedir. Bir beyaz ciroyu diğer bir ciro izlerse, bu son ciroyu imzalayan kişi çeki beyaz ciro ile iktisap etmiş sayılır. Söz konusu madde hükmüne göre ciro silsilesi düzgün/kesintisiz ise, çeki elinde bulunduran kişi yetkili hamil sayılır.
 
@@ -106,6 +116,8 @@ Aksine davranış, yani kambiyo senetlerinin temel ilişki ile ilişkilendirmesi
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Sakarya BAM 7. HD 2023/1300 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/936559500)
 
 Davalı vekili cevap dilekçesinde özetle; takibe konu çekin davalı tarafından ciro yolu ile çekin hamili olduğunu, davacının cirosundan sonra ise başka borçluların cirosunun bulunduğunu, davanın reddine, davacının %20'den az olmamak kaydıyla inkar tazminatına mahkum edilmesine karar verilmesini talep etmiştir.
 
@@ -120,6 +132,8 @@ Lehdarın cirosundan sonra senedi devralan hamiller yetkili hamil olurlar. borç
 
 ## İstanbul BAM 15. HD 2023/1003 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/935884200)
+
 GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ: Dava, eser sözleşmesinden kaynaklanan senede dayalı olarak yapılan icra takibine karşı açılan menfi tespit talebine lişkin olup, mahkemece dava şartı yokluğundan davanın reddine dair verilen karara karşı davacı tarafça istinaf başvurusunda bulunulmuş, mahkeme kararının Dairemizce kaldırılması akabinde mahkemece davanın esastan reddine dair verilen karara karşı davacı tarafça istinaf talebinde bulunulmuştur. Davacı mahkemenin 2020/21 Esas sayılı dosyasına verdiği 10/01/2020 tarihli dilekçesiyle, davalı ... Ltd.şti adına ...
 Diş Tic.Ltd.Şti. adına ise diğer davalının, sözde parke işi ile ilgili bir sözleşme düzenlediklerini, ...'in işin ön avansı olarak davalı ...’ye 75.000,00 TL' lik çek verdiğini, sözleşme gereği de 260.000,00 TL'lik bir emre muharrer teminat senedi aldığını, sözleşmeyi imzalayıp avans çekini vermek için almış olduğu emre muharrer senedi kendisinin de kefil olarak imzalamayı şart koştuğunu, kendisinin sözleşmeyle ve yapılacak iş ile hiçbir ilgisi olmadığı halde sırf iş görülsün diye senedi imzaladığını, davalı ...'nin 75.000,00 TL' lik çeki tahsil ettiği halde işi yapmadığı ve çek bedelini de iade etmediğini ileri süren ...'in kendisinin de imzası olan 260.000,00 TL'lik teminat senedini ödenmesini talep ettiğini, sonradan yaptığı araştırmada, sözleşmenin ve avans çekinin hayali olduğunu ve sırf şahsını dolandırmak için ... ile davalı ...’nin birlikte hareket ettiklerini öğrendiğini, keşidecisi olduğu 11/07/2008 tanzim ve 11/02/2009 vade tarihli 260.000,00 TL meblağlı senede istinaden davalı tarafından kendisi ve ... hakkında hakkında İstanbul ... İcra Müdürlüğü' nün ...
 Esas sayılı dosyası ile takip başlatıldığını, davalı şirket tarafından sadece kendisi hakkında fiili haciz uygulandığını, diğer davalı hakkında hiçbir fiili haciz işlemi uygulanmadığını, davalılar arasında organik bağ bulunduğunu ileri sürerek davalılara herhangi bir borcunun bulunmadığının tespitine, davalıların haksız ve sebepsiz zenginleşme niteliğindeki İstanbul ... İcra Müdürlüğü'nün ...
@@ -129,6 +143,8 @@ Esas sayılı dosyası ile takip başlatıldığını, davalı şirket tarafınd
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davacının istinaf başvurusunun esasa ilişkin sebepler incelenmeksizin usul yönünden KABULÜNE, 2-İstanbul 3. Asliye Ticaret Mahkemesi'nin 14/12/2021 tarih, 2021/390 Esas, 2021/777 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 16. HD 2023/851 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/904675400)
 
 İLK DERECE MAHKEMESİ KARARI: İstanbul Anadolu 8. Asliye Ticaret Mahkemesi'nin 01.06.2021 tarih ve 2020/217 Esas - 2021/373 Karar sayılı kararıyla; "... davacı ile dava dışı ...
 
@@ -141,6 +157,8 @@ Tüketici Mahkemesinin 2017/190 Esas sayılı dosyası ile açılan menfi tespit
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalı vekilinin istinaf talebinin HMK'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2023/432 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/889306900)
 
 Taraflar arasında uyuşmazlık konusu olan/ olmayan hususlarla bunlara ilişkin delillerin tartışılması, ret ve üstün tutulma sebepleri, sabit görülen vakıalarla bunlardan çıkarılan sonuç ve hukuki sebep şu şekildedir: Dava; İİK m.72'den kaynaklanan, İstanbul ... İcra Dairesi'nin ... Esas sayılı dosyasında davacıların davalıya borçlu olmadıklarının tespiti ile ödenmiş olan 35.000-TL'nin 30/03/2020 ödeme tarihinden itibaren işleyecek reeskont faizi ile davalıdan tahsili istemine ilişkindir. Davalının istinaf başvurusu yönünden yapılan incelemede; Eldeki davaya konu bono incelendiğinde; bononun 24.000-TL bedelli, bedelinin nakdi, 15.08.2011 düzenlenme tarihli, 04.01.2017 vade tarihli, keşidecisinin davacı ... olduğu, avalistin diğer davacı ... olduğu, lehtarının dava dışı ..., ilk/ birinci cirantasının davalı ..., ikinci cirantasının dava dışı ... olduğu, senedin davalı ilk ciranta tarafından takibe konulduğu, keşideci davacılar tarafından menfi tespit/ istirdat davası açıldığı belirlenmiştir.
 Uyuşmazlık; davaya konu senedin (bononun) kıymetli evrak olması neticesinde mücerretlik ilkesi, imzaların bağımsızlığı ilkesi gözetilerek ciro silsilesinin muntazam olup olmadığı, sonucuna göre davacıların davalıya borçlu olup olmadığı, ödenen bedelin istirdadının gerekip gerekmediği noktasında toplanmaktadır. Mücerretlik ilkesi; senedin, senedin düzenlenmesine neden olan temel borç ilişkisinden bağımsız ve soyut olmasını ifade eder. TTK m.778/1 bonoya uygulanacak hükümler; bononun niteliğine aykırı düşmedikçe; "...a) Poliçelerin cirosuna ilişkin 681 ilâ 690, ... c) Ödeme hakkındaki 708 ilâ 712, d) Ödememe hâlinde başvurma haklarına dair 713 ilâ 727 ve 729 ilâ 732, ..." poliçelere ilişkin belirlenen hükümlerin uygulanacağı hükmünü haizdir.

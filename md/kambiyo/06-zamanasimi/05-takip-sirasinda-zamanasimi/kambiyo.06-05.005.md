@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 14. HD 2021/29 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/628480100)
+
 Bursa ...İcra Müdürlüğünün ... esas sayılı takip dosyası ile borçlu davacı ... aleyhine kambiyo senetlerine özgü icra takibine geçildiği ve takibin kesinleştiği, icra dosyasında 02.08.2012 tarihi ile 14.05.2015 tarihleri arasında zamanaşımını kesecek herhangi bir işlemin davalı tarafından yapılmadığından bahisle davacı hakkında icranın geri bırakılmasına karar verildiği görülmüştür. İcra takibine konu çeklerin keşide tarihinin 28.02.2009 olduğu görülmüştür. Bu durumda takibe konu çek yönünden zamanaşımı süresi altı aydır.
 Tüm dosya kapsamında yapılan değerlendirmede zamanaşımı süresinin, 6762 sayılı TTK'nn 726. maddesini değiştiren 6273 sayılı Kanunun 7.maddesinin yürürlüğe girdiği 03.02.2012 tarihinden önce ibraz süresi dolan çeklerde altı ay, ibraz süresi bu tarihten sonra dolan çeklerde ise üç yıl olduğu, davaya konu çeklerde davacı ile davalı arasında temel ilişki bulunmadığından genel zamanaşımının uygulanma olanağının bulunmadığı, davaya konu çekler ciro edildiğinden çeki elinde bulunduran üçüncü kişinin keşideci- borçluya karşı Türk Ticaret Kanunu hükümleri doğrultusunda sebepsiz zenginleşmeye dayalı olarak alacak davası açabileceği, belirtilen bu durumda da hamilin keşideciye karşı sebepsiz zenginleşmeye dayalı olarak, çekin zamanaşımı süresi dolduktan sonra bir yıllık zamanaşımı süresi içinde dava hakkının kullanılması gerekir.
 Somut olayda, davalı tarafından davacıya 28.02.2009 keşide tarihli çek verildiği ve çekin ibraz süresi içinde 02/03/2009 tarihinde bankaya ibraz edildiğinde karşılığının bulunmadığı, davacı tarafından Bursa ...İcra Müdürlüğünün ... esas sayılı dosyası üzerinden icra takibi başlatıldığı, borca dayanak olarak 28.02.2009 tarihli 55.000,00 TL miktarlı çekin gösterildiği, ödeme emri altındaki yazılı tarihin 27.03.2009 olduğu anlaşılmaktadır.
@@ -32,6 +34,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; A) Davacı vekilinin isti
 
 ## İstanbul BAM 16. HD 2020/1322 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/585834400)
+
 G E R E K Ç E : Menfi tespit talepli davada taraflar arasındaki uyuşmazlık; dava ve takip dayanağı bonodan kaynaklanan alacağın zaman aşımına uğrayıp uğramadığı ve takip tarihinden sonra Türk Lirasından 6 sıfır atılması nedeniyle takibe konu alacağın ortadan kalkıp kalkmadığının tespitinden kaynaklanmıştır. İlk derece mahkemesince bonodan kaynaklanan 3 yıllık zaman aşımı süresi dolduğu tespit edilmişse de; taraflar arasında temel ilişki bulunduğundan ve temel ilişkiden kaynaklanan zaman aşımı süresi de 10 yıl olduğundan zaman aşımının gerçekleşmediği ve takibe konu bono yabancı para birimi olan USD para birimi ile düzenlendiğinden Türk Lirasından 6 sıfır atılmasına ilişkin yasal düzenlemenin etkisi olmadığı gerekçesiyle davanın reddine karar verilmiştir.
 Davacı vekili dava dilekçesindeki iddialarını tekrarla istinaf başvurusunda bulunmuştur.31 Ocak 2004 tarihinde yürürlüğe giren 5083 Sayılı "Türkiye Cumhuriyeti Devleti'nin Para Birimi Hakkında Kanun ile Türk lirasından altı sıfır atıldığından, davaya konu bononun USD para birimi ile düzenlenmesi karşısında, bonodan kaynaklanan alacak miktarına etkisinin bulunmadığı kanaatiyle davacı vekilinin alacak miktarına yönelik istinaf sebebi yerinde görülmemiştir.Takibe konu bono yönünden, takip tarihinde yürürlükte olan 6762 Sayılı TTK'nun 690.maddesi göndermesiyle uygulanması gereken 661, 662.ve 663. Maddeleri uyarınca keşideciye karşı başlatılacak takiplerde, zaman aşımı süresi üç yıl ise de; davacıların murisi takibe konu bonoda kefildir, 6762 sayılı TTK'nın 614. maddesi uyarınca ''Aval veren kimse, kimin için taahhüt altına girmişse tıpkı onun gibi mesul olur.'' hükmü uyarınca keşidecinin avalisti olan murisin mirasçıları sıfatıyla davacılar bakımından da temel ilişkiden kaynaklanan 10 yıllık zaman aşımı süresinin uygulanacağına dair mahkeme tespiti yerindedir. TTK nun 662.maddesinde zamanaşımını kesen sebepler sayılmıştır.
 Alacağın bağlı olduğu zamanaşımı takip ile ilgili son işlem tarihinden itibaren yeniden işlemeye başlar. Alacaklı tarafından takip dosyasında yapılan zamanaşımını kesen nitelikteki son işlem tarihi olan 01.09.2005 tarihi ile 15.05.2012 yenileme tarihi arasında temel ilişkiden kaynaklanan 10 yıllık zaman aşımı süresi dolmadığından ilk derece mahkemesinin davanın reddi kararının yerinde olduğu kanaatiyle, davacılar vekilinin istinaf başvurusunun reddine karar verilmiştir.
@@ -41,6 +45,8 @@ H Ü K Ü M : Yukarıda açıklanan gerekçe ile:1-6100 sayılı HMK.'nın 353/1
 …
 
 ## İstanbul BAM 14. HD 2018/1177 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/452675300)
 
 Davacı tarafından temlik alındığı ileri sürelen takibe konu alacağın İİK 33/a maddesi uyarınca alacağın varlığının tespiti ile icra takip dosyasındaki alacağın ilamlı icra olarak devamının sağlanması talebiyle açılan davada, ilk derece mahkemesice davanın reddine dair verilen karara karşı davacı vekilince süresinde istinaf kanun yoluna başvurulması üzerine Dairemize gönderilmiş olan dava dosyası incelendi;
 

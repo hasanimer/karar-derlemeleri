@@ -38,6 +38,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin İdare Mahkemesi kara
 
 ## Yargıtay 6. HD 2025/4515 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200776300)
+
 Yapı kayıt belgesi alan gecekondu sahipleri, Hazine ve belediye arazilerini doğrudan satın alma imkanına kavuşmuştur. O kadarki yapı kayıt belgesi sahibinin istemesi halinde; “bağlı yetki” nedeniyle idare taşınmazı satmaktan imtina edemeyecektir. (3194 s.K. geçici m.16/6).
 
 …
@@ -45,6 +47,8 @@ Yapı kayıt belgesi alan gecekondu sahipleri, Hazine ve belediye arazilerini do
 Bu nedenle iskân ruhsatı alınamaması halinde, iskan ruhsatı yerine alınan yapı kayıt belgesi dikkate alınarak; yapının,iskan ruhsatına sahip olması ile yapı kayıt belgesine sahip olması arasında piyasada bir değer düşüklüğü varsa bu değer bilirkişiye tespit ettirilerek ve depo ettirilmek suretiyle sözleşmenin geçerli ve ifanın yerine getirildiği kabul edilerek sözleşmenin feshine dair asıl ve birleşen davanın reddine karar verilmesi gerekçesiyle kararın bozulması ve bu gerekçeyle karar düzeltme talebinin kabulü gerekirken …
 
 ## Yargıtay 6. HD 2025/3761 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192314400)
 
 Mahkemece davanın kısmen kabulüne karar verilmiş, Dairece bu karar bozulmuştur.
 

@@ -193,6 +193,8 @@ Davalı vekili istinaf başvuru dilekçesinde özetle; davacının kendi edimini
 
 ## Ankara BAM 22. HD 2026/630 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208104300)
+
 Dava çek bedelini ödeyen hamilin kendisinden önceki ara cirantaya ödediği bedelin rücu istemine ilişkindir.
 
 …

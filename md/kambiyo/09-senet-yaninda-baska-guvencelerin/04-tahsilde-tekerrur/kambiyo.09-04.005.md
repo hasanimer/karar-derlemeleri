@@ -129,6 +129,8 @@ Karar sayılı ilamı, T.C. Ankara Bölge Adliye Mahkemesi 25. Hukuk Dairesinin 
 
 ## Adana BAM 9. HD 2026/881 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207446800)
+
 Davacı vekili dava dilekçesinde özetle; davalı .... ve ... ... arasında ... tarihinde imzalanmış olan Genel Kredi Sözleşmesini müvekkili ...'nün müteselsil kefil olarak imzaladığını, sözkonusu sözleşmelere istinaden şirket lehine krediler tesis edildiğini, ancak tesis edilen kredilere ilişkin geri ödemelerin yapılmaması nedeniyle davalı bankanın ... Noterliği'nden keşide ettiği ... tarih ve ... yevmiye numaralı ihtarnameyle ... ... ve kefil olan müvekkilini ihtar edildiğini, ihtarnameye rağmen borçların ödenmemesi üzerine ... İcra Müdürlüğü'nün ...
 
 …

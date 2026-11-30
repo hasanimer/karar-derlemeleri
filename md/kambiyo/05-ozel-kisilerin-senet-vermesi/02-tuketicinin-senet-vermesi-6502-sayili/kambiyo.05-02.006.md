@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 37. HD 2023/3087 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/964887300)
+
 28.05.2014 tarihinde yürürlüğe giren 6502 sayılı Tüketicinin Korunması Hakkında Kanunun (TKHK) 2. maddesinde, Kanunun kapsamı “Bu Kanun, her türlü tüketici işlemi ile tüketiciye yönelik uygulamaları kapsar.” şeklinde açıklanmıştır. Kanunun “Tanımlar” başlıklı 3/1-(l) maddesinde de, tüketici işlemi, “Mal veya hizmet piyasalarında kamu tüzel kişileri de dâhil olmak üzere ticari veya mesleki amaçlarla hareket eden veya onun adına ya da hesabına hareket eden gerçek veya tüzel kişiler ile tüketiciler arasında kurulan, eser, taşıma, simsarlık, sigorta, vekâlet, bankacılık ve benzeri sözleşmeler de dâhil olmak üzere her türlü sözleşme ve hukuki işlemi ifade eder.” biçiminde tanımlanmıştır. 6502 Sayılı Tüketicinin Korunması Hakkındaki Kanun'un 4/5.maddesi; ''Tüketicinin yapmış olduğu işlemler nedeniyle kıymetli evrak niteliğinde sadece nama yazılı ve her bir taksit ödemesi için ayrı ayrı olacak şekilde senet düzenlenebilir. Bu fıkra hükümlerine aykırı olarak düzenlenen senetler tüketici yönünden geçersizdir.'' şeklindedir.
 6502 sayılı TKHK'nın 73. maddesi uyarınca, tüketici işlemleri ile tüketiciye yönelik uygulamalardan doğacak uyuşmazlıklara ilişkin davalarda, tüketici mahkemesi görevli kılınmıştır. Bunun yanında, Kanunun 83. maddesinde de, taraflardan birini tüketicinin oluşturduğu işlemler ile ilgili diğer kanunlarda düzenleme olmasının, bu işlemin tüketici işlemi sayılmasını ve bu Kanunun görev ve yetkiye ilişkin hükümlerinin uygulanmasını engellemeyeceği belirtilmiştir. Diğer taraftan, 6102 sayılı Türk Ticaret Kanununun 4/1. maddesinde her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları ve çekişmesiz yargı işlerinin ticari dava ve ticari nitelikte çekişmesiz yargı işi sayılacağı hüküm altına alınmıştır. Buna göre, bir uyuşmazlığın ticari nitelikte olabilmesi için, her iki tarafın da ticari işletmesini ilgilendirmesi yahut aynı maddenin alt bentlerinde düzenlenen istisnalardan birine dahil olması gerekmektedir.
 
@@ -53,6 +55,8 @@ Somut uyuşmazlıkta, davacının 4 adet taşınmaz satın aldığı, taşınmaz
 
 ## Ankara BAM 3. HD 2023/1639 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/912225600)
+
 Davacı vekili dava dilekçesiyle; müvekkilinin kardeşi müteveffa ...'un karaciğer rahatsızlığından dolayı ve organ nakli işlemleri için davalı ... Üniversitesi ... Hastanesi'ne yatırıldığını, tedavi süresi içerisinde müteveffa ...'un kronik solunum yetmezliği, karaciğer yetmezliği, akut böbrek yetmezliği, siroz gibi rahatsızlıkların teşhisinin konulduğunu, müteveffanın yaklaşık 40 gün kadar hastanede yattığını ve bu süre zarfında yapılması gereken ve zorunlu olarak söylenen herhangi bir organ nakli işleminin gerçekleştirilmediğini ve sonrasında da vefat ettiğini, ...'un vefatından sonra ...
 
 …
@@ -69,6 +73,8 @@ Ankara 4. Asliye Ticaret Mahkemesi'nin 12/12/2022 tarih ve 2022/807 Esas - 2022/
 
 ## İstanbul BAM 16. HD 2023/851 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/904675400)
+
 İLK DERECE MAHKEMESİ KARARI: İstanbul Anadolu 8. Asliye Ticaret Mahkemesi'nin 01.06.2021 tarih ve 2020/217 Esas - 2021/373 Karar sayılı kararıyla; "... davacı ile dava dışı ...
 
 …
@@ -80,6 +86,8 @@ Tüketici Mahkemesinin 2017/190 Esas sayılı dosyası ile açılan menfi tespit
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalı vekilinin istinaf talebinin HMK'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2023/420 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/871680700)
 
 İLK DERECE MAHKEMESİ KARARI: İstanbul Anadolu 9 Asliye Ticaret Mahkemesi'nin 2019/319 E. - 2021/78 K. sayılı kararıyla; "Davacı ile dava dışı ...şirketi arasında devre tatil sözleşmesine istinaden davaya ve takibe konu bono senetlerin düzenlendiği, bono senetlerin dava dışı ... şirketi tarafından cirolanarak takip alacaklısı davalıya verildiği;Davacı tarafından mahkememiz nezdinde icra takibinden sonra açılan menfi tespit davasında uyuşmazlığın "İstanbul Anadolu ...İcra Dairesinin ...
 
@@ -119,6 +127,8 @@ işlemler ile ilgili diğer kanunlarda düzenleme olması, bu işlemin tüketici
 
 ## İstanbul BAM 43. HD 2022/1411 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/845187400)
+
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "bonoların, 6502 Sayılı TKHK’nun 4.maddesinin 5. bendi kapsamında, tüketicinin yapmış olduğu işlemler nedeniyle alınan kıymetli evrak niteliğinde olduğu, bu durumda Kanun'un emredici düzenlemesine rağmen emre düzenlenmiş olan senetlerin hükümsüz olduğu anlaşıldığından davacıların davasının kabulü ile İstanbul ...
 
 …
@@ -141,6 +151,8 @@ Somut uyuşmazlıkta, davacı davaya konu kambiyo senedinin daire satış sözle
 
 ## Erzurum BAM 3. HD 2022/987 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/771552600)
+
 Dava ilk önce Erzurum 3. Asliye Hukuk Mahkemesi'ne (Tüketici Mahkemesi sıfatı ile ) açılmış, bu mahkemenin verdiği görevsizlik kararı ile gönderildiği Erzurum Asliye Ticaret Mahkemesince senetlerde yetkili mahkeme olarak Ankara mahkemelerinin yetkili olduğunun belirtildiğinden bahisle davalının yetki itirazının kabulü ile yetkisizlik kararı verilerek dosyanın Ankara Nöbetçi Ticaret Mahkemesine gönderilmesine karar verildiği anlaşılmıştır.
 
 …
@@ -148,6 +160,8 @@ Dava ilk önce Erzurum 3. Asliye Hukuk Mahkemesi'ne (Tüketici Mahkemesi sıfat�
 Davacının istinaf isteminin KABULÜ ile, yerel mahkeme kararının, HMK’nın 355 ve 353/(1)-a-6. maddesi gereğince KALDIRILMASINA …
 
 ## Ankara BAM 21. HD 2022/474 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/760550600)
 
 Davacı vekili dava dilekçesinde özetle; Müvekkili bankanın 04.10.2013 tanzim ve 10.02.2016, 10.02.2016, 10.03.2016, 10.04.2016, 10.05.2016, 10.06.2016, 10.07.2016, 10.08.2016, 10.09.2016, 10.10.2016, 10.11.2016, 10.12.2016, 10.01.2017, 10.02.2017, 10.03.2017, 10.04.2017, 10.05.2017, 10.06.2017, 10.07.2017, 10.08.2017, 10.09.2017, 10.11.2017 ve 10.10.2017 vade tarihli her biri 434,00 TL meblağlı 22 adet bono bedellerinin vade tarihlerinde davalı borçlu tarafından ödenmediğini iddia ederek fazlaya ilişkin hakları saklı kalmak kaydıyla toplam 10.496,00 TL bono bedelinin (1.302,00 TL bono bedelinin TTK 732.maddesinde anılan sebepsiz zenginleşme hükümleri gereği) vade tarihlerinden (TTK.m. 778/1-d, 725/1-b) tahsiline kadar 3095 sayılı kanunun 2/2. maddesinde belirtilen oranda işleyecek olan temerrüt faizi ve protesto masrafı, 8.240,00-TL bono tutarının % 0,3 oranında komisyonu (TTK.m.
 
@@ -191,6 +205,8 @@ Ankara 6.Asliye Ticaret Mahkemesince ise; her ne kadar davalı şirket hakkında
 
 ## Adana BAM 9. HD 2021/1360 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/705192400)
+
 Yerel mahkemece verilen karar ile;" davacı, davalı ile aralarında herhangi bir ticari ilişki bulunmadığını iddia etmişse de davalı tarafça davacının kardeşini kendilerine ait okulu yazdırdığını savunarak dosyaya buna ilişkin belgeleri sunmuştur. Bonolar illetten mücerret de olsa her bononun altında bir temel ilişki vardır.
 
 …
@@ -203,9 +219,13 @@ Görev hususu kamu düzenine ilişkin olup yargılamanın her aşamasında resen
 
 ## İstanbul BAM 37. HD 2021/1330 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/680039100)
+
 K A R A R Dava, simsarlık sözleşmesinden kaynaklanan alacak istemine ilişkindir. Bakırköy 6. Tüketici Mahkemesince, talep dayanağı senedin kambiyo senedi olduğu, senet üzerinde açıkça teminat senedi olduğuna dair ibare bulunmadığına göre mutlak ticari dava niteliğinde olan uyuşmazlığın ticaret mahkemesinde görülüp sonuçlandırılması gerektiği gerekçesiyle görevsizlik kararı vermiştir. Bakırköy 4. Asliye Ticaret Mahkemesince ise, tarafların tacir olmadığı ve aralarındaki sözleşmenin simsarlık sözleşmesi olduğu, söz konusu sözleşmenin ve de dava konusu senedin sözleşme kapsamında düzenlendiği iki tarafında kabulünde olduğu gerekçesiyle karşı görevsizlik kararı vermiştir. Dava tarihi itibariyle yürürlükte bulunan 6502 sayılı Kanunun 2. maddesinde; "Bu Kanun her türlü tüketici işleri ile tüketiciye yönelik uygulamaları kapsar.” denilmekte, aynı Kanunun 3. maddesinde “Tüketici işlemi; eser, taşıma, simsarlık, sigorta, vekâlet, bankacılık ve benzeri sözleşmeler de dahil olmak üzere kurulan her türlü sözleşme ve işlemi ifade eder.” şeklinde yeniden tanımlanmıştır.
 Aynı Kanunun 83/2. maddesi ise "Taraflardan birini tüketicinin oluşturduğu işlemler ile diğer kanunlarda düzenleme yapılması bu işlemin tüketici işlemi sayılmasını ve bu kanunun görev ve yetkiye ilişkin hükümlerinin uygulanmasını engellemez." hükmündedir. Dosya kapsamından; davacı ve davalı arasında 15/08/2017 tarihli simsarlık sözleşmesi imzalandığı ve bu sözleşme gereğince davacı tarafından davalıya icra takibine konu bononun verildiği, söz konusu bononun simsarlık sözleşmesi gereğince verildiğinin hem davacı hem de davalının kabulünde olduğu, davacının 6502 sayılı Tüketicinin Korunması Hakkında Kanunun 3. maddesinde belirtildiği şekilde tüketici konumunda olduğu anlaşılmakla, aynı Kanunun 83/2 maddesi gereğince uyuşmazlığın Tüketici Mahkemesince çözümlenmesi gerekmektedir.
 
 ## Adana BAM 9. HD 2021/1325 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/702234500)
 
 Alacaklı vekilince çeke dayalı olarak ihtiyati haciz talep edildiği, ilk derece mahkemesince talep kabul edilerek ihtiyati haciz kararı verildiği, borçlulardan ... vekili tarafından, ihtiyati hacze dayanak çekin taşınmaz satışına konu taksitlere ilişkin olarak borçlu tarafından düzenlenerek verildiği, tüketici ilişkisi kapsamında verilen senetlerin nama yazılı olması gerektiği, dava konusu çekin hamile yazılı olduğu, bu nedenlerle geçersiz olduğundan bahisle ihtiyati haciz kararına itiraz edildiği, mahkemece itirazın reddine karar verildiği, ret kararına karşı ... vekili tarafından istinaf kanun yoluna başvurulduğu anlaşılmıştır.

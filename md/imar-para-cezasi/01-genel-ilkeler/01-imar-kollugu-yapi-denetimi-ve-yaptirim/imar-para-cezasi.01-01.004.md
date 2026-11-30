@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 4. D. 2024/2069 E., 2025/1875 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1172034300)
+
 …
 
 ... İdare Mahkemesince verilen...... tarih ve E:..., K:... sayılı kararda;
@@ -43,6 +45,8 @@ Temyize konu ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin ... tarih ve
 
 ## Danıştay 4. D. 2024/3887 E., 2025/1224 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159739000)
+
 …
 
 ...İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; davaya konu işyerinde 01/12/2023 tarihinde işyerinde yapılan denetimde, işyerinin sağ tarafında oturma alanı olduğu ve bu alanda bulunan oyun kağıtları ile tavlanın aktif olarak kullanıldığının tespit edildiği, İşyeri Açma ve Çalışma Ruhsatlarına İlişkin Yönetmelik kapsamında çay ocakları ile ilgili getirilen masa ve sandalye konulamayacağı kuralına aykırı şekilde faaliyette bulunulduğunun somut ve ayrıntılı şekilde ortaya konulduğdan bahisle, dava konusu işlemde hukuka ve mevzuata aykırılık görülmediği sonucuna varılmıştır. Belirtilen gerekçelerle davanın reddine karar verilmiştir.
@@ -61,6 +65,8 @@ Temyize konu ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin... tarih ve 
 
 ## Danıştay 6. D. 2024/1065 E., 2024/4900 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1084636600)
+
 2- ... Büyükşehir Belediye Başkanlığı tarafından, davanın süresinde açılmadığı, dava konusu acele kamulaştırma kararının uyuşmazlık konusu taşınmazın da içinde bulunduğu 220 hektarlık alanı kapsadığı, alanda bulunan yapıların tamamına yakınının ruhsatsız, niteliksiz göç alanı, gecekondu, kaçak yapı şeklinde yapıldığını, mevcut çarpık yerleşme alanlarının tasfiye edilerek, çağdaş özelliklere sahip, modern standartlarda yaşam kalitesi yüksek kentsel bir alan oluşturulmasının hedeflendiği, 1. ve 2. etabın tamamlanarak vatandaşlara teslim edildiği, normal kamulaştırma sürecinin uzun sürmesi nedeniyle acele kamulaştırma kararının alındığı, proje alanında bulunan bazı taşınmazların malik sayısının çok fazla olması sebebi ile bürokratik sürecin en az 2 yıl süreceği bu nedenle kentsel dönüşüm projesine bir an önce başlanabilmesi için acele kamulaştırma kararı alındığı, anılan kararın usul ve yasaya uygun olduğu, davanın reddinin gerektiği savunulmaktadır.
 
 …
@@ -68,6 +74,8 @@ Temyize konu ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin... tarih ve 
 Dava konusu işlemin uyuşmazlığa konu taşınmaza ilişkin kısmının İPTALİNE …
 
 ## Danıştay 8. D. 2021/3408 E., 2024/4139 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1080735900)
 
 …
 
@@ -86,6 +94,8 @@ Davalı idare tarafından dava konusu işlemlerin hukuka uygun olduğu ileri sü
 2\. ... Bölge İdare Mahkemesi .... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının yukarıda belirtilen gerekçeyle ONANMASINA …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2023/2896 E., 2024/1838 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107629000)
 
 …
 
@@ -111,6 +121,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin İdare M
 
 ## Danıştay 4. D. 2023/7202 E., 2024/1563 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1059384600)
+
 …
 
 ... İdare Mahkemesince verilen … tarih ve E:…, K: … sayılı kararda; yapı kayıt belgesinin yapıyı kayıt altına alan belge olduğunun bir gerçek olduğu, kural olarak, yapı kayıt belgesi verilen yapılarda yapı kullanma izin belgesi aranmaksızın işyeri açma ve çalışma ruhsatı verileceği, bu hükmün tabiatıyla taşınmazın imar durumu ve tapudaki vasfıyla uyumlu olması halinde doğrudan uygulanacağının kabulü gerektiği, olayda ise taşınmazın imar planı ve tapudaki durumunun ruhsat faaliyeti ile örtüşmediği gibi diğer paydaşların kullanım türü ile bağdaşmadığı da görüldüğünden, salt taşınmaz için ticari vasıfta yapı kayıt belgesi düzenlenmesi tek başına yeterli olmayacağından dava konusu işlemde hukuka uyarlık bulunmadığı sonucuna varılmıştır.
@@ -131,6 +143,8 @@ Temyize konu … Bölge İdare Mahkemesi ... İdare Dava Dairesinin … tarih ve
 
 ## Danıştay İdare Dava Daireleri Kurulu 2023/1023 E., 2024/1344 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1096537000)
+
 …
 
 ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; mahallinde yaptırılan keşif ve bilirkişi incelemesi sonucunda düzenlenen rapor ile dosyadaki bilgi ve belgelerin birlikte değerlendirilmesinden, davacı şirket tarafından korunması gerekli kültür varlığı olarak tescilli yapı üzerinde proje ve ruhsatına aykırı olarak birtakım esaslı tadilat kapsamında inşai faaliyetlerde bulunulduğunun davalı idarece tespiti yapılarak, söz konusu yerlerin mühürlenmesine karşın davacı şirket tarafından mührün fek edilerek kullanıma ve faaliyetlere devam edildiği, söz konusu faaliyetlerin tescilli yapıya zarar verdiği, tespite konu imalatların taşınmaza ait ruhsat ve eki projesine aykırılık teşkil ettiği, ruhsata bağlanmasının da mümkün olmadığı, bu nedenle yapı tatil tutanağı ile tespit edilen imara aykırılıkların 2960 sayılı Boğaziçi Kanunu'nun 13. maddesinin 1. fıkrasının (b) bendi uyarınca yıktırılarak yapının projesine uygun hale getirilmesine ilişkin İstanbul Büyükşehir Belediye Encümeninin ... tarih ve... sayılı kararında hukuka aykırılık bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
@@ -146,6 +160,8 @@ uyarınca yıktırılarak yapının projesine uygun hale getirilmesine yönelik 
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin İdare Mahkemesi kararına yönelik yapılan istinaf başvurusunun yukarıda özetlenen gerekçeyle kabulü, kararın kaldırılması, dava konusu işlemin iptali yolundaki ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin temyize konu ... tarih ve E:..., K:... sayılı ısrar kararının BOZULMASINA …
 
 ## Danıştay 4. D. 2023/8945 E., 2024/1342 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1060321000)
 
 …
 
@@ -170,6 +186,8 @@ Temyize konu … Bölge İdare Mahkemesi … İdare Dava Dairesinin … tarih ve
 
 ## Danıştay 4. D. 2023/6928 E., 2024/1059 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1060385800)
+
 …
 
 ... İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararda; 3572 sayılı Kanun'un 6., İşyeri Açma ve Çalışma Ruhsatlarına İlişkin Yönetmelik'in 4., 5., 6., 12. ve 13. maddelerine değinilerek, davalı idare tarafından Muğla Büyükşehir Belediyesi Ulaşım Daire Başkanlığının … tarih ve … sayılı yazısında trafik güvenliği açısından işletmenin açılmasının uygun olmadığının belirtilmesi nedenleriyle … sayılı Bodrum Belediye Başkanlığı işlemi ile ruhsat başvurusu reddedilmiş ise de, idarenin ruhsat düzenlenmesi veya noksanlıkların gösterileceği alındı belgesi düzenlenmesi hususunda bağlı yetkiye sahip olduğu, davacı şirketin 20/02/2020 tarihli başvurusu üzerine ruhsat düzenlenmediği veya noksanlıkların gösterildiği alındı belgesinin düzenlenmediği, idarenin denetim yetkisinin ise başvurunun yapıldığı ve ruhsatın düzenlenmesi gerektiği tarihten itibaren bir ay ile sınırlı olduğunun görüldüğü, bu durumda;
@@ -189,6 +207,8 @@ Temyize konu … Bölge İdare Mahkemesi ... İdare Dava Dairesinin … tarih ve
 
 ## Danıştay 4. D. 2023/11911 E., 2024/987 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1053938600)
+
 …
 
 ... İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararda; yaptırılan keşif sonucu düzenlenen bilirkişi raporu ile dosyada bulunan bilgi ve belgelerin birlikte değerlendirilmesinden, davacı şirketin mülkiyetinde olan İstanbul ili, Beykoz ilçesi, … Mahallesi, … Sokak, … pafta, … ada, … parsel üzerinden bulunan 13 kapı sayılı taşınmazın, Gayrimenkul Eski Eserler ve Anıtlar Yüksek Kurulu tarafından … tarih … sayılı kararı ile ilan edilen Boğaziçi Doğal ve Tarihi Sit Alanında, … tarih ve … sayılı kararı ile sınırları belirlenen ve 1/5000 ölçekli Koruma Amaçlı Nazım İmar Planı ve1/1000 ölçekli Koruma Amaçlı Uygulama İmar Planı uygun bulunan öngörünüm bölgesinde kaldığı, taşınmazın üzerinde bulunan yapı için 12/08/1957 tarihli İstanbul …
@@ -202,6 +222,8 @@ Belediyesinin yapı muayene raporuna bağlı olarak kullanma izni verilen kısı
 Temyize konu … Bölge İdare Mahkemesi ... İdare Dava Dairesinin … tarih ve E:… K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2023/295 E., 2024/515 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1064398100)
 
 …
 
@@ -218,6 +240,8 @@ Davanın kısmen reddi, kısmen kabulüne ilişkin İdare Mahkemesi kararına y�
 
 ## Danıştay İdare Dava Daireleri Kurulu 2023/1414 E., 2024/375 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1062136700)
+
 …
 
 ... İdare Mahkemesinin ... tarih ve E:... , K:... sayılı kararıyla …
@@ -233,6 +257,8 @@ Mahallesi, ... ada, ... parselde mevcut zemin + 2 normal kattan oluşan yapıda 
 Dava konusu işlemlerin yukarıda özetlenen gerekçeyle iptaline ilişkin İdare Mahkemesi kararına yönelik istinaf başvurusunun reddi yolundaki ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:...
 
 ## Danıştay 4. D. 2023/7940 E., 2024/29 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1055512200)
 
 …
 

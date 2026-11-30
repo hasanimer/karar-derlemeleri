@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2016/1548 E., 2020/10861 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/782804100)
+
 Temyize konu kararda; dava dosyasındaki mevcut bilgi ve belgeler ile mahallinde yaptırılan keşif ve bilirkişi incelemesi neticesinde hazırlanan bilirkişi raporunun birlikte değerlendirilmesinden; plan hükümlerine ilişkin değerlendirmede;
 “Bu plan kapsamındaki alanlarda ihtiyaç olması halinde, güvenlik, resmi-idari, sağlık, eğitim vb. sosyal donatı alanları, kentsel yeşil-rekreasyon, su deposu, trafo, arıtma tesisleri, teknik altyapı alanları, çevre kirliliğinin önlenmesi amacı ile kent veya bölgeye yönelik her türlü atık bertaraf tesisleri ve bunlarla entegre geri kazanım tesisleri, karayolu, denizyolu, enerji üretimi ve iletimine ilişkin kullanımlar için bu planın koruma, gelişme ve planlama ilkeleri doğrultusunda ilgili mevzuat, kurum ve kuruluşların görüşleri dikkate alınarak, çevre düzeni planı değişikliğine gerek olmaksızın, alt ölçekli imar planlarında düzenleme yapılabilir ve onaylanabilir.” şeklinde olan 4.15 sayılı plan hükmünde listelenen (sosyal donatı alanı, idari tesis alanı, entegre geri kazanım tesisi, karayolu, denizyolu gibi) bazı fonksiyonların turizm merkezi olarak gelişmesi istenen ve doğal niteliği gereği koruma hedefleri doğrultusunda ele alınması gereken bir alan için kullanım yoğunluğunu artırıcı olduğu, diğer taraftan, sosyal donatı alanı, rekreasyon alanı, teknik altyapı tesisi gibi fonksiyonların da çevre düzeni planı ölçeğinde karar verilmesi gerekli fonksiyonlar olarak
 değerlendirildiğinden 4.15 sayılı plan hükmünün planlama esasları ve kamu yararına uygun olmadığı, özel hükümler bölümü altında turizm tesis alanlarının yapılaşma koşullarını “Golf tesisi yapılması halinde E:0.05’tir” şeklinde belirleyen 5.2. sayılı plan hükmünün, … Turizm Merkezi’nin içerisinde golf tesislerinin yerinin net olarak belirlenmediği ve plan tekniğinde gösterim olarak belirtilmediği dikkate alındığında planlama esasları ve kamu yararına aykırı olduğu sonucuna varılmıştır.
@@ -40,6 +42,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize 
 
 ## Danıştay 6. D. 2016/3125 E., 2020/10242 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/636129600)
+
 Temyize konu kararda; idare mahkemesince dosyadaki bilgi ve belgelerin ve yerinde yaptırılan keşif ve bilirkişi incelemesi sonucu düzenlenen bilirkişi raporunun birlikte değerlendirilmesinden, davaya konu düzenleme alanındaki imar planında trafo yeri olarak belirlenen … ada, … parsel sayılı, 40.00 metrekare taşınmazın, kamu ortaklık payı (KOP) parseli olarak hesaplanması gerekirken, imar parseli olarak dağıtım ve tahsisinin yapıldığı, bu nedenle düzenleme alanındaki düzenleme ortaklık payı (DOP) ve KOP hesaplamalarında hata olduğu, yine davacılara tahsis edilen taşınmazların üzerinde yapılaşma bulunması nedeniyle eş değer nitelikte imar parseli verilmediği sonucuna varılmıştır.
 
 …
@@ -56,6 +60,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize 
 
 ## Danıştay 6. D. 2019/21505 E., 2020/9124 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/781925100)
+
 …
 
 … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararında; davacı şirketin maliye hazinesiyle yaptığı kat karşılığı inşaat sözleşmesine istinaden, mevcut imar planına uygun şekildeki imar durumu ve yapı ruhsatı talebinin haklı sebepler olmaksızın geciktirildiği, bazı tadilat ruhsatı talepleri ile yapı kullanma izin belgesi taleplerinin, … Bölge İdare Mahkemesi … İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararı ile sabit olduğu üzere haksız olarak yerine getirilmediği, bu nedenle davacının, tadilat ruhsatı ve yapı kullanma izni verilmesi istemiyle Çevre Şehircilik İl Müdürlüğüne başvurmak zorunda kaldığı, ilgili Bakanlıkça verilen tadilat ruhsatı ve yapı kullanma izinin iptali istemiyle davalı belediye tarafından açılan davanın netice olarak reddine karar verildiği, bu karara karşı yapılan istinaf başvurusunun reddi yolunda verilen …
@@ -71,6 +77,8 @@ Yukarıda özetlenen gerekçeyle maddi tazminat isteminin … TL'lik kısmının
 
 ## Danıştay 8. D. 2016/5859 E., 2020/6071 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/644736800)
+
 …
 
 … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararının hukuka aykırı olduğu öne sürülerek, 2577 sayılı Kanunun 49. maddesi uyarınca temyizen incelenerek bozulması istenilmektedir.
@@ -85,6 +93,8 @@ Açıklanan nedenlerle; … İdare Mahkemesinin temyize konu kararının manevi 
 
 ## Danıştay İdare Dava Daireleri Kurulu 2020/2514 E., 2020/3144 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/644384600)
+
 Bu durumda, dava konusu 1/5000 ve 1/1000 ölçekli planlarda mevzuata, şehircilik ve planlama esaslarına, kamu yararına aykırılık bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
 …
@@ -92,6 +102,8 @@ Bu durumda, dava konusu 1/5000 ve 1/1000 ölçekli planlarda mevzuata, şehircil
 DAVA KONUSU İŞLEMİN İPTALİNE …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2018/2311 E., 2020/1717 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/637097000)
 
 Davalı idare tarafından, dava konusu alanın 01/05/2015 tarih ve 2015/7691 sayılı Bakanlar Kurulu Kararı ile endüstri bölgesi olarak belirlendiği ve alanın kullanım kararının değiştirildiği, dolayısıyla alanda bölgesel çalışma alanı şeklinde bir kullanım kararının kalmadığı, Çevre Düzeni Planında … İl Merkezinde herhangi bir bölgesel çalışma alanı belirlenmediği ileri sürülmektedir.
 
@@ -111,6 +123,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Danışt
 
 ## Danıştay 13. D. 2013/2789 E., 2019/4352 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/585925500)
+
 İhaleye konu taşınmazlara ilişkin olarak yapılan imar planı değişikliklerinin iptali istemiyle Danıştay Altıncı Dairesi'nin 2013/2050 sayılı esasında dava açıldığı, taşınmazların satışına ilişkin 18/07/2013 tarihli bilgi notunda imar planlarının iptali istemiyle açılan davaya ilişkin bir bilgiye yer verilmediği, ihalede saydamlık ilkesine aykırı davranıldığı, ihale sürecine devam edildiği, taşınmaz satışının ABD doları üzerinden ilan edildiği ileri sürülmüştür.
 
 …
@@ -122,6 +136,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Danışt
 Özelleştirme Yüksek Kurulu'nun 03/10/2012 tarih ve ... sayılı kararının ihaleye konu parsele ilişkin kısmının iptali istemiyle Danıştay Altıncı Dairesi'nin 2013/1376 sayılı esasında açılan davada, Danıştay Altıncı Dairesi'nin 15/09/2015 tarih ve E:2013/1376, K:2015/5238 sayılı kararıyla, ... İli, ... İlçesi, ... Mahallesi, ... ada, ..., ..., ... ... , ...ve ... sayılı parseller, ... ada, ..., ..., ..., ... ve ... sayılı parseller üzerinde yer alan toplam 44.542 m² yüzölçümlü taşınmazda 1/1000 ölçekli uygulama imar planı, 1/5000 ve 1/25000 ölçekli nazım imar planı değişikliği yapılmasına ilişkin Özelleştirme Yüksek Kurulunun 03/10/2012 tarih ve ... sayılı kararında, imar mevzuatına, şehircilik ve planlama ilkeleri ile kamu yararına aykırılık görülmediği gerekçesiyle dava reddedilmiş, Danıştay İdari Dava Daireleri Kurulu'nun 27/01/2016 tarih ve E:2015/5093 ve K:2016/74 sayılı kararıyla da anılan karar kesin olarak onanmıştır.
 
 ## Danıştay 6. D. 2015/7570 E., 2018/2365 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1068025100)
 
 …
 
@@ -137,6 +153,8 @@ Açıklanan nedenlerle, davacının davadan feragat isteminin reddine, davalı i
 
 ## Danıştay 6. D. 2012/7445 E., 2017/11743 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1075354800)
+
 Dava konusu işlemde şehircilik ilkelerine, planlama esaslarına ve kamu yararına aykırılık bulunmadığı ileri sürülerek davanın reddi gerektiği savunulmaktadır.
 
 …
@@ -150,6 +168,8 @@ Açıklanan nedenlerle, dava konusu Zonguldak-Bartın-Karabük planlama bölgesi
 
 ## Danıştay 13. D. 2009/1029 E., 2011/893 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18457400)
+
 Davanın Özeti: … A.Ş'ye (…) ait üretimi durdurulan … Halı Fabrikası'nın kullanımındaki … İli, …
 Mahallesi, … ada …nolu parseldeki 120.468 m² yüzölçümlü arazinin ve üzerindeki taşınmazların 4046 sayılı Özelleştirme Uygulamaları Hakkında Kanunun 2/i maddesi uyarınca "Sağlık Kampüsü" yapılmak şartıyla Sağlık Bakanlığına tahsis edilmek üzere bilabedel Maliye Hazinesine devrine ilişkin Özelleştirme Yüksek Kurulu'nun … tarih ve … sayılı kararının; hastane kurulması düşünülen yerin, yüzölçümünün küçük olduğu ve hava kirliliği yoğun olan bir bölgede kalması nedeniyle burada hastane yapılamayacağı, halıcılığın en az girdi ile en yüksek katma değer ve istihdamın sağlandığı ekonomik ve kültürel bir faaliyet olduğu, fabrikanın sadece halı üretilen bir yer değil, Türkiye'nin değişik bölgelerinde üretilen halıların yıkama, kırkım, germe depolama, kalite kontrol ve barkotlama gibi işlemlerinin de burada yapıldığı, öte yandan, dava konusu kararın 1.maddesinde fabrikanın kapatıldığı belirtilmiş olmasına rağmen sadece iplik bölümünün kapatıldığı ve halı için gerekli ipliğin piyasadan temin edilerek üretime devam edildiği, Isparta İl ve İlçelerinde 18 hastane ve 85 sağlık ocağı bulunduğu, buralardaki doluluk oranının %46 olduğu düşünüldüğünde yeni bir hastane yapılmasının gerekmediği ve ayrıca
 Sağlık Bakanlığı'nın hastane yapımı için ayırdığı ödeneğinin ve bu amaçla yapılmış bir imar plan değişikliğinin de henüz mevcut olmadığı, işlemde kamu yararı bulunmadığı ileri sürülerek iptali istenilmektedir.
@@ -159,6 +179,8 @@ Sağlık Bakanlığı'nın hastane yapımı için ayırdığı ödeneğinin ve b
 Açıklanan nedenlerle; yasal dayanağı bulunmayan davanın reddine …
 
 ## Danıştay 6. D. 2006/3222 E., 2006/4637 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17273000)
 
 …
 
@@ -174,9 +196,13 @@ Dava ..., ..., ... Mevkii, … ada, …, parsel sayılı taşınmazı kapsayan a
 
 ## Danıştay 2. D. 2001/65 E., 2001/480 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17662700)
+
 Yakınıcı …'e ait … mevkiinde bulunan taşınmazın 1986 yılında yapılan imar planı değişikliği ile spor tesisleri sahasında kalması nedeniyle Gençlik ve Spor İl Müdürlüğüne tahsis edildiği, yakınıcının 8.11.1996 günlü dilekçesi ile … Belediye Başkanlığına başvurarak imar planı değişikliği yapılması yolundaki isteminin reddi üzerine … İdare Mahkemesine açtığı iptal davasının Danıştay 6. Dairesinin 9.3.2000 gün ve E:1999/1145, K:2000/1599 sayılı kararı ile de onarak lehine sonuçlandığı, ancak … Belediye Başkanlığınca mahkeme kararının gerekçesine göre işlem tesis edilip, imar planı değişikliğinde kamu yararı bulunmadığının bilirkişi marifetiyle saptanması üzerine imar plan değişikliği isteminin reddedildiği anlaşıldığından, yakınıcı tarafından İçişleri Bakanının soruşturma izni verilmemesine ilişkin … gün ve … sayılı kararına karşı yapılan itirazın reddine 16.2.2001 gününde oybirliği ile karar verildi.
 
 ## Danıştay 8. D. 1999/3912 E., 2000/2438 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17750600)
 
 …
 
@@ -194,15 +220,21 @@ Açıklanan nedenlerle, ... İdare Mahkemesi kararının bozulmasına …
 
 ## Danıştay 6. D. 1998/1451 E., 1999/5992 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18124600)
+
 11.1.1998 günlü, 23227 sayılı Resmi Gazetede yayımlanan 6.1.1998 günlü, 98/10496 sayılı Bakanlar Kurulu kararı eki listenin "yeni ilan edilen yerler" başlıklı grubun 11.sırasında yer alan "İstanbul ... ... Yalısı Turizm Merkezi" ilanına ilişkin işlemin uyuşmazlık konusu yerin İstanbul'un yüzlerce yıllık tarihi geçmişinin izlerini taşıyan bir bölge olduğu, yakın dönemlerde yoğun yapılaşma baskısı yaşamış olan bu gibi yerlerde turizm merkezi ilanı kararı ile oluşturulacak turistik ve ticari tesislerin yerleşik ve gündelik nüfusun artmasına ve kentsel sorunlara neden olacağı, üst ölçekli plan kararlarına dayanmayan işlemin şehir planlaması açısından olumsuz sonuçlar doğuracağı, bu yer için verilecek yapılaşma hakkıyla yakın çevrenin ve Boğaziçi siluetinin olumsuz yönde etkileneceği, bu nedenlerle işlemin hukuka aykırı olduğu iddiaları ile iptali istenilmektedir.
 
 Başbakanlığın Savunmasının Özeti: Uyuşmazlık konusu yerin turizm merkezi ilan edilmesi için gerekli koşulları taşıdığı, kullanım türü değişikliği imar planı değişikliğini gerektirdiğinden ve imar planlarının da yargı kararı ile iptali mümkün olduğundan, yörede yapı ve nüfus yoğunluğunun artacağına ilişkin iddiaların bu davada incelenemeyeceği, işlemde şehircilik ve planlama ilkeleri ile kamu yararına aykırılık bulunmadığı öne sürülerek davanın reddi gerektiği savunulmaktadır.
 
 ## Danıştay 1. D. 1998/55 E., 1998/68 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17604200)
+
 Kararın alındığı tarihte Kıyı Kanununa, 3194 sayılı İmar Kanunu ve mevzuatına aykırı olduğu,3030 sayılı Kanunun 6.maddesine göre ilçe belediyesinin yetkisini elinden alır mahiyette olduğu, kamu yararı bulunmadığı ve kişilere menfaat sağlandığı açılan iptal davalarına rağmen, esastan incelenmesinin yapılmayarak yargı denetiminden geçmediği anlaşıldığından, 1580 sayılı Kanunun 74 üncü maddesinin uygulanması gerektiği kanaat ve sonucuna varıldığı bildirilmektedir.
 
 ## Danıştay 6. D. 1996/4206 E., 1997/1996 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18268900)
 
 …
 
@@ -218,6 +250,8 @@ Açıklanan nedenlerle ... İdare Mahkemesinin ... günlü, E:... K:... sayılı
 
 ## Danıştay 6. D. 1995/7412 E., 1996/3658 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17586400)
+
 …
 
 ....İdare Mahkemesinin ...günlü, E:...K:...sayılı kararının usul ve yasaya aykırı olduğu öne sürülerek bozulması istenilmektedir.
@@ -231,6 +265,8 @@ Tetkik Hakimi ...'ın Düşüncesi :Dava … ili, … ilçesi, ... pafta, ... ad
 Açıklanan nedenlerle ….İdare Mahkemesinin ... günlü, E:... K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 1. D. 1996/111 E., 1996/131 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17572900)
 
 …
 

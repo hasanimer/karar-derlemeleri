@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Adana BAM 9. HD 2026/892 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204245700)
+
 Davalı vekili cevap dilekçesinde özetle; davacı tarafın davasında delil olarak dayandığı ... tarihli senet teslim tutanağında özel belgede sahtecilik suçunu işlediğini, buna ilişkin olarak suç duyurusunda bulunduklarını, davacının, delillerinin sonunda ibraz ettiği senet teslim tutanağı incelendiğinde görüleceği üzere, müvekkilin imzası, kendi el yazısı ile yazdığı ''Senet aslını elden teslim aldım'' yazısı altında bulunmakta olup, davacı belge üzerine kendi el yazısı ile davasına dayanak yapabileceği beyanı yazdığı, altını da kendisi imzaladığını.
 
 …
@@ -108,6 +110,8 @@ Davalı .... Şti vekilinin istinaf başvurusunun KABULÜ İLE; istinaf inceleme
 
 ## Adana BAM 9. HD 2026/782 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203688900)
+
 Davacı vekili dava dilekçesi ile; Davalının davacıdan herhangi bir alacağı olmadığı halde 77.000,00.TL alacağı olduğu iddiasıyla .... İcra Müdürlüğü’nün ... Esas sayılı dosyasından haksız ve dayanaksız icra takibi başlatıldığını, ....
 
 …
@@ -131,6 +135,8 @@ Karar sayılı ilamı ile esastan ret kararı verildiği ve kararın kesinleşti
 1)-.... Asliye Ticaret Mahkemesi'nin ... tarih ve ... Esas ... Karar sayılı kararına karşı davacı vekili tarafından yapılan istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b.1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2026/777 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209584100)
 
 Maddesinde;"“Taraflar Şirket’e verilen ve verilecek teminatların ve/veya bedellerinin, Şirket nezdinde mevcut ve ileride doğacak tüm faktoring işlem bedellerinin, AFL (Azami Faktoring Limiti)’ni ve BİL (Borçlu İşlem Limiti)’ni aşan alacak bakiyelerinin/tahsil olunan alacak bakiyelerinin, çek ve senet bedellerinin, kur farkı ve sair her türlü nedenle doğmuş ve doğacak tüm alacaklarının Şirket’e rehinli olduğunu, bunların Müşteri ve Borçluların mevcut ve ileride doğacak tüm alacaklarının Şirket’e rehinli olduğu bunların doğmuş ve doğacak Şirket nezdindeki tüm borçlarının teminatını teşkil edeceğini, Şirket’in herhangi bir yazılı ve sözlü teminat ve onaya ihtiyaç duymaksızın belirtilen tüm alacakları, Şirket nezdinde doğmuş ve doğacak tüm borçlara mahsup etmeye tek başına yetkili olduğunu beyan, kabul ve taahhüt ederler" hükmü uyarınca davacı ödeme güçsüzlüğü ve acz hali durumunda müvekkilin fesih yetkisini kabul ettiğini,-Müvekkili şirket tarafından hiçbir şekilde fazladan para tahsil edilmediğini, tahsil edilen tutar çekler dolayısıyla müvekkili şirketin uğradığı zarardan ibaret olup fazlası mevcut olmadığını,kıymetli evrakta mücerretlik ilkesi uyarınca, senetlerin sebepten mücerret
 olduğu gözetildiğinde müvekkili alacağının bulunduğunu,-Yerel Mahkeme müvekkili aleyhine icra inkar tazminatına hükmetmiş ise de huzurdaki dava yönünden icra inkar tazminatının şartları oluşmadığından kararın kaldırılmasına karar verilmesini talep etmiştir.İnceleme, 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun (HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır.Dava, haciz baskısı altında ödenen bedellerin istirdatı istemine ilişkin olarak başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.Davacı yanca, taraflar arasında akdolunan faktoring sözleşmesi, faturalar, değişik iş dosyası ile arabuluculuk tutanağı ibraz olunmuş; dava konusu takip dosyası celbedilmiştir.İstanbul ....
@@ -165,6 +171,8 @@ Kıymetli evrakın soyutluluğu, onur temel niteliklerindendir. Soyut ve mücerr
 Davacı vekilinin ve davalılar vekilinin ilk derece mahkemesi kararına ilişkin istinaf başvurusunun HMK'nın 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2026/715 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205020500)
 
 Dava, araç satış bedelinin tahsili istemiyle başlatılan takibe yönelik itirazın iptali istemine ilişkindir.
 
@@ -211,6 +219,8 @@ Asıl davalının da konkordato başvurusunda bulunduğu göz önüne alındığ
 HMK'nın 353/1.b.1 ve 391/3. maddeleri uyarınca, itiraz eden feri müdahil ... vekilinin istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 13. HD 2026/624 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203688600)
 
 Davacı dava dilekçesinde özetle ... İcra müdürlüğü ...E., .... İcra müdürlüğü...
 

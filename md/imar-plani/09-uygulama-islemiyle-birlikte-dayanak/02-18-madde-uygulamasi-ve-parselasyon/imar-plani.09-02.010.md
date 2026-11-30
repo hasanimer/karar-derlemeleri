@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2021/2806 E., 2024/1517 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1055049200)
+
 Sinop ili, Durağan ilçesi, … Mahallesi, … ada, … parsel sayılı taşınmazı da kapsayan alanda 3194 sayılı İmar Kanununun 18. maddesi uyarınca parselasyon yapılmasına ilişkin … tarihli, … sayılı belediye encümeni kararı, … tarih ve … sayılı belediye meclis kararı ile kabul edilen 1/1000 ölçekli uygulama imar planı değişikliği ile 3194 sayılı İmar Kanununun 18. maddesi ve 2981 sayılı Kanunun Ek 1. maddesi uyarınca parselasyon yapılmasına ilişkin … tarih ve … sayılı ve … tarih ve … sayılı encümen kararlarının iptali istenilmiştir.
 
 …
@@ -42,6 +44,8 @@ Dosyanın incelenmesinden, dava konusu encümen kararında ilçede kurulmakta ol
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2023/2570 E., 2024/810 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1066905800)
 
 Manisa ili, Saruhanlı ilçesi, … Mahallesi, … pafta, … ve … parsel sayılı taşınmazların bulunduğu alanda … tarih ve … sayılı belediye encümeni kararı ile kabul edilen parselasyon işlemi ile dayanağı … tarih ve … sayılı belediye meclisi kararı ile kabul edilen 1/1000 ölçekli uygulama imar planı değişikliğinin iptali istenilmiştir.
 
@@ -67,6 +71,8 @@ Dava konusu işlemlerin yukarıda özetlenen gerekçeyle iptaline ilişkin ... �
 
 ## Danıştay 6. D. 2022/3174 E., 2024/557 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1052401600)
+
 İstanbul ili, Küçükçekmece ilçesi, …mevkii, eski …ada …parsel, (yeni …ada …parsel) sayılı taşınmazın 5393 sayılı Belediye Kanununun "Kentsel Dönüşüm ve Gelişim Alanı" başlıklı 73. maddesi kapsamında kentsel dönüşüm alanı ilan edilmesine ilişkin …tarihli, …
 
 sayılı Küçükçekmece Belediye Meclisi kararının iptali istenilmiştir.
@@ -90,6 +96,8 @@ Büyükşehir belediyeleri tarafından yapılacak kentsel dönüşüm ve gelişi
 
 ## Danıştay 6. D. 2022/849 E., 2024/185 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047527700)
+
 Davacı, yapının riskli yapı tespiti yapılarak yıkılan bir yapı olduğu halde 6306 sayılı Kanunun ve uygulama yönetmeliği kapsamında yer alan istisnaların kendisine uygulanmamasının Yasaya aykırı olduğu, yıkılan binada inşaat alanının toplam 2445,80 m2 olduğu, yeni yapılacak binada ise 6708,70 m2 olacağı, Yasada, 6306 sayılı Kanun kapsamında yapılan uygulamalarda fonksiyon değişikliğine bakılmaksızın mevcut inşaat alanının 1,5 katına kadar olan yeni inşaatlar için belediyelerce harç ve ücret alınmayacağı düzenlemesinin bulunduğu, anılan düzenleme ile getirilmek istenen bir istisnanın uygulama yönetmeliğinde 7 ay sonra değişiklik yapılarak kaldırılmasında hukuka uyarlık bulunmadığı, kanunun getirmediği bir sınırlamanın yönetmelikle getirilemeyeceği, yürütme organlarının yetkisinin yasama organınca belirlenen kanun kapsamında sınırlı bir yetki olduğu, uyuşmazlık konusu Yönetmelik değişikliğinin bu yetkinin aşılması niteliğinde işlem tesis edilmesine neden olduğu gibi 6306 sayılı Kanunla yapılması hedeflenen dönüşümün amacına da aykırı olduğu, yıkılan yapının hiç otoparkı yokmuş gibi ücretlendirilmesine neden olan hükmün hakkaniyete de aykırı olduğu ileri sürülmüştür.
 
 …
@@ -103,6 +111,8 @@ Benzer biçimde, Kanunun 37. maddesinin 2. fıkrasında, herhangi bir sebeple, b
 1\. 21/06/2019 tarih ve 30808 sayılı Resmi Gazetede yayımlanan (6306 sayılı Kanun Uygulama Yönetmeliğinin 16. maddesinin 12. fıkrasında değişiklik yapılmasına ilişkin) 6306 sayılı Kanun Uygulama Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmeliğin davaya konu 12. maddesinin 9. fıkrasındaki düzenlemenin, "Kanunun 7. maddesinin (...) onuncu fıkralarında belirtilen şartlar dahilinde alınmaması gereken (...) ücretler" kapsamında otopark ücretinin istisnalar arasından kaldırılmasına yönelik kısmının ve 14/12/2021 tarih ve 1426 sayılı Niğde Belediye Encümen kararının İPTALİNE …
 
 ## Danıştay 6. D. 2021/4244 E., 2023/10043 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1048137400)
 
 Ankara ili, Çankaya ilçesi, …-… Mahalleleri sınırları içerisinde bulunan parsellere yönelik 1/1000 ölçekli uygulama imar planı değişikliğinin 1/25000 ve 1/5000 ölçekli nazım imar planlarıyla birlikte onaylanmasına ilişkin … tarih ve … sayılı kararın iptali istenilmiştir.
 
@@ -126,6 +136,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2021/284 E., 2023/9965 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047165700)
+
 İstanbul ili, Arnavutköy ilçesi, … Mahallesi, … parsel sayılı taşınmazı kapsayan alanda … tarih ve … sayılı Arnavutköy Belediye Encümen kararı ile kabul edilen ve İstanbul Büyükşehir Belediye Encümeninin … tarih ve … sayılı kararı ile onaylanan İmar Kanununun 18. maddesi uyarınca yapılan parselasyon işleminin iptali istemiyle açılmıştır.
 
 …
@@ -145,6 +157,8 @@ Dava konusu … parsel sayılı kadastral parselin tamamının veya büyük bir 
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2022/5693 E., 2023/9302 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043559000)
 
 Van ili, Edremit ilçesi, … Mahallesi, … ada, … sayılı parseli kapsayan alanda 3194 sayılı İmar Kanununun 18. maddesi uyarınca parselasyon yapılmasına ilişkin Çevre, Şehircilik ve İklim Değişikliği Bakanlığının … tarih ve … sayılı işleminin iptali istenilmiştir.
 
@@ -172,6 +186,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2022/2822 E., 2023/8614 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1046626000)
+
 İstanbul ili, Arnavutköy ilçesi, …Mahallesi, … parsel sayılı taşınmaza ilişkin olarak düzenlenen … tarih ve … sayılı imar durum belgesi ile bu belgenin dayanağı olan 17/02/2014 onay tarihli 1/1.000 ölçekli Hadımköy-Yeşilpınar Bölgesi uygulama imar planı ile dayanağı 11/02/2013 onay tarihli 1/5.000 ölçekli Hadımköy-Yeşilpınar Bölgesi nazım imar planının kendi parseli yönünden iptali istenilmiştir.
 
 …
@@ -193,6 +209,8 @@ Söz konusu düzenlemenin imar planlarının ve imar uygulamalarının sürünce
 Davanın 1/1.000 ölçekli uygulama imar planı ve 1/5.000 ölçekli nazım imar planı yönünden kısmen süre aşımı yönünden reddine, imar durum belgesi yönünden ise kısmen reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi … İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2022/8266 E., 2023/7890 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043765600)
 
 Giresun İli, Piraziz İlçesi, ... Mahallesi, ... ada,... parsel sayılı taşınmazın da bulunduğu alanda ... tarih ve ... sayılı Piraziz Belediye Encümeni kararıyla onaylanan parselasyon işlemi ile parselasyon işleminin dayanağı olan ... tarih ve ... sayılı Piraziz Belediye Meclisi kararıyla onaylanan 1/1000 ölçekli revizyon uygulama imar planı ve 1/5000 ölçekli revizyon nazım imar planının iptali istenilmiştir.
 
@@ -218,6 +236,8 @@ Davanın yukarıda özetlenen gerekçeyle süre aşımı yönünden reddine ili�
 
 ## Danıştay 6. D. 2019/16749 E., 2023/7741 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1022854500)
+
 Bursa İli, Nilüfer İlçesi, … Mahallesi, … ada, … parsel sayılı taşınmazın bulunduğu alanda 3194 sayılı İmar Kanununun 18. maddesi ve 2981 sayılı Kanunun Ek-1. maddesi uyarınca yapılan parselasyonun onaylanmasına dair … tarih ve … sayılı belediye encümeni kararının iptali istenilmiştir.
 
 …
@@ -242,6 +262,8 @@ Bu durumda, öncelikle, düzenleme sahasında 2981 sayılı Kanunun Ek-1. maddes
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2019/19900 E., 2023/7549 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1028470800)
 
 Mülkiyeti hazineye ait olup davacının fiili kullanımında olan Ankara İli, Gölbaşı İlçesi, … Mahallesi, … sayılı kadastral parseli kapsayan alanda 3194 sayılı İmar Kanunu'nun 18. maddesi ve 2981 sayılı Kanun'un Ek 1. maddesi uyarınca parselasyon yapılmasına ilişkin … tarih ve … sayılı Gölbaşı Belediye Encümeni kararının ve dayanağı Gölbaşı Belediye Meclisinin … tarih … sayılı kararıyla uygun bulunan, Ankara Büyükşehir Belediye Meclisinin … tarih … sayılı kararıyla onaylanan 1/1000 ölçekli uygulama imar planının iptali istenilmiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 12. HD 2008/22764 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/69910400)
+
 Alacaklı R...Y.. Prodüksiyon K...E..İnş. Tur. San. ve Tic. Ltd. Şti. tarafından borçlu Sigal Finansal S.. Y.ve D.. Ltd. Şti. aleyhine kambiyo senetlerine mahsus haciz yoluyla icra takibine geçilmiştir. Borçlu vekili icra mahkemesine başvurarak üçüncü kişi konumunda olan Artı ... A.Ş.'ne müvekkilinin ortak olduğunu alacaklının bu şirkette haciz uygulanmasını istemesi üzerine icra müdürlüğünce borçlunun hissesine haciz konulduğunu alacaklı tarafça haczin pay defterine işlenmesine yönelik talepte bulunulmasına rağmen pay defterinin haciz mahallinde olmaması nedeniyle haczin pay defterine işlenemediği ancak konulan haciz nedeniyle devir işlemi dahil bu hisseye yönelik herhangi bir hukuki işlemin yapılmaması yolunda icra müdürlüğünce ihtirat yapıldığını, şirketlerinin Artı R..A.Ş.'ne %97,59 oranında ortak olduğunu şirket ana sözleşmenin 6. maddesine göre şirket sermayesinin nama yazılı hisselere bölündüğünü bu nedenle borçluya nama yazılı hisse senedi verilmiş olup ortaklık payı hisse senedine istinat ettirilmiştir.
 Haciz mahallinde gerek alacaklı vekili gerek icra memuru gerekli kanuni araştırmayı yapmadan kanuna aykırı bir şekilde İİK.nun 88 madde hükmüne göre yapılması gereken haciz işlemini aynı Kanunun 94. maddesi uygulanarak gerçekleştirildiğinden bu işlemin iptalini istemiştir.
 
@@ -31,6 +33,8 @@ SONUÇ : Alacaklı vekilinin karar düzeltme takibinin kabulü ile Dairemizin 07
 
 ## Yargıtay 19. HD 2007/4521 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/889363000)
+
 Dava, hakkında icra takibi başlatılan bonoda lehtarın ... olmasına rağmen nama yazılı senet ciro edilmeden davalı tarafından icra takibine konulduğu iddiasıyla davalı şirketin yetkili hamil olmadığı gerekçesiyle borçlu olmadığının tespiti ve %40 tazminat istemine ilişkindir.
 
 …
@@ -38,6 +42,8 @@ Dava, hakkında icra takibi başlatılan bonoda lehtarın ... olmasına rağmen 
 Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 15. HD 2007/1414 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858498700)
 
 Davaya konu teşkil eden 11.06.2000 tanzim ve 11.08.2000 vade tarihli bono davacı iş sahibi ... tarafından davalı şirkete nama yazılı olarak verilmiştir. Bu bono davalı şirket tarafından ...’a ciro yoluyla devredilmiş, ... 1. İcra Müdürlüğü’nün 2001/1608 sayılı takip dosyasıyla icra takibi ... tarafından 13.04.2001 tarihinde başlatılmıştır. Açılan bu davada sadece davalı şirket hasım olarak gösterilmiştir. Mahkemece dava dışı ...’ın elinde bulunan ve icra takibine konu yaptığı dava konusu bononun iptâline karar verilmiştir. Davacı tarafça bononun iptâli dava konusu yapıldığına ve mahkemece de bu şekilde karar oluşturulduğuna göre, icra takibini yapan ...’a da davada husumetin yöneltilmesi zorunludur. Mahkemece bu konu üzerinde durulmadan ve ...’a husumet yönlendirilmeden ...’ın ciro yolu ile sahiplendiği 01.06.2000 tanzim, 01.08.2000 vade tarihli 9.126.000.000 TL.lık senet yönünden iptâl kararı verilmesi doğru olmamıştır.
 
@@ -47,11 +53,15 @@ SONUÇ:Yukarıda açıklanan nedenle kararın BOZULMASINA …
 
 ## Yargıtay 12. HD 2006/8126 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/74631400)
+
 Takip dayanağı çekin incelenmesinde çekin nama yazılı olduğu (N. S.) görülmüştür. ilk cironun İshak B. S'a ait olması bu cironun çek lehtarına ait olmaması nedeniyle geçersiz kılarsa da çek lehtarı ...'ın çeki yeniden İ. B. S'a ciro ettiği çek fotokopisinin arka yüzünün incelenmesinde anlaşılmıştır. Hal böyle olunca, İ. B S'ın yetkili hamil olarak takip yapmasında yasaya aykırı bir yön yoktur. Mahkemece TTK'nun 730. maddesi göndermesi ile somut olaya uygulanması gereken aynı Kanunun 589. maddesi gözardı edilerek yazılı şekilde takibin iptaline karar verilmesi isabetsizdir.
 
 SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 13. HD 2006/5406 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/842269200)
 
 Davacı, davalıdan taksitli satışa dayalı mal aldığını, bir kısım taksitlerin ödememesi üzerine, hakkında icra takibine başlanıldığını itirazı üzerine takibin durduğunu, bu seferde eldeki senet ile takip başlattıldığını ileri sürerek senedin aynı borca ilişkin olarak verilen senet olup olmadığının tespiti ile borçlu olmadığından takibin iptaline karar verilmesini istemiştir.
 
@@ -77,6 +87,8 @@ Davalı ... Ltd Şti vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi u
 
 ## Ankara BAM 21. HD 2026/388 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204338600)
+
 Davalı vekili cevap dilekçesinde özetle; taraflar arasında hisse satışı bedelinin satıcıya ödenmesi sonrasında da hisse devirlerinin yapılması hususlarında anlaşma sağlandığını, davacı tarafın anlaşma dahilinde satış konusu hisse bedelinin 8.000,00 TL'lik kısmını müvekkilinin banka hesabına yatırdığını, geriye kalan 360.000,00 TL borcuna karşılık olarak 15/06/2022 vade tarihli 360.000,00 TL bedelle senedi düzenleyerek müvekkiline teslim ettiğini, söz konusu senedin ödeme tarihi geldiğinde bedelinin ödenmediğini, bedelin ödenmemesi üzerine davacı aleyhine Ankara 29.
 
 …
@@ -97,6 +109,8 @@ Davalı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince 
 
 ## İstanbul BAM 14. HD 2026/330 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199045500)
+
 Davacı vekili, dava dilekçesinde özetle; müvekkili ile dava dışı ... Ltd. Şti arasında 19.04.2015 tarihli gayrimenkul satış vaadi sözleşmesi imzalandığını, bu sözleşme uyarınca davanın 165.000,00 TL'lik konut bedelinin 70.000,00 TL'sini peşin ödediğini, 19.04.2015 tarihli ödeme taahhütnamesi uyarınca bakiye borcu için toplam 14 adet senet imzalayıp verdiğini, bu şirketin inşaata hiç başlamadığını, ancak aldığı senetleri 3. kişilere ciro ettiğini, İstanbul Anadolu 7.
 
 …
@@ -115,6 +129,8 @@ Tüketicinin yapmış olduğu işlemler sebebiyle ile kıymetli evrak niteliğin
 
 ## Ankara BAM 21. HD 2026/311 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201604700)
+
 Mahkemece, dava konusu bononun ... Otomotiv Gay.
 
 …
@@ -128,6 +144,8 @@ Ankara 7. Asliye Ticaret Mahkemesi'nin 30/03/2023 tarih ve 2021/9 Esas 2023/221 
 
 ## Sakarya BAM 7. HD 2026/113 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196095300)
+
 İlk derece mahkemesince yapılan yargılama ve tüm dosya kapsamı birlikte değerlendirildiğinde; " ... Asıl Davanın Kabulüne, Birleşen 2022/612 Esas sayılı Dava Yönünden Davanın Kabulüne, Birleşen 2023/85 Esas Sayılı Dava Yönünden Davanın Kısmen Kabulüne, Kısmen Reddine ...
 
 …
@@ -139,6 +157,8 @@ Dava; itirazın iptali istemine ilişkindir.
 6102 sayılı TTK'nın 484. maddesinde "pay senetlerinin hamiline veya nama yazılı olacağı, hamiline yazılı pay senetlerinin devri, şirket ve üçüncü kişiler hakkında, ancak zilyetliğin geçirilmesiyle hüküm ifade eder.” hükmü, 490. maddesinde ise “Kanunda veya esas sözleşmede aksi öngörülmedikçe, nama yazılı paylar, herhangi bir sınırlandırmaya bağlı olmaksızın devredilebilirler. Hukuki işlemle devir, ciro edilmiş nama yazılı pay senedinin zilyetliğinin devralana geçirilmesiyle yapılabilir." hükmü düzenlenmiştir. Bu kapsamda taraflarca yapılan hisse devri sözleşmeleri yazılı yapıldığından herhangi bir geçersizlikleri bulunmamaktadır.
 
 ## Sakarya BAM 7. HD 2025/1827 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177630700)
 
 Davalı vekili cevap dilekçesinde özetle;
 Davacının talebi, borcu kabul anlamına gelmemekle birlikte zamanaşımına uğradığını, huzurdaki dava, görevsiz mahkemede ikame edildiğini, taraflar arasındaki uyuşmazlık Asliye Ticaret Mahkemelerinin değil Asliye Hukuk Mahkemelerinin görev alanına girdiğini, ileri sürülen alacağın, 05.04.2022 tarihli Sulh ve Borç Tasfiye Protokolü'ne dayandığını, davacı, bilgileri protokolde yer alan iki adet taşınmazın kendisine devri ve 259.300,00-TL tutarında ödeme haricinde her türlü alacak ve hakkına ilişkin ibra ettiğini beyan ve kabul ettiğini, taraflar arasında Hisse Devir Protokolü'nden doğan her türlü borca ilişkin olarak da müvekkilin ibra edildiğini, artık böyle bir borcun mevcut olmadığını ve yine taraflarınca kabul anlamına gelmemekle birlikte müvekkilin yalnızca protokolde belirtilen taşınmazların davacıya devrini ve 259.300,00-TL tutarındaki nakit ödemeyi üstlendiğini ileri sürdüğünü, davacının iddialarına göre dava konusu alacak işbu protokolün imzalanmasından itibaren artık ticari olmadığını, görevsizlik sebebiyle usulden reddine karar verilmesini talep ettiklerini, davacı tarafın dava konusu bakiye alacağa ilişkin iddiaları tamamıyla gerçek dışı olup; müvekkil ...’ın davacı tarafa
@@ -162,6 +182,8 @@ Anonim şirketlerde pay 6102 sayılı TTK'nın 476. vd. maddelerinde düzenlenmi
 
 ## İstanbul BAM 12. HD 2025/1690 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181792900)
+
 16 adet bonodan biri olan davaya konu düzenleme tarihi 15/10/2020, vade tarihi 31/05/2021,
 
 …
@@ -182,6 +204,8 @@ Asıl davada ve birleşen davada davacılar vekillerinin istinaf başvuruların�
 
 ## İstanbul BAM 13. HD 2025/1612 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179839600)
+
 Davalı vekili cevap dilekçesinde özetle; davalı şirketin TMSF'ye devredilmediğini, TMSF'nin kayyum olarak atandığını, davanın TMSF'ye ihbar edilmesi gerektiğini, davacının İstanbul 9.İcra Müdürlüğü ... esas sayılı dosyası ile müvekkili aleyhine icra takibi başlatıldığını, yasal süresi içinde itiraz ettiklerini, TMSF 1.Tahsilat Başkanlığının oluru ile Ticari İktisadi Bütünlük oluşturulmasının uygun bulunduğunu ve davalı şirketi grubu için Ticari İktisadi Bütünlük oluşturulmasına ilişkin karar verildiğini, 5411 sayılı Bankacılık Kanunu'nun 134.maddesi düzenlemesi uyarınca TMSF'ye kayyumluk yetkisi devredilen ve TİB oluşturulması kararı verilen şirketlerin tüm mal ve hakları üzerinde haciz, koruma altına alma ve satış işlemlerinin yapılamayacağı kararı verildiğini, bu nedenle davalı şirket mal varlığı üzerinde hiçbir suretle haciz, muhafaza altına alma ve satış işlemlerinin yapılmayacağının ön görüldüğünü, İstanbul Anadolu 23.İcra Müdürlüğünün ... esas sayılı dosyası kapsamında haciz işlemlerinin yapıldığını, takip tarihi itibariyle müvekkil şirket hakkında TİB kararı verilmesi nedeniyle menkul, gayrimenkul ve her türlü hak ve alacaklar ile üçüncü kişiler nezdindeki varlıkları
 hakkında haciz, muhafaza ve satış işlemlerinin talep edilemeyeceğinden dolayı hacizlerin kaldırıldığını, davacının icra dosyasından feragat ettiğini, icra dosyasına konu senet hakkında ödeme protokolü düzenlenebilmesi için senet aslının müvekkili şirkete iade edilmesi gerektiğini, senedin teslim edilmemesinden dolayı protokolün düzenlenemediğini, protokolün düzenlenmesinin ön şartının senet aslının teslim edilmiş olması gerektiğini savunarak; davanın reddini, %20'den aşağı olmamak üzere kötü niyet tazminatına hükmedilmesini, yargılama ve vekalet ücretinin davacı üzerinde bırakılmasını talep ve beyan etmiştir.
 
@@ -198,6 +222,8 @@ Davalının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b1 maddesi gere�
 
 ## İstanbul BAM 44. HD 2025/1299 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182730600)
+
 Tekstil arasında bir temlik beyanı/sözleşmesi olup olmadığını araştırması ve ancak bu yönde yazılı bir kaydı bulması halinde temlik işlemini yapması hayatın olağan akışı gereği basiretli tacirin yapması gereken iş olduğunu, davalıların senedin nama yazılı olduğunu bilmesi karşısında nama yazılı senedi usulüne uygun olmayan bir şekilde kötü niyetli olarak kendi aralarında devir gösterdiklerini, Davalının iddiasının aksine, müvekkilinin davalı ... veya diğer davalı ... tekstil ile hukuki / ticari bir ilişkisi olmadığının ticari defter ve kayıtlar ile sabit olduğunu, davalının 2020 yılına ait ticari defterlerinin usule uygun tasdik edilmediği ve kendi lehine delil vasfına haiz olmadığı, zira, davaya konu senedin düzenlendiği ve vade tarihi olan 2020 yılına ait ticari kayıt ve defterler davacı tarafından kapanışını yaptırılmamış olduğunu, müvekkili firmanın davalı şirketler ile ilgili olarak herhangi bir ticari ilişkisinin olmadığını, bu sebeple müvekkili şirketin davalı şirketlere borcunun bulunmadığını, tahsil cirosuyla bankaya teslim edilmiş bonolar yönünden işbu banka nezdinde iken kaybolmuş ve çalınmış olması karşısında davalı şirketin kötü niyetinin ortada olduğunu, istinaf
 isteminin reddine karar verilmesini talep etmiştir.İnceleme, 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun(HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır. Dava, davacı tarafça davalılar aleyhine açılan dava konusu bonodan dolayı borçlu olmadığının tespiti istemine ilişkindir.Dava konusu İstanbul 3.İcra Müdürlüğünün ... Esas sayılı icra dosyasında takip konusu bonoda takip alacaklısı davalı ... Kuyumculuk ... Ltd. Şti. tarafından, davacı ... Gayrimenkul Yatırım Ortalığı ile davalı ... Tekstil İnş. ... Ltd. Şti. ve diğer takip borçlusu keşideci ... Deri Ürünleri ... Ltd. Şti.'ne takip başlatıldığı, senette dava dışı ... Deri Ürünleri San. ve Tic. Ltd.
 
@@ -206,6 +232,8 @@ isteminin reddine karar verilmesini talep etmiştir.İnceleme, 6100 Sayılı Huk
 Davalı ... Kuyumculuk Tekstil Sanayi ve Dış Tic. Ltd. Şti. vekilinin istinaf isteminin KISMEN KABULÜ ile,2- İstanbul 4. Asliye Ticaret Mahkemesinin 21/09/2022 tarih, 2021/17 E., 2022/545 K. Sayılı kararının 6100 Sayılı HMK'nın 353/1-b-2. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 18. HD 2025/1224 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158005500)
 
 Bu fıkra hükümlerine aykırı olarak düzenlenen senetler tüketici yönünden geçersizdir." hükmüne yer verildiği, bu düzenlemeye göre düzenlenecek senedin sadece nama yazılı düzenlenmesi gerektiği belirtilmekle somut olayda TTK.654. maddesine göre nama yazılı düzenlenmediği, bu suretle davacılar yönünden senedin geçersiz olduğu anlaşılmakla takip dayanağı senet emre yazılı olarak düzenlendiğinden geçersiz olup, geçersiz bu senet dayanak alınarak takip başlatıldığından keşidecisi ... ve ... lehdarı ... A.Ş. olan, 16/09/2014 düzenleme, 16/10/2014 ödeme tarihli, 190.000,00 TL bedelli bono ve İstanbul ... İcra Müdürlüğü'nün ... esas sayılı kambiyo senetlerine özgü haciz yolu ile takip nedeniyle davacıların davalıya karşı borçlu olmadığının tespitine, keşidecisi ... ve ... lehdarı ... Yatırımları A.Ş. olan, 16/09/2014 düzenleme, 16/10/2014 ödeme tarihli, 190.000,00 TL bedelli bononun davacılar yönünden geçersizliğinin tespitine karar verilmiştir.
 Yukarıda belirtilen gerekçelerle; davalının istinaf başvurusunun usulen kabulüne, HMK m.353/1-b-2 uyarınca ilk derece mahkemesi kararının kaldırılmasına, davanın kabulüne karar verilmesi sonuç ve kanaatine oybirliğiyle varılmakla aşağıdaki hüküm kurulmuştur.

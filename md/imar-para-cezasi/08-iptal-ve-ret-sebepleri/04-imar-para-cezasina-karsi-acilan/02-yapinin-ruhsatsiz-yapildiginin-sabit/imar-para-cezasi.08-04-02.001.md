@@ -197,6 +197,8 @@ Temyize konu ... Bölge İdare Mahkemesi ...İdare Dava Dairesinin ... tarih ve 
 
 ## Danıştay 4. D. 2025/934 E., 2025/5143 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191109000)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda özetle; İstanbul İli, Beykoz İlçesi, ...
@@ -213,6 +215,8 @@ Temyize konu ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin ... tarih ve
 
 ## Danıştay 4. D. 2025/970 E., 2025/4936 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194756000)
+
 Davalı idare tarafından; yapılan izinsiz imalatların basit tadilat kapsamında değerlendirilemeyeceği, söz konusu imalatların ruhsat gerektirdiği, para cezası hesaplamasının da usul ve hukuka uygun olduğu iddia edilerek, temyize konu kararın bozulması gerektiği ileri sürülmüştür.
 
 …
@@ -228,6 +232,8 @@ Temyiz isteminin reddi gerektiği savunulmuştur.
 2.... Bölge İdare Mahkemesi... İdare Dava Dairesinin... tarih ve E:..., K:... sayılı kararının, izinsiz olarak 8 m x 4 m ebatlarında beton döküldüğü ve yapının tüm katlarında iç tadilat yapıldığına ilişkin kısmının ONANMASINA …
 
 ## Danıştay 6. D. 2022/6599 E., 2025/4312 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188346000)
 
 …
 

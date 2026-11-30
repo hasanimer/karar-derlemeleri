@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 4. D. 2023/8196 E., 2023/6020 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1042423400)
+
 Muğla ili, Milas ilçesi, … Mahallesi, … Sokak, No:… adresinde davacı tarafından işletilmekte olan ... Restaurant adlı içkili lokanta faaliyet konulu iş yerinin işyeri açma ve çalışma ruhsatının iptaline ilişkin … tarih ve … sayılı yazı ile bildirilen … tarih ve … sayılı iş yerinin ruhsatının iptaline ilişkin işlemin iptali istenilmiştir.
 
 …
@@ -44,6 +46,8 @@ Bu maddede belirtilen aynı fiillerin bir yıl içinde tekrarı halinde, en son 
 Temyize konu … Bölge İdare Mahkemesi ... İdare Dava Dairesinin … tarih ve E:…, K:… sayılı kararının gerekçe değiştirerek ONANMASINA …
 
 ## Danıştay 13. D. 2023/2982 E., 2023/4504 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1031866300)
 
 4733 sayılı Tütün ve Alkol Piyasası Düzenleme Kurumu Teşkilat ve Görevleri Hakkında Kanun'un 8. maddesi 5. fıkrasının (ı) bendi uyarınca verilen 54.360,00-TL idari para cezasının davacıdan tahsili amacıyla düzenlenen … tarih ve … sayılı ödeme emrinin iptali istenilmiştir.
 
@@ -71,6 +75,8 @@ Bu durumda, dava konusu ödeme emrine esas alınan ve idari para cezası uygulan
 
 ## Danıştay 13. D. 2019/2406 E., 2023/3303 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1030853300)
+
 Davacıya ait akaryakıt istasyonunda 03/03/2011 tarihinde gerçekleştirilen denetimde alınan kırsal motorin numunelerinin ulusal marker seviyesinin geçersiz ve teknik düzenlemelere aykırı olduğunun tespit edildiğinden bahisle, 5015 sayılı Petrol Piyasası Kanunu'nun 19. maddesinin 2. fıkrasının (a) bendinin (4) numaralı alt bendi ve aynı maddelerin dördüncü fıkrası uyarınca 147.933,00-TL idarî para cezası verilmesine ilişkin … tarih ve … sayılı Enerji Piyasası Düzenleme Kurulu (Kurul) kararının iptali istenilmiştir.
 
 …
@@ -94,6 +100,8 @@ Bu itibarla, aynı fiil ile ilgili davacıya … tarih ve … sayılı Kurul kar
 Davanın yukarıda özetlenen gerekçeyle reddi yolundaki … İdare Mahkemesi'nin … tarih ve E:…, K:… sayılı temyize konu kararında, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde sayılan bozma nedenlerinden hiçbirisi bulunmadığından anılan Mahkeme kararının ONANMASINA …
 
 ## Danıştay 6. D. 2019/17285 E., 2021/13270 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/726859100)
 
 İstanbul İli, Sultangazi İlçesi, … Mahallesi, … parselde lokanta, kafeterya, mezbaha ve ahır olarak kullanılan ancak ruhsatsız olduğu belirtilen bir çok yapı ve müştemilatın tespit edildiğinden bahisle verilen para cezalarının tahsili amacıyla düzenlenen … tarih ve … sıra no'lu ödeme emrinin iptali istenilmiştir.
 
@@ -119,6 +127,8 @@ Dava konusu işlemin iptaline ilişkin Mahkeme kararına yönelik olarak yapıla
 
 ## Danıştay 13. D. 2020/770 E., 2021/5494 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/754051800)
+
 Davacı şirkete ait akaryakıt istasyonunda 02/04/2015 tarihinde yapılan denetimde vaziyet planında mevcut olmayan 5000 litre kapasiteli bir adet plastik tank bulunduğunun ve plastik tanktan alınan numunenin ulusal marker seviyesinin geçersiz olduğunun tespit edildiğinden bahisle, ulusal marker seviyesi geçersiz akaryakıt ikmali fiili sebebiyle 5015 sayılı Petrol Piyasası Kanunu'nun 19. maddesinin ikinci fıkrasının (a) bendinin (3) numaralı alt bendi uyarınca 1.144.373,00-TL, akaryakıt istasyonunda proje kapsamı dışında tank bulundurulması fiili sebebiyle anılan Kanun'un 19. maddesinin ikinci fıkrasının (a) bendinin (2) numaralı alt bendi uyarınca 1.144.373,00-TL olmak üzere toplam 2.288.746,00-TL idari para cezası verilmesine ilişkin ... tarih ve ... sayılı Enerji Piyasası Düzenleme Kurulu (Kurul) kararının iptali ile ihtirazî kayıtla ödenen 1.716.559,50-TL'nin iadesine karar verilmesi istenilmiştir.
 
 …
@@ -140,6 +150,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ve 1.716.559 …
 
 ## Danıştay 6. D. 2020/8993 E., 2021/1087 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/660469800)
+
 Danıştay Altıncı Dairesince verilen 14/05/2020 tarihli, E:2019/8808, K:2020/4408 sayılı kararın, 2577 sayılı İdari Yargılama Usulü Kanununun 54. maddesi uyarınca düzeltilmesi istenilmektedir.
 
 …
@@ -151,6 +163,8 @@ Bununla birlikte; İdare Mahkemesi kararında; dava konusu idari para cezasını
 ... İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı karar ve dayandığı gerekçe hukuk ve usule uygun olup, bozulmasını gerektirecek bir sebep bulunmadığından, temyiz isteminin reddi ile anılan kararın DÜZELTİLEREK ONANMASINA …
 
 ## Danıştay 6. D. 2019/11087 E., 2020/10500 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/780809800)
 
 …
 
@@ -178,6 +192,8 @@ Yukarıda özetlenen gerekçeyle kısmen davanın reddine …
 
 ## Danıştay 13. D. 2015/3643 E., 2020/3429 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/642400200)
+
 Davacının, kanuni temsilcisi olduğu … Tarım - Akaryakıt İşl. San. ve Tic.
 
 …
@@ -203,6 +219,8 @@ Davalı idare tarafından, Kurul'un … tarih ve … sayılı kararı ile verile
 2\. 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesi uyarınca … İdare Mahkemesi'nin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2019/6607 E., 2019/14459 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577733300)
 
 …
 
@@ -230,6 +248,8 @@ Davanın yukarıda özetlenen gerekçeyle kısmen iptaline …
 
 ## Danıştay 13. D. 2014/1933 E., 2019/3711 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579105300)
+
 Davacı şirketin, sözleşmeli bayisi olan ... İthalat İhracat San. ve Tic. Ltd.
 
 …
@@ -254,6 +274,8 @@ Bu bağlamda, niteliği itibarıyla düzeltme imkânı bulunan fiilleri işleyen
 
 ## Danıştay 13. D. 2007/6405 E., 2008/6854 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18371800)
+
 …
 
 … İdare Mahkemesi'nin … tarih ve E:.., K:… sayılı kararının; yasal olmayan yollardan ses taşındığı, 406 sayılı Kanun'un 18. maddesi uyarınca idarenin işlem tesis etmesi gerektiği ileri sürülerek bozulması istenilmektedir.
@@ -275,6 +297,8 @@ Davanın yukarıda özetlenen gerekçeyle reddi yolundaki temyize konu … İdar
 ÖZETİ : 6785 sayılı İmar Kanununun 19 ve 20 nci maddelerinin belediyelerce uygulanmasında birden fazla sahibi bulunan inşaatlarda tespit zabtı ile durdurma emrinin malsahiplerinden yalnız birine veya bir kısmına tebliğ edilip diğerlerine tebliğ edilmediği hallerde, kendisine tespit zabtı ve durdurma emri tebliğ edilen sahibin verilen para cezasından gayrımenkuldeki hissesi nisbetinde sorumlu olacağı hakkında.
 
 ## Yargıtay CGK 2022/630 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/852541100)
 
 Yerel Mahkemece yapılan yargılama sonucunda 29.06.2011 tarih ve 247-401 sayı ile, sanığın TCK’nın 142/1-b, 143, 53 ve 58. maddeleri uyarınca 2 yıl 4 ay hapis cezası ile cezalandırılmasına, hak yoksunluğuna ve cezasının mükerrirlere özgü infaz rejimine gore çektirilmesine karar verildiği, …
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2022/1453 E., 2022/4940 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/787061900)
+
 Ankara İli, Etimesgut İlçesi, … Mahallesi, … sayılı ada yanında olan, Maliye Hazinesi adına kayıtlı … ada, … parsel sayılı yerde bulunan 3 adet gecekondu ile Maliye Hazinesi ile … Üniversitesi adına kayıtlı … ada, … parsel sayılı yerde bulunan 3 adet gecekondunun ruhsatsız olduğundan bahisle 775 sayılı Gecekondu Kanununun 18. maddesi uyarınca yıkımına ilişkin … tarih ve … sayılı … Belediye Başkanlığı Fen İşleri Müdürlüğü işleminin iptali istenilmiştir.
 
 …
@@ -52,6 +54,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin temyize konu ... İda
 
 ## Danıştay 6. D. 2020/5097 E., 2022/4568 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/787263400)
+
 Muğla İli, Fethiye İlçesi, ...Mahallesi, ...ada, ...parsel sayılı Fethiye-Göcek Özel Çevre Koruma Bölgesi sınırları içinde kalan taşınmazda ruhsatsız yapılan iki adet tek katlı ve bir adet iki katlı yapının zemin katının yasal hale getirilmesi için 3194 sayılı İmar Kanununun 32. maddesi uyarınca bir (1) ay süre verilmesine ilişkin ... tarih ve ...sayılı Fethiye Belediye Encümeni kararının iptali istenilmiştir.
 
 …
@@ -78,6 +82,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin temyize konu .... İd
 
 ## Danıştay 6. D. 2022/1510 E., 2022/3396 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/775439600)
+
 İstanbul İli, Avcılar İlçesi, ... Mahallesi, ... Cad. ... pafta, ... (eski... ) parselde bulunan ve davacıların murisi ... 'in hissedar olduğu A1 blok (2) nolu 110 m² kullanım alanlı bağımsız bölümün yıkımı sebebiyle uğranıldığı öne sürülen 200.000,00 TL maddi, 50.000,00 TL manevi zararın yıkım tarihinden (23.01.2016) itibaren hesaplanacak yasal faizi ile birlikte tazmini istenilmiştir.
 
 …
@@ -94,6 +100,8 @@ kurulmasında hukuki isabet görülmemiştir.
 Mahkeme kararına yönelik olarak yapılan davacının, yargılama giderleri ve vekalet ücretine ilişkin hüküm fıkralarına yönelik istinaf başvurusunun kabulü, davacının fazlaya ilişkin maddi ve manevi tazminat istemlerine ilişkin hüküm fıkrasına yönelik kısmının ve davalı idarelerin istinaf başvurularının reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:... , K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2018/7448 E., 2021/12011 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/746644800)
 
 Sarıyer Belediye Meclisinin … tarihli, … sayılı ve … tarihli, … sayılı kararları ile 2981 sayılı Yasa uyarınca hazırlanan "Sarıyer Gerigörünüm ve Etkilenme Bölgesi, Ferahevler Mahallesi Islah İmar Planı" teklifinin İstanbul Büyükşehir Belediye Meclisinin onayına sunulmadan iadesine yönelik İstanbul Büyükşehir Belediye Başkanlığı, İmar ve Şehircilik Daire Başkanlığı, Şehir Planlama Müdürlüğünün … tarih ve … sayılı işleminin iptali istenilmiştir.
 
@@ -130,6 +138,8 @@ Yukarıda özetlenen gerekçeyle dava konusu işlemin iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2021/6052 E., 2021/11015 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/697466000)
+
 Ankara İli, Altındağ İlçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmaz üzerindeki yapının ruhsatsız olduğundan bahisle, 3194 sayılı İmar Kanununun 32. maddesi uyarınca yıkımına ilişkin ... tarih ve ... sayılı Altındağ Belediye Encümeni kararının iptali istemiyle açılmıştır.
 
 …
@@ -148,6 +158,8 @@ almadığı, bu nedenle tapu tahsis sürecinin tamamlanmadığı ileri sürülme
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin ... İdare Mahkemesinin ... tarih ve E: ..., K: ... sayılı kararının 2577 sayılı Kanunun 49. maddesi uyarınca BOZULMASINA …
 
 ## Danıştay 6. D. 2019/631 E., 2021/6597 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/677143100)
 
 Bursa İli, Osmangazi İlçesi, … Mahallesi eski … ada, …, …, …, …, … parsel sayılı taşınmazları kapsayan alanda Osmangazi Belediye Meclisinin … tarih ve …sayılı kararıyla kabul edilen ve Bursa Büyükşehir Belediye Meclisinin … tarih ve … sayılı kararıyla onaylanan 1/1000 ölçekli Muradiye Koruma Amaçlı Uygulama İmar Planının iptali istenilmiştir.
 
@@ -168,6 +180,8 @@ Bu karar üzerine davacı tarafından, 3194 sayılı İmar Kanununun 18. maddesi
 Dava konusu işlemin iptaline ilişkin … İdare Mahkemesinin … tarih ve E:…
 
 ## Danıştay 6. D. 2021/2886 E., 2021/6349 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/677134800)
 
 İstanbul İli, Zeytinburnu İlçesi, … Mahallesi, … pafta, … ada, … parsel sayılı taşınmaz üzerinde bulunan yapının yıkımı nedeniyle uğranıldığı öne sürülen 42.000,00-TL maddi ve 16.000,00-TL manevi zararın yıkım tarihinden itibaren işletilecek yasal faiziyle birlikte tazminine karar verilmesi istenilmiştir.
 
@@ -196,6 +210,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin temyize konu … İda
 
 ## Danıştay 6. D. 2019/17211 E., 2021/4183 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/660072700)
+
 İstanbul İli, Bağcılar İlçesi, ... Mahallesi, ... pafta, ... parsel sayılı taşınmazda 2 adet yapı bulunduğu ve bunlardan tek katlı olan yapının 2981 sayılı Kanun kapsamında ruhsatlı ve iskanlı olduğu, diğerinin ise eski işgalli ruhsatsız zemin+1 normal katlı olduğundan bahisle 3194 sayılı İmar Kanununun 32. maddesi uyarınca ruhsatsız olan yapının yıkımına ve aynı Kanunun 42. maddesinin 3. fıkrası uyarınca 2.719,40-TL para cezası verilmesine ilişkin ... günlü, … sayılı Bağcılar Belediye Encümeni kararının iptali istenilmiştir.
 
 …
@@ -215,6 +231,8 @@ MADDİ OLAY : İstanbul İli, Bağcılar İlçesi, ... Mahallesi, ... pafta, ...
 Yukarıda özetlenen gerekçeyle ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararının iptale ilişkin kısmının BOZULMASINA …
 
 ## Danıştay 6. D. 2021/1690 E., 2021/3434 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/668033300)
 
 Yalova İli, … İlçesi, … Mahallesi, … pafta, … parsel sayılı taşınmaz üzerinde ruhsata aykırı yapı yapıldığından bahisle, 3194 sayılı İmar Kanununun 32. maddesi uyarınca aykırılığın yasal hale getirilmediğinin tespiti halinde yıkımına ve aynı Kanunun 42. maddesinin 2. fıkrası uyarınca 42.541,74 TL para cezası verilmesine ilişkin … tarih ve … sayılı … Belediye Encümeni kararının iptali istenilmiştir.
 

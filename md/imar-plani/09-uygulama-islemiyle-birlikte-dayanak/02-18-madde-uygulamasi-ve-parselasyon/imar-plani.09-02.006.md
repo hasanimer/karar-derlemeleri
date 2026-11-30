@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2021/8290 E., 2025/722 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160068100)
+
 Gaziantep İli Şahinbey İlçesi, ... Mahallesi, ... parsel sayılı taşınmazın bulunduğu alanda 3194 sayılı İmar Kanunu'nun 18. ve 2981 sayılı İmar Ve Gecekondu Mevzuatına Aykırı Yapılara Uygulanacak Bazı İşlemler Ve 6785 Sayılı İmar Kanununun Bir Maddesinin Değiştirilmesi Hakkında Kanun'un Ek 1. maddeleri uyarınca parselasyon yapılmasına ilişkin Gaziantep Büyükşehir Belediye Encümeni'nin ... tarihli, ... sayılı kararının davacılara ait taşınmaz yönünden iptali istenilmiştir.
 
 …
@@ -44,6 +46,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2023/5169 E., 2025/577 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161767400)
+
 Dava konusu düzenlemelerin, kararın içeriğinde ayrıntısına yer verilen iddialarla iptali gerektiği ileri sürülmüştür.
 
 …
@@ -59,6 +63,8 @@ Davanın, kararın içeriğinde ayrıntısına yer verilen açıklamalarla reddi
 5- 3. maddesinin 1. fıkrası ile Yönetmeliğin 19. maddesinin 1. fıkrasının (c) alt bendinin 5. alt bendinde değiştirilen "% 5" ibaresi ile 6. alt bendinde değiştirilen "% 5" ibaresi yönünden İPTALİNE gerekçede oy çokluğuyla …
 
 ## Danıştay 6. D. 2021/2729 E., 2025/403 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1145415500)
 
 İstanbul İli, Tuzla İlçesi, ..., ... Mahallesi, ... pafta, eski ... ada, ... parsel sayılı taşınmazı kapsayan alanda yapılan parselasyonun onaylanmasına ilişkin ... tarihli, ...-... sayılı İstanbul Büyükşehir Belediyesi Encümeni kararı ile bildirimine ilişkin ... tarihli, ... Tuzla Belediyesi Emlak İstimlak Müdürlüğü işleminin iptali istenilmiştir.
 
@@ -81,6 +87,8 @@ kısıtı bulunan dere koruma kuşağında imar parseli tahsis edilmesine ilişk
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi .... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2023/6281 E., 2025/345 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152317400)
 
 İstanbul ili, Eyüpsultan ilçesi, ... Mahallesi sınırları içerisinde "..." olarak adlandırılan çevreyi kapsayan 1. Etap ve 2.
 
@@ -106,6 +114,8 @@ Davanın yukarıda özetlenen gerekçeyle ehliyet yönünden reddine ilişkin Ma
 
 ## Danıştay 6. D. 2021/10799 E., 2025/299 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1154401000)
+
 Mülkiyeti hazineye ait İzmir ili, Menderes ilçesi, ... Mahallesi, ... ada, ... ve ... parsel sayılı taşınmazlara ilişkin Özelleştirme İdaresince hazırlanan ve 12.11.2021 tarihli ve 31657 sayılı Resmi Gazete'de yayımlanan 11.11.2021 tarihli, 4769 sayılı Cumhurbaşkanı kararı ile onaylanan 1/5000 ölçekli nazım imar planı ve 1/1000 ölçekli uygulama imar planının iptali istenilmektedir.
 
 …
@@ -126,6 +136,8 @@ yapılaşma öngörüldüğü, otel alanına ilişkin kat yüksekliğinin çevre
 1\. 2577 sayılı İdari Yargılama Usulü Kanununun "İvedi Yargılama Usulü" başlıklı 20/A maddesi kapsamında kalan dava konusu işlemlerin İPTALİNE …
 
 ## Danıştay 6. D. 2021/1593 E., 2025/105 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152908100)
 
 …
 
@@ -156,6 +168,8 @@ Davanın reddine ilişkin temyize konu ... Bölge İdare Mahkemesi ... İdari Da
 …
 
 ## Danıştay 6. D. 2021/10053 E., 2024/8138 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1136366900)
 
 Mersin ili, Mezitli ilçesi, ... ada, ... parsel sayılı taşınmazın taşınmazı da kapsayan alanda Mersin Büyükşehir Belediye Meclisinin ... tarih ve ... sayılı kararı ile onaylanan 1/5000 ölçekli ilave ve revizyon nazım imar planının iptali istenilmiştir.
 
@@ -197,6 +211,8 @@ Davanın yukarıda özetlenen gerekçeyle süre aşımı yönünden reddine ili�
 
 ## Danıştay 6. D. 2022/207 E., 2024/7818 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1134521700)
+
 Manisa İli, Soma ilçesi, ... Mahallesi sınırları içerisinde bulunan ve kapatılan Turgutalp Belediyesi tüzel kişiliğine ait olan hususi orman alanında, 3194 sayılı İmar Kanununun 18. maddesi uyarınca yapılan parselasyonun kabulüne dair ... tarih ve ... sayılı Turgutalp Belediye Encümeni kararı ile dayanağı 1/1000 ölçekli uygulama imar planının iptali istenilmiştir.
 
 …
@@ -217,6 +233,8 @@ Bu doğrultuda, yapılaşma hakkının tanındığı kısıtlı bölgede müsaad
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:...
 
 ## Danıştay 6. D. 2023/4723 E., 2024/7766 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1135323100)
 
 …
 

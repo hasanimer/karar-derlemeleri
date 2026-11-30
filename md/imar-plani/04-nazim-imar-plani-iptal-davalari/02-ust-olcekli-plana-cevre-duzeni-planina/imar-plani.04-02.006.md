@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 13. D. 2023/2718 E., 2024/4999 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1136885400)
+
 Öncelikle adli yargıda dava açıldığı ve davanın görev yönünden reddine karar verilmesi üzerine 30 günlük süre içerisinde bakılan davanın açıldığı, İhale Şartnamesi ve Tanıtım Dokümanı'nda taşınmazın niteliği, imar durumu gibi değerini etkileyen tüm hususların açıklandığı, taşınmazın konut alanında bulunduğunun belirtildiği, turizm yatırımları olan bir şirket olduğundan taşınmazı da bu alanda yatırım yapmak amacıyla satın almak istenildiği, ihalenin üzerinde kaldığı, ancak imar planına karşı açılan davalarda verilen kararlar sonucunda söz konusu alanın plansız yer haline geldiği, imar durumunun turizm yatırımı yapmaya uygun olması değerlendirilerek ihalede yüksek bir bedel teklifinde bulunulduğu, ancak sözleşme imzalanarak devir gerçekleşmeden önce imar planına karşı açılan davada imar planlarının esastan iptaline karar verildiği, yargı kararı gereği imar planının aynı nitelikte yeniden yapılmasının imkansız hale geldiği, bu durumun ihale koşullarında esaslı bir değişiklik oluşturduğu ve tamamen kendisi dışında gerçekleşen bu hukuki duruma katlanmasının beklenemeyeceği, idari işlemlerin hukuka uygunluk karinesinden yararlandığı, ihaleye mevcut imar planları hukuka uygun kabul
 edilerek teklif verildiği, davanın varlığından haberdar olunmasının kesinlikle bu davaların sonucunda ortaya çıkacak olumsuz sonuçların kabul edileceği anlamına gelmediği, aksine davaya müdahil olunmasının imar durumunun korunmasına yönelik çaba gösterilmesi ve taşınmazı satın alma konusundaki irade ve iyi niyeti gösterdiği, ayrıca davalı idarece şartnameye, imar planlarına karşı açılmış/açılacak davaların hukuki sonuçlarının kendilerini bağlamayacağına dair bir hüküm ekleyebilecek olduğu, hiçbir basiretli tacirin imar durumunun olumsuz şekilde sonuçlanacağını bile bile teklif vermeyeceği, hayatın olağan akışına aykırı olduğu, elbette davanın lehe sonuçlanacağına bir garanti verilemeyeceği, ancak olumsuz sonuçlanan bir davanın sonuçlarının da görmezden gelinemeyeceği, ihalenin iptal edilerek yeni koşullara ve taşınmazın yeni imar durumuna göre tekrarlanması gerekirken, sözleşme imzalamaya zorlanmasının haklı bir yasal dayanağı ve nedeni olmadığı, haksız şekilde bir yaptırıma maruz kaldığı, kamu yararı bulunmadığı ileri sürülmektedir.
 
@@ -39,6 +41,8 @@ Tepesi'nin güneyindeki alanların, dava konusu çevre düzeni planında turizm 
 Beldesine ait sit alanları hariç 3038 hektar büyüklüğündeki alanı kapsayan revizyon+ilave 1/5000 ölçekli nazım imar planı ve 1/1000 ölçekli uygulama imar planlarının imar mevzuatına, planlama tekniklerine, şehircilik ilkelerine ve kamu yararına uygun olmadığı" gerekçesiyle söz konusu işlemlerin iptaline karar verildiği, anılan karara karşı yapılan temyiz başvurusu üzerine Danıştay Altıncı Dairesinin 12/10/2023 tarih ve E:2022/9183, K:2023/7402 sayılı kararıyla, "... Dava konusu planlama alanının 28/05/2009 tarih ve 27241 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Bakanlar Kurulu Kararı ile “..., ... ...-...
 
 ## Danıştay 6. D. 2020/4019 E., 2024/3512 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1087359800)
 
 Muğla ili, ... ilçesi, ... Mevkii, ... Turizm Alanı (II. Kısım) I. ve II. derece doğal sit alanında kalan bölgeyi kapsayan, Çevre ve Şehircilik Bakanlığının 07/09/2015 tarihli oluru ile onaylanan ve 19/01/2016 tarihli oluruyla itirazlar reddedilmek suretiyle kesinleştirilen 1/5000 ölçekli koruma amaçlı nazım imar planı ve 1/1000 ölçekli koruma amaçlı uygulama imar planının iptali istenilmiştir.
 
@@ -74,6 +78,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2023/4294 E., 2024/2712 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1076956300)
+
 Antalya ili, Manavgat ilçesi, Side Turizm Alanı ve Side II Turizm Merkezi kapsamında Kültür ve Turizm Bakanlığı tarafından hazırlanan ve 2634 sayılı Turizmi Teşvik Kanununun 7.maddesi uyarınca 02.03.2023 tarihinde onaylanan Kızılağaç Bölgesi Antalya -Burdur- Isparta Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planı Değişikliği, 1/25.000 ölçekli Doğu Antalya Çevre Düzeni Planı Değişikliği, 3.Etap 1/5000 ölçekli nazım imar planı değişikliği ve 1/1000 ölçekli uygulama imar planının iptali istenilmektedir.
 
 …
@@ -87,6 +93,8 @@ Bu itibarla dava konusu işlem ile onaylanan 1/25.000 ölçekli çevre düzeni p
 Açıklanan nedenlerle, 2577 sayılı İdari Yargılama Usulü Kanununun 43/1-a maddesi uyarınca Antalya 4. İdare Mahkemesinin 18/05/2023 tarihli, E:2023/709, K:2023/685 sayılı davanın görev yönünden reddi yolundaki kararının kaldırılmasına …
 
 ## Danıştay 6. D. 2022/6542 E., 2024/1852 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047528700)
 
 Dava konusu alanın 1/100.000 ölçekli çevre düzeni planında kültür ve turizm koruma ve gelişim bölgesi, turizm merkezi taraması alanında kaldığı, turizm bölgesi ilan edilen alan sınırları içerisinde orman alanlarının bulunduğu, 1. derece doğal sit alanlarının dahi yapılaşmaya açılabileceği, dava konusu planının mevzuata, şehircilik ilkeleri, planlama esasları ve kamu yararına aykırı olduğu ileri sürülmektedir.
 
@@ -103,6 +111,8 @@ Davaya konu taşınmazın bulunduğu alanın Bakanlar Kurulu kararı ile kültü
 Dava konusu 1/100.000 ölçekli çevre düzeni planı yönünden DAVANIN REDDİNE …
 
 ## Danıştay 6. D. 2020/3372 E., 2024/1667 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1057503500)
 
 15.10.2012 onay tarihli 1/5000 ölçekli ... - İhsaniye Köyleri Nazım İmar Planının; mülkiyeti hazineye ait İstanbul İli, Eyüp İlçesi, … Köyü, … ada, … parsel sayılı taşınmaza ilişkin kısmının iptali istenilmiştir.
 
@@ -129,6 +139,8 @@ Uyuşmazlık konusu olayda, her ne kadar, İdare Mahkemesince, dava konusu nazı
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize konu ... İdare Mahkemesinin … tarih ve E:…
 
 ## Danıştay 6. D. 2022/4690 E., 2024/1654 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1057508300)
 
 Ankara ili, Çankaya ilçesi, … (…) Mahallesi, … ada, … parsel sayılı taşınmazı kapsayan 1/1000 ölçekli uygulma imar planı değişikliğinin kabulüne dair … tarihli, … sayılı Çankaya Belediye Meclisi kararı ile anılan kararın onayına ilişkin … tarihli, … sayılı Ankara Büyükşehir Belediye Meclisi kararı ve söz konusu taşınmazı kapsayan alanda parselasyon yapılmasına ilişkin … tarihli, … sayılı Çankaya Belediye Encümeni kararı ile anılan kararın onayına dair … tarihli, … sayılı Ankara Büyükşehir Belediye Encümeni kararının iptali istenilmiştir.
 

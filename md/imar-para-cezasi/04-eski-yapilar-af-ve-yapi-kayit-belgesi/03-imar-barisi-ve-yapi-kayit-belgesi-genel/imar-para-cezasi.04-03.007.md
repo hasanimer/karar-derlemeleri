@@ -35,6 +35,8 @@ Ankara 3. Asliye Ticaret Mahkemesinin 05/12/2024 gün ve 2023/468 E-2024/898 K s
 
 ## İstanbul BAM 45. HD 2026/126 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190496300)
+
 6100 sayılı Hukuk Muhakemeleri Kanununun 382/1 maddesinde "Çekişmesiz yargı, hukukun, mahkemelerce, aşağıdaki üç ölçütten birine veya birkaçına göre bu yargıya giren işlere uygulanmasıdır..." hükmü ile "ilgililer arasında uyuşmazlık olmayan haller, ilgililerin ileri sürebileceği herhangi bir hakkın bulunmadığı haller ve hakimin re’sen harekete geçtiği haller ... " olmak üzere çekişmesiz yargının genel çerçevesi belirlenerek, mümkün olduğunca çekişmesiz yargı işleri sayılarak belirtilmiştir. Ancak bu sayma sınırlı olmadığından yasa maddesinde sayılmayan fakat çekişmesiz yargı ölçütlerini taşıyan diğer işlerin de çekişmesiz yargı işi olarak kabulü gerekir. Yani, 382. maddede sayılmamakla beraber çekişmesiz yargının ölçütlerinden birini veya birkaçını taşıyan bir iş de çekişmesiz yargı işi olarak değerlendirilmelidir..."şeklindedir.Çevre, Şehircilik ve İklim Değişikliği İstanbul İl Müdürlüğü'nün 23.05.2022 tarihli yazısı:"İlgi dilekçe ile İstanbul İli Sarıyer İlçesi ... Mahallesi ... Ada S1 Parsel için 3194 sayılı İmar Kanununun Geçici 16.
 Maddesi kapsamında ... târafindan alınmış olan Yapı Kayıt Belgelerinin beyan değişikliğinin ... tarafından yapılmâması nedeni ile beyan değişikliği yapmak için iznin tarafınıza verilmesi istenilmektedir.Bu kapsamda İstanbul İli Sarıyer İlçesi ... Mâhallesi ... Ada 51 Parsel için 3194 sayılı İmar Kanununun Geçici 16. Maddesi kapsamında ... tarafından alınmış olan Yapı Kayıt Belgelerinin beyan değişikliği izni sadece Yapı Kayıt Belgesine kendi e-devlet sisteminden başvuru yapan kişi tarafından, Müdürliğümüze ilgili bilgi ve belgeler ile başvurulması halinde verilebilmektedir.
 
@@ -46,6 +48,8 @@ Talep dilekçesinin ekinde sunulan yapı kayıt belgelerinde ayrı ayrı beş bl
 İlgili ... vekilinin istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanununun 353/1.b.l bendi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2025/1362 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177222900)
 
 Davalı vekili cevap dilekçesinde özetle; davacının iptalini talep ettiği konuların davalı kooperatifin önceki genel kurullarında da kabul edilen ve davacının da onayladığı kararlar olduğunu, 6 nolu gündem maddesinin 1 ret oyuna karşılık 22 kabul oyu ile kabul edildiğini, toplantıda davalının söz alarak "kat mülkiyetinin kurulmasına karşı olduğunu tapuyu almak istemediğini" beyan ettiğini, davacının koymuş olduğu muhalefet şerh gerekçesinin kanuna ve ana sözleşmeye aykırı olduğunu, 7 nolu kararın oybirliği ile alındığını, davacının 7 nolu kararın alınmasında muhalefet şerhi koymadığı gibi olumsuz oy dahi kullanmadığını, kooperatif yönetim kurulunun (7) nolu karar ile kendisine verilen yetkiye istinaden ... ...Bilgisayar Tic.
 
@@ -69,6 +73,8 @@ Bu durumda dava konusu genel kurulun 7. maddesi ile alınan kararın kanun, ana 
 Davacı vekilinin istinaf başvurusunun yukarıda belirtilen nedenler ile KABULÜ ile, İstanbul 14. Asliye Ticaret Mahkemesinin 2020/118 Esas, 2021/797 Karar sayılı ve 23/09/2021 tarihli kararının HMK 353/1b-2 maddesi gereğince KALDIRILMASINA …
 
 ## Ankara BAM 27. HD 2025/529 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1143978900)
 
 Davalı vekili cevap ve karşı dava dilekçesinde özetle; taraflar arasında imzalanan sözleşme kapsamında tek parselde A, B, C, D ve E blokdan ibaret inşaatta A ve B bloklar yükleniciye, C, D ve E blokların kooperatife özgülendiğini, sözleşme hükümlerine göre yapılacak olan toplam kapalı inşaatın %51 hissesinin kooperatifin, %49 hissesinin de yüklenicinin olacağı, yüklenicinin kooperatife ait bağımsız bölümlerin iskan alınmış bir vaziyette teslim edeceğini kararlaştırıldığını, davacı yüklenicinin iskan ruhsatını almadığını, davacı yüklenicinin işbu davanın konusu olan B blok 1,9 ve 13 no'lu bağımsız bölümleri haricen 3. kişilere sattığını, taşınmazı satın alan 3. kişilerce müvekkili kooperatife karşı açılan tapu iptal ve tescil davalarının reddedilerek müvekkili lehine sonuçlandığını ve kesinleştiğini, davacı yüklenicinin davaya konu edilen B blok 13 no'lu dairenin kooperatif adına alınan tapu kaydının bu defa da iptali ile kendi adına tesciline karar verilmesi istemli açılan davanın yüklenicinin sözleşmeden kaynaklı edimlerini yerine getirmemesi nedeniyle davanın reddine karar verildiğini ayrıca yüklenicinin E blokun geç teslimi dolayısıyla müvekkili tarafından açılan tazminat
 davasında gecikme tazminatına mahkum edildiğini, davacı yüklenicinin belediyeye olan kanal katılım payı borcu ve muhtelif vergi borçları nedeniyle kooperatifin bütün daire tapuları üzerine şerh konulduğunu, üyelerin daire satışlarının uzun süre engellendiğini, bahse konu borçları müvekkili yapılandırarak yüklenici namına ödediğini, kooperatif genel kurulunda alınan kararla B blok 42 no'lu daire satılarak yüklenicinin borcuna mahsup edildiğini, taraflar arasında 26.07.2006 tarihinde F blok için "Ek Paylaşım Protokolü" yapılarak anılan blokta bulunan daireler için ayrı bir paylaşım planı ve yüklenicinin müvekkili kooperatife 62.000,00 USD vermesi kararlaştırılmışsa da, protokol noterde resen düzenleme şeklinde yapılmadığından geçersiz olup müvekkilinin protokol ile bağlı olmadığını, davacı yüklenicinin işbu dava açılana kadar tüm bloklar için iskan ruhsatı alamamasının, F blok için ise proje tadilatı yaparak kat irtifakı kuramamasının nedeninin müvekkilinin vekaletname vermemesi ya da iptal etmesi değil, paylaşımda kendisine bırakılan A ve B bloklarda fazla inşaat yapması, müvekkile ait C,D ve E bloklarında imara aykırılıklar bulunması, F blokun ise 3194 sayılı İmar Kanunu'nun 32.
@@ -94,6 +100,8 @@ Ankara 5. Asliye Ticaret Mahkemesi'nin 24.02.2023 tarih,2022/621 Esas-2023/96 Ka
 
 ## İstanbul BAM 45. HD 2024/1310 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1083803600)
+
 Kooperatif ana sözleşmesinin 39. maddesinde de bu hususlar tekrarlanmıştır.Somut olayda 14/04/2019 tarihli olağan genel kurulda alınan kararların iptali için 07/05/2019 tarihinde bir aylık hak düşürücü süre içerisinde dava açılmıştır.Davalı kooperatifin 14/04/2019 tarihli 2018 yılı olağan genel kurul toplantısında 9 no.lu gündem maddesinin b bendinde;"-3194 Sayılı İmar Kanununa eklenen geçici 16. madde kapsamında yapı kayıt belgesi başvurusu yapılması oylamaya sunuldu. Yapılan oylama sonucunda 3194 sayılı İmar Kanununa eklenen geçici 16.madde kapsamında yapı kayıt belgesi başvurusu yapılmasına ve bu başvuru için yönetim kurulunun sınırsız yetkili olmasına oybirliği ile karar verildi. -Tüm kooperatif ortakları tarafından 3194 Sayılı İmar Kanununa eklenen geçici 16. madde kapsamında yapı kayıt belgesi başvurusu yapılması için gerekli tutarın toplanması ve ortaklara sahip oldukları dairelerin metre karelerine bağlı olarak tüm kooperatif ortaklarının eşit olarak ödemesini ve ödemenin 15 Haziran 2019 tarihine kadar kooperatifin yeni açılacak banka hesabına yatırılarak bu tutar kooperatifin başka hiçbir gider ödemesinde kullanılmamasını ... ve ... tarafından önerildi.
 Divan başkanı bu öneriyi oylamaya sundu. Yapılan oylama neticesinde bu öneri 114 (YüzOnDört) kabul, 55 (ElliBeş) red oyu ile oy çokluğu ile kabul edildi." şeklinde karar alınmıştır.Toplantı tutanağında bu maddenin devamında; "Gündemin bu maddesinde 3194 sayılı İmar Kanuna eklenen geçici 16.madde kapsamında yapı kayıt belgesi başvurusu yapılması için kooperatif ortaklarından toplanacak olan tutarın birleşme protokolü 6.maddesi gereğince sadece 380 yüklenici kooperatif ortaklarınca ödenmesi, 128 arsa sahibi ortağı tarafından bu ödemelerin yapılmaması hukuki ve mahkemelerce tescil edilmiş yasal bir zorunluluktur. Alınan karar birleşme protokolüne aykırıdır. Bu bağlamda söz konusu bedelin tüm ortaklardan toplanması kararına dava açma hakkımız saklı kalmak şartı ile şerh koyuyoruz.
 
@@ -102,6 +110,8 @@ Divan başkanı bu öneriyi oylamaya sundu. Yapılan oylama neticesinde bu öner
 H Ü K Ü M:Gerekçesi yukarıda açıklandığı üzere;1-Davalı vekilinin istinaf başvurusunun HMK'nın 353/1.b.1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2024/818 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1055185500)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece ''... Mahkememiz tarafından 31/05/2022 günlü rapor dikkate alınarak düzenlenen; 19/07/2022 günlü depo kararı duruşma tarihi 10/11/2022 günü dikkate alınarak, yapılan hesaplamaya göre İİK 158.
 
@@ -115,6 +125,8 @@ Bilirkişi heyeti tarafından düzenlenen 02.10.2020 tarihli kök rapordan sonra
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davalı tarafın istinaf başvurusunun KABULÜNE,2-İstanbul 16. Asliye Ticaret Mahkemesi'nin, 2017/1135 Esas, 2022/683 Karar sayılı ve 10/11/2022 tarihli kararının HMK'nin 353/1a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2023/1876 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/972180000)
 
 Davalı tarafından ileri sürülen istinaf sebepleri, görevli mahkemenin asliye hukuk mahkemesi olduğu, ödeme yapan davacı şirket olmadığından davacının aktif husumetinin bulunmadığı, paylı mülkiyet söz konusu olduğundan davacının tek başına başvuruda bulunamayacağı, yapı kayıt belgesi başvurusu yapılmadan önce, böyle bir belgenin alınması ekonomik yönden menfaatlerine uygun olmadığından işleme muvafakat etmediklerinin davacıya ihtarname ile açıkça bildirildiği, zira taşınmaz üzerindeki yapının iskanlı olduğu, imara aykırılığın yalnızca çatı katında olduğu, yapının bulunduğu alanın da kentsel dönüşüm sürecinde olduğu, rızaları hilafına yapılan başvuru sonucu ödenen bedelden TBK'nun 527 maddesi uyarınca sorumlu olmadıkları, öte yandan davacının idareye yapmış olduğunu iddia ettiği başvuru esnasında binadaki kaçak kısımların nasıl belirlendiğinın ve yapılan ödemelerin neye göre hesaplandığının taraflarınca bilinmediği, mahkemeden taşınmaz üzerindeki yapıya ilişkin imar ve iskan bilgileri getirtilerek bilirkişi incelemesi yapılması istenmesine rağmen, bu talebin kabul görmediği, alacak likit olmadığından inkar tazminatına hükmedilemeyeceği yönündedir.
 Mahkeme gerekçesinde belirtildiği üzere, davanın taraflarının tacir olduğu ve uyuşmazlığın ticari işletmeleriyle ilgili olduğu, yine dosyaya mübrez ticaret sicil kayıtları ile ödeme dekontları kapsamına göre, ödemenin davacı şirket yetkili... tarafından davacı adına ve hesabına yapıldığı anlaşılmakla, davalı yanın göreve ve husumete yönelik istinaf sebepleri yerinde görülmemiştir.
@@ -130,6 +142,8 @@ Yoksa diğer maliklere rücu hakkı doğrudan Tebliğden doğmamaktadır. Somut 
 HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun KABULÜ ile; Bakırköy 1. Asliye Ticaret Mahkemesi'nin 26/04/2021 tarih ve 2020/278 - 2021/506 Karar sayılı kararının HMK'nın 353/1-a6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2023/1694 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/978337100)
 
 ETKİLİ TAHSİLİ İÇİN; Kooperatifler Kanunu ve Anasözleşme aidat ödemelerine ilişkin olan düzenlemelerden farklı işin ivediliğine uygun farklı yaptırımlar içermesi, yönetimin yapı kayıt belgesi aidat ödemelerinin süresinde toplanabilmesine imkan verecek, etkili ve çözüm odaklı yaptırımları kullanılabilmesi, kooperatifimizi ileride telafisi imkansız zararlara uğramaması için bir zorunluluktur.Öneriler yapı kayıt belgesi için yapılacak yukarıda açıklanan ödemelerin 15/11/2018 tarihine kadar kooperatife veya hesaba yapılması, üyelerden %20 fazla ile bono alınması bonoların bankaya kırdırılması, 15/11/2018 tarihine kadar ödeme yapmayanlar hakkında icra takibi yapılması, yapı kayıt bedelini ödemeyenlerin tapusunun kooperatif adına tapu alınması oylamaya sunuldu: oy çokluğu ile 99 üyenin kabul oyu ile (bir üyenin red) kabul edilmiştir. Verilen önerge kabul edilmiştir. Söz alan ..., maddeyi şerh koyduğunu belirtti. Beyanlarına ilişkin dilekçesini divana sundu.4-kooperatife ait 7 yedi konut ve bir işyeri için yeni üye kaydı yapılması, elde edilen gelirin tapu kaydı için harcanması oylamaya sunuldu.
 90 (doksan) evet 10 (on) red oyu ile yeni üye kaydı ve gelirin tapu alınmasına harcanmasına karar verildi. Söz alan ... Satışlara karşı olduğunu vermek istediğini belirtti.'' şeklindedir.

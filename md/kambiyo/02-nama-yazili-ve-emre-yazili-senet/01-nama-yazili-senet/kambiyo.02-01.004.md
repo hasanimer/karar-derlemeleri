@@ -22,11 +22,15 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 12. HD 2017/8875 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/354729700)
+
 Bu durumda TTK'nun 687. maddesi hükmü gereği keşideci borçlunun, lehtara karşı ileri sürebileceği def'ileri (senedin tüketici senedi olarak verilmesi nedeni ile 4077 sayılı Tüketici'nin Korunması Hakkında Kanun'un 6/A maddesi gereğince nama yazılı düzenlenmesi gerektiği iddiasını) takip alacaklısına karşı ileri süremeyeceği hususu nazara alınarak istemin reddine karar verilmesi gerekirken yazılı şekilde takibin iptali yönünde hüküm tesisi isabetsizdir.
 
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 13. HD 2017/2716 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/319834600)
 
 Davacı, davalı ...S.
 
@@ -45,6 +49,8 @@ SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle davalının tüm temyiz i
 
 ## Yargıtay 13. HD 2016/23462 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/330132100)
+
 Davacı, asıl ve birleşen dava ile davalılardan ... Şirketi ile devre mülk sözleşmesi imzaladıklarını, bu sözleşme kapsamında ... şirketine senet tanzim ederek verdiğini, sözleşmeden bir hafta sonra caymasına rağmen senedin kendisine iade edilmediğini, hakkında yapılan takiple senedin diğer davalı ...'a cirolandığını öğrendiğini, ayrıca devre mülke konu yerin yerin ruhsatsız olduğunu ileri sürerek sözleşmenin iptali ile hakkında haksız olarak başlatılan takipten dolayı borçlu olmadığının tespiti ile icra inkar tazminatına hükmedilmesini istemiştir.
 
 Davalı ..., senet metninden anlaşılamayan şahsi defilerin kendisine ileri sürülemeyeceğini savunarak davanın reddini dilemiş, diğer davalı şirket ise usulüne uygun tebliğe rağmen davaya cevap vermemiştir.
@@ -58,6 +64,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA 
 
 ## Yargıtay 12. HD 2016/23256 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/281996500)
+
 6102 sayılı ....nun 593/....maddesinde getirilen bir diğer yenilikle limited şirketlerde, esas sermaye payının, ispat aracı olan bir senede veya nama yazılı senede bağlanabilmesine imkan tanınmıştır. Madde gerekçesinde, esas sermaye payını içeren nama yazılı senet çıkarılmasının, paya devir ve dolayısıyla dolaşım kolaylığı sağlamayacağı, 595 ve devamı hükümlerinin uygulanacağı ifade edilmiş ve bu olanağın, limited şirket esas sermaye payını, anonim şirket payına dönüştürmeyeceği ve yaklaştırmayacağı, sadece ispatı ile gereğinde - limited şirkete ilişkin hükümler çerçevesinde- payın devrinde bazı kolaylıklar sağlayabileceği belirtilmiştir.
 
 O halde, limited şirketlerde pay senetleri birer ispat vasıtası niteliğinde olup, pay senedinin teslimi ile ortaklık hakkı devir ve temlik edilemez ve yine aynı nedenle bu haklar üzerine rehin ve haciz konulamaz. Pay senetlerinin kazanılması ile sermaye payı devralınmış olmaz. Esas sermaye payının devredilebilmesi 6102 sayılı ....nun 595 ve 596. maddesi hükümleri şartlarında mümkündür.
@@ -68,6 +76,8 @@ SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yu
 
 ## Yargıtay 12. HD 2016/10427 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/226813000)
+
 Bu durumda mahkemece, 6102 sayılı TTK’nun 687.maddesi hükmü gereği borçlunun “senedin tüketici senedi olarak verilmesi nedeni ile TKHK’nun 6/A maddesi gereğince nama yazılı düzenlenmesi gerektiği iddiasını” takip alacaklısına karşı ileri süremeyeceği gibi, keşidecinin bu durumu sonradan iyiniyetli hamile karşı da ileri sürmesi mümkün değildir. Hukuk Genel Kurulu’nun 21.05.2014 gün ve 2014/12-404 E. 2014/683 K. , 05.03.2014 gün ve 2013/12-1286 E., 2014/207 K.; 05.03.2014 gün ve 2013/12-1514 E., 2014/208 K. sayılı ilamlarında da aynı ilkeler kabul edilmiştir.
 
 …
@@ -75,6 +85,8 @@ Bu durumda mahkemece, 6102 sayılı TTK’nun 687.maddesi hükmü gereği borçl
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2016/10031 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/221188400)
 
 4077 sayılı Tüketici'nin Korunması Hakkında Kanun'un taksitle satışı düzenleyen 6/A maddesinin 3. fıkrası gereğince; taksitle satış sözleşmesinden ayrı olarak kıymetli evrak niteliğinde senet düzenlenecekse, bu senet, her bir taksit ödemesi için ayrı ayrı olacak şekilde ve sadece nama yazılı olarak düzenlenir. Aksi takdirde, kambiyo senedi geçersizdir. Her nekadar borçlu, itiraz dilekçesinde, takip konusu senetlerin taksitli satışa işikin olup nama yazılı düzenlenmesi gerekirken emre yazılı düzenlenmesi nedeniyle geçersiz olduğunu ileri sürmemiş ise de; söz konusu kanun hükmüne aykırı hususlar, kamu düzeninden olup mahkemece resen nazara alınmalıdır.
 
@@ -84,6 +96,8 @@ SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukar
 
 ## Yargıtay 12. HD 2015/25982 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/181574800)
+
 6502 sayılı Kanunun geçici 1. maddesinin 2. fıkrası uyarınca, takibe konu senetlerin tanzim tarihinde yürürlükte bulunan ve olayda uygulanması gereken 4077 sk.nun 6/A maddesinde sözleşmeden ayrı olarak kıymetli evrak niteliğinde senet düzenlenmesi halinde, senetlerin her bir taksit ödemesi için ayrı ayrı ve sadece nama yazılı olması gerektiği aksi durumda kambiyo senedinin geçersiz olacağı belirtilmiştir.
 
 …
@@ -91,6 +105,8 @@ SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukar
 SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 8. HD 2015/8444 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/153043600)
 
 Somut olayda, haciz konusu A.Ş. hisse senetleri nama yazılı senetler olup, İİK'nun 88. maddesi gereğince, haczedilerek icra kasasında muhafaza altına alınmıştır. Yapılan bu haciz işleminde bir usulsüzlük bulunmamaktadır. İcra Mahkemesi'nce şikayet üzerine, ancak yapılan haczin, uslüne uygun olup olmadığı denetlenebilir, işin esası ile ilgili itiraz genel mahkemede yargılama yapılarak incelenebilir. Kaldı ki dosya kapsamından anlaşılacağı üzere, haczin nezdinde yapıldığı üçüncü kişi, .....'nin aynı hisse senetleri üzerinde istihkak iddiasında bulunduğu ve açtığı davanın da derdest olduğu anlaşılmaktadır.
 
@@ -100,6 +116,8 @@ SONUÇ: Alacalı vekilinin temyiz itirazının kabulü ile Mahkeme hükmünün y
 
 ## Yargıtay 12. HD 2014/27342 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/87594800)
+
 Somut olayda; Takibe dayanak çekin arkasında yer alan cirolar incelendiğinde, alacaklı "....... Alüminyum Profil San. ve Tic. A.Ş"nin nama yazılı çekte lehdarın cirosundan sonra gelen "........Grup İnş. Mad. San. Ve Tic. A.Ş." den sonra cirosunun mevcut olduğu, ancak cironun üstünün çizilerek iptal edilmiş olduğu anlaşılmaktadır. Yukarıda belirtilen 6102 sayılı TTK.'nun 790. maddesi uyarınca çizilmiş cirolar yazılmamış hükmündedir. Alacaklının çizili ciro dışında başka bir cirosu da mevcut olmadığından alacaklı yetkili hamil değildir.
 
 …
@@ -107,6 +125,8 @@ Somut olayda; Takibe dayanak çekin arkasında yer alan cirolar incelendiğinde,
 SONUÇ : Borçluların temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 13. HD 2014/17617 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/103082100)
 
 Davacı, davalı yüklenici .... İnşaat Ltd şinden 26.03.2012 tarihinde C 1 Blok 4.kat 48 nolu bağımsız bölümü 100.000 TL ye satın aldığını,150 TL peşin ödeme yaptığını ,bakiye satış bedeli için 30.03.2012-29.04.2016 tarihlerini kapsayan 50 adet sıra senedi tanzim ederek davalı yükleniciye teslim ettiğini,muaccel hale gelen senetleri vadesinde ödediğini toplam 32.000 TL ödeme yaptığını, dairenin süresinde teslim edilmediği gibi, tapusunun da verilmediğini ,davalı yüklenici ile 16.11.2012 tarihinde gayrimenkul bedel iadesi sözleşmesi yapılmasına rağmen edimlerini yerine getirmediğini, senetlerin emre yazılı düzenlendiğinden geçersiz olduğu gibi davalı yüklenicinin 3 nolu 30.05.2012 tarihli 1000 TL bedelli, 4 nolu 30.06.2012 tarihili 1000 TL bedelli ,5 nolu 30.07.2012tarihli 1000 tutarlı senetleri diğer davalı ...
 
@@ -122,6 +142,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz edilen kararın davacı yararın
 
 ## Yargıtay 19. HD 2014/11754 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107406300)
+
 Davacı vekili, müvekkilinin keşidecisi olduğu icra takibine konu 30.11.2010 keşide tarihli ve 25.000 TL. Bedelli çekin dava dışı hamili Ö... Petrol tarafından açılan çek zayi davasında Bakırköy 6.
 
 …
@@ -136,6 +158,8 @@ Dava dışı çek lehtarı Ö...Petrol ise mahkemeden aldığı ve aksi sabit ol
 SONUÇ : Yukarıda açıklanan nedenlerle hükmün temyiz eden davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2014/8183 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/102994200)
 
 Davacı, davalı Fi-yapı şirketinden daire satın aldığını, süresinde teslim edilmediği gibi, tapusunun da verilmediğini ve satım bedeline karşılık verilen senetlerden 50.000 TL:nı davalı şirkete ödediğini, 49.000 TL. bedelli emre yazılı senedi de diğer davalı Optima şirketine ciro ettiğini ve bu bedeli de davalı Optima şirketine ödemek zorunda kaldığını ileri sürerek , sözleşmenin feshi ile ödenen 49.000 TL.nin davalılardan müteselsilen tahsiline, 50.000 TL.nin de davalı Fi-yapı şirketinden reoskont faizi ile tahsiline karar verilmesini istemiştir.
 
@@ -153,6 +177,8 @@ SONUÇ: Birinci bentte açıklanan nedenlerle davacının diğer temyiz itirazla
 
 ## Yargıtay 11. HD 2014/1090 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/348484600)
+
 Davacı vekili, ... ... Ltd. Şti. tarafından keşide edilen ve muhatabı davalı...
 
 …
@@ -165,6 +191,8 @@ Keşidecinin çeke "menfi emre kaydı" ilavesi suretiyle onu nama yazılı çek 
 
 ## Yargıtay 12. HD 2013/30460 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/54119400)
+
 Takip dayanağı çek, A.T.- R. G.T. (lehdar) adına keşide edilmiştir. Nama yazılı çeklerde çekin el değiştirmesi için lehdarın cirosunun olması zorunludur. Çekte, ilk ciro lehdara ait iken çizilerek iptal edilmiştir. Çizilmiş cirolar 6102 sk. TTK.’nun 686/1 maddesi gereğince yok hükmündedir. Buna göre ciranta borçlunun cirosundan önce lehdarın cirosu bulunmadığından ciro silsilesinde kopukluk olup bu çek yönünden, alacaklının, borçlu şirketi takip hakkı yoktur.
 
 …
@@ -172,6 +200,8 @@ Takip dayanağı çek, A.T.- R. G.T. (lehdar) adına keşide edilmiştir. Nama y
 SONUÇ : Borçlunun karar düzeltme isteminin kısmen kabulü ile Dairemizin 15/04/2013 tarih ve 2013/5279 E.-2013/14353 K. sayılı onama ilamının kaldırılmasına …
 
 ## Yargıtay 19. HD 2013/19889 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/482246100)
 
 Davacı vekili asıl davada; müvekkili tarafından davalı ...Ltd. Şti.'ne sözleşme ile toplam 233.000 TL. Bedelli 8 adet çekin hatır çeki olarak verildiğini, davalı şirketçe bu çeklerin davalı ...'a kırdırılarak karşılığında nakit para alındığını, müvekkilinin vadesi geldiğinde vermiş olduğu hatır çeklerini iade alamaması üzerine davalı şirketle 24.06.2010 tarihli yeni bir sözleşme yapılarak çeklerin vadesi uzatılıp miktarlarının toplam 300.000 TL.ye çıkarıldığını, eski çeklerin alınıp yeni 6 adet çek verildiğini, müvekkillerinden ...nin hissedarı ...'ın şahsi kefaletini temin etmek amacıyla çeklerin arkasının adı geçen müvekkili tarafından cirolandığını, halihazırda çeki elinde bulunduran ve 05.10.2011 tarihli ve 50.000 TL.
 
@@ -188,6 +218,8 @@ Dava, davacının keşidecisi, davalı . Ltd. Şti. nin lehtarı ve 1. cirantas�
 SONUÇ : Yukarıda (1) no'lu bentte açıklanan nedenlerle davacı vekilinin davalı ... yönünden açılan davanın reddine ilişkin temyiz itirazlarının reddine …
 
 ## Yargıtay 13. HD 2013/9473 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/563102900)
 
 Davacı, davalının iş yerinden ayda 150,00 TL taksitli 10.000,00 TL bedelli mobilya eşyası aldığını, borçlarını düzenli olarak ödediğini ancak daha sonra davalının eve gelerek ayda 150,00 TL ile borcun bitmeyeceğini söylediğini ve mobilya eşyalarını geri aldığını, ödemiş olduğu 950,00 TL karşılığında üç adet sehpa 1 masa ve 8 adet sandalye ve sadece konsol aynası ile televizyon sehpasının kendisinde kaldığını, senetle birlikte ödemiş olduğu 950,00 TL yi geri getirdikten sonra söz konusu eşyalarıda iade edeceğini söylediğini, daha sonra davalının kendisini tehdit ederek eşyaları geri vermelerini söylediğini ve senedi de takibe koyduğunu ileri sürerek, Kars 2. İcra Müdürlüğünün 2010/1544 esas sayılı dosyası üzerinden yürütülen takibin tedbiren durdurulmasını ve menfi tespit talebinin kabulü ile 10.000,00 TL ye ilişkin senedin iptaline karar verilmesini talep etmiştir.
 
@@ -206,6 +238,8 @@ SONUÇ: Yukanda açıklanan nedenle hükmün BOZULMASINA …
 
 ## Yargıtay 12. HD 2013/1452 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/54478100)
+
 Hisse senedi, sermayesi paylara bölünmüş ortaklıklar tarafından çıkarılan ve ortaklık sermayesine katılma payını temsil eden, kanuni şekil şartlarına uygun olarak düzenlenen kıymetli evraktır. Diğer bir ifade ile menkul kıymettir. Hisse senetlerinin ne şekilde düzenleneceği Türk Ticaret Kanunu'nun 413. maddesinde belirlenmiştir. Geçici ilmühaberler, anonim şirketler tarafından hisse senetlerinin yerini tutmak amacıyla çıkartılan menkul kıymetlerdir (232 Seri No.1u Gelir Vergisi Kanunu Genel Tebliği'nin "Geçici ilmühaberler" başlıklı 5. bölümü).
 
 TTK'nın "ilmühaberler" başlıklı 411. maddesinde "Nama yazılı hisse senetleri yerini tutmak üzere çıkarılan ilmühaberlerin nama yazılı olması lazımdır. Bunların devri nama yazılı hisse senetlerinin devrine ait hükümlere tabidir. Hamiline yazılı hisse senetleri yerine tanzim olunan nama yazılı ilmühaberler ancak alacağın devri hakkındaki hükümlere göre devrolunabilirler. Şu kadar ki; devir, şirkete karşı ancak ihbar tarihinden itibaren hüküm ifade eder." Madde hükmünden, ilmühaberlerin, hisse senedinin yerini tuttuğu anlaşılmaktadır.
@@ -215,6 +249,8 @@ TTK'nın "ilmühaberler" başlıklı 411. maddesinde "Nama yazılı hisse senetl
 SONUÇ : Şikayetçinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK. 366 ve HUMK.’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 13. HD 2012/28431 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/615258300)
 
 Davacı, dava dışı çocuklarının üniversiteye giriş sınavına hazırlanması için davalı şirketin işlettiği dershaneye kaydını yaptırdığını, kayıt sırasında 9,5 aylık eğitim karşılığının taksitlere bölündüğünü ve teminat amaçlı senet imzaladığını, hizmet bedelini ödediğini ancak ayıplı eğitim hizmeti aldıklarını teminat amaçlı verilen senedin kötüniyetli olarak ödemesi yapıldığı halde tahsil edilmek istendiğini ileri sürerek davalıların sunduğu ayıplı hizmet nedeni ile ödenen hizmet bedeli ile teminat olarak verilen senedin iptaline karar verilmesini istemiştir.
 
@@ -229,6 +265,8 @@ Yukarıda açıklandığı üzere dava konusu senet taksitli eğitim satışına
 SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davacının sair temyiz itirazlarının reddine, ikinci bent gereğince hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2012/19945 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/727911400)
 
 Davacı, davalı ... tarafından icra takibine konulan kambiyo senedinin alacaklı davalı şirket tarafından davalı ...'a usulüne uygun ciro edilmediğini,bu nedenle davalı ...'ın alacağı talep edemeyeceğini, asıl borç ilişkisinin tarafı olan davalı şirketle hukuki ilişkisinin ise; davalı şirket tarafından çocuğuna dersane hizmeti verilmesine dayandığını, dersane hizmet ücreti olarak 1.400 TL bedelli davaya konu senedi verdiğini ve bu senede konu bedeli ödediğini,davalı şirketin devamı olan şirketten borcun ödenmesi nedeniyle borcu yoktur yazısı aldığını belirterek;1.400 TL bedelli senetten dolayı borçlu olmadığının tespiti ile icra takibi nedeniyle ödenen 200 TL bedelin tahsiline karar verilmesini talep etmiştir.
 
@@ -249,6 +287,8 @@ SONUÇ:Yukarıda 1.bentte açıklanan nedenlerle temyiz edilen kararın davacı 
 
 ## Yargıtay 13. HD 2011/18446 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/474467700)
+
 Davacı, davalıdan ürün satın aldığını, bedelini ödediğini, ancak senedin iade edilmediğini, bu nedenle borçlu olmadığının tesbitini talep etmiştir.
 
 Davalı, davanın reddini dilemiştir.
@@ -262,6 +302,8 @@ Mahkemece, davanın reddine karar verilmiş; hüküm, davacı tarafça süresind
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2010/18351 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/778497700)
 
 Davacı, davalı şirketten 16.2.2008 tarihli sözleşme ile daire satın aldığını, sözleşmeye göre dairenin bitiş tarihinin 30.4.2009 olarak kararlaştırılmasına rağmen henüz kaba inşaatın dahi bitirilemediğini,sözleşme kapsamında 61 adet senet verdiğini, bunun 59 adedinin ödenmediğini, senetlerin nama yazılı olarak düzenlenmemesi nedeniyle 4077 sayılı yasanın 6/A maddesi gereğince geçersiz olduğunu,senetlerin davalı şirket tarafından diğer davalılara ciro edildiğini ileri sürerek, davalı yana verdiği ve ödenmemiş 59 adet senedin iptalini, senetler nedeniyle borçlu olmadığının tespitini istemiştir.
 
@@ -277,6 +319,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle temyiz edilen kararın davacı yararına
 
 ## Yargıtay 12. HD 2010/7666 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/62571600)
+
 Kural olarak TTK.nun 730. maddesi yollaması ile çekler hakkında da uygulanması gerekli aynı kanunun 597/2 maddesi uyarınca ciranta (çekte keşideci) çekin ciro edilmesini yasaklayabilir. Bu halde kaydı koyan, senet sonradan kendilerine ciro edilen kişilere karşı mesul olmaz. TTK.nun 700/2 maddesine göre ise, "emre yazılı değildir" veya buna benzer bir kayıtla muayyen bir kimse lehine ödenmesi şart kılınan çekin ancak alacağın temliki yolu ile devri mümkündür. Buna göre maddede menfi emre kaydı için özel bir ibare belirlenmeyip, "emre yazılı değildir" kaydına benzer bir kayıt yeterli görülmüştür. Bu durumda "ciro edilemez" kaydı da emre yazılı değildir kaydına benzer kayıtlar arasında sayılabileceğinden çeki nama yazılı hale getirir. Bu nedenle de çekin alacağın temliki hükümleri çerçevesinde devrini zorunlu kılar. Alacağın temliki yolu ile devir ise yazılı bir temlik beyanını ve zilyetliğin devralana naklini gerektirir.
 Yine TTK.nun 700/2. maddesine göre anılan durumda alacağın temliki hükümleri uygulanacağından "ciro edilemez" kaydı koyan senet borçlusunun devredene karşı haiz olduğu tüm şahsi defilerini devralana karşı herhangi bir sınırlama ile karşılaşmaksızın ileri sürebilme hakkı doğacaktır. Bununla birlikte şekil olarak cironun alacağın temliki şartlarını bünyesinde barındırdığı söylenemiyorsa, artık çeki devralan kişi çeke dayalı olarak hak sahibi sıfatını iktisap edemeyecek ve kambiyo hukukuna ilişkin hiçbir hukuki imkandan özellikle İİK.nun 170/a-2 uyarınca kambiyo hukuku kapsamında takip hakkından yararlanamayacaktır. (Doc. Dr. A..K....- Çek Hukuku sayfa 130-135)
 
@@ -285,6 +329,8 @@ Yine TTK.nun 700/2. maddesine göre anılan durumda alacağın temliki hükümle
 SONUÇ : Borçlu vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 19. HD 2010/1812 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/813657600)
 
 Davacılar vekili, davalının icra takibine konu ettiği çekin müvekkili şirket ve müvekkil şirketin ortağı ...’ın dava dışı ... A.Ş ile yaptığı iş sözleşmesi uyarınca teminat olarak verildiğini, çekte ikinci ciranta olarak gözüken dava dışı ...’ın zaman zaman müvekkillerinin yanında işçi olarak çalıştığını, çekin üzerinde de “teminat çekidir üçüncü şahıslara ciro edilemez” ibaresinin bulunduğunu, ...’ın çeki 31.12.2007 tarihinde teslim aldığını, bu kişinin müvekkili şirketi temsil yetkisinin bulunmadığını,muvazaalı ve hileli bir şekilde 18.02.2008 keşide tarihi yazılarak kambiyo takibinin yapılmasının doğru olmadığını ileri sürerek müvekkillerinin borçlu olmadığının tespiti ile takibin iptaline %40 kötüniyet tazminatının davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 

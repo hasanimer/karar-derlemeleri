@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2019/319 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/510829600)
+
 Davalı vekili; davanın reddini istemiştir.
 
 Mahkemece; alınan Adli Tıp Kurumu raporu ile dava konusu çekteki 1. ciro imzasının davacı şirketin yetkilisi eli ürünü olmadığının anlaşıldığı, sahte ciro ile ciro silsilesinin bozulduğu, davalının çekte tahrifat yapılmış olması nedeniyle müracaat hakkının bulunmadığı, çekin 15.12.2006 tarihinde bankaya ibraz edildiğinin iptal davasına konu olduğunun ve ödeme yasağı bulunduğunun çek arkasına şerh edildiği davalının iyiniyetli olması halinde ibraz tarihinde derdest olan çek iptal dava dosyasına çeki tevdi ederek bedelinin ödenmesini talep etmesi gerektiği, davalının çek bedelini tahsil edemediği ve davacının mağdur olmadığı, davalının tazminatla sorumlu tutulamayacağı gerekçesiyle davanın kabulüne, davacıların dava konusu çek nedeniyle borçlu olmadığının tespitine, tarafları bağlayacak şekilde çekin iptaline, davacıların tazminat talebinin reddine karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
@@ -48,6 +50,8 @@ hakkı müteselsil ve birbirine bağlı cirolardan anlaşıldığı takdirde yet
 
 ## Yargıtay HGK 2019/289 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/501824500)
+
 Takip dayanağı çekin arka yüzünün incelenmesinde muteriz cirantaya çekin lehtarın cirosu ile geçtiği görülmüştür. Ciro silsilesinde yer alan cirantanın TTK.nun 720. maddesi gereğince çek hamilinin kendisine müracaat etmesi halinde dayanak çekin keşide tarihinde yapılan tahrifatla ibrazın süresinden sonra olduğuna ilişkin itirazı kendisine müracaat halinde ileri sürebilir. İcra mahkemesince yapılacak iş keşide tarihinde tahrifat olgusunun bulunup bulunmadığı (bilirkişi mütalaasına başvurularak) tespit olunduktan sonra oluşacak sonuca göre bir karar vermekten ibaretken cirantanın böyle bir itirazı ileri süremeyeceğinden bahisle istemin reddi isabetsizdir …
 
 …
@@ -55,6 +59,8 @@ Takip dayanağı çekin arka yüzünün incelenmesinde muteriz cirantaya çekin 
 SONUÇ: Borçlu vekilinin temyiz itirazlarının kabulü ile, direnme kararının yukarıda gösterilen bu değişik gerekçe ve nedenlerden dolayı usulden BOZULMASINA …
 
 ## Yargıtay HGK 2016/801 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/232780500)
 
 Somut olayda İcra Mahkemesince ilk kararda ciro silsilesinin kopuk olduğuna ilişkin gerekçe “…lehtar tarafından Çelik İş Sendikası’na ciro edildiği ancak Çelik İş Sendikası’nın mevzu bahis bu kambiyo senedini kendisinden sonra gelen... Alüminyum Sanayi ve Ticaret A.Ş.’ne ciro etmiş ise de, bu ciro işlemi üzerinde yapılan inceleme üzerinde Çelik İş Sendikası’nın cironun zorunlu unsurlarından olan imzayı noksan bıraktığı başka bir deyişle devir ve imzadan müteşekkil cironun imza unsurunu noksan bırakarak kendisinden sonraki kişiye yapmış olduğu, bu cironun TTK’nun 789. maddesine uygun olduğu söylenemez, bununla eş zamanlı olarak meydana gelen sorumluluğun geçerli olduğu ifade etmek mümkün değildir. O halde usulüne uygun olmayan bu ciro kendisinden sonra gelen alacaklını alacaklarını kuşkulu hale getirmiştir. Salt bu nedenden dolayı takip İİK’nun 170/a maddesi gereğince iptal edilmelidir” denilmiştir.
 
@@ -67,6 +73,8 @@ Somut olay irdelendiğinde ciroyu gerçekleştirilen lehtar... Sistemleri San. v
 S O N U Ç: Şikâyet olunan alacaklı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay HGK 2016/298 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/233370900)
 
 Davalı vekili, müvekkilinin iyi niyetli ve yetkili hamil olduğunu, çek aslının herhangi bir şerh olmaksızın müvekkiline teslim edildiğini belirterek davanın reddini istemiştir.
 
@@ -88,6 +96,8 @@ SONUÇ: Davalı vekilinin temyiz itirazlarının kabulü ile, direnme kararını
 
 ## Yargıtay HGK 2015/35 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/109495300)
+
 (...Takip dayanağı senette alacaklı ciranta konumunda olup, imzanın çek keşidecisine ait olup olmadığını bilebilecek durumda olmadığından kötü niyetli ve ağır kusurlu kabul edilemez. Bu nedenle, alacaklı aleyhinde İİK.nun 170/son maddesi uyarınca inkar tazminatına hükmedilmesi isabetsiz olduğu gibi mahkemece takibin durdurulmasına karar verildiği halde bu kararıyla çelişecek şekilde araçlar üzerine konulan haczinde kaldırılmasına karar verilmesi doğru olmadığından mahkeme kararının bozulması gerekmiştir...)
 
 …
@@ -95,6 +105,8 @@ SONUÇ: Davalı vekilinin temyiz itirazlarının kabulü ile, direnme kararını
 SONUÇ: Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarıda gösterilen değişik nedenlerden dolayı 6217 sayılı Kanunun 30.maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. Maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2007/202 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16591800)
 
 Davacı-borçlu davalı şirketten 16.02.1998 tarihli sözleşme ile daire satın aldığını, süresinde inşaatın bitirilerek teslim edilmemesi nedeniyle, 09.01.1999 ve 02.02.2000 tarihlerinde imzalanan ek protokollerle teslim süresinin uzatıldığını, en son 17.02.2003 tarihinde düzenlenen gayrimenkul satış vaadi sözleşmesi ile daire bedelinin 18.212.000.000 TL. teslim tarihinin ise 17.05.2004 tarihi olarak belirlendiğini, sözleşme gereğince ödemelerin takside bağlandığını, daire teslim edildiğinde bakiye 12.000.000.000 TL.'nin ödeneceğinin kararlaştırıldığını, sözleşme gereğince davalı şirkete 12.000.000.000 TL. bedelli bir bono verdiğini, buna rağmen dairenin teslim edilmediğini, dairenin müvekkiline tesliminin de hukuken imkansız olduğunun anlaşıldığını, bununla birlikte, davalının haksız olarak kendi edimini yerine getirmeden bu bonoya dayalı olarak aleyhine kambiyo senetlerine mahsus takip yoluyla icra takibine giriştiğini, senedin üzerine "ciro edilemez" şerhi yazılması nedeniyle bononun kambiyo senedi olma niteliğini yitirdiğini, bu nedenle kambiyo senetlerine mahsus yolla icra takibi yapılamayacağını, ileri sürerek, şikayet yoluyla takibin iptaline ayrıca; davalının kendi edimini
 yerine getirmeden icra takibi yaptığından bedelsizlik nedeniyle itiraz yoluyla takibin durdurulmasına karar verilmesini talep ve dava etmiştir.
@@ -113,6 +125,8 @@ S O N U Ç : Davalı vekilinin temyiz itirazlarının kabulü ile, direnme karar
 
 ## Yargıtay HGK 2005/567 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76950200)
+
 (...Uyuşmazlık konusu bonoların keşidecisi davacı R. L.., lehdarı A.U.., ilk ciranta E. G.. ikinci ciranta ve hamil ise davalı İ. Ç..tir. Hamil İ. Ç..’in bononun lehdarı A. U..’ın sahibi olduğu ....Madeni Eşya San. Şti.nin elemanı olduğu dosya içerisinde mevcut Cumhuriyet Savcılığının hazırlık evrakından anlaşılmaktadır. Bu durumda mahkemece, davalı hamilin dava konusu bonoların bedelsiz kaldığını bile bile davacının zararına kötüniyetli olarak iktisap edip etmediği yönünden bir araştırma yapılarak sonucuna uygun bir karar verilmesi gerekirken, yazılı gerekçeyle davanın reddi doğru değildir...)
 
 …
@@ -120,6 +134,8 @@ S O N U Ç : Davalı vekilinin temyiz itirazlarının kabulü ile, direnme karar
 Davacı/borçlu vekilinin temyiz itirazlarının kabulü ile, direnme kararının yukarıda gösterilen nedenlerden dolayı H.U.M.K.nun 429.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2003/592 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16359000)
 
 Davalı, dava konusu çekin, davacı şirketten olan alacağına karşılık olmak üzere kendisine ciro edildiğini savunarak, davanın reddini istemiştir.
 
@@ -155,6 +171,8 @@ SONUÇ: Alacaklının temyiz itirazlarının reddi ile sonucu doğru Bölge Adli
 
 ## Yargıtay 12. HD 2025/7705 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190994200)
+
 TTK’nın 778/1-d maddesinin göndermesiyle bonolar hakkında da uygulanması gereken aynı Kanun’un 713. maddesine göre, bono bedeli ödenmemişse hamil, düzenleyene ve cirantalara başvurabilir. Aynı Kanun’un 724. maddesi gereğince de, kambiyo senetlerinde “müteselsil borçluluk” esası olup, senette imzası bulunan herkes, hamile karşı müteselsilen sorumludur(Prof. Dr. Fırat Öztan, Kıymetli Evrak Hukuku, Güncelleştirilmiş 12. Baskı, Ankara 2006, Sayfa 70).
 
 …
@@ -162,6 +180,8 @@ TTK’nın 778/1-d maddesinin göndermesiyle bonolar hakkında da uygulanması g
 İstanbul 4. İcra Hukuk Mahkemesinin 06.06.2024 tarih ve 2024/21 E. - 2024/262 K. sayılı kararının BOZULMASINA …
 
 ## Yargıtay 6. HD 2025/2890 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1176978900)
 
 Davacı vekili dava dilekçesinde; müvekkili şirket hakkında verilen konkordato mühleti kararından önce davalı banka Beylikdüzü Şubesine tahsil amacıyla muhtelif tarihli çekler verildiğini, geçici mühlet kararının ilanı tarihinden itibaren müvekkili şirkete ödenmesi gereken çek bedellerinin banka tarafından ödenmediğini belirterek, fazlaya ilişkin hakları saklı kalmak kaydı ile şimdilik 130.000,00 TL'nin, çek bedellerinin tahsil edildiği tarihten itibaren işleyecek reeskont faizi ile birlikte davalıdan tahsili ile müvekkiline ödenmesine karar verilmesini talep etmiştir.
 
@@ -181,6 +201,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 12. HD 2025/2264 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1149761400)
+
 Somut olayda; alacaklı ... tarafından başlatılan takibe konu senedin incelenmesinde, düzenleyenin ... Grup ... Ltd. Şti., lehtarın ... olduğu, senedin ön yüzünde açığa atılmış 2 adet aval imzası bulunduğu ve anılan imzaların borçlu ...’a ait olduğu konusunda taraflar arasında uyuşmazlık bulunmadığı görülmüştür. Bu durumda lehtar ...’ın kefil (avalist) olarak senedin ön yüzüne koyduğu aval geçersiz olup senetten yalnızca ciranta sıfatıyla sorumlu olduğunun kabulü gerekir.
 
 TTK'nın 778. maddesi yollaması ile bonolar hakkında uygulanması gereken aynı Kanun'un 714. ve 730. maddeleri uyarınca, belirli bir günde veya düzenleme gününden ya da görüldükten belirli bir süre sonra ödenmesi şartını içeren bir bonoya dayanarak hamilin lehtara ve cirantalara müracaat edebilmesi, ödeme gününü takip eden iki iş günü içinde senet keşidecisinin protesto edilmesine bağlıdır. Alacaklı hamil, anılan madde koşullarında protesto keşide etmeksizin, lehtar ve cirantaları takip edemez.
@@ -193,6 +215,8 @@ Bodrum 2. İcra Hukuk Mahkemesinin 21.02.2024 tarih ve 2024/1 E. - 2024/80 K. sa
 
 ## Yargıtay 12. HD 2024/10850 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112438300)
+
 Bonoya dayalı olarak başlatılan kambiyo senetlerine mahsus haciz yolu ile ilamsız icra takibinin kesinleşmesinden sonra, ciranta ... tarafından icra müdürlüğüne yapılan başvuru ile, takip alacaklısı ile ciranta arasında yapılan 14.12.2023 tarihli arabuluculuk tutanağı ve aynı tarihli devir beyanı başlıklı belge sunularak, taraflar arasındaki ... ilişkinin sözleşmeden dönme yoluyla feshi nedeniyle takip konusu alacağın ciranta ...’a geçtiğini ileri sürerek adı geçen cirantanın takip dosyasına alacaklı olarak eklenmesinin, mevcut alacaklı ... ... A.Ş.’nin ise taraf kaydının silinmesinin istendiği, icra müdürlüğünün 12.01.2024 tarihli kararıyla talebin kabul edilmesi üzerine takip borçluları keşideci ... ...
 A.Ş., lehtar ciranta ... ve ciranta ...’nun icra mahkemesine yaptıkları başvuru ile, takip dosyası alacağının, alacaklı tarafından borçlu cirantaya temlikinin itfa sonucunu doğurduğunu ve bu suretle kambiyo takibinin bu itfa ile sona erdiğini, söz konusu takip bakımından alacaklı ve borçlu sıfatlarının birleştiğini, bu nedenlerle ciranta tarafından alacaklı sıfatıyla kambiyo takibine devam edilemeyeceğini belirterek takibin iptalini talep ettikleri, İlk Derece Mahkemesince, takip dosya alacağının tüm feriyle birlikte borçlu cirantaya temlikinin itfa sonucunu doğuracağı ve itfayla takibin son bulması nedeniyle aynı takipte alacaklı ve borçlu sıfatı birleşen ciranta tarafından takibe devam edilemeyeceğinden bahisle istemin kabulü ile takibin iptaline hükmedildiği, kararın şikayet edilenler ... ve ... ...
 A.Ş. tarafından istinaf edilmesi sonucunda Bölge Adliye Mahkemesince, takibin kesinleşmesinden sonra borcun itfa edilmesi nedeniyle İİK’nın 71. maddesi kapsamında değerlendirme yapılması gerektiğine işaret edildikten sonra, TBK’nın 135. maddesi gereğince alacaklı ve borçlu sıfatlarının birleşmesi nedeniyle borcun sona erdiği, takip konusu alacağı devralan cirantanın artık aynı takip dosyasında takibe devam edemeyeceği belirtilerek, istinaf başvurularının esastan reddine karar verildiği, kararın adı geçenler tarafından temyiz edildiği görülmüştür.
@@ -204,6 +228,8 @@ TTK’nın 778/1-d maddesinin göndermesiyle bonolar hakkında da uygulanması g
 İstanbul 12. İcra Hukuk Mahkemesinin 07.02.2024 tarih ve 2024/21 E. - 2024/151 K. sayılı kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2024/4181 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1056293700)
 
 Davacı vekili dava dilekçesinde; müvekkilinin Beyoğlu 16. Noterliğinin 10.02.2010 tarihli vekaletnamesi ile ...'a, maliki olduğu Marmara .... İlçesi ....
 
@@ -222,6 +248,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 12. HD 2024/3712 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1061455500)
+
 Alacaklı tarafından çeke dayalı olarak kambiyo senetlerine mahsus haciz yoluyla başlatılan takipte, keşideci borçlunun icra mahkemesine başvurusunda; icra takibine dayanak çekin kendisi ile dava dışı lehtar arasında düzenlenen protokole binaen teminat olarak verildiğini ve teminat senedi olduğunu, her ne kadar bu iddiaların, protokolde taraf olmayan alacaklı cirantaya karşı ileri sürülmesi mümkün değil ise de; TTK’nın 659/2. maddesi gereğince senedi iktisap ederken bile bile borçlu aleyhine hareket eden hamile karşı ileri sürülebileceğini, lehtar ve alacaklı ciranta arasında organik bağ bulunduğunu,alacaklının iyi niyetli olmadığını ileri sürerek takibin iptalini talep ettiği, ilk derece mahkemesince,ileri sürülen iddiaların dar yetkili icra mahkemesince değerlendirilmesinde, alacaklının kötü niyetli olduğunu ispata yeterli olmadığı gerekçesiyle borca itirazın reddine karar verildiği, borçlu tarafından ilk derece mahkemesi kararına karşı istinaf yoluna başvurulması üzerine, bölge adliye mahkemesince istinaf başvurusunun esastan reddine karar verildiği, kararın borçlu tarafından temyiz edildiği anlaşılmıştır.
 
 6102 sayılı TTK'nun 818/1-e maddesi göndermesiyle çekler hakkında da uygulanması gereken aynı Kanun'un 687/1. maddesi gereğince; kural olarak, çekten dolayı kendisine müracaat olunan kimse, keşideci veya önceki hamillerden biriyle kendi arasında doğrudan doğruya var olan ilişkilere dayanan def'ileri, müracaatta bulunan hamile karşı ileri süremez. Bu kuralın istisnası da aynı fıkrada düzenlenmiş olup, buna göre, hamil, çeki iktisap ederken bile bile borçlunun zararına hareket etmiş ise, borçlu, keşideci veya önceki hamillerle arasındaki hukuki ilişkiden kaynaklanan def'ileri müracaatta bulunan hamile karşı da ileri sürebilecektir.
@@ -231,6 +259,8 @@ Alacaklı tarafından çeke dayalı olarak kambiyo senetlerine mahsus haciz yolu
 Ankara 13. İcra Hukuk Mahkemesinin 22/03/2022 tarih ve 2022/3 E. - 2022/185 K. sayılı kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2024/2945 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044640100)
 
 Davalı ...'a davaya cevap vermemiştir.
 
@@ -245,6 +275,8 @@ Davaya konu çeklerin incelenmesinde; davacının keşidecisi olduğu çeklerin 
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2024/1022 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018076600)
 
 Davacı vekili dava dilekçesinde; 20.05.2018 ödeme tarihli, 82.000,00 TL tutarlı, As Havalandırma-...
 

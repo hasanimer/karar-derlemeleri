@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 44. HD 2026/495 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203529800)
+
 Aksi belirtilmediği durumlarda, kambiyo senedinin mevcut asıl borç ilişkisinden doğan alacağın ifasını teminen, bu alacağın ifasının gerçekleştirilmesi uğruna düzenlendiği kabul edilir. Bu kapsamda bono; ödeme vaadi niteliğinde bir kambiyo senedidir.Dosya kapsamına göre dava konusu senedin TTK m.776 uyarınca zorunlu unsurları taşıyan bir bono niteliğinde olduğu anlaşılmaktadır. Her ne kadar davacı vekili yargılama sırasında senet üzerinde imza incelemesi yapılmasını talep etmiş ise de davanın imza inkarına dayalı açılmadığı , senet üzerinde bulunan imzanın keşideci sıfatıyla davacıya ait ancak bononun boş olarak imzalanıp verildiğini ve sonradan anlaşmaya aykırı şekilde doldurulduğunu ileri sürmüş olduğundan imza incelemesine gidilmediği yönündeki istinaf sebebi yerinde görülmemiştir.6102 sayılı Türk Ticaret Kanunu’nun 680. maddesinde, tedavüle çıkarılırken tamamen doldurulmamış bir poliçenin aradaki anlaşmalara aykırı şekilde doldurulması halinde bu durumun hamile karşı ileri sürülemeyeceği, ancak hamilin poliçeyi kötü niyetle iktisap etmiş olması veya iktisap sırasında ağır kusurunun bulunması halinde bu iddianın ileri sürülebileceği düzenlenmiştir.
 Senedin boş bırakılan kısımlarının anlaşmaya aykırı doldurulduğu iddiasının yazılı delille ispatlanması gerekir.Somut olayda davacı ..., bononun anlaşmaya aykırı şekilde doldurulduğunu ve bedelsiz olduğunu ileri sürmüş ancak bu iddialarını yazılı bir delille ispat edememiştir.
 
@@ -34,6 +36,8 @@ sürdüğü istinaf nedenlerinin yerinde olmadığı kanaatine varılmıştır.S
 Usûl ve yasaya uygun İstanbul Anadolu 12. Asliye Ticaret Mahkemesi'nin 22/05/2025 tarih ve 2024/366 E. 2025/386 K. sayılı kararına karşı davacı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Kayseri BAM 6. HD 2026/482 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196103900)
 
 Davalı vekilinin cevap dilekçesinden özetle; Davacı tarafın herhangi borcu …
 
@@ -59,6 +63,8 @@ HMK'nın 353/1.b.1. maddesi uyarınca, davacılar vekilinin istinaf başvurusunu
 
 ## İstanbul BAM 44. HD 2026/455 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202208800)
+
 Tüm hukuki işlemlerde olduğu gibi kambiyo ilişkisinin hukuken geçerli olarak doğduğunu kabul etmek için tarafların karşılıklı iradeleri ile meydana gelmiş olması şarttır. Senedin düzenlenmesinde iradenin oluşumu ve beyanı aşamasında, iradenin özgür bir biçimde oluşmadığı veya gerçek iradeye uygun şekilde açıklanmadığı iddiasında sözleşme yapan taraf TBK 'nın 39. Maddesinde düzenlenen hak düşürücü süre içinde sözleşme ile bağlı olmadığını bildirmiş ise bu iddiasını her türlü delil ile ispatlayabilir. Bedelsizlik iddiasının ise yazılı delil ile ispatlanması gereklidir.Dosya kapsamına göre,Davacı hakkında Bakırköy 9.
 Sulh Hukuk Mahkemesi'nin 07/04/2022 tarihli 2020/999 Esas, 2022/496 Karar sayılı kararı ile, ...'ın TMK'nun 406. maddesi uyarınca kısıtlanmasına ilişkin kararın senet düzenleme tarihinden sonra olup, tek başına değerlendirmeye alınamayacağı, ayrıca davalı tarafından yasal unsurları taşıyan senede dayalı icra takibi yapıldığı, davacının senedin davalı tarafça yanıltılarak kendisine imza ettirildiği iddiası yönünden iddianın ispatına elverişli delil bulunmadığı, yine bedelsizlik, boş olarak veya başka bir sebeple verildiğine dayalı iddiası yönünden davacının imzası inkar edilmeyen senet metninden anlaşılmayan söz konusu iddialarının yazılı delil ile ispatlanması yükümlülüğünün yerine getirilmediği, mahkemece dinlenen tanıklar senedin boş olarak imzalandığını beyan etmiş iseler de, aralarındaki ticari ilişki nedeniyle verildiğine ilişkin beyanların da bulunduğu, bu durumda senedin iradesi sakatlanarak alındığına ilişkin görgüye dayalı bir tanıklık bulunmadığı, ayrıca, irade sakatlığının ve senetle bağlı bulunmadığının HMK 39.
 
@@ -70,6 +76,8 @@ Madde gereğince bir yıllık hak düşürücü süre içerisinde de ileri sür�
 Usûl ve yasaya uygun Tekirdağ Asliye Ticaret Mahkemesi'nin 09/11/2023 tarih ve 2022/608 E., 2023/694 K. sayılı kararına karşı davacı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Kayseri BAM 6. HD 2026/417 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195454500)
 
 Davalı ..., basit bir savunma ile herkese borç para verdiğini, faiz almadığını, yardım ettiğini ifade etmekte ise de miktarların bu kadar çok olması, mağdurların sayısı, mağdur kişilerin beyanı, ele geçirilen boş/imzalı senetler, davacının alacaklı olduğu icra dosyalarının taraflarının Karayollarında işçi olarak çalışan kimseler olması, her ne tesadüftür ki bütün icra takiplerinin yolu Kambiyo Senetlerine Özgü yol olması gibi haller davalının tefecilik yaptığını, tefecilik nedeniyle bu senetlerin alındığını ortaya koymaktadır.
 
@@ -87,6 +95,8 @@ Aynı şekilde Bölge Adliye Mahkemelerinin istikrarlı ve yerinde kararları; s
 "1-Mahkemece verilmiş 03/12/2025 tarihli ihtiyati tedbir kararına ,davalı vekilince yapılan itirazın ve ihtiyati tedbirin kaldırılmasına ilişkin talebinin reddine …
 
 ## İzmir BAM 20. HD 2026/308 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201463600)
 
 Davalı vekili cevap dilekçesinde özetle; davacı-borçlu aleyhine başlatılan kambiyo senetlerine mahsus haciz yolu ile takip yapıldığını ve ödeme emri gönderildiğini, (2022/3878 - Manisa 1. İcra Dairesi - İcra Dosyası) öncelikle dava dilekçesinde belirtilen iddialarının tümünün geçersiz olduğunu, kambiyo senetleri illetten mücerret senetler olduğunu asıl borç ilişkisinden bağımsız bir borcu ifade ettiğini, davaya konu somut olayda imzaların Borçlu-Davacıya ait olduğunu, gerçek bir kambiyo borç ilişkisini içerdiğini, dava dilekçesinde bahsedilen İzmir 17.
 
@@ -115,6 +125,8 @@ Davacı vekilinin İzmir 7. Asliye Ticaret Mahkemesi'nin 2022/556 Esas - 2022/10
 
 ## İstanbul BAM 44. HD 2026/197 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194513300)
+
 Davacı vekili dava dilekçesinde özetle: müvekkillerinin dava dışı ... Ltd. Şti.'nin eski çalışanları olduğunu, ilgili dava dışı şirketin yine dava dışı şirket olan ...
 
 …
@@ -137,6 +149,8 @@ Usûl ve yasaya uygun İstanbul 13. Asliye Ticaret Mahkemesi'nin 24/05/2023 tari
 
 ## Kayseri BAM 6. HD 2025/2542 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186198400)
+
 Davacı vekili dava dilekçesinde özetle; Davacı ... A.Ş.'nin ... A.Ş. ...
 
 …
@@ -157,6 +171,8 @@ davalının ispat etmesi gerekeceğini, (HMK m.190/1). ancak böyle bir iddia il
 KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 15/10/2025 tarih ve 2022/833 E - 2025/854 K sayılı nihai kararının usul ve esas yönünden hukuka uygun olduğu anlaşılmakla Davalı ... Anonim Şirketi vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2025/1854 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184209900)
 
 Miktarlı teminat senedi verileceği anlaşılmıştır.Somut olayda davacı, dava konusu senedin teminat olduğunu, senette "teminat senedidir" kısmının kesilerek tahrifata uğratıldığını iddia etmiş olup tahrifatın bulunup bulunmadığına dair mahkemece ATK'dan rapor alınmıştır. Alınan raporda senedin kenarlarının senette madde kaybına yol açacak şekilde kesildiği belirtilmiştir.Yargıtay'ın yerleşik nitelikteki içtihatları gereği üzerinde "teminat" kaydı olmayan bir senedin teminat senedi olduğunun kabulü için keşide tarihi, vade tarihi ve bedel yönünden senede açıkça atıf yapılan bir yazılı delil bulunması gerektiğini, davacı ... Turizm...Şirketi ile davalı ...Şirketi arasında arasında imzalanan 01/08/2019 tarih tarihli Servis Hizmeti Sözleşmesi'nin 44. Maddesine göre davacı tarafından 250.000,00 TL.
 Miktarlı teminat senedi verileceğinin düzenlendiği, dava konusu senedin keşide tarihi ile sözleşme tarihinin aynı olsada, sözleşmede teminat olarak verilecek senedin miktarı ile dava konusu senedin miktarında farklılık olduğu, ayrıca sözleşmenin sona erdiği tarih 01/08/2020 olup senedin vade tarihinin ise 01/07/2020 tarihi olduğu sözleşmenin sona erme tarihinden öncesine ait olduğu, buna karşın ilgili sözleşme hükmünde keşide tarihi, vade tarihi ve bedel yönünden hiçbir atıf olmadığını, anlaşılmıştır. TTK'nun 778/1-f maddesinin yollaması ile 680/1.maddesi uyarınca tedavüle çıkarılırken tamamen doldurulmamış bono düzenlenmesi mümkün olup, senedin tedavüle çıkarılırken anlaşmaya aykırı doldurulduğunu iddia eden davacının iddiasını yazılı delille ispat etmesi gerekir. Dava konusu bonoda teminat kaydı ibaresinin olmadığı, bononun teminat amaçlı verildiğinin kabul edilebilmesi için, neyin teminatı olarak verildiğinin ya bononun önündeki veya arkasındaki yazılar veya ayrı bir belge (İİK’nun 169/a maddesinde öngörülen) ile teminat senedi olduğunun kanıtlanması gerekir. Nitekim Yargıtay Hukuk Genel Kurulunun 14.03.2001 gün ve 2001/12-233 E., 2001/257 K.;

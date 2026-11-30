@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2024/7446 E., 2025/1841 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1153834600)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; yerinde yaptırılan keşif ve bilirkişi incelemesi sonucunda düzenlenen rapor ile dosyada yer alan bilgi ve belgelerin birlikte değerlendirilmesinden, dava konusu parsele ilişkin Çevre, Şehircilik ve İklim Değişikliği Bakanlığınca 13/09/2018 tarihinde onaylanan 1/5000 ölçekli nazım imar planı ile 1/1000 ölçekli uygulama imar planı değişikliklerine karşı açılan davada, "plan değişikliğinin nüfus yoğunluğuna sebep olacağı, alanda yaşayacak nüfus için sadece park alanı, ibadet alanı, sosyal tesis alanı fonksiyonları planlandığı, yaşayacak nüfus için eğitim tesis alanı, sağlık tesisi alanı gerekliliğine ilişkin bir değerlendirme olmadığı, hava mania sahasında bulunan taşınmaz için Sivil Havacılık Genel Müdürlüğünden plan değişikliğine yönelik görüş alınmadığı" gerekçesiyle ...
@@ -90,6 +92,8 @@ Dava konusu işlemin İPTALİNE …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2023/2719 E., 2025/440 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1150719600)
+
 …
 
 ... İdare Mahkemesinin... tarih ve E:...
@@ -116,6 +120,8 @@ Temyize konu kararın ... ada, ... sayılı parsel ve bu parselin bitişiğinde 
 
 ## Danıştay İdare Dava Daireleri Kurulu 2025/30 E., 2025/434 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1151139300)
+
 1/5000 ve 1/1000 ölçekli mevcut Nazım ve Uygulama İmar Planlarının plan notlarında Kentsel Çalışma Alanları içinde Konut Alanı yapılmasına olanak tanıyan bazı koşulların tanımlandığı; ancak davaya konu taşınmazın bu koşulları sağlamadığı, mevcut planların plan notlarındaki konut yapılabilmesi koşulunu sağlamadığı halde bu taşınmazda konut gelişiminin öngörülmesi bu bölgenin mevcut nazım ve uygulama imar planlarına aykırılık taşıdığı, bu planlarla yaratılan çevre ve imar bütünlüğünü bozduğu, …
 
 …
@@ -123,6 +129,8 @@ Temyize konu kararın ... ada, ... sayılı parsel ve bu parselin bitişiğinde 
 Daire kararının redde ilişkin kısmının BOZULMASINA …
 
 ## Danıştay 6. D. 2021/6318 E., 2025/144 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1140150100)
 
 Uyuşmazlığa konu imar planı değişikliğinden önceki imar planlarının iptali yolunda Danıştay İdari Dava Daireleri Kurulunun 08/07/2020 günlü, E:2020/1087 ve K:2020/1384 sayılı kararında belirtilen hususların yerine getirilmediği, dava konusu imar planı değişikliğinin iptal edilen imar planlarının bir benzeri olduğu, iptal kararının gerekçelerini yerine getirmeden onaylandığı, söz konusu değişikliğin üst ölçekli planlara, mevzuata, şehircilik ilkeleri ve kamu yararına aykırı olduğu ileri sürülerek iptaline ve yürütmesinin durdurulmasına karar verilmesi istenilmektedir.
 
@@ -133,6 +141,8 @@ Dosyanın incelenmesinden, mülkiyeti Maliye Hazinesine ait olan uyuşmazlığa 
 sosyal ve teknik altyapı alanlarının ayrılması, mümkün değil ise nerede ve nasıl karşılanacağına ilişkin araştırma ve analizlerin yapılması sonucunda dava konusu imar planlarının hazırlanması gerekirken, bu hususlar yerine getirilmeksizin onaylanan söz konusu imar planlarının, çevre imar bütünlüğünü bozmayacak nitelikte olduğundan söz edilebilmesine bu haliyle olanak bulunmadığı, bu nedenle plan değişikliklerinde hukuka uyarlık görülmediği gerekçesiyle bozulmasına, dava konusu işlemlerin iptaline karar verildiği, Danıştay İdari Dava Daireleri Kurulu tarafından verilen iptal kararı üzerine dava konusu 1/5000 ölçekli nazım ve 1/1000 ölçekli uygulama imar planları onaylanarak, uyuşmazlığa konu taşınmaza gelişme konut alanı (ayrık nizam, 3 kat, TAKS:0.25, KAKS:0.75), sağlık tesisi alanı (E:1.0, Yençok:3 kat), park alanı ve yol kullanım kararları getirilmiştir.
 
 ## Danıştay 6. D. 2023/242 E., 2025/60 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1140742900)
 
 Adana ili, Çukurova ilçesi, ... mevki, ... ada, ... parsel sayılı taşınmazı kapsayan alanda Adana Büyükşehir Belediye Meclisi'nin ... tarih ve ... sayılı kararı ile kabul edilen 1/5000 ölçekli nazım imar planı ile Çukurova Belediye Meclisi'nin... tarih ve ... sayılı kararı ile kabul edilerek Adana Büyükşehir Belediye Meclisi'nin ... tarih ve ... sayılı kararı ile onaylanan 1/1000 ölçekli uygulama imar planının iptali istenilmiştir.
 
@@ -157,6 +167,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2024/5789 E., 2024/7761 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194407600)
+
 Danıştay Altıncı Dairesinin 25/10/2021 tarihli, E:2020/3878, K:2021/11781 sayılı bozma kararına uyularak ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen ... tarih ve E:..., K:... sayılı istinaf isteminin kısmen reddine, kısmen kabulüne yönelik kararın, dava konusu işlemin iptaline ilişkin kısımları yönünden davalı idare, davanın reddine ilişkin kısımları yönünden davacı tarafından, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
 
 …
@@ -172,6 +184,8 @@ Danıştay Altıncı Dairesinin 25/10/2021 tarihli, E:2020/3878, K:2021/11781 sa
 ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen ... tarih ve E:..., K:... sayılı karar ve dayandığı gerekçe hukuk ve usule uygun olup bozulmasını gerektirecek bir sebep bulunmadığından, anılan kararın ONANMASINA …
 
 ## Danıştay 6. D. 2021/917 E., 2024/5091 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1115505700)
 
 Dava konusu çevre düzeni planı değişikliği ve imar planlarının yapılaşma ve nüfus yoğunluğunu arttırıcı, parçacıl ve plan bütünlüğünü bozucu nitelikte oldukları, bu nedenle uyuşmazlık konusu taşınmazın bulunduğu alandaki sosyal ve teknik alt yapı alanlarının dengesinin bozulduğu, dava konusu alanda planlanan üniversite alanına Ankara ilinde ihtiyaç bulunmadığı, 1/25.000 ölçekli 2023 Başkent Ankara Nazım İmar Planında dava konusu alanın 3/4 'ünün ağaçlandırılacak alan, 1/4'ünün orman ve sanayi alanı olarak planlandığı, yapılan değişiklikle dava konusu alanın yarısının üniversite alanı diğer yarısının ise konut alanı olarak planlandığı, yeterli bilimsel inceleme, gerekli araştırma ve analiz çalışmalarının yapılmadığı, kurum görüşlerinin alınmadığı ve plan raporunun askıya çıkarılmadığı ileri sürülmüştür.
 
@@ -191,6 +205,8 @@ Bu süre içerisinde imar planlarına ilişkin olarak, verilecek mahkeme kararla
 
 ## Danıştay 6. D. 2022/6867 E., 2024/4229 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1091716900)
+
 Temyize konu kararın usul ve hukuka aykırı olduğu iddiasıyla bozulması gerektiği ileri sürülmektedir.
 
 …
@@ -203,6 +219,8 @@ içerisindeki konumu, yol kademelenmesi açısından gerekli olup olmadığı y�
 Yukarıda özetlenen gerekçeyle dava konusu işlemin iptaline lişkin İdare Mahkemesi kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:...
 
 ## Danıştay 6. D. 2023/2463 E., 2024/3782 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1091717100)
 
 Temyize konu kararda; davacı tarafından dosyaya betonarme proje bedeli olarak 13.010,00-TL tutarında banka dekontu sunulduğu halde, 16/11/2017 tarihli ilk bilirkişi raporunda bu bedelin düşük olduğu değerlendirilerek bilirkişilerce yapılan piyasa araştırması neticesinde ilave olarak 150.000,00-TL maddi tazminatın daha davacıya ödenmesinin uygun görüldüğü, bu tutara davalı idarelerce itiraz edilmesine karşın, alınan ek raporda bilirkişilerin ilk görüşlerinde ısrar ettiği, ancak mali müşavir tarafından davacı şirkete ait ticari defterler incelenmek suretiyle düzenlenen 17/07/2018 tarihli bilirkişi raporunda, anılan bedele ilişkin herhangi bir tespitte bulunulmadığı ve belirtilen 150.000,00-TL zararın oluştuğuna dair dosya kapsamında herhangi bir bilgi veya belge bulunmadığı, bu durumda betonarme proje bedelinin 150.000,00-TL'lik kısmının tazmininin mümkün olmadığı sonucuna varılmıştır.
 

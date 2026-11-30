@@ -44,6 +44,8 @@ TMMOB Şehir Plancıları Odası (Ankara Şubesinin); imar planlarının mevzuat
 
 ## Danıştay 6. D. 2025/1434 E., 2025/5215 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201912400)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; dava dosyasında bulunan bilgi ve belgeler ile ... İdare Mahkemesini E:... sayılı dosyasında yaptırılan keşif ve bilirkişi incelemesi neticesinde düzenlenen raporun birlikte incelenmesinden, dava konusu planların, …
@@ -82,6 +84,8 @@ tarihli Kültür ve Turizm Bakanlığı işlemi ile onaylanan itirazlara yöneli
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulüne …
 
 ## Danıştay 6. D. 2023/5377 E., 2025/4907 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188904500)
 
 Çevre ve Şehircilik ve İklim Değişikliği Bakanlığının ... tarih ve ... sayılı kararı ile onaylanan Ankara ili, Yenimahalle ilçesi, ... Mahallesi, ... ada, ... sayılı parselin 3000 m²lik kısmına ilişkin Atatürk Orman Çiftliği Alanları 1. Derece Doğal ve Tarihi Sit Alanı 1/10.000 ölçekli koruma amaçlı nazım imar planı değişikliği, 1/5.000 ölçekli koruma amaçlı nazım imar planı ve 1/1.000 ölçekli koruma amaçlı uygulama imar planı değişikliğinin iptali istenilmiştir.
 
@@ -135,6 +139,8 @@ DAVA KONUSU İŞLEMİN İPTALİNE …
 
 ## Danıştay 6. D. 2022/1437 E., 2025/2845 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183311700)
+
 …
 
 ... İdare Mahkemesince verilen... tarih ve E:..., K:... sayılı kararda; 1/5000 ölçekli nazım imar planı bakımından, aynı planın iptali istemiyle TMMOB Şehir Plancıları odası tarafından dava açıldığı, ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararı ile anılan nazım imar planının iptaline karar verildiği, hukuka aykırı olduğu yargı kararıyla ortaya konulan ve aynı alana ilişkin işleme karşı açılan bu davada da karar verilmesine olanak bulunmadığı sonucuna varıldığı, 1/1000 ölçekli uygulama imar planı değişikliği bakımından ise imar planının dayanağı olan nazım imar planı değişikliğinin iptal edildiği, söz konusu 1/5000 ölçekli nazım imar planı değişikliğine dayanılarak hazırlanan ve yargı kararı ile hukuka aykırılığı saptanması üzerine dayanaksız kalan uygulama imar planı değişikliğinde de hukuka uyarlık bulunmadığı sonucuna varılmıştır.
@@ -150,6 +156,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 13. D. 2025/2164 E., 2025/2659 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182843700)
+
 Anayasa'nın 135. maddesi ile 6235 ve 3458 sayılı Kanunlara göre kurulan TMMOB'a bağlı kamu kurumu niteliğinde, tüzel kişiliği haiz bir meslek örgütü olup, alanına ilişkin tek meslek odası olduğu, mesleğin ve meslektaşların hak ve çıkarlarını korumak, şehir planları ve uygulamalarının, planlama esaslarına, şehircilik ilkelerine ve kamu yararına uygun yapılmasını denetlemek, bu konudaki eksiklik ve yanlışlıkları ortadan kaldırmak için gerekli çalışmaları yapmakla yükümlü olduğu, ilgili kurum ve kuruluşlarla ilişki içerisinde ülkemizin sağlıklı ve düzenli kentleşmesi, kent planlarının şehircilik esaslarına ve meslek ilkelerine uygun yapılması içim yazışma ve görüşme girişimleriyle düzeltilmesini başaramadığı hatalı plan, karar ve uygulamaları yargıya götürerek yargı yoluyla bu çabalarını sürdürmekte olduğu, söz konusu taşınmazlara ilişkin uygulama işlemi niteliğinde olan imar planlarına karşı Danıştay Altıncı Dairesinde dava açıldığı, imar planlarının dayanağı olan düzenleyici işlemin iptali için de bakılan davanın açıldığı, imar planına ilişkin iptal gerekçelerinin dava konusu işleme karşı iptal gerekçelerini de oluşturduğu, taşınmazın yapılaşmaya açılmasıyla göle, gölde barınan
 kanatlı hayvanlara ve bölgede bulunan kendisine özel bitki örtüsüne zarar verilmesinin kaçınılmaz olduğu ileri sürülmektedir.
 
@@ -163,6 +171,8 @@ Davacı Odalar tarafından dava dilekçesinde, kaynağını Anayasa'dan alan kam
 Uyuşmazlıkta, dava konusu Özelleştirme Yüksek Kurulu kararı ile davacı Odaların kuruluş amaçları ve görev alanı birlikte değerlendirildiğinde, davacı Odaların, dava konusu işlem ile arasında somut, güncel ve meşru bir menfaat alâkasının bulunmadığı, menfaatlerinin etkilenmediği, dava konusu işlemin, Odalarının ve meslek mensuplarının ne tür bir menfaatini ihlâl ettiği hususunun açık, anlaşılır ve somut bir biçimde ortaya konulamadığı, davacı Odaların kuruluş amaçlarıyla bir ilgisinin bulunmadığı, ayrıca davacılar tarafından imar planı değişikliklerine ilişkin açılan davada ileri sürülebilecek iddiaların bu davanın konusunu oluşturmadığı dolayısıyla davanın ehliyet yönünden reddi gerektiği sonucuna ulaşılmıştır." gerekçesiyle Dairemiz kararının gerekçeli olarak onanmasına karar verilmiştir.
 
 ## Danıştay 6. D. 2021/7249 E., 2025/2570 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163926100)
 
 Dava konusu alanda daha önce 21.08.2020 tarihli, 31220 sayılı Resmi Gazete'de yayınlanmış olan 20.08.2020 tarihli, 2836 sayılı Cumhurbaşkanlığı kararına istinaden aynı içerikte planların onaylandığı, anılan planlara karşı Danıştay Altıncı Dairesinin E:2020/9737 sayılı dosyasında dava açıldığı, 21.08.2020 tarihli, 31220 sayılı Resmi Gazete'de yayımlanan 20.08.2020 tarihli, 2836 sayılı Cumhurbaşkanlığı kararı ile onaylanan imar planı ve değişikliklerine askı süresinde yapılan itirazlar sonrasında, hukuka aykırılıkları ortadan kaldıran bir düzenleme getirilmediği, dava konusu planların, Bodrum Yarımadasının yoğun yapılaşması arasında bir nefes alma şansı veren bu boş alana (ağaçlardırılacak alan ve ekolojik ve doğal yapısı korunacak alan)1/100 000 ölçekli çevre düzeni planına aykırı hesapsız bir nüfus getirilmek istenmesi, uygulanmak istenen planlama tekniği ile tüm kaynak, donatı ve altyapı hesaplarının alt üst edilmesi, nüfus projeksiyonu ve bölge için tartışmasız çok önemli olan su kullanımı ve suyun korunması ile ilgili hiçbir koruma kararının olmaması, bir alanın korunması gereken ve sürdürülebilir olan doğal ve ekolojik özelliğini görmemezlikten gelerek 1.102.309 m2lik alanın
 bir beton çölüne dönüştürülmek istenmesi, bu beton çölünün iklim değişikliğinin kaçınılmaz sonucu olan ısınmayı, kuraklaşma sürecini ve hava kirliliğini arttırıcı unsurları beraberinde getirecek olması, nüfusun, çevre ve doğaya geri dönülmez zararlar vermesi, koruma ve kullanma dengesini göz ardı edip, küresel ısınmayı hızlandırması, kamu yararı değil rant gözeten planlar olması, çevre değerlerini olumsuz etkilemesi nedeniyle şehircilik ilke ve esaslarına uygun olmadığından iptali gerektiği ileri sürülmektedir.
@@ -181,6 +191,8 @@ bulunmak." hükmüne yer verilmiş ve ayrıca birliğe bağlı tüm odaların An
 Dava konusu işlemin İPTALİNE …
 
 ## Danıştay 6. D. 2025/23 E., 2025/1980 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163307400)
 
 …
 

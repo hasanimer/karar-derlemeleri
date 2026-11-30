@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 10. D. 2021/2849 E., 2022/1382 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/760180700)
+
 Antalya Batı Çevre Yolunun Konyaaltı ilçesi hudutları içerisinde bulunan, ... Çayı - ... Çayı arasında kalan 282.40 ha yüzölçümüne sahip ve 1900 m uzunluğundaki mutlak ve dikili tarım arazisi niteliğindeki alanın tarım dışı amaçlı kullanılmasının uygun görülmesine ilişkin Antalya Toprak Koruma Kurulunun ... tarih ve ... sayılı kararının iptali istenilmektedir.
 
 …
@@ -47,6 +49,8 @@ Dava konusu işlemin iptaline ilişkin temyize konu ... İdare Mahkemesinin ... 
 
 ## Danıştay 6. D. 2020/10294 E., 2022/1097 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/762933300)
+
 Dava konusu Yönetmelik değişikliğinin kamusal eğitim tesisi alanlarını, sağlık tesisi alanlarını azaltıcı ve eğitim kalitesini düşürücü nitelikte olması ve ücretsiz eğitim, sağlık ve sosyo-kültürel hizmetlere ulaşımı engelleyici nitelikte olması nedenleriyle kamu yararına aykırı olduğu, yapılan yönetmelik değişikliğinin uygulanması sonucu, mevcut imar planlarında var olan ve kamusal sosyal ve kültürel altyapı tesislerinin yer alması için düzenlenmiş alanların tümüyle ortadan kaldırılmasına ve özel tesise dönüşmesine neden olacağı, yapılan düzenlemenin Anayasada belirlenen eğitim we sağlık hizmetlerine ulaşım hakkını kısıtlayıcı olması nedeniyle Anayasaya aykırı olduğu, yapılan Yönetmelik değişikliğine temel oluşturan herhangi bir Yasal düzenleme yapılmadığından bu değişiklik yasal dayanaktan yoksun olduğu ileri sürülmüştür.
 
 …
@@ -62,6 +66,8 @@ Diğer taraftan, Yönetmeliğin önceki halinde özel eğitim tesisi alanların�
 Dava konusu Yönetmelik değişikliğinin nüfusu "45.000 ile 100.000" arasında bulunan yerleşmeler ve nüfusu "100.000'in üzerinde" bulunan yerleşmelerde kişi başına 'ilköğretim alanı' standardının 4,5 m2'den 4 m2'ye düşürülmesine ilişkin kısmının İPTALİNE …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2021/153 E., 2022/958 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/772179400)
 
 İstanbul İli, Sancaktepe İlçesi, ...Mahallesi, ...Mevkii, ...ada, ...parsel sayılı taşınmaza ilişkin 24/04/2017 onay tarihli 1/5000 ölçekli nazım ve 1/1000 ölçekli uygulama imar planı değişikliklerinin iptali istenilmiştir.
 
@@ -88,6 +94,8 @@ Ortak kullanıma konu alanlar tercihe bağlı olarak konut kitlesiyle bağımsı
 
 ## Danıştay 6. D. 2018/6534 E., 2021/14535 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/735554600)
+
 Danıştay Altıncı Dairesince verilen 16/01/2018 tarih ve E:2016/7663, K:2018/77 sayılı kararın, 2577 sayılı İdari Yargılama Usulü Kanununun 54. maddesi uyarınca düzeltilmesi istenilmektedir.
 
 …
@@ -102,6 +110,8 @@ Bu tespit ve değerlendirmeler ışığında "belediye hizmet alanı kullanımı
 .... İdare Mahkemesince verilen ...tarih ve E:..., K:...sayılı karar ve dayandığı gerekçe hukuk ve usule uygun olup, bozulmasını gerektirecek bir sebep bulunmadığından, temyiz isteminin reddi ile anılan kararın yukarıda yer verilen gerekçeyle ONANMASINA …
 
 ## Danıştay 6. D. 2019/13443 E., 2021/13398 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/738321500)
 
 Kültür ve Turizm Bakanlığı Plan İnceleme ve Değerlendirme Kurulunun … tarihli, … sayılı kararı doğrultusunda 27.01.2016 tarihinde 2634 sayılı Turizmi Teşvik Kanunun 7.maddesi uyarınca onaylanan Muğla ili, Marmaris ilçesi, Armutalan Mahallesi 1/5000 ölçekli Nazım ve 1/1000 ölçekli Uygulama İmar Planı Revizyonunun iptali istenilmiştir.
 
@@ -129,6 +139,8 @@ Dava konusu işlemlerin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahke
 
 ## Danıştay 6. D. 2020/5847 E., 2021/13302 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/731050300)
+
 Kararın içeriğinde belirtilen iddialarla dava konu işlemin iptali gerektiği ileri sürülmektedir.
 
 …
@@ -140,6 +152,8 @@ Kararın içeriğinde yer verilen hususlarla davanın reddi gerektiği savunulma
 Mekansal Planlar Yapım Yönetmeliği eki plan gösterimlerinde ayrı lejantlarla gösterilen, farklı fonksiyonlara karşılık gelen, ulaşım başta olmak üzere sosyal ve teknik altyapıya getireceği yük birbirinden farklı olan kullanımların, yer seçimi kararlarının imar planı kapsamında ayrı ayrı değerlendirilmesi gerektiği kuşkusuzdur.
 
 ## Danıştay 6. D. 2018/5428 E., 2021/12642 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/747354700)
 
 Iğdır İli, Merkez, ... Mahallesi, ... Mevkii,... ada, ... parsel sayılı taşınmazın imar yolu ve park olarak ayrılmasına ilişkin ... tarihli, ... sayılı Iğdır Belediye Meclisi Kararı ile kabul edilen 1/5000 ölçekli ilave ve revizyon nazım imar planı ile 1/1000 ölçekli 1. ve 2. etap uygulama imar planının ve anılan belediye meclisi kararına yapılan itirazın reddine ilişkin ... tarihli, ... sayılı Iğdır Belediye Meclisi kararının iptali istenilmiştir.
 
@@ -163,6 +177,8 @@ Mahkeme kararına yönelik olarak yapılan davalının istinaf başvurusunun red
 
 ## Danıştay 6. D. 2018/5506 E., 2021/12266 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/729483100)
+
 Dava Çorum ili, Merkez ilçesi, ... Mahallesi ... ada, ... parsel sayılı taşınmazın bulunduğu alanda 1/5000 ölçekli nazım ve 1/1000 ölçekli uygulama imar planlarında değişiklik yapılması talebinin reddine dair ... tarih ve ... sayılı Çorum Belediye Meclisi kararının iptali istemiyle açılmıştır.
 
 …
@@ -182,6 +198,8 @@ Dosyanın incelenmesinden; davacılar tarafından davalı belediyeye sunulan ve 
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin …
 
 ## Danıştay 6. D. 2021/3612 E., 2021/12084 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/719586500)
 
 Danıştay Altıncı Dairesince verilen 22.12.2020 tarihli, E:2020/491, K:2020/13281 sayılı kararın, davanın reddi kısmının onanmasına ilişkin bölümü davacı vekili tarafından, iptale ilişkin kısmının onanmasına dair bölümü davalı İstanbul Büyükşehir Belediye Başkanlığı ile Fatih Belediye Başkanlığı vekili tarafından 2577 sayılı İdari Yargılama Usulü Kanununun 54. maddesi uyarınca düzeltilmesi istenilmektedir.
 

@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2021/3612 E., 2021/12084 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/719586500)
+
 Danıştay Altıncı Dairesince verilen 22.12.2020 tarihli, E:2020/491, K:2020/13281 sayılı kararın, davanın reddi kısmının onanmasına ilişkin bölümü davacı vekili tarafından, iptale ilişkin kısmının onanmasına dair bölümü davalı İstanbul Büyükşehir Belediye Başkanlığı ile Fatih Belediye Başkanlığı vekili tarafından 2577 sayılı İdari Yargılama Usulü Kanununun 54. maddesi uyarınca düzeltilmesi istenilmektedir.
 
 …
@@ -41,6 +43,8 @@ Açıklanan nedenlerle, .... İdare Mahkemesince verilen ...tarih ve E:..., K:..
 
 ## Danıştay 6. D. 2015/5095 E., 2021/11915 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/800844600)
+
 Dava konusu İzmir-Manisa Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planının, aşağıda ayrıntısı yazılı itirazlar ile dava dilekçesinde sayılan plan hükümleri yönünden şehircilik ilkeleri, planlama esasları ve kamu yararına aykırı olduğundan iptali gerektiği iddia edilmektedir.
 
 …
@@ -58,6 +62,8 @@ belirlenerek, tamamının kamulaştırıldığı ve Çiğli Arıtma Tesisinin ku
 Dava konusu A (Genel iddialar yönünden), B- 4, B-8, B-10, B-16, B-17, B-18, B- 22, B-23, B-25, B-29, B- 30, B-32, B-33, B-35, B-36, B- 37, B- 39, B- 40, (Üniversite alanına ilişkin kısım yönünden), B-41, B- 45, B- 49, B- 54, B- 55, B-57, B-59, B-61, B-63, B- 64, B-70, B-72, B-73, B-74 (Fuar alanı dışında kalan kısımlar yönünden), B-76, B-82, B- 83, B-85, B-86, B-87, B-90, B-91, B- 93, B-94, B-97, B- 100, B- 104, B-105 sayılı itirazlar ile C-1, C-2, C-5 , C-7, C-8, C-10, C-11, C-12, C-16, C-17 sayılı plan hükümlerine ilişkin kısımlar yönünden oybirliğiyle DAVANIN REDDİNE …
 
 ## Danıştay 6. D. 2019/15239 E., 2021/10518 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/701613500)
 
 Isparta ili, Eğirdir ilçesi, ... Köyü, ... Mevkii, ... ada ... ve ... sayılı parselleri kapsayan alana ilişkin olarak hazırlanan ve Isparta İl Genel Meclisinin ... tarih ve ... sayılı kararı ile onaylanan 1/5000 ölçekli revizyon nazım imar planının ve 1/1000 ölçekli revizyon uygulama imar planının iptali istenilmiştir.
 
@@ -83,6 +89,8 @@ Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile an�
 
 ## Danıştay 6. D. 2018/6562 E., 2021/10421 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/787195600)
+
 …
 
 ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararına karşı yapılan istinaf başvurusunun kısmen reddine, kısmen kabulüne dair ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen ... tarih ve E:..., K:... sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
@@ -107,6 +115,8 @@ Açıklanan nedenlerle, ... Bölge İdare Mahkemesi ... İdari Dava Dairesince v
 
 ## Danıştay 6. D. 2019/2129 E., 2021/5512 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/677634300)
+
 …
 
 … İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
@@ -123,6 +133,8 @@ Mevcut ise bölge planı ve çevre düzeni plan kararlarına uygunluğu sağlana
 Açıklanan nedenlerle, … İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı karara karşı yapılan temyiz isteminin reddi ile anılan kararın yukarıda belirtilen gerekçe ile ONANMASINA …
 
 ## Danıştay 6. D. 2019/112 E., 2020/13786 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/632927400)
 
 …
 
@@ -142,6 +154,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2012/3976 E., 2012/6605 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/45405700)
+
 …
 
 .... İdare Mahkemesince verilen ... tarihli, E:...; K:... sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
@@ -157,6 +171,8 @@ Açıklanan nedenlerle, .... İdare Mahkemesince verilen ... tarihli, E:...; K:.
 
 ## Danıştay 6. D. 2010/10876 E., 2011/868 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/45390300)
+
 …
 
 ... İdare Mahkemesince verilen ... günlü, E:..., K:... sayılı kararın usul ve yasaya aykırı olduğu ileri sürülerek bozulması istenilmektedir.
@@ -170,6 +186,8 @@ Olayda, belediye başkanlığı işlemlerinin iptali sonucunda dava konusu planl
 Açıklanan nedenlerle ... İdare Mahkemesinin ... günlü, E:..., K:... sayılı kararının belediye başkanlığı işlemlerinin iptaline ilişkin bölümünün ONANMASINA …
 
 ## Danıştay 6. D. 2006/527 E., 2008/1720 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18323000)
 
 Dava konusu işlemde mevzuata aykırılık bulunmadığı öne sürülerek davanın reddi gerektiği savunulmaktadır.
 

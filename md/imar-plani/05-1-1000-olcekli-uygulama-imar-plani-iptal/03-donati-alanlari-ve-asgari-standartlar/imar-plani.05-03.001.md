@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2021/7388 E., 2025/3472 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188024300)
+
 Çaldıran Belediye Meclisinin ...tarih ve ... sayılı kararı ile kabul edilerek Van Büyükşehir Belediye Meclisinin ... tarih ve ... sayılı kararı ile onaylanan Van ili, Çaldıran ilçesi,... Mahallesi, ... ada, ... parsel sayılı taşınmazın yapılaşma koşullarının "Ayrık Nizam, 4 kat, yoldan 5 mt, komşulardan 3 mt çekme mesafeli, TAKS: 0,40, KAKS: 1,60" olarak değiştirilmesine dair 1/1000 ölçekli uygulama imar planı değişikliğinin iptali istenilmiştir.
 
 …
@@ -42,6 +44,8 @@ Bu itibarla, taşınmazın çevresinde bulunan yapılaşmamış alanların imar 
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ...İdari Dava Dairesince verilen ... tarih ve E:...
 
 ## Danıştay 6. D. 2022/2956 E., 2025/2941 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183316200)
 
 08.06.2018 tarih ve 30445 sayılı Resmi Gazete yayımlanarak yürürlüğe giren Ankara Büyükşehir Belediyesi İmar Yönetmeliğinin; 4. maddesinin (d), (i), (z), (bb), (cc), (çç), (jj), (yy), (zz), (ddd), (iii), (kkk), (rrr), (yyy), (aaaa), (eeee), (hhhh), (öööö), (pppp), (rrrr), (bbbbb), (ggggg), (hhhhh) bentlerinin; 5. maddesinin 1, 2, 5, 8, 16 ve 17. fıkralarının; 6.maddesinin 4. fıkrasının (ç) bendinin; 7. maddesinin 1. fıkrasının (ç,) (g), (h) ve (ı) bentlerinin; 8. maddesinin 1. ve 6. fıkralarının; 10. maddesinin 3. fıkrasının (b) bendinin; 11. maddesinin 3. ve 4. fıkralarının (dava dilekçesinde 11. maddenin tamamının iptali istenilmiş ise de, dava dilekçesinin içeriğinde yalnızca 3. ve 4. fıkralara yönelik iddialara yer verildiğinden yalnızca 3. ve 4. fıkralar yönünden değerlendirme yapılmıştır.), 13. maddesinin 2. fıkrasının; 16. maddesinin 2.fıkrasının (b) bendinin; 18. maddesinin 1, 2, 3 ve 6. fıkralarının; 19. maddesinin 1. fıkrasının (a), (c), (ç), (d), (e), (f), (g) ve (ğ) bentlerinin;
 20, 22 ve 42. maddelerinin; 52. maddesinin 1. fıkrasının (a), (b), (c), (ç), (d) ve (e) bentlerinin; 54. maddesinin 7. ve 8. fıkralarının; 56. maddesinin 8. fıkrasının; 57. maddesinin 18, 19, 20, 21 ve 23. fıkralarının; 59. maddesinin 1, 2 ve 3. fıkralarının; 62. maddesinin 1. fıkrasının; 63. maddesinin; 64. maddesinin 12.fıkrasının; 66. ve 68. maddelerinin; 69. maddesinin 4. fıkrasının iptali istenilmiştir.
@@ -67,6 +71,8 @@ ihtiyaçlarını karşılamaya yönelik ve civarın karakterine göre bulunması
 
 ## Danıştay 6. D. 2021/6804 E., 2025/2412 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163411500)
+
 Mülkiyeti hazineye ait Antalya ili, Serik ilçesi, ... Mahallesi, ... ada, .. parsel sayılı taşınmaza yönelik olarak Kültür ve Turizm Bakanlığınca 08/05/2014 tarihinde onaylanan 1/5000 ölçekli nazım ve 1/1000 ölçekli uygulama imar planı değişikliklerinin iptali istenilmiştir.
 
 …
@@ -88,6 +94,8 @@ Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile an�
 
 ## Danıştay 6. D. 2023/7744 E., 2025/2163 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161768100)
+
 Dava konusu düzenlemelerin, kararın içeriğinde ayrıntısına yer verilen iddialarla iptali gerektiği ileri sürülmüştür.
 
 …
@@ -106,6 +114,8 @@ farklı değerlendirilmesinin söz konusu olmadığı, esaslı tadilat talepleri
 3\. 12.08.2023 tarih ve 32277 sayılı Resmi Gazete'de yayınlanan Planlı Alanlar İmar Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmeliğin 3. maddesi ile Planlı Alanlar İmar Yönetmeliğine eklenen Geçici 6. maddenin İPTALİNE …
 
 ## Danıştay 6. D. 2024/3932 E., 2025/1111 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163036000)
 
 İstanbul ili, Fatih ilçesi, ... Mahallesi,... pafta, ... ada, ... parsel sayılı taşınmaza ilişkin İstanbul Büyükşehir Belediye Meclisinin ... tarihli, ... sayılı kararıyla onaylanan ve İstanbul Büyükşehir Belediye Başkanlığınca 30.12.2011 tarihinde tasdik edilen 1/5000 ölçekli Fatih Tarihi Yarımada Koruma Amaçlı Nazım İmar Planı ve Fatih Belediye Meclisinin ... tarihli, ... sayılı kararı ile onaylanan ve İstanbul Büyükşehir Belediye Başkanlığınca 04.10.2012 tarihinde tasdik edilen 1/1000 ölçekli Fatih Koruma Amaçlı Uygulama İmar Planının iptali istenilmiştir.
 
@@ -141,6 +151,8 @@ Dava konusu İstanbul İli, Kartal İlçesi, ... Mahallesi, ... ada, ... parsel 
 
 ## Danıştay İdare Dava Daireleri Kurulu 2025/30 E., 2025/434 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1151139300)
+
 …
 
 ... ili, ... ilçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmaza yönelik olarak Hazine ve Maliye Bakanlığı Özelleştirme İdaresi Başkanlığınca hazırlanan ve 10/03/2021 tarih ve 31419 sayılı Resmi Gazete'de yayımlanan 09/03/2021 tarih ve 3599 sayılı Cumhurbaşkanı Kararı ile onaylanan 1/100.000 ölçekli çevre düzeni planı değişikliği, 1/25.000 ölçekli nazım imar planı değişikliği, 1/5000 ölçekli nazım imar planı değişikliği ve 1/1000 ölçekli uygulama imar planı değişikliğinin iptali istenilmiştir.
@@ -156,6 +168,8 @@ Davaya konu işlemde ilave gelen nüfusun gereksinimi olan sosyal donatı alanla
 Daire kararının redde ilişkin kısmının BOZULMASINA …
 
 ## Danıştay 6. D. 2022/4009 E., 2025/57 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1137458800)
 
 Diyarbakır ili, Bağlar ilçesi, ... Mahallesi, ... ada, ... ve ... parsel sayılı taşınmazların ''rekreasyon alanı'' fonksiyonunun ''ibadet alanı'' olarak değiştirilmesine ilişkin Çevre ve Şehircilik Bakanlığınca 30.01.2020 tarihinde onaylanan 1/1000 ölçekli uygulama imar planı ve 1/5000 ölçekli nazım imar planı değişikliklerinin iptali istenilmiştir.
 

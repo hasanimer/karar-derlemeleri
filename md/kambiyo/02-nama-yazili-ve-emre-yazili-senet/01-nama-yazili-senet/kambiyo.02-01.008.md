@@ -32,6 +32,8 @@ Somut olayda; davacının, davalının dava dışı ... Mühendislik Proje İnş
 
 ## İstanbul BAM 43. HD 2020/257 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/608531300)
+
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu İlk Derece Mahkemesince dava hakkında "davalı ile dava dışı ... firması arasında Devre Mülk Sözleşmesi yapıldığı, dava konusu bonoları iş bu sözleşme kapsamında dava dışı firmaya verildiği, davalının tüketici olduğu, bonoların 6502 Sayılı TKHK’nın md. 4/5. bendindeki tüketicinin yapmış olduğu işlemler nedeniyle alınan kıymetli evrak niteliğinde olduğu bu durumda davalı hamile karşı da ileri sürülebileceği (Yargıtay 19.
 
 …
@@ -43,6 +45,8 @@ Neticede, senetlerin düzenlenmesine dayanak olan temel ilişki tüketici işlem
 KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davacı vekilinin istinaf talebinin HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 15. HD 2018/1659 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/455922100)
 
 Mahkemece 22/08/2016 tarihli ara kararı ile, dava konusu çeklerin bedeli olan 20.000,00 TL'nin %15'i oranında teminat yatırıldığı takdirde çeklerin icra takibine konulmaması ve ödeme yasağı konulması konusunda ihtiyati tedbir konulmasına, gereği için bankaya yazı yazılmasına karar verilmiştir.
 
@@ -59,6 +63,8 @@ Davada çekler nedeniyle borçlu bulunulmadığının tespiti talep edilmiş olu
 İstanbul Anadolu 7. Asliye Ticaret Mahkemesi'nin 24/10/2017 tarih, 2016/934 Esas sayılı ara kararının KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2018/1291 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/458924800)
 
 Davacı vekili dava dilekçesi ile, keşidecisi ... Ticaret A.Ş.olan dava konusu 35 adet çekin cirolanarak müşterilere verilmek üzere keşideci şirketin muhasebe müdürü olan müvekkiline verildiğini, henüz müşterilere verilmeden 09/12/2017 tarihinde işyerinde meydana gelen hırsızlık sonucu bu çeklerin çalındığını, hırsızlık olayı ile ilgili Sefaköy Polis Karakoluna müvekkili tarafından müracaat edilerek ifadesinin alındığını ileri sürerek, öncelikle dava konusu çeklerin ödenmemesi hususunda ödemeden men yasağı kararı verilmesini ve yargılama sonunda söz konusu 35 adet çekin zayi nedeniyle iptaline karar verilmesini talep etmiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2022/9154 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/846420300)
+
 Davalı ...Ş. ve davalı ... Yapı İnşaat Tic.
 
 …
@@ -38,6 +40,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davalının sair temyiz 
 
 ## Yargıtay 3. HD 2022/8989 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/854894400)
+
 Davalılar; ... ve ... İnşaat A.Ş. yönünden sözleşmeye taraf olmadıklarından davanın husumet nedeniyle reddi gerektiğini, davacının kötüniyetli olduğunu, yüklenici şirketten kaynaklanmayan ruhsat gecikmelerinden sorumlu tutulamayacağını ve ayrıca sözleşmede geç teslimin sonuçlarının da düzenlendiğini, davanın haksız olduğunu savunarak davanın reddini istemişlerdir.
 
 Davacı birleşen 2016/1981 Esas sayılı davada; gayrımenkul satış sözleşmesi uyarınca verilen senetlerin tüketici senedi olduğunu, haklarında ihtiyati tedbir kararı da bulunduğunu, 30/07/2016 tarihli ve 45.000 TL bedelli senedin davalı tarafça muvazaalı olarak devralındığını ve takibe konu edildiğini iddia ederek; davalıya borçlu olmadığının tespitini ve lehine kötü niyet tazminatına karar verilmesini talep etmiştir.
@@ -52,6 +56,8 @@ uygun olduğu gerekçesiyle, tarafların istinaf başvurularının esastan reddi
 SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle 6100 sayılı HMK'nın 373 üncü maddesinin birinci fıkrası uyarınca temyiz olunan bölge adliye mahkemesi kararının KALDIRILMASINA …
 
 ## Yargıtay 3. HD 2022/8803 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/864783600)
 
 Davacılar vekili, davacılardan Tülay'ın, davalılardan ... Arazi Geliştirme İnşaat Sanayi Ticaret A.Ş. ile 16.12.2017 tarihli "Düzenleme Şeklinde Gayrimenkul Satış Vaadi Ve inşaat Yapım Sözleşmesi" imzalayıp, bu sözleşme uyarınca davalı şirketin ...
 
@@ -72,6 +78,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davalının tüm temyiz 
 
 ## Yargıtay 12. HD 2021/10713 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/721022200)
+
 Takip dayanağı senet nama yazılı olarak düzenlenmiştir. Buna rağmen lehtar tarafından kaşe basılıp imzalanmak suretiyle yapılan ciro beyaz ciro olup bu devir alacağın temliki niteliği taşımamaktadır. Bu durumda lehtar tarafından yapılan devir alacağın temliki hükmünde sayılacağından borçlunun (keşidecinin) bononun senet lehtarları ile yapılan sözleşmenin teminatı olarak verildiği (bedelsizliği borcun doğmadığı) defiini takip alacaklısı senet hamiline karşı ileri sürülebilir. Ayrıca senedin kambiyo senedi niteliğini etkilemez ise de, lehtar dışındakilere devrini de engeller.
 
 …
@@ -79,6 +87,8 @@ Takip dayanağı senet nama yazılı olarak düzenlenmiştir. Buna rağmen lehta
 SONUÇ : Alacaklının temyiz itirazlarının reddi ile sonucu doğru Bölge Adliye Mahkemesi kararının yukarıda yazılı nedenlerle 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 370. maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2021/6897 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/697523200)
 
 Davacılar vekili asıl dosya dava dilekçesinde; yükleniciden satın aldığı daire karşılığında anahtar tesliminde ödenmesi gereken 10.000,00 TL'lik senet yönünden yüklenicinin yükümlülüklerini yerine getirmediğinden davalıya borçlu olmadığının tespitine karar verilmesini istemiştir.
 
@@ -96,6 +106,8 @@ Bu fıkra hükümlerine aykırı olarak düzenlenen senetler tüketici yönünde
 SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davalının sair temyiz itirazlarının reddine, ikinci bentte açıklanan nedenlerle bölge adliye mahkemesi hükmünün 2-B bendinde yer alan "...davaya konu bu senetlerin iptaline" ifadesi hükümden çıkarılarak yerine " ...senetlerin davacı tüketici yönünden geçersiz olduğunun tespitine" ifadesinin yazılmasına …
 
 ## Yargıtay 6. HD 2021/987 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/700123200)
 
 Dava, Taraflar arasındaki eser sözleşmesine dayalı menfi tespit ve senet iptali davasıdır.
 
@@ -117,6 +129,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalı Polisan vekilinin karar düzelt
 
 ## Yargıtay 3. HD 2020/4773 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/601387900)
+
 Davacı, kızını 08.09.2011 tarihinde davalı şirketin dershanesine kaydettirdiğini, sözleşmenin kendilerinde olmadığını ve dershane ücretinin 3.500,00 TL karşılığında senet olarak düzenlenmiş olduğunu, ilk senedin 350,00 TL olarak ödendiğini, bir aydan daha kısa bir süre kızının dershaneye devam ettiğini, daha sonra dershaneye ve öğretmenlere uyum gösteremediğini ve bazı psikolojik sorunlar yaşaması nedeni ile dershaneye gitmediğini, buna rağmen 07/08/2012 tarihinde aleyhinde İstanbul 4. İcra Müdürlüğünün 2012/16249 sayılı dosyası ile takip başlatıldığını, dershanenin öğrenciye psikolojik destekte bulunmadığını ve hizmet alamadığı halde ücretini ödemek zorunda bırakıldığını ileri sürerek İstanbul 4. İcra Müdürlüğü'nün 2012/16249 sayılı dosyasından dolayı borçlu olmadığının tespiti ile takibinin iptaline karar verilmesini istemiştir.
 
 Davalı, davacının çocuğunu 2011-2012 eğitim dönemi için kayıt yaptırdığını ve borcu için bonolar imzaladığını, sunulan hizmetin ayıplı olmadığını ve ilgili yönetmelik gereğince başlatılan takipte bir usulsüzlük bulunmadığını savunarak davanın reddini dilemiştir.
@@ -131,6 +145,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan kararın davacı yararın
 
 ## Yargıtay 11. HD 2020/4435 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/619028700)
+
 Davacı vekili, davacı aleyhine davalının başlatmış olduğu ilamsız takibe esas çeklerde davacının hiç bir sıfatla yer almadığını, davacının davalıya herhangi bir borcunun bulunmadığını ancak takip dosyasından davacının maaşından şimdiye kadar 4.449,00 TL kesinti yapıldığını ileri sürerek, davacının davalıya takip konusu çekler sebebiyle borçlu olmadığının tespiti ile ödemek zorunda kaldığı 4.449,00 TL'nin davalıdan yasal faizi ile birlikte tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalı, davanın 1 yıllık hak düşürücü süre içinde açılmadığını, kendisinin çeklerde lehtar olarak gözüken Nepaş Plastik Ltd. Şti'ye pazarlaması için hammadde gönderdiğini, davacının da bu şirketten aldığı hammaddeler karşılığında keşidecisi dava dışı Tan İplik Şti. olan önceden hazırlanmış davaya konu çekleri ciro etmeden lehtar Nepaş Plastik şirketine verdiğini, bu şirketin yetkilisinin ise çekleri ciro edip kendisine gönderdiğini, çeklerde davacının imzasının bulunmamasının borçlu olmadığını göstermeyeceğini savunarak davanın reddini istemiştir.
@@ -144,6 +160,8 @@ Dava üç adet nama yazılı protestolu çeke dayalı olarak başlatılan ilams�
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 13. HD 2020/1065 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579235400)
 
 Davalı ... davanın reddini dilemiş, diğer davalı ... Emlak Med.
 
@@ -160,6 +178,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalı ...'nın temyiz itira
 
 ## Yargıtay 13. HD 2020/523 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/599347900)
+
 Davacı, davalı tarafından hakkında başlatılan kambiyo senetlerine özgü haciz yolu icra takibine konu edilen 17/3/2007 tanzim ve 19/4/2007 vade tarihli 2.700,00 TL bedelli bono nedeniyle davalıya borçlu olmadığının tespitini, takibe konu senedin ve takibin iptali ile davalının alacağın %20'sinden az olmamak üzere tazminata mahkûm edilmesini talep etmiştir.
 
 Davalı, davanın reddini dilemiştir.
@@ -174,6 +194,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalının sair t
 
 ## Yargıtay 12. HD 2019/9685 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/513852200)
+
 Alacaklı tarafından borçlu hakkında çeke dayalı olarak başlatılan genel haciz yolu ile ilamsız icra takibinde, alacaklının, borçluların itirazı ile duran takibin devamını sağlamak amacıyla borca yapılan itirazın kaldırılması talebiyle icra mahkemesine başvurduğu, mahkemece, takip alacaklısının yetkili hamil olmadığı, takip dayanağı dayanağı nama yazılı çek ile kambiyo takibi yapılamayacağı, İİK'nun 68. maddesinde belirtilen belgelerden olmadığı, alacağın tahsil edilip edilmeyeceğinin yargılamayı gerektirdiği, belirtilerek istemin reddine karar verildiği görülmüştür.
 
 …
@@ -181,6 +203,8 @@ Alacaklı tarafından borçlu hakkında çeke dayalı olarak başlatılan genel 
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 13. HD 2019/7274 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/514683100)
 
 Davalılar, davanın reddini dilemişlerdir.
 
@@ -195,6 +219,8 @@ Buna göre davaya konu senetler, davalı Bankaya TTK 688 anlamında tahsil için
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalının sair temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 4. HD 2019/5885 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/556504600)
 
 Dava, kambiyo senedine dayalı menfi tespit istemine ilişkindir.
 
@@ -217,6 +243,8 @@ SONUÇ: Hukuk Usulü Muhakemeleri Kanunu'nun 440-442. maddeleri gereğince davac
 
 ## Yargıtay 12. HD 2018/5336 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/428446900)
+
 “Keşideci tarafından konacak bir kayıtla, poliçenin cirosu yasaklanabilir. Senede, ‘ciro olunmayacağı’ veya ‘emre yazılı olmadığı’ (menfi emre kaydı) konarak bu amaca ulaşılabilir. Keşidecinin koyacağı ciro yasağı, senedi nama yazılı hale getirir. Bir ciranta tarafından konan kayıt ise sadece o ciranta bakımından sonuç yaratır; ciranta, ciro ettiği şahıstan sonraki hamillere (senedi ciro ile alan) karşı sorumluluktan kurtulur” (...: Kıymetli Evrak Hukuku, ... 1997 s. 639).
 
 …
@@ -224,6 +252,8 @@ SONUÇ: Hukuk Usulü Muhakemeleri Kanunu'nun 440-442. maddeleri gereğince davac
 SONUÇ : Borçlu .... ve Tic. Paz. Ltd. Şti.'nin temyiz itirazlarının kısmen kabulü ile yukarıda (2) nolu bentte yazılı nedenlerle 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesinin göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 373/1. maddesi uyarınca, ... Bölge Adliye Mahkemesi 23. Hukuk Dairesi'nin 18.11.2016 tarih ve 2016/81 E. - 2016/75 K. sayılı kararının KALDIRILMASINA …
 
 ## Yargıtay 13. HD 2018/4568 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/420620800)
 
 Davacı, müvekkilinin davalı ... Gayrimenkul Endüstri İnş. Oto.
 
@@ -243,6 +273,8 @@ SONUÇ: Yukarıda birinci ve ikinci bentte açıklanan nedenlerle hükmün BOZUL
 
 ## Yargıtay 13. HD 2018/2886 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/412299800)
+
 Davacı, davalı şirketle 01.10.2010 tarihli 10.000,00 TL bedelli devremülk satış sözleşmesi imzaladığını, satı bedelinin 2.500,00 TL’sini ödediğini, bakiye kalan 7.500,00 TL için 500,00 TL bedelli 15 adet senet imzalayarak verildiğini, verilen senetlerden 11 tanesinin diğer davalı ...’a ciro edildiğini ve hakkında takip başlatıldığını, sözleşmede kararlaştırılan sürede tapuda teslim gerçekleştirilmediği gibi davalı şirket yetkililerine de ulaşılmadığını ileri sürerek devremülk sözleşmesinin ve bu sözleşme gereğince verilen senetlerin iptaline, ödenen 2.500,00 TL’nin davalı şirketten tahsiline, ... 4. İcra Müdürlüğü’nün 2011/2812 E.sayılı dosyası ile başlatılan takibin iptali ile borçlu olunmadığının tespitine karar verilmesini istemiştir.
 
 Davalılar, davanın reddini dilemiştir.
@@ -259,6 +291,8 @@ Davaya konu senetlerin lehdar yönünden karşılıksız kaldığı sabit olduğ
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 14. HD 2017/9168 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/392169200)
 
 Davacı vekili, davalı yüklenici şirket ile davalı arsa sahipleri arasında noterde düzenlenen 15.12.2004 tarihli kat karşılığı inşaat sözleşmesi uyarınca 14071 parsel sayılı taşınmaz üzerinde inşa edilecek binadaki 2 ve 4 nolu dubleks dairelerin, müvekkili ile davalı yüklenici şirket arasında noterde düzenlenen 02.02.2006 tarihli satış vaadi sözleşmesi ile müvekkiline satıldığını, sözleşmede satış bedeli 10.000 TL olarak gösterilmiş ise de taraflar arasında ayrıca düzenlenen aynı tarihli adi yazılı satış vaadi sözleşmesinde satış bedelinin toplam 250.000,00 TL olarak kararlaştırılmış olup bunun 238.125,00 TL'sinin ödendiğini, ödenmeyen miktarın ise 11.875,00 TL olduğunu, ayrıca satış vaadi sözleşmesinde cezai şart olarak dairelerin geç teslimi halinde aylık rayiç kira bedeli üzerinden hesaplanacak kira alacağının yüklenici tarafından ödeneceğinin kararlaştırıldığını ileri sürerek dava konusu dairelerin tapu kaydının iptali ile müvekkili adına tescilini ya da tapuya şerh verilmesini, teslim tarihinden dava tarihine kadar geçen 20 aylık kira bedeli olarak 40.000,00 TL kira alacağından satış bedelinden eksik kalan 11.875,00 TL'nin mahsubu ile bakiye alacağın davalı yükleniciden
 tahsilini talep etmiştir.

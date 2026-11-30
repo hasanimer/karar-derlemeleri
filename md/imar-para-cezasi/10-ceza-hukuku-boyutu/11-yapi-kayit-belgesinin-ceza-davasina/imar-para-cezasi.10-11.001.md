@@ -59,6 +59,8 @@ Yapı kayıt belgesinin düzenlenmesi safhasında yalan beyanda bulunulması fii
 
 ## Yargıtay CGK 2022/720 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/864752500)
+
 Dairemiz bozma kararından sonra 3194 sayılı Yasa'nın geçici 16. maddesi (Ek:11/05/2018-7143/16 md.)/5. fıkrasında 'yapı kayıt belgesi verilen yapılarla ilgili bu kanun uyarınca alınmış yıkım kararı ile tahsil edilemeyen idari para cezaları iptal edilir.' hükmüne amir olup, yapı kayıt belgesi alınması halinde Dairemiz uygulamalarınca da sanık hakkında cezaya hükmedilmediği ve yapı kayıt belgesi başvurularının 30/06/2019 tarihine kadar uzatılması karşısında mahkemece bu süre beklenilmeden yani sanığın yasal hakkının kullanmasına müsaade edilmeden mahkumiyet kararına hükmedildiği anlaşılmakla, sanığa tanınan yasal süre beklenildikten sonra sonucuna göre karar verilmesi gerektiği düşüncesiyle sayın Dairenin oy çokluğu ile alınan kararına katılmıyoruz.” düşüncesiyle karşı oy kullanmışlardır.
 
 …
@@ -147,6 +149,8 @@ Yargılama sürecindeki işlemlerin usûl ve Kanuna uygun olarak yapıldığı, 
 
 ## Yargıtay 12. CD 2026/2362 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208408300)
+
 Sanık müdafiinin temyiz isteği; sanığın eyleminin yeni bir "inşai faaliyet" değil, mevcut yapı üzerinde yapılan "basit tamirat ve onarım" mahiyetinde olduğuna, eksik inceleme yapıldığına, taşınmaz için yapı kayıt belgesinin alındığına, bu nedenle suç unsurlarının gerçekleşmediğine, zamanaşımı nedeniyle düşme kararı verilmesi gerektiğine, gerekçe gösterilmeden sanık lehine hükümlerin uygulanmamasının hukuka aykırı olduğuna, verilen cezada lehe hükümler uygulanmadığına, ilişkindir.
 
 …
@@ -167,6 +171,8 @@ Yapılan yargılama sonunda sanık hakkında açılan kamu davasının düşmesi
 
 ## Yargıtay 12. CD 2026/256 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204200100)
+
 Sanık müdafinin temyiz isteği; kararın usule aykırı olduğuna, yapı kayıt belgesi alınması nedeniyle suç vasfının ortadan kalktığına, sanık lehine hükmün bozulması gerektiğine ilişkindir.
 
 …
@@ -174,6 +180,8 @@ Sanık müdafinin temyiz isteği; kararın usule aykırı olduğuna, yapı kayı
 Yargılama sürecindeki işlemlerin usûl ve kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç vasfı ile yaptırımların doğru biçimde belirlendiği anlaşılmakla, katılan vekili ve sanık müdafii tarafından öne sürülen temyiz sebepleri ve dikkate alınan sair hususlar yönünden herhangi bir hukuka aykırılık görülmediğinden katılan vekilinin ve sanık müdafinin tüm temyiz sebeplerinin reddiyle hükmün, Tebliğname’ye uygun olarak, oy birliğiyle ONANMASINA …
 
 ## Yargıtay 4. CD 2025/18138 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191704900)
 
 İlk Derece Mahkemesince şikayetçi ...'ın katılan sıfatının kaldırılmasına karar verilmiş, Bölge Adliye Mahkemesi Ceza Dairesince de katılan sıfatının bulunmadığı gerekçesiyle temyiz talebinin reddine dair ek karar verilmiş ise de 5271 sayılı Kanun'un 260/1. maddesi uyarınca hükmü temyize hakkı bulunduğu belirlenen aynı Kanun'un 237/2. maddesi uyarınca suçtan zarar gören şikayetçi ...'ın davaya katılan, vekilinin de katılan vekili sıfatıyla kabulü ile 24.06.2025 tarihli ek karar kaldırılarak yapılan incelemede;
 
@@ -187,6 +195,8 @@ Gerekçe bölümünde açıklanan nedenlerle Bölge Adliye Mahkemesi Ceza Daires
 
 ## Yargıtay 4. CD 2025/16786 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190962200)
+
 İlk Derece Mahkemesince sanık hakkında imar kirliliğine neden olma suçundan verilen mahkûmiyet hükmüne yönelik olarak Bölge Adliye Mahkemesi Ceza Dairesince istinaf başvurusunun esastan reddine karar verilmiştir.
 
 …
@@ -199,6 +209,8 @@ Gerekçe bölümünde açıklanan nedenlerle Bölge Adliye Mahkemesi Ceza Daires
 
 ## Yargıtay 8. CD 2025/9236 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192610100)
+
 Suçun sabit olduğuna, eksik incelemeyle karar verildiğine, kaçak yapıyla alakalı yapı kayıt belgesi düzenlenmesinin yayla yeri üzerinde hak tesisine imkan sağlamadığına, kararın yerinde olmadığına ilişkindir.
 
 …
@@ -206,6 +218,8 @@ Suçun sabit olduğuna, eksik incelemeyle karar verildiğine, kaçak yapıyla al
 Gerekçe bölümünde açıklanan nedenlerle Sürmene Asliye Ceza Mahkemesinin, 22.10.2024 tarihli ve 2023/683 Esas, 2024/449 Karar sayılı kararına yönelik katılan vekilinin temyiz istemi yerinde görüldüğünden hükmün, 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 321/1. maddesi gereği BOZULMASINA …
 
 ## Yargıtay 12. CD 2025/8287 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189188000)
 
 Bölge Adliye Mahkemesince, sanığın ek savunması alınarak duruşmalı yürütülen yargılama neticesinde,"..Yargılama sonunda; sanığın 3.derece doğal sit alanı olarak tescil ve ilan edilen alanda ve kıyı kenar çizgisinin ilk 100 metresi içinde kalan hisseli taşınmazında, yapı tatil zaptı ve bilirkişi raporunda belirtildiği şekilde sit alanına inşai ve fiziki müdahale niteliğinde olmak üzere her biri yaklaşık 85 m² olmak üzere iki katlı bina nitelikli yapı, 9 m² teras ve 16 m uzunluğunda 2.40 m yüksekliğinde taş duvar inşaatı yapmaya başladığı, yapı tatil zaptı ile imalatların durdurulmasına rağmen aynı suç işleme kararı ile imalatlara devam ederek tamamlamak suretiyle zincirleme olarak 2863 sayılı Kanuna muhalefet etmek suçunu işlediği, sanığın imalata 2017 yılında başladığı ve yapı kayıt belgesi aldığını beyan etmişse de, suça konu imalatların sit alanında yapılmış olması ve imal tarihleri itibariyle yapı kayıt belgesi alınmış olmasının eylemi hukuka uygun hale getirmeyeceği," gerekçeleriyle zincirleme suç hükümleri uygulanmak suretiyle sanığın mahkumiyetine dair hüküm tesis edildiği anlaşılmıştır.
 
@@ -215,6 +229,8 @@ Yargılama sürecindeki işlemlerin usûl ve Kanuna uygun olarak yapıldığı, 
 
 ## Yargıtay 4. CD 2025/7973 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163131600)
+
 5237 sayılı Kanun'un 184/5. maddesinde düzenlenen "kişinin, ruhsatsız ya da ruhsata aykırı olarak yaptığı veya yaptırdığı binayı imar plânına ve ruhsatına uygun hale getirmesi halinde, bir ve ikinci fıkra hükümleri gereğince kamu davası açılmaz, açılmış olan kamu davası düşer, mahkum olunan ceza bütün sonuçlarıyla ortadan kalkar. " şeklindeki düzenleme ve sanığın aşamalarda suça konu binayı 2015-2016 yıllarında yaptığını savunması, 23.05.2016 havale tarihli bilirkişi raporuna göre suça konu yapının 31.12.2017 tarihinden önce yapıldığının anlaşılması, Antalya Valiliği Çevre Şehircilik ve İklim Değişikliği İl Müdürlüğünün 08.02.2023 tarihli yazısına göre yapı kayıt belgesinin aktif olduğunun belirtilmesi karşısında, sanık hakkında 5237 sayılı Kanun'un 184/5. maddesi uyarınca düşme kararı verilmesi gerektiğinin gözetilmemesi, …
 
 …
@@ -222,6 +238,8 @@ Yargılama sürecindeki işlemlerin usûl ve Kanuna uygun olarak yapıldığı, 
 Gerekçe bölümünde açıklanan nedenlerle Yerel Mahkeme kararına yönelik sanık ve katılan vekilinin temyiz istekleri yerinde görüldüğünden hükmün, 1412 sayılı Kanun'un 321. maddesi gereği, Tebliğnameye uygun olarak, oy birliğiyle BOZULMASINA …
 
 ## Yargıtay 4. CD 2025/7708 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1162864800)
 
 Katılan lehine hükmedilen vekalet ücretinde bir isabetsizlik bulunmamış, dosya kapsamına göre Köyceğiz belediye sınırları ile Köyceğiz-Dalyan Özel Çevre Koruma Alanı içerisinde kalan suça konu bina hakkında yapı kayıt belgesi alınamayacağı ile sanığın üzerine atılı suçu işlediğine yönelik Bölge adliye mahkemesi ceza dairesinin takdir ve gerekçesinde hukuka aykırılık görülmemiştir.
 
@@ -232,6 +250,8 @@ Gerekçe bölümünde açıklanan nedenlerle Bölge Adliye Mahkemesi Ceza Daires
 …
 
 ## Yargıtay 4. CD 2025/7458 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159009000)
 
 Sanık hakkında kurulan hükme yönelik yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, yapı kayıt belgesine göre sanık hakkında düşme hükmü kurulmasına dair Mahkemenin takdir ve gerekçesinde hukuka aykırılık görülmemiş, ileri sürülen temyiz sebepleri yerinde bulunmamıştır …
 

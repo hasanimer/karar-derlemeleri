@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2020/9099 E., 2021/13344 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/725318400)
+
 …
 
 … İdare Mahkemesince verilen … tarihli, E:…, K:… sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
@@ -39,6 +41,8 @@ Açıklanan nedenlerle, … İdare Mahkemesince verilen … tarihli, E:…, K:�
 
 ## Danıştay 6. D. 2020/8542 E., 2021/13323 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/731057800)
+
 E:… , K:… sayılı kararın iptale ilişkin kısmının bozulmasına karar verilmesi …
 
 …
@@ -51,6 +55,8 @@ Açıklanan nedenlerle, … İdare Mahkemesince verilen … tarihli, E:… , K:�
 
 ## Danıştay 6. D. 2019/20360 E., 2021/13307 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/732904000)
+
 Çevre Düzeni Planı gibi kentin gelişmesine yön veren 1/100.000 ölçeğindeki bir planın parsel bazında onaylanması veya değiştirilmesinin şehircilik ilkeleri ve planlama esaslarına açıkça aykırı olduğu, 1/25.000 ölçekli Muğla Nazım İmar Planı Revizyonunun 5.16.10. sayılı Doğal ve Ekolojik Yapısı Korunacak Alanlar hükmünde; “ Bu alanlarda, zorunlu olan teknik altyapı hizmetleri uygulamaları dışında, doğal bitki örtüsü, topografya ve silüet etkisini bozacak ya da çevre tahribatına sebep olacak hiçbir uygulama yapılamaz. Bu alanlar yapılaşmaya açılamaz.” denildiği, anılan plan hükmüne rağmen, uyuşmazlık konusu parselin dava konusu değişiklikler ile “tali merkez (2. ve 3.
 
 …
@@ -62,6 +68,8 @@ Bilirkişi raporunda dava konusu taşınmazın doğal sit alanına bitişik oldu
 1\. 2577 sayılı İdari Yargılama Usulü Kanununun "İvedi yargılama usulü" başlıklı 20/A maddesi kapsamında kalan DAVANIN REDDİNE …
 
 ## Danıştay 6. D. 2018/7817 E., 2021/13117 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/730853600)
 
 Isparta ili, Merkez, … Mahallesi, … ada, … parsel sayılı taşınmazın da bulunduğu alanın kent meydanı olarak belirlenmesi yönünde yapılan koruma amaçlı 1/5000 ölçekli nazım imar planı ve 1/1000 ölçekli uygulama imar planı revizyonuna ilişkin parselin maliki olan davacı tarafından, adı geçen parselin imar planında 'park ve meydan alanı' olarak düzenlenmesine ilişkin … tarihli, … sayılı Isparta Belediye Meclisi kararına yapılan itirazın reddine ilişkin … tarihli, … sayılı Isparta Belediye Meclisi kararının iptali istenilmiştir.
 
@@ -83,6 +91,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2019/14783 E., 2021/12907 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/786972900)
+
 İstanbul İli, Sarıyer İlçesi, ... Mahallesi, ... ada, ...parsel sayılı taşınmazda bulunan yapıda ruhsat eki mimari projeye aykırı imalatlar yapıldığından bahisle, söz konusu yapının 2960 sayılı Boğaziçi Kanununun 11. ve 12. maddeleri uyarınca mühürlenmesine ilişkin ... tarih ve ... sayılı yapı tatil tutanağı ve 3194 sayılı İmar Kanununun 42. maddesinin 3. fıkrası uyarınca davacıya 2.000,00 TL para cezası verilmesine ilişkin ... tarih ve ... sayılı Sarıyer Belediye Encümeni kararının iptali istenilmiştir.
 
 …
@@ -101,6 +111,8 @@ Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kısmen kabulü
 
 ## Danıştay 6. D. 2018/4592 E., 2021/12730 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/730294400)
+
 Danıştay Altıncı Dairesince verilen 27/12/2017 tarih ve E:2013/3376, K:2017/11812 sayılı kararın, 2577 sayılı İdari Yargılama Usulü Kanununun 54. maddesi uyarınca düzeltilmesi istenilmektedir.
 
 …
@@ -112,6 +124,8 @@ Her ne kadar dava konusu imar planından sonra yapılan değişiklik ile bahse k
 Açıklanan nedenlerle, davacının temyiz isteminin kısmen kabulü ile ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararının, üzerinde tescillenmiş su değirmeni bulunan dava konusu taşınmazın yaya yolu olarak belirlenen kısmı yönünden davanın reddine ilişkin kısmının BOZULMASINA …
 
 ## Danıştay 6. D. 2019/2584 E., 2021/12689 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/811914900)
 
 5366 sayılı Kanun uyarınca sit alanı olarak tescil ve ilan edilen yerlerde yenileme alanı ilan edilebileceği, davacı şirkete ait davaya konu taşınmazın özel mülkiyete konu olduğu, bu tür alanların yenileme alanı ilan edilmesine hukuken olanak bulunmadığı, yenileme alanı ilan edilen davaya konu taşınmazın acele kamulaştırılması ve taşınmaza el konulması gibi işlemlerden dolayı davacının Anayasa ve Avrupa İnsan Hakları Mahkemesi ile güvence altına alınan mülkiyet hakkının ihlal edileceği ileri sürülmüştür.
 
@@ -125,6 +139,8 @@ düzenlemeler yapılacak olmasındaki gerekçenin çok iyi analiz edilmesinim ge
 Dava konusu "yenileme alanına" ilişkin 24/05/2006 günlü, 2006/10502 sayılı Bakanlar Kurulu kararının davacıya ait İstanbul İli, Zeytinburnu İlçesi, ... Mahallesi, ... pafta, ... ada, ... parsel sayılı taşınmaza yönelik kısmının İPTALİNE …
 
 ## Danıştay 6. D. 2021/3476 E., 2021/12635 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/747348500)
 
 İstanbul Büyükşehir Belediye Meclisinin ...tarihli, ... sayılı kararı ile kabul edilen, 19.05.2013 onay tarihli 1/5000 ölçekli Tarihi Yarımada Koruma Amaçlı Nazım İmar Planının ... ada, ... sayılı parsel, ... (... Medresesi), ... ada, ... sayılı parsel, ... (... Mescidi), ... ada, kadastral boşluk (Eski ... parsel ... ... Mescidi); ... ada, ... sayılı parsel, ... (eski ... parsel ... Mescidi); ... ada, ..., ..., ... sayılı parseller, ... (... Tekkesi); ... ada, ... sayılı parsel, ... (... Cami) yönünden ve bu parsellere ilişkin anılan planın plan notlarınının iptali istemiyle açılmıştır.
 
@@ -146,6 +162,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin, ... İdare Mahkemesi
 
 ## Danıştay 6. D. 2020/11243 E., 2021/11881 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/720182400)
+
 Danıştay Altıncı Dairesince verilen 24/06/2020 tarihli, E:2016/3661, K:2020/6143 sayılı kararın, 2577 sayılı İdari Yargılama Usulü Kanununun 54. maddesi uyarınca düzeltilmesi istenilmektedir.
 
 …
@@ -163,6 +181,8 @@ Aynı Kanun'un 10. maddesinin 3. fıkrasında, "Gerekli görüldüğü takdirde 
 ... İdare Mahkemesince verilen ... tarih ve E: ... , K: ... sayılı karar ve dayandığı gerekçe hukuk ve usule uygun olup, bozulmasını gerektirecek bir sebep bulunmadığından, temyiz isteminin reddi ile anılan kararın yukarıda yer verilen ek gerekçe ile ONANMASINA …
 
 ## Danıştay 6. D. 2021/6516 E., 2021/11699 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/720461200)
 
 Antalya İli, Korkuteli İlçesi, ... Mahallesi (köyü) mevkiinde ... tarafından yapılması planlanan "... ruhsat numaralı II-B Grubu Maden (Mermer) Ocağı" projesi ile ilgili olarak Antalya Valiliği Çevre ve Şehircilik İl Müdürlüğünce verilen ... tarih ve ... sayılı "Çevresel Etki Değerlendirmesi Gerekli Değildir" kararının iptali istenilmiştir.
 
@@ -190,6 +210,8 @@ Davacılardan ... yönünden 2577 sayılı İdari Yargılama Usulü Kanunu'nun 2
 
 ## Danıştay 6. D. 2020/10114 E., 2021/11529 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/787127000)
+
 …
 
 ... İdare Mahkemesinin ... tarihli, E:..., K:... sayılı kararına karşı yapılan istinaf başvurusunun kısmen kabul kısmen reddine dair ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen ... tarih ve E:..., K:... sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
@@ -205,6 +227,8 @@ Uyuşmazlığın çözülebilmesi için öncelikle 1/5000 ölçekli nazım imar 
 İdare Mahkemesince; mahallinde yaptırılan keşif ve bilirkişi incelemesi sonucu düzenlenen rapor ile dosyadaki bilgi belgelerin birlikte değerlendirilmesinden, davacının maliki olduğu taşınmaza yönelik yapılan imar planlarının şehircilik ilkeleri, planlama esasları ve kamu yararı açısından uygun ve uygulanabilir olduğu sonucuna varıldığı gerekçesiyle davanın reddine karar verilmiş …
 
 ## Danıştay 6. D. 2019/20049 E., 2021/10756 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/743351000)
 
 İstanbul İli, Fatih İlçesi, ... (...) Mahallesi, ... ada, ... parsel sayılı taşınmazın kullanım amacını "İstanbul Üniversitesi alanı" olarak öngören 30.12.2011 tarihli 1/5000 ölçekli Fatih Tarihi Yarımada Koruma Amaçlı Nazım İmar Planı ile 04.10.2012 tarihli 1/1000 ölçekli Fatih Tarihi Yarımada Koruma Amaçlı Uygulama İmar Planının, anılan yerin kamulaştırılması amacıyla İstanbul Üniversitesi Yönetim Kurulunca alınan ... tarihli, ... sayılı kamu yararı kararının ve kamulaştırma işleminin iptali istenilmiştir.
 
@@ -229,6 +253,8 @@ Mahkeme kararının usul ve hukuka aykırı olduğu, bozulması gerektiği ileri
 Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile anılan kararının kaldırılarak yukarıda özetlenen gerekçeyle davanın reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2018/4664 E., 2021/10563 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/728319100)
 
 …
 

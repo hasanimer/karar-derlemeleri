@@ -104,6 +104,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2022/669 E., 2025/5791 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189941500)
+
 Samsun ili, Canik ilçesi, ... Mahallesi, ... ada ... parsel sayılı taşınmazı kapsayan alanda 1/5000 ölçekli nazım imar planı ile 1/1000 ölçekli uygulama imar planı değişikliğinin kabulüne ilişkin Samsun Büyükşehir Belediye Meclisinin ... tarih ve ... sayılı kararının iptali istenilmiştir.
 
 …
@@ -124,6 +126,8 @@ belirtildiği üzere uygulama imar planlarının ilçe belediyesince yapılacağ
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:...
 
 ## Danıştay 6. D. 2023/5089 E., 2025/4857 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190584300)
 
 Trabzon ili, Ortahisar ilçesi, ... Mahallesi, ... ada, .. parsel ve ... ada ... parsel sayılı taşınmazı kapsayan alanda Ortahisar Belediye Meclisinin ... tarih ve ... sayılı kararı ile kabul edilen ve Trabzon Büyükşehir Belediye Meclisinin ... tarih ve ... sayılı kararıyla onaylanan 1/1000 ölçekli ilave revizyon uygulama imar planına yapılan itirazın uygun bulunmasına dair Ortahisar Belediye Meclisinin ... tarih ve ... sayılı kararının uygun bulunmayarak reddi yolundaki Trabzon Büyükşehir Belediye Meclisinin ... tarih ve ... sayılı kararının iptali istenilmiştir.
 
@@ -147,6 +151,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize 
 
 ## Danıştay 6. D. 2022/8242 E., 2025/3888 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191453800)
+
 İstanbul ili, Bakırköy ilçesi, ... Mahallesi, ... ada, ..., ... ve ... parsel sayılı taşınmazların bulunduğu alanda İstanbul Büyükşehir Belediye Meclisinin... tarihli, ... sayılı kararıyla onaylanan 1/5000 ölçekli nazım ve 1/1000 ölçekli uygulama imar planı değişikliklerinin iptali istenilmiştir.
 
 …
@@ -167,6 +173,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay İdare Dava Daireleri Kurulu 2025/3184 E., 2025/3125 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203388500)
+
 Ekli liste ile bulundukları yerler ile ada ve parsel sayıları belirtilen taşınmazların Canik ilçesinde inşa edilen Samsun Şehir Hastanesine ulaşımı sağlamak amacıyla Samsun Büyükşehir Belediye Başkanlığı tarafından 2942 sayılı Kamulaştırma Kanunu'nun 27. maddesi uyarınca acele kamulaştırılmasına dair 03/10/2023 tarih ve 32328 sayılı Resmi Gazete'de yayımlanan 02/10/2023 tarih ve 7677 sayılı Cumhurbaşkanı Kararı'nın davacılara ait Samsun ili, Canik ilçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmaz yönünden iptali istenilmiştir.
 
 …
@@ -180,6 +188,8 @@ Davanın reddine ilişkin Danıştay Altıncı Dairesinin temyize konu 19/02/202
 …
 
 ## Danıştay 6. D. 2022/2650 E., 2025/3014 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183342300)
 
 Samsun ili, İlkadım ilçesi, ... Mahallesi, ... ada, ... parsel sayılı davacıya ait taşınmazı kapsayan alanda 3194 sayılı Kanunun 18. maddesi ve 2981/3290 sayılı Kanunun Ek-1 maddesi uyarınca Samsun Büyükşehir Belediye Encümeninin ... tarih ve ... sayılı kararıyla kabul edilerek, ... tarih ve ... sayılı kararı ile onaylanan parselasyon işleminin iptali istenilmiştir.
 
@@ -204,6 +214,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2022/8233 E., 2025/2524 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161326400)
+
 Antalya ili, Muratpaşa ilçesi, ... Mahallesi, ... ada, ... sayılı parsel sayılı taşınmaza yönelik 1/5000 ölçekli nazım imar planı değişikliği ile 1/1000 ölçekli uygulama imar planı değişikliğine ilişkin Antalya Büyükşehir Belediye Meclisinin ... tarihli, ... sayılı ve ... tarihli, ... sayılı kararlarının iptali istenilmiştir.
 
 …
@@ -223,6 +235,8 @@ Yukarıda belirtilen Kanun hükümlerinin değerlendirilmesinden, nazım imar pl
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen ... tarih ve E:...
 
 ## Danıştay İdare Dava Daireleri Kurulu 2025/842 E., 2025/2287 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193722900)
 
 İstanbul ili, Sarıyer ilçesi, ... Mahallesi, ... pafta, ... ada, ... parsel sayılı taşınmaza ilişkin Sarıyer Belediye Meclisinin ... tarih ve ... sayılı kararı ile kabul edilen 1/1000 ölçekli uygulama imar planı değişikliğinin reddedilmesine ilişkin İstanbul Büyükşehir Belediye Meclisinin... tarih ve ... sayılı kararının iptali istenilmiştir.
 

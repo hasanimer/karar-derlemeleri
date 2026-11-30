@@ -85,6 +85,8 @@ HUKUKİ DEĞERLENDİRME: Yukarıda yer verilen kanun hükümlerine göre imar pl
 
 ## Danıştay 6. D. 2023/5789 E., 2025/5785 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189941900)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; dosyadaki bilgi ve belgeler ile bilirkişi raporundaki tespitlerin birlikte değerlendirilmesinden; davaya konu alandaki ilkokulun çevresinde 500 metrelik yürüme mesafesi içerisinde planlı ya da mevcut başka ilkokul alanının bulunmaması nedeniyle söz konusu ilkokul alanının yürüme mesafeleri ve hizmet etki alanı açısından uygun konumlandırıldığı, halihazırdaki durumda dahi kişi başına düşmesi gereken ilkokul alanı miktarı sağlanamamışken davaya konu parselin başka kullanımlara dönüştürülmesinin ilkokul alanı standartlarını daha fazla düşüreceği, Zile İlçesi meri imar planlarında davaya konu edilen ... ada ... parselin eğitim tesisleri alanı (ilkokul alanı) ve yol olarak planlanmış olmasının üst ölçekli plan kararlarıyla çelişmediği, planların kademeli birlikteliği …
@@ -123,6 +125,8 @@ Dava konusu parselasyon işleminin iptali, 1/1000 ölçekli revizyon uygulama im
 
 ## Danıştay 6. D. 2022/3815 E., 2025/5351 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202363800)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; yerinde yaptırılan keşif ve bilirkişi incelemesi sonucu düzenlenen rapor ile dosyadaki bilgi ve belgelerin birlikte değerlendirilmesinden, dava konusu imar planı değişikliklerinin mevzuatta belirlenen analiz ve araştırmalar yapılmadan, değişiklik gerekçesini açıklayan bilimsel veriler ortaya konulmadan ve plan değişikliği açıklama raporu hazırlanmadan hazırlandığı, ağaçlandırılacak alan kullanımının ticarî rekreasyon kullanımına dönüştürülmesi işleminin kamulaştırmasız el atma davaları sonucu davalı idarelerin maddî açıdan zarara uğramasının engellenmesi amacıyla yapıldığı, inşaat alanı kat sayısının önceki değerlerin iki katı olarak belirlenmesiyle emsal/yapı yoğunluğunun artırıldığı, davacıya tek başına müstakil bir imar parseli mi tahsis edileceği yoksa bir veya birden fazla kişiyle mi hisselendirileceği konusunda açıklık olmadığı, tüm bu nedenlerle dava konusu işlemlerin planlama ilke ve esaslarına aykırı olduğu sonucuna varılmıştır.
@@ -136,6 +140,8 @@ Dava konusu parselasyon işleminin iptali, 1/1000 ölçekli revizyon uygulama im
 Dava konusu işlemlerin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun gerekçeli reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:...
 
 ## Danıştay 6. D. 2022/6127 E., 2025/5347 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202467100)
 
 …
 
@@ -154,6 +160,8 @@ KARŞI TARAFIN SAVUNMASI :İmar planı teklifinin belediye meclisince görüşü
 Dava konusu işlemlerin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:...
 
 ## Danıştay 6. D. 2022/3902 E., 2025/5346 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202395100)
 
 …
 
@@ -190,6 +198,8 @@ numaralı yapı kayıt belgesinin iptal edildiği, anılan işlemi tesis etmeye 
 
 ## Danıştay 6. D. 2023/4272 E., 2025/5156 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205703200)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; dava dosyasındaki bilgi ve belgeler ile mahallinde yaptırılan keşif ve bilirkişi incelemesi soncunda düzenlenen bilirkişi raporunun birlikte değerlendirilmesinden;
@@ -211,6 +221,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2022/971 E., 2025/4773 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188908200)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:..., K:...sayılı kararda; davacının 10/06/2019 tarihinde yapmış olduğu plan değişikliği talebinin, öncelikle eksik belgesinin olup olmadığı yönünden incelemesi ve eksik görülen bir takım bilgi ve belgelerin 30 gün içinde tamamlanması için davacıya bu şekilde teklifin iade edilmesinin mevzuat gereği olduğu, Mekansal Planlar Yapım Yönetmeliğinin 31. maddesi hükmüne aykırı olarak tesis edilen işlemde hukuka uyarlık bulunmadığı sonucuna varılmıştır …
@@ -228,6 +240,8 @@ Bu açıklamalar ışığında uyuşmazlığın özelinde değerlendirme yapıld
 Dava konusu işlemlerin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına karşı yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen ... tarih ve E:...
 
 ## Danıştay 6. D. 2025/145 E., 2025/4650 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188946800)
 
 Temyize konu kararın usul ve hukuka aykırı olduğu iddiasıyla bozulması gerektiği ileri sürülmektedir.
 

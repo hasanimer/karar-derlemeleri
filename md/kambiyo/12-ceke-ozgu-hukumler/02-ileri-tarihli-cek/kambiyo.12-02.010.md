@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 16. HD 2020/1017 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/580990800)
+
 İLK DERECE MAHKEMESİNİN KARARI: İlk derece mahkemesince yapılan yargılama sonucunda; "dosya kapsamına alınan ve hüküm kurmaya elverişli bulunan bilirkişi kök ve ek raporunda; davacı tarafın ticari defterlerinde 37.897,20-TL alacaklı olduğu, bahse konu çekin davacı defterlerinde kayıtlı olmadığı ancak davalı defterlerinde takibe konu faturanın, iade faturasının ve çekin kayıtlı olduğunun belirlendiği, davalı tarafın itiraz dilekçesinde davacı tarafa verildiğini beyan ettiği çekin davacı tarafça ciro yoluyla teslim alınarak dava dışı... adına 31/08/2016 tarihinde ödendiği, davalı tarafça icra takibine itiraz tarihi olan 04/09/2015 tarihinde bahse konu çekin davacı tarafa teslim edildiğinin bildirildiği, iş bu çekin davacı tarafından dava dışı şahsa ciro ile verildiği, çek bedelinin dava dışı 3.
 
 …
@@ -31,6 +33,8 @@ Davacı, 31.08.2016 tarihli çekin dava konusu ile ilgili olmadığını iddia e
 HÜKÜM : Gerekçesi ayrıntılı kararda açıklandığı üzere;1-Davacı vekilinin istinaf isteminin KABULÜNE,2-6100 sayılı HMK.'nın 353/1-b-2 maddesi gereğince İstanbul 16. Asliye Ticaret Mahkemesi'nin 11/07/2017 gün ve 2015/1028 Esas, 2017/640 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 44. HD 2020/370 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/612469500)
 
 Dava yazılı yargılama usulüne tabi itirazın iptali davasıdır.
 
@@ -43,6 +47,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Usûl ve yasaya uygun 
 
 ## İstanbul BAM 12. HD 2019/1655 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/556603900)
+
 GEREKÇE: 5941 sayılı kanununun geçici 3. maddesinin 5. fıkrası, yapılan son değişikliklerle “31/12/2020 tarihine kadar,üzerinde yazılı düzenleme tarihinden önce çekin ödenmek için muhatap bankaya ibrazı geçersizdir” halini almıştır. İleri tarihli çeklerin üzerinde yazılı tarih beklenmeden bankaya ibrazında ise muhatap banka çekle ilgili hiçbir işlem yapmayıp çeki hamile iade edecektir. Bu çerçevede, çek karşılığı hesapta bulunsa bile hamile ödeme yapılmayacağı gibi çekin tamamen veya kısmen karşılıksız olması durumunda da muhatap banka tarafından karşılıksızdır şerhi düşülmeyecektir. Bu sebeblerle 13.000-TL bedelli çeke dayalı ihtiyati haciz kararı verilmesi yerinde olmamıştır.Ancak; Bakırköy ... İcra Müdürlüğü'nün ... Esas sayılı dosyası üzerinden verilen derkenarda; dosya borçlusu ... yönünden takibin 20.5.2019 tarihinde kesinleştiği bildirilmiştir. İhtiyati hacze itiraz tarihi 15.5.2019 olup itiraza konu borcun itirazdan sonra kısmen 13.000-TL lik çek bedelinin ... tarafından ödenerek borcun kapatıldığı istinaf dilekçesinden anlaşılmaktadır.Buna göre takibe konu borç ödendiğinden konusu kalmayan itirazın reddine karar verilmek gerekmektedir.
 Alacağın muaccel olduğundan bahisle itirazın reddine karar verilmiş ise de 2.7.2019 tarihli ek karar tarihinde borç ödenmiş bulunduğundan itirazın konusu kalmamıştır.İhtiyati hacze konu diğer çek ise bankaya ibrazında banka tarafından , çek keşidecisi hakkında konkordato mühleti verildiğinden komiser tarafından uygunluk verilmeyen çek nedeniyle bir işlem yapılamadığı şerhi düşülmüştür.Keşideci hakkında konkordato mühleti verilmesi İİK nun 289/1 maddesine göre ihtiyati haciz kararının uygulanmasını engeleyecektir. Yargı uygulamasında icra takip muamelesi kabul edilmeyen ihtiyati haciz kararının verilmesini ise engellemeyecektir.
 Açıklanan nedenlerle 2 adet çeke dayalı ihtiyati haciz kararı verildiği ,birinin keşide tarihinin gelmediği ancak ek karar tarihinde takibin kesinleştiği ve borcun ödendiği itirazın konusu kalmadığı, dayanak çeklerden sadece itiraz eden şirketin sorumlu bulunduğu çekin ibrazında ödenmediği , itiraz eden hakkında konkordato geçici mühlet kararı verilmiş olmasının ihtiyati haciz kararı verilmesine engel teşkil etmediği gözetildiğinde sonucu itibariyle itirazın reddine karar verilmesinde isabetsizlik olmadığından ihtiyati hacze itiraz eden vekilinin istinaf başvurusunun esastan reddine karar verilmiştir.
@@ -50,6 +56,8 @@ Açıklanan nedenlerle 2 adet çeke dayalı ihtiyati haciz kararı verildiği ,b
 HÜKÜM: Yukarıda açıklanan nedenlerle: İhtiyati hacze itiraz edenler vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2019/72 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/465994700)
 
 Davalı vekili cevap dilekçesinde özetle; müvekkili şirketin davacı ile yazılı olarak ne bir cari hesap sözleşmesi ne de başkaca bir sözleşme akdetmediğini, müvekkilinin sadece davacıdan fatura karşılığı mal satın aldığını ve malların bedelini ödediğini, taraflar arasında kur farkı ödeneceğine dair yazılı bir anlaşma veya teamül bulunmadığını, müvekkili şirket adına işlem yapma yetkisinin ...e ait olduğunu ve şirket temsilcisinin böyle bir belge imzalamadığını, huzurdaki davada faturayla gönderilen malların bedelinin ödendiğinin her iki tarafın kabulünde olduğunu, davacının fatura bedellerini tahsil ederken kur farkı alacağını saklı tuttuğunu müvekkiline bildirilmediğini, kur farkı alacağı olduğuna dair ihtirazi kayıt koymadığını, bu nedenle daha sonradan kur farkı talebinde bulunmasının hukuken mümkün olmadığını, davacı tarafından gönderilen kur farkı faturalarının müvekkili şirketçe ihtarnamelerle iade edildiğini belirterek davacının haksız davasının reddi ile tüm mahkeme giderleri ve vekalet ücretinin davacı yana tahmiline karar verilmesini talep etmiştir.
 
@@ -67,6 +75,8 @@ Maddesiyle bu tarih "31/12/2020 tarihine kadar uzatıldığı, bu durumda daval�
 Davalı vekilinin istinaf başvurusunun 6100 sayılı HMK' nun 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2018/1459 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/456650100)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece çeke dayalı olarak talebin kabulüyle tüm borçlular hakkında ihtiyati haciz kararı verilmişken itiraz üzerine verilen 23.5.2018 tarihli ek karar ile ; ihtiyati haciz taleplerinde mutlak ispat gerekmediği,yaklaşık ispat kurallarının uygulanması gerektiği,somut uyuşmazlıkta aleyhine ihtiyati haciz kararı verilen şirket ile imza sahibi ... hakkında yaklaşık ispat mevcut olduğu , şirket yetkilisi olan ... aleyhine de ihtiyati haciz kararı verilmiş ise de mevcut durum ve belgeler itibariyle çekten dolayı sorumlu tutulamayacağı gerekçesiyle ... hakkında ihtiyati haciz kararının kaldırılmasına ,borçlu ... 'ın itirazının reddine karar verilmiştir.
 

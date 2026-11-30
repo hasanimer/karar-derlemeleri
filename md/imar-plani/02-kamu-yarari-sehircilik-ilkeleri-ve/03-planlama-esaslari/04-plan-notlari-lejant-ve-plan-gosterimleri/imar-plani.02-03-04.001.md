@@ -57,6 +57,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2023/2667 E., 2025/5252 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202395200)
+
 Temyize konu kararda; dosyanın ve yerinde yaptırılan keşif ve bilirkişi incelemesi sonucunda düzenlenen rapor ile ek raporun birlikte değerlendirilmesinden, dava konusu nazım imar planı revizyonunda konut kullanımına yer verilmemesine ilişkin olarak, her ne kadar bilirkişi raporunda, inşaat uygulaması öncesinde hazırlanan bir proje ölçeği olan kentsel tasarım projesi ile konut kullanımına yer verilebileceği hususu belirtilmiş ise de, bir alana yönelik arazi parçalarının genel kullanış biçimleri, başlıca bölge tipleri, bölgelerin gelecekteki nüfus yoğunlukları, kentsel yerleşme alanlarının gelişme yön ve büyüklükleri ile ilkeleri, kentsel, sosyal ve teknik altyapı alanları ve ulaşım sistemlerinin nazım imar planları ile; yapılaşma ve uygulamaya ilişkin kararların ise nazım imar planına uygun olarak hazırlanan uygulama imar planları ile belirlenmesi gerektiği, bu kararların, mekansal planlama kademelenmesinde yer almayan ancak imar planlarına girdi sağlayan ve bunlara veri oluşturan bir çalışma niteliğinde olan "kentsel tasarım projeleri" ile öngörülmesinin hukuken mümkün olmadığı, aksi yöndeki yaklaşımın, mekansal bir plan niteliğinde olmayan kentsel tasarım projesinin, imar
 planlarının yerine geçmesi gibi bir sonuç doğurabileceği, ki bu durumun planların kademeli birlikteliği ilkesine aykırılık teşkil edeceğinin açık olduğu, belirtilen nedenlerle imar hukuku çerçevesinde değerlendirildiğinde dava konusu planda konut kullanımının imar planı ile düzenlenmesi gerekirken kentsel tasarım projesi ile düzenlenmesinin öngörüldüğü, davacının taşınmazları için belirlenen stratejik merkez ve stratejik alt merkez plan kararları içerisinde birçok işyeri amaçlı fonksiyon olmasına rağmen bu kullanımların hangisinin hangi oranda yapılacağına yönelik bir belirleme yapılmadığı görüldüğünden, dava konusu nazım imar planı revizyonunun davacının taşınmazlarına ilişkin kısmında hukuka uyarlık bulunmadığı sonucuna varılmıştır.
 
@@ -98,6 +100,8 @@ Davanın yukarıda özetlenen gerekçeyle reddi yolundaki Mahkeme kararına yön
 
 ## Danıştay 6. D. 2019/12045 E., 2025/3758 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191416700)
+
 Çevre, Şehircilik ve İklim Değişikliği Bakanlığı tarafından 10/10/2018 tarihinde onaylanan İzmir-Manisa Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planının aşağıda ayrıntısı yazılı nedenlerle iptali istenilmektedir.
 
 …
@@ -125,6 +129,8 @@ birlikte, üst ölçekli plan olan 1/100.000 ölçekli çevre düzeni planının
 
 ## Danıştay 6. D. 2025/1238 E., 2025/2987 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183091400)
+
 …
 
 ...İdare Mahkemesince verilen ... tarih ve E: ..., K: ... sayılı kararda; dava dosyasında yer alan bilgi ve belgeler ile yerinde yaptırılan keşif ve bilirkişi incelemesi sonucunda düzenlenen bilirkişi raporunun birlikte değerlendirilmesinden; davaya konu toplam 33 adet parselin bir kısmının tamamen, bir kısmının da kısmen orman alanları içinde kaldığı, anılan taşınmazların tamamına yakın bir kısmının ise uygulama imar planı sınırları içinde kaldığı davaya konu edilen Mersin Büyükşehir Belediyesinin ... tarih ve ... sayılı kararı ile tadilen onaylanan Yenişehir III.
@@ -143,6 +149,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2024/5426 E., 2025/2938 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183750800)
+
 Dava konusu işlemin aşağıda belirtilen nedenlerle şehircilik ilkelerine, planlama esaslarına ve kamu yararına aykırı olduğu ileri sürülerek iptali gerektiği ileri sürülmektedir.
 
 …
@@ -160,6 +168,8 @@ Dava konusu 1/100.000 ölçekli Çevre Düzeni Planı değişikliğinin Plan Hü
 
 ## Danıştay 6. D. 2024/4624 E., 2025/2913 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183263700)
+
 …
 
 ...İdare Mahkemesince verilen ... tarih ve E: ..., K: ...sayılı kararda; dosyanın ve yerinde yaptırılan keşif ve bilirkişi incelemesi sonucunda düzenlenen raporun birlikte değerlendirilmesinden, dava konusu imar planlarının üst ölçekli planlara ve planların kademeli birlikteliği ilkesine uygun olduğu, plan bütününde eğitim alanları, resmi kurum alanları ve sosyo-kültürel alanların korunduğu, plan değişikliği için zorunluluk bulunduğu, plan notlarının, alandaki kullanım kararlarının ve yapılaşma koşullarının çevre bölgelerle uyumlu olduğu, parselasyonda, dava konusu parselde terk işlemi gerçekleştirildiğinden terk oranının düzenleme ortaklık payı (DOP) oranını karşılamaması nedeniyle yapılan DOP kesintisinden dolayı müstakil parsel tahsisi mümkün olmadığından hisseli tahsis yapıldığı, dava konusu işlemlerin mevzuata uygun tesis edildiği sonucuna varılmıştır.
@@ -173,6 +183,8 @@ Dava konusu 1/100.000 ölçekli Çevre Düzeni Planı değişikliğinin Plan Hü
 Davanın reddi yolundaki Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun 1/25.000 ve 1/50000 ölçekli nazım imar planları yönünden reddi, 1/1000 ölçekli uygulama imar planı ve parselasyona ilişkin kısmı bakımından ise kabulü, mahkeme kararının bu kısımlar bakımından kaldırılarak işlemlerin iptali yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen 22/02/2024 tarih ve E: ..., K: ... sayılı kararının BOZULMASINA …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2024/2164 E., 2025/2279 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193724400)
 
 …
 
@@ -189,6 +201,8 @@ Uyap sistemi üzerinden; aynı taşınmazda, taşınmazın eski maliki, dava dı
 İdare Mahkemesi kararına yönelik olarak yapılan istinaf başvurusunun yukarıda özetlenen gerekçeyle kabulü, kararın kaldırılması, davanın reddi yolundaki ... Bölge İdare Mahkemesi...İdari Dava Dairesinin... tarih ve E:..., K:... sayılı ısrar kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2021/5241 E., 2025/2259 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161462600)
 
 …
 

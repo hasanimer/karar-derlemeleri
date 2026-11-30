@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2019/15168 E., 2020/13872 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/650268800)
+
 Dava konusu düzenlemeyle "etkileşim geçiş sahası" tanımının kaldırılmış olmasının eksik düzenleme olduğu; iptal edilen 720 sayılı ilke kararında, bu tanıma yer verildiği ve koruma amaçlı imar planları hazırlanırken varsa etkileşim geçiş sahalarının da dikkate alınması gerektiğinin belirtildiği; kentsel sit ilanından itibaren 3 ay içinde geçiş dönemi koruma esasları belirlenmesinin 2863 sayılı Yasa uyarınca zorunlu olduğu, dolayısıyla bu 3 aylık süre içinde herhangi bir uygulamaya izin verilmemesi gerekirken dava konusu düzenlemeyle tadilat ve tamirat gibi uygulmalara izin verilmesinin yasaya uygun olmadığı, bunun uygulamada da suistimallere yol açacağı, bu sebeple dava konusu ilke kararının “Geçiş dönemi koruma esasları ve kullanma şartları belirlenmemiş alanlarda” bölümünün iptalinin gerektiği; ilke kararının “Geçiş dönemi belirlenmiş alanlarda” başlıklı bölümündeki “Bu alanlarda; tevhid, ifraz vb. uygulamalar ile alt yapı uygulamalarının geçiş dönemi koruma esasları ve kullanma şartları doğrultusunda ilgili koruma bölge kurulunca uygun bulunması koşulu ile yapılabileceğine” ifadesinin iptali gerektiği, zira 720 sayılı ilke kararında “her ne suretle olursa olsun imar uygulaması
 yapılamayacağına” şeklindeki ifadelerle bu uygulamaların yasaklanmış olduğu halde dava konusu ilke kararıyla bu uygulamaların önünün açıldığı, bu durumun Yasa, Yönetmelik ve planlı koruma ilkesine aykırı olduğu, öte yandan gerek 2863 sayılı Kanunda gerekse Korunması Gerekli Taşınmaz Kültür Varlıklarının ve Sitlerin Tespit ve Tescili Hakkında Yönetmelikte sit alanlarında ifraz ve tevhit yapılabileceğine ilişkin bir hüküm yer almadığı, Yasa ve Yönetmelikte yer almayan bir hükmün ilke kararı ile getirilemeyeceği, ifraz ve tevhit gibi uygulamaların parsel kullanımlarının değiştirilmesi anlamına geldiği, bu durumun da kentsel sit alanlarında korunması gereken dokunun bozulmasına yol açacağı, ayrıca daha koruma amaçlı imar planı yapılırken parsel düzeninin değiştirilmesinin planı yürürlüğe girmeden işlevsiz bırakacağı; dava konusu ilke kararının "Kentsel Sit Alanlarında Uygulama ve Denetleme” bölümünde yer alan 1.1.b ve 2.1.b maddeleriyle 1. grup dışındaki tescilli yapılarda tadilat ve tamiratlar açısından asıl yetkilinin KUDEB’ler haline getirildiği ancak 2863 sayılı Kanunun 57. maddesinde, 3194 sayılı İmar Kanununun 21. maddesinde yer alan ruhsata tabi olmayan tadilat ve tamiratlar
 açısından KUDEB’lerin esas yetkili kılındığı, bunun dışındaki tüm inşai ve fiziki müdahalelerde KBK’nun izninin gerektiğinin açıkça düzenlendiği, bu nedenle ilke kararının belirtilen kısmının, 2863 sayılı Yasanın 57. maddesine (Dava dilekçesinde sehven 56 yazılmıştır.) aykırı olduğu; ilke kararının 2.3. maddesiyle henüz KAİP yapılmamış kentsel sit alanlarında yeni yapılanma ve esaslı onarıma imkan tanındığı, oysa bu alanların genel dokusunun korunması amacının ön plana çıkarılması ve KAİP yapılmadan yeni yapı ve esaslı onarımlara hiçbir şekilde izin verilmemesi gerektiği, aksi halde plansız bir yapılaşma sonucunda kentsel sitin bir bütün olarak korunması gereken dokusunun yok olabileceği, bu anlamda dava konusu ilke kararında koruma ilkelerinin gözetilmediği, bu nedenle maddenin tümüyle iptalinin gerektiği; ilke kararının "Tescilsiz Yapılarda Esaslı Onarım ve Yeni Yapılanma" başlıklı 3.3. maddesinin (a) bendinin 1. fıkrasında yer alan "söz konusu uygulamalarda, kontur, gabari, fonksiyon vb. değişiklik olması halinde konunun koruma amaçlı imar planı değişikliği teklifi olarak ilgili koruma bölge kuruluna iletilmesine, plan değişikliği onaylanıncaya kadar uygulama yapılmamasına,"
@@ -43,6 +45,8 @@ doğrultusunda hazırlanacak plan değişikliği tekliflerinin değerlendirilmek
 
 ## Danıştay 6. D. 2019/10630 E., 2020/11404 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/637412200)
+
 Davanın reddi yolundaki İdare Mahkemesi kararının Danıştay Ondördüncü Dairesinin 10/02/2016 tarih ve E:2014/5375, K:2016/805 sayılı kararıyla bozulması üzerine, bozma kararına uyularak, mahallinde keşif ve bilirkişi incelemesi yaptırılmış, sonuçta düzenlenen bilirkişi raporunun incelenmesi sonucunda, mer'i 1/1000 ölçekli Koruma Amaçlı Uygulama İmar Planı'nda "TCDD Aksları ve Alanları" lejantında kalan dava konusu taşınmazın, plan notlarına göre sosyal ve kültürel amaçla kullanılması ve sosyal kültürel tesis alanlarında da yeme içme gibi faaliyetlerin bu alanlara hizmet edecek asgari ölçülerde düzenlenebilmesi mümkün ise de, davacı idarenin yaklaşık 940 m2'lik alanın tamamının yeme içme mekanı (çay bahçesi, kafeterya, büfe gibi ticari amaçlar için) olarak düzenlenmesi yönündeki talebinin reddine dair dava konusu işlemin, şehircilik ilkelerine, planlama esaslarına, kamu yararına ve hukuka uygun olduğu sonucuna varılmıştır.
 
 …
@@ -64,6 +68,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin temyize konu … İda
 
 ## Danıştay 1. D. 2006/765 E., 2007/79 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18281000)
+
 Bilindiği üzere, İmar Kanunu'nun 8 inci maddesi (b) bendi; "İmar Planları; Nazım İmar Planı ve Uygulama İmar Planından meydana gelir. Mevcut ise bölge planı ve çevre düzeni plan kararlarına uygunluğu sağlanarak, belediye sınırları içinde kalan yerlerin nazım ve uygulama imar planları ilgili belediyelerce yapılır veya yaptırılır" hükmüne amirdir.
 
 Ayrıca 2863 sayılı Kültür ve Tabiat Varlıklarını Koruma Kanunu'nun "sit alanlarında geçiş dönemi koruma esasları ve kullanma şartları ile koruma amaçlı imar planı" kenar başlığı altında düzenlenen (Değişik madde ve başlığı; 5226-14.07.2004/m.8) 17 inci maddesinin (a) bendi; "bir alanın koruma bölge kurulunca sit olarak ilanı, bu alanda her ölçekteki plan uygulamasını durdurur. Sit alanının etkileşim çevresine ilişkin varsa 1/25.000 ölçekli plan kararları ve notları alanının sit statüsü dikkate alınarak yeniden gözden geçirilerek ilgili idarelerce onaylanır" hükmünü taşımaktadır.
@@ -74,9 +80,13 @@ Ayrıca 2863 sayılı Kültür ve Tabiat Varlıklarını Koruma Kanunu'nun "sit 
 
 ## Danıştay 1. D. 1990/269 E., 1990/278 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17819600)
+
 Adalar Belediye Başkanlığınca hazırlattırılıp, Koruma Kurulunun incelenmesine sunulan ve anılan Kurulca uygun görülen koruma amaçlı nazım imar planının, yasalarla düzenlenmiş zorlayıcı bir süreye tabi olmadan, hizmetin en iyi şekilde ve aksatılmadan yürütülmesi amacı içinde büyük şehir belediye meclisince incelenip karara bağlanarak uygulanmasının sağlanacağı, koruma amaçlı uygulama imar planının ise, büyük şehir belediyesince onaylanan koruma amaçlı nazım imar planına uygun olarak Adalar Belediyesince hazırlanıp, aynı belediye meclisince karara bağlanarak büy7k şehir belediye başkanının onayı ile yürürlüğe gireceği, ancak, bu süre içinde Koruma Kurulunca saptanan geçiş dönemi yapılanma koşulları yürürlüğünü sürdüreceği ve Koruma Kurullarının 2863 sayılı Yasanın 57.maddesinde yazılı görev ve yetkilerine dayanarak gerekli kararları alarak uygulamaya koyacakları mütalaa kılındı.
 
 ## Yargıtay CGK 2018/343 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/434405000)
 
 Sanığa atılı 2863 sayılı Kanunun 65/b maddesinde yer alan sit alanlarında geçiş dönemi koruma esasları ve kullanma şartlarına, koruma amaçlı imar planlarına ve koruma bölge kurullarınca belirlenen koruma alanlarında öngörülen şartlara aykırı izinsiz inşaî ve fizikî müdahale yapma veya yaptırma hükmüne muhalefet suçunun yaptırımı, suç tarihinde yürürlükte bulunan aynı madde uyarınca "iki yıldan beş yıla kadar ağır hapis ve beş milyar liradan onmilyar liraya kadar ağır para cezası" olup, TCK'nun 66/1-e maddesi gereğince bu suçlar, sekiz yıllık asli dava zamanaşımı süresine tabidir.
 
@@ -85,5 +95,7 @@ Sanığa atılı 2863 sayılı Kanunun 65/b maddesinde yer alan sit alanlarında
 Pazar (Rize) 1. Asliye Ceza Mahkemesinin 14.10.2015 tarihli ve 504-526 sayılı direnme kararına konu hükmünün, aleyhe olan bozmaya karşı sanığın beyanı alınmadan yargılamaya devam edilerek hüküm kurulması isabetsizliği ve gerçekleşen dava zamanaşımı nedeniyle BOZULMASINA …
 
 ## Yargıtay CGK 2017/279 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/385039200)
 
 2863 sayılı Kültür ve Tabiat Varlıklarını Koruma Kanununun suç tarihi itibarıyla yürürlükte bulunan 65/b maddesi; “...Sit alanlarında geçiş dönemi koruma esasları ve kullanma şartlarına, koruma amaçlı imar plânlarına ve koruma bölge kurullarınca belirlenen koruma alanlarında öngörülen şartlara aykırı izinsiz inşaî ve fizikî müdahale yapanlar veya yaptıranlar, iki yıldan beş yıla kadar hapis ve beşbin güne kadar adlî para cezasıyla cezalandırılır” şeklinde düzenlenmiştir.

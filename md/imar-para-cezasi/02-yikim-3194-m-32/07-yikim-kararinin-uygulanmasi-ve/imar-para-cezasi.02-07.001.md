@@ -53,6 +53,8 @@ Bu durumda, uyuşmazlığın, 2577 sayılı Kanun'un 34. maddesinin birinci fık
 
 ## Danıştay 6. D. 2023/3701 E., 2025/4697 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188156000)
+
 İstanbul ili, Adalar ilçesi, ... Mahallesi, ... pafta, ... ada, ... sayılı parselde bulunan II. grup korunması gerekli taşınmaz kültür varlığı olarak tescilli taşınmazın yıkılması nedeniyle 3194 İmar Kanununun 42. maddesi uyarınca davacıya yapı müteahhidi sıfatıyla 283.952,77-TL idari para cezası verilmesine ilişkin alınan ... tarih ve ... sayılı Adalar Belediye Encümeni kararının iptali istenilmiştir.
 
 …
@@ -73,13 +75,19 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 13. D. 2025/1879 E., 2025/2705 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206580400)
+
 Bu itibarla, uyuşmazlığın, 2577 sayılı Kanun'un 34. maddesinin birinci fıkrası kapsamında doğrudan imar, kamulaştırma, yıkım, işgal, tahsis, ruhsat ve iskan gibi taşınmaz mallarla ilgili mevzuatın uygulanmasına veya taşınmaza bağlı hak kapsamında bulunan bir işleme yönelik olmadığı, davacı tarafından yapılan başvurunun; kesin tahsis hakkının tesis edilmesi için ilgili Bakanlığa yazı yazılmasından ibaret olduğu, dava konusu işlemin ise davalı idarenin görev ve yetkisinde bulunmadığı gerekçesiyle tesis edildiği, dolayısıyla dava konusu işlemin taşınmaz hukukuna ilişkin herhangi bir kuralla ilgilisinin bulunmadığı anlaşıldığından, uyuşmazlığın çözümünde 2577 sayılı Kanun'un 32. maddesinin birinci fıkrası kapsamındaki genel yetki kuralı uyarınca, işlemi tesis eden idari merci olan Tasarruf Mevduatı Sigorta Fonunun bulunduğu yerdeki İstanbul İdare Mahkemesinin yetkili olduğu sonucuna varılmıştır.
 
 ## Danıştay 6. D. 2024/3410 E., 2024/4642 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1085084500)
+
 Aynı Kanunun 34. maddesinin 1. fıkrasında ise; imar, kamulaştırma, yıkım, işgal, tahsis, ruhsat ve iskan gibi taşınmaz mallarla ilgili mevzuatın uygulanmasında veya bunlara bağlı her türlü haklara veya kamu mallarına ilişkin idari davalarda yetkili mahkemenin taşınmaz malların bulunduğu yer idare mahkemesi olduğu hüküm altına alınmış bulunmaktadır.
 
 ## Danıştay 6. D. 2022/7865 E., 2024/198 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1051152400)
 
 İzmir ili, Buca ilçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmaz üzerinde inşa edilen yapının, yapı ruhsatının iptal edilmesi üzerine ruhsatsız duruma düştüğünden bahisle, yıktırılmasına ilişkin ... tarih ve ... sayılı belediye encümeni kararı nedeniyle uğranıldığı ileri sürülen 300.000,00-TL maddi ve 25.000,00-TL manevi zararın tazmini istenilmiştir.
 
@@ -101,6 +109,8 @@ Ancak uyuşmazlıkta, dava konusu parseldeki yapının yıkımına ilişkin olar
 Davanın yukarıda özetlenen gerekçeyle kısmen kabulü, kısmen reddine ilişkin temyize konu ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararının kabule ilişkin kısmının BOZULMASINA …
 
 ## Danıştay 6. D. 2022/5123 E., 2023/9994 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047528500)
 
 İzmir ili, Narlıdere ilçesi, ... ada, ... parsel sayılı taşınmazın maliki olan davacı tarafından, söz konusu taşınmaz üzerinde yer alan yapılara ilişkin ... İdare Mahkemesi’nin ... tarih ve E:... , K:... sayılı kararı doğrultusunda, 3194 sayılı İmar Kanununun 32. maddesi uyarınca fiili yıkım işlemi yerine getirilmeyerek uygulanmaması sebebiyle 19/08/2019-07/09/2020 tarihleri arasında uğranıldığı ileri sürülen 200.000,00 TL manevi, 10.000,00 TL maddi tazminatın 27/04/2015 tarihinden itibaren işleyecek yasal faiziyle birlikte ödenmesine karar verilmesi istenilmiştir.
 
@@ -132,6 +142,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2019/21980 E., 2023/9778 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047525300)
+
 İzmir ili, Karşıyaka ilçesi, … ada, … parsel sayılı taşınmazda yapılacak inşaata ilişkin olarak yerinde karşılanamayan otopark ihtiyacına karşılık 192.060,00 TL otopark bedeli belirlenmesine ilişkin Karşıyaka Belediye Başkanlığı İmar ve Şehircilik Müdürlüğü'nün … tarih ve … sayılı kararının iptali istenilmiştir.
 
 …
@@ -154,6 +166,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin İdare Mahkemesi kara
 
 ## Danıştay 6. D. 2020/5112 E., 2023/6831 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1011766400)
+
 İstanbul ili, Maltepe ilçesi, … Mahallesi, … pafta, … ada, … sayılı parselde yer alan binada 5 nolu dairenin maliki olan davacının, yapı kullanma izin belgesinin alınmaması, kat mülkiyetine geçilmemesi nedeniyle belediye görevlilerince işlemlerin yapılması talebi üzerine tesis edilen … tarih ve … sayılı işlemin iptali istenilmiştir.
 
 …
@@ -175,6 +189,8 @@ Yukarıda yer verilen Yasa hükmü uyarınca, davalı idare tarafından, yapın�
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin … İdare Mahkemesi'nce verilen … tarih ve E:…, K:… sayılı kararının 2577 sayılı Kanunun 49. maddesi uyarınca BOZULMASINA …
 
 ## Danıştay 6. D. 2021/408 E., 2023/4301 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/991816200)
 
 İstanbul İli, Üsküdar İlçesi, … Mahallesi, … pafta, … ada, … parsel sayılı taşınmazda imara aykırı inşai faaliyette bulunulduğundan bahisle, 2960 sayılı Boğaziçi Kanunu'nun 13 (d) maddesi uyarınca söz konusu aykırılıkların yıktırılarak projesine uygun hale getirilmesine ilişkin … tarih ve …sayılı İstanbul Büyükşehir Belediye Encümeni kararının iptali istenilmiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 21. HD 2026/561 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207957900)
+
 Davalılar usulüne uygun dava dilekçesi tebliğine karşın davaya cevap vermemişler, vekilleri tarafından sunulan 16/07/2020 tarihli dilekçede davanın reddi gerektiği savunulmuştur.
 
 …
@@ -47,6 +49,8 @@ Davacı tarafın istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince E
 
 ## İstanbul BAM 12. HD 2026/478 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205041900)
+
 Mahkemece davacı ...'in davası bakımından tefrik kararı verilerek her iki davacı açısından ayrı ayrı yargılama yapılarak karar verilmiş, kararların istinafı üzerine İstanbul BAM 14. Hukuk Dairesinin 2021/1193 esas 2024/1351 karar sayılı ilamı ve Dairemizin 2022/38 esas 2024/1486 karar sayılı ilamları ile, her iki davanın birlikte görülmesi gerektiğinden bahisle ilk derece mahkemesi kararları kaldırılmış olup, mahkemece kaldırma kararları doğrultusunda davalar birleştirilerek işbu istinaf incelemesi konusu karar verilmiştir.
 
 …
@@ -63,6 +67,8 @@ Bu durumda davalı şirketin keşideci ve ciranta olarak yer aldığı çeklere 
 O hâlde 2004 sayılı Kanun'un 45 inci maddesinin üçüncü fıkrası ve 167 nci maddesinin birinci fıkrası hükümleri ile 2797 sayılı Kanun'un 45 inci maddesi gereğince bağlayıcı olan Yargıtay İçtihadı Birleştirme Büyük Genel Kurulunun 20.01.2023 tarihli ve 2021/2 E. 2023/1 K. sayılı içtihadı birleştirme kararı ile Yargıtay Hukuk Genel Kurulu 2023/12-335 E. 2023/857 K. ve 2023/12-680 E. 2023/858 K. kararları gereğince alacaklı tarafından borçlular aleyhine tahsilde tekerrür olmamak kaydıyla başlatılan kambiyo senetlerine özgü haciz yolu ile icra takibine ve ipoteğin paraya çevrilmesi yolu ile icra takibine konu borcun aynı borç ilişkisinden kaynaklanması karşısında mükerrer olan sonraki tarihli icra takibinin iptali gerekeceğinden, mahkemece bu yönde bir değerlendirme yapılarak sonuca varılması gerektiğinden kararın davacılar yararına bozulması gerekmiştir...." hususunun belirtildiği (aynı doğrultuda Yargıtay 11.Hukuk Dairesi'nin 17.12.2025 tarih 2025/3526 Esas 2025/7612 Karar ve 28.11.2024 tarih 2024/241Esas 2024/8456 Karar sayılı ilamları), …
 
 ## Sakarya BAM 7. HD 2026/318 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199583600)
 
 Davalı vekili cevap dilekçesinde özetle; dava açmadan önce zorunlu arabuluculuk kanun yoluna başvurulmadığını, bu sebeple davanın usulden reddinin gerektiğini, menfi tespit talebi ve ecrimisil talebine ilişkin dava değeri belirtilmediğini, menfi tespit davasının belirsiz alacak davası olarak açılamayacağını, davacı tarafından 125.000,00-TL maddi 125.00,00-TL manevi tazminat talep edilmesine rağmen menfi tespit ve ecrimisil talebi için bir dava değeri belirtilmediğini, bu sebeple bu taleplerinin usulen reddini gerektiğini, Şile İcra Dairesinin 2018/1644 Esas sayılı dosyası bakımından davalı banka ile borçlu şirket arasında Genel Kredi Sözleşmesi imzalandığı ve diğer davacıların bu sözleşmeye kefil olduklarını, GKS kapsamında borçluya krediler kullandırıldığını ve kredili mevduat hesabı açıldığını, davacıların ihtiyaç kredisi sözleşmesi ve kredili mevduat hesabı sözleşmesinden kaynaklı borçlarından dolayı davacılara ihtarname gönderildiğini ve mevcut borçlarının yasal süresi içerisinde ödenmesi aksi halde takibe geçileceğinin belirtildiği, davacıların ihtarnameye rağmen borçlarını ödemediklerini, davacılar tarafından Şile İcra Hukuk Mahkemesinin 2019/76 Esas sayılı dosyası ile takibe
 ve yetkiye itiraz ettiklerini, mahkemece işbu davanın reddine karar verildiğini, İstanbul 25.
@@ -85,6 +91,8 @@ Eldeki davada; Yargıtay İBBGK'nun 2021/2 E., 2023/1 K. ve 20.1.2023 tarihli ka
 
 ## Adana BAM 9. HD 2026/241 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195134100)
+
 Davacı vekili dava dilekçesi ile; davalı banka tarafından, müvekkili aleyhine ... İcra Müdürlüğü'nün ... Esas sayılı dosyasından icra takibi başlatıldığını, takibe konu ... tanzim ... vade tarihli 1.350.000,00.TL bedelli bonoda borçlunun dava dışı ...., müvekkilinin ise avalist olduğunu, bononun dava dışı ....
 
 …
@@ -106,6 +114,8 @@ E sayılı dosyasında takibe konulduğu, aldırılan bilirkişi raporu uyarınc
 
 ## Ankara BAM 21. HD 2026/228 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200484900)
+
 Davacı dava dilekçesinde özetle; Davalı Banka tarafından Gaziantep 3. Noterliği'nin 26/11/2017 tarih ve 25154 yevmiye no'su ile ... Bankası A.Ş. tarafından gönderilen hesap kat ihtarnamesi ile kredi hesaplarının kat edildiğini, usulüne uygun eş muvafakati alınmadığını, bu nedenle kefaletin geçerli olmadığını, Davacı bankanın, aleyhine başlattığı Gaziantep 13.İcra Müdürlüğü'nün 2017/107358 Esas sayılı icra takibinin kefaletin geçerli olmaması nedeni ile iptali gerektiğini ileri sürerek borçlu olmadığının tespitine ve davalı tarafın kötüniyet tazminatına mahkum edilmesine karar verilmesini talep ve dava etmiştir.
 
 …
@@ -126,6 +136,8 @@ Ankara 5. Asliye Ticaret Mahkemesi'nin10/05/2023 tarih ve 2018/369 Esas 2023/327
 
 ## İstanbul BAM 43. HD 2026/197 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193891000)
+
 Anılan hüküm, asıl borçlu ile ilgili olarak düzenlenmiş olup, alacağı rehinle temin edilen bir kimsenin “rehni veren” hakkında doğrudan doğruya genel haciz yolu ile takibe geçmesini önlemekte ve rehinle temin edilmiş bir alacağın borçlusu iflasa tâbi şahıslardan olsa bile, alacaklının yalnız rehnin paraya çevrilmesi yoluyla takip yapabileceğini düzenlemektedir. Buna göre, İİK'nun 45. maddesi asıl borçlu için getirilmiş bir kural olup, müteselsil kefiller hakkında uygulanmaz. Rehin, müteselsil kefilin, kendi kefaletinin teminatı olarak verilmişse, müteselsil kefil asıl borçlu konumuna geleceğinden İİK. 45. maddesi artık müteselsil kefil hakkında da uygulama alanı bulacaktır. 6098 Sayılı TBK 586/2 maddesi "Alacak, teslime bağlı taşınır rehni veya alacak rehni ile güvenceye alınmışsa, rehnin paraya çevrilmesinden önce kefile başvurulamaz." düzenlemesini içermektedir. Trafik siciline tescilli araçlar üzerine konulan rehinler teslime bağlı rehin olmadığı anlaşılmaktadır. Rehin paraya çevrilip alacağı karşılamaması halinde karşılanamayan (açık kalan) alacak kesimi için haciz veya iflas takibi yapabilir. (Baki Kuru İcra iflah Hukuku el kitabı ikinci baskı sayfa 986)Somut olayda;
 İhtiyati haciz talebi bonoya dayalı olarak istenilmiştir. Bono üzerinde itiraz edenin iddia ettiği kredi ve rehin sözleşmelerine teminat olarak verildiğine dair bir kayıt olmadığı gibi, Taşıt Rehin Sözleşmesinde ve dosyada bulunan evraklardan, söz konusu bononun rehin veya kredi veya başkaca bir alacağın teminatı olarak verildiğine ilişkin her hangi bir kaydın bulunmadığı gibi bu durum ile bononun teminat olarak verildiği iddiası ancak menfi tespit davasına konu olabilecek nitelikte olup, kanunda sayılan ihtiyati hacze itiraz nedenleri arasında sayılmadığından teminat senedi iddiasının ihtiyati hacze itiraz aşamasında değerlendirilmesi mümkün değildir. İhtiyati hacze itiraz eden borçlu ... tarafından verilmiş bir rehin bulunmadığı, itiraz edenlerden ...'ın iddia ettiği kredi sözleşmesinin asıl borçlusu olmayıp kefili olduğu, taşıt rehninin asıl borçlu ... Ltd.
 
@@ -138,6 +150,8 @@ Mahkemece ihtiyati haciz kararına itirazın reddine karar verilmesinde bir isab
 İhtiyati hacze itiraz edenler vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Diyarbakır BAM 6. HD 2026/103 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188817000)
 
 Davacı (ihtiyatî haciz talep eden) vekili Diyarbakır Asliye Ticaret Mahkemesinin 2025/204 D. İş sayılı dosyasındaki talebinde; müvekkili banka ile dava dışı ... arasında 07/02/2024 tarihinde imzalanan genel kredi sözleşmeleri kapsamında ilgili şahsa nakdi ve gayri nakdi krediler kullandırıldığını, aleyhine ihtiyatî haciz talep edilenin ise söz konusu kredi sözleşmesini müşterek ve müteselsil kefil sıfatıyla imzaladığını, kullandırılan kredilerin vadesinde ödenmemesi üzerine kredi hesabının 26/12/2024 tarihinde kat edildiğini ve hesap kat tarihi itibariyle 3.135.588,57 TL olan borcun tebliğ tarihinden itibaren 3 gün içerisinde ödenmesi hususunun borçlulara ....
 
@@ -161,6 +175,8 @@ Davacı (ihtiyatî haciz talep eden) vekili Diyarbakır Asliye Ticaret Mahkemesi
 
 ## Adana BAM 9. HD 2025/1411 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157517400)
+
 Dava, ihtiyati hacze itirazın reddi kararının kaldırılması talebine ilişkindir.
 
 …
@@ -175,6 +191,8 @@ Maddeleri gereğince, alacağın rehinle teminat altına alınmış olmasının 
 
 ## İstanbul BAM 17. HD 2025/1221 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179211100)
+
 Mahkeme 08/04/2025 tarihli ara kararında özetle; dain-i mürtehin uygulaması sayesinde alacağın teminat altına alınması için borca konu mal üzerinde alacaklı lehine rehin hakkı tesis edilebileceğini, sigorta yaptıran kişiye vermiş olduğu borç ya da kredi nedeniyle, ödenecek tazminattan birinci derecede alacaklı olan ve bu durumunun poliçede belirtildiği gerçek ya da tüzel kişi olduğu, malikin alacaklı lehine yaptırdığı sigortalarda rehin alacaklısı (dain ve mürtehin) sigorta lehtarı yani sigortalı olarak gösterildiğinden, rizikonun gerçekleşmesi durumunda sigorta tazminatını talep ve dava hakkının öncelikle sigorta lehtarı durumunda olan rehinli alacaklıya ait olduğu, zararlandırıcı olayın teminat altına alan sigorta poliçesinde bankanın dain-i mürtehin olduğu, TTK md. 1453 uyarınca, malı rehin alan kimse sıfatıyla o mal üzerindeki menfaatini kendi adına sigorta ettirebileceği gibi TTK md. 1406 hükmü gereğince, bir başkasının da rehin konusu malı rehin alan hesabına ve onun lehine sigorta ettirmesinin mümkün olduğu, TMK md.
 879 uyarınca, sigorta tazminatının öncelikle rehin hakkı sahibine verilmesi veya açık muvafakatinin alınması gerekli olup rehin alacaklısı bankanın bu yönde bir muvafakatinin bulunmadığı, bu nedenle inceleme konusu poliçe üzerinde alacaklı bankanın rehinli alacaklı olduğu, rizikonun gerçekleşmesi durumunda sigorta tazminatını talep ve dava hakkının öncelikle sigorta lehtarı durumunda olan rehinli alacaklıya ait olduğu gerekçesi ile borçlu vekilinin talebinin reddine karar verilmiştir.
 
@@ -184,6 +202,8 @@ Müdahil Türkiye ... Bankası A.Ş. vekilinin istinaf başvurusunun yukarıda b
 
 ## Sakarya BAM 7. HD 2025/1081 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1156093500)
+
 İlk derece mahkemesince 04/06/2024 tarihli ara karar ile; " ... Mahkememizin 03/04/2024 tarihli ara kararı ile verilen ihtiyati haciz kararına karşı yapılan itirazın reddine, ...
 
 …
@@ -191,6 +211,8 @@ Müdahil Türkiye ... Bankası A.Ş. vekilinin istinaf başvurusunun yukarıda b
 Somut olayda; ihtiyati haciz çeke dayalı olarak talep edilmiştir. Yargıtay'ın yerleşik içtihatlarına göre; 2004 sayılı İİK'nın 45-(3) maddesi ve 167. maddeleri uyarınca alacak çek, bono ve poliçeye dayalı ise rehinle temin edilmiş olsa bile ihtiyati haciz isteminde bulunulabilir. Diğer taraftan itiraz eden tarafından ihtiyati haciz talep edilen evrakın çek vasfında olmadığı, çekin bankaya sunulduktan sonra üzerinde ciro olmadan icraya konulduğu, vb. itirazları ise, 2004 sayılı İİK'nın 265. maddesinde tahdidi olarak sayılan itiraz nedenlerinden olmayıp, açılacak bir menfi tespit vb. davasının konusu olabileceğinden, açıklanan bu nedenlerle; ilk derece mahkemesi kararında usul ve yasaya aykırı bir yön bulunmadığı, ihtiyati hacze itiraz eden/ borçlu vekilinin istinaf sebeplerinin yerinde olmadığı değerlendirilmiştir.
 
 ## İstanbul BAM 12. HD 2025/620 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1138171700)
 
 …
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2021/4279 E., 2024/1587 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1057507600)
+
 Sinop ili, Türkeli ilçesi, … Mahallesi, … Mevkii, … ada … parsel sayılı ve … ada … parsel sayılı imar planında yeşil alan olarak belirlenmiş taşınmazların imar planında özgülendiği amacının değiştirilmesi veya kamulaştırma bedelinin ödenmesi istemiyle yapılan başvurunun zımnen reddine ilişkin işlemin iptali istemiyle açılmıştır.
 
 …
@@ -43,6 +45,8 @@ Düzeltilmesi istenen kararın usul ve yasaya uygun olduğu, ileri sürülen ned
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin …
 
 ## Danıştay 6. D. 2023/3647 E., 2024/1527 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1057605200)
 
 Zonguldak İli, Kdz. Ereğli İlçesi, … mevkii, … ada, … parsel sayılı taşınmazı kapsayan alanda Kdz.
 
@@ -68,6 +72,8 @@ Davanın yukarıda özetlenen gerekçeyle süreaşımı nedeniyle reddine ilişk
 
 ## Danıştay 6. D. 2020/9250 E., 2024/1187 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1052832700)
+
 İstanbul İli, Eyüp İlçesi, … Mahalle, ... pafta, … ada, … parsel sayılı taşınmazın bulunduğu alanda kabul edilen 15/10/2012 onay tarihli 1/1000 ölçekli imar planı değişikliğinin geri alınması istemiyle yapılan başvurunun reddine ilişkin … tarihli ve … sayılı belediye meclisi kararının iptali istemiyle açılmıştır.
 
 …
@@ -87,6 +93,8 @@ Uyuşmazlıkta, 2577 sayılı İdari Yargılama Usulü Kanununun 10. maddesi kap
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin … İdare Mahkemesince verilen … tarih ve E:…
 
 ## Danıştay 6. D. 2020/11325 E., 2023/10212 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047526600)
 
 Mersin İli, Toroslar İlçesi, … Köyü, … ada, … parsel sayılı taşınmazın üzerinde bulunan kısıtlılığın kaldırılması istemiyle 03.04.2014 tarihinde yapılan başvurunun zımnen reddine ilişkin işlemin iptali istemiyle açılmıştır.
 
@@ -109,6 +117,8 @@ Dosyanın incelenmesinden davacının maliki olduğu taşınmazın 1996 tarihli 
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin …
 
 ## Danıştay 6. D. 2023/6086 E., 2023/10031 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047530800)
 
 Antalya İli, Elmalı İlçesi, ... Mahalle, ... ada, ... parsel sayılı taşınmazın 1. derece arkeolojik sit alanı içerisinde kalması nedeniyle mülkiyet hakkının özüne dokunacak şekilde tasarrufunun hukuken kısıtlandığı ileri sürülerek, taşınmaz bedelinin ödenmesi ya da taşınmazın hazine taşınmazları ile trampa edilmesi istemiyle yapılan başvurunun reddine dair Kültür ve Turizm Bakanlığı Kültür Varlıkları ve Müzeler Genel Müdürlüğünün ... tarihli, ... sayılı işleminin iptali ile fazlaya ilişkin haklar saklı kalmak kaydıyla, taşınmaz bedeline karşılık olmak üzere, 1.000.000,00 TL maddi tazminatın kamulaştırmasız el atmanın gerçekleştiği tarihten itibaren işleyecek yasal faizi ile birlikte ödenmesine karar verilmesi istenilmiştir.
 
@@ -136,6 +146,8 @@ Davanın yukarıda özetlenen gerekçeyle görev yönünden reddine ilişkin Mah
 
 ## Danıştay 6. D. 2022/7774 E., 2023/7218 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043765000)
+
 Dava konusu düzenlemelerin, kararın içeriğinde ayrıntısına yer verilen iddialarla iptali gerektiği ileri sürülmüştür.
 
 …
@@ -153,6 +165,8 @@ Dava konusu Yönetmeliğin 54. maddesinin 8. fıkrasının 3, 4, 5, 6. ve 7. cü
 …
 
 ## Danıştay 6. D. 2023/4248 E., 2023/7120 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1021884400)
 
 İzmir ili, Bornova ilçesi sınırları dahilinde Bornova Belediye Meclisinin ... tarihli, ... sayılı kararı ile kabul edilen ve İzmir Büyükşehir Belediye Meclisinin ... tarihli, ... sayılı kararı ile uygun görülen “Bornova Belediyesi sınırları içerisinde bulunan ve 2002 yılında iptal edilen plan notu ve yönetmelik hükümlerine göre ruhsatlı olarak teşekkül etmiş ve kat sayısı yürürlükteki imar planlarında belirlenen kat adedinden bir kat fazla olan mevcut yapıların kat sayısı aynen korunacak olup, kat yüksekliği (döşeme üstünden döşeme üstüne) 2,85 metreyi geçemez. Batar/asma kat yapılamaz.
 
@@ -178,6 +192,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2019/21517 E., 2022/8157 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/856491400)
+
 İstanbul ili, Başakşehir ilçesi, …Mahallesi, … pafta, … sayılı parselin kamulaştırılmasına ilişkin … tarihli, … sayılı Başakşehir Belediye Encümeni kararı ile dayanağı 1/1000 ölçekli uygulama ve 1/5000 ölçekli nazım imar planının iptali istenilmiştir.
 
 …
@@ -202,6 +218,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2021/3720 E., 2022/7905 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/849567400)
+
 Antalya İli, Muratpaşa İlçesi, … Mahallesi, … ada, … parsel sayılı taşınmazın imar planında "ilkokul alanı" olarak ayrıldığı ve bugüne kadar kamulaştırılmayarak mağdur olunduğu, mülkiyet hakkının kısıtlandığı; Kamulaştırma Kanunu'nun geçici 6. maddesine göre yapılan başvurudan da bir sonuç alınamadığı belirtilerek, tasarruf hakkının bu şekilde engellenmesi suretiyle oluştuğu ileri sürülen 1.090.292,78-TL zararın dava tarihinden itibaren işleyecek yasal faiziyle birlikte ödenmesi istenilmiştir.
 
 …
@@ -225,6 +243,8 @@ Antalya İli, Muratpaşa İlçesi, … Mahallesi, … ada, … parsel sayılı t
 Davanın kabulüne ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi … İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının davacılardan ...'a ilişkin kısmının BOZULMASINA …
 
 ## Danıştay 6. D. 2018/4286 E., 2022/7127 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/803124200)
 
 Antalya İli, Muratpaşa İlçesi, ... Mahallesi ... ada ... parsel sayılı taşınmazın uygulama imar planında "PTT Alanı" olarak ayrıldığı ve bugüne kadar kamulaştırılmayarak mülkiyet hakkının kısıtlandığından bahisle uğranıldığı ileri sürülen toplam 208.615,23-TL maddi zararın yasal faiziyle birlikte tazmini istenilmektedir.
 

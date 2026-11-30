@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2022/1433 E., 2023/9495 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043558400)
+
 …
 
 ... İdare Mahkemesince verilen … tarih ve E:…, K:…, sayılı kararda; mahallinde yaptırılan keşif ve bilirkişi incelemesi sonucu düzenlenen bilirkişi raporu ile dosyadaki bilgi ve belgelerin birlikte değerlendirilmesinden, davaya konu parselin her iki yanında kamunun kullanımı için yapılmış yeşil alanlar olmasına karşın parselin kullanımını kısıtlayan ve bir zorunluluk tariflenmeyen doğalgaz boru hattının bu noktadan geçirilmesinde planlama ilkelerine uygunluk bulunmadığı, söz konusu parselden herhangi bir zorunluluk olmaksızın doğalgaz boru hattının geçirilmesine yönelik 1/50.000 ölçekli çevre düzeni planı değişikliklerinde hukuka uyarlık bulunmadığı gerekçesiyle iptaline karar verilmiştir.
@@ -42,6 +44,8 @@ Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile an�
 
 ## Danıştay 6. D. 2021/8282 E., 2023/9213 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1090505800)
+
 Mahkemece keşif ve bilirkişi yapılmadan karar verildiği, dava konusu alana dair daha önce yapılan yargılama aşamasında alınan bilirkişi raporuna dayanılarak karar verilmesinin hukuka aykırı olduğu, çevre yapılarda hem konut hem turistik tesis alanlarında yükseklik değerinin daha büyük olduğu, çok katlı yapıların bulunduğu, çevre yapılar araştırılmadan karar verildiği belirtilerek kararın bozulması gerektiği ileri sürülmektedir.
 
 …
@@ -55,6 +59,8 @@ hukuki isabet bulunmadığı gerekçesiyle kararın bozulması gerektiği düş�
 ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen ... tarih ve E:..., K:... sayılı karar ve dayandığı gerekçe hukuk ve usule uygun olup bozulmasını gerektirecek bir sebep bulunmadığından, anılan kararın ONANMASINA …
 
 ## Danıştay 6. D. 2021/1489 E., 2023/9126 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044694700)
 
 …
 
@@ -78,6 +84,8 @@ Davaya konu işlemin iptali yolundaki İdare Mahkemesi kararına yönelik olarak
 
 ## Danıştay 6. D. 2021/9186 E., 2023/7707 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1022858000)
+
 …
 
 ...
@@ -98,6 +106,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle kısmen iptaline kısmen d
 
 ## Danıştay 6. D. 2021/5464 E., 2023/7497 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1028046600)
+
 Dava konusu alana ilişkin 1/100.000 ölçekli Ankara Çevre Düzeni Planının mahkeme kararıyla iptaline karar verildiği, yürürlükte olmayan planda değişiklik yapılamayacağı, dava konusu alanın kamu hizmeti fonksiyonun devam ettirilmesi gerektiği, konut alanına ihtiyaç bulunmadığı, taşınmazın en yoğun ulaşım aksında yer aldığı, yaşanacak trafik yoğunluğunun gözetilmediği, taşınmazın konumunun konut alanına uygun olmadığı, plan değişikliği ile kaldırılan donatı alanı kadar yer ayrılmadığı, yeterli bilimsel inceleme, gerekli araştırma ve analiz çalışmalarının yapılmadığı, kurum görüşlerinin alınmadığı ileri sürülerek anılan planların iptali istenilmektedir.
 
 …
@@ -116,6 +126,8 @@ Davanın süresinde açılmadığı ve davacının dava açma ehliyetinin bulunm
 
 ## Danıştay 6. D. 2019/21392 E., 2023/7114 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1022194200)
+
 Davacı vekili tarafından dava konusu işlemin iptaline ilişkin İdare Mahkemesi kararının gerekçesinin hukuka uygun olduğu bu nedenle mahkeme kararına karşı yapılan istinaf başvurusunun reddi gerektiğinden idari dava dairesi kararının gerekçesinin değiştirilerek onanmasına karar verilmesi gerektiği ileri sürülmüştür.
 
 …
@@ -132,6 +144,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2021/7444 E., 2023/6778 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1022857200)
+
 …
 
 \- Parselin güney yönündeki büyük bölümünün eğimli bir arazi olup, sadece kuzey kesimde MSB Lojmanları ile TRT Kampüsüne yakın sınırlı bir kesimde düz arazi niteliği gösterdiği, Jeolojik-Jeoteknik Etüt Raporuna göre ise alanın tamamının “önlemli alan” statüsünde olduğu, plan paftasına işlenen yer bilimsel etüt verileri incelendiğinde, dava konusu parsel içinde “uygun alan (UA)” yer almadığı, parselin tamamının ÖA-2.1 ve ÖA-5.2 kodlu “önlemli alanlar”dan oluştuğu, yer bilimsel etüt çalışmaları sonucunda belirlenen “önlemli alanlar”ın yapılaşmaya kapatılması gereken alanlar olmadığı, “uygun alanlar”a kıyasla riskli alanlar olup, gerekli önlemlerin alınması halinde risklerin azaltılabileceği ve yapılaşmaya gidilebileceği kabul edilen alanlar olduğu, öte yandan, sakınım planlaması ilke ve esasları bakımından, yapılaşmada önceliğin “uygun alanlar”a verilmesi ve koşulların gerekli ya da zaruri kıldığı durumlarda ancak önlemli alanların düşünülmesinin gerektiği, dava konusu plan değişikliği kapsamında bu yaklaşıma yeterince uyulmadığı, alanın, üst ölçekli plan olan 1/25.000 ölçekli 2023 Başkent Ankara Nazım İmar Planında zemin koşulları ve eğim durumu da göz önünde bulundurularak
@@ -139,6 +153,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 yeni arazi kullanım durumunun şehircilik ilkeleri ve planlama esasları ile bağdaşmadığı kanaatine varıldığı;
 
 ## Danıştay 6. D. 2023/1645 E., 2023/6715 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009599500)
 
 Dava konu planın aşağıda her bir başlıkta ayrıntılı olarak yer verilen iddialar doğrultusunda şehircilik ilkelerine, planlama esaslarına ve kamu yararına aykırı olduğu ileri sürülmektedir.
 
@@ -158,6 +174,8 @@ Davaya konu planın aşağıda ayrıntılı olarak yer verilen savunmalar kapsam
 
 ## Danıştay 6. D. 2020/8129 E., 2023/6394 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008496300)
+
 Yaşadıkları Pamucak bölgesi sulak alanının ve Küçük Menderes deltasının denize açıldığı alanın turizm alanı olarak gösterilmek suretiyle yapılaşmanın önünün açıldığı ve sulak alan olarak gösterilen alanlarda golf sahası kullanım kararı getirilmesinin kamu yararına aykırılık teşkil ettiği, sit alanlarının ve korunması gereken doğal alanların özelikleri dikkate alınmaksızın Ramsar sözleşmesine aykırı biçimde korunmadığı, tarımsal faaliyetin yok sayılarak tarım arazilerinin de korunmadığı, Küçük Menderesin yukarı kısımlarına denk gelen ve yaban hayatına yataklık eden bataklık ve sazlık bölüm ile elli yılı aşkın süredir Zeytin ve Barutçu köylerinin Selçuk'ta yerleşik halkın tarım yaptığı ve zeytinlik alanların, 1. ve 2. derece doğal sit alanına dahil kuş cennetinin bölgesel/kentsel yeşil alan olarak belirlenmesinin planlamaya aykırı olduğu ileri sürülmektedir.
 
 …
@@ -176,6 +194,8 @@ Dava konusu plan değişikliğinin Selçuk İlçesi Pamucak Bölge Parkı/Büyü
 
 ## Danıştay 6. D. 2020/10044 E., 2023/6371 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1005388400)
+
 Manisa ili, Yunusemre İlçesi, … Mahallesi, …, …, …, …, …, …, …, …; … Mahallesi, …; … Mahallesi, … ve … Mahallesi, … parsel sayılı taşınmazların tarım alanı olarak belirlenmesine ilişkin 10.10.2018 tarihinde onaylanan İzmir-Manisa Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planı değişikliği ile anılan plana davacı tarafından askı süresi içinde yapılan 12.11.2018 tarihli itirazın zımnen reddine dair işlemin iptali istenilmektedir.
 
 …
@@ -189,6 +209,8 @@ artmadığı, davacının itirazına konu Muradiye Mahallesinin nüfusunun yakla
 1369 sayılı parselin mutlak tarım arazisi niteliğinde olmasına karşın, dava konusu plan değişikliği ile parsele ilişkin "tarım arazisi" kararının "kentsel gelişme alanı"na dönüştürülmesinin imar mevzuatına aykırı olduğu; uyuşmazlığa konu diğer parsellerin ise dikili tarım arazisi ve mutlak tarım arazilerinden oluştuğu, parselleri çevreleyen diğer araziler ile bir tarımsal bütünlük oluşturduğu, parsellerin tarım dışı amaçla kullanımının planlanmasının uygun olmadığı, parsellerin bulunduğu alan ve yakın çevresinde kentin bu yöne büyümesini sağlayacak kentsel arazi kullanımı öngörülmediği, bölgede "kentsel gelişme alanı" öngörülmüş olmasının rasyonel bir dayanağının bulunmadığı, bu büyüklükteki "kentsel gelişme alanı"nın yapılaşması durumunda Manisa merkez kent lekesi ve bu alan arasındaki verimli tarım toprakları üzerinde büyük bir yapılaşma baskısı oluşacağı, bu çerçevede bölgede kentsel yerleşim lekesinin mevcut imar planı kararları ile sınırlandırılması amacı ile yapılan plan değişikliğinin şehircilik ilkelerine, planlama esaslarına, plan bütünlüğüne, imar mevzuatına uygun olduğu belirtilmiştir.
 
 ## Danıştay 6. D. 2019/17448 E., 2023/6157 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1005387100)
 
 …
 

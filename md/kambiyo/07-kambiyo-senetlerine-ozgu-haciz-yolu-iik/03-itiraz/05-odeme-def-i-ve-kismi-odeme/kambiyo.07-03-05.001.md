@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2025/255 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152417800)
+
 Davacı vekili dava dilekçesinde; davalı şirketin Lozan Şubesine atandıktan sonra şubenin acenteye çevrildiğini, iş sözleşmesinin davalı işverence haksız olarak feshedildiğini, müvekkilinin baştan beri davalının işçisi olup davalı işveren ile imzalanan acente sözleşmesinin geçersiz olduğunu ileri sürerek müvekkilinden alınan 25.000,00 USD bedelli teminat senedinden dolayı borçlu olunmadığının tespitine, senedin iptaline ve müvekkiline iadesi ile bir kısım işçilik alacaklarının davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -73,6 +75,8 @@ Nitekim Yargıtay Hukuk Genel Kurulunun 20.10.2010 tarihli ve 2010/10 - 480 E., 
 
 ## Yargıtay 11. HD 2025/2084 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1137905600)
+
 Davacı vekili asıl ve birleşen dava dilekçelerinde; asıl davada, taraflar arasındaki anlaşma gereğince müvekkili tarafından davalı şirkete farklı tutarlarda 16 adet avans çekinin verildiğini, buna rağmen davalının malzeme teslim borcunu yerine getirmediği gibi çekleri de iade etmediğini ileri sürerek dava konusu çeklerden dolayı davalı şirkete borçlu olunmadığının tespiti ile ödenen bir kısım çek bedellerinin davalıdan istirdatına karar verilmesini dava etmiş; birleşen İstanbul 8. Asliye Ticaret Mahkemesinin 2017/379 E. sayılı dosyasında, asıl davaya konu çeklerden 31.01.2017 tarihli 50.000,00 TL bedelli olan çekten dolayı; birleşen İstanbul 8. Asliye Ticaret Mahkemesinin 2017/778 E. sayılı dosyasında ise asıl davaya konu edilen çeklerden 31.08.2017 tarihli 60.000,00 TL bedelli çekten ötürü davacının borçlu olmadığının tespitini talep etmiştir.
 
 …
@@ -85,6 +89,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; �
 VI.SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı vekilinin birleşen davalara yönelik temyiz isteminin miktar itibari ile ayrı ayrı REDDİNE, (2) numaralı bentte açıklanan sebeplerle davacı vekilinin asıl davaya karşı temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince asıl davada verilen kararın HMK'nın 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 1. HD 2025/478 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1121579800)
 
 Davacı; dava dışı oğlu ...’nın ...’ya borcu bulunduğunu, bu kişinin oğlundan teminat istediğini, bu nedenle 842 ada 7 parsel sayılı taşınmazdaki 504/6720 payını, ...’in talebi üzerine davalı ...’ye teminat olarak devrettiğini, oğlunun borcunu ödediğini, buna rağmen davalı ...’in taşınmazdaki temlik aldığı payı iade etmediği gibi muvazaalı olarak kızı olan diğer davalı ...’a devrettiğini ileri sürerek tapu kaydının iptali ile adına tescilini istemiştir.
 
@@ -104,6 +110,8 @@ Davacı vekilinin temyiz itirazının reddi ile temyiz olunan Bölge Adliye Mahk
 
 ## Yargıtay 10. HD 2025/47 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1140651100)
+
 Davacı vekili dava dilekçesinde; davacının 15.01.2016 tarihinde meydana gelen iş kazası nedeniyle sürekli iş göremezliğe uğradığını iddia ederek 1.000 TL maddi tazminatın davalıdan tahsiline karar verilmesini talep etmiş, yargılama sırasında talebini 190.723,25 TL olarak arttırmıştır.
 
 …
@@ -119,6 +127,8 @@ Davalı vekili cevap dilekçesinde; davacının geçirdiği iş kazası nedeniyl
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2024/9059 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1106077900)
 
 Davacı vekili dava dilekçesinde; müvekkili şirkete ait işyerlerine İstanbul 23. İcra Müdürlüğü'nün 2021/6192 E sayılı dosyası üzerinden hacze gelindiğini ancak, takip dosyasındaki borçlu şirketin ... Teknik Dış Tic.
 
@@ -141,6 +151,8 @@ Bölge Adliye Mahkemesince, davacının asıl dosyada borçlu sıfatının bulun
 VI.SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince verilen kararın 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/7730 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1093372100)
 
 Davacı vekili dava dilekçesinde; davacı aleyhine icra takibi başlatıldığını, davacının davalıya herhangi bir borcu olmamasına karşın icra tehdidi altında takip borcunu ödediğini, davacının 2011-2014 yılları arasında icra takibine konu olan borcunu bankalar aracılığıyla ödediğini, davacının iyi niyetli olarak ve karşı tarafın dürüstlüğüne güvenerek ödeme dekontlarının açıklama kısımlarını boş bıraktığını, fakat her ödeme yaptığında karşı tarafı bu durumdan haberdar ettiğini, buna rağmen davalıların davacıya imzalattığı ve davacının haricen ödediği kambiyo senedini davacının ödemediğini gerekçe göstererek icra takibine konu ettiklerini ve davacıya icra tehdidi altında tekrar ödettirdiklerini, söz konusu olayda mükerrer tahsilat gerçekleştiğini ileri sürerek fazlaya ilişkin hakların saklı kalması kaydıyla davacıdan haksız ve hukuksuz olarak tahsil edilen 30.000,00 TL'nin mükerrer tahsilatın gerçekleştiği tarihten itibaren faizi ile davacıya ödenmesine karar verilmesini talep etmiş, 15.09.2020 tarihli dilekçe ile toplam 390.546,53 TL'nin en yüksek faizi ile ödenmesine karar verilmesini talep etmiştir.
 
@@ -165,6 +177,8 @@ VI. SONUÇ: Yukarda açıklanan nedenlerle, davacının temyiz isteminin reddi i
 
 ## Yargıtay 10. HD 2024/7059 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1068503500)
+
 Davacılar vekili asıl dosyanın 24.01.2011 tarihli dava dilekçesinde özetle; 28.10.2010 tarihinde ... plakalı yolcu otobüsünün Bursa Balıkesir istikametinde seyir halinde iken önündeki kamyona arkadan çarparak kaza yaptığını ve otobüs servis görevlisi olarak çalışan ve müvekkillerinin oğlu olan ...'in öldüğünü, müvekkillerinin çalışmakta olan oğullarını kaybetmekle onun desteğinden yoksun kaldıklarını ve henüz 19 yaşındaki evlatlarını kaybettiklerini beyanla fazlaya ilişkin hakları saklı kalmak üzere anne ve babası lehlerine 10.000 TL’şer maddi tazminatın kaza tarihinden itibaren işleyecek avans faiziyle tüm davalılardan, 40.000 TL’şer manevi tazminatın kaza tarihinden itibaren işleyecek avans faiziyle davalılardan ... ve ... ... Turizm Seyahat ve Otobüs İşletmeleri Tic Ltd Şti'den müştereken ve müteselsilen tahsilini talep etmiştir.
 
 …
@@ -181,6 +195,8 @@ Asıl ve birleşen dosyada davacılar vekilinin, asıl dosyada davalı ... ... T
 
 ## Yargıtay 11. HD 2024/5839 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1064738700)
+
 Davalı vekili cevap dilekçesinde; müvekkilinin yerleşim yerinin Antalya ili olması nedeniyle yetkili icra dairesinin Antalya icra daireleri olduğunu, davanın yetkisiz icrada takip yapılması nedeniyle usulden reddine karar verilmesini, davacının takip ve dava konusu ettiği sebepsiz zenginleşmeye dayalı alacağının davayı kabul anlamına gelmemek kaydıyla zaman aşımına uğradığından davanın zaman aşımı nedeniyle reddine karar verilmesini, bu da kabul edilmediği takdirde davacı şirketin Konya 1.
 
 …
@@ -194,6 +210,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 11. HD 2024/5246 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1060087700)
+
 Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile tarafların anlaşması sonucu bononun lehtar hanesi açık bırakılarak bir başkasına tevdii mümkün olduğu, bonoyu alan kişi lehtar hanesine kendi adını yazabileceği gibi isterse bonoyu yine lehtar hanesi açık olarak başka bir kişiye vererek açık kısmın o kişi tarafından doldurulmasına imkan sağlayabileceği (Yargıtay 19.
 Hukuk Dairesi'nin 2015/7844 E., 2016/6913 K. sayılı kararı), somut olayda, senedin lehtar olan birleşen dosya davalısı ...'nin babası ...'ye verildiği, ancak ... tarafından doldurulmuş olmasının hukuken kabul edilemeyeceği iddia edilmiş ve mahkemece bu hususu ''ciro zincirinde kopukluk'' olarak değerlendirilmiş ise de, senedi alan ...'nin senedi yine lehtar hanesi açık olarak oğluna vermek suretiyle senetten doğan haklarını devrettiğinin kabul edilmesi gerektiği, dolayısıyla ciro zincirinin koptuğuna yönelik mahkeme değerlendirmesinin hatalı olduğu, kaldı ki somut senet incelendiğinde, ciro silsilesinde şeklen bir kopukluk bulunmadığı, senedin tanzim tarihi ile vade tarihi arasında belli bir süre olacağına, başka bir anlatımla süre kısıtlaması bulunduğuna dair hukuksal bir düzenleme mevcut olmadığından yerel mahkemenin bu yöne ilişkin gerekçeleri de isabetsiz olduğu, dava konusu senedin imzalı boş bir şekilde birleşen dosya davalısı ve senedin lehtarı olan ...'nin babası ...'ye verildiği uyuşmazlık konusu olmadığı, ancak davacının ödeme def'inde bulunduğu, imzası açıkça inkar edilmeyen davaya konu senet yönünden, senedin anlaşmaya aykırı olarak doldurulduğu ve ödeme iddiasının,
 taraflar arasındaki borç ilişkisi senede bağlandığından ancak senetle ispatlanması gerektiği, dosyaya yansıyan mevcut delillere göre, davacı yan senedin anlaşmaya aykırı doldurulduğunu yazılı delillerle ispatlayamadığı gibi, ödeme iddiasını da ispatlayamadığı,davacının, senedin düzenlenmesine kaynaklık eden temel ilişkiye ilişkin olarak ileri sürdüğü hususların ve ödeme iddiasının şahsi defi niteliğinde olması nedeniyle, bu iddiaların asıl dosya davalısı şirkete karşı ileri sürülemeyeceği, davalı şirketin senedi iktisabında ağır kusurlu veya kötü niyetli olduğunun mevcut delil durumuna göre ispatlanamadığı, dolayısıyla iyi niyetli son hamil konumunda olduğu gerekçeleriyle asıl ve birleşen davanın reddine karar verilmesi gerekirken, yanılgılı değerlendirme ile kabulüne karar verilmesinin hatalı olduğundan davalılar vekilinin istinaf başvurunun/başvurularının kabulü ile İlk Derece Mahkemesi hükmünün kaldırılmasına, yeniden esas hakkında hüküm kurulmasına, asıl ve birleşen davanın ayrı ayrı reddine karar verilmiştir.
@@ -203,6 +221,8 @@ taraflar arasındaki borç ilişkisi senede bağlandığından ancak senetle isp
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/2758 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1028853300)
 
 Davacı vekili dava dilekçesinde; davalı şirket ile aralarında 01.11.2000 tarihli bayilik sözleşmesinin imzalandığını, bu sözleşme uyarınca davalı şirketin ürettiği ürünleri Ankara ve çevresinde pazarladığını, sözleşme şartlarına göre davalı şirkete 20.000,00 YTL'lik teminat bonosu imzalayıp verdiğini, sözleşmenin bütün şartlarını en küçük ayrıntısına kadar yerine getirdiğini, alınan ürünlerin bedelinin iki aylık çeklerle ödeneceğinin kararlaştırılmasına rağmen mali sıkıntıya düşen davalı şirket yetkililerinin talebi üzerine destek olmak bakımından satın almadığı ürünlerin parasını önceden ödediğini, alınan mal toplamının 108.158.878,800 TL olduğu halde davalıya 165.693.528,188 TL ödeme yaptığını, böylece toplam 57.534.649.388 TL fazla ödemede bulunduğunu, ortada sebepsiz zenginleşme durumu hasıl olduğunu, güvence olarak verilen 20.000,00 YTL'lik 31.10.2000 tarihli bononun vade tarihinin sonradan tanzim edilerek Bursa 5.
 
@@ -223,6 +243,8 @@ Dairemizin 05.12.2011 tarih, 2011/12601 E. ve 2011/15222 K. sayılı kararıyla 
 Davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2024/2044 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1051160500)
 
 Mahkemece anılan şekilde, davalı şirketin çeklerin ileri tarihli düzenlendiği iddiasının ispatlanamadığı gerekçesiyle menfi tespit talebinin kabulüne karar verilmişse de, ...'nün 12.03.2015 tarihli vekâletnameyle davacı şirket adına vekil tayin edildiği ve 14.10.2015 tarihinde azledildiği, davaya konu çeklerin keşide tarihleri her ne kadar 05.03.2016, 12.03.2016 ve 26.03.2016 ise de çekler hakkında menfi tespit istemli açılan birleşen davaların dava tarihlerinin 12.01.2016 oluşu ve ayrıca ...'nün davacının şikayeti üzerine alınan kolluk ifadesinin tarihinin de 13.11.2015 olduğu gözetildiğinde davaya konu çeklerin ileri tarihli olarak keşide edildiği ortadadır.
 

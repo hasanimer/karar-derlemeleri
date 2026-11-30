@@ -121,6 +121,8 @@ Dava konusu plan kararlarından Seferihisar İlçesi, Doğanbey Termal Turizm Me
 
 ## Danıştay 6. D. 2024/2998 E., 2025/5157 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194831600)
+
 Danıştay Altıncı Dairesinin 14/07/2020 tarihli, E:2015/6957, K:2020/7149 sayılı, Mahkeme kararının dava konusu işlemin iptaline ilişkin kısmının onanması, Tuzla Belediye Başkanlığı'nın hasım olarak gösterilmesine ilişkin kısmının ise bozulması yolundaki Danıştay kararına uyularak verilen temyize konu kararda, dosyada yer alan bilgi ve belgeler ile bozma kararından önce mahallinde yaptırılan keşif ve bilirkişi incelemesi sonucunda düzenlenen bilirkişi raporunun birlikte değerlendirilmesinden, davacının mevcut iskanlı binasının bulunduğu taşınmaz üzerinden yol geçirilmesine ilişkin dava konusu 1/100 ölçekli uygulama imar planına yapılan itirazın ilçe belediyesince kabul edilmesine rağmen büyükşehir belediyesi tarafından reddedildiği, ilçe belediyesince yapılan söz konusu plan tadilatının uygulanabilir olduğu, ulaşım sistemi ve kademelenmesinde herhangi bir değişikliğe yol açmayacak önerinin şehircilik ilke ve esaslarına uygun olduğu, plan tadilatının büyükşehir belediyesince reddedilmesinde teknik bir zorunluluk bulunmadığı sonucuna varılmıştır.
 
 …
@@ -136,6 +138,8 @@ Bu itibarla, dayandığı gerekçe hukuk ve usule uygun olup bozulmasını gerek
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptali yolundaki ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı temyize konu kararının esasa ilişkin kısmı yönünden temyiz isteminin incelenmeksizin reddine; kararın "Bu durumda... ... Mahallesi 2.Revizyon Uygulama İmar Planı'nın anılan taşınmaza yönelik kısmında şehircilik ilkelerine, planlama esaslarına ve hukuka aykırılık bulunmadığı sonucuna varılmaktadır." ve "aşağıda ayrıntısı gösterilen...-TL yargılama giderinin ve Avukatlık Asgari Ücret Tarifesi uyarınca belirlenen ...-TL vekalet ücretinin davalı İdareden alınarak davacıya verilmesine..." şeklindeki kısımlarının ise "Bu durumda... ... Mahallesi 2.Revizyon Uygulama İmar Planı'nın anılan taşınmaza yönelik kısmında şehircilik ilkelerine, planlama esaslarına ve hukuka uygunluk bulunmadığı sonucuna varılmaktadır." ve "aşağıda ayrıntısı gösterilen ...- TL yargılama giderinin davalı İdareden alınarak davacıya verilmesine; davacı lehine daha önce vekalet ücretine hükmedildiğinden yeniden hükmedilmesine gerek olmadığına..." şeklinde düzeltilerek ONANMASINA …
 
 ## Danıştay 6. D. 2022/1175 E., 2025/3767 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188033200)
 
 …
 
@@ -155,6 +159,8 @@ Uyuşmazlığın incelenmesinden; dava konusu taşınmazın yapılaşma yoğunlu
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi... İdari Dava Dairesinin... tarih ve E:...
 
 ## Danıştay 6. D. 2019/12045 E., 2025/3758 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191416700)
 
 Çevre, Şehircilik ve İklim Değişikliği Bakanlığı tarafından 10/10/2018 tarihinde onaylanan İzmir-Manisa Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planının aşağıda ayrıntısı yazılı nedenlerle iptali istenilmektedir.
 
@@ -185,6 +191,8 @@ Zonguldak ili, Çaycuma ilçesi, ... Mahallesi, ... ada, ... parsel sayılı ta�
 
 ## Danıştay 6. D. 2025/1090 E., 2025/2976 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183270500)
+
 …
 
 ...
@@ -205,6 +213,8 @@ gerçekleştirilmesine elverişliliği, planlama alanına atanan ilave nüfusun 
 Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile anılan kararının kaldırılarak yukarıda özetlenen gerekçeyle davanın reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ...İdari Dava Dairesinin ... tarih ve E: ..., K: ... sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2024/7247 E., 2025/2940 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183631600)
 
 Dava konusu işlemin aşağıda belirtilen nedenlerle şehircilik ilkelerine, planlama esaslarına ve kamu yararına aykırı olduğu ileri sürülerek iptali gerektiği ileri sürülmektedir.
 

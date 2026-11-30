@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2020/2842 E., 2022/5729 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/787436900)
+
 Burdur ili, Bucak ilçesi, … Devlet Hastanesi inşaatı için davalı idarece düzenlenen … tarihli, … sayılı yapı ruhsatı ile bu ruhsatın dayanağı olan 1/1000 ölçekli uygulama imar planı değişikliği ve 1/5000 ölçekli nazım imar planı değişikliğinin onaylanmasına ilişkin 01.06.2010 tarihli, 87 sayılı Bucak Belediye Meclisi kararının iptali istenilmiştir.
 
 …
@@ -45,6 +47,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize 
 
 ## Danıştay 6. D. 2019/19874 E., 2022/3500 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/801439100)
+
 Ankara İli, Mamak İlçesi, ... Mahallesi, ... parsel sayılı taşınmaza yönelik Mamak Belediye Meclisinin ... tarih ve ... sayılı kararı ile kabul edilen 1/1000 ölçekli uygulama imar planı değişikliğinin, nazım imar planı değişikliği ile birlikte onaylanmasına ilişkin Ankara Büyükşehir Belediye Meclisinin ... tarih ve ... sayılı kararının iptali istenilmiştir.
 
 …
@@ -61,6 +65,8 @@ Ankara İli, Mamak İlçesi, ... Mahallesi, ... parsel sayılı taşınmaza yön
 Dava konusu işlemin iptali yolundaki Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun ek gerekçeyle reddine dair temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:... , K:... sayılı kararının yukarıda yer verilen gerekçe ile ONANMASINA …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2022/1123 E., 2022/1783 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/815482500)
 
 Özelleştirme Yüksek Kurulunun … tarih ve … sayılı kararıyla onaylanan İstanbul ili, Kartal ilçesi, … Mahallesi, … ada, … parsel sayılı taşınmaza ilişkin 1/5000 ölçekli nazım imar planı ve 1/1000 ölçekli uygulama imar planının iptali istenilmiştir.
 
@@ -82,6 +88,8 @@ DAVA KONUSU İŞLEMLERİN İPTALİNE …
 
 ## Danıştay 6. D. 2020/8132 E., 2022/1740 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/787053400)
+
 Davacı tarafından aşağıda yer alan iddialarla Mekansal Planlar Yapım Yönetmeliği'nin dava konusu edilen maddelerinin iptaline karar verilmesi istenilmiştir.
 
 …
@@ -100,6 +108,8 @@ Mekansal Planlar Yapım Yönetmeliği'nin 15. maddesinin 2. ve 3. fıkraları il
 
 ## Danıştay 6. D. 2018/5196 E., 2021/14611 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/745191500)
+
 Danıştay Altıncı Dairesince verilen 30/10/2017 tarihli, E:2016/1655, K:2017/8411 sayılı kararın, 2577 sayılı İdari Yargılama Usulü Kanununun 54. maddesi uyarınca düzeltilmesi istenilmektedir.
 
 …
@@ -116,6 +126,8 @@ Buradan hareketle yürürlükte bulunan Mekansal Planlar Yapım Yönetmeliğine 
 Açıklanan nedenlerle, .... İdare Mahkemesince verilen ...tarihli, E:...K:...sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2019/1879 E., 2021/12960 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/723893400)
 
 Dava konusu imar planı değişikliğinin üst ölçekli imar planlarına aykırı olduğu, herhangi bilimsel, nesnel veya teknik bir gerekçeye dayanmadığı, kamu yararına uygun olmadığı, plan değişikliği ile kaldırılan donatı alanı kadar yer belirlenmediği, yeni kullanımla birlikte getirilen konut alanı için herhangi bir sosyal donatı alanı ayrılmadığı, taşınmazın en yoğun ulaşım aksında yer aldığı, yaşanacak trafik yoğunluğunun gözetilmediği, plan bütünlüğünün bozulduğu ileri sürülmektedir.
 
@@ -134,6 +146,8 @@ Davanın süresinde açılmadığı, davacının dava açma ehliyetinin bulunmad
 Dava konusu 10/01/2019 tarih ve 590 sayılı Cumhurbaşkanlığı kararıyla onaylanan imar planı değişikliklerinin İPTALİNE …
 
 ## Danıştay 6. D. 2018/5428 E., 2021/12642 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/747354700)
 
 Iğdır İli, Merkez, ... Mahallesi, ... Mevkii,... ada, ... parsel sayılı taşınmazın imar yolu ve park olarak ayrılmasına ilişkin ... tarihli, ... sayılı Iğdır Belediye Meclisi Kararı ile kabul edilen 1/5000 ölçekli ilave ve revizyon nazım imar planı ile 1/1000 ölçekli 1. ve 2. etap uygulama imar planının ve anılan belediye meclisi kararına yapılan itirazın reddine ilişkin ... tarihli, ... sayılı Iğdır Belediye Meclisi kararının iptali istenilmiştir.
 
@@ -157,6 +171,8 @@ Mahkeme kararına yönelik olarak yapılan davalının istinaf başvurusunun red
 
 ## Danıştay 6. D. 2020/4420 E., 2021/12183 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/786968300)
+
 İstanbul İli, Fatih İlçesi, .. , ... Mahallesi, ... Sokak, ... ada, ..., ... ve ... parsel sayılı taşınmazları kapsayan 30.12.2011 tarihli 1/5000 ölçekli Fatih Tarihi Yarımada Koruma Amaçlı Nazım İmar Planının ve bu plana yapılan itirazın reddine ilişkin ... tarihli, 5... sayılı belediye meclisi kararının iptali istenilmiştir.
 
 …
@@ -178,6 +194,8 @@ Otopark alanı" kullanım kararı yönünden bilirkişi incelemesinin yeterli ol
 Dava konusu işlemin yukarıda özetlenen gerekçeyle ... sayılı parselin konut fonksiyonu yönünden iptaline …
 
 ## Danıştay 6. D. 2019/17950 E., 2021/6127 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/677532500)
 
 Danıştay Altıncı Dairesince verilen 27/02/2019 tarihli, E:2015/2802, K:2019/1004 sayılı kararın, 2577 sayılı İdari Yargılama Usulü Kanununun 54. maddesi uyarınca düzeltilmesi istenilmektedir.
 

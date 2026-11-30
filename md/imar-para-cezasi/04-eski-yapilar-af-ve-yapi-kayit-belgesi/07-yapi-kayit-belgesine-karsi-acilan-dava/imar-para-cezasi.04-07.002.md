@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay İdare Dava Daireleri Kurulu 2022/3008 E., 2023/728 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/976304900)
+
 …
 
 …İdare Mahkemesinin …tarih ve E:…, K:…sayılı kararıyla …
@@ -35,6 +37,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin …İdare Mahkemesi k
 
 ## Danıştay 10. D. 2022/4008 E., 2022/4992 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887212300)
+
 …
 
 … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla; davacının … sayılı parselde inşa ettiği yapıya ait yapı kayıt belgesi aldığına ve taşınmazı satın alma hakkının bulunduğuna dair iddialarına karşılık, davacının toplulaştırma sahası içerisinde herhangi bir taşınmazının mevcut olmadığı, dava konusu edilen … sayılı parselin de Hazineye ait olduğu, ayrıca 18/02/2021 tarihli ara kararı üzerine, davacı tarafından taşınmazın kendisine satılması yönünde davalı idareye yaptığı başvurunun reddine dair işleme karşı dava açmadığının belirtildiği, davacının mülkiyet bağı olmayan Hazineye ait taşınmazı kapsayan toplulaştırma işleminin iptali istemiyle işbu davayı açmakta hukuken korunabilir doğrudan bir menfaati bulunduğundan söz edilemeyeceği gerekçesiyle davanın ehliyet yönünden reddine karar verilmiştir.
@@ -48,6 +52,8 @@ Bu durumda anılan Kanun hükümleri uyarınca, ilgili şartların sağlanması 
 Davanın ehliyet yönünden reddine ilişkin … İdare Mahkemesi kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi … İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 13. D. 2022/1571 E., 2022/2766 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/790027000)
 
 …
 
@@ -71,9 +77,13 @@ Uyuşmazlığa konu edilen satış ihalelerinin 4 ayrı parsele ilişkin olduğu
 
 ## Danıştay 10. D. 2021/948 E., 2021/4215 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/718005200)
+
 Bu haliyle, dava dilekçesi 2577 sayılı Kanun'un 3. maddesine uygun düzenlenmemiş olup; yeniden hazırlanacak dava dilekçesinde, iptali istenen işlem ya da işlemlerin tereddüte mahal verilmeksizin açıkça belirtilmesi, iptali istenen işlem veya işlemlerin davacıların menfaatlerini ne şekilde etkilediği açıklanarak, 396 sıra nolu Milli Emlak Genel Tebliği kapsamında davacıların … adına yapı kayıt belgesi düzenlenen taşınmazın bulunduğu Hazine'ye ait arazinin satışı için hak sahipliği iddiasında bulunup bulunmadıkları konusunda açıklama yapılıp, idareye bu doğrultuda bir başvurularının bulunması halinde de buna ilişkin bilgi ve belgelerin de dilekçe ekinde sunularak, dava konusu işlem ya da işlemlerin öğrenme tarihlerinin açıkça belirtilmesi gerektiği hususlarının gözönünde bulundurulması gerekmektedir.
 
 ## Danıştay 13. D. 2020/2682 E., 2021/2208 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/675060400)
 
 Öncelikle, usule ilişkin olarak, 08/04/2019 tarihinde gerçekleştirilen ihalenin iptali istemiyle açılan davanın süresinde olmadığı, dava dilekçesinde dava konusu idarî işlemin tebliğ tarihinin gösterilmediği, öğrenme tarihi belirtilmek suretiyle düzenlenen dilekçenin zorunlu kanuni unsurları taşımadığı, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 15/b maddesi uyarınca davanın reddine karar verilmesi gerektiği ileri sürülmüştür.
 

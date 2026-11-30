@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2022/849 E., 2024/185 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047527700)
+
 Davacı, yapının riskli yapı tespiti yapılarak yıkılan bir yapı olduğu halde 6306 sayılı Kanunun ve uygulama yönetmeliği kapsamında yer alan istisnaların kendisine uygulanmamasının Yasaya aykırı olduğu, yıkılan binada inşaat alanının toplam 2445,80 m2 olduğu, yeni yapılacak binada ise 6708,70 m2 olacağı, Yasada, 6306 sayılı Kanun kapsamında yapılan uygulamalarda fonksiyon değişikliğine bakılmaksızın mevcut inşaat alanının 1,5 katına kadar olan yeni inşaatlar için belediyelerce harç ve ücret alınmayacağı düzenlemesinin bulunduğu, anılan düzenleme ile getirilmek istenen bir istisnanın uygulama yönetmeliğinde 7 ay sonra değişiklik yapılarak kaldırılmasında hukuka uyarlık bulunmadığı, kanunun getirmediği bir sınırlamanın yönetmelikle getirilemeyeceği, yürütme organlarının yetkisinin yasama organınca belirlenen kanun kapsamında sınırlı bir yetki olduğu, uyuşmazlık konusu Yönetmelik değişikliğinin bu yetkinin aşılması niteliğinde işlem tesis edilmesine neden olduğu gibi 6306 sayılı Kanunla yapılması hedeflenen dönüşümün amacına da aykırı olduğu, yıkılan yapının hiç otoparkı yokmuş gibi ücretlendirilmesine neden olan hükmün hakkaniyete de aykırı olduğu ileri sürülmüştür.
 
 …
@@ -37,6 +39,8 @@ Benzer biçimde, Kanunun 37. maddesinin 2. fıkrasında, herhangi bir sebeple, b
 1\. 21/06/2019 tarih ve 30808 sayılı Resmi Gazetede yayımlanan (6306 sayılı Kanun Uygulama Yönetmeliğinin 16. maddesinin 12. fıkrasında değişiklik yapılmasına ilişkin) 6306 sayılı Kanun Uygulama Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmeliğin davaya konu 12. maddesinin 9. fıkrasındaki düzenlemenin, "Kanunun 7. maddesinin (...) onuncu fıkralarında belirtilen şartlar dahilinde alınmaması gereken (...) ücretler" kapsamında otopark ücretinin istisnalar arasından kaldırılmasına yönelik kısmının ve 14/12/2021 tarih ve 1426 sayılı Niğde Belediye Encümen kararının İPTALİNE …
 
 ## Danıştay 6. D. 2023/6349 E., 2023/9993 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047531300)
 
 Çorum ili, Merkez ilçesi, ... Mahallesi, ... ada, ... , ... ve ... parsel sayılı taşınmazların bulunduğu alanın imar planında değişiklik yapılarak yeşil alana dönüştürülmesi nedeniyle arsa değerinde meydana gelen 20.000,00-TL değer düşüklüğü ile söz konusu taşınmazlar üzerinde bulunan inşaatlara belediye tarafından yapı ruhsatı verildikten sonra yapı kullanım izni verilmemesi sonucunda binanın atıl duruma gelmesi nedeniyle uğranıldığı ileri sürülen 100.000,00-TL maddi zararın ve anılan olaylar nedeniyle çekilen sıkıntı ve ızdırabın karşılığı 5.000,00-TL manevi zararın yasal faizi ile tazmini istenilmiştir.
 
@@ -62,6 +66,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin temyize konu ... İda
 
 ## Danıştay 6. D. 2021/4452 E., 2023/7172 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1022296500)
+
 Adana ili, Kozan ilçesi, … Mahallesi, .. ada, … ve … parsel sayılı taşınmazların bulunduğu alanda 1/5000 ölçekli nazım imar planı değişikliğinin kabulüne ilişkin … tarih ve .. sayılı Adana Büyükşehir Belediye Meclisi kararı ile 1/1000 ölçekli uygulama imar planı değişikliğinin kabulüne ilişkin Kozan Belediye Meclisinin … tarih ve … sayılı kararı ile anılan kararın onaylanmasına ilişkin Adana Büyükşehir Belediye Meclisinin … tarih ve … sayılı kararının iptali istenilmiştir.
 
 …
@@ -78,6 +84,8 @@ Bunun üzerine, … tarih ve … sayılı işlem, uygulama imar planının uygul
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi … İdari Dava Dairesinin … tarih ve E:…
 
 ## Danıştay 6. D. 2022/5135 E., 2023/6770 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008827500)
 
 Kuşalanı Belediye Meclisinin … tarih ve … sayılı kararı ile onaylanan imar planı değişikliğinin Hatay İli, Samandağ İlçesi, … Mahallesi, … parsel sayılı taşınmaza yönelik kısmının iptali istenilmiştir.
 
@@ -100,6 +108,8 @@ Buna göre, taşınmazın imar durumunu öğrenmek amacıyla davalı belediyeye 
 Davanın yukarıda özetlenen gerekçeyle süre aşımı yönünden reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi … İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2019/21047 E., 2023/5807 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998462200)
 
 Hatay ili, İskenderun ilçesi, ... mıntıka ... sayılı taşınmaza İskenderun Belediyesi tarafından verilen ... tarihli ... sayılı yapı ruhsatı ile dayanağı, İskenderun Belediye Meclisinin ... tarihli, ... sayılı kararıyla kabul edilen 1/1000 ölçekli uygulama imar planı değişikliği, ... tarihli, ... sayılı kararıyla kabul edilen 1/5000 ölçekli nazım imar planı değişikliği ile Hatay İl Genel Meclisi'nin ... tarihli, ... sayılı kararı ile onaylanan, 1/25.000 ölçekli İskenderun Körfezi ve Yakın Çevresi Çevre Düzeni Planı Değişikliği'nin iptali istenilmiştir.
 
@@ -126,6 +136,8 @@ Dava konusu işlemlerin yukarıda özetlenen gerekçeyle iptaline ilişkin temyi
 
 ## Danıştay 6. D. 2020/4899 E., 2023/4205 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1000972500)
+
 Davacı tarafından, 5403 sayılı Toprak Koruma ve Arazi Kullanımı Kanununun 3.maddesinde tanımlanan entegre tesis niteliğinde olmayan tarımsal amaçlı yapı olan seraların, kanun ve yönetmelikler ile belirlenmiş fen, sanat ve sağlık kurallarına, standart inşaat katsayılarına, koruma amaçlı kanunlarda belirlenen kısıtlamalara, yörenin coğrafi durumu, iklim yapısı ve toprak niteliğine; kalkınma planı, bölge planı ve çevre düzeni planlarında öngörülen gelişme düzenine denetimli bir şekilde yapılaşmasının esas olduğu, Planlı Alanlar İmar Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik ile Planlı Alanlar İmar Yönetmeliğinin 19.maddesine eklenen fıkra ile artık 3194 sayılı İmar Kanununun 3.maddesine aykırı olarak planlı alanlarda da sera yapılabileceği, bu hususta muvakkat yapı izni verilebileceği, bu halde söz konusu değişikliğin 3194 sayılı imar Kanununun 3.maddesine açıkça aykırı olduğu, davaya konu edilen yönetmelik değişikliği ile imar Kanununun 33.maddesinin uygulama alanının genişletildiği, İl Tarım Müdürlüğünden uygun görüş alınması ve yapı ruhsatı müracaatında bulunulması halinde yıkılması şartıyla planlı alanlarda da dahil tüm alanlarda yapılan seralarda muvakkat yapı izninin
 verilmesinin sağlandığı, bu halde davaya konusu yönetmelik hükmünün 3194 sayılı İmar Kanununun 33.maddesine aykırı olduğu, belediye sınırları dahilinde ana/bütünlüklü imar planının yapım tarihi olan 1988 yılından itibaren, tarım amaçlı kullanılabilecek alanlar ile tarım dışı yerleşme alanlarının tespiti ve planlamasının yapıldığı, pek çok alanda parselasyon işlemlerinin gerçekleştirildiği, imar planı kapsamında kalan ve 3194 sayılı kanun 18.madde uygulaması yapılmayan, 15 ve 16.madde uygulamaları ile yapılaşan alanların da bulunduğu, bu alanların, fiziki olarak yerleşim bölgesi niteliği kazandığından ve seraların neden olduğu yapay iklimlendirmenin olası olumsuz yan etkileri ile kent yapılanmasına aykırı estetiği ile sera yapılmasına uygun olmadığı, ayrıca, Anamur İlçesinin doğal ve kültürel açıdan barındırdığı yüksek turizm potansiyeli göz önünde bulundurulduğunda, çevre düzeni planı ve imar planları ile turizm kullanımına rezerv edilmiş alanların, ilgisiz ve hatta karşıtı olan farklı bir kullanım ile işgal edilmesinin yatırımların ertelenmesi ya da iptal edilmesi gibi sonuçlar doğuracağı, uygulama alanı belirlenmeyen ve tüm bölgeleri kapsayan söz konusu değişikliğin ilçe ve bölge
 yararına, dolayısıyla kamu yararına uygun olmadığı, dolayısıyla amaç yönünden hukuka aykırı olduğu, söz konusu değişiklik imar planlarını yapan ve uygulayan, bulunduğu bölgenin şartlarını ve yapısını en iyi bilen ve buraya yerel hizmette bulunan idareyi adeta iş yapamaz konuma getirmekte olduğu ileri sürülmektedir.
@@ -147,6 +159,8 @@ Genel olarak muvakkat yapıların hukuki statüsü, 3194 sayılı İmar Kanunu'n
 1\. 11.03.2020 tarih ve 31065 sayılı Resmi Gazete'de yayımlanan Planlı Alanlar İmar Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmeliğin 2. maddesine yönelik olarak DAVANIN REDDİNE …
 
 ## Danıştay 6. D. 2022/6954 E., 2023/4162 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/991437700)
 
 Zonguldak İli, Karadeniz Ereğli İlçesi, … Mahallesi, … ada, … parsel sayılı taşınmaza yönelik Kandilli Belediyesi'nin … tarih ve … sayılı yazısı ile bildirildiği ifade edilen imar durumunun ve dayanağı imar planlarının iptali istenilmiştir.
 
@@ -170,6 +184,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2019/12436 E., 2023/2527 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/986691400)
+
 Elazığ İli, Merkez İlçesi, ... Mahallesi, ...ada, ... parsel taşınmaz için toplam 479.416,00 TL tutarında teknik alt yapı bedeli tahakkuk ettirilmesi ilişkin işlemin iptali ile davacı tarafından ihtirazi kayıt ileri sürülerek peşin olarak ödenen 119.854,00 TL tutarın yasal faiziyle birlikte iadesine karar verilmesi istenilmektedir.
 
 …
@@ -189,6 +205,8 @@ Yukarıda yer verilen yasal düzenlemeler uyarınca, imar planında beldenin ink
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2021/7196 E., 2023/201 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/922384700)
 
 Samsun İli, Havza İlçesi, … Mahallesi, … ve … parsel sayılı taşınmazlar üzerinde bulunan turistik termal tesisini kiralama yoluyla kullanan davacı tarafından, söz konusu tesisin ikinci normal katında yaptırılan 280 m2 ilave salon inşaatı için yapı ruhsatı verilmesi istemiyle yapılan başvurunun reddine yönelik … tarih ve … sayılı ihtarname ile tesis edilen işlemin iptali istenilmektedir.
 

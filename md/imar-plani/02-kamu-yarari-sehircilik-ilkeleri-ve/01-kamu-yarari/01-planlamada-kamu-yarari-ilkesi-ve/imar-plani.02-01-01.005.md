@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2021/3999 E., 2022/5377 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/786929900)
+
 Dava konusu işlemlerin parselasyon usul ve esaslarına, imar mevzuatına aykırı olduğu, Bölge İdare Mahkemesi İdari Dava Dairesi kararının bozulması gerektiği ileri sürülmektedir.
 
 …
@@ -34,6 +36,8 @@ Hukuk devleti insan haklarına saygı gösteren, bu hak ve özgürlükleri koruy
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2020/11021 E., 2022/3710 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/773544000)
 
 Dava konusu imar planlarında bulunan ''fuar alanı'' kullanım kararının önceki plan kararları ile getirildiği, dava konusu revizyon imar planlarının konusu olmadığı, dava konusu 1/25000 ölçekli revizyon nazım imar planında yer alan; ''alanda yer alacak faaliyetlerin ihtiyacı olan ticari faaliyetler yer alabilir'' hükmü ile 1/5000 ölçekli revizyon nazım imar planında yer alan; ''alanda yer alacak faaliyetlerin ihtiyacı olan ticari faaliyetler yer alabilir'' hükmü kapsamında planlama alanında yer alabilecek kullanımların belirlendiği, plan kararları ile getirilen kullanımların planların kademeli birlikteliğine uygun olduğu, söz konusu imar planı değişikliklerinin tamamen başka gerekçelerle hazırlandığı, bu nedenle fuar alanına ilişkin ilgili kurumlardan yeniden görüş alınmadığı ve daha önceden alınan kurum görüşlerinin geçerliliğini koruduğu, bilirkişi raporunda plan bütününde bir problem bulunmadığı belirtilmiş olmasına rağmen dava konusu revizyon nazım imar planlarının da konusu olmayan fuar alanı özelinde planların kademeli ilkesine uygun olmadığı kanaatine varılmasının bu raporun kendi içerisinde çelişkili olduğunu gösterdiği, dava konusu nazım imar planlarının usul ve yasaya
 uygun olduğu ileri sürülmüştür.
@@ -54,6 +58,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2021/1858 E., 2022/3611 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/789880300)
+
 Danıştay Altıncı Dairesince verilen 13/10/2020 tarih ve E:2016/11238, K:2020/9190 sayılı kararının; 2577 sayılı İdari Yargılama Usulü Kanununun Geçici 8. maddesi uyarınca uygulanmasına devam edilen 3622 sayılı Kanun ile değişik 54. maddesi uyarınca düzeltilmesi istenilmektedir.
 
 …
@@ -65,6 +71,8 @@ Dava dilekçesi ile ekindeki askıda yapılan itiraz başvurusuna ilişkin 25.09
 Açıklanan nedenlerle, …İdare Mahkemesince verilen …tarih ve E:…K:…sayılı kararının BOZULMASINA …
 
 ## Danıştay 13. D. 2016/4794 E., 2022/2597 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/824176200)
 
 …
 
@@ -90,6 +98,8 @@ Bu kısım bakımından DAVA KONUSU İŞLEMLERİN İPTALİNE …
 
 ## Danıştay 6. D. 2018/4074 E., 2022/2580 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/771669000)
+
 …
 
 … İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararda; dosyanın ve …
@@ -109,6 +119,8 @@ Anılan ölçütlere göre hazırlanan imar planları zamanla planlanan alandaki
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi … İdari Dava Dairesinin … tarih ve E:…
 
 ## Danıştay İdare Dava Daireleri Kurulu 2021/2907 E., 2022/1884 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/810775900)
 
 Danıştay Altıncı Dairesinin 24/10/2016 tarih ve E:2016/2239, K:2016/6024 sayılı bozma kararına uyularak verilen .... İdare Mahkemesinin ...tarih ve E:..., K:...sayılı kararıyla …
 
@@ -130,6 +142,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin .... İdare Mahkemesi
 
 ## Danıştay 10. D. 2021/2849 E., 2022/1382 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/760180700)
+
 Anılan Kanun'a dayanılarak çıkartılan ve dava konusu işlem tarihinde yürürlükte bulunan Tarım Arazilerinin Korunması, Kullanılması ve Arazi Toplulaştırılmasına İlişkin Tüzük'ün 4. maddesinde, kamu yararı kararının, Bakanlıklarca yatırım programına alınmış yatırımlar ile insan, toplum ve çevre ilişkilerinde dengeyi bozucu nitelikte olmayan, ekonomik, ekolojik ve toplumsal kayıplar bakımından toplum aleyhine sonuçlar doğurmayan, kişiler ve toplum yararı birlikte gözetilerek ilgili bakanlık veya açıkça yetki verilen birimler tarafından alınan kararı ifade edeceği belirtilmiş; 8. maddesinde, "Her ölçekteki imar ve çevre düzeni planlarının yapılması ve değiştirilmesinde tarım arazilerinin tarım dışı amaçlı faaliyetlere ayrılmasına kurulun (Toprak Koruma Kurulu) uygun görüşü alınarak Bakanlık veya valiliklerce izin verilebilir." hükmüne; "Tarım Arazilerinin Amaç Dışı Kullanımı" başlıklı 9. maddesinde de, "(1) Mutlak tarım arazileri, özel ürün arazileri, dikili tarım arazileri, sulu tarım arazileri alternatif alan bulunmaması ve kurulun uygun görmesi şartıyla;
 (...) d) Bakanlıklarca kamu yararı kararı alınmış plan ve yatırımlar, e) Kamu yararı gözetilerek yol, altyapı ve üstyapı faaliyetlerinde bulunacak yatırımlar, (...) için bu arazilerin amaç dışı kullanım taleplerine, toprak koruma projesine uyulması kaydıyla Bakanlık tarafından izin verilebilir. Bakanlık bu yetkisini valiliklere devredebilir.(....) (3) Etüt raporunda belirtilen alternatif alanların; etüt raporu, teknik, ekolojik ve ekonomik kriterler ile tarım dışı amaçla arazi kullanım talebini yapanın yazılı görüşü dikkate alınarak kurul tarafından alternatif olup olamayacağı değerlendirilerek karara bağlanır." hükmüne yer verilmişitr.
 
@@ -138,6 +152,8 @@ Anılan Kanun'a dayanılarak çıkartılan ve dava konusu işlem tarihinde yür�
 Dava konusu işlemin iptaline ilişkin temyize konu ... İdare Mahkemesinin ... tarih ve E:...
 
 ## Danıştay 6. D. 2019/1050 E., 2022/693 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/764291900)
 
 …
 
@@ -154,6 +170,8 @@ Daire kararının özeti:
 getirildiği, mevcut donatı dengesi ve standardının bozulduğu, mevcut olanların da etkinlik ve hizmet kalitesinin azalacak olması, plan notları ile bazı kullanımlar/alanlar özelinde getirilen ilave haklarla Yönetmeliğin ilgili hükümlerine aykırılık oluşturulduğu gibi bunun sonucunda da fazladan inşaat alanı kazanılmasına neden olunduğu, dava konusu alana ilişkin önceki Mahkeme kararlarında ortaya konulan ve iptale gerekçe oluşturan hususların dava konusu düzenlemede de devam ettirildiği yönünde değerlendirmeler yapılmış ise de, mevcut planlarda taşınmazın çevresine ilişkin getirilen yapılaşma koşulları ile karşılaştırılıp uyumsuzluk teşkil edip etmediği, ayrıcalıklı haklar tanındığının somut olarak ortaya konulmadığı, bu durumda, uyuşmazlıkta, gerekirse yeniden keşif ve bilirkişi incelemesi yaptırılarak, planlarla taşınmazın çevresine ilişkin getirilen yapılaşma koşulları ile karşılaştırılıp uyumsuzluk teşkil edip etmediği, ayrıcalıklı haklar tanınıp tanınmadığının somut olarak ortaya konularak yeniden bir karar verilmesi gerektiği gerekçesiyle bozulmasına karar verilmiştir.
 
 ## Danıştay 6. D. 2019/1966 E., 2022/684 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/759934900)
 
 …
 
@@ -179,6 +197,8 @@ Yukarıya alıntılanan 2023 Başkent Ankara 1/25000 ölçekli Nazım İmar Plan
 
 ## Danıştay İdare Dava Daireleri Kurulu 2021/3617 E., 2022/389 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/794376500)
+
 Davacılar tarafından, “İstanbul Finans Merkezi”nin bir kamu projesi olarak lanse edilmediği, özel mülkiyet rejimine tabi olduğu, devlet projesi olmaktan öte yabancı yatırımcılar için cazibe merkezi olmasının hedeflendiği, özel hukuk kişilerinin bu merkezde mülkiyet hakkı sıfatıyla yer alabilmelerinin “eşyanın tabiatı gereği” olduğu, yatırımın tamamen özel kesim tarafından yapılacağı ve işletileceği inancı ile taşınmazın satın alındığı, Türkiye’nin taraf olduğu “Türkiye Cumhuriyeti ile Belçika-Lüksemburg Ekonomik Birliği Arasında Yatırımların Karşılıklı Teşviki ve Korunması Anlaşması”nın 4. maddesine göre ülkelerin ilke olarak birbirlerinin gerçek ve özel hukuk tüzel kişilerinin malvarlığı hakkında kamulaştırma yapmama üzerinde uzlaştıkları, 4875 sayılı Doğrudan Yabancı Yatırımları Kanunun 3. maddesine göre kamu yararı gerektirmedikçe yabancılara ait taşınmazların kamulaştırılamayacağı, taşınmaz imar planında tamamen özel mülkiyet rejimi içinde iken kamulaştırma yapıldığı, ...Gayrimenkul Yatırımları A.
 
 …
@@ -195,6 +215,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Danıştay Altıncı 
 
 ## Danıştay 6. D. 2018/4085 E., 2021/14499 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/745188100)
+
 …
 
 ....
@@ -210,6 +232,8 @@ KARAR DÜZELTME TALEP EDENİN İDDİALARI : Davalı tarafından, imar planların
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin .... İdare Mahkemesince verilen ...tarih ve E:...
 
 ## Danıştay 6. D. 2020/2033 E., 2021/13720 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/758059500)
 
 …
 

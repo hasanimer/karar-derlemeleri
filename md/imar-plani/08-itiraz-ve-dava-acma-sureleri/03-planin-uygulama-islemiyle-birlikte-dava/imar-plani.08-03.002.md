@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2021/6141 E., 2023/4999 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1002016200)
+
 Davalı idareye 2577 sayılı Kanunun 10. maddesi kapsamında yapılan başvurunun reddi üzerine uygulama işlemi ile birlikte dayanak 1/5000 ölçekli nazım imar planını iptali istemiyle bakılmakta olan davanın açıldığı, davanın süresinde olduğu sürülmektedir.
 
 …
@@ -32,6 +34,8 @@ Bu durumda, 2577 sayılı kanunun 10. maddesinde belirtilen süreler içerisinde
 Davanın yukarıda özetlenen gerekçeyle kısmen dava konusu işlemin iptaline …
 
 ## Danıştay 6. D. 2020/6232 E., 2023/3217 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/988300400)
 
 …
 
@@ -50,6 +54,8 @@ Yukarıda belirtilen bu hükümler uyarınca, işlem tarihi itibariyle düzenley
 Davanın yukarıda özetlenen gerekçeyle süre aşımı nedeniyle reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E..., K:... sayılı kararının yukarıda belirtilen gerekçeyle ONANMASINA …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2023/544 E., 2023/877 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/976306900)
 
 Davacıya ait Konya İli, Cihanbeyli İlçesi, …Mahallesi, …ada, … parsel sayılı taşınmazı da kapsayan 1/50.000 ölçekli Tuz Gölü Özel Çevre Koruma Bölgesi Çevre Düzeni Planında yapılan plan hükmü revizyonuna ilişkin Çevre ve Şehircilik Bakanlığının 01/12/2016 tarih ve 1109 sayılı oluru ile aynı planda yapılan plan hükmü değişikliğine ilişkin 25/10/2017 tarih ve 12631 sayılı olurun rekreasyon alanlarında yapılaşma imkan ve koşullarının düzenlendiği plan hükümlerine ilişkin kısmının iptali istenilmiştir.
 
@@ -73,6 +79,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Danıştay Altıncı 
 
 ## Danıştay 6. D. 2020/7593 E., 2022/12393 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/900013700)
+
 Davacılar tarafından; uyuşmazlık konusu taşınmaza imar durumu belgesi verilmesi istemiyle yapılan başvurunun reddine ilişkin işlemin dayanağı olması nedeniyle davanın nazım imar planı yönünden de süresinde açıldığının kabulü gerektiği, bu itibarla temyize konu bölge idare mahkemesi idari dava dairesi kararının nazım imar planına ilişkin kısmının bozulmasına karar verilmesi gerektiği ileri sürülmektedir.
 
 …
@@ -84,6 +92,8 @@ Gene yukarıda yer verilen tanımlara göre parselasyon, ifraz, tevhit, kamulaş
 Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun nazım imar planı yönünden reddi, taşınmaza imar durumu belgesi verilmesi istemiyle yapılan başvurunun reddine dair işlem yönünden ise kabulü ile mahkeme kararının buna ilişkin kısmının kaldırılması ve davanın bu kısmının reddi yolundaki temyize konu … Bölge İdare Mahkemesi … İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2021/7058 E., 2022/11625 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/921699100)
 
 İstanbul ili, Maltepe ilçesi, … Mahallesi, … pafta, … ada(eski), … parsel sayılı taşınmaz için düzenlenen … tarihli …-… sayılı yapı ruhsatının ve dayanağı olan 19.05.2012 onay tarihli 1/1000 ölçekli uygulama imar planının anılan taşınmaz yönünden iptali istemiyle açılan davada, dava konusu işlemlerin iptali yolundaki ... İdare Mahkemesi'nin … tarih ve E:
 
@@ -99,6 +109,8 @@ Uyuşmazlık konusu taşınmaza ilişkin 1/1000 ölçekli uygulama imar planı d
 … Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen … tarih ve E:…, K:… sayılı karar ve dayandığı gerekçe hukuk ve usule uygun olup bozulmasını gerektirecek bir sebep bulunmadığından, anılan kararın ONANMASINA …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2022/868 E., 2022/2916 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/862531800)
 
 12/05/2009 onay tarihli Zonguldak-Bartın-Karabük Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planının Zonguldak İli, Kozlu İlçesi … ada, … ve … sayılı parsellere ilişkin kısmının iptali istenilmiştir.
 
@@ -118,6 +130,8 @@ Davanın süre aşımı nedeniyle reddine ilişkin Danıştay Altıncı Dairesin
 
 ## Danıştay İdare Dava Daireleri Kurulu 2022/141 E., 2022/1334 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/796895600)
+
 Davacı tarafından, alana yönelik olarak Kültür ve Turizm Bakanlığı Plan İnceleme ve Değerlendirme Kurulu'nun … tarih ve … sayılı kararı ile onaylanan 1/1000 ölçekli uygulama imar planının, Kültür ve Turizm Koruma ve Gelişim Bölgesi kararının uygulanması niteliğinde bir işlem olduğu değerlendirilmek suretiyle karar verilmesi gerektiği, düzenleyici işlem niteliğinde olan 22/10/2004 tarih ve 2004/8328 sayılı Bakanlar Kurulu kararına plan ile birlikte dava açılabileceği ve davada bu yönden süre aşımı bulunmadığı, 1/100.000 ölçekli çevre düzeni planı yönünden de anılan 1/1000 ölçekli planın uygulama işlemi niteliğinde olduğu ve davanın bu kısım yönünden de süresinde olduğu belirtilerek temyize konu kararın bozulması gerektiği ileri sürülmektedir.
 
 …
@@ -129,6 +143,8 @@ Bu durumda, yukarıda açıklanan şekilde ara nitelikte bir işlem olup düzenl
 Anılan kararın 09/03/2011 tarihinde Çevre ve Şehircilik Bakanlığınca onaylanan 1/100.000 ölçekli Aydın - Muğla - Denizli Planlama Bölgesi Çevre Düzeni Planına ilişkin kısmının BOZULMASINA …
 
 ## Danıştay 6. D. 2020/1502 E., 2021/12206 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/720095200)
 
 …
 
@@ -153,6 +169,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2019/631 E., 2021/6597 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/677143100)
+
 Bursa İli, Osmangazi İlçesi, … Mahallesi eski … ada, …, …, …, …, … parsel sayılı taşınmazları kapsayan alanda Osmangazi Belediye Meclisinin … tarih ve …sayılı kararıyla kabul edilen ve Bursa Büyükşehir Belediye Meclisinin … tarih ve … sayılı kararıyla onaylanan 1/1000 ölçekli Muradiye Koruma Amaçlı Uygulama İmar Planının iptali istenilmiştir.
 
 …
@@ -173,6 +191,8 @@ Dava konusu işlemin iptaline ilişkin … İdare Mahkemesinin … tarih ve E:�
 
 ## Danıştay 6. D. 2019/21505 E., 2020/9124 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/781925100)
+
 …
 
 … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararında; davacı şirketin maliye hazinesiyle yaptığı kat karşılığı inşaat sözleşmesine istinaden, mevcut imar planına uygun şekildeki imar durumu ve yapı ruhsatı talebinin haklı sebepler olmaksızın geciktirildiği, bazı tadilat ruhsatı talepleri ile yapı kullanma izin belgesi taleplerinin, … Bölge İdare Mahkemesi … İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararı ile sabit olduğu üzere haksız olarak yerine getirilmediği, bu nedenle davacının, tadilat ruhsatı ve yapı kullanma izni verilmesi istemiyle Çevre Şehircilik İl Müdürlüğüne başvurmak zorunda kaldığı, ilgili Bakanlıkça verilen tadilat ruhsatı ve yapı kullanma izinin iptali istemiyle davalı belediye tarafından açılan davanın netice olarak reddine karar verildiği, bu karara karşı yapılan istinaf başvurusunun reddi yolunda verilen …
@@ -189,6 +209,8 @@ Yukarıda özetlenen gerekçeyle maddi tazminat isteminin … TL'lik kısmının
 
 ## Danıştay İdare Dava Daireleri Kurulu 2020/915 E., 2020/1808 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/636368500)
+
 …
 
 .... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla …
@@ -202,6 +224,8 @@ Bu durumda, İdare Mahkemesince, imar durumuna bağlı olarak hazırlanan avan m
 Davanın yukarıda özetlenen gerekçeyle kısmen süre aşımı nedeniyle, kısmen ehliyet yönünden reddine ilişkin .... İdare Mahkemesinin temyize konu ... tarih ve E:..., K:... sayılı ısrar kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2013/331 E., 2017/5495 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1060708600)
 
 …
 

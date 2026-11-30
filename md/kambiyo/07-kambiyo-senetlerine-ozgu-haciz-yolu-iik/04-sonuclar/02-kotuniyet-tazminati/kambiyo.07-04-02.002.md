@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 12. HD 2023/6318 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/974570300)
+
 Kambiyo senetlerine mahsus haciz yolu ile takipte, borçlunun icra mahkemesine başvurusunda, takibe konu bonodaki imzanın kendisine ait olmadığını ileri sürerek takibin iptali ile asıl alacağın % 20'sinden aşağı olmamak üzere tazminata ve % 10'u oranında para cezasına hükmedilmesini talep ettiği, İlk Derece Mahkemesince bilirkişi raporunda imzanın borçluya ait olmadığının tespit edildiği ve taraflar arasında yüzyüzelik olduğu gerekçesi ile itirazın kabulü ile takibin borçlu yönünden durdurulmasına, borçlunun tazminat talebinin kabulü ile asıl alacağın % 20'si oranında tazminatın alacaklıdan alınarak borçluya verilmesine, asıl alacağın % 10'u oranında para cezasının alacaklıdan alınarak Hazineye irad kaydına karar verildiği, kararın alacaklı tarafından istinaf edilmesi üzerine Bölge Adliye Mahkemesince, bilirkişi raporunda imzanın borçluya aidiyeti kesin olarak tespit edilemediğinden alacaklının tazminat ve para cezası ile sorumlu tutulmasının mümkün olmadığı gerekçesi ile istinaf başvurusunun kısmen kabulüne, mahkeme kararının kaldırılmasına, imzaya itirazın kabulü ile takibin borçlu yönünden durdurulmasına, yasal şartları oluşmadığından alacaklı aleyhine kötü niyet tazminatı ve
 para cezasına hükmedilmesine yer olmadığına karar verildiği, kararın borçlu tarafından % 20'den aşağı olmamak üzere kötü niyet tazminatına ve para cezasına hükmedilmemesi nedeniyle temyiz edildiği anlaşılmıştır.
 
@@ -34,6 +36,8 @@ Borçlu vekilinin temyiz itirazlarının kabulü ile Kayseri Bölge Adliye Mahke
 
 ## Yargıtay 12. HD 2023/5427 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009507100)
+
 Borçluya ödeme emrinin 09.09.2019 tarihinde tebliğ edildiği, yasal beş günlük sürenin son günü olan 14.09.2019 tarihinin Cumartesi gününe denk geldiği anlaşılmakla 16.09.2019 tarihinde yapılan imzaya itirazın süresinde olduğu, alacaklı tarafça sunulan 05.06.2018, 11.06.2018 ve 04.03.2019 tarihli çek bordroları borçlu şirket yetkilisinin imzasını taşımadığından çeklerin ileri tarihli düzenlendiği iddiasının ispatlanamadığı, 29.07.2021 tarihli Adli Tıp Kurumu raporu ile takibe konu çeklerde atılı keşideci imzaları ile anılan tarihlerdeki borçlu şirket yetkilileri ... ve ...'in mukayese imzaları arasında ilgi ve irtibat tespit edilemediğinin tespit edildiği, İİK'nın 170/3 maddesi gereği imzaya itirazın kabulü halinde takibin durdurulmasına karar verilmesi gerektiği, takibe konu çeklerde alacaklı lehdar, borçlunun ise keşideci olduğu, bu durumda, alacaklı ile borçlu arasında doğrudan ilişki bulunduğundan, bir başka deyişle yüz yüzelik olduğundan, alacaklının takibe dayanak çeklerdeki imzaların borçlu şirket yetkilisine ait olup olmadığını bilebilecek durumda olduğu, bu nedenle alacaklının senedi takibe koymada kötü niyetli veya ağır kusurlu olduğu kabul edilerek alacaklı aleyhine
 tazminat ve para cezasına hükmedilmesi gerektiği gerekçesi ile alacaklının istinaf başvurusunun esastan reddine; borçlunun istinaf başvurusunun kısmen kabulü ile mahkeme kararının kaldırılmasına, imzaya itirazın kabulü ile takibin durdurulmasına, takip konusu alacağın (302.004,00 TL) % 20'si oranında hesaplanan 60.400,80 TL tazminatın alacaklıdan alınarak borçluya verilmesine, takip konusu alacağın (302.004,00 TL) % 10'u oranında hesaplanan 30.200,40 TL para cezasının alacaklıdan tahsiline karar verilmiştir.
 
@@ -43,6 +47,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanunun ile değ
 
 ## Yargıtay 12. HD 2023/5373 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/990769700)
+
 Alacaklı tarafından bonoya dayalı olarak başlatılan kambiyo senetlerine özgü haciz yolu ile icra takibinde, borçlunun borca ve imzaya itirazı üzerine yapılan yargılama sonunda İlk Derece Mahkemesince itirazın kabulüne takibin durdurulmasına, alacaklı aleyhine alacağın %20'si oranında kötü niyet tazminatına ve alacağın %10' u oranında para cezasına karar verilmiştir.
 
 …
@@ -50,6 +56,8 @@ Alacaklı tarafından bonoya dayalı olarak başlatılan kambiyo senetlerine öz
 Temyiz olunan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 12. HD 2023/5355 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/983522300)
 
 Davalı alacaklı vekili cevap dilekçesinde, takibe konu senetteki imzaların borçlulara ait olduğunu, senette tahrifat olmadığını, senedin bedel kısmının davacıların eli ürünü olduğunu, senette rakam ile bedel arasında fark olması halinde yazı ile yazılmış olan bedele itibar edilmesi gerektiğini, senette yazı ile yazılan bedelin 4.000.000,00 TL olduğunu, senedin muayyen bir meblağ içerdiğini, senet miktarının bir bölümünün takibe konulmasının mümkün olduğunu, davacı ...'nin ödeme emrini tebliğ almadan borcu ödemek isteyerek borcu kabul ettiğini, borcun kabul edilmesi halinde senette tahrifat veya imza itirazı iddiasının dinlenemeyeceğini belirterek davanın reddine karar verilmesini talep etmiştir.
 
@@ -64,6 +72,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanun ile deği�
 
 ## Yargıtay 12. HD 2023/4119 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/929400400)
+
 Davalı alacaklı cevap dilekçesinde; takibin, takibe dayanak kambiyo senedinin düzenleme yerinde başlatıldığını, keşidecinin adresinin de aynı yerde bulunduğunu, bu nedenle yetki itirazının yerinde olmadığını, senedin kambiyo senedi vasfını haiz olduğunu, senedin (aynı zamanda muteriz borçlunun damadı olan) keşideci tarafından borçluya imzalatıldığı beyan edilerek kendisine teslim edildiğini, imzanın murteriz borçluya ait olduğunu, itirazın kötü niyetle yapıldığını savunarak imza incelemesi yapılması ile itirazların reddine ve muteriz borçlu aleyhine tazminat ve para cezasına hükmedilmesine karar verilmesini talep etmiştir.
 
 …
@@ -77,6 +87,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanunun ile değ
 
 ## Yargıtay 12. HD 2023/3843 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/938860500)
+
 Taraflar arasındaki kambiyo senetlerine mahsus haciz yoluyla icra takibinde borca itirazdan dolayı yapılan yargılama sonunda İlk Derece Mahkemesince davanın kısmen kabul ve kısmen reddi ile, davanın borca itirazlar yönünden ayrı ayrı reddine, dava konusu takip dosyasında 31.05.2017 faiz başlangıç tarihli 25.000,00 TL asıl alacak ve 2.921,92 TL işlemiş faiz ve 31.05.2018 faiz başlangıç tarihli 380.000,00 TL asıl alacak ve 10.213,15 TL işlemiş faizin davacı-borçlu ... yönünden iptaline, yasal koşulları oluşmadığından kötü niyet tazminatı verilmesine yer olmadığına …
 
 …
@@ -84,6 +96,8 @@ Taraflar arasındaki kambiyo senetlerine mahsus haciz yoluyla icra takibinde bor
 Temyiz olunan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 370. maddeleri uyarınca ONANMASINA …
 
 ## Yargıtay 12. HD 2023/3662 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/925110500)
 
 Bonoya dayalı kambiyo senetlerine mahsus haciz yolu ile takipte borçlunun süresi içinde imza itirazında bulunduğu, İlk Derece Mahkemesince itirazın kabulü ile takibin durdurulmasına, koşulları oluşmadığından tazminat ve para cezasına hükmedilmesine yer olmadığına karar verildiği, alacaklı tarafından istinaf yoluna başvurulması üzerine Bölge Adliye Mahkemesince; istinaf başvuru nedenleri yerinde görülmemiş ise de kamu düzeni nedeniyle mahkeme kararının kaldırılmasına ve borçlu aleyhine başlatılan takibin durdurulmasına, koşulları oluşmadığından kötüniyet tazminatına hükmedilmesine yer olmadığına, asıl alacağın % 10'u olan 13.000,00 TL para cezasının alacaklıdan alınarak Hazineye irat kaydına karar verildiği, kararın alacaklı tarafından temyiz edildiği görülmektedir.
 
@@ -93,6 +107,8 @@ SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile ... Bölge Adl
 
 ## Yargıtay 12. HD 2023/3220 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/929482300)
+
 Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile takibe dayanak senet üzerinde ''Bu sözleşmenin toplam bedeli 500.000 TL+KDV'dir. Devralan alacaklı olduğu 500.000 TL ye mahsuben bu işletmeyi devralmıştır. İşbu sözleşmenin gerekleri yerine getirilmediği takdirde aşağıda şartları yazan senet metni takibe konulacaktır.
 Taraflar bu hususu kabul etmiştir.'' ibaresinin yazılı olduğu, senedin şarta bağlı olarak düzenlendiği, kayıtsız şartsız bir ödeme vaadini içermediği ve bu hali ile senedin bono vasfında olmadığı,mahkemece İİK'nın 170/a maddesi gereğince bu husus re'sen gözetilerek takibin iptaline karar verilmesi gerekirken yazılı gerekçe ile sonuca gidilmesi isabetsiz ise de; istinaf yoluna davalı alacaklı tarafından başvurulduğundan takibin durdurulması yönündeki mahkeme kararında yer alan ibarelerin hüküm fıkrasında korunması gerektiği, İİK'nın 170/a maddesinde tazminat öngörülmediğinden davalı alacaklı aleyhine takip konusu alacağın %20'si oranında icra inkar tazminatı ve %10 oranında para cezasına hükmedilmesinin isabetsiz olduğu, ancak anılan bu yanlışlığın giderilmesinin yeniden yargılama yapılmasını gerekli kılmadığı gerekçesiyle alacaklının istinaf başvurusunun esastan reddine, kararın HMK'nın 355 ve 353-1-b-2 maddeleri gereğince kaldırılmasına, davanın kabulü ile takibin borçlu yönünden durdurulmasına, koşulları oluşmadığından davalı alacaklı aleyhine icra inkar tazminatı ve para cezasına hükmedilmesine yer olmadığına karar verilmiştir.
 
@@ -101,6 +117,8 @@ Taraflar bu hususu kabul etmiştir.'' ibaresinin yazılı olduğu, senedin şart
 Temyiz olunan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 12. HD 2023/3067 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/930016300)
 
 Davalı alacaklı cevap dilekçesinde; imzanın murteriz borçluların murisine ait olduğunu, muris tarafından farklı bir takip dosyasındaki imzaya itiraz edildiğini ve anılan dosyada alınan bilirkişi raporunda imzanın murise ait olduğunun tespit edildiğini, imza incelemesi yapılarak itirazın reddi ile muteriz borçlular aleyhine tazminat ve para cezasına hükmedilmesini talep etmiştir.
 
@@ -116,6 +134,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 2004 sayılı Kanun'un 364/2. 
 
 ## Yargıtay 12. HD 2023/2798 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/925366700)
+
 Taraflar arasındaki kambiyo senetlerine mahsus haciz yoluyla takipte usulsüz tebliğ şikayeti ile imzaya ve borca itirazdan dolayı yapılan yargılama sonunda İlk Derece Mahkemesince açılan davanın kabulü ile alacaklı borçluya, 7201 sayılı Tebligat Kanunu'nun 32. maddesi gereğince tebliğden haberdar olunduğunu beyan edilen 27.11.2017 tarihi itibariyle tebligat yapılmış sayılmasına, ve davalı tarafından davacı aleyhine Bozova İcra Dairesinin 2017/471 Esas sayılı takip dosyası üzerinden başlatılan icra takibinin durdurulmasına, yasal koşulları oluşmadığından davacının kötü niyet tazminatı isteğinin reddine karar verilmiştir.
 
 …
@@ -123,6 +143,8 @@ Taraflar arasındaki kambiyo senetlerine mahsus haciz yoluyla takipte usulsüz t
 Temyiz olunan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 12. HD 2023/2768 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/907000600)
 
 Kararın davalı/alacaklı vekili tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince istinaf başvurusunun kısmen kabulüne, ilk derece mahkeme kararının kaldırılmasına, davalının kambiyo şikayetinin kabulüne, İİK'nın 170/a maddesi uyarınca takibin iptaline, koşulları bulunmadığından davacı yanın kötü niyet tazminatı taleplerinin reddine karar verilmiştir.
 
@@ -132,6 +154,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 2004 sayılı Kanun'un 364/2. 
 
 ## Yargıtay 12. HD 2023/2675 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/907019200)
+
 Alacaklı tarafından çeke dayalı olarak başlatılan kambiyo senetlerine özgü haciz yolu ile icra takibinde, borçlunun borca ve imzaya itirazı üzerine yapılan yargılama sonunda İlk Derece Mahkemesince imzaya itirazın kabulüne, icra takibinin borçlu şirket yönünden durdurulmasına, bilirkişi raporu düzenlenmeksizin karar verildiğinden kötüniyet tazminatı talebinin reddine karar verilmiştir.
 
 …
@@ -139,6 +163,8 @@ Alacaklı tarafından çeke dayalı olarak başlatılan kambiyo senetlerine özg
 Temyiz olunan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 12. HD 2023/2557 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/891649000)
 
 Davalı alacaklı cevap dilekçesinde; takibe konu çeklerin vadelerinde bankaya ibraz edildiğini, çeklerin karşılığının bulunmadığını, muteriz borçlular ve 3. kişi şirketler tarafından yapılan ödemelerin 3. kişi şirketlerle aralarındaki borca ve takiplere ilişkin olduğunu, borçluların çekleri iade almaya yönelik herhangi bir talepte bulunmadığını, borçlular tarafından sunulan dekontların İİK'nın 169/a maddesinde belirtilen nitelikte olmadığını, dekontlarda takibe konu senetlere ilişkin açık atıf bulunmadığını savunarak davanın reddi ile muteriz borçlular aleyhine tazminata hükmedilmesini talep etmiştir.
 
@@ -153,6 +179,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanunun ile değ
 
 ## Yargıtay 12. HD 2023/2197 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/898062100)
+
 Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile;
 HMK'nın 355. maddesine göre istinaf incelenmesinin dilekçede belirtilen sebeplerle sınırlı olarak yapılabileceği, ancak kamu düzenine aykırılık hallerinin re'sen gözetilebileceği, hükme esas alınan bilirkişi raporunun konusunda uzman bilirkişi tarafından, incelemenin gerektirdiği cihazlar kullanılarak hazırlandığı, raporun fotoğraflarla da desteklendiği, bu hali ile bilirkişi raporunun hükme dayanak yapmaya elverişli olduğu, bilirkişi incelemesi sonucunda takibe dayanak bononun 500,00 TL bedelli olmasına rağmen tahrifat yapılarak 500.000,00 TL'ye dönüştürüldüğünün anlaşıldığı, mahkemece söz konusu rapor doğrultusunda sonuca gidilmesinde bir isabetsizlik bulunmadığı, öte yandan İİK'nın 169/a-6.maddesinde borçlunun itirazının İcra Mahkemesince esasa ilişkin nedenlerle kabulü halinde kötü niyeti veya ağır kusuru bulunan alacaklının takip konusu alacağın %20’sinden aşağı olmamak üzere tazminata mahkum edileceği hükmünün düzenlendiği, lehtar alacaklı tarafından keşideci borçlu hakkında başlatılan takipte 169/a-6. maddesi gereğince davalı alacaklı aleyhine tazminata hükmedilmesinde de bir isabetsizlik görülmediği gerekçesi ile alacaklının istinaf başvurusunun esastan reddine, karar
 verilmiştir.
@@ -163,6 +191,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanunun ile değ
 
 ## Yargıtay 12. HD 2023/2140 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/905611200)
+
 İİK'nın 169/a-1 maddesinde sayılan belgelerle borca itirazın ispatlanamadığı, itiraz dilekçesinde işlemiş faize de itiraz edildiği, bononun vade tarihinin 15.06.2017; takip tarihi ise 06.12.2017 olduğu, buna göre 350.000 x 174 x 9,75 /36.500 = formülüyle 16.267,81 rakamına ulaşıldığı, takipte istenen işlemiş faiz tutarının da 16.267,81 TL olduğu, itiraz dilekçesinde delil olarak menfi tespite ilişkin dava dosyasına yer verilmediği, genel mahkemelerde açılan davaların, dar yetkili icra hukuk mahkemesinde görülen itiraz davalarında bekletici mesele yapılamayacağı, İİK'nın 170/b maddesi delaletiyle aynı Kanun'un 67/3. maddesi gereğince muteriz borçlular aleyhine, kötüniyetle imza itirazında bulundukları ve borca itiraz ettikleri saptanmadığından icra inkar tazminatına hükmedilmemesinin isabetli olduğu, mahkemenin vakıa ve hukuki değerlendirmesinde usul ve esas yönünden yasaya aykırılık bulunmadığı, hükümde kamu düzenine aykırılık da tespit edilmediği gerekçesi ile borçluların ve alacaklının katılma yoluyla istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ayrı ayrı esastan reddine, tedbir ara kararına karşı istinaf kanun yoluna başvurulamayacağından alacaklının tedbir ara
 kararına ilişkin istinaf talebinin reddine karar verilmiştir.
 
@@ -172,6 +202,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanunun ile değ
 
 ## Yargıtay 12. HD 2023/2057 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/895315100)
+
 Taraflar arasındaki kambiyo senedine dayalı ilamsız takipte imzaya itiraz davasından dolayı yapılan yargılama sonunda İlk Derece Mahkemesince davacıların imzaya itirazının kabulüne, takibin davacı-borçlular yönünden durdurulmasına, senedin ve takibin iptali taleplerinin reddine, yasal koşulları oluşmadığından kötü niyet tazminatı ve para cezası verilmesine yer olmadığına, birleşen dava yönünden; davacının imzaya itirazının kabulüne, takibin davacı-borçlu yönünden durdurulmasına, senedin ve takibin iptali taleplerinin reddine, yasal koşulları oluşmadığından kötü niyet tazminatı ve para cezası verilmesine yer olmadığına karar verilmiştir.
 
 …
@@ -180,6 +212,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanun ile deği�
 
 ## Yargıtay 12. HD 2023/2046 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/897766900)
+
 Taraflar arasındaki kambiyo takibine ilişkin şikayetten dolayı yapılan inceleme sonunda, İlk Derece Mahkemesince; icra dairesinin yetkisine yönelik itirazın reddine, şikayetin, borçlu ... yönünden kabulü ile, ... İcra Dairesi' nin 2021/593 esas sayılı kambiyo senetlerine özgü haciz yoluyla yapılan mükerrer takibin asıl alacağa ilişkin 2.000.000,00 TL miktarı itibariyle iptaline, borçlunun takibe dayanak belgenin eklenmediğine ilişkin şikayetin reddine,borçlunun kötü niyet tazminat taleplerinin reddine, karar verilmiştir.
 
 …
@@ -187,6 +221,8 @@ Taraflar arasındaki kambiyo takibine ilişkin şikayetten dolayı yapılan ince
 Taraflarca temyiz olunan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 12. HD 2023/1819 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/893908800)
 
 Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; takibe dayanak senedin taraflar arasında imzalanan 20.02.2018 tarihli sözleşme kapsamında verildiği hususunun alacaklı tarafça da kabul edildiği, sözleşmede takip konusu senedin düzenleme tarihi sözleşme tarihi olduğu gibi vade tarihi ve senet bedelinin de aynı olduğu, sözleşmede senedin teminat olarak alındığının belirtildiği, alacaklı tarafça da sözleşmenin ve senedin sözleşme kapsamında alındığının kabul edildiği, buna göre takip dayanağı senedin teminat senedi olduğu, hükümde vekalet ücreti takdirinin maddi hata ile "1.360,00 TL" yerine "1.1360,00 TL" yazıldığının anlaşıldığı, borçlular vekili tarafından her ne kadar lehlerine hükmedilen vekalet ücretinin nispi olması gerektiği ileri sürülmüş ise de;
 Avukatlık Asgari Ücret Tarifesinin "İcra ve İflas Müdürlükleri ile İcra Mahkemelerinde Ücret" başlıklı 11. maddesinin 3. fıkrasında; icra mahkemesinde takip edilen dava ve duruşmalı işlerde maktu vekalet ücretine hükmedileceği öngörülmüş olup mahkemece takdir edilen vekalet ücretinin nispi vekalet ücreti olamayacağı, öte yandan İİK'nın 169/a-6.maddesinde borçlunun itirazının icra mahkemesince esasa ilişkin nedenlerle kabulü halinde kötü niyeti veya ağır kusuru bulunan alacaklının takip konusu alacağın %20’sinden aşağı olmamak üzere tazminata mahkum edileceği hükmünün düzenlendiği, alacağın varlığı ve miktarının yargılamayı gerektirmesi nedeniyle itiraz kabul edildiğine ve kabul gerekçesi esasa ilişkin bulunmadığına göre alacaklının tazminat ile sorumlu tutulamayacağı, bu nedenle taraf vekillerinin istinaf taleplerinin yerinde görülmediği, ancak İİK'nın 169/a-5. maddesi uyarınca davacı borçlu hakkında takibin durdurulmasına ve alacaklı aleyhine tazminat talebinin yukarıda belirtilen gerekçe nedeniyle reddine karar verilmesi gerekirken mahkemece yazılı gerekçe ile sonuca gidilmesi isabetsiz ise de; anılan bu yanlışlıkların giderilmesi yeniden yargılama yapılmasını gerekli kılmadığı
@@ -197,6 +233,8 @@ gerekçesi ile HMK'nın 353/1-b.2 maddesi gereğince mahkeme kararının kaldır
 Temyiz olunan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 12. HD 2023/1623 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/898265300)
 
 Davacı borçlular vekili dava dilekçesinde; davalı alacaklı tarafından kendilerine karşı bonolara dayalı olarak kambiyo senetlerine mahsus haciz yoluyla yetkisiz icra dairesinde icra takibi başlatıldığını, takipte ...
 
@@ -214,6 +252,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 2004 sayılı Kanun'un 364/2. 
 
 ## Yargıtay 11. HD 2023/1548 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/934507900)
+
 Davalı ... vekili cevap dilekçesinde; davacının, müvekkilinin babası... ile yaşadığını, bu birliktelikten bir çocukları olduğunu, daha sonra davacının başka birisiyle yaşamaya başladığını, bu birliktelik sırasında...'nın davacı şirketteki hisselerinden bir kısmını bedelsiz olarak verdiğini, satmadığını, takibe konulan çeklerle ilgili olarak çekin bir ödeme vasıtası olduğunu, müvekkilinin ilgili çekleri şirketin nakit ihtiyacından dolayı verdiği nakitler karşılığında aldığını, şirketin taşınmaz mal varlığı çok olan ancak nakit yönden sıkışık olan bir şirket olduğunu, takibe konu çekler şirketin borçlarından dolayı veya davacının şirketteki hisseleri alırken vermesi gereken bedel karşılığı düzenlenmiş olduğunu düşündüklerini, fakirlik iddiası ile ilgili olarak 750.000,00 TL'lik hisseyi satın aldığını iddia eden kişinin fakirlik iddiasının inandırıcı olmadığını savunarak davanın reddini istemiştir.
 
 …
@@ -227,6 +267,8 @@ yapılmamış sayılmasına karar verilmiştir.
 Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 12. HD 2023/1403 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/894266100)
 
 Davacı borçlu vekili dava dilekçesinde; takip dayanağı senedin teminat senedi olduğu, taraflar arasındaki, arabuluculuk tutanağında bahsi geçen taşınmaz devrinin gerçekleşmediği, senet metni ve arabuluculuk tutanağının senedin üçüncü kişilere devrini engellediği, Cumhurbaşkanlığı kararnamesi gereğince dövizle ödeme yasağının kararlaştırılmış olduğunu ve alacağın döviz olarak talep edilemeyeceğini, faiz oranlarının hatalı hesaplandığını belirterek takibin iptali ile kötüniyet tazminatına hükmedilmesini talep etmiştir.
 

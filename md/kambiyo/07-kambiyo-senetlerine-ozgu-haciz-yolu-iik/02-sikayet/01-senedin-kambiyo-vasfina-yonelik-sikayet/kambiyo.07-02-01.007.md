@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 16. HD 2023/531 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/879338800)
+
 DELİLLER: İstanbul Anadolu ... İcra Müdürlüğünün ... esas sayılı icra takip dosyasının incelenmesinde; davalı alacaklının, davacı borçlu ve dava dışı borçlu ... Taah. İnş. San. Ve Tic. Ltd. Şti. Aleyhine, ... Bankası Bartın Şubesi'ne ait, ... çek numaralı, keşide yeri İstanbul, keşide tarihi 10/04/2018 (tashihli), 55.000 TL bedelli, keşidecisi ... San. Ve Tic. Ltd. Şti., lehtarı ... A.Ş. Olan, çekin arkasında sırasıyla lehtar ciranta ... A.Ş., ... Ayd. San. Tic.-..., ... A.Ş. Ciro imzaları bulunan çeke dayalı olarak kambiyo senetlerine müstenit icra takibi başlattığı anlaşılmıştır. İstanbul Anadolu 14. İcra Hukuk Mahkemesi'nin 2018/692 Esas-2019/150 Karar sayılı kararından davacı tarafça, takip alacaklısı ... A.Ş. Aleyhine açılan davada, mahkemece ciro sıralamasına göre kendisinin Borçlu ... Ayd. San.
 Tic.-...'ya karşı müracaat sorumlusu durumunda bulunan alacaklının çeki geriye ciro yoluyla alması halinde başkalarına ciro mümkünse de, bu şekilde ciro ile devraldıktan sonra, kendisinin sorumlu olduğu kimselere müracaat borçlusu olarak başvurmasının mümkün olmadığı, geriye ciro ile çeki devralan cirantanın çeki devretmeden önceki durumuna döneceği ve bu şekilde kimlere başvurma hakkı varsa ancak onlara karşı takip yapma hakkına kavuşacağı gerekçesiyle, şikayetin kabulüne, İİK 170/a maddesi uyarınca takibin davacı yönünden iptaline, davacının icra inkar tazminatı talebinin reddine karar verildiği anlaşılmıştır. İlk derece mahkemesince, davaya konu belge aslı üzerindeki imzanın davacının eli ürünü olup olmadığı hususunda grafolog bilirkişiden alınan raporda; "...inceleme konusu çekin arka yüzünde ... Ayd. San. Tic. - ..."yla atfen atılmış ciro imzası ile davacı ...'ya ait karşılaştırma imzaları arasında grafolojik ve kaligrafik tanı unsurları bakımından çok önemli farklılıklar saptandığından, söz konusu ciro imzasının, mevcut karşılaştırma imzalarına kıyasla davacı ...'nın eli ürünü OLMADIĞI kanaatine varıldığı..." görüşüne varılmıştır.
 
@@ -71,6 +73,8 @@ Davacı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun
 
 ## İstanbul BAM 44. HD 2021/966 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/683045900)
+
 Borçtan düşülmeyerek ödeme olgusu ketmedilerek takibe devam edilmesi halinde İİK'nın 71. maddesi kapsamında takibin ilgili tutar nispetinde iptalinin veyahut talikinin şikayet yoluyla icra mahkemesinden istenebileceği de aşikardır. Dolayısıyla eldeki davada HMK'nın 114/1-h bendi anlamında hukuki yarar bulunmadığından aşağıdaki şekilde davanın usulden reddine karar vermek gerekmiştir.'' şeklindeki gerekçeyle davanın hukuki yarar yokluğundan reddine karar verilmiştir. Davacı vekili istinaf dilekçesinde;
 Huzurdaki davada alacaklı davalının istanbul ... icra müdürlüğü ... e. dosyasında asıl alacak olarak 38.400 -TL ve 37.970-TL 'lik 2 adet çeke dayalı olarak kambiyo senedine istinaden takip yaptığını, takip tarihi itibariyle alacaklı davalının müvekkilinden 2 adet çek bedelini bu bedellere mahsuben yapılan 12.750-TL'lik ödemeleri mahsup etmeden icra takibi başlattığını, somut olayda, müvekkili tarafından bu çeklere mahsuben yapılan ve yargılama aşamasında da davalı tarafça kabul edilen 10.000-TL'lik ödeme olduğunu, hal böyle olunca, müvekkilinin icra takibinde yapmış olduğu ödeme kadar borçlu olmadığı yönünde mahkeme nezdinde olumsuz tespit davası (menf tespit davası) açmasında hukuki yararının olduğunu, Mahkemenin aksi yöndeki kararının bu nedenle hukuka aykırı olduğunu, açılan dava yönünden herhangi bir usulü eksiklik bulunmadığını, davanın hukuka uygun olarak açıldığını beyan ederek, kararın kaldırılmasına karar verilmesini talep etmiştir. İnceleme, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun(HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır.
 Dava, kambiyo senedine dayalı olarak yürütülen icra takibinden önce ödenen miktar yönünden borçlu olunmadığının tespitine yönelik menfi davasıdır. İstanbul ...
@@ -83,6 +87,8 @@ Her ne kadar Mahkemece davacı vekiline söz konusu yapılandırmaya ilişkin pr
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Davacı vekilinin istinaf isteminin KISMEN KABULÜNE, 2- 6100 Sayılı HMK'nın 353/1-b/2. maddesine göre İstanbul 14. Asliye Ticaret Mahkemesi 21/04/2021 tarih 2020/498 E. 2021/379 K. sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 17. HD 2020/1455 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/585950900)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece, davalı tarafın takibe konu çekin teminat amaçlı olarak verildiğine yönelik iddiası ispatlanamadığından itirazın kaldırılmasına ve celbedilen kapak hesabına göre davalıya depo emrinin tebliğine karar verildiği, davalı tarafa usulüne uygun şekilde tebliğ edilen depo emrine rağmen verilen süre içerisinde takibe konu miktarın ödenmediği, davalının iflas şartlarının oluştuğu anlaşılmakla davalı şirketin iflasına karar verilmiştir.
 
@@ -100,6 +106,8 @@ Mahkemece, davalı tarafın takibe konu çekin teminat amaçlı olarak verildiğ
 H Ü K Ü M : Gerekçesi yukarıda izah edildiği üzere; 1-Davalı tarafın istinaf başvurusunun sair hususlar incelenmeksizin KABULÜNE, 2-Bakırköy 2. Asliye Ticaret Mahkemesinin 2018/717 E. 2019/809 K. 17/07/2019 tarihli kararının HMK'nun 353/1.a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 17. HD 2020/1117 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/585957700)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece, iddia, savunma ve dosya kapsamına göre; borçlunun beş gün içinde ödeme emrine yönelik olarak itiraz ve şikayet yoluna gitmediği, ödeme emrinin kesinleştiği, usulüne uygun olarak ve tüm kalemleri içeren alacak miktarının depo emrine konu edildiği, hem davalı asil hem davalı vekiline depo emrinin usulüne uygun olarak ayrı ayrı tebliğ edildiği, iflas takibinin kesinleşmesi sonrası yukarıda anılan İİK m.173 hükmü çerçevesinde borcun ödendiğine dair resmi bir belgenin gösterilmediğinden bahisle davanın kabulü ile davalı şirketin iflasına karar verilmiştir.
 

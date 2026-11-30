@@ -174,6 +174,8 @@ HMK m. 359/3 uyarınca; dosya kapsamındaki yazı, belge ve bilgilere, yasaya uy
 
 ## Sakarya BAM 7. HD 2026/362 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199689400)
+
 İlk derece mahkemesince yapılan yargılama ve tüm dosya kapsamı birlikte değerlendirildiğinde; " ... Davanın REDDİNE ...
 
 …
@@ -192,6 +194,8 @@ Zayi nedeniyle çek iptali davasının dinlenebilmesi için, ortada hukuken geç
 
 ## İstanbul BAM 43. HD 2026/361 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199418900)
+
 İLK DERECE MAHKEMESİ KARARI:İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "...Noterlik tarafından tasdik edilen ve aslının aynı olduğu tespit edilen çek için, bu belgenin çek aslı yerine geçecek mahkememizin kabulündedir. Bu nedenle ilk kararımızda da çek aslı davacı tarafından ibraz edilmesi halinde davanın kabulüne karar verileceği bildirilmiştir.
 
 …
@@ -204,6 +208,8 @@ Maddesine göre yabancı devlet makamlarınca hazırlanan resmî belgelerin Tür
 Davaya konu edilen icra takibinin ilamsız icra takibi olması ve bu takip yolunda herhangi bir belge ibraz etmeden alacaklı sadece alacağı olduğunu belirterek dahi borçlu aleyhine icra takibi başlatılabilmesinin mümkün olması nedeniyle kambiyo senetlerine mahsus takipte kambiyo senedinin (çek) aslının sunulması gerektiğine ilişkin İcra ve İflas Kanunu'nun 167.maddesinde yer alan düzenlemenin eldeki uyuşmazlıkta uygulanması mümkün değildir. İcra takibine konu edilen yabancı ülke noteri tarafından aslı gibidir yapılan ve o yerdeki Türk konsolosluğu tarafından onaylanan çekteki imzanın davalı tarafından inkar edilmediği de dikkate alındığında davacının geçerli belgeye dayalı alacak iddiasını kanıtladığı anlaşılmakla mahkemece davanın reddine karar verilmesi isabetli görülmemiştir. Bu nedenle davacı vekilinin bu yöne ilişen istinaf istemi yerinde olup, Dairemizce asıl alacak yönünden davalının icra takibine itirazın iptaline karar vermek gerekmiştir.Diğer yandan davaya konu edilen icra takibinde, çek tazminatı ve işlemiş faiz talep edilmiştir.
 
 ## Ankara BAM 22. HD 2026/357 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199894000)
 
 Mahkemece; senet incelendiğinde, talep sahibi ...'ın aleyhine talepte bulunulan ... ile birlikte müşterek borçlu müteselsil kefil olduğu, hamil sıfatıyla alacaklı olduğuna ilişkin senet arkasında ciro bulunmadığı, borçlular arasındaki iç ilişkinin yargılamaya muhtaç olduğu gerekçesiyle ihtiyati haciz talebinin reddine karar verilmiş, karara karşı talep eden vekilince istinaf yasa yoluna başvurulmuştur.
 

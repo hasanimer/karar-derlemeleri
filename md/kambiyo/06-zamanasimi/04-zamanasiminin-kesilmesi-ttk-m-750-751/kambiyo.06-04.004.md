@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 43. HD 2024/1781 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1100606300)
+
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "Dava, zamanaşımına uğramış bonoya dayalı başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.
 
 …
@@ -40,6 +42,8 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davacı vekilinin is
 
 ## İstanbul BAM 43. HD 2024/1733 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1100601800)
+
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, " ...Davacı dava değerini (harca esas değeri) dava dilekçesinde 157.201,30-TL olarak beyan etmiş, icra takibinde, takip öncesi dönem için 47.201,30-TL faiz talep etmiştir. Mahkememizce re'sen yapılan hesaplamada, davacının 46.832,84-TL takip öncesi döneme ilişkin faiz alacağı olduğu tespit edilmiştir (çekin keşide tarihi 05/02/2016 olup 10 günlük ibraz süresinin bitimini müteakip 16/02/2016 tarihinden icra takip harcının yatırıldığı 17/06/2019 tarihine kadar olan dönem için ticari avans faizi uygulanmış ve icra takip öncesi için faiz hesaplanmıştır).
 
 …
@@ -53,6 +57,8 @@ Keşideci çek üzerindeki imzasını inkar etmemiş, çek bedelini ödediğini 
 HÜKÜM:Yukarıda açıklanan nedenlerle: 1-Davalı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2024/1513 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1085217200)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, " ..uyuşmazlıklık konusu alacak 2007-2008-2009 yıllarında mevcuttur ve yıllar itibariyle ticari kayıtlarda (alacak/borç olarak) devredilmiştir. Alacak 31.12.2009 tarihinde sabitlenmiştir ve hesapta bu tarihten sonra herhangi bir hareketlilik olmamıştır.Dava tarihi olan 14.08.2017 tarihine kadar TBK'nun 147/1-4 maddesinde açıklanan 5 yıllık süre dolmuştur.
 
@@ -72,6 +78,8 @@ KARAR:Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin istinaf başvurusunu
 
 ## İstanbul BAM 43. HD 2024/920 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1059517400)
+
 Maddesinde ise, rücu haklarına ilişkin zamanaşımının, rücu alacaklısının, zararı ve rücu borçlusunu öğrendiği tarihten itibaren, üç ay içinde zarar hakkında rücu borçlusuna bildirimde bulunmuş olması şartıyla; rücu alacaklısına karşı mahkeme kararının kesinleştiği günden, kesinleşmiş mahkeme kararı bulunmayan hâllerde ise, rücu alacaklısının borcu ifa ettiği tarihten itibaren işlemeye başlayacağı düzenlenmiştir. TBK'nın 155/1. Maddesi gereğince, zamanaşımı müteselsil borçlulardan veya bölünemeyen borcun borçlularından birine karşı kesilince, diğerlerine karşı da kesilmiş olur. İlk derece mahkemesince davalı ... Tic.- ... yönünden zamanaşımının kesildiği kabul edilmiş olup, bu halde borçtan müteselsil sorumlu olan diğer davalılar yönünden de zamanaşımı kesilmiş olur.Bunun yanı sıra hasarın ziyaı ve hasarı teslim sırasında belli ise bildirimin teslim edilene yapılması yeterlidir. Somut olayda, 22/09/2011 tarihinde fiili taşıyıcının şoförünün de imzaladığı tutanak bildirim niteliğinde olup, ayrıca bir ihbara gerek bulunmamaktadır. Buna göre, usulüne uygun bildirim bulunduğundan eldeki rücu davasında zamanaşımı mahkeme kararının kesinleştiği günden itibaren işlemeye başlayacaktır.
 Rücuya esas mahkeme kararı ise karar düzeltme aşamasında 19/02/2015 tarihinde kesinleşmiştir. Eldeki dava ise 18/11/2014 tarihinde açılmış olup, müteselsil borçlular davalı fiili taşıyıcı ... San. Ve Tic. Ltd. Şti. ve onun nakliyat sigortası ... Sigorta A.Ş. yönünden dava zamanaşımına uğramamıştır. Davaya konu hasar davalı ... Hafriyat San. Ve Tic. Ltd. Şti.'nin taşıması sırasında meydana geldiğinden zarardan davacıya karşı sorumludur. Davalı ... Sigorta A.Ş. tarafından düzenlenene emtia nakliyat sigorta poliçesi ile sigortalı ... Nakliyat Şirketinin 11/04/2011-2012 tarihleri arasındaki taşımaları teminat kapsamına alınmıştır. Davalı sigorta şirketi gabari dışı yüklemenin gerekli tüm izinlerin alınmış olması şartıyla teminata dahil olduğunu ileri sürmüştür. Ancak bilirkişiler tarafından taşımayı yapan araç için Mersin Serbest Bölge-Tarsus-Adana güzergahında Karayolları Genel Müdürlüğünden özel yük taşıma izin belgesi alındığı tespit edilmiştir.
 
@@ -83,6 +91,8 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; Davacı vekili ve dava
 
 ## İstanbul BAM 13. HD 2024/912 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1036095600)
+
 İcra Müdürlüğü'nün ... esas sayılı 4 tane bonoya dayalı icra takibi olduğu, kambiyo senetlerine özgü icra takiplerine de İİK170/b maddesi yollaması ile İİK71 maddesi uyarınca İİK 33-a maddesinin uygulanabileceği, davacının iş bu davayı açmada hukuki yararının bulunduğu, davacı tarafın icra dosyasının tarafı bulunduğundan, aktif husumetinde bulunduğu, taraflar arasında iş bu davaya konu icra takibi de olmak üzere diğer icra dosyalarının da bulunduğu menfi tespit davası açıldığı, söz konusu dosyada taraf kayıtları incelenerek yargılama yapılarak karar verildiği, iş bu davaya konu uyuşmazlığın zamanaşımının varit olup olmadığına ilişkin olması sebebiyle menfi tespit dosyasının bekletici mesele yapılmasına gerek olmadığı gibi bu dosya yönünden davanın zamanaşımı ile sınırlı olarak değerlendirilmesi gerektiği, İcra takibine dayanak 4 adet bonoda davalı tarafın ciranta, davacının yetkili hamil olduğu , TTK uyarınca cirantalara ilişkin zamanaşımı süresinin 1 yıl olduğu, bonoların düzenleme tarihin 2018 vade tarihlerinin 2019 yılına ilişkin olduğu, icra takibinin 1.11.2019 tarihinde başlatıldığı, ödeme emrinin davacıya 1.11.2019 tarihinde tebliğ edildiği, İcra Hukuk Mahkemesinde
 zamanaşımına ilişkin davanın 30.03.2021 tarihinde açıldığı, davacı hakkında 3.11.2021 tarihine kadar işlem yapılmadığı, taraflar arasında 10.02.2020 tarihli protokol bulunduğu, zamanaşımının kesilmesine/durmasına ilişkin düzenlemelerin TTK ve TBK'da düzenlendiği, TTK'da kambiyo senetlerine ilişkin düzenlemenin özel düzenleme olması ve açıkça TTK 751 de diğer takip borçlusu için kesilen zamanaşımının iş bu dosya davalısı ...'ye sirayet etmeyeceğinden TBK'nın 155.
 
@@ -93,6 +103,8 @@ Maddesinin uygulanmasını mümkün olmadığı, taraflar arasındaki protokolü
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2024/797 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1036941000)
 
 Can sigortaları için bu süre onbeş gündür. Sigortacıya yüklenemeyen bir kusurdan dolayı inceleme gecikmiş ise süre işlemez. Borç muaccel olunca, sigortacı ihtara gerek kalmaksızın temerrüde düşer."1446. maddesi ise: "Sigorta ettiren, rizikonun gerçekleştiğini öğrenince durumu gecikmeksizin sigortacıya bildirir."... Poliçesi Genel Şartları’nın “Zamanaşımı” başlıklı C.6 maddesi “Sigorta sözleşmesinden doğan bütün talepler, hasar tarihinden itibaren iki yılda zamanaşımına uğrar. ” hükmünü içerdiğini, Bunun yanı sıra hukukta zamanaşımını durduran ve kesen durumlar numerus clausus yani sınırlı sayıda olup, zamanaşımının durduğu ve kesildiği haller gerek konu ile ilgili özel kanunlarda gerekse genel kanun olan TBK madde 153 ve 154’te tek tek sayılmış olup yorum yolu ile genişletilemeyeceğini, TBK'nın "C. Zamanaşımının durması" başlıklı 153. maddesi:"Aşağıdaki durumlarda zamanaşımı işlemeye başlamaz, başlamışsa durur:1. Velayet süresince, çocukların ana ve babalarından olan alacakları için.2. Vesayet süresince, vesayet altında bulunanların vasiden veya vesayet işlemleri sebebiyle Devletten olan alacakları için.3. Evlilik devam ettiği sürece, eşlerin diğerinden olan alacakları için.4.
 Hizmet ilişkisi süresince, ev hizmetlilerinin onları çalıştıranlardan olan alacakları için.5. Borçlu, alacak üzerinde intifa hakkına sahip olduğu sürece.6. Alacağı, Türk mahkemelerinde ileri sürme imkânının bulunmadığı sürece.7. Alacaklı ve borçlu sıfatının aynı kişide birleşmesinde, birleşmenin ileride geçmişe etkili olarak ortadan kalkması durumunda, bu durumun ortaya çıkmasına kadar geçecek sürece. Zamanaşımını durduran sebeplerin ortadan kalktığı günün bitiminde zamanaşımı işlemeye başlar veya durmadan önce başlamış olan işlemesini sürdürür."TBK'nın "D. Zamanaşımının kesilmesi" başlıklı 154. Maddesi ise:"Aşağıdaki durumlarda zamanaşımı kesilir:1. Borçlu borcu ikrar etmişse, özellikle faiz ödemiş veya kısmen ifada bulunmuşsa ya da rehin vermiş veya kefil göstermişse.2.
@@ -106,6 +118,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun 6
 
 ## Kayseri BAM 3. HD 2023/2205 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/972924000)
+
 Bu durumda, trafik kazasının meydana gelmesinde kusuru olmayan davacının bilirkişi tarafından tespit edilen maddi tazminatının tamamından müteselsil sorumluluk gereğince, her iki aracın işleteni, sürücüsü ve ZMMS'i, ZMMS'nin poliçe limitini aşan durumlarda varsa İMMS'i davacıya karşı birlikte sorumlu olup, davacı tarafça bunlardan birisine, bir kaçına ya da tamamına karşı dava ve icra takibi yapmakta seçimlik hakka sahip olduğu kanaatine varılmış olmakla, davalı ... Aş. vekilinin, ... plaka sayılı aracın sürücüsünün kusuru oranında tazminattan sorumlu olduğu, tazminatın tamamından sorumlu olmadığı yönündeki istinafının yerinde olmadığı görülmüştür. Dava ve olay tarihinde yürürlükte bulunan 6098 sayılı Türk Borçlar Kanunu'nun 72/1 maddesine göre de zamanaşımı süresi zarar görenin zararı ve tazminat yükümlüsünü öğrendiği tarihten başlayarak 2 yıl ve her hâlde fiilin işlendiği tarihten başlayarak 10 yıldır. Zamanaşımı, alacak hakkının belli bir süre kullanılmaması yüzünden dava edilebilme niteliğinden yoksun kalmasını ifade eder.
 Bu tanımdan da anlaşılacağı üzere zamanaşımı, alacak hakkını sona erdirmeyip sadece onu "eksik bir borç" haline dönüştürür ve "alacağın dava edilebilme özelliği"ni ortadan kaldırır.Türk Borçlar Kanunu’nun 154. maddesi (818 Sayılı BK 133/2) uyarınca, alacaklının dava açmasıyla zamanaşımı kesilir. Ancak zaman aşımının kesilmesi sadece dava konusu alacak için söz konusudur.6098 Sayılı TBK 154. Maddesinde (818 sayılı BK. 133) zamanaşımını kesen nedenler gösterilmiştir. Aynı maddenin 2.fıkrası uyarınca, dava açılması veya icra takibi yapılması zamanaşımını kesen nedenlerdendir.Kanunun 156. maddesi ise, zamanaşımının kesilmesi halinde yeni bir sürenin işlemesi gerektiğini açıkça belirtmiştir.6098 sayılı Türk Borçlar Kanunun 155. maddesi hükmü, "Zamanaşımı müteselsil borçlulardan veya bölünemeyen borcun borçlularından birine karşı kesilince, diğerlerine karşı da kesilmiş olur." kuralını içermektedir. Bu maddeye göre, müteselsil borçlulardan birine karşı zamanaşımının kesilmesi diğer müteselsil borçlulara karşı da zamanaşımını keser. (818 sayılı BK.
 
@@ -115,6 +129,8 @@ Bu tanımdan da anlaşılacağı üzere zamanaşımı, alacak hakkını sona erd
 
 ## İstanbul BAM 44. HD 2023/1718 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981899000)
+
 Dosya kapsamına göre, davacının çek hamili olduğu ve keşideci olan davalıya karşı zamanaşımına uğrayan iki adet çeke dayalı olarak ilamsız icra takibine giriştiği, süresinde yapılan itiraz üzerine takibin durduğu ve eldeki itirazın iptali davasının açıldığı, taraflar arasında temel ilişki bulunmadığı, çekin zamanaşımına uğraması sebebiyle kambiyo hukukuna dayalı müracaat hakkının kalmadığı ancak bu durumda müracaat hakkını yitiren hamilin alacağına kavuşabilmesi için süresi içerisinde TTK'nın 818. madde atfıyla çeklerde uygulanması gereken 732. Maddesi (6762 sayılı TTK m.644) gereğince sebepsiz zenginleşme hükümleri doğrultusunda keşideciden alacağını talep edebilir. TTK 732/4. maddesine göre,hamilin keşideciye karşı sebepsiz zenginleşmeye dayalı olarak çekin zamanaşımı süresi dolduktan sonra (1) yıl içinde talep ve dava hakkı bulunmaktadır.
 
 Çekler için zamanaşımı süresinin , 6762 Sayılı TTK'nın 726. maddesini değiştiren 6273 Sayılı Kanun'un 7. maddesinin yürürlüğe girdiği 03.02.2012 tarihinden önce ibraz süresi dolan çeklerde 6 ay, ibraz süresi bu tarihten sonra dolan çeklerde ise 3 yıl olduğu, somut olayda; çeklerin 09.08.2008 06.09.2008 keşide tarihli oldukları , 6762 Sayılı TTK'nın 708. maddesi gereği ibraz süresinin 10 gün olduğu buna göre , zamanaşımı süresinin 6 ay olduğu, TTK'nın 662. maddesinde zamanaşımını kesen sebeplerin; dava açılması, takip talebinde bulunulması, davanın ihbar edilmesi veya alacağın iflas masasına bildirilmesi şeklinde sınırlı olarak sayıldığı, yine TTK'nın 663. maddesi gereğince zamanaşımı kesilince son işlem tarihinden itibaren müddeti aynı olan yeni bir zaman aşımının işlemeye başlayacağı, ayrıca alacaklının takibin devamını sağlayıcı nitelikte her takip işlemi ile zamanaşımının kesildiği ve yeni bir sürenin işlemeye başladığı, icra dosyasında en son işlemin yapıldığı 10/12/2010 tarihinde zamanaşımı süresinin kesildiği ancak 09/05/2016 tarihine kadar zamanaşımını kesen takip işlemi yapılmadığından çeklerin 6 aylık sürenin dolduğu 10.06.2011 tarihinde zamanaşımına uğramış olduğu,
@@ -123,6 +139,8 @@ davalının zamaaşımı def'inde bulunduğu, bu itibarla 6762 sayılı TTK 'nı
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Usûl ve yasaya uygun İstanbul 6. Asliye Ticaret Mahkemesi'nin 17/06/2020 tarih ve 2019/405 E. 2020/337 K. sayılı kararına karşı davacı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 40. HD 2023/1599 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043541500)
 
 Davacı vekili dava dilekçesinde özetle; davalı ... Sigorta AŞ'ye trafik sigorta poliçesi ile sigortalı davalı işleten ...Kiralama AŞ'ye ait davalı...in sevk ve idaresindeki ... plakalı aracın, müvekkiline ait ...plakalı araca çarpması sonucu maddi hasarlı trafik kazası meydana geldiğini, kaza sonrasında taraflarca tutulan Kaza Tespit Tutanağı, değişen ve onarılan parçaların incelenmesinde müvekkiline ait araçta büyük ölçüde maddi hasar meydana geldiğini, değer kaybının .... plakalı aracın trafik sigorta poliçesini tanzim eden ... Sigorta AŞ'den ve aracın Kasko (İhtiyari Mali Sorumluluk) Sigortası poliçesini tanzim eden ...
 

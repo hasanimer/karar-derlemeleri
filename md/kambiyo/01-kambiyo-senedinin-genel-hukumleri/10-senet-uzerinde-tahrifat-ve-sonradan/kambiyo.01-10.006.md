@@ -44,6 +44,8 @@ Zaman aşımı süresi poliçenin zaman aşımına uğradığı tarihi takip ede
 
 ## İstanbul BAM 16. HD 2025/700 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1142723100)
+
 GEREKÇE: Dava, menfi tespit talebine ilişkindir.İnceleme, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır. İlk derece mahkemesince yapılan yargılama sonucunda, yukarıda yazlı şekilde davanın reddine kısmen kabulüne karar verilmiştir. Karar davacı vekili ve davalı vekili tarafından istinaf edilmiştir.İlk derece mahkemesince bono üzerinde tahrifat iddiasına ilişkin raporlar arasındaki çelişkinin giderilmesi amacıyla alınan 28/02/2023 tarihli bilirkişi raporunda, senet üzerinde tahrifat incelemesinin büyüteçin yanında Photoshop, Illustrator gibi programlarla digital ortamda inceleme yapıldığı belirtilmiştir. Yerleşik Yargıtay uygulamalarına göre bu hususta yapılacak bilirkişi incelemesinin, konunun uzmanınca ve yeterli teknik donanıma sahip bir laboratuvar ortamında, optik aletler ve o incelemenin gerektirdiği diğer cihazlar kullanılarak, yapılması gerekmektedir.
 Bu nedenle raporlar arasındaki çelişkinin giderilmesi için davaya konu bononun düzenleme ve vade tarihlerinde tahrifat bulunup bulunmadığı hususunda, yeterli teknik donanıma ve laboratuvara sahip Emniyet, Jandarma veya Üniversitelerden seçilecek bilirkişi heyetinden rapor alınması gerekirken, denetime ve hüküm kurmaya elverişli olmayan 28/02/2023 tarihli raporun hükme esas alınması doğru görülmemiştir. İlk derece mahkemesince davalının haksız ihtiyati tedbir sebebiyle uğradığı zararın karşılığı 62.780,62-TL’nin davacıdan tahsiline karar verilmiştir. Kabule göre, davalı tarafından haksız ihtiyati tedbir iddiasına dayalı usulüne göre açılmış ve harcı yatırılmış bir karşı dava olmadığı halde, ihtiyati tedbir nedeniyle davalı lehine 62.780,62-TL’ye hükmedilmesi doğru görülmemiştir. Açıklanan nedenlerle davacı vekilinin istinaf itirazlarının kısmen kabulü ile HMK’nın 353/1-a-6. maddesi gereğince yerel mahkeme kararının kaldırılmasına, davanın yeniden görülmesi için dosyanın kararı veren mahkemeye gönderilmesine, kaldırma sebep ve şekline göre, davacı vekilinin sair istinaf itirazlarının bu aşamada incelenmesine yer olmadığına karar vermek gerekmiştir.
 Teminatın iadesi/ödenmesi, iadesinin/ödenmesinin reddine dair kararlar, HMK'nın 341.maddesindeki istinafa tabi kararlar arasında sayılmadığından, davalı vekilinin teminatın davalıya ödenmesinin reddine dair 26/07/2023 ve 11/08/2023 tarihli ek kararlara karşı yaptığı istinaf talebinin usulden reddine; yukarıda yazılı kaldırma sebep ve şekline göre, davalı vekilinin kötü niyet tazminatı talebine ilişkin sai istinaf itirazlarının bu aşamada incelenmesine yer olmadığına karar vermek gerekmiştir.
@@ -51,6 +53,8 @@ Teminatın iadesi/ödenmesi, iadesinin/ödenmesinin reddine dair kararlar, HMK'n
 HÜKÜM: Gerekçesi ayrıntılı kararda açıklandığı üzere; 1-Davacı vekilinin istinaf isteminin kısmen kabulüne, 2-Bakırköy 6.Asliye Ticaret Mahkemesi'nin 11/04/2023 gün ve 2021/341 Esas, 2023/ 343 Karar sayılı kararının 6100 sayılı HMK'nın 353/1-a-6 maddesi gereğince KALDIRILMASINA …
 
 ## Ankara BAM 22. HD 2025/696 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1153531900)
 
 Mahkemece; davaya konu senedin kambiyo senedi vasfında olduğu çifte vade bulunmadığı, bedelsizlik , anlaşmaya aykırı doldurulduğu iddiasının usulüne uygun delillerle ispatlanamadığı gerekçesiyle davanın reddine karar verilmiş, hükme karşı davacı vekilince istinaf yasa yoluna başvurulmuştur.
 
@@ -86,6 +90,8 @@ Karar sayılı iddianamesi ile, sanık ...'in katılan ...'in kendisine vermiş 
 
 ## Ankara BAM 22. HD 2025/247 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129239700)
+
 Mahkemece, imzaya itiraz edilmiş olmasının ihtiyati hacze yapılacak itiraz sebepleri arasında da sayılmadığı, İİK m.257/1 şartlarının somut olayda oluştuğu gerekçesiyle itirazın reddine karar verilmiş, karar itiraz eden vekili tarafından istinaf edilmiştir.
 
 …
@@ -93,6 +99,8 @@ Mahkemece, imzaya itiraz edilmiş olmasının ihtiyati hacze yapılacak itiraz s
 Talep konusu bononun teminat bonosu olduğu, ön ve arka yüzde yer alan ibarelerin bunu doğruladığı, ayrıca üzerinde tahrifat yapılarak sonradan anlaşmaya aykırı olacak şekilde doldurulduğu, mahkemece hatalı olarak iki kez vekalet ücretine hükmedildiği bildirilerek ilk derece mahkemesi kararının kaldırılmasını istemiştir.
 
 ## İstanbul BAM 16. HD 2025/239 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1115947800)
 
 İLK DERECE MAHKEMESİ KARARI: İlk derece mahkemesince yapılan yargılama sonucunda, İstanbul Adli Tıp Kurumu Fizik İhtisas Dairesi tarafından düzenlenen rapor ile dava konusu çeklerin vade ve bedel kısmında tahrifat yapıldığının sabit olduğu, davacının bedele ilişkin bir tahrifat iddiasının bulunmadığı, çekin tahrifat öncesindeki halinin geçerli olduğu, davacı tarafından sunulan orijinal çek görüntüsü ile adli tıp kurumu raporu birlikte değerlendirildiğinde, keşide tarihleri tahrif edilen çeklerin geçerli olan keşide tarihlerinden önce bankaya ibraz edildikleri bu hali ile yapılan ibrazın geçersiz olduğu ve davacıya karşı kambiyo senetlerine mahsus haciz yolu ile takip yapılamayacağı gerekçesiyle, davanın kabulü ile davacının ( Eski İstanbul ...
 
@@ -114,6 +122,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalı vekilinin istinaf talebinin
 
 ## İstanbul BAM 16. HD 2025/150 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1110050600)
+
 İLK DERECE MAHKEMESİ KARARI: İlk derece mahkemesince yapılan yargılama sonucunda, davanın reddine karar verilmiş, davacıların istinafı üzerine verilen bu karar; Dairemizin 2020/1302 E. - 2020/2336 K. sayılı ilamı ile kaldırılmıştır. İlk derece mahkemesince Dairemizin kaldırma kararı sonrası yapılan yargılama sonucunda; takibe ve davaya konu olan ...bank Beylikdüzü şubesine ait keşidecisi dava dışı ..
 
 …
@@ -125,6 +135,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacı vekilinin istinaf isteminin
 
 ## Ankara BAM 22. HD 2025/138 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1121315100)
+
 Davalı ... İnş. … Ltd.Şti davaya cevap vermemiştir.
 
 …
@@ -133,6 +145,8 @@ Birleşen Ankara 12. Asliye Ticaret Mahkemesi'nin 2015/767 Esas sayılı dosyas�
 2013/400 K. sayılı kararı uyarınca somut olay değerlendirildiğinde anılan çek yönünden zamanaşımı süresinin dolmadığı, bu çek yönünden de davanın kayıt kabule dönüştüğü gözetilerek bir karar verilmesi gerektiği anlaşılmıştır.
 
 ## İstanbul BAM 16. HD 2025/129 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1111131200)
 
 İLK DERECE MAHKEMESİNİN KARARI: İlk derece mahkemesinin 14.08.2024 Tarihli ara kararında; "..Davacı taraf dosyaya İstanbul CBS nin 2021/66027 soruşturma sayılı dosyasında alınan Dr. ..., Dr. ... ve ...'nun düzenlediği 06/05/2024 tarihli bilirkişi raporunu sunmuştur. Mahkememiz dosyasında Adli Tıp uzmanı Prof Dr ...in düzenlediği 04/07/2024 tarihli bilirkişi raporu alınmıştır.Mahkememizce İstanbul CBS nin 2021/66027 sor sayılı dosyası uyap üzerinden getirtilmiştir.
 
@@ -143,6 +157,8 @@ GEREKÇE Dava, menfi tespit istemine ilişkindir. Dairemiz önüne gelen uyuşma
 HÜKÜM: Gerekçesi ayrıntılı kararda açıklandığı üzere; 1-6100 sayılı HMK'nın 353/1-b-1 maddesi gereğince, davalı ... vekilinin yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2025/112 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1110023700)
 
 DELİLLER: İstanbul Anadolu ... İcra Müdürlüğü'nün ... Esas sayılı takip dosyasının incelenmesinde; davalı ... tarafından davacı ... aleyhine 150.000,00-TL asıl alacak, 6.774,66-TL işlemiş faiz olmak üzere toplam 156.774,66-TL'nin tahsiline yönelik 11/01/2016 tarihinde kambiyo senetlerine mahsus icra takibi başlatıldığı, davacı tarafından 13/04/2016 tarihinde icra takibine itiraz edildiği anlaşılmıştır. Dava konusu senedin incelenmesinde; davacı ...'nin keşideci, davalı ...'nun lehtar olduğu, arkasında ...'nun cirosunun bulunduğu ve davalı ...'ın son hamil olduğu, rakam ve yazı ile bedelinin 150.000,00-TL olarak yazıldığı ve vadesinin 07/08/2015 olduğu görülmüştür. İstanbul Adli Tıp Kurumu Fizik İhtisas Dairesi'nden alınan 14/12/2023 tarihli, ... numaralı bilirkişi raporu incelendiğinde; "...
 İnceleme konusu senet ön yüzde borçluya atfen atılı imzalar ile ...'nin mukayese imzaları arasında; tersim biçimi, işleklik derecesi, alışkanlıklar, istif, eğim, doğrultu, seyir, hız ve baskı derecesi bakımından uygunluk ve benzerlikler saptandığından söz konusu imzaların ...'nin eli ürünü olduğu, İnceleme konusu senette sorulduğu üzere miktarın rakamla belirtildiği bölümde herhangi bir tahrifat saptanamadığı, İnceleme konusu senet ön yüz "..." ibaresindeki "..." harfinin üst çizgisi bir kalem, diğer tüm ön yüz yazıları ve borçluya atfen atılı imzalar farklı fiziki evsafta ikinci bir kalem ile yazılmış olduğu, İnceleme konusu senet ön yüz yazıları ve özellikle sorulduğu üzere "150.000" ibaresi ile ...'nun mukayese yazıları arasında; tersim biçimi, işleklik derecesi, alışkanlıklar, istif, eğim, doğrultu, seyir, hız ve baskı derecesi bakımından uygunluk ve benzerlikler saptandığından söz konusu yazıların ...'nun eli ürünü olduğu..." yönünde görüş bildirildiği tespit edilmiştir.
@@ -177,6 +193,8 @@ Sayılı kararı da aynı yöndedir.) Yerel mahkemce, Findeks aracılığı ile 
 
 ## İstanbul BAM 17. HD 2025/35 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108058000)
+
 İLK DERECE MAHKEME KARARI:İlk derece mahkemesince; davacı ile müflis arasında imzalanan genel kredi sözleşmesinin 11.1 maddesinde, müşteri, bankanın 3. kişilere her ne sebeple olursa olsun ödediği paraların tamamını derhal ve nakten bankaya ödeyecek ve banka çekin veya belgelerin sahte veya tahrif edilmiş olmasıyla ilgilenmeksizin ödenen çek bedellerinin müşteri hesabına borç kaydedileceği belirtildiğinden davacı bankanın yasa gereği ödemekle yükümlüğü olduğu ve ödediğini delillendirebildiği çekler için davanın asıl alacak üzerinden kısmen kabulüne;
 İİK'nın 195/1-2. maddesine göre "İflasın açıldığı güne kadar işlemiş faiz ile takip masrafları anaya zammolunur." cümlesinden hareketle iflasın açılması ile ipotekle temin edilen alacaklar hariç, diğer alacakların muaccel hale geleceği ve iflasın açıldığı tarihe kadar işleyen faizler ve takip masraflarının da asıl alacağa eklenerek (tahsil harcı bu hesaplama dışında bırakılarak) kapak hesabı yapılıp davacının alacağı belirlenmek suretiyle bu bedel üzerinden kayıt kabul kararı verileceğinden kabul edilen asıl alacak üzerinden hesaplanan icra vekalet ücreti ve başvurma harcının masaya kayıt ve kabulü ile, davacı tarafından ihtar tarihinden itibaren faiz talep edilmiş ise de, ihtarın usulüne uygun tebliğ edilmemesi sebebiyle faiz talebinin reddine karar verilmiş olup "Davanın kısmen kabulüne, 21,15 TL başvurma harcı, 3.600,00 TL vekalet ücreti ve 30.000,00 TL asıl alacak olmak üzere toplam 33.621,15 TL alacağın Gebze ... İcra Dairesinin 2014/1 sayılı iflas masasına kayıt ve kabulüne fazlaya ilişkin istemin reddine" şeklinde hüküm tesis edilmiştir.
 
@@ -185,6 +203,8 @@ Sayılı kararı da aynı yöndedir.) Yerel mahkemce, Findeks aracılığı ile 
 HÜKÜM:Gerekçesi yukarıda açıklandığı üzere,1-Davacı vekilinin istinaf başvurusunun KABULÜNE, Gebze Asliye Ticaret Mahkemesinin 2015/406 Esas, 2017/945 Karar sayılı ve 22/12/2017 tarihli kararının HMK'nun 353/1-b.2 maddesi gereğince KALDIRILMASINA …
 
 ## İzmir BAM 11. HD 2025/7 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107439900)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ :
 Mahkemece iddia, savunma ve tüm dosya kapsamına göre, davalı tarafça İzmir 12.İcra Hukuk Mahkemesinin 2021/763 Esas ve 2022/385 Karar sayılı dosyasında verilen karar nedeniyle derdestlik itirazında bulunmuş ayrıca görevli mahkemenin icra hukuk mahkemesi olduğundan bahisle görev itirazında bulunulmuş ise de, icra mahkemesinin önüne gelen itiraz ve şikayetleri icra ve iflas kanununda düzenlenen özel usul kurallarını uygulayarak takip hukuku bakımından kesin hükme bağladığından anılan mahkemenin kararlarının kural olarak maddi anlamda kesin hüküm niteliği taşımadığı, bu nedenle borca veya imzaya itirazın incelenmesi sırasında sahtelik iddiasına dayalı olarak genel mahkemelerde açılan davaları bekletici mesele yapamayacağı gibi takibin durdurulmasına da karar veremeyeceği sadece İİK 169/a-2 maddesi uyarınca itirazın esası hakkındaki kararına kadar icra takibinin muvakkaten durdurulmasına karar verilebileceği, icra mahkemesince takibe konu alacakla ilgili bir karar verilmiş olmasının aynı alacak hakkında genel mahkemelerde dava açılmasına engel oluşturmayacağından davalı vekilinin derdestlik itirazının yerinde görülmediği, yine davanın kambiyo senedinden kaynaklanan menfi tespit davası

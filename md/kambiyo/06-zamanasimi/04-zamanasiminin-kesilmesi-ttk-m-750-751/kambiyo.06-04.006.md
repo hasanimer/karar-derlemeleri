@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2021/661 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/671600500)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece, " davalının zaman aşımı definin Ticaret Kanunun 1268 mad. BK 133/1 ve 135/2 mad. uyarınca reddine karar verilmiştir.
 
 …
@@ -41,6 +43,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalı vekilinin istinaf başvurus
 
 ## İstanbul BAM 17. HD 2019/850 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/498061500)
+
 İLK DERECE MAHKEMESİ KARARI;Mahkemece, davacı işyerinin, Kobi Paket Sigorta Poliçesi ile sigortalandığı işyerinde, 27.05.2013 tarihinde kaynak makinasından çıkan kıvılcım nedeniyle alevlerin kısa sürede işyerini sardığı, davacı şirketin 18.07.2013 tarihinde meydana gelen hasar nedeniyle 08.02.2018 tarihinde dava açtığı, davanın 2 yıllık zamanaşımı süresi içinde açılmadığı, davacı yanın yurt dışında olması halinin zamanaşımını kesen bir durum olmadığı gibi zamanaşımı süresinin davalının olumsuz tutum ve davranışları nedeniyle olduğuna dair bir delilde mevcut olmadığı, bu durumda dava tarihine kadar zamanaşımı süresinin dolduğu gerekçesiyle davanın zamanaşımı nedeniyle reddine karar verilmiştir.
 
 …
@@ -52,6 +56,8 @@ Somut olayda iddia edildiği üzere, yurt dışında yaşamak gibi durumlara yer
 Davalı vekili, alacak miktarının belirli olduğunu, fazlaya dair haklarının saklı tutulması neticesinde kısmi dava açılmasına muvafakatları olmadığını, dava miktarının ve harcın tamamlattırılmasını talep etmiştir. Davacı vekili cevaba cevap dilekçesinde, zarar miktarının taraflarınca belirlenen bir zarar olmadığını, zararın belirlenmesinin yargılamayı gerektirdiğini bu nedenle kısmi dava açılmasının hukuka uygun olduğunu, davalı tarafın İtirazının reddi gerektiğini beyan etmiştir.Mahkemece, taraf vekillerinin hazır olduğu, 05.06.2018 tarihli ön inceleme duruşmasının “2” nolu ara kararında, yapılan ekspertiz incelemesi ve davacının bu miktara dava dilekçesinde yer vermiş olduğu gerekçesiyle, peşin yatırılan harcın mahsubu ile 3.064,65 TL eksik 1/4 pesin harcın yatırılması için kesin süre verilmiş, aksi halde Harçlar Kanunun 28,30 maddelerinin uygulanmasına karar verileceği belirtilmiştir. Davacı vekili ise, celse ara kararı gereğince belirlenen harcı, 04.07.2018 tarihinde yatırarak, mutemet alındı makbuzunu aynı tarihli dilekçeye ekli olarak dosyaya ibraz etmiştir.
 
 ## İstanbul BAM 13. HD 2019/494 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/492081400)
 
 Davacı vekili, davalı ... davacı ... acentesi olan dava dışı ... ait ... Sigorta aracılık hizmetlerine bağlı olarak ... Sigorta Acentelik Hizmetleri unvanıyla davacı müvekkilinin tali acenteliğini yaptığını, davalının bu acenteliği aşamasında sigorta müşterilerinden tahsil ettiği ve müvekkili şirkete ödemekle yükümlü olduğu prim ve komisyonları ödemediğini, bunun üzerine dava dışı ... davalı tarafından namına keşide edilen ...
 

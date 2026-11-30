@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2026/150 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191390700)
+
 Davalı vekili cevap dilekçesinde özetle; sigortalı inşaatta meydana gelen hasar poliçe teminatına girmediğini, sigortalı inşaatta meydana gelen hasar ...Sigortası Genel Şartları A4-h maddesi gereği teminat dışı olduğunu, eksper tarafından hazırlanan raporda istinat duvarının stabil olmadığı ve hasarın meydana gelmesinde istinat duvarının hatalı tasarlanmış olmasının yakın sebep olduğu sonuç ve kanaatine ulaşıldığını ancak davalı nezdinde düzenlenen poliçe ile ... numaralı tasarımcı rizikosu ek teminatının verilmiş olup, bu teminata göre her ne kadar tasarlanan istinat duvarı teminata girmemekteyse de hatalı tasarlanan duvarın kayması sonucu doğru imal edilmiş dolgu malzemelerinin atılma masrafının ilgili limit dahilinde teminat kapsamında değerlendirildiğini, kesinlikle davayı kabul anlamına gelmemekle birlikte, davalı tarafından duvarın kayması sonucu oluşan toprağın atılma masrafı olan 34.643,00TL tazminat miktarının sigortalı davacıya ödenerek tüm sorumluğun yerine getirildiğini beyanla davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -40,6 +42,8 @@ Dosya içindeki evraklarda sigortalının hasar talebinin 333.381,00 TL olduğun
 Davacı vekilinin istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 353/1.b.l bendi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2024/983 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1050898100)
 
 Dava, inşaat all risk sigorta poliçesinden kaynaklanan hasar bedelinin tahsili için başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.
 

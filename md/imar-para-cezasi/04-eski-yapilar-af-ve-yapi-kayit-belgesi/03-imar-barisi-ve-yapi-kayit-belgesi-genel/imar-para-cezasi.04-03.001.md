@@ -91,6 +91,8 @@ Anılan İdare Dava Dairesi kararının, temel para cezasına aynı fıkranın (
 
 ## Danıştay 13. D. 2025/1086 E., 2025/2708 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180926100)
+
 Dava konusu Cumhurbaşkanı kararından çok önce uyuşmazlığa konu taşınmazda bulunan yapıya ilişkin olarak alınan yapı kayıt belgesinin bulunduğu, Ankara Çevre, Şehircilik ve İklim Değişikliği İl Müdürlüğünce yapılan düzeltme sonrasında ... tarihli yeni belgenin verildiği, devamında ... tarihinde yapı kayıt belgesinin iptal edildiği, iptale ilişkin işleme karşı açılan davanın derdest olduğu, bu arada Özelleştirme İdaresi Başkanlığınca ... tarihinde taşınmazın satışa çıkarılması üzerine bakılan davanın açılması gerektiği, taşınmazın yapı kayıt belgesi alınmasından sonra özelleştirme kapsam ve programına alındığı, kararın kamu yararına hizmet etmediği, taşınmazın satışı durumunda Özelleştirme İdaresi Başkanlığı gelir elde edecekken, kendisine doğrudan satışı durumunda ise hem Hazinenin gelir elde edeceği hem de hukuka uygun bir işlem yapılmış olacağı ileri sürülmektedir.
 
 …
@@ -102,6 +104,8 @@ Bu itibarla, her ne kadar davacı tarafından taşınmazın özelleştirme kapsa
 İdare Mahkemesinin aktarılan ... sayılı esasına kayden 2577 sayılı Kanun'un 20/A maddesinin ikinci fıkrasının (a) bendi uyarınca 30 günlük süre içerisinde dava açılmış ise de, Mahkemenin ... tarih ve E:..., K:... sayılı dilekçenin reddine ilişkin 10/12/2024 tarihinde tebliğ edilen kararı üzerine 2577 sayılı Kanun'un 15. maddesinin birinci fıkrasının (d) bendi uyarınca 30 günlük dava yenileme süresi geçtikten sonra 28/04/2025 tarihinde açılan davanın süre aşımı nedeniyle esasının incelenme imkanı bulunmamaktadır.
 
 ## Danıştay 4. D. 2024/213 E., 2025/2392 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161228600)
 
 Davacı şirket tarafından, ... Valiliği Çevre ve Şehircilik İl Müdürlüğü'nün ... Belediyesine yazmış olduğu ... tarih ve ... sayılı yazıda, başvuru sahibince e-devlet platformu üzerinden söz konusu sistemsel yazılım çalışmalarının tamamlanmasına müteakip 805,00 m² olarak belirtilen yapının 1.000,00 m² olacak şekilde düzeltilerek güncellemesinin yapılmasının istenilmesi üzerine, belirtilen bu eksikliğin 15 gün içinde giderilmesi, aksi halde işyeri açma ve çalışma ruhsatının iptal edileceğine ilişkin ... Belediye Başkanlığı Ruhsat ve Denetim Müdürlüğü'nün ... tarih ve ... sayılı işleminin iptali istenilmiştir.
 
@@ -128,6 +132,8 @@ Dosyanın incelenmesinden;... tarih ve... belge nolu yapı kayıt belgesine isti
 Temyize konu ... Bölge İdare Mahkemesi ...İdare Dava Dairesinin ... tarih ve E:... K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2025/39 E., 2025/2281 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192714600)
 
 İstanbul ili, Fatih ilçesi, ... Mahallesi, ... Cad. No:... adresindeki iş yerinde kiracı olan davacı tarafından, disko gece kulübü olarak iş yeri açma ve çalışma ruhsatının verilmesi istemiyle yapılan 24/04/2019 tarihli başvurunun zımnen reddine ilişkin işlemin iptali istenilmiştir.
 

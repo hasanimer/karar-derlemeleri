@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2020/7833 E., 2023/4207 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1000984300)
+
 Nazım ve uygulama imar planlarının uyuşmazlık konusu alanı kapsayan 1/100.000 ölçekli Mersin-Adana Çevre Düzeni Planının enerji üretim ve depolama alanlarına dair hükümlerine ve 1/50.000 ölçekli İskenderun Körfezi (Adana-Mersin-Hatay) Bütünleşik Kıyı Alanları Planına da aykırı olduğu, nazım imar planı hükümlerinin sadece uygulama imar planı hükümlerine bağlandığı, imar planlarının 2009/10 sayılı Orman ve Su İşleri Bakanlığının Deniz Kaplumbağalarının Korunmasına Yönelik Genelgesinin hükümlerini de ihlal ettiği, deniz kaplumbağası yuvalama alanı üzerinde bir kömürlü termik santrale yönelik kazıklı iskele ve kıyı yapıları önerilmesinin açıkça Genelgeye aykırı olduğu, Genelgede belirtilen Sugözü-Akkum kumsalı deniz kaplumbağası koruma alanlarının 1/100.000 ölçekli çevre düzeni planında gösterilmediği, Orman ve Su İşleri Bakanlığı 7.
 
 …
@@ -34,6 +36,8 @@ ve Ortadoğuya açılan kapı durumunda olması, Yumurtalık-Ceyhan Bölgesinin 
 Her ne kadar, özel endüstri bölgesi ilan edilen alanlarda imar planlarını onaylama yetkisi 4737 sayılı Kanuna göre Sanayi ve Teknoloji Bakanlığında ise de, dava konusu 1/5000 ölçekli nazım ve 1/1000 ölçekli uygulama revizyon imar planları, planlama alanı özel endüstri bölgesi ilan edilmeden onaylandığından, dava konusu imar planlarının tesis edildikleri tarih itibariyle tabi oldukları mevzuata göre hukuka uygunluk denetimine tabi tutulmaları gerekmektedir.
 
 ## Danıştay 6. D. 2021/8958 E., 2022/1070 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/763546100)
 
 …
 
@@ -55,6 +59,8 @@ tamamlanmış konut alanları kapsamında kalan alanın konut ve kentsel bölges
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:...
 
 ## Danıştay 6. D. 2021/10078 E., 2022/1005 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/787011500)
 
 …
 
@@ -80,6 +86,8 @@ Dava konusu işlemin, yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme
 
 ## Danıştay 6. D. 2021/7688 E., 2021/14502 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/739897100)
+
 …
 
 … İdare Mahkemesinin … tarihli, E:.., K:… sayılı kararında, yerinde yaptırılan keşif ve bilirkişi incelemesi sonucunda düzenlenen raporlar da ve dosyanın birlikte değerlendirilmesinden, davacı şirket tarafından Liman Alanı 1/5000 ölçekli Nazım İmar Planı ile 1/1000 ölçekli Uygulama İmar Planına ilave olarak işlenmesi istenilen 37.000 m2'lik dolgu alanın davacı şirketin kullandığı iskele ile proje ve alan bütünlüğü sağladığı, plan değişikliği talebinin üst ölçekli planlara uygun olduğu, gemi simülasyonu alanında uzman üniversite hocalarından oluşan bilirkişi heyetince hazırlanan raporda da belirtildiği üzere dolgu alanının seyrüsefer ve deniz güvenliği açısından herhangi bir risk oluşturmadığı anlaşıldığından dava konusu işlemlerde hukuka ve mevzuata uyarlık bulunmadığı sonucuna varılmıştır.
@@ -95,6 +103,8 @@ Dava konusu işlemlerin yukarıda belirtilen gerekçeyle iptaline ilişkin Mahke
 
 ## Danıştay 6. D. 2020/9035 E., 2021/13633 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/743647600)
+
 …
 
 .... İdare Mahkemesinin ...tarih ve E:..., K:...sayılı kararıyla; yerinde yaptırılan keşif ve bilirkişi incelemesi üzerine düzenlenen raporun ve dosyanın birlikte incelenmesinden, sağlık tesisi ile eğitim kampüsü alanının tüm kentliye ve bölgeye hizmet verecek donatı alanı olduğu, çevre düzeni planında bulunan kentsel ve bölgesel sağlık tesisleri ile eğitim tesisleri alanında planlanması gerektiği, bu yönüyle üst ölçekli plana aykırı olduğu sonucuna varıldığı gerekçesiyle dava konusu işlemlerin iptaline karar verilmiştir.
@@ -108,6 +118,8 @@ KARAR DÜZELTME TALEP EDENİN İDDİALARI: Davacı tarafından, dava konusu imar
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin …
 
 ## Danıştay 6. D. 2020/829 E., 2021/13632 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/743646500)
 
 …
 
@@ -125,6 +137,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin, .... İdare Mahkemes
 
 ## Danıştay 6. D. 2020/7393 E., 2021/13630 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/746734500)
+
 …
 
 … İdare Mahkemesince, yerinde yaptırılan keşif ve bilirkişi incelemesi üzerine düzenlenen raporun ve dosyanın birlikte incelenmesinden, sağlık tesisi alanının tüm kentliye ve bölgeye hizmet verecek donatı alanı olduğu, çevre düzeni planında bulunan kentsel ve bölgesel sağlık tesisleri alanında planlanması gerektiğinden, dava konusu imar planlarının üst ölçekli plana aykırı olduğu, taşınmazın içinde yer aldığı sağlık tesisi alanının dışında mahalle ölçeğinde ilköğretim tesis alanı, kreş, çocuk parkı ve benzeri kullanımların açık yeşil alan sistemi ve ulaşım aksıyla birlikte düşünülerek yeniden dağılımının şehircilik ilkelerine, planlama esaslarına ve kamu yararına daha uygun olacağı sonucuna ulaşıldığı gerekçesiyle dava konusu işlemin iptaline karar verilmiştir.
@@ -138,6 +152,8 @@ KARAR DÜZELTME TALEP EDENİN İDDİALARI : Davacı tarafından, dava konusu ima
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin … İdare Mahkemesinin … tarih ve E:…
 
 ## Danıştay 6. D. 2020/7379 E., 2021/13629 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/743719600)
 
 …
 
@@ -153,6 +169,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin …
 
 ## Danıştay 6. D. 2018/6863 E., 2021/13622 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/744688000)
+
 …
 
 ... İdare Mahkemesince, dava konusu imar planları ile getirilen sağlık tesisi alanının üst ölçekli 1/25.000 ölçekli il çevre düzeni planına aykırı olduğu, bu alanlara dayanak teşkil eden kurum yazılarının planlamaya esas kurum görüşleri olmadığı gibi diğer kurumlardan da görüş alınıp alınmadığının belirlenemediği, plan süreci tamamlanmadan muhtelif tarihli belediye meclis kararları ile yeni imar planları onaylandığı, bu haliyle dava konusu imar planlarının planlama esaslarına, şehircilik ilkelerine ve kamu yararına uygun olmadığı sonucuna ulaşıldığı gerekçesiyle iptaline karar verilmiştir.
@@ -167,6 +185,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin …
 
 ## Danıştay 6. D. 2018/6608 E., 2021/13621 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/744677900)
+
 …
 
 … İdare Mahkemesinin … tarihli ve E:…, K:… sayılı kararıyla; dava dosyasının ve mahallinde yaptırılan keşif ve bilirkişi incelemesi sonucunda hazırlanan bilirkişi raporunun birlikte değerlendirilmesinden, dava konusu imar planları ile planlanan sağlık tesisi alanı ve eğitim kampüsü alanının tüm kentliye ve bölgeye hizmet verecek fonksiyonlar olduğu, çevre düzeni planında gösterimi bulunan kentsel ve bölgesel sağlık tesisleri ile eğitim tesisleri alanında planlanması gerektiği, planlamaya esas kurum görüşleri bulunmadığı, plan süreci tamamlanmadan muhtelif tarihli belediye meclis kararları ile yeni imar planlarının onaylandığı, bu nedenle dava konusu imar planlarının planlama esaslarına, şehircilik ilkelerine ve kamu yararına uygun olmadığı sonucuna ulaşıldığı gerekçesiyle iptaline karar verilmiştir.
@@ -180,6 +200,8 @@ KARŞI TARAFIN SAVUNMASI : Dava konusu imar planlarının üst ölçekli çevre 
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin …
 
 ## Danıştay 6. D. 2021/3612 E., 2021/12084 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/719586500)
 
 Danıştay Altıncı Dairesince verilen 22.12.2020 tarihli, E:2020/491, K:2020/13281 sayılı kararın, davanın reddi kısmının onanmasına ilişkin bölümü davacı vekili tarafından, iptale ilişkin kısmının onanmasına dair bölümü davalı İstanbul Büyükşehir Belediye Başkanlığı ile Fatih Belediye Başkanlığı vekili tarafından 2577 sayılı İdari Yargılama Usulü Kanununun 54. maddesi uyarınca düzeltilmesi istenilmektedir.
 
@@ -201,6 +223,8 @@ Açıklanan nedenlerle, .... İdare Mahkemesince verilen ...tarih ve E:..., K:..
 
 ## Danıştay 6. D. 2014/10352 E., 2021/11916 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/798284500)
+
 Dava konusu İzmir-Manisa Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planının, aşağıda ayrıntısı yazılı itirazlar ile dava dilekçesinde sayılan plan hükümleri yönünden şehircilik ilkeleri, planlama esasları ve kamu yararına aykırı olduğundan iptali gerektiği iddia edilmektedir.
 
 …
@@ -217,6 +241,8 @@ olan imar planındaki yapılaşma haklarını arttırmamak ve ilgili kanun, yön
 Dava konusu A ( Genel itirazlar yönünden), B-5, B-7,B- 10,B-11, B-14 (Evka Konutları dışında kalan alan yönünden),B-17,B- 22,B-24,B-26, B-28,B-29,B-30, B-31 (Üniversite alanı dışında kalan kısım yönünden) B-32, B-33, B-37, B-39, ,B- 42, B-43, B-45, B-46,B- 47, B-48, B-54, B-59 (Kentsel gelişme alanına ilişkin kısım yönünden) , B-60, B- 62, B-63, B-64, B-65, B-68, B-69, sayılı itirazlar ile C-1, C-2, C-3, C-4,C-6, C-8, C-9, C-10, C-14 ve D-1,D-2,D-3,D-4, D-5, D-6,D-7 sayılı plan hükümleri yönünden oybirliğiyle DAVANIN REDDİNE …
 
 ## Danıştay 6. D. 2019/20889 E., 2021/8443 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686039500)
 
 Danıştay Altıncı Dairesince verilen 18/04/2019 tarihli, E:2014/8078, K:2019/2947 sayılı kararın, 2577 sayılı İdari Yargılama Usulü Kanununun 54. maddesi uyarınca düzeltilmesi istenilmektedir.
 

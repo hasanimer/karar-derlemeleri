@@ -59,6 +59,8 @@ Dava konusu planın iptali istenilen diğer kısımlarına yönelik DAVANIN REDD
 
 ## Danıştay 8. D. 2019/701 E., 2024/1600 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1067910100)
+
 …
 
 ... İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararda; Maden İşleri Genel Müdürlüğü'nün … tarih ve … sayılı ve … tarih ve … sayılı yazıları üzerine İR:... maden işletme ruhsatı sahasında yer alan ve işletme faaliyetleri için gerekli olan davacıya ait taşınmazlar için verilen … sayılı Hafriyat Toprağı ve İnşaat-Yıkıntı Atıkları Depolama Tesisi İzin Belgesi iptal edilmiş ise de; davacının özel mülkiyetinde bulunan taşınmazlar kamulaştırılmadan davacının tasarruf yetkisinin kısıtlanması mümkün olmadığından, davacının özel mülkiyetinde bulunan taşınmazları için aldığı Hafriyat Toprağı ve İnşaat-Yıkıntı Atıkları Depolama Tesisi İzin Belgesinin anılan taşınmazların maden işletme ruhsat sahasında olduğundan bahisle iptaline ilişkin dava konusu işlemlerde sebep unsuru yönünden hukuka uyarlık bulunmadığı sonucuna varıldığı gerekçesiyle dava konusu işlemlerin iptaline karar verilmiştir.
@@ -77,6 +79,8 @@ Bu kararın sonrasında, Belediye Meclisi'nin … tarih ve …-… sayılı kara
 … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … gün ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2021/1489 E., 2023/9126 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044694700)
 
 …
 
@@ -100,6 +104,8 @@ Davaya konu işlemin iptali yolundaki İdare Mahkemesi kararına yönelik olarak
 
 ## Danıştay 6. D. 2020/3668 E., 2023/7665 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1048689500)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:... , K:... sayılı kararda; yerinde yaptırılan keşif ve bilirkişi incelmesi üzerine düzenlenen rapor ile dosyadaki bilgi ve belgelerin birlikte değerlendirilmesi sonucu, dava konusu nazım imar planı ile ilgili genel değerlendirme yapıldığında, plan bütününde ayrılan sosyal ve kültürel tesis alanı kullanımlarının planın nüfus kapasitesine göre Mekansal Planlar Yapım Yönetmeliğinin EK-2 tablosunda belirtilen asgari standartları sağlamadığı ve alan büyüklüklerine uyulmadığı ve anılan Yönetmelikte yer alan asgari alan büyüklüğünün karşılanamaması durumunda ilgili kamu kurum ve kuruluşunun görüşü alınarak alan büyüklüğünün plan ile belirleneceğine ilişkin istisnai hükmün sosyal ve kültürel tesis alanı kullanımlarına yönelik olmadığı anlaşıldığından, dava konusu Samsun Büyükşehir Belediye Meclisinin ... tarihli ... sayılı kararı ile yapılan 1/5.000 ölçekli revizyon nazım imar planında bu yönüyle hukuka uyarlık bulunmadığı,davacı tarafından, taşınmaz bilgileri verilerek hukuka aykırılık iddiasında bulunulan kullanım kararlarının numaralandırılarak ayrı ayrı değerlendirilmesi yapıldığında …
@@ -114,6 +120,8 @@ Mahallesi ... ada kuzeyinin kullanım kararlarının dava konusu revizyon imar p
 2\. ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen ... tarih ve E:... , K:... sayılı kararının iptale ilişkin kısımının oyçokluğuyla BOZULMASINA …
 
 ## Danıştay 6. D. 2021/5464 E., 2023/7497 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1028046600)
 
 Dava konusu alana ilişkin 1/100.000 ölçekli Ankara Çevre Düzeni Planının mahkeme kararıyla iptaline karar verildiği, yürürlükte olmayan planda değişiklik yapılamayacağı, dava konusu alanın kamu hizmeti fonksiyonun devam ettirilmesi gerektiği, konut alanına ihtiyaç bulunmadığı, taşınmazın en yoğun ulaşım aksında yer aldığı, yaşanacak trafik yoğunluğunun gözetilmediği, taşınmazın konumunun konut alanına uygun olmadığı, plan değişikliği ile kaldırılan donatı alanı kadar yer ayrılmadığı, yeterli bilimsel inceleme, gerekli araştırma ve analiz çalışmalarının yapılmadığı, kurum görüşlerinin alınmadığı ileri sürülerek anılan planların iptali istenilmektedir.
 
@@ -133,6 +141,8 @@ Davanın süresinde açılmadığı ve davacının dava açma ehliyetinin bulunm
 
 ## Danıştay 6. D. 2019/18120 E., 2023/2498 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/995631000)
+
 Müvekkil şirket tarafından otel yapmak amacıyla 1986 yılında satın alınan dava konusu parselin belediyesince onaylanan 1/1000 ölçekli uygulama imar planında konut dışı kentsel çalışma alanı kullanımında iken 16/01/1996 onay tarihli 1/25.000 ölçekli Tahtalı Barajı Su Toplama Havzası Çevre Düzeni Planında makilik fundalık alana alındığı, Tahtalı Barajı uzun mesafeli koruma alanında ve 20 km. mesafede bulunan taşınmaz ile baraj arasında havalimanı tesisleri, üç belde, beş köy, ağaç sanayi sitesi, tekstil fabrikası, depo tesisleri bulunduğu, taşınmazın makilik fundalık alan olarak ayrılmasını gerektiren hiçbir bitki örtüsü özelliğinin bulunmadığı, dava konusu planın şehircilik ve planlama ilkelerine aykırı olduğu ileri sürülmüştür.
 
 …
@@ -150,6 +160,8 @@ birlikte ele alınarak değerlendirildiğinde;dava konusu planda şehircilik ilk
 İdari Dava Daireleri Kurulunun bozma kararı üzerine dava konusu işlemin iptaline karar verildiğinden …
 
 ## Danıştay 13. D. 2023/77 E., 2023/687 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/904653000)
 
 …
 
@@ -174,6 +186,8 @@ sahip bir bölgede imar plan değişikliğine ihtiyaç duymadan Millet Bahçesi 
 
 ## Danıştay 6. D. 2021/4129 E., 2022/8928 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/872839000)
+
 …
 
 ….
@@ -190,6 +204,8 @@ Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile an�
 
 ## Danıştay 6. D. 2019/1089 E., 2022/7522 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/846885600)
+
 …
 
 …
@@ -205,6 +221,8 @@ Bu tespit ve açıklamalar ışığında, dava konusu imar planlarının bilimse
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi … İdari Dava Dairesinin … tarih ve E:…
 
 ## Danıştay 6. D. 2019/19496 E., 2022/4029 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/786739700)
 
 İdare Mahkemesince, dava dosyasının ve mahallinde yaptırılan keşif ve bilirkişi incelemesi sonucunda düzenlenen bilirkişi raporunun birlikte değerlendirilmesinden, taşınmazın 1/25000 ölçekli Yalova İl Çevre Düzeni Planında "fuar, panayır ve festival alanı" olarak, 1/5000 ölçekli nazım imar planı ile 1/1000 ölçekli uygulama imar planında da "fuar ve çiçekçilik organize sanayi alanı" olarak belirlendiği, ölçekler arası tutarlılığın sağladığı, 1/25000 ölçekli Yalova İl Çevre Düzeni Planında öngörülen "fuar, panayır ve festival alanının" kuzeyinde bulunan devlet hastanesi ve Kazimiye Deresi ile bütünlük oluşturduğu, çevre düzeni planında öngörülen kentsel gelişme alanları içerisinde yakın çevredeki kullanımlardan farklı olarak öngörülen bu kullanım kararının tüm kentliye ve yakın çevreye hizmet verecek bir kullanım olmasının şehircilik ilkelerine aykırı olmadığı, ancak dava konusu 1/25000 ölçekli çevre düzeni planı ile 1/5000 ölçekli nazım imar ve 1/1000 ölçekli uygulama imar planı hükümlerine göre fuar alanında KAKS=0,20 değerini aşmamak koşuluyla yapı inşa edilmesinin mümkün olduğu, taşkın sahasında ise her türlü yapılaşmanın yasak olduğu dikkate alındığında, dava konusu imar
 planlarının şehircilik ilkelerine, planlama esaslarına ve kamu yararına aykırı olduğu sonucuna ulaşıldığı gerekçesiyle iptaline karar verilmiş.

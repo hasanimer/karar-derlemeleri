@@ -91,6 +91,8 @@ Buna göre, belediyeler kendileriyle anlaşmayan kişilerin proje alanındaki ga
 
 ## Danıştay 6. D. 2021/6296 E., 2023/4015 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/990158400)
+
 Bursa İli, Osmangazi İlçesi, … Mahallesi, … ada, … parsel sayılı taşınmazı kapsayan alanda Bursa Büyükşehir Belediye Meclisi'nin … tarih ve …sayılı kararı ile onaylanan 1/5000 ölçekli nazım imar planının iptali istenilmiştir.
 
 …
@@ -115,6 +117,8 @@ Davanın yukarıda özetlenen gerekçeyle süre aşımı nedeniyle reddine iliş
 
 ## Danıştay 6. D. 2021/7552 E., 2023/2733 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/987300300)
+
 Mersin ili, Mezitli ilçesi, ... Köyü, ... parsel sayılı taşınmazın üzerindeki kısıtlılığın kaldırılması istemiyle Mezitli Belediye Başkanlığı ve Mersin Büyükşehir Belediye Başkanlığı'na yapılan başvuruların zımnen reddine ilişkin işlemler ve başvuruya cevaben tesis edilen Mezitli Belediye Başkanlığı İmar ve Şehircilik Müdürlüğü'nün .. tarih ve ... sayılı işlemi ile Mersin Büyükşehir Belediye Başkanlığı Kent Estetiği Daire Başkanlığı'nın ... tarih ve ... sayılı işleminin iptali istenilmiştir.
 
 …
@@ -135,6 +139,8 @@ Tam yargı davası kabul edilmiş olsa dahi bu kararın henüz …
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin temyize konu ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2021/932 E., 2022/11622 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/882323800)
 
 3194 sayılı İmar Kanununun 18.maddesi uyarınca yapılan parselasyon işlemi sonucunda kişilerin mülkiyetinde bulunan ve kamulaştırmaya konu olan, ancak yürürlükteki mevzuat hükümleri doğrultusunda müşterek mülkiyet ve iştirak halinde mülkiyetin genel şartlarını sağlamak ve imar mevzuatına aykırı olmamak kaydıyla aralarında liste halinde belirtilen taşınmazların maliklerinin müracaatı halinde 3194 sayılı İmar Kanununun 33.maddesi ve Planlı Alanlar Tip İmar Yönetmeliği'nin 21.maddesi uyarınca taşınmazlara muvakkat yapı yapılabileceğine ve Planlı Alanlar Tip İmar Yönetmeliğinin 14. maddesinin 2. fıkrası ve Mekansal Planlar Yapım Yönetmeliğinin 5. maddesinin 1. fıkrasının (i) ve (j) bendleri uyarınca imar planındaki amacına uygun olmak kaydıyla kullanabileceklerine ve tasarrufta bulunabileceklerine ilişkin 05.04.2016 tarihli, 1237 sayılı Muratpaşa Belediye Encümeni kararının iptali istenilmiştir.
 
@@ -162,6 +168,8 @@ Davanın yukarıda özetlenen gerekçeyle incelenmeksizin reddine ilişkin, … 
 
 ## Danıştay İdare Dava Daireleri Kurulu 2021/3290 E., 2022/1885 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/810761100)
+
 İstanbul İli, Küçükçekmece İlçesi, ...Mahallesi, ...Mevkii, ...pafta, ...parsel sayılı taşınmazın imar planında okul alanında kaldığı, uzun yıllardan beri tahsis amacına uygun bir tesis yapılmadığı, bu durumun mülkiyet hakkını ihlal ettiği ileri sürülerek, 416.822,00-TL hukuki el atma bedelinin, adli yargıda ilk dava açma tarihi olan 31/07/2012 tarihinden itibaren işletilecek yasal faiziyle birlikte tazminine karar verilmesi istenilmiştir.
 
 …
@@ -184,6 +192,8 @@ Davanın yukarıda özetlenen gerekçeyle kabulüne ilişkin .... İdare Mahkeme
 
 ## Danıştay İdare Dava Daireleri Kurulu 2021/2102 E., 2022/1671 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/802473800)
+
 İstanbul İli, Çatalca İlçesi, … Mahallesi, … pafta, … parsel sayılı taşınmazın, 1/5000 ölçekli nazım imar planında Terkos Baraj Gölünün uzun mesafeli koruma alanı sınırları dahilinde ancak dere ıslah ve işletme bandı dışında tarımsal niteliği korunacak alan olarak ayrılmasına rağmen kamulaştırılmaması nedeniyle oluşan hukuki el atmadan dolayı uğranıldığı ileri sürülen 365.112,00-TL maddi tazminatın, adli yargı yerinde dava açma tarihi olan 22/02/2012 tarihinden itibaren işletilecek yasal faiziyle birlikte tazminine karar verilmesi istenilmiştir.
 
 …
@@ -203,6 +213,8 @@ Davanın yukarıda özetlenen gerekçeyle kısmen kabul, kısmen reddine ilişki
 …
 
 ## Danıştay 6. D. 2018/7808 E., 2022/977 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/762806600)
 
 İzmir ili, Buca ilçesi, …Mahallesi, …Mevkii, …pafta, …ada, 1 parsel sayılı taşınmazın imar planında “kısmen yol, kısmen dere yatağı, kısmen eğitim tesisi ve kısmen de sağlık tesisi” olarak kamu hizmetlerine ayrılmasına rağmen kamulaştırılmaması nedeniyle uğranıldığı ileri sürülen 1.171.954,36-TL zararının yasal faiziyle birlikte ödenmesine karar verilmesi istenilmiştir.
 
@@ -227,6 +239,8 @@ konumları açısından benzer özellikleri olan taşınmazlar arasından seçil
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin temyize konu …İdare Mahkemesinin …tarih ve E:…, K:…sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2021/6041 E., 2021/14089 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/735090300)
 
 İstanbul ili, Fatih ilçesi, …Mahallesi, …ada, …sayılı parselde yer alan taşınmazın yürürlükteki 1/1000 ölçekli uygulama imar planında kısmen "Park Alanı", kısmen "Yol Alanı" fonksiyonuna ayrıldığı halde kamulaştırılmadığı ve taşınmaz üzerindeki tasarruf imkanının kısıtlandığından bahisle, taşınmazı bedeline karşılık olmak üzere fazlaya ilişkin hakları saklı kalmak kaydıyla 10.000,00- TL'nin (Islah edilmiş haliyle 1.532.070,00-TL) dava tarihinden itibaren işletilecek yasal faizi ile birlikte ödenmesine karar verilmesi istenilmiştir.
 

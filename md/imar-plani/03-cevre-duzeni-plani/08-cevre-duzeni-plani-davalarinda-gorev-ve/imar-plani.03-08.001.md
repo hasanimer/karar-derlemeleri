@@ -20,6 +20,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2019/253 E., 2022/8248 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/855166700)
+
 …
 
 … İdare Mahkemesince verilen … tarih ve E:… , K:… sayılı kararda; mahallinde yaptırılan keşif ve bilirkişi incelemesi sonucunda hazırlanan bilirkişi raporundaki tespitler ile dava dosyasında yer alan diğer tüm bilgi ve belgelerin birlikte değerlendirilmesinden, dava konusu parsellerin bulunduğu alanda çevre düzeni plan değişikliği yapılmasında şehircilik ilkeleri, planlama esasları ve imar mevzuatı bakımından geçerli gerekçeler bulunduğu, 1997 yılında getirilen plan kararları ile söz konusu alanda sanayi alanları belirlenmesine karşın alandaki ekolojik ve tarımsal bütünlüğün korunduğu, söz konusu alanda yoğunlaşacak yapılaşmaların ekolojik ve tarımsal alanın bütünlüğünü ve sürdürebilirliğini tehdit edeceği, aynı zamanda bitişiğinde yer alan önemli doğa alanını da olumsuz etkileyeceği göz önüne alındığında dava konusu parsellerin bulunduğu alanın bugünkü arazi kullanım kararı da dikkate alınarak tarım alanı olarak belirlenmesinin, planlama ilkelerine, şehircilik esaslarına ve imar mevzuatına uygun olduğu, h7.7.
@@ -38,6 +40,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2022/264 E., 2022/3452 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/798932200)
+
 Bu itibarla, Antalya-Burdur-Isparta Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planı Değişikliğine karşı açılan dava, birden çok idare mahkemesinin yetki alanına girmesi nedeniyle ilk derece mahkemesi olarak Danıştay'da bakılacak davalardan olduğundan, İdare Mahkemesince görevsizlik kararı verilerek dosyanın Danıştay'a gönderilmesi gerekirken, usul hükümlerine aykırı şekilde işin esası incelenmek suretiyle dava konusu işlemin iptali yolunda verilen kararda isabet bulunmamaktadır.
 
 …
@@ -45,6 +49,8 @@ Bu itibarla, Antalya-Burdur-Isparta Planlama Bölgesi 1/100.000 ölçekli Çevre
 Açıklanan nedenlerle, temyiz istemine konu ... Bölge İdare Mahkemesi .... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2020/8132 E., 2022/1740 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/787053400)
 
 Davacı tarafından aşağıda yer alan iddialarla Mekansal Planlar Yapım Yönetmeliği'nin dava konusu edilen maddelerinin iptaline karar verilmesi istenilmiştir.
 

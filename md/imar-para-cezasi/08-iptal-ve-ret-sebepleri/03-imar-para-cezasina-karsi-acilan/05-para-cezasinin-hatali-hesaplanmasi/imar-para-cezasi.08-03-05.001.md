@@ -114,6 +114,8 @@ Temyize konu ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin ... tarih ve
 
 ## Danıştay 4. D. 2025/970 E., 2025/4936 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194756000)
+
 Davalı idare tarafından; yapılan izinsiz imalatların basit tadilat kapsamında değerlendirilemeyeceği, söz konusu imalatların ruhsat gerektirdiği, para cezası hesaplamasının da usul ve hukuka uygun olduğu iddia edilerek, temyize konu kararın bozulması gerektiği ileri sürülmüştür.
 
 …
@@ -129,6 +131,8 @@ Temyiz isteminin reddi gerektiği savunulmuştur.
 2.... Bölge İdare Mahkemesi... İdare Dava Dairesinin... tarih ve E:..., K:... sayılı kararının, izinsiz olarak 8 m x 4 m ebatlarında beton döküldüğü ve yapının tüm katlarında iç tadilat yapıldığına ilişkin kısmının ONANMASINA …
 
 ## Danıştay 4. D. 2025/361 E., 2025/4823 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194883400)
 
 …
 
@@ -148,6 +152,8 @@ Mahkemece yapının ruhsatsız ve imara aykırı olduğunun kabul edilmesi durum
 Temyize konu ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının, yıkıma ilişkin kısmı yönünden ONANMASINA …
 
 ## Danıştay 4. D. 2025/3035 E., 2025/4210 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191038300)
 
 …
 
@@ -172,6 +178,8 @@ Temyize konu ... Bölge İdare Mahkemesi ...İdare Dava Dairesinin ... tarih ve 
 
 ## Danıştay 6. D. 2025/1658 E., 2025/3970 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191590100)
+
 1997 yılında 164 m² için para cezası verildiği, dava konusu para cezasının 164 m² yönünden mükerrer olduğu, kalan kısmın ise 164 m² olan tek katlı yapının etrafını çevreleyen ve parseli etrafında ki yollardan ayıran yine 1997 tarihinde yapılan bahçe duvarı üzerinin, İstanbul İmar Yönetmeliği 1.19. maddesi hükmü uyarınca alınan izinle 2009 yılında kapatıldığı ve bu suretle 432,59 m² ilave mekan oluşturulduğundan hukuka aykırı olduğu, bahçe duvarı üzerinin örtülmesi için İstanbul İmar Yönetmeliği 1.19. maddesi uyarınca izin alındığı, 2013 yılında tespit tutanağı tutulan yapıya, 2020 yılında yürürlüğe giren 3194 sayılı Kanunun 42. maddesinin 2. fıkrasının (ç) bendi uyarınca ilave para cezası uygulanmasının yasal olmadığı, yasanın geçmişe yürütülemeyeceği, para cezasının zamanaşımına uğradığı, 2013 tarihli tespit tutanağı ile tespit edilen aykırılıklar nedeniyle 2013 yılı birim değerinin kullanılması gerekirken 2023 yılına ilişkin birim değerinin kullanılmasının hatalı olduğu, davalı idare tarafından verilen yasal iznin dikkate alınmadığı belirtilerek temyize konu kararın usul ve hukuka aykırı olduğu iddiasıyla bozulması gerektiği ileri sürülmektedir.
 
 …
@@ -183,6 +191,8 @@ Bu durumda; yapı ruhsatı bulunmadığından ruhsatsız olduğu sabit olan yap�
 Yukarıda özetlenen gerekçeyle davanın reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun gerekçeli reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin... tarih ve E:...
 
 ## Danıştay 4. D. 2025/721 E., 2025/3435 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191107800)
 
 …
 
@@ -204,6 +214,8 @@ Sokağa ait arsa rayiç bedeli olan 1.151,57 TL ile aykırılıktan etkilenen 72
 Temyize konu ... Bölge İdare Mahkemesi... İdare Dava Dairesinin ... tarih ve E:..., K... sayılı kararının esas yönünden oybirliğiyle, gerekçe yönünden Üye ...'nin karşı oyu ve oyçokluğuyla BOZULMASINA …
 
 ## Danıştay 6. D. 2021/5326 E., 2022/10324 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/864236700)
 
 …
 
@@ -230,6 +242,8 @@ Mahkeme kararına yönelik olarak yapılan davacının istinaf başvurusunun red
 Bölge İdare Mahkemesi …İdari Dava Dairesinin …tarih ve E:…, K:…sayılı kararının para cezasına ilişkin kısmının BOZULMASINA …
 
 ## Danıştay 2. D. 2021/10477 E., 2022/6382 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/922306800)
 
 …
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 44. HD 2025/733 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1142194900)
+
 İLK DERECE MAHKEMESİ KARARI:İlk Derece Mahkemesince; davanın kabulü ile;... sayılı dosyası ve bu dosyaya konu 05/02/2017 keşide tarihli 86.000 TL meblağlı, ...bank ... şubesine ait, ... çek nolu çekten dolayı davacının davalılara borçlu olmadığının tespitine,110.000 TL nin 25/10/2017 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ... Şirketinden alınarak davacı tarafa verilmesine,Koşulları gerçekleşmediğinden davacının kötüniyet tazminatı talebinin reddine karar verilmiştir.
 
 …
@@ -54,6 +56,8 @@ Davacı yan ticari defterlerinde davaya konu çekin kayıtlı olması ve davalı
 
 ## Sakarya BAM 7. HD 2025/448 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129278800)
+
 Davalı vekili cevap dilekçesinde özetle; Davacının işbu davayı açmakta hukuki yararı bulunmadığından dava şartı yokluğundan davanın reddine karar verilmesi gerektiğini, davacı tarafın takip açılış tarihi itibariyle şirkete olan sermaye borcunu ödeyip ödemediğinin taraflarınca bilinmediğinden davacının söz konusu takipte borçlu olarak gösterildiğini, zira sermaye koyma borcunu ödemeyen ortak taahhüt ettiği sermaye oranında üçüncü kişilere karşı şahsen sorumludur, Sermaye taahhüdünün yerine getirilmemesi ile ilgili olarak yönetim kurulu üyelerinin, yöneticilerin ve tasfiye memurlarının sorumluluklarının bulunduğunu, bu kişilerin, kanundan ve esas sözleşmeden doğan yükümlülüklerini kusurlarıyla ihlâl ettikleri takdirde, hem şirkete hem pay sahiplerine hem de şirket alacaklılarına karşı verdikleri zarardan sorumlu olduklarını, (TTK Md: 553/1) bununla birlikte davacı tarafın müvekkili şirkete şahsen borçlu olup taraf ticari defterleri ile dava dışı Sanlı Nak.
 
 …
@@ -69,6 +73,8 @@ Davacı vekili katılım yolu ile istinaf dilekçesinde özetle; davalı aleyhin
 Takibin dayanağı olan çeklerde bir tek imza mevcut olduğu, çekin üzerinde keşideci şirketinin unvanı yazılı olduğu, davacının dosyaya gelen ticaret sicil müdürlüğü kayıtlarına göre şirket yetkilisi olup ismini yazmak suretiyle imza attığının anlaşıldığı, Çek Kanununa göre, tüzel kişilik adına çek tanzim eden kişinin adının ve soyadının yazılması zorunlu olduğu, ancak temsilcinin adını ve soyadını yazması onun şahsi sorumluluğunu doğurmayacağı, ayrıca bir aval şerhi yazılarak ikinci bir imzanın atılması veya hiçbir açıklama yapılmaksızın ikinci bir imzanın atılması gerektiği, dava konusu çekte Çek Kanunu gerekse TTK yönünden şirket müdürünün şahsi sorumluluğunu doğuracak bir husus bulunmadığı gibi, aval de bulunmadığı, bu nedenlerle davacının çeklerden dolayı kişisel bir sorumluluğu bulunmadığı, (Yargıtay 11. Hukuk Dairesinin 2021/3666 esas 2022/7903 karar, Yargıtay 19.Hukuk Dairesinin 2016/2194 esas 2016/10516 karar) anlaşıldığından mahkemece davanın kabulüne karar verilmesi yerindedir. Ayrıca davacı tarafından atılan imzanın şirket adına atıldığının açık olması karşısında davalının bu hususta yemin deliline de başvurmayacağı açıktır.
 
 ## Samsun BAM 3. HD 2025/322 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1140960500)
 
 Davacı vekili dava dilekçesinde özetle; davalı tarafça davalı şirket hakkında .... Şubesine ait .... seri numaralı 31.08.2021 keşide tarihli.... seri numaralı, 30.09.2021 keşide tarihli 34.000 TL miktarlı 2 adet çek verdiğini iddia ederek Ankara 23.İcra Dairesinin.... E.
 
@@ -87,6 +93,8 @@ ispat edilememesi nedeniyle yerel mahkemece verilen kararda bir isabetsizlik bul
 
 ## İstanbul BAM 16. HD 2025/293 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1119832600)
+
 MAHKEME KARARI: İstanbul 7.Asliye Ticaret Mahkemesi'nin 23/12/2022 tarihli 2022/57 E. - 2022/867K. sayılı kararıyla; "...Somut olayda takip ve dava konusu çekteki lehtar imzası davacı şirket yetkilisinin eli ürünü olmadığından davacının iş bu çek nedeniyle sorumlu tutulmasının mümkün olmaması, bilirkişi raporunun, mukayese imzalara ilişkin tespitinin usul ve hukuka, teknik delillere, bilimsel verilere ve dosya kapsamına uygun bulunduğu, dayanakları ve gerekçeleri ayrıntılı şekilde açıklanmış, tarafların ve mahkemenin denetimine uygun şekilde ortaya konmuş olduğu, ciro imzasının mevcut mukayese imzalarına kıyasla davacı şirket yetkilisi ...'in eli mahsulü olmadığı anlaşılmakla davanın kabulüne karar verilmiştir.
 
 …
@@ -94,6 +102,8 @@ MAHKEME KARARI: İstanbul 7.Asliye Ticaret Mahkemesi'nin 23/12/2022 tarihli 2022
 H Ü K Ü M: Yukarıda açıklanan gerekçe ile: 1-Davalı vekilinin yerinde görülmeyen istinaf isteminin 6100 sayılı HMK'nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2025/278 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1119837600)
 
 DELİLLER: İstanbul Anadolu ... İcra Diaresinin ... Esas sayılı icra dosyası incelendiğinde; alacaklının ... Limited Şirketi, Borçluların ... Ticaret Limited Şirketi, ..., ... Sanayi Ve Ticaret Anonim Şirketi Ve ... Sanayi Ve Ticaret Anonim Şirketi olduğu, 50.000,00 TL asıl alacak, 180.000,00 TL asıl alacak 958,13 TL işlemiş faiz, 23.000,00 TL %10 çek tazminatı, 690,00 TL %0,3 komisyon olmak üzere 254.648,13 TL alacak için 26/05/2022 tarihinde kambiyo senetlerine mahsus icra takibine başlandığı, takip dayanağının; 20/04/2022 günlü, ... Seri numaralı, 50.000,00 TL bedelli çek ile 20/05/2022 günlü, ... Seri numaralı 180.000,00 TL çek olduğu tespit edilmiştir. Davaya konu çek örnekleri incelendiğinde; ... Bankası Dudullu Şubesi'ne ait ... seri numaralı, 20/04/2022 keşide tarihli, 50.000,00 TL bedelli, keşidecisi ... İç ve Dış Ticaret Ltd. Şirketi, lehtarı ... San. Tic. A.Ş. olduğu, çekin arkasında sırasıyla ... San. Tic. A.Ş., ... Grup ... ve ... Tic. Ltd. Şirketi'nin cirolarının bulunduğu, ... Bankası Dudullu Şubesi'ne ait ... seri numaralı, 20/05/2022 keşide tarihli, 180.000,00 TL bedelli, keşidecisi ... Dış Ticaret Ltd. Şirketi, lehtarı ... San. Tic.
 A.Ş. olduğu, çekin arkasında sırasıyla ... San. Tic. A.Ş., ... Grup ... ve ... Tic. Ltd. Şirketi'nin cirolarının bulunduğu, ... Bankası Dudullu Şubesi'ne ait ... seri numaralı, 20/06/2022 keşide tarihli, 81.265,43 TL bedelli, keşidecisi ... Dış Ticaret Ltd. Şirketi, lehtarı ... San. Tic. A.Ş. olduğu, çekin arkasında sırasıyla ... San. Tic. A.Ş., ... Grup-... ve ... Tic. Ltd. Şirketi'nin cirolarının bulunduğu tespit edilmiştir. İstanbul Anadolu 1. İcra Hukuk Mahkemesinin 2022/517 Esas sayılı dosyası incelendiğinde; davacının ... San. Tic. A.Ş. olduğu, İstanbul Anadolu ... İcra Müdürlüğünün ... Esas sayılı icra takip dosyasına konu edilmiş olan aynı zamanda işbu davanın da konusunu oluşturan, keşidecisi ... Dış Ticaret Limited Şirketi, lehtarı ... San. Tic. A.Ş. Olan, 20.04.2022 keşide tarihli, ... Seri numaralı, 50.000,00 (ellibin) TL bedelli, ... Bankası ... Dulullu şubesine ait çek ile keşidecisi ... Dış Ticaret Limited Şirketi, lehtarı ... San. Tic. A.Ş. olan, 20.05.2022 keşide tarihli, ... Seri numaralı, 180.000,00 (yüzseksenbin) TL bedelli, ... Bankası ...
@@ -127,6 +137,8 @@ Tarafların şirket olması, davalının dava konusu çekin kira ilişkisine ist
 
 ## İstanbul BAM 16. HD 2025/59 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1103765000)
+
 GEREKÇE: Asıl dava menfi tespit ve çek istirdatı, birleşen dava sebepsiz zenginleşme hükümlerine göre istirdat talebine ilişkindir. İnceleme, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmış, istinaf süresi geçtikten sonra sunulan dilekçe dikkate alınmamıştır. İlk derece mahkemesince yapılan yargılama sonucunda, yukarıda yazlı şekilde davanın kabulüne karar verilmiştir. Karar, asıl ve birleşen davada davalı vekili tarafından istinaf edilmiştir. Dosya kapsamı, mevcut delil durumu ve ileri sürülen istinaf sebepleri dikkate alındığında mahkemenin vakıa ve hukuki değerlendirmesinde usul ve esas yönünden yasaya aykırılık bulunmadığı, davacı tarafın asıl ve birleşen davalara konu çeklerdeki davacı şirket adına atılan imzaların şirket yetkilisine ait olmadığını ileri sürdüğü, davalı tarafça söz konusu çeklerin davacı şirketin hisse devrinden önce yetkilisi olan ... tarafından ciro edilerek davalı şirkete verildiği ve ...'in yetkisinin Bakırköy ...
 Noterliği'nin 22/01/2016 tarihli ve ... yevmiye nolu ve Marmara Ereğlisi Noterliği'nin 08/02/2016 tarihli ve ... yevmiye nolu vekaletnamesine dayandığının savunulduğu, TBK'nın 504/3. maddesi uyarınca vekilin vekaletnamesinde özel yetki bulunmadıkça kambiyo taahhüdünde bulunamayacağı, söz konusu vekaletnamelerde ...'in çek düzenleme yetkisi bulunmadığı, çek düzenleme yetkisi bulunmaması karşısında, çeklerin hisse devrinden önce veya sonra yapılmasının sonuca bir etkisinin bulunmadığı, ...'in şirket ortaklar kurulu kararı ile ticari mümessil ya da ticari vekil olarak atanmadığı, vekaletnamelerdeki sınırlı yetkiler dikkate alındığında ...'in ticari mümessil olduğunun kabulüne de imkan bulunmadığı, tanık beyanlarıyla ticari mümessil veya vekil olduğunun ispatlanamayacağını, bu nedenlerle usulüne uygun ciro bulunmadan asıl ve birleşen davaya konu çeklerin davalı tarafından tahsil edilmesi nedeniyle, ilk derece mahkemesince asıl ve birleşen davanın kabulüne karar verilmesinin yerinde olduğu, çekleri ciro eden ...'in davacı şirketi borçlandırma yetkisinin bulunmaması karşısında, ayrıca ceza davasının sonucunun beklenilmesine gerek olmadığı, adı geçen kişinin şirkete gayri resmi ortak olup
 olmamasının da sonuca bir etkisi bulunmadığı, zira şirketi temsil yetkisi bulunmayan resmi ortağın şirket adına yapacağı cironun da aynı şekilde şirketi bağlamayacağı, mevcut delil durumu itibariyle birleşen dava yönünden ayrıca bilirkişi incelemesi yapılmasına da gerek kalmadığı anlaşılmakla, asıl ve birleşen davada davalı vekilinin yerinde görülmeyen istinaf isteminin reddine karar verilmiştir.
@@ -134,6 +146,8 @@ olmamasının da sonuca bir etkisi bulunmadığı, zira şirketi temsil yetkisi 
 HÜKÜM: Yukarıda açıklanan nedenlerle;1-Asıl ve birleşen davada davalı vekilinin istinaf talebinin HMK'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE 2-Asıl ve birleşen davanın davalısından alınması gereken toplam 19.434 …
 
 ## Sakarya BAM 7. HD 2025/50 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107654500)
 
 Davalı ... vekili cevap dilekçesinde özetle; çeklerin üzerindeki imza ve yazıların müvekkiline ait olmadığını, banka ibraz edilmeyen çeklerin davaya konu edilmelerinin olanaksız olduğunu, müvekkili ile davacı ve ... arasında bir ticari ilişki olmadığı savunmaları ile davanın reddini talep etmiştir.
 
@@ -169,6 +183,8 @@ Davacının ve davalılar ... A.Ş., ... A.Ş. ve ... ... A.Ş.'nin İlk Derece 
 
 ## İstanbul BAM 12. HD 2024/1965 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1101034500)
+
 GEREKÇE: Dava, TTK.nun 818/s atfıyla uygulanması gereken , 757- 764. madde hükümlerine göre zayii nedeniyle çek iptali isteğine ilişkindir. Davacı vekili, dava dilekçesinde, çek hesaplarının davacı ...,a ait olduğunu belirtmiştir. TTK.757-764.maddelerinde yer alan yasal düzenlemelere göre çek keşidecisinin zayi nedeniyle iptal davası açma hakkı bulunmamaktadır. Zayi nedeniyle kıymetli evrakın iptalini isteme hakkı TTK.651/2.maddesi uyarınca senet üzerinde hak sahibi bulunan hamile aittir. Kıymetli evrakta hakkın senede bağlı olması nedeniyle, senedin zayi olması halinde hak sahibi hamile iptal kararı alarak, hakkını senetsiz olarak ileri sürme, ya da yeni bir kıymetli evrak tanzimini isteme olanağı tanınmak istenmiştir.(TTK.652.m) Esasen hasımsız olarak açılan ve mahkemece verilen kararın kesin hüküm niteliği de taşımayacağı bu türden davalarda, davacının mahkemeye olumlu bir kanaat verecek kadar delil sunması yeterlidir. Aksinin kabulü ile davacının daha fazlasını ispata zorlanması, zayii nedeniyle çek iptali hükümlerinin uygulanmasını imkânsız hale getirecektir.
 Kaldı ki, dava sırasında yapılacak olan ilanlar sonucunda, hak sahipleri varsa ortaya çıkabilecek ve kendilerine karşı istirdat davası açılabilecek, ya da hak sahipleri tarafından hasımlı olarak açılacak bir dava ile çek iptali kararının iptali talep edilebilecektir. (Yargıtay 11.HD nin 2015/14291 esas 2016/2204 karar sayılı 29.2.2016 tarihli kararı) Dava konusu çekin şirket yetkilisi davacı ...'ın şahsi hesabına ait olduğu bu nedenle çekin zayii nedeniyle iptaline isteyemeyecek ise de ;çekin lehdarı bulunan davacı şirket tarafından kaşelendikten sonra kaybedildiği ileri sürülmüştür.Çek keşidecisi şirket yetkilisi tarafından imzalandığı ancak diğer kısımların boş olarak kaybolduğu davacı vekili tarafından bildirilmiştir. 6102 sayılı TTK’nın 818 maddesinin c bendinde;açık poliçeye ait 677 ilâ 680'inci madde hükümlerinin çek hakkında uygulanacağı açıklanmıştır. 6102 sayılı TTK’nın 680. maddesi gereğince, bir çekin tamamen doldurulmamış olarak tedavüle çıkarılma olanağı mevcuttur. Dava konusu çekin imzalı bulunduğu bildirilmekle eksik unsurlarının sonradan doldurularak tedavüle çıkarılması imkanı bulunmaktadır.
 Somut olayda, dava konusu çekin şirket yetkilisi tarafından imzalı ve kaşeli olarak kaybolduğu ileri sürüldüğünden, imzalı çekin boş çek olarak değerlendirilemeyeceği, keşideci şirket yetkilisinin dava açma hakkı yok ise de lehdar davacı şirketin dava açma hakkı bulunduğu, ilanlar yaptırılarak sonuca göre karar verilmesi gerektiğinden, her iki davacı bakımından davanın aktif husumet yokluğundan reddine karar verilmesi yerinde görülmemiş, davacılar vekilinin istinaf başvurusunun kabulü ile kararın kaldırılmasına, davanın yeniden görülmek üzere dosyanın kararı veren mahkemeye gönderilmesine karar verilmiştir.
@@ -176,6 +192,8 @@ Somut olayda, dava konusu çekin şirket yetkilisi tarafından imzalı ve kaşel
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davacılar vekilinin istinaf başvurusunun kabulüne; Bakırköy 6.Asliye Ticaret Mahkemesi'nin 06/12/2024 Tarih 2024/939 Esas 2024/1112 Karar sayılı kararın HMK'nun 353(1)a-6 gereği KALDIRILMASINA; "Dava yeniden görülmek üzere dosyanın kararı veren mahkemeye gönderilmesine" Davacı tarafından yatırılan 427 …
 
 ## İstanbul BAM 16. HD 2024/1715 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1082532000)
 
 DELİLLER: İstanbul ... İcra Müdürlüğünün ... Esas sayılı takip dosyası incelendiğinde; alacaklının ..., borçluların ..., ... Elektrik Aydınlatma Sanayi ve Dış Tic. Ltd. Şirketi ve ... Limited Şirketi olduğu, 65.000,00 TL asıl alacak, 24,49 TL işlemiş faiz, 6.500,00 TL karşılıksız çek tazminatı, 195,00 TL komisyon olmak üzere toplam 71.719,49 TL alacakla ilgili 25/02/20220 tarihinde kambiyo senetlerine özgü icra takibi başlatıldığı, takip dayanağının ... Bankası Nispetiye Şubesi'ne ait 24/02/2020 tarihli, ... seri numaralı, 65.000,00 TL bedelli çek olduğu, icra borcunun ...'ten haricen tahsil edildiğinin alacaklı tarafından 24/12/2020 tarihinde dosyaya bildirildiği tespit edilmiştir. Davaya konu çek örneği incelendiğinde; ... Bankası Nispetiye Şubesi'ne ait 24/02/2020 tarihli, ... seri numaralı, 65.000,00 TL bedelli çek olduğu, keşidecisinin ... Sanayi Dış Ticaret Limited Şirketi, lehtarının ... Limited Şirketi olduğu, çekin arkasında sırasıyla ... Limited Şirketi, ... ve ...'ın cirolarının bulunduğu, bankaya ibrazında imzanın keşideci imzası ile uygun olmadığından işlem yapılmadığının yazıldığı tespit edilmiştir. İstanbul C.
 Başsavcılığının 2019/219578 Soruşturma sayılı dosyası incelendiğinde; ... San. ve Dış Tic. Ltd. Şirketi'nin şikayeti üzerine faili meçhul şahıslar hakkında hırsızlık suçundan soruşturma başlatıldığının ve halen devam ettiği, davaya konu çekle ilgili Belge İnceleme (Grafoloji) ve Sahtecilik Umzanı ...'dan alınan 06/03/2020 tarihli bilirkişi raporunda, çek üzerindeki imzanın şikayetçi şirket yetkilisi ...'ya ait olmadığına dair görüş bildirildiği tespit edilmiştir. İlk derece mahkemesince, dava konusu çekte yer alan keşideci imzasının davacı şirket yetkilisinin eli ürünü olup olmadığının tespiti için İstanbul Adli Tıp Kurumu Fizik İhtisas Dairesi'nden alınan 17/08/2022 tarihli raporda; İnceleme konusu çekin ön yüzünde atılı keşideci imzası ile ...'nın mevcut mukayese imzaları arasında ilgi ve irtibat tespit edilemediğine, takip ve dava konusu çekte yer alan keşideci imzasının davacı şirket yetkilisinin eli ürünü olmadığına dair görüş bildirildiği anlaşılmıştır.
@@ -185,6 +203,8 @@ Başsavcılığının 2019/219578 Soruşturma sayılı dosyası incelendiğinde;
 H Ü K Ü M: Yukarıda açıklanan gerekçe ile: 1-6100 sayılı HMK.'nın 353/1-b-1 maddesi gereğince davalı vekilinin yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2024/1707 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1084138200)
 
 İLK DERECE MAHKEMESİ KARARI:İlk derece mahkemesince yapılan yargılama sonucunda; dava konusu çekin keşidecisinin dava dışı ... İnşaat Sanayi ve Ticaret Anonim Şirketi olduğu, davacı ...'un dava konusu çek üzerinde çekten hukuki anlamda şahsen sorumlu olmasını gerektirecek bir sıfatının ve imzasının bulunmadığı, bu sebeple eldeki davada aktif husumetinin bulunmadığı, ceza yargılamasının ise eldeki davanın konusundan bağımsız olduğu, bu sebeple davacı hakkında icra ceza mahkemesi'nde karşılıksız çek keşide etme suçundan kaynaklı ceza davası görülmesinin eldeki davada davacıya aktif husumet kazandırmayacağı gerekçesiyle, davanın aktif husumet yokluğu nedeniyle reddine karar verilmiştir.
 
@@ -196,6 +216,8 @@ Sanayi ve Ticaret Anonim Şirketi olduğu, keşide tarihinde keşideci şirket y
 HÜKÜM: Yukarıda açıklanan nedenlerle;1-Davacı vekilinin istinaf talebinin HMK'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 22. HD 2024/1547 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1092225000)
 
 Mahkemece, davacı vekilinin takibin durdurulması talebinin reddine, ancak İİK.nun 72/3. maddesine göre davacı tarafından takip tutarının % 15' i oranında nakdi teminat mahkeme veznesine yatırıldığında veya süresiz banka teminat mektubu sunulduğunda, Ankara 5.İcra Müdürlüğünün 2023/84001 Esas sayılı takip dosyasında icra veznesine yatırılacak paranın işbu dava sonuna kadar takip alacaklısına ödenmesinin ihtiyati tedbir yolu ile durdurulmasına karar verilmiştir.
 

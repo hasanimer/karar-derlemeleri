@@ -119,6 +119,8 @@ Dava konusu plan kararlarından Seferihisar İlçesi, Doğanbey Termal Turizm Me
 
 ## Danıştay 6. D. 2022/4483 E., 2025/4679 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203678300)
+
 Plan değişikliği yapılmasını gerektiren nesnel ve teknik gerekçelerin olmadığı, tek parsele yönelik parçacıl planlama yapılamayacağı, dava konusu taşınmazın Kunduz Barajı uzun mesafeli koruma alanında kalmasına rağmen DSİ'nin olumlu görüşünün alınmadığı, ağaçlandırılacak alan kullanımında kalan bölgenin endüstri alanı planlanmasının alanın doğal bütünlüğüne aykırı olduğu, uyuşmazlık konusu alanın mera vasfında olduğundan Mera Kanununa aykırı planlama yapıldığı ileri sürülmektedir.
 
 …
@@ -158,6 +160,8 @@ DAVA KONUSU İŞLEMİN İPTALİNE …
 
 ## Danıştay 6. D. 2021/2450 E., 2025/3826 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191375500)
+
 …
 
 ... İdare Mahkemesince verilen... tarih ve E:..., K:..., sayılı kararda; dosyanın ve mahallinde yaptırılan keşif ve bilirkişi incelemesi sonucu düzenlenen raporun birlikte değerlendirilmesinden, imar planı değişikliği yapılmasını gerektiren bilimsel, teknik nesnel gerekçelerin olmaması ve kamusal açık alanların, halk sağlığı ve afet durumlarında kullanılabilmesi için de korunarak çoğaltılması gerekmesi karşısında yeşil ya da açık alan miktarını azaltmak yerine arttıran imar planı değişikliklerinin kentin gelişimine katkı sağlayacağı sonucuna varılmıştır.
@@ -176,6 +180,8 @@ K:...sayılı kararına karşı yapılan istinaf başvurusu; önceki imar planı
 Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile anılan kararının kaldırılarak yukarıda özetlenen gerekçeyle davanın reddi yolundaki temyize konu ... Bölge İdare Mahkemesi... İdari Dava Dairesinin... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2023/1550 E., 2025/3819 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187761100)
 
 Temyize konu kararda; davanın eski ... ada, ... ve ... sayılı parsellere ilişkin kısmı yönünden, 3402 sayılı Kadastro Kanunu kapsamında yenileme görerek ... ada, ... sayılı parselin ... ada, ... sayılı parsel; ... ada, ... sayılı parselin ise ... ada, ... sayılı parsel olarak değiştirildiği, davacının ... ada, ... ve ... sayılı parseller ile herhangi bir mülkiyet ilişkisinin bulunmadığı, dava konusu bu taşınmazlar ile arasında güncel ve meşru menfaat ilişkisi kurulamadığı; ... ada, ..., ... ve ... sayılı parsellere ilişkin kısmı yönünden ise, açılan muhtelif davalarda dava konusu imar planlarının yürütülmesinin durdurulması üzerine ... tarih ve ... sayılı belediye meclisi tarafından yeni bir karar alındığı ve davacı tarafından sunulan dilekçelerde amacına uygun değişiklikler yapıldığı belirtildiğinden konusu kalmayan dava hakkında karar verilmesine yer olmadığı yolunda karar verilmesi talebinin bulunduğu gerekçesiyle davanın bu kısmının konusuz kaldığı sonucuna varılmıştır.
 

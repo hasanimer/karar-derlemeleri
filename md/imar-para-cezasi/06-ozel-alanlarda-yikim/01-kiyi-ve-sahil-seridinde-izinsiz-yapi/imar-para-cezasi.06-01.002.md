@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2022/1531 E., 2022/9355 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859100000)
+
 Hatay İli, İskenderun İlçesi, … Mahallesi, … Bulvarı üzerinde 3621 sayılı Kanun kapsamında doldurma yoluyla elde edilen alandaki İskele Kafe adlı yerin işletmecisi olan davacı tarafından, ruhsatsız olarak inşaat yaptığı gerekçesiyle 775 sayılı Kanunun 18. maddesi uyarınca yapının 07.03.2019 tarihinde yıkılması aksi halde 08.03.2019 tarihinde belediyelerince yıkılarak %20 fazla masraf tahsil edileceğine dair … tarihli ve … sayılı İskenderun Belediye Başkanlığı İmar ve Şehircilik Müdürlüğü işleminin iptali ile 08.03.2019 tarihinde yıkılan yapı için yapılan imalat bedeli olarak 190.000,00-TL, kafeteryanın işletilmemesinden kaynaklı olarak da 10.000,00-TL olmak üzere fazlaya ilişkin hakları saklı kalmak kaydıyla toplam 200.000,00-TL maddi tazminatın yasal faiziyle birlikte tazmini istenilmiştir.
 
 …
@@ -42,6 +44,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ve tazminat istem
 
 ## Danıştay 6. D. 2020/5098 E., 2022/4791 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/789881300)
+
 Bursa İli, Mudanya İlçesi, …Mahallesi, …Sokağı, …numaralı adreste ruhsatsız olarak yapı yapıldığından bahisle, …günlü, … sayılı yapı tatil zaptı ile 3194 sayılı İmar Kanununun 32. maddesi uyarınca, yapının ruhsata bağlanamayacak durumda olması nedeni ile yıkımına ve davacının aynı Kanunun 42. maddesi ile 3621 sayılı Kıyı Kanununun 15. maddesi uyarınca 42.476,38-TL idari para cezası ile tecziyesine ilişkin …günlü, …sayılı Mudanya Belediye Encümeni kararının iptali istemiyle açılan davada, idari para cezasının 1.930,14-TL'lik kısmının iptali, 40.546,24-TL'lik idari para cezası, yapı tatil tutanağı ve yıkım yönlerinden ise davanın reddi yolundaki İdare Mahkemesi kararının Danıştay Ondördüncü Dairesinin 27/09/2018 tarih ve E:2015/11333, K:2018/5769 sayılı kararı ile yapı tatil tutanağı ile idari para cezasına ilişkin kısımlarının onanması, yıkıma ilişkin kısmının bozulması ve karar düzeltme aşamasında ise Danıştay Altncı Dairesinin 06/11/2019 tarih ve E:2019/11692, K:2019/10423 sayılı kararı ile yapı tatil tutanağına ve 3194 sayılı İmar Kanununun 42. maddesinin 2. fıkrasının (a) bendi uyarınca temel para cezası ile bu cezaya aynı Kanun maddesinin (c) bendinin 2, 8, 12 ve 13. alt
 bentleri ile Kıyı Kanununun 15. maddesi uyarınca artırım uygulanması kısmının onanması, yıkıma ve temel para cezasına 3194 sayılı İmar Kanununun 42. maddesinin 2. fıkrasının (c) bendinin 6. alt bendi uyarınca artırım uygulanması ile bu kısma isabet eden para cezasının 3621 sayılı Kanun uyarınca artırım uygulanmasına ilişkin kısmının bozulması üzerine, yukarıda anılan kısmen bozma kararına uyularak dava konusu işlemin yıkım ve temel para cezasına 3194 sayılı Kanunun 42. maddesinin 2. maddesinin (c) bendinin 6. alt bendi uyarınca artırım uygulanması ile bu kısma isabet eden para cezasının 3621 sayılı kanun uyarınca artırım uygulanmasına ilişkin kısmının iptali yolunda …İdare Mahkemesince verilen …tarih ve E:…, K:…sayılı kararın, taraflarca usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
 
@@ -58,6 +62,8 @@ Davalı idarenin temyiz isteminin reddi ile temyize konu …İdare Mahkemesince 
 tarih ve E:…, K:…sayılı kararının ONANMASINA …
 
 ## Danıştay 2. D. 2021/4013 E., 2022/3716 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/848210800)
 
 …
 
@@ -78,6 +84,8 @@ Dosyanın incelenmesinden; davacının Aydın ili, Didim ilçesi, … Mahallesi,
 2\. ... İdare Mahkemesince verilen … günlü, E:…, K:… sayılı kararın, yukarıda belirtilen AÇIKLAMA İLE ONANMASINA …
 
 ## Danıştay 6. D. 2021/5274 E., 2022/898 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/762298700)
 
 …
 
@@ -100,6 +108,8 @@ Davanın süre aşımı nedeniyle reddine ilişkin Mahkeme kararına yönelik ol
 
 ## Danıştay 6. D. 2020/9099 E., 2021/13344 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/725318400)
+
 …
 
 … İdare Mahkemesince verilen … tarihli, E:…, K:… sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
@@ -116,6 +126,8 @@ Açıklanan nedenlerle, … İdare Mahkemesince verilen … tarihli, E:…, K:�
 
 ## Danıştay 6. D. 2020/5687 E., 2021/10811 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/703071200)
+
 Trabzon ili, Akçaabat ilçesi, ... Mahallesi sınırları içerisinde sahil şeridinde (mülga) Kavaklı Belediye Meclisinin ... tarih ve ... sayılı kararı ile yapılan imar planı değişikliğinin iptali ile bu alanların Kıyı Kanunu ve Yönetmeliğinde belirtilen şekilde kamunun yararlanmasına uygun bir imar planı yapılması ve Kıyı Kanunu ve Yönetmeliğine aykırı bir şekilde onaylanan yapı ruhsatlarının iptali ve yapılan yapıların yıkımı talebiyle yapılan başvurunun reddine ilişkin (mülga) Kavaklı Belediye Başkanlığının ... tarih ve ... sayılı kararı ile ... sayılı parsele verilen ... tarih ve ... sayılı yapı ruhsatının iptali istemiyle açılan davada, Danıştay Altıncı Dairesinin 09/10/2019 tarih ve E:2019/198, K:2019/8915 sayılı bozma kararına uyularak davanın ehliyet yönünden reddi yolunda ... İdare Mahkemesince verilen ... tarih ve E: ..., K: ... sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
 
 …
@@ -128,6 +140,8 @@ DANIŞTAY TETKİK HAKİMİ...'IN DÜŞÜNCESİ : Dava, Trabzon ili, Akçaabat il
 
 ## Danıştay 13. D. 2015/150 E., 2021/5260 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/743752800)
+
 …
 
 .... İdare Mahkemesi'nce verilen kararda; Antalya ili, Kemer ilçesi, Göynük Beldesi sınırları içinde bulunan ve mülkiyeti dava dışı ...Turizm İnşaat Kuyumculuk Tekstil Deri Ürünleri Gıda Otomotiv Yapı Elemanları İthalat İhracat ve Sanayi Ltd. Şti.
@@ -139,6 +153,8 @@ Davalı idare tarafından, dava konusu iskele için kullanma izni verilmesine es
 KARŞI TARAFIN SAVUNMASI : Davacı tarafından, dava konusu iskelenin içerisinde olduğu onaylanmış bir uygulama imar planının bulunmadığı, hakkında yıkım kararı olan iskelenin kullanma izni ihalesine konu edilmesinin yasal olmadığı, söz konusu taşınmazın devletin hüküm ve tasarrufu altında bulunan ve kıyı kanununa tabi umumun kullanımına açık bir alan olduğu, özel kullanıma konu edilemeyeceği, ilgili bakanlık olan Kültür ve Turizm Bakanlığı'nın görüş ve onayının alınmadığı, bu alanın kullanım hakkının, su sporları faaliyeti yapılması ve buna muvafakat verilmesine ilişkin yetkinin kendilerine ait olduğu belirtilerek istemin reddi gerektiği savunulmuştur.
 
 ## Danıştay 6. D. 2020/11349 E., 2021/4352 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/668910100)
 
 Antalya İli, Manavgat İlçesi, … Köyü, … Mevkiinde bulunan, … parsel sayılı 591.750 m2 yüzölçümlü taşınmazdan ifrazen oluşan … Mevkii, … sayılı parselde bulunan ve Maliye Bakanlığı Milli Emlak Genel Müdürlüğünün 26/09/1984 tarihli yazısı ile davacı Üniversiteye tahsis edilen 86.000 m2'lik alandaki tesiste davalı idarece gerçekleştirilen yıkım neticesinde uğranıldığı ileri sürülen 416.059,36-TL maddi zararın, eylemin gerçekleştiği tarihten itibaren işletilecek yasal faiziyle birlikte tazmini istenilmektedir.
 
@@ -160,6 +176,8 @@ Davanın yukarıda özetlenen gerekçeyle kabulüne ilişkin, … İdare Mahkeme
 
 ## Danıştay 6. D. 2020/3974 E., 2020/13011 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/637897900)
+
 Temyize konu kararda; davacılar tarafından men'i müdahale ve tazminat istemiyle … Asliye Hukuk Mahkemesinde açılan davada görevsizlik kararı verildiği, …
 Hukuk Dairesinin … tarih ve E:…, K:… sayılı kararıyla karar düzeltme isteminin reddedilmesi üzerine görevsizlik kararının kesinleştiği, anılan kararın 28/05/2012 tarihinde kesinleştiğine ilişkin olarak 02/07/2012 tarihinde kesinleşme şerhi düzenlendiği, davacılar vekili tarafından Mahkemeye verilen 10/09/2012 tarihli dilekçe ile kararın kesinleştiğinden bahisle nispi karar harcının iadesinin talep edilmiş olduğu, görevsizlik kararının kesinleştiğinin öğrenildiği 10/09/2012 tarihinden itibaren en geç 30 günlük dava açma süresinin sona erdiği 10/10/2012 tarihine kadar 2577 sayılı Kanunun 9. maddesi uyarınca dava açılması gerekirken, bu süre geçirildikten çok sonra 24/10/2012 tarihinde açılan davanın tazminat istemine ilişkin kısmının süre aşımı nedeniyle esasını inceleme olanağı bulunmadığı, olayda, davaya konu edilen ve iptali istenen idari bir işlemin bulunmadığı, davacılar tarafından 16/02/2008 tarihli hafriyat eyleminin iptalinin talep edildiği anlaşıldığından, ortada idari davaya konu edilebilecek kesin ve yürütülmesi gereken bir işlem olmaması nedeniyle 16/02/2008 tarihli hafriyat eyleminin iptali istemi yönünden işin esasının incelenmesi olanağı bulunmadığı gerekçesiyle,
 davanın 200.000,00-TL tazminat istemine ilişkin kısmının 2577 sayılı Kanun’un 15/1-b maddesi uyarınca süre aşımı nedeniyle reddine, 16/02/2008 tarihli hafriyat eyleminin iptali istemi yönünden ise 2577 sayılı Kanunun 15/1-b maddesi uyarınca incelenmeksizin reddine karar verilmiştir.
@@ -179,6 +197,8 @@ Davanın yukarıda özetlenen gerekçeyle kısmen süre aşımı nedeniyle reddi
 
 ## Danıştay 6. D. 2019/17474 E., 2020/12031 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/644815200)
+
 Uyuşmazlığa konu Tebliğin dayanağı olan 3194 sayılı Kanunun Geçici 16. maddesi ile imar mevzuatına aykırı olarak inşa edilen, ruhsatsız veya ruhsata aykırı yapılar için bedel ödenmesi şartıyla imar affı getirildiği, teknik kurallara uygun olmayan, herhangi bir yapı denetim hizmeti almayan yapılara iskan izni verilmesinin, sağlıklı ve dengeli bir çevrede yaşama hakkını ihlal ettiği, ayrıca;
 İmar Kanununun amacına uygun olmadığı, yapının depreme dayanıklılığının malikin sorumluluğunda olduğu yolunda düzenleme getirilerek Devletin kişilerin can ve mal güvenliğini sağlama yükümlülüğünün askıya alındığı, öte yandan; anılan maddenin Anayasa, uluslararası sözleşmeler ve özel kanunlar ile korunan kıyılar, kültür ve tabiat varlığı olarak tescilli alanlar, orman, tarım alanları, mera ve çayırlar gibi yapılaşmanın tamamen yasaklandığı ya da sınırlandırıldığı alanlardaki yapıları meşrulaştırdığı, maddede 2960 sayılı Boğaziçi Kanununda tanımlanan Boğaziçi sahil şeridi ve öngörünüm bölgesi içinde ekli kroki ile listede sınır ve koordinatları gösterilen alan ile İstanbul tarihi yarımada içinde ekli kroki ile listede sınır ve koordinatları gösterilen alanlarda ve 6546 sayılı Çanakkale Savaşları Gelibolu Tarihi Alan Başkanlığı Kurulması Hakkında Kanunun 2. maddesinin birinci fıkrasının (e) bendinde belirlenmiş Tarihi Alanda bulunan yapılar için yapı kayıt belgesi düzenlemeyeceğinin kurala bağlanmasının, bu alanlar dışında kalan tüm alanlarda bu maddenin uygulanabileceği anlamını taşıdığı ve bunun hukuk devletinin bir gereği olan belirlilik ilkesiyle bağdaşmadığı, tüm bu nedenlerle
 3194 sayılı İmar Kanununun Geçici 16. maddesinin Anayasanın 43., 44., 45., 56., 63. ve 169. maddelerine aykırı olduğu, iptali için Anayasa Mahkemesine başvurulması ve dava konusu Tebliğin iptali gerektiği ileri sürülmüştür.
@@ -194,6 +214,8 @@ taşınmazlardaki yapılar için yapı kayıt belgesi düzenlenmeyeceğin kurala
 3194 sayılı yasanın geçici 16. maddesinde Boğaziçi sahil şeridi ve öngörünüm bölgesinin ekli kroki ile listede sınır ve koordinatları gösterilen alanda madde hükümlerinin uygulanmayacağı belirtilmekte ise de, bu alanın Boğaziçi sahil şeridi ve öngörünüm bölgesinin tamamına ilişkin olmadığı, Aralık 2018 tarihinde yapılan değişiklikle Boğaziçi Sahil Şeridi ve Öngörünüm Bölgesine ilişkin krokilerde değişiklik yapıldığı, yine 27/12/2018 tarihli 7159 sayılı Yasa ile 2960 sayılı Kanun uyarınca alınmış yıkım kararları ve tahsil edilemeyen idari para cezalarının iptal edileceğinin öngörüldüğü gözönünde bulundurulduğunda, bu alanlarda da yapı kayıt belgesi verilmesi olanağı tanınarak imar mevzuatına aykırı yapılanmaların korunduğu ve düzenlemenin bu yönüyle Anayasa'nın 43. ve 56. maddesine ve yukarıda anılan Anayasa Mahkemesi kararlarına aykırılık oluşturduğu görülmektedir.
 
 ## Danıştay 14. D. 2012/6161 E., 2013/8542 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/83902500)
 
 …
 

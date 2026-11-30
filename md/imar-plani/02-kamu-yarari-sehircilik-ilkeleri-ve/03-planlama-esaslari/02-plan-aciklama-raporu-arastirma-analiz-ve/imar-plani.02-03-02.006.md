@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2020/2238 E., 2023/6868 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1021136200)
+
 …
 
 ... İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararda; Çevre ve Şehircilik Bakanlığı'nın … tarih ve … sayılı yetki devrine ilişkin yazısı gereğince, 6306 sayılı Kanun uyarınca riskli yapılara ilişkin imar planı tadilatlarının ada bazında yapılması gerektiği, parsel bazında plan tadilatı yapılmasına ilişkin dava konusu işlemde yetki unsuru yönünden hukuka uyarlık bulunmadığı sonucuna varılmıştır.
@@ -41,6 +43,8 @@ Dava konusu işlemin iptaline ilişkin Mahkeme kararına yönelik olarak yapıla
 
 ## Danıştay 6. D. 2021/9397 E., 2023/6808 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1016663200)
+
 İstanbul İli, Tuzla İlçesi, ... Mahallesi, ... mevkii, ... pafta, ... parsel sayılı taşınmazı kapsayan alanda Tuzla İlçesi Aydınlı Küçük Sanayi Alanı 1/1000 ölçekli Uygulama İmar Planı değişikliğinin kabulüne ilişkin ... tarihli, ... sayılı belediye meclisi kararının iptali istemiyle açılan davada, dava konusu işlemin iptali yolundaki ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararına karşı yapılan istinaf başvurusunun kabulü, İdare Mahkemesi kararının kaldırılmasına, davanın reddine dair ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen ... tarih ve E:... , K:.. sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
 
 …
@@ -50,6 +54,8 @@ Yapılan istinaf incelesi neticesinde, idari dava dairesince,15 metre enkesitli 
 08.12.2005 onay tarihli 1/1000 ölçekli uygulama imar planında da taşınmazın yoldan mahrecinin bulunmaması karşısında dava konusu işlemle taşınmazın yola mahrecinin sağlanması gibi bir zorunluluktan söz edilemeyeceği, kaldı ki taşınmaz ile yol arasında kalan parselin ince formlu bir taşınmaz olması dikkate alındığında mevcut sorununun imar uygulaması yol ve yöntemleri ile giderilebileceğinin açık olduğu, nihayet nazım imar planına karşı açılan davada davanın reddine karar verildiği de dikkate alındığında dava konusu uygulama imar planının üst ölçekli nazım imar planına uygun olduğu sonucuna ulaşılmakla, dava konusu uygulama imar planında planlama esaslarına, şehircilik ilkelerine, üst ölçekli plana ve hukuka aykırılık görülmediği sonucuna varılmış açıklanan nedenlerle istinaf talebinin kabulüne, İdare Mahkemesi kararının kaldırılmasına, davanın reddine karar verilmiştir.
 
 ## Danıştay 6. D. 2019/16542 E., 2023/6752 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008746800)
 
 Davalı … Büyükşehir Belediye Başkanlığı tarafından: Davacı mesek odasının davayı açmakta meşru ve güncel bir menfaati bulunmadığından davanın ehliyet yönünden reddi gerektiği, 2577 sayılı İdari Yargılama Usulü Kanununa aykırı olarak yapılan keşif ve bilirkişi incelemesine, davacıyı temsilen teknik personel …'ın ve Ankara Şubesi Sekreteri …'ın katıldığı, bu nedenle keşfin yenilenmesi gerektiği, dava konusu parselde mevcutta yer alan binanın TRT stüdyosu olarak kullanıldığı, davacı TMMOB Mimarlar Odası tarafından söz konusu binanın korunması gerekli kültür varlığı olarak tescilinin sağlanması istemiyle Kültür ve Turizm Bakanlığı Ankara 1 nolu Kültür Varlıklarını Koruma Bölge Kurulu Müdürlüğüne başvuruda bulunulduğu, ancak kurulun … tarih ve … sayılı kararı ile yapının korunacak eser olarak tesciline gerek olmadığı kararı verildiği, müdahiller tarafından yapılan plan değişikliği teklifinin Ankara Büyükşehir Belediye Meclisinin … tarih ve …
 
@@ -64,6 +70,8 @@ sayılı kararıyla emsal değeri 2.00 olmak üzere tadilen onaylanarak 13/12/20
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi …İdari Dava Dairesinin … tarih ve E:…
 
 ## Danıştay 6. D. 2023/1648 E., 2023/6716 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009890200)
 
 Dava konu planın aşağıda her bir başlıkta ayrıntılı olarak yer verilen iddialar doğrultusunda şehircilik ilkelerine, planlama esaslarına ve kamu yararına aykırı olduğu ileri sürülmektedir.
 
@@ -80,6 +88,8 @@ Davaya konu planın aşağıda ayrıntılı olarak yer verilen savunmalar kapsam
 1\. 16.11.2015 tarihinde onaylanan İzmir-Manisa Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planının (İtiraz 15) başlığı altında incelenen, 9 sayılı plan hükmünün ikinci paragrafında yer alan ve ikinci konut ve/veya tercihli kullanım alanlarından yapılaşarak kentsel yerleşik alana dönüşmüş alanları, nüfus kabulüne ilişkin sınırlamalar dışında tutan düzenlemelere, (İtiraz 38) başlığı altında incelenen, Çeşme İlçesi, Musalla ve Reisdere Mahalleleri ile Alaçatı Batısında önerilen kentsel gelişme alanlarına, (İtiraz 40) başlığı altında incelenen Menemen-Emiralem-Göktepe Mahalleleri arasındaki kentsel gelişme alanına, ilişkin kısımları yönünden İPTALİNE …
 
 ## Danıştay 6. D. 2020/8129 E., 2023/6394 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008496300)
 
 Yaşadıkları Pamucak bölgesi sulak alanının ve Küçük Menderes deltasının denize açıldığı alanın turizm alanı olarak gösterilmek suretiyle yapılaşmanın önünün açıldığı ve sulak alan olarak gösterilen alanlarda golf sahası kullanım kararı getirilmesinin kamu yararına aykırılık teşkil ettiği, sit alanlarının ve korunması gereken doğal alanların özelikleri dikkate alınmaksızın Ramsar sözleşmesine aykırı biçimde korunmadığı, tarımsal faaliyetin yok sayılarak tarım arazilerinin de korunmadığı, Küçük Menderesin yukarı kısımlarına denk gelen ve yaban hayatına yataklık eden bataklık ve sazlık bölüm ile elli yılı aşkın süredir Zeytin ve Barutçu köylerinin Selçuk'ta yerleşik halkın tarım yaptığı ve zeytinlik alanların, 1. ve 2. derece doğal sit alanına dahil kuş cennetinin bölgesel/kentsel yeşil alan olarak belirlenmesinin planlamaya aykırı olduğu ileri sürülmektedir.
 
@@ -99,6 +109,8 @@ Dava konusu plan değişikliğinin Selçuk İlçesi Pamucak Bölge Parkı/Büyü
 
 ## Danıştay 6. D. 2022/7771 E., 2023/6217 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008278900)
+
 Uyuşmazlığa konu elektronik haberleşme istasyonlarının imar mevzuatına göre yapı niteliğinde olduğu, dava konusu park alanında bulunan baz istasyonunun 40 metre yükseklikte kule olduğu, bu nedenle baz istasyonlarının kurulumu için imar planı kararı ve yapı ruhsatı gerektiği, bu tür yapıların imar mevzuatı denetimi dışına çıkarılarak imar hukuku yönünden denetimsiz bir alan oluşturulmaya çalışıldığı, Anayasa Mahkemesi kararına aykırı olarak yönetmelikte yapılan düzenlemenin hukuka aykırı olduğu, Danıştay Altıncı Dairesinin yürütmenin durdurulmasına ilişkin kararına rağmen aynı düzenlemenin yapıldığı ileri sürülmektedir.
 
 …
@@ -111,6 +123,8 @@ Böylelikle niteliği ne olursa olsun yapı kavramı içerisinde değerlendirilm
 Dava konusu Planlı Alanlar İmar Yönetmeliğinin 62. maddesinin 1 ve 3. fıkraları ile Manavgat Belediye Başkanlığının … tarih ve … sayılı işleminin İPTALİNE …
 
 ## Danıştay 6. D. 2021/446 E., 2023/3657 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/990452800)
 
 …
 
@@ -132,6 +146,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2022/6595 E., 2023/3632 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/976186300)
+
 Bursa ili, Osmangazi İlçesi, … Mahallesi, … ada, … parsel, … ada, … parsel, … ada, … ve … parsel, … ada, … parsel sayılı taşınmazların Bursa Büyükşehir Belediye Meclisinin … tarih ve … sayılı kararıyla "Merkezi İş Alanı" olarak belirlenmesine ilişkin 1/25.000 ve 1/5000 ölçekli nazım imar planı değişiklikleri, 1/1000 ölçekli uygulama imar planı değişikliği ile anılan planlara yapılan itirazın zımnen reddine ilişkin işlemin iptali istemiyle açılan davada, Danıştay Altıncı Dairesinin 19.11.2018 tarih ve E:2016/7961, K:2018/9361 sayılı bozma kararına uyularak dava konusu işlemlerin iptali yolunda … İdare Mahkemesince verilen … tarih ve E:… , K:… sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
 
 …
@@ -147,6 +163,8 @@ baskınlıkta olduğu, ayrıca plan açıklama raporunun mevzuatta tarif edilen 
 
 ## Danıştay İdare Dava Daireleri Kurulu 2023/2608 E., 2023/3373 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1055923400)
+
 Davacı tarafından, temyiz istemlerinin reddi gerektiği savunulmuştur.
 
 …
@@ -154,6 +172,8 @@ Davacı tarafından, temyiz istemlerinin reddi gerektiği savunulmuştur.
 Bir plan değişikliği açıklama raporunun, yapılan bir planlama çalışmasını bilimsel ve nesnel temellere dayandırarak gerekçelendirmesi gerekir. Raporda “...bölgedeki taleplerin karşılanması”'ndan söz edilmekte, ancak rapor içinde bir talep analizi ve buna yönelik değerlendirmeler bulunmamaktadır. Bu tür bir araştırma, planın plan araştırma raporunda da yer almamaktadır.
 
 ## Danıştay 6. D. 2019/13144 E., 2023/3035 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/986935200)
 
 …
 
@@ -171,6 +191,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 13. D. 2022/3408 E., 2023/919 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/904232600)
+
 Nitekim Özelleştirme Yüksek Kurulu'nun … tarih ve … sayılı kararıyla onaylanan ve uyuşmazlığa konu alandaki imar planlarının esasını teşkil eden Kalamış-Fenerbahçe Yat Limanı 1/5000 ve 1/1000 ölçekli koruma amaçlı nazım ve uygulama imar planlarının da; Danıştay İdari Dava Daireleri Kurulu'nun E:2018/4574, K:2019/1550 sayılı kararıyla “….uyuşmazlık konusu yat limanı projesinin ÇED sürecine tâbi olduğu hususunun taraflar arasında ihtilafsız olduğu, bu çerçevede proje hakkında ÇED sürecinin işletilmesi sırasında değerlendirilmesi gereken, deniz ve kıyı eko sisteminin maruz kalacağı muhtemel etkilerin, niteliği gereği imar planlarının yapımı sırasında da altlık olarak kullanılması gereken olmazsa olmaz argümanlar olduğu, ÇED sürecinin sonunda 'Çevresel Etki Değerlendirmesi Olumsuz' kararı verilmesi hâlinde, bölgenin bu doğrultuda planlanmasının anlamsızlaşacağı, 'Çevresel Etki Değerlendirmesi Olumlu' kararı verilmesi hâlinde ise proje tanıtım dosyasında önemsenen çevresel etkilerin en aza indirilmesinin ancak üretilen plan kararları ile sağlanabileceği açıktır.
 Öte yandan, anılan Yönetmeliğin 6. maddesinde sayılan 'yapı ve kullanım ruhsatı, proje' vb. işlemlerin dayanağını da, usulüne uygun bir biçimde kabul edilen imar planı kararlarının ve notlarının oluşturduğu nazara alındığında, ÇED sürecinin planlama işleminin kabulünden önce tekemmül ettirilmesinin zorunluluk arzettiği, aksi yorumla ÇED sürecinin atiye bırakılması hâlinde ise, yeterli bilimsel ve teknik veriden yoksun bir şekilde hazırlanan plan açıklama raporu esas alınarak kabul edilen imar planlarından, beklenen faydanın sağlanamayacağı ve kamu yararına hizmet edemeyeceği sonucuna ulaşılmıştır. Bu durumda, dava konusu alanın fonksiyonu ÇED raporu gerektirmesine karşın ÇED raporu düzenlenmeden tesis edilen dava konusu imar planlarında hukuka uyarlık, davanın kısmen reddi kısmen dava konusu işlemin iptali yönündeki Daire kararının temyize konu kısmında ise hukuki isabet bulunmamaktadır.” gerekçesiyle iptaline karar verilmiştir.
 
@@ -179,6 +201,8 @@ Nitekim Özelleştirme Yüksek Kurulu'nun … tarih ve … sayılı kararıyla o
 Dava konusu ihale ilanına istinaden gerçekleştirilen Türkiye Denizcilik İşletmeleri A.Ş.'ye ait "Fenerbahçe-Kalamış Yat Limanı"nın 4046 sayılı Özelleştirme Uygulamaları Hakkında Kanun uyarınca 40 (kırk) yıl süreyle "İşletme Hakkının Verilmesi" yöntemiyle özelleştirilmesine ilişkin ihaleye, son teklif verme tarihi olan 03/11/2022 Perşembe günü saat 17.00'ye kadar tek teklif verildiği, bunun üzerine … tarih ve … sayılı ihale komisyonu kararıyla, 4046 sayılı Kanun'un 18. maddesinin pazarlık usulüne ilişkin kısmında yer alan "İhalelere birden fazla teklif sahibinden kapalı zarf içerisinde teklif almak şartıyla başlanabilir." kuralı gereğince ihalenin iptaline ve teklif sahibinin vermiş olduğu kapalı teklif zarfının açılmadan geçici teminatı ile birlikte iadesine karar verilerek bu kararın Başkanlık Makamının onayına sunulduğu …
 
 ## Danıştay 13. D. 2023/77 E., 2023/687 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/904653000)
 
 …
 

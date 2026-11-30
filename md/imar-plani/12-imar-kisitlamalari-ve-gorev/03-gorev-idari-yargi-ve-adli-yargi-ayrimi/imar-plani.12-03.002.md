@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2019/17399 E., 2021/13807 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/732790900)
+
 Davanın kabulü yolundaki İdare Mahkemesi kararının Danıştay Altıncı Dairesinin 03/11/2016 tarih ve E:2016/3515, K:2016/6744 sayılı kararıyla bozulması üzerine davanın esası hakkında karar verilmesine yer olmadığı yolundaki İdare Mahkemesi kararının Danıştay Altıncı Dairesinin 17/10/2018 tarih ve E:2018/5338, K:2018/8087 sayılı kararıyla bozulması üzerine bozma kararına uyularak, davanın 300.667,87-TL lik kısmı yönünden kabulüne, davacı ... için 75.167,02-TL, davacı ...için 75.167,02-TL, ...(...) ...için 28.187,64-TL, davacı ......için 28.187,64-TL, davacı ...için 18.791,71-TL davacı ...mirasçısı ...için 18.791,71-TL, mirasçısı ...için 18.791,71-TL, mirasçısı ...için 18.791,71-TL, mirasçısı ...için 18.791,71-TL, olmak üzere toplam 300.667,87-TL'nin 10.000,00 TL'ye ilişkin kısmının dava açma tarihi olan 25/09/2014 tarihinden itibaren, 300.667,87 TL'ye ilişkin kısmının ıslah tarihi olan 10/11/2015 tarihinden itibaren işletilecek yasal faiziyle birlikte davalı idareden alınarak davacılara verilmesine, davanın 165.290,95-TL lik tazminat istemi yönünden ise reddine, davanın taşınmaza fiili olarak el atıldığı anlaşılan DSİ kanalı kısmına denk gelen 2053,90 m2 taşınmaz yönünden tazminat
 isteminin 2577 sayılı Yasanın 15/1-a maddesi uyarınca görev yönünden reddine karar verilmiştir.
 
@@ -39,6 +41,8 @@ Davanın yukarıda özetlenen gerekçeyle kısmen kabulüne, kısmen görev yön
 
 ## Danıştay 6. D. 2021/6505 E., 2021/13436 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/729062300)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; dava konusu taşınmazın tamamının 18.208.389,60 TL, davacıların hissesine düşen değerin ise 398.543,96-TL olduğunun belirtildiği, davacıların mülkiyet haklarının belirsiz bir süre ile kısıtlandığı, buna göre, hükme esas alınan bilirkişi raporunda tespit edilen dava konusu taşınmaza ilişkin davacılara toplam 398.543,96-TL'nin ödenmesi gerektiği gerekçesiyle davanın kabulüne karar verilmiştir.
@@ -52,6 +56,8 @@ Bu durumda, öncelikle dava konusu taşınmazın en son yürürlükte olan uygul
 Davanın kabulüne ilişkin Mahkeme kararına yönelik olarak davalı idare tarafından, davacılar lehine maktu vekalet ücretine hükmedilmesine ve yargılama giderlerine ilişkin kısmına karşı davacılar tarafından yapılan istinaf başvurusunun reddi, kararın, ıslah dilekçesi ile arttırılan 388.543,96.-TL'ye miktar arttırım dilekçesinin davalı idareye tebliğ edildiği tarihten itibaren yasal faiz yürütülmesine ilişkin kısmına karşı davacılar tarafından yapılan istinaf başvurusunun kabulüne, kararın bu kısmının kaldırılmasına …
 
 ## Danıştay 6. D. 2021/4283 E., 2021/12886 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/755566200)
 
 İstanbul İli, Üsküdar İlçesi, ... ada, ... pafta, .. parsel sayılı taşınmazın 13/06/1983 onaylı 1/1000 ölçekli Boğaziçi Sahil Şeridi ve Öngörünüm Bölgesi Uygulama İmar Planının sayısallaşması ve güncellenmesi ile 13/06/2011 tasdik tarihli imar planında yeşil alanda kaldığı, taşınmazın bulunduğu bölgenin İstanbul Boğaziçi Alanı Gayrimenkul Eski Eserler ve Anıtlar Yüksek Kurulu'nun ... tarihli, ... sayılı kararı ile doğal sit alanı olarak ilan edildiği, bu şekilde taşınmazdan yararlanma imkanlarının ortadan kaldırıldığı, aradan uzun süre geçmesine rağmen kamulaştırma yapılmadığı ileri sürülerek hukuki el atma nedeniyle fazlaya ilişkin hakları saklı kalmak kaydıyla 100.000,00-TL taşınmaz bedelinin yasal faiziyle ödenmesine karar verilmesi istemiyle açılmıştır.
 
@@ -68,6 +74,8 @@ Davanın kabulüne ilişkin Mahkeme kararına yönelik olarak davalı idare tara
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararının 2577 sayılı Kanunun 49. maddesi uyarınca BOZULMASINA …
 
 ## Danıştay 6. D. 2019/13876 E., 2021/12859 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/740426800)
 
 …
 
@@ -88,6 +96,8 @@ Tarafları, konusu aynı olan ve aynı dava sebebine dayanan asıl davanın gör
 
 ## Danıştay 6. D. 2017/1246 E., 2021/12805 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/724079100)
+
 Kamulaştırmasız el atma nedeniyle açılan tam yargı davaları, adli yargıdaki fiili el atma nedeniyle açılan kamulaştırmasız el atma davalarından farklı olarak; 3194 sayılı Kanun kapsamında açılan davalar olduğundan hükmedilecek faizin; dava açma tarihi itibariyle talep edilen miktar için dava tarihinden, ıslah edilen kısım için ise ıslah tarihinden itibaren hesaplanması gerekmektedir.
 
 …
@@ -95,6 +105,8 @@ Kamulaştırmasız el atma nedeniyle açılan tam yargı davaları, adli yargıd
 ... İdare Mahkemesince verilen ... tarihli, E:..., K:... sayılı kararda, 2577 sayılı İdari Yargılama Usulü Kanununun 49. maddesinin 1. fıkrasında sayılan bozma nedenlerinden hiçbirisi bulunmadığından, mahkeme kararının faize ilişkin kısmının "kabulüne karar verilen 3.896.652,00 TL'nin dava dilekçesinde istenen 1.000,000,00 TL'sine dava açma tarihi olan 18.06.2014 tarihinden, ıslah edilen 2.896.652,00- TL'sine ise ıslah tarihi olan 12.10.2015 tarihinden itibaren işleyecek yasal faiziyle birlikte davacıya ödenmesine" şeklinde düzeltilerek ONANMASINA …
 
 ## Danıştay 6. D. 2017/8062 E., 2021/12057 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/720031800)
 
 Temyize konu kararda; uyuşmazlığa konu taşınmazın 1998 yılında arıtma tesisi alanı olarak ayrıldığı, 5 yıllık sürede ve sonrasında yatırım programına alınmadığı ve kamulaştırılmadığı, Antalya Büyükşehir Belediye Meclisinin … tarihli, … sayılı kararı ile 1/25000 ölçekli nazım imar planında arıtma tesisi alanından kamu kurum alanına, aynı tarihli, … sayılı kararı ile de 1/5000 ölçekli nazım imar planında belediye hizmet alanına dönüştürüldüğü; 1/5000 ölçekli nazım imar planına göre hazırlanan ve Konyaaltı Belediye Meclisinin … tarihli, … sayılı kararı ile kabul edilip, Antalya Büyükşehir Belediye Meclisinin … tarihli, … sayılı kararı ile uygun bulunan 1/1000 ölçekli uygulama imar planında da belediye hizmet alanı olarak belirlendiği, yapılan bu imar planı değişikliklerinin dava konusu edilmediği, plan değişiklikleriyle getirilen yeni kullanım kararı doğrultusunda ilgili belediyelerin 5 yıllık program süresinin başladığı;
 ASAT'ın ise yatırımcı kuruluş konumundan çıktığı, dava konusu parselle ilgili olarak davacı tarafın gayrimenkul bedeline eşdeğer nitelikteki kamulaştırmasız el atmadan kaynaklı zararı tazmin borcunun bu aşamada bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
@@ -116,6 +128,8 @@ Yukarıda özetlenen gerekçeyle davanın reddine ilişkin … İdare Mahkemesin
 
 ## Danıştay 6. D. 2021/3533 E., 2021/10054 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/697411900)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E: ..., K: ... sayılı kararda; davanın kabulü ile, davacılardan ..., ... yönünden her birinin 2/8'er hisselerine karşılık gelen 295.646,13'er-TL tutarın; davacılardan ... ve ... yönünden her birinin 1/8'er hisselerine karşılık değerine isabet eden toplam 147.823,07'şer-TL tutarın; diğer davacılar ..., ..., ..., ... ve ... yönünden 1/20 hisse oranına karşılık 59.129,23'er-TL maddi tazminatın davalı idare tarafından davacılara ödenmesine, (hükmedilen toplam tazminat miktarından 642.560,00-TL'sine dava tarihi olan 28.01.2019 tarihinden, ıslah ile artırılan 540.024,53-TL'sine ıslah dilekçesinin verildiği 30.12.2019 tarihinden itibaren itibaren yasal faiz işletilmesine,) karar verilmiştir.
@@ -129,6 +143,8 @@ Bu durumda; taşınmazın bir kısmının fiilen stabilize yol olarak kullanıld
 Davanın yukarıda özetlenen gerekçeyle kabulüne ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E: ..., K: ... sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2017/1131 E., 2021/6747 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/678964200)
 
 Danıştay Altıncı Dairesince verilen 17/10/2016 tarihli, E:2016/1424, K:2016/5630 sayılı kararın, 2577 sayılı İdari Yargılama Usulü Kanununun 54. maddesi uyarınca düzeltilmesi istenilmektedir.
 
@@ -144,6 +160,8 @@ Açıklanan nedenlerle, ... İdare Mahkemesince verilen … tarihli, E:…, K:�
 
 ## Danıştay İdare Dava Daireleri Kurulu 2020/2166 E., 2021/174 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/657858200)
+
 …
 
 ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla …
@@ -157,6 +175,8 @@ Açıklanan nedenlerle, ... İdare Mahkemesince verilen … tarihli, E:…, K:�
 Davanın esası hakkında karar verilmesine yer olmadığına ilişkin … İdare Mahkemesi kararına yönelik istinaf başvurusunun yukarıda özetlenen gerekçeyle kabulü ile Mahkeme kararının kaldırılması ve davanın reddi yolundaki … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının temyize konu yargılama giderleri ve vekalet ücretine ilişkin kısmının ONANMASINA …
 
 ## Danıştay 6. D. 2018/2981 E., 2020/11018 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/635513500)
 
 İdare Mahkemesince; Danıştay Altıncı Dairesinin 13/04/2017 tarih ve E:2017/55, K:2017/2602 sayılı bozma kararına uyularak dosyadaki bilgi ve belgelerin incelenmesinden, uygulama imar planlarının yürürlüğe girdiği tarihten itibaren beş yıl içerisinde yapılması gereken imar programları veya imar uygulamalarının yapılma süresinin 6745 sayılı Yasa ile 2942 sayılı Kamulaştırma Kanununa eklenen Ek-1. maddenin yürürlüğe girdiği 07.09.2016 tarihinden itibaren başlayacak olması nedeniyle, tasarrufu kısıtlanan taşınmazlar hakkında anılan kanun hükümleri doğrultusunda işlem tesis edilmesi veya ilgililerin dava açabilmesinin ancak bu sürenin dolmasından sonra mümkün olabileceği, bu aşamada davanın esası hakkında karar verilmesine yer olmadına karar verilmiştir.
 

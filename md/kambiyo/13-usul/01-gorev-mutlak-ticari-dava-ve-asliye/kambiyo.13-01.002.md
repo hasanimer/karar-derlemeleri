@@ -38,11 +38,15 @@ Uyuşmazlıkların çözümünde asıl olan bir davanın genel mahkemelerde gör
 
 ## İstanbul BAM 37. HD 2025/1531 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1146167500)
+
 K A R A R İstanbul 33. Asliye Hukuk Mahkemesince, "... rücu alacağa konu dayanak belgenin bono olduğu, vaki bononun teminat senedi olduğuna dair bono metninde bir ibare olmadığı gibi bononun zamanaşımına da uğramadığı, uyuşmazlığın temeli olan bononun, kıymetli evrak olarak Ticaret Kanununda tanımlı ve Yasada düzenlendiği..." gerekçesiyle görevsizlik kararı verilmiştir. İstanbul 3. Asliye Ticaret Mahkemesi ise, "... davacı ve davalının tacir sıfatını taşımadıkları, iş bu davanın da mutlak ticari dava niteliğinde olmadığı, her ne kadar alacağın kambiyo senedinden kaynaklandığı yönünde görevsizlik kararı verilmişse de davalının kambiyo senedinin tarafı olmadığı, davacı tarafından yapılan ödemenin kambiyo senedine yönelik yapılan ödeme olarak kabul edilemeceği, davacının iddiasının davalı tarafından yapılan hileli hareketler olduğu , uygulanması gereken hukuk kuralının sebepsiz zenginleşme ve haksız fiil hükümlerinin olduğu..." gerekçesiyle görevsizlik yönünde karar vermiştir.
 6100 sayılı HMK'nın 2/1. maddesinde “Dava konusunun değer ve miktarına bakılmaksızın malvarlığı haklarına ilişkin davalarla, şahıs varlığına ilişkin davalarda görevli mahkeme, aksine bir düzenleme bulunmadıkça asliye hukuk mahkemesidir.” hükmüne yer verilmiştir. 6102 sayılı Türk Ticaret Kanunu'nun 5. maddesi uyarınca ticari davalar Asliye Ticaret Mahkemelerince görülerek karara bağlanır. Aynı Kanun'un TTK' nın 4/1. maddesine göre, her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları ile tarafların tacir olup olmadıklarına bakılmaksızın bu Kanunda öngörülen hususlardan doğan hukuk davaları ticari dava sayılır. Kambiyo senedinden kaynaklanan davalarda göreve ilişkin değerlendirme yapılırken senedin düzenlenmesine esas temel hukuki ilişki ve tarafların sıfatına da bakılması gerekmektedir.
 Somut olayda, dava, karşı taraftan sadır olan hata ve hileli davranış nedeniyle, irade fesadına dayalı olarak ödeme yapıldıktan sonra kambiyo senedinin gerçek hamiline yeniden ödeme yapmak zorunda kalındığından kaynaklı doğan zararın tazmini istemine ilişkin olup; iddianın ileri sürülüş biçimi ve tacir kaydı bulunmayan davalının savunmasına göre, ortada her iki tarafın ticari işletmesini ilgilendiren bir uyuşmazlık bulunmadığı gibi irade fesadı ve haksız fiilden kaynaklı uyuşmazlığın TTK hükümlerine göre değil, genel hükümlere göre çözümlenecek olduğu nazara alındığında, mutlak veyahut nisbi nitelikte ticari dava niteliğinde olmayan davaya bakmak görevi asliye hukuk mahkemesine ait bulunmaktadır. Bu durumda davaya bakmak görevi İstanbul33. Asliye Hukuk Mahkemesine ait bulunmaktadır.
 
 ## Ankara BAM 22. HD 2025/1423 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182602500)
 
 Davalı vekili cevap dilekçesinde özetle; imzaya itiraz ve kambiyo vasfına yönelik itirazların takip hukukundan kaynaklanması nedeniyle İcra Hukuk Mahkemesinin görevli olduğunu, davanın İcra Hukuk Mahkemesinde açılması gerekirken Asliye Ticaret Mahkemesinde açılmasında hukuki yarar bulunmadığını, ödeme tarihinden itibaren 1 yıllık sürede istirdat davasının açılması gerektiğini, satıştan ödenen paranın borcun bir kısmını karşıladığını, kısmi ödeme halinde istirdat davası açılamayacağını, senette tanzim yerinin bulunduğunu, ispat yükünün davacı üzerinde olduğunu savunarak davanın reddine karar verilmesini istemiştir.
 
@@ -60,6 +64,8 @@ Somut olayda, uyuşmazlık keşide tarihi bulunmayan ve çift vade içeren kambi
 
 ## İstanbul BAM 12. HD 2025/1376 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1167325600)
+
 …
 
 : Dava; yabancı mahkeme kararının tenfizine ilişkindir. 5718 sayılı MÖHUK'un 54. maddesine göre yabancı mahkeme kararının tenfizine karar verilebilmesi için; Türkiye Cumhuriyeti ile ilamın verildiği devlet arasında karşılıklılık esasına dayanan bir anlaşma yahut o devlette Türk mahkemelerinden verilmiş ilâmların tenfizini mümkün kılan bir kanun hükmünün veya fiilî uygulamanın bulunması, ilamın Türk mahkemelerinin münhasır yetkisine girmeyen bir konuda verilmiş olması veya davalının itiraz etmesi şartıyla ilamın dava konusu veya taraflarla gerçek bir ilişkisi bulunmadığı halde kendisine yetki tanıyan bir devlet mahkemesince verilmiş olmaması, hükmün kamu düzenine açıkça aykırı bulunmaması, o yer kanunları uyarınca, kendisine karşı tenfiz istenen kişinin hükmü veren mahkemeye usulüne uygun bir şekilde çağrılmamış veya o mahkemede temsil edilmemiş yahut bu kanunlara aykırı bir şekilde gıyabında veya yokluğunda hüküm verilmiş ve bu kişinin yukarıdaki hususlardan birine dayanarak tenfiz istemine karşı Türk mahkemesine itiraz etmemiş olması koşullarının varlığı gerekmektedir.
@@ -71,17 +77,23 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunu
 
 ## Kayseri BAM 5. HD 2025/1113 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1176282600)
+
 Bir davanın Ticaret Mahkemelerinde görülebilmesi için davanın mutlak veya nispi ticari davalardan olması gerekmektedir. Mutlak ticari davalar 6102 Sayılı TTK'nın 4.maddesi uyarınca TTK'da düzenlenmiş olan bütün hususlardan doğan davalar ile TTK'nın 4.maddesinde belirtilen özel kanunlardaki davalardır. Nispi ticari davalar ise her iki tarafın tacir olduğu ve dava konusu uyuşmazlığın her iki tarafın ticari işletmesi ile ilgili olduğu davalardır.
 
 Kayseri 11. Asliye Hukuk Mahkemesince kambiyo senetlerinin 6102 Sayılı TTK'nın 670 vd. maddelerinde düzenlenmiş olduğu ve kambiyo senedinden kaynaklanan hukuk davalarının mutlak ticari dava olduğundan aynı kanunun 5/1 maddesi gereğince uyuşmazlığın çözümünde Asliye Ticaret Mahkemesinin görevli olduğundan davanın usulden reddine karar verilerek dosya Kayseri 2. Asliye Ticaret Mahkemesine gönderilmiş ise de, mahkemenin de kabulünde olduğu üzere, davaya konu alacağa dayanak bonoların kesinleşen mahkeme kararıyla iptaline karar verildiği görülmekle senetlerin kambiyo vasfını yitirdiği görülmekle uyuşmazlığın mutlak ticari dava olmadığı, yine tarafların tacir olmadığı ve dava konusu uyuşmazlığın da tarafların ticari işletmesi ile ilgili olmadığı görülmekle nispi ticari dava da olmadığı anlaşıldığından uyuşmazlığın çözümünde Ticaret Mahkemesinin görevli olmadığı görülmekle, Kayseri 11. Asliye Hukuk Mahkemesinin yargı yeri olarak belirlenmesine ve dosyanın yargı yeri olarak belirlenen mahkemeye gönderilmesine karar verilmesi gerektiği kanaatine varılmıştır.
 
 ## İstanbul BAM 37. HD 2025/761 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127720900)
+
 KARAR Dava,İtirazın İptali (Kambiyo Senetlerinden Kaynaklanan) talebine ilişkindir. İstanbul 32.Asliye Hukuk Mahkemesince,"...;dava dilekçesi ve tüm dosya kapsamı bir bütün olarak değerlendirildiğinde; Somut uyuşmazlığın davalının davacıya olan borcundan dolayı bono düzenlediği ancak borcunu ödemediğini bunun üzerine davacı tarafça İstanbul ... İcra Müdürlüğü'nün ... E. Sayılı takip dosyası ile icra takibi başlattığını, alacağa ilişkin başlatılan icra takibinin durdurulması nedeniyle yapılan itirazın iptali ile takibin devamının talep edildiği, Bono'ya ilişkin hükümlerin 6102 sayılı TTK kapsamında olmasına göre davanın mutlak ticari dava olduğu, bu nedenle uyuşmazlığa ilişkin yargılamanın görevli Ticaret Mahkemesi tarafından yapılması gerektiği..." gerekçesiyle görevsizlik kararı verilmiştir.
 İstanbul 11.Asliye Ticaret Mahkemesince,"... davacının tacir olduğunda şüphe yok ise de davalının gerçek kişi olduğu, ticaret odası kaydının bulunmadığı, vergi dairesi cevabına göre işletme hesabı esasına göre defter tuttuğu, hatta kendisi hakkında resen terk işleminin yapıldığının bildirildiği, bu nedenle uyuşmazlığın genel görevli mahkemeler olan Asliye Hukuk Mahkemelerinde çözümlenmesi gerektiği anlaşılmakla, davanın görev dava şartı yokluğu nedeniyle usulden reddine dair aşağıdaki şekilde karar verilmiştir..." gerekçesiyle görevsizlik kararı verilmiştir. 6102 sayılı Türk Ticaret Kanununun 4/1. maddesinde her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları ve çekişmesiz yargı işlerinin ticari dava ve ticari dava ve ticari nitelikte çekişmesiz yargı işi sayılacağı hüküm altına alınmış, maddenin (a) bendinde bu kanunda öngörülen hususlardan doğan hukuk davaları ile çekişmesiz yargı işlerinin ticari dava ve çekişmesiz yargı işi sayılacağı belirtilmiştir.
 Buna göre, bir uyuşmazlığın ticari dava nitelikte olabilmesi için, her iki tarafın da ticari işletmesini ilgilendirmesi yahut aynı maddenin alt bentlerinde düzenlenen istisnalardan birine dahil olması gerekmektedir. Somut olayda, davacı takibe konu alacağa temel olan senetten kaynaklı alacağın tahsilini talep etmekle, senedin keşide edildiği tarih itibariyle zamanaşımı süresinin dolmuş olmasına, delil başlangıcı niteliğinde olan senedin kambiyo senedi vasfını kaybetmiş bulunmasına, davalının tacir olduğuna yönünde bir iddia ve delil bulunmamasına göre uyuşmazlığın genel hükümler çerçevesinde İstanbul 32. Asliye Hukuk Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
 
 ## Samsun BAM 2. HD 2025/716 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174813300)
 
 Davalı vekilinini cevap dilekçesinde;
 Davacı tarafça ileri sürülen munzam zararın nedenleri ile zararın miktarına ilişkin vakıa ve dayanaklar dava dilekçesinde gerekçelendirilememiş, muhtemel kar yada farz edilen olası gelir beklentisi üzerinden müvekkili aleyhine iş bu dava açıldığı anlaşıldığını, dolayısı ile salt yüksek enflasyon yada Türk Lirasının aşırı değer kaybetmesi yönündeki açıklamaların soyut nitelikte olup munzam zarara ilişkin hem maddi hemde yasal koşulları taşımayan aleyhteki haksız davanın reddine karar verilmesi gerektiğini, davacı tarafın munzam zarara ilişkin dava konusu talebini 04.05.2023 tarihli dilekçesinde fazlaya ilişkin haklarını saklı tutarak şimdilik 1.000,00 TL olarak gösterdiğini, 22.05.2023 tarihli beyan dilekçesi ile de dava konusu talebini ıslah ederek dava değerini 231.000,00 TL ye yükselterek ihtiyati haciz talebinde bulunduğunu, davacı tarafın ihtiyati haciz talebi 22.05.2023 tarihli ara kararı ile haklı olarak reddedildiğini, kararın gerekçesinde de belirtildiği üzere dava konusu talebin munzam zararın tazminine ilişkin olduğu gözetildiğinde davacı tarafça ileri sürülen ihtiyati haciz talebine ilişkin yasal unsurların İİK 257.maddesinde belirtilen yasal şartları taşımadığının
@@ -105,6 +117,8 @@ Samsun Asliye Ticaret Mahkemesince; " Somut olaya konu dava, kambiyo hukukuna il
 
 ## İstanbul BAM 9. HD 2025/594 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1136642300)
+
 Bu yönüyle, karar yukarıda açıklanan Anayasa, usul ve yasa kurallarına aykırılık teşkil etmektedir...Dava, rücuan tazminat istemiyle açılmış olup, rücu ve halefiyet Yargıtay İçtihadı Birleştirme Kurulu'nun 22/03/1944 Tarih E. 37, K. 9, R.G. 03/07/1944 sayılı kararında "Sigortacının sorumlu kişi aleyhine açacağı dava, sigorta poliçesinden doğan bir dava olmayıp; aynen sigortalı kimsenin sorumlu kişiye karşı açmış olduğu bir dava gibidir. Sigortalının muhtelif mahkemelerde dava açma hakkı varsa, aynı hak sigortacının halefiyet hakkına dayanan rücu davası için de söz konusudur." şeklinde vurgulanmaktadır. 6102 sayılı TTK'nun "Halefiyet" başlığı altındaki 1472. maddesinde ise "Sigortacı, sigorta tazminatını ödediğinde, hukuken sigortalının yerine geçer. Sigortalının, gerçekleşen zarardan dolayı sorumlulara karşı dava hakkı varsa bu hak, tazmin ettiği bedel kadar, sigortacıya intikal eder." hükmüne yer verilmiştir. Buna göre; davacı sigorta şirketinin sigortalısı hangi görevli ve yetkili mahkemede dava açacak idi ise, sigorta şirketinin de halefiyet gereğince, aynen sigortalı gibi o mahkemede dava açabileceğine işaret edilmiştir.
 Sigortalı gerçek kişi tarafından davalı ZMMS sigortacısı aleyhine eldeki davanın açılması halinde görevli mahkeme asliye ticaret mahkemesi olduğundan, sigortalının halefi sıfatıyla davayı açan davacı sigorta şirketi yönünden de asliye ticaret mahkemesi görevlidir. ..818 sayılı Borçlar Kanunu'nun 83/son maddesi (6098 sayılı TBK m. 99) hükmüne göre, yabancı para borcunun vadesinde ödenmemesi halinde alacaklı, bu borcun vade veya fiili ödeme günündeki rayice göre Türk parası olarak ödenmesini isteyebilir. Yabancı para cinsinden yapılan harcamalar, yabancı para alacağı olarak dava edilebilir ve ödeme günündeki kura göre işlem görür.
 
@@ -113,6 +127,8 @@ Sigortalı gerçek kişi tarafından davalı ZMMS sigortacısı aleyhine eldeki 
 HÜKÜM:Gerekçesi yukarıda açıklandığı üzere:A- Davacı vekili, davalı Sosyal Güvenlik Kurumu Başkanlığı vekili ile davalı ... Sigorta Şirketi vekilinin istinaf başvurusunun KISMEN KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nın 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere KALDIRILMASINA …
 
 ## İstanbul BAM 44. HD 2025/568 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1134881700)
 
 İLK DERECE MAHKEMESİ KARARI: İstanbul 5.Asliye Ticaret Mahkemesi'nin 17/01/2025 tarih ve 2024/429 E. ve 2025/47 K.sayılı ara kararı ile; "...2004 sayılı kanunun 89.
 
@@ -150,6 +166,8 @@ Konya 3. Asliye Hukuk Mahkemesince yapılan yargılama sonunda; davanın İİK�
 Konya 3. Asliye Ticaret Mahkemesince yapılan yargılama sonunda; takip hukukuna mahsus düzenlemeler gereği haciz ihbarnamelerine itiraz edilmemesi nedeniyle borçlu olmadığı bir borçtan dolayı yasal olarak borçlu sayılan üçüncü şahıslar için borçtan kurtulmak için getirtilmiş bir imkan olduğu, davanın kendine has özellikler taşıdığı, taraflar arasındaki uyuşmazlığın TTK. 4. maddesinde tahdidi olarak sayılan dava türlerinden olmadığı, her iki tarafın ticari işletmesini ilgilendirmediği, davanın genel hükümler çerçevesinde 3. Asliye Hukuk Mahkemesinde görülüp sonuçlandırılması gerektiği, TTK. 4.5. maddeleri gereğince mahkemelerinin görevli olmadığı gerekçesiyle karşı görevsizlik kararı verilmiştir.
 
 ## İzmir BAM 23. HD 2024/2589 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108882300)
 
 Davanın açıldığı, İzmir 9. Asliye Hukuk Mahkemesince; haciz ihbarnamesinin gönderildiği takipte, davalı alacaklı tarafından dava dışı borçluya karşı kambiyo senedine istinaden takip yapıldığı, ticari iş niteliğindeki takip dosyasından gönderilen haciz ihbarnamesine karşı açılan menfi tespit davasının da mutlak ticari dava olduğu, görevli mahkemenin asliye ticaret mahkemesi olduğu gerekçesiyle görevsizlik kararı verilmiştir.
 

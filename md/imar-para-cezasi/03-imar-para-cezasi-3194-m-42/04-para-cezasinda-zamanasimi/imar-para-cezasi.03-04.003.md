@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 13. D. 2016/284 E., 2022/2277 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/809649100)
+
 …
 
 ....
@@ -36,6 +38,8 @@ nedeniyle hukuka uygunluk bulunmadığı sonucuna varılmıştır.
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptali yolundaki ....... İdare Mahkemesi'nin ...tarih ve E:..., K:...sayılı temyize konu kararının yukarıda belirtilen GEREKÇEYLE ONANMASINA …
 
 ## Danıştay 13. D. 2017/1457 E., 2022/2272 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/809674100)
 
 Davacının yönetim kurulu üyesi olduğu ...Gıda Endüstri İhracat ve İthalat A.Ş.'nin, 31/12/2007, 31/12/2008, 31/12/2009 ve 31/12/2010 tarihli finansal tablolarının mülga Sermaye Piyasasında Muhasebe Standartları Hakkında Tebliğ’in (Seri:XI, No:25) 22. ve 502. maddeleri ile mülga Sermeye Piyasasında Finansal Raporlamaya İlişkin Esaslar Tebliğ’in (Seri:XI, No:29) 5. maddesine aykırı olduğundan bahisle, anılan finansal tabloları onaylayan veya ilgili finansal tablolarına ilişkin beyan yazılarını imzalayan yönetim kurulu üyeleri hakkında mülga 2499 sayılı Sermaye Piyasası Kanunu’nun 47/A maddesiyle 6362 sayılı Sermaye Piyasası Kanunu’nun 103. ve 105. maddesi uyarınca 18.492,00-TL idarî para cezası verilmesine ilişkin ...tarih ve ...sayılı Sermaye Piyasası Kurulu (Kurul) kararının iptali istenilmiştir …
 
@@ -65,6 +69,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin İdare Mahkemesi kara
 
 ## Danıştay 7. D. 2019/3049 E., 2022/1025 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/789287600)
+
 Davacı adına 2004 ve 2005 yıllarında tescilli muhtelif tarih ve sayılı 5 adet beyanname ile ... tarih ve ....sayılı Dahilde İşleme İzin Belgesi kapsamında geçici ithali yapılan eşyanın süresinde yurt dışı edilmediğinden bahisle 4458 sayılı Gümrük Kanunu'nun 238. maddesi uyarınca eşyanın gümrüklenmiş değeri üzerinden karara bağlanan para cezalarına vaki itirazın zımnen reddine dair işlemin iptali istemiyle dava açılmıştır.
 
 …
@@ -86,6 +92,8 @@ Kararın, .... tarih ve ... sayılı beyanname yönünden işlemin iptaline dair
 
 ## Danıştay İdare Dava Daireleri Kurulu 2020/76 E., 2022/800 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/799762200)
+
 Davacı tarafından, kamu görevlileri hakkında hem disiplin soruşturması ve hem de ceza soruşturması veya kovuşturması yapılmakta ise; ceza soruşturması veya kovuşturması sonucunun beklenmesine ve sonucuna göre karar verilmesi gerektiğine dair Danıştay'ın pek çok kararı bulunduğu, en azından, davacı hakkında da ceza yargılaması sonucunun beklenmesi gerekirken, henüz Yargıtay temyiz incelemesi sonuçlanmadan davacının suçlu muamelesine tabi tutularak dış kaynaktan muvazaaf astsubay adaylığına son verilmesinin Danıştay'ın bu yöndeki kararlarına aykırı olduğu, nitekim, Yargıtay bozma ilamından sonra yapılan yargılama sonunda davacının beraatine karar verildiği, dava konusu bireysel işlemin hiçbir dayanağının kalmadığı ileri sürülmektedir.
 
 …
@@ -101,6 +109,8 @@ Dış Kaynaktan Muvazzaf Astsubay Temin Yönetmeliği'nin yukarıda aktarılan h
 Öte yandan, Anayasa'nın 153.maddesinde yer alan ve iptal kararlarının geriye yürümezliğine ilişkin bulunan kural, iptal edilen hükümlere göre kazanılmış olan hakların ortadan kaldırılmasına veya toplum huzurunun bozulmasına yol açacak sonuçları önlemek amacıyla kabul edilmiş olup …
 
 ## Danıştay 10. D. 2020/6261 E., 2021/3878 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/688953300)
 
 Davacı şirket tarafından, 6502 sayılı Kanun'un 77. ve 78. maddeleri uyarınca 47.737.024,95 TL idari para cezası verilmesine ilişkin ... tarih ve ... sayılı İstanbul Valiliği Ticaret İl Müdürlüğü işleminin iptali istenilmiştir.
 
@@ -122,6 +132,8 @@ Davanın reddine ilişkin … İdare Mahkemesi kararına yönelik olarak yapıla
 
 ## Danıştay 13. D. 2018/2739 E., 2021/2845 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/695404000)
+
 …
 
 ... İdare Mahkemesi'nce verilen ... tarih ve E: ..., K: ... sayılı kararda; davacıya ait otogaz istasyonunda yapılan denetimde, LPG tüpü dolumuna yarayan aparatın bulunduğu ve söz konusu aparata el konulduğu, aparatın doluma elverişli olup olmadığı hususunda yapılan bilirkişi incelemesi neticesinde düzenlenen 29/07/2010 tarihli bilirkişi raporunda anılan aparatın LPG tüpü dolumunda kullanılabilecek bir aparat olduğunun ve sağlam vaziyette bulunduğunun tespit edildiği …
@@ -133,6 +145,8 @@ Bu durumda, usulüne uygun olarak yapılan tespitler ve soruşturma raporu da di
 Davanın reddine ilişkin İdare Mahkemesi kararına yönelik istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesi'nin ... tarih ve E: ..., K: ... sayılı kararında, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde sayılan bozma nedenlerinden hiçbirisi bulunmadığından anılan Bölge İdare Mahkemesi kararının yukarıda belirtilen GEREKÇEYLE ONANMASINA …
 
 ## Danıştay 10. D. 2019/4685 E., 2021/2693 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/687262400)
 
 …
 
@@ -155,6 +169,8 @@ Dava konusu işlemlerinin iptaline ilişkin temyize konu ... İdare Mahkemesinin
 …
 
 ## Danıştay 10. D. 2020/4535 E., 2020/6846 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/669581100)
 
 Davacı şirket tarafından, sözleşme ve işlemlerinde yapılan inceleme sonucunda 6502 sayılı Tüketicinin Korunması Hakkında Kanunun 21., 48. ve 52. maddelerine aykırılık tespit edildiğinden bahisle, aynı Kanun'un 77. ve 78. maddeleri uyarınca 138.172.926,00 TL idari para cezası verilmesine ilişkin … tarih ve … sayılı İstanbul Valiliği İl Ticaret Müdürlüğü işleminin iptali istenilmiştir.
 
@@ -186,10 +202,14 @@ Yukarıda özetlenen gerekçeyle dava konusu işlemin iptaline ilişkin ... İda
 
 ## Danıştay 13. D. 2017/1782 E., 2019/4275 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577726500)
+
 Uygulanan idarî para cezasının zamanaşımına uğradığı, bayisi olunan dağıtıcı haricinde akaryakıt ikmali yapılmadığı, kendilerinin de dâhil olduğu konsorsiyumun (üç firmanın oluşturduğu ortak girişim) ... Köy Hizmetleri İl Müdürlüğü'nün açtığı akaryakıt temin ihalesini kazandığı, bu ihale sonucunda ilgili firmalarla birlikte Köy Hizmetleri İl Müdürlüğü'ne akaryakıt verilmeye başlanıldığı, 26/07/2007 tarihinde Köy Hizmetleri İl Müdürlüğü'nden bir yetkilinin aradığı ve firmaları tarafından ikmal edilen akaryakıtın bir kısmının iade edilip edilemeyeceğini sorduğu, verilen olumlu cevabın ardından kendilerine ait akaryakıt yerine ... adlı şahsa ait akaryakıt tankerinin gönderildiğinin işçileri tarafından kendilerine bildirilmesi üzerine, akaryakıtın depoya alınmaması yönünde talimat verdikleri, talimatları gereği tankerden açılan hortumlar toplanırken Emniyet Müdürlüğü ekiplerinin olaya el koyduğu, kesinlikle başka bir firmaya ait tankerdeki akaryakıtın ikmalinin yapılmadığı, verilen ifadelerin de bu doğrultuda olduğu, akaryakıt ikmali yapılmadığı hususunun Köy Hizmetleri İl Müdürlüğü kayıtları, tartı, fiş belge ve dökümleri ile de ispatlanabileceği ...
 Cumhuriyet Başsavcılığı tarafından konuya ilişkin yapılan soruşturma neticesinde de edimin ifasına fesat karıştırma suçundan dolayı kovuşturma yapılmasına yer olmadığına karar verildiği ileri sürülmektedir.
 
 ## Danıştay 13. D. 2014/281 E., 2019/3418 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577764600)
 
 Lisans almaksızın akaryakıt bayiliği faaliyetinde bulunduğundan bahisle 5015 sayılı Petrol Piyasası Kanunu'nun 19. maddesinin ikinci fıkrasının (b) bendinin (1) numaralı alt bendi ile aynı maddenin dördüncü fıkrası uyarınca davacıya 50.000,00-TL idarî para cezası verilmesine ilişkin 24/05/2012 tarih ve 3847-48 sayılı Enerji Piyasası Düzenleme Kurulu (Kurul) kararının iptali istenilmiştir.
 

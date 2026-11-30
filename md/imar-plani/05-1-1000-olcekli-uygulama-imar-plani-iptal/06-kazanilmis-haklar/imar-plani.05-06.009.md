@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2017/7570 E., 2021/1125 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/650484100)
+
 Davacıya ait parselin 134 metrekare, imarının %35 ve inşaat alanının TAKS 47 metrekare olduğu, çekme mesafelerine uyarak fakat çekme mesafelerini çıktıktan sonra ev yapacak alan kalmadığı için asansör yeri bırakmadan kat planlarının çizdirildiği, Adapazarı Belediye Başkanlığının Planlı Alanlar İmar Yönetmeliğinin 34.maddesinde asansör yeri bırakmak zorunlu olduğunu beyan ettiği ve bu kuralı bireyselleştirip kendisine uygulayarak asansör yeri bırakılmadan yapılan planları reddedeceğini belirterek iptali istenilen kurala dayanak olarak 17.11.2017 tarihinde yapı ruhsat müracaatını kabul etmediği, asansör yeri bırakma mecburiyetinin haksız, hukuksuz, faydasız bir mecburiyet olduğu, engellilerin erişimi ile ilgili yasalar çerçevesinde asgari arsa miktarları veya TAKS miktarları istisna yapılmadan asansör yeri bırakma mecburiyeti konulmuş ise de bunun dar arsalarda işlevsiz olduğu, asansör yerinin, arsayı ev yapılamaz hale getirdiği, bu sebepten asansör maddesinin iptal edilmesi ve 80-180 metre kare arsalarla TAKS 30-70 metre kare istisnasının getirilmesi gerektiği, engellilerin erişimi için ticarethanelere asansör mecburiyeti getirilebileceği, meskenlerin ise çok özel yerler olduğu,
 meskenler için "ya engelli erişimli ev yaparsın veya hiç yapamazsın" anlayışının yanlış olduğu, bu yönetmeliklerden seneler önce parselasyon yapıldığı, o zamanki yönetmeliklere ve Türk aile yapısının asgari ihtiyaçlarına göre 2+1 bina yapılabilecek büyüklükte arsaya dönüştürüldüğü, bunların müktesep hak olduğu, Türkiye'nin çoğunlukla en fakir zümrelerinin elinde bulunan 80-180 metrekarelik arsaların asansör mecburiyeti kuralı ile fakirlerin elinden alınması anlamı taşımasının sosyal devlet ilkesi ile bağdaşmadığı, davalı idarenin, kişisel tasarruflara karışmaması gerektiği, balkonsuz ev yapılabildiğine göre asansörsüz ev de yapılabilmesi gerektiği, davalının hiç kullanılmayacak bir asansör boşluğunu dayatmaması gerektiği, halk arasında "şimdi asansör boşluğu bırak iskandan sonra odaya çevirirsin" şeklinde yaygın olan dalaverelere gerek olmadığı, davalının insanları böyle dalavere yapmaya mahkum etmemesi gerektiği, engellilerin veya bir kısım insanların farazi ihtiyacı veya konforu için şahıs mülkiyeti olan dar arsaların asansör mecburiyeti ile yok edilmesinin doğru olmadığı belirtilerek dava konusu işlemin iptali gerektiği ileri sürülmüştür.
 
@@ -32,6 +34,8 @@ uyulması zorunlu hukuksal işlemleri olarak adlandırılan düzenleyici işleml
 
 ## Danıştay İdare Dava Daireleri Kurulu 2020/3145 E., 2021/798 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/695217900)
+
 Yine dava konusu planın 7.16. ve 7.17. sayılı maddelerinde ise, bu planın onay tarihinden önce mevzuata uygun onaylanmış imar planları ile mevzii imar planlarının geçerli olduğunun kabul edildiği, bu planlarda yapılacak değişikliklerin koşula bağlandığı, usulüne uygun olarak yapılmış yapıların kullanımlarının devamına da olanak sağlandığı ve davacının müktesep haklarının dava konusu planlarda kaybını öngören bir düzenlemenin de yer almadığı, …
 
 …
@@ -39,6 +43,8 @@ Yine dava konusu planın 7.16. ve 7.17. sayılı maddelerinde ise, bu planın on
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Danıştay Altıncı Dairesinin 20/02/2020 tarih ve E:2015/6632, K:2020/2216 sayılı kararının ONANMASINA …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2020/2139 E., 2021/310 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685973000)
 
 Davalı idare tarafından, Danıştay Altıncı Dairesince verilen kararın usul ve hukuka uygun bulunduğu ve temyiz dilekçesinde öne sürülen nedenlerin, kararın bozulmasını gerektirecek nitelikte olmadığı belirtilerek temyiz isteminin reddi gerektiği savunulmaktadır.
 
@@ -51,6 +57,8 @@ Yukarıda yer verilen tanımlardan da anlaşılacağı üzere kazanılmış hak 
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Danıştay Altıncı Dairesinin temyize konu 13/11/2019 tarih ve E:2019/2486, K:2019/10938 sayılı kararının ONANMASINA …
 
 ## Danıştay 6. D. 2015/5974 E., 2020/13035 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/673461700)
 
 Davaya konu planın aşağıda her bir başlıkta ayrıntılı olarak yer verilen iddialar doğrultusunda şehircilik ilkelerine, planlama esaslarına ve kamu yararına aykırı olduğu ileri sürülmektedir.
 
@@ -68,6 +76,8 @@ Dava konusu 1/100000 ölçekli Çevre Düzeni Planının Antalya merkez yerleşm
 
 ## Danıştay 6. D. 2019/20195 E., 2020/12492 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/637526200)
+
 Hatay Büyükşehir Belediye Başkanlığı'nın İddiaları: Davalı yanında müdahil olan şirketin mülkiyetinde olan dava konusu taşınmaz ile ilgili olarak alınan yapı ruhsatı ve yapı kullanma izin belgesinin hukuken geçerli bir imar planına göre alınmış olduğu, dolayısıyla müdahil olan şirketin kazanılmış haklarını ihlal edecek bir karar verilemeyeceği iddialarıyla temyize konu kararın bozulması gerektiği ileri sürülmektedir.
 
 …
@@ -75,6 +85,8 @@ Hatay Büyükşehir Belediye Başkanlığı'nın İddiaları: Davalı yanında m
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize konu ... İdare Mahkemesinin … tarih ve E:…
 
 ## Danıştay 6. D. 2016/8356 E., 2020/10829 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/632896200)
 
 İdare mahkemesince; … tarih ve … ile … sayılı yapı ruhsatlarını yeni yapı ruhsatları olduğu ve otopark bedelinin, yeni ruhsatın düzenlendiği tarihte yürürlükte bulunan mevzuat hükümleri uyarınca hesaplanması gerektiği, ancak geçersiz hale gelen yapı ruhsatları nedeniyle tahsil edilmiş olan otopark bedelinin mahsup edilmesi veya önceden tahsil edilmiş olan otopark bedelinin iade edilmesi suretiyle, yeniden belirlenen otopark ücretinin tahsili gerekirken, bu usule uyulmayarak mükerrer ödeme yapılmasına neden olunduğu anlaşıldığından davanın kabulü ile tahsili yapılan ve … tarih ve … ile … sayılı yapı ruhsatları nedeniyle ödenmiş olan 50.357,70 TL otopark ücretinin adli yargıda davanın açıldığı 27.08.2014 tarihinden itibaren yürütülecek yasal faiziyle birlikte davalı idarece davacıya ödenmesi gerektiğine karar verilmiştir.
 
@@ -93,6 +105,8 @@ Davanın yukarıda özetlenen gerekçeyle kabulüne ilişkin temyize konu ... İ
 
 ## Danıştay 6. D. 2016/13335 E., 2020/10336 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/628506000)
+
 Temyize konu kararda; belediyelerin ilgililerin isteğine bağlı olarak ifa edecekleri her türlü hizmet için belediye meclislerince düzenlenecek tarifelere göre ücret almaya yetkili oldukları, bu kapsamda davalı idarece 14.04.2015 tarih ve 2015/190 sayılı belediye meclis kararı ile İmar ve Şehircilik Dairesi Başkanlığınca hazırlanan 2015 yılı Gelir Tarifesi'nin onaylandığı, söz konusu tarifede imar plan teklifi ve değişikliklerinde akaryakıt istasyonlarında alınacak dosya başı ücretlerin ilçeler bazında ücretlendirildiği, Göksun ilçesi için bu ücretin 20.000 TL - 50.000 TL aralığında belirlendiği görülmekle, dava dosyasındaki bilgi ve belgelerden, plan sınırları dışında kalan taşınmazı için imar plan tadilat teklifinde bulunan davacı tarafından plan tadilat ücreti adı altında herhangi bir ödemenin davalı idareye yapılmadığı anlaşıldığından, davalı idarece tesis edilen dava konusu belediye meclis kararlarında hukuka ve mevzuata aykırılık bulunmadığı sonucuna varılmıştır.
 
 …
@@ -108,6 +122,8 @@ MADDİ OLAY : … ili, … ilçesi, … mah. … sayılı parselin sahibi olan d
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin temyize konu … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2019/21505 E., 2020/9124 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/781925100)
 
 Mülkiyeti hazineye ait olan İstanbul ili, Kadıköy ilçesi, … Mahallesi, … ada, eski … parsel (yeni … parsel) sayılı taşınmazda, kat karşılığı inşaat sözleşmesine istinaden davacı şirket tarafından başlanılan inşaatın, davalı ilçe belediyesinin kasıtlı ve hukuka aykırı eylem ve işlemleri nedeniyle zamanında bitirilemediğinden bahisle inşaatın geciktirildiği dönemde katlanılmak zorunda kalınan malzeme, işçilik vb. inşaat maliyetlerindeki artıştan doğan zararın karşılığı olarak 44.159.478,66 TL ve kullanılmak zorunda kalınan banka kredileri için ödenen kredi faizlerinden doğan finansman maliyetinin karşılığı olarak 122.439.412,72 TL olmak üzere toplam 166.598.891,38 TL maddi ve 1.000.000,00 TL manevi tazminatın adli yargıda dava açılış tarihi olan 13.03.2015 tarihinden itibaren işletilecek yasal faizi ile birlikte tazminine karar verilmesi istenilmiştir.
 
@@ -128,6 +144,8 @@ Yukarıda özetlenen gerekçeyle maddi tazminat isteminin … TL'lik kısmının
 
 ## Danıştay 6. D. 2013/9073 E., 2020/2277 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/677083500)
+
 Dava konusu işlemin aşağıda ayrıntısı yazılı nedenlerle şehircilik ilkelerine, planlama esaslarına ve kamu yararına aykırılık bulunmadığı ileri sürülerek iptaline karar verilmesi gerektiği ileri sürülmektedir.
 
 …
@@ -145,6 +163,8 @@ Diğer açılardan DAVANIN REDDİNE …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2019/1945 E., 2020/1971 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/789496400)
+
 Uyuşmazlık konusu Yönetmelik hükmünde ise, 3194 sayılı Kanun'un 29. maddesinin lafzına ve ruhuna aykırı olarak, yasal geçerlilik süresi tükenmekle hükümsüz hale gelen eski ruhsatın mevcudiyetine değer atfedilerek, korunmaya değer bir müktesep hak bahşedildiği, üst hukuk normuna açıkça aykırı olduğu anlaşılan düzenlemede imar mevzuatına uyarlık bulunmadığı, …
 
 …
@@ -152,6 +172,8 @@ Uyuşmazlık konusu Yönetmelik hükmünde ise, 3194 sayılı Kanun'un 29. madde
 Anılan kararın, dava konusu Yönetmeliğin diğer kısımları yönünden ONANMASINA …
 
 ## Danıştay 6. D. 2013/6220 E., 2018/10656 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1150938800)
 
 Dava konusu edilen yönetmelik hükümlerinin 08.09.2013 tarihli Resmi Gazetede yayımlanan yönetmelikle değiştirilenleri açısından dava hakkında karar verilmesine yer olmadığına karar verilmesi gerektiği, diğer kısımları açısından ise davanın reddi gerektiği savunulmuştur.
 
@@ -166,11 +188,15 @@ Kanunun "Yapı kullanma izni" başlıklı 30.maddesinde ise yapı sahibini kıs�
 
 ## Danıştay 13. D. 2017/2741 E., 2018/4036 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/585939200)
+
 …
 
 … Belediyesi tarafından, taşınmazın hukukî durumunun eksik araştırma ve inceleme dayalı olarak tek yönlü incelendiği, 3194 sayılı İmar Kanunu'nda yer alan kazanılmış hak açısından taşınmaz üzerine yapılan binanın araştırılmadığı, dava konusu taşınmazda yapı izni, yapı ruhsatı alındığının görmezden gelindiği, ihale konusu taşınmaz için 05/12/2014 tarih ve … sayılı yapı ruhsatı, 05/05/2017 tarih ve … sayılı yapı kullanma izin belgesi alındığı, taşınmaz satış ihalesinin yapı bittikten sonra iptal edilmesinin idari güven ilkesine aykırılık oluşturduğu, 3194 sayılı Kanun’un 29. maddesinde müktesep hakların korunacağından bahsettiği, başlamış inşaatlarda müktesep hakların saklı olduğu, Danıştay Altıncı Dairesi kararlarında yapı için yargı kararlarından önce yapı kullanma izni alınması durumunda izin alınan yapı kısımları için inşaatın bittiği ve kazanılmış hakkın doğduğunun kabulünün gerektiğinin belirtildiği, imar planı iptal edildiğinden bahisle ruhsata aykırı bir durum olmaması durumunda inşaatın durdurulmayacağı, Özelleştirme İdaresi Başkanlığı'nın yaptığı işlemlerin geçerli olduğu ileri sürülmektedir.
 
 ## Danıştay 14. D. 2011/14794 E., 2013/1444 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/45627700)
 
 …
 
@@ -186,6 +212,8 @@ Açıklanan nedenlerle, … İdare Mahkemesi'nin … günlü, E:…, K:… sayı
 
 ## Danıştay 14. D. 2011/15099 E., 2013/986 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/45633600)
+
 …
 
 … İdare Mahkemesi'nin … günlü, E:…, K:… sayılı kararının, usul ve yasaya uygun olmadığı ileri sürülerek bozulması istenilmektedir.
@@ -199,6 +227,8 @@ Açıklanan nedenlerle, … İdare Mahkemesi'nin … günlü, E:…, K:… sayı
 Açıklanan nedenlerle, … İdare Mahkemesi'nin … günlü, E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2010/9076 E., 2011/469 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18449700)
 
 …
 
@@ -218,6 +248,8 @@ Açıklanan nedenlerle, ... İdare Mahkemesince verilen ... günlü, E:..., K:..
 
 ## Danıştay 6. D. 2003/6692 E., 2005/3650 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17328200)
+
 …
 
 ....İdare Mahkemesinin ... günlü, E:..., K:... sayılı kararının usul ve yasaya aykırı olduğu ileri sürülerek bozulması istenilmektedir.
@@ -232,6 +264,8 @@ Açıklanan nedenlerle, ....İdare Mahkemesinin ... günlü, E:..., K:... sayıl
 
 ## Danıştay 6. D. 2004/1556 E., 2005/1541 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17956100)
+
 …
 
 ... İdare Mahkemesince verilen ... günlü, E:...K:... sayılı kararının usul ve yasaya aykırı olduğu ileri sürülerek bozulması istenilmektedir.
@@ -245,6 +279,8 @@ Danıştay Tetkik Hakimi ...'nun Düşüncesi : Dava konusu işlemin tesis edilm
 Açıklanan nedenlerle ... İdare Mahkemesince verilen ... günlü, E:...K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2004/7361 E., 2005/1115 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17327900)
 
 Danıştay Altıncı Dairesince verilen 24.3.2004 günlü, K:2004/1793 sayılı kararın; 2577 sayılı İdari Yargılama Usulü Kanununun 54.maddesi uyarınca düzeltilmesi istemidir.
 
@@ -264,6 +300,8 @@ Açıklanan nedenlerle … İdare Mahkemesinin 19.6.2002 günlü, E:…, K:… s
 
 ## Danıştay 6. D. 2002/6073 E., 2004/3442 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18233600)
+
 …
 
 .... İdare Mahkemesinin ... günlü, E:..., K:... sayılı kararının usul ve yasaya aykırı olduğu ileri sürülerek bozulması istenilmektedir.
@@ -282,9 +320,13 @@ Açıklanan nedenlerle .... İdare Mahkemesinin ... günlü, E:..., K:... sayıl
 
 ## Danıştay 6. D. 1998/6752 E., 2000/4201 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17890900)
+
 Davanın Özeti : …, …, … Köyü, …, … ada, … parsel sayılı 1/25.000 ölçekli …, …, … Çevre Düzeni Planında, Kamping ve Rekreasyon Alanında kalan taşınmazın Turizm ve II.Konut Alanına dönüştürülmesi isteminin reddi yolundaki 22.4.1998 günlü Bayındırlık ve İskan Bakanlığı işlemi ile bu işlemin bildirimine yönelik 12.5.1999 günlü Bayındırlık ve İskan Müdürlüğü işleminin, 30.10.1996 gününde 1/1000 ölçekli planın belediyece onayı üzerine yeşil alan ve yola terkler yapılarak müstakil tapu alındığı taşınmazın bulunduğu alanın, 21.7.1997 gününde … Belediyesi mücavir alanından çıkarılması üzerine Bayındırlık ve İskan Müdürlüğüne yapılan ruhsat başvurusunun üst ölçekli plan değişikliği yapılması gerektiğinden bahisle reddedildiği, oysa müktesep haklarının oluştuğu, idarelerin farklı uygulamalarından dolayı mağdur oldukları iddiasıyla iptali istenilmektedir.
 
 ## Danıştay 6. D. 1996/469 E., 1996/5824 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17851400)
 
 …
 

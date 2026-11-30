@@ -66,6 +66,8 @@ Bu itibarla, uyuşmazlık konusu olayda, mülkiyeti Hazineye ait olup Milli Savu
 
 ## Danıştay 6. D. 2025/3542 E., 2025/5338 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203058000)
+
 Davacı tarafından; davalı idare ile aralarında 11.04.2013 tarihinde uyuşmazlığa konu taşınmazın satın alınmasına ilişkin varlık satış sözleşmesinin imzalandığı, ne tanıtım dokümanında ne ihale şartnamesinde uyuşmazlığa konu taşınmazı kapsayan alanda yapılan 1/25.000 ölçekli çevre düzeni planı, 1/5000 ölçekli nazım imar planı ve 1/1000 ölçekli uygulama imar planının iptali istemiyle 2012 yılında açılmış bir davanın bulunduğuna dair bilgi yer almadığı, taşınmaz değerinin idarece 0,30 emsal değere göre tespit ve beyan edildiği ve bu değer üzerinden taşınmazın satın alındığı, imar planının yargı kararıyla iptaline karar verilmesi üzerine yeniden yapılan 1/25.000 ölçekli çevre düzeni planı, 1/5000 ölçekli nazım imar planı ve 1/1000 ölçekli uygulama imar planında taşınmazın emsal değerinin 0,20 olarak olarak belirlenmesi nedeniyle zarara uğranıldığı iddia edilmektedir.
 
 …
@@ -82,6 +84,8 @@ Kanun'un 2. maddesinde hükme bağlanan "aleniyet ilkesinin" ihlal edileceğinin
 Sonuç itibarıyla dava ret ile sonuçlandığından İdari Dava Daireleri Kurulunun bozma kararı öncesinde Dairemizin 07/06/2023 tarih ve E:2023/1647, K:2023/5634 sayılı kararında hükmedilen yargılama giderlerinin kaldırılmasına ayrıntısı aşağıda gösterilen toplam ...-TL yargılama giderinin davacı üzerinde bırakılmasına …
 
 ## Danıştay 6. D. 2023/7874 E., 2025/5256 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202396100)
 
 İstanbul ili, Silivri ilçesi, ... Mahallesi, ... mevkii, ... ada, ... sayılı parselin bulunduğu alana yönelik 05/03/2009 onay tarihli 1/5000 ölçekli Silivri Merkez ve Yakın Çevresi Nazım İmar Planı ile 02/07/2012 onay tarihli 1/1000 ölçekli Silivri İlçesi - TEM Bağlantı Yolu Doğusu ve Batısı ile Yakın Çevresi Uygulama İmar Planının ve parselasyon işleminin iptali istenilmiştir.
 
@@ -103,6 +107,8 @@ Bu itibarla, uyuşmazlığa konu nazım imar planının, uygulama imar planı d�
 Dava konusu işlemlerin yukarıda özetlenen gerekçeyle iptali yolundaki ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı temyize konu kararının yukarıda belirtilen gerekçeyle ONANMASINA …
 
 ## Danıştay 6. D. 2024/1312 E., 2025/4651 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188664500)
 
 İstanbul ili, Eyüpsultan ilçesi, ... Mahallesinde bulunan ... yerleşkesinde parsel maliki olan davacılar tarafından, ... yerleşkesine yönelik olarak Çevre, Şehircilik ve İklim Değişikliği Bakanlığınca 04.09.2018 tarihinde onaylanan 1/5000 ölçekli nazım imar planı ve 1/1000 ölçekli uygulama imar planının ... İdare Mahkemesinin ... tarihli, E:..., K:... sayılı kararı ile alanda davalı idarenin imar planı yapma yetkisinin bulunmadığı gerekçesiyle iptaline karar verilmesine rağmen, yine davalı idarece uyuşmazlık konusu alanda 05.09.2019 tarihinde 1/5000 ölçekli nazım imar planı ve 1/1000 ölçekli uygulama imar planının onaylanarak yargı kararının uygulanmaması nedeniyle uğranıldığı ileri sürülen manevi zarara karşılık her bir davacı için 10.000,00-TL olmak üzere toplam 940.000,00-TL tazminatın dava tarihinden itibaren işleyecek yasal faizi ile birlikte ödenmesine karar verilmesi istemiyle açılmıştır.
 
@@ -168,6 +174,8 @@ kullanımlarının büyük bir kısmının iptaline karar verildiği hususu da d
 
 ## Danıştay 6. D. 2022/8328 E., 2025/2247 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163016900)
+
 Uyuşmazlığa konu alana yönelik olarak dava konusu imar planlarında belirlenen fonksiyonların alanın kendi içerisinde ve çevresi ile birlikte ulaşım kademelenmesi yönünden incelenerek, belirlenen yol kullanımlarının planlama esasları ve şehircilik ilkeleri yönünden uygunluğuna ilişkin değerlendirmeler açısından;
 
 \- 30/05/2016 tarihinde onaylanan olan İzmir- Seferihisar - Doğanbey Termal Turizm Merkezi Tevsii - Seferihisar Kesimi 1/1000 ölçekli Uygulama İmar Planı Değişikliğinde önerilen taşıt ve yaya yollarının genişliği ve doğrultusunda dava konusu nazım ve uygulama imar planları ile bir değişikliğe gidilmediği, dava konusu alanın öncesinde "üniversite eğitim ve dinlenme alanı" olduğu göz önünde bulundurulduğunda dava konusu plan değişiklikleri ile öngörülen "ticaret-turizm alanı" fonksiyonunun daha fazla sayıda özel araç kullanımına hitap eden bir kullanım olması nedeniyle önceki plana kıyasla daha fazla ulaşım talebi yaratma potansiyelinin bulunduğu, bu bağlamda; yol genişlik, güzergah ve türlerinde herhangi bir değişiklik yapılmamasının planlama pratiklerine aykırı olduğunun değerlendirildiği, diğer yandan;
@@ -180,6 +188,8 @@ Mekansal Planlar Yapım Yönetmeliği’nin 26/7. maddesinde “Yoğunluk artır
 Dava konusu imar planlarının diğer kısımları yönünden DAVANIN REDDİNE …
 
 ## Danıştay 6. D. 2022/6131 E., 2025/1650 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1153905600)
 
 Davacı şirket tarafından, Trabzon ili, Vakfıkebir ilçesi, ... Mahallesi ... ada, ... parsel sayılı taşınmazına ilişkin olarak Vakfıkebir Belediye Meclisinin ... tarih ve ... sayılı kararıyla kabul edilen 1/1000 ölçekli uygulama imar planı değişikliğinin Trabzon Büyükşehir Belediye Meclisinin ... tarih ve ... sayılı kararı ile iptal edilmesi nedeniyle taşınmazı için verilmiş olan ... tarih ve ... sayılı ve ... tarih ve ... sayılı yapı ruhsatının davalı idarenin ... tarih ve ... sayılı işlemiyle iptal edilerek yapı tatil zaptı düzenlendiği, ... İdare Mahkemesi'nin E:... sayılı dosyasından açılan davada verilen yürütmenin durdurulması isteminin reddine dair karara yapılan itiraz üzerine ... Bölge İdare Mahkemesi ... İdari Dava Dairesi tarafından yürütmenin durdurulması isteminin reddine ilişkin karar kaldırılarak ... tarihinde yürütmenin durdurulmasına karar verildiği, bu karar üzerine davalı idare tarafından yeniden … tarih ve … sayılı yapı ruhsatının düzenlendiği, devam eden yargılamada ...
 İdare Mahkemesinin… tarih ve E: …, K:… sayılı kararıyla davanın reddine karar verildiği, bu karar üzerine davalı idarenin … tarih ve … sayılı işlemi ile yapı ruhsatının iptaline karar verilerek yapı tatil zaptı düzenlenmek suretiyle inşaatın ikinci kez durdurulduğu, istinaf başvurusu üzerine ... Bölge İdare Mahkemesi ... İdari Dava Dairesi'nin E:..., K:... sayılı kararı ile Trabzon Büyükşehir Belediye Meclisinin … tarih ve … sayılı kararı ile Vakfıkebir Belediyesince verilen yapı ruhsatının iptaline ilişkin … tarih ve … sayılı işlemin iptaline karar verildiği, bu kararın gereği olarak davalı idare tarafından … tarih ve … sayılı işlemin de iptal edilmesi gerekirken bunun yapılmadığı, … tarih ve … sayılı işlemin iptali istemiyle ... İdare Mahkemesi'nin E:... sayılı dosyasında açılan davada ... Bölge İdare Mahkemesi ... İdari Dava Dairesince yürütmenin durdurulmasına, ... İdare Mahkemesince de işlemin iptaline karar verildiği, davalı idare tarafından davacı şirkete 19/04/2019 tarihinde yapı ruhsatının verildiği, ...

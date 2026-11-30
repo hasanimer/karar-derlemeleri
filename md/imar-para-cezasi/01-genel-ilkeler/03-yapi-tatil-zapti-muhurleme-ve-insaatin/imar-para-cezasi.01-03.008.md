@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2022/4254 E., 2025/3395 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191052000)
+
 Kars ili, Merkez, ... Mahallesi, ... ada, ... parsel sayılı taşınmazda ruhsatsız yapı yapıldığından bahisle, 3194 sayılı İmar Kanununun 42. maddesi uyarınca verilmesi gereken 415.632,75-TL idari para cezasından, daha önce 24/10/2019 tarih ve 263 sayılı Belediye Encümen kararıyla verilen 91.866,93-TL cezanın mahsubu suretiyle kalan tutar olan 323.765,82-TL idari para cezası ile cezalandırılmasına ilişkin Kars Belediye Encümeninin ... tarih ve ... sayılı kararının iptali istenilmiştir.
 
 …
@@ -68,6 +70,8 @@ Yukarıda özetlenen gerekçeyle dava konusu para cezasının ...-TL'ye ilişkin
 
 ## Danıştay 4. D. 2025/696 E., 2025/3137 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190780200)
+
 İstanbul ili, Sarıyer ilçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmaz üzerinde ruhsatsız yapı yapıldığının, 2960 sayılı Boğaziçi Kanunu'nun 11. ve 12. maddeleri uyarınca tespitine ve söz konusu yapının mühürlenmesine ilişkin ... tarih ve ... sıra no'lu yapı tatil tutanağı dayanak alınarak, tespite konu yapının 3194 sayılı İmar Kanunu'nun 32. maddesi uyarınca yıkımına ve aynı Kanun'un 42. maddesinin üçüncü fıkrası uyarınca davacıya 5.698,92-TL idari para cezası verilmesine ilişkin... tarih ve ... sayılı Sarıyer Belediye Encümeni kararının iptali istenilmiştir.
 
 …
@@ -96,6 +100,8 @@ Temyize konu ... Bölge İdare Mahkemesi... İdare Dava Dairesinin ... tarih ve 
 
 ## Danıştay 6. D. 2022/6640 E., 2025/3040 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187767400)
+
 Aydın ili, Didim ilçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmazda... numaralı blok için düzenlenen 17/02/2021 tarihli yapı tatil zaptı ile ruhsatsız imalat yapıldığından bahisle 3194 sayılı Kanunun 42. maddesi uyarınca taşınmaz sahiplerine toplam 197.537,51-TL para cezası verilmesine ve aynı Kanunun 42/2-(ç) maddesi uyarınca söz konusu aykırılıkların ilgilisine tebliğinden sonra bir ay içerisinde giderilmemesi ve mevzuata uygun hale getirilmemesi durumunda ilave olarak para cezası verileceğine ilişkin... tarih ve ... sayılı Didim Belediye Encümeni kararı ile Didim Belediye Encümeni'nin ... tarih ve ... sayılı kararındaki, 3194 sayılı Kanunun 42/2-(ç) maddesi uyarınca verilecek para cezasının 834.458,23-TL olarak düzeltilmesine ilişkin ... tarih ve ... sayılı Didim Belediye Encümeni kararının ve dayanak 17/02/2021 tarihli yapı tatil zaptının iptali istenilmiştir.
 
 …
@@ -118,6 +124,8 @@ Dava konusu işlemlerin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahke
 
 ## Danıştay 4. D. 2025/1067 E., 2025/2774 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160719400)
+
 İstanbul ili, Üsküdar ilçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmaz üzerinde ruhsatsız yapılar yapıldığının, 2960 sayılı Boğaziçi Kanunu'nun 11. maddesi uyarınca tespit edilmesine ve söz konusu yapıların mühürlenmesine ilişkin ... tarihli ve ... sayılı yapı tatil tutanağı ile anılan tutanak dayanak alınarak tespite konu yapıların, 2960 sayılı Kanun'un 13. maddesinin birinci fıkrasının (a) bendi uyarınca yıkımına ilişkin İstanbul Büyükşehir Belediye Encümeninin ... tarih ve ...-... sayılı kararı ve söz konusu karar uyarınca bahse konu imalatların (15) gün içerisinde yıkımının yapılması gerektiği, aksi halde elektrik, su ve doğalgazın kesilerek yıkımın işleminin idarece yapılacağı ve yıkım masraflarının 2960 sayılı Kanun'un 13. maddesi uyarınca %20 fazlasıyla tahsil edileceğinin bildirilmesine ilişkin İstanbul Büyükşehir Belediye Başkanlığı Boğaziçi İmar Müdürlüğünün ... tarih ve ... sayılı işleminin iptali istenilmiştir.
 
 …
@@ -139,6 +147,8 @@ Mahallesi, ... pafta, ... ada, ... parselde davacılara ait iki adet yapının b
 Anılan İdare Dava Dairesi kararının İstanbul Büyükşehir Belediye Encümeninin ... tarih ve ...-... sayılı kararı ile İstanbul Büyükşehir Belediye Başkanlığı Boğaziçi İmar Müdürlüğünün ... tarih ve ... sayılı işlemine ilişkin kısımlarının ise BOZULMASINA …
 
 ## Danıştay 6. D. 2022/8338 E., 2025/2721 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185820700)
 
 İzmir İli, Konak İlçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmazda mevcut zemin kat üzerine ruhsata aykırı 1. ve 2. normal kat ve çekme kat yapıldığının tespitine ilişkin 3194 sayılı İmar Kanununun 32. maddesi uyarınca düzenlenen 23/02/2021 tarihli yapı tatil zaptının, anılan yapı tatil zaptına dayanılarak aynı Kanunun 42. maddesinin 2. fıkrası uyarınca davacıya toplam 276.014,00-TL idari para cezası verilmesine ilişkin Konak Belediye Encümeninin ... tarih ve ... sayılı kararının ve bu encümen kararının bildirilmesine ilişkin Konak Belediye Başkanlığı Yapı Kontrol Müdürlüğünün ... tarih ve ... sayılı işleminin iptali istenilmiştir.
 
@@ -169,6 +179,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin İdare Mahkeme karar�
 Bu durumda, davalı tarafından temyize konu kararın para cezasının 43.750,40-TL'lik kısmı ile yapı tatil tutanağı yönünden temyiz edildiği, dava konusu para cezasının temyiz edilen kısmı olan 43.750,40-TL'nin 2023 yılı için belirlenen temyiz sınırının altında kaldığı, kaldı ki temyiz edilen kısmın dava tarihi itibarıyla da temyiz sınırının da altında kaldığı dikkate alındığında, temyize konu Bölge İdare Mahkemesi kararının bozulması istemiyle yapılan temyiz isteminin incelenmesine hukuken olanak bulunmamaktadır.
 
 ## Danıştay 6. D. 2022/7328 E., 2025/2243 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1148854900)
 
 Ordu ili, Çaybaşı ilçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmaz üzerinde ruhsata ve projesine aykırı yapı yapıldığının tespit edildiğinden bahisle 25/02/2021 tarihli yapı tatil tutanağına istinaden 3194 sayılı İmar Kanunu'nun 32. maddesi uyarınca yapının mühürlenmesine dair işlemin ve aynı Kanunun 42. maddesinin 2. fıkrasının (a) ve (ç) bentleri uyarınca toplam 551.595,12-TL idari para cezası verilmesine ilişkin ... tarih ve ... sayılı Çaybaşı Belediye Encümeni kararının iptali istenilmiştir.
 

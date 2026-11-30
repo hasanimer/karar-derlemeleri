@@ -38,6 +38,8 @@ kaydı ile yetkili koruma bölge kurullarının iznine veya uygun görüşüne t
 
 ## Danıştay 6. D. 2023/8816 E., 2025/5478 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205068300)
+
 Temyize konu kararda; yerinde yaptırılan keşif ve bilirkişi incelemesi sonucu düzenlenen rapor ile dosyadaki bilgi ve belgelerin birlikte değerlendirilmesinden, İstanbul ili, Şile ilçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmaz için düzenlenen yapı ruhsatı ve yapı kullanma izin belgesinin, dayanak plan hükümlerine, 3194 sayılı İmar Kanununa, 2863 sayılı Kültür ve Tabiat Varlıklarını Koruma Kanunununa ve meri plana ve plan notlarına uygun olduğu, hmax değerinin aşılmadığı, Tabiat Varlıklarını Koruma Komisyonunun da yapı ile ilgili uygun görüşü bulunduğu anlaşıldığından, dava konusu işlemlerde hukuka aykırılık görülmediği sonucuna varılmıştır.
 
 …
@@ -57,6 +59,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin temyize konu ... İda
 
 ## Danıştay 6. D. 2023/1455 E., 2025/1856 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161481700)
+
 Davacı tarafından, maliki olduğu taşınmaz üzerinde yer alan yapılar için alınan yapı kayıt belgelerinin hukuka uygun olarak alındığı, yapı kayıt belgesi verilmesine ilişkin iş ve işlemlerin 3194 sayılı Kanunun Geçici 16. maddesi uyarınca Çevre, Şehircilik ve İklim Değişikliği Bakanlığı tarafından denetlenebileceğinin ifade edildiği, ancak bu denetimin nasıl, hangi birim tarafından icra edileceği konusunda düzenlemenin öngörülmediği, 3194 sayılı Kanunun Geçici 16. maddesi veya başka bir Kanun ile yapı kayıt belgesi iptalinin düzenlenmediği, herhangi bir kurumun da yetkilendirilmediği, buna rağmen dava konusu düzenleyici işlemlerle Valiliklerin yetkilendirildiği, ilgili mevzuatta iptale yetkili birimler açıkça tanımlanmadan Valilik Oluru ile işlem tesis edilmesinin Anayasanın 13. maddesine aykırı olduğu, yine Muğla Çevre, Şehircilik ve İklim Değişikliği İl Müdürlüğü Yapı Kayıt Belgesi Değerlendirme Komisyonunun yapı kayıt belgelerini iptal yetkisinin bulunmadığı, yetkide ve usulde paralellik ilkesi gereği doğal sit alanı veya nitelikli doğal koruma alanlarında karar almaya yetkili organın Tabiat Varlıkları Koruma Bölge Komisyonlarının olduğu ve bu Komisyonun yetkisine giren bir
 konuda komisyon kararı alınmadan tesis edilen işlemin şekil ve yetki açısından hukuka aykırı olduğu, taşınmazın bulunduğu alanın 1.derece doğal sit alanı olmaktan çıkarıldığı ve nitelikli doğal koruma alanına dönüştüğü, yapı kayıt belgesi alınan yapıların günübirlik yapılar olması nedeniyle oluşan duruma aykırılık teşkil etmediği ileri sürülmektedir.
 
@@ -65,6 +69,8 @@ konuda komisyon kararı alınmadan tesis edilen işlemin şekil ve yetki açıs�
 Taşınmazda yer alan yapılar hakkında yapı kayıt belgeleri düzenlenmiş ise de; 2863 sayılı Kültür ve Tabiat Varlıklarını Koruma Kanunu ve 3621 sayılı Kıyı Kanunu kapsamında yapı yasaklı alanda kalan taşınmazların 3194 sayılı İmar Kanununun 4. maddesinin 1. fıkrasında yer alan hüküm gereği aynı Kanunun Geçici 16. maddesi uyarınca düzenlenen yapı kayıt belgelerinin sağladığı haklardan yararlanamayacağı açık olup tüm bu nedenlerle yapı kayıt belgelerinin iptaline ilişkin Muğla Çevre, Şehircilik ve İklim Değişikliği İl Müdürlüğü Yapı Kayıt Belgesi Değerlendirme Komisyonu’nun ... tarih ve ... sayılı kararında ve komisyon kararına bağlı olarak yapılacak iş ve işlemlerin ilgili birimlere gönderilmesi yönünde tesis edilen ... tarih ve ... sayılı Muğla Çevre, Şehircilik ve İklim Değişikliği İl Müdürlüğü işleminde hukuka aykırılık görülmemiştir.
 
 ## Danıştay 6. D. 2023/5612 E., 2025/903 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1147077900)
 
 İzmir ili, Konak ilçesi, ... Bulvarı, ... ada, ... parsel sayılı taşınmaz üzerinde ruhsata ve projesine aykırı yapı yapıldığının tespit edildiğinden bahisle 3194 sayılı İmar Kanununun 42. maddesinin 2. fıkrasının (a) ve (ç) bentleri uyarınca taşınmazda kiracı olan davacıya toplam 1.112.738,00-TL idari para cezası verilmesine ilişkin ... tarih ve ... sayılı Konak Belediye Encümeni kararının iptali istenilmiştir.
 
@@ -89,6 +95,8 @@ Bu durumda; eski eser bitişiği ve karşısında bulunan uyuşmazlığa konu ta
 Kararın, temel para cezasına 3194 sayılı Kanunun 42. maddesinin 2. fıkrasının (c/7) bendi uyarınca ... TL artırım uygulanmasına ilişkin kısmının BOZULMASINA …
 
 ## Danıştay 4. D. 2024/676 E., 2025/791 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1156797000)
 
 …
 
@@ -118,6 +126,8 @@ Temyize konu ... Bölge İdare Mahkemesi ...İdare Dava Dairesinin ... tarih ve 
 
 ## Danıştay 10. D. 2020/6499 E., 2024/4230 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1124521000)
+
 Davacı tarafından, 3194 sayılı İmar Kanunu'nun Geçici 16. maddesinin 7. ve 8. fıkrasında, Yapı Kayıt Belgesi sahiplerine, talepleri üzerine yapıların üzerinde bulunduğu ve Hazine ile belediyeye ait olan taşınmazların rayiç bedel üzerinden satılacağı hususunun düzenlendiği, Yapı Kayıt Belgesi Verilmesine Dair Usul ve Esaslar Tebliği'nin 5. maddesinin 1. fıkrasında, yapının maliyet bedeli belirlenirken (g) bendinde; istinat duvarı, dolgu alanı, havuz, spor sahaları ve bina niteliğinde olmayan yapılar için 150,00 TL/m² esas alınmak suretiyle hesap yapılacağının belirtildiği, anılan Tebliğin 7. maddesinin 1. ve 4. fıkraları uyarınca, özel kanunlar kapsamında kalan taşınmazlar dışındaki taşınmazların Çevre ve Şehircilik Bakanlığına tahsis edilmesi ve Bakanlık tarafından üzerinde yapı kayıt belgesi bulunan yapı sahiplerine satılması gerektiği, Tebliğin "Yapı Kayıt Belgesi düzenlenemeyecek yapılar" başlıklı 8. maddesinin 1. fıkrasında, kesinleşmiş planlar neticesinde sosyal donatı olarak belirlenmiş ve Maliye Bakanlığınca aynı amaçla değerlendirilmek üzere ilgili kurumlara tahsis edilmiş Hazineye ait taşınmazlar üzerinde bulunan yapılar hakkında yapı kayıt belgesi düzenlenemeyeceğinin
 hüküm altına alındığı, buna göre, imar planlarında sosyal donatı alanına ayrılmış olmasına rağmen taşınmazın, Maliye Bakanlığınca bu amacı gerçekleştirecek kurumlara tahsis edilmemiş olması durumunda taşınmazların satışı konusunda herhangi bir kısıtlamanın söz konusu olamayacağı, bu nedenlerle dava konusu Tebliğ hükümlerinin dayanak Kanuna aykırı olduğu, Kanunda yer almayan kısıtlamalara yer verildiği ileri sürülmektedir.
 
@@ -133,6 +143,8 @@ Savaşları Gelibolu Tarihi Alanı Hakkında Bazı Düzenlemeler Yapılmasına D
 kurum ve kuruluşlarına tahsisi, devri, terki ve kullanım hakkı verilmesi gereken taşınmazlar, o) Hatay ili sınırları içerisinde bulunanlar ile Çanakkale ilinin Bozcaada ve Gökçeada ilçeleri sınırları içerisinde bulunan taşınmazlar, ö) Yapı Kayıt Belgesi iptal edilen taşınmazlar, p) Bakanlıkça satışı uygun görülmeyen taşınmazlar, satılamaz." olarak düzenlenmiştir.
 
 ## Danıştay 13. D. 2022/3763 E., 2024/2294 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107623700)
 
 Dava konusu karar ve talimatların orman ve mera alanlarında bulunan yapılar için alınan yapı kayıt belgelerine istinaden elektrik ve doğalgaz bağlatma taleplerinin kabulüne ilişkin olduğu, bu doğrultuda ülke genelinde uygulamaya geçildiği, Tarım ve Orman Bakanlığı'nın 21/01/2019 tarih ve 3807618 sayılı yazısı ile Mera Kanunu kapsamında kalan alanlarda yapı kayıt belgesi düzenlenmemesi gerektiği, bu alanlarda yapılan yapıların işgal ve tecavüz olarak değerlendirilerek ilgili mevzuatınca suça konu olacağının bildirildiği, Mera Kanunu uyarınca mera tahsis değişikliği yapılmadan mera alanının kullanımının mümkün olmadığı, bu nedenle davalı Bakanlıkların karar ve talimatlarının hukuka aykırı olduğu, "Yapı Kayıt Belgesi Verilmesine İlişkin Usul ve Esaslar" başlıklı Tebliğin 6. ve 7. maddelerinin iptali ile söz konusu Tebliğin dayanağı olan 3194 sayılı İmar Kanunu'na eklenen Geçici 16. maddesinin Anayasa'ya aykırı olduğundan bahisle iptali için Anayasa Mahkemesi'ne başvurulması istemli açılan davada, Danıştay Savcısının taleplerin kabulü yolundaki görüşüne rağmen davanın Danıştay Altıncı Dairesi'nin 03/12/2020 tarih ve E:2019/17473, K:2020/12030 sayılı kararıyla reddedildiği, davalı
 Bakanlıkların hiç vakit kaybetmeden işe koyulduğu, ancak gerek Danıştay kararı gerekse de Tarım ve Orman Bakanlığı görüşü dikkate alındığında 3194 sayılı Kanun'un Geçici 16. maddesinin mera ve ormanlara uygulanmasının mümkün olmadığı, bu nedenle dava konusu işlemlerin iptali gerektiği, zira bu talimatların uygulanması ile özel kanunların hiçe sayıldığı ve kaçak yapı sahiplerine imar affı getirilerek kazanılmış hak oluşturulduğu; ehliyet yönünden, kendilerinin alanına ilişkin tek meslek odası olduğu, üyelerinin tüm toplumsal, ekonomik ve mesleki sorunları ile doğrudan ilgilenmekle ve ülkemizin tarımsal kaynaklarının, topraklarının korunması için gereken her türlü girişimde bulunmakla yükümlü olduğu, sair mevzuatta bu hususlarda ziraat mühendislerine yetki ve görev verildiği, toprakların kaybına neden olacak her türlü düzenlemenin karşısında olunduğu ileri sürülmektedir.

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 44. HD 2025/1751 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185878800)
+
 Davacı vekili tarafından davalı aleyhine açılan iş bu davanın dava dilekçesinde özetle;
 Davalının Silivri İcra Müdürlüğünün ...esas saylı icra takip dosyası ile müvekkili aleyhine kambiyo senetlerine mahsus haciz yolu ile takibe girişildiğini, ancak müvekkili aleyhine başlatılan takibin haksız olduğunu, müvekkilinin davalıya karşı bir borcu bulunmadığını, müvekkilinin yaklaşık 1 yıl önce rent a car işi ile iştigal eden davalıdan araba kiraladığını, araba kiralanırken de müvekkiline kira sözleşmesinin fark etmesini engellemek için devamı olarak boş bono imzalatıldığını, senedin üst tarafı fiziken kontrol edildiğinde bir kağıdın devamı olduğu ancak koparıldığının açıkça anlaşılacağını, müvekkilinin araç kira bedelini ödediğini, akabinde aracı teslim ettiğini, alacaklının aynı aracı sonrasında başka bir kişiye kiraya verdiğini, kiralayan yeni kişinin araca zarar verdiğini ve alacaklıya borçlandığını, alacaklı kiralayan yeni kişiden alacağını tahsil edemediği için boş senedi doldurduğunu ve müvekkilini aleyhine kötü niyetli olarak icra takibi başlattığını, bu nedenlerle davanın kabulü ile birlikte alacaklı olan tarafa borçlu olunmadığının tespitine, davalının alacaklı olmamasına karşı kötü niyetli olarak devam ettiği icra takibine karşı müvekkiline %20 oranında kötü niyet
 tazminatı ödenmesine karar verilmesini talep ve dava etmiştir.
@@ -36,6 +38,8 @@ Fakat borçlu, senedi bilerek kendi zararına devraldığını kanıtlamak koşu
 Usûl ve yasaya uygun Bakırköy 2. Asliye Ticaret Mahkemesi'nin 06/04/2023 tarih ve 2022/473 E. 2023/300 K. sayılı kararına karşı davacı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2025/1662 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185839100)
 
 Davalı vekilinin cevap dilekçesinde özetle; davaya dayanak icra takibine konu belgenin kambiyo evrakı olduğunu, yani işbu belge ile ilgili iddiaların, yazılı delille ispatlanması gereken bir evrak türü olduğunu, davacının eldeki davada, senedin varlığını ortadan kaldıracak şekilde bulunduğu iddiasını ispat edecekse eğer HMK 201 madde hükmü gereği, senede bağlı her çeşit iddiaya karşı ileri sürülen ve senedin hüküm ve kuvvetini ortadan kaldıracak veya azaltacak nitelikteki hukuki işlemleri, borcun miktarı ne kadar olursa olsun, tanık delili ile ispat edemeyeceğini, ancak davacının dilekçesine bakıldığı zaman deliller kısmında tanık beyanı bulunduğunu, tanık dinletilmesine muvafakatları olmadığını, davacının dilekçesinde göstermiş olduğu delillerin hiç birisinin de senedi ortadan kaldıracak nitelikte olmadığını, davacının dilekçesinde senedin miktarının değiştirilerek, yani ekleme yapılarak miktarın attırıldığı iddiasında bulunulduğunu, ancak hangi usullerle, ne şekilde bir ekleme yapılarak, hangi miktarın hangi oranda arttırılarak, hangi rakama ulaştırılarak, senedin ne miktara çıkartıldığı, ne miktar bir zarara sebebiyet verildiği bir yana, senedin aslında ne miktarda bir senet
 olduğunu dahi belirtememiş, bu konularda somut bir ayrıntı veremediğini, davacının davaya konu icra dosyasına konu senedin karşılığını ödediğini, aynı kuvvette bir yazılı belge ispatlaması gerektiğini, ancak davacının dilekçesine bakıldığı zaman, değil böyle bir delil, böyle bir delile dair bir iddia dahi bulunmadığını, bu davanın tamamen kötü niyetli olarak borçlu davacının aleyhindeki takibi semeresiz kılmak adına kasıtlı olarak açılmış bir dava olduğunu, davacının bu tarz hareketleri alışkanlık haline getirmiş bir borçlu olduğunu, Tekirdağ İcra Müdürlüğünün... esas ayılı icra takip dosyası ve buna karşı imzaya itiraz olarak açılan Tekirdağ İcra Hukuk Mahkemesinin 2020/309 esas sayılı dosyası ile Hayrabolu İcra Hukuk Mahkemesinin 2021/78 esas, Tekirdağ İcra Hukuk Mahkemesinin 2021/516 esas sayılı dosyaları incelendiğinde davacı tarafından benzer gerekçelerle aleyhlerine açılmış ve reddedilmiş davalar olduğunun görüleceğini beyan ederek davanın reddine, müvekkili lehine %20'den aşağı olmamak üzere kötü niyet tazminatına hükmedilmesine, yargılama gideri ve ücreti vekaletin davacıya yüklenmesine karar verilmesini talep ettiği görülmüştür.
@@ -89,6 +93,8 @@ Davacı vekilinin ilk derece mahkemesi kararına ilişkin istinaf başvurusunun 
 
 ## İstanbul BAM 44. HD 2025/1502 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184200200)
+
 Davacı vekili dava dilekçesinde özetle; müvekkilinin, dava konusu senedi ciro eden... isimli şahıstan iş istediğini, ...ise 2 günlük alçı işinin olduğunu söyleyerek, müvekkiline iş verdiğini ancak müvekkilin alçı boya işinden anlamadığını söylemesi üzerine ... ... isimli şahsın telefonunu verdiğini ve ... ... isimli şahsı evden almak için buluştuklarında aracın torpido gözünde yer alan 35.000 TL ve altınların yerinde olmadığı gerekçesiyle müvekkilini hırsızlığa azmettirme suçundan dolayı şikayet eden...'ın işbu şikayeti doğrultusunda Büyükçekmece Cumhuriyet Başsavcılığı'nın 2016/2745 Sor. no ve 2017/16178 Karar no ile kovuşturmaya yer olmadığına dair karar verildiğini, bunun üzerine ciro eden..., müvekkilini çağırarak Kıraç olarak adlandırılan civarda buluşma teklif ettiğini, müvekkilinin 3 kişi ile birlikte derdest ederek zorla arabaya sokup akabinde tenha bir bölgeye götürerek, zorla kaçırılmak sureti ile darp ettiğini, hakaret ve ölüm ile tehdit edilerek, müvekkilinin senedi imzalamaması halinde bütün kemiklerini kıracaklarını öldüreceklerini ve çıplak olarak çekilen fotoğrafı internet sitelerine servis edeceklerini söyleyerek tehdit eden ciro eden sıfatına haiz... ve
 yanındakilerin baskılarından dolayı müvekkilinin açık senet imzaladığını, müvekkilini bu derece mağdur eden... ile diğer şahısların tespiti ile tespit edilen bu kişiler aleyhine gerekli soruşturmanın yapılarak kamu davası açılması ve müvekkili zorla imzalatılan senedin geçerliliğinin olmadığına dair gerçeğin ortaya çıkarılması amacı ile ayrıca 20/12/2018 düzenleme tarihli, 06/03/2019 ödeme günü tarihli, 63.000 TL bedelli senedin bilirkişi incelemesi sonucunda müvekkilin imzasının olup olmadığının tespit edilmesi için taraflarınca ayrıca Büyükçekmece Cumhuriyet Başsavcılığı'na müvekkili adına ayrıca bu kişiler aleyhine şikayette bulunduklarını, müvekkilini ölüm ile tehdit ederek kendisine açık senet imzalatan ve müvekkilini darp eden şahıslardan biri olan... isimli şahıs senedi ciro ederek, ... isimli şahısa devrettiğini ve müvekkili aleyhinde İstanbul 6.
 
@@ -102,6 +108,8 @@ iddiasının ispatına yeterli bir delil olmadığı gibi 2021 tarihine kadar da
 Davacı vekilinin istinaf isteminin KISMEN KABULÜ ile,2- İstanbul 9. Asliye Ticaret Mahkemesi'nin 01/03/2023 tarih, 2021/801 E., 2023/151 K. Sayılı kararının 6100 Sayılı HMK'nın 353/1-b-2. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 44. HD 2025/1477 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184195500)
 
 Davalı vekili cevap dilekçesinde özetle; davacının dayandığı protokolde davalının imzasının bulunmadığını, bu nedenle protokolün müvekkilini bağlamadığını, söz konusu protokolün geçmişe yönelik her an düzenlenebilecek nitelikte bir belge olduğunu, takip konusu senetlerin müvekkilinin elinde olduğunu ve teminat senedi olmadığını belirterek davanın reddine karar verilmesini, davacıdan da %20 kötü niyetli dava tazminatı tahsiline karar verilmesini savunmuştur.
 
@@ -122,6 +130,8 @@ Usûl ve yasaya uygun İstanbul Anadolu 7. Asliye Ticaret Mahkemesi'nin 09/02/20
 
 ## İstanbul BAM 44. HD 2025/1099 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178306000)
+
 Davacı vekili dava dilekçesinde özetle; Davalı ... tarafından davacı müvekkil hakkında İstanbul Anadolu 20.İcra Müdürlüğü ... sayılı dosyası ile Kambiyo senetlerine özgü icra takibi yapıldığını, ancak müvekkili davacının davalıya böyle bir borcu olmadığını, müvekkilinin ve davalının yetkilisi oldukları şirketler arasında ticari ilişki bulunduğunu fakat müvekkilinin kendisi ile davalı arasında ticari ilişki bulunmadığını, müvekkiline davalı tarafından herhangi bir şekilde para transferi yapılmadığını, takibe konu senetlerden dolayı davalıya borcunun bulunmadığını, senetlerin teminat olarak verildiğini, bu nedenlerle dava konusu;
 16.03.2015 düzenleme tarihi,30.08.2015 ödeme tarihli 10.000 Euro senet, 16.03.2015 düzenleme tarihi,30.09.2015 ödeme tarihli 12.000 Euro senet, 19.03.2015 düzenleme tarihi,06.07.2015 ödeme tarihli 18.000 Euro senet, 29.06.2015 düzenleme tarihi,14.08.2015 ödeme tarihli 18.000 Euro senet, 16.03.2015 düzenleme tarihi, 30.07.2015 ödeme tarihli 10.000 Euro senetler hakkında davalıya borcunun bulunmadığının tespitini talep ve dava etmiştir.Davalı vekili cevap dilekçesinde özetle; davanın reddine karar verilmesini talep etmiştir.İlk derece mahkemesince Dairemiz kaldırma kararı öncesi yapılan yargılama sonunda; davanın kısmen kabulüne karar verilmiştir.İstanbul Bölge Adliye Mahkemesi 44.
 
@@ -137,6 +147,8 @@ Dava konusu senedin TTK 776.maddesi uyarınca zorunlu unsurlara havi bono vasfı
 Usûl ve yasaya uygun İstanbul Anadolu 4. Asliye Ticaret Mahkemesi'nin 24/03/2022 tarih ve 2021/738 E., 2022/261 K. sayılı kararına karşı davacılar vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 22. HD 2025/1047 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174626000)
 
 Davalı ..., senede iyiniyetli ciro yoluyla hamil olduğunu, keşideci ile lehtar arasındaki ilişkinin kendisine karşı ileri sürülemeyeceğini bildirerek davanın reddini istemiştir.
 
@@ -157,6 +169,8 @@ Davacı eldeki davada, davalı .....Ltd.Şti ile sürücülü araç kiralama hiz
 Senedin açığa imzalı teminat olarak verildiği ve bedelsiz olduğu iddiaların yazılı delille kanıtlanması gerekir. Senet ciro edilmişse hamil senedin teminat senedi olduğunu biliyor ve borçlunun zararına hareket ediyorsa, anılan def’inin hamile karşı da öne sürülmesi mümkündür.
 
 ## İstanbul BAM 14. HD 2025/869 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1143547700)
 
 Sözleşmenin 9. maddesinde 400.000,00 TL teminat bonosu verileceği ve mektubun 414562 no'lu olduğu belirlenmiştir. Davacı takip konusu bononun bu kapsamda verildiğini ileri sürmektedir. Davalı ise takip konusu bonunun sözleşme kapsamında verilmediğini, sözleşmedeki imzanın davalının eli ürünü olmadığını savunmaktadır. Davalı süresinde cevap dilekçesi sunmamış, bilirkişi raporundan sonra sunulan sözleşme altındaki imzayı inkâr etmiştir. Mahkemece toplanan ve 2005, 2004, 2007, 2010, 2011 yıllarında düzenlenen davalının eli ürünü belgelerle sözleşmedeki imzanın karşılaştırılması sonucu alınan grafolojik inceleme sonucunda imzanın davalının eli ürünü olduğu belirlenmiştir. İncelenen 14 adet belgede bir adetinin 2020 yılında düzenlendiği, diğer belgelerin tamamının sözleşme tarihinden öncesine ait olduğu ve mahkemenin yapmış olduğu imza incelemesinin HMK'nın 211. maddesinin uygun olduğu anlaşılmıştır.Davalı sözleşmenin bir kısım maddelerinde boşluklar bırakıldığını ve esaslı unsurlarda tarafların anlaşmadığını ileri sürmektedir. Satım sözleşmesinde yazılı şekil zorunluluğu bulunmamaktadır. Sözleşmedeki imzanın davalının eli ürünü olduğu açıktır.
 Bu tarihte davacı ...'in çift imza ile temsil edilmesine rağmen sözleşmede tek imza atılmış olması, yazılı şartın geçerlilik şartı olmaması nedeniyle ve sözleşmenin her iki davacının kabulünde olmaması nedeniyle sonuca bir etkisi bulunmamaktadır. Davalı tarafından imzalanan ve davacılar tarafından benimsenen sözleşmenin bir kısım maddelerinde boşluk bırakılması ve bu maddelerin sonradan doldurulması hâlinde, boşluk bırakılan yerlerin anlaşmaya aykırı doldurulduğu ancak davalı tarafından kesin delillerle kanıtlanabilir. Kaldı ki sözleşmenin 9.1 maddesindeki verilecek malzemeler esaslı unsur olmadığı gibi 5. maddedeki fiyatın Ulusal Süt Konseyinin belirlediği fiyat olması ve bu fiyatın değişkenlik göstermesi nedeniyle yazılmadığı anlaşılmaktadır. Bu durumda taraflar arasında yazılı bir sözleşme bulunduğu ve bu sözleşme kapsamında 400.000,00TL teminat bonosu verildiği, davaya konu bononun teminat bonosu olduğu kanaatine varılmıştır. Taraflar basiretli bir tacir olarak sözleşmeye uygun şekilde davranmakla yükümlüdür.

@@ -37,6 +37,8 @@ Yukarıda belirtilen gerekçelerle yıkıma ilişkin Kadıköy Belediye Encümen
 
 ## Danıştay 6. D. 2022/8329 E., 2025/4305 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188493200)
+
 …
 
 ...
@@ -102,6 +104,8 @@ Temyize konu ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin ... tarih ve
 
 ## Danıştay 13. D. 2025/1086 E., 2025/2708 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180926100)
+
 Dava konusu Cumhurbaşkanı kararından çok önce uyuşmazlığa konu taşınmazda bulunan yapıya ilişkin olarak alınan yapı kayıt belgesinin bulunduğu, Ankara Çevre, Şehircilik ve İklim Değişikliği İl Müdürlüğünce yapılan düzeltme sonrasında ... tarihli yeni belgenin verildiği, devamında ... tarihinde yapı kayıt belgesinin iptal edildiği, iptale ilişkin işleme karşı açılan davanın derdest olduğu, bu arada Özelleştirme İdaresi Başkanlığınca ... tarihinde taşınmazın satışa çıkarılması üzerine bakılan davanın açılması gerektiği, taşınmazın yapı kayıt belgesi alınmasından sonra özelleştirme kapsam ve programına alındığı, kararın kamu yararına hizmet etmediği, taşınmazın satışı durumunda Özelleştirme İdaresi Başkanlığı gelir elde edecekken, kendisine doğrudan satışı durumunda ise hem Hazinenin gelir elde edeceği hem de hukuka uygun bir işlem yapılmış olacağı ileri sürülmektedir.
 
 …
@@ -136,6 +140,8 @@ Dosyadaki bilgi ve belgelerden, gerek taşınmaz tespit tutanağında gerekse de
 
 ## Danıştay 6. D. 2022/6250 E., 2025/2069 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161454800)
+
 Aydın İli, Didim İlçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmazda ruhsatsız olarak inşai faaliyetlerde bulunulduğundan bahisle 3194 sayılı İmar Kanunu'nun 42. maddesi uyarınca yapı müteahhidi sıfatıyla davacıya 798.610,22-TL idari para cezası verilmesine ilişkin Didim Belediye Encümeninin ... tarihli, ... sayılı kararının iptali istenilmiştir.
 
 …
@@ -158,6 +164,8 @@ Mahkeme kararının davanın kısmen reddine ilişkin kısmına yönelik olarak 
 
 ## Danıştay 6. D. 2022/6253 E., 2025/2067 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1162842900)
+
 …
 
 ... İdare Mahkemesince verilen ... gün ve E:..., K:... sayılı kararda; 3194 sayılı Kanun'un 42. maddesinin 2. fıkrasının a bendine göre verilen temel para cezası ile aynı fıkranın c bendinin 5 ve 8. alt bentleri uyarınca hesaplanan artırımlar yönünden dava konusu işlemde hukuka aykırılık; (c) bendinin 4. alt bendine göre artırım uygulanabilmesi için gereken yapının mevcut haliyle veya öngörülen bir afet tehlikesi karşısında can ve mal emniyetini hangi yönlerden tehdit ettiğine ilişkin somut bir tespitin idarece yapılmamış olması sebebiyle de anılan bent uyarınca yapılan artırımda hukuka uyarlık bulunmadığı sonucuna varılmıştır.
@@ -175,6 +183,8 @@ Temyize konu kararın usul ve hukuka aykırı olduğu iddiasıyla bozulması ger
 Mahkeme kararının davanın kısmen reddine ilişkin kısmına yönelik olarak yapılan istinaf başvurusunun kabulü ile anılan kararının belirtilen kısmının kaldırılarak yukarıda özetlenen gerekçeyle dava konusu işlemin iptali yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2024/1988 E., 2025/1956 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152324500)
 
 Tekirdağ ili, Merkez, ... Köyü, ... parsel sayılı taşınmaz üzerinde bulunan yapının ruhsatsız yapıldığından bahisle, 3194 sayılı İmar Kanununun 32. maddesi uyarınca yıktırılmasına ilişkin ... tarih ve ... sayılı Tekirdağ İl Encümeni kararının iptali istenilmiştir.
 
@@ -201,6 +211,8 @@ Yukarıda özetlenen gerekçeyle davanın reddine ilişkin temyize konu ... İda
 
 ## Danıştay 6. D. 2023/5705 E., 2025/906 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1146603900)
+
 Dava konusu işlemin iptali yolundaki İdare Mahkemesi kararının Danıştay Altıncı Dairesinin 01/07/2019 tarih ve E:2019/11500, K:2019/6607 sayılı kararıyla bozulması üzerine, bozmaya uyulmak suretiyle dava konusu işlemin iptali yolundaki İdare Mahkemesi kararının, Danıştay Altıncı Dairesinin 13/04/2022 tarih ve E:2020/1632, K:2022/4703 sayılı kararıyla dava konusu ... tarih ve ... sayılı Enez Belediyesi Fen İşleri Müdürlüğü işlemine ilişkin kısmının onanması, ... tarih ve ... sayılı Enez Belediye Encümeni kararının yıkıma ilişkin kısmının ise bozulması üzerine, bozmaya uyularak verilen temyize konu kararda;
 Mahkemelerince verilen 23/02/2023 tarihli ara kararı ile, davalı idareden, davacının dava konusu yapı için almış olduğu ... düzenleme tarihli ve ... belge numaralı yapı kayıt belgesinin davacı tarafından davalı idareye sunulup sunulmadığının, şayet sunulmuş ise yıkıma ilişkin dava konusu belediye encümeni kararının iptal edilip edilmediğinin, davacı tarafından ruhsat başvurusunda bulunulup bulunulmadığının sorulmasına yönelik ara kararına davalı idare tarafından; davacı tarafından söz konusu yapı kayıt belgesinin idareye sunulmadığı ve dava konusu encümen kararının iptal edilmediği davacının herhangi bir ruhsat başvurusunda bulunmadığı yönünde cevap verildiği, ruhsata aykırı yapı yapıldığının, davalı idare tarafından usulüne uygun olarak tutulan yapı tatil tutanağı ile tespit edildiği, aykırılığın 30 günlük süre içerisinde giderilmediği görüldüğünden, dava konusu ... tarih ve ... sayılı Enez Belediye Encümeni kararının yıkıma ilişkin kısmında hukuka aykırılık bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -218,6 +230,8 @@ Yukarıda özetlenen gerekçeyle davanın reddine ilişkin temyize konu ... İda
 
 ## Danıştay İdare Dava Daireleri Kurulu 2024/572 E., 2025/59 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159248500)
+
 …
 
 ... İdare Mahkemesi'nin ... tarih ve E:..., K:... sayılı kararıyla …
@@ -231,6 +245,8 @@ Dolayısıyla mevzuata uygun, maddî/fiilî gerçeklikle örtüşen şekilde edi
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin İdare Mahkemesi kararına yönelik yapılan istinaf başvurusunun gerekçe eklenerek reddi yolundaki ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı temyize konu ısrar kararının BOZULMASINA …
 
 ## Danıştay 13. D. 2024/574 E., 2024/2132 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1167455200)
 
 …
 

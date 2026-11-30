@@ -89,6 +89,8 @@ Bu durumda, dava dosyasındaki bilgi ve belgelere göre söz konusu taşınmazla
 
 ## Danıştay 6. D. 2024/6349 E., 2025/49 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199084000)
+
 Ankara ili, Çankaya ilçesi, ... Vadisi Kentsel Dönüşüm ve Gelişim Proje Alanı Kuzey kısmında meri imar planlarında bina yüksekliklerinin ''Yençok:serbest'' olduğu alanlarda yükseklik belirlenmesine dair Ankara Büyükşehir Belediye Meclisi'nin ... t...rih ve ... sayılı kararı ile kabul edilen 1/1000 ölçekli uygulama imar planı değişikliği ile bu planın dayanağı Ankara Büyükşehir Belediye Meclisi'nin ... tarih ve ... sayılı kararı ile kabul edilen ... Vadisi Kentsel Dönüşüm ve Gelişim Proje Alanının Kuzey kısmına ilişkin 1/5000 ölçekli Nazım ve 1/1000 ölçekli Uygulama İmar Planı değişikliklerinin iptali istemiyle açılan davada, dava konusu işlemlerin iptali yolundaki .... İdare Mahkemesi'nin ... tarihli, E:..., K... sayılı kararına karşı yapılan istinaf başvurularının; 2013 tarihli 1/5000 ölçekli nazım ve 1/1000 ölçekli uygulama imar planı değişiklikleri yönünden kabulü ile mahkeme kararının kaldırılması, bu planlar yönünden davanın süre aşımı nedeniyle reddi, 2021 tarihli 1/1000 ölçekli uygulama imar planı değişikliği yönünden kabulü ile mahkeme kararının kaldırılması, bu kısım yönünden de davanın reddi yolunda ... Bölge İdare Mahkemesi ...
 İdari Dava Dairesince verilen ... tarihli, E:..., K:... sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
 
@@ -102,6 +104,8 @@ olduğu sonucuna ulaşıldığı gerekçesiyle temyize konu kararın 2013 tarihl
 ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen ... tarihli, E:...... K:... sayılı karar ve dayandığı gerekçe hukuk ve usule uygun olup bozulmasını gerektirecek bir sebep bulunmadığından, anılan kararın ONANMASINA …
 
 ## Danıştay 6. D. 2024/4741 E., 2024/7702 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1135063400)
 
 Balıkesir ili, Erdek ilçesi, ... Mahallesi, ... Mevkii, ... ada, ... ve ... sayılı parselin maliki olan davacı tarafından, parselasyon yapılmasına ilişkin Erdek Belediye Encümeninin ... tarih ve ... sayılı kararı ile bu işlemin dayanağı Erdek Belediye Meclisi'nin... tarih ve ... sayılı kararıyla kabul edilip Balıkesir Büyükşehir Belediye Meclisinin ... tarih ve ... sayılı kararı ile onaylanan 1/1000 ölçekli uygulama imar planı değişikliği ve Balıkesir Büyükşehir Belediye Meclisinin ... tarih ve ... sayılı kararıyla onaylanan 1/5000 ölçekli nazım imar planı değişikliğinin iptali istenilmiştir.
 
@@ -131,6 +135,8 @@ Davanın yukarıda özetlenen gerekçeyle kısmen incelenmeksizin reddine, kısm
 
 ## Danıştay 6. D. 2021/9649 E., 2024/5066 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127489700)
+
 Davacı tarafından özet olarak uzun devreli gelişme planına konu olan alanın değerli bir ekosistem içinde bulunduğu, anılan alanda inşai faaliyetler başlatılarak akabinde insan ve araç trafiğinin daha yoğunlaşacağı, bu kitlesel hareketliliğin olumsuz etkilerinin böylesi değerli bir ekosistemi, doğa, yaşam alanını geri dönülmez şekilde yok edeceği ileri sürülerek dava dilekçesinde ve aşağıda hukuki değerlendirme kısmında tek tek başlıklar halinde değerlendirilen iddialarla dava konusu planın hukuka aykırı olduğu, iptali gerektiği ileri sürülmektedir.
 
 …
@@ -139,6 +145,8 @@ Süre aşımı itirazına ilişkin olarak; Mekansal planlar kademelenmesinde yer
 Dağları Milli Park Müdürlüğünce 18/06/2021 tarihinde cevap verilmesi üzerine yasal süre içerisinde 05/07/2021 tarihinde açılan dava süresinde olduğundan davalı idarenin süre itirazı yerinde görülmemiştir.
 
 ## Danıştay 6. D. 2021/8608 E., 2024/1645 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1057508700)
 
 Dava, Iğdır ili, … Mahallesi, … ada, … parsel sayılı taşınmazın park alanı olarak ayrılmasına ilişkin … tarih … sayılı Iğdır Belediye Meclisi Kararı ile kabul edilen 1/5000 ölçekli ilave revizyon nazım imar planı ve 1/1000 ölçekli uygulama revizyon imar planlarının iptali istemi ile açılmıştır.
 
@@ -166,6 +174,8 @@ Dava konusu işlemin iptali yolundaki idare mahkemesi kararına karşı yapılan
 
 ## Danıştay 6. D. 2020/2909 E., 2024/1495 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1057609400)
+
 Muğla ili, Bodrum ilçesi, …, … Mahallesi, … ada … ve … parsel sayılı taşınmazlar üzerinde yapılacak yapı için Muğla Valiliğince verilen … tarihli, … sayılı yapı ruhsatı ile dayanağı Çevre ve Şehircilik Bakanlığının … tarihli … sayılı oluru ile onaylanan 1/5000 ölçekli nazım imar planı ile 1/1000 ölçekli uygulama imar planı değişikliğinin iptali istenilmiştir.
 
 …
@@ -187,6 +197,8 @@ Bu durumda, davanın yapı ruhsatına ilişkin kısmının ehliyet yönünden, i
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının ONANMASINA …
 
 ## Danıştay 6. D. 2019/18324 E., 2023/9686 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1042651400)
 
 Kemerburgaz Köyü, ... mahallesi, ... sayılı adaya ilişkin ... tarih ve ... sayılı belediye meclisi kararıyla kabul edilerek 04/10/2007 tarihinde onaylanan 1/5000 ölçekli Eyüp 1. Etap Kemerburgaz Nazım İmar Planının revize edilmesi için yapılan 10/10/2017 tarihli başvurunun reddine dair … tarihli … sayılı işlemin ve 04/10/2007 tarihli 1/5000 ölçekli Eyüp 1.
 

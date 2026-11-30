@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2018/4459 E., 2022/4971 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/799862300)
+
 Dosyada yer alan bilgi ve belgelerin incelenmesinden; yaklaşık 786,92 ha büyüklüğünde olan planlama alanının tamamının 07.10.1997 tarih ve 23133 sayılı Resmi Gazetede yayımlanan Bakanlar Kurulu kararı ile 2634 sayılı Turizmi Teşvik Kanunu uyarınca "turizm merkezi" ilan edildiği, bu doğrultuda, uyuşmazlık konusu alana ilişkin planların hazırlanması için Kültür ve Turizm Bakanlığının 28.12.2010 tarihli yazısı ile mülga Ören Belediye Başkanlığına yetki verilerek, gerekli plan hazırlık çalışmaları için Kültür ve Turizm Bakanlığının bütçesinden ilgili belediyeye ödenek aktarıldığı, bu yetki doğrultusunda ilgili belediyece hazırlanan 1/25.000 ölçekli çevre düzeni planı teklifinin ilk olarak 10.04.2012 tarihli yazı ile Kültür ve Turizm Bakanlığına sunulduğu, sonrasında, anılan Bakanlıkça süresi içinde sonuçlandırılmadığından bahisle bu defa 24.07.2012 tarihli yazı ile Çevre ve Şehircilik Bakanlığına sunulduğu, diğer taraftan söz konusu plan teklifinin Kültür ve Turizm Bakanlığının 22.11.2012 tarihli gündemine alındığı ve 1/25.000 ölçekli çevre düzeni planının bu aşamada değerlendirmeye tabi tutulmamasına, 2000 yılı onaylı 1/5000 ölçekli nazım imar planının iptal gerekçeleri göz önünde
 bulundurularak, sadece Ören Belediyesi sınırları içinde kalan kısım için 1/5000 ölçekli nazım ve 1/1000 ölçekli uygulama imar planları ile bu alt ölçekli planlar doğrultusunda gerekli görülen alanlara ilişkin 1/25.000 ölçekli çevre düzeni planı değişikliğinin teklif edilmesi halinde Bakanlıkça değerlendirme yapılmasına, bu planların hazırlanması için Ören Belediye Başkanlığına 6 ay süreyle plan hazırlama ön izni verilmesine karar verildiği, ancak Kültür ve Turizm Bakanlığının bu kararı doğrultusunda yeniden hazırlanan bir plan teklifinin değerlendirilmek üzere ilgili Bakanlığa iletilmediği, öte yandan, Ören Belediye Başkanlığınca davalı Çevre ve Şehircilik Bakanlığına da sunulan 1/25.000 ölçekli çevre düzeni planı hakkında kurum görüşünün gönderilmesinin Çevre ve Şehircilik Bakanlığının 05.09.2012 tarihli ve 13.02.2014 tarihli yazıları ile Kültür ve Turizm Bakanlığından talep edildiği, bu yazılara cevaben Kültür ve Turizm Bakanlığının 03.03.2014 tarihli yazısı ile 1/25.000 ölçekli çevre düzeni planı teklifinin Turizmi Teşvik Kanunun 7. maddesi uyarınca değerlendirilmek ve onaylanmak üzere ilgili kurum görüşleriyle birlikte Kültür ve Turizm Bakanlığına gönderilmesi gerektiğinin
 bildirildiği, ancak bu yazı uyarınca işlem yapılmayarak, dava konusu 1/25.000 ölçekli çevre düzeni planının 644 sayılı Kanun Hükmünde Kararnamenin 7. maddesi dayanak gösterilerek Çevre ve Şehircilik Bakanlığının 24.04.2014 tarihli oluru ile onaylandığı ve askı sürecinin tamamlanması için planın, Çevre ve Şehircilik Bakanlığının 01.05.2014 tarihli yazısı ile Kültür ve Turizm Bakanlığına gönderildiği, Kültür ve Turizm Bakanlığının 23.06.2014 tarihli itiraz yazısında; Çökertme Turizm Merkezine ilişkin planlama çalışmalarının, ödenek de aktarılmak suretiyle 2010 yılından bu yana Kültür ve Turizm Bakanlığınca yönlendirildiği, alana ilişkin planların Turizmi Teşvik Kanunu uyarınca kendileri tarafından gerçekleştirilmesi gerekirken, Bakanlığın bilgisi dışında ve görüşü dahi alınmaksızın Çevre ve Şehircilik Bakanlığınca onaylandığı şeklinde itirazlar ileri sürülmesine karşılık bu itirazların davalı Çevre ve Şehircilik Bakanlığının 28.10.2014 tarihli işlemi ile reddedildiği görülmektedir.
@@ -32,6 +34,8 @@ bildirildiği, ancak bu yazı uyarınca işlem yapılmayarak, dava konusu 1/25.0
 Dava konusu işlemin iptali yolundaki Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının yukarıda yer verilen gerekçe ile ONANMASINA …
 
 ## Danıştay 6. D. 2021/4466 E., 2022/4156 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/797506600)
 
 Danıştay Altıncı Dairesinin 29/03/2016 tarih ve E:2014/9641,K:2016/1330 sayılı bozma kararına uyularak, İdare Mahkemesince verilen kararda, dava konusu edilen nazım imar planında ilköğretim tesis alanı olarak ayrılan taşınmazın bulunduğu alanın yakın çevresinde ilköğretim alanlarının olduğu, ilköğretim tesis alanı yer seçiminde esas olan yürüme erişme mesafesi kriterinin dikkate alınmadığı, bu nedenle ilköğretim alanının yer seçiminin uygun olmadığı, söz konusu nazım imar planında ilköğretim alanı standartları mevzuatta belirtilen standartların altında olduğu anlaşıldığından dava konusu işlemin iptaline karar verilmiştir.
 
@@ -50,6 +54,8 @@ Taşınmaza getirilen kamunun ihtiyacına ayrılan ilköğretim tesis alanı fon
 
 ## Danıştay 6. D. 2019/19496 E., 2022/4029 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/786739700)
+
 İdare Mahkemesince, dava dosyasının ve mahallinde yaptırılan keşif ve bilirkişi incelemesi sonucunda düzenlenen bilirkişi raporunun birlikte değerlendirilmesinden, taşınmazın 1/25000 ölçekli Yalova İl Çevre Düzeni Planında "fuar, panayır ve festival alanı" olarak, 1/5000 ölçekli nazım imar planı ile 1/1000 ölçekli uygulama imar planında da "fuar ve çiçekçilik organize sanayi alanı" olarak belirlendiği, ölçekler arası tutarlılığın sağladığı, 1/25000 ölçekli Yalova İl Çevre Düzeni Planında öngörülen "fuar, panayır ve festival alanının" kuzeyinde bulunan devlet hastanesi ve Kazimiye Deresi ile bütünlük oluşturduğu, çevre düzeni planında öngörülen kentsel gelişme alanları içerisinde yakın çevredeki kullanımlardan farklı olarak öngörülen bu kullanım kararının tüm kentliye ve yakın çevreye hizmet verecek bir kullanım olmasının şehircilik ilkelerine aykırı olmadığı, ancak dava konusu 1/25000 ölçekli çevre düzeni planı ile 1/5000 ölçekli nazım imar ve 1/1000 ölçekli uygulama imar planı hükümlerine göre fuar alanında KAKS=0,20 değerini aşmamak koşuluyla yapı inşa edilmesinin mümkün olduğu, taşkın sahasında ise her türlü yapılaşmanın yasak olduğu dikkate alındığında, dava konusu imar
 planlarının şehircilik ilkelerine, planlama esaslarına ve kamu yararına aykırı olduğu sonucuna ulaşıldığı gerekçesiyle iptaline karar verilmiş.
 
@@ -62,6 +68,8 @@ imar planı ile 1/1000 ölçekli uygulama imar planı revizyonuna yapılan itira
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptali yolundaki ... İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı temyize konu kararının yukarıda yer verilen ek gerekçe ile ONANMASINA …
 
 ## Danıştay 6. D. 2020/4661 E., 2022/3983 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/768252300)
 
 …
 
@@ -79,6 +87,8 @@ Bu çalışmalar araştırma raporunda yer alır.” hükmü, 12. fıkrasında, 
 Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile anılan kararının kaldırılarak yukarıda özetlenen gerekçeyle dava konusu işlemin iptali yolundaki temyize konu … Bölge İdare Mahkemesi …. İdari Dava Dairesinin … tarih ve E:… K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2020/11021 E., 2022/3710 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/773544000)
 
 Dava konusu imar planlarında bulunan ''fuar alanı'' kullanım kararının önceki plan kararları ile getirildiği, dava konusu revizyon imar planlarının konusu olmadığı, dava konusu 1/25000 ölçekli revizyon nazım imar planında yer alan; ''alanda yer alacak faaliyetlerin ihtiyacı olan ticari faaliyetler yer alabilir'' hükmü ile 1/5000 ölçekli revizyon nazım imar planında yer alan; ''alanda yer alacak faaliyetlerin ihtiyacı olan ticari faaliyetler yer alabilir'' hükmü kapsamında planlama alanında yer alabilecek kullanımların belirlendiği, plan kararları ile getirilen kullanımların planların kademeli birlikteliğine uygun olduğu, söz konusu imar planı değişikliklerinin tamamen başka gerekçelerle hazırlandığı, bu nedenle fuar alanına ilişkin ilgili kurumlardan yeniden görüş alınmadığı ve daha önceden alınan kurum görüşlerinin geçerliliğini koruduğu, bilirkişi raporunda plan bütününde bir problem bulunmadığı belirtilmiş olmasına rağmen dava konusu revizyon nazım imar planlarının da konusu olmayan fuar alanı özelinde planların kademeli ilkesine uygun olmadığı kanaatine varılmasının bu raporun kendi içerisinde çelişkili olduğunu gösterdiği, dava konusu nazım imar planlarının usul ve yasaya
 uygun olduğu ileri sürülmüştür.
@@ -99,6 +109,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay İdare Dava Daireleri Kurulu 2021/3651 E., 2022/3553 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/872238000)
+
 Diğer taraftan, bölgenin özelliği, nüfus baskısı, yerleşim alanı gibi ihtiyaçlar kentlerin gelişme yönü, mekansal gelişme eğilimleri ile doğal yapay ve yasal eşikler doğrultusunda, şematik olarak yerleşme alanlarının belirlendiği ve yukarıda belirtildiği gibi davacının itiraz ettiği bu alanların mutlaka yapılaşmaya açılacağı anlamına gelmediği, bu bağlamda çevre düzeni planında gösterimi yapılan turizm, kentsel gelişme alanı, sanayi alanı vb. kullanım kararlarının bu alanların mutlaka yapılaşmaya açılacağı anlamına gelmediği, bu kapsamda çevre düzeni planının 7.2 sayılı genel hükmü çerçevesinde plan üzerinden ölçü alınarak uygulama yapılamayacağı ve çevre düzeni planında önerilen plan kararlarının kesin sınırlarının ilgili kurumlardan alınacak görüşler kapsamında belirleneceği, …
 
 …
@@ -106,6 +118,8 @@ Diğer taraftan, bölgenin özelliği, nüfus baskısı, yerleşim alanı gibi i
 Danıştay Altıncı Dairesinin temyize konu 30/12/2020 tarih ve E:2016/2373, K:2020/14080 sayılı kararının, iki numaralı hüküm fıkrasında belirtilen hususlar haricindeki kısımlarının ONANMASINA …
 
 ## Danıştay 6. D. 2018/3042 E., 2022/3510 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/807774700)
 
 …
 
@@ -127,6 +141,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay İdare Dava Daireleri Kurulu 2021/2532 E., 2022/383 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/798270900)
+
 …
 
 ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla …
@@ -142,6 +158,8 @@ olan otopark ihtiyacının parsel bünyesinde karşılanması gerektiği hususun
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin ... İdare Mahkemesinin ... tarih ve E:...
 
 ## Danıştay 6. D. 2016/13857 E., 2022/75 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/752906600)
 
 Uyuşmazlığın niteliği gereği, davacı iddiaları hukuki değerlendirme bölümünde belirtilmiştir.
 
@@ -159,6 +177,8 @@ Ayrıca, başka bir plan kapsamında verilmiş bir sanayi alanı kararının üs
 Dava konusu işlemin, Planda korunması gereken alanların gösteriminde sulak alanlara yer verilmemesi hususuna, Planın ... sayılı paftasında Melet Irmağı kıyısında Kovancı’da öngörülen küçük sanayi sitesi alanına, Planın ... sayılı paftasında İkizdere'de öngörülen sanayi alanına ilişkin kısımlarının oybirliğiyle İPTALİNE …
 
 ## Danıştay 6. D. 2021/6041 E., 2021/14089 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/735090300)
 
 …
 

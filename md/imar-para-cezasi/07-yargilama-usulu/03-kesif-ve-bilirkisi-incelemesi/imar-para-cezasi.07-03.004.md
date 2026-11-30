@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 4. D. 2023/8023 E., 2023/7314 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1052391500)
+
 Davacı şirkete ait işyerinin faaliyet gösterdiği İstanbul İli, Beşiktaş İlçesi, … Mah. … Sokak, No:… kapı sayılı yerde bulunan yapıda, yapı ruhsat ve eklerine aykırı değişiklikler yapıldığının yapı tatil tutanağıyla tespit edilmesine karşın belirlenen aykırılıklar giderilmediğinden bahisle işyeri açma ve çalışma ruhsatının iptaline ilişkin … tarih ve … sayılı işlem ile 02/02/2017 tarihli mühürleme işleminin iptali istenilmiştir.
 
 …
@@ -41,6 +43,8 @@ Bu durumda dava konusu işleme konu taşınmazda davalı idare tarafından yapı
 Temyize konu … Bölge İdare Mahkemesi ... İdare Dava Dairesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2021/9897 E., 2023/4392 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/994856600)
 
 İstanbul ili, Fatih ilçesi, ... Mahallesi, ... ada, ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ... ve ...parsel sayılı taşınmazlarda bulunan ...'da restorasyon tadilat projesine aykırı imalatlar yapıldığından bahisle, düzenlenen ... günlü, ... cilt/sahife numaralı yapı tatil tutanağı ile tespit edilen tadilat projesine aykırı imalatların kaldırılarak yapının, 3194 sayılı Kanun'un 32. maddesi uyarınca projesine uygun hale getirilmesine ilişkin Fatih Belediye Encümeninin ... günlü, ... sayılı kararı ile aynı Kanun'un 42. maddesinin ikinci fıkrası uyarınca yapı müteahhidi sıfatıyla davacı şirkete 1.143.190,59-TL idari para cezası verilmesine ilişkin Fatih Belediye Encümeninin ... günlü, ... sayılı kararı ile anılan encümen kararlarının dayanağı niteliğindeki ... günlü, ... cilt/sahife numaralı yapı tatil tutanağının iptali istenilmektedir.
 
@@ -63,6 +67,8 @@ Yukarıda özetlenen gerekçeyle kısmen davanın reddine …
 
 ## Danıştay 6. D. 2021/9527 E., 2023/4296 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/993091400)
+
 İstanbul İli, Çatalca İlçesi, … Mahallesi, … parselde ruhsatsız olarak çeşitli ebatlarda temel betonu atılmış vaziyette 21 adet ve zemin kattan ibaret 23 adet yapı yapıldığının … tarih ve … cilt/sıra numaralı yapı tatil tutanağı ile tespit edildiğinden bahisle, 3194 sayılı İmar Kanununun 32. maddesi uyarınca, taşınmazın 1/100.000 ölçekli İstanbul Çevre Düzeni Planında korunacak alanda yer aldığından bir aylık süre içinde yapıların ruhsata bağlanmasının mümkün olmadığı belirtilerek ruhsatsız yapıların yıkımına ve aynı Kanunun 42. maddesi gereğince toplam 301.038,47-TL para cezası verilmesine ilişkin … tarih ve … sayılı Çatalca Belediye Encümeni kararının iptali istenilmiştir.
 
 …
@@ -83,6 +89,8 @@ Bu durumda, yapı kayıt belgelerinin iptal edilip edilmediği, belgelerin ruhsa
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi … İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2022/8597 E., 2023/3028 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/987515500)
 
 Antalya ili, Kepez ilçesi, …Mahallesi, … ada, … parsel sayılı taşınmaz üzerinde bulunan binada ruhsat ve eki projesine aykırı imalatlar yapıldığından bahisle, tespite konu yapının, 3194 sayılı İmar Kanunu'nun 32. maddesi uyarınca ruhsatlandırılması veya ruhsatlı projesine uygun hale getirilmesi için bir ay süre verilmesine, verilen süre içerisinde ruhsatlandırılmaması veya ruhsatlı projesine uygun hale getirilmemesi durumunda yıkımına ve yıkım masraflarının yapı sahibinden tahsil edilmesine; aynı Kanun'un 42. maddesinin ikinci fıkrası uyarınca yapı sahibine 264.699,48-TL idari para cezası verilmesine ilişkin Kepez Belediye Encümeninin … tarih ve … sayılı kararının iptali istenilmiştir.
 
@@ -105,6 +113,8 @@ Dosyanın incelenmesinden; 3194 sayılı İmar Kanunu'nun geçici 16. maddesi uy
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun gerekçe eklenmek suretiyle reddi yolundaki temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 13. D. 2022/4861 E., 2023/633 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/898575300)
 
 Şanlıurfa ili, Merkez ilçesi, …Tesisleri, …Karayolu üzeri 28. Km üzerinde … sayılı bayilik lisansı kapsamında faaliyet gösteren davacıya ait akaryakıt istasyonunda yapılan denetimde lisansa esas teşkil eden belgelerde belirlenenlere aykırı sabit ya da seyyar tank, düzenek veya ekipmanı bulundurulduğundan bahisle 5015 sayılı Petrol Piyasası Kanunu'nun 19. maddesinin 1. fıkrasının (a) bendinin (3) numaralı alt bendi ile 1. fıkrasının (b) bendi uyarınca 1.225.800,00-TL idari para cezası uygulanmasına ilişkin … tarih ve … sayılı Enerji Piyasası Düzenleme Kurulu (Kurul) kararının iptali istenilmiştir.
 
@@ -131,6 +141,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin İdare Mahkemesi kara
 
 ## Danıştay 6. D. 2020/5311 E., 2022/9640 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/860102300)
+
 Osmaniye İli, Merkez İlçesi, … Köyü, … ada, … parsel sayılı taşınmazda ruhsatsız yapı yapıldığından bahisle, 3194 sayılı İmar Kanunu'nun 42. maddesi uyarınca 286.924,87-TL idari para cezası verilmesine ilişkin … tarih ve … sayılı Osmaniye İl Özel İdaresi Encümeni kararının ve ruhsatsız yapıların imar mevzuatına uygun hale getirilmesi için bir ay süre verilmesine, aksi halde yıktırılacağının bildirilmesine ilişkin Osmaniye İl Özel İdaresi İmar ve Kentsel İyileştirme Müdürlüğü'nün … tarih ve … sayılı işleminin iptali ile davacı tarafından ihtirazi kayıtla ödenen 215.194,00-TL'nin (indirimli hali) yasal faizi ile birlikte ödenmesine karar verilmesi istenilmiştir.
 
 …
@@ -156,6 +168,8 @@ değerlendirilmesinden; uyuşmazlığa konu yapıların ruhsatsız olduğunun a�
 Davanın yukarıda özetlenen gerekçeyle kısmen iptaline …
 
 ## Danıştay 6. D. 2022/1326 E., 2022/7448 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/807446700)
 
 İstanbul İli, Avcılar İlçesi,... Mahallesi, ... pafta, ... parselde bulunan 503,38 m² yüzölçümlü kat irtifakı kurulmuş "... " apartmanındaki 4 numaralı, (50/200) arsa paylı, çatı arası piyesli dairenin bulunduğu alanın Bakanlar Kurulunca alınan ... tarih ve ... sayılı Afete Maruz Bölge Kararı gereğince yıkılması üzerine, söz konusu binanın yıkımı sebebiyle uğranıldığı öne sürülen 355.620,00-TL maddi, 30.00,00-TL manevi zararın müştereken ve müteselsilen dava tarihinden itibaren işleyecek yasal faiziyle birlikte tazminine karar verilmesi istenilmiştir.
 
@@ -184,6 +198,8 @@ kapsamındaki 05/02/2018 tarihli bilirkişi raporunda belirtilen inşaat ruhsat�
 Davanın kabulüne ilişkin temyize konu ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2022/3162 E., 2022/7418 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/807441400)
 
 …
 

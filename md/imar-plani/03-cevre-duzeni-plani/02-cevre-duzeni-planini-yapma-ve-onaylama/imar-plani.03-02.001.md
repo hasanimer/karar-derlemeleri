@@ -20,6 +20,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2023/8492 E., 2025/3965 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191496700)
+
 5393 sayılı Belediye Kanununun meclisin görev ve yetkileri başlıklı 18. maddesinin 1. fıkrasının (c) bendinde: '' Belediyenin imar planlarını görüşmek ve onaylamak, büyükşehir ve il belediyelerinde il çevre düzeni planını kabul etmek. Belediye sınırları ile sınırları olan Büyükşehir Belediyelerinde il çevre düzeni planı ilgili Büyükşehir Belediyeleri tarafından yapılır veya yaptırılır ve doğrudan meclis tarafından onaylanır.'' hükmüne yer verilmiştir.
 
 …
@@ -27,6 +29,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 Davalı Mudanya Belediye Başkanlığının temyiz isteminin kabulüne, temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının, 1/5000 ölçekli nazım imar planı değişikliği yönünden konusu kalmayan dava hakkında karar verilmesine yer olmadığı yolundaki Mahkeme kararının davalı Mudanya Belediye Başkanlığı aleyhine hükmedilen yargılama giderleri ve yargılama giderlerinden olan vekalet ücretine ilişkin kısmına yönelik olarak yapılan istinaf başvurusunun reddine dair kısmının BOZULMASINA …
 
 ## Danıştay 6. D. 2019/12045 E., 2025/3758 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191416700)
 
 Çevre, Şehircilik ve İklim Değişikliği Bakanlığı tarafından 10/10/2018 tarihinde onaylanan İzmir-Manisa Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planının aşağıda ayrıntısı yazılı nedenlerle iptali istenilmektedir.
 
@@ -43,6 +47,8 @@ Hukuki dayanaktan yoksun olduğu ileri sürülen davanın ve yürütmenin durdur
 Dava konusu planın diğer kısımlarına yönelik DAVANIN REDDİNE …
 
 ## Danıştay 6. D. 2021/2685 E., 2025/703 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1145415100)
 
 …
 
@@ -62,6 +68,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2020/4753 E., 2024/3263 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1072529200)
+
 Davacı tarafından, idarenin yaptığı bir işlem nedeniyle müvekkilin mali külfete katlanmak suretiyle rapor hazırlatmasının Anayasanın ilgili maddelerine ve hak arama hürriyetine aykırı olduğu, davanın esasına girilerek bir karar verilmesi gerektiği ileri sürülmektedir.
 
 …
@@ -78,6 +86,8 @@ Kanunda plan değişiklikliği taleplerinin değerlendirilmesine ilişkin yetkil
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2023/1278 E., 2023/1275 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/999639200)
 
 …
 
@@ -97,6 +107,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin İdare M
 
 ## Danıştay 6. D. 2021/10305 E., 2023/159 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/895183300)
+
 Usule ilişkin olarak; davanın süre aşımı nedeniyle reddine karar verilmesi gerektiği, esas ilişkin olarak ise; dava konusu çevre düzeni planının şehircilik ilkelerine, planlama esaslarına ve kamu yararına uygun olduğu belirtilerek davanın reddi gerektiği savunulmaktadır.
 
 …
@@ -104,6 +116,8 @@ Usule ilişkin olarak; davanın süre aşımı nedeniyle reddine karar verilmesi
 Bu durumda, Çevre ve Şehircilik Bakanlığının …tarih ve …sayılı oluru ile onaylanan Tuz Gölü Özel Çevre Koruma Bölgesi Çevre Düzeni Planı revizyonuna ve …tarih ve …sayılı oluru ile onaylanan imar planı değişikliğine karşı son askı tarihinden itibaren 60 gün içinde dava açılması gerekirken, bu süreler geçirilerek, dava konusu imar planının uygulama işlemi niteliğinde olmayan taşınmaza yapı ruhsat verilmesi istemiyle yapılan başvuruya verilen cevap üzerine …. İdare Mahkemesi kayıtlarına 24/08/2021 tarihinde giren dilekçe ile açılan davanın süre aşımı nedeniyle incelenme olanağının bulunmadığı sonucuna ulaşılmıştır.
 
 ## Danıştay 6. D. 2018/1171 E., 2022/8950 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/906047900)
 
 …
 
@@ -123,6 +137,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2019/19242 E., 2022/6150 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/824234100)
+
 Dava konusu 1/5000 ölçekli nazım ve 1/1000 ölçekli uygulama imar planının arazinin bulunduğu bölgenin amaç ve işlevine uygun olmadığı, diğer parsellere nazaran eşitliksiz bir durum yarattığı bu nedenle iptaline karar verilmesi gerektiği, davalı idare tarafından satışa çıkartılan ... ada ... parsel sayılı taşınmazın mevcut vasfıyla 3. kişilere satılması halinde kazanılmış hak iddiaları gündeme geleceği, farklı ve yeni mağduriyetler yaratılacağı, aynı zamanda satış sonunda bölgede konut amacıyla inşaat faaliyetlerinin başlamasının da bölgenin kültür ve turizm dokusuna telafisi güç ve intkansız zararlar yaratacak nitelikte olduğu, bu nedenlerle dava konusu işlemin iptali istenilmektedir.
 
 …
@@ -137,6 +153,8 @@ Dava konusu 1/5000 ölçekli nazım imar planı yönünden davanın oy çokluğu
 
 ## Danıştay 6. D. 2018/4459 E., 2022/4971 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/799862300)
+
 Bu doğrultuda, Turizmi Teşvik Kanunun 7. maddesinde, kültür ve turizm koruma ve gelişim bölgeleri ile turizm merkezleri içinde her ölçekteki planları yapma yetkisinin Kültür ve Turizm Bakanlığına ait olduğu hüküm altına alınmış, buna karşılık çevre düzeni planı yapma yetkisine yönelik düzenlemeler içeren ve dava konusu 1/25.000 ölçekli planın onaylanmasının yasal dayanağı olarak gösterilen 644 sayılı Kanun Hükmünde Kararnamenin 7. maddesinin 1. fıkrasının (a) bendinde çevre düzeni planı yapma yetkisinin Çevre, Şehircilik ve İklim Değişikliği Bakanlığı Mekansal Planlama Genel Müdürlüğünün görevinde olduğu, aynı maddenin 3. fıkrasında ise büyükşehir belediyeleri sınırları içerisindeki çevre düzeni planlarını büyükşehir belediyelerinin, büyükşehir olmayan illerde ise Bakanlığın onaylayacağı düzenlenmiştir.
 
 …
@@ -144,6 +162,8 @@ Bu doğrultuda, Turizmi Teşvik Kanunun 7. maddesinde, kültür ve turizm koruma
 Dava konusu işlemin iptali yolundaki Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının yukarıda yer verilen gerekçe ile ONANMASINA …
 
 ## Danıştay 6. D. 2019/20580 E., 2022/3092 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/811924500)
 
 …
 
@@ -158,6 +178,8 @@ DANIŞTAY TETKİK HAKİMİ ... 'İN DÜŞÜNCESİ: 2872 sayılı Çevre Kanununu
 Açıklanan nedenlerle, ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen ... tarih ve E:... , K:... sayılı kararın yukarıda yer verilen gerekçe ile ONANMASINA …
 
 ## Danıştay 6. D. 2016/1577 E., 2021/11917 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/801071200)
 
 Dava konusu İzmir-Manisa Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planının, aşağıda ayrıntısı yazılı itirazlar ile dava dilekçesinde sayılan plan hükümleri yönünden şehircilik ilkeleri, planlama esasları ve kamu yararına aykırı olduğundan iptali gerektiği iddia edilmektedir.
 
@@ -175,6 +197,8 @@ Dava konusu A (Genel iddialar yönünden) B- 2, B- 4, B- 5, B- 7, B- 13,B- 14, B
 
 ## Danıştay 6. D. 2016/1937 E., 2021/6642 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/713956800)
+
 16.11.2015 onay tarihli İzmir-Manisa Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planı değişikliğinin iptali istenilmektedir.
 
 …
@@ -190,6 +214,8 @@ Planda gösterimi yapılan endüstriyel alanların büyük kısmının organize 
 Diğer kısımlar yönünden DAVANIN REDDİNE …
 
 ## Danıştay 6. D. 2016/1831 E., 2021/6641 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/770438100)
 
 Çevre ve Şehircilik Bakanlığının 16/11/2015 tarihli işlemiyle onaylanan İzmir-Manisa Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planının iptali istenilmektedir.
 
@@ -207,6 +233,8 @@ bölgesel nitelikte fiziki planlara uygun olarak yapmaya ve onaylamaya yetkili o
 Diğer kısımlar yönünden DAVANIN REDDİNE …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2019/355 E., 2021/2552 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/722565500)
 
 Davalı idare tarafından, Danıştay Altıncı Dairesince verilen kararın usul ve hukuka uygun bulunduğu ve temyiz dilekçesinde öne sürülen nedenlerin, kararın bozulmasını gerektirecek nitelikte olmadığı belirtilerek temyiz istemlerinin reddi gerektiği savunulmaktadır.
 

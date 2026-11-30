@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 16. HD 2026/691 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208505300)
+
 Davacı vekili dava dilekçesinde özetle; .... Ltd. Şti. ni 2011 yılında ... ile beraber kurduklarını, şirketin işleri kötü gidince 2016 yılında şirketin hisselerini ... isimli bir şahısa devir ettiklerini, şirket ortaklarımdan ...
 
 …
@@ -83,6 +85,8 @@ Yerleşik Yargıtay kararlarında da, senedin teminat senedi olduğunun bunu ile
 Usûl ve yasaya uygun İstanbul .... Asliye Ticaret Mahkemesi'nin .../03/2024 tarih ve 2018/.... E., 2024/... K. sayılı kararına karşı davacı- ... A.Ş vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2026/624 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203688600)
 
 Davacı dava dilekçesinde özetle ... İcra müdürlüğü ...E., .... İcra müdürlüğü...
 

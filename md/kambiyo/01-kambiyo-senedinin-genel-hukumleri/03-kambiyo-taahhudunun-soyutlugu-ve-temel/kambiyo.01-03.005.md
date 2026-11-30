@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 19. HD 2008/1560 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885683500)
+
 Davacı vekili, taraflar arasında düzenlenen 18.01.2004 tarihli protokol uyarınca verilen her biri 40.000 YTL bedelli beş adet çekin ödenmemesi üzerine ... 11. İcra Müdürlüğü’ nün 2006/ 1239 sayılı dosyasında genel haciz yoluyla icra takibine konulduğunu, ancak davalının itirazı üzerine takibin durduğunu, davalının aynı protokolle verdiği beheri 40.000 YTL değerindeki 4 adet çekin ise ...
 
 …
@@ -37,6 +39,8 @@ uygulanabilir nitelikteki sebepsiz zenginleşme kavramının kambiyo senetleri h
 Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere ve özellikle, davacı vekilinin son celsedeki imzalı beyanı da gözetilerek yazılı şekilde hüküm kurulmasında isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 17. HD 2008/229 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/869798600)
 
 Davalı ..., davacının geçmişe dayalı ibraz ettiği alacak tablosu ve çeklerle ilgili hesabın kapatıldığını 1999 yılı itibariyle karşılıklı olarak hesabın sıfırlandığını, takip konusu çeklerin 1999 yılı çekleri ile ilişkisi bulunmadığını, 2003 tarihli çeklere ait çek defterinin bir kısmının yaprakları imzalanarak davacıya güvene dayalı bırakıldığını, davacının da bunları kötüniyetle doldurduğunu, 5.000.000.00.YTL'lik borcun dört yıl süre ile ertelenemiyeceğini, kardeşine yapatığı satışın gerçek satış olduğunu belirterek davanın reddini savunmuştur.
 
@@ -56,6 +60,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davacı vekilinin tüm,
 
 ## Yargıtay 15. HD 2007/6385 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/860340600)
+
 Gerçekten de, TTK’nın 559.maddesi hükmü gereğince çek, sebepten soyut olarak düzenlenir. Kambiyo senedi ve bu kapsamda çek keşidecisi, çekin belli bir sebeple düzenlendiğini sebebin tamamen yada kısmen gerçekleşmediğini veya bedelinin haklı hamiline ödenmiş olduğunu ve dolayısıyle çekten ötürü borcunun bulunmadığını yasal delillerle kanıtlamakla ödevlidir. Yasal kural bu olmakla birlikte, somut olayda, bedeli uyuşmazlık konusu olan çekin düzenleme sebebinin davalı yüklenici tarafından mermer sehpa, masa için masa üstü ve ayakları imalâtı için yanlar arasında sözlü olarak düzenlenen “eser sözleşmesi” olduğu anlaşılmaktadır. Çünkü, davalı vekili 25.03.2002 tarihli cevap dilekçesinde davacıya tebliğ olunan faturaya davacının itiraz etmediğini bildirmiş ve dosya kapsamındaki 117.319 seri numaralı 23.05.2000 tarihli faturanın ise mermer imalâtı ile ilgili olduğu saptanmıştır. Diğer yandan, davalı vekilinin 18.10.2002 günlü dilekçesindeki açıklamaları da mermer imalâtı ile ilgili olarak yanlar arasında akdi ilişkinin kurulmuş olduğunu kanıtlamaktadır.
 O halde, davalı vekilinin bildirimlerine göre uyuşmazlık konusu çekin yanlar arasında yapılan eser sözleşmesi sebebiyle ve iş bedelinin ödenmesi amacıyla verildiğinin kabulü gerekir. Mahkemece, açıklanan hususlar gözden kaçırılarak yazılı şekilde davanın reddine karar verilmesi doğru olmamış ve kararın bozulması gerekmiştir.
 
@@ -64,6 +70,8 @@ O halde, davalı vekilinin bildirimlerine göre uyuşmazlık konusu çekin yanla
 SONUÇ:Yukarıda açıklanan sebeplerle davacı vekilinin temyiz itirazlarının kabulüne ve kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2006/12367 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/912257300)
 
 Mahkemece, toplanan delillere göre, davacının dava dilekçesinde ciranta davalı ... ile aralarındaki ticari ilişkinin varlığına dayanarak ve bunu ispat ederek temel borç ilişkisini kanıtlayamadığı, keşideci olan diğer davalı hakkında sebepsiz zenginleşme iddiasında bulunmadığı gibi keşideciyi sebepsiz zenginleşmediğini ispata da davet etmediği gerekçesiyle, davanın reddine, davacının % 40 tazminattan sorumluluğuna karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
 
@@ -79,6 +87,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA 
 
 ## Yargıtay 19. HD 2006/7235 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/889856100)
+
 Dava, kambiyo niteliği taşımayan çekten kaynaklanan alacağın tahsili için girişilen icra takibine yapılan itirazın iptali istemine ilişkindir.
 
 Davalı ... şirketi vekili ile Dağsan şirketi vekili çekin kambiyo niteliğinde olmadığını, icrada temel ilişki bulunmadığını belirterek davanın reddi gerektiğini savunmuşlardır.
@@ -92,6 +102,8 @@ Dava konusu çek, süresinde bankaya ibraz edilmediği için, kambiyo hukukundan
 SONUÇ:Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2006/2488 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/890001500)
 
 Davalı vekili, çeklerin yasal müracaat hakkını kaybettikten sonra bir yıllık zamanaşımı süresi içinde davanın açılmadığını bildirerek davanın reddini istemiştir.
 

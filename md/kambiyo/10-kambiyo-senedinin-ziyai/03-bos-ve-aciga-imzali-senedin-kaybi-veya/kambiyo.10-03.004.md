@@ -43,6 +43,8 @@ B)1-Davalı ... vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi ger
 
 ## İstanbul BAM 12. HD 2020/1293 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/619398300)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece,çek üzerinde davacı şirket adına atılan imzanın davacı şirket yetkilisine ait olmaması sebebiyle davanın kabulüne; İstanbul .... İcra Dairesi'nin ...
 
 …
@@ -55,12 +57,16 @@ HÜKÜM :Yukarıda açıklanan nedenlerle: Davalı-temlik alan ... vekilinin ist
 
 ## İstanbul BAM 14. HD 2020/1231 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/613033700)
+
 İNCELEME VE GEREKÇE Dava, hukuki niteliği itibariyle zayi nedeniyle çek iptaline ilişkin olup hasımsızdır. Talepte bulunulan çeklerin keşidecisi olup bu husus ihtilafsızdır. Dava dilekçesinde, davacı tarafından imzalanıp diğer unsurları boş bırakılan çekin zayi olduğu belirtilmiştir. Çekte, keşideci imzasının bulunması, yeterli olup, diğer unsurları sonradan tamamlanabileceğinden, çekin davacı tarafından keşide edildiği kabul edilmelidir. Kıymetli evrakta hakkın çeke bağlı olması nedeniyle, çekin zayi edildiği durumlarda, çeke bağlı hakkın çeksiz de ileri sürülebilmesi için TTK'nın 651. ve 652.maddelerinde hamile iptal davası açma hakkı getirilmiştir. İptal kararı alan hamil hakkını çek olmadan ileri sürebilecek ya da borçludan yeni bir senet tanzim edilmesini isteyebilecektir. Bu davayı açma hakkı hamile aittir. Çek keşidecisinin TTK'nın 757 ve 818/s.maddesi gereğince iptal davası açma hakkı bulunmamaktadır. Bu nedenle, eldeki davayı açmakta hukuki yararı yoktur. Diğer yandan, çekin istinaf isteminde olduğu gibi imzasız olduğunun kabulü halinde de kıymetli evrak niteliğinde olmayan boş çek yaprağının iptalinin istenilmesinde hukuki yarar bulunmamaktadır.
 Gerekçeli kararda, davaya konu olmayan, iddiaların yazılması maddi hata olup sonuca etkisi buunmamaktadır. Bu kapsamda keşideci davacı, elinden çıkan çek yaprağı için iptal davası açamayacağından ilk derece mahekmesi kararı isabetlidir. Açıklanan bu gerekçeyle, ilk derece mahkemesinin davanın reddi yönünde kurduğu hüküm isabetli olup, aksi yöndeki davacı vekilinin istinaf başvuru nedenleri yerinde görülmediğinden, davacı vekilinin istinaf başvurusunun HMK'nın 353/1.b.1. maddesi uyarınca esastan reddine dair aşağıdaki hüküm kurulmuştur.
 
 HÜKÜM:Gerekçesi yukarıda açıklandığı üzere; 1-HMK'nın 353/1.b.1.maddesi uyarınca davacı vekilinin istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 14. HD 2020/1229 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/612647200)
 
 İNCELEME VE GEREKÇE Dava, hukuki niteliği itibariyle, zayi nedeniyle çek iptaline ilişkin olup hasımsızdır. Talepte bulunulan çek keşidecisi olup, bu husus ihtilafsızdır. Dava dilekçesinde, davacıya ait, boş çek yapraklarının zayi olduğu, çalınan çeklerden bir tanesinin sahte imza ile keşide edilerek ibraz edildiği belirtilerek, ibraz edilen çekin iptaline, zayi olan çekler yönünden ödeme yasağı kararı verilmesi talep edilmiştir.
 
@@ -70,6 +76,8 @@ HÜKÜM:Gerekçesi yukarıda açıklandığı üzere; 1-HMK'nın 353/1.b.1.madde
 
 ## İstanbul BAM 43. HD 2020/30 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/598374000)
+
 GEREKÇE Dava, TTK'nın 818/1.s maddesi yollamasıyla aynı Kanun'un 757 vd. maddeleri uyarınca zayi nedeniyle çek iptali istemine ilişkindir. İlk Derece Mahkemesince davanın reddine karar verilmiş, karara karşı davacı vekilince istinaf başvurusunda bulunulmuştur. İstinafa incelemesi, HMK'nın 355. maddesi uyarınca, davacı vekili tarafından ileri sürülen istinaf başvuru nedenleriyle ve kamu düzeni yönüyle sınırlı olarak yapılmıştır. Dosya kapsamından, davacının kendi hesabından çek koçanı aldığı anlaşılmaktadır. Dava konusu edilen çek yaprağı boş çek yaprağı niteliğinde olduğu davacı tarafça ileri sürülmüş olmasına göre, dava konusu çek yaprağı, çek vasfını kazanmamıştır. Diğer taraftan keşideci sıfatındaki davacının, zayi davası açma hakkı da bulunmamaktadır. Zayi nedeniyle iptal davası açma hakkı, TTK 651. maddesi uyarınca, çeke bağlı alacağı olan hamile ait olup, keşideci olan davacının boş çek koçanı hakkında talepte bulunmasında hukuki yararı yoktur.
 Bu çek üçüncü şahıslarca doldurulup davacıdan alacak talep edilirse, davacının sahteciliğe dayalı menfi tespit talep hakları mevcut olup, istenilen hukuki korumanın bu şekilde sağlanması mümkün olup, eldeki davada davacının hukuki yararı bulunmamaktadır. Yukarıdaki açıklamalar doğrultusunda, davacının istinaf başvurusunun HMK'nın 353/1.b.1. maddesi uyarınca esastan reddine dair aşağıdaki karar verilmiştir.
 
@@ -77,12 +85,16 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere; 1-HMK'nın 353/1.b.1. madde
 
 ## İstanbul BAM 13. HD 2019/1295 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/529168200)
+
 DELİLLERİN DEĞERLENDİRİLMESİ: HMK'nın 355. maddesine göre istinaf incelemesi; istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırılık görüldüğü takdirde ise resen gözetilmek suretiyle yapılmıştır.Dava zayi nedeniyle kıymetli evrak (çek) iptali davasıdır. Uyuşmazlık konusu, mahkemece verilen kararın, dosya içeriğine usul ve yasaya uygun olup olmadığı noktasındadır. Davacının iddiasına göre kendi firmasına ait çekler çalınmıştır. TTK' nın 757 vd. maddelerinde yer alan kambiyo senedinin zayi nedeni ile iptal davası açma hakkı, iradesi dışında kambiyo senedi elinden çıkan kişiye yani kambiyo senedinden dolayı hak sahibi olan kişiye tanınmış bir haktır. Hak sahibi olan hamil, kambiyo senedi yerine mahkemeden alacağı zayi kararını ibraz suretiyle keşideciden haklarını talep edebilecektir. Bunun dışında çek yapraklarının boş olduğu, kambiyo senedi vasfı kazanmadığı ve (Yargıtay 11. H.D. 2014/18998E. - 2015/ 3994K), davacının hamil olmayıp, keşideci konumunda yer aldığı anlaşılmaktadır.
 Herhangi bir çekin iptalini isteme hakkının çekin hamiline ait olduğu, iddianın doğru olması ve boş çekin ele geçirenlerce doldurulması sonrasında çeke dayalı hak iddia edene karşı menfi tespit davası açılabileceğinden, bu durumda boş çek yaprağına dayanarak iptal isteminde bulunmakta ve böyle bir dava açmakta davacının hukuki yararı bulunmadığı anlaşılmaktadır. (Yargıtay 11 HD 2015/11491 E, 2016/6040 K.) Bu nedenlerle ilk derece mahkemesince kurulan hüküm ve gerekçesinde yasa ve usule aykırılık bulunmadığı gibi kamu düzenine aykırılık da görülmediğinden, davacı vekilinin istinaf başvurusunun HMK 353/1-b1 maddesi uyarınca esastan reddine karar verilmesi gerektiği kanaatine varılarak aşağıdaki hüküm kurulmuştur.
 
 HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6100 sayılı HMK' nun 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2019/798 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/511857800)
 
 İLK DERECE MAHKEMESİ KARARI:Mahkemece, 4 çek yaprağının boş olması nedeniyle çek vasfını taşımadığı, bir an için imzalı olduğu düşünüldüğünde dahi keşidecinin çek iptali davasını ikame edemeyeceği belirlediğinden; HMK 320. maddesi gereğince dosya üzerinde üzerinden yapılan inceleme neticesinde davanın reddine, dava konusu olan 60.000- TL lik çek yönünden ise bu çekin bankaya ibraz edildiği, davacı tarafça bu çek ile ilgili menfi tespit davası açıldığı ve tedbir kararı istenilmesine rağmen mahkemece verilmediği gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -96,6 +108,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusun
 
 ## İstanbul BAM 12. HD 2018/1685 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/457216500)
+
 İLK DERECE MAHKEMESİ KARARI:İlk derece mahkemesince yapılan yargılama sonucunda, kıymetli evrak kaybından kaynaklanan hasımsız iptal davası açma hakkının alacaklı sıfatını taşıyan meşru hamile ait olduğu, keşidecinin zayi nedeniyle iptal davası açma hakkının bulunmadığı, ayrıca iptali talep edilen evrakın boş çek yaprakları olduğu, boş çek yapraklarının, kıymetli evrak vasfı bulunmadığından iptalinin talep edilemeyeceği, somut olayda TTK'nın 82. maddesinin uygulama koşullarının da oluşmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
 …
@@ -108,6 +122,8 @@ Davacı vekilinin istinaf başvurusunun HMK 353(1)b-1 maddesi uyarınca ESASTAN 
 
 ## İstanbul BAM 12. HD 2018/949 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/417472400)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, çek olarak tabir edilen yaprakların gerçekte boş çek yaprakları olduğu TTK.nun 780 ve 781.maddesinde düzenlenen unsurların yazılı olmadığı bu nedenle isteme konu yaprakların çek niteliklerinin bulunmadığı buna bağlı olarak kıymetli evrak niteliğinde bulunmayan boş çek yaprakları için zayi nedeniyle iptal davası açmakta davacının hukuki yararının bulunmadığı gibi dilekçedeki anlatıma göre davacının yetkili hamil sıfatının da bulunmadığı, üçüncü kişilerin boş çek yapraklarını bulup doldurmaları halinde zayi nedeniyle iptal davası açma hakkını bahşetmeyeceği, böylesine bir durumun gerçekleşmesi halinde hak iddia edene karşı menfi tespit davasının açılabileceği, dava şartı yokluğunun mahkemece her aşamada resen gözetilmesi gerektiği belirtilerek davacının dava açmakta hukuki yararının bulunmaması gerekçesiyle HMK.nun 114(1)/h maddesinin yollamasıyla HMK.nun 115(2)maddesi uyarınca davanın dava şartı yokluğu nedeniyle usulden reddine karar verilmiştir.
 
 …
@@ -119,6 +135,8 @@ GEREKÇE :Davacının istemi; bankadan aldığı ancak henüz kullanmadan kaybet
 Davacı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2018/121 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/393317200)
 
 GEREKÇE: Gebze 2. Asliye Hukuk Mahkemesi'nin 2014/138 Esas, 2014/364 Karar sayılı dosyasının incelenmesinde; davacı .... Ltd. Şti 03.03.2014 tarihinde dava konusu çek dahil olmak üzere 25 adet boş çek yaprağının çalındığı için iptali davası açıldığı, ilanların yapıldığı, 05/03/2014 tarihli karar ile çeklerin iptaline karar verildiği anlaşılmıştır.
 

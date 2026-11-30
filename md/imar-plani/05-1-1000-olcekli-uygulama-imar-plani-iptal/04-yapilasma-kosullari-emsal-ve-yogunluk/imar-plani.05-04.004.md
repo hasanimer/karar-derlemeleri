@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2022/6131 E., 2025/1650 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1153905600)
+
 Davacı şirket tarafından, Trabzon ili, Vakfıkebir ilçesi, ... Mahallesi ... ada, ... parsel sayılı taşınmazına ilişkin olarak Vakfıkebir Belediye Meclisinin ... tarih ve ... sayılı kararıyla kabul edilen 1/1000 ölçekli uygulama imar planı değişikliğinin Trabzon Büyükşehir Belediye Meclisinin ... tarih ve ... sayılı kararı ile iptal edilmesi nedeniyle taşınmazı için verilmiş olan ... tarih ve ... sayılı ve ... tarih ve ... sayılı yapı ruhsatının davalı idarenin ... tarih ve ... sayılı işlemiyle iptal edilerek yapı tatil zaptı düzenlendiği, ... İdare Mahkemesi'nin E:... sayılı dosyasından açılan davada verilen yürütmenin durdurulması isteminin reddine dair karara yapılan itiraz üzerine ... Bölge İdare Mahkemesi ... İdari Dava Dairesi tarafından yürütmenin durdurulması isteminin reddine ilişkin karar kaldırılarak ... tarihinde yürütmenin durdurulmasına karar verildiği, bu karar üzerine davalı idare tarafından yeniden … tarih ve … sayılı yapı ruhsatının düzenlendiği, devam eden yargılamada ...
 İdare Mahkemesinin… tarih ve E: …, K:… sayılı kararıyla davanın reddine karar verildiği, bu karar üzerine davalı idarenin … tarih ve … sayılı işlemi ile yapı ruhsatının iptaline karar verilerek yapı tatil zaptı düzenlenmek suretiyle inşaatın ikinci kez durdurulduğu, istinaf başvurusu üzerine ... Bölge İdare Mahkemesi ... İdari Dava Dairesi'nin E:..., K:... sayılı kararı ile Trabzon Büyükşehir Belediye Meclisinin … tarih ve … sayılı kararı ile Vakfıkebir Belediyesince verilen yapı ruhsatının iptaline ilişkin … tarih ve … sayılı işlemin iptaline karar verildiği, bu kararın gereği olarak davalı idare tarafından … tarih ve … sayılı işlemin de iptal edilmesi gerekirken bunun yapılmadığı, … tarih ve … sayılı işlemin iptali istemiyle ... İdare Mahkemesi'nin E:... sayılı dosyasında açılan davada ... Bölge İdare Mahkemesi ... İdari Dava Dairesince yürütmenin durdurulmasına, ... İdare Mahkemesince de işlemin iptaline karar verildiği, davalı idare tarafından davacı şirkete 19/04/2019 tarihinde yapı ruhsatının verildiği, ...
 İdare Mahkemesinin E:..., K:... sayılı dosyasında iptaline karar verilen işlem nedeniyle taşınmazındaki inşaatın 23/02/2018-19/04/2019 tarihleri arasında hukuka aykırı olarak durdurulduğundan bahisle inşaat maliyet farkı, ticari kazanç kaybı ve kira kaybı nedeniyle oluşan maddi zararlarına karşılık ıslah edilmek suretiyle talep edilen 1.975.000,00-TL maddi tazminatın dava tarihinden itibaren işleyecek yasal faizi ile birlikte ödenmesine karar verilmesi istenilmiştir.
@@ -46,6 +48,8 @@ Kararın, inşaat maliyet farkının tazmini istemine ilişkin kısmının BOZUL
 
 ## Danıştay 6. D. 2024/1397 E., 2025/1282 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1151899500)
+
 Denizli ili, ... Mahallesi, ... ada, ... sayılı parsel üzerinde inşa edilen taşınmazın yıkımı sonucunda uğranıldığı ileri sürülen 253.596,00-TL zararın tazmini istenilmiştir.
 
 …
@@ -63,6 +67,8 @@ Danıştay Altıncı Dairesinin 02/05/2018 tarih ve E:2013/6254, K:2018/4025 say
 Yukarıda özetlenen gerekçeyle davanın ... TL'lik kısmının kabulüne, fazlaya ilişkin ... TL'lik kısmının reddine ilişkin temyize konu ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2025/692 E., 2025/1084 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1172641200)
 
 Şanlıurfa ili, ... ilçesi, ... Mahallesi, ... ada ... (yeni ... ada, ... ve ... ile ... ada ...) parsel sayılı taşınmaza ilişkin olarak 09/04/2021 tarih ve 3804 sayılı Cumhurbaşkanı kararı ile onaylanan 1/5000 ölçekli nazım ve 1/1000 ölçekli uygulama imar planının iptali istenilmiştir.
 
@@ -104,6 +110,8 @@ Dava konusu İstanbul İli, Kartal İlçesi, ... Mahallesi, ... ada, ... parsel 
 
 ## Danıştay 6. D. 2021/10799 E., 2025/299 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1154401000)
+
 Mülkiyeti hazineye ait İzmir ili, Menderes ilçesi, ... Mahallesi, ... ada, ... ve ... parsel sayılı taşınmazlara ilişkin Özelleştirme İdaresince hazırlanan ve 12.11.2021 tarihli ve 31657 sayılı Resmi Gazete'de yayımlanan 11.11.2021 tarihli, 4769 sayılı Cumhurbaşkanı kararı ile onaylanan 1/5000 ölçekli nazım imar planı ve 1/1000 ölçekli uygulama imar planının iptali istenilmektedir.
 
 …
@@ -121,6 +129,8 @@ tamamının E:1.50, H:15.50 metre yapılaşma koşullu belediye turistik tesis a
 1\. 2577 sayılı İdari Yargılama Usulü Kanununun "İvedi Yargılama Usulü" başlıklı 20/A maddesi kapsamında kalan dava konusu işlemlerin İPTALİNE …
 
 ## Danıştay 6. D. 2023/3660 E., 2025/59 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1137459000)
 
 Adana ili, Çukurova ilçesi, ... ada, ... parsel sayılı taşınmazı kapsayan alanda Adana Büyükşehir Belediye Meclisi'nin ... tarih ve ... sayılı kararıyla onaylanan 1/5000 ölçekli nazım imar planının iptali istenilmiştir.
 
@@ -165,6 +175,8 @@ Uyuşmazlıkta, 3 numaralı plan notunda Bayındırlık ve İskân Bakanlığın
 Dava konusu işlemin 1 numaralı plan notu bakımından iptali, diğer kısımları bakımından davanın reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurularının reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:...... K:... sayılı kararının …
 
 ## Danıştay 6. D. 2023/4723 E., 2024/7766 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1135323100)
 
 …
 

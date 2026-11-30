@@ -128,6 +128,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2022/8585 E., 2025/5375 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202388700)
+
 Yeni Mamak Kentsel Dönüşüm ve Gelişim Proje Alanı 6. Etap, ... ada, ... sayılı parsel ve çevresine ilişkin Ankara Büyükşehir Belediye Meclisi'nin ... tarih ve ... sayılı kararı ile onaylanan 1/1000 ölçekli uygulama imar planı değişikliğinin iptali istenilmiştir.
 
 …
@@ -147,6 +149,8 @@ Bakılan uyuşmazlıkta, üst ölçekli 1/5000 revizyon nazım imar planında ''
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun gerekçeli reddi yolundaki temyize konu Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:...
 
 ## Danıştay 6. D. 2025/179 E., 2025/4839 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194852800)
 
 Tunceli ili, ..., ... Mahallesi, ... ada ve ..., ... ve ... parsel sayılı taşınmazları kapsayan alanda Tunceli Belediye Meclisinin ... tarih ve ..., ... sayılı kararı ile kabul edilen 1/5000 ölçekli ilave ve revizyon nazım imar planı, 1/1000 ölçekli ilave ve revizyon uygulama imar planı ile bu planlara yapılan itirazların reddine ilişkin Tunceli Belediye Meclisinin ..., ... tarihli ... sayılı kararlarının iptali istenilmiştir.
 
@@ -169,6 +173,8 @@ Bu durumda, dava konusu 1/1000 ölçekli uygulama imar planı revizyonunun dayan
 Dava konusu işlemin yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun gerekçe ekleyerek reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının 1/1000 ölçekli revizyon uygulama imar planının 10 metre enkesitli taşıt yoluna ilişkin kısmının oyçokluğuyla, diğer kısımlarının oybirliğiyle BOZULMASINA …
 
 ## Danıştay 6. D. 2022/1910 E., 2025/4836 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194755500)
 
 Tunceli ili, Merkez, ... Mahallesi, ... ada, ... parsel sayılı taşınmazı kapsayan alanda Tunceli Belediye Meclisinin...tarih ve ... sayılı kararıyla kabul edilen 1/5000 ölçekli ilave ve revizyon nazım imar planı, 1/1000 ölçekli ilave ve revizyon uygulama imar planına yapılan itirazın reddine ilişkin Tunceli Belediye Meclisinin ... tarih ve ... sayılı kararının iptali istenilmiştir.
 
@@ -196,6 +202,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2025/3672 E., 2025/4561 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189081700)
+
 Samsun ili, Terme İlçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmazın bulunduğu alanda 3194 sayılı İmar Kanununun 18. maddesi uyarınca parselasyon yapılmasına ilişkin Samsun Büyükşehir Belediye Encümeninin ...tarih ve ... sayılı kararının iptali istenilmiştir.
 
 …
@@ -215,6 +223,8 @@ Bu durumda, uygulama imar planı revizyonunun yürürlüğe girdiği tarihten it
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi... İdari Dava Dairesinin ... tarih ve E:...
 
 ## Danıştay 6. D. 2021/7420 E., 2025/4268 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191411000)
 
 Malatya İli, Akçadağ İlçesi, ... Mahallesi, ... ve ... parsel sayılı taşınmazları kapsayan alanda 3194 sayılı İmar Kanununun 18. maddesi uyarınca Akçadağ Belediye Encümeninin ... tarihli, ... sayılı kararıyla onaylanan parselasyon işlemi ile dayanağı 1/1.000 ölçekli uygulama imar planı ve 1/5.000 ölçekli nazım imar planının kabulüne dair Malatya Büyükşehir Belediye Meclisinin ... tarih ve ... sayılı kararının iptali istenilmiştir.
 
@@ -239,6 +249,8 @@ Bu durumda, büyükşehir belediyesinin görev alanına girmeyen plan ve projele
 Davanın reddine dair İdare Mahkemesi kararına karşı yapılan istinaf başvurularının reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:... K:... sayılı kararının, dava konusu 1/5000 ölçekli nazım imar planı yönünden ONANMASINA …
 
 ## Danıştay 6. D. 2021/1286 E., 2025/4081 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188076100)
 
 Afyonkarahisar ili, Dazkırı ilçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmaza yönelik olarak akaryakıt servis istasyonu alanı, LPG satış istasyonu, depolama tesisleri, toplu işyerleri, ticaret ve konaklama kullanımı amaçlı 1/5000 ölçekli nazım imar planı ve 1/1000 ölçekli uygulama imar planı teklifinin reddine ilişkin ... tarihli, ... sayılı Dazkırı Belediye Meclisi kararının iptali istenilmiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2026/478 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205041900)
+
 Dava, ipoteğin paraya çevrilmesi yoluyla takip nedeniyle borçlu olunmadığının tespiti istemine ilişkindir.
 
 Mahkemece davacı ...'in davası bakımından tefrik kararı verilerek her iki davacı açısından ayrı ayrı yargılama yapılarak karar verilmiş, kararların istinafı üzerine İstanbul BAM 14. Hukuk Dairesinin 2021/1193 esas 2024/1351 karar sayılı ilamı ve Dairemizin 2022/38 esas 2024/1486 karar sayılı ilamları ile, her iki davanın birlikte görülmesi gerektiğinden bahisle ilk derece mahkemesi kararları kaldırılmış olup, mahkemece kaldırma kararları doğrultusunda davalar birleştirilerek işbu istinaf incelemesi konusu karar verilmiştir.
@@ -36,6 +38,8 @@ tasfiyesini ve bankanın ipotek meblağını dilediği borçtan mahsup etmekte m
 
 ## İstanbul BAM 12. HD 2025/403 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1125909800)
+
 İLK DERECE MAHKEME KARARI:İstanbul Anadolu 6. Asliye Hukuk Mahkemesi'nin 11/05/2017 tarihli 2015/93 E. 2017/145 K. Sayılı davanın reddine ilişkin kararının İstanbul BAM 16. Hukuk Dairesi'nin 2017/5737-3811 sayılı 18/12/2017 tarihli kararıyla, davaya bakma görevinin asliye ticaret mahkemesine ait olduğu gerekçesiyle kaldırılmasına karar verilmesi üzerine dosya İstanbul Anadolu 1.
 Asliye Ticaret Mahkemesi'ne gönderilmiştir.Mahkemece; davacı adına kayıtlı taşınmazlar üzerine davalı banka lehine 320.000-TL ve 500.000-TL teminat bedelli iki adet ipotek tesis edildiği, ipotek senetlerinde ...bank A.Ş. tarafından...Ltd.Şti.'ne doğmuş, doğacak, asaleten ve kefaleten tüm borçların teminat altına alındığı, davacının, ipotek işlemi için vekiline kendisi adına kefil olma yetkisi verilip verilmemesinin dava konusu uyuşmazlık bakımından bir öneminin olmadığı, ipotek senetlerinin incelenmesinde ipoteklerin paraya çevrilmesi yoluyla takibe başlandığı tarihi itibariyle geçerli olarak kuruldukları ve hukuki sonuçlarını doğurdukları, dava dışı şirketin dava tarihi itibariyle banka ile farklı tarihlerde toplam 8.850.000-TL tutarlı Genel Kredi Sözleşmesi imzalandığı, bu sözleşmelere istinaden davacı banka tarafından asıl borçlu ...
 Şti. ne kredili mevduat hesabı, borçlu cari hesap kredisi ve çek kredisi kullandırıldığı, banka tarafından 17/07/2014 tarihinde hesabı kat edilmek suretiyle asıl borçlu şirkete ve ipotekli taşınmaz maliklerine ihtarname düzenlendiği, dava tarihi itibariyle davacı bankanın toplam 232.515,52-TL alacağı bulunduğu, ayrıca çek hesabı nedeniyle 15.680-TL'lik tutarın depo edilmesini talep edebileceği, yine banka ile dava dışı...Şti.nin ....A.Ş.'ye olan kefaleti nedeniyle yapılan incelemede; davalı banka tarafından dava dışı...A.Ş.'ye farklı tarihlerde toplam 14.500.000-TL kredi sözleşmeleri akdedildiği, dava dışı asıl borçlu ....Şti.nin ... şirketine olan kefaletinden dolayı dava tarihi itibariyle 187.252,61-TL asıl alacak ve 38.219,27-TL işlemiş faiz ve fer'ileri toplamı 225.471,38-TL bankaya borçlu bulunduğu, davacının vermiş olduğu ipotek teminatının ...Ltd.Şti.nin kredi borçlarını, hem de...Ltd.Şti.nin dava dışı...A.Ş.'nin kredi borçlarına kefaletini kapsadığı, bu iki firmanın dava tarihi itibariyle davalı bankaya borcu bulunduğu, ipoteğin fekki şartlarının oluşmadığı gerekçesiyle davanın reddine karar verilmiştir.
@@ -45,6 +49,8 @@ Asliye Ticaret Mahkemesi'ne gönderilmiştir.Mahkemece; davacı adına kayıtlı
 HÜKÜM:Yukarıda açıklanan nedenlerle:Davacı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2025/228 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117763200)
 
 Davacı vekili, taraflar arasında süregelen ticari ilişki olduğunu, davalı tarafa cari hesap borcunu ödemesi talepli Gaziosmanpaşa 11. Noterliğinde düzenlenen 26.08.2019 tarih ... yevmiye sayılı ihtarname gönderildiğini, borcun ödenmemesi üzerine Adana 11. İcra Müdürlüğü'nün 2019/14982 sayılı dosyası ile ipoteğe dayalı ve ipoteği aşan kısım için Adana 7.
 
@@ -63,6 +69,8 @@ sunulmadığı, her ne kadar davalı tarafından, davacının sunduğu 23/01/201
 
 ## İstanbul BAM 16. HD 2024/1286 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1054940500)
+
 DAİREMİZİN İKİNCİ KARARI: Dairemizin 27/04/2022 tarihli 2022/149 E. - 2022/725 K. sayılı kararıyla; "...İlk derece mahkemesince yargılama sırasında borcun ödendiğinden bahisle, konusuz kalan davanın esası hakkında karar verilmesine yer olmadığına karar verilmişse de, asıl davada talep edilen icra inkar tazminat miktarı ile, taraflara yüklenecek yargılama giderleri ve vekalet ücretleri yönünden, her bir davalının takip ve dava tarihinde borçlu oldukları miktarın tespiti gerekmekle, mahkemece alınan bilirkişi raporu asıl ve birleşen dava yönünden yeterli inceleme içermediğinden, ve Dairemizin 20/11/2020 tarihli kararının gereği yerine getirilmediğinden, davalılar-birleşen davada davacı vekilinin istinaf başvurusunun sair sebepler bu aşamada incelenmeksizin kabulüne, mahkeme kararının kaldırılmasına, dosyanın Dairemizin kararında işaret edilen hususlarda asıl ve birleşen dava yönünden yargılamaya devam edilerek, yeni bir heyetten rapor alınarak hasıl olacak sonuca göre karar verilmek üzere mahkemesine gönderilmesine" karar verildiği görülmüştür.KALDIRMA SONRASI MAHKEME KARARI: Kocaeli 1. Asliye Ticaret Mahkemesi'nin 20/09/2023 tarihli 2022/267 E. - 2023/475 K. sayılı kararıyla; "...
 İstanbul BAM 16. Hukuk Dairesinin 2017/6042 esas - 2020/1973 karar sayılı ilamı ve Yine Dosya içerisinde bulunan icra dosyalarının incelenmesinde; davacı alacaklının Kocaeli 7. İcra Müdürlüğünün 2014/8298 sayılı dosyası ile 12/09/2014 tarihinde, borçlu Güngörler Ltd. Şti. Ve ipotek veren taşınmaz maliki ... aleyhine "İpoteğin Paraya Çevrilmesi" yoluyla takip başlattığı, icra dosyasında bulunan resmi senet örneği ile tapu kayıtlarından üç adet bağımsız bölüm üzerinde 300.000,00TL limitli ipotek konulduğu anlaşılmıştır. İİK 145/1 maddesi gereğince "Rehinle temin edilmiş bir alacağın borçlusu iflasa tabi şahıslardan olsa bile alacaklı yalnız rehnin paraya çevrilmesi yoluyla takip yapabilir. Ancak rehnin tutarı borcu ödemeye yetmezse alacaklı kalan alacağını iflas veya haciz yoluyla takip edebilir " hükmü gereğince, davacının ancak ipoteği aşan borç miktarı yönünden ilamsız takip yapması mümkün bulunmaktadır.
 Davacı taraf ise ipotek limiti ile teminat altına alınan miktarı mahsup etmeden, dava konusu haciz yolu ile takip ile birlikte aynı gün aynı miktarda aynı alacağa ilişkin rehnin paraya çevrilmesi yolu ile takip başlatılmış olup, takip talebinde, "tahsilde tekerrür olmamak kaydı" konulmasının sonuca etkisi bulunmamaktadır. Buna rağmen dava tarihinden sonra tahsil edilmek suretiyle infazen kapatılan takip dosyasına konu itirazın iptali davası açmada hukuki yararı bulunduğu, ancak teminat mektupları usulsüz olarak para çevrilmiş olduğundan birleşen dosyada davacı şirketin teminat mektuplarından dolayı borçlu olmadığı, bu durumda davalı şirketin alacağın ipotek bedelinin altında kaldığı dosya kapsamında alınan bilirkişi raporlarından anlaşılmakla asıl dosya bakımından itirazın iptali davasının reddine, birleşen dosya bakımından menfi tespit davasının kabulüne" karar verildiği görülmüştür.
@@ -72,6 +80,8 @@ Davacı taraf ise ipotek limiti ile teminat altına alınan miktarı mahsup etme
 H Ü K Ü M : Yukarıda açıklanan gerekçe ile:1-Asıl davada davacı-birleşen davada davalı vekilinin istinaf isteminin KISMEN KABULÜNE, KISMEN REDDİNE,2-6100 sayılı HMK.'nın 353/1-b-2 maddesi gereğince KOCAELİ 1. ASLİYE TİCARET MAHKEMESİ'nin 20/09/2023 tarihli 2022/267 E. - 2023/475 K. sayılı kararının KALDIRILMASINA …
 
 ## Sakarya BAM 7. HD 2024/1201 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1066965900)
 
 Davacı vekili dava dilekçesinde özetle; davalı tarafından müvekkili aleyhine Kocaeli 4.
 
@@ -116,6 +126,8 @@ bankanın yükümlülüğünde olduğundan KGF tarafından davadan sonra yapıla
 
 ## İstanbul BAM 12. HD 2024/88 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/989820300)
+
 İLK DERECE MAHKEME KARARI: Mahkemece,ipotek sözleşmesinin 1. maddesine göre, kredi asıl borçlusunun asaleten ve kefaleten doğmuş doğacak tüm kredi borçları, bunların faiz, komisyon, ücret, vergi, resim, harç, fon ve bunlara terettüp eden her türlü ceza ve gecikme cezalarını kapsadığı,..140 numaralı ticari kredinin ipotek ile teminat altına alındığı; davalının, 06/05/2016 tarihinde 36 ay vadeli 51.000-TL ticari kredi verdiği, her bir taksit tutarının 1.875,82-TL olduğu; 06/01/2017'ye kadar ilk 8 taksitinin ödendiği, geriye 28 taksit kaldığı ve anapara bakiyesinin 42.046,65-TL olduğu, kredi asıl borçlusunun vefat tarihi olan 10/11/2016 tarihini takip eden 90 gün sonra, 10/02/2017 tarihinde hesabın kat edildiği;
 17/02/2017 ve 07/03/2017 tarihli her biri 1.860-TL'lik iki ödemenin yapıldığı; borcun tasfiye tarihi olan 30/03/2017 tarihine kadar başka bir taksit olmaması sebebiyle, bankanın krediden tahsil edebileceği ve ipotekli taşınmaz malikinden kredi için talep edebileceği tutarın anaparasının 39.671,56-TL olduğu; genel kredi sözleşmelerinde erken ödeme indirimi veya cezası ile ilgili özel bir hüküm bulunmadığı, 51. maddede sebebe bağlı olmaksızın bankanın keşide edeceği ihtarname ile hesabın kat edilebileceğinin düzenlendiği; kredinin kat edildiği 10/02/2017 tarihinde muaccel olduğu kabul edilmekle birlikte kat ihtarının borçluya tebliğ edilemediği; davacının davalıdan 40.159,38-TL tahsil etmesi gerekirken, 1.396,62-TL fazla yani 41.556-TL tahsil ettiği, tüketici kredilerinin de ipotek kapsamında kaldığından 57385601 numaralı KMH'dan kullandığı bireysel kredi borcunun da ipotekle temin edildiği;
 KMH dan 135,95-TL fazla,kredi kartı alacağından 95,19-TL fazla tahsilat yapıldığı, ipotek sözleşmesinde çek kanuni karşılık tutarının banka tarafından ödenmesi halinde ipotek malikinin bundan sorumlu olacağına dair hüküm bulunmadığı, tazmin olan çeklerin de, borçlunun ölüm tarihinden sonra olduğu, bir kişinin ölümünden sonra kredi sözleşmesi yapması mümkün olmadığından, bu alacağın doğmadığından ipotekle de karşılanamayacağı,davacıdan haksız olarak 8.643,03-TL tahsil edildiği; tazmin olmamış iki adet çek yaprağından kaynaklandığı anlaşılan 2.820-TL’lik gayri nakdi risk için her ne kadar, davacı delili olan borç bildirim yazısında ipotek malikinin sorumluluğu dolayısıyla bu tutarın ödenmesini talep edilmişse de, yine davacı delili olan 30/03/2017 tarihli dekontta bedelin vadesiz hesaba yatırıldığının görüldüğü, bu bedel için davalıdan rehin blokaj talimatı da alındığı, ilgili tutarın davacı tarafından ipotekli taşınmaz maliki sıfatından dolayı değil ilgili tutar için gayri nakdi risklere nakdi teminat vermek için yatırıldığının anlaşıldığı, sonuç olarak, ipotek sözleşmesinin geçerli bir sözleşme olduğu, davalı bankanın, davacıdan, ipotek maliki sıfatıyla 60.043,42-TL tahsil etmesi
@@ -126,6 +138,8 @@ gerekirken, 70.319,22-TL tahsil ettiği, davacıdan 10.275,80-TL fazla tahsilat 
 HÜKÜM: Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin istinaf başvurusunun HMK 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Sakarya BAM 7. HD 2023/312 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/873757500)
 
 Davacı vekili dava dilekçesinde özetle; davalı tarafından davacı aleyhine Kocaeli 4.
 
@@ -142,6 +156,8 @@ Davalı vekili cevap dilekçesinde özetle; davacının iddialarının asılsız
 Taraflardan beyanlarda geçen taşınmaz tapu bilgileri sorulup tesbit edildikten sonra, ipotek konulan taşınmazların tapu kayıtları, ipotek tesis ve terkin belgeleri dosyaya celp edilip incelenmesi ile, davalı tarafından senedin asıl ilişkinin teminatı olarak verildiği iddia edildiğinden davalı lehine konulan ipoteğin davalı alacaklı tarafından kaldırılmasının dava konusu senet ile ilgisinin tesbit edilmesi gerekirken bu hususlarında araştırılmaması isabetli olmamıştır.
 
 ## Ankara BAM 21. HD 2023/150 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/875248400)
 
 Davalılar ..., ..., ..., ... ve ... vekili davaya cevap dilekçesinde; yönetim kurulu üyelerinin sorumlulukları hakkında açılacak davaların zarar ve faili öğrenmeden itibaren 2 yıl ve olaydan itibaren en fazla 5 yıllık süre ile zaman aşımına tabii olduğunu, davaya konu kredilerin 1997 yılında kullandırıldığını, davanın ise Haziran 2003 tarihinde açıldığını, buna göre davanın zaman aşımına uğradığını olayın cezai müstelzim bir fiil olmadığını ortada davalılar hakkında açılmış bir ceza davası bulunmadığını, müvekkillerinin dava konusu işlemlerin yapıldığı sırada memur olarak görevde bulunduklarını, Anayasa'nın 129. maddesine göre memurların görev sırasında verdikleri kararda dolayı dava edilemeyeceğini, davaya konu kredilerin gerekli incelemeden geçerek banka ve yöneticiler hakkında ibra kararları verildiğini, davayı haklı göstermek için belge sunulmadığını, davacı bankanın davaya konu işlem bakımından harç muafiyeti bulunmayıp dava harcının ödenmesi gerektiğini, davalılar hakkında tamamen aynı iddia ve gerekçelerle her bir kredi için ayrı mahkemelerde dava açıldığını, dava dosyalarının birleştirilmesi gerektiğini belirterek davanın reddine karar verilmesini istemiştir.
 

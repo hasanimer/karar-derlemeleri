@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2023/5705 E., 2025/906 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1146603900)
+
 Edirne ili, Enez ilçesi, ... Mahallesi, ... pafta, ... ada, ... parsel sayılı taşınmazda ruhsat ve eklerine aykırı yapılan tadilatların, 3194 sayılı İmar Kanununun 32. maddesi uyarınca yıktırılmasına ve aynı Kanunun 42. maddesi uyarınca para cezası verilmesine ilişkin ... tarih ve ... sayılı Enez Belediye Encümeni kararının yıkıma ilişkin kısmı ile yapı 30 gün içerisinde mevzuata uygun hale getirilmediği takdirde, Belediye tarafından aykırılıkların giderilerek masrafların % 20 fazlasıyla tahsil edileceğinin bildirilmesine ilişkin ... tarih ve ... sayılı Enez Belediyesi Fen İşleri Müdürlüğü işleminin iptali istenilmiştir.
 
 …
@@ -47,6 +49,8 @@ Yukarıda özetlenen gerekçeyle davanın reddine ilişkin temyize konu ... İda
 
 ## Danıştay İdare Dava Daireleri Kurulu 2024/1881 E., 2025/460 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159658900)
+
 …
 
 ... ili, ... ilçesi, ... Mahallesi, ... pafta, ... ada, ... parsel sayılı taşınmazlar üzerinde bulunan yapılar hakkında düzenlenen ...tarih ve ..., ..., ... ve ... belge numaralı yapı kayıt belgelerinin iptal edilmesine ilişkin ... Valiliği Çevre ve Şehircilik İl Müdürlüğü işlemlerinin iptali istemiyle açılan davalarda, davanın reddine karar verildiğinden söz konusu taşınmazlara ilişkin 4 adet yapı kayıt belgesinin düzenlenmesi talebiyle yapılan başvuru sırasında ödenen toplam 421.646,99-TL yapı kayıt belgesi bedelinin, ödeme tarihi olan 17/09/2018 tarihinden itibaren işleyecek yasal faizi ile birlikte iade edilmesi istemiyle yapılan 23/09/2021 tarihli başvurunun reddedilmesine ilişkin ...
@@ -64,6 +68,8 @@ Bu durumda, yapı kayıt belgesi düzenlenemeyecek yapılar hakkında verilen ya
 Anılan kararın davanın reddine ilişkin kısmının ONANMASINA oybirliğiyle …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2024/572 E., 2025/59 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159248500)
 
 Antalya ili Kepez ilçesi ... Mahallesi ... ada ... parsel ... no'lu bağımsız bölümde bulunan taşınmazda 3194 sayılı Kanun'a aykırı uygulamalar yapıldığından bahisle taşınmazın maliki olan davacı hakkında 264.699,48 TL idari para cezası tatbik edilmesine ve söz konusu uygulamaların yıkılmasına ilişkin tesis edilen ... tarih ve ... sayılı Belediye Encümen kararının iptali istenilmiştir.
 
@@ -91,6 +97,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin İdare Mahkemesi kara
 
 ## Danıştay 6. D. 2018/5259 E., 2024/7589 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131019200)
+
 Yapı Kayıt Belgesi Verilmesine İlişkin Usul ve Esaslar" başlıklı Tebliğin 8. maddenin 2. fıkrasındaki, yatırılan bedelin geri alınmayacağı ibaresinin idari bir yaptırım olduğu ve tebliğ ile düzenlenmesinin mümkün olmadığı, 4. maddenin 1. fıkrasının 5. bendinde yer alan "...31.12.2017..." tarihinin eşitliğe aykırı olduğu, zira bu tarihten sonra yapımına başlanan, kanun ve tebliğe kadar yapılan yapılar için belge verilmemesinin eşitlik ilkesi ile bağdaşmayacağı, 5. maddenin 1. fıkrasının b bendinin 5 numaralı cümlesindeki "lüks binalardan" ibaresinden kastedilenin ne olduğunun anlaşılamadığı, hastaneler ile lüks binaların bir tutulmasının da sosyal devlet anlayışı ile bağdaşmadığı, 5. maddenin 2. fıkrasının a bendinde belirsizliklerin bulunduğu, yapı ruhsatı bulunduğu halde yapı kullanma izni belgesi bulunmayan yapılardan bahsedilmediği, bedele eşit olarak katılım zorunluluğunun adaletsizlik olduğu, zira her bağımsız bölümün ekonomik değerinin farklı olduğu, 6. maddenin 2. fıkrasında yer alan “geçici olarak” ibaresinin mevzuata aykırı olduğu, verilen yapı kayıt belgesinin sağladığı imkanların daimi olması gerektiği, 6. maddenin 3. fıkrasının eşitlik ilkesine aykırı olduğu, yakın
 zamanda yapısı yıkılan veya ceza ödeyen vatandaşlar açısından adaletsizlik oluştuğu, yine 3194 sayılı Kanunun 42. maddesi uyarınca para cezalarının denetim şirketine veya yapı sahibine uygulandığı halde, Tebliğ ile getirilen düzenlemelerde yapı denetim şirketlerinin durumunun düzenlenmediği, 6. maddenin 8. fıkrasının mevzuata aykırı olduğu, zira yapı kullanma izin belgesi alınmadan işyeri açma ve çalışma ruhsatı düzenlenemeyeceği, 7. maddesinin 1 numaralı bendinde taksitlendirme imkanı tanınırken 4 numaralı bendinde tanınmamasının eşitliğe aykırı olduğu, 9. maddenin 1. fıkrasının son cümlesinde sorumluluğun maliklere bırakılmasının hukuka aykırı olduğu, zira doğacak zarardan idarelerin sorumlu olması gerektiği, 10. maddenin 2. fıkrasında yer alan “yanlış beyanda” ibaresinin Türk Ceza Kanununa aykırı olduğu ileri sürülmüştür.
 
@@ -104,6 +112,8 @@ Davacının dava açma ehliyetinin bulunmadığı, Anayasanın 56., 65., 166. ma
 
 ## Danıştay 6. D. 2024/6580 E., 2024/6081 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180519100)
+
 …
 
 ... İdare Mahkemesince davanın reddi yolunda verilen ... tarih ve E:..., K:... sayılı kararına karşı yapılan istinaf başvurusunun reddine dair ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen ... tarih ve E:..., K:... sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
@@ -113,6 +123,8 @@ Davacının dava açma ehliyetinin bulunmadığı, Anayasanın 56., 65., 166. ma
 Yukarıda anılan 2577 sayılı Kanunun 46.maddesinde Bölge İdare Mahkemesinin temyiz incelemesine tabi tutulacak kararları sınırlı olarak sayılmış olup bakılan davanın konusunun yapı kayıt belgelerinin iptal edildiğinden bahisle ödenen bedellerin iade edilmemesine ilişkin işlemden kaynaklandığı, davacı tarafından ... tarih ve ... sayılı idareye yapmış olduğu başvuruda 3194 sayılı İmar Kanununun Geçici 16.maddesinden yararlanmak amacıyla her bir blok için ayrı ayrı yapı kayıt belgeleri alındığını ve 168.724,70x5:(843.623,50-TL) ödeme yapıldığını belirtildiği, dava dilekçesinde de söz konusu yapılar için yapı kayıt belgesi düzenlenmesi amacıyla 843.623,50-TL bedel ödendiğinin belirtildiği ve dilekçe ekinde sunulan makbuzlarda toplam 843.623,50-TL ödeme yapıldığı anlaşıldığından, davaya konu tutarın 2024 yılı için belirlenen temyiz sınırının altında kaldığı dikkate alındığında, işbu davaya ilişkin olarak verilen İdare Mahkemesi kararına yönelik istinaf başvurusunun reddine ilişkin Bölge İdare Mahkemesi kararının bozulması istemiyle yapılan temyiz isteminin incelenmesine hukuken olanak bulunmamaktadır.
 
 ## Danıştay 6. D. 2023/7172 E., 2024/5868 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108162900)
 
 Ankara ili, ... ilçesi, ... Mahallesi, ... ada, ... ve ... parsel ile ... ada, ... ve ... parsel sayılı taşınmazlar üzerinde bulunan binalarda yapı ruhsatı ve eki projesine aykırı imalatlar yapıldığından bahisle, söz konusu yapıların 3194 sayılı İmar Kanunu'nun 32. maddesi uyarınca, bir ay içinde ruhsat ve eklerine uygun hale getirilmediği takdirde yıkımına ve aynı Kanun'un 42. maddesinin ikinci fıkrası uyarınca yapı sahibi sıfatıyla davacı kooperatife 449.621,76-TL idari para cezası verilmesine ilişkin ... tarih ve ... sayılı Gölbaşı Belediye Encümeni kararının iptali istemiyle açılmıştır.
 
@@ -130,6 +142,8 @@ Bu durumda; yapı kayıt belgesinin davalı idareye sunulması üzerine uyuşmaz
 
 ## Danıştay 6. D. 2024/4642 E., 2024/4621 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1171269300)
+
 …
 
 ... İdare Mahkemesince davanın reddi yolunda verilen ... tarih ve E:..., K:... sayılı kararına karşı yapılan istinaf başvurusunun reddine dair ... Bölge İdare Mahkemesi... İdari Dava Dairesince kesin olarak verilen ... tarih ve E:..., K:... sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
@@ -139,6 +153,8 @@ Bu durumda; yapı kayıt belgesinin davalı idareye sunulması üzerine uyuşmaz
 Yukarıda anılan 2577 sayılı Kanunun 46. maddesinde, bölge idare mahkemesinin temyiz incelemesine tabi tutulacak kararları sınırlı olarak sayılmış olup bakılan davanın konusunun, yapı kayıt belgesinin iptal edilmesine ilişkin işlem olduğu anlaşıldığından temyiz istemine konu edilmesine anılan Kanun kapsamında imkan bulunmadığı sonucuna ulaşılmıştır.
 
 ## Danıştay 10. D. 2020/6500 E., 2024/4216 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1124526400)
 
 Davacı tarafından, ... ili, ... ilçesi, ...
 Mahallesinde bulunan ... ada, ... parsel sayılı Hazineye ait taşınmaz üzerine bazı yapılar inşa ettiği, 3194 sayılı İmar Kanunu'nun Geçici 16. maddesi kapsamında anılan taşınmaz üzerindeki yapıları için dört ayrı yapı kayıt belgesi düzenlendiği, bu taşınmazın yapı kayıt belgesi düzenlenen kısımlarının tarafına satılması istemli başvurusunun, 3194 sayılı İmar Kanunu'nun Geçici 16. maddesi uyarınca kabulü ile satış işlemlerine başlanması gerekirken, zımnen reddedilmesinde ve bu işlemin dayanağı olan Tebliğ maddelerinde hukuka uyarlık bulunmadığı, dayanak 3194 sayılı İmar Kanunu'nun Geçici 16. maddesinde yapı kayıt belgeli yapıların Hazineye ait taşınmazlar üzerinde bulunması halinde üzerinde bulundukları Hazineye ait taşınmazların satılması konusunda idareye bağlı yetki tanındığı, kaldı ki aynı maddede sayılan yapı kayıt belgesi düzenlenemeyecek taşınmazlar ile Yapı Kayıt Belgesi Verilmesine İlişkin Usul ve Esasların 7. maddesinde belirtilen özel kanunlar kapsamındaki taşınmazların satışının mümkün olmayacağı kabul edilse dahi dava konusu Genel Tebliğ ile bu sınırın da aşılarak satılamayacak taşınmazların kapsamının dayanak mevzuata aykırı olarak genişletildiği, bu haliyle dava
@@ -154,9 +170,13 @@ Davalı idarece, 3194 sayılı İmar Kanunu'nun Geçici 16. maddesinin uygulanma
 
 ## Danıştay 6. D. 2024/1066 E., 2024/3594 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1086182500)
+
 Çanakkale Çevre, Şehircilik ve İklim Değişikliği İl Müdürlüğünün yapı kayıt belgesinin iptaline ilişkin ... tarih ve ... sayılı işlemi, Çanakkale İl Özel İdaresi İl Encümeninin ... tarih ve ... sayılı yıkım kararının, 3194 sayılı İmar Kanunun 32. maddesi uygulamasına dair Çanakkale İl Özel İdaresi Yapı Kontrol Müdürlüğünün ...tarih ve ... sayılı işleminin görüm ve çözüm yeri ise 2577 sayılı İdari Yargılama Usulü Kanununa göre taşınmazın bulunduğu yer İdare Mahkemesidir.
 
 ## Danıştay 13. D. 2024/574 E., 2024/2132 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1167455200)
 
 Hazine adına kayıtlı İzmir ili, ... ilçesi, ... Mahallesi, ... ada,... parselde bulunan taşınmazın 1164 sayılı Arsa Üretimi ve Değerlendirilmesi Hakkında Kanun'un Ek 4. maddesi uyarınca TOKİ'ye bedelsiz olarak devredilmesine ilişkin işlemin ve TOKİ tarafından söz konusu taşınmazın açık artırma usulüyle satışa çıkarılmasına ilişkin ... tarih ve ... sayılı işlemin iptali istenilmiştir.
 
@@ -178,6 +198,8 @@ Davanın yukarıda özetlenen gerekçeyle reddi yolundaki ... İdare Mahkemesi'n
 
 ## Danıştay 4. D. 2023/8329 E., 2024/1276 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1069234100)
+
 Antalya İli, … İlçesi, … Mahallesi, … Sokak No:… adresinde … unvanlı işyerinin işyeri açma ve çalışma ruhsatının iptaline ilişkin Kumluca Belediye Başkanlığının … tarih ve … sayılı işleminin iptali istenilmiştir.
 
 …
@@ -197,6 +219,8 @@ Bu durumda; yapı kayıt belgesi işyeri açma ve çalışma ruhsatı yerine ge�
 Temyize konu … Bölge İdare Mahkemesi …. İdare Dava Dairesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2022/1567 E., 2023/6207 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1004227900)
 
 …
 

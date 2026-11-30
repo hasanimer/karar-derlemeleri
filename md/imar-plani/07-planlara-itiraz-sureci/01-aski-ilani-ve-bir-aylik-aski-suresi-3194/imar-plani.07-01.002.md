@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 13. D. 2024/2596 E., 2025/1842 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1176531800)
+
 Kadıköy Belediye Meclis üyesi olduğu, aynı zamanda Yat Limanıyla aynı mahallede ikamet eden, Kalamış Marina ve Kalamış Parkı etrafında oturan, bölgede yapılacak her türlü işletme, büyütme işlemleri ile inşaat faaliyetlerinin, deniz ve karanın genel olarak doğanın tahrip edilmesinden doğrudan etkilenecek, hukuki menfaati ve dava ehliyeti bulunan kişilerden biri olduğu, maddi ve manevi olarak etkilendikleri ve zararlarının oluştuğu, ihalenin şehircilik ilkelerine, kamu yararına ve hukuka aykırı olduğu, Yat Limanının 1. derece doğal sit alanı olan Fenerbahçe Yarımadasının komşuluğunda ve kıyı kenar çizgisi ile deniz arasında kaldığı, koruma amaçlı imar planına ilişkin Özelleştirme Yüksek Kurulu (Kurul) kararlarının kıyı yapılaşma ve koruma ölçülerine aykırı olarak komşu sit planı ile birlikte ve bütünleşik bir yaklaşım içerisinde hazırlanmadığı, koruma ilkelerinin ihlal edildiği, koruma amaçlı imar planı değişikliklerine ilişkin ... tarih ve ... sayılı Kurul kararının 1/1000 alt ölçekli koruma amaçlı imar planı ve 1/5000 ölçekli koruma amaçlı nazım imar planından önce askıya çıkarıldığı, meri imar planı hükümlerine uyulmadan ihaleye çıkıldığı, özelleştirme işlemine dayanak herhangi
 bir imar planının askıya çıkarılmadığı, araziye ilişkin yeni kullanım kararları alınmadığı, kıyı siluetinin bozulacağı, ekolojik dengenin bozulacağı, inşaat yoğunluğu ile ilave gündüz nüfusu ve taşıt yoğunluğu oluşacağı, bölgenin karakteristik dokusunun bozulacağı, Çevresel Etki Değerledirme (ÇED) Raporu alınmadığı, imar planıyla Yat Limanının toplam alanının 100.00 m2 artırıldığı, 15.000 m2'ye yakın yeni bir alanın inşaata açıldığı, daha başka değişikliklikler de yapıldığı, bunların ihalenin ne denli kamu yararına saldırı niteliğinde olduğunu gösterdiği, İstanbul'da halihazırda 7 marina bulunduğu, yeni bir marina ihtiyacının olmadığı, kıyıların ne bir kişinin ne bir topluluğun olmaması gerektiği, halkın kıyıdan yararlanma hakkının engellendiği, uzun süreli kiraya verme yoluyla kıyı üzerinde adeta özel mülkiyet tesis edildiği, ihale sonuçlanana kadar kamuoyuyla hiçbir bilgi paylaşılmadığı, ihale sürecinin şeffaf yürütülmediği, ihale ilanının kanuna aykırı olduğu ileri sürülmüştür.
 
@@ -35,6 +37,8 @@ Bu durumda, davacılar tarafından ihalenin şehircilik ilkelerine, kamu yararı
 yeni bir marina inşaatına ilişkin olmadığı, amacın Yat Limanının alt yapı ve üst yapı yatırımlarının yapılması, teknik ve hukuki sorunlarına çözüm üretilmesi olduğu, söz konusu hususların aktarılan 17/03/2015 tarih ve 2015/13 sayılı Kurul kararının iptali istemiyle Danıştay Altıncı Dairesinin 2015/6635, 2015/6581 ve 2015/4305 sayılı esaslarına kayden açılan davalar, 25/08/2017 tarih ve 4786 sayılı Kültür ve Turizm Bakanlığı İstanbul V Numaralı Kültür ve Tabiat Varlıklarını Koruma Bölge Kurulu kararının iptali istemiyle açılan Danıştay Altıncı Dairesinin 2018/8857 sayılı esasına kayden açılan dava, ... tarih ve ... sayılı Kurul kararı ile "Fenerbahçe-Kalamış Yat Limanı"nın 4046 sayılı Kanun uyarınca 36 (otuzaltı) yıl süreyle "İşletme Hakkının Verilmesi" yöntemiyle özelleştirilmesine ilişkin ihale ilanının iptali istemiyle Dairemizin 2017/2971 sayılı esasına kayden açılan dava ve diğer davalarda da iddia konusu olduğu ve bu hususların değerlendirilerek davaların reddine karar verildiği ve kararların temyiz incelemesinden geçerek kesinleştikleri anlaşılmıştır.
 
 ## Danıştay 6. D. 2021/10799 E., 2025/299 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1154401000)
 
 Mülkiyeti hazineye ait İzmir ili, Menderes ilçesi, ... Mahallesi, ... ada, ... ve ... parsel sayılı taşınmazlara ilişkin Özelleştirme İdaresince hazırlanan ve 12.11.2021 tarihli ve 31657 sayılı Resmi Gazete'de yayımlanan 11.11.2021 tarihli, 4769 sayılı Cumhurbaşkanı kararı ile onaylanan 1/5000 ölçekli nazım imar planı ve 1/1000 ölçekli uygulama imar planının iptali istenilmektedir.
 
@@ -51,6 +55,8 @@ Süre itirazına ilişkin olarak; dava konusu 1/5000 ölçekli nazım imar plan�
 1\. 2577 sayılı İdari Yargılama Usulü Kanununun "İvedi Yargılama Usulü" başlıklı 20/A maddesi kapsamında kalan dava konusu işlemlerin İPTALİNE …
 
 ## Danıştay 6. D. 2024/5506 E., 2024/8093 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1116925700)
 
 Karabük ili, Safranbolu ilçesi, ... mahallesi, ... ada, ..., ..., ..., ..., ... parsel sayılı taşınmazları kapsayan alanda Safranbolu Belediye Meclisinin ... tarih ve ... sayılı kararı ile kabul edilen 1/1000 ölçekli revizyon ve ilave uygulama imar planı ile plana karşı yapılan itirazın reddi yönünde tesis edilen ... tarih ve ... sayılı Safranbolu Belediye Meclisi kararının iptali istenilmiştir.
 
@@ -74,6 +80,8 @@ Davanın yukarıda özetlenen gerekçeyle süre aşımı nedeniyle reddine iliş
 
 ## Danıştay 6. D. 2024/87 E., 2024/5250 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1090011700)
+
 …
 
 ... İli, ... İlçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmaz ile ... İlçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmazı kapsayan alanda ... Büyükşehir Belediye Meclisinin ... tarihli ve ... sayılı kararıyla kabul edilen 1/5000 ölçekli revizyon nazım imar planının iptali istenilmiştir.
@@ -96,6 +104,8 @@ Davanın yukarıda özetlenen gerekçeyle süre aşımı nedeniyle reddine iliş
 
 ## Danıştay 6. D. 2022/2829 E., 2024/5002 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1113759400)
+
 1/100.000 ölçekli çevre düzeni planı değişikliği, 1/5000 ölçekli nazım imar planı ve 1/1000 ölçekli uygulama imar planı ile park alanı, kültürel tesis alanı, sağlık tesis alanı ve kentsel hizmet alanı kullanım kararlarının azaldığı, sosyal ve teknik altyapı dengesinin bozulduğu, imar planları ile getirilen ticaret-turizm-konut alanı ve konut-ticaret alanı kullanımlarının yapı yoğunluğunu artırmasına karşın yakın çevresinde sosyal, kültürel, teknik alt yapı kullanım kararları planlanmadığı, sosyal ve teknik altyapı dengesini, ulaşım sistemini bozacak nitelikte, kamu yararı gözetilmeden, teknik ve nesnel gerekçelere dayandırılmadan, alanda nüfus ve yapı yoğunluğunu artıracak şekilde yapılan plan değişikliklerinin şehircilik ilkelerine, planlama esaslarına, kamu yararına ve mevzuat hükümlerine uygun olmadığını ileri sürmektedir.
 
 …
@@ -108,6 +118,8 @@ Dava konusu 29/09/2021 tarihli, 4527 sayılı Cumhurbaşkanı kararıyla onaylan
 
 ## Danıştay 6. D. 2024/1802 E., 2024/3145 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1072543700)
+
 Semt sakini ve komşu parsel maliki sıfatıyla açtığı davada dava açma ehliyetinin bulunduğu, 01.12.2013 – 01.01.2024 tarihleri arasında askıya çıkartılan dava konusu 1/1000 ölçekli uygulama imar planına karşı açılacak davanın özel süreye tabi olduğuna dair kendisine herhangi bir yasal bildirim yapılmadığından genel dava açma süresi olan 60 gün içinde bakılan davayı açtığı, imar planları yapılırken veya değiştirilirken parsel bazında noktasal ve parçacıl değişiklik yapılarak olumsuz emsal oluşturulmaması, bütüncül bir anlayışla hareket edilerek sadece üzerinde plan yapılan arazi yüzeyinin değil, sosyal ve fiziki çevresinin bir bütün olarak dikkate alınması gerektiği, dava konusu imar planının hem planlama ilkelerine hem de Danıştay Altıncı Dairesi’nin E:2019/19242, K:2022/6150 sayılı iptal kararının gerekçelerine uygun olmadığı, söz konusu yargı kararına aykırı olarak taşınmazdaki karma kullanım kararının devam ettirildiği, bu kullanım içerisinde yer alan ''turizm-ticaret-konut'' kullanımlarının ayrıştırılmadığı, toplam emsalin %90’ı oranında konut yapılması halinde öngörülen 557 kişilik nüfus artış hesabında maddi hata bulunduğu, nüfus artış projeksiyonunun doğru ve isabetli şekilde
 yapılmadığı, imar planının bölgenin sosyal donatı ihtiyaçlarını karşılar nitelikte olmadığı, öncesinde kamu ortaklık payı (KOP) ile oluşturularak sosyal tesis alanı olarak konumlandırılan taşınmazın hem turizm, hem konut, hem de ticaret vasıflarını bünyesinde bulunduracak şekilde planlamaya alınmasının planlama ilkelerine aykırı olduğu, planlamaya konu alanın kültür ve turizm gelişim bölgesi olduğu, otellerle çevrili bir bölgede turizm-konut-ticaret yapılaşmasına değil sosyal tesis alanına ihtiyaç bulunduğu, kamuya ait, devletin hüküm ve tasarrufu altında olan taşınmazların KOP vasfından çıkartılarak bu taşınmazlara ciddi emsal hakları tanınmasının kamu mallarının korunması, maksatlarının sadece kamu hizmeti ve kamu yararı olması ve eşitlik ilkelerine aykırı olduğu, Kültür ve Turizm Bakanlığınca düzenlenen ve bölgede geçerli olan plan notlarına göre bir taşınmazın hem turizm hem konut alanı olarak planlanmasının mümkün olmadığı, dava konusu işlemin mevzuata, şehircilik ilkelerine, planlama esaslarına ve kamu yararına aykırı olduğu iptaline karar verilmesi gerektiği ileri sürülmüştür.
 
@@ -116,6 +128,8 @@ yapılmadığı, imar planının bölgenin sosyal donatı ihtiyaçlarını karş
 Bu durumda, dava konusu 1/1000 ölçekli uygulama imar planının 01.12.2013 – 01.01.2024 tarihleri arasında dava dışı Aksu Belediye Başkanlığınca askıya çıkarıldığı, ayrıca aynı tarihlerde gazete ilanı, taşınmaza konulan tabela, mahalle muhtarlığı ilanı gibi ilan araçları ile duyurulduğu, davacı tarafından askı süreleri içerisinde söz konusu plana itiraz edilmediği görüldüğünden, askı süresinin son günü olan 01.01.2024 tarihini izleyen 30 günlük süre içerisinde en son 31.01.2024 tarihinde açılması gerekirken, 04.03.2024 tarihinde açılan davanın süre aşımı nedeniyle incelenme olanağı bulunmamaktadır.
 
 ## Danıştay 6. D. 2020/3618 E., 2024/1731 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1058053900)
 
 Nevşehir İli, Ürgüp İlçesi, … Mahallesi, … ada, …, … ve … parsel sayılı taşınmazları kapsayan alanda 644 sayılı KHK'nın 13/A maddesi uyarınca … tarih ve … sayılı Çevre ve Şehircilik Bakanlığı Oluru ile onaylanan 1/25.000 ölçekli çevre düzeni planı değişikliği, 1/5000 ölçekli koruma amaçlı nazım imar planı değişikliği ve 1/1000 ölçekli koruma amaçlı uygulama imar planı değişikliğinin iptali istenilmiştir.
 
@@ -136,6 +150,8 @@ Davalı Ürgüp Belediye Başkanlığı tarafından, dava konusu işlemin iptali
 Davanın yukarıda özetlenen gerekçeyle kısmen reddine dava konusu işlemin kısmen iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurularının reddi yolundaki temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen … tarihli E:…
 
 ## Danıştay 6. D. 2020/2401 E., 2024/674 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1052829100)
 
 Aydın ili, Didim İlçesi, … Mevkii, … parsel sayılı taşınmazın imar durumuna ilişkin … tarih ve … sayılı Didim Belediye Başkanlığı İmar ve Şehircilik Müdürlüğü işleminin ve bu işlemin dayanağı olan … tarih ve … sayılı Didim Belediye Meclisi kararı ile onaylanan 1/1000 ölçekli uygulama imar planı ile 1/5.000 ölçekli nazım imar planının iptali istenilmiştir.
 
@@ -162,6 +178,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2020/4343 E., 2024/613 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1052180900)
+
 Bursa ili, Mudanya ilçesi, … Mahallesi, … ada, … parsel (eski … ada, … parsel) sayılı taşınmazı kapsayan alanda Mudanya Belediye Meclisi'nin … tarih ve … sayılı kararı ile kabul edilerek Bursa Büyükşehir Belediye Meclisi'nin … tarih ve … sayılı kararı ile onaylanan 1/1000 ölçekli Güzelyalı Revizyon Uygulama İmar Planının, Bursa Büyükşehir Belediye Meclisi’nin … tarih ve … sayılı kararı ile onaylanan 1/1000 ölçekli Güzelyalı Revizyon Uygulama İmar Planının ve Bursa Büyükşehir Belediye Meclisi'nin … tarih ve … sayılı kararı ile onaylanan 1/5000 ölçekli revizyon nazım imar planının iptali istenilmiştir.
 
 …
@@ -181,6 +199,8 @@ Uyuşmazlık konusu olayda, dava konusu imar planlarına askı süresi içinde i
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurularının reddi yolundaki temyize konu … İdari Dava Dairesinin … tarih ve E:… , K:… sayılı kararının yukarıda belirtilen gerekçe ile ONANMASINA …
 
 ## Danıştay 6. D. 2019/21426 E., 2024/9 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047995300)
 
 İstanbul ili, Pendik ilçesi, … Mahallesi, … ada, … parsel sayılı taşınmazı kapsayan alanda 17.03.2017 tarihinde onaylanan Pendik İlçesi D-100 Karayolu ile Sahil Arasında Kalan Kısma Ait 1/5000 ölçekli Nazım İmar Planının iptali istenilmiştir.
 

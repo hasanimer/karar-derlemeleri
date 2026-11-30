@@ -99,6 +99,8 @@ Dava konusu parsele imar durum belgesi verilmesi istemiyle yapılan başvurunun 
 
 ## Danıştay 6. D. 2023/8822 E., 2025/5354 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202467600)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; davacının parselinde düzenleme ortaklık payı (DOP) kesintisi yapılırken ölçünün aşılmadığı, daha önce yapılan terk miktarları dikkate alınarak hak kaybı oluşturulmadığı, düzenleme bölgesinde kapanan yollardan ihdas edilen alanların toplamı DOP’tan düşülerek parsellerden yapılacak kesinti miktarının parsel malikleri yararına azaltıldığı, davacı taşınmazına komşu ve imar planında ticaret alanı kullanımında kalan ... ada, ... parsel sayılı taşınmazın imar durumu yönüyle davacı ile aynı parsel içerisine tahsis edilmesinin mevzuata uygun olduğu, 1/1000 ölçekli uygulama imar planında, arazi kullanım kararları, ulaşım ve donatı alanları ile planlama teknikleri yönüyle herhangi bir uyumsuzluk bulunmadığı, düzenleme sonrası davacıya tahsis edilen parsellerin öncekilerine göre konum ve büyüklük açısından bir farklılığının bulunmadığı gibi değer azalışının da olmadığı anlaşıldığından, dava konusu parselasyonun uyuşmazlık konusu parsele ilişkin kısmı yönünden dağıtım ilkelerine ve parselasyon tekniğine uygun olduğu sonucuna ulaşıldığı gerekçesiyle davanın reddine karar verilmiştir.
@@ -117,6 +119,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2023/6531 E., 2025/4189 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187933900)
+
 Davacılar tarafından, hissedarı oldukları İstanbul İli, Tuzla İlçesi, ... Mahallesi, ... parsel sayılı taşınmazı kapsayan alanda yapılan parselasyon işleminin hukuka aykırı olduğu, DOP kesintisinden sonra yapılan imar parseli tahsisinin mevcut parsellerinin bulunduğu yerden yapılması gerektiği, 654 sayılı kadastral parselin bulunduğu yerde oluşturulan ... ada, ..., ... ve ... sayılı parsellerde müstakil olarak tahsis yapılmasının mümkün olduğu, ... ada, ... sayılı parselden tahsis yapılmış ise de parselin büyük bir kısmının ... sayılı parselin dışında kullanışsız olduğu, ... ada, ... ve ... sayılı parselin farklı kişilere tahsis edildiği, mülkiyet hakkının ihlal edildiği, parselasyon işleminin yasa ve yönetmelik hükümlerine aykırı olduğu belirtilerek iptali gerektiği ileri sürülmüştür.
 
 …
@@ -134,6 +138,8 @@ Dava konusu 24.01.2023 tarihli parselasyon işlemin onaylanmasından sonra İsta
 
 ## Danıştay 6. D. 2021/10854 E., 2025/3252 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183498300)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; ... tarih ve ... sayılı Seyhan Belediye Encümeni kararı yönünden, aynı işleme karşı başka bir hissedar tarafından açılan davada, ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla dava konusu işlemin iptaline karar verildiği görüldüğünden uyuşmazlığın bu kısmı yönünden davanın konusuz kaldığı, dava konusu edilen imar planlarında şehircilik ilkeleri ve planlama esaslarına aykırılık bulunmadığı, davacılara ait yapıların imar yolunda kalması nedeniyle yapının bulunduğu yerde imar parseli oluşturulmasının mümkün olmadığı, ancak hak edişlerinin tamamına karşılık kadastral parselin bulunduğu alanda oluşturulan imar parselinden tahsis yapıldığı anlaşıldığından, parselasyon işleminde de hukuka aykırılık bulunmadığı sonucuna varılmıştır.
@@ -147,6 +153,8 @@ Dosyanın incelenmesinden, dava dilekçesinde davacılar tarafından imar planla
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2025/2452 E., 2025/2999 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183674700)
 
 …
 
@@ -175,6 +183,8 @@ Dosyanın ve Dairemizin E:2021/11159 sayılı dosyasının birlikte incelenmesin
 
 ## Danıştay 6. D. 2021/433 E., 2025/74 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1139575400)
+
 Temyize konu kararda; yerinde yaptırılan keşif ve bilirkişi incelemesi sonucu düzenlenen rapor ile dosyadaki bilgi ve belgelerin birlikte değerlendirilmesinden, parsele önerilen fonksiyonun alanın arazi içindeki konumu, üst ölçekli planlara uygunluğu ve afet riskinin bertaraf edilebilmesi için ekonomik olanaklar sunması ve çevrenin sağlıklılaştırılması açısından olumlu olduğu, dava konusu işlemde davaya konu parsel yönünden şehircilik ilkeleri planlama esasları ve teknikleri ile kamu yararı açısından hukuka aykırılık bulunmadığı sonucuna varıldığı gerekçesiyle davanın reddine karar verilmiştir.
 
 …
@@ -191,6 +201,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin temyize konu ... İda
 
 ## Danıştay 6. D. 2024/5099 E., 2025/51 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1137497600)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:..., K:... kararda;
@@ -204,6 +216,8 @@ Bölge Mahkemesi kararının özeti: Bölge İdare Mahkemesi İdari Dava Dairesi
 Dava konusu işlemlerin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun gerekçeli reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:...
 
 ## Danıştay 6. D. 2023/5101 E., 2024/6471 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152774100)
 
 Temyize konu kararda, Mahkemece mahallinde yaptırılan keşif ve bilirkişi incelemesi neticesinde düzenlenen raporunda; uyuşmazlığa konu taşınmazda öngörülen 12 metrelik yolun üst ölçekli 1/25.000 ölçekli çevre düzeni planı ile 1/100.000 ölçekli çevre düzeni planı kararlarına aykırı olmadığının, taşınmazın bulunduğu alanın iki yerleşim alanının arasında, planda tarımsal niteliği korunacak alan (2. derece) olarak tanımlanan bölgede yer aldığının, bu alanda yapılacak planlama çalışmalarında hem söz konusu tarımsal niteliği korunacak alan sınırı içindeki parsellerin bir yoldan servis almasını, hem kuzey ve güneyde yer alan yerleşmeler arasında bağlantı kurulmasını, hem de alanın tarımsal özelliklerinin korunmasını sağlayacak bir yol güzergahının belirlenmesi gerektiği, bu açıdan değerlendirildiğinde dava konusu alanda yol alanının düzenlenmesinin ve alandaki tarımsal faaliyetler dikkate alınarak mevcut kadastral yolların güzergahının belirlenmesinde esas alınmış olmasının şehircilik ilkelerine, planlama esaslarına ve kamu yararına uygun olduğunun değerlendirildiği; öte yandan, ...
 Belediye Başkanlığı Plan ve Proje Müdürlüğü'nün... tarihli, ... sayılı yazısında, taşınmazın güneyinden geçen dava konusu yolun, alanın kuzeyinden gelen ve yine parselin güneyinden devam ederek alanın kuzeyindeki kentsel kullanım alanları ile güneyindeki kentsel kullanım alanlarını birbirine bağlamakta olup, kuzeyden gelen yolun devamı niteliğinde olduğunun, 1/5000 ölçekli nazım imar planında dava konusu yolun doğusundan geçen ve 17 metrelik yolun devamı niteliğinde olan yolun genişliği plan üzerinde 12 metre olarak belirlenmiş iken, dava konusu yolun genişliğinin nazım imar planında 12 metrelik yoldan daha dar olarak çizildiğinin ancak üzerinde ölçü belirtilmemiş olduğunun ifade edildiği, dosyada yer alan plan paftalarında da söz konusu yolun genişliğinin gösterilmediğinin görüldüğü belirtilerek; dava konusu nazım imar planında davacıya ait taşınmazdan geçen yolun genişliğinin gösterilmemesi ve bilirkişi raporunda söz konusu yolun şehircilik ilkeleri ve planlama esaslarına uygun olduğu tespitlerine yer verilmesi sebebiyle nazım imar planının taşınmazdan geçen yol alanına ilişkin kısmında ve davalı idare tarafından buna dayanılarak tesis edilen kamulaştırma işleminde hukuka
@@ -223,6 +237,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin temyize konu... İdar
 
 ## Danıştay 6. D. 2021/4902 E., 2024/4693 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1111453000)
+
 Dava konusu imar planı değişikliklerinin yapılaşma ve nüfus yoğunluğunu arttırıcı, parçacıl ve plan bütünlüğünü bozucu nitelikte oldukları, bu nedenle uyuşmazlık konusu taşınmazın bulunduğu alandaki sosyal ve teknik alt yapı alanlarının dengesinin bozulduğu, konut alanına ihtiyaç bulunmadığı, yeterli bilimsel inceleme, gerekli araştırma ve analiz çalışmalarının yapılmadığı, kurum görüşlerinin alınmadığı ileri sürülmüştür.
 
 …
@@ -239,6 +255,8 @@ Ayrıca bölge, havza veya il düzeyinde yapılabilen çevre düzeni planının 
 Dava konusu 1/100.000 ölçekli çevre düzeni planı değişiklikliğine ilişkin kısmı bakımından ise İPTALİNE …
 
 ## Danıştay 6. D. 2020/7802 E., 2024/4372 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1093567900)
 
 …
 

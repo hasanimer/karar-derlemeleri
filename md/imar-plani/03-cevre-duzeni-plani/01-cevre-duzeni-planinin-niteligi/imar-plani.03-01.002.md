@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2024/5260 E., 2025/2939 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183844100)
+
 Dava konusu işlemin aşağıda belirtilen nedenlerle şehircilik ilkelerine, planlama esaslarına ve kamu yararına aykırı olduğu ileri sürülerek iptali gerektiği ileri sürülmektedir.
 
 …
@@ -38,6 +40,8 @@ Dava konusu 1/100.000 ölçekli Çevre Düzeni Planı değişikliğinin V.21, VI
 
 ## Danıştay 6. D. 2024/6414 E., 2025/2771 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187555300)
+
 Çevre ve Şehircilik Bakanlığınca 07.07.2020 tarihinde onaylanan İzmir - Manisa Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planı Değişikliğinin, ... Mahallesine ilişkin bir değişiklik getirmediği, güncel duruma bakılmadan yerleşme sınırlarının 35 yıl önce belirlenen köy yerleşik alan sınırları dikkate alınarak belirlendiği, Mekansal Planlar Yapım Yönetmeliğinin 19. maddesine, plan ilke ve esaslarına aykırı hareket edilerek bölgesel gelişmelerin dikkate alınmadığı, planlamanın gelecekteki gereksinimleri karşılamak için yapılması gerektiği, ... Mahallesinin çevresinde yeni yatırım kararlarının bulunduğu, bu kararların çevre düzeni planı yansıtılmayarak kamu zararı oluşturulduğu, bölgenin gelişmeye açılması gerektiği, ...
 Mahallesinin sosyal yapısını çoğunlukla doğu ve güneydoğu bölgesinden gelen vatandaşların oluşturduğu, davalı tarafından son 35 yıldaki gelişmeler dikkate alınmayarak ayrımcılık yapıldığı kamu hizmetinden yararlandırılmadığı, bu durumun Anayasanın eşitlik ilkesine ve planlamanın genellik ilkesine açıkça aykırı olduğu, çevre düzeni planı değişikliğinde genel arazi kullanım kararlarının dikkate alınmayarak, kimi taşınmazların planlama alanı dışında tutularak planlamanın bütüncüllük ilkesi ve süreklilik ilkesine aykırı davranıldığı, ... Mahallesinin plansız bırakıldığı ileri sürülmektedir.
 
@@ -53,6 +57,8 @@ arazilerine baskı yapan plansız sanayileşmenin önlenmesi ve mevcut sanayiler
 Alt ölçekli planlarda, yerleşmenin sahip olduğu geleneksel doku ve yapılaşma özellikleri ile çevresindeki alanın doğal özelliklerinin planlama aşamasında dikkate alınması ve koruma kararlarına dönüştürülmesi zorunludur." düzenlemesine, 7.22 sayılı maddesinde, "Kırsal yerleşme birimlerinin sınırları alt ölçekli planlarda kesinleştirilecektir. söz konusu planlarda kırsal yerleşmelerin gelişme alanı büyüklüklerinin belirlenmesinde kırsal yerleşimlerin gereksinimleri esas alınacaktır." düzenlemesine yer verildiği anlaşılmaktadır.
 
 ## Danıştay 6. D. 2024/7446 E., 2025/1841 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1153834600)
 
 …
 
@@ -108,6 +114,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay İdare Dava Daireleri Kurulu 2023/2719 E., 2025/440 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1150719600)
+
 …
 
 ... İdare Mahkemesinin... tarih ve E:...
@@ -144,6 +152,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Danıştay Altıncı 
 
 ## Danıştay 6. D. 2024/5259 E., 2025/112 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1162162600)
+
 Davaya konu planın dava dilekçesinde her bir başlık altında ayrıntılı olarak yer verilen iddialar doğrultusunda şehircilik ilkelerine, planlama esaslarına ve kamu yararına aykırı olduğu ileri sürülmektedir.
 
 …
@@ -160,6 +170,8 @@ Dava konusu Çevre ve Şehircilik ve İklim Değişikliği Bakanlığının 27/0
 
 ## Danıştay 6. D. 2022/8822 E., 2025/8 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1137039300)
+
 Davalı tarafından, rezerv yapı alanı olarak ilan edilen toplam 540 heklarlık alanın dava konusu olan yaklaşık 101 hektarlık kısmının çevre düzeni planında "kentsel gelişme alanı" olarak düzenlenmesine ilişkin işlemin iptali talebiyle Danıştay 6.
 
 …
@@ -171,6 +183,8 @@ Ancak bu yerleşik alanın güney tarafında olan, tamamen boş alan içinde yer
 Dava konusu işlemin İPTALİNE …
 
 ## Danıştay 6. D. 2022/1592 E., 2024/7970 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159960500)
 
 Dava konusu işlemin hukuka aykırı olduğu, Trabzon İli için nüfus projeksiyon üst limitinin 1.400.000 kişi olması gerekçe gösterilerek, zaten yanlış bir hesaplama ile kurgulanan nüfus büyüklüğü için 384 ha büyüklüğünde yeni bir kentsel yerleşik alan planlaması yapıldığı, tarım alanları üzerinde plan değişikliği ile kentsel yerleşik alan öngörülmesi nedeni ile ekolojik değerlerin ve tarım alanlarının yok olacağı, uzmanlarca hazırlanan bir rapor oluşturulmadan tarım dışı kullanım ve kamu yararı kararı alındığı, yapılan çevre düzeni plan değişikliğinin yürürlükteki plan hükümleriyle çeliştiği iddia edilmektedir.
 
@@ -190,6 +204,8 @@ Tahsilde ve ödemede tekerrür olmamak üzere bozma öncesi verilen kararın vek
 
 ## Danıştay 6. D. 2024/5789 E., 2024/7761 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194407600)
+
 Danıştay Altıncı Dairesinin 25/10/2021 tarihli, E:2020/3878, K:2021/11781 sayılı bozma kararına uyularak ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen ... tarih ve E:..., K:... sayılı istinaf isteminin kısmen reddine, kısmen kabulüne yönelik kararın, dava konusu işlemin iptaline ilişkin kısımları yönünden davalı idare, davanın reddine ilişkin kısımları yönünden davacı tarafından, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
 
 …
@@ -203,6 +219,8 @@ Danıştay Altıncı Dairesinin 25/10/2021 tarihli, E:2020/3878, K:2021/11781 sa
 ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen ... tarih ve E:..., K:... sayılı karar ve dayandığı gerekçe hukuk ve usule uygun olup bozulmasını gerektirecek bir sebep bulunmadığından, anılan kararın ONANMASINA …
 
 ## Danıştay 6. D. 2021/11267 E., 2024/7170 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1130980900)
 
 …
 

@@ -59,6 +59,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2022/1755 E., 2025/4789 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189175800)
+
 …
 
 ...İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararda; yerinde yaptırılan keşif ve bilirkişi incelemesi sonucu düzenlenen rapor ile dosyadaki bilgi ve belgelerin birlikte değerlendirilmesinden, Mersin Büyükşehir Belediye Meclisinin ...tarih ve ... sayılı kararı ile onaylanan Akdeniz-Toroslar-Yenişehir-Mezitli İlçeleri 1/5000 ölçekli İlave ve Revizyon Nazım İmar Planında dava konusu ... ada, ... parsel sayılı taşınmazın tarım alanı olarak planlandığı, yürürlükteki Mersin Adana Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planında “tarım alanı” olarak öngörüldüğü, 1/100.000 ölçekli çevre düzeni planının "Genel Hükümler" başlığı altındaki 7.9 sayılı plan notunda belirtilen koşulun, dava konusu taşınmazın 2003 yılındaki konut alanı kararının, geçerli plan durumu olarak kabul edilmesini gerektirmeyeceği, taşınmazı da içeren bölgenin tarım alanı olarak korunmasının 1/100.000 ölçekli çevre düzeni planından gelen bir karar olduğu, taşınmazın eski plan durumunun 1/100.000 ölçekli çevre düzeni planının söz konusu bölgeye ilişkin kararlarına aykırı olması nedeniyle geçerliliğini yitirdiği, dava konusu 1/5000 ölçekli nazım imar planı revizyonunun da 1/100.000 ölçekli çevre düzeni
@@ -78,6 +80,8 @@ Davanın reddine dair Mahkeme kararına yönelik olarak yapılan istinaf başvur
 
 ## Danıştay 6. D. 2022/4483 E., 2025/4679 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203678300)
+
 Plan değişikliği yapılmasını gerektiren nesnel ve teknik gerekçelerin olmadığı, tek parsele yönelik parçacıl planlama yapılamayacağı, dava konusu taşınmazın Kunduz Barajı uzun mesafeli koruma alanında kalmasına rağmen DSİ'nin olumlu görüşünün alınmadığı, ağaçlandırılacak alan kullanımında kalan bölgenin endüstri alanı planlanmasının alanın doğal bütünlüğüne aykırı olduğu, uyuşmazlık konusu alanın mera vasfında olduğundan Mera Kanununa aykırı planlama yapıldığı ileri sürülmektedir.
 
 …
@@ -90,6 +94,8 @@ Yukarıdaki mevzuatın değerlendirilmesinden, 1/50.000-1/100.000 ölçekli çev
 benzeri hidrolojik, hidrojeolojik alanların, çevre sorunları ve etkilenen alanların dikkate alınması suretiyle yapılmaktadırlar. Anılan planlar yerleşme, yapılaşma ve arazi kullanımına yön vermekte, uygulamalara esas teşkil etmekte ve alt ölçekteki planlardaki yer seçimi bu planlara göre yapılmaktadır.
 
 ## Danıştay 6. D. 2022/390 E., 2025/4185 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191419000)
 
 Dava konusu çevre düzeni planı değişikliği ile 1/100.000 ölçekli Mersin-Adana Planlama Bölgesi Çevre Düzeni Planı ana kararlarına aykırı olarak 143.05 hektarlık alanda özel güvenlik bölgesi kullanımı getirildiği, yaklaşık 29 hektarlık kamuya ait park ve yeşil alan ve belediye hizmetlerinde kullanılmak üzere planlanan yaklaşık 2 hektarlık belediye hizmet alanının özel güvenlik bölgesi alanına dahil edilerek kamusal alanların ortadan kaldırıldığı, ayrıca serbest bölgenin genişleme alanı için planlanan yaklaşık 36 hektarlık alanın özel güvenlik bölgesi sınırına dahil edilerek Mersin'in iş dünyasının ticaret hacminin kısıtlandığı, Mersin serbest bölgenin genişlemesinin durdurulduğu, serbest bölge otoyol bağlantısının devamı şeklinde Mersin limanına kadar uzatılması planlanan 50 metre en kesitli taşıt yolunun özel güvenlik bölgesi sınırının içine dahil edilerek ulaşıma yönelik kısıtlama getirildiği, yapımı planlanan Mersin Serbest Bölge Mezitli raylı sistem ile çakıştığı, raylı sistem planlamasını olumsuz etkileyeceği, dava konusu plan değişikliğinin somut bir gerekçesinin bulunmadığı, gerekli ve zorunlu çalışmalar yapılmaksızın plan değişikliği yapılmasının kentin bütününü etkileyen
 tek taraflı kararlar alınmasının usul ve yasaya uygun olmadığı, hem serbets bölge hem de Mersin Uluslararası Limanı için yeni depolama alanlarına ihtiyaç bulunduğu, özel güvenlik bölgesi kararının bu ihtiyacın önüne engel oluşturacağı, uyuşmazlık konusu alanın özel endüstri bölgesi olarak planlanmasına ilişkin Çevre, Şehircilik ve İklim Değişikliği Bakanlığının 29.05.2020 tarihli 1/100.000 ölçekli Mersin-Adana Planlama Bölgesi Çevre Düzeni Planı değişikliğine karşı açılan davada, Danıştay İdari Dava Daireleri Genel Kurulunun 3.11.2021 tarihli YD İtiraz No:2021/654 sayılı kararı ile Danıştay Altıncı Dairesince verilen yürütmenin durdurulması isteminin reddine ilişkin 17/05/2021 tarih ve E:2020/9913 sayılı kararın kaldırılmasına, Mersin ili, Akdeniz ilçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmazın bulunduğu alana ilişkin Çevre, Şehircilik ve İklim Değişikliği Bakanlığınca 29/05/2020 tarihinde onaylanan Mersin-Adana Planlama Bölgesi 1/100.000 ölçekli çevre düzeni planı değişikliğinin yürütülmesinin durdurulmasına karar verildiği alanda endüstri bölgesi kullanım kararı bulunmadığı bu nedenlerle dava konusu işlemin iptaline karar verilmesi gerektiği ileri sürülmüştür.
@@ -108,6 +114,8 @@ Dolayısıyla hedef ve politikalara göre kaynakların kullanılması ve korunac
 Özel güvenlik bölgesi ilan edilen dava konusu taşınmazın 1/100.000 ölçekli çevre düzeni plan paftasında "askeri yasak ve güvenlik bölgesi" lejantında gösterilmesi bakımından dava konusu işlemin İPTALİNE oy çokluğuyla …
 
 ## Danıştay 6. D. 2019/12045 E., 2025/3758 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191416700)
 
 Çevre, Şehircilik ve İklim Değişikliği Bakanlığı tarafından 10/10/2018 tarihinde onaylanan İzmir-Manisa Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planının aşağıda ayrıntısı yazılı nedenlerle iptali istenilmektedir.
 
@@ -140,6 +148,8 @@ bölge parkı/büyük kentsel yeşil alan olarak belirlenmiş bölgenin büyük 
 
 ## Danıştay İdare Dava Daireleri Kurulu 2025/1806 E., 2025/2970 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203144200)
+
 Davacı tarafından, dosya kapsamında yer alan bilirkişi raporunun dikkate alınmadığı, oysa dava konusu değişikliğin imar mevzuatına aykırı olduğu gibi tarım alanlarının kaybına da neden olacağı, alanda ilave kentsel alanına ihtiyaç bulunmadığı, parçacıl nitelikte değişiklik yapılmasının kamu yararına da aykırı olduğu ileri sürülmektedir.
 
 …
@@ -151,6 +161,8 @@ Görülmekte olan uyuşmazlıkta davacı tarafından, dava konusu plan değişik
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Danıştay Altıncı Dairesinin temyize konu 19/03/2025 tarih ve E:2020/11356, K:2025/1529 sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2021/9523 E., 2025/2571 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163926000)
 
 Muğla ili, Bodrum ilçesi, ... Mahallesi, ... ada ..., ..., ..., ..., ..., ..., ..., ..., ... sayılı parsellere yönelik 23.04.2021 tarihli, 31463 sayılı Resmi Gazetede yayımlanan 22.04.2021 tarihli, 3905 sayılı Cumhurbaşkanlığı kararıyla kabul edilen 1/100.000 ölçekli çevre düzeni planı, 1/25.000 ölçekli nazım imar planı, 1/5000 ölçekli koruma amaçlı nazım imar planı ile 1/1000 ölçekli koruma amaçlı uygulama imar planı değişikliklerine yapılan itirazın reddine ilişkin 08.09.2021 tarihli, 4488 sayılı Cumhurbaşkanlığı kararının iptali istenilmektedir.
 
@@ -183,6 +195,8 @@ Dosyadaki belgelerin incelenmesinden uyuşmazlık konusu taşınmazın bulunduğ
 Bu durumda, dava konusu çevre düzeni planı değişikliğinin ilgili kurumlardan alınan görüşlere uygun olarak çevredeki kullanımlar göz önünde bulundurularak yapılmış olduğu, dikili tarım arazisi ve mutlak tarım arazisi olan yerler ile orman arazilerinin kurum görüşleri doğrultusunda planlama alanı kapsamı dışına alındığı ve plan sınırının buna göre belirlendiği, kentsel gelişme alanlarının tamamının alt ölçekli planlarda yerleşime açılacağı anlamına gelmediği, kamu yatırımlarına ve değişen verilere bağlı olarak planın güncellenmesine dair yeterli ve geçerli sebeplere dayalı olarak dava konusu taşınmazları kapsayan yaklaşık 25 hektarlık alanın, "kentsel gelişme alanı" olarak belirlenmesinde, çevre düzeni planının ilke, hedef ve stratejileri ile planlama esaslarına ve imar mevzuatına aykırlık bulunmadığı sonucuna varılmıştır.
 
 ## Danıştay 6. D. 2021/7446 E., 2025/1525 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1165938000)
 
 Davacı tarafından; planlama yapılan alana 700 metre mesafede taşınmazlarının bulunduğundan bahisle dava konusu planlama bölgesindeki yoğunluk, ulaşım gibi düzenlemelerin taşınmazlarını etkileyeceği, dava konusu plan değişiklikleri ile yapılmak istenen üniversite kampüsünün çevresi ile nasıl bir ilişki içinde olacağının yeterince tanımlanmadığı, İzmir’in kentsel yerleşik alan sınırında bulunan bir bölgeye yerleştirilen kampüsün bölgenin ve İzmir’in kentsel morfolojisini nasıl etkileyeceği yönünde üst ölçekten gelen kararlarla desteklenmiş ve kentsel gelişmeye olası etkileri hakkında bilimsel normlara ve araştırmalara dayalı herhangi bir açıklamaya plan raporlarında yer verilmediği, üniversite alanının yer seçimini içeren kullanım kararının, yerleşmenin gelişme yönü, büyüklüğü, nüfus ve yapı yoğunluğu ve ulaşım sisteminin etkilenmesine neden olacağı, bahsedilen özellikleri içeren analiz çalışmaları yapılmadan gerçekleştirilen plan değişikliğinin planlama esaslarına aykırı olduğu, plan değişikliğinin şehircilik ilkeleri ve kamu yararı açısından zorunlu olduğunun bilimsel olarak ortaya koyulmadığı, onaylanan plan değişikliklerinin parçacı bir yaklaşımla hazırlandığı, bütünlüklü bir
 kentsel çevre oluşturmaktan uzak ve bölgedeki doğal alanlar üstünde yapılaşma baskısını arttırıcı bir durum doğurduğu, koruma alanları ile doğal, yapay ve yasal eşiklerin dikkate alınmasının belirtilmesine rağmen yasal eşik kriterinin dikkate alınmadığı, üst ölçekli plan kararları için hesaplanmış olan nüfus öngörüsü üzerinde, bölgede öngörülen üniversite kampüsünün ve bitişiğinde yer alan konut alanlarının nasıl bir etki yapabileceğine dair bir bilgiye plan raporlarında detaylı bir şekilde yer verilmediği, planların İzmir Çevre Yolu ve bağlantı yolları ile söz konusu bölgedeki kent içi yollar üzerine getireceği muhtemel trafik yüklerinin yaratabileceği olumsuzluklara ve bu olumsuzlukların nasıl giderilebileceğine dair bir çözüm önerisine yer verilmediği, dava konusu plan değişikliği önerilerinin doğal alanlar üzerindeki yapılaşma baskısını arttıracağı gibi yeşil kuşak ilkesinin bütünlüğünün bozulacağı, alanın engebeli ve eğimli topografik yapısı göz önünde bulundurulduğunda, kamu kaynaklarının etkin bir şekilde kullanılması ilkesi ile plan kararları çeliştiğinden iptali gerektiği ileri sürülmektedir.

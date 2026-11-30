@@ -37,6 +37,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2025/982 E., 2025/2590 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163682700)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; yerinde yaptırılan keşif ve bilirkişi incelemesi sonrası düzenlenen rapor ile dosyadaki bilgi ve belgelerin birlikte değerlendirilmesinden, …
@@ -50,6 +52,8 @@ Davaya konu taşınmazın planın genel yaklaşımı ve amacına uygun biçimde 
 2\. ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2024/2164 E., 2025/2279 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193724400)
 
 …
 
@@ -67,6 +71,8 @@ Uyap sistemi üzerinden; aynı taşınmazda, taşınmazın eski maliki, dava dı
 
 ## Danıştay İdare Dava Daireleri Kurulu 2025/2029 E., 2025/1927 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194853500)
+
 Bu durumda, davacı tarafından, ihalenin şehircilik ilkelerine, kamu yararına ve hukuka aykırı olduğu, Yat Limanı'nın 1. derece doğal sit alanı olan ...
 Yarımadası'nın komşuluğunda ve kıyı kenar çizgisi ile deniz arasında kaldığı, koruma amaçlı imar planına ilişkin Kurul kararlarının kıyı yapılaşma ve koruma ölçülerine aykırı olarak komşu sit planı ile birlikte ve bütünleşik bir yaklaşım içerisinde hazırlanmadığı, koruma ilkelerinin ihlal edildiği, koruma amaçlı imar planı değişikliklerine ilişkin 06/11/2017 tarih ve 2017/106 sayılı Kurul kararının 1/1000 alt ölçekli koruma amaçlı imar planı ve 1/5000 ölçekli koruma amaçlı nazım imar planından önce askıya çıkarıldığı, meri imar planı hükümlerine uyulmadan ihaleye çıkıldığı, özelleştirme işlemine dayanak herhangi bir imar planın askıya çıkarılmadığı, araziye ilişkin yeni kullanım kararları alınmadığı, kıyı siluetinin ve ekolojik dengenin bozulacağı, inşaat yoğunluğu ile ilave gündüz nüfusu ve taşıt yoğunluğu oluşacağı, bölgenin karakteristik dokusunun bozulacağı, ÇED raporu alınmadığı, İstanbul'da halihazırda 7 marina bulunduğu, yeni marinaya ihtiyaç olmadığı, halkın kıyıdan yararlanma hakkının engellendiği iddia edilmiş ise de, ihalenin yeni bir marina inşaatına ilişkin olmadığı, amacın, Yat Limanı'nın alt yapı ve üst yapı yatırımlarının yapılması, teknik ve hukuki sorunlarına
 çözüm üretilmesi olduğu, söz konusu hususların 17/03/2015 tarih ve 2015/13 sayılı Kurul kararının iptali istemiyle Danıştay Altıncı Dairesinin 2015/6635, 2015/6581 ve 2015/4305 sayılı esaslarına kayden açılan davalar, 25/08/2017 tarih ve 4786 sayılı Kültür ve Turizm Bakanlığı İstanbul V Numaralı Kültür ve Tabiat Varlıklarını Koruma Bölge Kurulu kararının iptali istemiyle açılan Danıştay Altıncı Dairesinin 2018/8857 sayılı esasına kayden açılan dava, 06/11/2017 tarih ve 2017/106 sayılı Kurul kararı ile "...-... Yat Limanı"nın 4046 sayılı Kanun uyarınca 36 (otuzaltı) yıl süreyle "İşletme Hakkının Verilmesi" yöntemiyle özelleştirilmesine ilişkin ihale ilanının iptali istemiyle Dairelerinin 2017/2971 sayılı esasına kayden açılan dava ve diğer davalarda da iddia konusu olduğu ve bu hususların değerlendirilerek davaların reddine karar verildiği ve kararların temyiz incelemesinden geçerek kesinleştikleri;
@@ -79,6 +85,8 @@ Davanın reddine ilişkin Danıştay Onüçüncü Dairesinin temyize konu 06/05/
 
 ## Danıştay İdare Dava Daireleri Kurulu 2025/1816 E., 2025/1926 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188902600)
+
 Bu durumda, davacılar tarafından, ihalenin şehircilik ilkelerine, kamu yararına ve hukuka aykırı olduğu, Yat Limanı'nın 1. derece doğal sit alanı olan ...Yarımadası'nın komşuluğunda ve kıyı kenar çizgisi ile deniz arasında kaldığı, koruma amaçlı imar planına ilişkin Kurul kararlarının kıyı yapılaşma ve koruma ölçülerine aykırı olarak komşu sit planı ile birlikte ve bütünleşik bir yaklaşım içerisinde hazırlanmadığı, koruma ilkelerinin ihlal edildiği, koruma amaçlı imar planı değişikliklerine ilişkin ... tarih ve ... sayılı Kurul kararının 1/1000 alt ölçekli koruma amaçlı imar planı ve 1/5000 ölçekli koruma amaçlı nazım imar planından önce askıya çıkarıldığı, meri imar planı hükümlerine uyulmadan ihaleye çıkıldığı, özelleştirme işlemine dayanak herhangi bir imar planın askıya çıkarılmadığı, araziye ilişkin yeni kullanım kararları alınmadığı, kıyı siluetinin ve ekolojik dengenin bozulacağı, inşaat yoğunluğu ile ilave gündüz nüfusu ve taşıt yoğunluğu oluşacağı, bölgenin karakteristik dokusunun bozulacağı, ÇED raporu alınmadığı, İstanbul'da halihazırda 7 marina bulunduğu, yeni marinaya ihtiyaç olmadığı, halkın kıyıdan yararlanma hakkının engellendiği iddia edilmiş ise de, ihalenin yeni
 bir marina inşaatına ilişkin olmadığı, amacın, Yat Limanı'nın alt yapı ve üst yapı yatırımlarının yapılması, teknik ve hukuki sorunlarına çözüm üretilmesi olduğu, söz konusu hususların ... tarih ve ... sayılı Kurul kararının iptali istemiyle Danıştay Altıncı Dairesinin 2015/6635, 2015/6581 ve 2015/4305 sayılı esaslarına kayden açılan davalar, ... tarih ve ... sayılı Kültür ve Turizm Bakanlığı İstanbul V Numaralı Kültür ve Tabiat Varlıklarını Koruma Bölge Kurulu kararının iptali istemiyle açılan Danıştay Altıncı Dairesinin 2018/8857 sayılı esasına kayden açılan dava, ... tarih ve ... sayılı Kurul kararı ile "... Yat Limanı"nın 4046 sayılı Kanun uyarınca 36 (otuzaltı) yıl süreyle "İşletme Hakkının Verilmesi" yöntemiyle özelleştirilmesine ilişkin ihale ilanının iptali istemiyle Dairelerinin 2017/2971 sayılı esasına kayden açılan dava ve diğer davalarda da iddia konusu olduğu ve bu hususların değerlendirilerek davaların reddine karar verildiği ve kararların temyiz incelemesinden geçerek kesinleştikleri;
 
@@ -90,6 +98,8 @@ Davanın reddine ilişkin Danıştay Onüçüncü Dairesinin temyize konu 06/05/
 
 ## Danıştay İdare Dava Daireleri Kurulu 2025/1815 E., 2025/1925 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191040900)
+
 Bu durumda, davacılar tarafından, ihalenin şehircilik ilkelerine, kamu yararına ve hukuka aykırı olduğu, Yat Limanı'nın 1. derece doğal sit alanı olan Fenerbahçe Yarımadası'nın komşuluğunda ve kıyı kenar çizgisi ile deniz arasında kaldığı, koruma amaçlı imar planına ilişkin Kurul kararlarının kıyı yapılaşma ve koruma ölçülerine aykırı olarak komşu sit planı ile birlikte ve bütünleşik bir yaklaşım içerisinde hazırlanmadığı, koruma ilkelerinin ihlal edildiği, koruma amaçlı imar planı değişikliklerine ilişkin ... tarih ve ... sayılı Kurul kararının 1/1000 alt ölçekli koruma amaçlı imar planı ve 1/5000 ölçekli koruma amaçlı nazım imar planından önce askıya çıkarıldığı, meri imar planı hükümlerine uyulmadan ihaleye çıkıldığı, özelleştirme işlemine dayanak herhangi bir imar planın askıya çıkarılmadığı, araziye ilişkin yeni kullanım kararları alınmadığı, kıyı siluetinin ve ekolojik dengenin bozulacağı, inşaat yoğunluğu ile ilave gündüz nüfusu ve taşıt yoğunluğu oluşacağı, bölgenin karakteristik dokusunun bozulacağı, ÇED raporu alınmadığı, İstanbul'da halihazırda 7 marina bulunduğu, yeni marinaya ihtiyaç olmadığı, halkın kıyıdan yararlanma hakkının engellendiği iddia edilmiş ise de,
 ihalenin yeni bir marina inşaatına ilişkin olmadığı, amacın, Yat Limanı'nın alt yapı ve üst yapı yatırımlarının yapılması, teknik ve hukuki sorunlarına çözüm üretilmesi olduğu, söz konusu hususların ... tarih ve ... sayılı Kurul kararının iptali istemiyle Danıştay Altıncı Dairesinin 2015/6635, 2015/6581 ve 2015/4305 sayılı esaslarına kayden açılan davalar, ... tarih ve ... sayılı Kültür ve Turizm Bakanlığı İstanbul V Numaralı Kültür ve Tabiat Varlıklarını Koruma Bölge Kurulu kararının iptali istemiyle açılan Danıştay Altıncı Dairesinin 2018/8857 sayılı esasına kayden açılan dava, ... tarih ve ... sayılı Kurul kararı ile "..."nın 4046 sayılı Kanun uyarınca 36 (otuzaltı) yıl süreyle "İşletme Hakkının Verilmesi" yöntemiyle özelleştirilmesine ilişkin ihale ilanının iptali istemiyle Dairelerinin 2017/2971 sayılı esasına kayden açılan dava ve diğer davalarda da iddia konusu olduğu ve bu hususların değerlendirilerek davaların reddine karar verildiği ve kararların temyiz incelemesinden geçerek kesinleştikleri;
 
@@ -100,6 +110,8 @@ Davanın reddine ilişkin Danıştay Onüçüncü Dairesinin temyize konu 06/05/
 …
 
 ## Danıştay 13. D. 2024/2596 E., 2025/1842 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1176531800)
 
 Kadıköy Belediye Meclis üyesi olduğu, aynı zamanda Yat Limanıyla aynı mahallede ikamet eden, Kalamış Marina ve Kalamış Parkı etrafında oturan, bölgede yapılacak her türlü işletme, büyütme işlemleri ile inşaat faaliyetlerinin, deniz ve karanın genel olarak doğanın tahrip edilmesinden doğrudan etkilenecek, hukuki menfaati ve dava ehliyeti bulunan kişilerden biri olduğu, maddi ve manevi olarak etkilendikleri ve zararlarının oluştuğu, ihalenin şehircilik ilkelerine, kamu yararına ve hukuka aykırı olduğu, Yat Limanının 1. derece doğal sit alanı olan Fenerbahçe Yarımadasının komşuluğunda ve kıyı kenar çizgisi ile deniz arasında kaldığı, koruma amaçlı imar planına ilişkin Özelleştirme Yüksek Kurulu (Kurul) kararlarının kıyı yapılaşma ve koruma ölçülerine aykırı olarak komşu sit planı ile birlikte ve bütünleşik bir yaklaşım içerisinde hazırlanmadığı, koruma ilkelerinin ihlal edildiği, koruma amaçlı imar planı değişikliklerine ilişkin ... tarih ve ... sayılı Kurul kararının 1/1000 alt ölçekli koruma amaçlı imar planı ve 1/5000 ölçekli koruma amaçlı nazım imar planından önce askıya çıkarıldığı, meri imar planı hükümlerine uyulmadan ihaleye çıkıldığı, özelleştirme işlemine dayanak herhangi
 bir imar planının askıya çıkarılmadığı, araziye ilişkin yeni kullanım kararları alınmadığı, kıyı siluetinin bozulacağı, ekolojik dengenin bozulacağı, inşaat yoğunluğu ile ilave gündüz nüfusu ve taşıt yoğunluğu oluşacağı, bölgenin karakteristik dokusunun bozulacağı, Çevresel Etki Değerledirme (ÇED) Raporu alınmadığı, imar planıyla Yat Limanının toplam alanının 100.00 m2 artırıldığı, 15.000 m2'ye yakın yeni bir alanın inşaata açıldığı, daha başka değişikliklikler de yapıldığı, bunların ihalenin ne denli kamu yararına saldırı niteliğinde olduğunu gösterdiği, İstanbul'da halihazırda 7 marina bulunduğu, yeni bir marina ihtiyacının olmadığı, kıyıların ne bir kişinin ne bir topluluğun olmaması gerektiği, halkın kıyıdan yararlanma hakkının engellendiği, uzun süreli kiraya verme yoluyla kıyı üzerinde adeta özel mülkiyet tesis edildiği, ihale sonuçlanana kadar kamuoyuyla hiçbir bilgi paylaşılmadığı, ihale sürecinin şeffaf yürütülmediği, ihale ilanının kanuna aykırı olduğu ileri sürülmüştür.
@@ -156,6 +168,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Danıştay Onüçünc
 
 ## Danıştay 6. D. 2021/3869 E., 2025/595 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1166492600)
+
 Kanununa ve 1/100.000 ölçekli revizyon ÇDP'nın ilgili plan hükümlerine de aykırılık teşkil ettiği kuşkusuzdur. Bu durumda, Çevre, Şehircilik ve İklim Değişikliği Bakanlığınca 19/02/2020 tarihinde onaylanan uyuşmazlığa konu Mersin-Adana Planlama Bölgesi 1/100.000 ölçekli Revizyon Çevre Düzeni Planı Değişikliğinin planlama ve şehircilik ilkeleri ile kamu yararına uygun olmadığı sonucuna varılmıştır.
 03/10/2024 tarih ve 32682 sayılı Resmi Gazete'de yayımlanan Avukatlık Asgari Ücret Tarifesi'nin "Seri davalarda ücret" başlıklı 22. maddesinde, "İhtiyari dava arkadaşlığının bir türü olan seri davalar ister ayrı dava konusu yapılsın ister bir davada birleştirilsin toplamda on dosyaya kadar açılan seri davalarda her bir dosya için ayrı ayrı tam avukatlık ücretine, toplamda elli dosyaya kadar açılan seri davalarda ilk on dosyadan sonra gelen her bir dosya için ayrı ayrı tam ücretin %50’si oranında avukatlık ücretine, toplamda yüz dosyaya kadar açılan seri davalarda ilk elli dosyadan sonra gelen her bir dosya için ayrı ayrı tam ücretin %40’ı oranında avukatlık ücretine, toplamda yüzden fazla açılan seri davalarda ilk yüz dosyadan sonra gelen her bir dosya için ayrı ayrı tam ücretin %25’i oranında avukatlık ücretine hükmedilir. Duruşmalı işlerde bu şekilde avukatlık ücretine hükmedilmesi için dosyaya ilişkin tüm duruşmaların aynı gün aynı mahkemede yapılması gerekir." kuralına yer verilmiştir.
 
@@ -165,6 +179,8 @@ Dava konusu 19/02/2020 tarihinde onaylanan Mersin-Adana Planlama Bölgesi 1/100.
 
 ## Danıştay 6. D. 2021/3867 E., 2025/593 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1162165500)
+
 Bu durumda, Çevre, Şehircilik ve İklim Değişikliği Bakanlığınca 19/02/2020 tarihinde onaylanan uyuşmazlığa konu Mersin-Adana Planlama Bölgesi 1/100.000 ölçekli Revizyon Çevre Düzeni Planı Değişikliğinin planlama ve şehircilik ilkeleri ile kamu yararına uygun olmadığı sonucuna varılmıştır.
 
 …
@@ -172,6 +188,8 @@ Bu durumda, Çevre, Şehircilik ve İklim Değişikliği Bakanlığınca 19/02/2
 Dava konusu 19/02/2020 tarihinde onaylanan Mersin-Adana Planlama Bölgesi 1/100.000 ölçekli Revizyon Çevre Düzeni Planı Değişikliğinin anılan parsele yönelik kısmının İPTALİNE …
 
 ## Danıştay 6. D. 2020/7964 E., 2025/590 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161793400)
 
 Bilirkişi raporunun, dosyadaki bilgi ve belgelerle birlikte değerlendirilmesinden,uyuşmazlık konusu taşınmazın da içinde yer aldığı alanın, 19/02/2020 tarihinde onaylanan Mersin-Adana Planlama Bölgesi 1/100.000 ölçekli Revizyon Çevre Düzeni Planı Değişikliği ile organize tarım ve hayvancılık alanın bir kısmının kentsel servis alanına dönüştürüldüğü, bunun ÇDP'na yapılan noktasal bir müdahale niteliğinde olduğu, ÇDP'nın koruma-kullanma dengesinin gözetilmediği, arazi bütünlüğünün bozulduğu, plan değişikliğinin nesnel gerekçelere ve alana ilişkin detaylı bir analiz ve incelemeye dayanmadığı,küçük sanayi alanı kullanımının alanda yaratacağı istihdamın ve bölgeye getireceği nüfus yüküne ilişkin inceleme ve değerlendirme yapılmadığı,Tece bölgesinde, kentsel servis alanı olarak planlanmış alanın fiilen yapılaşmış olması sebebiyle planın uygulanmasında güçlüklerle karşılaşıldığından bahisle 20/09/2019 tarihli ÇDP değişikliğinin yapılmış ise de kaldırılan kentsel servis alanındaki yapılaşma oranı ile kaldırılan organize tarım ve hayvancılık alanındaki yerleşme oranı arasında ciddi bir fark bulunmadığı gibi 20/09/2019 tarihli ÇDP değişikliğinin gerekçesi olarak otoyolun doğu ve batısında
 bulunan organize tarım ve hayvancılık bölgesinin, yeterli büyüklükte olmaması gösterildiği halde itirazlar üzerine yapılan davaya konu 19/02/2020 tarihli ÇDP değişikliği ile yetersiz olduğundan bahisle kaldırılan alandan çok daha küçük bir alanın organize tarım ve hayvancılık bölgesi olarak planlandığı dikkate alındığında, plan değişiklikleri ile gerekçeleri arasında çelişki bulunduğu , kentsel servis alanı olarak belirlenen alanın sulu dikili tarım arazisi olduğu, bu alan üzerinde halihazırda çok sayıda narenciye (limon, portakal, mandalina vb.) ve zeytin ağaçları bulunduğu, tarımsal bütünlüğü bozulmamış olan alanda tarım faaliyetine devam edildiği, 03/04/2017 ve 19/07/2017 onay tarihli ÇDP revizyonlarında organize tarım ve hayvancılık alanı olarak öngörülen uyuşmazlık konusu alanın, planda önerilen otoyol bağlantısı boyunca tarım alanlarında yapılaşmanın önüne geçebilecek bir tampon bölge olarak planlandığı gözetildiğinde, otoyolun batı kesiminde getirilen kentsel servis alanı kullanımının 1/100.000 ölçekli revizyon ÇDP'nın temel kurgusu ile bağdaşmadığı,Mezitli ilçesindeki küçük sanayi sitesi ihtiyacının, konumu ve özellikleri itibariyle amaçlanan hizmeti sunmaya oldukça

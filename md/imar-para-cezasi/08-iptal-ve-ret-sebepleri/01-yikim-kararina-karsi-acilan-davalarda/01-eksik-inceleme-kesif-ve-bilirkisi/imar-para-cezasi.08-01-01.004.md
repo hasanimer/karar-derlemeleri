@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 5. HD 2024/9430 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1120927200)
+
 Davalılar vekili cevap dilekçesinde özetle; davacıların davasının haksız ve kötü niyetli olduğunu, davacıların daha önce de ihtiyati tedbir talepli olarak Adana 4.
 
 …
@@ -34,6 +36,8 @@ Hükme esas alınan 26.05.2022 tarihli rapora göre güçlendirme projesinin ayn
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2024/8471 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108988300)
 
 Davacı vekili dava dilekçesinde; müvekkili ile davalılar arasında 01.09.2013 tarihinden geçerli olmak üzere “Açık Satış Noktası Sözleşmesi” imzalandığını, davalıların, sözleşmenin 2. maddesine göre bira ürünlerini satın almayı ve satmayı, 3. maddesinde ise bira ürünlerinden 200.000 litre miktarındaki ürünü satmayı taahhüt ettiklerini, müvekkili şirketin davalılara 216.743,53 TL katkı sağladığını, davalıların, uyarılara rağmen Ocak 2016 tarihinden itibaren ürün almayarak sözleşmeyi ihlâl ettiğini, bu hususun Ankara 5. Asliye Ticaret Mahkemesinin 2016/269 D. İş dosyası ile sabit olduğunu, sözleşmenin 21. maddesinde 200.000,00 USD cezaî şart belirlendiğini, sözleşmenin 20. ve 21. maddelerine göre Ankara 15.
 
@@ -49,6 +53,8 @@ VI. SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekili
 
 ## Yargıtay 4. CD 2024/7804 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1060456100)
+
 Sanığın savunmasında suça konu sundurmayı kaldırdığını belirtmesi karşısında, bu imalatın sanık tarafından yıkılıp yıkılmadığının araştırılması, yıkılmış ise bu işlemlerin ilgili belediye tarafından gerçekleştirilmiş olması halinde, sanığın 5237 sayılı Kanun'un 184 üncü maddesinin beşinci fıkrasındaki düzenlemeden faydalanabilmesi için, yıkım masraflarını karşılayıp karşılamadığı ve sanığa yıkım masrafları açısından katılan ... tarafından bildirimde bulunulup bulunulmadığı belirlendikten sonra sanığın hukuki durumunun tayin ve takdiri gerektiği gözetilmeden eksik incelemeyle hüküm kurulması, …
 
 …
@@ -56,6 +62,8 @@ Sanığın savunmasında suça konu sundurmayı kaldırdığını belirtmesi kar
 Gerekçe bölümünde açıklanan nedenle Yerel Mahkemenin kararına yönelik sanığın temyiz isteği yerinde görüldüğünden hükmün, 1412 sayılı Kanun'un 321 inci maddesi gereği, Tebliğname'ye uygun olarak, oy birliğiyle BOZULMASINA …
 
 ## Yargıtay 4. CD 2024/7477 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1057686400)
 
 Bu açıklamaya göre somut olayda ruhsat almaksızın inşaat yapan sanığın 06.12.2019 tarihli savunmasında "yapıyı yıktıktan sonra belediye ekiplerinin gelerek ondülin tabir edilen malzemeyi yerinden kaldırdığı"na ilişkin savunması ve katılan ...'nın 03.01.2017 tarihli yazısı içeriğinde kaçak yapının iki duvar tuğlalarının kırılarak kısmen yıkıldığının tespit edilmiş olduğunun bildirilmesi ile yıkımın belediye tarafından gerçekleştirildiğine ilişkin 22.02.2017 tarihli yazısı karşısında suça konu binanın yıkımının kim tarafından yapıldığı kesin bir şekilde tespit edilerek, yıkım masraflarının ödenmesi açısından katılan ... tarafından bildirimde bulunulup bulunulmadığı ve yıkım masraflarının sanık tarafından ilgili belediyeye ödenip ödenmediği araştırılmadan eksik incelemeyle mahkumiyet kararı verilmesi hukuka aykırı bulunmuştur.
 
@@ -65,6 +73,8 @@ Gerekçe bölümünde açıklanan nedenle sanığın temyiz istemi yerinde gör�
 
 ## Yargıtay 6. HD 2024/4208 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1121176600)
+
 Mahkeme kararına karşı, asıl ve birleştirilen 2000/1483, 2006/78, 2008/122 E. sayılı davalarda davacılar - birleştirilen 2002/316 E. sayılı davada bir kısım davalılar vekilleri ve birleştirilen 2002/316 Esas sayılı davada davacı vekili tarafından temyiz kanun yoluna başvurulması üzerine, Yargıtay (Kapatılan) 14.
 Hukuk Dairesinin 28.11.2019 tarih ve 2019/1315 E., 2019/8005 K. sayılı ilamıyla, birleştirilen 2000/1483 E., 2000/1920 E., 2000/1922 E., 2002/316 E., 2003/744 E., 2003/744 E., 2006/78 E. ve 2008/122 E. sayılı davalar yönünden taraf vekillerinin yerinde olmayan temyiz itirazlarının reddine karar verilmiş, asıl dava bakımından ise dava konusu inşaatın ruhsatsız yani kaçak durumda olduğu ve ilgili belediye başkanlığı tarafından hakkında yıkım kararı alındığı, mevcut imalatın yasal hale gelip gelemeyeceğinin ve yasal hale gelebilecekse bunun için gereken tüm iş ve işlemlerin ilgili belediyeden sorularak şüpheye yer vermeyecek şekilde belirlenmesi, alınacak cevaba göre konusunda uzman bilirkişi kurulu marifetiyle mahallinde keşif yapılarak rapor alınmak suretiyle mevcut imalat bedelinin ve inşaatın yasal hale getirilmesi için gereken tüm masrafların tespit edilmesi, daha sonra saptanan imalat bedelinden mahsubu sonucu varsa kalan imalat bedelinin davalıdan tahsiline karar verilmesi gerekirken, eksik inceleme ile yazılı şekilde hüküm kurulması doğru görülmemiş, karar bu nedenle bozulmuştur …
 
@@ -73,6 +83,8 @@ Hukuk Dairesinin 28.11.2019 tarih ve 2019/1315 E., 2019/8005 K. sayılı ilamıy
 SONUÇ: Yukarıda açıklanan nedenlerle, asıl davada davacılar vekili ve Birleşen Bakırköy 13. Asliye Hukuk Mahkemesi 2008/122E., 2008/301 K. sayılı davada davacılar vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan kararın ONANMASINA …
 
 ## Yargıtay 5. HD 2024/2775 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1024627400)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
@@ -97,6 +109,8 @@ F) (10) numaralı bendinin hükümden tümüyle çıkartılması suretiyle DÜZE
 
 ## Yargıtay 5. HD 2024/2192 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1049884200)
+
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın davalılar ... San. ve Tic.
 
 …
@@ -118,6 +132,8 @@ Davacı idare ve davalı ... San. Tic. Ltd. Şti vekillerinin temyiz isteminin i
 
 ## Yargıtay 3. HD 2024/1097 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1033903100)
+
 Davalılar; davaya cevap vermemiştir.
 
 …
@@ -129,6 +145,8 @@ Yargıtay (Kapatılan) 13. Hukuk Dairesinin 04.02.2016 tarihli ve 2015/26466 E.,
 Temyiz olunan Mahkeme kararının hüküm fıkrasının (1) numaralı bendinin hükümden çıkartılarak yerine "Davacının davalı ...'a yönelik açtığı davanın kesinleşmesi sebebiyle yeniden hüküm tesisine yer olmadığına" cümlesinin yazılması suretiyle hükmün DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 4. CD 2023/20138 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/930664300)
 
 İlk derece Mahkemesince yapılan yargılama sonunda sanığın üzerine atılı imar kirliliğine neden olma suçunu işlediğine dair mahkûmiyet için yeterli, her türlü şüpheden uzak, kesin ve inandırıcı delil elde edilemediği gerekçesiyle 5271 sayılı Kanun'un 223 üncü maddesinin ikinci fıkrasının (e) bendi uyarınca beraatine karar verilmiştir.
 
@@ -142,6 +160,8 @@ Gerekçe bölümünde açıklanan nedenle sanığın temyiz istemi yerinde gör�
 
 ## Yargıtay 12. CD 2023/5662 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1024828800)
+
 Sanık hakkında daha önce Bursa Cumhuriyet Başsavcılığı'nın 02.09.2009 tarihli iddianamesi ile Tahtakale Mahallesi, Maksem Caddesi 161 pafta 639 ada 34 ve 35 parselde bulunan ve korunması gerekli taşınmaz kültür varlığı olarak tescilli binaları yıkmak suretiyle 2863 sayılı Kanuna muhalefet suçunu işlediğinden bahisle kamu davası açıldığı ve Bursa 7. Asliye Ceza Mahkemesi'nin 2013/740 Esas, 2013/936 Karar sayılı dosyası ile sanığın mahkumiyetine karar verildiği, daha sonra Bursa Cumhuriyet Başsavcılığı'nın 04.09.2015 tarihli iddianamesi ile sanık hakkında eski 58 yeni 10 sayılı parselde bulunan taşınmazı izinsiz yıktığından bahisle hakkında 2863 sayılı Kanuna muhalefet suçundan kamu davası açıldığı ve temyize konu Bursa 10.
 Asliye Ceza Mahkemesi'nin 2015/758 Esas, 2016/477 karar sayılı kararı ile sanığın beraatine karar verildiği anlaşılmakla; sanık hakkında açılan ilk iddianame ile hem eski 34(yeni 10) sayılı parsel hem de eski 35 (yeni 11) sayılı parselde bulunan taşınmazlardan bahsedildiği, 04.09.2015 tarihli iddianame ile de eski 58(yeni10) sayılı parselde bulunan taşınmazdan bahsedildiği, her iki dosyanın incelenerek her iki dosyanın aynı taşınmazlara ilişkin olup olmadığı, sanık hakkında yapılan yargılamanın mükerrer olup olmadığı hususu araştırılıp tespit edilerek sonucuna göre hüküm kurulması gerekirken eksik inceleme ile hüküm kurulması hukuka aykırı görülmüştür.
 
@@ -150,6 +170,8 @@ Asliye Ceza Mahkemesi'nin 2015/758 Esas, 2016/477 karar sayılı kararı ile san
 Gerekçe bölümünde açıklanan nedenle Bursa 10. Asliye Ceza Mahkemesinin, 09.06.2016 tarihli ve 2015/758 Esas, 2016/477 Karar sayılı kararına yönelik katılan vekilinin temyiz isteği yerinde görüldüğünden hükmün, 1412 sayılı Kanun’un 321 inci maddesi gereği, Tebliğname’ye aykırı olarak, oy birliğiyle BOZULMASINA …
 
 ## Yargıtay 7. HD 2023/5426 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/986561900)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; ecrimisil talebinin bir kısım davalılar yönünden kabulüne, diğer talepler yönünden aktif husumet yokluğundan davanın usulden reddine karar verilmiştir.
 
@@ -171,6 +193,8 @@ Açıklanan sebeplerle yerinde görülmeyen tüm temyiz itirazlarının reddi il
 
 ## Yargıtay 3. HD 2023/3697 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1003270000)
+
 Davacı ... A.Ş. vekili asıl davada; imzalanan kira sözleşmesine istinaden ödenmeyen 2015 yılı Aralık ayı kira bedeli olan 41.506,60 TL'nin tahsili için 12.01.2016 tarihinde davalı aleyhine takip başlatıldığını, davalı tarafın itirazı üzerine takibin durduğunu ileri sürerek, takibin devamı ile lehlerine icra inkar tazminatına hükmedilmesini talep etmiştir.
 
 …
@@ -190,6 +214,8 @@ Temyiz olunan İlk Derece Mahkemesi kararının birleşen 2016/786 E. sayılı d
 
 ## Yargıtay 7. HD 2023/3270 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/929545700)
+
 Davacı vekili dava dilekçesinde; davacının 1662 ada 13 parselde kayıtlı taşınmazın maliki olduğunu, davalıların da müvekkilinin parseline bitişik, 14 parselde kayıtlı taşınmazın maliki olduğunu, davalıların taşınmazında bulunan binanın, davacının taşınmazına taşkın olduğunu, dava konusu yapının davacıya ait gayrimenkule müdahalesinin men’ine, taşınmazın tecavüz eden kısmının yıkılmasına, yıkım masraflarının davalılara yükletilmesine, davacının satın aldığı tarihten dava tarihine kadar geçen süre için şimdilik 500,00 TL ecrimisilin faiziyle davalılardan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -201,6 +227,8 @@ Somut olaya gelince; davalı taşınmazın, davacının taşınmazına toplam 7.
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 6. HD 2023/2334 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/926250700)
 
 Davacı vekili, davalı yüklenici ile müvekkili arasında 05.09.1986 tarihli arsa payı karşılığı inşaat sözleşmesi imzalandığını, inşaatta projeye ve ruhsata aykırılıklar bulunduğunu, halen iskân ruhsatı alınamadığını ileri sürerek, 05.09.1986 tarihli sözleşmenin feshini talep ve dava etmiştir.
 
@@ -214,6 +242,8 @@ Bu kararın temyiz edilmesi üzerine, kapatılan Yargıtay 15. Hukuk Dairesi, �
 Bu durumda mahkemece ilgili belediyesinden yapılan inşaatla ilgili Belediye İşlem dosyasının getirtilerek gerekirse mahallinde yeniden keşif ve bilirkişi incelemesi yapılmak suretiyle inşaattaki sözleşme, tasdikli proje, inşaat ruhsatı ve imara aykırılıkların tadilat ruhsat ya da projesi alınmak ya da bu kısımlar yıkılmak suretiyle giderilmesinin mümkün olup olmadığı saptanarak, mümkün olması halinde davalı yükleniciye inşaatın yasal hale getirilmesi ve iskân ruhsatının alınması için makul bir süre verilerek bunun sonucuna uygun bir karar verilmesi, inşaatın yasal hale getirilmesinin mümkün olmaması halinde teslim iskân koşuluna bağlandığı, iskân alınmadığı ve inşaatın ruhsat tasdikli proje ile imara aykırı yapılmış olması sebebiyle hukuken geçerli teslim gerçekleşmediği ve yüklenici temerrüdünün gerçekleştiği kabul edilerek davanın kabulüne karar verilmesi gerekirken eksik inceleme ve yanlış değerlendirme sonucu yazılı gerekçeyle davanın reddi doğru olmamıştır’’ gerekçesiyle mahkeme kararı bozulmuştur.
 
 ## Yargıtay 7. HD 2022/2954 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/763679900)
 
 Davacı vekili, davalının .... Noterliği’nin 07.02.1996 tarihli satış vaadi sözleşmesiyle ile dava konusu dükkanı dava dışı ...’e satmayı vaat ettiğini, satış vaadi sözleşmesi sonrasında yapılan kadastro çalışmaları sonrasında taşınmazın 166 ada 13 parsel olarak tapuya kaydedildiğini, dava dışı ...’in ... Noterliği’nin 19.08.1997 tarihli, satış vaadi sözleşmesiyle dükkanı davacıya satmayı vaat ettiğini, satış bedelini nakden ve tamamen ödediğini, dükkanın sözleşme tarihinden beri davacı tarafından kullanıldığını, davalının taşınmazı tapuda devretmediği gibi meni müdahale davası açtığını belirterek tapu iptali ve tescil talebinde bulunmuştur.
 
@@ -231,11 +261,15 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalılar vekilinin temyiz itirazını
 
 ## Yargıtay 4. CD 2021/28140 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/711541100)
+
 TCK’nın 184/5. maddesinde yer alan “kişinin ruhsatsız ya da ruhsata aykırı olarak yaptığı veya yaptırdığı binayı imar planına ve ruhsata uygun getirmesi halinde, bir ve ikinci fıkra hükümleri gereğince kamu davası açılmaz, açılmış olan kamu davası düşer, mahkum olunan ceza bütün sonuçlarıyla ortadan kalkar” biçimindeki düzenlemeye göre; ... Belediye Başkanlığı tarafından yıkılan binada,sanığın TCK’nın 184/5. maddesindeki düzenlemeden faydalanabilmesi için, yıkım masraflarını karşılayıp karşılamadığı ve sanığa yıkım masrafları açısından katılan ... tarafından bildirimde bulunulup bulunulmadığı belirlenmeden, eksik inceleme ile yazılı şekilde hüküm kurulması, …
 
 Kanuna aykırı ve sanık ... müdafisinin temyiz nedenleri yerinde görüldüğünden tebliğnameye aykırı olarak HÜKMÜN BOZULMASINA …
 
 ## Yargıtay 3. HD 2021/13715 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/734449700)
 
 Davacılar; davalıların maliki olduğu binanın deprem sırasında maliki oldukları binanın üzerine yıkılması sonucu ağır hasar gördüğünü, daha sonra binalarının Valilik tarafından derhal yıkılması sonucunda, zarara uğradıklarını ileri sürerek; fazlaya ilişkin hakları saklı kalmak üzere, şimdilik 2.000.000 TL’nin 09/11/2012 tarihinden itibaren işleyecek yasal faiziyle birlikte davalılardan müştereken ve müteselsilen tahsilini talep etmişlerdir.
 
@@ -256,6 +290,8 @@ SONUÇ: Yukarıda birinci ve ikinci bentte açıklanan nedenlerle hükmün HUMK'
 
 ## Yargıtay 3. HD 2021/11814 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/714693400)
+
 Davacı, babası ...'nın kat maliki bulunduğu ... İli, ... İlçesi, Harbiye Mah.
 
 …
@@ -270,6 +306,8 @@ Yapılan ödemenin 6306 sayılı Kanun kapsamında muaf tutulan vergi olup olmad
 SONUÇ: Yukarıda açıklanan nedenlerle Adalet Bakanlığının kanun yararına bozma talebinin kabulü ile kararın sonuca etkili olmamak üzere KANUN YARARINA BOZULMASINA …
 
 ## Yargıtay 5. HD 2021/11573 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/696809300)
 
 Mahkemece davanın kısmen kabulüne karar verilmiş, hükmün taraflarca istinaf edilmesi üzerine ...Bölge Adliye Mahkemesi 35. Hukuk Dairesi 2018/3509 Esas, 2021/763 Karar sayılı ilamı ile davacının istinaf başvurusunun kısmen kabulüne, davalılar ..., ..., ..., ...,......, ..., ...,... ..., ... ve ...'in istinaf başvurusunun kısmen kabulüne, ilk derece mahkemesi kararının kaldırılmasına, …
 

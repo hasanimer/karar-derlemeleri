@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2018/275 E., 2022/4533 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/763790900)
+
 Muğla İli, Marmaris İlçesi, … Köyü, … Mevkii, … pafta, … parsel sayılı taşınmazın bulunduğu alanda Kültür ve Turizm Bakanlığının 23.07.2014 tarihli kararı ile onaylanan 1/5000 ölçekli Marmaris ve Çevresi Turizm Alanı Kumlubük Arkeolojik Sit Koruma Amaçlı Nazım İmar Planı ile 1/1000 ölçekli Koruma Amaçlı Uygulama İmar Planının iptali istenilmiştir.
 
 …
@@ -48,6 +50,8 @@ Davanın yukarıda özetlenen gerekçeyle davanın reddine ilişkin Mahkeme kara
 
 ## Danıştay 6. D. 2018/2012 E., 2022/4413 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/771976300)
+
 Mersin İli, Mut İlçesi, … Mahallesi, … Caddesi Mevkii, … pafta, … ada, … parsel sayılı taşınmaz üzerindeki kısıtlılık halinin kaldırılması istemiyle yapılan 17.05.2016 tarihli başvurunun zımnen reddine ilişkin işlemin iptaline karar verilmesi istenilmiştir.
 
 …
@@ -69,6 +73,8 @@ Taşınmazı kapsayan alanda taşınmaz üzerindeki kısıtlılığı kaldıraca
 Davanın yukarıda özetlenen gerekçeyle karar verilmesine yer olmadığı ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu …Bölge İdare Mahkemesi … İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2020/8384 E., 2022/3392 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/764256400)
 
 İstanbul İli, Beşiktaş İlçesi, … Mahallesi, … ada, … parsel sayılı taşınmazın maliki olan davacı tarafından; söz konusu taşınmazın 22/07/1983 onaylı 1/1000 ölçekli Boğaziçi Sahil Şeridi ve Öngörünüm Bölgesi Uygulama İmar Planı'nda "kent bütününe hizmet eden yeşil alan" olarak belirlendiğinden bahisle mülkiyet hakkının kısıtlandığı, tasarruf imkanının kalmadığı, davalı İdarece kamulaştırmasız hukuki el atmada bulunulduğu ileri sürülerek şimdilik 15.000.000,00-TL bedelin dava tarihinden itibaren işleyecek faizi ile birlikte tazminine karar verilmesi istenilmiştir.
 
@@ -96,6 +102,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2020/3979 E., 2022/3154 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/792884400)
+
 Öncelikle, usule ilişkin olarak, davacıların dava açma ehliyetlerinin bulunmadığı ve davanın süresi içinde açılıp açılmadığı hususunun Dairemizce re'sen değerlendirilerek sonucuna göre karar verilmesi gerektiği ileri sürülmüştür.
 
 …
@@ -114,6 +122,8 @@ Söz konusu düzenlemelerden de anlaşılacağı üzere, dava konusu maddede ge�
 Yönetmeliğin dava konusu diğer düzenlemeleri yönünden ise DAVANIN REDDİNE …
 
 ## Danıştay 6. D. 2018/6808 E., 2022/2729 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/825521200)
 
 Edirne ili, Merkez ilçesi, ... Mevkii, .... ada ... parsel sayılı taşınmazın kullanımının akaryakıt istasyonuna dönüştürülmesi talebinin reddi yolundaki ... Belediye Meclisinin 05.04.2016 tarih ve .... sayılı kararına karşı yapılan itirazın reddedilmesine dair ... Belediye Meclisinin ... tarih ve ... sayılı kararının iptali istenilmiştir.
 
@@ -142,6 +152,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 13. D. 2021/4699 E., 2022/2603 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/798212600)
+
 Balıkesir ili, Ayvalık ilçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmazın imar yönünden satılmasında bir sakınca bulunmadığından satışı için Belediye Encümenine yetki verilmesine ilişkin ... Belediye Meclisi'nin ... tarih ve ... sayılı kararının ve anılan taşınmazın ... tarihinde ihale yoluyla satışa çıkartılmasına ilişkin ... tarihli işlemin iptali istenilmiştir.
 
 …
@@ -164,6 +176,8 @@ Bu bağlamda, her ne kadar temyiz konusu Mahkeme kararında, mülkiyeti Belediye
 Adası 1/1000 ve 1/5000 ölçekli koruma amaçlı imar planlarının iptal edilmesinin söz konusu alanın kentsel sit alanı olması niteliğini ortadan kaldırmadığı dikkate alındığında, 2863 sayılı Kanun kapsamında kaldığı anlaşılan ihale konusu taşınmazın üzerindeki yapıya ilişkin olarak alınan 04/11/2018 düzenleme tarihli ve ... no'lu yapı kayıt belgesinin davacıya 3194 sayılı Kanun'un Geçici 16. maddesinin 8. fıkrası ile verilen haktan faydalanmasını sağlamayacağından, dava konusu işlemlerde hukuka aykırılık bulunmamaktadır.
 
 ## Danıştay 6. D. 2019/16929 E., 2022/2174 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/764302900)
 
 İstanbul İli, Fatih İlçesi, Tarihi Yarımada içinde bulunan ve Topkapı Sarayının Sepetçiler Kasrı ile Ahırkapı Feneri arasındaki Hasbahçesinin önemli yapılarını (Sepetçiler Kasrı, Şevkiye Köşkü, İncili Köşk, Balıkhane Kasrı vb...) barındıran alanla ilgili olarak alınan Kültür Varlıklarını Koruma Yüksek Kurulunun … gün ve … sayılı kararının 4. 6.
 

@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 13. D. 2021/5203 E., 2022/319 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/752132500)
+
 …
 
 … İdare Mahkemesi'nce verilen kararda;
@@ -39,6 +41,8 @@ KARŞI TARAFIN SAVUNMASI : Davalı idare tarafından, taşınmazın 6306 sayıl�
 2\. 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesi uyarınca … İdare Mahkemesi'nin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2021/4233 E., 2021/14348 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/735566200)
 
 …
 
@@ -61,6 +65,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2019/14783 E., 2021/12907 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/786972900)
+
 İstanbul İli, Sarıyer İlçesi, ... Mahallesi, ... ada, ...parsel sayılı taşınmazda bulunan yapıda ruhsat eki mimari projeye aykırı imalatlar yapıldığından bahisle, söz konusu yapının 2960 sayılı Boğaziçi Kanununun 11. ve 12. maddeleri uyarınca mühürlenmesine ilişkin ... tarih ve ... sayılı yapı tatil tutanağı ve 3194 sayılı İmar Kanununun 42. maddesinin 3. fıkrası uyarınca davacıya 2.000,00 TL para cezası verilmesine ilişkin ... tarih ve ... sayılı Sarıyer Belediye Encümeni kararının iptali istenilmiştir.
 
 …
@@ -79,6 +85,8 @@ Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kısmen kabulü
 
 ## Danıştay 6. D. 2021/7150 E., 2021/10188 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/698296600)
+
 Antalya İli, Kemer İlçesi, ... Mahallesi, ... parsel sayılı taşınmaz üzerinde yer alan yapıda ruhsatsız imalatlar yapıldığından bahisle 3194 sayılı İmar Kanununun 42. maddesi uyarınca temel para cezasına artırım nedenleri de uygulanmak suretiyle toplam 1.185.768,16-TL imar para cezası verilmesine ve aynı Kanunun 32. maddesi uyarınca aykırılığın belirtilen süre içerisinde giderilmediğinden bahisle ruhsatsız imalatların yapı sahibi tarafından yıkılmasına, yapı sahibi tarafından yasal hale getirilmediği takdirde yıkımın Belediye ekipleri tarafından gerçekleştirilerek yıkım masraflarının yapı sahibinden tahsil edilmesine ilişkin ... tarih ve ... sayılı Kemer Belediye Encümeni kararının iptali istemiyle açılan davada; dava konusu işlemin;
 "her ne kadar davalı idarece dava konusu yapıların ruhsatsız olduğundan bahisle davacı şirket adına imar para cezası verilerek yapıların yıkımı kararlaştırılmış ise de; davacı tarafından anılan aykırılıklar için 7143 sayılı Kanun ile 3194 sayılı Kanunu'na eklenen 16. maddenin 4. uyarınca alınan yapı kayıt belgesi alındığı, bu kapsamda yapıların 31/12/2017 tarihinden önce yapıldığı hususunda şüphe bulunmadığı gibi davalı idarece bu durumun kabul edildiği, ayrıca bilirkişi raporunda belirtildiği üzere dava konusu ruhsatsız yapılara dair aykırılıktan etkilenen alanın yapı kayıt belgeleri ile örtüştüğü, bu durumun keşif sırasında bilirkişiler tarafından yapılan ölçümlerde de tespit edildiği gibi davalı idarece de kabul edildiği dikkate alındığında, anılan maddenin "Yapı kayıt belgesi verilen yapılarla ilgili bu Kanun ve 2960 sayılı Kanun uyarınca alınmış yıkım kararları ile tahsil edilemeyen idari para cezaları iptal edilir." hükmü karşısında imar barışı kapsamında kalan dava konusu yapılar için tesis edilen dava konusu encümen kararında hukuka uyarlık bulunmadığı" gerekçesiyle iptali yolundaki ...
 İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararına karşı yapılan istinaf başvurusu üzerine …
@@ -94,6 +102,8 @@ gerektiği, buna göre, dosyada mevcut bilgi ve belgeler incelendiğinde, 19.02.
 
 ## Danıştay İdare Dava Daireleri Kurulu 2021/2041 E., 2021/1605 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/717530000)
+
 Diğer yandan, doğal, tarihi ve arkeolojik sit alanları, kültür varlıkları, ormanlar, meralar ve kıyılar gibi korunması gereken alanlar, ilgili özel kanunlar ve düzenlemeler ile korunduklarından, bu alanlarda yapı kayıt belgesi düzenlenmiş olmasının, özel hükümlerin uygulanmasına engel teşkil etmeyeceği, kaldı ki, sadece 31/12/2017 tarihinden önceki yapılar açısından geçerli olan düzenlemelerin, anılan tarihten sonra tespit edilen mevzuata aykırı yapılar açısından uygulanmasına da imkân bulunmadığı, …
 
 …
@@ -101,6 +111,8 @@ Diğer yandan, doğal, tarihi ve arkeolojik sit alanları, kültür varlıkları
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Danıştay Altıncı Dairesinin temyize konu 03/12/2020 tarih ve E:2019/17474, K:2020/12031 sayılı kararının ONANMASINA …
 
 ## Yargıtay HGK 2024/506 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1104171800)
 
 Davacı vekili dava dilekçesinde; müvekkili ile davalı arasında 05.09.1986 tarihinde arsa payı karşılığı inşaat sözleşmesi düzenlendiğini, ancak davalının sözleşme konusu inşaatı projeye ve ruhsata uygun yapmadığı gibi süresinde de tamamlamadığını, sözleşmeye göre inşaatın bitirilmesi gereken tarihin üzerinden on yedi yıl geçtiği hâlde iskân ruhsatı alınarak kat mülkiyetine geçilmediğini, hâlihazırda binanın bitirilmesine ve yasal hâle getirilmesine olanak bulunmadığını ileri sürerek 05.09.1986 tarihli arsa payı karşılığı inşaat sözleşmesinin feshine karar verilmesini talep etmiştir.
 
@@ -113,6 +125,8 @@ Ayrıca 3194 sayılı İmar Kanunu’nun geçici 16/10 uncu maddesinde yapı kay
 Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarıda belirtilen ilâve gerekçe ve nedenlerden dolayı, 6217 sayılı Kanun’un 30 uncu maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici Madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429 uncu maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2024/45 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1007538600)
 
 5\.
 
@@ -130,6 +144,8 @@ Ayrıca 3194 sayılı İmar Kanunu’nun geçici 16/10 uncu maddesinde yapı kay
 
 ## Yargıtay 3. HD 2025/1912 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1155876900)
+
 Yapı Kayıt Belgesi yapının kullanım amacına yöneliktir. Yapı Kayıt Belgesi alan yapılara, talep halinde ilgili mevzuatta tanımlanan ait olduğu abone grubu dikkate alınarak geçici olarak su, elektrik ve doğalgaz bağlanabilir." şeklindedir. Bu düzenlemeyle 31.12.2017 tarihi öncesinde yapı ruhsatı alınmaksızın yapılan, yapı kullanma izni bulunmayan yapılar için Çevre ve Şehircilik Bakanlığına yapı maliyet bedeli üzerinden yapılacak belli bir miktardaki ödeme karşılığında yapı sahibine "Yapı Kayıt Belgesi" verilmesiyle bu belgenin ait olduğu yapılara ise ilgili mevzuatta tanımlanan ait olduğu abone grubu dikkate alınarak başkaca hiç bir şart (yapı ruhsatı. Yapı kullanma ruhsatı vb) aranmaksızın talep halinde su, elektrik ve doğalgaz bağlanması ile geçici abonelik yapılmasına imkan sağlanmıştır. Bu 3194 sayılı kanunun geçici 16. maddesi toplumda "imar barışı" olarak bilinmektedir.
 
 3194 sayılı Kanunun geçici 16. maddesine göre, 31.12.2017 tarihinden sonra yapılan yapılar için ise aynı Kanunun 31. maddesine göre yapı ruhsatı ve yapı kullanma ruhsatının aranması 3194 sayılı Kanunun Geçici 11. maddesini değiştiren 01.07.2022 tarihli ve 7417 sayılı kanunun 39. maddesinin yürürlüğe girdiği 05.07.2022 tarihine kadar devam etmiştir.
@@ -139,6 +155,8 @@ Yapı Kayıt Belgesi yapının kullanım amacına yöneliktir. Yapı Kayıt Belg
 İlk Derece Mahkemesi kararının aynı Kanun'un 371. maddesi uyarınca davacı yararına BOZULMASINA …
 
 ## Yargıtay 6. HD 2023/3701 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985255400)
 
 İlk Derece Mahkemesi kararı davacı vekili tarafından duruşma istemli temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 07.11.2023 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 
@@ -162,6 +180,8 @@ HMK’nın 225 inci maddesi uyarınca; yeminin konusu, davanın çözümü bakı
 Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 6. HD 2022/1108 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/740737400)
 
 Dava, davacı arsa sahipleri tarafından açılan arsa payı karşılığı inşaat sözleşmesinin feshine ve yapılan inşaatın yıkılmasına, davalı tarafa ait tapu kayıtlarının iptali ile kira tazminatı talebine ilişkindir.
 
@@ -187,6 +207,8 @@ Yapı Kayıt Belgesinin, yapının yeniden yapılmasına veya kentsel dönüşü
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacılar vekilinin tüm temyiz itirazlarının reddine, 2. bent kapsamında ... vekilinin temyiz itirazlarının kabulüne, 3. bent kapsamı ile temyiz eden davalılar ..., ..., ..., ... İnş Turizm Taş. Gıda Ot. San. Tic. Ltd. Şti., ..., ..., ...’in temyiz itirazlarının kabulü ile hükmün temyiz eden davalılar lehine BOZULMASINA …
 
 ## Yargıtay 15. HD 2021/65 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/634363400)
 
 Dava, eser sözleşmesinin bir türü olan arsa payı karşılığı inşaat sözleşmesi gereğince tapu iptâli ve tescil istemine ilişkindir.
 

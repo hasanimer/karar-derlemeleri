@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2019/2391 E., 2021/3513 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/672909900)
+
 Karabük İli, Eflani İlçesi, …
 Köyü, … ada, … parsel sayılı taşınmaz üzerinde bulunan tescilli yapının yıkılarak yerine yeni yapı yapıldığından bahisle, yeni yapılan ruhsatsız yapının yıkılarak tescilli yapının restitüsyon ve rekonstrüksiyon projelerinin iletilmesine ilişkin … tarihli, … sayılı Karabük Kültür ve Tabiat Varlıklarını Koruma Bölge Kurulu kararı; bu karara dayanılarak alınan ruhsatsız yapının yıkımına ilişkin … tarihli, … sayılı Karabük İl Encümeni kararı ve belirtilen kararlara istinaden, ruhsatsız yapının 30 gün içinde yıktırılması, aksi taktirde 3194 sayılı Kanunun 39. maddesi uyarınca yıktırılarak, yapılan masrafın %20 fazlasıyla tahsil edileceğine ilişkin … tarihli, … sayılı Karabük İl Özel İdaresi işleminin iptali istemiyle açılan davada, dava konusu Karabük İl Encümeninin … tarihli, … sayılı kararına yönelik davanın reddi, dava konusu … tarihli, … sayılı işlemin ise iptali yolundaki İdare Mahkemesi kararının Danıştay Ondördüncü Dairesinin 29/05/2014 tarih ve E:2012/2429, K:2014/6284 sayılı kararıyla bozulması üzerine, bozma kararına uyularak Karabük Kültür ve Tabiat Varlıklarını Korumu Kurulunun 19/08/2009 tarih ve 1344 sayılı işlemi ile bu karar doğrultusunda 3194 sayılı İmar Kanununun 32.
 maddesi uyarınca yapının kaldırılmasına dair Karabük İl Encümeni'nin 18/08/2010 tarih ve 100 sayılı kararı yönünden davanın reddi, dava konusu … tarih ve … sayılı işlemin ise iptali yolunda verilen İdare Mahkemesi kararının Danıştay Ondördüncü Dairesinin 08/03/2016 tarih ve E:2015/9094, K:2016/1510 sayılı kararıyla bozulması üzerine, bozma kararına uyularak, Karabük Kültür ve Tabiat Varlıklarını Koruma Bölge Kurulu'nun … tarihli, … sayılı kararı ile Karabük İl Encümeninin … tarih ve … sayılı kararı yönünden davanın reddi, Karabük İl Özel İdaresinin … tarih ve … sayılı işlemi yönünden dava konusu işlemin iptali yolunda … İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararın, redde ilişkin kısmının usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
@@ -35,6 +37,8 @@ Karar veren Danıştay Altıncı Dairesince, Tetkik Hakiminin açıklamaları di
 … İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı karar ve dayandığı gerekçe hukuk ve usule uygun olup, bozulmasını gerektirecek bir sebep bulunmadığından, temyiz isteminin reddi ile anılan kararın temyiz edilen kısmının ONANMASINA …
 
 ## Danıştay 2. D. 2021/398 E., 2021/3391 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/717794200)
 
 Danıştay Onuncu Dairesinin 18/02/2014 günlü, E:2013/5611, K:2014/913 sayılı bozma kararına uyularak … İdare Mahkemesinin temyize konu kararıyla; davacı ile davalı idare arasında ilk olarak 27/06/2000 tarihinde imzalanan kira sözleşmesi ile kullanıma başlanan ve 10/02/2004 tarihli kira sözleşmesiyle devam eden kiracılık ilişkisinin davacı tarafından yatırılan ve davalı idare tarafından da kabul edilen kira bedelleri ile devam ettirildiği göz önüne alındığında, kira sözleşmesinin hukuka uygun şekilde feshedilmediği açık olup, davacının taşınmazdaki işgalinin fuzuli olarak değerlendirilmesi hukuken mümkün olmadığından, 2886 sayılı Devlet İhale Kanunu’nun 75.maddesine istinaden söz konusu taşınmazdan tahliyesine yönelik tesis edilen dava konusu işlemlerde hukuka uyarlık bulunmadığı gerekçesiyle dava konusu işlemlerin iptaline karar verilmiştir.
 
@@ -51,6 +55,8 @@ Dosyanın incelenmesinden, İstanbul ili, Sarıyer ilçesi, … Mahallesi, … S
 … İdare Mahkemesince verilen … günlü, E:… , K:… sayılı kararın, 2577 sayılı İdari Yargılama Usulü Kanunu'nun temyize konu kararın verildiği tarih itibarıyla yürürlükte olan haliyle 49. maddesinin 1/b fıkrası uyarınca BOZULMASINA …
 
 ## Danıştay 6. D. 2020/7060 E., 2021/674 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/660474900)
 
 …
 
@@ -71,6 +77,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin ... İda
 
 ## Danıştay İdare Dava Daireleri Kurulu 2020/1884 E., 2021/135 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/678028500)
+
 Diğer taraftan, yenileme alanı içerisinde bulunan korunması gerekli kültür varlığı olarak tescilli yapılara yönelik yıkım da dahil her türlü uygulamanın, kültür varlıklarını koruma bölge kurulu kararı ile yapılacağı ve koruma alanlarının bölgenin gelişimine uygun olarak yeniden inşa ve restore edilmesinin, 5366 sayılı Kanun'un 1. maddesinde öngörülmüş olması hususları dikkate alındığında, bilirkişi raporundaki, "yenileme alanının yıkıp yeniden yapma süreçlerini içerdiğine" yönelik tespitin de, hükme esas alınabilecek nitelikte bulunmadığı, …
 
 …
@@ -78,6 +86,8 @@ Diğer taraftan, yenileme alanı içerisinde bulunan korunması gerekli kültür
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Danıştay Altıncı Dairesinin temyize konu 10/03/2020 tarih ve E:2020/1237, K:2020/3499 sayılı kararının ONANMASINA …
 
 ## Danıştay 6. D. 2020/1933 E., 2020/9847 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/633713200)
 
 Temyize konu ... İdare Mahkemesinin … tarih ve E: …, K: … sayılı kararında; dava konusu işlemlerin iptali yolundaki İdare Mahkemesi kararının, Danıştay Ondördüncü ve Sekizinci Daireleri müşterek kurulunca verilen 20/02/2018 tarih ve E:2017/3703, K:2018/807 sayılı kararla, açık otopark işletmesinin faaliyetten men'ine ilişkin İstanbul Büyükşehir Belediye Başkanlığının … tarihli, … sayılı işlemi ile faaliyetten men kararının 07/03/2011 tarihinde yerine getirileceğinin bildirimine ilişkin 28/02/2011 tarihli işleme ilişkin kısmının onanması, … tarihli, … sayılı İstanbul II Numaralı Kültür ve Tabiat Varlıklarını Koruma Bölge Kurulu kararına ilişkin kısmının ise bozulması üzerine, bozma kararına uyularak; İstanbul İli, Beyoğlu İlçesi, …
 Mahallesi, Sokullu Mehmet Paşa Camii, Azapkapı Çeşmesi ve Galata Surları komşuluğunda, … ada, …-…-…-…-…-…-…-…-… sayılı parsellerde bulunan ve davacı tarafından işletilen otoparkın, dava konusu İstanbul II Numaralı Kültür ve Tabiat Varlıklarını Koruma Bölge Kurulunun … günlü, … sayılı işlemi ile kaldırılmasına ve söz konusu alanın 1/5000 ölçekli Koruma Amaçlı Nazım İmar Planı doğrultusunda park olarak düzenlenmesine karar verildiği, ancak otoparkın bulunduğu alanı da kapsayan 1/5000 ölçekli Beyoğlu Perşembe Pazarı Kentsel Sit Alanı Koruma Amaçlı Nazım İmar Planının, ...
@@ -93,6 +103,8 @@ Dosyanın incelenmesinden; İstanbul İli, Beyoğlu İlçesi, … Mahallesi, Sok
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize konu ... İdare Mahkemesinin … tarih ve E: …
 
 ## Danıştay 6. D. 2019/9450 E., 2020/8311 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/629281300)
 
 Davanın reddi yolundaki İdare Mahkemesi kararının Danıştay Ondördüncü Dairesince verilen 03/04/2014 günlü, E:2012/9655, K:2014/4295 sayılı karar ile dava konusu işlemin, köy gelişim sahasının kaldırılması ve yeni bir köy gelişim sahası belirlenmemesine yönelik kısmı bakımından davanın reddine ilişkin kısmının onanması, işleme konu taşınmazların 1'inci derece doğal sit alanı olarak belirlenmesine yönelik kısım bakımından davanın reddine ilişkin kısmının bozulması üzerine; bozma kararına uyularak, … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla; dosyadaki bilgi ve belgeler ile bilirkişi raporunun birlikte değerlendirilerek, dava konusu işlemin davacının maliki olduğu …, … ve … parsel sayılı taşınmazların 1'inci derece doğal sit alanı olarak belirlenmesine ilişkin kısmının iptaline karar verilmiştir.
 
@@ -113,6 +125,8 @@ Mahkeme kararı ve dayandığı gerekçenin usul ve yasaya uygun olduğu belirti
 Yukarıda özetlenen gerekçeyle dava konusu işlemin davacının maliki olduğu …, … ve … parsel sayılı taşınmazların 1'inci derece doğal sit alanı olarak belirlenmesine ilişkin kısmının iptaline ilişkin temyize konu … İdare Mahkemesinin … tarih ve E:…
 
 ## Danıştay 6. D. 2019/10718 E., 2020/7273 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/620901400)
 
 …
 
@@ -137,6 +151,8 @@ Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile an�
 
 ## Danıştay 14. D. 2011/15162 E., 2012/7461 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/45412900)
+
 …
 
 … İdare Mahkemesi'nin … günlü ve E:…, K:… sayılı kararının; usul ve yasaya uygun olmadığı ileri sürülerek bozulması istenilmektedir.
@@ -151,6 +167,8 @@ Açıklanan nedenlerle, … İdare Mahkemesi'nin … günlü, E:…, K:… sayı
 
 ## Danıştay 14. D. 2011/14463 E., 2011/3588 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/45474700)
+
 …
 
 … İdare Mahkemesince verilen … günlü, E:…, K:… sayılı kararın, usul ve yasaya uygun olmadığı ileri sürülerek bozulması istenilmektedir.
@@ -163,10 +181,14 @@ Açıklanan nedenlerle, … İdare Mahkemesince verilen … günlü, E:.., K:…
 
 ## Danıştay 1. D. 2010/2077 E., 2011/134 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18458700)
+
 Dosyanın incelenmesinden, arkeolojik sit alanı ilan edilen yerlerde yapılan izinsiz inşaatlar hakkında gerekli işlemleri yapmadıkları iddiası ile ilgili olarak yapılan ön incelemede; Kültür ve Tabiat Varlıklarını Koruma Yüksek Kurulu kararıyla 1 ve 2 nci derece arkeolojik sit alanı ilan edilen …, Hayati …, … ve … Mahallelerinde kaçak yapılaşmaya göz yumulduğu ve bu kaçak yapılara ilişkin alınan yıkım kararlarının uygulanmadığı iddiasıyla ilgili olarak ön inceleme yapıldığı ve … ve … hakkında İçişleri Bakanı tarafından soruşturma izni verilmesine ilişkin … tarih ve Kont. Bşk…. sayılı kararın verildiği; ilgililer tarafından yapılan itirazın da Dairemizin 6.4.2010 tarih ve E:2010/364, K:2010/573 sayılı kararı ile reddedilerek kesinleştiği ve gerekli soruşturmanın yapılması amacıyla dosyanın … Cumhuriyet Başsavcılığına gönderildiği; bunun yanı sıra, … Mahallesinde, … ve …. tarafından yapılan izinsiz inşaatların yıkılmasına ilişkin …
 Kültür ve Tabiat Varlıklarını Koruma Bölge Kurulunca … tarih ve …sayılı kararın alındığı; bu karar uyarınca Belediye Encümeni tarafından adı geçen kişiler tarafından yapılan iki adet izinsiz inşaatın yıkılmasına ilişkin … tarih ve … sayılı kararın verildiği; bu yıkım kararının ilgililer tarafından uygulanmadığı gerekçesi ile … ve … hakkında soruşturma izni verilmesinin önerildiği; yetkili merci tarafından da adı geçen ilgililer hakkında … tarih ve Kont.Bşk. … sayılı soruşturma izninin verildiği; ancak, incelenen dosyada ilgililere isnat edilen bu eylemin tarihi ve niteliği itibariyle daha önce ön inceleme yapılan eylemin kapsamında kaldığından adı geçenler hakkında yetkili merci tarafından isnat edilen eylem nedeniyle herhangi bir karar verilmemesi gerekirken mükerrer karar verildiği anlaşıldığından, itirazların kabulüyle, İçişleri Bakanının … ve … hakkında soruşturma izni verilmesine ilişkin … tarih ve Kont.Bşk. … sayılı kararının kaldırılmasına, dosyanın İçişleri Bakanlığına, kararın bir örneğinin itiraz edenlere gönderilmesine 27.1.2011 tarihinde oybirliğiyle karar verildi.
 
 ## Danıştay 1. D. 2006/1255 E., 2007/133 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18281600)
 
 Dosyanın incelenmesinden, şikayetçinin, … Mahallesi, … ada, … parsel sayılı mülkiyeti kendisine ait taşınmazda sera yapımı için izin istemiyle … Müze Müdürlüğüne başvuruda bulunduğu, Müze Müdürlüğünce konunun … Kültür ve Tabiat Varlıklarını Koruma Bölge Kuruluna intikal ettirildiği, Kurulca söz konusu yerin üçüncü derecede arkeolojik ve ikinci derecede doğal sit alanı içinde olduğu, muz serasının konstriksiyon sisteminin kolayca kaldırılabilecek nitelikte olmadığı gerekçesiyle talebin reddedildiği, Belediye Başkanlığınca, yapının imar mevzuatına aykırı ve ruhsat alınmadan tesis edildiği, ayrıca … Kültür ve Tabiat Varlıklarını Koruma Bölge Kurulunca sera yapılmasının uygun bulunmadığı gerekçesiyle … tarihinde mühürlendiği, şikayetçinin … Kültür ve Tabiat Varlıklarını Koruma Bölge Kurulunun sera yapılmasına izin verilmemesi işlemine karşı …
 İdare Mahkemesinde açtığı yürütmeyi durdurma istemli iptal davasında … günlü, … sayılı yürütmenin durdurulması kararı verildiği, bu iptal kararı üzerine şikayetçi tarafından Belediye Başkanlığına hitaben yazılan 2.8.2005 tarihli dilekçeyle mahkeme kararı gereğince mührün kaldırılmasının istendiği, belediyece mühürün kaldırılmaması üzerine 30.9.2005 tarihinde … Cumhuriyet Başsavcılığına mahkeme kararının gereğini yerine getirmeyen belediye başkanının görevini kötüye kullandığından bahisle şikayette bulunulduğu anlaşılmıştır.
@@ -176,6 +198,8 @@ Dosyanın incelenmesinden, şikayetçinin, … Mahallesi, … ada, … parsel sa
 Olayda Kültür ve Tabiat Varlıklarını Koruma Bölge Kurulunca tesis edilen sera yapımı için izin vermeme işlemine karşı açılan davada, … İdare Mahkemesince verilmiş olan yürütmenin durdurulmasına ilişkin … günlü …
 
 ## Danıştay 6. D. 2004/8089 E., 2006/6505 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18288800)
 
 …
 
@@ -194,6 +218,8 @@ Dosyanın incelenmesinden ise ... Kentsel Sit Alanı içerisinde kalan ve İstan
 Açıklanan nedenlerle temyize konu .... İdare Mahkemesinin ... günlü, E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2003/8151 E., 2005/5673 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17292400)
 
 …
 
@@ -215,20 +241,28 @@ Açıklanan nedenlerle ... İdare Mahkemesinin ... günlü, E:..., K:... sayıl�
 
 ## Danıştay 2. D. 2000/680 E., 2001/1450 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17681100)
+
 …
 
 … İli, … İlçesi, … Köyü, … mevkii … pafta, … ve … sayılı parseller üzerinde yapılan inşaatın yıkılması yolunda alınan gerek … Kültür ve Tabiat Varlıklarını Koruma Kurulunun … gün ve … sayılı ve gerekse … Belediye Encümeninin … gün ve … sayılı kararlarına karşı açılan davalarda, … İdare Mahkemesinin … gün ve E:… sayılı ile … gün ve E:… sayılı "sözkonusu yurt binası ve ek tesislerinin Çevre Kanununun Su Kirliliği Kontrol Yönetmeliği ve 3386 sayılı Yasa ile değişik 2863 sayılı Yasa hükümlerine aykırılık teşkil etmediğinden bahisle inşaatın yıktırılması yönündeki adıgeçen idareler işlemlerinin yürütmelerinin durdurulmaları" yolunda vermiş olduğu kararların varlığı dikkate alındığında; Belediye Başkanı … ile …'in herhangi bir usulsüzlüklerinden söz etmenin mümkün olmadığı anlaşıldığından itirazlarının kabulü ile haklarında soruşturma izni verilmesine ilişkin İçişleri Bakanının … gün ve … sayılı kararının kaldırılmasına 29.5.2001 gününde oybirliği ile karar verildi.
 
 ## Danıştay 2. D. 2000/678 E., 2001/1431 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17680300)
+
 Soruşturulacak Eylem : … Caddesi, … Sokağı, No:… ve …'te bulunan gayrimenkullerin … Kültür ve Tabiat Varlıklarını Koruma Kurulundan izin alınmadan yıkılarak imar planına aykırı olarak iki kat fazla yapılmasına gözyummak ve inşaatın mühürlenmesine rağmen yasal işlem yapmamak.
 
 ## Danıştay 2. D. 2001/496 E., 2001/1225 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17676600)
 
 Marmara Takımadalarından Büyükada, Heybeliada, Burgazada ve Kınalıada'da çöp dökme yerlerinin bulunduğu, Belediye Başkanlığınca kullanılan çöp dökme yerlerine Orman Genel Müdürlüğünce izin ve irtifak hakkı verildiği, İstanbul III Numaralı Kültür ve Tabiat Varlıklarını Koruma Kurulundan uygun görüş alındığı, …'da ... pafta … ada … nolu parseldeki binaya; havuz, asansör vb. tadilat yapılması amacıyla düzenlenen … tarihli, … sayılı yapı ruhsatı için önceden İstanbul III Numaralı Kültür ve Tabiat Varlıklarını Koruma Kurulu Müdürlüğünden uygunluk kararı alındığı, Adalar Kaymakamlığınca 3091 sayılı Kanuna göre karar alınmadığı, 2886 sayılı Kanununun 75. maddesi doğrultusunda verilmiş iki adet kararın uygulanmasında Belediye Başkanlığının herhangi bir sorumluluğunun bulunmadığı, Burgazada'da 6 numaralı yolun deniz yönünde …'na ait yerin yakınındaki umuma ait deniz iskelesinin 29.30.31 Aralık 1999 tarihinde meydana gelen şiddetli lodos nedeniyle büyük ölçüde harap olduğu ve mahalle sakinleri tarafından kendi imkanlarıyla onarılıp ve bakımının yapıldığı, İstanbul III nolu Kültür ve Tabiat Varlıklarını Koruma Kuruluna bilgi verildiği, …'da …'e ait … pafta, … ada, … parsel sayılı yerdeki
 duvarın yıkılması yönünde alınan … gün ve … sayılı Belediye Encümen kararının uygulanmasına başlanıldığı ancak yaz aylarında 5 ay süreyle inşaat yasağı uygulanması nedeniyle meydana gelen gecikmeden sonra tecavüzlü kısmın tamamen yıkıldığı dosyada bulunan bilgi ve belgelerden anlaşıldığından …, …, … ile …'nın itirazlarının kabulü ile İçişleri Bakanı tarafından soruşturma izni verilmesine ilişkin … gün ve … sayılı kararın kaldırılmasına 4.5.2001 tarihinde oybirliği ile karar verildi.
 
 ## Danıştay 2. D. 2001/244 E., 2001/798 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17667900)
 
 1 inci maddeden haklarında soruşturma izni verilen …, …, … ile …'nin, …
 1 Numaralı Kültür ve Tabiat Varlıklarını Koruma Kurulu kararı ile yeni inşaat için izin verilen ancak ruhsata aykırı yapılan 4 yapı, tarihi eser olmasına rağmen yıkılarak izinsiz inşa edilen 2 yapı, Belediye tarafından yeni inşaat izni verilen fakat projesine aykırı yapılan 7 yapı ve ruhsatsız yapıldığı tesbit edilen 1 kaçak yapı ile ilgili olarak usulüne uygun yapı tatil tutanakları tutup, Belediye Encümenince 3194 sayılı İmar Kanununun 32 nci maddesi uyarınca yıkım kararları aldıkları, ancak Belediye'nin yeterli sayıda personel, zabıta ve ekipmanı bulunmadığı için sözkonusu yıkımları gerçekleştiremedikleri, 2 nci maddeden …'nun, … pafta, … ada, … parselde başlanan inşaata projesine aykırı olarak 500 m2 ilave yapılmasına gözyumduğu ileri sürülmekte ise de; sözkonusu kaçak yapılan kısmın tesbiti ile birlikte 2.9.1997 tarihinde yapı tatil tutanağı düzenletip, Belediye Encümeninin … gün ve … sayılı toplantısında yıkım kararı aldırdığı, bahsi geçen inşaatın elektirik ve suyunun kesilmesi için İSKİ ve TEK'e yazılar gönderdiği, dolayısıyla İmar Müdürü olarak sorumluluğunun gereğini yerine getirdiği dosyadaki bilgi ve belgelerden anlaşıldığından, itirazların kabulü ile İçişleri Bakanı

@@ -23,11 +23,15 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 12. HD 2007/22369 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/74303400)
+
 Alacaklının Bursa Asliye Ticaret Mahkemesinden aldığı 26.09.2006 tarihli ve 2006/1401 D. İş. sayılı ihtiyati haciz kararına dayanarak 02.10.2006 tarihinde kambiyo senetlerine mahsus haciz yoluyla Bursa İcra Müdürlüğünde takip başlattığı görülmüştür. Dava şartları kural olarak davanın açıldığı tarihe göre belirlenir. Mahkemece davanın başında dava şartlarının bulunup bulunmadığını kendiliğinden araştırıp uygulamakla yükümlüdür.(Her dava (takip) açıldığı tarihte tespit edilen vaziyet hükme ittihaz olunması ihtiva eylemesini 28.11.1956 gün ve 15-15 sayılı İçtihadı Birleştirme Kararında da benimsenmiştir) Bu nedenle somut olayda da gözlendiği gibi takip tarihinde HUMKnun 12.madde nedeniyle Bursa İcra Daireleri yetkili olduğundan daha sonra borçlu itirazı ile ihtiyati haciz kararının kaldırılması anılan icra dairesinin yetkisini etkilemez. Açıklanan nedenle Mahkemece yetki itirazının reddi ile sair itiraz nedenleri incelenerek oluşacak sonuca göre bir karar vermek gerekirken yazılı gerekçe ile yetkisizlik kararı verilmesi doğru görülmemiştir.
 
 SONUÇ :Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK.366. ve HUMK.428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2007/16912 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76463400)
 
 Alacaklı tarafından borçlu aleyhine İstanbul 9. icra müdürlüğünün 2005/7265 esas sayılı takip dosyasında kambiyo senetlerine mahsus haciz yolu ile icra takibine geçilmiş borçlunun süresinde İstanbul icra mahkemesine başvurarak İstanbul icra dairesinin yetkisiz olduğuna ilişkin itirazda bulunduğu, anılan mahkemece 10.11.2005 tarih ve 2005/886 esas-2005/1713 K.sayılı kararı ile İstanbul icra dairesi yetkisizliğine ve takip dosyasının yetkili Bursa icra dairesine gönderilmesine karar verildiği ve bu kararın da 19.01.2007 de kesinleştiği bu kesinleşme tarihine göre de alacaklının takip dosyasını yasal 10 günlük sürede Bursa icra dairesine gönderilmesini İstanbul icra dairesinden istediği, anılan dairece dosyanında Bursa icra dairesine gönderildiği görülmektedir. İstanbul icra dairesinde takip başlatılmakla zamanaşımı kesilmiştir. Başlayan takip burada da devam etmektedir. Borçlunun icra dairesinin yetkisine yönelik itirazı üzerine alacaklının takip tosyasında itirazın mahkemece karara bağlanma süresi içerisinde herhangi bir işlem yapmasına fiilen olanak bulunmamaktadır.
 Yetkisizlik kararının kesinleşmesi üzerine de süresinde İstanbul icra dairesine başvurarak takip dosyasının yetkili icra dairesine gönderilmesini sağlamış ve borçluya yetkili icra dairesinden yeniden ödeme emri tebliğ ettirmiştir. Bu durumda İİK'nun 726. maddede de öngörülen zamanaşımı süresi dolmadığından, borçlunun bu yöne ilişkin isteminin reddiyle, diğer itirazları incelenerek oluşacak sonuca göre bir karar verilmesi gerekirken yazılı gerekçe ile icranın geri bırakılması yönünde hüküm kurulması isabetsizdir.
@@ -36,11 +40,15 @@ SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararın
 
 ## Yargıtay 12. HD 2007/14426 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/74907800)
+
 Borçlu hakkında kambiyo senetlerine mahsus icra takibi başlatılmış ve borçlunun süresinde yetki itirazında bulunduğu anlaşılmaktadır. Konuyla ilgili İİK.nun 169/a-1. maddesinin son cümlesi aynen "icra mahkemesi hükmi yetki itirazının incelenmesinde taraflar gelmesede gereken kararı verir" yasal düzenlemesini içermektedir. Bu düzenleme karşısında yetki itirazının incelenerek sonuçlandırılması gerekirken borçlunun duruşmaya gelmediğinden bahisle önce itirazın işlemden kaldırılmasına bilaharede HUMK'nun 409. maddesi uyarınca açılmamış sayılmasına karar verilmesi isabetsizdir.
 
 SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İ.İ.K. 366 ve H.U.M.K.’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2007/12987 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/73847800)
 
 Borçlu hakkında kambiyo senetlerine mahsus haciz yolu ile başlatılan takiple, örnek 10 ödeme emri borçluya Bursa adresinde tebliğ edilmiştir. İİK.nun 50 nci maddesi göndermesi ile olayda uygulanması gereken HUMK.nun 9/1-2 maddeleri uyarınca borçlunun ikametgahının bulunduğu yer icra dairesi yetkilidir. Mahkemece yetkisizlik kararı verilmesi gerekirken, alacaklının ikamet ettiği yerin yetkili olduğundan bahisle yetki itirazının reddine karar verilmesi isabetsizdir.
 
@@ -48,11 +56,15 @@ SONUÇ : Borçlu vekilinin temyiz itirazlarının kabulü ile mahkeme kararını
 
 ## Yargıtay 12. HD 2007/12869 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/73773100)
+
 Alacaklı tarafından yetki itirazında bulunan borçlu şirket ile itirazda bulunmayan şirket aleyhine kambiyo senetlerine mahsus haciz yolu ile icra takibine geçilmiş, itiraz etmeyen diğer borçluya ödeme emri A..Organize Sanayi Bölgesi .. Cadde No: .C Adresinde tebliğ edilmiş ve takip onun yönünden kesişleşmiş bulunmaktadır. İİK.nun 50. maddesinin göndermesi ile uygulanması gereken HUMK.nun 9/2. maddesi 1. cümlesine göre davalı (borçlu) birden fazla ise bunlardan birinin “ikametgahında dava açılabilir.(takip yapılabilir.) Bu durumda diğer borçlular yetki itirazında bulunamazlar. Takibin yapıldığı Aksaray İcra Dairesi borçlu A.. R.Ot. Teks. Ür. San. Tic. Ltd. Şti.’nin ikametgahındaki ve onun için genel yetkili icra dairesi olduğundan borçlu O..R..Mak. H. İhr.Ltd.Şti’nin yetkiye yönelik itirazı yerinde bulunmadığından mahkemece borçlunun bu itirazının reddine karar verilip diğer itirazlar incelenerek oluşacak sonuca göre bir karar verilmesi gerekirken yetki itirazının kabulü yönünde hüküm kurulması isabetsizdir.
 
 SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2007/8532 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/74268300)
 
 Kambiyo senetlerine mahsus haciz yolu ile takipte borçlu yetki itirazını, İİK.nun 168/5. maddesi uyarınca, ödeme emrinin tebliğinden itibaren yasal 5 günlük süre içerisinde, İcra Mahkemesi'ne bildirmiştir. İcra Mahkemesi'nce bu itiraz İİK.nun 169/a-1. maddesi uyarınca incelenip, taraflar gelmeseler bile yetki itirazı ile ilgili bir karar vermesi gerektiğinden mahkemece dosyanın işlemden kaldırılmasına ve sonucunda davanın açılmamış sayılmasına karar verilmesi isabetsizdir.
 
@@ -60,11 +72,15 @@ SONUÇ : Borçlu vekilinin temyiz itirazlarının kabulü ile mahkeme kararını
 
 ## Yargıtay 12. HD 2007/6549 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/72774500)
+
 Alacaklının kambiyo senetlerine mahsus haciz yoluyla başlattığı takipte müşteki borçlu Muhammed A. K.'a 13.10.2006 tarihinde ödeme emri tebliğ edilmiş, adıgeçen borçlu yasal süresi içerisinde Erzurum İcra Mahkemeleri'nin yetkisine karşı çıkmıştır. İcra mahkemesince HUMK'nun 9/2.maddesi gerekçe yapılarak yetki itirazı reddedilmiş ise de; diğer takip borçlusu ... her ne kadar Erzurum'da ikamet ediyor ise de, bu şahsa 23.11.2006 tarihinde ödeme emri tebliğ edildiğinden şikayet tarihinde bu borçlu yönünden Erzurum İcra Mahkemeleri'nin yetkisinin kesinleştiği söylenemez. Açıklanan nedenle mahkemece borçlunun yetki itirazının kabulü ile dosyanın tefrikine karar verilmesi gerekirken işin esasının incelenmesi isabetsizdir.
 
 SONUÇ : Borçlu vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2007/3572 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/71392200)
 
 Kural olarak her dava açıldığı tarihteki koşullara göre değerlendirilir. Bu nedenle alacaklının Konya İcra Dairelerinde başlattığı kambiyo senetlerine mahsus haciz yolu ile takipte takip borçlularından S. T.'a ödeme emri 30.11.2006 tarihinde Konya'da tebliğ edilmiş, ancak tdiğer takip borçlularından Samsun adresinde ikamet eden N. A. 28.11.2006 tarihinde Konya İcra Dairelerinin yetkisine (S. T. hakkında (Konya İcra Dairelerinin yetkisi kesinleşmeden) önce icra mahkemesine başvurduğundan mahkemece yapılması gereken iş muhatap banka, keşide yeri ve diğer iki borçlu adresi (ödeme emirleri Samsun adresinde tebliğ edilmiştir.) Samsun olmakla Samsun İcra Daireleri yetkili olduğundan bahisle yetkisizlik kararı vermek gerekirken bu aşamada uygulama yeri bulunmayan H.U.M.K.nun 9/2. maddesi gerekçe yapılarak ve aksine düşüncelerle yetki itirazının reddi isabetsizdir.
 
@@ -72,12 +88,16 @@ SONUÇ : Borçlu vekilinin temyiz itirazlarının kabulü ile mahkeme kararını
 
 ## Yargıtay 12. HD 2007/1147 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/73081000)
+
 Alacaklının Malatya İcra Dairesinde kambiyo senetlerine mahsus haciz yolu ile 04.09.2002 tarihinde başlattığı takibe karşı borçlunun yetki itirazında bulunulması üzerine Malatya İcra Mahkemesince Adıyaman İcra Dairesinin yetkili olduğuna ilişkin 27.11.2002 tarihinde verilen kararın kesinleşmesi üzerine HUMK.nun 193.madde koşullarında dosya yasal 10 günlük süre içerisinde Adıyaman İcra Dairesine gönderilmemiştir. Nitekim bu durum Adıyaman İcra Müdürlüğünce de tesbit edilmiş ve 09.03.2005 tarihli müdürlük kararı ile dosya yeniden harçlandırılmıştır. Bu durumda, Adıyaman İcra Müdürlüğündeki İcra Müdürü işlemi ile yeni bir takip yapıldığının kabulü gerekir. Kaldı ki, alacaklı tarafça da bu husus benimsenmiş, harçlar ikmal edilmiş, borçluya 163 örnek ödeme emri tebliğ olunmuştur. Bir başka ifade ile İcra Müdürünün 09.03.2005 tarihli kararı şikayet konusu yapılmayarak fiili durum oluşturulmuştur. Hal böyle olunca Adıyaman İcra Mahkemesince yapılması gereken iş;
 Adıyaman İcra Müdürlüğünde başlatılan takibe karşı borçlu itirazının esası incelenerek (İİK.170.mad) oluşacak sonuca göre bir karar vermekten ibaretken somut olayın özelliği itilbarı ile uygulama yeri bulunmayan HUMK.nun 193.madde nedeni ile takibin açılmamış sayılmasına karar verilmesi isabetsiz olup mahkeme kararının bu nedenle bozulması gerekirken onandığı anlaşılmakla alacaklı vekilinin karar düzeltme isteminin kabulü gerekmiştir.
 
 SONUÇ :Alacaklı vekilinin karar düzeltme isteminin kabulü ile Dairemizin 19.06.2006 tarih ve 2006/10249-13213 sayılı onama kararının kaldırılmasına …
 
 ## Yargıtay 12. HD 2007/645 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/72729800)
 
 Alacaklının keşide yeri (Ant.) olarak gösterilen çek adı altındaki belgeye dayanak kambiyo senetlerine mahsus haciz yolu ile Finike İcra Dairesi'nde başlatılan takipte borçlunun Antalya İcra Dairelerinin yetkili olduğundan bahisle icra mahkemesinde yapmış olduğu esasla birlikte yetki itirazı mahkemece kabul edilmiştir. Kural olarak, icra dairelerinin yetkisizliğine karar verilmesi halinde yetkisiz icra dairesinin bağlı olduğu icra mahkemesi de (İcra İflas Kanunu 4.madde) yetkisiz olacağından işin esasına ilişkin hiçbir inceleme yapamaz. Esasa yönelik karar veremez. Bu nedenle mahkemece yetkisizlik kararı ile yetinilmek gerekirken takibin iptaline karar verilmesi isabetsizdir.
 
@@ -91,12 +111,16 @@ SONUÇ :Borçlular vekilinin temyiz itirazlarının kısmen kabulü ile mahkeme 
 
 ## Yargıtay 12. HD 2006/21082 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/73569700)
+
 Alacaklı tarafından borçlular hakkında çeke dayalı olan kambiyo senetlerine mahsus haciz yolu ile icra takibi başlatılmıştır. Mahkemece (çekin keşidecisi) muteriz borçlunun yetki itirazı kabul edilmiş ise de; dava dışı takip borçlusu ............................................................... takip dayanağı çekte ciranto sıfatını taşımakta olup adı geçene ödeme emri ..................................... adresinde 2.4.2006 tarihinde tebliğ edilmiştir. İİk.nun 50. maddesinin göndermesiyle uygulanması gereken HUMK.nun 9/2. maddesi 1. cümlesine göre davalı birden fazla ise dava (takip) bunlardan birinin ikematgahı mahkemesinde (icra dairesinde) açılır.
 Somut olayda dava dışı borçlu .................................................................... ye ödeme emri gönderilip Konya/Ereğli İcra Dairesinin yetkisi kesinleştiğine göre muteriz borçlunun yetki itirazının reddi ile sair itiraz nedenleri incelenerek oluşacak sonuca göre bir karar verilmesi gerekirken yazılı şekilde hüküm tesisi isabetsiz olduğu gibi, kabule göre de; icra dairesinin yetkisizliği ile yetkili icra dairesine gönderilmesi yerine" mahkemenin yetkisizliği" ve "... mahkemeye gönderilmesine" ve " yetki itirazı nedeniyle ödeme emrinin yetki yönünden iptaline" karar verilmesi doğru görülmemiştir.
 
 SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İ.İ.K. 366 ve H.U.M.K.’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2006/11220 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/74661700)
 
 İİK'nun 50. maddesi göndermesi ile uygulanması gereken HUMK'nun 9/2. maddesinin 1. cümlesine göre davalı birden fazla ise bunlardan birinin "ikanetgahında" takip yapılabilir ve bu durumda diğer borçlular yetki itirazında bulunamazlar. Ancak, anılan hüküm yalnız borçlulardan birinin ikanetgahındaki (onun için genel yetkili) icra dairesinde takip yapılmasına ilişkindir. Borçlulardan biri için özel yetkili icra dairesinde takip yapılması halinde HUMK'nun 9/2. maddesinin 1. cümlesi uygulanmaz. Somut olayda alacaklı ..........Hizm. AŞ. tarafından boçlular .......San. Tic. AŞ. ve E. ö. hakkında kambiyo senetlerine mahsus 10 No'lu ödeme emrinin 15.09.2005 tarihinde tebliği üzerine yasal süre içinde 20.09.2005 tarihinde diğer itirazları yanında Küçükçekmece İcra Müdürlüğünün yetkisine de itiraz etmiştir. Her ne kadar itiraz tarihinde diğer borçlu E. Ö.'ün Küçükçekmece adresine çıkarılan tebligat henüz tebliğ edilmemiş ise de, daha sonra tebliğ işleminin 24.09.2005 tarihi itibarı ile gerçekleştiği görülmektedir. Söz konusu tebligatın sonucu beklenmeden itiraz tarihinde, yetkiye dair yukarıda açıklanan koşulların oluşup oluşmadığı belirlenemez.
 İcra mahkemesince değerlendirmenin bu ilkeye uygun şekilde yapılıp sonucuna göre bir karar verilmesi gerekirken yazılı şekilde yetki itirazının kabulü yolunda hüküm tesisi isabetsizdir.
@@ -105,11 +129,15 @@ SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararın
 
 ## Yargıtay 12. HD 2006/8596 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/75129400)
+
 Alacaklı tarafından borçlu hakkında 16.05.2005 tarihinde kambiyo senetlerine mahsus haciz yolu ile başlatılan icra takibine karşı borçlunun icra mahkemesine yasal süresi içinde yetki itirazı ile birlikte borca itiraz ettiği anlaşılmaktadır. 4949 sayılı Kanun ile değişik İİK'nun 169/a maddesinin 1.fıkrasının son cümlesi hükmü aynen "icra mahkemesi hakimi yetki itirazının incelenmesinde taraflar gelmese de gerekli kararı verir" hükmünü içermektedir. Yasal bu düzenlemeye rağmen ilk duruşmanın yapılacağı 22.09.2005 günlü oturuma taraflar gelmediğinden bahisle dosyanın yetki itirazı bakımından da müracaata bırakılması doğru olmadığı gibi, borçlu vekilinin HUMK'nun 409/4. maddesi uyarınca yenileme harcını da yatırarak 21.12.2005 tarihinde Trabzon İcra Mahkemesi aracılığı ile itirazları incelemekle görevli Ankara İcra Mahkemesi'ne gönderilmek üzere yenileme dilekçesi verdiği, ancak bunun mahkemenin davanın açılmamış sayılması kararından sonra dosyaya intikal ettiği anlaşılmakla mahkeme kararının bozulması gerekmiştir.
 
 SONUÇ : Borçlu vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2006/7399 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/74140000)
 
 Takip dayanağı çek yabancı dilde düzenlenmiştir. Bu durumda Mahkemece, İngilizceyi, bu belgenin imza edildiği ülke ile ödeme yeri ülkesinin hukukunu inceleyebilecek yeterlikte bilen ve özellikle üniversiteden Ticaret ve Kambiyo Hukuku dalında bir hukukçu bilirkişiye inceleme yaptırılarak bu belgedeki kayıtların kambiyo hukukundaki karşılıkları ile açıklayacak bir rapor alındıktan sonra T.T.K.’nun 731 ve müteakip maddeleri ile M.Ö.H.U.K.’nun 2.maddesi hükümlerine göre değerlendirme yapılarak sonuca gidilmesi gerekirken, çekin unsurlarının resen belirlenmesi kuralı da (İİK.170/a) gözardı edilerek eksik inceleme ile yazılı şekilde sonuca gidilmesi isabetsizdir.
 
@@ -117,17 +145,23 @@ SONUÇ :Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararın�
 
 ## Yargıtay 12. HD 2006/3960 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/73973900)
+
 Alacaklı Asliye 5.Ticaret Mahkemesinden aldığı 22.11.2005 tarihli ihtiyati haciz kararıyla İstanbul İcra Dairelerinde kambiyo senetlerine mahsus haciz yoluyla takibe başlamıştır. HUMK.nun 12.maddesi gereğince bu durumda İstanbul İcra Dairelerinde alacaklının takip yapmasında yasal bir engel olmadığı gibi takip borçlularından Y.E.'nun ikametkahı olan İstanbul''da ödeme emri tebliğ edilip, anılan kişi yönünden İstanbul İcra Dairelerinin yetkisi kesinleştiğinden HUMK.nun 9/2.maddesi de gözardı edilerek borçlunun yetki itirazının reddine karar verilerek sair itiraz nedenlerinin incelenmesi gerekirken yetkisizlik kararı verilmesi doğru görülmemiştir.
 
 SONUÇ :Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK.366. ve HUMK.428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2006/3227 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/74676600)
+
 Kambiyo senetlerine mahsus haciz yoluyla takibin dayanağı Ankara 6. Asliye Ticaret Mahkemesi'nin verdiği ihtiyati haciz kararına dayalıdır. İİK'nun 50. maddesi göndermesiyle uygulanması gereken HUMK'nun 12. maddesi gereğince ihtiyati haciz kararından sonra, bu kararın dayanağı olan alacak davası; haciz kararını veren mahkemede de ikame olunabilir. Anılan hüküm, icra dairelerinin yetkisini belirlemede de geçerlidir. İhtiyati haciz kararının itiraz üzerine kaldırıldığı iddia edilmediğine göre borçlunun yetki itirazının reddine karar verilip diğer itirazların incelenerek oluşacak sonuca göre bir karar verlimesi gerekirken yazılı şekilde yetki itirazının kabulü yönünde hüküm kurulması isabetsizdir.
 
 SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 19. HD 2005/3759 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16415300)
 
 Davacı vekili, müvekkilinin davalıya sattığı soğutucu dolapların bedeli karşılığında üç adet çek aldığını, 5.1.2001 ve 15.2.2001 keşide tarihli İki adet çek bedelinin ödenmediğini, kambiyo senetlerine özgü haciz yoluyla takibin İflas yoluna çevrildiğini, takibe itirazın kötüniyetli olduğunu ileri sürerek itirazın kaldırılarak davalı şirketin İflasına karar verilmesini talep ve dava etmiştir.
 
@@ -149,6 +183,8 @@ Yargıtay Hukuk Genel Kurulu da aynı konuda "Kambiyo senedine dayalı alacaklar
 Çeke dayalı takiplerde yetkili icra dairesi takip talebine ekli çekler göz önüne alınarak yukarıda yazılı kurallara göre belirlenmelidir." şeklinde emsal kararında bu hususu belirtmiştir. ..Ayrıca Dairemizin yerleşik uygulaması aynı yöndedi..
 
 ## İstanbul BAM 12. HD 2026/777 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205035700)
 
 Mahkemece; İhtiyati hacze konu ... A.Ş 9701- Büyük İşletmeler Br.
 
@@ -176,6 +212,8 @@ Yerel mahkemece 04/09/2025 tarihli değişik iş kararı ile; "-İhtiyati haciz 
 
 ## İstanbul BAM 12. HD 2023/804 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/894914300)
+
 …
 
 : Talep, ihtiyati haciz kararına yönelik itiraza ilişkindir. İİK'nın 257. maddesi uyarınca ihtiyati haciz kararı verilebilmesi için alacağın muaccel ve rehinle temin edilmemiş olması gerekmekte olup, çeke dayalı ihtiyati haciz taleplerinde, çek ile ilgili açılan zayi nedeniyle iptal davasında çek hakkında ödemeden men yasağı tedbirinin bulunması ihtiyati haciz kararı verilmesine engel olmayacaktır.(Yargıtay 11.HD 12.10.2012 tarih 2012/13177 E- 2012/16038 K. sayılı ilamı ). İhtiyati hacze itiraz İİK'nın 265. maddesinde düzenlenmiş olup; Borçlu kendisi dinlenmeden verilen ihtiyatî haczin dayandığı sebeplere, mahkemenin yetkisine ve teminata karşı; huzuriyle yapılan hacizlerde haczin tatbiki, aksi hâlde haciz tutanağının kendisine tebliği tarihinden itibaren yedi gün içinde mahkemeye müracaatla itiraz edebilir. Mahkeme, gösterilen sebeplere hasren tetkikat yaparak itirazı kabul veya reddeder. Ödeme aracı olan çek kural olarak muhatap bankaya süresinde yapılacak ibraz ile muhatap banka ödenir. Ancak, muhatap banka kambiyo ilişkisinin tarafı değildir. Düzenleyende teknik anlamda borçlu değildir. Çekte sadece müracaat borçluları bulunur.
@@ -188,6 +226,8 @@ Bu çerçevede başvuru borçluları açısından aranılacak borç götürülec
 HÜKÜM:Yukarıda açıklanan nedenlerle: İhtiyati haciz kararına itiraz eden borçlular ... Ltd. Şti. ve ... Ltd. Şti. vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2023/510 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/903946000)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "Tüm dosya kapsamı ve denetime elverişli bilirkişi rapor içeriklerine göre; davacı ile davalı ...
 

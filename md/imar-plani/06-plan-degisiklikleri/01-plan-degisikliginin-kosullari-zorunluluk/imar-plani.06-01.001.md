@@ -105,6 +105,8 @@ Dava konusu plan kararlarından Seferihisar İlçesi, Doğanbey Termal Turizm Me
 
 ## Danıştay 6. D. 2025/3929 E., 2025/4953 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188909800)
+
 Hatay ili, İskenderun ilçesi, ... Mahallesi, ... ada ..., ... ve ... parsel sayılı taşınmazların otogar alanı olarak, ... Mahallesi ..., ... ve ... ada ... parsel sayılı taşınmazların otogar olan kullanımının depolama alanı olarak, ..., ..., ... ada, ... parsel ve ... ada, ... parsel sayılı taşınmazların ise toplu iş yeri alanı olarak planlanmasına ilişkin Hatay Büyükşehir Belediye Meclisi'nin ... tarih ve ... sayılı kararıyla kabul edilen nazım ve uygulama imar planı değişiklikleri ile bu değişikliklere yapılan itirazın zımnen reddine ilişkin işlemin iptali istenilmiştir.
 
 …
@@ -124,6 +126,8 @@ Bu durumda; İdare Mahkemesince, dava konusu edilen imar plan değişikliklerini
 Yukarıda özetlenen gerekçeyle davanın reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:...
 
 ## Danıştay 6. D. 2025/3561 E., 2025/4747 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202577500)
 
 Mardin ili, Dargeçit ilçesi, .../... Mahallesi, ... ada, ... parsel sayılı taşınmazın "ibadet alanı" fonksiyonundan çıkarılması istemiyle yapılan başvurunun Mardin Büyükşehir Belediye Başkanlığının ...tarih ve ... sayılı işlemiyle reddi üzerine Mardin Büyükşehir Belediye Meclisinin ...tarih ve ... sayılı kararıyla onaylanan 1/5000 ölçekli nazım imar planının iptali istenilmiştir.
 
@@ -151,6 +155,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2022/390 E., 2025/4185 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191419000)
+
 Dava konusu çevre düzeni planı değişikliği ile 1/100.000 ölçekli Mersin-Adana Planlama Bölgesi Çevre Düzeni Planı ana kararlarına aykırı olarak 143.05 hektarlık alanda özel güvenlik bölgesi kullanımı getirildiği, yaklaşık 29 hektarlık kamuya ait park ve yeşil alan ve belediye hizmetlerinde kullanılmak üzere planlanan yaklaşık 2 hektarlık belediye hizmet alanının özel güvenlik bölgesi alanına dahil edilerek kamusal alanların ortadan kaldırıldığı, ayrıca serbest bölgenin genişleme alanı için planlanan yaklaşık 36 hektarlık alanın özel güvenlik bölgesi sınırına dahil edilerek Mersin'in iş dünyasının ticaret hacminin kısıtlandığı, Mersin serbest bölgenin genişlemesinin durdurulduğu, serbest bölge otoyol bağlantısının devamı şeklinde Mersin limanına kadar uzatılması planlanan 50 metre en kesitli taşıt yolunun özel güvenlik bölgesi sınırının içine dahil edilerek ulaşıma yönelik kısıtlama getirildiği, yapımı planlanan Mersin Serbest Bölge Mezitli raylı sistem ile çakıştığı, raylı sistem planlamasını olumsuz etkileyeceği, dava konusu plan değişikliğinin somut bir gerekçesinin bulunmadığı, gerekli ve zorunlu çalışmalar yapılmaksızın plan değişikliği yapılmasının kentin bütününü etkileyen
 tek taraflı kararlar alınmasının usul ve yasaya uygun olmadığı, hem serbets bölge hem de Mersin Uluslararası Limanı için yeni depolama alanlarına ihtiyaç bulunduğu, özel güvenlik bölgesi kararının bu ihtiyacın önüne engel oluşturacağı, uyuşmazlık konusu alanın özel endüstri bölgesi olarak planlanmasına ilişkin Çevre, Şehircilik ve İklim Değişikliği Bakanlığının 29.05.2020 tarihli 1/100.000 ölçekli Mersin-Adana Planlama Bölgesi Çevre Düzeni Planı değişikliğine karşı açılan davada, Danıştay İdari Dava Daireleri Genel Kurulunun 3.11.2021 tarihli YD İtiraz No:2021/654 sayılı kararı ile Danıştay Altıncı Dairesince verilen yürütmenin durdurulması isteminin reddine ilişkin 17/05/2021 tarih ve E:2020/9913 sayılı kararın kaldırılmasına, Mersin ili, Akdeniz ilçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmazın bulunduğu alana ilişkin Çevre, Şehircilik ve İklim Değişikliği Bakanlığınca 29/05/2020 tarihinde onaylanan Mersin-Adana Planlama Bölgesi 1/100.000 ölçekli çevre düzeni planı değişikliğinin yürütülmesinin durdurulmasına karar verildiği alanda endüstri bölgesi kullanım kararı bulunmadığı bu nedenlerle dava konusu işlemin iptaline karar verilmesi gerektiği ileri sürülmüştür.
 
@@ -167,6 +173,8 @@ Dairemizin 08/02/2022 tarih ve E:2022/390 sayılı ara kararına verilen cevapla
 Özel güvenlik bölgesi ilan edilen dava konusu taşınmazın 1/100.000 ölçekli çevre düzeni plan paftasında "askeri yasak ve güvenlik bölgesi" lejantında gösterilmesi bakımından dava konusu işlemin İPTALİNE oy çokluğuyla …
 
 ## Danıştay 6. D. 2022/7053 E., 2025/3788 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191449800)
 
 Giresun İli, Piraziz ilçesi,..., ..., ... ada, ... parsel sayılı taşınmazın sağlık tesis alanı olan kullanım şeklinin park alanı olarak değiştirilmesini de içeren 1/5000 ölçekli revizyon nazım ve 1/1000 ölçekli revizyon uygulama imar planlarına yapılan itirazın reddine ilişkin Piraziz Belediye Meclisinin ... tarihli, ... sayılı kararının iptali istenilmiştir.
 
@@ -223,6 +231,8 @@ Bölge İdare Mahkemesi ... İdari Dava Dairesince; istinaf başvurusuna konu ma
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu Bölge İdare Mahkemesi ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:...
 
 ## Danıştay 6. D. 2022/8822 E., 2025/8 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1137039300)
 
 Davalı tarafından, rezerv yapı alanı olarak ilan edilen toplam 540 heklarlık alanın dava konusu olan yaklaşık 101 hektarlık kısmının çevre düzeni planında "kentsel gelişme alanı" olarak düzenlenmesine ilişkin işlemin iptali talebiyle Danıştay 6.
 

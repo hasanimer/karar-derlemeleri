@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 12. CD 2018/1238 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/401667500)
+
 Olay yerinde keşif yapılarak, üzerinde müdahale gerçekleştirilen taşınmazın ya da taşınmazların tespit edilmesi, 05/05/2013 ve 24/10/2013 tarihli tutanaklarda açıklanan müdahalelerin aynı taşınmaz üzerinde yapılıp yapılmadığının, sanığın eylemleri nedeniyle 1. derece doğal sit alanının zarar görüp görmediğinin, bitki örtüsünde tahribat ve ekolojik dengede bozulma olup olmadığının tereddütsüz şekilde belirlenmesi, sonucuna göre zararın varlığı halinde, “tescil edilen sit alanının zarar görmesine kasten sebebiyet verme” suçundan; zararın yokluğu halinde ise, “izinsiz inşai ve fiziki müdahalede bulunma” suçundan sanığın mahkumiyetine karar verilmesi, sanık tarafından aralarında hukuki kesinti bulunan iki eylem gerçekleştirildiğinin de dikkate alınması gerektiği gözetilmeksizin, eksik araştırma ve “2863 sayılı Yasada 6498 sayılı Yasa ile değişik şekli sonrası yüklenen fiilin kanunda suç olarak tanımlanmamış olduğu” şeklindeki isabetsiz gerekçe ile beraat hükmü tesisi kanuna aykırı, …
 
 …
@@ -28,6 +30,8 @@ Olay yerinde keşif yapılarak, üzerinde müdahale gerçekleştirilen taşınma
 İsabetsiz olup, katılan vekilinin temyiz itirazları bu nedenlerle yerinde görüldüğünden, 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince sanık ...'in beraatine ilişkin hükmün isteme aykırı olarak BOZULMASINA …
 
 ## Yargıtay 18. CD 2017/11276 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/376412100)
 
 Somut olayda, sanık hakkında daha önce imar kirliliğine neden olma suçundan 5237 sayılı TCK'nın 184/1 ve 62. maddeleri uyarınca 10 ay hapis cezasına hükmedildikten sonra hükmün açıklanmasının geri bırakılmasına karar verildiği, sanığın deneme süresinde yeniden suç işlemesi karşısında açıklanması geri bırakılan hükmün yalnızca açıklanmasına karar verilmekle yetinilmesi gerektiği, ancak 5271 sayılı CMK'nın 231/11. maddesi uyarınca kendisine yüklenen yükümlülükleri yerine getiremeyen sanık hakkında koşullarının varlığı halinde ve yasal zorunluluk olan hallerde cezanın seçenek yaptırımlara çevrilmesine karar verilerek yeni bir mahkumiyet hükmü kurabileceği, sanığın tekrar suç işlemesi durumunda hükmün açıklanması ile yetinileceği yerde; sanığa verilen hapis cezasının 5237 sayılı TCK'nın 50/1-a maddesi uyarınca adli para cezasına çevrilmesi, …
 
@@ -38,11 +42,15 @@ Kanuna aykırı, sanık ...’ın temyiz nedenleri yerinde görüldüğünden, t
 
 ## Yargıtay 12. CD 2017/500 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/327492100)
+
 Taşınmazın 3. derece arkeolojik sit alanında kaldığına dair ilgili Kurul kararı ile anılan kararın ilan edildiğine dair tutanaklar Amasra Kaymakamlığı, Amasra Belediyesi, Amasra İl Kültür ve Turizm Müdürlüğü'nden araştırılarak dosya arasına alınıp, sanığın atılı suçu, ilan yapıldıktan sonra işlediğinin tespit edilmesi halinde 2863 sayılı Kanunun 65/1. maddesi gereğince mahkumiyetine dair hüküm tesis edilmesi gerektiği gözetilmeksizin, eksik inceleme ile yazılı şekilde hüküm tesis edilmesi, …
 
 Kanuna aykırı olup, katılanlar vekillerinin temyiz itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince hükmün isteme aykırı olarak BOZULMASINA …
 
 ## Yargıtay 12. CD 2016/8865 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/213190300)
 
 İnceleme konusu davanın dayanağını oluşturan 15/07/2013 tarihli iddianamede, Çevre ve Şehircilik İl Müdürlüğü'nün 09/04/2013 tarihli yazı ile ihbarda bulunması üzerine soruşturmaya başlandığı, kolluk kuvvetlerince olay yerine ilişkin görgü tespit tutanağı düzenlendiği, Uzungöl Belediye Başkanlığı tarafından tanzim edilen 08/05/2013 tarihli yapı tatil zaptı ile inşaatın durdurulduğu, 23/05/2013 tarihinde yapılan keşif ile de, inşai faaliyetin sürdüğünün belirlendiği hususlarına yer verildiği anlaşılmakla; bir suç işleme kararının icrası kapsamında, değişik zamanlarda, aynı suçu birden fazla işleyen sanığa ek savunma hakkı tanınmak suretiyle, sanık hakkında tayin edilen temel cezada, 5237 sayılı TCK'nın 43/1. maddesi uyarınca arttırım yapılması gerektiği gözetilmeksizin, inşai müdahalenin geçirdiği aşamalar ve bunları tespit eden birden fazla sayıdaki zabıt, tutanak ve raporlar dikkate alınmadan karar verilmesi, …
 
@@ -55,6 +63,8 @@ Bozmayı gerektirmiş olup, katılan vekilinin temyiz itirazları bu nedenlerle 
 
 ## Yargıtay 18. CD 2015/12534 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/185573600)
+
 17.04.2009 tarihli tutanak ile sanığın ruhsatsız inşaat yaptığının tespit edilerek mühürleme işlemi yapıldıktan sonra, 24.05.2013 tarihli tutanakta, suça konu yapının bitirilmiş olduğunun tespit edilmesi karşısında; sanığın imar kirliliğine neden olma suçunu, bir suç işleme kararının icrası kapsamında, değişik zamanlarda birden fazla kez işlemesine karşın, hakkında TCK’nın 43/1. maddesi uygulanmamış ise de, aleyhe temyiz olmadığından bozma yapılamayacağı, …
 
 Anlaşıldığından, sanık ...'ın ileri sürdüğü nedenler yerinde görülmediğinden tebliğnameye uygun olarak, TEMYİZ DAVASININ ESASTAN REDDİYLE HÜKMÜN ONANMASINA
@@ -62,6 +72,8 @@ Anlaşıldığından, sanık ...'ın ileri sürdüğü nedenler yerinde görülm
 …
 
 ## Yargıtay 12. CD 2015/4967 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/174658200)
 
 Her ne kadar sanıklar .... ve ... hakkında, izinsiz olarak kültür varlığı ticareti yapmak suçunu işledikleri iddia olunmuş ve sanıkların gerçekleştirdikleri telefon görüşmelerinde tarihi eser alım satımına yönelik söylemlerde bulunmakta iseler de, 2863 sayılı Kanunun 67/2 maddesine temas eden izinsiz kültür varlığı ticareti yapma suçunun 5271 sayılı CMK'un 135. maddesinde sayılan ve iletişimin tespitine karar verilebilecek katalog suçlardan olmadığı, bu itibarla görüşme içeriklerinin anılan suç yönünden sanıklar aleyhine, hukuka uygun olarak elde edilmiş delil vasfında bulunmadığı, kaldı ki iletişimin tespitine ilişkin tutanaklarda belirtilen eserlerin neler olduğuna ve 2863 sayılı Kanun kapsamında bulunup bulunmadıklarına, dolayısıyla söz konusu suçun unsurlarının oluşup oluşmadığına dair bir saptamanın da yapılamadığı, yine sanıkların inkara yönelik savunmalarının aksine delil mevcut olmadığı, sanıklara atılı izinsiz olarak kazı yapmak suçu 5271 sayılı CMK'un 135. maddesinde sayılan ve iletişimin tespitine karar verilebilecek katalog suçlardan ise de, iletişimin tespitine ilişkin tutanak içeriklerinde, hangi mevkiide ve ne zaman kazı yapıldığına, dolayısıyla kazı suçunun
 unsurlarının tereddütsüz şekilde tespitine yönelik görüşmelerin yer almadığı, bu itibarla sanıkların üzerine atılı izinsiz olarak kazı ve kültür varlığı ticareti yapma suçlarının unsurlarının oluşup oluşmadığı hususunda oluşan şüphenin sanıklar lehine yorumlanması gerektiği, yine sanık ...'ın evinde yapılan aramada ele geçirilen varlıklar üzerinde yapılan inceleme neticesinde düzenlenen 02/11/2010 tarihli bilirkişi raporunda, 1 adet halı makası, 6 adet kirkit, 3 adet yüzük taşı, 1 adet vazo olmak üzere toplam 11 adet eserin tamamının 2863 sayılı Kanun kapsamında taşınır kültür varlığı niteliğini haiz olmadığının belirlendiği, bu itibarla sanığın üzerine atılı izinsiz olarak kültür varlığı bulundurmak suçunun unsurlarının oluşmadığı, keza sanık ...'ın evinde ve iş yerinde yapılan aramalarda ele geçirilen eserleri muhtelif zamanlarda ormanda çalıştığı sırada bulduğunu ve evinde biriktirdiğine dair savunması karşısında, sübuta eren eyleminin 2863 sayılı Kanunun 67/1 maddesine temas eden haber verme sorumluluğuna aykırılık suçunu oluşturacağı, sanığın bulduğu eserleri üç yılı aşkın süredir evinde muhafaza etmesinin ayrıca izinsiz olarak kültür varlığı bulundurmak suçuna vücut
@@ -75,6 +87,8 @@ Kanuna aykırı olup, sanıklar .... ve ...., sanıklar ... ve ... müdafiileri,
 
 ## Yargıtay 12. CD 2015/1044 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/172108900)
+
 Sanık hakkında, 14/09/2011 tarihli yapı tatil zaptı ile suça konu yapının tek katının tamamlandığı, 3 metre yüksekliği olduğunun tespiti sonucu 06.10.2011 tarihli iddianame ile anılan eylemler nedeniyle, 2863 sayılı Kanuna aykırılık suçundan cezalandırılması istemiyle kamu davası açıldığı; 30.11.2011 tarihli iddianamenin dayanağı olan 06.10.2011 tarihinde soruşturma aşamasında yapılan keşif sonucu düzenlenen raporun, iddianamenin kabul tarihi olan 19.10.2011 tarihinden önce olması nedeniyle eylem bir bütün halinde değerlendirilerek, birden fazla tutanak olması ve diğer dosyanın kesinleşmiş olması nedeniyle mahkemenin 06/10/2011 tarihli iddianameye konu dosyada sadece 5237 sayılı TCK'nın 43. maddesinin kesinleşen dosyadaki hükme uygulanması suretiyle elde edilecek cezaya karar vermesi gerekirken iki ayrı suç kabul edilerek fazla ceza tayini, …
 
 …
@@ -83,6 +97,8 @@ Kanuna aykırı olup, mahalli Cumhuriyet savcısı, katılan vekilinin ve sanı�
 
 ## Yargıtay 4. CD 2014/26575 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/95226200)
+
 05.11.2008 tarihli tutanakla inşaatın temel seviyesinde olduğu tespit edilmiş, üçüncü derece arkeolojik sit alanı içinde olması nedeniyle 22.01.2009 tarihli iddianame ile 2863 sayılı Kanun’un 65/b maddesine aykırılık suçundan Fethiye 3. Asliye Ceza Mahkemesinin 2009/95 esas sayılı dosyasında dava açıldığı, sanık hakkında TCK’nın 44. maddesi delaleti ile imar kirliliğine neden olma suçundan 21.05.2009 tarihinde hapis cezası verilerek hükmün açıklanmasının geri bırakıldığı, sanığın inşaat faaliyetine devam ettiği tespit edilerek suç duyurusu üzerine yeniden soruşturmaya başlanarak, binanın tamamlanarak iskan edilmesinden ve ilk karardan sonra 04.11.2009 tarihli iddianame ile TCK’nın 184/1. maddesine aykırılık suçundan yeni dava açıldığı, sanığın 09.10.2009 tarihli savunmasında inşaatın bittiğini savunduğu anlaşılmakla;
 
 …
@@ -90,6 +106,8 @@ Kanuna aykırı olup, mahalli Cumhuriyet savcısı, katılan vekilinin ve sanı�
 Kanuna aykırı ve katılan K.. B.. vekilinin temyiz nedenleri ile tebliğnamedeki düşünce yerinde görüldüğünden HÜKMÜN BOZULMASINA …
 
 ## Yargıtay 12. CD 2014/10609 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/285701000)
 
 2863 sayılı Kanunun, 11/11/2013 tarih, 28792 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 6498 sayılı Kanun ile yapılan değişiklik öncesi yürürlükte bulunan tespit ve tescil başlıklı 7. maddesinde korunması gerekli taşınmaz kültür ve tabiat varlıklarının ve doğal sit alanlarının tespitinin Kültür ve Turizm Bakanlığının koordinatörlüğünde yapılacağı ve bu tespitlerin koruma bölge kurulu kararı ile tescil edileceği, tescil kararlarının ilanı, tebliği ve tapu kütüğüne işlenmesi ile ilgili hususların yönetmelikle düzenleneceğinin öngörüldüğü, bu amaçla çıkarılan Korunması Gerekli Taşınmaz Kültür Varlıklarının ve Sitlerin Tespit ve Tescili Hakkında Yönetmelik ile sit kararlarının ilan şeklinin kaleme alındığı, 6498 sayılı Kanunun 1. maddesi ile 2863 sayılı Kanunun 7. maddesinde yapılan değişiklik ile sit alanlarının, tabiat varlıklarının ve tek yapı ölçeğinde tescil edilen taşınmazlar da dâhil olmak üzere malikleri idarece tespit edilemeyen taşınmazların tescil kararlarının, Resmî Gazete’de yayımlanacağı ve Bakanlığın internet sayfasında bir ay süreyle duyurulacağı hükmünün getirildiği, ayrıca anılan Kanunun 3. maddesi ile 2863 sayılı Kanunun 65. maddesinde “Tescil edilen sit
 alanları ve korunması gerekli taşınmaz kültür ve tabiat varlıkları ile korunma alanlarının bu kanuna göre tebliğ veya ilan edilmiş olmasına rağmen yıkılmasına, bozulmasına, tahribine, yok olmasına veya her ne suretle olursa olsun zarar görmesine kasten sebebiyet verenler ile koruma bölge kurullarından izin alınmaksızın inşai ve fiziki müdahale yapanlar veya yaptıranların, iki yıldan beş yıla kadar hapis ve beş bin güne kadar adli para cezasıyla cezalandırılacağının öngörüldüğü, gerek 2863 sayılı Kanunun 6498 sayılı Kanun ile yapılan değişiklik öncesi yürürlükte bulunan 7. maddesi ile anılan madde gereğince çıkarılan Korunması Gerekli Taşınmaz Kültür Varlıklarının ve Sitlerin Tespit ve Tescili Hakkında Yönetmelik hükümlerinin, gerekse 6498 sayılı Kanunun 1. maddesi ile öngörülen tescil kararlarının, Resmî Gazete’de yayımlanma ve Bakanlığın internet sayfasında bir ay süreyle duyurulma zorunluğunun amacının, ilgili kurul kararlarından muhataplarını haberdar etmek olduğu, …
@@ -106,6 +124,8 @@ Kanuna aykırı olup, sanık müdafinin temyiz itirazları bu itibarla yerinde g
 
 ## Yargıtay 12. CD 2012/24498 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/959255900)
+
 1- 2863 sayılı Kanunun 65/b maddesinde düzenlenen suçun maddi unsurları dikkate alındığında inşai ve fiziki müdahale sayılan eylemler, sonucu alabilmek için süreklilik gerektirmekte olup, inşai müdahalelerin değişik aşamaları zincirleme suçu oluşturmamakla birlikte, belediye tarafından yapı tatil zaptı düzenlenerek inşaatın mühürlenmesinden sonra da inşaata devam edilmesi ve bu hususunda ayrı bir tutanak ile tespiti halinde zincirleme suç hükümlerinin uygulanmasının gerekeceği, dosya kapsamında sanığın Dernek Yönetim Kurulu Başkanı olarak göreve başladığı 1996 yılından, konu ile ilgili ihbarın yapıldığı 2006 yılına kadar taşınmazdaki inşai ve fiziki müdahaleleri tespit eden herhangi bir tutanağın dosya kapsamında bulunmadığı, bu itibarla suça konu müdahaleleri tespit eden tutanak veya tutanakların mevcut olup olmadığı araştırılarak sonucuna göre 5237 sayılı TCK'nın 43. maddesinin uygulanma koşullarının oluşup oluşmadığının değerlendirilmesi gerektiği gözetilmeksizin eksik kovuşturma ile karar verilmesi, …
 
 …
@@ -114,6 +134,8 @@ Kanuna aykırı olup, sanık müdafiinin temyiz itirazları bu itibarla yerinde 
 
 ## Yargıtay 4. CD 2012/21981 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985830000)
+
 Sanığın ruhsatsız inşaatının 17.07.2008 tarihli yapı tatil zaptı ile tespit edilerek inşaatın durdurulması sonrasında, kamu davası açılmadan önce ruhsat almaksızın inşaata devam ettiğinin 28.08.2008 tarihli yapı tatil zaptı ile tespiti karşısında; zincirleme olarak devam eden eylem nedeniyle TCK'nın 43. maddesi ile cezasında artırım yapılması gerektiğinin gözetilmemesi, …
 
 CMK'nın 231/6-c maddesi hükmünün, sanığın mağdur veya kamuya verdiği maddi zararın karşılığı olan paranın ödenmesini gerektiren somut olaylarda uygulanabileceği, oysa dosyadaki bilgi ve belgelere göre mahkemece saptanmış ve sanık tarafından ödenmesi gereken somut, maddi bir zarar bulunmadığı, TCK'nın 184/5.maddesinde yer alan etkin pişmanlık hükmü ile TCK'nın 51.maddesinde ve CMK'nın 231.maddesinde düzenlenen erteleme ve hükmün açıklanmasının geri bırakılmasına ilişkin hükümlerin uygulama olanağının, birbirinden bağımsız olarak ele alınıp değerlendirilmesi gerektiği gözetilmeden, geçmiş hükümlülüklerinin silinme koşulları oluşan sanık hakkında "olay nedeni ile meydana gelen imar kirliliğinin ortadan kaldırılmamış oluşu, zararın giderilme koşulunun bulunmayışı dikkate alınarak koşulları oluşmadığından" biçimindeki yasal olmayan gerekçe ile hapis cezasının ertelenmesine ve hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi, …
@@ -121,6 +143,8 @@ CMK'nın 231/6-c maddesi hükmünün, sanığın mağdur veya kamuya verdiği ma
 Yasaya aykırı ve sanık ...'ün temyiz nedenleri ile tebliğnamedeki düşünce yerinde görüldüğünden HÜKMÜN BOZULMASINA …
 
 ## İstanbul BAM 45. HD 2020/127 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/607824300)
 
 1\. gündem maddesinin açılış, divan üyelerinin seçimi, 2. gündem maddesinin divan heyetine genel kurul tutanaklarını imzalamaya yetkisi verilmesine ilişkin olup, her iki maddenin oy birliği ile kabul edildiği, 3. gündem maddesinin tasfiye halinde olan kooperatifin, tasfiye halinin kaldırılarak "Sınırlı Sorumlu ..." şeklinde yeniden eski haline getirilmesine ilişkin olduğu ve 123 kabul oyu ile kabul edildiği, 4. gündem maddesinin İmar Barışı Kanunu kapsamında ilgili kamu kurum ve kuruluşlarına gerekli başvuru yapma yetkisinin kooperatif yönetim kuruluna verilmesine ilişkin olduğu ve oy birliği ile kabul edildiği, 5. gündem maddesinin imar barışına başvurulması, yapı kayıt belgesi alınması, mimari avan projesinin hazırlanması, iskan belgesinin alınması, kat mülkiyeti tapusunun çıkarılması konularında, yönetim kurulunun proje şirketleri ile 1.teklif olan azami 50.000,00 TL + KDV ile anlaşma yetkisi oylamasının 7 red oyuna karşılık 120 kabul oyu aldığı, 2.teklif olarak azami 150.000,00 TL + KDV ile anlaşma yetkisinin oylamasının oy birliği ile kabul edildiği,6. gündem maddesinin imar barışına başvurulması, yapı kayıt belgesi alınması, mimari avan projesinin hazırlanması, iskan
 belgesinin alınması, kat mülkiyeti tapusunun çıkarılması konularında imar komisyonunun kurulmasına; ortaklar arasından 8 kişilik imar komisyonuna seçilmesine ilişkin olduğu, oy birliği ile kabul edildiği,7. gündem maddesinin kooperatifin inşaat alanı içinde olan İstanbul ili, ... ilçesi, ... Mahallesi ... paftası, ... ada, ... parsel ve ... İli ... İlçesi, ... Mah, ... paftası, ... ada, ... parseldeki İstanbul Büyükşehir Belediyesine ait hissesini satın alınması, bedelinin tespit edilmesi hususlarında gerekli kararların alınmasına ilişkin olduğu, arsa alınmasının 1 red oyuna karşılık 108 kabul oyu ile, arsanın azami m² fiyatı 2.200,00 TL'den satın alınmasının ise 4 red oyuna karşılık 100 kabul oyu ile kabul edildiği, 8. gündem maddesinin hisseli mülkiyeti kooperatife ait olan İstanbul İli ...

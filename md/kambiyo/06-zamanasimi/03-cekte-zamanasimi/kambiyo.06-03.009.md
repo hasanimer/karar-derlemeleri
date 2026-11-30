@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 44. HD 2025/194 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1114128300)
+
 Dava; ilamsız icra takibine vaki itirazın iptali istemine ilişkindir.
 
 …
@@ -34,6 +36,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Usûl ve yasaya uygun �
 
 ## Sakarya BAM 7. HD 2025/192 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129172200)
+
 İlk derece mahkemesince; "... Davacı vekilinin ihtiyati haciz talebinin reddine ..." şeklinde hüküm kurulmuştur.
 
 …
@@ -46,6 +50,8 @@ Bunun yanında, çek hakkında zamanaşımı süresi, ibraz süresinin bitmesi i
 
 ## İstanbul BAM 44. HD 2025/27 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1104951600)
+
 E. sayılı dosyasının incelenmesinde davalı alacaklı tarafından davacı borçlu ve diğer takip borçluları aleyhine 15/09/2012 tarih ve 5.700,00 TL bedelli çeke dayalı olarak 30/11/2012 tarihinde kambiyo senetlerine özgü icra takibi başlatıldığı, 14/01/2019 tarihinde dosyanın yenilenerek davacı borçluya yenileme emri tebliğ edildiği, davacı borçlu tarafından ihtirazı kayıtla 15/02/2019 tarihinde dosya kapak hesabı borcunun ödenerek, ödeme emrinin usulsüz tebliğ edildiği ve borçlu olmadıkları ve alacağın zamanaşımına uğradığı iddiasıyla icra hukuk mahkemesinde dava açıldığı görülmektedir. İstanbul Anadolu 15.
 İcra Hukuk Mahkemesinin 27/02/2019 tarihli , 2019/204 Esas, 2019/154 Karar sayılı ilamında 27/02/2019";"Takip konusu çekin vade tarihi 15/09/2012 olup, takibin başlatıldığı 30/11/2012 tarihinden davacı şirkete ödeme emrinin tebliğe çıkarıldığı tarihe kadar davacı yönünden herhangi bir işlemin yapılmadığı, TTK 750.maddede sayılmış olan zamanaşımını kesen sebepler, davalı tarafından ileri sürülmediğinden ve dosyada da bu yönde bir bilgi ve belge bulunmadığından takip konusu çekin davacı borçlu yönünden zamanaşımına uğradığı anlaşılmaktadır. bu nedenlerle zamanaşımı itirazı yerinde görüldüğünden iik 169/a-5. maddesi gereğince takibin durdurulmasına, ödeme emri tebligatının usulsüzlüğünün ve öğrenme tarihinin 13/02/2019 olduğunun tespitine," kesin olmak üzere karar verilmiştir. Davacı, İstanbul Anadolu 15. İcra Hukuk Mahkemesi 2019/204 Esas, 2019/154 Karar sayılı, 27/02/2019 tarihli kesin kararı ile usulsüz tebligat şikayeti ve zamanaşımı itirazı kabul edilip takibin durmasına karar verilmesine rağmen karar öncesi haciz baskısı altında İstanbul Anadolu ... İcra Müdürlüğü ...
 Esas sayılı dosyasına 15.02.2019 tarihinde ödenmek zorunda kaldıkları 11.417,68 T.L.'den18.02.2019'da karşı tarafa gönderilen 10.729,08 T.L.'nin 18.02.2019 tarihinden itibaren ticari avans faizi ile beraber tahsilini talep etmiş, mahkemece, "Somut olayda davacı taraf aleyhine yapılan kambiyo senetlerine mahsus haciz yolu ile takibin usulsüz tebligat sonucu kesinleştiği akabinde davacı tarafça icra hukuk mahkemesine şikayet yoluna başvurularak ; İstanbul Anadolu 15.
@@ -55,6 +61,8 @@ Esas sayılı dosyasına 15.02.2019 tarihinde ödenmek zorunda kaldıkları 11.4
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1- Davacı vekilinin istinaf isteminin KABULÜ ile, 2- İstanbul Anadolu 12. Asliye Ticaret Mahkemesinin 25/03/2022 tarih, 2020/447 E., 2022/218 K. Sayılı kararının 6100 Sayılı HMK'nın 353/1-b-2. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 43. HD 2024/1733 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1100601800)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, " ...Davacı dava değerini (harca esas değeri) dava dilekçesinde 157.201,30-TL olarak beyan etmiş, icra takibinde, takip öncesi dönem için 47.201,30-TL faiz talep etmiştir. Mahkememizce re'sen yapılan hesaplamada, davacının 46.832,84-TL takip öncesi döneme ilişkin faiz alacağı olduğu tespit edilmiştir (çekin keşide tarihi 05/02/2016 olup 10 günlük ibraz süresinin bitimini müteakip 16/02/2016 tarihinden icra takip harcının yatırıldığı 17/06/2019 tarihine kadar olan dönem için ticari avans faizi uygulanmış ve icra takip öncesi için faiz hesaplanmıştır).
 
@@ -69,6 +77,8 @@ Keşideci çek üzerindeki imzasını inkar etmemiş, çek bedelini ödediğini 
 HÜKÜM:Yukarıda açıklanan nedenlerle: 1-Davalı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2024/1446 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1072697400)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 12/10/2021 tarih ve 2020/634 Esas - 2021/909 Karar sayılı kararında; "Dava, davalı tarafından keşide edilen davacının hamil olduğu 30/06/2016 keşide tarihli, ... numaralı 10.000 TL bedelli çekin tahsiline ilişkin olup, taraflar arasındaki uyuşmazlığın; davalı şirkete ait 30/06/2016 keşide tarihli ... namına yazılı 10.000 TL bedelli çekten dolayı davacının davalıdan sebepsiz zenginleşme nedeniyle alacaklı olup olmadığı hususlarındadır. Bakırköy 6.
 
@@ -86,6 +96,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6
 
 ## Ankara BAM 22. HD 2024/1366 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1087339000)
+
 Davacı vekili; davaya konu çek, kambiyo senedi olarak değil, yazılı delil başlangıcı olarak kabul edilmeli ve genel zamanaşımı olan 10 yıllık zamanaşımı süresi göz önüne alınması gerektiği, Çek niteliğinden (kambiyo senedi vasfından) yoksun bir evrak/senet (yazılı delil başlandıgıcı) için zamanaşımı süresi, TTK 814 maddesine göre değil, TBK'nun 146.maddesine göre uygulanması gerektiğini, mahkemenin TTK 814. maddesindeki 3 yıllık zamanaşımına göre davanın reddine karar vermesinin hatalı olduğunu belirterek ilk derece mahkemesinin kararının kaldırılarak davanın kabulüne karar verilmesini istemiştir.
 
 …
@@ -99,6 +111,8 @@ Davaya konu çekin yapılan incelemesine göre, ... Bankası A.Ş. ... Şubesine
 Somut olayda, dava konusu çek süresinde bankaya ibraz edilmiş ve alacağın tahsili için kambiyo senetlerine mahsus haciz yoluyla takibe konu edilmiş, takip üzerine ara ciranta olan davacı tarafından ödenerek ödeme belgesi alınmıştır. Çekin zamanaşımına uğraması halinde hamil, ciranta ve keşideciye karşı kambiyo hukukuna dayalı müracaat hakkını kaybeder. Yani süresinde ibraz edilmeyen veya zamanaşımına uğrayan çek nedeniyle kambiyo hukukundan kaynaklı haklar yitirilmiş olur. Bu durumda çeke dayalı müracaat hakkını kaybeden hamil alacağına kavuşabilmesi için iki yola başvurabilir. Hamil; ya aralarındaki temel ilişki varsa temel ilişkiye dayanarak çeki devraldığı ciranta veya lehtara başvurarak ve süresinde ibraz edilmeyen zamanaşımına uğrayan çekleri yazılı delil başlangıcı olarak göstermek suretiyle alacağını diğer her türlü delille ispat edebilir ya da arada temel ilişki yoksa TTK'nın 732. maddesinde düzenlenen sebepsiz zenginleşme hukuksal nedenine dayanarak ve sadece keşideciden alacağını talep edebilir.
 
 ## İstanbul BAM 43. HD 2024/1311 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1064142800)
 
 Ancak yetki şartının geçerli olması için HMK 17. maddesine göre, bonoyu düzenleyenlerin tacir olması şartı aranmaktadır.Kambiyo senedi niteliğindeki bonoda tanzim yerinin yazılı olması gerekir, tanzim yeri yazılmayan bonolarda düzenleyicinin adı ve soyadının yanında yazılı olan idari birimde bononun tanzim yeri olarak kabul edilir.6102 sayılı TTK'nın 778/1-h maddesi atfı ile bono da zaman aşımı ile ilgili uygulanacak olan aynı yasasının 749. maddesi "(1) Poliçeyi kabul edene karşı ileri sürülecek poliçeden doğan istemler, vadenin geldiği tarihten itibaren üç yıl geçmekle zamanaşımına uğrar. (2) Hamilin, cirantalarla düzenleyene karşı ileri süreceği istemler, süresinde çekilen protesto tarihinden veya senette "gidersiz iade olunacaktır" kaydı varsa vadenin dolduğu tarihten itibaren bir yıl geçmekle zamanaşımına uğrar."şeklinde düzenlenmiştir.TBK'nın 146 vd maddeleri uyarınca Zamanaşımı ileri sürüldüğü zaman mahkemece nazara alınması gereken borcun ödenmesine engelleyen bir defii niteliğinde olup, aleyhine ihtiyati haciz istenen tarafından ileri sürülmediği sürece mahkemece re'sen gözetilemez, (Y11 H.D'nin06/07/2021 tarih ve E: 2012/8806 -K: 2012/12128 sayılı ilamı).
 Talebe konu senedin 08/02/2019 tanzim tarihli, 08/02/222 vadeli 500.000,00 TL bedelli düzenleyicisi ihtiyati hacze itiraz edenler murisi ... lehdarı ihtiyati haciz talep eden ... ödeme ve düzenleme yerinin Küçükçekmece görülmektedir. İlk derece mahkemesince ihtiyati haciz kararı teminat mukabilinde verilmiş olup, TTK 776. maddesindeki unsurları taşıyan talebe konu bononun 08/02/2022 vade tarihli olduğu TTK 749/2 .maddesi uyarınca keşideci yönünden zaman asimi suresinin vade tarihinden itibaren 3 yıl olup talep tarihi itibarıyla zaman aşımına uğramayan, ödeme yeri ve düzenleme yeri.mahkemenin yetki sınırları içerisinde kalan senet yönünden mahkemece ihtiyati haciz kararı verilmiş olmasına göre ihtiyati hacze itiraz edenin yerinde olmayan itirazları yönünden istinaf sebepleri yerinde görülmemiştir.

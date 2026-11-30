@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2021/7392 E., 2025/3111 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183657100)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; Mersin İli, Mezitli İlçesi, ...
@@ -46,6 +48,8 @@ Davalı idarenin temyiz isteminin reddine, temyize konu kararın ..., ... ve ...
 
 ## Danıştay İdare Dava Daireleri Kurulu 2025/1807 E., 2025/2968 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203146900)
+
 Davacı tarafından, dosya kapsamında yer alan savcı düşüncesi ile bilirkişi raporunun dikkate alınmadığı, oysa dava konusu değişikliğin imar mevzuatına aykırı olduğu gibi tarım alanlarının kaybına da neden olacağı, alanda ilave kentsel alanına ihtiyaç bulunmadığı ileri sürülmektedir.
 
 …
@@ -59,9 +63,13 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Danıştay Altıncı 
 
 ## Danıştay 6. D. 2024/3780 E., 2025/2245 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1164167600)
+
 Anayasa'nın 35. maddesinin mülkiyet hakkının kamu yararı amacıyla ve kanunla sınırlanabileceğine ilişkin hükmü çerçevesinde, 2942 sayılı Yasa ile, kamulaştırma ve aynı zamanda acele kamulaştırma işleminin kurucu unsuru olan kamu yararının, yetkili mercilerce alınacak kamu yararı kararı ile ya da onaylı imar planı veya ilgili bakanlıklarca onaylı özel plan ve proje ile ortaya konulması gerekliliği düzenlenmiştir.
 
 ## Danıştay 6. D. 2023/7108 E., 2025/1547 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1148850000)
 
 Bilirkişi heyetine yapılan itiraz dikkate alınmadan yapılan keşif ve bilirkişi incelemesi sonucu düzenlenen rapor esas alınarak verilen kararın hukuka aykırı olduğu, bilirkişi raporunda mevcut plan kararları ve yapılaşma koşullarının aynen korunması ile sosyal ve teknik altyapı donatılarının arttırılmasının teknik olarak olanaklı olmadığı belirtilmekle birlikte bunun somut ve makul kabul edilebilir nesnel gerekçelerinin açıklanmadığı, sosyal donatıların arttırıldığı ve kamusal hizmetlere erişimin kolaylaştırıldığı ifadesi ile raporun kendi içinde çeliştiği, sosyal ve teknik altyapı alanlarının standartların altında olduğuna yönelik plan açıklama raporunda ve bilirkişi raporunda teknik, nesnel ve bilimsel bir gerekçe sunulmadığı, mülkiyet hakkına getirilen kısıtlamanın hukuka uygunluk şartları açısından değerlendirilmediğinden temyize konu kararın usul ve hukuka aykırı olduğu iddiasıyla bozulması gerektiği ileri sürülmektedir.
 
@@ -91,6 +99,8 @@ Diğer açılardan DAVANIN REDDİNE …
 
 ## Danıştay 6. D. 2021/7120 E., 2025/1406 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1148849900)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; yerinde yaptırılan keşif ve bilirkişi incelemesi sonucu düzenlenen rapor ile dosyadaki bilgi ve belgelerin birlikte değerlendirilmesinden, dava konusu taşınmazın bir kısmının “Manavgat Büyük Ova Koruma Alanı” sınırları içerisinde kaldığı anlaşılmaktaysa da 23/10/2018 tarihli ve 204 sayılı Cumhurbaşkanlığı Kararının Eki Kararın Büyük Ova Koruma Alanları başlıklı 1.maddenin 2.fıkrasında "Kararın yayımı tarihi itibari ile ilgili mevzuatı uyarınca tarım dışı kullanma izin verilmiş olan alanlar kapsam dışındadır” düzenlemesine yer verildiği hususu ile davaya konu Antalya İli, Manavgat İlçesi, 1/25.000 ölçekli Nazım İmar Planı planlama çalışmaları aşamasında dava konusu taşınmazın mevcut durumu dikkate alınmadan, alanda yeterli teknik analiz çalışması yapılmadan plan kararı getirildiği hususları birlikte değerlendirildiğinde dava konusu 1/25000 ölçekli nazım imar planının planlama esasları, şehircilik ilkeleri, kamu yararına ve hukuka uygun olmadığı gerekçesiyle iptaline karar verilmiştir.
@@ -118,6 +128,8 @@ Davanın yukarıda özetlenen gerekçeyle kısmen reddi, kısmen karar verilmesi
 
 ## Danıştay 6. D. 2021/10799 E., 2025/299 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1154401000)
+
 Mülkiyeti hazineye ait İzmir ili, Menderes ilçesi, ... Mahallesi, ... ada, ... ve ... parsel sayılı taşınmazlara ilişkin Özelleştirme İdaresince hazırlanan ve 12.11.2021 tarihli ve 31657 sayılı Resmi Gazete'de yayımlanan 11.11.2021 tarihli, 4769 sayılı Cumhurbaşkanı kararı ile onaylanan 1/5000 ölçekli nazım imar planı ve 1/1000 ölçekli uygulama imar planının iptali istenilmektedir.
 
 …
@@ -136,6 +148,8 @@ etkileyebileceği, dava konusu alana ilişkin bir önceki planın iptal gerekçe
 
 ## Danıştay 6. D. 2022/2903 E., 2024/7958 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1134545100)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:..., K:... kararda; davacı tarafından 18/02/2020 tarihinde uygulanması istemiyle davalı idareye başvuruda bulunulduğu mahkeme kararın davalı idareye 27/11/2019 tarihinde tebliğ edildiği, tebliğden önce Adana Büyükşehir Belediye Meclisinin ... tarihli, ... sayılı kararı ile Adana Büyükşehir Belediye Meclisinin ... tarihli, ... sayılı kararıyla kabul edilen 1/5000 ölçekli nazım imar planının iptal edilerek yürürlükten kaldırıldığı, bu durumda dava konusu taşınmaz açışından Adana Büyükşehir Belediye Meclisinin ... tarihli, ... sayılı kararıyla onaylanarak kesinleşen 1/5000 ölçekli nazım imar planı revizyonunun geçerli olduğu, anılan mahkeme kararı gereğinin davalı idarece yerine getirildiği, sonucu itibariyle dava konusu işlemde hukuka aykırılık bulunmadığı sonucuna ulaşıldığı gerekçesiyle davanın reddine karar verilmiştir.
@@ -153,6 +167,8 @@ Ayrıca yeni yapıldığı belirtilen revizyon imar planında Mahkeme kararını
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2022/207 E., 2024/7818 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1134521700)
 
 …
 
@@ -186,6 +202,8 @@ yararlanmasına açıktır. Kıyı ve sahil şeritlerinden yararlanmada öncelik
 Dava konusu işlemin 1 numaralı plan notu bakımından iptali, diğer kısımları bakımından davanın reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurularının reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:...... K:... sayılı kararının …
 
 ## Danıştay 6. D. 2023/4723 E., 2024/7766 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1135323100)
 
 …
 

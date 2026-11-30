@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 9. HD 2017/21816 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/389198200)
+
 Davacı vekili, müvekkilinin 14.10.2002-26.12.2009 tarihleri arasında davalı Şirkete ait un fabrikasında kamyon şoförü olarak çalıştığını, davalının müvekkilini hiçbir haklı nedene dayanmaksızın işten çıkardığını, bu nedenle davalı şirket aleyhine ... 1. Asliye Hukuk Mahkemesi’nin 2010/23 esas sayılı dosyası ile tazminat davası açtığını, yapılan yargılama sonunda müvekkilinin haklı görüldüğünü ve işçilik alacaklarının hüküm altına alındığını, Mahkeme ilamına istinaden davalı şirket aleyhine ...
 
 …
@@ -39,6 +41,8 @@ oranında tazminata hükmedilmesi gerektiği gerekçesiyle davanın kabulüne ka
 Temyiz olunan kararın, yukarıda yazılı sebeplerden dolayı BOZULMASINA …
 
 ## Yargıtay 9. HD 2017/18249 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/377514000)
 
 Yerel mahkemece, davanın kısmen kabulüne karar verilmiştir.
 
@@ -61,6 +65,8 @@ Temyiz olunan kararın, yukarıda yazılı sebepten dolayı BOZULMASINA …
 
 ## Yargıtay 9. HD 2017/18178 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/383693200)
+
 Davacı vekili, müvekkilinin davalılardan ... Uluslararası Nakliyat Ltd.
 
 …
@@ -72,6 +78,8 @@ Mahkeme, toplanan kanıtlar ve bilirkişi raporuna dayanarak davacının hizmet 
 Temyiz olunan kararın, yukarıda yazılı sebepten dolayı BOZULMASINA …
 
 ## Yargıtay 19. HD 2017/7187 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/375569800)
 
 Davacı vekili, müvekkilinin davalı şirkette işe başlarken teminat amaçlı boş bono imzaladığını, müvekkili işten ayrıldıktan sonra davalı şirkette muhasebeci olarak çalışan davalı ... tarafından bononun tanzim ve vade tarihi geçmişe dönük olarak doldurularak müvekkili hakkında icra takibi başlatıldığını ileri sürerek müvekkilinin bono nedeniyle borçlu olmadığının tespitine ve %20 oranında tazminata karar verilmesini talep ve dava etmiştir.
 
@@ -85,6 +93,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2017/3567 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/393461200)
+
 Davacı vekili, davalı şirketin müvekkili hakkında 15/02/2008 keşide tarihli, 31/12/2009 vade tarihli, 215.440,38-TL bedelli bononun tahsili için ...
 
 …
@@ -96,6 +106,8 @@ Mahkemenin de kabulünde olduğu üzere taraflar arasında işçi ve işveren il
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 7. HD 2016/13942 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/222545100)
 
 Davacı vekili, davacının davalı işyerinde 07.10.2003-02.01.2014 tarihleri arasında satın alma sorumlusu olarak çalıştığını, iş akdinin haksız olarak feshedildiğini, İş Mahkemesinin 2014/132 Esas sayılı dosyası ile işe iade davası açtıklarını, davacının işe iadesine karar verildiğini, kararın temyiz edilmeksizin kesinleşmesi üzerine işe başlatılması yönünde noter kanalı ile ihtarname çekildiğini, davalı işverence ... Noterliğinin 20.10.2014 tarih ve 21661 sayılı ihtarı ile 03.11.2014 tarihi itibariyle işe başlamasının ihtar edildiğini, 03.11.2014 tarihinde işe başlayan davacının önceki görevi olan satın alma sorumlusu pozisyonunda aynı görev ve yetkilerle işe iade edilmesi gerektiği halde işverence ...
 
@@ -113,6 +125,8 @@ SONUÇ: Temyiz olunan hükmün yukarıda açıklanan nedenle BOZULMASINA …
 
 ## Yargıtay 19. HD 2016/13034 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/278456000)
+
 Davacı vekili, müvekkilinin davalı ile hukuki veya ticari bir ilişkisinin olmadığını, davada taraf olmayan ...
 
 …
@@ -127,6 +141,8 @@ Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, deli
 
 ## Yargıtay 19. HD 2016/8078 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/243766800)
+
 Davacı vekili, müvekkilinin davalıya teminat amaçlı tanzim tarihi, lehtar kısmı, yetkili yer kısmı boş olan senet vasfı taşımayan evrakları verdiğini, talep edilmesine rağmen davalı tarafından iade edilmediğini ileri sürerek, davaya konu evrakların senet vasfı taşımadığından geçersiz olduğunu, müvekkilinin davalıya ilgili evraklara istinaden borçlu olmadığının tespitine, 70,00 TL maddi, 30.000,00 TL manevi tazminatın davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, müvekkilinin davacının işyerlerinde pazarlama ve satış elemanı olarak çalıştığını, davaya konu bonoların teminat bonosu olmayıp, tazminat alacaklarının karşılığı olduğunu ve ödenmediğini savunarak, davanın reddini istemiştir.
@@ -138,6 +154,8 @@ Uyuşmazlık işçi işveren arasındaki protokol kapsamında teminat olarak ver
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 7. HD 2016/6937 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/218239600)
 
 Davacı işçi, işe iade kararının 19.03.2014 tarihinde kesinleşmesi üzerine işe iadesine karar verilen ortak girişim ...... ve ..... işyerine ayrı ayrı .... Noterliğinin 15.04.2014 tarih ve 07589 sayılı ihtarnamesi ile işe iadesini sağlamak için başvurduğunu, 21.04.2014 tarihinde ..... Ltd.
 
@@ -155,6 +173,8 @@ SONUÇ: Temyiz olunan kararın yukarıda yazılı nedenle BOZULMASINA …
 
 ## Yargıtay 10. HD 2016/2712 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/214840800)
+
 Mahkemece, ilamında belirtilen gerekçelerle davanın kabulüne karar verilmiştir.
 
 …
@@ -167,6 +187,8 @@ SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 9. HD 2015/33410 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/401644700)
+
 Mahkemece yapılan yargılama sonunda “işten çıkış bildirgesinde çıkış sebebinin 29 kodu ile yapıldığı, davacı hakkında tutulan devamsızlık tutanaklarının ise iş akdinin feshinden sonrasına ilişkin olduğu değerlendirilerek devamsızlık tutanaklarına itibar edilmediği, iş akdinin tazminat ödenmeyecek şekilde feshedildiğini ispat yükü davalı işverenlikte olup davalı tarafından akdin haklı nedenlerle feshedildiği ispatlanamadığından davacının iş akdinin feshinin haksız olduğu “gerekçesi ile kıdem ve ihbar tazminatının kabulüne karar verilmiştir.
 
 …
@@ -175,6 +197,8 @@ Somut uyuşmazlıkta, davacıya ücretlerinin tam ve zamanında ödenmediği, ü
 Kararın onanması gerekirken, bozulması hatalı olmuştur. Bu nedenle çoğunluk görüşüne katılınmamıştır. 24/11/2015 …
 
 ## Yargıtay 9. HD 2015/31554 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/127740600)
 
 Davacı vekili; davacının 03/11/1997 - 12/12/2007 tarihleri arasında en son şube müdürü olarak çalışırken dolaylı kredi ilişkisi içerisinde olan iki firmaya kredi kullandırılması ve bu firmalara hatır çeki karşılığında kredi tahsis edildiği gerekçesi ile 24/07/2007 tarihinde ihtar verildiğini, aynı gerekçeyle iş akdinin feshedildiğini, iş akdinin feshine neden olan kredilerle ilgili olarak davacı hakkında 5411 sayılı Bankacılık Kanununa aykırılık nedeniyle şikayette bulunulduğunu, açılan dava sonucunda davacı hakkında beraat kararı verildiğini, tazminatlarının ödenmediğini iddia ederek, kıdem tazminatı ve ihbar tazminatı alacağının tahsilini talep etmiştir.
 
@@ -192,6 +216,8 @@ Temyiz olunan kararın yukarıda yazılı sebeplerden BOZULMASINA …
 
 ## Yargıtay 9. HD 2015/30514 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/169902500)
+
 Yerel mahkemece, davanın reddine karar verilmiştir.
 
 …
@@ -203,6 +229,8 @@ Yerel mahkemece, davanın reddine karar verilmiştir.
 Temyiz olunan kararın, yukarıda yazılı sebeplerle BOZULMASINA …
 
 ## Yargıtay 7. HD 2015/25188 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/400999900)
 
 Davacı, davalının ortağı ve müdürü olduğu otel işyerinde garson olarak çalışırken kendisine bir sürü belge imzalatıldığını, ücretlerinin almak için bu belgeleri okumadan imzaladıklarını, ancak davalıya kendi iradesi ile senet vermediğini, buna rağmen davalının hakkında 9.000,00 ve 12.000,00 Euro meblağlı iki senedi .... 12. İcra Müdürlüğünün 2012/1558 sayılı takip dosyası ile icraya koyduğunu, ancak bu senetler dolayısıyla borçlu olmadığının tespitini talep etmiştir.
 
@@ -220,6 +248,8 @@ SONUÇ: Temyiz olunan kararın yukarıda yazılı nedenlerle BOZULMASINA …
 
 ## Yargıtay 7. HD 2015/24869 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/400763400)
+
 Davalı ... vekili, davacının kendi işçileri olmadığını belirterek husumet itirazında bulunmuş diğer davalı şirket tarafından davacının iş akdinin haklı nedenle feshedildiğini savunmuştur.
 
 …
@@ -232,9 +262,13 @@ Mahkemenin tarih ve sayısı belirtilen kararının BOZULARAK ORTADAN KALDIRILMA
 
 ## Yargıtay 21. HD 2015/21545 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/131284600)
+
 İnceleme konusu karar, hizmet sözleşmesinin teminatı olarak düzenlenen senet nedeniyle davacı işçinin işverene borcu bulunmadığının tespiti istemine ilişkin olup belirgin şekilde Dairemizin iş bölümü alanı dışında bulunmakta ve niteliği bakımından Yargıtay 7. Hukuk Dairesinin iş bölümü alanı içine girmektedir.
 
 ## Yargıtay 7. HD 2015/19762 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/397181500)
 
 Davacı vekili, davacının davalıya ait ...Pazarlama adlı işyerinde 2008 yılında senetteki diğer borçlu ...ile birlikte pazarlamacı olarak işe girip 5 ay kadar sigortalı işçi olarak çalıştığını, işe girerken kendilerinden teminat senedi alındığını, işten ayrılırken senedin davacıya iade edilmediğini, icra takibi başlatıldığını, davacının noter aracılığı ile davalıya 27/07/2009 gün ve 7503 yevmiye nolu ihtarname çekip icra takibinden feragat etmesini ve senedin iade etmesini, aksi halde yasal yollara başvuracağını ihtar ettiğini, ihtara karşı davalının bir taraftan davacıyı oyalayıp bir yandan da davacının eşi ve kayınbiraderlerinin hisseli olarak maliki oldukları 4 katlı binanın tamamına kıymet takdiri yaptırıp satışı yönüne gittiğini, bunun üzerine taşınmaza paydaş olan davacının kayınbiraderleri ve davacının, davalının yarattığı müzayaka altında kalarak davalı ile davacının 28/04/2010 tarihli protokol düzenlediklerini, protokole göre davacının taşınmazdaki haczin baki kalmak üzere eşine ait hisseyi bir bedel ödemeden davalının tapuda devraldığını iddia ederek senetten dolayı borçlu bulunmadığının tespitine karar verilmesini talep etmiştir.
 
@@ -252,6 +286,8 @@ SONUÇ; Temyiz olunan kararın, yukarıda yazılı nedenlerle BOZULMASINA …
 
 ## Yargıtay 19. HD 2015/16910 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/193132100)
+
 Mahkemece yapılan yargılama sonucunda, davacının, dava konusu bononun, hizmet akdi ile davalı şirket bünyesinde çalıştığı sırada kasada açık bulunduğu gerekçesiyle baskı ve tehdit ile boş belge olarak imzalanıp davalı şirkete verildiğini, davalı ... tarafından diğer kısımlarının doldurularak takibe konulduğunu, bedelinin ödenmiş olmasına rağmen bononun iade edilmediğini iddia ettiği, bu iddia karşısında, uyuşmazlığın işçi-işveren ilişkisi nedeniyle verilen bonodan kaynaklandığının anlaşıldığı gerekçeleriyle, işbu mahkemenin görevsizliğine, ... Nöbetçi İş Mahkemesi'nin görevli ve yetkili olduğuna karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
 
 Taraflar arasında işçi-işveren ilişkisinin olduğuna dair dosyada bir delil bulunmadığı gibi, taraflar da temyiz dilekçelerinde bile uyuşmazlığın işçi-işveren ilişkisinden kaynaklanmadığını belirtmiş olmalarına göre, uyuşmazlığın bonoya dayalı olması nedeniyle davaya bakma görevinin Asliye Ticaret Mahkemesine ait olduğu gözetilmeksizin yazılı şekilde görevsizlik kararı verilmesi bozmayı gerektirmiştir.
@@ -259,6 +295,8 @@ Taraflar arasında işçi-işveren ilişkisinin olduğuna dair dosyada bir delil
 SONUÇ: Yukarıda açıklanan nedenlerle her iki taraf vekillerinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 7. HD 2015/12808 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/156750600)
 
 Davacı vekili, müvekkilinin davalı işyerinde elektronik mühendisi olarak çalıştığını, 08.01.2011 tarihinde işten ayrıldığını, işten ayrılmasından sonra 18.000 Euro tutarındaki teminat amacı ile müvekkilinden alınan senedin davalı tarafından İstanbul 35.İcra Müdürlüğünün 2011/3055 sayılı takip dosyası ile takibe konulduğunu, 2009 yılının sonlarına doğru davalı şirketin işten ayrılan bir çalışanının yerine, sürdürülmekte olan yeni projede çalışmak üzere müvekkilini Almanya'ya gönderdiğini, bunun üzerine müvekkili ile işveren şirket arasında 15.12.2009 tarihinde görevlendirilmeye özgü geçici süreli sözleşme imzalandığını, bu sözleşmenin 18 md.sinde " Yurda dönüşünüzü takiben yurt dışında kalış sürenizin (geçici dönüşler hariç) 2 katı kadar RBTR'de Çalışma zorunluluğu vardır.Zorunlu çalışma süresi en fazla 2 yıldır.Zorunlu çalışmayı taahhüt etmek amacıyla tarafınızdan HRL departmanına bir taahhütname ve senet verilecektir.Senet sadece kendi isteğiniz ile RBTR'den ayrılmak istemeniz halinde kullanılacak olup eğitim ücreti,harcırah,yol vb. masraflara tekabül eden tutarda tanzim edilecektir' hükümlerinin yer almakta olduğunu, ilgili maddede adı geçen senetle işçi aleyhine 18.000 Euro
 tutarında tek taraflı cezai şart belirlendiğini, bu cezai şartın hukuken hiçbir geçerliliği olmadığı halde senedin davalı şirket tarafından takibe konulduğunu, takibe konu senedin teminat amaçlı olup geçersiz olduğunu ileri sürerek geçici süreli iş sözleşmesinin 18.maddesinin ve taahhütnamenin iptaline, 18.000 Euro tutarlı senedin iptaline ve senet tutarının %40'ından az olmamak üzere kötüniyet tazminatına hükmedilmesini talep etmiştir.

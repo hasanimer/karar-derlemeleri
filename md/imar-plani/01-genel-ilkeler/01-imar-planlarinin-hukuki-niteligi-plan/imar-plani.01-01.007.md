@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2019/2481 E., 2020/12782 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/644810400)
+
 Dava konusu Yönetmeliğin "Kapsam" başlıklı 2. maddesinde yer alan "doğal sit alanları hariç" ifadesiyle, doğal sit alanlarının, 2863 sayılı Yasa'ya aykırı olarak, koruma amaçlı imar planlarının kapsamı dışında bırakıldığı; 6. maddesinin (d) bendinde yer alan "ihtiyaç duyulması halinde" ifadesiyle, koruma amaçlı imar planı hazırlanırken 2863 sayılı Yasa uyarınca belirlenmesi zorunlu olan etkileşim geçiş sahalarının belirlenmesinin koruma bölge kurullarının inisiyatifine bırakıldığı; aynı maddenin (g) bendinde yer alan "... koruma amaçlı imar planları parsel ölçeğindeyapılabilir." ifadesiyle Sit Alanlarında Kalan Taşınmazların Hazine Taşınmazları İle Değiştirilmesi Hakkında Yönetmelik'te parsel bazında planlama yapılmasını gerektiren herhangi bir düzenlemeye yer verilmediği, söz konusu düzenlemeyle parçacıl planlama anlayışı getirildiği ve bunun sit alanlarının bütününü kapsayacak şekilde plan hazırlanması esasına aykırı olduğu; esas Yönetmelik'in 6.
 
 …
@@ -47,6 +49,8 @@ Yönetmeliğin 1, 4, 15 ve 17. maddeleri ile, Ana Yönetmeliğin 2. maddesine ek
 …
 
 ## Danıştay 6. D. 2016/3716 E., 2020/11593 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/636766100)
 
 İstanbul ili, Maltepe ilçesi, … Mahallesi, … Çiftliği mevkii, … pafta, … ada, … sayılı parseli de kapsayan alanda İstanbul Büyükşehir Belediye Meclisinin … tarihli, … sayılı kararıyla onaylanan 1/1000 ölçekli uygulama imar planı değişikliğine yapılan itirazın reddine ilişkin Maltepe Belediye Meclisinin … tarihli, … sayılı kararının ve anılan kararın bildirilmesine ilişkin … tarihli, … sayılı davalı idare işleminin iptali istenilmiştir.
 
@@ -75,6 +79,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin temyize konu … İda
 
 ## Danıştay 6. D. 2016/4711 E., 2020/11299 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/633733000)
+
 Elazığ İli, … Mahallesi,… ada,… sayılı parselin ön cephe mesafesini düzenleyen Elazığ Belediye Meclisinin … tarihli, … sayılı kararı ile onaylanan imar planı değişikliği ile anılan plan değişikliğinin değiştirilmesi istemiyle yapılan başvurunun reddine ilişkin … tarihli, … sayılı belediye meclisi kararının iptali istenilmiştir.
 
 …
@@ -94,6 +100,8 @@ Temyiz edilen kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulm
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin temyize konu ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2016/13850 E., 2020/10862 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/782805200)
 
 …
 
@@ -120,6 +128,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize 
 
 ## Danıştay 6. D. 2016/6638 E., 2020/9201 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/632355300)
+
 Kocaeli ili, İzmit ilçesi, … Köyü, … mevkii … parsel sayılı taşınmazı kapsayan alanda İzmit Belediye Meclisinin … tarih ve … sayılı kararı kabul edilerek Kocaeli Büyükşehir Belediye Meclisinin … tarih ve … sayılı kararı ile onaylanan 1/1000 ölçekli uygulama imar planının ve daha sonra anılan imar planında revizyon yapılmasına dair İzmit Belediye Meclisinin … tarih ve … sayılı kararının onaylanmasına ilişkin Kocaeli Büyükşehir Belediye Meclisinin … tarih ve … sayılı kararının iptali istenilmiştir.
 
 …
@@ -143,6 +153,8 @@ Davanın yukarıda özetlenen gerekçeyle reddi yolundaki ... İdare Mahkemesini
 …
 
 ## Danıştay 6. D. 2016/2205 E., 2020/9174 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/629295500)
 
 Gebze Belediye Meclisinin … tarih ve … sayılı kararıyla kabul edilen 1/1000 ölçekli uygulama imar planı değişikliğinin 93. bölümünün alan; "…. ada … parsellere ilişkin talep;bu parsellerin 1/5000 Ölçekli Nazım İmar Planına ve aynı cadde üzerindeki parsellerin yapılaşma şartlarına göre ayrık nizam 3 kat ticaret alanı olması,… ada … parsele ilişkin talep ; bu parselin 1/5000 ölçekli nazım imar planına ve hazırlanan zemin etüt raporuna uygun olarak A:2,00 hmax:7 kat turizm tesis alanı olması ve parselin güney çekme mesafesinin 10 m. olması " na ilişkin kısmı ile aynı bölümün "…, …, …, …, …, …, …, …, …, …, …, …, …, …, …,…, …, …, …, …, …, …, …, …, …, …, …, …, … no'lu adalara ilişkin talep; 1/5000 ölçekli nazım imar planına, hazırlanan zemin etüt raporuna ve … Caddesinin karşısında bulunan sanayi alanlarından ticaret alanına dönüştürülmesi hedeflenen bölgedeki yapılaşma şartlarına uygun olarak ara yolların kaldırılarak E:2.00 hmax x:
 12 kat konut+ticaret fonksiyonlu 2 adet büyük yapı adasının oluşturulması, konut + ticaret kullanımının lejanta ve komisyonumuzda değerlendirilerek son halini alan plan notlarına eklenmesi, yol güzergahı ve donatı alanlarındaki düzenleme uygun görülmüştür..." kısmının iptali istenilmiştir.
@@ -169,6 +181,8 @@ Dava konusu işlemin … ada …-…-… parsel ve … ada … parsele sayılı 
 
 ## Danıştay İdare Dava Daireleri Kurulu 2020/1239 E., 2020/2479 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/642787300)
+
 İzmir İli, Konak İlçesi, … Mahallesi, … pafta, … ada, …. parsel sayılı taşınmaza ilişkin … tarih ve … sayılı dört adet yapı ruhsatının, … tarih ve … sayılı tadilat yapı ruhsatının ve anılan işlemlerin dayanağını oluşturan 13/05/2011 tarihli 1/1.000 ölçekli uygulama imar planının iptali istenilmiştir.
 
 …
@@ -193,6 +207,8 @@ Davanın yukarıda özetlenen gerekçeyle süre aşımı nedeniyle reddine iliş
 
 ## Danıştay 6. D. 2003/5866 E., 2005/2170 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17955800)
+
 …
 
 ....İdare Mahkemesinin ... günlü, E:..., K:...sayılı kararının usul ve yasaya aykırı olduğu ileri sürülerek bozulması istenilmektedir.
@@ -209,6 +225,8 @@ Açıklanan nedenlerle ....İdare Mahkemesinin ... günlü, E:..., K:...sayılı
 
 ## Danıştay 6. D. 2003/1712 E., 2003/4221 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18158600)
+
 …
 
 … İdare Mahkemesinin … günlü, E:…, K:… sayılı kararının usul ve yasaya aykırı olduğu ileri sürülerek bozulması istenilmektedir.
@@ -221,6 +239,8 @@ Açıklanan nedenlerle … İdare Mahkemesinin … günlü, E:…, K:… sayıl�
 
 ## Danıştay 6. D. 1996/3315 E., 1997/2435 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18268500)
+
 Olayda düzenleyici işlem olan imar planına karşı Danıştay'da dava açılmış olması nedeniyle bu düzenleyici işlemin uygulanmasına yönelik inşaatın durdurulmasına ve ruhsatının iptaline yönelik işlemlerin iptali istemiyle idare mahkemesinde açılan davaya ait dosyanın Danıştay'da açılan dava ile bağlantılı olduğu kabul edilerek Dairemize gönderildiği anlaşılmakta ise de;
 
 Genel nitelikteki düzenleyici işlemlerin iptali istemiyle açılan davaların varlığı, bu işlemlere dayanılarak tesis edilen subjektif nitelikli tüm işlemlerden doğan uyuşmazlıklara ilişkin davaların çözümünde görev itibariyle yukarıda belirtilen nitelikteki davalarda 2577 sayılı Kanunun 38.ve 39.maddelerinde belirtilen anlamda bağlantı olduğunun kabulünü gerektirmez.
@@ -228,6 +248,8 @@ Genel nitelikteki düzenleyici işlemlerin iptali istemiyle açılan davaların 
 İdare Mahkemesinin inşaatın durdurulması ve ruhsatının iptaline ilişkin işlemlerin iptali istemini imar planı açısından ve imar mevzuatında yer alan diğer unsurlar yönünden de inceleyip araştırması gerekmektedir.Bu nedenle bu tür davaların çözümü de idare mahkemesine ait olacaktır.
 
 ## Yargıtay 18. HD 2013/17629 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/800604400)
 
 Bu nedenle; fen bilirkişi raporu ve rapor ekinde yer alan krokide (D) ve (E) harfi ile gösterilen bölümler yönünden davacının mülkiyet hakkına getirilen kısıtlamanın dava konusu taşınmazın genel ve düzenleyici bir işlem olan imar planıyla kamu hizmetine özgülenmesinden ve bu planda öngörülen kamulaştırma işlemlerinin zamanında yapılmamasından kaynaklandığının kabulü ile idari işlem ve eylemden doğan zarara ilişkin dava Uyuşmazlık Mahkemesi kararı da dikkate alınarak 2577 sayılı İdari Yargılama Usulü Kanunu hükümleri uyarınca idari yargı yerinde çözümlenmesi gerektiğinden, 6100 sayılı Hukuk Muhakemeleri Kanununun 114/1-b ve 115/2. maddeleri uyarınca bu hükümler yönünden davanın usulden reddi yerine kabulüne karar verilmesi doğru görülmemiştir.
 

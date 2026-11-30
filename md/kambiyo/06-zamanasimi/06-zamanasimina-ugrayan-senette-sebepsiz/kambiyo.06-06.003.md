@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 19. HD 2016/1780 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/229098600)
+
 Davacı vekili, müvekkili şirketin tek yetkilisi ve temsilcisi olan ...'in evinde 09.02.2010 tarihinde meydana gelen hırsızlık olayı sonucunda dava konusu çekle birlikte bir çok kıymetli evrak ve ziynet eşyalarının çalındığını, bu konuda müvekkilinin evinde çalışan yabancı uyruklu hizmetlisi hakkında ceza davasının açıldığını, davanın halen derdest olduğunu, dava konusu çekin dava dışı ....'ne keşide edildiğini, ödeme nedeni ile çekin müvekkiline iade edildiğini, 18.06.2010 tarihinde dava konusu çekin bankaya ibraz edildiğinin öğrenildiğini, çekteki “10.04.2010” olan keşide tarihinin “10.06.2010” olarak değiştirildiğinin ve değişiklik parafının davacıya ait olmadığının tespit edildiğini, dava konusu çalıntı çeki tahrif ederek kullanan davalılar ile müvekkili şirket arasında hukuki ya da ticari münasebetin olmadığı gibi dava dışı lehtar ..'nin de dava konusu çeki cirolayan kişilerle ticari ilişkisinin bulunmadığını ileri sürerek dava konusu çekten dolayı davacının davalılara borçlu bulunmadığının tespitine ve çekin davalılardan istirdadına karar verilmesini talep ve dava etmiştir.
 
 …
@@ -40,6 +42,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle hükmün davalı ... lehine BOZULMASIN
 
 ## Yargıtay 19. HD 2015/17351 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/138732700)
+
 Davacı vekili, müvekkilinin 5.2.2009 tanzim 10.10.2009 vade tarihli 40.000 TL bedelli bononun son cirantası-hamili olduğunu, bononun borçluları davalılar aleyhine girişilen genel haciz yolu ile takibe haksız olarak itiraz edildiğini, dayanak senedin zamanaşımına uğradığını, bu nedenle kambiyo senetlerine özgü takibe konu yapıldığını, senette “nakten” kaydının bulunduğunu, zamanaşımı süresinin 10 yıl olduğunu ileri sürerek, itirazın iptali ile takibin devamına, %20 icra inkar tazminatının davalılardan tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalılar vekili, müvekkillerinin bonoda keşideci ve kefil konumunda olduğunu, takip konusu bononun vadesinin 10.10.2009 icra takibinin ise 01.10.2013 tarihli olduğunu, bononun her halükarda zamanaşımına uğradığını, taraflar arasında temel ilişki bulunmadığını belirterek, davanın reddini istemiş, ıslah dilekçesiyle TTK’nun 644. maddesindeki bir yıllık hak düşürücü süre geçtikten sonra iş bu dava açıldığından davanın reddi talep edilmiştir.
@@ -53,6 +57,8 @@ Dava tarihinde yürürlükte bulunan 6102 sayılı TTK’nun 732 maddesinde düz
 SONUÇ : Yukarıda (1) nolu bentte açıklanan nedenlerle davalılar vekilinin diğer temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle hükmün davalı İ.. Ö.. yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2015/15671 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/139261500)
 
 Davalı vekili, davanın reddini istemiştir.
 
@@ -68,6 +74,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin sair 
 
 ## Yargıtay 19. HD 2015/12305 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/191427200)
+
 Davalı .... vekili; dava konusu çekin taraflar arasında akdedilen 05.06.2009 tarihli akaryakıt alım sözleşme tutanağına istinaden teminat amacıyla davacıya verildiğini, sözkonusu sözleşme uyarınca müvekkili tarafından davacıdan akaryakıt alımı yapılmadığı halde davacının teminat amaçlı çeke dayalı icra takibi yaptığını belirterek davanın reddini savunmuştur.
 
 …
@@ -81,6 +89,8 @@ Süresinde bankaya ibraz edilmemiş çeke ilişkin olarak davacı kendisinden ö
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 11. HD 2015/8612 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/135054900)
 
 Davacı vekili, davalının keşide etmiş olduğu 80.000 USD bedelli bono nedeniyle müvekkilinin alacaklı olduğunu, alacağın tahsili için başlatılan takibe davalının haksız olarak itiraz ettiğini ileri sürerek, davalının itirazının iptalini talep ve dava etmiş, yargılama sırasında davasını ıslah ederek, müvekkilinin davalıya vermiş olduğu 80.000 USD borcun davalı tarafından ödenmediğini ileri sürerek, anılan bedelin tahsilini talep ve dava etmiştir.
 
@@ -98,6 +108,8 @@ SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle davalı vekilinin diğer 
 
 ## Yargıtay 11. HD 2015/6481 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/136043300)
+
 Davacı vekili; müvekkilinin 15/01/2012 keşide tarihli 10.000,00 TL bedelli çekin vadesinde ödenmediği için icra takibine konu ettiğini, takibin zamanaşımına uğraması nedeniyle işbu alacak davasını açtığını, davalı keşidecinin çek nedeniyle borçlu olmadığı ve çekin rızası hilafına elinden çıktığını iddia ederek açtığı menfi tespit davasının da reddedildiğini, diğer takip borçlusu Uğur'u tanımadığını savunan davalının, Uğur'un ev sahibi olduğunu, müvekkilinin de söz konusu çeki Uğur'dan ciro yoluyla aldığını, iyiniyetli üçüncü kişi sıfatıyla müvekkilinin ödenmeyen çek bedeli kadar alacaklı olduğunu ileri sürerek 10.000 TL alacağın keşide tarihinden itibaren hesaplanacak olan yasal faizi ile birlikte davalıdan tahsiline karar verilmesini dava ve talep etmiştir.
 
 Davalı vekili; takip ve dava konusu yapılan çekin müvekkilinin rızası dışında elinden çıktığını, müvekkilinin davacı şirketle hiçbir zaman ticari bir ilişkisi olmadığını dolayısı ile bir borcunun da olmadığını savunarak davanın reddini istemiştir.
@@ -112,6 +124,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarını
 
 ## Yargıtay 15. HD 2015/5093 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/127250700)
+
 Davacı, sözleşme gereği ödemeler yapıldığı halde işin tam olarak yapılmadığını, taraflar arasındaki ilişkinin sonlandırıldığı halde fazla ödenen miktara ilişkin verilen çeklerin iade edilmeyip tahsil edildiği için fazla ödenen miktarın ihtarname tarihinden itibaren faiziyle tahsilini istemiş, davalı davanın reddini savunmuş, mahkemece çekin keşide tarihi olan 19.01.2013 tarihinden itibaren işletilecek ticari faizi ile birlikte 28.815,00.TL'nin tahsiline karar verilmiştir.
 
 Taraflar arasında sözleşme ilişkisi bulunmaktadır. Sebepsiz zenginleşme hükümlerine göre değil sözleşme hükümlerine göre uyuşmazlık çözümlenmelidir. Mahkemece ödeme tarihi olarak kabul edildiği anlaşılan çekin keşide tarihinden itibaren ticari faiz işletilmesine karar verilmiş ise de temerrüt faizinin işlemeye başlaması için kesin vade bulunması ya da borçlunun temerrüde düşürülmüş olması gerekir. TBK 117. madde gereğince muaccel bir borcun borçlusu alacaklının ihtarı ile temerrüde düşer. Çeklerin iadesi için çekilen ihtarname temerrüt faizinin işlemesine neden olacak biçimde temerrüt ihtarı niteliği taşımadığından ihtarnamenin tebliğ tarihinden faize hükmedilemeyeceği gibi, sözleşme gereği verilen çek nedeniyle ödeme yapılmış olması da temerrüde düşme sonucunu doğurmadığından faize dava tarihinden itibaren hükmedilmesi gerekirken 19.01.2013 tarihinden faize hükmedilmesi doğru değildir. Kararın bu nedenle bozulması gerekmişse de bu bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden hükmün HMK'nın geçici 3. maddesi yollamasıyla HUMK'nın 438/VII. maddesi uyarınca düzeltilerek onanması uygun bulunmuştur.
@@ -119,6 +133,8 @@ Taraflar arasında sözleşme ilişkisi bulunmaktadır. Sebepsiz zenginleşme h�
 SONUÇ: Yukarıda 1. bentte yazılı nedenlerle davalının diğer temyiz itirazlarının reddine, 2. bent uyarınca mahkeme kararı hüküm kısmının 1. bendinde yer alan "19.01.2013 tarihinden" rakam ve ibaresinin çıkarılarak, yerine "dava tarihinden" ibaresinin yazılmasına, kararın bu şekli ile DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 19. HD 2015/4544 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/199205400)
 
 Davalı vekili, çekin kambiyo vasfını yitirdiğini, alacağın zamanaşımına uğradığını savunarak davanın reddini istemiştir.
 
@@ -130,11 +146,15 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2015/4536 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/200364300)
+
 Diğer yandan çek zamanaşımına uğradığından ve talebin sebepsiz zenginleşmeye dayalı alacak niteliğinde bulunması nedeniyle takip öncesi dönem için temerrüt faizi talep edilmesi ancak borçlu keşidecinin temerrüde düşürülmesi halinde söz konusu olur. Somut olayda davacının takip öncesi temerrüde düşürülmediği anlaşıldığından işlemiş faiz talebinde bulunulamaz. Bu yönün de gözden kaçırılması isabetsiz olmuştur.
 
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davacı vekilinin sair temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2015/3912 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/197137800)
 
 Davalı ... Yapı Malz.Ltd.Şti.vekili, dava konusu çeki müvekkilinin diğer davalıdan alacağına karşılık olarak ciro yoluyla son haliyle aldığını, müvekkilinin iyiniyetli ve meşru hamil olduğunu bildirerek, davanın reddini istemiştir.
 
@@ -150,6 +170,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 17. HD 2014/19160 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/370657400)
+
 Dava, icra takibine vaki itirazın iptali istemine ilişkindir.
 
 …
@@ -157,6 +179,8 @@ Dava, icra takibine vaki itirazın iptali istemine ilişkindir.
 Asliye Hukuk Mahkemesi,müracaat hakkı düşmüş olan davacının davalı keşideciye karşı temel ilişkiye dayanmadan TTK 732. maddeye göre sebepsiz zenginleşme davası açtığını, konunun Ticaret Kanununda düzenlenmiş olması nedeniyle görevsizlik kararı vermiştir.
 
 ## Yargıtay 19. HD 2014/16116 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107345700)
 
 Davalı vekili, davaya konu bonoların zamanaşımına uğradığını, taraflar arasında temel borç ilişkisi bulunmadığını, davacının alacaklı olduğunu kanıtlamakla yükümlü olduğunu bildirerek davanın reddini savunmuş ve % 20 oranındaki tazminatın davacıdan tahsilini istemiştir.
 
@@ -169,6 +193,8 @@ Mahkemece davaya konu edilen bonolardan 25.04.2010 vadeli olanının daha önce 
 SONUÇ : Yukarıda (1) nolu bentte açıklanan nedenlerle davacı vekilinin diğer temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2014/14949 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/101492800)
 
 Davacı vekili, davacının hamili bulunduğu, davalılardan E.. Y..'ın keşide ettiği 17/08/2010 keşide tarihli 80.000,00 TL bedelli hamiline yazılı çek bankaya ibrazında karşılıksız çıkması üzerine keşideci ile çeki ciro eden davalı S.. Ş.. hakkında kambiyo senetlerine mahsus takip yolu ile icra takibine geçildiğini, davalı keşideci E..
 
@@ -188,6 +214,8 @@ SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle, mümeyyiz davalı 
 
 ## Yargıtay 19. HD 2014/11313 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107294300)
+
 Davacı vekili, davalının keşide ettiği her biri 10.000 TL değerinde sırası ile 30.06.2010, 31.08.2010, 30.09.2010, 31.10.2010 keşide tarihli çeklerin dava dışı N. C..'a verilen nakit para karşılığında müvekkiline ciro edildiğini, çeklerin süresinde bankaya ibraz edildiğini ancak Kadıköy 5. Asliye Ticaret Mahkemesi'nin 2010/1229 E. sayılı menfi tespit davasında verilen tedbir kararı gereğince çeklerin ödenmediğini, müvekkilince İstanbul 14.
 
 …
@@ -205,6 +233,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin katı
 
 ## Yargıtay 19. HD 2014/10382 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107124400)
+
 Davalı vekili davanın reddini savunmuştur.
 
 Mahkemece yapılan yargılamada toplanan deliller ve bilirkişi raporuna göre; dava konusu çekin 30.04.2007 olan keşide tarihinin tahrif edilerek 30.09.2007 olarak değiştirildiği, Kadıköy 3. Asliye Ticaret Mahkemesi'nin 2007/693 E., 2008/264 K. sayılı dosyasında davacı tarafından dava dışı D..İnş.
@@ -218,6 +248,8 @@ Dava konusu çekin keşide tarihinde tahrifat yapıldığı ve süresinde bankay
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2014/4622 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107085600)
 
 Davalı vekili, davanın süresinde açılmadığını, takibe konu çek kambiyo senedi vasfında olduğu gibi sebepten bağımsız olduğunu, çekin dava dışı ...'ın borcuna karşılık alındığını, çekte tahrifat yapılmadığını savunarak davanın reddini istemiştir.
 
@@ -233,6 +265,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarını
 
 ## Yargıtay 19. HD 2014/4490 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/106933300)
+
 Davacı vekili, davalının keşide ettiği toplam 23.000 TL'lik iki adet çekin hamili olan müvekkilinin sözkonusu çeklerin zamaşımına uğraması nedeniyle ilamsız icra takibine koyduğunu, davalının takibe haksız olarak itiraz ettiğini, davalı tarafın çek bedelleri kadar sebepsiz zenginleştiğini, TTK'nun 644. maddesi gereğince davalının müvekkiline olan borcunu ödemesi gerektiğini iddia ederek itirazın iptaline ve icra inkar tazminatına hükmolunmasını talep ve dava etmiştir.
 
 Davalı vekili cevabında, müvekkilinin davacıya herhangi bir borcu bulunmadığını, müvekkili ile davacı arasında herhangi bir temel borç ilişkisi olmadığını, davanın zamanaşımına uğradığını savunarak davanın reddi ile lehlerine tazminata karar verilmesini istemiştir.
@@ -247,6 +281,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA 
 
 ## Yargıtay 11. HD 2014/4214 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/345893400)
+
 Davacı vekili, müvekkili şirketin, hamili olduğu ait 30.10.2008 keşide tarihli 3.500,00 TL bedelli ve davalı ... namına yazılı çek ile ait 25.10.2008 keşide tarihli 10.000,00 TL bedelli çekin yasal süresi içerisinde muhatap bankaya ibraz edilip, karşılıksız şerhi yazıldığını, bu nedenle sas sayılı takip dosyalarında icra takibine geçilerek, takiplerin kesinleştiğini, buna rağmen çek bedellerinin ödenmediğini, icra takiplerinin 6 aylık süre ile takipsiz bırakılması nedeniyle 2010/1255 esas sayılı dosyaları ile 28.12.2010 tarihinde icranın geri bırakılmasına karar verildiği, zaman aşımına uğrayan çekler nedeni ile; TTK'nın 644. maddesi gereğince çek bedellerinin ödenmemesinden, çeklerin lehdarı davalı şirketin keşideci gibi sorumlu olduğunu ileri sürerek sebepsiz zenginleşme hükümleri doğrultusunda, 2 adet çek bedeli 13.500,00 TL'nin temerrüt faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalı, davaya cevap vermemiştir.
@@ -260,6 +296,8 @@ Mülga TTK'nın 644 (6102 sayılı TTK'nın 732/4) maddesinde gösterilen sebeps
 SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının reddi ile kararın ONANMASINA …
 
 ## Yargıtay 19. HD 2014/4180 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/106945300)
 
 Davalı vekili, zamanaşımına uğramış olan senede dayalı olarak ilamsız icra takibi yapmanın veya sebepsiz zenginleşme hükümlerine göre alacak talebinde bulunmanın mümkün olmadığını, kaldı ki senet lehdarının bu senedi müvekkilini kandırarak aldığını savunarak davanın reddini istemiştir.
 

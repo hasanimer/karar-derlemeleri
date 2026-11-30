@@ -61,6 +61,8 @@ Bu durumda, yapı kayıt belgesi düzenlenemeyecek yapılar hakkında verilen ya
 
 ## Danıştay 4. D. 2023/13186 E., 2025/2915 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161970600)
+
 İstanbul ili, Maltepe ilçesi, ... Mahallesi, ... ada, ... parselde faaliyet gösteren "... Mağazacılık A.Ş." adlı işletme için verilen işyeri açma ve çalışma ruhsatının iptali ile ruhsatın iptali istemiyle idareye yapılan başvurunun reddine ilişkin ... tarih ve ... sayılı işlem ile ... tarih ve ... sayılı işlemin iptali istenilmiştir.
 
 …
@@ -83,6 +85,8 @@ Bu durumda, dava konusu işyeri açma ve çalışma ruhsatı verilen yapının i
 Temyize konu ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 4. D. 2024/2290 E., 2025/2091 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1162606600)
 
 İzmir ili, Konak ilçesi, ... Caddesi, No:... adresinde 05/12/2012 tarihli, ... sıra no'lu işyeri açma ve çalışma ruhsat ile faaliyet gösteren "..." isimli işyerinin, imar mevzuatına aykırılıktan dolayı işyeri açma ve çalışma ruhsatının iptal edilmesine ilişkin ... tarih ve ... sayılı işlemin iptali istenilmiştir.
 
@@ -110,6 +114,8 @@ Temyize konu ... Bölge İdare Mahkemesi... İdare Dava Dairesinin ... tarih ve 
 
 ## Danıştay 6. D. 2023/5518 E., 2025/2042 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1162844700)
+
 İstanbul İli, Çatalca İlçesi, ... Mahallesi, ... parsel sayılı taşınmaz üzerinde ruhsatsız olarak çeşitli ebatlarda temel betonu atılmış vaziyette 21 adet yapı ile zemin kattan ibaret 23 adet yapı yapıldığının (toplam 44 adet yapı) ... tarih ve ... cilt/sıra numaralı yapı tatil tutanağı ile tespit edilerek mühürlenmesine rağmen anılan yapıların toplam 33 adedinde mührün fek edilerek inşai faaliyetlere devam edildiğinin ... tarih ve ... cilt/sıra numaralı yapı tatil tutanağı ile tespit edildiğinden bahisle, 3194 sayılı İmar Kanununun 32. maddesi uyarınca taşınmazın 1/100.000 ölçekli İstanbul Çevre Düzeni Planında korunacak alanda yer aldığından bir aylık süre içinde yapıların ruhsata bağlanmasının mümkün olmadığı belirtilerek ruhsatsız yapıların yıkımına ve aynı Kanunun 42. maddesi uyarınca mührün fek edilerek inşai faaliyete devam edildiğinden para cezasının 1 kat arttırılarak toplam 717.523,86 TL idari para cezası verilmesine dair ... tarih ve ... sayılı Çatalca Belediye Encümeni kararının iptali istenilmiştir.
 
 …
@@ -128,6 +134,8 @@ Yukarıda özetlenen gerekçeyle dava konusu işlemin idari para cezasına iliş
 
 ## Danıştay 6. D. 2024/1094 E., 2025/1858 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161713400)
+
 Samsun ili, Atakum ilçesi, ... Mahallesi, ... parsel sayılı taşınmazda yer alan yapının 12 numaralı bağımsız bölüm ve bağımsız bölüme yapılan eklenti alan için davacı tarafından alınan ... tarih ve ... belge numaralı yapı kayıt belgesinin Samsun Valiliği Çevre ve Şehircilik İl Müdürlüğü'nün ... tarih ve ... sayılı işlemiyle iptal edildiği ve Samsun Çevre, Şehircilik ve İklim Değişikliği İl Müdürlüğü'nün ... tarih ve ... sayılı işlemiyle davacıya bildirildiği;
 Çevre ve Şehircilik Bakanlığı'nın (Altyapı Kentsel Dönüşüm Hizmetleri Genel Müdürlüğü) ... tarih ve E... sayılı işleminin söz konusu iptal işlemine dayanak gösterildiği; yapı kayıt belgesinin, Yapı Kayıt Belgesi Verilmesine İlişkin Usul ve Esaslar 4/5 gereği dava konusu yapıya ait yapı kullanma izin belgesi bulunmadığı ve yapı kayıt belgesinin yalnızca bağımsız bölümü kapsayacak şekilde alındığının tespit edildiği iddiasıyla iptal edildiği, ancak yapıya ilişkin yapı kullanma izin belgesinin bulunduğu ve yapı kayıt belgesinin iptal işleminin de dayanağının kalmadığı, yapı kayıt belgesinin iptaline ilişkin işleme dayanak olan dava konusu Çevre ve Şehircilik Bakanlığı'nın (Altyapı Kentsel Dönüşüm Hizmetleri Genel Müdürlüğü) ... tarih ve E... sayılı işleminin de hukuka aykırı olduğu ileri sürülmektedir.
 
@@ -142,6 +150,8 @@ yapının tamamı için, yapı kullanma izni bulunan yapılarda ise ruhsat ve ek
 Bu durumda Çevre, Şehircilik ve İklim Değişikliği Bakanlığının, merkez, taşra ve yurtdışı teşkilatından oluştuğu dikkate alınarak ve yapı kayıt belgelerinin incelenmesi ve iptaline ilişkin iş ve işlemlerin Bakanlık taşra teşkilatı tarafından Valiliklere bağlı Çevre, Şehircilik İl Müdürlüklerince yürütülmesi uygun görülerek, tüm taşra teşkilatının talimatlandırılması ve Coğrafi Bilgi Sistemleri üzerinden yetkilendirilmesi, bu kapsamda yapı kayıt belgesinin usulsüz olarak alındığının tespit edilmesi durumunda Yapı Kayıt Belgesi Verilmesine İlişkin Usul ve Esasların 8. maddesinin 2. fıkrası uyarınca sistem üzerinden iptal edilerek, müracaat sahibi hakkında Türk Ceza Kanununun 206 ncı maddesi uyarınca suç duyurusunda bulunulması işlemlerinin Valiliklerce (Çevre ve Şehircilik İl Müdürlüğü) yürütülmesi yönündeki dava konusu düzenleyici işlemde mevzuata aykırılık bulunmadığı sonucuna varılmıştır.
 
 ## Danıştay 6. D. 2023/1455 E., 2025/1856 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161481700)
 
 Davacı tarafından, maliki olduğu taşınmaz üzerinde yer alan yapılar için alınan yapı kayıt belgelerinin hukuka uygun olarak alındığı, yapı kayıt belgesi verilmesine ilişkin iş ve işlemlerin 3194 sayılı Kanunun Geçici 16. maddesi uyarınca Çevre, Şehircilik ve İklim Değişikliği Bakanlığı tarafından denetlenebileceğinin ifade edildiği, ancak bu denetimin nasıl, hangi birim tarafından icra edileceği konusunda düzenlemenin öngörülmediği, 3194 sayılı Kanunun Geçici 16. maddesi veya başka bir Kanun ile yapı kayıt belgesi iptalinin düzenlenmediği, herhangi bir kurumun da yetkilendirilmediği, buna rağmen dava konusu düzenleyici işlemlerle Valiliklerin yetkilendirildiği, ilgili mevzuatta iptale yetkili birimler açıkça tanımlanmadan Valilik Oluru ile işlem tesis edilmesinin Anayasanın 13. maddesine aykırı olduğu, yine Muğla Çevre, Şehircilik ve İklim Değişikliği İl Müdürlüğü Yapı Kayıt Belgesi Değerlendirme Komisyonunun yapı kayıt belgelerini iptal yetkisinin bulunmadığı, yetkide ve usulde paralellik ilkesi gereği doğal sit alanı veya nitelikli doğal koruma alanlarında karar almaya yetkili organın Tabiat Varlıkları Koruma Bölge Komisyonlarının olduğu ve bu Komisyonun yetkisine giren bir
 konuda komisyon kararı alınmadan tesis edilen işlemin şekil ve yetki açısından hukuka aykırı olduğu, taşınmazın bulunduğu alanın 1.derece doğal sit alanı olmaktan çıkarıldığı ve nitelikli doğal koruma alanına dönüştüğü, yapı kayıt belgesi alınan yapıların günübirlik yapılar olması nedeniyle oluşan duruma aykırılık teşkil etmediği ileri sürülmektedir.

@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2019/12042 E., 2023/540 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/971646700)
+
 Dava konusu planda taşınmazlarının tarım alanında kaldığı, ancak taşınmazların tarıma elverişli olmadığı, yerleşik alan olarak belirlenmesi gerektiği, kazanılmış hakları yok sayan dava konusu planın hukuka aykırı olduğu ileri sürülmüştür.
 
 …
@@ -35,6 +37,8 @@ Plan notlarının 4.42 sayılı maddesinde, "Tarım arazileri: toprak, topografy
 niteliği korunacak alanlarda tarımsal amaçlı yapılaşmalar ve çiftçinin barınmasına yönelik yapılaşma istemlerine ilişkin kurallar ayrı ayrı belirlenmiş, bunun yanında planlama bölgesi sınırları içindeki alanlarda 5403 sayılı Yasa öncesinde geçerli mevzuat uyarınca ilgili kurumlarca tarım dışı kullanıma uygun bulunmuş alanlarda, verilmiş bu görüşler doğrultusunda hazırlanmış nazım ve uygulama imar planlarından, arazi kullanım kararları çevre düzeni planının arazi kullanım kararlarıyla çelişmeyen bölümlerinde yürürlükte olan nazım ve uygulama imar planlarının yapılaşmaya ve ifraza ilişkin kararların geçerli olduğu düzenlenmiştir.
 
 ## Danıştay 6. D. 2021/2730 E., 2023/199 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919288100)
 
 Temyize konu kararda;
 Danıştay Altıncı Dairesinin bozma kararına uyularak mahallinde yeniden yaptırılan keşif ve bilirkişi incelemesi sonucunda düzenlenen bilirkişi raporu ile dosyada yer alan bilgi ve belgelerin birlikte değerlendirilmesinden, önceki plan olan 20.01.2008 onay tarihli 1/5000 ölçekli nazım imar planında taşınmaz kısmen konut+ticaret alanı, kısmen yol alanı kullanımlarında kalmakta iken, dava konusu nazım imar planı değişikliği ile işlevinin belediye hizmet alanına çevrilmesi suretiyle bölgede nüfus yoğunluğu artışına sebebiyet verilmediği, imar planlarında büyüklüğü belirlenen kentsel teknik altyapı ve sosyal donatı alanlarının yer seçiminin belirlenmesinde farklı parametrelerin söz konusu olduğu, hükümet ve adliye gibi genel idari kuruluşlara ait binaların her zaman bireylerin kolay ulaşabileceği bir yerde olması gerektiğinden kent merkezinde ve birbirleriyle ilişkili olarak yer seçmesi uygunken, kamu tesislerinden bazılarının işlevlerine uygun olarak kent merkezi dışında yer seçmelerinin olanaklı olduğu, dava konusu plana ait 30 sayılı plan notu ile belediye hizmet alanlarında, itfaiye, zabıta, garaj birimleri, belediye hizmet binası, spor tesisleri, belediye araçları için gerekli en
@@ -53,6 +57,8 @@ Bu itibarla, bölgede mevcut ve planlı belediye hizmet alanlarının sayısı, 
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin temyize konu ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2021/2690 E., 2022/12218 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/889364900)
 
 Temyize konu kararda; dava dosyasındaki bilgi ve belgeler ile yerinde yaptırılan keşif ve bilirkişi incelemesi sonucunda düzenlenen bilirkişi raporunun birlikte değerlendirilmesinden, dava konusu taşınmazın bulunduğu alan ve çevresine getirilen fonksiyonel dönüşüm kararı üst ölçekli planın ilkeleri, vizyonu ve arazi kullanım kararları ile uyumlu ise de dava konusu alan ve yakın çevresine ilişkin getirilen sanayiden ticaret+hizmet ağırlıklı kullanım alanına dönüşümün, bölgede dönüşümü öngörülen sanayi alanlarının kapasite, üretim çeşitliliği, istihdam yapısı, fiziki ve ekonomik kullanım ömrü, lojistik hareketlilik ve kullanıcı ilişkileri gibi temel özellikler ve nitelik belirleyici göstergeler üzerinden ele alınmadığı, ayrıca söz konusu sanayi alanlarına yönelik mal ve hizmet akışı ile bölgedeki iş gücünün hangi alanlarda ikamet ettiğinin coğrafi yayılımı, bugünkü ekonomik yapısı/durumu hakkında tespitlerin yapılmadığı, bu bakımdan planlama kararlarına esas teşkil edecek analiz ve sentez çalışmalarının eksik olduğundan sanayi alanın ticaret ve hizmet alanlarına dönüşümüne ilişkin yeterli açıklamaya ve gerekçeye yer verilmediği, dava konusu taşınmaz üzerinde 2.639 m² büyüklüğünde
 kargir fabrika/depo binası bulunduğu, getirilen ticaret+hizmet işlevinin taşınmaz üzerindeki ruhsatlı yapıyı fonksiyonel olarak kullanılamaz hale getirdiği, mevcut imar planına uygun olarak gerçekleştirilmiş yatırımları ortadan kaldırıcı sonuçlar doğurduğu, diğer yandan, kapalı ve açık semt spor alanı fonksiyonu yönünden ise, her ne kadar tüm ada boyunca kesintisiz bir biçimde devam eden bir donatı alanı olduğu ve davacının talebi doğrultusunda yapılacak bir fonksiyon değişikliği ile plan bütünündeki donatı dengesi etkilenecek ise de dava konusu taşınmazda öngörülecek kısmın bu alandaki sanayi faaliyetini etkileyecek düzeyde olduğu, taşınmazın bir kısmının spor alanı olarak uygulanması durumunda mevcut yapı stoğunun bir bütün olarak kullanılmasının engelleneceği, sanayi alanı işlevinden ticaret+hizmet alanı işlevine dönüşümün doğru bir nazım imar planı yaklaşımı ile getirilmesi durumunda kapalı ve açık semt spor alanı işlevinin uygun ve uygulanabilir olabileceği, dava konusu planın davacının taşınmazına ilişkin kısmında şehircilik ilkeleri, planlama esaslarına ve kamu yararına uyarlık bulunmadığı sonucuna varılmıştır.
@@ -73,6 +79,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize 
 
 ## Danıştay 6. D. 2021/1868 E., 2022/12075 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/938473400)
+
 Davalı İstanbul Büyükşehir Belediye Başkanlığı tarafından, savunma verilmemiştir.
 
 …
@@ -85,6 +93,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin temyize konu … İda
 
 ## Danıştay 6. D. 2020/5067 E., 2022/12045 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919692400)
+
 Toplu Konut İdaresi Başkanlığı'nın … tarih ve … sayılı işlemi ile onaylanan Ankara ili, Çankaya ilçesi, … Mahallesi Gecekondu Önleme Bölgesine ilişkin 1/25000 ve 1/5000 ölçekli nazım imar planlarının ve 1/1000 ölçekli uygulama imar planının iptali istemiyle açılan davanın reddi yolundaki ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararına karşı yapılan istinaf başvurusunun reddine dair … Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen … tarih ve E:…, K:… sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
 
 …
@@ -96,6 +106,8 @@ Toplu Konut İdaresi Başkanlığı'nın … tarih ve … sayılı işlemi ile o
 … Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen … tarih ve E:…, K:… sayılı karar ve dayandığı gerekçe hukuk ve usule uygun olup bozulmasını gerektirecek bir sebep bulunmadığından, anılan kararın ONANMASINA …
 
 ## Danıştay 6. D. 2019/12815 E., 2022/10769 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/889451200)
 
 …
 
@@ -115,6 +127,8 @@ Davanın yukarıda özetlenen gerekçeyle reddi yolundaki ... İdari Dava Daires
 
 ## Danıştay 6. D. 2019/16131 E., 2022/10767 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/889728000)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; uyuşmazlık konusu 1/5000 ölçekli ilave nazım imar planının, plan hiyerarşisini, tarımsal niteliği korunacak alanların dokusunu ve taşınmazın bulunduğu alanın doğal yapısını olumsuz yönde etkileyecek olması ve ilgili kurum görüşlerinin alınmamış olması nedeniyle plan yapım teknikleri, şehircilik ilkeleri ve kamu yararı bakımından hukuka uygun olmadığı sonucuna varılmıştır.
@@ -133,6 +147,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2021/1951 E., 2022/9656 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/860783800)
+
 …
 
 ... İdare Mahkemesince verilen … tarih ve E:…, K:2015/2071 sayılı kararda; davacı tarafından üst ölçekli 11.02.2013 onay tarihli Hadımköy Yeşilbayır Bölgesi Nazım İmar Planının dava konusu parsel yönünden iptali istemiyle açılan davanın ... İdare Mahkemesinin … tarihli, E:…, K:… sayılı kararıyla reddine karar verildiği, üst ölçekli nazım imar planına uygun olan dava konusu 1/1000 ölçekli uygulama imar planında hukuka aykırılık bulunmadığı sonucuna varıldığı gerekçesiyle davanın reddine karar verilmiştir.
@@ -147,6 +163,8 @@ Dosyanın ve Danıştay Altıncı Dairesinin E:2021/750 sayılı dosyasının bi
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin, ... İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararının 2577 sayılı Kanunun 49. maddesi uyarınca BOZULMASINA …
 
 ## Danıştay 6. D. 2020/4833 E., 2022/9567 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/881114000)
 
 …
 
@@ -173,6 +191,8 @@ Davanın reddi yolundaki Mahkeme kararına yönelik olarak yapılan istinaf baş
 
 ## Danıştay 6. D. 2021/8690 E., 2022/8946 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859222600)
+
 …
 
 ...
@@ -194,6 +214,8 @@ Yönetmeliğin "Araştırma ve analiz" başlıklı 8. maddesi, "(1) Mekânsal pl
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile anılan kararının kaldırılarak yukarıda özetlenen gerekçeyle davanın reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:...
 
 ## Danıştay 6. D. 2021/4129 E., 2022/8928 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/872839000)
 
 …
 

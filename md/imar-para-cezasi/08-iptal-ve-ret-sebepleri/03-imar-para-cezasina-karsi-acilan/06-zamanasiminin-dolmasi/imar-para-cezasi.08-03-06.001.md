@@ -28,6 +28,8 @@ Başvurucu tarafından ileri sürülen ruhsatsız yapı inşa edildiğinin 11/1/
 
 ## Danıştay 8. D. 2021/6133 E., 2025/6113 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183157600)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; ruhsat sahibinin teknik nezaretçi ile birlikte tutmakla yükümlü olduğu teknik nezaretçi defterinin noter onaylı olmasının gerektiği, anılan defterin 2012 yılı hesap dönemi için noter tarafından onaylanmasına rağmen, noterce onaylanmış hesap döneminin öncesine yönelik 2011 yılı üretim faaliyetine ilişkin kayıt tutulmaya başlandığı, dolayısı ile teknik nezaretçi defterinin usulüne uygun ve düzenli tutulmadığı anlaşılmasına rağmen, teknik nezaretçi defterinin usulüne uygun ve düzenli tutulmadığı 2011 yılında yürürlükte bulunan Maden Kanunu'nun 10/6.maddesinde "...ruhsat sahibine on yıl süreli işletme ruhsatları için belirlenen yıllık işletme ruhsat harcı tutarında idari para cezası uygulanır." hükmünün, dava konusu işlem tarihinde yürürlükte bulunan "...Defterin ibraz edilmemesi, ruhsat sahibi ya da vekili tarafından imzalanmaması veya düzenli tutulmaması hâlinde, ruhsat sahibine 31.054 TL idari para cezası verilir.
@@ -41,6 +43,8 @@ Dosyada yer alan bilgi ve belgelerin incelenmesinden, idari para cezasına konu 
 b) Dava konusu işlemin, Maden Kanunu'nun 10. maddesinin 4. fıkrası maddesi uyarınca ...- TL idari para cezası verilmesine ilişkin kısmı yönünden BOZULMASINA …
 
 ## Danıştay 7. D. 2025/814 E., 2025/2974 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206397400)
 
 …
 
@@ -59,6 +63,8 @@ Yukarıda değinilen hükümlerden anlaşıldığı üzere, dahilde işleme reji
 2\. ... Bölge İdare Mahkemesi ... Vergi Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 8. D. 2021/446 E., 2024/6091 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1122477300)
 
 …
 
@@ -84,6 +90,8 @@ Bu durumda, davacı tarafından 2014 yılında ruhsat sahasında orman izni olma
 
 ## Danıştay 13. D. 2021/1670 E., 2024/5354 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192187200)
+
 …
 
 ... İdare Mahkemesince verilen... tarih ve E:..., K:... sayılı kararda; dağıtıcı lisansı sahibi davacı şirketin bayisi olan ... İnşaat Gıda Tarım Nakliye Petrol San. ve Tic. Ltd.
@@ -97,6 +105,8 @@ Bu durumda, davacı tarafından 2014 yılında ruhsat sahasında orman izni olma
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin İdare Mahkemesi kararına yönelik istinaf başvurusunun reddi yolundaki ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı temyize konu kararında, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde sayılan bozma nedenlerinden hiçbirisi bulunmadığından, anılan kararın ONANMASINA …
 
 ## Danıştay 13. D. 2024/2125 E., 2024/4279 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182537700)
 
 …
 
@@ -114,6 +124,8 @@ Davanın reddi yolundaki İdare Mahkemesi kararına yönelik istinaf başvurusun
 
 ## Danıştay 13. D. 2019/2864 E., 2024/2411 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1167818500)
+
 …
 
 ... İdare Mahkemesi'nce verilen ... tarih ve E:..., K:... sayılı kararda; İstanbul ili, Üsküdar ilçesi, ... Mahallesi, ... pafta, ... ada, ... parselde bulunan toplam 29.735 m² taşınmazın 111,84 m²'lik kısmının davacıların miras bırakanı adına kayıtlı olduğu, 21/02/2008 ve 06/05/2009 tarihlerinde dava dışı ... GYO ile davacılar arasında iki adet gayrimenkul satış vaadi sözleşmesinin imzalandığı, sözleme kapsamında ... GYO tarafından 3.000.000,00-USD'nin ödendiği ancak tapuda devir yapılmadığı gerekçesiyle ödenen 3.000.000,00-USD'nin tahsili için... Anadolu Asliye Hukuk Mahkemesi'nin E:... sayılı dosyasında alacak davası açıldığı, davanın davacılar aleyhine sonuçlandığı, anılan karara karşı temyiz başvurusunda bulunulduğu, temyiz dosyasına sunulmak üzere davacıların vekili tarafından 15/01/2016 tarihli dilekçeyle davalı idareye; ...
@@ -128,6 +140,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin İdare Mahkemesi kara
 
 ## Danıştay 7. D. 2020/985 E., 2023/1336 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919543400)
+
 Bozma kararı üzerine, davacı adına tescilli beyanname muhteviyatı eşyanın ithalatı ile ilgili olarak açılmış olan ceza davasında ... Ağır Ceza Mahkemesinin ... tarih ve E:... , K:.. sayılı kararıyla, davacı şirketin yetkilisi hakkında beraat kararı verildiği, anılan kararın ... Ceza Dairesinin ... tarih ve E:..., K:... sayılı kararıyla onandığı anlaşıldığından, 4458 sayılı Gümrük Kanunu'nun olay tarihinde yürürlükte bulunan şekliyle 197. maddesinin 4. fıkrasının ve 231. maddesinin uygulanma koşullarının oluşmaması üzerine, dava konusu para cezası kararlarının, beyannamenin tescil edildiği 08/06/2004 tarihinden itibaren üç yıllık zamanaşımı süresi geçirildikten sonra, 06/10/2008 tarihinde davacıya tebliğ edilmesi nedeniyle zaman aşımına uğradığı anlaşılmakla, dava konusu para cezalarının 4458 sayılı Kanun'un 211. maddesi kapsamında geri verilmesi yolundaki başvurunun reddine ilişkin işlemde hukuka uyarlık görülmediği gerekçesiyle dava konusu işlemin iptaline karar verilmiştir.
 
 …
@@ -139,6 +153,8 @@ Davacı hakkında karara bağlanan para cezasının 06/10/2008 tarihinde tebliğ
 Bu itibarla, Mahkemece 08/06/2004 tarihli beyanname muhteviyatı eşyaya ilişkin ek tahakkukların 05/05/2008 tarihinde tebliğ edildiği, beraatle sonuçlanan ceza davasının açıldığı ve beyannamenin tescil tarihinden itibaren üç yıllık zamanaşımı süresi geçirildikten sonra tebliğ edilen para cezasının zamanaşımına uğradığı gerekçesiyle dava konusu işlemin iptaline karar verilmiş ise de, iadesi istenilen gümrük ve katma değer vergilesi para cezasının dayanağını oluşturan ek tahakkukların, zamanaşımı süresi geçirildikten sonra davacıya tebliğ edildiği anlaşıldığından, zamanaşımına uğrayan tahakkuklara dair para cezasının iadesi istemiyle 4458 sayılı Kanun'un 211. maddesi uyarınca yapılan başvurunun reddine dair işlemi iptal eden temyize konu kararda sonucu itibarıyla isabetsizlik görülmemiştir.
 
 ## Danıştay 7. D. 2019/3188 E., 2022/2732 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/788085500)
 
 …
 
@@ -160,6 +176,8 @@ yoktur" kapsamında incelenebilecek nitelikte olup olmadığının değerlendiri
 
 ## Danıştay 13. D. 2016/284 E., 2022/2277 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/809649100)
+
 …
 
 ....
@@ -175,6 +193,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptali yolundaki ....... �
 
 ## Danıştay 8. D. 2020/765 E., 2021/4615 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/719392200)
+
 Danıştay Sekizinci Dairesinin 19/09/2019 tarih ve E:2014/5983, K:2019/7534 sayılı kararının hukuka aykırı olduğu öne sürülerek, 2577 sayılı İdari Yargılama Usulü Kanununun 54. maddesi uyarınca düzeltilmesi istenilmektedir.
 
 …
@@ -182,6 +202,8 @@ Danıştay Sekizinci Dairesinin 19/09/2019 tarih ve E:2014/5983, K:2019/7534 say
 Dava dosyasının incelenmesinden; davacı firmanın mermer işletme ruhsatı ile Balıkesir İli Erdek İlçesi sınırları içerisinde mermer ocağı işlettiği, ancak davacıya ait işletme sahasında davalı idare tarafından 21/11/2008-24/11/2008 tarihleri arasında yapılan denetim neticesinde izinsiz olarak ruhsatı dışında 2005, 2006 ve 2007 yıllarında toplam 5942 ton kalsit üretiminin yapıldığının tespit edildiği, bu nedenle davacı hakkında 3213 sayılı Maden Kanunu'nun 10. ve 12. maddeleri uyarınca 40.639,00-TL idari para cezası ile cezalandırılarak teminatının irat kaydedilmesine ilişkin …tarih ve …sayılı dava konusu işlemin tesis edilmesi üzerine iş bu davanın açıldığı anlaşılmakta olup, davacı tarafından, hakkında verilen idari para cezasının Kabahatler Kanunu'nun 33/2-c maddesine göre zamanaşımına uğradığı iddia edilmektedir.
 
 ## Danıştay 10. D. 2020/6261 E., 2021/3878 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/688953300)
 
 …
 
@@ -199,6 +221,8 @@ Davanın reddine ilişkin … İdare Mahkemesi kararına yönelik olarak yapıla
 
 ## Danıştay 13. D. 2018/2739 E., 2021/2845 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/695404000)
+
 …
 
 ... İdare Mahkemesi'nce verilen ... tarih ve E: ..., K: ... sayılı kararda; davacıya ait otogaz istasyonunda yapılan denetimde, LPG tüpü dolumuna yarayan aparatın bulunduğu ve söz konusu aparata el konulduğu, aparatın doluma elverişli olup olmadığı hususunda yapılan bilirkişi incelemesi neticesinde düzenlenen 29/07/2010 tarihli bilirkişi raporunda anılan aparatın LPG tüpü dolumunda kullanılabilecek bir aparat olduğunun ve sağlam vaziyette bulunduğunun tespit edildiği …
@@ -211,10 +235,14 @@ Davanın reddine ilişkin İdare Mahkemesi kararına yönelik istinaf başvurusu
 
 ## Danıştay 13. D. 2017/1782 E., 2019/4275 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577726500)
+
 Uygulanan idarî para cezasının zamanaşımına uğradığı, bayisi olunan dağıtıcı haricinde akaryakıt ikmali yapılmadığı, kendilerinin de dâhil olduğu konsorsiyumun (üç firmanın oluşturduğu ortak girişim) ... Köy Hizmetleri İl Müdürlüğü'nün açtığı akaryakıt temin ihalesini kazandığı, bu ihale sonucunda ilgili firmalarla birlikte Köy Hizmetleri İl Müdürlüğü'ne akaryakıt verilmeye başlanıldığı, 26/07/2007 tarihinde Köy Hizmetleri İl Müdürlüğü'nden bir yetkilinin aradığı ve firmaları tarafından ikmal edilen akaryakıtın bir kısmının iade edilip edilemeyeceğini sorduğu, verilen olumlu cevabın ardından kendilerine ait akaryakıt yerine ... adlı şahsa ait akaryakıt tankerinin gönderildiğinin işçileri tarafından kendilerine bildirilmesi üzerine, akaryakıtın depoya alınmaması yönünde talimat verdikleri, talimatları gereği tankerden açılan hortumlar toplanırken Emniyet Müdürlüğü ekiplerinin olaya el koyduğu, kesinlikle başka bir firmaya ait tankerdeki akaryakıtın ikmalinin yapılmadığı, verilen ifadelerin de bu doğrultuda olduğu, akaryakıt ikmali yapılmadığı hususunun Köy Hizmetleri İl Müdürlüğü kayıtları, tartı, fiş belge ve dökümleri ile de ispatlanabileceği ...
 Cumhuriyet Başsavcılığı tarafından konuya ilişkin yapılan soruşturma neticesinde de edimin ifasına fesat karıştırma suçundan dolayı kovuşturma yapılmasına yer olmadığına karar verildiği ileri sürülmektedir.
 
 ## Yargıtay HGK 2022/1296 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/846602500)
 
 Davacı ...
 

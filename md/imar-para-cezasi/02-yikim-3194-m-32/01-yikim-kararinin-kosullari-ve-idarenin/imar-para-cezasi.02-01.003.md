@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2020/5783 E., 2022/2351 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/764780500)
+
 Davanın incelenmeksizin reddi yolundaki İdare Mahkemesi kararının Danıştay Ondördüncü Dairesinin 14/10/2014 tarih ve E:2013/3525, K:2014/8232 sayılı kararıyla bozulması üzerine, bozma kararına uyularak davanın reddi yolundaki İdare Mahkemesi kararının Danıştay Altıncı Dairesinin 24/04/2019 tarih ve E:2019/4016, K:2019/3036 sayılı kararıyla bozulması üzerine, bozma kararına uyularak verilen temyize konu İdare Mahkemesi kararında, Ankara İli, Çankaya İlçesi, …
 Köyü, … ada, … parsel nolu, 12,642,00 m2 yüzölçümlü imar parseli üzerinde 17 adet villa yapılmak üzere 21/05/1998 tarihinde yapı ruhsatı alındığı, yapı ruhsatı uyarınca 17 adet villanın temelinin atıldığı, daha sonra bu temellerden birinin bitirilerek iskan ruhsatının alındığı, 16 villanın ise temelinin olduğu gibi kaldığı, … ada, … parsel numaralı taşınmaz üzerine villa yapmaktan vazgeçilip Yenimahalle Belediye Başkanlığına başvurularak, çok katlı imar değişikliği yapılmasının istenildiği, Yenimahalle Belediye Başkanlığınca … numaralı parselden 1.640,00 m2 alanın "yeşil alan" olarak kamuya terk edilmesi halinde talebin uygun görüleceğinin belirtildiği, davacı tarafından bu durumun kabul edilmesi üzerine, … ada, … parsel numaralı 11.002,00 m2 yüzölçümlü imar tapusunun davacıya verildiği, yeşil alan olarak terk edilen 1.640,00 m2 üzerinde ise iskanı alınmış olan dava konusu edilen villanın bulunduğu; dava konusu tutanakta belirtilen yapıların yukarıda yer alan Kanun hükümlerine göre ruhsatsız yapılabilecek basit tamir ve tadil niteliğinde olmayıp, ruhsat alınarak inşa edilmesi zorunlu, diğer bir deyişle ruhsata tabi esaslı tamir ve tadilat niteliğinde yapı olduğu; davacı tarafından,
 mülkiyeti kendine ait olduğu dönemde ruhsat alınarak yapılması nedeniyle dava konusu edilen yapının (villa) kamuya terk edilen alan içerisinde kaldığından enkaz bedeli ödenmeden kaldırılamayacağı ileri sürülmekte ise de; davacı tarafından tespite konu yapıların bulunduğu alanın çok katlı imar değişikliği karşılığında yeşil alana bırakılmasını kabul ettiği ve buna istinaden de … ada, … parsel nolu 11.002,00 m2 yüzölçümlü imar tapusunun davacıya verildiği ve davacının yapıların bulunduğu alana ilişkin bir tasarruf hakkının kalmadığı görüldüğünden, söz konusu alana yönelik tesis edilen dava konusu işlemde hukuka aykırılık bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
@@ -43,6 +45,8 @@ Uyuşmazlıkta; davalı idare elemanlarınca düzenlenen 22/06/2012 tarihli, 238
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin temyize konu …. İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2021/1722 E., 2022/1214 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/753721300)
 
 İstanbul İli, Maltepe İlçesi, … Mahallesi, …pafta, … ada, … parsel sayılı taşınmazda ruhsat ve eki projesine aykırı yapı yapıldığından bahisle, söz konusu yapının 3194 sayılı İmar Kanunu'nun 32. maddesi uyarınca yıkımına ve aynı Kanun'un 42. maddesi uyarınca para cezası verilmesine ilişkin … tarih ve … sayılı Maltepe Belediye Encümeni kararının iptali istenilmiştir.
 
@@ -73,6 +77,8 @@ Dava konusu imar para cezasının yukarıda özetlenen gerekçeyle iptali yolund
 
 ## Danıştay 6. D. 2021/9480 E., 2021/12591 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/726086700)
+
 Temyize konu kararda; dava konusu işlemin iptali yolundaki İdare Mahkemesi kararının Danıştay Ondördüncü Dairesinin 16/04/2014 tarih ve E:2012/5443, K:2014/4766 sayılı kararıyla bozulması üzerine bozma kararına uyularak dava konusu işlemin iptali yolundaki İdare Mahkemesi kararının Danıştay Altıncı Dairesinin 03/03/2020 tarih ve E:2019/9363, K:2020/3001 sayılı kararıyla bozulması üzerine bozma kararına uyularak, 3194 sayılı Kanun'un 42. maddesi uyarınca idari para cezası verilebilmesi için, idarece düzenlenen yapı tatil tutanağının imara aykırılıkları somut ve ayrıntılı olarak belirtecek şekilde düzenlenmesi gerektiği, imar mevzuatına uygun olmayan aykırılıkların neler olduğunun açık ve net bir şekilde ortaya konulmadan idari para cezası verilemeyeceğinin kuşkusuz olduğu, dava konusu olayda, davalı idarece yapılan 1. ve 2. tespitte belirlenen imara aykırılıkların aynı olmadığı, farklılıklar arzettiği açık olup imara aykırılıkların neler olduğu ve buna paralel olarak fazladan yapılan inşaat alanının tereddüte yer bırakmayacak açıklık ve netlikte ortaya konulmadan para cezası verilmesi ve dayanak para cezasına istinaden düzenlenen dava konusu ödeme emri düzenlenmesi işleminde hukuka
 uyarlık bulunmadığı gerekçesiyle dava konusu ödeme emrinin iptaline karar verilmiştir.
 
@@ -97,6 +103,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize 
 
 ## Danıştay 6. D. 2019/17963 E., 2021/7534 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/682454000)
+
 Dava konusu işlemlerin iptali yolundaki İdare Mahkemesi kararının Danıştay Ondördüncü Dairesinin 07/06/2018 tarih ve E:2015/449, K:2018/4518 sayılı kararıyla bozulması üzerine, bozma kararına uyularak Gemerek Belediye Başkanlığının hasım mevkiine ve ayrıca, davacı …'ın vefatı nedeniyle kanuni varisleri davacı konumuna alındıktan sonra; 02.07.2013 tarihli tutanakta davacının yapısının yola tecavüzlü olduğu tespitine yer verildiği de görülmekle birlikte, bu taşınmazın tapuya davacı adına tescil edildiği, adli yargıda açılan tapu iptali ve tescil davasında … Asliye Hukuk Mahkemesi'nin E:…
 K:… sayılı kararında 408,34 m²'lik alanın tapusunun iptali ile yol vasfı ile tapudan terkinine karar verildiğinin anlaşıldığı; işleme konu ruhsatsız yapıyla ilgili olarak İmar Kanunu'nun 32. maddesine uygun şekilde idarece ruhsatsız yapıyı tanımlayacak veya ruhsatlı yapıda mevcut bulunan ruhsata aykırılıkları somut ve ayrıntılı olarak belirtecek şekilde bir yapı tatil tutanağı düzenlenmeden ve kanunda tanınan 30 günlük süre tanınmadan alınan yıkım kararı ve idari para cezasına ilişkin … tarih ve … sayılı Belediye Encümeni kararı ile buna dayalı olarak tesis edilen … tarih ve … sayılı işlemde hukuka uyarlık bulunmadığı gerekçesiyle dava konusu işlemlerin iptaline karar verilmiştir.
 
@@ -114,6 +122,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize 
 
 ## Danıştay 6. D. 2021/1870 E., 2021/6707 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686927500)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E: ..., K: ... sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
@@ -127,6 +137,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize 
 ... İdare Mahkemesince verilen ... tarih ve E: ..., K: ... sayılı karar ve dayandığı gerekçe hukuk ve usule uygun olup, bozulmasını gerektirecek bir sebep bulunmadığından, temyiz isteminin reddi ile anılan kararın ONANMASINA …
 
 ## Danıştay 6. D. 2019/14571 E., 2021/5245 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/679696800)
 
 İstanbul İli, Pendik İlçesi, … Köyü, … Mevkii, … pafta, … parsel sayılı taşınmazda bulunan ruhsatsız yapıların davalı idare tarafından yıkımı sebebiyle taşınmaz üzerinde bulunan bina ve muhdesat, ağaçlar ve ilgili donanım sebebiyle uğranıldığı ileri sürülen toplam 1.630.391,00-TL maddi zararın 25/04/2007 tarihinden itibaren işleyecek yasal faiziyle birlikte tazmini istenilmiştir.
 
@@ -149,6 +161,8 @@ Davanın reddi yolundaki … İdare Mahkemesinin … tarih ve E:…, K:… sayı
 
 ## Danıştay 6. D. 2019/19299 E., 2021/4641 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/672939700)
+
 İzmir İli, Bayraklı İlçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmazda bulunan mevcut imar aflı yapı yıkılarak yerine ruhsatsız inşaat yapıldığından bahisle, 3194 sayılı İmar Kanununun 32. maddesi uyarınca söz konusu yapının yıkımına ilişkin ... günlü, ... sayılı ve aynı Kanunun 42. maddesi uyarınca 68.095,12 TL para cezası verilmesine ilişkin Bayraklı Belediye Encümeninin ... günlü, ... sayılı kararlarının iptali istenilmiştir.
 
 …
@@ -164,6 +178,8 @@ Davanın reddi yolundaki İdare Mahkemesi kararının, Danıştay Ondördüncü 
 Davalı idarenin temyiz isteminin reddi ile .... İdare Mahkemesinin ... tarih ve E:... K:... sayılı temyize konu kararının yukarıda belirtilen şekilde DÜZELTİLEREK ONANMASINA …
 
 ## Danıştay 6. D. 2020/7060 E., 2021/674 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/660474900)
 
 …
 
@@ -184,6 +200,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin ... İda
 
 ## Danıştay 6. D. 2019/9151 E., 2020/13015 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/642020300)
+
 Temyize konu kararda; dava konusu işlemin iptali yolundaki İdare Mahkemesi kararının Danıştay Ondördüncü Dairesinin 28/05/2015 tarih ve E:2012/8624, K:2015/4554 sayılı kararıyla bozulması üzerine, bozma kararına uyularak 3194 sayılı İmar Kanunun 32. maddesi uyarınca düzenlenen yapı tatil zaptında hukuka ve mevzuata aykırılık bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
 …
@@ -199,6 +217,8 @@ Ancak temyize konu Mahkeme kararının "Bununla birlikte; yapı tatil tutanağı
 Davanın reddine ilişkin temyize konu … İdare Mahkemesinin … tarih ve E: …, K: … sayılı kararının DÜZELTİLEREK ONANMASINA …
 
 ## Danıştay 6. D. 2019/8990 E., 2020/11397 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/637412800)
 
 Küçükçekmece Belediye Encümeninin … tarih ve … sayılı kararına dayanak alınan 04/08/1997 tarihli yapı tatil tutanağında, uyuşmazlık konusu taşınmazın parsel numarasının "…" olarak tespit edilerek anılan parselde yer alan taşınmaz hakkında 3194 sayılı Kanun'un 32. maddesi uyarınca yıkım kararı tesis edildiği, parsel sayısındaki hatanın düzeltilmesine ilişkin tesis edilen Küçükçekmece Belediye Encümeninin … tarih ve … sayılı kararının dava konusu işlem ile davacıya bildirildiği, parsel numarasında yapılan hatanın 3194 sayılı Kanun'un 32. maddesi uyarınca yeni bir yapı tatil tutanağı düzenlenerek giderilmesi ve bunun sonrasında yıkım kararı alınması gerekirken, söz konusu usule uyulmaksızın tesis edilen encümen kararının uygulanmasına yönelik tesis edilen Küçükçekmece Belediye Başkanlığı İmar ve Şehircilik Müdürlüğünün … tarih ve … sayılı işleminde hukuka uyarlık bulunmadığı gerekçesiyle, dava konusu işlemin iptali yolunda verilen İdare Mahkemesi kararının, Danıştay Ondördüncü Dairesinin 16/09/2015 tarih ve E:2015/3184, K:2015/6637 sayılı kararıyla sehven yapılan hatanın düzeltilmesine ilişkin işlemin maddi hatanın düzeltilmesi olarak değerlendirilmesi gerektiği, dava konusu işlemde
 bu yönüyle bir hukuka aykırılık bulunmadığı gerekçesiyle bozulması üzerine, bozma kararına uyularak, uyuşmazlık konusu taşınmaz hakkında 3194 sayılı Kanun'un 32. maddesi uyarınca … tarih ve … sayılı Küçükçekmece Belediye Encümeni kararı uyarınca yıkım kararı alındığı, söz konusu kararda yer alan parsel numarasındaki maddi hatanın düzeltilmesine yönelik tesis edilen Küçükçekmece Belediye Encümeninin … tarih ve … (İdare Mahkemesince sehven "…" olarak yazılmıştır.) sayılı kararda ve bu kararın uygulanacağının bildirilmesine yönelik tesis edilen Küçükçekmece Belediye Başkanlığı İmar ve Şehircilik Müdürlüğünün … tarih ve … sayılı işleminde hukuka aykırılık bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
@@ -216,6 +236,8 @@ Küçükçekmece Belediye Encümeninin … tarih ve … sayılı kararının dav
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin temyize konu ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2019/10383 E., 2020/11170 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/633698400)
 
 Dava konusu işlemlerin iptali yolundaki İdare Mahkemesi kararının Danıştay Ondördüncü Dairesinin 04/05/2017 tarih ve E:2014/2587, K:2017/3036 sayılı kararıyla bozulması üzerine, bozma kararına uyularak, Çankaya Belediye Encümeninin dava konusu … tarih ve … sayılı kararının …'na ilişkin kısmı yönünden davanın süre aşımı yönünden reddine, anılan encümen kararı ile … tarihli, … sayılı Çankaya Belediye Başkanlığı Yapı Kontrol Müdürlüğü işleminin diğer davacılar … ve …'a ilişkin kısmının ise iptaline karar verilmiştir.
 

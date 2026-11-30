@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay İDDK 2014/3935 E., 2016/1473 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/247277500)
+
 …
 
 ... İdare Mahkemesi'nin ... günlü, E:..., K:...sayılı ısrar kararının tarafından temyizen incelenerek bozulması, davacılar tarafından istenilmektedir.
@@ -86,6 +88,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize 
 
 ## Danıştay 6. D. 2023/5789 E., 2025/5785 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189941900)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; dosyadaki bilgi ve belgeler ile bilirkişi raporundaki tespitlerin birlikte değerlendirilmesinden; davaya konu alandaki ilkokulun çevresinde 500 metrelik yürüme mesafesi içerisinde planlı ya da mevcut başka ilkokul alanının bulunmaması nedeniyle söz konusu ilkokul alanının yürüme mesafeleri ve hizmet etki alanı açısından uygun konumlandırıldığı, halihazırdaki durumda dahi kişi başına düşmesi gereken ilkokul alanı miktarı sağlanamamışken davaya konu parselin başka kullanımlara dönüştürülmesinin ilkokul alanı standartlarını daha fazla düşüreceği, Zile İlçesi meri imar planlarında davaya konu edilen ... ada ... parselin eğitim tesisleri alanı (ilkokul alanı) ve yol olarak planlanmış olmasının üst ölçekli plan kararlarıyla çelişmediği, planların kademeli birlikteliği …
@@ -143,6 +147,8 @@ Yukarıda yer verilen açıklama ve değerlendirmeler çerçevesinde; dava konus
 
 ## Danıştay 6. D. 2022/8585 E., 2025/5375 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202388700)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; mahallinde yaptırılan keşif ve bilirkişi incelemesi sonucunda hazırlanan bilirkişi raporundaki tespitler ile dava dosyasında yer alan diğer tüm bilgi ve belgelerin birlikte değerlendirilmesinden, dava konusu 1/1000 ölçekli uygulama imar planı değişikliği ile plan sınırları içerisinde kalan ve parsel boyunca devam eden 3 metre genişliğindeki ASKİ yağmursuyu deşarj hattının geçtiği alana ilişkin herhangi bir kullanım kararı getirilmediği, ticaret alanı kullanımına ayrılan yerler için sehven de olsa lejantta ''ticaret+konut alanı'' yazılmasının ve plan notlarının 2 sayılı maddesinde planlara atıf yapılmasının parselde konut alanı da öngörüldüğünü gösterdiği, gerekçesiz imar hakkı artışı getiren dava konusu 1/1000 ölçekli uygulama imar planının; 3194 sayılı İmar Kanunu'na, Mekansal Planlar Yapım Yönetmeliği'ne, şehircilik ilkelerine, planlama esaslarına aykırı olduğu sonucuna ulaşıldığı gerekçesiyle iptaline karar verilmiştir.
@@ -176,6 +182,8 @@ Dava konusu plan kararlarından Seferihisar İlçesi, Doğanbey Termal Turizm Me
 
 ## Danıştay 6. D. 2024/3047 E., 2025/5236 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202403300)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; dava dosyasında bilgi ve belgeler ile yerinde yaptırılan keşif ve bilirkişi incelemesi sonucunda düzenlenen bilirkişi raporunun birlikte değerlendirilmesinden, konut kullanım oranı kararlarına yönelik olarak nazım imar planı hükümlerinin dava konusu uygulama imar planına arttırılarak yansıtıldığı, bu durumun kalıcı nüfusu arttırıcı özellik taşıdığı, nüfus kararları bakımından uygulama imar planı konut nüfusunun nazım imar planı nüfusunun üzerinde olduğu, rapor içerisinde S-2 bölgesi için yer verilen nüfus değerinin, nazım imar planında tanımlanan yoğunluk değeriyle tutarlılık taşımadığı, emsal değerlerinin nazım imar planında tanımlanan yoğunluk değerleriyle tutarlılık göstermediği, son olarak ... İdare Mahkemesinin ... tarihli ve E:..., K:... sayılı kararıyla (her ne kadar bilirkişi raporunda ...
@@ -199,6 +207,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2024/2998 E., 2025/5157 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194831600)
+
 Danıştay Altıncı Dairesinin 14/07/2020 tarihli, E:2015/6957, K:2020/7149 sayılı, Mahkeme kararının dava konusu işlemin iptaline ilişkin kısmının onanması, Tuzla Belediye Başkanlığı'nın hasım olarak gösterilmesine ilişkin kısmının ise bozulması yolundaki Danıştay kararına uyularak verilen temyize konu kararda, dosyada yer alan bilgi ve belgeler ile bozma kararından önce mahallinde yaptırılan keşif ve bilirkişi incelemesi sonucunda düzenlenen bilirkişi raporunun birlikte değerlendirilmesinden, davacının mevcut iskanlı binasının bulunduğu taşınmaz üzerinden yol geçirilmesine ilişkin dava konusu 1/100 ölçekli uygulama imar planına yapılan itirazın ilçe belediyesince kabul edilmesine rağmen büyükşehir belediyesi tarafından reddedildiği, ilçe belediyesince yapılan söz konusu plan tadilatının uygulanabilir olduğu, ulaşım sistemi ve kademelenmesinde herhangi bir değişikliğe yol açmayacak önerinin şehircilik ilke ve esaslarına uygun olduğu, plan tadilatının büyükşehir belediyesince reddedilmesinde teknik bir zorunluluk bulunmadığı sonucuna varılmıştır.
 
 …
@@ -214,6 +224,8 @@ Bu itibarla, dayandığı gerekçe hukuk ve usule uygun olup bozulmasını gerek
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptali yolundaki ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı temyize konu kararının esasa ilişkin kısmı yönünden temyiz isteminin incelenmeksizin reddine; kararın "Bu durumda... ... Mahallesi 2.Revizyon Uygulama İmar Planı'nın anılan taşınmaza yönelik kısmında şehircilik ilkelerine, planlama esaslarına ve hukuka aykırılık bulunmadığı sonucuna varılmaktadır." ve "aşağıda ayrıntısı gösterilen...-TL yargılama giderinin ve Avukatlık Asgari Ücret Tarifesi uyarınca belirlenen ...-TL vekalet ücretinin davalı İdareden alınarak davacıya verilmesine..." şeklindeki kısımlarının ise "Bu durumda... ... Mahallesi 2.Revizyon Uygulama İmar Planı'nın anılan taşınmaza yönelik kısmında şehircilik ilkelerine, planlama esaslarına ve hukuka uygunluk bulunmadığı sonucuna varılmaktadır." ve "aşağıda ayrıntısı gösterilen ...- TL yargılama giderinin davalı İdareden alınarak davacıya verilmesine; davacı lehine daha önce vekalet ücretine hükmedildiğinden yeniden hükmedilmesine gerek olmadığına..." şeklinde düzeltilerek ONANMASINA …
 
 ## Danıştay 6. D. 2023/6270 E., 2025/4984 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202577600)
 
 Temyize konu kararda;
 Danıştay Altıncı Dairesince verilen bozma kararına uyularak, mahallinde yaptırılan keşif ve bilirkişi incelemesi sonucunda hazırlanan bilirkişi raporu ile dava dosyasındaki bilgi ve belgelerin birlikte değerlendirilmesinden, dava konusu 1/1000 ölçekli uygulama imar planında taşınmazın kanal olarak planlanan kısmının ilgili kurum görüşü doğrultusunda, mevcut dere yatağının fiili durumu dikkate alınarak planlandığı, şehircilik ilkeleri ve planlama esaslarına uygun olduğu, fakat taşınmazın konut alanı olarak planlanan kısmında uygulama imar planının yoğunluk değerleri bakımından nazım imar planına uygun olmadığı gerekçesiyle dava konusu Kahramanmaraş Belediye Meclisinin... tarih ve ...sayılı kararıyla onaylanan 1/1000 ölçekli revizyon uygulama imar planı ile bu plana yapılan itirazın reddine ilişkin 24/01/2014 tarihli belediye meclis kararının ve bu kararın bildirimine ilişkin ... tarih ve ... - ... sayılı işlemin iptaline, dava konusu 1/5000 ölçekli nazım imar planına ilişkin olarak, dava konusu taşınmazın bulunduğu alanda... tarih ve ... sayılı Kahramanmaraş Büyükşehir Belediye Meclisi kararı ile onaylanan nazım imar planı değişikliği yapıldığı, taşınmazın bu imar planı

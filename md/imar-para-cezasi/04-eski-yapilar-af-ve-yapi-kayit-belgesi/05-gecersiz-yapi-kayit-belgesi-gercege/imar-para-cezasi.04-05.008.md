@@ -22,9 +22,13 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2021/9374 E., 2023/3023 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/935202200)
+
 Bu durumda; uyuşmazlığın, 3194 sayılı İmar Kanunu'nun geçici 16. maddesinden kaynaklandığı, anılan Kanun hükmü uyarınca, hakkında yapı kayıt belgesi düzenlenen ve yapı kayıt belgesi davalı idare tarafından iptal edilen taşınmazın, 2960 sayılı Boğaziçi Kanunu uyarınca "boğaziçi alanı"nda kalmasının, bakılan davayı, 2577 sayılı Kanun'un 46. maddesinin birinci fıkrasının (g) bendinde kapsamında "2960 sayılı Boğaziçi Kanunu'nun uygulanmasından doğan dava" olarak değerlendirilmesi sonucuna yol açmayacağı; bu nedenle, işbu uyuşmazlıkla ilgili bölge idare mahkemesi idari dava dairesince yapılan istinaf incelemesi neticesinde verilen kararın temyiz edilmesinin, yukarıda anılan Kanun kapsamında mümkün olmadığı değerlendirilmektedir.
 
 ## Danıştay 13. D. 2021/3179 E., 2023/2947 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1031120700)
 
 Turizm sektöründe faaliyette bulunan bir şirket olarak Türkiye'nin en büyük apart tesislerine sahip oldukları, ihaleye konu taşınmazın komşu parsellerinin maliki oldukları, söz konusu taşınmazın üzerinde bulunan plaj tesisi, restaurant, mutfak ve wc olarak kullanılan halka açık tesislerin kendileri tarafından yapıldığı, bu kullanımlarına istinaden ecrimisil tahakkuk ettirildiği, taşınmazda malik sıfatıyla zilyet olarak tasarrufta bulunulduğu, taşınmaz üzerinde bulunan tesislere ilişkin olarak adlarına yapı kayıt belgesi düzenlendiği ve devamında belgenin iptal edilmesi üzerine ...
 İdare Mahkemesi'nin ... esasına kayden dava açıldığı, yapı kayıt belgesinin düzenlendiği ve yapıların inşa tarihinde söz konusu taşınmazın Hazine adına kayıtlı olduğu, Hazine tarafından 10/08/2020 tarihinde taşınmaz üzerindeki yapılar için kiracısından ecrimisil talebinde bulunulduğu, taşınmazın yapı kayıt belgesi düzenlendikten (kazanılmış hakkı doğduktan) çok sonra 05/04/2021 tarihinde Çevre, Şehircilik ve İklim Değişikliği Müdürlüğü'ne devredildiği, 3194 sayılı İmar Kanunu'nun Geçici 16. maddesinin yapı kayıt belgesi alınan yapının inşa tarihinde Hazineye ait olmasını yeterli saydığı, ihale kararı alınırken malik olduğu yapılar ile bu yapılar için alınan yapı kayıt belgelerinin dikkate alınmadığı, yapı kayıt belgesinin iptali kararının iptali hâlinde belgenin geçmişe etkili olarak geçerli hâle geleceği, bunun da taşınmazın satış kararını, satış bedelini ve şartlarını değiştireceği, davanın sonucu beklenmeksizin alınan ihale kararının hukuka ve mülkiyet hakkına aykırı olduğu, 31 yıldır malik olduğu yapıların ve yapıların üzerinde bulunduğu taşınmazın kendisine satışı konusunda meşru beklenti içine girdiği ileri sürülmektedir.
@@ -42,6 +46,8 @@ Başvuruya konu yapının ve arsasının mülkiyet durumu, yapı sınıf ve grub
 
 ## Danıştay 6. D. 2023/663 E., 2023/2150 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/986950400)
+
 Uyuşmazlığa konu Tebliğ'in 5. maddesinin ikinci fıkrasının (a) bendinde, yapı ruhsatı veya yapı kullanma izni bulunmayan yapılardaki aykırılıklarda, yapının tamamı için hesaplanan yapı kayıt belgesi bedeline, maliklerin eşit olarak katılmak zorunda olduğu, yapı kayıt belgesi bedelinin tamamı ödenmeden yapı kayıt belgesi düzenlenemeyeceği, paylı mülkiyetin bulunduğu taşınmazlarda, yapı kayıt belgesi bedelinin tamamını ödeyen yapı maliklerinden birinin genel hükümler çerçevesinde diğer yapı maliklerinden kendi paylarına düşen miktarı talep etme hakkına sahip olduğunun hüküm altına alındığı; paylı maliki olduğu yapı hakkında başka bir paylı malik tarafından yapı kayıt belgesi düzenlenmesi amacı ile başvuru yapılmasında ve bu kapsamda yapı kayıt belgesi bedeli ödenmesinde tarafının rızasının bulunmadığı, bu bağlamda paylı mülkiyete konu taşınmazlar hakkında ödenen yapı kayıt belgesi bedelinin, paylı maliklere payları oranında rücu edilmesine dayanak oluşturan dava konusu Tebliğ hükmünün, Anayasa'ya, 4721 sayılı Türk Medeni Kanunu'na ve dava konusu Tebliğ'in dayanağı 3194 sayılı İmar Kanunu'nun geçici 16. maddesine aykırı olduğu ileri sürülmektedir.
 
 …
@@ -55,12 +61,16 @@ Dava konusu "Yapı Kayıt Belgesi Verilmesine İlişkin Usul ve Esaslar" başlı
 
 ## Danıştay 6. D. 2022/9356 E., 2023/1226 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/937612700)
+
 Bakılan davanın, İstanbul İli, Beykoz İlçesi, … Mahallesi, … parsel sayılı taşınmaz üzerinde bulunan konut amaçlı yapı için 3194 sayılı İmar Kanununun 7143 sayılı Kanunla eklenen geçici 16’ncı maddesi uyarınca düzenlenen … tarihli, … başvuru numaralı ve … belge nolu yapı kayıt belgesinin, söz konusu yapının 2960 sayılı Boğaziçi Kanununda tanımlanan Boğaziçi sahil şeridi ve öngörünüm bölgesi içinde, 3194 sayılı Kanunun Geçici 16 ncı maddesi uyarınca adı geçen Kanuna eklenmiş olan kroki ile listede sınır ve koordinatları gösterilen alanda bulunduğundan bahisle Yapı Kayıt Belgesi Verilmesine İlişkin Usul ve Esasların 8. maddesinin 2. fıkrası uyarınca iptaline ilişkin … tarih ve E. … sayılı İstanbul Valiliği Çevre ve Şehircilik İl Müdürlüğü işleminin iptali istemiyle açıldığı; ...
 İdare Mahkemesince davanın reddi yolunda verilen … tarih ve E:…, K:… sayılı kararda, dava dosyasına sunulan tüm bilgi ve belgeler birlikte değerlendirildiğinde; dava konusu yapıya ait koordinatlar ile 3194 sayılı İmar Kanunu'nun ekinde bulunan krokide yer alan sınır ve koordinatlar karşılaştırıldığında dava konusu yapının, yapı kayıt belgesi düzenlenemeyecek yapılar kapsamında kaldığı anlaşıldığından, bu durumda, kararda anılan mevzuat hükümleri uyarınca Boğaziçi sahil şeridi ve öngörünüm bölgesi içinde, 3194 sayılı Kanunun Geçici 16'ncı maddesi uyarınca adı geçen Kanuna eklenmiş olan kroki ile listede sınır ve koordinatları gösterilen alanda bulunan yapılar hakkında Yapı Kayıt Belgesi düzenlemeyeceğinden, davacıya ait yapı kayıt belgesinin iptaline ilişkin dava konusu işlemde hukuka aykırılık bulunmadığı sonucuna varılarak davanın reddine karar verildiği; anılan karara karşı davacı tarafından esas, davalı tarafından ise vekalet ücreti yönünden yapılan istinaf başvurularının ise, … Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen … tarih ve E:…, K:… sayılı kararı ile reddedildiği görülmektedir.
 
 Bu itibarla; uyuşmazlığın, 3194 sayılı İmar Kanunu'nun Geçici 16. maddesinden kaynaklandığı, anılan Kanun hükmü uyarınca, hakkında yapı kayıt belgesi düzenlenen ve yapı kayıt belgesi davalı idare tarafından iptal edilen taşınmazın, 2960 sayılı Boğaziçi Kanunu uyarınca "boğaziçi alanı"nda kalmasının, bakılan davayı, 2577 sayılı Kanun'un 46. maddesinin birinci fıkrasının (g) bendinde kapsamında "2960 sayılı Boğaziçi Kanunu'nun uygulanmasından doğan dava" olarak değerlendirilmesi sonucunu doğurmayacağı; bu nedenle, işbu uyuşmazlıkla ilgili bölge idare mahkemesi idari dava dairesince yapılan istinaf incelemesi neticesinde verilen kararın temyiz edilmesinin, yukarıda anılan Kanun kapsamında mümkün olmadığı değerlendirilmektedir.
 
 ## Danıştay 13. D. 2022/540 E., 2023/1133 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/971660900)
 
 …
 
@@ -74,6 +84,8 @@ Davanın yukarıda özetlenen gerekçeyle reddi yolundaki ... İdare Mahkemesi'n
 
 ## Danıştay İdare Dava Daireleri Kurulu 2023/7 E., 2023/8 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/999224100)
+
 Her ne kadar, 3194 sayılı Kanun'a eklenen geçici 16. maddede ruhsatsız ya da ruhsata aykırı yapılan yapılara yapı kayıt belgesi verileceği belirtilmekte ve arkeolojik sit alanlarında bulunan yapılar için ayrık bir düzenlemeye yer verilmemiş ise de; 3194 sayılı İmar Kanunu'nun 4. maddesinde "Bu Kanunun özel kanunlara aykırı olmayan hükümleri uygulanır." hükmünün bulunduğu, gerek Anayasa gerek özel kanun olan 2863 sayılı Kanun'un verdiği yetkiye dayanılarak alınmış olan KVTVK Yüksek Kurulu'nun aldığı ilke kararları ile arkeolojik sit alanlarında özel düzenlemeler getirildiği dikkate alındığında, III. derece arkeolojik sit alanında bulunan taşınmaza, 2863 sayılı Kanun hükümleri uyarınca alınmış olan ilke kararlarına uygun olmadan yapılmış yapıların, geçici 16. madde kapsamındaki haklardan yararlanamayacağı ve yapı kayıt belgelerinin sonuç doğurmasının kabul edilemeyeceği, …
 
 …
@@ -81,6 +93,8 @@ Her ne kadar, 3194 sayılı Kanun'a eklenen geçici 16. maddede ruhsatsız ya da
 Açıklanan nedenlerle kurallar Anayasa’nın 56. ve 63. maddelerine aykırıdır. İptalleri gerekir." gerekçesiyle, 3194 sayılı İmar Kanunu’nun geçici 16. maddesinin dördüncü fıkrasına eklenen “…ve 2960 sayılı Kanun…” ibaresinin iptaline karar verilmiştir.
 
 ## Danıştay 6. D. 2020/8247 E., 2022/11739 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/880837200)
 
 …
 
@@ -100,6 +114,8 @@ Yukarıda özetlenen gerekçeyle yapı tatil tutanağı yönünden davanın redd
 
 ## Danıştay 6. D. 2022/6819 E., 2022/11696 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/922471000)
+
 Bakılan davanın, İstanbul ili, Beykoz ilçesi, … Mahallesi, … ada, … parsel sayılı tescilli taşınmaz üzerinde … başvuru numarası ile alınan … başvuru tarihli ve … belge numaralı yapı kayıt belgesinin, uyuşmazlık konusu yapının 31/12/2017 tarihinden sonra yapılmış olduğundan bahisle iptal edilmesine ilişkin … tarih ve E. … sayılı İstanbul Valiliği Çevre ve Şehircilik İl Müdürlüğü işleminin (… tarih ve E. … sayılı işlemle bildirilmiştir) iptali istemiyle açıldığı; ...
 İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararında, uyuşmazlık konusu taşınmazın Gayrimenkul Eski Eserler ve Anıtlar Yüksek Kurulunun 1974 tarihli kararıyla sit alanı olarak ilan edildiği ve İstanbul 3 Numaralı Kültür Varlıkları Koruma Bölge Kurulunun 2005 tarihli kararıyla "korunması gerekli kültür varlığı" olarak tescil edildiği ve koruma grubunun "1. grup" olarak belirlendiği, uygulama imar planında "Göksü Kasrı Koruma ve Kültür Alanı" olarak belirlenen alanda kalması nedeniyle, sosyal donatı niteliği taşıdığı; öte yandan, 2960 sayılı Boğaziçi Kanunu uyarınca "boğaziçi etkilenme bölgesi"nde bulunduğu, buradaki yapılarla ilgili 2960 ve 2863 sayılı Kanun hükümlerinin uygulanacağı, her iki Kanun'un da "özel kanun niteliği"nde bulunması ve anılan Kanun hükümlerine tabi taşınmazlar üzerinde yapılaşmalar açısından 3194 sayılı Kanun'un Geçici 16. maddesinin uygulanma imkanının bulunmaması ve sosyal donatı alanlarındaki yapıların yapı kayıt belgesinin korunmasından yararlanamaması hususları birlikte dikkate alındığında; uyuşmazlık konusu yapı hakkında düzenlenen yapı kayıt belgesinin iptal edilmesine ilişkin hukuka aykırılık bulunmadığı sonucuna varılarak davanın reddine karar
 verildiği; anılan karara karşı davacı tarafından yapılan istinaf başvurusunun ise, … Bölge İdare Mahkemesi ... İdare Dava Dairesi … tarihli, E:…, K:… sayılı kararı ile reddedildiği görülmektedir.
@@ -112,6 +128,8 @@ Uyuşmazlıkta; İstanbul ili, Beykoz ilçesi, … Mahallesi, … ada, … parse
 Bu itibarla; uyuşmazlığın, 3194 sayılı İmar Kanunu'nun Geçici 16. maddesinden kaynaklandığı, anılan Kanun hükmü uyarınca, hakkında yapı kayıt belgesi düzenlenen ve yapı kayıt belgesi davalı idare tarafından iptal edilen taşınmazın, 2960 sayılı Boğaziçi Kanunu uyarınca "boğaziçi alanı"nda kalmasının, bakılan davayı, 2577 sayılı Kanun'un 46. maddesinin birinci fıkrasının (g) bendinde kapsamında "2960 sayılı Boğaziçi Kanunu'nun uygulanmasından doğan dava" olarak değerlendirilmesi sonucuna yol açmayacağı; bu nedenle, işbu uyuşmazlıkla ilgili bölge idare mahkemesi idari dava dairesince yapılan istinaf incelemesi neticesinde verilen kararın temyiz edilmesinin, yukarıda anılan Kanun kapsamında mümkün olmadığı değerlendirilmektedir.
 
 ## Danıştay 6. D. 2020/9552 E., 2022/9367 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/860611900)
 
 …
 
@@ -134,6 +152,8 @@ Uyuşmazlıkta, Boğaziçi "gerigörünüm" ve "etkilenme" bölgesinde, İstanbu
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kısmen reddi …
 
 ## Danıştay 6. D. 2020/10545 E., 2022/9272 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859087600)
 
 …
 
@@ -159,6 +179,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2020/473 E., 2022/9082 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/860641800)
+
 …
 
 … İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararda; bakılan uyuşmazlıkta, … tarih ve … sayılı encümen kararıyla verildiği anlaşılan idari para cezasına karşı itiraz hakkının ve cezanın erken ödenmesi halinde yararlanılacak indirim oranının hatırlatılmasına yönelik bilgi verici nitelikte tesis olunduğu görülen dava konusu edilen işlemin, idari davaya konu edilebilecek kesin ve yürütülmesi zorunlu bir idari işlem niteliğinde olmadığı sonucuna varıldığından, bakılan davanın esasının incelenme olanağı bulunmadığı sonucuna varılmıştır.
@@ -177,6 +199,8 @@ Davanın yukarıda özetlenen gerekçeyle incelenmeksizin reddine ilişkin Mahke
 
 ## Danıştay 10. D. 2022/4008 E., 2022/4992 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887212300)
+
 Hazine adına kayıtlı, Adana ili, Yumurtalık ilçesi, … Mahallesinde bulunan (toplulaştırma öncesi) … parsel sayılı taşınmazı da kapsayan alanda yapılan arazi toplulaştırması işleminin anılan taşınmaz yönünden iptali istenilmiştir.
 
 …
@@ -192,6 +216,8 @@ Bu durumda anılan Kanun hükümleri uyarınca, ilgili şartların sağlanması 
 Davanın ehliyet yönünden reddine ilişkin … İdare Mahkemesi kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi … İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2020/1632 E., 2022/4703 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/789511100)
 
 Dava konusu işlemin iptali yolundaki İdare Mahkemesi kararının Danıştay Altıncı Dairesinin 01/07/2019 tarih ve E:2019/11500, K:2019/6607 sayılı kararıyla bozulması üzerine, bozma kararına uyularak dava konusu … tarih ve … sayılı Enez Belediye Encümeni Kararının yıkıma ilişkin kısmı yönünden; davacıya ait taşınma üzerinde kaçak ve izinsiz olarak yapı inşa edildiğinin 01.07.2014 tarihli Yapı Tatil Tutanağı ile tespit edilmesi üzerine, söz konusu yapının yıkımına yönelik … tarih ve … sayılı Encümen Kararı alınmış ise de, işlemlere konu yapı için 08.05.2019 düzenleme tarihli, … belge no'lu ve … başvuru numaralı 'Yapı Kayıt Belgesi'nin düzenlendiği, Mahkemenin 26.09.2019 tarihli ara kararı ile söz konusu yapı kayıt belgesine istinaden dava konusu işlemlerin iptal edilip edilmediğinin davalı idareden sorulduğu, davalı idarece ara kararına verilen cevapta, dava konusu taşınmaz için alınan Yapı Kayıt Belgesinin idarelerine sunulmadığı için belgenin iptal edilmediğinin belirtildiği, uyuşmazlık konusu taşınmazın "yapı kayıt belgesi"nin düzenlendiği tarih olan 15.08.2018 tarihinden itibaren imar hukuku açısından izinli yapı statüsünde olduğunun kabulünün zorunlu olduğu, anılan "yapı kayıt
 belgesi"nin idari veya kazâi bir kararla iptali söz konusu olmadığı sürece izin verilen kısımlara yönelik olarak 3194 sayılı İmar Kanunu uyarınca "yıkım" ya da "idari para cezası" müeyyidelerinin uygulanmasının hukuken mümkün olmadığı gerekçesi ile; yıkım masraflarının %20 fazlasıyla tahsil edileceğine ilişkin … tarih ve … sayılı Enez Belediyesi Fen İşleri Müdürlüğü işlemi yönünden ise; 3194 sayılı İmar Kanununun 32. maddesinde yıkım masrafının %20 fazlası ile tahsil edileceğine ilişkin bir hükmün bulunmadığı, 3194 sayılı Yasanın 32.maddesi uyarınca tesis edilen yıkım işleminin belediye tarafından gerçekleştirilmesi halinde sadece yapılan masrafın yapı sahibinden istenebileceği, yıkım masraflarının % 20 fazlası ile yapı sahibinden tahsil edilmesine ilişkin işlemde hukuka uyarlık bulunmadığı gerekçesiyle, dava konusu işlemlerin iptaline karar verilmiştir …

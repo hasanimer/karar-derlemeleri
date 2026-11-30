@@ -36,6 +36,8 @@ Borcunu kendi isteğiyle yerine getirmeyen borçluya karşı bir takip talebi il
 
 ## Yargıtay HGK 2022/1773 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/863646200)
+
 Davacı vekili dava dilekçesinde; davalı ... Tur.
 
 …
@@ -52,6 +54,8 @@ Mahkemece davacının ticarî ilişkisi bulunan ... şirketine karşı ileri sü
 
 ## Yargıtay HGK 2022/1545 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/862418200)
+
 Davalı ...; davacı ile arasında dostluk nedeniyle bir kısım para alışverişi olduğunu, davacının içinde bulunduğu dar boğazı gerekçe göstererek kendisinden borç para istediğini, bunun üzerinde davacıya 460.000TL borç verdiğini, dava konusu senedin bu nedenle düzenlendiğini, davacının ödeme konusunda kendisini oyaladığını, söz konusu senedi borçlu olduğu firmaya ciro ettiğini belirterek davanın reddini savunmuştur.
 
 …
@@ -63,6 +67,8 @@ Davalı ...; davacı ile arasında dostluk nedeniyle bir kısım para alışveri
 Davalılar vekillerinin temyiz itirazlarının kabulü ile direnme kararının yukarıda açıklanan değişik gerekçe ve nedenlerden dolayı 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 371. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2019/690 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/520445500)
 
 Davalı vekili, takibe konu senet üzerindeki imzanın davacıların murisine ait olduğunu savunarak davanın reddini ve davacılar aleyhine %40 tazminata hükmedilmesini istemiştir.
 
@@ -80,6 +86,8 @@ Türk Medeni Kanunu’nun 702. maddesinin gerekçesinde ortaklardan her birinin,
 zorunlu olmadığına yönelik direnme kararı vermesi yerindedir.
 
 ## Yargıtay HGK 2019/459 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/520326500)
 
 Davalı vekili, kira sözleşmelerine ilişkin iddia ve taleplerin muhatabının otelin kiracısı Mathan Turizm Ltd. Şti. olduğunu, husumetin anılan şirkete yöneltilmesi gerektiğini davacının nakdi borcu nedeniyle toplam beş adet bono verdiğini bildirerek davanın reddini istemiştir.
 
@@ -102,6 +110,8 @@ S O N U Ç: Taraf vekillerinin temyiz itirazlarının kabulü ile Özel Daire bo
 
 ## Yargıtay HGK 2018/1187 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/421453100)
+
 Davalılar vekili asıl davada ve birleşen Bolu 2. Asliye Hukuk Mahkemesinin 2005/159 E. sy. dava dosyasında davacı tarafın bu iddiasını yazılı delille kanıtlaması gerektiğini belirterek davanın reddini istemiştir.
 
 …
@@ -121,6 +131,8 @@ Kural olarak borcun çekince (ihtirazi kayıt) ileri sürülmeksizin ödenmesi y
 SONUÇ: Yukarıda açıklanan nedenle davalı ... Malz. İnş. San. Tic. Ltd. Şti. vekilinin temyiz itirazlarının reddi ile hükmün ONANMASINA …
 
 ## Yargıtay HGK 2018/771 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/403431900)
 
 Davalı vekili cevabında, davanın reddi gerektiğini savunmuştur.
 
@@ -144,6 +156,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalı ... vekilinin temyiz itirazlar�
 
 ## Yargıtay HGK 2015/1542 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/115179600)
+
 Dava, kambiyo senetlerine özgü haciz yoluyla yapılan takipte imzaya ve borca itiraza ilişkindir.
 
 Davacılar vekili; müvekkilleri hakkında Batman İcra Müdürlüğünün 2011/9866 sayılı dosyasında yapılan icra takibinde, takibin konusu çekler karşılığında müvekkillerinin borcu olmadığını, müvekkillerinden M.. A..'ın söz konusu çekleri Ö.... şirketi sahibi olan F.. H..’na hatır çeki olarak verdiğini, çeklerin Ö...şirketi sahibi F..
@@ -157,6 +171,8 @@ Kambiyo senetlerine özgü haciz yolu ile takipte, menfi tespit davası açılab
 S O N U Ç: Davacılar/borçlular vekilinin temyiz itirazlarının kabulü ile, Özel Daire bozma ilamının (1) numaralı bendinde yer alan takibin muvakkaten durdurulmadığına ilişkin kısmın bozma ilamından çıkarılarak yukarıda I ve II.bentlerde belirtilen nedenlerle direnme kararının değişik gerekçe ile BOZULMASINA …
 
 ## Yargıtay HGK 2015/1086 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/113129100)
 
 Davalı vekili; davanın reddini istemiştir.
 
@@ -178,6 +194,8 @@ Yukarıda (II) nolu bentte yer alan nedenlerle davalının temyiz itirazlarını
 
 ## Yargıtay 11. HD 2025/3570 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160336100)
+
 Davacı vekili dava dilekçesinde; davacının ablasının oğlu olan ...‘un, okuma yazma bilmeyen ve 70 yaşında olan davacı hakkında Antalya 14 İcra Müdürlüğü'nün 2013/11986 E. sayılı dosyası üzerinden girişilen takip üzerine haczedilen bir kısım taşınmazı üzerindeki haczin iki yıllık satış isteme süresinin geçirilmesi sebebiyle düşmesi üzerine taşınmazları üzerine konulan hacizlerin kaldırılması bahanesi ile kendi düzenlediği evraklar için davacıdan parmak izi aldığını, ...’un davacının bu şekilde parmak izini aldığı 425.000,00 TL bedelli bonoya dayalı olarak da hakkında ...’un kayın biraderi davalı alacaklı tarafından Antalya 10.İcra Müdürlüğü'nün 2014/1195 E. sayılı dosyası üzerinden icra takibi başlatıldığını, aynı takip sebebiyle düzenlenen ödeme emrine ilişkin davetiyeye de parmak izini alarak hakkındaki takibi kesinleştirdiğini, taraflar arasında bu bononun düzenlenmesine gerekçe olacak bir ticari ilişki olmadığı gibi davacının işçi olması sebebiyle bu miktarda bir borcun borçlusu olmasının da mümükün olmadığını, davalı vekili olan Av. ...’i aynı zamanda davalının borçlusu olduğu İstanbul 23.
 
 …
@@ -194,6 +212,8 @@ Davacının, borcu kabule ilişkin ve diğer ileri sürdüğü menfi tespite ili
 VI. SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacının temyiz itirazlarının kabulü ile İlk Derece Mahkemesince verilen karara yönelik istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının BOZULARAK KALDIRILMASINA …
 
 ## Yargıtay 11. HD 2025/707 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131094100)
 
 Davacı vekili dava dilekçesinde; davalı tarafından müvekkil aleyhine 50.000,00 euro miktarlı bonoya dayalı olarak icra takibine girişildiğini, müvekkilin takip alacaklısına böyle bir borcu bulunmadığını, müvekkilinin davalı ve senedin lehtarı olan davalının babası müteveffa ... ile birlikte Hollanda ülkesinde bir takım gayri resmi işler yaptıklarını, müvekkilinin davalının babası ... ile birlikte bir bono arkasına akit yaptıklarını, bu akitten açıkça görüldüğü üzere icra takibine konu senedin şarta bağlı olarak tanzim edildiğini ve özellikle de bir zaman belirlendiğini, davalının babası ... tarafından söz konusu senedin uzun yıllar işleme alınmadığını ancak ... ’nin (24.11.2020) vefatından 3 ay sonra takibe konu senedin davalı tarafından babasının cirosunu taklit edilmek suretiyle ve senedin vade kısmı sonradan 30.10.2018 tarihi olarak doldurularak işleme konulduğunu, senedin zamanaşımına uğradığını, söz konusu para borcu bir an kabul edilse dahi, o dönemde müvekkilinin üzerinde yakalanan ve yargılaması yapılan suç niteliğinde devlet tarafından müsaderesi gereken paranın eksik borç niteliği taşıdığını ileri sürerek müvekkilinin davalıya borcu olmadığının tespitine, haksız ve
 kötüniyetli takibin iptaline, takip nedeniyle davalının kötüniyet tazminatına mahkum edilmesine karar verilmesini talep etmiştir.
@@ -217,6 +237,8 @@ Bono ve bonoya dayalı takipte menfi tespit istemli davada davacı keşideci, da
 VI. SONUÇ: Yukarda açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının kabulü ile İlk Derece Mahkemesince verilen karara yönelik istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının BOZULARAK KALDIRILMASINA …
 
 ## Yargıtay 11. HD 2024/7186 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1089212600)
 
 Davacı vekili dava dilekçesinde; davacı ile davalı arasında 01.01.2007 tarihli sözleşmeye dayalı ticari ilişki bulunduğunu, davalının davacıyı sebepsiz zarara uğratmaya başlamasının üzerine davacının ihtarname ile sözleşmeyi tek taraflı olarak feshettiğini, davalı firmada bulunan tüm teminat senetlerinin iadesini ve müvekkiline ait taşınmazlar üzerindeki ipoteklerin fekkinin talep edildiğini, ihtarnamenin tebliğinden sonra müvekkili aleyhine icra takipleri yapıldığını, icra takiplerinin müvekkili tarafından ödenen müşteri senetlerine dayanılarak yapıldığını, müvekkili firmaya zarar verme kastı taşıdıklarını, davalı firmanın haksız olarak ihtiyati haciz kararı aldığını, ihtiyati hacze konu olan senetlerin daha önce cari hesaba karşılık müvekkili tarafından davalıya verilen ve bedellerinin de ödenen senetler olduğunu, davalı firmanın sözleşmeye dayalı olarak müvekkiline ait bir kısmı sonradan satılmış olan taşınmazlara ipotekler koyduğunu, fesih ihtarı ile birlikte ipoteklerin kaldırılmasının istenmesine rağmen kaldırılmadığını, teminat senedinin iade edilmediğini ileri sürerek davacının davalı şirkete Antalya 7.
 

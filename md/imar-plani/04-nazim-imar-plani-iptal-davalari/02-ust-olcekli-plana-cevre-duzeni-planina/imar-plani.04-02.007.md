@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2020/9920 E., 2024/1503 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1055049100)
+
 İzmir ili, Urla ilçesi, … Mahallesi, … sayılı pafta, … parsel sayılı taşınmaz için düzenlenen … tarih ve … sayılı imar durum belgesi ile imar durum belgesinin dayanağı olarak gösterilen 1/5000 ölçekli revizyon nazım imar planının ve 1/25000 ölçekli İzmir Büyükşehir Bütünü Çevre Düzeni Planının davacıların parseline ilişkin kısmı ile davacıların parselinin uygulama imar planı onama sınırları dışında tutulmasına ilişkin … tarih ve … sayılı belediye meclisi kararının iptali istenilmiştir.
 
 …
@@ -43,6 +45,8 @@ belgesinde belirtilen koşulların planda öngörülen arazi kullanım kararı v
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin, ... İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararının 1/25.000 ölçekli çevre düzeni planı ve 1/5000 ölçekli nazım imar planına ilişkin kısmının ONANMASINA …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2024/703 E., 2024/1461 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1122360100)
 
 …
 
@@ -73,6 +77,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin ... İda
 
 ## Danıştay 6. D. 2022/2485 E., 2024/1061 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1051612100)
+
 Van ili, İpekyolu ilçesi, … Mahallesi, … ada, … parsel sayılı taşınmazın 1/5000 ölçekli nazım imar planında 6.231,259 m2'lik kısmının akaryakıt ve servis istasyon alanı olarak planlanması talebiyle yapılan başvurunun reddine dair … tarih ve … sayılı Van Büyükşehir Belediye Meclisi kararının iptali istenilmiştir.
 
 …
@@ -97,6 +103,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2022/9379 E., 2024/1060 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1052430700)
+
 Van ili, İpekyolu ilçesi, … mahallesi, … ada, … parsel sayılı taşınmazın 1/5000 ölçekli nazım imar planında 2.690,400 m2'lik kısmının akaryakıt ve servis istasyonu olarak değiştirilmesi istemiyle yapılan başvurunun reddine ilişkin … tarihli … sayılı Van Büyükşehir Belediye Meclisi kararının iptali istenilmiştir.
 
 …
@@ -118,6 +126,8 @@ Bu durumda, 1/100.000 ölçekli çevre düzeni planı bulunan alanda yer alan da
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi … İdari Dava Dairesinin … tarih ve E:… K:… sayılı kararının yukarıda belirtilen gerekçe ile ONANMASINA …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2023/606 E., 2024/823 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1066542000)
 
 Ankara ili, Çankaya ilçesi, … Mahallesi, … ada, …, …, … ve … parsel sayılı taşınmazlara yönelik … tarih ve … sayılı Büyükşehir Belediye Meclisi kararı ile kabul edilen 1/5000 ölçekli nazım imar planı değişikliğinin iptali istenilmiştir.
 
@@ -147,6 +157,8 @@ Dava konusu işlemin iptaline ilişkin … İdare Mahkemesinin … tarih ve E:�
 
 ## Danıştay İdare Dava Daireleri Kurulu 2021/3941 E., 2024/692 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1068764400)
+
 Çevre ve Şehircilik Bakanlığınca 06/07/2017 tarihinde onaylanan Zonguldak Bartın-Karabük Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planı değişikliğinin ...ve ...sayılı paftaların serbest bölge olarak planlanan bölümünün ve plan hükümlerinin VI. 1.4.3, V.16.
 
 …
@@ -158,6 +170,8 @@ Diğer taraftan, Mekansal Planlar Yapım Yönetmeliği'nin 6. maddesinde, planla
 Daire kararının diğer kısımlarının ise, V.48 sayılı plan notu yönünden yukarıda yer verilen açıklamayla olmak üzere ONANMASINA …
 
 ## Danıştay 6. D. 2023/7461 E., 2024/623 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1052572000)
 
 Kocaeli ili, Dilovası ilçesi, …Mahallesi, …ada, …parsel, …ada, …, …ve …parsel, …ada, …parsel, …ada, …parsel, …ada, …ve …parsel, …ada, …parsel, …ada, …parsel, …pafta, …parsel ile …parsel sayılı taşınmazları kapsayan alanda Dilovası Belediye Meclisi'nin …
 
@@ -189,6 +203,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize 
 
 ## Danıştay 6. D. 2022/633 E., 2024/123 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047059300)
+
 Danıştay Altıncı Dairesinin 30/06/2020 tarih ve E:2017/3952, K:2020/6402 sayılı bozma kararına uyularak … İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
 
 …
@@ -210,6 +226,8 @@ Planlar arasındaki hiyerarşi kapsamında alt ölçekli imar planlarının, üs
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptali yolundaki … İdare Mahkemesinin … tarih ve E:…, K:… sayılı temyize konu kararının yukarıda belirtilen gerekçeyle ONANMASINA …
 
 ## Danıştay 6. D. 2020/89 E., 2023/9956 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047069500)
 
 Bolu ili, Merkez, … Mahallesi, …, …, … ve … parsel sayılı taşınmazları kapsayan alanda 1/5000 ölçekli nazım imar planı değişikliği ile 1/1000 ölçekli uygulama imar planı değişikliği yapılmasına ilişkin Bolu Belediye Meclisinin … tarihli, …. sayılı kararının iptali istenilmiştir.
 

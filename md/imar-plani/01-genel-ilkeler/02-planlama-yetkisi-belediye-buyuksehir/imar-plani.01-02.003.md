@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2017/4842 E., 2021/1091 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/673462800)
+
 Dava konusu düzenlemelerin, kararın içeriğinde ayrıntısına yer verilen iddialarla iptali gerektiği ileri sürülmüştür.
 
 …
@@ -37,6 +39,8 @@ neden olacağı, sağlıklı bir kentleşme ve kaliteli hizmet götürülmesi a�
 Yönetmeliğin 4.maddesinin 1.fıkrasının (aa) bendinin, 4.maddesinin (şşş) bendindeki "sicil durum taahhütnamesi" tanımı, 19.maddesinin 1.fıkrasının (c) bendinin 2.alt bendindeki "ile oyun alanlarına en az 10 metre mesafede olmak ve etrafı çit ve benzeri ile kapatılmak koşuluyla trafo" kısmı dışında kalan kısımları, 19.maddesinin 1.fıkrasının (f) bendinin 1.alt bendinin yukarıda iptaline karar verilen ifadeleri dışındaki kısmı …
 
 ## Danıştay 6. D. 2002/3787 E., 2003/2461 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18158400)
 
 …
 
@@ -58,6 +62,8 @@ Açıklanan nedenlerle ... İdare Mahkemesinin ... günlü, E:..., K:... sayıl�
 
 ## Danıştay 6. D. 2001/6820 E., 2003/803 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17997600)
+
 3194 sayılı Yasanın 9.maddesi uyarınca Bakanlığın işlem tesisinde yetkili olduğu dava konusu uygulama imar planı değişikliğinin mevzuata, şehircilik ilkelerine, planlama esaslarına ve kamu yararına uygun olduğu öne sürülerek davanın reddi gerektiği savunulmaktadır.
 
 …
@@ -71,6 +77,8 @@ Açıklanan nedenlerle ... İdare Mahkemesinin ... günlü, E:..., K:... sayıl�
 Açıklanan nedenlerle, dava konusu işlemin İPTALİNE …
 
 ## Danıştay 6. D. 1999/3541 E., 2000/749 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17744200)
 
 …
 
@@ -87,6 +95,8 @@ Bu durum karşısında, İdare Mahkemesince, … İçme Suyu koruma havzasında 
 Açıklanan nedenlerle ….İdare Mahkemesinin … günlü, E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 1998/3858 E., 1999/4912 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18125700)
 
 Bayındırlık ve İskan Bakanlığı'nca "F" grubu olarak belirlenen Müellif Yeterlilik Belgesinin grubunun yükseltilmesi istemiyle yapılan 16.3.1998 günlü, 45737 sayılı başvurunun İmar Planlarının Yapımını Yükümlenecek Müellif ve Müellif Kuruluşlarının Yeterlilik Yönetmeliği'nin Resmi Kuruluşta Çalışmış olmak başlıklı 6/F maddesine dayanılarak reddedilmesi yolundaki 22.5.1998 günlü, B.09.0 TAU.014.00.7/2-1874/5574 sayılı işlemle, bu işlemin dayanağını oluşturan İmar Planlarının Yapımını Yükümlenecek Müellif ve Müellif Kuruluşlarının Yeterlilik Yönetmeliği'nin 6/F maddesinin ... ve ... İl İmar Müdürlüklerinde teknik eleman, Afet ve İmar İşleri Şube Müdürlüğü görevlerinin ilgili Yönetmeliğin 6.maddesinin (E) bendinde tanımlanan planlama işi kapsamında ifade edilen işlerle aynı olduğu, Afet ve İmar İşleri Şube Müdürlüklerinin bakanlık merkez teşkilatının planlama çalışmalarını yapan ilgili biriminin uzantısı olduğu, yukarıda belirtilen görevlerde geçen hizmet sürelerinin resmi kurumda planlama konusunda çalışmış olmak ibaresi içinde değerlendirilmesi gerektiği, anılan Yönetmeliğin 6.maddesinin (F) bendinin eksik düzenlendiği öne sürülerek iptali istenilmektedir.
 
@@ -105,6 +115,8 @@ Yine aynı şekilde, mülga İmar ve İskan Bakanlığı döneminde bazı valili
 Açıklanan nedenlerle, davanın reddine …
 
 ## Danıştay 6. D. 1998/1024 E., 1999/1727 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17408600)
 
 …
 

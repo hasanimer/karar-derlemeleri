@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2020/10545 E., 2022/9272 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859087600)
+
 Antalya İli, Kemer İlçesi, …Mahallesi, … sayılı parselde bulunan otelde ruhsatsız yapılar yapıldığından bahisle 3194 sayılı İmar Kanununun 32. maddesi uyarınca yıkımına, aynı Kanunun 42. maddesi uyarınca 203.386,68-TL para cezası verilmesine ilişkin Kemer Belediye Encümeni'nin … tarih ve … sayılı kararının iptaline karar verilmesi istenilmiştir.
 
 …
@@ -50,6 +52,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2022/7504 E., 2022/8829 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/864765700)
+
 Denizli İli, Pamukkale İlçesi, …Mahallesi, …ada, …parsel sayılı taşınmazda bulunan yapıda ruhsat eki mimari projesine aykırı olarak 925,06 m² ilave imalat yapıldığından bahisle davacıya 3194 sayılı Kanunun 42. maddesi uyarınca 560.380,99.-TL idari para cezası verilmesi ile aynı Kanunun 32. maddesi uyarınca işlem yapılmasına ilişkin … tarih ve …sayılı Pamukkale Belediyesi Encümeni kararının iptali istenilmiştir.
 
 …
@@ -70,9 +74,13 @@ Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile an�
 
 ## Danıştay 6. D. 2022/3938 E., 2022/6608 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/878982200)
+
 Bakılan davanın, Çanakkale İli, Ayvacık İlçesi, … Köyü, … ada, … parsel sayılı taşınmaz üzerinde bulunan yapıya ilişkin düzenlenen … tarih ve … belge numaralı yapı kayıt belgesinin iptaline ilişkin Çanakkale Çevre ve Şehircilik İl Müdürlüğü Yapı Kayıt Belgesi Değerlendirme Komisyonunun … tarih ve …sayılı işleminin iptali istemiyle açıldığı, bu uyuşmazlıkla ilgili Bölge İdare Mahkemesi İdari Dava Dairesince yapılan istinaf incelemesi neticesinde verilen kesin nitelikli kararın temyiz edilmesinin, yukarıda anılan Kanun hükümleri kapsamında mümkün olmadığı sonucuna varılmıştır.
 
 ## Danıştay 2. D. 2022/3391 E., 2022/6265 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/918040600)
 
 Dava; İzmir ili, Konak ilçesi, … Caddesi, No:… adresinde irtibat bürosu olarak faaliyette bulunan işyerinde yapılan denetim sonucunda düzenlenen 06/12/2012 günlü yapı tatil zaptı ile tespit edilen aykırılıkların giderilmediğinden bahisle davacıya ait … günlü, … sayılı işyeri açma ve çalışma ruhsatının iptal edilmesine ilişkin Konak Belediyesi Ruhsat ve Denetim Müdürlüğünün 22/03/2013 günlü işleminin iptali istemiyle açılmıştır.
 
@@ -98,6 +106,8 @@ Davalı idare tarafından, dava konusu işlemin dayanağı yapı tatil zaptında
 
 ## Danıştay 6. D. 2020/1632 E., 2022/4703 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/789511100)
+
 Edirne İli, Enez İlçesi, … Mahallesi, … pafta, … ada, … sayılı parsel üzerinde yer alan taşınmazda ruhsat ve eklerine aykırı tadilatlar yapıldığından bahisle, 3194 sayılı İmar Kanununun 32. maddesi uyarınca yıkımı ve aynı Kanunun 42. maddesi uyarınca para cezası verilmesine ilişkin … tarih ve … sayılı Enez Belediye Encümeni kararının yıkıma ilişkin kısmı ile … tarih ve … sayılı Enez Belediyesi Fen İşleri Müdürlüğü işleminin iptali istenilmiştir.
 
 …
@@ -120,6 +130,8 @@ Bu nedenle, salt yapı sahibinin beyanına göre düzenlenen Yapı Kayıt Belges
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize konu … İdare Mahkemesinin … tarih ve E:…
 
 ## Danıştay 6. D. 2021/2076 E., 2022/4572 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/787662300)
 
 Samsun İli, Atakum İlçesi, ...Mahallesi, ...ada, ...parsel sayılı taşınmaz üzerinde ruhsata aykırı olarak yapılar yapıldığından bahisle, 3194 sayılı İmar Kanunu'nun 42. maddesi uyarınca 58.400,04 TL para cezası verilmesine ilişkin ...günlü, ...sayılı Atakum Belediye Encümeni kararının iptali istenilmiştir.
 
@@ -149,6 +161,8 @@ Davanın yukarıda özetlenen gerekçeyle konusu kalmayan dava hakkında karar v
 
 ## Danıştay 6. D. 2020/10550 E., 2022/2845 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/765887400)
+
 Tekirdağ ili, Süleymanpaşa ilçesi, … Mahallesi, … ada, … parsel sayılı taşınmazda 31/05/2018 tarihinde yapılan incelemede, ruhsatsız imalatlar yapıldığının tespit edilmesi üzerine, 3194 sayılı İmar Kanununun 42. maddesi uyarınca davacı şirkete 176.819,72 TL idari para cezası verilmesine ilişkin Süleymanpaşa Belediye Encümeninin … tarih ve … (… gündem) sayılı kararı ile anılan kararda belirtilen imar para cezasının tahsili amacıyla düzenlenen … tarihli ödeme emrinin iptali istenilmiştir.
 
 …
@@ -175,6 +189,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2021/7497 E., 2022/2350 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/762871600)
+
 Rize İli, Hemşin İlçesi, … Köyü, … ada, … parsel sayılı taşınmazda ruhsatsız yapı yapıldığından bahisle, 3194 sayılı İmar Kanunu'nun 32. maddesi uyarınca düzenlenen 26/05/2015 tarihli yapı tatil tutanağı ile yapının anılan Kanun maddesi uyarınca yıkımına ilişkin Rize İl Encümeninin … tarih ve … sayılı kararının iptali istenilmiştir.
 
 …
@@ -196,6 +212,8 @@ düzenleyen amir hüküm nedeniyle, dava konusu imalatların yıkımına yöneli
 Dava konusu işlemlerin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize konu … İdare Mahkemesinin … tarih ve E:…
 
 ## Danıştay 6. D. 2021/10093 E., 2022/1989 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/771839100)
 
 Elazığ İli, Merkez İlçesi, ... Köyü, ... pafta, ..., ..., ... ve ... sayılı parseller üzerinde bulunan konutların 3194 sayılı İmar Kanunu'nun 32. maddesi uyarınca yıkımına ilişkin Elazığ İl İdare Kurulu'nun ... günlü, ... sayılı kararı ile söz konusu parsellerin de bulunduğu sahanın doğal sit alanı olarak belirlenmesine ilişkin ... günlü, ... sayılı Diyarbakır Kültür ve Tabiat Varlıkları Koruma Kurulu kararının iptali istenilmiştir.
 

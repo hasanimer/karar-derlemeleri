@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2025/6478 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187334200)
+
 Davacılar vekili 24.12.2012 tarihli dilekçesi ile yapılan ödemelerden sonra müvekkilinin 19.811,60 TL borcu kaldığını, ancak icra takibinin 295.000,00 TL üzerinden başlatıldığını, %250 faiz oranına da itiraz ettiklerini, avans faizi uygulanması gerektiğini ileri sürerek müvekkillerinin davalıya fazlaya ilişkin hakları saklı kalmak kaydıyla 275.188,40 TL borçlu olmadıklarının tespitine, müvekkili ...'nın müteselsil kefilliğinin bulunmadığının tespitine, sözleşme faiz oranının yıllara göre değişen avans faiz oranı olarak tespitine, %40 kötüniyet tazminatının davalıdan tahsiline karar verilmesini istemiştir.
 
 …
@@ -39,6 +41,8 @@ Dava ve Hukuki Nitelendirme Dava, taraflar arasında akdedilen finansal kiralama
 V. SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacılar vekilinin diğer temyiz itirazlarının REDDİNE, (2) numaralı bent uyarınca davacıların temyiz itirazlarının kabulü ile İlk Derece Mahkemesince verilen kararın BOZULMASINA …
 
 ## Yargıtay 11. HD 2023/7327 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/990108100)
 
 Davacı vekili dava dilekçesinde; müvekkili banka ile davalı şirket arasında imzalanan 23.08.2017 tarihli 4.250.000,00 TL'lik kredi sözleşmesine dayalı kredi kullandırıldığını, diğer borçluların sözleşmeyi müteselsil kefil sıfatı ile imzaladıklarını, ... ve ...'ın şirketin ortağı olduklarını, ayrıca Fiba 98 ... Ltd. Şti.'nin 50.000,00 TL'lik bir adet teminat mektubundan borçluların kefaleten sorumlu olduklarını, krediye ilişkin yükümlülüklerin yerine getirilmemesi üzerine 01.11.2018 tarihli ihtarname ile hesabın kat edildiğini, kat ihtarına rağmen ödeme yapılmaması üzerine takibe geçildiğini, ödeme emrinin tebliği üzerine borca itiraz edildiğini, itirazın haksız olduğunu belirterek, itirazın iptaline karar verilmesini talep etmiştir.
 
@@ -59,6 +63,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 .
 
 ## Yargıtay 12. HD 2023/445 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/884800900)
+
 Davacı /borçlu vekili dava dilekçesinde; evrak asıllarının icra kasasında olmadığını, alacak aslı ve ferilerine, fahiş faize vs. de itiraz ettiklerini, alacağa konu çekler hakkında ödeme yasağı kararı verildiğini, takibe konu çeklerde karşılıksızdır şerhi bulunmayıp alacaklı tarafından usulüne uygun çekilmiş bir protesto evrakı da bulunmadığından alacaklının takip hakkı olmadığını ileri sürerek takibin ve ödeme emrinin iptaline karar verilmesini talep etmiştir.
 
 …
@@ -71,6 +77,8 @@ Takip tarihi itibariyle uygulanması gereken 6102 sayılı TTK'nun 783/3. maddes
 
 ## Yargıtay 12. HD 2022/13025 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/853067500)
+
 Alacaklı tarafından çeke dayalı olarak başlatılan kambiyo senetlerine mahsus haciz yoluyla yapılan ilamsız icra takibinde muteriz borçluların sair itiraz ve şikayetlerinin yanı sıra; çek tazminatının, keşideci yönünden, takip konusu çekin ibraz sırasında karşılığının bulunmasına rağmen Asliye Hukuk Mahkemesinin ödeme yasağına ilişkin tedbir kararı gereğince çek bedelinin ilgili banka tarafından ödenmemesi nedeniyle, diğer borçlular ... Ltd.
 Şti. ve ... yönünden ise, bu tazminatın sorumlusunun keşideci olup, cirantalardan istenemeyeceği gerekçesiyle çek tazminatına ilişkin alacak kaleminin iptali gerektiğini ileri sürerek icra mahkemesine başvurdukları, İlk Derece Mahkemesince, çek tazminatına ilişkin itirazın keşideci borçlu şirket yönünden kabulü ile iptaline, sair itirazların ise dosya borcu kapatılmış olduğundan konusuz kalması nedeniyle reddine karar verildiği, alacaklının tazminat isteminin de reddine hükmedildiği, taraflarca istinaf yoluna başvurulması üzerine, Bölge Adliye Mahkemesince, borçluların istinaf başvurusunun esastan reddine, alacaklının istinaf başvurusunun ise kısmen kabulü ile ilk derece mahkemesi kararının kaldırılmasına ve yerine; borçluların borca itiraz ve şikayetleri ile alacaklının tazminat isteminin reddine karar verildiği, kararın taraflarca temyiz edildiği görülmüştür.
 
@@ -81,6 +89,8 @@ Takip tarihi itibariyle uygulanması gereken 6102 sayılı TTK'nun 783/3. maddes
 SONUÇ : Borçluların temyiz itirazlarının Borçlu ... ... Ltd. Şti. yönünden kısmen kabulü ile Ankara Bölge Adliye Mahkemesi 18. Hukuk Dairesi'nin 17.02.2022 tarih ve 2020/901 E. - 2022/196 K. sayılı kararının yukarıda yazılı nedenlerle 5311 sayılı Kanun ile değişik İİK’nun 364/2.maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK’nun 373/2. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 11. HD 2021/6492 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/708162400)
 
 Davacılar vekili, icra tehdidi altında icra dosyasına 01.08.2017 tarihinde dosya borcunu ödediklerini, 02.08.2017 tarihinde de davalı tarafa ihtarname keşide ederek malvarlığı değerlerinin icra takibi kapsamında cebren satışına mahal vermemek için yasal yollara başvuru hakkı saklı tutularak 01.08.2017 tarihinde takibe konu alacağın ödendiğini, çek bedeli dışındaki diğer takip öncesi işlemiş faiz, çek tazminatı, komisyon, icra harçları, icra vekalet ücreti, takip sonrası işlemiş faiz ve masraflar bedeli olmak üzere toplam 749.725,63 TL'nin icra takibi açılmasına sebebiyet vermedikleri için sorumlu olmamalarına rağmen icra tazyiki altında ödenmek zorunda kalındığını iddia ederek ihtarnamenin tebliğinden itibaren 1 gün içerisinde geri ödenmesinin istendiğini, ancak ödeme yapılmadığını, davanın İİK'nın 72. maddesinde düzenlenen bir istirdat davası olduğunu ileri sürerek, icra tazyiki altında ödenmek zorunda kalınan çek bedeli dışında kalan takibe konu 749.725,63 TL tutarındaki takip ferilerinin temerrüt tarihi olan 05.08.2017 tarihinden itibaren işleyecek reeskont avans faizi ile birlikte ve %20'den az olmamak üzere kötü niyet tazminatının davalıdan tahsiline karar verilmesini talep
 etmiştir.
@@ -101,6 +111,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacılar vekilinin temyiz istemlerinin
 
 ## Yargıtay 12. HD 2019/18377 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/645337600)
+
 Alacaklı tarafından çeke dayalı olarak kambiyo senetlerine mahsus haciz yolu ile başlatılan takipte borçluların, icra mahkemesine başvurularında, alacaklının çekte cirosunun bulunmadığından, yetkili hamil olmadığını, çek tazminatı talep edilemeyeceğini ve faize itiraz ettiklerini ileri sürerek takibin iptalini talep ettikleri, mahkemece, alacaklı bankanın yetkili hamil olduğu, faiz itirazının yerinde olmadığı ancak çek kapsamında alınan ödeme yasağı kararı nedeniyle borçlu tarafından karşılığı bulundurulan çek bedelinin ödenmemesinden dolayı keşidecinin çek tazminatından sorumlu tutulamayacağı belirtilerek davanın kısmen kabulü ile takibin çek tazminatı yönünden iptaline karar verildiğini belirtmiş, borçlular ve alacaklı banka tarafından istinaf yoluna başvurulması üzerine Bölge Adliye Mahkemesince çeki elinde bulunduran banka lehine ciro yapılmadığını, sadece ibraz işlemi yapan bankanın yetkili hamil sayılmasının mümkün olmadığını belirtilerek borçluların istinaf başvurularının kabulü ile ilk derece mahkemesi kararının kaldırılmasına ve takibin iptaline, borçluların istinaf talebi kabul edildiğinden alacaklı bankanın istinaf sebepleri hakkında karar verilmesine yer olmadığına
 hükmedildiği, bu kararın alacaklı banka tarafından temyiz edildiği anlaşılmaktadır.
 
@@ -109,6 +121,8 @@ hükmedildiği, bu kararın alacaklı banka tarafından temyiz edildiği anlaş�
 SONUÇ: Alacaklının temyiz itirazlarının kabulü ile, ... Bölge Adliye Mahkemesi 22. Hukuk Dairesinin 13.07.2018 tarihli, 2018/879 E.- 1876 K. sayılı kararının yukarıda yazılı nedenlerle, 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 373/2. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 19. HD 2018/6644 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/471923900)
 
 Davacı vekili, davalının davacı aleyhinde kambiyo senetlerine mahsus yolla icra takibi başlattığını, çek bedelinin ödendiğini ve çek aslının muhatap bankaya ibraz edilerek 17.08.2011 tarihinde çekin iptal edildiğini, çek aslının bankada bulunduğunu, davalının buna rağmen davacı adına kayıtlı araçlara haciz uygulayarak mağduriyetine sebep olduğunu iddia ederek takibin iptali ile borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
 
@@ -124,6 +138,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 12. HD 2018/2525 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/411436200)
+
 Sair temyiz itirazları yerinde değil ise de;Alacaklı tarafından borçlu hakkında kambiyo senetlerine özgü haciz yolu ile başlatılan icra takibinde, borçlunun icra mahkemesine başvurusunda; sair itiraz ve şikayetinin yanında çek tazminatı, çek komisyonu ve ihtiyati haciz vekalet ücreti ile birlikte zamanaşımı itirazında da bulunduğu, mahkemece, şikayetin reddine karar verildiği, ancak borçlunun çek tazminatı, çek komisyonu ve ihtiyati haciz vekalet ücreti ile birlikte zamanaşımı itirazı hakkında inceleme yapılmadığı görülmektedir. HMK'nun 297. maddesinin 1. fıkrasının (c) bendinde de, hükmün, tarafların iddia ve savunmalarının özetini, anlaştıkları ve anlaşamadıkları hususları, çekişmeli vakıalar hakkında toplanan delilleri, delillerin tartışılması ve değerlendirilmesi, sabit görülen vakıalarla bunlardan çıkarılan sonuç ve hukuki sebepleri içermesi gerektiği aynı maddenin 2. fıkrasında ise, hükmün sonuç kısmında, gerekçeye ait herhangi bir söz tekrar edilmeksizin, taleplerden her biri hakkında verilen hükümle, taraflara yüklenen borç ve tanınan hakların, sıra numarası altında açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesinin zorunlu olduğu ifade edilmiştir.
 Somut olayda, sair şikayetinin yanında çek tazminatı, çek komisyonu ve ihtiyati haciz vekalet ücreti ile birlikte zamanaşımı itirazında da bulunduğu, mahkemece, şikayetin reddine karar verildiği, ancak borçlunun çek tazminatı, çek komisyonu ve ihtiyati haciz vekalet ücreti ile birlikte zamanaşımı itirazı hakkında herhangi bir inceleme ve değerlendirme yapılmadan sonuca gidilmiş olması yukarıda değinilen HMK'nun 297. maddesi hükmüne aykırıdır.
 
@@ -132,6 +148,8 @@ O halde mahkemece, borçlunun çek tazminatı, çek komisyonu ve ihtiyati haciz 
 SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2017/14010 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/383611900)
 
 6102 Sayılı TTK'nun 783/3. maddesi; "Muhatap nezdinde karşılığı kısmen veya tamamen bulunmayan bir çek düzenleyen kişi, çekin karşılıksız kalan bedelinin %10'unu ödemekle yükümlü olduktan başka, hamilin bu yüzden uğradığı zararı da tazmin eder" hükmünü içermektedir.
 
@@ -143,11 +161,15 @@ SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile mahkeme karar�
 
 ## Yargıtay 12. HD 2015/574 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/170125000)
+
 Muteriz borçlu takip dayanağı çekin lehtarı olup takip talebi ve ödeme emrinde çek tazminatından keşidecinin sorumlu olduğunun belirtildiği ve ayrıca 6102 sy. TTK'nın 783. maddesi uyarınca çek tazminatı sorumlusunun keşideci olduğu düzenlendiği halde mahkemece şikayetçi borçlunun çek tazminatından sorumlu tutulmasına yol açacak biçimde karar verilmesi doğru değildir.
 
 SONUÇ: Alacaklının temyiz itirazlarının yukarıda (1) nolu bentte, borçlunun temyiz itirazlarının ise yukarıda (2) nolu bentte yazılı nedenlerle kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2013/35631 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/54888900)
 
 Takip tarihi itibariyle uygulanması gereken 6762 Sayılı TTK.nun 695/3.maddesine göre, muhatap nezdinde karşılığı kısmen veya tamamen bulunmayan bir çek düzenleyen kişi, çekin karşılıksız kalan bedelinin yüzde onunu ödemekle yükümlü olduktan başka, hamilin bu yüzden uğradığı zararı da tazmin eder. Madde hükmünden de anlaşılacağı üzere karşılıksız çıkan çeki düzenleyen kişi çek tazminatından sorumludur.
 
@@ -159,11 +181,15 @@ SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yu
 
 ## Yargıtay 12. HD 2013/21117 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/52586800)
+
 Kabule göre de;somut olayda, takip talebi ve örnek 10 numaralı ödeme emrinin incelenmesinde; 17.434,20 TL tutarındaki % 10 çek tazminatından, aynı takibin diğer borçlusu olan keşidecinin ( F.M.G. Mühendislik Müş. İnş. Taah. Prj. San ve Tic. Ltd. Şti.'nin) sorumlu olduğunun belirtilmesi karşısında, borçlunun itiraz yoluna başvurmakta 6100 Sayılı HMK'nun 114./(1)-h maddesine uygun biçimde hukuki yararı bulunmadığı göz önüne alınarak işin esası incelenmeksizin istemin reddine karar verilmesi gerekirken, açıklanan bu husus da göz ardı edilerek yazılı şekilde şikayetin kabulü yönünde hüküm tesisi de isabetsizdir.
 
 SONUÇ :Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK'nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2013/701 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/54424600)
 
 TTK'nun 695. maddesi uyarınca çek keşide eden kimsenin, bu çekin karşılığı olan miktarı, ibraz süresi içerisinde muhatap banka nezdinde bulundurması zorunludur. Çekin ibraz tarihinde karşılığının bulunmadığı dosya kapsamından anlaşılmaktadır. Bu durumda mahkemece çekin tamamının karşılıksız çıkması nedeniyle TTK'nun 695/son maddesi gereğince keşidecinin, çek bedelinin tamamı üzerinden %5 oranında çek tazminatı ile sorumlu olduğu düşünülmeksizin, ibrazdan sonra yapılan ödemeler düşülmek suretiyle kalan miktar üzerinden çek tazminatına hükmedilmesi isabetsizdir.
 
@@ -172,6 +198,8 @@ TTK'nun 695. maddesi uyarınca çek keşide eden kimsenin, bu çekin karşılı�
 SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 11. HD 2011/14581 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1034207600)
 
 Davacı vekili davacı şirketin borçlusu olduğu belirtilen PDK Pres Döküm Kromaj A.Ş.'nin, borçlarına karşılık olarak LPG Valf ve Regülatör Sanayi ve Ticaret Ltd.Şti. (önceki adı PEK Likit ... Ltd.Şti.)'nin Halk Bankası Gebze Şubesi'nde yer alan 93287 sayılı çek hesabı üzerinden düzenlediği çekleri ciro ederek davacı şirkete teslim ettiği ; başlangıçta çeklerin ödenmesinde herhangi bir sorunla karşılaşılmadığı ve 27/02/2003- 23/10/2003 tarihleri arasında yaklaşık 762.000.000.000.-TL (762.000 YTL) bedelli 20 adet çekin ödendiği halde 03/11/2003 tarihinde sunulan 49.200.000.000.-TL, 04/11/2003 tarihinde sunulan 20.000.000.000.-TL ve 07/11/2003 tarihinde sunulan 42.000.000.000.-TL'lık çeklerin karşılıksız çıkması üzerine diğer çeklerin de bankaya sunulduğu ve fakat muhatap banka tarafından bu kez LPG ...
 
@@ -187,6 +215,8 @@ SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün tem
 
 ## Yargıtay 11. HD 2011/8676 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17173900)
+
 Mahkemece, dava konusu çeklerdeki keşideci kısmında bulunan imzanın davalıya ait olduğu, çekleri şirket kaşesi altında imzalayan davalının tek başına şirketi temsil ve ilzama yetkili olmadığı, bu durumda TTK 730/3. maddesi göndermesi ile çekler hakkında da uygulanması gereken TTK 590. maddesi gereğince davalının kişisel sorumluluğunun bulunduğu, sadece davalı tarafından imzalanan bu çeklerin şirketi sorumluluk altına sokmayacağı ancak, davacıya ciro yolu ile gelen ve unsurları tam olan çeklerdeki imzaların iki yerine tek imzalı olması nedeniyle davacı bankanın kusurlu kabul edilemeyeceği, alacağın TTK 590. maddesi gereğince şahsi sorumluluktan kaynaklanan bir alacak olduğu, bu nedenle TTK 695/3. maddesindeki çek tazminatına hükmedilemeyeceği gerekçesiyle davanın kısmen kabulüne, davalının şahsen imzaladığı çek bedellerinin ibraz tarihlerinden itibaren değişen oranlarda yasal faiziyle birlikte davalıdan tahsiline, davacının icra mahkemesi kararı doğrultusunda ödediği tazminata ilişkin talebinin ve %5 çek tazminatı ödenmesine ilişkin istemin reddine karar verilmiştir.
 
 …
@@ -198,6 +228,8 @@ Yukarıdaki açıklamalar ışığında, çift imza ile düzenlenen çek karşı
 S o n u ç: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin tüm, davacı vekilinin diğer temyiz itirazlarının REDDİNE, (2) numaralı bentte açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile kararın davacı yararına (BOZULMASINA)
 
 ## Yargıtay 12. HD 2010/29339 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/66116000)
 
 TTK.nun 730/18. maddesinin göndermesi ile uygulanması gereken aynı kanunun 662. maddesinde zamanaşımını kesen sebepler sınırlı olarak belirtilmiş olup, icra mahkemesinde yetki itirazında bulunulması zamanaşımını kesen sebeplerden sayılamaz. Ayrıca, İİK.nun 170/2. maddesi uyarınca mahkeme kararı olmadığı sürece takip durmayacağına göre, alacaklının takibi sürdürmesine bir engel yoktur. O halde somut olayda icra mahkemesi nezdinde yapılan yetki itirazı sırasında verilmiş bir durdurma kararı da ibraz edilmediğine göre, yukarıda açıklanan ilkeler doğrultusunda zamanaşımı 29.06.2009 ile 12.02.2010 tarihleri arasında gerçekleştiğinden itirazın kabulü yerine yazılı gerekçe ile istemin reddi isabetsiz olduğu gibi, kabule göre de;TTK'nun 695/son maddesi uyarınca %5 oranında çek tazminatından muhatap nezdinde karşılığını bulundurmayan keşideci sorumludur. Cirantanın herhangi bir sorumluluğu bulunmadığı halde aleyhine çek tazminatına hükmedilmesi de doğru değildir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2024/5260 E., 2025/2939 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183844100)
+
 Dava konusu işlemin aşağıda belirtilen nedenlerle şehircilik ilkelerine, planlama esaslarına ve kamu yararına aykırı olduğu ileri sürülerek iptali gerektiği ileri sürülmektedir.
 
 …
@@ -38,6 +40,8 @@ Dava konusu 1/100.000 ölçekli Çevre Düzeni Planı değişikliğinin V.21, VI
 
 ## Danıştay 6. D. 2024/6414 E., 2025/2771 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187555300)
+
 Çevre ve Şehircilik Bakanlığınca 07.07.2020 tarihinde onaylanan İzmir - Manisa Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planı Değişikliğinin, ... Mahallesine ilişkin bir değişiklik getirmediği, güncel duruma bakılmadan yerleşme sınırlarının 35 yıl önce belirlenen köy yerleşik alan sınırları dikkate alınarak belirlendiği, Mekansal Planlar Yapım Yönetmeliğinin 19. maddesine, plan ilke ve esaslarına aykırı hareket edilerek bölgesel gelişmelerin dikkate alınmadığı, planlamanın gelecekteki gereksinimleri karşılamak için yapılması gerektiği, ... Mahallesinin çevresinde yeni yatırım kararlarının bulunduğu, bu kararların çevre düzeni planı yansıtılmayarak kamu zararı oluşturulduğu, bölgenin gelişmeye açılması gerektiği, ...
 Mahallesinin sosyal yapısını çoğunlukla doğu ve güneydoğu bölgesinden gelen vatandaşların oluşturduğu, davalı tarafından son 35 yıldaki gelişmeler dikkate alınmayarak ayrımcılık yapıldığı kamu hizmetinden yararlandırılmadığı, bu durumun Anayasanın eşitlik ilkesine ve planlamanın genellik ilkesine açıkça aykırı olduğu, çevre düzeni planı değişikliğinde genel arazi kullanım kararlarının dikkate alınmayarak, kimi taşınmazların planlama alanı dışında tutularak planlamanın bütüncüllük ilkesi ve süreklilik ilkesine aykırı davranıldığı, ... Mahallesinin plansız bırakıldığı ileri sürülmektedir.
 
@@ -49,6 +53,8 @@ Mahallesinin bulunduğu bölgeye ilişkin yerel yönetimlerden kentsel gelişme 
 DANIŞTAY TETKİK HAKİMİ ...'NİN DÜŞÜNCESİ : Dava konusu çevre düzeni planı değişikliği ile ... Mahallesine ilişkin yeni bir kullanım kararı getirilmediği, bu alanlarda resmi kurumlarca verilmiş olan plana altlık teşkil eden kurum görüşleri ve onaylı planların geçerli olup ihtiyaç bulunması durumunda çevre düzeni planında düzenlenme yapılmasına gerek olmaksızın kırsal yerleşim alanlarının alt ölçekli planlarla kentsel gelişme alanı olarak belirlenebileceği açık olduğundan, dava konusu işlemde eşitlik ilkesine, şehircilik ilkelerine, planlama esaslarına, kamu yararına aykırılık bulunmadığından davanın reddine karar verilmesi gerektiği düşünülmektedir.
 
 ## Danıştay 6. D. 2021/9523 E., 2025/2571 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163926000)
 
 Muğla ili, Bodrum ilçesi, ... Mahallesi, ... ada ..., ..., ..., ..., ..., ..., ..., ..., ... sayılı parsellere yönelik 23.04.2021 tarihli, 31463 sayılı Resmi Gazetede yayımlanan 22.04.2021 tarihli, 3905 sayılı Cumhurbaşkanlığı kararıyla kabul edilen 1/100.000 ölçekli çevre düzeni planı, 1/25.000 ölçekli nazım imar planı, 1/5000 ölçekli koruma amaçlı nazım imar planı ile 1/1000 ölçekli koruma amaçlı uygulama imar planı değişikliklerine yapılan itirazın reddine ilişkin 08.09.2021 tarihli, 4488 sayılı Cumhurbaşkanlığı kararının iptali istenilmektedir.
 
@@ -111,6 +117,8 @@ Diğer açılardan DAVANIN REDDİNE …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2024/2900 E., 2025/1008 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1172012200)
+
 Davalı idare tarafından, Danıştay Altıncı Dairesince verilen kararın usul ve hukuka uygun olduğu ve temyiz dilekçesinde öne sürülen nedenlerin, kararın bozulmasını gerektirecek nitelikte olmadığı belirtilerek temyiz istemlerinin reddi gerektiği savunulmaktadır.
 
 …
@@ -123,6 +131,8 @@ Davanın ehliyet yönünden reddine ilişkin Danıştay Altıncı Dairesinin tem
 
 ## Danıştay 6. D. 2021/218 E., 2025/832 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187624800)
+
 Kentsel dönüşüm ve gelişim proje alanı ilan edilen ve büyük ölçüde boş olan bölgede dönüştürülmesi gereken yapıların bulunmadığı, dönüşüm ihtiyacı olmayan, eskimeyen veya işlevini yitirmeyen, çöküntü hale gelmeyen alanlarda kentsel dönüşüm alanı ilan edilemeyeceği, kentsel dönüşüm ve gelişim proje alanı ilanı için 5393 sayılı Belediye Kanunun 73. maddesinde öngörülen koşulların oluşmadığı, dava konusu işlemin mevzuata, şehircilik ilkelerine, planlama esaslarına ve kamu yararına aykırı olduğu, işlemin iptali gerektiği ileri sürülmektedir.
 
 …
@@ -130,6 +140,8 @@ Kentsel dönüşüm ve gelişim proje alanı ilan edilen ve büyük ölçüde bo
 Her ne kadar; dosya kapsamında yer alan bilirkişi raporunda, Uşak İli 1/100.000 ölçekli Çevre Düzeni Planında, kentin gelişme yönünün güney olarak belirlendiği, kentin kuzey kısmının genel olarak doğal alanlarla bütünleşmesinin öngörüldüğü ve kentin güney kısmında kentsel gelişmenin tamamlanmadığı ifade edilmiş ise de, dava konusu kentsel dönüşüm ve gelişim proje alanı ilanı doğrultusunda, 1/100.000 ölçekli çevre düzeni planı değişikliğinin Çevre, Şehircilik ve İklim Değişikliği Bakanlığınca 16/06/2020 tarihinde onaylandığı, bu plan değişikliği ile proje alanının tamamının "kentsel gelişme alanı" kullanımına çevrildiği, anılan plan değişikliğine karşı açılan davanın ... İdare Mahkemesinin E:... sayılı dosyasında derdest olduğu ve bilirkişi raporunda eleştirilen bu hususların, plan değişikliğine karşı açılan davada incelenebileceği açıktır.
 
 ## Danıştay 6. D. 2021/2685 E., 2025/703 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1145415100)
 
 …
 
@@ -149,6 +161,8 @@ Anılan planlarının yukarıda belirtilen mahkeme kararıyla iptal edilmesi üz
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin tarih ... ve E:...
 
 ## Danıştay 6. D. 2021/4253 E., 2025/693 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1145415600)
 
 …
 
@@ -180,6 +194,8 @@ Davanın yukarıda özetlenen gerekçeyle süre aşımı yönünden reddine ili�
 
 ## Danıştay 6. D. 2021/3876 E., 2025/600 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161496500)
+
 Öte yandan, dava konusu kentsel servis alanının kuzey-doğu köşesinde bulunan 23.910 m2'lik orman alanı vasıflı hazine taşınmazının uyuşmazlık konusu ÇDP değişikliği kapsamında kentsel servis alanı olarak planlanmasının 6831 sayılı Orman Kanununa ve 1/100.000 ölçekli revizyon ÇDP'nın ilgili plan hükümlerine de aykırılık teşkil ettiği kuşkusuzdur.Bu durumda, Çevre, Şehircilik ve İklim Değişikliği Bakanlığınca 19/02/2020 tarihinde onaylanan uyuşmazlığa konu Mersin-Adana Planlama Bölgesi 1/100.000 ölçekli Revizyon Çevre Düzeni Planı Değişikliğinin planlama ve şehircilik ilkeleri ile kamu yararına uygun olmadığı sonucuna varılmıştır.
 
 …
@@ -187,6 +203,8 @@ Davanın yukarıda özetlenen gerekçeyle süre aşımı yönünden reddine ili�
 Dava konusu 19/02/2020 tarihinde onaylanan Mersin-Adana Planlama Bölgesi 1/100.000 ölçekli Revizyon Çevre Düzeni Planı Değişikliğinin anılan parsele yönelik kısmının İPTALİNE …
 
 ## Danıştay 6. D. 2022/8822 E., 2025/8 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1137039300)
 
 Davalı tarafından, rezerv yapı alanı olarak ilan edilen toplam 540 heklarlık alanın dava konusu olan yaklaşık 101 hektarlık kısmının çevre düzeni planında "kentsel gelişme alanı" olarak düzenlenmesine ilişkin işlemin iptali talebiyle Danıştay 6.
 
@@ -199,6 +217,8 @@ Ancak bu yerleşik alanın güney tarafında olan, tamamen boş alan içinde yer
 Dava konusu işlemin İPTALİNE …
 
 ## Danıştay 6. D. 2019/11849 E., 2024/8055 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1137159900)
 
 Davacı tarafından, taşınmazın 2002 tarihli 1/1000 ölçekli uygulama imar planı ile 2015 tarihli 1/100.000 ölçekli çevre düzeni planında kentsel gelişme alanında kaldığı, dava konusu plan ile ağaçlandırılacak alan kullanımı getirildiği, taşınmaz üzerindeki yapılar için yapı ruhsatı ve tadilat ruhsatı alındığı, 2002 tarihli 1/1000 ölçekli uygulama imar planı ile dava konusu 1/100.000 ölçekli plan arasında çelişki bulunduğu, taşınmazın bulunduğu bölgede TOKİ konutları projesi olduğu ve sosyal donatı alanı yapılmasının planlandığı, bölge halkının ihtiyaçlarının karşılanamayacağı, yetersiz altyapı nedeniyle insanların mağdur olacağı, önceki imar planına güvenilerek parsel için yatırım yapıldığı, kazanılmış haklarının korunması gerektiği, 2002 tarihli planlar için alınan kurum görüşlerinde alanın ormanla ilişiğinin bulunmadığı, dolayısıyla kurum görüşleri dikkate alındığında bölgenin ağaçlandırılacak alan olmasının mümkün olmadığı, planlamanın mevcut duruma ve kamu yararına aykırı olduğundan dava konusu işlemin iptali gerektiği ileri sürülmektedir.
 
@@ -213,5 +233,7 @@ Burada yapılması gereken, alt ölçeklere ilişkin yapısal kararların incele
 Kurulumuz, hukuki bir değerlendirme konusu olan “kazanılmış ış haklar” ve “arsa vasfı verilmiş olması” konularına girmeyecektir; ancak planlama ilkeleri açısından bakıldığında açık yeşil alanların farklı işlevler atanarak bir süreklilik içinde (buradaki yeşil kuşakta olduğu gibi) korunmasını ve geliştirilmesini olumlu bir yaklaşım olarak bulmaktadır. Yani, henüz yapılaşmamış olan ve 1/25.000 ölçekli Çevre Düzeni Planında “Ağaçlandırılacak Alan” vasfında bulunan dava konusu A harfli bölgenin dava konusu 10/10/2018 tarihli ...-... Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planı Değişikliğinde yine “Ağaçlandırılacak Alan” olarak belirlenmesi olumlu bir planlama yaklaşımıdır.
 
 ## Danıştay 6. D. 2024/6713 E., 2024/7293 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117548200)
 
 Öte yandan, davacı tarafından 1/100.000 ölçekli çevre düzeni planı değişikliğine karşı yeniden verilecek dilekçe ile Danıştayda dava açılması halinde husumetin 1/100.000 ölçekli çevre düzeni planını onaylayan makam olan Çevre, Şehircilik ve İklim Değişikliği Bakanlığına yöneltilmesi gerekmektedir.

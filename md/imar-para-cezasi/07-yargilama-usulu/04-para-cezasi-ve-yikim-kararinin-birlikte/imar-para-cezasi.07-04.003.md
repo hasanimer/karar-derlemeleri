@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2019/15577 E., 2021/6899 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/681412600)
+
 Dava konusu encümen kararının para cezası verilmesine ilişkin kısmının iptali, yıkıma ilişkin kısmı yönünden ise davanın reddi yolundaki İdare Mahkemesi kararının temyiz edilen iptale ilişkin kısmının, Danıştay Ondördüncü Dairesinin 07/05/2018 tarih ve E:2016/8804, K:2018/3324 sayılı kararıyla bozulması üzerine, bozma kararına uyularak verilen temyize konu kararda; dava dilekçesinde ve temyize cevap dilekçesinde, davacı tarafından İstanbul İli, Tuzla İlçesi, … Mahallesi, kısmen … pafta, … ada, … parsel sayılı taşınmazın "arsa olarak" "… Kimyasal Maddeler ve Dış Ticaret Anonim Şirketi"ne 01/01/2006 tarihli kira sözleşmesi ile kiraya verildiği, anılan şirket tarafından fabrika binası ile dava konusu yapıların yapıldığı, dolayısıyla para cezasının da bu şirkete verilmesi gerektiği ileri sürülmüş ise de, 01/01/2006 tarihli kira sözleşmesi incelendiğinde, kiralanan şeyin cinsinin "fabrika arsası", o tarihteki durumunun ise "fabrika" olarak belirtildiği, söz konusu kira sözleşmesinden sonra fabrika binası ile ilgili ruhsat başvurusunun davacı tarafından yapıldığı, … tarih ve … sayılı yapı ruhsatının davacı adına düzenlendiği, dava dilekçesine eklenen vekaletname incelendiğinde ise, "…
 Kimyasal Maddeler ve Dış Ticaret Anonim Şirketi"nin yetkilisinin davacı olduğu, dava konusu ruhsatsız yapılan jeneratör odası, kazan dairesi, havuz, makine dairesi, laboratuvar binası, atık toplama odasının ise fabrika binasını kullanan … Kimyasal Maddeler ve Dış Ticaret Anonim Şirketinin faaliyet konusuyla ilgili olduğu görülmüştür.
 
@@ -43,6 +45,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin temyize konu ... İda
 
 ## Danıştay 6. D. 2019/18780 E., 2021/5197 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/676893400)
+
 Para cezasına ilişkin encümen kararının iptali, yıkıma ilişkin encümen kararı yönünden ise davanın reddi yolunda verilen İdare Mahkemesi kararının redde ilişkin kısmının temyiz edilmesi üzerine Danıştay Ondördüncü Dairesinin 07/03/2019 tarih ve E:2018/2750, K:2019/1669 sayılı kararıyla bozulması üzerine bozma kararına uyularak, temyize konu karar ile konusu kalmayan dava hakkında karar verilmesine yer olmadığına karar verilmiştir.
 
 …
@@ -60,6 +64,8 @@ gerektiği gerekçesiyle redde ilişkin kısmının (yıkıma ilişkin encümen 
 Konusu kalmayan dava hakkında karar verilmesine yer olmadığı yolundaki … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararının vekalet ücretine ve yargılama giderine ilişkin kısmının BOZULMASINA …
 
 ## Danıştay 6. D. 2019/19140 E., 2021/5103 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/788242100)
 
 İzmir İli, Balçova İlçesi, … Mahallesi, … ada, … parsel sayılı taşınmazda bulunan ruhsatlı binada onaylı projesine aykırı olarak; zemin katta iç terasın 19,55 m² ve 1. katta balkonun 2,75 m² ebadında kapatıldığının, yine 1. katta binanın batı cephesine 30,21 m² ebadında ilave inşaat yapılarak iskan edildiğinin, 2. katta terasın 12 m² ebadında kapatıldığının ve binanın batı cephesine 3,75 m² teras bırakılarak 26,46 m² ebadında ilave inşaat yapılarak iskan edildiğinin, bodrum katta binanın doğu cephesine 4,50 m² ebadında ilave oda yapıldığının tespit edilmesi üzerine, 3194 sayılı İmar Kanununun 32. maddesi uyarınca söz konusu imalatların yıkımına ilişkin … günlü, … sayılı ve aynı Kanunun 42. maddesi uyarınca para cezası verilmesine ilişkin … günlü, … sayılı Balçova Belediye Encümeni kararlarının iptali istenilmiştir.
 
@@ -80,6 +86,8 @@ Bu durumda; İdare Mahkemesince, yalnızca encümen kararında belirtilen yıkı
 … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararının temyiz edilen "binanın 2. katındaki 4,20 m² yüzölçümlü açık teras imalatının yıkımına" ilişkin kısmının BOZULMASINA …
 
 ## Danıştay 6. D. 2020/11349 E., 2021/4352 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/668910100)
 
 …
 
@@ -102,6 +110,8 @@ Davanın yukarıda özetlenen gerekçeyle kabulüne ilişkin, … İdare Mahkeme
 
 ## Danıştay 6. D. 2020/8443 E., 2020/13742 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/643988500)
+
 …
 
 ...
@@ -117,6 +127,8 @@ edilemeyeceği görüldüğünden bu işlemde de hukuka uyarlık görülmediği 
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin ... İdare Mahkemesinin … tarih ve E:…
 
 ## Danıştay 6. D. 2019/10114 E., 2020/12148 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/637639600)
 
 Dava konusu işlemin para cezasına ilişkin kısmının iptaline, yıkıma ilişkin kısmı yönünden davanın reddine ilişkin İdare Mahkemesi kararının Danıştay Ondördüncü Dairesinin 12/04/2017 tarih ve E:2014/760, K:2017/2228 sayılı kararıyla yıkıma ilişkin kısmının onanması, para cezasına ilişkin kısmının bozulması üzerine, bozma kararına uyularak dava konusu para cezasının 3194 sayılı İmar Kanununun 42. maddesinin (c) bendinin 13. alt bendi uyarınca arttırımına ilişkin kısmının iptaline, kalan kısmı yönünden ise davanın reddine karar verilmiştir.
 
@@ -137,6 +149,8 @@ Dosyanın ve Danıştay Ondördüncü Dairesinin 30/01/2018 tarih, E:2015/5203, 
 Dava konusu işlemin yukarıda özetlenen gerekçeyle kısmen iptaline …
 
 ## Danıştay 6. D. 2020/8245 E., 2020/12071 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/637239600)
 
 …
 
@@ -164,6 +178,8 @@ Yukarıda özetlenen gerekçeyle dava konusu işlemin kısmen iptali, kısmen da
 
 ## Danıştay 6. D. 2019/5554 E., 2020/11821 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/784951800)
+
 Temyize konu kararda; yerinde yaptırılan keşif sonrasında hazırlanan bilirkişi raporunun ve dosyanın birlikte değerlendirilmesinden, dava konusu işlemin dayanağı yapı tatil tutanağı ile tespit edilen yapının ruhsatsız olarak yapıldığı hususunun sabit olduğu, buna karşın dava konusu işlemin dayanağı yapı tatil tutanağında ruhsatsız yapı alanının toplam 1.773 m2 olarak belirlenmesine karşın, bilirkişi raporunda anılan yapının toplam 1.477,42 m2 olarak tespit edildiği; öte yandan davalı idarece 3194 sayılı İmar Kanunu'nun 42. maddesinin ikinci fıkrasının (a) bendi uyarınca hesaplanan temel para cezasına aynı fıkranın (c) bendinin 1. ve 6. alt bentleri uyarınca artırım yapılmasında hukuka uyarlık, (c) bendinin 5. ve 8. alt bentleri uyarınca artırım yapılmasında ise hukuka aykırılık bulunmadığı sonucuna varılmıştır.
 
 Belirtilen gerekçelerle dava konusu encümen kararının yıkım ve para cezasının 120.513,11-TL'lik kısmı yönünden davanın reddine, para cezasının kalan 77.282,89-TL'lik kısmı yönünden ise işlemin iptaline karar verilmiştir.
@@ -173,6 +189,8 @@ Belirtilen gerekçelerle dava konusu encümen kararının yıkım ve para cezas�
 Yukarıda özetlenen gerekçeyle kısmen davanın reddi, kısmen dava konusu işlemin iptali yolunda verilen temyize konu ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararının yıkıma ilişkin kısmının ONANMASINA …
 
 ## Danıştay 6. D. 2019/10020 E., 2020/11686 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/784952300)
 
 Davanın reddine ilişkin kararın, Danıştay Ondördüncü Dairesinin 26/05/2016 tarihli, E:2014/1006, K:2016/4473 sayılı kararıyla; uyuşmazlığın çözümünün özel ve teknik bilgi gerektirdiği, yapı tatil zaptı ile tespit edilen tadilatların ruhsat ve eki projeye aykırı olup olmadığı, ruhsat gerektirip gerektirmediği, para cezasının usulüne uygun hesaplanıp hesaplanmadığı hususlarını açıklığa kavuşturmak amacıyla mahallinde keşif ve bilirkişi incelemesi yapılmak suretiyle karar verilmesi gerektiği gerekçesiyle bozulmuş, davalı idarenin kararın düzeltilmesi başvurusu üzerine ise, Danıştay Ondördüncü Dairesinin 02/02/2017 tarihli, E:2016/11291, K:2017/490 sayılı kararıyla;
 Danıştay Ondördüncü Dairesinin anılan kararının para cezasına ilişkin kısmı kaldırılarak, tüm imalatlar yönünden ayrım yapılmaksızın 3194 sayılı Kanunun 42. maddesinin 2. fıkrasının (a) bendine göre idari para cezası verildiği, ancak yapı tatil tutanağında belirtilen imalatlardan bir kısmının 42. maddenin 2. fıkrasının (b) bendine göre hesaplanması gerektiği, dava konusu işlemin para cezasına ilişkin kısmının hukuka uygun olmadığı gerekçesiyle bozulmasına, işlemin yıkıma ilişkin kısmı yönünden karar düzeltme isteminin ise reddine karar verilmiş, … İdare Mahkemesinin … tarihli, E:…, K:… sayılı kararıyla; bozma kararına uyularak dava konusu işlemin idari para cezasına ilişkin kısmının iptaline karar verilmiştir.
@@ -187,6 +205,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize 
 
 ## Danıştay 6. D. 2019/11037 E., 2020/11586 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/784950100)
+
 Dosyanın incelenmesinden; İstanbul İli, Beykoz İlçesi, … Mahallesi, … pafta, … da, … parsel sayılı taşınmazın, 02/12/2005 onay tarihli Boğaziçi Geri Görünüm ve Etkileme Bölgeleri Revizyon İmar Planında 'Kavacık Mesire Alanı' olarak ayrıldığı, davalı idare görevlilerince 09/09/2008 tarihinde yapılan denetimde, söz konusu parsel üzerinde bulunan ve tapuda kayıtlı olan 'kargir ev'in yerine çelik konstrüksiyon ve betonarme karkas sistemle 5 katlı yeni bir bina yapıldığının tespit edildiği, inşaat mahallinde inşaatla ilgili bilgilerin (ruhsat, yapı müteahhidi vs.) yer alması gereken tabelanın bulunmadığının görülmesi üzerine, davalı idarenin 09/10/2008 tarih ve ... sayılı yazısıyla ilçe belediyesi olan Beykoz Belediye Başkanlığına durum bildirilerek, taşınmazın imar dosyasının tetkiki sonucu yasal işlemlerin yapılarak 5 gün içerisinde idareye bilgi verilmesinin istenildiği, Beykoz Belediye Başkanlığınca cevap verilmemesi üzerine, … tarih ve … sayılı yapı tatil tutanağının düzenlendiği, söz konusu tutanağa istinaden de ruhsatsız yapının yıkımı ve idari para cezası verilmesine ilişkin … tarih ve … sayılı …
 Büyükşehir Belediye Encümeni kararının alındığı, anılan encümen kararının iptali ve yürütmesinin durdurulması istemiyle açılan davada, … İdare Mahkemesinin .... tarih ve E:… sayılı kararı ile yürütmenin durdurulması isteminin reddedildiği, bu karara yapılan itirazın … Bölge İdare Mahkemesinin … tarih ve E:… sayılı kararı ile reddine karar verilmesi üzerine de, ruhsatsız yapının yıkım işlemlerine başlanıldığı ve … tarihinde yıkımın gerçekleştirildiği, … İdare Mahkemesinin … tarih ve E:
 
@@ -199,6 +219,8 @@ Büyükşehir Belediye Encümeni kararının alındığı, anılan encümen kara
 Temyize konu … Bölge İdare Mahkemesi …. İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının, Mahkeme kararının bina bedeli için 1.000.000,00-TL'nin, yıkım tarihi olan 03/08/2009 tarihinden işleyecek yasal faiziyle birlikte tazmini istemi yönünden davanın reddine ilişkin kısmına karşı yapılan istinaf başvurusunun reddine ilişkin kısmının ONANMASINA …
 
 ## Danıştay 6. D. 2019/12074 E., 2020/11175 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/633633300)
 
 Temyize konu kararda; uyuşmazlık konusu binadaki ruhsat ve eki projesine aykırılıkların dava konusu işlemin dayanağı niteliğindeki yapı tatil tutanağı ile tespit edildiği, encümen kararının yıkıma ilişkin kısmında hukuka aykırılık bulunmadığı sonucuna varılmıştır.
 
@@ -213,6 +235,8 @@ Yukarıda özetlenen gerekçeyle, yıkıma ilişkin kısım yönünden davanın 
 …
 
 ## Danıştay 6. D. 2020/5899 E., 2020/10715 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/621146700)
 
 …
 
@@ -231,6 +255,8 @@ Bu durumda; yapı kayıt belgesinin davalı idareye sunulması üzerine uyuşmaz
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin, ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararının 2577 sayılı Kanunun 49. maddesi uyarınca BOZULMASINA …
 
 ## Danıştay 6. D. 2019/10865 E., 2020/10192 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/782795400)
 
 …
 

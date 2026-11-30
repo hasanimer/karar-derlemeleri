@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2024/867 E., 2025/1499 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1153643400)
+
 Uyuşmazlık konusu taşınmazlara ilişkin 16.04.2019 tarih ve 924 sayılı Cumhurbaşkanlığı kararı ile onaylanan 1/25.000 ve 1/5000 ölçekli nazım imar planı değişikliklerinin yargı kararıyla iptaline karar verildiği, dava konusu imar planları ile söz konusu yargı kararı dikkate alınmadan iptaline karar verilen önceki planlardaki kullanım kararlarının aynen getirildiği, hazine mülkiyetinde, tarım alanı niteliğinde, üzerinde herhangi bir yapı bulunmayan, 16.02.2007 tarihinde onaylanan 1/25.000 ölçekli 2023 Başkent Ankara Nazım İmar Planında da tarımsal niteliği korunacak alan, bağcılık-bahçecilik alanları lejantında kalan taşınmazların kullanım kararları dava konusu imar planları ile gelişme konut alanı-ticaret alanı olarak değiştirildiği, dava konusu imar planlarının, 1/25.000 ölçekli nazım imar planı karar ve hükümlerini etkisiz hale getirmek için hazırlandığı, planlar ile kurgulanan parça-bütün ilişkisinin bozduğu, üst ölçekli planların stratejilerine, temel ilkelerine, plan karar ve hükümlerine, kamu yararına aykırı olduğu, planlama alanının konut-ticaret alanı ağırlıklı planlanmasının bilimsel ve teknik bir gerekçesinin bulunmadığı, bilimsel bir analize dayanmadığı ileri sürülerek,
 dava konusu imar planı değişikliklerinin iptaline karar verilmesi istenilmektedir.
 
@@ -79,6 +81,8 @@ Dava konusu İstanbul İli, Kartal İlçesi, ... Mahallesi, ... ada, ... parsel 
 
 ## Danıştay 6. D. 2023/2561 E., 2025/303 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1153135300)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; dava konusu 1/5000 ölçekli nazım imar planı değişikliğinden önce alanda ... Büyükşehir Belediye Meclisinin ... tarihli ve ... sayılı kararıyla kabul edilen 1/5000 ölçekli nazım imar planı değişikliğinin iptali istemiyle açılan davada ... İdare Mahkemesinin ... tarihli ve E:..., K:... sayılı kararı ile 2019 tarihli 1/5000 ölçekli plan değişikliği ile 1998 tarihli 1/5000 ölçekli nazım imar planında değişikliğe gidildiği, ancak bu plan değişikliği ile kaldırılan sosyal ve teknik donatı alanının hitap ettiği etki alanı içerisinde eş değer yeni bir alanın ayrılmadığı gerekçesiyle 1/5000 ölçekli nazım imar planının iptaline karar verildiği, aynı planın iptali istemiyle açılan başka bir davada ...
@@ -98,6 +102,8 @@ Bu planlara kaşı açılan davalarda mahkeme tarafından verilen iptal kararlar
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi .... İdari Dava Dairesinin... tarih ve E:...
 
 ## Danıştay 6. D. 2021/1246 E., 2024/7805 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1135322800)
 
 …
 
@@ -119,6 +125,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2024/5139 E., 2024/7743 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1135035500)
+
 …
 
 ...İdare Mahkemesince verilen ... tarih ve E:..., K:...sayılı kararda; dosyadaki bilgi ve belgeler ile UYAP üzerinden yapılan incelemeler neticesinde; uyuşmazlığa konu parselin 07.02.2020 onay tarihli 1/5000 ölçekli koruma amaçlı nazım imar planında; T2 rumuzlu turizm tesis alanı, park alanı, yol alanı kullanımında kaldığı, 1/1000 ölçekli koruma amaçlı uygulama imar planında ise; TAKS:0.40, KAKS:0.80, maxH:10.50 m yapılaşma şartlarına sahip T2 rumuzlu turizm tesis alanı, park alanı, yol alanı, trafo alanı kullanımı getirildiği, İstanbul Büyükşehir Belediye Başkanlığı tarafından açılan davada ... İdare Mahkemesinin... tarih ve E:..., K:... sayılı kararıyla anılan planların iptaline karar verildiği, bu karara karşı yapılan istinaf başvurusunun ...
@@ -133,6 +141,8 @@ Tüm bu açıklamalar göz önüne alındığında İdare Mahkemesince; dava kon
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen... tarih ve E:...
 
 ## Danıştay 6. D. 2022/8105 E., 2024/7064 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1130821500)
 
 …
 
@@ -155,6 +165,8 @@ Davanın yukarıda özetlenen gerekçeyle 1/5000 ölçekli nazım imar planına 
 
 ## Danıştay 6. D. 2022/6770 E., 2024/5510 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127738700)
+
 Uyuşmazlık konusu taşınmaza ilişkin 13.11.2018 tarih ve 342 sayılı Cumhurbaşkanlığı kararı ile onaylanan 1/5000 ölçekli nazım imar planı ile 1/1000 ölçekli uygulama imar planının yargı kararıyla iptaline karar verildiği, söz konusu yargı kararının gerekleri yerine getirilmeyerek iptal edilen imar planlarının bir benzerinin yapıldığı, dava konusu imar planlarının, İzmir Büyükşehir Bütünü 1/25.000 ölçekli Çevre Düzeni Planının genel ilke ve stratejileri ile plan uygulama hükümlerine, üst ölçekli planlara, planların kademeli birlikteliği ilkesine aykırı olduğu, kurumlarınca verilen görüş dikkate alınmaksızın planlama bölgesi için uzun vadeli olarak öngörülen planlama stratejilerine aykırı bir işlem tesis edildiği, uyuşmazlık konusu parsel gibi gibi kent merkezinde kalan, kamuya ait, kentin olası gereksinimlerinin karşılanması için büyük önem arz eden bu alanların kamusal niteliklerini yitirmesi halinde yeniden kazanımı için yüksek kamulaştırma bedelleri ödenmesi gerekeceğinden bu tür alanların korunması gerektiği, dava konusu imar planlarının şehircilik ilkelerine, planlama esaslarına ve kamu yararına aykırı olduğu ileri sürülerek iptali istenilmiştir.
 
 …
@@ -162,6 +174,8 @@ Uyuşmazlık konusu taşınmaza ilişkin 13.11.2018 tarih ve 342 sayılı Cumhur
 Yerinde yapılan keşif ve bilirkişi incelemesi sonucu düzenlenen rapor ile dosyadaki bilgi ve belgeler ve iptal kararı birlikte değerlendirildiğinde; dava konusu plan değişiklikleri ile sosyal ve teknik alt yapı alanının azaltılması nedeniyle planların kademeli birlikteliği ilkesine uygun olmadığı, getirilen konut kullanımı kararının alanda nüfus ve yoğunluk artışına neden olduğu, bu artışa bağlı olarak mevcut imar planının var olan kişi başına düşen sosyal alt yapı standardının azaltıldığı, azaltılan sosyal alt yapı alanına hizmet etki alanı içerisinde eşdeğer alan ayrılmadığı, bunun sonucunda sosyal alt yapı dengesinin bozulduğu bu durumun Mekânsal Planlar Yapım Yönetmeliğine aykırı olduğu, parsele erişim sağlayan yolların, bir parselin mahreç alması için gerekli olan mevzuatın tarif ettiği minimum yol genişliği standardını sağlamadığı, dolayısıyla planlama tekniğine uyulmadığı, dava konusu imar planı değişikliğinde şehircilik ilkelerine, planlama esaslarına ve kamu yararına uyarlık bulunmadığı ve iptal kararının gereklerinin yerine getirilmediği sonucuna varılmıştır.
 
 ## Danıştay İdare Dava Daireleri Kurulu 2024/2914 E., 2024/3475 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1134941300)
 
 …
 
@@ -183,6 +197,8 @@ Davanın yukarıda özetlenen gerekçeyle reddi yolundaki İdare Mahkemesi karar
 
 ## Danıştay 6. D. 2021/8199 E., 2024/2868 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1072808900)
+
 …
 
 ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararında …
@@ -198,6 +214,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ... İdare Mahkemesinin ... ta
 
 ## Danıştay İdare Dava Daireleri Kurulu 2024/1749 E., 2024/2328 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184180200)
+
 Bu durumda, uyuşmazlık konusu taşınmazların bulunduğu alanda imar planı yapma yetkisinin Özelleştirme İdaresi Başkanlığına ve Cumhurbaşkanlığına ait olduğu, dava konusu imar planları yapılırken ilgili kurum ve kuruluşların görüşlerinin alındığı, 1/1000 uygulama imar planı değişikliğinin 1/5000 ölçekli nazım imar planı değişikliğine, 1/5000 ölçekli nazım imar planı değişikliğinin ise üst ölçekli imar planı kararlarına uygun olduğu, 3194 sayılı Kanun'un 9. maddesinin 2. fıkrasında verilmiş olan yetkiye istinaden Özelleştirme İdaresi Başkanlığı ve Cumhurbaşkanlığınca yalnızca dava konusu parseller ile sınırlı bir alana ilişkin olarak imar planı yapıldığı, dava konusu imar planları ile yukarıda anılan iptal kararının gereği yerine getirilerek sosyal donatı alanlarının arttırıldığı, ayrıca plan değişikliği ile önerilen ek nüfusun ihtiyacı olan sosyal donatı alanı ihtiyacının nerede ve nasıl karşılanacağına ilişkin gerekli araştırma ve analizlerin yapıldığı, planların çevresi ile uyumlu, arazi kullanım dengelerini bozmayacak şekilde hazırlandığı, bu nedenlerle çevre imar bütünlüğünün bozulmadığı, dava konusu imar planlarında şehircilik ilkeleri, planlama esasları ve kamu yararına
 aykırılık bulunmadığı sonucuna ulaşıldığı gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -206,6 +224,8 @@ aykırılık bulunmadığı sonucuna ulaşıldığı gerekçesiyle davanın redd
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Danıştay Altıncı Dairesinin temyize konu 07/02/2024 tarih ve E:2022/3869, K:2024/646 sayılı kararının ONANMASINA …
 
 ## Danıştay 6. D. 2019/17061 E., 2023/8593 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043781400)
 
 Karabük ili, Safranbolu ilçesi, … Köyü, … ada … ve … sayılı parselleri kapsayan alanda … tarih ve … sayılı belediye meclisi kararıyla onaylanan 1/5000 ölçekli nazım imar planı ve 1/1000 ölçekli uygulama imar plan değişikliğinin iptali istenilmiştir.
 

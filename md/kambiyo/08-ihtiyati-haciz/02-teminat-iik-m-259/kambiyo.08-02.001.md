@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2024/9144 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1105782600)
+
 Davacı vekili dava dilekçesinde; davalı ...'ın borcuna karşılık ... Bankası Ardahan Şubesine ait çek yaprağını 400.000,00TL borçlu olduğunu Ardahan İlinde yazmak ve imza etmek suretiyle ...'e teslim ettiğini, ilgili çek üzerinde çek bedelinin ...'e ödenmesi gerektiği belirtildiğini, aralarında vardıkları anlaşmaya göre ödenmesi için kararlaştırılan tarihin ayrıca 06.10.2019 tarih olarak yazıldığını, çekin ödeme günü olan 06.10.2019 tarihinde davalı ...'ın çek hamili ve alacaklı olan ...'i arayarak kendisine biraz süre tanımasını, parayı henüz denkleştirmediğini söyleyerek oyaladığını, bu sebeple çekin 31.10.2019 tarihinde ... tarafından ...
 
 …
@@ -39,6 +41,8 @@ VI.SONUÇ: Yukarıda açıklanan nedenlerle, davacı-birleşen davada davalı ve
 
 ## Yargıtay 12. HD 2019/439 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/481308700)
+
 Alacaklı tarafından borçlu aleyhine kambiyo senetlerine mahsus haciz yoluyla başlatılan takipte, şikayetçi üçüncü kişi ...'nın, borçlunun şikayetçi nezdindeki nakdi teminat ve teminat mektuplarının borçluya iade aşamasında borç miktarı kadarına ihtiyati haciz konulduğunu, ancak teminat mektuplarının riskin doğmasıyla nakde dönüştürülebileceğini, ayrıca 4734 sayılı Kamu İhale Kanunu'nun 34/c maddesi gereğince İdare'ce alınan teminatların haczedilemeyeceğini ileri sürerek haczin iptali istemiyle icra mahkemesine başvurduğu, mahkemece, takibin tarafı olmayan 3. kişinin haczedilmezlik iddiasında bulunamayacağı, 89/1 haciz ihbarnamesine karşı, borçlunun alacağı varsa haciz konulması yoksa itiraz edilmesi gerektiğinden bahisle şikayetin reddine karar verildiği, kararın şikayetçice temyizi üzerine Dairemizce onandığı görülmüştür.
 
 …
@@ -46,6 +50,8 @@ Alacaklı tarafından borçlu aleyhine kambiyo senetlerine mahsus haciz yoluyla 
 SONUÇ : Şikayetçinin karar düzeltme isteminin kabulü ile Dairemizin 12.02.2018 tarih ve 2016/27625 E. - 2018/1144 K. sayılı onama ilâmının kaldırılmasına …
 
 ## Yargıtay 11. HD 2016/7925 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/273524700)
 
 Mahkemece, tüm dosya kapsamına göre; ihtiyati haciz talep dilekçesinin sonuç kısmında borçlu ...'e yönelik talep bulunmadığı, borçlu ...’in müteselsil kefil olduğu sözleşmede çek garanti tutarı ile ilgili müteselsil kefile yönelik hüküm bulunmadığı, diğer borçlular yönünden ihtiyati haciz şartlarının oluştuğu gerekçesiyle borçlu ... yönünden talebin reddine, borçlu ... yönünden talebin kısmen kabulüne ve diğer borçlular yönünden ihtiyati haciz talebinin kabulüne karar verilmiştir.
 
@@ -56,6 +62,8 @@ Bu açıklamalar uyarınca somut olaya gelindiğinde, ihtiyati haciz talep eden 
 SONUÇ: Yukarıda açıklanan nedenlerle ihtiyati haciz talep eden (alacaklı) vekilinin temyiz itirazlarının kabulü ile hükmün ihtiyati haciz talep eden (alacaklı) yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2015/5640 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/400580700)
 
 Mahkemece, ihtiyati haciz kararının 18/07/2014 tarihli olduğu, 02/09/2014 tarihinde ihtiyati haciz kararının öğrenildiği belirtilmekle itirazın İİK'nın 265. maddesi gereğince süresinde bulunduğu, itirazın İİK'nın 265. maddesindeki koşulları taşımadığı gerekçesiyle; ihtiyati hacze itirazların reddine karar verilmiştir.
 
@@ -70,6 +78,8 @@ SONUÇ : Yukarıda (1) numaralı bentte yazılı nedenlerle ihtiyati haciz karar
 
 ## Yargıtay 11. HD 2012/16782 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1064224300)
+
 Davacı vekili, müvekkili bankanın borçlu ...'dan 2.408.235,66 TL nakit ve 424.360,00 TL gayri nakit alacakları olmak üzere toplam 2.832.595,66 TL alacaklı olduğunu, borç ödenmediğinden alacağı karşılayacak şekilde ihtiyati haciz kararı verilmesini talep etmiştir.
 
 …
@@ -83,6 +93,8 @@ Mahkemece,dosya üzerinde yapılan inceleme sonucu; borçlu ... adına açılmı
 SONUÇ:Yukarıda açıklanan nedenlerle ihtiyati haciz isteyen vekilinin temyiz itirazlarının kabulü ile kararın ihtiyati haciz isteyen yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2011/8731 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/810320300)
 
 Mahkemece, Ankara 3. Asliye Ticaret Mahkemesinin 2008/444 E, 2010/656 K.
 
@@ -126,6 +138,8 @@ HMK'nın 353/1.b.1 ve İİK'nın 265/son maddeleri uyarınca, ihtiyati haciz tal
 
 ## İstanbul BAM 44. HD 2026/280 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196149100)
+
 Dava haksız ihtiyati hacizden kaynaklanan maddi tazminat istemine ilişkindir.
 
 Davacı vekili; taraflar arasında 18/06/2019 tarihli faktoring sözleşmesi bulunduğunu, sözleşme kapsamında 31/10/2019 tarihli , lehtarı davacı keşidecisi ... Elektronik olan 90.000 TL bedelli çekin temlik edildiğini , davalının 600.000 TL bedelli bono imzalattığını, davalının çek keşidecisinin mali sıkıntıda olduğu gerekçesiyle hesabı kat ettiğini bildirip çek bedelinin ödenmesini ihtar edip, bu bonoya dayanarak ihtiyati haciz kararı alarak takibe konu edildiğini, icra tehdidi altında davalıya 26/08/2019 tarihinde 90.000 TL ödediğini, ihtiyati haciz talebinin haksız olduğu bonoya dayalı işlem yapamayacağı belirtilerek ihtiyati haciz kararına aynı mahkeme nezdinde 29.08.2019 tarihinde itiraz edildiğini, beyanla oluşan maddi zararın tazmini için şimdilik 22.000.00 TL tazminatın 20/08/2019’dan itibaren ticari avans faiziyle tahsilini talep etmiştir.
@@ -142,6 +156,8 @@ Usûl ve yasaya uygun İstanbul 9. Asliye Ticaret Mahkemesi'nin 01/11/2023 tarih
 
 ## İstanbul BAM 44. HD 2026/177 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192720500)
+
 İlk derece mahkemesi tarafından 217.350-TL bakiye çek bedelinden kaynaklı alacağın %25'i oranında teminat alınmak suretiyle ihtiyati haciz kararının verildiği, kanuni süresi içerisinde itiraz eden vekilinin mahkemenin yetkili olmaması nedeni ile ihtiyati haciz kararının kaldırılmasını talep ettiği, ilk derece mahkemesinin yetki itirazının kabulüne karar verdiği, ihtiyati haciz talep eden vekili tarafından yukarıda yazılı sebeplerle istinaf kanun yoluna başvurulduğu görülmüştür. Dosyanın tetkikinde; ... Bankası Adana-Kuruköprü şubesi, keşide yeri Adana olan, ... çek numaralı, 20.09.2025 keşide tarihli, 230.000-TL bedelli çeke dayalı olarak ihtiyati haciz kararının verildiği görülmekle İİK'nın 258. maddesi gereğince ihtiyati hacze 50. maddeye göre yetkili mahkeme tarafından karar verilmesi mümkün olup kambiyo senetlerine bağlı alacaklar aranacak borçlardan olduğundan (6102 sayılı TTK'nın 755, 796. maddeleri gereğince) götürülecek borçlar hakkında uygulanabilen TBK’nın 89/1 maddesi bu alacaklar hakkında uygulanamayacaktır.
 Ayrıca ihtiyati hacze konu çekin bankaya ibraz edilmesi sonrasında çekin arkasına karşılıksız kaşesinin vurulmuş olmasının çeki aranacak borç olmaktan çıkararak götürülecek borç haline getirmeyeceği, böyle bir durumda TBK'nın 89/1. maddesi uyarınca alacaklının yerleşim yeri mahkemesinin ihtiyati haciz kararı verilmesi hususunda yetkili hale gelmeyeceği de nazara alınmalıdır. Türk Ticaret Kanunu'nun 781/2. maddesine göre, çekte açıklık yoksa muhatabın ticaret unvanı yanında gösterilen yer ödeme yeri sayılmakta olup böyle bir açıklık ve başka bir kayıt da yoksa, çek muhatabın merkezinin bulunduğu yerde ödenir ve düzenlenme yeri gösterilmemiş olan çek, düzenleyenin adı yanında yazılı olan yerde düzenlenmiş sayılır. Bu açıklamalara göre, çekten kaynaklanan borcun alacaklısı, borçlunun yerleşim yerinde, çekin keşide yerinde veya ödeme yerinde ihtiyati haciz talebinde bulunabilecektir.
 Yukarıda belirtilen açıklamalar ışığında somut olaya bakıldığında; ihtiyati hacze konu çekin keşide/ödeme yeri ile itiraz eden borçlunun yerleşim yerinin Adana olduğu, itiraz eden yönünden taraf olmadığı faktoring sözleşmesindeki yetki şartının uygulanamayacağı, dolayısıyla ilk derece mahkemesinin yetkisine yönelik itirazın yerinde olduğu anlaşılmıştır. Böylece itiraz eden yönünden yetki itirazının kabul edilmesinde isabetsizlik görülmemiştir. Saptanan hukuksal durum kapsamında; HMK'nın 355. maddesi gereğince istinaf sebepleriyle sınırlı olarak yapılan inceleme sonucunda ilk derece mahkemesi kararında usul ve esas yönünden hukuka aykırılık bulunmadığı anlaşılmakla, yapılan inceleme neticesinde ihtiyati haciz talep eden vekilinin istinaf başvurusunun HMK'nın 353/1-b/1. maddesi gereğince esastan reddine karar verilmesi gerektiği kanaat ve sonucuna varılarak aşağıdaki hüküm kurulmuştur.
@@ -152,6 +168,8 @@ Usûl ve yasaya uygun İstanbul 6. Asliye Ticaret Mahkemesi'nin 19/11/2925 tarih
 
 ## İstanbul BAM 4. HD 2025/2335 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1148862000)
+
 …
 
 : İnceleme, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun(HMK) 355. maddesi gereğince istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır. Dava; Haksız haciz sebebiyle maddi tazminat istemine ilişkindir.Dosya kapsamından davalının bonoya dayalı ihtiyati haciz talep ettiği, İcra takibine konu edilen bono incelendiğinde 11/01/2014 tanzim tarihli olup ödeyecek kısmında ... ve ... Tic AŞ nin yer aldığı lehtarın ... olduğu ödeme tarihinin 30/11/2014 olup, bedelinin 300.000 TL olduğu ve senet metninde bedelin nakden alındığına dair kayıt olduğu, Açılan menfi tespit davası sonunda İstanbul 18. Asliye Ticaret Mahkemesi'nin 04/10/2018 tarih, 2016/1220 E. - 2018/1068 K sayılı kararı ile "Davacının davasının kabulü ile; davacı şirketin İstanbul ...İcra Müdürlüğüne ait ... Esas sayılı dosyadan dolayı takibe konulan 11/01/2014 keşide tarihli 30/11/2014 vade tarihli 300.000 TL lik bonodan dolayı davalıya borçlu olmadığının tespitine, davacının kötü niyet tazminat talebinin reddine," karar verildiği ve kararın istinaf kanun yolundan geçerek kesinleştiği görülmüştür.
@@ -161,6 +179,8 @@ Uyuşmazlığa, olay tarihinde yürürlükte bulunan 6098 Sayılı TBK'nun 50. m
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davacı vekilinin istinaf talebinin yukarıda açıklanan sebeplerle KABULÜ ile, İstanbul 16. Asliye Ticaret Mahkemesi'nin 2022/648 Esas 2023/750 Karar sayılı, 26/12/2023 günlü kararının 6100 Sayılı HMK'nın 353/1-a/6. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 14. HD 2025/1599 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177436000)
 
 İlk Derece Mahkemesince, ihtiyati hacze itirazın değerlendirdiği 13.08.2025 tarihli ek kararla; "...Mahkememizce ihtiyati haciz kararına itiraza ilişkin talebin mürafaalı olarak incelenmesine karar verilmiş, duruşma günü verilerek taraflara tebliğ edilmiştir.Mahkememizin 13.08.2025 tarihli mürafaa duruşmasında taraf vekilleri hazır bulunmuştur.Müterrizler vekil 13.08.2025 tarihli celsede :'' itiraz dilekçemizi tekrar ediyoruz, yetkili mahkeme yeri Bursa mahkemeleridir, müvekkil mal kaçıracak değildir, ihtiyati haciz kararı verilmesi yerinde değildir, ihtiyati haciz kararı kaldırılsın dedi talep ederiz'' şeklinde beyanda bulunmuştur.İhtiyati haciz talep eden vekili itiraz eden borçlunun itirazları yerinde değildir, çek bankaya ibraz edilerek karşılıksız çıkmıştır , bu nedenle götürülecek borç haline getirilmiştir , yetki konusundan mahkeme yetkilidir , bölge adliye mahkemesi ve Yargıta'ın emsal kararları bu yöndedir dedi ' şeklinde beyanda bulunmuştur.Tüm dosya kapsamından; Davacı şirket ...
 
@@ -178,6 +198,8 @@ HMK'nın 353/1.b.2 ve İİK'nın 265/son maddeleri uyarınca alacaklı vekilinin
 
 ## Sakarya BAM 7. HD 2025/1446 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1172979700)
+
 İlk derece mahkemesince yapılan yargılama ve tüm dosya kapsamı birlikte değerlendirildiğinde; " ... İhtiyati hacze itiraz eden vekilince yapılan ihtiyati hacze itirazın kabul ile, Mahkememizce daha önce konulan 06/06/2025 tarihli ihtiyati haciz kararının tüm neticeleri ile birlikte kaldırılmasına...
 
 …
@@ -186,6 +208,8 @@ HMK'nın 353/1.b.2 ve İİK'nın 265/son maddeleri uyarınca alacaklı vekilinin
 Hukuk Dairesi'nin 18/10/2016 tarihli 2016/11681 - 8209 sayılı ve 10/03/2008 tarihli 2008/2289 - 2938 sayılı ilamları).
 
 ## Adana BAM 9. HD 2025/1411 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157517400)
 
 Dava, ihtiyati hacze itirazın reddi kararının kaldırılması talebine ilişkindir.
 

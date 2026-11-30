@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 4. CD 2024/6026 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1050022600)
+
 Sanık savunması, bilirkişi raporu, tutanaklar, sanığın adli sicil kaydı ve tüm dosya kapsamı bütün olarak değerlendirildiğinde; sanığın Olay ve Olgular bölümünden anlatıldığı şekliyle üzerine atılı imar kirliliğine neden olma suçunu işlediği hususunun sabit olduğu, Gaziemir Belediye Başkanlığının cevabi yazısı ile sanığın yapı kayıt belgesi almak için başvuruda bulunduğu ancak yapı kayıt belgesinde bildirilen toplam yapı alanının yapı tatil zaptında belirtilen metrekare bilgilerinin toplamını kapsamadığının bildirildiği, sanığın imara aykırı yapıyı eski haline getirmediği ve mahkumiyetine dair Mahkemenin takdir ve gerekçesinde hukuka aykırılık bulunmadığı anlaşıldığından sanığın temyiz sebepleri yerinde görülmemiştir.
 
 …
@@ -29,6 +31,8 @@ Sanık savunması, bilirkişi raporu, tutanaklar, sanığın adli sicil kaydı v
 Gerekçe bölümünde açıklanan nedenlerle Yerel Mahkemenin kararında sanık tarafından öne sürülen temyiz sebepleri ve dikkate alınan sair hususlar yönünden herhangi bir hukuka aykırılık görülmediğinden temyiz sebeplerinin reddiyle HÜKMÜN, Tebliğname'ye uygun olarak, oy birliğiyle ONANMASINA …
 
 ## Yargıtay 6. HD 2024/4372 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1121330700)
 
 Davacılar vekili; müvekkilleri ile davalılardan... İnş. San. ve Tic.
 
@@ -48,6 +52,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacıların temyiz itirazlarının ka
 
 ## Yargıtay 6. HD 2024/4220 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1111984200)
+
 Mahkemece, arsa payı karşılığı inşaat sözleşmesinin feshi ve tapu iptal tescil davasında, yapılan imalat %85 seviyesinde olduğundan yükleniciden bağımsız bölüm satın alan davalılar adına olan tapuların iptaline karar verilmesinin hakkaniyete aykırı olacağı, davacı arsa sahibinin, taşınmazın imara uygun hale getirilmesi ve maddi zararlarına ilişkin olarak halefiyet kaidelerine göre kat maliklerine karşı ayrıca dava açabileceği gerekçesiyle davanın reddine karar verilmiştir.
 
 …
@@ -57,6 +63,8 @@ Mahkemece, arsa payı karşılığı inşaat sözleşmesinin feshi ve tapu iptal
 Somut olayda Dairemizin hükmüne uyulan bozma ilamında öncelikle imalatın seviyesinin tespitinin yapılması,yapılan inşaatın yasal olup olmadığının belirlenmesi, getirilen seviye itibariyle fesih talebinin ileri ya da geriye etkili olup olmayacağının değerlendirilmesi gerektiği açıklanmıştır. Mahkemece bozmaya uyulmasından sonra alınan ilk bilirkişi raporunda ek rapordaki açıklamalara göre imalat %67 olarak belirlenmiş, ikinci raporda %90 olduğu açıklanmış, iki rapor arasındaki çelişki bulunmakta ise de mahkemece ilk bilirkişilerin raporunun “özensiz” olduğu gerekçesi ile dikkate alınamayacağı kabul edilip, sonradan belediye tarafından iptal edilerek hiçbir geçerliliği kalmadığı anlaşılan 06.04.2010 tarihli 2010/3-8 numaralı Yapı Tatil Tutanağına göre seviyenin %90 olduğunun kabulü ile davanın reddine karar verilmiştir. Bu değerlendirme ve kabule göre bozma gereği yerine getirilmemiş olup diğer taraftan imara aykırı yapılan iskanı alınmamış binanın bitmiş olduğunun kabulü de doğru olmamıştır.
 
 ## Yargıtay 6. HD 2024/3062 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108995600)
 
 Davalılar vekilleri, davaların reddini istemişlerdir.
 
@@ -74,6 +82,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, asıl ve birleşe
 
 ## Yargıtay 3. HD 2024/691 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1011150400)
+
 Davacı vekili; davacı adına kayıtlı taşınmaza yapı kayıt belgesi ile su aboneliği tesis edildiğini, Anamur Belediye Başkanlığının 04.04.2019 tarihinde söz konusu yapıyı 3194 sayılı İmar Kanunu hükümlerine göre mühürlediğini ve akabinde yapı hakkında yıkım kararı verdiğini, bu kararlar hakkında idare mahkemesinde idari işlemin iptali davaları açtıklarını, derdest olan davalarda kesinleşmiş nihai bir kararın bulunmadığını, yürütmeyi durdurma kararının da bulunmadığını, buna rağmen müvekkilinin içme suyunun 27.09.2019 tarihinde davalı idareye bağlı ekiplerce kesildiğini, içme suyunun kesileceğine dair herhangi bir tebliğ yapılmadığını, müvekkilin borcunun bulunmadığını belirterek, taşınmazın su aboneliğine yapılan haksız müdahalenin men'ine karar verilmesini talep etmiştir.
 
 …
@@ -90,6 +100,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 4. CD 2023/22160 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/971936900)
+
 Suça konu yerde bulunan A, B, C bloklarda 17, 18, 19, 20 numaralı bağımsız bölümlerde (bloklardaki dörder adet dubleks dairelerde) onaylı projeye aykırı olarak eklemeler yaptıklarının anlaşılması, ilgili Bakanlıktan dosyaya sunulan yazıda 10 adet bağımsız bölüme ait yapı kayıt belgesinin dava konusu yere ilişkin olduğu ancak, 2 adet bağımsız bölüm için hala yapı kayıt belgesinin alınmadığı bilgisinin yer alması karşısında, 7143 sayılı Kanunla eklenen 3194 sayılı İmar Kanunu'nun geçici 16 ncı maddesi gereğince, Çevre ve Şehircilik Bakanlığından gelen tüm ruhsata aykırı bölümlere ilişkin bilgiler ile kaçak yapı tespit tutanağındaki tespitler karşılaştırılıp, A, B, C bloklarda ruhsata aykırı yapı oluşturulan tüm bölümlerle ilgili usulüne uygun yapı kayıt belgesi alınıp alınmadığının tereddüde yer vermeyecek şekilde saptanması, sanıkların aşamalardaki savunmalarında bağımsız bölümleri 2006 yılında sahiplerine teslim ettiklerini söylemeleri karşısında, tadilatların hangi tarihte yapıldığının usulünce tespit edilerek sonucuna göre sanıkların hukuki durumlarının tespit gerektiği gözetilmeksizin, eksik incelemeyle yazılı şekilde hüküm kurulması nedeniyle hukuka aykırılık görülmüştür.
 
 …
@@ -98,6 +110,8 @@ Gerekçe bölümünde açıklanan nedenle Yerel Mahkemenin kararına yönelik sa
 
 ## Yargıtay 4. CD 2023/20237 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/929168100)
+
 Sanık savunması, ... Çevre, Şehircilik ve İklim Değişikliği İl Müdürlüğü'nün 3120945 sayılı yazı içeriği ve ekinde bulunan yapı kayıt belgesi ile fotoğraflar, ... Yapı Kontrol Müdürlüğü'nün suça konu kaçak yapının yapı kayıt belgesi ile örtüştüğüne dair 14.03.2022 tarihli yazı içeriği ve tüm dosya kapsamı bütün olarak değerlendirildiğinde Yerel Mahkemenin inanç ve takdirinde hukuka aykırılık görülmemiştir.
 
 …
@@ -105,6 +119,8 @@ Sanık savunması, ... Çevre, Şehircilik ve İklim Değişikliği İl Müdürl
 Gerekçe bölümünde açıklanan nedenlerle Yerel Mahkemenin kararına karşı öne sürülen temyiz sebepleri ve dikkate alınan sair hususlar yönünden herhangi bir hukuka aykırılık görülmediğinden katılan vekilinin temyiz sebeplerinin reddiyle HÜKMÜN, Tebliğname'ye uygun olarak, oy birliğiyle ONANMASINA …
 
 ## Yargıtay 4. CD 2023/18922 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/930324800)
 
 Yerel Mahkemece sanık hakkında imar kirliliğine neden olma suçundan 5237 sayılı Kanun'un 184 üncü maddesinin birinci fıkrası ve 62 nci maddesi uyarınca 10 ay hapis cezası ile cezalandırılmasına karar verilmiştir.
 
@@ -118,6 +134,8 @@ Gerekçe bölümünde açıklanan nedenlerle Yerel Mahkemenin kararında sanık 
 
 ## Yargıtay 4. CD 2023/17734 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/922718800)
+
 Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, Mahkemenin yargılama sonuçlarına uygun şekilde oluşan inanç ve takdirine, incelenen dava dosyası içeriğine göre, Çevre ve Şehircilik İl Müdürlüğünün yazıları ekinde sanığın aldığı yapı kayıt belgesinin gönderildiği ve yapı kayıt belgesine konu binanın, suça konu edilen bina olduğunun anlaşılmış olması karşısında, düşme kararı verilmesine ilişkin Mahkemenin takdir ve gerekçesinde hukuka aykırılık görülmediğinden O yer Cumhuriyet savcısının yerinde görülmeyen temyiz sebeplerinin reddine karar verilmesi gerektiği anlaşılmıştır.
 
 …
@@ -125,6 +143,8 @@ Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, Mahkemenin y
 Gerekçe bölümünde açıklanan nedenlerle, Yerel Mahkemenin kararında O yer Cumhuriyet savcısı tarafından öne sürülen temyiz sebepleri ve dikkate alınan sair hususlar yönünden herhangi bir hukuka aykırılık görülmediğinden temyiz sebeplerinin reddiyle hükmün, Tebliğname'ye uygun olarak, oy birliğiyle ONANMASINA …
 
 ## Yargıtay 4. CD 2023/15395 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/890220800)
 
 Sanık tarafından dosyaya sunulan yapı kayıt belgelerinin iş bu davaya konu binanın 7 nolu bağımsız bölümüne ilişkin olmadığı, aynı binanın 9 ve 10 numaralı bağımsız bölümlerine ilişkin oldukları anlaşılmakla, öncelikle suça konu yere ilişkin olarak yapı kayıt belgesi düzenlenip düzenlenmediği araştırılarak, düzenlenmiş olması durumunda söz konusu yapı kayıt belgesinin ruhsata aykırı ilavenin tamamını kapsayıp kapsamadığı ilgili belediyeden sorularak sanığın hukuki durumunun yeniden değerlendirilmesi zorunluluğunun gözetilmemesi, …
 
@@ -136,6 +156,8 @@ Gerekçe bölümünün (B) bendinde açıklanan nedenlerle Yerel Mahkemenin kara
 
 ## Yargıtay 4. CD 2023/12595 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/890163400)
+
 Suça konu taşınmazın, 3621 sayılı Kanunu'nun 15 inci maddesi kapsamında değerlendirilerek yapı ruhsatı alınması ve inşa edilmesinin mümkün olmadığına ilişkin 19.09.2014 tarihli bilirkişi raporunun dosyada bulunması, 3194 sayılı Kanun'da, 7143 sayılı Kanun’un 16 ncı maddesinde ve Çevre ve Şehircilik Bakanlığı yapı kayıt belgesi verilmesine ilişkin usul ve esasların 8 inci maddesinde tahdidi olarak sayılan ve yapı kayıt belgesi verilemeyecek olan yerlerden olmadığının anlaşılması, 3621 sayılı Kanun'un 4 üncü ve 15 inci maddeleri ile 5 inci maddesinin birinci fıkrası doğrultusunda eylemin 3621 sayılı Kanun'a aykırılık oluşturup oluşturmayacağı hususu değerlendirilerek, sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken, yapı kayıt belgesi alındığı gerekçesiyle yazılı şekilde kamu davasının düşmesine karar verilmesi hukuka aykırıdır.
 
 …
@@ -144,6 +166,8 @@ Gerekçe bölümünde açıklanan nedenlerle Yerel Mahkemenin kararına yönelik
 
 ## Yargıtay 12. CD 2023/3486 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/955065200)
+
 Hükümden sonra 18.05.2018 tarih ve 30425 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 7143 sayılı Kanun'un 16 ncı maddesi ile 3194 sayılı İmar Kanununa eklenen geçici 16 ncı maddesi ile imar barışına yönelik yapılan düzenleme karşısında, sanığın hukuki durumunun yeniden takdir ve tayininde zorunluluk bulunması, bozmayı gerektirmiştir.
 
 …
@@ -151,6 +175,8 @@ Hükümden sonra 18.05.2018 tarih ve 30425 sayılı Resmi Gazete'de yayımlanara
 Gerekçe bölümünde (A ve B) bentlerinde açıklanan nedenlerle Bodrum 6. Asliye Ceza Mahkemesinin, 22.01.2016 tarihli ve 2015/258 Esas, 2016/79 Karar sayılı kararına yönelik katılan vekilinin ve sanık müdafiinin temyiz istekleri yerinde görüldüğünden hükmün, 1412 sayılı Kanun’un 321 inci maddesi gereği, Tebliğname’ye kısmen uygun olarak, oy birliğiyle BOZULMASINA …
 
 ## Yargıtay 6. HD 2023/2615 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/925669700)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda;asıl davanın kabulüne, birleşen davanın kısmen kabulüne karar verilmiştir.
 
@@ -172,6 +198,8 @@ Temyiz olunan Mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 6. HD 2023/2602 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/925897300)
+
 Davacı vekili dava dilekçesinde; müvekkilleri ile davalılardan .... San. ve Tic. A.Ş. arasında Zeytinburnu ....
 
 …
@@ -188,6 +216,8 @@ Netice itibariyle, İmar Kanununa eklenen geçici 16. madde ile getirilen düzen
 İlk Derece Mahkemesi kararının temyiz eden davacılar yararına BOZULMASINA …
 
 ## Yargıtay 6. HD 2023/777 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/894422500)
 
 Davacı vekili dava dilekçesinde özetle; taraflar arasında 12.05.2008 tarihli sözleşme imzalandığını, ruhsatların 17.07.2008 tarihinde alındığını, sözleşme ve eki uygulama projesine uygun imalat yapılırken davalı tarafından onaylı proje ve ruhsatlara aykırı bir kısım imalatlar ile sözleşme ve eki teknik şartnamede yer almayan ancak proje ve ruhsatlara aykırılık arz etmeyen bir kısım ilave işlerin daha yapılmasının talep edildiğini, müvekkilinin gerçekleştirdiği bu imalatların ruhsat ve eklerine aykırı olduğundan, hakedişlere yansıtılamadığını, müvekkilinin idarenin talimatı ile ve yapı denetim şirketinin onayı ile proje tadilatı gerektiren sözleşme dışı imalat yanında proje ve ruhsat tadilatı gerektirmeyen sözleşme dışı imalatları sözleşme süreci içerisinde gerçekleştirdiğini, sözleşme dışı imalatların projeye aykırı olan kısmının kesin hesaba davalı tarafın isteği üzerine katılmadığını, kesin hesaba katılmayan projeye aykırı olarak yaptırılan imalatların tadil projesinin 05.03.2010 tarihinde onaylandığını, bu alanların denetim şirketinin gözetiminde idarenin talimatı ile oluşturulmasına rağmen mimari projede yer almadığını, müvekkilinin gerçekleştirdiği sözleşme dışı imalatlar
 nedeni ile vekaletsiz iş görme hükümlerine göre talep hakkı olduğunu, ileri sürerek fazlaya ilişkin haklar saklı kalmak kaydı ile 500.000,00 TL'nin 18.08.2010 tarihinden itibaren avans faizi ile birlikte ödenmesini talep etmiştir.
@@ -207,6 +237,8 @@ Temyiz olunan Mahkeme kararının temyiz eden taraflar yararına BOZULMASINA …
 
 ## Yargıtay 6. HD 2022/5546 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/849685100)
+
 Davacı vekili dava dilekçesinde, müvekkili ile davalı arasında akdedilen asıl ve ek sözleşmeler gereği davalıya ait arsa üzerinde inşaat yaparak teslim ettiğini, bağımsız bölümlerin kullanılmaya başlandığı halde bedelin bir kısmının ödenmediğini ileri sürerek, davalı tarafından yapılan feshin haksızlığının ve geçersizliğinin tespitine, 1.744.650,73 TL hakediş bedelinden fazlaya ilişkin talep ve dava hakları saklı kalmak kaydıyla şimdilik 60.000,00 TL alacağın işlemiş ve işleyecek reeskont faiziyle birlikte tahsiline karar verilmesini talep ve dava etmiş, birleşen davada ise; ek işlerden kaynaklanan 346.921,42 TL iş bedelinin 14.06.2005 tarihinden itibaren işleyecek ticari avans faizi ile birlikte tahsili dava konusu edilmiştir.
 
 …
@@ -225,6 +257,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı-karşı da
 
 ## Yargıtay 3. HD 2021/9989 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/700718200)
+
 Davacı, davalı ...'ın müteahhit, diğer davalıların murisi...'ın arsa sahibi olarak imzaladıkları kat karşılığı inşaat sözleşmesi ile inşa edilen taşınmazdaki müteahhidin payına düşen 8 nolu daireyi davalı müteahhit ... ile yapmış olduğu Beyoğlu 32. Noterliğinin 23584 numaralı 09.07.1998 tarihli Gayrimenkul Satış Vaadi Sözleşmesi ile satın aldığını, bina inşaatının bitimi ile arsa payının tapuda devir ve ferağ edileceğinin davalı ... tarafından taahhüt edildiğini, müteahhidin daireyi kararlaştırıldığı gibi kaba inşaat halinde teslim ettiğini ancak imar mevzuatını ihlal ederek, binayı kaçak yapı durumuna soktuğundan iskan iznini alamadığını ve kat mülkiyetine geçilemediğini, davalı müteahhide defalarca müracaat etmesine rağmen dairenin tapusunun devredilmemesi üzerine davalı müteahhit ve diğer davalı arsa sahipleri aleyhine İstanbul 6.
 
 …
@@ -242,6 +276,8 @@ Mahkemece, bozma ilamına uyularak, davanın reddine karar verilmiş; hüküm, d
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacının sair temyiz itirazlarının reddine, 2. bentte açıklanan nedenlerle hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 5. HD 2021/9366 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/687635500)
 
 Mahkemece, dava konusuna ilişkin 09/11/2018 düzenleme tarihli Yapı Kayıt Belgesi alındığı ve dava konusuz kaldığı gerekçesiyle karar verilmesine yer olmadığına karar verilmiş, davacı vekili kararı temyiz etmiştir.
 

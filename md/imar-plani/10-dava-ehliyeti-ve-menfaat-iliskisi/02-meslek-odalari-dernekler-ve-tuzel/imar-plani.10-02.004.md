@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2019/12803 E., 2023/9320 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043560900)
+
 Ankara Büyükşehir Belediye Meclisinin … tarih ve … sayılı kararı ile onaylanan Ankara ili, Mamak ilçesi, Yeni Mamak KDGPA Güney 10. Etap 1/5000 ölçekli Nazım İmar Plan Değişikliği ile … tarih ve … sayılı kararı ile onaylanan Yeni Mamak KDGPA Güney 10.
 
 …
@@ -49,6 +51,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine yönelik olarak yapılan istin
 
 ## Danıştay 6. D. 2023/1265 E., 2023/7483 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1024552000)
+
 …
 
 ... İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararda; 2577 sayılı İdari Yargılama Usulü Kanununun 53. maddesinde tahdidi olarak sayılan hallerin gerçekleşmesi durumunda tarafların yargılamanın yenilenmesi isteminde bulunabilecekleri ve esas kararı veren mahkemece bu istemin görüşülerek karara bağlanacağı kural altına alınmış olup, müdahil Çevre, Şehircilik ve İklim Değişikliği Bakanlığının ileri sürdüğü hususlara yargılamanın yenilenmesi sebepleri arasında yer verilmediği anlaşıldığından, yeniden yargılama yapılmasını gerektirecek hukuki bir sebep bulunmadığı sonucuna varılmıştır.
@@ -70,6 +74,8 @@ Yukarıda özetlenen gerekçeyle yargılamanın yenilenmesi isteminin reddine il
 
 ## Danıştay 6. D. 2019/16542 E., 2023/6752 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008746800)
+
 Davalı … Büyükşehir Belediye Başkanlığı tarafından: Davacı mesek odasının davayı açmakta meşru ve güncel bir menfaati bulunmadığından davanın ehliyet yönünden reddi gerektiği, 2577 sayılı İdari Yargılama Usulü Kanununa aykırı olarak yapılan keşif ve bilirkişi incelemesine, davacıyı temsilen teknik personel …'ın ve Ankara Şubesi Sekreteri …'ın katıldığı, bu nedenle keşfin yenilenmesi gerektiği, dava konusu parselde mevcutta yer alan binanın TRT stüdyosu olarak kullanıldığı, davacı TMMOB Mimarlar Odası tarafından söz konusu binanın korunması gerekli kültür varlığı olarak tescilinin sağlanması istemiyle Kültür ve Turizm Bakanlığı Ankara 1 nolu Kültür Varlıklarını Koruma Bölge Kurulu Müdürlüğüne başvuruda bulunulduğu, ancak kurulun … tarih ve … sayılı kararı ile yapının korunacak eser olarak tesciline gerek olmadığı kararı verildiği, müdahiller tarafından yapılan plan değişikliği teklifinin Ankara Büyükşehir Belediye Meclisinin … tarih ve …
 
 sayılı kararıyla emsal değeri 2.00 olmak üzere tadilen onaylanarak 13/12/2016 tarihinden itibaren 1 ay süreyle ilana çıkarıldığı, davacı tarafından askı süresinde itirazda bulunulmadığından imar planının kesinleştiği, dava konusu işlemde herhangi bir hukuka aykırılık bulunmadığı, bu nedenle dava konusu işlemin iptali yolundaki kararın bozulması gerektiği ileri sürülmüştür.
@@ -84,6 +90,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2020/6291 E., 2023/6264 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1004352500)
+
 İdare Mahkemesince; dosyanın ve konuya ilişkin mevzuat hükümlerinin birlikte değerlendirilmesinden, yapıların ruhsat ve eklerinin gerekli kıldığı her uzmanlık alanında fenni mesullerin olması, yapıların projelerinin hazırlanması hangi uzmanlık alanına giriyorsa fenni mesuliyetin aynı meslek grubu elemanlarınca yürütülmesi gerektiği; uzmanlık konularına göre mimarların, mühendislerin ve fen adamlarının proje hazırlayabileceği ve projelerin uygulama sorumluluğunu üstlenebileceği; yapıların elektrik tesisatlarıyla ilgili plan ve projelerinin çizimi, uygulanması ve sorumluluğu konusunda elektrik mühendisleri her bağlantı gücünde yetkili olduğundan;
 Elektrikle İlgili Fen Adamlarının Yetki ve Sorumlulukları Hakkında Yönetmelikte belirlenen bağlantı gücüne kadar olan yapılarda fen adamının yer aldığı gruba göre plan, proje çizme, uygulama ve sorumluluk alma konusunda yetkili olabileceğinin açık olduğu, dosyada yer alan elektrik tesisatı uygulama projesinde inşaatın elektrik projesi bağlantı gücünün 6880 W (6,8 KW) olarak belirtildiği ve bunun 2. gruba giren elektrik teknikerinin fenni mesul olarak yetkisinde olan sınırın içinde bulunması karşısında, ... ada, ... sayılı parselde bulunan yapının elektrik açısından fenni mesuliyetinin elektrik teknikeri tarafından üstlenilmesi suretiyle verilmiş olan ... tarih ve ... sayılı dava konusu yapı kullanma izin belgesinde hukuka aykırılık bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -96,6 +104,8 @@ Aynı yönetmeliğin fen adamlarının sorumluluğuna ilişkin 5. maddesi; fen a
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin, ... İdare Mahkemesinin ... tarih ve E:... , K:... sayılı kararının 2577 sayılı Kanunun 49. maddesi uyarınca BOZULMASINA …
 
 ## Danıştay 6. D. 2020/8663 E., 2023/3380 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/991678700)
 
 Tarihi eserin fonksiyonunun yıllardır kısıtlandığı, tescilli eserin belediye hizmet alanı olarak ilanının uygun olmadığı ve kamu yararı bulunmadığı, bölge idare mahkemesi idari dava dairesinin kararının bilimsel verilerek dayanmadığı hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
 
@@ -110,6 +120,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin temyize konu ...Bölg
 …
 
 ## Danıştay 6. D. 2021/8365 E., 2023/3259 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1034912300)
 
 …
 
@@ -127,6 +139,8 @@ düzenlendiği ifade edilmekte ise de, aykırılıkların hangi hususları kapsa
 
 ## Danıştay 6. D. 2020/2034 E., 2023/1908 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/986952700)
+
 Davacı, TMMOB Şehir Plancıları Odasının kamu kurumu niteliğinde bir meslek örgütü olduğu ve dava açma ehliyetinin bulunduğu, dava konusu imar planı değişikliği kararlarının hiçbir bilimsel, teknik, nesnel gerekçesinin bulunmadığı, 1/25000 ölçekli 2023 Başkent Ankara Nazım İmar Planının üst ölçekli plan olduğu, dava konusu imar planı değişikliklerinin planı ele alış biçimi ve yaklaşımı, yapılan yetersiz analiz ve sentez çalışmaları ve bütünlükten yoksun planlama kararları bakımından üst ölçekli plan ile çeliştiği, planların kademeli birliktelik ilkesine aykırı olduğu, üst ölçekli planın bölge için belirlediği mekânsal plan kararlarının hiçe sayıldığı, parsel ölçeğinde plan değişikliği yapılmasının planlama ilkelerine aykırı olduğu, dava konusu imar planı değişiklikleri kamu yararı göz ardı edilerek onaylandığından çok fazla sorun barındırdığı, kent bütünü ölçeğinde, gerekli ve yeterli analizler yapılmaksızın gerçekleştirilen böylesi parçacı plan uygulamalarının plan ana kararlarını, sürekliliğini, bütünlüğünü bozucu nitelikte olduğu ve yoğun nüfüs ve konut kullanımı öngörüsünün hangi gerekçelere dayandığı, niçin yoğunluk artışı yapıldığına dair herhangi bir bilimsel ve çevresel
 etüde dayalı teknik gerekçenin olmadığı, plan değişikliği ile oluşturulan yeni kullanımın çevresiyle kurduğu ilişkinin, yapı yoğunluğunun irdelenmediği, yakın çevresindeki ulaşım-dolaşım sistemine etkileri, kent bütününe etkisi ve zorunlu alt yapı alanlarının dağılımına etkileri gibi zorunlu teknik çalışma ve değerlendirmelerin yapılmadığı, plan değişikliğine konu parselin bulunduğu bölgenin mevcut trafik yüküne ilave gelecek trafik yükünün hesaplanmadığı, çevre fonksiyonlarla ilişkilerine ve doğacak altyapı gereksinimlerine ilişkin hiçbir değerlendirmenin yapılmadığı, Mekansal Planlar Yapım Yönetmeliğindeki düzenlemelerin göz ardı edildiği, dava konusu imar planı değişikliğinde nüfus artışının getireceği trafik yükünün, sosyal donatı, otopark ihtiyacı ve altyapı ihtiyacının gözetilmediği, dava konusu işlemin mevzuata, şehircilik ilkeleri, planlama esasları ve kamu yararına aykırı olduğu belirtilerek iptaline karar verilmesi istenilmiştir.
 
@@ -135,6 +149,8 @@ etüde dayalı teknik gerekçenin olmadığı, plan değişikliği ile oluşturu
 Öte yandan, 09/04/2021 tarih ve 3805 sayılı Cumhurbaşkanlığı Kararı ile onaylanan 1/25.000 ve 1/5000 ölçekli nazım ve 1/1000 ölçekli uygulama imar planı değişikliklerine karşı, Danıştay Altıncı Dairesinin E:2021/7444 sayılı dava dosyasında davacı tarafından ve E:2021/7565 sayılı dosyasında da TMMOB Mimarlar Odası Ankara Şubesi tarafından; 20/07/2022 tarihli, 5822 09/04/2021 tarih ve 3805 sayılı Cumhurbaşkanlığı Kararı ile onaylanan 1/25.000 ve 1/5000 ölçekli nazım ve 1/1000 ölçekli uygulama imar planı değişikliklerine karşı da Danıştay Altıncı Dairesinin E:2022/8146 sayılı dosyasında davacı tarafından, E:2022/8091 sayılı dosyasında TMMOB Mimarlar Odası Ankara Şubesi tarafından ve E:2022/7748 sayılı dava dosyalarında da Çankaya Belediye Başkanlığı tarafından açılan davalarda; Danıştay Altıncı Dairesince 23/02/2023 tarihli yürütmenin durdurulması isteminin reddi yolundaki kararların verildiği ve yargılamanın halen devam ettiği anlaşılmaktadır.
 
 ## Danıştay 13. D. 2023/810 E., 2023/1446 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/913765000)
 
 Davacı tarafından, mesleğin ve meslektaşların hak ve çıkarlarını korumak, şehir planları ve uygulamalarının, planlama esaslarına, şehircilik ilkelerine ve kamu yararına uygun yapılmasını denetlemek, bu konudaki eksiklikleri, yanlışlıkları ortadan kaldırmak için gerekli çalışmaları yapmakla yükümlü olduğu, uyuşmazlık bakımından emsal oluşturan kararlar uyarınca sübjektif ehliyetlerinin bulunduğu ileri sürülmektedir.
 
@@ -151,6 +167,8 @@ Bu durumda, kamu kurumu niteliğindeki meslek kuruluşlarının kuruluş kanunla
 2\. 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesi uyarınca …. İdare Mahkemesi'nin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 13. D. 2023/77 E., 2023/687 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/904653000)
 
 Çevre, Şehircilik ve İklim Değişikliği Bakanlığı Toplu Konut İdaresi Başkanlığı’nca (TOKi) 19/09/2022 tarihinde açık ihale usulü ile gerçekleştirilen … ihale kayıt numaralı “Ankara İli, Keçiören İlçesi, Emrah Mahallesi (GATA) Millet Bahçesi ile Millet Bahçesine Ait Sosyal Donatılar İnşaatları ile Altyapı ve Çevre Düzenlemesi İşi” ihalesinin iptali istenilmiştir.
 
@@ -176,6 +194,8 @@ Aktarılan kuralların ve dosyadaki bilgilerin birlikte incelenmesinden, uyuşma
 
 ## Danıştay 6. D. 2021/7058 E., 2022/11625 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/921699100)
+
 İstanbul ili, Maltepe ilçesi, … Mahallesi, … pafta, … ada(eski), … parsel sayılı taşınmaz için düzenlenen … tarihli …-… sayılı yapı ruhsatının ve dayanağı olan 19.05.2012 onay tarihli 1/1000 ölçekli uygulama imar planının anılan taşınmaz yönünden iptali istemiyle açılan davada, dava konusu işlemlerin iptali yolundaki ... İdare Mahkemesi'nin … tarih ve E:
 
 …, K:… sayılı kararına karşı yapılan istinaf başvurusunun Danıştay Altıncı. Dairesinin 06/10/2020 tarih ve E:2019/15558, K:2020/8727 sayılı bozma kararına uyularak kabulü ile idare mahkemesi kararın kaldırılmasına, yapı ruhsatına ilişkin davanın ehliyet yönünden reddine 1/1000 ölçekli uygulama imar planına ilişkin davanın süre aşımı nedeniyle reddine dair … Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen … tarih ve E:…, K:… sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
@@ -190,6 +210,8 @@ Uyuşmazlık konusu taşınmaza ilişkin 1/1000 ölçekli uygulama imar planı d
 … Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen … tarih ve E:…, K:… sayılı karar ve dayandığı gerekçe hukuk ve usule uygun olup bozulmasını gerektirecek bir sebep bulunmadığından, anılan kararın ONANMASINA …
 
 ## Danıştay 6. D. 2022/5416 E., 2022/11100 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/867157500)
 
 Bu karara karşı yapılan istinaf başvurusu üzerine, … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararında, aynı nazım imar planının iptali istemiyle TMMOB Şehir Plancıları Odası tarafından ...
 İdare Mahkemesinin E:… esas sayılı dosyasında açılan davada mahallinde yaptırılan bilirkişi incelemesi üzerine dava dosyasına sunulan bilirkişi raporunda özetle; nazım imar planında mevcut durumdaki donatı alanlarının %14'lük bir oranda artırılmaya çalışıldığının tespit edildiği, önceki nazım imar planında yerleşim alanlarının tamamı için 600 ki/ha yoğunluğun tanımlandığı, dava konusu nazım imar planı ile 150 ki/ha, 300 ki/ha, 400 ki/ha, 500 ki/ha ve 600 ki/ha yoğunluk kademelenmesinin yapıldığı, böylelikle önceki imar planlarındaki yoğunluk değeri 80.000 kişi civarında iken yapılan nazım imar planı değişikliği ile yoğunluk değerinin 63.000 civarında bir nüfusa indirildiği tespitlerine yer verildiği, her ne kadar dava dosyasındaki mevcut bilirkişi raporunda dava konusu plan değişikliği ile açık ve yeşil alanlar ile sosyal altyapı alanlarının yönetmelikte belirlenen asgari standartları sağlamadığı tespitlerine yer verilmiş ise de, söz konusu alanın büyük bir kısmının yapılaşmış olması, ilk kez planlamaya konu edilmemesi ve dava konusu plan değişikliği ile önceki plan kararlarının aksine donatı alanlarında bir artışa ve yoğunluk kararlarında ise bir azalmaya gidildiğinin görülmesi

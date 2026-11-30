@@ -20,6 +20,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 13. D. 2022/3763 E., 2024/2294 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107623700)
+
 Dava konusu karar ve talimatların orman ve mera alanlarında bulunan yapılar için alınan yapı kayıt belgelerine istinaden elektrik ve doğalgaz bağlatma taleplerinin kabulüne ilişkin olduğu, bu doğrultuda ülke genelinde uygulamaya geçildiği, Tarım ve Orman Bakanlığı'nın 21/01/2019 tarih ve 3807618 sayılı yazısı ile Mera Kanunu kapsamında kalan alanlarda yapı kayıt belgesi düzenlenmemesi gerektiği, bu alanlarda yapılan yapıların işgal ve tecavüz olarak değerlendirilerek ilgili mevzuatınca suça konu olacağının bildirildiği, Mera Kanunu uyarınca mera tahsis değişikliği yapılmadan mera alanının kullanımının mümkün olmadığı, bu nedenle davalı Bakanlıkların karar ve talimatlarının hukuka aykırı olduğu, "Yapı Kayıt Belgesi Verilmesine İlişkin Usul ve Esaslar" başlıklı Tebliğin 6. ve 7. maddelerinin iptali ile söz konusu Tebliğin dayanağı olan 3194 sayılı İmar Kanunu'na eklenen Geçici 16. maddesinin Anayasa'ya aykırı olduğundan bahisle iptali için Anayasa Mahkemesi'ne başvurulması istemli açılan davada, Danıştay Savcısının taleplerin kabulü yolundaki görüşüne rağmen davanın Danıştay Altıncı Dairesi'nin 03/12/2020 tarih ve E:2019/17473, K:2020/12030 sayılı kararıyla reddedildiği, davalı
 Bakanlıkların hiç vakit kaybetmeden işe koyulduğu, ancak gerek Danıştay kararı gerekse de Tarım ve Orman Bakanlığı görüşü dikkate alındığında 3194 sayılı Kanun'un Geçici 16. maddesinin mera ve ormanlara uygulanmasının mümkün olmadığı, bu nedenle dava konusu işlemlerin iptali gerektiği, zira bu talimatların uygulanması ile özel kanunların hiçe sayıldığı ve kaçak yapı sahiplerine imar affı getirilerek kazanılmış hak oluşturulduğu; ehliyet yönünden, kendilerinin alanına ilişkin tek meslek odası olduğu, üyelerinin tüm toplumsal, ekonomik ve mesleki sorunları ile doğrudan ilgilenmekle ve ülkemizin tarımsal kaynaklarının, topraklarının korunması için gereken her türlü girişimde bulunmakla yükümlü olduğu, sair mevzuatta bu hususlarda ziraat mühendislerine yetki ve görev verildiği, toprakların kaybına neden olacak her türlü düzenlemenin karşısında olunduğu ileri sürülmektedir.
 
@@ -34,6 +36,8 @@ yapılar/bağımsız bölümler/aykırılıklar için usulüne uygun olarak belg
 Dava konusu işlemlerin İPTALİNE …
 
 ## Danıştay 8. D. 2018/3896 E., 2023/902 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/904971300)
 
 …
 
@@ -58,6 +62,8 @@ Yukarıda ilgili kısımlarına yer verilen Mera Kanunu hükümlerine göre, mer
 
 ## Danıştay 6. D. 2021/10093 E., 2022/1989 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/771839100)
+
 Dava konusu işlemin iptali yolundaki İdare Mahkemesi kararının Danıştay Altıncı Dairesinin 14/11/2019 tarih ve E:2019/7101 K:2019/10954 sayılı kararıyla bozulması üzerine bozma kararına uyularak;
 Diyarbakır Kültür ve Tabiat Varlıklarını Koruma Kurulunun ... günlü, ... sayılı doğal sit kararı açısından; mahallinde yaptırılan keşif ve bilirkişi incelemesi sonucunda düzenlenen bilirkişi raporu ve dosyada bulunan bilgi ve belgeler birlikte değerlendirildiğinde, dava konusu alanda ekolojik anlamda diğer yakın çevresinden farklı sayılabilecek bitki, hayvan popülasyonlarına sahip olmadığı, bölgenin endemik diyebileceğimiz, bu açıdan alanı değerli kılan tür, popülasyon veya habitatına sahip olmadığı, mevcut haliyle zaten bölgenin diğer siteler tarafından da tahribinin söz konusu olduğu da dikkate alınacak olursa, Hazar Gölü’nün doğal sit olma ve yakın çevresinin de bu sit alanı içerisinde yer alması dışında bu alanı ekolojik ve hidrojeolojik açıdan diğer yakın çevresinden farklı kılan bir özellik saptanmadığı, bazı endemik bitki türlerinin muhtemel varlığı da dikkate değer olmakla beraber geniş yayılışlı ve il ve bölgede çok sayıda popülasyonların olmaları nedeniyle bu bölgedeki varlıklarının bitki ve hayvan coğrafyası bakımından önemli görülmediği dikkate alındığında, dava konusu parsellerin bulunduğu sahanın 3. derece doğal sit alanı olarak belirlenmesine dair ... tarih ve ...
 sayılı Diyarbakır Kültür ve Tabiat Varlıkları Koruma Kurulu kararında hukuka ve mevzuata uyarlık bulunmadığı sonucuna varıldığı; Elazığ İl İdare Kurulunun ... günlü, ... sayılı yıkım kararı açısından ise; dava konusu taşınmazlara ilişkin olarak 3194 sayılı İmar Kanunu'nun geçici 16. maddesi kapsamında Yapı Kayıt Belgesi alındığı, söz konusu yapı kayıt belgelerinin geçersiz olduğuna dair bir bilgi ve belge bulunmadığı göz önüne alındığında, dava konusu taşınmazların yıkımına ilişkin işlemde hukuka uyarlık bulunmadığı sonucuna varıldığı belirtilmiştir.
@@ -74,6 +80,8 @@ Kararın, Elazığ İl İdare Kurulunun 02/10/2001 günlü, 3740 sayılı yıkı
 
 ## Danıştay 14. D. 2011/4002 E., 2011/5151 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/45474900)
+
 …
 
 … İdare Mahkemesince verilen … günlü, E:…, K:… sayılı kararın, temyiz dilekçesinde ileri sürülen nedenlerle bozulması istenilmektedir.
@@ -88,6 +96,8 @@ Açıklanan nedenlerle, … İdare Mahkemesinin … günlü, E:…, K:… karar�
 
 ## Yargıtay CGK 2014/36 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/84003000)
+
 Sanık hakkında orman alanından ağaç kesme suçundan 6831 sayılı Kanunun 91. maddesi uyarınca açılan kamu davasının yapılan yargılaması sonucunda, sanığın eyleminin orman idaresinden izinsiz tapulu araziden ağaç kesme fiilini oluşturduğu, bu fiilin 6831 sayılı Kanunun 116/B-son maddesinde idari yaptırıma bağlandığı gözönüne alındığında, yerel mahkemece 6831 sayılı Kanunun 91/1. maddesinden sanığın beraatına, eylemin kabahat oluşturduğu gerekçesiyle 6831 sayılı Kanunun 116/B-son maddesi uyarınca 100 Lira idari para cezasıyla cezalandırılmasına karar verilmesinde usul ve kanuna aykırılık bulunmamaktadır.
 
 …
@@ -95,6 +105,8 @@ Sanık hakkında orman alanından ağaç kesme suçundan 6831 sayılı Kanunun 9
 Yargıtay 3. Ceza Dairesinin 10.05.2012 gün ve 8071-19081 sayılı bozma kararının KALDIRILMASINA …
 
 ## Yargıtay CGK 2006/259 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16251300)
 
 Sanık Ş.. Ö..'in düşük ve devrikten kaçak orman emvali temin etme suçundan 6831 sayılı Yasanın 91/5-son, 5237 sayılı TCY'nın 62 ile 51. maddelerinin 1, 3, 6 ve 7. fıkraları uyarınca 2 ay 15 gün hapis ve 1125 YTL adli para cezası ile cezalandırılmasına, cezasının takdiren ertelenmesine, ayrıca suça konu emvalin 6831 sayılı Orman Yasasının 108/son maddesi uyarınca zoralımına ilişkin olarak E... Sulh Ceza Mahkemesinden verilen ve temyiz edilmeksizin kesinleşmiş bulunan 08.06.2006 gün ve 162-155 sayılı hükme yönelik olarak Adalet Bakanı tarafından yasa yararına başvuruda bulunulması üzerine dosyayı inceleyen Yargıtay 3. Ceza Dairesi 29.09.2006 gün ve 10558-7023 sayı ile;
 
@@ -104,11 +116,15 @@ Adalet Bakanının isteminin kabulü ile, sanık Ş.. Ö..'in düşük ve devrik
 
 ## Yargıtay 12. CD 2022/9698 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/843551700)
+
 00 sıralarında ... - Karayolu.... yol kavşağı ...Merası meviinde kaçak kazı yapıldığı ihbarının alınması üzerine olay yerine giden kolluk kuvvetlerinin, sanıklar ..., ... ve ...’yu ... elbiseleri ile çalıştıkları sırada gördükleri, sanıklar ... ve ...’nun kazının yapıldığı tünel başında beklediklerinin, tünelin üzerinin branda ile kapatılmış olduğunun, tünel içerisinde kazma ve kürek bulunduğunun, tünelin içerisindeki suyun, su motoru ile dışarıya aktarıldığının, sanık ...’in, ... içerisinde beklemek suretiyle diğer sanıkların emniyetini sağladığının belirlendiği, kazının 2 metre derinliğinde yapıldığının tespit edildiği, dosya kapsamında mevcut fen ve arkeolog bilirkişi raporlarında, suça konu yerin mera vasfında olduğunun, arkeolojik sit alanı içerisinde kaldığının ve 2863 sayılı Kanunun 6. maddesi kapsamında korunması gerekli kültür varlığı niteliğini haiz su kanalı olduğunun tespit edildiği anlaşılmakla, …
 
 Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin, bir nedene dayanmayan, sanıkların, atılı suçu işlemediklerine, eksik inceleme ile hüküm tesis edildiğine ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA; 08/12/2022 tarihinde oybirliğiyle karar verildi.
 
 ## Yargıtay 14. HD 2017/2989 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/360322200)
 
 Davacı, dava konusu ... ili, ... ilçesi,... köyü ... mera parseli olduğunu, 14/09/1994 tarihinde ... Sanayi Sitesi Yapı Kooperatifi başkanlığı tarafından satın alındığını, 11/09/1998 tarih ve 335 yevmiye numarası ile 3 parçaya ifraz edilerek 2767, 2768 ve 2769 parsellerin ayrıldığını, bu parsellerin ifrazı ile de 2776, 2777, 2778, 2779 ve 2780 parsel numaralarını aldığını, bu nedenlerle taşınmazın mera olduğundan bu parselin mükerrer kaydının iptaline karar verilmesini istemiştir.
 

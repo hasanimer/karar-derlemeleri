@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 19. HD 2009/4677 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/886359800)
+
 Davacı vekili, müvekkilinin ... Belediyesinden kiraladığı ...
 
 …
@@ -38,6 +40,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle kararın davalı yararına BOZULMASINA 
 
 ## Yargıtay 12. HD 2009/1381 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/66879300)
+
 İcra takibinin dayanağı 18.02.2007 tanzim ve 18.12.2007 vade tarihi 100.000 YTL bedelli bono olup, TTK'nun 688.maddesinde yazılı unsurları taşıyan kambiyo senedi niteliğindedir. Takip, lehtar AŞ. Tarafından keşideciler hakkında yapılmakta olup, alacaklı yetkili hamildir.
 
 İİK'nun 169/a-2.maddesine göre borçluların borcun ödendiğine dair yazılı bir belge sunamadığı görülmektedir. Takip dayanağı bononun karşılıklı edim içeren bir sözleşmeye dayalı olarak verildiği ve teminat niteliğinde olduğu iddiası da alacaklı şirketin yetkili temsilcilerinin imzasını taşıyan yazılı bir belge ile de kanıtlanamamıştır. Alacaklı şirketin ...bölge müdürlüğündeki personelinin imzaladığı bir fotokopi belgenin (adı geçen kişinin, alacaklı şirketi temsile yetkisi bulunmadığından) teminat senedi olduğunu ispata yarayan bir belge olarak kabulü doğru olmadığı gibi alacaklı vekili tarafından da borçlunun teminat senedi iddiası kabul edilmemiş dayanak senedin ....borç karşılığı alındığı bilirdirilmiştir. Borçlunun iddiası alacaklı şirketi bağlar bir imza taşımadığı için bu iddiasını ancak genel mahkemede açacağı bir dava ile kanıtlayabilir. Bir başka anlatımla borçlunun iddiaları yargılamayı gerektirdiğinden mahkemece bu itirazın reddi ile diğer itirazların incelenerek oluşacak sonuca göre bir karar vermek gerekirken yazılı biçimde hüküm tesisi isabetsizdir.
@@ -45,6 +49,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle kararın davalı yararına BOZULMASINA 
 SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2009/269 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/65538200)
 
 Başvurunun yasal dayanağı İİK.nun 170/a maddesidir. İİK.nun 170/a-son maddesinde (her ne suretle olursa olsun, .....borç kısmen veya tamamen kabul edilmiş ise) takip dayanağı belgenin kambiyo senedi vasfını taşımadığı nedeni ile takibin iptal edilemeyeceği hükmüne yer verilmiştir.
 
@@ -54,11 +60,15 @@ SONUÇ : Alacaklı vekilinin karar düzeltme itirazlarının kabulü ile Dairemi
 
 ## Yargıtay 12. HD 2008/17655 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16755800)
+
 Keşideci ile lehtar arasında 28.05.2007 tarihli protokol düzenlendiği protokolün 2a maddesinde takip konusu bononun teminat olarak verildiğini ve kesinlikle kullanılmayacağı hüküm altına alınmıştır. Bu durumda yukarıda belirtilen kaydın sözleşme ile karar altına alındığı dikkate alındığında bu kayıtla bonoyu kabul eden alacaklıyı da kayıt ve protokolün bağlayacağından söz konusu bono Ticaret Kanunun 688. maddesinde kayıtsız ve şartsız muayyen bir bedeli ödeme vaadini içermediğinden kambiyo senedi vasfında değildir. Alacaklı lehtarın kardeşi olup taraflar arasındaki ilişkiyi bilebilecek durumdadır. Bu durumda iyi niyetli hamil sayılamaz. Mahkemece şikayetin kabulü yerine reddi isabetsizdir.
 
 SONUÇ : Borçlu vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK'nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2008/8023 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/71761100)
 
 Alacaklı tarafından borçlular aleyhine 25.12.2006 keşide tarihli ve 40.000 YTL miktarlı çeke dayalı olarak kambiyo senetlerine mahsus haciz yoluyla icra takibine geçilmiştir. Dosya içerisinde fotokopisi bulunan ve borçlulardan T. G.. ile diğer borçlu ...Tarım Ürünleri Ltd.Şti. arasında tanzim edilen 14.4.2006 tarihli belgede takip konusu edilen çekin borçlu T. G.. tarafından alacaklıya teminat olarak verileceği kararlaştırılmıştır. 15.4.2006 tarihli tutanak başlığını taşıyan belgede ise bu çekle birlikte 3 adet daha çekin T. G.. tarafından alacaklı yetkilisi S. H..'na teminat olarak verildiği tutanak altına alınmıştır. Mahkemece bu belgeler üzerinde durulmamıştır. O halde belge asılları getirtilip incelenerek sözkonusu çekin teminat olarak verilip verilmediği araştırılıp sonucuna göre bir karar verilmesi gerekirken eksik inceleme ile yazılı şekilde hüküm kurulması isabetsizdir.
 
@@ -66,17 +76,23 @@ SONUÇ : Borçlu vekilinin temyiz itirazlarının kabulü ile mahkeme kararını
 
 ## Yargıtay 12. HD 2007/11847 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/72581900)
+
 Alacaklının kambiyo senetlerine mahsus haciz yoluyla başlattığı takibe karşı senet borçlularından S..K. senedin teminat senedi olduğundan bahisle icra mahkemesine itiraz etmiştir. Ayrıca alacaklı şirket yetkilisi imzasını da taşıyan 17.2.2005 tarihli protokol ibraz edilmiştir. Anılan protokolde takip konusu bonoya açıkça atıf vardır. Tek başına neyin teminatı olduğu açıklanmaksızın bono metninde yer alan teminat ibaresi sonuç doğurmaz ise de yukarıda açıklanan 17.2.2005 tarihli protokolle birlikte değerlendirildiğinde dayanak senedin kayıtsız şartsız borç ikrarına havi bir senet olmadığının kabulü gerekir. (TTK.688/2) Ancak anılan protokoldeki imzanın alacaklı tarafça kabulü halinde sonuç doğuracağı tartışmasız olup mahkemece İİK.nun 169/a-3. madde göndermesiyle aynı kanunun 68/a maddesi gereğince inceleme yapılarak oluşacak sonuca göre karar vermek gerekirken somut olayda gözlendiği gibi "İİK.nun 68/a" meşruhatlı davetiyenin (davetiye tarihinde hayatta olduğu anlaşılan temsilci) bizzat asile tebliği yerine vekile tebliği ile yetinilerek sonuca gidilmesi doğru görülmemiştir.
 
 SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İ.İ.K. 366 ve H.U.M.K.’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2007/327 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/72533100)
+
 Alacaklının kambiyo senetlerine mahsus haciz yolu ile başlattığı takipteki dayanak senedin kira sözleşmesi ekinde teminat olarak verildiği borçlu tarafça icra mahkemesinde ileri sürülmüştür. Alacaklının sözleşmedeki imzayı inkar etmesi üzerine mahkemece yapılması gereken işi İİK.nun 169a/3 maddesinde açıklandığı gibi aynı kanunun 68a maddesindeki usule uygun inceleme yaptırılarak oluşacak sonuca göre bir karar vermekten ibaretken eksik incelemeyle işin yargılamayı gerektirdiğine karar verilmesi isabetsizdir.
 
 SONUÇ : Borçlu vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İ.İ.K. 366 ve H.U.M.K.’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2006/7319 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/74098000)
 
 Mahkemece, alacaklı bankanın vermiş bulunduğu cevap lahiyasında "lehdara verilen kredinin teminatını oluşturmak üzere bu senetle birlikte başka senetleri aldıklarını bildirmesi üzerine bu bononun teminat olarak verildiğinden bahisle İİK.nun 170/a maddesi uyarınca takibin iptaline karar verildiği anlaşılmaktadır.
 

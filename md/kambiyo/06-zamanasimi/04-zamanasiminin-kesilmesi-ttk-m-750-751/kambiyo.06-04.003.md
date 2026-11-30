@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 12. HD 2007/21165 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/73786300)
+
 TTK.nun 726/1.maddesi gereğince alacaklının müracaat hakkı ibraz müddetinin bitiminden itibaren 6 ay geçmekle zamanaşımına uğrar. Keza TTK.nun 730.madde göndermesiyle çekler hakkında da uygulanması gereken 662.maddesinde dava açılması, takip talebinde bulunulması, davanın ihbar edilmesi ve alacağın iflas masasına bildirilmesi ile zamanaşımının kesileceği öngörülmüştür. Somut olayda takip konusu çekin ibraz tarihi 15.3.2004 olup, yasal 6 aylık süre geçmeden 9.8.2004 tarihinde takibe konulmuş ve bu şekilde yasada öngörüldüğü üzere zamanaşımı kesilmiştir. Ne var ki, zamanaşımının kesilmesinden sonra yeniden 6 aylık zamanaşımı süresi işleyeceğinden alacaklı bu süre içerisinde zamanaşımını kesen takip işlemi yapması gerekirken herhangi bir işlem yapmadığından açmış olduğu takip işlemsizlik nedeniyle dosya işlemden kaldırılmış, yenileme işlemi 9.6.2006 tarihi olduğu, bu durumda yasada öngörülen 6 aylık zamanaşımı süresi dolmuş olmaktadır. Keza yenileme tarihi olan 9.6.2006 tarihinden ödeme emri tebligatı çıkarılma istemi olan 19.4.2007 tarihleri arasında da 6 aylık zamanaşımı dolmuştur.
 Mahkemece takipten öncesine ilişkin zamanaşımı süresinin dolduğundan bahisle istemin kabulü yerine reddine karar verilmesi isabetsizdir.
 
@@ -29,11 +31,15 @@ SONUÇ :Borçlu vekilinin temyiz itirazlarının kabulü ile mahkeme kararının
 
 ## Yargıtay 12. HD 2007/14172 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/74715900)
+
 TTK.nun 730. maddesinin göndermesi ile uygulanması gereken aynı Kanunun 663/1 maddesi gereğince, zamanaşımını kesen işlem hangi borçlu hakkında gerçekleşmiş ise ona karşı hüküm ifade eder. Somut olayda, karar gerekçesinde 02.03.2007 tarihinde zamanaşımını kesen son işlemin yapıldığı belirtilerek 6 aylık çek zamanaşımının dolmadığı sebebi ile itirazın reddedildiği görülmektedir. Oysa 02.03.2007 tarihinde takibin diğer borçlusu olan .......................................'nin üçüncü kişilerdeki alacaklarına haciz konması için İİK.nun 89/1. maddesine göre haciz ihbarnamesi çıkarılması istenmiş olup (vede çıkan haciz ihbarnamelerinin bu borçlu için çıktığı icra dosyası incelemesinden anlaşılmıştır.) İtiraz eden borçlu yönünden bir talepte bulunmamıştır. Bu durumda alacaklı vekilinin 22.09.2006 tarihli takip işleminden sonra 12.04.2007 tarihine kadar icra dosyası işlemsiz bırakıldığından TTK.nun 661 ve 726. maddeleri uyarınca 6 aylık çek zamanaşımı oluştuğundan İİK 71/2 ve 33/a maddelerine göre icranın geri bırakılması kararı yerine yazılı gerekçe ile davanın reddi yönünde hüküm tesisi isabetsizdir.
 
 SONUÇ : Borçlu Şirket vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2007/7660 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/73529500)
 
 TTK'nun 726/1.maddesi gereğince hamilin, cirantalarla keşideci ve diğer çek borçlularına karşı haiz olduğu müracaat hakları ibraz müddetinin bitiminden itibaren altıay geçmekle zamanaşımına uğrar. Aynı Kanun'un 730.maddesinin göndermesi ile çekler hakkında da uygulanması gereken 663.maddesinde açıklandığı gibi zamanaşımını kesen muamele her kim hakkında vaki olmuş ise ancak ona karşı hüküm ifade eder. Zamanaşımı kesilince, müddeti aynı olan yeni bir zamanaşımı işlemeye başlar.
 
@@ -42,6 +48,8 @@ Somut olayda, ibraz süresi 20.12.2005 tarihinde sona eren çek hakkında 07.12.
 SONUÇ : Borçlu vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2007/648 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/72739400)
 
 TTK.nun 690.maddesi göndermesiyle bonolarda da uygulanması gereken TTK.nun 662.madde gereğince icra dairesinde yapılan her takip işlemi zamanaşımını kesen nedenlerdendir. Yetkisiz yerde yapılan takip, gönderilen ödeme emri veya yetkili yerde usulsüzde olsa yapılan haciz işlemi takip işlemi sayılacağından zamanaşımını kesen nedenlerdendir. Bu nedenle takip dayanağı bonoda zamanaşımı gerçekleşmemiştir.
 
@@ -63,6 +71,8 @@ HMK'nın 353/1.b.1. maddesi uyarınca, davalı ... Şirketi vekilinin istinaf ba
 
 ## İstanbul BAM 9. HD 2026/375 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195584300)
+
 Buna göre, davacı işleten yönünden rücu hakkı kendi yükümlülüğünü tam olarak yerine getirdiği (hak sahiplerine ödemenin yapıldığı) tarihte doğmakta olup zamanaşımı da bu tarihte işlemeye başlayacaktır. TBK 154. maddesi zamanaşımının kesilmesi durumlarını belirtmiş, ikinci maddede gibi alacaklı dava veya defi yoluyla mahkemeye veya hakeme başvurmuşsa, icra takibinde bulunmuşsa zamanaşımının kesileceğini hüküm altına almıştır. TBK'nın 156. maddesine göre zamanaşımının kesilmesi ile yeni bir süre işlemeye başlar. Bu durumda davacı sigorta şirketi tarafından ödeme tarihinden itibaren iki yıllık süre içinde icra takibi başlatıldığına göre zamanaşımı süresi dolmamıştır.KTK'nın 109/3.maddesinde düzenlenen ceza (uzamış) zamanaşımı, sadece KTK'nın 109/2. maddesi gereğince motorlu araç kazalarından doğan maddi zararların haksız fiil sorumlularından tazmini talebi ile açılan davalar için öngörülmüştür.
 Oysa eldeki dava, haksız fiil faili aleyhine açılan bir tazminat davası olmayıp ... poliçesine dayalı olarak işleten tarafından sigorta şirketi aleyhine açılmış olduğundan KTK'nın 109/3. maddesindeki zamanaşımı hükmünün olaya uygulanması olanağı bulunmamaktadır.Bu nedenle, her ne kadar İlk Derece Mahkemesince somut olaya zamanaşımı bakımından uygulanması gereken 2918 sayılı KTK'nın 109/4. maddesi yerine KTK 109/3 maddesine göre değerlendirme yapılarak zamanaşımı nedeniyle davanın reddine karar verilmiş olması doğru olmamıştır..." gerekçesiyle kararın kaldırılmasına karar verilmiştir.Somut olayda, davacı işleten tarafından Sosyal Güvenlik Kurumu tarafından Bakırköy 31. İş Mahkemesinde 2013/222 Esas numaralı dosyası ile tahsiline karar verilen ilamın ... tarafından Bakırköy 15. icra Müdürlüğünün ... sayılı dosyası ile ilamlı icra takibi başlatıldığını ve tüm alacak miktarı faiz ve fer'ileri ile birlikte 115.626,10 TL olarak 16.12.2013 tarihinde ödeme yapıldığı, davalı aleyhine 16/04/2015 tarihinde 9. İcra Müdürlüğü'nün ... sayılı dosyası ile icra takibi başlatmıştır.Rücu davaları; gerçek zararının giderilmesi amacına yönelik olup, zenginleşmeye bir vesile teşkil etmemelidir.
 
@@ -74,6 +84,8 @@ Dolayısıyla zarar sorumlusundan halefiyet ilkelerine dayalı olarak talepte bu
 Davalı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2026/50 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192075900)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "...Eldeki davadaki çekler, keşide tarihleri 30.04.2013, 30.05.2013 ve 30.06.2013 olduğu dikkate alındığında 21.03.2023 olan dava tarihi itibariyle zamanaşımı süresinin geçtiği, TTK 732/4 fıkrasında öngörülen 1 yıllık zamanaşımı süresinin dahi geçtiği anlaşılmıştır.
 
@@ -89,6 +101,8 @@ Aynı Yasanın 90.maddesine göre de taraflarca ifa zamanı kararlaştırılmad�
 Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2025/2003 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183453200)
 
 Dava, trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -106,6 +120,8 @@ A-Davalı vekilinin istinaf başvurusunun KISMEN KABULÜ ile yukarıda esas ve k
 
 ## İstanbul BAM 15. HD 2025/1032 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177158000)
+
 Esas sayılı dosyası incelendiğinde, takip tarihinin 09.09.2019 olduğu, takip tutarının 28.577,95 EURO olduğu anlaşılmaktadır.Bilirkişi raporu ve ek rapor incelendiğinde, davacı şirketin kayıtlarına göre, davalı şirkete 30.06.2014 tarihli 117.286,10 EURO, 31.07.2014 tarihli 47.176,40 EURO ve 31.12.2014 tarihli 78.824,00 EURO tutarında olmak üzere toplamda 243.286,50 EURO tutarında fatura düzenlediği, davalıdan muhtelif tarihlerde toplamda 214.708,55 EURO tahsilat yaptığı, en son ödemenin 31.08.2015 tarihli 18.940,54 EURO ve 15.444,78 EURO tutarlarında çekler ile yapıldığı, bu tarihten sonra davacıya herhangi bir ödeme yapılmadığı, cari hesap bakiyesinin 28.577,95 EURO olarak kaldığı, davalı şirketin defter ve kayıtlarında da her üç faturanın defter ve kayıtlara işlenmiş olduğu, davacıya farklı zamanlarda ödeme yapıldığı, davalı şirketin davacıya en son 19.01.2015 davalı defter kayıt tarihli ve 88 yevmiyeli kayıt maddesi ile ileri tarihli iki adet çek verdiği, bu ileri tarihli çeklerin 31.7.2015 tarihli 15.673,98 EURO ve 31.08.2015 tarihli 18.940,54 EURO olduğu, bu iki çek nedeniyle davalı kayıtlarında 156.500 TL'nin davacıya olan cari hesap borcuna mahsup edildiği, davalı tarafından
 davacıya yapılan ödemelere ilişkin her iki taraf ticari defter ve kayıtlarının birbirini doğruladığı, taraf kayıtları arasındaki farklılığın kur farkı uygulamasından kaynaklandığı, davacı kayıtlarına göre takip tarihi itibariyle davacının davalıdan bakiye alacak tutarının 28.577.95 EURO, davalı kayıtlarına göre ise 71.751.058 TL'nın 25.353.73 EUR'ya isabet ettiği tespit edilmiştir.Davalı, her ne kadar zamanaşımı def'inde bulunmuş ise de, olayımızda zamanaşımı süresinin dolmadığı anlaşılmıştır. Zira, kural olarak eser sözleşmelerinde zamanaşımı süresi işin teslimi ile başlar. Olayımızda ise iki ayrı sözleşme ilişkisi mevcut olup, bu sözleşmelerde iş bedelinin hangi tarihlerde ve ne şekilde ödeneceği hüküm altına alınmıştır. Bir başka deyişle, ödeme yapılacak vadeler belirlenmiştir.
 
@@ -114,6 +130,8 @@ TBK 154 md gereğince borçlunun kısmen ifada bulunmuş olması zamanaşımın�
 
 ## İstanbul BAM 9. HD 2025/386 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127165000)
+
 Aynı Kanun'un 156. maddesi, zamanaşımının kesilmesi halinde yeni bir sürenin işlemeye başlayacağını, 157/1. maddesine göre de dava ve def'i yolu ile kesilen zamanaşımının dava süresince tarafların yargılamaya ilişkin her işleminden veya hakimin her kararından sonra yeniden işlemeye başlayacaktır. (Yargıtay Hukuk Genel Kurulu'nun 2019/17-855 E. - 2020/1001 K. sayılı kararı). Somut olayda, davalının trafik sigorta poliçesini temin eden davacı sigorta şirketi, 16/12/2020 tarihinde sigortalı aracın karıştığı trafik kazası nedeniyle zarar gören 3. kişilere poliçe kapsamında 26/03/2021 tarihinde ödeme yapmış, kaza yerini terk olduğundan bahisle sigortalayan davalı aleyhine İstanbul ... İcra Müdürlüğü ... E. sayılı dosyasında 23/03/2023 tarihinde icra takibi başlatılması ile TBK'nın 154.maddesi gereğince zamanaşımıın kesildiği ve yeni bir süre başladığı, davacı vekili tarafından iki yıllık süre içinde 03/01/2024 tarihinde eldeki davanın açıldığı anlaşıldığından zamanaşımı dolmamıştır. Bu durumda mahkemece davanın zamanaşımı nedeni ile reddine karar verilmesi doğru olmamıştır.
 
 …
@@ -121,6 +139,8 @@ Aynı Kanun'un 156. maddesi, zamanaşımının kesilmesi halinde yeni bir süren
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 44. HD 2025/27 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1104951600)
 
 E. sayılı dosyasının incelenmesinde davalı alacaklı tarafından davacı borçlu ve diğer takip borçluları aleyhine 15/09/2012 tarih ve 5.700,00 TL bedelli çeke dayalı olarak 30/11/2012 tarihinde kambiyo senetlerine özgü icra takibi başlatıldığı, 14/01/2019 tarihinde dosyanın yenilenerek davacı borçluya yenileme emri tebliğ edildiği, davacı borçlu tarafından ihtirazı kayıtla 15/02/2019 tarihinde dosya kapak hesabı borcunun ödenerek, ödeme emrinin usulsüz tebliğ edildiği ve borçlu olmadıkları ve alacağın zamanaşımına uğradığı iddiasıyla icra hukuk mahkemesinde dava açıldığı görülmektedir. İstanbul Anadolu 15.
 İcra Hukuk Mahkemesinin 27/02/2019 tarihli , 2019/204 Esas, 2019/154 Karar sayılı ilamında 27/02/2019";"Takip konusu çekin vade tarihi 15/09/2012 olup, takibin başlatıldığı 30/11/2012 tarihinden davacı şirkete ödeme emrinin tebliğe çıkarıldığı tarihe kadar davacı yönünden herhangi bir işlemin yapılmadığı, TTK 750.maddede sayılmış olan zamanaşımını kesen sebepler, davalı tarafından ileri sürülmediğinden ve dosyada da bu yönde bir bilgi ve belge bulunmadığından takip konusu çekin davacı borçlu yönünden zamanaşımına uğradığı anlaşılmaktadır. bu nedenlerle zamanaşımı itirazı yerinde görüldüğünden iik 169/a-5. maddesi gereğince takibin durdurulmasına, ödeme emri tebligatının usulsüzlüğünün ve öğrenme tarihinin 13/02/2019 olduğunun tespitine," kesin olmak üzere karar verilmiştir. Davacı, İstanbul Anadolu 15. İcra Hukuk Mahkemesi 2019/204 Esas, 2019/154 Karar sayılı, 27/02/2019 tarihli kesin kararı ile usulsüz tebligat şikayeti ve zamanaşımı itirazı kabul edilip takibin durmasına karar verilmesine rağmen karar öncesi haciz baskısı altında İstanbul Anadolu ... İcra Müdürlüğü ...
@@ -131,6 +151,8 @@ Esas sayılı dosyasına 15.02.2019 tarihinde ödenmek zorunda kaldıkları 11.4
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1- Davacı vekilinin istinaf isteminin KABULÜ ile, 2- İstanbul Anadolu 12. Asliye Ticaret Mahkemesinin 25/03/2022 tarih, 2020/447 E., 2022/218 K. Sayılı kararının 6100 Sayılı HMK'nın 353/1-b-2. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 14. HD 2024/2018 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1105938900)
 
 …
 

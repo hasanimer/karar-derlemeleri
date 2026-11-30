@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2020/5904 E., 2024/2887 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129591100)
+
 Dava konusu Yönetmelik hükümlerinde, aşağıda ayrıntısı yazılı nedenlerle hukuka uyarlık bulunmadığı ileri sürülerek anılan hükümlerin iptaline karar verilmesi, 3194 sayılı İmar Kanununun Anayasa'ya aykırı olan hükümlerinin iptali için Anayasa Mahkemesine başvurulması gerektiği ileri sürülmektedir.
 
 …
@@ -37,6 +39,8 @@ Arazi ve Arsa Düzenlemeleri Hakkında Yönetmeliğin 14.maddesinin 9.fıkrasın
 2\. 22/02/2020 tarih ve 31047 sayılı Resmi Gazete'de yayımlanan Arazi ve Arsa Düzenlemeleri Hakkında Yönetmeliğin 5 maddesinin 7.fıkrasının, 14.maddesinin 9.fıkrasının, 15. maddesinin 4. fıkrasındaki "...parsellerin imar planında kamu ve umumi hizmet alanlarına denk gelen kısımları, denk gelen alanları oranında kamulaştırmaya konu kamu ve umumi hizmet alanına tahsis edilir..." ibaresinin ve 26.maddesinin oybirliğiyle; 5. maddesinin 1. fıkrasındaki "...bu Yönetmelikteki öncelik sırasına göre..." ibaresinin ve 14. maddesinin 2. fıkrasındaki "Düzenleme ortaklık paylarının aşağıdaki öncelik sırasına göre alınması esastır" ibaresinin oyçokluğuyla; 14. maddesinin 2. fıkrasındaki "b) kamuya ait kreş alanları", "e) Kent meydanı, kent parkı, spor alanı", "g) Teknik altyapı alanı, kamuya ait trafo alanı","ı) Diğer umumi ve kamu hizmeti alanları." ibarelerinin, esasta oy birliğiyle, gerekçede oy çokluğuyla İPTALİNE …
 
 ## Danıştay 6. D. 2020/4502 E., 2024/1676 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1057648800)
 
 Çevre ve Şehircilik Bakanlığının … tarih ve … sayılı olur'u ile onaylanan NİP -…, UİP-…
 
@@ -60,6 +64,8 @@ Dava konusu işlemin hukuka aykırı olduğu iddiasıyla temyize konu kararın b
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2021/2348 E., 2024/1472 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1054804500)
 
 Eskişehir ili, Tepebaşı ilçesi, … Mahallesi, … pafta, … ada, … sayılı parsel sayılı taşınmazın bulunduğu alanda, 3194 sayılı Kanunun 9. maddesi uyarınca 1/1000 ölçekli uygulama imar planı değişikliği yapılmasına ilişkin … tarih ve … sayılı Çevre ve Şehircilik Bakanlığı işleminin ve bu karara karşı yapılan itirazların reddine yönelik … tarih ve … sayılı işlemin iptali istenilmiştir …
 
@@ -86,6 +92,8 @@ Belirtilen sebeplerle, hukuka uygun olduğu sonucuna ulaşılan dava konusu imar
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin …
 
 ## Danıştay 6. D. 2022/4908 E., 2024/1080 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1052429900)
 
 Ankara İli, Altındağ İlçesi, …Mahallesi, …ada, …ve …sayılı parseller ile Çankaya İlçesi, …Mahallesi, …ada, …,…,…,…sayılı parsellere yönelik Ankara II Numaralı Kültür Varlıklarını Koruma Bölge Kurulunun …tarih ve …sayılı kararı doğrultusunda Çevre ve Şehircilik Bakanlığı'nca onaylanan 1/5000 ölçekli nazım imar plan değişikliği ve 1/1000 ölçekli uygulama imar plan değişikliğinin iptali istenilmiştir.
 
@@ -114,6 +122,8 @@ Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile an�
 
 ## Danıştay 6. D. 2020/2354 E., 2024/837 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1050410800)
+
 İzmir İli, Torbalı İlçesi, … Mahallesi, … ada, …, … ve … parsel sayılı taşınmazların kat adedinin yükseltilmesine dair plan değişikliği başvurusunun reddine ilişkin Torbalı Belediye Başkanlığı İmar ve Şehircilik Müdürlüğünün … tarihli ve … sayılı işleminin iptali istenilmiştir.
 
 …
@@ -140,6 +150,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2021/3773 E., 2024/3 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047990500)
+
 Parçacıl şekilde hazırlanan dava konusu plan değişikliklerinin üst ölçekli plan kararlarının bütünlüğünü bozucu, yoğunluk arttırıcı nitelikte ve ayrıcalıklı imar hakkı oluşturması nedeniyle kamu yararına aykırı olduğu, uyuşmazlık konusu taşınmazın denizle bağlantısı olan tek gölün hemen kenarında ve çevresi konut yapılaşmasıyla kuşatılmış yeşil alan (park) özelliğine sahip olduğu, bu alanın yapılaşmaya açılması halinde göle, gölde barınan kanatlı hayvanlara ve bölgede bulunan kendisine özel bitki örtüsüne büyük zarar verileceği, dava konusu plan değişiklikleri ile park alanlarının azaltıldığı ve getirilen ‘’ticaret+turizm+konut’’ kullanım kararı nedeniyle oluşacak ek nüfusa karşılık Mekânsal Planlar Yapım Yönetmeliği’nin 11. maddesi uyarınca ayrılması gereken sosyal donatı alanlarının ayrılmadığı, plan değişiklikleri ile azaltılan kamusal alana ve kaldırılan sosyal alanlarına eş değer alan ayrılmadığı, sosyal ve teknik altyapı alanlarının arttırılması gerekirken azaltıldığı, mülkiyeti kamuya ait olan alanı satmak amacıyla kamusal kullanım kararının değiştirildiği, 1/100.000 ölçekli çevre düzeni planı değişikliğine ilişkin plan açıklama raporunun bulunmadığı, 1/5000 ve 1/1000
 ölçekli imar planı değişikliklerine ilişkin plan açıklama raporlarının ise Mekânsal Planlar Yapım Yönetmeliği’nin 9. maddesinde yer alan hususların hiçbirini taşımadığı, yetersiz ve özensiz olduğu, yoğun konut dokusu içerisinde ’ticaret+turizm+konut’’ ihtiyacının neden ve nasıl doğduğu konusunda hiçbir açıklama içermediği, imar planı değişikliğini zorunlu kılacak teknik ve nesnel gerekçelerin bulunmadığı, plan değişikliklerine esas olacak herhangi bir kurum görüşünün alınmadığı ileri sürülerek, dava konusu plan değişikliklerinin iptaline karar verilmesi istenilmektedir.
 
@@ -156,6 +168,8 @@ olması, ilgili mevzuat uyarınca yapılan imar planlarının Cumhurbaşkanlığ
 Davalı idare tarafından bilirkişi raporuna itiraz edilerek; kamu elinde bulunan ve atıl vaziyette olan kaynakların etkin ve verimli bir şekilde değerlendirilmesi ilkesi gereği ve kamu yararının artırılması amacıyla pasif yeşil alan niteliğinde olan taşınmazda planlama ve plan değişikliği yetkilerini kullandıkları, dava konusu planlamanın; açık alan, yapılı çevre, nüfus ve donatı alanı dengesi gibi kriterler dikkate alınarak yapıldığı, taşınmazın bulunduğu kıyı bölgesinde genelde kentsel yerleşik alan fonksiyonu olduğu, taşınmaza çevre imar bütünlüğünü bozmayacak fonksiyonlar yüklendiği, taşınmaz için önerilen fonksiyonların tüm ölçekteki imar planları, yakın çevre imar bütünlüğü, üst ölçekli plan kararları, ulaşım bağlantıları, çevresinde yer alan yapılaşma koşulları ve yapı yoğunluğu gibi unsurlar gözetilerek getirildiği, dava konusu planların üst ölçekli planlara ve planların kademeli birliktelik ilkesine uygun olduğu ileri sürülmüştür.
 
 ## Danıştay 6. D. 2021/4244 E., 2023/10043 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1048137400)
 
 Ankara ili, Çankaya ilçesi, …-… Mahalleleri sınırları içerisinde bulunan parsellere yönelik 1/1000 ölçekli uygulama imar planı değişikliğinin 1/25000 ve 1/5000 ölçekli nazım imar planlarıyla birlikte onaylanmasına ilişkin … tarih ve … sayılı kararın iptali istenilmiştir.
 
@@ -178,6 +192,8 @@ Kademeli emsal uygulamasında ise yapılaşma koşulları 1/1000 ölçekli uygul
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun gerekçeli reddi yolundaki temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının 1/25000 ölçekli nazım imar planı, 1/5000 ölçekli nazım imar planı değişikliğine ve 1/1000 ölçekli uygulama imar planı değişikliği planı notlarının genel hükümler başlıklı 9. maddesi ile özel hükümler başlıklı 2. maddesinde yer alan kademeli emsale ilişkin hükümleri dışında kalan kısma ilişkin kısmının ONANMASINA oyçokluğuyla …
 
 ## Danıştay 6. D. 2022/7072 E., 2023/9844 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047312700)
 
 Kocaeli İli, Derince İlçesi, … Mahallesi, … ada, … ve … parsel sayılı taşınmazları kapsayan 1/1000 ölçekli uygulama imar planı tadilatının kabulüne ilişkin … tarihli, … sayılı Derince Belediye Meclisi kararı ile anılan kararın onaylanmasına dair … tarihli, … sayılı Kocaeli Büyükşehir Belediye Meclisi kararı ve uygulama imar planı değişikliğine yapılan itirazın reddine dair … tarihli, … Derince Belediye Meclisi kararı ile … tarihli, … sayılı Kocaeli Büyükşehir Belediye Meclisi kararlarının iptali istenilmiştir.
 

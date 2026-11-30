@@ -35,6 +35,8 @@ Davalı vekilinin temyiz itirazlarının kabulüyle direnme kararının Özel Da
 
 ## Yargıtay HGK 2025/628 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194494000)
+
 1\.
 
 …
@@ -50,6 +52,8 @@ Karar sayılı kararı ile; davalı-birleşen davacıların projelere bağlantı
 Mahkemece bozma kararına uyulduktan sonra asıl ve birleşen davanın kısmen kabulüne dair verilen karara karşı taraf vekilleri tarafından temyiz talebinde bulunulması üzerine, Özel Dairenin 15.06.2023 tarihli kararıyla "...asıl davanın reddine birleşen davanın kabulüne karar verilmesi gerekirken yazılı şekilde hüküm kurulması" doğru görülmeyerek kararın bozulmasına karar verilmiş …
 
 ## Yargıtay HGK 2024/206 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044872100)
 
 Davacı vekili; müvekkili şirkete ait zorunlu mali mesuliyet sigorta (ZMMS) poliçesi kapsamında sigortalanmış araçla yaşanan ölümlü trafik kazasında vefat eden kişilerin yakınlarının destekten yoksun kalma nedeniyle müvekkili aleyhine açtığı ve kazada kusuru bulunan Karayolları Genel Müdürlüğünün de ihbar olunan olarak yer aldığı davalar sonucunda müvekkilinin toplam 380.944,00 TL tazminat ödemek zorunda kaldığını, kaza tespit tutanağında asli kusurun davalı ...
 
@@ -87,10 +91,14 @@ Yukarıda izah edildiği gibi alacaklının geçici veya kesin raporu idareye te
 
 ## Yargıtay 12. HD 2025/3195 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158427400)
+
 Alacaklı takip talebinde 7.090.000,00 TL anapara ve 2.051.243 TL faiziyle birlikte toplam 9.141.243,84 TL’nin tahsilini talep ettiğine, ipoteğin, kesin borç ipoteği olması nedeniyle anapara dışında TMK'nın 875. maddesinde yazılı faizleri de kapsadığına göre, ipotek akit tablosunda yazılı faiz oranı dikkate alınıp ipotek sözleşmesinde yazılı borç kaynağı olan bononun vade tarihinden takip tarihine kadar işlemiş faizin hesaplanarak oluşacak sonuca göre anapara 7.090.000,00 TL ile birlikte işlemiş faiz üzerinden itirazın kaldırılmasına karar verilmesi gerektiği görüşünde olduğumdan, Bölge adliye mahkemesinin takibe dayanak ipoteği 7.090.000,00 TL limitli üst sınır ipoteği olduğu şeklinde nitelendirdikten sonra bu nitelendirme ile çelişecek şekilde asıl borçlu tarafından keşide edilen 27.09.2019 keşide 15.08.2020 vade tarihli bonosunun ipotekle teminat altına alındığı bononun İİK'nın 68. maddesi anlamında kayıtsız şartsız ödeme vaadi içerdiğinden bahisle 7.090.000,00 TL’lik alacakları için itirazın kaldırılmasına, ancak limit ipoteği olması nedeniyle 7.090.000,00 TL limiti aşan kısım yönünden itirazın kaldırılması isteminin reddine karar verilmesi kararının bozulması gerektiği
 görüşündeyim. Bu nedenle alacaklının borçlu şirket yönünden temyiz isteminin kabulü ile bölge adliye mahkeme kararının bozulması görüşünde olduğumdan, çoğunluğun onama yönündeki görüşüne katılamıyorum.
 
 ## Yargıtay 3. HD 2025/2939 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159235000)
 
 Davacı vekili; davalı ...
 
@@ -108,6 +116,8 @@ Temyiz olunan Bölge Adliye Mahkemesi ek kararının 6100 sayılı Kanun'un 370 
 
 ## Yargıtay 6. HD 2025/1500 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152214400)
+
 Davacı vekili dava dilekçesinde; taraflar arasında imzalanan arsa payı karşılığı inşaat sözleşmesi gereği müvekkilinin tıp merkezi binaları ile çevre, peyzaj ve otopark inşasını üstlendiğini, işin teslim tarihinin 30.06.2016 olduğunu, taşınmazın %50’sinin müvekkiline vefa şerhi ile devredip, sözleşmeye göre müvekkilinden teminat bonosu alındığını, sözleşme konusu bina inşasından dolayı kademeli olarak ödenmesi gereken %15 toplam maliyetin ödenmediğini, müvekkiline binaların konumu nedeniyle ödenmesi gereken konum farkının ödenmediğini, müvekkilinin sözleşme dışı fazla yaptığı imalat bedelinin de ödenmediğini ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydı ile şimdilik 50.000,00 TL alacağının temerrüt tarihinden itibaren işleyecek ticari faizi ile tahsilini, teminat bonosunun iadesini talep etmiş 25.04.2019 tarihli dilekçesi ile talebini, 3.437.698,34 TL’ye artırmıştır.
 
 …
@@ -123,6 +133,8 @@ Taraflar arasındaki ilişkinin ticari ilişki olması nedeniyle avans faizi ist
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2025/929 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1140318800)
 
 Davacı vekili dava dilekçesinde; davalı asıl borçlu ... ile diğer davalıların müşterek ve müteselsil kefaletiyle genel kredi sözleşmesi imzalanarak müvekkili banka tarafından kredi kullandırıldığını, borçluların bankaya olan yükümlülüklerinin yerine getirilmemesi nedeniyle borçlarını ödemelerinin ihtar edildiğini, borcun ödenmemesi üzerine alacakların tahsili amacıyla davalı borçlular aleyhine icra takibine başlanıldığını, itiraz üzerine takibin durduğunu ileri sürerek davalı borçlu ... yönünden borcun tamamına yapılan itirazın, diğer davalılar ... ve ... Müş. Ltd.
 
@@ -143,6 +155,8 @@ VI.SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlar�
 
 ## Yargıtay 12. HD 2024/5839 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1069717400)
+
 Alacaklı tarafından bono alacağına dayalı olarak borçlular aleyhine başlatılan kambiyo senetlerine mahsus haciz yoluyla takipte, borçluların icra mahkemesine başvurusunda, borca, faiz ve ferilerine itirazla takibin iptalini talep ettiği, İlk Derece Mahkemesince; davacıların şikayetinin reddine, davacıların borca itirazının kısmen kabul kısmen reddi ile bahse konu takip dosyasında işlemiş faiz oranının 1.519,93 USD olarak düzeltilmesine fazla işlemiş faiz 10.122,42 USD yönünden takibin iptaline, USD cinsinden asıl alacağa takip tarihinden itibaren 3095 sayılı Yasanın 4/a maddesine göre değişen oranlarda faiz uygulanmasına, yasal şartların oluşmaması sebebiyle davacıların tazminat talebinin reddine ve yine yasal şartların oluşmaması sebebiyle davalının tazminat talebinin reddine hükmedildiği, taraflarca ayrı ayrı istinaf yoluna başvurulması üzerine Bölge Adliye Mahkemesince istinaf başvurularının ayrı ayrı esastan reddine karar verildiği, sadece borçlular vekili tarafından bahse konu karara yönelik temyiz başvurusunda bulunulduğu görülmüştür.
 
 …
@@ -150,6 +164,8 @@ Alacaklı tarafından bono alacağına dayalı olarak borçlular aleyhine başla
 İstanbul Bölge Adliye Mahkemesi 21. Hukuk Dairesinin 21.11.2023 tarih ve 2022/ 2587 E. - 2023/3302 K. sayılı kararının yukarıda yazılı nedenlerle, 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 373/2. maddeleri uyarınca BOZULMASINA …
 
 ## Yargıtay 11. HD 2024/4908 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1064652400)
 
 Davacı vekili dava dilekçesinde; davalı ile müvekkili arasında 01.01.2007 tarihli bayilik sözleşmesinin akdedildiğini ve bu sözleşmenin aleyhine gabin teşkil ettiğini, sözleşme kapsamında davalıya 25 adet teminat amaçlı çek verildiğini ve yine teminat olarak davacı lehine ipotekler kurulduğunu, bayilik sözleşmesinden doğan tüm edimlerini yerine getirdiği halde davalı şirketin tesis edilen ipoteği çözmediğini ve teminat olarak verilen çekleri iade etmediğini ileri sürerek davalı ile akdedilen sözleşmenin gabin nedeniyle iptaline, alacak borç ilişkisi doğmadığından ve davalıya borcu bulunmadığından teminat olarak verilen 25 adet çek nedeniyle davalıya borçlu bulunmadığının tespitine ve söz konusu çeklerin iptaline karar verilmesini talep etmiştir.
 
@@ -171,6 +187,8 @@ Taraf vekillerinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile us
 
 ## Yargıtay 4. HD 2024/2940 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1114447600)
+
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
 …
@@ -191,6 +209,8 @@ Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 12. HD 2024/1557 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1022485000)
+
 Kambiyo senetlerine mahsus haciz yoluyla icra takibine karşı borçlunun icra mahkemesine başvurusunda, takibe konu üç adet çekteki imzaya, borca ve faize itiraz ettiği, İlk Derece Mahkemesince alınan bilirkişi raporu doğrultusunda takibin 839.008,25 TL üzerinden devamına, takipten sonra asıl alacak miktarı olan 834.000,00 TL'ye değişen oranlarda avans faizi işletilmesine, borca ve imzaya itirazın reddine karar verildiği, taraflarca istinaf yoluna başvurulması üzerine Bölge Adliye Mahkemesince, alacaklının istinaf dilekçesinin miktar yönüyle İİK'nın 363. ve 365. maddeleri gereğince reddine, borçlunun istinaf başvurusunun esastan reddine karar verildiği, kararın borçlu tarafından temyiz edildiği anlaşılmıştır.
 
 …
@@ -198,6 +218,8 @@ Kambiyo senetlerine mahsus haciz yoluyla icra takibine karşı borçlunun icra m
 Ankara 12. İcra Hukuk Mahkemesinin 21.09.2021 tarih ve 2020/873 Esas - 2021/967 Karar sayılı kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2024/640 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1017031100)
 
 Davacı vekili dava dilekçesinde; 605.000,00 TL arsa satış bedeli için verilmiş olan çek bedelinin ... ... dışındaki davalılardan müşterek ve müteselsilen alınması, bunun mümkün görülmemesi durumunda Balıkesir, Merkez, 2. Bölge, pafta No:18 L 30 ada, no:4998 parsel no:8 de kayıtlı arsa niteliğindeki taşınmazın satışlarının iptali ile tapu kaydının eski malik üzerine geçirilmesini, davacının babası ... ...'e ait Balıkesir, Merkez, 2. Bölge, pafta no:18 L 30 ada, No:4998 parsel No:8 de kayıtlı arsayı babasından aldığı vekalet ile 605.000,00 TL'ye davalılardan ...
 
@@ -215,6 +237,8 @@ faiziyle, diğer davalılar ... ve ... Grup Yapı ve Yapı Malzemeleri İnş. Na
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 ... maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2023/4165 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1019185300)
 
 Davalı vekili cevap dilekçesinde özetle; bugüne kadar sözleşmede belirlenen iş planına aykırı davranarak işi kesin teslime sunmayan, işin gecikmesine sebebiyet vererek davalı şirketi ciddi oranda zarara sokan davacı şirkete, davalı şirket tarafından sözleşme konusu işlerin yapımında gecikme olmasına karşın sözleşme ile belirlenen bedeller üzerinde fazlaya ilişkin hakları saklı kalmak koşulu ile 3.295.965,90 TL ödeme yapıldığını, davacı ile davalı şirket defter ve kayıtları incelendiği görüleceği üzere davacının alması gerektiği halde almadığı sarf malzemeleri, ödemesi gerektiği halde ödemediği işçilik ücretlerinin davalı şirket tarafından ödendiğini, tarafların yükümlülükleri sözleşme ile açıkça belirlenmiş olmasına karşın davacının sözleşme ile belirlenen yükümlülüklerini açıkça ihlal ettiğini, davalının davacıdan alacaklı olduğunu, sözleşme ile belirlenen sürelere riayet etmeyen, işi geçici ve kesin kabule sunmayan, yapmış olduğu iş ile ilgili hak edilen tutar üzerinde kendisine ödeme yapılan, sözleşme ile üstlenilmiş olduğu işleri davalı şirket tarafından yerine getirilen davacı tarafça hakkaniyetten uzak ikame edilen işbu davanın reddi gerektiğini, ayrıca davaya konu
 sözleşmenin 17. maddesi gereğince geciken her gün için 400,00 TL cezai şarta hükmedileceği taraflarca kararlaştırıldığını, halihazırda yükümlülüklerini yerine getirmeyerek sözleşme ile belirlenen sürenin uzamasına sebebiyet veren davacı taraf hakkında sözleşme ile belirlenen cezai şart tutarını talep etme haklarını saklı tuttuklarını belirterek, haksız davanın reddine karar verilmesini talep etmiştir.

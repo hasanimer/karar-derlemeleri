@@ -42,6 +42,8 @@ Hukuk Genel Kurulu emsal nitelikteki bir kararında Yerel Mahkemece davacının 
 
 ## Yargıtay HGK 2022/176 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/761733100)
+
 5\.
 
 …
@@ -49,6 +51,8 @@ Hukuk Genel Kurulu emsal nitelikteki bir kararında Yerel Mahkemece davacının 
 65\. 6098 sayılı Türk Borçlar Kanunu’nun 156. maddesinde zamanaşımının kesilmesiyle yeni bir süre işlemeye başlayacağı kurala bağlanmıştır. Borç bir senetle ikrar edilmiş veya bir mahkeme ya da hakem kararına bağlanmışsa yeni sürenin on yıl olduğu aynı maddenin 2. fıkrasında belirtilmiş ise de; dava konusu fark işçilik alacaklarının bir senetle ikrar edilmediği, mahkeme veya hakem kararına da bağlanmadığı dikkate alındığında, sözü edilen kuralın somut uyuşmazlıkta uygulanması mümkün değildir. Zira 13.11.2014 tarihli yazı ve 21.02.2012 tarihli protokol uyarınca oluşturulan komisyon kararına göre belirlenen intibak derecesi kapsamında davaya konu ücret ve ücret dışı alacaklar belirlenebilir mahiyette olsa da açıkça borç miktarı gösterilmemiştir. Açıkça borç miktarının yer almadığı belgenin Türk Borçlar Kanunu’nun 156. maddesinin 2. fıkrası anlamında senet olarak değerlendirilmesi mümkün olmaz. Bu durumda dava konusu alacaklar için yeni süre, işçilik alacakları için öngörülen beş yıllık süre olmalıdır.
 
 ## Yargıtay HGK 2021/294 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/661496700)
 
 Davacı vekili dava dilekçesinde; davacının ... Elektrik Dağıtım A.Ş’ye (...) ait bakım ve onarım işlerini üstlenen davalı ...
 
@@ -62,6 +66,8 @@ Davalı ...
 Yeterli sayıda işçi çalışmakta ise davacıya ihtiyaç bulunmadığı halde, tazminatlarını ödememek amacıyla, gidememe ihtimali bulunan işyerine nakledilmek istendiği sonucu ortaya çıkacaktır. Bu durumda nakil yetkisinin dürüstlük kurallarına uygun kullanıldığı söylenemeyeceğinden, davalı işverence yapılan feshin haklı bir nedene dayanmadığı aksi halde feshin haklı nedene dayandığı kabul edilerek davacının ihbar ve kıdem tazminatı istemleri hakkında bir karar verilmesi gerekmektedir.
 
 ## Yargıtay HGK 2019/1177 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/570972800)
 
 Davacı vekili, müvekkilinin 2008 yılında davalı hastanede nöroloji uzmanı olarak görev yaparken, dava dışı hastane müdürü başhekimin hastanenin içinde bulunduğu maddi sıkıntı nedeniyle müvekkilinden 30.000TL kredi kullanmasını talep ettiğini, müvekkilinin bu talebi kabul ederek hastane kaşesini taşıyan imzalı ve 30.000TL bedelli teminat senedi karşılığında 14.03.2008 tarihinde çektiği parayı ...
 
@@ -77,6 +83,8 @@ Mahkemece, borcun teminatı olmak üzere verildiği iddia edilen takibe dayanak 
 söz konusu olduğunun görüldüğü, bu itibarla hizmet sözleşmesi, iş ve işveren ilişkisi kapsamında bir talep bulunmadığı, davaya karz akdinden dolayı Borçlar Kanunu hükümlerinin, kambiyo senedi nedeniyle ticari hükümlerin uygulanmasının gerektiği, İş Kanunu ile ilgisinin bulunmadığı, bu sebeple davanın iş hukukunu ilgilendirmediği, İş Mahkemelerinin değil kendi mahkemelerinin görev alanına girdiği” gerekçesiyle direnme kararı onanmıştır.
 
 ## Yargıtay HGK 2019/1143 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/571023200)
 
 Davacı vekili; müvekkilinin davalı ...’ya ait iş yerinde 14.09.2007-12.12.2008 tarihleri arasında işçi olarak çalıştığını ancak davalının çalıştığı bu sürenin 6 aylık bölümünü sigortalı olarak göstermediğini ve sigorta primlerini ödemediğini, aylık 1.050,00TL ücret almasına rağmen sigorta primlerinin düşük gösterildiğini ileri sürerek davalıya ait iş yerinde 14.09.2007-12.12.2008 tarihleri arasında aylık 1.050,00TL ücret ile çalıştığının tespit edilerek sigortalı olarak gösterilmeyen ve primleri ödenmeyen günlerinin tespitine karar verilmesini talep ve dava etmiştir.
 
@@ -94,11 +102,15 @@ hâlinde, işverenin aynı pozisyondaki işçilere ödediği ücretlerin gerçe�
 
 ## Yargıtay HGK 2019/1127 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/571025500)
+
 Bununla birlikte hizmet tespitine yönelik davalarda, davacının çalışmasının gerçekliği, işin ve işyerinin kapsam ve niteliği dikkate alınarak, ücretinin ve davalı ..., davalı işveren tarafından ödenen ve ödenmesi gereken primlerin miktarının belirlenebilmesi amacıyla, prime esas kazancın tespitinde, gerçek ücretin esas alınması koşuldur. Davanın niteliği gereği, çalışma olgusunun her türlü delille ispatlanabilmesine karşılık ücretin ispatında bu denli bir serbestlik söz konusu değildir. Çalışma olgusunun her türlü delille kanıtlanması olanağı bulunmakla birlikte; Hukuk Genel Kurulu’nun 2005/21-409 Esas, 2005/413 Karar sayılı kararında da belirtildiği üzere ücret alma iddialarının yazılı delille kanıtlanması zorunluluğu bulunmaktadır. HMK 200. maddesi, Bir hakkın doğumu, düşürülmesi, devri, değiştirilmesi, yenilenmesi, ertelenmesi, ikrarı ve itfası amacıyla yapılan hukuki işlemlerin, yapıldıkları zamanki miktar ve değerleri iki bin beş yüz Türk Lirasını geçtiği takdirde senetle ispat olunması gerekir.
 Bu hukuki işlemlerin miktar ve değeri ödeme veya borçtan kurtarma gibi bir nedenle iki bin beş yüz Türk Lirasından aşağı düşse bile senetsiz ispat olunamaz, demekle, Kanunda ispat sınırı olarak gösterilen belli tutarı aşan hukuki işlemler ve senede karşı olan iddialar kural olarak yalnız senetle ispat edilebilir. Bu kaidenin istisnaları bulunmakta olup somut olayda ise bir istisna bulunmamakla birlikte senetle ispat şartı geçerlidir. Bir hukuki işlemin senetle ispatının gerekip gerekmediği o hukuki işlemin tümünün değerine göre belirlenir. Buna göre de, Ücret miktarı HMK’nun Geçici 1. maddesinin ikinci fıkrası delaletiyle HUMK 288. maddesinde (6100 sayılı Hukuk Muhakemeleri Kanununun 200.maddesi) belirtilen sınırları aşıyorsa, tespiti gereken gerçek ücretin; hukuksal geçerliliğe haiz olarak düzenlenmiş bulunmaları kaydıyla, işçinin imzasının bulunduğu aylık ücreti gösteren para makbuzları, banka kayıtlar, ticari defter kayıtları, ücret bordroları gibi belgelerle ispatı mümkündür. Yazılı delille ispat sınırın altında kalan miktar içinse tanık dinletilebilir.
 Tespiti istenen miktar sınırı aşıyor olsa bile varlığı iddia edilen çalışmanın öncesine ve sonrasına ait yazılı delil başlangıcı sayılabilecek belgeler bulunuyorsa da tanık dinletilmesi mümkündür. 506 sayılı Kanun’un 78.maddesinde prime esas günlük kazançların alt ve üst sınırlarının ne olacağı gösterilmiştir. Günlük kazancın alt sınırı HUMK’nun 288. (HMK m. 200) maddesinde belirtilen sınırı aşıyorsa, ücretin yazılı delille saptanması gereğinin pratikte bir önemi kalmayacaktır. Zira 506 sayılı Kanun’un 78.maddesine göre, “....günlük kazançları alt sınırın altında olan sigortalılar ile ücretsiz çalışan sigortalıların günlük kazançları alt sınır üzerinden hesaplanır” ücretin alt sınırla tespit edilen miktardan fazla olması halinde ise, günlük kazancın hesaplanmasında asgari ücret esas alınır.
 
 ## Yargıtay HGK 2019/656 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/520446600)
 
 Davalı alt işveren, davanın reddini istemiştir.
 
@@ -113,6 +125,8 @@ Davacı vekili, müvekkilinin davalı ... Bakanlığına (Bakanlık) bağlı Hay
 Asıl işveren alt işveren ilişkisi açısından özellik gösteren bir durum işçilerin aynı iş yerinde değişik alt işverenler yanında kesintisiz çalışması ile ilgilidir. Bu durum özellikle kamu iş yerlerinde söz konusu olmaktadır. Gerçekten kamu kurum ve kuruluşları ihale ile iş yerindeki bazı işleri alt işverenlere vermekte, pek çok durumda iş yerlerinde alt işverenlerin örneğin her yıl değişmesine rağmen işçiler yeni alt işveren yanında çalışmaya devam etmektedirler. İşte bu durumda alt işverenlerin ve asıl işverenin bu işçilerin haklarından nasıl sorumlu olacakları konusunda uygulamada pek çok sorun yaşanmaktadır. Bu durumda iş yeri devrine benzer bir durum sözkonusu olduğundan İş Kanununun 6. maddesinin kıyasen uygulanması yerinde olacaktır ( Çelik, N.\\ Caniklioğlu N.\\ Canbolat, T.: İş Hukuku Dersleri, Yenilenmiş 29. Bası, s.73).
 
 ## Yargıtay HGK 2018/227 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/402465400)
 
 Davacı, iş sözleşmesinin haksız olarak işverence fesih edildiğini ileri sürerek, ihbar ve kıdem tazminatı ile yıllık izin ücreti, fazla çalışma ücreti, ulusal bayram ve genel tatil ücreti alacakları istemiştir.
 
@@ -131,6 +145,8 @@ Mahkemece, toplanan deliller ve bilirkişi raporuna dayanılarak, davanın kısm
 SONUÇ: Davalı ... vekilinin temyiz itirazlarının reddi ile direnme kararının yukarıda açıklanan nedenlerle ONANMASINA …
 
 ## Yargıtay HGK 2017/1427 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/386880400)
 
 Davacı vekili dava dilekçesinde; davalı sendika üyesi işçilerin 3/4 ünün sendikadan istifa ettiklerini iddia ederek grev kararının durdurulmasını ve davalı sendikanın yetki belgesinin geçersizliğine karar verilmesini talep ve dava etmiştir.
 
@@ -156,6 +172,8 @@ SONUÇ: Davalı sendika vekilinin temyiz itirazlarının reddi ile direnme karar
 
 ## Yargıtay HGK 2016/995 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/257325000)
+
 Mahkemece, senetlerin bir ceza kovuşturması sırasında hapis cezası tehdidi altında ve ceza davasından vazgeçme karşılığında alındığı, ceza davasına konu edilen zararlandırıcı eylemin ne olduğu, verilen zararın ne şekilde ve ne miktar olduğu yolunda kayıt, belge, bilirkişi raporu v.b. bir kanıt bulunmadığı, bu durumda senetlerin kambiyo senedi olarak geçerli olmadığı, tehdit ve müzayaka altında alındığı ve senetteki borç ilişkisinin de kanıtlanamadığı gerekçesiyle davacının davasının kabulüne karar verilmiştir.
 
 …
@@ -167,6 +185,8 @@ Bu noktada temel sorun, ceza yargılamasında şikayetten vazgeçme baskısıyla
 S O N U Ç : Davalı vekilinin temyiz itirazlarının kabulü ile, direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay HGK 2016/304 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/233376700)
 
 Mahkemece, açıklanan maddi ve hukuki olgular gözetilmeksizin eksik inceleme ve araştırma sonucunda yazılı şekilde hüküm kurulmuş olması, usûl ve yasaya aykırı olup, bozma nedenidir.
 
@@ -187,6 +207,8 @@ S O N U Ç: Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararı
 
 ## Yargıtay HGK 2015/1553 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/115235200)
+
 Davalı vekili, öncelikle zamanaşımı def'ini ileri sürerek, davacı işçinin müvekkiline ait işyerinde çalışmasının aralıklı olduğunu, önceki dönem çalışması sonunda davacının serbest iradesiyle işverene dilekçe vererek iş sözleşmesini sonlandırdığını ve tüm haklarını alarak işvereni ibra ettiğini, daha sonra ise müracaatı üzerine tekrar işe başlatıldığını, davacı gibi diğer işçilere de işten ayrılışları sebebiyle ya ihbar sürelerinin kullandırıldığını ya da ihbar tazminatlarının ödendiğini, ayrıca kıdem tazminatlarının ve sair alacakların da eksiksiz olarak ödendiğini, taraflar arasında yapılan yeni sözleşme ve belirlenen yeni ücretten de sendikanın haberdar olduğunu, ne sendikanın ne de davacının ücrete herhangi bir itirazda bulunmadığını, davacının dava konusu alacaklara hak kazanmadığını beyanla davanın reddini savunmuştur.
 
 Mahkemece, toplanan deliller ve bilirkişi raporuna dayanılarak yazılı gerekçeyle davanın kabulüne karar verilmiştir.
@@ -201,6 +223,8 @@ Kayıt dışılık veya gerekli belgelerin işveren tarafından tutulmamış olm
 
 ## Yargıtay HGK 2013/1500 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77134100)
+
 Mahkemece, davalı işverenin çıkardığı yönetmeliklerle işyerinde yapılacak fazla mesaiye dair düzenlemeler yaparak fazla mesai yapılmasını işveren veya yetki verdiği kişinin ön tasvibine bağladığı, daha önce aynı taleplerle açılan davada dinlenen tanık beyanlarına göre uygulamada sözlü olarak fazla çalışma yapılması istendiği, iş müfettişi raporunda şirket politikası gereği A grubu çalışanlara fazla çalışma ücreti ödenmediğinin tespit edildiği, bir işçinin karşılığını almadan ve işveren istemeden mesai saatleri dışında işyerinde kalması, hafta tatillerinde ve bayram tatillerinde işyerine gelmesi hayatın normal akışına uygun bir davranış olmadığı, toplanan delillere göre davacının fiilen fazla mesai yaptığının işveren belgeleriyle kanıtlandığı gerekçesi ile davanın kısmen kabulüne karar verilmiştir.
 
 …
@@ -213,6 +237,8 @@ Somut olayda; işçi lehine yorum ilkesine başvurulduğu ve bu amaçla “hayat
 Bu gibi durumlarda hâkimin, “işçi lehine dar yorum” yerine “işçi lehine geniş yorum” yapması, somut olaydaki davacı işçi lehine değil, geniş anlamda tüm işçiler veya çok sayıdaki işçiler lehine karar vermesi gerekir.
 
 ## Yargıtay HGK 2009/416 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76946200)
 
 Davalı, davacının iş akdinin sendikal nedenle fesih edilmediğini, aksine işçilerin istedikleri sendikaya üye olmalarını kendilerinin teşvik ettiğini, 2000 yılında ekonominin çok kötü olması ve daha da kötüye gitmesi nedeniyle siparişlerin azaldığı, makinelerin atıl hale geldiği ve bunun üzerine bir kısım makinelerin satılmak zorunda kalındığı, sonra da zorunlu olarak işçi çıkartıldığını, davacının iş akdinin fesih edilip her türlü hak ve alacağının ödendiğini ibraname verdiğini savunarak davanın reddini istemiştir.
 

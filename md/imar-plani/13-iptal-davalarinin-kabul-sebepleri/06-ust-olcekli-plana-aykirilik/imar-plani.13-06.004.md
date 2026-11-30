@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2020/9736 E., 2022/10428 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/875253600)
+
 Davacı, dava konusu işlem ile kentsel gelişme alanı olarak planlanan alanın tamamının 3. derece doğal sit alanı, 35.000 m2'sinin 1. ve 3. derece arkeolojik sit alanı olduğu, alanda 3 adet tescilli anıt yapı bulunduğu, 2863 sayılı Kültür ve Tabiat Varlıklarını Koruma Kanununun "Kamulaştırma" başlıklı 15. maddesinin 1.fıkrasının (a) bendinde, kısmen veya tamamen gerçek ve tüzel kişiler mülkiyetine geçmiş olan korunması gerekli taşınmaz kültür ve tabiat varlıkları ile koruma alanlarının Kültür ve Turizm Bakanlığınca hazırlanacak programlara uygun olarak kamulaştırılacağının hüküm altına alındığı, davaya konu parsellerin halihazırda Maliye Hazinesine kayıtlı ve kamu elinde olduğu ve korunması gerekli kültür ve tabiat varlığı olarak tescilli olduğu halde yapılaşmaya açılarak özelleştirilecek olmasının 2863 sayılı Kanuna aykırı olduğu, 09.03.2011 onay tarihli Aydın-Muğla-Denizli Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planında yüzölçümü 1,1 milyon m2'nin üzerinde olan davaya konu 9 adet parselin yaklaşık 690.000m2'sinin “ağaçlandırılacak alan”, 290.000m2'sinin “bölge parkı/büyük kentsel yeşil alan” ve 70.000m2'sinin “arıtma tesisi” olarak, 30.000m2'sinin ise “doğal ve ekolojik
 yapısı korunacak alan” olarak belirlendiği, davaya konu işlemlerden çevre düzeni planı (ÇDP) değişikliğinde ağaçlandırılacak alanın 188.000 m2'ye düşürüldüğü, 885.000 m2 alanın kentsel gelişme alanı olarak planlanarak imara açıldığı;
 “bölge parkı/büyük kentsel yeşil alan” kullanımının ise tamamen kaldırıldığı, eşdeğer alan da planlanmadığı için işlemin Mekânsal Planlar Yapım Yönetmeliğine aykırı olduğu, 3194 sayılı İmar Kanununun Ek 3.maddesinde özelleştirme programına alınan arsa ve arazilerin imar planlarını yapmaya ve onaylamaya yetkili kurum ve kuruluşlardan görüş alınarak çevre imar bütünlüğünü bozmayacak biçimde yapılması hüküm altına alınmışken, toplam 557 km2 yüzölçümüne sahip Bodrum ilçe sınırlarında 1.1 km2 gibi oldukça büyük bir alanı kapsayan sosyal ve teknik donatı alanlarının kaldırıldığı, ÇDP değişikliği işleminin çevre ve imar bütünlüğünü bozduğu, hukuka ve kamu yararına uyarlılık bulunmadığı, davaya konu nazım imar planlarında ise nüfus projeksiyonlarının bulunmadığı, bu eksikliğin İmar Kanununda yapılan nazım imar planı tanımına aykırılık yarattığı, Mekânsal Planlar Yapım Yönetmeliğinin "Standartlar" başlıklı 11. maddesine uygun bir nüfus ve sosyal- teknik donatı alanı hesaplaması bulunmadığı için yönetmeliğin gereği olan asgari şartların sağlanıp sağlanamadığının da denetlenemediği, davaya konu alanın Ortakent Mahallesinin yaklaşık 1/10'unu kapsadığını, 2019 TÜİK Adrese Dayalı Nüfus
@@ -43,6 +45,8 @@ alınması, yaşam alanını deniz kıyısına eriştiren eksenlerin kıyıdaki 
 1\. 2577 sayılı İdari Yargılama Usulü Kanununun "İvedi Yargılama Usulü" başlıklı 20/A maddesi kapsamında kalan dava konusu işlemin İPTALİNE …
 
 ## Danıştay 6. D. 2021/11170 E., 2022/9733 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/922449800)
 
 İstanbul İli, Silivri İlçesi, … Mahallesi, … ada, … parsel sayılı taşınmaza yönelik 02/07/2012 onay tarihli 1/1000 ölçekli Silivri TEM Bağlantı Yolu Doğusu ve Batısı ile Yakın Çevresi Uygulama İmar Planı ile dayanağı 05/03/2009 onay tarihli 1/5000 ölçekli nazım imar planının iptali istenilmektedir.
 
@@ -68,6 +72,8 @@ Bununla birlikte, taşınmaza getirilen işlevlerden teknik altyapı alanı ve �
 Davanın yukarıda özetlenen gerekçeyle İSKİ hizmet alanı ile teknik altyapı alanının yerlerinin değiştirilmesine ilişkin kısım yönünden davanın reddi, taşınmazdaki konut alanının küçültülerek sağlık tesisi alanına çevrilmesine ilişkin kısım yönünden dava konusu imar plan değişiklerinin iptali yolunda ... İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararın BOZULMASINA …
 
 ## Danıştay 6. D. 2020/4833 E., 2022/9567 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/881114000)
 
 Gebze Muallimköy Teknoloji Geliştirme Bölgesine ilişkin Bilim Sanayi ve Teknoloji Bakanlığının ... tarih ve ... sayılı kararı ile onaylanan 1/1000 ölçekli uygulama imar planı ve bu plana dayalı olarak yapılan parselasyonun Kocaeli ili, Gebze ilçesi, ... Mahallesi, ... ada, ... sayılı parsel bakımından iptali istenilmiştir.
 
@@ -97,6 +103,8 @@ Davanın reddi yolundaki Mahkeme kararına yönelik olarak yapılan istinaf baş
 
 ## Danıştay 6. D. 2022/1312 E., 2022/9222 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/881121300)
+
 Ankara ili, Etimesgut ilçesi, ... Mahallesi, 1/25.000 ölçekli nazım imar planı değişikliği teklifinin onaylanmasına ilişkin Ankara Büyükşehir Belediye Meclisinin ... tarih ve ... sayılı sayılı kararının iptali istenilmiştir.
 
 …
@@ -119,6 +127,8 @@ Uyuşmazlığa konu alan 2023 Başkent Ankara 1/25000 ölçekli Nazım İmar Pla
 Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile anılan kararının kaldırılarak yukarıda özetlenen gerekçeyle dava konusu işlemin iptali yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2021/3102 E., 2022/8705 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/857823200)
 
 Kocaeli ili, Kartepe ilçesi, …, … ada … parsel sayılı taşınmazı kapsayan 1/1000 ölçekli uygulama imar planına yapılan itirazın kabulüne dair Kartepe Belediye Meclisi'nin … tarih ve … sayılı kararının değiştirilerek onanmasına ilişkin Kocaeli Büyükşehir Belediye Meclisi'nin … tarih ve … sayılı kararının iptali istenilmiştir.
 
@@ -146,6 +156,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin temyize konu ... İda
 
 ## Danıştay 6. D. 2019/16837 E., 2022/8321 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/857542100)
+
 Sakarya ili, Taraklı ilçesi, … mevki, … pafta, … ve … parsel sayılı taşınmazları kapsayan alanda Sakarya Büyükşehir Belediye Meclisi'nin … tarih ve … sayılı kararı ile kabul edilen Taraklı İlçe Merkezi 1/5000 ölçekli Revizyon Nazım İmar Planının iptali istenilmiştir.
 
 …
@@ -172,6 +184,8 @@ Bakılan uyuşmazlıkta, üst ölçekli 1/25000 ölçekli çevre düzeni planın
 Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile anılan kararının kaldırılarak yukarıda özetlenen gerekçeyle davanın reddi yolundaki temyize konu … Bölge İdare Mahkemesi … İdari Dava Dairesinin … tarih ve E:… , K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2019/13766 E., 2022/7867 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/849565000)
 
 İzmir İli, Menderes İlçesi, … Mahallesi, … Mevkii, … ada, … parsel sayılı taşınmaza yönelik Menderes Belediye Meclisinin … tarihli, … sayılı kararıyla kabul edilen ve İzmir Büyükşehir Belediye Meclisinin … tarihli, … sayılı kararıyla tadilen onaylanan 1/1000 ölçekli uygulama imar planı ile bu plana yapılan itirazın reddine dair Menderes Belediye Meclisinin … tarihli, … sayılı kararının ve dayanağı İzmir Büyükşehir Belediye Meclisinin … tarihli, … sayılı kararıyla onaylanan 1/5000 ölçekli nazım imar planının iptali istenilmiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2019/14320 E., 2021/14781 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/754765900)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; uyuşmazlığın çözümlenmesi amacıyla sanat tarihçisi, şehir plancısı, harita mühendisi, mimar ve inşaat mühendisi olan uzmanlardan oluşan bilirkişi heyetiyle yaptırılan keşif ve bilirkişi incelemesi incelemesi sonucunda hazırlanan bilirkişi raporunda özetle; "dava konusu taşınmazın İstanbul İli, Pendik İlçesi, ... Mahallesi, ...
@@ -42,6 +44,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2021/8165 E., 2021/14772 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/750718200)
+
 …
 
 … İdare Mahkemesince verilen … tarih ve E:… , K:… sayılı kararda; dosyada yer alan bilgi ve belgeler ile … İdare Mahkemesinin E:… sayılı ve … İdare Dava Dairesinin E:… sayılı dosyalarının incelenmesi sonucunda, ihtilaf konusu tescilli yapının, ait olduğu/yapıldığı dönemin kendine özgü niteliklerini yansıtan belge niteliğinde olduğu, sanat, mimari, estetik, işlevsel, hatıra, izlenim, özgünlük, anı, teklik, nadirlik, homojenlik, süreklilik, onarılabilirlik... vb değerlerin yanı sıra yapısal durum, malzeme yapım teknolojisi, biçim bakımından özellik gösterdiği ve "Korunması Gerekli Kültür Varlığı" niteliğinde olduğu ve bu durumun yargı kararı ile de sabit olduğu, öte yandan tescil edilen yapının Kurul Kararı ile tescil edildiği tarih olan 2004 yılından sonra tescile değer niteliklerini de kaybetmediği anlaşıldığından, Mahkeme kararları dikkate alınmak suretiyle tesis edilen dava konusu işlemlerde hukuka aykırılık bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
@@ -59,6 +63,8 @@ niteliklerini taşıyan rekonstrüksiyon projesinin 6 ay içinde hazırlanarak K
 Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile anılan kararının kaldırılarak yukarıda özetlenen gerekçeyle dava konusu işlemin iptali yolundaki temyize konu … Bölge İdare Mahkemesi … İdari Dava Dairesinin … tarih ve E:… , K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2021/8041 E., 2021/14565 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/747903800)
 
 İzmir İli, Foça İlçesi, … Mahallesi, … ada, … sayılı parselde bulunan 1.
 
@@ -89,6 +95,8 @@ Mahkeme kararına yönelik yapılan istinaf başvurusunun kabulü ile anılan ka
 
 ## Danıştay 6. D. 2021/3524 E., 2021/13522 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/730231300)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; Mahkemece, E:... sayılı dosya üzerinden yaptırılan keşif ve bilirkişi incelemesi sonucunda düzenlenen bilirkişi raporu ile dosyadaki bilgi ve belgelerin incelenmesinden; kurul kararıyla korunması gerekli kültür varlığı olarak tescil edilen ...
@@ -109,6 +117,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2020/9099 E., 2021/13344 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/725318400)
+
 …
 
 … İdare Mahkemesince verilen … tarihli, E:…, K:… sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
@@ -125,6 +135,8 @@ Açıklanan nedenlerle, … İdare Mahkemesince verilen … tarihli, E:…, K:�
 
 ## Danıştay 6. D. 2020/6819 E., 2021/12638 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/744366900)
+
 …
 
 ... İdare Mahkemesince; 1/1000 ölçekli uygulama imar planına dayanak olarak alınan 1/5000 ölçekli koruma amaçlı nazım imar planının kabulüne ilişkin 14.12.2012 tarihli, 2700 sayılı belediye meclisi kararının iptali istemiyle davacı tarafından açılan davada ... İdare Mahkemesinin ... tarihli, E:..., K:... sayılı kararıyla, 1/5000 ölçekli koruma amaçlı nazım imar planın kabul edilmesine ilişkin ... tarihli, ... sayılı belediye meclisi kararının iptaline karar verildiği, üst ölçekli imar planının iptaline karar verildiğinden dayanağı kalmayan 1/1000 ölçekli koruma amaçlı uygulama imar planı ile Fatih İlçesindeki camilerin 1/5000 ölçekli plana işlenmesi hakkındaki ... tarih ve ... sayılı belediye meclisi kararında da davacıya ait taşınmaz yönünden hukuka uyarlık bulunmadığı sonucuna ulaşılarak dava konusu işlemlerin iptaline karar verilmiştir.
@@ -138,6 +150,8 @@ Yukarıda yer verilen mevzuat hükümlerinden korunması gerekli kültür varlı
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin ... İdare Mahkemesince verilen ... tarih ve E:...
 
 ## Danıştay 6. D. 2019/13346 E., 2021/12636 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/737915300)
 
 İstanbul İli, Fatih İlçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmazın 30.12.2011 tarihli 1/5000 ölçekli Fatih Tarihi Yarımada Koruma Amaçlı Nazım İmar Planında dini tesis alanı fonksiyonundan çıkarılması istemiyle yapılan başvurunun reddine ilişkin ... tarihli, ... sayılı İstanbul Büyükşehir Belediye Başkanlığı Planlama Müdürlüğü işleminin ve 1/5000 ölçekli söz konusu nazım imar planının iptali istenilmiştir.
 
@@ -162,9 +176,13 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize 
 
 ## Danıştay 6. D. 2021/6703 E., 2021/9673 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/702009500)
+
 Dairemizin 17/06/2019 tarih ve E:2019/2478, K:2019/5865 sayılı kararıyla; … günlü, … sayılı ilke kararı yönünden; Danıştay Ondördüncü Dairesinin 12/10/2017 tarih ve E:2015/10533, K:2017/5273 sayılı kararı ile … tarih ve … sayılı İlke Kararının tamamının iptaline karar verildiği ve anılan iptal kararı üzerine de Kültür Varlıklarını Koruma Yüksek Kurulunun … tarih ve … sayılı kararıyla, anılan İlke Kararının iptal edildiğinin anlaşıldığı gerekçesiyle, bu kısım yönünden karar verilmesine yer bulunmadığına, diğer dava konusu Edirne Kültür Varlıklarını Koruma Bölge Kurulunun … tarih ve … sayılı yıkım işlemi yönünden ise; davanın reddine karar verilmiş, yargılama giderleri yarı yarıya taraflar üzerinde bırakılmış, her iki taraf lehine de vekalet ücretine hükmedilmiştir.
 
 ## Danıştay 6. D. 2019/18741 E., 2021/5983 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/788241200)
 
 Davanın süre aşımı nedeniyle reddi yolundaki İdare Mahkemesi kararının Danıştay Ondördüncü Dairesinin 10/07/2013 tarih ve E:2013/1937, K:2013/5612 sayılı kararıyla bozulması üzerine, bozma kararına uyulmayarak, davanın süre aşımı nedeniyle reddi yolunda verilen İdare Mahkemesi ısrar kararının, Danıştay İdari Dava Daireleri Kurulunun 18/01/2016 tarih ve E:2014/3142, K:2016/16 sayılı kararıyla bozulması üzerine, bozma kararına uyularak verilen temyize konu kararda; uyuşmazlığın çözümü, tescil fişinde "19. yüzyıl sonu 20. yüzyıl başı mimarı özelliğini" yansıttığı belirtilen … ada, … sayılı parsel üzerinde mevcut olan yapının "II. grup korunması gerekli kültür varlığı" niteliğinde olup olmadığının saptanmasına bağlı olduğu, söz konusu … ada, … sayılı parsel üzerinde mevcut olan yapının "II. grup korunması gerekli kültür varlığı" olarak tescil edilmesine ilişkin İstanbul II Numaralı Kültür ve Tabiat Varlıklarını Koruma Bölge Kurulunun … tarih ve … sayılı kararına karşı taşınmazın başka bir maliki tarafından açılan davada; taşınmaz mahallinde yaptırılan keşif ve bilirkişi incelemesi sonucunda düzenlenen bilirkişi raporu dikkate alınmak suretiyle verilen …
 İdare Mahkemesinin … gün ve E:…, K:… sayılı kararıyla, dava konusu işlemin iptal edildiği anlaşılmıştır.
@@ -187,6 +205,8 @@ Bununla birlikte, … parsel sayılı taşınmaz, İstanbul II Numaralı Kültü
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize konu … İdare Mahkemesinin … tarih ve E:…
 
 ## Danıştay 2. D. 2021/17050 E., 2021/3574 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/717515300)
 
 …
 

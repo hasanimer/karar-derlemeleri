@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 13. D. 2017/2741 E., 2018/4036 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/585939200)
+
 …
 
 … Belediye Başkanlığı'na ait … ili, … ilçesi, … Mahallesi, … ada, … nolu parseldeki (eski … ada, … sayılı parsel) taşınmazın 2886 sayılı Devlet İhale Kanunu'nun 37. maddesi uyarınca 19/02/2014 tarihinde ihaleye yoluyla gerçekleştirilen satışının iptali istenilmiştir.
@@ -41,6 +43,8 @@ Danıştay Altıncı Dairesi'nin 2016/13700 sayılı esasında görülen davada 
 
 ## Danıştay 14. D. 2012/6054 E., 2014/3063 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/94442700)
+
 …
 
 … İdare Mahkemesinin … günlü, E:…, K:… sayılı kararının; usul ve yasaya uygun olmadığı ileri sürülerek taraflarca bozulması istenilmektedir.
@@ -52,6 +56,8 @@ Bu durumda; işleme konu ruhsatsız yapılar nedeniyle, 3194 sayılı İmar Kanu
 Açıklanan nedenlerle, … İdare Mahkemesinin … günlü, E:…, K:… sayılı kararının yıkıma ilişkin kısmının ONANMASINA …
 
 ## Danıştay 6. D. 2009/12094 E., 2012/1191 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/45396300)
 
 …
 
@@ -71,6 +77,8 @@ Açıklanan nedenlerle, .... İdare Mahkemesinin ... tarihli, E:..., K:... sayı
 
 ## Danıştay 6. D. 2002/6968 E., 2004/944 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18202500)
+
 …
 
 .... İdare Mahkemesinin ... günlü, E:..., K:... sayılı kararının usul ve yasaya aykırı olduğu ileri sürülerek bozulması istenilmektedir.
@@ -84,6 +92,8 @@ Açıklanan nedenlerle, .... İdare Mahkemesinin ... tarihli, E:..., K:... sayı
 Açıklanan nedenlerle, .... İdare Mahkemesinin ... günlü, E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2001/4866 E., 2002/5400 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17767000)
 
 …
 
@@ -100,6 +110,8 @@ Açıklanan nedenlerle, ... İdare Mahkemesinin … günlü, E:..., K:... sayıl
 
 ## Danıştay 6. D. 1998/2072 E., 1999/6209 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17340200)
+
 …
 
 nın Özeti : İstanbul Büyükşehir Belediye Meclisince onanan 1/50.000 ölçekli planın yetki yönünden iptal edildiği, … Üniversitesinin vakıf üniversitesi olarak kurulduğu, vakıf üniversitelerinin resmi bina olarak değerlendirilebileceğine ilişkin Yönetmelik değişiklikleri uyarınca Bakanlığın 3194 sayılı İmar Kanununun 9.maddesine verdiği yetkiye dayanak onadığı, dava konusu imar planında şehircilik ilkelerine, planlama esaslarına aykırılık bulunmadığı, yönetmelik değişikliklerinin ise hukuka uygun olduğu öne sürülerek davanın reddi gerektiği savunulmaktadır.
@@ -109,6 +121,8 @@ nın Özeti : İstanbul Büyükşehir Belediye Meclisince onanan 1/50.000 ölçe
 İstanbul Büyükşehir Belediye Başkanlığınca 15.11.1995 gününde onaylanan 1/50000 ölçekli … Alan imar planı da yetki yönünden hukuka aykırı görülerek ...İdare Mahkemesinin ... günlü, E:..., K:... sayılı kararıyla iptal edilmiş ve bu karar Danıştay 6. Dairesinin 13.5.1999 günlü, E:1998/1793, K:1999/2611 sayılı kararıyla onaylanmıştır.
 
 ## Danıştay 6. D. 1998/6235 E., 1999/5470 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18111300)
 
 …
 
@@ -126,6 +140,8 @@ Açıklanan nedenlerle ... .İdare Mahkemesinin ... günlü, E:..., K:... sayıl
 
 ## Danıştay 6. D. 1998/6666 E., 1999/4018 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18110300)
+
 …
 
 ....İdare Mahkemesinin ... günlü, E:..., K:... sayılı kararının usul ve yasaya aykırı olduğu öne sürülerek bozulması istenilmektedir.
@@ -142,6 +158,8 @@ Açıklanan nedenlerle ...İdare Mahkemesinin ... günlü, E:..., K:... sayılı
 
 ## Danıştay 6. D. 1998/1282 E., 1999/950 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17408800)
+
 …
 
 … Turizm Merkezi sınırları içinde kalan … alanına ait … günlü,… sayılı İstanbul Büyükşehir Belediye Meclisi kararıyla kabul edilen ve 22.10.1997 gününde Bayındırlık ve İskan Bakanlığı tarafından değiştirilerek onaylanan 1/5000 ölçekli nazım imar planının, turizm alan ve merkezlerinde nazım imar planı yapma ve yaptırma yetkisinin Turizm Bakanlığında olduğu, İstanbul Büyükşehir Belediyesinin yetkisinin bulunmadığı, Bayındırlık ve İskan Bakanlığı'nın planı değiştirerek onama yetkisinin olmadığı, öne sürülerek iptali istenilmektedir.
@@ -155,6 +173,8 @@ Bu nedenle yetkisi bulunmadan Büyükşehir Belediye Meclisi kararıyla kabul ed
 Açıklanan nedenlerle dava konusu işlemin İPTALİNE …
 
 ## Danıştay 6. D. 1996/3615 E., 1997/3137 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17544900)
 
 …
 
@@ -175,6 +195,8 @@ Davanın kısmen reddi, kısmende işlemin iptali yolundaki ... İdare Mahkemesi
 …
 
 ## Danıştay 6. D. 1996/474 E., 1996/4386 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17851500)
 
 …
 

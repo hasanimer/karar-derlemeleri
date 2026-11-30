@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 23. HD 2013/841 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/473759700)
+
 Davacı vekili, müvekkili aleyhine davalı ... tarafından ... .... ... Müdürlüğü'nün 2010/227 - 228-4270 ve 2009/13206 Esas sayılı takip dosyaları ile yapılan takiplere konu bonoların müvekkilince davalı kooperatife ortaklık giriş sözleşmelerine istinaden tanzim edilip verilen ve müvekkilinin ....09.2008 tarihinde kooperatif ortaklığından ayrılmasıyla bedelsiz kalan senetler olduğunu, ayrıca ciro silsilesinin kopuk olduğunu ve davalı bankanın meşru hamil olmadığını ileri sürerek, anılan ... dosyalarında takibe dayanak yapılan bonolar dolayısıyla davalılara borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
 
 Davalı banka vekili, davanın reddini savunmuş, davalı kooperatif ise davaya cevap vermemiştir.
@@ -40,6 +42,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalı ..... vekilinin temyiz itirazl
 
 ## Yargıtay 19. HD 2012/15108 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/809416900)
+
 Dava, avans olarak verilen çeklerin bedelsiz kaldığı iddiasına dayalı menfi tespit istemine ilişkindir.
 
 …
@@ -54,6 +58,8 @@ Sonuç: Yukarıda (1) numaralı bentte açıklanan nedenle davalı vekilinin sai
 
 ## Yargıtay 19. HD 2012/10187 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/805708500)
+
 Davacı vekili, davalının müvekkili aleyhine icra takibi yaptığını, takibe konu senedin dava dışı ve davacının eşi olan ...'a boş olarak verilen teminat senedi olup, bedelsiz olduğunu, müvekklinin söz konsu senetle ilgili ... aleyhine açtığı menfi tespit davasının derdest olduğunu davalının, ...'ın yakını olduğunu, senedin sonradan doldurulduğunu ve davalıya muvazalı olarak devredildiğini, senette alacaklı ve borçlu sıfatının birleştiğini, bu nedenle ortadan bir borç bulunmadığını iddia ederek boçlu olmadıklarının tespiti ile davalının tazminata mahkum edilmesini talep ve dava etmiştir.
 
 Davalı vekili 12.10.2011 tarihli dilekçesinde, dava dışı ...'ın müvekkilinden aldığı para karşılığı dava konusu senedi ciro ederek verdiğini, müvekkilinin iyiniyetli 3. kişi olduğunu, taraflar arasında geçen olayların müvekkilini bağlamayacağını savunarak davanın reddi ile lehlerine tazminata karar verilmesini istemiştir.
@@ -65,6 +71,8 @@ Dava konusu senet, davacı ... tarafından düzenlenmiş olup lehdarı dava dı�
 SONUÇ:Yukarıda açıklanan nedenlerle kararın davalı yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2012/7744 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/810131700)
 
 Davacı vekili, davalılardan ...’in ortağı ve müdürü olduğu İfa Ltd Şti. ile müvekkili şirket arasında ... Asliye Hukuk Mahkemesi’nin 2003/237 E. sayılı dosyası üzerinden görülen davanın müvekkili aleyhine sonuçlandığını ve Bandırma 1.
 
@@ -83,6 +91,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalıların öteki te
 
 ## Yargıtay 12. HD 2011/3603 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/57101800)
+
 TTK.’nun 730.maddesinin göndermesi ile çeklerde de uygulanması gereken aynı kanunun 599. maddesinde; "keşideci, önceki hamillerden biri ile kendi arasında doğrudan doğruya mevcut olan münasebetlere dayanan def’ileri müracaatta bulunan hamile karşı ileri süremez; meğer ki, hamil, çeki iktisap ederken bile bile borçlunun zararına hareket etmiş olsun" düzenlemesine yer verilmiştir. Aynı maddenin 2.fıkrasında ise, alacağın temliki yolu ile yapılan devirlere ait hükümlerin mahfuz olduğu açıklanmıştır. Her ne kadar menfi tespit davasında alacaklı banka taraf değil ise de, takip dayanağı çeklerin incelenmesinde, çekteki hakkın BK.nun 162 ve 170.maddeleri gereğince temlik edildiği yazılı olmakla, TTK'nun 599/son maddesi gereğince anılan menfi tespit davası sonucu verilen hükmün, takip alacaklısı bankaya karşı da ileri sürülebileceğinin ve onu da bağlayacağının kabulü gerekmektedir.
 
 …
@@ -90,6 +100,8 @@ TTK.’nun 730.maddesinin göndermesi ile çeklerde de uygulanması gereken ayn�
 SONUÇ : Borçlu vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 11. HD 2011/2405 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1016510300)
 
 Davacı vekili, müvekkilinin hamili bulunduğu 7 adet çekin 29.07.2005 günü şirkete giren hırsızlar tarafından çalındığını muhatap bankalara durumun derhal bildirildiğini, aynı zamanda Cumhuriyet Savcılığına başvurulduğunu ve çek iptali davası da açıldığını, davalı tarafından bu davada meşru hamil oldukları beyanında bulunulduğunu, davalının anılan çeklerden bir kısmını tahsil ettiğini ileri sürerek, dava konusu 7 adet çekin istirdadını, çekler tahsil edilmişse çek bedellerinin temerrüt faiziyle birlikte davalıdan tahsilini talep ve dava etmiştir.
 
@@ -116,6 +128,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarını
 
 ## Yargıtay 19. HD 2009/725 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/883241700)
+
 Davacı vekili, müvekkili şirketin motorsiklet ithalatı yaptığını ve Türkiye’de sattığını, davalı ...’ in toplam 90.000 YTL bedelli 3 adet çeki avans çeki olarak verdiğini, davalı ...’ e 58.075 YTL tutarında mal gönderildiğini, davalı ...’ in 8036 YTL’lik malı iade ettiğini, çeklerin bankaya teminat olarak verildiğini, daha sonra çeklerin bankadan alınıp davalı ...’e iade edildiğini, yeni çekler düzenlenerek alındığını, iade edilen çeklerden 15.09.2006 keşide tarihli çekin tahrif edilerek ödenip ödenmeyeceğinin sorulduğunu, müvekkili şirketin bu miktardan dolayı borcu bulunmadığını ileri sürerek müvekkilinin davalılara borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
 
 …
@@ -130,6 +144,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2008/7097 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/886261100)
+
 Davacı, kendisinin dava dışı...’ dan 1.000 YTL ödünç para aldığını ve karşılığında 1.750 YTL tutarında bono düzenlendiğini, bononun tarih ve lehtar kısımlarının boş olduğunu, borcunu dava dışı şahsa ödemek istediğinde kendisinden çok fazla para istenmesi sonucu ödeme yapmadığını, daha sonra bu kişinin bononun miktar kısmında tahrifat yapıp lehtar kısmına da dava dışı ... isminin yazılıp, bononun davalı ... tarafından takibe konduğunu ve kendisinden icra kanalı ile 14.000 YTL para tahsil edildiğini, bu nedenle dava açma zarureti doğduğunu belirterek dava konusu senetten dolayı borcunun 1.750.00 YTL olduğunun tespiti ile kendisinden fazla tahsil edilen 12.500.00 YTL’ nin yasal faizi ile davalıdan alınmasını talep ve dava etmiştir.
 
 Davalı vekili, davanın icra takibinin kesinleşmesinden itibaren (1) yıl içinde açılması gerektiği, oysa davanın (1) yıl sonra açıldığını öne sürerek davanın reddi gerektiğini savunmuştur.
@@ -141,6 +157,8 @@ Taraflar arasındaki uyuşmazlık senet nedeni ile borçlu olmadığının tespi
 SONUÇ:Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 3. HD 2008/3514 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16142500)
 
 Davacı vekili dava dilekçesinde, davalı (alacaklı) şirket tarafından davalı (borçlu) aleyhine dava konusu "çeke" dayanılarak daha evvel kambiyo senetlerine mahsus icra takibi yapıldığını ve bu takibe yapılan itiraz sonucu Ankara Onüçüncü İcra Mahkemesi'nin 12.09.2005 tarih ve 2005/786-619 sayılı ilamı gereğince takip dayanağı çekin keşide tarihine göre müracaat tarihi de dikkate alınarak 6 aylık zamanaşımı süresinin geçmesinden sonra takibe konulduğu için usulsüz yapılan takibin İİK'nın 170/a maddesi gereğince iptaline karar verildikten sonra, davalı (alacaklı) tarafından aynı çeke dayanılarak davacı aleyhine başlatılan ilamsız icra takibi nedeniyle borçlu olmadığının tespitini talep etmiştir.
 
@@ -160,6 +178,8 @@ Bu itibarla, yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı
 
 ## Yargıtay 19. HD 2008/2162 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887778000)
+
 Mahkemece, muteriz vekilinin çekin çalıntı olduğunu ileri sürmesi, muhatap bankaya ödemeden men talimatı verilmesi karşısında alacağın likit hâle gelmemesi ve yargılamayı gerektirmesi nedeniyle ihtiyati haciz kararının muteriz açısından ortadan kaldırılmasına karar verilmiştir.
 
 …
@@ -169,6 +189,8 @@ Mahkemece, muteriz vekilinin çekin çalıntı olduğunu ileri sürmesi, muhatap
 SONUÇ: Yukarıda açıklanan nedenle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2007/2183 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/888965600)
 
 Davacı vekili, davalının İzmir 12. İcra Müdürlüğü’nün 2004/6718 sayılı dosyadan bir çeke dayanarak müvekkili aleyhine takibe geçtiğini, takip konusu çekin davalıya teminat olarak verildiğini, müvekkilinin davalıya borcu bulunmadığını ileri sürerek 30.09.2004 tarihli çekten dolayı borçlu olmadığının tespitine, % 40 tazminata karar verilmesini talep ve dava etmiştir.
 

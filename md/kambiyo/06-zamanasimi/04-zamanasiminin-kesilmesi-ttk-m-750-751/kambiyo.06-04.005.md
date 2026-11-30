@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 44. HD 2023/981 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/941898300)
+
 İlk Derece Mahkemesi Kararı: Mahkemece; "Davanın zamanaşımı nedeniyle reddine karar vermek gerekmiştir. Davanın usulden reddedildiği anlaşılmakla ve davacının kötü niyetli olarak takip başlattığı ispat edilemediğinden, davalı vekilinin kötü niyet tazminatının reddedilmesine" karar verilmiştir.
 
 …
@@ -42,6 +44,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davacı vekilinin İsti
 
 ## Sakarya BAM 7. HD 2023/755 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/900132300)
+
 Davalı vekili cevap dilekçesinde özetle; sebepsiz zenginleşme davalarında zamanaşımı süresinin olaya konu kambiyo senedinin zamanaşımına uğradığı tarihten itibaren 1 yıl içerisinde açılması gerektiğini, Kocaeli 1.
 
 …
@@ -60,6 +64,8 @@ HD.'nin 2020/870 E., 2020/1340K. ve 18/12/2020 t.li ilam) gerekçesinde çek zam
 26.09.2013 ile 21.08.2015 tarihleri arasında ve tam olarak 26.09.2014 tarihinde sebepsiz zenginleşmeden kaynaklanan davanın zamanaşımı süresinin dolduğu, zamanaşımın tam olarak geçmesinden sonra yapılan icra işlemleri ile açılan davaların dolan süreyi baştan başlatmaya muktedir olmadığı gerekçesiyle davanın zamanaşımı süresi içerisinde açılmadığı ve alacağın zamanaşımına uğradığı kanaatiyle davanın reddine şeklinde karar verilmesinde usul ve yasaya aykırı bir yön bulunmadığı, hukuki değerlendirme ve varılan sonucun yerleşik Yargıtay İçtihatlarına ve Daire'mizin uygulamalarına da uygun olduğu, yapılan tahkikatın yeterli ve ilk derece mahkemesi gerekçesinin yerinde ve davacının istinaf nedenlerini karşılar nitelikte bulunduğu anlaşıldığından, davacının istinaf nedenleri yerinde görülmemiştir.
 
 ## İstanbul BAM 17. HD 2023/750 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/915093900)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece; yapılan ödemenin mahsubundan sonra davacının 79.492,06 TL daha talep edebileceği, ancak davanın kısmi dava olarak açıldığı, kısmi davada zamanaşımının sadece dava edilen kısım yönünden kesileceği, henüz açılmayan (saklı tutulan) ve daha sonra ıslahla arttırılan bölüm için zamanaşımının işlemeye devam edeceği, davacının zararının 10/11/2015 tarihinde gerçekleştiği, bu tarihten ıslah dilekçesinin verildiği tarih olan 22/03/2018 tarihine kadar TBK'nın 72. maddesinde öngörülen iki yıllık zamanaşımı süresinin dolduğu gerekçesiyle davanın kısmen kabulü ile 10.000,00 TL'nin olay tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline, ıslahla artılan bakiye kısım yönünden davanın zamanaşımı nedeniyle reddine karar verilmiştir.
 
@@ -83,6 +89,8 @@ Hukuk Dairesi'nin 2021/7395 Esas, 2022/198 Karar sayılı kararı) Yukarıdaki m
 
 ## Sakarya BAM 7. HD 2022/1881 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/827974600)
+
 Davalı vekili cevap dilekçesinde özetle; davacının talebinin alacak olduğunu, bu talebe istinaden tedbir talep ettiği, mahkemece verilen ihtiyati tedbir kararının kanuna aykırı olduğunu, ihtiyati tedbir kararının ancak uyuşmazlık konusu hakkında verilebileceğini, müvekkiline ait Kocaeli İli, Başiskele İlçesi, 159 Ada, 6 Parsel'de kayıtlı taşınmaz hakkında açılmış bir dava olmadığını, dava davanın alacak davası olduğunu, uyuşmazlık konusu ile uzaktan yakından bir alakasının olmadığını, dava konusu senetlere dayanarak alacaklı ... tarafından Kocaeli 8.
 
 …
@@ -102,6 +110,8 @@ Eldeki davada, ilk derece mahkemesince; davacı, temlik aldığı 2 adet bonodan
 İcra Dairesinin 2018/19670 Esas sayılı takip dosyasında davalı aleyhine başlatılan bir takip bulunmadığından davalı avalist yönünden zamanaşımının kesildiğinden bahsedilemeyeceği ve dolayıyla bonodan kaynaklı sorumluluğunun bulunmadığı anlaşıldığından, zaman aşımına yönelik savunma yerinde görülerek davanın reddine karar verilmesinde usul ve yasaya aykırı bir yön bulunmadığı, hukuki değerlendirme ve varılan sonucun yerleşik Yargıtay İçtihatlarına ve Daire'mizin uygulamalarına da uygun olduğu, yapılan tahkikatın yeterli ve ilk derece mahkemesince verilen hükmün davacının istinaf nedenlerini karşılar nitelikte bulunduğu anlaşıldığından, davacının istinaf nedenleri yerinde görülmemiştir.
 
 ## İstanbul BAM 14. HD 2022/1688 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847701300)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Davalı mahkemenin yetkisine de itirazda bulunmuş ise de taraflar arasındaki ihtilaf konusu haksız fiilden doğduğu, davacının sigortalısına ait emtianın taşınması sırasında meydana geldiği, bu nedenle TTK 890 maddesi gereğince malın teslim alındığı veya teslim için öngörülen yer mahkemesi yetkili olduğu göz önüne alınarak malın teslim alındığı yerin İstanbul Yenibosna olması sebebiyle davacının seçimlik hakkını kullandığı, bu nedenle yetki itirazının reddine karar verilmiştir.
 
@@ -136,6 +146,8 @@ Davaya konu olan bononun vade tarihinin 01/01/2007 olduğu, 16/03/2007 tarihinde
 
 ## İstanbul BAM 14. HD 2022/1416 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/838990700)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Tüm açıklamalar nazara alındığında; davacı tarafça taşıma işleminden sonraki 1 yıllık süre içerisinde takip işlemi yapıldığı, zamanaşımı süresinin kesildiği ancak yeniden işlemeye başladığı, her bir takip işleminde zamanaşımı süresinin kesildiği, ancak takip dosyasında en son alacaklı- davacı vekilinin 20/10/2014 tarihinde PTT na müzekkere yazılmasının talep edildiği, kaldı ki alacaklının talebiyle bile olsa akıbetin sorulmasının zaman aşımını kesmeyeceği (Gaziantep BAM 12 HD 2021/284 esas, 2021/653karar ), takibin durdurulma tarihi ile dava açılış tarihi arasında 1 yılı aşkın bir sürenin bulunduğu anlaşılmakla alacak talebi CMR’nin 32, TBK’nun 153, 154 maddeleri gereğince dava tarihinden önce zamanaşımına uğramış olup davanın zamanaşımı nedeniyle reddine karar verilerek aşağıdaki şekilde hüküm kurulmuştur." gerekçesiyle, davanın davasının zamanaşımı nedeniyle reddine, karar verilmiştir.
 
 …
@@ -151,6 +163,8 @@ Bu durumda, işbu davada ileri sürülen zamanaşımı def’inin karşılanmas�
 HÜKÜM: Yukarıda açıklanan gerekçelerle;1-HMK'nın 353/1.b.1.maddesi uyarınca, davacı vekilinin istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 14. HD 2022/1211 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/811839200)
 
 Dava, dava konusu iki adet çek nedeniyle sebepsiz zenginleştiği ileri sürülen keşideciye karşı TTK'nın 732.maddesi uyarınca açılmış alacak davasıdır. İlk derece mahkemesince yapılan yargılama sonucunda davanın reddine, karar verilmiş; bu karara karşı, davacı vekilince, yasal süresi içinde istinaf başvurusunda bulunulmuştur. İstinaf incelemesi, HMK'nın 355. maddesi uyarınca, ileri sürülmüş olan istinaf nedenleriyle ve kamu düzeni yönüyle sınırlı olarak yapılmıştır. TTK'nın 732/1. maddesinde, zamanaşımı sebebiyle veya poliçeden doğan hakların korunması için gerekli olan işlemlerin yapılmasının ihmal edilmiş olması dolasıyla, düzenleyenin veya kabul edenin poliçeden doğan yükümlülükleri düşmüş bile olsa, bunlar poliçenin hamiline karşı, onun zararına zenginleşmiş olabilecekleri kadar borçlu kalırlar. Keşidecisi davalı ... Ltd. Şti. olan, 19.06.2010 keşide tarihli, 55.000 TL bedelli çek ile 22.05.2010 keşide tarihli, 60.000 TL bedelli çekler dava dışı ... Ltd. Şti. emrine ciro edilmiştir. Çekler, lehtar cirosu ile dava dışı ..., onun cirosuyla ..., onun cirosuyla ...'ya ciro edilmiştir. Çeklerde, davacının cirosu bulunmamaktadır.
 Çeklerin süresinde ... tarafından ibraz edildiği, karşılıksız işleminin yapıldığı anlaşılmıştır. Yetkili hamil olduğu anlaşılan ... tarafından dava konusu bir adet çekin Bakırköy ... İcra Müdürlüğünün ... Esas sayılı dosyasında takibe konu edildiği anlaşılmıştır. Keşideci tarafından Bakırköy 3. Asliye Ticaret Mahkemesinin 2014/378 Esas sayılı dosyasında çek cirantaları ..., ... ve ... aleyhine, 09.06.2010 tarihinde menfi tespit davası açılarak, bu dosyada Bakırköy ... İcra Müdürlüğünün ... Esas sayılı dosyasında takibe konu edilen 60.000 TL bedelli çek yönünden davalılara borçlu olmadığının tespiti talep edilmiştir. Birleştirilen Bakırköy 4.Asliye Ticaret Mahkemesinin 2010/187 Esas sayılı dosyası ise 25.06.2010 tarihinde açılmış, bu davada ise 55.000 TL bedelli çekin ... tarafından ibraz edildiği henüz takibe konu edilmediği belirtilerek, menfi tespit talep edilmiş, her iki dava birleştirilmiştir.

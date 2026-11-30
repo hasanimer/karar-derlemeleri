@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Adana BAM 9. HD 2026/886 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204464300)
+
 Davalı vekili cevap dilekçesinde özetle; Davalı vekili 15.11.2018 tarihli cevap dilekçesi ile davanın reddini savunmuştur. Dilekçeye göre; alacak zamanaşımına uğramıştır.
 
 …
@@ -36,6 +38,8 @@ Davacılar vekilince, inkar tazminatı taleplerinin reddedilmesinin usul ve yasa
 İcra Müdürlüğü'nün 2018/3498 sayılı icra takibinin açıldığı tarih arasındaki dönem yönünden işlemiş faiz hesabı konusunda bilirkişi raporu alınarak sonucuna göre karar verilmesi gerekirken yazılı şekilde davacıların işlemiş faiz talebinin reddedilmesi doğru olmamış, davacılar vekilinin istinaf başvurusu bu sebeple yerinde görülmüştür." gerekçesiyle ilk derece mahkemesi kararının kaldırıldığı anlaşılmıştır.
 
 ## Kayseri BAM 3. HD 2026/734 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204937400)
 
 Davalı vekili cevap dilekçesinde özetle; Kayseri Genel İcra Müdürlüğünün ... Esas numaralı icra dosyasıyla davacılar aleyhine kambiyo senetlerine özgü haciz yoluyla icra takibi başlatılmış olduğunu, davacıların, Kayseri 3.
 
@@ -92,6 +96,8 @@ Dosyadaki belgelere, mevcut delil durumuna, kararın dayandığı delillerle bel
 
 ## İstanbul BAM 13. HD 2026/611 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203271800)
+
 Davacılar vekili dava dilekçesinde özetle; taraflar arasında, merkezi ...'da bulunan şirketteki davalı hisselerinin davacılara devri amacıyla hisse devir protokolü imzalandığını, porotokole ...
 
 …
@@ -129,6 +135,8 @@ Bakırköy 2.Asliye Ticaret Mahkemesi'nin 25/09/2024 gün ve 2024/479 -936 E-K.s
 
 ## Adana BAM 9. HD 2026/543 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198554000)
+
 Davacı tarafından, davalıya elektrik malzemeleri satıp, teslim ettiği, satılan mallara ilişkin farklı tarihlerde faturalar düzenlendiği, davalının malları teslim almasına karşın toplam fatura bedelinden 26.909,53.TL borç miktarını ödemediği, davalının, 16/03/2021 tarihinde teslim ettiği çek ile ilgili düzenlediği kur farkı faturasının iddia edilerek, alacağının tahsili için başlattığı icra takibine yapılan itirazın iptali talep edilmiş, davalı ise, 04/03/2021 tarihli satış teklif formuna istinaden 16/03/2021 tarihinde, 34.000 USD bedelli teminat çekinin davacıya verildiğini, satış sözleşmesine konu faturanın ise 13/04/2021 tarihinde düzenlediğini, davacının çeki 26/04/2021 tarihinde tahsil ettiğini, fatura düzenlendikten sonra, çekin tahsil edildiği tarihte Merkez Bankası Döviz Alış Kuru 8.3237.TL olduğunu, arada çıkan kur farkı için ise 26.909,00.TL' lik fatura düzenlendiğini, çekin avans niteliğinde olduğunu, davacının kur farkına ilişkin anlaşma yapılmadığı iddiasının yerinde olmadığını belirterek davanın reddini savunmuş, mahkemece yazılı gerekçe ile davanın kısmen kabulüne karar verilmiştir.
 
 …
@@ -137,6 +145,8 @@ Tüm dosya kapsamından, taraflar arasında elektrik malzemeleri alım satımın
 ödemelerinin, fatura tarihindeki T.C.M.B. döviz satış kuru üzerinden ödeneceğinin imza altına alındığı, bu nedenle, taraflar arasındaki uyuşmazlığın, imzalanan 04/03/2021 tarihli satış teklif formunda belirlenen esaslar doğrultusunda belirlenmesi gerektiği, davalının, fatura tarihindeki miktar üzerinden, borcunu ödediğini ispatlaması gerektiği, ilk derece mahkemesince hesap hatası düzeltilerek hükme esas alınan bilirkişi raporunda, fatura tahindeki T.C.M.B döviz satış kuru üzerinden yapılan hesaplamaya göre, davacının, 15.323,86.TL asıl alacak ve 214,53.TL işlemiş faiz olmak üzere toplam 15.538,39.TL alacağı bulunduğunun tespit edildiği, bilirkişi raporunun, tüm dosya kapsamına uygun ve hüküm kurmaya elverişli olduğu, ilk derece mahkemesince, bilirkişi raporu doğrultusunda davanın kısmen kabulüne ve alacağın likit olması dikkate alınarak davacı lehine icra inkar tazminatına hükmedilmiş olmasının usul ve yasaya uygun olduğu, taraf vekillerinin aksi yöndeki istinaf sebeplerinin ise yerinde olmadığı anlaşılmıştır.
 
 ## İstanbul BAM 44. HD 2026/513 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202519200)
 
 İLK DERECE MAHKEMESİ KARARI:İlk derece mahkemesi 2022/543 esas, 2023/958 karar sayılı, 18/12/2023 tarihli kararı ile;"Dava ve takip konusu çek nedeniyle başlatılan icra takibi İstanbul 7. İcra Hukuk Mahkemesi'nin 26.10.2022 tarih ve 2023/616 E.
 
@@ -160,6 +170,8 @@ Bu değerlendirmeler ile dava konusu uyuşmazlığa ilişkin yasal düzenlemeler
 
 ## Ankara BAM 22. HD 2026/446 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203640500)
+
 Mahkemece, davacı yanca 30.06.3015 tarihinde davalı proje danışmanlık sözleşmesi imzalanmadığı, bu tarihte davacı şirketin 2014 -2016 yılları arasında davalının kardeşi olan dava dışı ...' ın şirket münferiden temsile yetkili olduğu, senetlerin ve sözleşmenin şirketi zarar uğratmak için bu kişi tarafından eski tarihli olarak düzenlendiği iddia edilmiş ise de davacı tarafından senet ve sözleşmedeki imzaların şirket yetkilisine ait olduğunun kabul edildiği, senetler ile sözleşmedeki yazı ve imzaların yaşının belirlenmesi için bilirkişi incelemesi yapılması talep edilmiş olup Ankara 5.
 
 …
@@ -167,6 +179,8 @@ Mahkemece, davacı yanca 30.06.3015 tarihinde davalı proje danışmanlık sözl
 -sözleşmenin 10. maddesinde "Sözleşmenin her ne sebeple olsun tamamlanamaması ve GES in mülkiyelinin PROJE SAHİBİ lehine edinilmemesi halinde 5. ve 9. Maddede düzenlenen iade şartından ayrı olarak DANIŞMAN, PROJE SAHİBİNE 100.000 € (yüzbin euro) ya da cayma tarihindeki TL karşılığı kadar cezai şart mahiyetinde bedel ödeyecektir. Taraflar işbu maddede düzenlenen başarı primi ve cezai şartın ödenmelinin garantisi olarak birbirlerine 30.06.2018 ödeme tarihli olan 100.000 € (yüzbin euro) bedeli bono keşide edip teslim etmiştir. " hükümlerinin bulunduğu görülmüştür.
 
 ## İstanbul BAM 16. HD 2026/349 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195903800)
 
 Davacı vekili dava dilekçesinde özetle; Müvekkili aleyhine İstanbul Anadolu .....
 
@@ -185,6 +199,8 @@ Davalı vekilinin istinaf talebinin HMK'nun 353/1-b-1 maddesi uyarınca ESASTAN 
 
 ## İstanbul BAM 45. HD 2026/335 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200050800)
+
 DELİLLERİN DEĞERLENDİRMESİ VE GEREKÇE:HMK'nin 355. ve 357. maddeleri gereğince istinaf dilekçesinde belirtilen sebeplerle bağlı olarak ve kamu düzenine aykırılık hususlarını da gözetilerek yapılan inceleme neticesinde; Dava, İİK'nin 171 vd. maddelerinde düzenlenmiş olan, kambiyo senetlerine özgü iflas yoluyla takip sonucu, davalının borcu ödememesi nedeniyle açılan iflas istemine ilişkindir. Büyükçekmece 1.
 İcra Dairesi'nin ... sayılı takip dosyasın ile ilgili olarak dosya arasına arasına belgelerin incelemesinde; davacı tarafından davalıya yönelik 157.000,00 Euro bedelli, 03/12/2022 tanzim 31/05/2023 vade tarihli senetten dolayı 175.00000 Euro (takip tarihi itibariyle 5.918.500 TL) alacağın tahsiline yönelik (örnek no:12) kambiyo senetlerine özgü iflas yoluyla takipte ödeme emri düzenlendiği, ödeme emrinin 07/03/2024 tarihinde e tebligat olarak gönderildiği, 12/03/2024 tarihinde tebliğ edilmiş sayıldığı ve davalı tarafça 18/03/2024 havale tarihli dilekçesi ile senetteki imzanın kendilerine ait olmadığı belirtilerek borca itiraz ettiği anlaşılmaktadır.Mahkeme tarafından 17/07/2024 tarihli celsede, davalı şirket temsilcisinin imza örneklerinin alınması için mahkeme kaleminde hazır olması amacıyla tebligat çıkarılmıştır.
 Anılan tebligatın tebliğinden itibaren 2 hafta içinde mahkeme kaleminde hazır olunmadığı ya da hazır olmama nedenine ilişkin mazeret bildirilmediği taktirde imza incelenmesinden kaçınmış sayılacağına dair ihtaratlı tebligat çıkarılmasına ve davalı şirket temsilcisinin yerleşim yeri ve nüfusa kayıtlı olduğu yer Tapu Sicil Müdürlükleri, bankalar, İlçe Seçim Müdürlükleri, Belediye ve sair kurumlara müzekkere yazılarak senedin tanzim tarihi olan 2022 yılına yakın tarihlerde atılmış davalıya ait imza içerir belge asıllarının mahkemeye gönderilmesinin istenmesine, dair ara karar tesis edilmiştir. Yapılan incelemede, davalı şirket temsilcisi ...'na duruşma zaptı ekli olarak, yukarıda belirtilen ihratları içeren tebligat çıkarılmış ve iş bu tebligatın 26/07/2024 tarihinde usulüne uygun olarak tebliğ edildiği anlaşılmıştır. İlk derece mahkemesi tarafından 25/09/2024 tarihli celsede icra müdürlüğüne müzekkere yazılarak güncel kapak hesabının yapılması istenilmiş ve icra müdürlüğü tarafından 26.09.2024 hesap tarihi itibariyle bakiye borç tutarının 7.457.170,72 TL olarak hesaplandığı bildirilmiştir.
@@ -196,6 +212,8 @@ Davalı vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b.1 maddesi
 
 ## İstanbul BAM 12. HD 2026/258 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198115300)
+
 Mahkemenin 26/04/2022 tarihli duruşmadaki ara kararı uyarınca davacı vekilinin UYAP'tan sunduğu 02/05/2022 tarihli dilekçesinde, netice-i talep somutlaştırılmış, ... ....araçları ve personelleri için yapılan 52.029,41-TL, 7.046,84-USD, 2.310-Euro ödemelerin, ... SRL için verilen yol avansları, yurtdışı tır çıkışı araç sürücü yol masrafları için yapılan 25.660-TL ve 1.355-Euro'luk ödemelerin, .... AŞ adına ... .... tarafından tahsilatı yapıldıktan sonra iade edilmesi gereken 108.475-Euro ile 13.976,94-RON'un tahsili talepleri bakımından davayı takip etmedikleri bildirilmiştir. Buna göre davadaki talep, (1) ... (...)’ye ait hisselerinin Aknur A.Ş.'ne devri için yapılan 1.500.000-Euro ödemenin davalılar ... ve ...'dan müteselsilen tahsili ile davacı ...... AŞ'ye iadesi; (2) bu ödeme için çekilen banka kredisi faizi olan 144.627,19-TL’nin ... ve ...'dan müteselsilen tahsili ile davacı ....... AŞ'ye iadesi; (3) davacı ... tarafından ödenen 230.000-Euro’luk bono bedelinin davalılar ... ile ...’tan müteselsilen tahsili ile davacı ...'a iadesi,;
 (4) davacı ... tarafından ..., ....ve ...'a elden borç olarak verilen 15.000-TL'nin, davalılar ... ve ...'dan müteselsilen tahsili ile davacı ...'a iadesi; (5) davalıların sözleşmeye ve rekabete aykırı davranışları nedeniyle talep edilen 10.000-TL maddi ve (6) 10.000-TL manevi tazminat ve (7) rekabete ayrılık sebebiyle istenen 10.000-TL’nin, davalılar ... ve ...'tan müteselsilen tahsili ile davacı ....... AŞ'ye ödenmesine" karar verilmesi istemidir.Mahkemece 10/05/2022 tarihli duruşmada, davacıların ... SRL araçları ve personelleri için yapılan 52.029,41-TL, 7.046,84-USD, 2.310-Euro ödemelerin, ... SRL için verilen yol avansları, yurtdışı tır çıkışı araç sürücü yol masrafları için yapılan 25.660-TL ve 1.355-Euro'luk ödemelerin, ....... AŞ adına ... SRL tarafından tahsilatı yapıldıktan sonra iade edilmesi gereken 108.475-Euro ile 13.976,94-RON (Rumen Leyi)'un tahsili talepleri yönünden davanın 02/05/2022 tarihi itibariyle HMK 150 uyarınca işlemden kaldırılmasına, 02/05/2022 tarihi itibariyle işlemden kaldırılmasına karar verilen taleplerin bu davadan tefriki ile tefrik edilen talepler bakımından dava mahkemenin 2022/332 esasına kaydedilmiştir.
 
@@ -204,6 +222,8 @@ Mahkemenin 26/04/2022 tarihli duruşmadaki ara kararı uyarınca davacı vekilin
 Davacılar vekilinin ve davalı ...'ın istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2026/257 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193703500)
 
 Davalı vekili cevap dilekçesinde; davacı borçlunun davaya konu çekin teminat olarak verildiği gerekçesi ile İstanbul .... İcra Hukuk Mahkemesinin 2016/668 Esas sayılı dosyası ile dava açtığını ve davanın reddedildiğini, tüm safahattan geçerek de kesinleştiğini, davacı borçlunun dilekçesinde bahsettiği diğer çeki ile ilgili ise aynı gerekçelerle ile itiraz da bulunduğunu, İstanbul ...
 

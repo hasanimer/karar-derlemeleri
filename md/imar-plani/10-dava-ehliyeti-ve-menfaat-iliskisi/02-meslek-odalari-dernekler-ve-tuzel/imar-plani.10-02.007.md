@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 13. D. 2020/1971 E., 2021/4129 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/789320800)
+
 …
 
 ...
@@ -42,6 +44,8 @@ Uyuşmazlık, davalı idare tarafından gerçekleştirilen ihalenin dayanağı o
 
 ## Danıştay 13. D. 2021/2220 E., 2021/3289 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/724193700)
+
 …
 
 …İdare Mahkemesi'nce verilen kararda; davacı Oda tarafından, dava dilekçesinde Odaya ait hak ve yükümlülükler belirtilmiş ise de Mahkemelerinin 21/01/2021 tarihli ara kararı gereği sunulan cevabi yazı ve eki belgeler göz önüne alındığında ihale sürecinin hâlihazırda devam etmekte olduğu, davacı Odanın anılan ihale kapsamında herhangi bir başvurucu (istekli, teklif sahibi vb.) sıfatına sahip olmadığı, hâliyle dava konusu ihale işleminin davacı Odanın ve şehir plancılığı mesleği mensuplarının ne tür bir menfaatini ihlâl ettiği hususunun ise açık ve anlaşılır biçimde ortaya konulamadığı, dava konusu ihale ile davacı Oda arasında somut, güncel ve meşru bir menfaat ilişkisinin bulunmadığı, ihaleye konu işin Odanın kuruluş amaçları ve şehir planlamasına yönelik olmadığı anlaşıldığından, davacı Oda tarafından kendi adına açılan davada ehliyetinin bulunmadığı sonucuna varılmıştır.
@@ -57,6 +61,8 @@ sonucuna varılmıştır.
 
 ## Danıştay 6. D. 2018/4879 E., 2021/3212 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/672449900)
+
 Ankara ili, Pursaklar ilçesi, ... ve ... Mahallelerinde yapılan yol çalışmaları, bu çalışmanın dayanağı Ankara Büyükşehir Belediye Meclisinin ... tarih ve ... sayılı kararıyla kabul edilen 1/25.000 ve 1/5000 ölçekli nazım imar planı değişiklikleri ile Pursaklar Belediye Meclisinin ... tarih ve ... sayılı kararı ile kabul edilip Ankara Büyükşehir Belediye Meclisinin ... tarih ve ... sayılı kararıyla onaylanan 1/1000 ölçekli uygulama imar planı değişikliğinin iptali istemiyle açılan davanın, yol çalışmasına ilişkin kısmının ehliyet yönünden reddi, imar planlarına yönelik kısmının ise süre aşımı nedeniyle reddi yolundaki .... İdare Mahkemesinin ... tarih ve E:…, K:… sayılı kararına karşı yapılan istinaf başvurusunun reddine dair ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen ... tarih ve E:..., K:... sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
 
 …
@@ -68,6 +74,8 @@ Bu bağlamda, planlama alanının yaklaşık 360 hektarlık alanı kapsayan ... 
 ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen ... tarih ve E:..., K:... sayılı karar ve dayandığı gerekçe hukuk ve usule uygun olup bozulmasını gerektirecek bir sebep bulunmadığından, anılan kararın ONANMASINA …
 
 ## Danıştay 6. D. 2017/4211 E., 2021/817 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/650313700)
 
 Mimari projenin bütüncül olarak ifa edilmesiyle içmimarlık meslek alanı içerisinde bulunan bölümlerini de icra etmiş olmaları ve bu projelerin uygulanmasıyla ortaya çıkan iç mekanlar kamu zararına neden olduğu, içmimarlık mesleğini mimarların icra etmesi neticesinde, ülkemizde 54 üniversiteden mezun olan 54 bin içmimarın Anayasal hakkı olan kamu kurumlarında ve diğer alanlarında çalışma haklarının ihlal edildiği, mimarlık mesleği mensuplarının alanlarını genişletmesi ile rekabet koşullarının olumsuz etkilediği, içmimarlık yapan oda üyelerinin hazırlayarak belediyelere ruhsat almak üzere sunması gereken projelerin, rekabet kuralları ihlal edilerek mimarlar tarafından hazırlanmakta olduğu ve bunun içmimarları mağdur ettiği, Anayasanın eşitlik ilkesine aykırı olduğu, mimarlık hizmetleri içerisinden mimari iç mekan düzenleme ve donanımı hizmetleri TMMOB'nin 12 Mart 2005 tarihli, 215 sayılı kararı ile içmimarlık mesleğinin faaliyet alanı içerisinde bulunan iç mekan düzenleme ve donanımı hizmetlerinin, içmimari planlama, sistem detayı donatım detayı, tefriş gibi argümanların mimari proje içerisinde mimar tarafından gösterilmesinin hukuka aykırı olduğu ileri sürülmektedir.
 
@@ -82,6 +90,8 @@ Fıkrasında, "Mimari proje; mimarlar tarafından uygulama imar planına, parsel
 Yönetmeliğin 66. maddesinin 3.bendinde, "İlgili idareler, gerekmesi halinde ilgili kamu kuruluşlarının da katılımıyla, uzmanlardan oluşan mimari estetik komisyonları kurar. Komisyon idare bünyesindeki en az biri mimar olmak üzere inşaat mühendisi, peyzaj mimarı, sanat tarihçisi, şehir plancısı ve harita mühendisinden oluşur." hükmü yer almıştır.
 
 ## Danıştay İdare Dava Daireleri Kurulu 2020/164 E., 2021/118 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/822237800)
 
 …
 
@@ -105,6 +115,8 @@ Davanın reddine ilişkin İdare Mahkemesi kararına yönelik olarak yapılan is
 
 ## Danıştay 6. D. 2016/820 E., 2020/13231 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/647631300)
+
 Temyize konu kararda; ... parsel sayılı taşınmazın dava konusu 1/5000 ölçekli mevzii nazım imar planında 28 MGW elektrik enerjisi üretmek üzere güneş enerjisi santrali alanı olarak planlandığı, 1/5000 ölçekli nazım imar planının dayanağı olan üst ölçekli … tarihli, … sayılı büyükşehir belediye meclisi kararı ile kabul edilen 1/25000 ölçekli nazım imar planında bölgenin "orman alanı" olarak görüldüğü, 1/25000 ölçekli nazım imar planı notları incelendiğinde, güneş enerji santralinin ormanlık alanlarda yapılabilecek tesisler arasında sayılmadığı, sadece tarım ve hayvancılıkla ilgili yapıların yer alabileceği ve bunların alt ölçekli planlarda belirleneceğinin belirtildiği, Mekansal Planlar Yapım Yönetmeliğinin, nazım imar planı lejandlarını gösteren Ek-1/ç maddesinde "Enerji, Üretim, Dağıtım ve Depolama" lejantları ile "Orman Alanı" lejandının farklı olduğu, taşınmazın 1/5000 ölçekli nazım imar planında güneş enerjisi santrali, 1/25000 ölçekli nazım imar planında ise orman alanı olarak planlandığı, 1/5000 ölçekli nazım imar planının üst ölçekli plana aykırı olduğu sonucuna varılmıştır.
 
 …
@@ -125,6 +137,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize 
 
 ## Danıştay 6. D. 2016/11916 E., 2020/12785 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785775500)
+
 Temyize konu kararda; uyuşmazlık konusu taşınmazlara ilişkin … Büyükşehir Belediye Meclisinin … tarih ve … sayılı kararı ile onaylanan 1/5000 ölçekli nazım imar planı değişikliğinin … İdare Mahkemesinin … tarih ve E:… K:… sayılı kararı ile iptaline karar verilmesi üzerine, davacıların isteği doğrultusunda eski 13.02.2009 onay tarihli nazım imar planına dönüş niteliğindeki 1/5000 ölçekli nazım imar planı değişikliğinin … Büyükşehir Belediye Meclisinin … tarih ve … sayılı kararı ile onaylandığı, bu nedenle başvurunun zımnen reddine ilişkin işlemin 1/5000 ölçekli nazım imar planı değişikliğine ilişkin kısmı yönünden davanın konusuz kaldığı, diğer taraftan 10.05.2012 onay tarihli 1/5000 ölçekli nazım imar planının şehircilik ilkelerine, planlama tekniklerine ve kamu yararına aykırı olduğu yargı kararı ile tespit edilerek iptaline karar verildiğinden, anılan üst ölçekli plana dayanılarak yapılan 15.10.2012 onay tarihli 1/1000 ölçekli uygulama imar planı değişikliğinde, bu plan doğrultusunda …
 Belediye Encümeninin … tarih ve … sayılı kararıyla yapılan parselasyonda ve davacının başvurusunun zımnen reddine ilişkin işlemin 1/1000 ölçekli uygulama imar planı değişikliğine ve parselasyona ilişkin kısmında hukuka uyarlık bulunmadığı sonucuna varılmıştır.
 
@@ -137,6 +151,8 @@ Diğer taraftan … Büyükşehir Belediye Meclisinin …. tarih ve … sayılı
 Davanın yukarıda özetlenen gerekçeyle davacının başvurusunun reddine ilişkin dava konusu işlemin 1/5000 ölçekli nazım imar planına ilişkin kısmı yönünden dava hakkında karar verilmesine yer olmadığına, dava konusu 1/1000 ölçekli uygulama imar planı değişikliğinin, ifraz-tevhit-terk işleminin ve davacının başvurusunun reddine ilişkin işlemin 1/1000 ölçekli uygulama imar planı değişikliği ile imar uygulamasına ilişkin kısmının iptaline ilişkin temyize konu …. İdare Mahkemesinin … tarih ve E:…
 
 ## Danıştay 6. D. 2016/8011 E., 2020/10538 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/643174200)
 
 Ankara ili, … ilçesi, ... Mahallesi, ... mevkii, ..., ... ve ... parsel sayılı taşınmazların bulunduğu alanda ... tarihli, ... sayılı belediye encümeni kararıyla kabul edilen parselasyon işlemine yapılan itirazın reddine ilişkin ... tarihli, ... sayılı belediye encümeni kararı ile dayanağı ... tarihli, ... sayılı belediye meclisi kararıyla kabul edilen 1/1000 ölçekli uygulama imar planının iptali istenilmiştir.
 
@@ -158,6 +174,8 @@ Dava konusu işlemlerin yukarıda özetlenen gerekçeyle iptaline ilişkin temyi
 
 ## Danıştay 6. D. 2019/21505 E., 2020/9124 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/781925100)
+
 …
 
 … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararında; davacı şirketin maliye hazinesiyle yaptığı kat karşılığı inşaat sözleşmesine istinaden, mevcut imar planına uygun şekildeki imar durumu ve yapı ruhsatı talebinin haklı sebepler olmaksızın geciktirildiği, bazı tadilat ruhsatı talepleri ile yapı kullanma izin belgesi taleplerinin, … Bölge İdare Mahkemesi … İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararı ile sabit olduğu üzere haksız olarak yerine getirilmediği, bu nedenle davacının, tadilat ruhsatı ve yapı kullanma izni verilmesi istemiyle Çevre Şehircilik İl Müdürlüğüne başvurmak zorunda kaldığı, ilgili Bakanlıkça verilen tadilat ruhsatı ve yapı kullanma izinin iptali istemiyle davalı belediye tarafından açılan davanın netice olarak reddine karar verildiği, bu karara karşı yapılan istinaf başvurusunun reddi yolunda verilen …
@@ -173,6 +191,8 @@ Söz konusu 23.05.2008 onay tarihli 1/5000 ölçekli nazım imar planı değişi
 Yukarıda özetlenen gerekçeyle maddi tazminat isteminin … TL'lik kısmının kabulüne, fazlaya ilişkin maddi tazminat istemi ile manevi tazminat isteminin reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının, maddi tazminat isteminin kabulüne ilişkin kısmının BOZULMASINA …
 
 ## Danıştay 8. D. 2016/14835 E., 2020/6068 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/661771300)
 
 Form A, Form B, Form C ücretlerinin fahiş olduğu ve neye göre belirlendiğinin belirsiz olduğu, 2016 1. yarıyıl Mesleki Denetim Uygulaması Esasları ve Belge Ücretlendirme İlkeleri'nin 7. bendinde danışmanlık ücretinin 200 TL olarak uygulanacağının düzenlendiği, ancak hizmetin içeriğine bakılmaksızın planlama ve plancı ile ilgili olmayan herhangi bir hizmet verilmiş olsa dahi ücret talep edilmesinin haksızlık olduğu, Tablonun 8/2. maddesinde yer alan ilkenin, ticari sırları, vergi mahremiyetini ihlal eder nitelikte olduğu, 3194 sayılı İmar Kanunu'nun "Planların hazırlanması ve yürürlüğe konulması" başlıklı 8. maddesine 12.07.2013 günlü ve 6495 sayılı Kanun'un 73. maddesi ile eklenen (ı) bendi ile açıkça projeler üzerinde mesleki denetim yapılmasının yasaklandığı, mesleki denetim ücret karşılığı olmayıp kamu hizmeti niteliği taşıdığından, ücretlendirmenin yapılamayacağı, mesleki denetim uygulaması adı altında mesleki faaliyetin kontrolü sınırlarının aşıldığı iddia edilmektedir.
 
@@ -190,11 +210,15 @@ Dava konusu Yönetmeliğin 4. maddesinin (p) bendi, 4. maddesinin (s) bendi, 8. 
 
 ## Danıştay 13. D. 2018/2908 E., 2020/276 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/585881700)
+
 TMMOB Şehir Plancıları Odası (... Şubesi), TMMOB Mimarlar Odası (... Büyükkent Şubesi) ve TMMOB İnşaat Mühendisleri Odası (... Şubesi) tarafından ... Kruvaziyer Liman Alanına İlişkin Nazım İmar Planı ve Koruma Amaçlı İmar Planının onaylanmasına ilişkin ÖYK'nın 22/10/2012 tarih ve 2012/160 sayılı kararının iptali ve yürütmenin durdurulması istemiyle 01/02/2013 tarihinde Danıştay Altıncı Dairesinde açılan davada, anılan Dairenin 23/09/2013 tarih ve E:2013/821 sayılı kararıyla yürütmenin durdurulması isteminin reddine karar verilmiş, bu karara karşı davacılar tarafından itiraz edilmesi üzerine Danıştay İdari Dava Daireleri Kurulu'nun 17/04/2014 tarih ve YD İtiraz No:
 2013/894 sayılı kararıyla, "yerinde yaptırılacak keşif ve bilirkişi incelemesi sonucunda yürütmenin durdurulması istemi hakkında yeniden bir karar verilmek üzere itirazın kabulüne ve yürütmenin durdurulması isteminin reddine ilişkin kararın kaldırılmasına" karar verilmiş, bu karar ÖİB'ye 08/10/2014 tarihinde tebliğ edilmiş, bu karar sonucunda Danıştay Altıncı Dairesinin 14/10/2014 tarihli kararıyla, yerinde keşif ve bilirkişi incelemesi yaptırılıp, bilirkişi raporu alındıktan sonra konu hakkında yeniden bir karar verilinceye kadar yürütmenin durdurulması isteminin kabulüne karar verilmiş, ayrıca yine aynı tarihli ara kararı ile davacı şirketin davalı idare yanında davaya katılma istemi de kabul edilmiştir. Sözleşmenin 13. maddesinde "Türk resmi makamlarının, yükümlülüklerin yerine getirilmesini geciktiren vaya imkansız kılan kararları, eylem ve işlemleri" mücbir sebep halleri arasında sayılmış, yine aynı maddede, bir olayın mücbir sebep olarak kabulü için olayın gerçekleştiği andan itibaren 5 (beş) iş günü içerisinde TDİ'ye bildirilmiş olması gerektiği öngörülmüştür.
 Davacı şirketin, davalı idare yanında davaya katılmasına ilişkin dilekçenin hangi tarihte Danıştay kaydına girdiği bilinmemekle birlikte, anılan davadan katılma kararının verildiği 14/10/2014 tarihinde haberdar olduğu, ancak bu duruma ilişkin olarak Sözleşmede öngörüldüğü üzere 5 iş günü içerisinde TDİ'ne bir başvurusunun bulunmadığı, diğer bir anlatımla, 24/12/2014 tarih ve HUK/06 sayılı yazı ile yapılan başvurunun 5 iş günlük süreden çok sonra yapıldığı görüldüğünden, gerekli bildirimin Sözleşmede öngörülen süre içerisinde yapılmadığı dikkate alındığında, mücbir sebep koşullarının oluşmadığı açıktır.
 
 ## Danıştay 6. D. 2013/6220 E., 2018/10656 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1150938800)
 
 Dava konusu edilen yönetmelik hükümlerinin 08.09.2013 tarihli Resmi Gazetede yayımlanan yönetmelikle değiştirilenleri açısından dava hakkında karar verilmesine yer olmadığına karar verilmesi gerektiği, diğer kısımları açısından ise davanın reddi gerektiği savunulmuştur.
 

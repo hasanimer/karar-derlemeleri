@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2022/8597 E., 2023/3028 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/987515500)
+
 Antalya ili, Kepez ilçesi, …Mahallesi, … ada, … parsel sayılı taşınmaz üzerinde bulunan binada ruhsat ve eki projesine aykırı imalatlar yapıldığından bahisle, tespite konu yapının, 3194 sayılı İmar Kanunu'nun 32. maddesi uyarınca ruhsatlandırılması veya ruhsatlı projesine uygun hale getirilmesi için bir ay süre verilmesine, verilen süre içerisinde ruhsatlandırılmaması veya ruhsatlı projesine uygun hale getirilmemesi durumunda yıkımına ve yıkım masraflarının yapı sahibinden tahsil edilmesine; aynı Kanun'un 42. maddesinin ikinci fıkrası uyarınca yapı sahibine 264.699,48-TL idari para cezası verilmesine ilişkin Kepez Belediye Encümeninin … tarih ve … sayılı kararının iptali istenilmiştir.
 
 …
@@ -49,6 +51,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2023/663 E., 2023/2150 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/986950400)
+
 Uyuşmazlığa konu Tebliğ'in 5. maddesinin ikinci fıkrasının (a) bendinde, yapı ruhsatı veya yapı kullanma izni bulunmayan yapılardaki aykırılıklarda, yapının tamamı için hesaplanan yapı kayıt belgesi bedeline, maliklerin eşit olarak katılmak zorunda olduğu, yapı kayıt belgesi bedelinin tamamı ödenmeden yapı kayıt belgesi düzenlenemeyeceği, paylı mülkiyetin bulunduğu taşınmazlarda, yapı kayıt belgesi bedelinin tamamını ödeyen yapı maliklerinden birinin genel hükümler çerçevesinde diğer yapı maliklerinden kendi paylarına düşen miktarı talep etme hakkına sahip olduğunun hüküm altına alındığı; paylı maliki olduğu yapı hakkında başka bir paylı malik tarafından yapı kayıt belgesi düzenlenmesi amacı ile başvuru yapılmasında ve bu kapsamda yapı kayıt belgesi bedeli ödenmesinde tarafının rızasının bulunmadığı, bu bağlamda paylı mülkiyete konu taşınmazlar hakkında ödenen yapı kayıt belgesi bedelinin, paylı maliklere payları oranında rücu edilmesine dayanak oluşturan dava konusu Tebliğ hükmünün, Anayasa'ya, 4721 sayılı Türk Medeni Kanunu'na ve dava konusu Tebliğ'in dayanağı 3194 sayılı İmar Kanunu'nun geçici 16. maddesine aykırı olduğu ileri sürülmektedir.
 
 …
@@ -62,6 +66,8 @@ Dava konusu "Yapı Kayıt Belgesi Verilmesine İlişkin Usul ve Esaslar" başlı
 
 ## Danıştay 6. D. 2021/10336 E., 2023/2148 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/987796000)
+
 Dava açma süresinde açılmayan davanın bu nedenle reddi gerektiği, binanın lisanslı bir firma olan … Mühendislik isimli bir firma tarafından usulüne uygun olarak incelenip riskli bulunduğu, yapı malikleri tarafından riskli yapı işlemine itiraz edilmesi üzerine İstanbul Riskli Yapı Tespitine İtiraz Değerlendirme Teknik Heyetince verilen 03/08/2018 günlü karar ile itirazın oybirliğiyle reddedildiği, yapıda daha fazla tahribata neden olmamak için … Kentsel Dönüşüm isimli firma tarafından alınan karot numunelerinin sonraki tarihte düzenlenecek bir rapora esas alınmasının hukuken mümkün olduğu, imar barışından yararlanılarak alınan yapı kayıt belgesinin kentsel dönüşüm uygulamasına kadar geçerli olduğundan yıkıma engel teşkil etmeyeceği, güçlendirmeye ilişkin yönetmelikte belirlenen bir usul olduğundan riskli yapı raporunda bu hususa değinilmesinin gerekmediği, riskli yapı raporunun tebliğ edileceğine ilişkin mevzuatta bir hüküm bulunmadığı savunulmuştur.
 
 …
@@ -69,6 +75,8 @@ Dava açma süresinde açılmayan davanın bu nedenle reddi gerektiği, binanın
 2\. 6306 sayılı Kanunun Uygulama Yönetmeliğinin 3. maddesinin 1. fıkrasının (g) bendi yönünden ise DAVANIN REDDİNE …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2022/3130 E., 2023/1499 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/997428100)
 
 …
 
@@ -84,6 +92,8 @@ Davanın yukarıda özetlenen gerekçeyle kısmen süre aşımı nedeniyle kısm
 
 ## Danıştay İdare Dava Daireleri Kurulu 2023/7 E., 2023/8 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/999224100)
+
 Olayda; III. derece arkeolojik sit alanı ilan edilen taşınmazda yapılan yapı hakkında, yapı kayıt belgesi alındığı ve iptal edilmediğinden, kesin yapı yasağı bulunmayan, koruma kurulundan izin alınmak suretiyle de olsa yapı yapılabilecek bir alanda (III. derece arkeolojik sit) ruhsatlı bina üzerine, ruhsatsız yapılan ilave yaşama alanı için yapı kayıt belgesinin geçerli sayılarak, işleme konu yapının korunması gerekirken, yerin salt III. derece arkeolojik sit alanında kaldığından bahisle, yapı kayıt belgeli imalatın, belediyesince yıkılması yolunda alınan koruma bölge kurulu kararında hukuki isabet bulunmadığı gerekçesiyle, istinafa konu kararın kaldırılmasına ve dava konusu işlemin iptaline kesin olarak karar verilmiştir.
 
 …
@@ -91,6 +101,8 @@ Olayda; III. derece arkeolojik sit alanı ilan edilen taşınmazda yapılan yap�
 Açıklanan nedenlerle kurallar Anayasa’nın 56. ve 63. maddelerine aykırıdır. İptalleri gerekir." gerekçesiyle, 3194 sayılı İmar Kanunu’nun geçici 16. maddesinin dördüncü fıkrasına eklenen “…ve 2960 sayılı Kanun…” ibaresinin iptaline karar verilmiştir.
 
 ## Danıştay 6. D. 2020/8247 E., 2022/11739 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/880837200)
 
 İstanbul İli, Beykoz İlçesi, … Mahallesi, … pafta, … ada, … parsel sayılı taşınmaz üzerinde bulunan mevcut yapılara ilave ruhsatsız tek katlı yeni yapı yapıldığının tespit edildiğinden bahisle, 2960 sayılı Boğaziçi Kanununa göre İstanbul Büyükşehir Belediye Başkanlığı tarafından düzenlenen … tarihli, … sayılı yapı tatil tutanağı ile anıların yapıların yıkımına ilişkin işlemin iptali istenilmiştir.
 
@@ -113,6 +125,8 @@ Bu durumda; öncelikle, yapı tatil tutanağı ile tespit edilen aykırılıklar
 Yukarıda özetlenen gerekçeyle yapı tatil tutanağı yönünden davanın reddine …
 
 ## Danıştay 6. D. 2020/10545 E., 2022/9272 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859087600)
 
 Antalya İli, Kemer İlçesi, …Mahallesi, … sayılı parselde bulunan otelde ruhsatsız yapılar yapıldığından bahisle 3194 sayılı İmar Kanununun 32. maddesi uyarınca yıkımına, aynı Kanunun 42. maddesi uyarınca 203.386,68-TL para cezası verilmesine ilişkin Kemer Belediye Encümeni'nin … tarih ve … sayılı kararının iptaline karar verilmesi istenilmiştir.
 
@@ -140,6 +154,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2020/10550 E., 2022/2845 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/765887400)
+
 Tekirdağ ili, Süleymanpaşa ilçesi, … Mahallesi, … ada, … parsel sayılı taşınmazda 31/05/2018 tarihinde yapılan incelemede, ruhsatsız imalatlar yapıldığının tespit edilmesi üzerine, 3194 sayılı İmar Kanununun 42. maddesi uyarınca davacı şirkete 176.819,72 TL idari para cezası verilmesine ilişkin Süleymanpaşa Belediye Encümeninin … tarih ve … (… gündem) sayılı kararı ile anılan kararda belirtilen imar para cezasının tahsili amacıyla düzenlenen … tarihli ödeme emrinin iptali istenilmiştir.
 
 …
@@ -165,6 +181,8 @@ Buna göre; yapı kayıt belgesinin anılan Kanun maddesinde belirtilen usul ve 
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi … İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 13. D. 2021/4699 E., 2022/2603 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/798212600)
 
 …
 

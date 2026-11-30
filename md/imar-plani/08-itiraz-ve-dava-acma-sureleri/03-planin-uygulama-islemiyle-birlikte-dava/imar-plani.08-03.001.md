@@ -72,6 +72,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2022/3302 E., 2025/5543 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205053700)
+
 Mersin ili, Toroslar ilçesi, ... Mahallesi, ... ada, ... ve ... parsel ile ... ada, ... parsel sayılı taşınmazların bulunduğu alanda 1/5000 ölçekli nazım imar planı yapılmasına ilişkin Mersin Büyükşehir Belediye Meclisinin ... tarih ve ... sayılı kararının iptali istenilmiştir.
 
 …
@@ -98,6 +100,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin İdare M
 
 ## Danıştay 6. D. 2021/9411 E., 2025/3496 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188039100)
+
 İstanbul ili, Kağıthane İlçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmazı kapsayan alanda Kağıthane Belediye Meclisinin ... tarih ve ... nolu kararıyla onaylanan Kağıthane 4. Etap 1/1000 ölçekli uygulama imar planının iptali istenilmiştir.
 
 …
@@ -118,6 +122,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2022/7419 E., 2025/3186 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187727600)
+
 …
 
 ...İdare Mahkemesince verilen ... tarih ve E:..., K:...sayılı kararda; dava dosyasında bulunan bilgi ve belgeler ile yerinde yaptırılan keşif ve bilirkişi incelemesi sonucu düzenlenen raporun birlikte değerlendirilmesinden, dava konusu parseli de kapsayan alanın 1/25.000 ölçekli Tekirdağ İl Çevre Düzeni Planında gelişme konut alanı içinde kaldığı, Gecekondu Kanunu kapsamında 16/11/2020 onay tarihli Tekirdağ ili, Çorlu ilçesi ... (...) Mahallesi Gecekondu Önleme Bölgesine ilişkin 1/5000 ölçekli nazım imar planı ile 16/11/2020 tarihli Tekirdağ ili, Çorlu ilçesi Muhittin (Zafer) Mahallesi Gecekondu Önleme Bölgesine ilişkin 1/1000 ölçekli Uygulama İmar Planı hazırlanarak onaylandığı, dava konusu ... ada ... parselin 1/5000 ölçekli planda; kısmen 140 kişi/ha yoğunlukta konut alanı, kısmen eğitim tesis alanı fonksiyonunda kaldığı, 1/1000 ölçekli planda ise;
@@ -137,6 +143,8 @@ Bu durum karşısında, imar planlarına karşı, bir aylık askı süresi için
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin... tarih ve E:..., K:... sayılı kararının yukarıda belirtilen gerekçe ile ONANMASINA …
 
 ## Danıştay 6. D. 2023/3790 E., 2025/2791 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186204400)
 
 Kayseri ili, Kocasinan ilçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmazın kamulaştırma amacı doğrultusunda fuar alanı ve kamu hizmeti alanı olarak planlanması istemiyle yapılan başvurunun reddine ilişkin Kayseri Büyükşehir Belediyesi İmar ve Şehircilik Daire Başkanlığının ... tarih ve E.... sayılı işlemi ile Kayseri Büyükşehir Belediye Meclisinin ... tarih ve ... sayılı kararıyla kabul edilen 1/5000 ölçekli nazım ve 1/1000 ölçekli uygulama imar planı değişikliğinin ve Kayseri Büyükşehir Belediye Encümeninin ... tarih ve ... sayılı kararıyla kabul edilen parselasyon işleminin iptali istenilmektedir.
 
@@ -161,6 +169,8 @@ Bu itibarla, dava konusu plan değişikliği talebinin reddine ilişkin işleme 
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun değişik gerekçe ile reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:...
 
 ## Danıştay 6. D. 2024/7558 E., 2025/962 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1162674000)
 
 İstanbul İli, Bahçelievler İlçesi, ... Mahallesi, ... pafta, ... parsel sayılı taşınmazın 20/01/2008 onay tarihli, Bahçelievler Merkez Yenibosna Kocasinan 1/5000 ölçekli Nazım İmar Planındaki yeşil alanlar (park, çocuk bahçesi, oyun alanı) fonksiyonunun konut alanı olarak değiştirilmesi istemiyle davacılar tarafından yapılan 18/01/2022 tarihli başvurunun reddine ilişkin İstanbul Büyükşehir Belediye Başkanlığı'nın 02/02/2022 tarihli işlemi ile anılan planın iptali istenilmiştir.
 
@@ -192,6 +202,8 @@ Davanın yukarıda özetlenen gerekçeyle süre aşımı yönünden reddine ili�
 
 ## Danıştay 6. D. 2023/5101 E., 2024/6471 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152774100)
+
 Temyize konu kararda, Mahkemece mahallinde yaptırılan keşif ve bilirkişi incelemesi neticesinde düzenlenen raporunda; uyuşmazlığa konu taşınmazda öngörülen 12 metrelik yolun üst ölçekli 1/25.000 ölçekli çevre düzeni planı ile 1/100.000 ölçekli çevre düzeni planı kararlarına aykırı olmadığının, taşınmazın bulunduğu alanın iki yerleşim alanının arasında, planda tarımsal niteliği korunacak alan (2. derece) olarak tanımlanan bölgede yer aldığının, bu alanda yapılacak planlama çalışmalarında hem söz konusu tarımsal niteliği korunacak alan sınırı içindeki parsellerin bir yoldan servis almasını, hem kuzey ve güneyde yer alan yerleşmeler arasında bağlantı kurulmasını, hem de alanın tarımsal özelliklerinin korunmasını sağlayacak bir yol güzergahının belirlenmesi gerektiği, bu açıdan değerlendirildiğinde dava konusu alanda yol alanının düzenlenmesinin ve alandaki tarımsal faaliyetler dikkate alınarak mevcut kadastral yolların güzergahının belirlenmesinde esas alınmış olmasının şehircilik ilkelerine, planlama esaslarına ve kamu yararına uygun olduğunun değerlendirildiği; öte yandan, ...
 Belediye Başkanlığı Plan ve Proje Müdürlüğü'nün... tarihli, ... sayılı yazısında, taşınmazın güneyinden geçen dava konusu yolun, alanın kuzeyinden gelen ve yine parselin güneyinden devam ederek alanın kuzeyindeki kentsel kullanım alanları ile güneyindeki kentsel kullanım alanlarını birbirine bağlamakta olup, kuzeyden gelen yolun devamı niteliğinde olduğunun, 1/5000 ölçekli nazım imar planında dava konusu yolun doğusundan geçen ve 17 metrelik yolun devamı niteliğinde olan yolun genişliği plan üzerinde 12 metre olarak belirlenmiş iken, dava konusu yolun genişliğinin nazım imar planında 12 metrelik yoldan daha dar olarak çizildiğinin ancak üzerinde ölçü belirtilmemiş olduğunun ifade edildiği, dosyada yer alan plan paftalarında da söz konusu yolun genişliğinin gösterilmediğinin görüldüğü belirtilerek; dava konusu nazım imar planında davacıya ait taşınmazdan geçen yolun genişliğinin gösterilmemesi ve bilirkişi raporunda söz konusu yolun şehircilik ilkeleri ve planlama esaslarına uygun olduğu tespitlerine yer verilmesi sebebiyle nazım imar planının taşınmazdan geçen yol alanına ilişkin kısmında ve davalı idare tarafından buna dayanılarak tesis edilen kamulaştırma işleminde hukuka
 aykırılık bulunmadığı sonucuna varılmıştır.
@@ -209,6 +221,8 @@ Temyize konu kararın usul ve hukuka aykırı olduğu iddiasıyla bozulması ger
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin temyize konu... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2022/3895 E., 2024/3127 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1072315700)
 
 Ankara ili, Çankaya ilçesi, … Mahallesi, … ada, … ve … sayılı parsellere yönelik Ankara Büyükşehir Belediye Meclisinin … tarihli ve … sayılı kararı ile onaylanan 1/5000 ölçekli nazım imar planı değişikliği ile anılan imar planında yer alan, "İmarlı bir eğitim parseli üzerinde 18 derslikli inşaat bedeli Bakanlık 2013 birim fiyatları ile 1000TL/m² geçmeyecek şekilde ve tefrişsiz bir eğitim tesisi (okul, üniversite veya yurt) … , … parsellerde yapılacak yapının iskan müracaat tarihine kadar hibe olarak inşaa edilecektir.
 
@@ -232,6 +246,8 @@ Dava konusu işlemlerin iptali yolundaki İdare Mahkemesi kararına karşı yap�
 
 ## Danıştay 6. D. 2024/1022 E., 2024/2357 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1069307300)
+
 …
 
 … İdare Mahkemesince verilen … tarih ve E:… , K:… sayılı kararda; uyuşmazlıkta; davacılar tarafından, müşterek maliki oldukları Aydın ili, Didim ilçesi, … Mahallesi, yeni … ada, … parsel sayılı taşınmazın (eski 355 parsel) yer aldığı alana ilişkin dava konusu Kültür ve Turizm Bakanlığınca 20/03/2006 tarihinde onaylanan Aydın Didim Akbük Kıyı Kesimi 1.
@@ -249,6 +265,8 @@ Dosyanın incelenmesinden, davacı tarafından uyuşmazlık konusu 0/03/2006 tar
 Davanın yukarıda özetlenen gerekçeyle incelenmeksizin reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi … İdari Dava Dairesinin … tarih ve E:… , K:… sayılı kararının esasta oy birliği, gerekçede oy çokluğuyla BOZULMASINA …
 
 ## Danıştay 6. D. 2022/90 E., 2024/1837 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1058054200)
 
 …
 
@@ -268,6 +286,8 @@ Davanın yukarıda özetlenen gerekçeyle süre aşımı yönünden reddine ili�
 
 ## Danıştay 6. D. 2021/4452 E., 2023/7172 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1022296500)
+
 …
 
 … İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararda; dava dışı şahıslar tarafından dava konusu nazım ve uygulama imar planlarının iptali istemiyle açılan farklı bir davada … İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararda, Kozan kent merkezinde, imar yolları ile birlikte hesaplandığında toplamda yaklaşık 60 hektarlık alanda yapılan dava konusu değişikliklerin, plan ana kararlarını ve bütünlüğünü etkileyen köklü nitelikte değişiklikler olduğu gözetildiğinde plan revizyonuna konu edilmesi gerekirken plan değişikliği şeklinde yapılmasının uygun olmadığı, ayrıca planlama alanında büyük yüz ölçümlü konut alanlarının ticaret+konut alanı, ticaret+konut alanlarının da konut alanı olarak planlanmasının neden olduğu yoğunluk kararı değişikliklerinin plan bütünlüğüne doğrudan etki ettiği, alanda donatı dengesinin sağlanamadığı anlaşıldığından dava konusu işlemlerde hukuka uyarlık bulunmadığı neticesine varıldığı gerekçesiyle dava konusu işlemlerin iptaline karar verildiği, anılan karara karşı yapılan istinaf başvurusunun …Bölge İdare Mahkemesi …
@@ -282,6 +302,8 @@ Davanın yukarıda özetlenen gerekçeyle süre aşımı yönünden reddine ili�
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi … İdari Dava Dairesinin … tarih ve E:…
 
 ## Danıştay 6. D. 2019/21047 E., 2023/5807 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998462200)
 
 Temyize konu kararda; uyuşmazlık konusu ... sayılı parselin "turizim bölgesi" alanına dönüştürülmesine dair 1/100.000 ölçekli İl çevre düzeni planı'na karşı açılan ... İdare Mahkemesinin E: ... sayılı dosyasında yerinde yaptırılan keşif ve bilirkişi incelemesi sonucu düzenlenen rapor ile dosyadaki bilgi ve belgelerin birlikte değerlendirilmesinden, Hatay ili, İskenderun ilçesi, .
 Mıntıka, ... ve ... , ..., ..., ..., ..., ..., ... sayılı parseller tevhit edilerek ... sayılı parselin oluşturulduğu, ... sayılı parselin "turizm bölgesi" alanına dönüştürülmesine ilişkin 1/100.000 ölçekli il çevre düzeni planı kararlarının plan hiyerarşisine, plan tekniğine, planlama ilkelerine, şehircilik esaslarına ve kamu yararına uygun olmadığı anlaşıldığından ... sayılı parselin "yeşil alandan" "turizm bölgesi" alanına ayrılmasına dair 1/25.000 ölçekli "İskenderun Körfezi ve Yakın Çevresi Çevre Düzeni Planı Değişikliği"nin de şehirleşme ilkelerine, planlama esaslarına ve kamu yararına uygun olmadığı bu plana dayanılarak tesis olunan ve bu planla birlikte dava konusu edilen ... sayılı parsele yönelik 1/1000 ölçekli uygulama ve 1/5000 ölçekli nazım imar planları ile parsele verilen yapı ruhsatının da hukuka uygun olmadığı sonucuna varılmıştır.
@@ -299,5 +321,7 @@ Bu durumda, davacı oda tarafından her ne kadar taşınmaz için yapı ruhsatı
 Dava konusu işlemlerin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize konu ... İdare Mahkemesinin ... tarih ve E:...
 
 ## Danıştay 6. D. 2023/1140 E., 2023/5174 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1000137300)
 
 Öte yandan, 1/100.000 ölçekli çevre düzeni planının uygulama işlemi niteliğindeki alt ölçekli bir planın onaylanması üzerine dava açma süresinin yeniden başlayacağı kabul edilmekle birlikte, uyuşmazlıkta, dava konusu 1/100.000 ölçekli çevre düzeni planının onayından sonra onaylanan alt ölçekli çevre düzeni planı yahut imar planı bulunmadığından dava açma süresinin yeniden işlemeye başlaması durumu da söz konusu değildir.

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay İdare Dava Daireleri Kurulu 2021/2817 E., 2023/3136 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1052434400)
+
 …
 
 ve plan notunun içeriği ile bilirkişi raporunda yer verilen görüşlerden, davacının iddialarının plan hükmünü kusurlandırmadığı, plan karmaşasına neden olmayacağı, bu nedenle plan notunun şehircilik ilkelerine ve planlama esaslarına uygun olduğu, …
@@ -35,6 +37,8 @@ Bilirkişi raporunda da ifade edildiği üzere, ilgili plan hükümlerinin alt �
 Temyize konu kararın, Çevre Düzeni Planının 9.15., 9.16., 9.33.1. sayılı plan hükümleri ile Antalya ili, Korkuteli ilçesi, Korkuteli Barajı İçme Suyu Havzası içerisinde öngörülen gelişme alanları dışında kalan kısımlarının ONANMASINA …
 
 ## Danıştay 6. D. 2019/1097 E., 2023/2329 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/992778000)
 
 Çevre, Şehircilik ve İklim Değişikliği Bakanlığınca 16.07.2014 tarihinde onaylanan Konya-Karaman Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planının iptali istenilmiştir.
 
@@ -56,6 +60,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle kısmen iptali, kısmen da
 
 ## Danıştay 2. D. 2021/10614 E., 2023/2302 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/956447500)
+
 …
 
 ... İdare Mahkemesinin temyize konu kararıyla; İşyeri Açma ve Çalışma Ruhsatlarına İlişkin Yönetmelik uyarınca akaryakıt istasyonlarına ruhsat verilebilmesi için yapı ruhsatının bulunmasının yasal zorunluluk olduğu, uyuşmazlık konusu akaryakıt istasyonuna 12/04/1995 tarihinde geçici yapı ruhsatı düzenlendiği, İZSU Genel Müdürlüğü tarafından 11/09/2000 tarihinde yerinde yapılan incelemede akaryakıt satış istasyonu olarak yapı ruhsatı alan yapıların yıkıldığı ve yeni inşaat yapıldığının tespit edildiği, uyuşmazlık konusu istasyon için ... Petrol Tic. Ltd.
@@ -73,6 +79,8 @@ Davacı tarafından; ruhsat başvurusuna konu akaryakıt istasyonu için 1995 ta
 2\. ... İdare Mahkemesince verilen … günlü, E:…, K:… sayılı kararın ONANMASINA …
 
 ## Danıştay 2. D. 2021/10566 E., 2023/1291 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/963031000)
 
 …
 
@@ -96,6 +104,8 @@ mevzuata uygun olarak işletilip işletilmediği, mevzuatın öngördüğü koş
 
 ## Danıştay İdare Dava Daireleri Kurulu 2023/249 E., 2023/487 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/908392300)
+
 …
 
 ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla …
@@ -111,6 +121,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin İdare M
 
 ## Danıştay İdare Dava Daireleri Kurulu 2022/422 E., 2023/385 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/899880900)
+
 …
 
 … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla …
@@ -124,6 +136,8 @@ Ayrıca, yapı ruhsatının dava konusu yapılmadığı halde, imar planına uyg
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin İdare Mahkemesi kararına yönelik yapılan istinaf başvurusunun reddi yolundaki … Bölge İdare Mahkemesi … İdari Dava Dairesinin … tarih ve E:…
 
 ## Danıştay 6. D. 2021/7196 E., 2023/201 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/922384700)
 
 Temyize konu kararda; mahallinde yaptırılan keşif ve bilirkişi incelemesi sonucunda düzenlenen ilk bilirkişi raporu, ek bilirkişi raporu ve Danıştay Altıncı Dairesinin bozma kararına uyularak mahallinde yeniden yaptırılan keşif ve bilirkişi incelemesi sonucunda düzenlenen bilirkişi raporu ile dosyada yer alan bilgi ve belgelerin birlikte değerlendirilmesinden, taşınmaz için yapı ruhsatının düzenlendiği tarihte yürürlükte olan 1/1.000 ölçekli uygulama imar planında taşınmaza yönelik herhangi bir yapılaşma koşulu öngörülmediği, ruhsata aykırı şekilde yapıldığı tespit edilen imalatlar binanın yerleşimi, kat adedi ve kat yüksekliğinde herhangi bir değişiklik meydana getirmediğinden, dava konusu işlemin tesis edildiği tarihte yürürlükte bulunan Planlı Alanlar Tip İmar Yönetmeliğinde belirlenen bina çekme mesafelerine, kat adedine, kat yüksekliğine, bina cephesine aykırılık oluşturmadığı, yapılan ilavelerin yapı bütünlüğünü bozmadığı anlaşıldığından, taşınmazda ruhsatsız şekilde yapılan ilave imalatlar için yapı ruhsatı düzenlenmesinde teknik olarak bir sakınca bulunmadığı sonucuna varılmıştır.
 
@@ -141,6 +155,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize 
 
 ## Danıştay 6. D. 2020/9654 E., 2023/178 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/928587200)
+
 Danıştay İdari Dava Daireleri Kurulunun bozma kararına uyularak İdare Mahkemesince verilen kararda; mahallinde yaptırılan keşif ve bilirkişi incelemesi sonucunda düzenlenen bilirkişi raporu ve ek rapor ile dosyada yer alan bilgi ve belgelerin birlikte değerlendirilmesinden, yapının ruhsat ve eklerine uygun olduğu, kullanılmasında fen bakımından mahzur bulunmadığı, yapı kullanma izni verilmesi istemiyle yapılan başvurunun kanunda öngörülen şartları taşıdığı, bu nedenle başvurunun reddine yönelik dava konusu işlemde hukuka uyarlılık bulunmadığı sonucuna varılmıştır.
 
 …
@@ -152,6 +168,8 @@ Bu itibarla, taşınmazın mevcut tarımsal niteliği, bölgede onaylı üst kad
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin ... İdare Mahkemesinin … tarih ve E:…
 
 ## Danıştay 13. D. 2018/1338 E., 2023/66 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/954290400)
 
 …
 
@@ -168,6 +186,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin İdare M
 
 ## Danıştay 6. D. 2020/3880 E., 2023/62 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/895302500)
+
 KARAR DÜZELTME TALEP EDENİN İDDİALARI:
 Davalı tarafından, uyuşmazlık konusu taşınmaza, dava dışı …ada, … parsel sayılı taşınmazın imar planında tercihli alan kullanımında kaldığı dönemde 19/12/2007 tarihinde yapı ruhsatı verildiği, …ada, … parsel sayılı taşınmazın, dava konusu parselden önceki bir tarihte akaryakıt istasyonu olarak planlandığı, ancak daha sonrasında bu kullanımın tercihli alan kullanımına dönüştürüldüğü, bu nedenle …ada … parsel sayılı taşınmaza akaryakıt istasyonu yapılması amacıyla yapı ruhsatı alınamadığı, tercihli alan kullanım kararına karşı parsel maliki tarafından açılan davada verilen iptal kararı sonrasında …ada … parsel sayılı taşınmazın tekrar akaryakıt istasyonu alanı olarak planlandığı, bu nedenle uyuşmazlık konusu …ada … parsel sayılı taşınmaz yönünden ilk yapı ruhsatının verildiği tarihte mevcut olan koşulların yargı kararı uyarınca davacının aleyhine olacak sekilde geçerliliğini yitirdiğinden davacının yapı ruhsatının önceden alınmış olarak kabul edilemeyeceği ve kazanılmış hak oluşturmayacağı, bu nedenle ilk yapı ruhsatına dayanarak yenileme ruhsatı verilmesinin de mümkün olmayacağı ileri sürülerek Danıştay Altıncı Dairesince verilen kararın kaldırılarak davanın reddi yolundaki kararın
 onanmasına karar verilmesi gerektiği ileri sürülmektedir.
@@ -179,6 +199,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin …İdare Mahkemesinc
 tarih ve E:…, K:…sayılı kararın 2577 sayılı Kanunun 49. maddesi uyarınca ONANMASINA …
 
 ## Danıştay 6. D. 2022/7580 E., 2022/12051 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/935095000)
 
 İstanbul İli, Silivri İlçesi, ... Mahallesi, ... pafta, ... parsel sayılı taşınmaza yönelik 10.12.2012 onay tarihli 1/5000 ölçekli Silivri Merkez Sahil Bölgesi Nazım İmar Planı değişikliği ile plan notlarının genel hükümler başlıklı 3. ve 5. maddelerinin iptali istenilmektedir.
 
@@ -200,6 +222,8 @@ Yukarıda özetlenen gerekçeyle taşınmazın 18. madde uygulama sınırı içe
 
 ## Danıştay 6. D. 2021/3250 E., 2022/12017 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885542300)
+
 …
 
 ...
@@ -215,6 +239,8 @@ Kanunun yürürlüğe girdiği tarihte Boğaziçi gerigörünüm ve etkilenme b�
 Davalılar ve davalılar yanında müdahilin temyiz istemlerinin kısmen kabulüne, temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının, dava konusu işlemin iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun …
 
 ## Danıştay 6. D. 2020/4584 E., 2022/10765 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/889848000)
 
 …
 
@@ -237,6 +263,8 @@ Belediye Meclisi kararıyla onaylanan plan değişikliğinin Kıyı Kanunu hük�
 Mahkeme kararının redde ilişkin kısmına yönelik olarak yapılan davacının istinaf başvurusunun reddine, davalı idarenin istinaf başvurusunun kabulüne, ... İdare Mahkemesi'nin ... tarih ve E:..., K:... sayılı kararının, dava hakkında karar verilmesine yer olmadığına ilişkin bölümünün kaldırılması, davanın bu kısım yönünden de reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2022/4940 E., 2022/10469 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/874824100)
 
 Davacı tarafından, dört yıllık şehir ve bölge planlama bölümü mezunu olduğu, 21/12/2004 tarihinden itibaren Yenimahalle Belediyesi İmar ve Şehircilik Müdürlüğü planlama şubesinde ... olarak çalıştığı, fiilen planlamaya ilişkin iş ve işlemleri yürütmekte olduğu, yetkili şehir plancısı olarak imza attığı ve yapılan planlama işlerinin bütün sorumluluğunu üstlendiği, Adalet Bakanlığınca planlama konusunda bilirkişi olarak görevlendirildiği, Yönetmelikte imar planı yapımı yeterlilik belgesi grubunun yükseltilmesinde yapılan planlama işlerinin ve belli yerlerde belli süreler çalışmanın esas alındığı, ancak çalışılan yerdeki istihdam şeklinin nazara alınmadığı, dava konusu Yönergenin dayanağı durumundaki bu Yönetmeliğe aykırı olduğu, söz konusu Yönergenin yürürlüğe girdiği tarihe kadar kendisi ile aynı durumda bulunan kişilerin yükselme başvurularının kabul edildiği, dava konusu işlemlerin hukuka aykırı olduğu ve iptallerine karar verilmesi gerektiği ileri sürülmektedir.
 

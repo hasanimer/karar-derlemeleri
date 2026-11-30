@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2014/2387 E., 2014/4122 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/94047300)
+
 …
 
 .... İdare Mahkemesince verilen ...tarihli, E:..., K:...sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
@@ -35,6 +37,8 @@ Bu durumda, davacının temel haklarından biri olan mülkiyet hakkının süres
 Açıklanan nedenlerle, .... İdare Mahkemesince verilen ...tarihli, E:..., K:...sayılı kararın esastan oy birliği gerekçede oy çokluğu ile BOZULMASINA …
 
 ## Danıştay 6. D. 1998/6235 E., 1999/5470 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18111300)
 
 …
 
@@ -56,6 +60,8 @@ Açıklanan nedenlerle ... .İdare Mahkemesinin ... günlü, E:..., K:... sayıl
 
 ## Danıştay 6. D. 1996/469 E., 1996/5824 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17851400)
+
 …
 
 …,...,... Köyü,… pafta,...,... ve ... parsel sayılı taşınmazlara ilişkin olarak düzenlenen inşaat ruhsatlarının, sözkonusu taşınmazlar yönünden imar planı değişikliği yapılması yolundaki istemin reddine ilişkin 16.8.1995 günlü, ... sayılı ... Belediye Meclisi kararını tadilen onayan 26.9.1995 günlü Mersin Büyükşehir Belediye Başkanlığı işleminin ve bu işlemin dayanağını oluşturan Büyükşehir Belediyelerinin Yönetimi Hakkında 3030 sayılı Kanununun Uygulanması ile İlgili Yönetmeliğin 42.maddesinin, Büyükşehir Belediyesinin inşaat ruhsatı verme yetkisinin bulunmadığı, 16.8.1995 günlü belediye meclisi kararının tadilen plan değişikliği yapacak şekilde onandığı, 3030 sayılı Yasanın 14.maddesi uyarınca Büyükşehir Belediye Başkanının tadilen onama yetkisinin bulunmadığı, Yasa hükmüne göre tadilen onama yetkisi bulunmadığından işlemin Yönetmeliğin 42.maddesine dayandırıldığı,yasaya aykırı Yönetmelik hükmünün uygulama olanağının bulunmadığı öne sürülerek iptali istenilmektedir.
@@ -72,6 +78,8 @@ Açıklanan nedenlerle, dava konusu Yönetmelik hükmünde sözü geçen ibareni
 
 ## Danıştay 6. D. 1990/2786 E., 1991/871 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17818500)
+
 İlçe Belediyelerinin nazım plana uygun olarak hazırlanacakları tatbikat imar planlarını onaylamak ve uygulamasını denetlemek görevi 3030 sayılı Yasanın 6.maddesinin A/b fıkrası ile Büyükşehir belediyelerine verilmiş olup, adı geçen yasanın büyükşehir belediye başkanının görevlerini düzenleyen 14.maddesinde, büyükşehir belediye başkanlarına imar planlarını değiştirerek onama yetkisi tanınmamıştır. 3030 sayılı Yasanın uygulanması ile ilgili yönetmelikte, büyükşehir belediye başkanlığının Büyükşehir ile İlçe Belediye Meclisi kararlarını tetkikle aynen veya tadilen tasdik veyahut meclislerde tekrar görüşülmesini isteme yetkisi bulunduğu kurala bağlanmışsa da, yönetmelik hükümleri ile bu yetkinin genişletilmesi mümkün olmadığı gibi, yasaya aykırı yönetmelik hükümlerinin uygulanma olanağı da bulunmamaktadır.
 
 Bu durumda, ... Belediye Meclisinin 4.11.1987 günlü, kararı ile kabul edilip davacılara 30,50 m.yükseklikte yapılaşma hakkı öngören plan tadilatının Büyükşehir Belediye Meclisince reddi üzerine Büyükşehir Belediye Başkanınca bizzat "ilçesinden geldiği şekliyle" yapılıp onanması ile oluşan imar planı değişikliğinin ilgililer tarafından dava konusu edilmemiş olmakla birlikte yasal olarak geçerli bir imar planı niteliği taşımadığı açıktır.
@@ -81,6 +89,8 @@ Bu durumda, ... Belediye Meclisinin 4.11.1987 günlü, kararı ile kabul edilip 
 Açıklanan nedenlerle, usul ve yasaya aykırı temyize konu İdare Mahkemesi kararının bozulmasına karar verildi.
 
 ## Danıştay 6. D. 1989/2376 E., 1989/2091 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17805400)
 
 MAHALLİNDE YAPILAN KEŞİF VE BİLİRKİŞİ İNCELEMESİ SONUCU DÜZENLENEN RAPORDA; YOL GENİŞLETİLMESİNİ ÖNGÖREN UYGULAMA PLANI DEĞİŞİKLİĞİ NAZIM İMAR PLANINA AYKIRILIK OLUŞTURMAKTA İSE DE DEĞİŞİKLİĞİN NAZIM PLAN ANA KARARLARINI BOZUCU BİR FONKSİYON DEĞİŞİKLİĞİ OLMADIĞI, SAKINCANIN (NAZIM PLANA AYKIRILIĞIN) NAZIM PLANDA DEĞİŞİKLİK YAPILMASIYLA GİDEREBİLECEĞİ BELİRTİLDİĞİNDEN, MAHKEMECE BU RAPORA GÖRE PLAN DEĞİŞİKLİĞİNİN İPTALİ İSTEMİNİN REDDİNE KARAR VERİLMESİNDE İSABETSİZLİK GÖRÜLMEDİĞİ HK.\< …
 

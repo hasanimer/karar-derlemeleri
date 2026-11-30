@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay İdare Dava Daireleri Kurulu 2021/1177 E., 2021/1596 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/700238000)
+
 Ankara İli, Yenimahalle İlçesi, ... Mahallesi, ... ada, … parsel ile … ada, … parsel sayılı taşınmazları kapsayan alanda … tarih ve … sayılı Ankara Büyükşehir Belediye Meclisi kararıyla onaylanan 1/25000 ve 1/5000 ölçekli nazım imar planı değişikliklerinde yer alan "Belediyenin, Milli Eğitim Bakanlığının, Bakanlar Kurulunca vergi muafiyeti tanınmış vakıflar ve kamu yararına çalışan derneklerin göstereceği yerlere 36 derslikli 10 adet okul bedelsiz olarak yapılacaktır." şeklindeki plan notununun iptali istenilmiştir.
 
 …
@@ -49,6 +51,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin ... İda
 
 ## Danıştay 6. D. 2017/4840 E., 2021/1114 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/673466900)
+
 Dava konusu düzenlemelerin iptali gerektiği ileri sürülmüştür.
 
 …
@@ -60,6 +64,8 @@ Yönetmeliğin 5.maddesinin 1.fıkrasında, "Uygulama imar planı olmayan veya m
 karma kullanım alanları tanımının, 4.maddesinin (yy) bendindeki "konut alanı" tanımının, 4.maddesinin (hhhh) bendindeki "ticaret alanı" tanımının, 4.maddesinin 1.fıkrasının (vvvv) bendinde yer alan "Yeşil alanlar: başlığı altındaki (2) Parklar" tanımının, 4. maddesinin (ü) bendindeki "eğitim tesis alanı" tanımındaki "özel" ibaresinin, (rrr) bendindeki "sağlık tesis alanı" tanımındaki "özel" ibaresinin, (aa) bendindeki "fenni mesul" tanımının, (şşş) bendindeki "sicil durum taahhütnamesi" tanımının, (fff) bendindeki "Mimari estetik komisyonu" tanımı ile Yönetmeliğin 66.maddesinin 1, 2, 5 ve 8.fıkralarının, 4.maddesinin 1.fıkrasının (vvv) bendindeki "Spor ve oyun alanları başlığı altındaki (1) Stadyum: tanımı" ile Yönetmeliğin 19.maddesinin 1.fıkrasının (e) bendinin, 4.maddesinin 1.fıkrasının (zzzz) bendindeki "Yüksek nitelikli konut (rezidans)" tanımı ile Yönetmeliğin 19.maddesinin 1.fıkrasının (a) bendinin, Yönetmeliğin 19.maddesinin 1.fıkrasının (c) bendinin 4.alt bendinin; 22.maddesinin 1.fıkrasının (i) bendindeki "silolar" ibaresi dışındaki kısmının, 19.maddesinin 1.fıkrasının (f) bendinin 1.alt bendinin yukarıda iptaline karar verilen ifadeleri dışındaki kısmının …
 
 ## Danıştay 6. D. 2016/4327 E., 2020/13284 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/639277400)
 
 İstanbul İli, Zeytinburnu ilçesi, …Mahallesi, … pafta, … ada, … parsel sayılı taşınmaza ilişkin düzenlenen … tarihli, … sayılı yapı ruhsatı ile dayanağı 1/1000 ölçekli uygulama imar planının kabulüne ilişkin … tarihli, … sayılı Zeytinburnu Belediye Meclisi kararı ile … tarihli, … sayılı İstanbul Büyükşehir Belediye Meclisi kararının iptali istenilmiştir.
 
@@ -79,6 +85,8 @@ Belediye Başkanlığı tarafından açılan pencere ve diğer projeye aykırıl
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize konu ... İdare Mahkemesinin … tarih ve E:…
 
 ## Danıştay 6. D. 2016/3603 E., 2020/12802 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/638211000)
 
 Tokat İli, Erbaa İlçesi, … Mahallesi, … Mevkii, … ada, … sayılı parsel sayılı taşınmaz için verilen yapı ruhsatı ile dayanağı 1/1000 ölçekli uygulama imar planı değişikliğinin Tokat İdare Mahkemesinin … tarih ve E: … K: … sayılı kararı ile iptal edilmesi nedeniyle plansız ve ruhsatsız hale gelen taşınmazda inşa edilen LPG istasyonunun yıkılmak zorunda kalınacağından bahisle uğranıldığı ileri sürülen 173.294,24-TL maddi zararın davalı idareye başvuru tarihi olan 06.08.2014 tarihinden itibaren işletilecek yasal faizi ile birlikte tazmini istenilmektedir.
 
@@ -101,6 +109,8 @@ Tazminat isteminin yukarıda özetlenen gerekçeyle kısmen kabulüne kısmen re
 
 ## Danıştay 6. D. 2016/7514 E., 2020/11319 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/634341000)
+
 …
 
 … ili, … ilçesi, …Köyü … ada … parsel sayılı taşınmaza ilişkin olarak 05.01.2006 tasdik tarihli 1/1000 ölçekli Ağva 1. Derece Doğal Sit Ve 1.derece Arkeolojik Sit Alanı Revizyon Uygulama İmar Planı ve dayanağı 1/5000 ölçekli nazım imar planı ile … tarihli … sayılı belediye encümen kararı ile yapılan parselasyon işleminin iptali istenilmiştir.
@@ -118,6 +128,8 @@ Bu durumda … tarihli … sayılı belediye encümen kararı ile yapılan parse
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize konu … İdare Mahkemesinin … tarih ve E:…
 
 ## Danıştay 6. D. 2016/11630 E., 2020/10634 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/632389300)
 
 Davacıların hissedarı olduğu ... İli, ... İlçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmaz üzerine yapılan inşaat için davalı idare tarafından onaylanan mimari proje ile söz konusu inşaat için ... adına düzenlenen yapı ruhsatının iptali istenilmiştir.
 
@@ -140,6 +152,8 @@ Bu durumda, davacının talebi ve iddiaları dikkate alınarak, davanın ihbarı
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin temyize konu ... İdare Mahkemesinin ... tarih ve E: ..., K: ... sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2019/11073 E., 2020/9846 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/633697900)
 
 İstanbul İli, Büyükçekmece İlçesi, Kumburgaz, … Mahallesi, … pafta, … ada, … parselde sayılı taşınmaz maliki davacı tarafından, alana ilişkin imar planının ve yapı ruhsatının yargı kararı ile iptali üzerine davalı idare tarafından 3194 sayılı İmar Kanununun 32. maddesi kapsamında alınan … tarih ve … sayılı yıkım kararı sonucunda uğranıldığı ileri sürülen, binanın yapım bedeli olan 335.846,70-TL, arsanın rayiç değer farkı tutarı 135.000,00-TL ve işlemiş yasal faizi 109.350,00-TL, proje çizim bedeli 15.000,00-TL, belediye ruhsat harçları 44.442,00-TL, elektrik tesisatı 12.780,00-TL, yapı denetim hizmeti bedeli 11.456,00-TL, İSKİ kanal bağlama ve harç bedeli 11.295,00-TL ve 5 yıllık yasal faiz tutarı 42.737,99-TL olmak üzere, 717.906,70-TL zararın dava tarihinden itibaren işleyecek yasal faizi ile tazmini istenilmiştir.
 
@@ -166,6 +180,8 @@ Davanın yukarıda özetlenen gerekçeyle kısmen kabulüne, kısmen reddine ili
 
 ## Danıştay 6. D. 2019/21505 E., 2020/9124 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/781925100)
+
 Mülkiyeti hazineye ait olan İstanbul ili, Kadıköy ilçesi, … Mahallesi, … ada, eski … parsel (yeni … parsel) sayılı taşınmazda, kat karşılığı inşaat sözleşmesine istinaden davacı şirket tarafından başlanılan inşaatın, davalı ilçe belediyesinin kasıtlı ve hukuka aykırı eylem ve işlemleri nedeniyle zamanında bitirilemediğinden bahisle inşaatın geciktirildiği dönemde katlanılmak zorunda kalınan malzeme, işçilik vb. inşaat maliyetlerindeki artıştan doğan zararın karşılığı olarak 44.159.478,66 TL ve kullanılmak zorunda kalınan banka kredileri için ödenen kredi faizlerinden doğan finansman maliyetinin karşılığı olarak 122.439.412,72 TL olmak üzere toplam 166.598.891,38 TL maddi ve 1.000.000,00 TL manevi tazminatın adli yargıda dava açılış tarihi olan 13.03.2015 tarihinden itibaren işletilecek yasal faizi ile birlikte tazminine karar verilmesi istenilmiştir.
 
 …
@@ -182,6 +198,8 @@ Bu haliyle, hukuka aykırılığı yargı yerince saptanarak yürütülmesinin d
 Yukarıda özetlenen gerekçeyle maddi tazminat isteminin … TL'lik kısmının kabulüne, fazlaya ilişkin maddi tazminat istemi ile manevi tazminat isteminin reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının, maddi tazminat isteminin kabulüne ilişkin kısmının BOZULMASINA …
 
 ## Danıştay 6. D. 2018/1767 E., 2020/8181 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/623834800)
 
 …
 

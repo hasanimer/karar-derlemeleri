@@ -38,6 +38,8 @@ Asıl ve birleşen dosyada davalı vekilinin istinaf başvurusunun KABULÜ İLE,
 
 ## İstanbul BAM 44. HD 2026/502 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202775800)
+
 GEREKÇE:İnceleme, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 355. maddesi hükmü uyarınca istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır.Dava; İİK'nın 72. maddesi kapsamında, icra takibine dayanak bonolara yönelik menfi tespit istemine ilişkindir.İlk derece mahkemesi tarafından davanın reddine karar verildiği, davacılar vekili tarafından yukarıda yazılı sebeplerle istinaf kanun yoluna başvurulduğu görülmüştür.Dosyanın tetkikinde; İstanbul Anadolu 19. İcra Müdürlüğünün ... numaralı takip dosyasına dayanak dava konusu (on beş adet) bonoların keşidecisinin davacı şirket olarak göründüğü, davacı asilin ise keşideci şirketin yetkilisi ve avalist olduğu, davalı şirketin lehtar/ hamil olduğu görülmüştür.
 Dava dilekçesinin içeriğinden, davaya konu bonoların işçi/ işveren ilişkisi kapsamında düzenlendiğine yönelik herhangi bir iddianın bulunmadığı, davalı şirketin çalıştığı firmaların ödeme istemesi nedeni ile teminat amaçlı olarak senetlerin düzenlendiği, imzaların davacıya ait olup olmadığından emin olunamadığı belirtilen boş senetlerin teminat amacı ile düzenlendiği iddiası ile anlaşmaya aykırı doldurulduğundan bahisle bedelsiz olduklarının ileri sürüldüğü görülmüştür.
 Davacının şikayetçi olduğu İstanbul Anadolu Cumhuriyet Başsavcılığının 2017/147391 sayılı soruşturma dosyası kapsamında, senetlerin teminat için verildiğine ilişkin kayıt bulunmadığı, taraflar arasındaki ihtilafın hukuki ihtilaf mahiyetinde olduğu gerekçeleri ile kovuşturmaya yer olmadığına karar verildiği görülmüştür.Davacı vekili tarafından sunulan dava dilekçesinde davaya konu bonolardaki imzaların davacıya ait olup olmadığından emin olunamadığının ileri sürüldüğü ve tahkikat aşamasında 21.02.2024 tarihli dilekçesi ile bu yöndeki belirsizliğin giderilmesi amacı ile bonolar yönünden davacıya atfen atılan imzalar yönünden teknik inceleme yapılmasının talep edildiği ve aynı tarihli duruşma sırasında işbu talebin yinelendiği ancak mahkemece bu yönde herhangi bir inceleme yapılmadan karar verildiği anlaşılmıştır.
@@ -49,6 +51,8 @@ Tüm bu nedenlerle davacılar vekilinin istinaf başvurusunun HMK'nın 353/1-a-6
 İstanbul Anadolu 7. Asliye Ticaret Mahkemesinin 15/05/2024 tarih, 2017/1065 E. 2024/451 K. sayılı kararının HMK'nın 353/1-a-6. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 44. HD 2026/197 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194513300)
 
 Davacı vekili dava dilekçesinde özetle: müvekkillerinin dava dışı ... Ltd. Şti.'nin eski çalışanları olduğunu, ilgili dava dışı şirketin yine dava dışı şirket olan ...
 
@@ -72,6 +76,8 @@ Usûl ve yasaya uygun İstanbul 13. Asliye Ticaret Mahkemesi'nin 24/05/2023 tari
 
 ## İstanbul BAM 16. HD 2026/182 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192337200)
+
 Mahkemece davanın reddine karar verilmiş, karara karşı davacı taraf vekili istinaf talebinde bulunmuştur.
 
 …
@@ -84,6 +90,8 @@ Asliye Ticaret Mahkemesinin görevsizliğine, görevli mahkemenin İş Mahkemesi
 Davacı vekilinin istinaf isteminin kabulü ile, 6100 sayılı HMK'nın 355/1 ve 353/1-a-3 maddesi gereğince, İSTANBUL ... ASLİYE TİCARET MAHKEMESİ'nin .../06/2024 tarihli 2022/... E. - 2024/... K. sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 15. HD 2026/66 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190694300)
 
 Davalı vekili davaya cevaplarında ve karşı dava dilekçesinde özetle; Davalının ...'nda inşaatı devam eden ... İnşaat Projesi kapsamında müteahhit firma ... ...... & ... tarafından ... ........
 
@@ -113,6 +121,8 @@ Yerel mahkeme kararının esası incelenmeksizin ORTADAN KALDIRILMASINA ve davan
 
 ## Adana BAM 9. HD 2025/385 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1119531800)
+
 Davalı vekili, öncelikel davanın görev ve zamanaşımı yönünden reddini, davacının iradesinin fesada uğratılması iddiasına dayandığın, davacının haksız ve mesnetsiz iddiasını asla kabul etmediklerini, davacının iradenin fesada uğratılması hallerini genişletmesine muvafakat etmediklerini, davaya dayanak yapılan protokolün işçi ve işveren arasındaki ilişki kapsamında olduğunu, ayrıca protokol üzerinde izah edildiği gibi davacının o dönem yine haksız ve mesnetsiz olarak müvekkili hakkındaki şikayeti üzerine Adana CBS nezdinde oluşan dosyadan şikayetinden vazgeçmesi konulu protokol olduğunu, protokole binaen özel bir ibraname düzenlendiğini, bu ibranamade davacının vekili marifetiyle ... ..Ltd.Şti.'yi 02.01.2019 tarihinde ibra ettiğini, müvekkili hakkında kesinleşmiş bir hüküm bulunmadığını, masumiyet karinesinin devam ettiğini belirterek davanın görev yönünden reddini, tedbir talebinin reddini, aracın teslimine yönelik talebinin reddini, davanın reddine karar verilmesini talep ve beyan etmiştir.
 
 …
@@ -133,6 +143,8 @@ San yönünden de, tarafların maddi, manevi tazminat hakkı/işçilik hakları/
 
 ## Sakarya BAM 7. HD 2025/112 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112345200)
+
 Davalı vekilinin sunmuş olduğu cevap dilekçesinde özetle; işverenin Mali Mesuliyet Sigorta Poliçeleri ile sigortacı, işyerinde meydana gelebilecek iş kazaları sonucunda, işverene yüklenebilecek hukuki sorumluluk nedeniyle, işverene bir hizmet akdi ile bağlı ve SGK.'na tabi işçiler veya bunların hak sahipleri tarafından, işverenden talep edilecek ve SGK.'nun sağladığı yardımların üstündeki ve dışındaki tazminat talepleri ile yine aynı kurum tarafından işverene karşı iş kazalarından dolayı ikame edilebilecek rücu davaları sonucunda ödenecek tazminat miktarının, poliçede yazılı limitlere kadar temin edebildiğini, işveren sorumluluk poliçelerinde, taşeron işçilerinin iş kazası sonucu uğrayacakları zararların teminat altına alınmasının ancak, ek prim karşılığı "taşeron teminatı"n satın alınması ile sağlanabileceğini, davacının olay tarihinde sigortalı Karser İnşaat Tesisat Mad.
 
 …
@@ -141,6 +153,8 @@ nedensellik bağının da bulunması gerektiğini, aksi takdirde işverenin soru
 sorumluluğu bulunmadığı husunun gözetilmesine, bu beyan ve savunmamız saklı tutularak; esasa ilişkin cevap haklarının saklı kalmak kaydıyla tüm dosya delillerinin taraflarına tebliğine, tüm dosya delilleri taraflarına tebliğ edilmediğinden, temerrüt olgusunun gerçekleşmediğinin ve davalı sigorta şirketinin faiz ve fer'iler yönünden bu aşamada sorumlu tutulamayacağının gözetilmesine, davacı işçinin, sigortalı şirkette SGK'ya tabi olarak çalışıp çalışmadığının tespitine, davacının sigortalı şirket çalışanı olmaması halinde sorumluluklarının doğmayacağının gözetilmesine, kaza tarihi itibariyle sigortalı şirkette çalışan toplam işçi sayısının 90'ün üzerinde olması halinde eksik sigorta hükümlerinin uygulanacağının gözetilmesine, Sosyal Güvenlik Kurumu'nca dava konusu olay nedeniyle yapılan ödemelerin müzekkere ile sorulmasına, …
 
 ## İstanbul BAM 12. HD 2024/1842 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1095498700)
 
 …
 
@@ -156,6 +170,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunu
 
 ## İstanbul BAM 44. HD 2024/744 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1026208700)
+
 E. sayılı icra dosyası kapsamında 15/06/2021 vade tarihli 84.000,00 TL bedelli 1 adet bonoya ilişkin kambiyo senetlerine mahsus haciz yoluyla yapılacak takip ile icra takibi başlatıldığını ve dosyanın kesinleştiğini, davacı-borçlunun haksız ve kötü niyetli olarak ayrıca icra takibinden aylardır haberdar olmasına karşın işbu davayı açarak müvekkilinin alacağının tahsilini engellemeye çalıştığını, Davacı tarafından işbu senedin dava dışı iş yeri yetkilileri tarafından kendisine boş senet olarak imzalatıldığını iddia ettiğini ancak bu anlatımların müvekkilinin bilgisi dışındaki olaylara ilişkin olduğunu, müvekkilinin hiçbir bilgisi ve ilgisi olmadığını, Menfi tespit davasında genel görevli mahkemenin asliye hukuk mahkemesi olup, dava konusu senet olması sebebiyle görevli mahkemenin Asliye Ticaret Mahkemeleri olduğunu, görevsizlik kararının kaldırılarak davanın görevli İstanbul Anadolu Asliye Ticaret Mahkemesinde görülmesine karar verilmesini talep etmiştir. İnceleme, 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun(HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır.
 Dava İİK 72.maddeye dayalı icra takibinden sonra açılan menfi tespit istemine ilişkindir. Mahkemece, borçlu olmadığının tespiti istenen kambiyo senedinin düzenlendiği tarihte taraflar arasında iş akdi bulunduğu ve tanık beyanlarına göre görevli mahkemenin İş Mahkemeleri olduğu gerekçesi ile görevsizlik kararı verilmiştir.İstinaf incelemesinde uyuşmazlık, taraflar arasındaki ilişkinin 4857 sayılı İş Kanunu kapsamında mı yoksa TTK kapsamında mı değerlendirileceği ve bu bağlamda görevli mahkemenin asliye ticaret mahkemesi mi yoksa iş mahkemesi mi olduğu noktasında toplanmaktadır. 7036 sayılı İş Mahkemeleri Kanununun "Görev" başlıklı m.5/1-a'da iş mahkemelerinin 4857 sayılı İş Kanununa veya 6098 sayılı Türk Borçlar Kanununun İkinci Kısmının Altıncı Bölümünde düzenlenen hizmet sözleşmelerine tabi işçiler ile işveren veya işveren vekilleri arasında, iş ilişkisi nedeniyle sözleşmeden veya kanundan doğan her türlü hukuk uyuşmazlıklarına ilişkin dava ve işlere bakacağı kabul edilmiştir.
 
@@ -166,6 +182,8 @@ Sonuç olarak tarafların karşılıklı iddia ve savunmalarına, dayandıkları
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Usûl ve yasaya uygun İstanbul Anadolu 10. Asliye Ticaret Mahkemesi'nin 31/10/2023 tarih ve 2023/752 E. 2023/880 K. Sayılı kararına karşı davalı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 27. HD 2024/13 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985753400)
 
 Davacı vekili; taraflar arasında asıl iş verenin ... olduğu, Türkiye Elektrik Dağıtım Şebekesi İyileştirme Projesi 2. safha 1. grup paket-6 ...- II (İAY VII) AG-OG Elektrik Tesisi İşi ile ilgili 07/07/2009 tarihli taşeron sözleşmesi yapıldığını, bu sözleşme kapsamında 200.000,00 TL + 60.000,00 + 65.000,00 TL olmak üzere toplam 325.000,00 TL tutarında teminat mektuplarının ve 87.000,00 TL bedelli vadesi boş teminat senedinin davalıya verildiğini, müvekkil firmanın ... / ... işine başlayarak, işin %36,41'ini yaparak teslim ettiğini, yapılan işlerin hak edişinin düzenlendiğini, müvekkili tarafından yapılmış ve hakedişe bağlanmış işler için ana iş veren ... şirketince ödemelerin davalıya yapıldığını ancak davalı tarafından yapılan işler bedelinin, ...'tan aldığı ödemelerin, hakedişi ve sözleşme gereği müvekkiline tam ve zamanında ödemediğini, ödemeleri parça parça ve gecikmeli yaptığını, ödemelerin düzenli yapılmaması, keyfi davranışlar ve müvekkili şirketin işin ifasında zorlanması üzerine 31/12/2010 tarihi itibariyle karşılıklı mutabakat ile bu tarihe kadar yapılan işler tek tek hesaplanarak ... tarafından tespit edilerek ve tespit hakedişi düzenlenerek taraflar arasındaki işin
 tasfiye edildiğini ve tasfiyeden sonra işin davalı tarafından başkasına verildiğini, bu hususta taraflar arasında ihtilaf bulunmadığını, tespit hakedişinden yani 31/12/2010 tarihinden sonra da müvekkilinin ...'ın istediği ve davalının da kabulü dahilinde eksik ve tamamlama işlerini yaptığını, tespitten sonra yapılan işlerin hem davalı şirketin hem de ...'ın bilgisi talebi ve onayı ile yapıldığını, bu işlerin de ... tarafından kabul edilerek hakedişin davalıya ödendiğini, bu işin bedelinin 70.000,00 TL olduğunu ve talebe rağmen müvekkiline ödenmediğini, bu işten dolayı müvekkilinin davalı şirketten 70.000,00 TL alacağının olduğunu, sözleşmenin 7.maddesinin dikkate alınması gerektiğini, müvekkili tarafından yapılan %36,41'lik kısımla ilgili olarak 7.maddede belirtilen borç ve engellerin bulunmadığını, aksine davalı şirketten sözleşme konusu işten dolayı 70.000,00 TL alacaklı olduğunu, yine müvekkili ile davalı arasında asıl iş verenin ... şirketinin olduğu ...

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 12. CD 2021/298 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/642426800)
+
 Bu kapsamda somut olay değerlendirildiğinde; sanık hakkında Amasra ilçesi Kum Mahallesi Dereyanı Sokak üzerinde bulunan ve III.
 Derece Arkeolojik Sit Alanı ve Koruma Amaçlı İmar Planı sınırları içerisinde kalan tapuda 321 ada, 47 sayılı parsel üzerinde herhangi bir yapı ruhsatı ve yapı kullanma izin belgesi bulunmayan iki katlı kaçak yapının çatı örtüsünü kaldırarak çatı katı yaptığı ve ayrıca söz konusu yapının yola bakan cephesinde parsel sınırları dışında, bahçe duvarına bitişik olarak kaçak eklenti yaptığı iddiasıyla 2863 sayılı Kanuna muhalefet ve imar kirliliğine neden olmak suçlarından açılan kamu davasında; her ne kadar yapılan yargılama neticesinde, 11.10.2013 tarih ve 28792 sayılı Resmi Gazetede yayınlanarak yürürlüğe giren 6498 sayılı Kanun gereğince, sit alanı ilanına ilişkin kararların ilgilisine tebliğ edilmesinin zorunlu hale getirildiği, olayda ise tebliğin bulunmadığı gerekçesi gösterilip 2863 sayılı Kanuna aykırılık suçunun oluşmadığı kabul edilerek sanığın TCK'nın 184/1. maddesinde düzenlenen imar kirliliğine neden olmak suçundan mahkumiyetine karar verilmiş ise de; tek yapı ölçeğindeki kültür ve tabiat varlıkları ile korunma alanlarına ilişkin tescil kararlarının tebliğ zorunluluğunun yukarıda açıklandığı üzere, 11.10.2013 tarihinden itibaren yapılan tescil işlemleri için gerekli olduğu,
 bu tarihten önce yapılmış tescil işlemleri için tebliğ zorunluluğu bulunmayıp, tescil kararının mahallinde mutat vasıtalarla ilan edilmiş olmasının, koruma kararının bilindiğinin kabul edilmesi konusunda yeterli olduğu, olayımızda ise davaya konu yerin artık tek yapı ölçeğindeki kültür veya tabiat varlığı olmadığı, davaya konu yerin 3. derece arkeolojik sit alanı ilan edilmiş bölge içerisinde yer aldığı, dava konusu taşınmazın bulunduğu yerin 3. derece arkeolojik sit alanında kaldığına dair Ankara Kültür ve Tabiat Varlıklarını Koruma Kurulunun 09.10.1990 gün ve 1399 sayılı kararının Amasra Belediye Başkanlığınca ilan panosunda askıya alınarak ve mutat ilan vasitası ile ilan edildiği, Karabük Kültür ve Tabiat Varlıklarını Koruma Bölge Kurulunun 28.09.2007 tarih ve 674 sayılı kararı ile 18.05.2013 tarih 905 sayılı kararlarının Amasra Kaymakamlığı tarafından ilan tahtasına asılmak suretiyle ilan edildiği ve bunlara ilişkin ilan tutanaklarının dosya kapsamında yer aldığı, ayrıca sanığın beyanından ve dosya kapsamında yer alan fotoğraflardan anlaşıldığı üzere hakkında tutulan tutanaktan sonra eylemine devam ederek inşaatı tamamladığı, kaldı ki sanığın daha önce suça konu yerdeki 1.
@@ -34,6 +36,8 @@ Kanuna aykırı olup, o yer Cumhuriyet savcısının temyiz itirazları bu itiba
 
 ## Yargıtay 12. CD 2020/4986 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/627312800)
+
 Sanık hakkında İzmit Veliahmet Mahallesi 363 ada 11 nolu parselde bulunan tapulu arsasına yapı ruhsatı almadan kaçak bina inşaa ettiği, kaçak yapının kentsel sit alanında kalması aynı parselde birden fazla binanın bulunması, ön bahçe, yan bahçe mesafelerine, kadastro yoluna tecavüzlü olması ve yola terk işleminden sonra kalan inşaat alanının %35'i aşması nedeniyle ruhsata bağlanamadığı iddiasıyla imar kirliliğine neden olmak suçundan TCK’nın 184/1. maddesi uyarınca kamu davası açıldığı, sanığın savunmasında belediyeden izin ve ruhsat aldığını belirterek suçlamayı kabul etmediği, mahallinde keşif sonrası inşaat mühendisi bilirkişi tarafından düzenlenen 05.06.2012 tarihli raporda; basit onarım ve tadilat izni ile doğrama değişimi, tesisat bakım onarım, çatı onarımı iç boya badana, dış boya badana iç duvar kaldırımı yapılabilecek iken eski binasına yatayda ve düşeyde ilave inşaat işleri yaparak aldığı izni ihlal ettiği, binanın eski hale getirilmediği, suça konu yapının kentsel sit alanında kalması, aynı parselde birden fazla binanın bulunması ön ve yan bahçe mesafelerini aşması, kadastro yoluna tecavüzlü olması, yola terk işleminin yapılmamış olması, inşaat yapabilme alanının %35 ini
 aşması nedenleriyle kaçak olduğu, ruhsata ve iskana bağlanamayacağının belirtildiği, yargılama sonucunda sanık hakkında TCK’nın 184/1. maddesi uyarınca kurulan mahkumiyet hükmünün sanık müdafii ve katılan Belediye Başkanlığı vekili tarafından temyizi üzerine hükmün Yargıtay 18. Ceza Dairesinin 10.12.2015 tarih... karar sayılı ilamıyla “İddianamede ve Mahkemece mahallinde yaptırılan keşif sonucu düzenlenen bilirkişi raporunda; dava konusu binanın yer aldığı parselin kentsel sit alanı içinde kalmakta olduğunun belirtilmesi ve dolayısıyla sanığın ruhsatsız inşaat yapma eylemiyle, hem 2863 sayılı Kanunun 65. maddesini hem de 5237 sayılı TCK'nın 184/1. maddesini ihlal etmiş olması karşısında; TCK’nın 44. maddesinde tanımlanan fikri içtima kuralları da göz önünde bulundurulup, sonucuna göre sanığın hukuki durumunun belirlenmesi gerekirken, eksik inceleme ve yetersiz gerekçeyle hüküm kurulması” gerekçesiyle bozulduğu, bozma ilamı sonrası sanığın 28/06/2016 tarih 2016/134 esas 2016/605 karar sayılı kararıyla 2863 sayılı Kanuna aykırılık suçundan mahkumiyetine karar verildiği anlaşılmakla;
 
@@ -43,6 +47,8 @@ Kanuna aykırı olup, sanık müdafinin temyiz itirazları bu nedenle yerinde g�
 
 ## Yargıtay 12. CD 2019/5989 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/520645700)
+
 TCK'nın “Fikri içtima" başlıklı 44/1 maddesine göre: " İşlediği bir fiil ile birden fazla farklı suçun oluşmasına sebebiyet veren kişi, bunlardan en ağır cezayı gerektiren suçtan dolayı cezalandırılır." Suça konu eylem ile 2863 sayılı Kanunun 65/1. ve 74/1-1 cümlesinde düzenlenen her iki suçun da oluşacağı, ancak TCK'nın 44. maddesindeki fikri içtima kuralları gereğince 2863 sayılı Kanunun 65/1-1. cümlesinde düzenlenen yaptırımın daha ağır olduğu hususu dikkate alındığında, anılan madde uyarınca uygulama yapılması gerektiği gözetilmeksizin, sanık hakkında her iki madde gereğince de mahkumiyet hükmü kurulması, …
 
 …
@@ -51,6 +57,8 @@ Kanuna aykırı olup, sanık müdafii ve katılan vekilinin temyiz itirazları b
 
 ## Yargıtay 12. CD 2018/7074 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/437486300)
+
 Dosya kapsamında mevcut Eskişehir Müze Müdürlüğü görevlileri tarafından düzenlenen 19/07/2013 tarih ve keşifte görevlendirilen bilirkişi tarafından düzenlenen 25/09/2013 tarihli raporlar ile suça konu yere ilişkin fotoğraflar incelendiğinde, suç tarihinde, sanıkların Çifteler İlçesi, Osmaniye Köyü’nde bulunan Roma dönemine ait yapıda kaçak kazı yaparak yapıya geri dönüşümü mümkün olmayacak şekilde zarar verdikleri, sanıkların tek bir eylem ile 2863 sayılı Kanunun 65/1 ve 74/1 maddelerini ihlal etmiş oldukları, bu durumda 5237 sayılı TCK'nın 44/1 maddesi uyarınca en ağır cezayı gerektiren suçtan dolayı cezalandırılmalarının zorunlu olduğu, 2863 sayılı Kanunun 65/1 maddesinde öngörülen yaptırımın, aynı Kanunun 74/1-1. cümlesinde öngörülen yaptırımdan daha ağır olduğu, bu nedenle sanıklar hakkında 2863 sayılı Kanunun 65/1 maddesine göre hüküm tesis edilmesi gerektiği gözetilmeden, aynı Kanunun 74/1 maddesi uyarınca mahkumiyetlerine karar verilmesi, …
 
 …
@@ -58,6 +66,8 @@ Dosya kapsamında mevcut Eskişehir Müze Müdürlüğü görevlileri tarafında
 Kanuna aykırı olup, katılan vekili ve sanıkların temyiz itirazları bu nedenle yerinde görülmüş olduğundan hükmün 5320 sayılı Kanun'un 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca isteme uygun olarak BOZULMASINA …
 
 ## Yargıtay 19. CD 2018/3121 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/426335600)
 
 Yerel mahkemece iddianamede tarif edilen ve cezalandırılması istenen eylemin konut dokunulmazlığının ihlali suçunu da oluşturduğu değerlendirilerek ek savunma hakkı verilmek suretiyle sanık hakkında mahkûmiyet hükmü kurulmuş ise de, hırsızlık suçunu oluşturduğu iddia olunan fiile ilişkin açıklamalar ve anlatım içeren iddianamede konut dokunulmazlığının ihlali suçunu oluşturduğu düşünülen eylemin açıkça tarif edilmediği görülmektedir.
 
@@ -71,6 +81,8 @@ Kanuna aykırı, sanık ve katılan vekilinin temyiz nedenleri bu itibarla yerin
 
 ## Yargıtay 18. CD 2018/965 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/403509400)
+
 TCK’nın 44. maddesi uyarınca sanığın eyleminin daha ağır cezayı gerektiren 2863 sayılı Kanuna muhalefet suçunu oluşturduğu, bu suretle sanık hakkında TCK’nın 184. maddesi uyarınca imar kirliliğine neden olma suçundan “karar verilmesine yer olmadığına” şeklinde karar verilmesi gerekirken, yazılı şekilde “ceza verilmesine yer olmadığına” karar verilmesi,
 
 …
@@ -79,11 +91,15 @@ Bozmayı gerektirmiş, katılan ... vekilinin temyiz iddiaları bu nedenle yerin
 
 ## Yargıtay 18. CD 2017/6630 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/355096400)
+
 İşlediği fiille birden fazla suçun oluşmasına neden olan sanık hakkında TCK'nın 44. maddesinde düzenlenen fikri içtima hükümleri uyarınca tek ceza verilmesiyle yetinilmesi gerekirken, imar kirliliğine neden olma suçundan açılan kamu davası mükerrir kabul edilerek, bu suçtan ret kararı verilmesi, …
 
 Kanuna aykırı ve katılan ... Belediye Başkanlığı vekilinin temyiz iddiaları bu nedenle yerinde ise de, bu husus, yeniden duruşma yapılmasına gerek olmaksızın düzeltilebilir nitelikte bir yanılgı olduğundan, temyiz edilen kararın açıklanan noktası, tebliğnameye uygun olarak; hükmün 10. bendinin karardan çıkartılması suretiyle HÜKMÜN DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 12. CD 2017/5210 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/360274600)
 
 Yapılan yargılama sonunda, 22/02/2011 tarihli karar ile sanığın, 5237 sayılı TCK'nın 44. maddesi delaletiyle 2863 sayılı Kanunun 65/b, 5237 sayılı TCK'nın 62/1, 52/2, 53/1, 5271 sayılı CMK'nın 231/5. maddeleri uyarınca 1 yıl 8 ay hapis ve 80 TL adli para cezası ile cezalandırılmasına, sanık hakkındaki hükmün açıklanmasının geri bırakılmasına karar verildiği, anılan kararın itiraz edilmeksizin 25/03/2011 tarihinde kesinleştiği, daha sonra sanığın, 08/05/2012 tarihinde hakkı olmayan yere tecavüz suçunu işlediği sabit kabul edilerek, Yeşilhisar Asliye Ceza Mahkemesinin 13/11/2012 tarihli ilamı ile mahkumiyetine hükmedildiği, anılan mahkumiyet hükmünün, temyizde düzeltilerek onanmak suretiyle 11/02/2014 tarihinde kesinleştiği, ihbar üzerine yeniden ele alınan dosyada, 5271 sayılı CMK'nın 231/11. maddesi uyarınca hükmün açıklanmasına karar verildiği anlaşılmakla;
 
@@ -95,6 +111,8 @@ Bozmayı gerektirmiş olup, sanığın temyiz itirazları bu nedenlerle yerinde 
 
 ## Yargıtay 12. CD 2017/2869 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/335677400)
+
 Hükmedilen adli para cezasının, 5237 sayılı TCK'nın 52/4. maddesi uyarınca taksitlendirilmesine karar verildikten sonra, taksitlerden birinin zamanında ödenmemesi halinde, geri kalan kısmın tamamının tahsil edileceğinin ve ödenmeyen adli para cezasının hapse çevrileceğinin ihtarı ile yetinilmesi gerekirken, “taksitlerden birisinin zamanında ödenmemesi halinde geri kalan taksitlerin tamamının sanıktan tahsiline, ödenmeyen para cezasının hapis cezasına çevrilmesine” karar verilmesi, …
 
 2- 5237 sayılı TCK'nın 44. maddesi kapsamında değerlendirilen İstanbul 22. Asliye Ceza Mahkemesi'nin birleşen 2012/761 Esas sayılı dosyasına konu imar kirliliğine neden olma suçu yönünden hüküm kurulmasına yer olmadığına karar verilmesi gerektiği gözetilmeksizin, koşulları oluşmadığı halde 5271 sayılı CMK'nın 223/4. maddesinde açıklanan “ceza verilmesine yer olmadığı” na dair hüküm tesisi kanuna aykırı, …
@@ -104,6 +122,8 @@ Hükmedilen adli para cezasının, 5237 sayılı TCK'nın 52/4. maddesi uyarınc
 Bozmayı gerektirmiş olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak …
 
 ## Yargıtay 12. CD 2017/492 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/327529400)
 
 Yerel mahkemece iddianamede tarif edilen ve cezalandırılması istenen eylemin konut dokunulmazlığının ihlali suçunu da oluşturduğu değerlendirilerek ek savunma hakkı verilmek suretiyle sanık hakkında mahkûmiyet hükmü kurulmuş ise de, hırsızlık suçunu oluşturduğu iddia olunan fiile ilişkin açıklamalar ve anlatım içeren iddianamede konut dokunulmazlığının ihlali suçunu oluşturduğu düşünülen eylemin açıkça tarif edilmediği görülmektedir.
 
@@ -118,6 +138,8 @@ Sanıklar hakkında müştekilere karşı eylemleri nedeniyle hakaret ve görevi
 
 ## Yargıtay 18. CD 2016/11620 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/235125000)
+
 Suça konu yapının bulunduğu yerin 3. derece doğal sit alanı ilan edildiğinin anlaşılması karşısında sanığın, sit alanına ruhsatsız inşaat yapma eylemiyle, hem 2863 sayılı Kanunun 65/b maddesini, hem de TCK'nın 184/1. maddesini ihlal etmiş olma olasılığı karşısında; iddianamede anlatılmayan 2863 sayılı Kanuna muhalefet eyleminden suç duyurusunda bulunulması ve dava açıldığı takdirde her iki davanın birleştirilmesi ve TCK'nın 44. maddesinde tanımlanan fikri içtima kuralları da göz önünde bulundurulup, tüm kanıtlar birlikte değerlendirilerek sonucuna göre sanığın hukuki durumunun belirlenmesi gerekirken, eksik kovuşturmayla hüküm kurulması, …
 
 …
@@ -126,6 +148,8 @@ Kanuna aykırı ve katılan ... vekilinin temyiz nedenleri yerinde görüldüğ�
 
 ## Yargıtay 18. CD 2016/11259 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/236030100)
+
 Sanık hakkında 2863 sayılı Kanunun 65/b, TCK'nın 184/1, 44. maddeleri geriğince cezalandırılması istemi ile dava açılıp, "sanığın eyleminin TCK'nın 44. maddesi uyarınca tek bir fiille kanunun birden fazla hükmünü ihlal etme niteliğinde olduğu, bu itibarla sanık hakkında en fazla cezayı gerektiren sit alanlarında koruma amaçlı imar planına aykırı olarak inşaat yapma suçundan ceza verilmesi gerektiğinden bahisle iddianame düzenlenmiş ise de; Anayasa Mahkemesinin dosyada mübrez kararı incelendiğinde 11/04/2012 tarihinde söz konusu yasa hükmünün iptal edilmiş olduğu, iptal hükmünün 1 yıl sonra yani 11.04.2013 tarihinde yürürlüğe gireceği anlaşıldığından sanık hakkında imar kirliliğine neden olmak suçundan hüküm kurmak gerektiği" gerekçesiyle TCK'nın 184/1. maddesi gereğince cezalandırılmasına karar verilmiştir.
 
 …
@@ -133,6 +157,8 @@ Sanık hakkında 2863 sayılı Kanunun 65/b, TCK'nın 184/1, 44. maddeleri geri�
 Kanuna aykırı, sanık ... müdafii ve katılan ... vekilinin, temyiz nedenleri yerinde görüldüğünden, tebliğnameye aykırı olarak, HÜKMÜN BOZULMASINA …
 
 ## Yargıtay 12. CD 2016/8317 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/199823200)
 
 Ancak; olay yerinde inceleme yapan Denizli Müze Müdürlüğü'nün 09.02.2012 tarihli raporu ile olay yerinde inceleme yapan arkeolog bilirkişiden alınan 14.01.2013 tarihli rapordan anlaşılacağı üzere, yapılan kazı faaliyeti sonucu korunması gerekli taşınmaz kültür varlığı olan tümülüs tarzındaki mezarın ön odasının duvarı ile kapısının, ana odadaki ölülerin yatırıldığı klinelerin kırılarak tamamen tahrip edildiği, üçgen bindirme tarzında yapılmış çatısında da kırıklar olduğu, bu nedenle kültür varlığına büyük zarar verildiği, sanıkların eylemleri nedeniyle tümülüs tarzındaki mezarın zarar görebileceğini bilecek durumda bulundukları, buna rağmen iş makinesiyle izinsiz kazı yapmak suretiyle korunması gerekli taşınmaz kültür varlığına zarar veren sanıkların, tek bir eylem ile kanunun birden çok maddesini ihlal etmiş oldukları, bu durumda 5237 sayılı TCK'nın 44/1. maddesi uyarınca en ağır cezayı gerektiren suçtan dolayı cezalandırılmalarının zorunlu olduğu, 2863 sayılı Kanunun 65/1. maddesinde öngörülen yaptırımın, aynı Kanunun 74/1. maddesinde öngörülen yaptırımdan daha ağır olduğu, bu nedenle haklarında teşdiden ceza tayini yerinde olan sanıklar hakkında sadece 2863 sayılı Kanunun
 65/1-1.cümlesine göre hüküm tesis edilmesi gerektiği gözetilmeksizin, hatalı değerlendirme ile sanıkların aynı Kanunun 74/1. maddesi uyarınca mahkumiyetlerine karar verilmesi, …
@@ -143,6 +169,8 @@ Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu nedenlerle yerind
 
 ## Yargıtay 12. CD 2016/4420 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/227203000)
+
 Yukarıda ayrıntılı şekilde açıklandığı üzere, “kültür varlıkları bulmak amacıyla izinsiz kazı yapma” ve “korunması gerekli taşınmaz kültür varlığına kasten zarar verme” suçlarından sanıklar ... ve ... hakkında her iki suçtan ayrı ayrı dava açılmış ise de, adı geçen sanıkların tek bir eylem ile 2863 sayılı Kanunun birden çok maddesini ihlal etmiş olmalarından dolayı, TCK'nın 44. maddesi uyarınca en ağır cezayı gerektiren 2863 sayılı Kanunun 65/a …
 
 …
@@ -150,6 +178,8 @@ Yukarıda ayrıntılı şekilde açıklandığı üzere, “kültür varlıklar�
 Kanuna aykırı olup, vaki temyiz itirazları bu nedenlerle yerinde görüldüğünden, 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince hükmün isteme uygun olarak BOZULMASINA …
 
 ## Yargıtay 18. CD 2016/1444 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/218923800)
 
 İmar kirliliğine sebep olmak suçundan sanık ...'in, 5237 sayılı Türk Ceza Kanunu'nun 184/1 ve 62. maddeleri uyarınca 10 ay hapis cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanunu'nun 231/5. maddesi gereğince hükmün açıklanmasının geri bırakılmasına dair Urla Asliye Ceza Mahkemesinin 26/04/2011 tarihli ve 2011/34 esas, 2011/388 sayılı kararının, Adalet Bakanlığı tarafından kanun yararına bozulmasının istenilmesi üzerine, Yargıtay Cumhuriyet Başsavcılığının 19.11.2015 gün ve 362338 sayılı tebliğnamesiyle dava dosyası Dairemize gönderilmekle incelendi:
 
@@ -160,6 +190,8 @@ Kanuna aykırı olup, vaki temyiz itirazları bu nedenlerle yerinde görüldüğ
 Sanık ... hakkında imar kirliliğine neden olma suçundan kurulan hüküm yönünden, Urla Asliye Ceza Mahkemesinin 26/04/2011 tarih ve 2011/34 esas, 2011/388 sayılı kararının, CMK'nın 309. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 12. CD 2015/15302 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/139810200)
 
 …
 
@@ -172,6 +204,8 @@ Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüld
 
 ## Yargıtay 12. CD 2015/12859 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/143823300)
+
 1-... İlçe Emniyet Müdürlüğüne yapılan izinsiz kazı faaliyeti ihbarı üzerine, olay yeri olan ...ilçesi, ... mahallesi, ... sokak, 615 ada, 95 sayılı parselde yer alan ve tapuda mülkiyeti ... Genel Müdürlüğü'ne ait,... numaralı Kültür ve Tabiat Varlıklarını Koruma Kurulu'nun 12.01.1995 tarih ve 7232 sayılı kararıyla taşınmaz kültür varlığı olarak tescil edilen...
 Ermeni Kilisesine giden kolluk görevlilerince sanıkların hilti, kazma, kürek gibi suç aletleriyle bina içerisinde kazı yaptıkları esnada yakalandıkları, olay yerinde yapılan incelemede sanıkların 270 cm derinliğinde, 140x110 cm genişliğinde kazı yaptıklarının tespit edildiği,...numaralı Kültür ve Tabiat Varlıklarını Koruma Bölge Kurulu'nun 07.02.2012 tarih ve 249 sayılı yazısında belirtildiği üzere, izinsiz yapılan kazı faaliyeti nedeniyle binanın kültür varlığı özelliklerine zarar verildiği, bu tespitler üzerine sanıklar hakkında 2863 sayılı Kanuna aykırılık suçundan davanın açıldığı, sanıkların verdikleri ifadelerinde, içerisinde define olduğunu duydukları bina içerisinde kazı yapmaya karar verdiklerini ve kazı esnasında yakalandıklarını beyan ettikleri, tüm dosya kapsamından sanıkların kültür varlığı bulabilmek amacıyla korunması gerekli bina içerisinde kazı yaptıkları, yapılan kazı faaliyeti sonucu tescilli yapının zarar gördüğü, sanıkların eylemleri nedeniyle tescilli yapının zarar görebileceğini bilecek durumda bulundukları, buna rağmen aletlerle izinsiz kazı yapmak suretiyle korunması gerekli taşınmaz kültür varlığına zarar veren sanıkların, tek bir eylem ile kanunun birden
 çok maddesini ihlal etmiş oldukları, bu durumda 5237 sayılı TCK'nın 44/1. maddesi uyarınca en ağır cezayı gerektiren suçtan dolayı cezalandırılmalarının zorunlu olduğu, 2863 sayılı Kanunun 65/a. maddesinde öngörülen yaptırımın, aynı Kanunun 74/1. maddesinde öngörülen yaptırımdan daha ağır olduğu, bu nedenle sanıklar hakkında sadece 2863 sayılı Kanunun 65/a. maddesine göre hüküm tesis edilmesi gerektiği gözetilmeksizin, hatalı değerlendirme ile sanıkların aynı Kanunun 74/1. maddesi uyarınca mahkumiyetlerine karar verilmesi, …
@@ -182,17 +216,23 @@ Ermeni Kilisesine giden kolluk görevlilerince sanıkların hilti, kazma, kürek
 
 ## Yargıtay 12. CD 2015/10888 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/155120300)
+
 Sanık ...haklarında hükmün açıklanmasının geri bırakılmasına karar verilen sanıklar ...ve ... ile fikir ve eylem birliği içerisinde hareket ederek kültür varlıkları bulmak amacıyla ... İlçesi, ... Köyü, ... mevkiinde bulunan ve 2863 sayılı Kanunun 6. maddesi kapsamında korunması gerekli kültür varlığı niteliğini haiz olan Roma dönemine ait tümülüste 1.5 metre genişliğinde 4 metre uzunluğunda ve 2 metre derinliğinde kazı yaparak geri dönüşümü mümkün olmayacak şekilde tahrip olmasına ve zarar görmesine sebebiyet verdiklerinin belirlenmesi karşısında, sanığın tek bir eylem ile 2863 sayılı Kanunun 65/1 ve 74/1 maddelerini ihlal etmiş olduğu, bu durumda 5237 sayılı TCK'nın 44/1 maddesi uyarınca en ağır cezayı gerektiren suçtan dolayı cezalandırılmalarının zorunlu olduğu, 2863 sayılı Kanunun 65/1 maddesinde öngörülen yaptırımın, aynı Kanunun 74/1-1. cümlesinde öngörülenyaptırımdan daha ağır olduğu, bu nedenle sanık hakkında sadece 2863 sayılı Kanunun 65/a maddesine göre hüküm tesis edilmesi gerektiği gözetilmeksizin, hatalı değerlendirme ile sanığın aynı Kanunun 5728 sayılı Kanun ile değişik 74/1 maddesi uyarınca mahkumiyetine karar verilmesi, …
 
 Kanuna aykırı olup, sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden, sanığın kazanılmış hakları saklı kalmak kaydıyla, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA …
 
 ## Yargıtay 12. CD 2015/9274 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/164909200)
+
 Sanıkların 2863 sayılı Kanunun 6. maddesi kapsamında kalan ve tescile gerek olmaksızın korunması gerekli yapı statüsünde bulunan antik döneme ait su sarnıcında kültür varlığı bulmak amacıyla izinsiz kazı yapmak suretiyle yapıya zarar verdiklerinin tüm dosya kapsamıyla sabit olduğu anlaşılmakla, sanıkların izinsiz kazı yapmak suretiyle korunması gerekli taşınmaz kültür varlığına zarar verdikleri kabul edildiğine göre, tek bir eylem ile kanunun birden çok maddesini ihlal etmiş oldukları, bu durumda 5237 sayılı TCK'nın 44/1. maddesi uyarınca en ağır cezayı gerektiren suçtan dolayı cezalandırılmalarının zorunlu olduğu, karar tarihi itibariyle yürürlükte bulunan 5728 sayılı Kanun ile değişik 2863 sayılı Kanun'un 65/a maddesinde öngörülen yaptırımın, aynı Kanun'un 74/1-1. cümlesinde öngörülen yaptırımdan daha ağır olduğu dikkate alınıp, sanıklar hakkında ek iddianame düzenlenmesi sağlanarak 2863 sayılı Kanunun 65/a maddesinden hüküm tesis edilmesi gerektiğinin gözetilmemesi, …
 
 Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince beraate ilişkin hükmün isteme aykırı olarak BOZULMASINA …
 
 ## Yargıtay 12. CD 2015/8985 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/164340700)
 
 Bu kapsamda somut olay irdelendiğinde, sanıklar hakkında 2863 sayılı Kanunun 65/a maddesi uyarınca cezalandırılmaları istemiyle kamu davası açıldığı, tüm sanıkların kaya mezarı içerisinde kazı yaptıklarının farkında olup, eylemleri nedeniyle mağaranın zarar görebileceğini bilecek durumda bulundukları, daha önce keşif yaptıkları tescilli alanda tam donanımlı bir şekilde kazı yapan sanıkların, tabiat varlığına zarar verme kastı ile hareket etmediklerinin kabul olunamayacağı, izinsiz kazı yapmak suretiyle korunması gerekli taşınmaz tabiat varlığına zarar veren sanıkların, tek bir eylem ile kanunun birden çok maddesini ihlal etmiş oldukları, bu durumda 5237 sayılı TCK'nın 44/1 maddesi uyarınca en ağır cezayı gerektiren suçtan dolayı cezalandırılmalarının zorunlu olduğu, 5728 sayılı Kanun değişikliği öncesinde ve sonrasında 2863 sayılı Kanunun 65/a maddesinde öngörülen yaptırımın, aynı Kanunun 74/1 maddesinde öngörülen yaptırımdan daha ağır olduğu, bu nedenle sanıklar hakkında sadece 2863 sayılı Kanunun 65/a maddesine göre hüküm tesis edilmesinde bir isabetsizlik bulunmadığı anlaşılmakla, …
 
@@ -203,6 +243,8 @@ Kanuna aykırı olup, hükümlerin bu nedenle 5320 sayılı Kanunun 8. maddesi g
 …
 
 ## Yargıtay 12. CD 2015/8092 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/160910500)
 
 Sanıklar ... ve ...'ın fikir ve eylem birliği içerisinde hareket ederek, ... ilçesi,... köyü, ... mevkiinde bulunan ve suç tarihi itibariyle tescil edilmemiş dahi olsa, suça konu taşınmazın bulunduğu köyde yaşayan herkes tarafından niteliği bilinen Roma Dönemine ait antik yerleşim yeri ve mezarlık alanda iş makinesi vasıtasıyla kültür varlığı bulmak amacıyla kazı yaptırıp, yapılan çalışma sırasında, 2863 sayılı Kanun'un 6. maddesi kapsamında taşınmaz kültür varlığı niteliğine haiz olduğu anlaşılan Roma döneminden kalma, üzerinde boğa başı ve girland figürleri bulunan büyük kaya parçasına zarar vermek şeklindeki eyleminin, 2863 sayılı Kanun'un 74/1-birinci cümle ve 6498 sayılı Kanun ile değişiklik öncesi 2863 sayılı Kanun'un 65/a maddesinde düzenlenen suçları oluşturacağı, sanıkların tek bir eylem ile kanunun birden çok maddesini ihlal etmiş oldukları, bu durumda 5237 sayılı TCK'nın 44/1 maddesi uyarınca en ağır cezayı gerektiren suçtan dolayı cezalandırılmalarının zorunlu olduğu, karar tarihi itibariyle yürürlükte bulunan 6498 sayılı Kanun ile değişiklik öncesi 2863 sayılı Kanunun 65/a maddesinde öngörülen yaptırımın, aynı Kanunun 74/1-1. cümlesinde öngörülen yaptırımdan daha ağır
 olduğu gözetilmeksizin, yazılı şekilde hüküm kurulması, …

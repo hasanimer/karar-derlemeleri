@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 12. CD 2021/8722 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/715690400)
+
 1- 08/12/2011 tarihli yapı tespit ve durdurma tutanağı ile 3. derece arkeolojik sit alanında kalan taşınmazda sanık tarafından ruhsat ve eklerine aykırı olarak çatı penceresi açıldığının ve zemin katta sundurma yapıldığının tespit edildiği, dosya kapsamında mevcut 15/07/2013 tarihli inşaat bilirkişi raporunda, ... Büyükşehir Belediye Başkanlığı tarafından çekilen 2007 yılına ait fotoğraflardan çatı tadilatının 2007 yılında henüz yapılmamış olduğunun, pergolenin ise anılan tarihte mevcut olduğunun tespit edildiği, ...
 Fen İşleri Müdürlüğünün, İmar ve Şehircilik Müdürlüğüne gönderdiği 06/11/2013 tarihli yazıda, yapı tespit ve durdurma tutanağında belirtildiği şekliyle çatının mimari projesine uygun olmayan kısmı ile zemin kat kuzey terası üzerindeki sundurmanın üst örtüsü ve merteklerinin 31/10/2013 tarihinde ilgili müze denetiminde kaldırıldığının belirtildiği, sanığın savunmasında, 2014 yılının ilkbaharında dava konusu müdahalelerin kaldırıldığını beyan ederek mahkemeye 2 adet resim sunduğu, söz konusu resimler incelendiğinde, sundurmanın yıkılmış olduğu anlaşılmış ise de, çatı penceresine ilişkin müdahalenin devam edip etmediği belirlenemediğinden, mahkemece, mahallinde yeniden inşaat mühendisi bilirkişi refakatinde keşif icra edilerek, çatı penceresinin projesine uygun hale getirilip getirilmediği, projesine uygun hale getirilmemiş ise hangi tarihte yapıldığı tereddütsüz şekilde tespit edilip, sonucuna göre sanığın hukuki durumunun tayin ve takdir edilmesi gerektiği gözetilmeksizin, eksik inceleme ile yazılı şekilde hüküm tesis edilmesi, …
 
@@ -31,6 +33,8 @@ Fen İşleri Müdürlüğünün, İmar ve Şehircilik Müdürlüğüne gönderdi
 İsabetsiz olup, katılanlar vekillerinin temyiz itirazları bu nedenlerle yerinde görüldüğünden, 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince hükmün isteme aykırı olarak BOZULMASINA …
 
 ## Yargıtay 12. CD 2021/8488 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/710113400)
 
 Sanıklar hakkındaki Afyonkarahisar 6.
 Asliye Ceza Mahkemesinin 02/03/216 tarihli kararının, Dairemizin 09.05.2019 tarih 2018/7552 esas 2019/5997 karar sayılı ilamı ile "...’ın 16.06.2015 tarihli sanıkların sit alanı içinde kalan yerleri kullanarak, sit alanını ziyarete gelen turistlere anılan yerleri göstermediklerine dair şikayeti üzerine, 13.07.2015 tarihinde köy muhtarı, kolluk kuvvetleri ve müzede görevli arkeolog bilirkişiler ile olay mahallinde yapılan inceleme neticesinde, kolluk kuvvetlerinin 18.07.2015 tarihli "Olay Yeri Tasviri, Görgü ve Tespitler" adlı tutanağında, sanık ...’ın evi ile oğlu ...’ın evi arasında eski köy yolu üzerinde tuğla ile duvar örüldüğü ve yıkılmış olduğu ayrıca tarlasının karşısına gelen 3 adet kaya içerisindeki mağaranın önceleri depo olarak kullanılmış olduğunun, sanık ...’in evinin karşısındaki mağara girişine duvar örülerek kapı takıldığı ve depo olarak kullanıldığı, sanık ...’in evinin karşısında yer alan mağaraya sanığın araçlarının park edildiğinin ve evinin karşısındaki büyük mağara yanındaki küçük mağaranın yan tarafına tuğla örülüp kapı takılarak depo olarak kullanıldığının, sanık ...’in evinin karşısındaki mağaranın yan tarafları çevrilmek suretiyle araba garajı olarak
@@ -41,11 +45,15 @@ Bozma ilamına uyularak yapılan yargılama sonunda, yüklenen suçun sanıklar 
 
 ## Yargıtay 7. HD 2021/4122 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/737476500)
+
 6.7. Davacının kal talebi yönünden verilen karara gelince, mahkemece yapılan araştırma hüküm kurmaya elverişli değildir. Yukarıda 6.4. bentte açıklandığı üzere, malzeme sahibinin iyiniyetli olmadığı durumda, asgari levazım bedelini ödeyip ödemeyeceği arsa malikinden sorulması, kabul ettiği takdirde bu bedel karşılığı yapının taşınmaz malikine aidiyetine karar verilmesi, aksi halde yıkım isteği reddedilmesi gerekirken, eksik inceleme ile yazılı şekilde davanın kabulüne karar verilmesi doğru görülmemiş, bozmayı gerektirmiştir.
 
 SONUÇ: Yukarıda 6.7. bentte açıklanan nedenlerle davalı ..., ...ve ... vekilinin temyiz isteminin kabulü ile temyiz olunan bölge adliye mahkemesi kararının 6100 sayılı HMK'nın 373/1. maddeleri uyarınca KALDIRILMASINA …
 
 ## Yargıtay 15. HD 2021/2010 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/663957500)
 
 Yargıtay 23. Hukuk Dairesi’nin 08.05.2017 tarih, 2015/8961 Esas ve 2017/1376 Karar sayılı kararında; mahkemece, ilgili belediyesinden mevcut imalatın yasal hale gelip gelemeyeceğinin şüpheye yer vermeyecek şekilde belirlenmesi, yasal hale gelebilecekse bunun için gereken tüm iş ve işlemlerin sorulması ve gelecek cevaba göre konusunda uzman bilirkişi kurulu refakatiyle mahallinde keşif yapılarak rapor alınmak suretiyle mevcut imalat bedelinin ve inşaatın yasal hale getirilmesi için gereken tüm masrafların tespiti ile saptanan imalat bedelinden mahsubu sonucu varsa kalan imalat bedelinin tahsiline hükmedilmesi gerektiğine işaret edilmiştir.Mahkemece bozma ilamına uyulmasına karar verildiği halde bozma ilamının gerekleri yerine getirilmemiş, ... İdare Mahkemesi’ne sunulan bilirkişi raporları ve davacı başvurusu üzerine düzenlenen yapı kayıt belgeleri değerlendirilerek belirlenen iş bedelinden yapı kayıt belgesi masrafı düşülerek davanın kısmen kabulüne karar verilmiş ise de; dosya kapsamından Edirne İdare Mahkemesi’nin 2016/1819 Esas ve 2017/1787 Karar sayılı ve 2016/1818 Esas ve 2017/1788 Karar sayılı iptal kararlarının istinaf kanun yolu aşamasında ... Bölge İdare Mahkemesi 5.
 İdari Dava Dairesi kararları ile kaldırıldığı ve mahkemesince davaların encümen kararının ve yapı tatil zaptının iptali talebi yönünden reddine karar verildiği gibi, 02.01.2019 ve 28.12.2018 tarihli yapı kayıt belgelerinin 19.12.2019 tarihli Çevre ve Şehircilik İl Müdürlüğü oluru ile iptal edildiği anlaşılmaktadır.O halde mahkemece 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 281/3. maddesi uyarınca maddi gerçeğin ortaya çıkması için HMK’nun 266. maddesi hükmüne göre yeniden oluşturulacak uyuşmazlık konusunda uzman bilirkişi heyeti oluşturularak, bilirkişi kurulundan Yargıtay 23. Hukuk Dairesi’nin 08.05.2017 tarih, 2015/8961 Esas ve 2017/1376 Karar sayılı bozma ilâmında belirtilen hususlarda gerekçeli, denetime elverişli ve önceki raporlar arasındaki farklılığı ortadan kaldıracak şekilde rapor alınıp değerlendirilmek suretiyle davanın sonuçlandırılması gerekirken, bozma ilamının gereği yerine getirilmeden eksik inceleme ile yazılı şekilde hüküm tesisi doğru olmamış, davacı vekilinin temyiz itirazları incelenmeksizin hükmün bozulması gerekmiştir.
@@ -54,11 +62,15 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalılar vekilinin temyiz itirazları
 
 ## Yargıtay 18. CD 2020/8227 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/593798200)
+
 Yukarıda yapılan açıklamalar doğrultusunda, hem 2960 sayılı Kanuna muhalefet hem de imar kirliliğine neden olma suçlarından dava açıldığı ve sanıklara yüklenen eylemlerin hukuki anlamda tek fiil olacağı gözetilerek, iddinameye konu eylemlerinin 2960 Sayılı Kanun kapsamında olup olmadığı belirlenmeden, eksik incelemeyle imar kirliliğine neden olma suçundan beraat kararları verilmesi, …
 
 Kanuna aykırı ve katılan ... vekilinin temyiz nedenleri yerinde görüldüğünden, tebliğnameye aykırı olarak, HÜKÜMLERİN BOZULMASINA …
 
 ## Yargıtay 8. HD 2020/4275 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/591551000)
 
 Davalılar vekili cevap dilekçesinde, davacıya ait taşınmaz üzerindeki evlerden birisinin davalı gösterilen ...'ya değil eşi ... ait olduğu, İdris yönünden davanın husumetten reddinin gerektiği, imar uygulaması sonucu evlerin bir kısmının davacıya ait taşınmaz içerisinde kaldığı, evlerin kaim bedeli ödenmeksizin müdahalenin men'inin istenemeyeceği gibi davalılar lehine hapis hakkı tanınmasını istediklerini, kusuru olmayan ve öncesinde temerrüde düşürülmeyen davalılardan ecrimisil istenemeyeceği, 1993 yılında 775 sayılı Gecekondu Kanunu'na istinaden davacı adına tahsis edilen taşınmazda davacının bu tarihten önce herhangi bir hakkının olmadığı, evlerin, taşınmazın davacıya tahsisinden önce yapıldığı ileri sürülerek davanın reddi savunulmuştur.
 
@@ -74,6 +86,8 @@ SONUÇ: Davacı vekili ve davalılar vekilinin temyiz itirazlarının yukarıda 
 
 ## Yargıtay 15. HD 2020/2841 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/648302600)
+
 Davacılar tarafından iş bedelinin ödendiği iddia edilmiş ise de; davalı cevap dilekçesi ve aşamalardaki savunmalarında ödenen bedel kadar imalât yaptığını, çatı imalâtını bedelinin ödenmemesi sebebiyle yapmadığını savunmuştur. Eser sözleşmesinden kaynaklanan uyuşmazlıklarda işin yapılıp teslim edildiğini ve bedele hak kazanıldığını ispat yükleniciye, bedelin ödediğini kanıtlama yükü iş sahibine aittir. Davacı iş sahipleri, iş bedelinin tamamını ödediklerini yasal delillerle ispatlayamadıklarından davalının beyanı karşısında kaba inşaat bedelinin yükleniciye ödendiğinin, çatı imalât bedelinin ödenmediğinin kabulü gerekir.
 
 …
@@ -85,6 +99,8 @@ inşaatla ilgili genel ihbar mükellefiyetini yerine getirmediği gözden kaçı
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalının diğer temyiz itirazlarının reddine, 2. bent uyarınca tarafların temyiz itirazlarının kabulüyle hükmün taraflar yararına BOZULMASINA …
 
 ## Yargıtay 17. HD 2020/1760 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/605580100)
 
 Davacı vekili, dava konusu otel, lokanta, bungalov, bar, kamelya ve çay bahçesinden oluşan ... Otel isimli iş yerini ve müştemilatı ile demirbaş eşyalarını 28.05.2009-28.05.2010 tarihler arası 2.200.000,00 TL limitle davalı şirket nezdinde Bursa Bölge Müdürlüğünde düzenlenen poliçe ile sigortalandığını, otelde 27.01.2010 tarihinde çıkan yangın sonucu otel ve müştemilatının demirbaş, makine, teçhizat ve emtianın hasar gördüğünü belirterek fazlaya ait hakları saklı kalmak kaydı ile 100.000,00 TL sigorta hasar tazminatının 27.01.2010 tarihinden itibaren reeskont faizi ile birlikte davalıdan tahsilini talep etmiş, 27.01.2012 tarihli ıslah dilekçesiyle dava değerini 1.100.000,00 TL olarak ıslah edip ıslah harcını yatırmıştır.
 
@@ -101,6 +117,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle ile davalı vekilinin t
 
 ## Yargıtay 8. HD 2020/40 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/572787500)
+
 Davalı vekili; davanın reddini savunmuştur.
 
 Mahkemece davanın kabulüne karar verilmiş olup; hüküm, davalı vekili tarafından temyiz edilmiştir.
@@ -112,6 +130,8 @@ Yıkım isteminin kabulüne yönelik temyiz itirazlarına gelince; tüm dosya ka
 SONUÇ: Davalı vekilinin temyiz itirazlarının kabulüyle hükmün 6100 sayılı HMK'nin Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'un 428. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 3. HD 2019/6778 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/544889000)
 
 Davalılar; davacının kiralananı hastane olarak kullanmak üzere kiraladığını, davacının sözleşmenin 2. maddesinde sayılan inşaat ve tadilatı yapmayı üstlendiğini, somut olayda ayıba karşı tekeffül hükümlerinin uygulanamayacağını, ortada gizlenmiş ve davacının bilmediği bir ayıp olmadığını; çünkü, davacının binayı mevcut hali ile kiraladığını, imar durumunun hastane olarak kullanıma uygun olmadığını bildiğini; taşınmazın bulunduğu yerdeki imar durumunun değiştirilmesi için iyi niyetli olarak gerekli girişimde bulunduklarını ancak, bürokratik işlemlerin uzaması nedeniyle henüz sonuçlanmadığını; binanın 32 aydır davacının kullanımında olduğunu bu süre zarfında kira bedeli ödenmediğini savunarak; asıl ve birleşen davanın reddini istemişlerdir.
 
@@ -125,6 +145,8 @@ Her ne kadar, sözleşmenin 13. maddesine göre, yapı kullanma izin belgesi alm
 SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davacının tüm, davalının sair temyiz itirazlarının reddine, ikinci bentte açıklanan nedenlerle hükmün HUMK'nun 428. maddesi gereğince davalılar yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2019/4675 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/524939800)
 
 Davalı, cevap dilekçesinde özetle; davalının bir yıllık kira sözleşmesine dayanarak bu kadar masraf yapmasının mümkün olmadığını, davalının kira borcunu düzenli ödememesi nedeniyle aleyhine icra takipleri başlatıldığını ve tahliye davası açıldığını, 27.12.2013 tarihli Çevre ve Şehircilik İl Müdürlüğü yazısı ile 6306 sayılı yasa gereğince “riskli yapıdır şerhi” konulduğunu öğrendiklerini, afet Riski Altındaki Alanların dönüştürülmesi Hakkında Kanunun Uygulama Yönetmeliği’nin 8. maddesi uyarınca riskli yapı olmasından ötürü taşınmazı tahliye etmesi için davalıya ihtarname gönderdiklerini, belediyeye yaptıkları başvuruya yıkım ruhsatı alabilmeleri için taşınmazın tahliye edilmesi gerekriği ve elektrik su ve doğalgaz kullanımının iptal edilmesi gerektiği cevabını aldıklarını, tahliye takiplerinin yasal hakka dayandığını belirterek davanın reddine karar verilmesini talep etmiştir.
 
@@ -140,6 +162,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün HUMK.nun 428.maddesi gereğinc
 
 ## Yargıtay 5. CD 2019/4477 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/509797500)
+
 Suç tarihlerinde sanıklardan ...'ün Bitez Belediye başkanı, ...'ın ise aynı belediyede fen ve imar işleri amiri olarak görev yaptıkları, Bitez beldesi, 18c-23a-2c pafta, 116 ada, 1 parsel üzerinde yapılan 10 bloktan oluşan toplam 23 adet bağımsız bölüm imar mevzuatına, imar planı ve eklerine, ruhsat ve eklerine aykırı yapıldığı halde, bu yapılar hakkında 3194 sayılı İmar Kanununa uygun herhangi bir işlem yapılmadığı, ayrıca Bitez beldesi, 14 pafta, 138 ada, 2 parsel üzerinde yapılan 6 bloktan oluşan toplam 28 adet bağımsız bölümün, pansiyon ruhsatı bulunmasına rağmen konut olarak kullandırıldığı, ruhsatın turizm imarı esas alınarak daha fazla inşaat hakkı verilerek düzenlendiği, yüksekliğin olması gerekenden daha fazla olduğu, bodrum katların açığa çıkarılarak bağımsız bölüm haline getirilmesine izin verildiği, bu suretle de imar mevzuatına, imar planı ve eklerine, ruhsat ve eklerine aykırı yapılan bu yapılar hakkında 3194 sayılı İmar Kanununa göre encümen kararı alınıp Cumhuriyet savcılığına suç duyurusunda bulunulduğu halde, yasal işlemi tamamlayıcı başkaca bir işlem yapılmayarak görevlerini kötüye kullandıkları iddiası ile açılan kamu davasında; sanıklar ve müdafilerin, suça
 konu taşınmazlarla ilgili yapı ruhsatlarının mevzuata uygun olduğu, 116 ada, 1 parsel üzerinde kayıtlı taşınmaz yönünden ... Kültür ve Tabiat Varlıklarını Koruma Bölge Kurulu tarafından verilen izin üzerine Belediye tarafından yapı kullanma izni verildiği, keza bu yapılarla ilgili olarak yıkım kararı alınarak idari para cezası uyguladıkları, yıkım için yeterli ekipman olmadığından ... Valiliği, Karayolları Bölge Müdürlüğü ve DSİ Bölge Müdürlüğüne müracaat ettikleri ancak olumsuz yanıt aldıkları, bu iş için yapılan ihalelere ise yeterli katılım olmadığından yıkımı gerçekleştiremedikleri yönünde savunmada bulunarak yüklenen suçu kabul etmemeleri ile 116 ada, 1 parsel üzerindeki yapılarla ilgili olarak yapı ruhsatının imar mevzuatına uygun olmadığı hususunun dava konusu yapılmaması karşısında; maddi gerçeğin hiçbir kuşkuya yer vermeyecek şekilde ortaya çıkarılması bakımından, 116 ada, 1 parselde kayıtlı taşınmaz yönünden ...
 Kültür ve Tabiat Varlıklarını Koruma Bölge Kurulu tarafından izin verilip verilmediği, izin verilmiş ise Bitez Belediyesi tarafından yapı kullanma izni verilip verilmediği hususlarının araştırılması, 138 ada, 2 parselde kayıtlı taşınmaz yönünden mahallinde keşif icrası suretiyle suça konu taşınmaz üzerindeki yapılarla ilgili yapı ruhsatının mevzuata uygun olarak verilip verilmediği, ruhsatın mevzuata uygun olması halinde yapıların ruhsat ve eklerine uygun olup olmadığı hususlarında bilirkişi raporu alınması, ayrıca suça konu yapılarla ilgili olarak yıkım işi için belediyede yeterli ekipman bulunup bulunmadığı, bulunmadığının belirlenmesi halinde ise ...
@@ -150,6 +174,8 @@ Valiliği, Karayolları Bölge Müdürlüğü ve DSİ Bölge Müdürlüğünden 
 Kanuna aykırı, sanıklar müdafin temyiz itirazları bu itibarla yerinde görüldüğünden hükümlerin 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 321 ve 326/son maddeleri uyarınca BOZULMASINA …
 
 ## Yargıtay 20. HD 2019/2722 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/504257000)
 
 Davacı vekili dava dilekçesinde; ... Sitesi mahallesi ... ... Apt .../...
 
@@ -162,6 +188,8 @@ c)Dükkan önündeki duvar ve parmaklıkların yıkımı ile park eden araçlar�
 Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak hüküm kurulmuş olduğuna göre, yerinde görülmeyen temyiz itirazlarının reddiyle, usûl ve kanuna uygun olan hükmün ONANMASINA …
 
 ## Yargıtay 3. HD 2019/957 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/485333100)
 
 Davacı, davalı tarafından ... Sulh Hukuk Mahkemesi'nin 2012/785 esas sayılı dosyası ile tahliye davası açıldığını, davanın derdest olduğunu, ... Sulh Hukuk Mahkemesi'nin 2012/39 D.İş sayılı dosyası ile davacının söz konusu taşınmazlarda yaptırdığı işleri ve masrafları tespit ettirdiğini belirterek 55.994,60 TL'nin dava tarihinden itibaren yasal faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -179,6 +207,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davacının temyiz itira
 
 ## Yargıtay 4. HD 2018/8224 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/477591800)
+
 Mahkemece; Kaymakamlık tarafından yola yapılan tecavüzün önlenmesine karar verildiği, davacının bu karar doğrultusunda duvarın yıkılması için iş makinesi kiraladığı, bu kiralama için de ödemede bulunduğu, davalının haksız şekilde yola müdahale ettiği dikkate alındığında davacının yapmış olduğu bu masrafları davalıdan isteyebileceği, gerekçesi ile bilirkişi raporu doğrultusunda davanın kısmen kabulüne karar verilmiştir.
 
 Davaya konu yıkım işleminin 02/10/2014 tarihli müdahalenin men’ine dair infaz tutanağının içeriğine göre ve adı geçen tutanak mümzilerinin huzuru ile gerçekleştirilip gerçekleştirilmediğinin ve ayrıca dava dışı ... Belediye Başkanlığı hakkında aynı taleple ilgili olarak dava açılıp açılmadığının araştırılması ile sonucuna göre işbu bu dava hakkında bir karar verilmesi gerekirken, eksik incelemeye dayalı olarak hüküm kurulması doğru görülmemiş; kararın bu nedenle bozulması gerekmiştir.
@@ -186,6 +216,8 @@ Davaya konu yıkım işleminin 02/10/2014 tarihli müdahalenin men’ine dair in
 SONUÇ: Temyiz edilen kararın, yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 14. HD 2018/4599 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/429482700)
 
 Mahkemece, davanın kabulü ile davacının maliki olduğu 428 parsel sayılı taşınmaz lehine davalılar ..., ... ve ...’e ait 427 parsel sayılı taşınmaz üzerinde fen bilirkişisinin 12.13.2013 tarihli raporu sarı renk kalem ile çizili yerden olmak üzere geçit hakkı kurulmasına karar verilmiştir.
 

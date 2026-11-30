@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2021/5633 E., 2022/5372 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/789893000)
+
 İstanbul ili, Arnavutköy İiçesi, …Bölgesi, … parsel sayılı taşınmazın bulunduğu alanda, Arnavutköy Belediye Encümeninin …tarihli …sayılı kararı ile yapılan parselasyon işlemi ile dayanağı 1/1000 ölçekli uygulama imar planı ve 1/5000 ölçekli nazım imar planının iptali istenilmiştir.
 
 …
@@ -47,6 +49,8 @@ sayılı kararına karşı yapılan istinaf başvurusunun, işlemin mevzuata uyg
 … Bölge İdare Mahkemesi …. İdari Dava Dairesinin …tarih ve E: …, K: …kararının parselasyona ilişkin kısmının BOZULMASINA …
 
 ## Danıştay 6. D. 2022/166 E., 2022/5138 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/767226500)
 
 İzmir İli, Urla İlçesi, ... Mahallesi, ... parsel sayılı taşınmazın bir kısmının kamulaştırılmasına ilişkin ... tarihli, ... sayılı belediye encümeni kararı ile bu kararın dayanağı olan 1/5000 ölçekli nazım imar planının iptaline karar verilmesi istenilmiştir.
 
@@ -75,6 +79,8 @@ Bu durumda, nazım imar planında, uyuşmazlığa konu taşınmazdan geçen yolu
 Dava konusu işlemlerin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize konu ... İdare Mahkemesinin ... tarih ve E:...
 
 ## Danıştay 6. D. 2018/4250 E., 2022/3762 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/798991700)
 
 …
 
@@ -107,6 +113,8 @@ Davanın reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf ba�
 
 ## Danıştay 6. D. 2020/939 E., 2022/3738 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/772156200)
+
 Saray Belediye Meclisinin ... tarihli, ... sayılı kararı ile kabul edilen ve Tekirdağ Büyükşehir Belediye Meclisinin ... tarihli, ... sayılı kararı ile onaylanan tarım dışı kullanım iznine ilişkin kurum görüşü alınmayan Tekirdağ ili, Saray ilçesi, ... Mahallesi, ... parsel sayılı taşınmaza ilişkin 1/1000 ölçekli uygulama imar planının iptali istenilmiştir.
 
 …
@@ -129,6 +137,8 @@ Tekirdağ Büyükşehir Belediye Başkanlığı vekili tarafından, dava konusu 
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... İdari Dava Dairesinin ... tarihli …
 
 ## Danıştay 6. D. 2019/13839 E., 2022/3679 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/791696400)
 
 Denizli İli, Pamukkale ilçesi, ...Mahallesi, ...ada, ...parsel sayılı taşınmazı kapsayan alanda, Pamukkale Belediye Meclisinin ...günlü, ...sayılı kararı ile kabul edilen ve Denizli Büyükşehir Belediye Meclisinin ...günlü, ...sayılı kararı ile onaylanan 1/1000 ölçekli ilave revizyon uygulama imar planı değişikliği ile bu karara yapılan itirazın kısmen kabulüne ilişkin Pamukkale Belediye Meclisinin ...günlü, ...sayılı kararının onaylanması talebinin reddine dair ...günlü, ...sayılı Denizli Büyükşehir Belediye Meclisi kararının iptali istenilmiştir.
 
@@ -159,6 +169,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2019/1283 E., 2022/3380 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785518800)
+
 Ankara ili, Yenimahalle ilçesi, … Mevkii, … ada, … parsel sayılı taşınmazda yer alması gerekirken, aplikasyon hatası neticesinde … ada, … parsel sayılı taşınmaza kaydırılan 4.250,00 m2 yüzölçümlü ağaçlandırılmış yeşil alanın, imar planında … parsel sayılı taşınmazda tutulması, bu mümkün değil ise ayrı bir parsel olarak belirlenip ağaçlandırılmış yeşil alan olarak korunmasına olanak sağlayacak şekilde 1/5000 ölçekli nazım imar planında değişiklik yapılmasına yönelik talebin reddine ilişkin … Büyükşehir Belediye Başkanlığı İmar ve Şehircilik Dairesi Başkanlığı Uygulama İmar Planı Şube Müdürlüğü'nün … tarih ve … sayılı işleminin ve bu işlemin dayanağı söz konusu alana ilişkin 1/5000 ölçekli nazım imar planının iptali istenilmiştir.
 
 …
@@ -177,6 +189,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize 
 
 ## Danıştay 6. D. 2018/5499 E., 2022/3290 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/773522600)
+
 Antalya ili, Muratpaşa ilçesi, … Mahallesi …, …. pafta, … ada, … parsel sayılı taşınmazın konut alanından akaryakıt servis istasyonu alanına dönüştürülmesine ilişkin 1/5000 ölçekli nazım imar planı değişikliğinin onaylanmasına dair … tarihli, … sayılı … Büyükşehir Belediye Meclisi kararının iptali istenilmiştir.
 
 …
@@ -192,6 +206,8 @@ Bu durumda, üst ölçekli plan olan 1/25000 ölçekli nazım imar planı notlar
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin … İdare Mahkemesinin … tarih ve E:…
 
 ## Danıştay 6. D. 2019/21829 E., 2022/3115 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/787306900)
 
 …
 
@@ -212,6 +228,8 @@ Açıklanan nedenlerle, ... Bölge İdare Mahkemesi ... İdari Dava Dairesince v
 
 ## Danıştay İdare Dava Daireleri Kurulu 2022/2303 E., 2022/2651 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/857102000)
+
 Mülkiyeti ...Fabrikaları A.Ş. adına kayıtlı olup özelleştirme kapsam ve programında bulunan Kastamonu İli, Merkez İlçesi, … Köyü, … ada, … ve … parsel sayılı taşınmazlara ilişkin Özelleştirme İdaresi Başkanlığı tarafından hazırlanan Sinop-Kastamonu-Çankırı Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planı değişikliği ile 1/5000 ölçekli nazım imar planının ve 1/1000 ölçekli uygulama imar planının onaylanmasına ilişkin 02/01/2020 tarih ve 30996 Mükerrer sayılı Resmi Gazete'de yayımlanan, aynı tarih ve 1988 sayılı Cumhurbaşkanı Kararının iptali istenilmiştir.
 
 …
@@ -229,6 +247,8 @@ Bu durumda, dosyada bulunan bilgi ve belgeler ile Dairece mahallinde yaptırıla
 DAVA KONUSU İŞLEMİN İPTALİNE …
 
 ## Danıştay 6. D. 2019/16689 E., 2022/2275 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/764415300)
 
 Gaziantep İli, Şahinbey İlçesi, ... Mahallesi, ..., ..., ..., ... , ..., ..., ..., ... ve ... sayılı paftalarına ilişkin olarak kabul edilen 1/1000 ölçekli revizyon uygulama imar planının, Gaziantep İli, Şahinbey İlçesi, ... Mahallesi, ... Mevkii, ... ada, ... parsel sayılı taşınmaza ilişkin kısmının yanı sıra tamamının iptali istenilmiştir.
 

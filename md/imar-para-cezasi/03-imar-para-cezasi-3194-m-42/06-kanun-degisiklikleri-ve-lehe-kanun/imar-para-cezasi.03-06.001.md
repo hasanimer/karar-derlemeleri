@@ -20,6 +20,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 13. D. 2020/977 E., 2025/1188 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1165473800)
+
 Davacı şirkete ait LPG otogaz istasyonunda 11/11/2009 tarihinde gerçekleştirilen denetimde tüp dolumuna yarayan aparat bulundurulduğu ve mutfak tüpüne dolum yapıldığının tespit edildiğinden bahisle, 5307 sayılı Sıvılaştırılmış Petrol Gazları (LPG) Piyasası Kanunu ve Elektrik Piyasası Kanununda Değişiklik Yapılmasına Dair Kanun'un 16. maddesi uyarınca ... tarih ve ... sayılı Enerji Piyasası Düzenleme Kurulu (Kurul) kararı ile verilen 280.000,00-TL idari para cezasının tahsili amacıyla 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun uyarınca düzenlenen ... tarih ve ... sayılı ödeme emrinin iptali istenilmiştir.
 
 …
@@ -48,6 +50,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin İdare Mahkemesi kara
 
 ## Danıştay 13. D. 2025/8 E., 2025/598 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1145081200)
+
 LPG dağıtıcı lisansı ile faaliyet gösteren davacı tarafından dolum anlaşmasının olmadığı firmalara ait tüplerin doldurulduğunun tespit edildiğinden bahisle 5307 sayılı Sıvılaştırılmış Petrol Gazları (LPG) Piyasası Kanunu ve Elektrik Piyasası Kanununda Değişiklik Yapılmasına Dair Kanun'un 16. maddesinin ikinci fıkrasının (b) bendinin (1) numaralı alt bendi uyarınca 380.715,00-TL idari para cezası verilmesine ilişkin ... tarih ve ... sayılı Enerji Piyasası Düzenleme Kurulu (Kurul) kararının iptali istenilmiştir.
 
 …
@@ -71,6 +75,8 @@ Bu itibarla, idari para cezasına konu olan fiilin sübuta ermiş olması ve ida
 Dava konusu işlemin iptaline ilişkin İdare Mahkemesi kararına yönelik istinaf başvurusunun yukarıda özetlenen gerekçeyle kabulü ile Mahkeme kararın kaldırılması ve davanın reddi yolundaki ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:...
 
 ## Danıştay 13. D. 2021/746 E., 2024/4674 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1122356200)
 
 Dağıtıcı lisansı sahibi davacı şirkete 1240 sayılı Kurul kararında yer alan "Otomasyon Sistem Kılavuzu"nda tanımlanan tüm yükümlülüklerini tam olarak yerine getirmediğinin tespit edildiğinden bahisle 5015 sayılı Petrol Piyasası Kanunu'nun 19. maddesinin ikinci fıkrasının (c) bendinin (3) numaralı alt bendi uyarınca 1.220.624,00-TL idari para cezası verilmesine ilişkin... tarih ve... Enerji Piyasası Düzenleme Kurulu (Kurul) kararının iptali istenilmiştir.
 
@@ -98,6 +104,8 @@ Davanın reddine ilişkin İdare Mahkemesi kararına yönelik istinaf başvurusu
 
 ## Danıştay 13. D. 2023/2966 E., 2024/4598 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1118118300)
+
 LPG bayilik lisansı sahibi davacıya ait otogaz istasyonunda 02/07/2008 tarihinde gerçekleştirilen denetimde, LPG tüpü dolumuna yarayan aparat bulundurulduğunun tespit edildiğinden bahisle, 5307 sayılı Sıvılaştırılmış Petrol Gazları (LPG) Piyasası Kanunu ve Elektrik Piyasası Kanununda Değişiklik Yapılmasına Dair Kanun'un 16. maddesinin ikinci fıkrasının (b) bendinin (1) numaralı alt bendi uyarınca 250.000,00-TL idari para cezası verilmesine ilişkin ... tarih ve ...sayılı Enerji Piyasası Düzenleme Kurulu (Kurul) kararının iptali istenilmiştir.
 
 …
@@ -122,6 +130,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin İdare Mahkemesi kara
 
 ## Danıştay 6. D. 2021/9080 E., 2022/12365 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/898287500)
+
 Bursa İli, Osmangazi iİçesi, … Mahallesi, … ada, … parsel sayılı taşınmazda, 1/5000 ölçekli nazım imar planında tarım alanında kalan 4362 m² alanlı tarım sahasının sınırlarına 325 m uzunluğunda h:1,00 m yüksekliğinde duvar betonu döküldüğü, üzerine 1,00 m yüksekliğinde çit örüldüğü, 616 m² alanda çelik konstrüksiyon malzeme ile direklerin dikildiği, sandviç panel malzeme ile etrafının ve çatı örtüsünün kapatılıp kapalı alan oluşturulduğu (soğuk hava deposu), 216 m² alanda çelik konstrüksiyon malzeme ile sundurma yapıldığının … tarih ve … sayılı yapı tespit ve tatil zaptı ile tespit edildiğinden bahisle, 3194 sayılı İmar Kanununun 42. maddesi uyarınca yapı sahibi sıfatıyla davacı şirkete 277.710,00.-TL idari para cezası verilmesine ve aynı Kanunun 32. maddesi uyarınca söz konusu yapının belediyece yıktırılmasına ve yıkım masrafının yapı sahibinden tahsiline ilişkin … tarih ve …sayılı Osmangazi Belediye Encümeni kararının iptali istenilmiştir.
 
 …
@@ -145,6 +155,8 @@ Dosyanın incelenmesinden; davalı idarece ruhsatsız yapıldığı tespit edile
 Davanın kısmen reddine, kısmen iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi … İdari Dava Dairesinin … tarih ve E:…
 
 ## Danıştay 13. D. 2022/3417 E., 2022/3051 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/817368000)
 
 Davacı şirkete ait akaryakıt istasyonunda 02/04/2015 tarihinde yapılan denetimde vaziyet planında mevcut olmayan 5000 litre kapasiteli bir adet plastik tank bulunduğu ve plastik tanktan alınan numunenin ulusal marker seviyesinin geçersiz olduğunun tespit edildiğinden bahisle, ulusal marker seviyesi geçersiz akaryakıt ikmali fiili sebebiyle 5015 sayılı Petrol Piyasası Kanunu'nun 19. maddesinin ikinci fıkrasının (a) bendinin (3) numaralı alt bendi uyarınca 1.144.373,00-TL, akaryakıt istasyonunda proje kapsamı dışında tank bulundurulması fiili sebebiyle anılan Kanun'un 19. maddesinin ikinci fıkrasının (a) bendinin (2) numaralı alt bendi uyarınca 1.144.373,00-TL olmak üzere toplam 2.288.746,00-TL idari para cezası verilmesine ilişkin ... tarih ve ... sayılı Enerji Piyasası Düzenleme Kurulu (Kurul) kararının iptali ile ihtirazî kayıtla ödenen 1.716.559,50-TL'nin iadesine karar verilmesi istenilmiştir.
 
@@ -171,6 +183,8 @@ Dava konusu işlemin iptaline ve ...TL'nin davacıya ödenmesine ilişkin İdare
 
 ## Danıştay 6. D. 2021/5334 E., 2021/9927 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/697778400)
+
 İzmir İli, Karabağlar İlçesi, … ada, … parsel sayılı taşınmaz üzerinde ruhsatsız olarak yapılan baz istasyonunun 3194 sayılı İmar Kanununun 32. maddesi uyarınca mühürlenmesine ilişkin … günlü yapı tatil zaptı ile aynı Kanunun 42. maddesi uyarınca davacıya 2.220,20-TL para cezası verilmesine ilişkin Karabağlar Belediye Encümeninin … günlü, … sayılı kararının iptali istemiyle açılan davada; yapı tatil zaptına ilişkin kısmı yönünden davanın reddi, imar para cezası verilmesine ilişkin encümen kararının iptali yolundaki İdare Mahkemesi kararının, Danıştay Ondördüncü Dairesinin 23/02/2016 tarih ve E:2014/832, K:2016/1071 sayılı kararı ile; yapı tatil zaptına ilişkin kısmının onanması, para cezasına ilişkin kısmının ise bozulması üzerine, bozma kararına uyularak; dava konusu Belediye Encümeninin … tarih ve … sayılı işleminin 5940 sayılı Kanun ile değişik 42. maddesine göre para cezası verilmesine ilişkin 2.220,20 TL olarak hesaplanan temel para cezası miktarına aynı maddenin (c) bendinin 8 ve 13. alt bentleri uyarınca yapılan artırımlara dair 1.306,00 TL'lik kısmının iptali, kalan 914,20-TL'lik kısmının ise reddi yolundaki İdare Mahkemesi kararının;
 Danıştay Altıncı Dairesinin 04/06/2020 tarih ve E:2019/8779, K:2020/4825 sayılı kararıyla temel para cezası ile temel para cezasına 3194 sayılı İmar Kanununun 42. maddesinin 2. fıkrasının (c) bendinin 5, 12 ve 13. alt bentleri uyarınca artırım uygulanmasına ilişkin kısmının onanması, temel para cezasına 3194 sayılı İmar Kanununun 42. maddesinin 2. fıkrasının (c) bendinin 8. alt bendi uyarınca artırım uygulanmasına ilişkin kısmının ise bozulması üzerine bozma kararına uyularak dava konusu işlemin, hesaplanan temel para cezası miktarına 3194 sayılı Kanunun 42/2. maddesinin c/8 alt bendi uyarınca yapılan artırıma ilişkin 1.175,40-TL'lik kısmının reddi yolunda ... İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
 
@@ -186,6 +200,8 @@ Mahkemesi kararının bu defa Danıştay Altıncı Dairesinin 04/06/2020 tarih v
 
 ## Danıştay 6. D. 2019/12074 E., 2020/11175 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/633633300)
+
 Temyize konu kararda; uyuşmazlık konusu binadaki ruhsat ve eki projesine aykırılıkların dava konusu işlemin dayanağı niteliğindeki yapı tatil tutanağı ile tespit edildiği, encümen kararının yıkıma ilişkin kısmında hukuka aykırılık bulunmadığı sonucuna varılmıştır.
 
 …
@@ -200,6 +216,8 @@ Yukarıda özetlenen gerekçeyle, yıkıma ilişkin kısım yönünden davanın 
 
 ## Yargıtay 12. CD 2017/7681 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/371038300)
+
 Bozma ilamına uyularak yapılan yargılama sonunda, 03/07/2012 tarihli karar ile sanığın, 2863 sayılı Kanunun 4, 27 ve 28. maddeleri delaletiyle 67/1, 5271 sayılı CMK'nın 231. maddeleri uyarınca 1 yıl hapis cezası ile cezalandırılmasına, sanık hakkındaki hükmün açıklanmasının geri bırakılmasına karar verildiği, anılan kararın, katılan vekili tarafından yapılan itirazın merciince reddi üzerine 18/09/2012 tarihinde kesinleştiği, daha sonra sanığın, 25/08/2013 tarihinde kasten yaralama, hakaret ve birden fazla kişi ile birlikte tehdit suçlarını işlediği sabit kabul edilerek, Şereflikoçhisar Asliye Ceza Mahkemesinin 27/02/2015 tarihli ilamı ile her üç suçtan ayrı ayrı mahkumiyetine hükmedildiği, kasten yaralama ve hakaret suçlarından tesis edilen mahkumiyet hükümleri kesin olarak verilirken, birden fazla kişi ile birlikte tehdit suçundan tesis edilen mahkumiyet hükmünün temyiz edilmeksizin 01/06/2015 tarihinde kesinleştiği, ihbar üzerine yeniden ele alınan dosyada, 5271 sayılı CMK'nın 231/11. maddesi uyarınca hükmün açıklanmasına karar verildiği anlaşılmakla;
 
 5271 sayılı CMK'nın 231/11. maddesine göre, hakkında hükmün açıklanmasının geri bırakılması kararı verilen sanığın, denetimli serbestlik tedbiri olarak kendisine yüklenen yükümlülükleri yerine getirememesi halinde mahkemece durumu değerlendirilerek, cezanın kısmen infazı, ertelenmesi ya da seçenek yaptırımlara çevrilmesi yönünde karar verilmek suretiyle yeni bir mahkumiyet hükmü kurulabileceği, denetim süresi içinde kasten yeni bir suç işlenmesi halinde ise, önceki hükümde bir değişiklik yapılmadan hükmün aynen açıklanması gerektiği gözetilmeksizin, 03/07/2012 tarihli karar ile hükmedilen hapis cezasının açıklanması ile yetinilmesi yerine, 5237 sayılı TCK'nın 50. maddesi uyarınca adli para cezasına çevrilmesine karar verilmesi, ayrıca, suç tarihi itibariyle yürürlükte ve lehe olan 5728 sayılı Kanun ile değişmeden önceki 2863 sayılı Kanunun 67. maddesinde, “bir yıldan üç yıla kadar hapis cezası” nın yanı sıra “yirmibeşbin liradan yüzbin liraya kadar adli para cezası” da öngörüldüğü halde, sanığın sadece hapis cezası ile mahkumiyetine hükmedilmesi aleyhe temyiz olmadığından; sanık hakkında tayin edilen adli para cezasının taksitlendirilmesi hususunda olumlu ya da olumsuz bir karar
@@ -213,6 +231,8 @@ Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi ge
 
 ## Yargıtay 12. CD 2013/9746 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/968260200)
+
 Suç tarihi itibariyle yürürlükte bulunan 2863 sayılı Kanunun 5728 sayılı Kanun ile değişmeden önceki 65/b maddesinde, "iki yıldan beş yıla kadar hapis ve beş milyar liradan on milyar liraya kadar adli para cezası" yaptırımının öngörüldüğü, aynı Kanunun hüküm tarihinde yürürlükte olan 5728 sayılı Kanun ile değişik 65/b maddesinde ise, "iki yıldan beş yıla kadar hapis ve beş bin güne kadar adli para cezası" düzenlemesinin yer aldığı, lehe kanun karşılaştırması bu hükümler arasında yapılarak adli para cezasının asgari haddi yönünden daha lehe olan ikinci düzenleme uyarınca sanığın mahkumiyetine karar verilmesi gerektiği gözetilmeksizin, 27/07/2004 tarihinde yapılan kanun değişikliği öncesinde yürürlükte olan hüküm uygulanmak suretiyle sanık hakkında eksik ceza tayini, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
 
 …
@@ -220,6 +240,8 @@ Suç tarihi itibariyle yürürlükte bulunan 2863 sayılı Kanunun 5728 sayılı
 Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin, sanığın atılı suçu işlemediğine ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün isteme uygun olarak ONANMASINA …
 
 ## Yargıtay 12. CD 2012/13224 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/951936300)
 
 2-2863 sayılı Kanunun 65/b maddesinin suç tarihinde yürürlükte bulunan kanuni düzenlemesi ile iki yıldan beş yıla kadar ağır hapis ve beşmilyar liradan onmilyar liraya kadar adli para cezası öngürülmekte iken karar tarihinden önce yürürlüğe giren 5728 sayılı Kanunun 408. maddesi ile değişik 2863 sayılı Kanunun 65/b maddesinde ise müeyyidenin iki yıldan beş yıla kadar hapis ve 5.000 güne kadar adli para cezası olarak değiştirilmesi, …
 
@@ -230,6 +252,8 @@ Sanığın sabıkasında yer alan para cezasına ilişkin mahkumiyetin 5237 S TC
 Kanuna aykırı olup, sanık müdafinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA …
 
 ## Yargıtay 12. CD 2012/12696 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/955158400)
 
 Sanık ... hakkında 5237 sayılı TCK'nın 7. maddesi uyarınca lehe kanun belirlemesi yapılırken 2863 sayılı Kanunun 65/b maddesinin 5728 sayılı Kanun ile değişikliğinden önceki haline göre temel cezanın belirlenmesi sırasında para cezasına alt hadden hükmedilirken, 2863 sayılı Kanunun 5728 sayılı Kanun ile değişik 65/b maddesi esas alınarak ceza tesisinde para cezasına alt hadden uzaklaşılarak hükmedilmesi suretiyle lehe kanun tespitinde hataya düşülmesi, …
 

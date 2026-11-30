@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay İdare Dava Daireleri Kurulu 2022/137 E., 2024/1071 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1136710200)
+
 Bilirkişi raporunda da belirtildiği üzere, Mekansal Planlar Yapım Yönetmeliği'nin 4.maddesinin 1. fıkrasının (c) bendi uyarınca, dava konusu 1/1000 ölçekli çevre düzeni planı değişikliğine ilişkin ayrıca açıklama raporunun bulunmadığı, bu çerçevede, yapılan plan değişikliğinin, plan değişikliği öncesinde planlama bölgesinin bütünü için düzenlenen, planlamadaki ilke ve esasları ortaya koyan plan açıklama raporu çerçevesinde değerlendirilmesi gerektiği, davalı ve davalı yanında müdahil tarafından bilirkişi raporuna yapılan itirazda, plan değişikliğinden önce Orman Genel Müdürlüğü, Kültür ve Turizm Bakanlığı Yatırım ve İşletmeler Genel Müdürlüğü, Doğa Koruma ve Milli Parklar Genel Müdürlüğünün görüşlerinin alındığı, dolayısıyla bilirkişilerin çevre düzeni planı değişikliğinin ekolojik duyarlılık ve çevre koruma ilkeleriyle bağdaşmadığına ilişkin tespitlerinin yersiz olduğu ileri sürülmüş ise de, plan açıklama raporunun 6.5.2. sayılı maddesinde, ... ili için ekoturizm ve kültür turizminin ana planı kararı olarak vurgulandığı, yine plan değişikliği öncesinde planlama bölgesinin bütünü için hazırlanmış olan plan açıklama raporunun 110. sayfasında ekoturizm vurgusu doğrultusunda orman
 alanlarının azaltılmasının düşünülemeyeceğinin belirtildiği, önerilen termik santral-kalker ocakları ve kül depolama sahası plan kararının ... ili’nin çevresel değerlerinin korunması gerekliliğiyle çelişen bir proje olduğu, plan açıklama raporunun giriş kısmında ...–...–... Planlama Bölgesi 1/100.000 Ölçekli Çevre Düzeni Planı’nda planlama yaklaşımı olarak Havza Yönetimi Modeli'nin önerildiği, 9. sayfasında; "Havza ağırlıklı bir planlamanın birincil amacı; doğayı onarmak, bozulan dengeleri ve akarsu ekolojisini kurtarmak, sürdürülebilir ilişkiler düzenini güvenceye almaktır. Planlama bölgesindeki akarsu havzalarında, sanayi ve kentleşmeden kaynaklanan önemli kirlilikler bulunmakta, akarsularının debilerinin düzensiz oluşu nedeni ile bölgede taşkın, heyelan ve seller oluşmaktadır. Havzalar birer “Ekolojik Bölge” olduğu kadar, içindeki insan, mal ve hizmet akışları ile işlevsel bölge özelliğini de içinde barındırmaktadır. Dolayısı ile havza ağırlıklı bir planlamada “ekonomi” ile “ekoloji” birlikte değerlendirilmelidir.
 Bu planlama çalışmasında ekonomik gelişmelerin kentsel gelişmeler ile birlikte ekolojik çevreyi zedelemeden sürdürülebilir bir gelişme hedefi ile ele alınmıştır." ifadesinin yer aldığı, yine bilirkişiler tarafından internet üzerinden elde edilen ...-... Termik Santralı 1/5000 ölçekli Nazım İmar Planının plan açıklama raporu uyarınca, planlamaya konu alanının yüzde 90 oranında orman alanına isabet ettiğinin anlaşıldığı, ancak dava konusu değişiklik ile çevre düzeni planının bir bölgesinde doğal orman alanı kaldırılarak termik santral alanının önerildiği ve burada bu kullanımla ilişkili olarak liman yapılmasının planlandığı, bu yönde bir plan değişikliğinin plan değişikliği öncesinde planlama bölgesinin bütünü için hazırlanmış olan planın açıklama raporunda verilen ve mevzuat gereği de bir çevre düzeni planında olması beklenen ekolojik duyarlılık, çevresel koruma, orman alanlarının bütünlüğünün sağlanması gibi ilkelerle bağdaşmadığının görüldüğü, …
@@ -31,6 +33,8 @@ Bu planlama çalışmasında ekonomik gelişmelerin kentsel gelişmeler ile birl
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Danıştay Altıncı Dairesinin temyize konu 28/09/2021 tarih ve E:2017/4782 …
 
 ## Danıştay 6. D. 2022/1433 E., 2023/9495 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043558400)
 
 …
 
@@ -51,6 +55,8 @@ Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile an�
 
 ## Danıştay 6. D. 2021/217 E., 2023/9255 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043282500)
+
 Dava konusu taşınmazın "orman alanı" olarak belirlenmesine yönelik 07.07.2020 onay tarihli İzmir-Manisa Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planı Değişikliğine karşı … tarihli, … sayılı dilekçe ile yapılan itiraz başvurusunun zımnen reddedildiği, taşınmaza yeniden 16.11.2015 onay tarihli İzmir-Manisa Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planında öngörülen "kentsel yerleşik alan" fonksiyonu verilmesi gerektiğinden "orman alanı" fonksiyonunun kaldırılmaması halinde anayasal güvenceyle korunan mülkiyet hakkının zedeleneceğinden bahisle dava konusu işlemin iptaline karar verilmesi gerektiği, ileri sürülmektedir.
 
 …
@@ -69,6 +75,8 @@ No’lu Cumhurbaşkanlığı Kararnamesi’nin 97. maddesi uyarınca 17.11.2018 
 
 ## Danıştay 6. D. 2021/8653 E., 2023/9123 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043557700)
+
 …
 
 ... İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararda; uyuşmazlığa konu nazım imar planı değişikliği ile dava konusu parselin orman alanı, park alanı ve jeolojik açıdan yasaklı alan içinde yeşil alan olarak planlandığı, taşınmazın park alanında kalan kısmı yönünden, rüzgarlı tepe mevkiinde bulunan alanda yamaç paraşütü yapıldığında alanın park alanı olarak kullanılmasının kent açısından olumlu olduğu kadar park fonksiyonunun plan bütünüyle de uyumlu olduğu, taşınmazın jeolojik alanda kalan kısmı yönünden, davaya konu nazım imar planı hazırlanırken veri olarak alınan 2013 tarihli jeolojik etüt raporuna uygun olduğu, taşınmazın orman alanında kalan kısmı yönünden ise, davaya konu planın orman kadastro haritasına uygun olarak ve ilgili kurum ve kuruluşlardan görüşler alınarak yapıldığı sonucuna varılmıştır.
@@ -86,6 +94,8 @@ Anılan nazım imar planı değişikliğinin 07/06/2018-06/07/2018 tarihleri ara
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin İdare Mahkemesi kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının yukarıda belirtilen gerekçeyle ONANMASINA …
 
 ## Danıştay 6. D. 2019/17585 E., 2023/8499 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044804300)
 
 …
 
@@ -109,6 +119,8 @@ Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile an�
 
 ## Danıştay 6. D. 2019/11850 E., 2023/7452 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1028043600)
+
 Uyuşmazlık konusu taşınmazın 2017 yılında ihale yoluyla satın alındığı tarihte emsal 1.00, yükseklik 24.80 gelişme konut alanında kaldığı, 2002 tarihli 1/1000 ölçekli uygulama imar planı ile 2015 tarihli 1/100.000 ölçekli çevre düzeni planında kentsel gelişme alanında kaldığı, dava konusu plan ile ağaçlandırılacak alan kullanımı getirildiği, taşınmaz üzerindeki yapılar için yapı ruhsatı ve tadilat ruhsatı alındığı, 2002 tarihli 1/1000 ölçekli uygulama imar planı ile dava konusu 1/100.000 ölçekli plan arasında çelişki bulunduğu, taşınmazın bulunduğu bölgede TOKİ konutları projesi olduğu ve sosyal donatı alanı yapılmasının planlandığı, bölge halkının ihtiyaçlarının karşılanamayacağı, yetersiz altyapı nedeniyle insanların mağdur olacağı, TOKİ projesi için gerekli taşınmazların 2019 tarhinde ağaçlandırılacak alan kullanımından çıkarıldığı, önceki imar planına güvenilerek parsel için yatırım yapıldığı, kazanılmış haklarının korunması gerektiği, 2002 tarihli planlar için alınan kurum görüşlerinde alanın ormanla ilişiğinin bulunmadığının belirtildiği, dolayısıyla kurum görüşleri dikkate alındığında bölgenin ağaçlandırılacak alan olmasının mümkün olmadığı, planlamanın mevcut duruma ve kamu
 yararına aykırı olduğu ileri sürülmektedir.
 
@@ -122,6 +134,8 @@ Bölgeye ilişkin olarak, 14.08.2009 tarihinde onaylanan Manisa-Kütahya-İzmir 
 Bu plana askı sürecindeki itirazların değerlendirilmesi sonrasında … günlü, … sayılı Bakanlık oluru ile yeniden onaylanmış, askı süreci içerisindeki itirazların değerlendirilmesi sonrasında da İzmir-Manisa Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planı (…, …, …, …, …, …, …, …, …, … sayılı paftaları ve plan hükümleri) 644 sayılı KHK'nın 7. maddesi uyarınca 16.11.2015 tarihinde onaylanmış, bu planda … tarihinde … sayılı plan paftasında, … tarihinde … sayılı plan paftası, … sayılı plan paftası ve bazı plan hükümlerinde değişiklik yapılmış, L18 plan paftasına ilişkin yapılan değişiklik 25.07.2018 tarihinde onaylanmış ve İzmir-Manisa Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planı Değişikliği (…, …, …, …, …, …, …, …, …, …, …, …, …, …, …, … sayılı plan paftaları, lejant paftası, plan hükümleri, plan açıklama raporu, plan değişikliği gerekçe raporu ve eki) 1. No’lu Cumhurbaşkanlığı Kararnamesi’nin 102. maddesi uyarınca 10.10.2018 tarihinde onaylanmıştır.
 
 ## Danıştay 6. D. 2023/1079 E., 2023/7404 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1030917100)
 
 Temyize konu kararda; dosyadaki bilgi ve belgelerin incelenmesinden, dava konusu Çevre ve Şehircilik Bakanlığının …tarihli, …sayılı kararı ile onaylanıp itirazlar üzerine yapılan değişiklikler ile Bakanlığın …tarihli, …sayılı kararı ile kesinleşen revizyon ve ilave 1/5000 ölçekli nazım imar planı ve 1/1000 ölçekli uygulama imar planın tamamının … İdare Mahkemesinin … tarih ve E:…, K:…sayılı kararıyla iptaline karar verildiğinden, davacıya ait taşınmaz yönünden de anılan imar planlarında hukuka uyarlık görülmediği sonucuna varılmıştır.
 
@@ -141,6 +155,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptali yolundaki … İdar
 
 ## Danıştay 10. D. 2020/3116 E., 2023/7335 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1060190800)
+
 …
 
 ı) OSB alanı: Yer seçimi sonucunda sınırları tasdik edilmiş alanlar ile onaylı sınır kapsamında belirlenen alanların bütününü, ... ifade eder."; "Yer seçimi, kuruluş ve planlama" başlıklı 4. maddesinde, "... OSB sınırları içerisinde yapılacak imar ve parselasyon planları ve değişiklikleri, OSB tarafından yönetmeliğe uygun olarak hazırlanır ve Bakanlıkça onaylanır. Onaylı imar planları valilikçe tespit edilen ilan yerlerinde, Bakanlığın internet sayfasında bir hafta süre ile ilan edilir. Askı süresinin sonunda Bakanlıkça yürürlüğe konulur ve ilgili kurumlara bilgi için gönderilir. Bir haftalık ilan süresi içinde planlara itiraz edilebilir. İtirazlar Bakanlığa veya valiliğe yapılır. Bakanlık itirazları ve planları on beş gün içerisinde inceleyerek kesin karara bağlar. ...
@@ -151,11 +167,15 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptali yolundaki … İdar
 
 ## Danıştay 6. D. 2021/7444 E., 2023/6778 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1022857200)
+
 1/100.000 ölçekli çevre düzeni planı ve 1/25.000 ölçekli nazım imar planı değişikliği ile "kentsel gelişme alanı" kullanımı; 1/5000 ölçekli nazım imar planı değişikliği ile "(251-400kişi/ha) yüksek yoğunlukta gelişme konut alanı", "sosyal altyapı alanı", " park alanı", "genel otopark" ve "taşıt yolu" kullanımları; 1/1000 ölçekli uygulama imar planı değişikliği ile de "(emsal 2,00; yençok: serbest) gelişme konut alanı", "anaokulu alanı (emsal 0,50; yençok: 2 kat)", "park alanı", "otopark" ve "yol alanı" kullanımlarının belirlendiği, bu planlara askı sürecinde yapılan itirazların değerlendirilmesi sonucunda, Hazine ve Maliye Bakanlığı Özelleştirme İdaresi Başkanlığı tarafından hazırlanan plan değişikliklerinin …
 
 günlü, …sayılı, dava konusu Cumhurbaşkanlığı Kararı ile onaylandığı, buna göre; 1/25.000 ölçekli nazım imar planında "kentsel gelişme alanı"; 1/5000 ölçekli nazım imar planında "(121-250 ki/ha) orta yoğunlukta gelişme konut alanı", "eğitim alanı", "sosyal tesis alanı", "park alanı", "genel otopark alanı", "10 mt.ve 12 mt. en kesitli taşıt yolu alanı"; 1/1000 ölçekli uygulama imar planında da "(E:1.50, Yençok:10 kat) gelişme konut alanı", "(E:0.50, Yençok:2 kat) anaokulu alanı", "(E:0.50, Yençok:3 kat) sosyal tesis alanı", "park alanı", "genel otopark alanı", "10 mt. ve 12 mt. en kesitli taşıt yolu ile 7 mt. en kesitli yaya yolu alanı" kullanım kararlarının getirildiği anlaşılmaktadır.
 
 ## Danıştay 6. D. 2021/4120 E., 2023/4839 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/994726900)
 
 …
 
@@ -175,6 +195,8 @@ Davanın yukarıda özetlenen gerekçeyle süre aşımı nedeniyle reddine iliş
 
 ## Danıştay 6. D. 2020/7833 E., 2023/4207 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1000984300)
+
 Nazım ve uygulama imar planlarının uyuşmazlık konusu alanı kapsayan 1/100.000 ölçekli Mersin-Adana Çevre Düzeni Planının enerji üretim ve depolama alanlarına dair hükümlerine ve 1/50.000 ölçekli İskenderun Körfezi (Adana-Mersin-Hatay) Bütünleşik Kıyı Alanları Planına da aykırı olduğu, nazım imar planı hükümlerinin sadece uygulama imar planı hükümlerine bağlandığı, imar planlarının 2009/10 sayılı Orman ve Su İşleri Bakanlığının Deniz Kaplumbağalarının Korunmasına Yönelik Genelgesinin hükümlerini de ihlal ettiği, deniz kaplumbağası yuvalama alanı üzerinde bir kömürlü termik santrale yönelik kazıklı iskele ve kıyı yapıları önerilmesinin açıkça Genelgeye aykırı olduğu, Genelgede belirtilen Sugözü-Akkum kumsalı deniz kaplumbağası koruma alanlarının 1/100.000 ölçekli çevre düzeni planında gösterilmediği, Orman ve Su İşleri Bakanlığı 7.
 
 …
@@ -188,6 +210,8 @@ Dava dosyasındaki bilgi ve belgeler ile anılan bilirkişi raporunun birlikte d
 2009/10 sayılı Deniz Kaplumbağalarının Korunması Genelgesi’nde belirtilen kaplumbağa yuvalama alanına ilişkin gösterime yine yer verilmediği, termik santralin çevre kullanımlarla olan ilişkisinin detaylı bir nitelikte değerlendirilmesine yönelik kümülatif bir çalışmanın dava konusu revizyon nazım ve uygulama imar planlarında da yapılmadığı anlaşıldığından, 1/100.000 ölçekli Mersin-Adana Çevre Düzeni Planının 035 sayılı paftasındaki Sugözü Sahilinde Enerji Üretim ve Depolama Alanı kullanım kararında ve alt ölçekli planlarda mevzuata ve hukuka uyarlık bulunmadığı sonucuna varılmıştır.
 
 ## Danıştay 6. D. 2022/2098 E., 2023/4096 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/995614500)
 
 Dava konusu işlemi, ... Asliye Hukuk Mahkemesinin … esasına kayıtlı bedel tespit ve tescil davasının konsolosluk vasıtasıyla kendisine tebliğiyle öğrendiğini, davaya konu taşınmaz üzerinde kurulacak geçici irtifakın süresinin belirtilmediği, acele kamulaştırma işleminin usul ve hukuka aykırı olduğu ileri sürülmektedir.
 

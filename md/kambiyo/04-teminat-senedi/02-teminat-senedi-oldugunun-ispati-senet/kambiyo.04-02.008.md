@@ -56,6 +56,8 @@ Asıl davada ve birleşen İstanbul 5. Asliye Ticaret Mahkemesi'nin 2019/610 Esa
 
 ## Adana BAM 9. HD 2026/886 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204464300)
+
 Davalı vekili cevap dilekçesinde özetle; Davalı vekili 15.11.2018 tarihli cevap dilekçesi ile davanın reddini savunmuştur. Dilekçeye göre; alacak zamanaşımına uğramıştır.
 
 …

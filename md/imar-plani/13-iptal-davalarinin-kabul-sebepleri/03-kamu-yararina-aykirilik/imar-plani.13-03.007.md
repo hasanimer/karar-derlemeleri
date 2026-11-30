@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2021/5176 E., 2022/3455 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/791695700)
+
 Mahkeme kararına esas alınan bilirkişi raporunun eksik ve hatalı olduğu, karar vermeye elverişli olmadığı, keşif esnasında elde edilebilecek hiçbir verinin toplanmadığı, alanın fotoğrafı dahi çekilmeden ve keşif mahali incelenmeden ezbere cümlelerle rapor düzenlendiği, davacı tarafından her ne kadar dava konusu alanın kentsel dönüşüm alanı ilan edilerek yapılaşmaya açılamayacağı, bunun 2007 yılı onaylı 1/25.000 ölçekli 2023 Başkent Ankara Nazım İmar Planına aykırı olduğu ileri sürülmekte ise de Yeni Güneypark Kentsel Dönüşüm ve Gelişim Proje Alan sınırının onaylanmasına ilişkin Ankara Büyükşehir Belediye Meclisi kararlarına karşı açılan davalarda, Danıştay Altıncı Dairesinin muhtelif kararları ile davanın reddine karar verildiği, dava konusu plan revizyonunun da söz konusu kentsel dönüşüm kararının uygulanması niteliğinde bulunduğu ve Danıştay kararlarının gereklerine uygun olduğu, karara esas alınan bilirkişi raporunda, uyuşmazlık konusu alana ilişkin önceki imar planlarının yargı kararları ile iptaline karar verildiğinden, dava konusu plan revizyonunun da hukuka aykırı olduğuna dair ifadelere yer verilmişse de, anılan mahkeme kararlarının henüz kesinleşmediği, ayrıca alandaki
 hiçbir yapı ruhsatının da iptaline karar verilmediği, dava konusu plan revizyonunda, yerleşime uygunluk sınırı içinde kalan alanların imara açıldığı, yerleşime uygun olmayan alanlarda ise yargı kararlarının gereklerine uygun olarak herhangi bir yapılaşma öngörülmediği, yargı kararı sonucunda plansız hale gelen alana ilişkin yapılan plan revizyonunda kamu yararı bulunduğu, iptaline karar verilen imar planları doğrultusunda taşınmazlar için yapı ruhsatları verildiği ve bu ruhsatlar doğrultusunda yapılar tamamlanarak kazanılmış haklar oluştuğundan, bu hakların korunmasına yönelik planlama yapıldığı, uyuşmazlık konusu kentsel dönüşüm ve gelişim proje alan sınırları içerisinde orman ve tarım alanı bulunmadığına dair ilgili kurumlardan görüş alındığı, uzun yıllardır çalışmaları süren bilimsel ve teknik verilerin plana yansıtıldığı, mevzuatın gerektirdiği miktarda donatı alanı ayrıldığı …
 
@@ -36,6 +38,8 @@ Yukarıda özetlenen gerekçeyle dava konusu işlemin iptaline ilişkin Mahkeme 
 
 ## Danıştay 13. D. 2021/5202 E., 2022/2002 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/799001500)
+
 …
 
 ... İdare Mahkemesi'nce verilen kararda; belediyenin karar organının "belediye meclisi" olduğu, belediye meclisinin belediyenin bağlı kuruluşu olan İETT'nin de genel kurulu ve karar organı olarak görev yaptığı, 3645 sayılı İstanbul Elektrik, Tramvay ve Tünel İdareleri Teşkilat ve Tesisatının İstanbul Belediyesine Devrine Dair Kanun'da, İETT'ye ait malların satışı ile ilgili aksine bir düzenleme ya da özel bir düzenleme bulunmadığı, bu Kanunda İETT'nin, belediyenin bağlı kuruluşu olduğunun açıkça ifade edildiği, İETT'ye ait malların satışının, ancak belediye meclisi tarafından alınacak satışa izin kararı ile mümkün olduğu, dava konusu taşınmazın arsa satışı karşılığı gelir (hasılat) paylaşımı usulü ile inşaat yapılması ihalesinin belediye meclis kararı alınmadan gerçekleştirildiği, bu nedenle dava konusu taşınmazın ihaleye çıkarılmasına ilişkin işlem ile ihale ilan işleminde hukuka uygunluk bulunmadığı sonucuna varılmıştır.
@@ -48,6 +52,8 @@ KARŞI TARAFIN SAVUNMASI : Davacı tarafından, İETT'ye ait taşınmazların sa
 
 ## Danıştay İdare Dava Daireleri Kurulu 2021/2703 E., 2022/1328 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/830673900)
+
 Dava konusu düzenlemenin bütünü incelendiğinde, çevre düzenlemesi projelerinin hazırlanmasında görev yapacak uzmanlar belirlenirken, idareye, alanın niteliğine göre mimar ve restorasyon konusunda yüksek lisans yapmış mimar uzmanların her ikisini birden ya da yeterli olması halinde, bunlardan sadece birini seçmek hususunda bir takdir yetkisi tanındığı, bu sebeple düzenlemede hukuka ve kamu yararına aykırılık görülmediği gerekçesiyle dava konusu Yönetmeliğin 4. maddesi ile; asıl Yönetmeliğin 6. maddesinin (g) bendine eklenen "koruma amaçlı imar planları parsel ölçeğinde yapılabilir." ibaresinin iptaline, dava konusu Yönetmeliğin 1, 4, 15 ve 17. maddeleri ile, asıl Yönetmeliğin 2. maddesine eklenen "doğal sit alanları hariç" ibaresi, 6. maddesinin (d) bendine eklenen "ihtiyaç duyulması halinde" ibaresi, aynı maddenin (f) bendinin yürürlükten kaldırılmasına ilişkin değişiklik ile 23. ve 25. maddelerinin (a) bentlerine eklenen "veya" ibaresi yönlerinden davanın reddine karar verilmiştir.
 
 …
@@ -56,6 +62,8 @@ Davanın yukarıda özetlenen gerekçeyle kısmen reddi kısmen dava konusu işl
 
 ## Danıştay 8. D. 2020/990 E., 2022/505 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/750368300)
+
 Danıştay Onyedinci Dairesinin 12/05/2016 tarih ve E:2015/7879, K:2016/3555 sayılı kararının hukuka aykırı olduğu öne sürülerek, 2577 sayılı İdari Yargılama Usulü Kanununun 54. maddesi uyarınca düzeltilmesi istenilmektedir.
 
 …
@@ -63,6 +71,8 @@ Danıştay Onyedinci Dairesinin 12/05/2016 tarih ve E:2015/7879, K:2016/3555 say
 Dosyanın incelenmesinden, uyuşmazlığa konu taşınmazın köy yerleşim yeri planı yapılması amacıyla ilave imar planın hazırlandığı ve incelenip karara bağlanması amacıyla davacı köy tarafından 04/04/2011 tarihinde davalı idareye gönderildiği, anılan başvuru üzerine taşınmazın 21.500 m²'lik kısmının mera vasfından çıkartılması üzerine davacı tarafından kişiye özel bir değişiklik yapıldığı, kamu yararı bulunmadığı iddialarıyla bakılmakta olan davanın açıldığı, davalı idarece kurulan teknik komisyon tarafından yapılan incelemeler sonucunda düzenlenen inceleme raporunda uyuşmazlığa konu meranın iyi vasıflı olduğunun belirtildiği anlaşılmaktadır.
 
 ## Danıştay 6. D. 2018/2448 E., 2022/237 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/758060200)
 
 …
 
@@ -82,6 +92,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay İdare Dava Daireleri Kurulu 2021/2768 E., 2022/190 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/738148700)
+
 …
 
 ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla …
@@ -100,6 +112,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin ... İda
 
 ## Danıştay 8. D. 2018/5023 E., 2022/74 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/742643800)
+
 Yönetmeliğin 18. ve 19. maddesi yönünden, maden bölgesindeki her grup madencilik için, intifa hakkı ve kamulaştırma yapılabilmesinin, mülkiyet hakkına ve kamu yararına aykırı olduğu, maden bölgesi ilan edilen alandaki işletme ruhsatları ve sağlık koruma bandının çevre düzeni ve imar planları notuna işleneceği yolundaki hüküm ile yapılacak faaliyetin planlara uygun olması yerine, planın madencilik faaliyetine uydurulduğu, bu sayede plansız madenciliğin önünün açıldığı ileri sürülerek iptal isteminde bulunulmaktadır.
 
 …
@@ -107,6 +121,8 @@ Yönetmeliğin 18. ve 19. maddesi yönünden, maden bölgesindeki her grup maden
 Dava konusu Yönetmeliğin 12. maddesinin 5. fıkrası yönünden DAVANIN REDDİNE oyçokluğu ile …
 
 ## Danıştay 6. D. 2020/3791 E., 2021/14084 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785349100)
 
 …
 
@@ -124,6 +140,8 @@ gözeterek hazırlanmadığı, koruma amaçlı imar planlarının bütüncül ol
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … İdari Dava Dairesinin … tarih ve E:…
 
 ## Danıştay 6. D. 2018/5428 E., 2021/12642 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/747354700)
 
 …
 
@@ -145,6 +163,8 @@ Mahkeme kararına yönelik olarak yapılan davalının istinaf başvurusunun red
 
 ## Danıştay 6. D. 2019/17048 E., 2021/10897 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/714011000)
+
 …
 
 … İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararda; Kocaeli Büyükşehir Belediye Meclisinin … tarih ve … kararı ile onaylanan 1/1.000 ölçekli uygulama imar planı değişikliğinin, 19/10/2017-18/11/2017 tarihleri arasında askıya çıkarılarak ilan edildiği, davacı tarafından askı süresi öncesinde 17/10/2017 tarihli dilekçe ile yapılan itirazın Kocaeli Büyükşehir Belediye Meclisinin … tarih ve … sayılı kararı ile reddedilmesi üzerine 21/05/2018 tarihinde bakılan davanın açıldığı, dava konusu plana karşı yapılan itirazın son askı tarihinden sonraki altmış gün içerisinde cevap verilmeyerek reddedildiği dikkate alındığında, söz konusu plana karşı son askı ilan tarihini (18/11/2017) izleyen ikinci 60 günlük süre içerisinde dava açılması gerekirken, bu süre geçirildikten çok sonra dava açma süresini ihya etmeyen itirazın reddine ilişkin büyükşehir belediye meclisi kararının tebliği üzerine açılan bu davanın süre aşımı nedeniyle esası incelenmeyeceği sonucuna varılarak reddine karar verilmiştir.
@@ -163,6 +183,8 @@ Davanın yukarıda özetlenen gerekçeyle süre aşımı nedeniyle reddine iliş
 
 ## Danıştay 6. D. 2017/364 E., 2021/10229 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/705368100)
+
 Dava konusu plan değişikliği için teknik ve zorunlu sebep bulunmadığı, plan değişikliği ile getirilen kömüre dayalı termik santralin çevre açısından kirletici olduğu ve insan sağlığını tehlikeye attığı, 2009 tarihli Trakya Alt Bölgesi Ergene Havzası Çevre Düzeni Planı ile Ergene Havzasındaki kirliliği önlemek için getirilen ilkelere aykırı olduğu, Danıştay Altıncı Dairesinin Trakya planlamasına dair daha önce verilmiş olan yargı kararlarına aykırı olduğu, bu nedenlerle dava konusu işlemin iptali gerektiği ileri sürülmüştür.
 
 …
@@ -179,6 +201,8 @@ Kırklareli İli, sınırları içerisinde kalan "... Termik Santrali" yapımı 
 
 ## Danıştay 6. D. 2017/1255 E., 2021/10227 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/705733100)
+
 Dava dilekçesinde yer alan iddialar genel itibariyle dayanaktan yoksun olmakla birlikte; söz konusu iddiaların tamamına yakınının termik santral projesine ilişkin olduğu göz önünde bulundurulduğunda iddiaların iş bu dava konusu çevre düzeni planı değişikliğinin iptal edilmesini gerektirecek nitelikte bulunmadığı, savunulmaktadır.
 
 …
@@ -192,6 +216,8 @@ ve/veya yerli kaynaklı ve mevcut kömür rezervinin kullanılmasına dönük ol
 Kırklareli İli, sınırları içerisinde kalan "TKİ ... Termik Santrali" yapımı için 135 ha. büyüklüğündeki alanın "Enerji Üretim Alanı" olarak belirlenmesine yönelik Çevre ve Şehircilik Bakanlığı tarafından 27.10.2016 tarihinde onaylanan Trakya Alt Bölgesi Ergene Havzası 1/100.000 ölçekli çevre düzeni planı(E19 plan paftası) ve 2.10.31.1 sayılı plan notu değişikliği ile Kırklareli ili 1/25.000 ölçekli il çevre düzeni planı ve 1.110, 3.3.7, 2.50 sayılı plan notları değişikliğinin İPTALİNE …
 
 ## Danıştay 6. D. 2017/365 E., 2021/10221 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/705735200)
 
 Dava konusu plan değişikliği ile getirilen kömüre dayalı termik santralin çevre açısından kirletici olduğu ve insan sağlığını tehlikeye attığı, 2009 tarihli Trakya Alt Bölgesi Ergene Havzası Çevre Düzeni Planı ile Ergene Havzasındaki kirliliği önlemek için getirilen ilkelere aykırı olduğu, bu nedenlerle dava konusu işlemlerin iptali gerektiği ileri sürülmüştür.
 
@@ -209,6 +235,8 @@ Tüm bu değerlendirmeler ışığında, ülkemizin bu eşsiz mekânında,1/100.
 
 ## Danıştay 6. D. 2017/1256 E., 2021/10217 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/705748500)
+
 Dava dilekçesinde yer alan iddialar genel itibariyle dayanaktan yoksun olmakla birlikte; söz konusu iddiaların tamamına yakınının termik santral projesine ilişkin olduğu göz önünde bulundurulduğunda iddiaların iş bu dava konusu çevre düzeni planı değişikliğinin iptal edilmesini gerektirecek nitelikte bulunmadığı savunulmaktadır.
 
 …
@@ -221,6 +249,8 @@ plan notunda yapılan değişikliğin doğal çevre için planlarda konulan mek�
 Kırklareli ili, sınırları içerisinde kalan "TKİ Vize Termik Santrali" yapımı için 135 ha. büyüklüğündeki alanın "Enerji Üretim Alanı" olarak (… plan paftası) belirlenmesine yönelik Çevre ve Şehircilik Bakanlığı tarafından 27.10.2016 tarihinde onaylanan Trakya Alt Bölgesi Ergene Havzası 1/100.000 ölçekli çevre düzeni planı değişikliği ve 2.10.31.1 sayılı plan notunda yapılan değişiklik ile anılan değişikliklere davacılar tarafından yapılan itirazın zımnen reddine ilişkin işlemin İPTALİNE …
 
 ## Danıştay 6. D. 2017/929 E., 2021/10214 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/705556600)
 
 Dava konusu plan değişikliği ile getirilen kömüre dayalı termik santralin çevre açısından kirletici olduğu ve insan sağlığını tehlikeye attığı, 2009 tarihli Trakya Alt Bölgesi Ergene Havzası Çevre Düzeni Planı ile Ergene Havzasındaki kirliliği önlemek için getirilen ilkelere aykırı olduğu, bu nedenlerle dava konusu işlemin iptali gerektiği ileri sürülmüştür.
 

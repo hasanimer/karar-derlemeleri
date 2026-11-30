@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2020/3353 E., 2023/9600 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1042724500)
+
 Tokat ili, Erbaa ilçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmazda bulunan binanın kat maliklerinden olan davacı tarafından, komşu ... parsel sayılı taşınmaza bitişik nizam yapılaşma şartları getirilmesine ilişkin Erbaa Belediye Meclisi'nin … tarih ve … sayılı kararıyla onaylanan imar planı değişikliğinin, bu plan değişikliğinin iptal edilmesi yönünde yapılan başvurunun reddine dair … tarih ve … sayılı işlemin ve komşu taşınmaza verilen … tarih ve … sayılı yapı ruhsatının iptali istenilmiştir.
 
 …
@@ -51,6 +53,8 @@ Dava konusu işlemlerin yukarıda özetlenen gerekçeyle iptaline ilişkin temyi
 
 ## Danıştay 6. D. 2021/1489 E., 2023/9126 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044694700)
+
 Adana ili, Çukurova ilçesi, … Mahallesi, … ada, … parsel sayılı taşınmazın bulunduğu alanda Çevre ve Şehircilik Bakanlığı Tabiat Varlıklarını Koruma Genel Müdürlüğünün … tarih ve … sayılı işlemiyle onaylanan Adana Seyhan Baraj Gölü Yaban Hayatı Geliştirme Sahası 1.Etap 1/5000 ölçekli Nazım İmar Planının ve plana askıda yapılan itirazın reddine ilişkin … tarih ve … sayılı kararın iptali istenilmiştir.
 
 …
@@ -73,6 +77,8 @@ dava konusu planın anılan kısmında hukuka aykırılık bulunmadığı netice
 Davaya konu işlemin iptali yolundaki İdare Mahkemesi kararına yönelik olarak yapılan istinaf başvurularının yapı yoğunluğuna ilişkin kısım yönünden reddi, kullanım kararına ve yaya yoluna ilişkin kısımlar yönünden kabulü ile kararın anılan kısımlarının kaldırılarak yukarıda özetlenen gerekçeyle kullanım kararı yönünden dava hakkında karar verilmesine yer olmadığı, yaya yolu bakımından davanın reddi yolundaki temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının temyize konu edilen yapı yoğunluğuna ilişkin kısmının BOZULMASINA …
 
 ## Danıştay 6. D. 2019/14814 E., 2023/8475 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1042904000)
 
 Bursa İli, Osmangazi İlçesi, ... Mahallesi, ... Stadyumu ve çevresini kapsayan kentsel sit alanına ilişkin Bursa Büyükşehir Belediye Meclisinin ... tarih ve ... sayılı kararıyla onaylanan 1/5.000 ölçekli Osmangazi Nazım İmar Planı Değişikliği ve 1/1.000 ölçekli ... Caddesi Kentsel Sit Alanı Koruma Amaçlı Uygulama İmar Planı ile Bursa Kültür Varlıklarını Koruma Bölge Kurulunun ... tarih, ... sayılı kararının iptali istenilmiştir.
 
@@ -98,6 +104,8 @@ Davanın yukarıda özetlenen gerekçeyle kısmen ehliyet yönünden reddine, k�
 
 ## Danıştay 6. D. 2020/5905 E., 2023/8053 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1045874200)
+
 Dava konusu alanların öncesinde Serik Belediye Başkanlığı'na tahsis edildiği ancak süresi içinde tahsise yönelik iş ve işlemler gerçekleştirilmeyerek uyuşmazlık konusu alanda kaçak yapılaşma başladığından tahsis işleminin iptal edildiği, alandan halkın maksimum yararlanmasına yönelik plan değişikliği yapıldığı, günübirlik alan kullanımı yanında turizm tesis alanı olarak planlanmasında kamu yararı bulunduğu, bu alanın turizm sektörü adına Belek Turizm Merkezinin marka değerine katkı sağlayacağı ve turizm faaliyetlerinin üstün kamu yararı taşıdığı, alanda bulunan fıstık çamı ağaçlarının korunmasına yönelik plan hükümleri getirildiği, taraflarınca halkın faydalanmasına açık, girişi ücretsiz olan halk plajının hizmete açıldığı, yine alanın doğusunda Kadriye Halk Plajı ve Mesire Alanın hizmete açıldığı, Serik ilçesinde yaşayanların bu alanlardan yararlandığı, oluşturulan turizm tesis alanı için mevzuata uygun olarak yapılaşma koşulları getirildiği, Tarım ve Orman Bakanlığı'nın dava konusu plan değişikliğine ilişkin askı süresi içinde itirazı bulunmadığı savunulmaktadır.
 
 …
@@ -109,6 +117,8 @@ Dava konusu alanların öncesinde Serik Belediye Başkanlığı'na tahsis edildi
 Dava konusu Kültür ve Turizm Bakanlığı Plan İnceleme Kurulunun … tarihli, … sayılı kararı doğrultusunda Kültür ve Turizm Bakanlığı tarafından 28.01.2020 tarihinde onaylanan 1/100.000 ölçekli Antalya-Isparta-Burdur Planlama Bölgesi Çevre Düzeni Planı değişikliğinin İPTALİNE …
 
 ## Danıştay 6. D. 2019/16749 E., 2023/7741 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1022854500)
 
 Bursa İli, Nilüfer İlçesi, … Mahallesi, … ada, … parsel sayılı taşınmazın bulunduğu alanda 3194 sayılı İmar Kanununun 18. maddesi ve 2981 sayılı Kanunun Ek-1. maddesi uyarınca yapılan parselasyonun onaylanmasına dair … tarih ve … sayılı belediye encümeni kararının iptali istenilmiştir.
 
@@ -132,6 +142,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2022/7773 E., 2023/6218 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008284400)
+
 Dava konusu düzenlemelerin, kararın içeriğinde ayrıntısına yer verilen iddialarla iptali gerektiği ileri sürülmüştür.
 
 …
@@ -149,6 +161,8 @@ kat adetlerinin yol genişliklerine göre belirlenmesi gerektiği savunulmuştur
 
 ## Danıştay 13. D. 2021/5049 E., 2023/4158 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1032517300)
+
 Davacılar tarafından ihaleye girmeden önce İhale Şartnamesi hükümlerinin okunup anlaşıldığının bütün sayfalar imzalanarak beyan edildiği, teklif vermeden önce taşınmazın hem tapu sicilinde hem de yerinde görülerek fiziki olarak incelenip teklif verildiği, taşınmaz ile ilgili olarak kendilerince yapılmayıp başka bir kamu kurum ve kuruluşu tarafından yapılan imar planlarının veya uygulamalarının mahkeme kararı ile iptaline karar verilmesi hâlinde ayıba ve zapta karşı tekeffül hükümlerine dayanarak kendilerinden herhangi bir talepte bulunulamayacağı, ihaleye ilişkin olarak birebir yapılan pazarlık görüşmeleri sırasında da ihale komisyonunca, davacılara, taşınmaz hakkında bilgi sahibi olup olmadıkları, taşınmaz ile ilgili öğrenmek istedikleri herhangi bir husus olup olmadığının sorulduğu, davacılar tarafından, bilgi sahibi oldukları, öğrenmek istedikleri herhangi bir şey olmadığının beyan edildiği, bu beyanın 1. tur pazarlık görüşme tutanağı ile kayıt altına alındığı, Tanıtım Dokümanındaki bilgilerin yetersiz, eksik, kat'i ya da tam olup olmaması nedeniyle sorumlu tutulamayacağı gibi, bilgiler ya da bilgilerin değerlendirilmesi ile elde edilen herhangi bir sonuçtan dolayı katılımcı ya
 da üçüncü kişilerin doğrudan ya da dolaylı olarak uğrayacakları zararlardan ötürü de sorumlu tutulmalarının mümkün olmadığı, Tanıtım Dokümanının ilgili kurum ve kuruluşlarla ilgili özel sektör temsilcilerinden sağlanan bilgilerle hazırlandığı, söz konusu bilgi ve belgelerin kendileri ve danışman tarafından denetlenmemiş veya bağımsız olarak doğrulanmamış olduğu, geçici teminatın irat kaydedilmesinin hukuka uygun olduğu savunulmuştur.
 
@@ -162,6 +176,8 @@ da üçüncü kişilerin doğrudan ya da dolaylı olarak uğrayacakları zararla
 Davacılar tarafından, irat kaydedilen geçici teminatlarının iadesi talebiyle yapılan başvurunun zımnen reddine ilişkin işlemin İPTALİNE …
 
 ## Danıştay 6. D. 2022/6110 E., 2023/3027 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/986765100)
 
 İstanbul İli, Beşiktaş İlçesi, ... Mahallesi, … ada, … parselde yer alan ve … ve Anıtlar Yüksek Kurulunun … tarih ve … sayılı kararı uyarınca "… sit alanı"nda, aynı Kurulun … tarih ve … sayılı kararı ile uygun bulunarak 22/07/1983 tarihinde yürürlüğe giren "… ve … Değerlerini İçeren Nazım İmar Planı"nda "şehir merkezine bağımlı etkilenme bölgesi" sınırları içerisinde kalan özel mülkiyete konu taşınmaz üzerinde bulunan yapılar ile ilgili olarak, 3194 sayılı İmar Kanunu'nun geçici 16. maddesi uyarınca düzenlenen yapı kayıt belgeleri kapsamında, anılan Kanun'un geçici 16/5 hükmü uyarınca davacı tarafından yapılan cins değişikliği talebinin, uyuşmazlık konusu yapıların 2960 sayılı Boğaziçi Kanunu'nda belirtilen yapılaşma koşullarına aykırı olduğu ve boğaziçi sit koşullarını olumsuz etkileyebileceği gerekçesiyle reddedilmesine ilişkin … Bakanlığı … Numaralı Tabiat Varlıklarını Koruma Bölge Komisyonunun … tarih ve … sayılı kararının iptali istenilmektedir.
 

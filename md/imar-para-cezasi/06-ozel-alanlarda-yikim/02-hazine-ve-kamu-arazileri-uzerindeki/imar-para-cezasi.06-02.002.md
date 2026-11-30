@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2024/234 E., 2024/2596 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1069412100)
+
 …
 
 ... İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararda;
@@ -42,6 +44,8 @@ Davanın yukarıda özetlenen gerekçeyle süre aşımı nedeniyle reddine iliş
 
 ## Danıştay 4. D. 2023/4744 E., 2024/2097 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1061375800)
+
 İdare Mahkemesince verilen kararda; dosyaya sunulmuş imar planının incelenmesi sonucunda taşınmazın büyük bir kısmı Mesleki ve Teknik Öğretim Alanı, küçük bir kısmının da, imar yolu alanı olarak ayrıldığı görüldüğünden bu taşınmazın belediyeye ait taşınmaz olarak tanımlanamayacağı, söz konusu alanın ve imar planında Mesleki ve Teknik Öğretim Alanı olarak belirlenen alanın fuzulen işgal edildiğinden bahisle davalı idarece düzenlenen ecrimisil ihbarnamesinde ve bu işleme yapılan itirazın reddine ilişkin dava konusu işlemde hukuka uyarlık bulunmadığı sonucuna varıldığı gerekçesiyle dava konusu işlemin iptaline karar verilmiştir.
 
 …
@@ -61,6 +65,8 @@ Bu durumda, fuzuli işgalin gerçekleştiği alanın tapu kayıtları ve imar du
 Temyize konu ... İdare Mahkemesinin … tarih ve E:…, K… sayılı kararının BOZULMASINA …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2023/2933 E., 2024/1448 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1084907500)
 
 …
 
@@ -87,6 +93,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin İdare Mahkemesi kara
 
 ## Danıştay 13. D. 2022/2696 E., 2023/5173 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1063733000)
+
 4046 sayılı Özelleştirme Uygulamaları Hakkında Kanun'un 1. maddesinde belirtilen gerekçelerin ekonomik açıdan kamu yararı amacı taşımakla beraber bu durumun kuruluşlara ait her taşınmazın özelleştirilmesinin ekonomik bir yarar taşıyacağı anlamına gelmediği, kamu yararının yalnızca ekonomik açıdan değerlendirilmesinin hatalı olduğu, Devletin Anayasa'da düzenlenen sosyal yaşama ilişkin yükümlülükleri göz önüne alındığında özelleştirmenin sosyal açıdan kamunun yararına olup olmadığının da tartışılması gerektiği, ... Mahallesi ... ada ... ve ... parsellerin 1/100.000 ölçekli planda "kentsel yerleşik alan" ve "ağaçlandırılacak alan" olarak belirtilen alanda, 1/25.000 ölçekli planda "büyük alan kullanımı gerektiren kamu kuruluş alanları" ve "sağlık tesis alanları" olarak belirlenen bölgede, ayrıca ... parselin "otoyol" hattı üzerinde kaldığı, 1/5000 ölçekli planda "belediye hizmet alanı" ve "park alanı" olarak belirlenen bölge ile "kamulaştırma sınırı" içinde kaldığı, 1/1000 ölçekli planda E:1.00 yapılaşma koşuluna sahip "belediye hizmet alanı", "park alanı" ve "otopark" kullanımı ile "taşıt yolu" ile "yaya yolu" üzerinde kaldığı; ...
 Mahallesi, ... ada, ... parsel, ... ada ... parsel, ... ada ...-...-...parseller ve ... ada ... parsel ile Alaçatı Mahallesi ... ada ... parsel, ... ada ... parsel, ... ada ...-... parseller, ... ada ...-... parsellerin de ilgili planlarda belirtilen kullanımlara ayrıldığı, söz konusu taşınmazların büyük bir kısmının yürürlükteki imar planlarında kamusal alanlara ayrılmış olup, bu alanların özelleştirme kapsamına alınmasındaki bilimsel ve teknik gerekçenin anlaşılamadığı, planlarda sosyal ve teknik altyapı alanı kullanımlarında kalan taşınmazların öncelikle bu kullanımlara yönelik olarak ilgili kurumlara tahsisinin yapılması gerektiği, özelleştirme sonrasında kamuya ayrılmış taşınmazlarda plan değişikliği yoluna gidilerek getirilen özel kullanıma yönelik plan kararlarıyla plan bütünlüğü ve plan kararlarını bozucu yönde müdahalelerin gündeme gelebildiği, söz konusu parsellerin plan bütünlüğü içerisinde nüfusun ihtiyacı olan sosyal ve teknik altyapı alanlarının korunması, kamunun kullanımına açılması ve plan bütünlüğünü zedeleyici yönde müdahalelerin engellenmesi gerektiği, ... ada ... ve ... parsel sayılı taşınmazların Belediye adına tahsisinin yapılmasına yönelik başvurunun zımnen
 reddi üzerine açılan davada söz konusu işlemin iptaline karar verildiği ileri sürülmüştür.
@@ -97,10 +105,14 @@ Esasa ilişkin olarak ise, ilgili mevzuata göre Hazine veya muhtelif kamu kurum
 
 ## Danıştay 13. D. 2022/4578 E., 2023/2984 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1029680500)
+
 Öncelikle, usule ilişkin olarak, davanın süresinde olup olmadığının irdelenmesi gerektiği, davacıların işlemle ihlâl edilen bir hakkı ve menfaati söz konusu olmadığından dava açmada hukuki yararının bulunmadığı, esas yönünden dava konusu taşınmazların özelleştirme kapsam ve programına alınması işleminin usul ve yasaya uygun olduğu, 4046 sayılı Kanun'da Hazine ve muhtelif kamu kurum ve kuruluşlarının mülkiyetinde yer alan taşınmazların özelleştirme kapsam ve programına alınabileceğinin hükme bağlandığı, söz konusu taşınmazların atıl, boş, işlevsiz ve işgalli vaziyette olduğu, herhangi bir kamu hizmeti ile ilgisi olmadığının tespit edildiği, bunların güvenlik vs. masrafları nedeniyle devlete külfet olduğu, genelde bu tarz boş arazilerin işgal edilerek buralarda kaçak yapılar inşa edildiği, anılan alanların özelleştirilerek özel sektöre geçmesi ve turizme kazandırılmasıyla ekonomik gelir ve istihdam sağlandığı, özelleştirilen alanların planlarının ilgili idarelerin görüşleri alınarak kurumun plan yetkisi dâhilinde gelir elde etme ve kamu yararı doğrultusunda yapıldığı, dava konusu özelleştirme kapsam ve programına alma kararının kamu yararının artırılması, kamu kaynaklarının etkin ve
 verimli kullanılması, ekonomide verimlilik artışı ve kamu giderlerinde azalma sağlanması, Hazineye ait taşınmazların değerlendirilmesi suretiyle gelir elde edilmesi hükümlerini içeren 4046 sayılı Kanun'a ve ilgili mevzuata amaç, kapsam ve usul yönünden hukuka uygun olduğu savunulmuştur.
 
 ## Danıştay 6. D. 2023/1368 E., 2023/2723 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/987250700)
 
 Erzincan İli, Kemaliye İlçesi, … Köyü, … ada, … parsel sayılı taşınmazın kullanıcısı olan davacı tarafından; söz konusu taşınmaz üzerinde bulunan yapının hazineye ait yere izinsiz yapılmış kaçak yapı niteliğinde olduğundan bahisle 775 sayılı Gecekondu Kanunu'nun 18. maddesi uyarınca tebligat tarihinden itibaren 5 gün içerisinde yıkım işleminin yapılması gerektiği aksi hâlde icbaren yıkılacağına ilişkin Kemaliye Kaymakamlığının … tarih ve … sayılı işleminin iptali istemiyle açılan davanın reddi yolundaki … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararına karşı yapılan istinaf başvurusunun reddine dair … Bölge İdare Mahkemesi … İdari Dava Dairesince kesin olarak verilen … tarih ve E:…, K:… sayılı kararın davacı tarafından temyiz edilmesi üzerine, 2577 sayılı Kanunun 48/6. maddesi uyarınca temyiz isteminin incelenmeksizin reddi yolundaki … Bölge İdare Mahkemesi … İdari Dava Dairesince verilen … tarih ve E:…, K:…, Temyiz No:… sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
 
@@ -114,6 +126,8 @@ Yukarıda özetlenen gerekçeyle … Bölge İdare Mahkemesi … İdari Dava Dai
 
 ## Danıştay 13. D. 2021/4142 E., 2023/1166 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/994741000)
+
 Özelleştirme kapsam ve programına alınan taşınmazın üzerinde kulübe ait yelken eğitim tesislerinin bulunduğu, söz konusu parselin bulunduğu yarım adanın tamamen sit alanı olduğu, özelleştirme kararının uygulanması hâlinde kulübün kapanacağı, adada başka spor kulüplerine ait tesisler bulunmasına rağmen sadece kendi tesislerinin bulunduğu alanın özelleştirme kapsam ve programına alınmasının kulüpler arası eşitsizliğe neden olduğu, özelleştirmeye konu parselde kendisine ait üç adet yapı kayıt belgesinin bulunduğu, parsel ve önündeki koyun Türkiye Milli Olimpiyat Komitesince yelken sporuna en uygun yer olarak işaretlendiği, taşınmazın özelleştirilmesi hâlinde alandaki spor organizasyonların son bulacağı, dava konusu işlemin hukuka aykırı olduğu ileri sürülmüştür.
 
 …
@@ -124,6 +138,8 @@ Bölge İdare Mahkemesi ... İdarî Dava Dairesi'nin … tarih ve E:…, K:… s
 Derece Arkeolojik Sit Alanı” içerisinde bulunduğu görülmekle birlikte, bu durumun özelleştirme kapsam ve programına alınmasına engel teşkil etmediği, özelleştirme sürecindeki işlemlerin taşınmazın sit alanı özelliği dikkate alınarak yapılacak hukukî ve teknik çalışmalara göre tesis edileceği, taşınmazın kullanımında sit alanları ile ilgili mevzuatın öngördüğü kurallar ile Koruma Kurulu kararlarında belirlenen şartlara riayet edilmesi ve gerekli izinlerin alınması gerektiği açık olduğundan, davacının sair iddiaları da dava konusu işlemi kusurlandırıcı mahiyette görülmemiştir.
 
 ## Danıştay 6. D. 2022/4337 E., 2022/7296 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/787747700)
 
 …
 
@@ -143,6 +159,8 @@ Dava konusu işlemin iptali yolunda ... İdare Mahkemesince verilen ... tarih ve
 
 ## Danıştay 2. D. 2021/11495 E., 2022/5467 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/875627300)
+
 …
 
 ... İdare Mahkemesinin, Danıştay Onuncu Dairesinin 27/09/2017 günlü, E:2016/6138, K:2017/3768 sayılı bozma kararına uyarak verdiği temyize konu kararıyla; ecrimisil istenilen taşınmazın imar planında otogar olarak ayrıldığı ve 5393 sayılı Kanunla belediyeye verilen görev kapsamında fiilen otogar olarak kullanıldığı, kanunla verilen hizmetin yürütülmesi amacıyla idarenin bilgisi dahilinde haklı ve yasal bir nedene dayanılarak kullanıldığı gerekçesiyle dava konusu işlemin iptaline karar verilmiştir.
@@ -160,6 +178,8 @@ Bu durumda, imar planında oto terminali işletmesi kullanım amacına ayrılmı
 2\. ... İdare Mahkemesince verilen ... günlü, E:..., K:... sayılı kararın, 2577 sayılı İdari Yargılama Usulü Kanunu'nun temyize konu kararın verildiği tarih itibarıyla yürürlükte olan haliyle 49. maddesinin 1/b fıkrası uyarınca BOZULMASINA …
 
 ## Danıştay 2. D. 2021/4013 E., 2022/3716 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/848210800)
 
 …
 
@@ -181,6 +201,8 @@ Dosyanın incelenmesinden; davacının Aydın ili, Didim ilçesi, … Mahallesi,
 
 ## Danıştay İdare Dava Daireleri Kurulu 2021/3613 E., 2022/623 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/804450600)
+
 …
 
 ... İdare Mahkemesinin ... tarih ve E:... , K:... sayılı kararıyla …
@@ -195,6 +217,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin ... İdare Mahkemesin
 
 ## Danıştay 6. D. 2020/5297 E., 2021/8403 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686145300)
+
 Kararın düzeltilmesi isteminin reddi gerektiği savunulmaktadır.
 
 …
@@ -206,6 +230,8 @@ Dosyanın incelenmesinden; İzmir İli, Buca İlçesi, … Mahallesi, … ada, �
 Açıklanan nedenlerle, ... İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 2. D. 2021/458 E., 2021/4257 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/747846500)
 
 …
 

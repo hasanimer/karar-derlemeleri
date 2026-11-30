@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2021/932 E., 2022/11622 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/882323800)
+
 İdare Mahkemesince; dosyadaki bilgi ve belgelerin incelenmesinden, niteliği itibariyle 3194 sayılı İmar Kanununun 18.maddesi gereğince yapılan imar uygulaması sonucunda kişilerin mülkiyetinde bulunan ve kamulaştırmaya konu olan taşınmazlara ilişkin olarak 3194 sayılı İmar Kanunu, Planlı Alanlar Tip İmar Yönetmeliği ve Mekansal Planlar Yapım Yönetmeliğine göre ne tür yapıların yapılabileceği ve hangi hallerde tasarrufta bulunulabileceğinin açıklanmasına ilişkin olan ve bilgi verici mahiyette bulunan ve icrai niteliği bulunmayan dava konusu işlemin idari davaya konu olabilecek kesin ve yürütülmesi gereken bir işlem niteliğinde olmadığı gerekçesiyle 2577 sayılı Yasanın 15/1-b maddesi uyarınca esasının inceleme olanağı bulunmayan davanın incelenmeksizin reddine karar verilmiştir.
 
 …
@@ -37,6 +39,8 @@ Davanın yukarıda özetlenen gerekçeyle incelenmeksizin reddine ilişkin, … 
 
 ## Danıştay 6. D. 2019/14828 E., 2022/8244 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/853071600)
+
 Davacı tarafından, dava konusu plan değişikliği için gerekli bilimsel, nesnel ve teknik gerekçelerin bulunmadığı, alanın parsel bazında ele alındığı, üst ölçekli plan kararlarına aykırı olduğu, kaldırılan sosyal donatı alanlarına eşdeğer olarak yeni sosyal donatı alanları öngörülmediği ileri sürülmektedir.
 
 …
@@ -44,6 +48,8 @@ Davacı tarafından, dava konusu plan değişikliği için gerekli bilimsel, nes
 Dava konusu Özelleştirme İdaresi Başkanlığının … tarih ve … sayılı işleminin kesin ve yürütülmesi gereken bir işlem olmadığı itirazına ilişkin olarak, dava konusu imar planı değişikliklerinin askı ve askıda itiraz işlemlerinin yürütülerek sonuca bağlanması gerektiği yönünde icrai talep içerdiğinden bu haliyle kesin ve yürütülebilir bir işlem olduğu görüldüğünden davalı idarelerin bu iddiasına itibar edilmemiştir.
 
 ## Danıştay 6. D. 2019/652 E., 2022/6970 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/831209600)
 
 Danıştay Altıncı Dairesinin 12/09/2018 tarih ve E:2014/4041, K:2018/6679 sayılı kararının 2577 sayılı İdari Yargılama Usulü Kanununun Geçici 8. maddesi uyarınca uygulanmasına devam edilen anılan Kanunun 54. maddesi uyarınca düzeltilmesi istenilmektedir.
 
@@ -56,6 +62,8 @@ DANIŞTAY TETKİK HAKİMİ…'İN DÜŞÜNCESİ: Dava konusu işlem, uyuşmazlı
 Açıklanan nedenlerle, … İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararın BOZULMASINA …
 
 ## Danıştay 6. D. 2018/4164 E., 2021/12144 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/731741300)
 
 Adana İli, Sarıçam İlçesi, …Mahallesi, …ada, …parsel sayılı taşınmazın, 1/5000 ölçekli nazım imar planı ile tarla vasfına dönüştürüldüğü ileri sürülerek, taşınmazının tekrar arsa vasfına dönüştürülmesi istemiyle yapılan başvurunun reddine ilişkin …tarihli, …sayılı belediye başkanlığı işlemi ile Adana Büyükşehir Belediyesi Meclisi'nin …tarih ve …sayılı kararı ile kabul edilen 1/25.000 ölçekli nazım imar planının iptali istenilmiştir.
 
@@ -79,6 +87,8 @@ Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun 1/25000 ölçek
 
 ## Danıştay 6. D. 2019/19495 E., 2021/8444 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/688207300)
+
 Danıştay Altıncı Dairesince verilen 25/03/2019 tarihli, E:2015/67, K:2019/1672 sayılı kararın, 2577 sayılı İdari Yargılama Usulü Kanununun 54. maddesi uyarınca düzeltilmesi istenilmektedir.
 
 …
@@ -96,6 +106,8 @@ Davanın reddi yolundaki … İdare Mahkemesinin … tarih ve E:…, K:… sayı
 
 ## Danıştay 6. D. 2020/11198 E., 2020/14094 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/643333000)
+
 Danıştay Altıncı Dairesinin 18/08/2010 tarih ve E:2010/8626, K:2010/7855 sayılı kararıyla davanın görev yönünden reddi ile … İdare Mahkemesine gönderilen dosyada, dava konusu işlemin iptali yolundaki İdare Mahkemesi kararının Danıştay Onuncu Dairesinin 16/11/2015 tarih ve E:2012/4250, K:2015/4958 sayılı kararıyla, uyuşmazlığın esasının incelenerek karar verilmesi gerektiği gerekçesiyle bozulması üzerine, … İdare Mahkemesince davanın yetki yönünden reddine karar verilerek, dosyanın … İdare Mahkemesine gönderilmesi üzerine, … İdare Mahkemesince davanın yetki yönünden reddine karar verilerek dosyanın … İdare Mahkemesine gönderilmesi sonrasında, … İdare Mahkemesince davanın yetki yönünden reddine karar verilerek … İdare Mahkemesine gönderilen dosyada, Mahkemece, yetkili idare mahkemesinin … İdare Mahkemesi olduğu gerekçesiyle yetkili yargı yerinin belirlenmesi için dosyanın Danıştay Başkanlığına gönderilmesi üzerine, Danıştay Onuncu Dairesinin 16/04/2019 tarih ve E:2018/2194, K:2019/2956 sayılı kararıyla yetkili yargı yerinin … İdare Mahkemesi olduğu gerekçesiyle …
 İdare Mahkemesine gönderilen dosyada verilen temyize konu kararda; uyuşmazlığa konu Konaktepe-I ve Konaktepe-II Barajı ve HES inşaatlarının henüz başlamadığı, inşaat öncesi sürecin devam ettiği, inşaatın başlatılmasına yönelik idari bir işlemin mevcut olmadığı, davanın "inşaatların iptali" istemine ilişkin kısmı yönünden kesin ve yürütülmesi gerekli bir idari işlemin mevcut olmadığı anlaşılmaktadır.
 
@@ -110,6 +122,8 @@ Bölge Müdürlüğünün … tarih ve … sayılı işleminde henüz proje inş
 Davanın yukarıda özetlenen gerekçeyle incelenmeksizin reddine ilişkin temyize konu … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 8. D. 2019/6517 E., 2020/6000 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/625117400)
 
 …
 
@@ -129,6 +143,8 @@ KARŞI TARAFIN SAVUNMASI : Projenin dayanağı olması gereken dolgu imar planla
 
 ## Danıştay 13. D. 2020/728 E., 2020/3696 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/645742000)
+
 Hazine Taşınmazlarının İdaresi Hakkında Yönetmelik'in 75. maddesinde yer alan "Ön izin döneminde süre dondurulmaz." kuralına hiçbir üst normda yer verilmediği, bu kuralın Yönetmelik ile düzenlenmesinin normlar hiyerarşisine aykırı olduğu, yönetmeliklerin Anayasa, tüzük ve hukukun genel ilkelerine aykırı hükümler içermemesi gerektiği, ön izin süresi içerisinde sürenin dondurulamayacağına ilişkin kuralın, taşınmazın ihale tarihinde Yönetmeliğin yürürlükte olan hâlinde yer almadığı, kurala Milli Emlak Genel Tebliği'nde yer verildiği, imar planlarının öngörülen süre içinde tamamlanamamasında şirketlerinin herhangi bir kusuru olmadığı, üzerlerine düşen tüm yükümlülüklerin yerine getirildiği, ödemelerin zamanında yapıldığı, ön izin, irtifak hakkı lehdarının veya kullanma izni sahibinin kusuru dışında kamudan kaynaklanan fiili imkânsızlık hâlinin, İstanbul Büyükşehir Belediyesi ile Kartal Belediye Başkanlıklarının, şirketleri tarafından yapılan başvurulara net bir cevap verilmemesinden kaynaklandığı, kamu kurumlarının iş ve işlemlerini zamanında yerine getirmemesinden kaynaklı olarak mağdur oldukları, şirketlerinin bu duruma müdahale ederek durumu değiştirerek sonuç alma güç ve
 iradesinden yoksun olduğu, Kamu Taşınmazlarının Turizm Yatırımlarına Tahsisi Hakkında Yönetmelik uyarınca ön izin ve kesin izin dönemi de dâhil olmak üzere kamudan kaynaklanan nedenlerle süre dondurulduğu hâlde, hiçbir kanunda düzenlenmemiş olmasına rağmen Yönetmelik’in davaya konu 75. maddesinde ön izin döneminde sürenin dondurulamayacağının belirtildiği, her iki Yönetmelik'in de kamu taşınmazlarını kapsadığı, şirketlerinin kusuru olmaksızın kamudan kaynaklanan imkânsızlıklar nedeniyle ön izin süresi etkin kullanılmadığından sürenin dondurulmasının gerektiği ileri sürülmüştür.
 
@@ -142,6 +158,8 @@ bulunmadığı, davaya konu işlemin mevzuata uygun olarak tesis edildiği savun
 Yönetmeliğin 75. maddesinde, lehine irtifak hakkı tesis edilecek veya kullanma izni verilecek yatırımcıya, gerekli hazırlık işlemlerinin yapılabilmesi için bir yıla kadar ön izin verilebileceği, gerekmesi hâlinde bu sürenin dört yıla kadar uzatılabileceği, ön izin süresi içinde yükümlülüklerin ilgilinin kusuru dışında yerine getirilmesinin mümkün olamayacağının anlaşılması hâlinde ise başvuru üzerine sözleşmenin feshedileceği ve ön izin döneminde sürenin dondurulamayacağı kurala bağlanmış olup, idarelerce gerekli imar planlarının hazırlanmaması nedeniyle sürecin tamamlanmadığı, yatırımların gerçekleştirilemediği, mağduriyet ve yabancı yatırımcılar nezdinde prestij kaybı yaşadıkları, aynı zamanda kamu zararı oluştuğundan bahisle ön izin süresinin dondurulması ve Yönetmelikte yer alan ibarenin iptali istemiyle yapılan başvurunun reddi yolunda tesis edilen dava konusu işlemde de hukuka aykırılık bulunmamaktadır.
 
 ## Danıştay İdare Dava Daireleri Kurulu 2020/1 E., 2020/1805 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/821873700)
 
 …
 
@@ -157,6 +175,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin İdare M
 
 ## Danıştay 13. D. 2014/5151 E., 2017/2768 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/585817900)
+
 Usule ilişkin olarak davanın ehliyet yönünden reddi gerektiği, esasa ilişkin olarak ise, 4046 sayılı Özelleştirme Uygulamaları Hakkında Kanun'da Hazine'ye ait varlıkların özelleştirme kapsam ve programına alınmasını engelleyen bir düzenleme bulunmadığı, dava konusu Kurul kararıyla kapsam ve programa alınan 85 adet taşınmaza yönelik yapılan incelemede, taşınmazların büyük bir bölümünün imar fonksiyonuna uygun olarak kullanılmayan atıl durumda araziler olduğu, taşınmazlar üzerinde işgallerin mevcut olduğu, atıl arazilerin değerlendirilmesi ve gerekli olanlarda imar planı değişikliği yapılarak özelleştirilmesinin hedeflendiği, bu alanların doğal ve çevresel özellikleri, hassas koruma alanları, sit alanları ve dereceleri dikkate alınarak değerlendirildiği, ... ili, ...
 Mahallesinde bulunan parselin fonksiyonlarına göre imar uygulaması yapıldığı, yapılaşmaya uygun alanların değerlendirileceği, düzenleme ortaklık payı dâhilinde olan donatı alanlarının ise terkedileceği (4.124,00 m2 yerleşime uygun olmayan alan (fay hattı) – geriye kalan kısımları ise yerleşime uygun alan olarak belirlendiği), fay hattı olarak belirlenmiş alanın imar planı değişikliği yapılarak yapılaşmaya açılmasının söz konusu olmadığı, yine ... ili, ... ilçesi, ...
 Mahallesinde bulunan taşınmazların 465.000 m2'lik kısmının 199 adet işgalci tarafından sera ve meyve sebze bahçesi olarak işgalli olduğu, kıyı bölümünün ise 75.000 m2'lik kısmının plaj ve restoran olarak işletilmek üzere işgalli olduğu, parselin 1/100.000 ölçekli Çevre Düzeni Planında, tarımsal niteliği korunacak alan ile plaj ve kumsal olarak planlı olduğu, 1/5000 ölçekli Nazım İmar Planında ise sera alanı ve günübirlik turizm alanı, park ve dinlenme alanları, açık otopark alanı, rekreasyon alanı, korunacak kumsal ve kumullu alanlar ve dere koruma alanı olarak planlı olduğu, bölgede 1., 2. ve 3. derece sit alanları olduğu, 1. derece sit alanı ve sahil şeridinin ilk 50 metrelik bölümünün özelleştirmeye konu olmayacağı, turizm yatırımı ve turizm işletme belgeli turistik tesisler ile hizmete yönelik yapılar dışında yapılaşmaya gidilmeyeceğinin mevzuatta belirtildiği, dava konusu parsellerin 3194 sayılı İmar Kanunu'nun 18. maddesi uyarınca imar uygulaması ile oluşmadığı belirtilerek davanın reddi gerektiği savunulmaktadır.
@@ -171,6 +191,8 @@ Açıklanan nedenlerle; Özelleştirme Yüksek Kurulu'nun 02.05.2014 tarih ve ..
 
 ## Danıştay 14. D. 2014/6311 E., 2017/2428 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/350960500)
+
 …
 
 ... İdare Mahkemesinin .... günlü, E:.... K:... sayılı kararının; usul ve yasaya uygun olmadığı ileri sürülerek bozulması istenilmektedir.
@@ -184,6 +206,8 @@ Düşüncesi : Davacılar tarafından, komşu parselleri üzerinde yer alan ruhs
 Açıklanan nedenlerle; ..... İdare Mahkemesinin ... günlü, E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2010/13189 E., 2013/4608 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/54783400)
 
 …
 
@@ -201,6 +225,8 @@ Açıklanan nedenlerle, .... İdare Mahkemesince verilen ... tarihli, E:..., K:.
 
 ## Danıştay 6. D. 2007/9992 E., 2009/11910 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18434800)
+
 …
 
 .... İdare Mahkemesinin ... günlü, E:..., K:... sayılı kararının usul ve yasaya aykırı olduğu ileri sürülerek bozulması istenilmektedir.
@@ -212,6 +238,8 @@ Bu itibarla, mahallinde düzenlenen raporun yapının durumunun tesbiti suretiyl
 Açıklanan nedenlerle, .... İdare Mahkemesinin ... günlü, E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2002/3787 E., 2003/2461 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18158400)
 
 …
 
@@ -228,6 +256,8 @@ Dava konusu olayda, Özel Çevre Koruma Kurumu Başkanlığınca onaylanmış ol
 Açıklanan nedenlerle ... İdare Mahkemesinin ... günlü, E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 1992/188 E., 1992/1740 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18143200)
 
 HALİHAZIR HARİTALARIN HAZIRLIK İŞLEMİ OLMASI NEDENİYLE DAVA KONUSU EDİLEMEYECEĞİ, ... ...SI İLE İLGİLİ 1/5000 ÖLÇEKLİ TURİZM MERKEZİNE AİT NAZIM İMAR PLANINDA MEVZUATA AYKIRILIK GÖRÜLMEDİĞİ HK.\< …
 

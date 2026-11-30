@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 8. HD 2017/13612 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/383248300)
+
 Davacı 3. kişi vekili, 20.02.2014 tarihli hacze konu menkullerin davacı üçüncü kişiye ait olduğunu, borçlunun haciz adresi ve mahcuzlarla ilgisinin bulunmadığını belirterek istihkak iddiasının kabulü ile haczin kaldırılmasına karar verilmesini istemiştir.
 
 Davalı alacaklı vekili, davacının borçlunun kardeşi olduğunu, iş yerinin üçüncü kişi adına olduğunu, ancak borçlu tarafından işletildiğini, hacizde davacının babasının istihkak iddiasında bulunduğunu, muvazaalı hareket edildiğini belirterek davanın reddine karar verilmesi gerektiğini savunmuştur.
@@ -38,6 +40,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalı alacaklı vekilinin temyiz itir
 
 ## Yargıtay 12. HD 2017/11233 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/369335000)
+
 Somut olayda, takibe dayanak yapılan çekin keşidecisi ... İnşaat … Ltd. Şti. olup, adı geçen şirkete atfen, çekte, atılı imzanın, vekiller tarafından atılmış olabileceğini ileri süren alacaklının ibraz ettiği, .... Noterliği'nin 29.06.2007 tarih ve ... yevmiye nolu düzenleme şeklindeki vekaletnamesi ile borçlu ... İnşaat … Ltd. Şti. müdürü .. ... tarafından, 3. kişiler .... açıkça (şirket adına) çek imzalama yetkisi verildiği ve bu yetkinin takip konusu çekin keşide tarihinden önce olduğu anlaşılmıştır. Bu durumda, vekillere açıkça çek imzalama yetkisi verildiğinden, adı geçen vekiller tarafından düzenlenen çekten dolayı vekalet veren borçlu şirket sorumlu olur.
 
 …
@@ -45,6 +49,8 @@ Somut olayda, takibe dayanak yapılan çekin keşidecisi ... İnşaat … Ltd. �
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2017/10043 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/359176800)
 
 Çekin asli unsurlarından olan keşide tarihi, gerçek keşide tarihinden sonraki bir tarih olarak da yazılabilir. Bu takdirde ibraz süresi uzatılmış sayılır (Fırat Öztan-Kıymetli Evrak Hukuku sh:1054). Çekin ileri tarihli olarak düzenlendiği, ancak çeke atıf yapan İİK.nun 169/a maddesinde yazılı nitelikte bir belge ile kanıtlanması halinde kabul edilebilir.
 
@@ -54,6 +60,8 @@ SONUÇ : Alacaklının karar düzeltme isteminin kısmen kabulü ile Dairemizin 
 
 ## Yargıtay 12. HD 2017/8361 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/363595100)
+
 İmza incelemesinde, öncelikle, çekin keşide tarihinden öncesine ilişkin borçlunun uygulamaya elverişli imzalarını taşıyan belgeler, keşide tarihine en yakın tarihli olanından başlayarak bilirkişice mukayeseye esas alınmalıdır. Çekin keşide tarihinden öncesine ilişkin belge bulunamazsa, daha sonraki tarihli belgeler, uygulamaya elverişli imza örneği taşıyan herhangi bir belge temin edilemez ise, borçlunun duruşmada alınan medarı tatbik imza ve yazı örnekleri üzerinden inceleme yapılmalıdır. Sıhhatli bir sonuç alınabilmesi için, inkar edilen imzanın atıldığı tarihten öncesinde ve mümkün olduğu kadar yakın tarihlerde düzenlenen belgelerde bulunan borçluya ait imzaların celp edilip ondan sonra bilirkişi incelemesi yapılması gerekir.
 
 …
@@ -61,6 +69,8 @@ SONUÇ : Alacaklının karar düzeltme isteminin kısmen kabulü ile Dairemizin 
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 19. HD 2017/3416 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/393574500)
 
 Davacı vekili, dava dışı ile davacı şirket arasındaki ticari ilişkisi nedeniyle verilen çekin bankaya ibrazında davalının tek başına ... Ltd. Şti. adına çek keşide etme yetkisi olmadığını belirten şerhi çekin arkasına yazması üzerine çeki tek başına şirketi temsile yetkisi olmayan davalı tarafından keşide edilmesi nedeniyle davalı aleyhine icra takibi yapıldığını, takibe haksız olarak itiraz edildiğini iddia ederek itirazın iptaline ve icra inkar tazminatına hükmolunmasını talep ve dava etmiştir.
 
@@ -78,6 +88,8 @@ SONUÇ : Yukarıda açıklanan nedenle hükmün davacı yararına BOZULMASINA �
 
 ## Yargıtay 12. HD 2016/25562 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/331095700)
+
 Alacaklı tarafından, (2) adet çeke dayalı olarak kambiyo senetlerine mahsus haciz yolu ile başlatılan icra takibinde; borçlu icra mahkemesine başvurusunda; takibe konu çeklerle ilgili olarak alacaklıya borcu bulunmadığını ileri sürerek borca itirazda bulunduğu, mahkemece, 31/09/2015 keşide tarihli çekin 30 Eylül tarihinde ibraz edildiği, Çek Kanunu'nun geçici madde 3/5 uyarınca keşide tarihinden önce ibrazın geçersiz sayıldığı ve dolayısıyla usulüne uygun bir ibraz olmadığı gerekçesi ile işbu çek yönünden takibin iptaline karar verildiği anlaşılmaktadır.
 
 …
@@ -85,6 +97,8 @@ Alacaklı tarafından, (2) adet çeke dayalı olarak kambiyo senetlerine mahsus 
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda (2) nolu bentte yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2016/16109 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/225495800)
 
 Somut olayda, takip dayanağı senette muteriz borçluya atfen atılı imzanın, vekili tarafından atıldığını ileri süren alacaklının ibraz ettiği, ... 16. Noterliği'nin 12.8.2008 tarih ve 34813 yevmiye nolu düzenleme şeklindeki vekaletnamesi ile borçlu ... tarafından 3. kişi...i'ye açıkça çek imzalama yetkisi verildiği ve bu yetkinin takip konusu çekin keşide tarihinden önce olduğu anlaşılmıştır. Bu durumda, vekile açıkça kambiyo senedi düzenleme yetkisi verildiğinden, adı geçen vekil tarafından düzenlenen çekten dolayı vekalet veren borçlu sorumlu olur.
 
@@ -94,6 +108,8 @@ SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yu
 
 ## Yargıtay 12. HD 2016/14966 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/222811300)
+
 Çekin asli unsurlarından olan keşide tarihi, gerçek keşide tarihinden sonraki bir tarih olarak da yazılabilir. Bu takdirde ibraz süresi uzatılmış sayılır (Fırat Öztan-Kıymetli Evrak Hukuku sh:1054). Çekin ileri tarihli olarak düzenlendiği, ancak çeke atıf yapan İİK.nun 169/a maddesinde yazılı nitelikte bir belge ile kanıtlanması halinde kabul edilebilir.
 
 Alacaklı takip dayanağı çekin ileri tarihli düzenlendiğini savunduğuna ve takibe konu çeklere ilişkin 18.12.2013 tarihli tahsilat makbuzu sunduğuna göre; mahkemece, tahsilat makbuzunun aslı istenerek, tahsilat makbuzundaki imzanın kime ait olduğu taraflara sorularak, alacaklı tarafından imzanın borçlu tarafa ait olduğunun iddia edilmesi ve borçlu tarafından da imzanın inkar edilmesi halinde, anılan imzanın borçluya ait olup olmadığının tespiti yönünden imza incelemesi yapılarak, çekin ileri tarihli düzenlenip düzenlenmediğinin belirlenmesi ile oluşacak sonuca göre karar verilmesi gerekirken, eksik inceleme ile yazılı şekilde hüküm tesisi isabetsizdir.
@@ -101,6 +117,8 @@ Alacaklı takip dayanağı çekin ileri tarihli düzenlendiğini savunduğuna ve
 SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 19. HD 2016/13447 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/279000000)
 
 Davacı vekili, dava dışı kredi müşterisi ... tarafından bankaya temlik cirosuyla verilen 15.000 TL tutarlı çekin, yasal süresinde ibraz edilemediğini, keşideci olan davacı hakkında sebepsiz zenginleşmeye dayalı olarak başlatılan icra takibinin davalının itiraz etmesi üzerine durduğunu ileri sürerek, itirazın iptaline ve davalı hakkında icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
@@ -116,6 +134,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA 
 
 ## Yargıtay 12. HD 2016/337 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/159888500)
+
 Çekin asli unsurlarından olan keşide tarihi, gerçek keşide tarihinden soraki bir tarih olarak da yazılabilir. Bu takdirde ibraz süresi uzatılmış sayılır (Fırat Öztan-Kıymetli Evrak Hukuku sh:1054).
 
 Takip konusu çeklerdeki adi ortaklık kaşesi üzerindeki imzanın borçlu şirket yetkilisine ait olmadığı konusunda uyuşmazlık bulunmamaktadır. Çekin ileri tarihli düzenlendiği, İİK'nun 169/a-1. maddesine uygun ve çeke açık atıf yapan bir belge ile kanıtlanması halinde kabul edilebilir. Somut olayda alacaklı tarafından 09.01.2014 ve 08.02.2014 tarihli makbuzlar ibraz edilerek çeklerin ileri tarihli düzenlendiği ileri sürülmüştür.
@@ -126,6 +146,8 @@ SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yu
 
 ## Yargıtay 12. HD 2015/26045 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/181571700)
+
 Çekin ileri tarihli düzenlendiği, ancak çeke atıf yapan İİK'nun 169/a maddesinde yazılı nitelikte bir belge ile kanıtlanması halinde kabul edilebilir.
 
 O halde mahkemece, borçlu takip dayanağı çeklerin ileri tarihli düzenlendiğini savunduğu ve takibe konu çeklere ilişkin 09/04/2013 tarihli tediye makbuzlarını sunduğuna göre, tediye makbuzlarının asılları istenerek, makbuzdaki imza alacaklı tarafa gösterilerek imzayı kabul edip etmedikleri sorulup, gerekli görüldüğü takdirde imza incelemesi yapılarak çekin ileri tarihli düzenlenip düzenlenmediğinin belirlenmesi ve ileri tarihli düzenlendiğinin tespiti halinde ise gerçek keşide tarihi itibariyle şirket temsilcisinin borçlu olup olmadığı da araştırılarak oluşacak sonuca göre bir karar verilmesi gerekirken, ileri tarihli düzenlenip düzenlenmediği konusunda değerlendirme yapılmadan eksik inceleme ile sonuca gidilmesi isabetsiz olup, kararın bu nedenle bozulması gerekirken, Dairemizce onandığı anlaşılmakla borçlunun karar düzeltme isteminin kabulü gerekmiştir.
@@ -134,11 +156,15 @@ SONUÇ : Borçlunun karar düzeltme isteminin kabulü ile Dairemizin 23.06.2015 
 
 ## Yargıtay 12. HD 2015/25177 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/136549400)
+
 Alacaklı takip dayanağı çekin ileri tarihli düzenlendiğini savunduğuna ve takibe konu çeke ilişkin 12.07.2012 tarihli tahsilat makbuzu sunduğuna göre; tahsilat makbuzunun aslı istenerek, tahsilat makbuzundaki imzaya karşı borçlu tarafın beyanı alınıp, imzanın inkarı halinde imza incelemesi yapılarak çekin ileri tarihli düzenlenip düzenlenmediğinin belirlenmesi ve ileri tarihli düzenlendiğinin tespiti halinde ise gerçek keşide tarihi itibariyle şirketin çift imza ile temsil edilip edilmediğinin araştırılması ve oluşacak sonuca göre bir karar verilmesi gerekirken, çekin ileri tarihli düzenlenip düzenlenmediği konusunda değerlendirme yapılmadan eksik inceleme ile sonuca gidilmesi isabetsiz olup, kararın bu nedenle bozulması gerekirken, Dairemizce onandığı anlaşılmakla alacaklının karar düzeltme isteminin kısmen kabulü gerekmiştir.
 
 SONUÇ : Alacaklının karar düzeltme isteminin kısmen kabulü ile Dairemizin 24.03.2015 tarih ve 2014/32513 E.-2015/7039 K. sayılı onama ilamının kaldırılmasına …
 
 ## Yargıtay 12. HD 2015/25157 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/136541400)
 
 Çekin ileri tarihli olarak düzenlendiği, ancak çeke atıf yapan İİK.nun 169/a maddesinde yazılı nitelikte bir belge ile kanıtlanması halinde kabul edilebilir.
 
@@ -147,6 +173,8 @@ Alacaklı takip dayanağı çekin ileri tarihli düzenlendiğini savunduğuna ve
 SONUÇ : Alacaklının karar düzeltme isteminin kısmen kabulü ile Dairemizin 24.03.2015 tarih ve 2015/2220 E. - 2015/7051 K. sayılı onama ilamının kaldırılmasına …
 
 ## Yargıtay 12. HD 2015/13300 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/172769500)
 
 Çek Kanununa 6273 Sayılı Yasayla eklenen ve 03.02.2012 tarihli mükerer Resmi Gazetede yayınlanarak yürülüğe giren geçici 3. maddenin 5. fıkrasında 31/12/2017 tarihine kadar, üzerinde yazılı keşide tarihinden önce çekin ödenmek için muhatap bankaya ibrazının geçersiz olduğu düzenlenmiştir. Söz konusu yasa hükmünün sonucu olarak ileri tarihli çeklerin keşide tarihinden önce takibe konulması da mümkün değildir.
 
@@ -157,6 +185,8 @@ Somut olayda, takip dayanağı çeklerden 30/06/2014 keşide tarihli çekin, ke�
 SONUÇ :Alacaklının temyiz itirazlarının kısmen kabulü ile Bursa 1. İcra Hukuk Mahkemesi' nin 27.11.2014 tarih ve 2014/ 374 Esas, 2014/ 736 Karar sayılı kararının hüküm bölümünün 1. bendinin 2. cümlesinde yer alan ''14.400.-TL tazminatın davalıdan alınarak davacıya verilmesine" şeklindeki ifadenin karar metninden çıkarılmasına, yerine " 7.200.- TL tazminatın davalıdan alınarak davacıya verilmesine" ibaresinin yazılmasına, hüküm bölümünün 1. bendinin 3. cümlesinde yer alan ''7.200.-TL para cezasının davalıdan alınarak hazineye irat kaydına" şeklindeki ifadenin karar metninden çıkarılmasına, yerine "3.600.-TL para cezasının davalıdan alınarak hazineye irat kaydına" ibaresinin yazılmasına, kararın düzeltilmiş bu şekliyle İİK 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA)
 
 ## Yargıtay 12. HD 2015/6436 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/174678200)
 
 Diğer taraftan, düzeltmeden önceki keşide tarihinin ibraz tarihinden sonrasına ait bir tarih olduğu ve fakat düzeltmedeki imzanın da borçlu keşideci şirket yetkilisine ait olmadığının anlaşılması halinde ise, 5941 sayılı Çek Kanunu'nun Geçici 3. maddesinin 5. Bendinde yer alan;
 
@@ -169,6 +199,8 @@ Diğer taraftan, düzeltmeden önceki keşide tarihinin ibraz tarihinden sonras�
 SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 23. HD 2015/5944 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/119723300)
 
 Davacı vekili, taraflar arasında imzalanan genel kredi sözleşmesi ve bireysel bankacılık hizmet sözleşmesine istinaden müflis şirkete kullandırılan çek taahhüt kredisi kapsamında verilen çek defteri nedeniyle davalı şirketin borçlu bulunduğunu, borçlu firma ve kefillerine 15.04.2010 tarihinde ihtarname keşide edilerek kredi hesabının kat edildiğini ve borçlarının muaccel kılındığını, şarta bağlı alacaklar henüz müvekkili bankadan talep edilmemiş ise de talep edildiğinde ödenme riski bulunan, iflas idaresi tarafından reddedilen 26.500,00 TL ödenme riski tutarının, dava tarihinde 56.000,00 TL'ye yükseldiğini ileri sürerek, 56.000,00 TL'nin şarta bağlı olarak İİK'nın 196. maddesi gereği %72 oranında işleyecek faizi ile birlikte iflas masasına kayıt ve kabulünü talep etmiştir.
 
@@ -186,11 +218,15 @@ SONUÇ: Yukarıda (1) no'lu bentte açıklanan nedenle, davacı vekilinin diğer
 
 ## Yargıtay 12. HD 2014/31136 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/86715600)
+
 5941 sayılı Çek Kanunu'nun Geçici 3. maddesinin 5. bendinde; “31/12/2017 tarihine kadar, üzerinde yazılı düzenleme tarihinden önce çekin ödenmek için muhatap bankaya ibrazı geçersizdir” hükmü yer almaktadır. Belirtilen bu yasal düzenleme uyarınca, takip dayanağı çekin üzerinde yazılı olan 03.03.2013 keşide tarihinden önce 04.02.2013 tarihinde yapılan ibrazı geçersizdir. Usulüne uygun olarak geçerli bir şekilde ibraz edilmeyen çeke dayalı olarak kambiyo senetlerine mahsus haciz yoluyla takip yapılamaz. Borçlunun icra mahkemesine yaptığı başvuru üzerine mahkemece takibin, İİK'nun 170/a maddesi uyarınca iptaline karar verilmesi gerekirken, tahrifattan önceki keşide tarihine göre çekin yeniden bankaya ibrazının gerektiğine ilişkin yerinde olmayan gerekçe ile iptaline karar verilmesi isabetsiz ise de, sonuçta istem kabul edilerek takip iptal edildiğinden, sonucu doğru mahkeme kararının onanması gerekmiştir.
 
 SONUÇ :Alacaklının temyiz itirazlarının reddi ile sonucu doğru mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK'nun 438. maddeleri uyarınca (ONANMASINA)
 
 ## Yargıtay 12. HD 2014/17475 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/86152600)
 
 Çekler görüldüğünde ödenir ise de ileri tarihli çek düzenlenmesi de mümkündür. Takibe konu çekin keşide tarihi 31/08/2012 ise de bu tarihten önce 16/07/2012 tarihinde çek seri numarası da belirtilmek sureti ile alacaklı hesabına borçlu tarafından yapılan ödemenin çeke mahsuben yapıldığının ve bu ödemeye ilişkin belgenin İİK'nun 169/a maddesi kapsamında bir belge olduğunun kabulü gerekir.
 
@@ -200,11 +236,15 @@ SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukar
 
 ## Yargıtay 12. HD 2014/10378 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/86928200)
+
 O halde alacaklı takip dayanağı çekin ileri tarihli düzenlendiğini İİK.nun 169/a maddesinde yazılı nitelikte bir belge ile ispatlayamadığına göre mahkemece itirazın kabulü ile takibin durdurulmasına karar verilmesi gerekirken yazılı gerekçe ile istemin reddine dair hüküm tesisi isabetsizdir.
 
 SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2014/7836 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/86332900)
 
 Çekin ileri tarihli düzenlendiği, ancak İİK.nun 169/a maddesinde yazılı nitelikte bir belge ile kanıtlanması halinde kabul edilebilir. Somut olayda bu nitelikte bir belgeye dayanılmadığı gibi yargılama sırasında alacaklı tarafından açıkca çekin ileri tarihli düzenlendiği savunması da yapılmamıştır.
 
@@ -214,6 +254,8 @@ SONUÇ :Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukar�
 
 ## Yargıtay 12. HD 2013/15245 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/55114400)
+
 Borçlu ..., alacaklı tarafından hakkında başlatılan kambiyo senetlerine mahsus haciz yolu ile icra takibinde yasal süre içerisinde icra mahkemesine başvurarak, icra dairesinin yetkisine ve takip dayanağı senet altındaki imzaya itiraz etmiş, mahkemece, yetki itirazının reddine, takip dayanağı 30.06.2011 tarihli çekin keşide tarihinden önce 15.03.2011 tarihinde bankaya ibraz edildiği, ibraz tarihinde ...'ün borçlu ...... adına çek imzalama yetkisini içeren vekaletnamesi olduğu gerekçeleri ile imzaya itirazın reddine karar verilmiştir.
 
 …
@@ -221,6 +263,8 @@ Borçlu ..., alacaklı tarafından hakkında başlatılan kambiyo senetlerine ma
 SONUÇ :Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK'nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2013/12330 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/57271000)
 
 Her ne kadar .............. tarafından çeklerin ileri tarihli düzenlendiği hususunda, dosyaya, 04.04.2011 tarihli makbuzlar sunulmuş ise de takip yapan alacaklının imzası bulunmadığından adı geçen yönünden İİK 169/a maddesi kapsamında belge niteliğinde değildir.
 
@@ -230,6 +274,8 @@ SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yu
 
 ## Yargıtay 12. HD 2013/8931 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/53084300)
+
 Çekler görüldüğünde ödenir ise de ileri tarihli çek düzenlemesi de mümkündür. Nitekim 6102 Sayılı TTK.nun 795/2.fıkrası da böşle bir çek düzenlenebileceğini belirtmektedir. Takibe konu çekin keşide tarihi 28.7.2009 ise de bu tarihten önce 26.12.2008 tarihinde çek seri numarası da belirtilmek sureti ile alacaklı hesabına borçlu tarafından yapılan ödemenin çeke mahsuben yapıldığının ve İİK.nun 169/a maddesi kapsamında bir belge olduğunun kabulü gereklidir. Bu ödemenin yapıldığının borçlu tarafça takip öncesinde alacaklıya noter ihtarı ile 29.7.2009 tarihinde tebliğ edilmesi gözönüne alındığında alacaklının ödemeyi bile bile takip konusu yaptığı ve kötüniyetli olduğu sonucuna ulaşılmaktadır.
 
 …
@@ -237,6 +283,8 @@ SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yu
 SONUÇ :Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda (2) nolu bentte yazılı nedenlerle İİK.'nun 366. ve HUMK.'nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 17. HD 2013/5444 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/610074800)
 
 Davacı vekili, davalı borçlu ...'nun alacaklılarından mal kaçırmak amacıyla adına kayıtlı taşınmazın 1/2 hissesini 7.1.2009 tarihinde davalı ...'a sattığını, taşınmaz üzerindeki işyeri ruhsatını ise 15.1.2009 tarihinde işçisi davalı ... 'a devretmesine rağmen ticari faaliyetlerine ... üzerinden devam ettiğini belirterek davalılar arasındaki tasarrufların iptalini talep etmiştir.
 
@@ -254,6 +302,8 @@ Hernekadar çekte vade olmaz ise de ticari hayatta çeklerin de bono gibi vadeli
 SONUÇ:Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 23. HD 2013/444 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/248068800)
 
 Davacı vekili, borçluya ait taşınmazın satışından sonra düzenlenen sıra cetvelinde 1. sıraya alınan davalının alacağının muvazaalı olduğunu, ödeme emrinin borçlu ... tarafından dairede tebellüğ edildiğini, itiraz sürelerinden feragat edilerek icra takibinin açıldığı gün kesinleşmesinin sağlandığını, satışı yapılan taşınmazın haczini borçlunun bizzat talep ettiğini, böylece borçlunun malvarlığına davalı yanca ilk sırada haciz konulduğunu ve alacaklıların alacaklarını tahsil imkanının fiilen engellendiğini, gerçekte böyle bir alacak ilişkisinin mevcut olmadığını ileri sürerek, davalının alacaklı olmadığının tespitine ve sıra cetvelinin iptaline karar verilmesini talep ve dava etmiştir.
 

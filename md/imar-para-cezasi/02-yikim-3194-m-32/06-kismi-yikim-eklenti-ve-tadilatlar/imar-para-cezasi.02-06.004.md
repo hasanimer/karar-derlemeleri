@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2021/6966 E., 2022/1213 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/763205600)
+
 Trabzon İli, Ortahisar İlçesi, …Mahallesi, …ada, …parsel sayılı taşınmazda ruhsata aykırı imalat yapıldığından bahisle düzenlenen …tarihli, …sayılı ve …tarihli, …sayılı yapı tatil tutanakları ile 3194 sayılı İmar Kanununun 42. maddesi uyarınca 72.435,57.-TL para cezası verilmesine ve İmar Kanununun 32. madde hükümlerinin uygulanmasına ilişkin …tarihli, …sayılı Ortahisar Belediye Encümeni kararının, bu kararın davacı şirket adına tashihine ilişkin …tarihli, …sayılı Ortahisar Belediye Encümeni kararının ve anılan encümen kararları ile para cezasının bildirimine ilişkin …tarih ve …sayılı Yapı Kontrol Müdürlüğü işleminin iptali istemiyle açılan davada; dava konusu Ortahisar Belediye Encümeninin 28/05/2015 tarih ve 395 sayılı kararının iptali, diğer işlemler yönüyle davanın reddi yolundaki İdare Mahkemesi kararının Danıştay Altıncı Dairesinin 26/11/2019 tarih ve E:2019/6174, K:2019/12301 sayılı kararıyla yıkıma ilişkin kısmının onanması, yapı tatil tutanaklarına, para cezasına, …tarih ve …sayılı Ortahisar Belediye Encümeni kararına ilişkin kısmının ise bozulması üzerine, bozma kararına uyularak, davanın …tarihli, …sayılı ve …tarihli, …sayılı yapı tatil tutanaklarına ilişkin kısmı
 yönünden süre aşımı nedeniyle reddi, dava konusu …tarih ve …sayılı Ortahisar Belediye Encümeni kararının 3194 sayılı İmar Kanununun 32. maddesi uyarınca verilen yıkıma ilişkin kısmı hakkında verilen iptal (doğrusu ret) kararı onandığından hüküm kurulmasına yer olmadığı ve dava konusu …tarih ve …sayılı Ortahisar Belediye Encümeni kararının aynı Kanununun 42/2. hükmü uyarınca verilen 72.435,57-TL imar para cezasının 8.521,83-TL'lik kısmının iptali, 63.913,74-TL'lik kısmının ise reddi; kararın verildiği tarihte yürürlükte olan Avukatlık Asgari Ücret Tarifesi uyarınca belirlenen 2.040,00-TL avukatlık ücretinin davacıdan alınarak davalı idareye verilmesi yolunda …İdare Mahkemesince verilen …tarih ve E:…, K:…sayılı kararın, taraflarca usul ve hukuka aykırı olduğu ileri sürülerek, davacı tarafından ayrıca vekalet ücreti ve yargılama giderleri yönünden bozulması istenilmektedir.
 
@@ -36,6 +38,8 @@ aşımı nedeniyle reddi, dava konusu …tarih ve …sayılı Ortahisar Belediye
 …İdare Mahkemesince verilen …tarih ve E:…, K:…sayılı karar ve dayandığı gerekçe hukuk ve usule uygun olup, bozulmasını gerektirecek bir sebep bulunmadığından, temyiz istemlerinin reddi ile anılan kararın DÜZELTİLEREK ONANMASINA …
 
 ## Danıştay 6. D. 2021/8011 E., 2022/1181 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/762879800)
 
 Mersin İli, Erdemli İlçesi, … Mahallesi, … ada, … parsel sayılı taşınmaz üzerinde ruhsatsız yapı yapıldığından bahisle, 3194 sayılı İmar Kanunu'nun 32. maddesi uyarınca söz konusu yapının 1 ay içinde yasal hale getirilmesine, aksi takdirde yıkımına ve aynı Kanun'un 42. maddesinin ikinci fıkrası uyarınca davacıya 80.203,00-TL para cezası verilmesine ilişkin … günlü, … sayılı Erdemli Belediye Encümeni kararı ile bu kararın bildirilmesine ilişkin … günlü, … sayılı Erdemli Belediye Başkanlığı İmar ve Şehircilik Müdürlüğü işleminin iptali istenilmiştir.
 
@@ -65,6 +69,8 @@ Dava konusu işlemin kısmen iptaline …
 
 ## Danıştay 6. D. 2021/9480 E., 2021/12591 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/726086700)
+
 Ankara İli, Yenimahalle İlçesi, ... Mahallesi, ... sayılı parselde bulunan yapıların ruhsatsız olduğundan bahisle, 3194 sayılı İmar Kanununun 42. maddesi uyarınca ... tarihli, ... sayılı Yenimahalle Belediye Encümeni kararı ile verilen 22.554,87-TL para cezasının tahsili amacıyla düzenlenen ... tarihli, ... sıra numaralı ödeme emrinin iptali istenilmiştir.
 
 …
@@ -93,6 +99,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize 
 
 ## Danıştay 6. D. 2021/6211 E., 2021/9640 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/776531600)
+
 Danıştay Altıncı Dairesince verilen … tarih ve E:…, K:… sayılı kararın, 2577 sayılı İdari Yargılama Usulü Kanununun 54. maddesi uyarınca düzeltilmesi istenilmektedir.
 
 …
@@ -107,6 +115,8 @@ yolunda … İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı karar
 
 ## Danıştay 6. D. 2021/6210 E., 2021/9464 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/697886000)
+
 Danıştay Altıncı Dairesince verilen 17/02/2021 tarih ve E:2019/14015, K:2021/2064 sayılı kararın, 2577 sayılı İdari Yargılama Usulü Kanununun 54. maddesi uyarınca düzeltilmesi istenilmektedir.
 
 …
@@ -116,6 +126,8 @@ Mahallesi, ... pafta sayılı, Orman İşletme Şefliği'ne ait arazide ruhsats�
 ilişkin ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı karara karşı davacının temyiz isteminde bulunmadığı, anılan kararın ise Danıştay Altıncı Dairesinin 17/02/2021 tarih ve E:2019/14015, K:2021/2064 sayılı kararı ile onanması üzerine, davacı yönünden söz konusu kararın kesinleştiği anlaşıldığından, adı geçen tarafın karar düzeltme isteminin esasının incelenmesine olanak bulunmamaktadır.
 
 ## Danıştay 6. D. 2019/17806 E., 2021/7532 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/681475600)
 
 Ordu İli, Ünye İlçesi, … Mahallesi, … ada, … parsel sayılı taşınmazdaki binada ruhsat ve eki projesine aykırı olarak ilave çatı katı inşa edildiğinden bahisle, 3194 sayılı İmar Kanununun 32. maddesi uyarınca söz konusu çatı katının yıkımına ilişkin Ünye Belediye Encümeninin … günlü, … sayılı kararının iptali istenilmiştir.
 
@@ -140,6 +152,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize 
 
 ## Danıştay 6. D. 2019/14937 E., 2021/5471 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/788206400)
+
 …
 
 … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararının temyizen incelenerek bozulması istenilmektedir.
@@ -162,11 +176,15 @@ Yukarıda özetlenen gerekçeyle dava konusu işlemin iptaline ilişkin temyize 
 
 ## Danıştay 6. D. 2019/15083 E., 2021/4581 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/678222000)
+
 Dosyanın ve Dairemizin E:2019/15193 sayılı dosyasının (UYAP kayıtları ile) birlikte incelenmesinden; Kastamonu İli, ... İlçesi, … Mevkiinde ruhsatsız yapıldığı tespit edilen dokuz adet binanın mevzuata uygun hale getirilmesi aksi takdirde 3194 sayılı İmar Kanununun 32. maddesi hükümlerinin uygulanacağına ve toplam 51.204,64TL idari para cezası verilmesine ilişkin işlemin iptali istemiyle ... Tersanecilik San. ve Tic. A.Ş. tarafından ...
 Belediye Başkanlığına karşı açılan davada; yıkıma ilişkin kısmı ile para cezasının 45.302,27 TL'lik kısmı yönünden davanın reddi, kalan 5.902,37 TL'lik kısmı yönünden işlemin iptali yolunda verilen kararın Danıştay Ondördüncü Dairesinin 07.06.2018 günlü, E:2015/5704, K:2018/4519 sayılı kararıyla yıkıma ilişkin kısmı ile 5, 6, 7, 8, 9 nolu yapılar için 3194 sayılı Kanunun 42. maddesinin 2. fıkrası uyarınca davacı şirkete para cezası verilmesine ilişkin kısmının onanması, 1, 2, 3, 4 nolu yapılar için 3194 sayılı İmar Kanunun 42. maddesinin 2. fıkrası uyarınca verilen para cezasına ilişkin kısmının ise bozulması üzerine, bozmaya uyularak 1, 2, 3, 4 nolu yapılar için 3194 sayılı İmar Kanunun 42. maddesinin 2. fıkrası uyarınca verilen para cezasına ilişkin kısmı yönünden dava konusu işlemin iptali yolunda …
 İdare Mahkemesince verilen … günlü, E:…, K:… sayılı kararın, davalı idare tarafından temyiz edilmesi üzerine Dairemizin 25.03.2021 günlü, E:2019/15193, K:2021/4564 sayılı kararı ile temyiz isteminin reddi ile kararın onandığı, bunun yanında, İdare Mahkemesince Dairemizin söz konusu E:2019/15193 sayılı Temyiz dosyasının aynısı ve tekrarı mahiyetinde UYAP elektronik ortamda hatalı olarak oluşturulan eldeki E: 2019/15083 sayılı Temyiz dosyasının da Dairemize gönderilerek esas numarası aldığı anlaşılmıştır.
 
 ## Danıştay 6. D. 2019/11389 E., 2021/4187 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/676648600)
 
 İstanbul İli, Güngören İlçesi, ... Mahallesi, … pafta, … parsel sayılı taşınmazda ruhsat ve eklerine aykırı yapı yapıldığından bahisle 3194 sayılı İmar Kanununun 42. maddesi uyarınca 11.792,93-TL para cezası verilmesine ilişkin … tarihli, … sayılı Güngören Belediye Encümeni kararının iptali istenilmiştir.
 
@@ -188,6 +206,8 @@ Dosyanın incelenmesinden; açılan davada, para cezasına ilişkin … tarihli,
 Davalı idarenin temyiz isteminin reddi ile ... İdare Mahkemesinin … tarih ve E:… K:… sayılı kararının iptale ilişkin kısmının ONANMASINA …
 
 ## Danıştay 6. D. 2019/10351 E., 2020/12874 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/639906900)
 
 …
 

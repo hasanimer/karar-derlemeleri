@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Sakarya BAM 7. HD 2026/443 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200511900)
+
 Davalı vekili cevap dilekçesinde özetle; arabuluculuk dava şartının yerine getirilmediğini, çekin kaybolmadığını, ayrıca ciro edilen bir çekin kaybolduğuna inanmanın mümkün olmadığını, davacının çeki kullandığını, daha sonra kötü niyetli olarak iadesini istediğini, davalının iyiniyetli ve meşru hamil olduğunu, davalının ibraz süresi içerisinde işlem yaptığından ilgili çekin kambiyo vasfında olduğunu, kambiyo senetlerinin illetten mücerret olduğunu, ayrıca davaya konu çek sebepten mücerret olmakla birlikte davacının iddialarını "senede karşı senetle ispat" kuralı gereğince kesin delille ispat yükü altında olduğunu, davacının çekin veya bedelinin iadesini talep etmesi halinde öncelikle çekin yetkili hamili iken elinden çıktığını ve sonrasında da davalı tarafın iktisapta kötü niyetli veya ağır kusurlu olduğunu ispat etmesi gerektiğini, davacı tarafça iki hususa yönelik olarak dava dilekçesinde herhangi bir beyan bulunmadığını belirterek davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -37,6 +39,8 @@ Somut olayda; yukarıdaki düzenlemeler uyarınca rızası hilafına elden çık
 
 ## İstanbul BAM 44. HD 2026/370 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197948900)
+
 A.Ş. tarafından farklı bir çek ile ilgili davalılar ... Şti. aleyhine benzer mahiyette açılmış menfi tespit ve istirdat davaları bulunduğu gözetilerek, mahkemece davacının dava konusu çekten ve çeke dayalı başlatılan takipten ötürü ötürü davalılara borçlu olmadığının tespitine ve çekin istirdadına karar verilmesinde isabetsizlik bulunmadığı, ilk derece mahkemesi kararının yasa ve usule uygun olduğu, kamu düzenine aykırılık da mevcut olmadığı anlaşıldığından, davalı ... vekilinin istinaf başvurusunun HMK 353/1-b1 maddesi uyarınca esastan reddine karar verilmesi gerektiği kanaatine varılmıştır. Asıl dava yönünden, ilk derece mahkemesine ait karar tarihi, 02/12/2016 tarihinden önce ise 1.500,00-TL, 02/12/2016 tarihi ve sonrasında ise (2017 takvim yılı başına kadar) 3.000,00-TL; 01/01/2017 ve sonrasında ise (2018 takvim yılı başına kadar) 3.110,00-TL; 01/01/2018 ve sonrasında ise (2019 takvim yılı başına kadar) 3.560,00-TL; 01/01/2019 ve sonrasında ise (2020 takvim yılı başına kadar) 4.400,00-TL; 01/01/2020 ve sonrasında ise (2021 takvim yılı başına kadar) 5.390,00-TL; 01/01/2021 ve sonrasında ise (2022 takvim yılı başına kadar) 5.880,00-TL;
 01/01/2022 ve sonrası ise (2023 takvim yılı başına kadar) 8.000,00-TL, 01/01/2023 ve sonrası ise (2024 takvim yılı başına kadar) 17.830-TL; 01/01/2024 ve sonrası ise (2025 takvim yılı başına kadar) 28.250-TL, 01/01/2025 ve sonrası ise (2026 takvim yılı başına kadar) 40.000,00 TL olarak uygulanacaktır. Asıl dava yönünden Kararın verildiği tarih olan 2024 tarihi itibariyle kesinlik sınırı ve davaya konu icra takip dosyasında ki takip miktarı nazara alındığında ilk derece mahkemesi kararı kesin niteliktedir.HMK'nın 346. Maddesi gereğince kesin karara yönelik istinaf başvurusu ile ilgili ilk derece mahkemesince karar verilebileceği gibi bu konuda olumlu yada olumsuz bir karar oluşturulmadan, istinaf incelemesine gönderilen dava dosyaları ile ilgili olarak aynı yasanın 352/1. Maddesi gereğince istinaf mahkemesince de karar verilmesi mümkündür.
 
@@ -47,6 +51,8 @@ Usûl ve yasaya uygun İstanbul 2. Asliye Ticaret Mahkemesi'nin 01/04/2024 tarih
 …
 
 ## İstanbul BAM 43. HD 2026/213 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199372400)
 
 …
 
@@ -61,6 +67,8 @@ TTK’nın 792. maddesi içeriği itibariyle önceki hamilin elinden herhangi bi
 Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2026/30 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190273700)
 
 Davalı vekili savunmasında özetle; davacı tarafın müvekkili şirketten makine alımı yaptığını ve makine alımına ilişkin taahhütte bulunduğunun dilekçe ekinde sunmuş oldukları 09.01.2019 tarihli sözleşme ile ispatlanmakta olduğunu, davacı tarafından müvekkili şirkete verilmiş bulunan 31.12.2019 tarihli çekin herhangi bir mal alımı için verilmemiş olduğunu, müvekkili şirkete o tarihte bulunan mevcut borçların mahsubu için verildiğini, hatta müvekkili şirket tarafından davacı tarafa 27.12.2019 tarihinde '' - 719.878,52-TL tutarındaki borcun 7 gün içerisinde ödenmesi, aksi taktirde cari hesaptan kaynaklanan borç için yasal yollara başvurulacağının ihtar edildiğini, mevcut cari borçların ihtar edildiğini, davacı tarafın ve müvekkili şirketin muavin defterleri incelendiğinde görüleceği üzere, müvekkili şirketle aralarında bulunanan cari hesap ilişkisinde temerrüde düştüğünü ve dava konusu 150.000,00- TL'lik çeki de mevcut borca ilişkin verdiğinin davada açık olduğunu, davanın reddi gerektiğini, dava dayanağı icra takibinin, kambiyo senedi olan çeke ilişkin olduğunu, borçlu davacının borçlu olmadığına ilişkin iddiasının, HMK m.
 
@@ -84,6 +92,8 @@ HMK'nın 353/1.b.1. maddesi uyarınca, davalı vekilinin istinaf başvurusunun e
 
 ## İstanbul BAM 13. HD 2025/2240 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186814900)
+
 İlk Derece Mahkemesi 17/11/2025 tarih ve 2025/575 Esas sayılı ara kararında;"...Talep ihtiyati tedbire yöneliktir.Gaziantep İcra Dairesinin ... esas dosyası celp edilmiş incelenmesinde davacının taraf sıfatının bulunmadığı, borçlu konumda olmadığı anlaşılmıştır. Davacı dava konusu çekin zayi olması nedeniyle iptali kararı aldıklarını, çekte yetkili hamil olduklarını istirdatını talep etmektedir. İİK 72/3 m.gereği menfi tespit davasında borçlunun teminat karşılığı icra veznesindeki paranın alacaklıya ödenmemesini isteyebileceği, eldeki davanın menfi tespit olmayıp, davacının da borçlu olmadığı, bu nedenle paranın ödenmemesi yönündeki talebin reddi gerektiği, yine takip dosyasının tedbiren durdurulmasına imkan bulunmadığı, anlaşılmış, çek istirdatı davası olan işbu davada davacı tarafça sunulan belgelere göre istirdat davasında davacının haklılığını yaklaşık olarak ispatlayamadığından tedbir talebinin reddine dair aşağıdaki şekilde karar vermek gerekmiştir." gerekçesi ile, ''1-Tedbir talebinin reddine, '' karar verilmiş ve karara karşı davacı vekili tarafından istinaf başvurusunda bulunulmuştur.
 
 …
@@ -91,6 +101,8 @@ HMK'nın 353/1.b.1. maddesi uyarınca, davalı vekilinin istinaf başvurusunun e
 Davacının istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Sakarya BAM 7. HD 2025/2155 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187758500)
 
 Davalı vekilinin sunmuş olduğu cevap dilekçesinde özetle; davalının iyi niyetli 3. kişi olduğu ve çekin meşru hamili olduğunu, davacıların dava açmadaki hukuki yararlarının olmadığını, davacının iddiasına göre çekin ... tarafından rıza dahilinde ...'ye verildiği, dolayısıyla davacıların çek üzerindeki mülkiyet haklarının sona erdiği, çekin ciro silsilesinde herhangi bir bozukluk bulunup bulunmadığı ve davanın reddine, karar verilmesini talep etmiştir.
 
@@ -113,6 +125,8 @@ Eldeki davada; istirdat talebinde bulunan davacının, çek bedelini ödediği h
 
 ## Kayseri BAM 6. HD 2025/2115 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180678600)
+
 Davacı vekili dava dilekçesinde özetle; davalının oto galericilik işi yaptığını, müvekkilinin, 2013 yılında davalıdan ... model ... marka bir traktör satın aldığını, ödeme için aralarında 22.10.2013 düzenlenme 30.04.2016 vade tarihli 24.000,00 TL miktarlı bono düzenlendiğini, davalının, aradan kısa bir süre geçtikten sonra söz konusu traktörü müvekkilinin evinin önüne kadar gelerek müvekkilinden geri aldığını, müvekkilin de buna karşılık aralarında düzenlenmiş olan bonoyu isteyince davalı bonoyu vermeye yanaşmadığını, daha sonra müvekkilinin, davalıya ulaşamadığını, davalının, söz konusu bu bono ile aralarındaki anlaşmadan 5 sene sonra Kayseri 1. İcra Müdürlüğü ...
 
 …
@@ -127,6 +141,8 @@ gerekçelerle davanın reddine karar verilmiş olması yerinde görülmemiş, be
 HMK'nın 353/1-a.6 md. gereğince, KAYSERİ 1. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 01/07/2025 tarih ve 2023/197 E - 2025/644 K sayılı kararın KALDIRILMASINA …
 
 ## Ankara BAM 22. HD 2025/1694 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189490600)
 
 Davalı vekili, takibe konu çekin, çekte cirosu bulunan ... Enerji Taah.
 
@@ -147,6 +163,8 @@ Davacı çekin keşide tarihinde tahrifat yapıldığını ileri sürmüştür.
 Yargılama sırasında çek bedelinin haricen icra dosyası kapsamında ödendiği ve davanın istirdat davasına dönüştüğü hususu davacı yanca ifade edilmiş, icra dosyasının incelenmesinden davalıya haricen 13.10.2021 tarihinde 54.835,66 TL ödendiği ve davalı tarafından Eskişehir 5. İcra Müdürlüğü’nün 2021/5962 Esas nolu dosyasına (2019/4082) haricen tahsil bildiriminde bulunulduğu, davanın istirdat davasına dönüştüğü de gözetilerek Mahkemece davanın kabulüne karar verilmesi gerekirken yazılı olduğu şekilde eksik inceleme ve hatalı değerlendirme ile davanın reddine karar verilmesi doğru değildir.
 
 ## İstanbul BAM 16. HD 2025/1543 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187046700)
 
 Davalı vekili cevap dilekçesinde özetle; arabuluculuk dava şartının usulüne uygun yerine getirilmediğini,, görevsizlik kararının kesinleşmesi akabinde yasal süre içinde dosyanın görevli mahkemeye gönderilmesine yönelik bir talebin olmadığını, itirazın iptali davasında icra inkar tazminatına hükmedilmesi şartlarının bulunmadığını savunarak, davanın reddini istemiştir.
 
@@ -169,6 +187,8 @@ Davacı vekilinin istinaf isteminin KABULÜNE, 2-Davalı vekilinin istinaf istem
 
 ## İstanbul BAM 44. HD 2025/1541 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184200900)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili şirket tarafından İstanbul Anadolu 17. İcra Müdürlüğü'nün ... E.
 
 …
@@ -181,6 +201,8 @@ aranmadığı, ayrıca çekin davacıya dava tarihinden önce iade edilmiş olma
 Usûl ve yasaya uygun İstanbul 6. Asliye Ticaret Mahkemesi'nin 06/04/2023 tarih ve 2021/124 E., 2023/260 K. sayılı kararına karşı davalı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Diyarbakır BAM 6. HD 2025/1265 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179361400)
 
 Davacı vekili; ... Şubesi’ne hitaben keşide edilen, keşidecisi ...olan, .....numaralı çekin müvekkili tarafından kaybedildiğini, söz konusu çekin iptali için dava açılmış olup Diyarbakır Asliye Ticaret Mahkemesinin 2024/1130 E. sayılı dosyasında davaya konu edilen 0597299 seri numaralı çekin davalı .....A.Ş. Tarafından ibraz edildiğini, bunun üzerine çek iptali davasında istirdat davası açmak üzere süre verildiğini beyan ederek; davanın kabulü ile dava konusu edilen...... sayılı çekin davalıdan istirdadına ve müvekkiline iadesine karar verilmesini talep etmiştir.
 

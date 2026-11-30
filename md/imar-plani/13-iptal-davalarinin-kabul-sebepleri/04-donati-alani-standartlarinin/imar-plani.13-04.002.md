@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2024/3932 E., 2025/1111 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163036000)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:... , K:... sayılı kararda; yerinde yaptırılan keşif ve bilirkişi incelemesi sonucu düzenlenen rapor ile dosyadaki bilgi ve belgelerin birlikte değerlendirilmesinden, uyuşmazlığın uygulama imar planına ilişkin kısmı bakımından; dava konusu taşınmazın imar planında ticaret adaları içerisindeki yapılaşmamış olması nedeniyle yeşil alan olarak ayrıldığı ancak yeşil bir sistem ve devamlılık sağlamadığı, bölgenin bütününe hitap etmediği ve taşınmazın niteliklerinin park alanına uygun olmadığı, yine taşınmazın park alanı olarak ayrılmasının, üst ölçekli planla da uyumlu olmaması nedenleriyle, şehircilik ilkelerine, planlama tekniklerine ve kamu yararına uygun olmadığı, uyuşmazlığın nazım imar planına ilişkin kısmı bakımından ise taşınmazın nazım imar planında geleneksel ticaret alanı olarak planlandığı bu nedenle şehircilik ilkelerine, planlama tekniklerine ve kamu yararına uygun olduğu sonucuna ulaşılmıştır.
@@ -37,6 +39,8 @@ Davanın yukarıda özetlenen gerekçeyle kısmen iptaline kısmen reddine iliş
 
 ## Danıştay İdare Dava Daireleri Kurulu 2025/692 E., 2025/1084 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1172641200)
+
 Dava konusu taşınmaz açısından geçmişten itibaren belirlenen fonksiyonlar ve uyuşmazlık konusu planları zorunlu kılan sebepler ile imar planı ile getirilen kullanım kararlarının ve yapılaşma koşullarının çevre ve imar bütünlüğü ve sosyal donatı dengesi açısından değerlendirildiğinde; dava konusu planların daha önceki plan değişikliğinin iptaline karar verilmesi üzerine hazırlandığı, uyuşmazlık konusu taşınmazın ilk defa planlamaya konu edilmediği, önceki imar planlarında getirilen kullanım kararları ile zaten yapılaşmaya açılmış olduğu, dolayısıyla Sağlık Bakanlığının talebi üzerine, imar planlarında kısmen kaldırılan ''sağlık tesis alanı'' fonksiyonu yerine getirilen kullanımların (kısmen yüksek yoğunlukta gelişme konut alanı, kısmen eğitim alanı, kısmen park alanı, kısmen sağlık alanı ve kısmen yol), ana plan stratejisini bozacak nitelikte olmadığı gibi dava konusu plan değişiklikleriyle iptaline karar verilen 24/05/2017 tarihli 1/5000 ölçekli nazım ve 1/1000 ölçekli uygulama imar planı değişikliklerine kıyasla sosyal donatı alanı miktarının arttırıldığı, konut alanı miktarının azaltıldığı, ayrıca, etrafı çok katlı apartman yapılarının yanısıra, okul ve spor salonu kullanımları
 ile çevrili olan uyuşmazlık konusu parsellere getirilen fonksiyonların ve yapılaşma koşullarının, yakın çevre ile uyumlu olduğu, çevre ve imar planı bütünlüğüne aykırı olmadığı, …
 
@@ -45,6 +49,8 @@ ile çevrili olan uyuşmazlık konusu parsellere getirilen fonksiyonların ve ya
 Dava konusu işlemin İPTALİNE …
 
 ## Danıştay 6. D. 2022/8822 E., 2025/8 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1137039300)
 
 Davalı tarafından, rezerv yapı alanı olarak ilan edilen toplam 540 heklarlık alanın dava konusu olan yaklaşık 101 hektarlık kısmının çevre düzeni planında "kentsel gelişme alanı" olarak düzenlenmesine ilişkin işlemin iptali talebiyle Danıştay 6.
 
@@ -57,6 +63,8 @@ Kentsel gelişme alanı önerilen ikinci kısmın ise tümü jeolojik açıdan r
 Dava konusu işlemin İPTALİNE …
 
 ## Danıştay 6. D. 2020/6067 E., 2024/7972 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1147064300)
 
 …
 
@@ -76,6 +84,8 @@ Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile an�
 
 ## Danıştay 6. D. 2024/5789 E., 2024/7761 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194407600)
+
 Danıştay Altıncı Dairesinin 25/10/2021 tarihli, E:2020/3878, K:2021/11781 sayılı bozma kararına uyularak ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen ... tarih ve E:..., K:... sayılı istinaf isteminin kısmen reddine, kısmen kabulüne yönelik kararın, dava konusu işlemin iptaline ilişkin kısımları yönünden davalı idare, davanın reddine ilişkin kısımları yönünden davacı tarafından, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
 
 …
@@ -91,6 +101,8 @@ Danıştay Altıncı Dairesinin 25/10/2021 tarihli, E:2020/3878, K:2021/11781 sa
 ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen ... tarih ve E:..., K:... sayılı karar ve dayandığı gerekçe hukuk ve usule uygun olup bozulmasını gerektirecek bir sebep bulunmadığından, anılan kararın ONANMASINA …
 
 ## Danıştay 6. D. 2020/8505 E., 2024/6334 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129864100)
 
 …
 
@@ -111,6 +123,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2022/9100 E., 2024/5508 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1114635700)
+
 …
 
 ... Fabrikaları A.Ş’ye ait ... ili, ... ilçesi, ... Mahallesi, ... ada, ..., ..., ve ... parsel sayılı taşınmazlara ilişkin 04.10.2022 tarih ve 6178 sayılı Cumhurbaşkanlığı kararı ile onaylanan ve 05.10.2022 tarih ve 31974 sayılı Resmi Gazete’de yayımlanarak yürürlüğe giren 1/5000 ölçekli nazım imar planı değişikliği ile 1/1000 ölçekli uygulama imar planı değişikliğinin iptali istenilmektedir.
@@ -123,6 +137,8 @@ donatıların ve teknik altyapının yeterli olup olmadığına ilişkin gerekli
 değerlendirmesi yapılmıştır.
 
 ## Danıştay 6. D. 2021/917 E., 2024/5091 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1115505700)
 
 Dava konusu çevre düzeni planı değişikliği ve imar planlarının yapılaşma ve nüfus yoğunluğunu arttırıcı, parçacıl ve plan bütünlüğünü bozucu nitelikte oldukları, bu nedenle uyuşmazlık konusu taşınmazın bulunduğu alandaki sosyal ve teknik alt yapı alanlarının dengesinin bozulduğu, dava konusu alanda planlanan üniversite alanına Ankara ilinde ihtiyaç bulunmadığı, 1/25.000 ölçekli 2023 Başkent Ankara Nazım İmar Planında dava konusu alanın 3/4 'ünün ağaçlandırılacak alan, 1/4'ünün orman ve sanayi alanı olarak planlandığı, yapılan değişiklikle dava konusu alanın yarısının üniversite alanı diğer yarısının ise konut alanı olarak planlandığı, yeterli bilimsel inceleme, gerekli araştırma ve analiz çalışmalarının yapılmadığı, kurum görüşlerinin alınmadığı ve plan raporunun askıya çıkarılmadığı ileri sürülmüştür.
 
@@ -142,6 +158,8 @@ Davaya konu 1/1000 ölçekli Uygulama İmar Planında sosyal donatı alanları o
 
 ## Danıştay 6. D. 2021/7795 E., 2024/4745 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1088209400)
+
 Olayda, Trabzon ili, ... ilçesi, ... Mahallesi, ... ada, ... parsel sayılı davacının hissedarı olduğu taşınmaza getirilen yol kullanım kararı imar mevzuatı, şehircilik ilkeleri ve planlama esaslarına uygun olmakla birlikte; 1/5000 ölçekli nazım imar planında, dava konusu planla öngörülen gelişme yapısının Arsin ilçesinin mevcut gelişme yapısı ile uyumlu olmaması, nüfus ataması yapılırken ve buna göre konut ve donatı alanları düzenlenirken nüfusun gelişme dinamiklerinin dikkate alınmaması, eğitim, sağlık, sosyal ve kültürel tesisler ile teknik altyapı gibi kullanımlara Mekansal Planlar Yapım Yönetmeliğinde belirtilen asgari standartların altında alan ayrılması nedenleriyle anılan planda imar mevzuatı, şehircilik ilkeleri ve planlama esaslarına uygunluk bulunmadığı, söz konusu hukuka aykırılıkların planın genelini etkileyen hususlar olması nedeniyle, davacıya ait taşınmaza getirilen yol kullanım kararı açısından da dava konusu ... tarih ve ... sayılı Trabzon Büyükşehir Belediye Meclisi kararıyla onaylanan 1/5000 ölçekli nazım imar planında hukuka uygunluk, davanın reddi yolundaki İdare Mahkemesi kararında hukuki isabet bulunmadığı, …
 
 …
@@ -149,6 +167,8 @@ Olayda, Trabzon ili, ... ilçesi, ... Mahallesi, ... ada, ... parsel sayılı da
 Davanın reddine dair Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile anılan kararının kaldırılarak yukarıda özetlenen gerekçeyle dava konusu işlemlerin iptali yolundaki temyize konu ... Bölge İdare Mahkemesi .... İdari Dava Dairesinin ... tarih ve E:... K:...sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2020/4395 E., 2024/4271 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1095414900)
 
 Temyize konu kararın usul ve hukuka aykırı olduğu iddiasıyla bozulması gerektiği ileri sürülmektedir.
 
@@ -161,6 +181,8 @@ Yine, Yönetmeliğin 11.maddesinin 1.fıkrasında, "İmar planlarının yapımı
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:...
 
 ## Danıştay 6. D. 2020/8503 E., 2024/3344 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1072348400)
 
 …
 
@@ -180,6 +202,8 @@ Uyuşmazlıkta, ilk aşamada dava konusu işlemlerin iptaline ilişkin ... İdar
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize konu ... İdare Mahkemesinin … tarih ve E:…
 
 ## Danıştay 6. D. 2020/4757 E., 2024/3163 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1072314100)
 
 …
 
@@ -201,6 +225,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2020/5480 E., 2024/3150 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1072314400)
+
 …
 
 … İdare Mahkemesi'nin … tarih ve E:… , K:… sayılı kararı ile; mahallinde yaptırılan keşif ve bilirkişi incelemesi sonucunda hazırlanan bilirkişi raporlarındaki tespitler ile dava dosyasında yer alan diğer tüm bilgi ve belgelerin birlikte değerlendirilmesinden, dava konusu 1/1000 ölçekli uygulama imar planının plan hiyerarşisine uygun olduğu ancak bu plan ile 2013 tarihli nazım imar planında net biçimde önerilen ''vadi boyunca yeşil alan koridorunu" kesintiye uğratacak şekilde "sosyal-kültürel tesis alanının" genişletildiği, gerek sel tehlikesinden sakınım, gerek kent içerisinde doğal, ekolojik koridorların yaşatılabilmesi, gerekse de rüzgar koridorları oluşturarak kentsel çevredeki hava akımının sağlıklı biçimde sağlanabilmesi bakımından yeşil alan halinde korunması gereken vadinin ve dere yatağının söz konusu plan kararı ile sosyal tesis alanıyla kapatılarak yeşil alan sürekliliğinin bozulduğu anlaşıldığından, dava konusu işlemin şehircilik ilkelerine, planlama esaslarına ve kamu yararına aykırı olduğu sonucuna ulaşıldığı gerekçesiyle iptaline karar verilmiştir.
@@ -214,6 +240,8 @@ KARŞI TARAFIN SAVUNMASI : Dosya kapsamında alınan bilirkişi raporunda da dav
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurularının reddi yolundaki temyize konu … Bölge İdare Mahkemesi … İdari Dava Dairesinin … tarih ve E:…
 
 ## Danıştay 6. D. 2020/2383 E., 2024/2517 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1069402300)
 
 …
 

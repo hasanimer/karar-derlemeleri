@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2018/6685 E., 2021/14356 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/735808000)
+
 Zonguldak ili, Kozlu ilçesi, …, …Mevkii, …ada, …parsel sayılı taşınmazın bulunduğu alanda yapılan 1/5000 ölçekli nazım ve 1/1000 ölçekli uygulama imar planı revizyonunun kabulüne dair …tarih ve …sayılı ve anılan karara yapılan itirazın reddine ilişkin …tarih ve …sayılı Kozlu Belediye Meclisi kararlarının ve komşu parselde (davacı tarafından tahminen …ada …parsel olduğu ileri sürülen) yer alan inşaat için düzenlenen yapı ruhsatının iptali istenilmiştir.
 
 …
@@ -46,6 +48,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2021/3643 E., 2021/14193 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/736390300)
+
 Antalya İli, Konyaaltı İlçesi, ... Mahallesi,... ada, ... parsel sayılı taşınmazın imar planında "resmi kurum alanı" olarak ayrıldığı, bugüne kadar kamulaştırılmadığı, taşınmaz üzerindeki mülkiyet dahil tasarruf haklarının kısıtlandığı ve engellendiği, yapılan başvuruya olumlu cevap verilmediği, tasarruf hakkının bu şekilde engellenmesi suretiyle oluştuğu ileri sürülen 4.500.000,00-TL zararın idareye başvuru tarihinden itibaren işleyecek kamu alacaklarına uygulanacak en yüksek faiziyle birlikte tazminine karar verilmesi istenilmiştir.
 
 …
@@ -65,6 +69,8 @@ Bu durumda, İdare Mahkemesince, öncelikle yukarıda yer verilen hususların ne
 Davanın yukarıda özetlenen gerekçeyle kısmen kabulüne kısmen reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2019/20102 E., 2021/13581 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/744674500)
 
 Aydın İli, Didim İlçesi, … Mahallesi, … ada, … parsel sayılı taşınmazda yer alan ve davacı şirketin maliki bulunduğu yapı ile ilgili olarak düzenlenen … tarih ve … numaralı yapı ruhsatının … İdare Mahkemesi'nin … tarih ve E:…, K:… sayılı kararıyla iptal edilmesi üzerine taşınmazın yargı kararı doğrultusunda, Mülga Akbük Belediye Encümeni'nin … tarih ve … sayılı yıkım kararı gereğince 20/01/2016 tarihinde yıkılması neticesinde uğranıldığı iddia olunan, fazlaya ilişkin hakları saklı kalmak kaydı ile 100.000,00-TL zararın (ıslah ile 1.230.772,00-TL) dava tarihinden itibaren işleyecek yasal faiziyle birlikte ödenmesi istenilmiştir.
 
@@ -92,6 +98,8 @@ Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile an�
 
 ## Danıştay 6. D. 2019/12851 E., 2021/11874 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/724855600)
+
 İstanbul ili, Beşiktaş ilçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmazda mevcut binanın projesindeki yükseklik ölçülerinin imar planına eklenmesi ve imar durum belgesi düzenlenmesi hakkında yapılan ... tarih ve ... sayılı başvurunun zımnen reddine ilişkin işlemin iptali istenilmiştir.
 
 …
@@ -112,6 +120,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2021/574 E., 2021/11617 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/731060500)
+
 …
 
 … İdare Mahkemesinin … tarihli, E:… , K:… sayılı kararına karşı yapılan istinaf başvurusunun reddine dair … Bölge İdare Mahkemesi … İdari Dava Dairesince verilen … tarih ve E:… , K:… sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
@@ -129,6 +139,8 @@ Bu durumda; güncel imar durumuna göre taşınmazdaki mülkiyet hakkına ilişk
 Açıklanan nedenlerle, … Bölge İdare Mahkemesi … İdari Dava Dairesince verilen … tarih ve E:… , K:… sayılı kararın BOZULMASINA …
 
 ## Danıştay 6. D. 2020/1336 E., 2021/11025 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/708705700)
 
 …
 
@@ -156,11 +168,15 @@ tarih ve E:…, K:…sayılı karar ve dayandığı gerekçe hukuk ve usule uygu
 
 ## Danıştay 6. D. 2021/6079 E., 2021/10475 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/716257100)
+
 Uyuşmazlık bu çerçevede ele alındığında, Hazine ve Maliye Bakanlığı Özelleştirme İdaresi Başkanlığı tarafından hazırlanan 1/100.000 ölçekli çevre düzeni planı, 1/25.000 ölçekli nazım imar planı, 1/5000 ölçekli nazım imar planı ile 1/1000 ölçekli uygulama imar planı değişikliği işlemleri 2577 sayılı Kanun'un 20/A maddesinde öngörülen ivedi yargılama usulü kapsamına girmekte olup, her ne kadar söz konusu maddede, 30 günlük özel dava açma süresi öngörülmüş ise de; Anayasa'nın 40. maddesi gereğince, kanunlarda özel başvuru yolu ve dava açma süresi öngörüldüğü hallerde bunun ilgililere açıkça ve ayrıca bildirilmesi gerektiği kuşkusuzdur.
 
 Diğer taraftan bu süreler içerisinde dava açılmamış olmakla birlikte, imar planlarının uygulanmasına yönelik bir işlem (parselasyon, ifraz, tevhid, imar durumu vb.) tesis edilmesi halinde, uygulama işlemine karşı yasal dava açma süresi içinde dayanağı imar planlarına karşı da yeniden dava açma hakkı bulunduğu kabul edilmektedir.
 
 ## Danıştay 6. D. 2021/2072 E., 2021/9157 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686962100)
 
 İstanbul İli, Arnavutköy İlçesi, … Mahallesi, … ada, … parsel sayılı taşınmaza ilişkin olarak Arnavutköy Belediye Meclisinin … tarih ve … sayılı kararı ile onaylanan 1/1.000 ölçekli uygulama imar planı değişikliği ile bu plan değişikliği uyarınca verilen yapı ruhsatlarının iptali istenilmiştir.
 
@@ -186,6 +202,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin ... İda
 
 ## Danıştay 6. D. 2019/20345 E., 2021/8643 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/692280600)
+
 İzmir İli, Ödemiş İlçesi, ... Mahallesi, ... ada, …, …, … ve … sayılı parseller ile ... ada, … ve … sayılı parseller ve ... ada, ... sayılı parsellerin maliki olan davacılar tarafından, 3194 sayılı Kanunun 18.maddesi uyarınca parselasyon işlemi yapılması istemiyle 25.03.2013 tarihinde yapılan başvurunun reddine dair ... tarihli, ... sayılı Ödemiş Belediye Başkanlığı işleminin iptali istenilmiştir.
 
 …
@@ -204,9 +222,13 @@ Davanın yukarıda özetlenen gerekçeyle davanın reddine ilişkin .... İdare 
 
 ## Danıştay 6. D. 2019/21428 E., 2021/8496 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/692627600)
+
 Bu durumda, bakılan davanın imar planı değişikliği ile parselasyona ilişkin kısmının temyiz edilemeyerek kesinleştiği yalnızca yapı ruhsat verilmesine ilişkin ... tarihli, ... sayılı Nilüfer Belediye Başkanlığı işleminin temyiz edildiği anlaşıldığından, anılan kararın bu kısmının temyiz edilmesi yukarıda anılan mevzuat hükümleri kapsamında mümkün değildir.
 
 ## Danıştay 6. D. 2019/2178 E., 2021/6486 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/677141800)
 
 Dava konusu işlemlerin iptali yolundaki … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararına karşı yapılan istinaf başvurusunun kabulü ile mahkeme kararının kaldırılmasına, davanın reddine dair … Bölge İdare Mahkemesi … İdari Dava Dairesince verilen … tarih ve E:.., K:… sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
 
@@ -220,6 +242,8 @@ Dosyanın incelenmesinden, dava konusu parsele 1999 yılında yapı ruhsatı ver
 Açıklanan nedenlerle, …Bölge İdare Mahkemesi … İdari Dava Dairesince verilen … tarih ve E:…, K:… sayılı sayılı kararın BOZULMASINA …
 
 ## Danıştay 6. D. 2019/20080 E., 2021/5559 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/677168700)
 
 İstanbul İli, Tuzla İlçesi, … Mahallesi, … pafta, … sayılı parselde ruhsatsız yapı yapıldığından bahisle 3194 sayılı İmar Kanununun 42. maddesi uyarınca yapı sahibi davacıya 227.394,09-TL para cezası verilmesine ilişkin … gün ve … sayılı Tuzla Belediye Encümeni kararının iptali istenilmiştir.
 
@@ -246,6 +270,8 @@ m2 olduğu ve yapının 3/A sınıfı ve grubu değil, 4/A sınıfı ve grubunda
 Yukarıda özetlenen gerekçeyle dava konusu işlemin kısmen iptaline …
 
 ## Danıştay 6. D. 2020/11349 E., 2021/4352 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/668910100)
 
 Antalya İli, Manavgat İlçesi, … Köyü, … Mevkiinde bulunan, … parsel sayılı 591.750 m2 yüzölçümlü taşınmazdan ifrazen oluşan … Mevkii, … sayılı parselde bulunan ve Maliye Bakanlığı Milli Emlak Genel Müdürlüğünün 26/09/1984 tarihli yazısı ile davacı Üniversiteye tahsis edilen 86.000 m2'lik alandaki tesiste davalı idarece gerçekleştirilen yıkım neticesinde uğranıldığı ileri sürülen 416.059,36-TL maddi zararın, eylemin gerçekleştiği tarihten itibaren işletilecek yasal faiziyle birlikte tazmini istenilmektedir.
 

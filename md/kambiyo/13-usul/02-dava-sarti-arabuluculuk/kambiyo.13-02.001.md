@@ -69,6 +69,8 @@ VI.SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlar�
 
 ## Yargıtay 4. HD 2025/14425 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196212900)
+
 Davacı vekili; Van 4. Asliye Hukuk Mahkemesinin 2019/91 Değişik İş sayılı dosyasında müvekkili aleyhine haksız ve hukuka aykırı olarak ihtiyati haciz kararı verildiğini, verilen bu karar doğrultusunda müvekkiline ait şirketin hak ve alacakları ile banka hesaplarına haciz ve bloke işlemi tesis edildiğini, itiraz üzerine ihtiyati haciz kararının hukuka aykırı bulunarak kaldırıldığını, bu haksız ihtiyati haciz sebebiyle müvekkili olduğu şirketin ciddi zararlara uğradığını, şirketin eski sahibi ... hakkında dolandırıcılık ve resmi belgede sahtecilik suçundan Sakarya Cumhuriyet Başsavcılığının 2018/33957 Soruşturma sayılı dosyasında suç duyurusunda bulunulduğunu belirterek fazlaya dair hakları saklı kalmak kaydıyla 25.500,00 TL'nin davalıdan tahsilini talep etmiştir.
 
 …
@@ -89,6 +91,8 @@ Davacı vekilinin tüm temyiz itirazlarının reddi ile temyiz olunan Bölge Adl
 
 ## Yargıtay 11. HD 2025/6320 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181650200)
+
 Davacı vekili dava dilekçesinde; davalı tarafından davacı müvekkil aleyhinde 05.08.2024 tarihinde Tokat İcra Müdürlüğünün 2024/16050 E. sayılı dosyası ile icra takibi başlatılmış olduğunu, ancak davacının takip alacaklısı şahsa böyle bir borcu bulunmadığını, davalı şirket ile herhangi bir ticari alışveriş veya buna benzer bir durumun söz konusu olmadığını, davacı tarafından davalı şirket ve davalı şirket yetkilisi ... aleyhinde dolandırıcılık, hırsızlık iddialarıyla Tokat Cumhuriyet Başsavcılığına suç duyurusunda bulunulduğunu, davalı şirketin tek yetkilisinin ... isimli kişi olduğunu, takibe konu edilen senette alacaklı tarafın davalı şirket, borçluların davacı ve ... olduğunu, takibe konu senetlerin başka bir firmaya verilmek üzere imzalı vaziyette davacının işyerinde muhafaza edildiği esnada ... tarafından bilgi ve rıza dışı alınmış olduğunu, sonrasında ... tarafından doldurularak sahibi olduğu şirkete davacıyı borçlandırılarak haksız kazanç elde etmek istenildiğini, davacı ile davalı şirketin asla bir ticari ilişkisinin söz konusu olmadığını, davalı şirketin tüm ticari defter kayıtları incelendiğinde böyle bir alacağın ve ticaretin varlığına rastlanmayacak olduğunu, davacının
 davalıya herhangi bir borcu bulunmadığını, ileri sürerek müvekkilinin davalıya borçlu olmadığının tespitine ve davalının kötüniyet tazminatına mahkum edilmesine karar verilmesini talep etmiştir.
 
@@ -106,6 +110,8 @@ VI. SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz itirazları
 
 ## Yargıtay 11. HD 2025/4113 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1164357700)
+
 Davacı vekili dava dilekçesinde; müvekkilinin 2021 yılında borçlanma ihtiyacı duyduğunu, davalının toplamda 700.000,00 TL'yi müvekkilinin sahibi olduğu şirketin banka hesabına havale yapmak suretiyle borç para verdiğini ve bu borç karşılığında müvekkilinden 700.000,00 TL miktarlı 22.04.2021 düzenleme tarihli vade kısmı boş olmak üzere 1 adet bono aldığını, taraflar arasındaki anlaşmaya göre söz konusu borcun 2023 yılı içerisinde ödeneceğini ancak davalının vade kısmını anlaşmaya aykırı olarak ve daha fazla faiz alabilmek amacıyla sonradan doldurulduğunu, taraflar arasında herhangi bir ticaret yapılmadığını, borcun ödenme tarihi olarak kararlaştırılan 2023 yılı geldiğinde, davalının talebi üzerine; davacı müvekkilinin icra takibine konu 700.000,00 TL bedelli senede karşılık toplamda davalıya takipten önce 1.310.000,00 TL ödeme yaptığını, icra takibine konu bononun takip tarihinden çok önceki tarihlerde ödenmiş olmasına rağmen davalı tarafından yeterli bulunmadığını ve kötüniyetli olarak tekrar tahsil edilmek üzere takip başlatıldığını, davalının kötüniyetli olduğunu ileri sürerek Konya 12.
 
 …
@@ -121,6 +127,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile bo
 VI. SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2025/3236 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157893900)
 
 Davacı vekili; müvekkili ile davalılardan ... Ltd. Şti.'nin 02.08.2019 tarihinde taşınmaz devri konusunda anlaştıklarını, sözleşmeye istinaden, müvekkiline ait bir adet villanın devredildiğini, kapora olarak 70.000,00 TL'nin elden ödendiğini, kalan tutar için de davalı ...
 
@@ -138,6 +146,8 @@ isteminde bulunmuşlardır.
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 371.maddesi uyarınca davalılar yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2024/9303 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1124488700)
 
 Davacı vekili dava dilekçesinde; takibe konu bononun, müvekkili ile dava dışı ...'nın dava dışı şirkette ortak oldukları dönemde ...'nın şirkete verdiği borç karşılığı teminat olarak tanzim edildiğini, şirket kaşesinin müvekkili ve diğer yetkili tarafından imzalandığını, bononun bilahare ... tarafından davalıya ciro edildiğini, davalının, müvekkili, lehtar ve şirket aleyhine takip başlattığını, haciz işlemleri sırasında müvekkiline dayatılan hisse devri protokolü ile müvekkilinin bila bedel hisselerini dava dışı ...'ya devretmesi karşılığı takipten vazgeçilmişse de, aynı bonoya dayanılarak muvazaalı olarak bu sefer sadece müvekkili aleyhine takip başlatıldığını, müvekkilinin şirket kaşesi üzerinde şirket temsilcisi olarak tek imzası dışında başkaca imzasının, dolayısıyla aval durumunun olmadığını, borcun şirkete ait olduğunu, kefalete dair imzasın kaydın bonoya sonradan yazıldığını, dava dışı ... tarafından, davalıya yapılan cironun gerçek bir borca yönelik olup olmadığının araştırılması gerektiğini, icra dosyalarındaki sürecin muvazaa iddialarını ortaya koyduğunu, davalının bahsettiği 15.05.2018 tarihli sözleşmedeki imzanın müvekkiline ait olmadığını, kaldı ki müvekkilinin kefil
 olarak göründüğü sözleşmenin, kefalete ilişkin 6098 sayılı Türk Borçlar Kanunu hükümlerine aykırı olduğunu ileri sürerek, müvekkilinin Balıkesir İcra Müdürlüğünün 2020/318 sayılı dosyasındaki takipten dolayı borçlu olmadığının tespiti ile kötü niyet tazminatına karar verilmesini talep etmiştir.
@@ -161,9 +171,13 @@ Menfi tespit davasının konusunun, para alacağına ilişkin olması nedeniyle 
 
 ## Yargıtay 11. HD 2024/6421 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1089252600)
+
 A.İstanbul Bölge Adliye Mahkemesi 12. Hukuk Dairesinin 15.09.2023 tarihli, 2023/1753 E. ve 2023/l357 K. sayılı kararında; "...Somut olayda itirazın alacaklıya tebliğine ilişkin bir belge olmamakla birlikte, davacı vekili tarafından açılacak itirazın iptali davasına esas olmak üzere arabulucuya başvurulduğundan davacıya itirazın en geç arabulucuya başvuru tarihi itibariyle tebliğ edildiğinin kabulü gerekir. Arabuluculuk tutanağında "ticari satımdan kaynaklanan Silivri İcra Müdürlüğünün 2021/3710 esas sayılı dosyasında başlatılan kambiyo senetlerine ilişkin ilamsız icra takibine itiraz edilmesi üzerine itirazın iptali ve icra inkar tazminatına ilişkindir." yazılıdır. Arabuluculuk anlaşamama tutanağının tarihi 03.12.2021, davanın açılış tarihi 23.05.2023 tarihi olup dava tarihine kadar 1 yıllık hak düşürücü geçmiştir. Hak düşürücü süre içinde açılmadığı gerekçesi ile davanın reddine karar verilmesinde isabetsizlik bulunmamıştır..." denilerek, …
 
 ## Yargıtay 11. HD 2023/797 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/920655900)
 
 Davacılar dava dilekçesinde; davalıların murisi ...'e aralarındaki sözleşmeye istinaden verilen kum, çimento, demir, kireç, tuğla malzemelerin bedelinin davalıların murisi tarafından peşin ödenmesi nedeniyle aralarında 04.12.2012 vade 09.11.2012 tanzim ve 129.500,00 TL bedelinde bir adet kambiyo senedi düzenlendiğini, kambiyo senedinin karşılığı edimlerini yerine getirdiklerini, senet bedelsiz kalmasına rağmen davalılar tarafından aleyhlerine icra takibi başlatıldığını belirterek borçlu olmadıklarının tespitine ve Konya 8. İcra Müdürlüğünün 2012/11069 sayılı dosyasında takibe konulan senedinin iptali ile inkâr tazminatına karar verilmesini talep etmiştir.
 
@@ -176,6 +190,8 @@ Dava, kambiyo senedinden dolayı borçlu olunmadığının tespiti istemine ili�
 Yapılan yargılama ve saptanan somut uyuşmazlık bakımından uygulanması gereken hukuk kuralları gözetildiğinde İlk Derece Mahkemesince verilen kararda bir isabetsizlik olmadığının anlaşılmasına göre yapılan istinaf kanun yolu başvurusunun HMK 353/b-1 maddesi uyarınca Bölge Adliye Mahkemesi kararının usul ve yasaya uygun bulunmasına, 6102 sayılı Yasa'nın 5/a maddesinde getirilen düzenlemenin dava çeşidine ilişkin olmayıp madde metninde de açıkça ifade edildiği üzere dava konusuna ilişkin olmasına, menfi tespit davalarının da konusu itibariyle bir alacağın tahsiline ilişkin bulunmasına göre davalı vekilinin temyiz isteminin reddi ile Bölge Adliye Mahkemesi kararının onanmasına karar verilmesi gerekirken yazılı gerekçe ile bozulmasına ilişkin sayın çoğunluk görüşüne karşıyım.
 
 ## Yargıtay 11. HD 2022/8477 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/868142800)
 
 Davacı vekili, müvekkili aleyhine yapılan takibin hukuki dayanaktan yoksun bulunduğunu, davalıya bir borcun bulunmadığını, ödemelerin tamamının yapılmasına rağmen ağır kusurlu biçimde senedin takibe konu edildiğini belirterek menfi tespit isteminin kabulü ile davalı aleyhine kötüniyet tazminatına karar verilmesini ve ayrıca takibin durdurulması yönünde tedbir kararı verilmesini talep etmiştir.
 
@@ -193,6 +209,8 @@ Yapılan yargılama ve saptanan somut uyuşmazlık bakımından uygulanması ger
 
 ## Yargıtay 11. HD 2022/1020 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/740346800)
+
 Davacı vekili, taraflar arasında imzalanan sözleşme gereğince, davacı şirketin davalı şirkete yapacağı işe karşılık çekler verdiğini, ancak davalının sözleşmeden kaynaklanan edimini yerine getirmediğini ve çeklerin bu nedenle bedelsiz kaldığını belirterek çeklerden dolayı borçlu olmadığının tespitine karar verilmesini talep etmiştir.
 
 …
@@ -209,6 +227,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz isteminin kab
 
 ## Yargıtay 11. HD 2021/5698 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/696136500)
+
 İlk Derece Mahkemesince, arabuluculuğa başvurulmadan dava açıldığı gerekçesiyle, TTK'nın 5/A ve Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun 18/A-2 maddesi göndermesi ile HMK'nın 114/2 ve 115/2 maddeleri uyarınca dava şartı yokluğu nedeniyle usulden reddine karar verilmiştir.
 
 …
@@ -222,6 +242,8 @@ Yapılan yargılama ve saptanan somut uyuşmazlık bakımından uygulanması ger
 
 ## Yargıtay 11. HD 2021/4366 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/670743800)
+
 İlk Derece Mahkemesince, 6102 sayılı Türk Ticaret Kanunu 5/A-1 maddesi ve 6325 sayılı Arabuluculuk Kanunu'nun 18/A maddesi gereği, arabuluculuğa başvurmadan dava açılmış olduğu gerekçesiyle dava şartı yokluğu nedeniyle davanın usulden reddine karar verilmiştir.
 
 …
@@ -233,6 +255,8 @@ Bölge Adliye Mahkemesince, somut uyuşmazlıkta, davanın kambiyo senedine daya
 SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz isteminin kabulü ile İlk Derece Mahkemesince verilen karara yönelik istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının BOZULARAK KALDIRILMASINA …
 
 ## Yargıtay 11. HD 2020/1093 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/587320700)
 
 Davacı vekili, keşidecisi ...Plastik İnşaat Yapı Malzemeleri San. ve Tic. Ltd. Şti, çek numarası ... , çek seri nosu UE 0327720 nolu, ...
 
@@ -251,6 +275,8 @@ Davada diğer talep olan davacının çek nedeniyle davalıya borçlu olmadığ�
 SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile, İlk Derece Mahkemesince verilen karara yönelik istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının BOZULARAK KALDIRILMASINA …
 
 ## Yargıtay 19. HD 2020/805 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/588703500)
 
 Davalı-alacaklı tarafından var olduğu savunulan bir hukukî ilişkinin var olmadığının tespiti için davacı-borçlu tarafından açılan davaya, menfi tespit davası denilmektedir. Borçlu, icra takibinden önce veya sonra menfi tespit davası açabilir.
 

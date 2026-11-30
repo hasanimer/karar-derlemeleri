@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2016/1548 E., 2020/10861 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/782804100)
+
 Temyize konu kararda; dava dosyasındaki mevcut bilgi ve belgeler ile mahallinde yaptırılan keşif ve bilirkişi incelemesi neticesinde hazırlanan bilirkişi raporunun birlikte değerlendirilmesinden; plan hükümlerine ilişkin değerlendirmede;
 “Bu plan kapsamındaki alanlarda ihtiyaç olması halinde, güvenlik, resmi-idari, sağlık, eğitim vb. sosyal donatı alanları, kentsel yeşil-rekreasyon, su deposu, trafo, arıtma tesisleri, teknik altyapı alanları, çevre kirliliğinin önlenmesi amacı ile kent veya bölgeye yönelik her türlü atık bertaraf tesisleri ve bunlarla entegre geri kazanım tesisleri, karayolu, denizyolu, enerji üretimi ve iletimine ilişkin kullanımlar için bu planın koruma, gelişme ve planlama ilkeleri doğrultusunda ilgili mevzuat, kurum ve kuruluşların görüşleri dikkate alınarak, çevre düzeni planı değişikliğine gerek olmaksızın, alt ölçekli imar planlarında düzenleme yapılabilir ve onaylanabilir.” şeklinde olan 4.15 sayılı plan hükmünde listelenen (sosyal donatı alanı, idari tesis alanı, entegre geri kazanım tesisi, karayolu, denizyolu gibi) bazı fonksiyonların turizm merkezi olarak gelişmesi istenen ve doğal niteliği gereği koruma hedefleri doğrultusunda ele alınması gereken bir alan için kullanım yoğunluğunu artırıcı olduğu, diğer taraftan, sosyal donatı alanı, rekreasyon alanı, teknik altyapı tesisi gibi fonksiyonların da çevre düzeni planı ölçeğinde karar verilmesi gerekli fonksiyonlar olarak
 değerlendirildiğinden 4.15 sayılı plan hükmünün planlama esasları ve kamu yararına uygun olmadığı, özel hükümler bölümü altında turizm tesis alanlarının yapılaşma koşullarını “Golf tesisi yapılması halinde E:0.05’tir” şeklinde belirleyen 5.2. sayılı plan hükmünün, … Turizm Merkezi’nin içerisinde golf tesislerinin yerinin net olarak belirlenmediği ve plan tekniğinde gösterim olarak belirtilmediği dikkate alındığında planlama esasları ve kamu yararına aykırı olduğu sonucuna varılmıştır.
@@ -41,6 +43,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize 
 
 ## Danıştay 6. D. 2016/9290 E., 2020/9889 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/634793100)
+
 Temyize konu kararda; dosyanın ve yerinde yaptırılan keşif ve bilirkişi incelemesi sonucunda düzenlenen raporun birlikte değerlendirilmesinden …
 
 \- Bilirkişi raporunda; dava konusu alanın 1/5000 ölçekli nazım imar planında "park alanı" kullanımı ile YUO rumuzlu "yerleşime uygun olmayan alan" lejantında kaldığı, 1/1000 ölçekli uygulama imar planında ise "rekreasyon alanı" kullanımı ile "yerleşime uygun olmayan alan" lejant bölgesi içinde yer aldığı, dava konusu parselin üzerinde kısmen yapı bulunmadığı, kısmen istinat duvarı ve düzenlenmiş yeşil alan içinde kaldığı, parselin önceki uygulama imar planında da büyük oranda açık-yeşil alan sosyal donatı alanı içinde kalmakla birlikte az bir kısmının komşuluğundaki birkaç parselle birlikte konut alanı kullanımında olduğu ancak dava konusu yeni uygulama imar planında tamamının (yerleşime uygun olmayan alan (YUO) dışında kalan kısımlar) rekreasyon lejantı içine alındığı, YUO alanlar dışında kalan söz konusu parsel ve komşuluğunda yer alan parsellerin yüz ölçümlerinin küçüklüğü, parsel derinliklerinin dar olması gibi nedenler ile önceki imar planında tek cepheli yapı adasının oluştuğu ve kuzey yönünden YUO alan ile rekreasyon alanına sınırı olduğu dikkate alındığında söz konusu parselin tamamının rekreasyon alanı lejantı içine alınmasının rekreasyon alanını bütünlüğü ve konut
@@ -51,6 +55,8 @@ alanlarının güvenliği nedeniyle şehircilik ilkeleri yönünden uygun olduğ
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin temyize konu ... İdare Mahkemesinin ... tarih ve E: ..., K: ... sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2013/9073 E., 2020/2277 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/677083500)
 
 Dava konusu işlemin aşağıda ayrıntısı yazılı nedenlerle şehircilik ilkelerine, planlama esaslarına ve kamu yararına aykırılık bulunmadığı ileri sürülerek iptaline karar verilmesi gerektiği ileri sürülmektedir.
 
@@ -68,6 +74,8 @@ Diğer açılardan DAVANIN REDDİNE …
 
 ## Danıştay 6. D. 2012/7445 E., 2017/11743 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1075354800)
+
 Dava konusu işlemde şehircilik ilkelerine, planlama esaslarına ve kamu yararına aykırılık bulunmadığı ileri sürülerek davanın reddi gerektiği savunulmaktadır.
 
 …
@@ -80,6 +88,8 @@ Bilirkişi Kurulumuz, çevresel etkileri olabilecek sanayi alanı ile etkileri o
 Açıklanan nedenlerle, dava konusu Zonguldak-Bartın-Karabük planlama bölgesi 1/100.000 ölçekli Çevre Düzeni Planının Filyos Vadisinin belirlenen bölgesel çalışma alınına ilişkin kısmının ve Bartın İlinde belirlenen bölgesel çalışma alanına ilişkin kısmının iptaline; aşağıda dökümü yapılan toplam 5.640 …
 
 ## Danıştay 6. D. 2007/7095 E., 2009/8894 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18422300)
 
 …
 

@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 12. HD 2012/21780 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/61197800)
+
 Kural olarak zamanaşımı kimin hakkında gerçekleşirse onun hakkında sonuç doğurur. İncelenen icra dosyasında borçlu I,..M..,,,.T,,.. İ,,c S,. L,.. hakkında çeke dayalı olarak kambiyo senetlerine mahsus haciz yolu ile yapılan takipte, takibin kesinleşmesinden sonraki dönemde 17.02.2010 tarihinde yapılan takip işleminin, şikayetçi borçlu ile bir ilgisinin bulunmadığı, borçlu hakkında 05.05.2009 - 14.09.2009 - 25.06.2010 tarihlerinde zamanaşımını kesen işlemlerin yapıldığı, 14.09.2009 tarihi ile 25.06.2010 tarihleri arasında ise TTK'nun 726. maddesinde belirtilen 6 aylık zamanaşımı süresinin dolduğu anlaşılmaktadır.
 
 …
@@ -30,6 +32,8 @@ Kural olarak zamanaşımı kimin hakkında gerçekleşirse onun hakkında sonuç
 SONUÇ :Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK.'nun 366. ve HUMK.'nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2012/19919 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/59344900)
 
 Başvuru, bu hali ile İ.İ.K.'nun 170/b maddesinin göndermesi ile aynı Kanunun 71/2 ve 33/a maddelerine dayalı olarak takibin kesinleşmesinden sonraki dönemde zamanaşımının oluşması nedeniyle icranın geri bırakılması talebine ilişkindir.
 
@@ -41,6 +45,8 @@ SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yu
 
 ## Yargıtay 12. HD 2012/18354 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/61373000)
+
 10.07.2009 vadeli, keşidecisi C.A lehtarı itiraz eden borçlu olan bonoya dayalı olarak yapılan kambiyo senetlerine mahsus haciz yoluyla takipte, borçlu cirantalar hakkındaki zamanaşımının 1 yıl olup takip tarihine göre bu sürenin dolduğundan bahisle itiraz edildiği, mahkemece borçlunun senette lehtar olup TTK’nun 642.maddesine göre keşidecinin protesto edilmediği gerekçesiyle takibin iptaline karar verildiği görülmektedir.
 
 Takip dosyasının incelenmesinde; takibe konu senedin Ankara 10.Noterliği’nin 14.07.2009 tarihli protesto belgesine göre, keşidecinin süresinde protesto edildiği anlaşılmakla, mahkemenin gerekçesi doğru değildir. Ancak vade tarihinin 10.07.2009 olup takibin ise 23.06.2011 tarihinde yapıldığı dikkate alındığında TTK’nun 690.maddesi göndermesiyle uygulanması gereken aynı kanunun 661/2 maddesine göre 1 yıllık zamanaşımı süresi gerçekleşmiştir.Mahkemece istemin bu nedenle kabulü gerekirken yazılı gerekçe ile kabulü doğru olmadığı gibi zamanaşımı itirazının kabulü ile takibin durdurulmasına karar verilmesi (İİK.169/a-4 md.) gerekirken yazılı gerekçe ile takibin iptali yönünde hüküm tesisi isabetsizdir.
@@ -48,6 +54,8 @@ Takip dosyasının incelenmesinde; takibe konu senedin Ankara 10.Noterliği’ni
 SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenle İİK. 366 ve HUMK.’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2012/16219 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/60175100)
 
 Borçlunun İİK.nun 169. maddesine dayanan 05.07.2011 tarihli başvurusunda takip konusu bononun zamanaşımına uğradığı ileri sürülmektedir.
 
@@ -59,6 +67,8 @@ SONUÇ :Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yuk
 
 ## Yargıtay 12. HD 2012/15745 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/59720300)
+
 Alacaklı tarafından Konya 5. İcra Müdürlüğünün 2005/3745 sayılı takip dosyası ile bonoya dayalı olarak kambiyo senetlerine mahsus haciz yolu ile icra takibi yapıldığı, takibin kesinleşmesinden sonra borçlunun diğer itiraz ve şikâyetlerinin yanında zamanaşımı iddiası ile icra mahkemesine başvurduğu görülmüştür. Takibin kesinleşmesinden sonra alacağın zamanaşımına uğradığı iddiasının yasal dayanağı İİK’ nun 71. maddesi olup, bu maddeye göre ise yapılacak zamanaşımı iddiası her hangi bir süreye tabi değildir.
 
 …
@@ -67,12 +77,16 @@ SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukar
 
 ## Yargıtay 12. HD 2012/15249 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/59266700)
+
 Somut olaya bakıldığında, İhtiyati haciz kararı alınarak çekten doğan alacak nedeniyle kambiyo senetlerine mahsus haciz yolu ile 17.09.2009 tarihinde takip yapıldığı, ödeme emrinin borçlunun adresi tespit edilemediğinden tebliğ edilemediği, alacaklı tarafından 04.11.2009 tarihinde borçlunun İstanbul şubesi kapatıldığı için Ankara'daki adresinin tespiti için Ankara Ticaret Sicil Memurluğu'na müzekkere yazılmasını istediği, bu tarihten yine alacaklının 10.05.2010 tarihli Patent Enstitüsüne tezkere yazılması talebini içerir müzekkeresini dosyaya ibraz ettiği tarihe kadar dosyada başkaca herhangi bir işlem yapılmadığı anlaşılmakla, TTK.nun 726. ve 730. maddesi göndermesi ile 662. ve 663. maddelerine göre 6 aylık zamanaşımı süresi dolduğu anlaşılmıştır.
 Mahkemece dosyada borçluya tebliğ edilmiş herhangi bir ödeme emri olmadığı için zamanaşımı itirazı takip öncesine ilişkin olduğundan takip kesinleşmeden önce 04.11.2009 ile 10.05.2010 tarihleri arasında dosya ihmal edildiği anlaşılmakla İİK'nun 169/a maddesinin 5. fıkrası gereğince, takibin durdurulmasına karar vermek gerekirken, yanılgılı değerlendirme ile borçluya ödeme emrinin 30.10.2009 tarihinde tebliğ edildiği; takip kesinleştikten sonra 04.11.2009 ile 14.05.2010 tarihleri arasında dosya ihmal edildiği gerekçesi ile zamanaşımı itirazının kabulü ile İİK.nun 7112 göndermesi ile İİK.nun 33/a maddesi uyarınca icranın geri bırakılmasına karar verilmesi isabetsiz olup, kararın bozulması gerekir ise de sonuçta istem kabul edildiğinden ve yapılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması yoluna gidilmiştir.
 
 SONUÇ: Alacaklının temyiz itirazlarının kısmen kabulü ile İstanbul l. İcra Hukuk Mahkemesi'nin 19.07.2011 tarih ve 2011/718 E - 2011/806 K sayılı kararının hüküm bölümünün 1 numaralı bendindeki "icranın geri bırakılmasına" sözcüklerinin silinmesine, yerine "takibin durdurulmasına" sözcüklerinin yazılmasına, kararın düzeltilmiş bu şekliyle İİK 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA)
 
 ## Yargıtay 12. HD 2012/14652 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/58617200)
 
 Somut olayda, takibe konu çeklerin keşide yerinin İstanbul ödeme yerinin ise Batman olduğu görülmektedir. Bu durumda, TTK.nun 726.maddesine göre zamanaşımı hesabında yukarıda belirtilen madde gereğince, keşide edildiği yerden başka bir yerde ödeneceğinden bir aylık ibraz müddeti dikkate alınması gerekmektedir. Mahkemece, bu husus göz ardı edilerek on günlük ibraz müddeti esas alınarak zamanaşımının değerlendirilmesi doğru değil ise de, sonuç olarak istem kabul edildiğinden bu husus bozma nedeni yapılmamıştır.
 
@@ -84,6 +98,8 @@ SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile İstanbul 3.İ
 
 ## Yargıtay 12. HD 2012/12984 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/60725600)
+
 TTK.nun 726. maddesi gereğince, hamilin; cirantalarla keşideci ve diğer çek borçlularına karşı haiz olduğu müracaat hakları ibraz müddetinin bitiminden itibaren altı ay geçmekle müruruzamana uğrar. İİK.nun 168/5 maddesi gereğince, borçlu, alacağın zaman aşımına uğradığı itirazını sebepleri ile birlikte beş gün içinde icra mahkemesine bir dilekçe ile bildirerek itiraz edebilir. Zamanaşımına uğramış olan kambiyo senedi bu niteliğini kaybetmeyeceğinden, bu tür senede dayalı takiplerde, borçluya örnek 7 ödeme emri değil, 10 örnek ödeme emri gönderilmesi gerekir ve icra müdürü takip konusu senedin zamanaşımına uğradığından bahisle borçluya örnek 10 ödeme emri göndermekten kaçınamaz( Talih Uyar İcra ve İflas Kanunu Şerhi El Kitabı sy 2248 dip not. 74 de belirtilen 12.HD 4.3.1997 t. 1987/2402- 26.2.1996 t. 2210/2383).
 Aksi düşüncenin kabulü halinde, zamanaşımına uğrayan senedin kambiyo vasfını kaybettiği kabul edilir ise İİK.nun 170/a maddesi gereğince İcra mahkemesi müddetinde yapılan şikayet veya itiraz dolayısıyla, usulü dairesinde kendisine intikal eden işlerde takibin müstenidi olan kambiyo senedinin bu vasfı haiz olmadığı hususunu re'sen nazara alarak bu fasla göre yapılan takibi iptal etmesi gerekir. Oysaki bu husus borçlu tarafın şikayeti üzerine icra mahkemesinin görevi içindedir. Kaldı ki TTK.nun 730. maddesi yollaması ile çekler hakkında da uygulanan TTK.nun 662. maddesinde, Müruruzaman; dava açılması, takip talebinde bulunulması, davanın ihbar edilmesi veya alacağın iflas masasına bildirilmesi sebepleriyle kesilir hükmü yer almaktadır. Zamanaşımına uğrayan çekin kambiyo vasfını yitirdiğinin kabulü halinde dahi icra müdürlüğünce çeklerin ibraz edildiği tarihten takip tarihine kadar zamanaşımını kesen sebeplerin bulunup bulunmadığının tespiti de mümkün değildir.
 
@@ -93,11 +109,15 @@ SONUÇ :Şikayetçinin temyiz itirazlarının kabulü ile mahkeme kararının yu
 
 ## Yargıtay 12. HD 2012/11262 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/59240000)
+
 Borçlu hakkında bonoya dayalı olarak başlatılan kambiyo senetlerine mahsus haciz yolu ile takipte, adı geçene ödeme emrinin 30.05.2007 tarihinde tebliğ edildiği ve takibin kesinleştiği; ancak 13.12.2007 tarihinden itibaren 30.03.2011 tarihine kadar zamanaşımını kesen herhangi bir işlem yapılmadığından bonolara ilişkin TTK.nun 690. maddesi yollamasıyla 661. maddesindeki 3 yıllık zamanaşımı süresinin gerçekleştiği görülmektedir. Aynı yasanın 662.maddesinde yazılı zamanaşımını kesen sebepler oluşmadığı gibi, açığa imzanın kötüye kullanılması ve tehdit suçlarından dolayı asliye ceza mahkemesinde açılan ceza davasının TTK'nun 662. maddesinde belirtilen zamanaşımını kesen davalardan olmadığı gözetilerek mahkemece şikayetin kabulüne karar verilmesi gerekirken reddine karar verilmesi isabetsizdir.
 
 SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2012/9519 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/58417900)
 
 Alacaklının kambiyo senetlerine mahsus haciz yoluyla hakkında başlattığı takipte lehdar ve ciranta konumunda olan adı geçen takip borçlularının takibin kesinleşmesinden sonra İİK'nun 71/son maddesi koşullarında icra mahkemesine yaptığı başvuruda mahkemece İİK'nun 71/son maddesi göndermesiyle aynı Kanun'un 33/a maddesi nedeniyle icranın geri bırakılmasına karar verilmesi yerinde ise de (TTK.726.mad.) icra kefili oldukları ve örnek 4-5 icra emri tebliğ suretiyle haklarında takip yapıldığı incelenen icra dosyasından anlaşılmıştır.
 
@@ -106,6 +126,8 @@ Alacaklının kambiyo senetlerine mahsus haciz yoluyla hakkında başlattığı 
 SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2012/8394 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/61527000)
 
 Kambiyo senetlerine mahsus haciz yolu ile başlatılan takibin kesinleşmesinden sonraki dönemde zamanaşımının oluşması halinde mahkemece, takibin şekline göre İİK.nun 170/b maddesi göndermesi ile olayda uygulanması gerekli 71/2 ve 33/a maddeleri gereğince icranın geri bırakılmasına karar verilir. Bu başvuru şikayet niteliğinde olup süreye tabi değildir.
 
@@ -117,6 +139,8 @@ SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile Serik İcra Hu
 
 ## Yargıtay 12. HD 2012/8152 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/61552200)
+
 İcra mahkemesince, bonoda tanzim yerinin yazılı olmadığına yönelik şikayet keşidecinin adı yanında tanzim yerinin yazılı olması sebebiyle yerinde görülmeyerek reddedilmiş ise de, şikayetçi borçlu hakkında 01.10.2003 tarihinden 25.10.2010 tarihine kadar herhangi bir işlem yapılmadığından bahisle bu konuda şikayet ve itirazda bulunulmadığı halde, İİK.nun 170/a-2. maddesi gereğince şikayetin bu nedenle kabulüne karar verildiği görülmektedir.
 
 İİK'nun 170/a maddesi gereğince; icra mahkemesi, müddetinde yapılan şikayet ve itiraz dolayısıyla, usulü dairesinde kendisine intikal eden işlerde takibin müstenidi olan kambiyo senedinin bu vasfı haiz olmadığı veya alacaklının kambiyo hukuku mucibince takip hakkına sahip bulunmadığı hususlarını re'sen nazara alarak bu fasla göre yapılan takibi iptal eder. Borçlunun İİK'nun 168. maddesinde yazılı yasal 5 günlük sürede borca yada imzaya itiraz etmesi veya zamanaşımı itirazında bulunması durumunda, takip konusu belgenin kambiyo senedi vasfını haiz olmadığının veya alacaklının kambiyo senetlerine özgü yol ile takip hakkının bulunmadığının tespit edilmesi halinde, diğer itiraz nedenleri incelenmeksizin İİK'nun 170/a maddesi uyarınca re'sen takibin iptaline karar verilmesi gerekir. Dolayısıyla kambiyo senetlerine mahsus yolla yapılan icra takibinde takibin kesinleşmesinden önce alacağın zamanaşımına uğradığına yönelik itiraz, İİK'nun 168/5. maddesi kapsamında olup, bu maddeye göre itiraz beş günlük sürede yapılmalıdır.
@@ -127,6 +151,8 @@ SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yu
 
 ## Yargıtay 12. HD 2012/7937 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/61299200)
+
 Alacaklı tarafından, borçlu Ş,,K, hakkında çeke dayalı kambiyo senetlerine mahsus haciz yolu ile icra takibine başlandığı, borçlu adına çıkarılan örnek 10 numaralı ödeme emrinin adı geçene 05.04.2011 tarihinde tebliğ edildiği ve borçlu vekilinin 13.04.2011 tarihinde çeklerin zamanaşımına uğradığını ileri sürerek icra mahkemesine başvurduğu görülmüştür. Takip borçlusunun dayanak çeke yönelik zamanaşımı iddiası bu durumda, İİK'nun 168/5. maddesine dayalı takibin kesinleşmesinden önceki döneme ilişkin zamanaşımı itirazı niteliğindedir.
 
 Bu durumda, itiraz hakkında İİK'nun 169/a maddesi uygulanması gerekip, anılan maddenin 5. fıkrasına göre; "İtirazın kabulü kararı ile takip durur". Mahkemece, borçlunun, zamanaşımı itirazı kabul edildiğine göre, İİK'nun 169/a-5. maddesi uyarınca takibin durdurulması yerine, icranın geri bırakılmasına karar verilmesi isabetsiz olup, hükmün bu nedenle bozulması gerekmekle beraber anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından, mahkeme kararının düzeltilerek onanması yoluna gidilmiştir.
@@ -135,11 +161,15 @@ SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile Samsun 1. İcr
 
 ## Yargıtay 12. HD 2012/7914 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/61284300)
+
 Mahkemenin de kabulünde olduğu gibi icra takibinin kesinleştiği tarihten yenileme tarihine kadar TTK.nun m.661/1.maddesinde öngörülen 3 yıllık zamanaşımı süresi geçtiğine göre İİK.nun 170-b maddesi göndermesiyle kambiyo senetlerine mahsus haciz yoluyla takipler hakkında da uygulanması gereken aynı kanunun 71 ve 33-a maddesi ayıranca icranın geri bırakılmasına karar verilmesi gerekirken yazılı şekilde hüküm tesisi isabetsiz ise de temyiz edenin sıfatı nazara alınarak aleyhe bozma yasağı nedeniyle bu husus bozma nedeni yapılmamıştır.
 
 SONUÇ : Alacaklının temyiz itirazlarının reddi ile mahkeme kararının yukarıda yazılı nedenlerle İİK. 366 ve HUMK.’nun 438. maddeleri uyarınca (ONANMASINA)
 
 ## Yargıtay 12. HD 2012/7200 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/60704000)
 
 Kambiyo senetlerinde zamanaşımı yönünden aslolan senedin vasfı (adı) ve takip şekli değil, unsurlarının tam olup olmadığıdır. Örneğin alacaklının kambiyo senedi vasfında olmayan senede dayanarak kambiyo senetlerine özgü yol ile takip yapması, TTK'nun 690. maddesi göndermesiyle bonolarda da uygulanması gereken aynı Kanun'un 661. maddesinin uygulanması sonucunu doğurmaz. Bir başka anlatımla, esasen unsurları eksik senet için, kambiyo senetlerine özgü yol ile takip yapılamaz ise de, süresinde itiraz edilmemiş olmakla takip kesinleşse dahi, uygulanacak zamanaşımı süresi B.K.'nun125. maddesinde öngörülen 10 yıllık zamanaşımı süresidir (Aynı ilke diğer kambiyo senetleri yönünden de geçerlidir. ) .
 
@@ -148,6 +178,8 @@ Somut olayda, takip dayanağı bonolarda keşide yeri bulunmayıp, TTK'nun 688. 
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 11. HD 2012/5656 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1057807500)
 
 Davacı vekili, davalı banka müşterisi ... tarafından keşide edilen 23.07.2005 tarihli ve 7.350,00 TL bedelli çeki ciro yoluyla...'den aldığını, çekin karşılığının olmadığını, çeke dayalı olarak Bursa 4. İcra Md. nezdinde icra takibine konu edildiğini, keşideci ...'in imzasını inkar etmesi üzerine Bursa 3. İcra Hukuk Mahkemesinde takibin iptal edildiğini, Bursa 4.
 
@@ -166,17 +198,23 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin 
 
 ## Yargıtay 12. HD 2012/5521 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/63871000)
+
 Alacaklı tarafından borçlular hakkında kambiyo senetlerine mahsus haciz yolu ile icra takibine geçilmiş ve örnek (10) nolu ödeme emri borçlu.... Şti.ne 01.02.2011 tarihinde tebliğ edilmiştir. Borçlunun 07.02.2011 tarihli icra mahkemesine başvurusu, İİK.nun 169/a maddesinde yer alan takibin kesinleşmesinden önce takip dayanağı çekin zamanaşımına uğradığına yöneliktir. Borçluya ilk çıkarılan ödeme emrinin tebliğ tarihi olan 06.09.2009 tarihinden, haciz talep tarihi olan 13.07.2010 tarihine kadar muteriz borçlu yönünden herhangi bir işlem yapılmadığından, çeklere ilişkin TTK.nun 726.maddesindeki 6 aylık zamanaşımı süresi gerçekleşmiştir. Takipte, TTK.nun 730/18. maddesinde belirtilen zamanaşımını kesen sebepler oluşmadığı gibi, ilk ödeme emrinin tebliği üzerine borçlunun icra mahkemesine yetki itirazında bulunmasının, zamanaşımını kesen sebeplerden olmadığı gözetilerek, mahkemece zamanaşımı itirazının kabulü yerine reddine karar verilmesi isabetsizdir.
 
 SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2012/4728 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/62464700)
+
 TTK'nun 726. maddesi hükmüne göre hamilin keşideci ve diğer çek borçlularına karşı haiz olduğu müracaat hakları ibraz müddetinin bitiminden itibaren 6 ay geçmekle zamanaşımına uğrar. Anılan çekler yönünden yasada belirlenen süre geçmiş bulunduğundan zamanaşımı süresi dolmuştur. Bu durumda ise İİK'nun 169/a/2,5 fıkraları gereği itirazın kabulüne takibin durdurulmasına karar verilmesi gerekirken "takibin iptali" yönünde hüküm tesisi isabetsiz ve bozmayı gerektirir ise de bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden hükmün bu bölümünün düzeltilerek onanması yoluna gidilmiştir.
 
 SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile Çaycuma İcra Hukuk Mahkemesinin 18.03.2011 tarih ve 2010/209 E., 2011/47 K. sayılı kararının hüküm bölümünün 2. fıkrasında yer alan "borçlu hakkında yapılan takibin iptaline" sözcüklerinin karar metninden çıkarılmasına …
 
 ## Yargıtay 12. HD 2012/3834 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/61389000)
 
 Alacaklı tarafından borçlu hakkında çeke dayalı olarak kambiyo senetlerine mahsus haciz yolu ile başlatılan icra takibinin kesinleşmesinden sonra, borçlular tarafından, TTK'nun 726.maddesi hükmü uyarınca 6 aylık zamanaşımı süresinin dolduğu ileri sürülerek zamanaşımının gerçekleşmesi nedeniyle İİK'nun 71 ve 33-a maddeleri hükmü uyarınca icra mahkemesinden icranın geri bırakılmasına karar verilmesi istenmiştir.
 
@@ -212,6 +250,8 @@ Somut olayda davacı kambiyo senedine dayalı olarak davalı hakkında başlatı
 
 ## İstanbul BAM 37. HD 2025/1546 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1147233000)
+
 K A R A R Dava, itirazın iptali talebine ilişkindir. Bakırköy 14. Asliye Hukuk Mahkemesince, "...Görev kamu düzenine ilişkin olduğundan mahkemece re'sen gözetilmelidir. Bu durumda, davanın mutlak ticari dava nitelinde olduğu anlaşılmakla, davanın Asliye Ticaret Mahkemesinde görülüp sonuçlandırılması gerektiği..." gerekçesiyle görevsizlik kararı verilmiştir. Bakırköy 5. Asliye Ticaret Mahkemesi ise, "...tarafların tacir olmadığı, takibin ve davanın dayanağı zamanaşımına uğramış bono yönünden ilamsız takip başlatıldığı anlaşılmıştır. Eldeki davanın kambiyo vasfını yitirmiş senede istinaden alacak isteminden ibaret olup TTK md 732. kapsamında açılmış bir dava olmadığı gibi takip kambiyo senetlerine özgü haciz yoluyla değil ilamsız takip yöntemiyle başlatılmıştır. O halde; uyuşmazlığın her iki tarafı da tacir olmayan taraflar arasındaki ilişki kapsamında ve genel görevli Asliye Hukuk Mahkemeleri nezdinde görülüp esastan karara bağlanması gerekmektedir (aynı yönde İBAM 46. HD. 2024/172 Esas, 2024/579 Karar sayılı ilamı).
 İlgili ilama göre görevli mahkemenin Asliye Hukuk Mahkemesi olduğu anlaşılmakla 6102 sayılı TTK’nın 6335 sayılı Kanunla değişik 5/3. maddesinde ise Asliye Ticaret Mahkemesi ile Asliye Hukuk Mahkemesi arasındaki ilişkinin görev ilişkisi olduğu düzenlemesine istinaden görevli mahkemenin Bakırköy 14. Asliye Hukuk Mahkemesi olduğu ..." gerekçesiyle görevsizlik yönünde karar vermiştir.6102 sayılı Türk Ticaret Kanununun 4/1. maddesinde her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları ve çekişmesiz yargı işlerinin ticari dava ve ticari dava ve ticari nitelikte çekişmesiz yargı işi sayılacağı hüküm altına alınmış, maddenin (a) bendinde bu kanunda öngörülen hususlardan doğan hukuk davaları ile çekişmesiz yargı işlerinin ticari dava ve çekişmesiz yargı işi sayılacağı belirtilmiştir.
 Buna göre, bir uyuşmazlığın ticari dava nitelikte olabilmesi için, her iki tarafın da ticari işletmesini ilgilendirmesi yahut aynı maddenin alt bentlerinde düzenlenen istisnalardan birine dahil olması gerekmektedir.Somut olayda, davacı takibe konu senetten kaynaklı alacağın tahsilini talep etmekle, senedin keşide edildiği tarih itibariyle zamanaşımı süresinin dolmuş olmasına, delil başlangıcı niteliğinde olan senedin kambiyo senedi vasfını kaybetmiş bulunmasına, tarafların tacir oldukları yönünde bir iddia bulunmamasına göre uyuşmazlığın genel hükümler çerçevesinde Bakırköy 14. Asliye Hukuk Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
@@ -237,6 +277,8 @@ Kambiyo senetlerine mahsus haciz yolu ile takipte takibin kesinleşmesinden önc
 2-6100 sayılı HMK'nın 353/1-a-6 maddesi gereğince ANTALYA 2. ASLİYE TİCARET MAHKEMESİ 22/06/2022 tarih ... Esas- ... Karar sayılı kararının KALDIRILMASINA …
 
 ## Kayseri BAM 6. HD 2025/937 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1141081200)
 
 Davalı vekili cevap dilekçesinde özetle; davanın Asliye Hukuk Mahkemesi'ne gönderilmesi gerektiğini, davacının dava dilekçesinde 2 adet her biri 28.750,00-TL olan bonolara davasını dayandırdığını, zaman aşımına uğrayan bu bonoların içi Kayseri Genel İcra Müdürlüğü'nde başlattığı takibin iptal edildiğini, bunun üzerine anılan iki senedin yazılı delil başlangıcı teşkil edeceği gerekçesiyle aynı bonoları delil göstererek Kırıkkale 3.İcra Müdürlüğünün ... Esas sayılı dosyası ve Kayseri Genel İcra Müdürlüğünün ...
 

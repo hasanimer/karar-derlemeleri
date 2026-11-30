@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2022/1989 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/768060000)
+
 Dava, eser sözleşmesinden kaynaklanan alacağın tahsili için başlatılan icra takibine yapılan itirazın iptali istemine ilişkindir.
 
 …
@@ -40,6 +42,8 @@ Bu durumda, söz konusu çekler itirazın iptali davası sırasında tahsil edil
 
 ## Yargıtay 12. HD 2022/1920 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/739567000)
+
 Borçlu şirketin çift imza ile temsil edildiği, senette borçlu adına atılmış tek imzanın bulunduğu ve bu nedenle senet bedelinden borçlu şirketin sorumlu olmadığı iddiası, İİK’nun 169/a maddesinde düzenlenen borca itiraz niteliğinde olup, İİK’nun 169/a-5. maddesi gereğince itirazın kabulü kararı ile takip durur.
 
 Öte yandan, TTK'nun 776/1-g maddesi gereğince, takip konusu belgenin kambiyo vasfını taşıması için "senedi düzenleyenin imzasını" ihtiva etmesi zorunludur. TTK'nun 372. maddesi hükmüne göre ise şirket adına imza yetkisini haiz kişiler şirketin unvanı altında imza atarlar. Anılan maddelerde "sorumluluk" için şirket kaşesi yada ünvanı üzerinde imzanın bulunmasının koşul olarak öngörülmediği anlaşılmaktadır.
@@ -49,6 +53,8 @@ Borçlu şirketin çift imza ile temsil edildiği, senette borçlu adına atılm
 "169/a-5 maddesi gereğince durdurulmasına" sözcüklerinin yazılmasına, kararın düzeltilmiş bu şekliyle 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesinin göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 370/2. maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2021/12099 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/734458000)
 
 Davacı, davalıdan 2009 yılında üç ton fındık bedeli karşılığı borç para aldığını ve davalıya karşılığında açık senet verdiğini,davalıya olan borcunu ödemesine rağmen davalının ... İcra Müdürlüğünün 2009/507 Esas sayılı dosyası üzerinden aleyhine 16.000,00 TL’lik icra takibi başlattığını,14.000,00 TL olarak davalıya haricen ikinci bir ödeme yaptığını,davalı hakkında tefecilik suçundan şikayette bulunduğunu ve davalının ...
 
@@ -66,6 +72,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davacının sair temyiz 
 
 ## Yargıtay 12. HD 2021/7525 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/699481700)
+
 Takip dayanağı bonoların tanzim tarihleri itibariyle uygulanması gereken 6762 sayılı TTK'nun 688. maddesindeki unsurları tam olarak taşımaları nedeniyle kambiyo senedi niteliğinde bulundukları anlaşılmaktadır. Bu durumda, takip konusu bonolar yönünden, 6762 sayılı TTK'nun 690. maddesi göndermesiyle aynı Kanun'un 661. maddesinin uygulanması gerekir. TTK'nun 661/l maddesi gereğince, poliçeyi kabul eden muhataba (bonoyu düzenleyen keşideciye) karşı başlatılacak takiplerde zamanaşımı süresi vadeden itibaren üç yıldır.
 
 Öte yandan, 6762 Sayılı TTK'nun 614. maddesi uyarınca ''Aval veren kimse, kimin için taahhüt altına girmişse tıpkı onun gibi mesul olur.'' Bu itibarla, avalist, lehine aval verilen hangi şartlar altında mesul tutuluyorsa,aynı şartlar altında mükellef olur. Zamanaşımı süreleri bakımından da durum aynı olup;poliçeyi kabul eden muhatap (bonoyu düzenleyen keşideci) lehine aval veren kimsenin borcu, TTK'nun 661/l. maddesine göre üç yıllık zamanaşımı süresine tabidir.
@@ -75,6 +83,8 @@ Takip dayanağı bonoların tanzim tarihleri itibariyle uygulanması gereken 676
 SONUÇ : Borçluların temyiz isteminin kabulü ile yukarıda yazılı nedenlerle 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesinin göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 373/1. maddesi uyarınca, İstanbul Bölge Adliye Mahkemesi 20. Hukuk Dairesi'nin 24.12.2020 tarih ve 2020/482 E. - 2020/2694 K. sayılı kararının (KALDIRILMASINA)
 
 ## Yargıtay 13. HD 2020/4926 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/586777000)
 
 Davacı, davalının 15.7.2014 düzenleme, 30.9.2014 vade tarihli ve 82.000,00 TL bedelli senede istinaden para borcu bulunduğunu, senette yazılı bedelin tahsiline yönelik ... 17. İcra Müdürlüğünün 2015/14722 esas sayılı dosyası üzerinden başlatılan icra takibinin senedin kambiyo senedi vasfını taşımadığı gerekçesiyle ...
 
@@ -92,6 +102,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan kararın davacı yararın
 
 ## Yargıtay 12. HD 2020/3411 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/582226500)
+
 Bu durumda takip dayanağı belge kambiyo senedi vasfını taşımadığından (adi havale hükmünde) icra mahkemesince bu hususun İİK’nun 170/a maddesine göre kendiliğinden gözönüne alınarak ve öncelikle İİK'nun 170/a maddesi gereğince takibin iptaline karar verilmesi gerekir.
 
 …
@@ -100,6 +112,8 @@ SONUÇ : Borçlunun temyiz itirazlarının kabulü ile, yukarıda yazılı neden
 
 ## Yargıtay 12. HD 2020/1428 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579918500)
+
 Bononun sol üst köşesindeki 01.13.2013 şeklinde yazılan ödeme gününün gerçek bir tarihi yansıtmadığı ve yazılışının yanılgıdan kaynaklandığı, vade tarihinin ay ve gün hanesinde karışıklık yapılarak 13.01.2013 olan vade tarihinin 01.13.2013 olarak yazılmasının maddi hata sonucu olduğunun kabulü gerekir. Vade tarihinde yapılan bu maddi hata, senedin kambiyo vasfını etkilemeyeceği gibi, bononun tahrifattan önceki 20.08.2012 olan düzenlenme tarihinin 13.01.2013 olarak anlaşılması gereken vade tarihinden önce olması nedeniyle keşide tarihinde yapılan tahrifatın da bononun kambiyo vasfına halel getirmeyeceği anlaşılmaktadır.
 
 …
@@ -107,6 +121,8 @@ Bononun sol üst köşesindeki 01.13.2013 şeklinde yazılan ödeme gününün g
 SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile mahkeme kararının 50.000,00 TL bedelli senet yönünden yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2019/7547 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/504972100)
 
 Alacaklı tarafından ... 7. İcra Müdürlüğünün 2014/5623 Esas ve 15. İcra Müdürlüğünün 2014/3784 Esas sayılı dosyalarında başlatılan iki adet çeke dayalı kambiyo senetlerine mahsus haciz yolu ile takipte, borçlu ... Eğlence..Ltd. Şti.nin usulsüz tebligat şikayeti ile birlikte imzaya ve borca itirazda bulunarak icra mahkemesine başvurduğu, mahkemece dosyaların birleştirilmesinin ardından verilen ilk kararın Dairemizce bozulması üzerine yapılan yargılama neticesinde, bu defa asıl ve birleşen davalar yönünden İİK’nın 170/a-son maddesi uyarınca, borçlunun imzaya itirazları hakkında karar verilmesine yer olmadığına karar verilerek, çek tazminatı yönünden borca itirazın kabul edildiği anlaşılmaktadır.
 
@@ -117,6 +133,8 @@ Alacaklı tarafından ... 7. İcra Müdürlüğünün 2014/5623 Esas ve 15. İcr
 SONUÇ: Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nin 366. ve HUMK’nin 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 11. HD 2019/6703 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/547778600)
 
 Davacı vekili, müvekkilinin davalı ve diğer iki kardeşi ile birlikte dava dışı anonim şirketin ortakları olduklarını, 2005 yılı ve sonrasında taraflar arasında ihtilaf çıkması üzerine müvekkilinin, şirketteki %25 hissesinin %10'unu kardeşi ...'a sattığını, davalı ...'ın müvekkilinden 1.000.000,00 Euro borç talep etmesi üzerine müvekkilinin davalıya 935.500 Euro’yu verdiğini, karşılığında 233.500 Euro bedelli bir adet ve 58.500 Euro bedelli 12 adet senet aldığını, davalının aldığı borcu ödemediğini, müvekkili 233.500 Euro bedelli senet için Küçükçekmece 2. İcra Müdürlüğü’nün 2011/4020 esas sayılı dosyası ile icra takibi yaptığını, davalının borca itiraz ettiğini, diğer senetler yönünden ise Küçükçekmece 4.
 
@@ -136,6 +154,8 @@ SONUÇ: Yukarıda (2) numaralı bentte açıklanan nedenlerle davalı vekilinin 
 
 ## Yargıtay 12. HD 2018/13929 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/472033300)
+
 İİK'nun 170/a-2. maddesi gereğince; icra mahkemesi, yasal sürede yapılan itiraz veya şikayet nedeniyle icra mahkemesine intikal eden işlerde, öncelikle, takip dayanağı senedin kambiyo vasfında olup olmadığını veya alacaklının kambiyo senetlerine özgü haciz yolu ile takip hakkının bulunup bulunmadığını re'sen inceleyerek takibin iptaline karar verebilir.
 
 Takip dayanağı senedin tanzim tarihi itibariyle uygulanması gereken 6762 sayılı TTK'nun 688/6. maddesine göre; bononun, kambiyo senedi vasfını taşıyabilmesi için, tanzim yeri unsurunu ihtiva etmesi gereklidir. Aynı Kanun'un 689/son maddesine göre ise, tanzim edildiği yer gösterilmeyen bir bononun, tanzim edenin ad ve soyadı yanında yazılı olan yerde tanzim edilmiş sayılacağı hükme bağlanmıştır. HGK'nun 02.10.1996 tarih ve 1996/12-590 sayılı kararında da benimsendiği üzere, tanzim yeri olarak idari birim adının yazılması yeterli ve zorunlu olup, ayrıca adres gösterilmesi mecburiyeti bulunmamaktadır.
@@ -146,17 +166,23 @@ SONUÇ: Borçlunun karar düzeltme isteminin kabulü ile Dairemizin 18/09/2017 t
 
 ## Yargıtay 12. HD 2018/13924 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/472042100)
+
 O halde, HGK’nun içtihatı doğrultusunda Dairemizin yeniden oluşan içtihatları ile düzenleme (keşide) yerinin “...” olarak gösterilmesi durumunda senedin kambiyo senedi vasfını haiz ve kıymetli evrak olma niteliğini korumakta olduğu sonucuna varıldığı anlaşıldığından, ... 1. İcra Hukuk Mahkemesi’nin davanın reddine dair 26/05/2016 tarihli 2016/128 Esas- 2016/510 Karar sayılı kararının onanması gerekirken Dairemizce bozulduğu anlaşılmakla, alacaklının karar düzeltme talebinin kabulü ile mahkeme kararının onanmasına karar vermek gerekmiştir.
 
 SONUÇ : Alacaklının karar düzeltme isteminin kabulü ile Dairemizin 23.11.2017 tarih, 2016/24085 E. – 2017/14512 K. sayılı bozma ilamının kaldırılmasına …
 
 ## Yargıtay 12. HD 2018/13022 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/466060600)
+
 Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :Alacaklı tarafından bonoya dayalı olarak kambiyo senetlerine mahsus haciz yoluyla başlatılan takibe karşı borçlunun, borca itirazı ile birlikte bononun lehtar hanesinde yazılı olan firmanın gerçek ya da tüzel kişiliği olmadığından kambiyo senedi vasfını taşımadığını ileri sürerek takibin iptali istemi ile icra mahkemesine başvurduğu, mahkemece, davanın reddine karar verildiği anlaşılmaktadır.6102 sayılı TTK'nun 776/1-e maddesi gereğince, bonoda lehtarın ad ve soyadının yazılı olması zorunludur.
 Lehtar, gerçek veya tüzel kişi olarak bonoda gösterilmez ise dayanak belge bono olarak kabul edilemeyeceğinden, TTK'nun 776/1-e maddesinde öngörülen koşulları taşımayan bu belge nedeniyle borçlu hakkında kambiyo senetlerine özgü yolla takip yapılması mümkün değildir.Yerleşik Yargıtay içtihatlarına göre, tüzel kişi olan lehtarın unvanının eksik olarak bonoda ifade edilmesi ve lehtarın hükmi şahsiyetinin bulunduğunun ciro şerhinden anlaşılması halinde, yukarıda açıklanan kuralın tamamlanmış olduğunun kabulü gerekir. Bu ilke Hukuk Genel Kurulu'nun 14.03.2001 tarih ve 2001/11-199 E., 2011/244 K. sayılı kararında da vurgulanmıştır.Somut olayda, takip dayanağı bononun lehtar hanesinde ... Tarım Ticaret” yazılı olduğu, takip alacaklısının ise ...-...Tarım Ticaret olarak gösterildiği görülmektedir.Bu durumda, takibe konu edilen senette lehtar hanesinde yazılı olan firmanın gerçek ya da tüzel kişiliği olmadığından anılan bono kambiyo senedi vasfını taşımamaktadır. O halde; mahkemece, İİK'nun 170/a maddesi uyarınca şikayetçi borçlu yönünden takibin iptaline karar verilmesi gerekirken yazılı gerekçe ile hüküm tesisi isabetsizdir.SONUÇ:
 Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nin 366. ve HUMK’nin 428.
 
 ## Yargıtay 12. HD 2018/12075 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/463297100)
 
 Alacaklı tarafından başlatılan kambiyo vasfını haiz çeke dayalı genel haciz yolu ile ilamsız takibin kesinleşmesinin ardından, borçlunun icra mahkemesine başvurarak takipte 6 aylık zamanaşımı dolduğundan bahisle icranın geri bırakılmasını talep ettiği; ilk derece mahkemesince hüküm fıkrasında davanın kabulü ile İİK'nın 169/a-5 maddesi uyarınca takibin durdurulmasına karar verilmiş ise de, kararın gerekçesinde İİK'nın 71/2 ve 33/a maddeleri uyarınca “icranın geri bırakılmasına” karar verilmesi gerekirken, sehven hükümde “durdurulmasına” yazıldığının açıklandığı, söz konusu karara karşı alacaklı tarafından, takipte 10 yıllık genel zamanaşımının uygulanması gerektiği ileri sürülerek istinaf yoluna başvurulması üzerine Bölge Adliye Mahkemesince, kambiyo vasfı tam olan çeke dayalı genel haciz yolu ile takipte, takibin kesinleşmesinden sonraki zamanaşımı şikayetinde icranın geri bırakılmasına karar verilmesi gerektiği belirtilerek alacaklının istinaf başvurusunun kısmen kabulü ile HMK'nın 353/1-b-2. maddesi uyarınca ilk derece mahkemesi kararı kaldırıldığı halde, kaldırılan mahkeme hükmüne ekleme yapılarak karar verildiği görülmektedir.
 
@@ -165,6 +191,8 @@ Alacaklı tarafından başlatılan kambiyo vasfını haiz çeke dayalı genel ha
 SONUÇ: ... Bölge Adliye Mahkemesi 12. Hukuk Dairesinin 26/05/2017 tarih ve 2017/538 E.- 1342 K. sayılı kararının yukarıda yazılı nedenlerle, 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 373/2. maddeleri uyarınca BOZULMASINA …
 
 ## Yargıtay 12. HD 2018/9457 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/449067700)
 
 Alacaklı tarafından bonoya dayalı olarak kambiyo senetlerine özgü haciz yolu ile başlatılan takipte, borçlunun icra mahkemesine başvurusunda; takibe konu senedin taraflar arasındaki sözleşmenin teminatı olarak verildiğini ileri sürerek takibin iptalini talep ettiği, mahkemece verilen kabul kararının, Dairemizce istemin borca itiraz niteliğinde olduğu ve duruşma açılarak yargılama yapılmak suretiyle karar verilmesi gerektiğinden bahisle bozulduğu, mahkemenin verdiği direnme kararının Yargıtay Hukuk Genel Kurulu'nca bozulması üzerine mahkemece, duruşma açılarak yapılan yargılama sonucunda istemin kabulü ile senedin kambiyo senedi vasfı taşımadığı gerekçesiyle İİK’nun 170/a maddesi uyarınca takibin muteriz borçlu yönünden iptaline karar verildiği görülmektedir.
 
@@ -176,6 +204,8 @@ SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yu
 
 ## Yargıtay 12. HD 2018/6099 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/428387500)
+
 Öte yandan, bononun vade tarihinde tahrifat yapıldığına yönelik iddia, İİK'nun 170/a maddesi kapsamında şikayettir. Takip dayanağı bononun vade tarihinde tahrifat yapılması, kambiyo vasfını etkilemiyorsa takibin iptalini gerektirmez. Ancak tahrifat öncesi vade tarihinin, bonoda çift vade oluşmasına sebebiyet vermesi ya da vade tarihinin, düzenlenme tarihinden önce olduğu sonucuna varılması halinde ise, senet kambiyo vasfını kaybedeceğinden İİK'nun 170/a maddesi uyarınca re'sen takibin iptali gerekir.
 
 6102 sayılı TTK'nın 778. maddesinin göndermesi ile uygulanması gereken 703. maddesi hükmüne göre; bononun vade tarihinin, keşide gününden muayyen bir müddet sonraya ait bulunması zorunludur. Aynı maddenin son fıkrasına göre de; “Vadesi başka şekilde yazılan veya birbirini takip eden çeşitli vadeleri gösteren poliçeler batıldır”.
@@ -186,6 +216,8 @@ SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yu
 
 ## Yargıtay 12. HD 2018/5336 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/428446900)
+
 6102 sayılı TTK.nun 788/2. maddesine göre ise, ciro edilemez kaydı bulunan çekin ancak alacağın temliki yolu ile devri mümkündür. Bu durumda, çekin yüzünde bulunan ciro edilemez kaydı çekin kambiyo senedi niteliğini etkilemez ise de, ciro yoluyla devrini engeller.
 
 …
@@ -194,6 +226,8 @@ SONUÇ : Borçlu .... ve Tic. Paz. Ltd. Şti.'nin temyiz itirazlarının kısmen
 
 ## Yargıtay 19. HD 2018/4577 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/449709500)
+
 Mahkemece, davacıların davalıdan satın aldığı hektameterin (arazi ölçer cihazı) mesleki amaçla alındığı, davacıların "tüketici" sıfatında olmadığı, taraflar arasındaki çekişmenin 4077 ve 6502 sayılı Tüketicinin Korunması Hakkındaki Kanun kapsamına girmediği gerekçesiyle davanın usulden reddine, dosyanın görevli ... Asliye Hukuk Mahkemesi’ne gönderilmesine karar verilmiş, hüküm davacılar vekili tarafından temyiz edilmiştir.
 
 Dava konusu bono kambiyo senedi niteliğinde olup, ayrıca bononun verilme nedeni olan sözleşme ticari nitelikte alım satım sözleşmesi olduğundan T.T.K’nun 4. ve 5. maddesi uyarınca davaya bakma görevinin ticaret mahkemesine ait olması nedeniyle, görevsizlik kararı verilmesi doğru ise de, görevli mahkeme asliye hukuk mahkemesi olmayıp, ticaret mahkemesi olduğundan, hükmün bu nedenle bozulması gerekmiştir.
@@ -201,6 +235,8 @@ Dava konusu bono kambiyo senedi niteliğinde olup, ayrıca bononun verilme neden
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2018/4444 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/462290400)
 
 Davacı vekili, müvekkilinin senede dayalı alacağının tahsili için ilamsız icra takibi yaptığını, davalının itirazı üzerine takibin durduğunu ileri sürerek, itirazın iptali ile takibin devamına ve icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
@@ -221,6 +257,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2018/3738 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/431309500)
+
 Davacı vekili,davalının,davacı aleyhine icra takibine geçtiğini ,takibe dayanak senetler karşılığı mal alınmadığını ileri sürerek,davacının davalıya borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili,takibe dayanak senetler nedeniyle davacının davalıya borçlu olduğunu savunarak davanın reddini istemiştir.
@@ -233,6 +271,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 12. HD 2018/3699 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/419583800)
+
 Mahkemece, 14.10.2015 tarihli celsede Dairemiz bozma ilamına uyulmasına karar verildiği halde, bilirkişiden borçlu Sebahattin’in ciro imzası yanında, diğer borçlu Bülent’in imzalarının da incelendiği ve alınan rapora rağmen takibin iptaline karar verildiği anlaşılmaktadır. Mahkemenin takibin iptaline dair kararının, yukarıda açıklanan nitelikte bir yasal gerekçeyi içermediği gibi, Dairemiz bozma ilamına uyulması sonucu alınan bilirkişi raporunda, ciro imzasının borçlu ...’in eli ürünü olmadığı tespit edildiği halde, mahkemece keşideci imzasına itirazı olmayan diğer borçluyu da kapsar şekilde hüküm kurulmuştur.
 
 O halde mahkemece, bozma ilamına uyulmasına karar verildiğine göre, taleple bağlı kalınarak, paraf imzasının borçlu ...’a ait olması nedeni ile kambiyo vasfına yönelik şikayetin reddi ile ciro imzasının borçlu ...’a ait olmadığı tespit edildiğinden İİK’nın 170/3. maddesi uyarınca sadece borçlu Sebahattin yönünden imza itirazının kabulü ile takibin durdurulmasına karar verilmesi gerekirken, yanılgılı değerlendirme ve olaya uygun düşmeyen gerekçe ile yazılı şekilde hüküm tesisi isabetsizdir.
@@ -240,6 +280,8 @@ O halde mahkemece, bozma ilamına uyulmasına karar verildiğine göre, taleple 
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 13. HD 2018/3009 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/412441000)
 
 Davacı, davalıdan 11.500,00.-TL alacağı bulunduğunu, bu alacağa esas borç ikrarını içeren senedin borcun zamanında ödenmemesi nedeniyle kambiyo senetlerine mahsus haciz yolu ile takibe konulduğunu ancak senedin kambiyo senedi vasfının bulunmadığı gerekçesiyle takibin iptal edildiğini, söz konusu senedin bu haliyle de borç ikrarını içerir adi senet hükmünü haiz olup davalının borcunu ödemediğini ileri sürerek 11.500,00.-TL'nın vade tarihinden itibaren hesaplanacak faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -256,6 +298,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle hükmün davacı yararına BO
 
 ## Yargıtay 12. HD 2018/1430 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/407119600)
+
 İİK'nun 168/3. maddesi hükmü gereğince; kambiyo senetlerine mahsus haciz yoluyla yapılan takiplerde, borçlunun, takibe dayanak yapılan senedin kambiyo vasfını haiz olmadığına ilişkin şikayetini 5 gün içinde icra mahkemesine bildirmesi gerekir. Bu süre, hak düşürücü nitelikte olup, mahkemece re'sen gözetilmelidir.
 
 …
@@ -263,6 +307,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle hükmün davacı yararına BO
 SONUÇ : Borçlunun temyiz itirazlarının reddi ile sonucu doğru mahkeme kararının yukarıda yazılı nedenlerle İİK.'nun 366. ve HUMK. 438. maddeleri uyarınca (ONANMASINA)
 
 ## Yargıtay 12. HD 2018/1357 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/407102200)
 
 İİK.'nun 170/a maddesi uyarınca, icra mahkemesi, müddetinde yapılan şikayet ve itiraz dolayısıyla, usulü dairesinde kendisine intikal eden işlerde takibin müstenidi olan kambiyo senedinin bu vasfı haiz olmadığı veya alacaklının kambiyo hukuku mucibince takip hakkına sahip bulunmadığı hususlarını gerek talep üzerine gerek resen nazara alarak bu fasla göre yapılan takibi iptal edebilir.
 
@@ -273,6 +319,8 @@ Takibe konu çekin keşide tarihine göre uygulanması gereken 6102 sayılı TTK
 SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 19. HD 2018/1355 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/416214700)
 
 Davacı asil, davalının icra takibinde bulunduğunu, takibe konu edilen senet üzerinde tahrifat yapıldığını ileri sürerek takibe konu senedin 10.000 TL kısmından borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
 

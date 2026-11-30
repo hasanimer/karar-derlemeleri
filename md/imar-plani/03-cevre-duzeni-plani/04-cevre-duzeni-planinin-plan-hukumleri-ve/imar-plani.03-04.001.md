@@ -61,6 +61,8 @@ Dava konusu plan kararlarından Seferihisar İlçesi, Doğanbey Termal Turizm Me
 
 ## Danıştay 6. D. 2022/1755 E., 2025/4789 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189175800)
+
 …
 
 ...İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararda; yerinde yaptırılan keşif ve bilirkişi incelemesi sonucu düzenlenen rapor ile dosyadaki bilgi ve belgelerin birlikte değerlendirilmesinden, Mersin Büyükşehir Belediye Meclisinin ...tarih ve ... sayılı kararı ile onaylanan Akdeniz-Toroslar-Yenişehir-Mezitli İlçeleri 1/5000 ölçekli İlave ve Revizyon Nazım İmar Planında dava konusu ... ada, ... parsel sayılı taşınmazın tarım alanı olarak planlandığı, yürürlükteki Mersin Adana Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planında “tarım alanı” olarak öngörüldüğü, 1/100.000 ölçekli çevre düzeni planının "Genel Hükümler" başlığı altındaki 7.9 sayılı plan notunda belirtilen koşulun, dava konusu taşınmazın 2003 yılındaki konut alanı kararının, geçerli plan durumu olarak kabul edilmesini gerektirmeyeceği, taşınmazı da içeren bölgenin tarım alanı olarak korunmasının 1/100.000 ölçekli çevre düzeni planından gelen bir karar olduğu, taşınmazın eski plan durumunun 1/100.000 ölçekli çevre düzeni planının söz konusu bölgeye ilişkin kararlarına aykırı olması nedeniyle geçerliliğini yitirdiği, dava konusu 1/5000 ölçekli nazım imar planı revizyonunun da 1/100.000 ölçekli çevre düzeni
@@ -80,6 +82,8 @@ Davanın reddine dair Mahkeme kararına yönelik olarak yapılan istinaf başvur
 
 ## Danıştay İdare Dava Daireleri Kurulu 2025/1806 E., 2025/2970 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203144200)
+
 Davacı tarafından, dosya kapsamında yer alan bilirkişi raporunun dikkate alınmadığı, oysa dava konusu değişikliğin imar mevzuatına aykırı olduğu gibi tarım alanlarının kaybına da neden olacağı, alanda ilave kentsel alanına ihtiyaç bulunmadığı, parçacıl nitelikte değişiklik yapılmasının kamu yararına da aykırı olduğu ileri sürülmektedir.
 
 …
@@ -91,6 +95,8 @@ Mekansal Planlar Yapım Yönetmeliği'nin yukarıda belirtilen 4. maddesinin 1. 
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Danıştay Altıncı Dairesinin temyize konu 19/03/2025 tarih ve E:2020/11356, K:2025/1529 sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2024/5260 E., 2025/2939 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183844100)
 
 Dava konusu işlemin aşağıda belirtilen nedenlerle şehircilik ilkelerine, planlama esaslarına ve kamu yararına aykırı olduğu ileri sürülerek iptali gerektiği ileri sürülmektedir.
 
@@ -107,6 +113,8 @@ Yukarıda belirtilen hususlara yönelik değerlendirmelerde de vurgulandığı �
 Dava konusu 1/100.000 ölçekli Çevre Düzeni Planı değişikliğinin V.21, VI.10.4, VI.31 ve VI.12.4 sayılı plan notlarına ilişkin kısmının İPTALİNE …
 
 ## Danıştay 6. D. 2024/6414 E., 2025/2771 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187555300)
 
 Çevre ve Şehircilik Bakanlığınca 07.07.2020 tarihinde onaylanan İzmir - Manisa Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planı Değişikliğinin, ... Mahallesine ilişkin bir değişiklik getirmediği, güncel duruma bakılmadan yerleşme sınırlarının 35 yıl önce belirlenen köy yerleşik alan sınırları dikkate alınarak belirlendiği, Mekansal Planlar Yapım Yönetmeliğinin 19. maddesine, plan ilke ve esaslarına aykırı hareket edilerek bölgesel gelişmelerin dikkate alınmadığı, planlamanın gelecekteki gereksinimleri karşılamak için yapılması gerektiği, ... Mahallesinin çevresinde yeni yatırım kararlarının bulunduğu, bu kararların çevre düzeni planı yansıtılmayarak kamu zararı oluşturulduğu, bölgenin gelişmeye açılması gerektiği, ...
 Mahallesinin sosyal yapısını çoğunlukla doğu ve güneydoğu bölgesinden gelen vatandaşların oluşturduğu, davalı tarafından son 35 yıldaki gelişmeler dikkate alınmayarak ayrımcılık yapıldığı kamu hizmetinden yararlandırılmadığı, bu durumun Anayasanın eşitlik ilkesine ve planlamanın genellik ilkesine açıkça aykırı olduğu, çevre düzeni planı değişikliğinde genel arazi kullanım kararlarının dikkate alınmayarak, kimi taşınmazların planlama alanı dışında tutularak planlamanın bütüncüllük ilkesi ve süreklilik ilkesine aykırı davranıldığı, ... Mahallesinin plansız bırakıldığı ileri sürülmektedir.
@@ -149,6 +157,8 @@ Bu itibarla, dava konusu işlemlerin iptaline ilişkin İdare Mahkemesi kararın
 
 ## Danıştay İdare Dava Daireleri Kurulu 2025/2533 E., 2025/1892 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190135000)
+
 1/100.000 ölçekli İzmir-Manisa Çevre Düzeni Planı'nda ''tercihli kullanım alanı'' için belirlenen plan hükümlerinde; ''Bu alanlarda turizm kullanımı ağırlıklı olmak üzere, konut kullanımı ile bunların tamamlayıcısı olan ticari faaliyetler ile sosyal ve teknik altyapıya ilişkin yapılaşma koşulları çevre imar bütünlüğü gözetilerek alt ölçekli planlarda belirlenecektir.'' hükmüne yer verilmiş, alanda 12/09/2012 tarihinde onaylanan 1/25.000 ölçekli çevre düzeni planında turizm merkezi alanında ticaret kullanımının yer alabileceği belirtilmiş, 30/10/2017 tarihinde Kültür ve Turizm Bakanlığınca onaylanan 1/25.000 ölçekli İzmir-Seferihisar-Doğanbey Termal Turizm Merkezi Nazım İmar Planı'nın ''düşük yoğunluklu konut alanları''na ilişkin plan notlarında ise; ''Bu alanlarda, konut yapıları ile kullanımlara hizmet edebilecek eğitim, sağlık, sosyal, kültürel, umumi tesisler, kamusal tesisler, ticaret, teknik altyapı vb. tesisler yapılabilir. Ayrıca, talep olması halinde konut alanı için getirilen yapılanma koşulu dahilinde konaklama tesisi de yapılabilir.'' hükmü yer almıştır.
 
 …
@@ -185,6 +195,8 @@ Dava konusu İstanbul İli, Kartal İlçesi, ... Mahallesi, ... ada, ... parsel 
 
 ## Danıştay İdare Dava Daireleri Kurulu 2024/1746 E., 2025/250 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159618400)
+
 Dosyanın ve Anayasa'nın 35. maddesi, davaya konu çevre düzeni planına ait plan notlarının 8.11.1, 8.11.5 sayılı maddelerinin ve Dairelerinin 05/07/2023 tarihli ara kararına verilen 30/10/2023 tarihli cevabın birlikte değerlendirilmesinden; Orman Genel Müdürlüğü kayıtlarına göre dava konusu taşınmazın orman sınırları dışında kaldığı ve dava konusu planda "orman alanı" olarak gösterilmesinin hukuki bir zorunluluk olmadığı, …
 
 …
@@ -192,6 +204,8 @@ Dosyanın ve Anayasa'nın 35. maddesi, davaya konu çevre düzeni planına ait p
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Danıştay Altıncı Dairesinin temyize konu 11/12/2023 tarih ve E:2021/219 …
 
 ## Danıştay 6. D. 2024/5259 E., 2025/112 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1162162600)
 
 Davaya konu planın dava dilekçesinde her bir başlık altında ayrıntılı olarak yer verilen iddialar doğrultusunda şehircilik ilkelerine, planlama esaslarına ve kamu yararına aykırı olduğu ileri sürülmektedir.
 

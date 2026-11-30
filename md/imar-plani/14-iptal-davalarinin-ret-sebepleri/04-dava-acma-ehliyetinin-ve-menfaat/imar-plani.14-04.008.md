@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay İdare Dava Daireleri Kurulu 2019/3021 E., 2021/119 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/669165000)
+
 …
 
 .... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; bilirkişi ücretinin yatırılmaması nedeniyle, dosya üzerinden yapılan inceleme sonucunda dava konusu imar planı değişikliğinde şehircilik ilkelerine, planlama esaslarına ve kamu yararına aykırılık bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
@@ -39,6 +41,8 @@ Davanın reddine ilişkin İdare Mahkemesi kararına yönelik olarak yapılan is
 
 ## Danıştay 6. D. 2019/10558 E., 2020/12313 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/637451200)
+
 Temyize konu kararda; dava konusu işlemin iptali yolundaki İdare Mahkemesi kararının Danıştay Ondördüncü Dairesinin 23/02/2017 tarih ve E:2014/11709, K:2017/980 sayılı kararıyla bozulması üzerine bozma kararına uyularak; davalı idarece sunulan krokilerden, ... Belediye Meclisinin … günlü, … ve … sayılı kararıyla kabul edilen ve Alanya Belediye Meclisinin … günlü, … sayılı kararı ile onaylanan 1/1000 ölçekli imar planı ve 1/5000 ölçekli nazım imar planı tadilatıyla davacının … ada, … sayılı parselin(eski … ada, … parsel) sınır komşusu olmaktan çıktığı, dava konusu parselle sınır komşusu olmaktan çıkan davacının bu davada meşru ve güncel bir menfaatinin kalmadığı ve dava açma ehliyetinin bulunmadığı gerekçesiyle davanın ehliyet yönünden reddine karar verilmiştir.
 
 …
@@ -55,6 +59,8 @@ Yukarıda özetlenen gerekçeyle davanın ehliyet yönünden reddine ilişkin te
 
 ## Danıştay 6. D. 2016/8902 E., 2020/11880 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/635506500)
+
 Temyize konu kararda; mahallinde yaptırılan keşif ve bilirkişi incelemesi sonucunda düzenlenen bilirkişi raporu ile dosyada yer alan bilgi ve belgelerin birlikte değerlendirilmesinden, alanda mevcut 1/5000 ölçekli nazım imar planında, uyuşmazlık konusu konut adalarının genel büyüklüğünün, konumunun, yapılaşma koşullarının belirlendiği, yine imar adaları arasında park alanının yeri ve büyüklüğü belirlenerek, aralarında imar yolları öngörüldüğü, dava konusu 1/1000 ölçekli uygulama imar planı değişikliği ile konut adalarının formu ile park alanı ve imar yollarının büyüklüğünün ve konumunun değiştirilmesinin, fonksiyonel açıdan olmasa da, nazım imar planının çizim teknikleri esas alındığında şekil yönünden üst 1/5000 ölçekli nazım imar planına aykırı olduğu, mevcut 1/5000 ölçekli nazım imar planı ile dava konusu 1/1000 ölçekli uygulama imar planı değişikliği arasında ortaya çıkan söz konusu uyumsuzluğun planların kademeli birlikteliği ilkesine aykırı olduğu, dava konusu işlemde şehircilik ilkelerine, planlama esaslarına, kamu yararına ve hukuka uyarlık bulunmadığı sonucuna varılmıştır.
 
 …
@@ -68,6 +74,8 @@ bir değişiklik oluşmayacağı, davacının ilave 27 adet konut oluşacağı y
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize konu … İdare Mahkemesinin … tarih ve E:…
 
 ## Danıştay 6. D. 2016/8683 E., 2020/10889 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/635412400)
 
 Temyize konu kararda; dosyadaki bilgi ve belgelerin değerlendirilmesinden, davacılar …, …, …, …, …, … ve …'in yapımı planlanan Orta Regülatörü ve HES Projesinin gerçekleştirileceği alanda veya etki alanında ikamet etmedikleri ve taşınmazlarının bulunmadığı, projenin niteliği de dikkate alındığında Orta Regülatörü ve HES Projesine ulaşımı sağlayacak yola ilişkin nazım ve uygulama imar planları ile meşru, kişisel ve güncel bir menfaat bağlarının bulunduğundan söz edilemeyeceği, bu durumda bu karara karşı dava açma ehliyetlerinin bulunmadığı; Orta Regülatörü ve HES Projesine ulaşımı sağlayacak yolun planlandığı … Köyü, …Mahallesi mevkiinde ve …
 Köyü, … mevkiinde taşınmazı bulunan davacı … açısından dava konusu işlemler incelendiğinde; imar planlarına konu ulaşım yolunun Çevresel Etki Değerlendirmesi Yönetmeliğinde Seçme Eleme Kriterleri Uygulanacak Projeler Listesinde sayılan yollardan olmadığı, yatırımcılara ve idarelere bu yol için nazım imar planı ve uygulama imar planı hazırlanması yönünde bir yükümlülük getirilemeyeceği, söz konusu yolun proje tanıtım dosyasının hazırlanması aşamasında topografik harita üzerinde koordinatları gösterilerek projelendirildiği, ÇED süreci sonucunda verilen 16/11/2012 tarihli, 2754 sayılı ÇED Olumlu kararına karşı dava açılmadığı, yolun planlanması aşamasında tüm kurumların olumlu görüşlerinin alındığı ve proje kapsamında olan yolun bağlı yetki ile nazım ve uygulama imar planlarında belirlenmesinde hukuka aykırılık bulunmadığı sonucuna varılmıştır.
@@ -86,6 +94,8 @@ Davanın kısmen ehliyet yönünden kısmen esastan reddine ilişkin temyize kon
 
 ## Danıştay 6. D. 2016/8621 E., 2020/10567 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/633192700)
+
 Yerinde yaptırılan keşif ve bilirkişi incelemesi sonucunda düzenlenen rapor ile dosyadaki bilgi ve belgelerin birlikte değerlendirilmesinden dava konusu imar planı değişikliklerinin; üst ölçekli plan kararlarına uygun olduğu, çocuk bahçesinden özel eğitim tesisi alanına dönüştürülen alanın bulunduğu bölgede orta ve üst gelir grubunun yerleşme eğiliminde olduğu ve planlama alanının bu bölgesinde özel okul alanına talep ve ihtiyaç bulunduğu, plan değişiklikleri öncesinde çocuk bahçesi olarak tanımlı alanın 20 metrelik taşıt yoluna cepheli olduğu, 3-6 yaş grubuna hizmet veren çocuk bahçeleri için ana ulaşım aksları üzerinde yer seçilmesinin uygun bir planlama yaklaşımı olmadığı ve plan değişikliği kapsamında konut alanından park alanına dönüştürülen alanın aynı hizmet etki alanı içerisinde ve eşdeğer olması sebebiyle hukuka uygun olduğu, bununla birlikte, dava konusu işlemlerden 1/1000 ölçekli uygulama imar planı değişikliği ile getirilen “Özel eğitim alanında bodrum katlarda ortak mekanlar ve tamamlayıcı üniteler yer alabilir.
 
 …
@@ -98,6 +108,8 @@ Dava konusu 1/1.000 ölçekli uygulama imar planı değişikliğinin kabulüne i
 
 ## Danıştay 14. D. 2017/589 E., 2017/2258 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/344362400)
+
 Düşüncesi : 2577 sayılı Kanunun 2. maddesi uyarınca davacının davacıların açmakta menfaati bulunmadığından, aynı Kanunun 14. maddesinin 3. fıkrasının (c) bendi ve 15. maddesinin 1. fıkrasının (b) bendi uyarınca davanın ehliyet yönünden reddi gerektiği düşünülmektedir.
 
 …
@@ -105,6 +117,8 @@ Düşüncesi : 2577 sayılı Kanunun 2. maddesi uyarınca davacının davacılar
 Bu durumda; dava konusu riskli alan sınırları içerisinde davacılara ait taşınmazın bulunmadığı dikkate alındığında, davacılar ile mülkiyet bağı veya hukuki ilgisi bulunmadığı açık olan taşınmazların riskli alan olarak ilan edilmesinin, davacıların meşru, kişisel ve güncel menfaatini etkilemediği, kaldı ki davacıların iddia ettiği gibi dava konusu işlemin plan bütünlüğünü bozduğu iddiasının bu aşamada incelenemeyeceği, bu durumun riskli alan ilanından sonra davacıların da katılabileceği belediye meclisi tarafından oluşturulacak imar planlarının ilanından sonra dava konusu edilmesi halinde inceleneceği, dolayısıyla belediye meclis üyelerinin riskli alan ilan edilmesine ilişkin Bakanlar Kurulu Kararının iptalini istemekte, meşru, kişisel ve güncel menfaat ilişkisinin bulunmadığı anlaşıldığından, davanın ehliyet yönünden reddi gerektiği sonucuna varılmıştır.
 
 ## Danıştay 6. D. 2013/1015 E., 2014/2428 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/83899400)
 
 …
 
@@ -120,6 +134,8 @@ Açıklanan nedenlerle, ... İdare Mahkemesince verilen ...tarihli, E:..., K:...
 
 ## Danıştay 6. D. 2010/10261 E., 2013/3065 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/54782200)
+
 …
 
 .... İdare Mahkemesince verilen ... tarihli, E:..., K:... sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
@@ -132,6 +148,8 @@ Açıklanan nedenlerle, .... İdare Mahkemesince verilen ... tarihli, E:..., K:.
 
 ## Danıştay 6. D. 2012/4109 E., 2012/7436 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/45412100)
+
 …
 
 .... İdare Mahkemesince verilen ... tarihli, E:..., K:... sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
@@ -143,6 +161,8 @@ Dava konusu koruma kurulu işleminin tesisine katılma yetki ve görevi bulunmay
 Açıklanan nedenlerle, .... İdare Mahkemesince verilen ... tarihli, E:..., K:... sayılı kararın BOZULMASINA …
 
 ## Danıştay 6. D. 2010/12920 E., 2011/2120 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/45485700)
 
 …
 
@@ -158,6 +178,8 @@ Açıklanan nedenlerle; davanın reddi yolundaki .... İdare Mahkemesince verile
 
 ## Danıştay 6. D. 2009/6697 E., 2011/1132 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/45485600)
+
 Danıştay Altıncı Dairesince verilen 14.01.2009 günlü, E:2007/2969, K:2009/198 sayılı kararın; 2577 sayılı İdari Yargılama Usulü Kanununun 54.maddesi uyarınca düzeltilmesi istemidir.
 
 …
@@ -171,6 +193,8 @@ Bu durumda, davacı derneğin ... Belediye Meclisi'nin .... günlü, … sayıl�
 Açıklanan nedenlerle, .... İdare Mahkemesi'nin ... günlü, E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2007/985 E., 2007/3950 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18344400)
 
 …
 
@@ -190,6 +214,8 @@ Açıklanan nedenlerle, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. ma
 
 ## Danıştay 6. D. 1997/6267 E., 1998/5180 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17461200)
+
 …
 
 ….İdare Mahkemesinin …günlü,E:…, K:… sayılı kararının usul ve yasaya aykırı olduğu öne sürülerek bozulması istenilmektedir.
@@ -207,6 +233,8 @@ Bu durumda, İlçede Maliye Teşkilatının en büyük memuru olan mal müdürü
 Davanın yukarıda özetlenen gerekçeyle ehliyet yönünden reddi yolundaki temyize konu ….İdare Mahkemesinin … günlü, E:…, K:… sayılı kararında, 2577 sayılı İdari Yargılama Usulü Kanununun 49.maddesinin 1.fıkrasında sayılan bozma nedenlerinden hiçbiri bulunmadığından bozma istemi yerinde görülmeyerek anılan mahkeme kararının ONANMASINA …
 
 ## Danıştay 6. D. 1998/4833 E., 1998/4004 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17616900)
 
 …
 
@@ -226,6 +254,8 @@ Açıklanan nedenlerle, … İdare Mahkemesinin … günlü, E:…,K:… sayıl�
 
 ## Danıştay 6. D. 1993/49 E., 1993/4871 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17794300)
+
 …
 
 imar planında yol, yeşil alan, park, okul alanı gibi genel kullanımlara ayrılmış yerlerde yapılan gecekonduların bu kanan uyarınca korunmaları mümkün değildir. Bu durumda davacılar imar planında esasen park ve çocuk bahçesine tahsisli taşınmazda yapılan değişikliğin iptali için dava açamayacaklarından, İdare Mahkemesince davanın ehliyet yönünden reddi gerekirken işin esasına girilerek karar verilmesinde isabet görülmemiştir.
@@ -233,6 +263,8 @@ imar planında yol, yeşil alan, park, okul alanı gibi genel kullanımlara ayr�
 Açıklanan nedenle, temyize konu ... İdare Mahkemesinin ... günlü, ... sayılı kararının bozulmasına karar verildi.
 
 ## Danıştay 6. D. 1991/3839 E., 1992/1435 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18142900)
 
 Dava dosyasının incelenmesinden, bilirkişi raporunda; yapılmakta olan inşaatın ... Belediyesi'nin standart büfe ölçüsünü aşarak, bir market görünümüne ulaştığı, inşaatın ... Büyükşehir Belediyesi İmar Yönetmeliğinin 11.maddesi ile 15.maddesinin 4-ab fıkrasına aykırı olarak yapıldığı böyle bir tesisin ancak imar planında değişiklik yapılmak suretiyle gerçekleşebileceği vurgulanmış, böylece mevzuata aykırı bu yapının yapılmasıyla beldenin yeşil alanının azalması sonucunun ortaya çıktığı, bu nedenle de belde sakini olan davacının uyuşmazlık konusu işlem nedeniyle menfaatinin ihlal edildiği gözetilmeksizin mahkemece davanın ehliyet yönünden reddine karar verilmesinde isabet görülmemiştir.
 

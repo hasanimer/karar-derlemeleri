@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2024/4348 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1075580800)
+
 Davacı vekili dava dilekçesinde; taraflar arasında varılan anlaşma gereği müvekkili şirket tarafından "Seamless Casing (Muhafaza Borusu)" malzemesinin yurt dışından temin edilerek gümrükte davalı şirkete teslim edildiğini, 30.01.2018 tarihli 215.000,00 USD bedelli faturanın tanzim edilerek davalı şirkete teslim edildiğini, davalı şirket tarafından USD çek koçanlarının bulunmadığı, bu nedenle TL cinsinden çek tanzim edileceği, fiili ödeme tarihinde kur farkı doğması durumunda bu fark için de ayrıca ödeme yapılacağı bildirilerek, fatura tarihindeki kur üzerinden 30.06.2018, 31.07.2018 ve 30.08.2018 vadeli 3 adet TL cinsinden çek keşide edilerek müvekkili şirkete teslim edildiğini, çeklerin vadelerinde tahsil edildiğini, ancak fatura tanzim tarihi ile çek tahsil tarihleri arasında fark bulunduğundan 09.10.2018 tarihli kur farkı alacağı için fatura düzenlendiğini, faturanın ısrarla davalı şirket yetkililerince tebliğ alınmadığını, alacağın tahsili için davalı aleyhine icra takibi başlatıldığını, davalının takibe ve borca haksız yere itiraz ettiğini belirterek itirazın iptaline ve icra inkar tazminatına karar verilmesini talep etmiştir.
 
 …
@@ -37,6 +39,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile ma
 Açıklanan gerekçelerle kararın bozulmasına karar verilmesi gerekirken …
 
 ## Yargıtay 11. HD 2024/4096 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1054641400)
 
 Davacı vekili dava dilekçesinde; müvekkilinin hissedar olduğu davalı şirket ile dava dışı şirketlerin hisselerinin davalıya devri konusunda yapılan sözleşme gereğince davalı ...'ın edimlerini yerine getirmeyerek müvekkilini zor durumda bırakarak haciz baskısı altında kendisini ikinci bir sözleşme yapmaya zorladığını, bu sözleşme gereği iki adet bono aldığını, sözleşmenin ikrah sebebiyle bonoların ise geçersiz sözleşmeye istinaden verilmiş olmaları sebebiyle geçersiz olduğunu, sözleşmenin geçerli kabul edilmesi halinde ise müvekkilinin hak ediş alacakları ile borcu ödediğini ayrıca dava dışı banka tarafından müvekkili aleyhine başlatılan icra takibindeki borcun ödenmesinin davalı ...'ın sözleşmesel sorumluluğu olduğunu ve borcu ödedikten sonra dosyanın kapatılması gerekmesine rağmen davalının alacağı temlik aldığını ileri sürerek temlikin geçersiz olduğunun tespiti ve icra takibinin iptali ile bakiye hak ediş alacağı ve kar payı alacağının tahsilini talep etmiştir.
 
@@ -55,6 +59,8 @@ bakiye ücret alacağının mahsubu sonucunda, davacının bakiye hakediş alaca
 Davalı ...vekili ve davalı ... vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2024/3898 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1045848500)
 
 Davacılar vekili dava dilekçesinde; davalının müvekkilleri aleyhine bonoya dayalı takip başlattığını, müvekkili şirketin bonoda sadece kaşesinin bulunduğunu, bonoda borçlu olarak adı ve imzası bulunan...'in müvekkili şirketin yetkilisi olmadığını, öte yandan bonoda diğer müvekkillerinin adının dahi yer almadığını belirterek takibe konu senet nedeniyle müvekkillerinin borçlu olmadığının tespitine, takibin iptaline ve kötü niyet tazminatına hükmedilmesine karar verilmesini talep etmiştir.
 
@@ -76,6 +82,8 @@ Mahkemenin yukarıda tarih ve sayısı belirtilen kararı ile şirket kaşesi se
 Davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 3. HD 2024/3738 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108948500)
 
 Davacı vekili asıl davada; müvekkilinin davalıya ait taşınmazı 05.05.2010 başlangıç tarihli sözleşmeyle kiraladığını, bu çerçevede davalıya 15.000,00 Euro tutarında teminat senedi verildiğini, kiralanan yerle ilgili çalışma ruhsatı almak için başvuruda bulunduğunu ancak taşınmazın iskânı bulunmadığından işyerinin mühürlendiğini, söz konusu idari işlemin iptali için idare mahkemesinde açılan davanın reddedildiğini, iskânın alınması için ihtarname keşide edilmesine rağmen davalının gereken işlemleri yapmadığını, kiralananın bu sebeple kullanılamadığını ve müvekkilinin kira sözleşmesini haklı olarak feshettiğini, sözleşme çerçevesinde davalıya verilen senedin istenmesine rağmen iade edilmediğini ileri sürerek, senetten dolayı borçlu olmadığının tespiti ile davalının kötüniyet tazminatına mahkûm edilmesini talep etmiştir.
 
@@ -99,6 +107,8 @@ Temyiz olunan Mahkeme kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Ge
 
 ## Yargıtay 12. HD 2024/3722 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1061482700)
+
 Somut olayda, alacaklı tarafından şikayetçi-borçlu aleyhine ilk önce İstanbul 35. İcra Müdürlüğünün 2020/19389 Esas sayılı takip dosyası üzerinden 31.05.2019 tanzim tarihli, 27.08.2020 vade tarihli ve 19.000.000,00 EURO bedelli kambiyo vasfına haiz bir adet bonoya dayalı olarak, fazlaya ilişkin haklar saklı kalmak ve tahsilde tekerrür olmamak kaydıyla, 5.000.000,00 EURO asıl alacak ve 3.205,48 EURO işlemiş faiz alacağı olmak üzere toplam 5.003.205,48 EURO alacak yönünden 02.10.2020 tarihinde takip başlatıldığı, bu takipten sonra aynı icra müdürlüğünün 2020/23060 Esas sayılı takip dosyası üzerinden aynı bonoya dayalı olarak yine fazlaya ilişkin haklar saklı kalmak ve tahsilde tekerrür olmamak kaydıyla, 100.000,00 EURO asıl alacak ve 89,04 EURO işlemiş faiz alacağı ve 100.089,04 TL komisyon olmak üzere toplam 100.089,04 TL alacak yönünden 16.10.2020 tarihinde şikayete konu icra takibinin başlatıldığı, İstanbul 28. İcra Hukuk Mahkemesinin 30.12.2020 tarih, 2020/534 Esas 2020/ 597 Karar sayılı kararı ile takip talebi ile ödeme emrinde yabancı para alacağının Türk Lirası karşılığının gösterilmemiş olduğu gerekçesi ile önce başlatılan İstanbul 35.
 İcra Müdürlüğünün 2020/19389 Esas sayılı icra takibinin iptaline karar verildiği görülmektedir.
 
@@ -107,6 +117,8 @@ Somut olayda, alacaklı tarafından şikayetçi-borçlu aleyhine ilk önce İsta
 Borçlunun temyiz itirazlarının kabulü ile yukarıda yazılı nedenlerle 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesinin göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 373/1. maddesi uyarınca, İstanbul Bölge Adliye Mahkemesi 23. Hukuk Dairesinin 15.06.2023 tarih ve 2021/2408 E. 2023/1076 K. sayılı istinaf talebinin esastan reddine ilişkin kararının KALDIRILMASINA …
 
 ## Yargıtay 11. HD 2024/2938 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1039034900)
 
 Davacı vekili dava dilekçesinde; davacı ile davalı arasında 29.11.2004 tarihli protokol yapılarak Jackie’s Restaurant’ın işletme devrinin davacı tarafından alındığını, protokolün teminatı olarak davalıya 5.000,00 euro bedelli teminat senedi verildiğini, senette malen kaydının bulunduğunu, davalının ilgili işletmeye dair ödenmemiş borçların olduğunu iddia ederek protokolü tek taraflı olarak feshettiğini, davalının protokol ile aynı tarihi taşıyan teminat senedini icra takibine konu ettiğini belirterek, takibe konu senetten dolayı borçlu olmadıklarının tespitini, takibin iptalini ve %20 kötü niyet tazminatına karar verilmesini talep etmiştir.
 
@@ -129,6 +141,8 @@ Taraf vekillerinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile us
 
 ## Yargıtay 11. HD 2024/2460 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1124775400)
+
 Davacılar vekili dava dilekçesinde; davalı tarafından müvekkilleri aleyhine bonolara dayalı olarak icra takibine girişildiğini, takibe konu bonoların ölüm tehditi altında, müvekkili ... tarafından şahsı adına tanzim tarihi olmaksızın düzenlendiğini, bono bedellerinin banka yoluyla ödendiğini, ancak bedelsiz kalan bonoların iade edilmeyerek icra takibine konu yapıldığını, ayrıca diğer müvekkili şirketin sahte kaşesinin kullanılarak bonolarda borçlu durumuna getirildiğini ileri sürerek icra takibine konu bonolardan dolayı borçlu olunmadığının tespitine, takibin iptaline ve %20 kötüniyet tazminatına karar verilmesini talep etmiştir.
 
 …
@@ -144,6 +158,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile da
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/2084 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1051205200)
 
 Davacı vekili dava dilekçesinde; taraflar arasında dava dışı İmamoğlu Seracılık Çiçekçilik Peyzaj ve Tic. A.Ş.’nin ve ZŞ Seracılık Çiçekçilik Peyzaj ve Tic. Ltd.
 
@@ -162,6 +178,8 @@ Davacı ve fer'i müdahiller vekili ile davalı vekilinin yerinde görülmeyen t
 
 ## Yargıtay 11. HD 2024/1812 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1051039100)
+
 Davalılar vekili cevap dilekçesinde; davacı temlik eden bankanın davalıların murisi ...'e farklı tarihlerde kefil sıfatı ile genel kredi sözleşmeleri imzalattığını, icra takibinde talep edilen tutarın kefalet limitini aştığını, kredi szölşmelerindeki kefalet miktarı ve müteselsil kefil olduğunun murisin el yazısı ile yazılmadığından kefalet sözleşmesinin geçersiz olduğunu, alacak rehinle temin edilmişse rehinin paraya çevrilmesinde önce kefile başvurulamayacağını, kefalet süresi 10 yıl olup, bu sürenin geçtiğini, kefilin kefalet sözleşmesinden sonra doğan borçlardan sorumlu olduğunu savunarak davanın reddi ile kötü niyet tazminatına karar verilmesini istemiştir.
 
 …
@@ -174,6 +192,8 @@ Tüm bunlarla birlikte, sözleşmenin 70 inci maddesinde ise kefilin, müşterin
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 6. HD 2024/1666 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1094803600)
 
 1\.
 
@@ -191,6 +211,8 @@ Yargıtay (kapatılan) 15. Hukuk Dairesi 29.03.2018 tarihli 2017/2265 Esas, 2018
 
 ## Yargıtay 11. HD 2023/7669 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1003538900)
+
 Davalı vekili cevap dilekçesinde; dava konusu senetlerin 25.07.2008 tarihinde senet lehtarı ... ... tarafından davalı bankaya teslim edildiğini, adı geçenin 27.04.2010 tarihli ihtarnameyle senetlerin iadesini istediğini, senetlerin banka şubesinde kaybolması nedeniyle davalı tarafından senetlerin iptali için dava açıldığını, söz konusu senetlerdeki alacağın davacı tarafından temlik alındığının işbu dava sebebi ile öğrenildiğini, davacının takipte tazminat isteminde bulunduğunu, oysa tazminat isteminin yargılamayı gerektirmesi nedeniyle doğrudan takibe konu edilemeyeceğini savunarak davanın reddini istemiştir.
 
 …
@@ -207,6 +229,8 @@ Mahkemece verilen davanın kabulüne ilişkin ilk karar, Dairemizce davacının 
 Davalı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının hüküm fıkrasının iki numaralı bendinin çıkartılması suretiyle DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 11. HD 2023/6791 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984503500)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın esası hakkında karar verilmesine yer olmadığına karar verilmiştir.
 

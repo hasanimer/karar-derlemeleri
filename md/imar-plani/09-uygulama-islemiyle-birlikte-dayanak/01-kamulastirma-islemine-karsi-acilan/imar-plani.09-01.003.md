@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2016/9601 E., 2020/11765 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/635504600)
+
 İstanbul ili, … ilçesi, … mahallesi, … sokak, … pafta, … parsel sayılı taşınmazın 1/1000 ölçekli uygulama imar planında "belediye hizmet alanı"nda kaldığından bahisle 2942 sayılı Kanun uyarınca kamulaştırılarak belediye adına tescil edilmesi hususunda işlemlerinin yürütülmesine dair … tarih ve … sayılı Bahçelievler Belediye Encümeni kararının iptali istenilmiştir.
 
 …
@@ -40,6 +42,8 @@ Bu durumda, İdare Mahkemesince, kamulaştırma işleminin dayanağı olan 1/100
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize konu ... İdare Mahkemesinin … tarih ve E:…
 
 ## Danıştay 6. D. 2016/976 E., 2020/11263 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/633511300)
 
 …
 
@@ -66,6 +70,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin temyize konu … İda
 
 ## Danıştay 6. D. 2016/3214 E., 2020/10918 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/632927700)
+
 Bilecik İli, Osmaneli İlçesi, … Köyü, … Mevkii, … ada, … ve … parsel sayılı taşınmazların kamulaştırılması amacıyla Karayolları Genel Müdürlüğünce kabul edilen … tarih ve … sayılı kamu yararı kararı ile dayanağı İznik-Mekece Devlet Yolu Projesinin taşınmazlara ilişkin kısmının iptali istenilmiştir.
 
 …
@@ -91,6 +97,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin temyize konu ... İda
 
 ## Danıştay 6. D. 2016/7816 E., 2020/9178 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/629290600)
+
 Niğde İli, Ulukışla İlçesi, … Köyü, … Mevkii, … ada, … parsel sayılı taşınmazın kamulaştırılması amacıyla kamu yararı kararı alınmasına dair … tarih ve … sayılı il özel idaresi il encümeni kararının iptali istenilmiştir.
 
 …
@@ -110,6 +118,8 @@ Dava konusu taşınmazda korunması gereken kültür ve tabiat varlığı bulund
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin temyize konu … İdare Mahkemesinin … tarih ve E: … , K: … sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2016/925 E., 2020/8922 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/627455000)
 
 Davacı tarafından, … ili, … ilçesi, … mahallesi, … pafta, … ada, … parsel sayılı taşınmaz üzerinde bulunan trafo tesisine yönelik olarak çekme mesafesi aranmaması yönünde işlem tesis edilmesi talebiyle yapılan başvurunun reddine ilişkin 24/04/2014 tarihli, 8104 sayılı …
 
@@ -143,6 +153,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin temyize konu … İda
 
 ## Danıştay 6. D. 2016/3228 E., 2020/7183 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/636109700)
+
 …
 
 ... ili, ... ilçesi, ... Mahallesi ... Mevkii, ... Pafta, ... Ada, ... parsel sayılı taşınmazın 1/5000 ölçekli nazım imar planı ve 1/1000 ölçekli uygulama imar planında yol alanında kalması nedeniyle davalı idarelerce tasarruf hakkının kısıtlandığı belirtilerek, anılan taşınmaza kamulaştırmasız olarak el atıldığı iddiasıyla fazlaya dair hakları saklı kalmak kaydıyla şimdilik 31.000,00.-TL'nin tazminine karar verilmesi istenilmiştir.
@@ -171,6 +183,8 @@ Yukarıda özetlenen gerekçeyle davanın incelenmeksizin reddine ilişkin temyi
 
 ## Danıştay 6. D. 2013/6220 E., 2018/10656 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1150938800)
+
 Dava konusu edilen yönetmelik hükümlerinin 08.09.2013 tarihli Resmi Gazetede yayımlanan yönetmelikle değiştirilenleri açısından dava hakkında karar verilmesine yer olmadığına karar verilmesi gerektiği, diğer kısımları açısından ise davanın reddi gerektiği savunulmuştur.
 
 …
@@ -188,6 +202,8 @@ Ruhsatı süre nedeniyle hükümsüz hale gelen yapılarda da bu fıkra hükmü 
 
 ## Danıştay 6. D. 2011/7160 E., 2014/2910 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/94045400)
+
 …
 
 .... İdare Mahkemesince verilen ...tarihli, E:..., K:... sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
@@ -204,6 +220,8 @@ Açıklanan nedenlerle, .... İdare Mahkemesince verilen ...tarihli, E:..., K:..
 
 ## Danıştay 6. D. 2008/11947 E., 2010/496 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18434400)
+
 …
 
 .... İdare Mahkemesinin ... günlü, E:... K:... sayılı kararının usul ve yasaya aykırı olduğu ileri sürülerek bozulması istenilmektedir.
@@ -215,6 +233,8 @@ Bu itibarla, İdare Mahkemesince, kamulaştırma işleminin 1/1000 ölçekli uyg
 Açıklanan nedenlerle, .... İdare Mahkemesinin ... günlü, E:... K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2004/3697 E., 2006/4213 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17272900)
 
 …
 
@@ -230,6 +250,8 @@ Açıklanan nedenlerle, temyize konu .... İdare Mahkemesinin ... günlü, E:...
 
 ## Danıştay 1. D. 1998/549 E., 1998/569 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17426400)
+
 Dolayısıyla belediye meclisi 3194 sayılı Kanunun 18 nci maddesinin uygulamasının iptalini isteyemez, uygulamada teknik yanlışlıklar var ise, belediye meclisi bu teknik uygulama yanlışlıklarını çözümler.
 
 Belediyeler imar ve konuta hazır arsaları üretmek çarpık kentleşmenin önüne geçmek zorundadır. İmar planında kamuya ayrılan yol, meydan ve park gibi alanlar 18 nci madde uygulamasıyla kamu hizmetine açılabilecek, şehrin görünümü değişecek, bu düzenlemeye giren parseller toplamının % 35'ine kadar düzenleme ortaklık payı olarak alındığından kamulaştırma işleminden daha faydalı ve ekonomiktir. Dolayısıyla kamu yararı söz konusudur.
@@ -242,6 +264,8 @@ Açıklanan nedenlerle, itirazın kabulü ile 3194 sayılı İmar Kanununun 18. 
 
 ## Yargıtay HGK 2007/951 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76869200)
+
 Mahkemece davanın kısmen karar verilmiş, hüküm davalı idare vekilince temyiz edilmiştir.
 
 …
@@ -253,6 +277,8 @@ Kamulaştırmasız el atma nedenine dayalı tazminat davalarında bedele hükmol
 S O N U Ç : Davalı vekilinin temyiz itirazlarının kabulü ile; direnme kararının yukarıda ve Özel Daire bozma ilamında gösterilen nedenlerden dolayı HUMK nun 429.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 5. HD 2025/12092 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179627900)
 
 Davacılar vekili dava dilekçesinde özetle; Ankara ili, .... ilçesi, .... Mahallesinde bulunan 30400 ada 20 parsel sayılı taşınmazın imar planında "okul alanı" olarak ayrılmasına rağmen kanunda öngörülen 5 yıllık süre içinde programa alınarak kamulaştırma işlemi yapılmadığı gibi çok uzun yıllardan beri müvekkillerin taşınmazdan yararlanmalarının engellendiğini ve fiilen okul da yapıldığını belirterek tazminat bedelinin dava tarihinden itibaren işleyecek faiziyle idareden tahsiline karar verilmesini talep etmiştir.
 
@@ -269,6 +295,8 @@ Mahallesi 30400 ada 20 parsel sayılı taşınmazın onaylı imar planında orta
 Davalı idare vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 5. HD 2025/11744 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178332100)
 
 Davacılar vekili dava dilekçesinde özetle; ... ili, ... ilçesi,....Mahallesi 60447 ada 4 parsel (eski 60447 ada 3 parsel sayılı taşınmazdan ifrazen) sayılı taşınmazın 1/1000 ölçekli Uygulama İmar Planında pazar alanında kaldığını ve davalı idare tarafından fiilen de pazar yeri olarak kullanıldığını ileri sürerek kamulaştırmasız el atılan taşınmaz bedelinin davalı idareden tahsilini talep etmiştir.
 
@@ -287,6 +315,8 @@ Davalı idare vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyl
 
 ## Yargıtay 5. HD 2025/11301 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175878900)
+
 Davacılar vekili dava dilekçesinde özetle; .... ili, ..., ... Mahallesi ... ada 1 parsel sayılı taşınmazda davacıların miras bırakanları adına kayıtlı paylarının bulunduğunu, dava konusu taşınmazın imar planında resmi kurum alanı olarak planlandığını, davalı idare tarafından imar tarihinden itibaren uzun süre taşınmaza imar planına uygun yapı yapılmaması sebebi ile hukuki el atma durumunun fiili el atmaya dönüştüğünü belirterek kamulaştırmasız el atma tazminatının faizi ile birlikte davalıdan tahsilini talep etmiştir.
 
 …
@@ -303,6 +333,8 @@ Davalı idare vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyl
 
 ## Yargıtay 5. HD 2021/11370 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/692646400)
+
 Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
 
 …
@@ -315,6 +347,8 @@ sayılı ilamı ile ''Kamulaştırma Kanunu'nun Ek 1. maddesinin'' Bu süre içe
 Davalı idare vekilinin temyiz itirazları yerinde olduğundan Erzurum Bölge Adliye Mahkemesi 4. Hukuk Dairesinin hükmünün açıklanan nedenlerle HMK’nın 371. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 5. HD 2018/18040 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/448192800)
 
 Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
 
@@ -330,6 +364,8 @@ Davacı vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan ne
 
 ## Yargıtay 18. HD 2015/8624 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/189326900)
+
 Ayrıca 11.06.2013 tarihinde yürürlüğe giren 6487 sayılı Yasa ile 2942 sayılı Kamulaştırma Kanununun değiştirilen Geçici 6. maddesinin 10. fıkrasında da “Uygulama imar planlarında umumi hizmetlere ve resmî kurumlara ayrılmak suretiyle veya ilgili kanunların uygulamasıyla tasarrufu kısıtlanan taşınmazlar hakkında, 03/05/1985 tarihli ve 3194 sayılı İmar Kanununda öngörülen idari başvuru ve işlemler tamamlandıktan sonra idari yargıda dava açılabilir. Bu madde hükümleri karara bağlanmamış veya kararı kesinleşmemiş tüm davalara uygulanır.” hükmü getirilmiştir.
 
 Bu nedenlerle; taşınmaza fiilen el atılmayan kısımlar açısından davacının mülkiyet hakkına getirilen kısıtlamanın, dava konusu taşınmazın, genel ve düzenleyici bir işlem olan imar planıyla kamu hizmetine özgülenmesinden ve bu planda öngörülen kamulaştırma işlemlerinin zamanında yapılmamasından kaynaklandığının kabulü ile idari işlem ve eylemden doğan zarara ilişkin davanın Uyuşmazlık Mahkemesi kararı ve sonradan yapılan yasal düzenleme dikkate alınarak 2577 sayılı İdari Yargılama Usulü Kanunu hükümleri uyarınca idari yargı yerinde çözümlenmesi gerektiğinden 6100 sayılı Hukuk Muhakemeleri Kanununun 114/1-b ve 115/2. maddeleri uyarınca davanın usulden reddine karar verilmesi gerekirken, yazılı şekilde hüküm kurulması doğru görülmemiştir.
@@ -339,6 +375,8 @@ Bu nedenlerle; taşınmaza fiilen el atılmayan kısımlar açısından davacın
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 5. HD 2015/1340 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/145217700)
 
 Mahkemece davanın kabulüne karar verilmiş, hüküm, davalı idare vekilince temyiz edilmiştir.
 

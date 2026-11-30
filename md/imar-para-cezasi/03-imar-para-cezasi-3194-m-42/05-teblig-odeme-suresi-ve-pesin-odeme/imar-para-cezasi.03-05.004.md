@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 10. D. 2019/4919 E., 2021/3955 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/714307000)
+
 Davacının yanında çalışan bir işçinin, işe giriş ve işten ayrılış bildirgeleri ile 2007/11-2010/05 dönemlerine ait aylık prim ve hizmet belgelerinin yasal süresi içinde Kuruma verilmediğinden bahisle 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu'nun 102. maddesi uyarınca 42.434,10 TL idari para cezası ile cezalandırılmasına ilişkin işleme karşı yapılan itirazın reddine dair İstanbul Sosyal Güvenlik İl Müdürlüğü Beykoz Sosyal Güvenlik Merkezinin … tarih ve … (Esas No:…, Karar No:…) sayılı komisyon kararının iptali istenilmiştir.
 
 …
@@ -43,6 +45,8 @@ Davalı idare tarafından, mahkemece yeterli araştırma yapılmaksızın hükü
 Dava konusu işlemin iptaline ilişkin temyize konu ... İdare Mahkemesinin … tarih ve E:…
 
 ## Danıştay 13. D. 2021/154 E., 2021/930 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/666817400)
 
 Davacı şirket tarafından, Yatırım Kuruluşlarının Kuruluş ve Faaliyet Esasları Hakkında Tebliğ'in (III-39.1) 24. maddesinin birinci fıkrasının (a) bendine aykırı olarak teminat tamamlama çağrısında gerekli dikkat ve özenin gösterilmediği gerekçesiyle, 6362 sayılı Sermaye Piyasası Kanunu'nun 103. maddesinin birinci fıkrası uyarınca 27.047,00-TL idari para cezası verilmesine ilişkin … tarih ve … sayılı Sermaye Piyasası Kurulu (Kurul) kararının iptali istenilmiştir.
 
@@ -72,6 +76,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin İdare M
 
 ## Danıştay 6. D. 2019/10715 E., 2020/9785 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/782795600)
+
 Ankara ili, Etimesgut ilçesi, … ada, … parsel sayılı taşınmazda ruhsata aykırı imalatlar yapıldığından bahisle, 3194 sayılı İmar Kanununun 42/2. ve 3. maddeleri uyarınca olmak üzere toplamda … TL idari para cezası verilmesine ilişkin olarak düzenlenen …. tarih ve … sayılı … Belediye Encümeni kararının iptali istenilmiştir.
 
 …
@@ -87,6 +93,8 @@ Kararın usul ve hukuka aykırı olduğu bozulması gerektiği ileri sürülmekt
 3\. 2577 sayılı İdari Yargılama Usulü Kanununun 50. maddesi uyarınca, bu onama kararının taraflara tebliğini ve bir örneğinin de anılan Bölge İdare Mahkemesi İdari Dava Dairesine gönderilmesini teminen dosyanın kararı veren ilk derece Mahkemesine gönderilmesine, 20/10/2020 tarihinde, kesin olarak, kararın imar para cezasının 3194 sayılı İmar Kanununun 42/3. maddesi uyarınca verilen kısmında oybirliği, kararın imar para cezasının 3194 sayılı İmar Kanununun 42/2. maddesi uyarınca verilen kısmında oyçokluğuyla karar verildi.
 
 ## Danıştay 13. D. 2014/2298 E., 2018/544 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577819900)
 
 …
 
@@ -105,6 +113,8 @@ Açıklanan nedenlerle; temyiz isteminin kabulü ile 2577 sayılı İdari Yargı
 
 ## Danıştay 13. D. 2010/1426 E., 2015/3629 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/118267000)
+
 Danıştay Tetkik Hâkimi 'nın Düşüncesi : Temyiz isteminin kabulü gerektiği düşünülmektedir.
 
 …
@@ -120,6 +130,8 @@ Açıklanan nedenlerle; temyiz isteminin kabulü ile 2577 sayılı İdari Yargı
 
 ## Yargıtay CGK 2020/163 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579318700)
+
 Suç tarihinden önce adli sicil kaydı olmayan, adli para cezası ile birlikte iki yıldan az hapis cezası ile cezalandırılan, inceleme konusu suç bakımından karşılaması gereken herhangi bir zarar bulunmayan, yargılama sürecindeki davranışları ve ikrarı lehine takdiri indirim sebebi olarak kabul edilerek hakkında TCK’nın 62. maddesi uygulanan, şahsi, sosyal ve sabıka durumu olumlu değerlendirilerek hakkında hükmolunan hapis cezası ertelenen ve hükmün açıklanmasının geri bırakılmasını talep eden sanık hakkında diğer kişiselleştirme hükümlerinden önce değerlendirilmesi gereken hükmün açıklanmasının geri bırakılması kurumuna ilişkin olarak sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları göz önünde bulundurularak yeniden suç işleyip işlemeyeceğine yönelik bir değerlendirme yapılması, bu değerlendirme sonucunda yeniden suç işlemeyeceği kanaatine varılamaması hâlinde ise diğer kişiselleştirme kurumları olan seçenek yaptırımlara çevirme ve erteleme müesseselerinin tartışılması gerektiği gözetilmeden “... suçun işleniş biçimi, verilen ceza miktarı, sanığa verilen cezanın niteliği, şahsi ve sosyal ve sabıka, ekonomik durumu ile sanığı suça iten sebepler ve cezaların
 caydırıcılık gücü...” şeklindeki yasal ve yeterli olmayan gerekçe ile hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verildiği anlaşılmaktadır. Diğer taraftan şahsi, sosyal ve sabıka durumu olumsuz değerlendirilerek hakkında hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesine karşın hapis cezasının ertelenmesine gerekçe olarak şahsi, sosyal ve sabıka durumunun gösterilmesi suretiyle gerekçeler arasında çelişki oluşturulduğunun da kabulü gerekmektedir.
 
@@ -131,6 +143,8 @@ Konya 14. Asliye Ceza Mahkemesinin 23.02.2016 tarihli ve 1575-193 sayılı diren
 
 ## Yargıtay CGK 2019/65 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/498601300)
+
 İtiraz mercisi olan İstanbul 20. Asliye Ceza Mahkemesince 14.02.2012 tarih ve 40 sayı ile; gerekçe yazılmaması ile itiraz dilekçesinin ve karara dayanak yapılan hukuki mütalaanın karşı tarafa tebliğ edilmeyerek savunma hakkı tanınmaması sebebiyle hukuka aykırı olan idari para cezası tutanağının iptaline ilişkin kararın kaldırılmasına, diğer yönleri incelenmeyen dosyadaki bundan sonraki işlerin mahkemesince yerine getirilmesine karar verilmesi üzerine, İstanbul 19. Sulh Ceza Mahkemesince 16.11.2012 tarih ve 104 sayı ile; itiraz dilekçesi ve dilekçeye ekli belgelerden itiraz edenin iddiası karşısında tutanakta savunmanın aksini gösterir bir açıklık olmamakla itiraz yerinde görüldüğünden idari yaptırım kararının iptaline karar verildiği, ilgili kararın kabahatli şirkete ve idari yaptırım kararı uygulayan idareye tebliğ edilmesi üzerine İstanbul Valiliği Ticaret İl Müdürlüğü tarafından idari para cezasının iptaline ilişkin karara itiraz edildiği, …
 
 …
@@ -139,14 +153,20 @@ Somut olayımızda itiraza konu kararda idari para cezasına yapılan itiraz ba�
 
 ## Yargıtay CGK 2018/215 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/434069700)
+
 Yukarıda yapılan açıklamalar çerçevesinde maddi olayda, görevi yaptırmamak için direnme suçundan TCK'nun 265/1, 62, 50/1-a ve 52/4. maddeleri uyarınca 3.000 Lira adli para cezası ile cezalandırılmasına karar verilen sanığın, geçmişi ve sosyal ilişkileri ile fiilden sonraki ve yargılama sürecindeki davranışları göz önüne alınıp lehine takdiri indirim sebebi kabul edilerek TCK’nun 62/1. maddesi gereğince cezasından takdiren 1/6 oranında indirim yapıldığı görülmektedir.
 
 ## Yargıtay CGK 2017/444 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/402700800)
 
 Yasaya aykırı, sanık müdafiinin temyiz itirazları bu nedenle yerinde olduğundan, CMUK’nın 321. maddesi gereğince hükmün bozulmasına; ancak, bu aykırılığın yeniden duruşma yapılmaksızın aynı Kanun'un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan; hüküm fıkrasının sanıkla ilgili 2. bölümündeki 1. paragraftan sonra gelmek üzere 'Suç tarihinde 15-18 yaş grubunda olan sanık ...'nun cezasından TCK'nın 31. maddenin 3. fıkrası gereğince (1/3) oranında indirim yapılarak 6 yıl hapis ve 1333 gün adli para cezası ile cezalandırılmasına', 2. paragraftan sonra gelmek üzere 'Sanık ...'nun cezasından TCK'nın 62. maddesi uyarınca 1/6 oranında indirim yapılarak 5 yıl hapis ve 1110 gün adli para cezası ile cezalandırılmasına' ve 4. paragraftan sonra gelmek üzere 'Sanık ... hakkında verilen 1110 gün adli para cezasının TCK'nın 52. maddesinin 2. fıkrası gereğince günlüğü takdiren 20 TL'den olmak üzere toplam 22.200 TL adli para cezası ile cezalandırılmasına ve TCK'nın 52. maddesinin 4. fıkrası gereğince adli para cezasının birer ay arayla takdiren 24 eşit taksitte sanıktan tahsiline, taksitlerden birinin zamanında ödenmemesi halinde geri kalan kısmın tamamının tahsil edileceği ihtarına', 5.
 paragrafındaki '5237 sayılı TCK'nın 53/1. maddesi uyarınca sanıkların' ibaresindeki 'sanıkların' ibaresi yerine 'sanıklar Ramazan ve Sedat'ın' ibaresinin yazılması, …
 
 ## Yargıtay CGK 2014/490 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/84009700)
 
 Yerel mahkemece, sanık hakkında hükmolunan adli para cezasının kanunen ertelenmesine imkan bulunmamasına rağmen, "sanığın sabıkalı oluşu, suç işleme yönündeki olumsuz tutumu" şeklindeki gerekçe ile ertelenmesine, "sanığın daha önce kasıtlı bir suçtan mahkum olmuş olması" şeklindeki gerekçeyle de hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verildiği, …
 
@@ -159,6 +179,8 @@ Diğer taraftan, 5237 sayılı TCK'nun 168/1. maddesi uyarınca yapılan 2/3 ora
 Kahramanmaraş 2. Ağır Ceza Mahkemesinin 03.06.2008 gün ve 143-87 sayılı kararının, sanığın suç tarihinden önce kasıtlı bir suçtan mahkûmiyeti bulunmadığı gözetilmeden, kasıtlı bir suçtan mahkûm olduğu gerekçesiyle, hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi ve 5237 sayılı TCK'nun 168/1. maddesi uyarınca yapılan 2/3 oranında indirim sonucu, adli para cezası için belirlenen tam gün sayısının 1 gün yerine 4 gün olarak belirlenmesi isabetsizliklerinden BOZULMASINA …
 
 ## Yargıtay CGK 2010/12 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76720500)
 
 Sanık M...S...’nün suç tarihinde 18 yaşını tamamlamaması karşısında, 5275 sayılı Yasanın 106/4. maddesi uyarınca ödenmeyen adli para cezasının hapis cezasına çevrilemeyeceğinin gözetilmemesi, …
 
@@ -176,6 +198,8 @@ Açıklanan nedenlerle, sanığın temyiz istemi yerinde görüldüğünden hük
 
 ## Yargıtay 7. CD 2025/13141 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188005500)
+
 Temel ceza üzerinden 5607 sayılı Kanun'un 3/22. maddesi uyarınca indirim uygulanıp, 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 62/1. maddesi uyarınca takdiri indirim uygulandıktan sonra gün adli para cezasının "1 gün" yerine "0 gün" olarak hesaplanması suretiyle eksik ceza tayini, …
 
 Sanık hakkında 5237 sayılı Kanun'un 50/1-a. maddesi uyarınca "adli para cezası" seçenek yaptırımına çevrilen cezanın zamanında ödenmemesi halinde, 5237 sayılı Kanun'un 50/6. maddesi gereğince işlem yapılması yönünde ihtarat yapılması gerektiğinin gözetilmemesi,
@@ -188,11 +212,15 @@ Açıklanan nedenlerle, katılan ... İdaresi vekilinin ve sanığın temyiz ist
 
 ## Yargıtay 7. CD 2025/11266 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188676400)
+
 Kararda sanık hakkında tayin edilen 3 yıl hapis ve 150 gün adli para cezasından 7242 sayılı Kanun ile değişik 5607 sayılı Kaçakçılıkla Mücadele Kanunu'nun 3/22 maddesi gereğince 1/2 oranında indirim yapılarak sanığın ''1 yıl 6 ay hapis ve 75 gün adli para cezası'' ile cezalandırılmasına karar verildiği, 5237 sayılı TCK 62. maddesinin uygulanmamasına rağmen hüküm fıkrasında sanığın neticeten ''1 yıl 3 ay hapis ve 1.500 TL adli para cezası'' ile cezalandırılmasına karar verildiği belirtilerek çelişkiye neden olunması, hukuka aykırı bulunmuştur.
 
 Açıklanan nedenlerle, katılan ... İdaresi vekili ve sanık müdafiin temyiz istemleri yerinde görüldüğünden hükmün, 1412 sayılı Ceza Muhakemeleri Usulü Kanunu’nun 321. maddesi gereği, Tebliğname’ye uygun olarak, oy birliğiyle BOZULMASINA …
 
 ## Yargıtay 7. CD 2025/10448 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179655600)
 
 Sanıkta ele geçen kaçak sigara miktarı itibarıyla temel ceza tayininde 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 61. maddesi gereğince teşdit gerektirmediği halde gün adli para cezasında teşdiden uygulama yapılması, …
 
@@ -204,6 +232,8 @@ Açıklanan nedenlerle, sanığın ve katılan vekilinin temyiz istemleri yerind
 
 ## Yargıtay 12. CD 2025/6784 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179017900)
+
 2863 sayılı Kanununa aykırılık suçundan sanık hakkında tayin olunan 2 yıl hapis ve 5 gün adli para cezasından 5237 sayılı TCK'nın 62/1. maddesi gereğince 1/10 oranında indirim yapılarak 1 yıl 9 ay 18 gün hapis ve 4 gün adli para cezasına hükmedilmesi gerekirken, hesap hatası yapılarak 1 yıl 8 gün hapis cezası ve 4 gün adli para cezasına karar verilip, 4 gün adli para cezasının da 5237 sayılı TCK'nın 52/2. maddesi gereğince günlüğü 20,00 TL'den paraya çevrilmesi sırasında 80,00 TL adli para cezası yerine 800,00 TL adli para cezasına hükmedilmesi suretiyle fazla ceza tayini, Kanuna aykırı olup, kanun yararına bozma talebi yerinde görülmüştür.
 
 …
@@ -211,6 +241,8 @@ Açıklanan nedenlerle, sanığın ve katılan vekilinin temyiz istemleri yerind
 Beyşehir 2. Asliye Ceza Mahkemesinin 14.03.2024 tarihli ve 2023/574 Esas, 2024/210 Karar sayılı kararının 5271 sayılı Kanun’un 309/4-d maddesi gereği, oy birliğiyle KANUN YARARINA BOZULMASINA …
 
 ## Yargıtay 12. CD 2025/4555 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1150432700)
 
 Mahkemece, sanık hakkında 2863 sayılı Kanuna aykırılık suçundan, 5271 sayılı Kanunun 223/2-a maddesi uyarınca beraat kararı verilmiş, hükmün katılan vekili tarafından temyizi üzerine Dairemizin 20.01.2022 tarihli, 2019/1082 Esas, 2022/450 Karar sayılı ilamı ile, "Sanığın atılı suçtan mahkûmiyetine karar verilmesi gerektiğinin gözetilmemesi" gerekçesi ile hükmün bozulduğu, bozma ilamı üzerine mahkemece, sanık hakkında 2863 sayılı Kanunun 65/1, 5237 sayılı TCK'nın 62, 52/2-4, 53. maddeleri uyarınca 2 yıl 6 ay hapis ve 25.260,00 TL adli para cezası ile cezalandırılmasına ve hak yoksunluklarının uygulanmasına karar verilmiş, Yargıtay Cumhuriyet Başsavcılığınca tanzim olunan zamanaşımı nedeniyle düşme görüşlü Tebliğname ile dava dosyası Dairemize tevdi olunmuştur.
 
@@ -222,11 +254,15 @@ Hukuka aykırı olup, açıklanan nedenle Çaykara Ceza Mahkemesinin kararına y
 
 ## Yargıtay 7. CD 2025/1262 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1137789600)
+
 Hükmün (4) numaralı, sanık hakkında 5607 sayılı Kanun'un 5/2. maddesinin uygulandığı, bendinden ''1/3 oranında indirilerek 8 ay hapis ve 1 gün adli para cezası ile cezalandırılmasına'' ibaresi çıkarılarak, yerine gelmek üzere ''1/2 oranında indirim yapılarak 6 ay hapis ve 1 gün adli para cezası ile cezalandırılmasına" ibaresinin eklenmesi, devamında yer alan bentten "6 ay 20 gün" ibaresinin çıkarılarak, yerine gelmek üzere "5 ay" ibaresinin eklenmesi, …
 
 Hükmün (11) numaralı bendinin çıkartılarak yerine gelmek üzere "Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca maktu vekalet ücretinin sanıktan alınarak katılan ... Bakanlığına verilmesine" ibaresinin eklenmesi suretiyle hükmün, Tebliğname’ye kısmen uygun olarak, oy birliğiyle DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 7. CD 2024/9562 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1104358900)
 
 Hükmün 5 inci fıkrasından ''1/3 oranında indirim yapılarak sanığın 8 AY HAPİS VE 1 GÜN ADLİ PARA CEZASI ile cezalandırılmasına," ibaresi çıkarılarak yerine ''1/2 oranında indirim yapılarak 6 ay hapis ve 1 gün adli para cezası ile cezalandırılmasına" ibaresinin eklenmesi, hükmün 5237 sayılı Kanun'un 62/1. maddesinin uygulandığı bendinden ''6 AY 20 GÜN HAPİS VE 1 GÜN ADLİ PARA CEZASI ile cezalandırılmasına,'' ibaresi çıkarılarak yerine ''5 ay hapis ve 1 gün adli para cezası ile cezalandırılmasına" ibaresinin eklenmesi, …
 
@@ -234,8 +270,12 @@ Sanık hakkında 5237 sayılı Kanun'un 53. maddesi gereğince hak yoksunluğu u
 
 ## Yargıtay 7. CD 2024/7847 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1089493200)
+
 Gerekçe bölümünde açıklanan nedenlerle o yer Cumhuriyet savcısının temyiz istemi yerinde görüldüğünden hükmün, 1412 sayılı Kanun’un 321 inci maddesi gereği BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı Kanun’un 322 nci maddesi gereği hükmün 5 inci fıkrasından ''sanığın cezasının 1/3 oranında indirilerek sanığın 8 ay hapis ve 1 gün adli para cezası ile cezalandırılmasına'' ibaresi çıkarılarak yerine " sanığın cezasında 1/2 oranında indirim yapılarak 6 ay hapis ve 1 gün adli para cezası ile cezalandırılmasına" ibaresinin eklenmesi, 6 ncı fıkrasından ''6 ay 20 gün hapis ve 1 gün adli para cezası ile cezalandırılmasına'' ibaresi çıkarılarak yerine "5 ay hapis ve 1 gün adli para cezası ile cezalandırılmasına" ibaresinin eklenmesi, suretiyle hükmün Tebliğname’ye kısmen uygun olarak, oy birliğiyle DÜZELTİLEREK ONANMASINA, 30.09.2024 tarihinde karar verildi.
 
 ## Yargıtay 7. CD 2024/5514 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1073443100)
 
 Gerekçe bölümünde açıklanan nedenlerle sanığın temyiz istemi yerinde görüldüğünden hükmün, 1412 sayılı Kanun’un 321 inci maddesi gereği BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı Kanun’un 322 nci maddesi gereği hükümden ''1/3 indirim yapılarak 8 ay hapis ve 1 gün adli para cezası ile cezalandırılmasına'' ibaresi çıkarılarak yerine ''1/2 indirim yapılarak 6 ay hapis ve 1 gün adli para cezası ile cezalandırılmasına" ibaresinin eklenmesi, hükmün 5237 sayılı Türk Ceza Kanunu'nun (5237 sayılı Kanun) 62/1. maddesinin uygulandığı bendinden ''6 ay 20 gün hapis ve 1 gün adli para cezası ile cezalandırılmasına'' ibaresi çıkarılarak yerine ''5 ay hapis ve 1 gün adli para cezası ile cezalandırılmasına" ibaresinin eklenmesi, hükmün 5237 sayılı Kanun'un 50/1-a ve 52/2-3 maddesinin uygulandığı bendinden ''4000,00 TL '' ibaresi çıkarılarak yerine ''3000,00 TL" ibaresinin eklenmesi, suretiyle hükmün Tebliğname’ye aykırı olarak, oy birliğiyle DÜZELTİLEREK ONANMASINA, 21.05.2024 tarihinde karar verildi.

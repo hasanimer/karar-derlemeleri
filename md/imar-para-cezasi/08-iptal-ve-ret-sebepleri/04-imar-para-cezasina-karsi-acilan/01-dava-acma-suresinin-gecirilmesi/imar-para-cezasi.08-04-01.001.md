@@ -34,6 +34,8 @@ Mahkeme 23/6/2017 tarihli kararla davanın reddine karar vermiştir. Karar gerek
 
 ## Danıştay İDDK 2015/2469 E., 2017/7 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/336995300)
+
 …
 
 .... İdare Mahkemesinin....günlü, E:..., K:... sayılı ısrar kararının, davacı tarafından temyizen incelenerek bozulması istenilmektedir.
@@ -164,6 +166,8 @@ Dosyanın incelenmesinden; davaya konu vergi borçlarının asıl borçlu kulüp
 
 ## Danıştay 4. D. 2025/991 E., 2025/4930 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194726600)
+
 …
 
 ...İdare Mahkemesince verilen... tarih ve E:..., K:... sayılı kararda; yaptırılan keşif sonucunda düzenlenen bilirkişi raporu ile dava dosyasında bulunan bilgi ve belgelerin birlikte değerlendirilmesinden; dava konusu binanın en azından Nisan 2002 tarihinden bu yana (ulaşılabilen en eski tarihli uydu fotoğrafı) aynı kontur ve gabaride olacak şekilde mevcut olduğu, ayrıca dava konusu yapı tatil tutanağında binanın mevcut bir bina olduğunun belirtildiği, ancak sokak fotoğraflarının incelenmesi sonucunda, dava konusu binadaki tüm cephe kaplamalarının, doğramaların ve yapının içinin yenilenmesi niteliğindeki aykırılığın, Mayıs 2022 tarihi sonrasında yapılmış olduğunun anlaşıldığı, dava konusu aykırılığın yapıldığı binanın imar mevzuatı uyarınca yapı niteliğinde olduğu, ancak aykırılığın kendisinin (mevcut binanın tüm cephe kaplamalarının, doğramalarının ve yapının içinin yenilenmesinin) 3194 sayılı İmar Kanunu’nun “Yapı Ruhsatiyesi” başlıklı 21’inci maddesinin son fıkrası uyarınca ruhsata tabi olmayan inşai faaliyetler kapsamında olduğu; uyuşmazlık konusu taşınmazda yapılan eklentilerin (tüm cephe kaplamalarının, doğramalarının ve yapının içinin yenilenmesinin) basit tadilat
@@ -184,6 +188,8 @@ Temyize konu ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin...tarih ve E
 
 ## Danıştay 6. D. 2022/8006 E., 2025/4503 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188500800)
+
 TARAFLARIN İDDİALARI : 1- Davacı tarafından;
 Bursa Büyükşehir Belediyesinin tutanak düzenleme ve imar para cezası verme yetkisinin bulunmadığı, davalı idarece, ruhsata aykırı olduğu ileri sürülen imar alanlarına ilişkin, yapı ruhsatının olduğu ve söz konusu yapı ruhsatının iptal edilmediği, ruhsatlar hukuken ayakta iken, söz konusu alanların ruhsatsız olduğu gerekçesiyle verilen dava konusu para cezasının tamamının hukuka aykırı olduğu, ... idare Mahkemesince idarenin yerine geçilmek suretiyle, cezaya esas iki ayrı yapı tespit ve seviye tutanağı üzerinden ve bu tutanaklardaki kabul ve varsayımların da ötesine geçildiği, tamamen varsayımlar ve yüzdelik oranlar üzerinden bir ceza hesaplaması yapıldığı ve çok sayıda hukuka aykırılık sebebinin bulunduğu, idari para cezasının nasıl verildiği ve nasıl hesaplandığına ilişkin belediye encümeni kararında hiçbir açıklama bulunmadığı, para cezasının 2020 tarihli tarifeye göre değil 2018 tarihindeki tarifeye göre hesaplanması gerektiği, para cezasının hem kendisinin hem de hesap şeklinin hukuki dayanaktan yoksun olduğu, kaldı ki davanın süresinde açıldığı ve yapı tatil tutanağı yönünden verilen davanın süre aşımı yönünden reddi kararının hatalı olduğu belirtilerek temyize konu kararın
 aleyhe olan kısmının usul ve hukuka aykırı olduğu iddiasıyla bozulması gerektiği ileri sürülmektedir.
@@ -193,6 +199,8 @@ aleyhe olan kısmının usul ve hukuka aykırı olduğu iddiasıyla bozulması g
 Kararın, para cezasına ilişkin kısmının BOZULMASINA …
 
 ## Danıştay 6. D. 2022/7591 E., 2025/4501 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188428200)
 
 …
 
@@ -223,6 +231,8 @@ Ek cümlenin eklenmesine ilişkin 7524 sayılı Kanunun 52. maddesinde gerekçe 
 Uyuşmazlıkta, davacı şirketin yapı denetim hizmeti sorumlusu olduğu Edirne İli, Merkez İlçesi, ... ada, .... parsel sayılı taşınmazda bulunan ... YİBF numaralı yapıda 4708 sayılı Yapı Denetimi Hakkında Kanunun 8. maddesinin 1. fıkrasının (b) bendinde belirtilen görev ve sorumlulukların yerine getirilmediğinin tespit edildiğinden bahisle aynı Kanunun 8. maddesi uyarınca 11.760,32-TL idari para cezası uygulanmasına ilişkin Edirne Valiliğinin ... tarih ve ... sayılı işleminin iptali istemiyle dava açıldığı, ... İdare Mahkemesince tek hakimle verilen kararla istinaf kanun yolu açık olmak üzere davanın reddine karar verildiği …
 
 ## Danıştay 7. D. 2023/2822 E., 2025/1933 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181880300)
 
 …
 

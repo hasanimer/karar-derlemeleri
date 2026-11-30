@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Sakarya BAM 7. HD 2026/743 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207198100)
+
 İlk derece mahkemesince 28/11/2025 tarihli ara karar ile; " ... 1-Davacı vekilinin ihtiyati tedbir talebinin REDDİNE ...
 
 …
@@ -102,6 +104,8 @@ yasağına ilişkin ihtiyati tedbir kararı verilebilmesi için 6100 sayılı HM
 
 ## İstanbul BAM 13. HD 2026/95 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194873100)
+
 Davacı vekili dava dilekçesinde özetle; davacı banka ... Şubesi müşterisi ...Anonim Şirketi tarafından, tahsili amacıyla bankaya teslim edilen ve bankanın vekil hamil sıfatıyla nezdinde bulundurduğu, (6) adet çekin, bankanın tahsil işlemleri esnasında kargoda zayii olduklarını ileri sürerek; 11.04.2025 keşide tarihli... Bankası A.ş , .../ ... şubesi, hesap numarası ...., seri numarası ......, keşidecisi ... ......
 
 …
@@ -119,6 +123,8 @@ Davacının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b1 maddesi gere�
 
 ## İstanbul BAM 13. HD 2025/1992 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184394200)
+
 …
 
 .....Tüm dosya kapsamında yapılan inceleme sonucunda; Talebin ... Bankası, Gebze/İzmit Şubesi'ne ait, 05/10/2025 tarihli , 100.000,00 TL bedelli, 2061041 seri nolu çek, ... Bankası, Gebze/İzmit Şubesi'ne ait, 05/11/2025 tarihli , 150.000,00 TL bedelli, 2061042 seri nolu çek, ... Bankası, Gebze/İzmit Şubesi'ne ait, 05/12/2025 tarihli , 150.000,00 TL bedelli, 2061043 seri nolu çek, ... Bankası, Gebze/İzmit Şubesi'ne ait, 31/12/2025 tarihli , 200.000,00 TL bedelli, ... seri nolu çeklerin icra takibine konu edilmemesi ve çeklerin ödenmesinin durdurulması talebine ilişkin olduğu, dosyaya sunulan ve incelenen evraklar gözetildiğinde ihtiyati tedbir talep edenin HMK 389 vd.
@@ -130,6 +136,8 @@ isteyen davacı vekilinin talebinin İİK 72/2.maddesi gereğince kabulü KABUL�
 Davacının istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2025/1743 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185853200)
 
 Davacı vekilinin 26/02/2021 tarihli dava dilekçesinde özetle; Keşideci ...ve Tekstil Sanayi Ltd. Şti. ye ait, ... ..., Siteler İkitelli Şubesi, 15/10/2020 tarihli 74.756 TL bedelli ... Tekstil San Tic.
 
@@ -148,6 +156,8 @@ Usûl ve yasaya uygun İstanbul 5. Asliye Ticaret Mahkemesi'nin 25/10/2022 tarih
 
 ## İstanbul BAM 13. HD 2025/1732 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177416900)
+
 İcra Müdürlüğünün ... Esas sayılı dosyalarına ilişin aynı ciro silsilesi ve davacı yanın aynı ciro imzası ile müvekkil şirkete geçen ve müvekkil şirket tarafından üçüncü şahıslara ciro edilen çeklere ilişkin olarak davacı şirket tarafından hiçbir şekilde istirdat davası ikame edilmemiş olması itibari ile davacı yanın huzurda ki davaya ilişkin beyanlarının da asılsız olduğu sonucunun ortaya serildiğini, müvekkil şirketin mezkur çekleri davacı şirketten ciro ile aldığını ve sonrasında oluşan borçlarına ilişkin olarak üçüncü şahıslara kullandırıldığını, işbu çeklerden 3 tanesinin çeklere ilişkin ödeme yasağı bulunduğunu, buna ilişkin olarak taraflarınca İstanbul 30. İcra Müdürlüğünün ...
 Esas sayılı dosyalarından icra takibi başlatıldığını ve bir kısım icra dosyalarına ilişkin çek bedellerinin çek keşidecisi şirketten tahsil edildiğini, Yine 11.10.2019 tarihli sulh ve ibra protokolüne konu ve aynı ciro silsilesine konu işbu 3 adet çekin ve icra takibine ilişkin olarak, davacı şirkete ait ciro imzasının yine aynı imza olduğunu, davacı şirketin işbu 3 çeke ilişkin olarak yine ödeme yasağı kararı aldırmış olduğunu, ancak davacı şirketin işbu 3 çeke ilişkin olarak hiçbir şekilde istirdat davası ikame etmediğini, davacı yanın aynı çeklere ilişkin olarak istirdat davası ikame etmeksizin sadece dava konusu çeklere ilişkin istirdat davası ikame etmesinin Türk Medeni Kanunu Dürüstlük Kuralı ve Çelişkili Davranma yasağına aykırı olduğunu, Dava konusu çekin yağma sureti ile elinden alındığını iddia eden ve huzurda ki davayı ikame eden davacının şirketin aynı sözleşmede bulunan 3 adet çeke ilişkin ikame edilmiş olan İstanbul 30. İcra Müdürlüğü’nün ...
 
@@ -156,6 +166,8 @@ Esas sayılı dosyalarından icra takibi başlatıldığını ve bir kısım icr
 Davalı ... ....Ltd. Şti.'nin istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2025/1671 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180254700)
 
 Triko arasındaki cari hesaba konu faturaların ispata muhtaç olduğunun belirtildiği, Dosyanın yapılan incelemesi ve değerlendirilmesi sonucunda; davaya konu uyuşmazlığın çekten kaynaklı yetkili hamil olunduğundan bahisle çek istirdatı talebine ilişkin olduğu, yargılama sırasında keşideci tarafından çek bedelinin icra dosyasına yatırıldığı, iş bu davada ispat yükün davacı tarafta olduğu davacı tarafın çekin yetkili hamili iken çekin çalındığını, davalının kast ya da ağır kusur ile çeki iktisap ettiğini yetkili hamil olmadığını ispat etmesi gerektiği, davacı tarafın çek üzerinde cirosu ile kaşe ve imzasının bulunduğu, çekin davacı taraf ticari defterine 21.11.2020 tarihli tahsilat makbuzuyla kayıtlı olduğu, davacının işyerinde 25.12.2020 tarihinde hırsızlık olayı yaşandığı, bu olaya ilişkin kapsamlı soruşturma dosyasının devam ettiği, çekin davalı taraf ticari kayıtlarına 30.12.2020 tarihinde girdiği, davalının 2020 yılı ticari kayıtlarına ilişkin vergi incelemesi geçirdiği, 2022-A-8934/24 nolu raporunda davalı şirket yetkilisi hakkında 2021 yılında sahte belge kullanılması iddiasına dayalı Vergi müfettişliğince suç duyurusunda bulunulduğu, davalı şirket ile önceki ciranta arasında
 cari hesaba konu faturaların ispata muhtaç olduğu, Bakırköy 3 ATM 'nin 2021/482 esas ile 20222/291 karar sayılı kararındaki dosyadaki, Bakırköy 6 ATM'nin 2021/515 esas, Bakırköy 7 ATM'nin 2021/387 esas, Bakırköy 2 ATM'nin 2021/487 esas, Bakırköy 1 ATM'nin 2021/492 esas, Bakırköy 3 ATM'nin 2021/520 esas, 2021/746 esas , 2021/767 esas 2020/592 esas, Bakırköy 2 ATM'nin 2021/554 esas , Bakırköy 4 ATM 2020/457 esas sayılı dosyalarında davaya konu çeklerin aynı yada benzer ciro silsilesiyle yer aldığı, davalı tarafın defterinde çek girişlerinin 2020 yılı 2.
@@ -180,6 +192,8 @@ TTK'nın778/1-ı maddesi yollamasıyla bonolar hakkında da uygulanması gereken
 Bu itibarla, esasında irade dışı elde çıkma nedenine dayalı hasımsız görülen iptal isteminde kambiyo evrakını elinde bulunduran bilinmemektedir. Bu sebeple, zayi nedenine dayalı iptal istemine özgü tedbir muhatabın (bono yönünden keşidecinin) kambiyo bedelini ödemekten men edilmesidir. Zayi istemi neticesinde verilebilecek hüküm yasal ilan süreleri içerisinde ibraz vaki olmadığı takdirde iptal kararı vermekten ibarettir. Dava hasımsız olarak açılıp yürütülmesi gerektiğinden üçüncü şahısların yetkili hamilin hukukunu etkiler nitelikte değildir.
 
 ## İstanbul BAM 44. HD 2025/1432 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184188600)
 
 Davacı vekili dava dilekçesinde özetle: davalı-borçlu aleyhinde takibe, davalı borçlunun haksız ve hukuka aykırı olarak itirazı nedeniyle, itiraz edilen asıl alacak kaleminden 23.000,00 USD'ye ve bu miktara takip öncesi işleyen 1.684,27 USD tutarındaki faize itirazın iptali ile takibin devamı, ayrıca asıl alacak miktarına takip tarihinden itibaren 3095 sayılı kanunun 4/a maddesi uyarınca Devlet Bankalarının yabancı para ile açılmış bir yıl vadeli mevduat hesabına ödediği en yüksek faizin uygulanması, takibe haksız ve kötü niyetli itiraz nedeniyle asıl alacak üzerinden asıl alacağın %20'sinden az olmamak üzere tazminata hükmedilmesi, itiraz edilen asıl alacak kaleminden 24.122,44 TL'ye ve bu miktara takip öncesi işleyen 1.705,09 TL tutarındaki faize itirazın iptali ile takibin devamı, ayrıca asıl alacak miktarı olan 24.122,44-TL'ye takip tarihinden itibaren ticari faiz uygulanması, takibe haksız ve kötü niyetli itiraz nedeniyle asıl alacak üzerinden %20 den az olmamak üzere tazminata hükmedilmesi hususlarında karar verilerek yargılama giderleri ve vekalet ücretinin davalı borçlu uhdesinde bırakılmasına karar verilmesini dava ve talep etmiştir.
 

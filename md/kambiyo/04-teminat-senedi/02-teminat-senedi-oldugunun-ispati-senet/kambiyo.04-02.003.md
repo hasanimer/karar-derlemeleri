@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2021/6881 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/721161400)
+
 Davacılar vekili, taraflar arasında toptan un ticareti yapıldığını, yapılan sözleşmeye istinaden bu ticari ilişkiye teminat olmak üzere davalıya 160.000,00 TL tutarlı bono düzenlenip verildiğini, tarafların yeniden bir sözleşme yaparak 2.500 torba un tesliminin 197.100,00 TL bedelle yapılacağı hususunda anlaşıldığını, davalının yalnız 1.500 torba un teslim etmesi üzerine tarafların bu kez 03.03.2010 tarihinde bir araya gelerek davacının 165.000,00 TL borca karşılık 4 adet 4.000,00 TL, 10 adet 7.185,00 TL ve 11 adet 7.000,00 TL'lik bono düzenleyerek davalıya teslim edildiğini, sözleşmede bonoların erken ödenmesi halinde aylık 1.080,00 TL her ay için indirim yapılacağının kararlaştırılarak teminat senedinin iade edileceği, bu senetlerden bir tanesi ödenmediği taktirde davalı satıcının sözleşmeyi tek taraflı feshederek durdurulan işlemlerin yeniden başlatılacağının kararlaştırıldığını, davalı tarafından Gaziantep 9.
 
 …
@@ -40,6 +42,8 @@ Bölge Adliye Mahkemesince, davacının Antalya 8. İcra Müdürlüğü'nün 201
 SONUÇ: Yukarıda açıklanan nedenlerle, davacılar vekilinin temyiz istemlerinin reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1. maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2021/5625 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/696029800)
 
 Davacı vekili, müvekkili aleyhine takibe konulmuş olan 71.500,00 TL bedelli bononun teminat senedi olduğunu, davalının aralarında çıkan tartışma neticesinde kollukta alınan beyanında senedin teminat senedi olduğunu ikrar ettiğini, bedelsiz olan bono nedeni ile davalıya borçlu olmadığını ileri sürerek, müvekkilinin bono nedeni ile davalıya borçlu olmadığının tespitini ve davalının % 20'den aşağı olmamak üzere kötüniyet tazminatına mahkum edilmesini talep etmiştir.
 
@@ -63,6 +67,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacının temyiz isteminin kabulü ile
 
 ## Yargıtay 11. HD 2021/3916 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/670742800)
+
 Davacı vekili; müvekkilinin oğlunun davalı taraftan almış olduğu 355.500,00-TL borcu ödeyemediğini, bu sebeple davalı taraf ile hiçbir ticari iş ilişkisi olmayan müvekkilinin, oğlunun borcunu taksitli olarak ödemek için davalı taraf ile anlaşması üzerine davalının alacaklı, müvekkilinin ise borçlu olduğu, 08.02.2016 tanzim, 10.05.2016 ödeme tarihli 543.000,00 TL bedelli bononun düzenlendiğini, bu bononun taksitler halinde ödenmek üzere teminat amacıyla imzalanarak oğlunun borcuna karşılık davalıya verildiğini, asıl borç ödendiğinde teminat olarak verilen yüksek bedelli bononun hükümsüz kalacağının sözlü olarak dile getirildiğini, yine taksitler şeklinde ödenmesi kararlaştırılan bonolar karşılığında toplam 220.000,00 TL ödendiğini, yapılan bu ödemeler dışında davalının ...
 
 …
@@ -78,6 +84,8 @@ Somut olaya uygulanması gereken 6100 sayılı HMK'nın 201. maddesi uyarınca s
 SONUÇ: Yukarda (1) nolu bentte açıklanan nedenlerle davacı vekilinin sair temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle, davacı vekilinin temyiz isteminin kabulü ile İlk Derece Mahkemesince verilen karara yönelik istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının BOZULARAK KALDIRILMASINA …
 
 ## Yargıtay 11. HD 2021/2023 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/655695700)
 
 Davacı vekili, taraflar arasında 18.08.2010 tarihli resmi yazılı işletme hakkının devri sözleşmesi yapıldığını, bu sözleşmede işletme devir bedelinin harç ve masraflardan kaçınmak için 5.000,00 TL olarak gösterildiğini, taraflar arasında önceden imzalanmış adi yazılı 07.06.2010 tarihli önsözleşme ve tarihsiz devir sözleşmeleri ile devir bedelinin 300.000,00 TL olarak karşılaştırıldığını, taraf iradeleriyle yapılan değişiklikler neticesinde davalının 200.000 TL’yi nakit ve çek şeklinde, 100.000,00 TL’nin ise mesken devri karşılığında ödeneceğinin kararlaştırıldığını, meskenin üzerinde ipotek bulunması nedeniyle bu ipoteğin kaldırılmasının teminatı olarak davalı tarafından davacıya 30.10.2010 tarihli 100.000,00 TL bedelli çek verildiğini, tarafların ayrıca meskenin devredilmemesi halinde davalı tarafından devir bedelinin iki katı olan 200.000,00 TL cezai şart ödeneceğini kararlaştırdıklarını, 100.000 TL bedelli çekin bankaya ibraz edilmediğini, davalı tarafça da devri kararlaştırılan meskenin davacıya devredilmediğini, buna göre oluşan 300.000 TL davacı alacağının tahsili için başlatılan takibe davalının haksız olarak itiraz ettiğini ileri sürerek, itirazın iptalini, icra inkar
 tazminatının davalıdan tahsilini talep ve dava etmiştir.
@@ -96,6 +104,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davalı vekilinin temyiz isteminin reddi
 
 ## Yargıtay 15. HD 2021/1812 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/662203100)
+
 İlk derece mahkemesince, senedin teminat amaçlı olarak düzenlendiğini davacının yazılı delillerle ispatlaması gerektiği, bono metni üzerinde teminat amacıyla düzenlendiğini gösterir herhangi bir ibare bulunmadığı gibi davacının iddiasını ispat edecek mahiyette delil de sunamadığı, diğer davalı ... yönünden senedin illetten mücerret olması, davalının bonoyu iktisap ederken kötüniyetli olduğunun ispat edilmesi gerekmesi karşısında davacının bu davalı yönünden de davasını ispat edemediği, davacının senedin teminat fonksiyonunun kalmadığı ve bedelsizlik iddiasını yazılı deliller ile kanıtlaması gerekirken iddialarını ispata yarar herhangi bir yazılı delil sunmadığı gibi açıkça yemin deliline de dayanmadığı gerekçesiyle açılan davanın reddine karar verilmiştir.Kararın davacı vekili tarafından temyiz edilmesi üzerine Dairemizin 15.06.2020 günlü, 2019/3428 E..- 2020/1518 K. sayılı ilamı ile yerel mahkeme kararının onanmasına dair verilen karara karşı davacı vekili tarafından karar düzeltme talebinde bulunulmuştur.Davaya konu senet, taraflar arasında imzalanan protokolde miktarı da belirtilmek suretiyle teminat senedi olduğu kararlaştırılmıştır. Davalılardan ... Sanayi Tic. Ltd.
 Şti., iddiaya karşı teminat senedi olgusunu kabul ile senedi iade ettiğini ileri sürdüğüne göre de ispat külfeti yer değiştirerek davalı şirket üzerine geçmiş bulunmaktadır. Bu ispat yüküne göre davalı şirketin senedi iade ettiğini yazılı delillerle ispat etmesi gerekir. Diğer yönden senedin garaj yapımı karşılığında diğer davalı ...’a verildiği iddiası da davalılar tarafından ileri sürüldüğünden bu iddianın da yazılı delille ispat edilmesi gerekir. Aksi …
 
@@ -104,6 +114,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davalı vekilinin temyiz isteminin reddi
 SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin karar düzeltme talebinin kabulü ile, Dairemizin 15.06.2020 günlü, 2019/3428 E., 2020/1518 K. sayılı onama ilamı kaldırılarak hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2020/5663 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/626846200)
 
 Davacılar vekili, davalı tarafından davacılar aleyhine takip başlatıldığını, davacıların davalıdan Ünye İlçesinde yaptırmış oldukları kümes inşaatına istinaden malzeme satın aldıklarını, aralarındaki ticari ilişkiye ve güvene dayanarak davalıya çekler keşide edilerek verildiğini, inşaat malzemelerinin bedellerinin davalıya ödenmesine rağmen davalı tarafından boş çeklerin davacılara iade edilmediğini, davacıların davalıya herhangi bir borçlarının olmadığını belirterek borçlu olmadığının tespitini talep etmiştir.
 
@@ -118,6 +130,8 @@ Yargıtay İçtihatları doğrultusunda boş çekin anlaşmaya aykırı doldurul
 Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacılar vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle maddi hukuka ve muhakeme hukukuna uygun bulunan Samsun Bölge Adliye Mahkemesi 3. Hukuk Dairesi’nin 2018/1399 E. 2018/1554 K. Sayılı, 04.12.2018 günlü hükmünün ONANMASINA …
 
 ## Yargıtay 11. HD 2020/5305 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/630623300)
 
 Davacı vekili, taraflar arasında Burdur ili, Bucak İlçesi, Kapalı Pazar ve Kültür Kompleksi Yapım İşine ilişkin 27.06.2014 tarihli Alt Tedarikçi sözleşmesi imzalandığını, ancak bu işin yapımını davalı şirket ile gayriresmi ilişkisi olan dava dışı şirketin üstlenmiş olması sebebiyle sözleşmenin fiili olarak uygulanmadığını, davacının yaptığı işlerin karşılığı faturaları dava dışı bu şirkete kestiğini ve bir kısım parasını aldığını, davacı şirketin yüklendiği tüm işleri eksiksiz olarak teslim ettiğini, davalı şirket ile yapılan ve hiç bir zaman yürürlüğe girmemiş olan 27.06.2014 tarihli sözleşmenin 6.4 maddesine istinaden davalı şirkete teminat olarak 100.000,00 TL bedelli çek verildiğini, yapım işinin davalı şirketçe alınmamış olması nedeniyle sözleşmenin ifasının baştan itibaren geçersiz olan bu sözlemeye istinaden alınan teminat çeki ve teminatında geçersiz olduğunu, her ne kadar söz konusu çekte keşide yeri ve tarihi yazılı değil ise de, boş kısımlarının doldurularak sonradan çek vasfı kazandırılmasının ve icraya konulmasının mümkün olduğunu bu nedenle dava açmakta hukuki yararının bulunduğunu ileri sürerek bedelsiz kalan çek nedeniyle borçlu olmadıklarının tespiti ile çek
 yaprağının iptaline karar verilmesini talep ve dava etmiştir.
@@ -137,6 +151,8 @@ Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, deli
 
 ## Yargıtay 17. HD 2020/3295 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/584726300)
+
 Davacı vekili; müvekkil şirket adına kayıtlı olan ancak şirket ortağı ... zilyedinde olan aracın davalı nezdinde kasko poliçesi ile sigortalandığını, dava konusu aracın 06/01/2015 tarihinde aracın zilyedi ... tarafından...Sok. üzerindeki boş alana ertesi gün alınmak üzere park edildiğini, ertesi gün ise aracın yerinde olmadığını, emniyet tarafından aracın çalındığı bölgede yapılan araştırmada aracın kim veya kimler tarafından çalındığı bilgisine ulaşılamadığını, aracın zilyedi tarafından sigorta firmasına kasko bedelinin ödenmesi için müracaat edildiğini ancak zilyedin müracaatta bulunmayacağı dile getirilince müracaatın geri alındığını, aracın çalınmasının teminat dahilinde olduğunu, fazlaya ilişkin hakları saklı kalmak kaydıyla 10.000,00 TL sigorta bedelinin dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsilini talep etmiş, ıslah dilekçesi ile dava değerini 52.500,00 TL yükseltmiştir.
 
 Davalı vekili, dava konusu aracın rehinli olduğundan muvafakatinin alınması gerektiğini, çalınan araç ile ilgili olarak açılan hasar dosyasında eksper tayin edildiğini araştırma devam ederken davacı tarafın feragat imzaladığını, aracın çalındığına ilişkin kayıt bulunmaması, davacı tarafın şüpheli davranışları ve piyasaya yüklü miktarda borcu bulunması ve feragat nedeni ile başvurunun red edildiği, davacı tarafın gerçeğe gerçeğe aykırı beyanda bulunarak haksız kazanç temin etmeye çalıştığı, davacı tarafın hasın oluşumunda esnasında iyi niyet kurallarını ihlal ettiği ve sigorta firmasınca gerçeğe aykırı beyanda bulunduğunun tespit edildiğini, bu aşamada aracın çalındığının davacı tarafça ispatı gerektiği, davacı tarafın doğru ihbar mükellefiyetini ihlal ettiğini ileri sürerek davanın reddini savunmuştur.
@@ -153,6 +169,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin tüm temyiz itirazlar
 
 ## Yargıtay 19. HD 2020/727 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/587904900)
+
 Davalı vekili, davalı banka ile dava dışı ... Takı ve Mücevherat San. ve Tic.
 
 …
@@ -166,6 +184,8 @@ Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, deli
 
 ## Yargıtay 11. HD 2020/714 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/587440900)
+
 İlk Derece Mahkemesince iddia, savunma ve tüm dosya kapsamına göre, gerek asıl gerekse birleşen davaya konu senetlerin davalı ...'nın davacı şirketteki hisselerinin devri karşılığında devir bedelinin ödenmesi amacıyla verildiği, bu konuda yapılan protokol ve bila tarihli yazının davacılar ile davalı ...'nın kabulünde olduğu, davacıların senetlerin teminat senedi olarak verildiği ve bedelsiz kaldığına yönelik iddialarını yazılı delilerle kanıtlayamadıkları, bu yönde teklif edilen yeminin davalı ... tarafından kabul edilerek usulüne uygun şekilde eda edildiği, davacıların öncelikli ispat yükünü sağlayamadıklarından senetlerin hamili konumunda olan ...' nin kötü niyetli olup olmadığının sonuca etkisinin bulunmadığı gerekçesiyle, asıl ve birleşen davanın reddine, yasal koşulların oluşmaması nedeniyle davalıların tazminat istemlerinin de reddine karar verilmiştir.
 
 …
@@ -178,6 +198,8 @@ protokolün noter senedinden farklı miktarlar içermesi halinde adi belgeye iti
 SONUÇ: Yukarda açıklanan nedenlerle, davacılar vekilinin temyiz istemlerinin reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1. maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 19. HD 2020/492 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/583247100)
 
 Mahkemece yapılan yargılama, toplanan deliller ve tüm dosya kapsamına göre, davacılar tarafından iki aylık süreçte ödeme yapıldığı iddia edilmiş ise de ödemelerin uzlaşma protokolünde belirtilen faiz alacağı ile ilgili olan ve ilk taksit tutarı için verilen 31.08.2009 tarihli senede ilişkin olduğu, davacılar senetleri teminat amacı ile verildiğini iddia etmiş iseler de protokolün ikinci maddesinde senetlerin teminat amacıyla değil ödeme amacıyla verildiğinin anlaşıldığı, ödeme definin kesin delillerle ispatı gerektiği, davacı tarafın bu kapsamda herhangi bir kesin delil sunmadığı, davacıların yemin deliline dayanmadıkları, bu nedenle davacılar tarafından ispatlanamayan davanın reddine karar verilmiş ve bu karara karşı davacılar vekili tarafından istinaf kanun yoluna başvurulmuştur.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2022/8989 E., 2023/5803 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998464200)
+
 Demirtaş Belediye Encümeninin ... tarihli, ... sayılı kararı ile kabul edilen 3194 sayılı İmar Kanunu 18. madde ve 2981 sayılı Kanunun 10/c maddesi uyarınca tesis edilen parselasyon işlemi ile dayanağı Demirtaş Belediye Meclisinin ... tarihli, ... sayılı kararı ile kabul edilen 1/1000 ölçekli uygulama imar planının Antalya ili, Alanya ilçesi, ... mahallesi, ... caddesi ... ada ... parsel sayılı taşınmaz yönünden iptali istenilmiştir.
 
 …
@@ -42,6 +44,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2023/1252 E., 2023/5795 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1097864700)
+
 Antalya İli, Merkez, ... Mahallesi, ... ada, ... sayılı parselde yer alan taşınmazı da kapsayan alanda 3194 sayılı İmar Kanununun 18. maddesi uyarınca yapılan parselasyon planının onaylanmasına dair ... tarih ve ... sayılı Kepez Belediye Encümeni kararının, anılan taşınmazın kullanım şeklinin belediye hizmet alanından itfaiye alanına dönüştürülmesine ilişkin 1/1000 ölçekli imar plan değişikliğinin onaylanması yolundaki Kepez Belediye Meclisi'nin ... tarihli ... sayılı kararının ve anılan taşınmazın kamulaştırılması istemiyle yapılan başvurunun reddine ilişkin Kepez Belediye Başkanlığı Emlak ve İstimlak Müdürlüğü'nün ... tarih ve ... sayılı işlemlerinin iptali istenilmektedir.
 
 …
@@ -57,6 +61,8 @@ Bakılan davanın, dava konusu taşınmazı da kapsayan alanda 3194 sayılı İm
 2\. ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2020/7930 E., 2023/5777 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1003184000)
 
 Antalya ili, Kepez ilçesi, … Mahallesi, … ada, … sayılı parsel sayılı taşınmazın bulunduğu alanda 1/1000 ölçekli uygulama imar planı revizyonunun onaylanmasına ilişkin … tarih ve … sayılı Antalya Büyükşehir Belediye Meclisi kararı ile bu plana askıda süresi içerisinde yapılan itirazların reddine dair … tarih ve … sayılı belediye meclisi kararlarının iptali istenilmiştir.
 
@@ -82,11 +88,15 @@ Davanın yukarıda özetlenen gerekçeyle kısmen süre aşımı, kısmen ehliye
 
 ## Danıştay 13. D. 2023/3505 E., 2023/5768 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1050583800)
+
 İmar planı değişikliği veya parselasyon işlemi dava konusu ediliyorsa bu işlem/lerin ilgili Belediye tarafından tesis edilmesi durumunda uyuşmazlığın 2575 sayılı Danıştay Kanunu'nun 24. maddesinde Danıştayın ilk derece mahkemesi olarak karara bağlayacağı davalardan olmadığından, idari yargılama usulünün genel hükümlerine tâbi olduğu ve taşınmazın bulunduğu yer İdare Mahkemesince çözümlenmesi gerektiği;
 
 İmar planı değişikliği veya parselasyon işleminin 3194 sayılı İmar Kanunu'nun 9. maddesinin ikinci fıkrası uyarınca Özelleştirme İdaresi Başkanlığı'nca tesis edilerek Cumhurbaşkanı (mülga Özelleştirme Yüksek Kurulu)'nca onaylanması suretiyle tesis edilmesi ihtimalinde 2575 sayılı Danıştay Kanunu'nun 24. maddesinin birinci fıkrasının (a) bendi uyarınca Cumhurbaşkanı kararlarının Danıştay'ın ilk derece mahkemesi olarak bakacağı işlemler arasında sayılması nedeniyle ilk derece mahkemesi olarak Danıştay'da ve aktarılan Başkanlık Kurulu kararı uyarınca Danıştay Altıncı Dairesi'nin görev alanına girdiğinden Danıştay Altıncı Dairesi'nde dava açılabileceği açıktır.
 
 ## Danıştay 6. D. 2020/10426 E., 2023/4879 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/996383300)
 
 Eskişehir ili, Odunpazarı ilçesi, … Mahallesi, … parsel sayılı davacıların murisi ... adına kayıtlı taşınmazın da içinde bulunduğu alanda 2981 sayılı Kanunun 10/c maddesi uyarınca parselasyon yapılmasına ilişkin Odunpazarı Belediye Encümeninin … tarihli, … sayılı kararının iptali istenilmiştir.
 
@@ -114,6 +124,8 @@ Davanın yukarıda özetlenen gerekçeyle ehliyet yönünden reddine ilişkin Ma
 
 ## Danıştay 6. D. 2020/7039 E., 2023/4798 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/997448000)
+
 İzmir ili, Balçova ilçesi, … ada, … parsel sayılı taşınmazda bulunan 81 m²'lik muvakkat ruhsatlı binanın, ''bahçe müştemilatı'' vasfının ''lokanta-restoran-kafeterya'' ya da ''işyerine'' dönüştürülmesi talebinin reddine ilişkin … tarihli … sayılı Balçova Belediye Encümeni kararının iptali istenilmiştir.
 
 …
@@ -133,6 +145,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin …
 
 ## Yargıtay HGK 2022/1445 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/848345800)
+
 Davacılar vekili dava dilekçesinde; müvekkillerinin ... ili ... ilçesi, ... Mahallesi 4470 ada 3 parselde kayıtlı taşınmazda hissedar olduklarını, kayıtları belirtilen taşınmazın davalı belediyece 3194 sayılı Kanun’un 18. maddesi uygulaması sonucu oluşan bir parsel olduğunu, müvekkilleri ve murislerinin söz konusu taşınmazda hissedar yapılmadan önce 2981 sayılı Kanun uygulaması yapılarak müvekkillerine ait taşınmaz hisselerinden yol payı kesilerek ferdi tapular verildiğini, 2981 sayılı Kanun uygulaması sonucunda müvekkillerine davalı belediyece tahsis ve tescil edilen ferdi tapulu taşınmazlarla ilgili davalı belediyece bu kez 3194 sayılı Kanun’un 18. maddesi uygulaması yapıldığını, önceki oluşan taşınmazların kaydının kapatılarak ...
 
 …
@@ -150,6 +164,8 @@ Bu maddeye göre bedel takdirleri ve bu bedellere itiraz şekilleri 2942 sayıl�
 Davacılar vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerle 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Geçici 3. maddesine göre uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2018/1589 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/470053300)
 
 Mahkemece, davaya bakmanın idari yargının görevi dahilinde olduğundan bahisle, yargı yolunun caiz olmaması nedeniyle dava dilekçesinin usulden reddine karar verilmiş; hüküm, davacılar vekilince temyiz edilmiştir.
 
@@ -173,6 +189,8 @@ S O N U Ç : Davacılar vekilinin temyiz itirazlarının kabulü ile direnme kar
 
 ## Yargıtay HGK 2012/565 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77288400)
+
 Mahkemece bir kısım davacılar yönünden feragat nedeniyle davanın reddine, bir kısım davacılar yönünden ise kabulüne karar verilmiş, hüküm davalı idare vekilince temyiz edilmiştir.
 
 …
@@ -184,6 +202,8 @@ Dava, kamulaştırmasız elatma iddiasına dayalı bedel istemine ilişkindir.
 Tarafların karşılıklı iddia ve savunmalarına, dosyadaki tutanak ve kanıtlara, mahkeme kararında açıklanan gerektirici nedenlere ve özellikle 3194 sayılı İmar Kanunu gereğince imar uygulamasına tabi tutularak dava konusu imar parseli, imar planında yeşil alan (park alanı) olarak ayrıldığından; davacıların taşınmazdan bağımsız yararlanma ve başka türlü kullanma olanağı kalmadığına ve bu haliyle davaya konu taşınmaza davalı idarenin kamulaştırmasız el atma olgusunun gerçekleştiğinin anlaşılmasına; aynı ilkenin Hukuk Genel Kurulu'nun 02.02.2005 gün ve E:2004/5-555, K:2005/17; 15.12.2010 gün ve E:2010/5-662, K:2010/651 sayılı kararlarında da benimsenmiş olmasına göre; mahkemenin, kamulaştırmasız elatma koşullarının gerçekleştiği yönündeki direnme kararı yerindedir.
 
 ## Yargıtay HGK 2007/951 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76869200)
 
 Mahkemece davanın kısmen karar verilmiş, hüküm davalı idare vekilince temyiz edilmiştir.
 
@@ -206,6 +226,8 @@ Bu noktada; tapu kaydına kamulaştırma şerhi konulmasının veya 2565 sayıl�
 S O N U Ç : Davalı vekilinin temyiz itirazlarının kabulü ile; direnme kararının yukarıda ve Özel Daire bozma ilamında gösterilen nedenlerden dolayı HUMK nun 429.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2007/27 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16022900)
 
 Dava, imar uygulaması sırasında bedele dönüştürülen davacı payına takdir edilen karşılığın artırılması istemine ilişkindir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 21. HD 2024/1660 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1113662600)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili hakkında Eskişehir 4.İcra Müdürlüğünün 2018/2017 Esas sayılı dosyasından yapılan kambiyo takibinin dayanağı olan 05.02.2018 vadeli 42.500,00 TL bedelli bononun davalı bankaya verilen teminat senedi niteliğinde olduğunu, teminat koşullarının gerçekleşmediğini, bonoda esas borçlu olan ...'nun kullandığı kredi ile ilgili sözleşmede müvekkilinin imzasının bulunmadığını, takipte genel kredi sözleşmesine de atıf yapılmadığını, teminat koşulunun gerçekleşmemiş olduğunu, aksi olsa da bononun kayıtsız şartsız borç ikrarı niteliğinde olmadığını iddia ederek Eskişehir 4.İcra Müdürlüğünün 2018/2017 Esas sayılı takibinin dayanağı olan 05.02.2018 vadeli 42.500,00 TL bedelli bonodan müvekkilinin borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
 
 …
@@ -38,6 +40,8 @@ Yukarıda açıklandığı üzere muhatap ancak belli bir meblağı ödemekle y�
 
 ## Ankara BAM 22. HD 2024/1530 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1095607400)
+
 Davacılar vekili, müvekkilleri aleyhine davalı tarafından Eskişehir 1. İcra Müdürlüğü'nün 2021/988 Esas sayılı dosyası ile icra takibi başlatıldığını, icra dosyasındaki senedin incelenmesi sonucunda senetteki yazıların ve imzaların muris ...'e ait olmadığının tespit edildiğini, muris ...'in ne eşi ne de çocuklarının davalıyı tanımadığını, iş bu davanın açıldığı gün itibari ile de iddia edilen bu borcun kaynağının ne olduğunun bilinmediğini, dava konusu senedin sahte düzenlendiğini, senetteki imza gerçek dahi olsa ilgili şahıs ile davacıların veya dava dışı vefat eden ...'in herhangi bir alacak verecek ilişkisi olmadığı gibi davalıyı tanımadığını, olaylar sonrası yapılan araştırmada dava dışı ...'in bir işi sebebiyle ...
 
 …
@@ -50,6 +54,8 @@ Taraflar arasındaki uyuşmazlık Eskişehir 1. İcra Müdürlüğü’nün 2021
 
 ## İstanbul BAM 12. HD 2024/1390 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1087407100)
+
 İLK DERECE MAHKEME KARARI: Mahkemece; taraflar arasında 01.04.2019 tarihli hisse devir sözleşmesi akdedildiği, sözleşme hükümlerinin her iki tarafın kabulünde olduğu, ispat külfetinin kural olarak davacıya ait olduğu, 01.04.2019 tarihine kadar hisse devir işleminin pay defterine işleneceğinin taahhüt edildiği,hisse devir işleminin dava dışı ... A.Ş'ne ait pay defterine işlendiği ileri sürülmüş ise de, dava dışı şirketin incelenen ticari defter ve kayıtlarının usulüne uygun tutulmadığı, bu haliyle sözleşme hükümlerinin gereği süresi içinde ve usulüne uygun olarak hisse devir işleminin pay defterine işlendiğinin ispat edilemediği,sözleşme hükümleri doğrultusunda davalı tarafça pay bedelinin dava dışı şirkete ödendiğinin her iki tarafın kabulünde olduğu, davalı tarafça pay bedeline ilişkin yapılan ödemenin yalnızca 10.000-Euroluk kısmının iade alındığı, bu haliyle davacı tarafın dava ve birleşen davaya konu senetlerin bedelsiz kaldığına ilişkin iddialarını ispat edemediği gerekçesiyle asıl ve birleşen davanın reddine karar verilmiştir.
 
 …
@@ -57,6 +63,8 @@ Taraflar arasındaki uyuşmazlık Eskişehir 1. İcra Müdürlüğü’nün 2021
 HÜKÜM:Yukarıda açıklanan nedenlerle: Asıl ve birleşen davada davacı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Kayseri BAM 6. HD 2024/1304 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1037578100)
 
 Davalı vekili cevap dilekçesinde özetle; dava değerinin 747.382,00-TL'dan gösterildiğini oysaki Kayseri Genel İcra Dairesi'nin ... Esas sayılı dosyasında takipte kesinleşen miktarın yani menfi tespit davasına konu harcın miktarının 975.800,17-TL olduğunu, eksik harç ikmal edilmeden, davaya devam edilmesinin mümkün olmadığını, eksik harcın ikmali için davacı tarafa kesin süre verilmesini, harcın, verilen kesin sürede ikmal edilmemesi durumunda, dava şartlarından olan harcın ikmal edilmemiş olması nedeniyle davanın reddine karar verilmesini, ikame olunan davanın diğer bir mahkeme olan Kayseri 4.
 
@@ -75,6 +83,8 @@ Davacı vekili tarafından sunulan 07/02/2024 tarihli istinaf başvuru dilekçes
 Bölge Adliye ve Adli Yargı İlk Derece Mahkemeleri ile Cumhuriyet Başsavcılıkları İdari ve Yazı İşlerinin Yürütülmesine Dair Yönetmeliğin 203. maddesi uyarınca dava dosyasının tarih ve işlem sırasına düzenlenip dizi listesine bağlanmasına, Yazı İşleri Müdürü tarafından kontrolü yapıldıktan sonra istinaf incelemesine gönderilmesine veya mahkememiz arşivine kaldırılmasına …
 
 ## İstanbul BAM 16. HD 2024/1278 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1049500800)
 
 DAİREMİZİN KARARI:Dairemizin 27/05/2021 tarih ve 2018/3536 Esas, 2021/1053 karar sayılı ilamı ile; "...Somut uyuşmazlıkta; takibin dayanağı iki adet farklı vadeli 6300'er USD bedelli bono olup bilirkişi raporunda ve ek raporda faiz, vekalet ücreti, harç ve masraflara ilişkin hesaplamanın neye dayalı olduğu, hangi oranların, Tarifenin ve tarihlerin esas alındığı açıkça belirtilmediğinden rapor istinaf denetimine elverişli değildir.Bu durumda yabancı para borcuna ilişkin başlatılan takip yönünden yapılan ödemelerin tarihleri ve bonoların vadeleri dikkate alınarak fazla ödenmiş paranın olup olmadığı,Yargıtay 12. HD'nin 2015/3963 K. 2015/6110 T. 17.3.2015 ilamı ve yine Yargıtay 12.HD E. 2010/12694 K. 2010/25531 T.
 2.11.2010 ilamında belirtildiği üzere ödeme veya icra emri tebliğinden önce yatırılan paradan tahsil harcı alınmayacağı dikkate alınarak denetime elverişli bilirkişi raporu alınması gerekirken yetersiz rapora göre ile karar verilmesi yerinde görülmemiştir.Davacının manevi tazminat isteminin reddine ilişkin istinaf istemine gelince; davalı yanca bonoya dayalı takip başlatılarak haciz işlemi uygulandığı, davacının kendi iddiasına göre bonoya konu borcun kısmen haciz işleminden sonra ödendiği dikkate alındığında manevi tazminat koşulları oluşmamış olmakla bu yöndeki istemin reddi yerinde görülmüştür.Açıklanan nedenlerle taraf vekillerinin istinaf isteminin kısmen kabulüne, ilk derece mahkemesinin kararının HMK 353/1-a-6 md gereğince kaldırılmasına" şeklinde karar vermiştir.
@@ -95,6 +105,8 @@ Mukavele dışı isteme sebebiyet veren bu fiillerden dolayı, davacı-karşı d
 
 ## İstanbul BAM 12. HD 2024/953 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1051536700)
+
 İLK DERECE MAHKEME KARARI: Mahkemece; taraflar arasında şirket hisse devri ve buna bağlı alacak verecek ilişkisi olduğu, senetlerin teminat amacıyla yedi emine tevdi edildiği, ancak yedi emin tarafından davalıya teslim edildiği, yine şirket hisselerinin tedbiren ve teminat amacıyla davalıya devredildiği, bütün bunların ortadan kaldırılan ..., ..., ..., ...ve ...'dan müteşekkil hakem heyetinin talebi ve kararıyla yapıldığı, senetlerin verilmesine ilişkin hakem kararında ise hakemlerden ...'in bulunmadığı, teminat senedi olarak verilen senetlerin davaya konu İstanbul ... İcra Dairesi'nin ... ve ... Esas sayılı takip dosyalarında davalı tarafça takibe konu edildiği ve kambiyo takibi yapıldığı, icra mahkemesine yapılan şikayette İstanbul 23. İHM'nin 2018/802 E. ve İstanbul 12.
 İHM'nin 2019/935 E. sayılı dosyalarında itirazın reddine karar verildiği, ortadan kaldırılan bir hakem kararı üzerine teminat amaçlı verilen bonoların sebepten mücerret olmadığı, teminat amaçlı verildiği, temin edildiği alacağın kaynağı hakem kararının ortadan kaldırıldığı, bu durumda bedelsiz kaldığı ve davacının bu senetler nedeniyle bir borcunun olmadığı, yine davaya konu şirket hisselerinin de gerçek bir devir yapılmadan ve bir bedel ödenmeden davacı tarafından davalıya devredildiği, bunun da dayanağı olan hakem kararının ortadan kaldırıldığı, bu haliyle hisselerin de iadesi gerektiği, davalının veya şirketin bir zararı veya alacağı varsa bunun başka belgelerle ortaya konulup ispatı gerektiği, bunun da ayrı bir davanın konusu olduğu gerekçesiyle davanın kabulü ile İstanbul ... İcra Dairesi'nin ...ve ... E. Sayılı takip dosyaları ve bu dosyalara konu 15.000.000-TL ve 880.000-Euro bedelli senetler nedeniyle davacının davalıya borçlu olmadığının tespitine, takiplerin iptaline, davalının kötü niyeti sabit olmadığından tazminata hükmedilmesine yer olmadığına, tahkim heyeti kararının iptal edilmesi nedeniyle davacı tarafça davalıya devredilen ..
 A.Ş'nin %50 hissesinin davalıdan alınarak davacı adına şirket pay defterine kaydına karar verilmiştir.
@@ -112,11 +124,15 @@ itibarıyla 27.291,90 TL alacaklı olduğu tespit edilmiştir.
 
 ## İstanbul BAM 14. HD 2024/777 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1029393400)
+
 HÜKÜM / Ayrıntısı ve gerekçesi yukarıda açıklandığı üzere;Davalı vekilinin istinaf başvurusunun kısmen kabulü ile HMK'nın 353/1.b.2. maddesi uyarınca ilk derece mahkemesinin istinafa konu kararının düzeltilmek üzere kaldırılmasına, davanın esası hakkında Dairemizce yeniden hüküm kurulmasına, bu doğrultuda; 1-Davanın kabulü ile davacının İstanbul .... İcra Müdürlüğünün ... Esas sayılı takip dosyasına konu 25.03.2010 düzenleme ve 21.03.2011 ödeme tarihli 100.000,00 Euro bedelli 1 adet bono nedeni ile davalıya borçlu olmadığının tespitine; davacının istirdat talebinin kabulü ile anılan icra dosyasında davalı ... A.Ş.'ye ödenen 352.671,25 TL'nin ödeme tarihi olan 26.04.2013 tarihinden itibaren işleyecek değişen oranlarda avans faizi ile birlikte davalı ...
 A.Ş.'den tahsili ile davacı ...'a ödenmesine,2-Koşulları oluşmayan kötü niyet tazminatı talebinin reddine,3-Harçlar Kanunu uyarınca alınması gereken 24.090,97 TL harçtan peşin alınan 3.430,35 TL harcın mahsubu ile bakiye 20.660,62 TL karar harcının davalıdan tahsili ile Hazineye gelir kaydına,4-Davacı tarafından yapılan 1.500,00 TL bilirkişi ücreti, 88,50 TL tebligat posta gideri ve bozmadan önce yapılan 1.443,25 TL yargılama gideri olmak üzere toplam 3.031,75 TL ile 3.451,65 TL harç gideri olmak üzere toplam 6.483,40 TL yargılama giderinin davalıdan tahsili ile davacıya verilmesine,5-AAÜT uyarınca kabul edilen dava değeri üzerinden 52.373,98 TL nispi vekalet ücretinin davalıdan tahsili ile davacıya verilmesine,6-Davacı tarafından yatırılan gider avansından arta kalan kısmın karar kesinleştiğinde HMK'nın 333. maddesi uyarınca davacıya iadesine,7-İstinaf aşamasındaki harç ve yargılama giderleri yönünden;a-Davalı tarafından yatırılan 492,00 TL istinaf başvuru harcının Hazineye gelir kaydına; davalı tarafından yatırılan istinaf peşin karar harcının, talep hâlinde, ilk derece mahkemesince davalıya iadesine,b-Davalı tarafından harcanan 492,00 TL istinaf başvuru harcı ve ayrıntısı
 UYAP'ta kayıtlı 142,00 TL posta gideri toplamı 634,00 TL kanun yolu giderinin davacıdan alınarak davalıya verilmesine,8-Gerekçeli kararın ilk derece mahkemesince taraflara tebliğine,9-Dosyanın kararı veren ilk derece mahkemesine gönderilmesine dair; HMK'nın 33, 355 ve 353/1.b.2 maddeleri uyarınca dosya üzerinden yapılan istinaf incelemesi sonucunda, 09.05.2024 tarihinde oy birliğiyle ve kesin olarak karar verildi.
 
 ## İstanbul BAM 14. HD 2024/756 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1030059300)
 
 İLK DERECE MAHKEMESİ KARARI ÖZETİ İlk derece mahkemesi, ihtiyati hacze itirazı değerlendirdiği 27.02.2024 tarihli ek kararıyla; "... itiraz eden tarafın ileri sürdüğü iddialar yargılama gerektiren konular olup ancak açılacak menfi tespit davasında değerlendirilebileceği, mahkememizce yapılan tetkikte, senet yönünden herhangi bir senedi geçersiz kılacak bir duruma da rastlanılmadığı, imza itirazı,muvazaa ödeme olgusunun vs durumunun ispata matuf konular olup, bu aşamada bunun ispatını sağlayacak mahiyette delilin de bulunmadığı anlaşılmakla itirazın reddine dair karar verilmiştir...
 
@@ -129,6 +145,8 @@ Somut olayda, karşı taraf vekili tarafından talep konusu bononun muvazaalı o
 KARAR: Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.b.1. ve İİK'nın 265/son maddeleri uyarınca, ihtiyati hacze itiraz eden ... Ltd Şirketi vekilinin istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 44. HD 2024/584 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1014160000)
 
 Davalı vekili cevap dilekçesinde özetle; Davanın haksız olduğunu sözleşme tarihi itibariyle davacının hak ettiği ödemenin yapıldığını, çeklerin döviz olması nedeniyle davalıdan kurun düşmesi ihtimaline binaen taahhütname alındığını, sözleşme tarihi itibariyle davalının alacağının döviz alacağı olduğunu, davacının talebine uygun işlem yapıldığını, kur farkı nedeniyle davacıya ödeme yapılması talebinin herhangi bir dayanağının olmadığını beyanla davanın reddini talep etmiştir.
 
@@ -145,6 +163,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Usûl ve yasaya uygun İ
 
 ## İstanbul BAM 13. HD 2024/489 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1024009800)
+
 DAVALI VEKİLİ İSTİNAF DİLEKÇESİ İLE, yerel mahkeme kararının kaldırılması gerektiğini, Davacı iddiasını ispat edemediğini, yerel mahkeme kararına dayanak yapılan bilirkişi raporu ile de sabit olduğunu, Davacı; müvekkili ile aralarındaki “bonodan kaynaklı menfi tespit” davası nedeniyle alacağını geç aldığından bahisle munzam zarar talebinde bulunduğunu, munzam zarar talep edebilmesi için; gerek savunmalarımızda ve gerekse dosyada mübrez yerel mahkemenin kararına dayanak almış olduğu 23.12.2020 tarihli Bilirkişi raporunda izah edildiği üzere; •alacaklının alacağını geç almış olması borçlunun temerrütte kusurlu olması, •geç ödeme ile varlığı iddia edilen zarar arasında illiyet bağının bulunması, •TBK madde 122 uyarınca davacı alacaklının gecikmeden kaynaklı olarak faizle karşılanmayan munzam zarara uğradığını somut olarak ispat etmesi gerektiğini, Dava ve takip dosyalarında yer alan mahkeme kararları ve davacının dava dilekçesinde söz ettiği vak’alardan, TBK madde 122 anlamında menfi tespit davaları nedeniyle tahsilatın uzamasından kaynaklı olarak munzam zararın varlığını ispat eden kesin ve inandırıcı somut deliller ortaya konamadığını, bilirkişi heyetince de tesbit ve kabul edilmiş
 olup; bilirkişiler raporun genelinde bahsedilmekle birlikte asıl dava ve birleşen tüm davalar için, raporun 13-14, 36-37 sayfalarında “Borç tasfiye sözleşmeleri, yurtdışından kullanılan bir krediye ilişkin sözleşmede bulunması olağan görülmeyen ( örneğin: uygulanacak hukukun TC kanunları ve yetkili mahkemenin İstanbul olması, libor +%9 faiz oranı dışında yıllık %3 komisyon içermesi.. gibi) maddeler içermektedir.Sözleşmeler, yabancı kreditörün alacağının ödenmesini , asıl borçludan tahsil etmek yerine, borçlusunun “munzam zarar olarak tahsil etmeyi beklediğibonoların tahsiline” başladığını, bu hali ile kreditör ile davacı arasında irade birliği bulunduğunu göstermektedir.
 
@@ -154,9 +174,13 @@ MUHALEFET ŞERHİTBK 122. maddesi hükmü kapsamında, davalı tarafından haks�
 
 ## Adana BAM 9. HD 2024/465 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1011379800)
+
 Somut uyuşmazlıkta, 05.09.2022 tanzim, 10.08.2023 vade, lehtarın ..., keşidecinin ..., ödeme yeri ..., 58.000 Dolar bedelli bir adet bono düzenlendiği, karşı taraf vekilince itirazında belirttiği hususların esas davada değerlendirileceği anlaşılmakla bu aşamada yaklaşık ispat şartı sağlandığından İİK'nin 257. maddesi gereğince, ihtiyati haciz talebinin kabulüne karar verilmesinin usul ve yasaya uygun olduğu, aleyhine ihtiyati haciz kararı verilen taraf vekilinin ihtiyati haciz kararının kaldırılması yönündeki itirazının yerinde olmadığı anlaşılmıştır.
 
 ## Ankara BAM 21. HD 2024/329 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1007872300)
 
 Davalı vekili cevap dilekçesinde özetle; açılan davayı kabul etmediklerini, dava tarihi itibariyle harç yatırılmadan dava açıldığını, diğer taraftan davacının dava değeri olarak gösterdiği değerden değil, dava tarihi itibariyle takibin ulaştığı değer üzerinden harç yatırılması gerektiğini, Ankara 5. İcra Hukuk Mahkemesi 2012/340 Esas sayılı dosyada, dava konusu 3 adet icra dosyasının değerinin 06.12.2012 tarihinde 634.077.435,73 TL olduğuna 2012/812 numarası ile karar verdiğini, kararın kesinleştiğini, bu nedenlerle, iptali istenilen takibin, dava tarihi itibariyle takip dosyasındaki borç üzerinden hesaplanarak, asgari olarak Ankara 5.
 

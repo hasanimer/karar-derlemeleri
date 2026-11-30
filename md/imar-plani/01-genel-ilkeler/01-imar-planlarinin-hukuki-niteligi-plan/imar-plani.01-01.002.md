@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2021/9621 E., 2025/2572 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163925800)
+
 Özelleştirme Yüksek Kurulunun ... tarih ve ... sayılı kararının süresinin dolduğu, 20.08.2020 tarihli 2836 sayılı Cumhurbaşkanlığı kararı ile onaylanan çevre düzeni ve imar planlarına askı süresi içinde yapılan itirazların yasal süresi içerisinde değerledirilmediği, 245 gün sonra değerlendirilerek itirazların kısmen kabul kısmen reddedillerek alınan 22.04.2021 tarihli, 3905 sayılı Cumhurbaşkanı kararının Mekansal Planlar Yapım Yönetmeliğinin 33. maddesinin 5. fıkrasına aykırı olduğu, dava konusu parsellerin doğal ve arkeolojik sit alanında olmasına rağmen özelleştirme kapsamına alındığı, mera vasfında olan taşınmazların yapılaşmaya açılamayacağı, uyuşmazlık konusu imar planı değişikliklerinde nüfus projeksiyonlarının bulunmadığı, ilavesi olan imar planlarındaki yol şemasına aykırı yol kullanımı getirildiği, plan yapım yeterliği ve karnesi bulunmayan ... Müteahhitlik Anonim Şirketi tarafından hazırlandığı bu nedenlerle iptali gerektiği ileri sürülmektedir.
 
 …
@@ -42,6 +44,8 @@ Muğla-Denizli 1/100.000 Ölçekli Çevre Düzeni Planı ana kararı ve strateji
 Dava konusu işlemin İPTALİNE …
 
 ## Danıştay 6. D. 2025/23 E., 2025/1980 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163307400)
 
 Ankara İli, Etimesgut İlçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmazlara ilişkin Çevre, Şehircilik ve İklim Değişikliği Bakanlığının ... tarihli, ... sayılı işlemiyle onaylanan 1/10.000 ölçekli koruma amaçlı nazım imar planı ve 1/1000 ölçekli koruma amaçlı uygulama imar planının iptali istenilmektedir.
 
@@ -78,6 +82,8 @@ Bu bölgenin seçimi mülkiyetten kaynaklı olup, dikili tarım arazisi ve mutla
 
 ## Danıştay 6. D. 2023/6281 E., 2025/345 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152317400)
+
 İstanbul ili, Eyüpsultan ilçesi, ... Mahallesi sınırları içerisinde "..." olarak adlandırılan çevreyi kapsayan 1. Etap ve 2.
 
 …
@@ -104,6 +110,8 @@ Davanın yukarıda özetlenen gerekçeyle ehliyet yönünden reddine ilişkin Ma
 
 ## Danıştay 6. D. 2023/242 E., 2025/60 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1140742900)
+
 Adana ili, Çukurova ilçesi, ... mevki, ... ada, ... parsel sayılı taşınmazı kapsayan alanda Adana Büyükşehir Belediye Meclisi'nin ... tarih ve ... sayılı kararı ile kabul edilen 1/5000 ölçekli nazım imar planı ile Çukurova Belediye Meclisi'nin... tarih ve ... sayılı kararı ile kabul edilerek Adana Büyükşehir Belediye Meclisi'nin ... tarih ve ... sayılı kararı ile onaylanan 1/1000 ölçekli uygulama imar planının iptali istenilmiştir.
 
 …
@@ -129,6 +137,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2021/8994 E., 2024/7462 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1135297900)
+
 İmar planı değişikliğinin parçacıl nitelikte olduğu, 1/25.000 ölçekli Başkent Ankara Nazım İmar Planına aykırı olduğu, taşınmazın E: 0.50 ticaret alanından E:2,00 konut alanına alınmasına ilişkin bilimsel ve nesnel gerekçelerin bulunmadığı, komşu parselde emsal 0,50 yapılaşma koşullarında kreş ve idari ve sosyal tesis bulunduğu, planlamanın çevresiyle uyumlu olmadığı, yeterli sosyal donatı alanı ayrılmadığı, kentsel teknik altyapı etki değerlendirmesi raporu bulunmadığı, şehircilik ilkelerine, planlama esaslarına aykırı olduğu ileri sürülerek dava konusu imar planlarının iptali istenilmiştir.
 
 …
@@ -142,6 +152,8 @@ Dairemizce yapılan değerlendirme; Plan paftalarının incelenmesinden, bilirki
 Bilirkişi raporunda, "sosyal donatı alanlarına yönelik değerlendirme yapılırken, plan değişikliği ile getirilen ilave nüfusun gereksinimi olan sosyal donatı alanlarının plan değişikliğinde dikkate alınması gerektiği, ancak plan araştırma raporu ile plan açıklama raporunda bu tür bir değerlendirmenin bulunmadığı, bu durumun mekansal planlar yapım yönetmeliğine aykırı olduğu" tespitlerine yer verilmiştir.
 
 ## Danıştay 6. D. 2023/1551 E., 2024/6759 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1115179900)
 
 Dava konusu düzenlemelerin, kararın içeriğinde ayrıntısına yer verilen iddialarla iptali gerektiği ileri sürülmüştür.
 
@@ -161,6 +173,8 @@ Mekânsal Planlar Yapım Yönetmeliğinin 6.maddesinde, "(1) Mekânsal planlar k
 2\. 31.12.2022 tarih ve 32060 sayılı Resmi Gazete'de yayımlanan Planlı Alanlar İmar Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmeliğin 8. madesiyle Yönetmeliğin Geçici 5. maddesinin 1. fıkrasında yapılan düzenlemenin İPTALİNE oybirliğiyle …
 
 ## Danıştay 6. D. 2023/5101 E., 2024/6471 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152774100)
 
 …
 
@@ -205,6 +219,8 @@ Kazanılmış hakların korunması hukuk devleti ilkesinin bir gereği olup, İd
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:...
 
 ## Danıştay 6. D. 2020/2912 E., 2024/4831 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108064800)
 
 Muğla ili, Bodrum ilçesi, … Mahallesi, … Mevkii, … ada … parsel sayılı (eski … sayılı parsel) taşınmazı kapsayan alanda Çevre ve Şehircilik Bakanlığının … tarih ve ... sayılı kararıyla onaylanan Yalı Kıyı Kesimi I. Etap Koruma Amaçlı 1/5000 ölçekli nazım imar planı ve 1/1000 ölçekli uygulama imar planının iptali istenilmiştir.
 

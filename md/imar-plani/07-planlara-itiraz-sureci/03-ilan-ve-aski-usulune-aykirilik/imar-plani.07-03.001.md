@@ -78,6 +78,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2022/3910 E., 2025/5348 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202684800)
+
 Ankara İli, Yenimahalle İlçesi, ... Mahallesi, ... ada, ..., ..., ... ve ... parsel sayılı taşınmazların 1/5000 ölçekli nazım imar planı değişikliği yapılmak suretiyle "park alanı" kullanımından "ticari rekreasyon alanı" kullanımına dönüştürülmesine ilişkin ... tarihli, ... sayılı Ankara Büyükşehir Belediye Meclisi kararı ile bu doğrultuda hazırlanan 1/1000 ölçekli uygulama imar planı değişikliğinin kabulüne dair ... tarihli, ... sayılı Yenimahalle Belediye Meclisinin kararı ile anılan kararın onayına ilişkin ... tarihli, ... sayılı Ankara Büyükşehir Belediye Meclisi kararının iptali istenilmiştir.
 
 …
@@ -100,6 +102,8 @@ Dava konusu işlemlerin yukarıda özetlenen gerekçeyle kısmen iptaline …
 
 ## Danıştay 6. D. 2023/7651 E., 2025/4346 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188933500)
+
 Uyuşmazlık konusu çevre düzeni planında değişiklik yapma yetkisinin Çevre, Şehircilik ve İklim Değişikliği Bakanlığında olduğu, dava konusu taşınmazın tarım arazisi olduğu, yapılaşmaya açılmasının uygun olmadığı ileri sürmektedir.
 
 …
@@ -111,6 +115,8 @@ Uyuşmazlık konusu çevre düzeni planında değişiklik yapma yetkisinin Çevr
 Bu durumda anılan plan değişikliğinin hazırlık aşamasında olduğunun ve onaylanmak üzere Bakanlığa gönderildiğinin kabul edilebilmesi için belediye internet sayfasında ilan edilmemesi gerektiği gibi ilanda belediye meclisince onaylanan planın öneri plan olduğu ve Bakanlığa sunulacağının da belirtilmediği, bu nedenle plan değişikliğinin kesin ve yürütülmesi gereken bir idari işlem niteliğinde olduğu, anılan belediye meclisince onaylanan plan değişikliğinin ise davalı belediye ilan yerinde askıya çıkarılmadığı, bunun İmar Kanununda hükme bağlanan usule aykırı olduğu sonucuna ulaşılmıştır.
 
 ## Danıştay 6. D. 2021/10750 E., 2025/3527 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188041700)
 
 …
 
@@ -132,6 +138,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin İdare Mahkemesi kara
 
 ## Danıştay 6. D. 2022/465 E., 2025/3296 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183707700)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; imar planı değişliklerinin "imar düzenlemelerine yönelik özel nitelikteki kanun" olan 3194 sayılı İmar Kanunu'nun 8. maddesinin b fıkrası ile Mekansal Planlar Yapım Yönetmeliği'nin "Planların ilanı, itirazlar ve kesinleşmesi" başlıklı 33. maddesinde öngörüldüğü biçimde askıya çıkarılması suretiyle kesinleştirilmesi gerektiği, ancak söz konusu plan değişikliği ile plan paftalarının yetkili birimce henüz ilan edilmediği, dolayısıyla idari davaya konu olabilecek ortada kesin ve davacı yönünden uygulanabilir nitelikte nazım ve uygulama imar planı değişikliğinin bulunmadığı anlaşıldığından uyuşmazlığın esasının incelenmesine olanak bulunmadığı sonucuna varıldığı gerekçesiyle davanın incelenmeksizin reddine karar verilmiştir.
@@ -151,6 +159,8 @@ Davanın yukarıda özetlenen gerekçeyle incelenmeksizin reddine ilişkin Mahke
 …
 
 ## Danıştay 6. D. 2024/7708 E., 2025/2958 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183269500)
 
 …
 
@@ -172,6 +182,8 @@ Yukarıda özetlenen gerekçeyle davanın reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay İdare Dava Daireleri Kurulu 2024/2793 E., 2025/256 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158896600)
+
 Davalı idare tarafından, Danıştay Altıncı Dairesince verilen kararın usul ve hukuka uygun bulunduğu ve temyiz dilekçesinde öne sürülen nedenlerin, kararın bozulmasını gerektirecek nitelikte olmadığı belirtilerek temyiz istemlerinin reddi gerektiği savunulmaktadır.
 
 …
@@ -183,6 +195,8 @@ Olayda; ilk dava dilekçesinde davacılar tarafından, maliki bulunulan taşınm
 Davanın, 2577 sayılı Kanun'un 15. maddesinin 5. fıkrası uyarınca reddine ilişkin Danıştay Altıncı Dairesinin temyize konu 02/07/2024 tarih ve E:2024/3402, K:2024/4510 sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2023/5579 E., 2024/7387 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1140639800)
 
 …
 
@@ -200,6 +214,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2024/6031 E., 2024/7386 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188470100)
+
 Ankara ili, Polatlı ilçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmazı kapsayan alanda 3194 sayılı İmar Kanununun 18. maddesi uyarınca parselasyon işlemi yapılmasına ilişkin Polatlı Belediye Encümeninin ... tarih ve ... sayılı kararına karşı yapılan itirazın reddine yönelik tesis edilen ... tarih ve ... sayılı kararın iptali istemiyle açılan davada, davanın süre aşımı nedeniyle reddi yolundaki ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararına karşı yapılan istinaf başvurusunun gerekçeli olarak reddine dair ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen ... tarih ve E:..., K:... sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
 
 …
@@ -211,6 +227,8 @@ Yerleşik Danıştay içtihatlarına göre, genel düzenleyici işlem niteliğin
 ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen ... tarih ve E:..., K:... sayılı karar ve dayandığı gerekçe hukuk ve usule uygun olup bozulmasını gerektirecek bir sebep bulunmadığından, anılan kararın ONANMASINA …
 
 ## Danıştay 6. D. 2024/5422 E., 2024/7225 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131060200)
 
 …
 
@@ -227,6 +245,8 @@ Büyükşehir Belediye Başkanlığı tarafından dava konusu işlemin usulüne 
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin,... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararının 2577 sayılı Kanunun 49. maddesi uyarınca BOZULMASINA …
 
 ## Danıştay 6. D. 2021/1485 E., 2024/6704 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1113759300)
 
 İstanbul ili, Şile ilçesi, ... Mahallesi, ... ve ... parsel sayılı taşınmazları kapsayan 1/1000 ölçekli Şile İlçesi Göçe Mahallesi Uygulama İmar Planına yapılan 31/07/2019 tarihli itirazın reddine ilişkin ... tarih ve ... sayılı belediye meclis kararının iptali istenilmiştir.
 
@@ -250,6 +270,8 @@ Davanın yukarıda özetlenen gerekçeyle süre aşımı nedeniyle reddine iliş
 
 ## Danıştay 6. D. 2020/11301 E., 2024/4863 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1111997400)
+
 Davacı tarafından, dava konusu çevre düzeni planı değişikliğinin Aliağa ilçesi kentsel gelişiminin 1/25.000 ölçekli çevre düzeni planında “ağaçlandırılacak alan” olarak belirlenmiş olan yöne doğru parçacı sıçramalar ile ilerlemesine öncülük edebilecek nitelikte olduğu ve bu ilerlemenin doğal yapı üzerinde olumsuz etkilere neden olacağı, plan açıklama raporu incelendiğinde, ... parsel sayılı taşınmazda devlet hastanesi yapılacak olması göz önünde bulundurularak, ... parsel sayılı taşınmaz için 1/5000 ve 1/1000 ölçekli planların hazırlandığı, yapılacak olan devlet hastanesine yakın olduğu için hastane çalışanlarına ve hastalara en yakın donatı alanlarına sahip yerleşim alanı olacağının belirtildiği ancak bahsi geçen hastane alanına ilişkin onaylı imar planlarının bulunmadığı, yer seçiminin gerçekleşmesi durumunda bile ihtiyaç duyulacak hizmetlerin karşılanabilmesi için yakın çevrede mevcutta bulunan planlı alanlar olduğu göz önünde bulundurulduğunda, üst ölçekli planlarda da belirlenmemiş yeni bir alanın sadece mülkiyet eksenli olarak planlanmasının planlama mevzuatına açıkça aykırı olduğu, 1/25.000 ölçekli çevre düzeni planında belirlenen kentsel kullanım kararı getirilen alanlar
 dışında kalan ... parsel sayılı taşınmazı da içeren planlama alanında ilave nüfus getirecek yeni bir plan hazırlanmasına ihtiyaç bulunmadığı, bölge nüfusunun ihtiyaç duyduğu alanların (konut, ticaret, donatı alanları vb.) 1/100.000 ve 1/25.000 ölçekli çevre düzeni planlarında belirlenen kentsel yerleşim alanlarından karşılanması gerektiği, bu haliyle plan bütünlüğünü ve plan ana kararlarını bozucu nitelikte olduğu ileri sürülmektedir.
 
@@ -263,6 +285,8 @@ Davalı tarafından, dava konusu bölgenin 1985 yılında onaylanan planlarda ta
 Davaya konu plan değişikliğinin gerekçe raporunda nüfus artışına dair bilimsel ve nesnel temellere dayandırılan bir açıklama bulunmaması planın önemli bir eksikliğidir. Hedef nüfus olarak verilen nüfusun hangi hesaplamalar ile elde edildiği raporda yer almamaktadır. Planlama çalışmalarında yeni kentsel gelişme alanlarının düzenlenmesinin nüfus projeksiyonları ile ilişkilendirilmesi zorunludur. Davaya konu alanda bilimsel temeli açıklanmayan bir nüfus öngörüsünden yola çıkarak yeni gelişme alanı oluşturulması şehircilik ilkeleri ve planlama esasları ile bağdaşmamaktadır." tespitlerine yer verilmiştir.
 
 ## Danıştay 6. D. 2020/4756 E., 2024/4241 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1091374900)
 
 …
 

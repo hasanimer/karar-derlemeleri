@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 44. HD 2024/1856 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1083632100)
+
 İlk Derece Mahkemesi Kararı:Mahkemece; "Davanın kabulü ile davalının ... sayılı icra dosyasına yapmış olduğu itirazın iptali ile takibin aynı şartlarla devamına, Asıl alacağın % 20 oranında icra inkar tazminatının davalıdan alınarak davacıya verilmesine, " karar verilmiştir.
 
 …
@@ -40,12 +42,16 @@ HÜKÜM:Gerekçesi yukarıda açıklandığı üzere; 1- Usûl ve yasaya uygun �
 
 ## İstanbul BAM 44. HD 2024/1752 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1083553400)
+
 AVM'deki dükkan için davacının dava dışı ...Şirketi ile akdedilmiş alt kira sözleşmesi bulunduğu, davacının bu dosyadan tefrik edilen davalılar ile franchise sözleşmesi düzenlediğini ve teminat senetleri verdiğini, davalı şirketlerin ... ile franchise sözleşmesi düzenlediklerini ileri sürdüğü bu durumda ticari nitelikte sözleşmenin haksız feshinde birlikte hareket ettikleri ileri sürülen davalılar hakkında birlikte açılan davanın tefrikinin yargılamanın sağlıklı yürütülmesi bakımından usule uygun olmadığı ve tefrik edilen dava ile bu dava arasında sıkı bağlantı bulunduğu, davaların birlikte görülmesi gerektiği, tacirler arasında ticari işletmeyi ilgilendiren ticari nitelikteki franchise sözleşmesinden kaynaklanan tazminat talebi ile açığa düzenlenen teminat senedi verildiği iddiasına göre kambiyo senedine dayalı menfi tespit talebi bakımından kambiyo senetleri TTK'da düzenlenmiş oup, bonoya dayalı davalar 6102 Sayılı TTK'nun 4/1-a maddesi uyarınca mutlak ticari dava olduğundan tarafların sıfatının öneminin olmadığı gözetildiğinde 6102 Sayılı TTK'nun 5/3 maddesi uyarınca bu tür davaların asliye ticaret mahkemesinde görülmesi gerektiği, mahkemesinin görevli olduğu davanın görevsizlik
 nedeniyle usulden reddine dair kararın usul ve yasaya uygun olmadığı anlaşılmıştır.Kaldı ki aralarında bağlantı bulunan davalılar hakkındaki davada, talebin bir bölümü genel mahkemenin, diğer bölümü hakkında ise özel mahkemenin görevli olması halinde, taleplerden birisi yönünden verilecek karar diğerini doğrudan ilgilendirecek nitelikte ise ve söz konusu özel mahkeme ile genel mahkeme arasında “yargılama usulüne” ilişkin esaslı farklılıklar bulunmuyorsa, bütün talepler hakkında özel yetkili mahkemenin yargılama yaparak uyuşmazlığı çözmesi, hukukun öngörülebilir olmasının, usul ekonomisinin ve davaların makul süre içinde bitirilmesi yükümlülüğünün gereğidir. (Yargıtay 20.HD., 06/10/2015, 2015/4463E. - 2015/8562K.)Davacı vekilinin İstinaf başvurusunun kabulü ile HMK 353/1-a-3-6, maddesi gereğince kararın kaldırılmasına, ve davanın görülmesi için dosyanın görevsizlik kararı veren mahkemeye gönderilmesine karar verilmesi gerektiği kanaat ve sonucuna varılarak aşağıdaki hüküm kurulmuştur.
 
 HÜKÜM:Gerekçesi yukarıda açıklandığı üzere;1- Davacı vekilinin istinaf isteminin KABULÜ ile;2- Bakırköy 6. Asliye Ticaret Mahkemesi'nin 22/01/2024 tarih, 2023/587 E. 2024/61 K. Sayılı Kararının 6100 Sayılı HMK'nın 353/1-a-3-6. maddesi gereğince KALDIRILMASINA …
 
 ## Diyarbakır BAM 6. HD 2024/1453 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1039948400)
 
 Davacılar vekili; müvekkilleri henüz üniversite öğrencisi iken davalı şirket tarafından ikna edilerek .... tarihinde franchise sözleşmesi ve .... isimli bir gerçek kişi ile müvekkilleri arasında devir sözleşmesi imzalatıldığını, buna istinaden ayrıca ... adet düzenleme tarihi ... olan teminat senedi alındığını, ancak davalı şirket tarafından sözleşme ile kararlaştırılan edimlerin yerine getirilmediğini, ancak müvekkillerinin tecrübesizlikleri nedeniyle royalti bedellerini düzenli olarak ödediklerini, müvekkillerinin davalının kendilerini oyaladığını anlamaları üzerine ihtar çekerek taraflar arasında imzalanan sözleşmeyi feshettiklerini, müvekkilleri tarafından davalı şirkete verilen senetlerin nakden düzenlenmiş olsa da esasen müvekkillerine verilen isim hakkı ve spor malzemeleri ile eğitim ve danışmanlık hizmetlerinin güvencesi olarak verildiğini, davalının bu senetlerden bir kaçına dayalı olarak İzmir ...
 
@@ -66,12 +72,16 @@ Bu şekilde yapılacak araştırma ile davalının sicile kayıtlı tacir olduğ
 
 ## İzmir BAM 23. HD 2024/1170 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1039230300)
+
 Yatağan Asliye Hukuk Mahkemesince, davanın, 2. el ayıplı araç satışına ilişkin menfi tespit davası olup aracın hususi araç, taraflar gerçek kişi konumunda olduğu, görevli mahkemenin Tüketici Mahkemesi değil Asliye Hukuk Mahkemesi olduğu anlaşıldığından, uyuşmazlığa Asliye Hukuk Mahkemesi sıfatıyla bakılmaya devam edilmiş ise de, 6102 sayılı Türk Ticaret Kanununun 4/1. maddesinde her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları ve çekişmesiz yargı işlerinin ticari dava ve ticari nitelikte çekişmesiz yargı işi sayılacağı hüküm altına alınmış, maddenin (a) bendinde bu kanunda öngörülen hususlardan doğan hukuk davaları ile çekişmesiz yargı işlerinin ticari dava ve çekişmesiz yargı işi sayılacağının belirtildiğini, diğer yandan, aynı Kanunun 776 ve devamı maddelerinde "Bono ve emre yazılı senetler" konusu düzenlenmiş olup, 30.6.2012 tarihinde yayımlanarak yürürlüğe giren ve 6102 sayılı TTK'nın 4 ve 5. maddelerinde değişiklik öngören 6335 sayılı Kanun gereğince açıkça bu tür işlerde ticaret mahkemesi yetkili kılındığını, somut olayda, talebin ileri sürülüş şekli itibariyle, davanın kambiyo senedindeki borçtan dolayı davacının borçlu olmadığının tespitine
 ilişkin olduğu anlaşıldığından, davanın mutlak ticari dava olduğu ve görevli mahkemenin Asliye Ticaret Mahkemesi olduğu gerekçesiyle görevsizlik kararı verilmiştir.
 
 Muğla Asliye Ticaret Mahkemesince, her ne kadar görevsizlik kararı veren mahkemece, borçlu olunmadığının tespiti talep edilen araç satım bedelinden kalan 40.000,00 TL'lik miktar için düzenlenen senet nedeni ile işbu dava mutlak ticari dava olarak nitelendirilmişse de yukarıda açıklandığı üzere senedin, hesabına kısmi ödeme yapılan araç sahibinin eşi adına ve araç satışı üzerine yapılan ödeme sonrası kalan borç miktarı kadar düzenlenmiş olması ayrıca bu hususun görevsizlik kararını veren Yatağan Asliye Hukuk Mahkemesi'nin 20/02/2023 tarihli celsesinde beyanı alınan ... tarafından doğrulanması, hem dosya içeriğinden hem de senet lehdarının duruşmada alınan beyanından, senedin araç satımından bağımsız düzenlenmediği ve araç satışına ilişik olarak düzenlendiği anlaşıldığından işbu davanın kambiyo senedinden kaynaklanan mutlak ticari davalardan olmadığının tespit edildiğini, mutlak ve nispi ticari davalardan olmayan işbu davaya yönelik karşı görevsizlik kararı verilmiştir.
 
 ## İstanbul BAM 37. HD 2024/396 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1002569300)
 
 Aynı Kanun'un TTK' nın 4/1. maddesine göre, her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları ile tarafların tacir olup olmadıklarına bakılmaksızın bu Kanunda öngörülen hususlardan doğan hukuk davaları ticari dava sayılır.6502 sayılı Tüketicinin Korunması Hakkında Kanun'un 2. maddesinde, bu kanunun her türlü tüketici işlemiyle tüketiciye yönelik uygulamaları kapsadığı belirtildiğine göre, uyuşmazlığın çözüm yerinin tüketici mahkemesi olması için, işlemin tüketici işlemi, işlemi yapan bir tarafın da tüketici olması gerekmektedir. Bir sözleşmenin bir tüketici işlemi olarak nitelendirilebilmesi için öncelikle bu sözleşmenin bir tarafının Kanun'un tanımladığı şekilde tüketici kavramı içerisinde kalması gerekmektedir. Kanun'un 3. Maddesinde tüketici, ticari veya mesleki olmayan amaçlarla hareket eden gerçek veya tüzel kişi; satıcı ise Kamu tüzel kişileri de dâhil olmak üzere ticari veya mesleki amaçlarla tüketiciye mal sunan ya da mal sunanın adına ya da hesabına hareket eden gerçek veya tüzel kişiyi şeklinde tanımlanmıştır.
 Davacı vekili, dilekçesinde, aynen "Müvekkil davacı yeminli mali müşavir olması hasebi ile davacının şahsına ve şirketlerine yeminli mali müşavirlik, mali müşavirlik de dahil olmak üzere danışmanlık hizmeti vermiştir. Davacı o dönem maddi gücünün nakit ödemeye elverişli olmaması sebebi ile müvekkilin iyi niyetinden faydalanmak sureti ile ödeme yapmamış ve ancak ödeme yapma vaadi ile 30.06.2015 tarihli 20.000 TL bedelli senet düzenleyerek kendisine vermiştir. Takip eden süreç içerisinde tüm danışmanlık hizmetini almış olmasına rağmen senelerce müvekkili ödeme vaadi ile oyalamış ve nihayetinde artık telefonlarına da çıkmayarak borcunu ödemeyeceğini açıkça ortaya koymuştur. Nihayetinde Bakırköy ... İcra Müdürlüğü ... E sayılı dosyası üzerinden davalı ve şirketi adına başlatılan icra takibine, davalı tarafından haksız ve hukuka aykırı şekilde itiraz edilmiş, takip kendisi adına durdurulmuştur." şeklinde açıklamada bulunarak eldeki davayı açmıştır. Yeminli mali müşavir, yasa ve yönetmeliklerine göre belirlenen bir meslektir.
@@ -82,6 +92,8 @@ Somut olayda, taraflar arasında varlığı iddia olunan sözleşme ilişkisi ma
 Her ne kadar asliye hukuk mahkemesi tarafından verilen görevsizlik kararı yoksa da, görev kurallarının kamu düzeninden olması nedeniyle, uyuşmazlık çıkaran mahkemelerce sınırlı olmaksızın yargı yeri belirlenmesi gerektiği anlaşılmakla uyuşmazlığın Bakırköy Nöbetçi Asliye Hukuk Mahkemesinde görülüp sonuçlandırılmasına karar verilmiştir.
 
 ## Sakarya BAM 7. HD 2024/172 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1007760600)
 
 Davacı vekili dava dilekçesinde özetle; davalı-alacaklı tarafından borçlu aleyhine İstanbul Anadolu 11.
 
@@ -98,6 +110,8 @@ Mahkemece; davanın kabulüne karar verilmiş olup, hüküm davalı vekili taraf
 2004 sayılı Kanun'un 89 uncu maddesinin üçüncü fıkrasına istinaden gönderilen haciz ihbarnamesi nedeniyle ihbarnameye muhatap olan 3. kişi tarafından açılan borçlu olmadığının tespiti davasında, tarafların tacir ve temel ilişkinin ticari nitelikte bulunduğu ya da borcun kambiyo senedinden kaynaklandığı durumlarda görevli mahkemenin Asliye Ticaret Mahkemesi mi yoksa Asliye Hukuk Mahkemesi mi olduğu hususuna BAM Daireleri arasında çıkan uyuşmazlığın giderilmesine ilişkin Yargıtay 11. Hukuk Dairesi'nin 06.11.2023 tarih ve 2023/5228 Esas-2023/6468 Karar sayılı İçtihadında;
 
 ## Tekirdağ BAM 2. HD 2024/69 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1092056800)
 
 Davacı vekili dava dilekçesinde özetle; davalı ile davacının iş yerine demir doğramadan çatı yapılıp üstü kapatılması hususunda anlaştıklarını ve alacağı hizmet karşılığında senetleri davalıya sözleşme tarihinde verdiğini, davalı tarafından demir doğrama işlemlerinin gerçekleştirildiğini, kalan işlerin tamamlanmadığını, davalıya hizmet karşılığı toplam 55.000,00 TL ödendiğini, icra dosyası kapsamında davacı aleyhine kambiyo senetlerine mahsus haciz yolu ile takip yapıldığını ve ödeme emri gönderildiğini, müvekkilinin taraflar arasındaki hukuki ilişki ve kambiyo senedi kapsamında 55.000,00 TL 'lik ödeme yaptığını, müvekkilinin herhangi bir borcu olmadığını belirterek davalıya borçlu olmadığının tespiti ile sözleşme gereği verilen senetlerin iptaline karar verilmesin talep etmiştir.
 

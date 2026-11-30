@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2021/10507 E., 2022/7294 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/787753200)
+
 Diyarbakır İli, Yenişehir İlçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmaz üzerinde davacı tarafından işletilmekte olan akaryakıt istasyonunun, 2013 yılında uygulamaya konulacak olan Yıldız Parkı Peyzaj Projesi kapsamında ve imar planına göre yolda kaldığından bahisle daha önce ... tarihli ve ... sayılı ihtarname ile tahliye edilmesi istenilmesine rağmen taşınmazın tahliye edilmediğinin tespit edildiği belirtilerek 15 gün içinde tahliye edilmesi, aksi takdirde zabıta marifetiyle tahliye edileceğine ilişkin ... tarih ve ... sayılı Diyarbakır Büyükşehir Belediye Başkanlığı işleminin iptali istenilmiştir.
 
 …
@@ -44,6 +46,8 @@ Dosyanın incelenmesinden; davalı belediyenin tasarrufundaki taşınmaz üzerin
 Davanın reddi yolunda ... İdare Mahkemesince verilen ... tarih ve E:... , K:... sayılı kararın yukarıda belirtilen gerekçe ile ONANMASINA …
 
 ## Danıştay 6. D. 2021/1080 E., 2022/7266 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/804988300)
 
 Ankara ili, Çankaya ilçesi, … Mahallesi, … sayılı parsele yönelik Çevre ve Şehircilik Bakanlığının … tarih ve … sayılı kararı ile onaylanan 1/25000 ölçekli nazım imar planı revizyonu ile 1/5000 ölçekli koruma amaçlı nazım imar planı ve 1/1000 ölçekli koruma amaçlı uygulama imar planı değişikliklerinin iptali istenilmiştir.
 
@@ -69,6 +73,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2021/3038 E., 2022/6282 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/808632400)
+
 Adana ili, Çukurova ilçesi, … Mahallesi, .. parsel sayılı taşınmazın bulunduğu alanda … Bakanlığının … tarih ve … sayılı işlemiyle onaylanan Adana Seyhan Baraj Gölü Yaban Hayatı Geliştirme Sahası 1.Etap 1/5000 Ölçekli Nazım İmar Planının iptali istenilmiştir.
 
 …
@@ -93,6 +99,8 @@ Belirtilen hükme göre, sahil şeridi uygulaması, deniz ve tabii göl kıyıla
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…
 
 ## Danıştay 6. D. 2020/6963 E., 2022/6156 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/808602700)
 
 İstanbul ili, Beykoz ilçesi, … Mahallesi, … pafta, … ada, … sayılı parselde bulunan taşınmazın 22/07/1983 tarihli Boğaziçi Sahil Şeridi ve Öngörünüm Bölgesi Uygulama İmar Planı kapsamında Boğaziçi Öngörünüm Bölgesinde ve güncellenmiş paftalarda "Koruya Katılacak Alan" olarak ayrıldığı halde kamulaştırılmayarak taşınmaz üzerindeki mülkiyet hakkının kısıtlandığından bahisle fazlaya ilişkin hakları saklı kalmak kaydıyla taşınmaz bedeli olarak 15.000,00-TL'nin (ıslah edilmiş haliyle 4.757.515,68-TL) dava tarihinden itibaren işletilecek yasal faiziyle birlikte ödenmesine karar verilmesi istenilmiştir.
 
@@ -120,6 +128,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin temyize konu … İda
 
 ## Danıştay 6. D. 2018/2832 E., 2022/6005 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/807649100)
+
 Özel çevre koruma alanları, kıyı alanları, sit alanları ve orman alanları gibi korunan alanlara ilişkin planlarda emsal, TAKS, yapı yaklaşma mesafeleri ve kat adedi belirlenmeden uygulama yapılamaz, ruhsat düzenlenemez. Korunan alanlar hariç olmak üzere uygulama imar planında yapılaşma koşulları belirlenmeyen; nüfusu 5.000’in altında kalan yerleşmelerde TAKS:0.20’yi, kat adedi 2’yi, nüfusu 5.000’den fazla 30.000’ den az olan yerleşmelerde TAKS:0.25’i, kat adedi 3’ü, nüfusu 30.000’den fazla 50.000’den az olan yerleşmelerde TAKS:0.30’u, kat adedi 4’ü, nüfusu 50.000’den fazla olan yerleşmelerde ise TAKS:0.40’ı, kat adedi 5’i geçemez. İmar planında TAKS ve KAKS verilmeyen parsellerde 2/8/2013 tarihinden sonra kat adedinin artırılmasına yönelik yapılacak plan değişikliklerinde bu alanlarda TAKS ve KAKS’ın verilmesi zorunludur, aksi halde bu parsellerde yapı ruhsatı düzenlenemez. Tamamen toprağın altında kalması nedeniyle; bu bent uyarınca emsal hesabına konu edilmeyen mekanlar ile kat adedine konu edilmeyen katların hiç bir cephesi kazı ve tesviye yapılarak açığa çıkarılamaz.
 Emsal hesabına dahil edilmeyen mekanlar proje değişikliği ile imar planındaki veya yönetmelikle belirlenen emsal değerini aşacak şekilde emsal hesabına konu alan haline getirilemez, müstakil bağımsız bölüm haline dönüştürülemez ve kat mülkiyeti tesis edilemez. Bu alt bentte belirtilen emsal hesabı yapılırken, bağımsız bölüm bürüt alan tespit esaslarına göre işlem yapılır, ancak, bu hesaba bu bent uyarınca katlar alanına dahil edilmeyen alanlar, boşluklar dahil edilmez." düzenlemesine, Geçici 2. Maddesinde, "(Ek:RG-13/7/2000-24108) (Değişik:RG-8/9/2013-28759) Bu Yönetmeliğin yürürlüğe girdiği tarihten önce ruhsat alınmış ve yasal süresi içerisinde henüz başlanmamış veya başlanıp ruhsat müddeti devam eden veya ruhsatı hükümsüz hale gelen inşaatlar ile yapı kullanma izin belgeli mevcut yapılara ilişkin ruhsat başvurularında; ilgilisinin talebi halinde can ve mal güvenliği ile enerji verimliliğine ilişkin tedbirler alınmış olmak koşuluyla bu Yönetmeliğin lehte olan hükümleri uygulanır.'' düzenlemelerine yer verilmiştir.
 
@@ -130,6 +140,8 @@ Dosyanın incelenmesinden, uyuşmazlık konusu ...parsel sayılı taşınmazın 
 Açıklanan nedenlerle, .... İdare Mahkemesince verilen ...tarihli, E:..., K:...sayılı kararın BOZULMASINA …
 
 ## Danıştay 6. D. 2018/1866 E., 2022/5807 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/791549000)
 
 İstanbul ili, Şişli ilçesi, … Mahallesi, … pafta,…. ada, … sayılı parselde yer alan taşınmazın yürürlükteki 1/5000 ve 1/1000 ölçekli imar planlarında kısmen yol alanı, kısmen ilköğretim tesis alanı fonksiyonunda bırakıldığı ve uzun yıllar kamulaştırılmayarak mülkiyet hakkının kısıtlandığından bahisle uğranıldığı ileri sürülen zarara karşılık fazlaya ilişkin hakları saklı kalmak kaydıyla 10.000,00-TL'nin yasal faiziyle birlikte tazminine karar verilmesi istenilmiştir.
 
@@ -147,6 +159,8 @@ gerçekleşmiş somut emsale göre (uyuşmazlığa konu taşınmazın çevresini
 Davanın yukarıda özetlenen gerekçeyle esası hakkında karar verilmesine yer olmadığına ilişkin temyize konu ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2020/584 E., 2022/5428 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785308900)
 
 İstanbul ili, Çekmeköy ilçesi, … Mahallesi, … pafta, … parsel sayılı taşınmazı kapsayan alanda … tarihinde onaylanan 1/1000 ölçekli Çekmeköy Uygulama İmar Planı ile bu planın dayanağı 23.10.2009 tarihinde onaylanan 1/5000 ölçekli nazım imar planının iptali istenilmiştir.
 
@@ -170,6 +184,8 @@ Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile an�
 
 ## Danıştay 6. D. 2022/1883 E., 2022/4982 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/762631600)
+
 Çankırı İli, Merkez İlçesi, Süleymanlı Köyü sınırları içerisinde "Rafine Tuz Üretim Tesisi Projesi" ile ilgili olarak Çevresel Etki Değerlendirmesi (ÇED) Yönetmeliği'nin 17. maddesi uyarınca alınan … tarih ve E-… sayılı "Çevresel Etki Değerlendirmesi Gerekli Değildir" kararının iptali istenilmiştir.
 
 …
@@ -186,5 +202,7 @@ Tapu Kadastro Genel Müdürlüğü Parsel Sorgulama Uygulamasından elde edilen 
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin temyize konu … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2018/377 E., 2022/4559 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/989129200)
 
 Öte yandan, davacı idare tarafından, Uşak ilinin mücavir alan sınırları içerisinde yer alan bazı bölgelerinin Uşak Ovası olarak büyük ova koruma alanına dahil edildiği, bu alanda çok sayıda ve şehir için önem arz eden imar planı kararları alındığı, dava konusu işlemin bu imar planlarının uygulamaya geçirilmesi hususunda sıkıntılar oluşturacağı, bu nedenle mücavir alanın büyük ova sınırı dışına çıkarılması gerektiği ileri sürülmüş ise de; 3194 sayılı Kanun'un 8. maddesinin 1. fıkrası uyarınca, uyuşmazlık konusu alanlardaki tarım arazilerinin 5403 sayılı Kanun'a göre gerekli izinler alınmadan tarımsal amaç dışında kullanılmak üzere planlanması mümkün olmadığından ve dava konusu Bakanlar Kurulu kararında, ovaların sınırları içerisinde yer alan onaylı planlı alanlar ile bu kararın yayımı tarihi itibarıyla ilgili mevzuatı uyarınca tarım dışı kullanma izni verilmiş olan alanların kapsam dışında tutulduğu açıkça belirtilmiş olduğundan, bahsi geçen iddialar yerinde görülmemiştir.

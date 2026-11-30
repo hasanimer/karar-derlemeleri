@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2024/3932 E., 2025/1111 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163036000)
+
 İstanbul ili, Fatih ilçesi, ... Mahallesi,... pafta, ... ada, ... parsel sayılı taşınmaza ilişkin İstanbul Büyükşehir Belediye Meclisinin ... tarihli, ... sayılı kararıyla onaylanan ve İstanbul Büyükşehir Belediye Başkanlığınca 30.12.2011 tarihinde tasdik edilen 1/5000 ölçekli Fatih Tarihi Yarımada Koruma Amaçlı Nazım İmar Planı ve Fatih Belediye Meclisinin ... tarihli, ... sayılı kararı ile onaylanan ve İstanbul Büyükşehir Belediye Başkanlığınca 04.10.2012 tarihinde tasdik edilen 1/1000 ölçekli Fatih Koruma Amaçlı Uygulama İmar Planının iptali istenilmiştir.
 
 …
@@ -42,6 +44,8 @@ Davanın yukarıda özetlenen gerekçeyle kısmen iptaline kısmen reddine iliş
 
 ## Danıştay 6. D. 2021/218 E., 2025/832 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187624800)
+
 Kentsel dönüşüm ve gelişim proje alanı ilan edilen ve büyük ölçüde boş olan bölgede dönüştürülmesi gereken yapıların bulunmadığı, dönüşüm ihtiyacı olmayan, eskimeyen veya işlevini yitirmeyen, çöküntü hale gelmeyen alanlarda kentsel dönüşüm alanı ilan edilemeyeceği, kentsel dönüşüm ve gelişim proje alanı ilanı için 5393 sayılı Belediye Kanunun 73. maddesinde öngörülen koşulların oluşmadığı, dava konusu işlemin mevzuata, şehircilik ilkelerine, planlama esaslarına ve kamu yararına aykırı olduğu, işlemin iptali gerektiği ileri sürülmektedir.
 
 …
@@ -49,6 +53,8 @@ Kentsel dönüşüm ve gelişim proje alanı ilan edilen ve büyük ölçüde bo
 Ayrıca bilirkişi raporunda, dava konusu işlemin şehircilik ilkelerine ve planlama esaslarına aykırı olduğu yönünde görüş ve tespitlere de yer verilmiş ise de; dava konusu işlemin, yalnız kentsel dönüşüm ve gelişim projesinin uygulanacağı alan sınırlarının tespitine yönelik bir işlem olduğu gözetildiğinde; proje alanındaki, ilgili mevzuat uyarınca yapılaşmaya uygun görülmeyen mevcut dere yataklarının, zemin durumuna ilişkin tespitlerin, tarımsal amacı dışında kullanılamayacak tarım arazilerinin ve orman alanlarının, alanda daha sonra onaylanacak olan imar planları kapsamında değerlendirilerek yerlerinin somut olarak belirlenmesi zorunlu olup, bilirkişilerce, şehircilik ilkeleri ve planlama esasları yönünden eleştirilen hususların, imar planlarına karşı açılan davalarda değerlendirilebileceği açıktır.
 
 ## Danıştay 6. D. 2024/1844 E., 2025/551 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1145187600)
 
 İstanbul ili, Beyoğlu ilçesi, ... Mahallesi, ... pafta, ... ada, ... parsel sayılı taşınmaz üzerinde bulunan tescilli yapının, onaylı projesine uygun şekilde hazırlanan projenin bölge koruma kuruluna gönderilmesi için davalı idareye başvurulduğu halde davalı idare tarafından herhangi bir işlem tesis edilmediğinden bahisle mahrum kalındığı iddia edilen ıslah edilmek suretiyle belirlenen 531.268,00-TL maddi zararın dava tarihinden itibaren işleyecek yasal faizi ile birlikte tazmini istenilmiştir.
 
@@ -77,6 +83,8 @@ Yukarıda özetlenen gerekçeyle davanın kabulüne ilişkin temyize konu ... İ
 
 ## Danıştay 6. D. 2024/6730 E., 2025/327 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152840700)
+
 Kıyı Kanununun Geçici maddesinde 17.04.1990 tarihinin baz alındığı, dava konusu Yönetmelik maddesinde 11.07.1992 tarihinin baz alınmasının Kanuna açık aykırılık oluşturduğu, Kanunda kısmen yapılaşma kavramının detaylarının belirtilmediği, ilgili Yönetmelikte kısmı yapılaşma kavramının çok geniş yorumlandığı, bu durumun Anayasanın kıyıların korunmasına yönelik hüküm ve amaçlarına aykırı durum oluşturduğu, Kıyı Kanunu Geçici maddesinin kanun tasarısında bulunmadığı, daha sonradan Kanuna eklendiği, Geçici madde ile kıyılarda yapılaşmanın önünün açıldığı, dava konusu Yönetmelik maddesinin dayanağı olan Kıyı Kanununun Geçici maddesinin Anayasa aykırı olduğu ileri sürülmektedir.
 
 …
@@ -102,6 +110,8 @@ Dava konusuu Kıyı Kanununun Uygulanmasına Daire Yönetmeliğin 16. maddesinin
 
 ## Danıştay 6. D. 2022/7732 E., 2025/321 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1151886600)
+
 Dava konusu plan öncesinde yürürlükte olan imar planında kamu hizmeti alanı olarak planlandığı, ancak dava konusu imar planı değişiklikleri ile uyuşmazlık konusu taşınmazın tamamen kamunu elinden çıkarıldığı, plan değişikliğinin parçacıl bir şekilde hazırlandığı, plan değişikliğine ilişkin hazırlanan plan açıklama raporlarının yetersiz olduğu, plan değişikliğine esas olacak herhangi bir kurum görüşü alınmadığı, plan değişikliği ile kaldırılan kamu alanlarına eşdeğer alan ayrılmadığı, plan değişikliği ile alanda nüfus artışı meydana gelmesine karşın bu nüfusun ihtiyacı sosyal ver teknik alt yapı alanının arttırılmadığı ileri sürülerek, dava konusu plan değişikliklerinin iptaline karar verilmesi istenilmektedir.
 
 …
@@ -109,6 +119,8 @@ Dava konusu plan öncesinde yürürlükte olan imar planında kamu hizmeti alan�
 01.07.1992 tarih ve 3830 sayılı Kıyı Kanunu değişik 4.4.1990 tarih ve 3621 sayılı Kıyı Kanunu'nun 5. ye 16. maddeleri gereğince düzenlenmiş olan "Kıyı Kanunu'nun Uygulanmasına Dair Yönetmelik"in "Genel Hükümleri” ne ilişkin "Birinci Bölümü”nde; "Belediye ve mücavir alan sınırları içinde ve dışında 11 Temmuz 1992 tarihinden önce belirli bir kullanım amacına dayalı olarak onaylanmış 1/1000 ölçekli mevzi imar planlarının kıyı kenar çizgisinden itibaren kara yönünde 100 metrelik kesim içerisindeki imar adalarında; üzerinde yapıldığı tarihte yürürlükte bulunan plan ve mevzuata uygun olarak tamamlanmış yapılar ile ruhsat alınarak en az su basman seviyesinde inşaatı tamamlanmış yapıların bulunduğu parsellerin sayısının veya kullanımları toplam taban alanının imar adasındaki toplam parsel sayısının veya toplam alanın yüzde ellisinden fazla olması durumudur.” şeklinde “Kısmi Yapılaşma” tanımlandığı, bu kapsamda yukarıda konulu adalara ilişkin belediyemiz arşiv kayıtlarında ve yerinde yapılan incelemeler neticesinde imar planı bütününde Kısmi Yapılaşma”nın tamamlanmış olduğu tespit edilmiştir.
 
 ## Danıştay 6. D. 2022/1040 E., 2025/256 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1140320100)
 
 İzmir ili, Foça ilçesi, Yenifoça ... Mahallesi, ... parsel sayılı taşınmazda inşa edilen 2 katlı ek yapının 3194 sayılı İmar Kanununun 32. maddesi uyarınca yıkımına ilişkin ... tarih ve ... sayılı Foça Belediye Encümeni kararının iptali ile işlemler nedeniyle uğranıldığı ileri sürülen 220.000,00-TL maddi, 30.000,00-TL manevi tazminatın kabulüne karar verilmesi istenilmiştir.
 
@@ -133,6 +145,8 @@ Ruhsata aykırılık olan yapıda, bu aykırılığın giderilmiş olduğu veya 
 Davanın yukarıda özetlenen gerekçeyle maddi tazminat isteminin kısmen kabulü ile ...-TL tazminatın dava tarihi olan 31.01.2018 tarihinden itibaren işleyecek yasal faiziyle birlikte davacıya ödenmesi, diğer talepler yönünden davanın reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurularının reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:...
 
 ## Danıştay 6. D. 2022/207 E., 2024/7818 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1134521700)
 
 Manisa İli, Soma ilçesi, ... Mahallesi sınırları içerisinde bulunan ve kapatılan Turgutalp Belediyesi tüzel kişiliğine ait olan hususi orman alanında, 3194 sayılı İmar Kanununun 18. maddesi uyarınca yapılan parselasyonun kabulüne dair ... tarih ve ... sayılı Turgutalp Belediye Encümeni kararı ile dayanağı 1/1000 ölçekli uygulama imar planının iptali istenilmiştir.
 
@@ -176,6 +190,8 @@ yararlanmasına açıktır. Kıyı ve sahil şeritlerinden yararlanmada öncelik
 Dava konusu işlemin 1 numaralı plan notu bakımından iptali, diğer kısımları bakımından davanın reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurularının reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:...... K:... sayılı kararının …
 
 ## Danıştay 6. D. 2024/578 E., 2024/7354 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160234000)
 
 İstanbul İli, Beyoğlu İlçesi, ... Mahallesi, ... ada, ... (Eski ... ve ... parsel) parsel sayılı taşınmazı kapsayan alanda 21/12/2010 tarihinde onaylanan 1/1000 ölçekli Beyoğlu Kentsel Sit Alanı Koruma Amaçlı Uygulama İmar Planının iptali istenilmiştir.
 

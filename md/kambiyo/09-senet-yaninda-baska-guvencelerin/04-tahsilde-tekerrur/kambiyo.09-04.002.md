@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 4. HD 2025/17128 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203905300)
+
 Davacılar vekili dava dilekçesinde; 11.12.2010 tarihinde davalı ...'in kullandığı, diğer davalı ... adına kayıtlı olan ve davalı ... Vip ... Turizm Seyahat ve Motorlu Araç Ticaret Ltd.
 
 …
@@ -40,6 +42,8 @@ Sigorta yönünden dava tarihi 11.12.2012 tarihinden itibaren işleyecek yasal f
 Davalı ... vekili ve dahili davalı ... vekilinin tüm temyiz itirazlarının reddi ile temyiz olunan mahkeme kararının ONANMASINA …
 
 ## Yargıtay 4. HD 2025/16516 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203176200)
 
 Davacı vekili dava dilekçesinde; müvekkilinin yolcu olarak bulunduğu otobüsün ruhsat sahibinin ..., taşıma belge sahibinin İstanbul ... Turizm Ltd. Şti, işleten ve bilet kesen şirketin
 
@@ -61,6 +65,8 @@ Davacı vekili, davalı ... Sigorta A.Ş. vekili, davalı ... Turizm A.Ş. vekil
 
 ## Yargıtay 4. HD 2025/15859 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198140900)
+
 Davacı vekili dava dilekçesinde; 16.03.2006 tarihinde müvekkilinin yolcu olduğu araç ile davalıların sürücü, işleten, trafik sigortacısı olduğu diğer iki aracın karıştığı kazada müvekkilinin ağır yaralandığını, bu nedenle geçici ve sürekli iş ve güç kaybına uğradığını, tedavi gördüğünü, manevi zarara uğradığını belirterek 1.000,00 TL maddi tazminatın ve 20.000,00 TL manevi tazminatın davalılardan müştereken ve müteselsilen tahsilini talep etmiş; 11.10.2021 tarihli dilekçesi ile maddi tazminat talebini 135.116,78 TL'ye yükseltmiştir.
 
 …
@@ -78,6 +84,8 @@ Yukarıda (2-a) ve (2-b) numaralı bentte açıklanan nedenlerle davalı ...Ş. 
 
 ## Yargıtay 12. HD 2025/8022 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201206500)
+
 Somut uyuşmazlıkta, alacaklı ... Finansal Kiralama A.Ş. tarafından borçlular ...Tarım Hayv. ve Enerji İşl. San. ve Tic. A.Ş., ..., ..., San. ve Tic. A.Ş. aleyhine kambiyo senetlerine mahsus haciz yolu ile takibe geçildiği, alacaklı tarafından borçlu ...’nın satışını yaptığı şirket hisselerine ilişkin tasarrufun iptali davası açıldığı ve İstanbul 23. Asliye Hukuk Mahkemesinin 2021/7 E., 2023/16 K. sayılı 26.01.2023 tarihli ilamı ile "Davanın kabulü ile tahsilde tekerrür olmamak ve hiçbir koşulda icra dosya alacağını geçmemek kaydıyla, …
 
 …
@@ -85,6 +93,8 @@ Somut uyuşmazlıkta, alacaklı ... Finansal Kiralama A.Ş. tarafından borçlul
 O halde; tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının ONANMASINA karar verilmesi gerekirken …
 
 ## Yargıtay 12. HD 2025/6790 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186617000)
 
 Yapılan temyiz incelemesinde şikayet eden ... ...Şti.'nin de aralarında bulunduğu bir kısım borçlular aleyhine genel kredi sözleşme tarihi ve miktarı ile düzenleme tarihi ve miktarı aynı olan senede dayalı olarak 25.09.2018 tarihinde "tahsilde ve takipte tekerrür oluşturmamak" kaydı ile kambiyo senetlerine mahsus haciz yoluyla takip başlatıldığı, 11.08.2021 tarihinde de şikayet eden ... ...Şti.'ne karşı kambiyo takibine konu senet ile aynı tarih ve miktarlı Genel Kredi Sözleşmesine dayalı olarak tahsilde tekerrür olmamak şartı ile ipoteğin paraya çevrilmesi yoluyla takip başlatıldığı, İlk Derece ve Bölge Adliye Mahkemesi değerlendirmesinin aksine her iki takipte de "tahsilde tekerrür olmamak" kaydının bulunduğu, Genel Kredi Sözleşmesine ve ipotek belgesine göre şikayet eden şirketin asıl borçlu ve ipotek veren olduğu, kambiyo takibine konu senette de keşideci durumunda olduğu, tüm deliller birlikte değerlendirildiğinde aynı alacağa ilişkin iki ayrı takibin başlatıldığı anlaşılmakta olup, alacaklının İİK'nın 45. maddesi gereği var olan tercih hakkını ilk önce kambiyo takibinden yana kullandıktan sonra rehnin paraya çevrilmesi yoluyla takip başlatamayacağından, İlk Derece
 Mahkemesince şikayetin kabulüne karar vermek gerekirken, belirtilen şekilde karar verilmesi bozmayı gerektirmiştir.
@@ -94,6 +104,8 @@ Mahkemesince şikayetin kabulüne karar vermek gerekirken, belirtilen şekilde k
 Ankara 3. İcra Hukuk Mahkemesinin 08.07.2024 tarih ve 2024/376 Esas-2024/872 Karar sayılı kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2025/5926 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204925300)
 
 Davacı vekili; müvekkilinin Ankara 15. İcra Müdürlüğünün 2007/9040 Esas sayılı dosyasıyla icra takibi başlattığı dava dışı borçlu şirketin Ankara 2. Asliye Ticaret Mahkemesinin 2009/415 Esas sayılı dosyası ile menfi tespit davası açtığını, talep üzerine Mahkemece 01.07.2009 tarihinde takibe konu alacağın tamamının borçlu-davacı tarafından icra veznesine yatırılması halinde 555.111,96 TL'nin alacaklıya ödenmemesi hususunda dava sonuna kadar ihtiyati tedbir kararı verildiğini, borçlu şirketin 21.08.2009 tarihli dilekçesiyle icra dosyasına .....bankası ......
 
@@ -112,6 +124,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 12. HD 2025/5065 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1169748800)
+
 Aynı alacak için tahsilde tekerrür olmamak kaydıyla birden fazla takip yapılması kural olarak mümkün olup yasal bir engel yoktur. Bu durumda icra takiplerinden birinde alacağın tahsil edilmesi halinde, diğer takip dosyası da infaz edilmiş olacağından tahsil harcı yalnızca tahsilat yapılan takip dosyasından ve bir defa alınır.
 
 İcra dosyalarının incelenmesinde; İstanbul 20. İcra Müdürlüğünün 2021/33940 Esas sayılı dosyası ile bir adet 26.05.2015 tanzim tarihli bonoya dayalı kambiyo senetlerine özgü haciz yoluyla takipte; alacaklı banka tarafından şikayetçi borçlu ile birlikte dava dışı ../../../.. .. aleyhine 16.500.000,00 TL alacağın fer'ileriyle birlikte (Toplam:16.918.061,75 TL'nin) tahsili istemiyle 23.12.2021 tarihinde "tahsilde tekerrür olmamak kaydıyla" icra takibi başlatıldığı, İstanbul Gayrimenkul Satış İcra Müdürlüğünün 2021/1812 Esas sayılı dosyası ile bila tarihli genel kredi sözleşmesine dayalı olarak örnek 6 nolu ipoteğin paraya çevrilmesi yoluyla ilamlı takipte de; aynı alacaklı banka ile ../../.. .. ve .. Otel Turizm İnş.Tic. ve San.A.Ş. aleyhine toplamda 47.712.694,33 TL alacağın tahsili amacıyla 01.12.2021 tarihinde "tahsilde tekerrür olmamak kaydıyla" şeklinde açıklama ile takip başlatıldığı, işbu dosyanın 10.05.2022 tarihinde haricen tahsil nedeniyle işlemden kaldırılmasına, 492 sayılı Harçlar Kanunun 23. maddesi gereğince tahsil harcının %2,27 oranından alınmasına karar verildiği, tahsil harcının 1.083.078,16 TL olarak 25.04.2022 tarihinde alacaklı tarafından yatırıldığı görülmüştür.
@@ -121,6 +135,8 @@ Aynı alacak için tahsilde tekerrür olmamak kaydıyla birden fazla takip yapı
 İstanbul 20. İcra Müdürlüğünün 2021/33940 Esas sayılı dosyasında alacaklı banka tarafından davacı borçlu ile birlikte dava dışı ../../../.. .. aleyhine 16.500.000,00 TL alacağın fer'ileriyle birlikte (Toplam:16.918,75 TL'nin) tahsili istemiyle 26.05.2015 tanzim tarihli bonoya dayalı olarak kambiyo senetlerine özgü haciz yoluyla 23.12.2021 tarihinde "Tahsilde tekerrür olmamak kaydıyla" icra takibi başlatıldığı, İstanbul Gayrimenkul Satış İcra Müdürlüğünün 2021/1812 Esas sayılı dosyasında da davalı alacaklı banka ile ../../.. .. ve .. Otel Turizm İnş.Tic. ve San.A.Ş. aleyhine toplamda 47.712.694,33 TL alacağın tahsili amacıyla örnek 6 nolu ipoteğin paraya çevrilmesi yoluyla 01.12.2021 tarihinde "Tahsilde tekerrür olmamak kaydıyla tahsili talebidir." şeklinde açıklamayla takip başlatıldığı, dosyanın 10.05.2022 tarihinde haricen tahsil nedeniyle işlemden kaldırılmasına …
 
 ## Yargıtay 11. HD 2025/4792 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177090400)
 
 Davacı vekili dava dilekçesinde; davalı şirket, müvekkili banka ile imzalanan genel kredi sözleşmesine istinaden kullanmış olduğu kredi borçlarını zamanında ödemediği için hesapların kat edildiğini, anılan sözleşmeyi diğer davalının müteselsil kefil olarak imzaladığını, müteselsil kefilin diğer davalı şirketin ortak ve yetkilisi olması nedeniyle eş rızasına gerek bulunmadığını; sözleşme kapsamında davalı şirkete taksitli ticari kredi kullandırıldığını borçların geri ödemesinin aksaması üzerine hesaplar kat edilerek borçlulara ihtarnamenin keşide edilmesine rağmen herhangi bir ödeme yapılmaması üzerine İstanbul Anadolu 21. İcra Müdürlüğü'nün 2019/23351 E. sayılı icra dosyası üzerinden takibe geçildiğini, itirazın haksız olduğunu, tahsilde tekerrür olmamak kaydıyla davalılar hakkında genel haciz yolu ile takip yapıldığını, şirket hakkında İstanbul 10.
 
@@ -145,6 +161,8 @@ VI. SONUÇ: Yukarda (1) numaralı bentte açıklanan nedenlerle davacı vekilini
 
 ## Yargıtay 10. HD 2024/12907 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1114906500)
+
 Davalı ...Ş. vekili; ... plaka sayılı aracın müvekkil şirket tarafından 04.06.2013-2014 tarihleri arasında zorunlu mali mesuliyet trafik sigorta poliçesi düzenlendiğini, bu nedenle sigortalının kusuru oranında sorumlu olduklarını ve poliçede belirtilen teminat limitlerinden sorumlu olduklarını beyanla 6111 sayılı Kanun nedeniyle davanın reddini, bu mümkün olmadığı takdirde tüm delillerin toplanmasını, kusur tespiti ve maluliyet oranın belirlenmesini, müvekkil şirketin sorumluluk çerçevede ve bakiye limit ile sınırlı olacağını, davacı yanın geçici iş görmemezlik ve tedavi giderlerinin reddini, emniyet kemeri kullanılmaması halinde müterafik kusur indiriminin uygulanmasını, dava tarihinden itibaren yasal faize hükmedilmesini, müvekkil şirket dava açılmasına sebebiyet vermediği için yargılama masrafları ve vekalet ücretinin karşı tarafa yükletilmesine karar verilmesini talep etmiştir.
 
 …
@@ -161,6 +179,8 @@ hükmünün kaldırılarak yeniden esas hakkında;
 Davalı ... vekilinin temyiz itirazlarının kabulü ile Bölge Adliye Mahkemesi 11.07.2023 tarihli kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2024/8974 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1105816600)
 
 Davacı vekili asıl dava dilekçesinde; taraflar arasındaki ticari ilişki sebebiyle davacının davalıdan fatura alacağı bulunduğunu, faturalarda vadenin 120 gün olarak yazılı olmasına rağmen ödeme yapılmadığını, buna göre faiz hesabı yapılarak davalı hakkında başlatılan icra takibine davalının haksız olarak itiraz ettiğini ileri sürerek itirazın iptaline, takibin devamına ve davalı aleyhine icra inkâr tazminatına karar verilmesini talep etmiştir.
 
@@ -179,6 +199,8 @@ Polyfoam şirketi tarafından feshedildiği, bu durumun davalı tarafça da kabu
 VI.SONUÇ: Yukarıda açıklanan nedenlerle, asıl davada davalı vekili ve birleşen davada davacı vekilinin temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince verilen kararın 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 12. HD 2023/1757 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/897632600)
 
 Bölge Adliye Mahkemesince yapılan inceleme sonucunda;
 İİK'nın 167. maddesinde alacağı çek, poliçe ve emre muharrer senede dayanan alacaklının, alacak rehinle temin edilmiş olsa bile bu bölümdeki özel usullere göre haciz yoluyla veya borçlu iflasa tabi şahıslardan ise iflas yolu ile takipte bulunabileceğinin hükme bağlandığı, aynı alacak için değişik takip yollarına başvurulmasına yasal bir engel olmadığı, yasada alacaklının önce kambiyo senetlerine özgü haciz yoluyla takip yaptıktan sonra tercih hakkını bu yönde kullandığı gerekçesiyle daha sonra ipoteğin paraya çevrilmesi yoluyla takip yapamayacağına ilişkin bir düzenleme de bulunmadığı, somut olayda, Tire İcra Müdürlüğünün 2019/187 Esas sayılı dosyasıyla yapılan ipoteğin paraya çevrilmesi yoluyla takipteki tahsilde tekerrür olmamak kaydından, bu takiple Aydın İcra Müdürlüğünün 2019/495 Esas sayılı dosyası ile başlatılan kambiyo senetlerine mahsus yol ile takibin aynı alacağa ilişkin olduğunun anlaşıldığı, aynı alacağa ilişkin olarak başlatılan ipoteğin paraya çevrilmesi yolu ile ilamlı takipte "tahsilde tekerrür olmamak kaydıyla" takibe geçildiği açıkça belirtilmiş olup, kambiyo senetlerine mahsus yol ile takibe geçilmesinden sonra aynı alacak için tahsilde tekerrür olmamak kaydı

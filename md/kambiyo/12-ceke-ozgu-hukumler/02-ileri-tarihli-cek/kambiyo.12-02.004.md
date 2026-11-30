@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 17. HD 2012/14800 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/792771100)
+
 Davacı vekili, dava dışı borçlu ...'ın 5/2/2010 tarihi itibariyle 879.493,86 TL vergi borcu bulunduğunu, davalı idareye dava dışı borçlunun alacak ve haklarına 112.651,00 TL lik haciz konulması için 17/2/2009 tarihinde haciz bildirgesi gönderdiklerini 18/2/2009 tarihinde tebliğ edilen haciz bildirgesine davalı şirketin 23/2/2009 tarihinde itiraz ettiğini ancak davalı şirket tarafından haciz bildirisinin tebliğ edildiği 18/2/2009 tarihinde dava dışı borçluya 20/3/2009 ve 20/4/2009 keşide tarihli çekler nedeniyle toplam 370.000,00 TL ödeme yaptıklarını belirterek 6183 sayılı yasanın 79/6. madde gereğince davalı şirketin dava dışı borçluya ödediği 112.651,00 TL nin ödeme tarihi olan 18/2/2009 tarihinden itibaren işleyecek gecikme zammı, bu talebin kabul edilmemesi halinde 18/2/2009 tarihinden itibaren işleyecek yasal faiziyle birlikte davalı şirketten tahsiline ve davalı şirket yetkilileri olan diğer davalıların İİK 338/1. madde gereğince cezalandırılmasını dava ve talep etmiştir.
 
 …
@@ -39,6 +41,8 @@ dışı ...'a borçlu olan davalı ...'ye 6183 sayılı yasanın 79. Maddesine g
 
 ## Yargıtay 11. HD 2012/13466 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1062647000)
+
 Davacı vekili, müvekkiline ticari iş karşılığı verilen ve davalı banka şubesinde bulunan çek hesabından keşide edilen iki adet çekin karşılıksız çıkması üzerine yapılan araştırmada hesap sahibi olarak gözüken kişinin yıllar önce vefat ettiğinin anlaşıldığını, davalı bankanın gerekli özeni göstermeden ve yeterli araştırma yapmadan vefat etmiş kişi adına çek hesabı açması nedeniyle müvekkilinin 20.554 TL zarara uğradığını ileri sürerek, anılan meblağın çeklerin keşide tarihlerinden itibaren işleyecek ticari faiziyle birlikte davalıdan tahsilini talep ve dava etmiştir.
 
 Davalı banka vekili, gerekli özen gösterilerek ve yasanın aradığı tüm belgeler tedarik edilerek çek hesabı açıldığını savunarak, davanın reddini istemiştir.
@@ -53,6 +57,8 @@ SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin tüm, 
 
 ## Yargıtay 19. HD 2012/6223 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/806296600)
+
 Davalı vekili, müvekkilinin davacının ortağı olduğu şirkete güvenerek ve davacının da güvence vereceği konusunda anlaşarak kalorifer yakıtı sattığını ödeme süresi dolmadan önce davacının ekonomik sıkıntı içinde olduğunu, çeklerinin piyasada kabul görmediğini bildirerek ve bedelini bizzat kendisinin ödeyeceğini beyan ederek hatır çeki istediğini, bu istemin kabul edilerek davalı şirket ortağı olan ...’a ait hatır çekinin verildiğini, ancak bu hatır çekinin teminatı olmak ve hatır çekinin davacı yanca ödenmesinden sonra da satılan malın teminatı olmak üzere aynı bedel ve miktarlı çek verilmesinin davacıdan talep edildiğini, davacının kabulü ile söz konusu çeklerin karşılıklı olarak alınıp verildiğini, ancak davacıya verilen hatır çeki bedelini davacının ödemediğini, dava dışı 3.kişinin aleyhe icra takibine giriştiğini, bu nedenle de icra dosyasına kısmen ödeme yapıldığını, davacı ve ortağı olduğu şirketin hatır çekini ödeyip, çeki davalıya iade etmedikleri gibi, davalıdan satın aldıkları mal bedelini de ödemediklerini, çekin teminat fonksiyonunun devam ettiğini bildirerek davanın reddini istemiştir.
 
 Mahkemece, bozma kararına uyularak yapılan yargılama sonunda, bozma ilamlarında da belirtildiği üzere çekin teminat amacı ile verildiği hususunda uyuşmazlık bulunmadığı, davacının çek bedelini ödediğini iddia ettiği halde havale tarihlerinin çekin keşide tarihinden daha önce olduğu, bu suretle çekin bedeli olarak ödendiğinin kabul edilemeyeceği, davacının yemin deliline de dayanmadığı gerekçeleriyle ispat edilemeyen davanın reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
@@ -64,6 +70,8 @@ Bu bozma kararından sonra mahkemece bilirkişi raporu alınmış ve bu raporda 
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2012/4144 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1049597500)
 
 Davacı vekili, davalı şirketin müvekkilinden aldığı arabanın 14.185.00 TL'sine karşılık çek verdiğini, çek bedelinin tahsili için davalı banka çalışanına teslim edilmesi ve bedelinin yatırılmasının istendiği halde müvekkilinin hesabına yatırılmadığını, davalı bankaca işlem yapılmadığının bildirildiğini, davalı şirketinde çek bedelini ödemediğini ileri sürerek çek bedeli 14.185.00 TL'nin faiziyle davalılardan müştereken ve müteselsilen tahsilini talep ve dava etmiştir.
 
@@ -83,17 +91,23 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalı ...Ş. vekilinin temyiz itirazl
 
 ## Yargıtay 12. HD 2011/29260 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/68077400)
+
 Bu durumda mahkemece talebin reddi yerine , alacağın zamanaşımına uğradığı, çekin 04.02.2008 de bankaya ibraz edildiği, takibin 09.12.2009 tarihinde başlatıldığı nazara alınmadan, bu tarihlerden sonra, 20.12.2009 tarihinde Resmi Gazetede yayınlanarak yürürlüğe giren 5941 sayılı Çek Kanunu’nun 3/8.maddesini gereğince, çekin keşide tarihinden önce takibe konulmasına yasal engel bulunduğu gerekçesiyle takibin iptaline dair karar verilmesi isabetsizdir.
 
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2011/28975 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/67975700)
+
 Somut olayda, 25.05.2010 keşide tarihini taşıyan çek, 17.02.2010 tarihinde bankaya ibraz edilmiştir. Bu durumda yukarıda yazılı yasal düzenlemelerin yürürlük tarihinden sonra keşide edilmiş ve keşide tarihinden önce ibraz edilmiş olan takip dayanağı çekteki bu ibraz, yukarıda belirtilen geçici 1/5. maddeye göre geçersizdir. Çekin üzerindeki düzenleme tarihine göre kanuni ibraz süresi içinde bankaya ibraz edilerek karşılıksızdır işlemine tabi tutulmadığından yukarıda yazılı 5491 S.K.’un 3/8. maddesine göre bu çekle ilgili takip yapılamaz. O halde mahkemece, bu yöndeki itirazın kabulüne karar verilmesi gerekirken, yazılı gerekçe ile istemin reddi yönünde hüküm tesisi isabetsizdir.
 
 SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2011/28043 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/66882500)
 
 Çeklerde TTK hükümlerine göre vade bulunmaz. Çek, görüldüğünde ödenir.Ne var ki Dairemiz içtihatlarında da benimsendiği üzere ileri tarihli çek düzenlenmesi mümkündür. (12.H.D. 2002/10509 Esas,12034 Karar). Nitekim 14.12.2009 tarih ve 5941 sayılı Çek Yasasının geçici 1/5 ve 3/8 maddeleri de bu doğrultuda düzenleme içermektedirler.
 
@@ -103,6 +117,8 @@ SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile mahkeme karar�
 
 ## Yargıtay 12. HD 2011/20129 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/63608400)
+
 28.02.2009 tarihinde Resmi Gazete'de yayımlanarak yayımı tarihinde yürürlüğe giren 5838 Sayılı Yasa'nın 18. maddesi ile 3167 Sayılı Çekle Ödemelerin Düzenlenmesi ve Çek Hamillerinin Korunması Hakkındaki Kanuna eklenen geçici madde 2'ye göre; "31.12.2009 tarihine kadar, üzerinde yazılı keşide tarihinden önce çekin ödenmek için muhatap bankaya ibrazı geçersizdir". 14.12.2009 tarihinde kabul edilip, 20.12.2009 tarihli Resmi Gazete'de yayımlanan ve yayımlandığı tarihte yürürlüğe giren 5941 Sayılı Çek Kanunu'nun 3. maddesinin 8. fıkrasına göre ise; "üzerinde yazılı bulunan düzenleme tarihinden önce ibraz edilen çekin karşılığının TTK'nun 707. maddesi uyarınca kısmen veya tamamen ödenmemiş olması halinde bu çekle ilgili hukuki takip yapılamaz. İleri düzenleme tarihli çekle ilgili olarak hukuki takip yapılabilmesi için çekin üzerindeki düzenleme tarihine göre kanuni ibraz süresi içinde bankaya ibraz edilmesi ve karşılıksızdır işlemine tabi tutulması gerekir."
 
 …
@@ -110,6 +126,8 @@ SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile mahkeme karar�
 SONUÇ :Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK.366. ve HUMK.428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2011/16919 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/62557100)
 
 Çekin asli unsurlarından olan keşide tarihi, gerçek keşide tarihinden soraki bir tarih olarak da yazılabilir. Bu takdirde ibraz süresi uzatılmış sayılır(-Kıymetli Evrak Hukuku sh:1054).
 
@@ -121,6 +139,8 @@ SONUÇ :Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukar�
 
 ## Yargıtay 12. HD 2010/10042 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/66995500)
+
 TTK.nun 707. maddesinde “Çek, görüldüğünde ödenir… Keşide günü olarak gösterilen günden önce ödenmek için ibraz olunan bir çek ibraz günü ödenir.” hükmü yer almaktadır.
 
 5838 sayılı Kanunun 18. maddesi ile değişik 3167 sayılı Kanunun Geçici 2. maddesi ile; “31.12.2009 tarihine kadar üzerinde yazılı keşide tarihinden önce çekin ödenmek için muhatap bankaya ibrazı geçersizdir.” hükmü getirilmiştir. Ancak, 5838 sayılı Kanunun 33. maddesi ile anılan düzenlemenin kanunun yayım tarihi olan 28.02.2009 tarihinde yürürlüğe gireceği belirtilmiştir.
@@ -130,6 +150,8 @@ TTK.nun 707. maddesinde “Çek, görüldüğünde ödenir… Keşide günü ola
 SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2007/22935 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/74943600)
 
 Kural olarak çek, görüldüğünde ödenir. Bu nedenle, keşide tarihinden önce de ibrazı mümkündür. TTK’ nun 721/1. maddesi uyarınca çekin ibraz müddeti içinde muhatap bankaya ibrazı protesto veya buna muadil işlemlerle tespit edildiği takdirde yasal şekilde ibraz edildiğinin kabulü gerekir. Nitekim, somut olayda gözlendiği gibi, 30.09.2006 keşide tarihli çekin arka yüzünün incelenmesinde muhatap bankaya ibraz edildiği, ancak ibraz şerhinde tarihin bulunmadığı görülmüştür. Alacaklının TTK’nun 708 ve 720. maddelerinde belirtilen (10) günlük yasal ibraz süresi içerisinde (çek görüldüğünde ödeneceğinden) 21.09.2006 tarihinde takip başlattığı görülmekle anılan çekin TTK’ nun 721. maddesi koşullarında ibraz şerhi taşıdığının kabulü gerekir.
 

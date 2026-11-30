@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2020/5373 E., 2024/2458 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1069250600)
+
 Temyize konu kararda; dava konusu nazım imar planı değişikliğine karşı TMMOB Mimarlar Odası(Ankara Şubesi) tarafından …
 İdare Mahkemesinin E:… sayılı dosyasında açılan bir başka davada, mahallinde yaptırılan keşif ve bilirkişi incelemesi sonucunda düzenlenen bilirkişi raporunda; uyuşmazlık konusu 3 parsel sayılı taşınmaza 350 ila 760 metre arasında değişen mesafede 5 adet ilköğretim okulu, 2 adet lise bulunduğu, aynı şekilde taşınmaza 370 metre ila 1 km arasında değişen mesafede toplam 6 adet özel hastane ve tıp merkezi bulunduğu, bölgenin hem okul alanı hem de sağlık tesisi açısından yeterli olduğu şeklinde ifadelere yer verildiği, bu itibarla taşınmazın 1985 yılında onaylanan imar planından bu yana okul alanı kullanımında kalmakla beraber söz konusu işlevin fiilen hayata geçirilemeyerek atıl bir fonksiyon halinde dönüştüğünün anlaşılması ve bölgede yeterli oranda eğitim alanı ve sağlık alanı bulunduğunun bilirkişi raporunda belirtilmiş olması karşısında, dava konusu nazım imar planı ile okul alanı işlevi kaldırılarak yerine özel sağlık alanı işlevi getirilmesinin yargısal denetiminde, şehircilik ilkeleri, planlama esasları ve kamu yararı kriterlerinin yanı sıra "üstün kamu yararı" ilkesinin de gözetilmesi gerektiğinin açık olduğu, bu durumda, uyuşmazlık konusu taşınmazın okul alanından özel sağlık
 alanına dönüştürülmesine ilişkin plan değişikliğinin sosyal altyapı niteliğindeki iki işlevden birinin diğerine üstün kamu yararı görüşü …
@@ -35,6 +37,8 @@ alanına yönelik olarak yatırımcı kuruluş olan Ankara İl Milli Eğitim Mü
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin temyize konu … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2020/1445 E., 2024/1844 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1058053800)
 
 …
 
@@ -60,6 +64,8 @@ Temyize konu kararın, uyuşmazlık konusu 1/5000 ölçekli nazım imar planı r
 
 ## Danıştay 6. D. 2019/15487 E., 2024/1580 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1057504400)
+
 Daire kararının özeti: Uyuşmazlık konusu 06/07/2011 onay tarihli 1/5000 ve 1/1000 ölçekli koruma amaçlı imar planı değişikliklerinin … ve … parsel sayılı taşınmazlara yönelik kısmı yönünden; davacı tarafından, 06/08/2010 onay tarihli imar planı değişikliğinin iptali istemiyle açılan davada, nazım imar planı değişikliği sınırının etkileme geçiş alanının bir bölümünü de kapsadığı ve bu alanda değişiklik yapıldığı, söz konusu değişikliğin … ve … parsel sayılı taşınmazların park alanından ticaret alanına çevrilmesi işlemi olduğu, ancak bu bölgenin ticaret alanına çevrilmesi için teknik ve fiili zorunluluk bulunmadığı gibi, kullanımı değiştirilen alan için bölgede eşdeğer alan da ayrılmadığı gerekçesiyle …
 İdare Mahkemesince dava konusu işlemin iptali yolunda verilen … tarih ve E:…, K:… sayılı kararın, etkilenme geçiş alanı içindeki taşınmazlara yönelik nazım imar planı değişikliği yapılırken, yetkili Koruma Bölge Kurulundan görüş alınmadığı, söz konusu işlemin bu nedenle de hukuka uygun olmadığı gerekçesi eklenmek suretiyle Danıştay Altıncı Dairesinin 14.04.2014 tarih ve E:2012/3006, K:2014/3053 sayılı kararı ile onandığı ve kararın düzeltilmesi isteminin de Danıştay Altıncı Dairesinin 23/10/2014 tarih ve E:2014/8067, K:2014/6273 sayılı kararı ile reddedildiği, bu haliyle uyuşmazlık konusu … ve … parsel sayılı taşınmazlarda öngörülen ticaret alanı işlevinin, şehircilik ilkelerine, planlama tekniğine ve mevzuata aykırı olduğunun kesinleşmiş yargı kararı ile tespit edildiği, bu durumda dava konusu 06/07/2011 onay tarihli 1/5000 ve 1/1000 ölçekli koruma amaçlı imar planı değişikliklerinin söz konusu parsellere getirilen ticaret alanı fonksiyonuna ilişkin kısmı yönünden iptaline karar verilmesi gerekirken, davanın reddi yolunda verilen İdare Mahkemesi kararında isabet bulunmadığı gerekçesiyle idare mahkemesi kararının anılan kısmının bozulmasına, dava konusu koruma amaçlı imar planı
 değişikliklerinin, … ve … parsel sayılı taşınmazlar dışında kalan kısımları yönünden ise; temyiz istemine konu İdare mahkemesi kararında 2577 sayılı Yasanın 49 maddesinin 1. fıkrasında sayılan bozma nedenlerinden hiçbirisi bulunmadığı gerekçesiyle idare mahkemesi kararının anılan kısmının onanmasına karar verilmiştir.
@@ -69,6 +75,8 @@ değişikliklerinin, … ve … parsel sayılı taşınmazlar dışında kalan k
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin, … İdare Mahkemesince verilen … tarihli, E:…, K:… sayılı kararının Safranbolu Belediye Meclisinin … tarih ve … sayılı kararının …, … ve … ada, … parsel sayılı taşınmazlara yönelik kısmının 2577 sayılı Kanunun 49. maddesi uyarınca BOZULMASINA …
 
 ## Danıştay 6. D. 2020/9165 E., 2024/1505 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1055048700)
 
 …
 
@@ -85,6 +93,8 @@ Dava konusu planın yapıldığı tarihte yürürlükte bulunan Plan Yapımına 
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin …
 
 ## Danıştay 6. D. 2022/4831 E., 2024/1452 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1054805700)
 
 …
 
@@ -104,6 +114,8 @@ Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile an�
 
 ## Danıştay İdare Dava Daireleri Kurulu 2024/1235 E., 2024/1368 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1089134500)
+
 Davacı tarafından, parçacıl şekilde hazırlanan dava konusu plan değişikliklerinin üst ölçekli plan kararlarının bütünlüğünü bozucu, yoğunluk arttırıcı nitelikte ve ayrıcalıklı imar hakkı oluşturması nedeniyle kamu yararına aykırı olduğu, uyuşmazlık konusu taşınmazın denizle bağlantısı olan tek gölün hemen kenarında ve çevresi konut yapılaşmasıyla kuşatılmış yeşil alan (park) özelliğine sahip olduğu, bu alanın yapılaşmaya açılması halinde göle, gölde barınan hayvanlara ve bölgede bulunan kendisine özel bitki örtüsüne büyük zarar verileceği, dava konusu plan değişiklikleri ile park alanlarının azaltıldığı ve getirilen ‘’ticaret+turizm+konut’’ kullanım kararı nedeniyle oluşacak ek nüfusa karşılık Mekânsal Planlar Yapım Yönetmeliği’nin 11. maddesi uyarınca ayrılması gereken sosyal donatı alanlarının ayrılmadığı, plan değişiklikleri ile azaltılan kamusal alana ve kaldırılan sosyal alanlarına eş değer alan ayrılmadığı, sosyal ve teknik altyapı alanlarının arttırılması gerekirken azaltıldığı, mülkiyeti kamuya ait olan alanı satmak amacıyla kamusal kullanım kararının değiştirildiği, 1/100.000 ölçekli çevre düzeni planı değişikliğine ilişkin plan açıklama raporunun bulunmadığı, 1/5000 ve
 1/1000 ölçekli imar planı değişikliklerine ilişkin plan açıklama raporlarının ise Mekânsal Planlar Yapım Yönetmeliği’nin 9. maddesinde yer alan hususların hiçbirini taşımadığı, yetersiz ve özensiz olduğu, yoğun konut dokusu içerisinde ’'ticaret+turizm+konut’’ ihtiyacının neden ve nasıl doğduğu konusunda hiçbir açıklama içermediği, imar planı değişikliğini zorunlu kılacak teknik ve nesnel gerekçelerin bulunmadığı, plan değişikliklerine esas olacak herhangi bir kurum görüşünün alınmadığı, karma kullanım türünün uygulama imar planında ayrıştırılmadığı, temyize konu kararın bozularak dava konusu plan değişikliklerinin iptaline karar verilmesi gerektiği ileri sürülmektedir.
 
@@ -117,6 +129,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Danıştay Altıncı 
 
 ## Danıştay 6. D. 2021/2838 E., 2024/1074 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1067796100)
+
 1/25.000 ölçekli nazım imar planında mevcut konut alanına (seyrek 50 ki/ha) isabet eden uyuşmazlık konusu taşınmazın 1/5000 ölçekli nazım imar planında yüksek yoğunlukta gelişme konut alanı, sağlık alanı ve park alanı ve yol, 1/1000 ölçekli uygulama imar planında E:1.20, Yençok: 5 kat yapılaşma koşullu yüksek yoğunlukta gelişme konut alanı, E:0.50, Yençok:
 3 kat yapılaşma koşullu sağlık alanı, park alanı ve yol olarak planlandığı, bu durumun üst ölçekli plana aykırı olduğu, konut alanı olarak planlanan alana getirilen 251-400 ki/ha yoğunluğun bölgeye ek nüfusuda beraberinde getireceği ancak dava konusu imar planlarına ait plan açıklama raporlarında konut alanlarında önerilen bu nüfusa ilişkin hiçbir hesaplamaya rastlanılmadığı gibi artırılan nüfusun ihtiyacı olan sosyal ve teknik altyapı alanlarının da ayrılmadığı, 26.07.2002 tarihinde onaylanan 1/5000 ölçekli nazım imar planında sağlık tesis alanı olarak planlanan parselde imar planları ile kaldırılan bu alana karşılık hizmet etki alanı içerisinde eşdeğer yeni bir alan ayrılmadığı, planlama alanına komşu adalarda yapılaşma koşullarının E:0.30 ve E:0.70 olduğu, dava konusu 1/1000 ölçekli uygulama imar planı ile parselde planlanan konut alanı için çevre emsal değerlerin çok üzerinde E:1.20 yapılaşma koşulu getirildiği, bu yapılaşma koşulunun bölgenin siluetini bozacağı ve diğer alanlara da emsal teşkil edeceği, plan değişikliği tekliflerinde hazırlanması gereken sosyal ve teknik altyapı etki değerlendirme raporunun plan dosyasında yer almadığı, plan dosyasında plan işlem numarasının
 yer almadığı, dava konusu imar planı değişikliklerinin trafik akışını olumsuz etkileyeceği, plan ana kararlarını, sürekliliğini, bütünlüğünü, sosyal ve teknik altyapı dengesini, ulaşım sistemini bozacak nitelikte olduğu, teknik ve nesnel gerekçelere dayandırılmadığı, sadece mülkiyet durumu gözetilerek yapıldığı, kamu yararına, planlama esaslarına, şehircilik ilkelerine ve imar mevzuatına aykırı olduğu, dava konusu işlemin iptaline karar verilmesi gerektiği ileri sürülmektedir.
@@ -127,6 +141,8 @@ Danıştay Altıncı Dairesince yerinde yaptırılan keşif ve bilirkişi incele
 ilişkisi açısından tutarsızlık yarattığı, taşınmazın sınırından geçen 20 metrelik taşıt yolunun güneyi ve batısında kalan parseller için yapılaşma koşullarının iç kısımlardan farklılaşarak 2 katlı ayrık nizam konutlar olarak planlandığı, taşınmazın da bulunduğu bu bölgenin mahallenin ve kentin sonlandığı, yapılı çevrenin bittiği bir bölge olduğu, parselde öngörülen yapılanmanın bölge ile uyumsuz olduğu, mahalle genelindeki sağlık hizmet kapasitesi ve ilave nüfusun ihtiyacı olan sosyal donatı alanlarına yönelik değerlendirme yapılmamasının eksiklik olduğu, plandaki ulaşım şemasının yetersiz kaldığı, dava konusu işlemlerin plan değişikliği olarak tanımlanmayıp nazım ve uygulama imar planları olarak adlandırılmasının planlama esas ve tekniklerine aykırı olduğu, belirtilmiştir.
 
 ## Danıştay 6. D. 2019/18030 E., 2024/814 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1050410500)
 
 Mersin İli, Silifke İlçesi, ... Mahallesi, ... parsel sayılı taşınmazı kapsayan alanda 1/5000 ölçekli revizyon nazım imar planının, plan açıklama raporunun ve 1/1000 ölçekli revizyon uygulama imar planının kabulüne ilişkin ... Belediye Meclisinin … tarih ve … sayılı kararının iptali istenilmiştir.
 
@@ -159,6 +175,8 @@ Davanın yukarıda özetlenen gerekçeyle 1/5000 ölçekli nazım imar planı ve
 
 ## Danıştay 6. D. 2023/7461 E., 2024/623 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1052572000)
+
 İdare Mahkemesince; Danıştay Altıncı Dairesinin bozma kararına uyularak, mahallinde yeniden yaptırılan keşif ve bilirkişi incelemesi sonucunda hazırlanan bilirkişi raporundaki tespitler ile dava dosyasında yer alan diğer tüm bilgi ve belgelerin birlikte değerlendirilmesinden, dava konusu 1/1000 ölçekli uygulama imar planında ayrılmış olan donatı alanlarının Plan Yapımına Ait Esaslara Dair Yönetmeliğin Ek-1 tablosunda belirtilen (dini tesis alanı hariç) asgari standartların altında kaldığı, teknik hesaplar yöntemiyle asgari değerlere erişilemediği, dolayısıyla planlama esasları ve teknikleri açısından sakıcalar barındığı anlaşıldığından, dava konusu 1/1000 ölçekli uygulama imar planının uyuşmazlık konusu parsele ilişkin kısmında planlama esaslarına, kamu yararına ve imar mevzuatına uyarlık bulunmadığı sonucuna ulaşıldığı gerekçesiyle iptaline karar verilmiştir.
 
 …
@@ -180,6 +198,8 @@ Bakılan uyuşmazlıkta, davacı şirket tarafından; dava konusu 1/1000 ölçek
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize konu …İdare Mahkemesinin …tarih ve E:…
 
 ## Danıştay 6. D. 2023/1518 E., 2024/270 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1051145200)
 
 Temyize konu kararda, Danıştay Altıncı Dairesinin 17/10/2017 tarihli, E:2013/3134, K:2017/7828 sayılı bozma kararına uyularak; yerinde yaptırılan keşif ve bilirkişi incelemesi üzerine düzenlenen rapor ile dosyadaki bilgi ve belgelerin birlikte değerlendirilmesinden, uyuşmazlık konusu taşınmazın plan değişikliği ile ilköğretim tesis alanına ayrılmasının planlama alanı içinde kamusal kullanım amacına yönelik bir düzenleme olduğu, uyuşmazlık konusu yerin, yerleşim alanlarında halkın eğitim gereksinimlerini karşılamaya yönelik amaca hizmet etmesi açısından önemli bir donatı alanı olduğu, ayrıca dava konusu ... ada ... parsel sayılı taşınmaza getirilen ilköğretim alanı fonksiyonunun alansal büyüklüğünün mevzuatta belirtilen standartlar ile uyumlu olduğu, ilköğretim alanına en yakın mesafedeki diğer ilköğretim tesis alanlarının 500 metre mesafedeki etki alanı içerisinde yer almadığının anlaşıldığı sonucuna ulaşılarak dava konusu 1/1000 ölçekli uygulama ve 1/5000 ölçekli nazım imar planı değişiklikleri ve 1/1000 ölçekli uygulama imar planına uygun olarak düzenlenen imar durum belgesinde hukuka aykırılık bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
 

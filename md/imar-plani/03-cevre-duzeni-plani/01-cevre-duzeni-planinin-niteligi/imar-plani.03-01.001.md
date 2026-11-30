@@ -171,6 +171,8 @@ Dava konusu plan kararlarından Seferihisar İlçesi, Doğanbey Termal Turizm Me
 
 ## Danıştay 6. D. 2022/1755 E., 2025/4789 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189175800)
+
 …
 
 ...İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararda; yerinde yaptırılan keşif ve bilirkişi incelemesi sonucu düzenlenen rapor ile dosyadaki bilgi ve belgelerin birlikte değerlendirilmesinden, Mersin Büyükşehir Belediye Meclisinin ...tarih ve ... sayılı kararı ile onaylanan Akdeniz-Toroslar-Yenişehir-Mezitli İlçeleri 1/5000 ölçekli İlave ve Revizyon Nazım İmar Planında dava konusu ... ada, ... parsel sayılı taşınmazın tarım alanı olarak planlandığı, yürürlükteki Mersin Adana Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planında “tarım alanı” olarak öngörüldüğü, 1/100.000 ölçekli çevre düzeni planının "Genel Hükümler" başlığı altındaki 7.9 sayılı plan notunda belirtilen koşulun, dava konusu taşınmazın 2003 yılındaki konut alanı kararının, geçerli plan durumu olarak kabul edilmesini gerektirmeyeceği, taşınmazı da içeren bölgenin tarım alanı olarak korunmasının 1/100.000 ölçekli çevre düzeni planından gelen bir karar olduğu, taşınmazın eski plan durumunun 1/100.000 ölçekli çevre düzeni planının söz konusu bölgeye ilişkin kararlarına aykırı olması nedeniyle geçerliliğini yitirdiği, dava konusu 1/5000 ölçekli nazım imar planı revizyonunun da 1/100.000 ölçekli çevre düzeni
@@ -190,6 +192,8 @@ Davanın reddine dair Mahkeme kararına yönelik olarak yapılan istinaf başvur
 
 ## Danıştay 6. D. 2025/145 E., 2025/4650 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188946800)
+
 Temyize konu kararın usul ve hukuka aykırı olduğu iddiasıyla bozulması gerektiği ileri sürülmektedir.
 
 …
@@ -207,6 +211,8 @@ Davanın yukarıda özetlenen gerekçeyle kısmen karar verilmesine yer olmadı�
 
 ## Danıştay 6. D. 2019/12045 E., 2025/3758 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191416700)
+
 Çevre, Şehircilik ve İklim Değişikliği Bakanlığı tarafından 10/10/2018 tarihinde onaylanan İzmir-Manisa Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planının aşağıda ayrıntısı yazılı nedenlerle iptali istenilmektedir.
 
 …
@@ -222,6 +228,8 @@ Hukuki dayanaktan yoksun olduğu ileri sürülen davanın ve yürütmenin durdur
 Dava konusu planın diğer kısımlarına yönelik DAVANIN REDDİNE …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2025/2931 E., 2025/2978 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203381900)
 
 Davacı tarafından, hükme esas alınan bilirkişi raporu ve ek raporun teknik ve bilimsel açıdan dikkate alınamayacağı, dava dosyasına sunulan uzman görüşünün dikkate alınması gerekirken alınmadığı, komşu alanda yapılaşmanın mevcut olduğu, alanın doğal ve ekolojik niteliği korunacak alan vasfında olmadığı, belirtilen nedenlerle temyize konu kararın bozulması gerektiği ileri sürülmektedir.
 
@@ -241,6 +249,8 @@ Davanın reddine ilişkin Danıştay Altıncı Dairesinin temyize konu 28/04/202
 
 ## Danıştay İdare Dava Daireleri Kurulu 2025/1806 E., 2025/2970 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203144200)
+
 Davacı tarafından, dosya kapsamında yer alan bilirkişi raporunun dikkate alınmadığı, oysa dava konusu değişikliğin imar mevzuatına aykırı olduğu gibi tarım alanlarının kaybına da neden olacağı, alanda ilave kentsel alanına ihtiyaç bulunmadığı, parçacıl nitelikte değişiklik yapılmasının kamu yararına da aykırı olduğu ileri sürülmektedir.
 
 …
@@ -252,6 +262,8 @@ Görülmekte olan uyuşmazlıkta davacı tarafından, dava konusu plan değişik
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Danıştay Altıncı Dairesinin temyize konu 19/03/2025 tarih ve E:2020/11356, K:2025/1529 sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2024/7247 E., 2025/2940 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183631600)
 
 Dava konusu işlemin aşağıda belirtilen nedenlerle şehircilik ilkelerine, planlama esaslarına ve kamu yararına aykırı olduğu ileri sürülerek iptali gerektiği ileri sürülmektedir.
 

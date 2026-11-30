@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 14. D. 2011/3715 E., 2012/610 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/45419500)
+
 …
 
 … İdare Mahkemesinin … günlü, E:…, K:… sayılı kararının, usul ve yasaya uygun olmadığı ileri sürülerek bozulması istenilmektedir.
@@ -34,6 +36,8 @@ Dosyanın incelenmesinden; davacılara ait taşınmazda teknik elemanlarca yapı
 Açıklanan nedenlerle, … İdare Mahkemesinin … günlü, E:.., K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 14. D. 2011/9985 E., 2011/272 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/45479300)
 
 …
 
@@ -50,6 +54,8 @@ Açıklanan nedenlerle, … İdare Mahkemesinin … günlü, E:…, K:… sayıl
 
 ## Danıştay 14. D. 2011/5192 E., 2011/5 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/45479100)
+
 …
 
 … İdare Mahkemesinin … günlü, E:…, K:… sayılı kararının, usul ve yasaya aykırı olduğu ileri sürülerek bozulması istenilmektedir.
@@ -65,6 +71,8 @@ Açıklanan nedenlerle, … İdare Mahkemesinin … günlü, E:…, K:… sayıl
 
 ## Danıştay 6. D. 2005/1641 E., 2005/5523 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17293100)
+
 …
 
 ... İdare Mahkemesinin ... günlü, E:..., K:... sayılı kararının usul ve yasaya aykırı olduğu ileri sürülerek bozulması istenilmektedir.
@@ -79,6 +87,8 @@ Açıklanan nedenlerle ... İdare Mahkemesinin ... günlü, E:..., K:... sayıl�
 
 ## Danıştay 6. D. 2003/2824 E., 2004/6883 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17989700)
+
 …
 
 .... İdare Mahkemesinin ... günlü, E:..., K:... sayılı kararının usul ve yasaya aykırı olduğu ileri sürülerek bozulması istenilmektedir.
@@ -92,6 +102,8 @@ Anılan hükümlerin birlikte değerlendirilmesinden, bir yapının ruhsatsız y
 Açıklanan nedenlerle, .... İdare Mahkemesinin … günlü, E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 1998/7473 E., 1999/6529 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17340900)
 
 …
 
@@ -115,6 +127,8 @@ Açıklanan nedenlerle ... İdare Mahkemesinin ... günlü, E:..., K:... sayıl�
 
 ## Danıştay 6. D. 1998/1970 E., 1999/1122 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17408100)
+
 …
 
 ….İdare Mahkemesinin … günlü, E:…, K:… sayılı kararının usul ve yasaya aykırı olduğu öne sürülerek bozulması istenilmektedir.
@@ -132,6 +146,8 @@ Açıklanan nedenlerle …İdare Mahkemesinin … günlü, E:…, K:… sayılı
 
 ## Danıştay 6. D. 1997/772 E., 1997/5593 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17515400)
+
 …
 
 .... İdare Mahkemesinin ...günlü, E:..., K:... sayılı kararının usul ve yasaya aykırı olduğu öne sürülerek bozulması istenilmektedir.
@@ -146,6 +162,8 @@ Açıklanan nedenlerle, …. İdare Mahkemesinin ... günlü, E:..., K:... sayı
 
 ## Danıştay 6. D. 1996/5807 E., 1997/5378 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17515600)
+
 …
 
 ....İdare Mahkemesinin ... günlü, E:..., K:... sayılı kararının usul ve yasaya aykırı olduğu öne sürülerek bozulması istenilmektedir.
@@ -159,6 +177,8 @@ Açıklanan nedenlerle, …. İdare Mahkemesinin ... günlü, E:..., K:... sayı
 Açıklanan nedenlerle ….İdare Mahkemesinin ... günlü, E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 1996/2121 E., 1997/1843 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18270200)
 
 …
 
@@ -177,6 +197,8 @@ Tetkik Hakimi ...'nun Düşüncesi : Uyuşmazlık konusu yapının imar yoluna t
 Açıklanan nedenlerle, ... İdare Mahkemesinin ... günlü, E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 1993/2829 E., 1994/2103 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17818700)
 
 YIKIM İSTEMİNE KONU YAPININ BULUNDUĞU YERİN İMAR PLANINDA HANGİ AMACA AYRILDIĞI VE İMAR MEVZUATI UYARINCA RUHSATA BAĞLANIP BAĞLANAMAYACAĞININ ÖNCELİKLE ARAŞTIRILMASI, RUHSATA BAĞLANMA OLANAĞININ BULUNMAMASI HALİNDE 3194 SAYILI YASANIN 32.MADDESİNDE DÜZENLENEN BİR AYLIK SÜRENİN VERİLİP VERİLMEDİĞİNİN İNCELENMESİ, RUHSATA BAĞLANMA OLANAĞI BULUNMAYAN YAPILARIN YIKTIRILMASI YOLUNDA İŞLEM TESİS EDİLEBİLMESİ İÇİN İSE BU SÜRENİN BEKLENİLMESİNİN GEREKMEYECEĞİ HK.\< …
 

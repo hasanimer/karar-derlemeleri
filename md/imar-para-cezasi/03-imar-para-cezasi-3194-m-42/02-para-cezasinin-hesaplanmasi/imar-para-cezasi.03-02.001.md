@@ -88,6 +88,8 @@ Bu itibarla, 3213 sayılı Kanun'un 12. maddesinin 4. fıkrasında, denetim ve i
 
 ## Danıştay 8. D. 2022/5770 E., 2025/9199 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198084100)
+
 Sivas ili, Yıldızeli ilçesi, ... Köyünde bulunan IV. Grup ... ruhsat numaralı maden işletme ruhsatının sahibi olan davacı tarafından, Maden ve Petrol İşleri Genel Müdürlüğünün ... tarih ve ... sayılı işlemi ile, 3213 sayılı Maden Kanunu'nun 12. maddesinin 5. fıkrası gereğince tarafına uygulanan 1.012.709,00-TL idari para cezasının iptali istenilmektedir.
 
 …

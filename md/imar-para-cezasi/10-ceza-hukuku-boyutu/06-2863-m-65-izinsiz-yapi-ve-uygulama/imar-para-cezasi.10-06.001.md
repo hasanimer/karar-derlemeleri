@@ -28,11 +28,15 @@ Malikleri idarece tespit edilemeyen korunma alanlarının tesciline ilişkin kar
 
 ## Danıştay 6. D. 2021/4394 E., 2021/7302 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/689598900)
+
 Bakılan davanın, Bartın İli, Merkez İlçesi, …
 Mahallesi, … ada, … parsel sayılı taşınmaz üzerinde bulunan ve hakkında 3194 sayılı İmar Kanunu'nun geçici 16. maddesi uyarınca yapı kayıt belgesi düzenlenen yapının ruhsatsız olduğundan bahisle 2863 sayılı Kanun'un 9. maddesine aykırı olarak izinsiz olarak yapıldığı, söz konusu izinsiz uygulamaların 60 gün içerisinde kaldırılmasına, aksi takdirde 2863 sayılı Kanun'un 65. maddesi uyarınca yasal işlem başlatılacağının bildirilmesine ilişkin Karabük Kültür Varlıklarını Koruma Bölge Kurulunun … tarih ve … sayılı kararının, uyuşmazlık konusu yapının mevcudiyetini koruduğundan ve 2863 sayılı Kanun'un 9. maddesine aykırı ve izinsiz olarak yapıldığından bahisle, yapının sorumluları hakkında 2863 sayılı Kanun'un 65. maddesi uyarınca suç duyurusunda bulunularak yasal işlem başlatılmasına ilişkin Karabük Kültür Varlıklarını Koruma Bölge Kurulunun 28/06/2019 tarih ve 5314 sayılı kararının ve anılan Koruma Bölge Kurulu kararında belirtilen aykırılıkların ivedi olarak giderilmesi gerektiğinin bildirilmesine ilişkin Bartın Belediye Başkanlığı İmar ve Şehircilik Müdürlüğünün … tarih ve … sayılı işleminin iptali istemiyle açıldığı anlaşıldığından; bu uyuşmazlıkla ilgili bölge idare mahkemesi idari
 dava dairesince yapılan istinaf incelemesi neticesinde verilen kararın temyiz edilmesi yukarıda anılan Kanun kapsamında mümkün değildir.
 
 ## Yargıtay CGK 2025/247 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1171673900)
 
 Sanığa isnat edilen 2863 sayılı Kanun'a muhalefet suçunun yaptırımı, aynı Kanun'un 65. maddesi uyarınca iki yıldan beş yıla kadar hapis ve beş bin güne kadar adli para cezası olarak belirlenmiştir. TCK'nın 66. maddesinin birinci fıkrasının (e) bendi uyarınca bu suçun asli dava zamanaşımı süresi sekiz yıl, aynı Kanun’un 67. maddesi uyarınca kesintili zamanaşımı süresi ise 12 yıldır. Buna göre sanığın sorgusunun yapıldığı 23.12.2014 ile Özel Dairece incelemenin yapıldığı 04.07.2024 arasında, 23.12.2022 tarihinde asli dava zamanaşımının dolduğu anlaşılmaktadır. Eylemin suç oluşturmaması veya yeni bir yasal düzenleme ile suç olmaktan çıkarılması gibi herhangi bir araştırmayı gerektirmeyen hâlin, başka bir deyişle, derhâl beraat kararı verilmesini gerektiren bir durumun bulunmadığı ve daha ağır cezayı gerektiren başka bir suçu oluşturma ihtimali olmadığı da sabittir.
 
@@ -41,6 +45,8 @@ Sanığa isnat edilen 2863 sayılı Kanun'a muhalefet suçunun yaptırımı, ayn
 Manavgat 3. Asliye Ceza Mahkemesinin 29.11.2022 tarihli ve 453-1370 sayılı kararının gerçekleşen dava zamanaşımı nedeniyle BOZULMASINA …
 
 ## Yargıtay CGK 2020/393 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/620455900)
 
 İlk Derece Mahkemesince Elazığ 2.
 Asliye Ceza Mahkemesinin 2007/406 esas sayılı dosyasının 30.11.2016 tarihli duruşma sırasındaki incelenmesine göre; sanıklar ..., ... ve...Yeşilçınar'ın suç tarihi olan 30.01.2007’de Harput tarihi kentsel sit alanı içerisinde kazı yaptıklarından bahisle 2863 sayılı Kanun’un 65/b, TCK'nın 53 ve 54. maddeleri gereğince cezalandırılmaları hak yoksunluklarına karar verilmesi ve müsadere istemiyle kamu davası açıldığı, yapılan yargılama neticesinde sanıkların sabit olan eylemlerine uyan 2863 sayılı Kanun’un 65/b, TCK'nın 62/1 ve 52/2. maddeleri uyarınca ayrı ayrı 1 yıl 8'er ay hapis ve 80'er TL adli para cezası ile cezalandırılmalarına, CMK'nın 231/5. maddesi uyarınca hükümlerin açıklanmasının geri bırakılmasına, adli emanetin 2007/114 sırasında kayıtlı eşyanın TCK'nın 54. maddesi gereğince müsaderesine karar verildiği, kararın itiraz edilmeksizin 10.07.2008 tarihinde kesinleştiği, yargılama sırasında Mahkemece 07.03.2008 tarihinde mahallinde keşif icra edildiği, keşfe katılan fen bilirkişisinin 11.03.2008 tarihli raporunda; davaya konu su kuyusunun 7 No.lu parselin içinde kaldığını, inşaat yüksek mühendisi ve jeoloji yüksek mühendisi bilirkişilerin 12.03.2008 tarihli raporlarında; kuyu
@@ -122,9 +128,13 @@ Milas 1. Asliye Ceza Mahkemesinin 02.05.2023 tarihli ve 2023/129 Esas, 2023/252 
 
 ## Yargıtay 12. CD 2026/802 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205190800)
+
 Fethiye Cumhuriyet Başsavcılığının, 29.03.2023 tarihli ve 2023/2077 Esas, 2022/18025 Soruşturma, 2023/2077 İddianame numaralı iddianamesiyle sanık hakkında 16.11.2022 tarihinde işlediği2863 sayılı Kanuna aykırılık suçundan, 2863 sayılı Kanun 65/1 maddesi uyarınca cezalandırılmasına ve 5237 sayılı TCK'nın 53. maddesi gereği hak yoksunluklarına karar verilmesi talebiyle kamu davası açılmıştır.
 
 ## Yargıtay 12. CD 2026/257 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204171600)
 
 Bu kapsamda somut olay değerlendirildiğinde, sanık hakkında I. Derece arkeolojik sit alanına izinsiz yapılar inşa ettiğinden bahisle açılan kamu davası kapsamında, sanığın savunmasında dava konusu yerin sit alanı olduğunu bilmediğini ileri sürdüğü, her ne kadar Bölge Adliye Mahkemesince dava konusu yerin tapuda sanık adına kayıtlı olduğu ve tapuda sit alanında kaldığına dair şerh bulunduğu kabulünde bulunulmuş ise de; dava konusu yerlerin tapuda sanık adına kayıtlı olmadığı, sanığın babası adına kayıtlı olduğu anlaşılmakla; dava konusu yerin sit alanı olarak tesciline dair kurul kararının mahallinde mutad vasıtalarla ilan edilip edilmediğinin, ilgili, belediye, muhtarlık, kaymakamlık, valilik, İl Kültür ve Turizm Müdürlüğü gibi kurumlardan sorulması, sit kararının Resmi Gazete'de ilan edilip edilmediğinin araştırılması, dava konusu yerin sit alanı olduğunun bölge halkı tarafından bilinip bilinmediği hususunun kolluk vasıtası ile araştırılması, sanığın babası tarafından sanığa dava konusu yerin sit alanı içerisinde kaldığına dair bilgilendirme yapılıp yapılıp yapılmadığının araştırılması ve sonucuna göre sanığın hukuki durumunun takdir ve tayini gerektiğinin gözetilmemesi, …
 
@@ -135,15 +145,21 @@ Kanuna aykırı olup, sanık müdafinin ve katılan vekilinin temyiz istemi yeri
 
 ## Yargıtay 12. CD 2026/220 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204017300)
+
 2863 sayılı Kanuna aykırılık suçundan yapılan yargılama sonunda, anılan Kanunun 65/1, TCK’nın 62, 52/2, 53. maddeleri gereğince 1 yıl 8 ay hapis ve 80,00 TL adli para cezası ile cezalandırılmasına, 5271 sayılı CMK'nın 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası gereğince 5 yıllık denetim süresine tabi tutulmasına dair Germencik Asliye Ceza Mahkemesinin 20.03.2018 tarih ve 2017/288 Esas, 2018/229 Karar sayılı kararının 19.04.2018 tarihinde kesinleşmesine müteakip, sanığın denetim süresi içinde 08.03.2019 tarihinde çevrenin kasten kirletilmesi suçunu işlediği sabit kabul edilerek Nazilli 5. Asliye Ceza Mahkemesinin 30.01.2024 tarihli ilamı ile mahkumiyetine hükmedildiği, anılan hükmün 07.02.2024 tarihinde kesinleştiği, ihbar üzerine dosya yeniden ele alınarak önceki hükmün 5271 sayılı CMK'nın 231/11. maddesi gereğince açıklandığı anlaşılmakla, …
 
 Sanığa isnat edilen ve daha ağır bir suçu oluşturma ihtimali bulunmayan eylem, 2863 sayılı Kanun'un 65/1. maddesinde yaptırıma bağlanmış olup, anılan suç 5237 sayılı Kanun'un 66/1-e bendi uyarınca 8 yıllık zamanaşımına tabidir. Dava zamanaşımını kesen nedenlerin varlığı halinde süre yeniden işlemekte ise de, zamanaşımını kesen en son işlem, 10.04.2013 tarihli sorgu olup, anılan tarihten itibaren 5237 sayılı TCK'nın 66/1-e maddesinde öngörülen 8 yıllık zamanaşımı, durma süresi de eklendiğinde inceleme tarihinden önce gerçekleşmiş olmakla, dosya içeriği itibariyle de, 5271 sayılı CMK'nın 223/9. maddesindeki derhal beraat kararı verilmesini gerektirir şartlar bulunmadığından hükmün gerçekleşen zamanaşımı nedeniyle 5320 sayılı Kanunun 8/1. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 2. CD 2025/8137 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159765000)
+
 İddianamedeki sevk maddeleri ve nitelendirme ile Tebliğname tarihine, Yargıtay Kanunu'nun 14. maddesi ve Yargıtay Büyük Genel Kurulunun 18.01.2024 tarih ve 2024/1 sayılı iş bölümüne ilişkin kararına, temyiz isteminin içeriğine ve hükmün konusuna göre; 5237 sayılı TCK'nın 152/1-a maddesinde 1 yıldan 4 yıla kadar hapis cezası, 2863 sayılı yasanın 65/1. maddesinde ise 2 yıldan 5 yıla kadar hapis ve beş bin güne kadar adli para cezasının öngörüldüğü, sanığa atılı suçlardan en ağır cezayı içeren 2863 sayılı yasanın 65/1. maddesi uyarınca kurulan hükme yönelik temyiz incelemesinin Yüksek 12.Ceza Dairesine ait olduğundan Dairemizin görevsizliğine, dosyanın görevli Daireye GÖNDERİLMESİNE, 30.04.2025 tarihinde oy birliğiyle karar verildi.
 
 ## Yargıtay 8. CD 2025/6718 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187003000)
 
 Sanık hakkında ... Cumhuriyet Başsavcılığının 07.12.2020 tarihli iddianamesi ile Kültür ve Tabiat Varlıklarını Koruma Kanunu'na aykırılık ve hakkı olmayan yere tecavüz suçlarından, 2863 sayılı Kanun'un 65/1 ve 5237 sayılı Kanun'un 154/2, 44/1. maddeleri uyarınca açılan dava ile yapılan yargılama neticesinde ... Asliye Ceza Mahkemesinin 23.11.2022 tarihli kararı ile 5271 sayılı Kanun'un 223/2-a maddesi gereği beraat kararı verildiği, Cumhuriyet savcısı ve katılan kurum vekilinin istinaf başvurusunda bulunması üzerine ... Bölge Adliye Mahkemesi 3. Ceza Dairesinin 12.12.2023 tarihli kararı ile "5271 sayılı Kanun'un 223/2-c maddesi uyarınca beraatine" ibaresinin eklenmesi suretiyle hükmün düzeltilerek istinaf başvurusunun esastan reddine karar verildiği, ... C.Başsavcılığının 06.01.2023 tarihli birleştirme talepli iddianamesi ile sanık hakkında hakkı olmayan yere tecavüz suçundan, 5237 sayılı Kanun'un 154/2. maddesi delaletiyle 154/1. maddesi uyarınca dava açıldığı, ...'nin 11.01.2023 tarihli kararı ile dava usul ve ekonomisi açısından yarar görüldüğünden her iki dava dosyasının birleştirilmesine karar verildiği anlaşılmıştır.
 
@@ -153,6 +169,8 @@ Sanık hakkında ... Cumhuriyet Başsavcılığının 07.12.2020 tarihli iddiana
 
 ## Yargıtay 12. CD 2025/5444 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159344100)
+
 Yapılan yargılama sonucunda, İlk Derece Mahkemesince, sanık ... hakkında 2863 sayılı Kanuna aykırılık suçundan, anılan Kanunun 65/1, 5237 sayılı TCK'nın 43, 62, 52/2, 53. maddeleri uyarınca 2 yıl 1 ay hapis ve 100,00 TL adli para cezası ile cezalandırılmasına karar verilmiş olup, 5271 sayılı CMK'nın 286/2-a maddesi uyarınca, "İlk Derece Mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair Bölge Adliye Mahkemesi kararlarının" temyizinin mümkün olmaması karşısında, hükmedilen cezanın türü ve miktarı itibariyle istinaf başvurusunun esastan reddine dair kararın kesin olması nedeniyle katılan vekilinin temyiz isteminin, 5271 sayılı CMK'nın 298/1.
 
 …
@@ -161,6 +179,8 @@ Yapılan yargılama sonunda sanık ... hakkında açılan kamu davasının, zama
 
 ## Yargıtay 12. CD 2025/5048 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1154558900)
+
 Mahkemece, sanık ... hakkında mühür bozma suçundan, 5271 sayılı Kanunun 223/2-e maddesi uyarınca beraat kararı; tüm sanıklar hakkında 2863 sayılı Kanuna aykırılık suçundan anılan Kanunun 65/1, 5237 sayılı TCK'nın 62, 52/2, 51/1-3, 53. maddeleri uyarınca 1 yıl 8 ay hapis ve 80,00 TL adli para cezası ile cezalandırılmalarına, hapis cezasının ertelenmesine ve hak yoksunluklarının uygulanmasına karar verilmiş, Yargıtay Cumhuriyet Başsavcılığınca tanzim olunan onama görüşlü Tebliğname ile dava dosyası Dairemize tevdi olunmuştur.
 
 …
@@ -168,6 +188,8 @@ Mahkemece, sanık ... hakkında mühür bozma suçundan, 5271 sayılı Kanunun 2
 Sanıklara isnat edilen ve daha ağır bir suçu oluşturma ihtimali bulunmayan eylem, 2863 sayılı Kanun'un 65. maddesinde yaptırıma bağlanmış olup, anılan suç 5237 sayılı Kanun'un 66/1-e maddesi uyarınca 8 yıllık zamanaşımına tabidir. Dava zamanaşımını kesen nedenlerin varlığı halinde süre yeniden işlemekte ise de, bu süre 67/4 fıkrası uyarınca en fazla yarısına kadar uzayacağından, 31.01.2011 suç tarihinden itibaren 5237 sayılı Kanun'un 67/4. maddesinde öngörülen 12 yıllık zamanaşımı, inceleme tarihinden önce gerçekleştiği, dosya içeriği itibariyle de 5271 sayılı Kanun'un 223/9. maddesindeki derhal beraat kararı verilmesini gerektirir şartların bulunmadığı anlaşıldığından, hükmün, gerçekleşen zamanaşımı nedeniyle 5320 sayılı Kanunun 8/1. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321.
 
 ## Yargıtay 12. CD 2025/4595 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1151940300)
 
 Öncelikle sanık hakkındaki asıl ve birleşen davaya konu tüm parseller ile ilgili Koruma Kurulu kararları, proje ve ekleri dosya içerisine eksiksiz şekilde getirtilerek, mahallinde önceki keşifte refakate alınan bilirkişilerden farklı bağımsız arkeolog- sanat tarihçi, mimar, inşaat ve fen bilirkişi refakatinde yeniden keşif icrası ile, dava konu taşınmazların tescilli olmasının yanı sıra aynı zamanda sit alanında kalıp kalmadığının, asıl ve birleşen dosya iddianamelerine konu tüm müdahalelerin niteliğinin (esaslı-basit), tescilli taşınmazlarda ya da taşınmazların sit alanında kalması halinde sit alanında zarar meydana gelip gelmediği hususlarının net şekilde tespiti, taşınmazların son durumunun, sanık hakkında iddianame konusu edilen eylemler yönünden onaylı projeye uygun hale getirilip getirilmediği, uygun hale getirilmiş ise zarar meydana gelip gelmediği, suç tarihleri ve sanığın istifa ettiği tarih tartışılarak sanığın hukuki sorumluluk durumunun irdelenmesi suretiyle; tescilli binanın son durumunun kurul onaylı projelere uygun olduğunun ve eylemler neticesinde kültür varlığında (sit alanında kalması halinde aynı zamanda sit alanında) zarar meydana gelmediğinin tespiti halinde,
 suçun manevi unsuru oluşmayacağından sanığın beraatine, aksi takdirde; kültür varlığının (sit alanında ise aynı zamanda sit alanının) zarar gördüğünün tespiti halinde, 2863 sayılı Kanunun 6498 sayılı Kanun ile değişik 65/1-1. cümlesi uyarınca sanığın mahkumiyetine, eylemin zarara neden olmayan inşai ve fiziki müdahale niteliğinde olduğunun tespiti halinde ise taşınmazın bulunduğu yerin bağlı olduğu idari birimin (belediye - il özel idaresi-büyükşehir belediyesi) bünyesinde suç tarihi itibariyle faaliyette olan koruma uygulama ve denetim bürosu bulunup bulunmadığı araştırılarak, anılan büronun varlığı halinde 2863 sayılı Kanunun 6498 sayılı Kanun ile değişik 65/4. maddesi; yokluğu halinde ise aynı Kanunun 65/1-2. cümlesi uyarınca sanığın mahkumiyetine karar verilmesi gerektiği gözetilmeksizin, eksik araştırma ile yazılı şekilde hüküm tesisi, …

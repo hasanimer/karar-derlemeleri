@@ -35,6 +35,8 @@ Somut olayda, icra takibine dayanak bononun tanzim tarihinin 31/05/2000, vade ta
 
 ## İstanbul BAM 16. HD 2025/1543 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187046700)
+
 Davalı vekili cevap dilekçesinde özetle; arabuluculuk dava şartının usulüne uygun yerine getirilmediğini,, görevsizlik kararının kesinleşmesi akabinde yasal süre içinde dosyanın görevli mahkemeye gönderilmesine yönelik bir talebin olmadığını, itirazın iptali davasında icra inkar tazminatına hükmedilmesi şartlarının bulunmadığını savunarak, davanın reddini istemiştir.
 
 …
@@ -66,6 +68,8 @@ Bu açıklamalar uyarınca uyuşmazlık değerlendirildiğinde; takibe ve davaya
 
 ## İstanbul BAM 8. HD 2025/441 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127930500)
+
 Davaya konu kazanın 29/12/2017 tarihinde meydana geldiği, ödemenin 20/02/2018 tarihinde yapıldığı, ödeme tarihinden itibaren TBK'nin 154'üncü maddesinin 1'nci fıkrasının 2'nci bendinde öngörülen zamanaşımını kesen son işlem olan alacağın rücuen tahsili amacıyla icra takibinin 13/09/2018 tarihinde başlatıldığı ancak iş bu itirazın iptali davasının bu tarihten itibaren KTK'nin 109'uncu maddesinin 4'üncü fıkrasında öngörülen 2 yıllık zamanaşımı geçtikten sonra 14/06/2021 günü açıldığı; davalının 05/07/2021 günü tebliğ olunan dava dilekçesine karşı, 2 haftalık cevap süresi içerisinde 15/07/2021 günü Uyaptan havale ettiği cevap dilekçesi ile zamanaşımı ilk itirazında bulunduğu..." gerekçesi ile; Davanın zamanaşımı nedeniyle reddine karar verilmiş, karara karşı davacı vekilince istinaf kanun yoluna başvurulmuştur.Davacı vekilinin istinaf nedenleri; davalı tarafın icra takibine yaptığı itirazın müvekkili şirkete tebliğ edilmemesi nedeniyle açılan davanın süresinde olduğu, mahkemece KTK'nın 109. maddesine atıfta bulunularak hatalı değerlendirme yapıldığı, 6102 sayılı TTK'nın 1420.
 Madde hükmü gereğince zamanaşımı süresinin alacağın muaccel olduğu tarihten itibaren iki yıl ve 1482. madde hükmü saklı kalmak üzere, sigorta tazminatına ve sigorta bedeline ilişkin istemlerin rizikonun gerçekleştiği tarihten itibaren altı yıl olduğu, icra takibindeki talepler ile zamanaşımının kesildiği hususlarına ilişkindir. Dava, kasko poliçesi kapsamında dava dışı sigortalıya ödenen tazminatın zarar sorumlusundan rücuen tahsili için başlatılan takibe yapılan itirazın iptali istemine ilişkindir.TTK'nın "Halefiyet" başlığı altındaki 1472. (eski TTK 1301.) maddesinde; "sigortacı, sigorta tazminatını ödediğinde, hukuken sigortalının yerine geçer. Sigortalının, gerçekleşen zarardan dolayı sorumlulara karşı dava hakkı varsa bu hak, tazmin ettiği bedel kadar, sigortacıya intikal eder" hükmüne yer verilmiştir.TTK'nın 1472.maddesinde (eski TTK 1301) düzenlenen halefiyet, yasal, sınırlı ve cüz’î halefiyet niteliğindedir.
 
@@ -74,6 +78,8 @@ Madde hükmü gereğince zamanaşımı süresinin alacağın muaccel olduğu tar
 GEREĞİ DÜŞÜNÜLDÜ/Gerekçe uyarınca,1/Davacı vekilinin istinaf başvurusunun yukarıda açıklanan nedenlerle KABULÜ ile, İstanbul Anadolu 4. Asliye Ticaret Mahkemesi'nin 13/10/2022 tarih ve 2021/389 Esas 2022/734 Karar sayılı kararının HMK'nın 353/1-a/4.maddesi hükmü uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 44. HD 2024/1628 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1074865500)
 
 İlk Derece Mahkemesi Kararı: Mahkemece; "Davanın REDDİNE," karar verilmiştir.
 
@@ -93,6 +99,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Usûl ve yasaya uygun 
 
 ## İzmir BAM 11. HD 2024/1533 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1063971500)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece, takibe konu çekin keşidecisinin davalı şirket, lehtarın ise dava dışı ... olduğu, lehtarın cirosundan sonra davacının cirosunun bulunduğu, takip konusu çekin süresinde bankaya ibraz edilmemiş olması nedeniyle kambiyo senetlerine mahsus takip yapılamadığı, davacı tarafın alacağının dayanağının TTK 732. md kapsamında sebepsiz zenginleşme hükümlerine tabi olduğu, TTK 732/4 md gereğince sebepsiz zenginleşmeye dayalı çekten kaynaklı alacağın 1 yıllık süre içinde talep edilebileceği, söz konusu çeklerin kanunda öngörülen 1 yıllık zamanaşımı süresinden sonra sebepsiz zenginleşme kapsamında itirazın iptali davasına konu edildiği, davalı tarafın da süresinde ve usulüne uygun olarak zamanaşımı itirazında bulunduğu gerekçesiyle davanın zamanaşımı nedeniyle reddine karar verilmiştir.
 
 …
@@ -105,6 +113,8 @@ Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 
 
 ## İzmir BAM 11. HD 2023/1931 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/983060000)
+
 Toplanan tüm bu deliller ile hukuki ve maddi vakıalar karşısında; takibe konu bonolar yönünden davalının süresinde takip dosyası kapsamında zamanaşımı definde bulunmasına, söz konusu bonolar yönünden TTK'nin 778/1-h maddesi ile delaleti ile TTK'nin 749. maddesinde ön görülen üç yıllık zamanaşımı süresinin dolmasına, takip tarihi itibariyle kambiyo senetleri bakımından öngörülen sebepsiz zenginleşme karinesi için aranan bir yıllık sürenin de geçmesine, bonoların kambiyo vasfını yitirmesine, zamanaşımına uğrayarak kambiyo senedi vasfını kaybeden ancak imzası inkar edilmeyen bonoların temel borç ilişkisi bakımından 6100 sayılı HMK'nın 202.
 Maddesi kapsamında (yazılı) delil başlangıcı teşkil etmesine, ödünç sözleşmeleri bakımından zamanaşımı süresi 6098 sayılı TBK'nın 146. maddesi gereğince on yıl olup alacaklının icra takibinde bulunması halinde de zamanlaşımının kesilmesine, zamanlaşımına uğrayan bonolar nedeni ile davacının ancak temel ilişkiye dayalı olarak alacak talebinde bulunabilecek olmasına, takibe dayanak gösterilen bonoların zamanaşıma uğramış olması nedeni ile yazılı delil başlangıcı hükmünde olup temel ilişkiye dayalı alacağın varlığı hususunda ispat külfetinin davacı üzerinde bulunmasına, sunulan delillerden alacağın varlığının ispatlanmasına, borçlunun asıl alacak yönünden itirazında haksız ve alacağın likit olması nedeniyle icra inkar tazminatı koşullarının oluşmasına, zamanlaşımına uğramış bono ile ilgili TTK hükümlerinin tartışılması ve değerlendirilmesi gerektiğinden 6102 sayılı Türk Ticaret Kanunu’ nun 4. maddesi gereğince uyuşmazlığın çözümünde görevli mahkemenin Asliye Ticaret Mahkemesi olmasına, tarafların iddia ve savunmaları ile dayandıkları belgelere, uyuşmazlığa uygulanması gereken hukuk kuralları ile hukuki ilişkinin doğru nitelendirilmesine, hükmün dairemizce de benimsenmiş bulunan yasal
 ve hukuksal gerekçeleriyle dayanağı maddî delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre, ilk derece mahkemesince verilen kararda bir hukuka aykırılık bulunmamakla, istinaf itirazları yerinde değildir.
@@ -115,6 +125,8 @@ Davalının istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddes
 
 ## İstanbul BAM 44. HD 2023/1718 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981899000)
+
 Dosya kapsamına göre, davacının çek hamili olduğu ve keşideci olan davalıya karşı zamanaşımına uğrayan iki adet çeke dayalı olarak ilamsız icra takibine giriştiği, süresinde yapılan itiraz üzerine takibin durduğu ve eldeki itirazın iptali davasının açıldığı, taraflar arasında temel ilişki bulunmadığı, çekin zamanaşımına uğraması sebebiyle kambiyo hukukuna dayalı müracaat hakkının kalmadığı ancak bu durumda müracaat hakkını yitiren hamilin alacağına kavuşabilmesi için süresi içerisinde TTK'nın 818. madde atfıyla çeklerde uygulanması gereken 732. Maddesi (6762 sayılı TTK m.644) gereğince sebepsiz zenginleşme hükümleri doğrultusunda keşideciden alacağını talep edebilir. TTK 732/4. maddesine göre,hamilin keşideciye karşı sebepsiz zenginleşmeye dayalı olarak çekin zamanaşımı süresi dolduktan sonra (1) yıl içinde talep ve dava hakkı bulunmaktadır.
 
 Çekler için zamanaşımı süresinin , 6762 Sayılı TTK'nın 726. maddesini değiştiren 6273 Sayılı Kanun'un 7. maddesinin yürürlüğe girdiği 03.02.2012 tarihinden önce ibraz süresi dolan çeklerde 6 ay, ibraz süresi bu tarihten sonra dolan çeklerde ise 3 yıl olduğu, somut olayda; çeklerin 09.08.2008 06.09.2008 keşide tarihli oldukları , 6762 Sayılı TTK'nın 708. maddesi gereği ibraz süresinin 10 gün olduğu buna göre , zamanaşımı süresinin 6 ay olduğu, TTK'nın 662. maddesinde zamanaşımını kesen sebeplerin; dava açılması, takip talebinde bulunulması, davanın ihbar edilmesi veya alacağın iflas masasına bildirilmesi şeklinde sınırlı olarak sayıldığı, yine TTK'nın 663. maddesi gereğince zamanaşımı kesilince son işlem tarihinden itibaren müddeti aynı olan yeni bir zaman aşımının işlemeye başlayacağı, ayrıca alacaklının takibin devamını sağlayıcı nitelikte her takip işlemi ile zamanaşımının kesildiği ve yeni bir sürenin işlemeye başladığı, icra dosyasında en son işlemin yapıldığı 10/12/2010 tarihinde zamanaşımı süresinin kesildiği ancak 09/05/2016 tarihine kadar zamanaşımını kesen takip işlemi yapılmadığından çeklerin 6 aylık sürenin dolduğu 10.06.2011 tarihinde zamanaşımına uğramış olduğu,
@@ -123,6 +135,8 @@ davalının zamaaşımı def'inde bulunduğu, bu itibarla 6762 sayılı TTK 'nı
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Usûl ve yasaya uygun İstanbul 6. Asliye Ticaret Mahkemesi'nin 17/06/2020 tarih ve 2019/405 E. 2020/337 K. sayılı kararına karşı davacı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Bursa BAM 5. HD 2023/204 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/879535200)
 
 Davacı vekili dava dilekçesi ile; müvekkilinin hamili olduğu senetlerden kaynaklanan alacaklarını tahsil amacıyla Bursa 20. İcra Dairesi 2016/7105 Esas sayılı dosyası ile ilamsız icra takibi başlattıklarını, davalının böyle bir borcunun olmadığını iddia ettiğini, itiraz sebebi ile takibin kendisi açısından durduğunu, itirazı kabul etmediklerini davalının takibe konu edilen senetlerin keşidecisi olduğunu, zamanaşımı itirazının yerinde olmadığını, ayrıca ispat yükününde davalı da olduğunu belirterek davalı itirazının iptaline ve icra inkar tazminatı ödemesine karar verilmesini talep ve dava etmiştir.
 
@@ -137,6 +151,8 @@ Davalı usulüne uygun tebligata rağmen cevap dilekçesi sunmamıştır. İbraz
 Takibe konu edilen bonoların tanzim edildiği tarihte yürürlükte bulunan 6762 sayılı Türk Ticaret Kanunu'nun 690. maddesi göndermesiyle uygulanması gereken TTK'nın 661/l. maddesi gereğince, poliçeyi kabul eden muhataba (bonoyu düzenleyen keşideciye) karşı başlatılacak takiplerde zamanaşımı süresinin vadeden itibaren üç yıl olduğu, bu nedenle takibe konu edilen senetlerin takip tarihi itibariyle zamanaşımına uğradığı anlaşılmaktadır.
 
 ## Bursa BAM 5. HD 2022/1617 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/852093200)
 
 Davalı vekili cevap dilekçesinde; yapılan icra takibinde belirtildiği üzere müvekkilin alacaklı olduğunu iddia eden tarafa herhangi bir borcu bulunmadığını, öncelikle zamanaşımı itirazlarının bulunduğunu, müvekkilin alacaklı olduğunu iddia eden tarafı sadece ismen hatırladığını, aradan 10 yıl geçtiğini, müvekkille davacı arasında iddia edilen veya bunun dışında bir ilişki mevcut olmadığını, mahkememize sunulan belgelerin ise dava dilekçesinde belirtildiği gibi bono olmadığını, bu nedenlerle haksız hukuki mesnetten yoksun davanın reddine, davacının alacak miktarının %20 si oranında tazminata hükmedilmesine, yargılama masrafları ve vekalet ücretinin karşı tarafa yükletilmesine karar verilmesini talep etmiştir.
 
@@ -158,6 +174,8 @@ Dosya kapsamı içerisindeki bilgi ve belgeler, ilk derece mahkeme gerekçesinde
 
 ## Samsun BAM 3. HD 2022/718 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/756902200)
+
 Davacı vekilinin dava dilekçesinde özetle; ... yetkilileri olan davalılar ile müvekkili davacı arasında yapmış oldukları ticaretten doğan alacak verecek ilişkisi nedeniyle, müvekkilinin 26.250,00 TL’lik bir alacağının doğduğunu, müvekkilinin davalılara kg ücreti 3.500,00 TL olan toplam 7.500 kg kuru çay satmış ve bu satışa karşılık 26.250,00 TL alacaklı hale geldiğini, bu durumun müvekkili ve davalıların imza altına aldıkları 27/10/2006 tarihli tutanakla kayıt altına alındığını, bu alacağın dayanağını oluşturan borçlusu..... olan, alacaklısı müvekkili ... olan .... tarihli, vade tarihleri .... ve .... tarihli ... adet senet vadesinde ödenmediği için, borçlular aleyhine ...
 
 …
@@ -176,6 +194,8 @@ davalıya başvuru yapılamayacağından davacının davasının reddine karar v
 
 ## Gaziantep BAM 11. HD 2022/521 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/743303100)
+
 Davalı vekili cevap dilekçesinde özetle; dava konusu icra takibinin Gaziantep ...İcra Müdürlüğünün ... Esas sayısıyla açıldığını, davacı tarafın sürekli olarak takipsiz bıraktığından icra takibinin düştüğünü, akabinde dosyayı yenilettiklerini ve davalı tarafından açılan ve Gaziantep ....İcra Hukuk Mahkemesi tarafından icra takibine konu bonolar için 3 yıllık zaman aşımı yönünden hemde 10 yıllık genel zaman aşımı yönünden icra takibinin iptal edildiğini ve sair hususlardan bahisle, haksız ve kötü niyetli davanın öncelikle zaman aşımından olmadığı takdirde esastan reddine karar verilmesini talep etmiştir.
 
 Mahkemece, 12/01/2017 tarih, 2016/363 Esas-2017/25 Karar sayılı ilamı ile davanın zamanaşımı nedeniyle usulden reddine karar verilmiştir.
@@ -184,6 +204,8 @@ Mahkeme kararı davacı tarafından istinaf edilmekle Dairemizin 15.02.2018 tari
 şeklindeki temel gerekçe ile kaldırma kararı verilmiş olup, mahkemece dosyanın 2018/751 esasına kaydı yapılarak kaldırma kararı doğrultusunda yargılamaya devam edilmiştir.
 
 ## İstanbul BAM 17. HD 2021/292 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/640802900)
 
 İLK DERECE MAHKEME KARARI:Mahkemece; tarafların bildirmiş olduğu delillerin değerlendirildiği, defter ve kayıtların incelendiği, kambiyo senedine dayalı alacak için zamanaşımı itirazı olmasına rağmen icra takibinin yapıldığı, takip tarihinin 21/02/2010 olduğu, icra takibinin zamanaşımını kestiğinin sabit olduğu gerekçesiyle zamanaşımı itirazının reddine, çeklerin incelendiğinde keşidecisinin müflis, lehtarın ise davacı olduğunun görüldüğü, davacının delil olarak ticari defter ve çeke dayandığı, talep eden alacağın masaya kayıt ve kabul edilebilmesi için davacının müflis şirket ile arasındaki borç ilişkisinin var olduğunu iddia ettiği alacağını, tereddüte yer bırakmayacak şekilde ispat etmesi gerekeceği, davacı tarafından yalnızca alacağın sebebi olarak çekin gösterildiği, alt ilişkinin belirtilmemiş olduğu, kayıt ve kabul için yeterli belgelerin gösterilmemesi sebebiyle çekler için talep edilen dava konusu istemin reddedildiği, diğer alacağın ise cari hesaba dayandığı, davacı ve davalı müflisin ticari defterlerinde müflis şirketin davacı tarafa 20.078,52 TL borçlu olduğunun belirlendiği gerekçesiyle, davacının 132 nolu alacak talebine konu ettiği bedelin kabulüne, 20.078,52 TL'nin
 iflas masasına kaydına, davacının 58 nolu alacak talebinin reddine karar verilmiştir.

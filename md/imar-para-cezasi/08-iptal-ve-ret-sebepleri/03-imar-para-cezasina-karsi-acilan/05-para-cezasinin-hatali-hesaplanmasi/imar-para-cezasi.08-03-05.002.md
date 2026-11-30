@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2019/15695 E., 2022/2517 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/787316200)
+
 …
 
 ...İdare Mahkemesince verilen ...tarih ve E:..., K:...sayılı kararda; dava konusu işlemle verilen imar para cezasının 257.840,48-TLlik kısmının hukuka uygun olduğu; imar para cezasının hatalı ve fazla hesaplanan 128.920,19-TL'lik kısmında ve yapı tatil tutanağında ise hukuka uyarlık bulunmadığı sonucuna varılmıştır.
@@ -38,6 +40,8 @@ Davanın yukarıda özetlenen gerekçeyle kısmen iptaline …
 
 ## Danıştay 6. D. 2019/20080 E., 2021/5559 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/677168700)
+
 Dava konusu işlemin iptali yolundaki İdare Mahkemesi kararının Danıştay Ondördüncü Dairesinin 19/03/2018 tarih ve E:2015/6259, K:2018/1647 sayılı kararı ile bozulması üzerine, bozma kararına uyularak; mahallinde yaptırılan keşif ve bilirkişi incelemesi üzerine düzenlenen raporun dosyada bulunan bilgi ve belgelerle birlikte incelenmesi sonucunda, dava konusu yapının yapı tatil tutanağında saptanan duruma uygun olduğu, mimari projeye aykırı olduğu tespit edilen kısımların ruhsata bağlanabileceği, uyuşmazlığa konu yapının niteliğinin betonarme karkas yapı olduğu, söz konusu mimari aykırılıkların yapının taşıyıcı sistemini etkilemediği, yapının mevcut haliyle olası öngörülen bir afet tehlikesi karşısında can ve mal güvenliğini tehdit etmediği, yapı grubunun 4-A sınıfı ve grubu, yapı niteliğinin entegre sanayi tesisleri olduğu, aykırılıktan etkilenen alanın 3237 m2 olduğu tespit edilerek yapılan hesaplamada temel para cezasının 97.403,35-TL olduğu, aykırılıkların uygulama imar planı bulunan bir alanda yapılması nedeniyle 3194 sayılı Kanunun 42. maddesinin 2. fıkrasının (c) bendinin 5. alt bendi ile inşai faaliyetler tamamlanmış ve kullanılıyor olması nedeniyle de aynı maddenin (c)
 bendinin 12. alt bendi uyarınca temel cezanın arttırılması suretiyle toplam 136.364,69-TL para cezasının belirlendiği, bu durumda dava konusu 227.394,09-TL para cezasının 136.364,69-TL'lik kısmının hukuka uygun olduğu, 91.029,40-TL'lik kısmının ise hukuka aykırı olduğu sonucuna varılmıştır.
 
@@ -50,6 +54,8 @@ bendinin 12. alt bendi uyarınca temel cezanın arttırılması suretiyle toplam
 Yukarıda özetlenen gerekçeyle dava konusu işlemin kısmen iptaline …
 
 ## Danıştay 6. D. 2019/10477 E., 2020/12797 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785781200)
 
 Temyize konu kararda; dava konusu işlemlerin iptali yolundaki İdare Mahkemesi kararının Danıştay Ondördüncü Dairesinin 11/06/2015 tarih ve E:2013/6970, K:2015/5276 sayılı kararıyla bozulması üzerine bozma kararına uyularak, yaptırılan keşif ve bilirkişi incelemesi neticesinde düzenlenen bilirkişi raporu ile dosyada yer alan bilgi ve belgelerin değerlendirilmesinden; ruhsat ve eki projesine aykırı imalatların yıkımına ilişkin …tarih ve … sayılı … Belediye Encümeni kararının, söz konusu imalatların tadilat ruhsatı alınarak imara uygun hale getirildiği ve yapı kullanma izni de alındığı gerekçesiyle … tarih ve … sayılı … Belediye Encümeni kararı ile kaldırılmış olması nedeniyle yıkım işlemi yönünden karar verilmesine yer olmadığına, para cezasınına ilişkin encümen kararının ise …-TL'lik kısmının iptaline, …-TL'lik kısmı yönünden ise davanın reddine karar verilmiştir.
 
@@ -64,6 +70,8 @@ Yukarıda özetlenen gerekçeyle, yıkıma ilişkin encümen kararı yönünden 
 …, K:… sayılı kararının, para cezası yönünden davanın kısmen reddine ilişkin kısmının BOZULMASINA …
 
 ## Danıştay 6. D. 2019/11055 E., 2020/11367 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/635416700)
 
 …
 
@@ -84,6 +92,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2019/9232 E., 2020/11000 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/634826800)
+
 Davalı idare tarafından iptale ilişkin olarak, para cezasının 3194 sayılı İmar Kanununun 42. maddesine uygun hesaplandığı, ruhsata aykırılık fiili devam ettiği müddetçe para cezası verilmesinde de herhangi bir hukuki engel bulunmaması karşısında hukuka uygun olan para cezasının iptaline ilişkin Mahkeme kararının bozulması gerektiği ileri sürülmektedir.
 
 …
@@ -95,6 +105,8 @@ Bu itibarla; işlemin hukuka uygunluğunun denetimi ile sınırlı idari yargı 
 Yukarıda özetlenen gerekçeyle kısmen yıkıma ilişkin encümen kararı hakkında karar verilmesine yer olmadığı, kısmen para cezasına ilişkin encümen kararının iptali yolundaki ... İdare Mahkemesinin ... tarih ve E: ..., K: ... sayılı kararının temyiz edilen iptale ilişkin kısmının yukarıda belirtilen gerekçe ile ONANMASINA …
 
 ## Danıştay 6. D. 2019/10865 E., 2020/10192 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/782795400)
 
 …
 
@@ -113,6 +125,8 @@ Bu durumda; davaya konu yapıların, yapı sınıfı ve grubunun hatalı olarak 
 Yukarıda özetlenen gerekçeyle dava konusu işlemin kısmen iptali, kısmen davanın reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi …. İdari Dava Dairesinin … tarih ve E:…
 
 ## Danıştay 6. D. 2019/8586 E., 2020/9479 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/627614700)
 
 Temyize konu kararda; dava konusu işlemin iptali yolundaki İdare Mahkemesi kararının Danıştay Ondördüncü Dairesinin 05/02/2014 tarih ve E:2012/5027, K:2014/1599 sayılı kararıyla bozulması üzerine bozma kararına uyularak dava konusu işlemin yıkıma ilişkin kısmı yönünden, taşınmaz üzerinde bulunan yapıya ruhsatsız yapıldığı belirtilen ilave yapı için 20.06.2011 günlü, 2011/06 sayılı yapı ruhsatının düzenlenmiş olması karşısında, yıkıma ilişkin kısım yönünden davanın konusu kalmadığından karar verilmesine yer olmadığına, para cezası yönünden ise, dosya kapsamında yaptırılan keşif ve bilirkişi incelemesi sonucunda düzenlenen bilirkişi raporu sonucunda, inşaat durdurma tutanağının kadastral parsele göre ve taşınmaz sahibi dışında bir firma adına tanzim edildiği, mevzuat gereği bir nüshasının muhtara teslim edilmediği, idari para cezası hesabında, tespitte belirtilen inşaat alanından farklı bir inşaat alanı kullanıldığı gibi, tespitte yer almayan inşaatın bitirildiği ve kullanıldığı hususunun dikkate alındığı, yapı sınıfı ve grubunun yanlış tespit edildiği ve bu yapı sınıfı ve grubuna göre para cezası belirlendiği, davaya konu encümen kararında tutanakta belirtilen inşaat sahibi adına
 işlem tesis edilmediği gibi fenni mesuller hakkında da uygulanması zorunlu işlemlerin tesis edilmediği ve para cezası uygulanmadığı, davaya konu encümen kararının para cezası yönünden mevzuata uygun olmadığı gerekçesiyle bu kısım yönünden işlemin iptaline karar verilmiştir.
@@ -133,6 +147,8 @@ Davanın yukarıda özetlenen gerekçeyle kısmen karar verilmesine yer olmadı�
 …
 
 ## Yargıtay 12. CD 2023/3941 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/953415700)
 
 Sanık hakkında 2863 sayılı Kanun'un 65 inci maddesinin birinci fıkrası uyarınca temel hapis cezasının 3 yıl hapis ve 400 gün adli para cezası olarak belirlenmesi sonrasında 62 nci maddesi gereği 1/6 oranında indirim uygulanırken adli para cezasının "333 gün" olarak tayini yerine "334 tam gün" olarak hatalı hesaplanması neticesinde sonuç adli para cezasının 6,660 TL yerine, yazılı şekilde 24.300 TL olarak fazla belirlenmesi hukuka aykırı bulunmuştur.
 

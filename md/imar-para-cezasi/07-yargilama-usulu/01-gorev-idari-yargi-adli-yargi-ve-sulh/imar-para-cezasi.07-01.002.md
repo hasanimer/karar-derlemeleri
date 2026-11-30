@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2002/628 E., 2002/1324 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17644400)
+
 3194 sayılı Yasanın 42.maddesi uyarınca 5.000.000.000. lira para cezası verilmesine ilişkin 14.9.2000 günlü, ... sayılı belediye encümeni kararına dayanılarak düzenlenen 2262 sayılı ihbarnamenin iptali istemiyle açılan davanın,3194 sayılı Yasanın 42.maddesi uyarınca verilen para cezalarına karşı adli yargı yerinde dava açılması gerektiği gerekçesiyle görev yönünden reddi yolunda ...
 İdare Mahkemesince verilen ... günlü, E:..., K:... sayılı kararın; belediyece, 14.9.2000 günlü, ... sayılı belediye encümeni kararı ile 3194 sayılı Yasanın 42.maddesine göre verilen para cezası için ihbarname düzenlenerek tebliğ edildiği ve davanın da bu ihbarnameye karşı açıldığının anlaşıldığı, davanın konusunun ihbarname şeklinde düzenlenen bir idari işlem olduğu, her ne kadar 3194 sayılı Yasanın 42.maddesine göre verilen para cezasına karşı anılan maddenin olay tarihinde yürürlükte bulunan 5.fıkrasına göre Sulh Ceza Mahkemesine dava açılması gerekir ise de,bu konuda düzenlenen ödeme emri ve ihbarnamelere karşı açılacak davaların idare mahkemelerinde çözümlenmesi gerektiği, kaldı ki, Anayasa Mahkemesinin 1.2.2001 günlü,24305 sayılı Resmi Gazetede yayımlanan ve Resmi Gazetede yayımlanmasından başlayarak 6 ay sonra yürürlüğe giren 15.5.1997 günlü, E:..., K:... sayılı kararı ile,3194 sayılı Yasanın 42.maddesinin 5.fıkrasında yer alan, "bu cezalara karşı cezanın tebliğinden itibaren yedi gün içinde Sulh Ceza Mahkemesine başvurulur" hükmünün de iptal edildiği, olayda da,3194 sayılı Yasanın 42.maddesine göre para cezası verilmesine ilişkin 14.9.2000 günlü, ... sayılı belediye encümeni
 kararına karşı Sulh Ceza Mahkemesine itirazda bulunulduğu dava dilekçesinde belirtilmekte olup,anılan belediye encümeni kararına dayanılarak düzenlenmiş bulunan ihbarnameye karşı açılan bu davanın çözümünün ise, İdare Mahkemesinin görevine girdiği gerekçesiyle 2577 sayılı İdari Yargılama Usulü Kanunun 51.maddesi uyarınca Danıştay Başsavcılığı tarafından temyizen Kanun Yararına bozulması istenilmektedir.
@@ -36,10 +38,14 @@ Açıklanan nedenlerle, Danıştay Başsavcılığının temyiz isteminin kabul�
 
 ## Danıştay 2. D. 2000/3207 E., 2000/3681 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17621000)
+
 Haklarında soruşturma izni verilen …, … ile …'nin 4483 sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun'un 9 uncu maddesinin 2 nci fıkrasında belirtilen 10 günlük süre içerisinde … Bölge İdare Mahkemesince havale edilen dilekçe ile itiraz ettikleri anlaşıldığından itirazları süresinde kabul edilerek işin esasına geçildi; Haklarında soruşturma izni verilen …, … ile …'nin, … İli …
 Mahallesi … ada … parsel sayılı yerde yapılmakta olan inşaatın, belediyece onaylanan ruhsat eki projesine aykırı olarak komşu bahçe mesafesine tecavüzlü yapıldığını tesbit ederek 22.4.1999 tarihinde yapı tatil tutanağı düzenleyip inşaatı mühürledikleri, daha sonra Belediye Encümenince 3194 sayılı İmar Kanununun 32 ve 42 nci maddelerinin uygulanmasına karar verildiği, bu kararın tebliği üzerine ilgilisi tarafından sözkonusu fazlalığın yıkıldığı, dosyadaki bilgi ve belgelerden anlaşıldığı, soruşturmacı tarafından yaptırılan bilirkişi incelemesi sonucu tesbit edilen kat adedi fazlalığı hakkında 3194 sayılı İmar Kanununa göre gereği yapılacağından itirazlarının kabulü ile İçişleri Bakanı tarafından soruşturma izni verilmesine ilişkin … gün ve … sayılı kararın kaldırılmasına 1.11.200 tarihinde oyçokluğu ile karar verildi.
 
 ## Danıştay 8. D. 1995/2672 E., 1997/3171 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17523800)
 
 Davacının, Taşocakları Tüzüğü kapsamına giren yerden, izinsiz ve kaçak olarak stabilize malzeme aldığının saptanması üzerine, ilgili Tüzüğün 18.
 
@@ -74,6 +80,8 @@ SONUÇ : Davanın çözümünde İDARİ YARGININ görevli olduğuna, bu nedenle 
 
 ## Yargıtay HGK 2025/608 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180534500)
+
 4\.
 
 …
@@ -93,6 +101,8 @@ Asıl davada davalı arsa sahibi ... mirasçısı ... ... ve ... vekilinin temyi
 
 ## Yargıtay CGK 2020/81 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579406200)
+
 27.10.2011 tarihli yakalama, muhafaza altına alma ve üst arama tutanağına göre; alınan ihbarlar üzerine aynı tarihte saat 09.45 sıralarında Tepeköy Mahallesi İstasyon Caddesinde kurulan pazarda görevlilerce yapılan kontrolde sanığın tezgâhının üstünde ve altında kaçak sigaraların bulunduğunun görüldüğü, farklı markalarda toplam 313 paket bandrolsüz ve gümrük kaçağı sigaranın ele geçirilerek muhafaza altına alındığı, dosya içerisinde Torbalı Sulh Ceza Mahkemesinin 26.10.2011 tarihli ve 715 sayılı önleme araması kararının bulunduğu, bu eyleme ilişkin Torbalı Cumhuriyet Başsavcılığınca 24.11.2011 tarihinde düzenlenip 02.12.2011 tarihinde Mahkemece kabul edilen iddianame ile açılan kamu davasında Torbalı 1. Asliye Ceza Mahkemesinin 19.07.2012 tarihli ve 567-1032 sayılı kararıyla sanık hakkında 4733 sayılı Kanun'un 8/4. maddesine muhalefet suçundan 1 yıl 8 ay erteli hapis ve 500 TL adli para cezasına, …
 
 30.10.2011 tarihli olay, yakalama, üst arama, muhafaza altına alma tutanağına göre ise; aynı tarihte saat 13.30 sıralarında Haber Merkezince Torbalı Mahallesindeki pazar yerinde tezgâhta kaçak sigara satıldığının bildirilmesi üzerine bahse konu yere giden ekiplerin sanığı tezgâhta sigara satarken gördükleri, farklı markalarda toplam 105 paket bandrolsüz ve gümrük kaçağı sigaranın ele geçirilerek rıza ile muhafaza altına alındığı, bu eyleme ilişkin Torbalı Cumhuriyet Başsavcılığınca 23.11.2011 tarihinde düzenlenip 02.12.2011 tarihinde Mahkemece kabul edilen iddianame ile açılan kamu davasında Torbalı 1. Asliye Ceza Mahkemesinin 03.10.2012 tarihli ve 559-1090 sayılı kararıyla sanık hakkında 4733 sayılı Kanun'un 8/4. maddesine muhalefet suçundan 1 yıl 8 ay erteli hapis ve 500 TL adli para cezasına, …
@@ -103,6 +113,8 @@ Sonuç itibariyle erteli mahkûmiyet hükümleri, yasal olarak ertelenmesi mümk
 
 ## Yargıtay CGK 2013/616 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77467300)
+
 İşyerinde yapılan aramada ruhsatsız silah ele geçirilen sanık hakkında, ayrıca bu silahı taşıdığı da belirtilerek 6136 sayılı Kanunun 13/1. maddesi uyarınca cezalandırılması istemiyle asliye ceza mahkemesine kamu davası açılmasında bir isabetsizlik olmadığı gibi, 5271 sayılı CMK’nun 6. maddesinin açık hükmü karşısında, işin esasına giren asliye ceza mahkemesince sanığın eyleminin 6136 sayılı Kanunun 13/3. maddesinde düzenlenen suçu oluşturduğu gerekçesiyle dosyanın görevsizlik kararı verilerek alt dereceli sulh ceza mahkemesine gönderilmesine de kanuni imkan bulunmamaktadır.
 
 …
@@ -111,6 +123,8 @@ Yargıtay 8. Ceza Dairesinin 12.10.2011 gün ve 9589-10919 sayılı bozma karar�
 
 ## Yargıtay CGK 2013/527 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77573900)
+
 "İddianamedeki anlatıma ve dosya kapsamına göre sanığın, evinde yapılan aramada ruhsatsız tabanca bulunduğu, sanığın savunmasında babasından kaldığını beyan ettiği söz konusu tabancayı taşıdığına ilişkin herhangi bir delilin de bulunmadığı değerlendirildiğinde, ikametinde bir adet tabanca bulundurmaktan ibaret eyleminin kanıtlandığı takdirde 6136 sayılı Yasanın 13/3. maddesindeki suçu oluşturabileceği ve bu suça bakma ve kanıtları değerlendirme görevinin 5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkındaki Kanunun 10. maddesi uyarınca sulh ceza mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesi gerekirken, yargılamaya devamlı yazılı biçimde hüküm kurulması" isabetsizliğinden bozulmasına karar verilmiştir.
 
 …
@@ -118,6 +132,8 @@ Yargıtay 8. Ceza Dairesinin 12.10.2011 gün ve 9589-10919 sayılı bozma karar�
 Yargıtay 8. Ceza Dairesinin 03.05.2012 gün ve 2062-15223 sayılı bozma kararının KALDIRILMASINA …
 
 ## Yargıtay HGK 2007/748 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76766500)
 
 Davalı duruşmadaki beyanında yapılan yapının kaçak olduğunu, ruhsat için başvurmasına rağmen ruhsat alamadığını davanın reddini savunmuştur.
 
@@ -158,6 +174,8 @@ Taraflar vekillerinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile
 
 ## Yargıtay 8. CD 2025/3595 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1147229700)
+
 Dosya kapsamına göre Sakarya Kaçakçılık ve Organize Suçlarla Mücadele Şube Müdürlüğü görevlilerince sanık ...'ın ikametinde ve iş yerinde silah ticareti yaptığı, ruhsatsız silah almaya gelen şahıslar ile telefon ile irtibat kurarak satışını yaptığı, polis ve jandarma görevlilerine yakalanmamak için kendince önlemler aldığı bilgileri alınması üzerine soruşturmaya başlanıldığı, bu kapsamda Karasu Sulh Ceza Hakimliğince verilen 16.02.2017 tarihli ve 2017/ 89 Değişik İş sayılı iletişimin dinlenmesi kararına istinaden elde edilen görüşmelerden silah ticaretine yönelik faaliyetlerinin bulunduğu belirlenerek 08.06.2017 tarihinde evinde yapılan aramada 1 adet Kaleşnikof tüfek, biri vahim olmak üzere iki adet ruhsatsız tabanca, balistik yeleği ile çeşitli tür ve çaplarda çok sayıda merminin ele geçirildiği iddiasına ilişkin olarak;
 
 …
@@ -166,6 +184,8 @@ Gerekçe bölümünde açıklanan nedenlerle Sakarya Bölge Adliye Mahkemesi 5. 
 
 ## Yargıtay 5. CD 2023/340 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/867510600)
+
 Sanıklar haklarında, 2960 sayılı Kanun'a aykırı yapı yapıldığına dair 16.06.2011 tarihli ve 1034 sayılı, 1 numaralı Yapı Tatil Tutanağının düzenlenmesinden sonra, anılan tutanaktaki aykırılıkların ilgilisince giderilmemesine rağmen giderildiğinden bahisle 01.08.2011 tarihli ve 5241 sayılı tespit tutanağının tanzim edildiği şeklindeki isnadın sübutu halinde 5237 sayılı Kanun'un 204 üncü maddesinde düzenlenen kamu görevlisinin resmi belgede sahteciliği suçunu oluşturabileceği anlaşılmakla, 5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanun'un 12 nci maddesi uyarınca bu suç yönünden fiilleri nitelendirme, kanıtları değerlendirme ve davaya bakma görevinin üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilip görevsizlik kararı verilmesi gerekirken yargılamaya devamla yazılı şekilde hükümler kurulması hukuka aykırı bulunmuştur.
 
 …
@@ -173,6 +193,8 @@ Sanıklar haklarında, 2960 sayılı Kanun'a aykırı yapı yapıldığına dair
 Gerekçe bölümünde açıklanan nedenle Beykoz 4. Asliye Ceza Mahkemesinin, 19.11.2015 tarihli ve 2014/737 Esas, 2015/916 sayılı Kararına yönelik sanıklar ve müdafiilerinin temyiz istekleri ile dosya kapsamında re'sen tespit edilen hususlar nazara alındığında, diğer yönleri incelenmeyen hükümlerin, 1412 sayılı Kanun'un 321 inci maddesi ve 326 ncı maddesinin son fıkrası gereği, Tebliğname'ye aykırı olarak, oy birliğiyle BOZULMASINA …
 
 ## Yargıtay 19. CD 2019/7169 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/516525900)
 
 Otoyol ve/veya köprülerden ücret ödemeden geçme eyleminden dolayı kabahatli ... hakkında 6001 sayılı Karayolları Genel Müdürlüğünün Teşkilat ve Görevleri Hakkında Kanun'un 30. maddesi gereğince 30,00 Türk lirası geçiş ücreti ve 300,00 Türk lirası idarî para cezası uygulanmasına dair Karayolları 4. Bölge Müdürlüğü HGS A.K.M. Başmühendisliğinin 09/10/2014 tarihli ve UA 26983 sayılı idarî para cezasının tahsili için Çubuk Vergi Dairesi Müdürlüğünce düzenlenen 10/06/2016 tarihli 2016 06 ... Ana takip dosya numaralı ödeme emrinin, ödeme emrine konu amme alacağının ödendiğinden bahisle iptali için başvurucu vekili tarafından Ankara Vergi Mahkemesine dava açıldığı, Ankara 2. Vergi Mahkemesinin 21/07/2016 tarihli ve 2016/1348 esas, 2016/1340 sayılı kararıyla davanın görev yönünden reddine karar verilerek, dosyanın görevli ve yetkili Ankara 15. İdare Mahkemesine gönderildiği, bu kez Ankara 15.
 İdare Mahkemesinin 13/10/2016 tarihli ve 2016/3388 esas ve 2016/2788 sayılı kararıyla, idarî para cezalarına karşı başvurulacak kanunu yolunun 5326 sayılı Kabahatler Kanunu’nun 3/1-a maddesi gereğince sulh ceza mahkemelerinin görevli olması sebebiyle adli yargı olduğu gerekçesiyle Bölge İdare Mahkemesi nezdinde istinaf yolu açık olmak üzere davanın görev yönünden reddine karar verildiği, anılan kararın istinaf edilmesi üzerine Ankara Bölge İdare Mahkemesinin 11/01/2017 tarihli ve 2016/2171 esas, 2017/9 sayılı kararıyla dava konusunun miktar itibariyle kesin olduğundan istinaf yoluna başvurulamayacağı gerekçesiyle istinaf başvurusunun incelenmeksizin reddine karar verildiği, bu kez başvurucu vekili tarafından Ankara Sulh Ceza Hâkimliğine başvurulması üzerine Ankara 4.
@@ -186,6 +208,8 @@ Yargıtay Cumhuriyet Başsavcılığı'nın kanun yararına bozma istemine dayan
 
 ## Yargıtay 5. CD 2018/3370 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/422712700)
+
 4703 sayılı Ürünlere İlişkin Teknik Mevzuatın Hazırlanması ve Uygulanmasına Dair Kanun'un 12/1-b maddesine aykırılıktan Eşko Hırdavat San. ve Tic. Ltd. Şti. hakkında 15.226,00 Türk lirası idarî para cezası uygulanmasına dair ... Tüketicinin Korunması ve Piyasa Gözetimi Genel Müdürlüğünce uygulanan 15/06/2015 tarihli ve 97344757/858 sayılı idarî yaptırım kararına karşı yapılan başvuru üzerine mahkemenin görevsizliğine, başvurunun 5326 sayılı Kabahatler Kanunu'nun 27/8. maddesi gereğince görev yönünden reddine dair Bolu Sulh Ceza Hakimliğinin 08/07/2015 tarihli ve 2015/1567 değişik iş sayılı kararının kesinleşmesini müteakip, muteriz tarafından söz konusu idari yaptırım kararına karşı yapılan itiraz üzerine, açılan davanın 2577 sayılı İdari Yargılama Usulü Kanunu'nun 15/1-a maddesi gereğince görev yönünden reddine da 12.
 İdare Mahkemesinin 28/02/2017 tarihli ve 2016/3253 esas, 2017/582 sayılı kararının kesinleşmesini müteakip, bu kez itiraz edenin aynı idari yaptırım kararına karşı itirazının görev yönünden reddine dair Bolu Sulh Ceza Hakimliğinin 05/04/2017 tarihli ve 2017/187 değişik iş sayılı kararına yönelik muteriz vekili tarafından yapılan itirazın kabulü ile görevsizlik kararının kaldırılmasına ve 97344757/858 sayılı idarî para cezasına yönelik itirazın reddine dair mercii Düzce Sulh Ceza Hakimliğinin 19/07/2017 tarihli ve 2017/6632 değişik iş sayılı kararının;
 
@@ -194,6 +218,8 @@ Yargıtay Cumhuriyet Başsavcılığı'nın kanun yararına bozma istemine dayan
 Kanun yararına bozma istemine dayanan ihbarname münderecatı yerinde görüldüğünden talebin kabulü ile Düzce Sulh Ceza Hakimliğince verilen 19/07/2017 tarihli ve 2017/6632 değişik iş sayılı kararın CMK'nın 309. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 1. HD 2018/785 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/410649300)
 
 Davacı, paydaşı olduğu 372 parsel sayılı taşınmazın üzerine inşa ettiği ev için ruhsat alabilmek amacıyla Belediye Başkanlığına müracaat etmesine rağmen inşaat ruhsatını alamadığını, davalı belediyenin inşaatın yıkımına karar verdiğini, yıkım durumunda telafisi mümkün olmayacak şekilde mağdur olacağını ileri sürerek inşaata yapılan elatmanın önlenmesine ve yıkım kararının iptaline karar verilmesini istemiştir.
 
@@ -211,15 +237,21 @@ Davalının belirtilen nedenlerle yerinde bulunan temyiz itirazlarının kabulü
 
 ## Yargıtay 8. CD 2016/5537 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/187533200)
+
 Açıklamalar ışığında somut olay değerlendirildiğinde; eşinin suç tarihinde ruhsatsız silah ile intihar etmesi üzerine başlatılan soruşturmada sanığın annesi tanığın, silahın şüpheli tarafından eve getirildiğinin ifade edilmesi üzerine sanık hakkında 6136 sayılı Yasanın 13/1. madde ve fıkrası uyarınca cezalandırılması istemiyle Asliye Ceza Mahkemesine kamu davası açılmasında bir isabetsizlik olmadığı gibi CMK'’nun 6. maddesinin açık hükmü karşısında, işin esasına giren Asliye Ceza Mahkemesince sanığın eyleminin 6136 sayılı Yasanın 13/3. madde ve fıkrasında düzenlenen suçu oluşturduğu gerekçesiyle dosyanın görevsizlik kararı verilerek alt dereceli Sulh Ceza Mahkemesine gönderilmesine de yasal olanak bulunmamaktadır." (CGK., 20.12.2011, 2011/8-276 E., 2011/284 K.)
 
 ## Yargıtay 4. CD 2014/25577 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/95325100)
 
 TCK'nın 184. maddesine uyan imar kirliliğine neden olma suçundan açılan davanın yargılanmasında (İstanbul (Kapatılan) 15. Asliye Ceza Mahkemesince) "bir yapıya sonradan ilaveler yapmanın TCK'nın 184/1. maddesine uymadığı ve sanık hakkında 3194 sayılı İmar Kanunun 42. maddesi uyarınca Belediye Başkanlığınca idari para cezası uygulaması yapılması gerektiği kanaatiyle CMK'nın 4. maddesi gereğince görevsizlik kararı verilmiştir.
 
 CMK'nın 223/10. maddesi, "Adli yargı mercii dışındaki bir yargı merciine yönelik görevsizlik kararı, kanun yolu bakımından hüküm sayılır" hükmünü öngördüğünden, Mahkemenin bir idari para cezası vermesi gerekse bile bu yaptırımı 5326 sayılı Kabahatler Kanununun 24. maddesi uyarınca yargılama evresinde uygulaması gerekirken, adli yargı dışındaki bir başka yargı merciine değil, idari kurumun görevli olduğunu düşünerek verdiği görevsizlik kararı CMK'nın 223/17. maddesi gözetildiğinde hüküm niteliğinde olmadığından kanun yolu denetimi temyizen değil, itirazen yapılması gerekir.
 
 ## Yargıtay 7. CD 2014/19895 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/98039600)
 
 Muteriz hakkında İdarî para cezasını ile birlikte ruhsata aykırı faaliyetin menine de karar verilmiş olunması karşısında, Uyuşmazlık Mahkemesinin benzer bir olaya ilişkin 06/03/2006 tarihli ve 2006/7 esas, 2006/27 sayılı kararında da belirtildiği üzere, 5326 sayılı Kabahatler Kanunu’nun 27/8. maddesinde yer alan, “İdarî yaptırım kararının verildiği işlem kapsamında aynı kişi ile ilgili olarak İdarî yargının görev alanına giren kararların da verilmiş olması halinde; idari yaptırım kararına ilişkin hukuka aykırılık iddiaları bu işlemin iptali talebiyle birlikte İdarî yargı merciinde görülür.” şeklindeki düzenleme uyarınca, davaya bakma görevinin idare mahkemesine ait olduğuna cihetle, görevsizlik kararı verilmesi gerektiği gözetilmeden, başvurunun esastan incelenerek kabulüne karar verilmesinde isabet görülmemiş ve 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozmaya atfen ihbar olunmuş bulunmakla Türk Milleti adına gereği görüşülüp düşünüldü;
 

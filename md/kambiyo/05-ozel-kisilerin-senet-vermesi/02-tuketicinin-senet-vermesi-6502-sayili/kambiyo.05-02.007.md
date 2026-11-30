@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 18. HD 2021/1266 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/669747800)
+
 4/5'e göre; tüketici hakkında nama düzenlenmeyen bonoların tüketici yönünden geçersiz olduğunu, ayrıca madde gerekçesine göre de dolaşıma giren kambiyo senedi nedeni ile işlem güvenliğinin sağlandığı belirtildikten sonra aynı zamanda tüketicinin mağdur olmasının önüne geçilmesinin amaçlandığının açıkça ifade edildiğini, mahkemece istirdat talebi yönünden paranın tahsil edilmediği şeklindeki gerekçenin de hatalı olduğunu, tahsilat makbuzunu sunduklarını, davalının bile bile senetleri icraya konu ettiğini, kararın usul ve yasaya aykırı olduğunu belirterek, istinaf istemlerinin kabulü ile kararın ortadan kaldırılarak davanın kabulüne karar verilmesini talep etmiştir. Dava, davacı ile dava dışı ....Ltd. arasında imzalanan Gayrimenkul Satış Vaadi Sözleşmesi nedeni ile bu şirkete teslim edilen 14 adet bononun dosyamız davalısı ... Tic. Ltd. Şti.'ye ciro edilmiş olması sebebi ile, 6502 sayılı Yasa'nın 4/5 maddesi kapsamında açılan menfi tespit ve istirdat istemine ilişkindir.
 Davacı vekili; müvekkili ile dava dışı ...Ltd arasında 19/04/2015 tarihinde düzenlenen Gayrimenkul Satış Vaadi Sözleşmesi uyarınca müvekkilinin 14 adet bono imzaladığını, bu şirketin daireyi teslim etmediğini, aldığı senetleri de üçüncü şahıslara ciro ettiğini, düzenlenen bonoların nama yazılı olması gerektiğini, emre yazılı bono düzenlenmesinin mümkün olmadığını belirterek, davalıya ciro edilen 01/10/2015 tarih 30.000,00 TL bedelli bono ile ilgili müvekkilinin borçlu olmadığının tespitine, bu bono ile ilgili İstanbul Anadolu ... İcra Müdürlüğü'nün ... Esas sayılı dosyasındaki icra takibinin durdurulması için ihtiyati tedbir kararı verilmesini talep etmiştir. Davalı vekili ise; müvekkilinin kötü niyetli olmadığını, kambiyo hukuku uyarınca icra takibi başlattığını, senedin tüketici senedi olduğunu, bu nedenle nama yazılı olarak düzenleneceğine ilişkin definin keşideci tarafından önceki hamile karşı ileri sürülebileceğini belirterek, davanın reddine karar verilmesini talep etmiştir. İstanbul Anadolu 3. Tüketici Mahkemesi'nin 2015/1928 Esas sayılı dosyasındaki iş bu davada, aynı satış vaadi sözleşmesine ilişkin olarak başka bonolarla ilgili olarak açılan İstanbul Anadolu 7.
 
@@ -38,12 +40,16 @@ Uyuşmazlığın kambiyo senedinden kaynaklankmadığı, tarafların tacir olmad
 
 ## İstanbul BAM 46. HD 2021/380 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/642481800)
+
 E sayılı dosyasındaki takibe karşı borçsuzluk tabilinde bulunmuş, senetlerin tüketici senedi olduğunu, kanun gereği nama yazılı olması nedeniyle emre yazılı senetler gibi tedavül edilemeyeceğini ileri sürmüştur. Mahkemece; davaya konu dükkanın satışı söz konusu olduğundan takip konusu 04.10.2011 tanzim tarihli, 20.2.2013 03.04.2013 vadeli her biri 875 tl tutarlı senetlerin davalı ... şirketine ciro edilmiş olması ve işlemin davacının iddiasının aksine tüketici işlemi olmaması, senetlerin ciro edilmesinin önünde yasal engel bulunmaması nedeniyle adı geçen davalının TTK.nın 599, 6102 Sayılı Kanunun 687 maddesi gereğince, iyiniyetli hamil savunması üzerinde durulmamış, şirketler arasında organik bağ bulunup bulunmadığı da araştırılmamıştır. Kabul şekli itibariyle de; takibin iptali hükmünün bir takip işlemi olup İcra Hukuk Mahkemesi görevi dahilinde bulunduğu, Ticaret mahkemesi'nce sübuta ermesi halinde borçsuzluğun tespitine ve/veya istirdat hükmünün kurulması ile yetinilmesinin gerektiği de gözönüne alınmaksızın yazılı şekilde takibin iptaline karar verilmesi de isabetli görülmemiştir.
 Şu halde, izah edilen yönde değerlendirme yapılarak borçlu temerrütünün yasal şartlarının bulunup bulunmadığı, davacının sözleşmeden dönme hakkının yasal koşullarının somut olayda gerçekleşip gerçekleşmediği, senetlerin bedelsiz kalıp kalmadığı, kalmış ise ödenen senet bedellerinin belirlenmesi açısından taraf delillerine ve davalı ... şirketinin kayıtlarına göre gerekirse; hesap uzmanı bilirkişiden rapor alınmak sureti ile hasıl olacak sonuç çerçevesinde karar verilmelidir. Eksik inceleme ile hüküm kurulamaz. İzah edilen nedenlerle; davacı ve davalı ...Şirketi' nin istinaf taleplerinin kabulü ile; HMK m 353.1.a.6 gereğince İlk derece Mahkemesi kararının kaldırılarak yeniden hüküm kurulması için dosyanın mahkemesine gönderilmesine oy birliği ile karar verilerek aşağıdaki hüküm tesis edilmiştir.
 
 H Ü K Ü M: Gerekçesi yukarıda açıklandığı üzere; 1.Davacı ve davalı ... Şirketi istinaf başvurusunun KABULÜNE, HMK m. 353/1-a-6 uyarınca İSTANBUL 18. ASLİYE TİCARET MAHKEMESİnin 15/01/2018 tarihli ve 2014/810E. 2018/16K. kararının ORTADAN KALDIRILMASINA …
 
 ## İstanbul BAM 37. HD 2020/1984 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/600930500)
 
 …
 
@@ -64,6 +70,8 @@ Karar numarası üzerinden 28/11/2019 tarihinde görevsizlik kararında usul ve 
 başvurusunun HMK 353/1-b.1 maddesi gereğince kesin olarak esastan reddine karar verildiği, davacı vekilinin istinafa konu davanın açılmamış sayılması kararına ilişin istinaf sebepleri dermeyan etmediği, istinaf nedenlerinin daha önce mahkememizce kesin olarak hüküm altına alınan göreve ilişkin olduğu, bu nedenle istinaf sebeplerinin usul ve yasaya uygun olmadığı anlaşıldığından, davacının istinaf başvurusunun HMK 353/1.b.1 maddesi gereğince esastan reddi görüş ve kanaatiyle aşağıdaki şekilde hüküm kurulmuştur.
 
 ## İstanbul BAM 12. HD 2020/775 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/594156000)
 
 …
 
@@ -86,6 +94,8 @@ Uyuşmazlık, davalı ile dava dışı ... arasında yapılmış olan devre mül
 
 ## İstanbul BAM 16. HD 2020/726 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577350500)
+
 Hukuk Dairesi'nin kararlarının usul ve yasaya uygun olmadığının görüleceğini, mahkeme kararı doğru kabul edilirse ticari hayatta herkesin almış olduğu bono ve çeki araştırmak zorunda kalacağını, beyanla mahkeme kararının kaldırılmasına karar verilmesini talep etmiştir.Davacı vekili istinaf dilekçesine karşı cevap vermemiştir.Bakırköy ....İcra Dairesinin ... esas sayılı takip dosyasının incelenmesinde, davalı alacaklı tarafından, davacı borçlu ve dava dışı ....şirketi aleyhine, kambiyo senedine dayalı olarak başlatılan takip olup, takip dayanağı 09/10/2012 tanzim ve 20/02/2014, 20/03/2014, 20/04/2014, 20/05/2014, 20/06/2014, 20/07/2014, 20/08/2014, 20/09/2014, 20/10/2014, 20/11/2014 vade tarihli her biri 3.075 TL bedelli 10 adet kambiyo senetlerinde davacının keşideci, ...San.ve Tic.AŞ'nin lehtar olduğu, davacı borçlunun, ihtirazi kayıtlara, kapak hesabına göre dosya borcunu ödediği anlaşılmıştır. İstanbul 7.Tüketici Mahkemesinin 2013/716 esas sayılı dava dosyasının incelenmesinde, dosyamız davacısı tarafından, senet lehtarı dava dışı ...
 İnşaat şirketi aleyhine, açılan menfi tespit davası olduğu, Mahkemece yapılan yargılama sonucunda, taraflar arasında akdedilen sözleşmenin feshi talebinin kabulüne, takip dayanağı bonoların da içinde bulunduğu senetler nedeni ile davacının davalıya borçlu olmadığının tespitine ve senetlerin iptaline karar verildiği, kararın temyiz edilmeksizin kesinleştiği görülmüştür. İcra dosyası içerisinde bulunan Bakırköy 7.İcra Hukuk Mahkemesi'nin 04/12/2015 tarihli 2015/602 Esas-2015/259 Karar sayılı kararıyla ; senetler nama düzenlenmediği için kambiyo senedi niteliğine sahip olmadıklarından İİK 170/1-a-2 maddesi gereğince alacaklının kambiyo hukukuna dayalı takip hakkına sahip olmadığı , bu hususun resen dikkate alınması gerektiği gerekçesiyle Bakırköy .... İcra Müdürlüğü'nün....Esas sayılı takibin iptaline karar verildiği görülmüştür.
 
@@ -97,6 +107,8 @@ Hukuk Dairesi'nin 08/04/2019 Tarihli 2018/4096 Esas-2019/2338 Karar sayılı ems
 HÜKÜM: Yukarıda açıklanan gerekçelerle;1-Davalı vekilinin istinaf başvurusunun REDDİNE,2-Kararın gerekçesi Dairemizce düzeltilmekle; İstanbul 14. Asliye Ticaret Mahkemesinin 13/11/2018 tarihli, 2018/422 Esas - 2018/1078 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 43. HD 2020/257 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/608531300)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu İlk Derece Mahkemesince dava hakkında "davalı ile dava dışı ... firması arasında Devre Mülk Sözleşmesi yapıldığı, dava konusu bonoları iş bu sözleşme kapsamında dava dışı firmaya verildiği, davalının tüketici olduğu, bonoların 6502 Sayılı TKHK’nın md. 4/5. bendindeki tüketicinin yapmış olduğu işlemler nedeniyle alınan kıymetli evrak niteliğinde olduğu bu durumda davalı hamile karşı da ileri sürülebileceği (Yargıtay 19.
 
@@ -110,6 +122,8 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davacı vekilinin is
 
 ## İstanbul BAM 12. HD 2020/234 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/571489000)
+
 İLK DERECE MAHKEMESİ KARARI:Mahkemece, 6502 sayılı yasanın 28.05.2014 tarihinde yürürlüğe girdiği, davanın 20/05/2019 tarihinde açıldığı dikkate alınarak HMK.nun 114/c ve HMK.nun 20. maddeleri uyarınca görevsizliğine, dosyanın talep halinde görevli Tüketici Mahkemesine gönderilmesine karar verilmiştir.
 
 …
@@ -121,6 +135,8 @@ Somut olayda, davalı tarafça sunulan delillere göre dava konusu bonoların da
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2019/964 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/498485100)
 
 …
 
@@ -134,6 +150,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle;1-İtiraz eden ... vekilinin istinaf t
 Konya ... Tüketici Mahkemesince; taraflar arasında 6502 sayılı yasa kapsamında belirtilen şekilde tüketici işlemi olduğu kanıtlanamadığı, davanın dayanağı bonolar, kıymetli evrak niteliğinde olup 6102 sayılı TTK.m.776 ve devamında düzenlendiği, davanın TTK'da düzenlenen kambiyo senedinden kaynaklanması ve taraflar arasında tüketici ilişkisi bulunmadığından uyuşmazlık 6502 sayılı TKHK kapsamında olmadığı, TTK.m.3, 4/1, 5/1 maddeleri gereği davaya bakma görevinin Konya Asliye Ticaret Mahkemeleri olduğu gerekçesiyle görevsizlik kararı verilmiştir.
 
 ## İstanbul BAM 37. HD 2019/387 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/464032400)
 
 İstanbul 10. Tüketici Mahkemesince, " Dava, kambiyo senetlerine mahsus yolla icra takibine konu edilen bonodan dolayı borçlu bulunmadığının tespitine ilişkindir. Dava tarihinde yürürlükte bulunan 6102 sayılı TTK'nun 4/1-a maddesine göre "Tarafların tacir olup olmadıklarına bakılmaksızın bu kanunda öngörülen hususlardan doğan hukuk davalar ticari dava sayılır" olayımızda da icra takibine konu edilen ve dava konusu olan bono, 6102 TTK'nun 776 vd. maddelerinde düzenlenmiş olduğundan ticari dava olduğu ve ticari davaların Tüketici Mahkemesinde görülmesi mümkün bulunmadığı,... " gerekçesiyle görevsizlik yönünde hüküm kurulmuştur.
 

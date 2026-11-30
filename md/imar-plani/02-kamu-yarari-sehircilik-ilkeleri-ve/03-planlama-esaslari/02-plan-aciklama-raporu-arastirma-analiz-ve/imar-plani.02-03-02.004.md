@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2020/10764 E., 2024/6694 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1113759200)
+
 …
 
 ...
@@ -38,6 +40,8 @@ Uyuşmazlık konusu taşınmazlarda ve denizde yer alacak bir kısım dolgu alan
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:...
 
 ## Danıştay 6. D. 2021/5995 E., 2024/6647 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1126972700)
 
 …
 
@@ -57,6 +61,8 @@ Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü, davan�
 
 ## Danıştay 6. D. 2022/6770 E., 2024/5510 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127738700)
+
 Uyuşmazlık konusu taşınmaza ilişkin 13.11.2018 tarih ve 342 sayılı Cumhurbaşkanlığı kararı ile onaylanan 1/5000 ölçekli nazım imar planı ile 1/1000 ölçekli uygulama imar planının yargı kararıyla iptaline karar verildiği, söz konusu yargı kararının gerekleri yerine getirilmeyerek iptal edilen imar planlarının bir benzerinin yapıldığı, dava konusu imar planlarının, İzmir Büyükşehir Bütünü 1/25.000 ölçekli Çevre Düzeni Planının genel ilke ve stratejileri ile plan uygulama hükümlerine, üst ölçekli planlara, planların kademeli birlikteliği ilkesine aykırı olduğu, kurumlarınca verilen görüş dikkate alınmaksızın planlama bölgesi için uzun vadeli olarak öngörülen planlama stratejilerine aykırı bir işlem tesis edildiği, uyuşmazlık konusu parsel gibi gibi kent merkezinde kalan, kamuya ait, kentin olası gereksinimlerinin karşılanması için büyük önem arz eden bu alanların kamusal niteliklerini yitirmesi halinde yeniden kazanımı için yüksek kamulaştırma bedelleri ödenmesi gerekeceğinden bu tür alanların korunması gerektiği, dava konusu imar planlarının şehircilik ilkelerine, planlama esaslarına ve kamu yararına aykırı olduğu ileri sürülerek iptali istenilmiştir.
 
 …
@@ -66,6 +72,8 @@ Dava konusu taşınmaza getirilen arazi kullanım kararlarının, planların kad
 kamu kullanımı ve mülkiyetindeki bir taşınmazın özel mülkiyete konu olmasının kamu yararını zedeleyeceği, getirilen nüfus ve yoğunluğun ulaşım sistemi ve teknik alt yapı üzerindeki etkisini değerlendirmeye yönelik bir analiz ve açıklama bulunmadığı; sonuç olarak, dava konusu imar planlarının imar mevzuatı, üst ölçekli planlar ile planların kademeli birlikteliği ilkesi, şehircilik ilkeleri, planlama esasları ve kamu yararı açısından uygun olmadığı..." saptama ve görüşlerine yer verilmiştir.
 
 ## Danıştay 6. D. 2021/917 E., 2024/5091 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1115505700)
 
 Dava konusu çevre düzeni planı değişikliği ve imar planlarının yapılaşma ve nüfus yoğunluğunu arttırıcı, parçacıl ve plan bütünlüğünü bozucu nitelikte oldukları, bu nedenle uyuşmazlık konusu taşınmazın bulunduğu alandaki sosyal ve teknik alt yapı alanlarının dengesinin bozulduğu, dava konusu alanda planlanan üniversite alanına Ankara ilinde ihtiyaç bulunmadığı, 1/25.000 ölçekli 2023 Başkent Ankara Nazım İmar Planında dava konusu alanın 3/4 'ünün ağaçlandırılacak alan, 1/4'ünün orman ve sanayi alanı olarak planlandığı, yapılan değişiklikle dava konusu alanın yarısının üniversite alanı diğer yarısının ise konut alanı olarak planlandığı, yeterli bilimsel inceleme, gerekli araştırma ve analiz çalışmalarının yapılmadığı, kurum görüşlerinin alınmadığı ve plan raporunun askıya çıkarılmadığı ileri sürülmüştür.
 
@@ -83,6 +91,8 @@ Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... say
 1\. 22/10/2020 tarihli ve 3133 sayılı Cumhurbaşkanlığı Kararı ile onaylanan ve 23/10/2020 tarihli, 31283 sayılı Resmi Gazetede yayımlanan 1/100.000 ölçekli çevre düzeni planı değişikliği, 1/25.000 ölçekli nazım imar planı, 1/5000 ölçekli nazım ve 1/1000 ölçekli uygulama imar planlarının İPTALİNE …
 
 ## Danıştay 6. D. 2022/1740 E., 2024/5003 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1111356700)
 
 Dava konusu imar planında, dava konusu alanda bulunan davacıya ait gecekondu nedeniyle 2981 sayılı Kanun ve 4706 sayılı Kanun uyarınca hak sahipliğinin bulunduğu, bu yapının 1981 yılından önce yapıldığı ve davacının murisi tarafından kayıt altına alındığı, bu alanın daha sonra dava konusu imar planı ile kamu hizmetine ayrılırken davacının mülkiyet hakkının dikkate alınmadığı, kamu hizmetine ayrılmasınına ihtiyaç olmadığı, bu sebeple dava konusu imar planının şehircilik ilkelerine, planlama esaslarına ve kamu yararına aykırı olduğu belirtilerek iptali gerektiği ileri sürülmüştür.
 
@@ -102,6 +112,8 @@ Dava konusu işlemin İPTALİNE …
 
 ## Danıştay 6. D. 2022/6721 E., 2024/4728 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1115505800)
+
 Davacı tarafından, 2015 yılında onaylanan Balıkesir-Çanakkale Planlama Bölgesi 1/100.000 ölçekli çevre düzeni planına karşı dava açıldığı, Danıştay Altıncı Dairesince Kocaçeşme bölgesindeki tercihli kullanım alanı ve turizm tesis alanı ile Evreşe bölgesindeki gelişme alanı ile sanayi ve depolama alanına ilişkin iptal kararı verildiği, iptal kararı üzerine onaylanan plan değişikliğinde anlamlı bir değişiklik yapılmadığı, Kocaçeşme bölgesinde tarımsal potansiyelin araştırılmadığı, turizm dinamiğinin incelenmediği, Evreşe bölgesinde yalnızca 4 hektar tarım alanı ayrıldığı ve geri kalan alanda aynı plan kararlarının korunduğu, iptal gerekçelerinin tam olarak yerine getirilmediği ileri sürülmektedir.
 
 …
@@ -115,6 +127,8 @@ Evreşe Beldesi açısından, 2040 yılı plan projeksiyon döneminde mekânsal 
 Gelibolu ilçesine hizmet edecek nitelikte, bölgesel ihtiyaç nedeniyle planladığı, dolayısıyla, alan açısından ortaya çıkan yeni hukuki ve fiili durumlar gözetilerek belirlenen sanayi ve depolama bölgesi kullanımı yönünden, bu açıdan şehircilik ilkelerine ve planlama esaslarına aykırılık bulunmadığı sonucuna varılmıştır …
 
 ## Danıştay 6. D. 2024/3082 E., 2024/4700 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1091422600)
 
 …
 
@@ -137,6 +151,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2021/8727 E., 2024/4524 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109007600)
+
 Davaya konu parselin konut+ticaret alanına çevrilmesinin meri imar plan kararları ile örtüşmediği, yapılan değişikliğin plan ana kararlarını, sürekliliğini, bütünlüğünü bozduğu, değişiklik yapılırken Sağlık Bakanlığı ve konu ile ilgili diğer kurum ve kuruluşların görüşlerinin alınmadığı, dava konusu işlemin yoğunluk artırıcı nitelikte olmasına rağmen teknik altyapıya etkilerinin nasıl olacağı yönünde hazırlanmış bir analiz veya raporun bulunmadığı iddialarıyla dava konusu işlemin iptalinin gerektiği ileri sürülmüştür.
 
 …
@@ -149,6 +165,8 @@ Davaya konu parselin konut+ticaret alanına çevrilmesinin meri imar plan kararl
 Bu doğrultuda kentsel gelişme alanlarının bu planda hesaplanan nüfus kabullerine ve projeksiyon dönemine göre denetimli/etaplı bir şekilde açılması esastır. 6.1.7 Kentsel yerleşme alanlarında bu planın nüfus kabullerinin gerektirdiği sosyal ve teknik donatı alanları, alt ölçekteki planlarda (alt bölge 1/25.000 ölçekli çevre düzeni planları, 1/5000 ölçekli nazım imar planları ve 1/1000 ölçekli uygulama imar planlarında) belirlenecektir. 6.1.8 Kentsel yerleşme alanlarında ve alt ölçekli planlarda bu planın nüfus kabullerine uygun olarak sınırları belirlenecek olan kentsel gelişme alanlarında; konut ve konut kullanımına hizmet verecek sosyal, kültürel donatı ve teknik altyapı tesisleri ile toptan ve perakende ticaret türleri, turizm tesisleri, küçük sanayi, endüstriyel atık su üretmeyen küçük ölçekli üretim yerleri, konut dışı kentsel çalışma alanları ve ticari depolama kullanımları yer alabilir. Organize sanayi bölgeleri, sanayi tesisleri ve sanayi depolamaları gibi kullanımlar yer alamaz." hükümlerine yer verildiği görülmektedir.
 
 ## Danıştay 6. D. 2020/4019 E., 2024/3512 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1087359800)
 
 Davacı tarafından, idare mahkemesi tarafından iki farklı bilirkişi raporu olmasına rağmen anılan raporlar arasındaki çelişki giderilmeden karar verildiği bu nedenle idari dava dairesi kararının bozulması gerektiği ileri sürülmektedir.
 
@@ -168,6 +186,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2023/7105 E., 2024/3029 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1072318700)
+
 Yapılaşma ve nüfus yoğunluğunu arttıran, parçacıl bir yaklaşımla ele alınan dava konusu imar planlarının, meri imar planlarının bütünselliğini zedeleyici nitelikte olması nedeniyle uyuşmazlık konusu taşınmazın bulunduğu alandaki sosyal ve teknik alt yapı alanları dengesi ile merkez fonksiyonunun bozulduğu, alana ilave edilen nüfusa hizmet etmek üzere gerekli sosyal ve teknik alt yapı alanları ayrılmadığı gibi kaldırılan sosyal kültürel tesis alanına karşılık mahiyetindeki eş değer yerin ayrılmadığı, dava konusu işlemlerin iptali ve öncelikle yürütmesinin durdurulması gerektiği, ileri sürülmüştür.
 
 …
@@ -181,6 +201,8 @@ incelendiğinde; gelişme konut alanı kullanım kararında ve taşınmazın ems
 
 ## Danıştay İdare Dava Daireleri Kurulu 2022/2503 E., 2024/1788 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1122989500)
+
 …
 
 ...'ya yönelik olarak, davaya konu planın Plan Açıklama Raporu’nda, “Doğal Sit Alanı” sınırlarında bulunan bir bölgede niçin bu büyüklükte bir kentsel gelişme alanının önerildiğinin açıklanmadığı, K17 ve L17 sayılı plan paftalarında ...’nın mevcut yerleşik alan büyüklüğünden kat ve kat büyük bir kentsel gelişim alanının önerildiği, söz konusu bölgenin, çok çeşitli ve zengin, korunması gerekli doğal değerler barındıran eşsiz özelliklere sahip bir alan olduğu, bu tür bir bölge için getirilen bu büyüklükte bir kentsel gelişme alanı kararının, ancak planın koruma ilkeleri bağlamında titiz, bilimsel yöntem ve tekniklere dayalı analizler sonucunda ve alternatif gelişme alanları olmaması durumunda ve kamu yararı kararı sonrasında getirilebileceği, davaya konu planın Plan Açıklama Raporu’nda yerleşimi için önerilen kentsel gelişme alanının büyüklüğünün nasıl hesaplandığının, ve özellikle niçin çevresinde bunca doğal değer olan ve halihazırda tarım arazileriyle kaplı, “Doğal Sit Alanı” olan, “Sulak Alan Mutlak Koruma Bölge Sınırında” yer alan bir bölgede mevcut kentsel yerleşik alan büyüklüğünden daha fazla (veya hemen hemen aynı oranda) bir kentsel gelişme alanı lekesinin önerildiğinin
@@ -192,6 +214,8 @@ Diğer dava konusu edilen hususlar yönünden Daire kararının ONANMASINA …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2022/3124 E., 2024/1787 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1122989400)
+
 Plan açıklama raporunda (sayfa 30) ... Merkez Kentteki kentsel gelişme alanlarıyla ilgili, 2025 yılı için gereksinim duyulan gelişme alanının 5.670 hektarlık bölümünün, ... Merkez Kente bitişik boş, planlı/planlanabilir alanlardan karşılanabilirken, ilave alan gereksiniminin ise merkez kentin dışındaki yeni sanayi alanları ile konut alanlarının bulunduğu saçaklanmış yerleşme merkezleri çevresinde düzenlenmiş kentsel gelişme alanlarından ve bu planda önerilen yatırım kararlarının çevresindeki yerleşim alanlarından karşılanmasının hedeflendiği, imar planlarında konut alanı olarak ayrılmış ancak günümüze kadar yapılaşmasını tamamlamamış alanların dağılımına bakıldığında ise, ... çevresinde, yapılaşmamış planlı alanların varlığının dikkat çekici olduğu ifade edilmiştir. Anılan raporda, ...-...-... Mahalleleri arasında önerilen kentsel gelişme alanına yönelik ise özel bir açıklamaya yer verilmemiştir.
 
 …
@@ -199,6 +223,8 @@ Plan açıklama raporunda (sayfa 30) ... Merkez Kentteki kentsel gelişme alanla
 Temyize konu kararın, hüküm fıkrasının 2. paragrafında yer alan "B-4" ibaresi yönünden düzeltilerek ONANMASINA …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2023/2275 E., 2024/1228 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1138160600)
 
 Aynı şekilde 1/100.000 ölçekli Aydın-Muğla-Denizli Çevre Düzeni Planının Plan Açıklama Raporunda, "İçmeler Bölgesi Bodrum için son derece önem taşıyan bir bölgedir. Burada yat yapımı için tersaneler bulunmaktadır. Bodrum’da denizcilik sektöründe yat yapımı ve yat turizminde istihdam edilenlerin sayısı çok yüksektir. Bu amaca hizmet eden İçmeler Bölgesinin kapasitesi tamamen dolmuştur ve imar problemlerinin çözülmesi şarttır. Bu bölgenin Yalı yönünde geliştirilmesi gerekli görülmüştür ve bu alan Muğla-Bodrum-Yalıçiftliği 1/25.000 ölçekli İlave-Revizyon Çevre Düzeni Planı ile bütünleştirilmiştir." açıklamasına yer verildiği, …
 

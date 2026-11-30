@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2021/11103 E., 2023/4385 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998473800)
+
 İzmir ili, Urla ilçesi, ... Mahallesi, ... ada, ... parsel (eski ... ada, ... parsel) sayılı taşınmaz üzerinde bulunan yapılar hakkında 3194 sayılı İmar Kanunu'nun geçici 16. maddesi uyarınca düzenlenen 03/01/2019 tarihli, ..., ..., ve ... belge numaralı yapı kayıt belgelerinin, anılan yapı kayıt belgelerine konu yapıların 31/12/2017 tarihinden sonra yapıldığından bahisle iptal edilmesine yönelik tesis edilen İzmir Valiliği Çevre ve Şehircilik İl Müdürlüğünün 05/10/2021 tarihli, ... sayılı; 06/10/2021 tarihli, ... sayılı;
 06/10/2021 tarihli, ... sayılı işlemleri ile anılan parsel üzerinde bulunan yapılar hakkında 3194 sayılı İmar Kanunu'nun geçici 16. maddesi uyarınca düzenlenen 03/01/2019 tarihli, ... belge numaralı yapı kayıt belgelerine konu yapıların bir kısmının 31/12/2017 tarihinden sonra yapıldığından bahisle, anılan başvurunun güncellenmesi gerektiği, aksi halde yapı kayıt belgesinin iptal edileceğinin bildirilmesine yönelik tesis edilen İzmir Valiliği Çevre ve Şehircilik İl Müdürlüğünün ... tarih ve ... sayılı işleminde hukuka uyarlık bulunmadığı; zira, anılan işlemleri tesis etmeye yetkili idarenin, 3194 sayılı İmar Kanunu'nun geçici 16. maddesi uyarınca Çevre, Şehircilik ve İklim Değişikliği Bakanlığı olduğu, bu konuda İzmir Valiliğine usulüne uygun olarak yapılmış bir yetki devrinin de bulunmadığı dikkate alındığında, İzmir Valiliğinin dava konusu işlemlerinde yetki yönünden hukuka uyarlık bulunmadığı; kaldı ki, tespite konu yapıların 31/12/2017 tarihinden sonra inşa edilmediği ve belirtilen tarihten sonra yapıldığını gösteren bilgi ve belgelerin de davalı idare tarafından kendileri ile paylaşılmadığı, davalı idarenin belirttiğinin aksine uydu görüntüleri ile tespite konu yapıların yapım
 tarihlerinin kanıtlanmasının, söz konusu uydu görüntülerinin güncel olmaması nedeniyle mümkün olmadığı, yerinde inceleme yapılmadan tesis edilen İzmir Valiliği Çevre ve Şehircilik İl Müdürlüğünün dava konusu işlemlerinde hukuka uyarlık bulunmadığı ileri sürülmektedir.
@@ -35,6 +37,8 @@ Yukarıda aktarılan mevzuat hükümlerinin değerlendirilmesinden; yalnızca 31
 İzmir Valiliği Çevre ve Şehircilik İl Müdürlüğünün 05/10/2021 tarihli, ... sayılı; 06/10/2021 tarihli, ... sayılı; 06/10/2021 tarihli, ... sayılı ve ... tarih ve ... sayılı işlemleri yönünden oyçokluğuyla DAVANIN REDDİNE …
 
 ## Danıştay 6. D. 2020/5900 E., 2023/4307 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/992477100)
 
 …
 
@@ -60,6 +64,8 @@ Davanın yukarıda özetlenen gerekçeyle kısmen reddine, kısmen incelenmeksiz
 
 ## Danıştay 6. D. 2021/10521 E., 2023/4303 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/991418000)
+
 …
 
 …
@@ -80,6 +86,8 @@ Yapı tatil tutanağı düzenlendikten 1 ay sonra idarece tespit yapılacağına
 Yukarıda özetlenen gerekçeyle dava konusu işlemin kısmen iptaline …
 
 ## Danıştay 6. D. 2021/408 E., 2023/4301 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/991816200)
 
 …
 
@@ -104,6 +112,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2021/9278 E., 2023/3115 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/987794100)
+
 …
 
 … İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararda; 3194 sayılı İmar Kanununun 42. maddesine göre para cezası verilmesinin koşulları oluşmakla birlikte, 2. fıkrasının (c) bendinin 4., ve 13. alt bentlerinin uygulanması koşullarının oluşmadığı anlaşıldığından, para cezasının bu bentlere isabet eden kısmında ( 64.157,18 + 12.831,44 + 1.204,63 + 240,93 + 332,36 + 64,47 + 1.400,00 + 280,00 + 200,00 + 820,00 = 81.531,01 TL ) hukuka uyarlık görülmediği, diğer artırım nedenleri bakımından ise hukuka aykırılık bulunmadığı gerekçesiyle dava konusu işlemin 4. ve 13. alt bent uyarınca yapılan artırımlara ilişkin 81.531,01-TL'lik para cezasına ilişkin kısmının iptaline, davanın para cezasının 221.776,67-TL'lik kısmı yönünden ise reddine karar verilmiştir.
@@ -127,6 +137,8 @@ Yukarıda özetlenen gerekçeyle para cezasının kısmen iptaline …
 
 ## Danıştay 6. D. 2021/3467 E., 2023/3094 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/987786000)
+
 …
 
 … İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararda; dava konusu işlem hukuka uygun bulunarak davanın reddine karar verilmiştir.
@@ -145,6 +157,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2021/9946 E., 2023/2935 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/987514100)
+
 …
 
 …. İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararda; dava konusu işleme dayanak olan yapı tatil tutanağında, 2960 sayılı Boğaziçi Kanunu'nun 11. maddesinde öngörülen şekilde, inşaatın tamamının ruhsatsız olduğunun belirtilmediği, mevcut yapının sonradan "çatı örtüsü kaldırılarak çatı katı yapıldığı" tespit edildiği gerekçesiyle yapının mühürlendiği, yapının geriye kalan kısmının ruhsatlı olup olmadığına ilişkin yapı tatil tutanağı ile yapılmış bir belirlemenin bulunmadığı, sadece çatı katı için yapılan mühürleme ve tespite ilişkin yapı tatil tutanağına dayalı olarak "yapının tamamının" yıkımı yönünde tesis edilen dava konusu işlemde hukuka uyarlık bulunmadığı gerekçesiyle, dava konusu işlemin iptaline karar verilmiştir.
@@ -162,6 +176,8 @@ Davalı idare tarafından; dava konusu taşınmaza ilişkin bir yapı ruhsatı, 
 Yukarıda özetlenen gerekçeyle dava konusu işlemin iptaline ilişkin …. İdare Mahkemesi'nin … tarih ve E:…
 
 ## Danıştay 6. D. 2021/2650 E., 2023/2436 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/992779100)
 
 …
 
@@ -184,6 +200,8 @@ Yukarıda özetlenen gerekçeyle davanın reddine ilişkin ... İdare Mahkemesi'
 
 ## Danıştay 6. D. 2021/8416 E., 2023/1606 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/944488600)
+
 …
 
 ... İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararda; dava konusu yerde yapılan ruhsatsız yapılar hakkında tanzim edilen yapı tatil tutanağı ile tespite konu yapıların yıkımına ait encümen kararının iptali istemiyle açılan davanın reddedildiği; her ne kadar tahliyenin önlenmesine yönelik görülen davada ... Sulh Hukuk Mahkemesince davanın kabulüne karar verilmiş ise de; bu karara karşı davalı … Genel Müdürlüğü tarafından yapılan istinaf başvurusunun ise kabul edilerek davanın usulden reddedildiği ve hali hazırda yargı mercilerince alınmış herhangi bir ihtiyati tedbir kararı da bulunmadığından, uyuşmazlık konusu taşınmaz üzerinde yapılan izinsiz faaliyetlerin durdurularak ruhsatsız yapıların yıkılması yönünde davalı idarece tesis edilen işlemde hukuka aykırılık bulunmadığı sonucuna varılmıştır.
@@ -201,6 +219,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay İdare Dava Daireleri Kurulu 2023/291 E., 2023/638 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1006156900)
+
 Dava konusu Cumhurbaşkanı Kararı'nın davacılara tebliğ edildiğine dair belgenin dosyaya sunulmadığı ve davacıların 22/04/2021 tarihinde Malatya Büyükşehir Belediye Başkanlığının anılan taşınmaz üzerindeki yapının tahliyesi ve yıkımına ilişkin 15/04/2022 tarihli işlem ile dava konusu Cumhurbaşkanlığı kararından haberdar oldukları ve öğrenme tarihi üzerine altmış günlük genel dava açma süresi içinde davanın açıldığı anlaşıldığından, davalı idarelerin davada süre aşımı bulunduğu yönündeki itirazı yerinde görülmeyerek işin esasına geçilmiş, …
 
 …
@@ -209,6 +229,8 @@ Dava konusu işlemin uyuşmazlığa konu taşınmaza ilişkin kısmının yukar�
 
 ## Danıştay 8. D. 2021/2845 E., 2023/569 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/912902900)
+
 Danıştay Sekizinci Dairesinin 24/12/2020 tarih ve E:2016/11633, K:2020/6053 sayılı kararının hukuka aykırı olduğu öne sürülerek, 2577 sayılı İdari Yargılama Usulü Kanununun 54. maddesi uyarınca düzeltilmesi istenilmektedir.
 
 …
@@ -216,6 +238,8 @@ Danıştay Sekizinci Dairesinin 24/12/2020 tarih ve E:2016/11633, K:2020/6053 sa
 Olayda ... Köyü Muhtarlığı adına 11/07/2005 tarihli vergi/ceza tahakkuk ihbarnamesi ile 30/05/2005 tarihli Jandarma Komutanlığınca tutulan tutanak uyarınca köy muhtarlığının ruhsatsız olarak kum ve çakıl stokladığından Maden Kanunu'nun 12. maddesinin 4. fıkrası uyarınca idari para cezası verildiği, bu işleme karşı idare mahkemesinde açılan davanın görev ret kararının Danıştay tarafından onanması ile kesinleşmesi üzerine Bursa Yatırım İzleme ve Koordinasyon Başkanlığınca Bursa Vergi Dairesi Başkanlığı'na yazılan ... tarihli ... sayılı yazı ile idari para cezasının tahsil edilmesinin istenildiği, davacı belediye ve Bursa Büyükşehir Belediyesi Başkanlığı adına aynı borcun tahsili için ödeme emirleri düzenlendiği, davacı belediye tarafından dava konusu borcun kendi idarelerine devri yapılmadığından sorumlu olmadıkları ileri sürülmüştür.
 
 ## Danıştay 2. D. 2022/1363 E., 2023/161 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/956748000)
 
 …
 
@@ -230,6 +254,8 @@ Bu durumda, işyeri açma ve çalışma ruhsatı olmadan faaliyette bulunan dava
 … İdare Mahkemesince verilen … günlü, E:… , K:… sayılı kararın ONANMASINA …
 
 ## Danıştay 2. D. 2021/3949 E., 2023/11 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/913769900)
 
 …
 
@@ -249,6 +275,8 @@ Bu durumda, yetkili idarelerden usulüne uygun olarak işyeri açma ve çalışm
 
 ## Danıştay İdare Dava Daireleri Kurulu 2023/7 E., 2023/8 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/999224100)
+
 Korunması gerekli taşınır ve taşınmaz kültür varlıkları ile ilgili işlem ve faaliyetler açısından uygulanacak olan ve özel Kanun niteliğindeki 2863 sayılı Kanun hükümlerine göre ise, bu Kanun kapsamında kalan yerlerde, koruma amaçlı imar planlarının yetkili idarelerce hazırlanarak KVKBK'nca onaylanması ve yapı ruhsatı alınmadan önce, yine anılan Kurul'dan izin alınması zorunluluk olup, ruhsatsız olarak yapılacak inşaatlar ile, koruma amaçlı imar planlarına ve sit alanlarında sit şartlarına aykırı olarak inşa edilen yapılar hakkında imar mevzuatına göre işlem tesis edileceği, diğer bir ifade ile yıkım kararı ve para ceza verileceği görülmektedir.
 
 …
@@ -256,6 +284,8 @@ Korunması gerekli taşınır ve taşınmaz kültür varlıkları ile ilgili iş
 Açıklanan nedenlerle kurallar Anayasa’nın 56. ve 63. maddelerine aykırıdır. İptalleri gerekir." gerekçesiyle, 3194 sayılı İmar Kanunu’nun geçici 16. maddesinin dördüncü fıkrasına eklenen “…ve 2960 sayılı Kanun…” ibaresinin iptaline karar verilmiştir.
 
 ## Danıştay 6. D. 2020/8247 E., 2022/11739 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/880837200)
 
 …
 
@@ -275,6 +305,8 @@ Yukarıda özetlenen gerekçeyle yapı tatil tutanağı yönünden davanın redd
 
 ## Danıştay 6. D. 2020/10128 E., 2022/9889 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/863015900)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:... , K:... sayılı kararda; işleme konu ruhsatsız yapıyla ilgili olarak 2960 sayılı Boğaziçi Kanununun 11 ve 12. maddelerine uygun şekilde yapı tatil tutanağı düzenlenmeden alınan yıkım kararında ve bu karara dayalı olarak tesis edilen Boğaziçi İmar Müdürlüğü işleminde hukuka uyarlık görülmediği sonucuna varılmıştır.
@@ -292,6 +324,8 @@ Davalı İdare tarafından, mevcut zemin ve 2 Normal kattan oluşan yapıda çat
 Dava konusu işlemlerin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:...
 
 ## Danıştay 6. D. 2021/2082 E., 2022/7105 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/789879500)
 
 Dava konusu işlemin iptali yolunda verilen İdare Mahkemesi kararının Danıştay Altıncı Dairesinin 11/12/2019 tarih ve E:2019/4286, K:2019/13994 sayılı kararı ile bozulması üzerine, bozma kararına uyularak, tespit tarihi itibarıyla onaylı imar planı bulunmaksızın uyuşmazlık konusu yapıların inşaa edildiği sabit olduğundan, dava konusu işlemin 3194 sayılı Kanunun 42/2/a maddesi uyarınca verilen temel para cezasına yönelik 23.379,86-TL'lik kısmında hukuka aykırılık bulunmadığı, öte yandan, uyuşmazlık konusu yapıların enerji ile ilgili tesis niteliğinde olduğu, bu durumda yapı ruhsatına tabi olmadığı sonucuna varıldığından, dava konusu işlemin anılan maddenin 42/2/c bendinin 8. alt bendi uyarınca temel cezaya 42.083,75-TL artırım uygulanmasına ilişkin kısmında ise hukuka uyarlık bulunmadığı sonucuna varılmıştır.
 

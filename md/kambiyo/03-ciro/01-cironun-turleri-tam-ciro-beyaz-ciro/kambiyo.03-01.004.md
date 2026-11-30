@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2020/4633 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/626496300)
+
 Davacı vekili, davacının davalıya demir ürünleri sattığını, satılan malın bakiye bedelinin davalı tarafından ödenmemesi üzerinde başlatılan 63.559,24 TL tutarındaki icra takibine davalının haksız olarak itiraz ettiğini, icra takibinden sonra davalının 10.000 TL ödeme yaptığını ileri sürerek, icra takibine yapılan itirazın 53.559,24 TL yönünden iptalini ve icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davaya cevap vermemiştir.
@@ -33,6 +35,8 @@ Bölge Adliye Mahkemesince, 70.000 TL bedelli 30.11.2013 tarihli çekin davacı 
 Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle muhakeme hukukuna ve maddi hukuka uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 19. HD 2020/1389 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/589032800)
 
 Davacı vekili, davacı şirket ile davalı ... Akaryakıt İnşaat Nakliye Gıda San ve Tic. A.Ş. arasında 01.09.2015 tarihinde Akaryakıt Alım Sözleşmesini imzaladığını, davalı şirketin piyasa şartlarından daha iyi şekilde iskonto sağlanmasından ötürü sözleşmede belirtilen çeklerin davalı şirkete teslim edildiğini, davalı firmanın ilk zamanlar akarkayıt teminini yerine getirdiğini ancak daha sonra ekonomik sıkıntılar nedeniyle yükümlülüğünü yerine getirmediği gibi kendisine verilen çekleri de iade etmediğini, dava konusu çeki de kullanmış olduğu krediye teminat olarak verdiğini ileri sürerek Denizbank Ostim Şubesine ait 8196720 no'lu 101.380,00 TL bedelli çek yönünden davacının borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
 
@@ -51,6 +55,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle kararın BOZULMASINA …
 
 ## Yargıtay 19. HD 2020/1069 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/595063500)
+
 Davacı vekili, davacı şirket ile davalılardan ... İnş... AŞ ile...
 
 …
@@ -65,6 +71,8 @@ Davanın esasına ilişkin değerlendirmede ise ciroyu yapan adi ortaklığın h
 SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenlerle davalı ...Ş vekilinin temyiz isteminin reddine, (2) nolu bentte açıklanan nedenlerle davacının sair temyiz itirazlarının reddine, (3) nolu bentte açıklanan nedenlerle hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2020/1065 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/595719900)
 
 Davacı vekili, davacı şirketin hırdavat işi ile uğraştığını, dava dışı bir şirketten aldığı dava konusu çeki davalı bankaya kredi borcu için rehin olarak verdiğini, iş bu çek ile takibe girişen davalı bankanın yetkili hamil olmadığını iddia ederek davaya konu çekten dolayı davacının davalı bankaya borçlu olmadığının tespitine ve % 20 oranında kötüniyet tazminatına karar verilmesini talep ve dava etmiştir.
 
@@ -81,6 +89,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hüküm gerekçesinin “Dava tarihinde
 
 ## Yargıtay 19. HD 2020/694 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/586396000)
+
 Davalı vekili, davacının taşınmazı üzerinde tesis edilen ipoteğin dava dışı ...'nin sadece kredi sözleşmesinden kaynaklanan borçlarını değil davalı bankaya olan tüm borçlarını teminat altına aldığını, ipotek senedinde davalının kambiyo senetlerinden de sorumlu olduğunun belirtildiğini savunarak davanın reddini istemiştir.
 
 Mahkemece, yapılan yargılama ve benimsenen bilirkişi raporuna göre, ipotek ile teminat altına alınan genel kredi sözleşmesinden doğan borcun kapatıldığı konusunda taraflar arasında ihtilaf bulunmadığı, dava dışı ... tarafından dava dışı bir şirket lehine keşide edilen ve tahsil amacı ile davalı bankaya ciro edilen çekin ipoteğin teminatı kapsamında olmadığı gerekçesiyle davanın kabulüne karar verilmiş, hükme karşı davalı vekili tarafından istinaf kanun yoluna başvurulmuştur.
@@ -92,6 +102,8 @@ dolayısıyla dava tarihi itibarıyla davalı bankanın dava dışı ...'den ke�
 Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle muhakeme hukukuna ve maddi hukuka uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 19. HD 2019/2151 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/505769900)
 
 Davacı vekili, davacının iş yerinde hırsızlık olayı meydana geldiğini ve davacıya ait kıymetli evrakların çalındığını, çalınan çekler arasında keşidecisi dava dışı ... İth. San. ve Tic.
 
@@ -109,6 +121,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2019/101 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/514274400)
+
 Davalı ... vekili, davacının borcu nedeniyle ...'ın lehtarı olduğu senedi ciro ederek verdiğini, senedin vadesi gelmesine rağmen davacının borcu ödememesi üzerine davacı aleyhine iiiiİcra Müdürlüğünün 2007/2714 sayılı icra takip dosyasında icra takibi yaptıklarını davacının icra takibine konu olan senedin tehdit altında alındığı iddiasının hukuka aykırı olduğunu, bu nedenlerle davanın reddini istemiştir.
 
 …
@@ -120,6 +134,8 @@ Dava; davacı keşidecinin tehdit ile alınan dava konusu bonodan dolayı açıl
 SONUÇ : Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 11. HD 2018/7230 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/463879400)
 
 Davacı vekili, müvekkili kooperatif genel kurul kararları doğrultusunda, ortaklar tarafından verilen aidat ve ara ödeme senetlerinin hukuka aykırı bir şekilde yetkisiz kimselerce dava dışı ... İnşaat ve Turizm San. ve Tic. Şti.'ne bu şirketçe rehin cirosu ile davalı bankaya, davalı banka tarafından da diğer davalı ...'e noterden temlik edildiğini, ... tarafından ortaklar hakkında takibe geçilerek tahsilat yapıldığını, bu yüzden zarara uğradıklarını iddia ederek şimdilik 5.000,00 TL'nin senetlerin ödeme tarihlerinden itibaren Merkez Bankası'nın kısa vadeli krediler için öngördüğü reeskont faiziyle birlikte davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
 
@@ -142,6 +158,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı banka vekilinin
 
 ## Yargıtay 19. HD 2018/6181 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/462926000)
+
 Davacı vekili, müvekkili aleyhine ... 2. İcra Müdürlüğünün 2013/10252 Es. sayılı dosyasında takibe konulan 2.500,00 TL bedelli çekin çalıntı olduğunu, çekin ciro edildikten sonra ...
 
 …
@@ -156,6 +174,8 @@ SONUÇ : Yukarıda belirtilen nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 12. HD 2018/3767 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/419932900)
+
 Somut olayda, takip alacaklısı Türkiye ... A.Ş. Seyfi ... Mahallesi Şubesi, ibraz işlemini muhatap ... ... Şubesi adına vekaleten yapmaktadır. Takip alacaklısı Türkiye ... A.Ş. Seyfi ... Mahallesi Şubesi, aynı zamanda muhatap banka durumunda olmadığından ve çek adı geçen banka tarafından ibraz edildiğinden, takip yapan bankanın yetkili hamil olduğunun kabulü gerekir.
 
 Tahsil cirosu, 6102 sayılı TTK'nun 818. maddesinin göndermesi ile çekler hakkında da uygulanması gereken aynı Kanun'un 688. maddesinde düzenlenmiş olup, bu maddenin birinci fıkrasında; “Ciro, “bedeli tahsil içindir”, “vekâleten” veya bedelin başkası adına kabul edileceğini belirten bir şerhi ya da sadece vekil etmeyi ifade eden bir kaydı içerirse, hamil, poliçeden doğan bütün hakları kullanabilir; fakat o poliçeyi ancak tahsil cirosu ile tekrar ciro edebilir” düzenlemesi yer almaktadır. Buna göre, cironun tahsil cirosu kabul edilebilmesi için, ciroda, yukarıda belirtilen kayıtlardan birinin bulunması zorunludur.
@@ -168,12 +188,16 @@ SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yu
 
 ## Yargıtay 19. HD 2018/3466 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/430428600)
+
 Dava konusu bononun düzenleyeni dava dışı ..., lehtarı ve ilk cirantası ..., sonraki cirantası ... ve en son cirantası ve hamili davalı ...’tür. Bononun vadesi ise 30.12.2000 tarihidir. Bono vade tarihinden sonra süresi içinde protesto edilmemiştir. Davalı alacaklı..., ... 9. Asliye Ceza Mahkemesi’nin 2008/69 değişik iş sayılı dosyasında verdiği savunmasında, dava konusu bononun ciro edilerek 2003 yılında kendisine verildiğini, bu senetle ilgili ... 3. İcra Müdürlüğü’nün 2003/9558 esas sayılı dosyası ile takibe geçildiğini ifade etmiştir. TTK. m. 690 (6762 sayılı TTK. m. 602) uyarınca vadenin geçmesinden sonra yapılan ciro, vadeden önce yapılan bir cironun hükümlerini doğurur; ancak, ödenmeme protestosundan veya bu protestonun düzenlenmesi için öngörülmüş sürenin geçmesinden sonra yapılan ciro, sadece alacağın temliki hükümlerine tabidir. Davalı-alacaklının hak sahibi olması için alacağın temlikinin TBK. m. 184 (818 sayılı BK. m. 163) uyarınca yazılı şekilde yapılması gerekir. Öncelikle davalı-alacaklı dava konusu bonoda mündemiç olan alacağı temlik aldığını ispat etmelidir. İspat edemediği halde cirantalara başvuru hakkı bulunmamaktadır.
 Mahkemece bu yön gözetilerek ve değerlendirilerek bir karar verilmesi gerekirken, yanılgılı gerekçe ile yazılı şekilde hüküm tesisi isabetsizdir.
 
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün temyiz eden davacılar yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2018/3206 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/429727700)
 
 Davalı vekili, davalı bankanın davaya konu çekleri ciro ile devraldığı, davalı bankanın iyiniyetli hamil olduğunu, mal teslim sözleşmesinin feshinden 2 ay önce davaya konu çekin davalı bankaya teslim edildiğini, çekin bankaya teslim edildiği tarihten sonra sözleşmenin feshedilmiş olmasının davacının bankaya olan sorumluluğunu ortadan kaldırmayacağını savunarak, davanın reddini istemiştir.
 
@@ -184,6 +208,8 @@ Uyuşmazlık davalı banka tarafından icra takibine konulan çekin bedelsiz kal
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2018/2884 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/425541200)
 
 Davalı vekili,dava konusu edilen çekin dava dışı taşeron firma tarafından 01.05.2013 tarihinde düzenlenen faturaya dayandığını,faturanın sahte olduğu iddiasının hayatın olağan akışına aykırılık teşkil ettiğini, davalı şirketin yasal yükümlülüklerini yerine getirerek çeki temlik aldığını, davacının dava dilekçesinde ileri sürdüğü sebepleri 6361 sayılı Kanunun 9/3. maddesi uyarınca kendilerine karşı ileri süremeyeceğini savunarak, davanın reddine karar verilmesini istemiştir.
 
@@ -200,6 +226,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2018/2193 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/421852400)
+
 Mahkemece yapılan yargılama neticesinde, davacının yöneticisi olduğu şirket ile davalı ... arasında satışa konu olan fırının modüllerinden birinin dava dışı ... AŞ'ye gönderildiği ve tekrar davalı ...
 
 …
@@ -211,6 +239,8 @@ Birleşen davada, dava konusu çekin 1. ... olan ...’in TTK’nın 818/1-k yol
 SONUÇ: Yukarıda yazılı (1) nolu bentte yazılı gerekçeyle asıl davaya (2) nolu bentte yazılı gerekçeyle de birleşen davaya ilişkin hükmün BOZULMASINA …
 
 ## Yargıtay 11. HD 2018/1506 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/406691800)
 
 Davacı vekili, müvekkilinin davalılardan olan 29.000,00 TL alacağına karşılık davalılar tarafından 26/08/2008 keşide tarihli ... Bankası ..... şubesine ait 29.000,00 TL bedelli çekin tanzim edip ciro yaparak müvekkiline verildiğini, çekin süresinde bankaya ibraz edilip karşılığı çıkmadığından dolayı .... İcra Müdürlüğünün 2008/1453 takip sayılı dosyası ile davalılar hakkında icra takibinde bulunulduğunu ileri sürerek 29.000,00 TL’nin 26/08/2008 tarihinden itibaren işleyecek ticari (bu mümkün olmadı takdirde yasal) faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -228,6 +258,8 @@ SONUÇ: Yukarıda açıklanan nedenlerden dolayı davacı vekilinin bütün temy
 
 ## Yargıtay 12. HD 2018/1477 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/409277700)
+
 Takip dayanağı çekin keşide tarihi itibariyle yürürlükte olup uygulanması gereken T.T.K. nun 790. maddesinde; “Cirosu kabil bir çeki elinde bulunduran kişi, son ciro beyaz ciro olsa bile, kendi hakkı müteselsil ve birbirine bağlı cirolardan anlaşıldığı takdirde yetkili hamil sayılır. Çizilmiş cirolar yazılmamış hükmündedir. Bir beyaz ciroyu diğer bir ciro izlerse, bu son ciroyu imzalayan kişi çeki beyaz ciro ile iktisap etmiş sayılır” düzenlemesi yer almaktadır.
 
 …
@@ -236,6 +268,8 @@ SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yu
 
 ## Yargıtay 19. HD 2018/999 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/409346100)
+
 Öte yandan davacı, bono lehtarı ve 1. ciranta olarak kendisinden sonraki ciranta olan bankaya karşı aralarındaki bankacılık sözleşmesine dayanarak menfi tespit davası açtığından aralarındaki çekişmenin bu sözleşme çerçevesinde çözümlenmesi gerekir. Bu itibarla, keşideci tarafından açılan davalarda hamillerin yararlandığı iyiniyet karinesinden işbu davada davalı bankayı yararlandırmak mümkün değildir.
 
 …
@@ -243,6 +277,8 @@ SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yu
 Açıklanan nedenlerle usul ve kanuna uygun bulunan yerel mahkeme kararının onanmasına ilişkin Dairemiz kararı isabetli olmakla; davacının karar düzeltme itirazlarının reddine karar verilmesi düşüncesiyle sayın çoğunluğun aksi yönde tezahür görüşüne iştirak etmiyoruz.
 
 ## Yargıtay 12. HD 2018/81 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/406097100)
 
 Somut olayda, takibe konu çekte; imzaya itiraz eden borçlu ... Turizm Tekstil Deri Ürünleri Sanayi Ve Ticaret Ltd. Şti.nin ciranta, takip alacaklısının ise çeki ciranta ...'ten ciro yolu ile alan yetkili hamil ... Metal Sanayi Ve Ticaret A.Ş. olduğu, borçlunun cirosundan sonra (2) adet cironun bulunduğu, alacaklı cirantanın, imzanın borçluya ait olup olmadığını bilebilecek durumda olmaması ve dolayısıyla senetleri takibe koymada ağır kusurlu veya kötüniyetli olduğunun tespit edilememesi nedeniyle tazminat ve para cezası ile sorumlu tutulması, yukarıda belirtilen madde hükmüne aykırı olduğu gibi, ayrıca İİK.nun 170/3.maddesi gereğince imzaya itirazın kabulü halinde takibin durdurulması yerine iptaline karar verilmesi de doğru olmadığından mahkeme kararının belirtilen nedenlerle bozulması gerekir ise de, anılan yanlışlıkların giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması gerekmiştir.
 

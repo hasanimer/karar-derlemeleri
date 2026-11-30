@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 6. HD 2024/967 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1022123100)
+
 Dava, itirazın iptali istemine ilişkindir.
 
 …
@@ -29,6 +31,8 @@ Somut olayda; Dava, 2.3.2019 düzenleme tarihli bono bedelinin tahsili için ba�
 
 ## Adana BAM 14. HD 2024/692 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1036383500)
+
 Dava, bonodan kaynaklanan alacağın tahsili için başlatılan ilamsız icra takibine vaki itirazın iptali istemine ilişkindir.
 
 …
@@ -36,6 +40,8 @@ Dava, bonodan kaynaklanan alacağın tahsili için başlatılan ilamsız icra ta
 Bu açıklamalardan sonra somut olaya bakıldığında; davacı tarafından davalıya 15.12.2012 vade tarihli 25.000 TL bedelli bono verildiğini ileri sürerek alacak isteminde bulunduğundan, davada temel borç ilişkisine dayanıldığı anlaşılmaktadır. Söz konusu bono zamanaşımına uğramış olup, zamanaşımına uğrayan bono, temel ilişki yönünden yazılı delil başlangıcı teşkil edeceği davanın da mutlak ticari dava sayılamayacağı, yine incelenen dosya kapsamından davanın nisbi ticari davalardan sayılmasını gerektirecek belgenin de mevcut olmadığı, 6100 sayılı Hukuk Muhakemeleri Kanununun 2. Maddesinde, Hukuk Muhakemeleri Kanununda ve diğer kanunlarda aksine düzenleme bulunmadıkça görevli mahkemenin asliye hukuk mahkemesi olduğunun belirtildiği, bu sebeple uyuşmazlığın asliye hukuk mahkemesi tarafından çözümlenmesi gerektiği kanaatine varılmıştır.
 
 ## İstanbul BAM 13. HD 2024/634 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1017807200)
 
 Avukat ...'nın vefatından sonra ise müvekkilim ...'nın mirasçılarına başvurarak muris ile aralarında protokollerin olduğunu bu protokoller doğrultusunda murise verilen bir teminat senedi olduğunu , protokollerde yer alan kendi edimini yerine getirmesine rağmen teminat senedinin iade edilmediğini bu sebeple murisin terekesinde bulunan teminat senedinin iadesini istediğini belirtmişse de mirasçılar tarafından herhangi bir yanıt alamamıştır. İlerleyen süreçte kötüniyetli şekilde, müvekkil tarafından verilen işbu ihtiyati hacze konu teminat senedi murisin damadı olarak bilinen ve ihtiyati haciz talebinde bulunan ...'ye ciro edilmiş ve müvekkil aslında borçlu olmamasına rağmen ödememiş gibi gösterilerek ihtiyati haciz talebinde bulunulmuştur. İşbu dilekçe ekinde yer alan protokolden de anlaşılacağı üzere talebe konu senedin 2018 yılında keşide edildiği hususu sabittir. Asla kabul anlamına gelmemek ve diğer itirazlarımız saklı kalmak kaydıyla huzurdaki talebe konu senetten doğan başvurma hakkı zamanaşımına uğramıştır. Zamanaşımına uğrayan ve teminat senedi olduğu açıkça belli olan senede dayanarak verilen ihtiyati haciz kararının sırf bu sebepten kaldırılması gerekmektedir.
 Müvekkil tarafından 31/10/2018 düzenleme tarihli 500.000,00 TL değerinde ki senedin taraflar arasında düzenlenen protokol gereği teminat senedi olduğu protokolün 6.maddesinde açıkça yazmaktadır. Teminat senedi niteliği itibariyle şarta bağlı bir ödeme vaadi içermesi nedeniyle borç senedinden farklı olarak kambiyo vasfına haiz değildir. Bu nedenle teminat senedi üçüncü bir kişiye ciro edilemez. Fakat müvekkil tarafından düzenlenen teminat senedi hukuka aykırı şekilde ciro edilmiş ve 3. kişi olan ... tarafından ihtiyati hacze konu olmuştur. Hukuka aykırı olarak 3. kişiye ciro edilen teminat senedinin, ihtiyati hacze 3.kişi tarafından konu edilmesi tarafımızca kabulü mümkün değildir ve hukuka aykırı olan bu işlemin iptali gerekmektedir. Sayın Mahkemece bu yöndeki itirazlarımızın dikkate alınmasını ve ihtiyati haczin kaldırılmasını talep etmekteyiz. Kaldı ki müvekkil ilgili protokol gereği tüm yükümlülüklerini yerine getirmiştir.
@@ -48,6 +54,8 @@ Müteveffa ... avukatlık mesleğini icra ettiğinden dolayı el yazısı ve imz
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-İhtiyati hacze itiraz edenin istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2024/622 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1048711300)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece ''... davacı vekilince dava dilekçesinde davacı ile davalılardan sigorta şirketi arasında düzenlenen işyeri paket sigorta poliçesinden kaynaklı olarak 27.06.2012 tarihinde meydana gelen hasarın ve bu hasar nedeniyle (zararın ne kadar tadilat bedeli ile işçilik dahil ve ne kadar sürede giderilebileceği) munzam zararda dahil olmak üzere maddi zararın tespitine ilişkin davanın açıldığı belirtilmekle, dava konusunun belirsiz alacak davasının oluşturduğu zira belirtilen tüm zarar kalemlerinin dava açıldığı anda belirli ya da belirlenebilir olmadığı bir yargılamada yapacağı tespitlerde bilirkişi incelemesi ile açıklığa kavuşturulabileceği anlaşılmakla davanın belirsiz alacak davası olduğu ve davanın açılmasıyla zamanaşımının kesildiği, davalının ıslaha karşı yapmış olduğu zamanaşımı itirazının 13/12/2022 tarihli celsede ara karar ile reddine karar verilerek yargılamaya devam edildiği, davacının sunmuş olduğu 27/12/2022 tarihli beyan dilekçesinde dava dilekçesinde talep etmiş oldukları ve atiye bırakılan munzam zarar kaleminin 100-TL'lik bir alacağa ilişkin olduğu, şu halde 33.530-TL'lik maddi tazminat ve ziyan kalemine ( 100-tl'lik munzam zararı
 atiye bırakınca bakiye kalan miktara) davalı ... şirketine başvuru tarihi olan 27.06.2012 tarihinden itibaren işleyecek bankalar arası uygulanan en yüksek avans faizi ile birlikte davalıdan tahsilini talep ettiği yine davacının atiye bırakmış olduğu munzam zarar ilişkin talebinin tefrik edilerek yeni bir esasa kaydedilmesine karar verildiği anlaşıldığıdan bu talep bakımından hüküm tesis edilmesine gerek olmadığı, davanın belirsiz alacak davası olduğu ve davalının zamanaşımı itirazının yerinde olmadığı, istinaf kaldırma ilamı öncesinde yapılan yargılama soncunda alınan bilirkişi raporlarının usulüne uygun olduğu ve yine aynı gerekçelerle davacının maddi tazminat talebinin atiye bırakılan munzam zarar talebinin düşülmesi ile ...yönünden kabulü ile 33.530,00 TL tazminatın 13/08/2012 tarihinden itibaren işleyecek ticari faizi ile birlikte davalıdan alınarak davacıya verilmesine ve davalı ...
@@ -69,6 +77,8 @@ Bir başka ifadeyle, zamanaşımı definin ileri sürülmesi durumunda, dava edi
 binde 68.31 oranında nisbi harç alınacağı", 1/e maddesinde "(değişik:5235/m. 52) yukarıdaki nisbetlerin Bölge Adliye Mahkemeleri, Bölge İdare Mahkemeleri, Danıştay ve Yargıtay'ın tasdik veya işin esasını hüküm altına aldığı kararları içinde aynen uygulanacağı" belirtilmektedir. Yargıtay 11. Hukuk Dairesi'nin 27.12.2021 tarih ve 2021/9035 E. 2021/7367 K. sayılı ilamında da ''... Bölge Adliye Mahkemesi'nce verilen karara yönelik olarak yapılan temyiz başvurusu üzerine HMK'nin 344 maddesi uyarınca, Bölge Adliye Mahkemesince davalı vekiline usulüne uygun şekilde tebliğ edilen muhtıra kapsamında 1 haftalık kesin süre içerisinde gerekli harç ve giderlerin yatırılmadığı gerekçesiyle Bölge Adliye Mahkemesince HMK'nin 366/1 maddesi yollamasıyla aynı Kanun'un 344/1 maddesi uyarınca davacının temyiz başvurusunun yapılmamış sayılmasına ilişkin olarak verilen 05/11/2021 tarihli ek kararda hukuk kurallarına aykırı bir yön olmadığı gibi HMK'nin 369/1. ve 371. maddelerinin uygulanmasını gerektirici nedenlerin de bulunmamasına göre usul ve yasaya uygun Bölge Adliye Mahkemesi 05/11/2021 tarihli ek kararının onanmasına'' dair karar verildiği nazara alındığında; nisbi değere tabi bulunan davalarda …
 
 ## Erzurum BAM 1. HD 2024/561 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1023914200)
 
 Davalı vekili cevap dilekçesinde özetle; Erzurum 5. Asliye Hukuk Mahkemesi 2023/...
 
@@ -98,6 +108,8 @@ Kambiyo senetlerinde imzanın keşideciye ait olduğuna yönelik ispat yükü se
 
 ## Ankara BAM 22. HD 2024/498 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1028228600)
+
 Mahkemece; tüm beyanlar ve deliller hep birlikte değerlendirildiğinde davacının zaman aşımına uğramış senetlere dayalı temel ilişki kapsamında alacağının varlığını tanık delili de dahil olmak üzere ispat etmiş olsa da davalıların faiz yönünden itirazlarının yerinde olduğu ve zamanaşımına uğramış bonoda vade tarihinin temerrüt için yeterli olmayacağı, borçlunun takipten önce temerrüde düşürüldüğüne dair herhangi bir ihtarnamenin de sunulmadığı, davalının temerrüdünün ancak takip tarihinden itibaren başlayabileceği, bu nedenle faiz ve protesto masrafı talebinin yerinde olmadığı, ayrıca davalı ... yönünden ise bonodaki imzaların kendisine ait olmaması yanında bonoda avalist olarak yer aldığı ve avalistin zamanaşımına uğramış bonoda sorumluluğunun zamanaşımı süresi kadar olduğu, anılan davalı yönünden davanın reddine karar vermek gerektiği, ek olarak davacının alacağının likit ve belirli olduğu gerekçeleriyle davacının davasının kısmen kabulü ile, itirazın kısmen iptali ile takibin sadece davalı ... yönünden ve 40.000 TL asıl alacak yönünden devamına, icra inkar tazminatının davalı ...'den alınarak davacıya ödenmesine, davanın ... yönünden reddine karar verilmiş, hükme karşı
 davalılardan ... tarafından istinaf yasa yoluna başvurulmuştur.
 
@@ -111,6 +123,8 @@ Zamanaşımına uğrayan bono yazılı delil başlangıcı olarak kabul edilerek
 
 ## İstanbul BAM 18. HD 2024/294 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1002397500)
+
 Dava, zamanaşımına uğramış bono nedeniyle başlatılan ilamsız icra takibine itirazın iptali davasıdır.
 
 …
@@ -121,6 +135,8 @@ Bu değerlendirmeler doğrultusunda; davalının istinaf talebinin kabulüne, HM
 H Ü K Ü M: Gerekçesi yukarıda açıklandığı üzere; 1.Davalının istinaf başvurusunun KABULÜNE, HMK m. 353/1-a-6 uyarınca BAKIRKÖY 7. ASLİYE TİCARET MAHKEMESİ'nin 03/02/2021 tarih, 2020/385 Esas, 2021/122 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 18. HD 2024/13 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/990505000)
 
 İlk derece mahkemesince; "...Davanın KISMEN KABULÜNE;1-İstanbul Anadolu ... İcra Müdürlüğü’nün ...
 
@@ -135,6 +151,8 @@ Buna göre; davalı bono bedellerini ödediğini iddia etmiş olup, davalı bu b
 Her ne kadar davacı vekili tarafından istinaf dilekçesi ile, temerrüt tarihinin bononun vade tarihi olduğu ve bu tarihten itibaren faize hükmolunması gerektiği iddia edilmiş ise de; bonoların zamanaşımına uğramış oldukları, bu nedenle kambiyo vasfını kaybettikleri, vade tarihi itibariyle temerrütün oluşmuş olduğunun kabul edilemeyeceği, temerrüt tarihinin ihtarname tebliğ tarihi olduğu anlaşılmakla, davacı vekilinin bu yöndeki istinaf talebinin reddine karar vermek gereklidir. Bu değerlendirmeler ile dava konusu uyuşmazlığa ilişkin yasal düzenlemeler doğrultusunda; tarafların istinaf başvurularının ayrı ayrı HMK m.353/1-b-1 uyarınca oybirliğiyle esastan reddine karar verilmesi sonuç ve kanaatine varılmakla aşağıdaki hüküm kurulmuştur.
 
 ## İstanbul BAM 43. HD 2023/1482 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/991994500)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, " ...davanın işyeri sigorta poliçesi kapsamında yangın nedeniyle hasar gören jeneratör ve binada meydana gelen zararın tahsili istemli maddi tazminat davası olduğu anlaşılmış, jeneratörün sigortalı binanın elektrik enerjisi için kullanılıyor olması sebebiyle; Yangın Sigortası Genel Şartları'na göre jeneratörün bulunduğu binanın eklenti niteliğinde olduğu ve davalı sigortacının poliçe kapsamında davacı tarafa tazminat ödemesi gerektiği tespit edilmiş, Mahkememizce alınan bilirkişi raporları hüküm kurmaya ve denetime elverişli bulunmakla davanın kısmen kabulüne 10.000,00-TL hasar bedelinin her iki tarafın tacir olması da dikkate alınarak, alacağın muaccel olduğu ve davalının TTK 1427.
 

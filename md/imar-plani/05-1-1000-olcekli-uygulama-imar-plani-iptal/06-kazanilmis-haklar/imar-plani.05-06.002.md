@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2019/12045 E., 2025/3758 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191416700)
+
 Çevre, Şehircilik ve İklim Değişikliği Bakanlığı tarafından 10/10/2018 tarihinde onaylanan İzmir-Manisa Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planının aşağıda ayrıntısı yazılı nedenlerle iptali istenilmektedir.
 
 …
@@ -38,6 +40,8 @@ Bu planın onama tarihinden önce mevzuata uygun olarak onaylanmış imar planla
 Dava konusu planın diğer kısımlarına yönelik DAVANIN REDDİNE …
 
 ## Danıştay 13. D. 2025/1457 E., 2025/3282 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199322100)
 
 …
 
@@ -73,6 +77,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 13. D. 2022/3800 E., 2025/3023 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183132200)
+
 3213 sayılı Maden Kanunu'nun işlem tarihinde yürürlükte olan hâlinde 7. maddesinde, "Madencilik faaliyetlerinin yapılması ve ruhsatlandırma işlemlerinin yürütülmesi ile ilgili olarak yeni verilecek ruhsat alanlarına maden işletme yöntemi, faaliyetin yapıldığı bölge, madenin cinsi, yapılacak yatırımın çevresel etkileri, şehirleşme ve benzeri hususlar dikkate alınarak, temdit talepleri dahil ruhsat verilen alanlarda kazanılmış haklar korunmak kaydıyla, ilgili kurumların görüşleri alınarak Bakanlık tarafından kısıtlama getirilebilir. İlk müracaat veya ihale yolu ile yapılacak ruhsatlandırmalarda müracaatın yapılacağı alanlar diğer kanunlar ile getirilen kısıtlamalar gözönüne alınarak Bakanlıkça ruhsat müracaatına kapatılabilir. Kısıtlama gerekçesi ortadan kalkan alanlar ihale yoluyla aramalara açılır. Bu Kanun dışında madencilik faaliyetleri ile ilgili olarak yapılacak her türlü kısıtlama ancak kanun ile düzenlenir.
 Özel çevre koruma bölgeleri, milli parklar, yaban hayatı koruma ve geliştirme sahaları, muhafaza ormanları, 4/4/1990 tarihli ve 3621 sayılı Kıyı Kanununa göre korunması gerekli alanlar, 1 inci derece askeri yasak bölgeler, 1/5000 ölçekli imar planı onaylanmış alanlar, 1 inci derece sit alanları ile madencilik amacı dışında tahsis edilen ve Genel Müdürlük tarafından uygun görüş verilen elektrik santralleri, organize sanayi bölgeleri, petrol, doğalgaz ve jeotermal boru hatları gibi yatırım alanlarına ait koordinatlar ilgili kurumlar tarafından Genel Müdürlüğe bildirilir. ..."; 24. maddesinde, "7 nci maddeye göre gerekli izinlerin alınmasından itibaren işletme izni verilir. Bu iznin verildiği tarihten itibaren Devlet hakkı alınır. Ruhsat sahibince, işletme ruhsatı yürürlük tarihinden itibaren üç yıl içinde 7 nci maddeye göre alınması gerekli olan çevresel etki değerlendirme kararı, mülkiyet izni, işyeri açma ve çalışma ruhsatı ile Genel Müdürlüğün kayıtlarına işlenmiş alanlar ile ilgili izinlerin Genel Müdürlüğe verilmesini müteakip, işletme izni düzenlenir. Süresi içinde yükümlülükleri yerine getirilmeyen ruhsatlar için her yıl 50.000-TL idari para cezası verilir.
 İşletme ruhsat süresi sonuna kadar bu fıkrada belirtilen izinlerden dolayı işletme izninin alınamaması hâlinde ruhsat süresi uzatılmaz."; 29. maddesinin son fıkrasında, maden sahalarının ihale edilmesine ilişkin usul ve esasların Enerji ve Tabii Kaynaklar Bakanlığı tarafından çıkarılacak yönetmelikle düzenleneceği; 30. maddesinde; "Herhangi bir sebeple hükümden düşmüş, terk edilmiş veya taksir edilmiş alanlar ile II. Grup (b) bendi ve IV. Grup madenler dışındaki yeni alanlar ihale yolu ile ruhsatlandırılır. İhale ilanı Resmî Gazete’de yayımlanır." kuralına yer verilmiştir.
@@ -83,6 +89,8 @@ ER:... numaralı Manisa ili sınırlarında bulunan II-B Grubu maden sahasında 
 
 ## Danıştay İdare Dava Daireleri Kurulu 2024/1524 E., 2025/3015 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203492000)
+
 Bu yönüyle, yasal olduğu sürece ister seviye tespitinden önce, isterse seviye tespitinden sonra imal edilsin, ortada Anayasa'nın amir hükümleri ile tanımlanan, mülkiyet hakkının korunması çerçevesinde Kamulaştırma Kanunu gereği bedeli ödenmesi gereken bir hak bulunduğu hususunda duraksama bulunmadığından ve kazanılmış hakkı bulunan bu yapılara uygulama imar planı değişikliği yapıldığı tarihten sonra hiçbir surette kat irtifakı ve kat mülkiyeti tesis edilememesinin mülkiyet hakkının açıkça ihlali niteliğinde olduğundan düzenlemenin bu kısımlarında imar mevzuatına uyarlık bulunmadığı sonucuna varıldığı, …
 
 …
@@ -90,6 +98,8 @@ Bu yönüyle, yasal olduğu sürece ister seviye tespitinden önce, isterse sevi
 Anılan Daire kararının, Yönetmelik'in 22. maddesinin 1. fıkrasının (a) bendinin, taban alanına dahil edilmeyen Yönetmelik'in 20. maddesinin 8. fıkrasının (b) bendindeki "açık yüzme havuzu" ibaresi ile (c) bendine dair kısmının iptaline ilişkin bölümünün BOZULMASINA …
 
 ## Danıştay 6. D. 2021/10402 E., 2025/2011 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163705500)
 
 Antalya ili, Kumluca ilçesi, ... Mahallesi, ... Mevki, ... ada, ... parsel sayılı taşınmazı kapsayan alanda Kumluca Belediye Meclisinin ... tarihli, ... sayılı kararıyla kabul edilen ve Antalya Büyükşehir Belediye Meclisinin ... tarihli, ... sayılı kararıyla onaylanan 1/1000 ölçekli uygulama imar planı değişikliğinin iptali istenilmiştir.
 
@@ -127,6 +137,8 @@ Diğer açılardan DAVANIN REDDİNE …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2024/646 E., 2025/1412 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188698600)
+
 Davalı idare tarafından, dava konusu düzenlemenin dayanağı Yönetmelik'te karşılığının bulunduğu, düzenlemede hukuka aykırılık bulunmadığı ileri sürülmektedir.
 
 …
@@ -155,6 +167,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2024/6730 E., 2025/327 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152840700)
+
 Kıyı Kanununun Geçici maddesinde 17.04.1990 tarihinin baz alındığı, dava konusu Yönetmelik maddesinde 11.07.1992 tarihinin baz alınmasının Kanuna açık aykırılık oluşturduğu, Kanunda kısmen yapılaşma kavramının detaylarının belirtilmediği, ilgili Yönetmelikte kısmı yapılaşma kavramının çok geniş yorumlandığı, bu durumun Anayasanın kıyıların korunmasına yönelik hüküm ve amaçlarına aykırı durum oluşturduğu, Kıyı Kanunu Geçici maddesinin kanun tasarısında bulunmadığı, daha sonradan Kanuna eklendiği, Geçici madde ile kıyılarda yapılaşmanın önünün açıldığı, dava konusu Yönetmelik maddesinin dayanağı olan Kıyı Kanununun Geçici maddesinin Anayasa aykırı olduğu ileri sürülmektedir.
 
 …
@@ -178,6 +192,8 @@ Dava konusuu Kıyı Kanununun Uygulanmasına Daire Yönetmeliğin 16. maddesinin
 
 ## Danıştay 6. D. 2022/7732 E., 2025/321 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1151886600)
+
 Dava konusu plan öncesinde yürürlükte olan imar planında kamu hizmeti alanı olarak planlandığı, ancak dava konusu imar planı değişiklikleri ile uyuşmazlık konusu taşınmazın tamamen kamunu elinden çıkarıldığı, plan değişikliğinin parçacıl bir şekilde hazırlandığı, plan değişikliğine ilişkin hazırlanan plan açıklama raporlarının yetersiz olduğu, plan değişikliğine esas olacak herhangi bir kurum görüşü alınmadığı, plan değişikliği ile kaldırılan kamu alanlarına eşdeğer alan ayrılmadığı, plan değişikliği ile alanda nüfus artışı meydana gelmesine karşın bu nüfusun ihtiyacı sosyal ver teknik alt yapı alanının arttırılmadığı ileri sürülerek, dava konusu plan değişikliklerinin iptaline karar verilmesi istenilmektedir.
 
 …
@@ -188,6 +204,8 @@ Yine 6. maddenin incelenmesi sırasında, Anayasa koyucunun kıyıda kamu yarar�
 Maddenin birinci fıkrasında yer alan '...bu Kanunun yürürlüğe girdiği tarihten önceki mevzuata ve imar planına uygun olarak yapılan yapılar hakkında bu Kanun hükümleri uygulanmaz.' biçimindeki kural ile kazanılmış haklar saklı tutulmuş, ikinci ve üçüncü fıkralardaki hükümlerde de, kazanılmış bir kısım haklar dikkate alınarak, bazı koşulların mevcudiyeti halinde ilgililere bu yapı ve tesislerden yararlanma imkanının idarece verilebileceği kabul edilmiştir.
 
 ## Danıştay 13. D. 2024/2693 E., 2025/13 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203236900)
 
 …
 
@@ -205,6 +223,8 @@ KARŞI TARAFIN SAVUNMASI : Davacı tarafından, kendilerine ait akaryakıt istas
 Davanın reddine ilişkin İdare Mahkemesi kararına yönelik istinaf başvurusunun yukarıda özetlenen gerekçeyle kabulü ile İdare Mahkemesi kararının kaldırılması ve dava konusu işlemin iptali yolundaki ... Bölge İdare Mahkemesi... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı temyize konu kararında, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde sayılan bozma nedenlerinden hiçbirisi bulunmadığından, anılan kararın ONANMASINA …
 
 ## Danıştay 8. D. 2019/4609 E., 2024/7509 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192977400)
 
 …
 

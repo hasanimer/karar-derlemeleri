@@ -143,6 +143,8 @@ Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 
 
 ## İstanbul BAM 37. HD 2026/770 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203506200)
+
 İstanbul Anadolu4. Asliye Hukuk Mahkemesince, "...davalının davacıya borç para verdiğinin anlaşıldığı, davacının borcu aldığı sırada tacir olduğu, taraflar arasında ticari ilişki bulunduğu, borcun ödenmemesi üzerine davalı tarafın davacının marka ve mağazasını devraldığı, icra takibinin kambiyo senetlerine mahsus icra takibi olduğu, mahkememizin iş bu dava konusunun icra takibine konu senedin TTK 688 ve 777. Maddeleri gereğince kambiyo senedi vasfında olmadığından menfi tespit davası olduğu, incelenecek kanun maddelerinin TTK hükümleri olduğu..." gerekçesiyle görevsizlik kararı verilmiştir.İstanbul Anadolu 8. Asliye Ticaret Mahkemesi ise, "... Davacı aleyhine takibe konu edilen senedin kambiyo vasfı olmadığı da belirlenmiştir. O halde davaya bakmakla görevli mahkeme genel görevli Asliye Hukuk Mahkemesidir...." denilmek suretiyle kaşı görevsizlik kararı vermiştir.Dava, takibe konu senedin, kambiyo senedi vasfı taşımaması nedeniyle, takibin iptali ve borçlu olmadığının tespiti talebine ilişkindir. TTK'nın 4/1-a maddesinde, TTK'da öngörülen hususlardan kaynaklanan hukuk davaları, mutlak ticari davalar arasında sayılmıştır.
 Kambiyo senetleri, 6102 sayılı TTK'nın 670 ve devamı maddelerinde düzenlenmiştir. İcra takibinin kambiyo senetlerine mahsus takip olması, bonodaki zorunlu unsurların bulunup bulunmadığı, adi borç senedi olup olmadığının tayin ve tespitinin ticaret mahkemesine ait olması ve menfi tespit isteminin dayanağı olarak temel ilişkiden bağımsız bir şekilde münhasıran senedin kambiyo senedi vasfını haiz olmamasının gösterilmiş olması karşısında mutlak ticari dava niteliğindeki uyuşmazlığın asliye ticaret mahkemesinde görülüp sonuçlandırılması gerekmektedir …
 
@@ -173,6 +175,8 @@ Usûl ve yasaya uygun İstanbul Anadolu .... Asliye Ticaret Mahkemesi'nin ../11/
 
 ## İstanbul BAM 12. HD 2026/686 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204771900)
+
 Dava, bir adet çeke dayalı icra takibine vaki itirazın iptali istemine ilişkindir.
 
 İcra takibine konu bir adet çekin tüm unsurlarını taşıdığı, 30.11.2018 keşide tarihinden itibaren yasal sürede 04.12.2018 tarihinde muhataba ibraz edildiği ,kanuni karşılık tutarının banka tarafından ödenerek kalan kısım için karşılıksız şerhi yazıldığı anlaşılmaktadır.TTK nın 814(1). maddesine göre çekin ibraz süresinin bitiminden itibaren üç yıllık zamanaşımı süresi içinde icra takibine konu edilmesi gerekir.Davacı alacaklı 22.11.2020 tarihinde icra takibi başlatmıştır.Çekin üç yıllık süre içinde takibe konulduğu,zamanaşımına uğramadığı, çekin kambiyo vasfını taşıdığı anlaşılmaktadır.
@@ -185,6 +189,8 @@ Davalılar vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca E
 
 ## Ankara BAM 22. HD 2026/610 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206872500)
+
 Davalı ... İnş. … Ltd.Şti davaya cevap vermemiştir.
 
 …
@@ -196,6 +202,8 @@ Asıl ve birleşen Ankara 13. Asliye Ticaret Mahkemesi’nin 2015/713 esas, Anka
 İhtiyati haciz kararı davalının keşidecisi olduğu çek nedeniyle davacı lehtar lehine verilmiştir. Dava konusu çekin şekil şartlarını taşıdığı, dolayısıyla kambiyo senedi niteliğinde olduğu, bu nedenle yaklaşık ispat ölçütünün sağlandığı anlaşılmaktadır.
 
 ## Kayseri BAM 5. HD 2026/609 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203420500)
 
 Davacı dava dilekçesinde özetle; müvekkilinin aralarındaki güven ilişkisine dayanarak borçlu ...'a 100.000,00 TL borç verdiğini, bu borca karşılık ekte sundukları 100.000,00 TL tutarlı senedin imza edildiğini, davalının senette kefil olduğunu, müvekkilinin davalıya sözlü ve yazılı mesajlar ile borcunu ödemesini talep ettiğini, senette sehven vade tarihi ile ödeme tarihi yanlış yazıldığından ilamsız icra takibi başlattıklarını, itiraz üzerine takibin durduğunu, bu nedenle davalıların Kayseri Genel İcra Dairesinin ... Esas sayılı dosyasına yapmış olduğu itirazın iptaline, takibin devamına, kötü niyetli davalılar aleyhine alacağın %20'sinden az olmamak üzere icra inkar tazminatına hükmedilmesine, yargılama giderleri ile vekalet ücretinin davalılara tahmiline karar verilmesini talep etmiştir.
 

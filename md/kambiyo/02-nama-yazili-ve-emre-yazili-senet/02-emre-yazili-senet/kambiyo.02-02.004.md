@@ -35,6 +35,8 @@ HMK'nın 353/1.b.1 ve İİK'nın 265/son maddeleri uyarınca, ihtiyati hacze iti
 
 ## Diyarbakır BAM 11. HD 2026/400 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203836000)
+
 Davacı vekili; akaryakıt satışına karşılık dava dışı .....Şti. tarafından müvekkili şirket lehine düzenlenen çekin müvekkili şirkete iletilmek üzere tam unvanını bilmedikleri .... İnşaat firması yetkilisine teslim edildiğini, ancak çekin müvekkili şirkete ulaşmadığını, müvekkilince keşideciden alacağın talep edilmesi üzerine çekin kaybolduğunun ortaya çıktığını, çeki elinde bulundurduğunu düşündükleri ....
 
 …
@@ -53,6 +55,8 @@ Davalı vekili; yetkili mahkemenin müvekkilinin ikametgahı itibariyle Diyarbak
 
 ## İzmir BAM 12. HD 2026/130 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191042900)
+
 Dava, kambiyo senetlerine özgü haciz yolu olarak başlatılan Didim İcra Dairesi'nin 2022/1172 Esas sayılı takip dosyasına ilişkin menfi tespit davasıdır.
 
 …
@@ -60,6 +64,8 @@ Dava, kambiyo senetlerine özgü haciz yolu olarak başlatılan Didim İcra Dair
 Somut olayda, Didim İcra Dairesi’nin 2022/1172 Esas sayılı icra takibinin bonoya (emre muharrer senet) dayalı olarak açıldığı anlaşılmakta olup, bonoya ilişkin hükümler 6102 sayılı Türk Ticaret Kanunu’nda düzenlenmiştir. 6102 sayılı Türk Ticaret Kanunu’nun 4. maddesi uyarınca taraflar arasındaki uyuşmazlığın ticaret mahkemesinde görülmesi gerektiği açıktır. Nitekim, benzer bir uyuşmazlıkta Yargıtay 19. Hukuk Dairesi’nin 21/01/2019 tarih ve 2018/3978 Esas, 2019/291 Karar sayılı kararında da 6102 sayılı TTK’nın 702/3 maddesine atıf yapılarak, kambiyo senedinden kaynaklanan uyuşmazlıklarda Asliye Ticaret Mahkemesi’nin görevli olduğuna hükmedilmiştir.
 
 ## Sakarya BAM 7. HD 2025/1707 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177599400)
 
 Davalı sunmuş olduğu cevap dilekçesinde özetle; hakkında açılan işbu davaya öncelikle yetki yönünden itirazda bulunduğunu, gerek işbu davaya esas teşkil eden ve itirazda bulunduğum Gebze İcra Müdürlüğü'nün 2021/31089 E. Sayılı icra takibi, gerekse de işbu dava yetkisiz Mahkeme ve icra dairelerinde ikame edildiğini, nitekim, ikametgah adresinin ... ...
 
@@ -74,6 +80,8 @@ Dava; çekten kaynaklanan alacak için yapılan icra takibine itirazın iptali v
 Bilindiği üzere; çek 6102 sayılı TTK'nın 2. kitabı ile 5941 sayılı Çek Kanunu ve bu Kanun uyarınca çıkarılan tebliğler ile düzenlenen bir kıymetli evraktır. Çek, emre yazılı kıymetli evrak olmasının yanında nama veya hamiline yazılı olarak da düzenlenebilir. Yargıtay içtihatlarında da belirtilmiş olduğu şekilde çek, yasal süresi içinde muhatap bankaya ibraz edilmediğinde 6102 sayılı TTK'nın 796. ve 808. maddeleri gereğince alacaklı müracaat hakkını kaybettiğinden borçlu hakkında kambiyo senetlerine mahsus özel yol ile takip yapılamayacağı gibi, dayanak belge bu hali ile adi havale vasfını taşımakta olup, imzası inkar edilmemiş olduğunda aksinin iddia eden tarafından ispatlanması gereklidir. Bu hali ile çek, çeki elinde bulunduran lehine yazılı delil başlangıcı niteliğindedir. Yani çekin süresinde bankaya ibraz edilmemesi halinde kambiyo hukukundan kaynaklanan haklar yitirilir ancak, arada temel ilişki varsa çeke yazılı delil başlangıcı olarak dayanılabilir ve alacağın varlığı tanık dahil her türlü delil ile ispatlanabilir.
 
 ## Diyarbakır BAM 11. HD 2025/1338 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192591900)
 
 Davacı vekili; müvekkili bankanın ...Şubesi ile ..... Ltd.
 
@@ -96,6 +104,8 @@ Bu bilgiler ışığında somut olay değerlendirildiğinde; dava konusu çekler
 1-) Davacı vekilinin İlk Derece Mahkemesinin yukarıda anılan kararına yönelik istinaf başvurusunun 6100 sayılı HMK'nın 353(1)-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2025/703 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1139202200)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilin, eşi ile adli bir olay yaşamış olup eşini öldürdüğü iddiasıyla yargılandığını, müvekkilinin, yaşadığı olay akabinde intihara teşebbüs ettiğini ve tüfekle kendisine ateş ettiğini, ölümcül yaralanma sebebi ile müvekkilin, aylarca polis nezaretinde yoğun bakımda ve önce ... Hastanesinde, oradan nakil ile ...
 
@@ -141,6 +151,8 @@ Eğer bononun vade tarihinde tahrifat varsa tahrifattan önceki tarih vade tarih
 
 ## İstanbul BAM 13. HD 2024/1763 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1088254300)
+
 Ancak rehinin tutarı borcu ödemeğe yetmezse alacaklı kalan alacağını iflas veya haciz yoliyle takip edebilir. (Ek Fıkra: 21/2/2007-5582/1 md) 2499 sayılı Sermaye Piyasası Kanununun 38/A maddesinin birinci fıkrasında tanımlanan konut finansmanından kaynaklanan rehinle temin edilmiş alacaklar ile Toplu Konut İdaresi Başkanlığının rehinle temin edilmiş alacaklarının takibinde, rehnin paraya çevrilmesi yoluyla takip yapılabilir veya haciz yoluna başvurulabilir.Police ve emre muharrer senetlerle çekler hakkındaki 167 nci madde hükmü mahfuzdur.İpotekle temin edilmiş faiz ve senelik taksit alacaklarında, alacaklının intihabına ve borçlunun sıfatına göre, rehinin paraya çevrilmesi veya haciz yahut iflas yollarına müracaat Olunabilir." Hükmünün düzenlendiğini, İİK da yer alan 167. madde düzenlemesinde;
 "Alacağı çek, poliçe veya emre muharrer senete müstenit olan alacaklı, alacak rehinle temin edilmiş olsa bile, bu bölümdeki hususi usullere göre haciz yolu ile veya borçlu iflasa tabi şahıslardan ise iflas yolu ile takipte bulunabilir.Alacaklı, takip talebinde 58 inci maddedeki hususlardan başka iflasa tabi borçlusu aleyhine haciz ve iflas yollarından hangisini istediğini bildirmeğe ve takip talebine kambiyo senedinin aslını ve borçlu adedi kadar tasdikli örneğini eklemeğe mecburdur. " denilmektedir.İİK madde 45'e göre, asıl kredi borçlusundan takip tarihinde ipotek limitini aşan alacak tutar üzerinden, müteselsil kefilin borçtan sorumluluğu TBK da yer alan kefalet ilişkisinden kaynaklandığından, müteselsil kefil hakkında alacağın tamamı üzerinden Sayın Mahkeme nezdindeki davaya konu olan ... sayılı dosyası üzerinden genel haciz yolu ile icra takibi başlatıldığını, İş bu takibin yasal düzenlemelere uygun olduğu yönünde, istikrar kazanan Yargı Kararlarının aşağıda sunulduğunu, 12. HD., E. 2020/6650 K. 2021/2923 T.
 
@@ -149,6 +161,8 @@ Ancak rehinin tutarı borcu ödemeğe yetmezse alacaklı kalan alacağını ifla
 HÜKÜM:Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6100 Sayılı HMK' nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2024/1660 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1113662600)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili hakkında Eskişehir 4.İcra Müdürlüğünün 2018/2017 Esas sayılı dosyasından yapılan kambiyo takibinin dayanağı olan 05.02.2018 vadeli 42.500,00 TL bedelli bononun davalı bankaya verilen teminat senedi niteliğinde olduğunu, teminat koşullarının gerçekleşmediğini, bonoda esas borçlu olan ...'nun kullandığı kredi ile ilgili sözleşmede müvekkilinin imzasının bulunmadığını, takipte genel kredi sözleşmesine de atıf yapılmadığını, teminat koşulunun gerçekleşmemiş olduğunu, aksi olsa da bononun kayıtsız şartsız borç ikrarı niteliğinde olmadığını iddia ederek Eskişehir 4.İcra Müdürlüğünün 2018/2017 Esas sayılı takibinin dayanağı olan 05.02.2018 vadeli 42.500,00 TL bedelli bonodan müvekkilinin borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
 
@@ -184,6 +198,8 @@ Buna göre temlik cirosu ile senedin mülkiyetinin ve senedin içerdiği hakkın
 Rehin cirosu, poliçeye ilişkin hükümler kapsamında 6102 sayılı Kanun'un 689 uncu maddesinde düzenlenmiştir. Bononun niteliğine aykırı düşmemek koşuluyla uygulanacak poliçe hükümlerinin sayıldığı 6102 sayılı Kanun'un 778 inci maddesinde aynı Kanun'un 689 uncu maddesine atıfta bulunulduğu için bononun da rehin cirosuyla devri mümkündür. Buna karşılık çeke uygulanacak poliçe hükümlerinin sayıldığı 6102 sayılı Kanun'un 818 inci maddesinde aynı Kanun'un 689 uncu maddesine atıfta bulunulmadığı için çekte rehin cirosu mümkün değildir. Bunun en önemli nedeni görüldüğünde ödenmesi gereken ve kısa ibraz sürelerine tâbi olan çekin bir ödeme aracı olmasıdır (Yargıtay Hukuk Genel Kurulunun 09.12.2021 tarihli ve 2017/(19)11-831 E., 2021/1622 K. sayılı kararı).
 
 ## İstanbul BAM 14. HD 2024/1492 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1088044000)
 
 Dava, İİK'nın72/2. maddesi gereğince, ticari satımın avansı olarak verilen çekler karşılığı mal verilmediği ve çeklerin bedelsiz kaldığı iddiasıyla menfi tespit talebine ve çeklerin hükümsüz olduğunun tespiti talebine ilişkindir. İlk derece mahkemesince yapılan yargılama sonucunda, davanın davalılardan ... Ltd Şirketi yönünden kabulüne, davalı ... Bankası AŞ yönünden reddine karar verilmiş; bu karara karşı, davacı vekilince, yasal süresi içinde istinaf başvurusunda bulunulmuştur. İstinaf incelemesi, HMK'nın 355. maddesi uyarınca, ileri sürülmüş olan istinaf nedenleriyle ve kamu düzeni yönüyle sınırlı olarak yapılmıştır. Davacı ile davalılardan ...Ltd. Şirketi arasında, dava konusu iki adet çekin davacı tarafça davalılardan ... Ltd Şirketi'ne avans çeki olarak verildiği, söz konusu çeklerin davalı şirket tarafından davalı bankaya kredi kullanımı karşılığında ciro edildiği konularında, bu iki taraf arasında herhangi bir uyuşmazlık mevcut değildir.
 Uyuşmazlık, bedelsizlik definin davalı bankaya karşı ileri sürülüp sürülemeyeceğine ve davalı banka aleyhindeki davanın reddine dair verilen kararın usul ve yasaya uygun olup olmadığına ilişkindir.Dosya kapsamından, davacı tarafça ... bank ... Caddesi Şubesindeki çek hesabından 10.03.2019 tarihinde ve 10.04.2019 tarihinde her biri 100.000,00 TL olmak üzere iki adet çekin davalılardan ... Ltd Şirket adına emrine olarak düzenlendiği, davalı şirket tarafından çekin ciro edildiği ve çekin davalı bankaya geçmiş olduğu, banka tarafından çeklerin 10.04.2019 tarihinde ... Bankası Tavukçuyolu Şubesine takasa sunulduğu, çek hesabının davacıya ait olduğu, mahkeme yazısına istinaden çek bedellerinin ödenmediği anlaşılmaktadır. 10.08.2018 tarihli adi yazılı şekilde düzenlenen "Protokoldür" başlıklı sözleşmenin davalı ...Şirketi ile davacı ...

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2021/3296 E., 2023/5663 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1000965300)
+
 İstanbul Büyükşehir Belediye Meclisinin … tarihli … sayılı kararıyla kabul edilen 1/5000 ölçekli Ümraniye İlçesi …, …, …, …, …., Parseller ve … Mahalleleri Kısmi Revizyon Nazım İmar Planının İstanbul ili, Ümraniye ilçesi, … Mahallesi, … ada … ve … parsel sayılı taşınmazlara ilişkin kısmının iptali istemiyle açılmıştır.
 
 …
@@ -43,6 +45,8 @@ Yukarıya alıntılanan mevzuat hükümlerine göre nazım ve uygulama imar plan
 Davanın yukarıda özetlenen gerekçeyle davanın reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun davanın süre aşımı nedeniyle reddi gerektiği gerekçesiyle reddi yolundaki temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…
 
 ## Danıştay 6. D. 2020/4584 E., 2022/10765 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/889848000)
 
 Çanakkale ili, Merkez, ... Mahallesi, kıyı kesimine ilişkin 1/5000 ölçekli nazım imar planı notları değişikliğinin kabulüne yönelik ... tarih ve ... sayılı Çanakkale Belediye Meclisi kararının iptali istenilmiştir.
 
@@ -68,6 +72,8 @@ Mahkeme kararının redde ilişkin kısmına yönelik olarak yapılan davacını
 
 ## Danıştay 6. D. 2020/6182 E., 2022/9320 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859085600)
+
 Ankara ili, Çankaya ilçesi, … Mahallesi, … ada … ve …parsel sayılı taşınmazlara yönelik 1/5000 ölçekli nazım ve 1/1000 ölçekli uygulama imar planı değişikliğinin onaylanmasına ilişkin Ankara Büyükşehir Belediye Meclisinin … tarih ve … sayılı kararının iptali istenilmiştir.
 
 …
@@ -90,6 +96,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2019/14223 E., 2022/8906 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885935200)
+
 Resmi kurum alanının erişilebilirlik yönünden yer seçim kararının uygun olmadığı, ayrılan 10 ve 15 metrelik taşıt yollarının genişliğinin söz konusu işlevin ihtiyacını karşılamaya yeterli olmadığı, imar mevzuatına aykırı şekilde çıkmaz yollar oluşturulduğu, alanın kuzeyinin TSK Ormanı olarak ağaçlandırıldığı, bitişinde 1. derece tarihi ve doğal sit alanı olduğu, yapılaşmaya açılması yerine ağaçlandırılacak alan olarak belirlenmesinin şehircilik ilkelerine, planlama esaslarına ve kamu yararına daha uygun olacağı, taşınmazların önceki imar planlarında askeri alan kullanımına ayrıldığı ve Milli Savunma Bakanlığına tahsisli olduğu halde, imar planı değişikliği yapılırken anılan Bakanlığın görüşünün alınmadığı, yine kısmen 1. derece doğal ve tarihi sit alanı olan uyuşmazlığa konu alanda ifraz işlemi yapılarak dava konusu parsellerin oluşturulduğu, ifraz işlemleri aşamasında Ankara I Numaralı Kültür ve Tabiat Varlıklarını Koruma Kurulunun görüşü alındığı halde, imar planlarının onayı aşamasında ilgili Kurulun görüşünün alınmadığı ileri sürülmektedir.
 
 …
@@ -104,6 +112,8 @@ Dava konusu 1/100.000 ölçekli çevre düzeni planı değişikliğinin oyçoklu
 
 ## Danıştay 8. D. 2019/125 E., 2022/5727 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/938704400)
+
 Öncelikle, usule ilişkin olarak, davanın süresinde açılmadığı ileri sürülmüştür.
 
 …
@@ -112,6 +122,8 @@ Davacılar tarafından dava konusu Yönetmelik ekinde yer alan düzenleme nedeni
 Kaynak koruma alanı zonlara ayırma esasları ve bu zonlarda alınması gereken tedbirler Ek-8’de yer almaktadır." düzenlemesi ile yine aynı maddenin 5. fıkrasında "Koruma Alanları Etüt Raporunda belirlenmiş olan koruma alan sınırlarının, mevcut imar planı içerisine düşen kısımları plan üzerine işlenir." düzenlemesi uyarınca, termal turizm merkezlerinde yapılacak imar planlarında jeotermal kaynağın koruma sınırlarına imar planında yer verilerek, rezervuarın korunmasının amaçlandığı, yine Yönetmeliğin dava konusu edilen kısmının düzenleniş amacının, jeotermal kaynağın kirlenmesini ve zarar görmesini önlemek için birtakım yapılaşmaya ilişkin kısıtlamalar getirilmesine ilişkin olduğu, sadece belirli şartlar dahilinde sınırlı olarak belirli yapılara izin verilmesine ilişkin kurallar getirdiği anlaşıldığından, iptali istenen "umumi amaçlara yönelik termal turizm ve sağlık tesislerinin yapılmasına" ilişkin düzenlemede hukuka aykırılık görülmemiştir.
 
 ## Danıştay 6. D. 2022/805 E., 2022/4969 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/799105000)
 
 3194 sayılı Kanunun 9. maddesinin 2. fıkrasında, Özelleştirme Yüksek Kurulunun plan yapma yetkisinin 5 yılla sınırlandırılmadığı, aksine Kurul tarafından onaylanan planlarla taşınmazlara verilen fonksiyonların 5 yıl süreyle ilgili belediyelerce değiştirilemeyeceği hususunda sınırlama getirildiği, 3194 sayılı Kanunun 9. maddesinin 2. fıkrasında, özelleştirme kapsamına alınan taşınmazlardan belediye ve mücavir alan sınırları içinde kalanlara ilişkin, aynı Kanunun Ek-3 maddesinde de belediye ve mücavir alan sınırları dışında kalanlara ilişkin düzenlemeler getirildiği, bu nedenle somut uyuşmazlıkta 3194 sayılı Kanunun Ek-3 maddesinin uygulanamayacağı, Özelleştirme Yüksek Kurulu tarafından onaylanan 1/5000 ölçekli nazım imar planı değişikliğinin halen yürürlükte olduğu, bu plan doğrultusunda 1/1000 ölçekli uygulama imar planı değişikliğinin de aynı idare tarafından yapılması gerektiği, aksi kabulün özelleştirme kapsamına alınan taşınmazlara ilişkin kanunla öngörülen özel düzenlemelerin amacına aykırı olacağı, 2001 yılında özelleştirme kapsamına alınan taşınmazların planlama sürecini yaklaşık 19 yıldır bizzat yürüten davalı idarenin, bu aşamada belediye hizmet alanı işlevinin
 somutlaştırılmasına dair 1/1000 ölçekli uygulama imar planı değişikliğini de yetkide ve usulde paralellik ilkesi gereğince bizzat yapması gerektiği, yine 2577 sayılı Kanunun 28. maddesi doğrultusunda, yargı kararının gereğini uygulamakla yükümlü olan idarenin belediyeler değil Özelleştirme İdaresi Başkanlığı olduğu, diğer taraftan Özelleştirme Yüksek Kurulunun plan yapma yetkisinin devirden itibaren 5 yıl olduğu varsayılsa bile, davacıya 22.11.2013 tarihinde devredilen taşınmazda, yargı kararları nedeniyle yaklaşık 3 yıl süreyle inşaat yapılamadığından, tarafların iradesi dışında gelişen bu bekleme süresinin 5 yıllık plan yapma süresine ilave edilmesi gerektiği, ileri sürülmektedir.
@@ -132,12 +144,16 @@ Dosyanın incelenmesinden, 22/11/2013 tarihinde devri gerçekleştirilerek özel
 
 ## Danıştay 13. D. 2022/4452 E., 2022/4238 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/872793400)
+
 Dosyanın incelenmesinden, dava dilekçesinin "Dava Konusu" ile "Sonuç ve İstem" başlıklı kısımlarında, ekli listede belirtilen taşınmazların ve üzerilerinde bulunan yapıların (varlıkların) özelleştirme kapsam ve programına alınmasına ilişkin 09/07/2021 tarih ve 4264 sayılı Cumhurbaşkanı kararının İzmir ili, Seferihisar ilçesi, … Mahallesi, … ada, … parselde bulunan taşınmaz yönünden iptalinin istenildiği, ancak dava dilekçesinin içeriği incelendiğinde vakıalar ve hukukî sebeplere ilişkin açıklamalar yapılırken sürekli ve tutarlı şekilde davanın konusundan "plan değişiklikleri" olarak bahsedildiği, "dava konusu 1/5.000 ölçekli Nazım İmar Planı Değişikliği ve 1/1.000 ölçekli Uygulama İmar Planı Değişikliğinin kamu yararına, planlama esaslarına ve şehircilik ilkelerine aykırı olduğu" iddiaları ile bu iddialara ilişkin hukukî gerekçelendirmelere yer verildiği, dava dilekçesinin bütünündeki hukuka aykırılık iddialarının dava konusu taşınmaza ilişkin imar planı değişikliklerine yönelik olduğu, dilekçede taşınmazın özelleştirme kapsam ve programına alınmasının hukuka aykırı olduğuna ilişkin herhangi bir iddia ve gerekçelendirme bulunmadığı anlaşılmaktadır.
 
 3194 sayılı İmar Kanunu'nun Ek 3. maddesi uyarınca, Özelleştirme Yüksek Kurulu'nun (Cumhurbaşkanı'nın) özelleştirme programına alınan arsa ve arazilere yönelik olarak yapılan imar planı ile değişikliklerini onaylama yetkisinin bulunduğu, buna göre, özelleştirme programına alınma işleminin söz konusu plan yapma yetkisinin dayanağı olduğu, özelleştirme programından çıkarılan veya özelleştirme programına alınmasına ilişkin işlemler yargı kararıyla hukuka aykırı bulunan taşınmazlar yönünden özel statüleri gereğince Özelleştirme Yüksek Kurulu (Cumhurbaşkanı)'nca tesis edilmiş olan planlama işlemlerinin de hukukî dayanağının ortadan kalkmış olacağı, öte yandan, bunun tam tersinin söz konusu olmadığı, başka bir anlatımla Özelleştirme Yüksek Kurulu'nun planlama yetkisi taşınmazın özelleştirme programına alınmasının bir nedeni değil sonucu olduğundan, özelleştirme programında bulunan taşınmazlara yönelik Özelleştirme İdaresi Başkanlığı'nca hazırlanıp Cumhurbaşkanı'nca onaylanan imar planlarına veya değişikliklerine ilişkin hukuka aykırılık iddialarının, planın veya değişikliklerin hukuka aykırı olduğu tespit edilse dahi yeniden plan yapma imkânı bulunduğu da göz önüne alındığında, anılan
 taşınmazların özelleştirme programına alınmasına herhangi bir engel teşkil etmeyeceği açıktır. Bu bağlamda, salt imar planlarında yapılan değişiklere yönelik olarak ileri sürülen hukuka aykırılık iddialarının, taşınmazın özelleştirme programına alınmasına ilişkin idarî işlemleri kusurlandırmayacağı ve bu işlemlere karşı açılan davanın hukukî sebebi olarak kabul edilemeyeceği sonucuna ulaşılmaktadır.
 
 ## Danıştay İdare Dava Daireleri Kurulu 2021/3624 E., 2022/2139 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/814460500)
 
 03/07/2017 tarih ve 30113 sayılı Resmi Gazete'de yayımlanan Planlı Alanlar İmar Yönetmeliği'nin 4. maddesinin 1. fıkrasının (d), (ü), (ğğ), (tt), (rrr), (vvv-1), (bbbb), (vvvv-2), (zzzz) bentlerinin, 5. maddesinin 5 ve 17. fıkralarının, 7. maddesinin 12. fıkrasının, 8. maddesinin 1 ve 6. fıkralarının, 9. maddesinin, 19. maddesinin 1. fıkrasının (c), (ç), (d), (e), (h) ve (ı) bentleri ile (f) bendinin 1 ve 2. alt bentlerinin, (ğ) bendinin 2 ve 4. alt bentlerinin, 20. maddesinin 1. fıkrasının, 24. maddesinin 1. fıkrasının, 26. maddesinin 1. fıkrasının (a), (b) ve (c) bentlerinin, 27. maddesinin 1. fıkrasının (c) bendinin, 28. maddesinin, 44. maddesinin, 47. maddesinin 1. fıkrasının (d) bendinin, 48. maddesinin 1 ve 5. fıkralarının, 51. maddesinin 1. fıkrasının, 54. maddesinin 7. fıkrasının, 57. maddesinin 18 ve 19. fıkralarının, 62. maddesinin 1, 2 ve 3. fıkralarının, 66. maddesinin 5. fıkrasının, 68. maddesinin 9. fıkrasının, 69. maddesinin 1, 6 ve 7. fıkralarının ve geçici 3. maddesinin iptali istenilmiştir.
 
@@ -150,6 +166,8 @@ Bu durumda, dava konusu Yönetmeliğin 5. maddesinin, aynı Yönetmeliğin 69. m
 Danıştay Altıncı Dairesinin temyize konu 03/02/2021 tarih ve E:2017/4783, K:2021/1096 sayılı kararının, 03/07/2017 tarih ve 30113 sayılı Resmi Gazete'de yayımlanan Planlı Alanlar İmar Yönetmeliği'nin temyize konu diğer düzenlemeleri yönünden ONANMASINA …
 
 ## Danıştay 6. D. 2016/4761 E., 2021/11912 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/730226300)
 
 Dava konusu İzmir-Manisa Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planının, aşağıda ayrıntısı yazılı itirazlar ile şehircilik ilkeleri, planlama esasları ve kamu yararına aykırı olduğundan iptali gerektiği iddia edilmektedir.
 
@@ -170,6 +188,8 @@ planlama yaklaşımlarından olan bölgeleme ve kademelenme ile de bağdaştığ
 
 ## Danıştay 6. D. 2021/9258 E., 2021/10949 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/717085500)
+
 Antalya İli, Serik İlçesi, Belek Turizm Merkezi içerisinde yer alan … ada, … parsel sayılı taşınmaza ilişkin Kültür ve Turizm Bakanlığı Plan İnceleme ve Değerlendirme Kurulunun … tarih ve … sayılı kararı ile uygun bulunarak, 2634 sayılı Turizmi Teşvik Kanununun 7. maddesi uyarınca Kültür ve Turizm Bakanlığı tarafından 05.05.2021 tarihinde resen onaylanan 1/5000 ölçekli nazım ve 1/1000 ölçekli uygulama imar planı değişikliklerinin iptali ve yürütmenin durdurulması istenilmektedir.
 
 …
@@ -177,6 +197,8 @@ Antalya İli, Serik İlçesi, Belek Turizm Merkezi içerisinde yer alan … ada,
 Bu durumda, 2634 sayılı Turizmi Teşvik Kanununun 7. maddesi uyarınca Kültür ve Turizm Bakanlığınca resen onaylanan dava konusu 1/5000 ölçekli nazım ve 1/1000 ölçekli uygulama imar planı değişiklikleri, ilk derece mahkemesi olarak Danıştay'ın karara bağlayacağı işlemlerin tahdidi şekilde sayıldığı 2575 sayılı Kanun'un 24. maddesi kapsamında yer almadığından, uyuşmazlığın görüm ve çözümü görevi, 2576 sayılı Kanun'un 5. maddesi uyarınca idare mahkemelerine ait bulunmaktadır.
 
 ## Danıştay 6. D. 2018/1025 E., 2021/9591 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/697237100)
 
 Nevşehir ili, Ürgüp ilçesi, … Mahallesi, … ada, …parsel sayılı taşınmazın da bulunduğu alanda 644 sayılı KHK'nın 13/A maddesi uyarınca Çevre ve Şehircilik Bakanlığının … tarih ve …sayılı kararı ile onaylanan Kapadokya Kültür ve Turizm Koruma ve Gelişim Bölgesi ile Göreme Tarihi Milli Parkı içerisinde yer alan Nevşehir ili, Ürgüp ilçesi eski yerleşim alanlarını kapsayan alana ait 1/25.000 ölçekli Ürgüp Çevre Düzeni Planı Değişikliğinin, 1/5000 ölçekli Ürgüp Koruma Amaçlı Nazım İmar Planının ve 1/1000 ölçekli Ürgüp Koruma Amaçlı Uygulama İmar Planının iptali istenilmektedir.
 
@@ -198,6 +220,8 @@ Mahkemece hükme esas alınan bilirkişi raporunun inceleme ve değerlendirmeler
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi … İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2018/4068 E., 2021/5236 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/676718300)
 
 …
 

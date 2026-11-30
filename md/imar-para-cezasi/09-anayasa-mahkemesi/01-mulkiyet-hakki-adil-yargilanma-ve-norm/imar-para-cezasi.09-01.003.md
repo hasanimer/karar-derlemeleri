@@ -77,6 +77,8 @@ Davacı tarafından; 2863 sayılı Kültür ve Tabiat Varlıklarını Koruma Kan
 
 ## Danıştay 13. D. 2024/401 E., 2025/1172 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1144973200)
+
 Davacı bağımsız denetim kuruluşu tarafından gerçekleştirilen ... Sanayi Anonim Şirketinin (...) 01/01/2018-31/12/2018 hesap dönemine ait finansal tablolarına yönelik yürütülen bağımsız denetim çalışmalarının kalite güvence sistemi incelemeleri kapsamında Kurum uzmanınca incelenmesi sonucunda düzenlenen ... tarih ve ... sayılı inceleme raporunda tespit edilen mevzuata aykırılıklara istinaden davacıya "Uyarı" ve "95.769,00-TL idari para cezası" uygulanmasına ilişkin Kamu Gözetimi Muhasebe ve Denetim Standartları Kurulunun (Kurul) ... tarih ve ... sayılı kararının iptali istenilmiştir.
 
 …
@@ -103,6 +105,8 @@ kamu yararı ile başvurucunun mülkiyet hakkının korunması arasındaki adil 
 Davanın reddine ilişkin İdare Mahkemesi kararına ilişkin yapılan istinaf başvurusunun uyarı yaptırımına yönelik olarak reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararında, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde sayılan bozma nedenlerinden hiçbirisi bulunmadığından, anılan kararın yukarıda belirtilen GEREKÇEYLE ONANMASINA …
 
 ## Danıştay 13. D. 2019/3212 E., 2024/5377 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1142397800)
 
 Davacı şirketin kendisine yapılan tesis paylaşımı başvurularına yönelik bazı uygulamaları ile sözleşme yapmayı reddetmek suretiyle 4054 sayılı Rekabetin Korunması Hakkında Kanun'un 6. maddesini ihlal ettiğinden bahisle 33.983.792,76-TL idari para cezası verilmesine ve paylaşım taleplerinin parçalı güzergah ile karşılanabilmesinin mümkün olduğu durumların tesis paylaşımı talep eden teşebbüsler lehine düzenlenmesi yönünde görüş gönderilmesine ilişkin ... tarih ve ... sayılı Rekabet Kurulu (Kurul) kararının iptali istenilmiştir.
 
@@ -143,6 +147,8 @@ Dolayısıyla işgal edilen Hazine taşınmazının satın alınamamasına rağm
 
 ## Danıştay 13. D. 2022/3763 E., 2024/2294 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107623700)
+
 Dava konusu karar ve talimatların orman ve mera alanlarında bulunan yapılar için alınan yapı kayıt belgelerine istinaden elektrik ve doğalgaz bağlatma taleplerinin kabulüne ilişkin olduğu, bu doğrultuda ülke genelinde uygulamaya geçildiği, Tarım ve Orman Bakanlığı'nın 21/01/2019 tarih ve 3807618 sayılı yazısı ile Mera Kanunu kapsamında kalan alanlarda yapı kayıt belgesi düzenlenmemesi gerektiği, bu alanlarda yapılan yapıların işgal ve tecavüz olarak değerlendirilerek ilgili mevzuatınca suça konu olacağının bildirildiği, Mera Kanunu uyarınca mera tahsis değişikliği yapılmadan mera alanının kullanımının mümkün olmadığı, bu nedenle davalı Bakanlıkların karar ve talimatlarının hukuka aykırı olduğu, "Yapı Kayıt Belgesi Verilmesine İlişkin Usul ve Esaslar" başlıklı Tebliğin 6. ve 7. maddelerinin iptali ile söz konusu Tebliğin dayanağı olan 3194 sayılı İmar Kanunu'na eklenen Geçici 16. maddesinin Anayasa'ya aykırı olduğundan bahisle iptali için Anayasa Mahkemesi'ne başvurulması istemli açılan davada, Danıştay Savcısının taleplerin kabulü yolundaki görüşüne rağmen davanın Danıştay Altıncı Dairesi'nin 03/12/2020 tarih ve E:2019/17473, K:2020/12030 sayılı kararıyla reddedildiği, davalı
 Bakanlıkların hiç vakit kaybetmeden işe koyulduğu, ancak gerek Danıştay kararı gerekse de Tarım ve Orman Bakanlığı görüşü dikkate alındığında 3194 sayılı Kanun'un Geçici 16. maddesinin mera ve ormanlara uygulanmasının mümkün olmadığı, bu nedenle dava konusu işlemlerin iptali gerektiği, zira bu talimatların uygulanması ile özel kanunların hiçe sayıldığı ve kaçak yapı sahiplerine imar affı getirilerek kazanılmış hak oluşturulduğu; ehliyet yönünden, kendilerinin alanına ilişkin tek meslek odası olduğu, üyelerinin tüm toplumsal, ekonomik ve mesleki sorunları ile doğrudan ilgilenmekle ve ülkemizin tarımsal kaynaklarının, topraklarının korunması için gereken her türlü girişimde bulunmakla yükümlü olduğu, sair mevzuatta bu hususlarda ziraat mühendislerine yetki ve görev verildiği, toprakların kaybına neden olacak her türlü düzenlemenin karşısında olunduğu ileri sürülmektedir.
 
@@ -163,5 +169,7 @@ Bu itibarla 6831 sayılı Kanun’a göre ormanlarda yapılaşma yasağının bu
 Dava konusu işlemlerin İPTALİNE …
 
 ## Danıştay 10. D. 2020/4913 E., 2024/1896 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1084047200)
 
 Davacı tarafından; 04/07/2019 tarih ve 7181 sayılı Kanun'un 21. maddesiyle 5403 sayılı Toprak Koruma ve Arazi Kullanımı Kanunu'na eklenen Geçici 6. maddenin Anayasa'ya aykırı olduğu ileri sürülmüş ise de; anılan hükmün, yine 7181 sayılı Kanunla 3194 sayılı İmar Kanunu'nun 8. maddesinin 1. fıkrasına eklenen (c) bendinde yer alan tarım arazilerinin amaç dışı kullanım yasağının istisnalarını (yasak kapsamı dışında kalan halleri) düzenlediği ve söz konusu düzenlemede 5403 sayılı Kanun'un yürürlüğünden önce tarım dışı amaçla kullanımı onaylanıp kesinleşen alanların istisna kapsamına alınmak suretiyle yasaların geriye yürümezliği, kazanılmış hak ile hukuki güvenlik prensiplerinin gözetildiği, bu haliyle anılan hükümde Anayasa'ya aykırılık bulunmadığı sonucuna varılmıştır.

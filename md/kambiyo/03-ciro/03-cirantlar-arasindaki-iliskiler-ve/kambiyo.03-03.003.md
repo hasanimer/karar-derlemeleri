@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 12. HD 2016/25492 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/331043200)
+
 Alacaklı tarafından bir adet çeke dayalı olarak kambiyo senetlerine özgü haciz yolu ile başlatılan icra takibinde borçlunun, sair itirazları ile birlikte, ciro imzasına ve borca itiraz ettiği, mahkemece verilen imzaya itirazın reddine dair kararın borçlu tarafından temyiz edilmesi üzerine Dairemizce; borçluya karşı müracaat sorumlusu durumunda olan lehtarın çeki ciro yolu ile devraldıktan sonra gerek kendisinin gerekse çeki ciro yoluyla devrettiği diğer cirantaların lehtarın sorumlu olduğu kimselere müracaat borçlusu olarak başvurmasının mümkün olmadığı belirtilerek muteriz borçlu hakkındaki takibin İİK'nun 170/a maddesi gereğince re'sen iptaline karar verilmesi gerektiği gerekçesi ile mahkeme kararının bozulduğu görülmüştür.
 
 …
@@ -29,6 +31,8 @@ Alacaklı tarafından bir adet çeke dayalı olarak kambiyo senetlerine özgü h
 SONUÇ : Alacaklının karar düzeltme isteminin kabulü ile Dairemizin 07.03.2016 tarih ve 2015/29976 E.- 2016/6405 K. sayılı bozma ilamının kaldırılmasına …
 
 ## Yargıtay 12. HD 2016/20497 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/273945900)
 
 Alacaklı hamil, anılan madde koşullarında protesto keşide etmeksizin, lehtar ve cirantayı takip edemez. Bir başka ifade ile senedi düzenleyen protesto edilmediği için hamil, lehtar ve cirantaya karşı müracaat hakkını kaybeder. İİK.nun 170/a-2. maddesi gereğince, icra mahkemesince alacaklının, kambiyo hukuku mucibince takip hakkının bulunup bulunmadığı re'sen araştırılmak zorundadır.
 
@@ -38,6 +42,8 @@ SONUÇ : Borçlunun karar düzeltme isteminin kabulü ile Dairemizin 01.10.2015 
 
 ## Yargıtay 12. HD 2016/16221 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/228049300)
+
 Takip dayanağı çeklerin keşide tarihi itibariyle uygulanması gereken 6762 sayılı TTK'nun 708/1. maddesi gereğince, bir çek, keşide edildiği yerde ödenecekse on gün; keşide edildiği yerden başka bir yerde ödenecekse bir ay içinde muhataba ibraz edilmelidir. Aynı Kanun'un 720. maddesine göre ise; çekin süresinde muhatap bankaya ibraz edildiği, muhatap tarafından ibraz günü de gösterilmek suretiyle çekin üzerine yazılmış olan tarihli bir beyanla tespit edildiği takdirde, hamil; cirantalar, keşideci ve diğer çek borçlularına karşı müracaat haklarını kullanabilir.
 
 …
@@ -45,6 +51,8 @@ Takip dayanağı çeklerin keşide tarihi itibariyle uygulanması gereken 6762 s
 SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2016/14809 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/222507600)
 
 6102 sayılı TTK.'nun 778 (1)/d maddesi yolması ile bonolar hakkında uygulanması gereken aynı Kanun'un 714 (3). ve 730 (/1)b. maddeleri uyarınca, belirli bir günde veya düzenleme gününden ya da görüldükten belirli bir süre sonra ödenmesi şartını içeren bir bonoya dayanarak hamilin lehtara ve cirantalara müracaat edebilmesi, ödeme gününü takip eden iki iş günü içinde senet keşidecisinin protesto edilmesine bağlıdır. Alacaklı hamil, anılan madde koşullarında protesto keşide etmeksizin, lehtar- birinci ciranta ve 2. ciranta olan muteriz borçluları takip edemez. Zira, keşideci protesto edilmediği için lehtar ve cirantalara karşı müracaat hakkını kaybeder.
 
@@ -56,6 +64,8 @@ SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukar
 
 ## Yargıtay 12. HD 2016/14807 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/222507100)
+
 Takip dayanağı bononun tanzim tarihi itibariyle yürürlükte olup, olayda uygulanması gereken mülga 6762 sayılı TTK.nun 690. maddesi göndermesi ile bonolarda da uygulanması gereken TTK’nun 642. madde hükmü gereğince ödememe protestosunun muayyen müddet içinde keşide edilmesi hamilin (keşideci hariç) sorumlulara müracaatı için şarttır. Kanuni süre içinde ödememe protestosu keşide etmeyen hamil lehtar ciranta da dahil olmak üzere müracaat hakkını kaybeder. Bu süre hak düşürücü nitelikte olduğundan mahkemece re’sen nazara alınır. Alacaklının genel haciz yolu ile takip yapması halinde dahi bu kural geçerlidir.
 
 …
@@ -64,6 +74,8 @@ SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukar
 
 ## Yargıtay 12. HD 2016/7399 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/221187500)
+
 Borçluların ciro silsilesine yönelik itirazlarına gelince; lehdarın cirosundan sonra senedi devralan hamiller yetkili hamil olurlar. Borçluya karşı müracaat borçlusu durumunda olan lehtarın ciro yoluyla bonoyu eline geçirmesi halinde TTK'nun 681/3. maddesi gereğince yeniden tedavüle koyarak başkasına ciro etmesi mümkün ise de, bu şekilde ciro yoluyla bonoyu devraldıktan sonra sorumlu olduğu kişiye karşı başvurması mümkün değildir. Zira, geriye dönüş cirosuyla bonoyu devralan lehtarın durumu, bonoyu devretmeden önceki durumda olup bu durumda kendisinden önceki cirantaya başvurma imkanı yoktur.
 
 …
@@ -71,6 +83,8 @@ Borçluların ciro silsilesine yönelik itirazlarına gelince; lehdarın cirosun
 SONUÇ : Borçluların temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 11. HD 2016/4714 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/221519200)
 
 Davacı vekili, müvekkilinin dava dışı cirantadan alacağı karşılığında almış olduğu, keşidecisi dava dışı şirket olan 18.06.2009 keşide tarihli davalı ... ...'ye ait çeki 18.06.2009 tarihinde ... ... Şubesi'ne ibraz ettiğini, çekin çalıntı olduğundan bahisle davalı ... tarafından çeke el konulduğunu, müvekkiline çek hakkında uzunca bir süre hiçbir bilgi verilmediğini, 06.07.2011 günü çekin akıbetini öğrenmek üzere davalı ... ...
 
@@ -90,6 +104,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 12. HD 2016/4352 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/218069500)
+
 Somut olayda, takibe konu üç adet senetden doğan alacak sebebiyle keşideciye protesto çekilmeden takibe başlanılmış olduğu, bu durumda alacaklı hamilin senedin lehdarı ve 2. cirantası olan borçlulara karşı müracaat hakkını kaybettiği anlaşılmaktadır. Bu durumda, müracaat hakkını kaybeden alacaklının anılan senetlere dayanan takibinin mahkemece İİK'nun 170/a-2. maddesi uyarınca iptali gerekir. Ancak, anılan maddede tazminat ve para cezası öngörülmediğinden takibin iptali halinde alacaklının %20 oranda tazminat ve %10 oranında para cezası ile sorumlu tutulmasına karar verilmez. Mahkemece borçluların tazminat isteminin bu gerekçeyle reddi gerekirken alacaklının iyiniyetli 3. kişi olduğu gerekçesi ile borçluların tazminat taleplerinin reddine karar verilmesi doğru değil ise de, sonuçta tazminat isteminin reddine karar verildiğinden bu husus bozma sebebi yapılamaz. Belirtilen bu nedenlerle, borçluların alacaklı aleyhine tazminat ve para cezası verilmesi gerektiğine yönelen temyiz itirazları yerinde değildir.
 
 …
@@ -98,6 +114,8 @@ SONUÇ : Borçluların temyiz itirazlarının kısmen kabulü ile . İcra Hukuk 
 
 ## Yargıtay 12. HD 2016/2954 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/218606300)
+
 Alacaklı tarafından bir adet çeke dayalı olarak kambiyo senetlerine mahsus haciz yolu ile icra takibine başlandığı, borçlunun, örnek 10 numaralı ödeme emrinin tebliği üzerine icra mahkemesine yaptığı başvuruda, imzaya itirazı yanında, yetkili hamile yapılan ödeme üzerine alınan rücu belgesine dayanılarak takip yapılamayacağını ve çek tazminatının talep edilemeyeceğini ileri sürdüğü, borçlunun daha sonra imzaya itirazından vazgeçtiği, diğer borçlu cirantanın borcu haricen ödediğinin alacaklı tarafından takip dosyasına bildirildiği, mahkemece, takip konusu borç ödendiğinden, vazgeçilen imzaya itiraz dışındaki diğer talepler hakkında karar verilmesine yer olmadığına hükmedildiği anlaşılmaktadır.
 
 …
@@ -105,6 +123,8 @@ Alacaklı tarafından bir adet çeke dayalı olarak kambiyo senetlerine mahsus h
 SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 11. HD 2016/2514 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/215479400)
 
 Davacı vekili, davalı ..... tarafından .... Bölge Komutanlığı.... adına düzenlenmiş çeklerin ....’den ciro yoluyla alındığını, ancak çeklerin süresi içerisinde davalı bankaya ibraz edilmesine karşın bedelinin ödenmediğini, davalı bankanın tüzel kişiliği haiz olmayan askeri gazino adına çek karnesi vermesinin kusurlu bir davranış olduğunu, davalı ...'nın adam çalıştıran sıfatı ile sorumluluğunun bulunduğunu ayrıca çeki tanzim eden.....'ün de çek sebebiyle sorumlu olduğunu ileri sürerek, toplam çek bedeli olan 84500 TL'nin reeskont faiziyle birlikte davalılardan müteselsilen tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -118,6 +138,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle... Genel Komutanl�
 
 ## Yargıtay 12. HD 2015/32634 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/176122900)
+
 …
 
 ... nun 788/3. maddesi gereğince çekin düzenleyene ciro edilmesi ve onun tarafından yeniden tedavüle sürülmesi mümkündür. Ancak bu şekilde düzenleyenin cirosundan sonra çeki ciro yoluyla devralan hamilin düzenleyenin sorumlu olduğu kişiye karşı başvurması mümkün değildir. Zira geriye dönüş cirosuyla çeki devralan düzenleyenin durumu, çeki devretmeden önceki durumda olup çeki düzenleyenden ciro ile alan alacaklının düzenleyenden önceki cirantaya başvurma imkanı yoktur.
@@ -128,6 +150,8 @@ SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukar
 
 ## Yargıtay 12. HD 2015/23307 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/170775800)
+
 TTK'nun 690.maddesinin göndermesiyle bonolar hakkında da uygulanması gereken aynı Kanunun 626 ve 642/2. maddeleri gereğince keşideci protesto edilmediği takdirde hamil, kabul eden kimse (keşideci) hariç olmak üzere cirantalara karşı müracaat hakkını kaybeder. İİK'nun l70/a-2. maddesi gereğince icra mahkemesince alacaklının kambiyo hukuku mucibince takip hakkının bulunup bulunmadığı re'sen araştırılmak zorundadır.
 
 …
@@ -135,6 +159,8 @@ TTK'nun 690.maddesinin göndermesiyle bonolar hakkında da uygulanması gereken 
 SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 19. HD 2015/16621 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/138951200)
 
 Davalı vekili, takip konusu çekte müvekkilinin meşru hamil olduğunu beyan ederek, davanın reddini istemiştir.
 
@@ -148,6 +174,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle, mahkeme kararının, hüküm fıkras�
 
 ## Yargıtay 12. HD 2015/7388 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/179862500)
+
 Takip dayanağı bonoların tanzim tarihi ve takip tarihi itibariyle yürürlükte bulunan 6762 sayılı TTK.'nun 690. maddesinin göndermesi ile bonolar hakkında da uygulanması gereken aynı Kanunun 626. ve 642/2. maddeleri gereğince, hamilin, lehtara (ilk cirantaya) müracaat edebilmesi, yasal süresi içerisinde, senet keşidecisinin protesto edilmesine bağlıdır. Aksi halde hamilin müracaat hakkı düştüğünden borçlu hakkındaki takibin iptaline karar verilir.
 
 …
@@ -156,6 +184,8 @@ SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararın�
 
 ## Yargıtay 12. HD 2014/30008 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/347607600)
+
 Yukarıda açıklandığı üzere, borçluya karşı müracaat borçlusu durumunda olan lehtar tarafından çekin ciro yoluyla ele geçirilmesi ve TTK'nun 788/3. maddesi gereğince yeniden tedavüle konularak başkasına ciro edilmesi mümkün ise de, bu şekilde ciro yoluyla çeki devraldıktan sonra lehtarın kendisinden önceki cirantaya karşı başvurması mümkün değildir. Zira, geriye dönüş cirosuyla çeki alan şikayetçiden devralan lehtarın durumu, çeki devretmeden önceki durumda olup, çeki cirantadan ciro ile alan lehdarın bu durumda borçlu cirantaya başvurma imkanı bulunmamaktadır.
 
 O halde, mahkemece, borçlunun talebinin kabulü ile 31.01.2014 keşide tarihli çek hakkındaki takibin İİK'nun 170/a maddesi uyarınca iptaline karar verilmesi gerekirken yazılı şekilde hüküm tesisi isabetsizdir …
@@ -163,6 +193,8 @@ O halde, mahkemece, borçlunun talebinin kabulü ile 31.01.2014 keşide tarihli 
 SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda (2) nolu bentte yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 11. HD 2013/9646 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/449596300)
 
 Davalı vekili, dava konusu çekin yer aldığı çek karnesinin verilmesi aşamasında müvekkilince gerekli tüm özenin gösterildiğini savunarak davanın reddini istemiştir.Mahkemece; iddia, savunma ve tüm dosya kapsamına göre, davacı tarafından sadece dava dışı keşideci ... aleyhine icra takibi yapılıp cirantalar hakkında takip yapılmadığı ve dava gibi diğer yasal yollara başvurulmadığı, davacının çeke dayalı tüm müracaat yollarını tüketmemesi nedeni ile dava tarihi itibariyle zarara uğradığından bahsedilemeyeceği, davalı bankaca çek karnesinin noter tasdikli nüfus cüzdan sureti, ikametgah belgesi ve imza beyannamesine istinaden verildiği, bu nedenle çek karnesi verilen kişinin dava dışı ... olmadığının anlaşılabilmesinin mümkün olmadığı, ayrıca Asliye Ceza Mahkemesince keşideci-sanığın karşılıksız çek keşide etmek suçundan cezalandırılmasına verilmişse de infaz aşamasında anılan keşidecinin kimliğinin başkası tarafından kullanıldığının anlaşıldığı, bu nedenle davalı bankanın kusurlu olduğunun kabulünün BK’nın 96. maddesi gereğince mümkün olmadığı gerekçesiyle, sübuta ermeyen davanın reddine karar verilmiştir.
 
@@ -173,6 +205,8 @@ Bu kapsamda bankalar sadece kendilerine ibraz edilen bir kısım belgelerle yeti
 
 ## Yargıtay 12. HD 2012/17295 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/61680200)
+
 TTK'nun 690.maddesinin göndermesi ile bonolarda da uygulanması gereken aynı Kanun'un 626 ve 642/2.maddeleri gereğince hamilin, lehtara ve cirantalara müracaat edebilmesi için, yasal süresi içerisinde senet keşidecisinin protesto edilmesi gerekir. Bu husus, süresinde yapılan itiraz ve şikayetlerde icra mahkemesince re'sen gözetilmelidir.
 
 …
@@ -180,6 +214,8 @@ TTK'nun 690.maddesinin göndermesi ile bonolarda da uygulanması gereken aynı K
 SONUÇ :Borçluların temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK.'nun 366. ve HUMK.'nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2011/19022 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/62443400)
 
 TTK’nun 600. maddesi gereğince; bir cironun tahsil cirosu olarak kabul edilebilmesi için "Bedeli tahsil içindir.", "Kabz içindir","Vekaleten" ibaresini veya sadece tevkili ifade eden diğer her hangi bir kaydı ihtiva etmesi gerekir. Takibe dayanak bonolar incelendiğinde, cirolarda herhangi bir kaydın olmadığı görüldüğünden borçlu vekilinin, bu yöne ilişkin temyiz itirazları yerinde değildir.
 
@@ -191,6 +227,8 @@ SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukar
 
 ## Yargıtay 12. HD 2011/15735 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/62900500)
+
 Takip dayanağı belgeler TTK.nun 692.madde koşullarına göre düzenlenmiş çek olup, aynı kanunun 726.maddesi uyarınca hamilin, cirantalarla keşideci ve diğer çek borçlularına karşı haiz olduğu müracaat hakları ibraz müddetinin bitiminden itibaren 6 ay geçmekle müruruzamana uğrar. İcra dosyasında 3.9.2009 tarihinden dava tarihi 27.4.2010 tarihine kadar zamanaşımını kesen başka bir işlem yapılmadığı görülmektedir.
 
 …
@@ -198,6 +236,8 @@ Takip dayanağı belgeler TTK.nun 692.madde koşullarına göre düzenlenmiş ç
 SONUÇ :Borçluların temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK.366. ve HUMK.428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2011/12134 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/64775900)
 
 TTK'nın 690. madde göndermesiyle bonolar hakkında da uygulanması gereken aynı kanunun 626. ve 642. maddelerine göre, keşidecinin protesto edilmemesi halinde hamil, cirantalara karşı müracaat hakkını kaybeder. Ödememe protestosunun, ödeme gününü takip eden iki iş günü içinde çekilmesi zorunludur. Hamilin sorumlulara müracaatı için protestonun kanuni süresi içinde düzenlenmiş ve noter tarafından imzalanmış olması yeterlidir. Protestonun asıl borçluya (kabul eden muhatap veya bonoyu tanzim eden) tebliğ edilmemiş olmasının bir önemi yoktur (Prof.Dr.Fırat Özhan, Kıymetli Evrak Hukuku, 2.Bası Sayfa 721).
 
@@ -207,6 +247,8 @@ SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yu
 
 ## Yargıtay 12. HD 2011/11911 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/691975600)
+
 TTK'nun 690.maddesi göndermesiyle bonolar hakkında da uygulanması gereken aynı Kanunun 626. ve 642. maddelerine göre, keşidecinin protesto edilmemesi halinde hamilin cirantalara karşı müracaat hakkını kaybedeceği, protestonun ödeme gününü takip eden 2 ... günü içinde çekilmesi gerekeceği şart koşulmuştur. TTK'nun 664. maddesinde ise, "Vadesi, Pazara veya diğer bir resmi tatil gününe rastlayan poliçenin ödenmesi, ancak tatili takip eden ... gününde istenebileceği poliçeye müteallik diğer bütün muameleler, hususiyle kabul için ibraz ve protesto muamelelerinin de tatilde yapılmayıp, ancak bir ... gününde yapılabileceği, muamelelerden birinin, son gününün pazara veya diğer resmi tatil gününe rastlaması halinde, rastlayan bir müddet içinde yapılması lazım geldiği taktirde bu müddetin, onu takip eden ilk ... gününe kadar uzayacağı, aradaki tatil günlerinin müddet hesabına dahil olacağına" düzenlemesine yer verilmiştir. Bu husus İİK'nun 170/a-2. maddesi gereğince süresinde yapılan itirazlarda icra mahkemesince re'sen gözetilmelidir.
 
 Somut olayda, alacaklı hamil tarafından ciranta şikayetçiye karşı iki adet bonoya dayalı olarak yapılan takipte, 30.11.2009 vadeli, 750,00 euro miktarlı senedin ödememe protestosunun yukarıda açıklanan maddede düzenlenen iki ... günü içinde çekilmeyip 04.12.2009 tarihinde keşide edildiği anlaşılmaktadır. O halde, mahkemece, bu husus re’sen dikkate alınarak, anılan bono yönünden takibin iptaline karar verilmesi gerekirken yazılı gerekçe ile red kararı verilmesi isabetsizdir.
@@ -214,6 +256,8 @@ Somut olayda, alacaklı hamil tarafından ciranta şikayetçiye karşı iki adet
 SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2011/3857 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/57282700)
 
 Kambiyo senetleri ile ilgili hak sahipliğini ispat külfeti hakkındaki TTK.nun 598 ve 702.maddelerinde …
 
@@ -230,6 +274,8 @@ SONUÇ : Alacaklı vekilinin temyiz itirazlarının kısmen kabulü ile mahkeme 
 
 ## Yargıtay 12. HD 2011/1997 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/57280200)
+
 Takibe konu edilen kambiyo senetleri çek vasfındadır. TTK.nun 726.maddesinde; "hamilin, cirantalarla, keşideci ve diğer çek borçlularına karşı haiz olduğu müracaat hakları, ibraz müddetinin bitiminden altı ay geçmekle müruru zamana uğrar" TTK.nun 730.maddesi atfı ile aynı kanunun 662.maddesinde ise; "müruruzaman, dava açılması, takip talebinde bulunması, davanın ihbar edilmesi veya alacağın iflas masasına bildirilmesi sebebiyle kesilir". Yine aynı kanunun 663.maddesinde de "...müruru zaman kesilince, müddeti aynı olan yeni bir müruruzaman işlemeye başlar" hükümleri yer almaktadır.
 
 …
@@ -237,6 +283,8 @@ Takibe konu edilen kambiyo senetleri çek vasfındadır. TTK.nun 726.maddesinde;
 SONUÇ : Borçlu vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 11. HD 2010/1865 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008997900)
 
 Davacı vekili, davalının hayali kişiye açtığı çek hesabı çerçevesinde teslim ettiği çek karnesinden 3.500,00 TL bedelli çekin ciro yolu ile müvekkiline geçtiğini, karşılıksız çıkması üzerine yapılan ceza yargılaması sonucunda mahkumiyet kararı alan gerçek ...'in yargılamanın iadesi istemi üzerine çek hesabının hayali kişi adına olduğunun anlaşıldığını ileri sürerek, anılan meblağın davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -254,6 +302,8 @@ SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenle, davalı vekilinin temyiz it
 
 ## Yargıtay 12. HD 2010/1034 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/63961700)
+
 TTK'nun 703.maddesi gereğince hamiline yazılı bir çek üzerine yapılan bir ciro, cirantayı müracaat hakkına dair hükümler gereğince mesul kılarsa da, senedin mahiyetini değiştirerek onu emre yazılı bir çek haline getirmez. Çeki elinde bulunduran, yetkili hamil sayılır. Ancak TTK'nun 705.maddesi uyarınca, ibraz işleminden sonra alacaklının çekte hak sahibi olabilmesi için, ibraz eden son hamil tarafından ona alacağın temliki sonucunu doğuracak bir cironun bulunması şarttır.
 
 …
@@ -262,6 +312,8 @@ SONUÇ : Borçlu vekilinin temyiz itirazlarının kabulü ile mahkeme kararını
 
 ## Yargıtay 12. HD 2009/5375 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/68385800)
+
 Sair temyiz itirazları yerinde değil ise de,TTK.nun 726. madde hükmüne göre hamilin, cirantalarla, keşideci ve diğer çek borçlularına karşı haiz olduğu müracaat haklarını, ibraz müddetinin bitiminden itibaren 6 ay geçmekle müruru zamana uğrar. Aynı kanunun 708. madde hükmüne göre de; bir çek keşide edildiği yerde ödenecekse on gün, keşide edildiği yerden başka bir yerde ödenecekse bir ay içinde muhataba ibraz edilmelidir.
 
 Somut olayda, takibe konu 10.12.2006 tarihli çekte keşide yerinin Ankara olmasına karşın, muhatap bankanın Mucur/Kırşehir'de bulunduğu, bu durumda anılan çekin ibraz süresi 1 ay olup, ibraz süresi bitiminden itibaren 6 aylık zamanaşımı süresi dolmadan 19.06.2007 tarihinde takibe konulduğu nazara alınmadan, bu çek yönünden de takibin durdurulması yerine iptaline karar verilmesi isabetsizdir. Anılan bu yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığı için kararın düzeltilerek onanması cihetine gidilmiştir.
@@ -269,6 +321,8 @@ Somut olayda, takibe konu 10.12.2006 tarihli çekte keşide yerinin Ankara olmas
 SONUÇ : Alacaklı vekilinin temyiz itirazlarının kısmen kabulü ile Ankara 12. İcra Mahkemesinin 13.06.2008 tarih ve 2007/598 E. 2008/598 sayılı kararının hüküm bölümünün 1 numaralı bendinin karar metninden çıkartılmasına, yerine "Davanın kısmen kabulü ile takip konusu çeklerin tamamı yönünden davacı borçlunun imzaya itirazının İİK.nun 170/3. maddesi gereğince kabulü ile takibin davacı borçlu yönünden DURDURULMASINA" cümlesinin yazılmasına, kararın düzeltilmiş bu şekliyle İİK 366 ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA)
 
 ## Yargıtay 19. HD 2008/8519 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/892308800)
 
 Mahkemece, çeki geriye ciro yoluyla Oyakbank Beyoğlu Şubesinden devralan ... Tekstil Ltd.Şti’nin bu çeki daha sonra yetkili hamile ciro yoluyla devretmesi halinde, yetkili hamilin ancak ...
 
@@ -282,17 +336,23 @@ SONUÇ:Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 12. HD 2008/757 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/75964700)
+
 İcra takibine konu edilen 12 adet bonodan cirantalarına 1 yıllık müracaat hakkı geçirilenler için takip iptal edilmiş, diğer senetler yönünden talep reddedilmiş ise de; takip talebinde 31.07.2005 vade tarihli olarak bildirilen senette tediye tarihi kısmında “31.07.2004” tarihi, senet metni içerisinde ise “31.07.2005” tarihi vade tarihi olarak bildirildiğinden bu senet çift vade taşıdığından kambiyo vasfında değildir. Bu nedenle kambiyo senetlerine mahsus haciz yolu ile takibi mümkün olamaz. Takip talepnamesinde 31.08.2005, 30.09.2005, 31.10.2005, 30.11.2005 ve 31.12.2005 vade tarihli senetler içinde keşidecinin protesto edildiğini gösterir evraka rastlanılmamıştır. Bu durumda da hamilin cirantalara müracaat hakkı bulunmadığından bu senetler ile ilgili takibin iptali gerekir. Mahkemece istemin tümden kabulü yerine takibin iptalinin kısmen kabulü ile 19.423,43 YTL üzerinden devamı şeklinde hüküm tesisi isabetsizdir.
 
 SONUÇ : Borçlular vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2007/5240 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/71886400)
+
 Takip alacaklısı, bono hamili olup, keşideci ve lehtar hakkında takip yapmaktadır. TTK.nun 626 ve 642.maddeleri gereğince hamilin cirantalara müracaat edebilmesi için keşidecinin protesto edilmesi zorunludur. Aksi takdirde hamil adı geçenler yönünden (keşideci hariç) müracaat hakkını kaybeder. Dosya içinde protesto evrakına rastlanmamış ise de borçluların ödeme itirazları karşında İİK. nun 170/a- son maddesi uyarınca bu eksiklik takibin iptali nedeni yapılamaz. Bu durumda alacaklının bononun vade tarihi olan 01.09.2006 tarihinden itibaren TTK.nun 637/11 maddesi gereği faiz talep etmesinde yasaya uymayan bir yön yoktur.O halde Mahkemece borçluların ödeme emrinin tebliğinden sonra yaptığı kısmi ödemelerinin BK. nun 84.maddesi uyarınca borçtan mahsubu ile oluşacak sonuca göre karar verilmesi gerekirken yazılı şekilde hüküm tesisi isabetsizdir.
 
 SONUÇ :Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK.366. ve HUMK.428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 19. HD 2007/4888 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/889010800)
 
 Davalı vekili, davacının müvekkili aleyhine önce kambiyo senetlerine özgü yolla takip başlattığını, müvekkilinin müracaatı üzerine takibin Tetkik Merciince iptal edildiğini, bunun üzerine davacının aynı senetlere dayalı olarak ilamsız takip başlattığını, ödememe protestosu çekilmeden ciranta olan müvekkili hakkında takip yapılamayacağını, müvekkili ile davacı arasında hiçbir ticari ilişki bulunmadığını bildirerek davanın reddi gerektiğini savunmuştur.
 

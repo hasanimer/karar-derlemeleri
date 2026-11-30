@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2020/9736 E., 2022/10428 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/875253600)
+
 Dava konusu planlar ile kaldırılan ağaçlandırılacak alan ve bölgesel parkın elbette yerleşimde kişi başına düşen yeşil alan standardını azaltacağı açık olmakla birlikte imar planlarında nüfus projeksiyonlarının eksikliği sebebiyle sosyal donatı açısından standartlara uygunluğun değerlendirilemediği, …
 
 …
@@ -29,6 +31,8 @@ Dava konusu planlar ile kaldırılan ağaçlandırılacak alan ve bölgesel park
 1\. 2577 sayılı İdari Yargılama Usulü Kanununun "İvedi Yargılama Usulü" başlıklı 20/A maddesi kapsamında kalan dava konusu işlemin İPTALİNE …
 
 ## Danıştay 6. D. 2018/8848 E., 2022/8947 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859134700)
 
 Davalı belediyece sebepsiz ve amaçsız olarak kentsel dönüşüm kararı alınarak başkalarına rant sağlamak için kentsel dönüşüm alanı ilan edildiği, mahallenin gecekondu mahallesi olmadığı, kentsel dönüşüm ilanından sonra 6.5 yıl geçmesine rağmen yıkımların tamamlanmadığı, taşınmazın bulunduğu mahallenin yaşanabilir bir durumda olmadığı, ıssız bir hale geldiği, davalı belediyenin gayrimenkul sahiplerine kentsel dönüşüm ve gelişim alanında haklarını vermek için teklifte bulunmadığı, 10 km uzaktaki toplu konutlardan yer verildiği, kentsel dönüşüm kararının sebep ve amaç yönünden 5393 sayılı Kanunun 73. maddesine aykırı olduğu, davacıların taşınmazı ve diğer taşınmazlarda depreme dayanıklılık konusunda inceleme yapılmadığı, mülkiyet hakkının ve sağlıklı bir çevrede yaşama hakkının ihlal edildiği ileri sürülerek dava konusu işlemin iptali istenilmektedir.
 
@@ -40,6 +44,8 @@ Etap Kentsel Dönüşüm ve Gelişim Proje Alanı ile bir bütünlük oluşturma
 olmasının planlama esasları kapsamında önemli bir eksiklik olduğu, bu derece önemli bir müdahaleye konu olan alanda belirsizlik yaratılmasının planlama ilke ve esaslarıyla bağdaşmadığı, İpekyolu II. Etap Kentsel Dönüşüm ve Gelişim Proje Alanı önerisinin bölgenin fiziksel çevresiyle olan ilişkisi, niteliği, özellikleri ve yer seçimi göz önünde bulundurulduğunda kentin gelişme yön ve potansiyeli ile uyumlu olduğu ifade edilmiştir.
 
 ## Danıştay 13. D. 2021/4699 E., 2022/2603 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/798212600)
 
 …
 
@@ -56,6 +62,8 @@ Adası 1/1000 ve 1/5000 ölçekli koruma amaçlı imar planlarının iptal edilm
 
 ## Danıştay İdare Dava Daireleri Kurulu 2022/2003 E., 2022/2513 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/841066400)
+
 Danıştay İdari Dava Daireleri Kurulunca verilen, ... İdare Mahkemesinin ... tarih ve E:... , K:... sayılı ısrar kararının bozulmasına ilişkin 24/03/2022 tarih ve E:2021/3364, K:2022/981 sayılı karara karşı, davalı idare karar düzeltme isteminde bulunmaktadır.
 
 …
@@ -68,6 +76,8 @@ Olayda, Gaziantep İli, Şahinbey İlçesi, ... Köyü, ... ada, ... parsel say�
 Bu aşamadan sonra davalı idarece yapılması gereken şey, devredilen idarenin yetkili organları tarafından usulün uygun olarak onaylanan ve yürürlüğe giren imar planının askı ilan işlemlerini sonlandırmaktadır. Bu amaçla gönderilen plan dosyasının yeniden işleme alınarak plan tadilatı talebinin reddedilmesi konusunda davalı idareye yetki veren hukuki bir düzenleme mevcut değildir. Aksi düşünüce, bir idareye mevzuatla verilen görev ve yetkilerin bir başka bir idare (olayda devredilen davalı belediye) tarafından yok sayılması veya iptal edilmesi sonucunu doğurur ki, böyle bir yaklaşım yetki ve fonksiyon gaspına kadar varan hukuken kabul edilemeyecek sonuçları ortaya çıkarır. Nitekim, devir işlemlerini düzenleyen 6360 sayılı Kanun'da da bu yönde bir düzenleme bulunmamaktadır.
 
 ## Danıştay 6. D. 2020/5783 E., 2022/2351 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/764780500)
 
 Ankara İli, Çankaya İlçesi (… Mahallesi, dava konusu işlemin tesis edildiği tarihte Yenimahalle İlçesine bağlı olmakla birlikte; 06/12/2012 tarih ve 28489 sayılı Resmi Gazete'de yayımlanan 6360 sayılı Kanun'un ilk mahalli idareler genel seçiminin yapıldığı 30/03/2014 tarihinde yürürlüğe giren 2. maddesinin 42. fıkrası uyarınca, … Mahallesinin çevre yolu içinde kalan kısımları, Çankaya İlçesine bağlanmıştır.) … Mahallesi, … ada, … parsel sayılı taşınmazın "park alanı" içinde kalan kısmında bulunan mevcut yapıların ruhsatsız olduğunun tespiti ile söz konusu yapıların yıkılmaması veya ıslah edilmemesi halinde 3194 sayılı İmar Kanunu'nun 32. ve 42. maddelerine göre yasal işlem uygulanacağına ilişkin … tarihli, … sayılı tutanağın iptali istenilmiştir.
 
@@ -95,6 +105,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin temyize konu …. İd
 
 ## Danıştay 6. D. 2021/8958 E., 2022/1070 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/763546100)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; dava konusu 1/1000 ölçekli uygulama imar planı değişikliğinin dayanağı olan aynı yer, dava konusu parsellerin bulunduğu alanda Kentsel Dönüşüm ve Gelişim Proje Alanı Sınır Teklifini onaylayan Ankara Büyükşehir Belediye Meclisinin ... tarih ve ... sayılı kararı ile ...
@@ -115,6 +127,8 @@ tamamlanmış konut alanları kapsamında kalan alanın konut ve kentsel bölges
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:...
 
 ## Danıştay 6. D. 2021/10078 E., 2022/1005 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/787011500)
 
 …
 
@@ -140,6 +154,8 @@ Dava konusu işlemin, yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme
 
 ## Danıştay 6. D. 2018/9094 E., 2021/13984 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/734074000)
+
 …
 
 … İdare Mahkemesince; analiz, sentez ve planlama aşamalarından oluşan planlama sürecinin takip edilmediği, değişiklik gerekçesi ve yapılan gereklilik analizlerini ayrıntılı şekilde açıklayan plan raporunun bulunmadığı, meydan ve park kullanımının aynı alanda bulunmasına rağmen kullanım oranları ve bu kullanımlara ilişkin detayların plan notlarında gösterilmediği, yine aynı alanda farklı yapılaşma koşulları bulunan (TK, BL5/3-6, h=12,50, idari hizmet alanı h=18,50) kullanımlar oluşturulduğu, değişikliğin teknik ve nesnel gerekçelerinin ortaya konulmadığı anlaşıldığından dava konusu işlemlerde şehircilik ilkelerine, planlama esaslarına ve mevzuata uyarlık bulunmadığı sonucuna ulaşıldığı gerekçesiyle iptaline karar verilmiştir.
@@ -151,6 +167,8 @@ Daire kararının özeti: Davalının temyiz başvurusu üzerine Danıştay Alt�
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin …
 
 ## Danıştay 6. D. 2016/1577 E., 2021/11917 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/801071200)
 
 Dava konusu İzmir-Manisa Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planının, aşağıda ayrıntısı yazılı itirazlar ile dava dilekçesinde sayılan plan hükümleri yönünden şehircilik ilkeleri, planlama esasları ve kamu yararına aykırı olduğundan iptali gerektiği iddia edilmektedir.
 
@@ -170,6 +188,8 @@ Dava konusu A (Genel iddialar yönünden) B- 2, B- 4, B- 5, B- 7, B- 13,B- 14, B
 
 ## Danıştay 6. D. 2019/759 E., 2021/11542 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/731742700)
+
 …
 
 …İdare Mahkemesince verilen …tarih ve E:…, K:…sayılı kararda; Bursa Büyükşehir Belediyesi tarafından 6306 sayılı Kanun kapsamında plan değişikliği yapılabilmesi için öncelikle riskli yapı belirleme işleminin yapılması, daha sonra ise uygulamanın ada bazında yapılması gerektiği, riskli yapı belirlenmeden 6306 sayılı Kanun kapsamında yetki devri yapılmasının mümkün olmadığı, ortada Çevre ve Şehircilik Bakanlığı'nın doğmuş yetkisi yokken bunun devredilmesinden söz edilemeyeceği, Bakanlığın verdiği yetki kapsamına girmediğinden ve ilgili diğer mevzuat hükümlerine göre de Bursa Büyükşehir Belediyesinin 1/1000 ölçekli plan değişikliğini resen yapması koşulları bulunmadığından, dava konusu işlemin yetki yönünden hukuka aykırı olduğu sonucuna varılmıştır.
@@ -183,6 +203,8 @@ Dava konusu imar planı değişikliklerine konu edilen taşınmazların bir kıs
 Dava konusu işlemin iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu …Bölge İdare Mahkemesi …İdari Dava Dairesinin …tarih ve E:…
 
 ## Danıştay 6. D. 2018/7349 E., 2021/11287 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/787193000)
 
 …
 

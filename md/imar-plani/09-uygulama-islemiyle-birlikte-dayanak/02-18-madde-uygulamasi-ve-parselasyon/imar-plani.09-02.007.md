@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2021/171 E., 2024/7754 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1140742800)
+
 Giresun ili, Tirebolu ilçesi, ... Mahallesi, ... Mevkii, ... ada, ... ve ... parsel sayılı, davacıya ait taşınmazları da kapsayan alanda yapılan ve Tirebolu Belediye Meclisinin... tarih, ... sayılı kararı ile kabul edilen 1/5000 ölçekli nazım ve 1/1000 ölçekli uygulama imar planlarının ve bu plan kararlarına yapılan itirazın reddine dair Tirebolu Belediye Meclisinin ... tarih, ... sayılı kararı ile dava konusu taşınmazları da kapsayan alanda 3194 sayılı İmar Kanununun 18. maddesi ve 2981 sayılı Kanunun 10/c maddesi ve 2981 sayılı Kanuna 3290 sayılı Yasa ile eklenen Ek 1. maddesi uyarınca parselasyon yapılmasına dair Tirebolu Belediye Encümeninin ... tarih, ... sayılı kararının iptali istenilmiştir.
 
 …
@@ -43,6 +45,8 @@ Parselasyon işlemleri 1/1000 ölçekli uygulama imar planına göre yapıldığ
 Dava konusu imar planları yönünden karar verilmesine yer olmadığına, parselasyon işlemi yönünden ise davanın reddine ilişkin idare mahkemesi kararının davanın reddine ilişkin kısmına karşı yapılan istinaf başvurusunun kabulü ile kararın anılan kısmının kaldırılmasına dava konusu parselasyon işleminin iptaline dair temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:...
 
 ## Danıştay 6. D. 2021/4986 E., 2024/7739 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117818800)
 
 İstanbul İli, Çekmeköy İlçesi, ... Mahallesi, (eski ... Ada, ... Parsel) ... ada, ... parsel sayılı taşınmazı da kapsayan alanda parselasyon yapılmasına ilişkin ... tarih ve ... sayılı (Mülga) ... Belediye Encümeni Kararı ile parselasyon işleminin dayanağı 1/1000 ölçekli uygulama imar planının iptali istemiyle açılmıştır.
 
@@ -68,6 +72,8 @@ Bu itibarla, yukarıda belirtilen hususlar göz önünde bulundurularak 1/1000 �
 Dava konusu işlemlerin yukarıda özetlenen gerekçeyle iptaline ilişkin ... İdare Mahkemesince verilen ... tarih ve E:...
 
 ## Danıştay 6. D. 2024/4741 E., 2024/7702 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1135063400)
 
 Balıkesir ili, Erdek ilçesi, ... Mahallesi, ... Mevkii, ... ada, ... ve ... sayılı parselin maliki olan davacı tarafından, parselasyon yapılmasına ilişkin Erdek Belediye Encümeninin ... tarih ve ... sayılı kararı ile bu işlemin dayanağı Erdek Belediye Meclisi'nin... tarih ve ... sayılı kararıyla kabul edilip Balıkesir Büyükşehir Belediye Meclisinin ... tarih ve ... sayılı kararı ile onaylanan 1/1000 ölçekli uygulama imar planı değişikliği ve Balıkesir Büyükşehir Belediye Meclisinin ... tarih ve ... sayılı kararıyla onaylanan 1/5000 ölçekli nazım imar planı değişikliğinin iptali istenilmiştir.
 
@@ -97,6 +103,8 @@ Davanın yukarıda özetlenen gerekçeyle kısmen incelenmeksizin reddine, kısm
 
 ## Danıştay 6. D. 2021/4195 E., 2024/7336 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1140847700)
+
 İstanbul ili, Pendik ilçesi, ... Mahallesi, ... pafta, ... ada, ... sayılı parseli kapsayan alana ilişkin; Pendik Belediye Encümeninin ... tarih ve ... sayılı kararı ile kabul edilen parselasyonun; bu parselasyonun dayanağı olan 16/05/2008 tasdik tarihli Pendik Merkez Revizyon Uygulama İmar Planı ile 05/12/1997-04/04/2000 tarihli 1/5000 Ölçekli Pendik Merkez Revizyon Nazım İmar Planının ve anılan planların "İmar Kanunu'nun 18. maddesine" ve "kıyı kenar çizgisine" ilişkin hükümlerinin; Çevre ve Şehircilik Bakanlığı Mekansal Planlama Genel Müdürlüğünün İstanbul ili, Pendik ilçesine dair belirlediği 06/03/2012 tarihli kıyı kenar çizgisinin tamamının ya da davacı parseline ilişkin kısmının iptali istenilmiştir.
 
 …
@@ -117,6 +125,8 @@ Bu bağlamda uyuşmazlığın, Kıyı Kanunu gereği kıyı-kenar çizgisinden i
 Davanın yukarıda özetlenen gerekçeyle redde ilişkin bölümüne karşı davacılar tarafından yapılan istinaf başvurusunun reddine; kararın iptale ilişkin bölümüne karşı davalı idarelerce yapılan istinaf başvurusunun reddine, kararın iptale ilişkin bölümüne karşı davacı tarafından gerekçe yönünden yapılan istinaf başvurusunun kabulüne, dava konusu işlem öncesi 2009 yılında yapılan parselasyon işlemine karşı açılan davada dava konusu işlemin iptali yolunda verilen Mahkeme kararındaki gerekçe dikkate alınmaksızın işlem tesis edilmesinde hukuka uyarlık bulunmadığı gerekçesiyle parselasyonun iptaline dair temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:...
 
 ## Danıştay 6. D. 2020/7772 E., 2024/6995 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1135313100)
 
 Denizli İli, Pamukkale İlçesi, ... Mahallesi, ... ada, ... sayılı parseli kapsayan alanda 3194 sayılı İmar Kanunu'nun 18. maddesi uyarınca yapılan parselasyon işleminin kabülüne ilişkin Denizli Büyükşehir Belediye Encümeninin ...tarih ve ... sayılı kararı ile bu karara yapılan itirazın reddine dair Denizli Büyükşehir Belediye Encümeninin ... tarih ve ... sayılı kararı ve parselasyon işleminin dayanağı Denizli Büyükşehir Belediye Meclisinin ... tarih ve ... sayılı kararıyla kabul edilen 1/5000 ölçekli nazım imar planı ve 1/1000 ölçekli uygulama imar planı değişikliklerinin iptali istenilmiştir.
 
@@ -143,6 +153,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin İdare Mahkemesi kara
 
 ## Danıştay 6. D. 2020/8505 E., 2024/6334 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129864100)
+
 Denizli İli, Merkezefendi İlçesi, ... Mahallesi, ... ada ... parsel sayılı teknik altyapı alanı olarak planlanan taşınmazın 1/5000 ölçekli nazım imar planı değişikliği yapılarak ticaret alanına dönüştürülmesi talebinin reddine ilişkin ... tarih ve ... sayılı Denizli Büyükşehir Belediye Meclisi kararının iptali istenilmiştir.
 
 …
@@ -163,6 +175,8 @@ Aksi halde planlamayla sosyal donatı ve teknik altyapı alanına ayrılan ve pa
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2024/4110 E., 2024/6275 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127728600)
 
 İstanbul ili, Başakşehir ilçesi, ... pafta, ... ve ... sayılı parselleri kapsayan alanda 3194 sayılı İmar Yasasının 18. maddesi uyarınca hazırlanan ve Çevre ve Şehircilik Bakanlığının ... tarihli, ... sayılı işlemi ile onaylanan parselasyonun, bu işleme karşı yapılan ... tarihli, ... kayıt nolu itirazın zımnen reddine ilişkin işlemin, davacılara tebliğ edilmeyen Çevre ve Şehircilik Bakanlığının ... tarihli, ... sayılı itirazların reddine dair işleminin, parselasyonun dayanağı olan ve Bakanlıkça 26/04/2021 tarihinde onaylanan 1/5000 ölçekli nazım ve 1/1000 ölçekli uygulama imar planının iptali istenilmiştir.
 

@@ -40,6 +40,8 @@ Hal böyleyken Mahkemece, veriliş sebebi (nakten) davalı tarafından talil edi
 
 ## Adana BAM 9. HD 2025/2504 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184181200)
+
 Davacı vekili 06/09/2016 tarihli ıslah dilekçesi ile; dava dilekçesi ile her ne kadar istirdat davası olarak davayı ikame etmiş iseler de; davanın alacak davası olarak ıslahını talep ettiklerini belirterek, ıslah taleplerinin kabulü ile yasal süre içerisinde ayrıntılı dava dilekçelerini sunmak üzere tarafların süre verilmesini ve müvekkili tarafından davalıya ödenen toplam 55.309,00 TL'nin ödeme tarihinden itibaren davalılardan tahsilini arz ve talep etmiştir.
 
 …
@@ -64,6 +66,8 @@ mahiyetinde kabul edilmesi gerektiği, buna göre 6098 sayılı TBK'nın 188/1.m
 1-6100 sayılı HMK'nin 353/1-b-1 maddesi gereğince davalı ... Bank A.Ş. vekilinin ilk derece mahkemesi kararına ilişkin istinaf başvurusunun ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2025/2260 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180232600)
 
 Davacı vekili dava dilekçesinde özetle; ..., davacının ilk evliliğinden olma oğludur. ... ise ... ile ortaklık yapması nedeniyle davacının tanıdığı birisidir. Yaklaşık bir buçuk yıl önce; ... davacıyı arayarak; oğlu ...'ın kendisi ile ortak banka hesabından haksız yere bir kısım parayı çektiğini, bu durumu kendisi ile konuşmak istediğini, ...'da bulunan ...
 
@@ -107,6 +111,8 @@ Kambiyo senedi niteliğindeki bonoya dayalı borçlar aranacak borçlar niteliğ
 
 ## Sakarya BAM 7. HD 2025/1461 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173145500)
+
 İlk derece mahkemesince yapılan yargılama ve tüm dosya kapsamı birlikte değerlendirildiğinde; " ...Davanın REDDİNE,... " karar verilmiştir.
 
 …
@@ -125,6 +131,8 @@ Somut olayda; davacı tarafından dava dilekçesi ekinde sunulan çek fotokopile
 
 ## İzmir BAM 17. HD 2025/1375 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163227800)
+
 Davacı vekili dava dilekçesinde özetle; müvekkilinin elinde bulunan ....bank A.Ş. ... Şubesine ait, keşidecisi ... Ltd.
 
 …
@@ -139,6 +147,8 @@ Türk Ticaret Kanunu'nun 818. maddesinde poliçeye ilişkin hangi hükümlerin �
 
 ## İstanbul BAM 44. HD 2025/1234 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182680500)
+
 Tur firmasının sahibi ve yetkilisi olan sanık ...'ın keşidecisi olduğu iddianameye konu çekleri tüm zorunlu unsurları tam olacak şekilde yasaya uygun olarak düzenleyip yukarıda belirtilen sözleşmeler kapsamında ... ve ...urrizm şirketlerinin sahibi olan diğer sanık Gündüz ...'a verdiği, Gündüz ... 'un da ticari ilişkileri kapsamında bu çekleri müşteki şirketlere verdiği, müşteki şirketlerin çekleri tahsil amacıyla bankaya ibraz ettiklerinde çek bedellerinin sanık ...'ın imza inkarı sebebiyle kendilerine ödenmediği, oysa dosya içerisinde mevcut 23/05/2018 tarihli raporda da görüleceği üzere soruşturmaya konu tüm çeklerdeki keşideci imzalarının sanık ...'ın el ürünü olduğunun sabit olduğu, ayrıca soruşturmaya konu çekleri kaybettiğinden bahisle savcılığa şikayette bulunmuşsa da bu çeklerin imzalanan sözleşmeler kapsamında diğer sanığa ait şirketlere verildiğinin şirkete ait kayıtlarda tek tek gösterildiği, bu sebeple sanığın şikayet ile başlatılan soruşturmada da kamu davanın açılmasına yer olmadığına karar verildiği, dolayısıyla tacir olan sanık ...'ın aslında kanuna uygun olarak düzenleyip imzaladığı ve sözleşme kapsamında verdiği çeklerde imza inkarında bulunarak çekleri ödemeden
 kaçındığı, hatta bununla da yetinmeyip çeklerin kaybolduğunu iddia ederek şikayette bulunduğu bu suretle tacir olan sanığın bu sıfatını kullanarak karşılığını ödemeyeceğini bildiği çekleri ticari faaliyeti kapsamında karşı tarafa vermek suretiyle müştekileri dolandırdığı" şeklinde tespit ve değerlendirme yapıldığı görülmektedir. UYAP da davacı şirket yetkilisi hakkında çok sayıda karşılıksız çek keşide etmek suçundan kesinleşmiş mahkeme ilamlarının bulunduğu görülmektedir.
 
@@ -147,6 +157,8 @@ kaçındığı, hatta bununla da yetinmeyip çeklerin kaybolduğunu iddia ederek
 Usûl ve yasaya uygun İstanbul Anadolu 5. Asliye Ticaret Mahkemesi'nin 05/11/2024 tarih ve 2014/1958 E., 2024/927 K. sayılı kararına karşı davacı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Sakarya BAM 7. HD 2025/1149 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157686900)
 
 Davalı vekili cevap dilekçesinde özetle; davanın reddi gerektiğini, icra takibine konmuş olan 10.02.2019 vadeli 50.000,000 TL.- 10.03.2019 vadeli 85.000,00 TL iki adet senetle ilgili olarak borcun olmadığına açılan davada, İİK 168-169-169/A ve ilgili md. gereğince kambiyo senetlerine itirazın ne şekilde olacağının belirtildiğini, muhakeme hukukunda yargıtay kararlarında senede karşı itirazların senet kabilinden yazılı imzalı bir delille olması gerektiğini, HUMK 201 maddesinde de açıkça belirtildiği üzere "Senede bağlı her çeşit iddiaya karşı ileri sürülen ve senedin hüküm ve kuvvetin ortadan kaldıracak veya azaltacak nitelikte bulunan hukuki işlemler ikibinbeşyüz Türk Lirasından az bir miktara ait olsa bile tanıkla ispat olunamaz" dendiğini, Yargıtay kararlarında da açıkça, senede malen kaydın yazılmış olmasının malzemenin teslim edildiğine ve bu bağlamda keşideci tarafından bononur verildiğine karine teşkil ettiği için bu hususun aksini iddia eden kişinin ispat yükümlülüğü doğduğunu, senede karşı ispat da senet gibi yazılı imzalı bir evrak kabilinden olması gerektiğini, davaya konu olan alacağın dayanağı iki adet senetten kaynaklandığını, e-mail yazışmalarında, davalının, davacı
 tarafın devamlı surette ödemeleri ötelemesinden dolayı “100.000 TL.- öde borç bitsin” dedi; davacı taraf Çayırova Belediyesinden almış olduğu işi - yapamadığını, akabinde işin teslim süresi yaklaşınca işi davalıya yaptırmaya karar verdiğini, işin altyapısın zamanında teknik şartlara uygun hale getirmemesi nedeni ile de sorunlar çıktığını, tarafımızca yapılmış olan harici araştırmada, ışıklandırma yapılacak direklerin zeminin 70 cm kazılması, kabloların aşağıya döşenmesi akabinde koruyucu malzemenin üzerine döşenmesi vs işlemlerin ifa edilmesinin akabinde direklerin dikilmesi gerekirken, halihazırda direklerin hali içler acısı vaziyette kablolar dışarda, her an herkes elektrik kaçağından mağdur olacak bir halde olduğunu buna dair video vb belgelerin mevcut olduğunu, taraflar arasında evvela 203 adet elektrik direğinin aydınlatma işi için 04.02.2018 tarihinde ve işlerin tamamlanmasının akabinde ise 12.10.2018 tarihinde ikinci bir sözleşme yapıldığını, mezkur iş ve hariç işlerin bedeline karşılık olmak üzere aynı tarihte keşide edildiğini, önemli olan hususlardan biri de davalı tarafından, davacı tarafa düzenlenmiş olan 107.293,00 TL.-lik faturanın ibraz edilmiş olması, bir anlamda
@@ -166,6 +178,8 @@ Dosya kapsamında bulunan senet fotokopilerinden TTK’nın 776. maddesinde öng
 
 ## Adana BAM 9. HD 2025/717 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1140006200)
+
 Davacı vekili dava dilekçesi ile; müvekkili adına kayıtlı ...'a ait çek defterinin boş olarak 6 adet, imzalı olarak 1 adet çek yaprağı olmak üzere toplamda 7 sayfalık çeklerin zayi nedeniyle iptaline karar verilmesi gerektiğini, çeklerin müvekkilin şirket uhdesindeyken kaybolduğunu, zayi olan çeklerin üçüncü şahısların ellerine geçmesi halinde müvekkili şirketin mağdur olacağını, bu nedenle kötüniyetli üçüncü kişilerin haksız şekilde yararlanarak sebepsiz zenginleşmesine mahal vermemek ve müvekkilinin mağdur olmaması adına ilgili çekler hakkında ihtiyati tedbir kararı verilerek ödeme yasağı konulmasına ve çeklerin kayıp nedeniyle iptaline karar verilmesi talep etmiştir.
 
 …
@@ -177,6 +191,8 @@ Dava, çek iptali istemine ilişkindir.
 6102 sayılı TTK'nun 780. maddesinde çekin unsurları düzenlenmiş olup, 781. maddeye göre imzasız boş çek yaprakları çek vasfında değildir. Keşideci imzası bulunmadığı için kambiyo senedi (çek) vasfında olmayan boş çek yapraklarının iptali de talep edilemeyecektir.
 
 ## Adana BAM 9. HD 2025/691 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1139202100)
 
 Davalı vekili tarafından verilen cevap dilekçesi ile; davacı tarafın takibin başlangıç tarihinin üzerinden yaklaşık 5 yıl geçtikten sonra huzurda ikame edilen davayı açtığı, bu hususun davacının açıkça kötü niyetli olduğunu gösterdiği davacı ...'nin, davalı müvekkili şirketin eski ortakları ve çalışanları ile danışıklı hareket ettiği, davalı müvekkili şirket tarafından söz konusu hususlar ile ilgili olarak suç duyurusunda bulunulduğu, söz konusu dosyadaki şüphelilerden ...'ın davalı müvekkili şirketin eski mali müşaviri, ...'ın şirketin eski ortağı ve ...'ın da davalı müvekkili şirketin eski çalışanı olduğu, ...'in, ...'nın abisi olduğu, ...'in ise ...'nın kocası olduğu, söz konusu dosyadaki bir diğer şüpheli ise Av. ... olduğu, ...'in davaya konu icra dosyasında da davalı müvekkili şirketin azletmiş olduğu eski vekili olduğu, söz konusu icra ve dava dosyası nedeniyle Tarsus 1.Ağır Ceza Mahkemesi'nin 2021/48 E.
 
@@ -194,6 +210,8 @@ Somut olayda, ilk derece mahkemesince, teknik araç ve cihazlar kullanılmak sur
 1-6100 sayılı HMK'nin 353/1-b-1 maddesi gereğince davalı vekilinin ilk derece mahkemesi kararına ilişkin istinaf başvurusunun ESASTAN REDDİNE …
 
 ## Sakarya BAM 7. HD 2025/589 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129305700)
 
 İlk derece mahkemesince; "...İhtiyati haciz talebinin REDDİNE,..." şeklinde hüküm kurulmuştur.
 

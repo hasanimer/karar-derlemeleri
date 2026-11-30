@@ -220,25 +220,25 @@
     {
       "alan": "İmar hukuku",
       "baslik": "İmar Planı İptal Davalarına İlişkin Emsal Kararlar",
-      "bayt": 4496990,
+      "bayt": 4496912,
       "dosya": "kararlar/imar-plani.jsonl.gz",
       "kayit": 6019,
       "kod": "imar-plani",
       "md": "md/imar-plani/",
       "sayfa": 5172,
-      "sha256": "625a6164aa3d723a196f6fc9405629cd69b2f749e37b859feee6e47182e9e0f7",
+      "sha256": "72c5a4b655974eede03d08d137307b34293ef1f3d1c4345d1c60487cac7165a9",
       "surum": null
     },
     {
       "alan": "İmar hukuku",
       "baslik": "İmar Para Cezası ve Yıkıma İlişkin Emsal Kararlar",
-      "bayt": 2656149,
+      "bayt": 2656168,
       "dosya": "kararlar/imar-para-cezasi.jsonl.gz",
       "kayit": 4198,
       "kod": "imar-para-cezasi",
       "md": "md/imar-para-cezasi/",
       "sayfa": 3060,
-      "sha256": "8ce516ef120ec127ea9054cbf0a76bd210baf1e7209048fb93b9e9a446fe63c6",
+      "sha256": "cba83c3266534bee3b9cf49c0b3d5598ce01da33c6fcca52b07bde26ecc90082",
       "surum": null
     },
     {
@@ -352,13 +352,13 @@
     {
       "alan": "İcra ve iflas hukuku",
       "baslik": "Kambiyo Senetlerine İlişkin Emsal Kararlar",
-      "bayt": 4193672,
+      "bayt": 4193929,
       "dosya": "kararlar/kambiyo.jsonl.gz",
       "kayit": 6667,
       "kod": "kambiyo",
       "md": "md/kambiyo/",
       "sayfa": 4351,
-      "sha256": "8cd025c53ce3b678b7fc2979279adae3345b9ace689136e252a0076d2ca81d22",
+      "sha256": "63c9605cd7f650eca9114f6559955dc2dc561666c38053701c7f1e50159d63b5",
       "surum": null
     },
     {

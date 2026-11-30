@@ -74,6 +74,8 @@ Somut olayda, dava bir alacak ya da tazminat davası olmayıp bonodan dolayı bo
 
 ## İstanbul BAM 14. HD 2021/1458 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/711132400)
+
 İNCELEME VE GEREKÇE Dava, takip dosyasında cebri icra baskısı altında ödenen miktarın istirdadı istemine ilişkindir. İlk derece mahkemesince, davanın ticari dava olup arabulucuya başvurulmadan dava açıldığı, TTK'nın 5/A maddesindeki dava şartının bulunmadığı gerekçesiyle, HMK'nın 115/2. maddesi uyarınca davanın usulden reddine karar verilmiş; bu karara karşı, davacı vekili tarafından, yasal süresi içinde istinaf kanun yoluna başvurulmuştur. İstinaf incelemesi, HMK'nın 355. maddesi uyarınca, davacı vekili tarafından ileri sürülen istinaf nedenleriyle ve kamu düzeni yönüyle sınırlı olarak yapılmıştır.6/12/2018 tarihli, 7155 sayılı Kanun'un 20. maddesiyle TTK'ya eklenen 5/A maddesi uyarınca, "(1) Bu Kanunun 4 üncü maddesinde ve diğer kanunlarda belirtilen ticari davalardan, konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır." 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun 18/A maddesi uyarınca, "..(2) Davacı, arabuluculuk faaliyeti sonunda anlaşmaya varılamadığına ilişkin son tutanağın aslını veya arabulucu tarafından onaylanmış bir örneğini dava dilekçesine eklemek zorundadır.
 Bu zorunluluğa uyulmaması hâlinde mahkemece davacıya, son tutanağın bir haftalık kesin süre içinde mahkemeye sunulması gerektiği, aksi takdirde davanın usulden reddedileceği ihtarını içeren davetiye gönderilir. İhtarın gereği yerine getirilmez ise dava dilekçesi karşı tarafa tebliğe çıkarılmaksızın davanın usulden reddine karar verilir. Arabulucuya başvurulmadan dava açıldığının anlaşılması hâlinde herhangi bir işlem yapılmaksızın davanın, dava şartı yokluğu sebebiyle usulden reddine karar verilir." Bu hukuki açıklamalar ışığında somut olaya gelindiğinde; davacının iş bu davadaki talebinin, icra takibine konu çek nedeniyle ödediği paranın istirdadına ilişkin olduğu, TTK'nın 5/A maddesine göre zorunlu arabuluculuğa tabi olduğu, dava dilekçesinde ve deliler kısmında zorunlu arabuluculuğa başvuru yapıldığının belirtildiği, UYAP ortamında delillerin dava dilekçesine eklendiği anlaşılmıştır. Davacının dava tarihinden önce 17.01.2020 tarihinde arabuluculuğa başvurduğu, İstanbul Arabuluculuk Bürosunun ... numaralı dosyası ile yapılan işlem sonucu tarafların anlaşamadığına ilişkin son tutanağın tutulduğu ve tutanak suretinin dava dilekçesi ekinde mahkemeye sunulduğu görülmüştür.
 Bu durumda, zorunlu arabuluculuk tutanağının aslının sunulması için davacı vekiline uygun süre verilerek, sunulması halinde göre işin esasının incelenmesi gerekirken, hatalı değerlendirme ile yazılı şekilde karar verilmesi doğru görülmediğinden davacı vekilinin istinaf başvurusunun kabulüne karar verilmiştir. Davacı yanca, istinaf başvurusunda, dava dilekçesinde istenilen tedbirin de talep edildiği, tedbir talebinin koşullarının oluşup oluşmadığının ilk derece mahkemesince değerlendirilmesi gerektiği anlaşıldığından, bu hususta bir karar verilmemiştir. Açıklanan bu gerekçelerle, ilk derece mahkemesince dava şartlarına aykırı karar verildiği anlaşılmakla, HMK'nın 353/1.a.4. maddesi uyarınca, ilk derece mahkemesinin istinafa konu kararının kaldırılmasına ve davanın yeniden görülmesi için dosyanın kararı veren ilk derece mahkemesine gönderilmesine dair aşağıdaki karar verilmiştir.
@@ -92,6 +94,8 @@ Bu durumda istirdat talebine ilişkin davanın arabuluculuk dava şartına tabi 
 
 ## Ankara BAM 22. HD 2021/424 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/642790000)
+
 Mahkemece, 6102 sayılı TTK’nın 5.m ve 01.01.2019 tarihinde yürürlüğe giren 7155 sayılı Kanun’un 20.m ile 5/A m.nin eklendiği, bu maddeye göre TTK’nın 4. maddesinde ve diğer kananlarda belirtilen ticari davalardan konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında arabulucuya başvurulmuş olmasının dava şartı olarak düzenlendiği, davacı tarafından dava konusu ettiği çekin istirdadının talep edildiği, davadan önce arabulucuya başvuru yapılmadığının anlaşıldığı, 6102 sayılı TTK 5/A ve 6325 sayılı Kanun’un 18/A-2.m uyarınca davanın arabulucuya tabi olduğu ve dava şartı olduğu, dava şartının yerine getirilmediği gerekçesi ile HMK’nin 114 ve 115.m uyarınca dava şartı yokluğundan davanın usulden reddine karar verilmiştir.
 
 …
@@ -100,6 +104,8 @@ TTK'nın 5/A maddesine göre, konusu bir miktar paranın ödenmesi olan alacak v
 
 ## İstanbul BAM 16. HD 2020/2127 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/614260300)
+
 G E R E K Ç E : Uyuşmazlık; arabulucuk dava şartının iş bu dava yönünden uygulanıp uygulanamayacağının tespitine ilişkindir.01.01.2019 tarihinde yürürlüğe giren 6102 sayılı Kanun'un 5/A. maddesinde "dava şartı olarak arabuluculuk" başlığı ile; "Bu Kanun'un 4. maddesinde ve diğer kanunlarda belirtilen ticari davalarda konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır" şeklinde düzenleme yapılmıştır. TTK'nın 5/A maddesine göre, konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmadan önce arabulucuya başvurulmuş olması dava şartı ise de; çekten kaynaklanan, menfi tespite ilişkin iş bu uyuşmazlıkta bir paranın ödenmesi yahut bir zararın tazmininin istenmediği, menfi tespit davasının alacak davası mahiyetinde değerlendirilemeyeceği göz önüne alınarak, somut olay yönünden davacı tarafın arabulucuya başvuru zorunluluğu bulunmamaktadır. Yargıtay 19. Hukuk Dairesi'nin 13/02/2020 tarihli 2020/85 Esas- 2020/454 Karar sayılı olup "Bölge Adliye Mahkemeleri Hukuk Dairelerinin kesin nitelikteki kararları arasındaki uyuşmazlığın giderilmesine yönelik kararında";
 "7155 Sayılı Kanun'un 20. Maddesi ile 6102 Sayılı TTK'na eklenen 5/A maddesi gereğince ticari nitelikteki menfi tespit davalarında dava açılmadan önce arabuluculuğa gidilmesinin zorunlu olmadığına ve arabulucuya gidilmiş olmasının bir dava şartı olmadığına, uyuşmazlığın bu şekilde giderilmesine" karar verilmiştir. Açıklanan nedenle davacı tarafın istinaf isteminin kabulü ile HMK'nın 353/1-a-4 maddesi uyarınca kararın kaldırılmasına, dosyanın yargılamaya devam edilmek üzere mahkemesine gönderilmesine karar verilmiştir.
 
@@ -107,12 +113,16 @@ H Ü K Ü M : Yukarıda açıklanan nedenlerle:1-Davacı vekilinin istinaf istem
 
 ## İstanbul BAM 16. HD 2020/1790 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/600524300)
+
 Kaldı ki Yargıtay 19. Hukuk Dairesi de ESAS NO: 2020/85 KARAR NO : 2020/454 KARAR TARİHİ : 13.02.2020 olan BÖLGE ADLİYE MAHKEMELERİ HUKUK DAİRELERİ’NİN KESİN NİTELİKTEKİ KARARLARI ARASINDAKİ UYUŞMAZLIĞIN GİDERİLMESİNE YÖNELİK KARAR ile "....Kanun maddesinin metni ve gerekçesi bu kadar açık ve net olup zorlamayla da olsa genişletici bir yorum yapılmasına elverişli değildir. Zaten ileri ve özgürlükçü hukuk düzenlerinde zorunlu ve emredici kuralların dar yorumlanması esastır.
 Hal böyle olunca, yukarıda mahiyeti açıklanan menfi tespit davalarının ticari bir dava olduğu için TTK’nun 5/A maddesi kapsamına alınması ve böyle bir davayı açmak isteyen kişinin önce arabulucuya başvurmaya zorlanması, kanuna aykırı olduğu gibi sayısız hukuki sakıncalara da neden olacaktır...." denilerek uyuşmazlık hakkında bağlayıcı karar vermiştir.Mahkememizin de uygulaması baştan itibaren aynı görüş doğrultusundadır.Bu nedenle ; eldeki dava kambiyo senedi hakkında bir borçlu bulunmadığnıın tespiti olmakla zorunlu arabuluculuğa tabi olmadığından ilk derece mahkemesinin kararı yerinde görülmediğinden istinaf başvurusun kabulü ile kararın kaldırılmasına ve yargılama yapılmak üzere ilk derece mahkemesine gönderilmesine karar vermek gerekmiştir.
 
 H Ü K Ü M :Yukarıda açıklanan gerekçe ile 1 - Davacı yanın istinaf başvurusunun HMK 353/1-a-4 ve 353/1-a-6 maddeleri gereğince KABULÜ ile ilk derece mahkemesi kararının KALDIRILMASINA Yargılama yapılması için dosyanın ilk derece mahkemesine GÖNDERİLMESİNE 2- Davalı yanca yatırılan peşin harcın talebi halinde yatırana iade edilmesine 3-İstinaf yargılama gideri olan başvuru harcı gideri 148 …
 
 ## İstanbul BAM 16. HD 2020/1276 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/585644200)
 
 C-)İlk Derece Mahkemesi Kararı : İlk derece mahkemesince, "dosyanın incelemesinde, davacının senetlerde imza inkarının bulunmadığı, davalı tarafa verilen senetlerin baskı ve tehdit altında verilmek zorunda kalındığının savunulduğu ve bu nedenle borçlu olunmadığının tespitini talep ettiği, bu durumda davanın bir alacağın varlığı veya yokluğunun tespitine ilişkin olduğu ve TTK 5/A maddesi uyarınca zorunlu arabuluculuğa tabi olduğu, davacı tarafın arabulucuya başvuru yapmadan işbu davayı açtığı, arabuluculuk başvurusu yapılmış olmasının dava şartı olduğu ve dava şartı eksik olduğundan usulden reddi gerektiği" gerekçesiyle davacının davasının zorunlu arabuluculuk başvurusuna tabi olup bu şart gerçekleşmediğinden dava şartı yokluğu nedeniyle usulden reddine karar verildiği görülmüştür.
 
@@ -130,6 +140,8 @@ Dava dilekçesine ekli son tutanaklarda, davalı ...'a ulaşılması ve ilk topl
 
 ## İstanbul BAM 13. HD 2020/704 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/585313000)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi 25/12/2019 tarih 2019/795 Esas 2019/125 Karar sayılı kararında;"Dava, TTK’nun 818/1-s yollamasıyla 757-764. maddeleri hükümlerine göre zayii (kayıp) nedeniyle çek iptali istemine ilişkindir.6102 sayılı TTK'nın 818/1-s maddesinin yollamasıyla dava konusu çek zayii davasında uygulanması gereken TTK'nın 758. maddesine göre: (1) Poliçeyi eline geçiren kişi bilindiği takdirde, mahkeme, dilekçe sahibine iade davası açması için uygun bir süre verir.(2) Dilekçe sahibi verilen süre içinde davayı açmazsa, mahkeme, muhatap hakkındaki ödeme yasağını kaldırır.Kıymetli evrakta hakkın senede bağlı olması nedeniyle, senedin zayii olması halinde hak sahibine iptal kararı alarak hakkını senetsiz olarak ileri sürme ya da yeni bir kıymetli evrak tanzimini isteme olanağı tanınmak istenmiştir.
 
 …
@@ -142,11 +154,15 @@ HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 
 
 ## İstanbul BAM 16. HD 2019/1732 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/524380800)
+
 G E R E K Ç E :Davanın, bono bedelinin ödendiği iddiasına dayalı Menfi Tespit davası olduğu, 6102 sayılı TTK 5.maddesine eklenen 5/A maddesinde "bu Kanun'un 4.maddesinde ve diğer kanunlarda belirtilen ticari davalardan, konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır." hükmünün düzenlendiği, davanın konusunun bir miktar paranın ödenmesine ilişkin alacak ve tazminat olmadığı, bono bedelinin ödendiğinden bahisle borçlu bulunmadığının tespiti talepli olduğu göz önüne alınarak, mahkemenin arabulucuya başvurulmadığından bahisle dava şartı yokluğundan usulden red kararının yerinde olmadığı kanaatiyle, davacı vekilinin istinaf başvurusunun kabulüne, mahkeme kararının kaldırılmasına, yargılamaya kaldığı yerden devam edilmek üzere dosyanın mahkemesine gönderilmesine karar verilmiştir.
 
 H Ü K Ü M : Yukarıda açıklanan nedenlerle:1-Davacı vekilinin istinaf isteminin kabulü ile, 6100 sayılı HMK'nın 353/1-a-4 maddesi gereğince, İstanbul 6.Asliye Ticaret Mahkemesinin 23.01.2019 tarihli 2019/32 E. - 2019/72 K.sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 12. HD 2019/1670 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/556401600)
 
 İLK DERECE MAHKEMESİ KARARI:İlk derece mahkemesince yapılan yargılama sonucunda, çeke ilişkin banka cevabı yazısında çekin ibraz edildiğinin bildirildiği, akabinde davacıya ihtarlı tebligat çıkartılarak çeke ilişkin istirdat davası açmak üzere kesin süre verildiği, davacı vekili tarafından ibraz edilen 04.10.2019 tarihli dilekçe ile, istirdat davası açmak üzere arabuluculuğa başvurulduğunun bildirdiği ve buna ilişkin başvuru formunun ibraz edildiği, ancak iş bu dilekçenin dosya arasına 30.10.2019 tarihinde alındığı, bu nedenle 23.10.2019 tarihli duruşmasız ön inceleme tutanağındaki kısa kararda istirdat davası açılmadığından konusuz kalmakla karar verilmesine yer olmadığına, çek üzerindeki ödeme yasağının kaldırılmasına ilişkin karar verildiği gerekçesiyle davacı verilen kesin sürede istirdat davası açmadığından dava konusuz kalmakla karar verilmesine yer olmadığına, ilgili bankaya müzekkere yazılarak çek üzerindeki ödeme yasağının kaldırılmasına karar verilmiştir.
 
@@ -159,6 +175,8 @@ Nitekim ilk derece mahkemesince de gerekçesi hatalı olsa da sonucu itibariyle 
 HÜKÜM :Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun KISMEN KABULÜNE; Bakırköy 1.Asliye Ticaret Mahkemesi'nin 23/10/2019 Tarih 2019/281 Esas 2019/1094 Karar sayılı hükmün HMK 353(1)b-2 gereği KALDIRILMASINA; "Konusu kalmayan davanın esası hakkında bir KARAR VERİLMESİNE YER OLMADIĞINA …
 
 ## İstanbul BAM 14. HD 2019/457 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/494069100)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ İlk daraca mahkemesince dosya üzerinden yaptığı inceleme sonucunda; "...Dosyanın incelenmesinde; davacı vekili tarafından davalı aleyhine alacak davası açılmış ise de, 01/01/2019 tarihinde yürürlüğe giren 7155 sayılı kanunun 20.maddesinde açıklandığı üzere, '...ticari davalarda konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmadan önce Arabulucuya başvurulmuş olması dava şartıdır' ve aynı kanunun 23.maddesinin 2.fıkrasında '...arabulucuya başvurulmadan dava açıldığının anlaşılması halinde herhangi bir işlem yapılmaksızın davanın dava şartı yokluğu sebebiyle usulden reddine karar verilir' denildiğinden davacı vekili tarafından davalı aleyhine açılan iş bu davada arabulucuya başvurma dava şartı gerçekleşmediğinden davanın dava şartı yokluğu sebebiyle usulden reddine karar vermek gerektiği..." gerekçesiyle, davacı vekilinin davalı aleyhine açmış olduğu itirazın iptali davasının dava şartı yokluğu sebebiyle usulden reddine karar verilmiştir.Bu karara karşı davacı vekili, yasal süresi içinde istinaf kanun yoluna başvurmuştur.
 

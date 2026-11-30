@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2022/886 E., 2022/6052 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/804842000)
+
 …
 
 … Bölge İdare Mahkemesi …. İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının, davalı idare tarafından 1/1000 ölçekli uygulama imar planı değişikliğine ilişkin kısmının esası yönünden, davacı tarafından 1/1000 ölçekli uygulama imar planı değişikliğine ilişkin kısmının gerekçesi, 1/5000 ölçekli nazım imar planı değişikliğine ilişkin kısmının esası yönünden temyizen incelenerek bozulması istenilmektedir.
@@ -49,6 +51,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2021/3806 E., 2022/6046 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/805006500)
+
 …
 
 ...
@@ -69,6 +73,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2021/152 E., 2022/4479 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/812686500)
+
 İstanbul ili, Eyüpsultan ilçesi, … Mahallesinde bulunan … yerleşkesine yönelik olarak Çevre ve Şehircilik Bakanlığınca 04.09.2018 tarihinde onaylanan ve 11.09.2018 - 11.10.2018 tarihleri arasında askıya çıkarılan 1/5000 ölçekli nazım imar planı değişikliğinin ve 1/1000 ölçekli uygulama imar planı değişikliğinin iptali istemiyle açılan davada, konusu kalmayan dava hakkında karar verilmesine yer olmadığı yolundaki … İdare Mahkemesinin … tarih ve E:… , K:… sayılı kararına karşı yapılan istinaf başvurusunun reddine dair … Bölge İdare Mahkemesi … İdari Dava Dairesince verilen … tarih ve E:… , K:… sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
 
 …
@@ -82,6 +88,8 @@ Görülmekte olan davada, konusu kalmayan dava hakkında karar verilmesine yer o
 
 ## Danıştay 6. D. 2021/106 E., 2022/4478 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/812683000)
+
 İstanbul ili, Eyüpsultan ilçesi, … Mahallesinde bulunan … yerleşkesine yönelik olarak 05.09.2019 tarihinde onaylanan ve 18.09.2019 - 18.10.2019 tarihleri arasında askıya çıkarılan 1/5000 ölçekli nazım imar planı değişikliğinin ve 1/1000 ölçekli uygulama imar planı değişikliğinin iptali istemiyle açılan davada, konusu kalmayan dava hakkında karar verilmesine yer olmadığı yolundaki … İdare Mahkemesinin … tarih ve E:… , K:… sayılı kararına karşı yapılan istinaf başvurusunun reddine dair … Bölge İdare Mahkemesi … İdari Dava Dairesince verilen … tarih ve E:… , K:… sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
 
 …
@@ -94,6 +102,8 @@ Bölge İdare Mahkemesi Dördüncü İdare Dava Dairesinin … tarihli, E:… , 
 … Bölge İdare Mahkemesi … İdari Dava Dairesince verilen … tarih ve E:… , K:… sayılı karar ve dayandığı gerekçe hukuk ve usule uygun olup bozulmasını gerektirecek bir sebep bulunmadığından, anılan kararın ONANMASINA …
 
 ## Danıştay 6. D. 2018/545 E., 2022/3799 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/766524400)
 
 …
 
@@ -109,6 +119,8 @@ Bu itibarla, dava konusu imar planlarının onay süreci içerisinde Turizmi Te�
 … Bölge İdare Mahkemesi … İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2019/135 E., 2022/3585 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/798998100)
 
 …
 
@@ -128,6 +140,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2021/4740 E., 2022/2287 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/762757300)
+
 …
 
 … İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
@@ -141,6 +155,8 @@ Bu durumda, yetkide ve usulde paralellik ilkesi gereği İmar Kanununun 45. madd
 … İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararın bozulmasını gerektirecek bir sebep bulunmadığından, temyiz isteminin reddi ile anılan kararın yukarıda açıklanan değişik gerekçeyle ONANMASINA …
 
 ## Danıştay 6. D. 2020/10822 E., 2022/2097 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/763348200)
 
 …
 
@@ -159,6 +175,8 @@ Bu açıklamalar ışığında uyuşmazlığın özelinde değerlendirme yapıld
 Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile anılan kararının kaldırılarak yukarıda özetlenen gerekçeyle davanın reddi yolundaki temyize konu … Bölge İdare Mahkemesi … İdari Dava Dairesinin … tarih ve E:… , K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2018/6768 E., 2022/318 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/793137600)
 
 …
 
@@ -179,6 +197,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2018/8433 E., 2022/252 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/752840500)
+
 …
 
 ... İdare Mahkemesinin … tarihli, E:…, K:… sayılı kararına karşı yapılan istinaf başvurusunun reddine dair … Bölge İdare Mahkemesi … İdari Dava Dairesince verilen … tarih ve E:…, K:… sayılı kararın temyizen incelenerek bozulması istenilmektedir.
@@ -192,6 +212,8 @@ Yukarıda yer verilen Kanun hükümlerine göre imar planı, imar planı revizyo
 Açıklanan nedenlerle, … Bölge İdare Mahkemesi … İdari Dava Dairesince verilen … tarih ve E:…, K:… sayılı kararın BOZULMASINA …
 
 ## Danıştay 6. D. 2019/17441 E., 2022/229 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/750726100)
 
 …
 
@@ -211,6 +233,8 @@ Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile an�
 
 ## Danıştay 8. D. 2018/2961 E., 2022/75 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/743604000)
+
 Dava konusu Tebliğin 2. maddesi ile, yapılaşma olmayan arazilerin de bedelsiz devirlerinin yapılmasının meraların vasıflarını yitirmesine sebep olacağı; Tebliğin 3. maddesine eklenen (e) bendi ile Kanun ve yönetmelik hükümlerine aykırı olarak bedelsiz devre olanak tanındığı, Tebliğin 3. maddesi ile, önceden arazi üzerinde yapılaşma olması ve kişinin yapı sahibi olması beklenirken, bunun kaldırılarak kanuni ve akdi halefler eklenerek kapsamın genişletildiği, ayrıca, açılacak davalarla ilgili kısmı yönünden, yargılama konusu olsa dahi yargılama sonucu beklenmeden bedelsiz devrin önünün açıldığı; düzenlemelerin üst hukuk normlarına aykırı olduğu, Bakanlığın Anayasa ile koruma altına alınan koruma görevini ihlal ettiği, her ne kadar mera vasfını yitirmiş alanlar için mera komisyonu karar alacak ise de, takdir yetkisine sahip komisyon tarafından, böylesine önemli arazilerin vasfının bir idari işlem ile değişebileceği iddia edilmektedir.
 
 …
@@ -226,6 +250,8 @@ Yukarıda yer verilen Mera Kanunu hükmü ile, 01/01/2003'ten önce kesinleşmi�
 Dava konusu 381 Nolu Tebliğin 2. maddesi ile 3. maddesinin, Tebliğin "b) Devredilebilecek kişiler" başlıklı alt bölümünde geçen "yapı sahibi" ibaresinin yürürlükten kaldırılmasına ilişkin kısmının İPTALİNE …
 
 ## Danıştay 6. D. 2018/4458 E., 2021/13369 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/746863500)
 
 …
 
@@ -244,6 +270,8 @@ alınarak karara bağlanması gerektiği, yetki yönünden hukuka aykırı şeki
 Dava konusu işlemin iptaline ilişkin …
 
 ## Danıştay 6. D. 2019/15503 E., 2021/12020 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/746754500)
 
 …
 

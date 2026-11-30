@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Erzurum BAM 3. HD 2026/156 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207742600)
+
 Davalı vekili cevap dilekçesinde özetle; davacının dava dilekçesindeki iddialar gerçeğe ve hukuka aykırı olduğunu, öncelikle 17/.../2010 tarihli genel kredi sözleşmesinde, davacı müşterek borçlu ve müteselsil kefil olduğunu, davacının iddia ettiği gibi, davacı sadece kefil olmayıp aynı zamanda müşterek borçlu olduğunu, dolayısıyla, davacının sadece kefil olduğu ve diğer borçlu ...’ın 2010 yılında müvekkil bankadan kullanmış olduğu kredi için kefil olduğunu, borcun ödenmesi nedeniyle sorumluluğun kalktığını, bu tarihten sonra çekilen kredilere kefil olmadığını, bu nedenle de borcu olmadığını, kefil olduğu kredi sözleşmesinin sona erdiğini ve bu nedenle kendisinin de kefaletinin sona ermesi gerekirken, müvekkilinin kefaleti devam ettirdiği iddiasının hem gerçeğe hem de hukuka aykırı olduğunu, davalı müvekkilinin, davacı borçlulara kredi kullandırdığını ve borçlularda kredi borcunu ödemek için kambiyo senedi tanzim etmiş ve müvekkiline verdiklerini, söz konusu borç ödenmeyince, davalı müvekkilinin, alacağın tahsili amacıyla, borçlular hakkında, Erzurum ...İcra Müdürlüğünün 2019 / ... esas sayılı dosyasıyla icra takibi açtığını, davacı borçlu, icra takibine itiraz ettiğini ve takibin
 iptali için Erzurum ....
 
@@ -67,6 +69,8 @@ Davanın KISMEN KABULÜ İLE; keşidecisi davacı, lehdarı davalı olan 30/04/2
 
 ## Diyarbakır BAM 6. HD 2026/80 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193052400)
+
 Davalı vekili; dava dilekçesinde davacı tarafın davasının konusu olmayan müvekkiline ait aynı icra dairesinde mevcut başka icra dosyalarının olduğunun beyan edildiğini, bu türden ifşaların KVKK ve TCK kapsamında olduğunu, bu sebeple her türlü hukuki haklarını saklı tuttuklarını, kaldı ki davanın konusu ile müvekkiline ait diğer alacakların ilgisi olmadığını, mahkeme tarafından da işbu dosyaların dava dosyasına gönderilmesinin herhangi bir netice sağlamayacağını, dosyaya alındığında da davacının kumar iddialarının kanıtlanmasının mümkün olmadığını, işbu menfi tespit davasının teknik bir dava olduğunu, davacı tarafından senede karşı senet ile ispat dışında, tanık da dahil hiç bir delile dayanmasına muvafakat etmediklerini önemle beyan ettiklerini, davacı tarafın dava dilekçesinde icra takibine ve davaya konu senet altındaki mevcut imzasını ikrar ettiğini, imzası ikrar edilmiş bono hakkındaki tüm hukuk kurallarının iş bu dosyada da geçerli olduğunu, imzası ikrar edilmiş bir senet hakkında her türden itirazın kabul edilebilmesi için yine imzası ikrar edilmiş başkaca yazılı bir belgenin gerektiğini, hiç bir şekilde kabul etmemekle birlikte davacının kumar borcu iddiasını da ispatlamakla
 yükümlü olduğunu, davacının borç ödemekten kaçmak maksadı ile asla ve asla kabul edilmediği şekilde borcunu kumar borcu kılıfına sokmaya çalıştığını, 6100 sayılı HMK'nun 200 ve 201. maddelerinin uygulanması yönünden Yargıtay'ın yerleşik içtihatlarının olduğunu, senede karşı senetle ispat zorunluluğunun olduğunu, dolayısı ile davacının iddialarını senet ile ispat etmediği sürece açıkça tanık fotoğraf ve sair delillere dayanmasına muvafakatlerinin olmadığını, davaya ve icra takibine senedin açıkça bir borç ikrarını içeren illetten mücerret ve nakde karşılık olarak düzenlenen bir senet olduğunu, aksini iddia edenin yine senet ile ispata zorunlu olduğunu, kumar borcu iddialarını kabul etmediklerini, esasen senedin nakden verilen bir bedel için düzenlendiğini, senedin borçlu davacının müvekkili alacaklıdan bono üzerindeki miktarda parayı aldığını ispat ettiğini, ispat yükünün bu paranın verilmediğini iddia eden tarafa ait olduğunu ileri sürerek, davacının mesnetsiz ve kanunlara aykırı tüm talep ve iddialarının reddine, haksız ve kötü niyetle açılmış hukuki mesnetten yoksun davanın reddine, davacı aleyhine dava değerinin %20'sinden aşağı olmayacak oranda icra inkâr tazminatına ve %10u
 miktarında para cezasına hükmedilmesine karar verilmesini talep etmiştir.
@@ -87,6 +91,8 @@ Davaya ve icra takibine konu senedin keşidecisinin davacı ..., lehdarın daval
 
 ## Sakarya BAM 7. HD 2025/2240 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190366600)
+
 Davacı vekilinin dava dilekçesinde özetle; davacı aleyhine davalı tarafından Sakarya 3. İcra Dairesi 2023/3945 esas numaralı dosya ile haksız şekilde icra takibi başlatıldığını, davacı aleyhine başlatılan söz konusu haksız icra takibinde takibe konu edilen 25.000,00 euro bedelli senetten dolayı davacının, davalıya borçlu olmadığını, işletilmiş olan faiz ve talep edilen faiz oranlarının yüksek olduğunu ve itiraz ettiğini, Takibe konu 25.000,00 Euro bedelli 31.03.2023 vade tarihli senet içeriği incelendiğinde senet bedelinin nakten ödendiği yazıldığını; senet metninde bedelin nakden ödendiği yazılı olduğu için ispat yükünün nakden verdiği para karşılığı senet aldığını ileri süren davalı - alacaklıda olduğunu, Sakarya 3.
 
 …
@@ -103,6 +109,8 @@ Dosyanın incelemesinde; davalı tarafından, davacı aleyhine Sakarya 3. İcra 
 
 ## Kayseri BAM 6. HD 2025/2164 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179421900)
+
 Davacı vekilinin 07/10/2025 tarihli talep dilekçesi özetle; 01/10/2025 tarihli talep dilekçelerinde daha önce verilen ödeme yasağına ilişkin İİK 72/3 maddesi kapsamında verilen tedbirin yerine icra takibinin durdurulmasına yönelik İİK 72/2 maddesi kapsamında icra takibinin durdurulmasına yönelik tedbir kararı verilmesini talep ettiklerini, mahkemece 09/10/2025 tarihli ara karar ile ihtiyati tedbir taleplerinin reddine karar verildiğini, her ne kadar istinaf ilamının kesinleşmemesi sebebiyle talepleri reddedilmiş ise de, icra müdürlüğü kararı ile kesinleşme beklenmeden takibin iptali edildiğini, ayrıca istinaf karar ilamı davalı tarafa tebliğ edilmiş olup 15/10/2025 tarihi itibarıyla davalı tarafın kararı temyiz etme süresi de dolduğundan istinaf mahkemesi kararı kesinleşmiş olup davalı tarafın müvekkili aleyhine başlattığı icra takibi kesin olarak ortadan kalktığından dolayı taleplerinin tekrar değerlendirilmesi gerektiğini bildirerek ödeme yasağına ilişkin İİK 72/3 maddesi kapsamında verilen tedbir kararı yerine İİK 72/2 maddesini kapsamında icra takibinin durdurulmasına yönelik tedbir kararı verilmesini talep etmiştir.
 
 …
@@ -115,6 +123,8 @@ Esas sayılı icra takibine konu bonoya istinaden Kayseri Cumhuriyet Başsavcıl
 Kayseri 2. Asliye Ticaret Mahkemesi'nin 17/10/2025 tarihli, 2025/595 Esas sayılı ara kararının hukuka uygun olduğunun anlaşılması nedeniyle ihtiyati tedbir talep eden davacılar vekilinin istinaf başvurusunun H.M.K. 'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2025/2137 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186812700)
 
 Davacılar vekili dava dilekçesinde özetle; taraflar arasında, merkezi Karadağ'da bulunan şirketteki davalı hisselerinin davacılara devri amacıyla hisse devir protokolü imzalandığını, porotokole Karadağ Hukuku'nun uygulanacağının kararlaştırıldığını, davalıya 30.000,00-Euro ödeme yapıldığını, ayrıca beş bono düzenlenerek verildiğini, ancak taraflar arasındaki sözleşmenin geçersiz olduğunu, bu nedenle bonoların bedelsiz kaldığını ve yapılan ödemenin istirdadı gerektiğini, davalının davacılar aleyhine 30/09/2025 tarihli ve 10.000,00-Euro bedelli bonoya dayalı olarak kambiyo takibi başlattığını ileri sürerek; 30/12/2024 tarihli hisse devir protokolünün geçersiz olduğunun tespitine, bu protokol kapsamında düzenlenip davalıya verilen 30.03.2025 tarihli 10.000,00 Euro bedelli, 30.09.2025 tarihli 10.000,00 Euro bedelli, 30.10.2025 tarihli 10.000,00 Euro bedelli, 30.11.2025 tarihli 10.000,00 Euro bedelli ve 25.12.2025 tarihli 44.500,00 Euro bedelli senetlerin geçersizliğinin, bu senetlerden ötürü davalıya borçlu olunmadığının tespitine, davalıya ödenen 30.000,00 Euro'nun iadesine karar verilmesini talep etmiş;
 16/10/2025 tarihli talep dilekçesinde özetle; davacılar aleyhine davalı tarafından 30.09.2025 tarihli 10.000,00 Euro bedelli bonoya dayalı başlatılan Bakırköy 13.
@@ -133,6 +143,8 @@ Davacıların istinaf başvurusunun KABULÜ ile; Bakırköy 3. Asliye Ticaret Ma
 
 ## Sakarya BAM 7. HD 2025/1907 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179525400)
+
 Davalı cevabında özetle; davalı taraf takibe dayanak senetlere karşılık senetle ispat kuralının geçerli olduğunu tanık dinletme taleplerine muvafakat vermediklerini, ispat yükünün davacıda olduğunu belirterek davanın reddini, %20 oranında tazminata hükmolunmasını talep etmiştir.
 
 …
@@ -149,6 +161,8 @@ Sakarya 4. İcra Dairesinin 2023/2793 Esas sayılı takip dosyasında takip daya
 
 ## İstanbul BAM 13. HD 2025/1896 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184220100)
+
 HMK'nın 355. maddesine göre istinaf incelemesi; istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırılık görüldüğü takdirde ise resen gözetilmek suretiyle yapılmıştır. Dava; İstanbul Anadolu 15. İcra Müdürlüğü'nün ... esas sayılı kambiyo takibine dayanak bonodan ötürü davalıya borçlu olmadığının tespiti istemli menfi tespit davasıdır. Davacı tarafından eldeki menfi tespit davası ikam edilmeden önce İstanbul Anadolu 5 Asliye Ticaret Mahkemesi'nin 2025/327 D.İş sayılı dosyası üzerinden, icra veznesine yatacak paranın alacaklıya ödenmemesi için ihtiyati tedbir kararı verilmesi talep edilmiş, mahkemece 2025/327 D.İş, 2025/288 Karar sayılı ve 11/03/2025 tarihli karar ile istemin %15 teminat mukabilinde kabulüne karar verilmiştir. Bu karara karşı aleyhine ihtiyati tedbir kararı verilen tarafından itiraz kanun yoluna başvurulmuştur.
 Davacı tarafından ihtiyati tedbir kararı akabinde, arabuluculuk süreci tamamlanarak 21/04/2025 tarihinde eldeki menfi tespit davası ikame edilmiş, mahkemece, menfi tespit davasının eki sayılan ihtiyati tedbir dosyasına sunulan itiraz duruşmalı olarak değerlendirilmiş ve 18/07/2025 tarihli ara karar ile tedbire itirazın reddine karar verilmiştir. Davalı yanca tedbire itirazın reddine dair bu karara karşı istinaf kanu yoluna başvurulmuştur. İstanbul Anadolu 15. İcra Dairesi'nin ... esas sayılı takip dosyası kapsamından; davalının davacı aleyhine, 250.000,00-Euro bedelli, 02/10/2024 tanzim tarihli, 05/02/2025 vadeli bonoya dayalı olarak toplam 250.000,00-Euro alacağın tahsili talebiyle kambiyo senetlerine özgü icra takibi başlattığı anlaşılmıştır.İİK'nın 72/3. maddesi uyarınca; icra takibinden sonra açılan menfi tespit davasında tedbir yolu ile takibin durdurulmasına karar verilemez. Ancak borçlu gecikmeden doğan zararları karşılamak ve alacağın %15'inden az olmamak kaydıyla göstereceği teminat karşılığında, mahkemeden ihtiyati tedbir yolu ile icra veznesindeki paranın alacaklıya verilmemesini isteyebilir.
 6100 Sayılı HMK'nın 389/1 fıkrası uyarınca; mevcut durumda meydana gelebilecek bir değişme nedeniyle hakkın elde edilmesinin önemli ölçüde zorlaşacağından ya da tamamen imkânsız hâle geleceğinden veya gecikme sebebiyle bir sakıncanın yahut ciddi bir zararın doğacağından endişe edilmesi hâllerinde, uyuşmazlık konusu hakkında ihtiyati tedbir kararı verilebilir. Yine 6100 Sayılı HMK'nın 390/3 maddesine göre, tedbir talep eden, öncelikle tedbir istemine ilişkin dilekçesinde dayandığı ihtiyati tedbir sebebini ve türünü açıkça belirtmek ve davanın esası yönünden haklılığını yaklaşık olarak ispat etmek zorundadır. Buradaki ispatın ölçüsü, “yaklaşık ispat” kuralına göre belirlenir.Somut olayda, dosya içeriği delillere göre, HMK.
@@ -159,6 +173,8 @@ Davacı tarafından ihtiyati tedbir kararı akabinde, arabuluculuk süreci tamam
 Davalının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2025/1726 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184988800)
 
 Davalı.... A.Ş. vekili, müvekkili şirketin sorumluluğunun kusur ve poliçe limiti ile sınırlı olduğunu, 2918 sayılı yasanın 91. maddesine göre dava açılmadan önce sigorta şirketine başvuru yapılmasının zorunlu olduğunu, dava tarihinden itibaren yasal faiz uygulanması gerektiğini, değer kaybı hesabının trafik sigortası genel şartlarındaki hesaplama yöntemine göre yapılması gerektiğini, aracın daha önce kaza yapıp yapmadığının araştırılması gerektiğini savunarak davanın reddine karar verilmesini talep etmiştir.
 
@@ -181,6 +197,8 @@ Sözleşmenin içeriği ve ödeme amaçlı verilen senetlerin euro olarak düzen
 
 ## Kayseri BAM 6. HD 2025/1625 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170116500)
+
 Davacı vekili dava dilekçesinde özetle; Kayseri Genel İcra Dairesi'nin ...
 
 …
@@ -196,6 +214,8 @@ Somut olayda ise alacaklı tarafından borçlu aleyhine başlatılan kambiyo sen
 Kayseri 1. Asliye Ticaret Mahkemesi 'nin 2023/166 Esas 2025/385 sayılı kararının usul ve esas yönünden hukuka uygun olduğunun anlaşılması nedeniyle davacı vekilinin istinaf başvurusunun H.M.K. 'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Sakarya BAM 7. HD 2025/1508 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1172936300)
 
 Davacı vekilinin dava dilekçesinde özetle; aleyhinde Sakarya 1.
 

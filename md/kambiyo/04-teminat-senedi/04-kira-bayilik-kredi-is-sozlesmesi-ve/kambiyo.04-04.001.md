@@ -21,10 +21,14 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2023/825 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/948067600)
+
 Takibe dayanak senet 6102 sayılı Kanun'un 776 ncı maddesi uyarınca tüm unsurları içeren kambiyo senedi niteliğini haiz bono olup üzerinde teminata ilişkin bir kayıt bulunmadığından borçlunun başvurusu 2004 sayılı Kanun'un 169/a maddesi kapsamında borca itirazdır. Bu anlamda olmak üzere dayanak belgenin hangi ilişkinin teminatı olduğu yazılı belge ile kanıtlanmalıdır. 2004 sayılı Kanun'un 169/a maddesi uyarınca belgede takip dayanağı senede açıkça atıf yapılması zorunlu olup, açıkça atıf yapıldığının kabulü için senedin, vade ve tanzim tarihleriyle miktarlarının belirtilmesi gereklidir. Somut uyuşmazlıkta ise genel kredi sözleşmesinde takibe dayanak senede herhangi bir atıf yapılmadığı gibi alacaklının da senedin teminat senedi olduğuna dair kabulü bulunmamaktadır. Alacaklı vekilinin cevap dilekçesinde kullandırılmış olan krediler çerçevesinde verilmiş senet olduğu şeklindeki beyanı takip konusu senedin kredi sözleşmesinin teminatı olarak verildiği anlamına gelmez. Bu açıklama söz konusu senedin bankadan alınan kredi borcuna karşılık ifa amacıyla verildiğini gösterdiğinden, alacaklı vekilinin bu beyanı tek başına teminat iddiasını ispata yeterli değildir.
 Aynı husus Hukuk Genel Kurulunun 22.06.2021 tarihli ve 2017/12-357 Esas, 2021/824 Karar ile 14.06.2023 tarihli ve 2021/12-607 Esas, 2023/626 Karar sayılı kararlarında da benimsenmiştir.
 
 ## Yargıtay HGK 2021/152 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/660792100)
 
 Bir “teminat bonosu”ndan söz edilebilmesi için, ya bonoyu düzenleyen kişinin temel ilişkiden kaynaklanan ediminin (cezai şart öngörülen durumlar dışında) doğrudan doğruya belirli bir para borcunun ödenmesi olmaması yani paradan başka bir edim olması, ya da alacaklının uğrayacağı muhtemel zararları güvenceye bağlamak amacı ile bonoyu vermiş olması gerekir. Öğretide verilen örneklerde, örneğin bir müteahhidin inşaatı zamanında bitirememesi durumunda ödemek zorunda kalacağı cezai şart karşılığında verdiği bono bir teminat bonosu olduğu gibi, satın alınıp, bedeli ödenmekle birlikte tapuda henüz devri yapılmadığı için satın alan kişinin adına tescil edilemeyen bir taşınmazın bedeline ilişkin olarak düzenlenip alıcıya verilen ve devir gerçekleştikten sonra karşılıksız kalacağı öngörülen bir bono da bu niteliktedir. Aynı şekilde, kiracının, kiralanana vereceği muhtemel zararların teminatı olarak kiralayana verdiği bono da bu anlamda bir teminat bonosudur (Türk, A.: Kambiyo Senedi Borçlusu Tarafından Açılan Bedelsizliğe ve Hükümsüzlüğe Dayalı Menfi Tespit Davalarının Gösterdiği Özellikler, Dokuz Eylül Üniversitesi Hukuk Fakültesi Dergisi, Yıl 2005, Cilt 7, s. 329, 330).
 
@@ -50,6 +54,8 @@ Diğer taraftan bir senedin/bononun, iş sözleşmesi nedeniyle teminat senedi o
 
 ## Yargıtay 9. HD 2025/7455 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204027200)
+
 Davacı vekili dava dilekçesinde; müvekkilinin 29.10.2016 tarihinde ... ve ... kardeşlerin işini yapmaya başladığını, Şirketin o dönemdeki unvanının ... Turz. İnş.
 
 …
@@ -65,6 +71,8 @@ Davalı vekili cevap dilekçesinde; davacının iddialarının gerçeği yansıt
 Temyiz olunan İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2025/1822 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170395500)
 
 Davacı vekili; taraflar arasında 01.01.2012 başlangıç tarihli kira sözleşmesi düzenlendiğini, sözleşmede kira bedellerine karşılık senet düzenleneceğinin kararlaştırıldığını ve bu sözleşme gereği alınan senet dökümlerinin sözleşme ekinde gösterildiğini, müvekkilinin kira sözleşmesi uyarınca ödemelerini eksiksiz ve zamanında yaptığını, bu ödemeler karşılığında kira sözleşmesinin ekinde döküm listesinde belirtilen senetleri müveekkilin teslim aldığını, ancak buna rağmen davalının kira bedellerinin ödenmediği gerekçesiyle müvekkili hakkında icra takibi başlattığını, davalının kötüniyetli başlattığı takipte, müvekkilinin tahliye ve haciz baskısı altında önceden ödemiş olduğu kira bedellerini istirdat davası açma haklı saklı kalmak kaydıyla yeniden ödediğini ileri sürerek; icra takip dosyasına haciz ve tahliye tehdidi altında müvekkili tarafından yeniden ödenmek zorunda kalınan 496.431,63 TL’nin ödeme tarihinden işleyecek reeskont faizi ile davalıdan tahsiline, davalı aleyhine kötü niyet tazminatına karar verilmesini talep etmiştir.
 
@@ -83,6 +91,8 @@ Senetlerin ödeme karşılığında iade edileceğine ilişkin bu açık hüküm
 
 ## Yargıtay 11. HD 2024/8746 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112721800)
+
 Davalı vekili cevap dilekçesinde; dava dışı ... Karabükspor Kulübü Derneği ile müvekkili şirket arasında aktedilen faktoring sözleşmelerine istinaden adı geçen spor kulübünün Türkiye Futbol Federasyonu (TFF) da dahil olmak üzere doğmuş ve doğacak alacakları karşılığında spor kulübüne muhtelif tarihlerde finansman sağlandığını, adı geçen spor kulübünün içinde bulunduğu sportif ve mali koşullar nedeniyle finansmana konu edilen alacaklarının tahakkuk ve tahsili imkanının büyük ölçüde ortadan kalktığını ve bu durum beraberinde müvekkili şirketin alacağının tahsili imkanının da tehlikeye düştüğünü, bunun üzerine Beşiktaş 19.
 
 …
@@ -97,6 +107,8 @@ verenin, keşidecinin bu yöndeki iddia, savunma ve def’ilerine dayanması da 
 VI. SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacının temyiz itirazlarının kabulü ile Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2024/5412 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1064827400)
 
 Davacı vekili dava dilekçesinde; müvekkili ile dava dışı ... Trans Nak. ... Ltd.
 
@@ -118,6 +130,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 12. HD 2024/1842 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1010318600)
+
 Alacaklı tarafından (1) adet bonoya dayalı olarak başlatılan kambiyo senetlerine mahsus haciz yolu ile takipte; borçlunun, alacaklı ile aralarında imzalanan kredi sözleşmesi gereğince takip konusu senedin teminat amacıyla verildiğini, borcu olmadığını ileri sürerek takibin iptali istemiyle icra mahkemesine başvurduğu, 26.10.2020 tarihli beyan dilekçesi ile borcun tamamının takip tarihinden önce ödendiğini beyan ettiği, ilk derece mahkemesince; dayanak senet üzerinde teminat için verildiğine dair bir ibare bulunmadığı ve alacaklının da senedin teminat senedi olarak verildiğine ilişkin bir kabul beyanının bulunmadığı, borçlu tarafından senedin teminat senedi olduğuna ilişkin herhangi bir belge sunulmadığı, kredi sözleşmesinde de senede herhangi bir atıfta bulunulmadığı, borca itirazın İİK’nin 169/a-1 maddesi uyarına ispatlanamadığı gerekçeleriyle itirazın reddine karar verildiği, borçlu tarafından istinaf yoluna başvurulması üzerine, Bölge Adliye Mahkemesince; borca itiraz kapsamında takip tarihinden önce ödeme iddiası değerlendirilerek borçlunun istinaf başvurusunun kısmen kabulü ile takip konusu senedin takip tarihinden önce ödenmiş olduğu gerekçesi ile İİK’nın 169/a-6. maddesi
 uyarınca takibin durdurulmasına karar verildiği, kararın taraflarca temyiz edildiği görülmektedir.
 
@@ -128,6 +142,8 @@ uyarınca takibin durdurulmasına karar verildiği, kararın taraflarca temyiz e
 Alacaklı vekilinin temyiz itirazlarının kabulü ile, ... Bölge Adliye Mahkemesi 10. Hukuk Dairesi'nin 22/12/2022 tarih ve 2021/1642 Esas – 2022/3164 Karar sayılı kararının yukarıda yazılı nedenlerle, 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 373/2. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 11. HD 2024/1488 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1020286800)
 
 Davacı vekili dava dilekçesinde; müvekkilinin 27.12.2007-25.07.2014 tarihleri arasında dava dışı ... Taşımacılık İnş. Oto.
 
@@ -148,6 +164,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 .
 
 ## Yargıtay 3. HD 2023/1285 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/936897200)
+
 Davacılar; davalı ile aralarında kira ilişkisi olduğunu, davalıya boş senet verildiğini, senedin teminat senedi olmasına rağmen davalının bu senedi doldurarak takibe koyduğunu ileri sürerek, takip dosyası sebebiyle borçlu olmadığının tespiti ile lehine icra inkar tazminatına hükmedilmesini talep etmişlerdir.
 
 …
@@ -164,6 +182,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının davacı ... yararına BOZULMAS
 
 ## Yargıtay 12. HD 2022/3621 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/754962300)
+
 Somut olayda; taraflar arasında imzalanan kredi sözleşmesi ile bononun tanzim tarihi ve miktarının aynı olduğu, kredi sözleşmesinin ilgili maddesinde teminat olarak senet alınabileceğinin belirtildiği, her ne kadar takibe dayanak bonoya açıkça atıf bulunmuyor ise de, alacaklı tarafından verilen cevap dilekçesinde banka ile borçlular arasında imzalanan ihtiyaç kredisi sözleşmesine istinaden munzam senet teminatlı ihtiyaç kredisi açılarak kullandırıldığı beyan edildiğinden takibe konu senedin taraflar arasındaki kredi sözleşmesinin teminatı olarak verildiğinin kabulü gerekir.
 
 …
@@ -171,6 +191,8 @@ Somut olayda; taraflar arasında imzalanan kredi sözleşmesi ile bononun tanzim
 SONUÇ : Borçluların temyiz itirazlarının kabulü ile Gaziantep Bölge Adliye Mahkemesinin 12. Hukuk Dairesinin 17.09.2021 tarih ve 2021/233 E. - 2021/1854 K. sayılı kararının yukarıda yazılı nedenlerle, 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 373/2. maddeleri uyarınca BOZULMASINA …
 
 ## Yargıtay 11. HD 2022/1194 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/748889500)
 
 Davacı vekili; müvekkilinin, ...'ın çekeceği kredi için kefil sıfatıyla davalı banka ile 17/09/2015 tarihli kefalet sözleşmesi imzaladığını, fakat söz konusu sözleşmedeki müvekkilinin sorumlu olacağı azami miktar ile müteselsil kefil olduğuna ilişkin yazıların müvekkilin el yazısıyla yazılmadığını ve davalı banka tarafından gerçeğe aykırı olarak doldurulduğunu, kefalet sözleşmesinin şekil şartlarına aykırılıktan kefaletin geçersizliğinin tespiti için Samsun Asliye Ticaret Mahkemesi'nin 2018/854 esas sayılı davasının ikame edildiğini, ancak davalı bankanın bu kefalet sözleşmesi ile aynı gün 17/09/2015 düzenleme tarihini içeren bir bonoyu boş bir şekilde kefalet sözleşmesiyle aynı anda imzalatttığını, daha sonra bononun miktarını 3.500.000.-TL ve ayrıca bedeli nakden ahzolunmuştur şeklinde doldurduğunu, bu suretle müvekkilinin açığa imzasını kötüye kullandığını, davalı bankanın dava konusu bonoya istinaden yapabileceği takibin yargılama sonuçlanıncaya kadar tedbiren durdurulmasının elzem olduğunu ileri sürerek ihtiyati tedbir talebinin teminatsız olarak kabulü ile dava konusu bonoya istinaden yapılacak muhtemel icra takiplerinin durdurulmasına, davanın kabulü ile kesin hükümsüz
 kefalet sözleşmesine dayalı, gerçeğe ve hukuka aykırı doldurulan bono dolayısıyla müvekkilinin davalı bankaya herhangi bir borcunun olmadığının tespitine karar verilmesini talep ve dava etmiş; ıslah dilekçesi ile bono nedeniyle borçlu olmadığının tespiti, davalı bankanın başlattığı icra takibinin iptali ile %20’den az olmayan kötüniyet tazminatına hükmedilmesini talep etmiştir.
@@ -189,6 +211,8 @@ Bu durumda mahkemece, genel kredi sözleşmesi hesabının kat edilmesi sonrası
 SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz isteminin kabulü ile İlk Derece Mahkemesince verilen karara yönelik istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının BOZULARAK KALDIRILMASINA …
 
 ## Yargıtay 11. HD 2022/248 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/737569400)
 
 Davacılar vekili, davalı şirketin pvc işi yaptığını, müvekkilinin ise babası ile beraber davalı şirket ile cari hesap usulü ticaret yaptığını, müvekkilinden 70.000-TL'lik teminat senedi alan ve bu senetlerin dışında müvekkilinden şahsi senetlerini de alan davalı tarafın ayrıca yakın tanıdıkları olan ... isimli şahsa da müvekkilinin babası davacı ...’dan kendisine ait taşınmazın tapusunu teminat olarak aldığını, alınan maldan fazla ödeme yapıldığını, davalının teminat senedini de takibe koyduğunu, rehin bedelini kendisinin ödediği ...plaka ile ... plakalı araçların sahte belgeler ile satıldığını kendisinin ve babasının toplam olarak yaklaşık 600.000- TL haksız olarak zarara uğratıldığını bunun üzerine davalıya ihtarname keşide edildiğini, bugüne kadar ihtar gereğinin yerine getirilmediğini, davalı şirketin bu şekilde kendisine teminat olarak aldığı senedi alacağı olmadığı halde takibe koyması, müvekkilinin babasına ait evleri sattırması ve satılan malların karşılığı yerine daha fazlasını alması ve geri iadeye yanaşmaması üzerine işbu davayı açtıklarını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydı ile müvekkillerinden haksız olarak tahsil ettikleri 10.000- TL'nin ihtar
 tarihinden itibaren ticari faizi ile alınarak müvekkillerine verilmesine karar verilmesini talep ve dava etmiştir.

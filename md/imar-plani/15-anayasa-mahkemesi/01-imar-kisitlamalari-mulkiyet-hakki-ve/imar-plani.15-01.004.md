@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2020/6073 E., 2021/8322 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/692840600)
+
 …
 
 … İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
@@ -34,6 +36,8 @@ hakkı kısıtlanan taşınmazlar hakkında bu maddenin yürürlüğe girdiği t
 2942 sayılı Kamulaştırma Kanununun Geçici 11. maddesinin Anayasa Mahkemesi tarafından iptal edildiği, bu nedenle İdare Mahkemesince, öncelikle sorumlu idare/idareler belirlenerek, uyuşmazlığa konu taşınmazdaki tasarruf imkanının mülkiyet hakkının özüne dokunacak şekilde kısıtlanıp kısıtlanmadığı, kısıtlanmışsa bu kısıtlılığın uygulama imar planından mı yoksa özel kanundan mı kaynaklandığı, taşınmazın hangi tarih itibariyle edinildiği hususları araştırılarak, uygulama imar planında belirlenen işlevi nedeniyle mülkiyet hakkının süresi belirsiz bir zaman diliminde kısıtlandığının ve tazminatı gerektirir mağduriyetinin oluştuğunun tespit edilmesi halinde, objektif ölçülerin belirlenmesi suretiyle taşınmaz bedeli tespit edilerek uyuşmazlığın esası hakkında yeniden karar verilmesi gerektiğinden bahisle bozulması üzerine, bozma kararına uyularak yapılan yargılama sonucu davanın reddi yolunda … İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı karar, davacı vekili tarafından temyiz edilmiştir.
 
 ## Danıştay 6. D. 2021/3074 E., 2021/5457 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/678197100)
 
 Danıştay Altıncı Dairesince verilen 16/12/2020 tarihli, E:2016/11554, K:2020/12916 sayılı kararın, 2577 sayılı İdari Yargılama Usulü Kanununun 54. maddesi uyarınca düzeltilmesi istenilmektedir.
 
@@ -51,6 +55,8 @@ tarihinde Mahkeme kayıtlarına girdiği, bu sebeple ıslah edilen kısım yön�
 
 ## Danıştay 6. D. 2016/11715 E., 2020/13542 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/662493100)
+
 Ankara ili, Yenimahalle ilçesi, …
 Mahallesi, … ada, … parsel sayılı taşınmazın imar planında "sağlık alanı" olarak ayrılmasına rağmen kullanım amacı doğrultusunda kamulaştırılmaması nedeniyle mülkiyet hakkının süresi belirsiz şekilde kısıtlandığından bahisle taşınmazın değerine karşılık 486.807,20-TL(ıslah edilmiş haliyle) maddi tazminatın faiziyle birlikte tazminine karar verilmesi istemiyle açılan davada, 2942 sayılı Kamulaştırma Kanununun 11. maddesi ile Kamulaştırma Davalarında Bilirkişi Olarak Görev Yapacakların Nitelikleri ve Çalışma Esaslarına İlişkin Yönetmeliğin 17.maddesi hükmüne uygun biçimde belirlenen bilirkişilerle yerinde yaptırılan keşif ve bilirkişi incelemesi sonucu düzenlenen rapor ile dosyadaki bilgi ve belgelerin birlikte değerlendirilmesinden; davacının hissesine karşılık gelen taşınmaz değeri olan 486.807,20-TL'nin görevsiz yargı merciinde dava açma tarihi olan 24.07.2012 tarihinden itibaren işleyecek yasal faiziyle birlikte davalı idarelerce davacıya ödenmesi gerektiği sonucuna varıldığı gerekçesiyle davanın kabulüne karar verilmiş bu karar, yargılama giderlerinden olan vekalet ücreti yönünden davacı vekili tarafından, işin esası yönünden davalı idareler vekillerince temyiz edilmiştir.
 
@@ -61,6 +67,8 @@ Mahallesi, … ada, … parsel sayılı taşınmazın imar planında "sağlık a
 Açıklanan nedenlerle, … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2019/14812 E., 2020/8403 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/636113200)
 
 …
 
@@ -86,6 +94,8 @@ Davanın yukarıda özetlenen gerekçeyle kabulüne ilişkin temyize konu ... İ
 
 ## Danıştay 6. D. 2018/3462 E., 2020/8378 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/627614300)
+
 …
 
 … ili, …ilçesi, … Mahallesi, … ada, … parsel sayılı taşınmazın uygulama imar planında "ilköğretim alanı" olarak ayrılmasına rağmen, bugüne kadar kamulaştırılmayarak mağdur edildikleri, mülkiyet hakkının kısıtlandığı, tasarruf hakkının bu şekilde engellenmesi suretiyle oluştuğu ileri sürüleren … için … TL, … için ise … TL tazminatın …Asliye Hukuk Mahkemesinde açılan dava tarihinden itibaren hesaplanacak yasal faiziyle birlikte tazminine karar verilmesi istenilmiştir.
@@ -108,6 +118,8 @@ Diğer taraftan kamulaştırmasız el atma nedeniyle açılan tam yargı davalar
 Davanın ehliyet yönünden reddine ilişkin temyize konu … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2016/3228 E., 2020/7183 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/636109700)
 
 …
 
@@ -137,6 +149,8 @@ Yine imar planlarından kaynaklanan hukuki el atmaları düzenleyen 2942 sayıl�
 Yukarıda özetlenen gerekçeyle davanın incelenmeksizin reddine ilişkin temyize konu ... İdare Mahkemesinin ... tarih ve E: ..., K: ... sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2012/1904 E., 2013/6299 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/75116200)
 
 …
 

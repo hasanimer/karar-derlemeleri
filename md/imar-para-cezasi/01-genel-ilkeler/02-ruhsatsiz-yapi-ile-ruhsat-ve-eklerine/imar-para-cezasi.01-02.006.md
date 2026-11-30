@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 14. D. 2014/2263 E., 2017/163 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/341295600)
+
 İdare Mahkemesinin günlü, E, K: sayılı kararının; usul ve yasaya uygun olmadığı ileri sürülerek bozulması istenilmektedir.
 
 …
@@ -64,6 +66,8 @@ Açıklanan nedenlerle, ... İdare Mahkemesince verilen ... tarihli, E:..., K:..
 
 ## Danıştay 14. D. 2012/6054 E., 2014/3063 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/94442700)
+
 …
 
 … İdare Mahkemesinin … günlü, E:…, K:… sayılı kararının; usul ve yasaya uygun olmadığı ileri sürülerek taraflarca bozulması istenilmektedir.
@@ -79,6 +83,8 @@ Yukarıda verilen mevzuat incelendiğinde; kıyıda yer alan ruhsatsız yapılar
 Açıklanan nedenlerle, … İdare Mahkemesinin … günlü, E:…, K:… sayılı kararının yıkıma ilişkin kısmının ONANMASINA …
 
 ## Danıştay 14. D. 2012/6161 E., 2013/8542 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/83902500)
 
 …
 
@@ -98,6 +104,8 @@ Açıklanan nedenlerle; … İdare Mahkemesinin … günlü, E:…, K:…. sayı
 
 ## Danıştay 14. D. 2011/10527 E., 2011/312 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/45479900)
+
 …
 
 … İdare Mahkemesinin … günlü, E:…, K:… sayılı kararının, usul ve yasaya aykırı olduğu ileri sürülerek bozulması istenilmektedir.
@@ -115,6 +123,8 @@ Kıyı Kanununun 14. maddesinde; "Bu Kanun kapsamında kalan alanlarda ruhsatsı
 Açıklanan nedenlerle, … İdare Mahkemesinin … günlü, E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2005/6379 E., 2006/984 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17312600)
 
 …
 
@@ -136,6 +146,8 @@ Açıklanan nedenlerle, .... İdare Mahkemesinin ... günlü, E:... K:... sayıl
 
 ## Danıştay 6. D. 2003/2824 E., 2004/6883 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17989700)
+
 …
 
 .... İdare Mahkemesinin ... günlü, E:..., K:... sayılı kararının usul ve yasaya aykırı olduğu ileri sürülerek bozulması istenilmektedir.
@@ -152,6 +164,8 @@ Açıklanan nedenlerle, .... İdare Mahkemesinin … günlü, E:..., K:... sayı
 
 ## Danıştay 6. D. 1988/2225 E., 1989/720 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17748600)
+
 3194 SAYILI İMAR KANUNUNUN 32.MADDESİNE GÖRE BİR YAPININ DURDURULABİLMESİ, YAPILMAKTA OLAN YAPININ RUHSATSIZ VEYA RUHSAT VE EKLERİNE AYKIRI YAPILMASI HALİNDE MÜMKÜN OLABİLECEĞİNDEN, BÖYLE BİR DURUMU OLMAYAN VE İLÇE BELEDİYESİNCE VERİLEN RUHSATA UYGUN BİÇİMDE YAPILMAKTA OLAN YAPININ BÜYÜKŞEHİR BELEDİYESİNCE DURDURULMASINDA İSABET GÖRÜLMEDİĞİ HK.\< …
 
 Dava, davacı kooperatif tarafından Merkez İlçe Belediyesinden alınan ruhsatla yapılan inşaatın Büyükşehir Belediyesince durdurulmasına ilişkin işlemin iptali istemiyle açılmış, İdare Mahkemesince, 3194 sayılı Yasanın 32.maddesi hükümlerine göre, yapılmakta olan bir inşaatın durdurulabilmesi için, ruhsat alınmadan yapıya başlandığının veya ruhsat ve eklerine aykırı yapı yapıldığının ilgili idarece tesbiti veya herhangi bir şekilde bu duruma muttali olunması gerektiği, usulüne göre ruhsat alınıp, ruhsat ve eklerine uygun olarak yapılan yapıların durdurulmasına anılan hükümler karşısında yasal olanak bulunmadığı, olayda da, başkanlık makamının emirlerinin inşaatın durdurulması doğrultusunda olduğu ve inşaat alanının istimlak edilmesi durumu bulunduğu gerekçesiyle inşaatın ikinci bir emre kadar durdurulmasının, inşaat sahası için alınmış herhangi bir istimlak kararı bulunmaması, parselin güneyinde kalan ve terk suretiyle oluşturulan imar yolunun henüz fiilen teşekkül etmemesi, yol kaplamasının mevcut olmaması, kaplaması yapılmış olan eski yolun ise imar planındaki yol güzergahına uymaması, ... parselin mülkiyet sınırları içinde kalması durumu karşısında, inşaat ruhsatnamesine ve
@@ -167,6 +181,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptali yolundaki temyize k
 
 ## Yargıtay CGK 2022/681 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/864831300)
+
 TCK'nun 188/3.maddesinin 1.cümlesinde; 'uyuşturucu veya uyarıcı maddeleri ruhsatsız veya ruhsata aykırı olarak imal, ihhal veya ihraç eden kişi...cezalandırılır.' denilmiş; TCK'nun 6638 sayılı kanunla değişik 188/4b maddesinde; '3.fıkradaki fiillerin; okul, yurt, hastane, kışla veya ibadethane gibi tedavi, eğitim, askeri ve sosyal amaçla toplu bunululan bina ve tesisler ile bunların varsa çevre duvarı, tel örgü veya benzeri engel veya işaretlerle belirlenen sınırlarına 200 metreden yakın mesafe içindeki umumi veya umuma açık yerlerde işlenmesi halinde verilecek ceza yarı oranında artırılır.' denilmiştir.
 
 …
@@ -175,11 +191,15 @@ TCK'nun 188/3.maddesinin 1.cümlesinde; 'uyuşturucu veya uyarıcı maddeleri ru
 
 ## Yargıtay CGK 2022/245 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/805570800)
+
 5237 sayılı TCK'nın 188. maddesi uyuşturucu maddeleri ruhsatsız veya ruhsata aykırı olarak, imal, ithal, ihraç edenlerin yada satanların, satışa arz edenlerin, başkalarına verenlerin, sevk edenlerin, nakledenlerin, depolayanların, satın alanların, bulunduranların, kabul edenlerin cezalandırılacağını belirtmiştir. 5237 sayılı TCK'nın 188. maddesine göre, uyuşturucu maddelerin kapsamı belirlenirken, 5237 sayılı TCK'nın 188. maddesinde yer alan uyuşturucu maddeler kavramı ile ruhsatsız yada ruhsata aykırı olarak ibaresinin birlikte değerlendirilmesi zorunludur.
 
 Bir maddenin, 5237 sayılı TCK'nın 188. maddesi kapsamında uyuşturucu madde olup olmadığının belirlenmesi için; laboratuvar olanakları bulunan ve bilimsel çözümleme yapabilecek uzman kuruluşun incelemesi sonucunda, maddenin 1961 Tek sözleşmesinin I ve II numaralı cetvellerinde, 2313 sayılı Kanunun 1, 2 ve 3. maddelerinde, 3298 sayılı Kanun'un 1 ve 4. maddelerinde; 2313 ve 3298 sayılı Kanunların verdiği yetkiye dayanan Bakanlar Kurulu kararlarında yer alması, ayrıca yasaklanmış veya ruhsata bağlanmış olması gerekir. 2313 ve 3298 sayılı Kanunların verdiği yetkiye dayanan Bakanlar Kurulu kararlarında yer alan maddeler, bu konuda alınan kararların, Resmî Gazete'de yayımlandığı tarihten itibaren suçun konusunu oluşturur. Analizi yapılan madde, ruhsata tabi ise failin suç tanımında yer alan hareketleri ruhsatsız veya ruhsata aykırı olarak yapması gerekir. Analizi yapılan madde yasaklanmamış ve ruhsata tabi de kılınmamış ise ruhsatsız veya ruhsata aykırı olma unsuru gerçekleşmediğinden 5237 sayılı TCK'nın 188. maddesinde yazılı suçlar oluşmaz. Maddelerin yasaklanması veya ruhsata tabi olması, TCK'nın 188. maddesi suçlarının oluşumu için bir unsurdur.
 
 ## Yargıtay CGK 2021/449 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/721927300)
 
 '(3) Uyuşturucu veya uyarıcı maddeleri ruhsatsız veya ruhsata aykırı olarak ülke içinde satan, satışa arz eden, başkalarına veren, sevk eden, nakleden, depolayan, satın alan, kabul eden, bulunduran kişi, beş yıldan onbeş yıla kadar hapis ve yirmibin güne kadar adlî para cezası ile cezalandırılır...' şeklinde düzenlenmiştir.
 
@@ -191,6 +211,8 @@ Bandırma Ağır Ceza Mahkemesinin 12.12.2012 tarih ve 276-302 sayılı hükmün
 
 ## Yargıtay CGK 2021/442 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/713055000)
+
 TCK’nın 188. maddesinin birinci fıkrasında uyuşturucu ya da uyarıcı maddelerin ruhsata aykırı olarak imal, ithal veya ihraç edilmesi suç olarak düzenlenmiştir. Uyuşturucu veya uyarıcı maddelerin “ruhsatsız veya ruhsata aykırı olarak” ülke dışına çıkarılması durumunda 5237 sayılı TCK'nın 188. maddesinin 1. fıkrasında düzenlenen suçlardan “uyuşturucu madde ihraç etme” suçu oluşacaktır. Uyuşturucu ya da uyarıcı maddenin, gümrük kapısından ya da gümrük kapısı dışındaki kara, deniz ve hava sınırlarının herhangi bir yerinden ülke dışına çıkarılmasının bir önemi yoktur. Eylemin “kullanma dışında bir amaçla” gerçekleştirilmesi durumunda “uyuşturucu madde ihraç etme” suçu oluşacaktır.
 
 …
@@ -199,6 +221,8 @@ Sanık ... hakkındaki direnme kararına konu mahkûmiyet hükmünün, sanığı
 
 ## Yargıtay CGK 2020/447 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/636405700)
+
 Üçüncü fıkrada, uyuşturucu veya uyarıcı madde ticaretine ilişkin çeşitli fiiller, ayrı bir suç olarak tanımlanmıştır. Buna göre, uyuşturucu veya uyarıcı maddelerin ruhsatsız veya ruhsata aykırı olarak ülke içinde satışı, satışa arzı, başkalarına verilmesi, sevki, nakli, depolanması ya da kazanç amacıyla satın alınması, kabul edilmesi veya bulundurulması, bir ve ikinci fıkralara göre ayrı bir suç oluşturmaktadır. Fıkradaki suçun oluşması için bu seçimlik hareketlerden herhangi birisinin yapılmış olması gerekir.
 
 …
@@ -206,6 +230,8 @@ Sanık ... hakkındaki direnme kararına konu mahkûmiyet hükmünün, sanığı
 Ceyhan 2. Ağır Ceza Mahkemesinin 03.05.2016 tarihli ve 61-95 sayılı direnme kararına konu hükmünün, sanığın atılı suçu işlediğine dair her türlü şüpheden uzak, kesin ve inandırıcı delil bulunmadığı gözetilmeden beraati yerine mahkûmiyetine karar verilmesi isabetsizliğinden BOZULMASINA …
 
 ## Yargıtay CGK 2018/479 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/456393200)
 
 5237 sayılı TCK’nın 184. maddesinin beşinci fıkrası hükmünden yararlanılabilmesi için kişinin ruhsatsız ya da ruhsata aykırı olarak yaptığı veya yaptırdığı binayı imar plânına ve ruhsatına uygun hâle getirmesi gerekmektedir. Ruhsat alacak ya da ruhsatına uygun hâle getirecek kişi, hakkında soruşturma yapılan ya da hakkında kamu davası açılmış olan veya yargılanıp ceza almış olan kişi ya da kişilerdir.
 
@@ -219,6 +245,8 @@ Bursa 13. Asliye Ceza Mahkemesinin 16.12.2014 tarihli ve 670-734 sayılı direnm
 
 ## Yargıtay CGK 2018/251 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/421246400)
+
 TCY’nın 188/3 ncü maddesinde uyuşturucu türü ayrımı yapılmaksızın, 'Uyuşturucu veya uyarıcı maddeleri ruhsatsız veya ruhsata aykırı olarak ülke içinde satan, satışa arz eden, başkalarına veren, sevk eden (…) cezalandırılır' denilmektedir. Bu düzenlemede uyuşturucu türünden hareket edilerek, işlenen sonraki suçun zincirleme suç hükmü kapsamı dışında kalacağına işaret etmemektedir. TCY’nın 188/3 ncü maddesinin uygulanmasında önemli olan, uyuşturucu ve uyarıcı maddenin satışa sunulmasıdır.
 
 …
@@ -227,6 +255,8 @@ Yargıtay 20. Ceza Dairesinin 27.10.2016 tarih ve 15280-5289 sayılı bozma kara
 
 ## Yargıtay CGK 2017/82 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/356175000)
+
 Bulundurma; bir kişinin kendisine veya başkasına ait uyuşturucu veya uyarıcı maddeyi ruhsatsız veya ruhsata aykırı olarak fiili egemenliği altında ve o madde üzerinde tasarruf olanağı bulunacak şekilde elinde tutmasıdır. Ancak uyuşturucu veya uyarıcı maddenin TCK'nun 188/3. maddesi kapsamında bulundurulduğundan söz edebilmek için kendi kişisel kullanımı dışında bir amaçla, örneğin; başkasına satmak, başkasının içeceğine karıştırmak veya yeni uyuşturucu imal etmek gibi nedenlerle bulundurması gerekir. Bu anlamda satmak için uyuşturucu veya uyarıcı madde bulundurma eylemi temadi eden bir yapıya sahiptir. Nitekim Ceza Genel Kurulu 05.04.2016 gün ve 1234-183; 15.09.2015 gün ve 843-280 sayılı kararlarında bu hususu vurgulamıştır.
 
 …
@@ -234,6 +264,8 @@ Bulundurma; bir kişinin kendisine veya başkasına ait uyuşturucu veya uyarıc
 Yargıtay 10. Ceza Dairesinin 08.10.2015 tarih ve 3953-32463 sayılı bozma kararının KALDIRILMASINA …
 
 ## Yargıtay CGK 2015/332 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/176310100)
 
 …
 

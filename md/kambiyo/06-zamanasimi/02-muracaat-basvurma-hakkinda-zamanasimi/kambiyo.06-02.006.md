@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 43. HD 2022/1333 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/873740100)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; ''...Yargılama konu bononun vade tarihinin 17.03.2015 olduğu, kanun hükmü gereği 3 yıl sonrasında 18.03.2018 tarihi itibariyle zamanaşımına uğradığı, bu tarihten itibaren TTK 732/4. Maddesi uyarınca 1 yıllık süre içerisinde 04.03.2019 tarihinde Bakırköy ...
 
 …
@@ -33,6 +35,8 @@ Maddesi uyarınca kamu düzenine aykırılık ve istinaf dilekçesinde belirtile
 KARAR: Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin istinaf başvurusunun KABULÜ İLE, istinaf incelemesine konu İlk Derece Mahkemesi kararının HMK'nın 353(1)a-6 maddesi uyarınca USULDEN KALDIRILMASINA …
 
 ## İzmir BAM 11. HD 2022/1230 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/799700300)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma ve tüm dosya kapsamına göre, davaya konu bonoların şirket hisse devri nedeniyle düzenlenerek davacıya verildiği, davalı şirketin hisse devri sözleşmesinin tarafı olmadığından davalı şirketten talepte bulunulamayacağı, ancak davaya konu bonoları aval veren olarak imzalayan ...'nin bonoların ödenmemesinden dolayı sorumlu olduğu, hesap ekstrelerinin incelenmesinden bonoların bir kısmının davacı tarafından tahsil edildiğinin anlaşıldığı, davacının ...
 
@@ -80,6 +84,8 @@ Dava, hukuki niteliği itibariyle davalılar aleyhine İzmir 22. İcra Müdürl�
 
 ## İstanbul BAM 13. HD 2022/201 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/727380900)
+
 Hamilin müracaat hakkını kaybettiği hallerde dahi bonoyu düzenleyen dolayısıyla da aval veren borçtan sorumlu olacaktır, meğer ki zamanaşımı süresi içinde talepte bulunulmuş olsun. Bu nedenle itiraz eden tarafın bononun süresinde ibraz edilmemiş olması nedeniyle geçerliliğini kaybettiği yönündeki itirazı haklı görülmemiştir. Dosya kapsamında mevcut imza sirkülerinden borçlu şirketin yetkilileri olan ... ve ...’ın şirketi müşterek imzaları ile temsile yetkili oldukları anlaşılmakta olup, bu husus senedin geçerliliğini etkilemeyecek ise de tek imza borçlu şirketi bağlamayacaktır, senedin düzenleme tarihinde şirket adına tek imza ile imzalanmış başkaca çek veya senetler olup olmadığı veya imza atan şahsın borçlu şirketi tek başına temsile yönelik vekaleti olup olmadığı hususu ancak esas hakkında açılacak bir davanın yargılaması sırasında inceleme konusu yapılabilecek olup mahkemenin şirketin itirazının kabulü yönünde vermiş olduğu ek kararında bir isabetsizlik görülmemiştir. Bu durumda TTK 678.m. uyarınca temsile yetkili olmadığı hâlde bir kişinin temsilcisi sıfatıyla bir poliçeye imzasını koyan kişi, o poliçeden dolayı bizzat sorumlu olacaktır.
 İtiraz eden tarafça senet üzerinde ...’e ait imza bulunmadığı ileri sürülmüştür. Dosya kapsamında mevcut imza sirküleri ve senet sureti incelendiğinde, keşideci şirket kaşesi üzerinde yer alan imza ile kaşe dışında yer alan imzanın aynı olduğu ve imza sirkülerine göre borçlu ...'ın imzası ile benzerlik gösterdiği, mahkemece 3 imza bulunduğu kabul edilmiş ise de borçlu şahısların imzalarına benzer 3.imzaya rastlanılmadığı, özellikle ...'ün imzasına benzer bir imza bulunmadığı, ihtiyati haciz talep eden tarafın istinaf dilekçesinde de kaşe üzerindeki imzanın ...'a ait olduğunun dolaylı olarak kabul edildiği anlaşılmakla, dosyanın mevcut durumu itibariyle senet üzerinde borçlu ...'ün imzasına benzer imza bulunmaması nedeniyle ... yönünden ihtiyati haciz koşullarının oluşmadığı, ...'ın ise kaşe üzerindeki imzası nedeniyle borçtan şahsen sorumlu olduğu, dolayısıyla onun yönünden ihtiyati haciz koşullarının oluştuğu sonuç ve kanaatine varılmıştır.
 
@@ -90,6 +96,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-İhtiyati haciz talep eden vekilini
 
 ## İstanbul BAM 16. HD 2022/108 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/722667000)
+
 MAHKEME KARARI; İstanbul 21. Asliye Ticaret Mahkemesi'nin 05/10/2021 tarihli 2019/612 E- 2021/650 K sayılı kararıyla; "Huzurdaki davada ihtilafın; süresinde ibraz edilmediği için kambiyo vasfını yitiren çekin sebepsiz zenginleşme talebine konu edilmesi için tanınan 1 yıllık sürenin ne zaman başlayacağına dair olduğunu, HGK'nın 2011/19-686 Esas ve 2011/671 K sayılı kararında işaret edildiği üzere sebepsiz zenginleşme talebine yönelik bir yıllık zamanaşımı süresinin, müracaat hakkının kaybedildiği tarihten itibaren başlayacağı, davacının İstanbul ... İcra Müdürlüğü'nün ... esas sayılı dosyası ile kambiyo senetlerine özgü takip yoluyla davalılar aleyhine takip başlattığı, İstanbul 23. İcra hukuk Mahkemesi'nin kesinleşmiş kararıyla 30/09/2015 olduğuna karar verilen vade tarihli çek bankaya ibraz edilmemiş sayılmasına karar verilip takibin iptaline karar verildiğinin anlaşıldığı, kambiyo takibi iptal edilen davacının bu defa İstanbul ... İcra Müdürlüğü'nün ... esas sayılı dosyası ile davalılar aleyhine sebepsiz zenginleşme sebebine dayalı olarak takip başlattığı, dava konusu çekin keşide tarihinin İstanbul 23.
 İcra hukuk Mahkemesi'nin kesinleşmiş kararıyla 30/09/2015 olarak belirlendiği, davacı tarafın bu hususa itirazının bulunmadığı, TTK m.796’ya göre bir çek, düzenlendiği yerde ödenecekse on gün; düzenlendiği yerden başka bir yerde ödenecekse bir ay içinde muhataba ibraz edilmesi gerektiği,..bu halde çekin en son 10/10/2015 tarihinde ibraz edilmesi gerektiği, bu tarihte ibraz edilmediğinden TTK 732. Maddede belirtilen sebepsiz zenginleşmeye dair sürenin 11/10/2015 tarihinden itibaren başlayacağı ve 11/10/2016 tarihinde sona ereceği davaya konu takibin ise 12/07/2019 başlatıldığı,davacı tarafça dava dilekçesinde çekin ibraz edilebileceği son ibraz tarihinden itibaren TTK 814 gereği 3 yıllık çek zamanaşımı süresi öngörülmüş ise de huzurdaki davada bu 3 yıllık sürenin eklenmesi mümkün olmadığı,... davalı borçlunun zamanaşımı itirazında haklı olduğu HGK'nın yukarıda belirtilen içtihadı ışığında talebin zamanaşımına uğradığı" gerekçesiyle; davanın zamanaşımından reddine karar verilmiştir.
 
@@ -98,6 +106,8 @@ MAHKEME KARARI; İstanbul 21. Asliye Ticaret Mahkemesi'nin 05/10/2021 tarihli 20
 H Ü K Ü M: Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin istinaf isteminin kabulü ile, 6100 sayılı HMK'nın 353/1-a-4 maddesi gereğince, İSTANBUL 21. ASLİYE TİCARET MAHKEMESİ'nin 05/10/2021 tarihli 2019/612 E- 2021/650 K sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 16. HD 2021/2198 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/711548400)
 
 …
 
@@ -114,9 +124,13 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalı ... Ltd. Şti vekilinin ist
 
 ## İstanbul BAM 16. HD 2020/2225 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/621944000)
+
 MUHALEFET ŞERHİ Davacı vekili, davalıların zamanaşımına uğrayan bono nedeniyle sebepsiz zenginleştiğinden bahisle açılmıştır. Davacının ıslah talebi bulunmadığı gibi, yargılama sırasında davalıların muvaffakatı ile HMK 141. Madde gereğince iddialarını da genişletmemiştir. TTK 644. Madde de; zamanaşımına uğrayan bonolara dayalı sebepsiz zenginleşme davasının hamil tarafından keşideciye karşı, bir yıllık zamanaşımı süresi içinde açılması gerektiği düzenlenmekle, somut olayda hamil davacı, kefillere karşı başvuru hakkını yitirdiğinden, mahkemenin davalı kefiller ... ve ... hakkında açılan davanın reddine karar vermesi yerinde olduğundan, davacının istinaf başvurusunun reddi gerektiği kanaatinde bulunduğumdan, heyetin çoğunluk görüşüne katılmıyorum.
 
 ## İstanbul BAM 16. HD 2019/2400 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/539544200)
 
 GEREKÇE: Dava, İİK'nun 67.maddesi uyarınca açılan itirazın iptali davasıdır. Davacı taraf takibinde cari hesap alacağına ilişkin hakları saklı kalmak kaydıyla çeke dayandığını belirtmiştir. Ancak dayanılan çekin örneği dava dosyasında mevcut değildir. Zaten yargılama sırasında bankadan verilen cevabi yazıda, çekin keşidecisi tarafından banka şubesine iade edildiği bildirilmiştir.Davacı çeke dayanmış olup çek elinde değildir. Çekin bankada olduğu anlaşılmaktadır. Bir başka ifadeyle çek keşideciye dönmüş, keşideci de çeki bankasına iade etmiştir. Dolayısıyla davacı tarafın bu çeke dayalı olarak alacak talebinde bulunması usule aykırıdır. Bu davada, davacı taraf cari hesap alacağına dayanmadığından bu yönde dairemizce inceleme ve değerlendirme yapılmasına gerek görülmemiştir. Öte yandan çek örneği olmamakla birlikte dava konusu çekte davalının ciranta olduğu anlaşılmaktadır.
 Davalı yanca çekin 15/12/2011'de bankaya ibraz edildiği ileri sürülmüş olup bu hususun aksi davacı tarafça ileri sürülmediğinden ve kanıtlanmadığından çekin gerek keşide, gerekse ibraz tarihinde yürürlükte bulunan 6762 Sayılı TTK'nun 726.maddesi uyarınca hamilin cirantalara karşı müracaat hakkı, ibraz müddetinin bitiminden itibaren 6 ay geçmekle zamanaşımına uğrar. Davaya konu takibin de 23/06/2014'de yapıldığı gözetildiğinde, davacının davalıya karşı çeke dayalı talep hakkının da düştüğünün kabulü gerekir. Açıklanan bu nedenlerle yerinde olmayan davanın reddi gerekirken yanılgılı değerlendirme sonucu yazılı şekilde kabul kararı verilmesi usul ve yasaya aykırıdır. Hal böyle olunca davalı vekilinin istinaf talebinin kabulüne karar vermek gerekmiş ve aşağıdaki şekilde hüküm kurulmuştur.
@@ -124,6 +138,8 @@ Davalı yanca çekin 15/12/2011'de bankaya ibraz edildiği ileri sürülmüş ol
 HÜKÜM: Yukarıda açıklanan nedenlerle;1-Davalı vekilinin istinaf talebinin KABULÜNE, 2-İstanbul 13.Asliye Ticaret Mahkemesi'nin 01/02/2017 gün, 2014/1489 Esas, 2017/33 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 12. HD 2019/1674 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/556397900)
 
 İLK DERECE MAHKEMESİ KARARI : Mahkemece; 1.500.000-TL alacağın %15 i oranında teminat karşılığı borçluların menkul, gayrimenkul ve üçüncü şahıslarda olan hak ve alacaklarının ihtiyaten haczine karar verilmiştir.
 
@@ -136,6 +152,8 @@ içerisinde lehtar ve diğer cirantalara başvurmak zorundadır.Yasa da öngör�
 HÜKÜM :Yukarıda açıklanan nedenlerle: İhtiyati haciz talep eden alacaklı vekilinin istinaf başvurusunun kısmen KABULÜNE; "İstanbul 7. Asliye Ticaret Mahkemesi'nin 2019/927 D.İş -2019/948 Karar sayılı 31.10.2019 tarihli ihtiyati hacze itirazın kabulüne ilişkin ek kararının, HMK.'nun 353(1)b-2 gereği KALDIRILMASINA; ".... Ltd Şti vekilinin itirazının KABULÜNE …
 
 ## İstanbul BAM 14. HD 2018/1177 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/452675300)
 
 Davacı tarafından temlik alındığı ileri sürelen takibe konu alacağın İİK 33/a maddesi uyarınca alacağın varlığının tespiti ile icra takip dosyasındaki alacağın ilamlı icra olarak devamının sağlanması talebiyle açılan davada, ilk derece mahkemesice davanın reddine dair verilen karara karşı davacı vekilince süresinde istinaf kanun yoluna başvurulması üzerine Dairemize gönderilmiş olan dava dosyası incelendi;
 
@@ -152,6 +170,8 @@ Dava konusu çekte davalının ciranta borçlu olarak imzasının bulunduğu ve 
 A)HMK'nın 353/1.b.1.maddesi uyarınca davacı vekilinin istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 12. HD 2018/169 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/396044500)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, 6102 sayılı TTK'nın 4. maddesine göre bir davanın ticari dava olabilmesi için uyuşmazlığın her iki tarafın ticari işletmesiyle ilgili hususlardan doğmuş bulunması gerektiği halde somut olayda her iki tarafın ticari işletmesinden doğan husus olmadığı, taraflar arasındaki ilişkinin yapılan açıklamalar gözetildiğinde anılan yasa maddesinde sayılan mutlak ticari davalardan olmadığı, alacağın temel alacak ilişkisi çerçevesinde ileri sürüldüğü, mahkemenin görevli olmasını gerektirecek başkaca ilişkinin de bulunmadığı, bu durumda uyuşmazlığın çözümünde görevli mahkemenin asliye ticaret mahkemesi olmayıp asliye hukuk mahkemesi olduğu gerekçesiyle; mahkemenin görevli olmaması karşısında davanın usulden reddine, dava dosyasının görevli Bakırköy Nöbetçi Asliye Hukuk Mahkemesine gönderilmesine karar verilmiştir.
 

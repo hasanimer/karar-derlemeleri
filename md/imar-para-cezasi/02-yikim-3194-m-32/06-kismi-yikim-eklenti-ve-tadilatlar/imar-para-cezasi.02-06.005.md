@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2019/10831 E., 2020/11807 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/634805900)
+
 Muğla İli, … İlçesi, … Mahallesi, … pafta, … ada, … parsel sayılı taşınmazda yapı ruhsatı ve eki mimari projesine aykırı imalatlar yapıldığından bahisle, 3194 sayılı İmar Kanununun 42. maddesinin 2.fıkrası uyarınca taşınmazın tapu maliklerine müteselsilen 157.774,99-TL idari para cezası verilmesine ilişkin … tarih ve … sayılı Marmaris Belediye Encümeni kararı ile aynı Kanunun 32. maddesi uyarınca imalatların yıkımına ve 42.maddesinin 3.fıkrası uyarınca tapu maliklerine müteselsilen 2.719,41-TL para cezası verilmesine ilişkin … tarih ve … sayılı Marmaris Belediye Encümeni kararının davacı yönünden iptali istenilmiştir.
 
 …
@@ -50,6 +52,8 @@ Kararın; … tarih ve … sayılı encümen kararıyla verilen yıkım ve 3194 
 
 ## Danıştay 6. D. 2019/11037 E., 2020/11586 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/784950100)
+
 İstanbul İli, … İlçesi, … Mahallesi, … pafta, … da, …. parsel sayılı taşınmaz üzerinde bulunan yapının haksız ve hukuka aykırı olarak yıkıldığından bahisle uğranıldığı öne sürülen, bina bedeli için 1.000.000,00-TL ve yıkım bedeli için 79.146,26-TL olmak üzere toplam 1.079.146,26-TL maddi zararın, bina bedeli için yıkım tarihi olan 03/08/2009 tarihinden, yıkım bedeli için de ödeme tarihi olan 15/10/2009 tarihinden itibaren işleyecek yasal faiziyle birlikte tazmini istenilmiştir.
 
 …
@@ -75,6 +79,8 @@ Temyize konu … Bölge İdare Mahkemesi …. İdari Dava Dairesinin … tarih v
 
 ## Danıştay 6. D. 2019/11322 E., 2020/11229 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/622529600)
+
 …
 
 … İli, … İlçesi, … mahallesi, … sokak sınırlarında bulunan … ada, … parsel sayılı taşınmazda ruhsata aykırı imalat yapıldığından bahisle 3194 sayılı İmar Kanununun 32. maddesi uyarınca ruhsata aykırı yapının yıkımı ile davacıya aynı Kanunun 42. maddesi uyarınca para cezası verilmesine ilişkin 28/02/2013 tarih ve 633 sayılı …
@@ -95,11 +101,15 @@ Uyuşmazlıkta, dava konusu işlemin yıkıma ilişkin kısmı temyiz edilmeksiz
 
 ## Danıştay 6. D. 2020/5096 E., 2020/8366 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/629290500)
+
 Dosyanın incelenmesinden, Balıkesir İli, Edremit İlçesi, …
 Mahallesi, … pafta, … ada, … parsel sayılı taşınmazda ruhsata aykırı imalat yapıldığından bahisle, 3194 sayılı İmar Kanununun 32. maddesi uyarınca aykırılıkların yıkılması, yıkılmadığı takdirde Belediye tarafından yıktırılarak yıkım masrafının davacıdan alınmasına ve aynı Kanunun 42. maddesinin 3. fıkrası uyarınca para cezası verilmesine ilişkin … günlü, … sayılı Edremit Belediye Encümeni kararının iptali istemiyle açılan davada, dava konusu encümen kararının para cezası verilmesine ilişkin kısmının iptali, yıkıma ilişkin kısmı yönünden ise davanın reddi yolundaki İdare Mahkemesi kararının Danıştay Ondördüncü Dairesinin 02/10/2018 tarih ve E:2016/9126, K:2018/5826 sayılı kararıyla bozulması üzerine bozma kararına uyularak, dava konusu encümen kararının ruhsata aykırı imalatın yıkılması, yıkılmaması halinde yıkımın davalı idarece gerçekleştirilmesine ilişkin kısmının iptali, para cezası yönünden davanın reddine karar verildiği, bu kararın davalı idare tarafından temyizen incelenerek bozulmasının istenildiği, ancak istemde bulunulurken gerekli posta ücretinin eksik yatırıldığı, Dairemizce 2577 sayılı İdari Yargılama Usulü Kanununun 48/6. maddesi uyarınca eksik olan …-TL posta
 ücretinin 7 gün içinde yatırılması, aksi halde temyiz isteminden vazgeçilmiş sayılacağı hususunu içeren 30/06/2020 tarihli tezkerenin yazıldığı ve bu tezkerenin usulüne uygun olarak 05/07/2020 tarihinde tebliğ edildiği, verilen süre içerisinde eksik posta ücretinin yatırılmadığı görüldüğünden, yukarıda anılan Kanun hükmü uyarınca temyiz isteminin incelenmesine yasal olanak bulunmamaktadır.
 
 ## Danıştay 14. D. 2011/8559 E., 2012/5400 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/45409000)
 
 …
 
@@ -119,6 +129,8 @@ Açıklanan nedenlerle, … İdare Mahkemesi'nin … günlü, E:…, K:… sayı
 
 ## Danıştay 14. D. 2011/9457 E., 2011/4025 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/45474800)
+
 …
 
 … İdare Mahkemesinin … günlü, E:…, K:… sayılı kararının, iptale ilişkin kısmının, usul ve yasaya uygun olmadığı ileri sürülerek bozulması istenilmektedir.
@@ -137,6 +149,8 @@ Açıklanan nedenlerle, … İdare Mahkemesinin … günlü, E:..., K:… karar�
 
 ## Danıştay 6. D. 2007/9992 E., 2009/11910 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18434800)
+
 …
 
 .... İdare Mahkemesinin ... günlü, E:..., K:... sayılı kararının usul ve yasaya aykırı olduğu ileri sürülerek bozulması istenilmektedir.
@@ -150,6 +164,8 @@ Anılan madde hükmüne göre, yapının bir kısmının veya tamamının yıkı
 Açıklanan nedenlerle, .... İdare Mahkemesinin ... günlü, E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2004/8089 E., 2006/6505 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18288800)
 
 …
 
@@ -171,6 +187,8 @@ Açıklanan nedenlerle temyize konu .... İdare Mahkemesinin ... günlü, E:...,
 
 ## Danıştay 6. D. 2002/3435 E., 2003/7049 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18010900)
+
 …
 
 …İdare Mahkemesinin … günlü, E:…, K:… sayılı kararının usul ve yasaya aykırı olduğu öne sürülerek bozulması istenilmektedir.
@@ -185,19 +203,27 @@ Açıklanan nedenlerle ….İdare Mahkemesinin … günlü, E:…, K:… sayıl�
 
 ## Danıştay 2. D. 2001/849 E., 2001/1765 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17664600)
+
 1 inci maddeden …'nin, 2 nci maddeden … ve …'in başvurusu üzerine henüz plan tadilatı onaylanarak yürürlüğe girmeden, mevcut imar planına aykırı olarak kat ilavesine ilişkin inşaat ruhsatı düzenlendiği, 3 üncü maddeden …'a ait kaçak inşaata ilişkin … gün ve … sayılı Encümen kararında 3194 sayılı İmar Kanununun 32 nci maddesine aykırı olarak yapının yıkımına dair karar alınmadığı, 9 uncu maddeden Belediyenin herhangi bir inşaat ya da tamirat işinde kullanılmadığı ve Fen İşleri Müdürlüğünün de bu yolda herhangi bir talebi bulunmadığı halde boya, sac, profil, köşebent, demir, lavabo, tuvalet taşı ve atermit satın alımına karar verildiği anlaşıldığından İçişleri Bakanınca soruşturma izni verilmesi yolundaki karara karşı yapılan itirazın reddine, Dosyadaki bilgi ve belgelerin 4, 5, 6, 7 ve 8 inci maddelerden ön inceleme yapılan görevliler hakkında soruşturma izni verilmesini gerektirecek nitelikte olmadığı gibi sözkonusu eylemlerin kamu yararı ve hizmet gerekleri gözetilerek gerçekleştirildiği ve herhangi bir Belediye zararına da yol açılmadığı anlaşıldığından 5 inci maddeden … hakkında İçişleri Bakanınca soruşturma izni verilmemesi yolundaki karara karşı …
 Cumhuriyet Başsavcılığınca yapılan itirazın reddine, diğer görevlilerin itirazlarının kabulüyle İçişleri Bakanınca verilen soruşturma izni verilmesi yolundaki kararın kaldırılmasına, dosyanın 1, 2, 3 ve 9 uncu maddeler ile itiraz etmeyenler bakımından gereğinin yapılması için yetkili Cumhuriyet Başsavcılığına, kararın bir örneğinin bilgi için İçişleri Bakanlığına gönderilmesine 20.6.2001 tarihinde oybirliği ile karar verildi.
 
 ## Danıştay 2. D. 2001/344 E., 2001/941 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17673100)
+
 1-a maddesinden …'nün, İmar Müdürlüğü görevlilerince ruhsat ve eklerine aykırı yapılan inşaatla ilgili olarak düzenlenen yapı tatil tutanağını Encümene havale etmede gecikme göstermiş isede, netice itibariyle havale edilip yıkım kararı alındığından, eylemin ceza soruşturmasını gerektirecek yeterlikte olmadığı, 1-b maddesinden, … isimli kişiye ait 3 no'lu parsel üzerinde yapılan inşaatın ruhsat ve eklerine aykırı komşu parselin bahçe mesafelerine tecavüz eden balkon çıkmalarının yıkımı konusunda Belediye Encümenince … gün ve … sayı ile alınan kararın, sözkonusu inşaatın kaçak balkon çıkmalarının binanın diğer kısımlarına zarar vermeyecek şekilde yıkımını yapacak teknik ekipman ve personelin belediyesinde bulunmaması ve açılan ihalelerden de sonuç alınamaması nedeniyle gerçekleştirilemediği anlaşıldığından, …'nün 1-a ve 1-b, …, …, ve …'un 1-b maddelerinden yaptıkları itirazların kabulü ile … gün ve … sayılı kararın itiraz edenler yönünden kaldırılmasına, itiraz etmeyen bakımından da gereğinin yapılmasına 10.04.2001 gününde oyçokluğu ile karar verildi.
 
 ## Danıştay 2. D. 2000/3188 E., 2000/3894 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17652800)
 
 1 inci maddeden haklarında soruşt urma izni verilen … ile …'ın, çeşitli parsellerdeki taşınmazlar üzerine yapılan ruhsatsız ya da ruhsat ve eklerine aykırı yapıların yıkımına ilişkin olarak alınan Belediye Encümeni kararlarını, kaçak yapıların bir kısmının yapı sahipleri tarafından yıktırılması, bir kısmının sonradan ruhsata uygun hale getirilmesi ve bir kısmının da üzerinde bulunduğu parselde kadastro yenilemesi çalışmaları yapılması nedeniyle uygulamadıkları, 2-b maddesinden …'ın, … Şirketi tarafından … Mahallesi, … pafta, … ada, … parsel sayılı taşınmaz üzerine inşaa edilen turistik otel inşaatının kıyı kenar çizgisi ile çakıştığı ve sahil bandında yapı yasağı bulunan alanda yapıldığı gerekçesi ile otel inşaatı için verilen yapı ruhsatının iptaline ilişkin … Valiliğinin … gün ve …, … gün ve … sayılı yazıları doğrultusunda sözkonusu inşaatı mühürleterek durdurduğu, 3 üncü maddeden … ile …'nun, … Mahallesi, … pafta, … ada, … parsel sayılı taşınmaz üzerine kat karşılığı …
 Şirketine yaptırılan açık pazar, otopark, işyeri, konut ve sosyal tesis inşaatı için yapılan ihale sözleşmesine göre tatbikat projesinin müteahhit firma tarafından yapılacağı hükmüne uygun olarak anılan şirketçe hazırlanan tatbikat projesinin imar planı gereği, Belediye Meclisine sunularak … gün ve … sayılı Belediye Meclisince onaylandığı, onaylanan uygulama projesine göre yapılan paylaşımda belediyenin zarara uğratılmadığı gibi bilakis belediye payının artırıldığı dosyadaki bilgi ve belgelerden anlaşıldığından, itirazlarının kabulü ile İçişleri Bakanı tarafından soruşturma izni verilmesine dair … gün ve … sayılı kararın bu maddelere ilişkin kısmının kaldırılmasına, 2-a maddesinden …, … ile …'ın, … Şirketince …
 Mahallesi, … pafta, … ada, … parsel sayılı taşınmaz üzerine yapılan otel inşaatına 12.1.1976 onaylı kıyı kenar çizgisi ile çakıştığı ve kıyıda geçişi engellediği halde, 3621/3380 sayılı Kıyı Kanununun Uygulanmasına Dair Yönetmeliğin 16 ve Karayolları Kenarında Yapılacak ve Açılacak Tesisler Hakkında Yönetmeliğin 39 uncu maddesine aykırı olarak yapı ruhsatı düzenleyip verdikleri dosyadaki bilirkişi raporundan anlaşıldığından, İçişleri Bakanı tarafından haklarında soruşturma izni verilmesine ilişkin … gün ve … sayılı karara karşı yaptıkları itirazların reddine, dosyanın … Cumhuriyet Başsavcılığına, kararın bir örneğinin İçişleri Bakanlığına gönderilmesine 17.11.2000 gününde oybirliği ile karar verildi.
 
 ## Danıştay 6. D. 1988/2851 E., 1989/696 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18041900)
 
 Açıklanan nedenlerle temyize konu İdare Mahkemesi kararının; dava konusu yıkım kararının zemin kata ilişkin kısmının iptaline ilişkin bölümünün onanmasına, davanın üst kata ilişkin bölümünün reddine dair kısmının bozulmasına , uyuşmazlığın niteliği ve dava dosyasında yer alan bilgi ve belgeler dava hakkında karar vermeye yeterli görüldüğünden, 2577 sayılı İdari Yargılama Usulü Kanununun 49.maddesinin 2.bendi uyarınca işin esasının incelenmesine geçilerek yukarıda belirtilen nedenlerle dava konusu il idare kurulu kararının üst katın yıktırılmasına ilişkin bölümünün de iptaline karar verildi.

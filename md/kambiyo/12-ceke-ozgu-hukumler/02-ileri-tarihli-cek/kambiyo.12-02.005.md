@@ -75,6 +75,8 @@ Davacı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun
 
 ## İstanbul BAM 13. HD 2026/526 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200927200)
+
 Dava; davacının davalı bankaya konkordato mühletinden önce tahsil amacıyla verildiğini iddia ettiği çeklerin, davacı şirket hakkında konkordato dosyasında geçici mühlet kararı verilmesinden sonra ve geçici mühlet hükümlerine aykırı olarak tahsil edilip kredi borcuna mahsup edildiklerinden bahisle bedellerinin tahsiline karar verilmesi talebine ilişkindir.
 
 …
@@ -87,6 +89,8 @@ verildiğinin kabul edildiği 23. ana ve alt maddeleri uyarınca dava konusu çe
 Davacı tarafından dava konusu çeklerin konkordato talebinden önce davacının kullandığı ve geçici mühlet tarihinden önce muaccel olan kredi alacağına ilişkin temlik cirosu ile devredilmesi sebebiyle davalı bankaca mehil içerisinde tahsil edilerek kredi alacağına mahsup edilmesi usul ve yasaya uygun olup, Mahkemece davanın reddine karar verilmesi gerekirken aksinin kabulü yerinde olmamış ve davalı vekilinin istinaf sebepleri yerinde görülmüştür. Sonuç olarak, davalının istinaf başvurusunun kabulü ile mahkemece deliller toplanılmış olup, yeniden yargılama yapılmasını gerektirir bir husus bulunmadığından HMK'nın 353/1-b2 maddesi uyarınca ilk derece mahkemesi kararının kaldırılmasına, Dairemizce esas hakkında yeniden hüküm kurulmasına karar verilmiştir.
 
 ## İstanbul BAM 16. HD 2026/508 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201637300)
 
 Mahkemece davacının müşteki sıfatıyla yer aldığı savcılık dosyaları getirtilmeden eksik inceleme ile karar verildiğini, …
 
@@ -103,6 +107,8 @@ Davacı tarafça çekin çalındığı iddia edildiğinden, Mahkemece bu dosyala
 
 ## İstanbul BAM 12. HD 2026/477 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204795100)
+
 Dava, davacı şirketçe konkordato başvurusu öncesinde davalı bankaya tevdi edilmiş ve geçici mühlet tarihi sonrasında bankaca tahsil edilmiş olan çek bedellerinin iadesi için başlatılan takibe vaki itirazın iptali istemine ilişkindir.
 
 …
@@ -116,6 +122,8 @@ Davalı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1. maddesi uyarınca ES
 
 ## Sakarya BAM 7. HD 2026/255 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198415600)
+
 Davalı tarafça, istinaf dilekçesine karşı cevap dilekçesi verilmemiştir.
 
 …
@@ -127,6 +135,8 @@ Davalı tarafça, istinaf dilekçesine karşı cevap dilekçesi verilmemiştir.
 Dosyanın incelemesinde; davacı vekili tarafından, taraflar arasında mal alım satımına dayalı ticari ilişki bulunduğu, davalı şirketin ürün teslimi taahhüdü karşılığında davacı şirketten 16/09/2025 tarihinde 800.000,00 TL peşin ödeme aldığı, ayrıca ileride teslim edileceği bildirilen ürünler karşılığında davacı tarafından davalıya çok sayıda ileri tarihli çekin avans niteliğinde teslim edildiği, ancak davalı şirketin bu çeklere karşılık yalnızca 2.148.000 TL bedelinde mal teslim ettiği, kalan malların teslim edilmediği gibi çeklerin de iade edilmediği ileri sürülerek menfi tespit davası açıldığı anlaşılmaktadır.
 
 ## Kayseri BAM 6. HD 2026/1 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186007700)
 
 Dosya kapsamına göre talebe dayanak yapılan çekin keşide tarihinin henüz gelmemiş yani ileri tarihli olması, çekin arkasında işbu çekin muhatap bankasına ibraz edildiğine ve karşılığının bulunmadığına dair herhangi bir ibraz şerhinin olmaması dikkate alınarak çeklerle ilgili hukuki takip yapılabilmesi için, çekin üzerindeki düzenleme tarihine göre kanuni ibraz süresi içinde bankaya ibraz edilmesi ve karşılıksızdır işlemine tabi tutulmasının şart olması, talep eden tarafça sunulan findeks raporunda son 10 yılda borçlunun 9 çeki ibraz edildiği sadece 2 tanesi ödenmediği hususu da dikkate alınarak; İİK'nun 257/2. maddesinde yazılı koşulların gerçekleşiğini ispat etmeye elverişli, mahkememize yaklaşık ölçüde kanaat verici delil sunmadığından talep dilekçesi ve eklerinin kapsamı itibarı ile ihtiyati haciz talebinin reddine karar vermek gerekmiştir. KARAR :
 
@@ -152,6 +162,8 @@ Mersin 1. Asliye Ticaret Mahkemesi'nin 30/05/2025 tarih ve 2025/...D.İş, 2025/
 
 ## İstanbul BAM 13. HD 2025/1619 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179900100)
+
 Noterliği’nin 4 adet sıralı araç satış sözleşmesini ve her ne kadar icra takibi konusu çekin keşide tarihi 12.06.2019 tarihi olarak görünse de çeklerin ileri tarihli olarak keşide edilmiş olduğu hususu sabit olmakla çekin fiili keşide tarihinden sonrasına ilişkin olduğu sabit olan 09.05.2019 tarihli bir vekâletnameye istinaden inceleme yapılmış olmasının asla kabul görmeyeceğini,Davacı yanın neden herhangi bir banka bilgisi sunmadığının ve neden herhangi bir bankadan kredi sözleşmesi, imza sirküleri, dekontlar veya ödemesi yapılmış çek vs örneklerinin celbinin sağlanmadığının anlaşılamadığını, sınırlı belgeler sunulmak ve icra takibi konusu çek üzerinde ki imzayı basit bir şekilde değiştirmek sureti ile bu şekilde çeke ilişkin olarak borçtan kurtulmaya çalışıldığını, davacı şirket yetkilisinin ayakta, oturarak, sağ ve sol elle mümkün olabilecek çok fazla sayıda imza örneğinin alınması ve buna göre inceleme yapılması gerektiğini, bilirkişi raporunun hiçbir şekilde yeterli bir rapor olarak kabul edilemeyeceğini, Taraflarınca çıplak gözle dahi yapılan incelemede imzanın davacı şirket yetkilisinin imzasının birebir aynısı olduğunu, imzalar arasında hiçbir farklılığın bulunmadığını,
 zorluk derecesi yüksek imzanın bu kadar benzer bir şekilde taklit olarak atılmasının mümkün olamayacağını, davacı şirketin bir tacir olmasına, onlarca banka ile çalışması bulunmasına rağmen emsal imza örneklerine ilişkin olarak tek bir banka bilgisi vermediğini, aynı gün yapılmış araç satış sözleşmeleri ve çekin düzenlendiği tarihten sonraki bir tarihe ilişkin olduğu sabit olan bir vekâletname üzerinde inceleme yapılmak sureti ile hazırlanmış olan bilirkişi raporlarına ve hiçbir şekilde kesin hüküm teşkil etmeyen ve kesinleşmemiş icra mahkemesi kararları dayanak gösterilmek sureti ile imzanın davacı şirkete ait olmadığı gerekçesi ile verilmiş olan kararın kabul edilemeyeceğini,Bilirkişi raporunda ki aleyhe yorumların hatalı olduğunun taraflarınca ispatlandığını, yeniden rapor alınmasının talep edildiğini, ancak yerel mahkeme tüm taleplerini hiçe saymak sureti ile işbu gayri yasal kararı tesis ettiğini,Bilirkişinin Mali Müşavir bilirkişi olduğunu, talepleri olan hususlara ilişkin inceleme yapılmadığını, karşılıksız çıkan çekler ve henüz fatura edilmemiş sevk irsaliyesi ile teslim edilmiş olan ürünlere ilişkin bir inceleme yapılmaksızın, müvekkil ile hiçbir ilgisi bulunmayan tahmin
 ve varsayımdan ibaret olumsuz söylemlere itibar edilemeyeceğini, tekrardan rapor alınması gerektiğini, Bilirkişi raporunda müvekkil ve müvekkilin yetkilisi olduğu şirket dışında ki diğer cirantalara ilişkin değerlendirmeler, diğer cirantaların BA – BS bildirimleri ve diğer cirantaların yoklama kayıtları üzerinden yapılan gayri yasal yorumlarla müvekkile yönelik değerlendirmeler yapılması hususunun kabul edilemeyeceğini,Bilirkişi raporunda ki tespitlere dikkat edilmesi halinde müvekkile yönelik değil, davacı şirketten sonraki müvekkilin yetkilisi olduğu şirkete kadar olan cirolara ilişkin olumsuz değerlendirmelerde bulunulduğunun görüldüğünü, sadece müvekkil şirket kayıtlarında, ...
@@ -173,6 +185,8 @@ Talep edenin kumaş satışından kaynaklı müeccel bir alacağı olduğu varsa
 Davacı taraf davalıdan aldıkları ileri tarihli çekler nedeniyle değil asıl borç ilişkisi olan faturalardan dolayı talepte bulunduklarını belirtmiştir. Alacaklarına delil olarak da e-faturaları ve e-irsaliyeleri delil olarak sunmuşlardır. 6102 sayılı TTK hükümlerine göre ödeme aracı olan çekte vade bulunmadığından İİK m. 257/III'de ki düzenlemenin çeklerde değil bono gibi vadesi olan kambiyo senetlerinde uygulanması mümkündür. İleri tarihli çekle ilgili ihtiyati haciz kararı alınması, çekin bankaya ibraz zorunluluğunu ortadan kaldırmaz. .., üzerinde yazılı düzenleme tarihinden önce ödenmek için muhatap bankaya ibrazı 5941 sayılı Çek Kanunu Geçici Madde 3/V'e göre geçersizdir. TTK m. 808'e göre bankaya ibraz edilmeyen çek, kambiyo senedi vasfını taşımaz ve adi havale hükmünde olduğundan davacının elinde bulunan ileri tarihli çekler davacının davalıya sattığı mallarına teslim edildiğine karine oluşturmaz. ..Bu durumda davacının ihtiyati haciz isteminde dayandığı fatura ve irsaliyelerin durumunun incelenmesi gerekir.
 
 ## İstanbul BAM 16. HD 2025/1325 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175726700)
 
 G E R E K Ç E : Dava; 82.000,00 TL bedelli çekteki lehtar cirosundaki imzanın davacı şirket yetkililerine ait olmadığı iddiasına dayalı menfi tespit davasıdır.Mahkemece davanın kabulüne karar verilmiş, karara karşı davalı ...ve İnşaat Sanayi Dış Tic. Nakliyat Limitet Şirketi vekili tarafından istinaf kanun yoluna başvurulmuştur.İstinaf incelemesi, HMK'nın 355. maddesi gereğince, ileri sürülen istinaf başvuru nedenleri ve kamu düzeni yönüyle sınırlı olarak yapılmıştır.Alınan bilirkişi raporu ile davaya konu çek üzerinde davacı şirkete atfen atılan imzanın davacı şirket yetkililerinin eli ürünü olmadığına dair görüş bildirildiği, çekin keşide tarihinden öncesi ve sonrasına ait davacı şirket yetkililerinin imza asıllarının bulunduğu yeterli sayıda belge aslının incelendiği, raporun denetime uygun olduğu tespit edilmiştir.İmzanın sahteliği herkese karşı ileri sürülebileceğinden, davalının kötüniyetli olduğunun ispatlanmasına gerek yoktur.Ayrıca davalının çekin hamili sıfatıyla ... Bankası Gebze Şubesi’ne çeki teminat olarak verdiğinden, çek üzerinde cirosu bulunduğundan ve davacı çek istirdatı talebinde bulunmadığından davalı ...ve İnşaat Sanayi Dış Tic.
 Nakliyat Limitet Şirketi vekilinin husumet itirazı da yerinde değildir.İncelenen karar, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, uyuşmazlığa uygulanması gereken hukuk kuralları ile hukuki ilişkinin nitelendirilmesine, dava şartlarına, yargılama ve ispat kuralları ile kararda belirtilen gerekçelere göre usul ve kanuna uygun olup, davalı ...ve İnşaat Sanayi Dış Tic. Nakliyat Limited Şirketi vekilince istinaf dilekçesinde ileri sürülen nedenler kararın kaldırılmasını gerektirecek nitelikte görülmediğinden istinaf talebinin reddine karar verilmiştir.

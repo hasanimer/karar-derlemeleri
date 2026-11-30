@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2022/1154 E., 2023/6644 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1014352900)
+
 Adana ili, Çukurova ilçesi, … mahallesi, … ada, … ve … parsel sayılı taşınmazları kapsayan alanda Çukurova Belediye Meclisinin … tarih ve … sayılı kararıyla kabul edilen 1/1000 ölçekli uygulama imar planı ile … tarih ve … sayılı büyükşehir belediye meclisinin kararıyla kabul edilen 1/5000 ölçekli nazım imar planının iptali istemiyle açılan davada, Danıştay Altıncı Dairesinin … tarih ve E:…, K:… sayılı bozma kararına uyularak; davanın reddi yolunda … İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
 
 …
@@ -30,6 +32,8 @@ Uyuşmazlıkta ise; deprem bölgesi olduğu bilinen Adana ilinde gerçekleştiri
 bölgenin bu haritalarda hangi kısımda kaldığı zemin yapısı, çevresiyle birlikte uyumu, taşınmaza yönelik de deprem bölgesi olan Adana İline ilişkin istenilen yoğunluk değerinin taşınmaz özelinde ve çevresiyle birlikte arazinin jeolojik ve jeoteknik etüd yapısı ve davacının yakınması gözetilmek suretiyle bir değerlendirme yapılarak inceleme yapılmadığı anlaşıldığından, eksik incelemeye dayalı olarak verilen davanın reddine yönelik Mahkeme kararına karşı yapılan temyiz başvurusu neticesinde Dairemizce onanmasına yönelik karara belirtilen gerekçeyle temyize konu Mahkeme kararının bozulması gerektiği oyuyla katılmıyorum.
 
 ## Danıştay 6. D. 2021/8331 E., 2023/6569 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009157900)
 
 …
 
@@ -44,6 +48,8 @@ DANIŞTAY TETKİK HAKİMİ ... 'IN DÜŞÜNCESİ: Dava konusu taşınmaza getiri
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin, ... İdare Mahkemesince verilen ... tarih ve E:... , K:... sayılı kararının 2577 sayılı Kanunun 49. maddesi uyarınca BOZULMASINA …
 
 ## Danıştay 6. D. 2019/13420 E., 2023/6554 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009157300)
 
 …
 
@@ -66,6 +72,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2022/1251 E., 2023/6255 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1013815600)
+
 İzmir ili, Konak ilçesi, … Mahallesi, … ada, … parsel sayılı taşınmazın bulunduğu alanda İzmir Büyükşehir Belediye Meclisinin … tarih ve … sayılı kararı ile kabul edilen Konak 1. Etap (Alsancak-Kahramanlar Bölgesi) 1/5.000 ölçekli Nazım İmar Planına yapılan itiraza ilişkin … tarih ve … , … , … , … , … , … , … , … , … , … , … , … , … sayılı İzmir Büyükşehir Belediye Meclisi kararlarının iptali istemiyle açılan davanın reddi yolundaki … İdare Mahkemesinin … tarih ve E:… , K:… sayılı kararına karşı yapılan istinaf başvurusunun, davanın süre aşımı nedeniyle reddi yolundaki değişik gerekçe ile reddine dair … Bölge İdare Mahkemesi … İdari Dava Dairesince verilen … tarih ve E:… , K:… sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
 
 …
@@ -77,6 +85,8 @@ DANIŞTAY TETKİK HAKİMİ … 'IN DÜŞÜNCESİ : Görülmekte olan davada sür
 … Bölge İdare Mahkemesi … İdari Dava Dairesince verilen … tarih ve E:… , K:… sayılı karar ve dayandığı gerekçe hukuk ve usule uygun olup bozulmasını gerektirecek bir sebep bulunmadığından, anılan kararın ONANMASINA …
 
 ## Danıştay 6. D. 2023/1129 E., 2023/5944 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1005563400)
 
 …
 
@@ -99,6 +109,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin … İdare Mahkemesin
 
 ## Danıştay 6. D. 2022/1374 E., 2023/5697 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1000989300)
+
 …
 
 … İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararda; uyuşmazlıkta davacı tarafından yapılan 26/11/2020 tarihli başvurunun, Ayvacık Belediye Meclisinin … tarih ve … sayılı kararına ilişkin olarak 2577 sayılı Kanunun 11. maddesi kapsamında yapılmış bir başvuru olduğunun kabulü gerekmekte olup davacının Ayvacık Belediye Meclisinin … tarih ve … sayılı kararından ise en geç 26/11/2020 tarihinde haberdar olduğu anlaşılmaktadır.
@@ -116,6 +128,8 @@ Bu itibarla, Bölge İdare Mahkemesince dava konusu imar planı değişiklikleri
 Davanın yukarıda özetlenen gerekçeyle süre aşımı nedeniyle reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2021/1546 E., 2023/5422 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1000133400)
 
 Pendik Belediye Encümeninin ... tarihli, ... sayılı kararı ile 3194 sayılı Kanun'un 42. maddesi uyarınca verilen para cezasının 91.619,31-TL'lik kısmının iptali; para cezasının 618.789,87-TL'llik kısmı ile tespite konu yapıların aynı Kanun'un 32. maddesi uyarınca yıkımına ve Pendik Belediye Encümeninin ... gün ve ... sayılı sayılı kararına ilişkin kısımlar yönünden ise davanın reddi yolunda İdare Mahkemesi kararına karşı yapılan istinaf başvurusunun, … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararı ile kabul edilerek, dava dosyasının tekemmül ettirilmeden işin esasına yönelik karar verildiği gerekçesiyle İdare Mahkemesi kararının kaldırılması ve dava dosyasının İdare Mahkemesine gönderilmesi üzerine, ...
 İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararda, tespite konu yapılar hakkında daha önce düzenlenen yapı tatil tutanakları ile en son düzenlenen … tarih ve … sayılı yapı tatil tutanağına göre; ... ada ... parsel (eski ... ada, ... parsel) sayılı parselde inşa edilmesi için B1 ve B2 Bloklar hakkında verilen yapı ruhsatlarıyla, yapı ruhsatında belirtilen parsel yerine, ... ada, ... parsel (eski ... ada, ... parsel) sayılı taşınmaz üzerine inşaat yapıldığı ve anılan Bloklar'da mevcut ruhsata aykırı şekilde fazla kat inşa edildiği, C Blok'un ise tamamen ruhsatsız yapıldığının saptandığı; İdare Mahkemesinin 25/12/2017 tarihli ara kararına cevaben verilen dilekçede, tespite konu yapıların ruhsata bağlanması amacıyla yapı sahibi tarafından davalı idareye yapılmış bir başvurunun bildirilemediği, bu nedenle, Pendik Belediye Encümeninin ... tarih ve ... sayılı kararının 3194 sayılı Kanun'un 32. maddesi uyarınca tespite konu yapıların yıkımına yönelik tesis edilen kısmında hukuka aykırılık bulunmadığı sonucuna varılmıştır.
@@ -140,6 +154,8 @@ Davanın reddi yolundaki İdare Mahkemesi kararına yönelik olarak yapılan ist
 
 ## Danıştay 8. D. 2021/2371 E., 2023/4060 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018096600)
+
 …
 
 ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararının hukuka aykırı olduğu öne sürülerek, 2577 sayılı Kanunun 49. maddesi uyarınca temyizen incelenerek bozulması istenilmektedir.
@@ -157,6 +173,8 @@ Dairemizin 12/09/2018 gün ve E:2017/6842, K:2018/4317 sayılı kararı ile, isk
 Açıklanan nedenlerle; ... İdare Mahkemesinin temyize konu kararının bozulmasına …
 
 ## Danıştay 6. D. 2022/2093 E., 2023/3742 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/993098800)
 
 Temyize konu kararda; dosyada yer alan bilgi ve belgelerle yerinde yaptırılan keşif ve bilirkişi incelemesi sonucu düzenlenen raporun birlikte değerlendirilmesinden, dava konusu parselasyon işleminde düzenleme ortaklık payı oranının % 40 hesaplandığı, bu oran dikkate alınarak dava konusu parselin yol ve otopark alanında kalan bir kısmının düzenleme sınırı içine alındığı, düzenleme sınırı dışında kalan kısmın başka bir düzenleme sahasına alınması mümkün olduğu gibi müstakil bir düzenlemeye de konu olabileceği, bu sebeple taşınmazın bir kısmını kapsayarak belirlenen düzenleme sınırının mevzuata aykırı olmadığı, dava konusu parselin düzenlemeye giren kısmının yol ve otopark alanında kalması nedeniyle bulunduğu yerden imar parseli tahsis edilmesinin mümkün olmadığı, tahsis edilen parsellerin eş değer olduğu sonucuna varılmıştır.
 
@@ -179,6 +197,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin temyize konu ... İda
 
 ## Danıştay 6. D. 2021/10650 E., 2023/3728 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/990467700)
+
 Temyize konu kararda; mahallinde yaptırılan keşif ve bilirkişi incelemesi sonucunda hazırlanan bilirkişi raporundaki tespitler, Siirt Valiliği İl Müftülüğü'nün … tarih ve … sayılı yazısı ile dava dosyasında yer alan diğer tüm bilgi ve belgelerin birlikte değerlendirilmesinden, dava konusu işlemin tesis edildiği tarihte yatılı Kur'an kursu olarak faaliyet gösteren öğrenci yurduna ihtiyaç bulunmadığı anlaşıldığından, dava konusu işlemde hukuka uyarlık bulunmadığı sonucuna ulaşıldığı gerekçesiyle iptaline karar verilmiştir.
 
 …
@@ -190,6 +210,8 @@ Kur'an kursu bulunduğu gerekçesiyle eksik inceleme ve araştırma sonucu veril
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize konu … İdare Mahkemesinin … tarih ve E:…
 
 ## Danıştay 2. D. 2022/4002 E., 2023/3081 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/971128300)
 
 …
 
@@ -208,6 +230,8 @@ Davacı tarafından; imar planlarına ilişkin yargılama sürecinin devam etti�
 … Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen … günlü, E:…, K:… sayılı kararın yukarıdaki açıklamanın eklenmesi suretiyle ONANMASINA …
 
 ## Danıştay 6. D. 2022/2862 E., 2023/3037 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/987491800)
 
 …
 

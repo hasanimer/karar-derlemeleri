@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2023/2717 E., 2025/2466 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163047400)
+
 …
 
 ...İdare Mahkemesince verilen ... tarih ve E:..., K...sayılı kararda; dava dosyasında bulunan bilgi ve belgeler ile Mahkemenin E:... sayılı dosyasında alınan bilirkişi raporunun birlikte değerlendirilmesinden; dava konusu 1/5000 ölçekli nazım imar planının, dava konusu taşınmaz yönünden üst ölçekli 1/100.000 ölçekli çevre düzeni planı ile uyumlu olduğu ve plan kademelenmesi ilkesine aykırılık taşımadığı, dava konusu plan revizyonunun, amaç bakımından, plan bütünlüğü ve sürekliliği açısından şehircilik ilkelerine ve planlama tekniklerine uygun olduğu, dava konusu taşınmaz için önerilen kullanım şehircilik ilkeleri ve kamu yararına uygun olduğundan, Hatay İli İskenderun İlçesi ve yakın çevresini kapsayan Hatay Büyükşehir Belediye Meclisinin ... tarih ve ... sayılı kararı ile onaylanan 1/5.000 ölçekli revizyon ve ilave nazım imar planının ve bu plana yapılan itirazın reddine ilişkin Hatay Büyükşehir Belediye Meclisinin ... tarih ve ... sayılı kararının taşınmaza ilişkin kısmında plan kademelenmesine, şehircilik ilkelerine, ilgili mevzuat hükümlerine ve kamu yararına aykırılık bulunmadığı gerekçeleriyle davanın reddine karar verilmiştir.
@@ -40,6 +42,8 @@ Diğer taraftan, imar planlarına karşı, bir aylık askı süresi içinde 2577
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin... tarih ve E:..., K:...sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2023/6417 E., 2025/2024 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160856000)
 
 İstanbul İli, Üsküdar İlçesi, ... Mahallesi ... ada, ... parsel sayılı taşınmazın kısmen "özel sosyal tesis alanı", kısmen "özel eğitim alanı" olarak düzenlemesine yönelik anılan taşınmazın dava dışı maliki tarafından yapılan 1/5000 ölçekli Nazım İmar Plan Değişikliği teklifinin reddedilerek taşınmaza "çocuk bahçesi" fonksiyonu getirilmesine ilişkin İstanbul Büyükşehir Belediye Meclisinin ... tarih ve ... sayılı kararının ve bu karara yönelik davacılar tarafından yapılan itirazın zımnen reddedilmesine ilişkin işlemin iptali istenilmiştir.
 
@@ -66,6 +70,8 @@ Davanın yukarıda özetlenen gerekçeyle kısmen ret, kısmen karar verilmesine
 
 ## Danıştay İdare Dava Daireleri Kurulu 2025/2533 E., 2025/1892 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190135000)
+
 İmar planlarına karşı açılan davalarda "ilgili" kavramından, taşınmazların bağlı bulunduğu idari ve mali özerkliğe sahip kamu tüzel kişisi niteliğindeki büyükşehir belediyelerince de dava açılabileceğinin anlaşıldığı, dolayısıyla davacının dava açma ehliyetinin bulunduğu,
 
 …
@@ -84,6 +90,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Danıştay Altıncı 
 
 ## Danıştay İdare Dava Daireleri Kurulu 2024/2900 E., 2025/1008 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1172012200)
+
 Menfaat ihlalinde ilgilinin idari işlemle meşru, kişisel ve güncel bir menfaat ilişkisinin kurulması gerektiğinin açık olduğu, imar planı değişikliği taleplerinde ilgililerin ancak kendi mülkiyetlerinde bulunan taşınmazlara ilişkin kullanım kararlarının değiştirilmesini talep edebileceği dikkate alındığında, davacıların mülkiyeti kendilerine ait olmayan dava konusu taşınmaza ilişkin kullanım kararının değiştirilmesini ve iptalini istemekte 2577 sayılı Kanun'un 10. maddesi kapsamında hukuki, kişisel ve güncel bir menfaatinin söz konusu olamayacağı, …
 
 …
@@ -91,6 +99,8 @@ Menfaat ihlalinde ilgilinin idari işlemle meşru, kişisel ve güncel bir menfa
 Davanın ehliyet yönünden reddine ilişkin Danıştay Altıncı Dairesinin temyize konu 03/07/2024 tarih ve E:2024/1923, K:2024/4537 sayılı kararının yukarıda belirtilen gerekçeyle ONANMASINA …
 
 ## Danıştay 6. D. 2023/4977 E., 2025/716 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1153903700)
 
 Davacı odanın subjektif dava açma ehliyeti bulunmadığı, davacının işbu dava ile doğrudan aktüel, şahsi ve meşru bir menfaatini ihlal eden bir durumun olmadığı, dava konusu işlem ile davacının menfaatlinin ihlal edilmediğinden davanın ehliyet yönünden reddine karar verilmesi gerektiği, 06.02.2023 tarihinde Kahramanmaraş merkezli meydana gelen depremler sonucunda oluşan bina hasar gözlemleri doğrultusunda yapılarda ve proje müelliflerinin deneyimlerine ilişkin düzenleme yapılması gerekliliğinin hasıl olduğu, yapılan mevzuat çalışmaları neticesinde Planlı Alanlar İmar Yönetmeliğinin 57'nci maddesindeki değişiklik ile mimari, statik ve mekanik tesisat projelerini hazırlayacak müellifler için yapı özelliklerine göre mesleki deneyim kriterleri getirilerek, projelendirme hizmetinin yeterli mesleki bilgi ve deneyime sahip kişilerce verilmesinin sağlanmasının amaçlandığı, bu doğrultuda gerek Kanunun gerekse de bu Kanun kapsamında çıkarılan Planlı Alanlar İmar Yönetmeliğinin amaç maddesinde yer verilen, plan, fen, sağlık ve sürdürülebilir çevre şartlarına uygun yapı ve yapılaşmanın yapılmasının hedeflendiği, 1 sayılı Cumhurbaşkanlığı Kararnamesindeki hükmün daha önce 29/6/2011 günlü, mülga
 644 sayılı Çevre ve Şehircilik Bakanlığının Teşkilat ve Görevleri Hakkında Kanun Hükmünde Kararnamenin 12'nci maddesinin (1) numaralı fıkrasının (a) bendinde de aynen yer almakta iken söz konusu kuralın Anayasaya aykırılığı iddiası ile açılan bir davada Anayasa Mahkemesinin E:2011/100, K:2012/191 sayılı kararıyla davanın reddine karar verildiği, kararda "... Dava konusu kuralla, yerleşme ve yapılaşmaya yönelik mimarlık ve mühendislik hizmetlerine ilişkin düzenlemeleri yapma ve yine bu hizmetlere ilişkin uygulamaları denetleme ve izleme görevi Bakanlığın bir birimi olan Mesleki Hizmetler Genel Müdürlüğüne verilmiştir.
@@ -119,6 +129,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Danıştay Altıncı 
 
 ## Danıştay İdare Dava Daireleri Kurulu 2024/3036 E., 2025/395 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1156474000)
+
 Davacı tarafından, davalı idarece, 3194 sayılı İmar Kanunu'nun 18. maddesi uyarınca yapılmak zorunda olunan askı ve ilan koşullarından kaçınılması amacıyla dava konusu işlemlerin tesis edildiği, bölgede yaşayan kişilerin bilgi alma hakkının dolaylı olarak engellendiği, diğer yandan, işlemler tapuya tescil edilmeden önce taraflarına bilgi verilmediği, yalnızca imar durum belgesinin talep edildiği, belediyelerin temel görevlerinin sadece belgelerin arşivlenmesini sağlamak olmadığı, bu idarelerin, 3194 sayılı İmar Kanunu ve diğer kanunlar ile tanınmış olan yetkiler dahilinde kent içi planların belirli bir hiyerarşik düzende, birbirleri ile uyumlu bir biçimde yapılmasını sağlamak ve denetlemek görevinin bulunduğu, davanın, imar durumu belgesi verilmesi talebi yönünden incelenmeksizin reddine ilişkin kısmında da isabet bulunmadığı, zira anılan talebin "başkanlık oluru" şeklinde tesis edildiği, iş yeri açma ve çalıştırma ruhsatlarına ilişkin tesis edilen "başkanlık oluru" şeklinde işlemlerin incelendiği davaların ise bu kısım açısından emsal niteliğinde olduğu ileri sürülmektedir.
 
 …
@@ -130,6 +142,8 @@ Diğer yandan, ... tarih ve ... sayılı işlemin, temyize konu kararda, "parsel
 Temyize konu Daire kararının, davanın incelenmeksizin reddine ilişkin kısmının ONANMASINA …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2024/3010 E., 2025/122 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1155442800)
 
 …
 
@@ -146,6 +160,8 @@ Bu durumda, davacının 2002 yılından önceki bir zaman diliminden beri anıla
 Davanın yukarıda özetlenen gerekçeyle ehliyet yönünden reddine ilişkin İdare Mahkemesi kararına yönelik yapılan istinaf başvurusunun reddi yolundaki ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin temyize konu ... tarih ve E:..., K:... sayılı ısrar kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2024/5076 E., 2024/7172 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1130981100)
 
 …
 
@@ -164,6 +180,8 @@ Temyize konu kararın usul ve hukuka aykırı olduğu iddiasıyla bozulması ger
 Davanın yukarıda özetlenen gerekçeyle ehliyet yönünden reddine ilişkin Mahkemesi kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2024/5311 E., 2024/7165 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1130982800)
 
 …
 
@@ -187,6 +205,8 @@ Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile an�
 
 ## Danıştay 6. D. 2024/3937 E., 2024/6718 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1111412300)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; dosyadaki bilgi ve belgelerin incelenmesinden, dava konusu plana askı süresi içinde itiraz edilidiği, askı süresinin son günü olan 10/04/2023 tarihini takip eden 30 gün içerisinde cevap verilmemesi nedeniyle oluşan zımni ret işlemini takip eden 60 gün içerinde ve en geç 09/07/2023 tarihinde dava açılması gerekirken 07/09/2023 tarihinde açılan davanın süresinde olmadığından davanın esasının uyuşmazlığın esasına inceleme olanağı bulunmadığı sonucuna varılmıştır.
@@ -204,6 +224,8 @@ Temyize konu kararın usul ve hukuka aykırı olduğu iddiasıyla bozulması ger
 Davanın yukarıda özetlenen gerekçeyle süre aşımı nedeniyle reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2023/261 E., 2024/6203 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1115314000)
 
 …
 
@@ -223,6 +245,8 @@ Konusu kalmayan dava hakkında karar verilmesine yer olmadığına ilişkin İda
 
 ## Danıştay 10. D. 2021/2 E., 2024/4107 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1118489600)
+
 Bu bağlamda özellikle davacının dava dilekçesinde vurguladığı 1/5000 ve 1/1000 ölçekli imar planlarının getireceği kullanım kararları mahalli müşterek ihtiyaçlara ilişkin kararlar olup; dava konusu işlem sonucunda yapılması gerekecek olan imar planı değişikliklerinin "mahalli" boyutu aşan bir niteliği bulunduğu söylenemez. Bu sebeple dava dosyasının ve UYAP kayıtlarının incelenmesinden İstanbul ili Beyoğlu ilçesinde ikamet ettiği anlaşılan davacının, hemşehri hukuku bağlamında belde sakini olarak değerlendirilmesi mümkün değildir.
 
 …
@@ -230,6 +254,8 @@ Bu bağlamda özellikle davacının dava dilekçesinde vurguladığı 1/5000 ve 
 1- 2577 sayılı İdari Yargılama Usulü Kanunu'nun 14. maddesinin 3. fıkrasının (c) bendi ve 15. maddesinin 1. fıkrasının (b) bendi uyarınca ehliyet yönünden DAVANIN REDDİNE …
 
 ## Danıştay 6. D. 2020/6441 E., 2024/3582 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1086934300)
 
 …
 
@@ -248,6 +274,8 @@ Dosyanın incelenmesinden, dava konusu taşınmaza ilişkin satış yoluyla devr
 Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile anılan kararının kaldırılarak yukarıda özetlenen gerekçeyle davanın ehliyet yönünden reddi yolundaki temyize konu ... Bölge İdare Mahkemesi .... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2020/8657 E., 2024/3166 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1072433300)
 
 …
 

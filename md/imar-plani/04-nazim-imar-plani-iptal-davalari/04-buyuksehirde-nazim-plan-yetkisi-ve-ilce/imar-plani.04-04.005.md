@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2015/7570 E., 2018/2365 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1068025100)
+
 …
 
 … İdare Mahkemesince verilen … tarihli, E:…, K:… sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
@@ -38,6 +40,8 @@ Dosyanın incelenmesinden; mülkiyeti davalı idareye ait olan uyuşmazlığa ko
 Açıklanan nedenlerle, davacının davadan feragat isteminin reddine, davalı idarenin temyiz isteminin reddi ile dava konusu işlemin iptali yolunda … İdare Mahkemesince verilen … tarihli, E:…, K:… sayılı kararın yukarıdaki gerekçeyle ONANMASINA …
 
 ## Danıştay 6. D. 2013/6634 E., 2014/3737 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/94356200)
 
 …
 
@@ -58,6 +62,8 @@ Açıklanan nedenlerle, .... İdare Mahkemesince verilen ...tarihli, E:..., K:..
 
 ## Danıştay 6. D. 2012/915 E., 2013/8099 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/83898900)
+
 …
 
 .... İdare Mahkemesince verilen ... tarihli, E:..., K:... sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
@@ -74,6 +80,8 @@ Açıklanan nedenlerle, .... İdare Mahkemesince verilen ... tarihli, E:..., K:.
 
 ## Danıştay 6. D. 1999/2248 E., 2000/4203 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17891300)
+
 …
 
 …İdare Mahkemesinin … günlü, E:…, K:… sayılı kararının usul ve yasaya aykırı olduğu öne sürülerek bozulması istenilmektedir.
@@ -89,6 +97,8 @@ Açıklanan nedenlerle, .... İdare Mahkemesince verilen ... tarihli, E:..., K:.
 Açıklanan nedenlerle ….İdare Mahkemesinin … günlü, E:…, K:… sayılı kararının imar planının reddine yönelik bölümünün ONANMASINA …
 
 ## Danıştay 6. D. 1998/6666 E., 1999/4018 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18110300)
 
 …
 
@@ -112,6 +122,8 @@ Açıklanan nedenlerle ...İdare Mahkemesinin ... günlü, E:..., K:... sayılı
 
 ## Danıştay 6. D. 1998/926 E., 1999/3200 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17375000)
+
 …
 
 ...İdare Mahkemesinin ... günlü, E:..., K:... sayılı kararının usul ve yasaya aykırı olduğu öne sürülerek bozulması istenilmektedir.
@@ -132,6 +144,8 @@ Açıklanan nedenlerle, dava konusu işlemin iptali yolundaki ...İdare Mahkemes
 
 ## Danıştay 6. D. 1998/338 E., 1999/320 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17407000)
+
 …
 
 …. İdare Mahkemesinin … günlü, E…, K:… sayılı kararının işlemin iptaline ilişkin kısmının usul ve yasaya aykırı olduğu öne sürülerek bozulması istenilmektedir.
@@ -146,9 +160,13 @@ Açıklanan nedenlerle temyize konu …. İdare Mahkemesinin … günlü, E:…,
 
 ## Danıştay 1. D. 1998/55 E., 1998/68 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17604200)
+
 Öte yandan, … Büyükşehir Belediye Meclisinin 1/5000 ölçekli … Nazım İmar Planı değişikliğine ilişkin kararının ise, uygulama imar planında yapılan değişiklikten sonra, yeniden parsel sahipleri yararına tadile tabi tutularak, 1/1000 ölçekli planın Büyükşehir Belediye Başkanınca onanmasına olanak sağlamak amacına yönelik ve açıklanan kurallara aykırı olarak yapı adalarının yoğunluğu ve konut alanları arttırılmak ve eğitim, sağlık, teknik alt yapı alanlarıyla yeşil alanlar azaltılmak, sahil yolundan siluet estetiği bozulacak şekilde serbest yüksekliğe izin verilmek suretiyle nazım plan değişikliğinin gerçekleştirildiği, görülmektedir.
 
 ## Danıştay 6. D. 1996/469 E., 1996/5824 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17851400)
 
 …
 
@@ -167,6 +185,8 @@ Dosyanın incelenmesinden, uyuşmazlığa konu taşınmazların bulunduğu imar 
 Açıklanan nedenlerle, dava konusu Yönetmelik hükmünde sözü geçen ibarenin, planın tadilen onanması ile bu planlara dayalı ruhsat verme işlemlerinin İPTALİNE …
 
 ## Danıştay 6. D. 1992/1437 E., 1994/3095 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17818100)
 
 …
 
@@ -187,6 +207,8 @@ Açıklanan nedenlerle 3030 sayılı Yasada belirlenen usule uyulmaksızın alı
 
 ## Danıştay 6. D. 1993/154 E., 1993/5569 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17838500)
+
 3030 sayılı Yasanın "Büyükşehir ve ilçe Belediyelerinin Görevleri başlıklı 6.maddesinin A fıkrasında, büyükşehir belediyelerine ait görevler sayılmış, bu görevlerin (b) bendinde, "Büyükşehir nazım imar planlarını yapmak, yaptırmak ve onaylayarak uygulamak, ilçe belediyelerinin nazım plana uygun olarak hazırlayacakları tatbikat imar planlarını onaylamak ve uygulanmasını denetlemek, "(c) bendinde: "Büyükşehir dahilinde meydan, bulvar, cadde ve ana yolları yapmak, yaptırmak, bakım ve onarımını sağlamak ve kanunların belediyelere verdiği trafik düzenlemesinin gerektirdiği bütün işleri yürütmek, "(f) bendinde: "Yeşil sahalar, parklar ve bahçeler yapmak, sosyal ve kültürel hizmetleri yerine getirmek, spor, dinlenme, eğelence ve benzeri yerleri yapmak, yaptırmak, işletmek veya işlettirmek, "(n) bendinde: "İlçe belediyeleri arasındaki ihtilaflarda, zabıta veya diğer belediye hizmetlerinin koordinasyonunu sağlamak, "(p) bendinde, "Büyükşehir belediyesince işletilen alanlarda zabıta hizmeti ile diğer belediye hizmetleri ve ruhsat verme işlemleri yürütmek." olduğu belirtilmiş, B fıkrasında da, İlçe belediyelerine ait görevler belirlenmiş ve:
 (A) fıkrası dışında kalan ve yürürlükteki mevzuatla belediyelere verilen bütün görevler ilçe belediyesince yürütülür. (A) fıkrasının (f) ve (ı) bentlerindeki görevler, İlçe belediyelerince de yapılabilir. Bu görevlerden hangilerinin ilçe belediyelerince yürütüleceği yönetmelikle belirlenir" şeklinde düzenlenmiştir.
 
@@ -197,6 +219,8 @@ Sözü edilen Yasanın "İhtilafların Çözümü" başlıklı 24.maddesinde ise
 Açıklanan nedenlerle, dava konusu 3030 sayılı Kanunun Uygulanması ile İlgili Yönetmeliğin 10.maddesine 21.11.1992 günlü, 21412 sayılı Resmi Gazetede yayımlanan yönetmelik değişikliğiyle eklenen 1.fıkra ile 2. fıkranın son cümlesine kadar olan bölümüne ilişkin davanın reddine …
 
 ## Yargıtay 5. HD 2012/25677 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/627785100)
 
 Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
 

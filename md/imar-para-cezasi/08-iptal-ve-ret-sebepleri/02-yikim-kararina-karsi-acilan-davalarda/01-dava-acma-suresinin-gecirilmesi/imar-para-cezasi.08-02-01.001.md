@@ -97,6 +97,8 @@ Yukarıda belirtilen gerekçelerle yıkıma ilişkin Kadıköy Belediye Encümen
 
 ## Danıştay 6. D. 2022/8335 E., 2025/4758 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194832800)
+
 …
 
 ....
@@ -117,6 +119,8 @@ Mahkeme kararına yönelik olarak yapılan istinaf başvurularının kabulü ile
 
 ## Danıştay 4. D. 2025/678 E., 2025/4552 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191088200)
+
 …
 
 ... İdare Mahkemesince verilen ...tarih ve E:..., K:... sayılı kararda; dava konusu işlemin dayanağı olan ... tarih ve ... sayılı, 1. No'lu Yapı Tatil Tutanağında sadece çatı katına ilişkin tespitlerin bulunduğu, yapının geriye kalan kısımlarına yönelik bir tespitte bulunulmadığının anlaşıldığı belirtilerek, yapının ruhsatlı olup olmadığı belirlenmeden çatı kısmı için tutulan yapı tatil tutanağı esas alınarak yapıların tamamının yıkımı yönünde tesis edilen işlemde hukuka uyarlık bulunmadığı sonucuna varılmıştır.
@@ -134,6 +138,8 @@ Bu durumda, 2960 Sayılı Boğaziçi Kanununun 13. maddesinin 3. fıkrası uyar�
 Temyize konu ... Bölge İdare Mahkemesi...İdare Dava Dairesinin ...tarih ve E:..., K:... sayılı kararının, başkan ... ve üye ...'ın karşı oyuyla, oy çokluğuyla BOZULMASINA …
 
 ## Danıştay 6. D. 2022/7591 E., 2025/4501 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188428200)
 
 …
 
@@ -154,6 +160,8 @@ Uyuşmazlık konusu yapıya ilişkin olarak Bursa İli, Nilüfer İlçesi, ... M
 Yukarıda özetlenen gerekçeyle dava konusu işlemlerin iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:...
 
 ## Danıştay 4. D. 2025/1067 E., 2025/2774 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160719400)
 
 …
 
@@ -187,6 +195,8 @@ Dosyanın incelenmesinden; Ankara İli, Mamak İlçesi, ... Mahallesi, .... Soka
 
 ## Danıştay 6. D. 2022/1959 E., 2025/1953 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1153898200)
+
 …
 
 ...
@@ -207,6 +217,8 @@ Yukarıda özetlenen gerekçeyle dava konusu işlemlerin iptaline ilişkin Mahke
 
 ## Danıştay 4. D. 2024/2292 E., 2025/1402 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159720100)
+
 Bu itibarla, davacı şirket tarafından yapılan 04/10/2019 tarihli dilekçe ile "işyeri açma ve çalışma ruhsatının iptal edilerek mühürlenmesi istenilen müdahil şirkete ait akaryakıt istasyonunun 2018 yılında hiçbir izin ve ruhsat almadan yıkılıp yeniden yapıldığı, kaçak olarak yeniden inşa edildiği, istasyon bünyesinde işletilen market, oto lastik, lokanta, yağ bakım ve oto yıkama işletmelerinin inşaat ruhsatı, yapı kullanma izin belgesi, işletme ruhsatı bulunmadığı"ndan bahisle müdahil şirkete ait işyeri açma ve çalışma ruhsatının iptal edilerek mühürlenmesi istemiyle yapılan başvurunun reddine ilişkin işlemin iptali istemiyle açılan davanın bu kısmı yönünden süresinde açılmadığı gerekçesiyle esasını inceleme olanağı bulunmadığı anlaşıldığından, temyize konu kararın iptale ilişkin kısmında hukuki isabet bulunmadığı sonucuna varılmıştır.
 
 …
@@ -214,6 +226,8 @@ Bu itibarla, davacı şirket tarafından yapılan 04/10/2019 tarihli dilekçe il
 Temyize konu ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2024/1065 E., 2024/4900 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1084636600)
 
 2- ... Büyükşehir Belediye Başkanlığı tarafından, davanın süresinde açılmadığı, dava konusu acele kamulaştırma kararının uyuşmazlık konusu taşınmazın da içinde bulunduğu 220 hektarlık alanı kapsadığı, alanda bulunan yapıların tamamına yakınının ruhsatsız, niteliksiz göç alanı, gecekondu, kaçak yapı şeklinde yapıldığını, mevcut çarpık yerleşme alanlarının tasfiye edilerek, çağdaş özelliklere sahip, modern standartlarda yaşam kalitesi yüksek kentsel bir alan oluşturulmasının hedeflendiği, 1. ve 2. etabın tamamlanarak vatandaşlara teslim edildiği, normal kamulaştırma sürecinin uzun sürmesi nedeniyle acele kamulaştırma kararının alındığı, proje alanında bulunan bazı taşınmazların malik sayısının çok fazla olması sebebi ile bürokratik sürecin en az 2 yıl süreceği bu nedenle kentsel dönüşüm projesine bir an önce başlanabilmesi için acele kamulaştırma kararı alındığı, anılan kararın usul ve yasaya uygun olduğu, davanın reddinin gerektiği savunulmaktadır.
 
@@ -223,6 +237,8 @@ Dava konusu işlemin uyuşmazlığa konu taşınmaza ilişkin kısmının İPTAL
 
 ## Danıştay 6. D. 2023/9165 E., 2024/4163 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1096209200)
+
 Malatya Büyükşehir Belediye Başkanlığı tarafından, davanın süresinde açılmadığı, dava konusu acele kamulaştırma kararının uyuşmazlık konusu taşınmazın da içinde bulunduğu 220 hektarlık alanı kapsadığı, alanda bulunan yapıların tamamına yakınının ruhsatsız, niteliksiz göç alanı, gecekondu, kaçak yapı şeklinde yapıldığını, mevcut çarpık yerleşme alanlarının tasfiye edilerek, çağdaş özelliklere sahip, modern standartlarda yaşam kalitesi yüksek kentsel bir alan oluşturulmasının hedeflendiği, 1. ve 2. etabın tamamlanarak vatandaşlara teslim edildiği, normal kamulaştırma sürecinin uzun sürmesi nedeniyle acele kamulaştırma kararının alındığı, proje alanında bulunan bazı taşınmazların malik sayısının çok fazla olması sebebi ile bürokratik sürecin en az 2 yıl süreceği bu nedenle kentsel dönüşüm projesine bir an önce başlanabilmesi için acele kamulaştırma kararı alındığı, anılan kararın usul ve yasaya uygun olduğu, davanın reddine karar verilmesi gerektiği savunulmaktadır.
 
 …
@@ -230,6 +246,8 @@ Malatya Büyükşehir Belediye Başkanlığı tarafından, davanın süresinde a
 Dava konusu işlemin uyuşmazlığa konu taşınmaza ilişkin kısmının İPTALİNE …
 
 ## Danıştay 6. D. 2022/2336 E., 2023/5784 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1004382200)
 
 Dava konusu Cumhurbaşkanı Kararının dayanağı olan "Riskli Alan" ilanına ilişkin Bakanlar Kurulu kararının Danıştay İdari Dava Dairelerince iptal edildiği, acele kamulaştırma kararı alınmasını gerektiren olağanüstü ve acele hallerin var olmadığı, acele kamulaştırma işleminde kamu yararının bulunmadığı, işlemin usul ve hukuka aykırı olduğu ileri sürülmektedir.
 

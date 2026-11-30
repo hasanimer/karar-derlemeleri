@@ -34,6 +34,8 @@ Davanın KISMEN KABULÜ ile; .. TL iş göremezlik maddi tazminatının asıl da
 
 ## Sakarya BAM 7. HD 2026/91 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192612700)
+
 Davacı (Alacağı temlik Eden Yapı ve Kredi Bankası A.
 
 …
@@ -50,6 +52,8 @@ Yine çekişmeli alacak davalarında; kabulüne karar verilen tutarın tasdik ed
 İcra Dairesinin 2019/12240 sayılı takip dosyası ile tahsilde tekerrür etmemek kaydı ile), fazlaya ilişkin istemin reddine" şeklinde hem çekişmeli alacağın projeye eklenmesi hükmü, hem de koşullu olarak alacak hükmü kurulması doğru olmadığından kararın bu nedenle de kaldırılması gerekmiştir.
 
 ## Ankara BAM 26. HD 2026/41 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193244500)
 
 Davacı vekili 11.09.2018 tarihli dilekçesi ile ... Sigorta AŞ hakkındaki taleplerini atiye bıraktıklarını, asıl davadaki ... hakkındaki davada ve birleşen davadaki taleplerini 23.147,00 TL olarak belirlediklerini belirterek davalılar ... ve ...'ndan tahsilini istemiştir.
 
@@ -70,6 +74,8 @@ delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesin
 Birleşen davada davalı ... vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 26. HD 2026/38 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192554100)
 
 Davalı ... vekili cevap dilekçesinde özetle; davalının ve kazaya karışan diğer sürücü ile yayanın kusur oranının belli olmadığını, kusura yönelik iddiayı kabul etmediklerini, istenen tazminat miktarlarının fahiş olduğunu,tazminatların davalı sigortadan istenmesi gerektiğini belirterek davanın reddini istemiştir.
 
@@ -148,6 +154,8 @@ Araç hasar tazminatı yönünden 26.975,00 TL ile kazanç kaybı 38.500,00 TL o
 
 ## İstanbul BAM 43. HD 2025/1866 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187652600)
+
 İlk derece mahkemesince dosyaya toplanan deliller ile davanın kısmen kabulüne karar verilmiş, karara karşı taraf vekilleri tarafından yukarıda yazılı sebepler ile istinaf başvurusunda bulunulmuştur.
 
 …
@@ -164,6 +172,8 @@ Davalı vekilinin istinaf başvurusunun HMK'nun 341-(2) ve 346-(1)maddeleri gere
 
 ## Erzurum BAM 3. HD 2025/1766 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195575600)
+
 Davalı...Sigorta Anonim Şirket vekili cevap dilekçesinde özetle; davanın zamanaşımı nedeniyle reddini, dava şartı eksikliği nedeniyle reddini, davacının haksız ve hukuki dayanaktan yoksun itirazın iptalini, haksız takip ve dava nedeniyle %20'den az olmamak üzere davacı aleyhine kötüniyet tazminatına hükmedilmesini, icra inkar tazminatı talebinin reddine karar …
 
 …
@@ -178,6 +188,8 @@ Davacı vekili ve davalı vekilinin istinaf kanun yolu başvurusunun KISMEN KABU
 …
 
 ## İzmir BAM 11. HD 2025/1726 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184988800)
 
 Davalı.... A.Ş. vekili, müvekkili şirketin sorumluluğunun kusur ve poliçe limiti ile sınırlı olduğunu, 2918 sayılı yasanın 91. maddesine göre dava açılmadan önce sigorta şirketine başvuru yapılmasının zorunlu olduğunu, dava tarihinden itibaren yasal faiz uygulanması gerektiğini, değer kaybı hesabının trafik sigortası genel şartlarındaki hesaplama yöntemine göre yapılması gerektiğini, aracın daha önce kaza yapıp yapmadığının araştırılması gerektiğini savunarak davanın reddine karar verilmesini talep etmiştir.
 

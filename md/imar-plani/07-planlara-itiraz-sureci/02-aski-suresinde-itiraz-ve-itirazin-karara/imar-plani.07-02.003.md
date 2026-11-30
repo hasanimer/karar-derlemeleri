@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2021/8653 E., 2023/9123 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043557700)
+
 Adana ili, Çukurova ilçesi, … Mahallesi, … parsel sayılı taşınmazın bulunduğu alanda Çevre ve Şehircilik Bakanlığı Tabiat Varlıklarını Koruma Genel Müdürlüğünün … tarih ve … sayılı işlemiyle onaylanan Adana Seyhan Baraj Gölü Yaban Hayatı Geliştirme Sahası 1.Etap 1/5000 ölçekli Nazım İmar Planının ve plana askıda yapılan itirazın reddine ilişkin … tarih ve … sayılı kararın iptali istenilmiştir.
 
 …
@@ -46,6 +48,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin İdare Mahkemesi kara
 
 ## Danıştay 6. D. 2019/15338 E., 2023/9015 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044339100)
+
 Muğla ili, Marmaris ilçesi, … Mahallesi, … pafta, … parsel sayılı taşınmaz için 2634 sayılı Turizmi Teşvik Kanununun 7. maddesi uyarınca 06/08/2010 tarihinde onaylanan 1/1000 ölçekli uygulama imar planı değişikliği ile getirilen "… parselde bulunan mevcut yapılar ekonomik ömrünü tamamlayana kadar mevcut çekme mesafeleri uygulanacaktır.
 
 …
@@ -65,6 +69,8 @@ Bu durumda davacının uygulama imar planına askı süresi içerisinde yaptığ
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:… K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2021/10541 E., 2023/8465 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1042905100)
 
 08.08.2010 tarihinde onaylanan 1/5000 ölçekli Beylikdüzü-Gürpınar Nazım İmar Planının; İstanbul ili, Beylikdüzü ilçesi, … Mahallesi, … ada, … parsel sayılı taşınmaza ilişkin kısmının iptali istenilmiştir.
 
@@ -90,6 +96,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize 
 
 ## Danıştay 6. D. 2022/8774 E., 2023/7899 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1048689600)
+
 İzmir Büyükşehir Belediye Meclisinin ... tarih ve ... sayılı kararıyla kabul edilen 1/5000 ölçekli Menemen (Merkez, Asarlık, Koyundere, Ulukent, Yahşelli) Nazım İmar Planı Revizyonu ve İlavesinin İzmir İli, Menemen İlçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmaza ilişkin kısmının iptali istenilmiştir.
 
 …
@@ -113,6 +121,8 @@ Bu halde, davacı tarafından ilk askı ilan süresi içerisinde dava konusu 1/5
 Davanın yukarıda özetlenen gerekçeyle süre aşımı nedeniyle reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun değişik gerekçeyle reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:.., K:... sayılı kararının yukarıda belirtilen gerekçe ile ONANMASINA …
 
 ## Danıştay 6. D. 2022/8266 E., 2023/7890 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043765600)
 
 Giresun İli, Piraziz İlçesi, ... Mahallesi, ... ada,... parsel sayılı taşınmazın da bulunduğu alanda ... tarih ve ... sayılı Piraziz Belediye Encümeni kararıyla onaylanan parselasyon işlemi ile parselasyon işleminin dayanağı olan ... tarih ve ... sayılı Piraziz Belediye Meclisi kararıyla onaylanan 1/1000 ölçekli revizyon uygulama imar planı ve 1/5000 ölçekli revizyon nazım imar planının iptali istenilmiştir.
 
@@ -138,6 +148,8 @@ Davanın yukarıda özetlenen gerekçeyle süre aşımı yönünden reddine ili�
 
 ## Danıştay 6. D. 2020/10861 E., 2023/6248 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1004235000)
+
 Afyonkarahisar İli, Sultandağı İlçesi, Dereçine Beldesi'nde mülkiyeti ...'a ait … numaralı parsel ile mülkiyeti ...'e ait … numaralı parsellerin imar planında yola rastlayan kısımlarının konut alanı olarak düzenlenerek söz konusu parseller arasında bulunan yolun kaldırılmasına yönelik 1/1000 ölçekli uygulama imar planı değişikliği yapılmasına dair … tarih ve … sayılı Dereçine Belediye Meclis Kararı ile bu kararın onaylanmasına ilişkin … tarih ve … sayılı Dereçine Belediye Meclis Kararının iptali istenilmiştir.
 
 …
@@ -162,6 +174,8 @@ Dava konusu işlemin iptaline ilişkin Mahkeme kararına yönelik olarak yapıla
 
 ## Danıştay 6. D. 2020/9355 E., 2023/4574 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/991106600)
+
 …
 
 … İli, … İlçesi, … Mahallesi, … ada … parsel sayılı taşınmazı kapsayan alanda Kültür ve Turizm Bakanlığı, Plan İnceleme ve Değerlendirme Kurulunun … tarih ve … sayılı kararı ile onaylanan 1/5000 ölçekli nazım imar planı revizyonu ve 1/1000 ölçekli uygulama imar planı değişikliğinin iptali istenilmektedir.
@@ -183,6 +197,8 @@ Uyuşmazlık konusu olayda, 1/1000 ölçekli uygulama imar planına askı süres
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi …. İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının yukarıda yer verilen gerekçe ile ONANMASINA …
 
 ## Danıştay 6. D. 2020/4889 E., 2023/3544 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/990509200)
 
 İstanbul İli, Beşiktaş İlçesi, … Mahallesi, … ada, … parsel sayılı taşınmaza yönelik İstanbul Büyükşehir Belediye Meclisinin … tarih ve … sayılı kararı ile onaylanan 1/5000 ölçekli Beşiktaş-Dolmabahçe-Ortaköy Koruma Amaçlı Nazım İmar Planına askı süresi içinde yapılan itirazın reddine ilişkin anılan büyükşehir belediye meclisinin … tarih ve … sayılı kararı ile İstanbul III Numaralı Kültür Varlıklarını Koruma Bölge Kurulunun … tarih ve … sayılı kararının iptali istenilmektedir.
 
@@ -208,6 +224,8 @@ Davanın 1/5000 ölçekli koruma amaçlı nazım imar planına ilişkin kısmı 
 
 ## Danıştay 6. D. 2020/6232 E., 2023/3217 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/988300400)
+
 İstanbul ili, Sarıyer İlçesi, ... Mahallesi, ... ada, ...sayılı parselin hissedarı olan davacılar tarafından, ... sayılı adayı kapsayan alanda yapılan 29.07.2003 tasdik tarihli 1/1000 ölçekli Gerigörünüm ve Etkilenme Bölgeleri Koruma Amaçlı Uygulama İmar Planı ile 11.06.2003 tasdik tarihli 1/5000 ölçekli Gerigörünüm ve Etkilenme Bölgeleri Koruma Amaçlı Nazım İmar Planının iptali istenilmiştir.
 
 …
@@ -230,6 +248,8 @@ Davanın yukarıda özetlenen gerekçeyle süre aşımı nedeniyle reddine iliş
 
 ## Danıştay 6. D. 2019/21639 E., 2022/9934 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/861269400)
+
 Karaman İli, Merkez İlçesi, … Mahallesi, … ada, … parsel sayılı taşınmaza ilişkin askı süresi içinde imar planlarına yapılan itirazın reddine dair … tarihli … sayılı Karaman Belediye Meclisi kararının iptali istenilmiştir.
 
 …
@@ -250,6 +270,8 @@ Bu bakımdan davacının nazım ve uygulama imar planlarına askı süresi içer
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin, temyize konu … İdare Mahkemesinin … tarihli E:…, K:… sayılı kararının yukarıda belirtilen gerekçe ile ONANMASINA …
 
 ## Danıştay 6. D. 2019/2100 E., 2022/6023 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/807648400)
 
 3194 sayılı İmar Kanununun 5. maddesinde: “Nazım İmar Planı; varsa bölge veya çevre düzeni planlarına uygun olarak halihazır haritalar üzerine, yine varsa kadastral durumu işlenmiş olarak çizilen ve arazi parçalarının; genel kullanış biçimlerini, başlıca bölge tiplerini, bölgelerin gelecekteki nüfus yoğunluklarını, gerektiğinde yapı yoğunluğunu, çeşitli yerleşme alanlarının gelişme yön ve büyüklükleri ile ilkelerini, ulaşım sistemlerini ve problemlerinin çözümü gibi hususları göstermek ve uygulama imar planlarının hazırlanmasına esas olmak üzere düzenlenen, detaylı bir raporla açıklanan ve raporuyla beraber bütün olan plandır.” şeklinde tanımlanmış, anılan Kanunun “Planların hazırlanması ve yürürlüğe konulması” başlıklı 8. maddesinin 1. fıkrasının (b) bendinde ise: “İmar planları; nazım imar planı ve uygulama imar planlarından meydana gelir. Mevcut ise bölge ve çevre düzeni plan kararlarına uygunluğu sağlanarak, belediye sınırları içinde kalan yerlerin nazım ve uygulama imar planları ilgili belediyelerce yapılır veya yaptırılır. Belediye Meclisince onaylanarak yürürlüğe girer.
 Bu planlar onay tarihinden itibaren belediye başkanlığınca tespit edilen ilan yerlerinde bir ay süre ile ilan edilir. Bir aylık ilan süresi içinde planlara itiraz edilebilir. Belediye Başkanlığınca belediye meclisince gönderilen itirazlar ve planları belediye meclisi onbeş gün içinde inceleyerek kesin karara bağlar.” hükümleri yer almıştır.

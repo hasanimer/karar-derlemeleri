@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2018/1496 E., 2021/12631 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/733067800)
+
 …
 
 …
@@ -41,6 +43,8 @@ Bu itibarla, dava açıldıktan sonra davayı konusuz bıraktığı belirtilen d
 Konusu kalmayan dava hakkında karar verilmesine yer olmadığına ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi … İdari Dava Dairesinin … tarih ve E:… , K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2020/6454 E., 2021/12523 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/737913300)
 
 Trabzon Büyükşehir Belediye Meclisinin ... tarih ve ... sayılı kararı ile kabul edilen 1/5000 ölçekli revizyon nazım imar planının Trabzon ili, Yomra ilçesi, ... Mahallesi, ... ada, ... sayılı parsel bakımından iptali istenilmiştir.
 
@@ -64,6 +68,8 @@ Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile an�
 
 ## Danıştay 6. D. 2017/6333 E., 2021/12062 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/720029800)
+
 Temyize konu kararda; dava dosyasının ve dava konusu taşınmaza ilişkin olarak … Asliye Hukuk Mahkemesince mahallinde yaptırılan keşif ve bilirkişi incelemesi sonucu hazırlanan raporun birlikte değerlendirilmesinden; taşınmazdaki mülkiyet hakkı kısıtlandıktan sonraki beş yıllık süre içinde kamulaştırılmamak suretiyle mülkiyet hakkının süresi belirsiz bir zaman diliminde kısıtlanması durumunun davacı açısından gerçekleştiği, taşınmaz malın değerinin hesaplanarak ilgilisine ödenmesi dışında başka bir yolun kalmadığı gerekçesiyle tazminat isteminin tamamının kabulüne karar verilmiştir.
 
 Daire kararının özeti: Davalı idare tarafından işin esası yönünden, davacı tarafından ise vekalet ücreti yönünden yapılan temyiz başvurusu üzerine Danıştay Altıncı Dairesince, temyize konu karar hukuk ve usule aykırı bulunmuş ve davacıların her ne kadar mülkiyet hakkını kullanamamaktan yakınarak, tazminat talebinde bulunduğu anlaşılmakta ise de, öncelikle davacıların ve murislerinin uyuşmazlığa konu taşınmazı edindiği tarih belirlenerek, bu tarih itibariyle taşınmaz için kısıtlılık durumunun ve taşınmaz üzerindeki kısıtlılık halini bilerek mülkiyet sahibi olup olmadığı, dolayısıyla kısıtlılıktan kaynaklanan tazminatı gerektirir mağduriyetinin ve mülkiyet hakkının süresi belirsiz bir zaman diliminde sınırlandırılması durumunun gerçekleşip gerçekleşmediği hususlarının araştırılması ve bunlar gerçekleşmemiş ise İdare Mahkemesince davanın bu gerekçeyle reddine karar verilmesi gerektiği, kısıtlılık durumunun davacılar veya murisleri yönünden gerçekleştiğinin tespit edilmesi halinde ise;
@@ -75,6 +81,8 @@ Kanunda düzenlenen 5 yıllık sürenin ek 1. madde kapsamında kalan ve bu Kanu
 Yukarıda özetlenen gerekçeyle davanın kabulüne ilişkin … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararının 2577 sayılı Kanunun 49. maddesi uyarınca BOZULMASINA …
 
 ## Danıştay 6. D. 2017/8062 E., 2021/12057 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/720031800)
 
 Temyize konu kararda; uyuşmazlığa konu taşınmazın 1998 yılında arıtma tesisi alanı olarak ayrıldığı, 5 yıllık sürede ve sonrasında yatırım programına alınmadığı ve kamulaştırılmadığı, Antalya Büyükşehir Belediye Meclisinin … tarihli, … sayılı kararı ile 1/25000 ölçekli nazım imar planında arıtma tesisi alanından kamu kurum alanına, aynı tarihli, … sayılı kararı ile de 1/5000 ölçekli nazım imar planında belediye hizmet alanına dönüştürüldüğü; 1/5000 ölçekli nazım imar planına göre hazırlanan ve Konyaaltı Belediye Meclisinin … tarihli, … sayılı kararı ile kabul edilip, Antalya Büyükşehir Belediye Meclisinin … tarihli, … sayılı kararı ile uygun bulunan 1/1000 ölçekli uygulama imar planında da belediye hizmet alanı olarak belirlendiği, yapılan bu imar planı değişikliklerinin dava konusu edilmediği, plan değişiklikleriyle getirilen yeni kullanım kararı doğrultusunda ilgili belediyelerin 5 yıllık program süresinin başladığı;
 ASAT'ın ise yatırımcı kuruluş konumundan çıktığı, dava konusu parselle ilgili olarak davacı tarafın gayrimenkul bedeline eşdeğer nitelikteki kamulaştırmasız el atmadan kaynaklı zararı tazmin borcunun bu aşamada bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
@@ -96,6 +104,8 @@ Yukarıda özetlenen gerekçeyle davanın reddine ilişkin … İdare Mahkemesin
 
 ## Danıştay 6. D. 2019/2035 E., 2021/10924 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/717353200)
+
 …
 
 … . İdare Mahkemesince verilen … tarih ve E:… , K:… sayılı kararda; dosyadaki bilgi ve belgeler ile yerinde yaptırılan keşif ve bilirkişi incelemesi sonucu düzenlenen raporun birlikte değerlendirilmesinden, dava konusu 1/5000 ölçekli nazım ve 1/1000 ölçekli uygulama imar planında hukuka aykırılık bulunmadığı sonucuna ulaşıldığı gerekçesiyle davanın reddine karar verilmiştir.
@@ -114,6 +124,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2019/17600 E., 2021/10898 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/714014600)
+
 …
 
 … İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararda; davacının 22.01.2019 tarihli başvurusunun imar planı değişikliğine ilişkin bir başvuru olmayıp plan iptali talebiyle yapıldığı hususu da gözetildiğinde, düzenleyici işlem niteliğinde olan imar planına karşı dava açma süresinin uygulama işlemi olan yapı ruhsatlarına göre değerlendirilmesi gerektiği, olayda … İdare Mahkemesinin … esas sayılı dosyasında verilen 1.savunma dilekçesi ve ekinde sunulu yapı ruhsatlarının içeriğinde iş bu yapı ruhsatlarının dayanağı 03.11.2014 onay tarihli imar planı ile 04.04.2017 tarihli imar durum belgesi olduğunun en geç 1.savunma dilekçesinin davacıya tebliğ edildiği 04.09.2018 tarihinde davacı tarafından öğrenildiği, 04.09.2018 tarihini izleyen günden itibaren 60 günlük dava açma süresinin sona erdiği 03.11.2018 tarihi mesai bitimine kadar dava açılması gerekir iken bu süre geçtikten sonra 12.02.2019 tarihinde açılan davanın süreaşımı nedeniyle esasının incelenemeyeceği gerekçesiyle reddine karar verilmiştir.
@@ -131,6 +143,8 @@ Yukarıda yer verilen mevzuat hükmü uyarınca, ilgililerin idari davaya konu o
 Davanın yukarıda özetlenen gerekçeyle süre aşımı nedeniyle reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi … İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2019/15018 E., 2021/10895 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/714004500)
 
 …
 
@@ -152,6 +166,8 @@ Davanın yukarıda özetlenen gerekçeyle süre aşımı nedeniyle reddine iliş
 
 ## Danıştay 6. D. 2020/7446 E., 2021/10579 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/716249200)
+
 …
 
 … İdare Mahkemesince verilen … tarihli, E: …, K: … sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
@@ -165,6 +181,8 @@ Bu durumda, dava konusu nazım imar planlanının uyuşmazlık konusu taşınmaz
 Açıklanan nedenlerle, … İdare Mahkemesince verilen … tarihli, E: …, K: … sayılı kararın BOZULMASINA …
 
 ## Danıştay 6. D. 2019/15954 E., 2021/8745 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/681047000)
 
 …
 
@@ -185,6 +203,8 @@ Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile an�
 
 ## Danıştay 6. D. 2019/17617 E., 2021/6169 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/677531800)
+
 Bu durumda, 3194 sayılı İmar Kanununun 42/2. maddesinin (a) bendi uyarınca temel para cezası hesaplanırken yapı ruhsatındaki ve idarece düzenlenen encümen kararındaki yapı sınıf ve grubuna dair farklılığın işlemi sakatlayacağı anlaşıldığından, idarece yapılan hesaplamanın yerinde olup olmadığı yönünden gerekirse keşif ve bilirkişi incelemesi yapılmak suretiyle konunun araştırılması gerekmekte olup, temel para cezasının sakatlanması durumu söz konusu ise para cezasına yapılan artırımlar yönünden ayrıca inceleme yapılmasına gerek olmadığı gibi, temel para cezasının usul ve hukuka uygun olarak hesaplandığının anlaşılması halinde ise artırımlardan 3194 sayılı İmar Kanunun 42. maddesinin 2. fıkrasının (c) bendinin 1. alt bendi uyarınca hesaplanan kısmının da yerinde olup olmadığı hususlarının dikkate alınması neticesinde karar verilmesi gerektiğinden eksik incelemeye dayanılarak verilen İdare Mahkemesi kararında hukuki isabet görülmemiştir.
 
 …
@@ -192,6 +212,8 @@ Bu durumda, 3194 sayılı İmar Kanununun 42/2. maddesinin (a) bendi uyarınca t
 Davanın yukarıda özetlenen gerekçeyle kısmen reddine, kısmen iptaline ilişkin temyize konu ... İdare Mahkemesinin ... tarih ve E:...
 
 ## Danıştay 6. D. 2018/4417 E., 2021/5874 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/677119300)
 
 …
 
@@ -211,6 +233,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin temyize konu … Böl
 
 ## Danıştay 6. D. 2020/10584 E., 2021/5613 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/681238800)
+
 TARAFLARIN İDDİALARI :
 1- Davacılar tarafından; proje sebebiyle orman alanının zarar göreceği, bilirkişi raporunda mayıs, haziran, temmuz, ağustos, eylül ve ekim ayları için bırakılacağı bildirilen su miktarlarının yeterli olmadığı ve bu miktarların kadim su hakları eklenerek raporda belirtilen miktarda olması gerektiğinin belirtildiği, Mahkemece su hakkı ile ilgili bu eksikliğin dikkate alınmadığı, Harşit Vadisinin sağ ve sol yanında bulunan şertvari arazilerdeki su kullanım haklarına da raporda yer verilmediği, Harşit Çayı üzerinde 9 adet HES projesinin bulunduğu, bu tesislerin kümülatif anlamda bölgede yaratabileceği çevresel ve ekolojik problemlerin de ayrıca değerlendirilmesi gerektiği, projelerin kümülatif etkilerinin değerlendirilmediği, bilirkişi raporunda enerji nakil hatlarının ÇED raporunda değerlendirilmemiş olmasının eksiklik olduğu belirtilmesine rağmen Mahkemece bu hususun değerlendirilmediği, nihai ÇED raporunda yer altı sularına ilişkin değerlendirme yapılmadığı, meteorolojik verilere ilişkin itirazlarının karşılanmadığı, meteorolojik verilerin yanlış yerden alındığı, bilirkişi raporunda flora çalışmasının yetersizliğine vurgu yapılmakla birlikte, fauna yönünden bilirkişi heyetinin eksik
 teşkil edildiği, bilirkişi heyeti tarafından imar planları yönünden eksiklik bulunduğunun kabul edildiği, bilirkişinin proje sonrasında alanda rehabilitasyon çalışması yapılabileceği ve bu nedenle olumsuz etkinin tahammül edilebilir düzeyde olduğu değerlendirmesine katılınmadığı, rehabilitasyon projesinin bulunmadığı, hafriyat döküm alanının gösterilmediği, Mahkemece ek bilirkişi raporunun karara esas alınabilecek nitelikte görüldüğü ve itirazların yerinde görülmediği belirtilmesine rağmen, bilirkişi raporunun aksi yönünde karar verildiği, kümülatif etki çalışmasının nihai ÇED raporunda gösterilmesi gerektiği, nihai ÇED raporunda kümülatif etki incelemesi yapılmadığından, bilirkişi heyeti tarafından kümülatif etki yönünden görüş bildirilmediği, bilirkişi incelemesinin yeterli uzmanlık alanları gözetilmeden yapıldığı, projenin nihai ÇED raporundaki en önemli çevresel etkenlerden olan faunaya etkileri yönünden bilirkişi raporunda inceleme yapılmamasının büyük eksiklik olduğu, Mahkemenin projenin önemli ünitelerinin dava aşamasında yapılmış olmasının baskısı ile karar verdiği, Giresun'da yaşanan sel felaketiyle ilgili teknik raporda sele yol açan sebeplerden birisinin HES'ler
@@ -221,6 +245,8 @@ olduğunun belirtildiği ve Orta ve Doğu Karadeniz genelinde HES yapımına son
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin temyize konu ... İdare Mahkemesinin ... tarih ve E: ..., K: ... sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2018/2006 E., 2021/5237 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/676708600)
 
 …
 
@@ -233,6 +259,8 @@ Bu durumda, dava konusu edilen imar planlarıyla öngörülen yapılaşma koşul
 Açıklanan nedenlerle, … Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen … tarih ve E:…, K:… sayılı kararın BOZULMASINA …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2021/65 E., 2021/1203 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/683359400)
 
 …
 
@@ -256,6 +284,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin ... İdare Mahkemesi 
 
 ## Danıştay İdare Dava Daireleri Kurulu 2020/1797 E., 2021/1201 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/701007200)
+
 Danıştay Ondördüncü Dairesinin 23/06/2015 tarih ve E:2013/5349, K:2015/5574 sayılı kararının, Danıştay İdari Dava Daireleri Kurulunun 05/04/2018 tarih ve E:2015/4309, K:2018/1569 sayılı kararıyla, dava konusu Yönetmeliğin 1. maddesinin "Su Ürünlerini Üretim ve Yetiştirme Tesisi" tanımı içerisindeki "...ve soğuk hava deposu, paketleme ünitesi, yem ve malzeme deposu gibi..." ibareleri ile "Yat Limanı" tanımındaki "Yat limanlarında konaklama tesisi yapılması halinde, bu tesislerin yükseklikleri 6.50 metreyi (2 kat) ve emsali toplam emsalin %20’sini geçmeyecek şekilde yapılaşma koşulları imar planı kararı ile belirlenir. Yat limanlarında tüm üst yapılarda kot, her binanın köşe kotlarının aritmetik ortalaması alınarak bulunur. Bodrum katlar yapı yüksekliğine ve emsale dâhildir" cümlelerine yönelik kısmının onanması, dava konusu Yönetmeliğin 7. maddesinin Kıyı Kanununun Uygulanmasına Dair Yönetmeliğin ek listesindeki Fırat ve Dicle Nehirleri tanımlarında yapılan değişikliğe ilişkin kısmının eksik inceleme nedeniyle bozulması üzerine, kısmen bozma kararına uyularak;
 
 …
@@ -263,6 +293,8 @@ Danıştay Ondördüncü Dairesinin 23/06/2015 tarih ve E:2013/5349, K:2015/5574
 Dava konusu Yönetmeliğin 7. maddesinin Fırat ve Dicle Nehirleri tanımlarında değişiklik yapan kısmının yukarıda özetlenen gerekçeyle iptaline ilişkin Danıştay Altıncı Dairesinin temyize konu 10/06/2020 tarih ve E:2020/2150 …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2020/578 E., 2021/949 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/678038400)
 
 …
 
@@ -277,6 +309,8 @@ Bu durumda, yol, cadde, sokak, meydan ve benzeri yerler üzerinde araç park yer
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin ... İdare Mahkemesinin temyize konu … tarih ve E:…
 
 ## Danıştay 6. D. 2017/5444 E., 2021/461 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/647886700)
 
 …
 

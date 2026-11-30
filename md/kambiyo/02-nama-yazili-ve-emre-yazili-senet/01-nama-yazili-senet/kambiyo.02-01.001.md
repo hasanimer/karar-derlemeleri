@@ -29,6 +29,8 @@ Yargıtay Birinci Başkanlık Kurulunun 15.11.2018 tarihli ve 345 sayılı karar
 
 ## Yargıtay HGK 2024/82 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008178400)
+
 Davacı vekili; müvekkilinin siparişe konu mal karşılığı davalı şirkete avans olarak 06.09.2016 ve 15.09.2016 keşide tarihli her biri 156.900,00 TL bedelli çekleri teslim ettiğini, davalı şirketin siparişe konu demir malzemelerini eksiksiz teslim edeceğini ve teslim edememesi durumunda çeklerin bedelsiz kalacağını taahhüt etmesine rağmen mal teslimini gerçekleştirmeden çekleri diğer davalı bankaya kullandığı kredilerin teminatı olarak teslim ettiğini, bedelsiz kalan çeklerin rehin cirosuyla devri nedeniyle davalı bankanın herhangi bir hak talebinde bulunamayacağını ileri sürerek bedelsiz kalan çekler nedeniyle müvekkilinin borçlu olmadığının tespitine karar verilmesini istemiş, yargılama sırasında çeklerin bedelinin ödenmesi sebebiyle bu bedelin davalı bankadan istirdadına karar verilmesini talep etmiştir.
 
 …
@@ -49,12 +51,16 @@ Hamiline yazılı senetlerin tanımına gelince; 6102 sayılı Kanun'un 658 inci
 
 ## Yargıtay HGK 2023/704 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919923700)
+
 6102 sayılı T.T.K.nun 778. maddesi ile bonolar hakkında da uygulanan aynı kanunun 681/2. maddesinde ise "Düzenleyen, poliçeye "emre yazılı değildir" ibaresini veya aynı anlamı ifade eden bir kaydı koymuşsa, poliçe ancak alacağın temliki yoluyla devrolunabilir ve bu devir alacağın temlikinin hukuki sonuçlarını doğurur" hükmü yer almaktadır.
 
 Takibe konu senet incelendiğinde senedin nama yazılı düzenlendiği, bedelin malen alındığı kaydının bulunduğu, borçlunun keşideci, alacaklının lehtardan sonraki ciranta olduğu anlaşılmıştır. Bono, poliçe ve çek kanun gereği emre düzenlenen senetlerdir. Bu senetler üzerine ciranta tarafından konulan ciro edilemeyeceği kaydı senedi nama yazılı bir kambiyo senedi haline getirmez ise de keşideci tarafından konulan ciro edilemeyeceği kaydı senedi nama yazılı hale getirir. (Prof.Dr.Fırat Özten Kıymetli evrak Hukuku 2.Bas. sayfa 638-639). Bu şekilde nama yazılı hale gelen senedin ciro edilme imkanı kalmaz. Ancak alacağın temliki yolu ile devredilebilir. Bu yasağa rağmen yapılan ciro alacağın temliki hükümlerine tabi olur. Zira nama yazılı senetler ancak alacağın temliki sonuçlarını yaratmak üzere devredilebilirler. Nama yazılı senet üzerinde yapılan ciroda temlikin sonuçlarını yaratabilir. (Fırat Özten Kıymetli Evrak Hukuku 2.Bas. sayfa 200)Bu durumda senedi temellük edene karşı keşideci her türlü defiilerini ileri sürebilir. (H.G.K.11.4.2007 tarih 12-206/202 sayılı kararı) Takip dayanağı senet nama yazılı olarak düzenlenmiştir.
 Buna rağmen lehtar tarafından kaşe basılıp imzalanmak suretiyle yapılan ciro beyaz ciro olup bu devir alacağın temliki niteliği taşımamaktadır.
 
 ## Yargıtay HGK 2022/46 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/745832700)
 
 Davacı vekili dava dilekçesinde; müvekkilinin nakliyecilik işi ile uğraştığını, ... plakalı çekicinin satışı konusunda davalı ... Tic. ve San.
 
@@ -68,6 +74,8 @@ Davalı banka vekili cevap dilekçesinde; müvekkilinin icra takibine konu etti�
 
 ## Yargıtay HGK 2020/374 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/615795300)
+
 Hak sahibi, diğer bir deyişle alacaklı, senede hamil olmak keyfiyetiyle birlikte, bir temlik (alacağın temliki) işlemine de bakılarak tespit ediliyorsa, böyle bir senet "nama yazılı senet" niteliğindedir. Yani senette mündemiç hakkın sahibi olabilmek için, senedin mülkiyetini karşı tarafa geçiren işlemin yanında, ayrıca bir de temlik muamelesinin yapılması, nama yazılı senetlerde şarttır.
 
 Nama yazılı kıymetli evrak, 6762 sayılı Türk Ticaret Kanunu (TTK)'nun 566. maddesinde (6102 sayılı Türk Ticaret Kanunu m. 654), "Belli bir şahsın namına yazılı olup da, onun emrine kaydını ihtiva etmeyen ve kanunen de emre yazılı senetlerden sayılmayan kıymetli evrak, nama yazılı senet sayılır" şeklinde tanımlanmıştır.
@@ -80,6 +88,8 @@ Alacaklı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel
 
 ## Yargıtay HGK 2018/634 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/403931800)
+
 "...T...ip dayanağı çek, ...-Tik İnş. Ltd. Şti. - ... İnş. Ltd. Şti. İş ort...lığı (lehdar) adına keşide edilmiştir. Nama yazılı çeklerde çekin el değiştirmesi için lehdarın cirosunun olması zorunludur. Somut olayda t...ibe konu çekte ilk ciro lehdara ait olmayıp, ...Hazır Beton Yapı...Ltd. Şti'ne aittir. Buna göre ciranta borçlunun cirosundan önce lehdarın cirosu bulunmadığından ciro silsilesinde kopukluk olup bu çek yönünden, alac...lının, lehdar iş ort...lığının ortağı olan ... İnş. Ltd. Şti'ni t...ip h...kı yoktur.
 
 …
@@ -87,6 +97,8 @@ Alacaklı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel
 S O N U Ç: Yukarıda açıklanan nedenle şikâyetçi-borçlu ... İnşaat San. Ve Tic. Ltd. Şti. vekilinin temyiz itirazlarının kabulü ile direnme kararının BOZULMASINA …
 
 ## Yargıtay HGK 2010/44 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16896800)
 
 4822 Sayılı Yasa ile değişik 4077 Sayılı Yasanın 6/A maddesi taksitli satışlarda; sözleşmeden ayrı olarak kıymetli evrak niteliğinde senet düzenlenecekse, bu senet bir taksit ödemesi için ayrı ayrı olacak şekilde ve sadece nama yazılı olarak düzenlenir. Aksi halde kambiyo senedi geçersizdir düzenlemesini getirmiştir. Ancak bu yasal düzenleme 14.6.2003 tarihinde yürürlüğe girmiş olup, somut uyuşmazlıkta sözleşme 24.10.2002 tarihinde yapılıp davaya konu bonolarda aynı tarihte keşide edildiğinden uyuşmazlığın çözümünde 4077 Sayılı Yasanın 6/4 maddesi hükümleri değil, 4077 Sayılı Yasanın değişiklikten önceki 6. maddesi hükümlerinin uygulanması gerekir. 4077 Sayılı Yasanın 4822 Sayılı Yasa ile değişiklikten önceki dönemde ise, taksitli satışlarda sadece nama yazılı senet düzenlenebileceği, emre muharrer senet düzenlenemeyeceğine dair kısıtlayıcı hüküm yoktur. Öyleyse davaya konu emre muharrer senetler tanzim tarihi itibariyle geçerli olup, bu senetlerin iptali genel hükümler doğrultusunda istenebilir.
 Şayet bonolar ciro edilmişse TTK 690-599 maddesi hükümleri karşısında keşideci, lehdar ile kendi arasındaki doğrudan doğruya mevcut olan münasebetlere dayanan defileri müracaatta bulunan hamile karşı ileri süremez. Meğer ki poliçeyi iktisap ederken bile bile borçlunun zararına hareket etmiş olsun.
@@ -117,6 +129,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2025/5050 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187876000)
+
 Davacı vekili; davalılardan .. .. İnşaat A.Ş. (..
 
 …
@@ -132,6 +146,8 @@ Bilindiği gibi emre yazılı senetler TTK 559, 560, 743 maddelerinde yazılı e
 Temyiz olunan Mahkeme kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Geçici 3. maddesi atfıyla 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun (1086 sayılı Kanun) 428. maddesi uyarınca davacı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2025/3270 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157924400)
 
 Davacı vekili; müvekkilinin, davalı ... İnşaat A.Ş. ile 18.10.2017 tarihli gayrimenkul satış vaadi sözleşmesi imzalayarak ...
 
@@ -149,6 +165,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının hüküm fıkrasının (1) numa
 
 ## Yargıtay 3. HD 2025/2939 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159235000)
+
 Davacı vekili; davalı ...
 
 …
@@ -164,6 +182,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla: ta
 Temyiz olunan Bölge Adliye Mahkemesi ek kararının 6100 sayılı Kanun'un 370 inci maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2025/1377 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1154742400)
 
 Davacı vekili; müvekkilinin, davalılardan Neo Yapı A.Ş. ile 19.09.2017 tarihinde gayrimenkul satış vaadi ve inşaat yapım sözleşmesi imzaladığını, satın aldığı dava konusu taşınmazın peşinat tutarı olan 90.000,00 TL'yi ödediğini, yine vadesi gelmiş olan 15.12.2017, 15.03.2018 ve 15.06.2018 tarihli bonolara ilişkin toplam 99.000,00 TL ödeme yaptığını ancak davalı şirketin işlerinin bozulması nedeniyle taşınmazı teslim etme imkanının bulunmadığını ileri sürerek; öncelikle sözleşme konusu taşınmazın üzerindeki her türlü takyidattan ari olarak adına adına tescilini, bu talebin kabul edilmemesi halinde ödenen toplam 189.000,00 TL’nin ödeme tarihinden itibaren işleyecek en yüksek mevduat faiziyle birlikte davalı şirketten tahsilini, bu bedelin 99.000,00 TL’sinin davalı şirket tarafından verilen senetler nedeniyle davalı bankaya ödenmiş olması nedeniyle davalılardan müştereken tahsilini istemiştir.
 
@@ -182,6 +202,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370/1 m
 
 ## Yargıtay 11. HD 2025/320 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117970800)
+
 Davacı vekili dava dilekçesinde; müvekkili ile dava dışı ... Deri Ürünleri Ltd. Şti.
 
 …
@@ -198,6 +220,8 @@ VI.SONUÇ: Yukarda açıklanan nedenlerle, davalı ...'nun temyiz itirazlarını
 
 ## Yargıtay 12. HD 2024/8419 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1094129400)
+
 İİK'nın 88. maddesinin birinci fıkrasına göre ise; haczolunan paraları, banknotları, hamiline ait senetleri, poliçeler ve sair cirosu kabil senetlerle altın ve gümüş ve kıymetli şeyleri icra dairesi muhafaza eder. Bu fıkrada yazılan şeylere icra dairesi tarafından el konulması, bunların haczi için geçerlik şartıdır. Anonim şirket hisselerini temsil etmek üzere çıkarılan geçici pay senedi ilmuhaberlerinin, 6102 sayılı Türk Ticaret Kanunu'nun 486/2, 490, 645, 647 ve 654. maddeleri uyarınca kıymetli evraktan sayılması nedeniyle, bu evrakın haczi için İİK'nın 88. maddesinin yukarıda belirtilen hükmü uyarınca, evraka fiilen el konulması zorunludur.
 
 Somut uyuşmazlıkta; şikayetçi borçlu ...’ın ... A.Ş.'deki şirket hissesi üzerine konulan haczin, şirket adresinde haczin pay defterine işlenmesinin istenmesi ve ticaret sicil müdürlüğüne müzekkere yazılması suretiyle yapıldığı görülmüş olup, Dairemizin bozma kararı üzerine mahkemece alınan 04.01.2024 tarihli bilirkişi raporunda, şikayete konu haciz tarihi itibariyle hisse senetlerinin nama yazılı olduğunun tespit edildiği anlaşılmıştır. Mahkemenin gerekçeli kararında da haciz tarihi itibariyle hisselerin nama yazılı olduğuna işaret edilmekle birlikte, bu hisse senetlerinin kıymetli evrak niteliğinde olması nedeniyle, icra müdürü tarafından İİK’nın menkul mallarla ilgili haciz ve muhafaza hükümlerini düzenleyen 88. maddesine göre fiilen el konulması ile haczin gerçekleşeceği tabi olup söz konusu düzenlemeye aykırı yapılan haczin geçersiz olduğu gerekçesi ile şikayetin kabulüne karar verilmesi gerekirken, İİK’nın 94. maddesine göre uygulanan haczin yasaya uygun olduğu belirtilerek şikayetin reddine hükmedilmesi isabetsizdir.
@@ -205,6 +229,8 @@ Somut uyuşmazlıkta; şikayetçi borçlu ...’ın ... A.Ş.'deki şirket hisse
 SONUÇ : Şikayetçi borçlunun temyiz itirazlarının kabulü ile İstanbul Anadolu 18. İcra Hukuk Mahkemesinin 02.4.2024 tarih ve 2023/406 E.- 2024/299 K. sayılı kararının yukarıda yazılı nedenlerle, 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 Sayılı HMK'nın 373/4. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2024/4589 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1065065100)
 
 Takibe konu senet incelendiğinde senedin nama yazılı düzenlendiği, bedelin malen alındığı kaydının bulunduğu, borçlunun keşideci , alacaklının lehtardan sonraki ciranta olduğu anlaşılmıştır. Bono, poliçe ve çek kanun gereği emre düzenlenen senetlerdir. Bu senetler üzerine ciranta tarafından konulan ciro edilemeyeceği kaydı senedi nama yazılı bir kambiyo senedi haline getirmez ise de keşideci tarafından konulan ciro edilemeyeceği kaydı senedi nama yazılı hale getirir. (Prof.Dr.Fırat Özten Kıymetli evrak Hukuku 2.Bas. sayfa 638-639). Bu şekilde nama yazılı hale gelen senedin ciro edilme imkanı kalmaz. Ancak alacağın temliki yolu ile devredilebilir. Bu yasağa rağmen yapılan ciro alacağın temliki hükümlerine tabi olur. Zira nama yazılı senetler ancak alacağın temliki sonuçlarını yaratmak üzere devredile bilirler. Nama yazılı senet üzerinde yapılan ciro da temlikin sonuçlarını yaratabilir. (Fırat Özten Kıymetli …
 
@@ -215,6 +241,8 @@ SONUÇ: Borçlunun temyiz itirazlarının kabulü ile yukarıda yazılı nedenle
 …
 
 ## Yargıtay 12. HD 2024/4571 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1065046700)
 
 İlk Derece Mahkemesince; davanın kabulüne karar verildiği, …
 
@@ -228,6 +256,8 @@ Borçlu vekilinin temyiz itirazlarının kabulü ile yukarıda yazılı nedenler
 
 ## Yargıtay 11. HD 2024/4361 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1058355600)
+
 Davalı şirket vekili cevap dilekçesinde; görev itirazında bulunarak davacının kendi irade ve talebi ile sonuçlandırdığı işleme ilişkin olarak geçersizliğin ileri sürülmesinin hakkın kötüye kullanımı niteliğinde olduğunu, davacının talebi ve tarafların rızası ile sözleşmenin uygulandığını savunarak davanın reddini istemiştir.
 
 …
@@ -240,11 +270,15 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 12. HD 2024/4022 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1063074400)
+
 Takibe konu senedin nama yazılı düzenlenmiş olup tüketici senedi olduğu, bu hususun lehtara karşı açılmış olan menfî tespit davasında kabul edildiği, bu durumda lehtarın cirosunun TBK'nın 186 ve 188 maddeleri uyarınca alacağın temliki hükmünde olduğu keşidecinin lehtara karşı ileri sürebileceği def'ileri yetkili hamile karşı da ileri sürebileceği anlaşılmaktadır. Keşideci de lehtarla arasındaki hukuki ilişki olan Kat Karşılığı Sözleşmesinin fesh edildiğine ilişkin şahsi def'isini de cirantaya da karşı ileri sürebileceği anlaşılmıştır.
 
 Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 5311 Sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 Sayılı HMK'nın 370. maddeleri uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2024/3180 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1095212500)
 
 Davacı vekili; müvekkili tarafından Kayseri İli, Melikgazi İlçesi, ...
 
@@ -257,6 +291,8 @@ Kayseri 2. Tüketici Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2024/2577 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1098717400)
 
 Davacı vekili; müvekkilinin davalı ... Ticaret A.Ş. (...
 
@@ -275,6 +311,8 @@ ayıp oranında bedel indirimi talebinin reddine, 5.000,00 TL kira kaybı bedeli
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 Sayılı Hukuk Muhakemeleri Kanunu’nun 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2024/2173 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1088769700)
 
 Davacı vekili asıl davada, davalı yüklenici şirketten 07.05.2018 tarihinde İnnovia-4 adlı projeden 119 nolu bağımsız bölümü satın aldığını, sözleşme kapsamında davalı yüklenici şirkete 30 adet nama yazılı tüketici senedi verdiğini, sonrasında 11.07.2018 tarihinde satış sözleşmesinin karşılıklı olarak feshedildiğini, fesihnamede yer alan hüküm uyarınca senetlerin müvekkiline iadesinin kararlaştırıldığını, ancak davalı yüklenici şirketin tüketici senetlerini teminat karşılığı diğer davalı bankaya temlik ettiğini, nama yazılı senetlerden dolayı her iki davalıya da borcu olmadığını ileri sürerek; yargılamaya konu senetler nedeniyle müvekkilinin borçlu olmadığının tespitine, fesih nedeniyle konusuz kalan dava konusu bonoların geçersizliği ile iptaline karar verilmesini istemiştir.
 

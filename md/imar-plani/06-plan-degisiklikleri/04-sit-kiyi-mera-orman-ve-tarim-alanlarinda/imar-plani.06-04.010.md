@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2021/10301 E., 2023/2362 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/992779900)
+
 İstanbul İli, Beşiktaş İlçesi, ... Mahallesi, … pafta, … ada, … parsel sayılı taşınmaz üzerinde bulunan binada ve komşu parselde izinsiz imalat yapıldığından bahisle, tespit edilen ve ruhsata bağlanamayacağı anlaşılan tüm izinsiz imalatlarla birlikte, binanın tamamının 2960 sayılı Boğaziçi Kanunu'nun 13/b maddesi uyarınca yıkımına ilişkin İstanbul Büyükşehir Belediye Encümeni'nin … tarihli ve … sayılı kararının iptali talep edilmiştir.
 
 …
@@ -48,6 +50,8 @@ Yukarıda özetlenen gerekçeyle davanın reddine ilişkin ... İdare Mahkemesi'
 
 ## Danıştay 2. D. 2021/10516 E., 2023/2357 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1004165500)
+
 Dava; İstanbul ili, Fatih ilçesi, ... Mahallesi, ... Sokak, No:... adresinde bulunan işyerine ait ... günlü, ... sayılı işyeri açma ve çalışma ruhsatının iptal edilmesine ilişkin ... günlü, ... sayılı işlemin iptali istemiyle açılmıştır.
 
 …
@@ -70,6 +74,8 @@ Bu durumda, dava konusu işyerinin bulunduğu binanın tescilli kültür varlı�
 
 ## Danıştay 6. D. 2021/3880 E., 2023/2296 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/990213300)
+
 Dava konusu işlemlerin hukuka aykırı olduğu, parsel bazında parçacıl bir anlayış sergilendiği, yoğunluk kararları ile neden olunacak altyapı ve donatı ihtiyaçlarının detaylı araştırılmadığı, uygulama imar planının nazım imar planından önce hazırlanarak askıya çıkarıldığı, bu durumun plan hiyerarşisine ve tekniğine aykırı olduğu, daha önce verilen iptal kararlarının gerekçelerine uyulmaksızın aynı doğrultuda planlama yapıldığı, parsel ölçeğinde yapılan planlamanın mevzuata aykırı olduğu, ayrıcalıklı imar haklarının tanındığı, E:3.00 koşulundan da fazla olarak bodrum katlara ticari fonksiyonlar verilerek ayrıcalıklı imar hakları verilmek suretiyle yoğunluğun daha da artırıldığı, İstanbulun silüetini olumsuz etkilediği ileri sürülmüştür.
 
 …
@@ -81,6 +87,8 @@ Yukarıda yer verilen hususlar doğrultusunda, "Turizm Merkezi" ve "kentsel sit 
 Dava konusu işlemlerin İPTALİNE …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2022/2453 E., 2023/1933 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1034406300)
 
 28/10/2017 tarih ve 30224 sayılı Resmi Gazete'de yayımlanan İçme-Kullanma Suyu Havzalarının Korunmasına Dair Yönetmelik'in 2 ve 3. maddeleri, 4. maddesinin 1. fıkrasının (ı) bendi, 5. maddesinin 1. fıkrasının (c) bendi ile (e) bendindeki “veya iyi tarım uygulamalarına” ifadesi, 6. maddesinin (Daire kararında sehven 5. madde) 5. fıkrasının (e) bendindeki “paydaşların” ifadesi, 7 ve 8. maddeleri, 9. maddesinin 2. fıkrası, 5. fıkrasının 4. cümlesindeki “yıkılarak yeniden inşa edilebilir” ifadesi, 12. fıkrasının 2. cümlesindeki “iyi tarım uygulamalarına izin verilebilir” ifadesi ve 13. fıkrası, 10. maddesinin 2. fıkrasının 4. cümlesindeki “yıkılarak yeniden inşa edilebilir” ifadesi, 4. fıkrası, 7. fıkrasının 1. cümlesindeki "her parselde" ifadesi, 8. fıkrası, 11. fıkrasının 2. cümlesindeki “İyi Tarım Uygulamaları Koduna uyulması şartıyla tarımsal faaliyetlere izin verilebilir” ifadesi, 11. maddesinin 4. fıkrasının 3. cümlesi, 7. fıkrasının 1. cümlesi, 11 ve 14. fıkraları, 12. maddesinin 13. fıkrası, 13. maddesi, 15. maddesinin 5. fıkrasındaki “Koruma planı yürürlüğe girmiş olan” ifadesi, geçici 1. maddesinin 1. fıkrasındaki “en geç bir yıl içerisinde” ve 2. fıkrasındaki “en geç 5 yıl
 içinde” ifadelerinin iptali istenilmiştir.
@@ -96,6 +104,8 @@ Kararın iptale ilişkin kısmının Yönetmelik'in 10. maddesinin 7. fıkrasın
 
 ## Danıştay 6. D. 2019/502 E., 2023/544 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/971646300)
+
 Dava konusu planda taşınmazlarının arkeolojik sit alanında kaldığı, oysa taşınmazlar üzerinde deniz ürünleri üretimi yapıldığı, ilgili kurumlardan izinlerin alınarak yapı kullanma izni ile faaliyet gösterdiklerini, dava konusu işlemin mevzuata ve planlama ilkelerine aykırı olduğu ileri sürmektedir.
 
 …
@@ -110,6 +120,8 @@ cereyan ettiği yerler ve tespiti yapılmış tabiat özellikleri ile korunması
 çerçevesinde ilgili idaresince onaylanabilir.", 8.17.7.4. maddesinde, Onaylı koruma amaçlı imar planı bulunan sit alanlarında, 2863 sayılı Kültür ve Tabiat Varlıklarını Koruma Kanunu ve 1 Numaralı Cumhurbaşkanlığı Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesi ve ilgili yönetmelikleri uyarınca hazırlanan bilimsel araştırma raporu sonucuna göre koruma statüsünde değişiklik olması durumunda, bu alanlara ilişkin koruma amaçlı imar planlarına ilişkin değişiklikler, belirlenen yeni statü dikkate alınarak bu planda değişikliğe gerek olmaksızın 2863 sayılı Kültür ve Tabiat Varlıklarını Koruma Kanunu, 1 Numaralı Cumhurbaşkanlığı Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesi, ilgili yönetmelikler ve ilke kararları gereğince onaylanabilir." düzenlemelerine yer verilmiştir.
 
 ## Danıştay 6. D. 2019/13369 E., 2023/541 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/971646900)
 
 Uyuşmazlığa konu parsele ilişkin yapılan plan değişikliğinin mevzuatta belirtilen plan değişikliği sebeplerinden hiçbiri ile örtüşmediği, planı değişikliğinde alt yapı etkileri değerlendirme raporunun olmadığı, plan değişikliği için kendisi tarafından yapılan bir talebin olmadığı, alanın orman alanı niteliğinin bulunmadığı, 30.12.2014 tarihinde onaylanan İzmir-Manisa Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planı kararlarına uygun olarak taşınmazın yeniden kentsel gelişme alanında gösterilmesi gerektiği ileri sürülmektedir.
 
@@ -129,6 +141,8 @@ arazileri plan hükümlerinin geçerli olduğu, ancak, orman bütünlüğü içe
 
 ## Danıştay 6. D. 2019/12042 E., 2023/540 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/971646700)
+
 Dava konusu planda taşınmazlarının tarım alanında kaldığı, ancak taşınmazların tarıma elverişli olmadığı, yerleşik alan olarak belirlenmesi gerektiği, kazanılmış hakları yok sayan dava konusu planın hukuka aykırı olduğu ileri sürülmüştür.
 
 …
@@ -141,6 +155,8 @@ Tarım arazilerine ilişkin olarak ise plan notlarının 4.42 sayılı maddesind
 bu alanlardaki uygulamaların 5403 sayılı Toprak Koruma Kanunu ile bu Kanun uyarınca çıkarılan yönetmelikler uyarınca yapılmasının kurala bağlandığı, tarım alanlarında, ilgili mevzuat doğrultusunda yapılacak belirlemelerin temel alınarak geçerli olacak koruma ve kullanım koşullarının plan hükümleri arasında düzenlendiği, plan hükümlerinde yapılan düzenleme ile tarımsal niteliği korunacak alanlarda tarımsal amaçlı yapılaşmalar ve çiftçinin barınmasına yönelik yapılaşma istemlerine ilişkin kuralların ayrı ayrı belirlendiği, bunun yanında planlama bölgesi sınırları içindeki alanlarda 5403 sayılı Yasa öncesinde geçerli mevzuat uyarınca ilgili kurumlarca tarım dışı kullanıma uygun bulunmuş alanlarda, verilmiş bu görüşler doğrultusunda hazırlanmış nazım ve uygulama imar planlarından, arazi kullanım kararları çevre düzeni planının arazi kullanım kararlarıyla çelişmeyen bölümlerinde yürürlükte olan nazım ve uygulama imar planlarının yapılaşmaya ve ifraza ilişkin kararların geçerli olduğuna dair düzenlemeye de yer verilmiştir.
 
 ## Danıştay 6. D. 2020/1450 E., 2023/24 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/925616200)
 
 Davaya konu planın aşağıda her bir başlıkta ayrıntılı olarak yer verilen iddialar doğrultusunda şehircilik ilkelerine, planlama esaslarına ve kamu yararına aykırı olduğu ileri sürülmektedir.
 
@@ -157,6 +173,8 @@ Dünya Bankası, Avrupa Birliği Fonları, Tarım ve Kırsal Kalkınmayı Destek
 3.5.7.1 sayılı plan notunun tarım arazileri başlığı altında yer alan 9. plan hükmünde yer alan "T.C. Gıda, Tarım ve Hayvancılık Bakanlığı veya İl Tarım Müdürlüğünün 5403 sayılı Toprak Koruma ve Arazi Kullanımı Kanunu kapsamında görüş veremediği alanlar" ifadesinin; tarım arazilerinin tarım dışı amaçla kullanımı için ilk mevzuat düzenlemesinin 11.03.1989 tarihinde olması nedeni ile bu tarihten önce herhangi bir tarım dışı kullanım izni alınmaksızın üzerinde yapı yapılan tarım topraklarında tarım dışı kullanımın belirtilen tarihten önce olduğunun belgelendirilmesi durumu ve 5403 sayılı Kanunun Geçici 1. ve Geçici 4. maddeleri kapsamında kalan araziler için belirtilen İdarelerce görüş verilememesi durumu dikkate alınarak oluşturulduğu anlaşıldığından, bu tür arazilerde marjinal tarım arazilerine ilişkin hükümlerin kabul edilmesinde hukuka aykırı bir yön görülmemiştir.
 
 ## Danıştay İdare Dava Daireleri Kurulu 2023/7 E., 2023/8 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/999224100)
 
 …
 

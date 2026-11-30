@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 19. HD 2013/19889 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/482246100)
+
 Davacı vekili asıl davada; müvekkili tarafından davalı ...Ltd. Şti.'ne sözleşme ile toplam 233.000 TL. Bedelli 8 adet çekin hatır çeki olarak verildiğini, davalı şirketçe bu çeklerin davalı ...'a kırdırılarak karşılığında nakit para alındığını, müvekkilinin vadesi geldiğinde vermiş olduğu hatır çeklerini iade alamaması üzerine davalı şirketle 24.06.2010 tarihli yeni bir sözleşme yapılarak çeklerin vadesi uzatılıp miktarlarının toplam 300.000 TL.ye çıkarıldığını, eski çeklerin alınıp yeni 6 adet çek verildiğini, müvekkillerinden ...nin hissedarı ...'ın şahsi kefaletini temin etmek amacıyla çeklerin arkasının adı geçen müvekkili tarafından cirolandığını, halihazırda çeki elinde bulunduran ve 05.10.2011 tarihli ve 50.000 TL.
 
 …
@@ -38,6 +40,8 @@ SONUÇ : Yukarıda (1) no'lu bentte açıklanan nedenlerle davacı vekilinin dav
 
 ## Yargıtay 19. HD 2013/17503 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/483115900)
+
 Davalı vekili, bir bononun teminat bonosu olması için duraksamaya yer vermeyecek şekilde neyin teminatı olduğunun belirlenmesi gerektiğini, bononun arkasındaki yazılarda hangi çekin teminatı olduğuna ilişkin bir ibare olmadığını davacı tarafın iddialarının yazılı delillerle kanıtlanması gerektiğini belirterek davanın reddini istemiştir.
 
 Mahkemece iddia, cevap ve toplanan deliller doğrultusunda davacının işleteceği kum ocağında kullanmak üzere davalıdan 15.000,00 TL bedelli çek aldığını, davalının da çekin ödenmeme ihtimaline karşılık olarak davacıdan 15.000,00 TL karşılığında bono aldığını, daha sonra davacının yapacağı iş olmayınca çekin yırtıldığını, ancak senedin davalıda kaldığını ve tanıkların bu durumu doğruladığı, böylece davacının, davalıdan iş kurma maksadı ile 15.000,00 TL bedelli çek aldığı, ayrıca bononun arkasında da bu yönde bir ibare olduğu gerekçesiyle davanın kabulüne karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
@@ -49,6 +53,8 @@ Dava teminat amacıyla verildiği ileri sürülen bonodan dolayı açılan menfi
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle yerel mahkemece verilen 27.06.2013 tarihli ek kararın kaldırılmasına …
 
 ## Yargıtay 9. HD 2013/2607 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/245745600)
 
 Mahkemece; davacı icra takibine konu 01.01.2008 tanzim ve 01.03.2008 ödeme tarihli, 1.550,00 TL bedelli kambiyo senedinin teminat senedi olduğunu iddia etmiş ise de, davacının bu iddiasını yazılı ve kesin delillerle ispatlayamadığı ve yemin teklif etmeyeceğini bildirmiş olması nedeniyle davanın reddine ve davacı aleyhine takip konusu alacağın % 40’ı oranında tazminata karar verilmiştir.
 
@@ -62,6 +68,8 @@ Temyiz olunan kararın, yukarıda yazılı sebepten dolayı BOZULMASINA …
 
 ## Yargıtay 19. HD 2012/10098 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/807108200)
+
 Dava, ... ... Beton Ltd. Şti.'ne hatır çeki olarak verilen çeklerin mal ve hizmet karşılığı olmadığı, davalı ... şirketinin yönetmelik hükümlerine aykırı olarak çekleri temlik aldığı, bu nedenle çeklerle borçlu olunmadığının tespitine, çeklerin iadesi ve tazminat istemine ilişkindir.
 
 …
@@ -70,6 +78,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2012/6987 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/808214700)
+
 Dava, anılan çekin davalı ... Ltd. Şti.'ne hatır çeki olarak verildiği karşılığında mal ve hizmet alınmadığı davalı ... şirketinin çeki yönetmelik hükümlerine aykırı şekilde temlik aldığı iddiası ile açılan ve çekle borçlu olunmadığının tespiti istemine ilişkindir.
 
 …
@@ -77,6 +87,8 @@ Dava, anılan çekin davalı ... Ltd. Şti.'ne hatır çeki olarak verildiği ka
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 14. HD 2012/2418 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/689895600)
 
 Davacı vekili; halen yapımı devam eden inşaatın kuyu temelinin yapımı konusunda, müvekkili ... ile davalı ... arasında anlaşma yapıldığını ve bu anlaşma nedeniyle 20.10.2007 keşide tarihli 1500 TL'lik, 20.11.2007 keşide tarihli 2500 TL bedelli çeklerin verildiğini, davalı ...'ın çekleri almasına karşın anlaşma konusu işi yerine getirmediğini ve ısrarlara rağmen bedelsiz kalan çeklerin iade edilmediği gibi 1500 TL bedelli çekin ciro yoluyla lehtar olan davalı ... ... tarafından takibe konulduğunu belirterek; anılan takip nedeniyle müvekkillerinin borçlu olmadığının tespiti ile takibin iptaline karar verilmesini istemiştir.
 
@@ -96,6 +108,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davalı ... yararına BOZULMAS
 
 ## Yargıtay 19. HD 2012/1658 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/810044100)
+
 Davacı vekili, davalı ...’ın icra takibine konu ettiği her biri 11.000,00 TL değerindeki üç adet senedin davalı ... Plastik Ltd. Şti. lehine bu şirketin ...
 
 …
@@ -109,6 +123,8 @@ yetkili hamil olmadığı, vadeden sonraki ciroların temlik hükmünde olduğu 
 Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalılardan ... vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 19. HD 2010/3876 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/810404000)
 
 Davalı ... vekili, davacının iddiasını yazılı delille kanıtlaması gerektiğini bildirerek davanın reddini istemiştir.
 
@@ -124,6 +140,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davacı vekilinin diğe
 
 ## Yargıtay 4. HD 2010/1375 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1005762400)
+
 Somut olayda; davacının, davalıya birçok kez elden borç para ve hatır çeki verdiği, borcun ödenmemesi üzerine, davalıdan alacağına karşılık olarak aldığı bono ile icra takibine başladığı, davalının Cumhuriyet Savcılığına verdiği dilekçe ile davacının icra takibine konu olan bono aslını bozarak (tahrif ederek) 6000 YTL olan sayıları, 16000 YTL olarak değiştirdiğini belirtilerek, belgede sahtecilik suçundan dolayı şikayette bulunduğu anlaşılmaktadır.
 
 …
@@ -132,6 +150,8 @@ SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenlerle davalı yararın
 
 ## Yargıtay 19. HD 2007/5159 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/889238900)
+
 Dava, 17.02.2005 keşide tarihli 12.300.000.000 TL bedelli çekin hatır çeki olarak verildiğini ve davalılarla ticari ilişkisi olmadığı gerekçesiyle bu çek yönünden borçlu olunmadığının tespiti ile çekin ve takibin iptali ile % 40 tazminat istemine ilişkindir.
 
 …
@@ -139,6 +159,8 @@ Dava, 17.02.2005 keşide tarihli 12.300.000.000 TL bedelli çekin hatır çeki o
 Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 19. HD 2006/8946 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/891472500)
 
 Davalı vekili, davanın reddi gerektiğini savunmuştur.
 
@@ -186,6 +208,8 @@ HMK m. 359/3 uyarınca; dosya kapsamındaki yazı, belge ve bilgilere, yasaya uy
 
 ## İstanbul BAM 13. HD 2026/714 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207084100)
+
 HMK'nın 355. maddesine göre istinaf incelemesi; istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırılık görüldüğü takdirde ise resen gözetilmek suretiyle yapılmıştır. Talep; bonoya dayalı ihtiyati haciz istemine ilişkin olup, mahkemece istemin teminat mukabilinde kabulüne kabulüne karar verilmiş, karara karşı yapılan itiraz ise ek karar ile reddedilmiş, ek karara karşı ihtiyati haciz kararına itiraz edenler vekilince istinaf kanun yoluna başvurulduğu anlaşılmıştır. Talep dayanağı; 31/07/2024 tanzim tarihli, 31/10/2025 vadeli, 2.000.000,00-TL bedelli bononun keşidecisinin ..., lehdarının ... olduğu, bono arkasında lehdarın cirosunun bulunduğu, ödeme yerinin ../İstanbul olduğu, bono üzerinde teminat kaydının yer almadığı, keşideciye ödememe protestosu çekildiği anlaşılmıştır. İK’nın 258. maddesinde ihtiyati hacze 50. maddeye göre yetkili mahkeme tarafından karar verileceği belirtilmiş, aynı Kanunun 50. maddesinde ise ihtiyati hacizde yetkili mahkemenin belirlenmesi hususunda HMK’nın yetkiye ilişkin hükümlerine atıfta bulunulmuştur.
 Talep dayanağı bonolarda ödeme yeri .../ İstanbul olduğundan, İİK'nun 50 maddesi atfı ile HMK'nun 10 ve TTK'nun 777/3 fıkrası uyarınca ödeme yeri mahkemelerinin ihtiyati haciz talebini değerlendirmeye yetkili olduğu anlaşılmış olup, mahkemece yetki itirazının reddine dair verilen kararda isabetsizlik görülmemiştir. Somut olayda itiraz talep tarihi itibariyle bono vadesinin dolmuş bulunduğu, alacağın muaccel ve rehinle temin edilmemiş olduğu hususunda yaklaşık ispat koşulunun oluştuğu, itiraz edenler tarafından ileri sürülen, bononun keşideci tarafından hatır senedi olarak tanzim edildiği ve lehdar tarafından bankaya teminat olarak verildiği, bono içeriğinin rıza hilafına doldurulduğu yönündeki itirazların ise, mahkeme gerekçesinde belirtildiği üzere İİK'nun 265 maddesinde sayılan sebeplerden birini teşkil etmedikleri, buna göre mahkemece ihtiyati haciz kararına itirazın reddine karar verilme sinde usul ve yasaya aykırı bir yön bulunmadığı anlaşılmış olup, kamu düzenine aykırılık da saptanmadığından, …
 
@@ -217,6 +241,8 @@ verildiği ve karşı taraftan da bu çek toplamı benzeri çek alındığı tes
 
 ## İstanbul BAM 44. HD 2026/259 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196136400)
+
 Davalı ... ... A.Ş.vekili cevap dilekçesinde özetle; Davalı şirketin işbu davaya konu, 21/07/2012 keşide tarihli, davacılardan ...... .Ltd.Şti. keşideli ve 16.800,00.-TL bedelli çeki , diğer davalı, ... ...
 
 …
@@ -230,6 +256,8 @@ yitirmiş olsa dahi adi belge niteliğindeki belgedeki borç miktarı kadar sebe
 ödemenin de icra takip dosyasına yansımadığı görülmüş olmakla davalı şirkete karşı borçlu olduğu; ayrıca hatır çeki kişisel defini de davalı iyiniyetli hamil davalıya yöneltemeyeceği belirtilmiştir.
 
 ## İstanbul BAM 44. HD 2025/1515 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184195800)
 
 Davacı vekili dava dilekçesinde özetle; davalıların, müvekkili şirket yetkilisi ile olan dostluk ilişkileri nedeniyle oluşan güven ve itimada dayalı olarak yardım talebinde bulunduklarını, müvekkilinin de iyiniyetli olarak kendi müşterisi ... Oto San. Tic.
 
@@ -252,6 +280,8 @@ Usûl ve yasaya uygun Bakırköy 4. Asliye Ticaret Mahkemesinin 17/11/2022 tarih
 
 ## Sakarya BAM 7. HD 2025/1508 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1172936300)
+
 Davacı vekilinin dava dilekçesinde özetle; aleyhinde Sakarya 1.
 
 …
@@ -268,6 +298,8 @@ Taraflar arasındaki uyuşmazlığın, Sakarya 1. İcra Dairesi'nin 2022/11579 e
 
 ## İstanbul BAM 13. HD 2025/1359 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1165845000)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi 14/07/2025 (Ek Karar Tarihi) tarih ve 2025/845 D.İş - 2025/854 Karar sayılı kararında; "Mahkememizin 30/05/2025 tarih ve 2025/845-854 D.iş sayılı kararı ile ihtiyati tedbir talebinin kabulü ile 1.500.000 TL üzerinden karşı tarafın uğrayabileceği zararı karşılamak üzere takdiren alacağın %15 oranında nakdi veya kesin ve süresiz banka teminat mektubunun depo edilmesi halinde ... Bankası ...
 
 …
@@ -278,6 +310,8 @@ vermek gerekmiştir.
 HÜKÜM:Yukarıda açıklanan nedenlerle;1-İhtiyati tedbire itiraz edenin istinaf başvurusunun KABULÜ İLE,Bakırköy 6. Asliye Ticaret Mahkemesi'nin 14/07/2025 tarih ve 2025/845 D.İş esas 2025/854 Karar sayılı ek kararının HMK'nın 353/1-b2 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 44. HD 2025/1310 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182752300)
 
 Davacı vekili dava dilekçesinde özetle; Davalı ... tarafından müvekkili aleyhine İstanbul 36. İcra Müdürlüğü ... Esas sayılı dosyası ile Kambiyo Senetlerine Özgü Haciz Yolu ile takip başlatıldığı, söz konusu takipten dolayı müvekkilinin herhangi bir borcu veya sorumluluğunun olmaması nedeniyle bahse konu icra takibine ve icra takibine konu edinen alacaklara itiraz etme ve borçlu olmadıklarının tespiti ile icra takibinin iptaline karar verilmesini talep ettikleri, Müvekkilinin, davalı ile aralarında şahsi olarak herhangi bir alacak verecek ilişkisinin söz konusu olmadığı, müvekilinin ortağı olduğu ...MAKİNA SAN.
 

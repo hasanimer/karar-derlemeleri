@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2017/745 E., 2021/13897 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/732819500)
+
 Bursa İli, Osmangazi İlçesi, ...Mahallesi, ...Mevkii, ...ada, ...parsel sayılı taşınmazın imar planında kısmen ağaçlandırılacak alan , kısmen 20 metrelik yol alanı olarak ayrılmasına rağmen kullanım amacı doğrultusunda kamulaştırılmaması nedeniyle mülkiyet hakkının süresi belirsiz şekilde kısıtlandığından bahisle taşınmazın değerine karşılık 3.041.290,85 TL'nin (ıslah öncesi 10.000,00 TL) dava tarihinden itibaren işleyecek yasal faiziyle birlikte ödenmesine karar verilmesi istenilmiştir.
 
 …
@@ -41,6 +43,8 @@ Bu bağlamda, uygulama imar planında ağaçlandırılacak alan olarak belirlene
 Davanın yukarıda özetlenen gerekçeyle kısmen kabulüne, kısmen reddine ilişkin, ...İdare Mahkemesinin ...tarih ve E:..., K:...sayılı kararının 2577 sayılı Kanunun 49. maddesi uyarınca BOZULMASINA …
 
 ## Danıştay 6. D. 2019/17399 E., 2021/13807 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/732790900)
 
 Antalya ili, Konyaaltı ilçesi, ...Mahallesi, ...ada, ...(yeni ...) parsel sayılı taşınmazın imar planında "semt spor sahası" olarak ayrıldığı ve bugüne kadar kamulaştırılmayarak mağdur edildiği, mülkiyet hakkının kısıtlandığı, Kamulaştırma Kanununun geçici 6. maddesine göre yapılan başvurudan da bir sonuç alınamadığı belirtilerek, tasarruf hakkının bu şekilde engellenmesi suretiyle oluştuğu ileri sürülen toplam 465.958,82- TL zararın dava açma tarihinden itibaren işletilecek yasal faiziyle birlikte tazminine karar verilmesi istenilmiştir.
 
@@ -65,6 +69,8 @@ Davanın yukarıda özetlenen gerekçeyle kısmen kabulüne, kısmen görev yön
 
 ## Danıştay 6. D. 2021/6505 E., 2021/13436 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/729062300)
+
 Samsun İli, Atakum İlçesi, ... Mahallesi, ... ada, ... sayılı taşınmazın imar planında eğitim tesisi alanı ve trafo alanı olarak belirlenmesi nedeniyle, mülkiyet hakkının kısıtlandığından bahisle taşınmazın değerine karşılık ıslah edilmek suretiyle belirlenen 398.543,96-TL'nin dava açma tarihinden itibaren işletilecek yasal faiziyle birlikte ödenmesine karar verilmesi istenilmiştir.
 
 …
@@ -82,6 +88,8 @@ Yapılan araştırma sonucuna göre fiili el atma bulunmadığının tespit edil
 Davanın kabulüne ilişkin Mahkeme kararına yönelik olarak davalı idare tarafından, davacılar lehine maktu vekalet ücretine hükmedilmesine ve yargılama giderlerine ilişkin kısmına karşı davacılar tarafından yapılan istinaf başvurusunun reddi, kararın, ıslah dilekçesi ile arttırılan 388.543,96.-TL'ye miktar arttırım dilekçesinin davalı idareye tebliğ edildiği tarihten itibaren yasal faiz yürütülmesine ilişkin kısmına karşı davacılar tarafından yapılan istinaf başvurusunun kabulüne, kararın bu kısmının kaldırılmasına …
 
 ## Danıştay 6. D. 2019/13876 E., 2021/12859 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/740426800)
 
 Ankara ili , Mamak ilçesi, ...Mahallesi, ...ada, ...parsel sayılı taşınmazın imar planında ''okul alanı'' olarak ayrıldığı halde kamulaştırılmaması nedeniyle uğranıldığı öne sürülen 66.800,00-TL zararın fazlaya ilişkin hakları saklı kalmak üzere yasal faizi ile birlikte tazminine karar verilmesi istenilmiştir.
 
@@ -102,6 +110,8 @@ Davalı İdarelerden Milli Eğitim Bakanlığı vekili tarafından, İdari dava 
 2 Davanın görev yönünden reddi yolundaki temyize konu ...Bölge İdare Mahkemesi .... İdari Dava Dairesinin ...tarih ve E:..., K:...sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2017/8062 E., 2021/12057 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/720031800)
 
 Antalya İli, Konyaaltı İlçesi, … Mahallesi, … ada, … parsel sayılı taşınmazın imar planında arıtma tesis alanı olarak belirlenmesi nedeniyle, mülkiyet hakkının kısıtlandığından bahisle taşınmazın değerine karşılık 500.000,00-TL'nin davanın açıldığı tarihten itibaren işleyecek yasal faiziyle birlikte ödenmesine karar verilmesi istenilmiştir.
 
@@ -129,6 +139,8 @@ Yukarıda özetlenen gerekçeyle davanın reddine ilişkin … İdare Mahkemesin
 
 ## Danıştay 6. D. 2021/3533 E., 2021/10054 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/697411900)
+
 Davacılar tarafından, hissedarı oldukları Sakarya İli, Serdivan İlçesi, ... Mevkii, ... pafta, ... nolu parselde kayıtlı taşınmazın imar planında kısmen yol, kaldırım ve kısmen park alanı olarak düzenlenmesine rağmen yıllardır kamulaştırılmadığından bahisle dava tarihinden itibaren işleyecek yasal faizi ile birlikte 642,560,00-TL’nin (ıslah suretiyle 1.182.584,53-TL) tazminatın dava tarihinden itibaren kamu alacaklarına uygulanan en yüksek faiz üzerinden işleyecek faizi ile birlikte ödenmesi istenilmiştir.
 
 …
@@ -147,6 +159,8 @@ Davanın yukarıda özetlenen gerekçeyle kabulüne ilişkin Mahkeme kararına y
 
 ## Danıştay 6. D. 2017/1131 E., 2021/6747 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/678964200)
+
 Danıştay Altıncı Dairesince verilen 17/10/2016 tarihli, E:2016/1424, K:2016/5630 sayılı kararın, 2577 sayılı İdari Yargılama Usulü Kanununun 54. maddesi uyarınca düzeltilmesi istenilmektedir.
 
 …
@@ -160,6 +174,8 @@ Bu durumda; imar planında ticari alan olarak belirlenen taşınmazların bir k�
 Açıklanan nedenlerle, ... İdare Mahkemesince verilen … tarihli, E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2016/1536 E., 2020/7901 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/622091500)
 
 …
 
@@ -186,6 +202,8 @@ Hukuka aykırı ve keyfi olarak işlem yapan idarenin ... Büyükşehir Belediye
 Davanın yukarıda özetlenen gerekçeyle davaya ait dilekçenin 2577 Sayılı Yasa’nın 15/1-e maddesi uyarınca ... Belediye Başkanlığı’na tevdiinee ilişkin temyize konu … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2016/3228 E., 2020/7183 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/636109700)
 
 …
 

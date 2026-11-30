@@ -37,6 +37,8 @@ Bu halde, davacı tarafından askı süresi içerisinde itiraz edildiğinden 257
 
 ## Danıştay 6. D. 2025/3542 E., 2025/5338 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203058000)
+
 Davacı tarafından; davalı idare ile aralarında 11.04.2013 tarihinde uyuşmazlığa konu taşınmazın satın alınmasına ilişkin varlık satış sözleşmesinin imzalandığı, ne tanıtım dokümanında ne ihale şartnamesinde uyuşmazlığa konu taşınmazı kapsayan alanda yapılan 1/25.000 ölçekli çevre düzeni planı, 1/5000 ölçekli nazım imar planı ve 1/1000 ölçekli uygulama imar planının iptali istemiyle 2012 yılında açılmış bir davanın bulunduğuna dair bilgi yer almadığı, taşınmaz değerinin idarece 0,30 emsal değere göre tespit ve beyan edildiği ve bu değer üzerinden taşınmazın satın alındığı, imar planının yargı kararıyla iptaline karar verilmesi üzerine yeniden yapılan 1/25.000 ölçekli çevre düzeni planı, 1/5000 ölçekli nazım imar planı ve 1/1000 ölçekli uygulama imar planında taşınmazın emsal değerinin 0,20 olarak olarak belirlenmesi nedeniyle zarara uğranıldığı iddia edilmektedir.
 
 …
@@ -73,18 +75,26 @@ Dava konusu plan kararlarından Seferihisar İlçesi, Doğanbey Termal Turizm Me
 
 ## Danıştay 6. D. 2024/5995 E., 2025/4815 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190818400)
+
 Bu halde, davacı idare tarafından askı süresi içerisinde itiraz edildiğinden 2577 sayılı İdari Yargılama Usulü Kanununun 11. maddesine göre dava açma süresinin belirlenmesi gerekmektedir.
 27/04/2023 ile 29/05/2023 tarihleri arasında askıya çıkarılarak ilan edilen dava konusu 1/100.000 ölçekli çevre düzeni planı değişikliğine davacı idare tarafından askı süresi içerisinde 11/05/2023 tarihinde yapılan itirazın 30 günlük süre içerisinde 28/06/2023 tarihinde zımnen reddedilmesi üzerine bu süreyi izleyen 60 günlük süre içinde en son 07/09/2023 tarihinde (2577 Sayılı İdari Yargılama Usulü Kanununun 8. maddesinin 3. fıkrası uyarınca, dava açma süresinin son günü ara verme zamanına rastladığından, bu kanunda yazılı süreler, ara vermenin sona erdiği günü izleyen tarihten itibaren yedi gün uzamış sayılır.) dava açılması gerekirken, yeni bir dava açma süresi başlatmayan itirazın reddi yolundaki Çevre Şehircilik Bakanlığı Mekansal Planlama Genel Müdürlüğünün ... tarih ve ... sayılı kararına da itiraz edilmek suretiyle yapılan başvurunun reddi kararının 02/07/2024 tarihinde tebliği üzerine 19/08/2024 tarihinde açılan davanın süre aşımı nedeniyle inceleme olanağının bulunmadığı sonucuna varılmıştır.
 
 ## Danıştay 6. D. 2024/6052 E., 2025/4814 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190366900)
+
 Bu itibarla, Çevre, Şehircilik ve İklim Değişikliği Bakanlığınca 16/11/2015 tarihinde onaylanan 1/100.000 ölçekli İzmir-Manisa Planlama Bölgesi Çevre Düzeni Planınına karşı son askı tarihinden itibaren 60 gün içinde dava açılması gerekirken, bu süreler geçirilerek, dava konusu imar planının uygulama işlemi niteliğinde olmayan 1/25.000 ölçekli İzmir Büyükşehir Bütünü Çevre Düzeni Planı değişikliğinin İzmir Büyükşehir Belediye Meclisinin ... tarih ve ... sayılı kararıyla onaylanması üzerine ... İdare Mahkemesi kayıtlarına ... tarihinde giren dilekçe ile açılan davanın süre aşımı nedeniyle incelenme olanağı bulunmamaktadır.
 
 ## Danıştay 6. D. 2024/6182 E., 2025/4781 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190818800)
+
 Bu durumda, çevre düzeni planı değişikliğinin son ilan tarihi olan 01.12.2022 tarihinden itibaren altmış gün içerisinde dava açılması gerekirken bu süre geçirildikten sonra 06.09.2024 tarihinde açılan davanın süre aşımı nedeniyle esasının incelenme olanağı bulunmamaktadır.
 
 ## Danıştay 6. D. 2022/4483 E., 2025/4679 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203678300)
 
 Plan değişikliği yapılmasını gerektiren nesnel ve teknik gerekçelerin olmadığı, tek parsele yönelik parçacıl planlama yapılamayacağı, dava konusu taşınmazın Kunduz Barajı uzun mesafeli koruma alanında kalmasına rağmen DSİ'nin olumlu görüşünün alınmadığı, ağaçlandırılacak alan kullanımında kalan bölgenin endüstri alanı planlanmasının alanın doğal bütünlüğüne aykırı olduğu, uyuşmazlık konusu alanın mera vasfında olduğundan Mera Kanununa aykırı planlama yapıldığı ileri sürülmektedir.
 
@@ -98,6 +108,8 @@ Bu bağlamda endüstri bölgesi kurulmasına ilişkin kararın alınması ya da 
 
 ## Danıştay 6. D. 2023/5695 E., 2025/4225 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188601200)
+
 Davacı tarafından, dava konusu planı onaylama yetkisinin 5216 sayılı Kanunun 7/b maddesi gereği kendi idarelerinde olmasına karşın onaylanması için kendilerine sunulmayan imar planı değişikliğinin yetki yönünden hukuka aykırı olduğu, trafik etüdünün planların hazırlık sürecinde sunulmayıp, planların onayından sonra sunulmasının imar mevzuatına ve planlama esaslarına aykırı olduğu, planlama alanının ... Termik Enerji Üretim AŞ'ye Enerji ve Tabii Kaynaklar Bakanlığı Maden İşleri Genel Müdürlüğü tarafından verilen ... Numaralı IV.
 
 …
@@ -110,9 +122,13 @@ Davalı tarafından, dava konusu planın, 1 sayılı Cumhurbaşkanlığı Kararn
 
 ## Danıştay 6. D. 2025/1340 E., 2025/4224 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188574400)
+
 Uyuşmazlık bu çerçevede ele alındığında, Hazine ve Maliye Bakanlığı Özelleştirme İdaresi Başkanlığı tarafından hazırlanan ve 01.11.2024 tarihli ve 9105 sayılı Cumhurbaşkanı Kararı ile onaylanan 1/100.000 ölçekli çevre düzeni planı değişikliği, 1/5000 ölçekli koruma amaçlı nazım imar planı değişikliği ve 1/1000 ölçekli koruma amaçlı uyguluma imar planı değişikliği ile anılan planlara karşı askı süresinde yapılan itirazların reddine ilişkin 10/02/2024 tarih ve 32809 sayılı Resmi Gazetede yayımlanan 09/02/2025 tarih ve 9518 sayılı Cumhurbaşkanı kararının 2577 sayılı Kanunun 20/A maddesi uyarınca ivedi yargılama usulüne tabi olup bu işlemlere karşı 30 gün içerisinde dava açılabileceğinin ve 2577 sayılı Kanunun 11. maddesinin uygulanmayacağının Anayasanın 40. maddesi gereğince, ilgililere açıkça bildirilmesi gerekmektedir.
 
 ## Danıştay 6. D. 2022/390 E., 2025/4185 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191419000)
 
 Dava konusu çevre düzeni planı değişikliği ile 1/100.000 ölçekli Mersin-Adana Planlama Bölgesi Çevre Düzeni Planı ana kararlarına aykırı olarak 143.05 hektarlık alanda özel güvenlik bölgesi kullanımı getirildiği, yaklaşık 29 hektarlık kamuya ait park ve yeşil alan ve belediye hizmetlerinde kullanılmak üzere planlanan yaklaşık 2 hektarlık belediye hizmet alanının özel güvenlik bölgesi alanına dahil edilerek kamusal alanların ortadan kaldırıldığı, ayrıca serbest bölgenin genişleme alanı için planlanan yaklaşık 36 hektarlık alanın özel güvenlik bölgesi sınırına dahil edilerek Mersin'in iş dünyasının ticaret hacminin kısıtlandığı, Mersin serbest bölgenin genişlemesinin durdurulduğu, serbest bölge otoyol bağlantısının devamı şeklinde Mersin limanına kadar uzatılması planlanan 50 metre en kesitli taşıt yolunun özel güvenlik bölgesi sınırının içine dahil edilerek ulaşıma yönelik kısıtlama getirildiği, yapımı planlanan Mersin Serbest Bölge Mezitli raylı sistem ile çakıştığı, raylı sistem planlamasını olumsuz etkileyeceği, dava konusu plan değişikliğinin somut bir gerekçesinin bulunmadığı, gerekli ve zorunlu çalışmalar yapılmaksızın plan değişikliği yapılmasının kentin bütününü etkileyen
 tek taraflı kararlar alınmasının usul ve yasaya uygun olmadığı, hem serbets bölge hem de Mersin Uluslararası Limanı için yeni depolama alanlarına ihtiyaç bulunduğu, özel güvenlik bölgesi kararının bu ihtiyacın önüne engel oluşturacağı, uyuşmazlık konusu alanın özel endüstri bölgesi olarak planlanmasına ilişkin Çevre, Şehircilik ve İklim Değişikliği Bakanlığının 29.05.2020 tarihli 1/100.000 ölçekli Mersin-Adana Planlama Bölgesi Çevre Düzeni Planı değişikliğine karşı açılan davada, Danıştay İdari Dava Daireleri Genel Kurulunun 3.11.2021 tarihli YD İtiraz No:2021/654 sayılı kararı ile Danıştay Altıncı Dairesince verilen yürütmenin durdurulması isteminin reddine ilişkin 17/05/2021 tarih ve E:2020/9913 sayılı kararın kaldırılmasına, Mersin ili, Akdeniz ilçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmazın bulunduğu alana ilişkin Çevre, Şehircilik ve İklim Değişikliği Bakanlığınca 29/05/2020 tarihinde onaylanan Mersin-Adana Planlama Bölgesi 1/100.000 ölçekli çevre düzeni planı değişikliğinin yürütülmesinin durdurulmasına karar verildiği alanda endüstri bölgesi kullanım kararı bulunmadığı bu nedenlerle dava konusu işlemin iptaline karar verilmesi gerektiği ileri sürülmüştür.
@@ -130,6 +146,8 @@ Belli koşul ve durumların gerçekleşmesi halinde idarenin belli bir idari iş
 Özel güvenlik bölgesi ilan edilen dava konusu taşınmazın 1/100.000 ölçekli çevre düzeni plan paftasında "askeri yasak ve güvenlik bölgesi" lejantında gösterilmesi bakımından dava konusu işlemin İPTALİNE oy çokluğuyla …
 
 ## Danıştay 6. D. 2019/12045 E., 2025/3758 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191416700)
 
 Çevre, Şehircilik ve İklim Değişikliği Bakanlığı tarafından 10/10/2018 tarihinde onaylanan İzmir-Manisa Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planının aşağıda ayrıntısı yazılı nedenlerle iptali istenilmektedir.
 
@@ -162,6 +180,8 @@ bölge parkı/büyük kentsel yeşil alan olarak belirlenmiş bölgenin büyük 
 
 ## Danıştay 6. D. 2021/8655 E., 2025/3327 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183817900)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; dava dosyasında mevcut bilgi ve belgeler ile mahallinde yaptırılan keşif ve bilirkişi incelemesi neticesinde düzenlenen bilirkişi raporunun bir bütün olarak değerlendirilmesi sonucunda, her ne kadar dava konusu çevre düzeni planı değişikliğinin 1/100.000 ölçekli çevre düzeni planında öngörülmüş olan “kentsel yerleşik alan” plan kararına aykırı olmamasına karşın, yapılan değişikliğin; şehircilik ilkeleri ve planlama esasları açısından uygun bilimsel ve nesnel gerekçelerinin bulunmaması ve bu amaçla gerçekleştirilen plan değişikliği çalışmasının yasal olarak zorunluluk içermemesi, diğer yandan; bölgede kısmen öngörülen kentsel gelişme alanı kullanım kararının plan ana kararlarında kamusal amaçlı planlanmış olan kullanım alanlarının bütünlüğünü zedeleyici mahiyette olması, nüfus projeksiyon hesaplarında öngörülmeyen ilave bir nüfus getirecek olması nedenleri ile hizmet bölgesi içerisinde küçültülen teknik ve sosyal altyapı alanları için eşdeğer alan ayrılmadan yapılan dava konusu plan değişikliğinin şehircilik ilkelerine, planlama esaslarına, imar mevzuatına ve kamu yararına aykırı olduğu sonucuna varılmıştır.
@@ -180,6 +200,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay İdare Dava Daireleri Kurulu 2025/1806 E., 2025/2970 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203144200)
+
 Davacı tarafından, dosya kapsamında yer alan bilirkişi raporunun dikkate alınmadığı, oysa dava konusu değişikliğin imar mevzuatına aykırı olduğu gibi tarım alanlarının kaybına da neden olacağı, alanda ilave kentsel alanına ihtiyaç bulunmadığı, parçacıl nitelikte değişiklik yapılmasının kamu yararına da aykırı olduğu ileri sürülmektedir.
 
 …
@@ -191,6 +213,8 @@ Plan değişikliği gerekçesinin bilimsel, nesnel ve teknik gerekçelerden yoks
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Danıştay Altıncı Dairesinin temyize konu 19/03/2025 tarih ve E:2020/11356, K:2025/1529 sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2024/7247 E., 2025/2940 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183631600)
 
 Dava konusu işlemin aşağıda belirtilen nedenlerle şehircilik ilkelerine, planlama esaslarına ve kamu yararına aykırı olduğu ileri sürülerek iptali gerektiği ileri sürülmektedir.
 

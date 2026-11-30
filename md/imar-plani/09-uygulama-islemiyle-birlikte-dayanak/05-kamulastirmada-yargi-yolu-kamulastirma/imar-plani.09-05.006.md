@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 5. HD 2023/11015 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009291500)
+
 Davalı idare vekili cevap dilekçesinde özetle; arsa üzerinde herhangi bir tesislerinin bulunmadığını, fiziki el atma olmadığı için idari yargının görevli olduğunu belirterek davanın reddini savunmuştur.
 
 …
@@ -35,6 +37,8 @@ Hukuk Dairesinin 2013/898 Esas, 2013/4049 Karar sayılı ilâmı ile onanarak ke
 Taraf vekillerinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 5. HD 2023/8399 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/961444100)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın davalı ... yönünden husumet yokluğu nedeniyle reddine, davalı ... yönünden kabulüne karar verilmiştir.
 
@@ -56,6 +60,8 @@ Davalı ... vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile
 
 ## Yargıtay 5. HD 2023/5868 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/914122000)
+
 Davalı ... vekili cevap dilekçesinde özetle; dava konusu taşınmaza hiçbir fiili müdahalede bulunulmamasına rağmen davacılar tarafından tazminat talep edildiğini, yapılacak keşif ve düzenlenecek rapor doğrultusunda taşınmaza fiilen el atılıp atılmadığının, imar planı üzerinden yolların plandaki genişliği ile parkların plandaki büyüklüklerinin tespit edilmesi gerektiğini belirtmiştir.
 
 …
@@ -68,6 +74,8 @@ suretiyle taşınmaza müdahale edildiği; bu hâliyle idarenin eyleminin, mülk
 Davalılardan ... vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 5. HD 2023/5204 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/914525600)
 
 Davacı vekili dava dilekçesinde; dava konusu ... ili, ... ilçesi, ... Mahallesi, 26952 ada 1 parsel sayılı taşınmaza davalı idarece usulüne uygun kamulaştırma yapılmadan ortaokul yapılmak suretiyle el atıldığından bahisle kamulaştırmasız el atılan taşınmaz bedelinin davalı idareden tahsiline karar verilmesinin talep etmiştir.
 
@@ -86,6 +94,8 @@ Davacı vekilinin temyiz itirazları yerinde görülmediğinden usul ve kanuna u
 
 ## Yargıtay 5. HD 2023/4914 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/914084100)
+
 Davacı vekili dava dilekçesinde; ... ili, ... ilçesi, ... Mahallesi 8183 parsel sayılı taşınmazın Büyükçekmece Gölü mutlak koruma alanında olduğu ve kamulaştırma projesi kapsamında bugüne kadar kamulaştırma yapılmadığını belirterek kamulaştırmasız el atılan taşınmaz bedelinin davalı idareden tahsilini talep etmiştir.
 
 …
@@ -101,6 +111,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile ar
 Davalı idare vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 5. HD 2023/3380 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/893208500)
 
 Davacılar vekili dava dilekçesinde özetle; murislerine ait ... ili, ... ilçesi, ...
 
@@ -119,6 +131,8 @@ Davacılar vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle u
 
 ## Yargıtay 5. HD 2023/1943 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/890624800)
+
 Davacı vekili dava dilekçesinde özetle; Bursa ili, ... ilçesi, ... Mahallesi 1027 ada 5 parsel (yeni 21 parsel) sayılı taşınmaza kamulaştırma yapılmaksızın yaya kaldırımı, asfalt, yol yapılmak suretiyle el atıldığını, dava konusu yerin imar planında kent içi terminal alanında kaldığını belirterek kamulaştırmasız el atılan taşınmaz bedelinin davalı idareden tahsilini talep etmiştir.
 
 …
@@ -136,6 +150,8 @@ Davacı ve davalı ... Belediyesi vekillerinin yerinde görülmeyen tüm temyiz 
 
 ## Yargıtay 5. HD 2022/13760 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/828882100)
+
 Dosyadaki bilgi ve belgelerin incelenmesinden; davadan önce idare tarafından 23.02.2011 tarihli ve 422 sayılı Encümen Kararı uyarınca kamulaştırma kararı alınarak Kamulaştırma Kanunu'nun 10. maddesi uyarınca bedel tespit ve tescil davası açıldığı, yargılamanın Adana 3.
 Asliye Hukuk Mahkemesinin 2011/496 Esas sayılı dosyasında devam ederken kamulaştırma kararına karşı idari yargıda iptal davası açıldığı, davanın kabul edilerek kararın iptal edildiği, bunun üzerine davacı idarenin açılan bedel tespit ve tescil davasından feragat ettiği ve idare mahkemesinin iptal kararında açıklanan hususlara dikkat ederek yeniden imar planı tadilatı yaptığı, belediye encümeni tarafından bu kez 21.12.2011 tarihli ve 3001 sayılı yeni bir kamulaştırma kararı alınarak eldeki bu davanın açıldığı ve davacı idarece kamulaştırma kararı verildikten sonra Kamulaştırma Kanunu'nun 10. maddesi uyarınca bedel tespit ve tescil davası açmakta her zaman hukuki yararının bulunduğu, önceki davanın feragat ile sonuçlandıktan sonra yeni alınan kamulaştırma kararı gereğince eldeki davanın açıldığı, buna göre derdest bir dava bulunmadığı, kaldı ki ilk davada encümen tarafından verilen ilgili kamulaştırma kararının idari yargı tarafından iptal edilmesi nedeniyle Adana 3. Asliye Hukuk Mahkemesinin 2011/496 esas sayılı dosyasında görülen bedel tespit ve tescil davasının konusunun kalmadığı ve Adana 2.
 İdare Mahkemesinin 2012/221-1789 sayılı kararı ile plan değişikliğinin iptali isteminin reddine karar verildiği, encümenin kamulaştırma kararının iptaline veya yürütmesinin durdurulmasına dair bir idari yargı kararının da bulunmadığından bahisle davanın esasına girilmesi gerektiğinden bahisle bozulmasına Karar verilmiştir.
@@ -145,6 +161,8 @@ Asliye Hukuk Mahkemesinin 2011/496 Esas sayılı dosyasında devam ederken kamul
 Davacı idare vekilinin temyiz itirazları yerinde görüldüğünden hükmün açıklanan nedenlerle HUMK'un 428. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 5. HD 2022/9789 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/786386400)
 
 İlk derece mahkemesince dava konusu taşınmaza 04.11.1983 yılından önce el atıldığı, davacıların dava açmadan önce davalı idareye uzlaşma başvurusunda bulunmadığından davalı ... aleyhine açılan davanın dava şartı yokluğu nedeni ile usulden reddine, davalılardan ... hakkında açılan davanın ise pasif husumet yokluğu nedeni ile reddine ilişkin kararına karşı davacılar vekilince istinaf başvuru talebinde bulunulması üzerine, Bölge Adliye Mahkemesi'nce taşınmaza 09.10.1956 tarihinden önce el atıldığı gerekçesi 221 sayılı Kanun uyarınca davanın hak düşürücü süre nedeniyle davanın reddine karar verilmiş ise de; İstanbul Belediyesi tarafından, İstanbul 3.
 
@@ -157,6 +175,8 @@ Davacı idare vekilinin temyiz itirazları yerinde görüldüğünden hükmün a
 Davacılar vekilinin temyiz itirazları yerinde olduğundan İstanbul Bölge Adliye Mahkemesi 5. Hukuk Dairesi hükmünün açıklanan nedenlerle HMK'nın 371. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 5. HD 2022/6377 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/752951100)
 
 Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
 
@@ -173,6 +193,8 @@ Hükmün böylece HMK'nın 373. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 5. HD 2021/11370 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/692646400)
+
 Bu itibarla; dava konusu taşınmazın kentsel dönüşüm ve gelişme alanı içerisinde kalıp kalmadığı, proje ile ilgili olarak kamulaştırma kararı alınıp alınmadığı, alınmış ise açılmış olan davaların bulunup bulunmadığı hususları ile birlikte taşınmazın imar planındaki durumunun ... ile Yakutiye Belediye Başkanlığı'ndan ayrı ayrı sorulmasından sonra mahallinde yeniden keşif yapılarak; taşınmazda proje dahilinde faaliyetlerin başlayıp başlamadığı, bölgedeki taşınmazların kentsel dönüşüm projesi kapsamında tahliye edilip edilmediği, bu doğrultuda yıkım faaliyetlerinin yapılıp yapılmadığı, yıkımlara başlanmış ise bölgenin topografik yapısının bozulup bozulmadığı, dava konusu taşınmazdan yararlanma ve kullanma olanağının ortadan kalkıp kalkmadığı hususları ile birlikte imar planındaki durumunda kamuya tahsisli alanda olduğunun tespiti halinde bu amaca uygun olarak taşınmaza el atılıp atılmadığı hususlarında keşif gözlemi tutanağa da geçirilmek suretiyle bilirkişi kurulu raporu alınarak ve fiilen el atılmasa bile imar planındaki durumunda kamuya tahsisli alan olarak ayrılmış ise Anayasa Mahkemesinin 05/04/2019 tarihinde Resmi Gazete'de yayınlanan 20/12/2018 gün 2016/181 Esas, 2018/111 Karar
 sayılı ilamı ile ''Kamulaştırma Kanunu'nun Ek 1. maddesinin'' Bu süre içerisinde belirtilen işlemlerin yapılmaması halinde taşınmazların malikleri tarafından, bu Kanun'un geçici 6'ncı maddesindeki uzlaşma sürecini ve 3194 sayılı İmar Kanun'unda öngörülen idari başvuru ve işlemleri tamamlandıktan sonra taşınmazın kamulaştırmasından sorumlu idare aleyhine idari yargıda dava açılabilir.'' kısmı iptal edildiği ve Yargıtay İçtihadı Birleştirme Büyük Genel Kurulunun 16.05.1956 gün ve 1/6 sayılı kararı ile HGK'nun 15.12.2010 gün ve 2010/5-662/651 sayılı kararı da gözetildiğinde, uzun yıllar programa alınmayan imar planının hayata geçirilmemesi nedeniyle kamulaştırma ya da takas cihetine gitmeyen davalı idarece, pasif ve suskun kalınmak ve işlem tesis edilmemek suretiyle taşınmaza müdahale edildiği; bu haliyle İdarenin eyleminin, mülkiyet hakkının özüne dokunan ve onu ortadan kaldıran bir niteliğe sahip olduğu bu şekilde kamulaştırmasız el koyma olgusunun gerçekleştiği gözetilerek sonucuna göre sorumlu idarenin de tespiti ile karar verilmesi gerekirken eksik inceleme ile yeterli araştırma yapılmaksızın davalı idarece el atıldığının kabul edilerek karar verilmesi, …
 
@@ -182,6 +204,8 @@ Davalı idare vekilinin temyiz itirazları yerinde olduğundan Erzurum Bölge Ad
 
 ## Yargıtay 5. HD 2019/11149 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/515563400)
+
 1-4650 sayılı Yasa ile değişik 2942 sayılı Kamulaştırma Kanununun 10/13. maddesinde "kamulaştırma işlemine karşı hak sahipleri tarafından idari yargıda iptal davası açılması ve idari yargı mahkemelerince de yürütmenin durdurulması kararı verilmesi halinde mahkemece idari yargıda açılan dava bekletici mesele kabul edilerek bunun sonucuna göre işlem yapılır" hükmü yer almakta olup, ... 5. İdare Mahkemesinin 2014/1509 Esas - 2016/345 Karar sayılı ilamı ile kamulaştırma işleminin ve dayanak imar planlarının iptaline karar verildiğine göre bu kararın kesinleşmesi beklenerek sonucuna göre işlem yapılması gerektiğinin düşünülmemesi, …
 
 …
@@ -189,6 +213,8 @@ Davalı idare vekilinin temyiz itirazları yerinde olduğundan Erzurum Bölge Ad
 Taraf vekillerinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U.M.K.nun 428. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 5. HD 2018/11693 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/428225700)
 
 Dava konusu 33 ve 140 parsel sayılı taşınmazlar planda arkeolojik sit alanında kalmakta olup plandaki bu niteliğine uygun bir el atma bulunmadığından fiili el atmaların dışında kalıp krokide (G), (H) ve (K) harfleri ile gösterilen kısımlar yönünden proje bütünlüğünden söz edilemeyeceği gibi bu kısımların yüzölçümü ve krokideki şekli de dikkate alındığında bu bölümlerde davacının mülkiyet hakkına getirilen kısıtlamanın dava konusu taşınmazın genel ve düzenleyici bir işlem olan imar planıyla kamu hizmetine özgülenmesinden ve bu planda öngörülen kamulaştırma işlemlerinin zamanında yapılmamasından kaynaklandığının kabulü ile idari işlem ve eylemden doğan zarara ilişkin davanın 2942 sayılı kanuna 6745 sayılı kanunla eklenen ek madde 1 hükmü nazara alındığında idari yargıda açılması gerektiğinden 6100 sayılı Hukuk Muhakemeleri Kanununun 114/1-b ve 115/2.maddeleri uyarınca krokide (G), (H) ve (K) harfi ile gösterilen alanlara yönelik olarak davanın usulden reddine karar verilmesi gerektiğinin düşünülmemesi, …
 
@@ -198,11 +224,15 @@ Dava kısmen kabul edildiğinden reddedilen miktar üzerinden davalı idare lehi
 
 ## Yargıtay 18. HD 2016/12989 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/395852600)
+
 Bu nedenlerle; davacı tarafın mülkiyet hakkına getirilen kısıtlamanın, dava konusu taşınmazın genel ve düzenleyici bir işlem olan imar planıyla kamu hizmetine özgülenmesinden ve bu planda öngörülen kamulaştırma işlemlerinin zamanında yapılmamasından kaynaklandığının kabulü ile idari işlem ve eylemden doğan zarara ilişkin davanın 2577 sayılı İdari Yargılama Usulü Kanunu hükümleri uyarınca idari yargı yerinde çözümlenmesi gerekeceği, 6100 sayılı Hukuk Muhakemeleri Kanununun Görevin Belirlenmesi ve Niteliği başlıklı 1. maddesinde mahkemelerin görevinin ancak kanunla düzenleneceği ve göreve ilişkin kuralların kamu düzeninden olduğu belirlendiğinden bu husus mahkemelerce yargılamanın her aşamasında kendiliğinden dikkate alınması hususu da gözetilerek 6100 sayılı Hukuk Muhakemeleri Kanununun 114/1-b ve 115/2. maddeleri uyarınca davanın usulden reddi yerine, kabulüne karar verilmesi doğru görülmemiştir.
 
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 18. HD 2016/8798 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/229716200)
 
 …
 
@@ -216,17 +246,23 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 18. HD 2016/5418 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/228230800)
+
 Dosyadaki bilgi ve belgelerin incelenmesinde; dava konusu taşınmazın uygulama imar planında park, tahliye kanalı ve yolda kaldığı, taşınmazın altından kanal geçirilmek suretiyle fiilen el konulduğu anlaşılmıştır. Bu konuda alınmış herhangi bir kamulaştırma kararı olmayıp, dava konusu taşınmaz hala davacı üzerine kayıtlı olduğundan, açılan tazminat davasında adli yargı görevli olup tüm deliller toplanarak sonucuna göre karar verilmesi gerekirken mahkemece, söz konusu işlemin idarenin 3194 sayılı Kanun'un 18. maddesi kapsamında düzenleme yapma yetkisi kapsamında idari işlemin icrası ve davacı talebinin idari işlemden doğan zararın giderilmesi niteliğinde olduğu belirtilerek, davaya bakma görevinin idari yargıya ait olduğu kabul edilmek suretiyle davanın usulden reddine karar verilmesi doğru görülmemiştir.
 
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 18. HD 2016/3456 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/246466900)
+
 Dosya içindeki bilgi ve belgelerle fen bilirkişisinin raporundan; dava konusu taşınmazın 528,90 m² iken 1990 yılında yapılan imar düzenlemesi ile 65,90 m²'sinin,,,,'a, 198 m²'sinin 3264 ada 2 parsele gittiği, 265 m²'lik kısmının ise kamulaştırmaya ayrıldığı, 1991 yılında yapılan imar düzenlemesi ile de 3264 ada 2 parselin 8767 ada 2 parsele dönüştüğü ancak kamulaştırma işleminin yapılmadığı, zeminde bu kısmın fiilen imar yolu olarak kullanıldığı, bu alanın davalı ... Başkanlığının sorumluluğunda bulunan ara arter niteliğindeki imar yolunda kaldığı, taşınmaza fiilen el atıldığı tespit edilmiş, bilirkişi raporunun ekindeki resimden ise sokağın asfalt kaplı olup, araç ve yaya kullanımına açık olduğu ve fiili el atma olgusunun gerçekleştiği anlaşılmıştır. Buna göre; düzenleme ortaklık payı kesildikten sonra kalan bölümde kamulaştırmaya ayrılan ve fiili olarak el atılan taşınmaza ilişkin açılan kamulaştırmasız el atma nedeniyle tazminat ve ecrimisil davasında adli yargı görevli olup, mahkemece işin esası hakkında karar verilmesi gerekirken idari yargı yerinin görevli olduğu gerekçesi ile davanın usulden reddine karar verilmesi doğru görülmemiştir.
 
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 18. HD 2016/6 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/225822300)
 
 Somut olayda dava konusu taşınmazın (D) harfli bölümüne stabilize malzemenin davalı ... tarafından dökülüp dökülmediği ve fiilen el atma olgusunun gerçekleşip gerçekleşmediği, davacıların bu bölümden yararlanmasının kısıtlanıp kısıtlanmadığı, bu kısmın kamulaştırma yetkisinin davalı ... Başkanlığına ait olup olmadığı, buranın otopark olarak işletilip işletilmediği ve kim tarafından otopark olarak kullanıldığı, el koymanın kalıcı bir el koyma olup olmadığı, hangi kamu amacına hizmet ettiği araştırılarak söz konusu el koymanın davalı ...
 Başkanlığınca gerçekleştirildiğinin ve kamu amacına hizmet eden, süreklilik arzeden bir el koyma olduğunun tesbiti halinde bu kısmın bedeline hükmedilmesi ve ayrıca bu kısma kalıcı fiili el koymanın olduğu saptandığı takdirde planda park alanı olarak ayrılan dava konusu taşınmazın (E) harfi ile gösterilen kısmının da proje bütünlüğü kapsamında değerlendirilerek bedel verilmesi gerektiği, aksi halde (D) harfli bölümde kalıcı fiili el koymanın olmadığı anlaşıldığı takdirde, talebin dava konusu taşınmazın genel ve düzenleyici bir işlem olan imar planıyla kamu hizmetine özgülenmesinden ve planda öngörülen kamulaştırma işlemlerinin zamanında yapılamamasından kaynaklandığı kabul edilerek idari işlem ve eylemden doğan zarara ilişkin davanın 2577 sayılı İdari Yargılama Usulü Kanunu hükümleri uyarınca idari yargı yerinde çözümlenmesi gerektiği gerekçesiyle 6100 sayılı Hukuk Muhakemeleri Kanununun 114/1-b ve 115/2 maddeleri uyarınca davanın usulden reddine karar verilmesi gerektiği dikkate alınmadan, mahkemece açıklanan hususlarda yetersiz araştırma ve eksik incelemeye dayalı olarak yazılı olduğu şekilde (D) bölümü için fiili el koyma bulunduğu kabul edilerek bu kısmın bedeline hükmedilmiş
@@ -240,6 +276,8 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 18. HD 2015/13770 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/191646200)
+
 Dava konusu taşınmaz hakkında imar planında otopark alanı olarak belirlenmesi nedeniyle mülkiyet hakkının kısıtlanmasından dolayı bedel talep edildiği dikkate alındığında bozma ilamı doğrultusunda davalı ... yönünden davacının mülkiyet hakkına getirilen kısıtlamanın, idari bir işlemle dava konusu taşınmazın imar planında otopark alanı olarak kamu hizmetine özgülenmesinden ve buna uygun kamulaştırma işlemlerinin zamanında yapılmamasından kaynaklandığının kabulü ile idari işlem ve eylemden doğan zarara ilişkin davanın 2577 sayılı İdari Yargılama Usulü Kanunu hükümleri uyarınca idari yargı yerinde çözümlenmesi gerektiğinden 6100 sayılı Hukuk Muhakemeleri Kanununun 114/1-b ve 115/2. maddeleri uyarınca davanın usulden reddine karar verilmesi gerektiğinin düşünülmemesi, …
 
 …
@@ -247,6 +285,8 @@ Dava konusu taşınmaz hakkında imar planında otopark alanı olarak belirlenme
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 5. HD 2015/8031 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/116412600)
 
 Mahkemece, davaya bakma görevi idari yargı merciine ait olduğundan dava dilekçesinin görev yönünden reddine karar verilmiş; hüküm, davacılar vekilince temyiz edilmiştir.
 

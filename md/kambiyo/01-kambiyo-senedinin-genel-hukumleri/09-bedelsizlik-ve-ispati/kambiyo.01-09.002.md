@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2021/7106 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/721190300)
+
 Davacı vekili, taraflar arasındaki kömür ticaretine istinaden davacı şirketin davalıdan çeşitli dönemlerde aldığı ve alacağı kömür bedellerine karşılık davalıya ait olan ve müvekkilinde bulunan çeşitli bankalara ait pos cihazlarından çekilmek suretiyle, çekler verilmek, banka havaleleri yapılmak, elden makbuz karşılığı ödemeler yapmak suretiyle ödemeler yaptığını, ancak müvekkilinin yapmış olduğu ödemelerin karşılığı olan kömürün davalı tarafından müvekkiline teslim edilmediğini,davalının elinde bulunan çekler nedeniyle davacı hakkında icra takibi başlattığını ileri sürerek; çeklerden dolayı borçlu olmadığının tespiti ile %40 icra inkar tazminatına hükmedilmesine, fazlaya ilişkin hakları saklı kalmak kaydıyla 20.000.- TL'nin davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davacının talep ettiği kömürlerin teslim edilmediği yönündeki tüm iddialarının haksız ve yersiz olduğunu, davacı borçlunun borçlarını tasfiye etmek amacıyla çekleri keşide ettiğini savunarak davanın reddi ile % 40'tan az olmamak üzere tazminata karar verilmesini istemiştir.
@@ -34,6 +36,8 @@ verilmiştir.
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 11. HD 2021/5241 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/694282700)
 
 Davacı vekili; davacının davalı şirket ile 24.12.2014 tarihli Traktör Satış sözleşmesi imzaladığını, sözleşmeye istinaden 185.000.- TL bedelli teminat senedinin davalılara verildiğini, sözleşme gereği traktörün davacıya devredilmediğini dolayısıyla dava konusu senedin konusuz kaldığını, davalının kötü niyetli olarak elinde bulunan bono ile icra işlemi başlatarak paranın tahsiline giriştiğini, davacının sağlık problemlerinden dolayı icra takibine itiraz edemediğini, davalının ticari defterleri incelendiğinde traktörün devredilemediğinin görüleceğini, bononun dayanağı borçlandırıcı işlemin taraflar arasında yapılmadığını, icra takibinin haksız ve kötü niyetli olarak yapıldığını ileri sürerek, davacının davalılara borcu olmadığının tespitine karar verilmesini talep etmiştir.
 
@@ -52,6 +56,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz isteminin reddi
 
 ## Yargıtay 19. HD 2019/5407 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/566963700)
+
 Davacı vekili, davacı tarafından davalı şirkete temelinde hiçbir borç ilişkisi bulunmadığı halde, ...,... şubesi 30.08.2014 keşide tarihli 15.000.-TL bedelli, 30.09.2014 keşide tarihli 15.000.-TL bedelli ve ...,... şubesi 31.10.2014 keşide tarihli 11.800.-TL bedelli, çekleri verdiğini, davalı şirketçe kullanılmama sözü verilen bu çeklerin başkalarına ciro edildiğini, söz konusu çeklerin ödeme vadesi geldiğinde davacının çekleri ödediğini, davacı şirketin davalı şirkete herhangi bir borcu bulunmadığını ileri sürerek, davacı tarafından ödenen 41.800.-TL’nin davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
 …
@@ -64,6 +70,8 @@ Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, deli
 
 ## Yargıtay 19. HD 2019/5215 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/559150800)
+
 İlk derece mahkemesince, davacı ile davalı arasında toplam 300.000,00 TL bedelli mal alım satımına ilişkin sözleşmenin davalı tarafından kısmen ifa edildikten sonra taraflar arasındaki sözleşmenin fesh edildiği, davalının davacıya bu sözleşme gereği 119.341,83 TL'lik mal verdiği ve bu mal karşığında da TEB ... şubesine ait, ... numaralı, 75.000,00 TL miktarlı çeki tahsil ettiği, davalının bakiye 44.341,83 TL alacağının kaldığı, keşidecisi ... - ...
 
 …
@@ -75,6 +83,8 @@ yönünden verilmiş olan 09/09/2016 tarih, 2016/36 esas, 2016/653 karar sayıl�
 Dosyadaki yazılara, kararın maddi hukuka ve muhakeme hukukuna uygun olmasına göre, birleşen davada davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan İstanbul Bölge Adliye Mahkemesi 16. Hukuk Dairesi’nin 2017/237 esas 2017/619 karar sayılı, 13.03.2017 günlü hükmünün ONANMASINA …
 
 ## Yargıtay 19. HD 2019/1229 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/523628200)
 
 Davacı vekili, davacı ile davalılardan ... Proje ve İnşaat A.Ş. arasında 23.01.2007 tarihinde gayrimenkul satış vaadi ve inşaat satış sözleşmesi imzalandığını, bu sözleşmeye istinaden 11 adet bono düzenlenerek verildiğini, fakat davalının 24 ay içerisinde tamamlama yükümlülüğü bulunan inşaatı bitiremeden faaliyetlerinin durduğunu ve taşınmazın kendilerine tesliminin imkansız hale geldiğini, bu nedenle tanzim ettikleri bu senetlerin ticari ilişkilerde kullanılma olasılığı ve 3. Kişilerin iyi niyetinin korunması ilkesi karşısında davacının telafisi imkansız zararının doğma ihtimali bulunduğunu ileri sürerek söz konusu bonolardan dolayı borçlu bulunmadıklarının tespitine karar verilmesini talep ve dava etmiştir.
 
@@ -94,6 +104,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2019/188 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/493829900)
+
 Mahkemece, yapılan yargılama, toplanan delillere ve benimsenen bilirkişi raporuna göre; davalı Müflis ... Matbaacılık San. ve Tic.
 
 …
@@ -106,6 +118,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2018/6204 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/462966400)
+
 Davalı ..., davaya cevap vermemiştir.
 
 Mahkemece yapılan yargılama ve toplanan delillere göre, ... 12.
@@ -117,6 +131,8 @@ Dava ödeme nedeniyle 2 adet çekten dolayı borçlu olunmadığının tespitine
 SONUÇ : Yukarıda açıklanan nedenlerle hükmün davalı ... mirasçıları ... ve ... yönünden BOZULMASINA …
 
 ## Yargıtay 19. HD 2018/5307 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/462926200)
 
 Davacı vekili, davalıya avans ve bağlantı çeki olarak toplam 220.000,00TL bedelli 5 adet çek verildiğini, davalının isteği ile çeklerin bir kısmının davalı şirket temsilcisi adına düzenlenerek, bir kısmının ise kendi taşeronlarının cirosu ile davalıya teslim edildiğini ve çek bedellerinin ödendiğini, davalının bu çek bedeli karşılığında 128.450,37 TL'lik mal teslim ettiği halde 91.549,63 TL'lik kısmı davacıya iade etmediğini, bu bedelin tahsili için davalı hakkında başlattığı icra takibinin davalının itirazı üzerine durduğunu ileri sürerek, itirazın iptali ile takibin devamına ve icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
@@ -132,6 +148,8 @@ belirtilen miktarların çelişkili olduğu, davacının 3 adet toplam 165.000,0
 Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle muhakeme hukukuna ve maddi hukuka uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 19. HD 2018/422 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/409276800)
 
 Davacı vekili, davalı ... Turizm AŞ tarafından davacı hakkında başlatılan icra takibine dayanak senedin bir kısım unsurları eksik olarak diğer davalı ... Turizm Ltd.
 
@@ -152,6 +170,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2017/7700 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/387923800)
+
 Davacı vekili, davalının müvekkili şirket aleyhine kambiyo senetlerine özgü takip başlattığını, takip konusu bononun müvekkili şirketin eski temsilcisi tarafından eski tarihli olarak davalı arkadaşı adına muvazaalı olarak düzenlendiğini, davalı ile müvekkili şirket arasında ticari ilişki olmadığını ileri sürerek müvekkilinin takip konusu bono nedeniyle davalıya borçlu olmadığının tespitine ve % 20 oranında tazminata karar verilmesini talep ve dava etmiştir.
 
 …
@@ -163,6 +183,8 @@ Dava konusu bononun keşidecisi davacı ... Şans Oyunları Pet.Eml.Tur.İnş.G�
 SONUÇ : Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2017/4722 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/350460300)
 
 Davacı vekili, müvekkil şirketin kömür ithalatı ile uğraştığını, müvekkili ile davalı ...’ ın temsilcisi olduğu ... Yakıt Ltd. Şti arasında kömür alım satım ilişkisi olduğunu, bu ticari alım-satım karşılığında ... tarafından keşide ve... tarafından ciro edilen çeklerin ödeme amaçlı olarak müvekkiline verildiğini, bu çeklerden 15.02.2012 tarih 141.000,00 TL meblağlı çekin bankaya ibrazıyla karşılığının olmadığının anlaşıldığını, bunun üzerine karşılıksız çıkan çek dışındaki çeklerin dava dışı şirkete iade edilerek durumun protokole bağlandığını, ancak cironun çizilmesinin unutulduğunu ve davalının kötü niyetli olarak davaya konu çeki ...
 
@@ -177,6 +199,8 @@ Dava konusu çekin keşidecisi dava dışı ... Yakıt Ltd. Şti olup lehdarı d
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2017/1355 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/322044700)
 
 Davacı vekili, davacının kuaför dükkanını içindeki demirbaş malzemeler ile birlikte davalıdan 72.000,00 TL karşılığında 22/03/2012 tarihinde devraldığını, 72.000,00 TL bedelin, mecurun kiracılık haklarının ve işletme haklarının devrine ilişkin hava parasını ve dükkanda bulunan ve dükkan ile birlikte devrolunan demirbaş malzemelerin ve taşınır eşyaların değerini oluşturduğunu, müvekkilinin davalıya her biri 2.000,00 TL bedelli ilki 22/04/2012 ödeme tarihli olmak üzere her ayın 22'sinde ödenecek 36 adet senet verdiğini, anılan dükkanın kiralayanı olan ...’in ihtarname çekerek kira sözleşmesine göre kiracı ...'in kiralayanın yazılı onayı olmadan kira sözleşmesini ve kiralananı devretme hakkının bulunmadığını, derhal mecurun boşaltılması gerektiğini bildirdiğini, davalıya verilen senetlerden dükkanda bulunan mallara karşılık gelenler dışında kalan ve kiralananın yani kira sözleşmesinin ve dükkanın işletme hakkının devrine ilişkin olanların bedelsiz kalacağını, müvekkilinin senetlerden toplam 22.000,00 TL bedelli 11 adedini ödeyeceğini, ancak geriye kalan ve bedelsiz kaldığı açık olan toplam 50.000,00 TL bedelli 25 adet senedi ödemesi halinde müvekkilinin büyük zarara uğrayacağını,
 davalının bu senetleri tahsil etmesi halinde haksız kazanç sağlayacağını ileri sürerek; toplam 36 senetten toplam 50.000,00 TL bedelli olan 25 adedinin iptallerine, bu senetler için müvekkilinin davalıya borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
@@ -193,6 +217,8 @@ SONUÇ: Yukarida (1) nolu benttte açıklanan nedenlerle davalı vekilinin temyi
 
 ## Yargıtay 19. HD 2016/9319 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/214625300)
+
 Davalı ... vekili, çekleri davalı bankadan kullandığı kredilere karşılık temlik ettiğini savunarak davanın reddini istemiştir.
 
 …
@@ -206,6 +232,8 @@ Davacı dava konusu çeklerde keşideci, davalı ... lehtar ciranta, davalı ban
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün davalı banka lehine BOZULMASINA …
 
 ## Yargıtay 19. HD 2016/6946 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/233190200)
 
 Davalı ... vekili, davacının bonoya yönelik imza itirazının yerinde olmadığı gibi müvekkilinin de iyiniyetli hamil bulunduğunu bildirerek, davanın reddini savunmuş ve % 40 oranında tazminatın davacıdan tahsilini istemiştir.
 
@@ -225,6 +253,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle hükmün temyiz eden davalı yararına
 
 ## Yargıtay 19. HD 2016/2190 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/228877700)
+
 Davacı vekili, müvekkilinin davalı ... A.Ş'ye, satım sözleşmesi gereğince toplam 26 adet çek verdiğini, davalının sadece bedelin bir kısmı yönünden mal teslim edildiğini ileri sürerek teslim edilmeyen mallar yönünden verilen çekler nedeniyle müvekkilinin borçlu olmadığının tespitini, çeklerin iptalini talep ve dava etmiştir …
 
 …
@@ -240,6 +270,8 @@ Birleşen... 5. ATM' nin 2008/258 esas sayılı davada davalı ...Ş'nin temyizi
 SONUÇ: Yukarıda (1) sayılı bentte açıklanan nedenlerle hükmün birleşen davalı ... A.Ş, (2) nolu bentte açıklanan nedenlerle hükmün birleşen davalı ...Ş yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2015/5113 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/127738600)
 
 Dava tarihinde yürürlükte bulunan 6762 sayılı Türk Ticaret Kanunu'nun 599. maddesi hükmü gereğince, senetlerin keşidecisi, ilk hamil ile kendi arasında doğrudan doğruya mevcut olan ve sözleşme ilişkilerine dayanan def'ileri senetlerin haklı (meşru) hamiline karşı ileri süremez. Ancak, borçlu keşideci tarafından, davalı hamilin senetleri iktisap ederken tamamen ya da kısmen bedelsiz olduklarını bile bile borçlu keşidecinin zararına hareket etmiş olduğunun yasal delillerle kanıtlanmış olması durumunda; davalı haklı hamil sayılamaz ve dolayısıyla borçlu keşideci senet hamiline karşı iş bu senetlerden ötürü sorumlu tutulamaz. Somut olayda, dava konusu çekin teminat çeki olduğu ve bedelsiz olduğu uyuşmazlık konusu değildir. Çek, birleşen dosyanın davacısı taşeron şirket tarafından düzenlenip asıl davanın davacısı yüklenici şirkete verilmiş, bu şirket tarafından birleşen davanın davalısı M.. Ç..’na ciro edilmiş, bu kişi tarafından da icra takibine konulmuştur. Birleşen dosya davacısı tarafından dosyaya sunulan belgelere göre birleşen dosya davalısı M.. Ç.., yüklenici müflis şirketin vekilinin yanında sigortalı olarak çalışan kişidir.
 Birleşen dosya davalısı tarafından dava konusu çekin cirosunda belirtilen adres ile birleşen dosya davalısına mahkemece gönderilen tebligatların tebliğ edildiği adres de müflis şirketin vekilinin ve birleşen dosya davalısının çalıştığı iş yeri adresidir. Bu durumda asıl dosya davacısı şirketle birleşen dosya davalısı M.. Ç.. arasında bağlantı bulunduğu, birleşen dosya davalısı M.. Ç..’nun bedelsiz olan dava konusu teminat çekini birleşen dosya davacısının zararına kötüniyetli iktisap ettiğinin kanıtlandığı kabul edilerek birleşen dava yönünden davanın kabulü gerekirken reddine karar verilmesi doğru olmamış kararın bozulması gerekmiştir.

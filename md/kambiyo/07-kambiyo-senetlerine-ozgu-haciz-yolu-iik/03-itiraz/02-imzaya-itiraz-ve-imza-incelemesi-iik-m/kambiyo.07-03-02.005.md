@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 12. HD 2015/27752 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/125219000)
+
 Her ne kadar İİK'nun 170/4. maddesine göre imzaya itirazın kabulü halinde alacaklı aleyhine tazminat ve para cezasına hükmedilmesi için talep şartı aranmaz ise de; İİK'nun 168/4. maddesi gereğince kambiyo senetlerine mahsus haciz yolu ile yapılan icra takibinde imzaya itirazın (5) günlük süre içinde icra mahkemesine yapılması zorunludur. Bu süre, hak düşürücü süre niteliğinde olup mahkemece re'sen gözetilmelidir.
 
 …
@@ -31,6 +33,8 @@ SONUÇ : Borçlunun temyiz itirazlarının yukarıda açıklanan nedenlerle redd
 
 ## Yargıtay 12. HD 2015/27641 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/405211700)
+
 Sair temyiz itirazları yerinde değil ise de;Alacaklı tarafından borçlular aleyhine çeke dayalı olarak kambiyo senetlerine mahsus haciz yoluyla takip başlatıldığı, örnek 10 numaralı ödeme emrinin tebliği üzerine borçlular ... ve ... Ltd. Şti.'nin, yasal süre içerisinde icra mahkemesine başvurarak imza itirazında bulundukları, mahkemece, borçlu şirket yetkilisi ...'nun imza örnekleri ile yaptırılan bilirikişi incelemesi neticesinde imza itirazının kabulüne ve takibin muteriz borçlular yönünden durdurulmasına karar verildiği anlaşılmaktadır.6098 sayılı Türk Borçlar Kanunu'nun 551. maddesinin 1. fıkrasında; “Ticari vekil, bir ticari işletme sahibinin, kendisine ticari temsilcilik yetkisi vermeksizin, işletmesini yönetmek veya işletmesinin bazı işlerini yürütmek için yetkilendirdiği kişidir” hükmü, aynı maddenin 2. fıkrasında ise; “Bu yetki, işletmenin alışılmış bütün işlemlerini kapsar.
 Ancak, ticari vekil açıkça yetkili kılınmadıkça, ödünç olarak para veya benzerlerini alamaz, kambiyo taahhüdünde bulunamaz, dava açamaz ve açılmış davayı takip edemez” hükmü yer almaktadır.Somut olayda; takip dayanağı çekin itiraz eden borçlu ... tarafından 30.9.2014 tarihinde keşide edildiği, diğer borçlu şirketin ise beşinci ciranta olduğu, şirket yetkilisinin ... olduğu hususunun ihtilafsız olduğu, imza incelemesine ilişkin olarak bilirkişi tarafından düzenlenen 06.3.2015 tarihli raporda, itiraza konu imzanın borçlu şirket yetkilisi ...'ya ait olmadığı belirtilmiş ise de; borçlu şirket yetkilisi ...'nun, ... 9. Noterliği'nce düzenlenen 04.7.2013 tarih ve 008990 yevmiye numaralı vekaletname ile ... ve ...'ı münferit imzaları ile borçlu şirketi temsilen vekil tayin ettiği, söz konusu vekaletnamenin incelenmesinde; vekil kılınan kişilerin ticari vekil niteliğinde oldukları ve kendilerine açıkça çek keşide etme yetkisinin de verilmiş olduğu, alacaklı vekilinin 13.02.2015 tarihli beyan dilekçesi ile, muteriz borçlular tarafından vekalet verilmiş olan ... yönünden de imza incelemesi yapılmasını istediği görülmektedir.
 
@@ -38,9 +42,13 @@ O halde, mahkeme kararı, muteriz borçlu ... tarafından kendi adına verilmiş
 
 ## Yargıtay 12. HD 2015/27383 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/404265900)
+
 Alacaklı tarafından 6 adet bonoya dayalı olarak kambiyo senetlerine mahsus haciz yoluyla icra takibine başlanıldığı, örnek 10 numaralı ödeme emri tebliği üzerine borçlunun yasal sürede icra mahkemesine yaptığı başvuruda imza itirazı ile takibin iptalini istediği ,mahkemece itirazın reddine karar verildiği anlaşılmıştır.İcra mahkemesinin 27.01.2015 tarihli duruşmasında alacaklı asilin takibe konu senetlerden 05.02.2013 vade tarihli 10.08.2012 düzenleme tarihli 30.000,00 TL bedelli bono altındaki imzanın borçluya ait olmadığını kabul ettiğinden bu bono yönünden imza itirazının kabulüne karar verilmesi gerekirken istemin tümden reddi isabetsiz olup bozmayı gerektirmiştir.SONUÇ: Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428.
 
 ## Yargıtay 12. HD 2015/27017 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/403106100)
 
 Sair temyiz itirazları yerinde değil ise de;Alacaklı tarafından çeke dayalı olarak kambiyo senetlerine özgü haciz yoluyla başlatılan takibe karşı, borçluların, dayanak çekte yer alan keşideci imzasının murise ait olmadığını ve çekin murisin ölümünden sonra tanzim edildiğini ileri sürerek imzaya ve borca itiraz ettikleri, mahkemece yaptırılan bilirkişi incelemesi ile imzanın borçluların murisi ...'a ait olduğunun tespit edilmesi nedeniyle davanın reddine ve borçlular aleyhine tazminata hükmedildiği anlaşılmaktadır.İİK'nun 170/b maddesi delaletiyle aynı Kanun'un 67/3. maddesinde; "İtiraz eden veli, vasi veya mirasçı ise, borçlu hakkında tazminat hükmolunması kötüniyetin sübutuna bağlıdır" hükmü yer almaktadır.Öte yandan İİK'nun 170/3. maddesinin 4 üncü cümlesine göre de; "İnkar edilen imzanın borçluya ait olduğu anlaşılırsa ve itiraz ile birlikte takip ikinci fıkraya göre durdurulmuşsa, borçlu ... inkar tazminatına ve ... para cezasına mahkûm edilir ve itiraz reddedilir."Somut olayda imza itirazında bulunan mirasçılar olup, kötüniyetle imza itirazında bulundukları saptanmadığı gibi, mahkemece takibin de durdurulmadığı anlaşılmaktadır.
 
@@ -48,13 +56,19 @@ O halde, mahkemece İİK'nun 170/b maddesinin yollamasıyla aynı Kanun'un 67/3 
 
 ## Yargıtay 12. HD 2015/26961 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/403017900)
+
 Alacaklı tarafından bonoya dayalı olarak kambiyo senetlerine mahsus haciz yolu ile icra takibine başlandığı örnek 10 numaralı ödeme emrinin borçluya 26.03.2014 tarihinde tebliğ edildiği, borçlunun 18.04.2014 tarihinde icra mahkemesine yaptığı başvuruda kendisine ödeme emri tebliğ edilmediğini ileri sürerek, bonodaki keşdeci imzasına itiraz ettiği, mahkemece itirazın kabulüne karar verildiği anlaşılmıştır. İİK'nun 168/4. maddesi uyarınca imzaya itirazın ödeme emri tebliğinden itibaren yasal 5 günlük sürede yapılması zorunludur.Somut olayda borçluya ödeme emri 26.03.2014 tarihinde tebliğ edildiğine göre borçlunun 18.04.2014 tarihinde icra mahkemesine yaptığı imzaya itiraz İİK'nun 168/4. maddelerinde öngörülen yasal süreden sonradır.O halde mahkemece itirazın süresinde olup olmadığı değerlendirilmeksizin esasının incelenerek yazılı şekilde hüküm tesisi isabetsizdir.SONUÇ :Alacaklının temyiz itarazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428.
 
 ## Yargıtay 12. HD 2015/26745 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/402672800)
+
 Alacaklı tarafından borçlu aleyhinde başlatılan kambiyo senetlerine özgü haciz yolu ile takipte, şikayetçi borçlunun icra mahkemesine yaptığı başvuruda ödeme emri tebliatının usulsüz olduğunu, tebliğ tarihinin öğrenme tarihi olarak düzeltilmesi şikayeti ile birlikte borca ve imzaya itirazda bulunduğu görülmektedir.Mahkemenin öncelikle ödeme emri tebligatı usulsüzlüğü şikayetini incelemesi, tebligatın usulsüz olduğu ve öğrenme tarihine göre İİK'nun 16. maddesinin birinci fıkrasına göre süresinde şikayet yapıldığını tespit etmesi halinde tebliğ tarihinin öğrenme tarihi olarak düzeltilmesi ve öğrenme tarihine göre İİK'nun 168/5 fıkrasında yazılı 5 günlük itiraz süresi içinde borca ve imzaya itirazda bulunulmuş ise bu itirazların incelenmesi ödeme emri tebligatının usulüne uygun olduğu kanısına varılması durumunda anılan maddede yazılı 5 günlük itiraz süresi dolduğundan istemin süreden reddine karar verilmesi gerekirken ödeme emri tebligatının usulsüz olduğuna yönelik şikayet incelenmeksizin işin esasına girilip yazılı şekilde karar verilmesi isabetsizdir.SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428.
 
 ## Yargıtay 12. HD 2015/26575 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/402279300)
 
 Alacaklı tarafından borçlu aleyhine çeke dayalı olarak kambiyo senetlerine mahsus haciz yoluyla takip başlatıldığı, örnek 10 numaralı ödeme emrinin tebliği üzerine borçlunun yasal 5 günlük süre içerisinde icra mahkemesine başvurarak sair itirazları ile birlikte imza itirazında da bulunduğu; mahkemece, Adli Tıp Kurumu tarafından düzenlenen 25.9.2014 tarihli raporun hükme esas alınarak takibin durdurulmasına karar verildiği anlaşılmaktadır.İtiraza konu imza üzerinde yapılan incelemeye ilişkin olarak Adli Tıp Kurumu Başkanlığı Fizik İhtisas Dairesi Adli Belge İnceleme Şubesi tarafından düzenlenen 25.9.2014 tarihli raporda, inceleme konusu çekte borçlu ... adına atılı keşideci imzası ile adı geçenin mukayese imzaları arasında, tersim biçimi, işleklik derecesi, alışkanlıklar, istif, eğim, doğrultu, seyir, hız ve baskı derecesi bakımından aynı elden çıktıklarını gösterir yeterlilik ve nitelikte bulgu saptanmadığının belirtildiği, söz konusu raporun alacaklı vekiline 21.10.2104 tarihli duruşma sırasında tebliği üzerine anılan vekilin ek rapor alınması gerektiğini ileri sürerek rapora itiraz ettiği görülmüştür.
 Bu hali ile, Adli Tıp Kurumu'ndan alınan rapor, imzanın borçlunun eli ürünü olup olmadığı hususunda net bir görüş bildirmemektedir.İmza itirazında, imzanın borçluya ait olduğunu ispat külfeti, takibe başlayarak imzanın borçluya ait olduğunu iddia eden alacaklıya aittir (HGK'nun 26.04.2006 tarih ve 2006/12-259 E., 2006/231 K. sayılı kararı).Öte yandan, raporun, Adli Tıp Kurumu'ndan alınmış ve heyetçe düzenlenmiş olması yerleşik Yargıtay içtihatlarına göre ona üstünlük sağlamayacağından salt bu rapora itibar edilerek sonuca gidilemez. Zira Adli Tıp Kurumu Fizik İhtisas Dairesinin imza incelemesinde son merci olarak kabulü hususunda yasal bir düzenleme bulunmamaktadır (Hukuk Genel Kurulunun 07.10.2009 tarih ve 2009/12-282 sayılı kararı).Bu durumda mahkemece, ispat yükünün alacaklıda olduğu kuralı gözetilerek uzman bilirkişilerden oluşturulacak kuruldan yeniden rapor alınarak sonucuna göre karar verilmesi gerekirken, kesin kanaat içermeyen ve dolayısıyla uyuşmazlığa çözüm getirecek nitelikte olmayan rapor hükme esas alınıp, yorumlanarak borçlunun imzaya itirazının kabulüne karar verilmesi doğru değildir.
@@ -62,6 +76,8 @@ Bu hali ile, Adli Tıp Kurumu'ndan alınan rapor, imzanın borçlunun eli ürün
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2015/26565 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/402202600)
 
 Alacaklı tarafından borçlular hakkında başlatılan çeke dayanan kambiyo senetlerine mahsus haciz yoluyla icra takibinde keşideci borçlu ... Ltd. Şti., takip konusu senetteki imzanın şirket yetkilisi ...'a ait olmadığını ileri sürerek imzaya itiraz etmiş, mahkemece, imza itirazının kabulü ile borçlu hakkındaki takibin durdurulmasına karar verilmiştir.Somut olayda, 25.8.2011 keşide tarihli çeke dayalı olarak yapılan takipte, muteriz borçlu şirketi temsilen yetkilisi ... tarafından, ... 1. Noterliği'nin 07.9.2007 tarih ve 21733 yevmiye numaralı vekaletnamesi ile ..., ... ve ...'a münferiden imza yetkisi ile çek düzenlemeyi de içeren vekaletname verildiği, bu vekaletnamenin ... yönünden ... 6. Noterliği'nin 21.4.2009 tarih ve 8127 yevmiye numaralı azilnamesiyle geri alındığı, mahkemece çekteki keşideci imzası üzerinde şirket yetkilisi olduğu hususunda ihtilaf bulunmayan ... ve adı geçen tarafından verilen vekalet ile şirket adına çek düzenleme yetkisi bulunan ... ve ... yönünden imza incelemesi yaptırılarak imzanın adı geçenlere ait olmadığının tespit edildiği ancak diğer yetkili ... yönünden, çekin keşide tarihinde azledilmiş olması ve bu azlin muhatap banka olan ...
 Bankası'na bildirilmiş olması nedeniyle şirket adına çek imzalama yetkisi olmadığından ... yönünden imza incelemesi yapılmasına gerek duyulmadan borçlunun imza itirazının kabulüne karar verildiği görülmektedir.Çekin keşide tarihi itibariyle uygulanması gereken 6102 sayılı TTK'nun ticaret sicilinde tescil ve ilanın 3. kişilere etkisini düzenleyen 36. maddesinin son fıkrasına göre, tescili zorunlu olduğu hâlde tescil edilmemiş veya tescil edilip de ilanı zorunlu iken ilan olunmamış bir husus, ancak bunu bildikleri veya bilmeleri gerektiği ispat edildiği takdirde, üçüncü kişilere karşı ileri sürülebilir.Her ne kadar mahkemece, vekil ... yönünden, keşide tarihi itibariyle azledilmiş olması ve bu hususun muhatap bankaca bilinmesi nedeniyle imzasının borçlu şirketi bağlamayacağı belirtilmiş ise de;
@@ -71,6 +87,8 @@ SONUÇ : Alacaklının karar düzeltme isteminin kısmen kabulü ile Dairemizin 
 
 ## Yargıtay 12. HD 2015/20690 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/169964200)
+
 Bu durumda mahkemece, ispat yükünün alacaklıda olduğu kuralı gözetilerek uzman bilirkişilerden oluşturulacak kuruldan yeniden rapor alınarak sonucuna göre karar verilmesi gerekirken, kesin kanaat içermeyen ve dolayısıyla uyuşmazlığa çözüm getirecek nitelikte olmayan rapor hükme esas alınıp, yorumlanarak borçlunun imzaya itirazının kabulüne karar verilmesi doğru değildir.
 
 Öte yandan, imzaya itirazın kabul edilmesi halinde de, İİK.nun 170/3. maddesi uyarınca, takibin “iptaline” değil “durdurulmasına” karar verilmesi gerektiği gibi; somut olayda olduğu şekilde, senedi ciro yoluyla iktisap eden alacaklının, senetteki imzanın keşidecinin eli ürünü olup olmadığını bilebilecek konumda olmadığı ve dolayısıyla alacaklının kötü niyetli veya ağır kusurlu olduğunun tespit edilemediği durumlarda alacaklı aleyhine tazminat ve para cezasına hükmedilmemesi gerekmektedir.
@@ -78,6 +96,8 @@ Bu durumda mahkemece, ispat yükünün alacaklıda olduğu kuralı gözetilerek 
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2015/17286 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/178662600)
 
 Kambiyo senetlerine dayalı olarak başlatılan takiplerde imzaya itiraz İİK. nun 170. maddesinde düzenlenmiş olup, icra mahkemesince bu maddeye göre imzanın borçluya ait olup olmadığı yöntemince incelenerek, sonucuna göre imzaya itirazın reddine ya da kabulüne karar verilir. Önemli olan imzanın borçluya aidiyeti hususu olup, senet üzerindeki yazıların borçlunun eli ürünü olmasının, imzaya itiraz açısından hiçbir önemi yoktur. Bir diğer anlatımla icra mahkemesinde değerlendirilecek olan husus yalnızca imza olup, senet üzerinde yer alan yazıların aidiyeti ancak genel mahkemede tartışma konusu yapılabilir.
 
@@ -87,6 +107,8 @@ SONUÇ : Borçlu ....'nin temyiz itirazlarının kabulü ile mahkeme kararının
 
 ## Yargıtay 12. HD 2015/16889 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/177987300)
+
 Kambiyo senetlerine mahsus haciz yoluyla takipte imzaya itiraz, İİK.nun 170.maddesinde düzenlenmiş olup, borçlu, senet altındaki imzanın kendisine ait olmadığını iddia ediyor ise, bu itirazını İİK. nun 168/4.maddesi uyarınca ödeme emrinin tebliğinden itibaren 5 günlük sürede icra mahkemesine bildirmelidir.
 
 …
@@ -95,15 +117,21 @@ O halde; HMK.'nın 114.maddesi ve HGK.'nın 2006/9-280Es, 2006/319 Ka. Sayılı 
 
 ## Yargıtay 12. HD 2015/16745 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/177567100)
+
 Somut olayda takibe konu çekin keşide tarihi 05.09.2012 olduğu dikkate alındığında yetkili ... yönünden de İİK.nun 170/3. maddesinin göndermesiyle uygulanması gereken aynı kanunun 68/a maddesinin 4. fıkrası uyarınca imza incelemesi yapılarak sonuca gidilmesi gerekirken sadece borçlu şirketin diğer yetkilisi yönünden yaptırılan imza incelemesi sonucuna göre imza itirazının kabulüne karar verilmesi isabetsizdir.
 
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2015/11567 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/398849900)
+
 Kambiyo senetlerine mahsus haciz yolu ile yapılan takipte borçlu imza itirazında bulunmuştur. Borçluya ödeme emri 24.04.2014 tarihinde tebliğ edildiği, imza itirazının da İİK 168. maddesi uyarınca yasal 5 günlük süre içinde 28.04.2014 tarihinde yapılmış olduğunun anlaşılmış olmasına, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun mahkeme kararının İİK.nun 366. ve HUMK.nun 438.
 
 ## Yargıtay 12. HD 2015/11468 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/399206100)
 
 Alacaklı tarafından çeke dayalı olarak kambiyo senetlerine mahsus haciz yoluyla icra takibine başlandığı, örnek 10 numaralı ödeme emrinin tebliği üzerine borçlular yasal sürede icra mahkemesine başvurarak senetteki lehtar imzasının ...'a ait olmadığını ileri sürerek imza itirazında bulundukları, mahkemece davanın kabulüne karar verildiği anlaşılmaktadır.Takip tarihi itibariyle yürürlükte olan 6102 sayılı Türk Ticaret Kanunu'nun 677. maddesi hükmü gereğince; “Bir poliçe, poliçe ile borçlanmaya ehil olmayan kişilerin imzasını, sahte imzaları, hayali kişilerin imzalarını veya imzalayan ya da adlarına imzalanmış olan kişileri herhangi bir sebeple bağlamayan imzaları içerirse, diğer imzaların geçerliliği bundan etkilenmez.”Anılan hükme göre, ticari senetteki geçersiz imza sadece kendisi yönünden hükümsüzlük sonucu doğurur. Senetteki her imza diğerlerinden bağımsız olarak sadece imza sahibini bağlar. İmzaların bağımsızlığı ilkesi, poliçeye atılı her geçerli imzanın (keşidecinin, cirantanın, avalistin, kabul eden muhatabın imzası gibi) sahibini bağladığını, geçersiz imzaların sahiplerinin sorumlu tutulmamasına rağmen poliçenin geçerliliğini ortadan kaldırmadığını ifade eder.
 Geçerli imzaların sahipleri, başkasının imzasının geçersiz olduğunu ileri sürerek kambiyo sorumluluğundan kurtulamazlar. Geçersiz bir imza sahibini bağlamaz ise de, ciro zincirini de koparmaz.Poliçeler bakımından getirilmiş olan bu ilke 6762 sayılı TTK'nun 818/1-c maddesi yollamasıyla çekler hakkında da uygulanır.Keşideci borçlu ... iyiniyetli hamil olan takip alacaklısına borcu ödediğini İİK. 169/a maddesi kapsamında bir belge ile ispatlayamadığı gibi imzaların istiklali prensibi gereği lehtarın ciro imzasının lehtara ait olmamasının keşideci borçluyu sorumluluktan kurtarmayacağından mahkemece, adı geçen borçlunun itirazının reddi yerine kabulü doğru değil ise de bu husus temyize konu edilmediğinden bozma nedeni yapılamamıştır.İİK.nun 170/son maddesinde; borçlunun imzaya itirazının kabulü halinde senedi takibe koymada kötüniyeti veya ağır kusuru bulunduğu takdirde alacaklının alacağın yüzde yirmisinden aşağı olmamak üzere tazminatla sorumlu olacağı hüküm altına alınmıştır.
@@ -147,6 +175,8 @@ HD'nin güncel ve yerleşik içtihatları uyarınca, Faktoring İşlemlerinde Uy
 
 ## İstanbul BAM 44. HD 2026/688 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208862400)
+
 İLK DERECE MAHKEMESİ KARARI:İlk Derece Mahkemesin kararıyla;...Davacımızda zaten icra takibine konu edilen senetler sebebiyle davalı tarafa borçlu olduğunu, önceden aldığı bu borcu ödemek için ve senet bedellerine karşı bu paraları ödediğini iddia etmektedir. Ortada icra takibine konan 8 senet, bu senetlerin vade tarihlerine uyumlu olarak yapılan ve tam senet bedellerine eşit bir ödeme söz konusu olup; artık bu ödemelerin icra takibine konu senetlere ilişkin olmadığının; taraflar arasındaki 2. ve 3.
 
 …
@@ -161,6 +191,8 @@ Madde deki karine dikkate alınarak davacının ödeme iddiasını ispatlayıp i
 İstanbul Anadolu 7. Asliye Ticaret Mahkemesi'nin 25/12/2023 tarih, 2023/366 E. 2023/940 K. Sayılı Kararının 6100 Sayılı HMK'nın 353/1-a-6. maddesi gereğince KALDIRILMASINA …
 
 ## Adana BAM 9. HD 2026/597 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200297700)
 
 Davacı vekili dava dilekçesinde özetle; davacı hakkında alacaklı ... tarafından ... İcra Müdürlüğünün ..., ... Esas, ...
 

@@ -28,6 +28,8 @@ Başvurucular, Bakanlık görüşüne karşı beyanında, dava açan üç grubun
 
 ## Danıştay İDDK 2015/3346 E., 2015/3526 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/165303800)
+
 Danıştay Altıncı Dairesinin 08/06/2015 günlü, E:2014/10172, K:2015/3832 sayılı kararının, temyizen incelenerek bozulması, davacı tarafından istenilmektedir.
 
 …
@@ -171,6 +173,8 @@ TMMOB Şehir Plancıları Odası (Ankara Şubesinin); imar planlarının mevzuat
 
 ## Danıştay 6. D. 2022/885 E., 2025/5153 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194831400)
+
 Temyize konu kararda; dava dosyasında bulunan bilgi ve belgeler ile mahallinde yaptırılan keşif ve bilirkişi incelemesi sonucunda düzenlenen bilirkişi raporunun birlikte değerlendirilmesinden, her ne kadar davalı idare tarafından dava konusu plan değişikliği sonrasında alanda bulunan sağlık tesis alanının 10.000 m2 kısmı... tarih ve ... sayılı meclis kararı ile eğitim alanı olarak, ... tarih ve ... sayılı Meclis kararı ile de Mahkemeye sunulan bilirkişi raporuna istinaden ... ada, ... parsel sayılı, konut alanında kalan taşınmazın bir kısmı Sosyal Tesis Alanı olarak ayrılmış ise de, yapılan plan değişikliğinin revizyon imar planı olarak belirtilmesine rağmen aslında parsel bazlı ve yoğunluk artıran bir plan değişikliği niteliğinde olduğu, buna rağmen gerekli sosyal donatı ihtiyacı hesaplanmadan parsel bazlı yoğunluk artışı yapıldığı anlaşıldığından, ... parsel sayılı taşınmaza ilişkin ... tarihli ve ... sayılı belediye meclis kararıyla kabul edilen 1/1000 ölçekli revizyon uygulama imar planı değişikliğinin imar mevzuatına, şehircilik ilke ve esaslarına aykırı olduğu sonucuna varılmıştır.
 
 …
@@ -182,6 +186,8 @@ Mekansal Planlar Yönetmeliği'nin 31. maddesinin yukarıda yer verilen 4. fıkr
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü …
 
 ## Danıştay 6. D. 2022/864 E., 2025/5152 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194831300)
 
 Sivas İli, ... Mahallesi, ... ada,... parsel sayılı taşınmazın hissedarı olan davacı tarafından, söz konusu taşınmazın komşuluğunda bulunan ... parsel sayılı taşınmaza ilişkin ... tarih ve ... sayılı Sivas Belediye Meclis kararıyla kabul edilen 1/1000 ölçekli uygulama imar planı değişikliğinin iptali istemiyle yapılan başvurunun zımnen reddine ilişkin işlemin iptaline karar verilmesi istenilmiştir.
 

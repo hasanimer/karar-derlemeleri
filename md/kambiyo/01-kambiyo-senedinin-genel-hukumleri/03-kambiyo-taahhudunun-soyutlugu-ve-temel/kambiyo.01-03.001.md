@@ -33,6 +33,8 @@ Bu sebeplerle, 6087 sayılı Kanunun 8. maddesinin üçüncü fıkrasının ikin
 
 ## Yargıtay HGK 2024/444 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1087929100)
+
 2\.
 
 …
@@ -51,6 +53,8 @@ Türk hukuk öğretisinde kambiyo senetlerinin içerdiği hakkın doğumu konusu
 
 ## Yargıtay HGK 2022/1036 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/794740200)
+
 Davacı vekili dava dilekçesinde; davalı tarafından Büyükçekmece 2.
 
 …
@@ -68,6 +72,8 @@ Bu genel açıklamadan sonra, hemen belirtmelidir ki, bono; ödeme vaadi niteli�
 Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6217 sayılı Kanun’un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2021/1426 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/729437600)
 
 Davacı vekili; davalının, müvekkilinin üçte bir hissedar olduğu taşınmazın bir kısmını almak istediğini, buna ilişkin olarak 31.08.1995 ve 15.03.1999 tarihli haricî satış sözleşmeleri imzaladıklarını, davalının daha sonra satış sözleşmesinden cayılması ihtimaline binaen cezaî şart düzenlemek amacıyla müvekkiline bir kağıt imzalattığını, akabinde ise senede dayalı olarak icra takibi başlattığını, davacının okuma yazma bilmemesinden faydalanılarak hile ile senet imzalatıldığını, bu durumun ödeme emrinin tebliği ile öğrenildiğini ileri sürerek senet ve icra takibi nedeniyle borçlu olmadığının tespitine, kötü niyetli icra takibi yapan davalıdan alacağın %40’ı oranında tazminatın tahsiline karar verilmesini talep etmiştir.
 
@@ -89,6 +95,8 @@ Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarı
 
 ## Yargıtay HGK 2021/1181 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/715930600)
+
 Davacı vekili dava dilekçesinde; müvekkili şirketin inşa ettiği Kandilli Hasbahçe Evlerinde bulunan 9, 20 ve 21 nolu üç adet villanın satışı konusunda davalı ... ile 29.12.2004 tarihli üç ayrı sözleşme imzalandığını, sözleşmelerin 4. maddesi uyarınca taşınmazların davalı ...'a şap, sıva aşamasında kabası bitmiş olarak teslim edilmesine ve 30.12.2004 tarihinde tapularının devredilmesine rağmen, sözleşmelerin 14. maddesine göre iskân ruhsatının teminatı olarak davalıya verilen her biri 50.000USD değerinde toplam 150.000USD bedelli teminat senetleri için diğer davalı ... Dekorasyon San. ve Tic.
 
 …
@@ -104,6 +112,8 @@ Ancak kural olarak kambiyo senedinin teminat olarak verilmesi senedin doğrudan 
 Yukarıda III-B maddesinde açıklanan nedenlerle davacı vekilinin temyiz itirazlarının reddi ile direnme kararının ONANMASINA …
 
 ## Yargıtay HGK 2021/1051 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/720099300)
 
 Davacılar vekili; davalılar murisi ...'ın 2005 yılı Aralık ayından vefat ettiği tarihe kadar dava dışı...nk hesabından toplam 700.000TL bedelli üç adet hatır çeki verdiğini,...’ın vefatından sonra ise ...’a olan borçların ödenmesi konusunda 11.11.2010 tarihli protokol imzalandığını, protokol gereğince davacılar murisi adına kayıtlı taşınmazın 600.000TL değerinde kabul edilerek alacaklı ... devir edilerek hatır çeklerinin geri alındığını, murisin kefil olarak 600.000TL ödeme yapmasıyla alacaklının haklarına halef olduğunu ileri sürerek 600.000TL'nin taşınmazın devredildiği tarihten itibaren faiziyle birlikte davalılardan müteselsilen tahsiline karar verilmesini talep etmiştir.
 
@@ -123,11 +133,15 @@ Sonuç olarak hükmün yukarıda açıklanan nedenlerle değişik gerekçeyle bo
 
 ## Yargıtay HGK 2021/824 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685378800)
+
 Bir “teminat bonosu”ndan söz edilebilmesi için, ya bonoyu düzenleyen kişinin temel ilişkiden kaynaklanan ediminin (cezai şart öngörülen durumlar dışında) doğrudan doğruya belirli bir para borcunun ödenmesi olmaması yani paradan başka bir edim olması, ya da alacaklının uğrayacağı muhtemel zararları güvenceye bağlamak amacı ile bonoyu vermiş olması gerekir. Öğretide verilen örneklerde, örneğin bir müteahhidin inşaatı zamanında bitirememesi durumunda ödemek zorunda kalacağı cezai şart karşılığında verdiği bono bir teminat bonosu olduğu gibi, satın alınıp, bedeli ödenmekle birlikte tapuda henüz devri yapılmadığı için satın alan kişinin adına tescil edilemeyen bir taşınmazın bedeline ilişkin olarak düzenlenip alıcıya verilen ve devir gerçekleştikten sonra karşılıksız kalacağı öngörülen bir bono da bu niteliktedir. Aynı şekilde, kiracının, kiralanana vereceği muhtemel zararların teminatı olarak kiralayana verdiği bono da bu anlamda bir teminat bonosudur (Türk, A.: Kambiyo Senedi Borçlusu Tarafından Açılan Bedelsizliğe ve Hükümsüzlüğe Dayalı Menfi Tespit Davalarının Gösterdiği Özellikler, ... Eylül Üniversitesi Hukuk Fakültesi Dergisi, Yıl 2005, Cilt 7, s. 329, 330).
 
 Bir borç ilişkisi gereği taraflardan biri lehine bir para alacağı doğacağı kesin ise ve bu sözleşmede doğacak alacakların tahsili için bir kambiyo senedi verileceği öngörülmüş ise bu kambiyo senedinin teknik anlamda teminat gayesiyle değil, ifa uğruna (ifa amacıyla) verildiğinin kabulü gerekir. Çoğu hâlde, alacaklı, temel ilişkiden doğan alacağının ifası uğruna, kambiyo senedine dayalı alacağın takibi daha kolay olduğu için (İİK m. 167 vd.) ya da senedi iskonto ettirerek vadeden önce alacağına kavuşmak olanağını elde etmek için borçludan bir kambiyo senedi vermesini ister. Bu senet ifa uğruna, temel borcun ifasını teminen düzenlenmiş olduğundan, alacaklı öncelikle bu senede dayanarak icra takibi yapmak isteyecektir. Teminat senedi verilmesi durumunda ise, ya temel ilişkide bir alacağın doğup doğmadığı kesin değildir, ya da senedi düzenleyen kişinin borcu, paradan başka bir edimdir (Türk, s. 328-329).
 
 ## Yargıtay HGK 2019/416 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/512387700)
 
 Yerel Mahkemece;
 Yargıtay’ın yerleşik içtihatları ve görüşüne göre, bir senedin teminat senedi vasfını taşıyabilmesi için ya senet üzerinde neden teminat verildiği ayrıntılı olarak belirtileceği ya da ayrı bir belge ile söz konusu senedin teminat senedi olduğunun belirleneceği, aksi hâlde senedin teminat senedi vasfını taşımayacağı, bu nedenledir ki; teminat senedi vasfını taşımayan senedin bono niteliğinde olacağı ve kambiyo senetlerine özgü haciz yolu ile takip konusu edilebileceği, senette ya da başka bir belge ile teminatın ne için verildiğinin belirlenmesi durumunda teminat senedinin kambiyo senetlerine özgü haciz yolu ile icra takibine konu edilemeyeceği, genel haciz yolu ile takip yapılabileceği ya da bir alacak davasına konu edilebileceği, somut olayda takip dayanağı belgenin kambiyo senedi vasfında olduğu, takip alacaklısı ve takip borçlusu arasında ipotekli bir borç ilişkisi mevcut bulunsa da alacaklının tahsilde tekerrüre meydan vermemek kaydı ile isterse bonoyu kambiyo senetlerine mahsus takip yolu ile takipte icra takibine konu edebileceği veya ipoteğin paraya çevrilmesi yolu ile icra takibi başlatabileceği, aradaki kredi borcu ilişkisinin münhasıran takip dayanağı belgeyi kambiyo
@@ -144,6 +158,8 @@ Bu çerçevede belirlilik (muayyenlik) kambiyo senetlerinin temel unsurlarından
 Davanın niteliğinin ne olduğunun tespitinde bakmamız gereken öncelikli düzenleme 6100 sayılı HMK'nın 119. maddesidir. Bu maddede “Dayanılan hukuki sebepler” ve “Açık bir şekilde talep sonucu”nu göstermek ödevi davacıya yüklenmiştir. Davacı, dilekçesinde “tarafımıza gönderilen ödeme emrinin iptal edilip ÖRNEK-7 form gönderilmesine karar verilmesini ilgili yasa maddeleri ışığında talep etmekteyiz,...İİK-170/a-2 madde ve fıkraları uyarınca İVEDİLİKLE ilintili icra dosyasının ve tarafımıza gönderilen ödeme emrinin iptaline karar verilmesini ilgili yasa maddeleri ışığında talep etmekteyiz... duruşmasız evrak üzerinden incelenerek ...yokluğumda karar verilmesini talep etmekteyiz” demektedir.
 
 ## Yargıtay HGK 2018/771 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/403431900)
 
 Davalı vekili cevabında, davanın reddi gerektiğini savunmuştur.
 
@@ -165,6 +181,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalı ... vekilinin temyiz itirazlar�
 
 ## Yargıtay HGK 2015/1342 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/115704000)
+
 Dava, itirazın iptali ve icra inkar tazminatı istemine ilişkindir.
 
 Davacı vekili, müvekkilinin davalıya hırdavat malzemesi sattığını, davalının bakiye borcunu ödememesi üzerine 14.771,00 TL alacağın tahsili için yapılan icra takibinin davalının haksız itirazı nedeniyle durduğunu, davalının itirazından sonra borcuna mahsuben 500 TL nakit ve 29.10.2010 keşide tarihli 7.662,92 TL bedelli çek verdiğini ileri sürerek davalının 14.271,00 TL'ye itirazının iptaline, % 40 tazminata karar verilmesini talep ve dava etmiştir.
@@ -181,6 +199,8 @@ Kural olarak, mevcut bir borç için kambiyo taahhüde bulunulması tecdit (yeni
 Somut olayda, takip borçlusu/davalı mevcut bir borç (icra takibine konu borç) için, yenileme (tecdit) olmayacak şekilde bir kambiyo taahhüde bulunmuş ve çek niteliğindeki bu senedi itirazın iptali davasından önce alacaklıya vermiştir. Davalı çekin ileri tarihli olduğunu ve bu sebeple itirazın iptali davasının açılmasından sonra ödenebilecek nitelikte olduğunu ve zamanında (davadan sonra) ödendiğini savunmuştur. Çek bedelinin davası açılmasından sonra ödendiği taraflar arasında uyuşmazlık konusu değildir.
 
 ## Yargıtay HGK 2015/1159 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/113446400)
 
 Davalı vekili cevabında, davacı ile davalı arasında herhangi bir hukuki ilişkinin mevcut olmadığını, davacı tarafa herhangi bir borcun bulunmadığını belirterek, davanın reddini savunmuştur.
 
@@ -199,6 +219,8 @@ Bu itibarla, taraflar arasında ticari bir temel ilişki bulunmadığı davacı 
 S O N U Ç : Davacı vekilinin temyiz itirazlarının reddi ile direnme kararının yukarıda açıklanan değişik gerekçelerle ONANMASINA …
 
 ## Yargıtay HGK 2007/183 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16601900)
 
 Davalı, dava konusu bononun teminat olarak 3. şahsa verilmiş bono olduğunu savunarak davanın reddini dilemiştir.
 
@@ -222,6 +244,8 @@ SONUÇ: Davalı vekilinin temyiz itirazlarının kabulü ile, direnme kararını
 
 ## Yargıtay 11. HD 2025/7770 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199871700)
+
 Davacı vekili dava dilekçesinde; müvekkilinin 01.02.2007 tarihinde davalılara 30.09.2007 tarihinde geri ödenmek üzere 250.000,00 TL borç para verdiğini, davalıların aldıkları borç karşılığında müvekkiline 30.09.2007 ödeme günlü, 250.000,00 TL bedelli bonoyu imzalayarak verdiğini, ancak borcun vadesinde ödenmediğini, senet borçlularının bonoyu ödeyemediklerini belirterek müvekkilinden birkaç kere süre aldıklarını, müvekkilinin davalıların arsasına yapacağı inşaat nedeniyle davalıları icraya vermeyip bir müddet beklemek zorunda kaldığını, 30.09.2007 ödeme günlü, 250.000,00 TL bedelli bononun ... 2. İcra Müdürlüğü'nün 2014/...
 
 …
@@ -241,6 +265,8 @@ HMK'nın 33. maddesinde, hâkimin, Türk hukukunu resen uygulayacağı düzenlen
 VI. SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin temyiz itirazlarının REDDİNE, (2) numaralı bentte açıklanan nedenlerle Bölge Adliye Mahkemesi kararının HMK'nın 370/4 hükmü uyarınca re'sen gerekçesi DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 12. HD 2025/7026 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182269900)
 
 Dosyalar kapsamına göre, alacaklı ... tarafından yapılan şikâyetler üzerine borçlu sanık hakkında taahhüdü ihlâl suçundan açılan davalarda farklı icra dosyalarından verilen her bir taahhüdün ayrı bonolara ilişkin olması nedeniyle, ayrı ayrı her bir taahhüt için sanığın 3 aya kadar tazyik hapsiyle cezalandırılmasına karar verilmiş ise de, somut olayda sanığın alacaklıya borçları nedeniyle tanzim tarihleri ve ödeme tarihleri farklı olan ayrı ayrı bonolar düzenleyerek verdiği, bonoların düzenlenme tarihlerinin yakın olduğu, her bono için ayrı ayrı 08.02.2024 tarihinde icra takipleri başlatıldığı ve başlatılan icra takiplerine ilişkin dosyalarda borçlu sanığa aynı tarihli taahhütnameler imzalatıldığı, her ne kadar bonolarda mücerretlik ilkesi geçerli ise de, 2004 sayılı Kanun’un “Borçlunun ödeme şartını ihlâli halinde ceza” başlıklı 340. maddesinin "111 inci madde mucibince veya alacaklının muvafakati ile icra dairesinde kararlaştırılan borcu ödeme şartını, makbul bir sebep olmaksızın ihlâl eden borçlunun, alacaklının şikâyeti üzerine, üç aya kadar tazyik hapsine karar verilir.
 Hapsin tatbikine başlandıktan sonra borçlu borcun tamamını veya o tarihe kadar icra veznesine yatırmak zorunda olduğu meblağı öderse tahliye edilir; ödemelerini tekrar keserse, hakkında tazyik hapsine yeniden karar verilir. Ancak, bir borçtan dolayı tazyik hapsinin süresi üç ayı geçemez." hükmü karşısında, ayrı ayrı bonolara konu borcun bir bütün olarak tarafları aynı olan tek bir borç olarak değerlendirilmesi gerektiği, Yargıtay Ceza Genel Kurulunun 29.09.2009 tarihli ve 2009/16-188 Esas, 2009/205 Karar sayılı ilâmında belirtildiği üzere, aynı borç ilişkisi nedeniyle toplam tazyik hapsi miktarının 3 ayı geçemeyeceği düzenlemesi karşısında, sanığın her bir takip için ayrı ayrı 3 aya kadar tazyik hapsine karar verilemeyeceği gözetilmeden, yazılı şekilde karar verilmesinde isabet görülmediği gerekçesiyle 5271 sayılı Ceza Muhakemesi Kanunu’nun 309. maddesi uyarınca anılan kararın kanun yararına bozulması isteminde bulunulmuş ise de;

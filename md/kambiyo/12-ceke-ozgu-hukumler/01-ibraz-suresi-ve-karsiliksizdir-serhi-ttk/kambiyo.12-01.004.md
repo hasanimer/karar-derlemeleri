@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 12. HD 2014/1968 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/85508900)
+
 Takip konusu çekin ibraz süresinin bitim tarihi olan 15/11/2011 tarihinde yürürlükte bulunan 6762 sayılı TTK.'nun 726. maddesi uyarınca altı aylık zamanaşımına tabi olduğu, alacaklı tarafından henüz altı aylık zamanaşımı süresi dolmadan borçlular aleyhinde 08/05/2012 tarihinde kambiyo senetlerine özgü haciz yoluyla takip başlatıldığı, örnek 10 nolu ödeme emrinin tebliği üzerine şikayetçi borçlular tarafından yasal beş günlük süresi içerisinde icra mahkemesine başvurularak yetkiye ve borca itiraz edilmesi nedeniyle zamanaşımının bu tarihte kesildiği, mahkemece 11/09/2012 tarihinde yetkiye itirazın reddi ile borca itirazın kısmen kabulüne karar verildiği ve taraflarca temyiz yoluna başvurulmaması nedeniyle kararın 21/09/2012 tarihinde kesinleşmiş olduğunun kabulü gerektiği, anılan mahkeme kararının kesinleşme tarihinden itibaren şikayetçi borçlular yönünden yeni bir altı aylık zamanaşımı süresinin işlemeye başladığı ve alacaklı tarafça, kararın kesinleşme tarihinden iş bu zamanaşımı şikayeti tarihi olan 31/05/2013 tarihine kadar icra dosyasında şikayetçi borçlular yönünden zamanaşımını kesecek herhangi icrai bir işlem talebinde bulunulmadığı, dolayısıyla 21/09/2012 tarihi ile
 31/05/2013 tarihleri arasında takibe konu çek bakımından altı aylık zamanaşımı süresinin dolmuş olduğu anlaşıldığına göre mahkemece; şikayetin kabulü ile İİK'nun 71/2 ve 33/a maddeleri uyarınca şikayetçi borçlular yönünden icranın geri bırakılmasına karar verilmesi gerekirken yazılı gerekçeyle şikayetin reddine yönelik hüküm tesisi isabetsizdir.
 
@@ -30,6 +32,8 @@ Takip konusu çekin ibraz süresinin bitim tarihi olan 15/11/2011 tarihinde yür
 SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2013/37676 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/61867600)
 
 03.02.2013 tarih ve 28193 (mükerrer) sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6273 Sayılı Kanun'un 7. maddesiyle değişik 6762 Sayılı TTK'nun 726. maddesinde; "Hamilin; cirantalarla keşideci ve diğer çek borçlularına karşı haiz olduğu müracaat hakları ibraz müddetinin bitiminden itibaren üç yıl geçmekle müruruzamana uğrar..." hükmü yer almaktadır. 6273 Sayılı Kanun'un 8. maddesi ile de, 13.01.2011 tarihli ve 6102 Sayılı Türk Ticaret Kanunu'nun 814. maddesinin birinci ve ikinci fıkralarında yer alan çek zamanaşımı ile ilgili "altı ay" ibaresi "üç yıl" şeklinde değiştirilmiştir. Zamanaşımı süresi usul hukuku işlemi olmayıp maddi hukuk işlemidir. Nitekim 6763 Sayılı Türk Ticaret Kanunu'nun Mer'iyet ve Tatbik Şekli Hakkında Kanun'un 2. maddesinde Türk Ticaret Kanunu'nun mer'iyetinden önce işlemeye başlamış bulunan zamanaşımı sürelerinin eski kanun hükmüne tabi olacağı öngörülmüştür. 01.07.2012 tarihinde yürürlüğe giren ve yeni Türk Ticaret Kanunu'nun Yürürlük ve Uygulama Esasları Hakkında Kanun'un 6/1. maddesinde de aynen;
 "Türk Ticaret Kanunu'nun yürürlüğe girmesinden önce işlemeye başlamış bulunan zamanaşımı süreleri ile hak düşürücü süreler eski hukuka tabidir" şeklinde benzer bir hükme yer verilmiştir. 6102 Sayılı TTK'nun 814. maddesinin birinci bendinde (Eski TTK'nun 726/1. maddesi) çek zamanaşımının, çekin ibraz süresinin bitiminden itibaren başlayacağı belirtilmiştir. Bu yasal düzenlemeler ve ilkeler ışığında çek zamanaşımını 3 yıla çıkaran 6273 Sayılı Kanun'un yürürlüğe girdiği 03.02.2012 tarihinden önce ibraz süresi dolan çeklerde zamanaşımı süresi altı ay, ibraz süresi bu tarihten sonra dolan çeklerde ise 3 yıl olmaktadır.
@@ -40,6 +44,8 @@ SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararın�
 
 ## Yargıtay 12. HD 2013/37175 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/62272700)
+
 6102 Sayılı TTK'nun 808. maddesi gereğince, çek bedelinin ödenmemiş olduğunun çek arkasına şerh verilmesi ibraz edildiğinin kabulü için yeterlidir. Başka bir anlatımla çekin karşılıksız olduğunun ve ödenmeme sebebinin belirtilmesi zorunlu değildir. Bu ilkeler karşısında takibe konu çeklerde geçerli ibraz mevcut olup, çekler kambiyo senedi niteliğini taşımaktadır.
 
 …
@@ -48,6 +54,8 @@ SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yu
 
 ## Yargıtay 12. HD 2013/34189 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/54395000)
+
 6273 Sayılı Kanun'un 7.maddesi ile 6762 Sayılı TTK'nun 726.maddesinde yapılan değişiklikle çeklerde 6 ay olan zamanaşımı süresi 3 yıla çıkarılmıştır. Değişiklikle getirilen 3 yıllık zamanaşımı süresinin uygulanabilmesi için, çekin ibraz süresinin bitim tarihinin yasa değişikliğinin yürürlüğe girdiği tarihten sonra olması gerekmektedir. Buna göre somut olayda zamanaşımı şikayetine konu olan takip konusu çekin keşide tarihi 10.01.2007 olup ibraz süresinin bitim tarihi 6273 Sayılı Yasanın yürürlüğe girmesinden önce olduğundan, çek 6 aylık zamanaşımı süresine tabidir.
 
 …
@@ -55,6 +63,8 @@ SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yu
 SONUÇ :Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK'nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2013/29558 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/54637500)
 
 Alacaklı tarafından çeke dayalı olarak kambiyo senetlerine mahsus haciz yoluyla icra takibine başlandığı, örnek 10 numaralı ödeme emri tebliği üzerine borçlunun İİK.'nun 168. maddesinde öngörülen yasal sürede icra mahkemesine yaptığı başvuruda; yetkili icra dairesinin Kartal İcra Daireleri olduğundan bahisle icra dairesinin yetkisine, alacaklı ile ticari bir ilişkisi bulunmadığından bahisle borca ve fer'ilerine itiraz ederek takibin durdurulmasını talep ettiği; ayrıca takip dayanağı çekin keşide tarihi boş olarak alacaklıya verilmiş olup alacaklı tarafından sonradan doldurulduğunu, çekin keşide yerinin belirsiz olup kanun gereği kambiyo senedi vasfında olmadığını ileri sürerek takibin iptaline karar verilmesini istediği ve mahkemece çekin keşide tarihinin 23/11/2012 olup 27/12/2012 tarihinde bankaya ibraz edildiği, TTK'nun 796. maddesi uyarınca süresinde ibraz edilmeyen takip dayanağı belgenin çek niteliğini yitirmiş olduğu ve kambiyo takibine konu edilemeyeceği gerekçesiyle takibin İİK'nun 170/a-2 maddesi uyarınca iptaline karar verildiği anlaşılmıştır.
 
@@ -66,6 +76,8 @@ SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yu
 
 ## Yargıtay 12. HD 2013/27393 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/54764800)
+
 TTK.nun 692/5.maddesine ( 6102 Sayılı TTK'nun 780/e maddesine) göre çekin, kambiyo senedi vasfını taşıyabilmesi için, keşide yeri unsurunu ihtiva etmesi gereklidir. Aynı kanunun 708. maddesi ( 6102 Sayılı TTK'nun 796. maddesi) gereğince, ibraz süresi çekin keşide edildiği yere göre belirleneceğinden keşide yerinin, hiç bir kuşku ve duraksamaya yer vermeyecek şekilde açık olarak gösterilmesi gerekir. Aksi takdirde senedin çek vasfında olduğunun kabulü yasal açıdan mümkün değildir. 14/12/1992 günlü ve 1991/1-1992/5 sayılı İçtihadı Birleştirme Kararında da açıklandığı üzere, kısaltılmış olarak yazılan keşide yerinin kabul edilebilmesi için bunun, belirgin ve duraksamaya mahal bırakmayacak bir yeri göstermesi gereklidir.
 
 Somut olayda, takip dayanağı çekte keşide yeri olarak “.....D.Bakır” yazılmıştır. Kısaltılmış şekilde yazılan bu keşide yeri yukarıda yazılı ilkeye uygun bulunmadığından, takip dayanağı belge çek niteliğinde kabul edilemez.
@@ -76,6 +88,8 @@ SONUÇ : Borçluların temyiz itirazlarının kabulü ile mahkeme kararının yu
 
 ## Yargıtay 12. HD 2013/18363 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/52942600)
+
 6273 Sayılı Kanun'un 7.maddesiyle 6762 Sayılı T.K'nun 726.maddesinde yapılan değişiklikle çeklerde 6 ay olan zamanaşımı süresi 3 yıla çıkartılmıştır. Yukarıda açıklanan ilkelere göre değişiklikle getirilen 3 yıllık zamanaşımı süresinin uygulanabilmesi için çekin ibraz süresinin bitim tarihinin yasanın yürürlüğe girdiği 03.02.2012 tarihinden sonraki bir tarih olması gerekir. Belirtilen tarihten önce zamanaşımı süresi dolmuş ise bunun canlandırılması ve sürenin üç yıla çıkarılması kazanılmış hakları ortadan kaldıracağından hukuk devleti ilkesi ile bağdaşmaz. Bu nedenle ibraz süresi 03.02.2012 tarihinden önce biten çeklerde uygulanacak olan zamanaşımı süreleri altı ay, sonraki çeklerde üç yıldır. Somut olayda takibin dayanağı çeklerin ibraz sürelerinin bitim tarihi 03.02.2012 tarihinden öncesine ait olup 6 aylık zamanaşımına tabidirler.
 
 …
@@ -83,6 +97,8 @@ SONUÇ : Borçluların temyiz itirazlarının kabulü ile mahkeme kararının yu
 SONUÇ :Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK'nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2013/13374 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/55891100)
 
 Takip dayanağı çekin ibraz süresinin dolduğu tarih itibariyle uygulanması gereken 6762 Sayılı TTK.nun 730/18. maddesi göndermesiyle çeklerde de uygulanması gereken aynı Kanunun 662. maddesinde; dava açılması, takip talebinde bulunulması, davanın ihbar edilmesi veya alacağın iflas masasına bildirilmesi sebepleri ile zamanaşımının kesileceği belirtilmiştir.
 
@@ -99,6 +115,8 @@ SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukar
 SONUÇ :Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK.'nun 366. ve HUMK.'nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 11. HD 2013/8017 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/510099100)
 
 Davacı vekili; Müvekkilinin ''Girne Tıp Merkezi'' olarak bilinen, Frontal Özel Sağlık Hİz. Tic. Ltd.
 
@@ -118,10 +136,14 @@ SONUÇ: Yukarıda (...) nolu bentte açıklanan nedenlerle davalı ... hakkında
 
 ## Yargıtay 12. HD 2012/36750 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/57682700)
+
 Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :Alacaklı tarafından çeke dayalı olarak kambiyo senetlerine mahsus haciz yolu ile icra takibine başlandığı, örnek 10 nolu ödeme emrinin tebliği üzerine borçlunun yasal sürede icra mahkemesine başvurarak itiraz ettiği anlaşılmıştır.TTK'nun 720/2.maddesi gereğince çekin süresinde muhatap bankaya ibraz edildiği (ibraz günü de gösterilmek suretiyle), çekin üzerine yazılmış olan tarihli bir beyanla tespit edilmelidir. Aksi takdirde alacaklı müracaat hakkını kaybeder.TTK.nun 708/1. maddesi gereğince; bir çek, keşide edildiği yerde ödenecekse 10 gün, keşide edildiği yerden başka bir yerde ödenecekse 1 ay içinde muhataba ibraz edilmelidir. Somut olayda; dayanak çekin keşide yeri İstanbul, muhatap bankanın bulunduğu yer ise Bankalar Caddesi/İstanbul olduğundan ibraz süresi on gündür.
 Söz konusu çekin keşide tarihi 15.01.2012, ibraz tarihi ise 16.01.2012 olup, çek muhatap banka adına vekaleten Albaraka Türk Katılım Bankası A.Ş.'ye bu on günlük süre içerisinde ibraz edilmiştir. O halde, takip dayanağı belge kambiyo senedi vasfını taşıdığından, icra mahkemesince istemin reddine karar verilmesi gerekirken, takip dayanağı çekin yasal ibraz süresinden sonra muhatap bankaya ibraz edildiği gerekçesi ile takibin iptali yönünde hüküm tesisi isabetsizdir. Öte yandan HMK.nun 297.maddesinin (1).fıkrasının (e) bendi gereği hükümde "gerekçeli kararın yazıldığı tarihin" yer alması zorunlu olup, kanunun bu emredici hükmüne aykırı davranılması da doğru bulunmamıştır.SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428.
 
 ## Yargıtay 12. HD 2012/33736 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/57847600)
 
 Alacaklı tarafından borçlu hakkında çeke dayalı olarak kambiyo senetlerine mahsus haciz yolu ile icra takibi başlatılmıştır. Takip dayanağı çekin ibraz süresinin dolduğu tarih itibariyle uygulanması gereken TTK'nun 726. maddesi hükmüne göre hamilin keşideci ve diğer çek borçlularına karşı haiz olduğu müracaat hakları ibraz müddetinin bitiminden itibaren 6 ay geçmekle zamanaşımına uğrar.
 
@@ -133,6 +155,8 @@ SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile mahkeme karar�
 
 ## Yargıtay 12. HD 2012/22727 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/62001700)
+
 Alacaklı tarafından borçlu hakkında, keşide tarihi bulunmayan ve muhatap bankaya da ibraz edilmemiş çeke dayalı olarak genel haciz yoluyla ilamsız takip yapılmıştır. Bu haliyle takip dayanağı belge havale hükmünde olup İİK.nun 68. maddesinde yazılı mücerret borç ikrarını içeren niteliği bulunmamaktadır. Borçlu tarafça da senet borcu kabul edilmemiş olduğundan alacaklı bu belgeye dayalı olarak itirazın kaldırılmasını isteyemez. Mahkemece itirazın kaldırılması isteminin reddine karar vermek gerekirken kabulü isabetsizdir.
 
 …
@@ -140,6 +164,8 @@ Alacaklı tarafından borçlu hakkında, keşide tarihi bulunmayan ve muhatap ba
 SONUÇ :Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK.'nun 366. ve HUMK.'nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 19. HD 2012/17758 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/819057200)
 
 Davacı vekili ;müvekkilleri ve davalı ...'nin aralarındaki borç alacak ilişkisini anlaşarak sonlandırdıklarını, takibe konu olan çekin de taraflar arasındaki ticari ilişki çerçevesinde verilen ancak bedelsiz kalan çeklerden birisi olduğunu, davalı şahsın takibe konu çeki davalı bankaya tahsil için verdiğini, bankanın söz konusu çeki muhatap bankaya veya takas odasına ibraz etmediğini, ancak taraflar arasındaki anlaşma gereği borç ilişkisi sona erdiği için bedelsiz kalan çekin iade edilmesi talep edildiği halde, davalı bankanın söz konusu çeki müvekkiline iade etmediğini ve çeki icraya verdiğini, müvekkillerinin davalılara borcunun olmadığını, süresinde ibraz edilmeyen çekten dolayı bankanın keşideci ve diğer çek borçlularına müracaat hakkını kaybettiğini, bankanın esas ilişkiye de dayanamayacağını, çekin davalı bankaya geçmesini sağlayan ciroların alacağın temliki mahiyetinde de olmadığını belirterek, takip konusu çek nedeni ile davalı bankaya borçlu olunmadığının tespitine, davalıların inkar tazminatına mahkum edilmesine karar verilmesini talep etmiştir.
 
@@ -153,6 +179,8 @@ SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenlerle davalı bankanın diğer
 
 ## Yargıtay 19. HD 2012/15925 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/820904400)
+
 Mahkemece toplanan deliller ve dosya kapsamına göre; davalı ... hakkında çekin istirdadına ilişkin taleple ilgili olarak çekin iyi niyetli hamil tarafından takibe konulması nedeni ile davanın konusuz kaldığı, birleşen dava yönünden yapılan değerlendirmede; takibe konu çekin arkasında ibraz şerhi bulunmakla birlikte ibraz tarihinin yer almadığı, TTK'nın 705. maddesine göre hamiline yazılı çekte ibrazdan sonra cironun alacağın temliki hükümlerini doğuracağı, ilk hamile karşı olan şahsi defilerin çeki elinde bulunduran son hamile karşı da ileri sürülebileceği, ancak somut olayda çekin arkasında ibraza ilişkin bir açıklamanın bulunmaması ve çekte ibraz tarihinin yazılı olmaması nedeni ile çekin bankaya süresi içinde ibraz edildiğinin kabulünün gerekeceği, her ne kadar İNG Bank cevabi yazısında çekin ... tarafından ödeme için süresinde ibraz edildiği belirtilmişse de, buna ilişkin belgenin gönderilmediği, ibraz edenin net olarak belirlenememesi karşısında cironun ibrazdan önce yapıldığının kabulünün gerekeceği gerekçesiyle asıl dava yönünden karar verilmesine yer olmadığına, birleşen dava yönünden davanın reddine, takibin durmasına yönelik ihtiyati tedbir kararının infaz edilmesi
 nedeniyle alacaklı lehine tazminata hükmedilmesine karar verilmiş, hüküm birleşen dava davacıları vekili tarafından temyiz edilmiştir.
 
@@ -162,6 +190,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün temyiz eden birleşen dava dav
 
 ## Yargıtay 12. HD 2012/11538 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/59445100)
+
 3167 Sayılı Yasa'nın 4814 Sayılı Yasa ile değişik 10. maddesi gereğince; muhatap banka, süresinde ibraz edilen çekin karşılığının bulunmaması halinde, her çek yaprağı için yasa ile belirlenen meblağı, kısmen karşılığının bulunması halinde ise hesapta bulunan miktarı yasa ile belirlenen meblağa tamamlayacak tutarı ödemekle yükümlüdür. Ödeme yapma yükümlülüğü altına giren banka, keşideciye bir kontrgaranti imzalatmaktadır. Uygulamadaki adı kontrgaranti olan bu belge bankanın açtığı gayri-nakdi kredi nedeniyle müşterisinden aldığı bir taahhütnamedir. Banka ödeyeceği meblağı rücu etmesinin güvencesi olarak bu işlemi yaptırdığı gibi,çek yaprakları iade edilmedikçe dilediği zaman kontrgarandan (keşideci) her türlü kabul edebileceği nakit, menkul rehni, gayri menkul ipoteği, teminat mektubu vermesini de isteyebilir.
 
 …
@@ -169,6 +199,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün temyiz eden birleşen dava dav
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2012/10153 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/55844400)
 
 TTK. nun 692/5. maddesine göre, keşide yerinin gösterilmesi çekin şekil koşulu olup, aynı kanunun 708 maddesi gereğince ibraz süresi çekin keşide edildiği yere göre belli edileceğinden, keşide yerinin hiçbir kuşku ve duraksamaya yer vermeyecek şekilde açıkça gösterilmesi gerekir. Bu nedenle takip dayanağı çekte “K..” şeklinde kısaltılarak yazılmış keşide yeri K. olarak anlaşılabilir ve dolayısıyla geçerli bir ibaredir. Nitekim 14.12.1992 tarih ve 1991/1-1992/5 sayılı İçtihadı Birleştirme kararında da açıklandığı üzere kısaltılmış olarak yazılan keşide yerinin yukarıda yazılı ilkeye uygun bulunması halinde, çekte keşide yerinin mevcut olduğunun kabulü gerekir.
 
@@ -180,6 +212,8 @@ SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yu
 
 ## Yargıtay 12. HD 2012/5332 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/63428400)
+
 Takip dayanağı çekin hamiline düzenlendiği ve çek hamili tarafından keşideci borçlu hakkında takip yapıldığı görülmektedir. TTK.nun 703.maddesi hükmüne göre hamiline yazılı çek üzerine yapılan bir ciro cirantayı müracaat hakkına dair hükümler gereğince mesul kılarsa da senedin niteliğini değiştirerek onu emre yazılı bir çek haline getirmez.
 
 Her ne kadar çekin arkasında S.S. ..... Kooperatifi'ne ait kaşe olsa da, imza bulunmadığından, vurulan kaşe yok hükmündedir. Söz konusu çek Halk Bankası tarafından muhataba vekaleten, yasal süresinde ibraz edilmiş olup, çek arkasında adı yer aldığından yetkili hamil olduğunun kabulü gerekir. Bu nedenle alacaklı banka tarafından keşideciye karşı takip yapılmasında yasaya aykırı bir yön bulunmamaktadır.
@@ -190,6 +224,8 @@ SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yu
 
 ## Yargıtay 12. HD 2012/3504 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/60292300)
+
 Borçlunun mahkemeye başvurusu; takibe konu belgenin çek vasfında olmadığı, keşide tarihinde tahrifat yapıldığı, paraf işaretinin kendilerine ait olmadığı ve çekin süresinde ibraz edilmediği gerekçeleriyle takibin iptali istemine yöneliktir.İİK'nın 170/a maddesi kapsamında bulunan bu şikayet İİK'nun 168/3 maddesi açık hükmüne göre 5 günlük süreye tabidir.
 
 …
@@ -197,6 +233,8 @@ Borçlunun mahkemeye başvurusu; takibe konu belgenin çek vasfında olmadığı
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 14. Ceza Dairesi 2012/2709 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/726865300)
 
 5941 sayılı Kanunun geçici 1. maddesinde ise "31.12.2011 tarihine kadar, üzerinde yazılı düzenleme tarihinden önce çekin ödenmek için muhatap bankaya ibrazı geçersizdir" denilmiştir …
 
@@ -221,6 +259,8 @@ Karşıyaka 2. Asliye Ceza Mahkemesinin 03.05.2007 gün ve 48–306 sayılı kar
 
 ## Yargıtay 12. HD 2011/30560 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/66834100)
+
 Takip dayanağı çekde keşide yeri "K.TEPE" olarak gösterilmiştir. TTK.nun 692/5. maddesine göre keşide yerinin gösterilmesi çekin şekil koşuludur. Aynı Kanunun 708. maddesi gereğince ibraz süresi çekin keşide edildiği yere göre belirleneceğinden keşide yerinin hiçbir kuşku ve duraksamaya yer vermeyecek biçimde açık olarak gösterilmesi gerekir. Aksi takdirde çekin kambiyo senedi vasfında olduğunun kabulü yasal açıdan mümkün değildir. Nitekim 14.12.1992 gün ve 1991/1-1992/5 sayılı İçtihadı Birleştirme Kararında da, kısaltılmış olarak yazılan keşide yerinin yukarıda yazılı ilkeye uygun bulunmaması halinde takip dayanağı belgenin çek niteliğinde kabul edilemeyeceği vurgulanmıştır.
 
 …
@@ -229,11 +269,15 @@ SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukar
 
 ## Yargıtay 15. Ceza Dairesi 2011/14676 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/761219200)
+
 5941 sayılı Kanun’un 5. maddesinin (1). fıkrasında, “Üzerinde yazılı bulunan düzenleme tarihine göre kanunî ibraz süresi içinde ibrazında, çekle ilgili karşılıksızdır işlemi yapılmasına sebebiyet veren kişi hakkında adli para cezasına hükmolunacağı” ve 2. fıkrasında ise, “Çek hesabı sahibinin tüzel kişi olması hâlinde, bu tüzel kişinin malî işlerini yürütmekle görevlendirilen yönetim organının üyesi, böyle bir belirleme yapılmamışsa yönetim organını oluşturan gerçek kişi ve kişiler, çek karşılığını ilgili banka hesabında bulundurmakla yükümlüdür.”hükümlerine yer verilmiştir.
 
 Yukarıda zikredilen yasal düzenlemelere göre; sanık ...’in anılan şirketin ortaklar kurulu kararıyla şirketi idare ve temsile yetkili olarak, dışarıdan atanması sebebiyle yönetim organının bir üyesi olduğu ve ortaklık üyesi olan müdürlerle aynı hak ve yetkilere haiz olup 5941 sayılı Çek Kanunu’nun 5. maddesi uyarınca karşılıksız çek keşide etmek suçunun faili olacağının anlaşılması nedeniyle kanun yararına bozmaya atfen düzenlenen ihbarnamedeki düşünce yerinde görüldüğünden Bursa 2. Ağır Ceza Mahkemesinden itiraz üzerine verilen 26.05.2010 gün ve 2010/758 D. ... sayılı kararın 5271 sayılı Ceza Muhakemesi Kanununun 309.maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 12. HD 2011/12848 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/64177900)
 
 4814 Sayılı Kanun ile değişik 3167 Sayılı Kanunun 10. maddesinde muhatap bankanın, süresinde ibraz edilen çekin karşılığının bulunmaması halinde her çek yaprağı için sorumlu olduğu miktar belirlenmiştir. Aynı maddede ödeme yükümlülüğü ile ilgili hususun hesap sahibi ile muhatap banka arasında çek defterinin teslimi sırasında yapılmış olan dönülemeyecek bir kredi sözleşmesi hükmünde olduğu açıklanmıştır. Aynı şekilde 5941 sayılı Çek Kanunu’nun 3/3 maddesinde de muhatap bankanın her çek yaprağı için ödeyeceği miktar belirlenmiştir.
 
@@ -243,17 +287,23 @@ SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukar
 
 ## Yargıtay 12. HD 2010/28274 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/71944200)
+
 Çeke dayalı icra takibi yapılabilmesi için, TTK.nun 708-720.maddeleri gereğince muhatap bankaya ibrazı gerekir. İbraz süresi ise keşide tarihine göre belirlenir. Bu nedenle, mahkemece, keşide tarihinde tahrifat yapıldığına ilişkin itiraz incelenerek oluşacak sonuca göre bir karar verilmesi gerekirken, eksik inceleme ile yazılı şekilde sonuca gidilmesi isabetsizdir.
 
 SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İ.İ.K. 366 ve H.U.M.K.’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2010/26207 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/66649900)
+
 T.T.K.’nun 726.maddesi hükmüne göre, “hamilin, keşideci ve diğer çek borçlularına karşı haiz olduğu müracaat hakları ibraz süresinin bitiminden itibaren 6 ay geçmekle zamanaşımına uğrar”. Somut olayda çekin keşide tarihi 31.01.2009 olup, 10 günlük ibraz süresi eklendikten sonra başlayan 6 aylık zamanaşımı süresi 10.08.2009 tarihinde sona ermektedir. İcra takibi 06.08.2009 tarihinde yapıldığına göre, ibraz süresinin bittiği tarihten itibaren başlayan (6) aylık zamanaşımı süresi dolmamıştır. Çekin keşide tarihinden önce ibraz edilmiş olması yasanın açık hükmü karşısında duruma etkili değildir. O halde mahkemece borçlunun zamanaşımı itirazının reddi gerekirken kabulü ile takibin iptaline karar verilmesi isabetsizdir.
 
 SONUÇ :Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK.366. ve HUMK.428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 19. HD 2010/12046 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/815815100)
 
 Davacı vekili, davalının 28.07.2007 keşide tarihli 20.000.-YTL bedelli hamiline çeki tanzim edip, dava dışı lehtar ...'ya verdiğini, müvekkilinin çeki anılan kişiden ciro yoluyla aldığını, çekin süresinde bankaya ibraz edilmediğini, TTK:nun 730/14.maddesi yollamasıyla TTK.nun 644.maddesi gereğince müvekkilinin keşideci olan davacıya sebepsiz zenginleşmeye dayalı olarak başvurabileceğini, çek bedelinin tahsili için yapılan icra takibinin davalının haksız itirazı nedeniyle durduğunu ileri sürerek itirazın iptaline, %40 tazminata karar verilmesini talep ve dava etmiştir.
 

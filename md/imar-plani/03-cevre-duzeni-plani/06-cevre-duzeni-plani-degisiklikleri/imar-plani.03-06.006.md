@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2022/4819 E., 2022/7343 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/807252600)
+
 …
 
 … İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararda; … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla, 1/100.000 ölçekli 2038 yılı Ankara Çevre Düzeni Planının onaylanmasına ilişkin … tarih ve … sayılı büyükşehir belediye meclisi kararının iptaline karar verildiği, davaya konu çevre düzeni planı değişikliğinin dayanağının ortadan kalktığı, davalı idare tarafından yargı kararında belirtilen gerekçeye uygun olarak yeni bir çevre düzeni planı yapılacağı, dava konusu çevre planı değişikliğinin ana plan olmadan tek başına uygulanmasının planlama ilke ve esaslarına uygun olmayacağı, 1/100.000 ölçekli 2038 yılı Ankara Çevre Düzeni Planının kırsal alanlara ilişkin plan notlarının değiştirilmesine ilişkin işlemde hukuka uyarlık bulunmadığı, söz konusu çevre düzeni planı değişikliğine dayanılarak 1/25.000 ölçekli nazım imar planının kırsal alanlara ilişkin plan notlarında yapılan değişikliklerin de planlararası kademeli birliktelik ilkesi uyarınca hukuka aykırı olduğu sonucuna varılmıştır.
@@ -40,6 +42,8 @@ Dava konusu işlemin, 1/100.000 ölçekli 2038 yılı Ankara Çevre Düzeni Plan
 
 ## Danıştay 6. D. 2019/19334 E., 2022/6188 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/820260700)
+
 10.10.2018 tarihinde yapılan çevre düzeni planı değişikliği ile dava konusu taşınmazların yeşil alan olarak belirlendiği, arazinin bulunduğu bölgede herhangi bir doğal ve ağaçlık alan bulunmadığı, alanın yerleşime açık olduğu ve termal turizm yapıldığı, taşınmazın atıl bırakılmasının şehircilik ilkelerine, planlama esaslarına ve kamu yararına aykırı olduğu ileri sürülmektedir.
 
 …
@@ -54,6 +58,8 @@ Program Alanı’nı desteklemek amacıyla kentsel yoğunluğu artırmayacak fon
 
 ## Danıştay 6. D. 2018/4459 E., 2022/4971 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/799862300)
+
 Dosyada yer alan bilgi ve belgelerin incelenmesinden; yaklaşık 786,92 ha büyüklüğünde olan planlama alanının tamamının 07.10.1997 tarih ve 23133 sayılı Resmi Gazetede yayımlanan Bakanlar Kurulu kararı ile 2634 sayılı Turizmi Teşvik Kanunu uyarınca "turizm merkezi" ilan edildiği, bu doğrultuda, uyuşmazlık konusu alana ilişkin planların hazırlanması için Kültür ve Turizm Bakanlığının 28.12.2010 tarihli yazısı ile mülga Ören Belediye Başkanlığına yetki verilerek, gerekli plan hazırlık çalışmaları için Kültür ve Turizm Bakanlığının bütçesinden ilgili belediyeye ödenek aktarıldığı, bu yetki doğrultusunda ilgili belediyece hazırlanan 1/25.000 ölçekli çevre düzeni planı teklifinin ilk olarak 10.04.2012 tarihli yazı ile Kültür ve Turizm Bakanlığına sunulduğu, sonrasında, anılan Bakanlıkça süresi içinde sonuçlandırılmadığından bahisle bu defa 24.07.2012 tarihli yazı ile Çevre ve Şehircilik Bakanlığına sunulduğu, diğer taraftan söz konusu plan teklifinin Kültür ve Turizm Bakanlığının 22.11.2012 tarihli gündemine alındığı ve 1/25.000 ölçekli çevre düzeni planının bu aşamada değerlendirmeye tabi tutulmamasına, 2000 yılı onaylı 1/5000 ölçekli nazım imar planının iptal gerekçeleri göz önünde
 bulundurularak, sadece Ören Belediyesi sınırları içinde kalan kısım için 1/5000 ölçekli nazım ve 1/1000 ölçekli uygulama imar planları ile bu alt ölçekli planlar doğrultusunda gerekli görülen alanlara ilişkin 1/25.000 ölçekli çevre düzeni planı değişikliğinin teklif edilmesi halinde Bakanlıkça değerlendirme yapılmasına, bu planların hazırlanması için Ören Belediye Başkanlığına 6 ay süreyle plan hazırlama ön izni verilmesine karar verildiği, ancak Kültür ve Turizm Bakanlığının bu kararı doğrultusunda yeniden hazırlanan bir plan teklifinin değerlendirilmek üzere ilgili Bakanlığa iletilmediği, öte yandan, Ören Belediye Başkanlığınca davalı Çevre ve Şehircilik Bakanlığına da sunulan 1/25.000 ölçekli çevre düzeni planı hakkında kurum görüşünün gönderilmesinin Çevre ve Şehircilik Bakanlığının 05.09.2012 tarihli ve 13.02.2014 tarihli yazıları ile Kültür ve Turizm Bakanlığından talep edildiği, bu yazılara cevaben Kültür ve Turizm Bakanlığının 03.03.2014 tarihli yazısı ile 1/25.000 ölçekli çevre düzeni planı teklifinin Turizmi Teşvik Kanunun 7. maddesi uyarınca değerlendirilmek ve onaylanmak üzere ilgili kurum görüşleriyle birlikte Kültür ve Turizm Bakanlığına gönderilmesi gerektiğinin
 bildirildiği, ancak bu yazı uyarınca işlem yapılmayarak, dava konusu 1/25.000 ölçekli çevre düzeni planının 644 sayılı Kanun Hükmünde Kararnamenin 7. maddesi dayanak gösterilerek Çevre ve Şehircilik Bakanlığının 24.04.2014 tarihli oluru ile onaylandığı ve askı sürecinin tamamlanması için planın, Çevre ve Şehircilik Bakanlığının 01.05.2014 tarihli yazısı ile Kültür ve Turizm Bakanlığına gönderildiği, Kültür ve Turizm Bakanlığının 23.06.2014 tarihli itiraz yazısında; Çökertme Turizm Merkezine ilişkin planlama çalışmalarının, ödenek de aktarılmak suretiyle 2010 yılından bu yana Kültür ve Turizm Bakanlığınca yönlendirildiği, alana ilişkin planların Turizmi Teşvik Kanunu uyarınca kendileri tarafından gerçekleştirilmesi gerekirken, Bakanlığın bilgisi dışında ve görüşü dahi alınmaksızın Çevre ve Şehircilik Bakanlığınca onaylandığı şeklinde itirazlar ileri sürülmesine karşılık bu itirazların davalı Çevre ve Şehircilik Bakanlığının 28.10.2014 tarihli işlemi ile reddedildiği görülmektedir.
@@ -64,6 +70,8 @@ Dava konusu işlemin iptali yolundaki Mahkeme kararına yönelik olarak yapılan
 
 ## Danıştay 6. D. 2022/264 E., 2022/3452 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/798932200)
+
 Bu itibarla, Antalya-Burdur-Isparta Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planı Değişikliğine karşı açılan dava, birden çok idare mahkemesinin yetki alanına girmesi nedeniyle ilk derece mahkemesi olarak Danıştay'da bakılacak davalardan olduğundan, İdare Mahkemesince görevsizlik kararı verilerek dosyanın Danıştay'a gönderilmesi gerekirken, usul hükümlerine aykırı şekilde işin esası incelenmek suretiyle dava konusu işlemin iptali yolunda verilen kararda isabet bulunmamaktadır.
 
 …
@@ -71,6 +79,8 @@ Bu itibarla, Antalya-Burdur-Isparta Planlama Bölgesi 1/100.000 ölçekli Çevre
 Açıklanan nedenlerle, temyiz istemine konu ... Bölge İdare Mahkemesi .... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2019/20580 E., 2022/3092 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/811924500)
 
 …
 
@@ -85,6 +95,8 @@ DANIŞTAY TETKİK HAKİMİ ... 'İN DÜŞÜNCESİ: 2872 sayılı Çevre Kanununu
 Açıklanan nedenlerle, ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen ... tarih ve E:... , K:... sayılı kararın yukarıda yer verilen gerekçe ile ONANMASINA …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2022/1061 E., 2022/2917 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/862532500)
 
 Davacı tarafından, dava konusu çevre düzeni planına karşı, öğrenme tarihinden itibaren süresi içerisinde dava açıldığı, Danıştay İdari Dava Daireleri Kurulunun 05/12/2005 tarih ve E:2005/2477 ve K:2005/2822 sayılı kararında öğrenme tarihinden itibaren yasal süre içerisinde dava açılabileceğine hükmedildiği, Daire kararında işletme hakkının devralındığı tarihten önce gerçekleşen çevre düzeni planı değişikliğine itiraz edilmediğine yönelik oluşturulan gerekçede de isabet bulunmadığı, davanın esasının incelenmesi gerektiği, öte yandan maden sahasının sanayi, depolama ve konut dışı kentsel çalışma alanı olarak belirlenmesinin maden mevzuatına aykırı olduğu ileri sürülmektedir.
 
@@ -102,6 +114,8 @@ Davanın süre aşımı nedeniyle reddine ilişkin Danıştay Altıncı Dairesin
 
 ## Danıştay İdare Dava Daireleri Kurulu 2022/32 E., 2022/2890 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/855612500)
+
 Bu durumda, temyize konu Daire kararının hüküm fıkrasının birinci sırasındaki, "Dava konusu Trakya Alt Bölgesi Ergene Havzası 1/100.000 ölçekli Revizyon Çevre Düzeni Planı Değişikliği, 1/100.000 ölçekli İstanbul İl Çevre Düzeni Planı Değişikliği ve 1/25.000 ölçekli Tekirdağ il çevre düzeni planı değişikliğinin" ifadesinin, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinin birinci fıkrasının (b) bendi uyarınca; "Dava konusu Trakya Alt Bölgesi Ergene Havzası 1/100.000 ölçekli Revizyon Çevre Düzeni Planı Değişikliği ve 1/25.000 ölçekli Tekirdağ İl Çevre Düzeni Planı Değişikliğinin" şeklinde düzeltilmesi gerekmektedir.
 
 …
@@ -110,6 +124,8 @@ Anılan Daire kararının hüküm fıkrasının birinci sırasındaki, "Dava kon
 
 ## Danıştay İdare Dava Daireleri Kurulu 2022/2303 E., 2022/2651 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/857102000)
+
 Dairelerince mahallinde yaptırılan keşif ve bilirkişi incelemesi sonucu hazırlanan raporda, çevre düzeni planı değişikliği ile “Kentsel Gelişme Alanı” olarak planlanan yerin, yine davaya konu 1/5000 ölçekli nazım imar planı ve 1/1000 ölçekli uygulama imar planında sadece “Konut Alanı” olarak gösterilmesi ve sosyal donatı alanlarının, mahalle merkez(ler)inin, ulaşım sisteminin geliştirildiği bir kentsel alan olarak planlanmamış olmasının üst ölçekli plan kararına aykırılık teşkil ettiği, bu durumun planların kademeli birlikteliği ilkesine ve Mekansal Planlar Yapım Yönetmeliği'ne de aykırı olduğu belirtilmiş ise de, 1/100.000 ölçekli çevre düzeni planında "Sanayi Alanı" olarak belirlenen uyuşmazlık konusu parsellerin, dava konusu 1/100.000 ölçekli çevre düzeni planı değişikliği ile fabrika ve üretim alanlarında sanayi fonksiyonunun, diğer kısımlarında ise "Kentsel Gelişme Alanı", "Kentsel ve Bölgesel Yeşil ve Spor Alanı" fonksiyonlarının öngörüldüğü, bu haliyle dava konusu çevre düzeni planında hukuka aykırılık bulunmadığı, …
 
 …
@@ -117,6 +133,8 @@ Dairelerince mahallinde yaptırılan keşif ve bilirkişi incelemesi sonucu haz�
 DAVA KONUSU İŞLEMİN İPTALİNE …
 
 ## Danıştay 6. D. 2015/5102 E., 2021/11913 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/730148400)
 
 Dava konusu İzmir-Manisa Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planının, aşağıda ayrıntısı yazılı itirazlar ile dava dilekçesinde sayılan plan hükümleri yönünden şehircilik ilkeleri, planlama esasları ve kamu yararına aykırı olduğundan iptali gerektiği iddia edilmektedir.
 
@@ -135,6 +153,8 @@ Diğer kısımlar yönünden DAVANIN REDDİNE …
 
 ## Danıştay 6. D. 2016/4761 E., 2021/11912 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/730226300)
+
 Dava konusu İzmir-Manisa Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planının, aşağıda ayrıntısı yazılı itirazlar ile şehircilik ilkeleri, planlama esasları ve kamu yararına aykırı olduğundan iptali gerektiği iddia edilmektedir.
 
 …
@@ -147,6 +167,8 @@ Hukuki dayanaktan yoksun olduğu ileri sürülen davanın aşağıda ayrıntıs�
 görüşlerine başvurulmadığı, …
 
 ## Danıştay 6. D. 2020/8929 E., 2021/10501 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/705737300)
 
 Manisa İli, Yunusemre İlçesi, … Mahallesi, … Mevkii, … parsel sayılı taşınmazın "tarım alanı" olarak belirlenmesine ilişkin 10.10.2018 tarihli İzmir-Manisa Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planı tadilatı ile askıda yapılan … tarihli, …sayılı itirazın zımnen reddine ilişkin işlemin iptali istenilmektedir.
 
@@ -162,6 +184,8 @@ Mahallesi ile Manisa Merkez arasındaki alanların sulanabilir verimli tarım ar
 onaylanarak 06.11.2018 – 06.12.2018 tarihleri arasında askıya çıkartılmış olan İzmir-Manisa Planlama Bölgesi 1/100.000 Ölçekli Çevre Düzeni Planı Değişikliği’nin dava konusu parsele ilişkin kısmının şehircilik ilkelerine, planlama esaslarına, plan bütünlüğüne, imar mevzuatına ve kamu yararına uygun olduğu" şeklinde görüşlere yer verilmiştir.
 
 ## Danıştay 6. D. 2017/6600 E., 2021/10176 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/704662800)
 
 Davacı tarafından;
 1/100.000 ölçekli çevre düzeni planının E28 ve F28 sayılı paftalarına Filyos Serbest Bölgesinin işlendiğinin görüldüğü, bu paftaların serbest bölge olarak planlanan bölümünün iptal edilmesi gerektiği, Filyos vadisinin serbest bölge için doğru bir yer seçimi kararı olup olmadığının değerlendirilmesi gerektiği, Filyos vadisini her iki yandan sınırlayan tepelik alanların kireçsiz kahverengi orman toprakları ve kahverengi orman toprakları ile kaplanmış olduğu, Filyos çayı ve yan kollarının oluşturdukları vadi tabanlarını kaplayan alüvyal toprakların henüz oluşumlarını tamamlamamış ancak son derece verimli topraklar olduğu, bu nedenle vadi boyunca uzanan yerleşmelerin en önemli ziraat alanlarını meydana getirdikleri, dolayısıyla bölgedeki toprak yapısının bu alana yönelik arazi kullanım kararları geliştirilirken esas alınacak önemli bir kriter olduğu, bölgenin sel ve taşkına yönelik hassasiyetinin bulunduğu, vadideki arazi kullanım kararlarının doğal afet risklerini artıracak yönde değil, tam tersi riskleri en aza indirecek ve bölgenin iklim değişikliğine uyum ve dayanıklılığını artırıcı yönde olması gerektiği ancak dava konusu plan kararının bölgenin verimli ve kıt tarım arazilerinin
@@ -182,6 +206,8 @@ Anılan düzenlemenin, plan esnekliğini ve dinamizmini sağlaması açısından
 
 ## Danıştay 6. D. 2017/238 E., 2021/10172 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/704567400)
+
 Davacı tarafından; dava konusu 1/100.000 ölçekli çevre düzeni planı değişikliğinin proje odaklı bir değişiklik olduğu, çevre düzeni planı değişikliğine konu alanda daha önce de termik santral yapımı amacıyla başvurularda bulunulduğu ve bu başvuruların davalı idarece reddedildiği, termik santralin neden olacağı hava kirliliğinin de katı atıkların karasal ve denizel alanları, turizm sektörünü nasıl etkileyeceğinin değerlendirilmediği, çevre düzeni planı değişikliğinin, değişiklik öncesinde planlama bölgesinin bütünü için düzenlenen, planlamadaki ilke ve esasları ortaya koyan plan açıklama raporunda yer alan amaçlarla çeliştiği, çevre düzeni planı ana kararlarını, sürekliliğini ve bütünlüğünü bozduğu, bölgedeki turizm faaliyetini sonlandıracağı ve bölge ekonomisini derinden etkileyeceği, anılan değişikliğin sağlıklı çevrede yaşama hakkına, çevre mevzuatına, uluslararası mevzuata ve kamu yararına aykırılık teşkil ettiği ileri sürülmektedir.
 
 …
@@ -193,6 +219,8 @@ Termik santralin yapılması için daha önce sunulan alternatif alanların, ilg
 Çevre ve Şehircilik Bakanlığı tarafından 27.10.2016 tarihinde onaylanan Zonguldak-Bartın-Karabük Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planı Değişikliğinin ... Termik Santrali 1320 MWe, Kalker Ocakları ve Kül Depolama Sahası ile ... Limanı Dolgu Alanı ve Rıhtım'a ilişkin kısmının İPTALİNE …
 
 ## Danıştay 6. D. 2017/4787 E., 2021/10171 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/704574700)
 
 Termik santralin yapılması için daha önce sunulan alternatif alanların, ilgili kurum ve kuruluş görüşleri ile uzman raporları doğrultusunda yer seçimine uygun olmadığının ortaya konulduğu, dava konusu 1/100.000 ölçekli çevre düzeni planına ilişkin planlama çalışması sürecinde de ilgili kurum ve kuruluşların görüşlerinin alındığı, bahsi geçen turizm, balıkçılık, orman alanları vb. konular diğer kurum ve kuruluşların yetki ve sorumluluğunda bulunduğundan termik santral projesine ilişkin ÇED sürecinde ilgili kurum ve kuruluş görüşlerinin istendiği ve söz konusu kurumların olumlu görüşlerinin de Bakanlığa iletildiği, çevre düzeni planı değişikliğinin ÇED Olumlu Kararı doğrultusunda yapılan analiz ve değerlendirmeler sonucunda onaylandığı, ÇED sürecinde anılan faaliyetin çevreye olabilecek olası olumsuz etkilerinin değerlendirildiği, çevre düzeni planlarının koruma ilkeleri de dahil olmak üzere çevresel ve kültürel değerlerin korumasına ilişkin plan hükümleri bulunduğu ve mevzuat açısından faaliyetin gerçekleştirilmesi sırasında çevre düzeni planının tüm kararlarına uyulmasının zorunluluk taşıdığı, dava konusu işlemde hukuka aykırılık bulunmadığı savunulmaktadır.
 
@@ -207,9 +235,13 @@ Gelinen nokta itibariyle, 1/100.000 çevre düzeni planı değişikliğine konu 
 
 ## Danıştay 6. D. 2021/8346 E., 2021/9247 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/704930000)
+
 Yukarıda yer alan mevzuat hükümlerinden de anlaşılacağı üzere, menfaat ihlalinde ilgilinin idari işlemle meşru, kişisel ve güncel bir menfaat ilişkisinin kurulması gerektiği açık olup çevre düzeni planı değişikliği taleplerinde ilgililerin ancak kendi mülkiyetlerinde bulunan taşınmazlara ilişkin kullanım kararlarının değiştirilmesini talep edebileceği dikkate alındığında, davacıların, uyuşmazlığa konu parselin malikleri olmadığından, bu parsel üzerinde yapılan çevre düzeni planı değişikliğinin iptali isteminde kişisel, meşru ve güncel bir menfaatlerinin etkilenmediği sonucuna varılarak 2577 sayılı Yasanın 10.maddesi kapsamında çevre düzeni planı değişiliği isteminde bulunan davacılar … Derneği ve … Derneği yönünden davanın ehliyet yönünden reddine karar verilmesi gerekmektedir.
 
 ## Danıştay 6. D. 2017/4844 E., 2021/7163 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/679282000)
 
 Dava konusu işlemin aşağıda belirtilen nedenlerle şehircilik ilkelerine, planlama esaslarına ve kamu yararına aykırı olduğu ileri sürülerek iptali gerektiği ileri sürülmektedir.
 

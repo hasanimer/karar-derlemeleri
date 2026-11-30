@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 21. HD 2023/322 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/877269500)
+
 Davalı vekili cevap dilekçesinde özetle; açılan davayı kabul etmediklerini, Ankara 18. İcra Müdürlüğü'nün 2021/6347 Esas sayılı dosyasında müvekkiline borçlu olmadıklarının tespit edilmesini talep ettiğini, davacıların iddia ve talepleri müvekkili şirkete izafe edilebilecek herhangi bir kusur bulunmadığından haksız ve hukuka aykırı talepler olduğu, huzurdaki davanın reddi gerektiğini, keşidecisi davacılar olan 30.12.2011 tanzim 04.09.2018 vade tarihli 140.000,00 TL bedelli bono alacağına karşılık müvekkiline teslim edildiğini, bono bedelinin vadesi geçtiği halde ve müvekkilinin müteaddit uyarılarına rağmen ödenmediğini, ödenmeyen bono bedeli için Ankara 18.
 
 …
@@ -43,6 +45,8 @@ Davalı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince 
 
 ## İstanbul BAM 12. HD 2022/1659 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/831677900)
+
 …
 
 : Dava, İİK 72.madde uyarınca kıymetli evraktan kaynaklanan menfi tespit davasıdır.Menfi tespit davası, İcra ve İflâs Kanunu’nun72.maddesinde düzenlenmiştir. Bu maddeye göre, borçlu, icra takibinden önce veya takip sırasında ya da icra takibinden sonra borçlu bulunmadığını ispat için menfi tespit davası açabilir. Bu dava maddi hukuk ve usul hukuku bakımından genel hükümlere dayalıdır ve normal bir hukuk davası olarak açılır.Menfi tespit davasında ispat yükü, kural olarak davalı alacaklıya düşer. Davacı (borçlu), davalının (alacaklının) varlığını iddia ettiği hukukî ilişkiyi sadece inkâr etmekle yetinmekte ise, başka bir deyişle bu hukukî ilişkinin (borcun) hiç doğmadığını ileri sürmekte ise ispat yükü davalıya düşer. Çünkü hukukî ilişkinin (borcun) varlığını iddia eden davalı olduğu için, ispat yükü davalı alacaklıya düşer. (6100 sayılı Hukuk Muhakemeleri Kanunu (HMK) m. 190; 4721 sayılı Türk Medeni Kanunu (TMK) m.6).
@@ -54,6 +58,8 @@ Davalı taraf bunu ispat yönünde herhangi somut bir delil sunmadığı gibi ti
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davalı vekilinin ve katılma yoluyla davacı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2022/1657 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/830078000)
 
 İLK DERECE MAHKEMESİ KARARI:
 Mahkemece, davacı şirketin, dava konusu çekleri davalı bankaya tahsil için teslim ve tevdii ettiğine dair dosyaya herhangi bir delil sunamadığı,davacı şirket, çekleri bankadan alıp gerekli yasal yollara başvurmak suretiyle tahsili seçeneğini de kullanmadığı, davalı bankaya teslim ettiğini iddia ettiği çeklerin kendisine verilmesine neden olan alt ticari ilişki ile ilgili olarak çekleri keşide eden müşterilerinden çekleri tahsil yoluna gitmemiş, çeklerin tahsil edilme imkânının kalmadığını da ispat edemediğini, dava konusu yaptığı çeklerle ilgili olarak yapılacak işlemlerde tamamen davalı bankayı yetkili kılmış,banka tarafından herhangi bir işlem yapmama inisiyatifini sözleşmeyle davalı bankaya devretmiş, işlem yapılmama halinde uğrayabileceği zararlardan da peşinen feragat ederek hak ve menfaatlerini korumak için gerekli davranış ve girişimlerde bulunmamış, mevcut davada ise tüm bu davranışlar nedeniyle kendi kusuru yokmuş gibi soyut beyanlarla davalı bankanın kusurlu ve sorumluluğunu iddia ederek çek bedellerinin tahsilini talep ettiğini , davacı şirketin ticari faaliyetlerinde basiretli bir tacir gibi hareket etmek zorunda oluşu da göz önünde alınarak soyut beyanlarla davalı
@@ -74,6 +80,8 @@ Davacı vekilinin bu hususa yönelik istinaf nedeni yerinde olduğundan istinaf 
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun kabulüne, İstanbul 11. Asliye Ticaret Mahkemesi'nin 2014/238 Esas- 2019/510 Karar sayılı 11/12/2019 tarihli kararının, HMK.'nun 353(1)b-2 gereği KALDIRILMASINA; "Zarar doğma şartı gerçekleşmediğinden davanın REDDİNE …
 
 ## İstanbul BAM 54. HD 2022/869 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/852126400)
 
 DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE: Yasal dayanak:Hukuk Muhakemeleri Kanunu; 4,190, 191. maddeleri, Türk Medeni Kanunu 6. maddesi, Türk Borçlar Kanunu 299 vd maddeleri, Yargılama konusu olayda: Davacılar vekili dava dilekçesinde; davalı alacaklı tarafından, müvekkilleri aleyhine, İstanbul Anadolu ... İcra Müdürlüğünün ... esas sayılı dosyasından takip başlatıldığını, söz konusu takibin durdurulması taleplerinin İstanbul Anadolu 5. İcra Hukuk Mahkemesinin 2022/252 esas sayılı dosyasından reddedildiğini, müvekkillerinin davalı şirkete herhangi bir borçlarının bulunmadığını, takibe dayanak senedin teminat senedi olduğunu, müvekkili ... açısından ise husumet itirazlarının bulunduğunu, müvekkili şirket ile davalı şirket arasında yapılan iskele kiralama sözleşmesinin m bendinde teminat kararlaştırıldığını ve teminat senedinin sözleşmenin eki olarak düzenlendiğini, senedin boş olarak düzenlendiğini, davalı tarafından sonradan doldurulduğunu, söz konusu senedin teminat senedi olması sebebiyle müvekkillerinin herhangi bir borcu bulunmadığını, senedin düzenleme tarihi içermediğini belirterek, müvekkillerinin İstanbul Anadolu ...
 İcra Müdürlüğünün ... esas sayılı icra takibi ve dayanak senet sebebiyle borçlu olmadığının tespitine, %20 'den az olmamak üzere kötü niyet tazminatına hükmedilmesine karar verilmesini talep ve dava etmiştir. Davalı vekili sunmuş olduğu cevap dilekçesinde; davacı ...nin senedin tanzim edildiği tarihte diğer borçlu davacı şirketin yetkilisi olduğunu, davacı tarafından şirket kaşesi dışına atılan imzadan bizatihi kendisinin sorumlu olduğunu, aval olarak senetten sorumlu olduğunu, takibe dayanak olan senedin teminat senedi olmadığını, üzerinde teminat senedi olduğuna dair herhangi bir ifadenin yer almadığını, senet incelendiğinde, senedin düzenleme tarihi içerdiğinin görüleceğini, davacıların takip konusu senet kapsamında iskelenin hasarsız ve eksiksiz teslim edilmesi sebebiyle müvekkili şirkete borçlarının bulunmadığı yönündeki iddianın kabulünün mümkün olmadığını, takip konusu senette mücerretlik ilkesinin söz konusu olduğunu belirterek, davanın reddine karar verilmesini talep etmiştir.Mahkemece; İstanbul Anadolu 10. Asliye Ticaret Mahkemesinin 2020/235 değişik iş esas sayılı dosya örneği ile İstanbul Anadolu ...
@@ -108,6 +116,8 @@ Bu itibarla mahkemece, senet konusu kazadan dolayı davalının tazminat ödeyip
 
 ## İstanbul BAM 44. HD 2021/1467 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/706677600)
+
 Takibe konu senedin, mülkiyeti davacıya ait aracın davalının kullanımında iken meydana gelen kaza sebebiyle oluşan zararların teminatı olarak verildiği tarafların ve mahkemenin kabulündedir. Teminat senetleri teminat altına aldığı husus gerçekleşerek, teminat fonksiyonunun ortadan kalktığı ve muayyen, muaccel bir borç haline geldiği taktirde takip ve dava konusu yapılabilir. (YHGK'nun 29/06/2021 tarihli 2017/(6) 3-969 esas ve 2021/866 karar sayılı kararı) Teminat senetlerinde borcun doğumu için teminat fonksiyonunun gerçekleşmesi şart koşulduğundan, kambiyo senetlerinde bulunması gereken kayıtsız şartsız borç ikrarını içermediğinden, kambiyo senedi vasfında değildir ve kambiyo senetlerine mahsus ilamlı takip yapılamaz. Davacı vekili davalı aleyhine ilamsız takip başlatmıştır. Taraflar tacir olmadığı gibi, senet arkasındaki şerhte, kaza sonucu araçta oluşan zararın sürücü tarafından araç malikine ödeneceği taahhüt edildiğinden, ticari iş niteliğinde olmadığı, taraflar arasında hizmet akdinin bulunduğu da iddia edilmediğinden, iş ilişkisinden doğmadığı sabittir.
 HMK 114/1-c maddesindeki düzenleme gereği mahkemenin görevli olması dava şartı olup, dava şartları ve görev kamu düzenine ilişkin olduğundan mahkemece re'sen de incelenmesi gerekir. Davanın ticaret mahkemesinde görülebilmesi için, TTK 4. maddesi uyarınca davanın konusunun TTK'da düzenlenen bir husustan doğması veya tarafların tacir olup, dava konusunun ticari işletmelerine ilişkin olması zorunludur. Takip ve dava konusu senedin teminat senedi olduğunun sübut bulması sebebiyle bono vasfı olmadığından, TTK'da düzenlenme koşulu gerçekleşmediği gibi, taraflar tacir ve borç ticari işletmelerine ilişkin bulunmadığından, TTK 4. madde kapsamında ticari dava niteliğinde olmadığı sabittir. Bu nedenle davanın ticaret mahkemesinde görülmesi mümkün değildir. (Yargıtay 13. HD'nin 2016/2345 esas ve 2017/6774 karar, Yargıtay 6. HD'nin 2013/15615 esas ve 2014/7147 karar, aynı dairenin 2012/2314-5893 esas ve karar sayılı kararı ile Yargıtay 9.
 
@@ -128,6 +138,8 @@ O halde bonoya dayalı icra takibinden dolayı borçlu olunmadığının tespiti
 
 ## İstanbul BAM 17. HD 2021/694 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/662621700)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece, çekin teminat amaçlı olduğunu savunan davalı tarafın savunmasını kanıtlaması gerektiğini, takibe konu çekin üzerinde teminat çeki olduğuna dair kayıt olmadığı gibi, davalı tarafça sunulan sözleşmede de takip konusu çekin teminat senedi olduğuna ve teminat çeki düzenleneceğine dair kayıt bulunmadığı, çek fotokopisi altındaki davacı şirket çalışanı yazısının çekin teminat çeki olduğunu göstermeye yetmeyeceği, davalıların takibe itirazının haksız olduğu ve depo emrine rağmen borcun ödenmediği gerekçesiyle davalıların takibe itirazlarının kaldırılmasına ve iflaslarına karar verilmiştir.
 
 …
@@ -136,6 +148,8 @@ Esas sayılı dosyasında, davalı borçlu şirketler hakkında 15/02/2017 keşi
 Davanın yasal sürede ve şekil şartlarına uygun açılmış olduğu, alacaklı tarafından iflas avansının mahkeme veznesine depo edilmesi edildiğini anlaşılması sonrasında işin esası incelenmiştir.Davalı taraf, takip konusu çekin davacı ile davalı ...arasındaki sözleşme konusu işin temini için davacıya verildiğini savunmuştur. TTK'nın 780 maddesi uyarınca, çekin, kayıtsız ve şartsız belirli bir bedelin ödenmesi havalesini içermesi gerekir. Bir çekin taraflar arasındaki sözleşmeye göre kredi sözleşmesinin güvencesi olarak düzenlendiğinin ispatlanması halinde, bu çek teminat çekidir. Böyle bir çeke dayanılarak kambiyo senetlerine mahsus takip yapılamaz.Somut uyuşmazlıkta, Yargıtay 12. HD'nin 02/10/2017 tarih ve 2016/2014,11705 sayılı kararında da belirtildiği üzere; takip dayanağı çekte teminat amaçlı verildiğine yönelik bir açıklama olmadığı gibi, borçlunun çekin takip alacaklısı davacıya teminat olarak verildiği iddialarını senede açıkça atıf yapan bir sözleşme ile de ispatlamış değildir.
 
 ## İstanbul BAM 44. HD 2021/99 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/629040100)
 
 Dava; kambiyo senedinden kaynaklı menfi tespit istemine ilişkin olup, uyuşmazlık senedin teminat olarak alınıp alınmadığı, senedin kötü niyetli olarak icra işlemine konu olup olmadığı hususlarına ilişkindir.
 

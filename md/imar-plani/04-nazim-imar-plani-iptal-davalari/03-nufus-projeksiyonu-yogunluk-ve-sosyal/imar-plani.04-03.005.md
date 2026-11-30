@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2022/3608 E., 2024/706 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1052830800)
+
 İzmir ili, Dikili ilçesi, … Mahallesi, … Mevkii, …, … ve … parsel sayılı taşınmazları kapsayan yaklaşık 764.079 m2 yüz ölçümüne sahip alana ilişkin Kültür ve Turizm Bakanlığı tarafından 24/12/2019 tarihinde onaylanan 1/5000 ölçekli nazım imar planı ve 1/1000 ölçekli uygulama imar planının iptali istenilmiştir.
 
 …
@@ -43,6 +45,8 @@ Planlama alanının kent merkezindeki kullanımlar ile bütünlük teşkil edece
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…
 
 ## Danıştay İdare Dava Daireleri Kurulu 2023/3167 E., 2024/513 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1064397000)
 
 …
 
@@ -71,6 +75,8 @@ Davanın reddine ilişkin Danıştay Altıncı Dairesinin 03/10/2023 tarih ve E:
 
 ## Danıştay İdare Dava Daireleri Kurulu 2023/2915 E., 2024/512 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1064400500)
+
 Hazineye ait Ankara ili, Çankaya ilçesi, … Mahallesi, … ada, … parsel sayılı taşınmaza ilişkin Özelleştirme İdaresi Başkanlığı tarafından hazırlanan, … tarih ve … sayılı Cumhurbaşkanı kararıyla onaylanan 1/5000 ölçekli nazım 1/1000 ölçekli uygulama imar planlarının iptali istenilmiştir.
 
 …
@@ -85,6 +91,8 @@ Temyize konu Daire kararının iptale ilişkin kısmının yukarıda belirtildi�
 
 ## Danıştay 6. D. 2022/849 E., 2024/185 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047527700)
+
 Davacı, yapının riskli yapı tespiti yapılarak yıkılan bir yapı olduğu halde 6306 sayılı Kanunun ve uygulama yönetmeliği kapsamında yer alan istisnaların kendisine uygulanmamasının Yasaya aykırı olduğu, yıkılan binada inşaat alanının toplam 2445,80 m2 olduğu, yeni yapılacak binada ise 6708,70 m2 olacağı, Yasada, 6306 sayılı Kanun kapsamında yapılan uygulamalarda fonksiyon değişikliğine bakılmaksızın mevcut inşaat alanının 1,5 katına kadar olan yeni inşaatlar için belediyelerce harç ve ücret alınmayacağı düzenlemesinin bulunduğu, anılan düzenleme ile getirilmek istenen bir istisnanın uygulama yönetmeliğinde 7 ay sonra değişiklik yapılarak kaldırılmasında hukuka uyarlık bulunmadığı, kanunun getirmediği bir sınırlamanın yönetmelikle getirilemeyeceği, yürütme organlarının yetkisinin yasama organınca belirlenen kanun kapsamında sınırlı bir yetki olduğu, uyuşmazlık konusu Yönetmelik değişikliğinin bu yetkinin aşılması niteliğinde işlem tesis edilmesine neden olduğu gibi 6306 sayılı Kanunla yapılması hedeflenen dönüşümün amacına da aykırı olduğu, yıkılan yapının hiç otoparkı yokmuş gibi ücretlendirilmesine neden olan hükmün hakkaniyete de aykırı olduğu ileri sürülmüştür.
 
 …
@@ -98,6 +106,8 @@ Benzer biçimde, Kanunun 37. maddesinin 2. fıkrasında, herhangi bir sebeple, b
 1\. 21/06/2019 tarih ve 30808 sayılı Resmi Gazetede yayımlanan (6306 sayılı Kanun Uygulama Yönetmeliğinin 16. maddesinin 12. fıkrasında değişiklik yapılmasına ilişkin) 6306 sayılı Kanun Uygulama Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmeliğin davaya konu 12. maddesinin 9. fıkrasındaki düzenlemenin, "Kanunun 7. maddesinin (...) onuncu fıkralarında belirtilen şartlar dahilinde alınmaması gereken (...) ücretler" kapsamında otopark ücretinin istisnalar arasından kaldırılmasına yönelik kısmının ve 14/12/2021 tarih ve 1426 sayılı Niğde Belediye Encümen kararının İPTALİNE …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2023/1936 E., 2024/95 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1050105800)
 
 İzmir ili, Karşıyaka ilçesi, ... Mahallesi, ... ada ... parsel sayılı taşınmaza yönelik imar planı değişikliği yapılarak, anılan taşınmazın "ibadet yeri tercihli konut alanı" olarak planlanması istemiyle yapılan başvurunun reddine ilişkin Karşıyaka Belediye Meclisinin ... tarih ve ... sayılı kararının iptali istenilmiştir.
 
@@ -121,6 +131,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin ... İda
 
 ## Danıştay 6. D. 2022/6596 E., 2024/83 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047992500)
+
 Davacı, davaya konu alanın mutlak tarım arazisi olduğunu, 5403 sayılı Kanun gereği korunması gerektiğini, çevresel etki değerlendirmesi yapılmadığını, alanın organize sanayi bölgesi olarak planlanmasında kamu yararı bulunmadığını ileri sürmektedir.
 
 …
@@ -134,6 +146,8 @@ Balıkesir - Çanakkale Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Pla
 Çevre düzeni planı kararlarının, kurumlardan ve arazi çalışmalarından elde edilen veriler, nüfus projeksiyonları ve yerel idarelerin imar planları, bölgesel yatırım kararları, koruma statülü alanlar, ulaşım ağları gibi plana girdi sağlayan veriler değerlendirilerek oluşturulması gerekmektedir. Genel ilke olarak, plan kararları ile fiziksel çevreyi sağlıklı bir yapıya kavuşturmak, yatırımların yer seçimlerini ve gelişme eğilimlerini yönlendirmek ve toprağın korunma, kullanma dengesini en rasyonel biçimde belirlemek amaçlanır.
 
 ## Danıştay 6. D. 2019/12803 E., 2023/9320 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043560900)
 
 Ankara Büyükşehir Belediye Meclisinin … tarih ve … sayılı kararı ile onaylanan Ankara ili, Mamak ilçesi, Yeni Mamak KDGPA Güney 10. Etap 1/5000 ölçekli Nazım İmar Plan Değişikliği ile … tarih ve … sayılı kararı ile onaylanan Yeni Mamak KDGPA Güney 10.
 
@@ -157,6 +171,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine yönelik olarak yapılan istin
 
 ## Danıştay 6. D. 2021/1422 E., 2023/9279 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044694500)
+
 İstanbul İli, Arnavutköy İlçesi, … Mevkii, … parsel sayılı taşınmazı kapsayan Arnavutköy Merkez ve Çevresi 1/1000 Ölçekli Uygulama İmar Planı değişikliğinin kabulüne ilişkin … tarihli, … sayılı Arnavutköy Belediye Meclisi kararı ile anılan kararın onayına dair … tarihli, … sayılı İstanbul Büyükşehir belediye Meclisi kararının iptali istenilmiştir.
 
 …
@@ -178,6 +194,8 @@ Dava dosyasında yer alan bilgi ve belgelerin değerlendirmesinden; olayda, dava
 Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile anılan kararının kaldırılarak yukarıda özetlenen gerekçeyle davanın reddi yolundaki temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2022/2634 E., 2023/9124 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044711300)
 
 Adana ili, Çukurova ilçesi, Kurttepe Mahallesi, … ada, … parsel ve … ada, … parsel sayılı taşınmazların bulunduğu alanda Çevre ve Şehircilik Bakanlığı Tabiat Varlıklarını Koruma Genel Müdürlüğünün … tarih ve … sayılı işlemiyle onaylanan Adana Seyhan Baraj Gölü Yaban Hayatı Geliştirme Sahası 1.Etap 1/5000 ölçekli Nazım İmar Planının iptali istenilmiştir.
 

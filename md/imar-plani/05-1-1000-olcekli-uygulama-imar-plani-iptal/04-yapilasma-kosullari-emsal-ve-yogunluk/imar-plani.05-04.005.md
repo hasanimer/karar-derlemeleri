@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2021/8994 E., 2024/7462 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1135297900)
+
 İmar planı değişikliğinin parçacıl nitelikte olduğu, 1/25.000 ölçekli Başkent Ankara Nazım İmar Planına aykırı olduğu, taşınmazın E: 0.50 ticaret alanından E:2,00 konut alanına alınmasına ilişkin bilimsel ve nesnel gerekçelerin bulunmadığı, komşu parselde emsal 0,50 yapılaşma koşullarında kreş ve idari ve sosyal tesis bulunduğu, planlamanın çevresiyle uyumlu olmadığı, yeterli sosyal donatı alanı ayrılmadığı, kentsel teknik altyapı etki değerlendirmesi raporu bulunmadığı, şehircilik ilkelerine, planlama esaslarına aykırı olduğu ileri sürülerek dava konusu imar planlarının iptali istenilmiştir.
 
 …
@@ -36,6 +38,8 @@ Bilirkişi raporunda, "dava konusu taşınmazın yaklaşık 0,16 hektarlık kıs
 arasında olmasının beklendiği, bu haliyle 1/1000 ölçekli uygulama imar planının tarif ettiği yapılaşma koşullarının ve savunma dilekçesinde sunulan ek nüfus bilgisinin 1/5000 ölçekli nazım imar planı ile uyuşmadığının görüldüğü, bu itibarla uygulamaya yön veren temel doküman olan 1/1000 uygulama imar planında konut büyüklüğüne ya da bağımsız bölüm sayısına ilişkin bir not düşülmemesi, konut alanı içerisindeki yeşil-açık alan ilişkisinin ve yaya-araç dolaşımının nasıl çözüleceği konusunda ipucu sunulmamış olması alanda gerçekleşmesi beklenen yapılaşma ve yoğunluk açısından bir belirsizlik doğurduğu, bu durumun planların kademeli birlikteliği ilkesine aykırılık oluşturduğu" tespitlerine yer verilmiştir.
 
 ## Danıştay 6. D. 2019/15466 E., 2024/7356 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1115961800)
 
 …
 
@@ -62,6 +66,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2020/7772 E., 2024/6995 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1135313100)
+
 Denizli İli, Pamukkale İlçesi, ... Mahallesi, ... ada, ... sayılı parseli kapsayan alanda 3194 sayılı İmar Kanunu'nun 18. maddesi uyarınca yapılan parselasyon işleminin kabülüne ilişkin Denizli Büyükşehir Belediye Encümeninin ...tarih ve ... sayılı kararı ile bu karara yapılan itirazın reddine dair Denizli Büyükşehir Belediye Encümeninin ... tarih ve ... sayılı kararı ve parselasyon işleminin dayanağı Denizli Büyükşehir Belediye Meclisinin ... tarih ve ... sayılı kararıyla kabul edilen 1/5000 ölçekli nazım imar planı ve 1/1000 ölçekli uygulama imar planı değişikliklerinin iptali istenilmiştir.
 
 …
@@ -87,6 +93,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin İdare Mahkemesi kara
 
 ## Danıştay 6. D. 2023/1551 E., 2024/6759 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1115179900)
+
 Dava konusu düzenlemelerin, kararın içeriğinde ayrıntısına yer verilen iddialarla iptali gerektiği ileri sürülmüştür.
 
 …
@@ -106,6 +114,8 @@ ilgili idarelerce yapılması gerektiği savunulmaktadır.
 2\. 31.12.2022 tarih ve 32060 sayılı Resmi Gazete'de yayımlanan Planlı Alanlar İmar Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmeliğin 8. madesiyle Yönetmeliğin Geçici 5. maddesinin 1. fıkrasında yapılan düzenlemenin İPTALİNE oybirliğiyle …
 
 ## Danıştay 6. D. 2024/6523 E., 2024/6266 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1115315600)
 
 Bilecik ili, Bozüyük ilçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmazın bulunduğu alanda Bozüyük Belediye Meclisinin ... tarihli, ... sayılı kararıyla onaylanan 1/5000 ölçekli revizyon nazım imar planı ve 1/1000 ölçekli revizyon uygulama imar planının iptali istenilmiştir.
 
@@ -132,6 +142,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2021/5250 E., 2024/5115 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107740400)
+
 Samsun ili, Alaçam ilçesi, ...Mahallesi, ... ada, ... sayılı parsele ilişkin... tarih ve ... sayılı büyükşehir belediye meclisi kararıyla onaylanan 1/5000 ölçekli nazım imar planı değişikliği ile ...tarih ve ... sayılı belediye meclisi kararıyla kabul edilen ve ... tarih ve ... sayılı büyükşehir belediye meclisi kararıyla onaylanan 1/1000 ölçekli uygulama imar planı değişikliği ve bu plan değişikliğine dayanılarak taşınmaza verilen 13/07/2018 tarihli yapı ruhsatının iptali istenilmiştir.
 
 …
@@ -154,6 +166,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2020/7802 E., 2024/4372 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1093567900)
+
 Aydın ili, Söke ilçesi, ... Mahallesi, ... ada, ... sayılı parselin bulunduğu alanda Söke Belediye Meclisinin ... tarihli, ... sayılı kararı ile uygun görülen ve Aydın Büyükşehir Belediye Meclisinin ... tarihli, ... sayılı kararı ile onaylanan 1/1000 ölçekli uygulama imar planının iptali istenilmiştir.
 
 …
@@ -170,6 +184,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2021/8895 E., 2024/3814 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1093906400)
+
 Dava konusu çevre düzeni planı notu değişikliklerinin aşağıda aktarılan iddialarla hukuka aykırı olduğu ileri sürülerek iptali istenilmektedir.
 
 …
@@ -181,6 +197,8 @@ Dava konusu işlemin aşağıda açıklanan nedenlerle şehircilik ilkelerine, p
 Kırsal yerleşme alanları için verilmiş olan yapılanma koşulları ile çevre düzeni planı kararları arasında uygulamalarda bütünlüğün sağlanması ve imar planları yapılıncaya kadar yapılanma koşullarının Plansız Alanlar İmar Yönetmeliği doğrultusunda belirlenerek işlemlerin yürütülmesi amacıyla davaya konu işlemin tesis edildiği, çevre düzeni planında kırsal yerleşme alanlarının şematik olarak gösterildiği, kırsal yerleşme alanlarında, koruma ve gelişim ilkelerine uygun imar planlarının hazırlanmasının esas olduğu, bu planlar yapılıncaya kadar çevre düzeni planında belirlenen yapılanma koşulları çerçevesinde işlemlerin yürütüleceği savunulmaktadır.
 
 ## Danıştay 6. D. 2022/7834 E., 2024/3244 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1072535000)
 
 Mülkiyeti davalı yanında müdahil olan … Tarım Ürünleri Tohumculuk ve Motorlu Araçlar Gıda Taahhüt San. ve Tic. Ltd.
 
@@ -205,6 +223,8 @@ Dosyanın incelenmesinden, her ne kadar İdare Mahkemesince, dava konusu imar pl
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…
 
 ## Danıştay İdare Dava Daireleri Kurulu 2024/2366 E., 2024/2951 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1137023500)
 
 …
 

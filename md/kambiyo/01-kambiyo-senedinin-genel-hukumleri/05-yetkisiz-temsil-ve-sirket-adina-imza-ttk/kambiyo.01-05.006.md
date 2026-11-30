@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 43. HD 2025/1537 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182910100)
+
 Davalı vekili cevap dilekçesinde özetle; davacının söz konusu 3.842,31 TL alacak talebini davalı müvekkil şirkete iletmediğini, davalının 75.000 USD tutarlı 132.690,00 TL karşılığı fatura alacağının teslim alının üç adet çek ile karşılanması nedeniyle davacının iddia ettiği 3.842,31 TL tutarı daha doğrusu 3.207,51 TL haricinde başka bir borcunun bulunmadığını, davacı yanca TL tutarlı çekler nedeniyle herhangi bir kur farkının faturasının düzenlemediğini, aradaki kur farkının ödeneceği konusunda da anlaşmanın bulunmadığını, davacı şirketin aradan geçen 5 yılı aşkın süreden sonra kur farkı talebinde bulunmasının hakkın kötüye kullanılmasından başka bir şey olmadığını, davacının keza 1.296,82 USD alacağının bulunulduğu kabul edilse bile davanın zamanaşımı süresi geçtikten sonra açılmasından dolayı zamanaşımı yönünden reddinin gerektiğini, davacının 3.842,31 TL tutarlı alacak talebi yönünden davayı kabul etmiş olmamaları ve bu tutar yönünden huzurdaki davanın açılmasına müvekkil şirketin kendi hal ve davranışlarıyla sebebiyet vermemesinden dolayı yargılama giderlerinin davacının üzerinde bırakılmasına, 1.296,82 USD alacak talebi yönünden ise davanın zamanaşımı süresi içerisinde ikame
 edilmemesinden dolayı zamanaşımı nedeniyle reddine, aksi halde haksız ve hukuki mesnetten yoksun davanın esastan reddine, yargılama giderleri ve vekalet ücretinin davacı tarafa yüklenmesine karar verilmesine talep etmiştir .
 
@@ -44,6 +46,8 @@ Kur farkı alacağının istenebilmesi için, taraflar arasında kur farkının 
 Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2025/1424 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182908300)
 
 …
 
@@ -89,6 +93,8 @@ Davacı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun
 
 ## İstanbul BAM 44. HD 2025/1361 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174559900)
+
 Davacı vekili tarafından süresinde istinaf yoluna başvurulmuş olup, istinaf dilekçesinde özetle; davalı ile müvekkili şirket arasında organik organik bağ bulunmadığını, davalının üçüncü kişi adına verdiği ödünç karşılığında müvekkili şirket adına kambiyo senedi düzenlendiğini iddia ettiğini, oysa senedin borçlusu/keşidecisinin ... Petrol Ltd.
 
 …
@@ -104,6 +110,8 @@ Davalı dava dışı ...'in kendisinden şirket için borç para istediğini ort
 Usûl ve yasaya uygun İstanbul Anadolu 8. Asliye Ticaret Mahkemesi'nin 07/12/2022 tarih ve 2020/494 E., 2022/891 K. sayılı kararına karşı davacı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2025/1309 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173563900)
 
 Davalı vekili istinafa cevap dilekçesi ile davacının istinaf başvurusunun reddini talep etmiştir.
 
@@ -124,6 +132,8 @@ Davacının istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddes
 
 ## İstanbul BAM 44. HD 2025/1147 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1176653600)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili hakkında davalı yan tarafından İstanbul Anadolu 10. İcra Müdürlüğü'nün ... Esas sayılı dosyası ile icra takibi başlatıldığı, ödeme emrinin müvekkiline 31.01.2022 tarihinde tebliğ edildiği, takibe dayanak senet sureti incelendiğinde, müvekkilinin şirket kaşesi üzerine imza attığı, açıkta imzasının bulunmadığının görüleceğini, işbu senetten kaynaklı olarak müvekkilinin şahsı için icra takibi hukuken açılamayacağından, haksız takibin iptali için İstanbul Anadolu 15.
 
 …
@@ -142,6 +152,8 @@ Tüm bu nedenlerle; ilk derece mahkemesi kararında usul ve esas yönünden huku
 Usûl ve yasaya uygun İstanbul Anadolu 2. Asliye Ticaret Mahkemesinin 01/12/2022 tarih ve 2022/100 E. 2022/994 K. sayılı kararına karşı davacı vekili tarafından yapılan istinaf talebinin 6100 sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 22. HD 2025/1113 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177109300)
 
 Davacı; davaya konu çekin yetkisiz temsilci tarafından azilnameden sonra keşide edildiğini, ayrıca temsile yetkili olduğu dönemde münferiden temsile yetkili olmadığı ve bedel olarak da sınırlı yetkisi olduğu müvekkilinin yetkisiz temsilci tarafından keşide edilen çek nedeni ile sorumlu olmadığını iddia etmiş, lehtar davalı vekili ise; çekin ileri tarihli olarak ve yetkili temsilci tarafından düzenlendiğini, ciro yoluyla hamil de iyiniyetli hamil olduğunu savunmuştur.
 

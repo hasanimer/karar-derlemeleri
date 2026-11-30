@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 12. HD 2015/1168 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/171595100)
+
 Takip dayanağı 3026133 nolu 20.05.2013 keşide tarihli ve 100.000 TL bedelli çek yönünden yapılan incelemede: Çekin ön yüzünde ödendi ibaresi bulunduğundan İİK'nun 169/a-1 maddesi uyarınca çekin ödendiği kabul edilerek İİK'nun 169/a-5. maddesine göre anılan çek yönünden takibin durdurulmasına karar verilmesi gerekir. Öte yandan icra mahkemesi dar yetkili mahkeme olup, borca itiraz halinde ancak İİK'nun 169/a maddesi uyarınca inceleme yapabilir. Alacaklı vekilinin takip dosyasına sunmuş olduğu ziraat bankası dekontu ve dava dışı.... İcra Dairesinin 2013/11395 E. sayılı dosyası yorumlanarak itirazın reddine karar verilmesi doğru değildir.
 
 Takip dayanağı 3026136 nolu 20.05.2013 keşide tarihli ve 100.000 TL bedelli çek yönünden yapılan incelemede: Çekin ön yüzünde sol alt köşeden sağ üst köşeye doğru birbirine paralel iki çizginin çizili olduğu ve çizgiler arasında herhangi bir yazı ve ibarenin bulunmadığı görülmektedir. Dayanak çek bu hali ile 6102 sayılı TTK'nun 803 ve devamı maddelerinde düzenlenen genel olarak çizilen bir çek niteliğindedir. Bir diğer ifade ile çekin ön yüzünün birbirine paralel iki çizgi ile çizili olması halinde, belge çizgili çek olup, bu durum kambiyo senedi vasfını etkilemediği gibi çek bedelinin ödendiği anlamına da gelmez. O halde mahkemece TTK'nun 803 ve devamı maddelerine göre inceleme yapılarak oluşacak sonuca göre karar verilmesi gerekirken eksik inceleme ile yazılı şekilde hüküm tesisi isabetsizdir.
@@ -30,6 +32,8 @@ Takip dayanağı 3026136 nolu 20.05.2013 keşide tarihli ve 100.000 TL bedelli �
 SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda (1) ve (2) nolu bentte yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Adana BAM 9. HD 2026/748 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203714200)
 
 Davalı vekili, davacı, dilekçesinde müvekkil ile aralarında faize para alışverişinden dolayı müvekkilden birden fazla borç senedi aldığını beyan etmiş ise de bu durum gerçeği yansıtmadığını, müvekkilinin davalıdan almış olduğu borca karşılık alacağını tahsil edebilmek amacıyla icra takibinde bulunmuş ve akabinde icra dairesi tarafından ödeme emri düzenlendiğini, müvekkil hiç bir zaman vermiş olduğu borç para için faiz talep etmediğini, HMK madde 200 "Bir hakkın doğumu, düşürülmesi, devri, değiştirilmesi, yenilenmesi, ertelenmesi, ikrarı ve itfası amacıyla yapılan hukuki işlemlerin yapıldıkları zamanki, miktar veya değerleri ikibinbeş yüz Türk Lirasını geçtiği takdirde senetle ispat olunması gerekir.
 
@@ -45,6 +49,8 @@ Somut olayda; davacı taraf dava ve takip konusu bono bedellerinin ödendiğini 
 Eldeki dava dosyasında davacının ödeme savunmasına ilişkin sunduğu yazılı belgede açıkça dava ve takip konusu bonolara bir atıf yapılmadığı, bu sebeple dava ve takip konusu bono bedellerinin ödendiğinin ispatlanamadığı, yine dava konusu bono bedelleri dikkate alındığında davacı tarafın tanıkla ispat talebine davalı tarafından muvafakat edilmediği, ayrıca savcılık dosyasında takipsizlik kararı verildiği ve davacının her iki dava dilekçesinde de yemin deliline dayanmadığı nazara alındığında mahkemece gerek esas dosyada, gerekse birleşen dosyada ispatlanamayan davanın reddine karar verilmesi gerekirken aksi düşünce ve yanılgılı gerekçe ile her iki davanın kabulüne karar verilmesinin usul ve yasaya aykırı olduğu, davalı vekilinin istinaf talebinde haklı olduğu anlaşılmakla davalı vekilinin istinaf talebinin kabulüne, istinafa konu kararın kaldırılmasına, yapılan yanlışlık yeniden yargılamayı gerektirmediğinden Dairemizce esas hakkında yeniden hüküm kurulmasına ve her iki davanın esastan reddine dair aşağıdaki şekilde karar verilmiştir.
 
 ## İstanbul BAM 17. HD 2026/198 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194846300)
 
 Mahkemece; somut olayda iflas takibi aşamasında borçluların takibe herhangi bir itirazının bulunmaması nedeniyle takibin kesinleştiği, iş bu davanın açıldığının İİK'nın 173. maddesi uyarınca İİK'nın 166. maddesinde yer alan usul ile ilân edildiği, İİK'nın 160. maddesi gereğince davacı tarafça iflas avansının mahkeme veznesine yatırıldığı, davalı borçlulara İİK'nın 173. maddesi uyarınca duruşma tarihi itibarıyla hesaplanan depo emrinin usulüne uygun olarak tebliğ edildiği, davalı borçlular tarafından, davaya cevap verilmediği, depo emrine itiraz edilmediği ve usulüne uygun tebliğe rağmen verilen 7 günlük süre içerisinde mahkeme veznesine, icra veznesine veya alacaklıya herhangi bir ödemenin yapılmadığı, duruşma gün ve saati itibariyle de ödemenin gerçekleşmediği gerekçesiyle davalı şirketlerin iflasına karar verilmiştir.
 
@@ -70,6 +76,8 @@ Yargıtay HGK'nin söz konusu emsal içtihadı, kambiyo senetlerine mahsus haciz
 
 ## İstanbul BAM 44. HD 2025/907 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161003500)
+
 Maddesi uyarınca şikayet konusu yapılacağı, yazılı belge sunulmazsa iddianın borca itiraz kapsamında değerlendirileceği, davacı tarafça İİK 170/a. Maddesi kapsamında değerlendirme yapılabilecek bir anlaşma sunulmadığı, aynı zamanda ödeme belgesi de sunulmadığı, icra mahkemelerinin dar yetkili olması ve şekli inceleme ile karar vermesi gerektiği anlaşılmış olmakla davacı tarafın ispatlanamayan davasının reddine" karar verildiği , İstinaf başvurusunun usulden reddine karar verildiği ve temyiz üzerine Yargıtay 12. Hukuk Dairesi' nin 2021/2659 - 2021/3907 tarihli kararı ile onamak suretiyle 01/04/2021 tarihinde kesinleşmiş olduğu görülmüştür. Aynı şekilde İstanbul Anadolu 3. İcra Hukuk Mahkemesi'nin 2021/200 Esas - 2022/130 Karar İle borçlu ... tarafından açılan borca itiraz davasının da istinaf incelemesinden geçerek reddedildiği anlaşılmaktadır.
 Davacı tarafın dayandığı 18/01/2018 tarihli protokolün aslının ibraz edilemediği, belgedeki imzanın davalı tarafından inkar edildiği, belgeye dayanan davacının imzanın davalıya ait olduğunu ispat ile mükellef olduğu, fotokopi belge üzerinden imzanın aidiyeti tespit edilemeyeceğinden söz konusu protokolün uyuşmazlığın çözümü bakımından delil vasfının bulunmadığı anlaşılmıştır. Kambiyo senetleri temel hukukî ilişkiden bağımsız bir nitelik taşır ve soyut bir borç ikrarı içerir. Aksi belirtilmediği durumlarda, kambiyo senedinin mevcut asıl borç ilişkisinden doğan alacağın ifasını teminen, bu alacağın ifasının gerçekleştirilmesi uğruna düzenlendiği kabul edilir. İhdas nedeni belirtilen senedin talil edilmesi halinde bu iddianın yazılı delil ile kanıtlanması gereklidir. Senedin teminat amaçlı verildiğinin kabul edilebilmesi için, neyin teminatı olarak verildiğinin senet metninden veya 2004 Sayılı Kanun'un 169/a maddesinde öngörülen bir belge ile teminat senedi olduğunun kanıtlanması gerekir. (Yargıtay Hukuk Genel Kurulunun 24.02.2010 tarihli ve 2010/19-67 E., 2010/99 K.; 28.03.2018 tarihli ve 2017/12-1140 E., 2018/563 K.;
 11.02.2020 tarihli ve 2017/12-743 E., 2020/129 K. ile 15.09.2020 tarihli ve 2017/12-269 E., 2020/591 K. sayılı kararları) .
@@ -83,6 +91,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Usûl ve yasaya uygun İ
 
 ## İstanbul BAM 13. HD 2025/501 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1130067900)
+
 YARGITAY HUKUK GENEL KURULU E. 2017/12-357 K. 2021/824 T. 22.6.2021 "Takibe dayanak bononun üzerinde teminata ilişkin bir kayıt olmadığından borçluların başvurusu İİK'nın 169/a maddesi kapsamında borca itiraz olup, dayanak belgenin hangi ilişkinin teminatı olduğunun yazılı belge ile kanıtlanması gerekir. İİK'nın 169/a maddesi uyarınca belgede takip dayanağı senede açıkça atıf yapılması zorunlu olup, açıkça atıf yapıldığının kabulü için senedin, vade ve tanzim tarihleriyle miktarlarının belirtilmesi gerekli olup mahkemece, borçlunun teminat iddiası ile ilgili belirttiği belgeler incelenerek karar verilmesi gerekir." YARGITAY HUKUK GENEL KURULU E. 2017/12-350 K. 2021/152 T. 23.2.2021 "Bononun teminat senedi olduğu senet metninden anlaşılamıyor ise İİK'nın 169/a maddesi kapsamında bononun sözleşme ile bağlantısı kanıtlanmalıdır. Sözleşmede senedin vade, tanzim tarihi ve miktarlarına açık bir şekilde atıf bulunmalıdır. Senede açıkça atıf bulunan sözleşmede senedin teminat amacıyla verilmiş olduğu belirtilmiş olabilir. Nitekim bu hususlar Hukuk Genel Kurulunun 15.09.2020 tarihli ve 2017/12-269 E., 2020/591 K. sayılı kararında da benimsenmiştir.
 
 …
@@ -90,6 +100,8 @@ YARGITAY HUKUK GENEL KURULU E. 2017/12-357 K. 2021/824 T. 22.6.2021 "Takibe daya
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacılar vekili ve davalı vekilinin istinaf başvurusunun KABULÜ ile; İstanbul 19. Asliye Ticaret Mahkemesi'nin 14/03/2022 Tarih ve 2021/245 Esas - 2022/215 Karar sayılı kararının HMK'nın 353/1-a6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 12. HD 2025/139 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112867800)
 
 Teminatın iadesi talebi olduğunda teminatın iadesi koşullarının mevcut olup olmadığı HMK 392(2)maddesi kıyasen uygulanmak suretiyle karara bağlanacaktır.Yazı İşlerinin yürütülmesine ilişkin yönetmeliği teminatların iadesi başlıklı 217(1) maddesinde " İhtiyati tedbir veya ihtiyati haciz taleplerinde teminat olarak yatırılan para, banka mektubu, tahvil veya benzeri evrakın iadesinin istenmesi halinde yazı işleri müdürü teminatın iadesi için kanunî şartların gerçekleşip gerçekleşmediğini araştırıp bu hususu belgelendirerek görüşü ile birlikte dosyayı hâkim ya da daire başkanına sunar. Teminat gösterilmesini gerektiren sebeplerin ortadan kalktığının anlaşılması halinde mahkemece, teminatın iadesine karar verilir." denilmektedir. Somut durumda; ihtiyati haciz kararı kambiyo senedine dayalı olarak verilmiştir. Kambiyo senetlerine özgü haciz yoluyla takipte icra müdürü borçluya (örnek 10) kambiyo senetlerine mahsus haciz ödeme emri gönderir (İİK m.168). Genel haciz yolu ile takipten farklı olarak kambiyo senetlerine özgü takip yolunda itiraz ve ödeme süreleri farklıdır.
 Buna göre borçlunun ödeme emrinin tebliğinden itibaren beş gün içinde kambiyo senedinde gösterilen borca ya da senet altındaki imzaya itiraz etmemesi halinde takip kesinleşir, fakat bu durum ihtiyati haczi kesin hacze dönüştürmeye yetmemektedir.Zira borçluya tanınan ödeme süresi on gündür ve ancak bu sürenin ödeme yapılmaksızın geçirilmesi ile alacaklıya kesin haciz isteme yetkisi gelir ve ihtiyati haciz de bu sürenin sonunda kesin hacze dönüşür. (İİK m.264/V) Öte yandan borçlunun sırf borca ya da imzaya yönelik itirazı kambiyo senetlerine özgü haciz yolu ile takibi durdurmaz. Bunun için ayrıca takibin durmasına yönelik bir tedbir kararı alınmalıdır (İİK nın 22 ve HMK m.209). Bu yönde bir tedbir kararı alınmadıkça on günlük ödeme süresi devam etmekte, doğal olarak bu sürenin ödemesiz geçirilmesi üzerine (derdest itiraz yargılaması bulunmasına rağmen) ihtiyati haciz kesin hacze dönüşür. Ancak icra mahkemesinin itirazı kabul etmesi halindedir ki, icra takibi durur ve dolayısıyla ihtiyati haczin kesin hacze dönüşmesi söz konusu olmaz.
@@ -99,6 +111,8 @@ Buna göre borçlunun ödeme emrinin tebliğinden itibaren beş gün içinde kam
 HÜKÜM:Yukarıda açıklanan nedenlerle:Teminatın iadesini talep eden alacaklı vekilinin istinaf başvurusunun kabulüne; İstanbul Anadolu 6. Asliye Ticaret Mahkemesi'nin 2024/1463 D.İş sayılı 16/12/2024 tarihli ara kararın HMK 353(1)b-2 gereği KALDIRILMASINA; İstanbul Anadolu 6. Asliye Ticaret Mahkemesinin 2024/1463 D.İş ve 2024/1463 Karar sayılı 21/11/2024 tarihli ihtiyati haciz kararına ilişkin yatırılan; 22/11/2024 tarihli …
 
 ## Kayseri BAM 6. HD 2025/64 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108976800)
 
 Davalı vekili cevap dilekçesinde özetle; Davacı tarafın ikame ettiği dava usul ve yasaya aykırı olup bu sebeple de reddi gerekmekte olduğunu, davacı taraf açtığı dava kapsamında dava şartı arabuluculuk yoluna başvurmadan dava açmış olup bu sebeple de açılan davanın dava şartı yokluğundan reddine karar verilmesi gerekmekte olduğunu, davacı tarafın açtığı dava kapsamında icra takibinin tedbiren durdurulmasını talep etmiş olmasına rağmen dava kapsamında davacı tarafın takibin durdurulmasını tedbiren talep edemeyeceğini, zira eldeki dava takipten sonra açılmış bir menfi tespit davası olup bu tür davalarda tedbiren takibin durdurulmasına karar verilemeyeceğini, bu kapsamda Yargıtay 3.
 
@@ -133,6 +147,8 @@ Maddesi gereğince alacağın %20’si oranında belirlenen tazminatın davacıl
 
 ## İstanbul BAM 17. HD 2024/1116 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1074442600)
+
 İLK DERECE MAHKEMESİ KARARI:Mahkemece; davalı ...'in takipte taraf olmadığı ve bu davalıya husumet yöneltilemeyeceği, davalı şirket yönünden ise takibe konu çek ile ilgili davalı şirket tarafından davacı aleyhine açılan menfi tespit davasının reddedildiği ve davalı şirketin borçlu olduğunun tespit edildiği, yapılan kısmi ödemede dikkate alınarak davalı şirkete çıkartılan depo emrine rağmen borcun ödenmediği gerekçesiyle davalı ... yönünden davanın reddine davalı şirketin iflasına karar verilmiştir.
 
 …
@@ -145,6 +161,8 @@ Bu durumda davacının söz konusu çek nedeniyle alacağı bulunduğu sabit old
 emri çıkarılması gerekir. Somut olayda, mahkemece 509.500,00 TL asıl alacak ve ferileri yönünden davalının takibe itirazı kaldırılmış ve davalı şirketin yaptığı kısmi ödeme de dikkate alınarak tespit edilen borç miktarına göre davalı şirkete çıkartılan depo emrine rağmen borç ödenmemiştir.
 
 ## Adana BAM 9. HD 2024/581 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1012535200)
 
 Davacı vekili dava dilekçesinde özetle; davalı arasında yapılan gerek satış sözleşmesi gerekse ticari teamüller gereğince verilecek malların kısım kısım teslimi konusunda anlaşıldığını, tüm mal bedellerinin senede bağlanarak senedin davalıya teslim edildiğini, ancak kendisine malların teslim edilmediğini, dolayısıyla senedin bedelsiz kalmasına rağmen davalı tarafından bu sefer müvekkili aleyhine Mersin 8. İcra Müdürlüğü'nün ... esas ayılı dosyasında icra takibi yapıldığını belirterek, davalıya borçlu olmadığının tespiti ile birlikte kötü niyetli davalı alacaklı aleyhine %20'den aşağı olmamak üzere kötü niyet tazminatına hükmedilmesini talep etmiştir.
 

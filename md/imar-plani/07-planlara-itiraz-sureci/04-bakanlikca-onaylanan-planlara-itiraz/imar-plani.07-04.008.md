@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2020/966 E., 2021/4710 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/673629300)
+
 Aydın ili, Nazilli ilçesinde bulunan 39 farklı bölgeyi kapsayan alanda (mülga) 644 sayılı Kanun Hükmünde Kararname'nin 7. maddesinin birinci fıkrasının (h) bendi ve 3194 sayılı İmar Kanunu'nun 9. maddesi uyarınca Çevre ve Şehircilik Bakanlığı'nın … tarih ve … sayılı işlemi ile onaylanan Nazilli 1/1000 ölçekli uygulama imar planı değişikliğine yapılan itirazın zımnen reddine ilişkin işlemin 11 numaralı bölgeye ilişkin kısmının iptali istenilmiştir.
 
 …
@@ -50,6 +52,8 @@ Dava konusu işlemin iptaline ilişkin Mahkeme kararına yönelik olarak yapıla
 
 ## Danıştay 6. D. 2020/92 E., 2021/4709 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/673629200)
+
 …
 
 .... İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararda;
@@ -71,6 +75,8 @@ Dava konusu işlemin iptaline ilişkin Mahkeme kararına yönelik olarak yapıla
 
 ## Danıştay 10. D. 2016/260 E., 2021/1965 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/674913600)
+
 4562 sayılı Organize Sanayi Bölgeleri Kanununun 3'üncü maddesinin (b) bendinde, organize sanayi bölgeleri (OSB), sanayinin uygun görülen alanlarda yapılanmasını sağlamak, çarpık sanayileşme ve çevre sorunlarını önlemek, kentleşmeyi yönlendirmek, kaynakları rasyonel kullanmak, bilgi ve bilişim teknolojilerinden yararlanmak, sanayi türlerinin belirli bir plan dahilinde yerleştirilmesi ve geliştirilmesi amacıyla; sınırları tasdik edilmiş arazi parçalarının imar planlarındaki oranlar dahilinde gerekli idari, sosyal ve teknik altyapı alanları ile küçük imalat ve tamirat, ticaret, eğitim ve sağlık alanları, teknoloji geliştirme bölgeleri ile donatılıp planlı bir şekilde ve belirli sistemler dahilinde sanayi için tahsis edilmesiyle oluşturulan ve bu Kanun hükümlerine göre işletilen mal ve hizmet üretim bölgeleri olarak tanımlanmış; 4'üncü maddesinde, "OSB, Yer Seçimi Yönetmeliğine göre uygun görülen yerlerde Bakanlığın onayı ile kurulur. OSB sınırları içerisinde yapılacak imar ve parselasyon planları ve değişiklikleri, OSB tarafından yönetmeliğe uygun olarak hazırlanır ve Bakanlığın onayına sunularak İl İdare Kurulu kararı ile yürürlüğe girer.
 Onaylı OSB imar planları ilgili kurumlara bilgi için gönderilir. Yürürlüğe giren imar plânına göre arazi kullanımı, yapı ve tesislerinin projelendirilmesi, inşası ve kullanımıyla ilgili ruhsat ve izinler ile işyeri açma ve çalışma ruhsatları OSB tarafından verilir ve denetlenir. İşyeri açma ve çalışma ruhsatının verilmesi sırasında işyeri açma ve çalışma ruhsatına ilişkin harçlar, OSB tarafından tahsil edilerek ilgili belediye veya il özel idaresi hesabına yatırılır." hükmüne yer verilmiş; maddenin 10. fıkrasında; OSB, kurulması öngörülen yerde varsa sanayi odası, yoksa ticaret ve sanayi odası, o da yoksa ticaret odasından en az biri ile talepleri halinde il özel idaresi, il özel idaresi bulunmayan illerde Yatırım İzleme ve Koordinasyon Başkanlığı veya OSB’nin içinde bulunacağı il, ilçe veya belde belediyesinin, büyükşehirlerde ayrıca büyükşehir belediyesinin temsilcilerince imzalı ve valinin olumlu görüşünü muhtevi kuruluş protokolünün Bakanlıkça onaylanması ve sicile kaydı ile tüzel kişilik kazanacağı kuralına yer verilmiştir.
 
@@ -79,6 +85,8 @@ Onaylı OSB imar planları ilgili kurumlara bilgi için gönderilir. Yürürlü�
 2\. 18/11/2015 tarih ve 29536 sayılı Resmi Gazete’de yayımlanan Organize Sanayi Bölgeleri Yer Seçimi Yönetmeliğinin Ek-1’inin 8. sırasında yer alan “ilgili belediye” ibaresi yönünden DAVANIN REDDİNE …
 
 ## Danıştay 6. D. 2020/557 E., 2021/1591 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/650281400)
 
 …
 
@@ -94,6 +102,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay İdare Dava Daireleri Kurulu 2020/1890 E., 2021/290 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685942300)
+
 …
 
 ... İdare Mahkemesinin ... tarih ve E: ..., K: ... sayılı kararıyla …
@@ -107,6 +117,8 @@ Uygulama imar planına ilişkin ... İdare Mahkemesinin ... tarih ve E: ..., K: 
 İdare Mahkemesi kararına yönelik yapılan istinaf başvurusunun yukarıda özetlenen gerekçeyle kabulü, kararın kaldırılması, dava konusu işlemin iptali yolundaki ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin temyize konu ... tarih ve E: ..., K: ... sayılı ısrar kararının ONANMASINA …
 
 ## Danıştay 6. D. 2016/3251 E., 2021/11 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/643244800)
 
 Temyize konu kararda; dosyanın ve yerinde yaptırılan keşif ve bilirkişi incelemesi neticesinde düzenlenen raporun birlikte değerlendirilmesinden, dava konusu taşınmazın imar planlarında "meydan düzenleme alanı" olarak öngörüldüğü ve bu kullanımda yer alabilecek fonksiyonların avan projede belirleneceğine dair imar planı notunun kabul edildiği, bu yönüyle meydan düzenleme alanı kullanımı belirsizlik içerdiğinden planlama esaslarına aykırılık olduğu, öte yandan bölgenin ulaşım sistemi ile ilgili çalışmaların tamamlanmadığı yönündeki …Büyükşehir Belediye Başkanlığı Ulaşım Planlama Müdürlüğünün görüşüne itibar edilmeden imar planlarının onaylandığı, ayrıca alanda belirlenen meydan kullanımı ile çevredeki diğer ulaşım sistemleri arasında uyumlu bir çalışmadan söz edilemeyeceği anlaşıldığından, uyuşmazlığa konu işlemde şehircilik ilkelerine, planlama esaslarına ve kamu yararına uyarlık bulunmadığı sonucuna varılmıştır.
 
@@ -125,6 +137,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize 
 
 ## Danıştay 6. D. 2014/10295 E., 2020/14079 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/673462600)
+
 Hukuki dayanaktan yoksun olduğu ileri sürülen davanın aşağıda ayrıntısı yazılı nedenlerle reddi gerektiği savunulmaktadır.
 
 …
@@ -136,6 +150,8 @@ Davacının diğer bir itirazı şu şekildedir: “Çevre ve Orman Bakanlığı
 Diğer kısımlar yönünden DAVANIN REDDİNE …
 
 ## Danıştay 6. D. 2015/8583 E., 2020/14077 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/677105300)
 
 Dava konusu işlemde, kararın içeriğinde ayrıntılı olarak yer verilien iddialar doğrultusunda, şehircilik ilkelerine, planlama esaslarına ve kamu yararına uyarlık bulunmadığı ileri sürülmüştür.
 
@@ -154,6 +170,8 @@ değerlendirilmesi ve onaylı planları bulunan alanlar dışındaki kesime ili�
 Özel kanunlara tabi alanlara ilişkin Plan Uygulama Hükümlerinin 7.12., Termik santrallere ilişkin Plan Açıklama Raporunun 9.4.2.1. ve Plan Uygulama Hükümlerinin 8.3. , 8.23.4., 7.34., 8.14.7., 8.7.4., ... paftası Çanakkale İlinde; ...'nin batısındaki tercihli kullanım alanları ile turizm tesis alanı, ... ve ... arası sulak alan sınırı içindeki gelişme alanı, ... Gelişme Alanı ve Sanayi ve Depolama Bölgesi, ... Paftası; Karakadılar–Durali arası sanayi alanı, ... Paftası; Gönen Barajı Koruma Kuşakları içinde Pazarköy gelişme alanı, ... Paftası; Balıkesir İli, Susurluk Barajı Kuşaklarında Kepsut gelişme alanının Mutlak Koruma Alanı içinde kalan kısım yönlerinden oybirliği, Plan Uygulama Hükümlerinin, 7.35. maddesi yönünden oyçokluğu ile İPTALİNE …
 
 ## Danıştay 6. D. 2017/4396 E., 2020/13581 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/643521000)
 
 İdare Mahkemesince yerinde yaptırılan keşif ve bilirkişi incelemesi neticesinde düzenlenen raporun ve dosyanın incelenmesinden; dava konusu koruma amaçlı imar planlarında koruma kurulu onayı bulunmadığı, bu durumun imar mevzuatına, Kültür ve Tabiat Varlıklarını Koruma Yüksek Kurulu ilke kararlarına ve Koruma Amaçlı imar Planları ve Çevre Düzenleme Projelerinin Hazırlanması, Gösterimi, Uygulaması, Denetimi ve Müelliflerine ilişkin Usul ve Esaslara Ait Yönetmelik hükümlerine aykırı olduğu, dava konusu koruma amaçlı imar planlarının açıklama raporunda, ilgili kurum ve kuruluşlardan görüş alındığı belirtildiği halde raporda, kurum görüşlerinin olumlu ya da olumsuz ne yönde olduğu hususunda bir açıklama bulunmadığı, alandaki arkeolojik değerlerin korunarak kentsel doku ile bütünlük arz edecek şekilde özel bir şekilde planlanma gerektiği, ancak uyuşmazlık konusu koruma amaçlı imar planlarının koruma planı niteliği bulunmadığı, planda yer alan tescilli anıtsal yapılar, tescilli sivil mimarlık örnekleri yapıları, kayıp anıtsal yapılar, kalıntı alanları gibi koruma alanlarının, imar adalarının bütünü içerisindeki fonksiyon alanlarında sadece bulunduğu yer itibariyle gösterildiği, anılan
 planın açıklama raporunda dava konusu planın amacının, alanda çöküntüye uğramış ve ruhsatsız eklentilerle alanın geleneksel gabarisini ve ölçeğini bozmuş, köhneleşmiş yapılaşmaların yeniden yapılandırılması olduğu ve 6306 sayılı Kanun ve ilgili mevzuat kapsamında, zemin ve doğal yapısı bakımından risk taşıyan, yapılaşma dokusu ve kalitesi açısından riskli olan Küçükçekmece Merkez Bölgesinin dönüştürülmesi olduğunun belirtildiği, ancak plan amacı ile çelişecek şekilde, koruma amacına yönelik bir yaklaşım sergilenmediği, bunun aksine yapılaşma yoğunluğunu arttırıcı ve söz konusu alanın tarihi kimliği ile özdeşleşmeyen, alanın kimliğini bozucu plan kararlarının getirildiği, dava konusu koruma amaçlı imar planlarında Ticaret +Hizmet+ Konut alanı kullanımlı imar adalarında belirlenen Emsal:2.25 yoğunluk değerinin yüksek olduğu, ayrıca yapıların maksimum yükseklik değerlerinin de belirtilmediği, bölge için plan raporunda belirtilen tarihi, kültürel, mimari öz değerlerin korunarak tarihi ve kültürel kimliği ile özdeşleşen kayıp anıtsal eserlerin ve önemli sivil mimarlık örneklerinin tarihi dokuya entegre edilmesi yönündeki ilkesel yaklaşımların plan paftalarına yansıtılmadığı sonucuna
@@ -174,6 +192,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2016/13643 E., 2020/13059 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/643118400)
+
 Davacı tarafından, 07.04.2010 tarihli Bodrum Belediye Meclisi kararı ile kabul edilen ve 29.04.2011 tarihli Muğla Tabiat Varlıklarını Koruma Bölge Kurulu kararıyla uygun görülerek yürürlüğe konulan Muğla ili, Bodrum ilçesi, Torba 2. ve 3.
 
 …
@@ -189,6 +209,8 @@ Temyize konu kararda; ... tarih ve ... sayılı Bakan olur'u ile askıya çıkar
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize konu .... İdare Mahkemesinin ... tarih ve E:...
 
 ## Danıştay 6. D. 2016/6269 E., 2020/9189 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/632840300)
 
 Temyize konu kararda; dosyanın ve yerinde yaptırılan keşif ve bilirkişi incelemesi neticesinde düzenlenen raporun birlikte değerlendirilmesinden, parselasyon işleminin temel amacının alandaki 50 metre ve üzeri genişliğindeki erişme kontrollü yolun (Van Çevre Yolunun) kamuya kazandırılması olduğu, ancak bu yolun sadece uygulamanın yapıldığı bölgenin ihtiyaçlarına yönelik olarak önerilmeyip tüm kente hizmet edecek nitelikte bir yol olduğu, uygulama ile kesilen düzenleme ortaklık payının bu yol için kullanılmasının uygun olmadığı, daha önce yola terk yapılan parsellerde, ilk parselin ifrazından alınan terk oranının düzenleme ortaklık payı (DOP) hesabında dikkate alınmaması nedeniyle DOP ve kamu ortaklık payına (KOP) ilişkin hesaplamanın hatalı yapıldığı ve yapılan hatanın tüm taşınmazları olduğu gibi dava konusu parseli de etkilediği, uygulama alanında imar parsellerinin ortasından geçen içme suyu hattı nedeniyle imar planı koşullarına aykırı parseller oluşturulduğu, düzenleme sonrasında oluşan … ada, … sayılı imar parselinin tamamı davacıların kadastral taşınmazı sınırları içinde oluşturulabilecekken bir kısmının sınır dışında oluşturulması nedeniyle parselasyon işleminde dağıtım
 ilkelerine, dayanak imar planına ve hukuka uyarlık bulunmadığı, dava konusu edilen ilave ve revizyon imar planlarının, 1/100.000 ölçekli Muş-Bitlis-Van Çevre Düzeni planına uygun olduğu, davacılarının taşınmazının 1/5000 nazım ve 1/1000 ölçekli imar planlarında kentsel gelişme alanı kapsamında kısmen konut, kısmen yol, kısmen park alanında kaldığı, dava konusu parsel ve yakın çevresine ilişkin olarak öngörülen plan kararlarının şehircilik ilkelerine, planlama esaslarına ve kamu yararına uygun olduğu; öte yandan dava konusu edilen işlemlerin Çevre ve Şehircilik Bakanlığı tarafından tesis edildiği ve davalı belediyeler tarafından ilan edilmeleri dışında başkaca bir işlem yapılmadığı dikkate alındığında vekalet ücreti ve yargılama giderlerinin davalı Çevre ve Şehircilik Bakanlığı üzerinde bırakılması gerektiği sonucuna varılmıştır.
@@ -208,6 +230,8 @@ Davanın yukarıda özetlenen gerekçeyle imar planları yönünden reddine, par
 
 ## Danıştay 6. D. 2013/6220 E., 2018/10656 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1150938800)
+
 Dava konusu edilen yönetmelik hükümlerinin 08.09.2013 tarihli Resmi Gazetede yayımlanan yönetmelikle değiştirilenleri açısından dava hakkında karar verilmesine yer olmadığına karar verilmesi gerektiği, diğer kısımları açısından ise davanın reddi gerektiği savunulmuştur.
 
 …
@@ -219,6 +243,8 @@ Dava konusu edilen yönetmelik hükümlerinin 08.09.2013 tarihli Resmi Gazetede 
 40 metreden daha fazla cephe uzunluğu yapılabilmesine ilişkin karar almaya o yer için uygulama imar planı ile tespit edilen yapı karakteri, mevcut doku ile uyumu ve cephe kütle etkisi de dikkate alınarak mimari estetik kurulları yetkilidir" ifadesinin; 26'ıncı maddesi ile değiştirilen Planlı Alanlar Tip İmar Yönetmeliğinin 29. maddesinin birinci fıkrasının 1. bendinde yer alan "yol genişliği-kat" tablosu ile "Ancak (10,00) m. ve daha geniş yollarda 3,00 m.’den fazla ön bahçe mesafesi bulunan parsellerde fazladan her 2 m.’lik ön bahçe mesafesi için kat adedine 1 kat ilave yapılabilir." cümlesinin; 31'inci maddesi ile değiştirilen Planlı Alanlar Tip İmar Yönetmeliğinin 35. maddesinin ikinci fıkrasının "Yangın güvenliğine ilişkin tedbirler alınmak şartıyla ve konutlar hariç olmak üzere binaların çatı araları; sergi salonu, toplantı salonu, yemekhane, spor salonu gibi fonksiyonlarda ortak alan olarak kullanılabilir." cümlesi ile "Özelliği olan binalarda, ihtiyaç halinde Bakanlık görüşü alınarak bu maddede belirtilmeyen farklı uygulamalar yapılabilir." cümlesinin, onuncu fıkrasının tamamının İPTALİNE; Yönetmeliğin 12'inci maddesi ile değiştirilen PATİY'nin 14'üncü maddesinin …
 
 ## Danıştay 6. D. 2006/527 E., 2008/1720 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18323000)
 
 Dava konusu işlemde mevzuata aykırılık bulunmadığı öne sürülerek davanın reddi gerektiği savunulmaktadır.
 
@@ -236,6 +262,8 @@ Bu nedenle davanın ehliyet yönünden reddedilmesi gerekirken, idari davaya kon
 
 ## Danıştay 6. D. 1992/3532 E., 1993/4465 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17862900)
+
 …
 
 .... İdare Mahkemesinin ... günlü, E:..., K:... sayılı kararının, usul ve yasaya aykırı olduğu, uyuşmazlığa konu imar planı değişikliğinin usulüne uygun olarak tesis edildiği öne sürülerek bozulması istenilmektedir.
@@ -249,6 +277,8 @@ Dosyanın incelenmesinden, Ankara Büyükşehir Belediye Meclisinin 1.3.1991 gü
 Açıklanan nedenlerle temyize konu .... İdare Mahkemesinin ... günlü, E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 1. D. 1989/71 E., 1989/87 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18027000)
 
 Şehir imar planında otel alanı olarak gösterilen alanın yeşil sahaya dönüştürülmesi yolundaki Belediye Meclisi kararına karşı 1580 sayılı Belediye Kanununun 73.maddesine dayanılarak yapılan itiraza ilişkin itiraz dilekçesiyle bu konudaki Valilik görüşü İçişleri Bakanlığı yazı sı incelendi.
 

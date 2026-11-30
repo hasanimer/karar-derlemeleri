@@ -91,6 +91,8 @@ Temyize konu ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin... tarih ve 
 
 ## Danıştay 4. D. 2024/2471 E., 2025/3102 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183344100)
+
 UNESCO Dünya miras listesinde bulunan Kapadokya Bölgesi sınırları içerisinde, Nevşehir Kalesi ve çevresinde Nevşehir Belediyesi tarafından kentsel dönüşüm çalışmaları kapsamında koruma mevzuatına aykırı işlemler yapıldığı, 5366 sayılı Kanunun 1. maddesindeki düzenleme uyarınca parsel ölçeğinde yenileme projeleri yapılması gerekirken, oldukça geniş bir alanın yenileme alanı olarak belirlenmesinin Kanunun amacına aykırı olduğu, Kanunda öngörülen yıpranmışlık ve özelliğini kaybetmişlik niteliğinin parsel bazında aranması ve parsellerin bu yönde etüdünün yapılarak, yenileme alanı ilan edilmesini gerektirecek hukuki ve bilimsel gerekçelerin bu etütlerle açıklığa kavuşturulması, idarenin bu yönde etüt yapıp yapmadığını ortaya koyması gerektiği belirtilmektedir.
 
 …
@@ -98,6 +100,8 @@ UNESCO Dünya miras listesinde bulunan Kapadokya Bölgesi sınırları içerisin
 Nevşehir Kültür Varlıklarını Koruma Bölge Kurulunun ... tarih ve ... sayılı kararı ile Nevşehir Kalesi ve çevresi III. derece arkeolojik sit alanı sınırları yeniden belirlenerek koordinatlandırılmış, ... tarih ve ... sayılı kararı ile Nevşehir Kalesi ve Çevresi III. Derece Arkeolojik Sit Alanı Geçiş Dönemi Koruma Esasları ve Kullanma Şartları belirlenmiş, ... tarih ve ... sayılı kararıyla da III. derece arkeolojik sit alanında Kültür ve Turizm Bakanlığı 2019 yılı yatırım programına alınması planlanan "Nevşehir Kalesi ve Çevresi III. Derece Arkeolojik Sit Alanı Koruma Amaçlı İmar Planı Yapımı" kapsamında 1/5000, 1/1000 ve 1/500 ölçekli plan sınırları uygun görülmüştür.
 
 ## Danıştay 13. D. 2024/2596 E., 2025/1842 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1176531800)
 
 Kadıköy Belediye Meclis üyesi olduğu, aynı zamanda Yat Limanıyla aynı mahallede ikamet eden, Kalamış Marina ve Kalamış Parkı etrafında oturan, bölgede yapılacak her türlü işletme, büyütme işlemleri ile inşaat faaliyetlerinin, deniz ve karanın genel olarak doğanın tahrip edilmesinden doğrudan etkilenecek, hukuki menfaati ve dava ehliyeti bulunan kişilerden biri olduğu, maddi ve manevi olarak etkilendikleri ve zararlarının oluştuğu, ihalenin şehircilik ilkelerine, kamu yararına ve hukuka aykırı olduğu, Yat Limanının 1. derece doğal sit alanı olan Fenerbahçe Yarımadasının komşuluğunda ve kıyı kenar çizgisi ile deniz arasında kaldığı, koruma amaçlı imar planına ilişkin Özelleştirme Yüksek Kurulu (Kurul) kararlarının kıyı yapılaşma ve koruma ölçülerine aykırı olarak komşu sit planı ile birlikte ve bütünleşik bir yaklaşım içerisinde hazırlanmadığı, koruma ilkelerinin ihlal edildiği, koruma amaçlı imar planı değişikliklerine ilişkin ... tarih ve ... sayılı Kurul kararının 1/1000 alt ölçekli koruma amaçlı imar planı ve 1/5000 ölçekli koruma amaçlı nazım imar planından önce askıya çıkarıldığı, meri imar planı hükümlerine uyulmadan ihaleye çıkıldığı, özelleştirme işlemine dayanak herhangi
 bir imar planının askıya çıkarılmadığı, araziye ilişkin yeni kullanım kararları alınmadığı, kıyı siluetinin bozulacağı, ekolojik dengenin bozulacağı, inşaat yoğunluğu ile ilave gündüz nüfusu ve taşıt yoğunluğu oluşacağı, bölgenin karakteristik dokusunun bozulacağı, Çevresel Etki Değerledirme (ÇED) Raporu alınmadığı, imar planıyla Yat Limanının toplam alanının 100.00 m2 artırıldığı, 15.000 m2'ye yakın yeni bir alanın inşaata açıldığı, daha başka değişikliklikler de yapıldığı, bunların ihalenin ne denli kamu yararına saldırı niteliğinde olduğunu gösterdiği, İstanbul'da halihazırda 7 marina bulunduğu, yeni bir marina ihtiyacının olmadığı, kıyıların ne bir kişinin ne bir topluluğun olmaması gerektiği, halkın kıyıdan yararlanma hakkının engellendiği, uzun süreli kiraya verme yoluyla kıyı üzerinde adeta özel mülkiyet tesis edildiği, ihale sonuçlanana kadar kamuoyuyla hiçbir bilgi paylaşılmadığı, ihale sürecinin şeffaf yürütülmediği, ihale ilanının kanuna aykırı olduğu ileri sürülmüştür.
@@ -111,6 +115,8 @@ bir imar planının askıya çıkarılmadığı, araziye ilişkin yeni kullanım
 2863 sayılı "Kültür ve Tabiat Varlıklarını Koruma Kanunu"nun 3. maddesinde; "Sit"in tanımı, "tarih öncesinden günümüze kadar gelen çeşitli medeniyetlerin ürünü olup, yaşadıkları devirlerin sosyal, ekonomik, mimari ve benzeri özelliklerini yansıtan kent ve kent kalıntıları, kültür varlıklarının yoğun olarak bulunduğu sosyal yaşama konu olmuş veya önemli tarihi hadiselerin cereyan ettiği yerler ve tespiti yapılmış tabiat özellikleri ile korunması gerekli alanlardır." şeklinde yapılmış; "Devir Yasağı" başlıklı 13. maddesinde; Hazine'ye ve diğer kamu kurum ve kuruluşlarına ait olup, usulüne göre tescil ve ilan olunan, her çeşit korunması gerekli taşınmaz kültür ve tabiat varlığı ile bunlara ait korunma sınırları dâhilindeki taşınmazların, Kültür ve Turizm Bakanlığı'nın izni olmadan gerçek ve tüzel kişilere satılamayacağı, hibe edilemeyeceği kurala bağlanmış, "Sit alanlarında geçiş dönemi koruma esasları ve kullanma şartları ile koruma amaçlı imar plânı" başlıklı 17. maddesinde ise sit alanı ilanından sonra yapılması zorunlu işlemlere yer verilmiştir.
 
 ## Danıştay 4. D. 2023/11917 E., 2025/950 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1151864600)
 
 Dava konusu taşınmazların, İstanbul II. Numaralı Kültür ve Tabiat Varlıklarını Koruma Kurulunun 03/05/1994 tarihli, 3454 sayılı Kararı ile Doğal Sit Alanı ilan edilen, Bursa Kültür ve Tabiat Varlıklarını Koruma Kurulunun ... tarihli ... sayılı kararı ile onaylanan Tavşancıl 1/1000 ölçekli Revizyon ve Doğal- Arkeolojik- Kentsel Sit Alanları Koruma Amaçlı İmar Planı ve Bursa Kültür Varlıklarını Koruma Bölge Kurulunun ... tarih ve ... sayılı kararı ile onaylanan 1/5000 ölçekli Tavşancıl Nazım İmar Planı revizyonunda 1.
 
@@ -126,6 +132,8 @@ Temyize konu ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin ... tarih ve
 
 ## Danıştay 10. D. 2020/1229 E., 2024/5386 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1149421800)
+
 Kapadokya alanında halihazırda arkeolojik, kentsel ve doğal sit alanları, kültür ve turizm koruma ve gelişim bölgesi, milli park özel çevre koruma bölgesi gibi birçok farklı koruma statüsü ve bu koruma statülerine ilişkin farklı mercilere tanınmış idari yetkiler bulunduğu, bu durumun yetki karmaşasına ve bölge halkı ve yatırımcı için uzun ve ağır bürokratik süreçlerin yaşanmasına sebep olduğu, bütüncül bir planlama gerçekleştirilmediği, kaçak yapılaşmanın arttığı ve eşsiz mirasın hak ettiği korumaya kavuşamadığı, yetki karmaşasına son vermek ve etkin çözümler üretmek gerektiğinden yerel yönetimler ve diğer kurumlarla koordinasyonun sağlanması ihtiyacı hasıl olduğu, belirtilen sebeplerle 7174 sayılı Kapadokya Alanı Hakkında Kanun'un 01/06/2019 tarihinde yayımlanarak yürürlüğe girdiği, alanın korunmasına yönelik Kapadokya Alan Başkanlığının kurulması amacıyla da 38 sayılı Kapadokya Alan Başkanlığı Hakkında Cumhurbaşkanlığı Kararnamesinin Kanunla aynı tarihte yürürlüğe konulduğu, 7174 sayılı Kanun ile öngörülen yetki ve görevlerin bütüncül planlama anlayışıyla yürütülebilmesini teminen dava konusu işlemin tesis edildiği, Göreme Vadisinin milli park statüsünün kaldırıldığı, ancak 9600
 hektarlık milli park alanının aynı statüde korunacağı, söz konusu alanı da içerisine alan yaklaşık 83000 hektarlık alanda da yapılacak her türlü yapı ve tesisin 2863 sayılı Kültür ve Tabiat Varlıklarını Koruma Kanunu ve ilgili diğer mevzuat hükümleri doğrultusunda koruma ilke ve esaslarına bağlı olarak denetlenmesinin 7174 sayılı Kanun ile sağlanacağı, yetki ve usulde paralellik ilkesinin gereği dava konusu işlemi tesis etme yetkileri olduğu, Uluslararası Sözleşmelere aykırı bir hal olmadığı, dava konusu düzenleme ile daha etkin ve verimli bir korumaya gidileceği, koruma biriminin ya da isminin değişmiş olmasının koruma yönünden bir etkisinin olmadığı, alanın statüsü ile koruma yükümlülüğünün ilgisi bulunmadığı, 1972 Dünya Kültürel ve Doğal Mirasın Korunması Sözleşmesinde yükümlülükleri yerine getirmek adına üye ülkelere takdir yetkisi tanındığı, hangi yöntem ile korunacağının takdirlerinde olduğu, 7174 sayılı Kanun ile Avrupa Peyzaj Sözleşmesinin amacının örtüştüğü savunmalarında bulunulmaktadır.
 
@@ -135,6 +143,8 @@ Anılan Kanunun genel esasları başlıklı 3. maddesi ile;
 (1) Kapadokya Alanında geçiş dönemi koruma esasları ve kullanma şartları ile meri planlara ve Komisyon kararlarına aykırı uygulama yapılamayacağı, bu alanda her türlü aykırı uygulamanın giderilmesini sağlamak, gerektiğinde aykırı uygulamaya konu yapı ve tesisleri yıkmak veya yıktırmanın İdarenin yetkisinde olduğu, (2) Kapadokya Alanında bulunan Hazine ile kamu kurum ve kuruluşlarının özel mülkiyetindeki taşınmazların satışı, trampası, arsa veya kat karşılığı inşaat yaptırılması, kiraya verilmesi, ön izin verilmesi ve üzerlerinde irtifak hakkı kurulması, Devletin hüküm ve tasarrufu altındaki yerlerin kiraya verilmesi, ön izin ve kullanma izni gibi işlemlerin, İdarenin uygun görüşü alınarak yapılacağı, ancak, Vakıflar Genel Müdürlüğünün idaresi ve denetiminde bulunan mazbut vakıflar ile temsilen yönetilen mülhak vakıflara ait taşınmazlar hakkında bu fıkra hükümlerinin uygulanmayacağı, (3) Bu Kanunda hüküm bulunmayan hâllerde 21/7/1983 tarihli ve 2863 sayılı Kültür ve Tabiat Varlıklarını Koruma Kanunu, 3/5/1985 tarihli ve 3194 sayılı İmar Kanunu, 12/3/1982 tarihli ve 2634 sayılı Turizmi Teşvik Kanunu ile ilgili diğer mevzuat hükümlerinin uygulanacağı hükme bağlanmıştır.
 
 ## Danıştay 4. D. 2024/1615 E., 2024/4846 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1106929900)
 
 İdare Mahkemesince verilen kararda; dava dosyası ve ilgili Ulusal Yargı Ağı Bilişim Sistemi (UYAP) kayıtlarının birlikte incelenmesinden; işbu dava ile Şanlıurfa ili Haliliye ilçesi Çanakçı Mevkiinde bulunan Sicil: ... (ER:...) sayılı "II-a Grubu Kalker Maden Ocağı ve Kırma Eleme Tesisi" projesi için verilen ... tarih ve ... sayılı "ÇED Gerekli Değildir" kararının iptali istemine ilişkin ... İdare Mahkemesinin E:... (bozma sonrası E:...) esasına kayıtlı davada 04/03/2022 tarihinde Çevre Mühendisi, Ziraat Mühendisi ve Maden Mühendisinden müteşekkil aynı/ortak bilirkişi heyeti ile birlikte icra edilen keşif ve bilirkişi incelemesi sonucunda her iki dava dosyasına aynı içerik ve sonucu ihtiva eden 04/04/2022 tarihli Bilirkişi Raporunun sunulduğu, bunun üzerine, birtakım hususların araştırılmasına yönelik olarak 13/05/2022 ve 28/06/2022 tarihli ara kararların alındığı, ...
 İdare Mahkemesi tarafından mezkur Bilirkişi Raporu hükme esas alınarak ... tarih ve E:..., K:... sayılı kararla davanın reddine karar verildiği, bu karara karşı yapılan temyiz başvurusu sonucunda Danıştay Altıncı Dairesince 15/11/2022 tarih ve E:2022/6561, K:2022/9682 sayılı kararla "Bozma" kararı verildiği, kararın gerekçesinde "... Bu durumda, uyuşmazlığın tereddüte mahal vermeyecek şekilde çözümlenebilmesi amacıyla, yukarıda yer verilen hususların ve proje alanının bir bölümünün I.
@@ -158,9 +168,13 @@ Temyize konu ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararın
 
 ## Danıştay 4. D. 2024/2005 E., 2024/3933 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1050242200)
+
 Bakılan davanın, Ankara ili, Altındağ ilçesi, Ulus, Samanpazarı, Kale, Kayabaşı Bölgeleri Sit Alanları Geçiş Dönemi Koruma Esasları ve Kullanma Şartlarının kabul edildiği … tarih ve … ve … sayılı kararda belirtilen şartların 3 yıl süre ile uzatılmasına dair … tarih … ve … sayılı Ankara Kültür ve Tabiat Varlıklarını Koruma Bölge Kurulu kararlarının iptaline karar verilmesi istemiyle açıldığı, uyuşmazlığın 2863 sayılı Kültür ve Tabiat Varlıklarını Koruma Kanununun uygulanmasından kaynaklandığı, bakılan davada Kültür Varlıklarını Koruma Yüksek Kurulunca itiraz üzerine verilen bir kararın dava konusu edilmediği anlaşıldığından, bu uyuşmazlıkla ilgili bölge idare mahkemesi idare dava dairesince yapılan istinaf incelemesi neticesinde verilen kesin nitelikli kararın temyiz edilmesinin, yukarıda anılan Kanun hükümleri kapsamında mümkün olmadığı sonucuna varılmıştır.
 
 ## Danıştay İdare Dava Daireleri Kurulu 2024/1344 E., 2024/1955 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1114558200)
 
 Anayasa'nın 35. maddesi; Avrupa İnsan Hakları Sözleşmesi'nin Ek 1 Nolu Protokolü'nün "Mülkiyetin korunması" başlıklı 1. maddesi; 2942 sayılı Kamulaştırma Kanunu'nun 3., 5., 6., 27. maddeleri ile 2863 sayılı Kültür ve Tabiat Varlıklarını Koruma Kanunu'nun "Sit alanlarında geçiş dönemi koruma esasları ve kullanma şartları ile koruma amaçlı imar plânı" başlıklı 17. maddesinin 1. fıkrasının (a) bendine yer verilerek, …
 
@@ -169,6 +183,8 @@ Anayasa'nın 35. maddesi; Avrupa İnsan Hakları Sözleşmesi'nin Ek 1 Nolu Prot
 Dava konusu işlemin uyuşmazlığa konu taşınmaz yönünden iptaline ilişkin Danıştay Altıncı Dairesinin temyize konu 30/04/2024 tarih ve E:2023/7918 …
 
 ## Danıştay 4. D. 2023/11491 E., 2024/1159 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1060322200)
 
 İzmir ili, Bayraklı İlçesi, … Mahallesi, … Ada, … parsel sayılı taşınmazın İzmir l Nolu Kültür ve Tabiat Varlıklarını Koruma Kurulunun … tarih ve … sayılı kararı ile 1.
 

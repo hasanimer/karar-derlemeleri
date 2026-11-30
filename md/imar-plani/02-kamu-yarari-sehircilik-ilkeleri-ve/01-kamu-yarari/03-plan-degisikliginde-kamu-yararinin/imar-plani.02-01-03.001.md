@@ -93,6 +93,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2022/3354 E., 2025/5028 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201884400)
+
 …
 
 ...İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda;
@@ -137,6 +139,8 @@ DAVA KONUSU İŞLEMİN İPTALİNE …
 
 ## Danıştay 6. D. 2022/7053 E., 2025/3788 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191449800)
+
 (Kapatılan) ... İdare Mahkemesince verilen ... tarih ve E:..., K:... kararda; İmar Kanunu'nun 8. maddesinin e fıkrası ve Mekansal Planlar Yapım Yönetmeliğinin 8. maddesi uyarınca planların hazırlanması safhasında istenilmesi gereken ve planlama çalışmalarına altlık teşkil edecek olan bilgi ve görüşün planlar onaylandıktan sonra istenildiği; yine Yönetmeliğin 26. maddesinin 3. fıkrasının (a) bendi kapsamında, dava konusu taşınmazın bulunduğu alanda tesisi gerçekleştirecek olan ilgi yatırımcı Bakanlık veya kuruluşun görüşünün alınmadığı anlaşıldığından planların hazırlanması safhasında istenilmesi gereken ve planlama çalışmalarına altlık teşkil edecek olan bilgi ve görüş temin edilmeksizin, yine dava konusu taşınmazın sağlık tesisi alanı olan fonksiyonun park alanı olarak değiştirilmesi hususunda Sağlık Bakanlığından/İl Sağlık Müdürlüğünden görüş alınmaksızın tesis edilen dava konusu işlemde hukuka uygunluk bulunmadığı sonucuna varılmıştır.
 
 …
@@ -153,6 +157,8 @@ Yukarıda yer verilen mevzuatın değerlendirilmesinden, plan revizyonlarının,
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin... tarih ve E:...
 
 ## Danıştay 6. D. 2019/12045 E., 2025/3758 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191416700)
 
 Çevre, Şehircilik ve İklim Değişikliği Bakanlığı tarafından 10/10/2018 tarihinde onaylanan İzmir-Manisa Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planının aşağıda ayrıntısı yazılı nedenlerle iptali istenilmektedir.
 
@@ -214,6 +220,8 @@ birlikte, üst ölçekli plan olan 1/100.000 ölçekli çevre düzeni planının
 
 ## Danıştay İdare Dava Daireleri Kurulu 2025/1807 E., 2025/2968 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203146900)
+
 Davacı tarafından, dosya kapsamında yer alan savcı düşüncesi ile bilirkişi raporunun dikkate alınmadığı, oysa dava konusu değişikliğin imar mevzuatına aykırı olduğu gibi tarım alanlarının kaybına da neden olacağı, alanda ilave kentsel alanına ihtiyaç bulunmadığı ileri sürülmektedir.
 
 …
@@ -226,6 +234,8 @@ tarımsal alanların bütünlüğünü zedeleyeceği, ayrıca 2017 yılında ona
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Danıştay Altıncı Dairesinin temyize konu 19/03/2025 tarih ve E:2020/10713, K:2025/1528 sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2024/4624 E., 2025/2913 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183263700)
 
 …
 

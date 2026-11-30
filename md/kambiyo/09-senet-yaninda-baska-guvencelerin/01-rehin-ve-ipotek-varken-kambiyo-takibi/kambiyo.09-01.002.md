@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 12. HD 2023/3251 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/918838300)
+
 …
 
 ... 7. İcra Hukuk Mahkemesi'nin 2019/243 Esas sayılı dosyasının yetkiye ve imzaya itiraza ilişkin olduğu, bu dosyanın ise takibin iptaline yönelik şikayet niteliğinde olduğu anlaşıldığından derdestlik itirazının yerinde olmadığı, her iki takip dosyasına konu borcun aynı borç olduğunun anlaşıldığı, İİK'nın 45. maddesi uyarınca borç ipotek ile temin edilmiş olsa bile elinde kambiyo senedi bulunan alacaklı, kambiyo senetlerine mahsus haciz yolu ile takip yapabilirse de somut olayda öncelikle ipoteğin paraya çevrilmesi yoluyla takibe geçildiğinden tercih hakkını bu takip türünden yana kullanmış olan alacaklının aynı borca ilişkin olarak kambiyo senetlerine mahsus haciz yolu ile takip yapamayacağı, rehnin paraya çevrilmesi yolu ile takip sonucunda rehin tutarı borcu ödemeye yetmez ise alacaklının kalan alacağını iflas veya haciz yolu ile takip edebileceği, bu hususun kamu düzeni ile ilgili ve süresiz şikayete tabi olduğu gerekçesi ile şikayetin kabulüne ... 11. İcra Müdürlüğü'nün 2019/11197 Esas sayılı dosyası ile başlatılan takibin şikayetçi borçlu yönünden iptaline karar verilmiştir.
@@ -32,6 +34,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanunun ile değ
 
 ## Yargıtay 12. HD 2023/2810 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/925395400)
+
 …
 
 olması nedeniyle itiraz ve şikayetin konusu kalmadığından karar verilmesine yer olmadığına, borca itirazın muteriz borçlular ..., ..., ... ve ... yönünden kabulü ile adı geçenler hakkında takibin durdurulmasına karar verildiği, kararın alacaklı tarafından temyiz edildiği, Dairemizce; borçlu tarafından delil olarak sunulan 06.10.2010 tarihli genel kredi sözleşmesinde takibe dayanak bonoya herhangi bir atıf olmadığı, sözleşmenin genel düzenlemeler içerdiği ve alacaklı bankanın teminat iddiasını kabul etmediği ve dolayısıyla teminat iddiasına dayalı borca itirazın ispatlanamadığı gerekçesi ile borçluların istinaf isteminin esastan reddine karar verilmesi gerektiği belirtilerek Bölge Adliye Mahkemesi kararının bozulduğu, bozmaya uyularak yapılan yargılama sonucunda borçluların istinaf başvurusunun esastan reddine karar verildiği, borçluların sair temyiz itirazlarının yanı sıra İİK'nın 45. maddesine yönelik şikayet nedenleri hakkında bir karar verilmediğini ileri sürerek kararı temyiz ettikleri anlaşılmaktadır.
@@ -41,6 +45,8 @@ olması nedeniyle itiraz ve şikayetin konusu kalmadığından karar verilmesine
 SONUÇ : Borçlular ..., ..., ... ve ...'in temyiz itirazlarının kısmen kabulü ile Samsun Bölge Adliye Mahkemesi 4. Hukuk Dairesinin 18.01.2023 tarih, 2022/3736 E. - 2023/132 K. sayılı kararının yukarıda yazılı nedenlerle İİK'nın 364/2. ve HMK’nın 373/1. maddeleri uyarınca BOZULMASINA …
 
 ## Yargıtay 12. HD 2023/2226 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/922009900)
 
 Davalı alacaklı vekili cevap dilekçesinde; yargılamaya konu icra dosyasının örnek no 7 genel haciz yoluyla ilamsız takibe dayalı başlatıldığını, bu sebeple itiraz merciinin icra hukuk mahkemesi olmayıp takibin başlatıldığını icra dairesi olduğunu, bu sebeple davanın usulden reddinin gerektiğini, senedin teminat senedi olmadığını, yine dava dilekçesinde belirtilen ipotek senedinde davacının taraf olmadığını, kambiyo senetlerinin temelindeki borç ilişkisinden soyut olup mücerretlik ilkesinin haiz olduğunu belirterek reddini istemiştir.
 
@@ -54,6 +60,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 12. HD 2023/1975 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/905625100)
+
 Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; şikayetçi borçluların iddiasına, dayandığı belgelere, İİK'nun 45. maddesinin amir hükmüne, alacak rehinle temin edilmiş olsa dahi kambiyo senetlerine mahsus yolla takip başlatılmasına engel bulunmamasına, kaldı ki henüz ipotekli bir takibin dahi söz konusu olmamasına, ilk derece mahkemesinin kararında yazılı gerekçelere göre kamu düzenine aykırılık bulunmadığı gerekçesi ile istinaf başvurusunun esastan reddine karar verilmiştir.
 
 …
@@ -61,6 +69,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; �
 Sonucu itibariyle doğru Bölge Adliye Mahkemesi kararının yukarıda yazılı nedenlerle 5311 sayılı Kanunun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 370. maddeleri uyarınca ONANMASINA …
 
 ## Yargıtay 12. HD 2023/1848 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887317900)
 
 Davalı alacaklı banka vekili cevap dilekçesinde; davanın reddine karar verilmesini talep etmiştir.
 
@@ -73,6 +83,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; b
 Temyiz olunan Bölge Adliye Mahkemesi kararının 2004 sayılı Kanun'un 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 12. HD 2023/1299 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/875461500)
 
 Davacı borçlu vekili dava dilekçesinde; taraflarına karşı başlatılan ipoteğin paraya çevrilmesi yoluyla takibe konu alacak ve sonrasında başlatılan cari hesap alacağının dayanak gösterildiği genel haciz yolu ile talep edilen alacağın mükerrer takip olarak başlatıldığını, bu kadar borcu bulunmadığından genel haciz yolu ile mükerrer olarak başlatılan ilamsız icra takibinin iptaline, yargılama giderleri ve vekalet ücretinin davalıya yükletilmesine karar verilmesini talep etmiştir.
 
@@ -91,6 +103,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 12. HD 2023/634 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/874135800)
+
 Davalı alacaklı banka vekili cevap dilekçesinde; alacağın rehinle temin edilmiş olsa bile kambiyo takibi yapılabileceğini, alacaklının birden fazla yol ve usul ile takibin geçmesine engel bir durum olmadığını belirterek davanın reddini istemiştir.
 
 …
@@ -102,6 +116,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile ; 
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 12. HD 2023/550 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/876019500)
 
 Davacı borçlu vekili itiraz dilekçesinde; alacaklı tarafından aynı kredi borcundan kaynaklanan alacağın daha önce de takibe konularak mükerrer takip başlatıldığını, alacağın ipotekle de teminat altına alındığını, faiz oranının fahiş olduğunu ileri sürerek hakkında başlatılan 2 adet ilamsız icra takibinin iptaline ve alacaklı aleyhine takip miktarının %20'si oranında tazminata karar verilmesini talep etmiştir.
 
@@ -121,6 +137,8 @@ Zira şikayet icra ve iflası organlarının takip hukukuna aykırı işlemler s
 Somut olayda; Şikayetçi borçlu, verdiği şikayet dilekçesinde, alacaklı tarafından, aynı kredi borcundan kaynaklanan alacağı için başlattığı genel haciz yolu ile ilamsız icra takibi devam eder (derdest) iken mükerrer olarak genel haciz yolu ile ilamsız icra takiplerinin yapıldığını aynı alacağın zaten ipotekle teminat altına alındığını, mükerrer ilamın icra takiplerinin iptali ile takip miktarı üzerinden %20 oranında lehine tazminata karar verilmesini ve ayrıca fahiş faiz oranının iptaline karar verilmesini talep etmiştir.
 
 ## Yargıtay 12. HD 2023/247 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/873879100)
 
 Davalı tarafça cevap dilekçesi sunulmamıştır.
 
@@ -144,6 +162,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 12. HD 2021/2771 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/644535300)
+
 Anılan madde ile borç rehinle temin edilmiş ise, önce rehine başvurma zorunluluğu bulunmaktadır. Ancak, maddenin 3 üncü fıkrası ile İİK'nun 167. maddesi saklı tutulmuş ve istisnaya yer verilmiştir. Yani alacak rehinle temin edilmiş olsa dahi alacaklı sadece ipoteğin paraya çevrilmesi yoluyla takip yapabileceği gibi aynı alacak için kambiyo senetlerine mahsus haciz yoluna da başvurabilecektir.
 
 …
@@ -151,6 +171,8 @@ Anılan madde ile borç rehinle temin edilmiş ise, önce rehine başvurma zorun
 Yukarıda açıklanan gerekçeden de anlaşılacağı üzere Bölge Adliye Mahkemesince istinaf talebinin esastan reddine ilişkin kararın bozulması gerekirken …
 
 ## Yargıtay 12. HD 2020/6438 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/591514800)
 
 …
 
@@ -161,6 +183,8 @@ dosyasından tahsilde tekerrür olmamak kaydıya tahsili talebidir” ibraresini
 SONUÇ : Borçluların temyiz itirazlarının kısmen kabulü ile yukarıda yazılı nedenlerle 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesinin göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 373/1. maddesi uyarınca, istinaf talebinin esastan reddine ilişkin ... Bölge Adliye Mahkemesi 8. Hukuk Dairesi’nin 05.11.2019 tarih 2019/1066 E.-2786 K. sayılı kararının KALDIRILMASINA …
 
 ## Yargıtay 19. HD 2020/1218 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/595598300)
 
 Davalı şirket vekili, davacıların iddialarının daha önce yargılaması yapılarak kesinleşen Gaziantep Asliye Ticaret Mahkemesi’nin 2007/174 esas ve 2012/175 karar sayılı ve 08.03.2012 tarihli kararıyla sübut olduğunu, ayrıca aralarındaki sözleşme hükümleri kapsamında kiracı davacı şirketin kira bedellerini ödemekten imtina edemeyeceğini belirterek davanın reddini talep etmiştir.
 
@@ -176,11 +200,15 @@ SONUÇ: Yukarıda açıklanan nedenlerle mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 12. HD 2019/16344 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/551225600)
+
 Anılı madde ile borç rehinle temin edilmiş ise önce rehine başvurma zorunluluğu getirilmiştir. Ancak maddenin 2 inci fıkrası ile İİK'nin 167. maddesi saklı tutulmuş ve istisna getirmiştir. Yani alacak rehinle temin edilmiş olsa dahi alacaklı doğruca kambiyo senetlerine mahsus haciz yoluna da başvurabilecektir.
 
 Mahkemece davanın reddine ve verilen kararın istinaf edilmesi üzerine Bölge Adliye Mahkemesince istinaf talebi esastan reddine karar verilmiş olup …
 
 ## Yargıtay 12. HD 2016/24761 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/329979500)
 
 İİK'nun 45. maddesinin birinci fıkrasına göre; rehinle temin edilmiş bir alacağın borçlusu iflasa tâbi şahıslardan olsa bile alacaklı yalnız rehnin paraya çevrilmesi yoluyla takip yapabilir. Ancak rehnin tutarı borcu ödemeye yetmezse, alacaklı kalan alacağını iflas veya haciz yolu ile takip edebilir. Aynı maddenin üçüncü fıkrasında ise; poliçe ve emre muharrer senetlerle çekler hakkındaki 167. madde hükmünün mahfuz olduğu belirtilmiştir. İİK'nun 45/3. maddesi ile atıf yapılan aynı Kanunun 167/1. maddesi gereğince de; alacağı, çek, poliçe veya emre muharrer senede müstenit olan alacaklı, alacak rehinle temin edilmiş olsa bile, bu bölümdeki hususi usullere göre haciz yolu ile veya borçlu iflasa tabi şahıslardan ise iflas yolu ile takipte bulunabilir.
 
@@ -191,6 +219,8 @@ Bu durumda, İİK'nun yukarıda yazılı hükümleri gereğince, alacaklı, alac
 SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 11. HD 2016/9022 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/278723700)
 
 Mahkemece, kredinin ipotek karşılığı kullandırıldığı ve alacağın rehinle temin edildiği, bu haliyle rehinle teminat altına alınmış bulunan bir alacak hakkında ihtiyati haciz kararı verilemeyeceği gerekçesi ile itirazın kabulüne, ihtiyati haciz kararının kaldırılmasına karar verilmiştir.
 
@@ -204,6 +234,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle alacaklı vekilinin temyiz itirazların
 
 ## Yargıtay 11. HD 2016/8569 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/277027600)
+
 Mahkemece iddia, savunma ve tüm dosya kapsamına göre, ihtiyati haczin ....500.000,00 TL bedelli kambiyo senedine dayanarak verilmiş olup, ....... Tic.
 
 …
@@ -214,6 +246,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, ihtiyati hacze itiraz edenler vekilini
 
 ## Yargıtay 19. HD 2016/6143 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/213309000)
+
 Mahkemece, ihtiyati hacze konu alacağın aleyhine ihtiyati haciz istenen ...'nin taşınmazına alacaklı lehine ipotek tesisiyle teminat altına alındığı, bu hali ile borçlu şirket yönünden alacağın rehin ile temin edilmeme koşulunun gerçekleşmediği, aleyhine ihtiyati haciz kararı verilen ... yönünden ise, alınan tespit raporuyla imza ve yazıların baskı yöntemiyle oluşturulduğunun saptanması, borç tasfiye protokolünde imzasının bulunmaması, 25/06/2015 tarihli çekin karşılıksız kaldığına dair belge ibraz edilmeden İİK'nun 257/2. maddesindeki sebebe dayanılamayacağı bu nedenle de ... yönünden de ihtiyati haciz kararına itirazın kabulü gerektiği belirtilerek, ihtiyati haczin kaldırılmasına karar verilmiş, karar ihtiyati haciz isteyen vekilince temyiz edilmiştir.
 
 İİK'nun 45/3. maddesi yollamasıyla aynı Kanun'un 167/1. maddesi uyarınca alacağı çek, poliçe veya emre muharrer senede müstenit olan alacaklı, alacak rehinle temin edilmiş olsa bile, bu bölümdeki hususi usullere göre haciz yolu ile veya borçlu iflasa tabi şahıslardan ise iflas yolu ile takipte bulunabilir. Bu nedenle çek bedellerinin ipotekle teminat altına alındığı gerekçesi ile avalistlerin ihtiyati hacze itirazlarının kabulü doğru olmadığı gibi dosyada mevcut 25/06/2015 tarihli çekin incelenmesinde bankaya ibraz ile karşılıksız şerhi verildiği de sabit olduğundan ipotek akit sözleşmesinin 8. maddesinde çeklerden birinin vadesinde ödenmemesi halinde diğer çeklerin muaccel hale geleceği de hüküm altına alınmış olmakla İİK'nun 257. maddesindeki ihtiyati haciz koşullarının da oluştuğu anlaşıldığından mahkemece bu yönlerin nazara alınarak ihtiyati hacze itirazın reddi gerekirken, yanılgılı gerekçelerle ihtiyati haciz kararına itirazın kabulüne karar verilmesi doğru olmadığından kararın bozulması gerekmiştir.
@@ -221,6 +255,8 @@ Mahkemece, ihtiyati hacze konu alacağın aleyhine ihtiyati haciz istenen ...'ni
 SONUÇ:Yukarıda açıklanan nedenlerle ihtiyati haciz isteyen vekilinin temyiz itirazlarının kabulü ile kararın BOZULMASINA …
 
 ## Yargıtay 23. HD 2016/3651 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/237705200)
 
 Asliye Hukuk Mahkemesi'nin görevsizlik kararı ile dosyanın gönderildiği Mahkemece, iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre;..... sayılı dosyada açılan dava sonucu verilen kararın kesinleştiği ve 22.... sayılı dosyası üzerinden davacı ... lehine tesis edilen 800.000,00 TL limit ipotekli taşınmazın paraya çevrilmesine ilişkin olarak yapıldığı, icra takip tarihi 12.03.2008 itibariyle, davacı bankanın davalılar .... alacağının toplam 394.899,23 TL olduğu, ..... sayılı dosyası üzerinden verilen ve kesinleşen kararın .... kullandığı ticari kredinin kefilleri .... haklarında olup, bu kararın konusunun taksitli ticari kredi,....e ticari + para kredileri olduğu,... sayılı dosyası üzerinden başlatılan takibe itiraz ile ilgili bulunduğu,..... sayılı dosyasından davacının davalılardan ihale tarihi itibariyle taksitli ticari kredi alacağının denetime ve hüküm kurmaya elverişli bilirkişi heyeti raporunda 878.245,88 TL, ....için 41.141,06 TL, olup ihale tarihi itibariyle toplam alacağın 919.386,94 TL olarak hesaplandığı, bu miktarın birinci sıra alacaklısına ödenmesine karar verilen 800.000,00 TL miktardan fazla olduğu, bu haliyle birinci sıra alacaklısına ödenen miktarın
 haklı olduğu, davalılardan ...'ın üçüncü sıradaki 214.883,10 TL alacağına ilişkin itiraz ile ilgili olarak, ...'ın ....'den alacağının dayanağının ..... sayılı dosyası ve 175.000,00 TL'lik bono olduğu, başkaca bilgi ve belge sunulmadığı, sıra cetveline itiraz davasında ispat yükünün davalı alacaklıda bulunduğu, alacağın mevcudiyetinin ve miktarının ispat edilmesi gerektiği, takip kesinleşmiş ise de davalının alacağının mevcudiyetini ispat etmesi gerektiği, tek başına bononun alacağın varlığı için yeterli kanıt sayılamayacağı gerekçesiyle, davanın kısmen kabulü ile, davalı ...A.Ş.'ye yönelik davanın reddine, davalı ...'a yönelik davanın kabulü ile, davacının..... sayılı dosyadaki kalan alacağının davalı ...'ın .... sayılı dosyasında bu davalıya sıra cetvelinde ayrılan paydan ödenmesine karar verilmiştir.
@@ -231,6 +267,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, hükmün re'sen B
 
 ## Yargıtay 19. HD 2016/2060 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/228950700)
+
 Mahkemece duruşmalı olarak yapılan incelemede; alacaklı-banka ile imzalanan genel kredi sözleşmesinde, itiraz edenlerin bu sözleşmeyi borçlu ve kefil sıfatıyla imzaladıkları, asıl borçlu ...'ün aynı zamanda 1.000.000.00 TL bedelin üzerindeki taşınmazlarını alacaklı lehine borçlarının teminatı olarak ipotek ettirdiği, ihtiyati hacze konu senetlerin teminat olarak verildiği, her iki senedin miktarı ipotek bedellerinin altında kaldığından itiraz eden ... açısından alacaklı-bankanın öncelikle ipoteğe müracaat edip alacağını tahsil etmesi gerektiği, ipotek bedelinin üzerinde bir alacağın söz konusu olmadığı, bu açıdan ... yönünden ihtiyati haczin koşullarının oluşmadığı anlaşıldığından bu borçlu yönünden ihtiyati haczin kaldırılmasına, diğer itiraz eden ...'ün ise herhangi bir ipoteğinin söz konusu olmadığı, söz konusu senetleri imzaladığı, ihtiyati haciz koşullarının gerçekleştiği gerekçesiyle adı geçen borçlu yönünden ise ihtiyati hacze itirazın reddine karar verilmiş, karar talep eden vekilince temyiz edilmiştir.
 
 İİK'nın 167/1. maddesine göre alacağı poliçe veya emre muharrer senede dayalı olan alacaklı, alacak rehinle temin edilmiş olsa bile haciz yolu ile borçlu aleyhine takipte bulunabileceğine dair İİK'nın 45/3. maddesi hükmündeki istisna gözetilmeden asıl borçlu ... yönünden ihtiyati haczin kaldırılması doğru olmayıp bu husus bozmayı gerektirmiştir.
@@ -238,6 +276,8 @@ Mahkemece duruşmalı olarak yapılan incelemede; alacaklı-banka ile imzalanan 
 SONUÇ : Yukarıda açıklanan nedenlerle kararın temyiz eden talep eden banka yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2016/153 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/159194300)
 
 Mahkemece, dosya üzerinden yapılan inceleme neticesinde, alacağın rehinle temin edilip edilmediği hususunda talep dilekçesinde açıklama olmaması, borçlunun mallarını kaçırması iddialarına yönelik mahkemeye kanaat oluşturacak delil sunulmadığı gerekçeleriyle, yasal koşulları oluşmadığından talebin reddine karar verilmiştir.
 

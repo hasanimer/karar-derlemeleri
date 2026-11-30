@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2020/7772 E., 2024/6995 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1135313100)
+
 …
 
 ... İdare Mahkemesince verilen ...tarih ve E:..., K:... kararda; yerinde yaptırılan keşif ve bilirkişi incelemesi sonucu düzenlenen rapor ile dosyadaki bilgi ve belgelerin birlikte incelenmesinden; ulaşımın rahatlatılması amacıyla bir kısmı Pamukkale Üniversitesi yerleşkesi içerisinden geçen güney çevre yolunun planlandığı, bu bağlamda imar planı değişikliklerinin zorunlu olduğu, planların kademeli birlikteliği ilkesinin sağlandığı, yapılan imar planı değişikliklerinin planlama esaslarına ve şehircilik ilkelerine uygun olduğu, kadastral parsellerle ilgili yaşanan kamulaştırma ve mülkiyet sorunlarının çözülmesi için parselasyon yapılmasının zorunlu olduğu, parsellerden eşit ve yasal sınırı geçmeyecek şekilde düzenleme ortaklık payı kesintisi yapıldığı, davacıya kadastral parseline en yakın yerden parsel tahsis edildiği, parselasyon işleminin dayanak 1/1000 ölçekli uygulama imar planına ve mevzuata uygun olduğu gerekçesiyle davanın reddine karar verilmiştir.
@@ -39,6 +41,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin İdare Mahkemesi kara
 
 ## Danıştay 6. D. 2023/6483 E., 2024/4899 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112122700)
+
 Uyuşmazlığa konu taşınmazların kamulaştırılmasının 2942 sayılı Kanunun 27. maddesinde sayılan haller kapsamında değerlendirilemeyeceği, doğal sit alanı niteliğinde olan, yeşil ve doğal yapısını koruyan bir yerleşim alanı olduğu göz ardı edilerek söz konusu alanların konut alanı olarak planlanarak acele kamulaştırılmasında hiçbir kamu yararının bulunmadığı, aksine doğal yaşam alanının yok edilmesi sonucunu doğuracağı, olağan kamulaştırma gerekçeleri dışında bu yöntemin uygulanması gerekçesinin, olağanüstü durumların, bu yönteme başvurulması ile amaçlanan kamu yararının, kamu düzeninin korunmasını gerektiren hallerin somut olarak ortaya konulması gerektiği, mülkiyet hakkının ihlal edildiği, acele kamulaştırmanın olağanüstü bir kamulaştırma yolu olduğu ve istisnai hallerde başvurulacak bir yöntem olduğu, dava konusu işlemin iptaline karar verilmesi gerektiği ileri sürülmüştür.
 
 …
@@ -46,6 +50,8 @@ Uyuşmazlığa konu taşınmazların kamulaştırılmasının 2942 sayılı Kanu
 Darende Belediye Başkanlığı tarafından, Aşudu Deresi yatağı ve çevresinde yoğun bir sel ve taşkın riskinin bulunduğu, Darende ilçesine son yıllarda mevsim normallerinin çok üstünde yağış düştüğü, bölgenin çok yağış alan bir bölge olduğu, iki sene önce Kastamonu ilinde ve 2023 yılı Mart ayında Şanlıurfa ve Adıyaman illerinde yaşanan taşkınlar sebebiyle can kayıplarının yaşandığı, özel mülkiyet alanlarına olabilecek en az müdahale ile projenin hazırlandığı, tahmin edilen taşkınla hazırlıksız karşılaşılma halinin büyük risk taşıdığı, uyuşmazlığa konu taşınmazın imar planında rekreasyon alanında kaldığı, proje kapsamında bulunan 3 adet tescilli köprü için kurul onayı alındıktan sonra projeye başlanılacağı, projenin Yaz mevsiminde sonuca ulaşması gerektiği, aksi takdirde mevsim koşulları sebebiyle Eylül ayından Nisan ayına kadar bölgede herhangi bir ıslah projesini faaliyet geçirme imkanının olmadığı, son yıllardaki yağış miktarının anormal artışının ıslah projesinin yapılmasının zorunluluk arzettiği, dava konusu işlemin usul ve yasaya uygun olduğu, davanın reddinin gerektiği savunulmaktadır.
 
 ## Danıştay 6. D. 2020/4019 E., 2024/3512 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1087359800)
 
 Davacı tarafından, idare mahkemesi tarafından iki farklı bilirkişi raporu olmasına rağmen anılan raporlar arasındaki çelişki giderilmeden karar verildiği bu nedenle idari dava dairesi kararının bozulması gerektiği ileri sürülmektedir.
 
@@ -64,6 +70,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2022/4427 E., 2024/2980 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1072534700)
+
 Danıştay Altıncı Dairesinin 30/06/2021 tarih ve E:2021/2376 sayılı kararıyla önceki plan notunun yürütülmesinin durdurulmasına karar verildiği bu karara karşı yapılan itirazın gerekçeli olarak reddine dair Danıştay İdari Dava Daireleri Kurulunun 23/12/2021 tarih ve E:2021/746 sayılı kararı üzerine dava konusu 1/100.000 ölçekli çevre düzeni planı değişikliği ile yeniden düzenlenen plan notunun da önceki plan notu ile aynı içerikte ve dolayısıyla anılan yargı kararına aykırı olduğu ileri sürülmektedir.
 
 …
@@ -80,6 +88,8 @@ Dava konusu "8.22. Enerji Üretim Alanları ve Enerji İletim Tesisleri" başlı
 
 ## Danıştay İdare Dava Daireleri Kurulu 2022/144 E., 2024/693 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1124443500)
+
 Filyos Vadisinin doğal özellikleri ve taşkın riski nedenleriyle yapılaşma dışı bırakılması gereken kısmının davaya konu çevre düzeni planı değişikliğiyle endüstri bölgesi olarak planlanması ve böylece doğal çevrenin yapılı çevreye dönüştürülmesinin şehircilik ilkelerine, planlama esaslarına, kamu yararı ilkesine ve anılan Danıştay kararına aykırılık taşıdığı, …
 
 …
@@ -87,6 +97,8 @@ Filyos Vadisinin doğal özellikleri ve taşkın riski nedenleriyle yapılaşma 
 Davanın yukarıda özetlenen gerekçeyle kısmen reddi, kısmen dava konusu işlemin iptalin yolunda verilen Danıştay Altıncı Dairesinin temyize konu 28/09/2021 tarih ve E:2017/691, K:2021/10175 sayılı kararının ONANMASINA …
 
 ## Danıştay 8. D. 2019/4247 E., 2024/368 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1054091200)
 
 …
 
@@ -110,6 +122,8 @@ Müterafik kusur oranının hakkaniyete uygun belirlenebilmesi içinse, öncelik
 
 ## Danıştay 13. D. 2023/3076 E., 2024/288 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1053831400)
+
 …
 
 ...İdare Mahkemesi'nce verilen ehliyet yönünden reddine ilişkin kararın Dairemizin 13/04/2022 tarih ve E:2020/2313 K:2022/1619 sayılı kararıyla bozulması üzerine, bozma kararına uyularak verilen kararda; Ankara ili, Yenimahalle ilçesi, ...Mahallesi, ...ada, ...parsel (1. taşınmaz) ile Ankara ili, Gölbaşı ilçesi, ...Mahallesi, ...ada, ...parsel (2. taşınmaz) sayılı taşınmazların bulunduğu alandaki imar planı değişikliklerinin iptali istemiyle açılan davaların devam ettiğinden bahisle anılan taşınmazlara ilişkin satış ihalesinin iptal edilmesi talebiyle davacı tarafından yapılan başvurunun, dava konusu işlem ile reddedildiği …
@@ -124,6 +138,8 @@ ile alanda kat yüksekliği rejimi değiştirilmiş olmasına karşın, kat yük
 Davanın yukarıda özetlenen gerekçeyle reddi yolundaki ...İdare Mahkemesi'nin ...tarih ve E:..., K:...sayılı temyize konu kararında, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde sayılan bozma nedenlerinden hiçbirisi bulunmadığından anılan Mahkeme kararının hüküm fıkrasında yer alan "Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca duruşmasız işler için maktu olarak belirlenen 5.500,00-TL vekalet ücretinin davacıdan alınarak davalı idareye verilmesine" ibaresinin çıkarılması suretiyle DÜZELTİLEREK ONANMASINA …
 
 ## Danıştay 6. D. 2019/12803 E., 2023/9320 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043560900)
 
 …
 
@@ -148,6 +164,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine yönelik olarak yapılan istin
 
 ## Danıştay 6. D. 2022/4919 E., 2023/9224 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1045091100)
+
 …
 
 ... İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararda; dava konusu imar planı revizyonu ile uyuşmazlık konusu taşınmaza yeni bir yapılaşma şartı getirildiği, 19/01/2018 ve 15/03/2018 tarihli ara kararlarına cevaben dava dosyasına sunulan yazı ve eki, bilgi ve belgelerin incelenmesinden, anılan taşınmazın 7269 sayılı Umumi Hayata Müessir Afetler Dolayısiyle Alınacak Tedbirlerle Yapılacak Yardımlara Dair Kanun kapsamında kaldığı, dava konusu 1/1000 ölçekli ilave revizyon uygulama imar planının yapım aşamasında Mersin İl Afet ve Acil Durum Müdürlüğü'nden herhangi bir görüş alınmadığı, 3194 sayılı Kanun'un 8/1-e maddesi uyarınca kamu kurum ve kuruluşları veya plan müelliflerinin, ilgili kamu kurum ve kuruluşlarından plana ilişkin görüş alınmasının zorunlu olduğu, bu nedenle dava konusu 1/1000 ölçekli ilave revizyon uygulama imar planına yapılan itirazın reddine dair kararlarda hukuka uygunluk görülmediği gerekçesiyle dava konusu işlemin iptaline karar verilmiştir.
@@ -161,6 +179,8 @@ Bu durumda, dava konusu taşınmazların bulunduğu alanda riskli alan ilanı ol
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…
 
 ## Danıştay 6. D. 2022/9333 E., 2023/8877 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047070300)
 
 …
 
@@ -183,6 +203,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2021/4809 E., 2023/8015 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044808800)
+
 Dava konusu imar planı kararlarının planların kademeli birlikteliği ilkesine uygun olmadığı, dava konusu planlarla getirilen emsal değerlerinin bölge açısından hedeflenen yapılaşma özelliklerine aykırı olduğu, planların, kıyı şeridinde yer alan bölgede yüksek yoğunluklu yapılaşmanın önünü açtığı, dava konusu 1/100.000 ölçekli çevre düzeni planı değişikliğinin kentin diğer plan kararları ile çelişen, koruma-kullanma dengesini sağlamayan bir plan olduğu ve Mekansal Planlar Yapım Yönetmeliğinin "Genel Planlama Esasları" hükümlerine aykırı olduğu, planların yapımı sırasında ilgili kurumlardan görüş alınmadığı, planların, Mekansal Planlar Yapım Yönetmeliğinin gösterim teknikleri hükümlerine ve Kıyı Kanunu hükümlerine aykırı olduğu, plan değişiklikleri ile ana yaya aksı niteliğindeki yolun işlevinin yok edildiği, yaya ulaşımı ve kamusal alan sürekliliğinin ve erişebilirliğinin kesintiye uğratıldığı, dava konusu 1/1000 ölçekli uygulama imar planı değişikliği ile kamu kullanımına ayrılan alanların azaltıldığı ileri sürülmüştür.
 
 …
@@ -195,6 +217,8 @@ Dolayısıyla dava konusu 1/5000 ölçekli nazım imar planının ve 1/1000 öl�
 2\. 1/5000 ölçekli nazım imar planının plan hükümlerinin 6. maddesinde ve 1/1000 ölçekli uygulama imar planı değişikliğinin plan hükümlerinin 4. maddesinde yer alan "Turizm (otel) alanlarında; aynı parsel bütününde kalan günübirlik turizm tesisleri parsel içinde yapılacak turizm tesislerinin tamamlayıcısı olabilir. İnşaat emsali imar parseli üzerinden hesaplanır. Ancak günübirlik gösterilen alanda yapılacak tesislerin toplam inşaat alanı günübirlik alanın %20'sini geçemez." kuralının ve 1/1000 ölçekli uygulama imar planı değişikliğinin, günübirlik tesis alanı ile otel alanı arasında yaya yolu geçirilmemesine ilişkin kısmının İPTALİNE …
 
 ## Danıştay 6. D. 2023/1129 E., 2023/5944 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1005563400)
 
 …
 
@@ -216,6 +240,8 @@ güzergahında olduğu belirtildiğinden, taşınmazın dere güzergahında ya d
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin … İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararın 2577 sayılı Kanunun 49. maddesi uyarınca BOZULMASINA …
 
 ## Danıştay 6. D. 2022/9241 E., 2023/3730 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/991444800)
 
 …
 

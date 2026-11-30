@@ -43,6 +43,8 @@ Anılan İdari Dava Dairesi kararının para cezası encümen kararına iilişki
 
 ## Danıştay 6. D. 2022/7920 E., 2025/5173 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201802700)
+
 Bursa ili, Mudanya ilçesi, ... Mahallesi, ... Pafta, ... ada, ... ve ... sayılı parsellerde ruhsatsız yapılar yapıldığından bahisle, 3194 sayılı İmar Kanununun 32. maddesi uyarınca söz konusu yapıların tespitine ilişkin... tarih ve...cilt/sahife numaralı yapı tatil zaptının; yapı tatil zaptının bildirimine ve ikinci bir emre kadar çalışılmamasına ilişkin Mudanya Belediyesi Yapı Kontrol Müdürlüğünün... tarih ve ... sayılı işleminin; 3194 sayılı İmar Kanununun 32. maddesi uyarınca yapıların ruhsata uygun hale getirilmesi için 1 (bir) ay süre verilmesine ve aynı Kanunun 42. maddesinin 2. fıkrasının (a), (c) ve (ç) bendi uyarınca davacıya toplam 1.494.073,45-TL idari para cezası verilmesine ilişkin Mudanya Belediye Encümeninin ... tarih ve ... sayılı kararının iptali istenilmiştir.
 
 …
@@ -59,6 +61,8 @@ MADDİ OLAY : Bursa ili, Mudanya ilçesi, ... Mahallesi, ... Pafta, ... ada,... 
 Dava konusu işlemin yukarıda özetlenen gerekçeyle yapı tatil zaptı ile encümen kararının 1 (bir) ay süre verilmesine ilişkin kısmı yönünden davanın reddine …
 
 ## Danıştay 4. D. 2025/991 E., 2025/4930 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194726600)
 
 İstanbul ili, Beykoz ilçesi, ... Mahallesi, ... pafta, ... ada,... parsel sayılı taşınmaz üzerindeki yapı ruhsatı bulunmayan (ruhsatsız) mevcut yapıda imar mevzuatına aykırı olarak esaslı iç ve dış tadilat yapıldığının 2960 sayılı Boğaziçi Kanunu'nun 11. ve 12. maddeleri uyarınca düzenlenen ... tarih ve ... sıra numaralı yapı tatil tutanağı ile tespiti üzerine, 3194 sayılı İmar Kanunu'nun 42. maddesi uyarınca davacıya 519.169,70-TL idari para cezası verilmesine ilişkin İstanbul Büyükşehir Belediye Encümeninin ... tarih ve ...sayılı kararının ve anılan encümen kararının dayanağı niteliğindeki ...tarih ve ... sıra numaralı yapı tatil tutanağının iptali istenilmiştir.
 
@@ -87,6 +91,8 @@ Temyize konu ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin...tarih ve E
 
 ## Danıştay 4. D. 2025/361 E., 2025/4823 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194883400)
+
 İstanbul ili, Beykoz ilçesi, ... Mahallesi, ... Caddesi, No:... kapı numaralı, ... ada, ... parsel sayılı taşınmazda ruhsatsız inşai faaliyet yapıldığının 2960 sayılı Boğaziçi Kanunu uyarınca düzenlenen ... tarih ve ... sayılı yapı tatil tutanağı ile tespit edildiğinden bahisle 3194 sayılı İmar Kanununun 42. maddesi uyarınca davacıya toplam 1.900.107,92-TL para cezası verilmesine ve 2960 sayılı Boğaziçi Kanunu'nun 13. maddesi uyarınca ruhsatsız yapının yıkılmasına ilişkin ... tarih, .../... sayılı Beykoz Belediye Encümeni kararının iptali istenilmiştir.
 
 …
@@ -112,6 +118,8 @@ Temyize konu ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin ... tarih ve
 
 ## Danıştay 6. D. 2023/308 E., 2025/4760 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194848900)
+
 Zonguldak ili, Merkez, ... Mahallesi, ... ada, ... ve ... parsel sayılı taşınmazlarda 100 m2 ve 1164 m2 olmak üzere toplam 1264 m2 ruhsatsız yapı yapıldığından bahisle 3194 sayılı İmar Kanununun 42. maddesi uyarınca toplam 312.894,56 TL imar para cezası verilmesine ilişkin ... tarih ve ... sayılı Zonguldak Belediye Encümeni kararının iptali istenilmiştir.
 
 …
@@ -135,6 +143,8 @@ yapılardan biri olan "100 m²" yapının farklı yapılar olduğunun açıkça 
 Mahkeme kararına yönelik olarak yapılan davacının istinaf başvurusunun kabulü ile, İdare Mahkemesi kararının para cezasının...-TL'lik kısmı yönünden davanın reddine ilişkin bölümünün kaldırılmasına …
 
 ## Danıştay 6. D. 2022/8335 E., 2025/4758 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194832800)
 
 Muğla ili, Milas ilçesi, ... Mahallesi, ... parsel sayılı taşınmazda ruhsatsız betonarme yapı yapıldığından bahisle 3194 sayılı İmar Kanununun 32. maddesi uyarınca yapının mühürlenmesine ilişkin 21/10/2020 tarihli yapı tatil tutanağının, anılan Kanunun 42/2 maddesi uyarınca davacı site yönetimine 416.179,23-TL idari para cezası verilmesine ve yapının ruhsata bağlanması maksadıyla mühürleme tarihinden itibaren bir ay süre verilmesine, aksi takdirde yıkımına ilişkin ... tarih ve .../... sayılı Milas Belediye Encümeni kararının iptali istenilmiştir.
 

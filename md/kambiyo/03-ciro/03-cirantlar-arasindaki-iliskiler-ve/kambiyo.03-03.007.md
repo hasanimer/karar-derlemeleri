@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 43. HD 2023/620 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/912525400)
+
 Davalı taraf savunmalarında dava konusu çek bedelini nakit olarak ödendiğini savunmamış, çekin ödeme aracı olduğunu, çek verilmekle borcun sona erdiğini, davacının basiretli tacir gibi davranmadığını, kendi kusuruyla çek üzerindeki ciro zincirini bozduğunu, davalını çeki ödemesi durumunda bozulan ciro silsilesi nedeniyle başta kambiyo takip hakları olmak üzere diğer alacak haklarını kullanma imkanının davacının kasıt ve kusuru ile ortadan kalktığını savunmuştur. Yine davalı taraf bahsi geçen çekin davacıya teslim edilmesi dışında temel borç ilişkisine dayanan borcun ödendiğini de iddia etmemiştir. Bu durumda davalı ticari defterleri üzerinde yapılacak incelemenin eldeki davaya herhangi bir katkısı bulunmadığından davalı vekilinin ticari defterlerin incelenmemesi nedenine dayanan istinaf istemi yerinde değilidir. Davacıya verilen çek ile borcun sona erip ermediği yönünden yapılan değerlendirmede; çek teslimine dair düzenlenen tahsilat makbuzunda borcun yenilendiğine dair herhangi bir kayıt bulunmadığı görülmekle borcun yenilendiğinden bahsedilemez. Kaldı ki çek bir kıymetli evrak olup, ifa uğruna verilmektedir.
 Ancak çekin karşılığının ödenmiş olması halinde borç ifa edilmiş sayılır. (Yargıtay 11. H.D.'nin 28/02/2018 Tarih, 2016/10878 Esas ve 2018/1532 Karar sayılı İlamı). Kambiyo senedi verilmekle taraflar arasında temel ilişkiye dayanan alacak ilişkisi yanında ayrıca kambiyo hukukuna dayanan bir ilişki daha kurulmuş bulunmaktadır. Bu durumda davacı tarafın temel ilişkiye dayanarak eldeki icra takibini başlatmasına engel bir hal yoktur. Davacıya ayrıca aynı borca ilişkin çek verilmiş olmasının eldeki takibe engel oluşturmadığı anlaşılmaktadır. Somut olayda çek davacıya ifa uğruna verilmiştir. Çekin karşılığının ödenmiş olması halinde borç ifa edilmiş sayılır.
 
@@ -32,6 +34,8 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; Davalı vekilinin isti
 
 ## İstanbul BAM 16. HD 2023/531 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/879338800)
+
 DELİLLER: İstanbul Anadolu ... İcra Müdürlüğünün ... esas sayılı icra takip dosyasının incelenmesinde; davalı alacaklının, davacı borçlu ve dava dışı borçlu ... Taah. İnş. San. Ve Tic. Ltd. Şti. Aleyhine, ... Bankası Bartın Şubesi'ne ait, ... çek numaralı, keşide yeri İstanbul, keşide tarihi 10/04/2018 (tashihli), 55.000 TL bedelli, keşidecisi ... San. Ve Tic. Ltd. Şti., lehtarı ... A.Ş. Olan, çekin arkasında sırasıyla lehtar ciranta ... A.Ş., ... Ayd. San. Tic.-..., ... A.Ş. Ciro imzaları bulunan çeke dayalı olarak kambiyo senetlerine müstenit icra takibi başlattığı anlaşılmıştır. İstanbul Anadolu 14. İcra Hukuk Mahkemesi'nin 2018/692 Esas-2019/150 Karar sayılı kararından davacı tarafça, takip alacaklısı ... A.Ş. Aleyhine açılan davada, mahkemece ciro sıralamasına göre kendisinin Borçlu ... Ayd. San.
 Tic.-...'ya karşı müracaat sorumlusu durumunda bulunan alacaklının çeki geriye ciro yoluyla alması halinde başkalarına ciro mümkünse de, bu şekilde ciro ile devraldıktan sonra, kendisinin sorumlu olduğu kimselere müracaat borçlusu olarak başvurmasının mümkün olmadığı, geriye ciro ile çeki devralan cirantanın çeki devretmeden önceki durumuna döneceği ve bu şekilde kimlere başvurma hakkı varsa ancak onlara karşı takip yapma hakkına kavuşacağı gerekçesiyle, şikayetin kabulüne, İİK 170/a maddesi uyarınca takibin davacı yönünden iptaline, davacının icra inkar tazminatı talebinin reddine karar verildiği anlaşılmıştır. İlk derece mahkemesince, davaya konu belge aslı üzerindeki imzanın davacının eli ürünü olup olmadığı hususunda grafolog bilirkişiden alınan raporda; "...inceleme konusu çekin arka yüzünde ... Ayd. San. Tic. - ..."yla atfen atılmış ciro imzası ile davacı ...'ya ait karşılaştırma imzaları arasında grafolojik ve kaligrafik tanı unsurları bakımından çok önemli farklılıklar saptandığından, söz konusu ciro imzasının, mevcut karşılaştırma imzalarına kıyasla davacı ...'nın eli ürünü OLMADIĞI kanaatine varıldığı..." görüşüne varılmıştır.
 
@@ -40,6 +44,8 @@ Tic.-...'ya karşı müracaat sorumlusu durumunda bulunan alacaklının çeki ge
 H Ü K Ü M: Yukarıda açıklanan gerekçe ile:1-Davacı vekilinin istinaf başvurusunun KABULÜNE,2-İstanbul Anadolu 5. Asliye Ticaret Mahkemesi'nin 04/02/2021 tarihli 2018/591 E. - 2021/147 K. sayılı Kararının 6100 Sayılı HMK 353/1-b-2 maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 44. HD 2023/432 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/889306900)
 
 Bono herhangi bir suretle hamilin elinden çıkmış bulunursa, birinci fıkrada yazılı hükümlere göre hakkı anlaşılan yeni hamil, ancak bonoyu kötüniyetle iktisap etmiş olduğu veya iktisabında ağır bir kusur bulunduğu takdirde o poliçeyi geri vermekle yükümlüdür. TTK m.687 gereği; bonodan dolayı kendisine başvurulan kişi, düzenleyen veya önceki hamillerden biriyle kendi arasında doğrudan doğruya var olan ilişkilere dayanan def’ileri başvuran hamile karşı ileri süremez; meğerki, hamil, bonoyu iktisap ederken bile bile borçlunun zararına hareket etmiş olsun. Alacağın temliki yoluyla yapılan devirlere ilişkin hükümler saklıdır. Bonoda hak sahibi olabilmek için yetkili hamil olmak gerekir. Cirosu kabil bir bonoyu elinde bulunduran kişi, son ciro beyaz ciro olsa bile, kendi hakkı müteselsil ve birbirine bağlı cirolardan anlaşıldığı takdirde yetkili hamil sayılır. Anlaşıldığı üzere bir bonoyu elinde bulunduran kişi yetkili hamil olduğunu yani bono üzerindeki hakkın kendisine ait olduğunu bono üzerinde bulunan birbirini takip eden geçerli ciro zinciri ile ispat edebilir.
 Bono üzerindeki cirolar birbirini takip etmiyor veya ciro zincirinde bulunan cirolardan biri geçersiz veya sahte olması dolayısı ile ciro zincirinde kopukluk olması durumunda bonodaki hak, kopukluktan sonraki kişilere geçmeyeceği için ciro zincirinde kopukluk olan bonoyu elinde bulunduran hamil yetkili hamil sayılamaz. Yetkili hamil olmadığı için de ciro zincirinin koptuğu kişiden itibaren ciranta, lehtar ve/ veya keşideciden talepte bulunamaz. Her ne kadar bonoyu elinde bulunduran kişi yetkili hamil olduğunu ispat edememiş olması sebebiyle yani ciro zincirinde kopukluk olması durumunda kopukluktan önceki lehtar ve keşideciye gidemez ise de, 6102 Sayılı TTK’nın 677. maddesinde ki; “Bir poliçe, poliçe ile borçlanmaya ehil olmayan kişilerin imzasını, sahte imzaları, hayali kişilerin imzalarını veya imzalayan ya da adlarına imzalanmış olan kişileri herhangi bir sebeple bağlamayan imzaları içerirse, diğer imzaların geçerliliği bundan etkilenmez.” düzenlemesi karşısında “imzaların istiklali (bağımsızlığı) ilkesi” gereği ciro zincirinin kopmasından sonraki cirantalara başvurabilir.
@@ -56,6 +62,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davalı tarafın istina
 
 ## İzmir BAM 14. HD 2023/164 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/863641100)
+
 Davacı vekili dava dilekçesinde özetle; "taraflar arasındaki eser sözleşmesi gereğince; davalının, davacının yapmakta olduğu inşaatın 36 adet dairesinin banyo levazımını 93.000 TL karşılığında yapması konusunda anlaşma olup, davacının iş bedelinin 60.000 TL.' sini 3 adet 20.000 TL'Llik çek vererek ödediği, kalan 33.000 TL'nin iş bitiminde ödeneğinin kararlaştırıldığı, ancak davalının işe hiç başlamadığı, edimini yerine getirmediği" iddiası ile; bu çeklerden dolayı borçlu olunmadığının tespiti ile çeklerin iptaline, ayrıca %20 oranında kötü niyet tazminatına karar verilmesini istemiştir.
 
 …
@@ -69,6 +77,8 @@ Somut olayda da; birleşen davalara konu olan her iki çekte de davacı iş sahi
 
 ## İstanbul BAM 12. HD 2022/1869 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/845553100)
+
 GEREKÇE: Dava, davacı tarafından keşide edilen üç adet çekin kaybolduğu iddiasına dayalı çek iptali davasıdır. 818/s.maddenin atfı ile uygulanması gereken TTK'nun 757/1 maddesinde "İradesi dışında poliçe elinden çıkan kişi, ödeme veya hamilin yerleşim yerindeki asliye ticaret mahkemesinden, muhatabın poliçeyi ödemekten menedilmesini isteyebilir." düzenlemesine yer verilmiş olup çek zayii davası açılmasında, hamilin haklarının esas alınmış, iptal davası hamilin senetten kaynaklanan haklarını korumasına ve haklarını temine yönelik bir davadır. Öncelikle dava hasımsız olduğundan, 3. kişiler açısından kesin hüküm doğurmadığından, mahkemece iptal kararı verilse dahi yasal çerçevede çeki elinde bulunduran kişi henüz ödeme yapmamış keşideci, lehtar veya kendisinden önceki cirantalara müracaat edebilir. Alınan iptal kararı da meşru hamilin senetten kaynaklanan haklarını sona erdirmez. Senedi kaybeden hamilin mahkemeden alacağı iptal kararı, senedi elinde bulunduran kişi meşru hamil ise sorumluluktan kurtarmaz. Ayrıca iptal kararı verilmemiş olması da, davacıyı ileride gerçekleşmesi muhtemel haksız takipte menfi tespit davası açmasına engel olmaz.
 Yasa koyucunun iptal davasına gerek duymasının nedeni; iptal kararı sonrası hakkın hamil tarafından senetsiz tahsilini veya yeni bir senet düzenlenmesini sağlamak (TTK'nun 652)iyi niyetle, iptal kararı getiren hamile ödeme yapan borçluyu, senedi ele geçiren üçüncü kişilere karşı senetten kaynaklanan borç nedeniyle sorumluluktan kurtarmaktır. TTK. 757-764. maddelerinde yer alan yasal düzenlemelere göre çek keşidecisinin zayi nedeniyle iptal davası açma hakkı bulunmamaktadır. Zayi nedeniyle kıymetli evrakın iptalini isteme hakkı TTK.651/2.maddesi uyarınca senet üzerinde hak sahibi bulunan hamile aittir. Kıymetli evrakta hakkın senede bağlı olması nedeniyle, senedin zayi olması halinde hak sahibi hamile iptal kararı alarak, hakkını senetsiz olarak ileri sürme, ya da yeni bir kıymetli evrak tanzimini isteme olanağı tanınmak istenmiştir. (TTK.652.m) Açıklanan nedenlerle; somut olayda davacının üç adet çekin keşidecisi olduğu, çeklerin ibraz eden hamillere ödendiği davacı vekili tarafından istinaf dilekçesinde belirtilmiştir. Buna göre çekleri elinde bulunduranın da davacı tarafından öğrenildiği anlaşılmaktadır.
 Zayii nedeniyle çek iptali davasını, ancak kıymetli evrak niteliğinde bulunan çek hamilinin açabileceği gözetildiğinde davanın gerek aktif husumet ehliyeti gerekse hukuki yarar yokluğu nedeniyle usulden reddine ilişkin karar verilmesinde isabetsizlik bulunmamıştır. Açıklanan nedenlerle; davacı vekilinin istinaf sebebleri yerinde olmadığından istinaf başvurusunun esastan reddine karar verilmiştir.
@@ -76,6 +86,8 @@ Zayii nedeniyle çek iptali davasını, ancak kıymetli evrak niteliğinde bulun
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2022/1759 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/841317900)
 
 683 ilâ 685. maddeler uygulanır. Usule uygun ciro ile çekten doğan bütün haklar ciro edilen kişiye geçer. Çekin ilk cirosunu yapabilecek kişi aynı zamanda çekin ilk hamili sayılan lehtardır (Teoman, Kitap,1,s 138). Kambiyo senetleri sebepten soyut olup, çeki elinde bulunduran hamilin ayrıca çeki ticari ilişki kapsamında elinde bulundurduğunu ispat etmesi aranmayacaktır. Aksine, eldeki davada olduğu gibi çekin rızası dışı elden çıktığını ya da çekten hiç haberdar olmadığını veya hiç eline geçmediğini ve hamilin TTK'nın 790.ve 792. maddeleri kapsamında çeki iktisabında ağır kusurlu veya kötüniyetli olduğunu ispat yükü davacı üzerindedir. Yine menfi tespit isteminde davacı, paranın neden davalıya verilmesi lazım gelmediğini ispatla yükümlüdür. Uyuşmazlığa konu çekin emre yazılı olarak düzenlenmiş ve ilk cironun da davacı lehtar tarafından yapılmamış olması karşısında dava konu çekin ciro silsilesinde kopukluk bulunduğunun kabulü ile sonucuna göre bir karar verilmelidir.
 YHGK'nın 2017/19-2738 Esas- 2021/1513 Karar- 30.11.2021 tarihli kararında vurgulandığı üzere; ciro zincirindeki kopukluktan önceki lehtara ve keşideciye son yetkili hamil görünenin başvurma hakkı bulunmamakla ve kopukluk sonrası cirantaların kopukluktan önceki lehtara ve keşideciye rücu hakkı bulunmamakla birlikte; imzaların istiklali ilkesi gereğince kopukluk sonrası son yetkili hamil görünenin kendinden önceki cirantalara başvuru hakkı TTK m.677 gereği olup çekler üzerindeki ilk ciranta imzasının sahte olmasının arada bulunan diğer ciro imzalarının geçerliliğini etkilemeyeceği de malumdur. Saptanan ve hukuksal durum bu olunca; davacının hiç imza atmadığı/ imzasının taklit edildiği/ imzasının sahte olduğu bir çek cirosundan borçlanma iradesi yok hükmünde olduğundan davalıya karşı sorumlu tutulmasından bahsedilemeyeceği gibi bu hususu herkese karşı ileri sürmesi de muhakkaktır.
@@ -85,6 +97,8 @@ YHGK'nın 2017/19-2738 Esas- 2021/1513 Karar- 30.11.2021 tarihli kararında vurg
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Davacı tarafın istinaf isteminin KABULÜ ile, 2- İstanbul 7. Asliye Ticaret Mahkemesi'nin 05/03/2019 tarih, 2017/1010 E., 2019/126 K. Sayılı kararının 6100 Sayılı HMK'nın 353/1-b/2. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 44. HD 2022/1626 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/830429000)
 
 Dava, İİK madde 72 'e göre açılan menfi tespit ve çekin istirdadı istemine ilişkindir.
 
@@ -110,9 +124,13 @@ Mahkemece, zamanaşımına uğrayan dava konusu bononun yazılı delil başlang�
 
 ## İstanbul BAM 17. HD 2022/645 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/769822200)
+
 İLK DERECE MAHKEME KARARI: Mahkemece, bilirkişi rapor içeriğine göre davacı tarafından sunulan çek fotokopilerinin bir kısmında müflis şirketin keşideci veya müracaat borçlusu yönünde yer almadığının görüldüğü, müflisin keşideci veya ciranta olarak senet borçlusu olduğu, kambiyo senedini elinde bulunduran kişinin kambiyo senedinin verilmesini gerektiren temel ilişkiden alacaklı olduğunu da ispatlaması gerektiği, dolayısıyla salt müflisin keşideci veya ciranta olarak imzaladığı kambiyo senetlerine dayalı olarak bir alacak hesabı yapılamayacağını, temel ilişkide alacağın varlığı ve miktarının tespit edilmesi gerektiği, bu kapsamda 03.07.2014 İflas tarihi itibariyle davacı bankanın 1.530.236,59 TL olan alacağının İflas masasına kayıt ve kabulüne gerektiği, İflas idaresinin alacağının 796.207,00 TL‘sini kabul ettiği gerekçesiyle, davanın kısmen kabulüne, 734.029,59 TL davacı alacağının müflis şirketin sıra cetveline müflis adına kayıtlı taşıt araçları üzerinde rehinle temin edildiğinden 670.780,00 TL’lik kısmının rüçhanlı alacak olmak üzere ve kalan 63.249,59 TL ‘nin ise 4. sıraya kayıt ve kabulüne, fazlaya ilişkin istemin reddine karar verilmiştir.
 
 ## Bursa BAM 5. HD 2022/587 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/761198500)
 
 Davalı Evasis Elekt. Elektronik Telek San.
 
@@ -147,6 +165,8 @@ TTK m 778 göndermesi ile bonolar hakkında da uygulanması gereken TTK m 714 ve
 Eskişehir Asliye Ticaret Mahkemesi'nin 2021/758 E., 2021/1105 K. sayılı dava dosyasında verdiği 22.12.2021 tarihli kararın, ESASI İNCELENMEDEN KALDIRILMASINA ve davanın yeniden görülmesi için dosyanın kararı veren mahkemeye GÖNDERİLMESİNE.
 
 ## İstanbul BAM 44. HD 2022/109 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/723118800)
 
 Antalya Çarşı Şubesindeki banka yetkililerinin çeki Bekirpaşa Şubesine gönderdiğini, sonrasında keşideciye icra takibi yapıldığını, davalının sadece çekin şubeye gönderilmesine dayanarak ödeme yaptığının kabul edilmesinin iyiniyete ve hukuka aykırı olduğunu, davacının, çek bedelini dosyaya sundukları 07.12.2015 tarihli dekontla hamilin hesabına yatırmak zorunda kaldığını, davalının ödemeye dair hiçbir belge sunmadığını, -Davalı tarafın ilk olarak çekin olmadığı savunmasında bulunduğunu sonrasında ise çek bedelini ödediklerini söylediklerini, beyanlarının çelişkili olduğunu, -...
 Bekirpaşa Şubesinin yazdığı müzekkere cevabının yanlı ve mahkemeyi aldatmaya yönelik olduğunu, Mahkeme tarafından çekin nasıl geldiğini açık cevap vermeyerek, davalının ödeme yapıp düzeltme hakkını kullandığını iki kez ifade ettiklerini, Antalya Çarşı Şubesinden kargo ile geldiği hususuna hiç değinilmediğini, ayrıca ödeme yapılıp yapılmadığı hususunda evrak, makbuz vs olmamasına rağmen; ödeme yapıldığına dair sonuca nasıl ulaştıklarının anlaşılamadığını, -Bilirkişi raporunun eksik olduğunu, bilirkişi raporunda, çekin Antalya Çarşı Şubesi tarafından Bekirpaşa Şubesine gönderildiğinin belirlenmesinin yapıldığını ancak fakat kim tarafından bankaya verildiğinin tespit edilemediğinin ifade edildiğini, ancak yeterli araştırma yapılmadığını, araştırmayı çeki alan Antalya şubesinde değil, kargo ile teslim alan Bekirpaşa şubesinde yaptığını, genel merkezden açıklama istenmediğini, bir bankanın çeki teslim eden ve alan şeklinde belge düzenlemeden almasının mümkün olmadığını, ayrıca ...

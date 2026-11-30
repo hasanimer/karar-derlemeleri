@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 16. HD 2025/1331 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175729900)
+
 MAHKEME KARARI: İstanbul 15.Asliye Ticaret Mahkemesi 23/05/2023 tarihli 2022/724E. -2023/501 K. sayılı kararıyla; "...Somut olayda; senet protesto edilmemiş olup hamile yapılan ciroda tarih bulunmadığı gibi cironun vadeden sonra yapıldığı hususunda delil bulunmamaktadır. Bu durumda TTK'nın 690/2. maddesi uyarınca aksi sabit oluncaya kadar tarihsiz bir ciro protestonun düzenlenmesi için öngörülen sürenin geçmesinden önce yapılmış sayılacağından ve aksi yönde delil de sunulmadığından cironun vadeden sonra yapıldığı ve alacağın temliki hükümlerinin uygulanması gerektiği ve takip alacaklısı hamile karşı davacı/keşideci borçlunun lehdara ilişkin şahsi def'ilerini ileri sürebileceği iddiasına itibar edilmemiştir.Senet üzerinde teminat senedi ibaresi yer almadığından, hamilin taraf olarak yer almadığı ve hamil açısından bağlayıcılığı bulunmayan protokole dayanılarak senedin teminat senedi olduğu iddiasının kabulüne de olanak bulunmamaktadır.Davaya konu bono nakden kaydını içermekte olup; bu kayıt karşısında bedelsizlik bakımından açılan menfi tespit davasında da ispat yükü davacı borçludadır.
 Hamil olan davalı bu bonoyu davacının zararına, kötüniyetle iktisap ettiğinin (TTK 687, 778/1-a) ispatının davacı tarafta olduğu, yemin deliline dayanılmamış olduğu, alacaklının kötü niyetli olduğunun da dosya kapsamında yeterli düzeyde delil sunulmak suretiyle ispat edilemediği, bedelsizlik iddiası düzenleyen/keşideci davacı ve lehtar davalı arasındaki temel ilişkide şahsi def'i olup, davanın tarafları dışındaki iyiniyetli 3. kişilere karşı ileri sürülemeyeceğinden ve davalının kötüniyetli olduğu kanıtlanamadığından menfi tespit isteminin yerinde olmadığı" gerekçesiyle davanın reddi ile koşulları oluşmadığından kötüniyet tazminatı talebinin reddine karar verildiği görülmüştür …
 
@@ -30,6 +32,8 @@ Hamil olan davalı bu bonoyu davacının zararına, kötüniyetle iktisap ettiğ
 1-6100 sayılı HMK.'nın 353/1-b-1 maddesi gereğince davacı vekilinin yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2025/1291 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182148400)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma ve tüm dosya kapsamına göre, takibe konu bonolarda davacının lehdar olduğu, yetkili hamil olan alacaklının lehdar hakkında takip yapabilmesi için bononun keşidecisine ödememe protestosu göndermesi gerektiği, dosya kapsamında keşideciye herhangi bir ödememe protestosu gönderilmediğinden alacaklı hamilin lehtara karşı müracaat hakkını kaybettiği, diğer taraftan davaya konu davaya konu kambiyo senetlerine dayanak ayrı bir hukuki ilişki bulunduğu, ödememe protestosu çekilmemesi nedeniyle lehtar cirantaya müracaat hakkını kaybeden lehtar davalının kambiyo senedine dayanak hukuki ilişkiyi ispatlaması gerektiği, davalı tarafça lehtar ciranta ile aralarındaki hukuki ilişki de ispatlanamadığı, davalı tarafça, alacaklı olmamasına rağmen kötüniyetli olarak takip başlatıldığı, belirtilerek; davanın kabulü ile davacının davalıya borçlu olmadığının tespitine, davacı lehine asıl alacağın % 20 si oranında icra inkar tazminatının davalıdan tahsiline karar verilmiştir.
 
@@ -49,12 +53,16 @@ bulunduğu, mahkemece itirazın reddine karar verilmesinde bir isabetsizlik bulu
 
 ## İstanbul BAM 12. HD 2025/1030 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152146800)
+
 GEREĞİ DÜŞÜNÜLDÜ: Alacaklı bankanın bir adet bonoya dayalı olarak ihtiyati haciz talebi mahkemece kabul edilmiş, borçlular tarafından senedin protesto edilmediği, senedin 20 milyon-TL bedelli kredi verilmesi aşamasında alınan teminat senedi olduğu; genel kredi sözleşmesi kat edilerek ödeme için üç gün süre verildiği, banka lehine 15 milyon-TL bedelli ipotek verildiği ileri sürülerek ihtiyati haciz kararına itiraz edilmiş, itiraz sebebleri istinaf sebebi olarak gösterilerek, ihtiyati haciz kararına itirazın reddine ilişkin ek karar ihtiyati haciz kararına itiraz edenler vekili tarafından istinaf edilmiştir.
 İhtiyati haciz kararına konu edilen bononun borç ikrarı niteliğinde olup üzerinde teminat olduğuna ilişkin kayıt bulunmadığı vadesinin geçtiği; yasal süre içinde protesto edildiğine ilişkin evrakın talebe ekli olduğu; bonoya dayalı icra takibinin başlatıldığı, süresinde protesto keşide edildiğinden alacaklının senet borçlularının tamamına başvuru hakkına sahip olduğu; kredi borcuna karşılık ipotek verildiği ileri sürülmüş ise de Yargıtay İçtihadı Birleştirme Büyük Genel Kurulu'nun 2021/2 Esas 2023/1 Karar Sayılı 20.01.2023 tarihli kararına konu olduğu üzere ipoteğin paraya çevrilmesi yoluyla takip başlatıldığının ileri sürülmediği, itiraz edenlerin itirazlarının İİK'nın 265 maddesinde yazılı itirazlardan olmadığından ihtiyati haciz kararına itirazların reddine karar verilmesinde isabetsizlik görülmemiş, istinaf başvurusunun esastan reddine karar verilmiştir.
 
 HÜKÜM:Yukarıda açıklanan nedenlerle: İhtiyati hacze itiraz edenler vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 22. HD 2025/1010 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174643100)
 
 Mahkemece, toplanan delillere ve tüm dosya kapsamına göre, Ankara 9. Ağır Ceza Mahkemesi 2020/97 E.
 
@@ -63,6 +71,8 @@ Mahkemece, toplanan delillere ve tüm dosya kapsamına göre, Ankara 9. Ağır C
 Kazan İcra Hukuk Mahkemesi'nin 2009/47 esas sayılı dosyası incelenmesinden, davacı ... tarafından davalı ... aleyhine açılan şikayet davasında davacı hakkında süresi içinde protesto edilmemiş senetle icra takibi yapıldığı iddiası ile ciranta olan davacı yönünden yapılan takibin iptali talepli olup yargılama neticesinde "Kazan İcra Müdürlüğü'nün 2009/326 esas sayılı icra dosyasında davacı yönünden takibin iptaline..." karar verildiği anlaşılmıştır.
 
 ## Tekirdağ BAM 4. HD 2025/945 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1172751800)
 
 Dosyanın incelenmesinde; talep dilekçesiyle beraber bono aslının dosyaya sunulduğu, bonoya göre talep eden tarafın hamil, karşı taraf ............ A.Ş.'nin lehdar, gerçek kişi ...... ......... .......ve ................
 A.Ş. şirketinin ise keşideci olduğu, bononun vadesinin dolduğu, ödememe protestosunun düzenlendiği, bedelin ödendiği veya alacağın başka bir rehin ile teminat altına alındığına dair delil bulunmadığı, sunulan deliller kapsamında talep edenin alacağın varlığı hususunun yaklaşık olarak ispat ettiği, karşı taraf borçlunun yapılacak takipleri neticesiz bırakmak için malları kaçırmak, alacaklarını tasfiye etmek için faaliyete geçtiği ileri sürülmüş olmakla, ihtiyati haciz isteyen alacaklının hacizde haksız çıktığı taktirde borçlunun ve üçüncü şahsın bu yüzden uğrayacakları bütün zararlardan sorumlu olması nedeniyle alacak miktarının takdiren %15'i oranında teminat yatırılması halinde; talep edilen 15.354.000,00 alacak miktarı uyarınca ihtiyati haciz isteminin₺ kabulüne, karşı tarafın taşınır ve taşınmaz malları, borçlunun yedindeki ve 3. kişilerdeki hak ve alacakları üzerine ihtiyati haciz konulmasına karar verilmiş ve aşağıdaki şekilde hüküm tesis edilmiştir." gerekçesi ile; "1-)İhtiyati haciz talebinin KABULÜ ile; yukarıda ismi yazılı borçlular .......... A.Ş., ............ A.Ş.
@@ -74,6 +84,8 @@ Ayrıca bonoya tatbik olunacak hükümleri düzenleyen TTK’nun 778. maddesinin
 
 ## İstanbul BAM 12. HD 2025/684 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1139549100)
+
 İLK DERECE MAHKEME KARARI:
 Mahkemece; davacının dava dışı ...'a 30.000-TL bedelli 30/10/2018 vade tarihli 10/04/2018 tanzim tarihli bonoyu tanzim ederek teslim ettiği, dava dışı ...'ın bu bonoyu cirolayarak davalıya teslim ettiği, cironun yanında herhangi bir tarihin yer almadığı, 6102 sayılı TTK'nın 690. maddesine göre, vadenin geçmesinden sonra yapılan cironun, vadeden önce yapılan bir ciro hükümlerini doğuracağı, ancak ödememe protestosundan veya bu protestonun düzenlenmesi için öngörülen sürenin geçmesinden sonra yapılan cironun, sadece alacağın temliki hükümlerini doğuracağı, buna göre bononun vadeden sonra ciro edilmesi mümkün olup, böyle bir ciro senedin kambiyo vasfını ve alacaklının takip hakkını etkilemeyeceği,bono sebepten mücerret olup, davacı borçlunun bono bedelini ödediğine yönelik yazılı belge ibraz etmediği, cironun vadeden sonra yapıldığını ispat yükünün davacıda olduğu, bononun arka yüzünde takip yapan davalıya beyaz ciro yapıldığı, cironun vadeden sonra yapıldığının ispatlanamadığı, TTK'nın 690/2. maddesi uyarınca cironun kural olarak protestonun düzenlenmesi için öngörülen sürenin geçmesinden önce yapılmış sayılacağı, davacının bu karinenin aksini kanıtlayamadığı gerekçesiyle, davanın
 reddine, koşulları olmadığından davalının kötü niyet tazminatı talebinin reddine karar verilmiştir.
@@ -83,6 +95,8 @@ reddine, koşulları olmadığından davalının kötü niyet tazminatı talebin
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 46. HD 2025/647 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1142068300)
 
 Dava, ödünç akdine dayalı alacak istemine ilişkindir. (TBK m. 386 vd.)Somut olayda davacılar, ödünç akdi karşılığı davalılarca kendilerine bir kısım müşteri çeki ve bono verildiği iddiasında bulunmuş iseler de,çek, bono ve benzeri senet ibraz edilmediği gibi davalılar hakkında kambiyo senedine mahsus herhangi bir takip başlatılmamıştır. Yine çek ve senetlerin süresinde takibe konulmadıkları, protesto edilmedikleri,senetlerin sahteliğinin ceza dosyasıyla da anlaşıldığından kambiyo vasfını kaybettikleri, davacıların kambiyo ilişkisine dayanamayacakları ancak temel ilişkiye (ödünç akdi) dayanabilecekleri değerlendirilmiştir.O halde; taraflar arasındaki uyuşmazlığın temel ilişki ödünç sözleşmesine göre çözüme kavuşturulması gerekliliği karşısında, davacıları ve bir kısım davalısı tacir olmayan , 6102 sayılı TTK'nun 4-5 maddelerinde mutlak ve nispi ticari dava olarak sayılmayan uyuşmazlığın genel görevli asliye hukuk mahkemeleri nezdinde görüşüp çözüme kavuşturulması gerekirken görevsiz mahkemece işin esasına girilerek hüküm kurulması usul ve yasaya aykırıdır.
 Bu itibarla; kamu düzenine ilişkin olan ve yargılamanın her aşamasında resen gözetilmesi gereken görev kuralı gereği davacıların istinaf istemi incelenmeksizin, HMK 353.1.a.3 maddesi gereğince ilk derece mahkemesi kararının ortadan kaldırılmasına, dosyanın talep halinde İstanbul Anadolu Asliye Hukuk Mahkemelerine gönderilmesi oy birliğiyle karar verilerek aşağıdaki şekilde hüküm tesis edilmiştir.
@@ -113,6 +127,8 @@ Mahkemece yazılı gerekçeyle, davanın reddine karar verilmiştir.
 
 ## İstanbul BAM 12. HD 2025/587 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1141375900)
+
 İLK DERECE MAHKEME KARARI:
 Mahkemece, davacı ile dava dışı şirket arasındaki bayilik sözleşmesinde davalıların müteselsil kefil olduğu, kefalet sözleşmesinin şekil şartlarını sağladığı; kefillerden ... ve ...'nın 06/01/2012 tarihli kefaletnamesine 818 sayılı BK'nın uygulanması gerektiği ve eş rızası aranmayacağı; davalılardan ...'ın 13/11/2017 ve ...'nın 14/07/2017 tarihli kefaletnamesine 6098 sayılı TBK'nın uygulanması gerektiği, ...'ın eş rızasının bulunduğu ve geçerli olduğu; ...'in sözleşme tarihi itibariyle şirket müdürü olduğundan eş rızasının aranmayacağı; davacının dava dışı asıl borçlu şirkete ödememe protestosu çekerek asıl borçluyu temerrüde düşürdüğü, kefillere başvurabileceği; davacının ticari defterleri incelendiğinde bononun faturadan kaynaklı alacağa ilişkin olduğu, faturaya konu malların teslim edildiği, cari hesap borç bakiyesinin bu şekilde oluştuğunun belirlendiği; kefillerin asıl borçlu şirketle dava konusu borçtan beraber sorumlu olduğu ve alacağın likit olduğu gerekçesiyle, davanın kabulüne, davalıların takibe itirazının kısmen iptaline, takibin 35.871,63-TL üzerinden devamına, asıl alacağa takip tarihinden itibaren avans faizi işletilmesine, alacağın %20'si oranında 7.174,32-TL icra
 inkar tazminatının davalılardan müteselsilen tahsili ile davacıya ödenmesine karar verilmiştir.
@@ -128,10 +144,14 @@ Bu durumda çekilen protesto, sakat protesto niteliğine sahip haksız protesto 
 
 ## İstanbul BAM 44. HD 2025/553 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1136394000)
+
 Dava dilekçesi ekinde sunulan senet örneği ile, dosya kapsamında alınan imza inceleme rapor içeriğindeki senet örneğinde düzenleme tarihinin bulunmadığından dolayı dairemizin 08/11/2023 tarihli, 2020/1847 Esas-2023/1324 Karar sayılı kararıyla istinaf isteminin kabulüne karar verilmişse de, davalı vekili tarafından ibraz edilen temyiz dilekçesi içeriğinde senet örneğine yer verildiği, senet örneğinde düzenleme tarihinin 01/01/2018 tarihi olarak yer aldığı, istinaf öncesinde sunulan senet fotokopilerinde senedin tamamının değil, sağ tarafının eksik olmasından dolayı hatalı sonuca ulaşıldığı anlaşılmıştır.TTK 788/1-d bendi atfı ile TTK 714-722. Maddelerde düzenlenen "protesto" hükümlerinin bonolarda da uygulanması gereklidir. TTK 715. Madde gereğince; "Protestonun 716. Maddede belirtilen şekil ve surette noterlikçe düzenlenmesi gerektiği.", TTK 721. Madde gereğince; "Noter tarafından imza edilen protesto kanuna uygun olarak düzenlenmediği veya içindeki kayıtlar yanlış olduğu taktirde de geçerlidir."hükümleri düzenlenmiştir.
 Yasal düzenlemeler dikkate alındığında, davaya konu bononun zorunlu unsurları taşıdığı, şeklen yapılan incelemede ciro silsilesinde kopukluk bulunmadığı, davalı bankanın bonodaki imzanın keşideciye ait olup olmadığını kontrol yükümlülüğünün bulunmadığı, protesto işleminde yasaya aykırılık bulunmadığı anlaşılmakla, uyulmasına karar verilen Yargıtay bozma ilamı doğrultusunda, davacı tarafın protestonun haksız olduğunun tespiti talebinin reddine karar vermek gerekmiş aşağıdaki şekilde hüküm kurulmuştur.
 
 ## İstanbul BAM 16. HD 2025/470 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127558400)
 
 GEREKÇE Dava, İİK 72.maddesine dayalı olarak açılan borçsuzluğun tespiti istemine ilişkindir. İlk derece mahkemesince davanın kabulüne karar verilmiştir. Bu karara karşı davalı vekili, yasal süresi içinde istinaf kanun yoluna başvurmuştur.İstinaf incelemesi, HMK'nın 355. maddesi gereğince, ileri sürülen istinaf başvuru nedenleri ve kamu düzeni yönüyle sınırlı olarak yapılmıştır.Dosyanın yapılan önincelemesinde dava değerinin kesinlik sınırında olup olmadığı incelenmiş olup her ne kadar ilk dava 19.000TL üzerinden harçlandırılmış ise de, ilk derece mahkemesinin öninceleme ara kararına istinaden dava değerinin 42.148,51TL olduğu tespit edilmiş ve davacı yanca, harç bu tutar üzerinden tamamlanmış olmakla karar tarihi itibarı ile kararın istinaf yasa yolunun açık olduğunun kabulü gerekir. 6102 sayılı TTK'nın 778. maddesi yollaması ile bonolar hakkında da uygulanması gereken TTK'nın 714 ve 730. maddeleri uyarınca, belirli bir günde veya keşide gününden veya görüldükten belirli bir süre sonra ödenmesi şartını içeren bir bonoya dayanarak hamilin lehtara ve diğer cirantalara müracaat edebilmesi, ödeme gününü takip eden iki iş günü içinde senet keşidecisinin protesto edilmesine bağlıdır.
 Alacaklı hamil, anılan madde koşullarında protesto keşide etmeksizin cirantayı takip edemez. Somut uyuşmazlıkta; takibe konu bonoda davacının ciranta olduğu, davalının ise hamil olduğu görülmektedir. Yetkili hamil olan alacaklı davalının davacı ciranta hakkında takip yapabilmesi için, bononun keşidecisine ödememe protestosu göndermesi zorunludur. Protesto çekilmemesi müracaat hakkının kaybına yol açar. Bu durumda keşideci protesto edilmediğinden davanın kabulüne karar verilmesi yerinde olup davalı vekilinin keşidecinin tasfiye halinde olduğuna ilişkin savunması, bononun vade tarihi, tasfiye ilanına ilişkin sicil gazetesi ve TTK dikkate alındığında yerinde görülmemiştir.Açıklanan nedenlerle ilk derece mahkemesinin kararında usul ve esas yönünden hukuka aykırılık görülmediğinden davalının istinaf isteminin esastan reddine karar ermek gerekmiştir.
@@ -139,6 +159,8 @@ Alacaklı hamil, anılan madde koşullarında protesto keşide etmeksizin cirant
 HÜKÜM: Gerekçesi ayrıntılı kararda açıklandığı üzere; 1-6100 sayılı HMK'nın 353/1-b-1 maddesi gereğince, davalı vekilinin yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE …
 
 ## Sakarya BAM 5. HD 2025/452 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127085800)
 
 Davacı şirket ile davalı arasında 20.01.2017 tarihli ve 2016-60 sayılı İhale Komisyonu Kararı ile 73.641.041,00-TL. bedelli Derince İlçesi İçmesuyu, Kanalizasyon ve Yağmursuyu Hattı İnşaatı Sözleşmesi ve 08.09.2017 tarihli ve 2017-22 sayılı 84.741.041,41-TL. bedelli Körfez İçmesuyu, Kanalizasyon ve Yağmursuyu Hattı İnşaatı Sözleşmeleri akdedildiğini, Davalı tarafından ihalesi yapılan ve vekil edeni şirket üzerinde bırakılan iş bu sözleşmelerden Derince Sözleşmesi için 4.500.000,00-TL. miktarlı, Körfez Sözleşmesi için 15.474.859,00-TL. miktarlı teminat mektupları, vekil edeni şirket tarafından davalı tarafa teslim edildiğini, vekil edeni şirketin ödemeler dengesi bozulunca, İstanbul 2.
 
@@ -164,12 +186,16 @@ Dairemizce yapılan değerlendirmede istinaf sebeplerinin varit olmadığı sonu
 
 ## İstanbul BAM 12. HD 2025/244 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1118018600)
+
 GEREKÇE: Dava,icra takibine konu edilen bono nedeniyle borçlu olunmadığının tespiti istemine ilişkindir. Kambiyo takibine ve davaya konu 17.12.2019 keşide ve 15.03.2020 ödeme tarihli 35.000-TL bedelli bonoda keşideci dava dışı ... Baskı Merkezi ve lehtar davacı olup, bononun arkasında sırasıyla davacının ve davalının ciroları yer almaktadır. Davalı tarafından davacı ile dava dışı keşideci aleyhine başlatılan takipte borcun 3.030,40-TL'lik kısmı davacı tarafından, 50.110,16-TL'lik kısmı ise dava dışı keşideci tarafından işbu dava tarihi sonrasında icra takip dosyasına ödenmiştir. Bu durumda sadece davacının ödediği 3.030,40-TL yönünden dava kendiliğinden istirdat davasına dönüşmüş olup, kalan kısım yönünden ise menfi tespit davası niteliği devam etmektedir. 6102 sayılı TTK'nın 778. maddesi yollaması ile bonolar hakkında da uygulanması gereken TTK'nın 714 ve 730. maddeleri uyarınca, belirli bir günde veya keşide gününden veya görüldükten belirli bir süre sonra ödenmesi şartını içeren bir bonoya dayanarak hamilin lehtara ve diğer cirantalara müracaat edebilmesi, ödeme gününü takip eden iki iş günü içinde senet keşidecisinin protesto edilmesine bağlıdır.
 Alacaklı hamil, anılan madde koşullarında protesto keşide etmeksizin cirantayı takip edemez. Somut olayda takibe konu bonoda davacının lehdar birinci ciranta olduğu, davalının ise ciranta hamil olduğu görülmektedir. Yetkili hamil olan alacaklı davalının borçlu ciranta hakkında takip yapabilmesi için, bononun keşidecisine ödememe protestosu göndermesi zorunludur. Protesto çekilmemesi müracaat hakkının kaybına yol açar. Bu süre hak düşürücü nitelikte olduğu için hakim tarafından resen dikkate alınması gerekir (Yargıtay 19. HD'nin 2006/934 esas 2006/6851 karar sayılı, 2014/8538 esas 2014/11550 karar sayılı ilamları). İcra dosyasında protesto evrakı yer almamaktadır.Mahkemece keşidecinin protesto edilip edilmediğinin üzerinde durulmadan davanın reddine karar verilmesi yerinde olmamıştır. Açıklanan nedenlerle; uyuşmazlığın çözümünde etkili olabilecek ölçüde önemli delillerin toplanıp değerlendirilmediğinden , davacı vekilinin istinaf başvurusunun kabulü ile kararın kaldırılarak, anılan husus incelenerek sonucuna göre karar verilmek üzere dosyanın kararı veren mahkemeye gönderilmesine karar verilmiştir.
 
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun kabulüne; İstanbul 9. Asliye Ticaret Mahkemesi'nin 23/03/2022 Tarih 2021/466 Esas 2022/208 Karar sayılı hükmün HMK.'nın 353(1)a-6 gereği KALDIRILMASINA; "Dava yeniden görülmek üzere dosyanın kararı veren mahkemeye gönderilmesine"
 
 ## Ankara BAM 22. HD 2025/207 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127607500)
 
 Mahkemece; keşidecisi ...İnşaat Otomotiv Kozmetik Ticaret Limited Şirketi olan, 13/04/2024 keşide tarihli, 28/08/2024 ödeme tarihli 15.000,00 TL bedelli ve Keşidecisi ...İnşaat Otomotiv Kozmetik Ticaret Limited Şirketi olan, 13/04/2024 keşide tarihli, 28/07/2024 ödeme tarihli 15.000,00 TL bedelli bonolar incelendiğinde; borcun vadesinde ödenmediği, rehinle temin olunmadığı ihtiyati haciz talebinin kısmen kabulüne, bonoların vade tarihinden sonra çekilen ödememe protestolarının kanun gereği belirtilen 2 günlük yasal süre içerisinde çekilmediği, ciranta ... ve ... yönünden ihtiyati haciz talebinin reddine karar verilmiş, karara karşı ihtiyati haciz talep eden vekilince istinaf yasa yoluna başvurulmuştur.
 
@@ -195,6 +221,8 @@ Takip konusu bononun 22/02/2019 tanzim tarihli, 15/08/2019 vade tarihli, 90.000,
 Davacı vekilinin ilk derece mahkemesi kararına ilişkin istinaf başvurusunun HMK'nın 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Diyarbakır BAM 2. HD 2025/52 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109110500)
 
 Davacı vekili dava dilekçesinde özetle, davalının murisi ....'un elektrik dağıtım ihalesi için gerekli teknik ekipmanlara sahip olmak amacıyla bazı araç gereç almak için müvekkilinden borç alıp karşılığında da ... tarihinde bir senet tanzim ettiğini, bu borçtan ....'un çocuklarının da haberinin olduğunu, borcun ödenmemesi nedeniyle ....'un mirasçılarına ....Esas sayılı ve ... tarihli takip talebinde bulunulduğunu, ödeme emri gönderildiğini davalı ...'un itirazı üzerine takibin durduğunu, Ergani Sulh Hukuk Mahkemesi'nin ...
 

@@ -46,6 +46,8 @@ Davanın reddine ilişkin İdare Mahkemesi kararına yönelik yapılan istinaf b
 
 ## Danıştay 6. D. 2024/7024 E., 2024/8095 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1147162900)
+
 …
 
 ... ili, ... ilçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmaza ilişkin ... tarihli ve ... sayılı belediye meclis kararı ile onaylanan 1/1000 ölçekli ... Revizyon Uygulama İmar planının iptali istenilmiştir.
@@ -69,6 +71,8 @@ Anayasal güvence altındaki temel hak ve özgürlüklerden olan mülkiyet hakk�
 Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile anılan kararın kaldırılarak yukarıda özetlenen gerekçeyle davanın süre aşımı nedeniyle reddi yolundaki temyize konu ... Bölge İdare Mahkemesi... İdari Dava Dairesince verilen...tarihli, E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2021/1798 E., 2024/7052 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1130781600)
 
 Adana ili, Seyhan ilçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmazı kapsayan alanda Adana Büyükşehir Belediye Meclisinin ... tarih ve ... sayılı kararıyla onaylanan ve ... tarih ve ... sayılı kararıyla son halini alan 1/5000 ölçekli nazım imar planı revizyonu ile dayanağı 1/25.000 ölçekli nazım imar planının iptali istenilmiştir.
 
@@ -94,6 +98,8 @@ Davanın yukarıda özetlenen gerekçeyle kısmen reddi, kısmen ehliyet yönün
 
 ## Danıştay 6. D. 2024/4264 E., 2024/4409 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1168322500)
+
 …
 
 ... İdare Mahkemesince kısmen dava konusu işlemin iptali, kısmen davanın süre aşımı nedeniyle reddi yolunda verilen ... tarihli, E:... K:... sayılı karara karşı davalı idare tarafından iptale yönelik kısım için yapılan istinaf başvurusunun reddine dair ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen ... tarihli, E:..., K:... sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
@@ -103,6 +109,8 @@ Davanın yukarıda özetlenen gerekçeyle kısmen reddi, kısmen ehliyet yönün
 Yukarıda anılan 2577 sayılı Kanunun 46. maddesinde, Bölge İdare Mahkemesinin temyiz incelemesine tabi tutulacak kararları sınırlı olarak sayılmış olup bakılan davanın konusunun, yapı ruhsatı verilmesine yönelik işlem ile 1/1000 ölçekli uygulama imar planının onaylanmasına yönelik işlem olduğu, Mahkemece verilen davanın 1/1000 ölçekli uygulama imar planı yönünden süre aşımı nedeniyle reddine ilişkin karara karşı istinaf başvurusunda bulunulmadığından anılan kısmın kesinleştiği, temyize konu kısmın ise dava konusu işlemlerden yapı ruhsatına yönelik işlem olduğu, gelinen aşamada yapı ruhsatı verilmesine yönelik işlemin iptaline ilişkin Mahkeme kararına karşı yapılan istinaf başvurusu üzerine Bölge İdare Mahkemesi İdari Dava Dairesince verilen kararın kesin olarak verilmesi gereken dava konularına ilişkin olduğu, dolayısıyla temyiz istemine konu edilmesine anılan Kanun kapsamında imkan bulunmadığı sonucuna ulaşılmıştır.
 
 ## Danıştay 6. D. 2020/10142 E., 2024/4310 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1095407400)
 
 Ankara ili, Yenimahalle ilçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmaza ilişkin Yenimahalle Belediye Meclisinin ... tarih ve ... sayılı kararı ile uygun görülerek Ankara Büyükşehir Belediye Meclisinin ... tarih ve ... sayılı kararı ile tadilen onaylanan 1/1000 ölçekli imar planı değişikliği ile anılan taşınmaz üzerine inşa edilen yapının azami yüksekliği geçen katlarının yıkılması istemiyle 01.02.2017 tarihinde yapılan başvurunun zımnen reddine ilişkin işlemin iptali istenilmiştir.
 
@@ -126,6 +134,8 @@ Dava konusu işlemlerin iptali yolundaki Mahkeme kararına yönelik olarak yapı
 
 ## Danıştay İdare Dava Daireleri Kurulu 2024/1154 E., 2024/3080 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1147401300)
+
 Kocaeli ili, Karamürsel ilçesi, ... Mahallesi, ... ada, ... parsel sayılı (eski ... pafta, ... parsel) taşınmazı kapsayan alanda Karamürsel Belediye Meclisinin ... tarih ve ... sayılı kararı ile kabul edilerek Kocaeli Büyükşehir Belediye Meclisinin ... tarih ve ... sayılı kararı ile onaylanan Karamürsel ilçesi, Ereğli ve Tepeköy Mahalleleri 1/1000 ölçekli Uygulama İmar Planı Revizyonu ile bu planın dayanağı Kocaeli Büyükşehir Belediye Meclisinin ... tarih ve ... sayılı kararı ile kabul edilen 1/5000 ölçekli nazım imar planı revizyonunun iptali istenilmiştir.
 
 …
@@ -143,6 +153,8 @@ Dava konusu imar planlarında, fiilen kullanılan yolun (Reyhanlı sokak) kaldı
 Dava konusu işlemin iptaline ilişkin İdare Mahkemesi kararına yönelik olarak yapılan istinaf başvurularının yukarıda özetlenen gerekçeyle kabulü …
 
 ## Danıştay 6. D. 2021/2806 E., 2024/1517 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1055049200)
 
 Sinop ili, Durağan ilçesi, … Mahallesi, … ada, … parsel sayılı taşınmazı da kapsayan alanda 3194 sayılı İmar Kanununun 18. maddesi uyarınca parselasyon yapılmasına ilişkin … tarihli, … sayılı belediye encümeni kararı, … tarih ve … sayılı belediye meclis kararı ile kabul edilen 1/1000 ölçekli uygulama imar planı değişikliği ile 3194 sayılı İmar Kanununun 18. maddesi ve 2981 sayılı Kanunun Ek 1. maddesi uyarınca parselasyon yapılmasına ilişkin … tarih ve … sayılı ve … tarih ve … sayılı encümen kararlarının iptali istenilmiştir.
 
@@ -164,6 +176,8 @@ Dosyanın incelenmesinden, dava konusu encümen kararında ilçede kurulmakta ol
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin …
 
 ## Danıştay 6. D. 2020/4264 E., 2024/1479 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1054803800)
 
 Adana ili, Yüreğir ilçesi, … Mahallesi, … parsel sayılı taşınmazın bulunduğu alanda 1/25.000 ve 1/5.000 ölçekli nazım imar planlarında değişiklik yapılmasına ilişkin Adana Büyükşehir Belediye Meclisinin … tarih … sayılı kararının iptali istenilmiştir.
 
@@ -196,6 +210,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2020/2401 E., 2024/674 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1052829100)
+
 Aydın ili, Didim İlçesi, … Mevkii, … parsel sayılı taşınmazın imar durumuna ilişkin … tarih ve … sayılı Didim Belediye Başkanlığı İmar ve Şehircilik Müdürlüğü işleminin ve bu işlemin dayanağı olan … tarih ve … sayılı Didim Belediye Meclisi kararı ile onaylanan 1/1000 ölçekli uygulama imar planı ile 1/5.000 ölçekli nazım imar planının iptali istenilmiştir.
 
 …
@@ -218,6 +234,8 @@ Davanın konusunun yalnızca imar durumu belgesi ve 1/1000 ölçekli uygulama im
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2020/2341 E., 2024/550 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1051142500)
 
 İzmir ili, Urla ilçesi, … Mahallesi, … pafta, … parsel sayılı taşınmazın, yol, yeşil alan ve otopark olarak kullanılmak üzere davalı idareye bedelsiz olarak terk edilen 160,42m²'lik kısmının, sonraki tarihli imar planı ile getirilen kullanım kararı ile yol fazlası alan olarak ayrılması ve belediye adına tescil edilmesi ve bu usulde bedelsiz terk amacına uygun olarak kullanılmaması nedeniyle bedelsiz olarak iade edilmesi istemiyle yapılan başvuru üzerine, anılan taşınmazın 224.574,00-TL bedelle davacıya satılmasına ilişkin olarak tesis edilen Urla Belediye Encümeninin … tarihli, … sayılı kararının iptali istenilmiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 14. HD 2025/440 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1130311100)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Tarafların karşılıklı iddia ve savunmaları, banka kayıtları, bilirkişi raporu ve tüm dosya kapsamına binaen, davalı bankanın kendisine yüklenen sorumlulukları yerine getirdiği, esnaf olarak faaliyetini sürdüren şahıs şirketine, Esnaf Odası Kayıt belgesi çerçevesinde ticari faaliyetleri yürütmesi adına “Tacir" çeki verdiği, KKB kayıtlarına göre keşidecinin 2013-2015 yılları arasında piyasaya yaklaşık 4 milyon TL'lik çek ödemesi gerçekleştirdiği bilgileri çerçevesinde davalı bankanın bir kusuru bulunmadığı, yasaların belirli yükümlülük ve sorumlulukları Bankalara yüklemelerinin yanında, ticari işlem yapan kişi ve şirketlerin de tacir olarak belirli sorumluluklarının oldukları ve bu sebeple bankanın müterafik sorumluluğunun bulunamayacağı, davalının çek keşidecisinin yasaklılık durumu ile ilgili gerekli istihbaratı yapmış olduğu ve geçmiş ödeme performansı da göz önünde bulundurularak çek karnesi vermiş olduğu..." gerekçesiyle davanın reddine, karar verilmiştir.
 
 …
@@ -40,6 +42,8 @@ Davacı vekilince dava dışı keşideci ...' ın Esnaf ve Sanatkarlar Odası ka
 HÜKÜM:Yukarıda açıklanan nedenlerle; 1-HMK'nın 353/1.b.1. maddesi uyarınca, davacı vekilinin istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 12. HD 2025/373 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1134056600)
 
 Kat ihtarına göre bu miktarın 379,22-TL'si KMH, 15.484,30-TL'si karşılıksız çeklerin ödenen kanuni karşılık tutarları ve 3.718,51-TL'si ise ticari kredi kartı alacağından oluşmaktadır. Genel kredi sözleşmesinin 45. maddesinde davacı banka tarafından Merkez Bankasına bildirilen temerrüt tarihindeki en yüksek kredi faiz oranının %50 ilavesiyle bulunacak oran üzerinden temerrüt faizi uygulanacağı kararlaştırılmıştır. Bu kapsamda bilirkişi raporunda, takip talebindeki asıl alacağın içindeki KMH ve kredi kartı alacağı için akdi faiz %28,08 olup temerrüt faizinin ise %34,08 ve %32,64 olduğu, çek tazminatı alacağı için ise akdi faiz %63 olup temerrüt faizinin ise %94,50 olduğu, davalının takip tarihi itibariyle bakiye alacağının 19.456,46-TL asıl alacak, 2.714,86-TL işlemiş faiz, 135,75-TL BSMV, 273,01-TL ihtarname masrafı ve 1.045-TL çek yapraklarından kaynaklanan yasal sorumluluk bedeli olmak üzere toplam 22.508,08-TL olduğunun tespit edilmiştir.Buna göre asıl alacağın 125,47-TL, 205,32-TL işlemiş faiz ve 10,16-TL bsmv olmak üzere toplam 340,95-TL bakımından davacının borçlu olmadığının tespitine karar verilmiştir.
 Bilirkişi tarafından fazla istenildiği tespit edilen kısım çek tazminatı alacağına ilişkindir. Ancak davalı taraf icra takibinde, asıl alacağın %94,50 temerrüt faiziyle tahsilini talep etmiştir. Eldeki davada davacının temel iddiası davalının talep ettiği faiz oranının fahiş olması olup, mahkemece takibin devam edeceği %94,50 temerrüt faizi hususunda bir olumsuz bir karar verilmemiştir. Bu haliyle takipteki asıl alacak için %94,50 oranında temerrüt faizi uygulanması sonucu ortaya çıkacaktır.
@@ -85,6 +89,8 @@ Bu açıklamalar ışığında somut olay değerlendirildiğinde; dosya kapsamı
 
 ## İstanbul BAM 45. HD 2024/1665 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1099419400)
+
 Davacı birleşen davalının ticari defterlerinde davalı birleşen davacı şirkete ait bir kayda rastlanmadığı,Davalı birleşen davacının defterlerine göre davacı birleşen davalıdan 270.000,00 TL alacaklı olduğu, Birleşen dosya davalısı ...'ye 20/04/2018 tarihinde toplam 13 adet 4.234.000,00 TL bedelli çeklerin verildiği, işbu çeklerin 10 adet 3.580.000,00 TL'lik kısmının iade alınarak ... alacağına, aynı tarihlerde ortaklar cari hesabından çeklerin ödeme kayıtlarının da ... borcuna işlendiği, yine 1 adet 30/09/2018 vadeli 400.000,00 TL'lik çekin karşılıksız çekler hesabına işlendiği ve 05/10/2018 tarihinde ortaklar cari hesabından çekin ödeme kaydının yapıldığı, bu işlemler neticesinde birleşen dosya davacısı ... İnşaat'ın birleşen davalı ...'den 4.234.000,00 TL alacaklı olduğu, birleşen dosya davacısının 4.234.000,00 TL'lik çekerlerden 11 adet 3.980.000,00 TL'lik çekleri iade alarak ödendiği için (3.580.000,00 TL'si ... cari hesabında, 400.000,00 TL'si karşılıksız çekler hesabında ödenmiş gözüktüğü) 3.980.000,00 TL'nin denkleştirici adalet ilkesi ile iadesini talep ettiği, kalan 2 adet 254.000,00 TL'lik çeklerin dava konusu edilmediği, Neticede; birleşen dava davacısı ...
 İnşaat'ın, ... Proje'ye verilen ve ödendiği iddia edilen 270.000,00 TL'lik, ...'ye verilen ve ödendiği iddia edilen 3.980.000,00 TL'lik çeklerin iadesi olmak üzere toplam 4.250.000,00 TL'nin denkleştirici adalet ilkesi ile tahsilini talep ettiği, Birleşen dava konusu çeklerin davalılara verilip verilmediği ve ödenip ödenmediğinin incelenmesinde; Birleşen davacı ... İnşaat'ın 12 adet 4.250.000,00 TL'lik çeklerin bedelini ödediğine ilişkin yazılı bir belge sunmadığı, ... İnşaat ticari defterlerinde bu çeklerin bedelleri ortaklar cari hesabından ödenmiş gözüktüğü, davacı tarafça çeklerin elinde bulundurmasının çeklerin ödendiğine karine teşkil ettiğinin iddia edildiği, yerleşik Yargıtay içtihatlarına göre bir çekin bedelinin tahsil edilmeden iade edilmesi hayatın olağan akışına aykırı olduğunun değerlendirilmekte olduğu, Asıl dava davacısı ... Proje'nin davalı ... İnşaat'a sözleşme kapsamında hizmet verdiğinin ispata muhtaç olduğu, Birleşen davacı ...
 
@@ -96,6 +102,8 @@ Davacı birleşen davalının ticari defterlerinde davalı birleşen davacı şi
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1- Asıl dosya davacısı ... San. Ve Tic. Ltd. Şti., birleşen dosya davalıları ... San. Ve Tic. Ltd. Şti., ... ve ... vekilinin, asıl ve birleşen dava yönünden istinaf başvurusunun ayrı ayrı KABULÜ ile Bakırköy 3. Asliye Ticaret Mahkemesi'nin 2020/332 E. 2022/370 K. sayılı 06/04/2022 tarihli kararının 6100 sayılı HMK'nın 353/1.a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 14. HD 2024/1538 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1087031900)
 
 …
 
@@ -111,6 +119,8 @@ Açıklanan bu gerekçelerle, HMK'nın 353/1.a.6 maddesi uyarınca dosya üzerin
 KARAR:Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.a.6 maddesi uyarınca, ilk derece mahkemesinin istinafa konu kararının kaldırılmasına …
 
 ## İstanbul BAM 13. HD 2024/1479 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1073810700)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 14/09/2021 tarih 2020/671 Esas- 2021/965 sayılı kararında;"Dava hukuki niteliği itibariyle cari hesaba dayalı olarak davacı tarafça başlatılan İstanbul Anadolu ...İcra Müdürlüğü'nün ... E.
 
@@ -129,6 +139,8 @@ E. sayılı takip dosyasında, davalı tarafından yapılan itirazın kısmen ip
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2024/1423 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1077806300)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...davalı tarafça, dava konusu 4 adet çek aslı üzerindeki keşideci ve düzeltme imzasının, banka kayıtlarında mevcut dava dışı keşideci imzası ile uyumsuz olduğunun iddia edilmesi nedeniyle, dava dışı çek keşidecisi ...
 

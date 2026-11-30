@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 22. HD 2015/10505 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/223956700)
+
 Davacı, iş sözleşmesinin haksız şekilde işverence feshedildiğini ileri sürerek, kıdem ve ihbar tazminatları ile başarı primi, fazla çalışma ve genel tatil alacaklarını istemiştir.
 
 …
@@ -44,6 +46,8 @@ Temyiz olunan kararın, yukarıda yazılı sebepten dolayı BOZULMASINA …
 
 ## Yargıtay 20. HD 2015/9033 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/138005200)
+
 Davacı 21.03.2013 tarihli dilekçe ile; davalı tarafından 53.500.-TL bedelli bononun icraya konulduğunu, davalıyı tanımadığını, bono vermediğini, ... 'de tır şoförü olarak işe başlarken teminat senedi adı altında boş senet imzalatıldığını, işten çıkarılması üzerine işçi alacakları yönünden ... aleyhine dava açıp kazandığını, iş mahkemesince hükmedilen bedelin ödenmemesi için işe girerken teminat amacıyla boş olarak verdiği senedin sonradan doldularak akrabaları olan davalının isminin lehdar olarak yazıldığını, bononun sonradan doldurulduğunun yapılacak bilirkişi incelemesiyle tespit edilebileceğini ileri sürerek, davalı tarafından yapılan takibin iptaline, borçlu olmadığının tespitine ve icra inkar tazminatına karar verilmesi istemiyle asliye hukuk mahkemesinde dava açmıştır.
 
 …
@@ -51,6 +55,8 @@ Davacı 21.03.2013 tarihli dilekçe ile; davalı tarafından 53.500.-TL bedelli 
 ... Asliye Ticaret Mahkemesince, "...uyuşmazlığın işçi işveren ilişkisi nedeniyle verilen bonodan kaynaklandığından davaya bakma görevinin iş mahkemesine ait olduğu... " gerekçesiyle görevsizlik kararı verilmiş, temyiz edilmeksizin kesinleşmiştir.
 
 ## Yargıtay 10. HD 2015/7842 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/403608400)
 
 Mahkemece, ilamında belirtilen gerekçe ile, davanın kabulüne karar verilmiştir.
 
@@ -63,6 +69,8 @@ Eldeki davada; iş kazasının, dava dışı SS. ... Konut Yapı Kooperatifi ad�
 SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerde BOZULMASINA …
 
 ## Yargıtay 9. HD 2015/978 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/165519000)
 
 Yerel mahkemece, davanın kabulüne karar verilmiştir.
 
@@ -84,6 +92,8 @@ Temyiz olunan kararın, yukarıda yazılı sebepten dolayı BOZULMASINA …
 
 ## Yargıtay 22. HD 2014/37419 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/118045000)
+
 Davacı vekili müvekkilinin davalılardan ICP Isı Cihazları Pazarlama Anonim Şirketinde çalışırken kendisinden teminat senedi alındığını, işten ayrıldıktan sonra bu senetler davalı ICF Isı Cihazları Fabrikası Anonim Şirketine ciro edilerek icra takibi yapıldığını iddia ederek borçlu olmadığının tespitini talep emiştir.
 
 …
@@ -92,6 +102,8 @@ Somut olayda; davacı dava dilekçesinde açıkça tanık deliline dayanmamış,
 Daha sonra Mahkeme tarafından 22.01.2013 tarihi 5. oturumda taraflara delillerini sunmaları için tekrar iki haftalık kesin süre verilmiş, davalılar vekili buna muvafakat etmemiş, davacı vekili bunun üzerine 07.02.2013 tarihinde tanık listesi vermiş, 12.03.2013 tarihli celsede tanıklar dinlenmiş ve bu tanık beyanları hükme esas alınarak davanın kabulüne karar verilmiştir.
 
 ## Yargıtay 22. HD 2014/35436 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/109887500)
 
 Davacılar vekili, müvekkili işçi K. A.'ın davalı şirket işyerinde bir dönem çalıştığını, işe girerken kendisinden teminat senetleri alındığını, senetlere işçinin annesi olan diğer müvekkilinin de kefil sıfatıyla imza attığını, iş ilişkisinin sona ermesine rağmen senetlerin iade edilmeyerek davalı Bankaya ciro edilmiş olduğunu, müvekkillerinin senetlerden kaynaklı herhangi bir borçlarının bulunmadığını ileri sürerek, senetlerden kaynaklı borcun bulunmadığının tespitini ve kötüniyet tazminatına hükmedilmesini talep etmiştir.
 
@@ -111,6 +123,8 @@ SONUÇ: Temyiz olunan kararın yukarıda yazılı sebepten BOZULMASINA …
 
 ## Yargıtay 9. HD 2014/24454 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/99820000)
+
 Davacı, davalının ortağı ve aynı zamanda yöneticisi olduğu K.. Loj. U...
 
 …
@@ -128,9 +142,13 @@ Temyiz olunan kararın, yukarıda yazılı sebepten dolayı BOZULMASINA …
 
 ## Yargıtay 21. HD 2014/22013 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/530037600)
+
 İnceleme konusu karar,işçilik alacakları ve davacının hizmet sözleşmesinin teminatı olarak düzenlenen senet nedeniyle davalı işverene borcu bulunmadığının tespiti ile birlikte hizmet tespiti istemine ilişkin olup davacı tarafından hizmet tespiti talebinin atiye bırakıldığı ve kararın bu yönüne dair davacı temyizinin olmadığı,davacının ve davalının temyizinin işçilik alacağına yönelik bulunduğu,mahkemece davanın esasına ilişkin verilen kararın işçilik alacağına ilişkin olduğu ve böylece temyiz incelemesinin işçilik alacakları ile sınırlı olduğu anlaşılmakla yukarıda belirtilen iş bölümü kararının "B) Ortak Hükümler " bölümünün (9.) bendine göre uyuşmazlığı doğuran asıl hukuki ilişkinin iş akdinin sona ermesinden kaynaklanan alacak istemi olduğu anlaşılmakla temyiz incelemesini yapma görevi Dairemizin iş bölümü alanı dışında bulunmakta ve niteliği bakımından Yargıtay 9. Hukuk Dairesinin iş bölümü alanı içine girmektedir.
 
 ## Yargıtay 19. HD 2014/13653 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107387900)
 
 Davalı şirket vekili, davanın reddini savunmuştur.
 
@@ -144,6 +162,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacılar yararına BOZULMASI
 
 ## Yargıtay 19. HD 2014/13018 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107180900)
+
 Davalı vekili, dava konusu edilen senedin teminat senedi olarak verilmediğini, kambiyo senedinin illetten mücerret olduğunu, davacının iddialarını yazılı belge ile ispat etmesi gerektiğini savunarak davanın reddini istemiştir.
 
 Mahkemece, davacının senedin teminat senedi olarak verildiğini veya anlaşmaya aykırı olarak doldurulduğunu yazılı olarak ispat edemediği, davacıya yemin teklif etme hakkının hatırlatıldığı ve bu hususta süre verildiği, ancak davacının karşı tarafa yemin teklifinde bulunmadığı, senedin kambiyo senedi vasfında olduğu, illetten mücerret bulunduğu, bu nedenle davacının temel ilişkinin incelenmesi talebinin reddedildiği, bononun kambiyo senedi vasfında olup, temel ilişkiden bağımsız olarak tedavül kabiliyeti bulunduğu, bu hale göre davacının davasını ispat edemediği gerekçesi ile davanın reddine karar verilmiş, mahkeme kararı süresi içinde davacı vekili tarafından temyiz edilmiştir.
@@ -153,6 +173,8 @@ Uyuşmazlık işçi ve işveren arasındaki iş ilişkisi sebebiyle verildiği i
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün temyiz eden davacı yararına BOZULMASINA …
 
 ## Yargıtay 22. HD 2014/12464 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/108685800)
 
 Davacı vekili, müvekkilinin davalı şirkette iş sözleşmesi ile çalışırken şirketin işlerinin kötüye gitmesi nedeni ile çalışan işçilerle anlaşarak iş sözleşmelerini feshettiğini, işçilik alacaklarının ödenmesi konusunda protokol imzalandığını ve protokoldeki alacak miktarlarına göre işçilere senet verildiğini, şirket hakkında iflasın ertelenmesi kararı bulunduğundan kambiyo senedine dayalı takip yapamadıklarını belirterek bir kısım işçilik alacaklarının hüküm altına alınmasını talep etmiştir.
 
@@ -167,6 +189,8 @@ Mahkemece işin esasına girilerek bir karar verilmesi gerekirken yazılı gerek
 SONUÇ : Hükmün yukarıda yazılı sebepten BOZULMASINA …
 
 ## Yargıtay 7. HD 2014/10263 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/98105200)
 
 Davacı, 06.12.2011 tarihinde işten kovulduğunu, 2011 yılı Eylül-Ekim-Kasım tarihlerinde geçirdiği ameliyat nedeniyle raporlu olduğundan işe gidemediğini, 05.11.2011 tarihinde işe başladığında yıllardır yaptığı işten alınarak başka işe verildiğini öğrendiğini, nedenini sorduğunda "beğenirsen böyle beğenmezsen çeker gidersin" dediklerini ve 05.11.2011 tarihinde sen izin al git diye söylendiğini; izin istediğinde de işine son verildiğinin söylendiğini Çorum 1.Noterliği'nin 06.12.2011 tarihli ihtarını göndererek durumu açıkladığını ve yasal haklarını talep ettiğini belirterek tazminat ve işçilik alacaklarının istemiştir.
 
@@ -184,6 +208,8 @@ SONUÇ: Temyiz olunan kararın yukarıda yazılı nedenle BOZULMASINA …
 
 ## Yargıtay 19. HD 2014/9286 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107163900)
+
 Mahkemece toplanan deliller ve benimsenen bilirkişi raporu doğrultusunda, davacının sunmuş olduğu delillerin, senedin sonradan anlaşmaya aykırı doldurulduğu ve senet bedelinin ödendiği iddiasını ispata elverişli nitelikte görülmediği, davalıların son celse hep birlikte teklif edilen yemini eda ettiği ve davacının senedin anlaşmaya aykırı olduğu ve bedelinin ödendiği yönündeki iddialarının doğru olmadığını, yeminli beyanları ile tespit edildiği gerekçesiyle subuta ermeyen davanın reddine karar verilmiş, hüküm davacılar vekili tarafından süresinde temyiz edilmiştir.
 
 Tarafların Cumhuriyet Savcılığında alınan beyanlarında dava konusu bononun davalıların işçi alacağına karşılık verildiği anlaşılmaktadır. Uyuşmazlığın, işçi işveren ilişkisi nedeniyle verilen bonodan kaynaklanmasına göre iş hukuku kuralları çerçevesinde çözümlenmesi gerektiğinden davaya bakmakla iş mahkemelerinin görevli olduğu gözetilmeden işin esasına girilerek yazılı şekilde hüküm kurulmasında isabet görülmemiştir.
@@ -191,6 +217,8 @@ Tarafların Cumhuriyet Savcılığında alınan beyanlarında dava konusu bononu
 SONUÇ:Yukarıda açıklanan nedenlerle davacılar vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 22. HD 2014/6524 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/108504700)
 
 Davacı, davalı tarafından takibe konulan senedin teminat senedi olduğunu belirterek borçlu olmadığının tespiti ile kötüniyet tazminatı istemiştir.
 
@@ -203,6 +231,8 @@ Somut olayda, davaya konu senedin işçinin işverene verdiği zarardan dolayı 
 SONUÇ: Temyiz olunan kararın yukarıda yazılı sebeplerden BOZULMASINA …
 
 ## Yargıtay 9. HD 2014/6296 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/100221800)
 
 Davacı-karşı davalı şirket vekili, davalı-karşı davacı işçiye tahsil etmesi için verilen çek bedelinin işçi tarafından kendilerine verilmediğini, yine işçiye borç olarak verilen 250 TL'nin de davalı işçi tarafından ödenmediğini, ayrıca işçinin iş sözleşmesini ihbar sürelerine uymadan haksız olarak feshettiğini ileri sürerek, çek bedeli, ücret-avans alacağı ile ihbar tazminatı alacağını istemiştir. Ayrıca karşı davanın reddini talep etmiştir.
 
@@ -224,6 +254,8 @@ Temyiz olunan kararın, yukarıda yazılı sebepten dolayı BOZULMASINA …
 
 ## Yargıtay 19. HD 2014/4745 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107141200)
+
 Davalı vekili; davacı yanca müvekkiline verilen zarara kaşılık bu senedin alındığını bildirerek, davanın reddini savunmuştur.
 
 Mahkemece; davaya konu senet miktarının davalının bildirdiği zarar miktarını karşılamadığı anlaşılmış olup, yanlar arasındaki iş ilişkisi ve senedinin düzenleme tarihi de dikkate alındığında alacağın dayanağının ispatlanamadığı, teminat olarak verildiğinin saptandığı ve iş ilişkisi sona erdikten sonra takibe konulduğu anlaşıldığından bahisle davanın kabulüne takibe konu bonodan dolayı davacının davalıya borçlu olmadığının tespitiyle senet tutarı 5.000,00 TL'nin %20'si oranındaki tazminatın davalıdan tahsiline karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
@@ -233,6 +265,8 @@ Taraflar arasında işçi işveren ilişkisi bulunduğu ve davaya konu edilen bo
 SONUÇ:Yukarıda açıklanan nedenlerle hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2014/1733 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107132000)
 
 Davalılar vekili, uyuşmazlığın çözüm yerinin iş mahkemesine ait olmayıp İcra Hukuk Mahkemesine ait bulunduğunu bildirerek görev itirazında bulunmuş ve davacı iddialarının doğru olmadığını, davacının müvekkili şirket ortağı olan diğer davalı T.. A..'dan borç para alması nedeniyle bu bononun düzenlendiğini ve müvekkili T..
 
@@ -246,11 +280,15 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davalılar yararına BOZULMASI
 
 ## Yargıtay 12. HD 2013/39318 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/55387100)
+
 Kambiyo senetlerine mahsus haciz yoluyla çeke dayalı olarak takip yapılmış olup, çekten kaynaklanan alacağın işçilik alacağı olduğu iddiası alacaklının soyut beyanı dışında başkaca geçerli bir delille ispatlanamamıştır. Ödeme emrinde takibe konu çeklerin iş ilişkisinden kaynaklanan ücret alacağına istinaden verildiğinin belirtilmesi takibin şekline göre borçlu aleyhine hukuki sonuç doğurmaz. Taraflar arasında işveren işçi ilişkisinin bulunduğunun ispatlanmış olduğu kabul edilse dahi bu durum takibe konu çeklerin İİK.nun 206. maddesinin 1. sırasındaki alacaklara ilişkin olduğunu göstermez. Borçlunun bu yönde bir kabulü de bulunmadığına göre tedbir kararı uyarınca takip yapılamayacağından şikayetin reddi yerine kabulüne karar verilmesi isabetsiz olup, mahkeme kararının bu nedenle bozulması gerekirken Dairemizce onandığı anlaşıldığından Dairemiz onama kararının kaldırılarak mahkeme kararının bozulmasına karar vermek gerekmiştir.
 
 SONUÇ :Borçlunun karar düzeltme isteminin kabulü ile Dairemizin 18.06.2013 tarih ve 2013/12861-22733 sayılı onama kararının kaldırılmasına …
 
 ## Yargıtay 22. HD 2013/30006 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/830948800)
 
 Davacılar vekili, 10.07.2010 ödeme tarihli ve 4.400,00 TL bedelli senedin işçilik alacaklarına karşılık olarak davalı işçiye verildiğini, işçi tarafından senedin icra takibine konulduğunu, ancak 14.07.2010 tarihinde davalı işçiye senede karşılık 2.000,00 TL ödendiğini, bu sebeple 4.400,00 TL bedelli senedin 2.000,00 TL'sinden borçlu olmadıklarının tespiti ile haksız ve kötüniyetli olarak yapılan takip nedeniyle %40 kötüniyet tazminatının hüküm altına alınmasını istemiştir. Yargılama sırasında senede ilişkin borcun tamamı ödendiğinden davacılar davayı istirdat davasına dönüştürmüşlerdir.
 
@@ -273,6 +311,8 @@ Bu durumda, davanın kabulüne karar verilmesi gerekirken yanılgılı bilirkiş
 Temyiz olunan kararın, yukarıda yazılı sebeplerden dolayı BOZULMASINA …
 
 ## Yargıtay 9. HD 2013/29110 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/447102900)
 
 Davacı vekili, müvekkilinin davalıya ait işyerinde 15.08.2004 - 01.07.2010 arasında PLASİYER olarak görev yaptığını, ilk dört ay sigortasının yapılmadığını, davacının aynı zamanda işverenin doğu-güneydoğu bölge şefi olduğunu, işe alınırken açık senet imzalatıldığını, performansının düşük olduğu ve verimsiz çalıştığı gerekçesiyle iş akdinin haksız olarak 01.07.2010 tarihli ihtarname ile sonlandırıldığını, davalının fesih gerekçesinin gerçeği yansıtmadığını, net ücretinin 1.750 TL olduğunu, aylık 200 TL yemek yardımı ve 200 TL yol yardımı yapıldığını, aylık satış miktarına göre % 3, tahsilat miktarına göre ise % 1, bölgedeki toplam satış v tahsilattan ise %0 1 oranında aylık prim ödendiğini, davacının ödenmeyen prim alacakları olduğunu, haftanın 6 günü 07.00-22.00 arasında çalıştığını, fazla mesai ücretlerinin ödenmediğini, dini bayramların ilk iki günü hariç diğer tüm genel tatil ve resmi bayramlarda çalıştığını, karşılıklarının ödenmediğini, 2010 yılı Mayıs-Haziran ücretlerinin de ödenmediğini, yıllık izinlerinin eksik kullandırıldığını, her yıl sadece 6 gün izin kullandırıldığını, işe girerken imzalatılan senedin fesih sonrası davacıya iade edilmediğini iddia ederek FİH saklı
 tutulmak üzere, brüt ücret, fazla mesai, genel tatil, yıllık izin, ihbar tazminatı, kıdem tazminatı, prim alacağının faiziyle tahsiline, işe girerken imzalatılan ve geçerli bir iradeye dayanmayan tarihsiz açık senet nedeniyle davalıya borçlu olmadığının tespitine, söz konusu senedin iptaline ve davacıya iadesine karar verilmesini talep etmiştir.

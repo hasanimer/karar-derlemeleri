@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2019/17222 E., 2022/51 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/751781700)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; Tekirdağ İli, Çorlu İlçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmaza ilişkin talepte plan değişikliği yapılmasını zorunlu kılan teknik ve nesnel gerekçelere yer verilmediği, davacıların taşınmazına yönelik emsal artışı yapılması durumunda daha fazla nüfusun barınması mümkün olacağından bu nüfusa yönelik olarak ilave donatı alanı ihtiyacı doğacağı ve planın halihazırdaki sosyal donatı dengesini bozacak nitelikte ve kamu yararından çok özel yarar sağlamaya yönelik olduğu öte yandan; davacılar tarafından planlama alanının bulunduğu bölgede aynı ada üzerinde bulunan parsellerde farklı yapılaşma (E: 0,90, E:
@@ -47,6 +49,8 @@ Davanın yukarıda özetlenen gerekçeyle davanın reddine ilişkin Mahkeme kara
 
 ## Danıştay 6. D. 2018/9094 E., 2021/13984 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/734074000)
+
 …
 
 … İdare Mahkemesince; analiz, sentez ve planlama aşamalarından oluşan planlama sürecinin takip edilmediği, değişiklik gerekçesi ve yapılan gereklilik analizlerini ayrıntılı şekilde açıklayan plan raporunun bulunmadığı, meydan ve park kullanımının aynı alanda bulunmasına rağmen kullanım oranları ve bu kullanımlara ilişkin detayların plan notlarında gösterilmediği, yine aynı alanda farklı yapılaşma koşulları bulunan (TK, BL5/3-6, h=12,50, idari hizmet alanı h=18,50) kullanımlar oluşturulduğu, değişikliğin teknik ve nesnel gerekçelerinin ortaya konulmadığı anlaşıldığından dava konusu işlemlerde şehircilik ilkelerine, planlama esaslarına ve mevzuata uyarlık bulunmadığı sonucuna ulaşıldığı gerekçesiyle iptaline karar verilmiştir.
@@ -58,6 +62,8 @@ Daire kararının özeti: Davalının temyiz başvurusu üzerine Danıştay Alt�
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin …
 
 ## Danıştay 6. D. 2020/2033 E., 2021/13720 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/758059500)
 
 …
 
@@ -81,6 +87,8 @@ Dava hakkında yukarıda özetlenen gerekçeyle dava konusu işlemin iptaline il
 
 ## Danıştay 6. D. 2019/20360 E., 2021/13307 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/732904000)
+
 Çevre Düzeni Planı gibi kentin gelişmesine yön veren 1/100.000 ölçeğindeki bir planın parsel bazında onaylanması veya değiştirilmesinin şehircilik ilkeleri ve planlama esaslarına açıkça aykırı olduğu, 1/25.000 ölçekli Muğla Nazım İmar Planı Revizyonunun 5.16.10. sayılı Doğal ve Ekolojik Yapısı Korunacak Alanlar hükmünde; “ Bu alanlarda, zorunlu olan teknik altyapı hizmetleri uygulamaları dışında, doğal bitki örtüsü, topografya ve silüet etkisini bozacak ya da çevre tahribatına sebep olacak hiçbir uygulama yapılamaz. Bu alanlar yapılaşmaya açılamaz.” denildiği, anılan plan hükmüne rağmen, uyuşmazlık konusu parselin dava konusu değişiklikler ile “tali merkez (2. ve 3.
 
 …
@@ -92,6 +100,8 @@ Bilirkişi raporunda dava konusu taşınmazın doğal sit alanına bitişik oldu
 1\. 2577 sayılı İdari Yargılama Usulü Kanununun "İvedi yargılama usulü" başlıklı 20/A maddesi kapsamında kalan DAVANIN REDDİNE …
 
 ## Danıştay 6. D. 2020/3996 E., 2021/12520 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/730229100)
 
 …
 
@@ -118,6 +128,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2019/18906 E., 2021/12386 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/720031200)
+
 Ankara İli, Gölbaşı İlçesi, … Mahallesi, … ada, … parsel sayılı taşınmazı kapsayan alana ilişkin Ankara Büyükşehir Belediye Meclisinin … tarihli, … sayılı kararıyla onaylanan 1/5000 ölçekli nazım imar planı değişikliğinin iptali istemiyle açılan davada, Danıştay Altıncı Dairesinin 22/12/2014 tarih ve E:2014/794, K:2014/9181 sayılı bozma kararına uyularak; dava konusu işlemin iptali yolundaki ... İdare Mahkemesince verilen … tarih ve E:
 
 …, K:… sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
@@ -132,6 +144,8 @@ Ankara İli, Gölbaşı İlçesi, … Mahallesi, … ada, … parsel sayılı ta
 
 ## Danıştay 6. D. 2019/15969 E., 2021/12139 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/731741600)
+
 …
 
 …İdare Mahkemesinin …tarih ve E:…, K:…sayılı kararının temyizen incelenerek bozulması istenilmektedir.
@@ -144,6 +158,8 @@ Davacı parseline atfedilen rekreasyon alanı kararının kamusal nitelikli bir 
 Açıklanan nedenlerle, …İdare Mahkemesince verilen …tarih ve E:…, K:…sayılı kararın BOZULMASINA …
 
 ## Danıştay 6. D. 2021/6308 E., 2021/11601 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/772804500)
 
 …
 
@@ -163,6 +179,8 @@ Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile an�
 
 ## Danıştay 6. D. 2018/2699 E., 2021/11479 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/705748300)
+
 İstanbul Büyükşehir Belediye Meclisinin … tarih ve … sayılı kararı ile kabul edilen 1/5000 ölçekli Esenyurt TEM Kuzeyi Nazım İmar Planının A.9 ve B.2 sayılı plan notlarının iptali istemiyle açılan davada, A.9 sayılı plan notunun iptali, diğer kısımlar bakımından davanın reddi yolundaki … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararına karşı davacı tarafından yapılan istinaf talebinin reddine; davalı idare tarafından yapılan istinaf başvurusunun kabulüne, kararın iptale ilişkin kısmının kaldırılmasına, bu kısım yönünden davanın reddine dair … Bölge İdare Mahkemesi … İdari Dava Dairesince verilen … tarih ve E:…, K:… sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
 
 …
@@ -174,6 +192,8 @@ Konu, ilgili mevzuat çerçevesinde ele alındığında; helikopter alanlarını
 … Bölge İdare Mahkemesi … İdari Dava Dairesince verilen … tarih ve E:…, K:… sayılı karar ve dayandığı gerekçe hukuk ve usule uygun olup bozulmasını gerektirecek bir sebep bulunmadığından, anılan kararın ONANMASINA …
 
 ## Danıştay 6. D. 2017/2183 E., 2021/10983 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/702235400)
 
 …
 
@@ -194,6 +214,8 @@ müdahalelerin yapılması gerektiği şeklinde tespitlere yer verilmiştir.
 Temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen … tarih ve E:…, K:… sayılı kararın BOZULMASINA …
 
 ## Danıştay 6. D. 2019/21946 E., 2021/10656 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/728365000)
 
 …
 

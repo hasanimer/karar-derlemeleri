@@ -40,6 +40,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2018/9621 E., 2021/12639 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/740424200)
+
 …
 
 .... İdare Mahkemesince verilen ...tarih ve E:..., K:...sayılı kararda; dava konusu parselde emsalin "TAKS:0,35 taban alanı üzerinden 5-B/3" olarak değiştirilmesi için mevzuatta plan değişiklikleri için aranan gerekli ve yeterli şartların mevcut olmadığı, ayrıca plan değişlikliğinin mevzuat uyarınca istisnai ve zorunlu hallerde yapılabileceği, davacının talebinin kabul edilmesinin şehircilik ilkelerine, planlama esaslarına, kamu yararına ve bölge ihtiyaçlarının karşılanmasına aykırı olacağı, dava konusu işlemde hukuka aykırılık bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.

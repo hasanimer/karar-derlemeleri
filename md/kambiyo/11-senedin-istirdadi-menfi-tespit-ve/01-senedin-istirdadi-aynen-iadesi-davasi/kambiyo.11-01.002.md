@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2026/314 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197663000)
+
 Dava, kambiyo senedinden dolayı borçlu olmadığının tespiti ve senedin iadesi/iptali istemine ilişkindir.
 
 …
@@ -36,6 +38,8 @@ Yine TTK'nın 818/1 maddesi atfıyla çeklere de uygulanması gereken TTK'nın 7
 Davacı vekili ve davalı ... ...AŞ'nin istinaf başvurusunun kabulüne; Bakırköy ..... Asliye Ticaret Mahkemesi'nin 10/10/2022 Tarih 2021/.... Esas 2022/.....Karar sayılı kararın HMK 353(1)b-2 gereği KALDIRILMASINA;
 
 ## İstanbul BAM 14. HD 2026/276 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197717700)
 
 Davacı vekili, dava dilekçesinde özetle; müvekkilinin yetkilisi olduğu .... tüzel kişiliğiyle züccaciye ve hediyedilik eşya toptancılığı yaptığını, 22.02.2018 tarihinde şirketin ticari merkezine hırsız girdiğini, şirketin kasasının çalındığını, hırsızlık olayı sonucu müvekkilinin davaya konu müşteri çekiyle birlikte kasada bulunan nakit para ve bir çok çek ile senedin çalındığını, olayla ilgili Bakırköy Cumhuriyet Savcılığının 2018/21676 Soruşturma Numaralı dosyası ile soruşturmanın halen devam ettiğini, yne davaya konu çekin de bulunduğu bir çok çek için Bakırköy 7. Asliye Ticaret Mahkemesinin 2022/269 Esas sayılı dosyası ile çek zayii davası açıldığını, bir çok çek için zayi kararı alındığını, fakat iş bu davaya konu çekin bankaya ibraz edildiği için tefrik edildiğini, tefrik edilen dosyanın açıldığı Bakırköy 7.
 
@@ -53,6 +57,8 @@ HMK'nın 353/1.b.1. maddesi uyarınca, her iki taraf vekillerinin istinaf başvu
 
 ## İstanbul BAM 43. HD 2026/91 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193938300)
+
 ATM'nin 2017/938 E dosyası ile çek nedeniyle borçlu almadıklarının tespiti ve çekin istirdadı için dava açtıkları ilk derece mahkemesince davanın kabulüne karar verildiği, kararın istinafı üzerine İstanbul BAM 44. HD. Tarafından davalının istinaf talebi kabul edilerek İDM kararının kaldırılarak yeniden hüküm kurulduğu, davacı ... yönünden ciro üzerindeki imza şirket yetkilisine ait olmadığından çek nedeniyle davalıya borçlu olmadığının tespitine, davalı ... Ltd.Şti. nin açtığı menfi tespit davasının reddine, davacıların çek istirdadı talebinin reddine kesin olarak karar verildiği görülmektedir. 6098 sayılı TBK'nın 133. Maddesine göre; yeni bir borçla mevcut bir borcun sona erdirilmesi, ancak tarafların bu yöndeki açık iradesi ile olur. Özellikle mevcut borç için kambiyo taahhüdünde bulunulması tarafların açık yenileme iradeleri olmadıkça yenileme sayılmaz.Eldeki uyuşmazlıkta taraflar arasında cari hesap (açık hesap) ilişkisinin bulunduğu, dosyaya sunulan tarihsiz tahsilat makbuzu ile davalıdan 25.000,00 TL bedelli ...
 Esenyurt şubesine ait 30/09/2017 keşide tarihli ... numaralı 1 adet çekin alındığı sabittir.Uyuşmazlığın konusu malların teslimi veya bedel uyuşmazlığı olmayıp davacıya teslim edildiği ancak davacı tarafça elden rıza hilafına çaktığı iddia edilip az yukarıda özetlenen yargı süreci sonucu dava dışı 3. Kişinin elinde kalan, keşideci davalının 3. Kişiye ödemek durumunda olduğu ve temel ilişkiye dayalı yapılan takibe rağmen davalıya iadesi sağlanmayan çek bulunmasının davanın kabulüne engel teşkil edip etmediği hususudur. Davalı taraf bahsi geçen çekin davacıya teslim edilmesi dışında temel borç ilişkisine dayanan borcun ödendiğini savunmamıştır. Davacıya verilen çek ile borcun sona erip ermediği yönünden yapılan değerlendirmede; çek teslimine dair düzenlenen tahsilat makbuzunda borcun yenilendiğine dair herhangi bir kayıt bulunmadığı görülmekle borcun yenilendiğinden bahsedilemez. Kaldı ki çek bir kıymetli evrak olup, ifa uğruna verilmektedir. Ancak çekin karşılığının ödenmiş olması halinde borç ifa edilmiş sayılır. (Yargıtay 11. H.D.'nin 28/02/2018 Tarih, 2016/10878 Esas ve 2018/1532 Karar sayılı İlamı).
 
@@ -65,11 +71,15 @@ Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESA
 
 ## İstanbul BAM 15. HD 2026/70 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191194700)
+
 Yargıtay .... Hukuk Dairesi 2023/3752 esas ve 2024/4900 karar nolu ilamı ile, " ... Davacı davalı ile yaptığı iki binanın dış cephesinin yapımı ile ilgili sözleşmeler nedeniyle verdiği iki senetten biri olan 337.500 Türk Lirası bonodan dolayı borçlu olmadığının tespitini talep etmiştir. Davalı ise yüklenici tarafından yapılan işlerde eksik iş ve ceza-i şart talebinin bulunduğunu bu talepleri kapsamında açılan İstanbul .... Asliye Ticaret Mahkemesi'nin 2018/690 E. sayılı dosyasının derdest olduğunu iddia etmiştir. Mahkemece yapılacak iş; İstanbul .... Asliye Ticaret Mahkemesi'nin 2018/690 E. ile açılmış olduğu iddia olunan sözleşmeden kaynaklı talepleri içeren o davada verilecek karara göre iş bu dosyada değerlendirme yapılarak karar verilmesidir. İstanbul .... Asliye Ticaret Mahkemesi'nin 2018/690 E. sayılı dosyasında verilecek karar bu dosyada verilecek kararı doğrudan etkileyeceği için bekletici mesele yapılmadan karar verilmesi bozmayı gerektirmiştir." gerekçesi ile dairemiz kararının bozulmasına karar verilmiştir. Dairemizce Yargıtay .... Hukuk Dairesi 2023/3752 esas ve 2024/4900 karar sayılı bozma ilamına uyulmasına karar verilmiştir.
 Yargıtay bozma ilamı doğrultusunda alınan İstanbul ....Asliye Ticaret Mahkemesinin 2018/690 esas sayılı dosyasına yazılan müzekkere itibariyle, eksik iş sebebiyle talep edilen tazminat talebinin reddine karar verildiği ve karar kesinleşmiş olduğu anlaşılmıştır. Taraflar arasında .../08/2015 tarihli 2 ayrı apartmanın dış cephelerinin granit sermaik ve taş yünü mantolama işine ilişkin eser sözleşmeleri düzenlenmiştir. Dava; davalı ile sözleşme gereği dış cephe işini tam olarak yaptığını iddia eden davacının, bu sözleşme gereği teminat olarak verdiğini iddia ettiği senetten dolayı borçlu olmadığının tespitini ve senedin iptali talebi olup, davalı taraf işin eksik ve hatalı yapıldığı iddiası ile bunun teminatı olan bononun iadesi şartlarının oluşup oluşmadığına ilişkindir.Davalı iş sahibi dava açılmadan önce İstanbul Anadolu .... Sulh Hukuk Mahkemesinin 2016/... D.İş sayılı dosyası ile .../01/2016 tarihinde tespit yaptırmıştır. Tespit sonucu düzenlenen bilirkişi raporunda, yüklenici tarafından yapılan imalatlardaki eksikliklerin 60.923,00 TL olduğu ve 20 günde tamamlanacağı belirtilmiştir.
 Davacı taraf tespit raporuna itiraz ettiğinden mahkemece mahallinde yapılan keşifte hazır bulunan bilirkişi tarafından sunulan .../11/2016 tarihli raporda, eksik işler bedeli 32.250,00 TL olarak tespit edilmiştir. Bilirkişi raporu denetime elverişli olması sebebiyle kabul edilmiştir. Davalı iş sahibi sözleşme bedelini çek ve nakit olarak ödemiştir. Yapılan ödeme karşılığı yüklenici, 337.500,00 TL tutarlı 2 adet teminat senedi vermiştir. Bu senetlerden biri iade edilmiş, davaya konu teminat senedi ise iade edilmemiştir. Tüm dosya kapsamı itibariyle, bilirkişi raporunda, eksik iş bedeli 32.250,00 TL olarak belirlenmiş olup, bu bedelin 337.500,00 TL tutarlı senetten düşülmesi gerektiğinden, bu senet bedelinin 305.250,00 TL'si yönünden davalıya borçlu olmadığının tespitine, fazlaya ilişkin talebin reddine, senedin iadesine ilişkin talebin reddine karar verilmesi gerekmiştir.
 
 ## İstanbul BAM 44. HD 2025/1808 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188456400)
 
 Davalı vekili cevap dilekçesinde özetle; usule ve esasa ilişkin itirazlarının bulunduğunu, müvekkili şirketin faaliyet merkezi/yerleşim yeri İstanbul İli, Sarıyer İlçesi sınırları dahilinde bulunmakta olup, yetkili mahkeme, İstanbul (Çağlayan) Asliye Ticaret Mahkemeleri olduğunu, Diyarbakır Asliye Ticaret Mahkemesinin yetkisiz olduğunu, mahkemenin yetkisine açıkça itiraz ettiklerini, işbu sebeple, mahkeme tarafından yetkisizlik kararı verilmesini talep ettiklerini, müvekkili şirket faktoring işlemini yaparken sadece alacağın faturaya dayalı olup olmadığını, devir ve temlik aldığı çekin ciro silsilesinin muntazam olarak birbirini takip edip etmediğini incelemekle yükümlü olduğunu ve bu yükümlülüğünü büyük bir titizlikle yerine getirdiğini, işbu davaya konu ... ...
 
@@ -116,6 +126,8 @@ Davacı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun
 
 ## İstanbul BAM 44. HD 2025/1151 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179145700)
+
 Davalı ... ... San.
 
 …
@@ -136,6 +148,8 @@ Davacı vekilinin istinaf isteminin KABULÜ ile;2-İstanbul 9. Asliye Ticaret Ma
 
 ## İstanbul BAM 14. HD 2025/1084 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160556500)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "... tarafların ticari defter ve belgelerinin birbirini teyit ettiği, aradaki farkın nedenine ilişkin olarak davalı tarafın defterlerinde yer alan ancak davacının defterlerine yer almayan 3 adet faturadan kaynaklı olduğu, yukarıda da anlatıldığı üzere davalı tarafça bu 3 adet fatura konusu alacağın usulünce ispat edilmediği anlaşılmıştır.
 
 …
@@ -148,6 +162,8 @@ Noterliğinde 24.06.2019 tarihli cevabı ihtarname ile 16.01.2019 tarihinde cari
 HÜKÜM: Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.b.1 maddesi uyarınca, davalı vekilinin istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 13. HD 2025/1059 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158099100)
 
 Kayseri Şubesi, 31/07/2023 tarihli, 50.000,00-TL bedelli, Keşidecisi ... olan, ... seri nolu çekin istirdadına ilişkin davanın açılmış olup davanın usulden reddine karar verildiğini, 7155 sayılı Kanun ile 6102 sayılı TTK'na eklenen eklenen ve 01.01.2019 tarihinde yürürlüğe giren 5/A maddesi ile getirilen "Kanunun 4'üncü maddesinde ve diğer kanunlarda belirtilen ticari davalardan, konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır..." hükmü uyarınca konusu bir miktar para alacağı olan talepler hakkındaki ticari davalarda dava açmadan önce ara buluculuğa başvurmanın dava şartı haline getirildiğini; somut olayda ise uyuşmazlık TTK' ye eklenen 792. maddesi uyarınca çek istirdadı istemine ilişkin olup konusu bir miktar para alacağı olmadığını; dava devam ederken çekin bedelinin davacı tarafça tahsili edilmesi halinde davanın çek bedelinin istirdadına dönüşmesinde de durumun değişmeyeceğini; çek bedelinin istirdatı isteminin, çek istirdadı isteminin kabul edilmesine bağlı olduğunu ve terditli bir talep olarak ileri sürülmekte olduğunu, Çek istirdadı davalarının Arabuluculuk dava şartına tabi
 olmaldığını; iş bu davanın Arabuluculuk şartına tabi tutulması gibi bir uygulamanın ne doktrinde ne de yargı içtihatlarında kabul görmediğini; müvekkilinin talebi bir çekin hukuka aykırı biçimde elinde bulundurulan kişiden iadesine yönelik olup, herhangi bir parasal edim ya da tazminat niteliği taşımamakta olduğunu, Bu hususta müvekkili şirket tarafından iş bu davaya konu çek ile aynı kargoda çalınan ve mevcut durumda ... Limited Şirketinin uhdesinde bulunan diğer bir çek ile ilgili de İstanbul Anadolu 11.

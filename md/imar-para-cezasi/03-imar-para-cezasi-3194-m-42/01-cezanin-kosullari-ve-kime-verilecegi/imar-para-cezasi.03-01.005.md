@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2019/10304 E., 2020/11225 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/622526500)
+
 …
 
 … İli, … İlçesi, … Beldesi, … ada, … sayılı parselde bulunan taşınmazın maliki olan davacıların, ruhsat almadan inşasına başlanan 378 m²'lik depo nedeniyle yapılan mühürleme ve verilen para cezasından sonra, mührün fekkedilerek inşaata devam edildiğinin tespiti üzerine, 3194 sayılı İmar Kanununun 42. maddesi uyarınca mühür fekki nedeniyle tekerrür hükmü uygulanarak 32.636,52 TL para cezası verilmesine ve aynı Kanunun 32.maddesi uyarınca ruhsatsız yapının yıkımına ilişkin … Belediye Encümeninin 10/07/2013 gün ve 28/02 sayılı kararının iptali istenilmiştir.
@@ -42,6 +44,8 @@ MADDİ OLAY : … İli, … İlçesi, … Beldesi, … ada … sayılı parselde
 2…. İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararının yukarıda belirtilen şekilde DÜZELTİLEREK ONANMASINA …
 
 ## Danıştay 6. D. 2019/10700 E., 2020/10498 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/780786100)
 
 Nevşehir ili, Ürgüp ilçesi, … Köyü, … pafta, … parsel sayılı taşınmazda, ruhsata aykırı inşaat yapıldığından bahisle 3194 sayılı İmar Kanununun 42. maddesi uyarınca 250.725,65-TL imar para cezası verilmesine ve yapılan inşaatın "izinsiz kısımlarının durdurulmasına" ilişkin … tarih ve .. sayılı Nevşehir İl Özel İdaresi İl Encümeni kararının iptali istenilmiştir.
 
@@ -72,6 +76,8 @@ Davanın yukarıda özetlenen gerekçeyle kısmen reddine, kısmen dava konusu i
 
 ## Danıştay 6. D. 2019/9000 E., 2020/10044 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/628607400)
+
 …
 
 ... İli, ... İlçesi, ... Mahallesi, ... pafta, ... parsel sayılı taşınmaz üzerinde ruhsata aykırı ilaveler yapıldığından bahisle, 3194 sayılı İmar Kanununun 42. maddesi uyarınca para cezası verilmesine ilişkin 14/04/2011 tarih ve 294 sayılı ... Belediye Encümeni kararının iptali istenilmiştir.
@@ -99,6 +105,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptali yolundaki .... İda
 
 ## Danıştay 6. D. 2019/9593 E., 2020/8974 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/782673200)
+
 İzmir İli, Konak İlçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmazda ruhsata aykırı imalatlar yapıldığından bahisle, 3194 sayılı İmar Kanununun 42/2. maddesi uyarınca 3.836,00 TL idari para cezası verilmesine ilişkin ... tarih ve ... sayılı Konak Belediye Encümeni kararı ile aynı Kanunun 32. maddesi uyarınca ruhsatsız imalatların yıkımına ve davacıya anılan Kanunun 42/3. maddesi uyarınca 2.992,00 TL idari para cezası verilmesine ilişkin ... tarih ve ... sayılı Konak Belediye Encümeni kararının iptali istenilmiştir.
 
 …
@@ -125,6 +133,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin temyize konu ... İda
 
 ## Danıştay 14. D. 2014/2263 E., 2017/163 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/341295600)
+
 İdare Mahkemesinin günlü, E, K: sayılı kararının; usul ve yasaya uygun olmadığı ileri sürülerek bozulması istenilmektedir.
 
 …
@@ -138,6 +148,8 @@ Bu durumda; işleme konu yapı nedeniyle 3194 sayılı İmar Kanununun 39. madde
 Açıklanan nedenlerle;İdare Mahkemesinin günlü, E:, K: sayılı kararının yukarıda belirtilen gerekçe ile ONANMASINA …
 
 ## Danıştay 14. D. 2012/1363 E., 2014/3701 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/94443000)
 
 …
 
@@ -156,6 +168,8 @@ Açıklanan nedenlerle; … İdare Mahkemesi'nin … günlü, E:…, K:… sayı
 
 ## Danıştay 6. D. 2002/6535 E., 2004/934 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18202400)
+
 …
 
 ....İdare Mahkemesinin ... günlü, E:..., K:... sayılı kararının usul ve yasaya aykırı olduğu ileri sürülerek bozulması istenilmektedir.
@@ -173,6 +187,8 @@ Dosyanın incelenmesinden, …, ..., ...-... Mahallesi, … pafta, … ada, … 
 Açıklanan nedenlerle, ....İdare Mahkemesinin ... günlü, E:..., K:... sayılı kararırın BOZULMASINA …
 
 ## Danıştay 2. D. 2001/799 E., 2001/1768 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17664900)
 
 1 inci maddeden sözkonusu mahkeme kararının, 3194 sayılı İmar Kanununun 42 nci maddesine göre verilen para cezasının kaldırılmasına ilişkin olduğu, aynı Kanunun 32 nci maddesine göre verilen yıkım kararının iptaline ilişkin herhangi bir mahkeme kararı bulunmadığı anlaşıldığından İçişleri Bakanınca soruşturma izni verilmemesi yolundaki karara karşı yapılan yakınıcı itirazının reddine, 2 nci maddeden Belediye Başkanı …'nın, temizlik işçilerinin grevini etkisiz hale getirmeye çalıştığına ilişkin yeterli kanıt bulunmadığından itirazının kabulüyle, soruşturma izni verilmesi yolundaki kararın kaldırılmasına, 3 üncü maddeden, münhal 9 kişilik kontenjan için ilansız ve ihalesiz olarak şehiriçi taşımacılık izni verildiği anlaşıldığından İçişleri Bakanınca soruşturma izni verilmesi yolundaki karara karşı yapılan itirazın reddine, dosyanın 3 üncü madde bakımından incelenmek üzere yetkili Cumhuriyet Başsavcılığına, kararın bir örneğinin bilgi için İçişleri Bakanlığına gönderilmesine 20.6.2001 tarihinde oybirliği ile karar verildi.
 

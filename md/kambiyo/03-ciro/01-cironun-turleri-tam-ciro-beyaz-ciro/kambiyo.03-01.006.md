@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 15. HD 2016/3530 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/333845100)
+
 Davacı yüklenici şirket, asıl ve birleşen davada davalı alt yüklenici şirketin taraflar arasında akdedilen 01.06.2010 tarihli sözleşme ile üstlendiği edimlerini ifa etmediğini, bu nedenle taraflarınca sözleşmenin feshedildiğini, avans iş bedeli olarak verilen çeklerden bir bölümünün bedelleri ödendiğinden istirdadını talep etmiş; çek hamili asıl dosya davalısı .... A.Ş. ile birleşen dosya davalısı ... ise, alt yüklenici ile yüklenici arasındaki hukuki ilişkinin kendilerini bağlamayacağını, iyiniyetli hamil olduklarını ifade ederek davanın reddi gerektiğini savunmuştur.
 
 …
@@ -38,6 +40,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle asıl ve birleşen dosya yönünden dav
 
 ## Yargıtay 19. HD 2016/3205 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/231068200)
+
 Davacılar vekili, müvekkili şirket müdürü olan diğer davacı ... tarafından davalılardan araç kiralanması sırasında istem üzerine sözleşmeye birleşik olan senedi isim ve bedel (45.000,00 TL) yazıp, diğer yerleri boş olarak imzaladığını, aracın kira bedelinin ödenip, iade edildiğini, davalı yanın kullanım sürecinde araca zarar verildiği iddia edilerek zarar bedelinin istendiğini, tespit yapılması ve zarar tutarının belirlenmesinden sonra varsa zararın tazmin edileceği bildirildiği halde senedin doldurularak kötüniyetli olarak senedi dava dışı ...'ye ciro edip, onun da ...'e ciro ettiğini, ...'in aleyhe 16.000,00 TL için icra takibine başladığını, davalılardan ...'ın zarar tazmini için senedin icraya konulduğunu savcılık ifadesinde beyan ettiğini, icra baskısı ile icra dosyasına 19.000,00 TL ödenmek zorunda kalındığını, böylece davalı yanın haksız zenginleştiğini belirterek, borçlu olunmadığının tespiti ile 19.000,00 TL'nin ödenme tarihi olan 07.04.2012 tarihinden işleyecek ticari faizi, kötüniyet tazminatı ile davalılardan tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalılar vekili, davalılardan ...'ın senet metninde yer almaması, diğer davalı ...'ın ise giriştiği bir icra takibi bulunmaması nedeniyle pasif husumet yokluğundan davanın reddini istediği gibi, senedin teminat olarak verildiğinin de yazılı delille ispatı gerektiğini bildirerek davanın reddini istemiştir.
@@ -52,6 +56,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davacılar vekilinin da
 
 ## Yargıtay 19. HD 2016/3154 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/230756000)
+
 Davacı vekili, davalının müvekkili aleyhine kambiyo senedine dayalı takip başlattığını, takip dayanağı çekin davadışı ....'ye satım sözleşmesi nedeniyle verildiğini, ilgili şirketin emtiaları müvekkiline teslim etmediği için çekin bedelsiz olduğunu, dava dışı şirketin takip konusu çeki davalı bankadan kullandığı kredilere teminat teşkil etmek üzere davalıya ciro ettiğini, müvekkilinin davalıya borçlu bulunmadığının tespitini ve kötüniyet tazminatının tahsilini talep ve dava etmiştir. Yargılama aşamasında çek bedelinin icra yolu ile ödendiğini bildirerek, ödemenin istirdatını talep etmiştir.
 
 Davalı vekili, takip konusu çekin dava dışı ...'nin müvekkiline olan borçlarına mahsuben temlik cirosu ile alındığını savunarak,davanın reddini ve icra inkar tazminatının tahsilini istemiştir.
@@ -63,6 +69,8 @@ Dava konusu çekin keşidecisi davacı ..., hamiline düzenlenmiş olan çekte 1
 SONUÇ : Yukarıda açıklanan nedenlerle hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2016/985 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/212840500)
 
 Davacı vekili, müvekkili şirkete ciro yolu ile geçen K....İnş. San. Ltd.
 
@@ -84,6 +92,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2016/488 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/229083900)
+
 Davacı vekili, davalı ...'ın müvekkilinden makine aldığını, karşılığında toplam 75.000,00 TL bedelli üç adet çek verdiğini, müvekkilinin bu çekleri cirolayarak takasa verdiğini, daha sonra davalı ...'ın makine alımından vazgeçmesi nedeniyle müvekkilinin ciroladığı çekleri takastan geri alarak yapmış olduğu ciroları zuhulen iptal etmeyerek davalı ...'a iade ettiğini, ancak davalı ...'ın bu çekleri tekrar tedavüle koyduğunu, çeklerden bir tanesinin kötü niyetli davalı ...'ye verildiğini, davalıların kötüniyetle müvekkilinin cirolamış olduğu çek bedellerini tahsil gayreti içinde olduklarını ileri sürerek müvekkilinin yapmış olduğu ciro nedeniyle borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
 
 Davalı ... vekili, müvekkilinin iyi niyetli yetkili hamil olduğunu, davacının keşideci ile arasındaki şahsi defileri müvekkiline karşı ileri süremeyeceğini belirterek davanın reddini istemiştir.
@@ -98,6 +108,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle hükmün davalı ... yararına BOZULMA
 
 ## Yargıtay 19. HD 2016/339 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/213112400)
+
 Davacı vekili, davalının müvekkili aleyhine takip başlattığını, takip dayanağı senedin davalı şirket ile bir ilgisi olmadığını, müvekkilinin davalı şirkete hiçbir borcunun bulunmadığını ileri sürerek ... sayılı takip dosyasında müvekkilinin davalıya borçlu olmadığının tespitine ve davalının kötü niyetli olması nedeniyle %40 oranında kötü niyet tazminatına hükmedilmesini talep ve dava etmiştir.
 
 Davalı vekili, davacının senet nedeniyle ...'nin sahibi olduğu davalı şirkete borcu olduğunu kabul ettiğini savunarak davanın reddini istemiştir.
@@ -110,6 +122,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle hükmün davalı yararına BOZULMASINA �
 
 ## Yargıtay 12. HD 2015/30366 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/172302000)
+
 Takip ve takip dayanağı senet tanzim tarihi itibarı ile yürürlükte bulunan 6762 Sayılı TTK.nun 690.maddesinin göndermesi ile bonolar hakkında da uygulanması gereken aynı kanunun 598.maddesi hükmüne göre, bir poliçeyi elinde bulunduran kimse, son ciro beyaz ciro olsa dahi kendi hakkı müteselsil ve birbirine bağlı cirolardan anlaşıldığı takdirde, selahiyetli hamil sayılır. Çizilmiş cirolar bu hususta yazılmamış hükmündedir. Bir beyaz ciroyu diğer bir ciro takip ederse, son ciroyu imzalayan kimse poliçeyi beyaz ciro ile iktisap etmiş sayılır. Bonoda ilk cironun lehdara ait olması gerekir. Lehdarın cirosundan önce başka ciro yapılması halinde ise daha sonra lehdarın cirosunun bulunması durumunda, lehdarın cirosundan önceki cirolar yok sayılır. Lehdarın cirosundan sonra senedi devralan hamiller, yetkili hamil olurlar.
 
 Somut olayda, takip dayanağı 30.07.2008 vade tarihli 6.500,00 TL bedelli bononun lehdar ... emrine düzenlendiği, senet arkasında yer alan ...'nun cirosunun çizildiği, bundan sonra da... ve ... cirolarının mevcut olduğu görülmektedir. Bu ciro çizilmemiş olsaydı bile lehdarın cirosundan önceki cirolar yok sayılacağından sırf bu nedenle dahi hükümsüzdür. Hal böyle olunca, çizilmiş ciroların bulunması, senedin kambiyo vasfını ortadan kaldırmaz ise de, alacaklının çizilmiş ciro imzasının ait olduğu şahsı (muteriz ...'yu) takip hakkı bulunmamaktadır. Bu durumda, takibin iptalinin yasal dayanağı İİK'nun 170/a-2 maddesi olduğundan ve bu maddede tazminat öngörülmediğinden mahkemece alacaklı aleyhine %20 tazminata hükmedilmesi isabetsiz ve kararın bu nedenle bozulması gerekir ise de, yapılan bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden mahkeme kararının düzeltilerek onanması yoluna gidilmiştir.
@@ -118,11 +132,15 @@ SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile... İcra Hukuk
 
 ## Yargıtay 12. HD 2015/29461 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/404026600)
+
 Sair temyiz itirazları yerinde değil ise de;Alacaklı tarafından çeke dayalı olarak kambiyo senetlerine mahsus haciz yoluyla başlatılan takibe karşı, borçlu çekin lehdar-1. cirantası ... Taah. Emlak Dek. Oto. İth.İhr.ve Tic. Ltd. Şti ile 2. ciranta ... vekilinin; borca ve imzaya itirazda bulunarak takibin durdurulmasına karar verilmesi istemi ile icra mahkemesine başvurduğu, mahkemece, imza itirazı kabul edilerek takibin durdurulmasına ve alacaklının takip konusu alacağın %10'u oranında para cezası ile %20 oranında tazminata mahkumiyetine karar verildiği anlaşılmaktadır. İİK.nun 170/4. maddesi gereğince itirazın kabulüne karar verilmesi halinde senedi takibe koymada kötü niyeti veya ağır kusuru bulunduğu takdirde alacaklının takip konusu alacağın %20’sinden aşağı olmamak üzere tazminatla sorumlu tutulacağı hüküm altına alınmıştır.Hak sahipliğini ispat başlıklı 6102 sayılı TTK'nun 790.maddesinde ise; "Cirosu kabil bir çeki elinde bulunduran kimse son ciro beyaz ciro olsa bile kendi hakkı müteselsil ve birbirine bağlı cirolardan anlaşıldığı takdirde yetkili hamil sayılır. Çizilmiş cirolar yazılmamış hükmündedir.
 Bir beyaz ciroyu diğer bir ciro takip ederse bu son ciroyu imzalayan kimse çeki beyaz ciro ile iktisap etmiş sayılır" düzenlemesine yer verilmiştir.Somut olayda, takip dayanağı çek fotokopisinin incelenmesinde; çekteki ciroların sırası ile çekin lehdarı ... İnşaat Taah. Emlak Dek. Oto. İth.İhr.ve Tic. Ltd. Şti, ... ve takip alacaklısı (3. ciranta) ... Sistemleri İnş. San.Tic.Ltd. Şti'ne ait olduğu görülmektedir. ... cirosundan sonra çizilmiş bir ciro bulunmakta ise de, TTK'nun yukarıda açıklanan hükmüne göre çizilmiş bu ciro yok hükmündedir. Bu durumda, alacaklı, borçlu ... ile doğrudan ilişki içinde olduğundan ciro imzasının adı geçene ait olup olmadığını bilebilecek durumdadır. Çekteki ciro imzasının borçlunun eli ürünü olduğunu kontrol etmeden ya da imzanın huzurunda atılmasını sağlamadan çeki alan alacaklı imzaya itirazı kabul edilene (...'e) karşı başlattığı takipte ağır kusurlu kabul edileceğinden tazminat ve para cezası ile sorumlu tutulması gerekir.Ancak, takip alacaklısı ile imza itirazı kabul edilen çek lehdarı şirket arasında doğrudan doğruya bir ilişki sözkonusu olmadığından inkar edilen imzanın lehdara ait olup olmadığını bilebilecek durumda değildir.
 Hal böyle olunca, mahkemece, alacaklının muteriz borçlu şirkete yönelik takibinde ağır kusur ve kötüniyetli olduğu iddia ve ispat edilmediği ve bu yönde bir delil ve belge sunulmadığın halde gerekçe ve nedenleri açıklanmadan çekin cirantası muteriz borçlu ... Taah. Emlak Dek. Oto. İth. İhr.ve Tic. Ltd. Şirketi lehine de olacak şekilde her iki borçluyu da kapsar biçimde tazminata ve para cezasına hükmedilmesi isabetsiz olup mahkeme kararının bu nedenlerle bozulması gerekir ise de; yapılan bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden mahkeme kararının düzeltilerek onanması yoluna gidilmiştir.SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile kabulü ile ... 16. İcra Hukuk Mahkemesi'nin 2014/739 E. - 2015/155 K. sayılı ve 03.03.2015 tarihli kararının hüküm bölümünün 1 numaralı bendinin tazminat ve para cezasına ilişkin ikinci cümlesinde yer alan “-Davalı alacaklının...” sözcüklerinden sonra “ borçlu ...'e karşı” sözcüklerinin; aynı cümlede yer alan “ ...olduğu anlaşıldığından...” sözcüklerinden sonra gelmek üzere “borçlu ... lehine” sözcüklerinin eklenmesine, mahkeme kararının düzeltilmiş bu şekli ile İİK 366. ve HUMK’nun 438.
 
 ## Yargıtay 12. HD 2015/29093 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/193711800)
 
 Ne var ki TTK.'nun 780. maddesinde (eski TTK 692) çekin unsurları sayılırken lehtarın gösterilmesine yer verilmemiştir. Bu nedenle lehtar çekin zorunlu unsuru olmayıp, çekte lehtarın yazılıp yazılmaması ya da gerçek veya tüzel kişiliğinin bulunup bulunmaması çek niteliğini etkilemez. Bu durumda çekin lehtar hanesinde gerçek ya da tüzel kişiliği bulunmayan firma isminin yazılı olması çekin unsurlarını etkileyen bir husus değildir. Çek TTK. nun 697/3. maddesine göre hamiline düzenlenmiş sayılır. TTK.'nun 785. maddesine (eski TTK. 697/3) göre, kimin lehine keşide edildiği gösterilmemiş olan bir çekin hamiline düzenlendiğinin kabulü gerekir. 6102 sayılı TTK.nun 790.maddesinde; "Cirosu kabil bir çeki elinde bulunduran kimse son ciro beyaz ciro olsa bile kendi hakkı müteselsil ve birbirine bağlı cirolardan anlaşıldığı takdirde yetkili hamil sayılır. Çizilmiş cirolar yazılmamış hükmündedir. Bu durumda çeklerde ilk ciranta konumunda olan ...nin cirosu geçerli olup, ciro ile çekleri devralan alacaklı ...'nın yetkili hamil olarak, TTK'nun 724. maddesi(eski TTK. 636) uyarınca borçlu hakkında takip yapmasında yasaya aykırılık yoktur.
 
@@ -132,15 +150,21 @@ SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yu
 
 ## Yargıtay 12. HD 2015/28847 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/405406600)
+
 Takibe konu bononun TTK hükümlerine uygun olarak şekli unsurları taşıdığı, keşidecisinin ... Emlak Yapı Grubu Limited Şirketi, aval verenin ..., lehtarının ise ... olduğu, alacaklının ciranta konumunda yetkili hamil olduğu görülmektedir.6102 sayılı TTK'nun 778/1-a maddesi göndermesiyle bonolar hakkında da uygulanması gereken aynı Kanun'un 687/1. maddesi gereğince, kural olarak, bonodan dolayı kendisine müracaat olunan kimse keşideci veya önceki hamillerden biriyle kendi arasında doğrudan doğruya var olan ilişkilere dayanan def'ileri müracaatta bulunan hamile karşı ileri süremez.
 Bu kuralın istisnası da aynı fıkrada düzenlenmiş olup, buna göre, hamil, bonoyu iktisap ederken bile bile borçlunun zararına hareket etmiş ise, borçlu, keşideci veya önceki hamillerle arasındaki hukuki ilişkiden kaynaklanan def'ileri müracaatta bulunan hamile karşı da ileri sürebilecektir.Somut olayda ciranta konumunda olan takip alacaklısı ...'in kötüniyetli olduğu iddia edilmiş ise de, bu hususta ispata yeterli delil ibraz edilmemiştir.Hal böyle olunca, mahkemece, şikayetin reddine karar verilmesi gerekirken, yanılgılı değerlendirmeyle, takibin iptali yönünde yazılı şekilde hüküm tesisi isabetsizdir.SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428.
 
 ## Yargıtay 12. HD 2015/28363 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/402924400)
+
 Alacaklı tarafından çeke dayalı olarak kambiyo senetlerine mahsus haciz yoluyla icra takibine başlanıldığı, örnek 10 numaralı ödeme emri tebliği üzerine borçlunun yasal sürede icra mahkemesine yaptığı başvuruda, imzaya ve faize itiraz ettiği, mahkemece imzaya itirazın kabulüne karar verildiği ancak tazminat ve para cezası ile ilgili hüküm kurulmadığı, karar gerekçesinde ise kötü niyetin kanıtlamadığından bahisle tazminat ve para cezası hakkında karar verilmediğinin belirtildiği anlaşılmıştır.İİK'nun 170/4. maddesine göre, imzaya itirazın kabulüne karar verilmesi halinde icra mahkemesi, senedi takibe koymada kötü niyeti veya ağır kusuru bulunduğu takdirde alacaklıyı senede dayanan takip konusu alacağın % 20’sinden aşağı olmamak üzere tazminata ve alacağın % 10’u oranında para cezasına mahkum eder.Somut olayda, alacaklı, takip dayanağı çekte 2. ciranta; borçlu ise, alacaklının çeki kendisinden ciro ile iktisap ettiği 1. cirantadır.
 Bu durumda, alacaklı ciranta, imzaya itiraz eden kendi cirantasının imzasının sıhhatini bilecek durumda olduğundan çeki takibe koymada ağır kusurlu kabul edilmelidir.O halde, mahkemece alacaklının tazminat ve para cezası ile sorumlu tutulması gerekirken aksi yönde hüküm tesisi isabetsizdir.SONUÇ: Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428.
 
 ## Yargıtay 12. HD 2015/22325 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/175680500)
 
 Öte yandan; TTK.nun 778. maddesi göndermesi ile bonolar hakında da uygulanması gereken aynı Kanunun 714 ve 730/1-b maddeleri gereğince hamilin lehtar ve cirantaya müracaat edebilmesi, yasal süresi içerisinde, senet keşidecisinin protesto edilmesi şartına bağlıdır. Alacaklı hamil anılan madde koşullarında protesto keşide etmeksizin ciranta olan şikayetçi borçluyu takip edemez. Zira, keşideci protesto edilmediği için cirantaya karşı müracaat hakkını kaybeder.
 
@@ -149,6 +173,8 @@ Takip talepnamesine protesto belgesi eklenmediği gibi, alacaklı tarafından ya
 SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2015/16832 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/177495700)
 
 Hamilin icra takibi yapabilmesi için haklı hamil olması gerekmeyip yetkili hamil olması yeterlidir. TTK' nun 818. maddesinin göndermesiyle çekler hakkında da uygulanması gereken aynı kanunun 687. maddesi gereğince, keşideci borçlu, lehtara ve cirantalara karşı ileri sürebileceği şahsi def'ilerini, iyiniyetli hamile karşı ileri süremeyeceği gibi, keşidecinin, lehtar ciranta ile hamil arasındaki ilişkilere dayanarak def'ide bulunamayacağı da açıktır.
 
@@ -160,6 +186,8 @@ SONUÇ :Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yuk
 
 ## Yargıtay 19. HD 2015/16609 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/192509000)
+
 Mahkemece, bonoya dayalı ihtiyati haciz taleplerinde HMK'nun 7/2 maddesi uyarınca borçlulardan birinin ikametgahı mahkemesinin yetkili olduğu, itiraz edenlerin mahkemenin yetkisine itirazlarının yerinde olmadığı, diğer itirazların İİK.'nun 265. maddesinde sayılan itiraz sebepleri arasında yer almadığı gerekçesiyle itirazın reddine karar verilmiş, hüküm ihtiyati hacze itiraz edenler vekili tarafından temyiz edilmiştir.
 
 …
@@ -169,6 +197,8 @@ Mahkemece, bonoya dayalı ihtiyati haciz taleplerinde HMK'nun 7/2 maddesi uyarı
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle ihtiyati haciz kararına itiraz edenler vekilinin sair temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2015/16374 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/192911700)
 
 Davacı vekili, keşideci..... tarafından keşide edilen 15.09.2011 keşide tarihli ve 4.772.00 TL.bedelli çekin davacıya ... beyaz cirosu ile intikal ettiğini, bu çekin başka çeklerle birlikte davacının işyerinden çalındığını, dava konusu çekte davacının cirosu bulunmadığını, davacının dava konusu çek de dahil olmak üzere çalınan çeklerle ilgili çek iptali davası açtığını ve hırsızlık olayı için Cumhuriyet Başsavcılığı’na ihbarda bulunulduğunu ve bir kısım şüpheli hakkında kamu davası açıldığını açıkladıktan sonra; davalı......'nin dava konusu çeki ağır kusurlu olarak iktisap edip icra takibine başladığını belirterek; davacının dava konusu çekten dolayı davalıya borçlu olmadığının tespitine ve dava konusu çekin meşru hamili davacı olduğundan çekin istirdadı ile davacıya verilmesine ve davalıların kötüniyet tazminatıyla sorumlu tutulmasına karar verilmesini istemiştir.
 
@@ -186,6 +216,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalı... vekilinin temyiz itirazları
 
 ## Yargıtay 19. HD 2015/15656 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/194057100)
+
 Davalı vekili, dava konusu çekin müvekkiline sözleşmeye istinaden verildiğini, çekin fatura karşılığı ciro yoluyla teslim alındığını, müvekkilinin meşru hamil ve iyi niyetli olduğunu, çekin sebepten soyut olduğunu, beyan ederek davanın reddini ve inkar tazminatının tahsilini istemiştir.
 
 Mahkemece, çekin arka yüzündeki cironun davacı şirket yetkililerinin imzasını taşımadığı, geçerli ciro olmadığı, sahtelik unsurunun tüm cirantalara ve hamillere ileri sürülebileceği gerekçesiyle davanın kabulüne, davacının çek nedeniyle davalıya borçlu olmadığının tespitine, çekin davalıdan alınarak davacıya istirdadına ve kötü niyet ispatlanamadığı için tazminat talebinin reddine karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
@@ -198,6 +230,8 @@ SONUÇ: Yukarıda (1) nolu bent uyarınca davalının temyiz itirazlarının red
 
 ## Yargıtay 19. HD 2015/12650 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/192026800)
+
 Davalı banka vekili, dava konusu çeki diğer davalı şirketin kullandığı kredinin borcu nedeniyle temlik cirosuyla devraldıklarını, müvekkilinin iyiniyetli üçüncü kişi olduğunu bildirerek, davanın reddini istemiştir.
 
 Mahkemece, toplanan delillere göre; dava konusu çekin bedelsiz olduğu ve kullandırılan kredinin teminatı olarak davalı şirket tarafından davalı bankaya ciro edildiği, çekte rehin cirosu geçerli olmadığından davanın her iki davalı yönünden de kabulü gerektiği, kötüniyet tazminatı koşullarının oluşmadığı gerekçeleriyle davanın kabulü ile çek nedeniyle davacının davalılara borçlu olmadığının tespitine, davacının kötü niyet tazminatı talebinin reddine karar verilmiş, hüküm davacı vekili ve davalı banka vekili tarafından temyiz edilmiştir.
@@ -209,6 +243,8 @@ SONUÇ; Yukarıda açıklanan nedenlerle hükmün davalı banka yararına BOZULM
 …
 
 ## Yargıtay 19. HD 2015/12305 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/191427200)
 
 Davalı .... vekili; dava konusu çekin taraflar arasında akdedilen 05.06.2009 tarihli akaryakıt alım sözleşme tutanağına istinaden teminat amacıyla davacıya verildiğini, sözkonusu sözleşme uyarınca müvekkili tarafından davacıdan akaryakıt alımı yapılmadığı halde davacının teminat amaçlı çeke dayalı icra takibi yaptığını belirterek davanın reddini savunmuştur.
 

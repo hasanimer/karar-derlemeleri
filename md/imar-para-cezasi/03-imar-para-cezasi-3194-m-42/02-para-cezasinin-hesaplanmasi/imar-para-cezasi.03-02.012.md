@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay CGK 2018/496 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/499351900)
+
 Yerel Mahkemece sanığın, nitelikli dolandırıcılık suçundan TCK'nın 58/1-f-son maddesi uyarınca 3 yıl hapis ve suçtan elde edilen haksız menfaatin iki katı olacak şekilde doğrudan 7.000 TL adli para cezası olarak belirlenen temel cezalardan, TCK'nın 62. maddesi uyarınca 1/6 oranında indirim yapılarak neticeten sanığın 2 yıl 6 ay hapis ve 5.333 TL adli para cezası ile cezalandırılmasına karar verildiği anlaşılmıştır.
 
 …
@@ -38,6 +40,8 @@ Bakırköy 9. Ağır Ceza Mahkemesinin 04.10.2011 tarihli ve 154-297 sayılı h�
 
 ## Yargıtay CGK 2018/32 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/456563100)
+
 4- 5237 sayılı TCK'nun 52. maddesinin 1. fıkrası, 'adli para cezası beş günden az ve kanunda aksine hüküm bulunmayan hallerde yedi yüz otuz günden fazla olmamak üzere belirlenen tam gün sayısının, bir gün karşılığı olarak takdir edilen miktar ile çarpılması suretiyle hesaplanan paranın hükümlü tarafından devlet hazinesine ödenmesinden ibarettir' şeklinde adli para cezasının tanımı yapıldıktan sonra aynı maddenin 3. fıkrasında 'kararda, adli para cezasının belirlenmesinde esas alınan tam gün sayısı ile bir gün karşılığı olarak takdir edilen miktar ayrı ayrı gösterilir' ve aynı Kanunun 61. maddesinin 8. fıkrasında ise 'adli para cezası hesaplanırken, bu madde hükmüne göre cezanın belirlenmesi ve bireyselleştirilmesine yönelik artırma ve indirimler gün üzerinden yapılır. Adli para cezası belirlenen sonuç günle kişinin bir gün karşılığı ödeyebileceği miktarın çarpılması suretiyle bulunur' hükümleri ile yasa koyucu adli para cezasının mutlaka gün üzerinden tayin edilmesi gerektiğini belirtmekte olup, sanıklar ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..
 
 ., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ... ve ... haklarında nitelikli dolandırıcılık suçlarından mahkûmiyetlerine hükmolunurken temel adli para cezasının öncelikle gün olarak tespit edilmesi gerektiği dikkate alınmadan, doğrudan adli para cezası olarak belirlenmesi ve suçun zincirleme biçimde işlendiği kabul edildiği hâlde TCK'nun 43. maddesi ile artırım yapılırken gün adli para cezasının artırılmaması, …
@@ -48,11 +52,15 @@ Bakırköy 9. Ağır Ceza Mahkemesinin 04.10.2011 tarihli ve 154-297 sayılı h�
 
 ## Yargıtay CGK 2009/99 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16842700)
+
 “Somut olayda, sanığın ehliyetsiz araç kullanma biçimindeki eylemi 2918 sayılı Karayolları Trafik Kanununun 36/3. maddesi uyarınca 1 aydan iki aya kadar, tekrarı halinde iki aydan üç aya kadar hafif hapis cezasını gerektirmektedir. 5252 sayılı Yasanın 7/1. maddesi hükmü karşısında, anılan hapis cezası doğrudan doğruya (şartsız olarak) idari para cezasına dönüştürülmüştür. Bu durumda sanığın eylemine uyan temel ceza artık hafif hapis cezası değil, yasa gereği dönüştürülen idari para cezasıdır. Temel cezanın hafif hapis olduğunu ve bunun 5237 sayılı TCK’nun 50. maddesindeki gibi idari para cezasına çevrildiğini söylemek olanaklı değildir.
 
 5252 sayılı Yasanın 7/1. maddesinin 2. cümlesi gereğince idari para cezasının hesaplanmasında, TCK’nun 52. maddesi hükmü göz önünde bulundurulup, temel idari para cezası bu şekilde hesaplandıktan sonra, yine 01.06.2005 tarihinde yürürlüğe giren 5326 sayılı Kabahatler Yasasının 17. maddesinin 7. fıkrası uyarınca yeniden değerleme oranında arttırılarak sonuç idari para cezasının bulunması gerekmektedir. Kaldı ki somut olayda, 2918 sayılı Yasanın ek 3. maddesinde de, trafik suçlarına ilişkin cezaların her takvim yılı başından geçerli olmak üzere tespit ve ilan olunan yeniden değerleme oranında arttırılacağına ilişkin düzenlemeye yer verilmiş olması nedeniyle de bu artırımın yapılması gerekmektedir.
 
 ## Yargıtay CGK 2006/12 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16501300)
 
 2-08.07.2005 tarihinde Resmi Gazete'de yayınlanarak yürürlüğe giren 5377 sayılı Kanunun 7. maddesi ile 5237 sayılı TCK'nın 61. maddesine eklenen 8. fıkra uyarınca; adli para cezası hesaplanırken tayin olunan temel gün üzerinden bireyselleştirmeye yönelik arttırım ve indirimler yapılarak, sonuç gün ile kişinin bir gün karşılığı ödeyebileceği, 52/2. madde gereğince belirle …
 
@@ -62,6 +70,8 @@ Yerel Mahkeme hükmünün Özel Daire bozma ilamında gösterilen nedenlere ek o
 
 ## Yargıtay CGK 2004/199 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16059500)
+
 2- 4421 sayılı Yasa ile değişik 647 sayılı Kanunun 5. maddesinde mahsup miktarlarının her yıl yeniden değerleme oranına göre arttırılacağının öngörüldüğü cihetle, sanığın tazmini para cezasını ödemede acze düşüp, hapse çevrilmesi gereken tarihte yürürlükte olacak yeniden değerleme oranına göre infaz sırasında hesaplanması gerektiği gözetilerek, çevrili ha-pis süresinin gösterilmemesi, ancak hürriyeti bağlayıcı cezadan TCK.nun 59. maddesi ile in-dirim yapıldığından ödemede acze düşmeleri halinde tazmini para cezasından anılan maddeyle ve aynı oranda eksiltme yapılarak infazı gereken sürenin belirlenmesi gerektiğine işaret edilmesi ile yetinilmesi yerine çevrili hapis süresinin gösterilmesi suretiyle infazı tahdit eder şekilde hüküm tesisi" isabetsizliklerinden bozulmuştur.
 
 …
@@ -69,6 +79,8 @@ Yerel Mahkeme hükmünün Özel Daire bozma ilamında gösterilen nedenlere ek o
 SONUÇ: Yerel Mahkeme direnme hükmünün diğer yönleri incelenmeksizin öncelikle açıklanan her iki nedenden dolayı BOZULMASINA …
 
 ## Yargıtay CGK 2004/114 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16053800)
 
 3167 sayılı Kanunun 13/1. maddesinde öngörülen ağır para cezasının suç tarihi itibarıyle hesaplanan üst sınırının 78.600.000 TL olduğu, TCK.nun 119. maddesi ile yapılan artırım sonucu bu miktarın geçilemeyeceği gözetilmeden, 213.548.600 TL ye hükmedilmek suretiyle fazla ceza tayin olunmasında, isabet görülmediğinden bahisle;
 
@@ -78,11 +90,15 @@ SONUÇ: Açıklanan nedenlerle, Yargıtay C.Başsavcılığı itirazının deği
 
 ## Yargıtay 7. CD 2025/1998 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127443100)
+
 5.5607 sayılı Kanun'un 3/5. maddesi uyarınca belirlenen 1 yıl 6 ay hapis ve 120 gün adlî para cezası üzerinden, aynı Kanun'un 3/10. maddesi uyarınca 1/2 oranında artırım yapılırken 2 yıl 3 ay hapis ve 180 gün adlî para cezası yerine, 2 yıl 6 ay hapis ve 180 gün adlî para cezasına hükmedilerek hesap hatası yapılması hukuka aykırı bulunmuştur.
 
 Açıklanan nedenlerle, sanık ... müdafi ve sanık ...'in temyiz istemleri yerinde görüldüğünden hükümlerin, 1412 sayılı Kanun’un 321. maddesi gereği, Tebliğname’ye uygun olarak, oy birliğiyle BOZULMASINA …
 
 ## Yargıtay 4. CD 2023/21496 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/964235300)
 
 İnceleme konusu hükümde, sanık hakkında hakaret suçundan, 5237 sayılı Kanun'un 125 inci maddesinin ikinci fıkrası delaletiyle birinci fıkrası uyarınca belirlenen 90 gün adli para cezasından aynı maddenin dördüncü fıkrası uyarınca yapılan artırım sırasındaki hesap hatası nedeniyle sonuç cezanın 1.300,00 TL adli para cezası yerine 1.380,00 TL adli para cezası olarak fazla ceza tayini hukuka aykırıdır.
 
@@ -91,6 +107,8 @@ Açıklanan nedenlerle, sanık ... müdafi ve sanık ...'in temyiz istemleri yer
 Yerel Mahkeme kararının 5271 sayılı Kanun’un 309 uncu maddesinin üçüncü fıkrası gereği, oy birliğiyle KANUN YARARINA BOZULMASINA …
 
 ## Yargıtay 7. CD 2023/4494 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984591400)
 
 Mahkemece, Hukukî Süreç başlığı altında (2) numaralı paragrafta bilgilerine yer verilen Yargıtay bozma ilâmına uyulmasına karar verildiği belirlenmiştir.
 
@@ -106,6 +124,8 @@ Gerekçe bölümünde açıklanan nedenlerle Eruh Asliye Ceza Mahkemesinin 23.02
 
 ## Yargıtay 12. CD 2023/3941 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/953415700)
+
 Sanık hakkında 2863 sayılı Kanun'un 65 inci maddesinin birinci fıkrası uyarınca temel hapis cezasının 3 yıl hapis ve 400 gün adli para cezası olarak belirlenmesi sonrasında 62 nci maddesi gereği 1/6 oranında indirim uygulanırken adli para cezasının "333 gün" olarak tayini yerine "334 tam gün" olarak hatalı hesaplanması neticesinde sonuç adli para cezasının 6,660 TL yerine, yazılı şekilde 24.300 TL olarak fazla belirlenmesi hukuka aykırı bulunmuştur.
 
 …
@@ -113,6 +133,8 @@ Sanık hakkında 2863 sayılı Kanun'un 65 inci maddesinin birinci fıkrası uya
 Gerekçe bölümünde (1 ve 2) numaralı bentte açıklanan nedenle Pazar (Rize) 1. Asliye Ceza Mahkemesinin, 14.10.2015 tarihli ve 2015/153 Esas, 2015/523 Karar sayılı kararına yönelik mahalli Cumhuriyet Savcısnın temyiz isteği yerinde görüldüğünden hükmün, 1412 sayılı Kanun’un 321 inci maddesi gereği BOZULMASINA …
 
 ## Yargıtay 7. CD 2022/14901 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/833304500)
 
 Öncelikle belirlenen temel ceza üzerinden gerekli artırım ve indirimler yapılıp, gün olarak tespit edilen adli para cezası da 5237 sayılı TCK’nun 52. maddedenin birinci ve ikinci fıkralarına göre paraya çevrilip netice cezalar belirlendikten sonra 1412 sayılı CMUK'nun 326/son maddesi uyarınca, ilk hükümde kazanılmış hak teşkil eden hapis ve adli para cezası üzerinden infazına karar verilmesi gerekirken yazılı şekilde hüküm tesisi, …
 
@@ -122,6 +144,8 @@ Yasaya aykırı, katılan ... İdaresi vekilinin temyiz itirazları bu itibarla 
 
 ## Yargıtay 2. CD 2022/9348 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/811847800)
+
 5237 sayılı TCK'nın 61. maddesinin 8. fıkrasında, “Adlî para cezası hesaplanırken, cezanın belirlenmesi ve bireyselleştirilmesine yönelik artırma ve indirimler, gün üzerinden yapılır. Adlî para cezası, belirlenen sonuç gün ile kişinin bir gün karşılığı ödeyebileceği miktarın çarpılması suretiyle bulunur.” şeklindeki düzenleme gereğince adli para cezasının gün üzerinden belirlenen rakamla çarpılması sonucu hesaplanması gerekirken, gün üzerinden belirlenen para cezasının kaç Türk lirası üzerinden paraya çevrildiği belirtilmeksizin hüküm kurulduğundan, kasten yaralama suçundan kurulan hükmün de temyizi kabil olduğu belirlenerek yapılan incelemede;
 
 …
@@ -129,6 +153,8 @@ Yasaya aykırı, katılan ... İdaresi vekilinin temyiz itirazları bu itibarla 
 Bozmayı gerektirmiş, katılan sanık ... müdafiinin ve o yer Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerden dolayı istem gibi BOZULMASINA …
 
 ## Yargıtay 7. CD 2022/1754 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/732624800)
 
 Kabahatli ... ...
 Sanayi ve Ticaret A.Ş. hakkında hava ayrıştırma tesisi için istemiş olduğu ruhsat nedeniyle yapılan incelemede yaklaşık 5.500 metrekare hava ayrıştırma tesisinin tamamlanmış olduğu ve anılan yapının yapı tatil zaptı düzenlenerek inşaatın durdurulduğundan bahisle idari para cezası uygulanmasına karar verilmesini müteakip, kabahatli vekilinin 22/03/2016 tarihli dilekçesi ile müvekkili hakkında uygulanan para cezasına konu yapıya ilişkin olarak düzenlenen yapı tatil tutanağında yaklaşık 5.500 metrekare alanını ruhsatsız olarak tamamlandığı şeklinde bir tespit yapıldığı, tutanakta yer verilen yaklaşık ifadesinden aykırılıktan etkilenen alanın tam olarak 5.500 metrekare olmadığının açık olarak anlaşıldığ ve net bir sonuca ulaşılamadığı, idari para cezası uygulanmasına karar verilen Encümen kararında ise ruhsatsız olarak inşa edildiği iddia edilen yapıya ilişkin olarak herhangi metrekare bilgisine yer verilmeksizin yapının ruhsatsız olarak inşa edildiğinden bahisle ceza tayinine karar verildiği, encümen kararında aykırılıktan etkilenen inşaat alanına ilişkin herhangi bir alan bilgisi verilmeden temel cezanın ne şekilde tayin edildiği hususunun gösterilmediğini iddia etmesi karşısında,
@@ -138,6 +164,8 @@ Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayana
 
 ## Yargıtay 2. CD 2021/20443 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/711022300)
+
 Sanık hakkında katılan ...’a yönelik nitelikli dolandırıcılık suçundan kurulan hükümde 5237 sayılı TCK'nın 158/1-son maddesi 2.cümlesi gereğince (e), (f), (j) ve (k), (l) bentlerinde sayılan hallerde adli para cezasının alt sınırının suçtan elde edilen menfaatin iki katından az olamayacağından, haksız menfaat miktarının 3.184 TL, haksız menfaatin iki katının 6.368 TL olduğu dikkate alınarak temel cezanın bu miktardan az olmayacak şekilde belirlenip sanığın 319 gün adli para cezasıyla cezalandırılmasına karar verilip bu ceza üzerinden artırım-indirim yapılması gerektiği halde kurulan hükümde 318 gün adli para cezasıyla cezalandırılması ve sanığın eylemini zincirleme olarak gerçekleştirdiği kabul edilmesine rağmen zincirleme suç nedeniyle artırım yapılırken hapis cezası artırıldığı halde adli para cezasında artırım yapılmaması suretiyle sanık hakkında eksik ceza tayini aleyhe temyiz bulunmadığından; sanık hakkında hükmedilen 318 gün adli para cezasından TCK'nın 62. maddesi uyarınca indirim yapılırken, hesap hatası sonucu gün adli para cezasının "265 gün” yerine "365 gün" olarak belirlenmesi suretiyle fazla ceza tayini, netice adli para cezası doğru hesaplandığından;5237 sayılı
 TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 tarihli ve 2014/140 E., 2015/85 K. sayılı kararı nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının, 15.04.2020 gün ve 31100 sayılı Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile TCK’nın 53. maddesinde yapılan değişiklikle birlikte infaz aşamasında gözetilmesi mümkün görüldüğünden bozma sebebi yapılmamıştır.
 
@@ -146,6 +174,8 @@ TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi
 Bozmayı gerektirmiş, o yer Cumhuriyet savcısı ile sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerden dolayı kısmen istem gibi BOZULMASINA …
 
 ## Yargıtay 11. CD 2021/9469 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/707543200)
 
 İlk derece mahkemesince sanık ... hakkında resmi belgede sahtecilik suçundan 2 yıl 1 ay hapis cezasına hükmolunduğu, Bölge Adliye Mahkemesince bu hükmün kaldırılarak, sanığın 2 yıl 6 ay hapis cezası ile cezalandırılmasına karar verildiği, ancak aleyhe istinaf talebi olmadığından 5271 sayılı CMK’nin 283/1. maddesi uyarınca kazanılmış hak korunarak, netice cezanın 2 yıl 1 ay hapis cezasına indirildiği; her ne kadar CMK'nin 286/2-b maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezalarını artırmayan Bölge Adliye Mahkemesi kararlarının temyizi mümkün olmasa da, kazanılmış hak sebebiyle ceza miktarı aynı kalmasına rağmen, esasen Bölge Adliye Mahkemesince cezanın artırılmış olması nedeniyle, hükmün temyizi kabil olduğu belirlenerek yapılan incelemede;
 
@@ -158,6 +188,8 @@ Yasaya aykırı, Cumhuriyet savcısının temyiz nedenleri bu itibarla yerinde g
 
 ## Yargıtay 12. CD 2021/5108 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/670561900)
+
 2- 2863 sayılı Kanunun 65/1. maddesi gereğince tayin edilen temel cezadan, TCK’nın 62. maddesi gereğince 1/6 oranında indirim yapılarak sanık hakkında 1 yıl 8 ay hapis ve 83 gün adli para cezasına hükmedildikten sonra 83 gün adli para cezası miktarının TCK’nın 52/2 maddesi gereğince hesaplanmaması, …
 
 …
@@ -166,11 +198,15 @@ Yasaya aykırı, Cumhuriyet savcısının temyiz nedenleri bu itibarla yerinde g
 
 ## Yargıtay 12. CD 2021/1392 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/650488700)
+
 Sanık hakkında, 2863 sayılı Kanunun 65/1. maddesi gereğince belirlenen 400 tam gün karşılığı adli para cezasından TCK’nın 62. maddesi gereğince 1/6 oranında indirim yapılması sırasında adli para cezasının 333 tam gün karşılığı adli para cezası olarak belirlenmesi gerekirken, hesap hatası sonucu 334 tam gün karşılığı adli para cezası olarak belirlenmesi ve netice cezanın, günlüğü 20 TL'den hesaplanmak suretiyle 6.660 TL olarak tayin edilmesi gerekirken, 24.300,00 TL şeklinde hesaplanması ile sanık hakkında fazla ceza tayini, …
 
 Kanuna aykırı olup, sanık müdafinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 22. HD 2020/5794 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/647199100)
 
 Davacı, kıdem ve ihbar tazminatı ile bir kısım işçilik alacağının tahsilini talep etmiştir.
 
@@ -197,6 +233,8 @@ Temyiz olunan kararın, yukarıda yazılı sebeplerle BOZULMASINA …
 
 ## Yargıtay 12. CD 2020/1184 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/585892600)
+
 Sanık hakkında, 2863 sayılı Kanunun 65/1. maddesi uyarınca belirlenen 2 yıl hapis ve 5 tam gün karşılığı adli para cezasından, TCK’nın 43. maddesi uyarınca 1/4 oranında artırım yapılarak belirlenen 2 yıl 6 ay hapis ve 6 tam gün karşılığı adli para cezasından, TCK’nın 62. maddesi uyarınca 1/6 oranında takdiri indirim uygulanarak netice cezanın 2 yıl 1 ay hapis ve 5 tam gün karşılığı adli para cezası olarak belirlenmesi gerekirken, hesap hatası yapılıp, sanığın yazılı şekilde 1 yıl 13 ay hapis ve 5 tam gün karşılığı adli para cezası ile cezalandırılmasına karar verilmesi kanuna aykırı, …
 
 …
@@ -204,6 +242,8 @@ Sanık hakkında, 2863 sayılı Kanunun 65/1. maddesi uyarınca belirlenen 2 yı
 Bozmayı gerektirmiş olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA …
 
 ## Yargıtay 12. CD 2019/3919 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/548159100)
 
 Sanığın eylemine uyan 2863 sayılı Kanunun 65/1 maddesi uyarınca hapis cezasına ek olarak aleyhine 5 gün adli para cezası takdir edilmiş olmasına karşın, bu ceza üzerinden TCK'nın 43/1 maddesi uyarınca 1 / 4 oranında artırım ve TCK'nın 62/1 uyarınca 1 / 6 oranında indirim yapılırken herhangi bir değerlendirme yapılmaması suretiyle, hükümde belirsizliğe neden olunması, …
 
@@ -215,11 +255,15 @@ Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi ge
 
 ## Yargıtay 12. CD 2018/8841 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/445439400)
+
 5237 sayılı TCK'nın 61/8 maddesi dikkate alınarak adli para cezası hesaplanırken, cezanın belirlenmesi ve bireyselleştirilmesine yönelik artırma ve indirimlerin gün üzerinden yapılıp, belirlenen sonuç gün ile kişinin bir gün karşılığı ödeyebileceği miktarın çarpılması suretiyle adli para cezasının tayini gerektiği gözetilmeksizin, sanık hakkında tayin edilen hapis cezasına ek olarak doğrudan adli para cezasına hükmedilmesi, …
 
 Kanuna aykırı olup, sanığın temyiz itirazları bu nedenlerle yerinde görüldüğünden, 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince hükmün isteme aykırı olarak BOZULMASINA …
 
 ## Yargıtay 4. CD 2014/33067 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/95934600)
 
 2- 5237 sayılı Türk Ceza Kanunu'nun 61/8. maddesi uyarınca adlî para cezası hesaplanırken, cezanın belirlenmesi ve bireyselleştirilmesine yönelik artırma ve indirimlerin gün üzerinden yapılması gerektiği hâlde, sanığın eylemi sebebiyle hakkında 5237 sayılı Kanun'un 125/1. maddesi gereğince 90 gün adlî para cezasının günlüğü 20 Türk lirası üzerinden belirlenen 1.800 Türk lirası adlî para cezası üzerinden artırım ve indirim maddelerinin uygulanarak, sanıklar aleyhine fazla ceza tayininde isabet görülmemiştir.” denilmektedir.
 
@@ -229,11 +273,15 @@ Hakaret suçundan sanıklar M.. T.. ve ... hakkında, Boyabat Asliye Ceza Mahkem
 
 ## Yargıtay 12. CD 2014/24215 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/102716700)
+
 Hükümde sanıklar hakkında, 2863 sayılı Kanunun 65/b. maddesi gereğince verilen 5 gün karşılığı adli para cezasının, TCK'nın 62.madde uyarınca indirilip 4 gün karşılığı adli para cezası olarak belirlendiği, TCK'nın 52/2 maddesi gereğince günlüğü 50 TL den hesaplanmak olmak üzere neticede 200 TL adli para cezasına hükmedilmesi gerekirken 250 TL adli para cezasına hükmedilmesi, …
 
 Bozmayı gerektirmiş olup, sanıklar müdafiinin temyiz itirazları bu nedenlerle yerinde görüldüğünden, 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince, sanıklar hakkındaki hükümlerin isteme uygun olarak BOZULMASINA …
 
 ## Yargıtay 15. CD 2014/12786 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/316242200)
 
 Hükmolunan adli para cezası tayininde 5237 sayılı TCK'nın 61/8. maddesi hükmü karşısında adli para cezası hesaplanırken bu madde hükmüne göre cezanın belirlenmesi ve bireyselleştirilmesine yönelik arttırma ve indirimlerin gün üzerinden yapılması ve sonuç gün ile kişinin bir gün karşılığı ödeyebileceği miktarın çarpılması sonucu belirlenmesi gerektiği halde doğrudan adli para cezasına hükmedilmesi, …
 
@@ -243,11 +291,15 @@ Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu nedenlerle yerin
 
 ## Yargıtay 12. CD 2012/10944 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/949403500)
+
 Sanık hakkında tayin edilen adli para cezasının, 2863 sayılı Kanunun 65/b maddesi uyarınca belirlenen tam gün sayısının, bir gün karşılığı olarak takdir edilen miktar ile çarpılması suretiyle hesaplandığı ve kararda, adli para cezasının belirlenmesinde esas alınan tam gün sayısı ile bir gün karşılığı olarak takdir edilen miktarın ayrı ayrı gösterildiği anlaşılmakla, tebliğnamedeki, doğrudan adli para cezasının 5237 sayılı TCK'nın 52. maddesine aykırı şekilde tayin edilmesi nedeniyle bozma öneren görüşe iştirak edilmemiştir.
 
 Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin, sit alanı konusunda tapu kaydında şerh bulunmadığına, koruma imar planlarının ilgili belediyeden istenmediğine ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün isteme aykırı olarak ONANMASINA …
 
 ## Yargıtay 16. HD 2006/8363 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/867740700)
 
 Dosya kapsamına göre; sanığa isnat olunan suç 5358 Sayılı Yasa'nın 4. maddesiyle değişik 2004 Sayılı İcra ve İflas Kanunu'nun 333/a maddesinde düzenlenmiş olup, 1. fıkrasında "alacaklının şikayeti üzerine, altı aydan iki yıla kadar hapis ve beşbin güne kadar adli para cezası ile cezalandırılır", yine anılan Kanun'un "Muhakeme Usulü" başlıklı 349. maddenin 1. fıkrasında, şikayetin dilekçe ile veya şifahi beyanla İcra Mahkemesine yapılacağı, öte yandan 1 Haziran 2005 tarihinde yürürlüğe giren 5358 sayılı Kanun'un 18. maddesiyle değişik 2004 sayılı İcra ve İflas Kanunu'nun 346. maddesinin son fıkrasına göre de, "Bu bapta yer alan suçlarla ilgili davalara İcra Mahkemesinde bakılır" hükümleri karşısında, sanığa yöneltilen suç hakkında iddianame ile dava açılmasının gerekmediği, icra mahkemesine verilecek dilekçe ile yargılamaya başlanacağı hususu göz önüne alındığında tebliğnamedeki düşünceye bu yönü ile iştirak edilmemiştir.
 

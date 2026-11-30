@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Adana BAM 9. HD 2025/1679 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1165206500)
+
 Dava, zayi nedeniyle çek iptali talebine ilişkin olup istinafa konu uyuşmazlık ise, dava konusu çeklere ödeme yasağı konulması yönündeki ihtiyati tedbir talebinin reddine ilişkin ara kararın kaldırılması talebine ilişkindir.
 
 …
@@ -32,6 +34,8 @@ Somut olayda davacı, iptalini talep ettiği çekin keşidecisinin kim olduğunu
 Bu itibarla mahkemece davacı vekilinin tedbir talebinin TTK 757. maddesi çerçevesinde değerlendirilerek dava konusu çeke ilişkin ödemeden men talebinin kabulüne karar verilmesi gerekirken aksi düşünce ile tedbir talebinin reddine karar verilmesinin usul ve yasaya uygun olmadığı, davacı vekilinin bu sebeple istinaf talebinde haklı olduğu anlaşılmakla, davacı vekilinin istinaf başvurusunun kabulü ile ilk derece mahkemesi kararının kaldırılmasına, yeniden hüküm kurulmasına, dava konusu çeklerden 05/01/2025, 31/07/2025, 30/07/2025 ve 05/08/2025 tarihli çek yönünden ibraz süresinin geçtiği, ancak 30/09/2025, 05/11/2025, ve 05/10/2025 tarihli çekler yönünden ise ibraz süresinin dolmadığı hususu dikkate alınarak, davacının tedbir talebinin 3 çek yönünden kabulü ile dava konusu 30/09/2025, 05/11/2025, ve 05/10/2025 tarihli çekler yönünden %15 teminat karşılığı ödeme yasağı kararı verilmesine, 05/01/2025, 31/07/2025, 30/07/2025 ve 05/08/2025 tarihli çekler yönünden ibraz süresi geçmiş olmakla hukuki yarar bulunmadığından talebin reddine karar vermek gerekmiş, buna dair aşağıdaki hüküm kurulmuştur.
 
 ## İstanbul BAM 44. HD 2025/1652 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185822500)
 
 Şti. ile ticari ilişkisi olmadığı, yasal defter kayıtlarında mal ve hizmet alımı ile ilgili belge ve bilgiye faturaya rastlanmadığı, davalı tarafından davacıya çek nedeni ile açılan icra takibinin çek keşide tarihi olan 07/05/2019 tarihinden önce açıldığı,çekin üzerinde bulunan 07/03/2019 tarihli parafın davacı el ürünü olmadığı tespit edildiği,bu yönüyle davacıya mevzuata aykırı takip başlatıldığı, davacı tarafından icra takip dosyasına 09/12/2021 tarihinde 89.545,12tl ödemede bulunulduğu,davacının düzenlediği ve keşide ettiği 50.000,00 TL çek bedeli ile ilgili 07/05/2019 tarihinde sorumluluğu bulunduğu, davacı tarafından ödenen tutarın tamamının geri ödenmesi talebi ile sebepsiz zenginleşmeye neden olacağı, ödediği 89.545,12 TL tutardan 50.000,00 TL'nin düşülmesi ile 39.545,12tl yi ödeme tarihi olan 09/12/2021 tarihinden itibaren yasal faizi geri talep edebileceği değerlendirildiği, tespit, hesaplama, görüş ve kanaatine varıldığını bildirmiştir.
 Keşide tarihi çekin zorunlu unsurlarından olup kural olarak keşide tarihi değiştirilirse keşidecinin değişiklik yanına paraf/ imza atmış olması lazım gerekir ancak paraf/ imza bulunmadığı takdirde senet metninde yazan tarih keşide tarihi sayılır. İstanbul 1.İcra Müdürlüğü ... E. sayılı dosyasına dayanak çekin ... Bankası A.Ş.
@@ -69,6 +73,8 @@ Bu itibarla yapılacak bilirkişi incelemesi sonucunda çekin keşide tarihindek
 
 ## İstanbul BAM 43. HD 2025/1520 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182912000)
+
 Davalı vekili cevap dilekçesinde özetle; "Dava dilekçesinde müvekkil şirket'in unvanı doğru şekilde belirtilmemiştir. davacı taraf arabuluculuk tutanaklarının asıllarını sayın mahkemenize sunmamıştır. Dava dilekçesi ekinde sunulduğu iddia edilen çek fotokopileri tarafımıza tebliğ edilmemiştir.davaya konu çeklerin dayanağı olan bir hukuki ilişki yoktur.
 
 …
@@ -88,6 +94,8 @@ Davacı vekilinin istinaf başvurusunun KABULÜ İLE; istinaf incelemesine konu 
 
 ## İstanbul BAM 13. HD 2025/1503 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179220300)
+
 O halde, mahkemece, yukarıdaki açıklamalar gereğince, ihtiyati hacze itirazın reddine karar verilmek gerekirken, yazılı olduğu şekilde karar verilmesi doğru görülmemiştir..." yönünde açıklama yapılmıştır.Konya Bölge Adliye Mahkemesi 6. Hukuk Dairesi'nin 2024/1020 E., 2024/1414 K. sayılı ilamında özetle; "... Yukarıda yapılan açıklamalardan sonra somut olaya gelindiğinde ise; Her ne kadar karşı taraf borçlu senetlerin zamanaşımına uğradığını ileri sürerek ihtiyati haciz kararına itiraz etmiş ise de, ihtiyati hacze itiraz sebepleri İİK'nın 265. maddesinde şekli ve sınırlı olarak açıkça düzenlenmiş olup, zamanaşımına yönelik itiraz, Yargıtay 11 HD'nin 2009/3834 E-4928 K. ve Yargıtay 19. HD'nin 2016/11051 E-14274 K. sayılı ilamlarında da belirtildiği üzere anılan madde kapsamında değildir.
 Bu itibarla, somut olayda ihtiyati haciz talebinin kabulü için İİK'nın 257 ve 258. maddesinde belirtilen koşulların oluştuğu, karşı tarafın itiraz dilekçesinde ileri sürdüğü hususların İİK'nın 265. maddesinde belirtilen itiraz sebeplerinden olmadığı anlaşılmakla, ilk derece mahkemesince ihtiyati hacze itirazın reddine karar vermek gerekirken yanılgılı değerlendirme ile ihtiyati hacze itirazın kabulüne karar verilmesi yerinde olmadığı..."na hükmedilmiştir.İİK 257 maddesinde "rehinle temin edilmemiş ve vadesi gelmemiş bir para borcunun alacaklısı borçlunun yerinde veya 3.şahısta olan taşınır ve taşınmaz mallarını ve alacaklarıyla diğer haklarını ihtiyaten haczettirebilir" hükmü yer almaktadır. İİK 265 maddesinde "Borçlu kendisi dinlenmeden verilen ihtiyati haczin dayandığı sebeplere mahkemenin yetkisine ve teminata karşı; huzuru ile yapılan hacizlerde haczin tatbiki, aksi halde haciz tutanağının kendisine tebliğ tarihinden itibaren 7 gün içinde mahkemeye müracaatla itiraz edebilir" hükmü yer almakta olup, ihtiyati hacze itiraz sebepleri sayılmıştır.
 
@@ -98,6 +106,8 @@ Tüm dosya kapsamı bir bütün olarak incelendiğinde; talep edenin çeke dayal
 İhtiyati hacze itiraz edenin istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 22. HD 2025/1422 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182441700)
 
 Davalı vekili cevap dilekçesinde özetle; taraflar arasındaki ticari ilişki nedeniyle davacının bir kısım ödeme yaptığını, bakiye bedel için dava konusu çeklerin de içinde bulunduğu çekleri verdiğini, imzaların davacıya ait olduğunu, 12/05/2021 keşide tarihli çekin Tire/İzmir'de ibraz edilmiş olması nedeniyle ibraz süresinin 1 ay olduğunu, süresinde ibraz edildiğini savunarak davanın reddine ve kötüniyet tazminatına karar verilmesini istemiştir.
 
@@ -119,12 +129,16 @@ Takibe konu 12/05/2021 keşide tarihli çekte ödeme yeri muhattap bankanın şu
 
 ## İstanbul BAM 37. HD 2025/1394 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1142735400)
+
 KARAR Dava, İtirazın İptali (Hizmet Sözleşmesinden Kaynaklanan) talebine ilişkindir.İstanbul Anadolu 23. Asliye Hukuk Mahkemesince,"... Çekle ilgili düzenleme TTK' da yer aldığından çekten kaynaklı uyuşmazlıklar TTK 4/1-a maddesine göre mutlak ticari dava niteliğindedir. Davaya konu alacağın çekten kaynaklandığı, davalının lehtar olduğu, çeki ciro ile ...'a ciro ettiği, davacının da ondan ciro ile aldığı, davacı vekilinin cevaba cevap dilekçesinde sunduğu Yargıtay Hukuk Genel Kurulu kararından farklı olarak, somut olayda, alacağın satış, eser, vekalet sözleşmesi gibi temel ilişkiye dayanmadığı, münhasıran kambiyo hukukundan kaynaklandığı anlaşılmakla davanın ticaret mahkemesinde görülmesine..." gerekçesiyle görevsizlik kararı verilmiştir. İstanbul Anadolu 1. Asliye Ticaret Mahkemesince,"...Davacı, taraflar arasında borç para verilmesi karşılığında davalı tarafından kendisine tanzim edilip verilen çeke dayalı olarak alacak talebi ile işbu davaya konu icra takibini başlatmıştır. Davaya konu çekin keşide tarihi 30/09/2022'dir.
 Davaya konu çek yasal ibraz süresi içerisinde muhatap bankaya ibraz edilmediği dosya kapsamından anlaşılmış olmakla, kambiyo senedi vasfı özelliğini yitirmiş olup, adi belge olarak değerlendirilmesi gerekir. Şu halde tarafların tacir olup olmadığına bakmak gerekmektedir. Dosyadaki bilgi ve belgelere göre taraflar tacir de olmadığından işbu dava nispi ticari davaya da vücut vermeyecektir. Dolayısıyla davada görevli Mahkeme Ticaret mahkemesi olmayıp, taraflar arasındaki temel ilişkinin ödünç sözleşmesi olması nedeniyle görevli mahkeme Asliye Hukuk Mahkemesidir. Kaldı ki davacı tarafça yapılan arabuluculuk başvurusu, somut olayın ticaret mahkemelerinin görev alanına girmediğinden bahisle reddedilmiştir. Yukarıda açıklanan gerekçelerle; mahkememizin görevsizliği nedeniyle davanın görevsizlik sebebiyle usulden reddine ve Asliye Hukuk Mahkemesi'nin görevli olduğuna dair karşı görevsizlik kararı verilmiştir..." gerekçesiyle görevsizlik kararı verilmiştir.
 6102 sayılı Türk Ticaret Kanununun 4/1.maddesinde her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları ve çekişmesiz yargı işlerinin ticari dava ve ticari nitelikte çekişmesiz yargı işi sayılacağı hüküm altına alınmış, maddenin (a) bendinde bu kanunda öngörülen hususlardan doğan hukuk davaları ile çekişmesiz yargı işlerinin ticari dava ve çekişmesiz yargı işi sayılacağı belirtilmiştir. Diğer yandan, aynı Kanunun 778/I-ı. maddesi poliçenin iptale ilişkin 757 ilâ 763. madde hükümlerinin bono yönünden de uygulanacağı yönünde düzenleme sevk etmiş olup, 6102 sayılı TTK'nın 757/I. maddesi ve 30.06.2012 tarihinde yayımlanarak yürürlüğe giren ve 6102 sayılı TTK'nın 4 ve 5. maddelerinde değişiklik öngörün 6335 sayılı Kanun gereğince açıkça bu tür işlerde ticaret mahkemesi yetkili kılınmıştır.
 Somut olayda; tarafların tacir olduğuna dair dosyada bir delil bulunmadığı, davaya konu alacağa dayandırılan çekin düzenleme tarihi itibari ile tacir olduğuna dair delil olmadığı, uyuşmazlığın kaynağının süresinde ibraz edilmeyerek zamanaşımına uğramış çek olması, ilamsız icra takibine dayanması, zamanaşımına uğrayan çeklerin kambiyo senedi niteliğinde olmayıp, yazılı delil başlangıcı sayılması (HGK'nın 09/11/2016 tarih, 2014/19-1241 Esas ve 2016/1033 Karar sayılı ilâmı), ticari dava niteliğinde bulunmayan uyuşmazlığın 6100 sayılı HMK'nın 2. maddesi uyarınca genel hükümlere göre İstanbul Anadolu 23. Asliye Hukuk Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
 
 ## Diyarbakır BAM 11. HD 2025/1338 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192591900)
 
 Davacı vekili; müvekkili bankanın ...Şubesi ile ..... Ltd.
 
@@ -148,6 +162,8 @@ Bu bilgiler ışığında somut olay değerlendirildiğinde; dava konusu çekler
 
 ## İstanbul BAM 44. HD 2025/1315 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182761600)
+
 Davacı vekili dava dilekçesinde özetle: Müvekkili şirket aleyhine davalı ... vekilleri tarafından İstanbul 34. İcra Müdürlüğü’nün ... Esas sayılı dosyası ile ...
 
 …
@@ -163,6 +179,8 @@ Davacı tarafça, 01/12/2018 tarihli ve 23.000,00TL bedelli çekteki davalıya a
 Davalı vekilinin istinaf isteminin Kısmen KABULÜ ile,2- İSTANBUL 18. ASLİYE TİCARET MAHKEMESİnin 14/09/2022 tarih, 2020/215 E., 2022/613 K. Sayılı kararının 6100 Sayılı HMK'nın 353/1-b-2. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 43. HD 2025/1288 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179539300)
 
 İLK DERECE MAHKEMESİ KARARI:İstinaf incelemesine konu kararı veren ilk derece Mahkemesince " ...İİK 257. Maddesi gereğince rehinle temin edilmeyen ve vadesi gelen para borçlusunun alacaklası borçlunun elinde veya 3. kişilerin elinde bulunan mal varlığı konusunda ihtiyati haciz isteyebilir maddesin 2. fıkrasında ise vadesi gelmemiş para borçları nedeniyle ihtiyati haciz koşulları düzenlenmiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 19. HD 2015/16609 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/192509000)
+
 Mahkemece, bonoya dayalı ihtiyati haciz taleplerinde HMK'nun 7/2 maddesi uyarınca borçlulardan birinin ikametgahı mahkemesinin yetkili olduğu, itiraz edenlerin mahkemenin yetkisine itirazlarının yerinde olmadığı, diğer itirazların İİK.'nun 265. maddesinde sayılan itiraz sebepleri arasında yer almadığı gerekçesiyle itirazın reddine karar verilmiş, hüküm ihtiyati hacze itiraz edenler vekili tarafından temyiz edilmiştir.
 
 …
@@ -32,9 +34,13 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle ihtiyati haciz kararın
 
 ## Yargıtay 12. HD 2015/15223 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/170447900)
+
 Takip dayanağı bonoda lehtar sıfatını taşıyan takip alacaklısının, bonodaki imzanın tanzim eden borçluya ve avaliste ait olup olmadığını bilebilecek durumda olup, senetteki imzanın borçluların eli ürünü olup olmadığını kontrol etmeden ya da imzanın huzurunda atılmasını sağlamadan bonoyu alan alacaklının ağır kusurlu olduğunun ve İİK.nun 170/4. maddesi gereğince tazminatla sorumlu olduğunun anlaşılmasına, düzeltilmesi istenen Yargıtay ilamıyla bunda atıf yapılan mahkeme kararında yazılı gerekçeler ve dosyada mevcut belgeler karşısında karar düzeltme isteği yerinde görülmediği gibi HUMK. nun 440. maddesinde yazılı dört halden hiç birine de uymadığından İİK.nun 366. ve HUMK.nun 442.
 
 ## Yargıtay 19. HD 2015/13503 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/199731700)
 
 Davalı vekili, davaya cevap vermemiştir.
 
@@ -48,6 +54,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davacı ... vekilinin t
 
 ## Yargıtay 19. HD 2015/12007 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/190895100)
+
 Mahkemece davanın zamanaşımı nedeniyle reddine dair verilen 26/09/2012 tarihli ilk hüküm Dairemizin 24/04/2013 tarihli 2013/3120 E., 2013/7332 K. sayılı kararı ile bozulmuştur. Bozma kararında ''....dava dilekçesinde açıkça temel ilişkiye dayanılmıştır. ....
 
 …
@@ -60,6 +68,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı ...'in temyiz i
 
 ## Yargıtay 12. HD 2015/9488 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/397033800)
+
 Bilindiği üzere; İİK.'nun 68/1. maddesi gereğince; ''Talebine itiraz edilen alacaklının takibi, imzası ikrar veya noterlikçe tasdik edilen borç ikrarını içeren bir senede yahut resmi dairelerin veya yetkili makamların yetkileri dahilinde ve usulüne göre verdikleri bir makbuz veya belgeye müstenitse, alacaklı itirazın kendisine tebliği tarihinden itibaren altı ay içinde itirazın kaldırılmasını isteyebilir. ''Öte yandan, HMK.'nun 207. maddesi uyarınca, senetteki düzeltmelerin borçlu (keşideci) tarafından paraf edilmesi gereklidir. Bir başka ifadeyle, senet üzerinde yapılan değişikliklerin geçerli olabilmesi, düzenleyen tarafından imza veya paraf edilmek suretiyle onaylanmasına bağlıdır. 6102 sayılı TTK.'nun 818/1. maddesinin (g) bendi göndermesi ile çekler hakkında da uygulanması gereken aynı Kanunu'nun 701. maddesi uyarınca da, aval şerhi, çek veya alonj üzerine yazılır. Aynı maddenin üçüncü fıkrasına göre ise; muhatabın veya düzenleyenin imzaları hariç olmak üzere çekin yüzüne atılan her imza aval şerhi sayılır.Ayrıca,Türk Borçlar Kanunu'nun 504. maddesinde vekilin, özel olarak yetkili kılınmadıkça kambiyo taahhüdünde bulunamayacağı hükmüne yer verilmiştir.
 
 …
@@ -68,11 +78,15 @@ somut olaya bakıldığında; dosyaya sunulan ... 27. Noterliği'nin 26.07.2011 
 
 ## Yargıtay 12. HD 2015/9325 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/396873400)
+
 Alacaklı tarafından keşidecisi ... Otomotiv Tic. A.Ş. olan bonoya dayalı olarak kambiyo senetlerine mahsus haciz yoluyla icra takibine başlandığı, borçlu şirket yetkilisi ...'ın yasal süresi içinde yetkiye ve borca itiraz ederek icra mahkemesine başvurduğu, mahkemece; yetki sözleşmesinin, taraflar tacir olmadığından geçerli olmayacağı, ödeme emrinin borçluya ... adresinde tebliğ edildiği, ayrıca zorunlu olmadığı halde şirket temsilcisinin bono üzerine attığı ikinci imzanın, kendisini aval konumuna sokacağından ve sadece imza atmak yeterli olacağından, bonodaki borçtan keşideci gibi sorumlu olduğu, takip borcunun ödendiğine ilişkin de delil sunulmadığından bahisle itirazların reddine karar verildiği görülmektedir.Bono üzerine açığa atılan imza aval olarak nitelendirilir ve aval veren, bononun keşidecisi ile birlikte müteselsilen sorumlu olur. Ancak takip dayanağı bononun borçlusu ...'ın, diğer borçlu ... Otomotiv Tic.A.Ş. ' nin yetkilisi olup senet üzerinde mevcut her iki imzanın da ... tarafından şirket kaşesi üzerine şirket yetkilisi sıfatıyla atıldığı anlaşılmaktadır. Bu durumda ...'ın senetten dolayı şahsi sorumluluğu bulunmamaktadır.
 
 O halde mahkemece, borçlu ...'ın borca itirazının kabulü ile takibin durdurulmasına karar verilmesi gerekirken, yazılı gerekçe ile istemin reddi yönünde hüküm tesisi isabetsizdir.SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 11. HD 2015/7411 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/131725600)
 
 Davalı vekili, müvekkili aleyhine açılan davayı kabul etmediğini, istirdadı istenilen çekin müvekkiline ciro silsilesi ile geçtiğini, ayrıca davanın yetkisiz mahkemede açıldığını, yetkili mahkemenin İstanbul Anadolu Asliye Ticaret Mahkemesi olduğunu belirterek davanın reddini savunmuştur.
 
@@ -88,6 +102,8 @@ SONUÇ: Yukarıda (1) ve (2) numaralı bentlerde açıklanan nedenlerle davalı 
 
 ## Yargıtay 12. HD 2015/6908 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/183696300)
+
 Alacaklı tarafından kambiyo senedi niteliğindeki bonoda aval veren konumundaki Mustafa mirasçıları aleyhine başlatılan örnek (10) nolu kambiyo senetlerine özgü icra takibinde ödeme emrinin mirasçılardan... 01.08.2014 tarihinde tebliğ edildiği, borçlunun 07.08.2014 tarihinde icra mahkemesine yaptığı başvuruda mirası reddettiğine ilişkin 12.11.2013 tarihli mahkeme kararını sunarak takibin iptalini istediği anlaşılmıştır.
 
 İİK.'nun 168/5. maddesine göre kambiyo senetlerine özgü icra takiplerinde borçlunun itirazlarını 5 gün içinde icra mahkemesinde ileri sürmesi gerekir.
@@ -97,6 +113,8 @@ Alacaklı tarafından kambiyo senedi niteliğindeki bonoda aval veren konumundak
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 19. HD 2015/5304 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/193279900)
 
 Davacı vekili, davalının icra takibine konu yaptığı senetlerdeki imzaların müvekkiline ait olmadığını, imzaları icra takibinin diğer borçlusu ....nin yetkilisi dava dışı ....’nin imzaladığını, bu kişi hakkında suç duyurusunda bulunulduğunu, davalı şirketin bu durumu bilerek takibe devam ettiğini ileri sürerek, müvekkilinin borçlu olmadığının tespiti ile % 20’den aşağı olmamak üzere takdiren % 40 kötüniyet tazminatının davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -111,6 +129,8 @@ Dava konusu senetlerde keşideci olarak dava dışı ....kaşesi ve kaşe üzeri
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 12. HD 2015/4674 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/172758000)
 
 TTK'nun 778. maddesinin göndermesi ile bonolar hakkında da uygulanan aynı Kanunun 677. maddesinde; "Bir poliçe, poliçe ile borçlanmaya ehil olmayan kişilerin imzasını, sahte imzaları, hayali kişilerin imzalarını veya imzalayan ya da adlarına imzalanmış olan kişileri herhangi bir sebeple bağlamayan imzaları içerirse, diğer imzaların geçerliliği bundan etkilenmez" hükmü yer almaktadır.
 

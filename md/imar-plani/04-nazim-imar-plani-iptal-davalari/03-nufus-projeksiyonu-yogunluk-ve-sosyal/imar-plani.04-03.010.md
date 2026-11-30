@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2021/5709 E., 2022/4018 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/789894100)
+
 Dava konusu işlemin tesis edildiği tarihte yürürlükte olan 3194 sayılı İmar Kanununun “Tanımlar” başlıklı 5. maddesinde; nazım imar planı; varsa bölge ve çevre düzeni planlarına uygun olarak halihazır haritalar üzerine yine varsa kadastral durumu işlenmiş olarak çizilen ve arazi parçalarının genel kullanış biçimlerini, başlıca bölge tiplerini bölgelerin gelecekteki nüfus yoğunluklarını, gerektiğinde yapı yoğunluğunu, çeşitli yerleşme alanlarının gelişme yön ve büyüklükleri ilkelerini, ulaşım sistemlerini ve problemlerinin çözümü gibi hususları göstermek ve uygulama imar planlarının hazırlanmasına esas olmak üzere düzenlenen detaylı bir raporla açıklanan ve raporuyla bütün olan plan olarak; uygulama imar planı ise; tasdikli halihazır haritalar üzerine varsa kadastral durumu işlenmiş olarak nazım imar planı esaslarına göre çizilen ve çeşitli bölgelerin yapı adalarını, bunların yoğunluk düzenini, yolları ve uygulama için gerekli imar uygulama programlarına esas olacak uygulama etaplarını ve diğer bilgilerini ayrıntıları ile gösteren plan olarak tanımlanmıştır.
 
 İşlem tarihinden sonra yürürlüğe giren Mekansal Planlar Yapım Yönetmeliğinin 4.maddesinin (i) bendinde "Nazım imar planı:
@@ -35,6 +37,8 @@ Aynı Yönetmeliğin "İmar planı değişiklikleri" başlıklı 26.maddesinde, 
 Açıklanan nedenlerle, …İdare Mahkemesince verilen …tarihli, E:…, K:…sayılı kararın BOZULMASINA …
 
 ## Danıştay 6. D. 2020/939 E., 2022/3738 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/772156200)
 
 Saray Belediye Meclisinin ... tarihli, ... sayılı kararı ile kabul edilen ve Tekirdağ Büyükşehir Belediye Meclisinin ... tarihli, ... sayılı kararı ile onaylanan tarım dışı kullanım iznine ilişkin kurum görüşü alınmayan Tekirdağ ili, Saray ilçesi, ... Mahallesi, ... parsel sayılı taşınmaza ilişkin 1/1000 ölçekli uygulama imar planının iptali istenilmiştir.
 
@@ -60,6 +64,8 @@ Tekirdağ Büyükşehir Belediye Başkanlığı vekili tarafından, dava konusu 
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... İdari Dava Dairesinin ... tarihli …
 
 ## Danıştay 6. D. 2020/11021 E., 2022/3710 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/773544000)
 
 …
 
@@ -95,6 +101,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2019/17413 E., 2022/3509 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/807267900)
+
 Ankara İli, Mamak İlçesi, Yeni Bayındır, Bayındır, Ortaköy ve Kıbrıs Mahallelerini kapsayan 2.036 ha büyüklüğündeki alana ilişkin Ankara Büyükşehir Belediye Meclisinin …
 
 tarih ve …sayılı kararı ile onaylanan 1/25.000 ölçekli nazım imar planı değişikliği ile 1/5000 ölçekli nazım ve 1/1000 ölçekli uygulama imar planlarının iptali istenilmiştir.
@@ -122,6 +130,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay İdare Dava Daireleri Kurulu 2022/2674 E., 2022/3440 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/915487700)
+
 Muğla ili, Datça ilçesi, … Mahallesi, … ada, … parsel sayılı taşınmaza ilişkin olarak 08/01/2019 tarih ve 575 sayılı Cumhurbaşkanı Kararı ile onaylanan 1/1000 ölçekli uygulama ve 1/5000 ölçekli nazım imar planı değişikliği ile 1/100.000 ölçekli çevre düzeni planı değişikliğinin iptali istenilmiştir.
 
 …
@@ -139,6 +149,8 @@ Dosyada bulunan plan açıklama raporu ile diğer bilgi ve belgelere göre taş�
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Danıştay Altıncı Dairesinin temyize konu 23/05/2022 tarih ve E:2019/12359, K:2022/5997 sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2018/1066 E., 2022/3316 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/786733600)
 
 …
 
@@ -165,6 +177,8 @@ Dava konusu 1/1000 ölçekli uygulama imar planı değişikliğine ilişkin kıs
 
 ## Danıştay 6. D. 2020/2224 E., 2022/3118 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/787302500)
+
 Davanın kısmen süre yönünden reddine, kısmen dava konusu işlemin iptaline ilişkin ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararının iptale yönelik bölümüne karşı yapılan istinaf başvurusunun reddi yolundaki ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen ... tarih ve E:..., K:... sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
 
 …
@@ -178,6 +192,8 @@ Bu durumda, kentin içinde sıkışmış bir durumda olan küçük sanayi sitesi
 Açıklanan nedenlerle, ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen ... tarih ve E:... , K:... sayılı kararın BOZULMASINA …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2022/2303 E., 2022/2651 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/857102000)
 
 Mülkiyeti ...Fabrikaları A.Ş. adına kayıtlı olup özelleştirme kapsam ve programında bulunan Kastamonu İli, Merkez İlçesi, … Köyü, … ada, … ve … parsel sayılı taşınmazlara ilişkin Özelleştirme İdaresi Başkanlığı tarafından hazırlanan Sinop-Kastamonu-Çankırı Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planı değişikliği ile 1/5000 ölçekli nazım imar planının ve 1/1000 ölçekli uygulama imar planının onaylanmasına ilişkin 02/01/2020 tarih ve 30996 Mükerrer sayılı Resmi Gazete'de yayımlanan, aynı tarih ve 1988 sayılı Cumhurbaşkanı Kararının iptali istenilmiştir.
 

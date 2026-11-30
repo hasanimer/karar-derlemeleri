@@ -41,6 +41,8 @@ Usûl ve yasaya uygun İstanbul Anadolu 10. Asliye Ticaret Mahkemesi'nin 25/05/2
 
 ## İstanbul BAM 16. HD 2026/71 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188489300)
+
 Davalı vekili cevap dilekçesinde; Tebligatların usulüne uygun olarak tebliğ edildiğini, takibin her iki davacı için de kesinleştiğini, dava konusu senedin teminat senedi olmadığını, borç ödemesine ilişkin davacılar tarafından verildiğini, söz konusu senette hem şirket kaşesi üzerine şirket yetkilisi tarafından imza atıldığını, hem de kefil olarak yazılan ... tarafından imza atıldığını, 2 imza olduğunu, davacıların iddialarını somutlaştıramadığını, senet altındaki imzalarda herhangi bir itiraz olmadığını, ispat külfetinin davacılarda olduğunu, iddiaların kesin delillerle kanıtlamak zorunda olduğunu beyanla davanın reddini, %20'den aşağı olmamak üzere icra inkar tazminatına hükmedilmesini talep etmiştir.
 
 …
@@ -60,6 +62,8 @@ Maddesi uyarınca aynı kuvvet ve mahiyetteki yazılı delillerle ispat etmesi g
 
 ## Adana BAM 9. HD 2025/2786 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188142500)
+
 İlk derece mahkemesince 17.09.2025 tarihinde ihtiyati haciz talebinin kabulüne karar verildiği, ihtiyati haczin kabulü kararına karşı borçlular ... Madencilik A.Ş ve ... tarafından itiraz edildiği, İlk Derece Mahkemesince 30.09.2025 tarihinde itirazın kabulüne, mahkemece verilen 17.09.2025 tarihli ihtiyati haciz kararının bu borçlular açısından kaldırılmasına dair ek karar verildiği, verilen ek karara karşı ihtiyati haciz isteyen tarafından istinaf başvurusunda bulunulduğu anlaşılmıştır.
 
 …
@@ -69,6 +73,8 @@ Aleyhine ihtiyati haciz kararı verilen borçlu ... Madencilik A.Ş açısından
 Aleyhine ihtiyati haciz kararı verilen borçlu ... açısından yapılan incelemede; ihtiyati hacze konu edilen 1.100.000,00 TL bedelli çek sureti incelendiğinde ...'ün çekte lehtar olduğu ve aynı zamanda ciranta imzasının bulunduğu, ciranta açısından İİK 257 maddesinde belirtilen yaklaşık ispat şartının somut olayda gerçekleştiği, aleyhine ihtiyati haciz verilen borçlu ... vekilinin itirazında belirttiği hususların esas davada inceleneceği, bu aşamada ihtiyati haciz şartlarının borçlu ... açısından gerçekleştiği anlaşıldığından mahkemece bu borçlu açısından itirazın reddine karar verilmesi gerekirken itirazın kabulüne karar verilerek ihtiyati hacizin kaldırılması usul ve yasaya uygun bulunmamıştır.Açıklanan sebeplerle ihtiyati haciz talep eden alacaklı vekilinin bu borçlu yönünden yaptığı istinaf sebebi yerinde görülmüştür.
 
 ## İstanbul BAM 14. HD 2025/1870 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184647500)
 
 Davacı taraf, davalı bankaya ait çekin karşılıksız çıktığını, karşılıksız çıkan çek ile ilgili icra takibine girişildiğini, ancak borçlu şirkete ait mal varlığı çıkmadığını, davalı bankanın çek hesabı açılan müşteriye yeterli mal varlığı olmamasına rağmen çok yapraklı çek karnesi verdiğini, semeresiz kalan takip borcu nedeniyle davalı bankanın sorumlu olduğunu beyanla şimdilik 5.000-TL olmak üzere çek bedeli kadar madde tazminatın icra takip tarihinden itibaren hesaplanacak faizi ile birlikte davalı bankadan tahsiline karar verilmesini talep etmiştir.Davalı taraf, karşılıksız çıkan çek ile ilgili bir sorumluluğu olmadığını beyanla davanın reddine karar verilmesini talep etmiştir.Davacı tarafça 03/09/2019 tarihinde Mahkememize sunulan dava dilekçesi ekinde arabuluculuk anlaşmazlık tutanağının sunulmadığı, dava dilekçesi içeriğinde arabuluculuk başvurusu yapıldığına dair bir beyanda bulunulmadığı, Uyap dosya ayrıntı bilgileri bölümünden yapılan incelemede Arubulculuk dosyasının eklenmediğinden Uyap sistemi üzerinden de davacı tarafın dava açmadan önce arabuluculuk başvurusunda bulunduğunun tespitinin mümkün olmadığı anlaşılmakla "...6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk
 Kanunun m.18/A-f.2 hükmü gereğince davanın dava şartı yokluğu nedeni ile usulden reddine..." karar verildiği, davacı tarafın istinaf yoluna başvurduğu, İstanbul Bölge Adliye Mahkemesi 14.
@@ -92,6 +98,8 @@ HMK'nın 353/1.b.1. maddesi uyarınca, davacı vekilinin istinaf başvurusunun e
 
 ## İstanbul BAM 43. HD 2025/1834 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185469000)
+
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "İncelenen tüm dosya kapsamı, tarafların iddia ve savunmaları içeriğine göre; davacı iddialarının Bakırköy 6.
 
 …
@@ -105,6 +113,8 @@ Asliye Ticaret Mahkemesinin 2020/166 Esas sayılı dosyasında davanın kabulün
 Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2025/1759 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181997100)
 
 Davalı vekili cevap dilekçesinde özetle; usul yönünden herhangi bir kabul anlamına gelmemek üzere, davacı yan talepleri zamanaşımına uğradığını, huzurdaki davada davacı tarafından iddia edilen tüm zararlar (bankamızın davacıyı zarara uğrattığı yönündeki tüm iddialar! reddediyoruz) belli olmasina rağmen davacı davasını belirsiz alacak davası olarak ikame ettiğini, dava konusu alacağını davacı bilmekte olduğunu, esas yönünden huzurdaki davada davacı taraf her ne kadar müvekkil bankanın yetkisiz kimse tarafından keşide edilen çek ile ödeme yaptığını iddia etse de bu iddia gerçek dışı olduğunu, müvekkil banka bir güven kurumu olarak müşterilerinin her işlemi ile ilgili kontrolleri doğru ve kesintisiz işlem yaptığını, müvekkil banka huzurdaki davaya konu işlemlerle ilgili de her zamanki gibi gerekli her türlü kontrolü eksiksiz yerine getirdiğini, davacının dava dilekçesinin ekinde sunmuş olduğu ve ...'ın sözde çek düzenleme yetkisi içermediğini belirttiği vekaletnamede ... 'ın çek keşide edebileceği bilgisini içeren ibareler açıkça yer aldığını, "...her ne nam altında olursa olsun tüm evrak ve belgeleri tanzm ve imzalamaya", "...paket, kıymetli evrak, koli ve bilimum eşyaları ve
 sairleri dahi almaya," ...paket, kıymetli evrak, koli ve bilimum eşyaları ve sairleri dahi bilcümle ilgili makamlara, kişi ve kurumlara göndermeye, iş ve işlemelerini takip ve neticelendirmeye, ifa ve ikmale, evraklarını imzalamaya, vazıh ve sözlü miiracatlarda bulunmaya, vazıh ve sözlü miiracatlarda bulunmaya, çek karnelerini almaya, çek taahhütnamesi imzalamaya, gerekli evrak ve belgeleri tanzim ve imzalama ya , yanlışlıklan düzeltmeye, elden evrak alıp vermeye, harç ve masrafları yatırmaya, yazılı ve sözlü beyan ve taahhütlerde bulunmaya, hamili alacaklısı olduğum çekleri ve senetleri ilgili özel ve tüzel makam ve kuruluşlardan elden teslim almaya, evraklarını imzalamaya, ciro etmeye, ilgili banka veya banka şubesi veya bilcümle özel ve tüzel makam ve kuruluş veznelerinden talep tahsil ve ahzukabza, sulh ve ibraya, gerektiğinde protesto ettirmeye, protesto işlemlerini takip ve neticelendirmeye, imzalamaya makbuz almaya yanlışlıkları düzelttirmeye,... kambiyo taahhüdünde bulunmaya... poliçeleri kabule veya kabul etmemeye. ... bu kredilerden dolayı senetli veya senetsz her türlü alacağımı tahsile," yetkileri mevcut olduğunu, görüldüğü üzere, davacı şirket yetkilisi tarafından
@@ -125,6 +135,8 @@ Mahkemece vergi dairesinden getirtilen ba-bs formlarına göre dava konusu çekl
 Davalının istinaf başvurusunun KABULÜ İLE, İstanbul 15. Asliye Ticaret Mahkemesi'nin 14/12/2022 tarih ve 2020/626 Esas 2022/956 Karar sayılı kararının HMK'nın 353/1-b2 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 44. HD 2025/1753 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185953500)
 
 Bu husus hamil olan üçüncü kişilere karşı da ileri sürülebilen senet metninden anlaşılmayan mutlak def'i niteliğinde olup herkese karşı ileri sürülebilecektir (Hasan Pulaşlı, Kıymetli Evrak Hukukunun Esasları, Ankara, 2018, s. 58). 6102 sayılı Kanun'un 678 inci maddesine göre temsile yetkili olmadığı halde bir kişinin temsilcisi sıfatıyla imza koyan kişi, senetten bizzat sorumlu olacaktır. Buna göre şirket adına yetkisi olmadığı halde, vekaletname ile verilen yetkiyi aşarak çek keşide eden vekilin çekten şahsi sorumluluğu bulunmaktadır. (Yargıtay 11. HD. 2022/835 Esas 2023/4299 Karar-2024/3608 Esas 2024/8265 Karar 2010/683 E., 2011/8676 K.sayılı kararı-6102 sayılı Türk Ticaret Kanunu'nun (6102 sayılı Kanun) 678 inci maddesi).Somut olay değerlendirildiğinde, söz konusu vekaletname içeriği incelendiğinde davacıya, dava dışı şirketi yönetmek üzere geniş yetkiler verilmediği, TBK'nun 551/2 maddesi uyarınca ticari vekilin açıkça yetkilendirilmedikçe kambiyo tahhüdünde bulunamayacağının belirtildiği, buna göre Beyoğlu 23.
 Noterliğinin 31.03.2016 tarihli ... yevmiye numaralı vekaletnamenin incelemesinde açıkça çek keşide etme yetkisi verilmemesi nedeniyle, dava konusu çeklerden davacını şahsen sorumlu olduğu gerekçesinin hukuka uygun olduğu, başka çeklerin ödenmiş olmasının, iş bu çeklerin ödenmesine hukuka uygun hale getirmeyeceği, verilen kararda usul ve yasaya aykırılık bulunmadığı anlaşılmıştır.Saptanan ve hukuksal durum bu olunca; tarafların dayandıkları belgelere, hukuki ilişkinin nitelendirilmesine, dosyadaki tespitlere ve uyuşmazlığa uygulanması gereken hukuk kurallarına göre, 6100 Sayılı HMK'nın 355. maddesi gereğince istinaf sebepleriyle sınırlı olarak yapılan inceleme sonucunda ilk derece mahkemesi kararında usul ve esas yönünden hukuka aykırılık bulunmadığı anlaşılmakla yapılan inceleme neticesinde davacı vekilinin istinaf başvurusunun 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince esastan reddine karar verilmesi gerektiği kanaat ve sonucuna varılarak aşağıdaki hüküm kurulmuştur.

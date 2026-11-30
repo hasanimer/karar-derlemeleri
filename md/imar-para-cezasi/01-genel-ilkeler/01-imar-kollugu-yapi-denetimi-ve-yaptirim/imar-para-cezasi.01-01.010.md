@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 15. D. 2018/947 E., 2019/1011 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/500070000)
+
 …
 
 ... İdare Mahkemesi'nce verilen ... tarih ve E:..., K:... sayılı kararda; uyuşmazlığın temelinde, davacı üniversiteye ait nöropsikiyatri araştırma ve uygulama merkezinin ruhsatlandırılması isteminin neden gösterilmeksizin reddi bulunduğu, anılan merkezde hastaların tedavilerinin devam ettiği, hastanenin açık kalmasındaki kamu yararı da dikkate alındığında, davalı idarece, bu istem hakkında bir değerlendirme yapılarak olumlu ya da olumsuz bir yanıt verilmek suretiyle işlem tesis edilmesi gerekirken, Yüksek Öğretim Kurulu'ndan görüş isteme sürecinde yaşanılan gelişmeler dayanak alınmak suretiyle merkezin sağlık hizmeti sunamayacağından bahisle hizmetlerinin durdurulması ve polikliniklerin kapatılmasına dair işlemlerde hukuka uygunluk bulunmadığı sonucuna varılmıştır.
@@ -41,6 +43,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin ... İda
 
 ## Danıştay 15. D. 2014/9330 E., 2018/2154 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/414916300)
+
 Dava konusu Yönetmeliğin 5. maddesi ile değiştirilen esas Yönetmeliğin 32. maddesinin 1. fıkrası, 7. maddesi ile değiştirilen Geçici 2. maddesinin 7. fıkrasında yer alan “ve müdürlükçe yapılacak denetimlerin sıklığı, denetimlerde görev alacak personelin nitelikleri ve sayısı ile kullanılacak denetim formlarına ilişkin hususlar Bakanlıkça belirlenir.” ibaresi, 8. maddesi ile Yönetmeliğe eklenen Geçici 13. madde bakımından;
 3359 sayılı Kanun’un Ek-11. maddesinin ’na sağlık hizmeti sunumu ile ilgili tüm iş ve işlemleri denetleme yetkisi verdiği, idari yaptırım öngörülen fiiller ile müeyyidelerinin Yönetmelikte açıkça müeyyide formu ile düzenlendiği, dava konusu düzenlemenin ise denetim yapacak personelin niteliği, denetimin sıklığı, yazışmaların ne şekilde yürütüleceği gibi hususlara ilişkin olduğu, denetime ilişkin hususlar ile il sağlık müdürlüklerince yapılacak denetimin usul ve esasları, denetim birimi ve denetleyicilerin görev yetki ve sorumlulukları ile idari yaptırımların uygulanmasında uyulacak usul ve esasların Özel Sağlık Kurum ve Kuruluşlarının Denetimine İlişkin Usul ve Esaslar Hakkında Yönerge ile belirlendiği, Yönerge’nin Bakanlığın internet sitesinde yayınlandığı, Yönergedeki düzenlemelerin denetimleri yapmakla görevli olan il sağlık müdürlüklerine ve denetim elemanlarına ilişkin olduğu, sağlık kuruluşlarının denetiminin sadece Ayakta Teşhis ve Tedavi Yapılan Özel Sağlık Kuruluşları Hakkında Yönetmelik kapsamında bulunmadığı, Tıbbi Atıkların Kontrolü Yönetmeliği, Hasta Hakları Yönetmeliği, Yataklı Tedavi Kurumları Enfeksiyon Kontrol Yönetmeliği, SGK mevzuatı gibi pek çok alana ilişkin
 denetim yapıldığı, sadece Ayakta Teşhis ve Tedavi Yapılan Özel Sağlık Kuruluşları Hakkında Yönetmelik uyarınca hazırlanan bir denetim formunun diğer mevzuat uyarınca denetlenmesi gereken hususların göz ardı edilmesine neden olabileceği, bu nedenle denetime ilişkin usul ve esasların tüm mevzuat dikkate alınarak yönerge ile düzenlendiği, denetim formunda sağlık kuruluşlarına yönelik herhangi bir müeyyideye yer verilmediği, maddelerin denetleyicilerin işlemlerini kolaylaştırmak için düzenlendiği, form olmasa da denetimin tutanak altına alınarak yapılabileceği; Ek-6 Müeyyide Formunun 1 ve 4 nolu satırları bakımından, bu düzenlemelerin 3359 sayılı Kanun’un Ek-11. maddesinin ikinci fıkrasına dayanılarak, bu düzenlemeye paralel olarak yapıldığı; Müeyyide Formunun 30. satırının konu sütununda yer alan “ve (e)” ibaresi bakımından, Danıştay 15.
@@ -57,6 +61,8 @@ birimleri, malzeme ile ilaç standartlarına uyulmaması hâllerinde bir önceki
 Açıklanan nedenlerle, 03/07/2014 tarihli ve 29041 sayılı Resmî Gazete'de yayımlanan Ayakta Teşhis ve Tedavi Yapılan Özel Sağlık Kuruluşları Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmeliğin 5. maddesi ile değiştirilen esas Yönetmeliğin 32. maddesinin 1. fıkrası, 7. maddesi ile değiştirilen Geçici 2. maddesinin 7. fıkrasında yer alan “ve müdürlükçe yapılacak denetimlerin sıklığı, denetimlerde görev alacak personelin nitelikleri ve sayısı ile kullanılacak denetim formlarına ilişkin hususlar Bakanlıkça belirlenir.” ibaresi, 8. maddesi ile Yönetmeliğe eklenen Geçici 13. maddesinin oybirliğiyle, 11. maddesi ile başlığı ile birlikte değiştirilen Ek-6 Müeyyide Formunun 30 nolu satırının konu sütununda yer alan “ve (e)” ibaresinin oyçokluğuyla İPTALİNE …
 
 ## Danıştay 14. D. 2014/8119 E., 2017/1558 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/341315400)
 
 …
 
@@ -81,6 +87,8 @@ Açıklanan nedenlerle; ..... 1. İdare Mahkemesinin ..... günlü, E:..... K:..
 
 ## Danıştay 6. D. 2009/6176 E., 2011/224 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18450200)
+
 …
 
 .... İdare Mahkemesinin ... günlü, E:..., K:... sayılı kararının usul ve yasaya aykırı olduğu ileri sürülerek bozulması istenilmektedir.
@@ -101,6 +109,8 @@ Açıklanan nedenlerle, .... İdare Mahkemesinin ... günlü, E:..., K:... sayı
 
 ## Danıştay 1. D. 2010/1108 E., 2010/1517 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18441700)
+
 Kaymakamlığın …tarih ve … sayılı yazısında, aynı zamanda Belediye Meclis üyesi olan … ve … hakkında soruşturma izni verme yetkisinin İçişleri Bakanına ait olduğunun belirtilmesi, bu nedenle adı geçenler yönünden herhangi bir işlem yapılmadığının bildirilmesi üzerine, Başsavcılığın … tarih ve Soruşturma No: … sayılı kararıyla adı geçenler için soruşturma izni verilmesi talebiyle bu kez Bakanlığa başvurulduğu, Bakanlıkça iddia konuları hakkında … Valiliğine yaptırılan araştırma sonucu düzenlenen … tarihli raporda, inşaatla ilgili yargıya intikal eden ihtilaf nedeniyle yıkım kararı alınmadığı ve ilgililer hakkında ön inceleme yapılmasına gerek olmadığı kanaatine varılması nedeniyle, İçişleri Bakanınca … ve … hakkında şikayetin işleme konulmamasına ilişkin … tarih ve İNS:… sayılı kararın alındığı, söz konusu karara şikayetçi ve … Cumhuriyet Başsavcılığı tarafından Dairemizdeki bu dosyada itiraz edildiği anlaşılmıştır.
 
 …
@@ -108,6 +118,8 @@ Kaymakamlığın …tarih ve … sayılı yazısında, aynı zamanda Belediye Me
 Dosyada yer alan belgelerden şikayetçinin belli, şikayet konusu eylemlerin somut olduğu, kişi ve olay belirtildiği, iddiaların da ciddi bulgu ve belgelere dayandığı anlaşıldığından, 4483 sayılı Kanunun yukarıda yer alan hükümleri uyarınca, yetkili merci tarafından bir ön inceleme emri verilmesi, bu emre dayalı olarak ön inceleme raporu düzenlenmesi, isnad edilen eylemle illiyet bağı bulunan sorumluların ismen ve görev ünvanlarıyla tespit edilerek ön incelemeye dahil edilmesi ve yetkili merci tarafından söz konusu ön inceleme raporu da gözönünde bulundurulmak suretiyle soruşturma izni verilmesine veya verilmemesine ilişkin bir kararın tesis edilmesi, verilecek kararın türüne göre on günlük itiraz süresini ve itiraza bakmakla görevli yeri de belirten gerekli yazılı bildirimlerin yapılması, tesis edilen karara karşı itirazda bulunulması durumunda yazılı bildirimlere ilişkin tarihli ve imzalı bildirim alındıları ile itiraz dilekçelerinin de eklenerek dosyanın Dairemize gönderilmesi gerektiğinden, itirazın kabulü ile İçişleri Bakanı tarafından şikayetin işleme konulmamasına ilişkin olarak verilen … tarih ve İNS:… sayılı kararın kaldırılmasına …
 
 ## Danıştay 6. D. 2003/1020 E., 2004/5113 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18233100)
 
 …
 
@@ -122,6 +134,8 @@ Danıştay Savcısı ...'in Düşüncesi :Davacının ... Caddesi … nolu binay
 Açıklanan nedenlerle, ....İdare Mahkemesinin ... günlü, E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2002/1915 E., 2003/4413 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18008600)
 
 …
 
@@ -141,17 +155,23 @@ Açıklanan nedenlerle ….İdare Mahkemesinin … günlü, E:…, K:… sayıl�
 
 ## Danıştay 2. D. 2000/682 E., 2001/1355 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17678400)
+
 …
 
 …, … ve …'nın İlçedeki mülkiyet probleminin yoğunluğu nedeniyle artan kaçak yapılaşma talebi karşısında belediye imkanlarıyla yıkımları gerçekleştiremedikleri, bu amaçla ihale açtıkları, Büyükşehir Belediyesi ve Valilikten yardım talebinde bulundukları, sözkonusu kaçak yapılara ilişkin olarakta belediye personelince tespit yapıldığı ve para cezaları uygulandığı dosyadaki bilgi ve belgelerden anlaşıldığından, itirazlarının kabulü ile İçişleri Bakanının soruşturma izni verilmesine ilişkin olarak verdiği … gün ve … sayılı kararın kaldırılarak dosyanın yerine çevrilmesine 17.5.2001 gününde oyçokluğu ile karar verildi.
 
 ## Danıştay 2. D. 2001/115 E., 2001/499 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17663400)
+
 …
 
 … pafta, … ada ve … parsel sayılı alanda nakliyeciler sitesi adı altında inşa edilen yapıların yapı ruhsatı ve yapı kullanma izin belgelerinin bulunduğu, sonradan mevzuata aykırı plan tadilatları ile eklenen bölümlerle ilgili olarak yapı tatil tutanakları tutulup, Belediye Encümenince yıkım kararları alındığı, sözkonusu sitenin etrafında otopark yapılmasına ilişkin müracaatların ise; imara, plan notuna ve Büyükşehir Belediyesi Ulaşım Koordinasyon Merkezi kararlarına aykırı olmaları nedeniyle reddedildiği, dolayısıyla otopark oluşumuna engel olunmadığı yolundaki iddiaların sübuta ermediği dosyadaki bilgi ve belgelerden anlaşıldığından, Belediye Başkanı … ile … Şube Müdürü …'ın itirazlarının kabulü ile İçişleri Bakanı tarafından soruşturma izni verilmesine ilişkin … gün ve … sayılı kararın kaldırılmasına 21.2.2001 gününde oybirliği ile karar verildi.
 
 ## Danıştay 6. D. 1996/1411 E., 1997/1423 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18270300)
 
 …
 
@@ -169,6 +189,8 @@ Açıklanan nedenlerle …. İdare Mahkemesinin ... günlü, E:..., K:... sayıl
 
 ## Danıştay 6. D. 1996/4797 E., 1997/767 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18269100)
+
 …
 
 ....İdare Mahkemesinin ... günlü, E:... K:... sayılı kararının usul ve yasaya aykırı olduğu öne sürülerek bozulması istenilmektedir.
@@ -181,5 +203,7 @@ Belediye Başkanlığı'nın yetkisinde olan ruhsat ve proje onaylarının iptal
 Açıklanan nedenlerle, ....İdare Mahkemesinin ... günlü, E:... K:... sayılı kararının BOZULMASINA …
 
 ## Yargıtay 19. CD 2019/4067 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/562227500)
 
 İdari para cezasına konu olan ve soruşturma aşamasında ilgili bakanlıkça alınan 26.06.2013 heyet raporunda, başvuran Kumyol ... A.Ş. hakkında, maden sahasında ruhsatsız olarak toplamda 265.168,66 ton bazalt üretimi yapıldığının, bu tespit sırasında kullanılan yöntemler ve eldeki verilere göre ruhsat dışı üretimin 13.09.2007 tarihi ve sonrasından tespit tarihi olan 26.06.2013 gününe kadar yaklaşık 6 yıllık bir dönemde gerçekleştiğinin belirtildiği, dolayısıyla itiraz mercii tarafından, tıpkı aynı alanda üretim yapan Çalışkanlar ... A.Ş.'ye verilen idari para cezasında esas alındığı gibi idari para cezasının kesinleştiği tarihten geriye dönük olarak 5326 sayılı Kabahatler Kanunu'nun 20. maddesinde yazılı zamanaşımı süresine göre cezanın miktarında, zamanaşımına uğrayan üretim miktarlarının yeni bir bilirkişi marifetiyle hesaplanarak mahsup işleminin yapılması ve buna göre itiraz hakkında …

@@ -88,6 +88,8 @@ Davanın reddi yolundaki Mahkeme kararına yönelik olarak yapılan istinaf baş
 
 ## Danıştay 6. D. 2022/1274 E., 2025/5898 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189939000)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; dava konusu işlemin dayanağı olan 1/1000 ölçekli uygulama imar planına karşı açılan davada ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı davanın reddine yönelik karar ve yerinde yaptırılan keşif ve bilirkişi incelemesi sonucu düzenlenen bilirkişi raporundaki tespitler değerlendirildiğinde; dava konusu işlemin 1/1000 ölçekli uygulama imar planına, parselasyon tekniğine ve dağıtım esaslarına uygun olduğu sonucuna varılmıştır.
@@ -149,9 +151,13 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2024/5995 E., 2025/4815 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190818400)
+
 Uyuşmazlıkta, 27/04/2023 tarihinde askıya çıkarılan Aydın-Muğla-Denizli Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planı Değişikliğine karşı davacı belediye tarafından askı süresi içinde 11/05/2023 tarihinde yapılan itirazın, Çevre, Şehircilik ve İklim Değişikliği Bakanlığı Mekansal Planlama Genel Müdürlüğünün ... tarih ve ... sayılı yazısıyla reddedilmesi üzerine, Muğla Büyükşehir Belediye Başkanlığı İmar ve Şehircilik Dairesi Başkanlığı tarafından ... tarih ve ... sayılı plan değişikliğine yapılan itirazın reddine dair itiraz değerlendirme formunun veya itirazın reddine dair gerekçenin taraflarına iletilmesinin yönelik başvurusunun, değerlendirme formununun bulunmadığı gerekçesiyle Çevre, Şehircilik ve İklim Değişikliği Bakanlığı Mekansal Planlama Genel Müdürlüğünün ... tarih (E-devlet Elektronik Belge Yönetim Sisteminde doğrulanmıştır.) ve ... sayılı yazısıyla reddedildiği, sonrasında 19/08/2024 tarihinde Danıştay Altıncı Dairesi kayıtlarına giren dilekçe ile bakılan dava açılmıştır.
 
 ## Danıştay 6. D. 2025/145 E., 2025/4650 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188946800)
 
 Temyize konu kararın usul ve hukuka aykırı olduğu iddiasıyla bozulması gerektiği ileri sürülmektedir.
 
@@ -169,6 +175,8 @@ Davanın yukarıda özetlenen gerekçeyle kısmen karar verilmesine yer olmadı�
 …
 
 ## Danıştay 6. D. 2023/7651 E., 2025/4346 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188933500)
 
 Uyuşmazlık konusu çevre düzeni planında değişiklik yapma yetkisinin Çevre, Şehircilik ve İklim Değişikliği Bakanlığında olduğu, dava konusu taşınmazın tarım arazisi olduğu, yapılaşmaya açılmasının uygun olmadığı ileri sürmektedir.
 
@@ -199,6 +207,8 @@ Davacı tarafından, savunma verilmemiştir.
 Dosyanın incelenmesinden, uyuşmazlığa konu işin yapılacağı alana ilişkin Ankara Büyükşehir Belediyesince onaylanan ve dava konusu ihalenin gerçekleştirildiği 18/02/2019 tarihinde yürürlükte olan imar planlarının dava konusu ihale tarihinden sonraki tarihlerde yargı kararlarıyla iptal edildiği, bunun üzerine Çevre, Şehircilik ve İklim Değişikliği Bakanlığı (Bakanlık) tarafından İmrahor Vadisi Millet Bahçesi Projesi'nin yapımı amacıyla 1 numaralı Cumhurbaşkanlığı Kararnamesi hükümleri ve 3194 sayılı İmar Kanunu'nun 9. maddesi uyarınca 1/5000 ölçekli Nazım İmar Planı ile 1/1000 ölçekli Uygulama İmar Planı hazırlandığı, 02/03/2020 tarihinde re'sen onaylandığı, bu planların askı sürecinde plana yapılan itirazlar neticesinde onama sınırı dışında bırakılan kısımlara ilişkin Bakanlık tarafından 1/5000 ölçekli Nazım İmar Planı ile 1/1000 ölçekli Uygulama İmar Planı hazırlandığı, söz konusu planların da 02/06/2020 tarihinde re'sen onaylandığı anlaşılmıştır.
 
 ## Danıştay 6. D. 2019/12045 E., 2025/3758 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191416700)
 
 Çevre, Şehircilik ve İklim Değişikliği Bakanlığı tarafından 10/10/2018 tarihinde onaylanan İzmir-Manisa Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planının aşağıda ayrıntısı yazılı nedenlerle iptali istenilmektedir.
 

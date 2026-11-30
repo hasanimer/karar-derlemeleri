@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 5. HD 2025/882 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1135587400)
+
 Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile yapı kayıt belgesinin yapının yeniden yapılmasına veya kentsel dönüşüm uygulamasına kadar geçerli olup yapının kullanılmasına ilişkin geçici bir statü sağladığı, yapı kayıt belgesinin varlığının idari işlemler bakımından sonuç doğurucu olup projesine aykırı eklenti yapılması ancak sonrasında bunlara ilişkin yapı kayıt belgesi alınmış olması, 634 sayılı Kanun hükümleri gereğince açılan davalarda etkili olmayacağı, davalılar vekilinin, davacının Ayvalık 2.
 Noterliğinin 30.07.2009 tarihli ve 4583 yevmiye No.lu düzenleme şeklinde muvafakatnamesi ile yapı müteahhiti olan şirkete projeye aykırılıkları tadilat projesi ile gidermesi amacıyla verdiği muvafakat sonucunda, bu aykırılıkları kabul etmiş sayılacağı şeklindeki savunmasının, davacı tarafından verilen bu muvafakatnamenin tam aksine mevcut projeye aykırılıklara razı olmadığını gösterdiği anlaşıldığından itibar edilmemiş, davalıların maliki oldukları bağımsız bölümlerde ve ortak alan niteliğindeki yerlerde 05.05.2016 tarihli bilirkişi raporunda ayrıntılı olarak belirtilen projeye aykırıların mevcut olduğu konusunda aslında taraflar arasında da ihtilaf bulunmadığı, davalıların bu aykırılıkların müteahhit firma tarafından yapılmış olduğu savunmasına dayandıkları, ancak kat maliki olarak mevcut aykırılıklar nedeniyle sorumluluklarının bulunduğu gerekçesiyle bir kısım davalılar vekilinin istinaf başvurusunun esastan reddine karar verilmiştir.
 
@@ -29,6 +31,8 @@ Noterliğinin 30.07.2009 tarihli ve 4583 yevmiye No.lu düzenleme şeklinde muva
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 5. HD 2025/62 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131042100)
 
 Davalı cevap dilekçesinde özetle; bağımsız bölümün onaylı mimari projeye uygun olduğunu, ortak yerlerden olmadığını, dava konusu edilen yerlerin maliki olduğu bağımsız bölüme dahil olduğunu, binanın genel iskân ruhsalı ve yapı kullanma belgesinin bulunduğunu, kat maliklerinin ortak yerlerde kullanma hakkına sahip olduğunu, bu hakkın genel kömürlük, garaj, teras, çamaşırhane ve çamaşır kurutma alanları gibi yerlerdeki ölçüsü, aksine sözleşme olmadıkça, her kat malikine ait arsa payı ile oranlı olduğunu, maliki olduğu bağımsız bölümün işyeri olması nedeni ile bağımsız bölüm ile orantılı olarak ortak yerleri kullanmakta olduğunu, yapı kayıt belgesinin bulunduğunu, davacının davalının maliki olduğu bağımsız bölüm ile ilgili olarak Kanun gereği hakkı olan ortak yerleri kullanmasına engel olduğu için suçlu olduğunu, bu sebeple davacının haksız ve yersiz olarak açmış olduğu davanın reddini talep etmiştir …
 
@@ -42,6 +46,8 @@ Davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul
 
 ## Yargıtay 5. HD 2024/9038 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1120262800)
+
 Davalı vekili cevap dilekçesinde; müvekkilinin evi satın aldığı tarihten itibaren hiçbir değişiklik yapmadığını, müvekkilinin yapı kayıt belgesi aldığını, davacı tarafın dava dilekçesinde belirtilen hususların haricindeki tespitlerinin, iddia ve savunmanın genişletilmesi yasağı kapsamında davaya dahil edilmesine muvafakatlerinin olmadığını, bu davanın Edremit 2. Sulh Hukuk Mahkemesinin 2021/286 Esas sayılı dosyası ile dava açılmasından dolayı kötü niyetle açıldığını, bu nedenlerle haksız ve dayanaksız açılmış davanın reddini istemiştir.
 
 …
@@ -53,6 +59,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile bi
 Davalı vekilinin temyiz itirazlarının reddi ile usul ve kanuna uygun olan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 5. HD 2024/8737 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1119703100)
 
 Davacı vekili dava dilekçesinde; müvekkilinin yöneticisi ve paydaşı bulunduğu Gaziantep ili, ..., ... (Şahintepe) Mahallesi, 233 ada 4 parselde kayıtlı Ada Plaza isimli apartmanın ortak yerlerine davalılarca haksız olarak müdahale edildiğini, bu müdahalenin davalıların bağımsız bölümlerinin iç duvarlarının yıkılması ve ortak alanların kendi bağımsız bölümlerine katılması suretiyle gerçekleştirildiğini, sözlü ve yazılı uyarı yapılmasına rağmen davalılarca uyarıların dikkate alınmadığını, söz konusu ihlallerin dava konusu taşınmazdaki 6, 7, 8, 13, 14 ve 15 nolu bağımsız bölümlerde olduğunu, buralarda keşif yapılması halinde bir çok projeye aykırılık olduğunun da tespit edileceğini, bu nedenlerle davaya konu ortak mülkiyet olan yerlerin eski hale getirilmesini ve davalıların ortak yerlere haksız müdahalesinin önlenmesini talep etmiştir.
 
@@ -70,6 +78,8 @@ Dahili davalı vekilinin temyiz itirazlarının reddi ile usul ve kanuna uygun o
 
 ## Yargıtay 6. HD 2024/4867 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1123070100)
+
 Mahkemece, arsa payı karşılığı inşaat sözleşmesinden kaynaklanan tapu iptal ve tescil davasında verilen ilk kararda; davacının edimini yerine getirdiği, sözleşmenin yürürlükte olduğu, sözleşmeye göre davalının, kaba inşaat tamamlandığında tapunun % 65 oranındaki hisse miktarının davacı adına tescilini sağlamakla yükümlü olduğu, davalının itirazlarını ayrı bir dava ile ileri sürebileceği gerekçesiyle, davanın kabulü ile dava konusu taşınmazdaki davalı hissesinin % 65’ine tekabül eden 325/1254 hisse tapusunun iptali ile davacı adına tapuya tesciline, diğer hisselerin buna göre terakimine karar verilmiştir.
 
 …
@@ -82,6 +92,8 @@ Bu durumda mahkemece iskân ruhsatı yerine alınan yapı kayıt belgesi dikkate
 
 ## Yargıtay 6. HD 2024/1438 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1094540700)
+
 İlk derece mahkemesi kararına karşı davalılar vekilince istinaf yoluna başvurulması üzerine, İzmir Bölge Adliye Mahkemesi 20. Hukuk Dairesi tarafından davalılar vekilin istinaf başvurusunun esastan reddine, eksik harç yönünden ilk derece mahkemesi kararı re'sen kaldırılarak davanın kabulüne karar verilmiştir.
 
 …
@@ -91,6 +103,8 @@ Kamu düzenine aykırılık hallerinin re'sen gözetildiği, istinaf nedenleriyl
 SONUÇ: Yukarıda açıklanan nedenlerle İzmir Bölge Adliye Mahkemesi 20. Hukuk Dairesi kararına ilişkin davalılar vekilinin tüm temyiz sebeplerinin reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 5. HD 2024/705 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1027363700)
 
 Davacı vekili dava dilekçesinde özetle; davacının 3 nolu bağımsız bölümün, davalının da 5 nolu bağımsız bölümün maliki olduğunu ayrıca 1 nolu bağımsız bölümün de maliki olduğunu, burada da davalının oğlu ... oturduğunu, davalının 1 nolu bağımsız bölümün arka bahçesine bakan ortak alana taşacak şekilde ruhsata ve projeye aykırı olarak sundurma yaptığını, bu nedenle apartmanın ortak yeri olan bahçeye sundurma koymak suretiyle bahçeyi kendi bireysel amacı için kullanması şeklindeki davalının müdahalesinin önlenmesine ve giderilmesine karar verilmesini talep etmiştir.
 
@@ -108,9 +122,13 @@ Davalı vekilinin yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kan
 
 ## Yargıtay 3. HD 2024/17 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/991585000)
+
 2797 sayılı Yargıtay Kanunu’nun (2797 sayılı Kanun) 40 ıncı ve Yargıtay İç Yönetmeliği’nin 18 inci maddeleri uyarınca yapılan ön incelemede; dava konusu uyuşmazlığın niteliği ve temyizin kapsamının, kat irtifakına tabi taşınmazda, 3194 sayılı İmar Kanunu'na eklenen geçici 16 ncı maddesinin uygulanması ile ilgili davacı tarafından ödenen yapı kayıt belgesi bedelinin, diğer kat maliki olan davalıdan tahsili istemine ilişkin olduğu anlaşılmıştır.
 
 ## Yargıtay 5. HD 2023/11198 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1011008800)
 
 Davalı vekili cevap dilekçesinde; yapı kayıt belgesinin bulunup bulunmamasının yargılamanın yenilenmesi sebepleri incelendiğinde dosyaya bir katkısı bulunmadığını, mahkemece verilmiş bir projeye aykırılık kararı olduğunu yapı kayıt belgesinin sadece idari yaptırımların önüne geçtiğini dava konusu dosyada bekletici mesele yapılan dosyada da karar verildiği bu sebeple davanın reddine karar verilmesini talep ettiklerini beyan etmiştir.
 
@@ -124,6 +142,8 @@ Yargılamanın yenilenmesini talep eden davacılar vekilinin yerinde görülmeye
 
 ## Yargıtay 5. HD 2023/9999 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/991326700)
+
 Davacı vekili dava dilekçesinde özetle; 634 sayılı Kat Mülkiyeti Kanunu (634 sayılı Kanun) gereği ana taşınmazın acil onarımı için müvekkilince yapılan harcamaların arsa payı oranında giderin yapıldığı tarihten itibaren işleyecek olan faiziyle birlikte davalılardan tahsilini talep etmiştir.
 
 …
@@ -136,6 +156,8 @@ Davacı vekilinin yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kan
 
 ## Yargıtay 5. HD 2023/7719 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/945298900)
+
 Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile yapılan imalatların ana gayrimenkulün mimari projesine aykırı olduğunun tespit edildiği, ortak alana müdahale edildikten sonra imar affı kapsamında yapı kayıt belgesi alınması 634 sayılı Kat Mülkiyeti Kanunu'na (634 sayılı Kanun) aykırılığı ortadan kaldırmadığı, bilirkişi raporunun da denetime elverişli olduğu, İlk Derece Mahkemesince hükme esas alınmasında kanuna aykırı bir yön bulunmadığı anlaşıldığından davalının istinaf başvurusunun esastan reddine karar verilmiştir.
 
 …
@@ -143,6 +165,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile ya
 Davalının yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2023/2602 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/925897300)
 
 Davacı vekili dava dilekçesinde; müvekkilleri ile davalılardan .... San. ve Tic. A.Ş. arasında Zeytinburnu ....
 
@@ -160,6 +184,8 @@ Davalı ... cevap dilekçesinde; davacıların ellerindeki hisselere isabet eden
 
 ## Yargıtay 6. HD 2023/2018 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/922326400)
+
 Davacı vekili dava dilekçesinde özetle; davacı ... ve dava dışı arsa sahipleri ile davalı yüklenici arasında Bornova 4.
 
 …
@@ -176,6 +202,8 @@ Bu durumda, mahkemece Bayraklı Belediye Başkanlığına yeniden müzekkere yaz
 
 ## Yargıtay 3. HD 2023/1420 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/935865300)
+
 Davalı; davacının edimlerini yerine getirmeden talepte bulunmasının haksız olduğunu, daire anahtarlarının haksız olarak ele geçirildiğini ve daire içindeki eksikliklerin birilmesinin bizzat davacı tarafça engellendiğini savunarak davanın reddini istemiştir.
 
 …
@@ -184,6 +212,8 @@ Dairenin 10.10.2022 tarihli ve 2022/4286 E., 2022/7524 K. sayılı ilamıyla, ya
 
 ## Yargıtay 5. HD 2023/1213 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/874321000)
+
 Taraflar arasındaki bağımsız bölümün 634 sayılı Kat Mülkiyeti Kanunu'nun (634 sayılı Kanun) 49 uncu maddesi uyarınca mevcut kat irtifakının terkini ile yapı kayıt belgesine uygun yeni kat irtifakının tesisi içen yetki verilmesi davasında yapılan yargılama sonunda İlk Derece Mahkemesince davanın usulden reddine karar verilmiştir.
 
 …
@@ -191,6 +221,8 @@ Taraflar arasındaki bağımsız bölümün 634 sayılı Kat Mülkiyeti Kanunu'n
 Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usûl ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 5. HD 2021/9366 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/687635500)
 
 Mahkemece, dava konusuna ilişkin 09/11/2018 düzenleme tarihli Yapı Kayıt Belgesi alındığı ve dava konusuz kaldığı gerekçesiyle karar verilmesine yer olmadığına karar verilmiş, davacı vekili kararı temyiz etmiştir.
 
@@ -201,6 +233,8 @@ Anagayrimenkulde kat mülkiyeti kurulu olup, 634 sayılı Kat Mülkiyeti Kanunun
 Davacı vekilinin temyiz itirazlarının kabulü ile HUMK.nun 428.maddesi gereğince hükmün BOZULMASINA …
 
 ## İstanbul BAM 45. HD 2026/126 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190496300)
 
 6100 sayılı Hukuk Muhakemeleri Kanununun 382/1 maddesinde "Çekişmesiz yargı, hukukun, mahkemelerce, aşağıdaki üç ölçütten birine veya birkaçına göre bu yargıya giren işlere uygulanmasıdır..." hükmü ile "ilgililer arasında uyuşmazlık olmayan haller, ilgililerin ileri sürebileceği herhangi bir hakkın bulunmadığı haller ve hakimin re’sen harekete geçtiği haller ... " olmak üzere çekişmesiz yargının genel çerçevesi belirlenerek, mümkün olduğunca çekişmesiz yargı işleri sayılarak belirtilmiştir. Ancak bu sayma sınırlı olmadığından yasa maddesinde sayılmayan fakat çekişmesiz yargı ölçütlerini taşıyan diğer işlerin de çekişmesiz yargı işi olarak kabulü gerekir. Yani, 382. maddede sayılmamakla beraber çekişmesiz yargının ölçütlerinden birini veya birkaçını taşıyan bir iş de çekişmesiz yargı işi olarak değerlendirilmelidir..."şeklindedir.Çevre, Şehircilik ve İklim Değişikliği İstanbul İl Müdürlüğü'nün 23.05.2022 tarihli yazısı:"İlgi dilekçe ile İstanbul İli Sarıyer İlçesi ... Mahallesi ... Ada S1 Parsel için 3194 sayılı İmar Kanununun Geçici 16.
 Maddesi kapsamında ... târafindan alınmış olan Yapı Kayıt Belgelerinin beyan değişikliğinin ... tarafından yapılmâması nedeni ile beyan değişikliği yapmak için iznin tarafınıza verilmesi istenilmektedir.Bu kapsamda İstanbul İli Sarıyer İlçesi ... Mâhallesi ... Ada 51 Parsel için 3194 sayılı İmar Kanununun Geçici 16. Maddesi kapsamında ... tarafından alınmış olan Yapı Kayıt Belgelerinin beyan değişikliği izni sadece Yapı Kayıt Belgesine kendi e-devlet sisteminden başvuru yapan kişi tarafından, Müdürliğümüze ilgili bilgi ve belgeler ile başvurulması halinde verilebilmektedir.
@@ -216,6 +250,8 @@ gerekmiştir.
 İlgili ... vekilinin istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanununun 353/1.b.l bendi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 20. HD 2024/1521 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1072593000)
 
 Davalılar vekili, ...'nın asıl malik olduğunu, davanın ... Kuyumculuk yönünden husumeten reddinin gerektiğini, davacı tarafın taleplerinin ecrimisil olarak değerlendirilmesi halinde 5, haksız fiil olarak değerlendirilmesi halinde 10 yıllık zamanaşımına tabi olduğunu, her halükarda davanın zamanaşımına uğradığını, Ankara 8.
 

@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2009/301 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16843700)
+
 Dosya içeriğinden davacı şirkete ait 776 ada 11 parsel sayılı taşınmaz üzerinde bulunan ve daha önce İşyeri Açma ve Çalışma Ruhsatı verilen binada davacının ruhsatsız olarak dış cephe ve güçlendirme çalışmaları yaptığı, binanın imar planında yolda kalması nedeniyle ruhsatlandırılmasının mümkün olmadığı gerekçesiyle 22.10.2007 tarihinde tutanak düzenlenerek binanın mühürlendiği ve 8.11.2007 günlü encümen kararı ile şirket müdürü davacı H.... A...... E.......na İmar Kanununun 42. maddesi hükmüne göre idari para cezası tahakkuk ettirilerek binanın yıktırılmasına karar verildiği, davacıların bunun üzerine binanın 1950 yılından önce yapılmış olması nedeniyle yasa gereğince ruhsatlı olduğunu öne sürerek Kocaeli İdare Mahkemesinde encümen kararının iptali için dava açtıkları ayrıca binanın yapım yılının tespiti ve sataşmanın giderilmesi istemiyle da görülen davayı açtıkları anlaşılmaktadır.
 
 …

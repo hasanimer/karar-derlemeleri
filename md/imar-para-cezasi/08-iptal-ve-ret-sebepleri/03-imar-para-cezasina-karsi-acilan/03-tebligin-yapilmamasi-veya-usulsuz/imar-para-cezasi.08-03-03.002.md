@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 13. D. 2019/2864 E., 2024/2411 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1167818500)
+
 …
 
 ... İdare Mahkemesi'nce verilen ... tarih ve E:..., K:... sayılı kararda; İstanbul ili, Üsküdar ilçesi, ... Mahallesi, ... pafta, ... ada, ... parselde bulunan toplam 29.735 m² taşınmazın 111,84 m²'lik kısmının davacıların miras bırakanı adına kayıtlı olduğu, 21/02/2008 ve 06/05/2009 tarihlerinde dava dışı ... GYO ile davacılar arasında iki adet gayrimenkul satış vaadi sözleşmesinin imzalandığı, sözleme kapsamında ... GYO tarafından 3.000.000,00-USD'nin ödendiği ancak tapuda devir yapılmadığı gerekçesiyle ödenen 3.000.000,00-USD'nin tahsili için... Anadolu Asliye Hukuk Mahkemesi'nin E:... sayılı dosyasında alacak davası açıldığı, davanın davacılar aleyhine sonuçlandığı, anılan karara karşı temyiz başvurusunda bulunulduğu, temyiz dosyasına sunulmak üzere davacıların vekili tarafından 15/01/2016 tarihli dilekçeyle davalı idareye; ...
@@ -36,6 +38,8 @@ GYO'nun taşınmaz hisseleri için ekspertiz raporu düzenlemeden, rayiç bedel 
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin İdare Mahkemesi kararına yönelik istinaf başvurusunun reddi yolundaki ... Bölge İdare Mahkemesi ... İdari Dava Dairesi'nin ... tarih ve E:..., K:...sayılı temyize konu kararında, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde sayılan bozma nedenlerinden hiçbirisi bulunmadığından, anılan kararın ONANMASINA …
 
 ## Danıştay 13. D. 2019/616 E., 2023/6394 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1051407500)
 
 …
 
@@ -52,6 +56,8 @@ KARŞI TARAFIN SAVUNMASI : Davacı tarafından, dava konusu işlemin usulüne uy
 Dava konusu işlemin iptaline ve … -TL'nin ödeme tarihinden itibaren işleyecek yasal faiziyle birlikte davacıya ödenmesine ilişkin İdare Mahkemesi kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi … İdari Dava Dairesi'nin … tarih ve E:…
 
 ## Danıştay 7. D. 2021/1288 E., 2023/4999 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1040202400)
 
 …
 
@@ -73,6 +79,8 @@ DANIŞTAY TETKİK HÂKİMİ … 'İN DÜŞÜNCESİ : Davalı idare tarafından e
 
 ## Danıştay 7. D. 2021/5098 E., 2023/4267 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1040701100)
+
 …
 
 ... Vergi Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla; ödeme emri içeriği ek tahakkuk ve para cezası kararlarının 7201 sayılı Tebligat Kanunu'nun elektronik tebligata ilişkin hükümleri çerçevesinde davacı şirketin elektronik tebligat adresine tebliğ edilmesi gerekirken, Gelir İdaresi Başkanlığınca tahsis edilen tebligat adresine gönderildiği, usulüne uygun olarak kesinleşmiş bir amme alacağı bulunmadığından düzenlenen ödeme emrinde hukuka uyarlık bulunmadığı gerekçesiyle dava konusu ödeme emrinin iptaline karar verilmiştir.
@@ -90,6 +98,8 @@ DANIŞTAY TETKİK HÂKİMİ …'ÜN DÜŞÜNCESİ : Davalı idare tarafından el
 … Bölge İdare Mahkemesi ... Vergi Dava Dairesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 13. D. 2019/3541 E., 2023/2541 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/989413100)
 
 …
 
@@ -109,6 +119,8 @@ Temyize konu Bölge İdare Mahkemesi kararının, dağıtıcısı dışında aka
 
 ## Danıştay 7. D. 2020/985 E., 2023/1336 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919543400)
+
 Bozma kararı üzerine, davacı adına tescilli beyanname muhteviyatı eşyanın ithalatı ile ilgili olarak açılmış olan ceza davasında ... Ağır Ceza Mahkemesinin ... tarih ve E:... , K:.. sayılı kararıyla, davacı şirketin yetkilisi hakkında beraat kararı verildiği, anılan kararın ... Ceza Dairesinin ... tarih ve E:..., K:... sayılı kararıyla onandığı anlaşıldığından, 4458 sayılı Gümrük Kanunu'nun olay tarihinde yürürlükte bulunan şekliyle 197. maddesinin 4. fıkrasının ve 231. maddesinin uygulanma koşullarının oluşmaması üzerine, dava konusu para cezası kararlarının, beyannamenin tescil edildiği 08/06/2004 tarihinden itibaren üç yıllık zamanaşımı süresi geçirildikten sonra, 06/10/2008 tarihinde davacıya tebliğ edilmesi nedeniyle zaman aşımına uğradığı anlaşılmakla, dava konusu para cezalarının 4458 sayılı Kanun'un 211. maddesi kapsamında geri verilmesi yolundaki başvurunun reddine ilişkin işlemde hukuka uyarlık görülmediği gerekçesiyle dava konusu işlemin iptaline karar verilmiştir.
 
 …
@@ -126,6 +138,8 @@ Bu itibarla, Mahkemece 08/06/2004 tarihli beyanname muhteviyatı eşyaya ilişki
 
 ## Danıştay 13. D. 2019/4067 E., 2022/4076 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/874453700)
+
 …
 
 ... İdare Mahkemesi'nce verilen … tarih ve E:…, K:… sayılı kararda; dava konusu ödeme emrinin dayanağı olan … Tütün San. ve Tic.
@@ -140,11 +154,15 @@ Davanın yukarıda özetlenen gerekçeyle kısmen reddine, kısmen dava konusu i
 
 ## Danıştay 13. D. 2021/247 E., 2022/3837 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/937112000)
+
 Sigortalı olarak çalıştığı, bu işten elde ettiği kazancını değerlendirmek amacıyla kişisel olarak yatırımlar yaptığı, borsayı takip ederek, zaman zaman çeşitli hisse senetlerini alıp sattığı, 07/01/2021 tarih ve 2021/2 sayılı SPK bülteninde dava konusu idarî para cezasının ilan edildiği, ilan metninde idarî para cezasına karşı itirazda bulunulabilecek yer ve başvuru süresinin belirtilmediği, bu durumun Anayasa'nın 40. maddesine aykırı olduğu, 6362 sayılı Kanun'un 105. maddesinin birinci fıkrasında idarî para cezası verilmeden önce ilgiliden savunma alınacağı kuralına yer verilmesine karşın davalı idarece, savunma alınmaksızın ve hiçbir gerekçe gösterilmeksizin dava konusu işlemin tesis edildiği, dava konusu idarî para cezasının üst sınırdan verildiği, davalı idarece hangi gerekçe ile alt sınırdan uzaklaşıldığının açıklanamadığı, 03/01/2019 tarih ve 2019/1 sayılı Kurul Bülteni'nde yayımlanan 6362 sayılı Kanun'da ve Kurul'un yönetmelik ve tebliğlerinde yer alan yeniden değerlemeye tabî tutarların 2019 yılı için tespit edilmesine dair ... tarih ve ... sayılı Kurul kararının kurallar hiyerarşisine aykırı olduğu, 6362 sayılı Kanun'da idarî para cezaları için öngörülen alt ve üst
 sınırların hukukî ve somut bir gerekçeye dayanmaksızın arttırıldığı, bu kararın keyfî olduğu, idarî işlemlerin öngörülebilirliğini ortadan kaldırdığı, dava konusu idarî para cezasının ölçülü olmadığı, ekonomik gücünün dikkate alınmadığı, aynı Kanun maddeleri uyarınca kendisi ile birlikte beş kişi hakkında işlem tesis edildiği; ancak diğer kişilere verilen idarî para cezası miktarlarının farklı olmasının eşitlik ilkesine aykırı olduğu, dava konusu Tebliğ kapsamında pay piyasasının arz ve talebi ile fiyatı hakkında yanıltıcı izlenim uyandırma kastı ile hareket edilmediği, tek amacın kişisel yatırım olduğu, aynı dönemde başka hisse senetlerinin de alınıp satıldığı, alanında uzman bilirkişiler tarafından piyasa bozucu eylemlerin bulunup bulunmadığı yönünde bir değerlendirme yapılmak suretiyle karar verilmesi gerektiği, elde edildiği iddia edilen maddi menfaatin yanlış hesaplandığı, dava konusu Tebliğ kuralının, kanunîlik, hukukî güvenilirlik, öngörülebilirlik ve istikrar ilkelerine aykırı olduğu, 6362 sayılı Kanun'un 104. maddesinde yer alan düzenlemenin, dava konusu Tebliğ ile oldukça genişletildiği, muğlak ve ucu açık bir hâle getirildiği, bu durumun Anayasa'nın 2. ve 7. maddelerine
 aykırı olduğu ileri sürülmektedir.
 
 ## Danıştay 13. D. 2020/212 E., 2022/2792 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/868218900)
 
 …
 
@@ -160,6 +178,8 @@ Davanın reddine ilişkin İdare Mahkemesi kararına yönelik olarak yapılan is
 
 ## Danıştay 13. D. 2016/284 E., 2022/2277 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/809649100)
+
 …
 
 ....
@@ -174,6 +194,8 @@ nedeniyle hukuka uygunluk bulunmadığı sonucuna varılmıştır.
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptali yolundaki ....... İdare Mahkemesi'nin ...tarih ve E:..., K:...sayılı temyize konu kararının yukarıda belirtilen GEREKÇEYLE ONANMASINA …
 
 ## Danıştay 13. D. 2014/204 E., 2019/2764 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579162800)
 
 …
 
@@ -199,6 +221,8 @@ Bu itibarla, idari para cezasının tahsiline yönelik olarak düzenlenen ödeme
 
 ## Danıştay 6. D. 2003/5449 E., 2005/2048 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17328700)
+
 …
 
 .... İdare Mahkemesinin ... günlü, E:..., K:... sayılı kararının usul ve yasaya aykırı olduğu ileri sürülerek bozulması istenilmektedir.
@@ -212,6 +236,8 @@ Bu itibarla, idari para cezasının tahsiline yönelik olarak düzenlenen ödeme
 Açıklanan nedenlerle, .... İdare Mahkemesinin ... günlü, E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2003/5266 E., 2004/120 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18202200)
 
 …
 
@@ -227,6 +253,8 @@ Açıklanan nedenlerle, dava konusu işlemin iptali gerektiğinden ....İdare Ma
 
 ## Danıştay 2. D. 2000/636 E., 2001/1443 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17680800)
+
 …
 
 … İlçesi … Mahallesi, … mevkii … ada ve … parselde bulunan … Otelin 5. ve 6. katlarının ve bahçesinde bulunan restorant olarak kullanılan yapının komşu parsellerden çevre mesafesine uyulmadan ruhsatsız ve kaçak olarak ve restoran inşaatının otelin doğusundaki yola 2.71 m2 tecavüz edilerek yapıldığı, kaçak yapıların yıktırılması ve tecavüzün önlenmesi hususunda 15 nolu parselde bulunan … Apartmanında daire sahibi olanların Belediyeye yaptıkları müracaatların dikkate alınmadığı, Belediye Encümeninin … gün ve … sayılı yıkım ve para cezası kararının mülk sahibine tebliğ edilmediği ve uygulanmadığı dosyada bulunan bilgi ve belgelerden anlaşıldığından …, …, …, … ile …'ın haklarında soruşturma izni verilmesine ilişkin … gün ve … sayılı karara karşı yaptıkları itirazların reddine, dosyanın … Cumhuriyet Başsavcılığına, kararın bir örneğinin bilgi için İçişleri Bakanlığına gönderilmesine 29.5.2001 gününde oyçcokluğu ile karar verildi.
@@ -236,6 +264,8 @@ Açıklanan nedenlerle, dava konusu işlemin iptali gerektiğinden ....İdare Ma
 6 ncı Dairenin, (malsahiplerinin tümüne tespit zabtı ve durdurma emri tebliğ edilmediği hallerde belediyece tebliğat yapılan sahipten dahi para cezası alınamıyacağına) ilişkin bulunan 25/5/1972 günlü ve esas 1971/3915 ve karar 1972/2001 sayılı karariyle (birden ziyade sahibi bulunan gayrimenkullerde kendisine tespit zabtı ve durdurma emri tebliğ edilen sahibin verilen para cezasından gayrimenkuldeki hissesi nisbetinde sorumlu olması gerektiğine) ilişkin 17/5/1972 günlü ve esas 1971/3726 ve karar 1972/1935 sayılı kararı arasında aykırılık bulunduğuna ve içtihadın birleştirilmesi gerektiğine oybirliği ile karar verildikten sonra işin esasına geçildi.
 
 ## Yargıtay HGK 2022/1756 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847719200)
 
 4\.
 
@@ -253,6 +283,8 @@ Bu itibarla takip dosyası ve idari para cezalarına ilişkin evrak getirtilmeli
 Davalı ... vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarı açıklanan nedenlerden dolayı 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 371. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay CGK 2021/663 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/818008300)
 
 Suça sürüklenen çocuk ... hakkında 7201 sayılı Tebligat Kanunu'nun 10. maddesi ile Tebligat Yönetmeliğinin 16. maddesi uyarınca ilk kez ve bilinen en son adresine çıkarılacak tebligatın, normal yoldan (meşruhatsız) şekilde ve CMK'nın 176/2. maddesi gereği "Mazereti olmaksızın duruşmaya gelmediği takdirde zorla getirileceği" yönündeki şerhin yazılması suretiyle çıkartılması gerektiği, tebliğ memurunca yapılacak araştırma sonucu tebligatın yapılmasının neden imkânsız olduğunu tespit eden iade işlemi üzerine bu kez tebliği çıkaran merci tarafından 7201 sayılı Tebligat Kanunu'nun 21. maddesi ile Tebligat Yönetmeliğinin 31. maddesi uyarınca evrakın üzerine "Evrakın, o yerin muhtar veya ihtiyar heyeti azasından birine veyahut zabıta amir veya memurlarına imza mukabilinde teslim edileceği" yönündeki meşruhatın da yazılabilmesinin mümkün olduğu, ancak ... Bölge Adliye Mahkemesi 1.
 Ceza Dairesince suça sürüklenen çocuk ...'a ilk kez çıkartılan ve duruşma gününü bildirir tebliğ evrakı üzerine doğrudan 7201 sayılı Tebligat Kanunu'nun 21/2. maddesine göre "7201 sayılı Tebligat Kanunu'nun 21. maddesine göre muhtara yapılması zorunludur" şeklindeki şerhe yer verilmek suretiyle davetiyenin adı geçen Yönetmeliğin 31. maddesine göre doğrudan muhtara teslim edilmesiyle yapılan tebliğ işleminde usulsüzlüğe sebebiyet verildiği, ayrıca duruşma gününü bildiren aynı tebliğ evrakı üzerine muhatabın "Duruşmaya gelmediği takdirde yokluğunda duruşmaya devam olunacağı" yönündeki ihtarı içeren meşruhatın yazıldığı, tebligatın çıkartıldığı tarihte yürürlükte bulunan 5271 sayılı CMK'nın 195. maddesinde, yalnız veya birlikte adli para cezasını veya müsadereyi gerektiren suçlar için sanık gelmese bile duruşma yapılabileceği ve bu hâllerde sanığa gönderilecek davetiyede gelmese de duruşmanın yapılacağının yazılması gerektiğinin belirtildiği, suça sürüklenen çocuk ...'ın üzerine atılı suçun niteliği gözetildiğinde, tebliğ evrakı üzerinde hatalı bir ihtaratın yapıldığı, dolayısıysa suça sürüklenen çocuğun duruşma gününden usule uygun şekilde haberdar edilmediği, …

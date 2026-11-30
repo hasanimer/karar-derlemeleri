@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2019/9000 E., 2020/10044 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/628607400)
+
 …
 
 ... İli, ... İlçesi, ... Mahallesi, ... pafta, ... parsel sayılı taşınmaz üzerinde ruhsata aykırı ilaveler yapıldığından bahisle, 3194 sayılı İmar Kanununun 42. maddesi uyarınca para cezası verilmesine ilişkin 14/04/2011 tarih ve 294 sayılı ... Belediye Encümeni kararının iptali istenilmiştir.
@@ -46,6 +48,8 @@ Bu durumda, 3194 sayılı Kanunun 42. maddesinin 2. fıkrasının (a) bendi uyar
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptali yolundaki .... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı temyize konu kararının 3194 sayılı Kanunun 42. maddesinin 2. fıkrasının (a) bendi uyarınca hesaplanan temel para cezasına, aynı fıkranın (c) bendinin 13. alt bent uyarınca artırım uygulanmasına ilişkin kısmının ONANMASINA …
 
 ## Danıştay 6. D. 2019/8586 E., 2020/9479 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/627614700)
 
 …
 
@@ -75,6 +79,8 @@ Davanın yukarıda özetlenen gerekçeyle kısmen karar verilmesine yer olmadı�
 
 ## Danıştay 6. D. 2019/9556 E., 2020/8933 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/621110600)
+
 …
 
 … İli, … İlçesi, … Mahallesi, … ada, … parsel ve … parsel sayılı taşınmazlar üzerinde bulunan binalarda, ruhsat ve eki mimari projesine aykırı imalat yapıldığından bahisle, 3194 sayılı Kanunun 42. maddesi uyarınca 272.584,58 TL para cezası verilmesine ilişkin … Belediye Encümeninin 03/09/2014 günlü, 580 sayılı kararının iptali istenilmiştir.
@@ -97,6 +103,8 @@ Yukarıda özetlenen gerekçeyle kısmen davanın reddi, kısmen dava konusu iş
 
 ## Danıştay 6. D. 2019/4346 E., 2020/7504 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/782618200)
+
 Ankara İli, Çankaya İlçesi, …Mahallesi, …sayılı parselde ruhsatsız yapı yapıldığından bahisle 3194 sayılı İmar Kanununun 32. maddesi uyarınca yapının yıkımına ve yıkım masraflarının davacıdan tahsiline ilişkin …tarih ve …sayılı Çankaya Belediye Encümeni kararı ile aynı Kanunun 42. maddesi uyarınca 5.614,29-TL para cezası verilmesine ilişkin Çankaya Belediye Encümeninin …tarih ve …sayılı kararının iptali iptali istenilmiştir.
 
 …
@@ -114,6 +122,8 @@ Bu durumda; dava konusu para cezası hakkında anılan temel para cezası ve art
 Yukarıda özetlenen gerekçeyle davanın kısmen reddine, kısmen işlemin iptaline ilişkin temyize konu …İdare Mahkemesinin …tarih ve E:…
 
 ## Danıştay 7. D. 2018/2419 E., 2020/5003 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/637477400)
 
 Davacı adına tescilli 03/12/2009 tarih ve 210399 sayılı beyannameyle 28/08/2009 tarih ve 2009/D1-03940 sayılı dahilde işleme izin belgesi kapsamında geçici olarak ithal edilen eşyaya ilişkin olarak, ihraca ilişkin belgelerin gerçeği yansıtmadığının tespit edilmesi üzerine, anılan eşyaya isabet eden gümrük ve katma değer vergileri ve dampinge karşı vergi ile hesaplanan faizin, kaynak kullanımını destekleme fonu payı ile fon payı üzerinden hesaplanan cezai faizin ve gümrük ve katma değer vergileri üzerinden, 4458 sayılı Gümrük Kanunu'nun 238. maddesi uyarınca karara bağlanan para cezasının tahsili amacıyla düzenlenen ödeme emrinin iptali istemiyle dava açılmıştır.
 
@@ -137,6 +147,8 @@ Temyiz isteminin kısmen de kabulüne ve Mahkeme kararının, ödeme emrinin cez
 
 ## Danıştay 7. D. 2016/4809 E., 2020/4149 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/628413800)
+
 …
 
 … Hareket Sistemleri Ticaret Limited Şirketi adına 2007 yılında tescilli muhtelif tarih ve sayılı 124 adet serbest dolaşıma giriş beyannamesi muhteviyatı eşyaların kıymetinin eksik beyan edildiğinden bahisle gümrük müşavirliği şirketi adına tahakkuk ettirilen kaynak kullanımını destekleme fonu payı nedeniyle hesaplanan cezai faiz ile katma değer vergisi ve kaynak kullanımını destekleme fonu payının matraha eklenmesi suretiyle ek olarak tahakkuk ettirilen katma değer vergisi üzerinden hesaplanarak karara bağlanan para cezasına vaki itirazın reddine dair işlemin iptali istemiyle dava açılmıştır.
@@ -155,6 +167,8 @@ Kararın, davanın reddine ilişkin hüküm fıkrasına yönelik davacının TEM
 
 ## Danıştay 14. D. 2015/5294 E., 2017/519 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/342514500)
+
 …
 
 ... 2. İdare Mahkemesinin ... günlü, ... sayılı kararının; taraflarca aleyhlerine olan kısımlarının; usul ve yasaya uygun olmadığı ileri sürülerek bozulması istenilmektedir.
@@ -168,6 +182,8 @@ Dava; ... İli, ... İlçesi, ... Mahallesi, ... ada, ... parselde bulunan ... n
 Açıklanan nedenlerle; ... 2. İdare Mahkemesinin ... günlü, ... sayılı kararının yıkıma ilişkin kısmının ONANMASINA …
 
 ## Danıştay 14. D. 2014/44 E., 2015/7355 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107920400)
 
 …
 
@@ -189,6 +205,8 @@ Uyuşmazlıkta; davacı tarafa ait temyiz dilekçesi incelendiğinde, ...1. İda
 
 ## Danıştay 14. D. 2012/3665 E., 2014/1593 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/94441200)
+
 …
 
 … İdare Mahkemesi'nin … günlü, E:…, K:… sayılı kararının; usul ve yasaya uygun olmadığı ileri sürülerek bozulması istenilmektedir.
@@ -201,6 +219,8 @@ Açıklanan nedenlerle; … İdare Mahkemesi'nin … günlü, E:…, K:… sayı
 
 ## Yargıtay CGK 2022/273 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/807540800)
+
 Muratlı Asliye Ceza Mahkemesi ise 11.12.2018 tarih ve 339-575 sayı ile; "6136 sayılı Kanun'un 13/4. maddesinin 02.12.2016 tarihli, 6763 sayılı Kanun kapsamında TCK'nın 75. maddesi gereğince önödemeye tabi tutulduğu, TCK'nın 7. maddesi gereğince lehe aleyhe kanun değerlendirilmesi yapıldığında 6763 sayılı Kanun ile değişik TCK'nın 75. maddesinin sanık lehine olduğu ve lehe aleyhe kanun değerlendirilmesinin kül hâlinde uygulanması gerekmektedir. Yine TCK'nın 75. maddesi gereğince önödemeye esas miktarın hapis cezasının gün karşılığının hesaplanmasının 30 TL üzerinden hesaplanması öngördüğü hususu da nazara alınarak; TCK'nın 7, yerleşik Bölge Adliye Mahkemesi kararları ve ... Bölge Adliye Mahkemesi 14.
 Ceza Dairesinin 2018/921 esas, 2018/2146 karar, 11.10.2018 tarihli kararında da belirtildiği üzere '6136 sayılı Yasa'nın 13/4. madde ve fıkrası suçunun ise 02.12.2016 tarihinde yürürlüğe giren 6763 sayılı Yasa'nın 12. maddesi ile değişik 5237 sayılı TCK'nın 75. maddesi uyarınca önödeme kapsamına alındığının anlaşılması ve sanık hakkında bu suçtan önödeme teklifi yapıldığına ilişkin belgeye dosya arasında rastlanılmaması karşısında; denetime olanak sağlanması açısından yapıldı ise sözü edilen önödeme teklifine ilişkin belge ile var ise ödeme makbuzu temin edilip dosyasına konulduktan, önödeme teklifinin yapılmaması hâlinde ise, sanık hakkında 6136 sayılı Yasa'nın 13/4. maddesinde belirtilen hapis cezasının alt sınırı olan 1 ay hapis karşılığı 30 gün için 5237 sayılı TCK'nın 75/1-b maddesi gereğince 30 TL'den ve 5 gün adli para cezası için 20 TL'den hesaplanarak 1.000 TL adli para cezası ile 1 adet tebligat gideri olan 10 TL yargılama gideri toplamı 1.010 TL'yi tebliğ tarihinden itibaren 10 gün içerisinde ...
 Hazinesi veznesine yatırarak ödendiğine dair makbuzu ibraz etmesi hâlinde hakkında açılan kamu davasının 5237 sayılı TCK'nın 75. maddesi gereğince düşürülmesine karar verileceği,' öngörüldüğü bu kapsamda sanık hakkında 6136 sayılı Yasa'nın 13/4. maddesinde belirtilen hapis cezasının alt sınırı olan 1 ay hapis karşılığı 30 gün için 5237 sayılı TCK'nın 75/1-b maddesi gereğince 30 TL'den ve 5 gün adli para cezası için 20 TL den hesaplanarak 1.000 TL adli para cezası ve 85,85 TL tebligat gideri olmak üzere 1.085,85 TL ' yi içerir önödeme ihtaratının sanığa gönderilmiş olmasına rağmen söz konusu miktarı ödememiş olduğu anlaşıldığından sanık hakkında verilen...Asliye Ceza Mahkemesinin 05.12.2017 tarihli 2017/140 esas, 2017/434 karar sayılı kararının usul ve yasaya uygun olması sebebiyle mezkur kararda direnilmesi" şeklindeki gerekçe ile bozma kararına direnerek önceki hüküm gibi sanığın mahkûmiyetine karar vermiştir.
@@ -211,6 +231,8 @@ Direnme kararına konu bu hükmün de sanık tarafından temyiz edilmesi üzerin
 Usul ve yasaya uygun bulunan...Asliye Ceza Mahkemesinin 11.12.2018 tarihli ve 339-575 sayılı direnme kararına konu mahkûmiyet hükmünün ONANMASINA …
 
 ## Yargıtay CGK 2022/53 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/753040100)
 
 …
 
@@ -224,6 +246,8 @@ Zira para cezası belirlenirken ödemelerden sonra kalan miktarın üç katında
 Yerel Mahkemenin direnme kararına konu hükmünün, toplam banka zararı olan 701.016.00 TL’den sanık tarafından kovuşturma sona erene kadar ödenmiş olan toplam miktarın mahsubundan sonra kalan 544.481.32 TL’nin üç katından az bulunan sonuç adli para cezasının nitelikli zimmete konu net banka zararının 3 katına çıkartılması ve bankanın uğradığı net zararın sanık tarafından giderilmesine hükmolunması ile yetinilmesi gerekirken yazılı şekilde fazla ceza tayin edilmesi ile net banka zararına faiz işletilmesi isabetsizliklerinden BOZULMASINA …
 
 ## Yargıtay CGK 2021/576 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/736440400)
 
 Sanık hakkında TCK'nın 245/2. maddesi uyarınca alt ve üst sınırlar arasında temel ceza belirlenip bu miktar üzerinden artırım ve indirimlerin yapılması gerektiği gözetilmeden, hapis cezası yanında hükmolunacak adli para cezasına esas tam gün sayısının belirlenmemesi suretiyle TCK'nın 61/1. maddesine aykırı davranılması, …
 

@@ -27,6 +27,8 @@ Somut olayda davalı ... şirketi davaya konu çekin lehtarı olduğu, davacın�
 
 ## Erzurum BAM 3. HD 2026/742 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207605100)
+
 Davalı cevap dilekçesi sunmamıştır.
 
 …
@@ -43,6 +45,8 @@ Dosyadaki belgelere, kararın dayandığı delillerle, usul ve yasaya uygun gere
 İlk derece mahkemesinin hükmü usul ve esas yönünden hukuka uygun bulunduğundan davacı vekilinin istinaf kanun yolu başvurusunun 6100 sayılı HMK'nın 353/(1)-b-1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 22. HD 2026/610 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206872500)
 
 Davalı ... İnş. … Ltd.Şti davaya cevap vermemiştir.
 
@@ -71,6 +75,8 @@ Davacı ve davalı vekillerinin istinaf başvurularının HMK'nın 353(1)b-1 mad
 
 ## Ankara BAM 22. HD 2026/572 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208103200)
+
 Mahkemece toplanan deliller ve benimsenen bilirkişi raporu doğrultusunda; asıl davaya konu değerlendirmede, asıl davaya konu ... Siteler Şubesi'nin 11/04/2019 keşide tarihli keşidecisi davacı, lehtarının ise ...
 
 …
@@ -79,6 +85,8 @@ Dosya kapsamı ile davaya konu çeklerin üzerindeki keşide tarihindeki düzelt
 Taraflar arasında temel ilişki bulunmaması halinde ise çeke ciro yolu ile hamil, dava tarihinde yürürlükte bulunan 6102 sayılı TTK'nun 818/1.-m maddesi yollaması ile çeklerde de uygulanan aynı kanunun 732. maddesine dayalı sebepsiz zenginleşme nedeniyle alacak talebinde bulunabilecektir. Somut olayın değerlendirilmesine gelince; davalı, çeke ciro yoluyla hamil olduğundan anılan yasa hükmü uyarınca sebepsiz zenginleşme hükümleri çerçevesinde davacı keşideciden alacak talebinde bulunabilir. Böyle bir durumda sebepsiz zenginleşmediğinin keşideci tarafından kanıtlanması gerekir.
 
 ## Sakarya BAM 7. HD 2026/543 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202309000)
 
 Davalı vekili cevap dilekçesinde özetle; müvekkilinin Körfez'de faaliyet gösteren yıllar önce kurulmuş ve araç ve gayrimenkulleri olan, iş hacmi yüksek ve borcu olmayan bir şirket olduğunu, davacı tarafından açılan haksız takipler dışında hiçbir takipleri olmadığını, borca batık olmadıklarını, ancak takibe konu edilen çekin çek vasfında olmadığını, çekte ciro silsilesinin eksik olduğunu beyan ederek davanın reddini talep etmiştir.
 
@@ -98,6 +106,8 @@ Dava ve takip konusu çekin bankaya ibraz edilmediği ve kambiyo senedi vasfın�
 788/1 hükmü uyarınca, emre yazılı veya belirli bir kimse lehine düzenlenen çekin, ciro ve teslim yolu ile devredilebileceği, yukarıda detaylandırıldığı üzere davacının düzgün ciro silsilesine göre yetkili (meşru) hâmil olduğunun ispatlandığı, bu durumda davalı borçlunun TTK’nun 732.maddesi uyarınca sebepsiz zenginleşmediğini dosya kapsamıyla ispat etmesinin gerektiği, ancak dosyaya buna ilişkin bir delil sunamadığı, yine istinaf dilekçesinde çek bedelini elden lehtara ödediğini iddia etmiş ise de, anılan hususun ilk derece mahkemesinde ileri sürülmediği anlaşılmakta ise de, Yargıtay Hukuk Genel Kurulu 24.02.2016 Tarih, 2014/22-735 Esas, 2016/166 Karar sayılı ilamında belirtildiği üzere, borcu söndüren belgenin her aşamada sunulabileceği, ancak davalının bu yönde bir ödeme belgesi de sunmadığı anlaşıldığından davalının üzerine düşen ispat yükünü yerine getiremediği anlaşılmakla mahkemece davanın kabulüne karar verilmesi isabetlidir.
 
 ## İzmir BAM 13. HD 2026/534 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200776700)
 
 Davalı ... vekili cevap dilekçesi ve duruşmalarda özetle; davacı tarafın iddialarını kabul etmenin mümkün olmadığını, zira davacının, davalıya ait gübre bayisinde üretici firmanın lisanslı ve tescilli, kısacası Gıda, Tarım ve Hayvancılık Bakanlığı'nın yönetmeliklerine uygun olarak satışa hazırlanmış olan ürünün satışını gerçekleştirdiğini, söz konusu içerik analizlerindeki yanlışlık ya da eksiklikten davalının Gübrelerin piyasa gözetimi ve denetimi yönetmeliğinin 7.
 
@@ -141,6 +151,8 @@ Bu değerlendirmeler ile dava konusu uyuşmazlığa ilişkin yasal düzenlemeler
 
 ## İstanbul BAM 43. HD 2026/479 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206921600)
+
 TTK'nın 788/1. maddesinde, açıkça “emre yazılı” kaydıyla veya bu kayıt olmadan belirli bir kişi lehine ödenmesi şart kılınan bir çekin, ciro ve zilyetliğin geçirilmesiyle devredilebileceği, TTK'nın 790. maddesinde ise, cirosu kabil bir çeki elinde bulunduran kişinin, son ciro beyaz ciro olsa bile, kendi hakkı müteselsil ve birbirine bağlı cirolardan anlaşıldığı takdirde yetkili hamil sayılacağı düzenlenmiştir. Ayrıca çizilmiş cirolar yazılmamış hükmündedir. Bir beyaz ciroyu diğer bir ciro izlerse, bu son ciroyu imzalayan kişi çeki beyaz ciro ile iktisap etmiş sayılır.Dava konusu çek üzerinde yapılan incelemede ciro silsilesinin görünürde düzgün olup, şeklen çeki elinde bulunduran kişinin hamil sıfatını ispat eder nitelikte olduğu kabul edilmiştir.
 Ciro silsilesinde bir kopukluk söz konusu olmadığından hamil senedin illetten mücerret olması ilkesinden yararlanır.Kanunda aksine özel bir düzenleme olmadıkça; taraflardan her biri, hakkını dayandırdığı olguların varlığını ispatla yükümlü (TMK 6), diğer bir ifadeyle, iddia edilen vakıaya bağlanan hukuki sonuçtan kendi lehine hak çıkaran taraf ispat yükü altında (HMK 190) olup, bu temel kuralların da sonucu olarak herkes iddiasını ispat etmekle yükümlüdür.Davalı ... işiyle iştigal etmekte ve dava konusu çeki ... işlemi nedeniyle elinde bulundurmaktadır. Mahkemece ... şirketi hakkında; çekin keşide tarihinin 30/10/2018 olduğu kabulünden hareketle süresinde ibraz edilmediği, kambiyo vasfını yitirdiği, bu durumda davalının sadece keşideciden TTK 732 kapsamında ve doğrudan ilişkisi bulunan ... müşterisi ...'dan asıl ilişkiye dayalı talepte bulunabileceği, cirantaya başvuru hakkının bulunmadığı, tahsilatının sebepsiz zenginleşme olduğu gerekçesiyle bu davalı yönünden davanın kabulüne karar verilmiştir.Davalı ... şirketinin davaya konu çeki davalı ...'dan 26/11/2018 tarihli ... sözleşmesiyle temlik aldığı anlaşılmaktadır.
 
@@ -152,6 +164,8 @@ Bu nedenle, somut uyuşmazlığın, TTK'nın kambiyo senetlerine ilişkin genel 
 Davalı ... A.Ş. vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2026/309 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195744200)
 
 Davacı vekili dava dilekçesinde özetle; davalının İstanbul Anadolu 16. İcra Müdürlüğü'nün ... esas sayılı kambiyo takibine konu 20/01/2015 vade tarihli, 15/11/2014 (tahrifatlı) tanzim tarihli, 45.000 TL bedelli senedin haksız ve hukuka aykırı bir şekilde tüm fer'ileri ile birlikte ödenmesini talep ettiğini, müvekkilinin davalı ...'a herhangi bir borcu bulunmadığını, bu hususta tarafların arabuluculuğa başvurulmuş olup anlaşma sağlanamadığını belirterek, takibin iptaline, müvekkilinin takip konusu yapılan 15/11/2014 tanzim(tahrifatlı), 10/01/2015 vade tarihli ve 45.000,00 TL bedelli bonodan dolayı davalıya borçlu olmadığının tespitine, müvekkilinin henüz takibe konu edilmeyen bila tarihli 50.000 TL değerindeki bonodan dolayı davalıya borçlu olmadığının tespitine karar verilmesini talep etmiştir.
 
@@ -165,6 +179,8 @@ Böylece zamanaşımına uğramış bononun aralarında temel ilişki bulunmayan
 Dava konusu olup takibe konu edilmediği ve bila tarihli olduğu ileri sürülen bono yönünden ise davacının keşideci, davalının hamil olduğunu gösterir ispata elverişli delil bulunmadığından işbu bonoya yönelik istemin reddine karar verilmesi gerektiği anlaşılmıştır. Tüm bu nedenlerle istinaf edenin sıfatı ile HMK'nın 355. maddesi gereğince istinaf sebepleriyle sınırlı olarak yapılan inceleme sonucunda davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b/2 maddesi gereğince kısmen kabulüne, mahkeme kararının kaldırılmasına, '' Davanın kısmen kabulüne, İstanbul Anadolu 16. İcra Müdürlüğünün ... esas numaralı takip dosyasına dayanak 15/11/2014 düzenlenme tarihli, 10/01/2015 ödeme tarihli, 45.000-TL bedelli senet nedeni ile davacının davalıya borçlu olmadığının tespitine, takibe konu edilmediği ve bila tarihli olduğu iddia edilen bono yönünden istemin reddine'' karar verilmesi gerektiği kanaat ve sonucuna varılarak aşağıdaki hüküm kurulmuştur.
 
 ## İstanbul BAM 44. HD 2026/278 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194515900)
 
 Davalı vekili cevap dilekçesinde özetle; İİK.md.72 metni açık olup; İstirdat Davası ancak dosya borçlusu tarafından açılabileceğini, davacı taraf, davasını ve istirdat talebini ''dosya borçlusuyla ilgisinin olmadığı ve haczedilen malların kendisine ait olduğu'' iddialarına dayandırdığını, haciz işleminin yapılmasını gerektiren haklı sebepler söz konusu olup; haciz işleminin borçluyla hiçbir ilgisi olmayan alelade bir adreste yapılmadığı Haciz Tutanaklarındaki somut durumlarla sabit olduğunu, alacaklının gerçek bir borca dayanan alacağını tahsil ettiği ve bu tahsilatı İİK'nın ve TTK'nın kendisine tanıdığı talep ve müracaat haklarını kullanarak ve Mahkeme Kararına dayanarak sağladığı ve dolayısıyla istirdata konu paranın sebepsiz yere tahsil edilmediği ve alacaklının sebepsiz zenginleşmesinin söz konusu olmadığı ortada olduğunu, açılan davanın esas açısından da hukuki dayanağı bulunmadığını belirterek davanın reddini, talep etmiştir.
 
@@ -182,6 +198,8 @@ Toplanan delillere göre ,davacı ile takip borçlusu şirketin faaliyet adresle
 Usûl ve yasaya uygun İstanbul 18. Asliye Ticaret Mahkemesi'nin 23/06/2023 tarih ve 2020/596 E. 2023/527 K. sayılı kararına karşı davalı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2026/259 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196136400)
 
 Davalı ... ... A.Ş.vekili cevap dilekçesinde özetle; Davalı şirketin işbu davaya konu, 21/07/2012 keşide tarihli, davacılardan ...... .Ltd.Şti. keşideli ve 16.800,00.-TL bedelli çeki , diğer davalı, ... ...
 

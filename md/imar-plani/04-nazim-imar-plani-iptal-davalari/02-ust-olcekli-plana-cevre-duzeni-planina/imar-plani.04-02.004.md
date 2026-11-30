@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2021/6833 E., 2025/2337 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161824800)
+
 Aydın-Muğla-Denizli Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planının usule ve mevzuata uygun olmadığı, Mülga Çevre Düzeni Planlarına Dair Yönetmelik'te 1/50.000 ve 1/100.000'de “Doğal Karakteri Korunacak Alanlar” gösterimlerine yer verildiği, oysa ki ilan edilen çevre düzeni planında “Doğal ve Ekolojik Yapısı Korunacak Alan” denildiği anılan gösterimin Yönetmelikte bulunmadığı, mevzuat dışına çıkılarak üretildiği, dava dilekçesi ekinde sunulan uzman görüşünde belirtildiği üzere alanın Ege Bölgesi Bodrum Yarımadası Önemli Doğa Alanı (ÖDA NO: ...) sınırları içinde olmadığı, önemli doğa alanının sınırları içinde yer almış olsa dahi, önemli doğa alanının Türkiye için ulusal veya uluslararası ölçekte yasal bir bağlayıcılığı olmaması nedeni ile ilgili karara yasal bir dayanak olarak sunulmasının açıkça hukuka aykırı olduğu, alanın hali hazırda 3. derece doğal sit alanı stalüsünde olduğu, plan kararı ile bu statünün üzerinde, bu statüyü geçersiz kılacak bir koruma kararı getirilmesinin bu kararın da bilimsel yöntemlerle değil şehir ve bölge plancılarının teklifi ile onay mercilerinin inisiyatifi ile alınmış olmasının şehircilik ilkeleri ve planlama esaslarına aykırı olduğu, alanın
 bilimsel ve ekolojik çalışmalar yapılmadan “Doğal ve Ekolojik Yapısı Korunacak Alan” kararıyla yapılaşmaya tamamen kapatıldığı, dava dilekçesi ekinde bilimsel değerlendirme raporunda da görüleceği üzere davaya konu alanın, tür kompozisyonu ve habitat durumu, ulusal ve uluslararası ekolojik kriterler açısından “Doğal ve Ekolojik Yapısı Korunacak Alan” özelliği göstermediği ve alanla ilgili herhangi bilimsel ekolojik bir çalışma yapılmadan ve doğal değerleri ortaya konulmadarı (nesli tehlike altında, endemik, nadir türlerin varlığı) “Doğal ve Ekolojik Yapısı Korunacak Alan” olarak ilan edilerek mülkiyet hakkının kısıtlandığından dava konusu çevre düzeni planının taşınmazları yönünden iptali gerektiği ileri sürülmüştür.
 
@@ -39,6 +41,8 @@ oluşabilecek nüfus ve yapı yoğunluğunun aşırı ısınmaya sebep olacağı
 
 ## Danıştay 6. D. 2020/8127 E., 2025/2334 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161818900)
+
 Dava konusu parselin bir kısmının da içinde yer aldığı bölgenin korunan alanlardan olan doğal ve ekolojik yapısı korunacak alanda yer alacak şekilde plan paftasına dahil edilerek hazırlandığı, 200m kotunun altında yer aldığı için zaten doğal ve ekolojik yapısı korunacak alan özelliklerini taşımadığı, doğal ve ekolojik yapısı korunacak alanın parselin nokta büyüklüğünde yer aldığı üst ölçekli plan olan 1/100.000 ölçekli planda davaya konu parseli de kapsaması durumunun planı şehircilik esasları, planlama ilkeleri ve kamu yararına aykırı hale getireceği bu nedenlerle dava konusu 1/100.000 ölçekli çevre düzeni planının uyuşmazlık konusu taşınmaz yönünden iptaline karar verilmesi gerektiği ileri sürülmektedir.
 
 …
@@ -53,6 +57,8 @@ tarihlerde yapılan plan değişikliği ve revizyonları ile anılan plan karar�
 •Muğla Büyükşehir Belediye Meclisi’nce onaylanan 1/25.000 ölçekli Nazım İmar Planının üst ölçekli çevre düzeni planının genel ilke, hedef ve kararlarına uygun olarak hazırlandığı ve taşınmazın bu plandaki kullanım kararının üst ölçekli ÇDP’ye aykırılık teşkil etmediği, 1/25.000 ölçekli Nazım İmar Planda, heyetimiz tarafından yapılan incelemelerde de dava konusu taşınmazın "Doğal ve Ekolojik Yapısı Korunacak Alan”, “Arkeolojik Sit Alanı” ve “Kentsel Gelişme Alanı” lejantları kapsamında kaldığı, aynı zamanda “Önemli Doğa Alanı” olarak tanımlı bölge içinde kaldığı, ancak üst ölçekli planın ölçeği gereği taşınmazın yerinin net olarak gösterilmesinin mümkün olmadığı, davalı idarenin savunmalarında da görüldüğü üzere taşınmazın yerinin ve hangi alan kullanımında kaldığının “yaklaşık” olarak belirtildiği, …
 
 ## Danıştay 6. D. 2023/7689 E., 2025/2148 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161615800)
 
 Davacının hissedarı olduğu İstanbul ili, Başakşehir ilçesi, ... Mahallesi, ... ada, ... sayılı parseli kapsayan alanda Başakşehir Belediye Meclisinin ... tarihli ve ... sayılı kararı ile kabul edilip İstanbul Büyükşehir Belediye Meclisinin ... tarihli ve ... sayılı kararı ile onaylanan 1/1000 ölçekli Altınşehir-Güvercintepe Bölgesi Uygulama İmar Planının iptali istemiyle açılmıştır.
 
@@ -84,6 +90,8 @@ Uygulama imar planlarının nazım imar planına dayanılarak ve anılan plana u
 
 ## Danıştay 6. D. 2021/7391 E., 2025/2010 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1165498000)
+
 Antalya ili, Kumluca ilçesi, ... Mevkii, ... pafta, ... ada, ... parsel sayılı taşınmaza ilişkin 10.06.2015 tarihli çaplı imar durum belgesinde yapılaşma koşulları arasında yer alan emsal oranının ve yapı yapabilmek için parselin imar planında kamu alanına isabet eden kısımlarının kamuya terk edilmesi şartının, Mavikent Belediye Meclisinin ... tarih ve ... sayılı kararıyla onaylanan 1/1000 ölçekli uygulama imar planı revizyonunun ve Çevre, Şehircilik ve İklim Değişikliği Bakanlığının ... tarihli, ... sayılı işlemiyle onaylanan Mavikent 1/25000 ölçekli Çevre Düzeni Planının ... sayılı plan hükmünün hükmünün iptalleri istenilmiştir.
 
 …
@@ -102,6 +110,8 @@ Davanın yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına y�
 
 ## Danıştay İdare Dava Daireleri Kurulu 2025/2533 E., 2025/1892 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190135000)
+
 İzmir ili, Seferihisar ilçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmaza yönelik olarak Özelleştirme İdaresi Başkanlığı tarafından hazırlanan ve 02/06/2022 tarih ve 5643 sayılı Cumhurbaşkanı Kararı ile onaylanan 1/5000 ölçekli nazım imar planı değişikliği ve 1/1000 ölçekli uygulama imar planı değişikliğinin iptali istenilmiştir.
 
 …
@@ -113,6 +123,8 @@ Bu durumda, dava konusu 1/1000 ölçekli uygulama imar planında gösterilen 15 
 Daire kararının, 1/5000 ölçekli nazım imar planı ve 1/1000 ölçekli uygulama imar planı ile getirilen ticaret alanı fonksiyonunun iptaline ilişkin kısmının BOZULMASINA …
 
 ## Danıştay 6. D. 2023/2146 E., 2025/1713 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161539100)
 
 Davacılar tarafından, Antalya ili, Alanya ilçesi, ... Mahallesi ... ada ... parsel sayılı taşınmaza ilişkin olarak yapılan 1/25.000 ölçekli Doğu Antalya Çevre Düzeni Planı, 1/5.000 ölçekli nazım imar planı, 1/1.000 ölçekli uygulama imar plan değişikliği talebinin reddine ilişkin ... tarih E... sayılı Kültür ve Turizm Bakanlığı Yatırım ve İşletmeler Genel Müdürlüğü işleminin iptaline karar verilmesi istenilmiştir.
 
@@ -170,6 +182,8 @@ Dolayısıyla, çevre düzeni planında belirlenen arazi kullanım kararları, n
 Dava konusu planın iptali istenilen diğer kısımlarına yönelik DAVANIN REDDİNE …
 
 ## Danıştay 6. D. 2024/1212 E., 2025/1121 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152838200)
 
 Gaziantep ili, Nurdağı ilçesi, ..., ...mevki, ... parsel sayılı taşınmazı kapsayan alanda Nurdağı Belediye Meclisi'nin ... tarih ve ... sayılı kararı ile kabul edilerek Gaziantep Büyükşehir Belediye Meclisi'nin ... tarih ve ... sayılı kararı ile onaylanan 1/1000 ölçekli ilave ve revizyon uygulama imar planına karşı yapılan itirazın reddine ilişkin Nurdağı Belediye Meclisi'nin... tarih ve ... sayılı işlemi ile bu kararın onaylanmasına dair Gaziantep Büyükşehir Belediye Meclisi'nin ... tarih ve ... sayılı kararının iptali istenilmiştir.
 

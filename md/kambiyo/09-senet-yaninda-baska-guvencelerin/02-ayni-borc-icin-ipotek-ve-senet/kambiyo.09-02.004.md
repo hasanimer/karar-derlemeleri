@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 44. HD 2022/1525 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/824308400)
+
 Adi ortaklığın tüzelkişiliği olmadığını, ortaklık adına açılan davaların ortaklar tarafından birlikte açılması gerektiğini, bu sebeple eldeki davanın husumet sebebiyle reddedilmesi gerektiğini, Dava konusu senedin bir teminat senedi olmadığını, adi ortaklığın müvekkiline olan borcuna karşılık verilen bir borç senedi olduğunu, adi ortaklığın ortaklarının 503.245,00 TL'den kendi malvarlıkları ile sorumlu olduğunu, ortakların ortaklığın borçlarından müteselsil sorumlu olduğunu, alacaklının ortaklardan herhangi birinden alacağın tamamını tahsil etme hakkına sahip olduğunu, Müvekkilinin, adi ortaklığın kullandığı krediler sebebiyle gayrimenkulleri üzerindeki ipoteklerin kaldırılması amacıyla 503.245.00 TL ana para, 203.164,20 TL 17.12.2016 ile 30.07.2018 arası işlemiş faiz ve 110.000,00 TL 03.08.2015 ile 17.12.2016 arasında işlemiş faiz olmak üzere toplam 816.409,20 TL'nin ... tarafından ödendiğini, Geç ödeme yapılması sebebi ile ödemek zorunda kalınan faiz ve elde edilemeyen munzam zararların hesaplanması gerektiğini, bu sebeplerle dosyanın bilirkişiye sevk edilmesi gerektiğini beyan ederek, Mahkemece verilen kararın kaldırılmasına karar verilmesini talep etmiştir.İnceleme, 6100 sayılı
 Hukuk Muhakemeleri Kanunu'nun(HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır. Dava, kambiyo senedinden kaynaklı menfi tespit davası olup, asıl ve birleşen davada, Bakırköy ... İcra Müdürlüğünün ... Esas sayılı takip dosyası ve takibe konu 1.250.000,00 TL bedelli bonodan dolayı davacının borçlu olmadığının tespiti talebinde bulunulduğu görülmüştür. Uyuşmazlık; Taraflar arasında imzalanan 03.08.2015 tarihli Sulh Protokolü uyarınca davacının yükümlülüklerini yerine getirip getirmediği, davacının bonodan dolayı borçlu olup olmadığı noktasında toplanmaktadır. Davacı ... San.ve Tic. Aş. ile birleşen dosyanın davalısı ...San.ve Tic. Ltd.
 
@@ -35,6 +37,8 @@ Söz konusu protokolde, birleşen dosya davalısı ... şirketi ve dava dışı 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Usûl ve yasaya uygun Bakırköy 6. Asliye Ticaret Mahkemesi'nin 03/12/2020 tarih ve 2017/892 E., 2020/746 K. sayılı kararına karşı davacı vekili ve davalılar ... ile ... vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2022/904 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/784229400)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili bankanın ... Girişimci Şubesi ile dava dışı
 
@@ -58,6 +62,8 @@ Davacı vekilinin ve davalılar vekilinin istinaf başvurularının HMK'nın 353
 
 ## Gaziantep BAM 11. HD 2022/894 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/769758400)
+
 Mahkemece, ....tarihli değişik iş kararı ile, "..Davacının ihtiyati haciz talebinin KABULÜ ile aleyhine ihtiyati haciz kararı istenilen borçluların ....TL tutarındaki borcuna karşılık borca yeter miktardaki TAŞINIR ve TAŞINMAZ MALLARI ile ÜÇÜNCÜ KİŞİLERDEKİ HAK ve ALACAKLARININ İİK'nun 257. ve devamı maddeleri gereğince İHTİYATEN HACZİNE.." karar verilmiştir.
 
 …
@@ -65,6 +71,8 @@ Mahkemece, ....tarihli değişik iş kararı ile, "..Davacının ihtiyati haciz 
 Alacağın rehinle temin edildiği gerekçesi ile ihtiyati haciz verilemeyeceği iddiası ; 2004 sayılı İİK 45 ve aynı yasanın 167. maddeleri birlikte değerlendirildiğinde ipotekle temin edilmiş dahi olsa aynı alacak için kambiyo senetlerine mahsus takip yapılabileceği açık yasal düzenlemenin alacaklıya tanıdığı bir hak olmakla bu itirazda yerinde görülmemiştir.
 
 ## İzmir BAM 11. HD 2022/373 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/733703000)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece alacaklı tarafın talebinin kabulü ile 23.09.2021 tarih ve 2021/322 D.İş sayılı kararı ile ihtiyati haczin kabulüne karar verilmiş, bu karar itiraz üzerine duruşma açılmak suretiyle 25.11.2021 tarih 2021/322 D.İş sayılı gerekçeli karar ile senedin İzmir ilinde düzenlendiğinden ihtiyati haczin bu yerde istenebileceği ve bu nedenle yetki itirazının yerinde olmadığı, ayrıca ipotek ile teminat altına alındığı iddiasında ise ihtiyati haczin senede dayanılarak talep edildiği ve takip başlatıldığından itirazın reddine karar verilmiştir.
 
@@ -111,6 +119,8 @@ Dava; dava konusu icra takibinin dayanağı olan ipoteğin, borcun sona ermiş o
 
 ## İstanbul BAM 43. HD 2021/775 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/670188300)
+
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu ilk derece Mahkemesince dava hakkında, "Taraflar arasında akd edilen ve davacı ...'ın müteselsil kefil sıfatı ile imzası bulunan ... Bankası A.Ş.
 
 …
@@ -131,11 +141,15 @@ KARAR:Yukarıda açıklanan nedenlerle: 1-Taraflar vekillerinin istinaf başvuru
 
 ## İstanbul BAM 43. HD 2021/465 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/649413400)
+
 GEREKÇE: Talep, İİK'nın 265. maddesi uyarınca ihtiyati hacze itirazın reddi kararının istinafına ilişkindir. İstinaf incelemesi, HMK'nın 355. maddesi uyarınca istinaf başvuru nedenleri ve kamu düzenine aykırılık yönüyle sınırlı olarak yapılmıştır. Alacaklının ihtiyati haciz istemi bonoya dayalı olup, İİK'nın 167. maddesi gereğince, alacağı emre muharrer senede müstenit olan alacaklının, alacak rehinle temin edilmiş olsa bile kambiyo senetlerine mahsus icra takibinde bulunabileceği belirtilmiş olup, bu husus İİK'nın 45. maddesinin istisnasını teşkil etmektedir. Kredi sözleşmesinden kaynaklanan alacağın ipotekle (rehinle) temin edildiği ileri sürülerek karar istinaf edilmiş ise de; aynı alacak için kambiyo senedi düzenlenmiş olması halinde, rehin paraya çevrilmeden, kambiyo senedine dayalı olarak takip yapılmasında veya ihtiyati haciz verilmesinde yasaya aykırılık bulunmadığından borçlu vekilinin yerinde görülmeyen istinaf başvurusunun HMK 353/1-b1 maddesi uyarınca esastan reddine dair aşağıdaki karar verilmiştir.
 
 HÜKÜM:Yukarıda açıklanan nedenlerle: 1-İhtiyati hacze itiraz eden borçlu vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2021/443 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/646291900)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu İlk Derece Mahkemesince dava hakkında, " davanın kısmen kabulü ile Bakırköy ...İcra Müdürlüğünün ...
 
@@ -151,6 +165,8 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; Davalı vekilinin isti
 
 ## İzmir BAM 11. HD 2021/305 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/635316900)
+
 Davacı vekili, çek lehtarının müvekkil bankadan kredi kullandığını ve davaya konu çeki kullandığı kredi borcuna karşılık ciro ederek müvekkiline devrettiğini iddia etmektedir. Davalı vekili, çekin müvekkili şirket tarafından satın alınmak istenen arabanın bedeli için düzenlenerek lehtar şirkete verildiğini, satış gerçekleşmediğinden lehtardan çekin istendiğini, çek lehtarı şirketin davacı bankadan kullandığı kredinin teminatı olarak çeki davacı bankaya verdiğini bildirdiğini ve çek bedelini de iade etmediğini, çekin rehin cirosu ile devir edilemeyeceğini, kredinin teminatı olarak verilmesi nedeniyle gizli rehin cirosusun söz konusu olduğunu, davacı bankanın zararının bulunmadığını, alınan teminatlar nedeniyle alacağını tahsil edebileceğini, müvekkilinin sebepsiz zenginleşmediğini, lehtardan alacaklı olduğunu, ispat yükünün davacıda bulunduğunu iddia etmektedir.
 
 Davaya konu çek üzerindeki cironun hangi amaçla yapıldığı (temlik, rehin vs.), çek üzerinde rehin cirosu ibaresi bulunmasa da, lehtar tarafından çekin gizli rehin cirosu ile davacı bankaya verilip verilmediği konusundaki uyuşmazlık öncelikle çözümlenmesi gerekir. Rehin cirosunun söz konusu olmadığı sonucuna varıldığı takdirde ise ,keşideci davalı ile dava dışı lehtar arasındaki hukuki ilişkiden kaynaklanan şahsi def'ilerin ciro yolu ile çek hamili olan davacı bankaya karşı ileri sürülebilmesinin mümkün olup olmadığı, çek keşidecisi davalının sebepsiz zenginleşip zenginleşmediği, ispat yükünün hangi tarafta olduğu , bankanın alacağının tahsilini sağlamak için tesis ettirdiği ipotekler ile alınan teminatların davanın sonucuna etkisi ile davalı vekilinin tüm itirazlarının değerlendirilmesi gerekmektedir.
@@ -160,6 +176,8 @@ Davaya konu çek üzerindeki cironun hangi amaçla yapıldığı (temlik, rehin 
 Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2021/127 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/634102900)
 
 İLK DERECE MAHKEMESİ KARARI: İlk derece mahkemesince yapılan yargılama ve alınan bilirkişi raporu sonucunda, davacının kefil olduğu Genel Kredi Sözleşmesi'nin 09/08/2016 tarihinden önceki borçları kapsamadığı ancak davacının İstanbul ... İcra Müdürlüğü'nün 06/02/2018 tarih ve ...
 
@@ -178,6 +196,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin istinaf başvurusu
 
 ## İstanbul BAM 16. HD 2020/1629 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/596743600)
+
 DELİLLERİN TARTIŞILMASI VE GEREKÇE: Dava ipoteğin fekki istemine ilişkindir. İnceleme, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun(HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır. Davacının dava dışı ... Ltd. Şti lehine ipotek verdiği; ipotek limttinin 800.000 TL olduğu, davalı bankanın dava dışı şirketten Kredi kartı üyelik sözleşmesi kapsamında alacaklı olduğu hususu ihtilafsızdır. İhtilaflı husus ; bankanın şirketten olan alacağının ipotek sözleşmesi kapsamında olup olmadığıdır. İpotek resmi senedi incelendiğinde ; dava dışı şirketin kullandığı ve kullanacağı krediler, teminat mektupları ,ithalata ilişkin poliçelerden,ciranta ve kefil sıfatıyla imzaladığı ve imzalayacağı kambiyo senetlerinden ,kefaletinden, ve bankaya karşı doğmuş ve doğacak tüm borçlarından 800.000 TL limitle davacı yanca ipotek verildiği görülmektedir. Alacağın kaynağı da ; banka ile dava dışı şirket arasında imzalanan kredi kartı üye işyeri sözleşmesi ve bu sözleşmenin ihlali nedeni ile oluşmuş alacaktır.
 Bu durumda bankanın doğmuş ve bankacılık işlemi kapsamında alacağı bulunmakla ; resmi senede göre alacak ipotekle teminat altındadır. Alacak üçüncü kişiye karşı haksız fiil sorumluluğu değil, akitler arası sözleşmesel sorumluluktur. Bu nedenle ilk derece mahkemesi kararına karşı ileri sürülen istinaf sebepleri yerinde görülmediğinden başvurunun esastan reddine karar vermek gerekmiştir.
 
@@ -185,11 +205,15 @@ H Ü K Ü M:Yukarıda açıklanan gerekçe ile 1 - Davacı yanın istinaf başvu
 
 ## İstanbul BAM 16. HD 2019/2669 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/546683900)
+
 GEREKÇE:Talep, ihtiyati hacze ilişkindir. Dairemiz önüne gelen uyuşmazlık ihtiyati hacze itirazın reddi kararına yöneliktir. Somut olayda ihtiyati haciz talebi kambiyo senedi vasfında bulunan çeklere dayalı olarak yapılmıştır. İİK'nun 45.maddesi yollamasıyla aynı yasanın 167.maddesi uyarınca alacağın ipotekle teminat altına alınması kambiyo senetlerine mahsus haciz yoluyla takip yapılmasına engel teşkil etmeyeceğinden, kambiyo senedine dayalı alacak için ipotek verilmiş olsa dahi ihtiyati haciz kararı verilebilecektir. Dolayısıyla ilk derece mahkemesince verilen karar usul ve yasaya uygundur. (Bakınız. Yargıtay 19.HD 2015/14196 Esas - 2016/851 Karar sayılı ilamı.Hal böyle olunca usul ve yasaya uygun olan ilk derece mahkemesi kararına yönelen itiraz edenler ... ile ... Ticaret Anonim Şirketi .... Şubesi vekilinin istinaf talebinin reddi gerekmiş ve aşağıdaki şekilde hüküm kurulmuştur.
 
 HÜKÜM: Yukarıda açıklanan nedenlerle;1- İtiraz edenler ... ile ... Ticaret Anonim Şirketi .... Şubesi vekilinin istinaf talebinin HMK'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2019/1808 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/562037300)
 
 İLK DERECE MAHKEMESİ KARARI ÖZETİ İlk Derece Mahkemesi, itirazı değerlendirdiği 23.09.2019 tarihli ek kararında; "...İtiraz edenin, ihtiyati haciz talep şartlarının oluşmadığı yönündeki beyanına itibar edilmesi mümkün olmadığı gibi borçluya vasi tayin olunması gerektiğine yönelik iddia ise gerektiğinde genel mahkemelerde açılacak bir menfi tespit davasının konusu olabilecek niteliktedir. Açıklanan nedenler karşısında ihtiyati haciz kararına yönelik itirazlarının kabulü mümkün olmadığından...", itirazın reddine karar verilmiştir.Bu ek karara karşı, ihtiyati hacze itiraz eden borçlu vasisi istinaf başvurusunda bulunmuştur.
 
@@ -218,6 +242,8 @@ Mahkemece 06/12/2018 tarihli D. İş kararı ile talebin kabulüne karar verilmi
 
 ## İstanbul BAM 13. HD 2018/266 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/397908200)
+
 İhtiyati haciz kararına itiraz edenlerin bonoda müteselsil kefil olarak imzaları bulunduğu kabullerindedir. İtiraz edenler vekilince dayanak bononun asıl borçlu tarafından alacaklı bankayla imzalanan genel kredi sözleşmesinin teminatı olarak verildiği, borcun ipotekle(rehinle) teminat altına alındığı, bu nedenle İİK 257 vd. Maddeler uyarınca ihtiyati hacize konu edilemeyeceği ileri sürülmüştür. İhtiyati haciz kararının bonoya dayalı olarak verilidiği gözetildiğinde İİK 45/3 maddesi yollamasıyla İİK 167 maddesi uyarınca itiraz edenler vekilinin bu yöndeki istinaf nedeni yerinde değildir.
 
 …
@@ -225,6 +251,8 @@ Mahkemece 06/12/2018 tarihli D. İş kararı ile talebin kabulüne karar verilmi
 İhtiyati hacze itiraz eden borçlular .... Tic. Ltd. Şti. vekilinin istinaf başvurusunun 6100 sayılı HMK'nun 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2018/251 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/397904200)
 
 İİK 45 ve 167 maddeleri gereğince, alacak ipotek ile teminat altına alınsa dahi kambiyo senedine dayalı ihtiyati haciz kararı verilebileceğinden borçlular vekilinin bu yöndeki istinaf sebepleri de yerinde değildir.
 

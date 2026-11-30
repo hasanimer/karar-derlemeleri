@@ -58,6 +58,8 @@ Dolayısıyla her ne kadar 3194 sayılı Kanun'un Geçici 16. maddesinde, "Afet 
 
 ## Danıştay İdare Dava Daireleri Kurulu 2023/47 E., 2024/8 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1114432800)
+
 …
 
 in özeti: İstanbul ili, Pendik ilçesi, ... (eski ...) Mahallesi, ... ada, ... parsel sayılı taşınmaz üzerinde bulunan yapıya yönelik olarak "Yapı Kayıt Belgesi" düzenlendiği gerekçesiyle, 3194 sayılı İmar Kanunu'nun geçici 16. maddesi uyarınca taşınmazın rayiç değeri üzerinden satılması istemiyle yapılan başvurunun reddine dair ... tarih ve ... sayılı Pendik Belediye Meclisi Kararının iptali istenilmiştir.
@@ -70,6 +72,8 @@ Türkiye Büyük Millet Meclisi (TBMM) Mevzuat Bilgi Sisteminde yapılan incelem
 
 ## Danıştay 4. D. 2023/12216 E., 2023/7108 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1049366900)
+
 İşyeri Açma ve Çalışma Ruhsatlarına İlişkin Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik’in 15. maddesi ile ana Yönetmelik’e eklenen, "Bu maddenin yürürlüğe girdiği tarihte ticari amaca yönelik verilen yapı kayıt belgesine sahip yapılarda açılmak istenen iş yerleri, faaliyet konusu itibarıyla ruhsatlandırma için gerekli olan can ve mal güvenliği ile ilgili bu Yönetmeliğin ve ilgili diğer mevzuatın amir hükümlerinde belirtilen şartları taşıması halinde yapının yeniden yapılmasına veya kentsel dönüşüm uygulamasına kadar yapı kullanma izin belgesi aranmaksızın ruhsatlandırılır." şeklindeki geçici 7. maddeyle, belediyelere, görev ve sorumluluklarında olmayan yükümlülükler yüklendiği ve belediyeler açısından işlem yapılamaz bir durumun oluştuğu, oysa ki 7143 sayılı Kanunla 3194 sayılı İmar Kanunu'na eklenen geçici madde 16.'da "...Yapı Ruhsatı alıp da yapı kullanma izin belgesi almamış veya yapı ruhsatı bulunmayan yapılarda, Yapı Kayıt Belgesi ile maliklerin tamamının muvafakatinin bulunması ve imar planlarında umumi hizmet alanlarına denk gelen alanların terk edilmesi halinde yapı kullanma izin helgesi aranmaksızın cins değişikliği ve kat mülkiyeti tesis edilebilir." hükmünün
 getirildiği, 06/06/2018 tarih ve 30443 sayılı Resmî Gazete’de yayımlanan Yapı Kayıt Belgesi Verilmesine İlişkin Usul ve Esaslar’ın 6. maddesinde; “Yapı Kayıt Belgesi verilen yapılarda işyeri açma ve çalışma ruhsatı yapı kullanma izin belgesi aranmaksızın verilir.” denildiği, 9. maddesinde; “Yapı Kayıt Belgesi, yapının yeniden yapılmasına veya kentsel dönüşüm uygulamasına kadar geçerlidir.
 
@@ -78,6 +82,8 @@ getirildiği, 06/06/2018 tarih ve 30443 sayılı Resmî Gazete’de yayımlanan 
 Bu nedenle 3194 sayılı İmar Kanununun geçici 16. maddesi ile getirilen, ruhsatsız veya ruhsata aykırı ilaveler içeren yapılara yapı kayıt belgesi verilmesi suretiyle bir takım muafiyetlere neden olan düzenlemeyle paralel mahiyette olan ve ticari amaçla kullanılmak istenen ancak yapı kullanma izni olmayan yapılarda, yapı kayıt belgesinin olması halinde, can ve mal güvenliği ile ilgili İşyeri Açma ve Çalışma Ruhsatlarına İlişkin Yönetmeliğin ve ilgili diğer mevzuatın amir hükümlerinde belirtilen şartların da sağlanması kaydıyla işyeri açma ve çalışma ruhsatı verileceğine ilişkin dava konusu düzenlemede hukuka aykırılık bulunmamaktadır.
 
 ## Danıştay İdare Dava Daireleri Kurulu 2023/7 E., 2023/8 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/999224100)
 
 …
 
@@ -94,6 +100,8 @@ Başvuruya konu kararlar arasındaki aykırılık; III. derece arkeolojik sit al
 Açıklanan nedenlerle kurallar Anayasa’nın 56. ve 63. maddelerine aykırıdır. İptalleri gerekir." gerekçesiyle, 3194 sayılı İmar Kanunu’nun geçici 16. maddesinin dördüncü fıkrasına eklenen “…ve 2960 sayılı Kanun…” ibaresinin iptaline karar verilmiştir.
 
 ## Danıştay 6. D. 2020/8247 E., 2022/11739 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/880837200)
 
 İstanbul İli, Beykoz İlçesi, … Mahallesi, … pafta, … ada, … parsel sayılı taşınmaz üzerinde bulunan mevcut yapılara ilave ruhsatsız tek katlı yeni yapı yapıldığının tespit edildiğinden bahisle, 2960 sayılı Boğaziçi Kanununa göre İstanbul Büyükşehir Belediye Başkanlığı tarafından düzenlenen … tarihli, … sayılı yapı tatil tutanağı ile anıların yapıların yıkımına ilişkin işlemin iptali istenilmiştir.
 
@@ -118,6 +126,8 @@ Yukarıda özetlenen gerekçeyle yapı tatil tutanağı yönünden davanın redd
 
 ## Danıştay 6. D. 2019/21140 E., 2022/10172 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/879015500)
+
 Adana ili, Seyhan ilçesi, ... Mahallesi,... ada, ... parsel sayılı taşınmaz üzerinde bulunan 4 katlı (arsa alanı 161 m2, toplam yapı alanı 520 m2) binanın tamamı için 3194 sayılı İmar Kanunu'nun Geçici 16. maddesi uyarınca ... tarihli, ... başvuru numaralı, ... başvuru numaralı yapı kayıt belgesinin düzenlendiği, bu nedenle tarafınca cins değişikliği yapılması istemiyle Seyhan Kaymakamlığı Tapu Müdürlüğüne yapılan 25/07/2019 tarihli başvurunun reddedilmesine ilişkin ... tarih ve ... Seyhan Kaymakamlığı Tapu Müdürlüğü işleminde ve bu işleme dayanak gösterilen Çevre ve Şehircilik Bakanlığı Tapu ve Kadastro Genel Müdürlüğü Tapu Dairesi Başkanlığının "3194 sayılı İmar Kanununun Geçici 16.
 
 …
@@ -128,6 +138,8 @@ Mahallesi, ... ada, ... parsel sayılı taşınmaz üzerinde birden fazla binan�
 Bu durumda; davacının paylı maliki bulunduğu taşınmazda yapılan ruhsatsız yapı hakkında, 3194 sayılı İmar Kanunu'nun Geçici 16. maddesi uyarınca yapı kayıt belgesi düzenlendiğinden bahisle, davacı tarafından, cins değişikliği yapılması istemiyle Seyhan Kaymakamlığı Tapu Müdürlüğüne yapılan 25/07/2019 tarihli başvurunun, uyuşmazlık konusu tarla vasıflı taşınmaz üzerinde başvuru sahibi dışında başka hissedarların da bulunduğu, yanı sıra parsel içerisinde başka yapıların da mevcut olduğu, dolayısıyla taşınmaz üzerinde diğer hissedarların muvafakati alınmadan ve parsel içindeki diğer yapılara ilişkin yapı kayıt belgesi sunulmadan cins değişikliği ve kat mülkiyeti kurulamayacağı gerekçesi ile reddedilmesine yönelik dava konusu işlemde de hukuka aykırılık bulunmadığı sonucuna varılmıştır.
 
 ## Danıştay 6. D. 2020/473 E., 2022/9082 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/860641800)
 
 Antalya İli, Manavgat İlçesi, … Mahallesi, … ada, … ve … parsel sayılı taşınmazlarda ruhsat ve eklerine aykırı yapı yapıldığından bahisle davacıya … tarih ve … sayılı Manavgat Belediye Encümeni kararıyla verilen 254.951,42-TL para cezasının tebliğine ilişkin 31.05.2018 tarihli tebliğ ilmühaberi işleminin iptaline karar verilmesi iptali istenilmiştir.
 
@@ -151,6 +163,8 @@ Davanın yukarıda özetlenen gerekçeyle incelenmeksizin reddine ilişkin Mahke
 
 ## Danıştay 6. D. 2021/7497 E., 2022/2350 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/762871600)
+
 Rize İli, Hemşin İlçesi, … Köyü, … ada, … parsel sayılı taşınmazda ruhsatsız yapı yapıldığından bahisle, 3194 sayılı İmar Kanunu'nun 32. maddesi uyarınca düzenlenen 26/05/2015 tarihli yapı tatil tutanağı ile yapının anılan Kanun maddesi uyarınca yıkımına ilişkin Rize İl Encümeninin … tarih ve … sayılı kararının iptali istenilmiştir.
 
 …
@@ -173,6 +187,8 @@ Dava konusu işlemlerin yukarıda özetlenen gerekçeyle iptaline ilişkin temyi
 
 ## Danıştay 6. D. 2021/4241 E., 2021/9941 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/704735800)
+
 Kocaeli İli, Kartepe İlçesi, … Mahallesi, … Caddesi, No:.. adresinde bulunan binanın ön cephesindeki kaldırım üzerinde, ruhsatsız baz istasyonu yapıldığından bahisle, 3194 sayılı İmar Kanununun 32. maddesi uyarınca söz konusu yapının yıkımına ilişkin … tarih ve … sayılı Kartepe Belediye Encümeni kararı ile bu karar gereğince yıkımın yedi (7) gün içerisinde gerçekleştirilmesi gerektiği, aksi takdirde yıkım işleminin belediyece gerçekleştirilerek masrafının %20 fazlasıyla tahsil edileceğine ilişkin … tarih ve … sayılı Kartepe Belediyesi Yapı Kontrol Müdürlüğü işleminin iptali istenilmiştir.
 
 …
@@ -194,6 +210,8 @@ Bu durumda; dava konusu imalatın ruhsata tabi olmasına rağmen ruhsatsız yap�
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize konu … İdare Mahkemesinin … tarih ve E:…
 
 ## Danıştay 6. D. 2019/17892 E., 2021/3796 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/668125700)
 
 Aykırılıklar nedeniyle yapı tatil tutanağı tanzim edilip yapının, ruhsat müddetinden itibaren beş yıl içinde bitirilemediğinden dolayı yapı ruhsatının hükümsüz kaldığı, keza Anayasa Mahkemesi kararı ile yapı ruhsatının dayanağı 3194 sayılı İmar Kanununun 47. maddesi iptal edildiğinden aykırılıkların mer'i mevzuata göre tekrar ruhsata bağlanamayacağı gerekçesiyle tutanak düzenlendiği ve binanın tamamının yıkımına karar verildiği ve davalı idarenin 1/1000 ölçekli Boğaziçi Sahil Şeridi ve Öngörünüm Bölgesi Uygulama İmar Planında "koruya katılacak alanda" kalan ve korunması gerekli kültür varlığı uygulaması dışında hiçbir yapı yapılamayacağı öngörülen alanda verilen ruhsatın verilmesine dayanak oluşturan 3194 sayılı Yasanın 47/g maddesi yürürlükte bulunmadığından bu ruhsatların yenilenmesi ve temdidinin de mümkün olmadığı savı yerinde ve artık dayanağı kalmayan ruhsata dayalı olarak bu alanda yapılanma olanağı mümkün olmamakla, bir başka ifadeyle, Anayasa Mahkemesinin iptal kararının Resmi Gazetede yayımlanmasından sonra yapımına devam edilen/yapılan yapıların mevzuata aykırı yapı kabul edilip kazanılmış haktan söz edilemeyeceği açık olmakla birlikte, ruhsat müddeti içinde Anayasa
 Mahkemesinin iptal kararının Resmi Gazetede yayımlandığı tarihe kadar inşaatına başlanıp korunması gereken seviyeye gelmiş yapıların bu tarihe (18/04/1987) kadar yapılmış olan kısmının kazanılmış hak kapsamında değerlendirilmesi gerektiği, keza iptal edilen 3194 sayılı İmar Kanununun 47. maddesinde koru alanlarının boğaziçi öngörünüm bölgesindeki konut inşaatına dair esaslara tabi olduğu belirtildiğinden, plan yönüyle de yapılaşmaya engel bir durumun söz konusu olmadığı sonucuna varıldığı, …

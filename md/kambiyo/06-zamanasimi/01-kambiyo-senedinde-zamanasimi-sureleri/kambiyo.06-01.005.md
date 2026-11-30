@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2025/1546 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188444100)
+
 Davacı vekili dava dilekçesinde özetle; Davacı şirket işyerinde çalışan gerek işçilerinin gerekse 3. şahısların, meydana gelebilecek bir iş kazası neticesinde uğrayabilecekleri herhangi bir zarardan dolayı davacıya karşı ileri sürebilecekleri maddi/manevi tazminat taleplerinin karşılanabilmesi amacı ile 10/02/2007-2008 tarihlerini kapsayan İşveren Sorumluluk Sigorta Poliçesi imzalandığını, ...isimli işçinin davacı şirkete ait tesislerde 21/01/2008 tarihinde meydana gelen iş kazası sonucu yaralandığını ve kaza nedeniyle maddi-manevi tazminat talepli olarak diğer davalılar ile birlikte davacı şirketten de tahsili talebiyle Kocaeli 5. İş Mahkemesi’nin 2011/123 E. sayılı dosyası ile tazminat davası açtığını, söz konusu davanın usulüne uygun şekilde davalı şirkete ihbar edildiğini, SGK tarafından Kocaeli 5.
 
 …
@@ -45,6 +47,8 @@ Davacı vekilinin istinaf başvurusunun KABULÜ ile İstanbul Anadolu 13. Asliye
 
 ## İstanbul BAM 17. HD 2025/1124 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1169737900)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece; Sosyal Güvenlik Kurumu'nun, 6111 sayılı Kanun ile değiştirilen 2918 sayılı Kanun'un 98. maddesi kapsamında tüm tedavi giderlerinden değil ancak söz konusu madde kapsamında kalan tedavi giderlerinden sorumlu olduğu, belgeye dayanmayan tedavi giderlerinin 6111 sayılı Kanun kapsamında olmadığından ... nın sorumluluğu bulunmadığı, sigorta şirketi ile araç işleteni ve sürücüsünün sorumluluğun devam ettiği, davanın kanun değişikliğinden sonra açıldığı, tedavi gideri ile ilgili taleplerin belgeli tedavi giderlerine ilişkin olduğu, bu giderlerden ...'nın sorumlu olduğu gözetilerek bilirkişi raporu ile hesaplanan 9.853,70 TL tedavi giderinden davalı ...' dan tahsiline, davalı ...
 
 …
@@ -60,6 +64,8 @@ Davacının sigortalısı ...'ın yaralanmasıyla sonuçlanan trafik kazası cez
 
 ## İstanbul BAM 12. HD 2025/1052 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159783300)
+
 6098 sayılı TBK'nın 40. maddesi uyarınca yetkili bir temsilci tarafından bir başkası adına ve hesabına yapılan hukuki işlemin sonuçları, doğrudan doğruya temsil olunanı bağlar. Yasanın 46. maddesine göre "Bir kimse yetkisi olmadığı hâlde temsilci olarak bir hukuki işlem yaparsa, bu işlem ancak onadığı takdirde temsil olunanı bağlar." Aynı yasanın 47. maddesine göre ise; "Temsil olunanın açık veya örtülü olarak hukuki işlemi onamaması hâlinde, bu işlemin geçersiz olmasından doğan zararın giderilmesi, yetkisiz temsilciden istenebilir." Somut olayda bonoların keşide tarihi itibariyle davalı şirketin iki yönetim kurulu üyesinin birlikte atacakları imza ile temsil edildiği, bonolarda ise tek yönetim kurulu üyesinin imzasının bulunduğu anlaşılmaktadır. Ancak aynı sözleşme kapsamında düzenlenen dava dışı 228.000-USD bedelli bono bedelleri, davalı şirket tarafından ihtilafsız olarak davacıya ödenmiştir.
 Yine davalı şirketin 2014 yılı faaliyet raporunda; şirketin ... şirketinin %51,10 hissesinin toplam 8.066.000-USD bedel ile devir alındığı, hisse devri karşılığında 5.000.000-USD tutarında bloke çek ve 3.066.000-USD tutarında vadeli senet verildiği, bu finansal tabloların yayımı tarihinde senetlerin henüz ödenmediği belirtilmiştir. Bu durumda bloke çek bedelinin ödenmediği ileri sürülmediği gibi, bloke çek ve ihtilafsız ödenen senetlerin devir bedelinin büyük bir kısmını teşkil ettiği de dikkate alındığında, davalı şirketin devir aldığı şirket hisselerinin bedelinden sorumlu olduğunun kabulünde isabetsizlik görülmemiştir. Davalı şirket vekilince; İstanbul Anadolu 5. ATM'nin 2014/2452 esas sayılı dosyasında hisse devrinin ve devre onay verilmesine dair yönetim kurulu kararının iptali için dava açıldığı, mahkemece hisse devir işleminin iptaline karar verildiği, bu kararın devir işleminin usulüne uygun yapılmadığını ve davacının yükümlülüklerini yerine getirmediğini gösterdiği, bu nedenle müvekkilince ileri sürülen ödemezlik definin yerinde olduğu iddia edilmiştir. İstanbul Anadolu 5. ATM'nin 2014/2452 esas sayılı dosyasında davacılar ... ve ... tarafından, ...
 
@@ -72,6 +78,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Asıl ve birleşen davalarda davalı .
 
 ## İstanbul BAM 9. HD 2025/1010 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157327200)
+
 Davacı tarafça 2010 yılına ait kasko poliçesi, kaza tespit tutanağı, sigorta şirketine başvuru evrakı sunulmamıştır.Davalı sigorta şirketi tarafından 2010 yılını kapsar kasko sigorta poliçesi bulunmadığı, taraflar arasında ... plakalı araç için 06/07/2008-06/07/2009 tarihlerini kapsar kasko poliçesinin düzenlendiği, 25/01/2009 tarihli trafik kazası nedeni ile davacıya 16/12/2009 tarihinde 25.600,00 TL ödeme yapıldığı belirtilmiş, hasar dosyası, poliçe ve ödemeye ilişkin dekont sunulmuştur.Bu durumda davalı vekili tarafından sunulan belgeler çerçevesinde tarihli trafik kazası tarihi 25/01/2009 olarak kabul edilecek ise 01/07/2012 tarihinde yürürlüğe giren 6102 sayılı Türk Ticaret Kanunu'nun Yürürlüğü ve Uygulama Şekli Hakkındaki Kanun'un 6. maddesi uyarınca 6102 sayılı Türk Ticaret Kanunu'nun yürürlüğe girmesinden önce işlemeye başlayan zamanaşımı süreleri eski kanuna tabi olacağından, ihtilafa 6762 sayılı Türk Ticaret Kanunu'nda ki zamanaşımı hükümleri ile 818 sayılı Borçlar Kanunu'nda ki zamanaşımının kesilmesine ilişkin hükümlerin uygulanması gerekir. 6762 sayılı TTK'nın 1268. maddesi gereğince sigorta sözleşmelerinden doğan davalar 2 yıllık zamanaşımı süresine tabidir.
 Aynı Kanun'un 1292 ve 1299. maddelerine göre zamanaşımı süresinin başlangıcı, alacağın muaccel olduğu gün, yani sigortalının rizikonun gerçekleştiğini öğrendiği günden itibaren başlayan 5 günlük ihbar tarihinin son günüdür. Somut uyuşmazlıkta kaza tarihi itibariyle davacı rizikonun gerçekleştiğini öğrenmiştir. Bu durumda öğrenme tarihinden itibaren 5 günlük ihbar süresinin son günü olan 30/01/2009 tarihi, zamanaşımının başlangıç tarihidir. Bu tarihten itibaren 2 yıllık zamanaşımı süresi 30/01/2011 tarihinde domuş olduğundan İlk Derece Mahkemesince davanın zamanaşımı nedeniyle reddine karar verilmesinde isabetsizlik bulunmamaktadır.Bu nedenlerle; davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca esastan reddine karar verilmiştir.
 
@@ -79,9 +87,13 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekilinin yukarı
 
 ## Kayseri BAM 5. HD 2025/897 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1169938400)
+
 Somut olayda; davaya dayanak teşkil eden takibin 6.500,00 USD miktarlı 15/06/2020 tanzim, 15/08/2020 vade tarihli bonoya dayalı olarak 15/10/2024 tarihinde örnek no:7 ilamsız takip olduğu, bu durumda söz konusu bononun takip tarihi itibari ile zamanaşımına uğradığı, dava konusu ihtilafla ilgili olarak takibin şekli de nazara alındığında zamanaşımına uğramış bono ile ilgili Türk Ticaret Kanunu hükümlerinin tartışılması ve değerlendirilmesi gerekmediği, kaldı ki eldeki davanın TTK.nun 778. maddesi atfıyla bonolar için de uygulanan ve poliçelerde sebepsiz zenginleşmeyi düzenleyen 732. maddesine dayalı bir istemi de içermediği, anılan nedenle davanın mutlak ticari dava olmayıp, davanın 6102 sayılı TTK'nun 5. maddesinde yapılan değişikliğin yürürlüğe girdiği tarihten sonra açıldığı, bu durumda açıklanan nedenlerle mevcut uyuşmazlıkta Asliye Hukuk Mahkemesi'nin davaya bakmakla görevli olduğu anlaşılmaktadır.
 
 ## İstanbul BAM 13. HD 2025/608 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1136910700)
 
 147/I-5. bendine göre “Bir ortaklıkta, ortaklık sözleşmesinden doğan ve ortakların birbirleri veya kendileri ile ortaklık arasındaki; bir ortaklığın müdürleri, temsilcileri, denetçileri ile ortaklık veya ortaklar arasındaki alacaklar” beş yıllık zamanaşımına tabi iseler de, TBK’nın “Borcun ikrar edilmesi veya karara bağlanması hâlinde” başlıklı 156. maddesinin ikinci fıkrası, “Borç bir senetle ikrar edilmiş veya bir mahkeme ya da hakem kararına bağlanmış ise, yeni süre her zaman on yıldır” hükmünü havi olduğu, buna göre taraflar arasındaki temel ilişkiden kaynaklanan alacağın, takip içi zamanaşımına uğramış olan poliçeler ile ikrar edilmiş ve davalı karşı davacı tarafın işbu senetlerin takibe konulduğu tarihte uyuşmazlıktan ve alacak miktarından haberdar olduklarında kuşku olmadığı, dolayısıyla temel ilişki olan ortaklık ilişkisine dair alacak konusundaki uyuşmazlığın zamanaşımı 10 yıllık süreye tabi olacağı, takip içi zamanaşımına uğramış olan poliçelerin takibe konulduğu 01.08.2003 tarihi temel ilişkiden kaynaklanan alacak bakımından zamanaşımının işlemeye başlayacağı tarih olduğu ve dava tarihi olan 24/04/2013 tarihi itibarıyla 10 yıllık zamanaşımı süresinin dolmadığı
 anlaşılmakla ve değerlendirilmekle, davalı karşı davacı tarafın zamanaşımı def'ine itibar edilmemiştir.Dava şartlarının tam olduğu, başkaca incelenecek bir ilk itiraz veya süreler yönünden itiraz olmadığı anlaşıldığından davanın esasına geçilmiştir.Dosya kapsamında toplanan deliller ve alınan ve karar vermeye uygun bulunan bilirkişi heyeti rapor ve ek raporuna göre;Davacı karşı davalı ... ile ... adına ... arasında 12.04.2000 tarihli ve 25.05.2000 tarihli ortaklık sözleşmeleri imzalandığı, bu sözleşmelerde ...’in sessiz ortak olarak anıldığı, sözleşmelerin imza tarihinden itibaren 2 yıl süreli olduğu ve 2 yıllık sürelerin dolmasına müteakip ... tarafından 12.04.2002 ve 25.05.2002 tarihli dilekçeler ile ortaklıktan ayrılma talebinde bulunulduğu;
@@ -92,6 +104,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle;1-Davacı/karşı davalı ve davalı/ka
 
 ## İstanbul BAM 13. HD 2025/238 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1115000600)
+
 Aynı Kanunun 778/1-h maddesi atfı ile 749/1 fıkrası uyarınca bonoyu düzenleyene karşı bonodan doğan istemler, vadenin geldiği tarihten itibaren üç yıl geçmekle zamanaşımına uğrar, 750/1 fıkrası uyarınca zamanaşımı dava açılması, takip talebinde bulunulması, davanın ihbar edilmesi veya alacağın iflas masasına bildirilmesi ile kesilir. TTK'nun 778/1-i bendi atfı ile 752/1 fıkrası uyarınca vadesi pazara veya diğer tatil günlerine rastlayan bononun ödenmesi ancak tatili izleyen ilk iş günü istenebilir. Somut olayda; talep dayanağı bononun 05/11/2021 vadeli olduğu, ihtiyati haciz talebinin lehdar tarafından keşideci ve avaliste karşı ileri sürüldüğü, buna göre zamanaşımı süresinin vadenin dolmasından itibaren üç yıl olduğu, vadenin son gününün 05/11/2024 olduğu, bu günün pazar veya diğer tatil günlerine denk gelmediğini, bonoya dayalı takibin de zamanaşımının dolması akabinde 07/11/2024 tarihinde başlatıldığı anlaşılmıştır.
 Zamanaşımının dolması nedeniyle kambiyo vasfını yitiren talep dayanağı bonun, adi yazılı senet hükmünde kabul edilebileceği, bu nedenle ihtiyati haciz talep eden lehdarın, keşideci ile aralarındaki temel ilişki bakımından anılan senedin rehinle temin edilmemiş ve muaccel alacağının varlığı bakımından yaklaşık ispat koşulunun sağlandığı, yine zamanaşımı süresi dolan bononun keşidecisi'ne karşı TTK'nun 778/1-d bendi atfı ile 732 maddesi kapsamında açılacak davada, borçlu olmadığını ispat yükünün keşideci üzerinde olacağı, bu nedenle keşideci ... Gıda Ticaret Limited Şirketi bakımından rehinle temin edilmemiş ve muaccel alacağın varlığı bakımından yaklaşık ispat koşulunun sağlandığı, mahkemece keşideci yönünden itirazın reddine karar verilmesinde isabetsizlik bulunmadığı, aksi yöndeki istinaf sebebinin yerinde olmadığı anlaşılmıştır.
 
@@ -101,6 +115,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1- İhtiyati hacze itiraz eden ... G�
 
 ## İstanbul BAM 3. HD 2024/3550 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1101514100)
+
 İnşaat tarafından ödeneceğinin, söz konusu maaşların toplamının ... projesinden ...'a isabet edecek kar payından mahsup edileceğinin, ...'a kar payı ödemesinin kendisine ödenen maaşlar toplamı düşüldükten sonra yapılacağının yer aldığını, işbu protokolün imzalanmasından sonra ...'nun ve ... Ltd Şti'nin, ... Projesi kapsamındaki faaliyetlere tüm hisselerin resmi ve gerçek sahibi olarak devam ettiklerini,2014 tarihli Protokol taslağının yalnızca görüşme aşamasında kalmış olup, yürürlüğe de girmediğini, davacının sunduğu suret üzerindeki müvekkilinin imzası ile ilgili de ciddi şüpheler bulunmakta olup, kuvvetle muhtemel imzanın müvekkiline ait olmadığını, 27.09.2018 tarihinde ... ve dava dışı ...'un, müvekkilinin 21.02.2013 tarihli Protokoldeki yükümlülüklerini yerine getirmemesi iddiası ile tek hakem olarak belirlenen Av. ...'na başvurduğunu, 22.10.2018 tarihinde hakemin reddi davası ikame edildiğini, İstanbul 8. Asliye Ticaret Mahkemesi'nin 2018/998 E. 2018/1200 K.
 Sayılı 13.12.2018 tarihli karan ile hakemin reddi davasının kabul edilerek mahkeme tarafından hakem sürecinin sona erdirildiğini, dava konusu Protokollerin ilgili maddeleri ve Protokol içerikleri incelendiğinde Protokollerin konusunun ortaklar arasındaki hak, yükümlülük ve alacakların belirlenmesi olduğunun açık olduğunu, buna istinaden TBK'nın 147/4.maddesinde ortaklık sözleşmesinden doğan ve ortakların birbirleri veya kendileri ile ortaklık arasındaki alacaklara ilişkin olarak 5 yıllık zamanaşımı süresinin uygulanacağının sabit olduğunu, zamanaşımı hesaplaması da göz önüne alındığında TBK 147/4.maddeye göre alacağın zamanaşımı süresi dolduğundan işbu davanın zamanaşımı defi sebebiyle reddinin gerektiğini, 2013 tarihli protokol gereği davacıya verilen tüm senetlerin, müvekkili tarafından elden ödenerek teslim alındığını, senetlerin müvekkili tarafından iade alındığı davacının da kabulünde olduğunu, protokolde ödemelerin elden yapılacağının açıkça düzenlenmiş olup, TBK m.
 
@@ -108,6 +124,8 @@ Sayılı 13.12.2018 tarihli karan ile hakemin reddi davasının kabul edilerek m
 Asıl davada;21.02.2013 tarihli ve 26.05.2014 tarihli protokollerden doğan asıl alacak,taşınmaz bedeli alacağı ile cezai şart alacağı ve sair alacakların,birleşen davada ise ;21.02.2013 tarihli ve 26.05.2014 tarihli protokollerden doğan asıl alacak ile ödenmeyen maaş alacakları, kar mahrumiyeti alacağı,cezai şart alacağı ve sair alacaklarının tahsili talep edilmiştir. Asıl ve birleşen davada istinaf taleplerinin incelenmesinde; Elektronik ortamda yapılacak tebligatlara yönelik olmak üzere konuya ilişkin emsal nitelikli Yargıtay Hukuk Genel Kurulunun 2020/12-547 E.2020/924 K.sayılı ilamında; "Somut olayda, Bölge Adliye Mahkemesi kararının temyiz eden borçlu ... Hiz. San. ve Tic. Ltd.
 
 ## İzmir BAM 6. HD 2024/1844 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1050495900)
 
 Dava, zamanaşımına uğramış bonoya dayanarak başlatılan ilamsız icra takibine itirazın iptali istemine ilişkindir.
 

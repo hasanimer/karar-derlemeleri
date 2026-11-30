@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 13. D. 2021/4142 E., 2023/1166 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/994741000)
+
 Özelleştirme kapsam ve programına alınan taşınmazın üzerinde kulübe ait yelken eğitim tesislerinin bulunduğu, söz konusu parselin bulunduğu yarım adanın tamamen sit alanı olduğu, özelleştirme kararının uygulanması hâlinde kulübün kapanacağı, adada başka spor kulüplerine ait tesisler bulunmasına rağmen sadece kendi tesislerinin bulunduğu alanın özelleştirme kapsam ve programına alınmasının kulüpler arası eşitsizliğe neden olduğu, özelleştirmeye konu parselde kendisine ait üç adet yapı kayıt belgesinin bulunduğu, parsel ve önündeki koyun Türkiye Milli Olimpiyat Komitesince yelken sporuna en uygun yer olarak işaretlendiği, taşınmazın özelleştirilmesi hâlinde alandaki spor organizasyonların son bulacağı, dava konusu işlemin hukuka aykırı olduğu ileri sürülmüştür.
 
 …
@@ -32,6 +34,8 @@ Bölge İdare Mahkemesi ... İdarî Dava Dairesi'nin … tarih ve E:…, K:… s
 Derece Arkeolojik Sit Alanı” içerisinde bulunduğu görülmekle birlikte, bu durumun özelleştirme kapsam ve programına alınmasına engel teşkil etmediği, özelleştirme sürecindeki işlemlerin taşınmazın sit alanı özelliği dikkate alınarak yapılacak hukukî ve teknik çalışmalara göre tesis edileceği, taşınmazın kullanımında sit alanları ile ilgili mevzuatın öngördüğü kurallar ile Koruma Kurulu kararlarında belirlenen şartlara riayet edilmesi ve gerekli izinlerin alınması gerektiği açık olduğundan, davacının sair iddiaları da dava konusu işlemi kusurlandırıcı mahiyette görülmemiştir.
 
 ## Danıştay İdare Dava Daireleri Kurulu 2023/7 E., 2023/8 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/999224100)
 
 …
 
@@ -48,6 +52,8 @@ Diğer yandan, imar barışı kapsamında yürürlüğe giren düzenlemeler neti
 Açıklanan nedenlerle kurallar Anayasa’nın 56. ve 63. maddelerine aykırıdır. İptalleri gerekir." gerekçesiyle, 3194 sayılı İmar Kanunu’nun geçici 16. maddesinin dördüncü fıkrasına eklenen “…ve 2960 sayılı Kanun…” ibaresinin iptaline karar verilmiştir.
 
 ## Danıştay 6. D. 2020/9552 E., 2022/9367 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/860611900)
 
 İstanbul İli, Sarıyer İlçesi, Boğaziçi "gerigörünüm" ve "etkilenme" bölgesinde, … ada, … sayılı parselde ruhsata aykırı ilaveler yapıldığından bahisle 3194 sayılı İmar Kanununun 42/2. maddesi uyarınca 1.833,43-TL ve 42/3. maddesi uyarınca 3.757,48-TL olmak üzere toplam 5.590,91-TL idari para cezası verilmesine ilişkin … tarih ve … sayılı Sarıyer Belediye Encümeni kararı ile ruhsatsız yapının bir ay içinde yıkılması veya ruhsata bağlanması, aksi takdirde 2960 sayılı Boğaziçi Kanununun 13. maddesi uyarınca yasal işlem yapılacağı, ayrıca, para cezasının 15 gün içinde ödenmesi, aksi takdirde icra yoluyla tahsil edileceğine ilişkin … tarih ve … sayılı İmar ve Şehircilik Müdürlüğü işleminin iptali istenilmiştir.
 
@@ -77,6 +83,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2022/7500 E., 2022/8995 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859231600)
+
 İzmir ili, Karabağlar ilçesi, ... ada, ...-...-...-...sayılı parsel sayılı taşınmazda ruhsata aykırı imalatlar yapıldığından bahisle 3194 sayılı İmar Kanununun 32. maddesi uyarınca düzenlenen ... tarih ve Cilt No:... sayılı yapı tatil zaptı ile davacıya aynı Kanunun 42/2. maddesi uyarınca 474.525,82-TL para cezası verilmesine ilişkin Karabağlar Belediye Encümeninin ... tarih ve ... sayılı kararının iptali istenilmiştir.
 
 …
@@ -102,12 +110,16 @@ Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile an�
 
 ## Danıştay 6. D. 2020/3394 E., 2022/8866 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/864343700)
+
 Dava; İstanbul İli, Başakşehir İlçesi, …Mahallesi, …ada, …parsel sayılı taşınmazın 316/2400 oranında hissedarı olan davacı tarafından, anılan taşınmazın 247/4000 oranında hissedarı olan dava dışı ... tarafından inşa edildiği iddia olunan ruhsatsız yapılar hakkında, 3194 sayılı İmar Kanunu'nun geçici 16. maddesi uyarınca düzenlenen … tarihli, …numaralı yapı kayıt belgesinin, Kanun'a ve ilgili mevzuata aykırı düzenlendiğinden bahisle iptal edilmesi istemiyle, İstanbul Valiliği Çevre ve Şehircilik İl Müdürlüğüne yapılan … tarihli, …sayılı başvurunun zımnen reddine ilişkin işlemin, anılan yapı hakkında düzenlenen … tarihli, …numaralı yapı kayıt belgesinin ve 06/06/2018 tarihli, 30443 sayılı Resmi Gazete'de yayımlanan "Yapı Kayıt Belgesi Verilmesine İlişkin Usul ve Esaslar" başlıklı Tebliğ'in "Yapı malikleri; a) Yapı ruhsatı veya yapı kullanma izni bulunmayan yapılardaki aykırılıklarda, birinci fıkranın (c) bendi uyarınca yapının tamamı için hesaplanan Yapı Kayıt Belgesi bedeline, kendi bağımsız bölümünün kullanım durumuna göre eşit olarak katılmak zorundadır.
 Yapı ruhsatı veya yapı kullanma izni bulunmayan yapılardaki aykırılıklarda, Yapı Kayıt Belgesi bedelinin tamamı ödenmeden Yapı Kayıt Belgesi düzenlenmez. Yapı Kayıt Belgesi bedelinin tamamını ödeyen yapı maliki genel hükümler çerçevesinde diğer yapı maliklerinden kendi paylarına düşen miktarı talep etme hakkına sahiptir." şeklindeki 5. maddesinin 3. paragrafının (5. maddesinin ikinci fıkrasının (a) bendinin) iptali istemiyle bakılmakta olan davanın açıldığı görülmektedir.
 
 2575 sayılı Danıştay Kanunu'nun 24. maddesine göre dava konusu işlemlerden 06/06/2018 tarihli, 30443 sayılı Resmi Gazete'de yayımlanan Yapı Kayıt Belgesi Verilmesine İlişkin Usul ve Esaslar'ın 5. maddesinin 3. paragrafının (5. maddesinin ikinci fıkrasının (a) bendinin) iptali istemiyle açılan davanın görüm ve çözüm yeri Danıştaydır.
 
 ## Danıştay 6. D. 2020/1632 E., 2022/4703 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/789511100)
 
 Edirne İli, Enez İlçesi, … Mahallesi, … pafta, … ada, … sayılı parsel üzerinde yer alan taşınmazda ruhsat ve eklerine aykırı tadilatlar yapıldığından bahisle, 3194 sayılı İmar Kanununun 32. maddesi uyarınca yıkımı ve aynı Kanunun 42. maddesi uyarınca para cezası verilmesine ilişkin … tarih ve … sayılı Enez Belediye Encümeni kararının yıkıma ilişkin kısmı ile … tarih ve … sayılı Enez Belediyesi Fen İşleri Müdürlüğü işleminin iptali istenilmiştir.
 
@@ -130,6 +142,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize 
 
 ## Danıştay İdare Dava Daireleri Kurulu 2022/1834 E., 2022/3296 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/879064000)
+
 06/06/2018 tarih ve 30443 sayılı Resmi Gazete'de yayımlanan "Yapı Kayıt Belgesi Verilmesine İlişkin Usul ve Esaslar" başlıklı Tebliğ'in 5. maddesinin ikinci fıkrasının (a) bendinin iptali istenilmiştir.
 
 …
@@ -150,6 +164,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Danıştay Altıncı 
 
 ## Danıştay 8. D. 2021/3075 E., 2022/3252 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/812080900)
+
 Belediye başkanlığından düşürülme istemine dayanak teşkil eden iddiaların soyut ve hukuki dayanaktan yoksun olduğu, bahse konu iddialarla ilgili görevi kötüye kullanma, kişisel yarar sağlama veya kamu zararına sebep olma yönünden hakkında herhangi bir kanıt, soruşturma ya da kovuşturma bulunmadığı, belediye başkanı olarak göreve geldiği tarihten itibaren alınan kararları imkanlar dahilinde yerine getirmeye çalıştığı, tahsilat yapılmadığı iddiasının aksine yıllarca tahsil edilmeyen birçok belediye alacağının belediye başkanlığı döneminde tahsil edildiği, hangi meclis kararının uygulanmadığı hususu açık olmadığı gibi hiçbir belediye açısından alınan bütün kararların uygulanmasının söz konusu olmadığı, alınan kararların tamamına yakınının uygulamaya konulduğu, uygulanamayan kararlarda maddi kaynak yetersizliği ve Covid 19 pandemisi gibi mücbir sebeplerin etkili olduğu, faaliyet raporunun görüşüldüğü 01.04.2021 tarihli meclis toplantısına katılan yedi üyenin 29.01.2021 tarihinde asil üyelerin istifası sonrasında göreve başladığı ve faaliyet konuları hakkında bilgi sahibi olmadıkları, belediye başkanlığını 6.920.752,11 TL borç ile devraldığı, bahse konu borçlardan dolayı yapımına
 başlanamayan ekmek fırını, hamam, morg, gasilhane ve fakirlere aşevi projelerinin temellerinin atıldığı, mezbahane projesine ilişkin olarak çalışmalar yapıldığı ileri sürülerek istemin reddi gerektiği savunulmaktadır.
 
@@ -158,6 +174,8 @@ başlanamayan ekmek fırını, hamam, morg, gasilhane ve fakirlere aşevi projel
 Hafik Gölü kenarında bulunan restoran olarak işletilen yapının herhangi bir şekilde yapı kayıt belgesi veya yapı kullanma izin belgesi olmadığı 03.11.2021 tarihli tutanakla tespit edilmiş olup meri mevzuat gereği iş yerleri, işyeri açma ve çalışma ruhsatı alabilmeleri için yapı kullanma izin belgesi veya yapı kayıt belgesi olması gerekirken yapılan incelemede Hafik Belediyesinin yasal mevzuat hükümlerine uymadan kira sözleşmesi düzenleyerek işletmeyi kiraya verdiği 03.11.2021 tarihli tutanaktan anlaşılmıştır.
 
 ## Danıştay 13. D. 2021/4699 E., 2022/2603 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/798212600)
 
 Balıkesir ili, Ayvalık ilçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmazın imar yönünden satılmasında bir sakınca bulunmadığından satışı için Belediye Encümenine yetki verilmesine ilişkin ... Belediye Meclisi'nin ... tarih ve ... sayılı kararının ve anılan taşınmazın ... tarihinde ihale yoluyla satışa çıkartılmasına ilişkin ... tarihli işlemin iptali istenilmiştir.
 
@@ -181,6 +199,8 @@ Bu bağlamda, her ne kadar temyiz konusu Mahkeme kararında, mülkiyeti Belediye
 Adası 1/1000 ve 1/5000 ölçekli koruma amaçlı imar planlarının iptal edilmesinin söz konusu alanın kentsel sit alanı olması niteliğini ortadan kaldırmadığı dikkate alındığında, 2863 sayılı Kanun kapsamında kaldığı anlaşılan ihale konusu taşınmazın üzerindeki yapıya ilişkin olarak alınan 04/11/2018 düzenleme tarihli ve ... no'lu yapı kayıt belgesinin davacıya 3194 sayılı Kanun'un Geçici 16. maddesinin 8. fıkrası ile verilen haktan faydalanmasını sağlamayacağından, dava konusu işlemlerde hukuka aykırılık bulunmamaktadır.
 
 ## Danıştay 6. D. 2019/18780 E., 2021/5197 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/676893400)
 
 Sakarya İli, … İlçesi, … Mahallesi, … ada, … parsel sayılı taşınmazda bulunan yapının ruhsatsız olduğundan bahisle 3194 sayılı İmar Kanununun 32. maddesi uyarınca bir ay içerisinde ruhsata uygun hale getirilmesi, aksi takdirde yıkılmasına ve aynı Kanunun 42. maddesi uyarınca davacıya 10.559,82-TL para cezası verilmesine ilişkin … tarih ve … sayılı Sapanca Belediyesi Encümeni kararlarının iptali istenilmiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2017/8142 E., 2021/413 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/660490300)
+
 Danıştay Altıncı Dairesinin 11/12/2013 tarih ve E:2013/7654, K:2013/8273 sayılı bozma kararına uyularak verilen temyize konu kararda, ... İdare Mahkemesinin … tarih ve E:…, K:
 
 … sayılı kararında yer verilen tespitler de göz önünde bulundurularak dağıtım ve özet cetvellerinin incelenmesinden; dava konusu belediye encümeni kararıyla yapılan dağıtımda Eskişehir Büyükşehir Belediyesi ve Odunpazarı Belediye Başkanlığının 119,11 m2 hissesinin bulunduğu … ada, … parsel sayılı taşınmaza yönelik olarak, bu parsele daha yakın olan … ada, … parsel sayılı taşınmaz hisselerinin tahsisinin uygun olacağı, bunun dışında Eskişehir Büyükşehir Belediyesi ve Odunpazarı Belediyesinin hisselerinin genelde küçük hisseler halinde farklı parsellere dağıtıldığı, … ada, … parsel sayılı taşınmaz dışında Odunpazarı Belediyesi ve Eskişehir Büyükşehir Belediyesine herhangi bir ayrıcalık tanınmadığı, davacıya ait taşınmazın yol ve yeşil alanda kalması nedeniyle yerinden tahsis olanağı bulunmadığı, davacı taşınmazından düzenleme ortaklık payı (DOP) kesintisi yapıldıktan sonra … ada, … parsel sayılı taşınmazda, 72,32 m2 hisse tahsisi yapıldığı, tahsis edilen parsel, uygulamaya giren davacı parselinden biraz uzak da olsa …
@@ -40,6 +42,8 @@ Bu durumda, idare mahkemesince, uyuşmazlık hakkında karar verilebilmesi için
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin temyize konu … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2017/2671 E., 2020/13236 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/647633700)
 
 …
 
@@ -61,6 +65,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2016/962 E., 2020/13088 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/642807100)
+
 Hatay ili, Kırıkhan ilçesi, … mevkii, … parsel sayılı taşınmazın maliki olan davacı tarafından, … ve … sayılı parseller arasında iken imar planı değişikliği nedeniyle kapanan yolun ihdas edilerek belediye adına tescil edilmesi ve tescilden sonra imar parseli niteliği taşımadığından … parsel sayılı taşınmaz sahibine satışı, bu satışa bağlı olarak karar eki krokide gösterilen ilgili kısımların tevhidi ve bedelsiz yola terkinine ilişkin … tarih ve … sayılı Kırıkhan Belediye Encümeni kararının uygun bulunmasına yönelik … tarih ve … sayılı Kırıkhan Belediye Meclisi kararının iptali istemiyle açılan davada, dava konusu işlemin iptali yolunda … İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
 
 …
@@ -68,6 +74,8 @@ Hatay ili, Kırıkhan ilçesi, … mevkii, … parsel sayılı taşınmazın mal
 Bu durumda, uyuşmazlığa konu olayda, davacıya ait taşınmazın bulunduğu alanda parselasyon yapılmasına imkân bulunup bulunmadığının araştırılması, parselasyon yapılmasına imkân bulunmayan bir alan söz konusu ise imar plan değişikliği ile kapanan ve müstakil inşaata elverişli olmayan kadastral yolun bitişiğindeki parsel maliklerinden hangisine satışının daha uygun olacağının teknik olarak incelenmesi neticesinde bir karar verilmesi gerektiğinden, eksik incelemeye dayalı olarak verilen kararda hukuka uyarlık bulunmadığı gerekçesiyle anılan kararın bozulması gerektiği oyu ile Dairemiz kararına katılmıyorum.
 
 ## Danıştay 6. D. 2017/3669 E., 2020/12168 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/638565000)
 
 İdare Mahkemesince, Danıştay Altıncı Dairesinin 05/03/2014 tarihli, E:2013/7358, K:2014/1636 sayılı bozma kararına uyularak, yerinde yaptırılan keşif ve bilirkişi incelemesi sonucu düzenlenen rapor ile dosyadaki bilgi ve belgelerin birlikte değerlendirilmesinden, 1/5000 ölçekli ilave revizyon nazım imar planı ile yoğunluk kararlarının değiştirildiği, alanın daha önce konut alanıyken ticaret kullanımına ayrıldığı, B-3 (bitişik 3 katlı) olan kullanım kararının bu planda B-4 (bitişik 4 katlı) hmax:15.50 m., olarak belirlendiği imar planlarında verilen yoğunluk ve kat yüksekliklerinin iki ayrı yorum getirecek biçimde düzenlenemeyeceği, dolayısıyla hem 4 kat kararı, hem de 5 katlı bina yüksekliği izninin planda aynı anda gösterilmesinin uygulamada karışıklıklar ve keyfilikler yaratacağı, planlama esaslarına, kamu yararına ve şehircilik ilkelerine uygun olmadığı, yine 7 m.lik yolun 10 m.ye çıkarılırken trafik hacimleri, erişebilirlik, yol güvenliği ve trafik gereksinimlerinin nasıl hesaplandığı ve bu yolun neden genişletildiğinin belgelerden ve raporlardan tam olarak anlaşılamadığı, sadece ticaret alanına dönüştürmenin yolun genişletilmesinin açıklanmasında yetersiz olduğu, bu yolun bir
 yaya yolu olduğu ve genişletme sonrasında da bu niteliğini devam ettirdiği, yapılaşma kararları açısından yoğunluk ve nüfus değerleri değişeceğinden, bu değişikliğin plan bütününe nasıl yayıldığı, oluşacak yeni hacmin ihtiyacı olan sosyal ve teknik altyapı donatılarının, otopark ihtiyacının vb. nasıl karşılandığının belirsiz olduğu, işlemlerde hukuka uyarlık bulunmadığı sonucuna varılmıştır.
@@ -81,6 +89,8 @@ KARAR DÜZELTME TALEP EDENİN İDDİALARI : Bilirkişi raporunda 1/5000 ölçekl
 Dava konusu işlemerin iptali yolundaki … İdare Mahkemesinin … tarih ve E:…, K:… sayılı temyize konu kararının yukarıda yer verilen gerekçeyle ONANMASINA …
 
 ## Danıştay 6. D. 2016/7895 E., 2020/11509 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/636245500)
 
 Antalya ili, ... ilçesi, ... Mahallesi, ... ada, ... sayılı parselin "akaryakıt ve LPG servis istasyonu" olarak belirlenmesine ilişkin ... tarih ve ... sayılı büyükşehir belediye meclisi kararıyla onaylanan 1/5000 ölçekli nazım imar planı değişikliğinin iptali istenilmiştir.
 
@@ -106,6 +116,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin temyize konu ... İda
 
 ## Danıştay 6. D. 2019/5601 E., 2020/10643 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/632389700)
+
 Temyize konu kararda, davacı tarafından, 28/04/2016 tarihinde yapılan duruşmada dava dosyasına eklenen Maliye ve Gümrük Bakanlığı Takdir Komisyonu'nun ... tarih ve ... sayılı kararında, uyuşmazlık konusu yapının 1982 yılında inşa edildiği hususunun tespit edildiği, 14/11/1975 tarihli, 15142 sayılı Resmi Gazete'de yayımlanan (6785/1605 sayılı) "İmar Kanununun Ek 7 ve 8 inci Maddelerine İlişkin Yönetmelik"in 1.03 üncü maddesi kapsamında kalan, ancak kıyı içermeyen köy ve mezraların yerleşik alanlarında yapılmış yapıların imar mevzuatına uygun inşa edilmiş yapılar olarak kabul edileceği düzenlemesi uyarınca, 1982'de inşa edildiği tespit edilen dava konusu yapının imar mevzuatına uygun inşa edilerek kullanma izni almış yapı kapsamında olduğu, bu bağlamda, dava konusu yıkım ve para cezası verilmesine yönelik encümen kararında hukuka uyarlık bulunmadığı sonucuna varılmıştır.
 
 …
@@ -121,6 +133,8 @@ Bu durumda, uyuşmazlık konusu yapının inşa edildiği taşınmazın 1982 yı
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize konu ... İdare Mahkemesinin ... tarih ve E: ...
 
 ## Danıştay 6. D. 2019/10700 E., 2020/10498 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/780786100)
 
 …
 
@@ -144,6 +158,8 @@ Davanın yukarıda özetlenen gerekçeyle kısmen reddine, kısmen dava konusu i
 
 ## Danıştay 6. D. 2016/9261 E., 2020/9708 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/626484600)
+
 Temyize konu kararda; taşınmazların yirmi yılı aşkın zamandır kısıtlı durumda bulunduğu, fiili olarak 1/1000 ölçekli uygulama imar planındaki amacına uygun olarak kullanılmadığı gibi imar planı plan değişikliğine de gidilmediği, uygulama imar planının yürürlüğe girmesi üzerinden uzun zaman geçmesine karşın kamulaştırma yapılmadığı, bu nedenle davacıların mülkiyet hakkının belirsiz süreyle kısıtlandığı, İmar Kanununun 10. maddesi uygulanmak suretiyle dava konusu taşınmaz hakkında davacının talepleri dikkate alınarak işlem tesis edilmesi veya anılan taşınmaz imar programına alınarak kamulaştırma işlemlerinin gecikmeksizin sonuçlandırılması gerektiği, dava açıldıktan sonra davalı idare tarafından davacıya verilen cevapta da kamulaştırma işlemleri bakımından belirsizliğin devam ettiği sonucuna ulaşılmıştır.
 
 …
@@ -161,6 +177,8 @@ DANIŞTAY TETKİK HAKİMİ …'IN DÜŞÜNCESİ : Görülmekte olan davada, dava
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize konu … İdare Mahkemesinin … tarih ve E:…
 
 ## Danıştay 6. D. 2018/4376 E., 2020/9677 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/626467200)
 
 Temyize konu kararda; yerinde yaptırılan keşif ve bilirkişi incelemesi üzerine düzenlenen raporun ve dosyanın birlikte değerlendirilmesinden, taşınmazın 1/25000 ölçekli nazım imar planında gelişme konut alanında kaldığı, dava konusu planların üst ölçekli plana uygun olduğu, yapılaşmanın kıyıyla ilişkisi açısından 06/02/2009 tarihli meclis kararına göre dava konusu alanda 11/07/1992 tarihi öncesinde 1/1000 ölçekli planın bulunduğu dikkate alındığında, alanda kısmi yapılaşma koşullarının gerçekleştiği, taşınmazın yapılaşmaya açılmasının şehircilik ilkelerine aykırı olmadığı, taşınmazın turizm tesis alanı olarak belirlenmesi ile taşınmaz üzerinde planlanan 7 metre yolun güzergahının değiştirilmesi açısından, yolun doğuya kaydırılmasıyla sahil şeridine ulaşımın zorlaştığı ve kıyı ile bağlantının zayıfladığı, ancak bu durumun ulaşım altyapısı ve yol güzergahına ilişkin ilkelere aykırı olmadığı, yolun kaydırılmasıyla ortaya çıkan durumda da ulaşım sürekliliğinin sağlandığı sonucuna varılmıştır.
 
@@ -184,6 +202,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin temyize konu ... İda
 
 ## Danıştay 6. D. 2016/7685 E., 2020/9273 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/632842900)
+
 Temyize konu kararda; dava dosyası ile yerinde yaptırılan keşif ve bilirkişi incelemesi sonucu düzenlenen bilirkişi raporunun birlikte değerlendirilmesinden, 1/5000 ölçekli nazım imar planında dava konusu parselin bir kısmına "eğitim kampüs alanı" kullanımı getirildiği, dava konusu 1/1000 ölçekli uygulama imar planında ise üst ölçekli planda getirilen kullanım kararının korunduğu, bu durumda 1/1000 ölçekli uygulama imar planının üst ölçekli nazım imar planına, planlama tekniklerine, kamu yararına uygun olduğu, parselasyon işlemine ilişkin düzenleme sınırının mevzuata uygun belirlendiği, düzenleme ortaklık payının (DOP) doğru hesaplandığı, parsellerden eşit oranda DOP kesintisi yapıldığı, minimum parsel büyüklüğü şartı nedeniyle davacı hisselerinin DOP kesintisi ve müstakil olarak tahsis edilen parseller dışında kalan kısmının (572,29 m²) hisselendirilmesinin teknik zorunluluk olduğu, parselasyonda hukuka aykırılık bulunmadığı sonucuna varılmıştır.
 
 …
@@ -199,6 +219,8 @@ Bu durumda, dağıtım cetvellerinin eksik ve yetersiz olduğu anlaşıldığın
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin temyize konu … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2016/12567 E., 2020/9193 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/630414700)
 
 Temyize konu kararda; dosyanın ve yerinde yaptırılan keşif ve bilirkişi incelemesi neticesinde düzenlenen raporun birlikte değerlendirilmesinden, taşınmazın ticaret alanı belirlenmesinin dayanak 1/5000 ölçekli nazım imar planı revizyonuna uygun olduğu, imar planının ölçeğinin gerektirdiği ayrıntıda hazırlandığı, somut ve yerleşmeye özel veriler içerdiği, dava konusu edilen imar planından önceki 2001 tarihli 1/1000 ölçekli uygulama imar planında 30.01.2001 tarihinde …
 Genel Müdürlüğünce onaylanan jeolojik etüt raporlarının dikkate alındığı ve taşınmaz yönünden 3 kat, komşu parseller yönünden 6 kat yapılaşma koşulunun belirlendiği, taşınmazın bulunduğu alanda aynı konumda olan taşınmazlarla aynı yapılaşma koşullarının öngörülmesinin imar planı bütünlüğü açısından önemli olduğu değerlendirilmekle birlikte, bahse konu alanın 2001 tarihli imar planları doğrultusunda genel olarak yapılaşmış olduğu ve donatı dengesinin mevcut plan koşullarına göre belirlenmiş olması nedeniyle, uyuşmazlık konusu taşınmaz açısından yapılaşma koşullarının 3 kattan 6 kata arttırılmasının planlama esaslarına aykırı olduğu, ayrıca teknik ve sosyal donatı alanlarının belirlenmesi ve mekansal dağılımına ilişkin kararların 1/5000 ölçekli nazım imar planı kapsamında ele alınması gereken kararlar olduğundan yoğunluk ve donatı dengesini değiştirecek değişikliklerin dava konusu 1/1000 ölçekli uygulama imar planının konusunu oluşturmadığı, dolayısı ile 2001 tarihli imar planında taşınmaz açısından belirlenen bitişik nizam 3 kat yapılaşma koşulunun, dava konusu edilen imar planında da korunmasının dayanak 1/5000 ölçekli nazım imar planına, imar mevzuatına, şehircilik ilkelerine,
@@ -218,6 +240,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin temyize konu … İda
 
 ## Danıştay 6. D. 2016/2205 E., 2020/9174 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/629295500)
+
 Temyize konu kararda; dosyanın ve mahallinde yaptırılan keşif ve bilirkişi incelemesi sonucu düzenlenen raporun birlikte değerlendirilmesinden, …
 
 …
@@ -233,6 +257,8 @@ Bu durumda, İdare Mahkemesince, öncelikle dava konusu alt ölçekli imar plan�
 Dava konusu işlemin … ada …-…-… parsel ve … ada … parsele sayılı taşınmaza ilişkin kısmının reddine, değişikliğin …, …, …, …, …, …, …, …, …, …, …, …, …, …, …,…, …, …, …, …, …, …, …, …, …, …, …, …, … ada sayılı taşınmazlara ilişkin kısmının iptaline ilişkin temyize konu .... İdare Mahkemesinin … tarih ve E:…
 
 ## Danıştay 6. D. 2016/2463 E., 2020/9145 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/629258200)
 
 Temyize konu kararda; dava konusu parselin 1/1000 ölçekli uygulama imar planında "sağlık tesisi alanı" olarak düzenlendiği, plan notlarında "sağlık tesis alanı"na ilişkin açıklamalarda "Bu alanlarda projeye göre uygulama yapılacak olup hastane, poliklinik, dispanser, sağlık merkezi, sağlık evi ve doğum evi gibi tesisler yer alabilir." şeklinde düzenlemelere yer verildiği belediye tarafından inşaatına başlanan "halk sağlığı evi" inşaatının da plan notlarında yer alan düzenlemelere göre planlama tekniği ve kamu yararına da uygun olduğu gibi plan notlarına karşı da dava açılmadığı anlaşıldığından dava konusu işlemde hukuka aykırılık bulunmadığı sonucuna ulaşıldığı gerekçesiyle davanın reddine, karar verilmiştir.
 
@@ -254,6 +280,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin temyize konu … İda
 
 ## Danıştay 6. D. 2016/8693 E., 2020/8504 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/629280000)
+
 Temyize konu kararda; dosyanın ve yerinde yaptırılan keşif ve bilirkişi incelemesi neticesinde düzenlenen raporun birlikte değerlendirilmesinden, düzenleme ortaklık payının (DOP) 0,3999775 oranında hesaplanarak her taşınmazdan eşit oranda alındığı, uygulamaya giren bazı taşınmazların geometrik şekilleri düzgün olmadığından yürürlükteki 1/1000 ölçekli uygulama imar planına uygun imar parselleri oluşturulduğu, davacıya kısmen kadastral taşınmazının olduğu yerde kısmen de hukuki zorunluluktan dolayı … ada, … parsel ile … ada … ve … sayılı imar parsellerinden yer verildiği ve davacının taşınmazı yönünden değer kaybı oluşmadığı, parselasyon işleminin imar mevzuatına, dağıtım ilke ve tekniklerine, kamu yararına uygun olduğu sonucuna varılmıştır.
 
 …
@@ -269,6 +297,8 @@ Diğer yandan davacı tarafın, müstakilen maliki olduğu taşınmazına karş�
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin temyize konu … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 8. D. 2019/3099 E., 2020/5030 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/636201300)
 
 …
 

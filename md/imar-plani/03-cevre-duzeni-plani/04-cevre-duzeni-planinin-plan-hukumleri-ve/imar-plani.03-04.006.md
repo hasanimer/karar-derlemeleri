@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2018/5903 E., 2021/244 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/647881000)
+
 Davanın süresinde açılmadığı, davacının dava açma ehliyetinin bulunmadığı, özelleştirme programında bulunan taşınmazlara yönelik her tür ve ölçekteki plan yapma yetkisinin Özelleştirme İdaresi Başkanlığına, onaylama yetkisinin ise Özelleştirme Yüksek Kuruluna ait olduğu, İzmir ili, 38.
 
 …
@@ -34,6 +36,8 @@ Davanın süresinde açılmadığı, davacının dava açma ehliyetinin bulunmad
 
 ## Danıştay 6. D. 2014/10295 E., 2020/14079 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/673462600)
+
 Hukuki dayanaktan yoksun olduğu ileri sürülen davanın aşağıda ayrıntısı yazılı nedenlerle reddi gerektiği savunulmaktadır.
 
 …
@@ -45,6 +49,8 @@ Hukuki dayanaktan yoksun olduğu ileri sürülen davanın aşağıda ayrıntıs�
 Diğer kısımlar yönünden DAVANIN REDDİNE …
 
 ## Danıştay 6. D. 2015/8583 E., 2020/14077 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/677105300)
 
 Dava konusu işlemde, kararın içeriğinde ayrıntılı olarak yer verilien iddialar doğrultusunda, şehircilik ilkelerine, planlama esaslarına ve kamu yararına uyarlık bulunmadığı ileri sürülmüştür.
 
@@ -61,6 +67,8 @@ Dairemizce yapılan değerlendirmede; Maden alanlarına ilişkin ayrıntılı bi
 Özel kanunlara tabi alanlara ilişkin Plan Uygulama Hükümlerinin 7.12., Termik santrallere ilişkin Plan Açıklama Raporunun 9.4.2.1. ve Plan Uygulama Hükümlerinin 8.3. , 8.23.4., 7.34., 8.14.7., 8.7.4., ... paftası Çanakkale İlinde; ...'nin batısındaki tercihli kullanım alanları ile turizm tesis alanı, ... ve ... arası sulak alan sınırı içindeki gelişme alanı, ... Gelişme Alanı ve Sanayi ve Depolama Bölgesi, ... Paftası; Karakadılar–Durali arası sanayi alanı, ... Paftası; Gönen Barajı Koruma Kuşakları içinde Pazarköy gelişme alanı, ... Paftası; Balıkesir İli, Susurluk Barajı Kuşaklarında Kepsut gelişme alanının Mutlak Koruma Alanı içinde kalan kısım yönlerinden oybirliği, Plan Uygulama Hükümlerinin, 7.35. maddesi yönünden oyçokluğu ile İPTALİNE …
 
 ## Danıştay 6. D. 2016/1548 E., 2020/10861 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/782804100)
 
 Temyize konu kararda; dava dosyasındaki mevcut bilgi ve belgeler ile mahallinde yaptırılan keşif ve bilirkişi incelemesi neticesinde hazırlanan bilirkişi raporunun birlikte değerlendirilmesinden; plan hükümlerine ilişkin değerlendirmede;
 “Bu plan kapsamındaki alanlarda ihtiyaç olması halinde, güvenlik, resmi-idari, sağlık, eğitim vb. sosyal donatı alanları, kentsel yeşil-rekreasyon, su deposu, trafo, arıtma tesisleri, teknik altyapı alanları, çevre kirliliğinin önlenmesi amacı ile kent veya bölgeye yönelik her türlü atık bertaraf tesisleri ve bunlarla entegre geri kazanım tesisleri, karayolu, denizyolu, enerji üretimi ve iletimine ilişkin kullanımlar için bu planın koruma, gelişme ve planlama ilkeleri doğrultusunda ilgili mevzuat, kurum ve kuruluşların görüşleri dikkate alınarak, çevre düzeni planı değişikliğine gerek olmaksızın, alt ölçekli imar planlarında düzenleme yapılabilir ve onaylanabilir.” şeklinde olan 4.15 sayılı plan hükmünde listelenen (sosyal donatı alanı, idari tesis alanı, entegre geri kazanım tesisi, karayolu, denizyolu gibi) bazı fonksiyonların turizm merkezi olarak gelişmesi istenen ve doğal niteliği gereği koruma hedefleri doğrultusunda ele alınması gereken bir alan için kullanım yoğunluğunu artırıcı olduğu, diğer taraftan, sosyal donatı alanı, rekreasyon alanı, teknik altyapı tesisi gibi fonksiyonların da çevre düzeni planı ölçeğinde karar verilmesi gerekli fonksiyonlar olarak
@@ -81,6 +89,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize 
 
 ## Danıştay 6. D. 2013/9073 E., 2020/2277 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/677083500)
+
 Dava konusu işlemin aşağıda ayrıntısı yazılı nedenlerle şehircilik ilkelerine, planlama esaslarına ve kamu yararına aykırılık bulunmadığı ileri sürülerek iptaline karar verilmesi gerektiği ileri sürülmektedir.
 
 …
@@ -97,6 +107,8 @@ Dosyada mevcut bilirkişi raporunda "11.11 2008 tarihli 27051 sayılı Resmi Gaz
 Diğer açılardan DAVANIN REDDİNE …
 
 ## Danıştay 6. D. 2015/732 E., 2020/2217 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/731740400)
 
 Dava konusu planın katılımcı ve halkı bilgilendirme mekanizmalı bir planlama anlayışından uzak şekilde onaylandığı, 2040 yılı projeksiyonu ile yapılan planda önümüzdeki 26 senede beklenen nüfus artışının yaklaşık %4,16 olarak görüldüğü ve öngörülen nüfusun 11000 kişi olarak planlandığı, oysa aynı süreçte Türkiye geneli için öngörülen nüfus artışının %1.2-1.32 arasında olduğu, bu projeksiyonda adanın nüfus artış profili incelendiğinde gerçek dışı ve çok yüksek olduğu, Bozcaada için de geçerli olan tarım arazileri yapılaşma koşullarının Bozcaada için çok yüksek olduğu ve mutlaka Bozcaada için tekrar düzenlenip tarım arazilerini ve bağcılığı koruma amaçlı kısıtlanması gerektiği, adanın güney sahilinin yoğunluk ve tarım dışı nüfus artışı düşüncesiyle, eşitlik kuralları dikkate alınmadan projelendirildiği, Çevre Düzeni Planındaki günübirlik alanları adanın doğu ve güneydeki sahillerin restoran, kafe, büfe ve benzeri yapılarla dolmasına ve doğal yapısının ve değerlerin bozulmasına neden olacağı, Plan Uygulama Hükümlerinin 8.4.1.1.10. sayılı maddesinin adaya uygulanmasının sakıncalı olacağı, böyle bir uygulamanın yapılaşma emsallerini %50 dolayında artıracak nitelikte olduğu, nüfus artışı
 düşüncesi üzerine planlanan güney sahilleri ve Ova Mevkiindeki yolların doğal topografyayı bozduğu, adanın özgün bitki örtüsünü tehlikeye attığı iddia edilmiştir.

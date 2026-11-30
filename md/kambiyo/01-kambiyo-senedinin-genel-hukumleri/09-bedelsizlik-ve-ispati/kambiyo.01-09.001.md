@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2021/1496 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/724670200)
+
 4\.
 
 …
@@ -36,6 +38,8 @@ Ancak kural olarak kambiyo senedinin teminat olarak verilmesi senedin doğrudan 
 
 ## Yargıtay HGK 2021/177 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/678499200)
+
 5\.
 
 …
@@ -44,6 +48,8 @@ Kural olarak, borç senedi borçluya geri verilmişse, borç sona ermiş sayıl�
 Somut olayda 01.02.2009 tarihinde yenilendiği ileri sürülen çeklerin bu tarihte borçlunun elinde olmadığı, bankalarca gönderilen cevabi yazı içeriğinden çeklerden dört adedinin (5498, 5497, 7184, 7185 seri numaralı çekler) dava açılmadan önce (en son 06.03.2009 tarihinde) ve üç adet çekin düzenlenme tarihinden önce iade edildiği, bedelsiz iade edildiği savunulan çeklerin bankaya dönüş tarihlerinin teslimden çok daha sonra olduğu hususları sabittir. Bu durumda davalının bedelsiz iade yönündeki savunmasının aksine, yenileme iradesinin bulunmadığı, önceki çek bedellerinin tahsili amacıyla hareket edildiği kabul edilmelidir. Mevcut dosya kapsamından ispat yükü üzerinde olan davalı alacaklı, çeklerin bedellerinin tahsil edilmeksizin davacı borçluya iade edildiğini kanıtlayamadığından mahkemece verilen direnme kararı yerindedir.
 
 ## Yargıtay HGK 2020/258 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/602237100)
 
 4\.
 
@@ -58,6 +64,8 @@ Kambiyo senetlerinde kamu itimadına mazhar olma ilkesi çerçevesinde ortaya ç
 İspat konusuna gelince; niteliği gereği bile bile borçlu zararına hareketin varlığının senetle ispatı aranmaz. Yani, borçlu, hamil olan davalılara karşı kambiyo senedini iktisap ederken bile bile borçlunun zararına hareket ettiğini, kambiyo senedinin bedelsiz olduğunu bilebilecek durumda olduğunu tanık dâhil her türlü delille ispat edebilir. Bununla birlikte, ispat yükü senet borçlusunun üzerinde olup, borçlu tarafından hem defilerin varlığı (ki bu defi bedelsizlik ise senede karşı senetle ispat kuralları gereği kesin delillerle ispatı gerekecektir) hem de bunların senedi iktisap ederken hamil tarafından bilindiğinin ispatlanması gerekmektedir.
 
 ## Yargıtay HGK 2019/459 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/520326500)
 
 Davalı vekili, kira sözleşmelerine ilişkin iddia ve taleplerin muhatabının otelin kiracısı Mathan Turizm Ltd. Şti. olduğunu, husumetin anılan şirkete yöneltilmesi gerektiğini davacının nakdi borcu nedeniyle toplam beş adet bono verdiğini bildirerek davanın reddini istemiştir.
 
@@ -80,6 +88,8 @@ S O N U Ç: Taraf vekillerinin temyiz itirazlarının kabulü ile Özel Daire bo
 
 ## Yargıtay HGK 2015/1532 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/100548900)
+
 Mahkemece yapılan yargılama sonucunda, davacının davaya konu takip dosyasında 15.07.2010 ödeme tarihli 6.000-TL bedelli senetten dolayı asıl alacak olarak borcunun 1.477,75-TL olduğunun (2.622,25-TL borcunun bulunmadığının) tespitine, davalı tarafın kötüniyetli olduğu ispat edilemediğinden kötüniyet tazminatına hükmedilmesine yer olmadığına karar verilmiş, hüküm her iki taraf vekillerince temyiz edilmiştir.
 
 Dava, kambiyo senedi nedeniyle borçlu olunmadığının tespitine ilişkin olup, bonoda "malen" kaydı bulunmaktadır.
@@ -96,6 +106,8 @@ SONUÇ:Davalı vekilinin temyiz itirazlarının kabulü ile; direnme kararının
 
 ## Yargıtay HGK 2015/885 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/112575300)
+
 Mahkemece iddia, savunma ve toplanan deliler doğrultusunda, davacılar tarafından ileri sürülen iddiaların usulüne uygun delilerle kanıtlanamadığı, davacılar tarafından davalıya teklif olunan yeminin davalı yanca usulüne uygun eda edildiği, maddi ve manevi tazminat koşullarının bulunmadığı gerekçeleriyle davanın reddine karar verilmiş, hüküm davacılar vekilince temyiz edilmiştir.
 
 …
@@ -111,6 +123,8 @@ Bono nedeniyle borçlu olunmadığının tespitini içeren davada ispat yükü, 
 . B)Yukarıda (II) numaralı bentte açıklanan nedenle, davacı G. İnşaat Emlak Yat. San. Tic. Ltd. Şti. vekilinin temyiz itirazlarının kabulü ile; direnme kararının Özel Daire bozma ilamında gösterilen nedenlerden dolayı 6217 sayılı Kanun'un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici Madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 11. HD 2024/6579 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1071318100)
 
 Davacı vekili dava dilekçesinde; müvekkilinin Çağrı Eczanesi isimli iş yerinin işletmecisi olduğunu, müvekkili aleyhine davalı tarafından Bingöl İş Bankası Şubesine ait 3147101 numaralı çeke dayalı olarak icra takibi başlatıldığını, dava konusu çekte alacaklı olarak görünen ... isimli şahsın bu eczane bünyesinde çalışan sigortalı işçi olduğunu, bu kişiye eczanenin resmi ve özel işlerinin takibi için müvekkili tarafından vekâletname verildiğini, müvekkilinin de bahse konu çekin bulunduğu koçanı eczanenin ödemelerini yapmak üzere karşılıklı ... ilişkisine dayalı olarak ...'ya verdiğini, eczanenin Selçuk Ecza Deposuna olan ödemesi nedeniyle müvekkilinin çek koçanında bulunan ilk sıradaki çeke boş olarak imza atıp ...'ya verdiğini, ...'nın bu çeki uhdesinde sakladığını, ayrıca çekin alıkonulduğunun anlaşılmaması için ...'nın çekin dip koçanını da imha ettiğini, daha sonra geçen süre zarfında ...'nın iş yerinden ayrıldığını, müvekkilinin de davalıyı bunun üzerine vekâletten azlettiğini, daha sonra davalının bu boş çeki doldurarak İş Bankasına ibraz ettiğini, İş Bankası tarafından çek üzerine "karşılığı yoktur" şerhi düşüldüğünü, bunun üzerine davalının bu çeke dayalı olarak müvekkili
 aleyhine icra takibi başlattığını, davalının dava konusu çekin içeriğini kötü niyetli olarak doldurup icraya verdiğini, Mahkemece müvekkili ve davalı arasındaki sosyal ve hukuki durumunun araştırıldığı vakit bu durumun ortaya çıkacağını iddia ederek müvekkilinin dava konusu çekten dolayı davalıya borcunun olmadığının tespitine karar verilmesini talep etmiştir.
@@ -134,6 +148,8 @@ VI.SONUÇ: Yukarda açıklanan nedenlerle, davacının temyiz isteminin reddi il
 
 ## Yargıtay 11. HD 2024/4449 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1061021400)
+
 Davacılar vekili dava dilekçesinde; davalı tarafından müvekkili aleyhine 600.000,00 TL bedelli l adet sahte bono düzenlemek suretiyle Bigadiç İcra Müdürlüğünün 2010/732 E. sayılı dosyası ile icra takibine girişildiğini, müvekkilinin böyle bir borcu olmadığı gibi davalıya 600.000,00 TL'lik bono vermediğini, davalı hakkında şikayetçi olunduğunu, Balıkesir 2.Ağır Ceza Mahkemesinde 2013/74 E. sayısı ile kamu davası açıldığını, hazırlanan iddianamede 600.000,00 TL elden para aldığı iddia edilen şahsın mal varlığında artış olmadığını, bu paranın elden tesliminin hayatın olağan akışına aykırı olduğunu, 20.000,00 TL ödeme banka aracılığıyla yapılmasına rağmen 600.000,00 TL'nin elden ödeme iddiasının kabul edilemez olduğunu, yine davalının yıllardır ticaret yapan bir kimse olarak hiç bono almadan elden 70.000,00 TL ve 180.000,00 TL vermesinin hayatın olağan akışına aykırı olduğunu, yine davalının 180.000,00 TL ve 70.000,00 TL'yi elden verdiğini, 30.000,00 TL'ye traktör verip 20.000,00 TL'yi bankadan hesap açtırdığını belirterek 300.000,00 TL ödeme yaptığını belirtmesine rağmen 600.000,00 TL'lik icra takibi yaparak kötüniyetini ortaya koyduğunu, sahte bonoya dayalı takip yapılmasındaki
 amacın haciz ve satış baskısı oluşturarak müvekkilinin Tenekeli Restorandaki hissesini almak olduğunu, ceza dosyasında bonoya yönelik yapılan incelemede bonodaki imzanın müvekkiline ait olup olmadığının belirlenemediğini ileri sürerek müvekkilinin anılan bononun borçlusu olmadığının tespitine haksız ve kötü niyetli takip yapan davalının senet miktarı olan 600.000,00 TL üzerinden %20 kötü niyet tazminatına mahkum edilmesini talep etmiştir.
 
@@ -153,6 +169,8 @@ verilmesine oy çokluğuyla karar verilmiştir.
 Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2024/426 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1059743000)
 
 Davacı vekili asıl dava dilekçesinde; davacının davalı şirkete 4 adet 106.000,00 TL bedelli avans çekleri verdiğini, ancak davalı şirketin taahhütlerini yerine getirmediğini, beton teslim etmediğini, çeklerin bedelsiz kaldığını iddia ederek dava konusu çeklerden dolayı borçlu olmadığının tespitine ve çeklerin iptaline karar verilmesini talep etmiştir.
 
@@ -174,6 +192,8 @@ Mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2023/4450 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/933330100)
+
 Davacılar vekili asıl davada dava dilekçesinde; müvekkillerinin davalı ile kurdukları ticari ilişki ile sera malzemelerinin davalıdan satın alınması hususunda anlaşıldığını, ancak davalının verilen çekler karşılığında sera malzemelerinin göndermediğini, çekleri de iade etmediğini ve kötü niyetli olarak takip başlattığını ileri sürerek 50.000,00'er TL 'lik iki adet çekten dolayı borçlu olmadığının tespitini, icra takibinin iptalini, davalının haksız ve kötüniyetli olarak icra takibine konu ettiği davaya konu çeklerin meblağı 100.000,00 TL’nin %20’sinden aşağı olmamak üzere kötü niyet tazminatının karar tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsili ile müvekkillerine ödenmesine karar verilmesini talep etmiştir.
 
 …
@@ -189,6 +209,8 @@ Bölge Adliye Mahkemesince dava konusu çekler yönünden bedelsizlik iddiasın�
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2023/4225 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/954732500)
 
 Davacılar vekili dava dilekçesinde;
 2005 yılı Nisan ayında davalı Bulduk İnşaat'ın müvekkili şirketin %50 hissesine sahip ortağı olduğunu, şirket müdürlüğüne ... ile ...'ın getirildiğini, şirketi borçlandırmada çift imza, diğer hallerde ise tek imza ile şirketin yönetildiğini, davalı şirketin ortaklığının 30.07.2010 tarihinde sona erdiğini, davalının hisselerini bedelsiz olarak ... ve... 'a devrettiğini, müvekkilinin ağır kalp ameliyatı geçirmesi nedeniyle müvekkilinin şirketle fiili bağlantısının kesildiğini, bu süreçte davalıların şirketin içini boşalttığını, hisse devrinden sonra şirket defterleri incelendiğinde davalı şirketin 274.792,45 TL borç bakiyesinin kaldığını ve bu tutarın ödenmediğini, bu tutarı davalıların usulsüz işlemlerle zimmetlerine geçirdiklerini, davalı şirketin ortaklıktan ayrılmasından sonra müvekkili şirketin 139.453,00 TL vergi borcu bulunduğunun ortaya çıktığını, bu borçtan davalı şirket ile ortaklarının da sorumlu olduğunu, şirketin devirden önceki vergi borcu 69.726,00 TL olup bu borcun davalı şirket tarafından ödenmesi gerektiğini, müvekkili şirket tarafından Doruk İnşaat'tan alınan 20.000,00 TL bedelli çeki davalıların zimmetine geçirerek müvekkiline iade etmediklerini ileri sürerek
@@ -208,6 +230,8 @@ davacının davalılarca şirketin içinin boşaltıldığı, borçların gizlen
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2022/1096 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/748871300)
 
 Davacı vekili, davalının davacı aleyhine 15.01.2015 tarihli bloke çeke dayalı ilamsız icra takibi yaptığını, davacının davalıdan İstanbul Bahçelievler'de bulunan bir daireyi KDV dahil 398.700.-TL'ye satın aldığını, bedelinin 12/01/2015 tarihli Garanti Barter A.Ş.'ye ait barter çekiyle ödendiğini, davalı ile ikinci bir gayrimenkulün devri konusunda da anlaşılmasına rağmen bu gayrimenkulün devrinin sağlanmadığını ve ikinci gayrimenkulün devir bedeli için verilen icra takibine konu bloke çekin konusuz hale geldiğini ancak davalının bu çeki iade etmediğini, davacının ihtiyati haciz baskısı altında 400.000.-TL'yi ödemek zorunda kaldığını ileri sürerek icra takibinin iptaline, müvekkilinin takip nedeniyle davalıya borçlu olmadığının tespitine, ödenen bedelin istirdatına ve kötü niyet tazminatına karar verilmesini talep etmiştir.
 

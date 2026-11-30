@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 12. HD 2016/6609 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/221090900)
+
 Somut olayda takip alacaklısı ...'nin, ibraz işlemlerini yukarıda belirtilen yönetmelik hükmü gereği muhatap Yapı Kredi Bankası adına vekaleten yaptığı görülmektedir. Takip alacaklısı .... aynı zamanda muhatap banka durumunda olmadığından ve çek adı geçen banka tarafından ibraz edildiğinden, takip yapan bankanın yetkili hamil olduğunun kabulü gerekir.
 
 Ancak alacaklının kambiyo senetlerine mahsus haciz yolu ile başlattığı takipte dayanak çek adı altındaki belgede, keşide yerinin D.bakır olarak yazılı olduğu görülmüştür. 6102 Sayılı TTK'nun 780/1-e maddesine göre, düzenleme yerinin gösterilmesi çekin şekil koşulu olup, aynı kanunun 796 maddesi gereğince ibraz süresi çekin düzenlendiği yere göre belli edileceğinden, düzenleme yerinin hiçbir kuşku ve duraksamaya yer vermeyecek şekilde açıkça gösterilmesi gerekir. 14.12.1992 tarih ve 1991/1-1992/5 sayılı İçtihadı Birleştirme Kararında da açıklandığı üzere, kısaltılmış olarak yazılan keşide yerinin (... dışında) yukarıda yazılı ilkeye uygun bulunmaması halinde takip dayanağı belgenin çek niteliğinde kabulü söz konusu olamaz.
@@ -29,6 +31,8 @@ Ancak alacaklının kambiyo senetlerine mahsus haciz yolu ile başlattığı tak
 Bu durumda takip dayanağı belgede geçerli bir düzenleme yeri bulunmadığından çek vasfında olmayıp, mahkemece takibin bu nedenle iptali gerekirken alacaklının yetkili hamil olmadığı gerekçesi ile iptali isabetsiz ise de karar sonucu itibari ile doğrudur.
 
 ## Yargıtay 12. HD 2016/3056 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/218825700)
 
 Borçlu ..., ödeme emrinin tebliğinden itibaren yasal 5 günlük sürede icra mahkemesine başvurmuş olup, takibin dayanağı olan senette düzenlenme yerinin bulunmadığı, dolayısıyla TTK'nun 776/f maddesi uyarınca, senedin kambiyo senedi vasfını haiz olmadığı, bu durumda anılan senede istinaden kambiyo senetlerine mahsus haciz yolu ile takip yapılamayacağı cihetle, adı geçen borçlu hakkındaki takibin İİK.170/a-2. maddesi gereğince iptaline karar verilmesi gerekirken, istemin süre aşımından reddi doğru değildir.
 
@@ -38,17 +42,23 @@ Borçlu ...'in asıl karara yönelik temyiz itirazlarının kabulü ile mahkeme 
 
 ## Yargıtay 12. HD 2015/30321 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/164012400)
+
 TTK'nun 776/1-f maddesi gereğince senette tanzim yerinin yazılı olması gereklidir. Aynı Kanun'un 777/4. maddesine göre ise tanzim edildiği yer gösterilmeyen bir bononun, tanzim edenin adının yanında yazılı olan yerde tanzim edilmiş sayılacağı hükme bağlanmıştır. Tanzim yeri olarak idari birim adı (kent, ilçe, bucak, köy gibi) yazılması yeterli olup ayrıca adres gösterilmesi zorunlu bulunmamaktadır. Bu nedenle takibe dayanak belgede tedavüle çıkarıldığı sırada tanzim yeri yazılı bulunmadığından kambiyo senedi vasfı yoktur. Eksikliğin sonradan giderilmiş olması sonuca etkili değildir. O halde, mahkemece İİK.nun 170/a maddesi gereğince takibin iptaline karar vermek gerekirken bu hususun gözardı edilerek istemin reddi isabetsizdir.
 
 SONUÇ : Borçluların temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2015/28470 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/402693000)
+
 6102 sayılı TTK'nun 780/5. maddesi uyarınca çekte keşide yeri zorunlu unsurlardan olup, geçerli bir keşide yerinden bahsedilebilmesi için keşide yerinin idari birim olarak yazılması gereklidir. Aynı Kanunun 781/3. maddesine göre de, keşide yeri gösterilmemiş olan çek, keşidecinin adı yanında yazılı olan yerde düzenlenmiş sayılır.Somut olayda, takibe konu çek üzerinde keşidecinin vergi kimlik numarası üzerinde ... /... yazıldığı görülmektedir.O halde, mahkemece, takip dayanağı çekte keşide yeri bulunduğundan şikayetin reddine karar verilmesi gerekirken kabulü ile takibin iptali yönünde hüküm kurulması isabetsizdir.
 
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2015/19840 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/108280700)
 
 İİK.nun 50.maddesi göndermesiyle, bonoya dayalı olarak, borçlunun yerleşim yerindeki genel yetkili icra dairesinde (HMK. 6.md.), 6102 sayılı TTK'nun 777/3. maddesine göre ödeme yeri gösterilmeyen bonoda, düzenleme yerinin ödeme yeri olduğunun kabulü gerekeceğinden, bononun düzenleme yerinde icra takibi yapılabilir.
 
@@ -57,6 +67,8 @@ SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yu
 SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2015/18404 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/182732200)
 
 6762 Sayılı Kanunun 688/6 maddesi gereğince (6102 Sayılı TTK’nun 776/1-f maddesi) senette düzenleme yerinin ve tarihinin yazılı olması gereklidir. Aynı Kanunun 689/son maddesine göre ise, (6102 Sayılı TTK’nun 777/4. maddesi) düzenlendiği yer gösterilmeyen bir bononun, düzenleyenin adının yanında yazılı olan yerde düzenlenmiş sayılacağı hükme bağlanmıştır.
 
@@ -68,6 +80,8 @@ SONUÇ: Alacaklının temyiz itirazlarının reddi ile sonucu doğru mahkeme kar
 
 ## Yargıtay 19. HD 2015/17415 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/194334000)
+
 Mahkemece, İİK'nın 257. maddesindeki şartların borçlu yönünden oluştuğu gerekçesiyle 18.12.2014 tarihli kararı ile ihtiyati haciz talebinin kabulüne karar verilmiş, karşı taraf vekilinin yetkiye ve ihtiyati haciz kararına itirazı üzerine mahkemece 12.02.2015 tarihli ek karar ile, talep konusu bonoda Kastamonu mahkemelerinin yetkili olduğuna ilişkin kayıt bulunmakta ve kayıt yetki sözleşmesi niteliğinde ise de, 6100 sayılı HMK'nun 17. maddesinde yetki sözleşmesi düzenleyebilecek şahısların sadece tacirler veya kamu tüzel kişileri olarak belirlendiği, bonoda alacaklı ve borçlunun gerçek kişiler olduğu, bu nedenle senet üzerinde... mahkemelerinin yetkili olduğuna ilişkin yetki sözleşmesinin geçersiz olduğu, itiraz eden borçlunun yerleşim yeri ... olup,... ilçesinin İnebolu yargı çevresinde kaldığı gerekçeleriyle itirazın yetkisizlik nedeniyle kabulü ile ihtiyati haczin kaldırılmasına karar verilmiş, hüküm ihtiyati haciz talep edenler vekili tarafından temyiz edilmiştir.
 
 İhtiyati haciz kararına dayanak yapılan senette ihtilaf vukuunda yetkili mahkemeler olarak '....'' mahkemelerinin gösterildiği anlaşılmaktadır. Bono yeni Türk Ticaret Kanunu'nun 776. vd. maddelerinde düzenlenmiş olup, bu nedenle düzenleyen taraflar açısından ticari sayılır. Bu durumda, mahkemece bonodaki yetki sözleşmesinin geçerli olduğu gözetilerek ihtiyati hacze itiraz isteminin reddi gerekirken, yazılı şekilde kabulü doğru görülmemiştir.
@@ -75,6 +89,8 @@ Mahkemece, İİK'nın 257. maddesindeki şartların borçlu yönünden oluştuğ
 SONUÇ : Yukarıda açıklanan nedenlerle hükmün ihtiyati haciz talep eden yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2015/16495 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/192986300)
 
 Mahkemece, talebe konu senette bononun zorunlu unsurlarından olan ödeme tarihinin bulunmaması ve böylece senedin kambiyo senedi vasfını taşımaması nedeniyle ihtiyati haciz isteminin reddine karar verilmiş, hüküm ihtiyati haciz talep eden vekilince temyiz edilmiştir.
 
@@ -84,11 +100,15 @@ SONUÇ : Yukarıda açıklanan nedenlerle hükmün ihtiyati haciz talep eden yar
 
 ## Yargıtay 12. HD 2015/9997 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/397692900)
+
 Alacaklı tarafından üç adet bonoya dayalı olarak kambiyo senetlerine özgü haciz yoluyla icra takibine başlandığı, örnek 10 numaralı ödeme emrinin tebliği üzerine keşideci konumunda olan borçlunun yasal sürede icra mahkemesine yaptığı başvuruda; takip dayanağı bononun mücerret borç ikrarı içermediğini ileri sürerek takibin iptalini talep ettiği, mahkemece senetlerde yer alan ifadelerin, kambiyo vasfını etkilemediği gerekçesiyle itirazın reddine karar verildiği anlaşılmaktadır.Senedin teminat senedi olduğu iddiasının, senet üzerine hangi ilişkinin teminatı olduğu yazılmak suretiyle ya da senede açık atıf yapan yazılı bir belge ile ispatlanması gerekir (HGK'nun 06.03.2013 tarih ve 2012/12-768 E, 2013/312 K. sayılı ve yine HGK'nun 20.06.2001 T. ve 2001/12-496 sayılı kararları).
 
 Öte yandan bono arkasındaki yazıların altında ayrıca alacaklının imzasının bulunması da gerekmeyip konulan kayıt herkese karşı ileri sürülebilir.6102 sayılı TTK.nun 776/1-b. maddesi gereğince, bononun, kayıtsız ve şartsız belirli bir bedeli ödemek vaadini içermesi zorunlu olup, aynı Kanunun 777/1.maddesi uyarınca ise bu unsuru içermeyen bir senet bono sayılmaz.Somut olayda takip dayanağı bonoların arka yüzünde; ...ın (... bölge bayim) yapmış olduğu işlerde çıkan zarar tutarını Türkiye distribütörü olarak karşılayacağımı taahhüt ederim” ibaresinin ve keşideci borçlunun isim ve imzasının yer aldığı görülmektedir. Senet arkasında yazılı bu ibareler tek başına, onun, kayıtsız ve şartsız bir bedeli ödemek vaadi unsurunu ortadan kaldırdığından, ayrıca sözleşme bulunması gerekmez.Bu durumda alacağın tahsilinin gerekip gerekmediği yargılamayı gerektirdiğinden, mahkemece, itirazın kabulüne karar verilmesi gerekirken yazılı gerekçe ile reddi yönünde hüküm tesisi isabetsizdir.SONUÇ: Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428.
 
 ## Yargıtay 12. HD 2015/3648 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/179822000)
 
 Alacaklı tarafından borçlu aleyhine bonoya dayalı olarak kambiyo senetlerine mahsus haciz yoluyla takip başlatıldığı, örnek ... ödeme emrinin tebliği üzerine borçlunun yasal 5 günlük süre içeresinde icra mahkemesine yaptığı başvuruda, zamanaşımı itirazında bulunduğu, mahkemece takip dayanağı senedin keşide yerinin bulunmadığı gerekçesi ile İİK'nun 170/a. maddesi uyarınca takibin iptaline karar verildiği anlaşılmaktadır.
 
@@ -100,6 +120,8 @@ SONUÇ :Alacaklının karar düzeltme isteminin kabulü ile Dairemizin 10.09.201
 
 ## Yargıtay 12. HD 2015/178 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/170689300)
+
 Öte yandan, bononun unsurları TTK.'nun 776. maddesinde sayılmış olup, bu maddede bononun düzenleneceği kağıdın boyutları, cinsi, yazının ne şekilde yazılacağı konusunda herhangi bir düzenleme mevcut değildir. TTK. nun 776.maddesindeki unsurları taşıması koşuluyla, bononun el ile ya da yazıcı ile yazılması ve yazıldığı kağıdın boyutları, onun vasfını etkilemez.
 
 Somut olayda icra takibine dayanak yapılan bononun TTK. nun 726.maddesinde düzenlenen unsurların tamamını taşıdığı ve kambiyo senedi vasfında olduğu görülmekte olup, olayda, İİK. nun 170/a maddesinin de uygulanma yeri yoktur.
@@ -109,6 +131,8 @@ Somut olayda icra takibine dayanak yapılan bononun TTK. nun 726.maddesinde düz
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 13. HD 2014/37069 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/103435700)
 
 Davacı, davalı tarafından 20.09.2009 vade tarihli ve 24.000 TL bedelli senede dayanarak hakkında kambiyo senetlerine mahsus icra yoluyla takip yapıldığını,icra takibine konu senedin lehtarının dava dışı A.. S.. olduğunu, takip yapan davalının ise A.. S..'nin yakını olduğunu, dava konusu senette, borçlu adresi açık olarak yazılmadığından kambiyo senedi niteliğini taşımadığını belirterek;dava konusu senede ilişkin borçlu bulunmadığının tespitine ve senedin yasal nitelikleri taşımaması nedeniyle iptaline karar verilmesini talep etmiştir.
 
@@ -123,6 +147,8 @@ Dava ve takip konusu belgede “düzenleme yeri”nin bulunmaması sebebiyle dav
 SONUÇ:Yukarıda açıklanan nedenlerle temyiz edilen hükmü davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2014/31542 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/103145700)
 
 Davacı, davalıya 20.9.2011 tarihinde 11.500 TL ye otomobil sattığını,bakiye 9000 TL satış bedeli için iki vadesi olan senet düzenlendiğini, ilk vadeye konu 1000 TL nin ödendiğini, ödemenin senet arkasına yazıldığını ancak ikinci vadedeki ödemenin yapılmadığını,icra takibine itirazında, borcunu inkar ederek, senette tahrifattan bahsettiğini bildirerek itirazın iptali ile % 40 icra inkar tazminatının tahsiline karar verilmesini talep etmiştir.
 
@@ -140,6 +166,8 @@ SONUÇ:Yukarıda 1. ve 2. bentte açıklanan nedenlerle açıklanan nedenle kara
 
 ## Yargıtay 12. HD 2014/27495 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/87339300)
+
 Takip tarihi itibariyle uygulanması gereken 6102 sayılı TTK’nun 776/1-b maddesi gereğince, “kayıtsız ve şartsız belirli bir bedeli ödemek vaadini” içermesi bononun zorunlu unsurlarından olup, bulunmaması halinde senet kambiyo vasfında kabul edilemez.Bono illetten mücerret olup,senet metninden ayrıca ve açıkça anlaşılmadıkça, doğumuna sebep olan ilişkiden bağımsız olarak takip konusu edilebilir.
 
 6102 sayılı TTK'nun 778/1-a maddesi göndermesiyle bonolar hakkında da uygulanması gereken aynı kanunun 687/1. maddesi gereğince, kural olarak, bonodan dolayı kendisine başvurulan kimse, düzenleyen veya önceki hamillerden biriyle kendi arasında doğrudan doğruya mevcut olan münasebetlere dayanan def'ileri müracaatta bulunan hamile karşı ileri süremez. Bu kuralın istisnası da aynı fıkrada düzenlenmiştir. Buna göre, hamil, bonoyu iktisap ederken bile bile borçlunun zararına hareket etmiş ise, borçlu, keşideci veya önceki hamillerle arasındaki hukuki ilişkiden kaynaklanan def'ileri müracaatta bulunan hamile karşı da ileri sürebilecektir.
@@ -150,6 +178,8 @@ SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yu
 
 ## Yargıtay 19. HD 2014/17249 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107251500)
+
 Mahkemece, bonoda TTK'nun ilgili maddelerinde öngörülen zorunlu unsurların mevcut olduğu, itirazların İİK'nun 265. maddesi kapsamında olmadığı belirtilerek itirazın reddine karar verilmiş, kararı muteriz vekili temyiz etmiştir.
 
 Türk Ticaret Kanunu m.776/1-f hükmüne göre, “düzenleme yeri” bononun zorunlu unsurlarından biridir. Düzenleme yerinin bulunmaması halinde aynı Kanun’un m.777/4’e göre, düzenlendiği yer gösterilmeyen bir bono, düzenleyenin adının yanında yazılı olan yerde düzenlenmiş sayılır. Somut olayda, ihtiyati hacze konu senette düzenleme yeri bulunmadığı gibi “Batıkent” idari bir birim olmadığından, borçlunun adının yazıldığı yer de düzenleme yerindeki eksikliği ikame edecek nitelikte değildir. Mahkemece anılan kanun hükümleri gözetilerek itirazın değerlendirilmesi gerekirken, bononun zorunlu unsurlarının bulunduğu gerekçesiyle itirazın reddine karar verilmesi usul ve yasaya aykırıdır.
@@ -157,6 +187,8 @@ Türk Ticaret Kanunu m.776/1-f hükmüne göre, “düzenleme yeri” bononun zo
 SONUÇ: Yukarıda açıklanan nedenle kararın BOZULMASINA …
 
 ## Yargıtay 12. HD 2014/16812 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/85513000)
 
 TTK'nun 776/1-e maddesi gereğince dayanak belgenin bono vasfında olabilmesi için lehtarın gerçek ya da tüzel kişi olması zorunludur. Somut olayda 07.06.2013,21.06.2013, 30.06.2013 vade tarihli 13.000 TL bedelli bonolarda lehtar olarak gösterilen “.. Yem Gıda San” ibaresi, yukarıda yazılı madde anlamında gerçek veya tüzel kişiyi içermemektedir. Bu nedenle takip dayanağı söz konusu senetler kambiyo vasfında olmadığı gibi, alacaklının senetlerde lehtar sıfatı bulunmadığından, bu senetlerle ilgili takip hakkı da yoktur.
 
@@ -166,6 +198,8 @@ SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukar
 
 ## Yargıtay 12. HD 2014/16391 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/85162200)
+
 6102 Sayılı TTK'nun 780/1-b maddesi (6762 Sayılı TTK'nun 692/2. maddesi) gereğince, çekin kayıtsız ve şartsız muayyen bir bedelin ödenmesi için havale unsurunu içermesi ve illetten mücerret olması gerekir. Bu niteliği haiz olmayan çek, kambiyo senedi vasfında kabul edilemez.
 
 …
@@ -174,6 +208,8 @@ SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yu
 
 ## Yargıtay 12. HD 2014/15874 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/84567800)
+
 Bononun unsurlarını düzenleyen 6102 Sayılı TTK'nun 776. maddesinin 1. fıkrasının "g" bendinde, bonoyu düzenleyenin imzasının, bononun zorunlu unsurlarından olduğu belirtilmiştir. Bononun geçerli olabilmesi için bonoyu düzenleyenin isminin bonoda yazılı olması şart olmayıp sadece imzasının olması yeterlidir.
 
 …
@@ -181,6 +217,8 @@ Bononun unsurlarını düzenleyen 6102 Sayılı TTK'nun 776. maddesinin 1. fıkr
 SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 19. HD 2014/11257 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107281700)
 
 Mahkemece toplanan deliller ve dosya kapsamına göre; davacı tarafından kambiyo vasfını haiz senedin ilamsız takibe konu edilmesi ve takibin itiraza uğraması nedeniyle artık senedin kambiyo vasfını yitirip yazılı delil başlangıcı niteliğini aldığı, bu halde tanık dinlenebileceği, dinlenen tanık beyanlarına göre davacının iddiasını kanıtlayamadığı, öte yandan düzenleme tarihi 1989 olan senedin yaklaşık 23 yıl sonra takibe konulduğu, mevzuatımızda en uzun zamanaşımı süresinin 10 yıl olarak düzenlendiği gözetildiğinde açık olarak verilen bononun bu kadar zaman yasal yollardan tahsil edilmeye çalışılmaması ve vade tarihinin 2012 olarak yazılmasının hayatın olağan akışına aykırı olduğu gerekçesiyle davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
 
@@ -191,6 +229,8 @@ Dava tarihinde yürürlükte bulunan 6102 sayılı TTK.'nın 776. maddesinde bon
 SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 12. HD 2014/10505 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/86899900)
 
 HMK'nun 266. maddesi gereğince çözümü özel veya teknik bir bilgiyi gerektiren hallerde, mahkeme; bilirkişinin oy ve görüşünün alınmasına karar verir. Somut olayda, borçlunun bonoda tahrifat yapıldığı yönündeki iddiaları, sözü edilen yasa hükmü gereğince bilirkişiye başvurulmadan sonuçlandırılamaz. Bilirkişi incelemesi ile senet bedelinde tahrifat yapıldığının belirlenmesi halinde ise, senedin tahrifattan önceki miktar için geçerli sayılması gereklidir (HGK’nun 14.05.2003 tarih, 2003/12-347 E. - 2003/345 K. sayılı kararı).
 
@@ -204,6 +244,8 @@ SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yu
 
 ## Yargıtay 12. HD 2014/10229 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/86692700)
+
 6102 Sayılı TTK'nun 776/1-f maddesinde, bononun düzenleme yerinin yazılı olması gerektiği, TTK'nun 777/4. maddesine göre düzenlendiği yer gösterilmeyen bir bononun düzenleyenin adının yanında yazılı olan yerde düzenlenmiş sayılacağı, anılan Kanun'un 777/1. maddesinde de, 776. maddede gösterilen unsurları ihtiva etmeyen bononun kambiyo vasfında olmayacağı hükme bağlanmıştır. Düzenlenme yeri olarak idari birim adı (kent, ilçe, bucak, köy gibi) yazılması yeterli olup, ayrıca adres gösterilmesi zorunluluğu bulunmamaktadır.
 
 …
@@ -211,6 +253,8 @@ SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yu
 SONUÇ : Borçluların temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2014/8582 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/87133600)
 
 Borçlular tarafından itiraz dilekçesi ekinde sunulan ve sözleşme kapsamında teminat olarak verildiği tarafların kabulünde olan senet örneğinin üzerinde, “bu senedin hükmü kalmadı yerine yeni bir 2.650.000,00 TL değerinde senet alındı. Bu senet geçersizdir” ibaresinin yer aldığı ve alacaklı tarafından imzalandığı görülmektedir. Alacaklı taraf ibare altındaki imzaya itiraz etmemiştir. Alacaklı vekilinin cevap dilekçesindeki, özellikle de, borçluların sözleşmeyi feshettiklerini ihbar etmelerinden sonra borçluların sözleşmenin devamı yönündeki talepleri nedeniyle senedin kullanılmadığı ve sözleşmenin devamına karar verildiği, kalan ödemelerin alacaklı tarafından sözleşme kapsamında yapılmaya devam edildiği yönündeki beyanları ile iade edilen senet üzerindeki ibare dikkate alındığında teminat olgusunun ispat edildiğinin kabulü gerekir.
 
@@ -220,6 +264,8 @@ SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararın�
 
 ## Yargıtay 12. HD 2014/6437 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/84816000)
+
 6102 Sayılı TTK'nun 780/1-b maddesine göre (6762 sayılı Yasa'nın 692/3. maddesi); çekin kayıtsız şartsız belirli bir bedelin ödenmesi için havaleyi içermesi şekil unsurlarından birisi olup, bu hususu içermeyen belgenin çek olarak kabul edilmesi imkanı bulunmamaktadır.
 
 …
@@ -228,9 +274,13 @@ SONUÇ: Alacaklının temyiz itirazlarının kısmen kabulü ile mahkeme kararı
 
 ## Yargıtay 17. HD 2014/5670 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/404505900)
+
 Somut olayda davacı aleyhine bonodan kaynaklanan alacak nedeniyle yapılan ... takibinden dolayı borçlu olmadığının tespiti istenmektedir. Menfi tespit davasına konu alacak bonoya dayanmaktadır. 6102 sayılı Türk Ticaret Kanunu’nun 776 ve devam maddelerinde bono düzenlenmiştir. Anılan kanunun 3. maddesinde “Bu Kanunda düzenlenen hususlarla bir ticari işletmeyi ilgilendiren bütün işlem ve fiiller ticari işlerdendir.” hükmüne yer verilmiş, 4. maddesinde bu kanunda düzenlenen hususlardan doğan hukuk davalarının ticari dava sayıldığı belirtilmiştir. Yine aynı kanunun 5. maddesinde tüm ticari davalara Asliye Ticaret Mahkemesinde bakılacağı bildirilmiştir. Davanın Türk Ticaret Kanunu’nun 776 ve devam maddelerinde düzenlenen bonoya dayalı alacaktan kaynaklanmış olmasına göre uyuşmazlığın Asliye Ticaret Mahkemesi’nde görülüp sonuçlandırılması gerekmektedir.
 
 ## Yargıtay 12. HD 2014/5355 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/87072600)
 
 6762 Sayılı TTK'nun 688/2. maddesi ve 6102 Sayılı TTK'nun 776. maddeleri uyarınca bononun, kayıtsız şartsız muayyen bir bedeli ödeme vaadi unsurunu taşıması zorunludur. Bu niteliği haiz olmayan bono, borçlu yönünden kambiyo senedi vasfında kabul edilemez.
 
@@ -242,6 +292,8 @@ SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yu
 
 ## Yargıtay 12. HD 2013/40471 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/598450200)
+
 Alacaklı tarafından borçlu aleyhine başlatılan bonolara dayalı kambiyo senetlerine mahsus takipte borçlu ikametgahının Batman ilinde olduğunu bu nedenle Batman İcra Müdürlüklerinin yetkili olduğunu belirterek, İcra Müdürlüğünün yetkisine ,imzaya ve borca itiraz etmiştir. Mahkemece borçlunun mernis adresinin Batman olduğu yine ödeme emrinin Batman'da tebliğ edildiği, bononun ödenmek üzere borçlunun ikametgahında ibraz edilmesi gerektiği açıklanarak HMK.'nun 6. maddesi gereğince yetki itirazının kabulüne karar verilmiştir.
 
 6102 Sayılı TTK'nun 777/3. ( 6762 Sayılı TTK'nun 689/3.) maddesine göre, açıklık bulunmadığı takdirde senedin düzenlendiği yer, ödeme yeri ve aynı zamanda düzenleyenin yerleşim yeri sayılır. Yine aynı maddenin son fıkrası gereğince düzenlendiği yer gösterilmeyen bir bono düzenleyenin adının yanında yazılı olan yerde düzenlenmiş sayılacağından bononun tanzim yerinde icra takibi yapılabilir.
@@ -252,6 +304,8 @@ SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yu
 
 ## Yargıtay 12. HD 2013/38759 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/55064800)
+
 Takibe konu bononun incelenmesinde; tanzim tarihinin 03.05.2013, keşidecisinin davacı borçlu, lehdarının davalı alacaklı, 480.000 TL bedelde olduğu ve ödeme gününün 06.05.2013 olduğu, böylece 6102 Sayılı TTK'nun 776. maddesinde belirtilen tüm yasal unsurları taşıdığı görülmektedir. Ayrıca bono üzerinde “İş bu emre muharrer senedimin mukabilinde belirtilen tarihinde sayın : .........” yazmaktadır. Söz konusu senet metninde geçen “belirtilen tarih” ifadesi, senedin üst kısmında kararlaştırılan ve “ödeme günü” başlığı altında yer alan “06.05.2013” tarihinine atıf yapmaktadır.
 
 …
@@ -260,6 +314,8 @@ SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yu
 
 ## Yargıtay 12. HD 2013/37924 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/61747900)
+
 6102 Sayılı TTK'nun 776. (eski TTK 688/6) maddesi uyarınca, bonoların düzenlenme tarihinin ve yerinin yazılması zorunludur. Yine aynı Kanun'un 778. (eski TTK 690) maddesi göndermesiyle uygulanması gereken 703. (eski TTK 615/3) maddesi gereğince, bononun vade tarihinin, düzenlenme gününden belirli bir süre sonraya ait bulunması gerekmektedir.
 
 …
@@ -267,6 +323,8 @@ SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yu
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2013/35933 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/55165100)
 
 TTK'nun 776/f maddesine göre bir senedin bono vasfında olması için düzenlenme yerinin senette yazılı olması gerekir. Böyle bir düzenleme yeri yazılı değil ise aynı kanunun 777/4. maddesi hükmü gereğince senedi düzenleyenin adının yanında yazılı yer, düzenleme yeri olarak kabul edilir. Bu zorunluluk, keşideci borçlu için kabul edildiğinden bu iki yerden birinin senette bulunmaması halinde o senet bono niteliği taşımaz.
 
@@ -277,6 +335,8 @@ Somut olayda, bonoları düzenleyenin ... olduğu ve idari birim olarak ... yer 
 SONUÇ :Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 19. HD 2013/15151 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/488642300)
 
 Davacı vekili, kambiyo senetlerine özgü icra takibine konu senette düzenleme yeri bulunmadığından “bono” vasfını haiz olmadığını, bu nedenle görev yönünden iş bu mahkemede dava açıldığını ileri sürerek icra takibine konu senet nedeniyle müvekkilinin borçlu olmadığının tespitine, %20 kötü niyet tazminatına karar verilmesini talep ve dava etmiştir.
 

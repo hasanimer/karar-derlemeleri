@@ -25,6 +25,8 @@ Başvuru kararında özetle; ruhsata aykırı yapıya yönelik hukuka aykırıl�
 
 ## Danıştay İdare Dava Daireleri Kurulu 2024/446 E., 2024/3596 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158763400)
+
 …
 
 ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla …
@@ -40,6 +42,8 @@ Olayda, 3194 sayılı Kanun'un 42. maddesinin 2. fıkrası uyarınca ve aynı ma
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin İdare Mahkemesi kararına yönelik yapılan istinaf başvurusunun reddi yolundaki ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:...
 
 ## Danıştay 6. D. 2021/9889 E., 2023/4276 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/992564200)
 
 …
 
@@ -64,6 +68,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 13. D. 2014/1921 E., 2019/3591 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577765500)
+
 …
 
 ... İdare Mahkemesi'nce verilen kararda; akaryakıt istasyonunun davacıya verilen 17/08/2007 tarihli bayilik lisansına dayalı olarak işletilmekte iken, Tip Bayilik Lisanslarının Genel Hükümler Kısmının 12. maddesinde yer alan; "Lisans sahibinin, piyasa faaliyetine konu tesislerini lisans amaçları doğrultusunda başkalarına kullandırması Kurulun iznine bağlıdır" düzenlemesine aykırı olarak davalı idareden herhangi bir izin alınmaksızın davacı tarafından 02/03/2011 tarihinde ... isimli şahsa noterde yapılan devir sözleşmesine istinaden kiraya verildiği ve anılan şahıs tarafından işletilmeye başlanıldığı, devir alan şahsın akaryakıt bayii işletilmesi hususunda davalı idareden alınan herhangi bir lisansının bulunmadığı, dolayısıyla istasyonun davalı idareden herhangi bir izin alınmaksızın kiraya verilmek suretiyle kullanım hakkının bir başkasına devredilmesi sebebiyle ilgili mevzuat hükümleri uyarınca davacıya idarî para cezası verilmesine ilişkin dava konusu işlemde hukuka aykırılık görülmediği sonucuna varılmıştır.
@@ -82,6 +88,8 @@ Somut olayda, aynı devir sözleşmesinden kaynaklanan fiil hakkında farklı ta
 
 ## Danıştay 13. D. 2015/5824 E., 2018/1536 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/559480800)
+
 4054 sayılı Kanun'un "Tanımlar" başlıklı 3. maddesinde yer alan, bu Kanun'un uygulanmasında piyasada mal veya hizmet üreten, pazarlayan, satan gerçek ve tüzel kişilerin teşebbüs sayılacağı kuralı karşısında, davacı şirket ile yaptıkları sözleşmelere dayalı olarak uydu yer hizmeti satan şirketlerin rekabet hukuku uygulamasında teşebbüs sayılacakları, davacı şirketin yasal tekel hakkının var olduğu kabul edilse bile bu şirketlerin uydu yer hizmeti vermelerine bizzat kendisi imkân sağlayan davacının rekabet hukuku kurallarına aykırı davranma hakkının bulunmadığı, davacı şirketin ücret tarifesini Ulaştırma Bakanı'nın onayına sunma konusunda yasal bir zorunluluk olmadığı, davacı şirketin uydu yer istasyonu çalıştıranlara bir anlamda kendi ruhsatını kiralaması nedeniyle gelir elde ettiği, herhangi bir maliyet artışı söz konusu olmadığı hâlde, rakip teşebbüslerin faaliyetlerinin zorlaşması ve piyasa dışına itilmeleri sonucunu doğuracak şekilde mevcut tarifeyi 2.4 ila 63 kat arasında değişen oranda artırarak hâkim durumunu kötüye kullandığı, dava konusu işlemde hukuka aykırılık bulunmadığı belirtilerek davanın reddi gerektiği savunulmaktadır.
 
 …
@@ -90,6 +98,8 @@ Dava dosyasının incelenmesinden, 2001 yılında bazı internet sağlayıcısı
 Danıştay İdari Dava Daireleri Kurulu'nun 25.02.2013 tarih ve E:2008/653, K:2013/660 sayılı kararı ile, "incelenen olayda, ilk soruşturma sırasında Telekomünikasyon Kurumu'nun görüşünün alınmış olması nedeniyle Rekabet Kurulu kararında bu yönden bir hukuka aykırılık" bulunmadığı gerekçesiyle bozulmasına karar verildiği, dolayısıyla davaya konu 05.01.2006 tarih ve 06-02/47-8 sayılı kararın Kurul'un yargı tarafından iptal edilen işleminin yeniden ele alınmasına ilişkin bulunduğu anlaşılmaktadır.
 
 ## Yargıtay CGK 2019/561 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/553400800)
 
 Somut olayda, sanık hakkında 23.05.2011 tarihinde trafik güvenliğini tehlikeye sokma suçundan Sincan Cumhuriyet Başsavcılığınca 09.06.2011 tarih ve 2011/2014 sayılı iddianamesiyle açılan kamu davası sonucu, Sincan 1. Sulh Ceza Mahkemesinin 15.12.2011 tarih ve 2011/772 Esas, 2011/1438 Karar sayılı ilamı ile TCK'nun 179/2-3, 62, 50/1-a maddeleri uyarınca 2.500 TL adli para cezası ile cezalandırılmasına hükmedildiği, verilen bu hükmün temyiz edilmeden 23.12.2011 tarihinde kesinleştiği, yine sanık hakkında aynı olay nedeniyle Sincan Cumhuriyet Başsavcılığıca 07.09.2011 tarih ve 2011/2874 sayılı iddianameyle Sincan 4. Sulh Ceza Mahkemesine kamu davası açıldığı ve Sincan 4.
 Sulh Ceza Mahkemesinin 19.04.2012 tarih ve 2011/554 esas, 2012/443 karar sayılı ilamı ile TCK'nun 179/2-3, 62, CMK'nun 231/5 maddeleri uyarınca sanığın 25 gün hapis cezası ile cezalandırılmasına, hükmün açıklanmasının geri bırakılmasına karar verildiği anlaşıldığından, sonraki tarihli açılan davanın mükerrer dava olarak kabul edilmesi gerektiği cihetle, 5271 sayılı Kanun'un 223/7. maddesi gereğince mükerrer açılan davanın reddine karar verilmesi gerektiği hâlde, yargılamaya devamla yazılı şekilde karar verildiğinden dolayı Yerel Mahkeme kararı hukuka aykırıdır. Bu nedenle Özel Dairece, kanun yararına bozma isteminin kabulüne karar verilmesi yerindedir. Ancak buradaki bozma nedeni, açılan kamu davasının CMK’nun 223/7. maddesi uyarınca reddine karar verilmesi olduğundan, hükümlünün cezasının kaldırılmasını gerektiren bir bozma nedeni olduğundan, 5271 sayılı Ceza Muhakemeleri Kanunu’nun 309. maddesinin 4. fıkrasının (d) bendi kapsamında kalıp, yeniden yargılama yasağı bulunması nedeniyle belirlenen hukuki aykırılığın, bizzat Özel Dairece giderilmesi, Özel Dairece, sanık hakkında Sincan 4.
@@ -101,6 +111,8 @@ Sanık hakkında Sincan Cumhuriyet Başsavcılığınca 07.09.2011 tarih ve 5642
 
 ## Yargıtay 12. CD 2026/1059 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203347800)
+
 Bölge Adliye Mahkemesince, sanık ...'in aynı fiille ilgili (... İlçesi, ... Mahallesinde tapunun 1 39... Parsel sırasında kayıtlı taşınmaza 39.88 m²lik ruhsatsız tek katlı yapı yapmak) Marmaris 4.Asliye Ceza Mahkemesinde yargılandığı, mahkemece 29/09/2022 tarihli, 2021/82 Esas ve 2022/634 Karar sayılı karar ile sanığın yaptığı yapıyı kaldırması ve yapılan keşif sonucu yapının yapılıp kaldırılması ile tescilli sit alanına herhangi bir zarar verilmediği tespiti nedeniyle sanığın suç kastı bulunmadığından beraatine karar verildiği, kararın İzmir Bölge Adliye Mahkemesi 6.
 Ceza Dairesinin 05/10/2023 tarihli 2023/1164 Esas ve 2023/3014 Karar sayılı kararı ile istinaf başvurusunun esastan reddine karar verilerek kesinleştiği, İlk Derece Mahkemesince yapılan yargılama sırasında sanık hakkında Marmaris 4.Asliye Ceza Mahkemesinde aynı fiille ilgili 2021/82 Esas sayılı kamu davasının bulunduğu tespit edilip davaların birleştirilmesine yönelik 29/09/2022 tarihli ara kararın verildiği, Marmaris 4.Asliye Ceza Mahkemesince 07/10/2022 tarihli yazı ile davanın karara bağlanması nedeniyle dosyaların birleştirilemeyeceğinin bildirildiği, yazının ekinde sanığın beraatine karar verildiğine ilişkin duruşma tutanağının gönderildiği, İlk Derece Mahkemesince sanığın aynı fiille ilgili yargılandığı ve beraat ettiği hiçbir şekilde değerlendirilmeksizin sanığın mahkumiyetine karar verildiği, İlk Derece Mahkemesince CMK'nın 223/7 maddesi gereğince "aynı fiil nedeniyle aynı sanık için önceden verilmiş bir hüküm veya açılmış bir dava varsa davanın reddine karar verilir" hükmü gereğince Marmaris Cumhuriyet Başsavcılığı'nın 30/11/2021 tarih ve 2021/2598 Esas sayılı iddianamesi ile mükerrer olarak açılan kamu davasının reddine karar verilmesi gerekirken yargılamaya devamla
 sanığın mahkumiyetine karar verilmesinin hukuka aykırı olduğu gerekçesiyle, mahkumiyet hükmü kaldırılarak sanık hakkında açılan kamu davasının reddine karar verildiği anlaşılmıştır.
@@ -110,6 +122,8 @@ sanığın mahkumiyetine karar verilmesinin hukuka aykırı olduğu gerekçesiyl
 Yargılama sürecindeki işlemlerin usûl ve Kanun'a uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı anlaşıldığından, katılan vekili tarafından öne sürülen temyiz sebepleri ve 5271 sayılı CMK'nın 289/1. maddesi ile sınırlı olarak yapılan temyiz incelemesi sonucunda hukuka aykırılık görülmediğinden 5271 sayılı Kanun’un 302/1. maddesi gereği, Tebliğnameye uygun olarak, oy birliğiyle TEMYİZ İSTEMİNİN ESASTAN REDDİ İLE HÜKMÜN ONANMASINA …
 
 ## Yargıtay 4. CD 2024/8107 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1062319200)
 
 İlk Derece Mahkemesinin kararı ile sanıklar hakkında imar kirliliğine neden olma suçundan açılan kamu davalarının, 5237 sayılı Türk Ceza Kanunu’nun (5237 sayılı Kanun) 184 üncü maddesinin beşinci ve 5271 sayılı Kanun'un 223 üncü maddesinin sekizinci fıkraları uyarınca düşmesine karar verilmiştir.
 
@@ -123,6 +137,8 @@ Gerekçe bölümünde açıklanan nedenlerle İzmir Bölge Adliye Mahkemesi 6. C
 
 ## Yargıtay 12. CD 2023/5662 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1024828800)
+
 Sanık hakkında daha önce Bursa Cumhuriyet Başsavcılığı'nın 02.09.2009 tarihli iddianamesi ile Tahtakale Mahallesi, Maksem Caddesi 161 pafta 639 ada 34 ve 35 parselde bulunan ve korunması gerekli taşınmaz kültür varlığı olarak tescilli binaları yıkmak suretiyle 2863 sayılı Kanuna muhalefet suçunu işlediğinden bahisle kamu davası açıldığı ve Bursa 7. Asliye Ceza Mahkemesi'nin 2013/740 Esas, 2013/936 Karar sayılı dosyası ile sanığın mahkumiyetine karar verildiği, daha sonra Bursa Cumhuriyet Başsavcılığı'nın 04.09.2015 tarihli iddianamesi ile sanık hakkında eski 58 yeni 10 sayılı parselde bulunan taşınmazı izinsiz yıktığından bahisle hakkında 2863 sayılı Kanuna muhalefet suçundan kamu davası açıldığı ve temyize konu Bursa 10.
 Asliye Ceza Mahkemesi'nin 2015/758 Esas, 2016/477 karar sayılı kararı ile sanığın beraatine karar verildiği anlaşılmakla; sanık hakkında açılan ilk iddianame ile hem eski 34(yeni 10) sayılı parsel hem de eski 35 (yeni 11) sayılı parselde bulunan taşınmazlardan bahsedildiği, 04.09.2015 tarihli iddianame ile de eski 58(yeni10) sayılı parselde bulunan taşınmazdan bahsedildiği, her iki dosyanın incelenerek her iki dosyanın aynı taşınmazlara ilişkin olup olmadığı, sanık hakkında yapılan yargılamanın mükerrer olup olmadığı hususu araştırılıp tespit edilerek sonucuna göre hüküm kurulması gerekirken eksik inceleme ile hüküm kurulması hukuka aykırı görülmüştür.
 
@@ -131,6 +147,8 @@ Asliye Ceza Mahkemesi'nin 2015/758 Esas, 2016/477 karar sayılı kararı ile san
 Gerekçe bölümünde açıklanan nedenle Bursa 10. Asliye Ceza Mahkemesinin, 09.06.2016 tarihli ve 2015/758 Esas, 2016/477 Karar sayılı kararına yönelik katılan vekilinin temyiz isteği yerinde görüldüğünden hükmün, 1412 sayılı Kanun’un 321 inci maddesi gereği, Tebliğname’ye aykırı olarak, oy birliğiyle BOZULMASINA …
 
 ## Yargıtay 12. CD 2023/5246 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/988630400)
 
 Sanığın doğal sit alanı içerisindeki parsel üzerinde izinsiz üç adet tek katlı ahşap baraka inşaa ettiği tespit edilmesi üzerine hakkında 2863 sayılı Kanuna aykırılık suçundan 06.02.2015 tarihinde kamu davası açıldığı, suç tarihinin 16.12.2014 olduğu, mahkemece 04.05.2015 tarihinde keşif yapıldığı, keşif akabinde alınan 21.05.2015 tarihli inşaat bilirkişi raporunda suça konu üç adet kulübenin bulunduğunun bildirildiği, sanık hakkında aynı yere ilişkin Pazar (Rize) Asliye Ceza Mahkemesinin 2014/256 esas sayılı dosyası üzerinde yapılan bilirkişi raporları incelendiğinde; 18.09.2014 tarihli raporda da aynı özellikteki kulübelerden bahsedildiği, iş bu dosyanın suç tarihinin 24.11.2014 olduğu, sanık hakkında Pazar (Rize) Asliye Ceza Mahkemesinin 2014/256 esas, 2015/225 karar sayılı dosyasında mahkumiyet kararı bulunduğu, her iki dosya arasında hukuki ve fiili irtibat bulunduğu, mahkemece karara çıkan bu dosyanın dosya arasına getirtilip incelenip aynı eylemlere ilişkin olup olmadığı, yargılamanın mükerrer yapılıp yapılmadığı değerlendirilerek sanık hakkında hüküm kurulması gerekirken eksik inceleme ile hüküm kurulması hukuka aykırı görülmüştür.
 

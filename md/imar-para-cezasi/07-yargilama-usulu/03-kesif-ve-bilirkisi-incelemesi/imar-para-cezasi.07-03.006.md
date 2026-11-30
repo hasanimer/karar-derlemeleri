@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2019/18396 E., 2020/13120 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/642167400)
+
 İstanbul İli, Avcılar İlçesi, … Mahallesi, … pafta, … parsel sayılı taşınmazda bulunan yapıyla ilgili olarak 3194 sayılı İmar Kanunun 42. maddesi uyarınca … tarih ve … sayılı encümen kararı ile davacılara verilen imar para cezalarının iptali istenilmiştir.
 
 …
@@ -47,6 +49,8 @@ Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile an�
 
 ## Danıştay 6. D. 2019/9578 E., 2020/12694 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785649900)
+
 Ankara İli, Çankaya İlçesi, … Sokak, … ada, … parsel sayılı taşınmazdaki yapının zemin katında bulunan ... numaralı dükkanda, onaylı mimari projesine aykırı imalatlar yapıldığından bahisle, 3194 sayılı İmar Kanununun 32. maddesi uyarınca ruhsata aykırı kısımların yıkımına ilişkin 20/11/2014 günlü, 4895.13 sayılı ve aynı Kanunun 42. maddesi uyarınca .…-TL para cezası verilmesine ilişkin … günlü, ….sayılı … Belediye Encümeni kararları ile 7 gün içerisinde ruhsata aykırı kısımların yıkılması, aksi takdirde davalı idarece yıkılarak, masrafın davacıdan tahsil edileceğine ilişkin … tarihinde tebliğ edilen … Belediye Başkanlığı Yapı Kontrol Müdürlüğü işleminin iptali istenilmiştir.
 
 …
@@ -62,6 +66,8 @@ Bu durumda; dosyadaki bilgi ve belgelerin değerlendirilmesinden, bilirkişi rap
 Davanın yukarıda özetlenen gerekçeyle kısmen davanın reddine …
 
 ## Danıştay 6. D. 2019/10831 E., 2020/11807 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/634805900)
 
 Muğla İli, … İlçesi, … Mahallesi, … pafta, … ada, … parsel sayılı taşınmazda yapı ruhsatı ve eki mimari projesine aykırı imalatlar yapıldığından bahisle, 3194 sayılı İmar Kanununun 42. maddesinin 2.fıkrası uyarınca taşınmazın tapu maliklerine müteselsilen 157.774,99-TL idari para cezası verilmesine ilişkin … tarih ve … sayılı Marmaris Belediye Encümeni kararı ile aynı Kanunun 32. maddesi uyarınca imalatların yıkımına ve 42.maddesinin 3.fıkrası uyarınca tapu maliklerine müteselsilen 2.719,41-TL para cezası verilmesine ilişkin … tarih ve … sayılı Marmaris Belediye Encümeni kararının davacı yönünden iptali istenilmiştir.
 
@@ -91,6 +97,8 @@ Kararın; … tarih ve … sayılı encümen kararıyla verilen yıkım ve 3194 
 
 ## Danıştay 6. D. 2019/11055 E., 2020/11367 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/635416700)
+
 …
 
 … ili, …ilçesi, … Mahallesi,… ada, … ve … parsel sayılı taşınmazlarda ruhsatsız yapı yapıldığından bahisle, 3194 sayılı İmar Kanununun 42. maddesinin 2. fıkrası uyarınca 169.293,63-TL idari para cezası verilmesine ilişkin … tarih ve … sayılı Marmaris Belediye Encümeni kararının iptali istenilmiştir.
@@ -118,6 +126,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2019/11058 E., 2020/10614 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/630601900)
+
 …
 
 … İli, … İlçesi, … Mahallesi, … ada, … sayılı parselde yapı ruhsatı ve eki mimari projesine aykırı imalatlar yapıldığından bahisle 3194 sayılı İmar Kanununun 42. maddesi uyarınca 512.836,29-TL para cezası verilmesine ilişkin … tarih ve … sayılı Marmaris Belediye Encümeni kararının iptali istenilmiştir.
@@ -139,6 +149,8 @@ Bu durumda; uyuşmazlığın çözümü amacıyla yaptırılan keşif ve bilirki
 Dava konusu işlemin kısmen iptali, kısmen davanın reddi yolundaki Mahkeme kararına yönelik olarak yapılan istinaf başvurularının reddi yolundaki temyize konu …Bölge İdare Mahkemesi … İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının yukarıda belirtilen gerekçe ile ONANMASINA …
 
 ## Danıştay 6. D. 2019/4599 E., 2020/9467 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/621144000)
 
 …
 
@@ -167,6 +179,8 @@ Davanın kısmen iptali, kısmen reddi yolundaki ... İdare Mahkemesinin … tar
 
 ## Danıştay 6. D. 2019/5610 E., 2020/8234 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/782673700)
+
 Mersin İli, Erdemli İlçesi, ... Mahallesi, ..., pafta, ... ada, .. parsel sayılı taşınmazda ruhsatsız yapı yapıldığından bahisle, 3194 sayılı İmar Kanununun 42. maddesi uyarınca 53.068,00.- TL imar para cezası verilmesine ve aynı Kanunun 32. maddesi uyarınca bir ay içerisinde yasal hale getirilmesi, aksi takdirde yapının yıkımına karar verileceğine ilişkin ... tarih ve .. sayılı Erdemli Belediye Encümeni kararının iptali istenilmiştir.
 
 …
@@ -193,6 +207,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin temyize konu ... İda
 
 ## Danıştay 8. D. 2016/5069 E., 2020/4957 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/634388500)
+
 …
 
 … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararının hukuka aykırı olduğu öne sürülerek, 2577 sayılı Kanunun 49. maddesi uyarınca temyizen incelenerek bozulması istenilmektedir.
@@ -208,6 +224,8 @@ Açıklanan nedenlerle; … İdare Mahkemesinin temyize konu kararının bozulma
 
 ## Danıştay 14. D. 2012/4585 E., 2014/2762 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/94442100)
+
 …
 
 … İdare Mahkemesi'nin … günlü, E:…, K:… sayılı kararının; usul ve yasaya uygun olmadığı ileri sürülerek taraflarca bozulması istenilmektedir.
@@ -222,9 +240,13 @@ Açıklanan nedenlerle; … İdare Mahkemesi'nin … günlü, E:.., K:… sayıl
 
 ## Danıştay 2. D. 2000/2940 E., 2000/3384 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17648100)
+
 Danacılar Mahallesi, … pafta, … adada yapılmakta olan inşaatın, aynı yer … parselde bulunan yakınıcı taşınmazına tecavüzlü olmadığının 30.7.1999 günlü bilirkişi raporu ile tesbit edildiği ve açılan davanın devam ettiği, Belediyece sözkonusu inşaatın yapı tatil zabtı düzenlenip durdurulduğu ve ruhsatsız olduğu için Encümene sevkedilerek 3194 sayılı İmar Kanununun 32 nci maddesi uyarınca yıkım, 42 nci maddesi uyarınca da para cezasına ilişkin karar alındığı, kararın para cezasına ilişkin kısmının uygulandığı, ancak sürmekte olan dava sonuçlanıncaya kadar yıkım işleminin uygulanmasının ertelendiği, açıklanan nedenlerle kaçak inşaata göz yumulduğundan sözedilemiyeceği anlaşıldığından itirazın kabulü ile İçişleri Bakanınca verilen … gün ve … sayılı kararın kaldırılmasına 6.10.2000 tarihinde oybirliği ile karar verildi.
 
 ## Danıştay 2. D. 2000/2951 E., 2000/3304 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17646600)
 
 17 Ağustos 1999 tarihinde yapımı henüz tamamlanmış olan … Cami minaresinin projesi ve ruhsatı olmamakla birlikte, dosyada mevcut … Cumhuriyet Başsavcılığınca yaptırılan bilirkişi incelemesi sonucu düzenlenen 21.9.1999 günlü Tespit Raporu ile … Üniversitesi Mühendislik Fakültesi Öğretim Üyelerinin düzenlendiği 26.12.1999 günlü Teknik Rapordan, minarenin inşaatında eksik malzeme kullanılmadığı gibi kullanılan demir ve çimentonun da standart değerlere uygun olduğu; ayrıca minarenin üzerine yıkılarak düştüğü … pafta, … ada, … ve … no'lu parsellerde kaçak inşaata başlandığının tespiti üzerine de … gün ve … sayılı Belediye Encümeni kararıyla sözkonusu inşaatın mühürlendiği, … gün ve … sayılı Belediye Encümeni kararıyla 3194 sayılı İmar Kanununun 42 nci maddesi uyarınca para cezası verildiği, söz konusu kaçak inşaata devam edildiğinin saptanması nedeniyle … gün ve … sayılı Belediye Encümeni kararıyla mühür fekki suretiyle kaçak inşaata devam edildiği gerekçesiyle Savcılığa suç duyurusunda bulunulduğu, Belediye Encümeninin … gün ve … sayılı kararıyla da inşaatın yıktırılmasının kararlaştırıldığı ve yıkım için Savcılığa yapılan suç duyurusu nedeniyle inşaat sahiplerinin …
 Asliye Ceza Mahkemesinde yargılanmaları sonucunun beklendiği dosyadaki bilgi ve belgelerden anlaşılmıştır.
@@ -232,6 +254,8 @@ Asliye Ceza Mahkemesinde yargılanmaları sonucunun beklendiği dosyadaki bilgi 
 Bu durumda, Belediye Başkanı … ile Fen İşleri Müdürü …'in, 3194 sayılı İmar Kanununun Ek- 2 ve Diyanet İşleri Başkanlığı Kuruluş ve Görevleri Hakkında Kanunun 35 inci maddeleri uyarınca minare yapımını Müftülüğün görevi içerisinde olduğu, … ve … parsel sayılı taşınmazlarda bulunan ruhsatsız bina için mevzuatın gerektirdiği işlemleri yaptıkları, 17 Ağustos 1999 tarihinde meydana gelen deprem sonucu sözkonusu kaçak binada oturan …'nın ölümünden de sorumlu tutulamıyacakları anlaşıldığından, adı geçenlerin itirazlarının kabulü ile İçişleri Bakanının soruşturma izni verilmesine ilişkin … gün ve … sayılı kararının kaldırılmasına 29.9.2000 tarihinde oybirliği ile karar verildi.
 
 ## Danıştay 6. D. 1989/1142 E., 1989/2021 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18062400)
 
 3194 SAYILI İMAR KANUNUNUN 42.MADDESİNE GÖRE VERİLEN PARA CEZASINA KARŞI AÇILAN DAVA, MAHALLİNDE YAPILAN KEŞİF VE BİLİRKİŞİ İNCELEMESİ SONUCU DÜZENLENEN RAPORDA YAPININ 10.11.1985 TARİHİNDEN SONRA BAŞLAMIŞ OLDUĞU BELİRTİLDİĞİ NEDENİYLE ADLİYE MAHKEMESİNCE REDDEDİLDİĞİ HALDE İDARE MAHKEMESİNİN BİR BAŞKA DOSYASINA GÖNDERİLEN ... ÜNİVERSİTESİ, MİMARLIK VE MÜHENDİSLİK FAKÜLTESİ YAZISINDA BİR İNŞAATIN YAPIMINA NE ZAMAN BAŞLANILDIĞININ BELİRLENEMİYECEĞİ BELİRTİLDİĞİ GEREKÇESİYLE SULH CEZA MAHKEMESİ KARARINA İTİBAR EDİLMEYEREK YIKMA İŞLEMİ İDARE MAHKEMESİNCE İPTAL EDİLMİŞSE DE 2981 SAYILI YASADA ÖNGÖRÜLEN TESBİT VE DEĞERLENDİRME İŞLEMLERİNİN EN GEÇ 7 ARALIK 1987 TARİHİNE KADAR SONUÇLANDIRILMASI VE BU TARİHTEN SONRA RUHSATSIZ VEYA RUHSAT VE EKLERİNE AYKIRI BİÇİMDE YAPILAN YAPILAR KONUSUNDA ARTIK 2981 SAYILI YASA HÜKÜMLERİNİN UYGULANMAYACAĞI NEDENİYLE 31.3.1988 TARİHİNDE DÜZENLENEN YAPI TATİL TUTANAĞINA KONU OLAN YAPININ YIKTIRILMASI KONUSUNDAKİ İŞLEMİN MAHKEMECE 2981 SAYILI YASA HÜKÜMLERİNE GÖRE İPTALİNDE İSABET GÖRÜLMEDİĞİ HK.\< …
 
@@ -243,6 +267,8 @@ Dava, ruhsatsız olarak yapılan inşaatın 3194 sayılı Yasanın 32.maddesi uy
 Açıklanan nedenle temyize konu İdare Mahkemesi kararının bozulmasına karar verildi.
 
 ## Yargıtay HGK 2025/84 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152337800)
 
 Davacı-karşı davalı; İstanbul ili, Üsküdar ilçesi, Çengelköy Mahallesinde bulunan dava konusu ... ada 49 parsel sayılı taşınmazın zilyetliklerinde olan kısmının babaları ...'den çocukları olarak kendilerine intikal ettiğini, bu yerin 1941 yılından beri zilyetliklerinde olduğunu, davalının kadastro geçtiği sırada bu yeri kendi üzerine yazdırdığını ileri sürerek, zilyetliklerinde olan 515 m2 yerin tapusunun iptali ile ... mirasçıları olarak adlarına tapuya tesciline karar verilmesini talep etmiştir.
 

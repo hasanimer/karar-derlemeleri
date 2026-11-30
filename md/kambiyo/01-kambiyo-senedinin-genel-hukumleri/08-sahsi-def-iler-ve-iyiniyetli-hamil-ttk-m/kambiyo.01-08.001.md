@@ -27,6 +27,8 @@ Bununla birlikte bu karar üzerine İcra Dairesi 26/11/2012 tarihinde Mahkemenin
 
 ## Yargıtay HGK 2025/665 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194501900)
+
 Davacı vekili dava dilekçesinde; müvekkili ile davalı arasında imzalanan taşeronluk sözleşmeleri gereğince müvekkilinin Malatya ili, TOKİ 4. Bölge 491 konut ve 5. Bölge 909 konut inşaatında mekanik tesisat işlerini üstlendiğini, müvekkili tarafından yapılacak işlerin güvencesi olarak davalıya 24.09.2014 keşide ve 25.08.2015 vade tarihli 300.000,00 TL bedelli senet verildiğini, müvekkilinin sözleşmeler gereğince edimlerini ifa ettiğini ve güvence olarak verdiği senet karşılığı olan tüm işleri tamamladığını, buna rağmen davalının senedi müvekkiline geri vermeyerek haksız ve kötüniyetle Kayseri 8.
 
 …
@@ -49,6 +51,8 @@ Davacı vekilinin temyiz itirazlarının reddi ile direnme kararının yukarıda
 
 ## Yargıtay HGK 2024/212 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1039007400)
+
 Davacı vekili; müvekkili şirketin sipariş usulü ile davalı şirketten krema (ham yağ) satın aldığını, bu kapsamda Ziraat Bankası A.Ş'ye ait 0012038 seri numaralı 07.10.2015 keşide tarihli 150.000,00 TL bedelli ve Türk Ekonomi Bankası A.Ş'ye ait 7128900 seri numaralı 07.10.2015 keşide tarihli 150.000,00 TL bedelli iki adet çekin davalıya verildiğini, sipariş maksatlı olarak önceden verilen çeklere karşılık kremaların müvekkiline teslim edilmediğini ileri sürerek müvekkilinin söz konusu çekler nedeniyle davalıya borçlu olmadığının tespitine karar verilmesini talep etmiştir.
 
 Davalı, usulüne uygun tebligata rağmen davaya cevap vermemiştir.
@@ -66,6 +70,8 @@ Birleşen dava yönünden davacı vekilinin temyiz itirazlarının reddi ile dir
 
 ## Yargıtay HGK 2023/626 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/920518700)
+
 Bononun teminat senedi olduğunun senet metninden anlaşılamadığı hâllerde borçlu bu iddiasını 2004 sayılı Kanun'un 168 inci maddesinin beşinci fıkrası ve 169/a maddesi kapsamında borca itiraz olarak ileri sürebilir. Bononun sözleşmenin teminatı olarak verildiği iddiası kişisel def'i olup, 6102 sayılı Kanun'un 778/a maddesinin (a) bendinin göndermesi ile uygulanması gereken aynı Kanun'un 687 nci maddesinin birinci fıkrası uyarınca kişisel def'iler temel ilişkinin tarafları arasında ileri sürülebilir. Senedin üçüncü kişiye ciro veya teslim yolu ile devredilmesi hâlinde bu def'inin iyiniyetli üçüncü kişilere karşı ileri sürülmesi mümkün değildir.
 
 Borçlunun takibe konu bononun teminat bonosu olduğu şeklindeki beyanı borca itiraz niteliğindedir (Baki Kuru, İcra ve İflas Hukuku, Cilt 2, ..., 1997, s. 1715).
@@ -76,11 +82,15 @@ Alacaklı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel
 
 ## Yargıtay HGK 2023/565 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919406000)
+
 6\. 6102 sayılı Türk Ticaret Kanunu'nun (6102 sayılı Kanun) 788 inci maddesinin birinci fıkrası uyarınca emre yazılı çekler (tam veya beyaz) ciro ve teslim yoluyla üçüncü kişiye devredilebilir. Çekin cirosunda lehine ciro yapılan kimsenin gösterilmesi zorunlu olmayıp, ciro sadece cirantanın imzasından ibaret de olabilir. Bu tür ciroya 6102 sayılı Kanun'un 818 inci maddesinin birinci fıkrasının (d) bendi atfıyla uygulanması gereken aynı Kanun’un 683 üncü maddesinin ikinci fıkrası uyarınca beyaz ciro denmekte olup, temlik cirosu hükmünde kabul edilir. Ciro şerhinde aksine bir kayıt yok ise ya da sadece "bedelini ödeyiniz" şeklinde bir kayıt bulunuyorsa yapılan ciro temlik cirosu hükmündedir. Temlik cirosunun temlik, teminat ve teşhis fonksiyonu vardır. 6102 sayılı Kanun'un 818 inci maddesinin birinci fıkrasının (d) bendi atfıyla uygulanması gereken aynı Kanun’un 684 üncü maddesinin birinci fıkrasına göre temlik cirosunun teminat fonksiyonu nedeniyle ciro ve teslim ile çekten doğan bütün haklar ciro edilen kişiye geçer.
 
 Şahsi def'îler, emre yazılı senetlerdeki borç taahhüdünün objektif mevcudiyetine hiçbir etkisi olmayan borçlunun belli bir alacaklı ile arasındaki hukuki münasebetten doğan def’îlerdir. Bu mahiyetleri dolayısı ile de sadece doğrudan doğruya ilişkileri bulunan kişiler arasında dermeyan olunabilir. 6102 sayılı Kanun'un 818 inci maddesinin göndermesiyle çekler hakkında da uygulanması gereken aynı Kanun’un 687 nci maddesi kapsamında çekten dolayı kendisine başvurulan kişi şahsi def'îleri ancak hamilin çeki iktisap ederken bile bile borçlunun zararına hareket etmiş olmasına bağlı olarak ileri sürebilir.
 
 ## Yargıtay HGK 2022/1545 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/862418200)
 
 Davalı ...; davacı ile arasında dostluk nedeniyle bir kısım para alışverişi olduğunu, davacının içinde bulunduğu dar boğazı gerekçe göstererek kendisinden borç para istediğini, bunun üzerinde davacıya 460.000TL borç verdiğini, dava konusu senedin bu nedenle düzenlendiğini, davacının ödeme konusunda kendisini oyaladığını, söz konusu senedi borçlu olduğu firmaya ciro ettiğini belirterek davanın reddini savunmuştur.
 
@@ -98,6 +108,8 @@ Davalılar vekillerinin temyiz itirazlarının kabulü ile direnme kararının y
 
 ## Yargıtay HGK 2022/1531 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858822300)
+
 Davalı ... vekili cevap dilekçesinde; müvekkilinin ortaklık sözleşmesindeki yükümlülüklerini yerine getirdiğini, bankalara toplam 140.000TL ödeme yaptığını, araçlara da 75.000TL masraf yaptığını, davacının müvekkiline 215.000TL borçlu olduğunu, davacının borcuna karşılık verdiği senedin sözleşmede teminat olarak geçen senetten farklı olduğunu, davalının borcunu ödememesi üzerine müvekkilinin diğer davalı ...'a olan borcuna istinaden senedi ciro ederek verdiğini belirterek davanın reddini savunmuştur.
 
 …
@@ -107,6 +119,8 @@ Bedelsizlik iddiası, 6102 sayılı Türk Ticaret Kanunu’nun (TTK) 687. maddes
 Bedelsizliğe dayalı menfi tespit davasının yasal dayanağı 6098 sayılı Türk Borçlar Kanunu’nun (TBK) 77 vd. maddelerinde düzenlenen sebepsiz zenginleşmedir. Zira kambiyo senetlerinde geçerli olan mücerretlik (soyutluk) ilkesi gereğince, temel alacağın mevcut olmaması veya geçersiz olması, kambiyo senedinin hükümsüzlüğü sonucunu doğurmamakta; buna karşılık temel ilişkideki sakatlık, kambiyo borçlusuna, borçlu olmadığının tespitiyle birlikte, alacaklıya karşı sebepsiz zenginleşme def’îni dermeyan etme hakkını vermektedir.
 
 ## Yargıtay HGK 2022/426 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/781982700)
 
 Davacı vekili dava dilekçesinde; müvekkili şirket ile davalı ... ve Yapı Elemanları San. ve Tic. Ltd.
 
@@ -125,6 +139,8 @@ Az önce bahsedildiği üzere; uyuşmazlık çıkaran kambiyo borçlusunun, fakt
 Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6217 sayılı Kanun’un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici Madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2021/1513 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/724676700)
 
 Davacı vekili dava dilekçesinde; müvekkili tarafından keşide edilen 30.11.2011 keşide tarihli 10.000TL ve 30.12.2011 keşide tarihli 10.000TL bedelli çeklerin 24.12.2010 tarihinde müşterisi olan dava dışı ... Halı Mefruşat Tic.
 
@@ -146,6 +162,8 @@ Davalı vekili cevap dilekçesinde; dava dışı kredi borçlusunun kredi borcun
 
 ## Yargıtay HGK 2021/152 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/660792100)
+
 Senet üzerinde asıl borç ilişkisine atıf yapan ve ödemeyi şarta bağlayan kayıtlar olması durumunda mücerretlik vasfı ortadan kalkacağından böyle bir senede dayanılarak kambiyo senetlerine özgü haciz yolu ile takip yapılamaz. Örneğin "hisse devrinin teminatıdır", "...ile imzalanan sözleşmenin teminatıdır", “eseri ... tarihinde tamamlayamamam hâlinde ödeyeceğim”, “inşaat bitiminde ödenecektir" şeklindeki kayıtlar. Bononun teminat senedi olduğu senet metninden anlaşılan bu gibi hâllerde bono kayıtsız (koşulsuz) borç vaadi içermediği için hükümsüzdür ve bu hükümsüzlük; düzenleyen tarafından, lehtara veya ciranta konumunda olan hamile karşı da ileri sürülebilir. Bu hâlde TTK’nın 687. maddesinin 1. fıkrası uyarınca senet metninden anlaşılan (hükümsüzlük) def'i vardır. Bu defi mutlak def'i olup, üçüncü kişilere karşı da ileri sürülebilir. Bu durumda kambiyo senetlerine özgü haciz yolu ile takibin İİK’nın 170/a maddesi gereğince iptaline karar verilmesi gerekir.
 
 Bononun teminat senedi olduğunun senet metninden anlaşılamadığı hâllerde borçlu bu iddiasını İİK’nın 168/5 ve 169/a maddeleri kapsamında borca itiraz olarak ileri sürebilir. Bononun sözleşmenin teminatı olarak verildiği iddiası kişisel def'i olup, TTK’nın 778/a bendinin göndermesi ile uygulanması gereken TTK’nın 687. maddesinin 1. fıkrası uyarınca kişisel defiler temel ilişkinin tarafları arasında ileri sürülebilir. Senedin üçüncü kişiye ciro veya teslim yolu ile devredilmesi hâlinde bu definin iyi niyetli üçüncü kişilere karşı ileri sürülmesi mümkün değildir.
@@ -157,6 +175,8 @@ Borçlunun takibe konu bononun teminat bonosu olduğu şeklindeki beyanı borca 
 Alacaklı vekilinin temyiz itirazlarının reddi ile direnme kararının yukarıda açıklanan gerekçelerle, 03.03.2016 tarihli gerekçeli kararın hüküm fıkrasının 1. bendinde geçen “iptaline” ibaresinin çıkartılarak …
 
 ## Yargıtay HGK 2018/1425 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/457234000)
 
 Davalı vekili, TTK'nın 590. maddesi gereğince, bonodan dolayı kendisine başvurulan kimsenin, keşideci veya cirantalardan biri ile kendi arasında doğrudan doğruya mevcut olan münasebetlerine dayanan defileri müracaatta bulunan hamile karşı ileri süremeyeceğini, müvekkilinin bono nedeniyle alacaklı olduğunu savunarak savunarak davanın reddini istemiştir.
 
@@ -177,6 +197,8 @@ Diğer taraftan 6762 sayılı TTK’nun 690’ıncı maddesinin yollamasıyla bo
 Görüldüğü üzere, poliçede şahsi defiyi düzenleyen yukarıdaki madde metninde kural olarak, şahsi defilerin, iyi niyetli hamile karşı ileri sürülemeyeceği belirtilmiş; bu kuralın tek istisnası ise hamilin bilerek borçlunun zararına hareket etmiş olması yani kötü niyetle senedi iktisap etmesi olarak gösterilmiştir. Madde hükmüyle kanun koyucu kambiyo senetlerine özgü katı kurallar karşısında, bir kapı aralayarak, kötü niyetin ispatına olanak tanımış ve bu konuda bir sınır da koymamıştır.
 
 ## Yargıtay HGK 2018/1187 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/421453100)
 
 Davalılar vekili asıl davada ve birleşen Bolu 2. Asliye Hukuk Mahkemesinin 2005/159 E. sy. dava dosyasında davacı tarafın bu iddiasını yazılı delille kanıtlaması gerektiğini belirterek davanın reddini istemiştir.
 
@@ -200,6 +222,8 @@ SONUÇ: Yukarıda açıklanan nedenle davalı ... Malz. İnş. San. Tic. Ltd. Ş
 
 ## Yargıtay HGK 2016/298 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/233370900)
+
 Davalı vekili, müvekkilinin iyi niyetli ve yetkili hamil olduğunu, çek aslının herhangi bir şerh olmaksızın müvekkiline teslim edildiğini belirterek davanın reddini istemiştir.
 
 Mahkemece iddia, cevap ve toplanan deliller doğrultusunda davaya konu çekin arka yüzünde yer alan ...’ın cirosunun sahte olduğu, bu durumun davalı tarafça da kabul edildiği, bu nedenle davalının ancak kendisinden sonraki cirantalara başvurabileceği, ciro silsilesinde kopukluk olduğu ve davacının çek nedeniyle davalıya borçlu olmadığı gerekçesiyle davanın kabulüne karar verilmiş hüküm davalı vekilince temyiz edilmiştir.
@@ -221,6 +245,8 @@ Bu durumda takibe ve eldeki davaya konu dosya kapsamından, taraflar arasındaki
 SONUÇ: Davalı vekilinin temyiz itirazlarının kabulü ile, direnme kararının Özel Daire bozma kararında ve yukarıda gösterilen ilave nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay HGK 2010/44 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16896800)
 
 4822 Sayılı Yasa ile değişik 4077 Sayılı Yasanın 6/A maddesi taksitli satışlarda; sözleşmeden ayrı olarak kıymetli evrak niteliğinde senet düzenlenecekse, bu senet bir taksit ödemesi için ayrı ayrı olacak şekilde ve sadece nama yazılı olarak düzenlenir. Aksi halde kambiyo senedi geçersizdir düzenlemesini getirmiştir. Ancak bu yasal düzenleme 14.6.2003 tarihinde yürürlüğe girmiş olup, somut uyuşmazlıkta sözleşme 24.10.2002 tarihinde yapılıp davaya konu bonolarda aynı tarihte keşide edildiğinden uyuşmazlığın çözümünde 4077 Sayılı Yasanın 6/4 maddesi hükümleri değil, 4077 Sayılı Yasanın değişiklikten önceki 6. maddesi hükümlerinin uygulanması gerekir. 4077 Sayılı Yasanın 4822 Sayılı Yasa ile değişiklikten önceki dönemde ise, taksitli satışlarda sadece nama yazılı senet düzenlenebileceği, emre muharrer senet düzenlenemeyeceğine dair kısıtlayıcı hüküm yoktur. Öyleyse davaya konu emre muharrer senetler tanzim tarihi itibariyle geçerli olup, bu senetlerin iptali genel hükümler doğrultusunda istenebilir.
 Şayet bonolar ciro edilmişse TTK 690-599 maddesi hükümleri karşısında keşideci, lehdar ile kendi arasındaki doğrudan doğruya mevcut olan münasebetlere dayanan defileri müracaatta bulunan hamile karşı ileri süremez. Meğer ki poliçeyi iktisap ederken bile bile borçlunun zararına hareket etmiş olsun.

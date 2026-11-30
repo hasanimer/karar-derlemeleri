@@ -55,6 +55,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine dair Danıştay Altıncı Dair
 
 ## Danıştay 13. D. 2024/2779 E., 2025/1178 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1165541500)
+
 35 yıldır ... Mahallesi'nde yaşadığı, ...
 Eğitim, Çevre ve Dayanışma Derneğinin başkanlık görevini ifa etmekte olduğu, taşınmazların bulunduğu alana ilişkin imar planlarının iptali istemiyle açılan davaların bulunduğu, davalardan birine müdahale talebinde bulunduğu, bu davaların sonucu beklenilmeden ihaleye çıkılmasının Özelleştirme İdaresi Başkanlığının sahip olduğu kamu gücünü, kamu aleyhine ve geri dönüşsüz biçimde yerine getirmeye çalışarak açıkça kötüye kullandığını gösterdiği, Resmi Gazete'de yayımlanması zorunluluğu olmadığından ihalenin sadece internet sitesinde yayımlandığı, bunun da kamuoyunun yeterince bilgilendirilmemesine neden olduğu, esasen malik olunan kıymetli arazilerin davalı idarelerce satışının yapıldığından habersiz olunduğu, taşınmazların "bir bütün halinde" satışının yapılmasının kamu yararı değil, arazilerin tamamen rant imkanları gözetilerek özel sermayeye aktarılmaya çalışıldığının göstergesi olduğu, elde edilecek gelirle Dışişleri Bakanlığının yeni bina ihtiyacının karşılanacağı belirtilerek bir maksat oluşturulmaya çalışılmış ise de, kamuya ait yerin kamunun rızası olmadan satılmasının kamu adına bir rıza inşası çabasından öteye gidemeyeceği, toplumsal fayda sağlanmayacağı, kamuya ait
 kaynakların tek bir defa gelir getirecek şekilde satışının, sosyal hukuk devleti olabilme imkanından ve bu ilkenin gereklerini yerine getirebilecek maddi tüm kaynaklardan yoksun kalma sonucunu doğuracağı, taşınmazların aslında kamulaştırma işlemleri neticesinde Hazine adına kaydedildiğinin mahalle sakinlerince beyan edildiği, kamulaştırılan yerin sadece amacına uygun olarak kullanılabileceği, dava konusu işlemlerin hukuka aykırı olduğu ileri sürülmektedir.
@@ -68,6 +70,8 @@ kaynakların tek bir defa gelir getirecek şekilde satışının, sosyal hukuk d
 Yine TMMOB Mimarlar Odası (Ankara Şubesi), TMMOB Şehir Plancıları Odası (Ankara Şubesi) ve TMMOB Harita Mühendisleri Odası (Ankara Şubesi) tarafından Ankara ili, Çankaya ilçesi, ... Mahallesi, ... ada, ... ve ... parsel sayılı taşınmazlara yönelik Özelleştirme İdaresi Başkanlığı tarafından hazırlanarak 24/05/2024 tarih ve 8529 sayılı Cumhurbaşkanı kararı ile onaylanan ve 25/05/2024 tarih ve 32556 sayılı Resmi Gazete'de yayımlanan 1/25.000 ölçekli nazım imar planı ve 1/5000 ölçekli nazım imar planı ile 1/1000 ölçekli uygulama imar planı değişikliklerinin iptali ile yürütmesinin durdurulması istemiyle Danıştay Altıncı Dairesinin 2024/5866 sayılı esasına kayden dava açıldığı, davacı tarafından davaya müdahale talebinde bulunulduğu ve söz konusu davada 20/02/2025 tarihli kararla yürütmenin durdurulması isteminin yerinde yaptırılacak keşif ve bilirkişi incelemesi sonucunda düzenlenecek bilirkişi raporunun alınmasından sonra incelenmesine karar verildiği anlaşılmıştır.
 
 ## Danıştay 6. D. 2023/4977 E., 2025/716 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1153903700)
 
 Davacı odanın subjektif dava açma ehliyeti bulunmadığı, davacının işbu dava ile doğrudan aktüel, şahsi ve meşru bir menfaatini ihlal eden bir durumun olmadığı, dava konusu işlem ile davacının menfaatlinin ihlal edilmediğinden davanın ehliyet yönünden reddine karar verilmesi gerektiği, 06.02.2023 tarihinde Kahramanmaraş merkezli meydana gelen depremler sonucunda oluşan bina hasar gözlemleri doğrultusunda yapılarda ve proje müelliflerinin deneyimlerine ilişkin düzenleme yapılması gerekliliğinin hasıl olduğu, yapılan mevzuat çalışmaları neticesinde Planlı Alanlar İmar Yönetmeliğinin 57'nci maddesindeki değişiklik ile mimari, statik ve mekanik tesisat projelerini hazırlayacak müellifler için yapı özelliklerine göre mesleki deneyim kriterleri getirilerek, projelendirme hizmetinin yeterli mesleki bilgi ve deneyime sahip kişilerce verilmesinin sağlanmasının amaçlandığı, bu doğrultuda gerek Kanunun gerekse de bu Kanun kapsamında çıkarılan Planlı Alanlar İmar Yönetmeliğinin amaç maddesinde yer verilen, plan, fen, sağlık ve sürdürülebilir çevre şartlarına uygun yapı ve yapılaşmanın yapılmasının hedeflendiği, 1 sayılı Cumhurbaşkanlığı Kararnamesindeki hükmün daha önce 29/6/2011 günlü, mülga
 644 sayılı Çevre ve Şehircilik Bakanlığının Teşkilat ve Görevleri Hakkında Kanun Hükmünde Kararnamenin 12'nci maddesinin (1) numaralı fıkrasının (a) bendinde de aynen yer almakta iken söz konusu kuralın Anayasaya aykırılığı iddiası ile açılan bir davada Anayasa Mahkemesinin E:2011/100, K:2012/191 sayılı kararıyla davanın reddine karar verildiği, kararda "... Dava konusu kuralla, yerleşme ve yapılaşmaya yönelik mimarlık ve mühendislik hizmetlerine ilişkin düzenlemeleri yapma ve yine bu hizmetlere ilişkin uygulamaları denetleme ve izleme görevi Bakanlığın bir birimi olan Mesleki Hizmetler Genel Müdürlüğüne verilmiştir.
@@ -93,6 +97,8 @@ Dava konusu İstanbul İli, Kartal İlçesi, ... Mahallesi, ... ada, ... parsel 
 
 ## Danıştay İdare Dava Daireleri Kurulu 2024/2279 E., 2025/502 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159236300)
+
 Davanın süre aşımı nedeniyle reddine ilişkin İdare Mahkemesi kararının bozulmasına dair Danıştay Altıncı Dairesinin E:2016/5808, K:2017/8505 sayılı bozma kararına uyularak verilen ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla …
 
 Dosyadaki bilgi ve belgeler ile yerinde yaptırılan keşif ve bilirkişi incelemesi sonucu düzenlenen raporun birlikte değerlendirilmesinden, 1/5000 ölçekli nazım imar planı değişikliğine ilişkin Ankara Büyükşehir Belediye Meclisinin ... tarih ve ... sayılı kararı ve bu kararı tadilen onaylanan ... tarih ve ... sayılı kararın iptali istemiyle TMMOB Şehir Plancıları Odası tarafından açılan davada; ... İdare Mahkemesinin ... tarih ve E:... K:... sayılı karar ile "plan değişikliğinin emsal artışına ilişkin kısmının" iptaline karar verildiği, konut kullanımından konut+ticaret kullanımına dönüştürülmesi yönünden ise davanın reddine karar verildiği, bu kararın Danıştay Altıncı Dairesinin 24/04/2019 tarih, E:2015/1969, K:2019/3001 sayılı kararıyla onandığı, …
@@ -102,6 +108,8 @@ Dosyadaki bilgi ve belgeler ile yerinde yaptırılan keşif ve bilirkişi incele
 Dava konusu ... tarih ve ... sayılı ile ... tarih ve ... sayılı ... Büyükşehir Belediye Meclisi kararlarının yukarıda özetlenen gerekçeyle iptaline ilişkin temyize konu ... İdare Mahkemesinin ... tarih ve E:...
 
 ## Danıştay 6. D. 2021/4855 E., 2024/7821 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1134514900)
 
 …
 
@@ -120,6 +128,8 @@ MADDİ OLAY : Uyuşmazlık konusu taşınmazı da kapsayan Anıtkabir Koruma Ama
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının yukarıda yer verilen gerekçe ile ONANMASINA …
 
 ## Danıştay 6. D. 2023/2817 E., 2024/7765 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1135323000)
 
 …
 
@@ -151,6 +161,8 @@ Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile an�
 
 ## Danıştay 6. D. 2021/875 E., 2024/7329 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187849600)
+
 Çevre ve Şehircilik Bakanlığı tarafından 644 sayılı Kanun Hükmünde Kararname'nin 2/ğ maddesi uyarınca re'sen onaylanan Diyarbakır ili, Sur İlçesi, ... Mahallesi sınırlarında kalan Dicle Vadisi Rekreasyon Alanı (Doğa Parkı) ve Ağaçlandırma Alanı 1.Uygulama Etabı'na ilişkin 1/5000 ölçekli nazım imar planı ile 1/1000 ölçekli uygulama imar planı değişikliğinin iptali istemiyle açılan davada, konusu kalmayan dava hakkında karar verilmesine yer olmadığı yolundaki ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararına karşı yapılan istinaf başvurusunun reddine dair ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen ... tarih ve E:..., K:... sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
 
 …
@@ -162,6 +174,8 @@ TMMOB Şehir Plancıları Odası tarafından, Çevre, Şehircilik ve İklim Değ
 ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen ... tarih ve E:..., K:... sayılı karar ve dayandığı gerekçe hukuk ve usule uygun olup bozulmasını gerektirecek bir sebep bulunmadığından, anılan kararın ONANMASINA …
 
 ## Danıştay 8. D. 2022/3179 E., 2024/5653 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117823400)
 
 Dava konusu ... B-... nolu tahakkukun büro tescil belgesine istinaden düzenlenen 60-TL’lik ücret tahakkuku olduğu, Türk Mühendis Ve Mimar Odaları Birliği Şehir Plancıları Odası Serbest Şehircilik Hizmetleri, Büro Tescil, Mesleki Denetim Ve En Az Ücret Yönetmeliği’nin 4/ı ve 11. maddeleri gereği, ücret karşılığında büronun gireceği ihaleler için talep üzerine düzenlenen belge olduğu, ücretinin de belge verilirken tahakkuk ettirildiği, dolayısıyla davacının bu tahakkuktan haberinin olmamasının veya çok sonradan haberinin olmasının mümkün olmadığı, bu tahakkuk yönünden davanın süresinde olmadığı; ayrıca tahakkukun dayanağının dava konusu edilen Serbest Şehircilik Hizmetleri Mesleki Denetim Uygulaması (MDU) Esasları ve Belgelendirme Ücretleri Tablosu değil Oda Yönetim Kurulları tarafından hazırlanan 2019 yılı için geçerli olan Belge ve Hizmet Ücretleri Tablosu olduğu, bu tahakkuka dayanarak MDU Esasları ve Belgelendirme Ücretleri Tablosunun iptalinin istenemeyeceği belirtilmiştir.
 
@@ -175,6 +189,8 @@ büyüklüğü dikkate alınarak MDÜ ücreti belirlenmesinin mahkeme kararları
 Dava konusu ... tarih ve B-... numaralı tahakkuk ile 02.12.2019 tarihinden itibaren geçerli olan Serbest Şehircilik Hizmetleri Mesleki Denetim Uygulaması (MDU) Esasları ve Belgelendirme Ücretleri Tablosu C Uygulama İlkeleri bölümünün 1., 2., 3. ve 4. maddelerinin İPTALİNE …
 
 ## Danıştay 6. D. 2021/917 E., 2024/5091 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1115505700)
 
 Dava konusu çevre düzeni planı değişikliği ve imar planlarının yapılaşma ve nüfus yoğunluğunu arttırıcı, parçacıl ve plan bütünlüğünü bozucu nitelikte oldukları, bu nedenle uyuşmazlık konusu taşınmazın bulunduğu alandaki sosyal ve teknik alt yapı alanlarının dengesinin bozulduğu, dava konusu alanda planlanan üniversite alanına Ankara ilinde ihtiyaç bulunmadığı, 1/25.000 ölçekli 2023 Başkent Ankara Nazım İmar Planında dava konusu alanın 3/4 'ünün ağaçlandırılacak alan, 1/4'ünün orman ve sanayi alanı olarak planlandığı, yapılan değişiklikle dava konusu alanın yarısının üniversite alanı diğer yarısının ise konut alanı olarak planlandığı, yeterli bilimsel inceleme, gerekli araştırma ve analiz çalışmalarının yapılmadığı, kurum görüşlerinin alınmadığı ve plan raporunun askıya çıkarılmadığı ileri sürülmüştür.
 

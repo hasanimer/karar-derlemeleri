@@ -32,6 +32,8 @@ Sayılı ilamı ve Ankara Bölge adliye Mahkemesi 21.Hukuk Dairesi'nin 19/04/202
 
 ## İstanbul BAM 43. HD 2024/196 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1002611700)
+
 İHTİYATİ HACİZ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda; 13/11/2023 tarihli kararında;"...Talep ihtiyati haciz istemine ilişkindir. İİK'nun 257/1.maddesinde " Rehinle temin edilmemiş ve vadesi gelmiş bir para borcunun alacaklısı, borçlunun yedinde veya üçüncü şahısta olan taşınır ve taşınmaz mallarını ve alacaklarıyla diğer haklarını ihtiyaten haczettirebilir." denilmiştir. Muaccel olmuş bir alacak için ihtiyati haciz istenebilmesi için alacağın rehinle temin edilmemiş olması gereklidir. İİK.nun 45 nci maddesi uyarınca, bir alacak rehinle temin edilmiş ise, alacaklı yalnız rehnin paraya çevrilmesi yolu ile takip yapabilir. Alacağın rehinle temin edilmemiş bölümü için ihtiyati haciz kararı istenmesi ve genel haciz yolu ile takip yapılabilmesi mümkündür.
 Talep incelenmekle; talep dayanağı senedin TTK da öngörülen unsurları taşıdığı dolayısıyla da senet vasfında olduğu, senedin vadesinin geldiği, dolayısıyla alacağın muaccel hale geldiği, talepte bulunanın senet alacaklısı, borçlununda senet borçlusu olduğu anlaşılmış olup, beliren durum karşısında, İİK.md.257 de öngörülen ihtiyati haciz şartlarının oluştuğu anlaşıldığı kanaati ile talebin kabulü ile" 55.000,00 TL bedel üzerinden %15 (8.250 TL) oranındaki teminat karşılığında borçlunun taşınır ve taşınmaz malları ile üçüncü kişilerdeki hak ve alacaklarından borcu karşılayacak miktarı üzerine ihtiyati haciz konulmasına" karar verilmiştir.
 
@@ -41,6 +43,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: 1-İhtiyati hacze itiraz eden vekilini
 
 ## Sakarya BAM 7. HD 2023/1980 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/974189300)
+
 Davalı şirket vekili cevap dilekçesinde özetle; davalı müvekkilinin ecza depoculuğu işi ile iştigal ettiğini, eczacı olan ...'in, müvekkili şirketten satın almış olduğu ilaçlar karşılığında keşidecisi ..., cirantası ... olan çekler verdiğini, çeklerin bankaya ibraz tarihlerinde karşılıklarının bulunmaması sebebiyle çeklere dayalı olarak boçlular hakkında Gebze 3.
 
 …
@@ -49,6 +53,8 @@ Dosyanın incelemesinde; asıl dosya davacılarının eczacı oldukları, daval�
 İcra Müdürlüğü'nün 2008/638 Esas sayılı ipoteğin paraya çevrilmesi yolu ile takip başlatıldığı bildirilerek, davalı şirkete hiçbir borçlarının bulunmadığından davalı şirkete borçlu olmadıklarının tespitine karar verilmesi için eldeki davanın açıldığı, asıl dosya davalısı tarafından ise asıl dosya davacılarından halen bir miktar alacaklı olduğu, bu nedenle de bu kişiler aleyhine başlatılan takiplere asıl dosya davacıların tarafından itiraz edildiği belirtilerek tarafından başlatılan Gebze 1. İcra Müdürlüğü'nün 2008/1638 Esas sayılı dosyasına yapılan itirazın iptaline karar verilesi için eldeki davanın açıldığı, ilk derece mahkemesince asıl davanın kabulüne, birleşen davanın ise reddine karar verildiği, verilen karara karşı birleşen dava davalısı vekilince istinaf kanun yoluna başvurulduğu anlaşılmıştır.
 
 ## İstanbul BAM 14. HD 2023/1920 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/977384100)
 
 Şirketinin bayi olarak yer aldığı, sözleşmenin 11.maddesinde, feshin düzenlendiği, bayinin sözleşme ve ayrılmaz parçası olan ek sözleşmelerde yer alan hükümlerden herhangi birini kısmen ve tamamen ihlal ettiği veya borç veya taahhütlerini yerine getirmediği takdirde şirketin bayiye uygun bir süre vererek sözleşme ve şartlarına uymasını yazılı olarak ihtar edeceği, mal teslimatını bir süre durduracağı, zarar ziyan ve kararlaştırılmışsa cezai şartı talep edeceği, sözleşmeyi derhal ve süresinden önce tek taraflı olarak feshedeceği, bayinin sözleşmenin başlangıç tarihinden sözleşme süresinin sonuna kadar geçecek dönemde satın alınması gereken malın alınmaması sonucu aradaki farktan doğan şirketin uğradığı kar mahrumiyetini hiçbir itirazda bulunmaksızın herhangi bir mahkeme kararı gerekmeksizin derhal ve defaten ödeyeceği, teminatların derhal irat kaydedileceği hususlarına yer verildiği, 10.maddede, sözleşmenin 5 yıl süreyle yürürlükte kalacağı, 12.maddede, temerrüt hali başlığı ile bayinin muacceliyet tarihinden itibaren aylık %10 oranında temerrüt faizi ve yasal yollara başvurulması halinde %15 nispetinde avukatlık ücreti ile yargılama gideri ve icra takiplerinin tamamını ödeyeceğini
 kabul ve taahhüt ettiğinin belirtildiği, 16.maddede, sözleşmeye ek olarak akdedilecek protokol, sözleşme, taahhütnameler, muvafakatnameler vb bayilik sözleşmesinin ayrılmaz parçaları olduğu, sözleşmede yer almayan hususların ek protokol ve sözleşmelerdeki hükümleri tamamlayıcı ve geçerli olduğunun belirtildiği, 17.12.2009 tarihli dava dışı bayi tarafından imzalı olan asgari mal alım taahhütnamesi ve cezai şart başlıklı belgede, bayi tarafından 100.000 ton malın alınmaması sonucu taahhüttün altında her yıl için değişik ürünler kapsamında cezai şartın belirlendiği, 2. paragrafta bayilik sözleşmesi ve ayrılmaz parçalarında yer alan herhangi bir hükmün kısmen veya tamamen ihlali halinde sözleşmenin süresinden önce feshine sebebiyet verildiğine veya haksız surette sözleşmenin feshedilmesi durumunda fesih tarihinden sonra geriye kalan sözleşme süresince de satın alınması gereken malın alınmaması sonucu satış taahhütnamesine göre yazılı miktarlar üzerinde hesaplanacak cezai şartın hiçbir itirazda bulunmaksızın herhangi bir mahkeme kararı veya derhal ve defaten şirkete ödeneceğinin belirtildiği, davacıya ait ... ili ... ilçesi ... ada adan mevcut bağımsız bölüm olan mesken niteliğindeki
@@ -64,6 +70,8 @@ KARAR: Yukarıda açıklanan gerekçelerle;1-HMK'nın 353/1.a.6 maddesi uyarınc
 
 ## İstanbul BAM 13. HD 2023/1599 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/949419500)
+
 İcra Hukuk Mahkemesi'nin 2022/654 Esas sayılı dava dosyasından; "Her ne kadar borç ipotek ile temin edilmiş olsa bile elinde kambiyo senedi bulunan alacaklı kambiyo senetlerine özgü takip yapabilirse de somut olayda öncelikle ipoteğin paraya çevrilmesi yoluyla takibe geçildiğinden alacaklı tercih hakkını bu takip türünden yana kullanmış olup aynı borca ilişkin olarak kambiyo senetlerine mahsus haciz yoluyla takip yapamaz, İİK45/1 uyarınca rehnin paraya çevrilmesi yolu ile takip sonucunda rehin tutarı borcu ödemeye yetmez ise alacaklı kalan alacağını iflas veya haciz yolu ile takip edebilir bu husus kamu düzeni ile ilgili olup süresiz şikayete tabidir." gerekçeleri ile kambiyo takibinin iptal edilerek kararın kesinleştiğini; İİK'nın 45. maddesi 1. fıkrasının; " Rehinle temin edilmiş bir alacağın borçlusu iflasa tabi şahıslardan olsa bile alacaklı yalnız rehinin paraya çevrilmesi yoliyle takip yapabilir. Ancak rehinin tutarı borcu ödemeğe yetmezse alacaklı kalan alacağını iflas veya haciz yoliyle takip edebilir. " hükmünü içerdiğini, ipoteğin Gebze İcra Dairesi'nin ...
 Esas sayılı dosyası ile paraya çevrildiğini ve neticesinde müvekkili bankanın alacağını karşılamadığından bakiye alacak için huzurdaki ihtiyati hacze başvurma zaruretinin hasıl olduğunu, öte yandan ipoteğin paraya çevrildiğini, kambiyo takibinin de iptal edilip kararın kesinleşmiş olması nedeniyle borçluların "alacaklının 3 ayrı dosya açıp sayın mahkemeler eli ile 3 ayrı tahsilat yapma derdindedir" iddiasının da doğru olmadığının açık olduğunu;
 
@@ -72,6 +80,8 @@ Esas sayılı dosyası ile paraya çevrildiğini ve neticesinde müvekkili banka
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-İhtiyati haciz talep edenin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2023/1246 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/929931600)
 
 Dava, davalı şirketin iflası istemine ilişkin olup, yargılama devam ederken 09/10/2014 tarihinde davalı şirketin ticaret sicilinden re'sen terkin edildiği anlaşılmaktadır.
 
@@ -92,6 +102,8 @@ HÜKÜM: Yukarıda açıklanan gerekçelerle; 1-Davalı ... vekilinin istinaf ba
 
 ## İstanbul BAM 13. HD 2023/708 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/886965100)
+
 Dava, ipoteğin paraya çevrilmesi yolu ile takibe vaki itirazın iptali, takibin devamı ve icra inkar tazminatı taleplerine ilişkindir.
 
 …
@@ -108,6 +120,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Tarafların istinaf başvuruların�
 
 ## Ankara BAM 21. HD 2023/200 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/872997600)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili banka ile davalı .... Şti. arasında genel kredi sözleşmesi imzalandığını, davalı .... Şti.'ne kredi kullandırıldığını, diğer davalılar ..., Şti., ..., Şti., ...'ın sözzleşmeyi müşterek borçlu ve müteselsil kefil sıfatıyla imzalandığını, borcun ödenmemesi üzerine hesabın Ankara 21.
 
 …
@@ -123,6 +137,8 @@ Mahkemece lehlerine hükmedilen vekalet ücretinin hazineye gelir kaydedilmesine
 Ankara 28. İcra Müdürlüğünün 2019/1873 esas sayılı takip dosyasının incelenmesinde; alacaklısının ... A.Ş., borçlularının ... Şti, ..., ... ve ... olup, ... nolu ticari kredilerden ve nakde dönen teminat mektubundan kaynaklanan toplam 2.228.184,68 TL, ... nolu tek hesaptan kaynaklanan toplam 420.978,79 TL, ... nolu kredi kartından kaynaklanan toplam 36.873,77 TL nakit alacağın tahsili 2.030,00 TL iade edilmeyen çek sorumluluğundan kaynaklanan tutar ile 133.995,94 TL mer'i teminat mektubu bedelinin depo edilmesi talebi ile ipoteğin paraya çevrilmesi yolu ile takip başlatıldığı ve bir kısım ipoteklerin paraya çevrilmiş olduğu görülmüştür.
 
 ## Gaziantep BAM 11. HD 2022/1748 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/836971800)
 
 İLK DERECE MAHKEMESİ KARARI: Davacıdan mal alımına ilişkin davalı şirkete nakit ve çek bedeli olarak ... TL ödeme yapıldığı, davalı şirket tarafından mal teslimi yapılmadığı, davalı şirketin çektiği ihtarname ile bu hususu kabul ettiği, avans olarak verilen çeklerin bedelsiz kaldığı, davalı bankanın bedelsiz kalan çekleri çek istihbarat formuna göre teminat cirosu ile devraldığı, çeklerde rehin cirosunun mümkün olmadığı, cironun geçersiz olduğu, davalı bankanın yetkili hamil olamayacağı gerekçesiyle davanın kabulü ile davalı şirketin ......
 
@@ -143,6 +159,8 @@ Tüm bu açıklamalar ışığında; davacı keşidecinin davalı hamil temlik e
 
 ## Ankara BAM 21. HD 2022/1527 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/842039600)
+
 Davalılar vekili cevap dilekçesinde özetle; açılan davayı kabul etmediklerini, genel kredi sözleşmelerinin imzalanmasından sonra davalılar tarafından davacı bankaya bir çok ödeme yapıldığını, bu ödemeler dışında davalılara ait... nolu bağımsız bölüm kaydı bulunan gayrimenkullerin banka lehine ipotek tesis edildiğini, ipotek tesisi dışında banka tarafından 02/10/2014 düzenleme tarihli 2.400.000,00 TL bedelli bononun davalılara imzalatılarak alındığını, bu bono ve genel kredi sözleşmeleri üzerinden davalılar aleyhine Ankara 19.
 
 …
@@ -151,6 +169,8 @@ Ankara 5. İcra Müdürlüğünün 2015/5812 esas sayılı takip dosyası örne�
 
 ## Gaziantep BAM 11. HD 2022/894 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/769758400)
+
 Mahkemece, ....tarihli değişik iş kararı ile, "..Davacının ihtiyati haciz talebinin KABULÜ ile aleyhine ihtiyati haciz kararı istenilen borçluların ....TL tutarındaki borcuna karşılık borca yeter miktardaki TAŞINIR ve TAŞINMAZ MALLARI ile ÜÇÜNCÜ KİŞİLERDEKİ HAK ve ALACAKLARININ İİK'nun 257. ve devamı maddeleri gereğince İHTİYATEN HACZİNE.." karar verilmiştir.
 
 …
@@ -158,6 +178,8 @@ Mahkemece, ....tarihli değişik iş kararı ile, "..Davacının ihtiyati haciz 
 Alacağın rehinle temin edildiği gerekçesi ile ihtiyati haciz verilemeyeceği iddiası ; 2004 sayılı İİK 45 ve aynı yasanın 167. maddeleri birlikte değerlendirildiğinde ipotekle temin edilmiş dahi olsa aynı alacak için kambiyo senetlerine mahsus takip yapılabileceği açık yasal düzenlemenin alacaklıya tanıdığı bir hak olmakla bu itirazda yerinde görülmemiştir.
 
 ## Ankara BAM 21. HD 2022/472 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/760667100)
 
 Mahkemece; talep dilekçesi ve eki belgeler, ihtiyati tedbir talebinin içeriği de nazara alınarak, İİK'nun Madde 72/3 cümle 1 uyarınca icra takibinden sonra açılan menfi tespit davasında takibin durdurulması yönünde tedbir kararı verilemeyeceğinden davacı vekilinin icra takiplerinin durdurulmasına yönelik tedbir taleplerinin reddine karar verilmiştir.
 

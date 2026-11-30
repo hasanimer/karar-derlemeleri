@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 22. HD 2019/20839 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/547781900)
+
 Davacı vekili, müvekkiline karşı davalı ... tarafından ... İcra Müdürlüğünün 2014/4112 esas sayılı takip dosyası ile kambiyo senetlerine mahsus haciz yolu ile icra takibi başlatıldığını, söz konusu takibin haksız ve hukuka aykırı olduğunu, müvekkilinin 05.03.2008 tarihinden itibaren davalılardan ...'a ait toptancı işyerinde pazarlamacı olarak çalıştığını, davalı ...'ın müvekkili işe başvurduğunda işe alınma şartı olarak teminat amaçlı bir senet imzalamak zorunda olduğunu, yanında çalışan tüm işçilerden işe girişlerde senet aldığını, işe başlaması için kendisinin de senet imzalamak zorunda olduğunu belirtmesi üzerine boş senedi imzalayarak işe başladığını, satışların azalmasına bağlı olarak işten çıkarılmasının ardından müvekkili tarafından 04/08/2014 tarihinde ...
 
 …
@@ -41,6 +43,8 @@ Somut olayda, Mahkemece kanıt yükünün davacıda bulunduğu gözetilerek, dav
 
 ## Yargıtay 3. HD 2019/7265 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/538497300)
+
 Davacı,amcası olan dava dışı ... 'nin ehliyetine el konulması nedeniyle kendisine ait ehliyet ile ... adlı işyerinden 20.10.2010 tarihinde dava dışı ... adlı şahıstan araç kiraladıklarını,bu kiralama işlemine ilişkin olarak araç kiralama sözleşmesi düzenlendiğini ve bir belgenin kendisine imzalatıldığını,bu imzalatılan belgenin boş bono senedi olduğunu o esnada farketmediğini, dava dışı amcası ...'nin 21.10.2010 tarihinde aracı kullanırken trafik kazası yaptığını ve araçta hasar meydana geldiğini, araçta oluşan hasar miktarı konusunda davalı ile anlaşımadıklarını, davalının aracı alıp gittiğini farkında olmadan imzaladığı ve sonradan tamamlanan bono senedinin 45.000 TL olarak doldurulup icra takibine konu edildiğini,bu esnada kaza yapılan araç malikinin de dava dışı amcası ...'ye dava açtığını ve zararını amcasından tahsil ettiğini,bu şekli ile alacaklı görünen davalının kendisi ve amcasından bir alacağı kalmadığını,kendisinden araç kiralarken boş olarak alınan bono senedinin karşılıksız ve bedelsiz kaldığını,alacaklı görünen davalının bedelsiz kalan senedi haksız yere icra takibine konu ettiğini ileri sürerek, takibe konu bono senedinden dolayı borçlu olmadığının tespitine, haksız
 yere yapılan icra işleminden dolayı İİK 72.md gereğince %40 haksız icra tazminatının tahsiline …
 
@@ -55,6 +59,8 @@ Bu durumda, mahkemece; kiralanan araçtaki sigorta ödemesi haricinde bakiye kı
 SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davalının sair temyiz itirazlarının reddine, ikinci bentte açıklanan nedenlerle hükmün HUMK 428. maddesi gereğince davalı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2019/4947 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/561677600)
 
 Davacı vekili, davacı ile dava dışı ...İnş. Taah. Tic.
 
@@ -72,6 +78,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, birleşen davada davalı vekilinin tem
 
 ## Yargıtay 19. HD 2019/4786 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/567168700)
+
 Davacı vekili, davacının 1990 yılında bir arsa işi için teminat olarak 515.000 TL'lik senedi imzalayıp davalının ağabeyi dava dışı ...'a teslim ettiğini ve arsa sorununun halledilmesinden sonra senedin teslimini istediğinde senedi kaybettiğini söyleyerek iade etmediğini, bu olaydan 24 yıl sonra davalının bu senedi takibe koyduğunu, senetlere pul yapıştırma uygulamasının 2005 yılında kaldırılmasına rağmen senette pulun mevcut olması, senedin günümüz kağıdı olmayıp eski zamanlara ait olması, yazıyla imza arasında zaman farkı bulunması, davalının ağabeyi ile davalının beyanlarının çelişkili olmasının da senedin belirtilen senet olduğunun kanıtı olduğunu ileri sürerek davalıya borçlu olmadığının tespitini ve takibin iptalini ve kötüniyet tazminatına hükmolunmasını talep etmiştir.
 
 Davalı vekili, açığa imzanın anlaşmaya aykırı doldurulduğunu kanıtlama yükünün davacıya ait olduğunu, senedin davacı tarafından doldurulup kendisine verildiğini, senet tarihinin sonradan atıldığı iddiasının doğru olmadığını, senette pulun bulunmasının iptal nedeni olmadığını, iddianın ancak yazılı delille kanıtlanabileceğini savunarak davanın reddini istemiştir.
@@ -85,6 +93,8 @@ Dava icra takibine dayalı bonodan dolayı borçlu olunmadığının tespitine i
 SONUÇ:Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 3. HD 2019/4398 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/512925800)
 
 Davacı; davalı ... ile aralarında araç kiralama sözleşmesinin düzenlendiğini, diğer davalı ...'ın ise araç maliki olduğunu, araç kiralama sözleşmesini imzalarken davaya konu senedin bilgisi dışında imzalatıldığını, bahse konu senedin sözleşmeden ayrılarak icraya konulduğunu, takibe konu senetteki imza dışındaki diğer kısımların davalı tarafından sonradan doldurulduğunu, senette malen alınmıştır kaydının bulunduğunu, oysa kendisinin senet alacaklısı davalı ...'dan senet karşılığı bir mal almadığını; kiralanan araç ile kaza yaptığını, davalı ... ile aralarında kira ilişkisi dışında herhangi bir hukuki ilişkinin bulunmadığını, araç kiralama bedelini de sözleşme imzalanırken ödediğini, borcunun bulunmadığını, davalılar tarafından hukuka aykırı olarak takibe konulan senet ile zarara uğratılmak istenildiğini ileri sürerek; 30.000,00 TL bedelli senet dolayısıyla ...
 
@@ -104,6 +114,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 3. HD 2018/12165 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/464042900)
+
 Davalı; araç kiralama sözleşmesi kapsamında sigorta kapsamına girmeyen hasar ve tazminat bedellerinin müşteriye ait olduğunu, kasko kapsamına girmeyen hasar ve tazminat bedellerini karşılamak için davacının ayrıca senet verdiğini ve kaskodan tahsil edemediği harcamalara ilişkin 10.000,00 TL miktarında icra takibi başlattığını, icraya konulmasında sakınca olmadığını savunarak davanın reddini ve tazminata hükmedilmesini istemiştir.
 
 …
@@ -116,11 +128,15 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle hükmün HUMK.nun 428. m
 
 ## Yargıtay 23. HD 2018/5041 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/451742800)
+
 Mahkemenin de kabulünde olduğu gibi bir senedin teminat senedi olduğunun yazılı delille ispat edilmesi gerekir. Somut olayda mahkeme gerekçesinde belirtilen hususlar birleşen davaya konu bononun teminat senedi olduğunu kabule elverişli değildir. Zira, senet ihdas nedeninin aksini davacının ispat etmesi gerekir. Bu itibarla tarafların yemin deliline de dayanmamış olduğu göz önünde bulundurulduğunda, birleşen davanın reddi gerekirken kabulüne karar verilmesi doğru görülmemiş bozmayı gerektirmiştir.
 
 SONUÇ: Yukarıda açıklanan nedenlerle, birleşen davada davalı vekilinin temyiz itirazlarının kabulü ile hükmün, birleşen davada davalı yararına BOZULMASINA …
 
 ## Yargıtay 12. HD 2018/3056 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/412312400)
 
 Takip dayanağı senedin teminat senedi olduğu iddiasının, hangi ilişkinin teminatı olduğu senet üzerine yazılmak suretiyle ya da yazılı bir belge ile ispatlanması gerekir (HGK.nun 14/03/2001 tarih ve 2001/12-233 E - 2001/257 K. sayılı ve yine HGK.'nun 20/06/2001 tarih ve 2001/12-496 E. sayılı kararları). Öte yandan teminat ilişkisinin, sadece bu ilişkinin tarafları arasında ileri sürülebileceği tabi olup, kural olarak, teminat ilişkisinin tarafı olmayan diğer kişilere karşı ileri sürülemeyeceği gibi teminat ilişkisinin tarafı olmayan borçlunun da böyle bir iddiada bulunamayacağının kabulü gerekir. Somut olayda mahkemece hükme esas alınan alacaklı bankanın mahkemeye hitaben sunduğu 27.5.2016 tarihli cevabi yazısının incelenmesinden; muteriz keşideci borçlu ...'in iddiasına dayanak olarak gösterdiği 20.10.2014 tarihli genel kredi sözleşmesinin, alacaklı banka ile takip konusu çeklerin ikinci cirantası konumunda olan dava dışı ... arasında düzenlendiği, muteriz borçlu keşidecinin sözleşmenin tarafı olmadığı anlaşılmaktadır. Hal böyle olunca, söz konusu kredi ilişkisinde taraf olmayan borçlunun sözü edilen belgeye dayanarak teminat iddiasında bulunması mümkün değildir.
 O halde; mahkemece, muteriz borçlu tarafından, kredi sözleşmesinin dışında teminat iddiasını ispata yarar İİK'nun 169/a maddesinde belirlenen nitelikte başkaca bir belge de sunulmadığından teminat olgusunun ispat edilemediği gerekçesiyle istemin reddine karar vermek gerekirken yazılı şekilde itirazın kabulü yönünde hüküm tesisi isabetsizdir.
@@ -128,6 +144,8 @@ O halde; mahkemece, muteriz borçlu tarafından, kredi sözleşmesinin dışınd
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 19. HD 2018/1474 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/416059700)
 
 Mahkemece yapılan yargılama, toplanan deliller ve benimsenen 10/05/2016 havale tarihli bilirkişi raporuna göre, davacı şirketin takip konusu çekler nedeniyle takip tarihi itibari ile 15.925,80.- TL asıl borç, 734,54.-TL işlemiş faiz, 300.- TL ihtiyati haciz vekalet ücreti, 80,10.-TL ihtiyati haciz gideri olmak üzere toplam 17.040,44.-TL borçlu olduğu, 91.663,91.-TL borçlu olmadığı, takipten sonra 5.032,41.-TL ödendiği, bu miktarın 32,41 TL'sine 23/01/2015, 5.000 TL'sine 02/03/2015 tarihinden itibaren faiz uygulaması gerektiği gerekçesiyle davanın kısmen kabulüne, dava konusu alacak yargılamayı gerektirdiğinden tarafların tazminat talepleri konusunda karar verilmesine yer olmadığına karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
 
@@ -137,6 +155,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 12. HD 2017/10318 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/359593500)
+
 Somut olayda, takip dayanağı senedin ön veya arka yüzünde senet metninde senedin teminat amaçlı verildiğine yönelik bir açıklama olmadığı gibi "teminat senedidir" ibaresi mevcut olması halinde de hangi hukuki ilişkinin teminatı olduğu açıkça yazılmamış ise bono üzerindeki bu ibare tek başına senedin teminat senedi olduğu iddiasını ispata yeterli değildir. Bononun üst kısmının deforme olmuş olması bononun kambiyo vasfını ortadan kaldırmaz. İcra mahkemesi tarafından varsayıma dayalı olarak bono metni dışında kalan kısmın kesildiği ve kesilen kısımda kayıtlar bulunduğu savıyla sonuca gidilemez. Asıl olan senet aslı olup, takip dayanağı senedin unsurları tam olduğundan kambiyo senedi vasfındadır. Alacaklının senedin teminat senedi olduğu yönünde bir kabul beyanı da yoktur. Yine mahkemece gerekçeye esas alınan ve borçlu şirket yetkilileri ile alacaklı arasında düzenlenen 20/03/2005 tarihli ... Satış Sözleşmesinin 9. maddesinde “500.000,00 TL'lik senet alınacağı” belirtilmiş ise de takibe dayanak bononun tanzim, vade tarihi ve miktarı dikkate alındığında senede açıkça atıf olmayıp, bu sözleşmenin de teminat iddiasına delil teşkil etmesi mümkün değildir.
 Bononun anlaşmaya aykırı doldurulduğu da İİK'nun 169/a-1.maddesinde belirtilen nitelikte yazılı bir belge ile ispatlanamamıştır.
 
@@ -145,6 +165,8 @@ Bononun anlaşmaya aykırı doldurulduğu da İİK'nun 169/a-1.maddesinde belirt
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 19. HD 2017/3765 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/395173800)
 
 Davacılar vekili, müvekkilleri tarafından verilen 2 adet çekin karşılıksız çıkması üzerine davalıya teminat senedi verildiğini, davalının çekleri iade etmediği gibi teminat senedini 50.000 TL bedelle doldurarak takibe koyduğunu ileri sürerek, bono nedeniyle borçlu olunmadığının tespitine karar verilmesini talep ve dava etmiştir. Davacılar vekili, 03/11/2010 tarihli ıslah dilekçesi ile talep sonucuna takibin iptali ibaresini eklemiştir.
 
@@ -164,6 +186,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarını
 
 ## Yargıtay 12. HD 2017/3700 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/320653400)
+
 Takip dayanağı senedin, teminat senedi olduğu iddiasının, hangi ilişkinin teminatı olduğu senet üzerine yazılmak suretiyle ya da takip dayanağı senede açık atıf yapan İİK'nun 169/a-1. maddesinde yazılı nitelikte bir belge ile ispatlanması gerekmektedir. Açıkça atıf yapıldığının kabulü için senedin, vade ve tanzim tarihleriyle miktarlarının belirtilmesi gereklidir (HGK'nun 06.03.2013 tarih ve 2012/12-768 E., 2013/312 K. ve 20.06.2001 tarih ve 2001/12-496 sayılı kararları).
 
 Her ne kadar “İnşaat Taşeron Sözleşmesi”nin 6. maddesi uyarınca, teminat senedi düzenleneceği belirtilmiş ise de takibe konu senedin bu sözleşme kapsamında düzenlendiği hususunun ispatlanamadığı, bir başka deyişle, yukarıda anılan Hukuk Genel Kurulu kararında benimsenen ve Dairemizce de kabul gören ilkeler bağlamında “İnşaat Taşeron Sözleşmesi”nde düzenleneceği belirtilen teminat senedinin, takibe konu senet sayılabilmesinin mümkün olmadığı görülmektedir.
@@ -173,6 +197,8 @@ Her ne kadar “İnşaat Taşeron Sözleşmesi”nin 6. maddesi uyarınca, temin
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 19. HD 2017/3451 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/392865400)
 
 Davacı vekili, müvekkili hakkında davalı tarafından 15/04/2009 vade tarihli 24.872,00TL bedelli bir bonoya dayalı olarak 2010/61 esas sayılı dosyası ile icra takibi başlatıldığını, ilgili bononun teminat senedi olduğunu, davalıya borcunun bulunmadığını ileri sürerek, takibin iptali ile davalının %20 kötü niyet tazminatına mahkum edilmesine karar verilmesini talep ve dava etmiştir.
 
@@ -186,6 +212,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davalı yararına BOZULMASINA 
 
 ## Yargıtay 12. HD 2016/15409 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/225217300)
+
 Somut olayda, borçlunun, takip dayanağı senedin, taraflar arasında imzalanan "Hissedarlar Sözleşmesi"nin ilgili maddesi gereğince teminat olarak verildiğini ileri sürdüğü ve mahkemece senedin adı geçen sözleşmenin teminatı olduğunun anlaşıldığı gerekçesiyle talebin kabulüne karar verildiği görülmektedir. Takip dayanağı senedin hangi ilişkinin teminatı olduğu, senet metninde belirtilmemiş ise de, ayrı bir sözleşme ile ispatlandığından, borçlunun başvurusu, bu haliyle borca itiraz niteliğindedir ve anılan itiraz hakkında uygulanması gereken İİK'nun 169/a-5 maddesi uyarınca; “İtirazın kabulü kararı ile takip durur.
 
 …
@@ -194,6 +222,8 @@ SONUÇ: Alacaklının temyiz itirazlarının kısmen kabulü ile .... İcra Huku
 
 ## Yargıtay 12. HD 2016/13013 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/219307600)
+
 Senedin teminat senedi olduğu iddiasının, senet üzerine hangi ilişkinin teminatı olduğu yazılmak suretiyle ya da senede açık atıf yapan yazılı bir belge ile ispatlanması gerekir. Dairemizin yerleşik içtihatlarına göre de bonoda yazılı olan ve sadece “teminat” şeklindeki ibare tek başına dayanak belgenin kayıtsız ve şartsız belli bir bedelin ödenmesi vaadini içeren niteliğini etkilemez (HGK'nun 06.03.2013 tarih ve 2012/12-768 E., 2013/312 K. sayılı, 20.06.2001 tarih ve 2001/12-496 sayılı ve 14.03.2001 tarih ve 2001/12-233 E., 2001/257 K. sayılı kararları).
 
 …
@@ -201,6 +231,8 @@ Senedin teminat senedi olduğu iddiasının, senet üzerine hangi ilişkinin tem
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 19. HD 2016/12484 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/279243000)
 
 Davacı, davalı tarafından aleyhine başlatılan icra takibine konu bononun davalıya teminat amaçlı olarak boş bir şekilde imzalanarak verildiğini, borcunun bulunmamasına rağmen bononun sonradan doldurulduğunu ileri sürerek, borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
 
@@ -220,6 +252,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davalı yararına BOZULMASINA 
 
 ## Yargıtay 19. HD 2016/8690 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/243121700)
+
 Davalı vekili, davanın reddini istemiştir.
 
 Mahkemece, dava konusu senedin krediye ilave teminat teşkil etmek üzere alınmış teminat senedi olduğu, davalının davacıyı kefaletten ibra ettiği, davacının kefalet imzası bulunmayan sözleşmeden sorumlu tutulamayacağı hususlarını tespit eden bilirkişi raporunun hüküm kurmaya elverişli olduğu gerekçesiyle davanın kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
@@ -231,6 +265,8 @@ HMK.nun 201. maddesi uyarınca senede bağlı her çeşit iddiaya karşı ileri 
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenle davalı vekilinin sair temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle hükmün temyiz eden davalı yararına BOZULMASINA …
 
 ## Yargıtay 6. HD 2016/3161 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/211143600)
 
 Dava, depozito bedelinin tahsili ve menfi tespit istemine ilişkindir.
 

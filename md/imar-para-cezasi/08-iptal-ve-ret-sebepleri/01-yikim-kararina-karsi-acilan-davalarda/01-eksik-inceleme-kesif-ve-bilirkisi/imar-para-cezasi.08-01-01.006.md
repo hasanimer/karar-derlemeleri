@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 15. HD 2018/4079 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/451618100)
+
 Davacı dava dilekçesinde; çatı katının imara aykırı olarak yapıldığını, bu nedenle yıkılacağını, yıkım nedeni ile oluşan değer kaybını, 4 adet imara aykırı açılan pencerenin yıkım parasını ve ayıplı yapılan dış cephenin giderim bedelinin tahsilini talep etmiş, davalı ise kendilerinin yapı kullanım belgesi ile birlikte taşınmazı devrettiklerini, istenen bedellere yönelik imalatların davacı tarafından yapıldığını, kendilerinin sorumlu olmadığını belirterek davanın reddini talep etmiştir. Mahkemece ayıp giderim bedeli olarak 228.567,56 TL'nin tahsiline karar verilmiştir.
 
 …
@@ -34,6 +36,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle, davalı vekilinin sair temyi
 …
 
 ## Yargıtay 23. HD 2018/3847 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/434418600)
 
 Davacı vekili, davalı arsa sahibi ile davacı yüklenici arasında 20.06.2012 tarihinde arsa payı karşılığı inşaat sözleşmesi imzalandığını, ancak davalının sözleşme uyarınca yükümlülüklerini yerine getirmediğini, tüm taleplere rağmen davalının taşınmazı inşaatın yapılması için davacıya teslim etmediğini, bunun üzerine davacı tarafından gönderilen 13.12.2013 tarihli ihtarname ile sözleşmenin davalıdan kaynaklanan sebeplerle feshedildiğini, sözleşme nedeniyle müvekkilinin başka iş almadığını, bu nedenle maddi zararı oluştuğu gibi kârdan yoksun kaldığını, sözleşme nedeniyle masraflar yaptığını ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla 20.000,00 TL'nin reeskont faiziyle tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -48,6 +52,8 @@ Taraflar arasındaki 20.06.2012 tarihli arsa payı karşılığı inşaat sözle
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile hükmün, davacı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2018/2965 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/422188000)
 
 Davacı vekili, müvekkili arsa sahibi ile davalı yüklenici arasında arsa payı karşılığı inşaat sözleşmesi düzenlendiğini, davalının hukuka ve sözleşmeye aykırı olarak ruhsatsız yaptığı inşaat nedeniyle müvekkiline ..... Belediyesi tarafından 95.893,17 TL para cezası kesildiğini ve müvekkili tarafından ödendiğini, yine dava konusu inşaat hakkında anılan Belediye tarafından 27.04.2011 tarih ve 933 sayılı karar ile yıkım kararı verildiğini, ihtarname keşidesine rağmen hukuka ve sözleşmeye aykırılıkların giderilmemesi nedeniyle ..... 4.
 
@@ -67,17 +73,23 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı vekilinin
 
 ## Yargıtay 18. CD 2018/1894 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/405499500)
+
 Sanıkların TCK’nın 184/5. maddesindeki düzenlemeden faydalanabilmesi için, binanın yıkılması amacıyla belediyeye bir başvurusu olup olmadığı, yıkım masraflarını karşılayıp karşılamadığı ve sanıklara yıkım masrafları açısından Belediye Başkanlığı tarafından bildirimde bulunulup bulunulmadığı araştırılmadan, eksik inceleme ve yetersiz gerekçeyle yazılı şekilde düşme kararları verilmesi, …
 
 Kanuna aykırı ve katılan ... vekilinin temyiz nedenleri yerinde görüldüğünden, tebliğnameye uygun olarak, HÜKÜMLERİN BOZULMASINA …
 
 ## Yargıtay 18. CD 2017/7687 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/393208200)
+
 Sanık hakkında imar kirliliğine neden olma suçundan, 20.01.2012 tarihinde düzenlenen tutanak üzerine, Kumluca Asliye Ceza Mahkemesi'nin 2012/434 esas sayılı diğer bir davasında yargılamaya konu suç tarihinden sonra, yapının aynı hali ile bırakılması ve yıktırılmamasının suçun temadi ettiği anlamına gelmeyeceği ve tutanak tarihinden sonra imar kirliliği suçunu oluşturacak bir eylemi bulunmadığından eksik inceleme ve yetersiz gerekçeyle karar verilmesi, …
 
 Bozmayı gerektirmiş ve sanık ... müdafiinin temyiz nedenleri yerinde görüldüğünden, tebliğnamedeki isteme uygun olarak HÜKMÜN BOZULMASINA …
 
 ## Yargıtay 1. HD 2017/6699 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/384778500)
 
 Davacı, maliki olduğu ... ada ... parsel sayılı taşınmaza davalılarca ev yapılmak suretiyle müdahale edildiğini ileri sürerek davalıların fiilen kullandıkları parselleri hangi hukuki sebebe dayanarak kullandıklarının, dayandıkları belgelerin sahte olup olmadığının veya hukuki geçerliliğinin olup olmadığının tespitini istemiş, 04/11/2013 havale tarihli dilekçe ile ... ada ... parselden gelen ... ada ... ... ... ... parsel sayılı taşınmazlara davalıların el atmalarının önlenmesine, taşınmaz üzerindeki tüm yapı ve tesislerin yıkımına karar verilmesini istemiştir.
 
@@ -94,6 +106,8 @@ Davalılar ... ...’ın bu yönlere değinen temyiz itirazları yerindedir. Kab
 
 ## Yargıtay 15. HD 2017/4546 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/387317000)
+
 Bu durumda mahkemece asıl davada yapılması gereken iş; öncelikle ara-asma katın proje değişikliği ile ilgili yerel belediyeye tasdik ettirilen proje ve yapı ruhsatında tadilat yapılmak suretiyle yasal hale getirilip getirilmediği araştırılıp, proje ve ruhsat değişikliği yapılarak yasal hale getirilmemiş ise yasal hale getirilmesi mümkün olup olmadığı da ilgili belediyeden sorulup tespit edildikten sonra yasal hale getirilmesi imkansız ise yapılan bu ilave yapının ekonomik değeri olmayacağı ve yıkımı gerektiğinden yüklenici alacağına katılmamak suretiyle hükme esas alınan bilirkişi raporunu düzenleyen 3. bilirkişi kurulundan ara-asma katın yasal hale getirilmiş olması ya da getirilmesi mümkün olması durumunda yasal hale getirme masraflarını da düşerek bu imalâtlar ile hükme esas alınan raporlarında sözleşme dışı fazla iş ve imalât olarak kabul ettikleri imalâtların sözleşme eki Yapım İşleri Genel Şartnamesi’nin 21 ve 22. maddelerini göz ününde tutarak %10’una kadar olan kısmının sözleşme fiyatlarıyla %10’u aşan kısımların da iş sahibinin yararına ise vekâletsiz iş görme hükümleri uyarınca yapıldığı yıl mahalli piyasa rayiçleri ile bedeli, yine geçici kabulde saptanan eksik ve
 kusurlarla ilgili az yukarıda belirtilen yöntemle ve saptanacak tarihteki mahalli piyasa rayiçleriyle giderim bedeli ve yine kesin kabul tutanağındaki eksik ve kusurlarla ilgili de yine az yukarıda açıklandığı gibi saptanacak tarihteki mahalli piyasa rayiçleriyle giderim bedeli konusunda piyasa rayiçleri içerisinde KDV ve yüklenici kârı olacağından bunlar eklenmeksizin gerekçeli, mahkeme ve Yargıtay denetimine elverişli ek rapor alınıp hesaplanacak ilave iş bedellerine yüklenicinin kabul ettiği ve ödenmeyen 13 numaralı hakedişten sonra yapıp hakettiği iş bedeli 207.207,97 TL+KDV’si eklenip bulunacak toplam miktardan yüklenici namına iş sahibinin ödediği kabul edilen 88.845,00 TL iskân masrafları ile hesaplanacak geçici kabul ve kesin kabul eksik ve ayıplarının giderim bedeli düşüldükten sonra, cezai şartla ilgili herhangi bir indirim yapılmaksızın sonucuna uygun bir karar verilmesi olmalıdır. Bu hususlar üzerinde durulmaksızın eksik inceleme ile asıl davanın yazılı miktarda kısmen kabulü doğru olmamıştır.
 
@@ -103,6 +117,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle tarafların diğer temyiz iti
 
 ## Yargıtay 15. HD 2017/2600 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/351318300)
+
 Güçlendirme yapılmak suretiyle hasar giderilmiş ise de güçlendirmeye ihtiyaç hissetmesi nedeniyle dairenin değerinde azalma olduğunun kabulü yerinde olmakla birlikte, mahkemenin kabul ettiği oran denetime elverişli olmadığından bu konuda uzman bilirkişiden alınacak raporla evveliyatının gizli ayıplı olması ve onarımla güçlendirme yapılması birlikte değerlendirilerek değer kaybı konusunda rapor alınıp bu şekilde tespiti, mümkün olmazsa sözleşme ve binanın yıkılması tarihinde yürürlükte bulunan 818 sayılı mülga BK'nın 42. maddesi gereğince hakkaniyete uygun değer kaybının takdir ve tahsili gerekirken eksik inceleme ile karar verilmesi doğru olmadığından davacı ve davalı ... yararına hükmün bu nedenle bozulması gerekmiştir.
 
 …
@@ -110,6 +126,8 @@ Güçlendirme yapılmak suretiyle hasar giderilmiş ise de güçlendirmeye ihtiy
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacı ile davalı ...'nin diğer temyiz itirazlarının reddine, 2. bent uyarınca kabulü ile hükmün davacı ile davalı ... yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2017/310 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/296330900)
 
 …
 
@@ -121,11 +139,15 @@ SONUÇ: Yukarıda 1. bentte belirtilen nedenlerle davalı ... vekili ve davacıl
 
 ## Yargıtay 1. HD 2017/253 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/317875400)
+
 Hâl böyle olunca, mahkemece dava konusu taşınmazın zemin değeri esas alınarak ecrimisil isteğinin saptanması, ayrıca ihale ile satış işleminin iptaline kadar ki dönemde davacı malik olduğuna göre 25/07/2008-31/10/2008 dönemi için talep edilen ecrimisile karar verilmesi gerekirken yanılgılı değerlendirme ile istemin reddine karar verilmesi doğru değildir. Öte yandan; el atmanın önlenmesi ve yıkım istekleri bakımından da, ihale işlemi iptal edildiğine göre, dava dışı Hazine tarafından tapu kaydının iptali ve tescil davası açılıp açılmadığı,dava konusu taşınmazın Hazine adına tescil olup olmadığı araştırılmadan eksik inceleme ile yazılı olduğu üzere hüküm kurulması da doğru değildir.
 
 Davacının temyiz itirazı açıklanan nedenlerden ötürü yerindedir. Kabulü ile, hükmün (6100 sayılı Yasanın geçici 3.maddesi yollaması ile) 1086 sayılı HUMK'un 428.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 1. HD 2016/11385 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/395908800)
 
 Mahkemece,asıl dava ile birleştirilen davanın kabulü ile; dava konusu taşınmaza yönelik ...’ın müdahalesinin menine,yasal şartları oluşmayan ecrimisil talebini içerir davalarının reddine,20.396.25 TL faydalı ve zaruri masraf alacağının ...’a ödenmesinden sonra ...’ın taşınmadan tahliyesine,...’ın birleşen davasının kabulü ile toplam 20.395.25 TL zaruri ve faydalı masraf alacağının birleşen davanın dava tarihi olan 13/06/2013 tarihinden itibaren işleyecek yasal faizi ile tapu kaydındaki paylarına göre birleşen davanın davalılarından tahsili ile birleşen davanın davacısı ...’a verilmesine karar verilmiştir.
 
@@ -137,12 +159,16 @@ Davacıların temyiz itirazları açıklanan nedenle yerindedir.Kabulü ile, hü
 
 ## Yargıtay 12. CD 2016/8862 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/225702200)
+
 Bu bilgiler ışığında somut olay değerlendirildiğinde; dosya kapsamında mevcut bilgi ve belgelerden sanık ...'nin davaya konu taşınmazı 29/06/2010 tarihli satım işlemi ile edindiği ve taşınmazın tescilli kültür varlığı olduğunun karı-koca olan sanıklar tarafından öğrenildiği anlaşılmakla, mahkemece, öncelikle, davaya konu taşınmazın bizzat hangi sanık tarafından inşa ettirildiği belirlenip, ilgili Koruma Bölge Kurulu Müdürlüğü'nden, taşınmaza ilişkin maili inhidam raporuna dayanak olan bilgi ve belgeler getirtilmek suretiyle, taşınmazın rölöve, restitüsyon ve restorasyon projeleriyle tamamen yıkılmadan inşasının mümkün olup olmadığı tespit edilerek, mümkün olduğunun belirlenmesi halinde, sanık/sanıklar hakkında “kültür varlığına zarar verme”, mümkün olmadığının tespiti halinde ise "izinsiz inşai ve fiziki müdahalede bulunma" suçundan hüküm tesisi ile; davaya konu taşınmazın bulunduğu ilde suç tarihi itibariyle büyükşehir belediyesi veya il özel idaresi bünyesinde koruma, uygulama denetim bürosu kurulup kurulmadığı araştırılıp, eğer kurulmuş ise, taşınmazın bulunduğu yerin koruma, uygulama denetim bürosunun sorumluluk alanı kapsamında olup olmadığı hususu tespit edilerek, hükümden
 önce 08/10/2013 tarihinde Resmi Gazetede yayımlanarak yürürlüğe giren 6498 sayılı Kanun ile değişik 2863 sayılı Kanun'un 65. maddesinde yapılan değişiklikler de dikkate alınarak sanıkların hukuki durumlarının tayin ve takdir edilmesi gerektiği gözetilmeksizin, eksik inceleme ile yazılı şekilde hüküm tesis edilmesi.
 
 Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince hükmün isteme aykırı olarak BOZULMASINA …
 
 ## Yargıtay 13. HD 2016/2957 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/222845200)
 
 Davacı, davalı .. . arsa sahibi diğer davalı ...'in müteahhit olarak 6 nolu parselde kat karşılığı inşaat sözleşmesi ile inşaa edilen 8 nolu daireyi 9.7.1998 tarihli noter sözleşmesi ile satın aldığını, dairenin kaba inşaat halinde teslim edildiğini, ince işlerini yaparak oturulur hale getirdiğini, açtığı ferağa icbar davasının reddedildiğini ileri sürerek inşaat ve arsa payı bedeli 90.000 TL.nin davalı müteahhit Habip'ten , ince inşaat bedeli 39.000 TL.nin faizi ile davalı Davut'tan tahsiline karar verilmesini istemiştir.
 
@@ -160,6 +186,8 @@ SONUÇ: Yukarıda açıklanan 1. bent gereğince temyiz edilen kararın temyiz e
 
 ## Yargıtay 1. HD 2016/2140 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/214301200)
+
 Davacılar, davalıya ait yapının kayden maliki oldukları 23 parsel sayılı taşınmaza tecavüzlü olduğunu ileri sürerek elatmanın önlenmesi, yıkım ve ecrimisile karar verilmesini istemişlerdir.
 
 Davalı, davanın reddini savunmuştur.
@@ -171,6 +199,8 @@ Davanın kabulüne ilişkin olarak verilen karar Dairece, "davalıya ait gecekon
 Davalının temyiz itirazları yerindedir. Kabulü ile hükmün açıklanan nedenlerle 6100 sayılı Kanunun geçici 3. maddesinin yollamasıyla 1086 sayılı HUMK’nun 428. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 23. HD 2016/1297 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/232632400)
 
 Davacı yüklenici şirket vekili, taraflar arasında düzenlenen ... tarihli arsa payı karşılığı inşaat sözleşmesi gereği müvekkilinin edimlerini yerine getirmesine rağmen davalının akti feshettiğini, yapılan imalatlar nedeniyle müvekkilinin davalıdan hak ettiği tapuların devredilmediğini ileri sürerek,... ilçesi ... mahallesi ... ada ....arselde ...no'lu, ... ada.. parselde ..no'lu taşınmazların tapusunun iptali ile müvekkili adına tesciline karar verilmesini talep etmiştir.
 
@@ -189,6 +219,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle; hükmün temyiz eden davacı yararına
 
 ## Yargıtay 6. HD 2016/1286 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/209370800)
+
 Davacı vekili, dava dilekçesinde; taraflar arasında düzenlenen 05/01/2012 başlangıç tarihli kira sözleşmesi ile davalıya ait taşınmazın pide ve kebap salonu olarak kullanılmak üzere kiralandığını, 20/01/2013 tarihinde kira sözleşmesinin yenilendiğini, işyeri açma ve çalışma ruhsatı almak için müvekkilinin kiralanana masraf yaptığını, ... 4.Asliye Hukuk Mahkemesinin 2013/56 D.İş sayılı dosyasında yapılan bilirkişi incelemesi sonucunda müvekkili tarafından yapılan imalatların değerinin 48.020 TL olduğunun tespit edildiğini, faydalı ve zorunlu masraflar, anahtar teslimi ile tespit giderlerinin tahsili için yapılan takibe davalının itirazının haksız olduğunu belirterek itirazın iptaline karar verilmesini talep etmiştir.
 
 …
@@ -201,6 +233,8 @@ Ruhsatsız ve kaçak imalatların yıkılması gerekeceğinden, bu tip yapılard
 SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA …
 
 ## Yargıtay 23. HD 2016/289 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/162021400)
 
 Davacı vekili, taraflar arasında 23.06.2009 tarihinde arsa payı karşılığı inşaat sözleşmesi imzalandığını, davalı yüklenicinin sözleşmeye, imara mevzuatına, plan projesine aykırı, ruhsata bağlanma imkanı bulunmayan ve ekonomik değeri olmayan kaçak bir yapı meydana getirdiğini, ayrıca yapıda eksik imalatlar bulunduğunu, yine sözleşmeye aykırı olarak teras kata 2 adet bağımsız bölüm daha inşa edildiğini ileri sürerek, sözleşmenin geriye etkili olarak feshini talep ve dava etmiştir.
 
@@ -216,6 +250,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin 
 
 ## Yargıtay 18. HD 2015/14673 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/190217700)
+
 Davacı vekili dava dilekçesi ile; müvekkilinin 2. Kısım A Blok bodrum katındaki taşıyıcı sistemlerdeki kolon ve kirişlerdeki çatlaklar sebebiyle tüm binanın tehlike altında olduğunu, müvekkili tarafından bu konu hakkında yönetime defalarca uyarı yapılmasına rağmen site yönetiminin bu duruma duyarsız kaldığını, bu nedenlerle davalı yönetim tarafından dava konusu taşınmazdaki taşıyıcı sistemde güçlendirme yapılması için karar verilmesini talep etmiş, mahkemece davanını kabulüne karar verilmiştir.
 
 …
@@ -228,6 +264,8 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 18. CD 2015/13110 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/179232000)
+
 Belediye yapı durdurma tutanağı ile keşif sonucu alınan bilirkişi raporuna göre, sanığın, inşa ettiği ahşap yapıların Anıtlar Kurulu kararı ile yıkılmış, Özel Proje Alanı 1’de kalan Vakıflar Genel Müdürlüğü’ne ait taşınmaz üzerinde kalması karşısında, 2863 sayılı Kanun'a aykırılıktan suç duyurusunda bulunulması, açılması halinde davaların birleştirilmesi, TCK'nın 44. maddesi gereğince daha ağır cezayı gerektiren suçtan hüküm kurulması gerekirken eksik inceleme ile hüküm kurulması, …
 
 …
@@ -235,6 +273,8 @@ Belediye yapı durdurma tutanağı ile keşif sonucu alınan bilirkişi raporuna
 Bozmayı gerektirmiş ve katılan ... vekilinin temyiz nedenleri yerinde görüldüğünden, tebliğnamedeki isteme uygun olarak, HÜKMÜN BOZULMASINA …
 
 ## Yargıtay 15. HD 2015/3843 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/134682300)
 
 Davacı iş sahibi dava dilekçesinde yıkılan duvarla ilgili yeniden yapımı, mümkün olmazsa yeniden yapım bedeli, yıkılma tehlikesi olan duvar yönünden yıkılarak yeniden yapılmasını, mümkün olmaz ise yıkılıp yeniden yapım bedelinin tahsili talep etmiştir. Davada talep edilen hususlar farklı olmasına rağmen davacı vekiline her bir talebinin değeri ile yeniden yapılmaması halinde istediği yeniden yapım bedeli, talep aşımı olup olmadığı, vekâlet ücreti ve yargılama gideri açısından önemli olmasına rağmen sorulup açıklattırılmamıştır.
 

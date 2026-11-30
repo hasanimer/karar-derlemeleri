@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2019/1089 E., 2022/7522 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/846885600)
+
 Başakşehir özel proje alanı ilan edilen 774 ha. büyüklüğündeki alanın 568 ha. büyüklüğündeki kısmına ilişkin Çevre ve Şehircilik Bakanlığınca onaylanan 15/05/2015 tarihli 1/5000 ölçekli nazım ve 1/1000 ölçekli uygulama imar planı değişikliklerinin iptali istenilmiştir.
 
 …
@@ -46,6 +48,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2019/12996 E., 2022/7408 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/830707800)
+
 Gümüşhane ili, Kelkit İlçesi, … Köyü, … ada, … parsel sayılı taşınmazda 1/5000 ölçekli nazım ve 1/1000 ölçekli uygulama imar planı değişikliği yapılması talebinin reddine dair … tarih ve … sayılı işlemin iptali istenilmiştir.
 
 …
@@ -65,6 +69,8 @@ Bu nedenle, 1/5000 ölçekli nazım imar planında belediye hizmet alanı fonksi
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin temyize konu … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2022/4819 E., 2022/7343 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/807252600)
 
 1/100.000 ölçekli 2038 yılı Ankara Çevre Düzeni Planı ve 1/25000 ölçekli Başkent Ankara Nazım İmar Planının kırsal alanlara ilişkin plan notlarının değiştirilmesine ilişkin … tarih ve … sayılı büyükşehir belediye meclisi kararının iptali istenilmiştir.
 
@@ -86,6 +92,8 @@ Dava konusu işlemin, 1/100.000 ölçekli 2038 yılı Ankara Çevre Düzeni Plan
 
 ## Danıştay 6. D. 2021/5961 E., 2022/7248 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/802087800)
+
 Ankara ili, Çankaya ilçesi, … Mahallesi, Çaldağ Kentsel Dönüşüm ve Gelişim Proje Alanı sınırları içerisinde bulunan … ada, …, … ve … (eski …, … ve …) parsel sayılı taşınmazlara yönelik …. tarihli, … sayılı büyükşehir belediye meclisi kararıyla kabul edilen 1/5000 ölçekli nazım imar planı değişikliğinin ve 1/1000 ölçekli uygulama imar planı değişikliğinin iptali istenilmiştir.
 
 …
@@ -103,6 +111,8 @@ Bu durumda, dayanak 1/25000 ölçekli nazım imar planı değişikliğinde hukuk
 Açıklanan nedenlerle, … Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen … tarih ve E:…, K:… sayılı kararın BOZULMASINA …
 
 ## Danıştay 6. D. 2020/8645 E., 2022/7226 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/801733500)
 
 İzmir Büyükşehir Belediye Meclisinin ...tarihli ve ...sayılı kararıyla onaylanan 1/5000 ölçekli nazım imar planı revizyonunun İzmir İli, Torbalı İlçesi, ...Mahallesi, ...ada ...parsel sayılı taşınmaza yönelik kısmının iptali istenilmiştir.
 
@@ -126,6 +136,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2019/19419 E., 2022/6966 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/789810700)
+
 Danıştay Altıncı Dairesince verilen 19/03/2019 tarih ve E:2014/10028, K:2019/1496 sayılı kararın, 2577 sayılı İdari Yargılama Usulü Kanununun 54. maddesi uyarınca düzeltilmesi istenilmektedir.
 
 …
@@ -137,6 +149,8 @@ Danıştay Altıncı Dairesince verilen 19/03/2019 tarih ve E:2014/10028, K:2019
 planlarının iptaline dair olup dava dilekçesine ekli olarak sunulan ... İdare Mahkemesinin ... tarih ve E:...
 
 ## Danıştay 6. D. 2019/80 E., 2022/6658 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/818381800)
 
 12.06.2015 tarihinde onaylanan 1/1000 ölçekli Pendik İlçesi Sapanbağları Mahallesi Revizyon Uyguluma İmar Planı plan notlarının ve bu planın dayanağı 05.12.1997-14.04.2000 tarihinde onaylanan 1/5000 ölçekli Pendik Merkez Nazım İmar Planının İstanbul ili, Pendik ilçesi, … Mahallesi, … ada, … ve … parsel sayılı taşınmazlara ilişkin kısmının iptali istenilmiştir.
 
@@ -159,6 +173,8 @@ Bu durumda, uyuşmazlık konusu taşınmazda öngörülen 10,00 metre en kesitli
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi … İdari Dava Dairesinin … tarih ve E:… , K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2019/1741 E., 2022/6274 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/809455600)
 
 Ankara İli, Çankaya İlçesi, ...ada, ...parsel (konut alanı - Devlet Planlama Teşkilatı lojmanları), ...ada, ...ve ...parseller (diplomatik site ve kültürel tesis alanı), ...ada, ...parsel (oyun ve spor alanı), ...ada, ...parsel (rekreasyon alanı), ...ada, ...parsel (belediye hizmet alanı), ...ada, ...parsel (temel eğitim alanı) ve ...ada, ...parsel (bölge parkı) sayılı taşınmazlar ile Oran, Dikmen ve Çaldağ Mahalleleri ve Mevlana Bulvarı Bağlantı Yoluna yönelik 1/5000 ölçekli nazım imar planı değişikliğinin onaylanmasına ilşkin Ankara Büyükşehir Belediye Meclisinin ...tarih ve ...sayılı kararının iptali istenilmiştir.
 
@@ -190,6 +206,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin İdare Mahkemesi kara
 
 ## Danıştay 6. D. 2018/9447 E., 2022/5718 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/787406700)
+
 3194 sayılı İmar Kanunu'nun 5. maddesinde; “Nazım İmar Planı: varsa bölge planlarının mekana ilişkin genel ilkelerine ve varsa çevre düzeni planlarına uygun olarak halihazır haritalar üzerine, yine varsa kadastral durumu işlenmiş olarak çizilen ve arazi parçalarının; genel kullanış biçimlerini, başlıca bölge tiplerini, bölgelerin gelecekteki nüfus yoğunluklarını, gerektiğinde yapı yoğunluğunu, çeşitli yerleşme alanlarının gelişme yön ve büyüklükleri ile ilkelerini, ulaşım sistemlerini ve problemlerinin çözümü gibi hususları göstermek ve uygulama imar planlarının hazırlanmasına esas olmak üzere düzenlenen, detaylı bir raporla açıklanan ve raporuyla beraber bütün olan plan olarak tanımlanmıştır." şeklinde, "Uygulama imar planı ise; tasdikli halihazır haritalar üzerine varsa kadastral durumu işlenmiş olarak nazım imar planı esaslarına göre çizilen ve çeşitli bölgelerin yapı adalarını, bunların yoğunluk ve düzenini, yolları ve uygulama için gerekli imar uygulama programlarına esas olarak uygulama etaplarını ve diğer bilgileri ayrıntıları ile gösteren plandır." şeklinde tanımlamıştır.
 
 Aynı Kanunun 6 ncı maddesinde, planların kapsadıkları alan ve amaçları açısından "çevre düzeni planları" ve "imar planları", imar planlarının ise "nazım imar planları" ve "uygulama imar planları" olarak hazırlanacağı hükme bağlanmış, 8 inci maddesinde ise, planların hazırlanmasında ve yürürlüğe konulmasında uyulacak esaslar belirlenerek, (b) bendinde, imar planlarının, nazım imar planı ve uygulama imar planından meydana geleceği, mevcut ise bölge planı ve çevre düzeni plan kararlarına uygunluğu sağlanarak, belediye sınırları içinde kalan yerlerin nazım ve uygulama imar planlarının ilgili belediyelerce yapılacağı veya yaptırılacağı, belediye meclisince onaylanarak yürürlüğe gireceği açıklanmıştır.
@@ -199,6 +217,8 @@ Aynı Kanunun 6 ncı maddesinde, planların kapsadıkları alan ve amaçları a�
 Açıklanan nedenlerle, … İdare Mahkemesince verilen … tarihli, E:…, K:…. sayılı kararın BOZULMASINA …
 
 ## Danıştay 6. D. 2020/3564 E., 2022/5386 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/788338400)
 
 Davacı tarafından, Mekansal Planlar Yapım Yönetmeliğinin 26. maddesinden bahisle imar planı değişikliklerinin plan ana kararlarını, sürekliliğini, bütünlüğünü, sosyal ve teknik altyapı dengesini bozmayacak nitelikte, kamu yararı amaçlı, teknik ve nesnel gerekçelere dayanılarak yapılması gerektiği, davaya konu plan değişikliği işleminin “parsele özel” ve “yoğunluk arttırıcı” nitelik taşıdığından mevzuata ve kamu yararına aykırı olduğu, yoğunluk artışına rağmen plan değişikliği ile doğabilecek altyapı sorunlarına yönelik herhangi bir öneri getirilmediği, yoğunluk ve kullanım değişikliğinin çevre fonksiyonlarla ilişkisi ve etkisinin irdelenmediği, bu uygulamanın planlama hiyerarşisi ve planlama ilkelerine aykırı olduğu, Mekansal Planlar Yapım Yönetmeliğine göre sosyal ve teknik altyapı alanlarına ilişkin değişikliklerde eşdeğer alan ayrılması gerektiği, bunun da yapılmamış olduğu, kamusal kullanım için ayrılmış olan “resmi kurum alanı”nın dava konusu plan değişikliği işlemi ile kaldırıldığı, bölgenin genel plan kurgusunun parsel ölçeğinde yapılan plan değişikliği ile bozulduğu, Mekansal Planlar Yapım Yönetmeliğine göre yoğunluk artıran veya kentsel ulaşım sistemini etkileyen plan
 değişikliği işlemlerinde, kentsel teknik altyapıya yönelik etkilerin belirlenmesi ve gerekli önlemlerin alınması amacıyla kentsel teknik altyapı etki değerlendirmesi raporu hazırlanması gerektiği, bu gerekliliğin de davaya konu işlemde gözardı edildiği ileri sürülmektedir.

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 19. HD 2014/2748 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/106906700)
+
 Davacı vekili, ihbar olunan .... Örme..AŞ. tarafından müvekkilinden satın aldığı iplik karşılığında cari hesap borcuna mahsuben müvekkili şirketin emrine verilen icra takibine konu çekin müvekkili şirketin arabasında bulunan 87 adet kambiyo evrakı ile birlikte 29.04.2009 tarihinde çalındığını, müvekkilinin adına atılı sahte cirodan sonra gelen 3 cironun hileli ve paravan ciro işlemleri olduğunu, müvekkili adına atılı cironun sahte olması nedeniyle TTK'nın 598. md. gereği ciro silsilesinin koptuğunu ileri sürerek icra takibine konu çekteki müvekkili adına atılı ciro imzasının iptali ile müvekkilinin borçlu olmadığının tespitine, %40 kötü niyet tazminatına, ihbar edilen ... Örme A.Ş.den sonra gelen paravan şirketlerin ve gerçek şahıs M..
 
 …
@@ -37,6 +39,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle hükmün temyiz eden davalı .... Petr
 
 ## Yargıtay 12. HD 2013/25545 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/52320500)
+
 Bonoya dayalı olarak kambiyo senetlerine mahsus haciz yoluyla yapılan takipte, keşideci borçlu ve avalist borçlu takip konusu senedin teminat senedi olduğunu, iddia etmiş, mahkemece yapılan yargılama sonunda, şikayetin kabulüyle takibin İİK'nun 170/a maddesine göre iptaline karar vermiştir.
 
 6762 Sayılı TTK'nun 688/2. maddesinde bono veya emre muharrer senetlerin unsurları sayılırken kayıtsız ve şartsız muayyen bir bedeli ödemek vaadini taşıması kuralını getirmiştir. Somut olayda; takip konusu bono 01.01.2011 tarihinde düzenlenmiş olup vadesinin 01.02.2011 olduğu, borçluların dayandığı belgenin ise 07.02.2011 tarihinde düzenlendiği, belgede F.T ve N.A'dan senet alındığının belirtilmesine rağmen bonoda keşidecinin F.T , avalistlerin N. A ve H. D olduğu görülmektedir.
@@ -47,6 +51,8 @@ SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yu
 
 ## Yargıtay 17. HD 2013/6772 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/601722500)
+
 Dava, sebepsiz iktisap nedeniyle ödenen paranın tahsili istemine ilişkindir.
 
 …
@@ -54,6 +60,8 @@ Dava, sebepsiz iktisap nedeniyle ödenen paranın tahsili istemine ilişkindir.
 6102 sayılı TTK'nın 776 ve devamı maddelerinde bono ve emre yazılı senetler düzenlenmiş olup, dava konusu senet bonodur. Buna göre dava TTK'nın 5. Maddesi uyarınca ticari dava olmakla uyuşmazlığın Ticaret Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
 
 ## Yargıtay 11. HD 2013/3600 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/487706800)
 
 Mahkemece, iddia, savunma ve tüm dosya kapsamına göre, alacağın ipotekle teminat altına alındığı gerekçesiyle itirazın kabulü ile ihtiyati haciz kararının kaldırılmasına karar verilmiştir.
 
@@ -65,12 +73,16 @@ SONUÇ: Yukarıda açıklanan nedenlerle, alacaklı vekilinin temyiz itirazları
 
 ## Yargıtay 12. HD 2012/36237 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/57129000)
+
 Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :Sair temyiz itirazları yerinde değil ise de;Alacaklı tarafından başlatılan dört adet çeke dayalı kambiyo senetlerine mahsus haciz yolu ile icra takibinde borçlunun mahkemeye başvururarak sair itirazları ile birlikte takip dayanağı çelerdeki ciro silsilesinin bozuk olduğunu ileri sürdüğü ve takibin iptalini istediği anlaşılmıştır. TTK'nun 702. maddesinde, "Cirosu kabil bir çeki elinde bulunduran kimse, son ciro beyaz ciro olsa bile kendi hakkı müteselsil ve birbirine bağlı cirolardan anlaşıldığı takdirde selahiyetli hamil sayılacağı...." öngörülmüştür. Ciro silsilesi içerisinde imzası olan ve senedi elinde bulunduran müracaat borçlusu yetkili hamil sayılır. TTK'nun 700/1. maddesi uyarınca, emre yazılı veya belirli bir kimse lehine düzenlenen çek ciro ve teslim yolu ile devredilebilir.
 Çekin emre yazılı veya belirli bir kişi lehine düzenlenmesi halinde ilk cironun lehdara ait olması gerekir. Somut olaya bakıldığında takip dayanağı çeklerin keşidecisinin Artı – İmir Özel Sağlık Kimya Tic. Ltd. Şti .......D.....B.......Ticaret Limited Şti olduğu, Lehdarın ünvan değişiklişiğine uğrayarak S.....H...... D.......Ticaret Limited Şirketi ünvanını aldığı, çeklerin ciro silsilesi incelendiğinde, ilk cironunTürkiye İşbankası Kozyatağı Şubesine . S...D. Ticaret Limited Şirketi imzası ile ciro edildiği, bu ciro dışında lehdar tarafindan yapılmış başkaca ciro bulunmadığı,bu cirodan sonra C.S.'nın cirosunun olduğu, C. S.ya l.. veya İşbankası tarafından yapılmış herhangi bir ciro olmadığı bu haliyle ciro silsilesinin kopuk olduğu ve çekleri takibe koyan alacaklının yetkili hamil olmadığı görülmüştür.
 
 Bu durumda mahkemece takibe konu çeklere ilişkin takibin iptali yerine yazılı gerekçe ile itirazın reddine karar verilmesi isabetsizdir. SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK. 366 ve HUMK.’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2012/26777 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/59613700)
 
 Bonoya dayalı olarak kambiyo senetlerine mahsus haciz yoluyla yapılan takipte, keşideci borçlu takip konusu senedin teminat senedi olduğunu iddia etmiş, mahkemece yapılan yargılama sonunda, tarafların beyanına göre 09.12.2010 tarihli daire satışı gereğince verildiğini, sözleşme hükümlerine göre tarafları, tarihleri ve miktarları aynı olup dayanak senedin sözleşmenin teminatı olarak düzenlendiğinden şikayetin kabulüyle takibin İİK.’nun 170/a maddesine göre iptaline karar vermiştir.
 
@@ -81,6 +93,8 @@ Bu durumda takip konusu bononun, teminat senedi olduğu iddiası senede açıkç
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 3. HD 2012/18747 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/259833100)
 
 Davalılar, senedin zamanaşımına uğradığını, vadeyi takip eden 3 yıldan sonraki 1 yıl içinde sebepsiz zenginleşme davası açılmadığını davanın zamanaşımı nedeniyle reddini, alacağını temlik eden ciranta ... ile ibraname yaptıklarını ve borçlarının olmadığını beyan ederek davacı aleyhine %40 kötüniyet tazminatına hükmedilmesiyle davanın reddini savunmuşlardır.
 
@@ -98,6 +112,8 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 12. HD 2012/1475 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/58407700)
+
 İİK 167. maddesine göre alacağı çek, poliiçe veya emre muharrer senete müstenit olan alacaklı, alacak rehinle temin edilmiş olsa bile, bu bölümdeki hususi usullere göre haciz yolu ile veya borçlu iflasa tabi şahıslardan ise iflas yolu ile takipte bulunabilir. Başka bir ifadeyle, çek, poliçe veya emre muharrer senede dayanmayan alacak hakkında İİK'nun 167. ve devamı maddelerinde düzenlenen kambiyo takibi yapılamaz.
 
 Somut olayda, takip dayanağı 31.10.2010 keşide tarihli çek üzerinde borçlu Atalay'ın isim ve imzasının bulunmadığı, bir diğer anlatımla keşideci, ciranta ya da aval veren durumunda olmadığı anlaşılmıştır. Bu durumda, mahkemece, borçl yönünden İİK.nun 170/a maddesi uyarınca takibin iptaline karar verilmekle yetinilmesi gerekirken, diğer borçluyu da kapsar şekilde iptal kararı verilmesi isabetsizdir.
@@ -105,6 +121,8 @@ Somut olayda, takip dayanağı 31.10.2010 keşide tarihli çek üzerinde borçlu
 SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İ.İ.K. 366 ve H.U.M.K.’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 11. HD 2012/488 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1022047100)
 
 Mahkemece, iddia, savunma ve dosya kapsamına göre, alacağın ipotek ile teminat altına alındığı gerekçesiyle itirazın kabulüyle ihtiyati haczin kaldırılmasına karar verilmiştir.
 
@@ -120,6 +138,8 @@ SONUÇ: Yukarda açıklanan nedenlerle ihtiyati haciz isteyen alacaklı vekilini
 
 ## Yargıtay 11. HD 2012/309 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1021065400)
+
 Mahkemece, borçlu şirketin iflasına karar verildiği, alacağın temin edildiği rehinlerin borcu karşılamakta yetersiz kaldığı, alacaklının çek bedellerinin güvence altında olmadığı gerekçesiyle ihtiyati haciz kararının kaldırılması talebinin reddine karar verilmiştir.
 
 …
@@ -130,6 +150,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, ihtiyati haciz kararına itiraz edenle
 
 ## Yargıtay 12. HD 2011/19632 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/63183000)
+
 T.T.K.nun 690.maddesi ile bonolar hakkında da uygulanan aynı kanunun 593/2.maddesinde "Keşideci poliçeye:"Emre yazılı değildir" kelimelerini veya aynı manayı ifade eden bir kaydı dercetmişse poliçe ancak alacağın temliki yolu ile devrolunabilir ve bu devir alacağın temlikinin neticelerini doğrur".hükmü yer almaktadır.
 
 …
@@ -137,6 +159,8 @@ T.T.K.nun 690.maddesi ile bonolar hakkında da uygulanan aynı kanunun 593/2.mad
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İ.İ.K. 366 ve H.U.M.K.’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2011/6807 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/57762400)
 
 Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasını mutazammın 18.10.2010 tarih, 10677/23577 sayılı daire ilamının müddeti içinde tashihen tetkiki davacı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü : TTK.nun 700/1.maddesi uyarınca, emre yazılı veya belirli bir kimse lehine düzenlenen çek, ciro ve teslim yolu ile devredilebilir. Çekin emre yazılı veya belirli bir kişi lehine düzenlenmesi halinde ilk cironun lehdara ait olması gerekir. Somut olayda alacaklı tarafından borçlular aleyhine kambiyo senetlerine mahsus yolla takibe geçilmiş borçlu vekili dilekçesinde borçlunun ünvanını "...... Taşımacılık ve ....... İç ve Dış Tic.Ltd.Şti" olarak belirttikten sonra dilekçe içeriğinde çekin lehtar hanesinde yazılı olan "....... Taşımacılık Dış tic.Ltd.Şti" olarak yazılı firmanın gerçekte tam olarak açılımının ..... Taşımacılık ve ....... İç ve Dış Tic.Ltd.Şti"olduğunu açıklamış bir başka anlatımla çekin lehtarının kendileri olduğunu kabul etmiştir.
 
@@ -147,6 +171,8 @@ O halde lehtar ".......Taşımacılık ve Kimyevi Ürünleri İç ve Dış Tic.L
 …
 
 ## Yargıtay 11. HD 2011/2405 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1016510300)
 
 Davacı vekili, müvekkilinin hamili bulunduğu 7 adet çekin 29.07.2005 günü şirkete giren hırsızlar tarafından çalındığını muhatap bankalara durumun derhal bildirildiğini, aynı zamanda Cumhuriyet Savcılığına başvurulduğunu ve çek iptali davası da açıldığını, davalı tarafından bu davada meşru hamil oldukları beyanında bulunulduğunu, davalının anılan çeklerden bir kısmını tahsil ettiğini ileri sürerek, dava konusu 7 adet çekin istirdadını, çekler tahsil edilmişse çek bedellerinin temerrüt faiziyle birlikte davalıdan tahsilini talep ve dava etmiştir.
 
@@ -171,11 +197,15 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarını
 
 ## Yargıtay 12. HD 2010/30848 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/57253700)
+
 TTK.nun 688/4.maddesinde bono veya emre muharrer senetlerin zaruri unsuru olarak bono metninde ödeme yerinin belirtilmesi gerektiği düzenlenmiştir. Takip dayanağı 19.9.2007 tanzim tarihli bono incelendiğinde borçlunun adı üzerinde ve tanzim tarihinin altında idari birim olarak "Yalova"nın belirtildiği görüldüğünden dayanak senedin kambiyo senedi niteliğinde olduğundan mahkemece işin esasına girilerek itiraz ve şikayetlerin incelenmesi gerekirken, yazılı şekilde takibin iptaline karar verilmesi doğru olmadığından mahkeme kararının yukarıda belirtilen nedenlerle bozulması gerekmiştir.
 
 SONUÇ :Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK.366. ve HUMK.428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2010/14725 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/63705400)
 
 TTK'nun 690. maddesinin göndermesiyle bonolarda da uygulanması gereken TTK'nun 593. madde hükmüne göre bono emre yazılı olmasa dahi ciro ve teslim yolu ile devir olunabilir. Anılan Yasanın 598. maddesi hükmüne göre de, bir bonoyu elinde bulunduran kimse son ciro beyaz ciro olsa dahi, kendi hakkı müteselsil ve birbirine bağlı cirolardan anlaşıldığı takdirde selahiyetli hamil sayılır.
 
@@ -184,6 +214,8 @@ TTK'nun 690. maddesinin göndermesiyle bonolarda da uygulanması gereken TTK'nun
 SONUÇ : Borçlu vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2010/7666 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/62571600)
 
 Kural olarak TTK.nun 730. maddesi yollaması ile çekler hakkında da uygulanması gerekli aynı kanunun 597/2 maddesi uyarınca ciranta (çekte keşideci) çekin ciro edilmesini yasaklayabilir. Bu halde kaydı koyan, senet sonradan kendilerine ciro edilen kişilere karşı mesul olmaz. TTK.nun 700/2 maddesine göre ise, "emre yazılı değildir" veya buna benzer bir kayıtla muayyen bir kimse lehine ödenmesi şart kılınan çekin ancak alacağın temliki yolu ile devri mümkündür. Buna göre maddede menfi emre kaydı için özel bir ibare belirlenmeyip, "emre yazılı değildir" kaydına benzer bir kayıt yeterli görülmüştür. Bu durumda "ciro edilemez" kaydı da emre yazılı değildir kaydına benzer kayıtlar arasında sayılabileceğinden çeki nama yazılı hale getirir. Bu nedenle de çekin alacağın temliki hükümleri çerçevesinde devrini zorunlu kılar. Alacağın temliki yolu ile devir ise yazılı bir temlik beyanını ve zilyetliğin devralana naklini gerektirir.
 Yine TTK.nun 700/2. maddesine göre anılan durumda alacağın temliki hükümleri uygulanacağından "ciro edilemez" kaydı koyan senet borçlusunun devredene karşı haiz olduğu tüm şahsi defilerini devralana karşı herhangi bir sınırlama ile karşılaşmaksızın ileri sürebilme hakkı doğacaktır. Bununla birlikte şekil olarak cironun alacağın temliki şartlarını bünyesinde barındırdığı söylenemiyorsa, artık çeki devralan kişi çeke dayalı olarak hak sahibi sıfatını iktisap edemeyecek ve kambiyo hukukuna ilişkin hiçbir hukuki imkandan özellikle İİK.nun 170/a-2 uyarınca kambiyo hukuku kapsamında takip hakkından yararlanamayacaktır. (Doc. Dr. A..K....- Çek Hukuku sayfa 130-135)
@@ -194,6 +226,8 @@ SONUÇ : Borçlu vekilinin temyiz itirazlarının kabulü ile mahkeme kararını
 
 ## Yargıtay 12. HD 2010/6060 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/62967700)
+
 Takip talebinde 15 adet 280 USD bedelli bonolar belirtildikten sonra “işbu takibe konu bonolar 30.11.1998 tarihli sözleşmeden kaynaklanmaktadır.” cümlesinin yazılı olduğu anlaşılmaktadır. Bu açık atıf karşısında takip dayanağı bonoların taraflar arasında düzenlenen 30.11.1998 tarihli sözleşme uyarınca verildiğinin kabulü gerekmektedir. Anılan sözleşmenin incelenmesinde bu sözleşmenin alacaklı M …
 
 .A.Ş. ile bu şirketin gazete ve otomobil kampanyasına iştirak eden Ş....U... arasında yapıldığı, şikayetçi borçlunun sözleşmeye müteselsil kefil ve müşterek borçlu sıfatı ile imzaladığı sözleşmenin 4. maddesinde, otomobil tesliminde iştirakçiden kampanya süresi sonuna kadar toplayacağı her iki sertifikaya karşılık 280 Dolar emre muharrer senedin alınacağı, vecibelerini yerine getiren iştirakçilere emre muharrer senetlerin sertifikaların ibrazı halinde iade edileceği hükmü yazılıdır. Bu hükümden takibe konu bonoların TTK.nun 688/2 maddesinde öngörülen mücerret borç ikrarını içermediği anlaşılmış olup, tarafların sözleşme doğrultusunda edimlerini yerine getirip getirmediği ve dolayısıyla alacağın tahsil edilip edilmeyeceği yargılamayı gerektirmesi nedeniyle mahkemece İİK.nun 170/a-2 maddesi gereğince itirazın kabul edilerek takibin iptali yerine zamanaşımı nedeniyle bir kısım takip konusu bonolar yönünden takibin iptaline karar verilmesi isabetsizdir.
@@ -201,6 +235,8 @@ Takip talebinde 15 adet 280 USD bedelli bonolar belirtildikten sonra “işbu ta
 SONUÇ : Borçlu vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2010/4661 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/63317300)
 
 Ne var ki; İİK. nun 45. maddesinde, izlenecek yol maddenin 1. fıkrasında vurgulanmış, 2. fıkrasında ise poliçe ve emre muharrer senetler hakkındaki 167. madde hükmünün saklı olduğu belirtilmiştir. Anılan 167. maddede de alacağı çek, poliçe veya emre muharrer senede müstenit olan alacaklının, alacak rehinle temin edilmiş olsa bile bu bölümdeki hususi usullere göre haciz yoluyla veya borçlu iflasa tabi şahıslardan ise iflas yoluyla takipte bulunabileceği hükme bağlanmıştır. Aynı alacak için değişik takip yollarına başvurulmasında yasal bir engel mevcut değildir. (Hukuk Genel Kurulu'nun 07.06.1995 tarih ve 1995/12-409 esas, 1995/592 karar sayılı kararı)
 
@@ -210,6 +246,8 @@ SONUÇ : Borçlu vekilinin temyiz itirazlarının reddi ile yukarıda açıklana
 
 ## Yargıtay 12. HD 2009/8577 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/67453200)
+
 İİK.nun 45.maddesi hükmüne göre; "Rehinle temin edilmiş bir alacağın borçlusu iflasa tabi şahıslardan olsa bile alacaklı yalnız rehnin paraya çevrilmesi yolu ile takip yapabilir." Aynı maddenin ikinci fıkrasında ise; poliçe ve emre muharrer senetler hakkındaki 167.madde hükmünün saklı olduğu belirtilmiştir. Anılan 167.maddede; "Alacağı çek, poliçe veya emre muharrer senede müstenit olan alacaklının, alacak rehinle temin edilmiş olsa bile bu bölümdeki kanuni usullere göre haciz yolu ile veya borçlu iflasa tabi şahıslardan ise iflas yolu ile takip yapabileceği" hükme bağlanmıştır.
 
 O halde, somut olayda bonoya dayalı olarak kambiyo senetlerine özgü haciz yolu ile takip yapılmasına engel bir hal yoktur. Mahkemece, borçlu tarafından yapıldığı iddia edilen ödemelerin, bonoya mahsuben yapılıp yapılmadığı, ödemelerin takip öncesine veya sonrasına ait olup olmadığı hususları yöntemince incelenerek sonucuna göre bir karar verilmesi gerekirken, şikayet konusu dahi yapılmayan ve olayda uygulanma yeri bulunmayan İİK.nun 45.maddesi hükmü uyarınca öncelikle rehnin paraya çevrilmesi yolu ile takip yapılması gerektiğinden bahisle takibin iptali yönünde hüküm tesisi isabetsizdir.
@@ -217,6 +255,8 @@ O halde, somut olayda bonoya dayalı olarak kambiyo senetlerine özgü haciz yol
 SONUÇ :Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK.366. ve HUMK.428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 13. HD 2009/3017 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/829138700)
 
 Davacı, davalılardan ... Ltd. Şti'nin kat karşılığı inşaat sözleşmesi gereği yaptığı binalardan bir konutu 29.6.2000 tarihli sözleşme ile satın aldığını, davalı satıcının sözleşmede öngörülen tarihte teslim yükümlülüğünü yerine getirmediği gibi bu aşamadan sonra da getirmeyeceğinin anlaşıldığını, davalıda halen ödenmemiş her biri 5000 ABD doları bedelli 9 adet bono bulunduğunu bonoların karşılıksız kaldığını belirterek bu bonolardan dolayı ...
 
@@ -235,6 +275,8 @@ Yukarıda açıklandığı üzere dava konusu senetler taksitli konut satışın
 SONUÇ: Yukarıda (1) nolu bentle açıklanan nedenlerle davacının temyiz itirazının kabulü ile hükmün davacı lehine BOZULMASINA …
 
 ## Yargıtay 12. HD 2008/20986 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/71976600)
 
 Diğer taraftan TTK.nun 690. maddesi göndermesi ile TTK.nun 597/2. maddesi hükmü gereğince bir bonoda “emre yazılı değildir” Veya bu manayı ifade eder şekilde “ciro edilemez” gibi ibarelerin yazılması halinde o bononun kambiyo senedi niteliğini etkilemez. Böyle bir bonoya dayalı olarak hamilin keşideci borçlu aleyhine kambiyo senetlerine mahsus haciz yolu ile takip yapması mümkündür.
 

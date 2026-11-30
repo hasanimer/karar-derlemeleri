@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2024/1561 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1082140200)
+
 GEREKÇE: Dava, davacı tarafından ibrazında ödenmeyen çek bedelinin davalı muhatap bankadan tahsili istemine ilişkindir. Somut olayda; dava konusu davalı banka Çınar Şubesine ait, keşidecisi ..., lehtarı ... Boya firması olan, 24.03.2018 keşide tarihli 50.000-TL bedelli çekin, ilk olarak davacı tarafından değil, ... Faktoring tarafından 26.03.2018 tarihinde davalı banka şubesine ibraz edildiği, çek hakkında Aydın 4. Asliye Hukuk Mahkemesi'nin 2018/15 esas numaralı dosyasında verilen tedbir kararı nedeniyle, hesapta karşılığı bulunmasına rağmen davalı banka tarafından ödeme yapılmadığı, bunun üzerine ... Faktoring tarafından 17.000-TL asıl alacak ile ferileri için çeke dayalı olarak keşideci ... şirketi ile lehtar ... şirketleri aleyhine icra takibi başlatılmıştır. İcra takibine konu edilen borcu haricen alacaklı ...
 Faktoring'e ödeyen lehdar ... şirketi vekilinin, çeki 09.08.2018 tarihinde icra dairesinden teslim aldığı, çekin teslim alınmasından sonra lehdar ... şirketince davacı ... şirketine ciro edildiği, dolayısıyla ibrazdan sonra gerçekleşen bu cironun alacağın temliki hükmünde bulunduğu, mahkemece blokenin kaldırılması sonrasında davacı tarafından çek bedelinin ödenmesi için davalı bankaya başvurulduğu, davalı banka tarafından 04.10.2018 tarihinde davacının çekte yetkili hamil olmadığı, çekin hamil olan ... Faktoring tarafından tam ciro edilmesi halinde işlem yapılabileceği gerekçesiyle davacının ödeme talebinin reddedildiği, davacının çekin tahsili amacıyla 09.10.2018 tarihinde bir kez daha davalı bankaya başvurularak çekin ibraz edildiği, davalı bankaca bu kez keşideci şirketin bankadaki imza sirkülerine göre şirketi temsile yetkili kişilerin imzasını taşımadığı gerekçesiyle çek üzerinde bir işlem yapılmayarak çekin davacıya iade edildiği anlaşılmaktadır. Davacı tarafça; davalı bankanın muhatabı bulunduğu çek bedelini kusuruyla ödemediği gerekçesiyle, çek bedelinin davalı bankadan tahsili talep edilmiştir.
 Çek nedeniyle alacaklının çek bedelini çek borçlularından tahsil edemediği halde, davalıya başvurabilmesi için öncelikle çek borçlularına müracaat etmesi gerektiği yerleşik yargı uygulamasıdır. Davacının açtığı işbu davanın görülebilmesi için, zararının gerçekleşmesi gerekir. Davacının zararının gerçekleşmesi için ise öncelikle çekte imzaları bulunan keşideci ve cirantalara karşı yasal yollara başvurması, bir sonuç alamaması halinde davalı bankanın kusuruna dayalı olarak davalıya başvurması gerekir. Dolayısıyla davacının çek sorumlularına karşı dava açıp sorumlular hakkında hukuki yolları tüketmesi, tükettikten sonra çek bedelinin tahsil edilememiş olması gerekir. Dolayısıyla çekten sorumlu olanlara karşı yasal yolları tükettikten sonra davacının zararının doğduğu kabul edileceğinden, kendisinden önce gelen cirantalar ile keşideciye karşı çek bedelini talep edip, buna ilişkin hukuki yolları tüketmeden davalı bankaya karşı kusuruna dayalı olarak başvurulması mümkün olmadığından, mahkemece davanın erken açıldığı gerekçesiyle reddi gerekirken, esastan reddine karar verilmesi hatalıdır.
@@ -35,6 +37,8 @@ Yargıtay 19.Hukuk Dairesi'nin 07.02.2017 tarih 2016/1697 Esas 2017/873 Karar sa
 Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün onanmasına..." hususunun belirtildiği, …
 
 ## Ankara BAM 22. HD 2024/1356 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1086139100)
 
 Davacı vekili, ciro yoluyla müvekkili bankaya intikal eden davaya konu çekin süresinde bankaya ibraz edildiğini, ancak karşılığı çıkmadığını ve durumun çekin arkasına yazıldığını, bunun üzerine söz konusu çek bedelinin tahsili amacıyla Ankara 16. İcra Müdürlüğü’nün 2020/10678 E. sayılı dosyasıyla başlatılan takibin davalının haksız itirazı ile durduğunu, çekin arkasındaki imzanın borçluya ait olduğunu ve imzaya itirazın bulunmadığını, davalının çek bedelinin diğer ciranta ... Madencilik Nakliyat Tic.
 
@@ -57,6 +61,8 @@ Ticaret Limited Şirketi, Çağsu Turizm Pazarlama Tekstil Sanayi ve Ticaret Lim
 
 ## İzmir BAM 17. HD 2024/392 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1001348100)
+
 Davalı vekili istinaf dilekçesinde özetle; yerel mahkemenin davacı tarafında müvekkili aleyhine açılan menfi tespit davasında davanın kabulüne karar verdiğini, bu kararın kanuna ve Yargıtay içtihatlarına aykırı olduğunu, davacı hakkında borçlu olduğundan bahisle icra takibi yapılmış ve takibin İzmir 24. İcra Müd.
 
 …
@@ -77,6 +83,8 @@ Dönüş cirosu ile birlikte ciranta tekrar yetkili hamil durumunu kazanır. Bir
 
 ## Ankara BAM 22. HD 2024/250 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1014038500)
+
 Davacı vekili dava dilekçesinde özetle; davalının müvekkili aleyhine Ankara 1.İcra Müdürlüğünün 2016/10503 Esas sayılı dosyası üzerinden 60.000,00 TL bedelli senede dayalı 26.000,00 TL alacak ve fer'ileri için takip başlattığını, takibin ve ödemenin haksız olduğu iddiası ile müvekkili tarafından Ankara 9.Asliye Ticaret Mahkemesinin 2018/514 Esas sayılı dosyası üzerinden açılan menfi tespit davasında kabul kararı verildiğini, kararın halen istinaf incelemesinde bulunduğunu, davalının aynı senede dayalı olarak Ankara 25.İcra Müdürlüğünün 2019/15995 Esas sayılı dosyası üzerinden 36.000,00 TL kalan alacak ve fer'ileri üzerinden takip başlattığını, her nekadar kalan alacak 36.000,00 TL olarak belirtilmiş ise de hesaplamada yanlışlık bulunduğunu, kalan alacağın 34.000,00 TL olduğunu, bu takip dosyası nedeniyle uygulanan maaş haczinin halen devam ettiğini, senette müvekkilinin lehtar ciranta, davalının ise lehtar cirosundan sonra alacaklı olduğunu, senedin vadesi 25/06/2013 olup protesto işlemi uygulanmadığından hakkın düştüğünü, 2 yıllık zamanaşımı süresinin de dolduğunu, müvekkilinin borçlu olmadığını, ilgili mahkeme kararında senetten dolayı müvekkilinin borçlu olmadığının tespit
 edildiğini, kararın işbu davaya konu 36.000,00 TL alacağı da kapsadığını belirterek müvekkilinin takipten dolayı borçlu olmadığının tespitine ve tazminata karar verilmesini talep ve dava etmiştir.
 
@@ -93,6 +101,8 @@ Mahkemece toplanan delillere ve tüm dosya kapsamına göre, uyuşmazlığın ka
 Dava konusu senette keşideci dava dışı ..., lehtar davacı ..., lehtar cirosundan sonraki ciranta davalı ... olup senedin süresinde protesto edilmediği çekişmesizdir. Ödememe protestosu keşide etmeyen davalı, TTK 730.maddesine göre cirantalara kambiyo yolu ile müracaat hakkını yitirse de, aralarındaki temel ilişkiye dayalı olarak cirantası davacıya müracaat edebilir. Bu durumda dava konusu protesto edilmemiş senet yazılı delil başlangıcı niteliğinde olup davalı temel ilişkiden doğan alacağını tanık dahil her türlü delil ile kanıtlayabilir.
 
 ## İzmir BAM 20. HD 2024/7 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/994721100)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilinin her ikisinin de borçlusu dava dışı üçüncü kişi ... olan 30/06/2016 vadeli 66.000,00-TL bedelli, 29/09/2017 vadeli 190.000,00-TL bedelli iki adet bononun lehdarı olduğunu, belirtilen kambiyo senetlerinin yasal sürelerinde bedelleri ödenmeyince müvekkili tarafından davalıya tahsil edilmesi amacıyla tahsil cirosu ile devredildiğini, ancak davalının senetleri tahsil etmediği gibi senetleri müvekkiline iade etmediğini, aksine icra takibi başlatmakla tehdit ettiğini belirterek, belirtilen senetlerden dolayı müvekkilinin davalıya borçlu olmadığının tespiti ile söz konusu senet asıllarının davalı tarafından müvekkiline iadesine karar verilmesini talep ve dava ettiği, yargılama sırasında davacı vekili 14/02/2020 tarihli dilekçesi ile dava tarihinden sonra gönderilen ödeme emri ile icra takibinden haberdar olduklarını belirterek, kambiyo senetlerine dayanılarak başlatılan İzmir 1.İcra Dairesinin 2018/2361 esas sayılı icra takip dosyası nedeniyle müvekkilinin davalıya borçlu olmadığının tespitini istemiştir.
 
@@ -122,6 +132,8 @@ gerektiği, eğer dava konusu bono kaybedilmeseydi dahi davacının gerekli huku
 
 ## İzmir BAM 20. HD 2023/1432 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/943275200)
+
 Mahkemece, 04/05/2023 tarihli ek karar ile ''... ihtiyati hacze itiraz sebepleri kanunda sınırlı olarak sayılmış olup, ihtiyati haciz kararına dayanak belgenin çek olup talep eden yönünden yaklaşık ispat şartının gerçekleştiği, karşı taraf vekillerinin itiraz dilekçesinde ileri sürdükleri itiraz sebeplerinin 2004 sayılı İİK'nın 265/1 maddesi gereğince sayılan sebeplerden olmayıp, yargılamayı gerektirdiği ve ihtiyati hacze itiraz duruşmasında incelenemeyeceği anlaşıldığından...'' gerekçesiyle; ''...İhtiyati Hacze İtirazın REDDİNE...'' şeklinde karar verilmiştir.
 
 …
@@ -134,6 +146,8 @@ b-Muğla Asliye Ticaret Mahkemesi'nin 18/04/2023 karar tarihli 2023/140 D.İş E
 
 ## Sakarya BAM 7. HD 2023/1300 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/936559500)
+
 Davalı vekili cevap dilekçesinde özetle; takibe konu çekin davalı tarafından ciro yolu ile çekin hamili olduğunu, davacının cirosundan sonra ise başka borçluların cirosunun bulunduğunu, davanın reddine, davacının %20'den az olmamak kaydıyla inkar tazminatına mahkum edilmesine karar verilmesini talep etmiştir.
 
 …
@@ -142,6 +156,8 @@ Sakarya 3.İcra Müdürlüğünün 2021/8880 Esas sayılı takip dosyasına daya
 Lehdarın cirosundan sonra senedi devralan hamiller yetkili hamil olurlar. borçlulara karşı müracaat borçlusu durumunda olan keşidecinin çeki ciro yoluyla eline geçirmesi halinde TTK'nun 788/3. maddesi gereğince çeki yeniden tedavüle koyarak başkasına ciro etmesi mümkün ise de, bu şekilde ciro yoluyla çeki devraldıktan sonra keşidecinin sorumlu olduğu kişiye karşı başvurması mümkün değildir. Zira, geriye dönüş cirosuyla çeki devralan keşidecinin durumu, çeki devretmeden önceki durumda olup çeki keşideciden ciro ile alan alacaklının keşideciden önceki cirantaya başvurma imkanı yoktur. Anılan nedenlerle, çekin arkasındaki ciro zincirine göre; ciranta olan davacıdan sonra çekin keşideciye geçmesi ve keşideci tarafından yeniden tedavüle sokulması nazara alındığında davacının anlan takip borcundan sorumlu olmayacağı anlaşılarak davanın kabulüne karar vermek gerekmiştir.
 
 ## İstanbul BAM 16. HD 2023/1295 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/945134400)
 
 İLK DERECE MAHKEMESİNİN KARARI: İlk derece mahkemesince yapılan yargılama sonucunda; TTK'nın 814.maddesi uyarınca üç yıllık zamanaşımı süresinin dolmadığı, dava dışı hamil tarafından İstanbul Anadolu 9.
 
@@ -152,6 +168,8 @@ GEREKÇE: Dava, davacının davalıdan ciro yoluyla devraldığı çekin sahte �
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalı vekilinin istinaf talebinin HMK'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2023/992 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/962947900)
 
 Davacı vekili dava dilekçesinde özetle; davalı hakkında başlatılan takibe davalının haksız ve yersiz olarak itiraz ederek takibin durmasına sebebiyet verdiğini, davalının itirazında haksız olduğunu, davalının kötü niyetli hareket ederek takibe itirazda bulunduğunu belirterek davalının haksız ve kötü niyetli itirazının iptali ile takibin devamına, davalı aleyhine alacak miktarının %20'si oranında icra inkar tazminatının davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -173,6 +191,8 @@ Kural olarak çek yasal süresi içerisinde bankaya ibraz edilmediği takdirde T
 
 ## İstanbul BAM 16. HD 2023/885 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/904792100)
+
 MAHKEME KARARI: Bakırköy 5. Asliye Ticaret Mahkemesi'nin 06/07/2021 tarihli 2021/316 E. - 2021/12K. sayılı kararıyla; somut olayda, davacının hamil, davalının lehtar ciranta konumunda olduğu, TTK'nun 732/3-4 maddesi gereğince bononun zamanaşımına uğradığı 30/08/2018 tarihinden itibaren 1 yıllık sürenin dolduğu, hamilin cirantaya müracaat edebilmesi için ciranta ile hamil arasında temel ilişkinin bulunması ve talep edenin bu temel ilişkiye dayanması gerektiği, bunun haricinde cirantalara karşı sebepsiz zenginleşme hukuksal nedenine dayanarak müracaat edilmesine olanak bulunmadığı, davacı TTK 732. Maddesinde belirtilen sebepsiz zenginleşme sebebine dayanmışsa da, TTK'nın 732. maddesi uyarınca, işbu davanın ancak keşideci aleyhine açılabileceği, ciranta/lehtar olan davalı hakkında zamanaşımına uğramış bono nedeniyle sebepsiz zenginleşmeye dayalı olarak müracaat edilemeyeceği (Yargıtay 11.HD. 2013/16390 Esas 2014/4214 karar sayılı ilamı), davalı tarafın kötüniyet tazminat talebinin takibin kötüniyetli olduğuna dair bir delil bulunmadığı" gerekçesiyle; davanın reddine, davalı tarafın kötüniyet tazminatı talebinin reddine karar verilmiştir.
 
 …
@@ -180,6 +200,8 @@ MAHKEME KARARI: Bakırköy 5. Asliye Ticaret Mahkemesi'nin 06/07/2021 tarihli 20
 H Ü K Ü M: Yukarıda açıklanan gerekçe ile: 1-6100 sayılı HMK.'nın 353/1-b-1 maddesi gereğince davacı vekilinin yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE …
 
 ## Sakarya BAM 7. HD 2023/755 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/900132300)
 
 Davalı vekili cevap dilekçesinde özetle; sebepsiz zenginleşme davalarında zamanaşımı süresinin olaya konu kambiyo senedinin zamanaşımına uğradığı tarihten itibaren 1 yıl içerisinde açılması gerektiğini, Kocaeli 1.
 
@@ -197,6 +219,8 @@ Dava; alacak istemine ilişkindir.
 
 ## İstanbul BAM 12. HD 2023/750 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/896168900)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, çek belgesi ile talep dilekçesi içeriği incelendiğinde davacı tarafın davaya konu çeklerin keşidecisi olduğunu, yetkili hamili olmadığını, kıymetli evrak iptali davasının keşidecisi tarafından açılmayacağından aktif husumet yokluğundan davanın reddine karar verilmiştir.
 
 …
@@ -209,6 +233,8 @@ HÜKÜM :Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusun
 
 ## İstanbul BAM 16. HD 2023/700 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/882987200)
+
 İLK DERECE MAHKEMESİ KARARI: ".... davacı bankanın davalı lehtar ile aralarındaki temel hukuki ilişkiyi ve alacaklı olduğunu ispat etmesi gerektiği, davacıca dava dilekçesinde yemin deliline de dayanmadığı, davacıca davaya konu süresinde ibraz edilemeyen çek dışında bir delil sunamadığı, davalının hamilden önceki ciranta da olmaması nedeniyle, ispatlanamayan davanın reddine karar verilmiştir.Davacı her ne kadar işbu davayı açmakta haksız ise de, kötüniyetli olduğu tespit edilemediğinden, İİK madde 67 deki şartlar oluşmadığından, davalı lehine icra inkar tazminatına hükmedilmesine yer olmadığına...." şeklinde karar verilmiştir.
 
 …
@@ -219,6 +245,8 @@ Bu durumda mahkemece davanın reddine karar verilmesinde usul ve esas yönünden
 HÜKÜM: Gerekçesi ayrıntılı kararda açıklandığı üzere;1-6100 sayılı HMK'nın 353/1-b-1 maddesi gereğince, davacı vekilinin yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE …
 
 ## İzmir BAM 20. HD 2023/689 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/884350700)
 
 İlk derece mahkemesince; "... ihtiyati haciz talep eden alacaklı alacağın dayanağı olarak, 10/09/2021 tanzim, 30/08/2022 ödeme tarihli, keşidecisi ..., kefili ... olan 1.000.000,00-TL bedelli bonoyu dosyaya sunmuştur.
 

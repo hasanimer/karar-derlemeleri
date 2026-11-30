@@ -21,15 +21,21 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 2. D. 2001/490 E., 2001/1123 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17675600)
+
 …
 
 … İli … Belediyesi hudutlarında … Mevkii, … pafta, … ada ve … parsel sayılı taşınmaz ile ilgili olarak gerçekleştirilen nazım imar planı tadilatına karşı … İdare Mahkemesinde açılan davalarda; anılan mahkeme tarafından yürütmenin durdurulması ve iptal kararları verildiği, en son verilen … gün ve E.No:… sayılı yürütmenin durdurulması kararına karşı … Bölge İdare Mahkemesi'ne yapılan itiraz üzerine; anılan mahkeme tarafından verilen … gün ve YD.İtiraz No:… sayılı karar ile; … gün ve E.No:… sayılı mahkeme kararının kaldırıldığı böylece idare tarafından yapılan son nazım imar planı tadilinin yeniden hukuken geçerli hale geldiği, ayrıca 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 443 üncü maddesinin 4 üncü fıkrası hükmü uyarınca konu ile ilgili olarak kesinleşmiş bir mahkeme kararının da bulunmaması nedeniyle 2577 sayılı İdari Yargılama Usulü Kanunu'nun 28 inci maddesi hükmüne aykırılık oluşturan bir durumunda mevcut olmadığı anlaşıldığından itirazların kabulü ile İçişleri Bakanı tarafından …, …, …, …, …, …, …, ile … hakkında soruşturma izni verilmesine ilişkin … gün ve … sayılı kararın kaldırılmasına 25.4.2001 tarihinde oyçokluğu ile karar verildi.
 
 ## Danıştay 2. D. 2000/1621 E., 2000/2697 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17633000)
+
 Yetkili merci tarafından verilen kararın … ile ilgili olup soruşturma izni verilmemesi yönündeki kısmına şikayetçi ya da … Cumhuriyet Başsavcılığınca itiraz edilmediğinden anılan kararın bu bölümünün kesinleştiğine, Haklarında soruşturma izni verilen … ile …'un; ... ada, … nolu parselde yapılan imar planı değişikliği ile bu parsel için verilen 5 ayrı inşaat ruhsatının şikayetçi … tarafından iptali talebi ile … İdare Mahkemesinde dava açıldığı, adıgeçen Mahkeme tarafından önce yürütmenin durdurulması,daha sonra da esastan iptal kararı verildiği ve bu kararın da Danıştay 6.Dairesince onandığı halde, sözüedilen yere yapılan inşaatlar için durdurma zaptı düzenlemelerine rağmen bu inşaatları takip etmeyerek bitirilmesine imkan verdikleri, dolayısıyla anılan kararların gereğini yapmadıkları, bu suretle 2577 sayılı İdari Yargılama Usulü Kanununun 28 inci maddesi hükmüne aykırı hareket ettikleri anlaşıldığından itirazlarının reddine, dosyanın … Cumhuriyet Başsavcılığına, kararın bir örneğinin İçişleri Bakanlığına gönderilmesine 1.6.2000 tarihinde oybirliği ile karar verildi.
 
 ## Danıştay 6. D. 1999/539 E., 2000/1247 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17743900)
 
 …
 
@@ -46,6 +52,8 @@ Diğer taraftan, Danıştayın iptal kararı üzerine bu kararın uygulanması a
 Açıklanan nedenlerle, ….İdare Mahkemesinin … günlü, E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 1992/1437 E., 1994/3095 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17818100)
 
 …
 
@@ -65,6 +73,8 @@ Açıklanan nedenlerle, ….İdare Mahkemesinin … günlü, E:…, K:… sayıl
 Açıklanan nedenlerle 3030 sayılı Yasada belirlenen usule uyulmaksızın alınan 1/1000 ölçekli uygulama imar planı değişikliğine ilişkin kararın Danıştay Birinci Dairesince iptaline karar verilmesinde ve bu kararın gereğinin yerine getirilmesine ilişkin olarak tesis edilen işlemde yasa ve mevzuata aykırılık bulunmadığından davanın reddine …
 
 ## Danıştay 6. D. 1990/1958 E., 1992/714 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17534500)
 
 Olayda, imar planı ve kati inşaat ruhsatı vermeme işlemi idare Mahkemesince iptal edildiğine, bu karar Danıştay'ca onandığına ve karar düzeltme istemi de reddedildiğine göre, idarece yukarıda anılan 28.madde hükmü uyarınca en son karar düzeltme isteminin reddine ilişkin kararın kendilerine tebliğinden itibaren 60 gün içinde iptal kararının gereğinin yerine getirilerek davacıya ruhsat verilmesi gerektiği, ancak idarece bu maddeye uygun hareket edilmediği açıktır. Bu durumda, davacının 60 gün içinde mahkeme kararı gereğini yerine getirmeyen idareye karşı sonraraki 60 gün içinde iptal kararına göre işlem yapılmaması nedeniyle uğradığı zararın tazmini istemiyle dava açması gerekirdi.
 

@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 1. HD 2009/5346 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/78448500)
+
 Davacı, davalılar adına kayıtlı çekişme konusu taşınmazın kıyı kenar çizgisi içerisinde kaldığını ve davalıların ayrıca kıyıda kalan 281 m2 lik kısma yapılanmak suretiyle müdahalede bulunduklarını ileri sürerek tapu iptal, elatmanın önlenmesi ve yıkıma karar verilmesini istemiştir.
 
 Davalılar, davanın reddini savunmuşlardır.
@@ -37,6 +39,8 @@ Tarafların bu yöne değinen temyiz itirazları yerindedir.Kablulü ile hükmü
 
 ## Yargıtay 1. HD 2009/4318 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/78402800)
+
 Davacı Hazine, kayden davalılar adına kayıtlı 2020 parsel sayılı aşınmazın kıyı kenar çizgisi içersinde kaldığını ileri sürerek, tapu iptali, elatmanın önlenmesi ve yapıların yıkımı isteklerinde bulunmuştur.
 
 Davalılar, on yıllık hak düşürücü sürenin dolduğunu, taşınmazın kıyı kenar çizgisi içersinde kalmadığını belirtip davanın reddini savunmuşlardır.
@@ -51,6 +55,8 @@ Ayrıca, davacı Hazinenin ıslahla bilirkişi raporuna göre taşınmazın kıy
 
 ## Yargıtay 1. HD 2008/2770 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/78255400)
+
 Davalı, davanın reddini savunmuştur.
 
 Mahkemece, kayden davacıya ait taşınmaza davalının haklı ve geçerli bir neden olmaksızın elattığı ,ayrıca davalı taşınmazı içerisinde olmakla birlikte ,4621 sayılı Kıyı Kenar Kanununun 4. maddesine aykırı inşa edilen yapıların yıkılması gerektiği gerekçesiyle davanın kabulüne karar verilmiştir.
@@ -63,6 +69,8 @@ Hal böyle olunca davalının sicilden kaynaklanan mülkiyet hakkına değer ver
 
 ## Yargıtay 14. HD 2007/9407 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/853334800)
+
 Davacı, davalılara ait 306 ada 11 parsel sayılı taşınmazın 36,90 m2 lik kısmının idarece tesbit edilen kıyı kenar çizgisi kapsamında kaldığını ileri sürerek bu kısma ilişkin tapu kaydının iptalini ve müdahalenin menini ve muhdesatların kalini istemiştir.
 
 …
@@ -72,6 +80,8 @@ Bu değerleri yok saymak ta olmaz.Bu nedenle mahkemece ,aralarında bu konuda uz
 SONUÇ: Yukarıda açıklanan nedenlerle davacı idare temsilcisinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 1. HD 2007/6917 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/78372000)
 
 Davacı, denizden doldurulmak suretiyle elde edilen devletin hüküm ve tasarrufu altında bulunan taşınmaza davalı belediye tarafından Kıyı Kanununa aykırı olarak lokanta-cafe binası yapılmaya başlandığını ileri sürerek, binanın yıkılması ve eski hale getirilmesi isteğinde bulunmuştur.
 
@@ -89,6 +99,8 @@ Hal böyle olunca, hakkında usulü dairesinde açılmış bir dava bulunmayan �
 
 ## Yargıtay 1. HD 2007/2659 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/78084200)
+
 Davacı Hazine, davalıya ait .parsel sayılı taşınmazın kıyı kenar çizgisi dahilinde kaldığını ileri sürerek, bu kısmın tapusunun iptali ile kıyı kenar çizgisi içersinde kalan kısma davalının elatmasının önlenmesi ile muhtesatların yıkımı isteklerinde bulunmuştur.
 
 Davalı, daha önce taraflar arasında görülen 1979/72 Esas sayılı davanın kesin hüküm teşkil ettiğini ileri sürerek davanın reddini savunmuştur.
@@ -100,6 +112,8 @@ Mahkemece, davalıya ait taşınmazın kısmen kıyı kenar çizgisi kapsamında
 Dosya içeriği ve toplanan delillerden; davacı Hazine tarafından, davalının bayii aleyhine Edremit Asliye Hukuk Mahkemesinde açılan 1979/72 esas sayılı davada keza aynı iddia ile (çekişmeli taşınmazın kıyı kenar çizgisi içerisinde kumsal alanda kaldığı iddiasıyla) elatmanın önlenmesi ve yıkım istenildiği; yargılama ve keşif sonucu o tarihte yürürlükte bulunan yasaya göre idarece belirlenen kıyı kenar çizgisi uygulanmak suretiyle 1 m2 lik bölüme hasren kabul kararı verildiği; hükmün temyiz edilmeyerek kesinleştiği anlaşılmaktadır.
 
 ## Yargıtay 1. HD 2007/2048 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/78023800)
 
 Davacı, davalılar adına kayıtlı ..parsel sayılı taşınmazın kıyı kenar çizgisi içerisinde kaldığını ileri sürüp, tapu kaydının iptali, davalıların elatmasının önlenmesi ve taşınmaz üzerindeki yapının yıkımına karar verilmesini istemiştir.
 
@@ -116,6 +130,8 @@ Dosya içeriğinden, toplanan delillerden; davacının davalılar adına kayıtl
 Ancak,Hazine davasında elatmanın önlenmesi yanında yıkım isteğinde de bulunmuştur.Kıyı kenar çizgisi içerisinde kaldığı uzman bilirkişi raporu ile saptanan (A) bölümü üzerinde bazı muhtesatların bulunduğu keşfen saptanmıştır.Mahkemece elatmanın önlenmesine karar verildiğine göre bunun sonucu olarak muhtesatların sökülerek kaldırılmasına da karar verilmesi gerekirken bu hususta karar verilmemiş olması doğru değildir. Hazinenin bu yöne değinen temyiz itirazları yerindedir.Kabulü ile hükmün açıklanan nedenden ötürü HUMK.'nufn 428.maddesi gereğince BOZULMASINA …
 
 ## İzmir BAM 17. HD 2023/518 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/882211300)
 
 Davalı ... 'na dava dilekçesi tebliğ olunmuş, süresinde davaya cevap vermemiş, 09/12/2016 tarihli duruşmaya katılarak beyanda bulunmuş, çek bedellerinin biri haricinde tahsil etmediğini, çeklerin kendisinde olduğunu, davanın reddi gerektiğini savunmuştur.
 

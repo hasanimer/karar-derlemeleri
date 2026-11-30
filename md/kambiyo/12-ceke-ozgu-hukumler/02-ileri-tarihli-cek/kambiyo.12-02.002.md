@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2024/4348 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1075580800)
+
 Davacı vekili dava dilekçesinde; taraflar arasında varılan anlaşma gereği müvekkili şirket tarafından "Seamless Casing (Muhafaza Borusu)" malzemesinin yurt dışından temin edilerek gümrükte davalı şirkete teslim edildiğini, 30.01.2018 tarihli 215.000,00 USD bedelli faturanın tanzim edilerek davalı şirkete teslim edildiğini, davalı şirket tarafından USD çek koçanlarının bulunmadığı, bu nedenle TL cinsinden çek tanzim edileceği, fiili ödeme tarihinde kur farkı doğması durumunda bu fark için de ayrıca ödeme yapılacağı bildirilerek, fatura tarihindeki kur üzerinden 30.06.2018, 31.07.2018 ve 30.08.2018 vadeli 3 adet TL cinsinden çek keşide edilerek müvekkili şirkete teslim edildiğini, çeklerin vadelerinde tahsil edildiğini, ancak fatura tanzim tarihi ile çek tahsil tarihleri arasında fark bulunduğundan 09.10.2018 tarihli kur farkı alacağı için fatura düzenlendiğini, faturanın ısrarla davalı şirket yetkililerince tebliğ alınmadığını, alacağın tahsili için davalı aleyhine icra takibi başlatıldığını, davalının takibe ve borca haksız yere itiraz ettiğini belirterek itirazın iptaline ve icra inkar tazminatına karar verilmesini talep etmiştir.
 
 …
@@ -37,6 +39,8 @@ Davalı vekili cevap dilekçesinde; taraflar arasında yazılı bir sözleşme b
 Açıklanan gerekçelerle kararın bozulmasına karar verilmesi gerekirken …
 
 ## Yargıtay 11. HD 2024/3214 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1040981500)
 
 Davacı vekili dava dilekçesinde; davalının müvekkili aleyhine dava dışı İş Bankası ve Yapı Kredi bankasına ait 8 adet çeke dayalı olarak icra takibi yaptığını, ayrıca takibe konu olmayan bir adet daha çek bulunduğunu, çeklerdeki keşideci imzasının müvekkiline ait olmadığını, müvekkilinin Yapı Kredi Bankasına çek hesabı ve çek koçanı için başvuruda bulunmadığını, İş Bankası'ndan çek koçanı aldığını, ancak çek koçanındaki 2 adet çek yaprağının müvekkilinin bilgisi dışında kullanıldığını, müvekkilinin karşılıksız çekten dolayı verilen ceza kararı ile durumdan haberdar olduğunu belirterek müvekkilinin çekler ve icra takibi nedeniyle borçlu olmadığının tespitine karar verilmesini talep etmiş; ıslah dilekçesi ile çek bilgilerinde yapılan maddi hatalar düzeltilerek ve eksik yazılan çekler de belirtilmek üzere toplam 9 adet çek nedeniyle menfi tespit talebinde bulunmuştur.
 
@@ -58,6 +62,8 @@ Davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 11. HD 2024/2044 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1051160500)
+
 Mahkemece anılan şekilde, davalı şirketin çeklerin ileri tarihli düzenlendiği iddiasının ispatlanamadığı gerekçesiyle menfi tespit talebinin kabulüne karar verilmişse de, ...'nün 12.03.2015 tarihli vekâletnameyle davacı şirket adına vekil tayin edildiği ve 14.10.2015 tarihinde azledildiği, davaya konu çeklerin keşide tarihleri her ne kadar 05.03.2016, 12.03.2016 ve 26.03.2016 ise de çekler hakkında menfi tespit istemli açılan birleşen davaların dava tarihlerinin 12.01.2016 oluşu ve ayrıca ...'nün davacının şikayeti üzerine alınan kolluk ifadesinin tarihinin de 13.11.2015 olduğu gözetildiğinde davaya konu çeklerin ileri tarihli olarak keşide edildiği ortadadır.
 
 …
@@ -69,6 +75,8 @@ Mahkemece anılan şekilde, davalı şirketin çeklerin ileri tarihli düzenlend
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2024/1957 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1051089500)
 
 Davacı vekili dava dilekçesinde; dava dışı Ekolteks Giyim San. ve Dış. Tic. Ltd.
 
@@ -91,6 +99,8 @@ Davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 4. HD 2024/1163 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009073900)
+
 Davalılar .../... vekili cevap dilekçesinde özetle, davacı ile diğer davalılar arasındaki borç ilişkisinin muvazaalı olduğunu, sunulan haciz tutanaklarının geçici aciz belgesi hükmünde olmadığını, iptali istenen tasarrufun takip konusu borçtan sonra yapılmış olması koşulunun gerçekleşmediğini belirterek davanın reddine karar verilmesini;
 
 …
@@ -102,6 +112,8 @@ Mahkemenin 05.02.2019 gün, 2015/108 E- 2019/43 K sayılı kararıyla; dava konu
 Davalı ... vekilinin, davalı ... ve ... vekilinin, davalı ... ve ... vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan Bölge Adliye Mahkemesi kararının ONANMASINA …
 
 ## Yargıtay 11. HD 2023/5555 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/963268100)
 
 Davacı vekili dava dilekçesinde; müvekkili şirket merkezinden çalınan çeklerden biri olan davaya konu çekin davalı şirket tarafından bankaya ibraz edildiğini, çekteki ciro imzasının müvekkili şirket yetkilisine ait olmadığını ileri sürerek müvekkili şirketin söz konusu çekin haklı ve yetkili hamili sıfatıyla alacaklı olduğunun tespitine ve çekin istirdadına karar verilmesini talep etmiştir.
 
@@ -123,6 +135,8 @@ Mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2023/5522 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/964575500)
+
 Davacı vekili dava dilekçesinde; müvekkilinin dava dışı ... ile gıda alışverişi yaptığını, karşılığında ...'a 2 adet toplam bedeli 134.000,00 TL olan çekleri verdiğini, ancak dava dışı ...’ın bu çekler karşılığında teslim etmesi gereken malları teslim etmediğini, çekleri davalı bankadan kullandığı kredinin teminatı olarak davalı bankaya verdiğini ileri sürerek Denizbank A.Ş. Sahabiye Şubesi'ne ait E2-2056086 seri numaralı 67.000,00 TL ve... seri numaralı 67.000,00 TL bedelli çeklerden dolayı davalıya borçlu olmadığının tespitine ve çeklerin iptaline karar verilmesini talep etmiştir.
 
 …
@@ -135,6 +149,8 @@ Yukarıdaki açıklamalar ışığında somut olay değerlendirildiğinde, dava 
 Kaldı ki Çek Kanunu’nun 3/5-8 ve 5/1 maddeleri uyarınca çeklerin üzerinde yazılı düzenleme tarihinden önce bankaya ibrazının 31.12.2023 tarihine kadar da yasaklanmış olması da dikkate alındığında ileri tarihli çek verilerek çeklerin de kredi aracı olarak, teminat olarak verilmesi de yasal olarak mümkün hale gelmiştir.
 
 ## Yargıtay 6. HD 2023/1707 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/904896400)
 
 Davacı vekili dava dilekçesinde özetle; müvekkil kooperatifin 19/03/2015 tarihinde yapılan olağan genel kurul toplantısında yapılan seçim sonucunda yeni yönetim oluşturulduktan sonra hesaplarda önemli oranlarda karışıklık ve usulsüzlüğe rastlanıldığını, bu arada çek koçanındaki bazı çeklerin de kayıp olduğu nereye verildiği bilinmediğini, kooperatif başkanının yaptığı araştırma neticesinde kooperatifin çeklerinin ...
 
@@ -152,6 +168,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci 
 
 ## Yargıtay 6. HD 2023/505 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885334400)
+
 Davalı vekili cevap dilekçesinde özetle; davacının karşı edimi yerine getirmediği halde dava açmasının kötüniyetli olduğunu, davacının sözleşme gereği ödemesi gereken çekler ödenmediği için hazır olan malları gelip teslim almadığını, müvekkili şirket yetkilisinin davacı tarafı arayıp ödemelerin yapılmasını talep ettiğini, malların hazır olduğunu bildirmesine rağmen davacı tarafın kayıtsız kaldığını belirterek davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -168,6 +186,8 @@ Bu durumda, istirdat davasında, ödendiği ispat edilemeyen iki çek açısınd
 
 ## Yargıtay 12. HD 2022/12095 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/843802500)
+
 Alacaklı çekin ileri tarihli düzenlendiğini iddia etmiş ise de, ancak tarafların müşterek imzasını taşıyan bir belge ile kanıtlanması halinde kabul edilebilir. Alacaklının takip dayanağı çeklerin ileri tarihli düzenlendiğini İİK.nun 169/a maddesinde yazılı nitelikte bir belge ile ispatlayamadığı görülmüş, borçlu şirketin iddiaları borca itiraz kapsamında değerlendirilerek, kabulü gerekmiştir.
 
 …
@@ -175,6 +195,8 @@ Alacaklı çekin ileri tarihli düzenlendiğini iddia etmiş ise de, ancak taraf
 SONUÇ :Borçlunun temyiz itirazlarının kabulü ile, ... Bölge Adliye Mahkemesi 8. Hukuk Dairesinin 01.03.2022 tarih ve 2022/28 E.-2022/426 K. sayılı kararının yukarıda yazılı nedenlerle, 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 373/2. maddeleri uyarınca BOZULMASINA …
 
 ## Yargıtay 6. HD 2022/1989 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/768060000)
 
 İlk derece mahkemesince, tespit dosyalarına göre Aydın 112 acil çağrı merkezi inşaatı yapım işinde davacının hak edişinin 4.976,00 TL; ... katlı otopark yapım işinde hak edişinin 36.080,05 TL; ve Aydın ili Sultanhisar ilçesi huzurevi inşaatında hakedişin 40.000,00 TL olmak üzere davacının üç işten toplam alacağının 81.056,05 TL olduğu, davalı tarafça davacıya verilen 50.000,00 TL ve 100.000,00 TL bedelli çekler sebebiyle toplamda 150.000,00 TL’nin davacıya ödenmiş olduğu, davacının yaptığı edimlere göre daha fazla bir alacağının kalmadığının anlaşıldığı, takip konusunun hak ediş bedeli olduğu ve hak ediş bedelinin davalının verdiği çeklerle ödendiği gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -186,6 +208,8 @@ Bu durumda, söz konusu çekler itirazın iptali davası sırasında tahsil edil
 
 ## Yargıtay 4. HD 2021/7232 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/799065600)
+
 Hükmüne uyulan Yargıtay 17. Hukuk Dairesi’nin 22/11/2017 gün, 2015/12910 E- 2017/10872 K sayılı ilamı ile “...... taraflar arasında kesinleşen menfi tespit davasına ait dava dosyası getirtilerek dosya içindeki bilgi ve belgelerden ticari ilişkinin ne zaman başladığı sonucunda alacağın doğduğu tarih belirlenerek ticari hayatta ileri tarihli çek düzenlenebileceği de gözönüne alınarak bir karar verilmesi gerekirken eksik inceleme ile yazılı olduğu şekilde hüküm kurulması doğru değildir." gerekçesi ile hükmün bozulmasına karar verilmiştir.
 
 …
@@ -193,6 +217,8 @@ Hükmüne uyulan Yargıtay 17. Hukuk Dairesi’nin 22/11/2017 gün, 2015/12910 E
 SONUÇ: Yukarda (1) nolu bentte açıklanan nedenlerle davalı ... ... vekilinin ve davalı ... vekilinin sair temyiz itirazlarının reddine (2) nolu bentte açıklanan nedenlerle hükmün 1. bendindeki “iptaline” ifadesinden sonra gelmek üzere “... Anadolu 4. İcra Müdürlüğünün 2009/5761 sayılı dosyasındaki alacak ve fer'ileriyle sınırlı olarak haciz ve satış yetkisi verilmesine” ibaresinin yazılmasına …
 
 ## Yargıtay 11. HD 2021/2173 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/659850000)
 
 Davacı vekili, davaya konu alacağı davacıya temlik eden dava dışı Cangür Gıda ... Ltd. Şti. ile davalı arasında ticari ilişki bulunduğunu, cari hesaptan kaynaklanan alacağın tahsili için davalı aleyhine icra takibi yapıldığını ve takibe konu alacağın davacıya temlik edildiğini, davalının temlik edilen alacağı ödemediğini ileri sürerek, davalının itirazının iptali ile takibin devamına, davalı aleyhine icra inkar tazminatına hükmedilmesine karar verilmesini dava ve talep etmiştir.
 
@@ -214,6 +240,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz isteminin reddi
 
 ## Yargıtay 11. HD 2020/5731 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/632591100)
+
 Davacı vekili, taraflar arasındaki ticari ilişki kapsamında davacının davalıya mal satarak teslim ettiğini, davacının yapmış olduğu ödemeleri, davalının kayıtlarına işlediğini, ödemelerin Euro olarak yapılmasının kararlaştırıldığını, taraflar arasında yapılan mutabakat çerçevesinde davacı tarafından satılan mallara ilişkin faturaların fiili sevk tarihindeki TCMB döviz alış kuru üzerinden düzenlendiğini, ancak davalı tarafından yapılan ödemelerin Türk Lirası olarak, kimi zaman da vadeli çeklerle Türk Lirası olarak yapıldığını, bu nedenle davacı şirketin kur farkı alacağı ortaya çıktığından, kur farkı faturaları düzenlenerek, davalıya noter aracılığıyla tebliğ edildiğini, davacının davalıdan 72.307,15 TL kur farkı, 21.464,98 TL cari hesap alacağı olmak üzere toplamda 93.772,13 alacaklı olduğunu ileri sürerek, söz konusu alacakların temerrüt tarihlerinden itibaren işleyecek faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
 …
@@ -230,6 +258,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle Bakırköy 3. Asliye Ticaret Mahkemesi
 
 ## Yargıtay 12. HD 2019/15963 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/548791400)
+
 Öte yandan çekin ileri tarihli olarak düzenlendiği, ancak çeke atıf yapan İİK.nun 169/a maddesinde yazılı nitelikte bir belge ile kanıtlanması halinde kabul edilebilir.
 
 O halde alacaklı takip dayanağı çekin ileri tarihli düzenlendiğini iddia etmiş ve takibe konu çeke ilişkin İİK.nun 169/a maddesinde yazılı belge niteliğinde 11.07.2013 tarihli protokol örneği sunmuş olmakla protokol örneğinin aslı istenerek, değerlendirilmek suretiyle sonuca gidilmesi gerekirken, eksik incelemeyle yazılı şekilde hüküm tesisi isabetsiz olup, kararın bozulması gerekmiştir.
@@ -237,6 +267,8 @@ O halde alacaklı takip dayanağı çekin ileri tarihli düzenlendiğini iddia e
 SONUÇ : Alacaklının temyiz isteminin kabulü ile yukarıda yazılı nedenlerle 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesinin göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 373/1. maddesi uyarınca, sayılı istinaf talebinin esastan reddine ilişkin kararının ... Adliye Mahkemesi .... Hukuk Dairesi'nin 28.05.2018 tarih ve 2017/3273 E.- 2018/1290 K. sayılı kararının KALDIRILMASINA ve... İcra Hukuk Mahkemesi’nin 06.07.2017 tarih ve 2016/227 E. - 2017/119 K. sayılı kararının BOZULMASINA …
 
 ## Yargıtay 17. HD 2019/4018 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/506748100)
 
 Davalı ...Kumanyacılık'a usulüne uygun tebligat yapılmasına rağmen davaya cevap vermediği gibi duruşmalara da iştirak etmediği anlaşılmıştır.
 
@@ -250,6 +282,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davacı vekilinin sair 
 
 ## Yargıtay 12. HD 2019/3898 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/492244300)
+
 Yerel mahkemece bozma kararına direnilmesi ve bu kararın taraflarca temyizi üzerine Yargıtay Hukuk Genel Kurulu’nun 11.11.2015 gün ve 2013/12-2409 Esas-2015/2598 sayılı kararıyla yerel mahkemece, bozmadan sonraki aşamada yeni bir hukuki gerekçeye dayalı olarak "direnme" olarak adlandırılan karar verildiği, bunun yeni hüküm niteliğinde olup, yeni hükme yönelik temyiz itirazlarının inceleme mercinin Özel Daire olduğu gerekçesiyle temyiz incelemesi yapılmak üzere dosya Dairemize gönderilmiştir.
 
 Kararın temyiz incelemesinde; 18/01/2018 gün ve 2017/8493 Esas-2018/243 sayılı kararıyla takip dayanağı çekin ileri tarihli düzenlendiğinin, İİK'nun 169/a maddesinde yazılı nitelikte bir belge ile ispatlanamadığı, çek keşide tarihi itibari ile borçlu ... İnşaat Turizm İmalat Sanayi Ticaret Ltd. Şti’nin çift imza ile temsil ve ilzam edildiği ancak çek üzerinde keşideci şirketin tek imzasının bulunduğu gerekçesi ile borçlu ... İnşaat Turizm İmalat Sanayi Ticaret Ltd. Şti yönünden de itirazın kabulü ile takibin durdurulmasına karar verilmesi gerektiği,yine lehtar ... A.Ş. yönünden borca itirazın kabulüne karar verildiği halde İİK'nun 169/a-6. maddesi uyarınca bu şirket lehine icra inkar tazminatına hükmedilmemesinin isabetsiz olduğu gerekçesi ile kararın bozulmasına karar verilmiştir.
@@ -260,11 +294,15 @@ SONUÇ: Alacaklının karar düzeltme isteminin kısmen kabulü ile Dairemizin 1
 
 ## Yargıtay 12. HD 2019/520 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/482390500)
+
 O halde mahkemece, borçlu şirket tarafından vekil tayin edilen ...'in çekin keşide tarihinden önce vekillik görevinden azledilip edilmediği belirlenerek; azledilmemiş ise veya vekile çekin keşide tarihinden önce bir azilname tebliğ edilmemiş ise, paraf imzanın ...adığı yönünde bilirkişi incelemesi yaptırılarak, çekin tahrifat öncesi keşide tarihi de tespit edilip oluşacak sonuca göre bir karar verilmesi gerekirken, yazılı şekilde hüküm tesisi isabetsiz olup, Dairemizce mahkeme kararının yukarıda yazılı nedenlerle bozulması gerekirken onandığı anlaşılmakla, alacaklının karar düzeltme isteminin kabulü gerekmiştir.
 
 SONUÇ: Alacaklının karar düzeltme isteminin kabulü ile Dairemizin 21/02/2018 tarih, 2016/28681 E.–2018/1687 K. sayılı onama ilamının kaldırılmasına …
 
 ## Yargıtay 19. HD 2018/4926 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/462461000)
 
 Davacı vekili tarafından, davacı ile davalı ... ... Ürünleri Sanayi Ticaret Limited Şirketi arasındaki demir alım satımı ile ilgili olarak davalının demiri davacıya teslim edeceği davalının bunun karşılığı ... Bankasına ait çeki davalı şirkete verdiği, davalı şirketin sözkonusu çeki Şekerbank ...
 
@@ -277,6 +315,8 @@ Diğer davalı ... şirketi temsilcisi, dava konusu çeki hatır çeki olarak al
 Dosyadaki yazılara, kararın dayandığı gerekçelere göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usûl ve kanuna uygun bulunan 13.10.2016 tarihli ek kararın ONANMASINA …
 
 ## Yargıtay 17. HD 2018/3949 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/422119300)
 
 Davalı ... vekili; davacı tarafça harç değerinin 10.000,00 TL olarak gösterilerek bu değer üzerinden harç yatırıldığını, davacının dava dilekçesinde alacak miktarı olarak 454.000,00 TL talepte bulunduğunu, bu değer üzerinden harç yatırılması gerektiğini belirterek aksi takdirde davanın usulden reddini talep etmiştir.
 
@@ -293,6 +333,8 @@ Tasarrufun iptali davalarının dinlenebilmesi için borcun, iptali istenen tasa
 SONUÇ: Yukarıda 1 ve 2 nolu bentte açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 12. HD 2018/243 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/405842200)
 
 Yerel mahkemece bozma kararına direnilmesi ve bu kararın taraflarca temyizi üzerine Yargıtay Hukuk Genel Kurulu’nun 11.11.2015 gün ve 2013/12-2409 Esas-2015/2598 sayılı kararıyla yerel mahkemece, bozmadan sonraki aşamada daha önceki gerekçesinde değerlendirmediği çekin vadeli çek olduğuna ilişkin davalının dayandığı çek teslim bordrosuna ve davacılar tarafından açılan menfi tespit davası sonucu verilen ilama dayanarak yeni bir hukuki gerekçeye dayalı olarak "direnme" olarak adlandırılan karar verildiği, Mahkemenin "direnme" olarak adlandırdığı temyize konu kararın, usul hukuku anlamında gerçek bir direnme kararı olmadığı; ilk kararda tartışılıp, değerlendirilmemiş yeni bir gerekçeye dayalı yeni hüküm niteliğinde olduğu dolayısıyla mahkemenin direnmeye konu hükmünün yeni hüküm niteliğinde olup, yeni hükme yönelik temyiz itirazlarının inceleme merciinin Özel Daire olduğu gerekçesiyle temyiz incelemesi yapılmak üzere dosya Dairemize gönderilmiştir.
 

@@ -45,6 +45,8 @@ Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul
 
 ## Yargıtay 5. HD 2025/9094 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1171736800)
+
 Davacı vekili dava dilekçesinde özetle; dava konusu ... ili, ... ilçesi, ... Mahallesi 13145 ada 1 parsel sayılı taşınmazın müvekkilinin 2572/5321 pay sahibi olduğunu, taşınmazın 1/1000 ölçekli Uygulama İmar Planında semt spor sahası olarak ayrıldığını, davalı ... tarafından fiilen el konularak park yapılmak suretiyle kamulaştırmasız el atılması nedeniyle Mahkemece belirlenecek tazminatın yasal faizi ile birlikte davalı idarelerden müştereken ve müteselsilen alınarak müvekkiline ödenmesine karar verilmesini talep etmiştir.
 
 …
@@ -61,6 +63,8 @@ hususun da değerlendirilmesi gerektiğini ileri sürülmekte ise de Yargıtay 5
 Kamu düzenine ilişkin hususlar yönünden yapılan inceleme sonucunda Bölge Adliye Mahkemesi kararının hüküm fıkrasının 2 numaralı bendinin hükümden çıkartılması, yerine 'Karar tarihinde yürürlükte bulunan ve Harçlar Tarifesine göre hesap edilen 649.045,06 TL harçtan peşin alınan 162.180,56 TL harcın mahsubu ile bakiye 486.864,50 TL harcın davalıdan tahsili ile hazineye irat kaydına,'' cümlesinin yazılması suretiyle DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 5. HD 2025/4037 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1143621900)
 
 Davacılar vekili dava dilekçelerinde özetle; Aydın ili, Didim ilçesi, ... köyü, 3483 ada 1 ( eski 32) parsel sayılı taşınmazın davalı ... Bakanlığının 25.03.1988 tarihli ve 1359 yevmiye numaralı işlemi ile "Sit Alanı" ilan edilerek keyfiyetlerin tapuya şerh edildiğini ve taşınmaz üzerine kesin inşaat yasağı getirildiğini, trampa yapma imkanlarının da kanun değişiklikleri nedeniyle ortadan kalktığından taşınmaza fiili el atma olgusu gerçekleşecek şekilde kamulaştırmasız el atıldığından bahisle taşınmazın bedelinin davalı idareden tahsiline karar verilmesini talep etmiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2018/3042 E., 2022/3510 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/807774700)
+
 …
 
 …İdare Mahkemesince verilen …tarih ve E:…, K:…sayılı kararda; mahallinde yaptırılan keşif ve bilirkişi incelemesi sonucunda düzenlenen bilirkişi raporu ile dosyada yer alan bilgi ve belgelerin birlikte değerlendirilmesinden, dava konusu 1/5000 ölçekli nazım ve 1/1000 ölçekli uygulama imar planlarına ait 20 sayılı plan notunda, ada bazında yapılacak uygulamalarda toplam konut sayısı aşılmamak kaydıyla inşaat alanında konfora yönelik olarak %10 oranında artış yapılabileceğinin düzenlendiği, her ne kadar konut sayısı artırılmadığından nüfus artışına sebep olmayacaksa da konut alanlarına getirilen E:1.60, hmaks:serbest imar hakkının yeterli olduğu, ayrıca plan notunda "artış yapılabilir" ifadesinden her taşınmaz sahibinin söz konusu artıştan yararlandırılmayacağının, dolayısıyla eşitsizlik ortaya çıkabileceğinin anlaşıldığı, anılan plan notlarının imar mevzuatına aykırı olduğu, imar planlarının plan notları ile bir bütün olduğu, dava konusu planlar yapılırken bilimsel, nesnel, teknik gerekçelerin ortaya konulmadığı anlaşıldığından dava konusu işlemin 16.02.2007 onay tarihli 1/25.000 ölçekli Başkent Ankara Nazım İmar Planı kararlarına, plan bütünlüğüne, imar mevzuatına, şehircilik
@@ -42,6 +44,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2020/2747 E., 2022/2248 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/764490000)
+
 Davanın kabulü yolundaki ... İdare Mahkemesince verilen ... tarihli, E:..., K:... sayılı kararının Danıştay Altıncı Dairesinin 19/10/2016 tarih ve E:2015/10033, K:2016/5871 sayılı kararıyla bozulması üzerine, bozma kararına uyularak konusu kalmayan dava hakkında karar verilmesine yer olmadığı yolundaki İdare Mahkemesi kararının Danıştay Altıncı Dairesinin 07/11/2018 tarih ve E:2018/1967, K:2018/8968 sayılı kararıyla tekrar bozulması üzerine, bozma kararına uyularak davanın kısmen kabulüne, 30.000,00 TL'nin dava açma tarihi olan 05/06/2014 tarihinden itibaren, kalan 796.280,63 TL'lik kısmın ıslah tarihi olan 22/04/2015 tarihinden itibaren faiz hesaplanarak toplam 826.280,63 TL'nin davalı idarece davacılara hisseleri oranında ödenmesine, bu tutarı aşan 623.871,49 TL'lik tazmin isteminin reddi yolunda temyize konu İdare Mahkemesi kararı verilmiştir.
 
 …
@@ -58,6 +62,8 @@ Davanın yukarıda özetlenen gerekçeyle kısmen kabulüne, kısmen reddine ili
 
 ## Danıştay İdare Dava Daireleri Kurulu 2021/3624 E., 2022/2139 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/814460500)
+
 Her ne kadar, davacı tarafından, yerel idarelerce çıkarılacak Yönetmeliklere ilişkin bu Yönetmeliğin tamamı ele alındığında yapılaşma koşullarını tarifleyen, sınırlandıran hükümlerin yer almadığı, bu nedenle bu maddelerde koşulların açıkça tarif edilmemesinin uygulamada sorunlar yaratacağı, Yönetmeliğin amaç maddesinde tariflenen; plan, fen, sağlık ve sürdürülebilir çevre şartlarına uygun yapı ve yapılaşma ile projelendirmeye ve denetime ilişkin usul ve esasları belirlemekten uzak bir Yönetmelik olacağı iddia edilmekte ise de, İmar Kanunu'nun ek 5. maddesine göre, yerel yönetimlerce çıkarılacak imar uygulamalarına dair Yönetmeliklerin Bakanlıkça incelenip onaylandıktan sonra Resmi Gazete'de yayımlanarak yürürlüğe gireceğinden davacı itirazlarına itibar edilmediği, …
 
 …
@@ -66,6 +72,8 @@ Danıştay Altıncı Dairesinin temyize konu 03/02/2021 tarih ve E:2017/4783, K:
 
 ## Danıştay İdare Dava Daireleri Kurulu 2022/1464 E., 2022/2040 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/815430200)
+
 Ülkenin doğal kaynaklarından olan madenlerin işletilmesinin ve bu amaçla gerekli taşınmazların kamulaştırılmasında kamu yararı bulunduğu açık olmakla birlikte, taşınmazın yürürlükte olan uygulama imar planında demiryolu kullanım kararında kalmadığı, kamulaştırma işlemlerinin imar planı çerçevesinde değil, onaylı proje çerçevesinde yürütüldüğü, 2942 sayılı Kamulaştırma Kanununun 6. maddesinin üçüncü fıkrası uyarınca projenin Bakanlıkça onaylanması durumunda yapılacak hizmetler için ayrıca kamu yararı kararı alınmasına ve onaylanmasına gerek olmadığı, dava dosyasına sunulan projenin ise Bakanlıkça değil Türkiye Cumhuriyeti Devlet Demiryolları Genel Müdürlüğü tarafından onaylanan bir proje olması nedeniyle kamulaştırma yapılabilmesi için ayrıca bir kamu yararı kararının alınması gerektiği, dava dosyasında kamulaştırma yapılabilmesi için alınan kamu yararı kararına ilişkin bilgi veya belge bulunmadığı görüldüğünden dava konusu işlemde hukuka uyarlık bulunmadığı gerekçesiyle işlemin iptaline karar verilmiştir.
 
 …
@@ -73,6 +81,8 @@ Danıştay Altıncı Dairesinin temyize konu 03/02/2021 tarih ve E:2017/4783, K:
 Dava konusu işlemin iptaline ilişkin Danıştay Altıncı Dairesinin temyize konu 03/02/2022 tarih ve E:2020/7553 …
 
 ## Danıştay 6. D. 2018/3794 E., 2021/14507 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/735555600)
 
 Danıştay Altıncı Dairesince verilen 04/12/2017 tarihli, E:2013/6515, K:2017/10361 sayılı kararın, 2577 sayılı İdari Yargılama Usulü Kanununun 54. maddesi uyarınca düzeltilmesi istenilmektedir.
 
@@ -90,6 +100,8 @@ Açıklanan nedenlerle, .... İdare Mahkemesince verilen ...tarihli, E:..., K:..
 
 ## Danıştay 6. D. 2021/995 E., 2021/13832 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/736455500)
+
 20/09/2019 tarihinde onaylanan “Mersin-Adana Planlama Bölgesi 1/100.000 Revizyon Çevre Düzeni Planı Değişikliği” ile limon ve zeytin ağaçlarıyla kaplı yaklaşık 800 dönüm alanın organize tarım ve hayvancılık vasfından çıkartılarak küçük sanayi bölgesi olmasının kararlaştırıldığı, mevcut küçük sanayi sitesinin 20 dönüm olduğu, yapılması planlanan küçük sanayi sitesinin birkaç şehrin ihtiyacını karşılayacak büyüklükte olduğu, plan değişikliğine itiraz edilmesi üzerine 24/02/2020 tarihli “Mersin-Adana Planlama Bölgesi 1/100.000 Revizyon Çevre Düzeni Planı Değişikliği” ile küçük sanayi sitesi alanının 400 dönüme düşürüldüğü, dava konusu Cumhurbaşkanı Kararında acele kamulaştırma yapılmasının nedenlerinin ve olağan kamulaştırma yoluna gidildiğinde kamunun uğrayacağı zararların belirtilmediği, bu bölgenin Çukurova deltasının en verimli tarım alanlarından olduğu, alanda yüzbinlerce zeytin ve limon ağacının bulunduğu, bu ağaçların kesileceği ve alanda bulunan evlerin yıkılacağı, acele kamulaştırma için 2942 sayılı Kanunda aranan şartların gerçekleşmediği, acelelik gerektiren bir durumun söz konusu olmadığı, projenin çevreye vereceği etkinin araştırılmadığı, proje için ÇED kararının
 alınmadığı, Mezitli Belediye Başkanlığının 01/11/2019 tarihli yazısı ile plan kararının büyüklük, yer seçimi ve kullanım kararları bakımından tekrar değerlendirilmesinin talep edildiği, Mezitli Belediye Başkanlığı tarafından proje alanının yer seçimi ve kullanım kararlarının doğru olmadığının belirtildiği, aynı alanda Hazineye ait tarıma elverişli olmayan alanlar yüzlerce dönüm arazi olduğu halde tarım alanlarının seçildiğinden yer seçiminin yanlış olduğu, proje için tarım alanının seçilmesinin Ülke ekonomisine zarar vereceği, hazineye ait olan alan denize 5-6 km uzaklıkta iken proje alanının denize 1-2 km uzaklıkta olduğu, proje alanının doğu, batı ve kuzey taraflarının tarım alanı olduğu, otoyolun bir tarafının organize tarım alanı iken diğer tarafının küçük sanayi bölgesi olmasının plan ilkelerine aykırı olduğu, Mezitli'nin bu büyüklükte küçük sanayi sitesine ihtiyacının olmadığı, acele kamulaştırma kararının alınabilmesi için gerekli olan acelelik halinin ve olağanüstü koşulların somut olayda gerçekleşmediği, mülkiyet hakkının ihlal edildiği ileri sürülmektedir.
 
@@ -102,6 +114,8 @@ alınmadığı, Mezitli Belediye Başkanlığının 01/11/2019 tarihli yazısı 
 Dava konusu işlemin dava konusu parsele ilişkin kısmının İPTALİNE …
 
 ## Danıştay 6. D. 2019/15239 E., 2021/10518 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/701613500)
 
 …
 
@@ -125,6 +139,8 @@ Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile an�
 
 ## Danıştay 6. D. 2017/365 E., 2021/10221 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/705735200)
+
 Dava konusu plan değişikliği ile getirilen kömüre dayalı termik santralin çevre açısından kirletici olduğu ve insan sağlığını tehlikeye attığı, 2009 tarihli Trakya Alt Bölgesi Ergene Havzası Çevre Düzeni Planı ile Ergene Havzasındaki kirliliği önlemek için getirilen ilkelere aykırı olduğu, bu nedenlerle dava konusu işlemlerin iptali gerektiği ileri sürülmüştür.
 
 …
@@ -142,6 +158,8 @@ Tabi Kaynaklar Bakanlığının talebi doğrultusunda 27.10.2016 onay tarihli pl
 2 Çevre ve Şehircilik Bakanlığı tarafından 27.10.2016 tarihinde onaylanan Trakya Alt Bölgesi Ergene Havzası 1/100.000 ölçekli çevre düzeni planının 2.10.31.1 sayılı ve 1/25.000 ölçekli Tekirdağ il çevre düzeni planının 2.46 sayılı plan notlarında yapılan değişikliğin İPTALİNE …
 
 ## Danıştay 6. D. 2017/6600 E., 2021/10176 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/704662800)
 
 Davacı tarafından;
 1/100.000 ölçekli çevre düzeni planının E28 ve F28 sayılı paftalarına Filyos Serbest Bölgesinin işlendiğinin görüldüğü, bu paftaların serbest bölge olarak planlanan bölümünün iptal edilmesi gerektiği, Filyos vadisinin serbest bölge için doğru bir yer seçimi kararı olup olmadığının değerlendirilmesi gerektiği, Filyos vadisini her iki yandan sınırlayan tepelik alanların kireçsiz kahverengi orman toprakları ve kahverengi orman toprakları ile kaplanmış olduğu, Filyos çayı ve yan kollarının oluşturdukları vadi tabanlarını kaplayan alüvyal toprakların henüz oluşumlarını tamamlamamış ancak son derece verimli topraklar olduğu, bu nedenle vadi boyunca uzanan yerleşmelerin en önemli ziraat alanlarını meydana getirdikleri, dolayısıyla bölgedeki toprak yapısının bu alana yönelik arazi kullanım kararları geliştirilirken esas alınacak önemli bir kriter olduğu, bölgenin sel ve taşkına yönelik hassasiyetinin bulunduğu, vadideki arazi kullanım kararlarının doğal afet risklerini artıracak yönde değil, tam tersi riskleri en aza indirecek ve bölgenin iklim değişikliğine uyum ve dayanıklılığını artırıcı yönde olması gerektiği ancak dava konusu plan kararının bölgenin verimli ve kıt tarım arazilerinin
@@ -162,6 +180,8 @@ savunulmaktadır.
 
 ## Danıştay 6. D. 2018/3784 E., 2021/9268 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/717610600)
+
 3194 sayılı İmar Kanunun 8. maddesi uyarınca imar planlarına askı süresi bir ay olarak, itirazların değerlendirilmesi süreci 15 gün olarak belirlendiği halde Mekansal Planlar Yapım Yönetmeliğinin 33. maddesinde anılan sürenin 30 güne düşürüldüğü, itirazların değerlendirilmesi süresinin ise 30 güne çıkarıldığı, bu nedenle İzmir Büyükşehir Belediye Meclisi tarafından kabul edilen ve 24.01.2018 -22.02.2018 tarihleri arasında askıya çıkarılan imar planlarına askı süresinin 30 gün olarak esas alınması nedeniyle 23.02.2018 tarihinde yapılan itirazın askı süresi içinde kabul edilmemesi nedeniyle mağdur olduğu, Yasa ile tanınan askı sürelerinin yönetmelik hükmü ile daraltılamayacağı bu nedenlerle Mekansal Planlar Yapım Yönetmeliğinin 33. maddesinin 1. fıkrasında yer alan "...otuz gün süreyle..." ibaresinin, 4. fıkrasında yer alan "...otuz günlük ilan süresi içinde..." ibaresinin ve 5. fıkrasında yer alan "...en geç otuz gün içinde karara bağlanarak..." ibaresinin iptali gerektiği ileri sürülmüştür.
 
 …
@@ -179,6 +199,8 @@ Mekansal Planlar Yönetmeliğinin 33. maddesinin 1. ve 4. fıkrası yönünden o
 
 ## Danıştay 6. D. 2016/1831 E., 2021/6641 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/770438100)
+
 Çevre ve Şehircilik Bakanlığının 16/11/2015 tarihli işlemiyle onaylanan İzmir-Manisa Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planının iptali istenilmektedir.
 
 …
@@ -194,6 +216,8 @@ Davaya konu planın kararın içeriğinde ayrıntılı olarak yer verilen savunm
 Diğer kısımlar yönünden DAVANIN REDDİNE …
 
 ## Danıştay 6. D. 2019/12927 E., 2021/5920 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/677135400)
 
 Davacı tarafından, yapı tatil tutanağının usulüne uygun olarak düzenlenmediği, yapıların ruhsatlı olmasına ve herhangi bir ruhsata aykırılığın da söz konusu olmamasına karşın, dayanağı koruma amaçlı imar planlarının davalı Bakanlık tarafından onaylanarak kesinleşmediğinden bahisle mühürleme işlemi tesis edildiği, ancak, Torba Koruma Amaçlı İmar Planının iptali istemiyle açılan davada, dava konusu işlemin iptali yolundaki ... İdare Mahkemesi kararının, Danıştay Altıncı Dairesinin 27/10/2014 tarihli, E:2013/7598 ve K:2014/6306 sayılı kararıyla; planların usulüne uygun olarak yürürlüğe girdiği, planlara yapılan itirazların uygulamasını durdurmayacağı, koruma amaçlı imar planlarının Bakanlıkça onaylamasına yetki veren mevzuatın ise planların yürürlüğe girmesinden sonra yürürlüğe girdiği gerekçesiyle bozulduğu belirtilerek, dava konusu işlemde hukuka uyarlık bulunmadığı ve davanın reddi yolundaki İdare Mahkemesi kararının bozulması gerektiği ileri sürülmektedir.
 

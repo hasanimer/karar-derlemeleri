@@ -32,6 +32,8 @@ SONUÇ : Davanın çözümünde İDARİ YARGININ görevli olduğuna, bu nedenle 
 
 ## Yargıtay HGK 2022/1445 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/848345800)
+
 Davacılar vekili dava dilekçesinde; müvekkillerinin ... ili ... ilçesi, ... Mahallesi 4470 ada 3 parselde kayıtlı taşınmazda hissedar olduklarını, kayıtları belirtilen taşınmazın davalı belediyece 3194 sayılı Kanun’un 18. maddesi uygulaması sonucu oluşan bir parsel olduğunu, müvekkilleri ve murislerinin söz konusu taşınmazda hissedar yapılmadan önce 2981 sayılı Kanun uygulaması yapılarak müvekkillerine ait taşınmaz hisselerinden yol payı kesilerek ferdi tapular verildiğini, 2981 sayılı Kanun uygulaması sonucunda müvekkillerine davalı belediyece tahsis ve tescil edilen ferdi tapulu taşınmazlarla ilgili davalı belediyece bu kez 3194 sayılı Kanun’un 18. maddesi uygulaması yapıldığını, önceki oluşan taşınmazların kaydının kapatılarak ...
 
 …
@@ -52,6 +54,8 @@ Davacılar vekilinin temyiz itirazlarının kabulü ile direnme kararının Öze
 
 ## Yargıtay HGK 2021/1703 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/737189200)
+
 4\.
 
 …
@@ -69,6 +73,8 @@ C bendinde (§55-56) gösterilen gerekçelerle (3) numaralı uyuşmazlık yönü
 
 ## Yargıtay HGK 2021/1393 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/724692700)
+
 4\.
 
 …
@@ -85,6 +91,8 @@ Direnme yoluyla Hukuk Genel Kurulu önüne gelen uyuşmazlık; kamulaştırması
 
 ## Yargıtay HGK 2015/1479 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/115272200)
+
 Mahkemece, davaya bakmanın idari yargının görevi dahilinde olduğu kabul edilerek, dava dilekçesinin görev yönünden reddine karar verilmiş; hüküm, davacılar vekilince temyiz edilmiştir.
 
 …
@@ -98,6 +106,8 @@ S O N U Ç : Davacılar vekilinin temyiz itirazlarının kabulü ile, direnme ka
 
 ## Yargıtay HGK 2015/1470 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/115867800)
+
 Mahkemece, idari yargının görevli olduğundan bahisle mahkemenin görevsizliğine karar verilmiş; hüküm, davacı vekilince temyiz edilmiştir.
 
 …
@@ -110,6 +120,8 @@ Diğer taraftan, bir kişinin taşınmazına eylemli olarak el atıp tamamen vey
 S O N U Ç : Davacı vekilinin temyiz itirazlarının reddi ile, direnme kararının yukarıda açıklanan nedenlerle ONANMASINA …
 
 ## Yargıtay HGK 2013/1298 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76474500)
 
 Mahkemece, davanın kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
 
@@ -129,6 +141,8 @@ Hukuk Genel Kurulu'nda yapılan görüşmede bir kısım üyelerce, 11.06.2013 t
 SONUÇ: Davalı Kültür ve Turizm Bakanlığı'na izafeten İstanbul Muhakemat Müdürlüğü vekilinin temyiz itirazlarının kabulü ile, direnme kararının Özel Daire bozma kararında ve yukarıda gösterilen nedenlerden dolayı 6217 Sayılı Kanunun 30.maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici Madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2008/345 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16577600)
 
 2942 sayılı Kamulaştırma Yasası'nın 4650 sayılı Yasa ile değişik 10. maddesinin 13. fıkrasına göre; 14. maddede belirtilen süre içinde kamu-laştırma işlemine karşı hak sahipleri tarafından idari yargıda iptal davası açılması ve idari yargı mahkemelerince de yürütmenin durdurulması kararı verilmesi halinde mahkemece, idari yargıda açılan dava, bekletici mesele kabul edilerek bunun sonucuna göre işlem yapılır. Yasanın bu açık hükmünden anlaşılacağı gibi, kamulaştırma kararının iptali istemine ilişkin davaların açılması tescil ve tespit davaları için bekletici mesele yapılmasına yeterli olmayıp, ayrıca idari yargı mahkemesince yürütmenin durdurulması kararı verilmesi gerekir. Somut olayda davanın dayanağını teşkil eden ve Büyüksehir Belediyesince alınmış kamulaştırma kararının iptali için dava açıldığı halde, yürütmeyi durdurma kararı verilmemiştir. Bu duruma göre, ortada iptal edilinceye kadar hukuken geçerli bir kamulaştırma kararı mevcuttur.
 Mah-kemece bu husus dikkate alınarak yargılamaya devam edilip, işin esasına girilerek toplanacak delillere göre oluşacak kanaat doğrultusunda karar ve-rilmesi gerekirken, imar planı değişikliği gerekçe gösterilerek yazılı şekilde hüküm kurulması doğru görülmemiştir...) gerekçesiyle bozularak dosya yerine geri çevrilmekle, yeniden yapılan yargılama sonunda, mahkemece önceki kararda direnilmiştir.
@@ -188,6 +202,8 @@ varlığının doğal sonucu, İdarenin hukuka aykırı eylemiyle mülkiyet hakk
 Davacı vekilinin temyiz itirazlarının kabulü ile Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 5. HD 2026/4658 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209166400)
 
 Davacı vekili asıl ve birleştirilen dava dilekçelerinde özetle; dava konusu Bursa ili, ..., ... Mahallesi 65 01... parsel sayılı taşınmaza davalı idareler tarafından kamulaştırma yapılmadığı hâlde el atıldığını, davacının taşınmazda paydaş olduğunu, bu nedenle taşınmazın el atılan kısmının bedelinin yasal faizi ile birlikte davalı idarelerden tahsiline karar verilmesini talep etmiştir.
 

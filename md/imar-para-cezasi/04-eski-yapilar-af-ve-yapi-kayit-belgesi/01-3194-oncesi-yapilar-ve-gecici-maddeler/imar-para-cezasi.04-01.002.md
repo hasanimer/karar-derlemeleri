@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2019/10387 E., 2020/12696 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/637618800)
+
 Ankara İli, Çankaya İlçesi, …Mahallesi, … ada, … parsel sayılı taşınmazda bulunan … nolu dubleks konutta ruhsata aykırı tadilatlar yapıldığından bahisle, bu tadilatların ruhsata bağlanması, aksi takdirde 3194 sayılı İmar Kanununun 32. maddesi uyarınca yıkımına ve aynı Kanunun 42. maddesi uyarınca para cezası verilmesine ilişkin … günlü, … sayılı Yenimahalle Belediye Encümeni kararının "2,40 m x 2,20 m ebadında giriş cephede ahşap dikmeli sundurma yapılması ve 18 m²'lik terasın cam ile kapatılması nedeniyle verilen yıkım ve para cezası ile temel para cezasının arttırıldığı anılan Kanunun 42. maddesinin 2. fıkrasının (c) bendinin 1. alt bendine" ilişkin kısımlarının iptali istenilmiştir.
 
 …
@@ -45,6 +47,8 @@ Yukarıda özetlenen gerekçeyle davanın reddine ilişkin temyize konu … İda
 
 ## Yargıtay HGK 2020/394 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/602852500)
+
 Davacı vekili 05.02.2016 tarihli dilekçesinde; müvekkili ile davalıların murisi ... arasında 06.09.1995 tarihinde arsa payı karşılığı inşaat ve satış vaadi sözleşmesi imzalandığını, müvekkilinin 1997 yılında inşaatı bitirerek daireleri teslim ettiğini, sonrasında 2009 yılında aralarında ihtilaf çıktığını, arsa sahibinin binanın imara aykırı olduğu gerekçesiyle açtığı davada İstanbul Anadolu 15.
 
 …
@@ -60,6 +64,8 @@ Uyuşmazlığın çözümü açısından öncelikle 7143 sayılı Kanun ile 3194
 “Yapı kayıt belgesi” ifadesi, hukukumuza ilk olarak 3194 sayılı İmar Kanunu’na eklenen geçici 16. maddesi ile girmiştir. 3194 sayılı İmar Kanunu’na eklenen geçici 16. maddenin gerekçesi de “afet risklerine hazırlık kapsamında ruhsatsız, ruhsat ve eklerine aykırı veya imar mevzuatına aykırı yapıların kayıt altına alınması ile dönüşüm projelerine finans sağlanarak, dönüşümün daha hızlı ve etkin yapılması amacıyla 31.12.2007 tarihinden önce yapılmış yapıların, yapı sahiplerinin müracaatları üzerine ve beyanına göre hazırlanacak yapı kayıt sistemine işlenmesi, bu yapılara su, elektrik ve doğalgaz bağlanabilmesi için yargı ve belediyelerdeki iş yükünün azaltılabilmesi için alınmış yıkım kararlarından ve tahsil edilmeyen para cezalarından vazgeçilmesi, maliklerin yarısının muvafakatinin bulunması hâlinde yapı kullanma izin belgesi aranmaksızın cins değişikliği ve kat mülkiyeti tesis edilebilmesi” olarak belirtilmiştir.
 
 ## Yargıtay 6. HD 2022/1108 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/740737400)
 
 Dava, davacı arsa sahipleri tarafından açılan arsa payı karşılığı inşaat sözleşmesinin feshine ve yapılan inşaatın yıkılmasına, davalı tarafa ait tapu kayıtlarının iptali ile kira tazminatı talebine ilişkindir.
 
@@ -84,11 +90,15 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacılar vekilinin tüm tem
 
 ## Yargıtay 4. CD 2021/4655 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/661309000)
+
 7143 sayılı Yasa ile 3194 sayılı İmar Yasası’na eklenen geçici 16. maddesiyle, afet risklerine hazırlık kapsamında ruhsatsız veya ruhsat ve eklerine aykırı yapıların kayıt altına alınması ve imar barışının sağlanması amacıyla, 31/12/2017 tarihinden önce yapılmış yapılar için yapı kayıt belgesi alınması olanağı getirilerek TCK’nın 184/5. madde kapsamında kabul edilebilecek bir etkin pişmanlık olanağı getirilmiş olması karşısında, dosya mevcut yapı kayıt belgesi ekinde 6 adet bağımsız yapı için yapı kayıt belgesi alındığının belirtilmesine karşın, ...’nın 18/02/2019 havale tarihli cevabi yazısında, mahallinde yapılan incelemede 5 adet yapı bulunduğu belirtildiğinden, bu çelişkinin giderilmesi için ilgili kurumdan davaya konusu imalatlar için usulüne uygun olarak yapı kayıt belgesi alınıp alınmadığının sorulması ve sonucuna göre hüküm kurulması gerekirken, eksik inceleme ve Yasaya uygun olmayan gerekçeyle mahkumiyet kararı verilmesi, …
 
 Kanuna aykırı, sanık ... müdafiinin temyiz nedenleri yerinde görüldüğünden, tebliğnameye aykırı olarak, HÜKMÜN BOZULMASINA …
 
 ## Yargıtay 15. HD 2019/3002 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/514866200)
 
 Davacılar 1-H.. S.. 2-Ü..
 
@@ -97,6 +107,8 @@ Davacılar 1-H.. S.. 2-Ü..
 Yargıtay ilamında belirtilen gerektirici nedenler karşısında ve özellikle 7143 sayılı Kanun'un 16. maddesi ile 3194 sayılı Kanun'a eklenen geçici 16. madde gereğince alınacak yapı kayıt belgesinin inşaatı yasal hale getirmeyip yasal hale getirilinceye kadar yıkım ve para cezası uygulanmasını engellediğinin mahkemece bozmadan sonra yapılacak yargılamada dikkate alınacağının tabii bulunmasına göre davalı S.. D..'ın HUMK’nın 440.
 
 ## Yargıtay 15. HD 2019/2204 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/504254000)
 
 6100 sayılı HMK'nın 125/1. maddesinde davanın açılmasından sonra davalının dava konusunu üçüncü bir kişiye devretmesi halinde davacının, devreden tarafla olan davasından vazgeçerek, dava konusunu devralmış kişiye karşı davaya devam etmek, ya da davasını devreden taraf hakkını tazminat davasına dönüştürmek şeklinde seçimlik hakkının olduğu belirtilmiştir. Davacılar vekili 17.10.2016 tarihli dilekçe ile bu şahıslar hakkında dahili dava dilekçesi vermiş ise de, davacılara seçimlik hakları kullandırılmadan ve düşünülmeden Yargıtay bozma ilamı gereğince dahili dava işlemi yapılmıştır.
 Mahkeme HMK'nın 125/1. maddesine göre birleşen dosya davalısı ...'nın hissesini davadan sonra üçüncü kişelere satması nedeniyle davacılara seçimlik hakkını kullandırarak kullanılacak seçimlik hakka göre ... hakkındaki davaya tazminat davası olarak ya da devralan maliklere karşı tapu iptâl ve tescil davası olarak devam edilmesi gerekirken devir hususu gözden kaçırılarak ve seçimlik hak kullandırılmadan davaya devamla yazılı şekilde hüküm tesisi de isabetsiz olmuştur.Dosya kapsamı, bilirkişi raporları ve belediye yazısına göre inşaatın tasdikli projesi, ruhsat ve ekleri ve imar mevzuatına aykırı olarak yapılmış olup, yüklenicinin süresinde edimini yerine getirmeyerek temerrüde düştüğü sabittir. Davada sözleşmenin feshinin yanında, yapının yıkılması da istenmiştir. Proje, ruhsat ve imar mevzuatına aykırı inşaat halinde yapının 3194 sayılı İmar Kanunu'nun 32. maddesinde inşaatın durdurulup para cezası verilerek yıkılmasına karar verileceği hükmü getirilmiş olup ... Belediye Başkanlığı'nca yapı tatil tutanağı düzenlenerek yıkım kararı verilmiş ise de;
@@ -111,6 +123,8 @@ Bu durumda mahkemece yapılması gereken iş öncelikle birleşen dosya davalıs
 ..., ..., ..., ..., ..., ..., ... ve ...'ın diğer temyiz itirazlarının reddine, 2. bent uyarınca kabulü ile hükmün temyiz eden davalılar ve dahili davalılar yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2019/898 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/482611200)
 
 Davacı arsa sahibi vekili, müvekkilinin dava dışı yüklenici ... ile imzaladıkları, ... 19. Noterliği'nin 26.04.2006 tarih ve ... yevmiye nolu Arsa Payı Karşılığı İnşaat Sözleşmesi ile yüklenicinin beş adet bağımsız bölüm inşa ederek, bunlardan iki tanesini müvekkiline vermesi konusunda anlaştıklarını, aynı Noteliğin 14.03.2007 tarih ve ... yevmiye ile sözleşmeyi tadil ederek, zeminde tek daire yapılması ve davacıya verilmesinin kararlaştırıldığını, ancak yüklenicinin inşaatı kaba halde bırakıp, kendisine devredilen tapudaki paylarını davalılara bağımsız bölüm verme taahhüdüyle devrettiğini, sözleşmeye, mevzuata, imara aykırı imalâtlar yaptığını, ... kat ve çatı piyesini müstakil daireye dönüştürdüğünü, Belediye encümeninin para cezası ve yıkım kararı verdiğini ileri sürerek, taraflar arasındaki arsa payı karşılığı inşaat sözleşmesinin feshine, üçüncü kişi …
 
@@ -130,11 +144,15 @@ SONUÇ: Yukarıda 1. bentte yazılı nedenlerle davacı vekilinin temyiz itirazl
 
 ## Yargıtay 4. CD 2014/28879 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/248283700)
+
 Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre, yapı tatil tutanağı, iddianame ve sanık savunmasında, ruhsatlı bina üzerine sanığın ruhsatsız bina yaptığından bahsedilmesi ve 5216 sayılı Büyükşehir Belediyesi Kanunu'nun geçici 2. maddesinin "Bu Kanunun yürürlüğe girdiği tarihte; büyükşehir belediye sınırları, İstanbul ve Kocaeli ilinde, il mülkî sınırıdır. Diğer büyükşehir belediyelerinde, mevcut valilik binası merkez kabul edilmek ve il mülkî sınırları içinde kalmak şartıyla, nüfusu birmilyona kadar olan büyükşehirlerde yarıçapı yirmi kilometre, nüfusu bir milyondan ikimilyona kadar olan büyükşehirlerde yarıçapı otuz kilometre, nüfusu ikimilyondan fazla olan büyükşehirlerde yarıçapı elli kilometre olan dairenin sınırı büyükşehir belediyesinin sınırını oluşturur." şeklindeki hükmü karşısında, Bu nedenle suça konu yerin belediye sınırları dahilinde bulunduğunun anlaşılması nedeniyle tebliğnamedeki bozma düşüncesine iştirak edilmeyerek yapılan incelemede, …
 
 Sanığa yükletilen imar kirliliğine neden olma eylemiyle ulaşılan çözümü haklı kılıcı zorunlu öğelerinin ve bu eylemin sanık tarafından işlendiğinin Kanuna uygun olarak yürütülen duruşma sonucu saptandığı, bütün kanıtlarla aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde ve eksiksiz sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, …
 
 ## Yargıtay 4. CD 2014/26506 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/254246200)
 
 Suça konu ruhsatsız binanın bulunduğu yerin belediye sınırları içinde kalıp kalmadığı ve özel imar rejimine tabi yerlerden olup olmadığının 5216 sayılı Kanunun geçici 2. maddesi kapsamında kuşkuya yer bırakmayacak biçimde araştırılması, mücavir alan içinde kaldığının ve özel imar rejimine tabi yerlerden olmadığının saptanması durumunda, suç tanımında mücavir alanlardan ayrıca söz edilmemesi nedeniyle imar kirliliğine neden olma suçunun oluşmayacağı gözetilerek, sonucuna göre sanığın hukuksal durumunun belirlenmesi gerekirken eksik incelemeyle mahkumiyet hükmü kurulması, …
 

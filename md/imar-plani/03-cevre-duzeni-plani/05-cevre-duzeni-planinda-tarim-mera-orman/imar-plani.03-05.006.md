@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2017/650 E., 2021/3928 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/676340500)
+
 Kararın içeriğinde her bir başlık altında detaylı olarak yer verilecek iddialarda, özetle dava konusu işlemin hukuka aykırı olduğu ileri sürülmüştür.
 
 …
@@ -37,6 +39,8 @@ Dava konusu Yönetmeliğin 5. maddesinin 1. fıkrasının (d) bendine eklenen c�
 
 ## Danıştay İdare Dava Daireleri Kurulu 2020/2709 E., 2021/793 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/695031700)
+
 Ayrıca davacının 1/25.000 ölçekli çevre düzeni planına yönelik iddiaları bakımından değerlendirmek gerekirse, Plan Açıklama Raporunun 3.4.1.6. sayılı maddesinde "Planlama Bölgesi içerisinde daha önce hazırlanmış olan 1/25000 Ölçekli Çevre Düzeni Planlarına (Erdek Kapıdağ Yarımadası, Edremit Körfezi Kıyı Kesimi, Güney Çanakkale Kıyı Kesimi, Karabiga-Gümüşçay, Kuzey Çanakkale Kıyı Kesimi, Gelibolu (Saroz) Yarımadası, Gökçeada, Bozcaada Çevre Düzeni Planları) bakıldığında alt ölçekli planların bu planlara aykırı gelişmiş nitelik ve niceliklere rastlanmaktadır. Bu planlar kapsamında geliştirilen mekânsal kullanımların, güncel veriler ve mevzuat gereği uygulama olanağı bulunmadığı, bu çerçevede kullanım kararlarının yenilenmesi ve güncellenmesi ihtiyacı doğmuştur. Plan kapsamında benzer karakteristik, sektörel yapı sergileyen yerleşimler esas alınarak ve geliştirilecek mekânsal kullanımların yoğunluğu ölçütü ile etkileme bölgesi dâhilinde yeni sektörel gelişim bölgesi belirlenecek ve plan kararları bu kapsamda geliştirilecektir." şeklinde hüküm bulunduğu, …
 
 …
@@ -44,6 +48,8 @@ Ayrıca davacının 1/25.000 ölçekli çevre düzeni planına yönelik iddialar
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Danıştay Altıncı Dairesinin 20/02/2020 tarih ve E:2015/10730, K:2020/2221 sayılı kararının ONANMASINA …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2020/2009 E., 2021/191 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/680757200)
 
 …
 
@@ -59,6 +65,8 @@ tespit ve görüşlere yer verildiği, …
 Dava konusu işlemlerin yukarıda özetlenen gerekçeyle iptaline ilişkin İdare Mahkemesi kararına yönelik istinaf başvurularının reddi yolundaki … Bölge İdare Mahkemesi ... İdari Dava Dairesinin temyize konu … tarih ve E:…
 
 ## Danıştay 6. D. 2016/820 E., 2020/13231 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/647631300)
 
 Temyize konu kararda; ... parsel sayılı taşınmazın dava konusu 1/5000 ölçekli mevzii nazım imar planında 28 MGW elektrik enerjisi üretmek üzere güneş enerjisi santrali alanı olarak planlandığı, 1/5000 ölçekli nazım imar planının dayanağı olan üst ölçekli … tarihli, … sayılı büyükşehir belediye meclisi kararı ile kabul edilen 1/25000 ölçekli nazım imar planında bölgenin "orman alanı" olarak görüldüğü, 1/25000 ölçekli nazım imar planı notları incelendiğinde, güneş enerji santralinin ormanlık alanlarda yapılabilecek tesisler arasında sayılmadığı, sadece tarım ve hayvancılıkla ilgili yapıların yer alabileceği ve bunların alt ölçekli planlarda belirleneceğinin belirtildiği, Mekansal Planlar Yapım Yönetmeliğinin, nazım imar planı lejandlarını gösteren Ek-1/ç maddesinde "Enerji, Üretim, Dağıtım ve Depolama" lejantları ile "Orman Alanı" lejandının farklı olduğu, taşınmazın 1/5000 ölçekli nazım imar planında güneş enerjisi santrali, 1/25000 ölçekli nazım imar planında ise orman alanı olarak planlandığı, 1/5000 ölçekli nazım imar planının üst ölçekli plana aykırı olduğu sonucuna varılmıştır.
 
@@ -80,6 +88,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize 
 
 ## Danıştay 6. D. 2016/11578 E., 2020/11503 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/636249400)
+
 Temyize konu kararda; dava konusu taşınmazın Antalya-Burdur-Isparta Planlama Bölgesi 1/100000 ölçekli Çevre Düzeni Planında "tercihli kullanım alanı" olarak belirlendiği, tercihli kullanım alanının, turizm tesis alanları veya kentsel yerleşme alanı olarak kullanılacak alanlar olarak tanımlandığı, dava konusu taşınmazın tarım alanı olarak belirlenmesinin üst ölçekli plana aykırı olduğu sonucuna varılmıştır.
 
 …
@@ -96,6 +106,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize 
 
 ## Danıştay 6. D. 2019/904 E., 2020/10717 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/633194000)
+
 Uyuşmazlığa konu taşınmazın, dava konusu planda tarım arazisi olarak belirlendiği, ancak tarıma elverişli olmadığı, etrafının konut ve sanayi alanlarıyla çevrili olduğu, fiili duruma aykırı olan plan kararının kaldırılarak taşınmazın kentsel gelişme alanı olarak planlanması gerektiği ileri sürülmektedir.
 
 …
@@ -107,6 +119,8 @@ Uyuşmazlığa konusu taşınmazın dava konusu plan değişikliği sınırları
 2863 sayılı Kanun'un 17. maddesi hükmü uyarınca sit alanı ilan edilen bölgelere ilişkin varsa, mevcut 1/25.000 ölçekli çevre düzeni plan kararlarının ve notlarının bu karar doğrultusunda gözden geçirilmesi ve ilgili idarelerce onaylanması, sit alanı ilan edilen bölgeye ilişkin çevre düzeni planı yoksa yeni yapılacak çevre düzeni planlarında sit alanlarına ilişkin koruma bölge kurulu kararlarının esas alınması gerekmektedir.
 
 ## Danıştay 6. D. 2013/9073 E., 2020/2277 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/677083500)
 
 Dava konusu işlemin aşağıda ayrıntısı yazılı nedenlerle şehircilik ilkelerine, planlama esaslarına ve kamu yararına aykırılık bulunmadığı ileri sürülerek iptaline karar verilmesi gerektiği ileri sürülmektedir.
 
@@ -124,6 +138,8 @@ Bu itibarla, davacının davaya konu 1/25.000 ölçekli çevre düzeni planına 
 Diğer açılardan DAVANIN REDDİNE …
 
 ## Danıştay 6. D. 2012/7445 E., 2017/11743 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1075354800)
 
 Dava konusu işlemde şehircilik ilkelerine, planlama esaslarına ve kamu yararına aykırılık bulunmadığı ileri sürülerek davanın reddi gerektiği savunulmaktadır.
 

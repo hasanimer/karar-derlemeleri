@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2025/196 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117111500)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 12/11//2024 tarih, 2024/538 değişik iş sayılı kararında; "....Yukarıdaki hüviyeti yazılı alacaklının, borçlulardan yukarıda miktarı yazılı alacağının tahsilinin ifasının temini bakımından baki isteği İİK'nin 257. maddesinin 1. fıkrasına uygun bulunan alacak rehinle temin edilmemiş ve diğer tarafla üçüncü şahısların muhtemel zarar ve ziyanlarına kafi teminatta alındığında adı geçen borçluların yukarıda gösterilen malları ile alacaklarının, İİK'nunda düzenlenen muayyen tahditler dairesinde İHTİYATEN HACZİNE,..." karar verilmiş, verilen karara karşı aleyhine ihtiyati haciz kararı verilenler vekili tarafından itiraz edilmiştir.Aleyhine ihtiyati haciz kararı verilenler vekili itiraz dilekçesinde; İhtiyati hacze itiraz eden borçlular vekili itiraz dilekçesi ile; Mahkememiz dosyasında verilen 12.11.2024 tarihli ihtiyati haciz kararının, borçlular hakkında İstanbul ...
 
 …
@@ -46,6 +48,8 @@ Davacı, dava konusu iki adet bonoda yer alan.... Metal Ltd.Şti adına atılan 
 
 ## İstanbul BAM 12. HD 2024/1466 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1073759300)
+
 Yine davacı ... şirketi tarafından diğer davalıya da rücu belgesi aynı tarihte e-posta yoluyla gönderilmiş, her iki davalı tarafından da davacının yazılı müracaatı ile ilgili olumlu ya da olumsuz geri dönüş yapılmamıştır. Somut olayda, CMR'nin 39/4 maddesi uyarınca 1 yıllık zamanaşımı süresi 22/08/2012 tarihinde başlamakta olup, davacı tarafça davalılara aynı tarihte müracaat edilmiş, CMR'nin 32/2. Maddesi uyarınca zamanaşımı süresinin işlemesi bu tarih itibariyle durmuştur. İstanbul Anadolu ... İcra Dairesi'nin ... esas sayılı dosyasında 03/07/2014 tarihinde icra takibi başlatılmış, davalılarca icra takibine itiraz edilmiştir. Bu süreçte de davalılar tarafından davacının isteminin geri çevrildiğinin davacıya bildirildiğine dair bir delil bulunmadığından duran zamanaşımı süresi yeniden işlemeye başlamamıştır. 14/08/2015 tarihinde İstanbul Anadolu 3.
 ATM'nin 2015/874 esas sayılı dava dosyası açılmış, mahkemece takibin yetkili icra dairesinde başlatılmaması nedeniyle davanın usul yönünden reddine ilişkin verdiği 04/10/2016 tarihli karar 27/12/2016 tarihinde kesinleşmiştir.Davacı alacaklı tarafından dosyanın yetkili icra dairesine gönderilmesi için 15/12/2016 tarihinde talepte bulunulmuştur. Küçükçekmece ... İcra Dairesi'nin ... Esas sayılı dosyasında devam eden icra takibinde davacı tarafından tebligat yapılamayan borçlulara 24/07/2017, 25/08/2017, 22/09/2017 tarihinde yeniden tebligat yapılması talebinde bulunulmuş, davalılarca icra takibine itiraz edilmiştir. İş bu itirazın iptali davası ise 25/12/2017 tarihinde açılmıştır. Bu durumda davacının davalılara yazılı müracaatlarına rağmen davalılarca bu başvuruya yanıt verilmediğinden 22/08/2012 tarihi itibariyle zamanaşımı süresinin işlemesi durmuş olup başlatılan icra takibi ve dava süresindedir. Bu nedenle davalı ...Ltd. Şti. yönünden davanın zamanaşımı nedeniyle reddi doğru olmamıştır. Araçla birlikte 6 farklı müşteriye ait tam zayi olan yükün emtia bedeli 48.057,63-euro olup bilirkişilerce gerçek zarar olarak bu miktar belirlenmiştir.
 Davacı tarafından 41.836,18-euro talep edilmektedir. Taşıma senetlerinde emtiaların ağırlığının toplamda 8.425,04-kg olduğu anlaşılmaktadır.
@@ -55,6 +59,8 @@ Davacı tarafından 41.836,18-euro talep edilmektedir. Taşıma senetlerinde emt
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun kabulüne; Bakırköy 6. Asliye Ticaret Mahkemesi'nin 29/11/2019 Tarih 2017/1198 Esas 2019/1140 Karar sayılı kararın HMK.'nın 353(1)b-2 gereği KALDIRILMASINA; "Davanın kısmen kabulü ile; davalının Küçükçekmece ... İcra Dairesinin ... esas sayılı dosyadaki itirazının 44.805 …
 
 ## Ankara BAM 22. HD 2024/1366 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1087339000)
 
 Davacı vekili; davaya konu çek, kambiyo senedi olarak değil, yazılı delil başlangıcı olarak kabul edilmeli ve genel zamanaşımı olan 10 yıllık zamanaşımı süresi göz önüne alınması gerektiği, Çek niteliğinden (kambiyo senedi vasfından) yoksun bir evrak/senet (yazılı delil başlandıgıcı) için zamanaşımı süresi, TTK 814 maddesine göre değil, TBK'nun 146.maddesine göre uygulanması gerektiğini, mahkemenin TTK 814. maddesindeki 3 yıllık zamanaşımına göre davanın reddine karar vermesinin hatalı olduğunu belirterek ilk derece mahkemesinin kararının kaldırılarak davanın kabulüne karar verilmesini istemiştir.
 
@@ -70,6 +76,8 @@ Somut olayda, dava konusu çek süresinde bankaya ibraz edilmiş ve alacağın t
 
 ## İzmir BAM 11. HD 2024/380 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/999963800)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, davacı ile dava dışı .... Şti. arasında düzenlenen kredi sözleşmesi kapsamında dava dışı şirkete kullandırılacak krediye karşılık olarak davalı ...’ün ...
 
 …
@@ -83,9 +91,13 @@ Davacının istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddes
 
 ## Ankara BAM 22. HD 2023/1793 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/982586700)
+
 Bilindiği üzere TTK'nin 732/1.maddesinde; "Zaman aşımı sebebi ile veya poliçeden doğan hakların korunması için gerekli işlemlerin yapılmasının ihmal edilmiş olması dolayısıyla, düzenleyenin veya kabul edenin poliçeden doğan yükümlülükleri düşmüş bile olsa, bunlar poliçenin hamiline karşı, onun zararına zenginleşmiş olabilecekleri kadar borçlu kalırlar" hükmü düzenlenmiş olup, yerleşik yargısal içtihatlarda da belirtildiği üzere; zamanaşımına uğrayan çek nedeniyle kambiyo hukukundan kaynaklanan haklar yitirilirse de hamil, ya hakkında sebepsiz zenginleşme hukuki nedenine dayanarak keşideciye ya da temel ilişkiye dayalı olarak cirantası aleyhine alacak davası açma hakkına sahip ise de aralarında temel ilişki bulunması halinde keşideciye karşı açacağı davada, bu çeke ancak yazılı delil başlangıcı olarak dayanabilecek ve alacağını tanık dahil her türlü delil ile kanıtlayabilecektir. Taraflar arasında akti ilişki bulunmaması halinde ise, sebepsiz zenginleşmeye hukuksal nedenine dayalı talep yönünden ispat külfeti keşidecide olup, keşideci, sebepsiz zenginleşmediğini kanıtlamakla yükümlü olacaktır.
 
 ## Ankara BAM 22. HD 2023/1408 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/962227200)
 
 Mahkemece; dava, bonoya dayalı olarak davalı hakkında yapılan icra takibine davalının itirazı üzerine açılmış olan itirazın iptali istemine ilişkin olduğu, davalı vekilince zamanaşımı itirazında bulunulmuş ise de; bononun kambiyo vasfını kaybetmesi halinde dahi davacının lehdar davalının ise keşideci sıfatıyla yer aldığı bono nedeni ile taraflar arasındaki akti ilişki nazara alındığında 10 yıllık zamanaşımı (TBK madde 146) sözkonusu olduğu buna göre 20.02.2018 icra takip tarihi itibariyle zamanaşımı süresinin kesilmiş olduğu, dava tarihi olan 08.03.2018 tarihi itibariyle de zamanaşımının dolmamış bulunduğu,davalı vekilince bono üzerinde yer alan imzanın davalıya ait olmadığı savunulmuş ise de, Jandarma Kriminal Laboratuarı tarafından tanzim edilen 04.10.2022 tarihli rapor ile dava konosu bono üzerinde yer alan imzanın davalı eli ürünü olduğunun tespit edildiği gerekçesiyle davalının itirazının iptaline, takibin devamına, %20 icra inkar tazminatına karar verilmiş, hükme karşı davalı vekilince istinaf yasa yoluna başvurulmuştur.
 
@@ -103,6 +115,8 @@ Ancak zamanaşımı süresine dair TTK’nin 749. maddesinin ikinci ve üçünc�
 
 ## İstanbul BAM 14. HD 2023/1244 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/917819400)
+
 Düzgün ciro silsilesine göre davacı dava ve takip konusu olan çekin yetkili hamilidir. TTK'nın 795. maddesine göre çek görüldüğünde ödenir. Davacı çekin üzerinde yazılı olan keşide tarihinde çeki ödeme için muhatap bankaya TTK'nın 796. maddeye uygun şekilde ibraz etmiştir. Bankaca TTK'nın 801. maddesine göre çekteki cirolar incelenmiş ve ödeme yasağı nedeniyle çek bedeli ödenmemiştir. Zamanında ibraz edilmiş bir çekte hamilin başvuru haklarının ne şekilde korunacağı TTK'nın 808. maddesinde düzenlenmiş olup muhatap tarafından, ibraz günü de gösterilmek üzere çekin üzerine yazılmış olup tarihli bir beyanla tespit edilmesi hâlinde hamil, cirantalar, düzenleyen ve diğer çek borçlularına karşı başvurma hakklarını kullanabilir. Somut olayda dava konusu edilen çek süresinde muhatap bankaya ibraz edilmiş olup bankaca TTK'nın 808/1.b maddesine uygun şekilde tespit yapıldığından hamilin bütün çek sorumlularına karşı başvuru hakları bulunmaktadır. Başvuru hakkının kapsamı ise aynı kanunun 810. maddesinde düzenlenmiş olup çek bedeli bu kalemler içerisinde yer almaktadır. Dava konusu çek zamanaşımına uğramamıştır.
 Bu nedenle TTK'nın 818/1.m maddesi gereğince çekler hakkında uygulanabilecek olan TTK'nın 732. maddesindeki hükmün somut olayda uygulanması söz konusu değildir. Hamil çeki süresinde bankaya ibraz ettiğinden tüm müracaat borçlularına karşı başvuruda bulunabilir. İİK'nın 167 vd.maddelerinde özel olarak kambiyo senetlerinin ne şekilde takibe konulacağına ilişkin hamil için birçok avantajlar barındıran hükümlere yer verilmiş olmakla birlikte, hamilin bu usulü seçmeyip daha az avantaja sahip olan ilamsız takip usulünü seçerek müracaat borçlularına başvurmuş olması, süresinde muhatap bankaya ibraz edilmekle oluşan başvuru haklarını ortadan kaldırmaz. Bu nedenle çeki süresinde muhataba ibraz eden hamil dilerse kambiyo senetlerine özgü yoluyla takip başlatabileceği gibi dilerse ilamsız takip yoluyla da talepte bulunabilir. Eldeki davada davacı, hak sahibi olduğu çeke dayalı olarak İİK'nın 58 ve davamı maddelerine göre ilamsız takip başlatmış olup süresinde takibe itiraz edilmesi nedeniyle İİK'nın 67. maddesi uyarınca eldeki itirazın iptali davasını açmıştır.
 
@@ -112,6 +126,8 @@ Açıklanan bu gerekçelerle, HMK'nın 353/1.b.2 maddesi uyarınca dosya üzerin
 HÜKÜM;Yukarıda açıklanan gerekçelerle;A-Birleşen İstanbul 10. Asliye Ticaret Mahkemesinin 2017/424 Esas sayılı davada: Birleşen İstanbul 10. Asliye Ticaret Mahkemesinin 2017/424 Esas sayılı davası hakkında ilk derece mahkemesince verilen hükme karşı istinaf yoluna başvurulmadığından, ilk derece mahkemesinin birleşen dava hakkında verdiği karar kesinleşmiş olduğundan, birleşen dava hakkında yeniden karar verilmesine yer olmadığına, B-Asıl davada: Asıl davada davacı vekilinin istinaf başvurusunun HMK'nın 353.1.b.2 maddesi uyarınca kabulü ile ilk derece mahkemesinin istinafa konu asıl dava hakkında verdiği kararın kaldırılmasına …
 
 ## Trabzon BAM 4. HD 2023/1138 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1153365200)
 
 Davacı vekili dava dilekçesinde özetle; davalılar aleyhine Trabzon İcra Müdürlüğünün 2020/111970 Esas sayılı dosyası üzerinden ilamsız icra takibine başlandığını, söz konusu takibin davalıların haksız ve kötü niyetli itirazları uyarınca durduğunu ileri sürerek icra takibine vaki itirazın iptali ile takibin devamına, davalılar aleyhine icra inkar tazminatına hükmedilmesine karar verilmesini talep ve dava etmiştir.
 
@@ -130,6 +146,8 @@ Aval, kambiyo hukuku çerçevesinde yer alan bir müessese olduğundan zamanaş�
 
 ## İstanbul BAM 12. HD 2023/1066 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/918294300)
+
 İLK DERECE MAHKEME KARARI: Mahkemece, dava dışı davacının selefi ... isimli takip alacaklısı tarafından davalı takip borçlularına karşı 25.000-TL asıl alacak, 428-TL işlemiş faiz, 1.250-TL çek tazminatı, 75-TL komisyon ve 134,20-TL ihtiyati haciz vekalet ücreti ve masrafı olmak üzere toplamda 26.887,20-TL'nin tahsiline ilişkin başlatılan takipte ilk olarak ... esas nolu ve takip tarihinin 27/10/2006 olduğu, ...'in dosya alacağını ferileriyle birlikte davacıya temlik ettiği, sonrasında takip numarasının 2012/18788 olarak değiştiği, takibe konu edilen 25.000- TL bedelli çekin keşide tarihinin 30/09/2006 olduğu, çekin ibraz edilmesi gereken son günün 10/10/2006 olduğu, bu tarihte yürürlükte olan 6762 sayılı TTK 726/1. maddesinde, hamilin keşideci ve diğer çek borçlularına karşı haiz olduğu müracaat haklarının ibraz müddetinin bitiminden itibaren altı ay geçmekle zamanaşımına uğrayacağının düzenlendiği, bu sürenin de 10.04.2007 tarihi itibariyle dolduğu, takibin 27/10/2006 tarihinde başlatıldığından takip tarihi itibariyle zamanaşımı süresinin kesildiği, Yargıtayca onanarak kesinleşen Bakırköy 4.
 İcra Hukuk Mahkemesinin 14/07/2016 Tarih ve 2016/774 Esas 2016/817 Karar sayılı kararında belirtildiği üzere 25/05/2007 - 24/01/2008 tarihleri arasında zamanaşımını kesen bir işlem bulunmadığı, bu durumda dolduğu, 6103 sayılı TTK nın Yürürlüğü ve Uygulama Şekli Hakkında Kanunun 6/1maddesinde, TTK’nın yürürlüğe girmesinden önce işlemeye başlamış zamanaşımı süreleri ile hak düşürücü sürelerin eski hukuka tabi olduğu,çekin zamanaşımına uğradığı 24/01/2008 tarihi itibariyle yürürlükte bulunan 6762 sayılı TTK’nin 644 maddesine göre zamanaşımı süresinin bu tarihten itibaren bir yıl olduğundan, dava tarihi itibariyle zamanaşımı süresinin dolduğu gerekçesiyle süresinde açılmayan davanın reddine karar verilmiştir.
 
@@ -139,12 +157,16 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunu
 
 ## İstanbul BAM 16. HD 2023/885 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/904792100)
+
 G E R E K Ç E: İtirazın iptali talepli davada, ilk derece mahkemesince davanın reddine karar verildiği, davacı vekilinin istinaf başvurusunda bulunduğu anlaşılmıştır. Davaya konu Bakırköy ...İcra Dairesinin ...esas sayılı takip dosyasında, davacı alacaklının 18/10/2014 tanzim tarihli, 30/08/2015 ödeme tarihli 25.000 USD bedelli senede dayanarak 20/11/2019 tarihinde ilamsız icra takibi başlattığı, senedin vade tarihinden takip tarihine kadar, TTK 779/1-h bendi yollamasıyla TTK 749/1 maddesinde düzenlenen 3 yıllık zamanaşımı süresinin dolduğu, senedin bono vasfını kaybettiği, senetteki ciro silsilesinden davacının son ciranta/hamil, davalının ise lehtar ciranta olduğu anlaşılmıştır. Zamanaşımına uğrayan bonodan dolayı kambiyo hukukuna dair haklar yitirilir ise de davacı hamil, keşideciye karşı sebepsiz zenginleşme hükümlerine göre TTK. 732. Maddeye dayalı olarak alacağını isteyebilecektir, ancak lehtar cirantaya karşı sebepsiz zenginleşmeye dayalı olarak takip açılması mümkün değildir.
 Davalı lehtar ile davacı hamil arasında temel ilişki de bulunmadığından, davacı tarafça davalıya karşı icra takibi yapılarak alacağın tahsilinin talep edilmesi mümkün olmadığından, ilk derece mahkemesince davanın reddine karar verilmesi usul ve yasaya uygun olup davacı vekilinin istinaf başvurusunun esastan reddine karar vermek gerekmiştir.
 
 H Ü K Ü M: Yukarıda açıklanan gerekçe ile: 1-6100 sayılı HMK.'nın 353/1-b-1 maddesi gereğince davacı vekilinin yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE …
 
 ## Kayseri BAM 6. HD 2023/593 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885696900)
 
 TTK 732/4 maddesi gereğince poliçenin zamanaşımına uğraması halinde, zamanaşımına uğradığı tarihten itibaren 1 yıl içinde sebepsiz zenginleşme davasının açılabileceği düzenlenmiştir. Dava konusu çekin 10.12.2016 tarihli olduğu ve iş bu davanın ise 14.06.2021 tarihinde açıldığı, davalı süresinde zamanaşımı itirazı bulunduğundan ilgili davalı ... yönünden davanın reddine karar verilmiştir. Davacı dava öncesinde Kayseri 2. Asliye Ticaret Mahkemesi'nin 2016/879 esas sayılı dosyasında aynı istem için dava açmış ancak ilgili dosya açılmamış sayılmasına karar verildiği ve kesinleştiğinden önceki davada zamanaşımını kesen sebep olan dava açılması hususu geriye etkili olarak kalktığı anlaşılmıştır. Dava konusu çek süresinde ibraz edilmediğinden davacı, kendisinden önce gelen cirantaya karşı temel ilişkiye dayanarak alacak talebinde bulunabilir. Zamanaşımına uğramış çek artık yazılı delil başlangıcı sayılacağından davacı kendisinden önce gelen cirantadan olan alacağını, tanık dahil her türlü delil ile ispatlayabilir. Nitekim Yargıtay 19. Hukuk Dairesi Başkanlığı'nın 2012/11651 Esas 2012/15266 Karar sayılı içtihadı;
 "Dava konusu çek zamanaşımına uğramış olduğundan bu çeke dayalı olarak kambiyo hukukundan doğan haklar yitirilmiş olur. Ancak arada temel ilişki varsa bu belgeye yazılı delil başlangıcı olarak dayanılabileceğinden somut olayda davacı aralarında temel ilişki bulunduğu davalı ... Tic.Ltd.Şti'ne temel ilişkiye dayalı olarak alacak iddiasında bulunabilir. Diğer davalı ... arasında temel ilişki bulunmaması nediyle anılan davalıya başvurma imkanı bulunmamaktadır". Nitekim davacı da dava dilekçesinde çeki, kredi sözleşmesine istinaden ... Ltd Şti firmasından aldığı ve kredi sözleşmesi kapsamında borcu bulunduğu bilirkişi raporu ile anlaşıldığından davanın kabulüne karar verilmiştir.
@@ -188,6 +210,8 @@ TTK.nun 814. Maddesine göre “Hamilin, cirantalarla düzenleyene … karşı s
 Antalya 3. Asliye Ticaret Mahkemesinin 23/12/2022 tarih ve .... Esas - .... Karar sayılı, .... Harç sayılı Harç Tahsil Müzekkeresinin ilk derece mahke- mesince İPTALİNE …
 
 ## İzmir BAM 17. HD 2023/209 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/865320300)
 
 Bu açıklamalardan sonra dava konusu çekin keşide tarihinin 5.12.2015 olduğu, 7.12.2015 tarihinde çekin ibraz edildiği, 6102 s. TTK.nın 814/2. Maddesinde düzenlenen 3 yıllık zamanaşımı süresinin dolmadığı, davalı hamilin karşılıksız çıkan çek nedeni ile kendinden önceki ciranta, lehtar ve hamile gitme hakkının bulunduğu anlaşıldığından davanın reddine karar vermek gerekmiştir.
 

@@ -122,6 +122,8 @@ Temyize konu ... Bölge İdare Mahkemesi .... İdare Dava Dairesinin ... tarih v
 
 ## Danıştay 4. D. 2025/3367 E., 2025/4901 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194887000)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; dosyadaki bilgi ve belgelerin incelenmesi neticesinde; dava konusu yapıda, dış cephesi ve içte bazı taşıyıcı elemanları haricinde, yapının orijinal haline ait herhangi bir kültürel ögeye rastlanılmadığı, buna bağlı olarak, yapının halihazırdaki durumunun, bir dönemin mimari tarzını ve sosyal yaşantısının izlerini günümüzde yansıtmadığı, taşınmazın tescil edildiği dönemdeki özelliklerini korumuyor olduğu, dava konusu yapının; sanat, mimari, tarihi, estetik, mahalli, dekoratif, simgesel, belgesel, işlevsel, maddi, hatıra, izlenim, özgünlük, teklik, nadirlik, homojenlik, onarılabilirlik değerlerinin yanı sıra, yapısal durum, malzeme, yapım teknolojisi, biçim bakımından, "Korunması Gerekli Taşınmaz Kültür Varlığı" özelliği göstermediği ve "Korunması Gerekli Taşınmaz Kültür Varlığı" olarak tescile uygun olmadığı anlaşılmakla, dava konusu işlemde hukuka aykırılık bulunmadığı sonucuna varılmıştır.
@@ -147,6 +149,8 @@ Temyize konu ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin ... tarih ve
 
 ## Danıştay 6. D. 2023/3701 E., 2025/4697 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188156000)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; davacıya para cezası verilmesine ilişkin encümen kararının dayanağı olan yapı tatil tutanağında ruhsatsız veya ruhsat ve eklerine aykırı imalat yapıldığına ilişkin somut ve ayrıntılı tespitlere yer verilmediği, yapı sahibinin nasıl bir aykırılık yaptığının net bir şekilde ortaya konulmadığı görüldüğünden, yasal şartları taşımadığı ve ceza hesaplanmasına elverişli olmadığı anlaşılan yapı tatil tutanağına dayalı olarak tesis edilen dava konusu işlemde hukuka uygunluk bulunmadığı gerekçesiyle dava konusu işlemin iptaline karar verilmiştir.
@@ -164,6 +168,8 @@ Temyize konu kararın usul ve hukuka aykırı olduğu iddiasıyla bozulması ger
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun gerekçeli reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:...
 
 ## Danıştay 4. D. 2023/13533 E., 2025/4155 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174922600)
 
 …
 
@@ -207,6 +213,8 @@ Temyize konu ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin ... tarih ve
 
 ## Danıştay 4. D. 2023/11917 E., 2025/950 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1151864600)
+
 Dava konusu taşınmazların, İstanbul II. Numaralı Kültür ve Tabiat Varlıklarını Koruma Kurulunun 03/05/1994 tarihli, 3454 sayılı Kararı ile Doğal Sit Alanı ilan edilen, Bursa Kültür ve Tabiat Varlıklarını Koruma Kurulunun ... tarihli ... sayılı kararı ile onaylanan Tavşancıl 1/1000 ölçekli Revizyon ve Doğal- Arkeolojik- Kentsel Sit Alanları Koruma Amaçlı İmar Planı ve Bursa Kültür Varlıklarını Koruma Bölge Kurulunun ... tarih ve ... sayılı kararı ile onaylanan 1/5000 ölçekli Tavşancıl Nazım İmar Planı revizyonunda 1.
 
 …
@@ -218,6 +226,8 @@ Gelinen noktada; Kocaeli İli, ... Mahallesi ... ada, ... parsel (dava dışı) 
 Temyize konu ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının temyiz edilen kısmının BOZULMASINA …
 
 ## Danıştay 6. D. 2022/1040 E., 2025/256 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1140320100)
 
 …
 
@@ -237,6 +247,8 @@ Foça Belediye Başkanlığının davacıya gönderilen ... tarih ve ... sayıl�
 Davanın yukarıda özetlenen gerekçeyle maddi tazminat isteminin kısmen kabulü ile ...-TL tazminatın dava tarihi olan 31.01.2018 tarihinden itibaren işleyecek yasal faiziyle birlikte davacıya ödenmesi, diğer talepler yönünden davanın reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurularının reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:...
 
 ## Danıştay 10. D. 2024/3402 E., 2024/5506 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1151824200)
 
 1- 6698 sayılı Kişisel Verilerin Korunması Kanunu uyarınca oluşturulan Veri Sorumluları Siciline kayıt ve bildirim yükümlülüğünü yerine getirmesi hususunda talimatlandırılması ile bu yükümlülüğü yerine getirmediğinden bahisle 850.000,00 TL idari para cezası verilmesine ilişkin ... tarih ve ... sayılı Kişisel Verileri Koruma Kurulu (Kurul) kararının kaldırılması istemiyle 14/03/2024 tarihinde yapılan başvurunun reddine ilişkin... tarih ve ... sayılı Kurul kararının, …
 

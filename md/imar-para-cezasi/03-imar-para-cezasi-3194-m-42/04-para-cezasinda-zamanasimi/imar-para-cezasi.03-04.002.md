@@ -61,6 +61,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin İdare Mahkemesi kara
 
 ## Danıştay 7. D. 2022/3119 E., 2024/4194 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1114680900)
+
 Davacı adına 2011 ve 2012 yıllarında tescilli muhtelif tarih ve sayılı 8 adet serbest dolaşıma giriş beyannamesi eki menşe belgesinin sahte olduğundan bahisle ek olarak tahakkuk ettirilen gümrük ve katma değer vergileri ile 4458 sayılı Gümrük Kanunu'nun 234. maddesinin 1. fıkrasının (a) bendi uyarınca karara bağlanan para cezasına vaki itirazın kısmen reddi, kısmen de düzeltilerek onanmasına dair Bölge Müdürlüğü kararının kaldırılması talebi ile yapılan başvurunun reddine dair işlemin iptali istemiyle dava açılmıştır.
 
 …
@@ -108,6 +110,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin İdare Mahkemesi kara
 
 ## Danıştay 13. D. 2022/3807 E., 2024/2757 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1091423200)
+
 Depolama lisansı sahibi davacı şirkete ait tesiste 28/08/2012 tarihinde gerçekleştirilen denetimde, tesisten alınan LPG otogaz numunesinin ODTÜ PAL tarafından yapılan analiz sonucunda “koku” parametresi yönünden teknik düzenlemelere aykırı olduğunun tespit edildiğinden bahisle, 5307 sayılı Sıvılaştırılmış Petrol Gazları (LPG) Piyasası ve Elektrik Piyasası Kanununda Değişiklik Yapılmasına Dair Kanun’un 16. maddesinin birinci fıkrasının (b) bendinin (1) numaralı at bendi uyarınca 250.000,00-TL idari para cezası verilmesine ilişkin 30/06/2021 tarih ve 10299-31 sayılı Enerji Piyasası Düzenleme Kurulu (Kurul) kararının iptali istenilmiştir.
 
 …
@@ -132,6 +136,8 @@ Davanın reddine ilişkin İdare Mahkemesi kararına yönelik istinaf başvurusu
 
 ## Danıştay 13. D. 2020/1306 E., 2024/2435 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1106066300)
+
 …
 
 ... İdare Mahkemesi'nce verilen ... tarih ve E:..., K:... sayılı kararda; sıkıştırılmış doğal gaz (CNG) iletim-dağıtımı lisansının yanısıra 13 adet CNG satış lisansı bulunan davacı şirket hakkında yapılan şikayet üzerine şikayete konu muhtelif hususların incelenmesi sonucu dava konusu Kurul kararıyla ihtar edilmesine ve soruşturmanın sonlandırılmasına karar verildiği, bunun üzerine bakılan davanın açıldığı …
@@ -155,6 +161,8 @@ Davanın reddine ilişkin İdare Mahkemesi kararına yönelik istinaf başvurusu
 
 ## Danıştay 13. D. 2019/2864 E., 2024/2411 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1167818500)
+
 …
 
 ... İdare Mahkemesi'nce verilen ... tarih ve E:..., K:... sayılı kararda; İstanbul ili, Üsküdar ilçesi, ... Mahallesi, ... pafta, ... ada, ... parselde bulunan toplam 29.735 m² taşınmazın 111,84 m²'lik kısmının davacıların miras bırakanı adına kayıtlı olduğu, 21/02/2008 ve 06/05/2009 tarihlerinde dava dışı ... GYO ile davacılar arasında iki adet gayrimenkul satış vaadi sözleşmesinin imzalandığı, sözleme kapsamında ... GYO tarafından 3.000.000,00-USD'nin ödendiği ancak tapuda devir yapılmadığı gerekçesiyle ödenen 3.000.000,00-USD'nin tahsili için... Anadolu Asliye Hukuk Mahkemesi'nin E:... sayılı dosyasında alacak davası açıldığı, davanın davacılar aleyhine sonuçlandığı, anılan karara karşı temyiz başvurusunda bulunulduğu, temyiz dosyasına sunulmak üzere davacıların vekili tarafından 15/01/2016 tarihli dilekçeyle davalı idareye; ...
@@ -168,6 +176,8 @@ GYO'nun taşınmaz hisseleri için ekspertiz raporu düzenlemeden, rayiç bedel 
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin İdare Mahkemesi kararına yönelik istinaf başvurusunun reddi yolundaki ... Bölge İdare Mahkemesi ... İdari Dava Dairesi'nin ... tarih ve E:..., K:...sayılı temyize konu kararında, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde sayılan bozma nedenlerinden hiçbirisi bulunmadığından, anılan kararın ONANMASINA …
 
 ## Danıştay 13. D. 2024/378 E., 2024/1970 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159796000)
 
 …
 
@@ -192,6 +202,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin İdare Mahkemesi kara
 
 ## Danıştay 13. D. 2019/327 E., 2024/1917 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159791700)
+
 …
 
 ... İdare Mahkemesi'nce verilen ... tarih ve E:..., K:...sayılı kararda; davacı şirketin elektrik üretim lisansında, %50 ortağı olduğu belirtilen ... İç ve Dış Ticaret A.Ş.'nin birleşme işlemi kapsamında tüm aktif ve pasifi ile ... Yatırım Holding A.Ş. tarafından devir alındığı, şirketin ortaklık yapısında meydana gelen değişikliğin Kurum'dan onay almaksızın gerçekleştirildiği anlaşıldığından, dava konusu Kurul kararında hukuka aykırılık bulunmadığı sonucuna varılmıştır.
@@ -213,6 +225,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin İdare Mahkemesi kara
 
 ## Danıştay 7. D. 2020/985 E., 2023/1336 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919543400)
+
 Davacı adına tescilli ... tarih ve ... sayılı serbest dolaşıma giriş beyannamesi muhteviyatı eşyanın kıymetinin eksik beyan edildiğinden bahisle tahakkuk ettirilen ek gümrük ve katma değer vergisi üzerinden hesaplanarak karara bağlanan para cezalarının, dayanağı olan ek tahakkukun mahkeme kararıyla iptal edildiğinden bahisle, ödenme tarihi olan 30/09/2014 tarihinden itibaren işleyecek yasal faiziyle birlikte 4458 sayılı Gümrük Kanununun 211. maddesi uyarınca iadesi isteminin reddine ilişkin karara vaki itirazın reddine dair işlemin iptali istemiyle dava açılmıştır.
 
 …
@@ -228,6 +242,8 @@ Davacı hakkında karara bağlanan para cezasının 06/10/2008 tarihinde tebliğ
 Bu itibarla, Mahkemece 08/06/2004 tarihli beyanname muhteviyatı eşyaya ilişkin ek tahakkukların 05/05/2008 tarihinde tebliğ edildiği, beraatle sonuçlanan ceza davasının açıldığı ve beyannamenin tescil tarihinden itibaren üç yıllık zamanaşımı süresi geçirildikten sonra tebliğ edilen para cezasının zamanaşımına uğradığı gerekçesiyle dava konusu işlemin iptaline karar verilmiş ise de, iadesi istenilen gümrük ve katma değer vergilesi para cezasının dayanağını oluşturan ek tahakkukların, zamanaşımı süresi geçirildikten sonra davacıya tebliğ edildiği anlaşıldığından, zamanaşımına uğrayan tahakkuklara dair para cezasının iadesi istemiyle 4458 sayılı Kanun'un 211. maddesi uyarınca yapılan başvurunun reddine dair işlemi iptal eden temyize konu kararda sonucu itibarıyla isabetsizlik görülmemiştir.
 
 ## Danıştay 13. D. 2016/1741 E., 2022/3407 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847416600)
 
 …
 

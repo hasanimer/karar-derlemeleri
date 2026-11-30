@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay İdare Dava Daireleri Kurulu 2023/2475 E., 2024/1347 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1084907300)
+
 …
 
 ...İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; uyuşmazlık konusu olayda; öncelikle 22/07/1983 onanlı 1/1000 ölçekli Boğaziçi Sahil Şeridi ve Öngörünüm Bölgesi Uygulama İmar Planında konut alanında kalan, davacıya ait İstanbul ili, Beşiktaş ilçesi, ... ada, ... parsel sayılı taşınmazda bulunan binaya verilen...tarih ve...sayılı inşaat ruhsatı kapsamında davacının kazanılmış hakkı bulunup bulunmadığının irdelenmesi gerektiği, binanın mühürlenmesi üzerine inşaatına devam edilmesi istemiyle yapılan başvurunun reddine ilişkin işlemin iptali yolunda verilen... İdare Mahkemesinin ... tarih ve E:..., K:...sayılı kararını temyizen inceleyen Danıştay Altıncı Dairesinin 28/03/1990 tarih ve E:1988/2768, K:1990/484 sayılı kararıyla "22.11.1983 günlü Resmi Gazetede yayımlanarak aynı gün yürürlüğe giren 2960 sayılı Boğaziçi Kanununun geçici 4. maddesinde, Boğaziçi kıyı, sahil şeridi ve öngörünüm bölgesinde 22.07.1983 onay tarihli 1/5000 ölçekli nazım imar planı ve 1/1000 ölçekli uygulama imar planları ile konut kullanımına ayrılmış ancak yapı yapılmamış olan yerlerde yeşil alan statüsünün uygulanacağı belirtilmiş bulunmaktadır.
@@ -37,6 +39,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin İdare Mahkemesi kara
 
 ## Danıştay İdare Dava Daireleri Kurulu 2021/3394 E., 2024/1185 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1138296500)
+
 Kazanılmış hakların korunması ilkesi hukukun genel ilkelerinden olduğundan, dava konusu planın onayından önce yasal olarak geçerli olan mevzi imar planlarına bağlı olarak kazanılmış hakların korunmasına ilişkin dava konusu plan notunda hukuka aykırılık bulunmadığı, dava konusu çevre düzeni planının plan hükümleri ile bu alanlarda yoğunluk artışı ve tür değişikliği getirecek plan değişikliği/revizyonu yapılamayacağı düzenlendiği, dolayısıyla dava konusu planın onaylanmasından sonra çevre düzeni planına aykırı alt ölçekli plan kararı üretilmesinin önlendiği, …
 
 …
@@ -44,6 +48,8 @@ Kazanılmış hakların korunması ilkesi hukukun genel ilkelerinden olduğundan
 2\. 7.30 ve 8.38.3 sayılı plan hükümleri ile tarım alanlarında getirilen Atalar, Adanalıoğlu, Yenice ve Bozyazı kentsel kullanım kararlarının iptaline …
 
 ## Danıştay 6. D. 2021/934 E., 2024/1109 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1052426500)
 
 …
 
@@ -60,6 +66,8 @@ KARŞI TARAFIN SAVUNMASI : Davacı tarafından itiraz edilen 35 metre enkesitli 
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:... , K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2022/1218 E., 2024/696 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1052830100)
 
 İzmir İli, Torbalı İlçesi, … Mahallesi … ada, … parsel sayılı taşınmaza ilişkin imar planlarındaki konut kullanımı kararının akaryakıt satış istasyonu olarak değiştirilmesi talebiyle İzmir Büyükşehir Belediye Başkanlığına yapılan başvurunun zımnen reddine ilişkin işlem ile Torbalı Belediye Başkanlığına yapılan başvurunun reddine dair … tarih ve … sayılı işlemin iptali istenilmiştir.
 
@@ -83,6 +91,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin temyize konu ... İda
 
 ## Danıştay İdare Dava Daireleri Kurulu 2022/1701 E., 2024/399 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108190000)
+
 5.7 sayılı plan notunda, "bu planın onayından önce hazırlanmış ve ilgili idaresince onaylanmış olan ancak bu planın ilke ve stratejileriyle ya da arazi kullanımı ya da nüfus kabulleriyle çelişen çevre düzeni planlarının, nazım ve uygulama imar planlarının uygulama görmemiş kısımlarının bu planın arazi kullanım kararları, plan hükümleri, plan açıklama raporu ve nüfus kabulleri doğrultusunda revizyonunun yapılması ve zorunlu olup, revizyonu yapılana kadar, yürürlükteki planların bu planın hedef/ilke, hüküm ve kararlarına aykırı olmayan karar ve hükümleri geçerlidir." ifadesinin yer aldığı, söz konusu plan hükmü ile bu planın onayından önce onaylanan ancak ÇDP'nin kararları ile çelişen alt ölçekli planların, kazanılmış hakkı bulunmayan, uygulama görmemiş kısımlarının revizyonunun yapılmasının zorunlu tutulduğu, dava konusu 5.8 numaralı plan notunda ise, ÇDP kararları ile çelişmeyen alt ölçekli planlardan bahsedildiği, ÇDP'nin onayından önce onaylanmış olan ve ilgili kurum ve kuruluşlardan gerekli izinlerin alındığı alt ölçekli planların uygulama aşamasında yaşanılan zorluklar nedeniyle söz konusu değişikliğin yapıldığı anlaşıldığından, bu kısma yönelik olarak dava konusu işlemde
 mevzuata aykırılık bulunmadığı, …
 
@@ -93,6 +103,8 @@ Davanın yukarıda özetlenen gerekçeyle kısmen reddine, kısmen dava konusu i
 …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2023/250 E., 2024/134 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1057999800)
 
 …
 
@@ -109,6 +121,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin ... İdare Mahkemesin
 …, K:… sayılı ısrar kararının ONANMASINA …
 
 ## Danıştay 6. D. 2019/21426 E., 2024/9 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047995300)
 
 …
 
@@ -130,6 +144,8 @@ Davanın reddine dair İdare Mahkemesi kararına karşı yapılan istinaf başvu
 
 ## Danıştay 6. D. 2019/15357 E., 2023/9967 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1045300400)
+
 Temyize konu kararda; yerinde yaptırılan keşif ve bilirkişi incelemesi sonucu düzenlenen rapor ile dosyadaki bilgi ve belgelerin birlikte değerlendirilmesi sonucu, dava konusu yapıda, inşa edilen alanın temel alanı hariç 278,94x9=2510,46 m2 olacağı, 2510 m2'lik alan dışında çatı altındaki kullanım alanı ilave edilerek, emsale girmeyen alanlar düşülerek hazırlanan projenin imar planlarına uygun olduğu, dava konusu taşınmaza imar planına ve imar durumuna göre verilen yapı ruhsatlarının iptalini gerektirecek bir aykırılığın olmadığı, dava konusu binaya verilen yapı kullanma izinlerinde de hukuka aykırılık bulunmadığı, davalı Kadıköy Belediye Başkanlığınca söz konusu aykırılıklara ilişkin olarak mevzuatta belirtilen yaptırımların uygulanmaması işlemlerinin iptali istemi yönünden incelenme yapıldığında ise; hukuk aleminde tesis edilmiş bir idari işlemin iptali istemiyle idare mahkemelerinde dava açılabileceği, idarenin tesis etmediği, fakat davacılar tarafından yorumlanarak var olduğu kabul edilen bir idari işlemden bahsedilemeyeceği açık olduğundan, bu talebin incelenmeksizin reddi gerektiği sonucuna varıldığı gerekçesiyle davanın, binaya verilen yapı kullanma izinlerinin iptali istemi
 yönünden reddine, Kadıköy Belediye Başkanlığınca söz konusu aykırılıklara ilişkin olarak mevzuatta belirtilen yaptırımların uygulanmamasına ilişkin işlemin iptali istemi yönünden incelenmeksizin reddine karar verilmiştir.
 
@@ -148,6 +164,8 @@ Aksi takdirde, ruhsat iptal edilir, ruhsata aykırı veya ruhsatsız yapılan bi
 Temyize konu ... İdare Mahkemesinin … tarih ve E:… K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2023/8292 E., 2023/9800 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047827200)
 
 …
 
@@ -171,6 +189,8 @@ Davanın yukarıda özetlenen gerekçeyle ehliyet yönünden reddine ilişkin Ma
 
 ## Danıştay 6. D. 2022/2612 E., 2023/9489 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043562700)
+
 …
 
 ... İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararda; mahallinde yapılan keşif ve bilirkişi incelemesi sonucu düzenlenen bilirkişi raporu ile dosyadaki bilgi ve belgelerin birlikte değerlendirilmesinden, 1/50.000 ölçekli çevre düzeni planı değişikliğinde tarım alanı olarak belirlenen dava konusu taşınmazın bulunduğu alanın, endemik bitki türlerine olan yakınlığı ve verimli tarım arazilerine sahip olması nedeniyle turizm-ticaret alanı olarak belirlenmemesinin kamu yararı ve hukuka uygun olduğu, davacının kazanılmış hak iddiasının dayanağının bulunmadığı, dava konusu alanda yapılan çevre düzeni plan değişikliğinde hukuka aykırılık bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
@@ -189,6 +209,8 @@ Uyuşmazlıkta her ne kadar, idare mahkemesince mahallinde yapılan keşif ve bi
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2022/8930 E., 2023/8576 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1046548900)
 
 Temyize konu kararda; davaya konu kamulaştırma işleminin dayanağı olan 1/1000 ölçekli uygulama ve 1/5000 ölçekli nazım imar planının onaylanmasına ilişkin … tarih ve … sayılı Trabzon Belediye Meclisi kararının iptali istemiyle TMMOB Şehir Plancıları Odası tarafından açılan davada, … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararı ile yapılaşma yoğunluğunun artırılması açısından imar mevzuatı, şehircilik ilkeleri, planlama esasları ve kamu yararına aykırı olduğu gerekçesiyle anılan imar planlarının iptaline karar verildiği, görülmekte olan davanın konusu olan kamulaştırma işleminin ise kamu yararı kararı kapsamında değil doğrudan imar planına dayanılarak yapılması nedeniyle işlemin dayanağı olan imar planlarının iptaline karar verilmesi neticesinde dava konusu işlemin de dayanaksız kaldığı sonucuna ulaşılmıştır.
 
@@ -209,6 +231,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize 
 
 ## Danıştay 6. D. 2021/621 E., 2023/7945 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1028045300)
+
 …
 
 … İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararda; mahallinde yaptırılan keşif ve bilirkişi incelemesi sonucunda hazırlanan bilirkişi raporundaki tespitler ile dava dosyasında yer alan diğer tüm bilgi ve belgelerin birlikte değerlendirilmesinden, dava konusu 1/1000 ölçekli uygulama imar planının uyuşmazlık konusu parsele ilişkin kararlar, plan notları ve yapılaşma koşulları yönünden kamu yararına, şehircilik ilkelerine ve planlama esaslarına uygun olmadığı sonucuna ulaşıldığı gerekçesiyle iptaline karar verilmiştir.
@@ -222,6 +246,8 @@ KARŞI TARAFIN SAVUNMASI : Gebze Belediye Başkanlığı'nca kabul edilen ilk im
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…
 
 ## Danıştay 6. D. 2021/1804 E., 2023/7939 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1030164200)
 
 Dava konusu imar planının yürürlükte olmadığı anlaşıldığından konusu kalmayan dava hakkında karar verilmesine yer olmadığı yolunda ... İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı karara karşı yapılan istinaf başvurusunun kabulü, mahkeme kararının kaldırılması, dosyanın mahkemeye gönderilmesine karar verilmesi üzerine, ... İdare Mahkemesi'nin … tarih ve E:…, K:… sayılı kararı ile; mahallinde yaptırılan keşif ve bilirkişi incelemesi sonucunda hazırlanan bilirkişi raporundaki tespitler ile dava dosyasında yer alan diğer tüm bilgi ve belgelerin birlikte değerlendirilmesinden, dava konusu 1/1000 ölçekli uygulama imar planı ile plan notunun; planlama esaslarına, şehircilik ilkelerine, imar mevzuatına ve kamu yararına uygun olmadığı sonucuna ulaşıldığı gerekçesiyle iptaline karar verilmiştir.
 

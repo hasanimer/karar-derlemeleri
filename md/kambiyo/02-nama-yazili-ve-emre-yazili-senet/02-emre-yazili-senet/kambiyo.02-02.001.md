@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2025/390 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163424200)
+
 Davacı vekili; müvekkilinin 10.02.2015 tarihinde davalı şirket lehine keşide ettiği senetleri kurulacak ticari ilişki nedeniyle avans olarak davalıya verdiğini ancak taraflar arasında herhangi bir ticari ilişkinin gerçekleşmediğini, bu nedenle senetlerin konusuz kaldığını, buna rağmen davalının söz konusu senetleri takibe koyduğunu, müvekkilinin İstanbul 36.
 
 …
@@ -39,6 +41,8 @@ Davacı vekilinin temyiz itirazının kabulü ile direnme kararının Özel Dair
 
 ## Yargıtay HGK 2023/858 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/948042400)
+
 İİK'nun 45. maddesinde; rehinle temin edilmiş bir alacağın borçlusunun iflasa tâbi şahıslardan olsa bile alacaklının yalnız rehnin paraya çevrilmesi yoluyla takip yapabileceği, poliçe ve emre muharrer senetlerle çekler hakkındaki İİK’nun 167. madde hükmünün mahfuz olduğu, aynı kanunun 167. maddesinde ise; alacağı çek, poliçe veya emre muharrer senede müstenit olan alacaklının, alacak rehinle temin edilmiş olsa bile kambiyo senetlerine mahsus haciz yoluyla takipte bulunabileceği düzenlenmiştir.
 
 …
@@ -47,11 +51,15 @@ B bendinde (§ 1-9) gösterilen gerekçeyle borçlular vekilinin ... yönünden 
 
 ## Yargıtay HGK 2023/704 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919923700)
+
 Nama yazılı kıymetli evrak, 6102 sayılı Türk Ticaret Kanunu (TTK)'nun 654. maddesinde, "Belli bir kişinin adına yazılı olup da, onun emrine kaydını içermeyen ve kanunen de emre yazılı senetlerden sayılmayan kıymetli evrak, nama yazılı senet sayılır" şeklinde tanımlanmıştır.
 
 6102 sayılı T.T.K.nun 778. maddesi ile bonolar hakkında da uygulanan aynı kanunun 681/2. maddesinde ise "Düzenleyen, poliçeye "emre yazılı değildir" ibaresini veya aynı anlamı ifade eden bir kaydı koymuşsa, poliçe ancak alacağın temliki yoluyla devrolunabilir ve bu devir alacağın temlikinin hukuki sonuçlarını doğurur" hükmü yer almaktadır.
 
 ## Yargıtay HGK 2023/626 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/920518700)
 
 5\. 6102 sayılı Kanun’un 776 ncı maddesinin birinci fıkrasının (b) bendinde bono veya emre yazılı senedin kayıtsız ve şartsız belirli bir bedeli ödeme vaadini içermesi gerektiği, 777 nci maddesinde de bu unsuru içermeyen bir senedin bono sayılmayacağı hükme bağlanmıştır. Bir kambiyo senedi olan bono üzerine bedel, faiz, protestodan muafiyet ve yetki şartı gibi kayıtların konulması kabul edilmekte ise de, illetten mücerretlik veya muayyenlik niteliklerini ortadan kaldıran kayıtların bono üzerine konulması onun kambiyo niteliğini ortadan kaldırır.
 
@@ -62,6 +70,8 @@ Bu çerçevede belirlilik (muayyenlik) kambiyo senetlerinin temel unsurlarından
 Alacaklı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 5311 sayılı Kanun ile değişik 2004 sayılı Kanun'un 364 üncü maddesinin ikinci fıkrasının göndermesiyle uygulanması gereken 6100 sayılı Kanun'un 371 inci maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2022/470 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/790218800)
 
 Davacı vekili dava dilekçesinde; davalının müvekkili aleyhine İstanbul 18.
 
@@ -79,6 +89,8 @@ Bu düzenlemeler birlikte değerlendirildiğinde; çekin bir başka anlatımla �
 
 ## Yargıtay HGK 2021/252 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/660475600)
+
 5\.
 
 …
@@ -95,6 +107,8 @@ Yukarıda III-B maddesinde açıklanan nedenlerle davacı vekilinin temyiz itira
 
 ## Yargıtay HGK 2020/695 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/634246900)
+
 Diğer senetlerden ayrılabilmesi için kıymetli evrak özel şekil şartlarına tabi tutulmuştur. Sıkı şekil şartları en katı tarzda kambiyo senetlerinde görülür. Güven ihtiyacının bir sonucu olarak kıymetli evrakta modern hukukun ve özellikle ticaret hukukunun kabul ettiği şekilsizlik prensibinden ayrılınmıştır. Kıymetli evraka hâkim sert şekil şartlarına bağlılık olgusu ortaya “ senet nasılsa ve ne diyorsa ona göre işlem yapılır”, yani kıymetli evrakta senet metni ve şekil şartları tarafların muhtemel iradelerine ve senet dışındaki olaylara göre yorumlanamaz ilkesini çıkarır (Poroy, R./ Tekinalp,Ü.: Kıymetli Evrak Hukuku Esasları. 15. B. İstanbul 2001, s.29). Kambiyo senetlerinde “sıkı sıkıya şekle bağlılık” geçerlidir. Ticari senet kendisi ile ilgili gerekli bilgiyi münhasıran kendisi vermelidir (Öztan, F.: Kıymetli Evrak Hukuku, Ankara 1997, s. 370).
 
 TTK’nın 776. maddesine göre bono veya emre muharrer senet, senet metninde bono veya emre yazılı senet kelimesini ve senet Türkçe'den başka bir dilde yazılmışsa o dilde bono veya emre yazılı senet karşılığı olarak kullanılan kelimeyi, kayıtsız ve şartsız belirli bir bedeli ödemek vaadini, ödeme yerini, kime ve kimin emrine ödenecek ise onun adını, düzenleme tarihini ve yerini, düzenleyenin imzasını içermelidir. Sıralanan bu kayıtlar bononun zorunlu ve geçerliliğini etkileyecek olan zorunlu unsurlardır. Zorunlu unsurlardan birini içermeyen bir senet bono sayılmaz.
@@ -107,6 +121,8 @@ Borçlu vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2020/374 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/615795300)
+
 Emre yazılı senetler, kambiyo senetlerinden sonra yer alan ve "Kambiyo Senetlerine Benzeyen Senetler" başlığını taşıyan beşinci fasılda düzenlenmiştir. Kanun koyucu, poliçe hakkındaki hükümlerin, bütün emre yazılı senetlerde de uygulanabileceğini düşünmüş; bu hükümler, özel bir hükümle farklı esaslar benimsenmediği sürece, diğer emre yazılı senetler için de uygulanabilecek genel hükümler olarak kabul edilmiştir.
 
 Emre yazılı senedin tanımı, 6762 sayılı TTK’nun 736. maddesinde yapılmıştır. Buna göre, "emre yazılı olan veya kanunen emre yazılı sayılan evrak, emre yazılı senetlerdendir" (6762 sayılı TTK. m. 736; 6102 sayılı TTK m. 824/1). Tariften de anlaşılacağı üzere, emre yazılı senetler iki türlü olabilir: Ya, belli bir senet tipi kanun koyucu tarafından "kanunen emre yazılı senetler" olarak kabul edilir; yahut da, esas itibariyle emre sayılmayan bazı senetlere "emre" kaydının konması suretiyle o senet emre yazılı senet hâline getirilir (iradî olarak emre yazılı senetler).
@@ -116,6 +132,8 @@ Emre yazılı senedin tanımı, 6762 sayılı TTK’nun 736. maddesinde yapılm�
 Alacaklı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında ve yukarıda gösterilen ilave nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay HGK 2020/258 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/602237100)
 
 4\.
 
@@ -130,6 +148,8 @@ Davalı ... vekili, müvekkili ile davalı ... arasındaki sözleşme gereği de
 Son olarak Kanun’un 737. maddesinde emre yazılı senetlerde defiler “Borçlu, emre yazılı senetten doğan alacağına karşı, ancak senedin hükümsüzlüğüne taalluk eden veya senet metninden anlaşılan def’ilerle, alacaklı kimse ise, ona karşı şahsen haiz olduğu def’ileri ileri sürebilir.
 
 ## Yargıtay HGK 2019/416 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/512387700)
 
 Yerel Mahkemece;
 Yargıtay’ın yerleşik içtihatları ve görüşüne göre, bir senedin teminat senedi vasfını taşıyabilmesi için ya senet üzerinde neden teminat verildiği ayrıntılı olarak belirtileceği ya da ayrı bir belge ile söz konusu senedin teminat senedi olduğunun belirleneceği, aksi hâlde senedin teminat senedi vasfını taşımayacağı, bu nedenledir ki; teminat senedi vasfını taşımayan senedin bono niteliğinde olacağı ve kambiyo senetlerine özgü haciz yolu ile takip konusu edilebileceği, senette ya da başka bir belge ile teminatın ne için verildiğinin belirlenmesi durumunda teminat senedinin kambiyo senetlerine özgü haciz yolu ile icra takibine konu edilemeyeceği, genel haciz yolu ile takip yapılabileceği ya da bir alacak davasına konu edilebileceği, somut olayda takip dayanağı belgenin kambiyo senedi vasfında olduğu, takip alacaklısı ve takip borçlusu arasında ipotekli bir borç ilişkisi mevcut bulunsa da alacaklının tahsilde tekerrüre meydan vermemek kaydı ile isterse bonoyu kambiyo senetlerine mahsus takip yolu ile takipte icra takibine konu edebileceği veya ipoteğin paraya çevrilmesi yolu ile icra takibi başlatabileceği, aradaki kredi borcu ilişkisinin münhasıran takip dayanağı belgeyi kambiyo
@@ -146,6 +166,8 @@ Bu çerçevede belirlilik (muayyenlik) kambiyo senetlerinin temel unsurlarından
 Davanın niteliğinin ne olduğunun tespitinde bakmamız gereken öncelikli düzenleme 6100 sayılı HMK'nın 119. maddesidir. Bu maddede “Dayanılan hukuki sebepler” ve “Açık bir şekilde talep sonucu”nu göstermek ödevi davacıya yüklenmiştir. Davacı, dilekçesinde “tarafımıza gönderilen ödeme emrinin iptal edilip ÖRNEK-7 form gönderilmesine karar verilmesini ilgili yasa maddeleri ışığında talep etmekteyiz,...İİK-170/a-2 madde ve fıkraları uyarınca İVEDİLİKLE ilintili icra dosyasının ve tarafımıza gönderilen ödeme emrinin iptaline karar verilmesini ilgili yasa maddeleri ışığında talep etmekteyiz... duruşmasız evrak üzerinden incelenerek ...yokluğumda karar verilmesini talep etmekteyiz” demektedir.
 
 ## Yargıtay HGK 2019/319 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/510829600)
 
 Davalı vekili; davanın reddini istemiştir.
 
@@ -171,6 +193,8 @@ hakkı müteselsil ve birbirine bağlı cirolardan anlaşıldığı takdirde yet
 
 ## Yargıtay HGK 2018/771 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/403431900)
+
 Davalı vekili cevabında, davanın reddi gerektiğini savunmuştur.
 
 Mahkemece iddia, savunma ve toplanan delillere göre takip dayanağı bonoda temel ilişkiye dair kayıt bulunmamakla birlikte davalının polis tarafından alınan ifadesinde teslim edilen kömür karşılığında senedin düzenlendiğini beyan ettiği, davacı tarafın iddialarının da bu yönde olduğundan taraflar arasındaki temel ilişkinin kömür alım satımına ilişkin olduğunun sabit olup, kömür tesliminin ispat yükümlülüğü davalı tarafa düştüğü, teslimata ilişkin belge sunulmadığı ve davalı taraf kömür teslimi konusunda yemin deliline de dayanmadığından senedin bedelsiz kaldığı iddiasının ispatlandığı gerekçesiyle davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
@@ -190,6 +214,8 @@ Yine davanın açıldığı tarih itibari ile yürürlükte bulunan, 6762 sayıl
 SONUÇ: Yukarıda açıklanan nedenlerle davalı ... vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerle BOZULMASINA istek halinde temyiz peşin harcının yatırana geri verilmesine …
 
 ## Yargıtay HGK 2012/386 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/53341100)
 
 Davalı vekili, davacı T. Ltd.
 
@@ -212,6 +238,8 @@ Kötü niyetten maksat, senedin önceki hamilin elinden rızası hilafına çık
 S O N U Ç : Davalı vekilinin temyiz itirazlarının kabulü ile, direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6217 sayılı Kanunun 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2011/607 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77276900)
 
 Davalı vekili, 05.11.2008 tarihli duruşmada; davacıdan iki ayrı senet alındığını, birinin senedin makine alım satımından kaynaklanan 22.000.00 YTL bedelli senet olup bunun davacıdan tahsil edildiğini, ancak müvekkilinin davacıya verdiği borç para karşılığında davaya konu yine 22.000.00 YTL bedelli, 28.01.2006 tanzim 31.01.2007 vade tarihli senedin alındığını, bu borç ödenmediği için icra takibine girişildiğini savunmuştur.
 
@@ -236,6 +264,8 @@ Yüce Hukuk Genel Kurulunun, direnme kararının bozulmasına ilişkin çoğunlu
 
 ## Yargıtay HGK 2010/44 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16896800)
+
 4822 Sayılı Yasa ile değişik 4077 Sayılı Yasanın 6/A maddesi taksitli satışlarda; sözleşmeden ayrı olarak kıymetli evrak niteliğinde senet düzenlenecekse, bu senet bir taksit ödemesi için ayrı ayrı olacak şekilde ve sadece nama yazılı olarak düzenlenir. Aksi halde kambiyo senedi geçersizdir düzenlemesini getirmiştir. Ancak bu yasal düzenleme 14.6.2003 tarihinde yürürlüğe girmiş olup, somut uyuşmazlıkta sözleşme 24.10.2002 tarihinde yapılıp davaya konu bonolarda aynı tarihte keşide edildiğinden uyuşmazlığın çözümünde 4077 Sayılı Yasanın 6/4 maddesi hükümleri değil, 4077 Sayılı Yasanın değişiklikten önceki 6. maddesi hükümlerinin uygulanması gerekir. 4077 Sayılı Yasanın 4822 Sayılı Yasa ile değişiklikten önceki dönemde ise, taksitli satışlarda sadece nama yazılı senet düzenlenebileceği, emre muharrer senet düzenlenemeyeceğine dair kısıtlayıcı hüküm yoktur. Öyleyse davaya konu emre muharrer senetler tanzim tarihi itibariyle geçerli olup, bu senetlerin iptali genel hükümler doğrultusunda istenebilir.
 Şayet bonolar ciro edilmişse TTK 690-599 maddesi hükümleri karşısında keşideci, lehdar ile kendi arasındaki doğrudan doğruya mevcut olan münasebetlere dayanan defileri müracaatta bulunan hamile karşı ileri süremez. Meğer ki poliçeyi iktisap ederken bile bile borçlunun zararına hareket etmiş olsun.
 
@@ -246,6 +276,8 @@ Yüce Hukuk Genel Kurulunun, direnme kararının bozulmasına ilişkin çoğunlu
 Davacı S..... A.... vekili, davalılardan E....... İnşaat ve Turizm Limitet Şti.nin kat karşılığı inşaat sözleşmesi uyarınca yüklenici sıfatıyla yapımına başladığı 21 nolu konutun, bu davalı tarafından 24.10.2002 tarihli harici satış sözleşmesiyle davacıya satıldığını, satış bedelinin bir kısmının ödendiğini, ancak sonradan davalı şirketin inşaat faaliyetlerini durdurduğunu, teslimin imkansız hale geldiğini, satış bedeli karşılığında düzenlenen bonoların diğer davalıya ciro edildiklerini, bir faktoring firması olan bu davalının da, inşaatın devam etmediğini bilerek, davacıyı zarara sokmak amacıyla bonoları ciro yoluyla devraldığını; 4077 S.K.nun 4822 S.K. ile değişik 6/A maddesi hükmüne aykırı şekilde emre yazılı olarak düzenlenmeleri ve ayrıca karşılıksız kalmış olmaları nedeniyle bonoların iptali gerektiğini ileri sürerek; dava konusu sekiz adet bonodan dolayı davacının borçlu olmadığının tespitine ve bonoların iptaline karar verilmesini istemiştir.
 
 ## Yargıtay HGK 2003/592 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16359000)
 
 Davalı, dava konusu çekin, davacı şirketten olan alacağına karşılık olmak üzere kendisine ciro edildiğini savunarak, davanın reddini istemiştir.
 
@@ -276,6 +308,8 @@ Sonuç : Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararını
 SONUÇ: Alacaklının temyiz itirazlarının reddi ile sonucu doğru Bölge Adliye Mahkemesi kararının yukarıda yazılı nedenlerle 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 370. maddesi uyarınca (ONANMASINA)
 
 ## Yargıtay 12. HD 2025/5877 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178897400)
 
 Bonoda şekil şartları, senedin tanzim tarihi itibarı ile yürürlükte bulunan 6762 sayılı TTK'nın 688. maddesinde sayılmıştır. Bunlar; "Bono" yada "emre muharrer senet" ibaresi, kayıtsız ve şartsız muayyen bir bedeli ödemek vaadi, vade, ödeme yeri, lehtar, düzenleme yeri ve tarihi, düzenleyenin imzasıdır. Bunlardan vade ve ödeme yeri esaslı şekil şartlarından olmayıp, aynı Kanun’un 689. maddesinde de zorunlu şartlardan biri eksik olduğu takdirde, senedin bono niteliğinin kaybolacağı düzenlenmiştir.
 

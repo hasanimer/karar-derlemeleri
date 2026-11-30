@@ -85,6 +85,8 @@ Temyize konu ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin ... tarih ve
 
 ## Danıştay 6. D. 2022/6599 E., 2025/4312 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188346000)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; davacı tarafından imara ve ruhsata aykırı ilave yapılar yapıldığının sabit olduğu ve bu hususun yapı tatil zaptı ile tespit edilmesi karşısında, dava konusu encümen kararının; 3194 sayılı Kanunun 32. maddesi uyarınca süresinde ruhsatlandırılmasına, ruhsatlandırıldığında mührün kalkmasına, ruhsatlandırılmadığı takdirde yıktırılmasına, aksi halde Konya Organize Sanayi Bölgesince yıktırılmasına ve yıkım masraflarının yapı sahibinden tahsiline ilişkin kısmında hukuka aykırılık bulunmadığı gerekçesiyle davanın reddine, dava konusu işlemin para cezasına ilişkin kısmı yönünden ise; dava konusu ruhsatsız yapı nedeniyle davacı hakkında "imar kirliliğine neden olmak" suçundan dolayı açılan ceza davasında ... Asliye Ceza Mahkemesinin ... tarih ve E:... K:... sayılı kararı ile;
@@ -104,6 +106,8 @@ Dava konusu işleminin para cezasına ilişkin kısmının yukarıda özetlenen 
 
 ## Danıştay 6. D. 2022/8329 E., 2025/4305 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188493200)
+
 …
 
 ...
@@ -120,6 +124,8 @@ Davanın yukarıda özetlenen gerekçeyle yıkım yönünden davanın reddine �
 
 ## Danıştay 6. D. 2025/1658 E., 2025/3970 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191590100)
+
 1997 yılında 164 m² için para cezası verildiği, dava konusu para cezasının 164 m² yönünden mükerrer olduğu, kalan kısmın ise 164 m² olan tek katlı yapının etrafını çevreleyen ve parseli etrafında ki yollardan ayıran yine 1997 tarihinde yapılan bahçe duvarı üzerinin, İstanbul İmar Yönetmeliği 1.19. maddesi hükmü uyarınca alınan izinle 2009 yılında kapatıldığı ve bu suretle 432,59 m² ilave mekan oluşturulduğundan hukuka aykırı olduğu, bahçe duvarı üzerinin örtülmesi için İstanbul İmar Yönetmeliği 1.19. maddesi uyarınca izin alındığı, 2013 yılında tespit tutanağı tutulan yapıya, 2020 yılında yürürlüğe giren 3194 sayılı Kanunun 42. maddesinin 2. fıkrasının (ç) bendi uyarınca ilave para cezası uygulanmasının yasal olmadığı, yasanın geçmişe yürütülemeyeceği, para cezasının zamanaşımına uğradığı, 2013 tarihli tespit tutanağı ile tespit edilen aykırılıklar nedeniyle 2013 yılı birim değerinin kullanılması gerekirken 2023 yılına ilişkin birim değerinin kullanılmasının hatalı olduğu, davalı idare tarafından verilen yasal iznin dikkate alınmadığı belirtilerek temyize konu kararın usul ve hukuka aykırı olduğu iddiasıyla bozulması gerektiği ileri sürülmektedir.
 
 …
@@ -131,6 +137,8 @@ Uyuşmazlıkta; uyuşmazlığa konu aykırılığın yapı niteliğinde olduğu,
 Yukarıda özetlenen gerekçeyle davanın reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun gerekçeli reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin... tarih ve E:...
 
 ## Danıştay 4. D. 2025/696 E., 2025/3137 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190780200)
 
 …
 
@@ -154,6 +162,8 @@ Temyize konu ... Bölge İdare Mahkemesi... İdare Dava Dairesinin ... tarih ve 
 
 ## Danıştay İdare Dava Daireleri Kurulu 2024/400 E., 2024/2557 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184416900)
+
 …
 
 ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla …
@@ -166,6 +176,8 @@ yönelik kısmının iptaline, İmar Kanunu'nun 32. maddesi uyarınca yapıları
 Yukarıda özetlenen gerekçeyle davanın yıkıma ilişkin kısmının reddine, imar para cezasına ilişkin kısmının iptaline ilişkin ... İdare Mahkemesinin kararına yönelik yapılan istinaf başvurusunun imar para cezası yönünden gerekçeli reddi yolundaki ...Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:...
 
 ## Danıştay 4. D. 2023/8055 E., 2023/6334 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047497000)
 
 …
 
@@ -191,6 +203,8 @@ Temyize konu … Bölge İdare Mahkemesi ... İdare Dava Dairesinin … tarih ve
 
 ## Danıştay 6. D. 2021/1546 E., 2023/5422 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1000133400)
+
 Pendik Belediye Encümeninin ... tarihli, ... sayılı kararı ile 3194 sayılı Kanun'un 42. maddesi uyarınca verilen para cezasının 91.619,31-TL'lik kısmının iptali; para cezasının 618.789,87-TL'llik kısmı ile tespite konu yapıların aynı Kanun'un 32. maddesi uyarınca yıkımına ve Pendik Belediye Encümeninin ... gün ve ... sayılı sayılı kararına ilişkin kısımlar yönünden ise davanın reddi yolunda İdare Mahkemesi kararına karşı yapılan istinaf başvurusunun, … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararı ile kabul edilerek, dava dosyasının tekemmül ettirilmeden işin esasına yönelik karar verildiği gerekçesiyle İdare Mahkemesi kararının kaldırılması ve dava dosyasının İdare Mahkemesine gönderilmesi üzerine, ...
 İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararda, tespite konu yapılar hakkında daha önce düzenlenen yapı tatil tutanakları ile en son düzenlenen … tarih ve … sayılı yapı tatil tutanağına göre; ... ada ... parsel (eski ... ada, ... parsel) sayılı parselde inşa edilmesi için B1 ve B2 Bloklar hakkında verilen yapı ruhsatlarıyla, yapı ruhsatında belirtilen parsel yerine, ... ada, ... parsel (eski ... ada, ... parsel) sayılı taşınmaz üzerine inşaat yapıldığı ve anılan Bloklar'da mevcut ruhsata aykırı şekilde fazla kat inşa edildiği, C Blok'un ise tamamen ruhsatsız yapıldığının saptandığı; İdare Mahkemesinin 25/12/2017 tarihli ara kararına cevaben verilen dilekçede, tespite konu yapıların ruhsata bağlanması amacıyla yapı sahibi tarafından davalı idareye yapılmış bir başvurunun bildirilemediği, bu nedenle, Pendik Belediye Encümeninin ... tarih ve ... sayılı kararının 3194 sayılı Kanun'un 32. maddesi uyarınca tespite konu yapıların yıkımına yönelik tesis edilen kısmında hukuka aykırılık bulunmadığı sonucuna varılmıştır.
 
@@ -214,6 +228,8 @@ Davanın reddi yolundaki İdare Mahkemesi kararına yönelik olarak yapılan ist
 
 ## Danıştay 6. D. 2021/7196 E., 2023/201 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/922384700)
+
 Temyize konu kararda; mahallinde yaptırılan keşif ve bilirkişi incelemesi sonucunda düzenlenen ilk bilirkişi raporu, ek bilirkişi raporu ve Danıştay Altıncı Dairesinin bozma kararına uyularak mahallinde yeniden yaptırılan keşif ve bilirkişi incelemesi sonucunda düzenlenen bilirkişi raporu ile dosyada yer alan bilgi ve belgelerin birlikte değerlendirilmesinden, taşınmaz için yapı ruhsatının düzenlendiği tarihte yürürlükte olan 1/1.000 ölçekli uygulama imar planında taşınmaza yönelik herhangi bir yapılaşma koşulu öngörülmediği, ruhsata aykırı şekilde yapıldığı tespit edilen imalatlar binanın yerleşimi, kat adedi ve kat yüksekliğinde herhangi bir değişiklik meydana getirmediğinden, dava konusu işlemin tesis edildiği tarihte yürürlükte bulunan Planlı Alanlar Tip İmar Yönetmeliğinde belirlenen bina çekme mesafelerine, kat adedine, kat yüksekliğine, bina cephesine aykırılık oluşturmadığı, yapılan ilavelerin yapı bütünlüğünü bozmadığı anlaşıldığından, taşınmazda ruhsatsız şekilde yapılan ilave imalatlar için yapı ruhsatı düzenlenmesinde teknik olarak bir sakınca bulunmadığı sonucuna varılmıştır.
 
 …
@@ -230,6 +246,8 @@ Söz konusu belediye encümeni kararına karşı açılan diğer bir davada, mah
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize konu ... İdare Mahkemesinin … tarih ve E:…
 
 ## Danıştay 6. D. 2021/5023 E., 2022/11705 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/882105300)
 
 …
 

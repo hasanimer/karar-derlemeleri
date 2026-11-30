@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Adana BAM 9. HD 2026/690 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203692900)
+
 Davacı tarafından; davalı ... Ticaret AŞ. lehine kredi hesapları açıldığını ve işbu kredinin kullandırıldığını, işbu kredi borçlarının ödenmemesi üzerine kredi hesapları kat edilerek hesap kat ihtarnamesi ve ekli hesap özeti keşide edilerek usulüne uygun olarak tebliğ edildiğini, ihtarnamenin tebliğine rağmen tanınan süre içerisinde borcun ödenmediğini ileri sürmüş, davalı ise; şirkete kullandırılan kredinin taksitli kredi olduğunu, taksitli kredilerde akdi ve temerrüt faiz, kullandırma anında taksit tablosunun açıkça belirtildiğini, BSMV oranına değil miktarına itiraz ettiklerini, muaccel ve muayyen bir alacak bulunmadığını, aynı alacak için Adana 2. İcra Müdürlüğü'nün 2018/...
 
 …
@@ -48,6 +50,8 @@ Davacı ..... ile davalı .... ve.... vekillerinin istinaf başvurusunun Hukuk M
 
 ## Ankara BAM 21. HD 2026/569 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209844200)
+
 Davalılar cevap dilekçesinde özetle; Ankara Gayrimenkul Satış İcra Dairesi 2019/141 E. sayılı dosyadan ipoteğin paraya çevrilmesi yoluyla takip sebebiyle ipotekli gayrimenkulün satış aşamasında olduğunu, mükerrer takip ve mükerrer tahsilat durumu olduğundan davanın bu yönüyle de reddi gerektiğini, ipotek üst limitinin 700.000,00 TL olup bu bedelin gayrimenkul ipoteği ile teminat altına alındığını, geri kalan kredi borçlarından, kefil ...'ın şahsi sorumluluğu bulunmadığını, talep edilen işlemiş ve işleyecek faiz miktar ve oranının da haksız ve fahiş olduğunu, ayrıca ipotek sözleşmesinin teminat olarak verildiği kredi borcunun 700.000,00 TL olup işbu alacakla ilgili yasal takibe geçildiğini, taraflarınca bu takibe itiraz ve şikayet yoluna başvurulduğunu, yapılan takibin haksız ve mesnetsiz olduğunu, derdestlik söz konusu olduğundan alacaklının iki takipten birinden feragat etmemesi halinde mükerrer tahsil söz konusu olacağını savunarak davanın reddini istemişlerdir.
 
 …
@@ -64,6 +68,8 @@ Taraflar arasında akdedilen 30/09/2014 tarihli Genel Kredi Sözleşmesinin 9 . 
 Maddesinde belirlenen temerrüt hallerinden birinin vuku bulması nedeni ile temerrüde düşmesi halinde, Müşteri, temerrüdün doğduğu tarihten itibaren fiili ödemeyi gerçekleştirdiği güne kadar geçecek günler için Banka'ca tespit edilmiş en yüksek kredi faiz oranının yıllık %50 fazlası olarak hesaplanacak oranda temerrüt faizini ...ödeyecektir." şeklinde uygulanacağının düzenlendiği, buna göre davacı banka tarafından 14.09.2018 tarihinden itibaren uygulanan en yüksek cari faiz oranına göre %50,00x1,50= %75,00 üzerinden değil daha düşük %40 oranından temerrüt faizi talep edildiği görülmüştür. Bu hükme göre temerrüt faizi, davacı bankaca temerrüt tarihinde davalı asıl borçluya kullandırılan kredilere uygulanan en yüksek faiz oranının %50 ilavesi olabilecektir.
 
 ## Ankara BAM 22. HD 2026/518 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207210500)
 
 Davalı vekili asıl ve birleşen davaya yönelik sunduğu cevap dilekçesinde özetle; asıl ve birleşen davanın İİK 67.maddesi uyarınca 1 yıllık hak düşürücü süre içinde açılmadığını, sebepsiz zenginleşme kaynaklı davanın çekin ibraz tarihinin geçmesinden sonra hesaplanacak dört yıllık süre içerisinde açılmasının zorunlu olduğunu, asıl davaya konu iki adet çekin keşide tarihinin 30/11/2014 tarihi olduğunu, çeklerin ibraz süresinin 10/12/2014 tarihinde dolacağını, TTK'nın 814/1 maddesi gereğince 10/12/2017 tarihi itibariyle çeklerin zamanaşımına uğradığını ve yine TTK'nın 732/4 maddesi hükmü uyarınca çekin zamanaşımına uğradığı 10/12/2017 tarihinden itibaren bir yıllık dava zamanaşımı sürenin de 10/12/2018 tarihi itibariyle dolduğunu, 07/09/2017 tarihinde yapılan icra takibinin TTK 'nın 750/1 ve 751/1 maddeleri gereğince zamanaşımı süresini kestiğinin kabul edilmesi halinde de yeniden başlayan üç yıllık sürenin 07/09/2020 tarihinde dolacağını ve çekin bu tarihte zamanaşımına uğrayacağını, bir yıllık dava zamanaşımı süresinin de 07/09/2021 tarihinde dolacağını, 10/09/2021 tarihinde açılan davanın zamanaşımı süresinin dolması nedeniyle reddinin gerektiğini, birleşen davaya konu 31/01/2015
 tarihli çekin ibraz süresinin ise 10/02/2015 tarihinde dolduğunu, 10/02/2018 tarihinde çekin zamanaşımına uğradığını, dava zamanaşımı süresinin 10/02/2019 tarihinde sona erdiğini, bu nedenle birleşen davanın da zamanaşımından reddi gerektiğini, 25/06/2015 tarihinde yapılan takibin TTK 'nın 750/1 ve 751/1 maddeleri gereğince zamanaşımı süresini kestiğinin kabul edilmesi halinde de yeniden başlayan üç yıllık sürenin 25/06/2018 tarihinde dolduğunu ve çekin bu tarihte zamanaşımına uğrayacağını, bir yıllık dava zamanaşımı süresinin 25/06/2019 tarihinde dolduğunu, 11/09/2021 tarihinde açılan davanın zamanaşımı süresinin dolması nedeniyle yine reddinin gerektiğini, asıl ve birleşen davaya konu çekler nedeniyle müvekkili şirketin bankalar nezdinde grup şirketi olarak kabul edilen ...
@@ -84,6 +90,8 @@ ilişkin olmamasına göre asıl davaya yönelik davacı ve davalının istinaf 
 
 ## İstanbul BAM 16. HD 2026/505 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201578900)
+
 Davalı Faktoring şirketinin davaya cevap vermemesinin usul kuralları açısından bir yaptırımının bulunması gerektiğini, ispat yükü üzerinde olan Faktoring şirketinin davaya cevap vermeyerek mevzuata uygun hareket ettiğini ispatlayamadığını belirterek, açıklanan ve Mahkemece resen nazara alınacak nedenlerle, yerel Mahkeme kararının kaldırılarak, davanın kabulüne karar verilmesini, yargılama gideri ve vekalet ücretinin davalılara yükletilmesini talep etmiştir.
 
 DELİLLER: İstanbul 22.İcra Müdürlüğünün ... takip sayılı icra dosyası incelendiğinde; takibin davalı Faktoring şirketi tarafından diğer davalılar ve davacı aleyhine davaya konu ... Bankası Adıyaman Şubesi'nin ... seri numaralı, 06/04/2019 keşide tarihli, 20.000,00-TL bedelli çek alacağına istinaden faizler dahil toplam 22.273,70-TL alacağın ticari faizi ile birlikte tahsili için 26/04/2019 tarihinde kambiyo senetlerine özgü icra takibi başlatıldığı anlaşılmıştır.
@@ -93,6 +101,8 @@ DELİLLER: İstanbul 22.İcra Müdürlüğünün ... takip sayılı icra dosyas�
 1-6100 sayılı HMK.'nın 353/1-b-1 maddesi gereğince davacı vekilinin yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2026/471 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200907600)
 
 Davacı vekili dava dilekçesinde özetle; davalılar ile dava dışı takip borçluları aleyhine, .... İcra Müdürlüğü’nün... E. sayılı dosyası nezdinde ilamsız icra takibi başlatıldığını, davalıların takibe haksız itiraz ettiklerini, davalı ... tarafından ticari alışverişten dolayı davacıya takip dayanağı çekin verildiğini, takibe itiraz etmeyen diğer borçluların da çek için kefil olduklarını, çekin ibrazında karşılıksız çıktığını, ancak ödeme hususunda davacının oyalandığını, davacının davalı şirket ve diğer takip borçluları ile devam eden ticari ilişkisi nedeniyle ve ekonomik güçlük içerisinde olduklarını düşünerek çeki takibe koymadığını, ancak davalılar ve takip borçlularının davacının tahsilat yapmasını engellemek amacıyla, keşideci ....
 
@@ -108,11 +118,15 @@ Davacının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi gere
 
 ## İstanbul BAM 13. HD 2026/455 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197892000)
+
 Dava, genel kredi sözleşmesinden kaynaklı alacağın tahsili talebiyle başlatılan icra takibine itiraz üzerine açılan itirazın iptaline ilişkin olup, ilk derece mahkemesi tarafından, davacı bankanın davalılara gönderdiği kat ihtarnamesindeki mehil dolmadan takip başlattığı, takip tarihi itibariyle alacağın henüz muaccel olmadığı gerekçesi ile davanın reddine karar verilmiştir. Somut olayda; davacı banka tarafından davalılara 04/03/2024 tarihli ve ... yevmiye numaralı ihtarname ile; 04/03/2024 tarihinde hesabın kat edildiği, 15.242,63-TL'nakdi alacağın bir gün içerisinde ödenmesi, 30.540,00-TL gayrı nakdi alacağın bir gün içerisinde depo edilmesi gerektiği, aksi taktirde yasal yollara başvurulacağı ihtar edilmiştir. İhtarnamenin davalılara 06.03.2024 tarihinde tebliğ edildiği, tebliğ tarihinden itibaren işlemeye başlayan bir günlük süre dolmaksızın, 05/03/2023 tarihinde davalılar aleyhine ilamsız takip başlatıldığı sabittir.
 Somut olayda, nakdi kredi alacağı; kredi lehdarı şirkete verilen çek karnesinden kullandırılan ve bankaya ibraz edilen çeklerin banka tarafından ödenen sorumluluk bedellerinden kaynaklanmakta olup, alacak hesabın kat edilmesiyle muaccel hale geldiği, kat tarihinden sonra ibraz edilip karşılıkları ödenen çekler bakımından ise, kat tarihi itibariyle henüz muaccel bir nakdi alacağın mevcut olmadığı, temerrüdün gerçekleşmesi için, 6098 Sayılı TBK'nun 117/1 fıkrasıda yer alan ve muaccel bir borcun borçlusunun alacaklının ihtarı ile temerrüde düşeceğini öngören düzenleme karşısında, kat tarihinde muaccel hale gelen borç bakımından temerrüdün henüz gerçekleşmediği, aavacı banka tarafından davalılara gönderilen ihtarnamenin, mahkeme kabulünün aksine bir muacceliyet yahut erteleme ihbarnamesi değil, TBK'nun 117/1 fıkrası ile 6102 Sayılı TTK'nun 18/3 fıkrası kapsamında gönderilmiş bir temerrüt ihtarnamesi olduğu anlaşılmaktadır.
 Temerrüt ihtarname ile verilen bir günlük süre sonunda ve muaccel borç halen ödenmemişse gerçekleşecek, temerrüdün sonucu olarak davacı banka davalılardan, TBK'nun 120 ve TTK'nun 8, 9 ve 10 maddeleri çerçevesinde, temerrüt tarihinden itibaren temerrüt faizi talep edebilecektir. Buna göre; temerrüt ihtarında verilen mehlin dolmasını beklemeksizin takip başlatılmasının sonucu, bu süre dolana dek temerrüt faizi talep edememekten ibaret olup, bu durum muaccel borcu müeccel hale getirmez. Aksi kabul; temerrüt ve muacceliyet kavramları arasındaki farkın ortadan kalkmasına, muaccel bir borcun borçlusuna gönderilen ve mehil içeren, borçluya temerrüdün sonuçları ile karşılaşmaksızın son bir ifa şansı tanınması amacını güden tüm temerrüt ihtarnamelerinin, alacaklının bu yönde açık bir iradesi olmasa dahi, borcun ödenmesinin ertelenmesi, başka değişle yeni bir vade tanınması, muaccel borcun müeccel hale gelmesi sonucu doğurmasına neden olacaktır.
 
 ## Ankara BAM 22. HD 2026/377 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203624900)
 
 Davacı vekili dava dilekçesinde özetle; müvekkil şirketin tekel dükkanı işlettiğini, şirketin müdürünün ve tek yetkilisinin ... olduğunu, bunun dışında davacı şirket tarafından bir başka kişiye verilen herhangi bir yetkinin bulunmadığını, ...'in 11/01/2023 tarihinde muhatabının ...
 
@@ -130,6 +144,8 @@ Eldeki davada davacı şirket tarafından ibraz edilen 23/01/2023 tarihli dava d
 
 ## Ankara BAM 35. HD 2026/332 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199468300)
+
 Davacı vekili dava dilekçesinde; 09.06.2022 tarihinde davalı ...'nin sevk ve idaresinde olup davalı .... A.Ş.'ye ait ve davalı Sigorta şirketine ZMMS poliçesiyle sigortalı olan ... plakalı aracın yaya olan müvekkiline çarpması sonucu yaralanmasına sebep olduğunu belirterek, şimdilik geçici işgöremezlik zararı olarak toplam 1.000,00 TL, manevi zarar sebebiyle 60.000,00 TL tazminatın davalılardan kaza tarihinden itibaren yasal faizi ile tahsilini istemiştir.
 
 Davalı Sigorta Şirketi vekili cevap dilekçesinde; dava konusu uyuşmazlık yönünden zamanaşımı gereçekleştiğini, sigorta şirketine başvuru yapılmadığını, dava konusu kazada kusur dağılımının tespit edilmesi gerektiğini, sigorta şirketinin ancak poliçe limitleri kapsamında sorumlu tutulabileceğini bildirerek, davanın reddini talep etmiştir.
@@ -144,6 +160,8 @@ Faiz başlangıcına gelince, davacının talebi haksız fiil nedeniyle maddi ta
 Davalı ... vekili ve davalı ... Ev Aletleri San. ve Tic. A.Ş. vekilinin istinaf başvurularının Hukuk Muhakemeleri Kanunu'nun 353/1-b.1. maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## Ankara BAM 35. HD 2026/261 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194928800)
 
 Davalı vekili cevap dilekçesinde; kabul anlamına gelmemekle birlikte talep konusu alacağın zamanaşımına uğradığını, sigortaya usule aykırı başvuru yapılarak KTK 97. Maddesi hükmünde öngörülen dava şartının yerine getirilmediğini, kazanın oluşumunda müvekkiline atfedilebilecek herhangi bir kusurun bulunmadığını, ZMSS kapsamında ...
 
@@ -165,6 +183,8 @@ Davacı vekili ve davalı vekilinin yerel mahkeme kararına yönelik istinaf ba�
 
 ## Ankara BAM 21. HD 2026/190 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197098900)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili banka ile dava dışı ... … Ltd. Şti. arasında imzalanan 09.09.2015 ve 10.03.2016 tarihli genel kredi sözleşmeleri uyarınca dava dışı şirkete kredi kullandırıldığını, davalılar ..., ... ve ...’ın müteselsil kefil konumunda olduklarını, sözleşmenin bankaya verdiği yetkiye istinaden kredi hesaplarının 06.02.2019 tarihinde kat edildiğini, 1.078.739,41 TL borç bakiyesi için keşide edilen 04.03.2019 tarihli noter ihtarının tüm borçlulara tebliğ edildiğini, alacağın tahsili için Ankara 20. İcra Müd.
 
 …
@@ -183,9 +203,13 @@ alacak 103.144,91 TL işlemiş akdi + 48.555,53 TL işlemiş temerrüt faizi + 6
 
 ## İstanbul BAM 13. HD 2026/121 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196276600)
+
 Birleşen dava yönünden;Davanın KABULÜ ile, dava konusu ... seri nolu, 30/06/2015 keşide tarihli ve 17.500 TL. tutarlı çek bedelinin dava tarihinden itibaren işleyecek avans faizi ile birlikte davalı ...'dan tahsili ile davacıya verilmesine, …
 
 ## İstanbul BAM 44. HD 2026/95 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190548000)
 
 Davalı vekili cevap dilekçesinde özetle; Davalı aleyhinde açılan davaya karşı yasal süresi içinde usul ve esasa ilişkin itirazları doğrultusunda davanın reddine karar verilmesine, dava eksik harç ile açıldığını, bu nedenle Harçlar Kanunun 30.
 

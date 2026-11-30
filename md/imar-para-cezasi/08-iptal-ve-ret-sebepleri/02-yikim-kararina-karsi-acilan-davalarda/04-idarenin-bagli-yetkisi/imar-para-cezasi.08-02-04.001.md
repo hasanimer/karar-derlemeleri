@@ -40,6 +40,8 @@ Temyize konu ... Bölge İdare Mahkemesi .... İdare Dava Dairesinin ...tarih ve
 
 ## Danıştay 6. D. 2020/7060 E., 2021/674 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/660474900)
+
 …
 
 ... İdare Mahkemesince; korunması gerekli taşınmaz kültür ve tabiat varlıkları ile bunların korunma alanlarında ruhsatsız olarak yapı yapılması halinde bu yapılar ile koruma amaçlı imar planlarında, plana; sitlerde, sit şartlarına aykırı olarak yapı yapıldığının tespit edilmesi halinde, bu yapılar hakkında imar mevzuatına göre işlem yapılması koruma bölge kurulları tarafından ilgili belediyeden, kamu kurum veya kuruluşundan istenebileceği, bu durumda ilgili belediye veya kamu kurum veya kuruluşu tarafından 3194 sayılı İmar Kanununda belirtilen usule göre işlem yapılacağı anlaşılmaktadır.
@@ -59,6 +61,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin ... İda
 
 ## Yargıtay 6. HD 2025/4515 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200776300)
+
 Yapı kayıt belgesi alan gecekondu sahipleri, Hazine ve belediye arazilerini doğrudan satın alma imkanına kavuşmuştur. O kadarki yapı kayıt belgesi sahibinin istemesi halinde; “bağlı yetki” nedeniyle idare taşınmazı satmaktan imtina edemeyecektir. (3194 s.K. geçici m.16/6).
 
 …
@@ -66,6 +70,8 @@ Yapı kayıt belgesi alan gecekondu sahipleri, Hazine ve belediye arazilerini do
 Bu nedenle iskân ruhsatı alınamaması halinde, iskan ruhsatı yerine alınan yapı kayıt belgesi dikkate alınarak; yapının,iskan ruhsatına sahip olması ile yapı kayıt belgesine sahip olması arasında piyasada bir değer düşüklüğü varsa bu değer bilirkişiye tespit ettirilerek ve depo ettirilmek suretiyle sözleşmenin geçerli ve ifanın yerine getirildiği kabul edilerek sözleşmenin feshine dair asıl ve birleşen davanın reddine karar verilmesi gerekçesiyle kararın bozulması ve bu gerekçeyle karar düzeltme talebinin kabulü gerekirken …
 
 ## Yargıtay 6. HD 2025/3761 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192314400)
 
 Mahkemece davanın kısmen kabulüne karar verilmiş, Dairece bu karar bozulmuştur.
 

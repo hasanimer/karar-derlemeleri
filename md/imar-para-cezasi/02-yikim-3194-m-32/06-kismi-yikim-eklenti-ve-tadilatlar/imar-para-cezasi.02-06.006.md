@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2024/412 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1077208100)
+
 Davacı vekili dava dilekçesinde; müvekkili adına kayıtlı 9181 ada 6 sayılı parselde ruhsatlı, imara ve kat mülkiyetine uygun vaziyette inşaat yapılması için müvekkili ile davalı yüklenici ...'in 27.05.1996 tarihli arsa payı karşılığı inşaat sözleşmesi düzenlediğini, aynı şekilde komşu 7 ve 8 sayılı parsel malikleri ... ve ... ile de davalı ... ve dava dışı ... arasında arsa payı karşılığı inşaat sözleşmesi düzenlendiğini, ancak yüklenicilerin her üç parseli de kapsar şekilde taşınmazlar üzerinde sözleşmeye ve belediye imar planına aykırı biçimde ruhsatsız ve kaçak olarak bina inşa ettiklerini, müvekkilinin inşaatın kaçak yapıldığını öğrenince belediyeye başvurduğunu, belediye tarafından inşaatın mühürlendiğini, para cezası ve yıkım kararı verildiğini, ancak yıkım kararının uygulanmadığını, bunun üzerine müvekkilinin yüklenici aleyhine Şişli 5.
 
 …
@@ -34,6 +36,8 @@ Asıl davada davalılar ..., . birleşen İstanbul 18. Asliye Hukuk Mahkemesinin
 
 ## Yargıtay 12. CD 2025/6012 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170571200)
+
 İlk Derece Mahkemesince sanık hakkında izinsiz kazı yapmak suçundan, 5271 sayılı CMK'nın 223/2-e maddesi uyarınca beraat; haber verme sorumluluğuna aykırı hareket etme suçundan, 2863 sayılı Kanunun 67/1, 5237 sayılı TCK'nın 62, 51/1-3. maddeleri uyarınca 5 ay hapis cezası ile cezalandırılmasına, hapis cezasının ertelenmesine karar verilmiş, Bölge Adliye Mahkemesince katılan vekilinin, sanığın ve o yer Cumhuriyet savcısının istinaf başvurularının kabulü ile duruşmalı yapılan inceleme neticesinde İlk Derece Mahkemesi kararının kaldırılması ile sanık hakkında 2863 sayılı Kanunun 74/1-1. cümle, 5237 sayılı TCK'nın 62, 53. maddeleri uyarınca 1 yıl 1 ay 10 gün hapis cezası ile cezalandırılmasına ve hak yoksunluklarının uygulanmasına karar verilmiş, Yargıtay Cumhuriyet Başsavcılığınca tanzim olunan temyiz isteminin esastan reddi ile hükmün onanması görüşünü içerir tebliğname ile dava dosyası Dairemize tevdi edilmiştir.
 
 …
@@ -45,6 +49,8 @@ Sanığın farklı zamanlarda yaptığı izinsiz kazılar sonunda eserleri buldu
 Hukuka aykırı olup, açıklanan nedenlerle sanığın temyiz istemleri yerinde görüldüğünden İzmir Bölge Adliye Mahkemesi 6. Ceza Dairesi kararının 5271 sayılı CMK'nın 302/2. maddesi gereği, Tebliğname’ye aykırı olarak, oy birliğiyle BOZULMASINA …
 
 ## Yargıtay 7. HD 2025/3253 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1165710900)
 
 Davalı ...; dava konusu taşınmazdaki hissesini sattığını belirterek, davanın reddini savunmuştur.
 
@@ -61,6 +67,8 @@ Kural olarak enerji güvenlik nakil hattının güvenlik mesafesini aşan kısm�
 Temyiz olunan Mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 7. HD 2023/6406 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109078500)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; asıl davada ecrimisil talebi yönünden hüküm kurulmasına yer olmadığına, asıl ve birleştirilen davalarda el atmanın önlenmesi ve kâl taleplerinin kabulüne karar verilmiştir.
 
@@ -84,6 +92,8 @@ Davalılardan İlyas'ın temyiz itirazlarının kabulü ile hükmün BOZULMASINA
 
 ## Yargıtay 18. CD 2020/8227 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/593798200)
+
 5237 sayılı TCK'nın 184. maddesinde, yapı ruhsatiyesi almadan veya ruhsata aykırı olarak bina yapmak ve yaptırmak suç olarak düzenlenmiş, bina kavramı ise 3194 sayılı İmar Kanunu'nun 5. maddesinde tanımlanmıştır.
 
 2960 sayılı Boğaziçi Kanunu'nun 13/d maddesinde, yapılarda kullanma izni verildikten sonra imar mevzuatına aykırı olarak yapılan değişiklik ve eklentiler, yıkılması gereken yapılar olarak tespit edilmiştir. Aynı Yasanın 18. maddesi ise anılan maddeye göre yıkılması gereken yapıların sahipleri hakkında hapis cezası öngörülmüştür.
@@ -93,6 +103,8 @@ Davalılardan İlyas'ın temyiz itirazlarının kabulü ile hükmün BOZULMASINA
 Kanuna aykırı ve katılan ... vekilinin temyiz nedenleri yerinde görüldüğünden, tebliğnameye aykırı olarak, HÜKÜMLERİN BOZULMASINA …
 
 ## Yargıtay 14. HD 2018/4622 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/441901200)
 
 Mahkemece, işbu dosya ile birleştirilen 2012/315 Esas sayılı dosya bakımından davanın kabulü ile 6823 parsel sayılı taşınmazın fenbilirkişi...tarafından düzenlenen 05.03.2014 tarihli bilirkişi raporu ve ekli krokisinde gösterildiği üzere, yatay ve düşeyden müdahalesinin önlenmesine, müdahaleli kısımların yıkılmasına, yıkım giderlerinin davalı tarafça karşılanmasına 06.07.2015 tarihinde karar verilmiştir.
 
@@ -105,6 +117,8 @@ Yukarıda özetlenen birinci keşif sonucu düzenlenen bilirkişi raporlarında 
 SONUÇ: Yukarıda açıklanan nedenlerle davalı ...'ın temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 15. HD 2018/3723 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/445592600)
 
 Mahkemece alınan bilirkişi raporuna göre; yapının çekme mesafelerinin mimari projeye aykırı olduğu, projede otopark olarak belirlenen alanın havuz yapıldığı, belediye cevabına göre; yapının mevcut haliyle yapı kullanma belgesi düzenlenmesinin mümkün olmadığı anlaşıldığından, yapının ekonomik değerinin bulunmadığı gibi, edimini ifa etmeyen yüklenicinin tapu iptâli tescil isteyemeyeceği gerekçeleriyle davanın kabulüne birleşen davanın reddine karar verilmiştir.
 
@@ -120,6 +134,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle; kararın temyiz eden davalı-birleşen
 
 ## Yargıtay 15. HD 2018/2452 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/428464300)
+
 Bunların yanında tadilat (revizyon) projesine göre yapılıp sonradan yıkılan veya yapımı engellenen tesis ve yapılarla ilgili kira kaybı istemi yönünden de; yukarıda açıklandığı üzere davalı iş sahibince tadilat projesinin ön onayının yapıldığı kesin onayının ise yapılmadığı belirtilerek kesin onay ile tadilat projesine ilişkin protokol ve sözleşme yapılıncaya kadar inşaat ve imalâtlara başlanılmaması yükleniciden istenmiştir. Bu tesis ve binalar bakımından yapı ruhsatı verilmediği gibi belediye yazıları ve dosya kapsamından yapı ruhsatı verilmesi imkanı da olmadığı anlaşıldığından yüklenici yaptırılmayan ya da yapılan ve fakat davalı iş sahibince yıktırılan tadilat projesindeki ilave tesislerle ilgili davacı kazanç ve kira geliri istemekte de haklı değildir. Bilirkişi raporunda yıkılan ve yapılmayan ünitelerin “Benzer yerlerin olabilir kira getirileri araştırması yapılarak” sözleşme tarihi ile dava tarihi arasındaki 7 yıllık kira kaybı olarak 5.565.000,00 TL’nin hesaplanması ve mahkemece bu tutarın hüküm altına alınması doğru olmamıştır.
 Diğer yandan hükme esas alınan bilirkişi raporunda davacının yap-işlet-devret nitelikli sözleşme eki proje uyarınca yaptığı tesisleri alt kiracılara kiraya vermesi nedeniyle 2004 yılında elde ettiği kira geliri esas alınarak dava tarihine kadar TEFE artış oranlarına göre elde etmesi gereken kira gelirleri hesaplanıp, bu miktardan davacının ticari defterleri üzerinde yapılan inceleme sonucunda dava tarihine kadar fiilen alt kiracılarından tahsil ettiği kira gelirlerinin mahsubu sonucu davacının 3.396.833,75 TL kira geliri kaybı olduğu belirlenmiş ise de bu hesaplamanın da sözleşmesel ve yasal bir dayanağı bulunmadığından belirlenen miktarın davalıdan tahsiline karar verilmesi de hatalı olmuştur. Bu durum karşısında davacının kira kaybı taleplerinin de reddi gerekir.
 
@@ -128,6 +144,8 @@ Diğer yandan hükme esas alınan bilirkişi raporunda davacının yap-işlet-de
 SONUÇ: Yukarıda açıklanan nedenlerle kararın temyiz eden davalı iş sahibi yararına BOZULMASINA …
 
 ## Yargıtay 1. HD 2016/11385 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/395908800)
 
 Mahkemece,asıl dava ile birleştirilen davanın kabulü ile; dava konusu taşınmaza yönelik ...’ın müdahalesinin menine,yasal şartları oluşmayan ecrimisil talebini içerir davalarının reddine,20.396.25 TL faydalı ve zaruri masraf alacağının ...’a ödenmesinden sonra ...’ın taşınmadan tahliyesine,...’ın birleşen davasının kabulü ile toplam 20.395.25 TL zaruri ve faydalı masraf alacağının birleşen davanın dava tarihi olan 13/06/2013 tarihinden itibaren işleyecek yasal faizi ile tapu kaydındaki paylarına göre birleşen davanın davalılarından tahsili ile birleşen davanın davacısı ...’a verilmesine karar verilmiştir.
 
@@ -138,6 +156,8 @@ Bu durumda öncelikle mevcut yapının ruhsatının bulunup bulunmadığının,b
 Davacıların temyiz itirazları açıklanan nedenle yerindedir.Kabulü ile, hükmün (6100 sayılı Yasanın geçici 3.maddesi yollaması ile) 1086 sayılı HUMK'un 428.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 1. HD 2016/2140 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/214301200)
 
 Dava, imar parseline elatmanın önlenmesi, yıkım ve ecrimisil isteklerine ilişkindir.
 
@@ -153,6 +173,8 @@ Davalının temyiz itirazları yerindedir. Kabulü ile hükmün açıklanan nede
 
 ## Yargıtay 18. CD 2015/12531 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/178988000)
+
 Kahramanmaraş Cumhuriyet Başsavcılığının 24.04.2012 tarihli iddianamesiyle, sanık hakkında, apartmanın kazan dairesi ve sığınak kısmının daireye dönüştürülmesi, ticari büroya ara katlar atılması, fuel oil kazanı kullanılması, binaya giriş sağlayan köprünün yıkılacak derecede kötü olması ve isnat duvarının olmaması nedenleriyle imar kirliliğine neden olmak suçundan cezalandırılması istemiyle kamu davası açıldığı, yargılama neticesinde mahkeme tarafından, ruhsata aykırı olduğu iddia edilen kısımların sanık ... tarafından eski hale getirilmesi nedeniyle TCK'nın 184/5. maddesi uyarınca düşme kararı verildiği görülmüş ise de, bu karara dayanak yapılan 08.05.2013 tarihli bilirkişi raporunda, ticari büroya atılan ara katların eski hale getirildiğine dair bir bilgiye yer verilmemesi karşısında, suça konu ara katların eski hale getirilip getirilmediği, getirilmemiş ise, bu imalatların 3191 sayılı İmar Kanununun 5. maddesi uyarınca bina tanımına uyup uymadığı, apartmanın taşıyıcı sistemini etkileyip etkilemediği, alan artışı sağlayıp sağlamadığı ile sanığın savunması da dikkate alınarak, imalatların yapım tarihi konularında bilirkişiden ek rapor alınarak, sonucuna göre sanığın hukuki
 durumunun belirlenmesi gerektiği gözetilmeksizin, eksik araştırma ve yetersiz gerekçe ile karar verilmesi, …
 
@@ -160,12 +182,16 @@ Kanuna aykırı ve katılan ... vekilinin temyiz nedenleri yerinde görüldüğ�
 
 ## Yargıtay 12. CD 2015/3535 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/178752600)
+
 Belediye görevlilerince 28/08/2007 tarihinde gerçekleştirilen kısmi yıkım ve çelik profil katın yıkıldığını tespit eden ... 5.
 Asliye Ceza Mahkemesi dosyasında mevcut 21/09/2008 tarihli bilirkişi raporu sonrası taşınmazın, 15/07/2011 tarihli keşifte gözlemlenen hale getirildiği, izin alınmaksızın yapılan kat ilavesinin eski esere zarar verdiğinin 04/08/2011 tarihli bilirkişi raporu ile belirlendiği, böylece, “korunması gerekli taşınmaz kültür varlığının zarar görmesine kasten sebebiyet vermek” suçunun tüm unsurları ile oluştuğu, bununla birlikte, tescilli taşınmaza ilişkin proje onay sürecinin de devam ettiğinin gerek savunmadan gerekse dosyaya ibraz edilen belgelerden anlaşıldığı görülmekle; suça konu eski eser binaya yönelik olarak kurul tarafından onaylanmış bir uygulama projesi bulunup bulunmadığı araştırılarak, var ise taşınmazın mevcut halinin proje ve eski eserin özgün durumu ile uyumlu olup olmadığının tespiti, onaylı bir proje söz konusu değil ise, sanığın yukarıda sözü edilen suç nedeniyle mahkumiyetine karar verilmesi gerektiği gözetilmeksizin, eksik araştırmaya dayanılarak, karar tarihi itibariyle yürürlükte olan kanun maddesinin Anayasa Mahkemesince iptal edildiği gerekçesiyle beraate dair hüküm tesisi, …
 
 Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince beraate ilişkin hükmün isteme uygun olarak BOZULMASINA …
 
 ## Yargıtay 23. HD 2014/2845 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/112631100)
 
 Davacı arsa sahibi vekili, taraflar arasında imzalanan arsa payı karşılığı inşaat sözleşmesi gereğince, davalı yüklenici şirketin imara aykırı inşaat yaptığını ve davacıya kalması gereken daireyi başkasına kullandırdığını ileri sürerek, mevcut binaya iskân alınıp alınamayacağının tespitini, alınamayacaksa binanın kal'ini, masrafın davalılardan şirket ve yetkilisinden tahsilini, tadilat ile ruhsat alınabilecekse, bunun için gereken işlemlerin ve kat irtifakı kurulması işleminin yaptırılmasını, davacıya ait dairelerin tescili ve teslimini, bunlar için gereken masrafların davalılardan şirket ve yetkilisinden tahsilini; birleşen davalarda, dairelerin teslim edilmemesi nedeniyle oluşan kira (gecikme) tazminatının tahsilini; davalı şirket vekili karşı davalarda, sözleşmenin ifasının imkansız hale geldiğini ve mevcut haliyle kat irtifakının kurulamayacağını ileri sürerek, sözleşmenin feshini ve arsa sahibine ödenecek bedel karşılığında taşınmazın tapu kaydının iptali ile karşı davacı şirket adına tescilini talep ve dava etmişlerdir.
 
@@ -181,6 +207,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı-karşı d
 
 ## Yargıtay 4. CD 2013/17891 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/971559100)
+
 Yapı tatil tutanağında iki dükkan arasındaki duvarların yıkılarak tek bir dükkan haline getirildiğinin açıklanması karşısında, uzman bilirkişi ile birlikte yerinde keşif yapılarak, bu tadilatın binanın taşıyıcı sistemini etkileyip etkilemediği, 3194 sayılı İmar Kanunu’nun 5. maddesindeki bina tanımına uygun bir alan artışı sağlayıp sağlamadığı, idari para cezasını gerektirir projeye aykırı bina içi tadilat niteliğinde olup olmadığı konularında bilirkişi raporu alınarak, sonucuna göre sanıkların hukuki durumunun belirlenmesi gerektiği gözetilmeksizin, eksik araştırma ve yetersiz gerekçe ile mahkumiyet kararı verilmesi, …
 
 …
@@ -188,6 +216,8 @@ Yapı tatil tutanağında iki dükkan arasındaki duvarların yıkılarak tek bi
 Kanuna aykırı, sanık ... müdafii ve sanık ...’ın temyiz nedenleri ile tebliğnamedeki düşünce yerinde görüldüğünden HÜKÜMLERİN BOZULMASINA …
 
 ## Yargıtay 3. HD 2013/12669 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/242392300)
 
 Davacı vekili dilekçesinde; müvekkilinin 2007 yılında ... yıl süre ile davalı belediyeye ait kahvehaneyi kiraladığını, sonrasında dönemin belediye başkanının bilgisi dahilinde müvekkilinin ek bina yaparak kahvehaneyi büyüttüğünü, ayrıca kapı, pencere, duvar ve tavanda tadilat yaptırdığını, tüm bu imalatlar için müvekkili tarafından ....000 TL harcanmasına rağmen davalı belediyenin gönderdiği ihtar nedeniyle kahvehanenin tahliye edildiğini ileri sürerek; fazlaya ilişkin hak saklı kalmak üzere şimdilik ....000 TL nin tadilat ve yapım tarihinden itibaren işleyecek faizi ile tahsilini talep etmiştir.
 
@@ -205,17 +235,23 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 4. CD 2013/1457 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/974931600)
+
 Sabıkaları bulunmayan sanıklara yükletilen kendilerine ait arsa üzerindeki binaya ruhsatsız ilave balkon yapmak suretiyle imar kirliliğine neden olma suçunun kişilere ve kamu idaresine karşı doğrudan maddi bir zarara yol açmaması ve ruhsatsız yapının yıkılarak eski hale getirilmesinin ise ancak TCK’nın 184/5. maddesinde öngörülen etkin pişmanlık hükmünün uygulanması bakımından gözetilebilmesi karşısında, sanıklar hakkında CMK'nın 231. maddesinde düzenlenen hükmün açıklanmasının geri bırakılması koşullarının bu doğrultuda değerlendirilmesi gerekirken, suçtan kaynaklanan zararın giderilmediği, suça konu yapıyı yıkmadığı, ruhsat almadığı biçimindeki yasal olmayan gerekçeyle CMK'nın 231. maddesinde düzenlenen hükmün açıklanmasının geri bırakılması hükümlerinin uygulanmaması, …
 
 Yasaya aykırı ve sanıklar ..., ... müdafiinin temyiz nedenleri yerinde görüldüğünden tebliğnamedeki onama düşüncesinin reddiyle HÜKÜMLERİN BOZULMASINA …
 
 ## Yargıtay 4. CD 2012/22782 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/979764000)
+
 Sanığa yüklenen kendi binası üzerine ruhsatsız ilave çatı katı yapmak suretiyle imar kirliliğine neden olma suçunda kişilere ve kamu idaresine karşı doğrudan maddi bir zarara yol açılmadığı, ruhsatsız yapının yıkılarak eski hale getirmenin ise TCK’nın 184/5. maddesinde öngörülen etkin pişmanlık nedeniyle davanın düşürülmesi kapsamında değerlendirilmesi gerektiği gözetilmeden, silinme koşulları oluşmuş sabıkası olan sanık hakkında “inşaatı yıkarak eski hale getirmediği ve kamunun zararını gidermediği” biçimindeki yasal olmayan gerekçeyle hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi, …
 
 Yasaya aykırı ve sanık ... müdafiinin temyiz nedenleri ile tebliğnamedeki düşünce yerinde görüldüğünden HÜKMÜN BOZULMASINA …
 
 ## Yargıtay 1. HD 2007/7999 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/78247400)
 
 Davacı, davalılar adına kayıtlı .parsel sayılı taşınmazın 40 m2’lik kısmının devletin hüküm ve tasarrufu altındaki yerlerden olan kıyı kenar çizgisi içinde kaldığını, özel mülkiyete konu olamayacağını ileri sürüp bu kısmın tapu kaydının iptalini istemiştir.
 

@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2024/2115 E., 2024/3639 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1086695800)
+
 Davanın reddi yolundaki İdare Mahkemesi kararının bozulmasına ilişkin Danıştay Altıncı Dairesinin 22/04/2009 tarihli, E:2008/11977, K:2009/4536 sayılı kararına uyularak, dava konusu işlemin iptali yolunda verilen .... İdare Mahkemesinin ... tarihli, E:..., K:... sayılı kararının bozulmasına ilişkin Danıştay Altıncı Dairesinin 22/10/2013 tarihli, E:2012/3684, K:2013/6002 sayılı kararına uyularak davanın reddi yolunda .... İdare Mahkemesince verilen ... tarihli, E:..., K:... sayılı kararın, Danıştay Altıncı Dairesinin 18/10/2017 tarihli, E:2016/10616, K:2017/7849 sayılı kararıyla onanması ve bu karara yönelik karar düzeltme isteminin Danıştay Altıncı Dairesinin 13/11/2018 tarih ve E:2018/2593, K:2018/9132 sayılı kararıyla reddine karar verilmesi üzerine davacı tarafından Anayasa Mahkemesine yapılan bireysel başvuru neticesinde, Anayasa Mahkemesince 10/11/2022 tarih ve 2019/1255 başvuru numaralı kararla davacının Anayasa'nın 35. maddesinde yer alan mülkiyet hakkının ihlal edildiğine ve ihlalin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere dosyanın Mahkemesine gönderilmesine karar verilmesi üzerine yeniden yapılan yargılama neticesinde ....
 İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda, kamulaştırma işleminin tesis edildiği tarihte 2942 sayılı Kanunun 6. maddesi gereğince zorunlu kılınan kamu yararı kararının veya uygulama imar planının bulunmadığı, dolayısıyla anılan işlemin hukuki dayanaktan yoksun olduğu ve bu sebeple mevzuata ve hukuka aykırı şekilde tesis edildiği sonucuna ulaşılmıştır.
 
@@ -39,6 +41,8 @@ Bu durumda, dava konusu kamulaştırma işleminin, kamu yararı kararına dayal�
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin …
 
 ## Danıştay 6. D. 2023/5983 E., 2024/3577 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1087360300)
 
 …
 
@@ -60,6 +64,8 @@ Konusu kalmayan dava hakkında karar verilmesine yer olmadığına ilişkin Mahk
 
 ## Danıştay 6. D. 2023/6451 E., 2024/3565 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1072349500)
+
 Mülkiyeti kendisine ait, Trabzon ili, Çaykara ilçesi, ... mahallesi, … ada, … parsel sayılı taşınmaz 2014 yılında kabul edilen 1/1000 ölçekli uygulama imar planında yolda kaldığından bu plana dayanılarak 19.08.2015 tarihinde kabul edilen parselasyonda pasife alındığı ve kendisine yeni oluşturulan … ada, … sayılı parselden hisse verildiği, ancak daha sonra söz konusu 1/1000 ölçekli uygulama imar planının iptali istemiyle açılan davanın reddi yolunda … İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı karara karşı yapılan istinaf başvurusunun … Bölge İdare Mahkemesi ...
 İdari Dava Dairesi'nin … tarih ve E:…, K:… sayılı kararıyla kabulüne, mahkeme kararının kaldırılmasına ve dava konusu işlemin iptaline karar verilmesi üzerine bu plana dayanılarak kabul edilen parselasyonun da Çaykara Belediye Encümeni'nin … tarih ve … sayılı kararı ile iptaline karar verildiği, iptal kararına rağmen Çaykara Belediye Başkanlığınca geri dönüş cetvelleri hazırlanarak Tapu Müdürlüğü'ne bildirilmediğinden Tapu Kadastro Genel Müdürlüğü TAKPAS sisteminde yeni ada ve parsel numaralarının açık, … ada, … parsel sayılı taşınmazın ise pasif göründüğü, bu aşamada esasen uyuşmazlık konusu … ada, … ve … sayılı parsellerin mevcutta var olmadığı, dava konusu kamulaştırma işlemlerinin uygulanması halinde ileride ilgili tapu maliklerinin zarar göreceği belirtilerek dava konusu işlemin iptaline karar verilmesi istenilmektedir.
 
@@ -72,6 +78,8 @@ Acelelik halinin ve olağan kamulaştırma usulünden ayrılmasını gerektiren 
 Dava konusu, Trabzon ili, Çaykara ilçesi, Uzungöl/Yenimahalle mahallesi, Gölbaşı mevki sınırları içerisinde bulunan … ada, … ve … parsel sayılı taşınmazların "Millet Bahçesi Projesi" kapsamında değerlendirilmek üzere, 2942 sayılı Kamulaştırma Kanununun 27. maddesi gereğince acele kamulaştırılmasına ilişkin 29.07.2023 tarih ve 32263 sayılı Resmi Gazete'de yayımlanan 28.07.2023 tarih ve 7430 sayılı Cumhurbaşkanlığı kararının İPTALİNE …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2024/725 E., 2024/3369 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197115900)
 
 …
 
@@ -87,6 +95,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin ... İdare Mahkemesi 
 
 ## Danıştay 6. D. 2020/5082 E., 2024/2891 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1091728800)
+
 Davanın süresinde açılmadığı, davacının dava açma ehliyetinin bulunmadığı, dava konusu Yönetmelik hükümlerinin aşağıda ayrıntısı verilen savunmalarla hukuka aykırılık bulunmadığı ileri sürülerek davanın reddi gerektiği savunulmaktadır.
 
 …
@@ -100,6 +110,8 @@ geçmesi gereken beş yıllık sürenin yeniden başlamasının söz konusu oldu
 Dava konusu yönetmeliğin 9.maddesinin 2.fıkrasında yer alan "10/7/2019 tarihinden önce yapılmış imar planlarında 10/7/2019 tarihinden itibaren 5 yıl içerisinde;" ibaresi dışındaki kısımlar yönünden DAVANIN REDDİNE …
 
 ## Danıştay 6. D. 2020/5904 E., 2024/2887 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129591100)
 
 Dava konusu Yönetmelik hükümlerinde, aşağıda ayrıntısı yazılı nedenlerle hukuka uyarlık bulunmadığı ileri sürülerek anılan hükümlerin iptaline karar verilmesi, 3194 sayılı İmar Kanununun Anayasa'ya aykırı olan hükümlerinin iptali için Anayasa Mahkemesine başvurulması gerektiği ileri sürülmektedir.
 
@@ -118,12 +130,16 @@ hükmün Anayasa Mahkemesi'ne gönderilmesi gerektiği düşünülmektedir.
 
 ## Danıştay 13. D. 2023/2915 E., 2024/1361 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107263000)
+
 Öncelikle usule ilişkin olarak, davacıların ÖYK kararının bir bütün hâlinde iptalini istemesinde ne tür bir hukukî menfaatinin bulunduğunun anlaşılamadığından, hukukî menfaat yokluğu nedeniyle davanın ehliyet yönünden reddi; davanın ÖYK kararının Resmî Gazete'de yayım tarihinden 5 yıl sonra açıldığı, davanın süresi içinde açılıp açılmadığının araştırılarak, süresinde açılmamış ise süre aşımı yönünden reddi gerektiği ileri sürülmüştür.
 
 Esasa ilişkin olarak ise, taşınmazın 4046 sayılı Özelleştirme Uygulamaları Hakkında Kanun'un 1. maddesi kapsamında Hazine taşınmazlarının değerlendirilmesi çerçevesinde özelleştirme kapsam ve programına alındığı, 06/04/2022 tarihinde gerçekleştirilen ihalenin en yüksek teklifi veren şirket üzerinde bırakılarak Cumhurbaşkanınca onaylandığı, temel amaçlarından bir olan "ekonomide verimliliği artırmak" ilkesi çerçevesinde uzun yıllardır başarıyla gerçekleştirilen özelleştirme uygulamalarının sadece kamu finansman yükünü artıran kamu iktisadi teşebbüslerinin özelleştirilmesi olarak düşünülmemesi gerektiği, ülkemizin muhtelif yerlerinde atıl vaziyette birçok gayrimenkul bulunduğu, gayrimenkullerin ekonomiye dahil edilmesiyle ekonomide verimlilik artışının sağlanacağı, dolayısıyla yapılan uygulamalar ile 4046 sayılı Kanun'da belirlenen "ekonomide verimlilik artışı ve kamu giderlerinde azalma sağlamak" ve "Hazineye ait taşınmazları değerlendirmek suretiyle kamuya gelir elde etmek" amaçları gözetildiğinden, dava konusu kararın hukuka uygun olduğu, kamu yararı gözetilerek tesis edildiği, kararda imar planına yönelik bir düzenleme yapılmadığı, sonradan taşınmaza ilişkin imar planı
 değişikliği yapıldığı, 2019 tarihli plan değişikliklerinin yargı kararıyla iptaline karar verildiği, yeniden hazırlanan 2023 tarihli plan değişikliklerine karşı dava açıldığı ve henüz derdest olduğu, dava konusu kararın hukuka uygun olduğu savunulmuştur.
 
 ## Danıştay İdare Dava Daireleri Kurulu 2024/771 E., 2024/1221 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1075393500)
 
 Dosyanın, 1/100.000 ölçekli Aydın-Muğla-Denizli Planlama Bölgesi Çevre Düzeni Planı hükümlerinin ve bilirkişi raporunun birlikte incelenmesinden; özel kanunlara tabi olan alanlarda, çevre düzeni planında, yeni kullanım kararları getirilmeyip mevcut arazi kullanımlarının gösterildiği, resmi kurumlarca verilmiş ve bu plana altlık teşkil eden kurum görüşlerinin, ulusal mevzuat ve taraf olunan uluslararası sözleşmeler ile koruma altına alınarak koruma statüsü kazandırılmış alanların, ekolojik değeri olan hassas alanların, orman alanlarının ve tarım alanlarının işlendiği, uyuşmazlık konusu alanın da özel nitelikleri haiz bir statüde olduğu, zira alanın tamamının "kültür ve turizm koruma ve gelişim bölgesi/turizm merkezi" ve "önemli doğa alanı" taramasında gösterildiği, aynı zamanda büyük kısmının "çayır, mera ve tarım arazisi", çok küçük bir kısmının ise "kentsel yerleşik alan" kullanımlarına ayrıldığı, canlı türlerinin sağlıklı topluluklar oluşturmaları ve yaşam döngülerini devam ettirmeleri için korunması gereken bir coğrafyanın parçası niteliğindeki özel önem taşıyan alanın, belirtilen niteliğine, plan değişikliği ile son verilerek "turizm tesis alanı" kullanımı getirildiği, dava
 konusu işleme ilişkin plan açıklama raporuna bakıldığında ise, koruma-kullanma dengesi açısından, alanın bu özelliklerine ilişkin hiçbir değerlendirme yapılmadığı gibi mevzuatın öngördüğü nesnel bir analiz ve sentez çalışması yapılmadan dava konusu işlemin tesis edildiği, çevre düzeni planının 8.9.2.2 sayılı plan notu uyarınca, önemli doğa alanı olarak belirlenen alan açısından Orman ve Su İşleri Bakanlığı Doğa Koruma ve Milli Parklar Genel Müdürlüğünün görüşünün alınması zorunlu olduğu halde, anılan Müdürlüğün görüşünün alınmadığı, yine, İmar Kanunu'nun Ek-3. maddesi uyarınca, görüşünün alınması zorunlu olan, alanda plan onaylama yetkisine sahip Kültür ve Turizm Bakanlığı tarafından da plan değişikliklerinin uygun görülmediği, diğer yandan, deniz kenarında yer alan taşınmazlar açısından, çevre düzeni planı plan hükümlerinde, deniz ve yat turizminin güçlendirilmesi ve desteklenmesi amacı ile kıyıların, mevcut yapılaşmalar ve alt ölçekli imar planları ile verilmiş haklar dışında yeni yapılaşmaya açılmaması ve kıyıların doğal yapısının korunarak kamu yararına kullanılmasının sağlanması ilkesi kabul edilmiş iken, bu hususlar dikkate alınmaksızın yapılaşmaya açıldığı, yine çayır/mera
@@ -134,6 +150,8 @@ ve tarım alanı kullanımları açısından ilgili kurum görüşlerinin alınm
 Daire kararının redde ilişkin kısmının BOZULMASINA …
 
 ## Danıştay 6. D. 2022/4908 E., 2024/1080 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1052429900)
 
 …
 
@@ -157,6 +175,8 @@ Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile an�
 
 ## Danıştay 6. D. 2020/1885 E., 2024/1076 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1051156900)
+
 …
 
 …
@@ -173,6 +193,8 @@ Kamu yararı amacıyla özel orman sahiplerinin tasarruf hakları Anayasanın 16
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi … İdari Dava Dairesinin … tarih ve E:…
 
 ## Danıştay 6. D. 2023/2718 E., 2024/841 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1054942000)
 
 …
 
@@ -192,6 +214,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay İdare Dava Daireleri Kurulu 2022/144 E., 2024/693 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1124443500)
+
 Filyos Vadisinin doğal özellikleri ve taşkın riski nedenleriyle yapılaşma dışı bırakılması gereken kısmının davaya konu çevre düzeni planı değişikliğiyle endüstri bölgesi olarak planlanması ve böylece doğal çevrenin yapılı çevreye dönüştürülmesinin şehircilik ilkelerine, planlama esaslarına, kamu yararı ilkesine ve anılan Danıştay kararına aykırılık taşıdığı, …
 
 …
@@ -199,6 +223,8 @@ Filyos Vadisinin doğal özellikleri ve taşkın riski nedenleriyle yapılaşma 
 Davanın yukarıda özetlenen gerekçeyle kısmen reddi, kısmen dava konusu işlemin iptalin yolunda verilen Danıştay Altıncı Dairesinin temyize konu 28/09/2021 tarih ve E:2017/691, K:2021/10175 sayılı kararının ONANMASINA …
 
 ## Danıştay 6. D. 2023/1765 E., 2024/593 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1052402100)
 
 Temyize konu kararda; dosyanın ve yerinde yaptırılan keşif ve bilirkişi incelemesi sonucu düzenlenen raporun birlikte değerlendirilmesinden, dava konusu taşınmazın bulunduğu alanın ve çevresinin geçmişten gelen tarihi dokunun bir sonucu olarak, kendine özgü bir geleneksel kentsel mekan kavramına giren mahalle, geniş meydan olgusuna uymayan yapıya sahip olduğu, dava konusu işlemle fiilen var olan bir meydanın daha fazla genişletildiği, bölgenin tarihi yapısı dikkate alındığında geleneksel dokunun bozulacağı, kendi kimliğinden uzaklaştıracak bir etki yaratacağı, taşınmazın mülkiyetinin vakıf adına kayıtlı olduğu, getirilen kullanım kararlarının vakıflar mevzuatına uygun olmadığı gerekçesiyle dava konusu planın planlama tekniklerine, şehircilik ilkelerine, kamu yararına ve mevzuata uygun olmadığı sonucuna varılmıştır.
 
@@ -215,6 +241,8 @@ Bu durumda, tarihi ve kültürel miras sayılan varlıkların sürdürülebilirl
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize konu …İdare Mahkemesinin …tarih ve E:…
 
 ## Danıştay 6. D. 2022/2223 E., 2023/9488 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043558700)
 
 …
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2019/17892 E., 2021/3796 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/668125700)
+
 Aykırılıklar nedeniyle yapı tatil tutanağı tanzim edilip yapının, ruhsat müddetinden itibaren beş yıl içinde bitirilemediğinden dolayı yapı ruhsatının hükümsüz kaldığı, keza Anayasa Mahkemesi kararı ile yapı ruhsatının dayanağı 3194 sayılı İmar Kanununun 47. maddesi iptal edildiğinden aykırılıkların mer'i mevzuata göre tekrar ruhsata bağlanamayacağı gerekçesiyle tutanak düzenlendiği ve binanın tamamının yıkımına karar verildiği ve davalı idarenin 1/1000 ölçekli Boğaziçi Sahil Şeridi ve Öngörünüm Bölgesi Uygulama İmar Planında "koruya katılacak alanda" kalan ve korunması gerekli kültür varlığı uygulaması dışında hiçbir yapı yapılamayacağı öngörülen alanda verilen ruhsatın verilmesine dayanak oluşturan 3194 sayılı Yasanın 47/g maddesi yürürlükte bulunmadığından bu ruhsatların yenilenmesi ve temdidinin de mümkün olmadığı savı yerinde ve artık dayanağı kalmayan ruhsata dayalı olarak bu alanda yapılanma olanağı mümkün olmamakla, bir başka ifadeyle, Anayasa Mahkemesinin iptal kararının Resmi Gazetede yayımlanmasından sonra yapımına devam edilen/yapılan yapıların mevzuata aykırı yapı kabul edilip kazanılmış haktan söz edilemeyeceği açık olmakla birlikte, ruhsat müddeti içinde Anayasa
 Mahkemesinin iptal kararının Resmi Gazetede yayımlandığı tarihe kadar inşaatına başlanıp korunması gereken seviyeye gelmiş yapıların bu tarihe (18/04/1987) kadar yapılmış olan kısmının kazanılmış hak kapsamında değerlendirilmesi gerektiği, keza iptal edilen 3194 sayılı İmar Kanununun 47. maddesinde koru alanlarının boğaziçi öngörünüm bölgesindeki konut inşaatına dair esaslara tabi olduğu belirtildiğinden, plan yönüyle de yapılaşmaya engel bir durumun söz konusu olmadığı sonucuna varıldığı, …
 
@@ -34,6 +36,8 @@ Maddesi kapsamında başvuru yapılarak, … belge numaralı, … başvuru numar
 1…. İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2019/10395 E., 2020/13093 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/641928300)
 
 …
 
@@ -50,6 +54,8 @@ Açıklanan nedenlerle; davacının yapı tatil tutanağına ilişkin temyiz ist
 
 ## Danıştay 6. D. 2019/10393 E., 2020/13092 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/642021400)
+
 …
 
 … İdare Mahkemesince verilen … tarih ve E: …, K: … sayılı kararın, taraflarca usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
@@ -65,9 +71,13 @@ Açıklanan nedenlerle; davalının temyiz isteminin ve davacının yapı tatil 
 
 ## Danıştay 6. D. 2020/8732 E., 2020/12581 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/639231600)
+
 Dosyanın incelenmesinden; … İli, … İlçesi, …, … ada, … parsel sayılı taşınmazda ruhsatsız yapı yapıldığından bahisle, Gebze Belediye Encümeninin 3194 sayılı İmar Kanununun 32. maddesi uyarınca söz konusu yapının yıkımına ilişkin … tarih ve … sayılı kararı ile aynı Kanunun 42. maddesi uyarınca 20.503,90-TL para cezası verilmesine ilişkin … tarih ve … sayılı kararının iptali istemiyle açılan davada, davanın reddi yolundaki İdare Mahkemesi kararının Danıştay Altıncı Dairesinin 03/03/2020 tarihli, E:2019/7115, K:2020/3063 sayılı kararı ile işlemlerden para cezasına ilişkin kısmının onanmasına, yıkıma ilişkin kısmının ise bu işleme süresi içinde dava açılmadığı, davanın yıkıma ilişkin kısmının esasının incelenmesine olanak bulunmadığı, süre aşımı nedeniyle reddedilmesi gerektiği gerekçesiyle bozulduğu, davalı idarenin de kısmen bozulan kısım yönünden kararın düzeltilmesi isteminde bulunduğu anlaşılmaktadır.
 
 ## Danıştay 6. D. 2019/10286 E., 2020/11683 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/637526000)
 
 Temyize konu kararda; dava konusu işlemin iptali yolundaki İdare Mahkemesi kararının Danıştay Ondördüncü Dairesinin 20/12/2011 tarih ve E:2011/8240, K:2011/5029 sayılı kararıyla; para cezasına ilişkin kısmının onanması; yıkıma ilişkin kısmının ise inşaat ruhsatı hakkında verilecek kararın sonucuna göre yıkım işlemi hakkında yeniden karar verilmesi gerektiği gerekçesiyle bozulması üzerine bozma kararına uyularak davanın reddi yolundaki İdare Mahkemesi kararının Danıştay Ondördüncü Dairesinin 11/05/2016 tarih ve E:2015/7001, K:2016/3762 sayılı kararıyla; dava konusu yapıya ilişkin ruhsat hakkında verilecek karar dikkate alınarak yeniden karar verilmesi gerekirken, aynı nitelikte olduğu varsayılan ve davaya konu taşınmazın bulunduğu alanda yer alan başka bir taşınmaza ilişkin verilen yapı ruhsatı ile bu yapı ruhsatının dayanağı Uygulama İmar Planının iptali istemiyle açılan bir diğer davada yaptırılan bilirkişi incelemesi sonucunda karar verildiği gerekçesiyle bozulması üzerine bozma kararına uyularak, davacıya ait taşınmazın bulunduğu alanın yeniden planlamaya tabi tutularak yeni imar planının yürürlüğe girdiği, davacının inşa etmekte olduğu yapıya verilen ruhsatın da yürürlüğe giren
 bu plana uygun bulunduğu, dolayısıyla yapı ruhsatının geçerliliğini koruduğu, dava konusu yıkıma ilişkin Encümen kararlarının, anılan yapı ruhsatının iptali üzerine tesis edildiği, yürürlükteki imar planına uygun bulunan ve verilen yapı ruhsatına dayalı olarak yapılan yapının yıkımına ilişkin dava konusu Encümen kararlarında hukuka uygunluk bulunmadığı gerekçesiyle işlemlerin iptaline karar verilmiştir.
@@ -93,6 +103,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize 
 
 ## Danıştay 6. D. 2019/10775 E., 2020/10965 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/633033800)
+
 Muğla İli, Marmaris İlçesi, … Mahallesi, …-…-… pafta, … parsel sayılı taşınmazda ruhsatsız yapı yapıldığından bahisle anılan yapının mühürlenerek inşaatın durdurulmasına ilişkin 22/08/2014 tarihli yapı tatil tutanağı ile 3194 sayılı İmar Kanununun 32. maddesi uyarınca yapının yıkımına ilişkin … tarih ve … sayılı ve aynı Kanunun 42. maddesi uyarınca davacıya 145.127,85-TL para cezası verilmesine ilişkin … tarih ve … sayılı Marmaris Belediye Encümeni kararlarının …
 
 iptali istemiyle açılan davada, 22/08/2014 tarihli yapı tatil zaptı yönünden davanın süre aşımı nedeniyle reddi, … tarih ve … sayılı encümen kararının iptali, … tarih ve … sayılı encümen kararının …, … numaralı alanların ve … numaralı alanın sadece 3 m²'si dışındaki alan yönünden iptali, …,…,…,…,… numaralı alanlar ve … numaralı alanın 3 m² 'lik kısmı yönünden ise davanın reddi yolundaki … İdare Mahkemesinin … tarih ve E: … , K: … sayılı kararına karşı yapılan davacıların istinaf başvurusunun süre aşımı nedeniyle reddine, davalı idarenin istinaf başvurusunun ise reddine dair … Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen … tarih ve E: … , K: … sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
@@ -102,6 +114,8 @@ iptali istemiyle açılan davada, 22/08/2014 tarihli yapı tatil zaptı yönünd
 … Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen … tarih ve E: … , K: … sayılı karar ve dayandığı gerekçe hukuk ve usule uygun olup bozulmasını gerektirecek bir sebep bulunmadığından, anılan kararın ONANMASINA …
 
 ## Danıştay 6. D. 2019/10599 E., 2020/10644 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/623062600)
 
 Temyize konu kararda; dava konusu işlemin iptali yolundaki İdare Mahkemesi kararının Danıştay Ondördüncü Dairesinin 30/03/2017 tarih E:2014/5085, K:2017/1993 sayılı kararı ile onanması, Danıştay Ondördüncü Dairesinin 29/11/2017 tarih ve E:2017/2260, K:2017/6581 sayılı kararı ile davalı idarenin karar düzeltme isteminin yapı tatil zaptına ilişkin kısmının kabulü ve İdare Mahkemesi kararının yapı tatil zaptına ilişkin kısmının bozulması üzerine, bozma kararına uyularak, yapı tatil zaptına ilişkin kısım yönünden davanın süre aşımı nedeniyle reddine karar verilmiştir.
 
@@ -118,6 +132,8 @@ Uyuşmazlıkta; İdare Mahkemesince bozma kararına uyularak yapı tatil zaptı 
 Yukarıda özetlenen gerekçeyle davanın süre aşımı yönünden reddine ilişkin temyize konu … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararının vekalet ücretine ilişkin kısmının BOZULMASINA …
 
 ## Danıştay 6. D. 2019/10911 E., 2020/9938 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/628642100)
 
 …
 
@@ -137,6 +153,8 @@ Davanın yukarıda özetlenen gerekçeyle süre aşımı nedeniyle reddine iliş
 
 ## Danıştay 6. D. 2020/9209 E., 2020/9324 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/619115600)
+
 Danıştay Altıncı Dairesince verilen 07/05/2020 tarih ve E:2019/9032, K:2020/4039 sayılı kararın, 2577 sayılı İdari Yargılama Usulü Kanununun 54. maddesi uyarınca düzeltilmesi istenilmektedir.
 
 …
@@ -145,6 +163,8 @@ Dosyanın incelenmesinden; … İli, … İlçesi, …Mahallesi, … Sitesi, …
 Belediye Encümeninin 22/01/2014 tarih ve 2014/114 sayılı kararı, bu kararın dayanağı 14/01/2014 tarihli yapı tatil tutanağı ile anılan yapıda 28/04/2014 tarihli yapı tatil tutanağı ile tespit edilen ruhsat ve eki projesine aykırı imalatın Milas Belediye Encümeninin 22/01/2014 tarih ve 2014/114 sayılı kararına eklenmesine ilişkin …Belediye Encümeninin 08/05/2014 tarih ve 2014/533 sayılı kararının iptali istemiyle açılan davada, dava konusu işlemlerin iptali yolundaki İdare Mahkemesi kararının Danıştay Ondördüncü Dairesinin 24/03/2016 tarih ve E:2016/200, K:2016/2220 sayılı kararı ile yıkıma ilişkin encümen kararlarına ilişkin kısmının gerekçesi değiştirilerek onanması, yapı tatil tutanağına ilişkin kısmının ise bozulması üzerine, bozma kararına uyularak yapı tatil tutanağına ilişkin kısım yönünden davanın süre aşımı nedeniyle reddi yolunda … İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararın davacı tarafından temyiz edildiği, Danıştay Altıncı Dairesinin 07/05/2020 tarih ve E:2019/9032, K:2020/4039 sayılı onama kararının ise davalı İdare tarafından düzeltilmesinin istenildiği anlaşılmaktadır.
 
 ## Danıştay 14. D. 2014/11817 E., 2017/508 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/342513400)
 
 …
 

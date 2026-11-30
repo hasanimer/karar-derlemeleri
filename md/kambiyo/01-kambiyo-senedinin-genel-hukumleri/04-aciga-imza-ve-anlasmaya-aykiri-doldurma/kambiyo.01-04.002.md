@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 19. HD 2016/13442 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/278988300)
+
 Davacı vekili, dava dışı ... ile ...l' in müvekkiline gelip müvekkilinin işyerinde kendi nam ve hesaplarına kar ortağı olarak iş yapmak istediklerini söylediklerini, müvekkilinin bunu kabul ettiğini ve ... ve ...'in kendi işyerlerinde çalışan işçilerine borçlarını ödemeleri için güvenerek 30.06.2011 vadeli 25.000,00 TL ve 15.07.2011 vadeli 25.000,00 TL tutarlı iki adet çeki lehdar kısmı boş bırakılarak ... ve ...' e verdiğini, davalının ...'dan hile ile çekleri alarak lehdar kısmına kendi adını yazdığını, müvekkilinin ...' ya borç vermek maksadı ile bu çekleri düzenleyerek verdiğini, çekler nedeni ile borcu bulunmadığını ileri sürerek, müvekkilinin davalıya 50.000,00 TL borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
 
 Davalı, davaya cevap vermemiştir.
@@ -36,6 +38,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davalı yararına BOZULMASINA 
 
 ## Yargıtay 19. HD 2016/12518 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/279252400)
+
 Davacı vekili, müvekkilinin aidat borcunun ödenmesi için düzenlenen sözleşmedeki imzanın bono haline dönüştürüldüğünü, oysa bono miktarı kadar borçlu olmadıklarının inceleme sonucu ortaya çıkacağını ileri sürerek, borçlu olmadıklarının tespitini talep ve dava etmiştir.
 
 Davalı vekili, iddianın asılsız olduğunu ve bononun icra takibinde ödendiğini beyan ederek, davanın reddini talep etmiştir.
@@ -48,6 +52,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davalı yararına BOZULMASINA 
 
 ## Yargıtay 19. HD 2016/10210 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/231390700)
+
 Mahkemece bozmaya uyularak yapılan yargılama sonucunda, yapılan inceleme ve dinlenen davalı tanıklarından ...' nın ifadesinde; "Ben ... ve ...' ın büyük kardeşleri olurum. Tarihi tam hatırlamamakla beraber üç ... köyündeki arazimizin sözlü olarak taksim ettik ve ilerde aramızda bir anlaşmazlık olmasın diye de aramızda ayrı ayrı üç tane senet imzaladık.
 
 …
@@ -57,6 +63,8 @@ Hükmüne uyulan bozma ilamından sonra davalı aleyhine davaya konu bono ile il
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin temyiz isteminin reddine, (2) nolu bentte belirtilen sebeplerle hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 17. HD 2016/8724 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/276661900)
 
 Davacı vekili, davacıya ait çiftliğin davalı tarafından sigortalandığını, 03.08.2006'da bilinmeyen sebeple çıkan yangında çiftliğin kullanılamaz derecede yandığını, davalının poliçe düzenleyen acentesi tarafından, hasar takibi için davacıdan alınan boş kağıdın hasar tazminatından vazgeçme beyanı şeklinde doldurulduğunu, hasar bedelinin ödenmeme nedenini araştıran davacının durumdan haberdar olunca acente yetkilisi ... hakkında şikayetçi olduğunu, bu kişinin...
 
@@ -77,9 +85,13 @@ SONUÇ : Yukarıda açıklanan nedenlerle, davacı vekili ve davalı vekilinin y
 
 ## Yargıtay 12. HD 2015/26881 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/402896200)
+
 Açık bono düzenlenmesi ve anılan bononun alacaklı tarafından daha sonra doldurularak takibe konulması mümkün olup, bononun anlaşmaya aykırı doldurulduğu hususunun İİK'nun 169/a maddesine uygun bir belge ile kanıtlanamadığının anlaşılmasına, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun mahkeme kararının İİK.nun 366. ve HUMK.nun 438.
 
 ## Yargıtay 19. HD 2015/12533 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/191719700)
 
 Davacı vekili, davalı ...’ın müvekkilinin torunu olduğunu, diğer davalı ...’nın da ...’ın kayınpederi olduğunu, müvekkilinden bankadan kredi alınmasının teminatı olarak boş senet alındığını, bu senedin 20.000.00 TL.bedelle lehtarı davalı ..., ciro yolu ile hamili ... olarak doldurularak davalı ... tarafından icra takibine konu yapıldığını, senette “nakden” ibaresinin bulunduğunu, davalı ... vekilinin icra hukuk mahkemesine verdiği dilekçede ...’a ziynet eşyaları verildiği için söz konusu bononun imzalanıp verildiğinin belirtilerek senet metninin talil edildiğini, ispat yükünün davalı tarafa geçtiğini, davalı ...’in kayınpederi olan diğer davalı ...’nın iyiniyet karinesinden yararlanamayacağını ileri sürerek müvekkilinin borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
 
@@ -101,6 +113,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davalı ... yararına BOZULMAS
 
 ## Yargıtay 19. HD 2015/11520 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/191352200)
+
 Dava, bonolardan dolayı borçlu bulunulmadığının tespiti istemine ilişkindir.
 
 Davacı, dava konusu bonoları imzalayıp boş olarak dava dışı ...'ne verdiğini, ancak bonoların lehdar hanesine davalının ismi yazılarak takibe girişildiğini ileri sürmüştür. Davalı ise, dava konusu bonoların anılan kooperatiften olan alacağına karşılık kendisine verildiğini, bu nedenle davanın reddi gerektiğini savunmuştur.
@@ -111,16 +125,22 @@ SONUÇ:Yukarıda açıklanan nedenlerle davalı vekilinin karar düzeltme talebi
 
 ## Yargıtay 12. HD 2015/10281 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/398271900)
+
 Yukarıda açıklanan ilke ve kurallar ışığında, takibin kesinleşmesi öncesi veya sonrasında takibe konu senedin sahteliğinin iddia edilmesi, HMK'nun 209. maddesi uyarınca takibin durdurulması sonucunu doğurmaz. Anılan hüküm, genel mahkemelerde açılan davalarla ilgili olarak senedin hiçbir işleme esas alınamayacağını, başka bir anlatımla delil olarak kullanılamayacağını öngörmekte olup, icra takibine etkisi yoktur.Somut olayda, borçlu ...'ün şikayeti üzerine alacaklı ... hakkında ... Cumhuriyet Başsavcılığı'nın 2013/4750 soruşturma no'lu dosyasından 2014/49 no'lu iddianame ile şantaj ve açığa imzanın kötüye kullanılması suçlarından ... 2. Asliye Ceza Mahkemesi'nde kamu davası açıldığı anlaşılmaktadır. Ne var ki, şantajla senet imzalatılması ve açığa imzanın kötüye kullanılması iddiaları HMK.'nun 209. maddesi kapsamında sahtelik iddiası niteliğinde bulunmadığı gibi HMK.'nun 209. maddesinin icra takiplerinde uygulanması mümkün değildir. Öte yandan, gerek ... Cumhuriyet Başsavcılığı'nca ve gerekse ... 2. Asliye Ceza Mahkemesi'nce verilmiş takiplerin durdurulmasına yönelik tedbir kararı mevcut olmadığı icra takip dosyaları içeriği ile sabittir.
 Bu durumda, mahkemece, şikayetin açıklanan nedenlerle reddi yerine; yazılı gerekçeyle hüküm tesisi doğru değil ise de; sonuçta istem reddedildiğinden sonucu doğru mahkeme kararının onanması gerekmiştir.SONUÇ: Borçlunun temyiz itirazlarının reddi ile sonucu doğru mahkeme kararının yukarıda açıklanan nedenlerle İİK'nun 366. ve HUMK'nun 438.
 
 ## Yargıtay 19. HD 2015/8305 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/192867600)
 
 Anılan tarihsiz belge ile, davalının belge içeriğinin sonradan ve anlaşmaya aykırı doldurulduğu iddiasını yazılı delil ile ispatlayamadığından, davacının dava konusu 2 adet çeke istinaden davalıya 5.860 TL. mal verdiği sabittir. Anılan belge sadece dava konusu olan ve belgede yer alan 2 adet çek için geçerli olup dava konusu diğer 3 çek yönünden ise avans olarak verildiklerinin yazılı delili niteliğinde değildir. Hükmüne uyulan bozma ilamında da belirtildiği üzere, çek bir ödeme aracı olup davacı bu karinenin aksini yazılı delil ile ispat yükü altında olup iddiasının ispatı zımnında yazılı bir delil sunamamıştır. Öte yandan, davacı yan davalının ticari kayıtlarına münhasıran dayanmadığından, davalının ticari kayıtlarını sunmamış olması da davacının iddiasını kabul anlamına gelmeyecektir. Açıklanan bu nedenlerle tarihsiz belgede yer almayan dava konusu 3 adet çek yönünden davanın reddine karar verilmesi gerekirken, yazılı ve yanılgılı gerekçe ile davanın kabulüne karar verilmesi isabetsiz olup bozmayı gerektirmiştir.
 
 SONUÇ : Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 11. HD 2015/4772 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/401546100)
 
 Davacı vekili, müvekkili çalışanının aracından muhtelif eşyaların yanısıra bayilerin birinden alınmış 30.000 TL bedelli, müvekkili namına keşide edilmiş, ancak tanzim ve vade tarihi henüz yazılmamış bononun da çalındığını ileri sürerek anılan bononun iptalini talep etmiştir.
 
@@ -136,6 +156,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 19. HD 2015/4234 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/198466900)
+
 Davalı, taraflar arasındaki ortaklık ilişkisi kapsamında oluşan borcuna karşılık davacıların davaya konu bonoyu keşide ederek kendisine verdiğini ve bedelini de ödemediğini bildirerek, davanın reddini savunmuştur.
 
 Mahkemece, tüm delillerin birlikte değerlendirilmesi neticesinde davacı yanca davaya konu bononun bedelsiz olduğuna ilişkin iddianın kanıtlanamadığı gerekçesiyle davanın reddine karar verilmiş, hüküm davacılar vekilince temyiz edilmiştir.
@@ -146,9 +168,13 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA 
 
 ## Yargıtay 12. HD 2015/1782 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/174062700)
+
 Dairemizin isrikrar kazanmış uygulamalarına göre; 6762 sayılı TTK.nun 690. maddesinin (6102 sayılı TTK.'nun 778.maddesi) göndermesi ile bonolar hakkında da uygulanan aynı Kanun'un 592. maddesi(6102 sayılı TTK.'nun 680.maddesi) uyarınca, tamamen doldurulmamış olan bononun tedavüle çıkarılırken doldurulması mümkün olup, bunun anlaşmalara aykırı olarak doldurulduğu iddiasının yazılı belge ile kanıtlanması halinde geçerlilik kazanması mümkündür. Takip dayanağı bononun tanzim ve vade tarihlerinde her hangi bir tahrifat iddiası mevcut değildir. Bu kısımların anlaşmaya aykırı olarak doldurulduğu, İİK.nun 169/a-1.maddesinde belirtilen nitelikte yazılı bir belge ile ispatlanmalıdır. Bu durumda, borçlu, bononun boş kısımlarının anlaşmaya aykırı doldurulduğuna ilişkin iddiasını, takip dayanağı bonoya açıkça atıf yapılan İİK. nun I69/a-1.maddesinde belirtilen nitelikte yazılı bir belge ile ispat edemediğinden, mahkemece, şikayetin reddi yerine olayda uygulama yeri bulunmayan yazılı gerekçe ile kabulü yönünde hüküm tesisi isabetsiz olup kararın bu gerekçe ile bozulması gerekir.26.01.2015 …
 
 ## Yargıtay 19. HD 2015/640 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/190587100)
 
 Dava, davalıya aradaki ortaklık kapsamında daha önce verilen çeklerin, ortaklığın bitmesinden sonra anlaşmaya aykırı olarak doldurulduklarından bahisle çekler nedeniyle borçlu olunmadığının tespiti istemine ilişkindir.
 
@@ -164,6 +190,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davalılar yararına BOZULMASI
 
 ## Yargıtay 19. HD 2014/10391 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107133000)
+
 Mahkemece İİK’nun 265’nci maddesi kapsamında olmadığı gerekçesiyle itirazın reddine karar verilmiştir.
 
 TTK’nun 778/2-f maddesi yollaması ile bonolar hakkında da uygulanan 6102 Sayılı TTK’nun 680’inci (6762 Sayılı TTK m.592) maddesine göre, “Tedavüle çıkarılırken tamamen doldurulmamış bulunan bir poliçe, aradaki anlaşmalara aykırı bir şekilde doldurulursa, bu anlaşmalara uyulmadığı iddiası, hamile karşı ileri sürülemez; meğerki, hamil poliçeyi kötüniyetle iktisap etmiş veya iktisap sırasında kendisine ağır bir kusur isnadı mümkün bulunmuş olsun.” Bu kanun hükmü uyarınca senetteki eksik unsurların sonradan tamamlanması mümkün ise de bu eksiklik ancak ibraz anına kadar tamamlanabilir. Unsurları eksik olması nedeniyle bono sayılamayan senet (TTK m.777/1) ise ciro yoluyla devredilemez. Ancak alacağın temliki (6098 Sayılı TBK m. 183 vd.; 818 Sayılı BK m. 162 vd.) yoluyla devredilebilir.
@@ -173,6 +201,8 @@ Somut olayda ihtiyati haciz isteyen ile aleyhine ihtiyati haciz istenen (senedi 
 SONUÇ: Yukarıda açıklanan nedenle ihtiyati hacze itiraz eden vekilinin temyiz itirazlarının kabulü ile kararın BOZULMASINA …
 
 ## Yargıtay 19. HD 2014/7164 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107004700)
 
 Davacı vekili, müvekkilinin davalıdan 08.11.2011 tarihinde tanesi 3.500,00 TL'den 8 adet dana aldığını, toplam 28.000,00 TL'nin 05.05.2012'de ödenmesi konusunda anlaşmaya varıldığını, okuma yazması olmayan müvekkilinin boş bonoya imza atıp davalıya verdiğini müvekkilinin iradesi hilafına aykırı olarak bonoya ödeme günü 15.04.2012 bedeli de 58.000 TL yazılmak suretiyle icra takibine konu yapıldığını, müvekkilinin okuma yazması olmadığı için tanık huzurunda imza, atması gerektiğini oysa bonoda tanık imzasının bulunmadığını ileri sürerek müvekkilinin 28.000 TL borç miktarını kabul etmesi nedeniyle geri kalan 30.000,00 TL'den borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
 
@@ -185,6 +215,8 @@ Dava tarihinde yürürlükte bulunan 6762 sayılı TTK'nun 592 maddesine göre a
 SONUÇ:Yukarıda açıklanan nedenlerle hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2014/6565 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/102829600)
 
 Davacı, davalı tarafından hakkında bonoya dayalı olarak icra takibi yapıldığını, icra takibine konu bonoda keşide yeri olmadığı gibi vade kısmının boş olduğunu, kanunda görüldüğünde ödenecek poliçeyi düzenleyen TTK 704/1. maddesine göre bir yıl içinde ibrazı gerektiği, bu hususa ilişkin icra mahkemesinde açılan davanın süresiz şikayete tabi olmasına rağmen reddedildiğini, ayrıca dava konusu 13.08.2002 keşide tarihli senette miktar 30.000 TL olup, yeni TL göre değerlendiğinde bu miktarın 30 kuruşa karşılık geldiğini, bu miktar haricinde borcunun olmadığının tespiti gerektiğini ileri sürerek; icra takibine konu borcun 30 kuruş olduğunun tespiti ile bononun yasal şartları taşımaması nedeniyle kambiyo vasfında olmadığının tespiti ile aleyhine başlatılan icra takibinin iptaline ve ödenen paranın geri tahsiline, davalı aleyhine kötüniyet tazminatına hükmolunmasına karar verilmesini talep etmiştir.
 
@@ -200,6 +232,8 @@ SONUÇ; Yukarıda açıklanan nedenlerle hükmün temyiz eden davacı yararına 
 
 ## Yargıtay 12. HD 2013/36727 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/55466700)
+
 6762 Sayılı TTK.nun 690. (6102 Sayılı TTK'nun 778) maddesi göndermesi ile bonolarda da uygulanması gereken TTK.nun 592. (6102 Sayılı TTK'nun 680) maddesi uyarınca açık bono düzenlenmesi mümkündür. Tamamen doldurulmamış bono tedavüle çıkarken anlaşmalara aykırı olarak doldurulduğu yazılı belge ile kanıtlanmadığı sürece, bono üzerinde yazılı vade, tanzim gibi tarihler gerçekliğini ve varlığını korur.
 
 Somut olayda, borçlunun, senedin anlaşmaya aykırı olarak sonradan doldurulduğuna ilişkin itirazı konusunda yazılı bir belge sunmaması nedeniyle talebin reddi gerekirken icra hukuk mahkemesinde yemin teklif edilemeyeceği gözetilmeden alacaklı tarafa yemin teklifi ile işin halli isabetsiz ise de usul ekonomisi açısından sonucu doğru mahkeme kararının onanması cihetine gidilmiştir.
@@ -207,6 +241,8 @@ Somut olayda, borçlunun, senedin anlaşmaya aykırı olarak sonradan dolduruldu
 SONUÇ: Borçlunun temyiz itirazlarının reddi ile sonucu doğru mahkeme kararının yukarıda yazılı nedenlerle İİK.'nun 366. ve HUMK. 438. maddeleri uyarınca (ONANMASINA)
 
 ## Yargıtay 19. HD 2013/7816 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/806633800)
 
 Davalı ... vekili, davacının ödeme iddiasına dayalı açtığı İstanbul 11. İcra Hukuk Mahkemesindeki davasının reddedildiğini, diğer davalı ... hakkında takip başlatamamasının nedeninin, vadeden sonra süresi içinde protesto çekilmemesinden kaynaklandığını, bu hususun da müvekkilinin kötü niyetli olduğunu gösteremeyeceğini müvekkilinin iyi niyetli 3. kişi konumunda bulunduğunu Euro'nun 01.01.1999 tarihinden bu yana kullanıldığını belirterek davanın reddini istemiştir.
 
@@ -228,6 +264,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle hükmü temyiz eden davalılar ... ve ..
 
 ## Yargıtay 19. HD 2013/7270 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/811016100)
+
 Mahkemece toplanan deliller ve dosya kapsamına göre; davacı davaya konu senedi ... Nakliyat Tic.
 
 …
@@ -240,6 +278,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2013/7261 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/811007100)
+
 Mahkemece toplanan deliller ve dosya kapsamına göre; menfi tespit davalarında ispat yükünün alacaklı tarafa düştüğü, davalıların senetlerdeki miktarların borç olarak senet lehdarı tarafından verildiğini kanıtlaması gerektiği, ekonomik yönden zayıf olan işçinin işveren şirketle veya yöneticisi ile alacak verecek ilişkisine girerek senet vermesinin hayatın olağan akışına uygun olmadığı, borçlu davacıların ...
 
 …
@@ -249,6 +289,8 @@ Mahkemece toplanan deliller ve dosya kapsamına göre; menfi tespit davalarında
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz eden davalıların temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2013/4868 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/806560900)
 
 Davacı vekili, davalıların murisi olan ...'e müvekkilinin 40 yıl önce senet karşılığı 3.405,00 TL. borçlandığını ve bu borcu ödediğini, davalıların murisinin müvekkilinin kardeşi olması sebebiyle senedi geri almayı önemsemediğini, ancak davalıların bu senedi bularak ödenmiş senedi tahrif edip icra takibine koyduklarını, senette vade tarihi, tanzim tarihi ve uyuşmazlık halinde yetkili mahkemelerin Antalya mahkemeleri olduğuna dair Antalya ibarelerinin senede sonradan eklendiğini, senedin tanzim tarihi itibariyle “ TL” olarak doldurulduğunu ancak, senet bedeline “Y” ibaresi eklenerek senedin takibe konulduğunu, tahrifat ve eklentilerde müvekkilinin parafı bulunmadığını, söz konusu tahrif edilen senetle ilgili olarak şikayetçi olunması üzerine Antalya Cumhuriyet Başsavcılığı tarafından başlatılan soruşturma kapsamında davalıların verdikleri ifadelerde borcun yıllar önce doğduğunu kabul ettiklerini, senet üzerinde pul bulunduğunu oysa pul uygulamasının 2004 yılında kaldırıldığını, müvekkilinin bu bono nedeniyle borçlu olmadığını, senet tahrif edildiğinden geçersiz olduğunu ileri sürerek icra takibine konu tahrif edilmiş senet nedeniyle müvekkilinin davalılara borçlu olmadığının
 tespitine, takibin iptaline, %40 kötü niyet tazminatına karar verilmesini talep ve dava etmiştir.
@@ -262,6 +304,8 @@ Bilindiği üzere, 6762 sayılı TTK'nın 592. (6102 sy. TTK'nın 680.) maddesi 
 SONUÇ : Yukarıda açıklanan nedenlerle hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2012/7031 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/808721600)
 
 Dava, boş olarak verilen senedin sonradan ve kötü niyetle doldurulduğu ve zamanaşımına uğradığı iddialarına dayalı menfi tespit davasıdır.
 

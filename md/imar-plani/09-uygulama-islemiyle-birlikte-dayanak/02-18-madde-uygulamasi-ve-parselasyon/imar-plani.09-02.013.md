@@ -88,6 +88,8 @@ Davalı idare vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyl
 
 ## Yargıtay 5. HD 2025/18245 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206972100)
+
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; asıl ve birleştirilen davaların kabulüne karar verilmiştir.
 
 …
@@ -105,6 +107,8 @@ yapılan inceleme sonucunda; Mahkeme kararının hüküm fıkrasının (2) numar
 
 ## Yargıtay 5. HD 2025/17095 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201306900)
+
 Davacılar vekili dava dilekçesinde özetle; dava konusu .. ili, .. ilçesi, .. Mahallesi 110 parsel sayılı taşınmaza kamulaştırma yapılmaksızın mezarlık olarak kullanmak suretiyle fiilen el atıldığını belirterek kamulaştırmasız el atılan taşınmaz bedelinin davalı idarelerden tahsilini talep etmiştir.
 
 …
@@ -121,6 +125,8 @@ Belediye Başkanlığının 22.10.2019 tarihli yazısına göre emsal alınan 1 
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 5. HD 2025/14509 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186638200)
 
 Davacılar vekili dava dilekçesinde özetle; dava konusu İstanbul ili, ..., ... Mahallesi 2 37... parsel sayılı taşınmaz 48,00 m² iken ... Projesi kapsamında 3,69 m²’lik kısmının kamulaştırılması sonucu ifrazen 2 37... parsel ve 35 parsel sayılı taşınmazların oluştuğunu, 2 37... parsel sayılı taşınmazda davacıların murisi ... malik iken kamulaştırma yapılmaksızın imar planında ağaçlandırılacak alan olarak ayrıldığını belirterek bedelinin davalı idareden tahsilini talep etmiştir.
 
@@ -141,6 +147,8 @@ Bu durumda; taraflara, dava konusu taşınmaza yakın bölgelerden ve yakın zam
 İlk Derece Mahkemesinin kararının BOZULMASINA …
 
 ## Yargıtay 5. HD 2025/9988 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173534300)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; asıl davanın kabulüne ve birleştirilen davanın kısmen kabulüne karar verilmiştir.
 
@@ -165,6 +173,8 @@ Davalı idareler vekillerinin yerinde görülmeyen tüm temyiz itirazlarının r
 
 ## Yargıtay 5. HD 2025/9094 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1171736800)
+
 Davacı vekili dava dilekçesinde özetle; dava konusu ... ili, ... ilçesi, ... Mahallesi 13145 ada 1 parsel sayılı taşınmazın müvekkilinin 2572/5321 pay sahibi olduğunu, taşınmazın 1/1000 ölçekli Uygulama İmar Planında semt spor sahası olarak ayrıldığını, davalı ... tarafından fiilen el konularak park yapılmak suretiyle kamulaştırmasız el atılması nedeniyle Mahkemece belirlenecek tazminatın yasal faizi ile birlikte davalı idarelerden müştereken ve müteselsilen alınarak müvekkiline ödenmesine karar verilmesini talep etmiştir.
 
 …
@@ -182,6 +192,8 @@ Kamu düzenine ilişkin hususlar yönünden yapılan inceleme sonucunda Bölge A
 
 ## Yargıtay 5. HD 2025/4675 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1146942100)
+
 Davacılar vekili dava dilekçesinde özetle; davaya konu Tokat ili, ... ilçesi, ... Mahallesi 669 ada 427 ve 934 ada 403 parsel sayılı taşınmazlara kamulaştırmasız el atılması nedeniyle taşınmazlar bedelinin davalı idareden tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -198,6 +210,8 @@ marifetiyle mahallinde keşif yapılarak alınacak raporun sonucuna göre hükü
 İlk Derece Mahkemesinin kararının BOZULMASINA …
 
 ## Yargıtay 5. HD 2025/3792 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1142941100)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilinin paydaş olduğu Antalya ili, ..., ... Mahallesi 9416 ada 5 parsel sayılı taşınmazın geldisi olan Varsak Mahallesi 1830 ada 1 parsel sayılı taşınmazın imar planında okul alanı olarak ayrıldığını, imar planındaki kısıtlılığın 1993 yılından bu yana devam ettiğini, dava konusu taşınmazın bir kısmının da fiilen yol ve sokak olarak kullanıldığını, ayrılma amacına uygun olarak kamulaştırma işlemi yapılmayarak müvekkilinin mülkiyet hakkının süresiz ve belirsiz bir şekilde kısıtlandığını ileri sürerek kamulaştırmasız el atılan taşınmaz bedelinin davalı idarelerden tahsilini talep etmiştir.
 
@@ -217,6 +231,8 @@ Taraf vekillerinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile us
 
 ## Yargıtay 5. HD 2023/6513 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/924191300)
+
 Dosyada bulunan bilgi ve belgelerden; dava konusu edilen ... ili, ... köyünde bulunan 336 m² yüzölçümlü 1550 parsel sayılı taşınmazın, ... Belediye Encümeninin 23.01.1996 tarihli kararı ile 2981 sayılı Kanun’un 10 uncu maddesi uyarınca uygulamaya alınarak, bu uygulamada yol ve yeşil alana isabet eden taşınmazın 2942 sayılı Kanun uyarınca kamulaştırılmasına ve kamulaştırma işleminin mal sahibi lehine ipotek bedeli tesis edilmek suretiyle ifasına karar verildiği, davalı idare tarafından bu karar doğrultusunda dava konusu taşınmazın kamulaştırmaya esas kıymet takdiri yapılıp çekişmesiz bedelin tespit edildiği, davacı tarafından çekişmesiz bedelin artırılması için ... 2. Asliye Hukuk Mahkemesinde 29.11.1996 tarihinde açılıp 1996/435 Esas sayılı dosyası üzerinden görülen davanın da kabulüne karar verilmesi sonrasında kesinleşen bedelin davacıya 27.01.2000 tarihinde ödendiği; ancak dava dışı şahıslar tarafından yukarıda açıklanan işlemlerin dayanağı olan ... Belediye Encümeninin 23.01.1996 tarihli kararının iptali için idare mahkemesinde dava açıldığı, açılan davada yapılan yargılama sonucu 26.03.2003 tarihinde kesinleşen karar ile encümen kararının iptal edildiği bunun üzerine, ...
 Belediyesi tarafından dava konusu taşınmazı da kapsayan alanda 18.01.2011 tarihli Encümen kararı ile 3194 sayılı Kanun'un 18 inci maddesi uyarınca imar uygulaması çalışmalarına başlandığı ve dava konusu 1550 parsel sayılı taşınmazın davalı adına kadastro parseline geri dönüşü sağlandıktan sonra 1/1000 ölçekli imar planında konut alanı olarak ayrılan 1750 ada 8 ve 1751 ada 9 parsellere şuyulandırılıp 14.03.2012 tarihinde davalı ... adına tapuya tescil edilmesi üzerine davacının, son imar uygulaması ile konut alanına hisselendirilen taşınmazların 2942 sayılı Kanun’un 22 nci maddesine göre geri alınması istemiyle iş bu davayı açtığı anlaşılmıştır.
 
@@ -225,6 +241,8 @@ Belediyesi tarafından dava konusu taşınmazı da kapsayan alanda 18.01.2011 ta
 Dairemizin 09.02.2015 tarihli ve 2014/17668 Esas 2015/1340 Karar sayılı ilamının kaldırılmasına …
 
 ## Yargıtay 5. HD 2023/5182 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/914449100)
 
 Davacı vekili dava dilekçesinde özetle; ... ili, ... ilçesi, ... Mahallesi 312 parsel sayılı, davacı murisi ... (... oğlu) adına kayıtlı 3670 m² yüzölçümlü taşınmaz, ...
 

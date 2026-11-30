@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2020/3878 E., 2021/11781 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/716985900)
+
 …
 
 … tarih ve … sayılı Eskişehir Büyükşehir Belediye Meclisi kararıyla onaylanan ve … tarih ve … sayılı belediye meclisi kararıyla itirazların kısmen kabulüyle kesinleşen Eskişehir Metropoliten Alanı Merkez Bölgesi 1/25.000 ölçekli Nazım İmar Planının iptali istenilmektedir.
@@ -56,6 +58,8 @@ Mekansal Planlar Yapım Yönetmeliğine göre imar planları yapılırken o alan
 
 ## Danıştay 6. D. 2018/7992 E., 2021/11141 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/717990500)
+
 Adana İli, Seyhan İlçesi … Mahallesi, … ada, … parsel sayılı taşınmazı kapsayan Seyhan Belediye Meclisinin … tarih ve … sayılı kararı kabul edilen Adana Büyükşehir Belediye Meclisinin … tarih ve … sayılı kararı ile onaylanan 1/1000 ölçekli uygulama imar planı değişikliğinin iptali istenilmiştir.
 
 …
@@ -79,6 +83,8 @@ Davacı tarafından; davalının temyiz isteminin reddi gerektiği savunulmuştu
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına karşı yapılan istinaf başvurusunun kısmen kabulüne kısmen reddine dair … Bölge İdare Mahkemesi … İdari Dava Dairesinin … tarih ve E:…
 
 ## Danıştay 6. D. 2019/20049 E., 2021/10756 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/743351000)
 
 İstanbul İli, Fatih İlçesi, ... (...) Mahallesi, ... ada, ... parsel sayılı taşınmazın kullanım amacını "İstanbul Üniversitesi alanı" olarak öngören 30.12.2011 tarihli 1/5000 ölçekli Fatih Tarihi Yarımada Koruma Amaçlı Nazım İmar Planı ile 04.10.2012 tarihli 1/1000 ölçekli Fatih Tarihi Yarımada Koruma Amaçlı Uygulama İmar Planının, anılan yerin kamulaştırılması amacıyla İstanbul Üniversitesi Yönetim Kurulunca alınan ... tarihli, ... sayılı kamu yararı kararının ve kamulaştırma işleminin iptali istenilmiştir.
 
@@ -104,6 +110,8 @@ Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile an�
 
 ## Danıştay 6. D. 2018/2396 E., 2021/10602 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/710737000)
+
 Dava konusu taşınmazın İzmir Büyükşehir Belediye Başkanlığı yerine Hazineye devri ile İçişleri Bakanlığı Urla Kaymakamlığına tahsisene ilişkin İzmir Valiliği Devir Tasfiye ve Paylaştırma Komisyonunun … tarih ve … sayılı kararının iptali istemiyle açılan davanın, …
 İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararı ile reddedildiği, anılan kararın temyiz edildiğinden henüz kesinleşmediği, hukuki sürecin sonuçlanmaması nedeniyle mülkiyet durumu ihtilaflı olan alanda imar planı değişikliği yapılamayacağı ve söz konusu planların imar mevzuatına uygun hazırlanmadığına ilişkin gerekçeli görüşlerinin davalıya iletildiği, dava konusu imar planı değişikliğinin bilimsel, nesnel, ve teknik gerekçelere dayanmaması nedeniyle imar mevzuatına aykırı olduğu, 22.355,28 m2 yüzölçümüne sahip ve kamu tasarrufunda olması gereken alanın kamusal kullanım dışına çıkartıldığı, dava konusu alanın mülkiyetinin İzmir Büyükşehir Belediye Başkanlığına geçmesinin muhtemel olduğu, turizm+ticaret+konut alanı olarak belirlenen alanın %90'ının konut kullanımına ayrıldığı, ancak, konut alanının ihtiyacı olan sosyal ve teknik donatı alanlarının ayrılmadığı, plan değişikliğine konu kamu eğitim ve konaklama tesis alanının aynı zamanda … ada, … sayılı parsele isabet ettiği ve plan onama sınırı dışında kalan yaklaşık 300 m2'lik bu kısım yönünden sorun oluşacağı, yürürlükteki planda 12 metre olan taşıt yollarının çevredeki imar adalarına müdahale sonucunu doğuracak şekilde 15
 metre önerilerek plan onama sınırı dışında bırakıldığı, ulaşım bağlantıları ile uyumlu olmayan bahse konu yolların plan onama sınırı dışında olduğundan herhangi bir geçerliliğinin olmayacağı, parçacıl nitelikte hazırlanan planlar ile kamu hizmetine ayrılan parsel kamusal işlevi olmayan bir kullanıma dönüştürülerek plan bütünlüğünün ve dengesinin bozulduğu, parselin üzerinde Kaymakamlık lojmanı ve idari binaları bulunduğu gerekçesiyle Urla Kaymakamlığına tahsis edildiği, imar planındaki kullanım kararlarının değiştirilerek mahkeme kararına da aykırı hareket edildiği, turizm+ticaret+konut alanı kullanım kararı getirilmesinin, inşaat alanı ve kat adedinin artırılmasının yaya sirkülasyonunu ve trafik yükünü artıracağı, 3194 sayılı İmar Kanununun 8.maddesi ve Anayasanın 127.maddesi uyarınca imar planı yapma yetkisinin belediyelerde olduğu, bu kurala sınırlı bazı hallerde istisna getirildiği, alanın özel niteliklerinin yanı sıra plan bütünlüğü dikkate alınarak planlanan yörenin tümünün çevre, ulaşım, trafik gibi ilişkileri kapsamlı bir biçimde ele alınarak kamu yararına uyarlık bulunup bulunmadığının araştırılmasının gerektiği, hukuka aykırı olan işlemin iptaline karar verilmesi
@@ -124,6 +132,8 @@ Aynı yere ilişkin aynı imar planlarının iptali istemiyle açılan Danışta
 1\. 2577 sayılı İdari Yargılama Usulü Kanununun "İvedi yargılama usulü" başlıklı 20/A maddesi kapsamında kalan DAVANIN REDDİNE …
 
 ## Danıştay 6. D. 2019/13220 E., 2021/9155 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686967200)
 
 İstanbul İli, Arnavutköy İlçesi, … Mahallesi, … ada, … parsel sayılı taşınmaz fonksiyonunun konut alanından eğitim kampüsleri tesis alanına alınmasına ilişkin 1/5000 ölçekli nazım imar planı değişikliğine ilişkin İstanbul Büyükşehir Belediye Meclisinin … tarih ve … sayılı kararının iptali istenilmiştir.
 
@@ -147,6 +157,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin ... İda
 
 ## Danıştay 6. D. 2019/21447 E., 2021/8809 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/787198900)
+
 Dava, Giresun ili, Merkez, ... Mahallesi, ... ada, ... parsel sayılı taşınmazın bulunduğu alanda 1/5000 ölçekli nazım imar planı ve 1/1000 ölçekli uygulama imar planı değişikliği yapılmasına ilişkin ... tarih ve ... sayılı Giresun Belediye Meclisi kararı ile bu karara karşı yapılan itirazın reddine ilişkin ... tarih ve ... sayılı belediye meclisi kararının iptali istemiyle açılmıştır.
 
 …
@@ -168,6 +180,8 @@ Davalı idarenin temyiz isteminin kararın 1/1.000 ölçekli uygulama imar plan�
 …
 
 ## Danıştay 6. D. 2019/17756 E., 2021/8794 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/679825000)
 
 Hacıbektaş Belediye Meclisinin … tarih ve … sayılı kararıyla kabul edilen 1/5000 ölçekli revizyon nazım imar planının iptali istenilmiştir.
 

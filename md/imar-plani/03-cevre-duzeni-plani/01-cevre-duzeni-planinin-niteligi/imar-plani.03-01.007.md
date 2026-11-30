@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2015/5102 E., 2021/11913 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/730148400)
+
 Dava konusu İzmir-Manisa Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planının, aşağıda ayrıntısı yazılı itirazlar ile dava dilekçesinde sayılan plan hükümleri yönünden şehircilik ilkeleri, planlama esasları ve kamu yararına aykırı olduğundan iptali gerektiği iddia edilmektedir.
 
 …
@@ -39,6 +41,8 @@ Diğer kısımlar yönünden DAVANIN REDDİNE …
 
 ## Danıştay 6. D. 2016/4761 E., 2021/11912 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/730226300)
+
 Dava konusu İzmir-Manisa Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planının, aşağıda ayrıntısı yazılı itirazlar ile şehircilik ilkeleri, planlama esasları ve kamu yararına aykırı olduğundan iptali gerektiği iddia edilmektedir.
 
 …
@@ -54,6 +58,8 @@ planlama yaklaşımlarından olan bölgeleme ve kademelenme ile de bağdaştığ
 …
 
 ## Danıştay 6. D. 2021/6308 E., 2021/11601 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/772804500)
 
 …
 
@@ -73,6 +79,8 @@ Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile an�
 
 ## Danıştay 6. D. 2015/5099 E., 2021/11347 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/730318800)
+
 Davaya konu planın aşağıda her bir başlık ayrıntılı olarak yer verilen iddialar doğrultusunda şehircilik ilkelerine, planlama esaslarına ve kamu yararına aykırı olduğu ileri sürülmektedir.
 
 …
@@ -84,6 +92,8 @@ Davaya konu planın kararın içeriğinde ayrıntılı olarak yer verilen savunm
 1/100.000 öçekli planlar yapılırken her türlü yatırım kararının ya da değişik bakanlıklar veya kurumların yetkisinde olan planlama süreci sonucunda oluşan kararların ve görüşlerin temin edilmesi ve planlama süreci de gözönünde bulundurulması gerekmektedir. Böyle bir çalışma sonunda hazırlanmayan bir plan baştan mevzuata aykırı hale gelecektir. Böyle bir çalışma sonucunda elde edilen ve ÇDP'ye veri/girdi olarak kabul edilen hususların plan aynen aktarılması ya da plan genelinde değerlendirmeden ve alt ölçekli planlara yön verecek kararlar üretilmeden plana işlenmesinin kabulü halinde üst ölçekli çevre düzeni planı yapmanın bir anlamı olmayacak ÇDP'nin sadece verilerin toplandığı bir belge ve neredeyse imar planlarının bütünleştirildiği bir imar planı niteliğine bürünmesi sonucu doğacaktır.
 
 ## Danıştay 6. D. 2017/6600 E., 2021/10176 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/704662800)
 
 Davacı tarafından;
 1/100.000 ölçekli çevre düzeni planının E28 ve F28 sayılı paftalarına Filyos Serbest Bölgesinin işlendiğinin görüldüğü, bu paftaların serbest bölge olarak planlanan bölümünün iptal edilmesi gerektiği, Filyos vadisinin serbest bölge için doğru bir yer seçimi kararı olup olmadığının değerlendirilmesi gerektiği, Filyos vadisini her iki yandan sınırlayan tepelik alanların kireçsiz kahverengi orman toprakları ve kahverengi orman toprakları ile kaplanmış olduğu, Filyos çayı ve yan kollarının oluşturdukları vadi tabanlarını kaplayan alüvyal toprakların henüz oluşumlarını tamamlamamış ancak son derece verimli topraklar olduğu, bu nedenle vadi boyunca uzanan yerleşmelerin en önemli ziraat alanlarını meydana getirdikleri, dolayısıyla bölgedeki toprak yapısının bu alana yönelik arazi kullanım kararları geliştirilirken esas alınacak önemli bir kriter olduğu, bölgenin sel ve taşkına yönelik hassasiyetinin bulunduğu, vadideki arazi kullanım kararlarının doğal afet risklerini artıracak yönde değil, tam tersi riskleri en aza indirecek ve bölgenin iklim değişikliğine uyum ve dayanıklılığını artırıcı yönde olması gerektiği ancak dava konusu plan kararının bölgenin verimli ve kıt tarım arazilerinin
@@ -104,6 +114,8 @@ savunulmaktadır.
 
 ## Danıştay 6. D. 2016/6417 E., 2021/9125 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685715300)
+
 …
 
 -Dava alanla ilgili 2016 onanlı üst ölçekli ve alt ölçekli planların; planlama sürecine bakıldığında; üst ölçekli 1980, 1995, 2006 ve 2009 onanlı Çevre Düzeni Planlarında alanın "Askeri Alan" olarak planlandığı, bu alanın devir edilmesindeki temel koşulun Askeri Tesisler Yapımı karşılığında olması ve 15.06.2009 onanlı 1/100.000 ölçekli İstanbul İl Çevre Düzeni Planı’daki hükümler doğrultusunda; dava konusu alanın "askeri alanlarda süre gelen işlevlerin, Milli Savunma Bakanlığı’nın programı dâhilinde askeri alan dışına çıkarılması halinde, bu alanların öncelikle eksik olan sosyal ve teknik altyapı (eğitim, sağlık, kültürel tesis, hal, mezarlık, yeşil alan vb.) alanları olarak kullanılacaktır." hükmüne aykırı plan kararları üretmesi, plan bütünlüğünden uzak üst ölçekli plan kararları ile uygun olmayan hükümler ve yapılaşma koşulları getirmesi, 2.20 emsal değerine sahip konut+ticaret alanları önerisinin, 1/100.000 ölçekli İstanbul İl Çevre Düzeni Planı’nda belirtilen orman alanlarının korunması ve ormana yönelik gelişme baskısının engellenmesine yönelik ilkeye aykırı olması ve orman alanları üzerinde baskıya neden olması, orman alanı komşuluğunda özel konumu nedeniyle, TAKS;
@@ -115,6 +127,8 @@ alan hesaplarının sağlanamamış olması (7171 nüfusa yönelik sosyal altyap
 Dava konusu Toplu Konut İdaresi Başkanlığı (TOKİ) tarafından hazırlanan, Çevre ve Şehircilik Bakanlığı tarafından 19.01.2016 tarihinde onaylanan İstanbul İli, Sarıyer İlçesi, (… ada …, …, …, … parsel, … ada … parsel, … ada …,… parsel, … ada … parsel sayılı taşınmazlar ve çevresindeki alanı kapsayan) Ayazağa Gecekondu Önleme Bölgesi, 1/100.000 ölçekli İÇDP-17092,2 plan işlem numaralı İstanbul İli Çevre Düzeni Planı değişikliği, 1/5.000 ölçekli NİP-17063 plan işlem numaralı Nazım İmar Planı ve 1/1.000 ölçekli ... plan işlem numaralı Uygulama İmar Planının İPTALİNE …
 
 ## Danıştay 6. D. 2017/4844 E., 2021/7163 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/679282000)
 
 Dava konusu işlemin aşağıda belirtilen nedenlerle şehircilik ilkelerine, planlama esaslarına ve kamu yararına aykırı olduğu ileri sürülerek iptali gerektiği ileri sürülmektedir.
 
@@ -133,6 +147,8 @@ Yayla Koridoru-Yeşil Yol Projesi" hususu yönünden oyçokluğu, diğer hususla
 
 ## Danıştay 6. D. 2016/2336 E., 2021/6643 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/770408700)
+
 Çevre ve Şehircilik Bakanlığının 16/11/2015 tarihli işlemiyle onaylanan İzmir-Manisa Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planının iptali istenilmektedir.
 
 …
@@ -149,6 +165,8 @@ Her plan, planlar arası kademeli birliktelik ilkesi uyarınca yürürlükteki �
 Diğer kısımlar yönünden oybirliğiyle DAVANIN REDDİNE …
 
 ## Danıştay 6. D. 2016/1937 E., 2021/6642 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/713956800)
 
 16.11.2015 onay tarihli İzmir-Manisa Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planı değişikliğinin iptali istenilmektedir.
 
@@ -167,6 +185,8 @@ Diğer kısımlar yönünden DAVANIN REDDİNE …
 
 ## Danıştay 6. D. 2016/1831 E., 2021/6641 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/770438100)
+
 Çevre ve Şehircilik Bakanlığının 16/11/2015 tarihli işlemiyle onaylanan İzmir-Manisa Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planının iptali istenilmektedir.
 
 …
@@ -184,6 +204,8 @@ Diğer kısımlar yönünden DAVANIN REDDİNE …
 
 ## Danıştay 6. D. 2018/6668 E., 2021/6558 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/788131900)
+
 …
 
 … İdare Mahkemesinin … tarihli, E:…, K:… sayılı kararına karşı yapılan istinaf başvurusunun reddine dair … Bölge İdare Mahkemesi … İdari Dava Dairesince verilen … tarih ve E:…, K:… sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
@@ -193,6 +215,8 @@ Diğer kısımlar yönünden DAVANIN REDDİNE …
 Yukarıda sözü edilen mevzuat hükümlerine göre, alt ölçekli planların üst ölçekli planlarda belirlenen planlama ana ilkelerine, kararlarına uyumlu olması gerektiği, 1/25000 ölçekli çevre düzeni planının, leke plan olması itibarıyla ölçek bazında gösterilemeyen kullanımların 1/5000 ölçekli planda yer alabileceği, üst ölçekli planlarda yer verilmeyen ayrıntıların alt ölçekli planlarda yer almasının üst plana aykırılık oluşturmayacağından, uyuşmazlıkta, dava konusu imar planlarında yeni tanımlanan 30.00 m.lik imar yolunun 1/25000 ölçekli çevre düzeni planında gösterilmeden doğrudan 1/5000 ölçekli nazım imar planında düzenlenmesi, tek başına ve sadece bu yönüyle planların kademeli birlikteliği ilkesine ve dolayısıyla hukuka aykırılık oluşturmayacağı sonucuna ulaşılmaktadır.
 
 ## Danıştay 6. D. 2017/3629 E., 2021/6375 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685524600)
 
 Uyuşmazlık konusu 1/100.000 ölçekli Mersin-Adana Çevre Düzeni Planının, aşağıda başlıklar halinde detaylı olarak yer verilen iddialar ile hukuka aykırı olduğu ileri sürülerek iptali istenilmektedir.
 
@@ -212,6 +236,8 @@ sonradan onaylanan üst ölçekli planla (kazanılmış imar hakları korunarak)
 
 ## Danıştay 6. D. 2016/13803 E., 2021/6215 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686429800)
+
 Dava konusu işlemde şehircilik ilkelerine, planlama esaslarına ve kamu yararına aykırılık bulunmadığı ileri sürülerek davanın reddi gerektiği savunulmaktadır.
 
 …
@@ -226,6 +252,8 @@ Yayla Koridoru-Yeşil Yol Projesi" hususu yönünden oyçokluğu, diğer hususla
 
 ## Danıştay İdare Dava Daireleri Kurulu 2020/3281 E., 2021/974 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/700216200)
+
 Dairelerince yerinde yaptırılan keşif ve bilirkişi incelemesi sonucu düzenlenen raporda, "Dava konusu Çevre Düzeni Planı kapsamında enerji üretim alanlarına ilişkin somut verilere dayalı yer seçimi kararlarının ve ölçek-sayısı-istihdam (kapasite) öngörülerinin belirlenmediği, 8.36.2. sayılı plan hükmünün, çevre düzeni planının mekânsal, demografik ve sektörel projeksiyonları üzerindeki etkilerinin belirsiz olduğu, çevresel etkiler bağlamında arazi kullanım kararlarının oluşturulmadığı, termik santral içeriği yönünden sürdürülebilirlik ilkesi temelinde ekolojik-ekonomik karar uyumunun gözetilmediği, mekânsal-alansal kullanım kararları/yer seçimi tercihlerinin iyi tanımlanmadığı, bu yönüyle, dava konusu talebin gerek ilgili mevzuat gerekse planlama esasları-şehircilik ilkeleri yönünden uygun-tutarlı olduğu" şeklinde tespitlere yer verilmiş ise de; bilirkişilerin söz konusu eleştirilerinin, dava konusu 8.36.2 sayılı plan hükmü ile değil, enerji tesislerine ait alt ölçekli planların bu planda değişikliğe gerek kalmaksızın yürütüleceğine, diğer bir deyişle enerji tesislerine yönelik yer seçimi ve mekansal-alansal kullanım kararlarının çevre düzeni planı değil alt ölçekli plan kapsamında
 değerlendirileceğini düzenleyen 8.36.7 sayılı plan hükmü ile ilgili olduğu; uyuşmazlıkta, anılan 8.36.7 sayılı plan hükmünün dava konusu edilmediği, …
 
@@ -234,6 +262,8 @@ değerlendirileceğini düzenleyen 8.36.7 sayılı plan hükmü ile ilgili oldu�
 Kısmen davanın reddi, kısmen dava konusu işlemin iptali yolundaki Danıştay Altıncı Dairesinin temyize konu 10/07/2020 tarih ve E:2015/6640, K:2020/7114 sayılı kararının ONANMASINA …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2020/2709 E., 2021/793 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/695031700)
 
 Ayrıca davacının 1/25.000 ölçekli çevre düzeni planına yönelik iddiaları bakımından değerlendirmek gerekirse, Plan Açıklama Raporunun 3.4.1.6. sayılı maddesinde "Planlama Bölgesi içerisinde daha önce hazırlanmış olan 1/25000 Ölçekli Çevre Düzeni Planlarına (Erdek Kapıdağ Yarımadası, Edremit Körfezi Kıyı Kesimi, Güney Çanakkale Kıyı Kesimi, Karabiga-Gümüşçay, Kuzey Çanakkale Kıyı Kesimi, Gelibolu (Saroz) Yarımadası, Gökçeada, Bozcaada Çevre Düzeni Planları) bakıldığında alt ölçekli planların bu planlara aykırı gelişmiş nitelik ve niceliklere rastlanmaktadır. Bu planlar kapsamında geliştirilen mekânsal kullanımların, güncel veriler ve mevzuat gereği uygulama olanağı bulunmadığı, bu çerçevede kullanım kararlarının yenilenmesi ve güncellenmesi ihtiyacı doğmuştur. Plan kapsamında benzer karakteristik, sektörel yapı sergileyen yerleşimler esas alınarak ve geliştirilecek mekânsal kullanımların yoğunluğu ölçütü ile etkileme bölgesi dâhilinde yeni sektörel gelişim bölgesi belirlenecek ve plan kararları bu kapsamda geliştirilecektir." şeklinde hüküm bulunduğu, …
 

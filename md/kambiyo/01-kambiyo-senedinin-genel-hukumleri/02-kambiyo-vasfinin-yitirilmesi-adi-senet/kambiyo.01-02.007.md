@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 13. HD 2026/412 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197933100)
+
 Dava, itirazın iptali istemine ilişkindir.
 
 …
@@ -29,6 +31,8 @@ Dosya kapsamından, Ankara 12. İcra Hukuk Mah. 2023/1136 E- 2023/1507 K. sayıl
 
 ## İstanbul BAM 13. HD 2026/370 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198879100)
+
 Davacı vekili dava dilekçesinde özetle; Müvekkili tarafından, davalı aleyhine; ''Keşideci-borçlusu.... Şti. olan, ... A.Ş. .../İstanbul Şubesi tarafından, ... numaralı hesaptan düzenlenen, ... çek numaralı, 31.01.2019 keşide tarihli, 13.100,00 USD bedelli'' çekten kaynaklanan alacağın tahsili amacıyla, -davalı tarafından takipten önce ilgili çeke mahsuben yapılan kısmi ödeme düşülerek- 11.100,00 USD asıl alacak üzerinden ....
 
 …
@@ -36,6 +40,8 @@ Davacı vekili dava dilekçesinde özetle; Müvekkili tarafından, davalı aleyh
 Yukarıda da detaylı bir şekilde açıklandığı üzere İcra Mahkemesi kararları maddi anlamda kesin hüküm niteliği taşımadığından ve dava konusu çek davalının kabulünde olup, çekin kambiyo vasfını kaybettiğinin söylenmesi mümkün olmadığından Mahkemece aksinin kabulü ve faizin dava tarihinden itibaren başlatılması yerinde olmamış, davacı vekilinin bu yöndeki istinaf sebebi yerinde görülmüştür.
 
 ## Sakarya BAM 7. HD 2026/362 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199689400)
 
 İlk derece mahkemesince yapılan yargılama ve tüm dosya kapsamı birlikte değerlendirildiğinde; " ... Davanın REDDİNE ...
 
@@ -57,6 +63,8 @@ Zayi nedeniyle çek iptali davasının dinlenebilmesi için, ortada hukuken geç
 
 ## İstanbul BAM 43. HD 2026/361 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199418900)
+
 İLK DERECE MAHKEMESİ KARARI:İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "...Noterlik tarafından tasdik edilen ve aslının aynı olduğu tespit edilen çek için, bu belgenin çek aslı yerine geçecek mahkememizin kabulündedir. Bu nedenle ilk kararımızda da çek aslı davacı tarafından ibraz edilmesi halinde davanın kabulüne karar verileceği bildirilmiştir.
 
 …
@@ -68,6 +76,8 @@ Davaya konu edilen icra takibinin ilamsız icra takibi olması ve bu takip yolun
 Maddesinde itirazın iptali davasında, (...) takibinde haksız ve kötü niyetli görülürse alacaklının diğer tarafın talebi üzerine iki tarafın durumuna, davanın ve hükmolunan şeyin tahammülüne göre, red veya hükmolunan meblağın yüzde yirmisinden aşağı olmamak üzere, uygun bir tazminatla mahkum edileceği düzenlenmiştir.Eldeki davada dava konusu alacak likit (belirlenebilir) olup, davalının takibe itirazının haksız olmasına göre kabul edilen miktar üzerinden davacı yararına icra inkar tazminatına hükmedilmesine karar vermek gerekmiştir.Hukuk Genel Kurulunun 23.03.1974 tarihli ve 1971/8-143 E., 1974/262 K. sayılı kararında da vurgulandığı üzere dava açan kişinin kötüniyetli olması, yani hiçbir hakkı olmadığını bilmesi ya da durumu icabı bilmesi gerektiği hâlde sırf aleyhine dava açtığı kişiyi ızrar kastı taşıması gerekmektedir. Kendisini haklı bilerek dava açan kişinin davasının reddedilmesi hâlinde maddenin uygulanması düşünülemez (Yargıtay HGK'nın 08.04.2021 tarih ve 2017/1-1228 E. - 2021/443 K. sayılı kararı).
 
 ## İstanbul BAM 44. HD 2026/259 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196136400)
 
 Davalı ... ... A.Ş.vekili cevap dilekçesinde özetle; Davalı şirketin işbu davaya konu, 21/07/2012 keşide tarihli, davacılardan ...... .Ltd.Şti. keşideli ve 16.800,00.-TL bedelli çeki , diğer davalı, ... ...
 
@@ -82,6 +92,8 @@ yitirmiş olsa dahi adi belge niteliğindeki belgedeki borç miktarı kadar sebe
 ödemenin de icra takip dosyasına yansımadığı görülmüş olmakla davalı şirkete karşı borçlu olduğu; ayrıca hatır çeki kişisel defini de davalı iyiniyetli hamil davalıya yöneltemeyeceği belirtilmiştir.
 
 ## İstanbul BAM 15. HD 2026/151 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194714600)
 
 72/2 uyarınca icra takibi öncesinde menfi tespit davası açabilmek adına (Arabulucu sürecinde müvekkilin hacizle karşılaşmaması adına sayın mahkemeden tedbir talebinde bulunduklarını Tedbir sonrasında menfi tespit davası için dava şartı zorunlu arabulucuya başvurulacak ve dava ikame edilecek ve mahkemeye bildirimde bulunulacağını Taraflar arasındaki 23.05.2025 tarihli ... Hastanesi ....Montaj İşleri Birim Fiyat Sözleşmesi kapsamında davalıya verilmiş olan; 10.000.000-TL bedelli 23.05.2025 tanzim tarihli tanzim yeri İstanbul olan borçlusu .......... Şti., ... ve ...'ın ise müştereken ve müteselsil kefil olduğu vade tarihi boş olarak verilmiş bono ve 4.000.348-TL bedelli 23.05.2025 tanzim tarihli tanzim yeri İstanbul olan vade tarihi boş bırakılmış borçlusu ...... Şti., ... ve ...'ın ise müştereken kefil olduğu vade tarihi boş olarak verilmiş bono hakkında Duruşma yapılmaksızın İcra takibi başlatılmasının yasaklanması yönünde İHTİYATİ TEDBİR verilmesini talep ve dava etmiştir.Mahkemece 30/06/2025 tarihli 2025/...
 Değişik İş karar ile, Dosyaya sunulan çek sureti ve ekli belgeler incelendiğinde dosyanın mevcut durumu itibariyle tedbir için gerekli olan yaklaşık ispat şartının gerçekleştiği, mevcut durumda meydana gelebilecek bir değişme nedeniyle hakkın elde edilmesinin önemli ölçüde zorlaşacağı ya da tamamen imkânsız hâle geleceği, bu nedenle İİK'nın 72/2. Maddesi gereğince tedbir şartlarının oluştuğu, ancak davanın tarafı olmayan dava dışı üçüncü kişileri bağlayacak nitelikte ihtiyati tedbir verilmesinin mümkün olmayacağı (HMK m. 27), buna karşın çek hesabının bulunduğu banka şubesinin keşideci adına ödeme yaptığı ve zorunlu karşılık bedeli ile ilgili olarak da keşideciye rücu hakkının bulunduğu nazara alındığında banka tarafından keşidecinin çek hesabından ödeme yapılmaması yönünde tedbir verilmesi koşullarının oluştuğu, İİK'nun 72.maddesinde; ''...

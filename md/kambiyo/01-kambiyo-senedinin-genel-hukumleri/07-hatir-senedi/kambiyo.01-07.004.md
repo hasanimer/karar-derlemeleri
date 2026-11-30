@@ -39,6 +39,8 @@ Taraf vekillerinin ilk derece mahkemesi kararına ilişkin istinaf başvurusunun
 
 ## İstanbul BAM 12. HD 2025/688 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1142664600)
+
 İLK DERECE MAHKEME KARARI: Mahkemece; icra takibinin dayanağı olan bonoların 3 yıllık zamanaşımı sürelerinin dolduğu, davacı alacaklı tarafından davalı borçlular aleyhine kambiyo senetlerine mahsus takip yapılmayıp ilamsız icra takibi yapıldığı, TTK'nin 732.maddesinde belirtilen bir yıllık yasal süre içerisinde zamanaşımına uğrayan bonoların icra takibine konu edilmesi nedeni ile bu takibe dayalı olarak açılan itirazın iptali davasında sebepsiz zenginleşme hükümlerine göre uyuşmazlığın çözülmesi gerektiği, anılan düzenleme gereği ispat yükünün davalı tarafta olduğu, keşideci mirasçıları/davalıların sebepsiz zenginleşmediklerini ispat etmekle yükümlü oldukları, davalılar tarafından sebepsiz zenginleşilmediği hususunun ispat edilemediği, ayrıca davalılar vekilinin bonoların hatır senedi niteliğinde olduklarına ilişkin savunmasını ispata yarar delil sunulmadığı gerekçesiyle davalıların itirazlarının iptali ile takibin talepnamedeki diğer koşullar ile aynen devamına, 21.355,90-TL icra inkar tazminatının davalılardan tahsiline karar verilmiştir.
 
 …
@@ -60,6 +62,8 @@ Yargıtay 19. Hukuk Dairesinin...... esas, ...... karar sayılı ilamında ve yi
 Davacının istinaf başvuru talebinin ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2025/381 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1124319100)
 
 G E R E K Ç E: Dava, icra takibinden sonra açılan takibe konu bonodan dolayı borçlu olmadığının tespiti davasıdır. Mahkemece davanın kabulüne, davalı ... aleyhine kötüniyet tazminatına hükmedilmesi talebinin reddine, davalı ... Ticaret A.Ş.’nden alacağın %20’si kadar kötüniyet tazminatı alınmasına karar verilmiş, karara karşı davalılar vekili istinaf yargı yoluna başvurmuştur. İstinaf incelemesi, HMK'nın 355. maddesi gereğince, ileri sürülen istinaf başvuru nedenleri ve kamu düzeni yönüyle sınırlı olarak yapılmıştır. Davalılar vekili tarafından, davacının bonoya karşı borçlu olmadığını yazılı belge ile ispatlaması gerektiği ve Mahkemece delil kabul edilen Whatsapp yazışmalarının ve sesli mesajların delil niteliğinde olmadığı belirtilerek istinaf talebinde bulunulmuştur.
 Davacı tarafından dosyaya sunulan Whatsapp yazışmalarının ve ses kayıtlarının davalı ...’ya ait oldukları alınan bilirkişi raporu ve dosyaya gelen ... numaralı telefon hattının davalı ...’ya ait olduğuna dair bilgi, davalı ...’nun anlık fotoğraflarının mevcut olması, ilk derece Mahkemesince dinlenen ses kayıtlarının aynı kişiye ait olduğunun belirlenmesi ile ... tarafından davacıya gönderildikleri tespit edilmiş olup, bu Whatsapp yazışmaları ve ses kayıtları ile, davaya ve takibe konu senedin davalı ...’nun talebi üzerine davacı tarafından hatır senedi olarak düzenlendiği anlaşılmıştır. O halde, mahkemece Whatsapp yazışmaları ve sesli Whatsapp mesajlarının delil olarak değerlendirilerek, davacının borçlu olmadığının tespitine karar verilmesinde hukuka aykırılık yoktur. Davalı taraf yemin deliline de dayanmadığından, davalı vekilinin istinaf talebinin esastan reddine karar verilmiştir.
@@ -88,6 +92,8 @@ KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 02/07/2024 tari
 
 ## İstanbul BAM 12. HD 2024/1692 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1096242900)
+
 İLK DERECE MAHKEME KARARI: Mahkemece; dava konusu çekin davalı ... Şirketi'ne hatır çeki olarak verildiğine dair ispata elverişli yazılı delil sunamayan, verilen kesin süre içerisinde karşı tarafa bu konuda yemin teklif edip etmeyeceğini beyan etmeyen, kesin sürenin ihtar olunan sonucu olarak yemin deliline dayanmaktan vazgeçmiş sayılan davacı tarafın, İstanbul ... İcra Dairesi'nin ... Esas Sayılı takip dosyası dayanağı 325.000-TL bedelli çekin hatır çeki olduğunu ispat edemediği gerekçesiyle davanın reddine, davalı tarafın koşulları oluşmayan tazminat talebinin reddine karar verilmiştir.
 
 …
@@ -95,6 +101,8 @@ KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 02/07/2024 tari
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2024/1504 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1073626800)
 
 Her ikisi de görünüşte temlik cirosu olarak yapıldığından bu cironun teminat amacıyla inançlı temlik cirosu mu, yoksa gizli (örtülü) rehin cirosu mu olduğunun tespit edilmesi gerekir. Zira, çeklerde yapılan cironun gizli (örtülü) rehin cirosu kabul edilmesi halinde ciro geçersiz olurken, teminat amacıyla inançlı temlik cirosu olarak kabul edilmesi halinde ise geçerli bir cironun varlığından söz edilecektir. Tereddüt bulunması halinde her ikisi de teminat vermek amacıyla yapılan ve birbiriyle karıştırılma ihtimali yüksek olan bu iki tür ciroyu birbirinden ayırmak için tarafların iradesine bakılmalıdır. Bu kapsamda tarafların kambiyo sözleşmesinde veya ellerinde bulunan belgelerde kullandıkları "rehin" ve "teminat" sözcüklerinden gizli (örtülü) rehin cirosunun, "temlik" sözcüğünden ise teminat amaçlı inançlı temlik cirosunun varlığı sonucu çıkarılmamalıdır.
 Çek üzerine yapılan görünüşte temlik cirosunun gizli (örtülü) rehin cirosu mu yoksa teminat amacıyla inançlı temlik cirosu mu olduğu hususunun tam olarak belirlenememesi halinde, sırf rehinde borçlunun durumunun daha avantajlı olduğu hususuna bakılarak değil, uygulamada (özellikle bankacılık uygulamasında) hangi işlemin tercih edilmekte olduğuna ağırlık verilerek karara varılması gerekir ki, kambiyo senedi üzerinde tam bir hak sağlaması ve alacağın rehne göre daha kolay elde edilebilmesi sebebiyle bankalar tarafından kredi işlemlerinde, teminat amacıyla inançlı temlik cirosu tercih edilmektedir. Dolayısıyla bankacılık uygulaması kapsamında taraflar arasında yapılan teminat işleminin rehin mi yoksa inançlı temlik mi olduğu hususunda ihtilaf çıkması halinde, inançlı temlik lehine fiili bir karine bulunmaktadır.Çekte rehin cirosu geçersiz olduğundan bir çeki rehin cirosuyla devralan kişinin yetkili hamil olmadığı hususu düzenleyen tarafından mutlak def'i kapsamında ileri sürülebilecek bir konudur.
@@ -111,6 +119,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun KA
 
 ## İstanbul BAM 16. HD 2024/1455 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1065959200)
+
 G E R E K Ç E:Talep, karşılıksız çek nedeniyle ihtiyati haciz talebine ilişkindir.Mahkemece ihtiyati haciz talebinin kabulüne karar verilmiş, aleyhine ihtiyati haciz kararı verilenlerden ... Sanayi ve Ticaret Limited Şirketi tarafından karara yapılan itirazın reddi kararına karşı süresi içinde istinaf yargı yoluna başvurulmuştur.İstinaf incelemesi, HMK'nın 355. maddesi gereğince, ileri sürülen istinaf başvuru nedenleri ve kamu düzeni yönüyle sınırlı olarak yapılmıştır.Her ne kadar ihtiyati haciz kararına itiraz eden tarafça talebe konu çekin hatır çeki olarak ...’a verildiği iddia edilmişse de, çek üzerinde buna dair bir açıklamanın ve kaydın mevcut olmadığı, yasal süresinde bankaya ibraz edilen çekin karşılıksız olduğunun tespit edildiği, ... Sanayi ve Ticaret Limited Şirketi’nin çekin keşidecisi, ...
 Faktoring A.Ş.’nin ise çeki ciro yoluyla elinde bulunduran kişi olduğu, İİK’nun 257/1. maddesindeki ihtiyati haciz koşullarının mevcut olduğu, çekin hatır çeki olarak verilip verilmediğinin bu aşamada incelenemeyeceği, bu nedenle Mahkemece ihtiyati hacze yapılan itirazın reddine karar verilmesinde usul ve yasaya aykırılık bulunmadığı anlaşılmakla, aleyhine ihtiyati haciz kararı verilen ... Sanayi ve Ticaret Limited Şirketi’nin istinaf talebinin reddine karar verilmiştir.
 
@@ -118,10 +128,14 @@ H Ü K Ü M: Yukarıda açıklanan gerekçe ile:1-6100 sayılı HMK.'nın 353/1-
 
 ## İzmir BAM 17. HD 2024/1209 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1039567300)
+
 Yine davacıların davalı olarak gösterdikleri davalı ... Şti. yönünden açılan davada ... Ltd. Şti.’nin ticari kayıtlarında ... Şti.’nin defter ve kayıtlarına göre de, ... Ltd. Şti.’nin 701.944,33 TL borçlu olduğu, 31.12.2009 tarihi itibariyle mevcut olan bu alacak için ... Ltd. Şti.’nin İzmir 7. İcra Müdürlüğünün 2009/18517 Esas ve 2009/18518 Esas sayılı dosyalarıyla takip yaptığı, takiplerde 200.400,00 TL karşılıksız çek ve 500.000,00 TL bedelli karşılıksız çeke istinaden takiplerin yapıldığı, yapılan incelemede ... Ltd. Şti.’nin kesmiş olduğu 200.400,00 TL tutarlı faturada teslim alanını imzası bulunmayan satış gösterildiği, 500.000,00 TL tutarlı - 08.10.2009 keşide tarihli çeke ve diğer çeke 09.10.2009 tarihinde bankadan karşılıksız kaşesi vurulduğu, ... Ltd. Şti.’nin 10.06.2009- 30.06.2009- 31.08.2009- 16.09.2009 ve 29.09.2009 tarihlerinde ... Ltd. Şti.’ne aynı tutarlı çeklerin hem verildiği hem de geri alındığı, bu çeklerin ... Ltd.
 Şti. ile aynı tarih ve yevmiye fişlerinin içerisinde 3 firma arasında kayıtlar oluşturularak hatır çeki açıklamalarının yazıldığı, alınan en son bilirkişi raporunda önceki raporlardan farklı olarak görüş değiştirilerek çek iade bordrosu incelenmesi ile 200.400 TL tutarlı çekin icra takibi yapılmasına karşın ... Ltd. Şti. tarafından borçlu ... Ltd. Şti.’ne iade edilmesi nedeniyle 31.12.2009 tarihi itibari ile alacağının 516.344,30 TL olduğunun tespit edildiği, böylece İzmri 7. İcra Müdürlüğünün 2009/18518 E sayılı dosyası yönünden talep edilen 500.000 TL’lik çeke istinaden istenen 527.744,70 TL alacağın varlığının kabulü gerektiği belirtilerek ... Ltd. Şti.’ne karşı açılan davanın kısmen kabulü ile İzmir 7. İcra Müdürlüğünün 2009/18517 E sayılı dosyasında sıra cetvelinde ayrılan payının terkini ile yargılama gideri ve vekâlet ücreti dâhil olmak üzere öncelikle İzmir 1. ATM’nin 2009/791 ve 2009/792 E sayılı dosya davacıları, ... ve ...’ın alacağının garameten karşılanması için tahsisine, artan kısmın ... Ltd. Şti.’ne ödenmesine, davacıların İzmir 7. İcra Müdürlüğünün 2009/18518 E sayılı dosya yönünden alacakları bulunmadığından davanın reddine karar vermek gerekmiştir.
 
 ## İstanbul BAM 44. HD 2024/691 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1020596100)
 
 İlk Derece Mahkemesi Kararı: Mahkemece; "1-Kanıtlanamayan Davanın Reddine, 2-Davalının Koşulları Oluşmayan Tazminat Talebinin Reddine " karar verilmiştir.
 
@@ -177,12 +191,16 @@ Davacı vekilinin istinaf talebinin KABULÜ ile; Konya .. Asliye Ticaret Mahkeme
 
 ## İstanbul BAM 37. HD 2023/1906 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/912410700)
+
 K A R A R Dava, itirazın iptaline ilişkindir. Bakırköy 13. Asliye Hukuk Mahkemesince, "... Somut olayımızda dava konusu alacağın kaynağı kambiyo senetidir.Taraflar arasında kambiyo senedi haricinde temel ilişki olmayıp kambiyo senetloeri Türk Ticaret Kanununda düzenlenmiş olduğundan TTK 4/1-A maddesi gereği görevli mahkemenin Ticaret mahkemesi olduğu değerlendirilmekle mahkememizce görevsizlik kararı verilip..." gerekçesiyle görevsizlik kararı verilmiştir. Bakırköy 4. Asliye Ticaret Mahkemesi ise, "... HMK 115.
 Maddeye göre dava şartları bakımından yapılan inceleme sonucunda;" Somut olayda, davacı, davalının bir güzellik merkezine ortak olması düşüncesi ile davalıya 1 adet 10.000 TL bedelli hatır çeki verdiği ve kredi kartından 2.800 TL kozmetik malzeme satın aldığı, çekin ödeme tarihi geldiğinde davalının çeki ödememesi nedeniyle çekin karşılığını kendisinin ödediği, kredi kartı borcunu davalının ödemediği, bu nedenle davalıya karşı icra takibi başlattığı, davalının icra takibine itiraz ettiği, davacının yapılan itirazın iptali ile takibin devamına karar verilmesini talep ettiği, taraflar arasında ticari bir ilişki olmadığı, davacının davalı adına ödemiş olduğu bedelin tahsilini talep ettiği, uyuşmazlığın genel hükümlere göre çözüme kavuşturulması gerektiği, bu nedenle uyuşmazlığa asliye hukuk mahkemesinde bakılıp sonuçlandırılması gerekmektedir. T.C.İSTANBULBÖLGE ADLİYE MAHKEMESİ 37. HUKUK DAİRESİ DOSYA NO: 2017/920 KARAR NO:
 2017/924 " Dava konusu alacak temelinde de tarafların tacir olmadığı , davacının yapılan itirazın iptali ile takibin devamına karar verilmesini talep ettiği, taraflar arasında ticari bir ilişki olmadığı, davacının davalı adına ödemiş olduğu bedelin tahsilini talep ettiği, uyuşmazlığın genel hükümlere göre çözüme kavuşturulması gerektiği anlaşılmakla aşağıdaki şekilde Mahkememizin karşı görevsizliği ..." gerekçesiyle görevsizlik yönünde hüküm kurmuştur.6102 sayılı Türk Ticaret Kanununun 4/1. maddesinde her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları ve çekişmesiz yargı işlerinin ticari dava ve ticari nitelikte çekişmesiz yargı işi sayılacağı hüküm altına alınmış, maddenin (a) bendinde bu kanunda öngörülen hususlardan doğan hukuk davaları ile çekişmesiz yargı işlerinin ticari dava ve çekişmesiz yargı işi sayılacağı belirtilmiştir.
 Diğer yandan, aynı Kanunun 778/I-1. maddesi poliçenin iptale ilişkin 757 ilâ 763. madde hükümlerinin bono yönünden de uygulanacağı yönünde düzenleme sevk etmiş olup, 6102 sayılı TTK'nın 757/I. maddesi ve 30.06.2012 tarihinde yayımlanarak yürürlüğe giren ve 6102 sayılı TTK'nın 4 ve 5. maddelerinde değişiklik öngörün 6335 sayılı Kanun gereğince açıkça bu tür işlerde ticaret mahkemesi yetkili kılınmıştır.Somut olayda, davacı ile davalı arasındaki hukuki ilişkide takibe konu senedin sahte olarak düzenlendiği kambiyo senedinin geçersiz olduğu iddia edildiğinden kambiyo senedinden kaynaklanan uyuşmazlığın Bakırköy 4. Asliye Ticaret Mahkemesinde görülüp sonuçlandırılması gerekmektedir. (T.C. YARGITAY 20. Hukuk Dairesi ESAS NO : 2019/6372 -KARAR NO : 2020/712)
 
 ## Adana BAM 9. HD 2023/1086 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/973281600)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili şirket tarafından, davalı aleyhine Adana 2. İcra Müdürlüğü'nün ... esas sayılı dosyası ile ilamsız icra takibi başlatıldığını, takibin dayanağının ... Bankası'na ait, ... nolu, 07/05/2016 keşide tarihli, 315.000,00.TL bedelli çek olduğunu, davalı tarafça takibe itiraz edildiğini, takibin durması üzerine müvekkilinin ilgili çekten alacağını alamadığını, davalının sebepsiz olarak zenginleştiğini ileri sürerek itirazın iptaline ve alacağın % 20'sinden aşağı olmamak üzere icra inkar tazminatına hükmedilmesini talep etmiştir.
 

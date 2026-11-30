@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 43. HD 2023/822 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/954773800)
+
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "Dava konusu çekin incelenmesinde keşidecisinin davacı lehtarının ... olduğu, lehtar cirosunda çekin davacıya geçtiği anlaşılmıştır. Çekin takibe konu edildiği İstanbul Anadolu ...
 
 …
@@ -35,6 +37,8 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davalı vekilinin is
 
 ## İzmir BAM 11. HD 2023/487 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/879364100)
+
 GEREKÇE : Asıl ve birleşen davalar hatır çeki nedeni ile bedelsizlik iddiasına dayalı borçlu bulunmadığının tespiti ile bu çeklerin kötü niyetli olarak temlik ve ciro edilmesi nedeniyle ödendenen çek bedellerinin istemine ilişkin olup, ilk derece mahkemesince yukarıda yazılı gerekçeyle asıl davanın kabulüne, birleşen davaların reddine karar verilmiştir.
 
 …
@@ -42,6 +46,8 @@ GEREKÇE : Asıl ve birleşen davalar hatır çeki nedeni ile bedelsizlik iddias
 İzmir 1.Asliye Ticaret Mahkemesince verilen 14.03.2016 gün ve 2019/436 E. 2020/544 K. sayılı kararının KALDIRILMASINA …
 
 ## Kayseri BAM 6. HD 2022/2328 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/826307700)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: İddia ve savunmalar, yapılan yargılama, toplanan deliller, hüküm kurmaya elverişli bilirkişi heyet raporu ve tekmil dosya mündericatı birlikte değerlendirildiğinde; "...Dava, icra takibinden sonra açılan ve kambiyo senedinden kaynaklanan menfi tespit talebine ilişkindir. Davaya konu edilen çek incelendiğinde; işbu çekin davacılardan ...
 
@@ -56,6 +62,8 @@ KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 14/06/2022 tari
 
 ## İstanbul BAM 16. HD 2022/2037 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/840719100)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, tensiple birlikte davanın arabuluculuk dava şartına tabi olduğu, ancak dava şartının yerine getirilmediği gerekçeleriyle davanın dava şartı yokluğu nedeniyle usulden reddine karar verilmiş, kararı davacı vekili istinaf etmiştir.
 
 …
@@ -69,6 +77,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacı vekilinin istinaf talebinin
 
 ## İstanbul BAM 44. HD 2022/1709 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/844147400)
+
 Hukuk Dairesinin E. 2007/1426 K. 2007/4773 T. 15.3.2007 tarihli, yine 12. Hukuk Dairesinin E. 1998/5354 K. 1998/5828 T. 21.5.1998 tarihli içtihatları da aynı doğrultudadır.
 Somut olayda, dosyadaki bilgi ve belgelere göre dava konusu çek üzerinde çekin bankaya teminat amaçlı veya rehin cirosu ile devredildiğine ilişkin herhangi bir açıklama bulunmadığı, banka tarafından verilen ve verilecek olan cevapların davacı ve davalı arasındaki ilişkinin ispatını sağlamayacağı, davalının Banka olmadığı, davalının lehtar olduğu bu sebeple teminat olarak çekin bankaya verilmiş olduğu beyan edilse bile, bu durumun davacı ve davalı arasındaki çek ilişkisinin hatır çeki olduğu sonucuna ulaştırmayacağı, çek üzerindeki ciro şekil itibariyle temlik cirosu niteliğinde olup, taraflar arasındaki özel anlaşmalara göre teminat veya rehin amacıyla devredildiğine ilişkin iddianın yazılı veya diğer kesin deliller ile ispatlanamadığı, dava konusu çekin hukuki niteliğine uygun olarak temlik cirosu ile devredildiği ve ödeme amacıyla verildiği, davacı her ne kadar dava konusu çeklerin hatır çeki olarak verildiğini iddia etmiş ise de, bu iddiasını ispata yarar bilgi, belge ve delilin dosyaya yansımadığı, taraflar arasındaki borç ilişkisi senede bağlandığından, senede karşı senetle ispat kuralı gereği senetlerin hatır senetleri olarak verildiği iddiasının kesin delillerle ispat
 edilmesi gerektiği, çek ödeme aracı olup, ticari olarak çekin kural olarak mevcut bir borcun tediyesi amacıyla verildiğinin kabulü gerektiği, davacı vekilince delil olarak taraf ticari defterlerinin gösterildiği ve ticari defterlerde borçlu olmadığının anlaşılması sebebiyle hatalı karar verildiği ileri sürülmüşse de, ticari defterlerin 6100 Sayılı HMK'da kesin delil olarak kabul edilmediği, davacı vekilinin dosyaya iddiasını kanıtlayacak mahiyette yazılı ve kesin delil sunamadığı, dolayısıyla ispat yükü üzerinde olan davacının bu iddiasını ispatlayamadığı, davacı taraf, senedin hatır senedi olarak verildiğini kesin delillerle ispat edemediğinden, bu doğrultuda ilk derece mahkemesince açıklanan ve benimsenen sebeplerle dosya içeriğine, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, hukuki ilişkinin nitelendirilmesine, dosyadaki tespitlere ve uyuşmazlığa uygulanması gereken hukuk kurallarına göre, 6100 Sayılı HMK'nın 355. maddesi gereğince istinaf sebepleriyle sınırlı olarak yapılan inceleme sonucunda ilk derece mahkemesi kararında esas yönünden yasaya aykırılık bulunmadığı anlaşılmakla, davacı vekilinin istinaf talebinin, 6100 Sayılı HMK'nın 353/1-b/1. maddesi
@@ -77,6 +87,8 @@ gereğince esastan reddine karar verilmesi gerektiği kanaat ve sonucuna varıla
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Usûl ve yasaya uygun İstanbul Anadolu 5. Asliye Ticaret Mahkemesi'nin 16/04/2019 tarih ve 2016/225 E., 2019/466 K. sayılı kararına karşı davacı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 22. HD 2022/1562 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/831271100)
 
 Davalı vekili, icra takibine konu takip dayanağı olan belgelerin hukuken hiçbir geçerliliğinin söz konusu olmadığını, her iki tarafın muhasebecisinin aynı kişi olduğunu, müvekkilinin muhasebe kayıtlarına işlendiği iddia edilen kayıt ve bilgilerin müvekkilinin bilgisi dışında olduğunu, davacının 2013 yılından itibaren müvekkilinin borç aldığını beyan ettiğini, 587.000,00 TL gibi bir meblağın borç olarak verilmesinin hayatın olağan akışına ters olduğunu, durumun muhasebe hatasından başka bir şey olmadığını, davacı şirketin temsilcisi olan ... ile Eskişehir ilinde faaliyette bulunan... arasında eskiye dayalı gizli bir ortaklık bulunduğunu, 2016 yılı başında müvekkilinin eniştesi olan ve davacı şirketin sahibi ...'in müvekkilini arayarak...'la mal bağlantısı olduğunu ve hatır çekine ihtiyacı olduğunu belirterek müvekkilinden 947.000,00 TL'lik muhtelif tarihlerde düzenlenmiş hatır çeklerini vermesini istediğini, bu çeklerin ödenmemesi halinde kendisinin ödeyeceğini beyan ettiğini, ...'in hatır çeklerinin karşılığında ödeme yaptığını, bu ödemelerin...'ın carisinden düşülmesi gerekirken her iki tarafın ortak muhasebecisinin bu paraları davacı şirkete müvekkilinin borcu olmamasına rağmen
 borcu varmış gibi işlem yaptığını, müvekkilinin muhasebe kayıtlarına borç olarak yazılan miktarlarda... firmasına verilen çeklerin miktarları, tarihleri ve saatlerinin uyuştuğunu bildirerek davanın reddini istemiştir.
@@ -121,6 +133,8 @@ Davacı vekilinin istinaf talebinin KABULÜ ile; Konya ... Asliye Ticaret Mahkem
 
 ## Adana BAM 9. HD 2022/1115 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/819362200)
+
 Davalı TEB A.Ş. vekili cevap dilekçesi özetle; dava konsu çekte ki davacı ... imzasının sahte olduğunun tespiti halinde müvekkilinin dava konusu çeki son ... Yayıncılık Turz.
 
 …
@@ -134,6 +148,8 @@ Kıymetli evrak niteliğinde olan çek bankaya ibraz edilmediği zaman son hamil
 Davacı şirket, çeki keşide eden olarak TTK'nin 818/1-m maddesi atfıyla TTK'nin 732 maddesine göre sebepsiz zenginleşme hükümlerine göre hamile karşı sorumlu olup, sebepsiz zenginleşmediğini ispat etmelidir. Her ne kadar davacılar vekili istinaf dilekçesinde, davaya konu çekin davacı şirket tarafından diğer davacıya hatır çeki olarak verildiğini, bu nedenle davacı şirketin sebepsiz zenginleşmediğini iddia etse de, hatır çeki yönündeki definin şahsi defi olması nedeniyle davalı hamile karşı ileri sürülmesi mümkün olmadığı gibi, bu husus ispat da edilmediğinden davacı yanın çekin hatır çeki olduğu yönündeki istinaf sebebi yerinde görülmemiştir.
 
 ## Bursa BAM 5. HD 2022/966 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/805539800)
 
 Davalı taraf davaya cevap vermemiştir.
 
@@ -165,6 +181,8 @@ Bununla birlikte davacı taraf dava dilekçesinde yemin deliline de dayanmış o
 
 ## İstanbul BAM 44. HD 2022/220 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/733413100)
+
 Davacı tarafın ıslah dilekçesi kapsamı nazara alındığında; senedin hatır senedi olarak düzenlendiği iddiasını tekrarla, düzenlenmesi sırasında iradesinin sakatlandığını, "rıza hilafına" elden çıktığını iddia ederek, dava sebebini ıslah etmiş, senedin bedelsiz olduğu iddiasını ve menfi tespit netice-i talebini değiştirmediğinden HMK 181. maddesinde belirtilen kısmi ıslah niteliğindedir.Mahkemece,; Takip ve davaya konu senedin bono vasfında olduğundan, mücerretlik ilkesinin geçerli olduğu, davacının hatır senedi olarak düzenlendiğini, teminat olarak verildiğini kesin delillerle kanıtlaması gerektiği, bu konuda yazılı delil sunulmamış olduğu, dava konusu bonoda davalının lehtar olarak adının bulunduğu dikkate alındığında, ıslah dilekçesi ile ileri sürülen "davalı tarafından hileyle ele geçirildiği" iddiasının dinlenemeyeceği, davacının davaya konu iddialarını kanıtlayamadığı, dava dilekçesinde yemin deliline dayanıldığından yemin teklif hakkının hatırlatıldığı, davacı tarafça davalıya yemin teklif edildiği, davalının usulüne uygun yemin ederek, davaya konu senedin nakit karşılığı alındığını, hatır senedi olmadığını beyan ettiğinden, kanıtlanamayan davanın reddine karar verilmiştir.
 Mahkemece senedin hatır senedi olduğu belirtildiğinden, senedin ticari ilişkide teminat olarak kullanılmak üzere düzenlendiği ilk dava dilekçesi dışında ıslah dilekçesinde de belirtildiğinden, ıslah dilekçesinden öncesine ilişkin sebeplere dayanılarak gerekçe oluşturulduğuna ilişkin istinaf sebebinin reddine karar verilmesi gerekmiştir. İddia ediliş şekline göre davacının öncelikle senedin hatır senedi olduğunu, düzenlemesi sırasında iradesinin sakatlandığını ve takiben elinden rızası hilafına çıktığını kanıtlaması gerekir. Kambiyo senetleri, kural olarak mevcut bir borç için düzenlendiklerinden, teminat maksadıyla düzenlenmeleri istisnaidir ve bu durumun da soyutlukla yakından ilişkisi bulunmaktadır. Bono metnine teminat amacıyla verildiğinin yazılması hâlinde senedin soyutluğu ortadan kalkmakta ve devir kabiliyeti sınırlanmakta, bu ibarenin yazılmaması hâlinde ise keşidecinin teminat iddiasının ispatlanması, lehdarla sınırlı olmak üzere, yazılı delile ihtiyaç göstermektedir.
 
@@ -174,12 +192,16 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Usûl ve yasaya uygun 
 
 ## İstanbul BAM 44. HD 2021/1599 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/712856600)
+
 Türk Medeni Kanunu'nun 6. maddesi hükmü uyarınca kanunda aksine bir hüküm bulunmadıkça, taraflardan her biri hakkını dayandırdığı olguların varlığını kanıtlamakla yükümlüdür. İleri sürdüğü bir olaydan kendi yararına haklar çıkarmak isteyen kimsenin, iddia ettiği olayı kanıtlaması gerekir (HMK.md.190). İspat yükü, hayatın olağan akışına aykırı durumu iddia eden ya da savunmada bulunan kimseye düşer.
 Davacı her ne kadar dava konusu çekin hatır çeki olarak verildiğini iddia etmiş ise de, bu iddiasını ispata yarar bilgi, belge ve delilin dosyaya yansımadığı, senetle ispat kuralı gereği çekin hatır çeki olarak verildiği iddiasının kesin delillerle ispat edilmesi gerektiği, dolayısıyla ispat yükü üzerinde olan davacının bu iddiasını ispatlayamadığı, davacı taraf, senedin hatır çeki olarak verildiğini kesin delillerle ispat edemediğinden ve yemin deliline de dayanmadığından (emsal yaragıtay 19 HD'nin 2015/2735-15286 esas ve karar sayılı, 23/11/2015 günlü ilam) davanın reddine karar verilmesi gerekirken, hatalı değerlendirme sonucu davanın kabulüne karar verilmesi doğru olmadığından davalı vekilinin istinaf başvurusunun kabulüne, 6100 Sayılı HMK'nın 353/1-b/2. maddesi gereğince İlk Derece Mahkemesi kararının kaldırılmasına, fakat yapılan hata yeniden yargılamayı gerektirmediğinden, Dairemizce re'sen kanıtlanamayan davanın reddine karar verilmesi gerektiği kanaat ve sonucuna varılarak aşağıdaki hüküm kurulmuştur.
 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Davalı vekilinin istinaf isteminin KABULÜ ile, 2- İstanbul 3. Asliye Ticaret Mahkemesinin 24/10/2017 tarih, 2016/726 E., 2017/904 K. Sayılı kararının 6100 Sayılı HMK'nın 353/1-b/2. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 44. HD 2021/1456 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/704470300)
 
 HMK 190. maddesi uyarınca bir iddiadan yarar sağlayan taraf iddiasını ispat etmekle yükümlüdür. Çek kambiyo hukukundaki niteliği gereği ödeme vasıtasıdır. Çekteki imza inkar edilmediği için, hatır çeki olduğunu kanıtlamak davalı tarafa aittir. Davalı taraf yargılamaya katılmamış, delil sunarak çekin hatır çeki olduğunu kanıtlamadığından bu yöne ilişkin istinaf sebebinin reddine karar verilmiştir. Davacının son istinaf sebebi; Davacı ile uzlaşıldığı ve kendisine ödeme yapıldığından borç bulunmadığına ilişkindir. ... Sorgun Şubesi'nden gelen yazı cevabından, çekin takas şubesine ibrazında karşılığı bulunmadığından, karşılıksız kaşesinin basıldığı tespit edildiğinden, çekin tahsili yolu ile ödendiği kanıtlanmadığı gibi, başka ödeme belgesi sunularak ödeme kanıtlanmadığından, davalının ödeme ile borcun kapatıldığına ilişkin istinaf sebebinin de yerinde olmadığından reddi gerekmiştir.
 Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, hukuki ilişkinin nitelendirilmesine, dosyadaki tespitlere ve uyuşmazlığa uygulanması gereken hukuk kurallarına göre, 6100 Sayılı HMK'nın 355. maddesi gereğince istinaf sebepleriyle sınırlı olarak yapılan inceleme sonucunda ilk derece mahkemesi kararında esas yönünden yasaya aykırılık bulunmadığı anlaşılmakla, davalı vekilinin istinaf talebinin, 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince esastan reddine karar verilmesi gerektiği kanaat ve sonucuna varılarak aşağıdaki hüküm kurulmuştur.
@@ -201,6 +223,8 @@ Taraf ticari defter ve kayıtlarında 2006 yılından devir gelen 29.177,50 TL h
 
 ## İzmir BAM 17. HD 2021/373 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/638487900)
+
 Dava, zaman aşımına uğramış çekten dolayı alacağın tahsiline yönelik icra takibine yapılan itirazın iptali istemine ilişkindir.
 
 …
@@ -213,6 +237,8 @@ Davalı beyanları ile davaya konu çeklerin hatır çeki olarak verildiği beya
 
 ## İstanbul BAM 16. HD 2020/2031 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/613082900)
+
 C-)İlk Derece Mahkemesi Kararı: İlk derece mahkemesince; " İhtiyati tedbir talebinin lehdar kısmının sahte olarak doldurulduğu iddiasına dayandığı görülmüştür. Davacı taraf senetlere ilişkin fotoğraflar, senedi hatır senedi olarak ...' nin yazılı beyanı ve soruşturma dosyasına delil olarak dayanarak değişik esas üzerinden 21.Asliye Ticaret Mahkemesine başvuruda bulunarak tedbir kararı almıştır. Tedbir kararı İ.İ.K.' nun 72.md./3 kapsamında icra dosyasına yatan paranın alacaklıya ödenmemesi yönünde verilmiştir. Davacı taraf, tedbir talebinde ileri sürdüğü gerekçelerle mahkememizde Menfi tespit davası açmıştır. Tedbir kararının yasal dayanağı İ.İ.K.' nun 72.md.sidir. İ.İ.K.' nun 72.md./3 aynen '' İcra takibinden sonra açılan menfi tespit davasında ihtiyati tedbir yolu ile takibin durdurulmasına karar verilemez. Ancak, borçlu gecikmeden doğan zararları karşılamak ve alacağın yüzde onbeşinden aşağı olmamak üzere göstereceği teminat karşılığında, mahkemeden ihtiyati tedbir yoluyle icra veznesindeki paranın alacaklıya verilmemesini istiyebilir.'' şeklinde düzenlenmiştir.
 İ.İ.K.' nun 72.md.si kapsamında ki tedbir talebi menfi tespit davasının konusu olabileceği anlaşılmakla birlikte 6100 sayılı Kanunun 389.md. sinin de değerlendirilmesi gerekecektir. Tedbirin şartlarının ilgili kanun maddesinde '' Mevcut durumda meydana gelebilecek bir değişme nedeniyle hakkın elde edilmesinin önemli ölçüde zorlaşacağından ya da tamamen imkânsız hâle geleceğinden veya gecikme sebebiyle bir sakıncanın yahut ciddi bir zararın doğacağından endişe edilmesi hâllerinde, uyuşmazlık konusu hakkında ihtiyati tedbir kararı verilebilir.'' şeklindedir. Davacı tarafın iddiasının 6102 Sayılı Kanunun 776.md.si kapsamında senedin zorunlu unsurlarından olan lehdar kısmının sonradan sahte olarak doldurulduğunu iddiasına yönelik olduğu görülmüştür. Tedbir kararını veren mahkemece iddianın yaklaşık ispat koşulu sağlandığına yönelik tespiti mahkememizce yerinde görüldüğünden tedbir kararına itirazın reddine karar verilmiştir" şeklinde karar verildiği görülmüştür.
 
@@ -222,6 +248,8 @@ H Ü K Ü M:Yukarıda açıklanan gerekçe ile 1 - Davalı yanın istinaf başvu
 
 ## İstanbul BAM 16. HD 2020/1989 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/611095000)
+
 MAHKEME KARARI; İstanbul 6. Asliye Ticaret Mahkemesi'nin 27/12/2016 tarihli 2014/1391 Esas-2016/1054 Karar sayılı kararıyla; "davacı vekilinin ticari defterler üzerinde bilirkişi incelemesi yapılmasını istemiş ise de, dava dilekçesinde ticari defterlere delil olarak dayanılmadığı ve davalının muvafakat etmemesi nedeniyle taraf şirketlerin ticari defterleri üzerinde bilirkişi incelemesi yapılmasına ilişkin ara karardan rücu edildiği,,,Çekin ödeme aracı olduğu, bunun dışında nedenlerle (hatır çeki, ödünç olarak) herhangi bir alacağa dayanmaksızın verildiği ve tahsili halinde bedelin keşide edilene iade edileceği iddiasının HMK nun 200 vd. maddelerine göre yasal ve yazılı delillerle kanıtlanması gerektiği, yazılı delil sunulmadığı, davalı tarafa yemin teklifinde de bulunulmadığı, davanın kanıtlanamadığı" gerekçesiyle davanın reddine, dava ıslah ile alacak davasına dönüştüğünden davalı tarafın kötüniyet tazminatı talebinin de reddine karar verilmiştir.
 
 …
@@ -230,12 +258,16 @@ H Ü K Ü M: Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin istinaf istem
 
 ## İstanbul BAM 12. HD 2020/274 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/575487100)
+
 GEREKÇE: Talep, hatır çeki olarak düzenlendiği ve bankaya ibraz yoluyla tahsil edildiği ileri sürülen çekin bedelinin, çek lehdarına veya 3.kişilere ödenmesinin önlenmesi yönünde ihtiyati tedbir kararı verilmesi istemine ilişkindir.İlk derece mahkemesince ihtiyati tedbir istemi kabul edilmiş, itiraz üzerine yukarıda açıklanan gerekçelerle itirazın reddine karar verilmiştir.HMK 389.m. “ Mevcut durumda meydana gelebilecek bir değişme nedeniyle hakkın elde edilmesinin önemli ölçüde zorlaşacağından ya da tamamen imkânsız hâle geleceğinden veya gecikme sebebiyle bir sakıncanın yahut ciddi bir zararın doğacağından endişe edilmesi hâllerinde, uyuşmazlık konusu hakkında ihtiyati tedbir kararı verilebilir. “ şeklinde,HMK 390/3 m. ise “Tedbir talep eden taraf, dilekçesinde dayandığı ihtiyati tedbir sebebini ve türünü açıkça belirtmek ve davanın esası yönünden kendisinin haklılığını yaklaşık olarak ispat etmek zorundadır.” şeklinde düzenlenmiştir.
 Somut olaya döndüğümüzde, dosya kapsamında mevcut ceza soruşturma dosyasında alınan beyanlar, ... mesajları, çek ve tahsilat makbuzu bilgileri, banka dekontları ve tüm deliller dikkate alındığında, dosyanın geldiği aşama itibariyle tedbir talep eden tarafın iddiasının yaklaşık olarak ispatı koşulunun gerçekleştiği sonuç ve kanaatine varılmış olup, ilk derece mahkemesinin ihtiyati tedbire itirazın reddine dair ek kararında bir isabetsizlik görülmemiştir. Açıklanan nedenlerle ihtiyati tedbire itiraz eden vekilinin istinaf başvurusunun esastan reddine yönelik aşağıdaki şekilde hüküm kurulmuştur.
 
 HÜKÜM: Yukarıda açıklanan nedenlerle: İhtiyati tedbire itiraz eden/karşı taraf vekilinin istinaf başvurusunun HMK 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2019/946 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/496376600)
 
 …
 
@@ -245,6 +277,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle;1-İhtiyati tedbir isteyen vekilinin i
 
 ## İstanbul BAM 12. HD 2019/80 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/466908400)
+
 Davacı vekili, nakit ihtiyacı olduğunu söyleyen ve bir kaç gün içinde bedelinin nakit olarak ödeneceği sözünü veren davalıya bonolar verildiğini, ancak davalının daha sonra kendisinden alacaklı olduğunu ileri sürerek bonoların bedelini ödemekten kaçındığını, dolayısıyla bonoları haksız ve hile ile ele geçirdiğini ve daha sonra kötüniyetli olarak icra takibine konu ettiğini ileri sürmüş, davalı ise bonoların borca mahsuben verildiğini savunmuştur.
 
 …
@@ -252,6 +286,8 @@ Davacı vekili, nakit ihtiyacı olduğunu söyleyen ve bir kaç gün içinde bed
 Somut olayda ise, davacılar bu iddialarını ispat edememişlerdir. Kaldı ki davacı ... tarafından iş bu dava açılmadan önce, takibe konu senetlere ilişkin olarak İstanbul 3.İcra Hukuk Mahkemesi’nin 2015/361 Esas sayılı dosyası üzerinden de bir dava açılmış ve o davada davacı tarafça senetlerin borca karşılık verildiği, ancak bedelleri ödenmiş olmasına rağmen icra takibine konu edildiği ileri sürülmüştür. Dolayısıyla davacı taraf her iki davada birbiriyle çelişen beyanlarda bulunmuş, o davada senetlerin hatır senedi olarak verilmediğini kabul etmiştir. Bu durumda davacı tarafın hatır senedi iddiasını ispatlayamadığı, hatta kendi iddiasını kendi beyanı ile çürüttüğü sonuç ve kanaatine varılmıştır.
 
 ## İstanbul BAM 16. HD 2018/1661 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/418061900)
 
 Davacı vekili 13/04/2016 havale tarihli dilekçesi ile davasını ıslah ederek 104.000 TL'ye hükmedilmesini istemiştir.
 

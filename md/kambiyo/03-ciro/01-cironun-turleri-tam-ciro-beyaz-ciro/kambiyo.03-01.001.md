@@ -49,6 +49,8 @@ Davacı vekilinin temyiz itirazlarının kabulüyle direnme kararının Özel Da
 
 ## Yargıtay HGK 2024/212 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1039007400)
+
 Davacı vekili; müvekkili şirketin sipariş usulü ile davalı şirketten krema (ham yağ) satın aldığını, bu kapsamda Ziraat Bankası A.Ş'ye ait 0012038 seri numaralı 07.10.2015 keşide tarihli 150.000,00 TL bedelli ve Türk Ekonomi Bankası A.Ş'ye ait 7128900 seri numaralı 07.10.2015 keşide tarihli 150.000,00 TL bedelli iki adet çekin davalıya verildiğini, sipariş maksatlı olarak önceden verilen çeklere karşılık kremaların müvekkiline teslim edilmediğini ileri sürerek müvekkilinin söz konusu çekler nedeniyle davalıya borçlu olmadığının tespitine karar verilmesini talep etmiştir.
 
 Davalı, usulüne uygun tebligata rağmen davaya cevap vermemiştir.
@@ -65,6 +67,8 @@ Bu sebeple, senedi tahsil için gerekli işlemleri yapmaya yetkili olmakla birli
 Birleşen dava yönünden davacı vekilinin temyiz itirazlarının reddi ile direnme kararının ONANMASINA …
 
 ## Yargıtay HGK 2024/82 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008178400)
 
 Davacı vekili; müvekkilinin siparişe konu mal karşılığı davalı şirkete avans olarak 06.09.2016 ve 15.09.2016 keşide tarihli her biri 156.900,00 TL bedelli çekleri teslim ettiğini, davalı şirketin siparişe konu demir malzemelerini eksiksiz teslim edeceğini ve teslim edememesi durumunda çeklerin bedelsiz kalacağını taahhüt etmesine rağmen mal teslimini gerçekleştirmeden çekleri diğer davalı bankaya kullandığı kredilerin teminatı olarak teslim ettiğini, bedelsiz kalan çeklerin rehin cirosuyla devri nedeniyle davalı bankanın herhangi bir hak talebinde bulunamayacağını ileri sürerek bedelsiz kalan çekler nedeniyle müvekkilinin borçlu olmadığının tespitine karar verilmesini istemiş, yargılama sırasında çeklerin bedelinin ödenmesi sebebiyle bu bedelin davalı bankadan istirdadına karar verilmesini talep etmiştir.
 
@@ -84,12 +88,16 @@ Davalı banka vekili cevap dilekçesinde; çeklerin temlik cirosuyla müvekkilin
 
 ## Yargıtay HGK 2023/704 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919923700)
+
 6102 sayılı T.T.K.nun 778. maddesi ile bonolar hakkında da uygulanan aynı kanunun 681/2. maddesinde ise "Düzenleyen, poliçeye "emre yazılı değildir" ibaresini veya aynı anlamı ifade eden bir kaydı koymuşsa, poliçe ancak alacağın temliki yoluyla devrolunabilir ve bu devir alacağın temlikinin hukuki sonuçlarını doğurur" hükmü yer almaktadır.
 
 Takibe konu senet incelendiğinde senedin nama yazılı düzenlendiği, bedelin malen alındığı kaydının bulunduğu, borçlunun keşideci, alacaklının lehtardan sonraki ciranta olduğu anlaşılmıştır. Bono, poliçe ve çek kanun gereği emre düzenlenen senetlerdir. Bu senetler üzerine ciranta tarafından konulan ciro edilemeyeceği kaydı senedi nama yazılı bir kambiyo senedi haline getirmez ise de keşideci tarafından konulan ciro edilemeyeceği kaydı senedi nama yazılı hale getirir. (Prof.Dr.Fırat Özten Kıymetli evrak Hukuku 2.Bas. sayfa 638-639). Bu şekilde nama yazılı hale gelen senedin ciro edilme imkanı kalmaz. Ancak alacağın temliki yolu ile devredilebilir. Bu yasağa rağmen yapılan ciro alacağın temliki hükümlerine tabi olur. Zira nama yazılı senetler ancak alacağın temliki sonuçlarını yaratmak üzere devredilebilirler. Nama yazılı senet üzerinde yapılan ciroda temlikin sonuçlarını yaratabilir. (Fırat Özten Kıymetli Evrak Hukuku 2.Bas. sayfa 200)Bu durumda senedi temellük edene karşı keşideci her türlü defiilerini ileri sürebilir. (H.G.K.11.4.2007 tarih 12-206/202 sayılı kararı) Takip dayanağı senet nama yazılı olarak düzenlenmiştir.
 Buna rağmen lehtar tarafından kaşe basılıp imzalanmak suretiyle yapılan ciro beyaz ciro olup bu devir alacağın temliki niteliği taşımamaktadır.
 
 ## Yargıtay HGK 2022/1773 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/863646200)
 
 Davacı vekili dava dilekçesinde; davalı ... Tur.
 
@@ -109,6 +117,8 @@ Mahkemece davacının ticarî ilişkisi bulunan ... şirketine karşı ileri sü
 
 ## Yargıtay HGK 2022/1490 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858783600)
+
 Davacılar vekili dava dilekçesinde; davalı tarafından 11.000 Dolar bedelli bononun dayanak yapılarak müvekkilleri ... ve diğer müvekkillerinin murisi ... hakkında Ankara 3. İcra Müdürlüğünün 2004/7566 E. sayılı dosyasında icra takibi yapıldığını, söz konusu bonoda davalının senedi tahsil cirosu ile devralan hamil olduğunu, senedi davalıya ciro eden dava dışı ...'ın senetteki 1.000 Dolar ibaresini 11.000 Dolar olarak tahrif ederek sahtecilik ve dolandırıcılık suçlarını işlediği gerekçesiyle Ankara 4.
 
 …
@@ -120,6 +130,8 @@ Davalı vekili cevap dilekçesinde; müvekkilinin bonoyu tahsil cirosuyla almas�
 Temlik cirosu, senetten doğan tüm hakları senedi devralana geçirmek amacıyla yapılır. Temlik cirosunda, cirodan sonra senedin devralana teslimi gerekir. Aksine düzenleme olmadıkça ciro, kural olarak temlik için yapılmış sayılır. Cironun temlikten başka bir amaçla yapıldığını iddia eden kişi bu durumu yazılı delille ispatlamalıdır (Öztan, s. 579). Temlik cirosu tam ciro şeklinde yapılabileceği gibi beyaz ciro şeklinde de yapılabilir.
 
 ## Yargıtay HGK 2022/470 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/790218800)
 
 Davacı vekili dava dilekçesinde; davalının müvekkili aleyhine İstanbul 18.
 
@@ -136,6 +148,8 @@ Bu düzenlemeler birlikte değerlendirildiğinde; çekin bir başka anlatımla �
 Çekte hak sahibi olabilmek için yetkili hamil olmak gerekir. TTK’nın 790. maddesine göre, cirosu kabil bir çeki elinde bulunduran kişi, son ciro beyaz ciro olsa bile, kendi hakkı müteselsil ve birbirine bağlı cirolardan anlaşıldığı takdirde yetkili hamil sayılır. Bu maddeden de anlaşıldığı üzere bir çeki elinde bulunduran kişi yetkili hamil olduğunu yani çek üzerindeki hakkın kendisine ait olduğunu çek üzerinde bulunan birbirini takip eden geçerli ciro zinciri ile ispat edebilir.
 
 ## Yargıtay HGK 2022/426 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/781982700)
 
 Davacı vekili dava dilekçesinde; müvekkili şirket ile davalı ... ve Yapı Elemanları San. ve Tic. Ltd.
 
@@ -154,6 +168,8 @@ Az önce bahsedildiği üzere; uyuşmazlık çıkaran kambiyo borçlusunun, fakt
 Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6217 sayılı Kanun’un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici Madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2021/1513 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/724676700)
 
 Davacı vekili dava dilekçesinde; müvekkili tarafından keşide edilen 30.11.2011 keşide tarihli 10.000TL ve 30.12.2011 keşide tarihli 10.000TL bedelli çeklerin 24.12.2010 tarihinde müşterisi olan dava dışı ... Halı Mefruşat Tic.
 
@@ -175,6 +191,8 @@ Her ne kadar çeki elinde bulunduran kişi yetkili hamil olduğunu ispat edememi
 
 ## Yargıtay HGK 2021/1101 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/709914500)
+
 Kambiyo senetlerine özgü haciz yolu ile takip yapan alacaklı, kambiyo hukuku mucibince takip hakkına sahip olmadığı, özellikle alacaklının kambiyo senedinin yetkili hamili olmadığı, kambiyo senedinin borçlusu olmayan kişiye karşı takip yaptığı veya protesto çekmesi gereken hallerde protesto çekmediği (veya takip konusu çeki süresinde muhatap bankaya veya bir takas odasına ibraz etmediği) halde, icra müdürü takip talebini kabul ederek borçluya kambiyo senetlerine mahsus haciz yoluna ilişkin (10 örnek) ödeme emri gönderirse, borçlu, beş gün içinde icra mahkemesine şikâyette bulunarak, kambiyo senetlerine mahsus haciz yolu ile takibin iptalini sağlayabilir. İcra mahkemesi de süresinde yapılan şikâyet veya itiraz dolayısıyla usulü dairesinde kendisine (icra mahkemesine) gelen (intikal eden) işlerde, takip dayanağı senedin kambiyo senedi niteliğinde olmadığını veya alacaklının kambiyo hukuku mucibince takip hakkına sahip bulunmadığını kendiliğinden (re'sen) nazara alır (inceler).
 Bu incelemesi sonucunda, icra mahkemesi, takip dayanağı senedin kambiyo senedi niteliğinde olmadığı veya alacaklının kambiyo hukuku mucibince (gereğince) takip hakkına sahip bulunmadığı kanısına varırsa, icra takibinin iptaline karar verir (İİK m. l70/a-2) (Kuru, Baki: İcra ve İflas Hukuku, Ankara 2013, s. 810,811).
 
@@ -185,6 +203,8 @@ Bu incelemesi sonucunda, icra mahkemesi, takip dayanağı senedin kambiyo senedi
 Borçlu vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay HGK 2021/99 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/660633800)
 
 Davacı vekili; davalının müvekkiline olan borcunu ödemek amacıyla lehtarı bulunduğu 21.09.2009 keşide ve 19.10.2009 vade tarihli, 85.000,00TL bedelli bonoyu ciro yoluyla imzalayarak verdiğini, anılan bononun vadesinde ödenmemesi üzerine dava dışı keşideci ve davalı aleyhine icra takibi başlatıldığını, ancak davalının takip konusu bonodaki imzaya itiraz ettiğini, Ankara 5.
 
@@ -209,6 +229,8 @@ Davacı vekilinin temyiz itirazlarının reddi ile direnme kararının ONANMASIN
 
 ## Yargıtay HGK 2020/615 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/615853900)
+
 Davacı vekili 18.07.2012 harç tarihli dava dilekçesinde; müvekkili şirket yetkilisinin 30.12.2010 günü aracını park ettiği yerden sahte plakalı araç kullanan kişilerce aracının camı kırılmak suretiyle içinden boş ve dolu çeklerinin çalındığını, 31.05.2011 keşide tarihli 5.000TL bedelli dava konusu çekin de çalınan çekler arasında bulunduğunu, olay nedeniyle yapılan şikâyet üzerine Büyükçekmece Cumhuriyet Başsavcılığının 2011/506 E. sayılı dosyasında soruşturma yürütüldüğünü, çek üzerinde tedbir kararı olduğu hâlde davalının Bakırköy 15.
 
 …
@@ -224,6 +246,8 @@ Davalı vekili 10.08.2012 havale tarihli cevap dilekçesinde; davacı ile ... ve
 Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesine göre uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2019/1219 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579508100)
 
 Bu yasal düzenlemeler göstermektedir ki borçlunun kambiyo senedindeki imzaya itirazını ödeme emrinin tebliğinden itibaren 5 gün içinde icra mahkemesine bildirmesi, icra mahkemesinin de bu itirazı İİK'nın 170. maddesi ile atıf yapılan aynı Kanunun 68/a maddesinin 4. fıkrasında yer alan yönteme göre denetlemesi gerekir. Bu inceleme sonucunda imzanın borçlunun eli ürünü olmadığının belirlenmesi hâlinde ise itirazın kabulüne karar verilerek senedi takibe koymada kötü niyeti veya ağır kusuru bulunduğu belirlenen alacaklının senede dayanan takip konusu alacağın yüzde yirmisinden aşağı olmamak üzere tazminata ve alacağın yüzde onu oranında para cezasına mahkûm edilmesi icap eder.
 

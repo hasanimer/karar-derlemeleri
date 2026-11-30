@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2013/23194 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/616718300)
+
 Davacı vekili, davalı şirket ve davalı ...'nin 2 adet çek ile müvekkiline borçlandığını, gününde ödenmeyince takibe konulduğunu, takibe yapılan itiraz üzerine 7.500,00 TL bedelli çekin kambiyo vasfını taşımayışı nedeni ile iptal edildiğini, diğer çekle ilgili olarak ise 6 ay işlemsiz kalması nedeni ile karşı yanın şikayeti üzerine icranın geri bırakılmasına karar verildiğini, takibe devam olanağı kalmayınca her iki çekin de ilamsız takip yolu ile icraya konulduğunu, buna yapılan itiraz üzerine de takibin durduğunu, alacağın tahsiline takip hukuku bakımından olanak bırakılmadığını, borçluların çek ile yaptığı borçlanmanın karşılığında sebepsiz olarak zenginleştiğini iddia ederek, 15.400,00 TL'nin vade tarihlerinden itibaren işleyecek ticari faizi ile birlikte tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, çek bedelleri zamanında icraya konmadığı için müvekkili tarafından ...'ye ödendiğini, dava konusu çeklerin hatır çeki olarak verildiğini, davacının aralarındaki ilişkiyi ispat etmesi gerektiğini, çeklerin kambiyo vasfı taşımadığını savunarak davanın reddine, %40'tan az olmamak üzere davacı tarafından tazminat ödenmesine karar verilmesini talep etmiştir.
@@ -35,6 +37,8 @@ Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesind
 SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı şirket vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 11. HD 2013/21815 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/565935600)
 
 Davacı vekili, müvekkili şirketin borçlusu dava dışı ...'ndan olan alacağına karşılık ...'nun lehtar, davalının keşidecisi olduğu iki adet çek aldığını, çekleri yasal süresi içinde bankaya ibraz ettiğinde lehtar ve keşidecinin aralarındaki menfi tespit davasında alınan ihtiyati tedbir kararı nedeni ile işlem yapılamadığı banka tarafından çeklerin arkasına yazıldığını, müvekkilinin alacağını alabilmek için bu davanın sonuçlanmasını beklediğini, Bakırköy 1.
 
@@ -52,6 +56,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin temyi
 
 ## Yargıtay 19. HD 2013/18952 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/488416400)
+
 Davalı davaya cevap vermemiştir.
 
 Mahkemece, hükme esas alınan bilirkişi raporuna göre TTK'nun 644. maddesinde düzenlenen sebepsiz zenginleşme davasının bir yıllık zamanaşımına tabi olduğu, bir yıllık sürenin çekin zamanaşımına uğradığı tarihden başlayacağı somut olayda zamanaşımına uğramış çeke dayalı icra takibinin bu bir yıllık süre dolduktan sonra yapıldığı ve böylece davacının 6762 sayılı TTK'nun 644. maddesindeki haktan yararlanamayacağı, anılan yasa maddesinde öngörülen yasal şartların oluşmadığı gerekçesiyle davanın reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
@@ -62,6 +68,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA 
 
 ## Yargıtay 12. HD 2013/18669 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/52770900)
+
 Alacaklı tarafından çeke dayalı olarak kambiyo senetlerine mahsus yol ile icra takibine başlandığı, örnek 10 nolu ödeme emri tebliği üzerine borçlunun yasal sürede icra mahkemesine yaptığı başvuruda, takip dayanağı çekin zamanaşımına uğradığını ileri sürerek takibin iptalini istediği anlaşılmıştır. Borçlu vekilinin başvurusu bu hali ile icra takibinin kesinleşmesinden önceki döneme ilişkin zamanaşımı itirazı olup, İİK. nun 169/a maddesine dayalıdır. Borca itiraz hakkında uygulanması gereken İİK. nun 169/a-5 maddesi uyarınca; “İtirazın kabulü kararı ile takip durur.
 
 O halde, mahkemece, borçlunun, zamanaşımı itirazı kabul edildiğine göre, İİK.nun 169/a-5.maddesi uyarınca takibin durdurulmasına karar verilmesi gerekirken, takibin iptaline hükmedilmesi isabetsiz olup hükmün bu nedenle bozulması gerekir ise de anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması gerekmiştir.
@@ -69,6 +77,8 @@ O halde, mahkemece, borçlunun, zamanaşımı itirazı kabul edildiğine göre, 
 SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile Gaziantep 2.İcra Mahkemesinin 29.01.2013 tarih ve 2012/580 esas, 2013/37 karar sayılı kararının hüküm bölümünün ilk paragrafında yer alan “takibin iptaline” sözcüklerinin silinerek karar metninden çıkartılması …
 
 ## Yargıtay 12. HD 2013/18363 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/52942600)
 
 6273 Sayılı Kanun'un 7.maddesiyle 6762 Sayılı T.K'nun 726.maddesinde yapılan değişiklikle çeklerde 6 ay olan zamanaşımı süresi 3 yıla çıkartılmıştır. Yukarıda açıklanan ilkelere göre değişiklikle getirilen 3 yıllık zamanaşımı süresinin uygulanabilmesi için çekin ibraz süresinin bitim tarihinin yasanın yürürlüğe girdiği 03.02.2012 tarihinden sonraki bir tarih olması gerekir. Belirtilen tarihten önce zamanaşımı süresi dolmuş ise bunun canlandırılması ve sürenin üç yıla çıkarılması kazanılmış hakları ortadan kaldıracağından hukuk devleti ilkesi ile bağdaşmaz. Bu nedenle ibraz süresi 03.02.2012 tarihinden önce biten çeklerde uygulanacak olan zamanaşımı süreleri altı ay, sonraki çeklerde üç yıldır. Somut olayda takibin dayanağı çeklerin ibraz sürelerinin bitim tarihi 03.02.2012 tarihinden öncesine ait olup 6 aylık zamanaşımına tabidirler.
 
@@ -79,6 +89,8 @@ TTK'nun 662.maddesinde zamanaşımını kesen sebepler, dava açılması, takip 
 SONUÇ :Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK'nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 11. HD 2013/17383 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/696285200)
 
 Davacı vekili, davalı tarafından keşide edilen 18.02.2009 keşide tarihli 22.500 TL bedelli çekin dava dışı Balaban Tavukçuluk Yem. San. Tic.
 
@@ -96,6 +108,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin tüm temyiz itirazla
 
 ## Yargıtay 19. HD 2013/16416 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/510615200)
+
 Davalı ... cevap dilekçesinde ve duruşmadaki beyanında, davaya konu çeki davadışı ...' a arsa almak üzere ciro ettiğini, daha sonra arsa işinden vazgeçildiği halde çekin iade edilmeyip başka şahıslara ciro edildiğini, kendisinden haksız olarak para istenmekte olduğunu, çekin zamanaşımına uğradığını beyanla, davanın reddini ve davacı aleyhine %40 kötüniyet tazminatına karar verilmesini talep etmiştir.
 
 Mahkemece yapılan yargılama sonucunda, tüm dosya kapsamına göre, takibe konu alacak dayanağı adi havale hükmünde ve yazılı delil başlangıcı mahiyetinde ise de, davacının davalı tarafından inkar edilmeyen 09.....2005 tarihli belge ile toplam ....500-TL alacağının bulunduğunun anlaşıldığı belirtilerek, davalı ... yönünden davanın kısmen kabulü ile daha önceden temerrüt ispat edilemediğinden takip tarihinden yasal faiz yürütülecek şekilde itirazın iptali ile takibin devamına, alacak yargılamayı gerektirdiğinden icra inkar tazminatı talebinin reddine, diğer davalı yönünden ise davanın reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
@@ -106,6 +120,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, hükmün davacı yararına BOZULMASINA
 
 ## Yargıtay 12. HD 2013/15595 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/58663200)
+
 Çeke dayalı olarak yapılan kambiyo senetlerine mahsus haciz yolu ile takipte borçlu, takibin kesinleşmesinden önceki tarihleri ileri sürmekle birlikte takibin kesinleşmesinden sonraki dönemde de 6 aylık zamanaşımı süresinin geçtiğini ve takibin zamanaşımına uğradığını belirterek, icranın geri bırakılmasına karar verilmesini talep etmiş, mahkemece, takibin kesinleşmesinden önceki döneme ilişkin olarak 5 günlük itiraz süresinin geçtiği, kesinleşme sonrası dönem için ise 6273 Sayılı Kanun'un 7. maddesi ile değiştirilen 6762 Sayılı TTK'nun 726. maddesine göre zamanaşımının 3 yıl olarak dikkate alınması gerektiği, 3 yıllık zamanaşımı süresinin dolmadığı belirtilerek istem reddedilmiştir.
 
 03.02.2012 tarih ve 28193 (mükerrer) sayılı Resmi Gazete yayımlanarak yürürlüğe giren 6273 Sayılı Kanun'un 7. maddesiyle değişik 6762 Sayılı TTK'nun 726. maddesinde; "Hamilin; cirantalarla keşideci ve diğer çek borçlularına karşı haiz olduğu müracaat hakları ibraz müddetinin bitiminden itibaren üç yıl geçmekle müruruzamana uğrar. Çek borçlularından birinin diğerine karşı haiz olduğu müracaat hakları bu çek borçlusunun çeki ödediği veya çekin dava yolu ile kendisine karşı dermeyan edildiği tarihten itibaren üç yıl geçmekle müruruzamana uğrar" düzenlemesi yer almaktadır.
@@ -115,6 +131,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, hükmün davacı yararına BOZULMASINA
 SONUÇ : Borçlunun temyiz itirazlarının reddi ile sonucu doğru mahkeme kararının yukarıda yazılı nedenlerle İİK.'nun 366. ve HUMK.'nun 438. maddeleri uyarınca (ONANMASINA)
 
 ## Yargıtay 19. HD 2013/15220 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/489454000)
 
 Davalı vekili, müvekkilinin dava dışı ...'na ait eczanedeki ilaçları devraldığını, karşılığında 50.000 TL'lik bir adet çek ile dava konusu 53.000 TL'lik çeki düzenlediğini, sözkonusu çek bedellerini de ödediğini bildirerek davanın reddini istemiştir.
 
@@ -127,6 +145,8 @@ Hal böyle olunca; takip konusu çekin zamanaşımına uğramış olması nedeni
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2013/15187 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/489527200)
 
 Davacı, davalı aleyhine çeke dayalı olarak başlatılan icra takibinin davalının haksız itirazı sonucu durduğunu ileri sürerek itirazın iptali ile takibin devamına ve icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
@@ -144,6 +164,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA 
 
 ## Yargıtay 11. HD 2013/13059 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1041789000)
+
 Davacı vekili, müvekkili tarafından montaj tüm riskler sigorta poliçesi ile dava dışı şirketler tarafından gerçekleştirilen imalat ve montajların sigortalandığını, sigortalanan buhar kazanı projesi kapsamında taşıyıcı kiriş imalatı için ihtiyaç duyulan malzemenin davalı şirketten satın alındığını, ancak alınan malzamenin ayıplı olması nedeniyle hasar oluştuğunun tespit edildiğini, bu durumun derhal davalıya ihbar olunduğunu, hasar bedelinin müvekkilince sigorta ettirene ödendiğini ileri sürerek, 84.207,28 TL'nin faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, BK'nın 207. maddesi uyarınca davanın zamanaşımına uğradığını savunarak, davanın reddini istemiştir.
@@ -158,6 +180,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin bütün temyiz itiraz
 
 ## Yargıtay 12. HD 2013/11435 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/53600300)
+
 Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü: Çeke dayalı olarak kambiyo senetlerine mahsus haciz yolu ile yapılan takipte borçlu, takibin kesinleşmesinden sonra 6 aylık zamanaşımı süresinin geçtiğini ve takibin zamanaşımına uğradığını ileri sürerek icranın geri bırakılmasına karar verilmesini talep etmiş, mahkemece 6273 Sayılı Kanunun 7. maddesi ile değiştirilen 6762 Sayılı T.T.K.'nun 726. maddesine göre zamanaşımının 3 yıl olarak dikkate alınması gerektiği, 3 yıllık zamanaşımı süresinin dolmadığı, ayrıca 6 aylık süreyi aşan işlem bulunmadığı gerekçesiyle istem reddedilmiştir. 03.02.2012 tarih ve 28193 (mükerrer) sayılı Resmi Gazete yayımlanarak yürürlüğe giren 6273 Sayılı Kanunun 7. maddesiyle değişik 6762 Sayılı TTK 'nun 726. maddesinde;
 "Hamilin; cirantalarla keşideci ve diğer çek borçlularına karşı haiz olduğu müracaat hakları ibraz müddetinin bitiminden itibaren üç yıl geçmekle müruruzamana uğrar. Çek borçlularından birinin diğerine karşı haiz olduğu müracaat hakları bu çek borçlusunun çeki ödediği veya çekin dava yolu ile kendisine karşı dermeyan edildiği tarihten itibaren üç yıl geçmekle müruruzamana uğrar" düzenlemesi yer almaktadır. İlke olarak, herhangi bir kanun veya düzenleyici kural, hukuksal sonuçlarını yürürlüğe girdiği tarihten sonrası için doğurmaya başlar. Bunun doğal sonucu da, yasaların yürürlüğe girmelerinden önceki olayları etkilememeleri, yani geçmişe etkili olmamalarıdır. Yasaları uygulama durumunda bulunanlar, başta mahkemeler olmak üzere, onları geriye yürür sonuçlar doğuracak şekilde yorumlamamakla yükümlüdürler. Hukuk güvenliği bunu gerektirir. Kanun koyucu bu kaidenin aksine düzenleme yapabilir. Yargıtay Hukuk Genel Kurulu'nun; 09.03.1988 tarih ve 1987/2-860 E., 1988/232 K.; 13.10.2004 gün ve 2004/10-528 E., 2004/533 K; 06.04.2005 tarih ve 2005/10-183 E., 2005/241 K sayılı kararları da aynı yöndedir.
 Bundan ayrı olarak devam eden uyuşmazlıklarda, tamamlanmamış hukuki durumlara yeni yasa veya düzenleyici kural, "derhal yürürlüğe girme" (I'etfet immediat de la loi novelle) niteliği nedeniyle uygulanacak ve hukuki sonuçlarını doğuracaktır. Tamamlanmış hukuki durumların yeni yasa veya düzenleyici kuraldan etkilenmemesi, kazanılmış hakların saklı tutulması gereğinden kaynaklanan bir sonuçtur. Türkiye Cumhuriyeti Anayasası'nın 2. maddesi hükmüne göre, Türkiye Cumhuriyeti sosyal bir hukuk devletidir. Kazanılmış hak kavramı, her ne kadar açık bir biçimde Anayasa'da düzenlenmemiş ise de, bunun hukuk devleti kavramının temel taşlarından biri olduğu ve Anayasa'nın bünyesinde mündemiç bulunduğu, Türk Kamu Hukuku'nda, öğretide ve yargısal kararlarda benimsenmektedir. 6273 Sayılı Kanun'un 7.maddesi ile 6762 Sayılı TTKnun 726.maddesinde yapılan değişiklikle çeklerde 6 ay olan zamanaşımı süresi 3 yıla çıkarılmıştır.
@@ -165,12 +189,16 @@ Yukarıda açıklanan ilkelere göre değişiklikle getirilen 3 yıllık zamana�
 
 ## Yargıtay 12. HD 2013/11089 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/53307100)
+
 Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü : Sair temyiz itirazları yerinde değil ise de; Alacaklı tarafından çeke dayalı olarak kambiyo senetlerine mahsus haciz yoluyla başlatılan takibe karşı borçlunun, 02.04.2010 ile 23.05.2011 tarihleri arasında dosyanın altı ay işlemsiz bırakılması nedeniyle zamanaşımının dolduğunu belirterek icranın geri bırakılması istemi ile icra mahkemesine başvurduğu, mahkemece; takip kesinleşmeden, kesinleşmesinden sonraki dönemle ilgili olarak İİK.nun71/son maddesi gereğince itirazda bulunulamayacağı belirtilerek istemin reddine karar verildiği anlaşılmıştır. İ.İ.K.’nun 168/5.maddesi gereğince borçlunun, borcu olmadığını veya borcun itfa edildiğini, mehil verildiğini, alacağın zamanaşımına uğradığını, yetki itirazını sebepleri ile birlikte beş gün içinde icra mahkemesine bildirmesi gerekir.
 İ.İ.K.’nun 71.maddesine göre süresiz olarak ileri sürülebilecek olan zamanaşımı şikayeti ise, takibin kesinleşmesinden sonraki dönemde zamanaşımının gerçekleşmesi hali içindir. Somut olayda, alacaklının, zamanaşımı dolmadan 19.12.2008 tarihinde takibe başladığı, ödeme emrinin borçlu tarafa 27.05.2011 tarihinde tebliğ edildiği ve borçlunun yasal beş günlük sürede zamanaşımı itirazı ile icra mahkemesine başvurduğu görülmektedir. Borçlu takip sonrası zamanaşımının dolduğuna yönelik şikayette bulunmuş ise de, talep dilekçesinde belirttiği zaman aralığında henüz takibin kesinleşmediği, hukuki tasnifin ise hakime ait olduğu dikkate alındığında, borçlunun itirazının İİK.nun 168/5.maddesi kapsamında zamanaşımı itirazı olarak kabulü gerekir.
 
 Bu durumda, mahkemece borçlunun dava dilekçesindeki isteminin sevk maddesi ile bağlı kalmayıp, istemin takibin kesinleşmesinden önceki zamanaşımı itirazı olarak kabul edilip sonucuna göre karar vermesi gerekirken yazılı gerekçe ile istemin reddi isabetsizdir.SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK. 366 ve HUMK.’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 19. HD 2013/10437 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/534009600)
 
 Davalı vekili, taraflar arasında herhangi bir ilişki bulunmadığı gibi müvekkilinin davacıya borcu da olmadığını bildirerek davanın reddini savunmuş ve % 40 oranında tazminatın davacıdan tahsilini istemiştir.
 
@@ -185,6 +213,8 @@ Bu açıklamalar çerçevesinde somut olayın değerlendirilmesine gelince; Mahk
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2013/9967 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/572575900)
 
 Davacı vekili, davalı şirketlerin TCDD Polatlı – Konya hızlı tren yolunun inşası işini aldığını, müvekkilinin davalı ortaklığa 675.00000 TL borç para verdiğini, karşılığında 28.04.2007 tarihli 250.000,00 TL'lik ve daha sonra 175.000 TL ile 250.000,00 TL'lik çekler aldığını baştaki güven gereği 28.04.2007 tarihli 250.000,00 TL'lik çekin bankaya ibraz edilmediğini, diğer iki çekin bankaya ibraz edildiğini ve karşılığının icra takibi sonucu alındığını, davalı tarafın bu çekler nedeniyle menfi tespit davası açtığı, Ankara 3. Asliye Ticaret Mahkemesi'nin 2007/315 E. sayılı dosyada verilen red kararının Yargıtay tarafından da onandığını, bunun üzerine Ankara 23.
 
@@ -202,6 +232,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA 
 
 ## Yargıtay 11. HD 2013/8439 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/510987000)
+
 Davacı vekili, davalı hakkında 30.03.2009 keşide tarihli ....500 TL meblağlı çeke dayalı olarak başlatılan icra takibinde, icra mahkemesince takibe konu çekin zamanaşımına uğradığından bahisle icranın geri bırakılması kararı verildiğini, müvekkilinin zamanaşımına uğrayan çek nedeni ile davalıdan alacaklı olduğunu, ...’nın 644. maddesinde belirtilen sebepsiz zenginleşme hükümleri uyarınca davalının çek bedelinden sorumlu bulunduğunu ileri sürerek, ....500 TL’nin keşide tarihinden itibaren işleyecek faiziyle davalıdan tahsilini talep ve dava etmiştir.
 
 Davalı vekili, kanunun öngördüğü yasal bir yıllık süre geçtikten sonra davanın açıldığını savunarak, zamanaşımı yönünden davanın reddini istemiştir.
@@ -217,6 +249,8 @@ Somut olayda, her ne kadar mahkemece, davalının süresi içerisinde zamanaşı
 SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin temyiz itirazlarının kabulü ile hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2013/6583 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/810079600)
 
 Davacı vekili, davalı şirketin müvekkili şirketten almış olduğu muhtelif emtia karşılığı dava konusu üç adet çeki keşide ederek diğer davalıların cirosu ile müvekkili şirkete verdiğini, çeklerin karşılıksız kalması üzerine davalılar aleyhine icra takibine girişildiğini, takibin kesinleştiğini ancak borçluların haczi kabil mal varlığına ulaşılamadığından icra dosyasının takipsiz kaldığını, bilahare yenilendiğini, ancak davalılar vekilinin takip konusu çeklerin zamanaşımına uğradığından bahisle yaptığı şikayet üzerine İcra Hukuk Mahkemesi’nce icranın geri bırakılmasına karar verildiğini, kararın kesinleştiğini, davalıların çeklerdeki imzalara bir itirazları mevcut olmayıp, alacak miktarının davalıların kabulünde olup, temel ilişkide davalılardan faturalara dayalı olarak 69.000.00 TL.müvekkili şirketin alacağı bulunduğunu iddia ederek müvekkili şirketin davalılardan 69.000.00 TL.alacağının halen mevcut olduğunun, zamanaşımına uğramadığının tespitine karar verilmesini talep ve dava etmiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2022/9010 E., 2025/2957 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183461700)
+
 TARAFLARIN İDDİALARI: 1- Davacı tarafından; yapı tatil tutanağının usulüne uygun düzenlenmediği, taşınmazın tarım arazisi vasfında olmadığı ve yapının ruhsata bağlanabilir durumda olduğu, bilirkişi raporunun hükme esas alınamayacağı, yapı sınıf ve grubunun yanlış belirlendiği, beton zeminin yapı niteliği taşımadığı, alanın hatalı hesaplandığı, tutanakta yer almayan hususların bilirkişilerce değerlendirildiği, belediye encümeni kararında detaylı hesaplamaya yer verilmediği belirtilerek temyize konu kararın aleyhe olan kısmının bozulmasına karar verilmesi gerektiği ileri sürülmektedir.
 
 …
@@ -29,6 +31,8 @@ TARAFLARIN İDDİALARI: 1- Davacı tarafından; yapı tatil tutanağının usul�
 Yukarıda özetlenen gerekçeyle dava konusu para cezasının c/13 alt bendi ile (ç) bendi uyarınca verilen 2....-TL'lik kısmı yönünden iptaline …
 
 ## Danıştay 6. D. 2022/1959 E., 2025/1953 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1153898200)
 
 …
 
@@ -49,6 +53,8 @@ Dava konusu ... tarih ve ... sayılı belediye encümeni kararı ile, söz konus
 Yukarıda özetlenen gerekçeyle dava konusu işlemlerin iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:...
 
 ## Danıştay İdare Dava Daireleri Kurulu 2025/2667 E., 2025/1947 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191121100)
 
 …
 
@@ -91,6 +97,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin İdare Mahkemesi kara
 
 ## Danıştay 4. D. 2025/549 E., 2025/1153 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183543200)
+
 Davacı tarafından, İzmir ili, Çeşme ilçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmazda bulunan yapı hakkında 3194 sayılı İmar Kanunu'nun geçici 16. maddesi uyarınca ... tarih ve ... belge numaralı yapı kayıt belgesinin alındığı, 26/12/2019 tarihli ve 30990 sayılı Resmi Gazete'de yayımlanan 396 sıra numaralı Milli Emlak Genel Tebliği uyarınca yapı kayıt belgesi düzenlenen yapının bulunduğu Hazine adına kayıtlı taşınmazın tarafına satılması için 27/12/2019 tarihli dilekçe ile başvuru yapıldığı, söz konusu başvurunun 26/12/2019 tarihli ve 30990 sayılı Resmi Gazete'de yayımlanan 396 sıra numaralı Milli Emlak Genel Tebliği'nin 4. maddesinin birinci fıkrasının (l) bendi uyarınca, uyuşmazlık konusu taşınmaz üzerinde bulunan yapının konteyner olduğu, sabit taşınmaz bulunmadığı, konteynerin taşındığı, ayrıca ilave bina yapıldığı gerekçesiyle reddedildiği;
 3194 sayılı İmar Kanunu'nun geçici 16. maddesinde üzerinde yapı kayıt belgeli yapılar bulunan Hazine'ye ait taşınmazların yapı malikine satışlarına ilişkin herhangi bir sınırlamaya yer verilmediği, bu konuda sınırlamalar getiren dava konusu Tebliğ hükümlerinin, Kanun'a aykırı olduğu, belirtilen nedenlerle, dava konusu işlemlerin iptali gerektiği ileri sürülmektedir.
 
@@ -100,6 +108,8 @@ Bir başka anlatımla, "yapı kayıt belgesi alınması" ile "yapı kayıt belge
 Nitekim, 3194 sayılı Kanun'un Geçici 16. maddesinde ifade edilen "doğrudan satış" ibaresinden maksat, Hazineye ait taşınmazın koşulsuz ve şartsız yapı malikine satılması değil, ihaleye çıkılmaksızın, yani başka istekli aranmaksızın yapı malikine satılmasıdır.
 
 ## Danıştay 10. D. 2021/1014 E., 2025/808 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1167488400)
 
 …
 
@@ -117,6 +127,8 @@ Davanın reddine ilişkin... İdare Mahkemesi kararına yönelik olarak yapılan
 
 ## Danıştay 4. D. 2023/14016 E., 2025/207 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204052900)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; Ordu ili, Perşembe ilçesi, ... Mahallesinde bulunan tapunun ... ada ... parsel numarasında kayıtlı taşınmaza ruhsatsız olarak prefabrik yapı yaptığından bahisle 3194 sayılı İmar Kanunu'nun 32. maddesi uyarınca anılan yapının yıkımı ile aynı Kanunun 42/3. maddesi uyarınca davacıya 5.698,91-TL idari para cezası verilmesine dair Perşembe Belediye Encümeninin... tarih ve ... sayılı kararının iptali istemiyle Mahkemenin E:... sayılı dosyasında açılan davada: "...
@@ -130,9 +142,13 @@ Temyize konu ... Bölge İdare Mahkemesi... İdare Dava Dairesinin... tarih ve E
 
 ## Danıştay İdare Dava Daireleri Kurulu 2024/68 E., 2025/61 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196486200)
+
 İmar Kanunu'nun 42. maddesinin 2. fıkrasının (ç) bendinde; bu fıkraya göre ayrıca ilave edilecek para cezasının tahsil edilmemesinin, idari para cezasına konu aykırılığın cezanın ilgilisine tebliğinden itibaren bir ay içinde giderilmesi ve yapının imar mevzuatına uygun hale getirilmesi şartına bağlandığı, şartın yerine getirilmesi halinde sorumlu kişilere ilave edilen para cezasından kurtulma imkanı sağlandığı, anılan bentte yer alan ''Bu fıkraya göre verilen idari para cezasının ilgilisine tebliğinden itibaren bir ay içinde aykırılığın giderilmesi ve yapının mevzuata uygun hale getirilmesi halinde bu bent uyarınca ilave edilen para cezası tahsil edilmez.'' şeklindeki ifadenin, para cezasının tahsilatına ilişkin olduğu, bu ifadenin yazılmasının işlemin geçerlilik şartı olmadığı, bu ifadenin idari para cezası verilmesine ilişkin belediye encümeni kararında yazılmamasının anılan işlemin (ç) bendi uyarınca verilen idari para cezasına ilişkin kısmını hukuka aykırı hale getirmeyeceği sonucuna ulaşılmıştır.
 
 ## Danıştay İdare Dava Daireleri Kurulu 2024/572 E., 2025/59 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159248500)
 
 …
 
@@ -156,6 +172,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin İdare Mahkemesi kara
 
 ## Danıştay 6. D. 2024/6011 E., 2025/6 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199090000)
+
 Dosyanın incelenmesinden; Bolu ili, Merkez, ...
 Mahallesi, ... ada, ..., ...,...,... ve ... parsel sayılı taşınmazlar (eski ... ve ... parseller) üzerinde ruhsatsız ve izinsiz olarak depo-satış ofisi olarak kullanılan tek katlı 70,00 m² yığma yapı, 160,00 m² çelik malzemeden depolama alanı olarak kullanılan 3.293,00 m² kapalı alan oluşturulduğundan bahisle 3194 sayılı İmar Kanununun 32. maddesi uyarınca söz konusu yapıların 30 gün içinde ruhsatlandırılması mümkün ise ruhsatlandırılmasına, ruhsatlandırılamadığı takdirde bu sürenin sonunda yıkılmasına, yıkılmadığı takdirde belediyece yıkılarak masrafların ilgilisinden %20 fazlasıyla tahsil edilmesine, ayrıca 3194 sayılı İmar Kanununun 42. maddesi uyarınca 252.919,03 TL idari para cezası ile cezalandırılmasına, söz konusu yapıların 30 gün içerisinde mevzuata uygun hale getirilmediği takdirde ilave olarak 3194 sayılı İmar Kanununun 42. maddenin 2/ç fıkrası gereği 1.719.611,53 TL idari para cezası ile cezalandırılmasına ilişkin Bolu Belediye Encümeninin ... tarih ve ... sayılı kararı ile bu kararların dayanağı 20/12/2022 tarihli yapı tatil tutanağının iptali istemiyle açılan davada; dava konusu 20/12/2022 tarihli yapı tatil tutanağı ve... tarih ve ... sayılı belediye encümeni
 kararının yıkıma ilişkin kısmı yönünden davanın reddine, ...tarih ve ... sayılı belediye encümeni kararının idari para cezasına ilişkin kısmının iptaline dair ... İdare Mahkemesinin... tarih ve E:..., K:... sayılı kararına karşı taraflarca yapılan istinaf başvurularının reddine dair ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen... tarih ve E:..., K:... sayılı kararın, davacı tarafından temyiz edildiği anlaşılmıştır.
@@ -164,9 +182,13 @@ Yukarıda anılan 2577 sayılı Kanunun 46. maddesinde, Bölge İdare Mahkemesin
 
 ## Danıştay 6. D. 2024/4839 E., 2024/7425 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190910300)
+
 Bu durumda, uyuşmazlığın 261.084,95-TL idari para cezası ile Cumhuriyet Başsavcılığına suç duyurusunda bulunulması ve ruhsata bağlanabilecek olması nedeniyle yapının bir ay içerisinde ruhsatlandırılması gerektiği aksi durumda yapının yıktırılması işlemlerinden kaynaklandığı, yapının ruhsatlandırılması, aksi halde idarece yapının yıktırılacağı işlemi ile Cumhuriyet Başsavcılığına suç duyurusunda bulunulması işleminin 2577 sayılı Kanunun 46. maddesinde sayılan temyize tabi dava konuları arasında bulunmadığı, idari para cezasının ise 2024 yılı için belirlenen temyiz sınırının altında kaldığı dikkate alındığında, işbu davaya ilişkin olarak verilen temyize konu Bölge İdare Mahkemesi kararının bozulması istemiyle yapılan temyiz isteminin incelenmesine hukuken olanak bulunmamaktadır.
 
 ## Danıştay 6. D. 2024/5427 E., 2024/7227 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117556200)
 
 …
 
@@ -175,13 +197,19 @@ Bu durumda, uyuşmazlığın 261.084,95-TL idari para cezası ile Cumhuriyet Ba�
 
 ## Danıştay 6. D. 2024/7201 E., 2024/6833 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184794900)
+
 Bu durumda, uyuşmazlığın yapının imar mevzuatına uygun hale getirilmesi ve 481.678,39-TL'lik idari para cezası işlemlerinden kaynaklandığı, yapının imar mevzuatına uygun hale getirilmesi işleminin 2577 sayılı Kanunun 46. maddesinde sayılan temyize tabi dava konuları arasında bulunmadığı ve idari para cezasının ise 2024 yılı için belirlenen temyiz sınırının altında kaldığı ve bölge idare mahkemesince davalının istinaf başvurusunun kabul edilerek, mahkeme kararının iptale ilişkin kısmının kaldırılması davanın reddine karar verilmesi ilişkin kısmın 2577 sayılı İYUK'un 46. maddesinin 1. fıkrasının c bendinde belirtilen tutarı aşmadığı da dikkate alındığında, işbu davaya ilişkin olarak verilen temyize konu Bölge İdare Mahkemesi kararının bozulması istemiyle yapılan temyiz isteminin incelenmesine hukuken olanak bulunmamaktadır.
 
 ## Danıştay 6. D. 2024/4497 E., 2024/6017 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180393800)
+
 Bu durumda, uyuşmazlığın taşınmazda ruhsatsız olarak yapılan yapıların tespitine ve mühürlenmesine ilişkin yapı tatil zaptı, ruhsata bağlanması mümkün olmayan yapıların yıkımı için 30 gün süre verilmesine, verilen süre içerisinde yapıların imara uygun hale getirilmemesi halinde yıkılması ile toplamda 677.165,39-TL idari para cezası verilmesine yönelik işlemler olduğu, yapı tatil zaptı ve yıkım işlemi 2577 sayılı Kanunun 46. maddesinde sayılan temyize tabi dava konuları arasında bulunmadığı ve idari para cezasının ise 2024 yılı için belirlenen temyiz sınırının altında kaldığı dikkate alındığında, işbu davaya ilişkin olarak verilen İdare Mahkemesi kararına yönelik istinaf başvurusunun reddine ilişkin Bölge İdare Mahkemesi kararının bozulması istemiyle yapılan temyiz isteminin incelenmesine hukuken olanak bulunmamaktadır.
 
 ## Danıştay 10. D. 2020/6499 E., 2024/4230 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1124521000)
 
 Davacı tarafından, 3194 sayılı İmar Kanunu'nun Geçici 16. maddesinin 7. ve 8. fıkrasında, Yapı Kayıt Belgesi sahiplerine, talepleri üzerine yapıların üzerinde bulunduğu ve Hazine ile belediyeye ait olan taşınmazların rayiç bedel üzerinden satılacağı hususunun düzenlendiği, Yapı Kayıt Belgesi Verilmesine Dair Usul ve Esaslar Tebliği'nin 5. maddesinin 1. fıkrasında, yapının maliyet bedeli belirlenirken (g) bendinde; istinat duvarı, dolgu alanı, havuz, spor sahaları ve bina niteliğinde olmayan yapılar için 150,00 TL/m² esas alınmak suretiyle hesap yapılacağının belirtildiği, anılan Tebliğin 7. maddesinin 1. ve 4. fıkraları uyarınca, özel kanunlar kapsamında kalan taşınmazlar dışındaki taşınmazların Çevre ve Şehircilik Bakanlığına tahsis edilmesi ve Bakanlık tarafından üzerinde yapı kayıt belgesi bulunan yapı sahiplerine satılması gerektiği, Tebliğin "Yapı Kayıt Belgesi düzenlenemeyecek yapılar" başlıklı 8. maddesinin 1. fıkrasında, kesinleşmiş planlar neticesinde sosyal donatı olarak belirlenmiş ve Maliye Bakanlığınca aynı amaçla değerlendirilmek üzere ilgili kurumlara tahsis edilmiş Hazineye ait taşınmazlar üzerinde bulunan yapılar hakkında yapı kayıt belgesi düzenlenemeyeceğinin
 hüküm altına alındığı, buna göre, imar planlarında sosyal donatı alanına ayrılmış olmasına rağmen taşınmazın, Maliye Bakanlığınca bu amacı gerçekleştirecek kurumlara tahsis edilmemiş olması durumunda taşınmazların satışı konusunda herhangi bir kısıtlamanın söz konusu olamayacağı, bu nedenlerle dava konusu Tebliğ hükümlerinin dayanak Kanuna aykırı olduğu, Kanunda yer almayan kısıtlamalara yer verildiği ileri sürülmektedir.
@@ -195,6 +223,8 @@ Davalı idarece, usul yönünden, davada süre aşımı bulunup bulunmadığın�
 Öte yandan, yapı kayıt belgesi, ruhsata aykırı/ruhsatsız yapı malikine, yapıyı imar mevzuatına uygun hale getirilmesine kadar geçen süre boyunca (yıkım, para cezası gibi yaptırımların ya da elektrik, su bağlanmaması/kesilmesi gibi uygulamaların tehdidi altında olmaksızın) kullanma olanağı sağladığından, belge bedelinin -asgari olarak- bu olanaklara sahip olunması karşılığında ödendiğinin kabulü zorunludur. Dolayısıyla işgal edilen Hazine taşınmazının satın alınamamasına rağmen belge bedeli ödenmiş olmasının zarara yol açtığından ve bu anlamda mülkiyet hakkının ihlal edildiğinden bahsetmek de mümkün değildir.
 
 ## Danıştay İdare Dava Daireleri Kurulu 2024/909 E., 2024/3578 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1149676600)
 
 …
 

@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 43. HD 2026/50 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192075900)
+
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "...Eldeki davadaki çekler, keşide tarihleri 30.04.2013, 30.05.2013 ve 30.06.2013 olduğu dikkate alındığında 21.03.2023 olan dava tarihi itibariyle zamanaşımı süresinin geçtiği, TTK 732/4 fıkrasında öngörülen 1 yıllık zamanaşımı süresinin dahi geçtiği anlaşılmıştır.
 
 …
@@ -35,6 +37,8 @@ Aynı Yasanın 90.maddesine göre de taraflarca ifa zamanı kararlaştırılmad�
 Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2026/4 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191647100)
 
 Davalı ...'ya dava dilekçesi ve tensip tutanağı tebliğ edilmiş, ancak davalı tarafça davaya cevap verilmemiştir.
 
@@ -52,6 +56,8 @@ Davalı ... ... Anonim Şirketi vekilinin istinaf başvurusunun HMK'nın 353(1)b
 
 ## İstanbul BAM 13. HD 2025/1949 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184400800)
+
 30.05.2017 tarihli delil listesi ekinde 55 sayfadan ibaret poliçe kayıtlarının (rejistro) sunulduğunu, davalı tarafından tanzim edilen bu listede yer alan poliçelere ilişkin prim tutarının toplam 2.834.707,23-TL olduğunun dava dilekçesinde açıklandığı ve davalı tarafından da bilindiği gibi, bu poliçelerin sigorta ettirenlerinin ödeme güçlüğüne düştüklerini, prim borçlarına mahsuben 209.387,95 TL, 212.534,93 USD ve 142.658,72 EURO tutarında senet verdiklerini ve bu senetlerin davalıya ödenmeyerek bizzat davalı tarafından protesto edildiklerini;Davalının, haksız yere sigorta ettirenlerin davalıya olan prim borçları için müvekkiline ait teminat mektubunu hiçbir ihtarda bulunmaksızın paraya çevirdiğini, şimdilik sigorta ettirenler aleyhine senede bağlanmış olan ve takip tarihi itibariyle kurdan TL’na çevrilerek icra takibi yapılan 1.441.571,12 TL’lik kısmın huzurda görülen davaya konu edildiğini, dava dışı sigortalılar tarafından bizzat davacıya verilen ancak sigortalıların iflasına bağlı olarak ödemedikleri için müvekkilinin 4.000.000 TL tutarındaki teminat mektubunun haksız olarak paraya çevrilmesi ile müvekkilinden tahsil edilen alacak tutarının 14.08.2015 tarihi itibariyle ve
 fazlaya ilişkin hakları saklı kalmak kaydıyla 1.441.571,12 TL olduğunun ortaya koyulduğunu, nitekim dosya kapsamında alınan ilk bilirkişi raporunda da, davalının müvekkilinden haksız olarak tahsil ettiği 1.441.571,12 TL’nin müvekkiline ödeme borcu altında olduğunun tespit edildiğini;Hükme esasa alınan bilirkişi raporunda da davalının, müvekkiline 1.473.214,88 TL iade borcu altında olduğunun tespit edildiğini, her üç bilirkişi raporunda da bu tutarda alacakları bizzat davalı ve müvekkilinin kayıtlarından tespit edilmişken, hükme esas alınan bilirkişi raporunda “tahsil edilemeyen bu poliçeler nedeniyle davacının davalıdan aldığı komisyon bedelinin de 195.955,32 TL olduğu dolayısıyla davacının talep hakkının 1.082.721,10 TL ile sınırlı olabileceği” gibi dayanağı bulunmayan gerekçelerle başvurunun kısmen kabulüne ilişkin verilen kararın bu yönüyle hatalı olduğunu, zira, bilirkişi raporuyla tespit edildiği gibi, davalının müvekkilinin teminat olarak verdiği 4.000.000 TL tutarlı temibat mektubundan haksız olarak paraya çevirdiği ve kasasına koyduğu tutar 1.473.214,88 TL olup, bu tutardan müvekkilinin ayrıca sanki 195.955,32 TL bir komisyon geliri elde etmiş gibi 195.955,32 TL’nin
 düşülmesinin hiç bir dayanağı bulunmadığını;Müvekkilinin, davalıdan haksız olarak tahsil ettiği 1.473.214,88 TL’nin tahsilini istediğini ve bu tutardan elde etmediği bir komisyon tutarının düşülmesi de hukuken mümkün olmayıp, bu şekilde alacak tutarından 195.955,32 TL’nin düşülmesinin davalının açıkça sebepsiz zenginleşmesine ve müvekkilinin de sebepsiz olarak fakirleşmesine yol açacağını, sebepsiz zenginleşme hukuken korunamayacağından, istinafa ilişkin talepleri kapsamında, ayrıntılı ve denetime elverişli bulunan son bilirkişi raporuyla belirlenen 1.473.214,88 TL’nin davalıdan alınarak davacıya verilmesine karar verilmesini talep ettiklerini;Manevi tazminat talebinin reddine karar verilmesi hatalı olup kararın bu yönüyle de kaldırılmasına karar verilmesini talep ettiklerini, davalının dosya kapsamı ile de sabit olduğu tüm hukuka aykırı fiilleri sebebiyle müvekkilinin büyük maddi ve manevi zarara uğradığını, ticari hayatı ve ticari itibarının ciddi şekilde zedelendiğini, neredeyse iflas etme tehlikesi ile karşı karşıya geldiğini ve nihayetinde davalının bu fiillerine bağlı olarak değerinin çok altında bir gayrimenkulü dahi elinden çıkarmak durumunda kaldığını, bu sebeple, Yerel
@@ -62,6 +68,8 @@ Mahkeme kararının aksine somut olayda manevi tazminatın şartlarının mevcut
 Davalının istinaf başvurusunun KABULÜ İLE, İstanbul Anadolu 8. Asliye Ticaret Mahkemesi'nin 19/10/2022 tarih, 2017/454 Esas ve 2022/726 Karar sayılı kararının HMK'nın 353/1-b2 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 12. HD 2025/1851 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183885800)
 
 Dava, ticari satım sözleşmesi kapsamında verildiği ileri sürülen bir adet çekin süresi içerisinde bankaya ibraz edilmemesi akabinde başlatılan ilamsız icra takibine davalının itirazının iptali istemine ilişkindir.
 
@@ -75,6 +83,8 @@ Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESA
 
 ## İstanbul BAM 43. HD 2025/1745 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184923700)
+
 Tebliği çıkaran mercinin tebligat zarfı üzerine yazdığı adresin tebliğe çıkarma tarihinde muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi olması yeterli olup, tebliğin yapıldığı tarihte tebligat yapılan adresin muhatabın adres kayıt sistemindeki adresi olmaması tebliğin usulsüzlüğü sonucunu doğurmaz.Dosya içeriğine göre davalının bilinen son adresine çıkarılan dava dilekçesi ve tensip zabtının bulunduğu tebligatın iade edilmesi üzerine davalının mernis adresine Tebligat Kanunu (TK) 21/2 maddeye göre tebliğe çıkarıldığı, gösterilen adreste ...'ın beyanıyla muhatabı tanımadığı/taşındığı kaydıyla tebligatın mahalle muhtarına tebliğ edildiği ve 2 nolu haber kağıdının muhatabın kapısına yapıştırıldığı görülmektedir.
 Davalıya yapılan tebligat, TK'nın 21/2 maddesindeki tüm unsurları içermekle herhangi bir usulsüzlük bulunmayıp, davalı vekilinin bu yöne ilişen istinaf sebebi yerinde değildir.Ayrıca HMK'nun 147/2 maddesinde "Taraflara gönderilecek davetiyede, belirlenen gün ve saatte geçerli bir özrü olmadan mahkemede hazır bulunmadıkları takdirde, duruşmaya yokluklarında devam edileceği ve yapılan işlemlere itiraz edemeyecekleri, tahkikatın sona erdiği duruşmada sözlü yargılamaya geçileceği, sözlü yargılama için duruşmanın ertelenmesi hâlinde taraflara ayrıca davetiye gönderilmeyeceği ve 150 nci madde hükmü saklı kalmak kaydıyla, yokluklarında hüküm verileceği bildirilir." düzenlemesi bulunmakta olup, eldeki davada davacı vekilince sunulan mazeret dilekçesinde, ön inceleme duruşmasına yokluğunda devam olunması talep edildiği gibi HMK'nın 147/2.maddesini içeren ön inceleme duruşma gününü bildiririr tebligatın davalıya usulüne uygun olarak tebliğine rağmen davalının ön inceleme duruşmasında hazır bulunmamış olmasına göre mahkemece tarafların yokluğunda ön inceleme duruşmasının yapılmasında usul ve yasaya aykırılık yoktur.
 Bu nedenle davalı vekilinin bu yöne ilişen istinaf sebebi de yerinde görülmemiştir. 3. Davalı tarafça davacı hakkında Bursa Cumhuriyet Başsavcılığı'nın ... soruşturma nolu dosyasından soruşturma yürütüldüğü ve takibe konu kambiyo senetlerini haksız olarak uhdesinde tuttuğu ileri sürülmüştür.
@@ -87,6 +97,8 @@ Uyaptan yapılan incelemede davacı hakkında anılan soruşturma dosyasında ek
 Davalı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2025/1682 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185764600)
 
 Davalı ... vekili cevap dilekçesinde; davacı tarafından keşide edilen ve davalının elinde bulunan senetlerin İstanbul 27. İcra Müdürlüğü'nün ...
 

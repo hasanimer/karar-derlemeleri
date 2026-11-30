@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2019/2011 E., 2023/10215 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047842500)
+
 Davacı Muğla Büyükşehir Belediye Başkanlığı tarafından, Muğla ili, Bodrum İlçesini kapsayan alanda yapılan Karaova Rüzgar Enerji Santraline ilişkin … tarihli … sayılı Çevre, Şehircilik ve İklim Değişikliği Bakanlığı işlemi ile onaylanan 1/5000 ölçekli Nazım İmar Planı ile 1/1000 ölçekli Uygulama İmar Planı ve bu planlara yapılan itirazın reddine ilişkin Çevre ve Şehircilik Bakanlığının … tarih ve … sayılı işleminin iptali istenilmiştir.
 
 …
@@ -37,6 +39,8 @@ Bu durumda, dava konusu imar planlarının üst ölçekli plan hiyerarşisine uy
 Yukarıda özetlenen gerekçeyle dava konusu işlemin iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu …Bölge İdare Mahkemesi … İdari Dava Dairesinin … tarih ve E:…
 
 ## Danıştay 6. D. 2019/12631 E., 2023/10205 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047165100)
 
 Samsun ili, Canik İlçesindeki balıkçı barınaklarının bulunduğu alana ilişkin Samsun Büyükşehir Belediye Meclisinin … tarih ve … sayılı kararıyla kabul edilen Samsun ili, Canik İlçesi, Rıhtım ve Yanaşma Yeri Amaçlı 1/50.000 ölçekli çevre düzeni planı değişikliğinin iptali istenilmiştir.
 
@@ -58,6 +62,8 @@ Bu araziler Devletin hüküm ve tasarrufu altındadır, özel mülkiyet konusu o
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddine dair temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…
 
 ## Danıştay 6. D. 2023/6086 E., 2023/10031 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047530800)
 
 Antalya İli, Elmalı İlçesi, ... Mahalle, ... ada, ... parsel sayılı taşınmazın 1. derece arkeolojik sit alanı içerisinde kalması nedeniyle mülkiyet hakkının özüne dokunacak şekilde tasarrufunun hukuken kısıtlandığı ileri sürülerek, taşınmaz bedelinin ödenmesi ya da taşınmazın hazine taşınmazları ile trampa edilmesi istemiyle yapılan başvurunun reddine dair Kültür ve Turizm Bakanlığı Kültür Varlıkları ve Müzeler Genel Müdürlüğünün ... tarihli, ... sayılı işleminin iptali ile fazlaya ilişkin haklar saklı kalmak kaydıyla, taşınmaz bedeline karşılık olmak üzere, 1.000.000,00 TL maddi tazminatın kamulaştırmasız el atmanın gerçekleştiği tarihten itibaren işleyecek yasal faizi ile birlikte ödenmesine karar verilmesi istenilmiştir.
 
@@ -84,6 +90,8 @@ Davanın yukarıda özetlenen gerekçeyle görev yönünden reddine ilişkin Mah
 …
 
 ## Danıştay 6. D. 2020/9044 E., 2023/9642 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043283300)
 
 İzmir İli, Çiğli İlçesi, ... Mahallesi, ... pafta, … ada, ... sayılı parseli kapsayan alanda parselasyon düzenleme sahasının kabulüne ilişkin … tarihli ve … sayılı Çiğli Belediye Encümeni kararının iptali istenilmiştir.
 
@@ -112,6 +120,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2023/710 E., 2023/8431 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1045876100)
+
 Uyuşmazlığa konu taşınmazın kültür varlığı olduğu, yakın zamanda tescil edileceği, Diyarbakır Kültür ve Tabiat Varlıklarını Koruma Bölge Kurulunun tescil kararının beklenmesi gerektiği, Sur olayları nedeniyle yapılar yıkılıncaya kadar ikamet edildiği, davacıya taşınmaz üzerinde yapı inşa edilmesine dair belge imzalatılmasına rağmen, bu hususta idarece hiçbir işlem yapılmadığı, taşınmazı kullanmaya devam edebilseydi kiraya vererek elde edebileceği kira bedelinden mahrum kaldığından kamulaştırma tarihi olan 21/03/2016 tarihi ile dava tarihi arasındaki süreye ilişkin emsal kira bedelinin ödenmesi gerektiği, mülkiyet hakkının ihlal edildiği, somut olayda kamu yararının ve kamulaştırmanın gerekçesinin bulunmadığı, dava konusu işlemin iptaline ve maddi zararın kabulüne karar verilmesi gerektiği ileri sürülmektedir.
 
 …
@@ -124,6 +134,8 @@ devam ettiği, dava konusu acele kamulaştırma kararının el koyma kararı al�
 hususlarındaki belirsizlikler dikkate alındığında, davacının malvarlığında gerçek, kanıtlanabilir bir azalma veya artma olanağından yoksun kalma niteliğinde somut bir zararın ortaya konulması gerektiğinden; somut ve kanıtlanabilir bir maddi zararın ortaya konulamadığı, davacının talep ettiği zararın muhtemel zarar niteliğinde olduğu da açıktır.
 
 ## Danıştay 6. D. 2020/5905 E., 2023/8053 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1045874200)
 
 Dava konusu alanların öncesinde Serik Belediye Başkanlığı'na tahsis edildiği ancak süresi içinde tahsise yönelik iş ve işlemler gerçekleştirilmeyerek uyuşmazlık konusu alanda kaçak yapılaşma başladığından tahsis işleminin iptal edildiği, alandan halkın maksimum yararlanmasına yönelik plan değişikliği yapıldığı, günübirlik alan kullanımı yanında turizm tesis alanı olarak planlanmasında kamu yararı bulunduğu, bu alanın turizm sektörü adına Belek Turizm Merkezinin marka değerine katkı sağlayacağı ve turizm faaliyetlerinin üstün kamu yararı taşıdığı, alanda bulunan fıstık çamı ağaçlarının korunmasına yönelik plan hükümleri getirildiği, taraflarınca halkın faydalanmasına açık, girişi ücretsiz olan halk plajının hizmete açıldığı, yine alanın doğusunda Kadriye Halk Plajı ve Mesire Alanın hizmete açıldığı, Serik ilçesinde yaşayanların bu alanlardan yararlandığı, oluşturulan turizm tesis alanı için mevzuata uygun olarak yapılaşma koşulları getirildiği, Tarım ve Orman Bakanlığı'nın dava konusu plan değişikliğine ilişkin askı süresi içinde itirazı bulunmadığı savunulmaktadır.
 
@@ -139,6 +151,8 @@ Dava konusu Kültür ve Turizm Bakanlığı Plan İnceleme Kurulunun … tarihli
 
 ## Danıştay 6. D. 2023/1341 E., 2023/7759 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1031658900)
+
 Yukarıda yer verilen idarelerin ara karar cevaplarının birlikte değerlendirilmesinden, uyuşmazlığa konu taşınmazın acele kamulaştırılmasına ilişkin Cumhurbaşkanı kararının 29/01/2021 tarihinde tesis edildiği, davalı idareler tarafından acele kamulaştırma işleminin dayanağı olarak sunulan imar planının dava konusu işlemin tesis edildiği tarihten sonra Kayseri Kültür Varlıklarını Koruma Bölge Kurulu tarafından 29/07/2021 tarihinde onaylandığı, diğer taraftan söz konusu alana ilişkin olarak alınan kamu yararı kararının ise dava konusu işlemin tesis edildiği tarihten sonra 26/04/2022 tarihinde alındığı, başka bir ifade ile, iptali istenilen acele kamulaştırma kararının tesis edildiği tarihte kamu yararı kararının veya uygulama imar planının bulunmadığı anlaşılmaktadır.
 
 Bu durumda, dava konusu işlemden sonra Kayseri Kültür Varlıklarını Koruma Bölge Kurulu tarafından onaylanan Koruma Amaçlı İmar Planının ve … tarih ve … sayılı Niğde Belediye Encümeni kararıyla alındığı belirtilen kamu yararı kararının dava konusu acele kamulaştırma işleminin dayanağı olamayacağı, dolayısıyla, davaya konu acele kamulaştırma kararının tesis edildiği 29/01/2021 tarihinde dayanağının bulunmadığı anlaşıldığından, dava konusu işlemde hukuka uyarlık görülmemiştir.
@@ -151,12 +165,16 @@ Dava konusu acele kamulaştırma kararının uyuşmazlığa konu parsellere ili�
 
 ## Danıştay 6. D. 2023/2008 E., 2023/7158 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1023049700)
+
 3194 sayılı İmar Kanununun "İmar Planlarında Bakanlığın Yetkisi"ni düzenleyen 9. maddesinin 4046 sayılı Kanunun 41. maddesiyle eklenen 2. fıkrasında: "Belediye hudutları ve mücavir alanlar içerisinde bulunan ve özelleştirme programına alınmış kuruluşlara ait arsa ve arazilerin, ilgili kuruluşlardan (Belediye) gerekli görüş alınarak çevre imar bütünlüğünü bozmayacak imar tadilatları ve mevzi imar planlarının ve buna uygun imar durumları; Özelleştirme İdaresi Başkanlığınca hazırlanarak Özelleştirme Yüksek Kurulunca onaylanmak suretiyle yürürlüğe girer ve ilgili Belediyeler bu arsa ve arazilerin imar fonksiyonlarını 5 yıl değiştiremezler. (Ek ibare: 03/04/1997 - 4232/4 maddesi) ilgili belediyeler görüşlerini onbeş gün içinde bildirir." hükmüne yer verilmiştir.
 
 Anılan Kanunun 5398 sayılı Kanunun 12. maddesiyle eklenen ve 5793 sayılı Kanunun 15. maddesiyle değiştirilen Ek:3. maddesinde: "Özelleştirme programındaki kuruluşlara ait veya kuruluş lehine irtifak ve/veya kullanım hakkı alınmış arsa ve araziler ile özel kanunları uyarınca özelleştirilmek üzere özelleştirme programına alınan arsa ve arazilerin, 3621 sayılı Kıyı Kanunu veya 2634 sayılı Turizmi Teşvik Kanunu kapsamında kalan yerler dahil olmak üzere genel ve özel kanun hükümleri kapsamında yer alan tüm alanlarda imar planlarını yapmaya ve onaylamaya yetkili olan kurum veya kuruluşlardan görüş alınarak çevre imar bütünlüğünü bozmayacak her tür ve ölçekte plan, imar planı ile değişiklik ve revizyonları müellifi şehir plancısı olmak üzere Özelleştirme İdaresi Başkanlığınca yapılarak veya yaptırılarak Özelleştirme Yüksek Kurulunca onaylanmak ve Resmi Gazetede yayımlanmak suretiyle kesinleşir (İptal ibare: Anayasa Mahkemesi'nin 09/06/2011 tarih ve E:2008/87 , K:2011/95 sayılı kararı ile.) yürürlüğe girer. İlgili kuruluşlar bu madde kapsamında yapılan planları devir tarihinden itibaren beş yıl süreyle değiştiremezler.
 Bu süre içerisinde imar planlarına ilişkin olarak, verilecek mahkeme kararlarının gereklerinin yerine getirilmesini teminen yapılacak imar planı değişikliğine ilişkin iş ve işlemler Özelleştirme İdaresi Başkanlığınca bu maddede belirtilen usul ve esaslara göre gerçekleştirilir. İlgili kuruluşlar görüşlerini onbeş gün içinde bildirirler. Bu madde kapsamında yapılan her ölçekteki plan ve imar planlarında 2863 sayılı Kültür ve Tabiat Varlıklarını Koruma Kanununun 17 nci maddesinin (a) bendinin ikinci ve sekizinci paragrafındaki hükümler uygulanmaz. Özelleştirme sürecinde ihtiyaç duyulması halinde, bu planlara göre yapılacak imar uygulamasına ilişkin parselasyon planları Özelleştirme İdaresi Başkanlığı tarafından yapılır veya yaptırılır. Bu parselasyon planları Özelleştirme İdaresi Başkanlığınca onaylanır. Bu planlara göre yapılacak yapılarda her türlü ruhsat ve diğer belgeler ile izinler, ilgili mevzuat çerçevesinde yetkili kurum ve kuruluşlarca verilir." kuralı bulunmaktadır.
 
 ## Danıştay 6. D. 2023/6179 E., 2023/6880 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1021635600)
 
 Balıkesir İli, Ayvalık İlçesi, … Köyü, … Mevkii, … ve … parsel sayılı taşınmazların kamulaştırılması istemiyle yapılan 24/06/2013 tarihli başvurunun zımnen reddine dair işlemin iptali istemiyle açılmıştır.
 
@@ -180,6 +198,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize 
 
 ## Danıştay 6. D. 2019/12006 E., 2023/6620 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1016321600)
+
 Hendek Belediye Meclisi’nin … tarih ve … sayılı kararı ile kabul edilerek Sakarya Büyükşehir Belediye Meclisi’nin … tarih ve … sayılı kararı ile onaylanan 1/1000 ölçekli revizyon uygulama imar planının Sakarya ili, Hendek ilçesi, …Mahallesi, … ada, …parsel sayılı taşınmazlara ilişkin kısmının iptali istemiyle açılan davada, Danıştay Altıncı Dairesi'nin 19/06/2018 tarih ve E:2015/9013, K:2018/6122 sayılı bozma kararına uyularak, davanın reddi yolunda … İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
 
 …
@@ -191,6 +211,8 @@ Karar veren Danıştay Altıncı Dairesince, Tetkik Hakiminin açıklamaları di
 … İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı karar ve dayandığı gerekçe hukuk ve usule uygun olup, bozulmasını gerektirecek bir sebep bulunmadığından, temyiz isteminin reddi ile anılan kararın ONANMASINA …
 
 ## Danıştay 6. D. 2023/1882 E., 2023/6580 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1014185400)
 
 İstanbul ili, Beşiktaş ilçesi, …Mahallesi, … pafta, … ada, … parsel sayılı taşınmaza ilişkin, 1/1000 ölçekli uygulama imar planı değişikliği teklifinin ilgili Koruma Bölge Kuruluna iletilmesi şartı ile kabulü yolundaki İstanbul Büyükşehir Belediye Meclisinin … tarih ve … sayılı kararının ve anılan kararın Koruma Bölge Kuruluna sunulmasına dair İstanbul Büyükşehir Belediye Başkanlığı İmar ve Şehircilik Daire Başkanlığı Planlama Müdürlüğünün … tarih ve … sayılı işlemi ile anılan imar planı değişikliğinin 2863 sayılı Yasa açısından uygun olmadığına ilişkin İstanbul 3. Numaralı Kültür Varlıklarını Koruma Bölge Kurulunun … tarih ve … sayılı kararı ile bu kararın davacıya bildirilmesine ilişkin Beşiktaş Belediye Başkanlığının … tarih ve … sayılı işlemin ve anılan Koruma Bölge Kurulu kararının dayanağı olan İstanbul 3.
 

@@ -74,6 +74,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2024/3905 E., 2025/5530 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205054800)
+
 Adana İli, Çukurova İlçesi, ... Mahallesi ... ada, ... parsel sayılı taşınmazın bulunduğu alanda 1/5000 ölçekli nazım imar planı değişiklinin ve 1/1000 ölçekli uygulama imar planının onaylanmasına ilişkin ... tarih ve ... sayılı Çevre, Şehircilik ve İklim Değişikliği Bakanlığı işleminin iptali istenilmiştir.
 
 …
@@ -98,6 +100,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin İdare Mahkemesi kara
 
 ## Danıştay 6. D. 2023/8816 E., 2025/5478 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205068300)
+
 İstanbul ili, Şile ilçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmaz maliki tarafından, komşu ... sayılı parsel için davalı idarece düzenlenen ... tarihli, ... sayılı yapı ruhsatı ile ... tarihli, ... sayılı yapı kullanma izin belgesinin iptali istenilmiştir.
 
 …
@@ -121,6 +125,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin temyize konu ... İda
 
 ## Danıştay 6. D. 2022/1271 E., 2025/4935 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188904200)
+
 İzmir ili, Narlıdere ilçesi, ... Mahallesi, ... pafta, ... ada, ..., ... ve ... parsel sayılı davacıya ait taşınmazları da kapsayan alanın düzenleme sahası olarak belirlenmesine ilişkin ... tarihli, ... sayılı Narlıdere Belediye Encümeni kararının iptali istenilmiştir.
 
 …
@@ -140,6 +146,8 @@ Her ne kadar dava konusu taşınmazların kıyı kenar çizgisinin deniz yönün
 Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile anılan kararının kaldırılarak yukarıda özetlenen gerekçeyle davanın reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2023/5377 E., 2025/4907 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188904500)
 
 Çevre ve Şehircilik ve İklim Değişikliği Bakanlığının ... tarih ve ... sayılı kararı ile onaylanan Ankara ili, Yenimahalle ilçesi, ... Mahallesi, ... ada, ... sayılı parselin 3000 m²lik kısmına ilişkin Atatürk Orman Çiftliği Alanları 1. Derece Doğal ve Tarihi Sit Alanı 1/10.000 ölçekli koruma amaçlı nazım imar planı değişikliği, 1/5.000 ölçekli koruma amaçlı nazım imar planı ve 1/1.000 ölçekli koruma amaçlı uygulama imar planı değişikliğinin iptali istenilmiştir.
 
@@ -165,6 +173,8 @@ Uyuşmazlığa konu ... ada, ... sayılı 1.462.052,00 m² yüzölçüme sahip p
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin İdare Mahkemesi kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen ... tarih ve E:...
 
 ## Danıştay 6. D. 2024/5890 E., 2025/4197 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188637600)
 
 …
 

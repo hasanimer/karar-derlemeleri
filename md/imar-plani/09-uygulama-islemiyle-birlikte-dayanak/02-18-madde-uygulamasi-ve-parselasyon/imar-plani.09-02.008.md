@@ -38,6 +38,8 @@ Dairemizin 25/09/2024 tarihli ara kararı ile davalı idareden yoldan ihdas-tevh
 
 ## Danıştay 13. D. 2024/2898 E., 2024/4946 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1121878900)
+
 …
 
 ... ili, ... ilçesi, ... Mahalle, ... parsel sayılı taşınmazın 2886 sayılı Devlet İhale Kanunu'nun 36. maddesi uyarınca intifa ve üst hakkı tesis edilip hasılat paylaşımı karşılığında yeraltı otoparkı ve park yapımı ile otuz yıl süreli işlettirilmesi işinin müdahil şirkete ihale edilmesine ilişkin ... tarih ve... sayılı ... Belediye Başkanlığı Encümen Kararının iptali istenilmiştir.
@@ -61,9 +63,13 @@ dışında bir kullanıma sebebiyet verilmediği, imar planında çocuk bahçesi
 
 ## Danıştay 6. D. 2024/5877 E., 2024/4855 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170790600)
+
 2577 sayılı İdari Yargılama Usulü Kanununun 46. maddesinde; Danıştay dava dairelerinin nihai kararları ile bölge idare mahkemelerinin imar planları ve parselasyon işlemlerinden kaynaklanan davalar hakkında verdikleri kararlar, başka kanunlarda aksine hüküm bulunsa dahi Danıştay'da, kararın tebliğinden itibaren otuz gün içinde temyiz edilebileceği"; 48. maddesinin 6. fıkrasında; temyizin kanuni süre geçtikten sonra yapılması veya kesin bir karar hakkında olması halinde de kararı veren merciin temyiz isteminin reddine karar vereceği, 7. fıkrasında ise, temyizin kanuni süre içinde yapılmadığı veya kesin bir karar hakkında olduğunun anlaşıldığı hâllerde, 2. ve 6. fıkralarda sözü edilen kararların dosyanın gönderildiği Danıştay'ın ilgili dairesi ve kurulunca, kesin olarak verileceği hükmü yer almıştır.
 
 ## Danıştay 6. D. 2023/2023 E., 2024/4850 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107622500)
 
 İstanbul ili, Beykoz ilçesi, ... mevkii, ... parsel sayılı taşınmazda inşa edilen yapıda set altı kapalı otopark yapılmasına ilişkin tadilat ruhsatı talebinin reddine yönelik Beykoz Belediye Başkanlığı İmar ve Şehircilik Müdürlüğünün ... tarih ve ... sayılı işlemi ile bu işleme dayanak gösterilen 22/07/2004 tarihli 1/1000 ölçekli ...-...-... ... Mevkii Koruma Amaçlı Uygulama İmar Planının 10 sayılı plan notunun iptali istenilmiştir.
 
@@ -86,6 +92,8 @@ Uyuşmazlıkta, Dairemizin 06/03/2024 tarih ve E:2023/2023 sayılı ara kararı 
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin İdare Mahkemesi kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin... tarih ve E:...
 
 ## Danıştay 6. D. 2020/10063 E., 2024/4789 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107254600)
 
 Muğla ili, Fethiye ilçesi, ... Mahallesi, ... ada, ... parsel sayılı mülkiyeti Hazineye ait taşınmazı da kapsayan alanda yapılan parselasyonun kabulüne dair... tarihli, ... sayılı Fethiye Belediye Encümeni kararı ile parselasyonun onaylanmasına ilişkin ... tarihli, ... sayılı Muğla Büyükşehir Belediye Encümeni kararının iptali istenilmiştir.
 
@@ -111,6 +119,8 @@ Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile an�
 
 ## Danıştay 13. D. 2024/3038 E., 2024/4775 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187354800)
+
 İstanbul ili, Şile ilçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmazın maliki olan davacı tarafından, İstanbul ili, Şile ilçesi, ... Mahallesi, ... ada, ... parselde bulunan taşınmazın 2886 sayılı Devlet İhale Kanunu'nun 35. maddesi uyarınca kapalı teklif usulü ile satılması amacıyla 25/07/2024 tarihinde gerçekleştirilen ihalesinin iptali istenilmiştir.
 
 …
@@ -135,6 +145,8 @@ Konusu kalmayan dava hakkında karar verilmesine yer olmadığına ilişkin... �
 
 ## Danıştay 6. D. 2022/4575 E., 2024/4707 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1088209200)
+
 Kocaeli ili, Gebze ilçesi, ... Mahallesi, ... ada, ... parsel sayılı (eski ... parsel) taşınmazı kapsayan alanda Gebze Belediye Encümeni'nin ... tarih ve... sayılı kararı ile kabul edilerek Kocaeli Büyükşehir Belediye Encümeni'nin... tarih ve ... sayılı kararı ile onaylanan parselasyon işleminin iptali istenilmiştir.
 
 …
@@ -156,6 +168,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2021/8727 E., 2024/4524 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109007600)
+
 Davaya konu parselin konut+ticaret alanına çevrilmesinin meri imar plan kararları ile örtüşmediği, yapılan değişikliğin plan ana kararlarını, sürekliliğini, bütünlüğünü bozduğu, değişiklik yapılırken Sağlık Bakanlığı ve konu ile ilgili diğer kurum ve kuruluşların görüşlerinin alınmadığı, dava konusu işlemin yoğunluk artırıcı nitelikte olmasına rağmen teknik altyapıya etkilerinin nasıl olacağı yönünde hazırlanmış bir analiz veya raporun bulunmadığı iddialarıyla dava konusu işlemin iptalinin gerektiği ileri sürülmüştür.
 
 …
@@ -170,6 +184,8 @@ Bu doğrultuda kentsel gelişme alanlarının bu planda hesaplanan nüfus kabull
 Çevre düzeni planı kararlarının, kurumlardan ve arazi çalışmalarından elde edilen veriler, nüfus projeksiyonları ve yerel idarelerin imar planları, bölgesel yatırım kararları, koruma statülü alanlar ulaşım ağları gibi plana girdi sağlayan verilerin değerlendirilmesi sonucunda oluşturulması, dolayısıyla nüfus projeksiyonlarına göre, yerleşim alanlarının belirlenmesi, bu doğrultuda, tarım alanları, orman alanları, meralar, jeolojik açıdan sakıncalı alanlarının korunması, bu tür alanlarda, münferit kentsel gelişme taleplerinin ise plan bütünlüğü gözönünde bulundurularak değerlendirilmesi gerekmektedir.
 
 ## Danıştay 6. D. 2022/4507 E., 2024/3729 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1085926800)
 
 İzmir İli, Kemalpaşa İlçesi, ... Mahallesi, ... Mevkii, ... ve ... parsel sayılı taşınmazlara ilişkin... tarih ve ...sayılı sayılı işlemle onaylanan Kemalpaşa Organize Sanayi Bölgesi 2. etap parselasyon işlemi ile Sanayi ve Teknoloji Bakanlığı tarafından 10/01/2019 tarihinde onaylanan 1/1000 ölçekli revizyon uygulama imar planı ile 14/05/2019 tarihinde onaylanan nazım imar planı değişikliğinin iptali istenilmiştir.
 
@@ -193,6 +209,8 @@ Organize Sanayi Bölgelerinin sit alanında plan yapma yetkisinin bulunmadığı
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının imar planlarına ilişkin kısmının oy çokluğuyla ONANMASINA …
 
 ## Danıştay 6. D. 2022/884 E., 2024/3370 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1072348500)
 
 Çorum ili, Merkez, … Mahallesi, … ada, … parsel, … ada, …, …, … parsel ve … ada, .. parsel sayılı taşınmazların bulunduğu alanda … tarih ve … sayılı Çorum Belediye Encümeni kararı ile kabul edilen parselasyon işleminin iptali istenilmiştir.
 

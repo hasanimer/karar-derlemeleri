@@ -38,6 +38,8 @@ Somut olayda da takibe konu olan senedin protesto edilmediği sabit olup keşide
 
 ## Erzurum BAM 3. HD 2025/1397 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186321300)
+
 Davacı vekili, dava dışı ... İnş. Taah.
 
 …
@@ -51,6 +53,8 @@ Davalı vekilinin istinaf itirazlarının 6100 sayılı HMK'nın 353/(1)-b.1 mad
 
 ## İzmir BAM 17. HD 2025/1383 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1166757200)
+
 Mahkemece, davacı vekilinin tedbir talebi üzerine 07/05/2025 tarihli ara kararla; davacı vekilinin tedbir isteminin İİK'nın 72/3.maddesi uyarınca kabulü ile; İİK'nun 72/3 maddesi gereğince dava konusu borcun toplam bedelinin %15' i tutarında teminat (nakti teminat veya teminat mektubu) mukabilinde icra veznesindeki paranın alacaklıya ödenmemesine, teminat yatırıldığı takdirde Nazilli İcra Müdürlüğü'nün 2025/2379 Esas sayılı icra dosyasına yazı yazılmasına, takibin durdurulması talebinin reddine karar verilmiştir.
 
 …
@@ -63,6 +67,8 @@ Aydın Asliye Ticaret Mahkemesi'nin 2025/325 Esas sayılı dosyasında ihtiyati 
 
 ## İzmir BAM 11. HD 2025/1291 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182148400)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma ve tüm dosya kapsamına göre, takibe konu bonolarda davacının lehdar olduğu, yetkili hamil olan alacaklının lehdar hakkında takip yapabilmesi için bononun keşidecisine ödememe protestosu göndermesi gerektiği, dosya kapsamında keşideciye herhangi bir ödememe protestosu gönderilmediğinden alacaklı hamilin lehtara karşı müracaat hakkını kaybettiği, diğer taraftan davaya konu davaya konu kambiyo senetlerine dayanak ayrı bir hukuki ilişki bulunduğu, ödememe protestosu çekilmemesi nedeniyle lehtar cirantaya müracaat hakkını kaybeden lehtar davalının kambiyo senedine dayanak hukuki ilişkiyi ispatlaması gerektiği, davalı tarafça lehtar ciranta ile aralarındaki hukuki ilişki de ispatlanamadığı, davalı tarafça, alacaklı olmamasına rağmen kötüniyetli olarak takip başlatıldığı, belirtilerek; davanın kabulü ile davacının davalıya borçlu olmadığının tespitine, davacı lehine asıl alacağın % 20 si oranında icra inkar tazminatının davalıdan tahsiline karar verilmiştir.
 
 …
@@ -71,6 +77,8 @@ Toplan tüm deliller ile hukuki ve maddi vakıalar karşısında; dava kambiyo s
 dayanılarak alacak talep edilebilecek olmasına, bu kapsamda davacı ile davalı arasında başka bir ciranta bulunmadığından ispat külfeti kendisine düşen davalı temel ilişkinin varlığını kanıtlamak suretiyle alacak talebinde bulunabilecek ise de davalı tarafından dayanılan deliller kapsamında alacağın varılığının ispat edilememiş olmasına (Yargıtay 19. HD'nin 13/02/2017 tarih ve 2016/6419 E. 2017/1010 K. 11. HD'nin 14/02/2018 tarih ve 2021/5992 E. 2021/6794 K.), bu nedenle davacının takibe konu bonodan kaynaklı borçtan sorumlu olmadığının anlaşılmasına, tarafların iddia ve savunmaları ile dayandıkları belgelere, uyuşmazlığa uygulanması gereken hukuk kuralları ile hukuki ilişkinin doğru nitelendirilmesine, hükmün dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayanağı maddî delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre, aşağıda belirtilen hususlar dışındaki sair istinaf itirazlarının reddine karar vermek gerekmiştir.
 
 ## Sakarya BAM 7. HD 2025/1072 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1153720000)
 
 Davalı vekilinin sunmuş olduğu cevap dilekçesinde özetle; davaya konu çekin, bankaları müşterisi Tekir Mobilya Gıda Emlak Sanayi ve Ticaret Ltd.
 
@@ -94,6 +102,8 @@ Tüm dosya kapsamı yukarıdaki açıklamalar ve kararlar ışığında değerle
 
 ## Sakarya BAM 7. HD 2025/873 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1140904300)
+
 Mahkememizin 09/12/2024 tarihli ek kararı ile; kararın dayanağı olan Türkiye İş Bankası'nın ... seri numaralı, 30/11/2024 vadeli ve 1.600.000,00 TL bedelli çek üzerinde borçlu ...'nün keşideci, lehtar yahut ciranta şeklinde bir kaydının bulunmadığı, dolayısıyla müracaat borçlularından olmadığı gözden kaçırılarak hatalı karar verildiği, alacaklı vekilinin tavzih talebi ekinde sunmuş olduğu müstahsil makbuzlarının, miktarı gösterir sliplerin ve görüntü kaydının alacağın varlığını göstermeye yeterli delil olmadıkları anlaşıldığından, borçlu ... yönünden hatalı olarak verilen 05/12/2024 tarihli ihtiyati haciz kararının ağır sonuçlara sebebiyet verilmesini önlemek amacıyla duruşmasız olarak ve itiraz yolu açık olmak üzere kaldırılmasına karar verildiği anlaşılmıştır.
 
 ## Konya BAM 6. HD 2025/726 K.
@@ -107,6 +117,8 @@ Haksız protesto, aynı zamanda bir haksız fiil hâli olması sebebiyle, protes
 
 ## İstanbul BAM 12. HD 2025/56 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1105587500)
+
 GEREKÇE: Talep bonoya dayalı ihtiyati haciz istemine ilişkindir.İhtiyati haciz isteyebilmek için İİK’nın 257/1. maddesine göre, alacağın muaccel olması ve rehinle temin edilmemiş olması yeterlidir. Hamilin, bonoyu tanzim edene yani keşideciye ve keşideci lehine aval verene karşı ihtiyati haciz isteyebilmesi için, vadenin gelmesi yeterli olup, ayrıca ödememe protestosu çekmesi ve bu protestoyu bono ile birlikte ihtiyati haciz talebine eklemesi gerekmemektedir. Çünkü, yetkili hamil bu kişilere karşı doğrudan doğruya talep hakkına sahiptir. TTK'nın 779/1 maddesine göre, bir bonoyu tanzim eden kimse; tıpkı bir poliçeyi kabul eden gibi sorumludur. Bono keşidecisi, tıpkı poliçede senedi kabul eden muhatap gibi sorumlu olduğuna göre, poliçeyi kabul eden muhatap, hamile karşı sebepsiz iktisap dolayısıyla borçlu kalabildiğine göre, bono keşidecisinin de hamile karşı aynı nedenle sorumlu olması gerekir.TTK'nın 778/c.maddesinin atfı gereği TTK 708.maddesi uyarınca ibraz edilmemesi halinde borçlunun TTK'nın 712. maddesine göre bankaya tevdi hakkı da bulunmaktadır.
 Bu nedenlerle, hamilin bono keşidecisine karşı ihtiyati haciz isteyebilmesi için önceden protesto düzenlemesine gerek yok ise de, alacaklının cirantalara, bunlar lehine aval verenlere karşı ihtiyati haciz isteyebilmesi için, keşideciye karşı ödememe protestosu çekmiş olması ve bu protestoyu ihtiyati haciz talebine eklemesi şarttır. (Yargıtay 11.Hukuk Dairesi esas no: 2014/6087 Karar no : 2014/8964 12/05/2014 tarihli kararı) Dayanak senet örneği incelendiğinde; ... şirketi kaşesi ve kefil kısmında ... adı yazılı olup senet metninde ikişer ayrı imza bulunmaktadır. Senedin ... emrine düzenlendiği, senet arkasında ki cirodan sonra hamil ihtiyati haciz isteyenin cirosu bulunmaktadır. Protesto keşidesi için kanunda belirlenen süre hakdüşürücü süre olup re'sen nazara alınmalıdır. Dosya mevcudunda ihtiyati hacze konu 30.01.2024 tarihli senedin ödenmesi konusunda keşideciye protesto çektiğine ilişkin dosyaya sunulu bulunan Noter evrakı bulunmamaktadır. Bu halde ihtiyati haciz talep eden alacaklının cirantaya müracaat hakkı bulunmadığından ... aleyhine ihtiyati haciz kararı verilemeyeceğinden lehdar yönünden itirazın reddine karar verilmesi doğru olmamıştır.
 Süresinde itirazda bulunan muteriz lehdar yönünden başvurunun kabulü ile itirazın reddine ilişkin ek kararın kaldırılarak ihtiyati haciz kararının kaldırılmasına karar verilmiştir. Diğer itiraz eden senet borçluları yönünden ileri sürülen itiraz sebepleri bir menfi tespit davasında incelenebilecek nitelikte olup İİK nın 265 maddesinde yazılı itiraz sebeblerinden değildir.İhtiyati haciz kararı vadesi geçmiş üzerinde teminat kaydı olmayan bonoya dayalı verildiği, senedin üzerine teminat olarak verildiğine ilişkin kayıt bulunmadığı; İİK nın 265 maddesine göre itiraz sebepleri, ihtiyati haczin dayandığı sebepler, mahkemenin yetkisi ve teminat olarak sınırlandığı, somut olayda senedin vadesinin geldiği, senedin bedelsizliği, teminat senedi olduğu iddiaları İİK 265. maddesinde sayılan sebeplerden olmadığı, lehdar dışındaki borçluların verilen ihtiyati haciz kararına karşı itirazlarının yerinde olmadığı anlaşılmakla borçlu itiraz eden ... yönünden istinaf başvurusunun kabulüne, diğer borçlular yönünden istinaf başvurusunun esastan reddine karar verilmiştir.
@@ -114,6 +126,8 @@ Süresinde itirazda bulunan muteriz lehdar yönünden başvurunun kabulü ile it
 HÜKÜM:Yukarıda açıklanan nedenlerle:İtiraz edenler vekilinin istinaf başvurusunun kısmen kabulüne; 1-İtiraz eden ... yönünden İstanbul 15. Asliye Ticaret Mahkemesi'nin 2024/425D.İş - 2024/425 karar sayılı itirazın reddine ilişkin 07/11/2024 tarihli ret kararının HMK 353(1)b-2 gereği KALDIRILMASINA; "İtiraz eden ... bakımından ihtiyati hacze itirazın kabulü ile; İstanbul 15.Asliye Ticaret Mahkemesi'nin 2024/425D.İş esas 2024/425D.İş karar sayılı 17/09/2024 tarihli ihtiyati haciz kararının ... bakımından KALDIRILMASINA" 3- İtiraz edenler ... ve ... ltd şti vekilinin istinaf başvurusunun HMK 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Kayseri BAM 6. HD 2024/2017 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1080818500)
 
 Davalı vekili cevap dilekçesinde özetle; Müvekkilinin herhangi bir kusurunun söz konusu olmadığını, usule ilişkin itirazlarının olduğunu, dava konusu olayda istanbul mahkemeleri yetkili olduğunu, müvekkilinin adresinin İstanbul olduğunu, dava konusu olayda, HMK'nın genel yetkiye ilişkin düzenlemeleri gereği İstanbul Mahkemeleri yetkili olduğunu, itirazları gereği yetkisizlik kararı verilerek yetkili ve görevli İstanbul Asliye Ticaret Mahkemesi'ne gönderilmesine karar verilmesini, davacı asilin dava konusu çekte cirosu bulunmadığını, bu nedenle, meşru hamil olmayan davacının aktif dava ehliyeti bulunmadığından davanın reddini talep ettiklerini, dava konusu çekin arka yüzü incelendiğinde ilk cirantanın ..., ikinci Cirantanın ise ...
 
@@ -131,6 +145,8 @@ Davacının ticari ilişkide bulunduğu çekte cirosu bulunanlara karşı dava v
 KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 08/05/2024 tarih ve 2022/623 E. - 2024/448 sayılı nihai kararının usul ve esas yönünden hukuka uygun olduğu anlaşılmakla davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2024/1855 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1083598100)
 
 İlk Derece Mahkemesi Kararı:Mahkemece; Davanın KABULÜ ile; davalının Küçükçekmece... İcra Dairesinin ...
 
@@ -164,6 +180,8 @@ Davacı taraf, dava konusu senetlerin dava dışı ......... ve ........... tara
 (2) Alacağın temliki yoluyla yapılan devirlere ilişkin hükümler saklıdır." hükmü yer almaktadır. Bu kanun hükümlerine göre bono hamili bonoyu iktisap ederken kötüniyetli ve ağır kusurlu olmadıkça bononun meşru hamili olup bonodan kaynaklanan tüm müracaat haklarını keşideciye, lehdara ve kendisinden önceki cirantalara karşı kullanma hakkına sahiptir. Dava konusu somut dosyada mevcut bilgi ve belgelere göre davalının dava konusu bonoları müteselsil ve birbirine bağlı cirolarla iktisap etmiş olduğu görülmektedir. Bu durumda davacının, davalının bonoları iktisap ederken kötüniyetli ve ağır kusurlu olduğu ispatlaması gerekmektedir. Davacı taraf, bonoları iktisap ederken kötüniyetli ve ağır kusurlu olduğunu ispatlamaya elverişli herhangi bir delil sunmamıştır. Bu nedenle mahkemece davanın reddine karar verilmesinde usul ve yasaya aykırı bir yön bulunmadığı, davacı vekilinin istinaf başvurusunun HMK 353/1-b.1 maddesi gereğince esastan reddi gerektiği sonuç ve kanaatiyle aşağıdaki şekilde hüküm kurulmuştur.
 
 ## İstanbul BAM 44. HD 2024/1754 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1080519600)
 
 İlk Derece Mahkemesi Kararı:Mahkemece; "AÇILAN DAVANIN KISMEN KABUL KISMEN REDDİ İLE,1-...sayılı takibine konu edilen Çiftlik/Bağcılar şubesine ait, ... seri numaralı, 31/12/2018 olarak yazılan ve sonrasında paraflanarak değiştirilen keşide tarihi 28/09/2019 olan, 40.000,00 TL bedelli, ... (...) tarafından ... lehine düzenlenen çek nedeniyle davacılar ... ve ...'nun BORÇLU OLMADIĞININ TESPİTİNE, takibin iptali talebinin REDDİNE, 2-Davacılar vekilinin kötüniyet tazminatı talebinin REDDİNE," karar verilmiştir.
 

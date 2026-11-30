@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2023/1471 E., 2023/7597 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1026182800)
+
 …
 
 k ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; yerinde yaptırılan keşif ve bilirkişi incelemesi sonucu düzenelenen rapor ile dosyadaki bilgi ve belgelerin birlilkte değerlendirilmesinden, plan notu değişikliği sürecinde kurul görüşünün alınarak Dünya Miras Alanları ile Eminönü bölgesinin söz konusu plan notunun dışında tutulduğu ve plan notu değişikliğine konu Fatih ilçesinde yapı stokunun büyük bir çoğunluğunun eski yapılardan oluştuğu ve bu yapı stoğunun ekonomik ömrünü tamamlamış olması sebebiyle can ve mal emniyeti açısından sorun teşkil ettiği göz önünde bulundurulduğunda söz konusu alanla ilgili imar planı plan notunda yeniden düzenlemeye gidilmesinin kamu yararına uygun olduğu sonuç ve kanaatine varıldığı gerekçesiyle davanın reddine karar verilmiştir.
@@ -41,6 +43,8 @@ Yıkılıp yapılacak yapılarda meri plan veya belgesinden gelen yapılaşma ha
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile idare mahkmesi kararının kaldırılmasına dava konusu işlmein iptali yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:...
 
 ## Danıştay 6. D. 2022/9214 E., 2023/7403 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1030916800)
 
 Temyize konu kararda; dosyadaki bilgi ve belgelerin incelenmesinden, davaya konu planların üst ölçekli planı mahiyetinde olan … tarihli, …sayılı Muğla- Bodrum - Yalıkavak beldesi 1/25.000 ölçekli çevre düzeni planının iptali istemiyle açılan davada, …İdare Mahkemesince …tarihli E:…K:…sayılı kararla, planın Plan Yapımına Ait Esaslara Dair Yönetmelik dikkate alınmadan hazırlandığı, topografya, doğal bitki örtüsü, flora ve fauna özelliklerinin korunabilmesi için düşük yoğunlukta da olsa yapılaşma faaliyetlerinden korunması gereken alanların ekolojik tarım alanı olarak yapılaşmaya açıldığı, üst ölçekli planda büyük kentsel yeşil alan olarak planlanan Tilkicik Burnu ve Azmak tepesinin güneyindeki alanların, dava konusu çevre düzeni planında turizm alanı ve kentsel yerleşme alanı olarak planlandığı, üst ölçekli plana aykırı olarak mera alanı, makilik fundalık alan ve tarım alanı olarak planlanmış bazı alanların, dava konusu çevre düzeni planında kentsel gelişme alanı olarak planladığı, işlevsel bütünlük gösteren turizm merkezi sınırının bütününü kapsamadığı ve plan hükümlerinin birbiri ile çeliştiği, dolayısıyla 1/25.000 ölçekli planın üst ölçekli plana, imar mevzuatına, planlama
 tekniklerine, şehircilik ilkelerine ve kamu yararına uygun olmadığı gerekçesiyle iptaline karar verildiği, anılan hukuka aykırılık nedenlerinin bakılan davaya konu imar planları yönünden de hukuka aykırılık sonucu doğurduğu sonucuna varılmıştır.
@@ -65,6 +69,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptali yolundaki … İdar
 
 ## Danıştay 6. D. 2023/4604 E., 2023/7122 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1021876500)
+
 …
 
 ...
@@ -80,6 +86,8 @@ bütünlüğüne, planlamanın eşitlik ilkesine, kamu yararına ve imar mevzuat
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:...
 
 ## Danıştay 6. D. 2023/4248 E., 2023/7120 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1021884400)
 
 İzmir ili, Bornova ilçesi sınırları dahilinde Bornova Belediye Meclisinin ... tarihli, ... sayılı kararı ile kabul edilen ve İzmir Büyükşehir Belediye Meclisinin ... tarihli, ... sayılı kararı ile uygun görülen “Bornova Belediyesi sınırları içerisinde bulunan ve 2002 yılında iptal edilen plan notu ve yönetmelik hükümlerine göre ruhsatlı olarak teşekkül etmiş ve kat sayısı yürürlükteki imar planlarında belirlenen kat adedinden bir kat fazla olan mevcut yapıların kat sayısı aynen korunacak olup, kat yüksekliği (döşeme üstünden döşeme üstüne) 2,85 metreyi geçemez. Batar/asma kat yapılamaz.
 
@@ -102,6 +110,8 @@ Daha önce tesis edilmiş bulunan işlemlerin doğurduğu hukuki sonuçları ort
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:...
 
 ## Danıştay 6. D. 2022/2977 E., 2023/7048 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1021935500)
 
 Bursa ili, Yıldırım ilçesi, … Mahallesi, eski … ada, ... parsel, … ada, … parsel, … ada, … parsel ve … ada, … parsel sayılı taşınmazlar için düzenlenen 29.07.1998 tarihli yapı ruhsatı ve dayanağı 1/1000 ölçekli uygulama imar planının iptal edilmesi ve devam eden yıllarda maliklerin ruhsat talepleri ile kooperatifçe yapılan 20.02.2014 tarihli yapı ruhsatı talebinin zımnen reddedilmesi sonrasında uğranıldığı ileri sürülen fazlaya ilişkin hakları saklı kalmak kaydıyla 100.000,00 TL (ıslah sonrası 1.989.452,52 TL) maddi zararın başvuru tarihinden itibaren işleyecek yasal faiziyle birlikte ödenmesine karar verilmesi istenilmiştir.
 
@@ -126,6 +136,8 @@ Davanın yukarıda özetlenen gerekçeyle, davacının 1.989.452,52 TL maddi taz
 
 ## Danıştay 8. D. 2020/1415 E., 2023/6609 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047903500)
+
 Davacı ... Derneği tarafından, ... İdare Mahkemesinde açılan davanın konusu ile bakılan davanın konusunun farklı olması nedeniyle mahkemece yeni bir keşif ve bilirkişi incelemesi yapılması gerekirken diğer mahkeme dosyasında yaptırılan keşif ve bilirkişi incelemesi sonucu düzenlenen raporun esas alınmasının eksik inceleme, araştırma ve değerlendirmeye yol açtığı, yapılan faaliyetlerin kamu yararını ihlal ettiği, işletmenin yürüttüğü faaliyetlerin çevreyi, bölge halkını ve ekosistemi olumsuz yönde etkilediği; davacı Sakarya Barosu tarafından, ... İdare Mahkemesi'nce ÇED Gerekli Değildir kararının iptaline karar verildiği ve kesinleştiğinden firmanın faaliyetlerinin sonunun mecburen geldiği, Mahkeme kararının bozulması gerektiği ileri sürülmektedir.
 
 …
@@ -142,6 +154,8 @@ Davalı idare tarafından savunma verilmemiştir.
 … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … gün ve E:.., K:… sayılı kararının davanın reddine ilişkin kısmının BOZULMASINA …
 
 ## Danıştay 6. D. 2020/3430 E., 2023/6416 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1006809500)
 
 …
 
@@ -161,9 +175,13 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 13. D. 2023/3505 E., 2023/5768 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1050583800)
+
 Dosyanın incelenmesinden, davacı tarafından Bursa ili, Karacabey ilçesi, ... Mahallesi, ... numaralı parselin kadastro yenilemesi ile ... parsele dönüştüğü ve Özelleştirme İdaresi Başkanlığı'nca satışı amacıyla ihaleye çıkarıldığı, taşınmaz üzerinde 60 yıldır yaşadığı evi ile ahırın bulunduğu, Bursa Büyükşehir Belediye Başkanlığı İmar ve Şehircilik Daire Başkanlığı ile Karacabey Belediye Başkanlığı İmar ve Şehircilik Müdürlüğü'nce 1/5000 ölçekli nazım imar planı ile 1/1000 ölçekli uygulama imar planı değişikliği yapılarak 2022 Ekim ve Kasım aylarında askıya çıkarıldığı, taşınmaz üzerindeki ev ve ahır için aldığı yapı kayıt belgelerinin iptal edildiği, hukuksal durumlarının sonradan yapılan işlemlerle değiştirilmesiyle kazanılmış haklarının ve hukukî güvenlik ilkesinin ihlâl edildiği belirtilerek taşınmaza ilişkin olarak Özelleştirme İdaresi Başkanlığı'nca gerçekleştirilecek olan satış işlemi ile kadastro yenileme işleminin iptali istemiyle bakılan davanın açıldığı anlaşılmıştır.
 
 ## Danıştay 6. D. 2020/7577 E., 2023/4797 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/995105100)
 
 İdare Mahkemesince; Yerinde yaptırılan keşif ve bilirkişi incelemesi üzerine düzenlenen bilirkişi raporu ile dosyadaki bilgi ve belgelerin birlikte değerlendirilmesinden, dava konusu 1/1000 ölçekli Alsancak Liman Arkası ve Salhane Bölgesi Uygulama İmar Planı ile 11 sayılı maddesinde yer alan plan notları ve 1/5000 ölçekli Yeni Kent Merkezi Nazım İmar Planı Revizyonunun üst ölçekli plan kararlarına, İmar Kanunu, şehircilik ilkeleri, planlama esasları ve kamu yararına uygun olması nedeniyle hukuka aykırılık bulunmadığı sonucuna varıldığı gerekçesiyle davanın reddine, davacının talebinin reddine ilişkin Konak Belediye Başkanlığının 30.04.2013 tarihli işlemine konu talebin yargılama sırasında yerine getirildiği anlaşıldığından davanın bu kısmı hakkında karar verilmesine yer olmadığına karar verilmiştir.
 
@@ -176,6 +194,8 @@ KARAR DÜZELTME TALEP EDENİN İDDİALARI : Davacı tarafından, İdare Mahkemes
 2…. İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararının temyiz edilen davanın reddine ilişkin kısmının işin esası yönünden ONANMASINA …
 
 ## Danıştay 6. D. 2022/3451 E., 2023/4404 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/997538900)
 
 3194 sayılı Kanunun 29. maddesinde, yapı ruhsatının geçerlilik süresinin 5 yıl olarak belirlendiği, 4562 sayılı Organize Sanayi Bölgeleri Kanununda yapı ruhsatı geçerlilik süresine yönelik bir düzenlemenin bulunmadığı, bu nedenle söz konusu 29. maddedeki 5 yıllık sürenin organize sanayi bölgelerinde yapılacak inşaatlar için de geçerli olduğu, dava konusu Yönetmeliğin 88. maddesinde, yapı ruhsatı geçerlilik süresinin 2 yıl olarak belirlendiği, organize sanayi bölgelerinde 2 yıllık sürede inşaatı tamamlayıp faaliyete geçmenin mümkün olmadığı, Yönetmeliğin 88. maddesi ve 108. maddesinin (b) bendinde belirtilen sürenin 3194 sayılı İmar Kanununun 29. maddesine aykırı olduğu, 4562 sayılı Kanunda, yönetim kuruluna arsa tahsisi iptal yetkisinin verilmediği, dava konusu 108. maddesinde yer alan arsa tahsisini iptal etme konusunda yönetim kurulunu yetkili kılan hükmünün 4562 sayılı Kanununa aykırı olduğu ileri sürülmüştür.
 
@@ -193,6 +213,8 @@ Mal sahibinin müracaatı üzerine, yapının ruhsat ve eklerine uygun olduğu v
 Sonuç olarak İdari Dava Daireleri Kurulunun bozma kararı üzerine dava konusu işlemin tamamen iptaline karar verildiğinden …
 
 ## Danıştay 6. D. 2022/1627 E., 2023/3705 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/990617600)
 
 …
 

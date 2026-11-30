@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 22. HD 2025/1088 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1171219700)
+
 Mahkemece; Türk Ticaret Kanunu madde 651/2 maddesi gereğince çek iptali davasını açma hakkının hamile tanındığı, talep edenin çekin keşidecisi olduğu ve talep dilekçesinde çek yapraklarının boş olduğunu bildirmiş olduğu, henüz keşide edilmemiş çek vasfında olmayan tamamen boş çek yaprağının tedavüle konmuş sayılamayacağından iptal davası açılamayacağı, ele geçirilince imzalanıp doldurulması sonrasında çeke dayalı hak iddia edene karşı menfi tespit davası açılabileceği, bu nedenle boş çek yaprağına dayanarak iptal isteminde bulunmakta hukuki yarar bulunmadığından boş çek yaprağının TTK madde 818/1-S ve 757.maddeleri uyarınca iptali istenemeyeceğinden, talebin reddine karar verilmiştir.
 
 …
@@ -35,6 +37,8 @@ Davacı vekili müvekkili şirkete ait 8 adet çekin kaybolduğundan bahisle zay
 TTK'nın 818/1-s maddesi delaletiyle çekler hakkında da uygulanması gereken TTK'nın 757. maddesine göre çek iptali davası, çeki elinden iradesi dışında çıkan hamil tarafından açılabilir. Ayrıca boş çek yaprağının kambiyo senedi vasfında olmaması nedeni ile boş çek yaprakları için zayi neden ile iptal talep edilemez. Davacının çeklerin kaybolduğunun tespitini talep etmesinde hukuki yararı bulunmamaktadır. Mahkemece verilen karar isabetli görülmüştür. ..
 
 ## İstanbul BAM 14. HD 2025/872 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1149090000)
 
 İNCELEME VE GEREKÇE Talep, TTK'nın 818/1.s maddesi atfıyla aynı Kanun'un 764.maddesi uyarınca zayi nedeniyle çek iptaline ilişkindir. İlk derece mahkemesince talebin reddine karar verilmiş, bu karara karşı, davacı vekili tarafından, yasal süresi içinde istinaf başvurusunda bulunulmuştur. İstinaf incelemesi, HMK'nın 355.maddesi uyarınca, ileri sürülmüş olan istinaf başvuru nedenleriyle ve kamu düzeni yönüyle sınırlı olarak yapılmıştır. Talepte bulunulan çeklerin keşidecisi davacı olup, bu husus ihtilafsızdır. Dava dilekçesinde, davacıya ait toplam 10 adet boş çek yapraklarının zayi edildiği belirtilmiştir. Mahkemece, davanın açılabilmesi için davacının keşideci değil hamil olması gerektiği, ayrıca boş çek yaprağının kambiyo evrakı niteliğinde bulunmadığı gerekçesiyle davanın reddine karar verilmiştir. Kıymetli evrakta hakkın çeke bağlı olması nedeniyle, çekin zayi edildiği durumlarda, çeke bağlı hakkın çeksiz de ileri sürülebilmesi için TTK'nın 651. ve 652.maddelerinde hamile iptal davası açma hakkı getirilmiştir. İptal kararı alan hamil hakkını çek olmadan ileri sürebilecek ya da borçludan yeni bir senet tanzim edilmesini isteyebilecektir. Bu davayı açma hakkı hamile aittir.
 Çek keşidecisinin TTK'nın 757 ve 818/s.maddesi gereğince iptal davası açma hakkı bulunmamaktadır. Bu nedenle, eldeki davayı açmakta hukuki yararı yoktur. Diğer yandan, imzasız boş çek yaprağının kıymetli evrak niteliğinde olmaması nedeniyle iptalinin istenilmesinde hukuki yarar bulunmamaktadır. Açıklanan bu gerekçelerle, HMK'nın 353/1.b.1 hükmü uyarınca dosya üzerinden yapılan istinaf incelemesi sonucunda, davacı vekilinin istinaf başvurusunun esastan reddine dair aşağıdaki karar verilmiştir.
@@ -51,12 +55,16 @@ Antalya 4. Asliye Ticaret Mahkemesi'nin 13/06/2025 tarih ... Esas ve ... Karar s
 
 ## İstanbul BAM 43. HD 2025/376 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1130402000)
+
 GEREKÇE: Talep, TTK'nın 818/1-s maddesinin atfı ile TTK'nın 757 vd. Maddeleri uyarınca çek iptali, istemidir. İstinafa gelen uyuşmazlık temelde, zayi olan boş çek yaprağı hakkında keşidecinin iptal davası açma hakkı bulunup bulunmadığı noktasındadır. Talep eden tarafından, çeklerin bankaya teslim edilmek üzere götürüldüğü esnada kaybedildiğinin fark edildiği, çekler imzalanmamış olsa da halen bankaya ibraz edilmediğinden bahisle söz konusu çeklerin iptaline karar verilmesi istemiyle eldeki talepte bulunulmuştur. İradesi dışında çek elinden çıkan kişi tarafından, çeki eline geçiren kişi bilinmiyorsa, çekin iptaline karar verilmesi istenebilir(TTK 759/1). İptal isteminde bulunan kişi, çek elinde iken zıyaa uğradığını inandırıcı bir şekilde gösteren delilleri mahkemeye sağlamak ve senedin bir suretini ibraz etmek veya senedin esas içeriği hakkında bilgi vermekle yükümlüdür(TTK 759/2). Mahkeme, çekin hamil elinde iken zıyaa uğradığına dair verilen açıklamalar inandırıcı bulunursa, verilecek ilanla, çeki eline geçireni, çeki belirli bir süre içinde getirmeye davet ve aksi takdirde poliçenin iptaline karar vereceğini ihtar eder(TTK 760).
 Elden çıkan çek, verilen süre içinde mahkemeye sunulmazsa, çekin iptaline karar verilir(TTK 764/1). Talebin boş çek yapraklarına ilişkin olduğu ve bunlara ilişkin çek hesaplarının talep eden şirkete ait olduğu talep eden tarafın da kabulündedir. Boş çek yaprakları TTK'nın 780. Maddesi kapsamında çek niteliğinde olmadığı gibi kambiyo senedi vasfında da değildir. Dolayısıyla boş çek yaprakları hakkında iptale ilişkin TTK'nın 757 vd. maddelerinin uygulanma olanağı yoktur.Bu halde çek hesabı sahibinin, boş çek yapraklarının iptaline karar verilmesini talep etmesi mümkün değildir. Bu nedenle, ilk derece mahkemesince talebin reddine karar verilmesinde herhangi bir isabetsizlik görülmemiştir. HMK'nın 355. maddesi uyarınca kamu düzenine aykırılık ve istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılan istinaf incelemesi sonunda; ilk derece mahkemesi kararının usul ve esas yönünden hukuka uygun olduğu anlaşıldığından talep eden vekilinin yerinde görülmeyen istinaf başvurusunun reddine karar vermek gerekmiştir.
 
 KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Talep eden vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2025/272 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1118234700)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma ve tüm dosya kapsamına göre, davaya konu çek yapraklarının TTK'nın 82.maddesi kapsamında tacirin saklamakla yükümlü olduğu defterler ve belgeler niteliğinde olmadığı, ayrıca boş çek yapraklarının çek vasfında ve kambiyo senedi vasfında da bulunmadığından dava şartı yokluğu nedeniyle davanın redidne karar verilmiştir.
 
@@ -69,6 +77,8 @@ Eldeki dava TTK 82 maddesine dayanarak açılmıştır. Davacı tarafça açık�
 Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2025/197 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1120534000)
 
 Davacı vekili dava dilekçesinde özetle; ... Bankası A.Ş. Adana Ticari Şubesi'nin ... hesap numaralı müşterisi olup ilgili hesaba istinaden müvekkiline çek karneleri verildiğini, 06/02/2023 tarihli deprem nedeniyle müvekkiline ait; 21/09/2021 basım tarihli seri no ...
 
@@ -111,6 +121,8 @@ H.D.'nin, 30.06.2014 Tarih ve 2014/6238 Esas-2014/12383 Karar sayılı kararı) 
 
 ## İzmir BAM 17. HD 2024/2047 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109322700)
+
 Davacı vekili dava dilekçesinde özetle; Müvekkilinin ... Ltd. Şti.'nin ...
 
 …
@@ -124,6 +136,8 @@ Muğla Asliye Ticaret Mahkemesinin 2024/599 esas, 2024/609 karar sayılı karar�
 
 ## İstanbul BAM 12. HD 2024/1965 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1101034500)
+
 GEREKÇE: Dava, TTK.nun 818/s atfıyla uygulanması gereken , 757- 764. madde hükümlerine göre zayii nedeniyle çek iptali isteğine ilişkindir. Davacı vekili, dava dilekçesinde, çek hesaplarının davacı ...,a ait olduğunu belirtmiştir. TTK.757-764.maddelerinde yer alan yasal düzenlemelere göre çek keşidecisinin zayi nedeniyle iptal davası açma hakkı bulunmamaktadır. Zayi nedeniyle kıymetli evrakın iptalini isteme hakkı TTK.651/2.maddesi uyarınca senet üzerinde hak sahibi bulunan hamile aittir. Kıymetli evrakta hakkın senede bağlı olması nedeniyle, senedin zayi olması halinde hak sahibi hamile iptal kararı alarak, hakkını senetsiz olarak ileri sürme, ya da yeni bir kıymetli evrak tanzimini isteme olanağı tanınmak istenmiştir.(TTK.652.m) Esasen hasımsız olarak açılan ve mahkemece verilen kararın kesin hüküm niteliği de taşımayacağı bu türden davalarda, davacının mahkemeye olumlu bir kanaat verecek kadar delil sunması yeterlidir. Aksinin kabulü ile davacının daha fazlasını ispata zorlanması, zayii nedeniyle çek iptali hükümlerinin uygulanmasını imkânsız hale getirecektir.
 Kaldı ki, dava sırasında yapılacak olan ilanlar sonucunda, hak sahipleri varsa ortaya çıkabilecek ve kendilerine karşı istirdat davası açılabilecek, ya da hak sahipleri tarafından hasımlı olarak açılacak bir dava ile çek iptali kararının iptali talep edilebilecektir. (Yargıtay 11.HD nin 2015/14291 esas 2016/2204 karar sayılı 29.2.2016 tarihli kararı) Dava konusu çekin şirket yetkilisi davacı ...'ın şahsi hesabına ait olduğu bu nedenle çekin zayii nedeniyle iptaline isteyemeyecek ise de ;çekin lehdarı bulunan davacı şirket tarafından kaşelendikten sonra kaybedildiği ileri sürülmüştür.Çek keşidecisi şirket yetkilisi tarafından imzalandığı ancak diğer kısımların boş olarak kaybolduğu davacı vekili tarafından bildirilmiştir. 6102 sayılı TTK’nın 818 maddesinin c bendinde;açık poliçeye ait 677 ilâ 680'inci madde hükümlerinin çek hakkında uygulanacağı açıklanmıştır. 6102 sayılı TTK’nın 680. maddesi gereğince, bir çekin tamamen doldurulmamış olarak tedavüle çıkarılma olanağı mevcuttur. Dava konusu çekin imzalı bulunduğu bildirilmekle eksik unsurlarının sonradan doldurularak tedavüle çıkarılması imkanı bulunmaktadır.
 Somut olayda, dava konusu çekin şirket yetkilisi tarafından imzalı ve kaşeli olarak kaybolduğu ileri sürüldüğünden, imzalı çekin boş çek olarak değerlendirilemeyeceği, keşideci şirket yetkilisinin dava açma hakkı yok ise de lehdar davacı şirketin dava açma hakkı bulunduğu, ilanlar yaptırılarak sonuca göre karar verilmesi gerektiğinden, her iki davacı bakımından davanın aktif husumet yokluğundan reddine karar verilmesi yerinde görülmemiş, davacılar vekilinin istinaf başvurusunun kabulü ile kararın kaldırılmasına, davanın yeniden görülmek üzere dosyanın kararı veren mahkemeye gönderilmesine karar verilmiştir.
@@ -132,6 +146,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davacılar vekilinin istinaf başvurus
 
 ## Ankara BAM 22. HD 2024/1707 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1098889500)
+
 Mahkemece çek hesabı sahibi tarafından: Henüz keşide edilmemiş tamamen boş çek yaprağı tedavüle konmuş sayılamayacağı, çek vasfında bulunmadığı ihtiyati tedbir talebinin reddine karar vermek gerekmiş, bu yöndeki aşağıdaki hüküm kurulmuştur.
 
 …
@@ -139,6 +155,8 @@ Mahkemece çek hesabı sahibi tarafından: Henüz keşide edilmemiş tamamen bo�
 Çek keşidecisinin zayi nedeniyle iptal davası açma hakkı bulunmadığı gibi yasal unsurları taşımayan boş çek yapraklarının ''çek'' vasfında bulunmadıkları, 6102 sayılı TTK 799 maddesinde ise eski TTK 711/3maddesine benzer bir düzenleme yer almadığı gibi, eski TTK 711. maddesinin 3.fıkrası da 5838 sayılı kanunla 28.02.2009 tarihli geçerli olmak üzere yürürlükten kaldırıldığından, keşideci tarafından muhatabın ödemeden men edilmesi imkanın da kalmadığının anlaşılmış bulunmasına göre mahkemece talebin reddinde, bir isabetsiz bulunmamaktadır.
 
 ## Adana BAM 9. HD 2024/1315 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1046942200)
 
 …
 
@@ -150,6 +168,8 @@ KARAR: Mahkemece "...Zayii nedeniyle iptal davalarında amacın, keşidecinin m�
 
 ## Adana BAM 9. HD 2024/1229 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1048524600)
+
 Davacı dava dilekçesi ile; ... A.Ş ... Şubesi'nden şirketi ...
 
 …
@@ -157,6 +177,8 @@ Davacı dava dilekçesi ile; ... A.Ş ... Şubesi'nden şirketi ...
 Somut olayda, davacı tarafından, yetkilisi olduğu şirkete ait sadece çek seri numaralarının yazılı olduğu çek koçanının kaybedildiğinin ileri sürülmesine göre, davacının dava konusu edilen çekler bakımından hamil sıfatı bulunmadığından ve keşideci imzası içermeyen boş çek yaprakları ise kambiyo senedi niteliğinde olmadığından ilk derece mahkemesince davanın bu gerekçe ile reddine karar verilmesi gerekirken olayda uygulama imkanı olmayan TTK 82/7 maddesi uyarınca hak düşürücü süre yönünden ret kararı verilmesi doğru görülmemiştir.
 
 ## Sakarya BAM 7. HD 2024/863 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1036848200)
 
 Davacı vekili dava dilekçesinde özetle; müvekkil ... Türkiye Finans Katılım Bankası A.Ş. İzmit Ticari Şubesi'nin ...
 
@@ -183,6 +205,8 @@ Mahkemece, TTK'nın 757/1 maddesine göre kıymetli evrakın iptalini ancak leht
 
 ## Adana BAM 9. HD 2024/221 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/997548100)
+
 DAVACI TARAFINDAN İLERİ SÜRÜLEN İSTİNAF SEBEPLERİ :
 
 …
@@ -190,6 +214,8 @@ DAVACI TARAFINDAN İLERİ SÜRÜLEN İSTİNAF SEBEPLERİ :
 Somut olayda, davacı tarafından, kendisine ait dava konusu çeklerden ... seri no'lu çekin davacı keşideci tarafından keşide edildikten sonra ve diğer 20 adet çekin ise boş çek yaprağı halinde kaybedildiğinin ileri sürülmesine göre, davacının keşide edilen çek bakımından hamil sıfatı bulunmadığından ve keşideci imzası içermeyen boş çek yaprakları ise kambiyo senedi niteliğinde olmadığından ilk derece mahkemesince davanın reddine karar verilmesinde isabetsizlik görülmemiş, bu sebeple davacı vekilinin istinaf başvurusunun reddine karar verilmiştir.
 
 ## Tekirdağ BAM 4. HD 2024/116 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1169201400)
 
 TTT.nın 780.maddede çekin senet metninde ''çek kelimesini, kayıtsız şartsız belirli bir bedelin ödenmesi için havaleyi, muhatabın ticaret unvanını, ödeme yerini, düzenleme tarihi ve yerini, düzenleyenin imzasını taşımak zorundadır. TTK'nın 781.maddede bu unsurları taşımayan senedin çek sayılmayacağı düzenlenmiştir. Tamamen boş çek yaprağı çalınması halinde çek doldurularak ibraz edildiği takdirde, keşidecinin hak talep eden hamile karşı İİK.72.maddesi uyarınca olumsuz tespit davası açma imkanı mevcut bulunmaktadır. Hukuki yararın bulunması HMK.114/h maddesi uyarınca dava şartıdır. Yine TTK.651/2 maddesi uyarınca iptal davasını açmakta hukuki menfaati olan kişi senede bağlı alacak hakkı olan hamildir. Kıymetli evrakta hakkın senede bağlı olması nedeniyle, senedin zayi olması halinde hak sahibine iptal kararı alarak hakkını senetsiz olarak ileri sürme ya da yeni bir kıymetli evrak tanzimini isteme olanağı tanınmak istenmiştir.
 
@@ -223,6 +249,8 @@ Davacı vekilinin ilk derece mahkemesi kararına ilişkin istinaf başvurusunun 
 
 ## Ankara BAM 22. HD 2023/1540 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/974425900)
+
 Davacı vekili, dava dilekçesi ekinde liste şeklinde sunulan boş çek yapraklarının ... isimli şahıs tarafından çalındığını, ilgili hakkında Ankara CBS'ye suç duyurusunda bulunulduğunu ve muhatap bankaya da çeklerin çalındığına dair bilgi verildiğini, çekler boş olmakla birlikte çek üzerinde davacı şirket yetkilisinin imzasının bulunduğunu, çalınan çeklerin boş kısımlarının doldurularak piyasaya sürülme ihtimalinin çok yüksek olup, bu durumda davacı şirketin ekonomik olarak mahvına neden olacağını belirterek, müvekkili şirket yetkilisinin imzasına havi boş çek yapraklarının çeki çalan şahıs yahut kötü niyetli 3. kişiler tarafından doldurulması ve tedavüle sokulması halinde telafisi mümkün olmayan çok büyük bir zararın oluşacağını belirterek, söz konusu çeklerin 3. kişilere ödenmemesi yönünde ihtiyati tedbir kararı verilmesini ve çek yapraklarının çalınmış olması nedeniyle iptaline karar verilmesini talep etmiştir.
 
 …
@@ -236,6 +264,8 @@ Dava çek iptaline ilişkin olup, mahkemece 6102 sayılı TTK'nın 818/1-s madde
 
 ## İzmir BAM 11. HD 2023/1071 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/915543900)
+
 GEREKÇE : Dava, ...bank Çankaya Şubesine ait 8957900 numaralı 13.04.2018 keşide tarihli 1.650.000,00 TL bedelli çekin davacının elinden rızası dışında çıktığı ve çek üzerindeki yazıların davacının eli ürünü olmadığı, ayrıca ...bank Balçova Şubesine ait 91143, 276671 ve 783190 numaralı boş çeklerin de yine davacının rızası dışında elinden çıktığı iddiasıyla, dava konusu çekler nedeniyle davalıya borçlu olunmadığının tespiti ilişkin olup, ilk derece mahkemesince yukarıda yazılı gerekçeyle davanın reddine karar verilmiştir.
 
 …
@@ -243,6 +273,8 @@ GEREKÇE : Dava, ...bank Çankaya Şubesine ait 8957900 numaralı 13.04.2018 ke�
 Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2023/750 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/896168900)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, çek belgesi ile talep dilekçesi içeriği incelendiğinde davacı tarafın davaya konu çeklerin keşidecisi olduğunu, yetkili hamili olmadığını, kıymetli evrak iptali davasının keşidecisi tarafından açılmayacağından aktif husumet yokluğundan davanın reddine karar verilmiştir.
 

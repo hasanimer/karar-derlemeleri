@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2023/5876 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109916100)
+
 Mahkemece, takibe konu alacağın rehinle temin edilmemiş ve vadesi gelmiş olduğu, bu bağlamda bu para borcunun alacaklısının ihtiyati haciz talebinde bulunabileceği gerekçesiyle alacaklının uygun görülen talebine göre İİK'nun 257 nci ve devamı maddeleri gereğince borçlunun toplam 109.000,00TL borcuna yetecek miktarda borçluya ait menkul ve gayrimenkul mallarıyla üçüncü kişilerdeki hak ve alacakları üzerine İİK' nun koyduğu tahditler dairesinde ihtiyaten haczine karar verilmiş, davalı vekilince itiraz ihtiyati haciz kararına itiraz edilmiştir.
 
 …
@@ -32,6 +34,8 @@ Dava ihtiyati hacze itiraza ilişkin olup, mahkemenin ihtiyati haciz kararına k
 Mahkemenin 07.04.2015 tarihli ek kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2018/2597 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/419587200)
 
 Mahkemece, iddia, savunma ve dosya kapsamı uyarınca ihtiyati hacze konu bonoda yetkili mahkemenin ... olduğu, senedin vade tarihi de nazara alındığında borcun muaccel olduğu, ihtiyati haczin dayanağının bono olduğu ve bu borca ilişkin rehnin bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -45,6 +49,8 @@ Açıklanan nedenlerle, borçlunun, yetki yönünden ihtiyati hacze itirazı kab
 
 ## Yargıtay 11. HD 2017/331 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/318533400)
+
 Mahkemece; iddia ve dosya kapsamına göre; alacaklının isteği, İİK’nun 257/1.maddesine göre uygun bulunmuş, haczi caiz taşınır ve taşınmaz malları ile üçüncü şahıslardaki mal, hak ve alacaklarının ihtiyaten haczine karar verilmiştir.
 
 …
@@ -54,6 +60,8 @@ Talep ihtiyati hacze itirazdan ibarettir. Mahkemece, kambiyo senetlerine mahsus 
 SONUÇ: Yukarıda açıklanan nedenlerle ihtiyati haciz kararına itiraz eden borçlu vekilinin temyiz itirazlarının kabulü ile hükmün ihtiyati haciz kararına itiraz eden borçlu yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2016/13476 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/279505800)
 
 Mahkemece, ihtiyati haciz kararının dayanağı olan senedin keşidecisinin ... Gıda Unlu Mam.
 
@@ -65,6 +73,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle kararın BOZULMASINA …
 
 ## Yargıtay 19. HD 2016/13474 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/279507000)
+
 Mahkemece, borçlulardan ... vekili tarafından kambiyo senedindeki imzanın kendilerine ait olmadığı, vekil olarak tayin edilen kişinin vekillikten azledildikten sonra geçmiş tarihli olarak kambiyo senedi düzenlendiğini belirterek, itirazda bulunduğu, bu hususların ise yargılamayı gerektirdiği gerekçesiyle ihtiyati hacze yönelik itirazın kabulüne karar verilmiş, karar ihtiyati haciz isteyen vekilince temyiz edilmiştir.
 
 İİK'nın 265. maddesinde borçlunun kendisi dinlenilmeden verilen ihtiyati haczin dayandığı sebeplere, mahkemenin yetkisine ve teminata karşı itiraz edebileceği hükme bağlanmıştır. Somut olayda, ihtiyati haczin dayanağının 30.12.2015 tanzim, 11.01.2016 vade tarihli, 115.000 TL bedelli ve 29.01.2016 tanzim, 15.01.2016 vade tarihli 120.000 TL bedelli senetler olduğu, mahkemece rehinle temin edilmemiş ve vadesi gelmiş bir para borcu doğrultusunda ihtiyati haciz şartlarının oluştuğu kabul edilerek, ihtiyati haciz kararı verilmiştir. İtiraz eden vekili ise, kambiyo senetlerindeki imzanın müvekkiline ait olmadığını ileri sürmüştür. Borçlunun itiraz sebebi olarak ileri sürdüğü hususlar İİK'nın 265. maddesinde sınırlı olarak sayılmış bulunan sebeplerden olmadığından mahkemece ihtiyati hacze itirazın reddine karar verilmesi gerekirken yerinde bulunmayan yazılı gerekçe ile itirazın kabulüne karar verilmesi doğru olmayıp bozmayı gerektirmiştir.
@@ -72,6 +82,8 @@ Mahkemece, borçlulardan ... vekili tarafından kambiyo senedindeki imzanın ken
 SONUÇ: Yukarıda açıklanan nedenlerle kararın BOZULMASINA …
 
 ## Yargıtay 11. HD 2016/8198 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/274220100)
 
 Mahkemece, müterizin ... Cumhuriyet Savcılığı'na ihtiyati hacze konu çekin boş yaprak olarak işyerinde çalındığından bahisle şikayette bulunduğu, çekin bankaya ibrazı üzerine, banka tarafından keşideci imzasının tutmadığı gerekçesi ile ödeme yapılmadığı, ihtiyati hacze konu alacağın varlığının yargılamayı gerektirdiği gerekçesiyle, itirazın kabulü ile ihtiyati hacze itiraz eden borçlu şirket yönünden ihtiyati haciz kararının kaldırılmasına karar verilmiştir.
 
@@ -82,6 +94,8 @@ Talep konusu çekin ibraz edildiği bankaca, keşideci imzasının yetkili temsi
 SONUÇ: Yukarıda açıklanan nedenlerle karşı taraf (alacaklı) vekilinin temyiz itirazının kabulü ile kararın karşı taraf (alacaklı) yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2016/7454 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/329598300)
 
 Mahkemece, tüm dosya kapsamına göre; ihtiyati hacze itiraz eden borçlunun mal kaçırma girişimlerinde bulunduğu, bu durumun alacaklı tarafından yaklaşık olarak ispat edildiği gerekçesiyle ihtiyati hacze itirazın reddine karar verilmiştir.
 
@@ -95,6 +109,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle ihtiyati hacze itiraz eden (borçlu) ve
 
 ## Yargıtay 19. HD 2016/6143 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/213309000)
+
 Mahkemece, ihtiyati hacze konu alacağın aleyhine ihtiyati haciz istenen ...'nin taşınmazına alacaklı lehine ipotek tesisiyle teminat altına alındığı, bu hali ile borçlu şirket yönünden alacağın rehin ile temin edilmeme koşulunun gerçekleşmediği, aleyhine ihtiyati haciz kararı verilen ... yönünden ise, alınan tespit raporuyla imza ve yazıların baskı yöntemiyle oluşturulduğunun saptanması, borç tasfiye protokolünde imzasının bulunmaması, 25/06/2015 tarihli çekin karşılıksız kaldığına dair belge ibraz edilmeden İİK'nun 257/2. maddesindeki sebebe dayanılamayacağı bu nedenle de ... yönünden de ihtiyati haciz kararına itirazın kabulü gerektiği belirtilerek, ihtiyati haczin kaldırılmasına karar verilmiş, karar ihtiyati haciz isteyen vekilince temyiz edilmiştir.
 
 İİK'nun 45/3. maddesi yollamasıyla aynı Kanun'un 167/1. maddesi uyarınca alacağı çek, poliçe veya emre muharrer senede müstenit olan alacaklı, alacak rehinle temin edilmiş olsa bile, bu bölümdeki hususi usullere göre haciz yolu ile veya borçlu iflasa tabi şahıslardan ise iflas yolu ile takipte bulunabilir. Bu nedenle çek bedellerinin ipotekle teminat altına alındığı gerekçesi ile avalistlerin ihtiyati hacze itirazlarının kabulü doğru olmadığı gibi dosyada mevcut 25/06/2015 tarihli çekin incelenmesinde bankaya ibraz ile karşılıksız şerhi verildiği de sabit olduğundan ipotek akit sözleşmesinin 8. maddesinde çeklerden birinin vadesinde ödenmemesi halinde diğer çeklerin muaccel hale geleceği de hüküm altına alınmış olmakla İİK'nun 257. maddesindeki ihtiyati haciz koşullarının da oluştuğu anlaşıldığından mahkemece bu yönlerin nazara alınarak ihtiyati hacze itirazın reddi gerekirken, yanılgılı gerekçelerle ihtiyati haciz kararına itirazın kabulüne karar verilmesi doğru olmadığından kararın bozulması gerekmiştir.
@@ -102,6 +118,8 @@ Mahkemece, ihtiyati hacze konu alacağın aleyhine ihtiyati haciz istenen ...'ni
 SONUÇ:Yukarıda açıklanan nedenlerle ihtiyati haciz isteyen vekilinin temyiz itirazlarının kabulü ile kararın BOZULMASINA …
 
 ## Yargıtay 11. HD 2015/10714 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/128603100)
 
 Mahkemece, ihtiyati haczin kaldırılmasını talep eden şirket hakkında İstanbul Anadolu 8.
 
@@ -113,6 +131,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, ihtiyati haciz talep eden vekilinin te
 
 ## Yargıtay 19. HD 2014/13200 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/373843000)
+
 Mahkemece, İİK' nun 265. maddesi kapsamında olmadığı gerekçesi ile itirazın reddine karar verilmiş, kararı muteriz vekili temyiz etmiştir.
 
 6361 sayılı Kanun’un 9’uncu maddesinin 2’nci fıkrası uyarınca, faktoring şirketi kambiyo senetlerine dayalı olsa bile bir mal veya hizmet satışından doğmuş fatura ile tevsik edilemeyen alacağı temlik alamayacağından ve tahsilini üstlenemeyeceğinden, bu yöne ilişkin muteriz vekilinin itirazı ihtiyati haczin dayandığı sebeplere ilişkin olup, İİK’nun 265’nci maddesi kapsamındadır. Bu nedenle mahkemece itirazın İİK’nun 265’inci maddesi kapsamında olmadığına dair gerekçesi yerinde değildir. Ne var ki, faktoring şirketi vekili talebinde sadece çeke dayanmamış, ayrıca fatura ve faktoring sözleşmesi de ibraz etmiştir. İbraz edilen fatura ise alacağın bir mal veya hizmet satışından doğduğu konusunda mahkemeye kanaat verilmesine elverişli olup, gerçek bir mal veya hizmet satışı sonucunda fatura düzenlenip düzenlenmediği ise ancak açılacak bir menfi tespit veya alacak davasında tartışılabilir. Dolayısıyla mahkemenin itirazın reddine dair vermiş olduğu karar sonucu itibarıyla doğrudur.
@@ -122,6 +142,8 @@ SONUÇ: Yukarıda açıklanan nedenle kararın gerekçesinin değiştirilerek ve
 
 ## Yargıtay 19. HD 2013/18426 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/485240000)
+
 Mahkemece, İİK’nun 265. maddesi kapsamında olmayan itirazın reddine karar verilmiş, kararı muterizler vekili temyiz etmiştir.
 
 İİK’nun 265’inci maddesinin 1’inci fıkrasına göre, “Borçlu kendisi dinlenmeden verilen ihtiyati haczin dayandığı sebeplere, mahkemenin yetkisine ve teminata karşı; huzuriyle yapılan hacizlerde haczin tatbiki, aksi halde haciz tutanağının kendisine tebliği tarihinden itibaren yedi gün içinde mahkemeye müracaatla itiraz edebilir.” İhtiyati hacze itiraz eden vekili, çekin ibraz tarihinde tahrifat yapıldığını belirterek ihtiyati haczin kaldırılmasını talep etmiştir. Çekin ibraz tarihine bağlanan hukuki sonuçlar gözetildiğinde, ibraz tarihinde tahrifat yapıldığı iddiası ihtiyati haciz sebepleri kapsamındadır. Mahkemece, çek aslı incelenerek, tahrifat iddiası hakkında oluşacak kanaate göre bir karar verilmesi gerekirken, yazılı şekilde karar verilmesi usul ve yasaya aykırıdıR.
@@ -129,6 +151,8 @@ Mahkemece, İİK’nun 265. maddesi kapsamında olmayan itirazın reddine karar 
 SONUÇ: Yukarıda açıklanan nedenle kararın BOZULMASINA …
 
 ## Yargıtay 19. HD 2013/13995 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/523359100)
 
 Mahkemece, ihtiyati hacze itiraz nedenlerinin şekli ve sınırlı olduğu, sahteliğin yargılama sırasında belirlenebileceği gerekçesi ile itirazın reddine karar verilmiş, kararı muteriz vekili temyiz etmiştir.
 
@@ -140,6 +164,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle kararın BOZULMASINA …
 
 ## Yargıtay 11. HD 2013/12055 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/451761300)
+
 Mahkemece, ihtiyati haciz talebinin kabulüne karar verilmiştir.
 
 …
@@ -149,6 +175,8 @@ Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesind
 SONUÇ: Yukarıda açıklanan nedenlerden dolayı, ihtiyati haciz kararına itiraz eden borçlu vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 11. HD 2013/6710 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/495337500)
 
 Mahkemece, dosya üzerinden yapılan inceleme ile istem kabul edilerek teminat karşılığında borçlunun 1.775,00 TL borcuna yetecek kadar menkul, gayrimenkul ve .... kişilerdeki hak ve alacaklarının ihtiyaten haczine karar verilmiştir.
 
@@ -164,6 +192,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle ihtiyati hacze itiraz eden vekilinin te
 
 ## Yargıtay 11. HD 2012/2246 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047433800)
+
 Mahkemece, tüm dosya kapsamına göre, ihtiyati haciz kararına konu bononun lehdar tarafından protesto işlemine tabi tutulduğu ve ardından alacaklı ...’a ciro edildiği ve bu cironun alacağın temliki hükmünde olduğu gerekçesiyle itirazın kabulü ile daha önce verilen ihtiyati haciz kararının kaldırılmasına karar verilmiştir.
 
 …
@@ -173,6 +203,8 @@ Mahkemece, tüm dosya kapsamına göre, ihtiyati haciz kararına konu bononun le
 SONUÇ: Yukarıda (1) ve (2) numaralı bentlerde açıklanan nedenlerle ihtiyati haciz isteyen alacaklı vekilinin temyiz itirazlarının kabulü ile kararın ihtiyati haciz isteyen alacaklı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2012/725 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1022010300)
 
 Mahkemece, toplanan kanıtlara göre, her ne kadar senet arkasında '' teminat senedidir, üçüncü kişilere ciro edilemez '' kaydı olsa da teminat kaydında neyin teminatı olduğunun senetten veya ayrı bir belgeden anlaşılamadığı gerekçesi ile ihtiyati hacze itirazın reddine karar verilmiştir.
 
@@ -186,6 +218,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle ihtiyati hacze itiraz eden vekilinin tem
 
 ## Yargıtay 11. HD 2011/875 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1013876300)
+
 Mahkemece, iddia, savunma, toplanan kanıtlar ve tüm dosya kapsamına göre, çekin ibraz edildiği, karşılıksız çıktığı, çekteki alacağın götürülecek borç niteliğine dönüştüğü, BK.nun 73. ve HUMK.nun 10. maddeleri uyarınca alacaklının ikametgahı mahkemesinin de yetkili hale geldiği, yetki itirazının yerinde olmadığı, ancak çekin ibrazında ihtiyati haciz talep edenin cirosunun olmadığı, ciranta ...’dan sonraki kısım karalanarak alacaklının adının yazıldığı, ciro silsilesinde kopukluk olduğu, tahrifatın bulunduğu, hak sahibi olabilmesi için alacağın temliki hükümlerini doğuran cironun bulunmasının zorunlu olduğu, her ne kadar temlik sözleşmesi ibraz edilmiş ise de bunun çekin ibrazından sonra olması, çeklerin ciro kısmının tahrifata uğraması ve tüm dosya kapsamından muacceliyet kesbedip kesbetmeyeceğinin yargılamayı gerektirdiği, hamil yönünden yapılan itirazın İİK.nun 265. maddesi kapsamında kaldığı gerekçesiyle mahkemenin yetkisine itirazın reddine, çekte tahrifat yapıldığı, kambiyo vasfını yitirdiğinden itiraz eden yönünden ihtiyati haciz kararının kaldırılmasına karar verilmiştir.
 
 …
@@ -196,6 +230,8 @@ senetlerinden olmasına, kambiyo senetlerinden doğan alacakların, aranacak ala
 SONUÇ: Yukarıda açıklanan nedenlerle taraf vekillerinin temyiz itirazlarının reddi ile hükmün ONANMASINA …
 
 ## Yargıtay 19. HD 2009/202 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/884700500)
 
 Mahkemece, itiraz eden ...’ın ...’de, çek lehtarı ... AŞ.’nin ise Eyüp’te yerleşim yerinin bulunduğu, muhatap Bankanın ise ...’de olduğu belirtilerek ihtiyati haczin her iki borçlu için de kaldırılmasına karar verilmiştir.
 

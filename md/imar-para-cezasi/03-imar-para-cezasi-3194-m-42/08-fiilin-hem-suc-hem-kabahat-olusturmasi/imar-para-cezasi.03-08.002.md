@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 13. D. 2021/4452 E., 2023/2132 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1002991300)
+
 …
 
 ... İdare Mahkemesi'nce verilen ... tarih ve E:..., K:... sayılı kararda; davalı idarece ... İçki'nin rekabete aykırı eylemi nedeniyle yürütülen soruşturmanın teknik zorunluluklar nedeniyle iki ayrı incelemede ele alındığının belirtildiği, iki Kurul kararında da ...
@@ -46,6 +48,8 @@ Davanın reddine ilişkin İdare Mahkemesi kararına yönelik istinaf başvurusu
 
 ## Danıştay 13. D. 2021/877 E., 2023/1112 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/971654700)
+
 …
 
 ... İdare Mahkemesi'nce verilen … tarih ve E:…, K:… sayılı kararda; dava konusu haber programında yayınlanan ve haber bantlarıyla tanımlanan haberler ile 6112 sayılı Kanun'un 8. maddesinin 2. fıkrasının ihlâl edilip edilmediği hususu, çözümü hukuk dışında teknik nitelik ve uzmanlık gerektiren bir husus olduğundan Mahkemelerinin … tarih ve E:… sayılı ara kararı uyarınca bilirkişi incelemesi yaptırıldığı, inceleme sonucunda düzenlenen bilirkişi raporunda, dava konusu yayın ile 6112 sayılı Kanun'un 8. maddesinin 2. fıkrasında yer alan yayın ilkesinin ihlâl edildiği kanaatine varıldığı; bu itibarla, dava dosyasında bulunan bilgi ve belgelerle, söz konusu programa ait yayın bandı ve hükme esas alınan bilirkişi raporunun birlikte değerlendirilmesinden, dava konusu haber programında yer verilen şiddet içerikli haberler ve görüntüler ile 6112 sayılı Kanun'un 8. maddesinin 2. fıkrasının ihlâl edildiği ve davacıya daha önce aynı kuralın ihlâli nedeniyle verilen uyarı cezalarının yargı kararları sonucunda kesinleştiği konusunda ihtilaf olmadığı da gözetildiğinde, dava konusu işlemde hukuka aykırılık bulunmadığı sonucuna varılmıştır.
@@ -60,6 +64,8 @@ Diğer taraftan, dava konusu yayına ilişkin görüntü kaydı incelendiğinde,
 Davanın reddine ilişkin İdare Mahkemesi kararına yönelik istinaf başvurusunun yukarıda belirtilen gerekçeyle reddi yolundaki … Bölge İdare Mahkemesi ... İdari Dava Dairesi'nin … tarih ve E:…, K:… sayılı temyize konu kararında, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde sayılan bozma nedenlerinden hiçbirisi bulunmadığından, anılan Bölge İdare Mahkemesi kararının ONANMASINA …
 
 ## Danıştay 13. D. 2021/2143 E., 2022/17 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/735747700)
 
 …
 
@@ -83,6 +89,8 @@ Davanın reddine ilişkin İdare Mahkemesi kararına yönelik olarak yapılan is
 
 ## Danıştay 10. D. 2021/649 E., 2021/6322 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/736401600)
+
 DAVANIN_KONUSU : Davacı şirket tarafından, 6502 sayılı Tüketicinin Korunması Hakkında Kanun çerçevesinde yapılan denetim sonucunda, mevzuata aykırı uygulamaların tespiti nedeniyle aynı Kanun'un 77. ve 78. maddeleri gereğince 12.830.590,00 TL idari para cezası verilmesine ilişkin İstanbul Valiliğinin … tarihli ve … sayılı işleminin iptali ile bu işlemin dayanağı olan 6502 sayılı Kanun'un 77. maddesinin 3. fıkrası ile, 5326 sayılı Kanun'un 15. maddesinin 2. fıkrasının Anayasaya aykırı olduğu iddiasıyla iptalleri için itiraz yoluyla Anayasa Mahkemesine başvurulmasına karar verilmesi istenilmektedir.
 
 …
@@ -91,6 +99,8 @@ Davanın reddine ilişkin ... İdare Mahkemesi kararına yönelik olarak yapıla
 
 ## Danıştay İdare Dava Daireleri Kurulu 2021/1608 E., 2021/2143 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/729101500)
+
 Olayda, davacı Banka nezdinde yapılan inceleme neticesinde düzenlenen rapor uyarınca davalı idarece kesilen para cezasının, mevzuata uygun olarak karşılık ayrılmamış her bir kredi müşterisi için ayrı ayrı hesaplamasına engel bir durum olmadığı gibi, 5326 sayılı Kabahatler Kanunu'nun 15. maddesinin 2. fıkrasında yer alan, aynı kabahatin birden fazla işlenmesi hâlinde her bir kabahatle ilgili olarak ayrı ayrı idarî para cezası verileceği düzenlemesi de zaten bunu gerektirmektedir. Aksi düşünce, bankalara Yasa'da düzenlenen para cezasının tespit sayısı kadar kesilmesi sonucunu doğuracaktır ki, bu durumun hakkaniyetle bağdaşmayacağı açıktır.
 
 …
@@ -98,6 +108,8 @@ Olayda, davacı Banka nezdinde yapılan inceleme neticesinde düzenlenen rapor u
 Davanın dava konusu Kurul kararının davacının …-TL idarî para cezası ile cezalandırılmasına ilişkin kısmı yönünden yukarıda özetlenen gerekçeyle reddine ilişkin Danıştay Onüçüncü Dairesinin temyize konu 22/12/2020 tarih ve E:2019/1304, K:2020/3764 sayılı kararının ONANMASINA …
 
 ## Danıştay 13. D. 2015/3710 E., 2021/894 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/666820200)
 
 …
 
@@ -123,6 +135,8 @@ birden fazla kabahatin oluşmasına sebebiyet veren davacı hakkında en ağır 
 
 ## Danıştay 13. D. 2020/992 E., 2020/3010 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/637376400)
+
 …
 
 ... İdare Mahkemesi'nce verilen … tarih ve E: …, K: .. sayılı kararda; davacıya ait akaryakıt istasyonunda 13/03/2014-14/03/2014 tarihlerinde yapılan denetimlerde fiili satışların istasyonun otomasyon sistemine yansıtılmaması eyleminin gerçekleştiğinin tespit edildiği, davacının yazılı savunmasında bu durumun aksini gösterir herhangi bir delil sunamadığı, denetim tarihinde fiili satış olmasına rağmen bunun istasyonun otomasyon sistemine yansıtılmadığı sabit ise de davalı idare tarafından idarî para cezasının hangi nedenle üst sınırdan verildiğinin somut bilgi ve belgelerle ortaya konulamadığı, ayrıca bu konuda herhangi bir açıklama da getirilmediği göz önününde bulundurulduğunda, herhangi bir kriter gözetmeksizin salt takdir yetkisinden hareketle Kanun'da öngörülen üst sınırdan idarî para cezası verilmesine ilişkin kararda hukuka ve hakkaniyete uygunluk bulunmadığı sonucuna varılmıştır.
@@ -145,6 +159,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin İdare M
 
 ## Danıştay 1. D. 2014/380 E., 2014/327 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/83894800)
+
 Dosyanın incelenmesinden; ...Mahallesi, ... ada, ... parsel sayılı taşınmaz üzerinde ruhsatsız olarak inşa edilen yapı için 8.9.2009 tarihli yapı tatil zaptının düzenlendiği, Belediye Encümeninin 3.11.2009 tarihli kararıyla anılan yapının yıkımına karar verildiği, aynı yapı için Türk Ceza Kanununun 184 üncü maddesine göre işlem yapılması için suç duyurusunda bulunulduğu belirtilerek 5326 sayılı Kabahatler Kanununun 15 inci maddesinin 3 üncü fıkrasında yer alan "Bir fiil hem kabahat hem de suç olarak tanımlanmış ise, sadece suçtan dolayı yaptırım uygulanabilir." hükmünden bahisle mahkeme sonucuna göre 3194 sayılı Kanunun 42 nci maddesi uyarınca işlem yapılmasına karar verildiği, anılan suç duyurusu üzerine açılan davada; ... 1 inci Asliye Ceza Mahkemesinin ... tarih ve E:.., K:.. sayılı kararıyla, yapı sahibinin 10 ay hapis cezası ile tecziyesine karar verildiği ve hükmün açıklanmasının geri bırakıldığı, Belediye Encümenince verilen yıkım kararının ise uygulanmadığı anlaşılmıştır.
 
 …
@@ -163,16 +179,22 @@ Samsun Bölge Adliye Mahkemesi 2. Ceza Dairesince verilen 24.09.2025 tarihli ve 
 
 ## Yargıtay CGK 2020/279 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/602359700)
+
 Diğer taraftan olay tarihinde yürürlükte bulunan 4817 sayılı Yabancıların Çalışma İzinleri Hakkında Kanun’un 21. maddesinin üçüncü fıkrasında; "Çalışma izni bulunmayan yabancıyı çalıştıran işveren veya işveren vekillerine her bir yabancı için iki milyar beşyüz milyon lira idarî para cezası verilir." denilmektedir. Anılan Kanun 13.08.2016 tarihli Resmî Gazete'de yayımlanarak yürürlüğe giren 6735 sayılı Uluslararası İşgücü Kanun'u ile yürürlükten kalkmış olup 6735 sayılı Kanun'un 23. maddesinin 5. fıkrasında da çalışma izni olmaksızın yabancı çalıştıran işveren veya vekili hakkında her bir yabancı için idari para cezasına hükmedileceği düzenlenmiştir. Buna göre, fail, yasadışı yollardan ülkede bulunan yabancıyı çalışma izni olmaksızın çalıştırmışsa, göçmen kaçakçılığı suçunun seçimlik hareketlerinden bir yabancının ülkede kalmasına imkân sağlamayı da gerçekleştirmiş olur.
 Bu sebeple yasa dışı yollardan ülkede bulunan yabancıyı daha sonra izinsiz çalıştıran kişi hem TCK’nın 79. maddesini ihlal etmekte hem de çalışma izni bulunmayan yabancıyı çalıştırma kabahatini gerçekleştirdiğinden bu gibi durumlarda failin Kabahatler Kanunu’nun 15. maddesinin 3. fıkrasındaki düzenleme uyarınca sadece suçtan dolayı sorumlu tutulması gerekmektedir. Dolayısıyla çalışma izni bulunmayan yabancıyı çalıştırma kabahati ancak ülkede yasal yollardan bulunan yabancılar açısından söz konusu olabilecektir.
 
 ## Yargıtay CGK 2016/405 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/281000000)
 
 Hem TCK'nun 179. maddesinin 2. fıkrasındaki hem de 3. fıkrasındaki koşullar gerçekleşmişse (sarhoş sürücünün yayaların hayatını tehlikeye sokar şekilde otomobil kullanması gibi), fikri içtima hükümleri uygulanır. Kaldı ki, her iki suçun cezası aynıdır. TCK'nun 179/3. maddesi ile KTK'nun 48. maddesi arasındaki ilişki bakımından ise, Kabahatler Kanunu madde 15/3. hükmü gereği, fail hakkında sadece TCK’na göre ceza verileceği savunulmaktadır. Bununla birlikte, 24.05.2013 tarihli ve 6487 sayılı Kanunun 19. maddesiyle KTK'nun 48/5. maddesinde yapılan değişiklikten sonra, ‘Yapılan tespit sonucunda, 0.50 promilin üzerinde alkollü olarak araç kullandığı tespit edilen sürücüler hakkında, fiili bir suç oluştursa bile, 700 Türk Lirası idari para cezası verilir ve sürücü belgesi altı ay süreyle geri alınır’ denilmek suretiyle, buna istisna getirilmiştir. Sonraki iki fıkraya göre;‘Yapılan tespit sonucunda, 1.00 promilin üzerinde alkollü olduğu tespit edilen sürücüler hakkında ayrıca Türk Ceza Kanunu’nun 179 uncu maddesinin üçüncü fıkrası hükümleri uygulanır.
 Hususi otomobil sürücüleri bakımından 0.50 promilin, diğer araç sürücüleri bakımından 0.20 promilin üzerinde alkollü olan sürücülerin trafik kazasına sebebiyet vermesi hâlinde, ayrıca Türk Ceza Kanunu’nun ilgili hükümleri uygulanır’. Görüldüğü gibi, 1,00 promilin üzerinde (en az 1,01 promil) alkol çıkması durumunda mutlaka; buna karşılık, 0,51-1,00 promil arasında alkol çıkması durumunda, şayet ‘trafik kazasına sebebiyet’ verilmişse, hem idari yaptırımın uygulanması hem de ceza takibatı yapılması öngörülmüştür. Bu son durumda, lehe bir yorumla, ‘trafik kazasına sebebiyet vermesi’ denildiği için, kaza bakımından kusuru tespit edilmeyen alkollü sürücü hakkında, başka bir neden yoksa, salt kazaya karıştığı için TCK'nun 179/3. maddesinden ceza verilmeyeceği savunulabilir. Nihayet, KTK'nun 48/8. maddesine göre ‘Uyuşturucu veya uyarıcı madde aldığı tespit edilen sürücülere 3.600 Lira idari para cezası verilir ve sürücü belgesi beş yıl süreyle geri alınır. Bu kişiler hakkında ayrıca Türk Ceza Kanunu hükümleri uygulanır’.
 Görüldüğü gibi, uyuşturucu veya uyarıcı madde kullandığı tespit edilen sürücü bakımından, kullanılan maddenin türü ve dozu ne olursa olsun, hem idari yaptırım uygulanacak hem de ceza hukukuna başvurulacaktır.
 
 ## Yargıtay CGK 2010/197 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76905400)
 
 Kabahatli ..Beton Kum Sanayi A.Ş. hakkında, 3213 sayılı Maden Kanunu'nun 12. maddesi uyarınca 1.681.960 YTL idari para cezası uygulanmasına ilişkin, Bursa İl Özel İdari Sağlık ve Çevre Yönetimi Daire Başkanlığı'nca verilen 14.06.2007 gün ve 971 sayılı karara karşı başvuru yoluna gidilmesi üzerine, Mustafakemalpaşa Sulh Ceza Mahkemesince 26.11.2007 gün ve 446-446 sayı ile;
 
@@ -187,6 +209,8 @@ Yargıtay 7. Ceza Dairesinin 29.03.2010 gün ve 20193-5932 sayılı kararının 
 
 ## Yargıtay 7. CD 2025/5663 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1145358500)
+
 5549 sayılı Suç Gelirlerinin Aklanmasının Önlenmesi Hakkında Kanun’un yukarıda belirtilen 16/2. maddesi ile 1567 sayılı Türk Parasının Kıymetini Koruma Hakkında Kanun’un 3. maddesinin 2. fıkrasında yer alan, “Fiil, 1 inci maddede yazılı kıymetlerin izinsiz olarak yurttan çıkarılması veya yurda sokulması mahiyetinde ise 21/3/2007 tarihli ve 5607 sayılı Kaçakçılıkla Mücadele Kanunu hükümlerine göre suç veya kabahat oluşturmadığı takdirde kişi; eşya ve kıymetlerin rayiç bedeli kadar, teşebbüs halinde bu bedelin yarısı kadar idarî para cezası ile cezalandırılır.” şeklindeki ve 5326 sayılı Kabahatler Kanunu\`nun 15.maddesinde yer alan ''Bir fiil ile birden fazla kabahatin işlenmesi halinde bu kabahatlere ilişkin tanımlarda sadece idari para cezası öngörülmüşse, en ağır idari para cezası verilir.'' şeklindeki düzenlenmeler karşısında fikri içtima kuralı uyarınca, kabahat teşkil eden eylem karşılığında en ağır idari para cezası olarak 1567 sayılı Kanun’un 3. maddesi uygulanması gerektiği gözetilmeden, …
 
 …
@@ -195,9 +219,13 @@ Yargıtay 7. Ceza Dairesinin 29.03.2010 gün ve 20193-5932 sayılı kararının 
 
 ## Yargıtay 7. CD 2024/6284 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1081873000)
+
 Her ne kadar ihbarnamede, kabahat tarihinde onay kayıtlarını saklama yükümlülüğünün 1 yıl ile sınırlı olduğu ve idari para cezası tarihi itibarıyla bu sürenin sona erdiği gerekçesiyle başvurunun reddine dair kararın bozulması istenmiş ise de, dosyanın tetkikinde idare tarafından yapılan inceleme neticesinde, şikâyete konu 06.12.2018 tarihli ticari iletişim mesajının onaysız gönderilmesi yanında, yine mevzuat uyarınca zorunlu firma bilgilerinin bulunmaması ve ret bildiriminin sunulmaması yönlerinden de düzenlemelere aykırı olduğunun belirlendiği, neticede de kabahatliye onaysız ticari ileti gönderilmesi nedeniyle değil, 5326 sayılı Kabahatler Kanunu'nun 15. maddesi uyarınca en ağır idari yaptırımı gerektiren ret bildiriminin sunulmaması nedeniyle idari para cezası uygulandığı anlaşılmakla, Bursa 5. Sulh Ceza Hâkimliği'nin 28.01.2021 tarihli ve 2020/4386 D.İş sayılı başvurunun reddine dair kararında bir isabetsizlik görülmemiştir.
 
 ## Yargıtay 7. CD 2024/712 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1017098400)
 
 5326 sayılı Kanunun 15/2. maddesinde yer alan düzenleme ile ancak kesintisiz fiille işlenebilen kabahatler yönünden idari yaptırım kararı uygulanana kadar fiilin tek sayılacağının kabul edildiği, muterize yüklenen; reçete ile satılması zorunlu olan ilaçların reçetesiz olarak satma eyleminin farklı zamanlarda ve/veya farklı işlemlerle gerçekleşmesi durumunda ayrı ayrı idari para cezası verilmesinin Kanuna uygun olacağı sabit ise de, idari para cezasına konu 1598 kutu reçetesiz ilacın satışının hangi tarih ve işlemlerle gerçekleştiği hususunda yapılacak inceleme ve değerlendirme sonucunda muterizin hukuki durumunun değerlendirilmesi gerektiği anlaşılmıştır.
 
@@ -206,6 +234,8 @@ Her ne kadar ihbarnamede, kabahat tarihinde onay kayıtlarını saklama yüküml
 Balıkesir 2. Sulh Ceza Hâkimliğinin 22.02.2019 tarihli ve 2019/608 değişik iş sayılı kararın 5271 sayılı Kanun’un 309 uncu maddesinin üçüncü fıkrası gereği, oy birliğiyle KANUN YARARINA BOZULMASINA …
 
 ## Yargıtay 7. CD 2023/5073 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/913362300)
 
 İdarî para cezasına dayanak denetim raporunda, aynı eylem nedeni ile suç duyurusunda bulunulmasına da karar verildiğinin anlaşılması karşısında, 5326 sayılı Kabahatler Kanunu’nun "içtima" başlıklı 15/3. maddesinde yer alan "(3)Bir fiil hem kabahat hem de suç olarak tanımlanmış ise, sadece suçtan dolayı yaptırım uygulanabilir. Ancak, suçtan dolayı yaptırım uygulanamayan hâllerde kabahat dolayısıyla yaptırım uygulanır." şeklindeki hüküm gereğince, muteriz hakkında yapılan bir soruşturma olup olmadığı belirlenip sonucuna göre muterizin hukukî durumunun tayin ve takdir edilmesi gerekip gerekmediği hususu gözetilmeden, başvurunun kabulü yerine yazılı şekilde reddine karar verilmesinde,
 
@@ -217,9 +247,13 @@ Eskişehir 1. Sulh Ceza Hâkimliğinin 10.07.2020 tarihli ve 2020/1610 Değişik
 
 ## Yargıtay 7. CD 2021/15987 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/707690600)
+
 Dosya kapsamına göre, kabahatli hakkında 1598 kutu reçetesiz ve ilaç takip sistemine bildirim yapmadan ilaç satışı yapıldığından bahisle her bir kutu için 250,00 Türk lirası olmak üzere toplamda 399.500,00 Türk lirası idarî para cezası uygulanmış ise de, 5326 sayılı Kabahatler Kanunu’nun 15/2. maddesindeki “Aynı kabahatin birden fazla işlenmesi halinde her bir kabahatle ilgili olarak ayrı ayrı idarî para cezası verilir. Kesintisiz fiille işlenebilen kabahatlerde, bu nedenle idarî yaptırım kararı verilinceye kadar fiil tek sayılır.” şeklindeki düzenleme karşısında, tüm satışların tek fiil kabul edilmesi gerekirken, her bir kutu için ayrı ayrı idarî yaptırım kararı verilemeyeceği hususu gözetildiğinde, itirazın bu yönden kabulü yerine yazılı şekilde reddine karar verilmesinde isabet görülmemiş ve 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozmaya atfen ihbar olunmuş bulunmakla Türk Milleti adına gereği görüşülüp düşünüldü;
 
 ## Yargıtay 7. CD 2021/15960 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/711836100)
 
 2918 sayılı Kanunun 46/a maddesinde, "Araçlarını, gidiş yönüne göre yolun sağından, çok şeritli yollarda ise yol ve trafik durumuna göre hızının gerektirdiği şeritten sürmek" şeklinde, aynı maddenin g bendinde, "Trafiği aksatacak veya tehlikeye sokacak şekilde ardı ardına birden fazla şerit değiştirmemek" şeklinde, 47/1-a maddesinde, "Trafiği düzenleme ve denetimle görevli trafik zabıtası veya özel kıyafetli veya işaret taşıyan diğer yetkili kişilerin uyarı ve işaretlerine...Uymak zorundadırlar." şeklinde yer alan düzenlemeler gereğince, 03/01/2019 tarihli tutanağa göre, idari para cezasına konu ... plakalı aracın polis ekiplerinin dur ihtarına uymayarak hızlı bir şekilde kaçmasını müteakip, takip edildiği, takip sırasında makas atmak suretiyle şerit ihlali yaptığı ve yolun durumuna göre gitmesi gereken şeridi kullamayarak kaçmaya devam edip izini kaybettirdiği somut olay nedeniyle, her bir eylem ayrı ayrı değerlendirilerek 2918 sayılı Kanunun 46/a-g ve 47/1-a maddeleri gereğince idarî para cezası uygulandığı anlaşılmakta ise de;
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2021/9193 E., 2022/9763 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/860771400)
+
 Davacı tarafından, doğal afetin tek başına dava konusu işlemin tüm unsurlarını kapsamadığı, dava konusu işlemde kamu yararının bulunmadığı, taşınmazın hangi kritere göre seçildiğinin belli olmadığı, komşu taşınmazlarla birlikte değerlendirildiğinde dava konusu taşınmazın acele kamulaştırılmasını gerektirecek hiçbir farklılığın bulunmadığı, komşu taşınmazların da benzer alana sahip olduğu, birçok taşınmazdan eşit miktarda alanın kamulaştırılması yerine yalnızca bir taşınmazın kamulaştırılmasının eşitlik ilkesine aykırı olduğu, taşınmaz üzerinde yeni yapılmış ve yangından zarar görmemiş ev bulunduğu, komşu taşınmazlara göre daha yeni evin kamulaştırılmasının daha maliyetli olacağı, taşınmazın kuşaklardan bu yana aynı aile tarafından mülk edinildiğinden manevi değerinin bulunduğu, bölge halkının hasar gören evlerinin yerine yenisinin yapılmasını talep ettiği, başka bir yere taşınmak istemedikleri, yapılacak olan site tarzı apartman yapılaşmasının bölgenin yapısına uygun olmadığı, bölgede acil yıkılacak 17 ev bulunduğu ve bunların yerine yenisinin yapılması için işlemlere başlanıldığı göz önüne alındığında dava konusu işlemin yangınla illiyet bağının bulunmadığı, bölgede kamuya ait
 taşınmazların da bulunduğu ileri sürmektedir.
 
@@ -34,6 +36,8 @@ Bu durumda; 2942 sayılı Kanun hükümleri uyarınca kamulaştırma yapılabilm
 Dava konusu işlemin uyuşmazlığa konu parsele ilişkin kısmının İPTALİNE …
 
 ## Danıştay 6. D. 2019/21517 E., 2022/8157 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/856491400)
 
 İstanbul ili, Başakşehir ilçesi, …Mahallesi, … pafta, … sayılı parselin kamulaştırılmasına ilişkin … tarihli, … sayılı Başakşehir Belediye Encümeni kararı ile dayanağı 1/1000 ölçekli uygulama ve 1/5000 ölçekli nazım imar planının iptali istenilmiştir.
 
@@ -57,6 +61,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay İdare Dava Daireleri Kurulu 2022/2252 E., 2022/2719 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/854134600)
+
 Rize ili, Çamlıhemşin ilçesi, ... Mahallesinde bulunan ve ekli listede belirtilen taşınmazların, bölgedeki toplu konut, turizm, ticaret ve cami alanı ihtiyacının karşılanması amacıyla Çamlıhemşin Belediye Başkanlığı tarafından 2942 sayılı Kamulaştırma Kanunu'nun 27. maddesi uyarınca acele kamulaştırılmasına ilişkin 06/02/2021 tarih ve 31387 sayılı Resmi Gazete'de yayımlanan, 05/02/2021 tarih ve 3510 sayılı Cumhurbaşkanı Kararının, ... ada, ... parsel sayılı taşınmaz yönünden iptali istenilmiştir.
 
 …
@@ -71,6 +77,8 @@ Dava konusu işlemin iptaline ilişkin Danıştay Altıncı Dairesinin temyize k
 
 ## Danıştay 6. D. 2021/3617 E., 2022/2137 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/763242500)
+
 2942 sayılı Kanunun 6. maddesi uyarınca onaylı imar planına veya ilgili bakanlıklarca onaylı özel plan ve projesine göre yapılacak hizmetler için kamu yararı kararı alınmasına gerek bulunmamakta olup, yetkili icra organı tarafından kamulaştırma işlemine başlanıldığını gösteren bir karar alınması yeterli görülmüştür.
 
 …
@@ -78,6 +86,8 @@ Dava konusu işlemin iptaline ilişkin Danıştay Altıncı Dairesinin temyize k
 Dava konusu işlemin uyuşmazlığa konu parsele ilişkin kısmının İPTALİNE …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2022/1099 E., 2022/1887 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/845624600)
 
 "Hemşin-Çamlıhemşin İl Yolu (Şehir Geçişi) Projesi" kapsamında, kararın eki listede belirtilen taşınmazlar ile üzerlerindeki müştemilatın, Karayolları Genel Müdürlüğü tarafından 2942 sayılı Kamulaştırma Kanunu'nun 27. maddesi uyarınca acele kamulaştırılmasına ilişkin 04/03/2020 tarih ve 31058 sayılı Resmi Gazete'de yayımlanan 03/03/2020 tarih ve 2196 sayılı Cumhurbaşkanı Kararının, Rize İli, Hemşin İlçesi, … Mahallesi, … ada, … parsel sayılı taşınmaz yönünden iptali istenilmiştir.
 
@@ -94,6 +104,8 @@ Davacı tarafından, savunma verilmemiştir.
 Dava konusu işlemin uyuşmazlığa konu parsele ilişkin kısmının yukarıda özetlenen gerekçeyle iptaline ilişkin …
 
 ## Danıştay 10. D. 2021/2849 E., 2022/1382 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/760180700)
 
 Antalya Batı Çevre Yolunun Konyaaltı ilçesi hudutları içerisinde bulunan, ... Çayı - ... Çayı arasında kalan 282.40 ha yüzölçümüne sahip ve 1900 m uzunluğundaki mutlak ve dikili tarım arazisi niteliğindeki alanın tarım dışı amaçlı kullanılmasının uygun görülmesine ilişkin Antalya Toprak Koruma Kurulunun ... tarih ve ... sayılı kararının iptali istenilmektedir.
 
@@ -114,6 +126,8 @@ Dava konusu işlemin iptaline ilişkin temyize konu ... İdare Mahkemesinin ... 
 
 ## Danıştay İdare Dava Daireleri Kurulu 2022/663 E., 2022/865 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/768502700)
+
 Samsun İli, Atakum İlçesi, ... Mahallesi, ... ada, ... ve ... parsel sayılı taşınmazlar ile ... ada, ..., ..., ..., ...,...,..., ..., ..., ..., ... ve ... parsel sayılı taşınmazların, kent merkezinde yer alan Gülsan Sanayi Sitesinin taşınmasına yönelik projenin ivedilikle hayata geçirilmesi amacıyla Toplu Konut İdaresi Başkanlığı tarafından 2942 sayılı Kamulaştırma Kanunu'nun 27. maddesi uyarınca acele kamulaştırılmasına ilişkin 09/05/2020 tarih ve 31222 sayılı Resmi Gazete'de yayımlanan, 08/05/2020 tarih ve 2498 sayılı Cumhurbaşkanı Kararının iptali istenilmiştir.
 
 …
@@ -129,6 +143,8 @@ Bu durumda, sanayi sitesi gelişim alanında, sanayi kullanımı dışındaki pa
 Dava konusu işlemin iptaline ilişkin Danıştay Altıncı Dairesinin temyize konu 22/12/2021 tarih ve E:2020/10846 …
 
 ## Danıştay 6. D. 2019/17278 E., 2021/10751 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/743446900)
 
 …
 
@@ -152,6 +168,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2017/18 E., 2021/8642 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/681344900)
+
 Hatay İli, İskenderun İlçesi, … Köyü, … ada, … parsel sayılı taşınmazın trafo yeri olarak kullanılmak üzere kamulaştırılmasına ilişkin … tarih ve … sayılı işlemin iptali istenilmiştir.
 
 …
@@ -172,6 +190,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin temyize konu … İda
 
 ## Danıştay 6. D. 2021/3045 E., 2021/5164 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/679905200)
+
 Türkiye- Suriye sınırında güvenlik amacıyla çekilen Asi Nehri Seddesinin sınır hattı boyunca yüksek duvarların inşa edilmesine ilişkin projenin ilk halinin Asi Nehri boyunca yapılması planlanmaktayken projede değişikliğe gidildiği, Bakanlar Kurulu kararına ve eki haritaya aykırı olarak Asi Nehri boyunca inşa edilmesi planlanan seddenin düz bir hat halinde inşa edilmesinin planlandığının anlaşılması üzerine projenin bu haliyle yapılması halinde üç büyük imar adasının Suriye sınırı içinde kalacağı, terk edilen bu alanın verimli tarım arazisi niteliğinde olduğu, geçiş için kapı bırakılsa da taşınmazlar üzerinde tasarruf edilmesinin mümkün olmayacağı, hukuka aykırı olarak yapılan proje değişikliği uygulamasının iptali gerektiği ileri sürmektedir.
 
 …
@@ -186,6 +206,8 @@ Bu itibarla, acele kamulaştırma işleminin mi, acele kamulaştırmadan vazgeç
 
 ## Danıştay 6. D. 2018/2306 E., 2021/5125 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/676890100)
+
 …
 
 … Bölge İdare Mahkemesi … İdari Dava Dairesince verilen … tarihli, E:…, K:… sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
@@ -199,6 +221,8 @@ Bu durumda, dava konusu planlama alanında tarım alanlarının bulunması neden
 Açıklanan nedenlerle, … İdari Dava Dairesince verilen … tarihli, E:…, K:… sayılı kararın BOZULMASINA …
 
 ## Danıştay 6. D. 2016/6569 E., 2021/735 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/649400600)
 
 İstanbul İli, … İlçesi, … Mahallesi, … ada, … ve … parsel sayılı taşınmazın … gün … sayılı İstanbul III Nolu Kültür ve Tabiat Varlıklarını Koruma Bölge Kurulu kararı doğrultusunda kamulaştırılmasına ilişkin … tarih, … sayılı Vakıflar Genel Müdürlüğü işleminin iptali istenilmiştir.
 
@@ -220,6 +244,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize 
 
 ## Danıştay 6. D. 2018/5691 E., 2020/13183 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/640008800)
+
 Karacabey İlçesi, … Köyündeki 17.100 m2 lik … parsel sayılı taşınmazın 14.285 m2 sinin … Elektrik Üretim A.Ş'nin kuracağı Rüzgar Enerji Santralinin T8 numaralı türbin ve bağlantısı olarak ayrılması yolundaki Bursa Büyükşehir Belediye Meclisi'nin … tarihli, … sayılı kararıyla kabul edilen 1/5.000 ölçekli nazım imar planı değişikliğinin, Karacabey Belediye Meclisi'nin 05.11.2014 tarihli kararıyla kabul edilen 1/1.000 ölçekli uygulama imar planının ve Bursa 2020 yılı 1/100.000 ölçekli Çevre Düzeni Plan Kararları ve Uygulama Hükümlerinin 7. maddesinin iptali istenilmiştir.
 
 …
@@ -237,6 +263,8 @@ Davanın yukarıda özetlenen gerekçeyle dava konusu işlemin yukarıda özetle
 
 ## Danıştay 6. D. 2016/11707 E., 2020/12897 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/649117200)
+
 Yukarıda anılan mevzuat hükümleri ve Anayasa Mahkemesi kararı ile uyuşmazlık birlikte değerlendirildiğinde, dava konusu taşınmazın imar planında kamu alanına ayrılması ve kamulaştırılma zorunluluğu bulunması, anılan taşınmazın belediye meclis kararıyla imar proğramına alınmış ise de, kamulaştırma işlemlerinin tamamlanmaması karşısında davacının süresi belirsiz bir zaman dilimde taşınmazındaki kısıtlılığa katlanmasının beklenmesi taşınmaz malikine yüklenen külfeti ağırlaştıracağı gibi kısıtlılık süresinin uzamasına bağlı olarak malikin zararını karşılayabilecek herhangi bir giderim imkânının bulunmaması nedeniyle malike aşırı bir külfet yüklenmesine sebep olacağı sonucuna varılmıştır.
 
 Bu durumda davacıya mülkiyet hakkının kısıtlanması nedeniyle tazminat ödenecek ise de; tazminat belirlenirken, aralarında gayrimenkul değerleme uzmanının da bulunduğu bir bilirkişi kurulunca yerinde keşif ve bilirkişi incelemesi yapılarak, taşınmazın dava tarihindeki cins ve nevi, yüzölçümü, kıymetini etkileyecek bütün nitelik ve unsurları, her unsurun ayrı ayrı değeri, varsa vergi beyanı, varsa resmi makamlarca yapılmış kıymet takdirleri, taşınmazın mevkii ve şartlarına göre ve olduğu gibi kullanılması halinde getireceği net geliri, özel amacı olmayan emsal (uyuşmazlığa konu taşınmazın çevresinin imar planındaki kullanım biçimi, yapılaşma koşulları ve konumları açısından benzer özellikleri olan taşınmazlar arasından seçilmeli, davaya konu taşınmaz kadastro parseli ise; emsal alınacak taşınmaz da kadastro parseli olmalı ya da emsal parsel imar parseli ise, emsal taşınmazda kesilen düzenleme ortaklık payı oranı ölçüsünde davaya konu taşınmaz bedeli düşülerek taşınmazın gerçek bedeli belirlenmeli) satışlara göre satış değeri, bedele etki eden tüm kanuni veriler, imar verileri, taşınmazın özgün nitelik ve kullanım şekli, değeri etkileyen hak ve yükümlülükleri, gayrimenkul üzerinde
@@ -247,6 +275,8 @@ ayni ve şahsi ittifak hakları ve gayrimenkul mükellefiyetleri vb. bedelin tes
 Açıklanan nedenlerle, ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2016/6838 E., 2020/12717 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/640108900)
 
 Zonguldak İli, Çaycuma İlçesi, … Mahalle, … ada, … parsel sayılı taşınmazın maliki olan davacılar tarafından, söz konusu taşınmazın yolda kalan 20.04 m2'lik kısmının kamulaştırılmasına ilişkin … tarihli, … sayılı belediye encümeni kararının kamulaştırma işleminin dayanağı … tarihli, …sayılı belediye meclisi kararı ile kabul edilen 1/5000 ölçekli nazım imar planı ile 1/1000 ölçekli uygulama imar planı değişikliğinin iptali istenilmiştir.
 
@@ -267,6 +297,8 @@ Bu itibarla, dava konusu 1/5000 ölçekli nazım imar planı ile 1/1000 ölçekl
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin temyize konu … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2020/8218 E., 2020/12094 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/662241900)
 
 Samsun ili, İlkadım ilçesi, ...Mahallesi, … ada, … parsel sayılı taşınmazın imar planında "ilköğretim okul alanı" olarak ayrılmasına rağmen kullanım amacı doğrultusunda kamulaştırılmaması nedeniyle mülkiyet hakkının süresi belirsiz şekilde kısıtlandığından bahisle taşınmazın değerine karşılık 212.692,00 TL (ıslah edilmiş haliyle) maddi tazminatın faiziyle birlikte tazminine karar verilmesi istenilmiştir.
 

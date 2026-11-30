@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 13. D. 2015/5057 E., 2021/5408 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/748005500)
+
 İstanbul ili, Ümraniye ilçesi, …Mahallesi, …pafta …ada, …parselde kayıtlı bulunan arsa niteliğindeki taşınmazın satışına ilişkin olarak 2886 sayılı Devlet İhale Kanunu'nun 36. ve 37. maddeleri uyarınca kapalı teklif usulüyle gerçekleştirilen 06/09/2021 tarihli ihalenin iptali istenilmiştir.
 
 …
@@ -48,6 +50,8 @@ DAVA KONUSU İŞLEMİN İPTALİNE …
 
 ## Danıştay 6. D. 2020/10933 E., 2021/4062 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/668853200)
+
 İstanbul ili, Arnavutköy ilçesi, … Mahallesi, … Mevkii, … sayılı parseli kapsayan alanda İstanbul Büyükşehir Belediye Meclisinin … tarih ve … sayılı kararı ile onaylanan 1/5000 ölçekli nazım imar planı ile … tarih ve … sayılı kararı ile onaylanan 1/5000 ölçekli nazım imar planı değişikliğinin iptali istemiyle açılmıştır.
 
 …
@@ -70,6 +74,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin ... İdare Mahkemesin
 
 ## Danıştay 6. D. 2017/3649 E., 2021/3215 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/661437300)
+
 Danıştay Altıncı Dairesince verilen 12/12/2016 tarih ve E:2016/11680, K:2016/8363 sayılı kararın, 2577 sayılı İdari Yargılama Usulü Kanununun 54. maddesi uyarınca düzeltilmesi istenilmektedir.
 
 …
@@ -84,15 +90,21 @@ Açıklanan nedenlerle, ... İdare Mahkemesince verilen … tarih ve E:…, K:�
 
 ## Danıştay 6. D. 2021/207 E., 2021/2830 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/676895800)
+
 Bu durumda, ivedi yargılama usulüne tabi olan dava konusu imar planı değişikliklerine askı süresi içerisinde yapılan itiraz dava açma süresini uzatmayacağından, söz konusu planların askı süresinin son günü olan 08/10/2020 tarihinden itibaren işletilecek 30 günlük dava açma süresinin son günü hafta sonuna denk geldiğinden en son 09/11/2020 tarihinde dava açılması gerekirken 08/12/2020 tarihinde açılan davada süre aşımı bulunmaktadır.
 
 Öte yandan, özel dava açma süresine tabi olan dava konusu imar planı değişikliklerinin askıya çıkarılması sırasında, askı evrakında bu değişikliklerin 30 günlük özel dava açma süresine tabi olduklarının belirtilmemesi halinde ise, bu davanın son askı tarihinden itibaren 60 günlük genel dava açma süresi içerisinde açılması gerekmektedir.
 
 ## Danıştay 6. D. 2020/10513 E., 2021/2091 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/650456500)
+
 Diğer yandan, imar planlarına askı süresi içinde bir itirazda bulunulmamış ise, davanın, 2577 sayılı Yasanın 7.maddesi uyarınca imar planının son ilan tarihini izleyen günden itibaren 60 gün içinde açılması gerektiği, ancak bu süreler içerisinde dava açılmamış olması halinde imar planının uygulanmaya konulması ile birlikte uygulama işlemi üzerine işlem ile birlikte imar planına veya doğrudan işlemin dayanağı olan imar planına karşı yeniden dava açma hakkının bulunduğu ve bu aşamada dava açma süresinin uygulama işleminin süresine tabi olduğunda tartışma bulunmamaktadır. Ancak dava konusu olayda davacı tarafından imar durumu belgesi istenilmesi üzerine, alanı kapsayan 1/1000 ve 1/5000 ölçekli imar planlarının bulunmaması nedeniyle imar durum belgesinin düzenlenmediği, imar durum belgesinin 1/100.000 ölçekli Çevre Düzeni Planının uygulama işlemi olmayıp 1/5000 ölçekli nazım imar planı ve 1/1000 ölçekli uygulama imar planına yönelik dava açma süresini başlatan işlemlerden olduğu gözetildiğinde bu başvuru esas alınarak davanın süresinde açıldığının kabulü mümkün değildir.
 
 ## Danıştay 6. D. 2019/112 E., 2020/13786 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/632927400)
 
 …
 
@@ -111,6 +123,8 @@ Yukarıdaki bölümde yer verilen yasal düzenlemeler uyarınca, imar planların
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi … İdari Dava Dairesinin … tarih ve E:…
 
 ## Danıştay 6. D. 2017/1196 E., 2020/11602 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/636767700)
 
 İstanbul Büyükşehir Belediye Meclisinin … tarihli, … sayılı kararıyla kabul edilen 1/5000 ölçekli TEM Güneyi Nazım İmar Planı ile aynı belediye meclisinin … tarihli, … sayılı kararıyla değiştirilerek onaylanan 1/1000 ölçekli Esenyurt TEM Güneyi 1. Etap Uygulama İmar Planının, İstanbul ili, Esenyurt ilçesi, Kıraç Mahallesi, … sayılı parsele (yeni … ada, … sayılı parsel) ilişkin kısmının iptali istenilmiştir.
 

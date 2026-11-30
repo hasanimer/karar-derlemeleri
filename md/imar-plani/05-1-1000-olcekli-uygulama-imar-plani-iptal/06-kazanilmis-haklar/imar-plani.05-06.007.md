@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2022/1384 E., 2022/10333 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/922408400)
+
 …
 
 ...
@@ -41,6 +43,8 @@ Taşınmaza getirilen 12 metre genişliğinde taşıt yolu kullanımına ilişki
 
 ## Danıştay 6. D. 2022/2240 E., 2022/10326 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/896616300)
+
 Düzeltilmesi istenen kararın usul ve yasaya uygun olduğu, ileri sürülen nedenlerin 2577 sayılı İdari Yargılama Usulü Kanununun 54. maddesine uymadığı, bu nedenle istemin reddi gerektiği savunulmaktadır.
 
 …
@@ -52,6 +56,8 @@ Bu itibarla, İdare Mahkemesince yeniden yapılacak inceleme sonucunda davaya ko
 Taşınmazın 12 metre genişliğinde taşıt yoluna ayrılan kısmı yönünden dava konusu işlemin iptali, açık otopark alanı işlevine ayrılan kısmı yönünden davanın reddi yolunda ... İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararın BOZULMASINA …
 
 ## Danıştay 6. D. 2019/16819 E., 2022/9946 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/902446900)
 
 İdare Mahkemesinin … tarih ve E:…, K:… sayılı davanın ehliyet yönünden reddi kararının Danıştay Altıncı Dairesinin 26.05.2014 tarih ve E:2013/6262, K:2014/4093 sayılı kararı ile bozulması üzerine bozma kararına uyularak dava dosyasının ve yerinde yaptırılan keşif ve bilirkişi incelemesi sonucu düzenlenen raporın birlikte değerlendirilmesinden; uyuşmazlık konusu ... sayılı parselin imar durumu ayrık nizam 5 kat konut alanı iken, ölçülü blok nizam 8 kat, ticaret+konut alanı olarak değiştirilmesine ilişkin … tarihli, … sayılı belediye meclisi kararı ile kabul edilen 1/1000 ölçekli uygulama imar planı değişikliğinin imar mevzuatına, şehircilik ilke ve esaslarına, planlama tekniklerine aykırı olduğu, her ne kadar bilirkişi raporunda dava konusu taşınmaz için tanzim olunan … tarihli, … sayılı yapı ruhsatının, dayanağı 1/1000 ölçekli uygulama imar planına uygun olarak düzenlendiği, imar mevzuatına ve teknik gerekliliklere uygun olduğu belirtilmiş ise de, hukuka aykırılığı sabit olan1/1000 ölçekli uygulama imar planı değişikliğine dayalı olarak tanzim olunan yapı ruhsatının da hukuka aykırı hale geldiği sonucuna varılmıştır.
 
@@ -65,6 +71,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin …
 
 ## Danıştay 6. D. 2019/14753 E., 2022/9928 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/867099700)
+
 İdare Mahkemesince; dosyadaki bilgi ve belgelerin incelenmesinden dava konusu taşınmazların bulunduğu alanın 1/25000 ölçekli nazım imar planında "turizm tesis alanı" olarak işlevlendirilmesine karşın uyuşmazlık konusu 1/1000 ölçekli uygulama imar planı ve 1/5000 ölçekli nazım imar planı değişikliklerinde "park alanı" olarak öngörüldüğü, üst ölçekli 1/25000 ölçekli nazım imar planında getirilen "turizm tesisi alanı" kullanım kararının alt ölçekli 1/1000 ölçekli uygulama imar planı ve 1/5000 ölçekli nazım imar planında getirilmediği, bu durumda üst ölçekli planda öngörülen kullanım şekli dışında bir kullanım şekli öngören plan değişikliklerinin kabulüne ilişkin dava konusu işlemde hukuka ve mevzuata uyarlık bulunmadığı sonucuna varılmıştır.
 
 …
@@ -76,6 +84,8 @@ Bu itibarla konusunda uzman bilirkişilerden oluşturulacak bilirkişi heyetiyle
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin …
 
 ## Danıştay 6. D. 2018/8716 E., 2022/9475 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/866184800)
 
 Danıştay Altıncı Dairesinin 16/10/2014 tarih ve E:2014/314, K:2014/6055 sayılı bozma kararına uyularak …İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararda; dosyanın ve keşif bilirkişi incelemesi neticesinde düzenlenen bilirkişi raporlarının birlikte değerlendirilmesinden, 1/1000 ölçekli uygulama imar planında konut alanı olarak öngörülen davaya konu alanın 1/5000 öçekli nazım imar planında da konut alanı olarak belirlendiği, taşınmazın bulunduğu alanda kıyı kenar çizgisinden itibaren kara yönünde 100 metrelik kıyı bandı içerisinde kalan kesimde, imar adalarının yüzde elliden fazla yapılaşması şartının gerçekleşmiş olduğu ve taşınmazın yer aldığı Söğütlü sahil bandında kısmi yapılaşma şartlarının sağlandığı, dava konusu imar planlarının, imar mevzuatına, şehircilik ilkeleri, planlama teknikleri ve kamu yararına uygun olduğu gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -89,6 +99,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin, …İdare Mahkemesin
 
 ## Danıştay 6. D. 2021/1056 E., 2022/8572 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/910793900)
+
 İzmir ili, Ödemiş ilçesi, … Mahallesi, … ada, … ve … parsel sayılı taşınmazlara ilişkin Ödemiş Belediye Meclisinin … tarih ve … sayılı kararı ve İzmir Büyükşehir Belediye Meclisinin … tarih ve … sayılı kararı ile kabul edilen 1/1000 ölçekli ilave ve revizyon uygulama imar planı ve bu plana yapılan itirazın reddine dair Ödemiş Belediye Meclisinin … tarih ve … sayılı kararı ile İzmir Büyükşehir Belediye Meclisinin … tarih ve … sayılı kararıyla kabul edilen 1/5000 ölçekli nazım imar planının iptali istemiyle açılan davanın reddi yolundaki ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararına karşı yapılan istinaf başvurusunun reddine dair … Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen … tarih ve E:…, K:… sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
 
 …
@@ -100,6 +112,8 @@ Ancak davacı tarafından, temel olarak dava konusu imar planlarının eşitlik,
 … Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen … tarih ve E:…, K:… sayılı karar ve dayandığı gerekçe hukuk ve usule uygun olup bozulmasını gerektirecek bir sebep bulunmadığından, anılan kararın ONANMASINA …
 
 ## Danıştay 2. D. 2021/18361 E., 2022/7046 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/906789500)
 
 …
 
@@ -115,6 +129,8 @@ Bu durumda; ilgili mevzuat hükümleri uyarınca, bir taşınmaz üzerinde akary
 
 ## Danıştay 6. D. 2020/9117 E., 2022/6180 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/817787000)
+
 Dava konusu taşınmazların 1991 tarihli 1/25.000 ölçekli planda makilik ve fundalık alanda kaldığı, 2008 yılında Çevre ve Orman Bakanlığı tarafından alanın konut kullanımına ayrılmamasında sakınca bulunmadığı yönünde görüş verildiği, Muğla İl Tarım Müdürlüğü'nün konut amaçlı imar planı yaparak tarım dışı amaçla kullanımı uygun bulduğu ve taşınmazlar üzerine yapı yasağı getiren plan kararının kaldırılması gerektiği iddia edilmiştir.
 
 …
@@ -126,6 +142,8 @@ Davalı idare, Danıştay Altıncı Dairesinin E:2007/548 sayılı dosyasında K
 Diğer taraftan plan notlarının 7.1 sayılı maddesinde, bu çevre düzeni planının, plan hükümleri ve plan açıklama raporuyla bir bütün olduğu, alt ölçekli planlar yapılırken bu belgelerin bütününün gözönünde bulundurulacağı, 7.2 sayılı maddesinde, bu plandan ölçü alınarak uygulama yapılmayacağı belirtilmiş; kazanılmış hakların düzenlendiği 7.7 maddesinde ise bu planın onama tarihinden önce mevzuata uygun olarak onaylanmış mevzi imar planlarının geçerli olduğu hükme bağlanmıştır.
 
 ## Danıştay 6. D. 2021/3322 E., 2022/5636 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/793001600)
 
 Dosyanın ve yerinde yaptırılan keşif ve bilirkişi incelemesi sonucu düzenlenen rapor ile davacı tarafından dosyaya sunulan teknik raporun birlikte değerlendirilmesinden, dava konusu işlemle iptal edilen yapı ruhsatlarının emsal alanı bakımından 18.01.1993 tarihli ıslah imar planına uygun olduğu, bina yüksekliği yönünden ise uygun olmadığı, ancak taşınmaz içinde plan kararları bağlamında bir emsal fazlasının oluştuğu, bu emsal fazlasının kullanılabilmesi için ilave kata gereksinim olduğu, bu bağlamda eğimden kazanılan katların ve çatı piyes alanlarının bağımsız bölümlere dönüştürülmesi ile bu sorunun aşılabileceği, bu durumun da taşınmazı da kapsayan alanda yapılan 15.02.2010 onay tarihli 1/1000 ölçekli uygulama imar planı ile çözüldüğü, kot yerinin tespitine ilgili belediye başkanlığının yetkili olduğu ve davacı tarafından mülga ...
 Belediye Başkanlığının belirlediği kota uygun olarak inşaatın tamamlandığı, yapının 15.02.2010 onay tarihli 1/1000 ölçekli uygulama imar planına uygun bulunduğu, 2008 yılında yapı kullanma izni verilen yapıdaki bağımsız bölümlerin on yılı aşan bir süredir fiilen kullanıldığı anlaşıldığından yapı ruhsatlarının iptaline ve yapının mühürlenmesine ilişkin dava konusu işlemlerde imar mevzuatına ve hukuka uyarlık bulunmadığı sonucuna varılmıştır.
@@ -140,6 +158,8 @@ Dava konusu işlemin iptaline ilişkin .... İdare Mahkemesinin .... tarih ve E.
 
 ## Danıştay 6. D. 2016/8565 E., 2022/4979 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/793003700)
+
 Temyize konu kararda; mahallinde yaptırılan keşif ve bilirkişi incelemesi sonucunda düzenlenen bilirkişi raporu ile dosyada yer alan bilgi ve belgelerin birlikte değerlendirilmesinden, dava konusu çevre düzeni planının 5.6.2 sayılı plan notunda, orman alanı olarak gösterilen özel mülkiyete tabi parsellerin 6831 sayılı Orman Kanununun kapsamı dışında olduğunun, 5.6.3 sayılı plan notunda ise, bu tür parsellerde doğal karakteri korunacak alanlardaki yapılaşma koşullarının geçerli olduğunun düzenlendiği, her ne kadar taşınmazın işlevi alt ölçekli planlarda detaylandırılacak olsa da, gerçekte orman alanında olmamasına rağmen dava konusu çevre düzeni planında orman gösteriminde kalan taşınmaza alt ölçekli planlarda sadece doğal karakteri korunacak alan kullanımı getirilebileceği, bu durumun da hak kaybına neden olacağının anlaşıldığı gerekçesiyle planlama hiyerarşisine, şehircilik ilkelerine ve planlama esaslarına aykırı olan dava konusu işlemin iptaline karar verilmiştir.
 
 …
@@ -153,6 +173,8 @@ Dava konusu işlemin iptali yolundaki temyize konu ... İdare Mahkemesinin ... t
 
 ## Danıştay İdare Dava Daireleri Kurulu 2022/2505 E., 2022/3554 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/872316700)
+
 Özel proje alanlarında plan yapma yetkisinin yasal düzenlemelerle belirlenmesi nedeniyle plan dahilinde bulunan bu alanlara getirilen 7.6. sayılı plan hükmünün yasal dayanağının bulunduğu, 7.12 (daha sonra 7.13 olmuştur.) ve 7.13 (daha sonra 7.14 olmuştur.) sayılı plan hükümleri ile kazanılmış hakların korunmasının amaçlandığı, ayrıca mevzi imar planlarında değişiklik yapılması durumunda bu planın arazi kullanım kararları ve planı hükümlerine uyulacağı düzenlenerek planın bütünlüğünü sağlamaya yönelik plan hükmü getirildiği, 7.18 sayılı plan hükmünün (2018 tarihli planda 7.17 sayılı plan hükmüdür.) ÇDP ile belirlenen kentsel yerleşme alanlarında kesinleşen sınırlar dışında kalan alanlarda bugünkü arazi kullanım kararlarının devam etmesini öngördüğü, bu alanların tamamının yerleşime açılacağını göstermediği, bu bağlamda bahse konu hükmün alt ölçekli planlama çalışmalarında ilgili kurum ve kuruluşların görüşleri ile doğal, yapay ve yasal eşikler doğrultusunda kesinleşecek plan sınırları dışında kalabilecek olası alanlar için düzenlendiği, bu alanlara ilişkin herhangi bir gelişme öngörüsü bulunmadığı anlaşıldığından, bu kısım yönünden hukuka aykırılık bulunmadığı, …
 
 …
@@ -160,6 +182,8 @@ Dava konusu işlemin iptali yolundaki temyize konu ... İdare Mahkemesinin ... t
 Danıştay Altıncı Dairesinin temyize konu 24/05/2021 tarih ve E:2016/1831, K:2021/6641 sayılı kararının, (İtiraz 16) başlığı altında incelenen hususlara ilişkin kısmının yukarıda belirtilen gerekçeyle, diğer kısımlarının ise aynen ONANMASINA …
 
 ## Danıştay 2. D. 2021/12547 E., 2022/3297 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/843367800)
 
 …
 
@@ -172,6 +196,8 @@ Anılan karara karşı davacı tarafından yapılan istinaf başvurusu üzerine 
 …Bölge İdare Mahkemesi …İdari Dava Dairesince verilen …günlü, E:…, K:…sayılı kararın ONANMASINA …
 
 ## Danıştay 6. D. 2020/1395 E., 2022/3163 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/787635300)
 
 Uyuşmazlığa konu İlke Kararının iptali istenilen düzenlemelerinin, yapılan incelemede aşağıda ayrıntısına yer verilen nedenlerle, hukuki belirlilik ve güvenlik ilkelerine, üst hukuk normlarıyla belirlenen koruma ilke ve esaslarına, kamu yararı ve hizmet gereklerine ve dayanağı Korunan Alanların Tespit Tescil ve Onayına İlişkin Usul ve Esaslara Dair Yönetmelik hükümlerine aykırı olduğu ileri sürülmüştür.
 
@@ -188,6 +214,8 @@ Davalı tarafından; sürdürülebilir koruma ve kontrollü kullanım alanların
 İlke Kararının dava konusu diğer düzenlemeleri yönünden ise DAVANIN REDDİNE …
 
 ## Danıştay 6. D. 2020/10177 E., 2022/2904 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/784310500)
 
 …
 
@@ -210,6 +238,8 @@ Temyize konu … Bölge İdare Mahkemesi …. İdari Dava Dairesinin … tarih v
 
 ## Danıştay İdare Dava Daireleri Kurulu 2020/1896 E., 2022/1883 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/810638700)
+
 Kazanılmış hakların korunması ilkesi doğrultusunda getirilen 1/25.000 ölçekli çevre düzeni planı hükmünün kentsel yerleşme ve gelişme alanlarında yer alan ve Plansız Alanlar İmar Yönetmeliği'nin 57. maddesi uyarınca muhtarlıktan izin alınarak yapılacak yapıları kapsadığı, kazanılmış hakları korunan yapılara ilave yapılması durumunda, bu plan kararlarının esas alınacağının düzenlendiği, bilirkişi raporunda belirtildiği gibi, nazım ve imar planlarından söz edilmemesinin planı kusurlandırmadığı, bu itibarla, bu hususa ilişkin mevzuata aykırılık bulunmadığı, …
 
 …
@@ -217,6 +247,8 @@ Kazanılmış hakların korunması ilkesi doğrultusunda getirilen 1/25.000 öl�
 Temyize konu Daire kararının, 10 ve 15 sayılı itirazlar haricindeki 1/25.000 ölçekli İlave-Revizyon Çevre Düzeni Planının iptaline ilişkin hüküm fıkrasının ONANMASINA …
 
 ## Danıştay 6. D. 2017/5438 E., 2022/235 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/757624600)
 
 …
 
@@ -235,6 +267,8 @@ Açıklanan nedenlerle, …Bölge İdare Mahkemesi … İdari Dava Dairesinin �
 
 ## Danıştay 6. D. 2020/9099 E., 2021/13344 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/725318400)
+
 …
 
 … İdare Mahkemesince verilen … tarihli, E:…, K:… sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
@@ -248,6 +282,8 @@ Yönetmelik maddelerinde yer alan bu düzenleme göz önüne alındığında, da
 Açıklanan nedenlerle, … İdare Mahkemesince verilen … tarihli, E:…, K:… sayılı kararın BOZULMASINA …
 
 ## Danıştay 6. D. 2019/13876 E., 2021/12859 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/740426800)
 
 …
 

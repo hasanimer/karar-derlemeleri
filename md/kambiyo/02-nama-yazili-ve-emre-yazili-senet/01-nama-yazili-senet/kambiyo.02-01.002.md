@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2024/2172 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1088184800)
+
 Davacı vekili, davalı yüklenici şirketten 07.05.2018 tarihinde İnnovia-4 adlı projeden 181 nolu bağımsız bölümü satın aldığını, sözleşme kapsamında davalı yüklenici şirkete 30 adet nama yazılı tüketici senedi verdiğini, sonrasında 11.07.2018 tarihinde satış sözleşmesinin karşılıklı olarak feshedildiğini, fesihnamede yer alan düzenlemede; "Düzenleme Şeklinde Gayrimenkul Satış Vaadi Fesih Sözleşmesi imzası sırasında alıcının satıcıya teslim ettiği ve bordroda belirtilen senet/senetler alıcıya iade edilecektir." denilerek senetlerin iadesinin kararlaştırıldığını, ancak davalı yüklenici şirketin tüketici senetlerini teminat karşılığı diğer davalı bankaya temlik ettiğini, nama yazılı senetlerden dolayı her iki davalıya da borcu olmadığını ileri sürerek; yargılamaya konu senetler nedeniyle müvekkilinin borçlu olmadığının tespitine, fesih nedeniyle konusuz kalan dava konusu bonoların geçersizliği ile iptaline karar verilmesini istemiştir.
 
 …
@@ -39,6 +41,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 Sayılı Hukuk Muhakemele
 
 ## Yargıtay 11. HD 2024/1494 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1030873600)
+
 Davacı vekili dava dilekçesinde; müvekkilinin murisi annesi ...'in, davalı şirket nezdindeki ''İsme Muharrer 5 Hisselik Müessis Hisse Senedi'' adındaki kurucu hisselerden herbiri 5 hisse senedini içeren 4 adedinin sahibi olup 16.11.2014 tarihinde vefat ettiğini, bunun üzerine 20 adet kurucu hissenin tek yasal mirasçısı sıfatıyla müvekkiline intikal ettiğini ve davalı şirket tarafından da müvekkili adına iptalini talep ettikleri genel kurul yapılmadan çok önce kaydedildiğini, davalı şirketin müvekkiline 29.06.2016 tarihli bir yazı göndererek bilirkişi raporu ile tespit olunan bedel üzerinden kurucu hisse senetlerini alabileceklerini ancak davalı şirketin piyasadaki konumu, faaliyet gösterdiği sektörün yapısı ve dinamikleri, objektif ölçütler vs.göz önüne alındığında davalı şirket tarafından kurucu hisselerin satın alınmasına esas teşkil etmek üzere gıyaplarında yapılan Olağanüstü Genel Kurul ve anılan genel kurulda esas alınan yine gıyapta yapıtırılan bilirkişi raporunda şirket kurucu hisseleri hakkında bir toplam değer tespit edilmiş olup, takdir olunan değerin afaki olarak düşük, sembolik ve hakkaniyete aykırı olduğunu, müvekkilinin davalı şirketçe alınan bilirkişi raporunu
 incelemek için talep ettiğinde ticari sır mahiyetindeki bir takım bilgileri ihtiva ettiği gerekçesiyle kendisi ile paylaşılmadığını, müvekkilinin bilirkişi raporunda tespit edilen bedelin ödenmesi ve bedel üzerinden hisse devri yapabileceği hususunun davalı şirkete Beşiktaş 18.
 
@@ -52,6 +56,8 @@ Bu durumda Bölge Adliye Mahkemesinin esastan ret kararı verdiği İlk Derece M
 Ancak şirket birleşmesine ilişkin TTK’nın 140/5 inci maddesindeki intifa senedi sahiplerine birleşme sözleşmesinin yapıldığı tarihteki gerçek pay değerinden devralınması yönündeki düzenleme emsal alınarak genel kurul kararının iptali isteminin reddinin kesinleştiği tarih itibarıyla davacının alacağı müeccel olduğu kabul edilerek, bu tarih itibarıyla kurucu hisselerin gerçek değerinin mahkemece belirlenip sonucuna göre karar verilmesi gerekirken; davacının müdahale hakkı bulunmayan genel kurulda belirlenen tutar üzerinden yapılan hesaplama sonucu belirlenen bedeli davacının tahsil ettiği gerekçesiyle davanın reddi doğru olmayıp kararın bu nedenle bozulması gerekmektedir.
 
 ## Yargıtay 3. HD 2024/1464 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1080986900)
 
 Davacı vekili; davalı ... Factoring A.Ş. tarafından davacı aleyhine kambiyo senetlerine özgü takip yapıldığını, diğer davalı şirketlerin senetlerde ciranta olarak bulunduğunu, dava ve takip konusu senetlerin davalılar Özkent Girişim A.Ş. ve Varyap Varyaplılar A.Ş. ile 18.10.2016 tarihinde düzenlenen ...
 
@@ -69,6 +75,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2024/1108 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044203700)
+
 Davacı vekili; müvekkilinin davalı yüklenici şirket ile imzalanan Gayrimenkul Satış Vaadi Sözleşmesi ile müvekkiline Bursa ili ... İlçesi ... Mah 6587 ada 3 parselde kayıtlı taşınmazda inşaa edilecek... ...
 
 …
@@ -84,6 +92,8 @@ Davalı ...
 İlk Derece Mahkemesi kararının 6100 sayılı Kanun'un 371 inci maddesi uyarınca davalı ... yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2024/504 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1039939000)
 
 Davacı; dava dışı... ... İnş. AŞ ile aralarında adi yazılı şekilde düzenledikleri 24.05.2014 tarihli konut satım sözleşmesi ile dava dışı şirketin 382 no’lu parsel üzerinde inşa edeceği binalardan Büyükada Blok 11. kat 215 no’lu bağımsız bölümü 419.100,00 TL bedelle satın aldığını, sözleşme uyarınca... ...'ya 25.000,00 TL peşinat ödediğini, kalan satış bedeli için toplam 65 adet emre yazılı senet keşide ederek dava dışı şirkete verdiğini, iş bu senetlerin bir kısmını düzenli olarak aksatmadan ödediğini, ancak sözleşme gereği kaba inşaatın tamamlanıp dairenin teslim edilmemesi sebebiyle ödemelere devam etmediğini; dava dışı... ...’nın bu projeyle ilgili olarak davalı Akbank'tan bağlı kredi kullandığını ve bankaya olan borcundan dolayı kendisi tarafından şirket lehine düzenlenen senetlerden bir kısmını davalı Akbank'a verdiğini, davalının da 20 adet senede dayalı olarak İstanbul 9.
 
@@ -101,6 +111,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 3. HD 2024/281 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998673400)
+
 Davalı ...
 
 …
@@ -113,6 +125,8 @@ Davalı ....nin yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanun
 
 ## Yargıtay 12. HD 2023/8236 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/994090300)
+
 Nama yazılı kıymetli evrakın devri esas olarak borçlunun onayına gerek olmaksızın yazılı devir (temlik) beyanında bulunulması (TTK M.647/2) ve devir anlaşmasıyla senet zilyetliğinin devralana geçirilmesiyle gerçekleşir. (TTK M. 647/1). Buradaki yazılı devir beyanının "temlik beyanı" olarak anlaşılması gerekir. Buna göre, nama yazılı senetlerin devri, alacağın temliki (6098 sayı TBK. M 183 vd) hükmü uyarınca yapılır.
 
 …
@@ -120,6 +134,8 @@ Nama yazılı kıymetli evrakın devri esas olarak borçlunun onayına gerek olm
 Muteriz borçlunun temyiz itirazlarının kısmen kabulü ile 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesinin göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 373/1. maddesi uyarınca İstanbul Bölge Adliye Mahkemesi 22. Hukuk Dairesi’nin 08.12.2022 tarih ve 2021/4346 E. - 2022/3459 K. sayılı kararının (KALDIRILMASINA)
 
 ## Yargıtay 7. HD 2023/6235 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109223500)
 
 Davacı vekili dava dilekçesinde; müvekkili ile davalı şirket arasında 22.09.2013 tarihinde imzalanan Gayrimenkul Satış Vaadi Sözleşmesi ile 256.729,22 TL ödenmesi karşılığında davalı şirketin İstanbul ili, ... ilçesi, ... Mahallesi, 44 No.lu pafta, 12693 parselde bulunan NEF Kağıthane 03 adlı projeden A Blok 1124 daire, 11 inci kat 217 numaralı bağımsız bölümün davacıya satışının vadedildiğini, bahse konu sözleşmenin 3.2.3 üncü maddesine göre; davalı şirket ile müvekkili arasında kullanılacak kredi miktarı kadar nama yazılı senet düzenlenmesinin kabul edildiğini, bu maddeye göre senet bedeli ödendiğinde, senedin alıcıya verileceğinin kararlaştırıldığı, müvekkili tarafından yapılan ödemeler sonucunda son senet hariç tüm senetlerin davacıya teslim edildiğini, imzalanan son senedin (22.02.2018 tarihli Garanti Bankası ...
 
@@ -137,6 +153,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 12. HD 2023/5473 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009496800)
+
 Davalı alacaklı cevap dilekçesinde; ... ... 3.
 
 …
@@ -150,6 +168,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 2004 sayılı Kanun'un 364/2. 
 
 ## Yargıtay 12. HD 2023/4562 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/935163900)
+
 Nama yazılı kıymetli evrak, 6102 sayılı Türk Ticaret Kanunu (TTK)'nın 654. maddesinde, "Belli bir kişinin adına yazılı olup da, onun emrine kaydını içermeyen ve kanunen de emre yazılı senetlerden sayılmayan kıymetli evrak, nama yazılı senet sayılır." şeklinde tanımlanmıştır.
 
 6102 sayılı TTK’nın 778. maddesi ile bonolar hakkında da uygulanan aynı kanunun 681/2. maddesinde ise "Düzenleyen, poliçeye emre yazılı değildir ibaresini veya aynı anlamı ifade eden bir kaydı koymuşsa, poliçe ancak alacağın temliki yoluyla devrolunabilir ve bu devir alacağın temlikinin hukuki sonuçlarını doğurur." hükmü yer almaktadır.
@@ -159,6 +179,8 @@ Nama yazılı kıymetli evrak, 6102 sayılı Türk Ticaret Kanunu (TTK)'nın 654
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2023/3443 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/996799800)
 
 Davacı vekili; müvekkili ...'ın davalı üniversitenin önce ... bölümünde okuduğunu, mezun olamadan okuldan ayrıldığını, daha sonra da ...
 
@@ -178,6 +200,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 12. HD 2023/3256 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/918952000)
+
 Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile takip konusu bonoların üzerinde nama yazılı düzenlendikleri yazılı olup senetlerin ön yüzünde bono ibaresinin yer aldığı, senetlerin kambiyo senedi vasfına haiz oldukları, bonolar nama yazılı bono ya da emre yazılı bono olarak kabul edilmesi halinde dahi temlik cirosuyla alacaklıya devredildiğinden davalı alacaklının yetkili hamil olduğu gerekçesiyle borçlunun senedin vasfına ve takip hakkına yönelik şikayeti hakkında mahkemece verilen karar hatalı olduğundan davalının istinaf başvurusunun HMK'nın 353/1-b-2. maddesi uyarınca kabulü ile İstanbul 18. İcra Hukuk Mahkemesinin 2021/604 Esas - 2021/1574 Karar sayılı, 21.10.2021 tarihli kararının kaldırılmasına, şikayetin reddine, davalının tazminat talebinin reddine karar verilmiştir.
 
 …
@@ -185,6 +209,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile ta
 Temyiz olunan Bölge Adliye Mahkemesi kararının 5311 Sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 Sayılı HMK'nın 370. maddeleri uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2023/3252 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1012238700)
 
 Davacı vekili; davacının kendisi ve kirada oturan üç oğlunun konut ihtiyaçlarını gidermek için, davalı şirketin ... İli ... İlçesi ...
 
@@ -201,6 +227,8 @@ Somut olayda da davacı tüketici tarafından davalı satıcı şirket adına d�
 Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2023/2737 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/994371800)
 
 Davacı dava dilekçesinde; davalı ... İnşaat Taahhüt Sanayi ve Ticaret A.Ş. ile 18.10.2017 tarihli gayrimenkul satış vaadi sözleşmesi imzalayarak Kentplus ... Projesi ile yapılacak C Blok, 6.
 
@@ -220,6 +248,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2023/2607 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/994264300)
+
 Davacı; davalı yüklenici şirket ile 12.05.2014 tarihinde haricen imzalanan taşınmaz satış vaadi sözleşmesi ile daire satın aldığını, satış bedelinin 2 taksit halinde ödenmesinin kararlaştırıldığını ve 15.7.2014 vade tarihli 100.000,00 TL bedelli, 10.8.2014 tarihli 115.000,00 TL bedelli iki adet emre muharrer bono verildiğini, sözleşme imzalandıktan sonra davalı ile anlaşarak sözleşmenin sona erdirildiğini, bonoların geri iade edilmesi gerekirken davalı şirket tarafından diğer davalı bankaya ciro edildiğini ve söz konusu bonolara istinaden davalı banka tarafından aleyhine icra takibi başlatıldığını, söz konusu bonoların teminat amaçlı verildiğini ileri sürerek; bonoların geçersizliğinin tespiti ile borçlu olunmadığının tespitine karar verilmesini istemiştir.
 
 …
@@ -232,6 +262,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; ta
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 Sayılı Hukuk Muhakemeleri Kanunu’nun 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2023/2135 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/963540600)
 
 Davacı birleşen dava davalısı vekili, asıl dosyada, davacı ile aralarında araç alım satım ilişkisinin olduğunu, araç bedelinin 420.000 TL olarak kararlaştırıldığını, bedelin 89.250 TL’sinin dava dışı finansman şirketinden kredi temin edilerek ödendiğini, bakiye 240.000 TL için ise taraflar arasında rehin sözleşmesi yapılarak teminat altına alındığını, davalının borcunu ödememesi üzerine alacağın tahsili amacıyla başlatılan rehnin paraya çevrilmesi yoluyla takibe haksız itiraz edildiğini ileri sürerek vaki itirazın iptaline karar verilmesini istemiştir.
 
@@ -247,6 +279,8 @@ Maddesi gereğince tüketicinin yapmış olduğu işlemler nedeniyle kıymetli e
 Yerinde bulunmayan bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan mahkeme kararının gerekçesinin değiştirilerek ONANMASINA …
 
 ## Yargıtay 3. HD 2023/803 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/980629300)
 
 Davacı; bir konut projesi kapsamında dava dışı yüklenici şirketle 09.05.2018 tarihli Düzenleme Şeklinde Gayrimenkul Satış Vaadi ve İnşaat Yapım Sözleşmesi imzaladığını ve toplam 1.250.000 TL olan satış bedelinin 500.000 TL'sini peşin ödediğini, kalan 750.000 TL için 15.12.2018, 15.05.2019 ve 15.11.2019 vade tarihli 3 adet 250.000'er TL bedelli bono düzenlediğini, 15.05.2019 vade tarihli bononun davalıya ciro edildiğini, tüketici senedinin nama yazılı olmaması sebebiyle geçerli olmadığını ileri sürerek; 250.000 TL bedelli ve 15.05.2019 vade tarihli bononun geçersizliğinin tespiti ile iptaline ve davalıya borçlu olmadığının tespitine karar verilmesini talep etmiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 19. HD 2012/4157 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/807006100)
+
 Davalı vekili, davacı ile müvekkili arasında ticari ilişki olduğunu, bu sebeple dava konusu çekin boş olarak verildiğini, açığa atılı imzanın kötüye kullanıldığı hususunun davacı tarafça ispatlanması gerektiğini bildirerek davanın reddini savunmuştur.
 
 Mahkemece, toplanan delillere göre davacı tarafından imzalanarak boş olarak verilen çek karşılığı davacının kendisine patates teslim edilmediği iddiasına karşı davalı tarafından fatura ve sevk irsaliyelerinin sunulduğu, davacı tarafından verilen boş çek yaprağının anlaşmaya aykırı olarak doldurulduğunun kanıtlanamadığı gerekçesiyle davanın reddine ve davacının asıl alacağın % 40'ı kadar kötü niyet tazminatına mahkum edilmesine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
@@ -31,6 +33,8 @@ Dava hesap kesiminde kullanılmak üzere boş olarak verilen çekin anlaşmaya a
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2011/12321 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/809332800)
 
 Dava, bono nedeniyle borçlu olunmadığının tespiti istemine ilişkindir.
 
@@ -44,6 +48,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle hükmün davalı ... yararına BOZULMASI
 
 ## Yargıtay 19. HD 2011/9496 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/808483100)
+
 Davacı tarafından davalı aleyhine açılan bonodan dolayı borçlu bulunulmadığının tesbiti konulu davanın kabulü ile tazminat isteminin reddine ilişkin önceki hükmün taraf vekillerince temyizi üzerine Dairemizce yapılan temyiz incelemesi sonucunda “senet metnini talil eden davacının teminat iddiasının HUMK’nun 290. maddesi uyarınca yazılı delille kanıtlamakla yükümlü olduğu gözetilmeden ispat külfetinin tayininde yanılgıya düşülerek yazılı şekilde hüküm kurulmasının doğru olmadığı" gerekçesi ile hükmün bozulmasına karar verilmiştir.
 
 Mahkemece Dairemiz bozma kararına uyulduktan sonra yapılan yargılama neticesinde davacının dava konusu senedin teminat senedi olduğu yolundaki iddiasını yazılı delille kanıtlayamadığı, yemin teklif hakkını da kullanmadığı gerekçeleri ile davanın reddine karar verilmiş, hüküm taraf vekilleri ile karar başlığında ihbar edilen olarak gösterilen ... İlaç Paz.
@@ -56,6 +62,8 @@ SONUÇ : Yukarıda (1) nolu bentte açıklanan nedenlerle ... İlaç Paz. A.Ş�
 
 ## Yargıtay 12. HD 2010/30064 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/63312100)
+
 İİK'nun 50.maddesinin göndermesiyle uygulanması gereken HUMK'nun 22.maddesi gereğince kamu düzeni ile ilgili bulunmayan hallerde taraflar yetkili mahkemeyi (icra dairesini) sözleşmeyle belirleyebilirler. Bu itibarla alacaklının bonoda özel yetkili yer olarak gösterilen İnegöl'de takip yapması, genel yetkili yerde takip hakkı olan alacaklının tercihini bu şekilde kullanmasında usul ve yasaya uymayan bir durum yoktur.
 
 Diğer taraftan TTK'nun 690.maddesi yoluyla aynı yasanın 592. maddesi uyarınca tamamen doldurulmadan bono ihdası mümkündür. Borçlu ancak aradaki anlaşmaya aykırı olarak bono metninin sonradan doldurulduğunu yazılı delille ispat edebilir. O halde borçlu tarafından takip konusu senetler metninde yetkili mahkemenin "T.C. İnegöl" olarak anlaşmaya aykırı doldurulduğu hususunun yazılı delille ispatlanmadığından borçlunun yetki itirazının reddiyle diğer itirazlarının incelenerek oluşacak sonuca göre bir karar verilmesi gerekirken yazılı gerekçeyle yetki itirazının kabulü yonünde hüküm kurulması isabetsizdir.
@@ -64,11 +72,15 @@ SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararın
 
 ## Yargıtay 12. HD 2010/11326 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/64805300)
+
 TTK.nun 690. maddesi yollaması ile uygulanması gereken aynı yasanın 592. maddesi uyarınca tamamen doldurulmadan bono ihdası mümkündür. Borçlu ancak aradaki anlaşmaya aykırı olarak bono metninin sonradan doldurulduğunu yazılı delille ispat edebilir. O halde borçlu tarafından senet metninde yetkili mahkemenin “İSTANBUL” olarak ve tanzim tarihinin 30/01/2009 olarak anlaşmaya aykırı doldurulduğuna ilişkin iddiası yazılı delille ispatlanamadığından borçlunun yetki itirazının reddiyle diğer itirazlarının incelenerek oluşacak sonuca göre bir karar verilmesi gerekirken yetkili mahkeme yerinin ve tanzim tarihinin sonradan ilave edildiği ve sunulan senet fotokopilerinde bu hususların yer almamasının anlaşmaya aykırılık olduğu gerekçesiyle takibin iptali yönünde hüküm kurulması isabetsizdir.
 
 SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2009/25737 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/69059900)
 
 Somut olayda 06.04.2009 keşide tarihli 20.000,00- YTL bedelli iki adet çekte keşide yerinin Manavgat olarak keşide yeri bölümünde açıkça yazıldığı görülmektedir. Yine 06.04.2007 keşide tarihli 10.000,00- YTL bedelli çekte ise, borçlu keşidecinin adresinin Manavgat olarak yazılı olduğu görülmekte olup, yukarıda açıklanan yasa hükmü uyarınca bu çekte de keşide yerinin Manavgat olduğunun kabulü gerekir.
 
@@ -80,11 +92,15 @@ SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararın
 
 ## Yargıtay 12. HD 2008/13174 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/71651500)
+
 Takip dayanağı bononun, borçlu şirketin münferit temsilcisi ...tarafından şirket kaşesi üzerine ve açığa imza atılmak suretiyle düzenlendiği anlaşılmaktadır. T.T.K.’nun 688/7.maddesi gereğince bonodaki borçtan sorumlu olması için keşidecinin tek imzası yeterli olup, bonoda birden fazla imza olması halinde bu imzalardan birinin şirket temsilcisi olarak şirket adına ikinci imzanın da kendi adına atıldığının kabulü gerekeceğinden borçlu .... bu yöne ilişkin şikayetin reddine karar verilmesi gerekirken takibin iptali yönünde hüküm kurulması isabetsizdir.
 
 SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2008/6688 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/70536200)
 
 TTK.nun 688/7. maddesinde takip konusu belgenin kambiyo senedi niteliğini taşıması için (
 
@@ -98,6 +114,8 @@ SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararın
 
 ## Yargıtay 19. HD 2008/2897 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/888613400)
+
 Davalılar vekili, davanın reddi gerektiğini savunmuştur.
 
 Mahkemece, davacı tarafından düzenlenen ve lehdar hanesinin açık bulunması nedeniyle bono vasfını taşımayan senedin alacaklı hanesinin hangi tarihte doldurulduğu ve birleşen dava davalısınca senette yazılı hakkın meşru bir biçimde iktisap edilmiş bulunduğu yönünde delil getirememiş olmasına göre, 2005/97 esas sayılı dosya yönünden davanın kabulüne, davaya konu 01.03.2005 vade tarihli 9000 YTL bedelli bonodan dolayı davacının borçlu olmadığının tespitine, tazminat talebinin reddine, birleşen davanın kabulüne, takip ve davaya konu 01.03.2005 vadeli 9000 YTL bedelli bonodan dolayı davacının borçlu olmadığının tespitine, senedin davacıya iadesine, tazminat isteminin reddine karar verilmiş, hüküm davalılar vekilince temyiz edilmiştir.
@@ -109,6 +127,8 @@ TTK’nun 592.maddesi uyarınca açığa senet düzenlenmesi mümkündür. Böyl
 SONUÇ: Yukarıda açıklanan nedenlerle davalıların temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2007/3168 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/891394000)
 
 Davacı vekili, teminat olarak dava dışı ... ’a teminat olarak verilen dava konusu senedin davalı tarafından icra takibine konulduğunu, müvekkilinin senetten dolayı borcu bulunmadığını iddia ederek borçlu olmadıklarının tesbitini talep ve dava etmiştir.
 
@@ -234,6 +254,8 @@ Açık poliçeyi düzenleyen 6102 sayılı TTK m. 680 TTK m. 818/I-c yollamasıy
 
 ## Sakarya BAM 7. HD 2026/662 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204275300)
+
 İlk derece mahkemesince; "...1-Sübut bulmayan davanın REDDİNE, ..." şeklinde hüküm kurulmuştur.
 
 …
@@ -251,6 +273,8 @@ Dava menfi tespit talebine ilişkindir.
 6102 sayılı TTK'nın 778/2-f ve 680. maddeleri uyarınca açığa bono düzenlenmesi mümkündür. Senedin sonradan doldurulan bölümlerinin, aralarındaki anlaşmaya aykırı doldurulduğunu, senedi verenin yazılı bir delille ispat etmesi gerekmektedir. Yargıtay İBK. 24.3.1989 gün ve 1988/1 Esas, 1989/2 Karar, sayılı kararında "Uygulamada açığa imza olarak adlandırılan bu durumda senedin sözleşmeye aykırı doldurulduğunda borçlunun yazılı bir belge ile ispat etmesi gerekmektedir" demek sureti ile ispat yükü ve ispat şeklini açıklamıştır.
 
 ## İstanbul BAM 16. HD 2026/602 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203648700)
 
 Davalı vekili cevap dilekçesinde özetle; dava konusu senet üzerinde bu senetlerin teminat senedi olduğuna dair bir bilgi olmadığını, Lisans Sözleşmesinde de böyle bir kayıt bulunmadığını, icra takibinin iptalinin İcra Mahkemesinden istenebileceğini, takibin iptali talebinin reddinin gerektiğini, davacının kötü niyetli olduğunu, bu nedenle davanın reddi ile %20 kötü niyet tazminatı talep etmiştir.
 

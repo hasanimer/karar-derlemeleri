@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay İdare Dava Daireleri Kurulu 2023/1687 E., 2023/3149 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1052438200)
+
 …
 
 ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla …
@@ -35,6 +37,8 @@ Dava konusu Belediye Encümeni kararının imar para cezasına ilişkin kısmın
 
 ## Danıştay 6. D. 2021/4641 E., 2022/9394 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/860796800)
+
 Dava konusu taşınmaz hakkında 3194 sayılı Kanun'un Geçici 16. maddesine istinaden yapı kayıt belgesi düzenlendiği gerekçesiyle, dava konusu işlemlerin iptali yolunda verilen ... İdare Mahkemesinin … tarih, E:…, K:… sayılı kararının, dava konusu yapı için yapı kayıt belgesinin düzenlenmiş olmasının, söz konusu belgenin kayıt altına aldığı ruhsatsız veya ruhsat ve eklerine aykırı yapılar hakkında 3194 sayılı Kanun uyarınca tesis edilen yıkım ve idari para cezasına ilişkin işlemlerin hukuka aykırılığı sonucunu doğurmayacağı, bu nedenle İdare Mahkemesi tarafından uyuşmazlığın esasının incelenmesi suretiyle bir karar verilmesi gerektiği belirtilmek suretiyle, söz konusu kararının kaldırılarak dosyanın İdare Mahkemesine gönderilmesine dair … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararı üzerine, ...
 İdare Mahkemesinin … tarih ve E:…., K:… sayılı kararında; dava konusu yapıda ruhsata aykırı olarak yapılan kısımların açık ve somut bir şekilde ortaya konulmadığı gerekçesiyle davanın yıkıma ilişkin kısmının iptaline, her ne kadar bilirkişi raporunda dosyada mimari proje bulunmadığından dolayı ruhsata aykırı olarak yapılan imalatların hangi kısımları kapsadığının anlaşılmadığı belirtilmiş ise de, dava konusu yapının 2.962 m²'sinin ruhsatlı olduğu, toplam inşaat alanın ise 13.958 m² olduğunun bilirkişi raporuyla da tespit edilmiş olduğu, davalı idare tarafından verilen para cezasının ise toplam inşaat alanından ruhsat alınan kısmın çıkartılarak hesaplandığı, dolayısıyla 2.962 m² için ruhsat alınmasına rağmen bu kısmı aşarak yapılan 10.996 m² üzerinden temel para cezasının hesaplanmasının mevzuata uygun olduğu belirtilerek, 3194 sayılı Kanunun 42. maddesinin 2. fıkrasının (a) bendi uyarınca hesaplanan temel para cezası ile temel para cezasına aynı fıkranın (c) bendinin 5. ve 11. alt bentleri uyarınca artırım uygulanmasına ilişkin kısımları yönünden davanın reddine, taşınmazın bir kısmı ruhsatlı olduğundan temel para cezasına 3194 sayılı Kanun'un 42. maddesinin 2. fıkrasının (c)
 bendinin 8. alt bendi uyarınca artırım uygulanmasına ilişkin kısmın ise iptaline karar verilmiş, yine bu doğrultuda para cezasının tahsiline ilişkin düzenlenen dava konusu 1.286.766,60 TL bedelli tahakkuk fişinin 747.154,80 TL kısmı yönünden davanın reddine, tahakkuk fişinin 539.611,80 TL'lik kısmının ise iptaline karar verilmiştir.
@@ -48,6 +52,8 @@ Uyuşmazlıkta; Tekirdağ İli, Çerkezköy İlçesi, ... Mahallesi, … ada, �
 … Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen … tarih ve E:…, K:… sayılı kararın; 3194 sayılı İmar Kanunu'nun 32. maddesi uyarınca ruhsatsız yapılardan ruhsata bağlanma imkanı bulunan yapıların 30 gün içinde ruhsata bağlanmasına, ruhsata bağlanma imkanı bulunmayan kısımların yıkılmasına, yıkımın yapılmaması halinde yıkımın Belediye tarafından gerçekleştirilerek, yıkım masrafının yapı sahibinden tahsiline, ruhsatlı kısımda yapılan değişikliklerin tadilat ruhsatına bağlanmasına ilişkin kısmının ONANMASINA …
 
 ## Danıştay 6. D. 2019/18075 E., 2022/4074 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/763588000)
 
 …
 
@@ -73,6 +79,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2021/4079 E., 2022/3952 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/765134700)
+
 Davacının aynı taşınmaza yönelik olarak "imar kirliliğine neden olma" suçundan yargılandığı ceza davasında 10 ay hapis cezası ile cezalandırılmasına karar verildiği, dolayısıyla 3194 sayılı Kanun'un 7. fıkrasında yer alan aynı fiil nedeniyle mahkûm olanlara ödenen paraların faizsiz olarak iade edileceği hükmü uyarınca ayrıca idari para cezası tesisine olanak bulunmadığı gerekçesiyle dava konusu işlemin iptali yolunda ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararın Danıştay Altıncı Dairesinin 17/02/2020 tarih, E:2019/4506, K:2020/1770 sayılı kararıyla;
 3194 sayılı Kanun'un 42. maddesinin 7. fıkrası uyarınca idari para cezasına ilişkin tutarın davacıya iade edilebileceği açık ise de, tahsil edilen para cezasının iadesi istemiyle idareye yapılacak başvurunun reddedilmesi halinde ortaya çıkacak uyuşmazlıkta değerlendirilmesi gereken bu hususun dava konusu işlemin iptal edilmesine gerekçe olamayacağı, bu nedenle para cezasının diğer unsurları yönünden inceleme yapılarak karar verilmesi gerektiği gerekçesiyle bozulması üzerine, bozma kararına uyularak yapılan yargılama sonucu temyize konu kararda; dava dosyasındaki bilgi ve belgeler ile taşınmaza ilişkin mimari proje bir bütün olarak değerlendirildiğinde, söz konusu binanın çatısının bir kısmının ruhsatlı olduğu, davalı idarece imara aykırılıktan etkilenen alan hesaplanırken inşaatın taban alanı (çatının tamamı) üzerinden hesaplama gerçekleştirildiği, bu haliyle 4. sınıf B grubu olduğu belirlenen yapı için imara aykırılıktan etkilenen alanın çatı katının bir bölümünün mimari projede bulunması ve ruhsatlı olması nedeniyle fazla olarak hesaplandığı, söz konusu farklılığın temel cezayı etkileyen nitelikte olduğu ve hususun para cezasının tamamının iptalini gerektirdiği belirtilerek, dava
 konusu işlemin iptaline karar verilmiştir.
@@ -90,6 +98,8 @@ Olayda, her ne kadar İdare Mahkemesi tarafından ruhsata aykırı imalatın ger
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize konu ... İdare Mahkemesinin ... tarih ve E:...
 
 ## Danıştay 2. D. 2021/13298 E., 2021/5330 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/732260500)
 
 …
 
@@ -113,6 +123,8 @@ sayılı parselin ruhsatlı olduğu, …ve … numaralı parsellerin ise ruhsats
 
 ## Yargıtay HGK 2009/301 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16843700)
+
 Dosya içeriğinden davacı şirkete ait 776 ada 11 parsel sayılı taşınmaz üzerinde bulunan ve daha önce İşyeri Açma ve Çalışma Ruhsatı verilen binada davacının ruhsatsız olarak dış cephe ve güçlendirme çalışmaları yaptığı, binanın imar planında yolda kalması nedeniyle ruhsatlandırılmasının mümkün olmadığı gerekçesiyle 22.10.2007 tarihinde tutanak düzenlenerek binanın mühürlendiği ve 8.11.2007 günlü encümen kararı ile şirket müdürü davacı H.... A...... E.......na İmar Kanununun 42. maddesi hükmüne göre idari para cezası tahakkuk ettirilerek binanın yıktırılmasına karar verildiği, davacıların bunun üzerine binanın 1950 yılından önce yapılmış olması nedeniyle yasa gereğince ruhsatlı olduğunu öne sürerek Kocaeli İdare Mahkemesinde encümen kararının iptali için dava açtıkları ayrıca binanın yapım yılının tespiti ve sataşmanın giderilmesi istemiyle da görülen davayı açtıkları anlaşılmaktadır.
 
 …
@@ -120,6 +132,8 @@ Dosya içeriğinden davacı şirkete ait 776 ada 11 parsel sayılı taşınmaz �
 S O N U Ç : Davacılar vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Dairenin bozma kararında açıklanan nedenlerden dolayı HUMK.nun 429.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 12. CD 2025/1846 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1125936800)
 
 Bölge Adliye Mahkemesince, dosya üzerinden yapılan inceleme neticesinde; "Sanığın ... ilçesi ... mahallesi birinci derece doğal sit alanı içerisinde bulunan taşınmazla ilgili olarak ...
 Belediyesi'den aldığı ruhsata dayanarak yapı inşaa ettiği ancak ilgili belediye tarafından Kocaeli TVKBK izin alınmadığından birinci derece doğal sit alanına inşaat yapmaktan dolayı sanık hakkında ilgili kurum tarafından suç duyurusunda bulunulduğu, ilk derece mahkemesince yapılan yargılama neticesinde sanığın 2863 sayılı yasanın 65/1 maddesi uyarınca cezalandırılmasına karar verilmiş ise de; sanığın aşamalardaki, söz konusu taşınmazı 4-5 yıl önce satın alıp ve yapı ruhsatı doğrultusunda katılı ev yaptığına, söz konusu taşınmazın sit alanında kaldığını bilmesinin mümkün olmadığına yönelik istikrarlı savunması ve dahi suça konu parsel üzerine yapı yapılması için ilgili belediyeden 09/03/206 tarihli ve 2016/086 sayı ile imar durumu alındığı, yine imar durumu sonrasında yapı projeleri yapılarak ilgili belediyeden 08/08/2017 tarihli ve 207/118 sayısı ile yapı ruhsatı alındığı, yapı ruhsatından sonra ise 20/07/2018 tarihli ve 2018/153 sayısı ile yapı kullanım izin belgesi (iskan) alındığı ayrıca bilirkişi raporuna göre söz konusu yapının ilgili belediye tarafından verilen ruhsata uygun olduğunun bildirilmesi karşısında Yargıtay 12 CD'nin 06/05/2015 tarihli ve 2014/11597 E. , 2015/7597

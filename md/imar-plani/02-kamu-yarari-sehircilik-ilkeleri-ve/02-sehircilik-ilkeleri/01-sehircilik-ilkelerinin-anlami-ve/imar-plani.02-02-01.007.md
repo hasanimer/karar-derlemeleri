@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2019/150 E., 2022/8271 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/872432100)
+
 …
 
 ...
@@ -42,6 +44,8 @@ Davacı … Odası (… Şubesi) tarafından, dava konusu yolun uzun mesafeli, g
 Dava konusu 1/5000 ölçekli nazım ve 1/1000 ölçekli uygulama imar planı değişikliklerinin yukarıda özetlenen gerekçe ile … ada, … parsel sayılı taşınmaza ilişkin kısmının iptaline …
 
 ## Danıştay 6. D. 2019/1723 E., 2022/8087 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/853031500)
 
 …
 
@@ -69,6 +73,8 @@ Davacının temyiz isteminin kararın …Büyükşehir Belediye Başkanlığın�
 
 ## Danıştay 6. D. 2020/5265 E., 2022/8074 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/855164900)
+
 …
 
 …
@@ -88,6 +94,8 @@ Bu itibarla, davacının dava konusu imar planlarına temel itirazının taşın
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…
 
 ## Danıştay 6. D. 2018/8893 E., 2022/7813 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/852782300)
 
 …
 
@@ -110,6 +118,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2019/1089 E., 2022/7522 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/846885600)
+
 …
 
 …
@@ -126,6 +136,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2019/18362 E., 2022/7506 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/846557500)
+
 Düzeltilmesi istenilen kararın usul ve yasaya uygun olduğu, davalı ve davalı yanında müdahilin kararın düzeltilmesi istemlerinin reddi gerektiği savunulmaktadır.
 
 …
@@ -135,6 +147,8 @@ Bu durumda, dava konusu imar planı değişiklikleri ile getirilen işlev ve yo�
 Açıklanan nedenlerle, 2577 sayılı Kanunun 49. maddesine uygun bulunan davalının ve davalı yanında müdahilin temyiz istemlerinin kabulü ile dava konusu işlemin iptali yolunda ... İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararın BOZULMASINA …
 
 ## Danıştay 6. D. 2022/4819 E., 2022/7343 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/807252600)
 
 …
 
@@ -154,6 +168,8 @@ Dava konusu işlemin, 1/100.000 ölçekli 2038 yılı Ankara Çevre Düzeni Plan
 
 ## Danıştay 6. D. 2019/1023 E., 2022/6858 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/825368300)
+
 …
 
 .... İdare Mahkemesince verilen ...tarih ve E:..., K:...sayılı kararda; dava dosyasında mevcut bilgi ve belgeler ile plan pafta ve lejantların birlikte değerlendirilmesinden, dava konusu 1/5000 ölçekli nazım imar planının üst ölçekli planda belirlenen arazi kullanım kararı ile uyumlu olduğu, şehircilik ilkeleri, planlama esasları, kamu yararı ve mevzuata aykırılık bulunmadığı; taşınmaz ve çevresinde yapılan inceleme sonucu düzenlenen etüd raporunda taşınmazın sulu mutlak tarım arazisi olarak tespit edilmesi nedeniyle tarım dışı kullanım talebiyle ilgili görüş talebinin uygun bulunmamasına ilişkin Adana İl Gıda Tarım ve Hayvancılık Müdürlüğünün ...tarih, ...sayılı işlemi yönünden de hukuka aykırılık bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
@@ -172,6 +188,8 @@ Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun ...tarih ve ...
 
 ## Danıştay 6. D. 2018/5309 E., 2022/6654 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/818396400)
+
 …
 
 …
@@ -189,6 +207,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2021/5089 E., 2022/6285 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/808365700)
+
 Usul ve hukuka aykırı olduğu ileri sürülen temyize konu kararın bozulması gerektiği ileri sürülmektedir.
 
 …
@@ -200,6 +220,8 @@ Belirtilen hükme göre, sahil şeridi uygulaması, deniz ve tabii göl kıyıla
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…
 
 ## Danıştay 6. D. 2019/16528 E., 2022/6049 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/808143300)
 
 …
 
@@ -216,6 +238,8 @@ Bu itibarla, taşınmaza getirilen ticaret alanı işlevi ile "E:... hmaks:serbe
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi .... İdari Dava Dairesinin .... tarih ve E:...
 
 ## Danıştay 6. D. 2022/166 E., 2022/5138 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/767226500)
 
 Danıştay Altıncı Dairesinin 05/06/2017 tarih ve E:2013/4348, K:2017/4494 sayılı bozma kararına uyularak dosyanın ve yerinde yaptırılan keşif ve bilirkişi incelemesi sonucu düzenlenen raporun birlikte değerlendirilmesinden, 1/5000 ölçekli nazım imar planında taşınmazın da bir kısmının içinde kaldığı yol alanı için belirlenen 12 metrelik genişliğin, alandaki yapılaşma baskısını arttıracağı ve tarımsal faaliyetlerin sürdürülmesine katkı sağlamayacağı, yol için belirlenen genişliğin şehircilik ilkelerine, planlama esaslarına ve kamu yararına uygun olmadığı anlaşıldığından 1/5000 ölçekli nazım imar planının uyuşmazlığa konu taşınmaza ilişkin kısmında ve bu işleme dayanılarak tesis edilen dava konusu kamulaştırma işleminde hukuka uyarlık bulunmadığı sonucuna varılarak dava konusu işlemlerin iptaline karar verilmiştir.
 

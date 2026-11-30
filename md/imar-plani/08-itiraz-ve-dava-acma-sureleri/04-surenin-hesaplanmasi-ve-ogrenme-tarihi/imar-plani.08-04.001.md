@@ -54,6 +54,8 @@ Davanın reddine ilişkin İdare Mahkemesi kararına yönelik yapılan istinaf b
 
 ## Danıştay 6. D. 2024/6031 E., 2024/7386 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188470100)
+
 Ankara ili, Polatlı ilçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmazı kapsayan alanda 3194 sayılı İmar Kanununun 18. maddesi uyarınca parselasyon işlemi yapılmasına ilişkin Polatlı Belediye Encümeninin ... tarih ve ... sayılı kararına karşı yapılan itirazın reddine yönelik tesis edilen ... tarih ve ... sayılı kararın iptali istemiyle açılan davada, davanın süre aşımı nedeniyle reddi yolundaki ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararına karşı yapılan istinaf başvurusunun gerekçeli olarak reddine dair ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen ... tarih ve E:..., K:... sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
 
 …
@@ -65,6 +67,8 @@ Uyuşmazlıkta, askı işleminden önce parselasyon işleminin tebliğ edildiği
 ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen ... tarih ve E:..., K:... sayılı karar ve dayandığı gerekçe hukuk ve usule uygun olup bozulmasını gerektirecek bir sebep bulunmadığından, anılan kararın ONANMASINA …
 
 ## Danıştay 6. D. 2024/3909 E., 2024/5487 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109184900)
 
 …
 
@@ -85,6 +89,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2023/8149 E., 2024/5177 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1106404800)
+
 …
 
 ... İdare Mahkemesinin......tarih ve E:... K:... sayılı kararında; uyuşmazlık konusu 1/5000 ölçekli nazım imar planı değişikliğinin 11/01/2021 - 09/02/2021 tarihleri arasında askıya çıkarıldığı, son ilan tarihini izleyen günden itibaren 60 gün içinde açılması gerekirken, bu süre geçirildikten çok sonra, taşınmazı kapsayan alanda yapılan 1/1000 ölçekli uygulama imar planının iptali istemiyle açılan davada sunulan savunma dilekçesiyle 1/5000 ölçekli plan değişikliğinden haberdar olunduğu ileri sürülerek 07/09/2022 tarihinde açılan davanın esasının süre aşımı nedeniyle incelenme olanağının bulunmadığı gerekçesiyle reddine karar verilmiştir.
@@ -102,6 +108,8 @@ Temyize konu kararın usul ve hukuka aykırı olduğu iddiasıyla bozulması ger
 Davanın yukarıda özetlenen gerekçeyle süre aşımı nedeniyle reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2023/8144 E., 2024/5157 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107622800)
 
 …
 
@@ -121,6 +129,8 @@ Davanın yukarıda özetlenen gerekçeyle süre aşımı nedeniyle reddine iliş
 
 ## Danıştay 6. D. 2023/3803 E., 2024/3611 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1086182600)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; 14/10/2020-15/11/2020 tarihleri arasında ilan edilen parselasyon işlemine karşı davacı tarafından İdari Yargılama Usulü Kanunu'nun 11. maddesi uyarınca ''taşınmazının ... ada, ... parsel sayılı taşınmaza taşınması işleminin geri alınması ve talebi doğrultusunda değiştirilmesi" istemiyle 18/11/2020 tarihinde Yenimahalle Belediye Başkanlığına yapılan başvurunun cevap verilmeyerek 16/01/2021 tarihinde reddedildiği, dava açma süresinin işlemeye başladığı 16/11/2020 tarihinden itibaren geriye kalan 58 günlük süre içerisinde en geç 18/03/2021 tarihinde davanın açılması gerektiği, öte yandan davacının 18/11/2020 tarihli başvurusunun askı süresi içerisinde olduğu kabul edilse dahi, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 11. maddesi uyarınca başvurusuna idarece verilen cevaba göre kalan süre içerisinde açılması gerekirken, davacı tarafından dava açma süresini canlandırmayacağı açık olan 09/02/2022 tarihli başvurunun reddi üzerine dava açma süresi geçirildikten sonra 31/08/2022 tarihinde açılan davanın süre aşımı nedeniyle incelenemeyeceği gerekçesiyle reddine karar verilmiştir.
@@ -139,6 +149,8 @@ Davanın yukarıda özetlenen gerekçeyle süre aşımı nedeniyle reddine iliş
 
 ## Danıştay 6. D. 2022/7652 E., 2024/1331 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1059517800)
+
 …
 
 … İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararda; yerinde yaptırılan keşif ve bilirkişi incelemesi üzerine düzenlenen rapor ile dosyadaki bilgi ve belgelerin birlikte değerlendirilmesinden, dava konusu edilen parselasyon işlemi yönünden; dayanağı 1/1000 ölçekli uygulama imar planına uygun olduğu, düzenleme sınırı belirlenirken arazi kullanım kararları ve imar yollarının esas alındığı, dağıtım cetvelleri incelendiğinde, idare adına ihdas edilen kadastral yol bulunmadığı, kök parsel ile eşdeğer yerden tahsis yapıldığı, bu nedenle parselasyon işleminin hukuka uygun olduğu, 1/5000 ölçekli nazım ve 1/1000 ölçekli uygulama imar planları yönünden; konut alanı kararının kademeli birliktelik ilkesi uyarınca üst ölçekli 1/100.000 çevre düzeni planı ile 1/25000 ölçekli nazım imar planı kararına uygun olduğu, önceki plan kararının devam ettirildiği, teknik ve sosyal donatı alanına olumsuz bir etkisi bulunmadığı, bu nedenle planlama esaslarına, şehircilik ilkelerine ve kamu yararına uygun olduğu sonucuna ulaşılarak dava konusu işlemlerde hukuka aykırılık bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
@@ -152,6 +164,8 @@ Yine yerleşik Danıştay içtihatlarına göre, genel düzenleyici işlem nitel
 Temyize konu … Bölge İdare Mahkemesi … İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2018/9010 E., 2022/6001 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/807650800)
 
 …
 
@@ -175,6 +189,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay İdare Dava Daireleri Kurulu 2022/47 E., 2022/1665 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/802563200)
+
 …
 
 ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla …
@@ -197,6 +213,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin ... İdare Mahkemesi 
 
 ## Danıştay İdare Dava Daireleri Kurulu 2022/153 E., 2022/1358 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/799398400)
+
 …
 
 .... İdare Mahkemesinin ...tarih ve E:..., K:...sayılı kararıyla …
@@ -210,6 +228,8 @@ Bireysel işlem özelliği taşıdığından, parselasyonun davacıya tebliğ ed
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin İdare Mahkemesi kararına yönelik yapılan istinaf başvurusunun yukarıda belirtilen gerekçe ile reddi yolundaki ...Bölge İdare Mahkemesi .... İdari Dava Dairesinin temyize konu ...tarih ve E:..., K:...sayılı ısrar kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2019/12560 E., 2021/10700 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/743795900)
 
 …
 
@@ -230,6 +250,8 @@ açıldığı anlaşılmaktadır.
 2\. ... İdare Mahkemesince verilen .. tarihli, E:..., K:... sayılı kararın BOZULMASINA …
 
 ## Danıştay 6. D. 2010/12920 E., 2011/2120 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/45485700)
 
 …
 

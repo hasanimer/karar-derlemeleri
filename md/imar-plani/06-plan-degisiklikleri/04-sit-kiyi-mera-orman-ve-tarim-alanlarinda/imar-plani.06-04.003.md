@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2019/12045 E., 2025/3758 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191416700)
+
 Çevre, Şehircilik ve İklim Değişikliği Bakanlığı tarafından 10/10/2018 tarihinde onaylanan İzmir-Manisa Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planının aşağıda ayrıntısı yazılı nedenlerle iptali istenilmektedir.
 
 …
@@ -42,6 +44,8 @@ kullanım kararları çevre düzeni planının arazi kullanım kararlarıyla çe
 Dava konusu planın diğer kısımlarına yönelik DAVANIN REDDİNE …
 
 ## Danıştay 6. D. 2022/7479 E., 2025/3757 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187727200)
 
 Muğla İli, Bodrum İlçesi, ... Mahallesi, ... ada, ... ve ... parsel sayılı taşınmazların ön tarafında deniz cephesinde ruhsatsız dolgu yapıldığından bahisle 3194 sayılı İmar Kanunu'nun 32. maddesi uyarınca yapının mühürlenmesine ilişkin 11/06/2019 tarihli yapı tatil tutanağının, aynı Kanunun 42. maddesinin 2. fıkrasının (a) bendi ve Kıyı Kanunu'nun 15. maddesi uyarınca 340.926,62-TL idari para cezası verilmesine ilişkin... tarih ve...sayılı Bodrum Belediye Encümeni kararının ve 3194 sayılı Kanunun 32. maddesi uyarınca ruhsatsız yapının yıktırılmasına ilişkin... tarih ve ... sayılı Bodrum Belediye Encümeni kararının iptali ve ödenen 255.694,96-TL para cezasının faiziyle birlikte iadesine karar verilmesi istenilmiştir.
 
@@ -69,6 +73,8 @@ Yukarıda özetlenen gerekçeyle... tarih ve...sayılı belediye encümeni karar
 
 ## Danıştay 6. D. 2021/8683 E., 2025/3501 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188037200)
+
 Şanlıurfa İli, Eyyübiye İlçesi, ... Mahallesi, ... ada ..., ..., ... parsel, ... ada ..., ..., ..., ..., ..., ... parsel, ... ada ... parsel, ... ada ..., ..., ..., ... parsel, ... ada..., ..., ..., ..., ... parsel sayılı taşınmazları kapsayan alanda Cazibe Merkezi Destek Programı kapsamında desteklenmesi hedeflenen Balıklıgöl-Hz. Eyyüp Peygamber Makamı Arası Kültür Yolu Projesi kapsamında hazırlanmış olan 1/5000 ölçekli koruma amaçlı revizyon nazım imar planı ile 1/1000 ölçekli koruma amaçlı revizyon uygulama imar planının onayına dair Şanlıurfa Belediye Meclisinin ... tarih ve ... sayılı kararının iptali istenilmiştir.
 
 …
@@ -88,6 +94,8 @@ Kentsel işlevler arasında var olan ya da sağlanabilecek olanaklar ölçüsün
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi...İdari Dava Dairesinin... tarih ve E:...
 
 ## Danıştay 13. D. 2025/1842 E., 2025/3025 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199981600)
 
 Maden ve Petrol İşleri Genel Müdürlüğünce (MAPEG) 08/11/2017 tarihinde gerçekleştirilen Antalya ili hudutlarında bulunan ER: ... sayılı II. Grup maden sahası ihalesi üzerinde bırakılan davacı şirket tarafından söz konusu maden sahasında madencilik faaliyeti yapılamayacağının anlaşıldığından bahisle ihale bedelinin (535.000,00-TL), işletme ruhsat bedelinin (25.096,00-TL) ve işletme ruhsat taban bedelinin (12.548,00-TL) ödeme tarihinden itibaren işleyecek avans faiziyle birlikte iadesi istemiyle yapılan başvurunun reddine ilişkin ... tarih ve ... sayılı MAPEG işleminin iptali istenilmiştir.
 
@@ -114,6 +122,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin İdare Mahkemesi kara
 
 ## Danıştay 6. D. 2025/1238 E., 2025/2987 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183091400)
+
 Devlet Ormanı niteliğinde bulunan Mersin ili, Yenişehir ilçesi, ... Mahallesi, ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ... parsel sayılı taşınmazlar ile Mersin İli, Mezitli İlçesi, ... Mahallesi ..., ... ve ... parsel sayılı taşınmazları kapsayan alanda Yenişehir Belediye Meclisinin ... tarih ve ... sayılı kararı ile kabul edilen Yenişehir III.
 
 …
@@ -135,6 +145,8 @@ Yukarıdaki hükümler uyarınca, orman alanlarının, orman alanı dışında b
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile mahkeme kararının kaldırılmasına ve davanın süre aşımı nedeni ile reddine dair temyize konu ... Bölge İdare Mahkemesi ...İdari Dava Dairesinin ... tarih ve E: ...
 
 ## Danıştay 6. D. 2024/4088 E., 2025/2823 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183279200)
 
 …
 
@@ -171,6 +183,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen ... tarih ve E:..., K:...sayılı karar ve dayandığı gerekçe hukuk ve usule uygun olup bozulmasını gerektirecek bir sebep bulunmadığından, anılan kararın ONANMASINA …
 
 ## Danıştay 6. D. 2021/9621 E., 2025/2572 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163925800)
 
 Özelleştirme Yüksek Kurulunun ... tarih ve ... sayılı kararının süresinin dolduğu, 20.08.2020 tarihli 2836 sayılı Cumhurbaşkanlığı kararı ile onaylanan çevre düzeni ve imar planlarına askı süresi içinde yapılan itirazların yasal süresi içerisinde değerledirilmediği, 245 gün sonra değerlendirilerek itirazların kısmen kabul kısmen reddedillerek alınan 22.04.2021 tarihli, 3905 sayılı Cumhurbaşkanı kararının Mekansal Planlar Yapım Yönetmeliğinin 33. maddesinin 5. fıkrasına aykırı olduğu, dava konusu parsellerin doğal ve arkeolojik sit alanında olmasına rağmen özelleştirme kapsamına alındığı, mera vasfında olan taşınmazların yapılaşmaya açılamayacağı, uyuşmazlık konusu imar planı değişikliklerinde nüfus projeksiyonlarının bulunmadığı, ilavesi olan imar planlarındaki yol şemasına aykırı yol kullanımı getirildiği, plan yapım yeterliği ve karnesi bulunmayan ... Müteahhitlik Anonim Şirketi tarafından hazırlandığı bu nedenlerle iptali gerektiği ileri sürülmektedir.
 

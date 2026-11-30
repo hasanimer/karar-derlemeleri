@@ -42,6 +42,8 @@ Dava konusu imar planlarının diğer kısımlarına yönelik plan kararları y�
 
 ## Danıştay 6. D. 2024/4088 E., 2025/2823 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183279200)
+
 …
 
 ... arihli, ... sayılı Çevre Şehircilik ve İklim Değişikliği Bakanlığı işlemi ile onaylanan Ankara ili, Etimesgut ilçesi, ... Mahallesi ... ada ... ve ... sayılı parseller ile ... Mahallesi ... ada ... parsel sayılı taşınmazlara ilişkin 1/10.000 ölçekli koruma amaçlı nazım imar planı değişikliği ile 1/1.000 ölçekli koruma amaçlı uygulama imar planının iptali istenilmiştir.
@@ -64,6 +66,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 13. D. 2024/2596 E., 2025/1842 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1176531800)
+
 Kadıköy Belediye Meclis üyesi olduğu, aynı zamanda Yat Limanıyla aynı mahallede ikamet eden, Kalamış Marina ve Kalamış Parkı etrafında oturan, bölgede yapılacak her türlü işletme, büyütme işlemleri ile inşaat faaliyetlerinin, deniz ve karanın genel olarak doğanın tahrip edilmesinden doğrudan etkilenecek, hukuki menfaati ve dava ehliyeti bulunan kişilerden biri olduğu, maddi ve manevi olarak etkilendikleri ve zararlarının oluştuğu, ihalenin şehircilik ilkelerine, kamu yararına ve hukuka aykırı olduğu, Yat Limanının 1. derece doğal sit alanı olan Fenerbahçe Yarımadasının komşuluğunda ve kıyı kenar çizgisi ile deniz arasında kaldığı, koruma amaçlı imar planına ilişkin Özelleştirme Yüksek Kurulu (Kurul) kararlarının kıyı yapılaşma ve koruma ölçülerine aykırı olarak komşu sit planı ile birlikte ve bütünleşik bir yaklaşım içerisinde hazırlanmadığı, koruma ilkelerinin ihlal edildiği, koruma amaçlı imar planı değişikliklerine ilişkin ... tarih ve ... sayılı Kurul kararının 1/1000 alt ölçekli koruma amaçlı imar planı ve 1/5000 ölçekli koruma amaçlı nazım imar planından önce askıya çıkarıldığı, meri imar planı hükümlerine uyulmadan ihaleye çıkıldığı, özelleştirme işlemine dayanak herhangi
 bir imar planının askıya çıkarılmadığı, araziye ilişkin yeni kullanım kararları alınmadığı, kıyı siluetinin bozulacağı, ekolojik dengenin bozulacağı, inşaat yoğunluğu ile ilave gündüz nüfusu ve taşıt yoğunluğu oluşacağı, bölgenin karakteristik dokusunun bozulacağı, Çevresel Etki Değerledirme (ÇED) Raporu alınmadığı, imar planıyla Yat Limanının toplam alanının 100.00 m2 artırıldığı, 15.000 m2'ye yakın yeni bir alanın inşaata açıldığı, daha başka değişikliklikler de yapıldığı, bunların ihalenin ne denli kamu yararına saldırı niteliğinde olduğunu gösterdiği, İstanbul'da halihazırda 7 marina bulunduğu, yeni bir marina ihtiyacının olmadığı, kıyıların ne bir kişinin ne bir topluluğun olmaması gerektiği, halkın kıyıdan yararlanma hakkının engellendiği, uzun süreli kiraya verme yoluyla kıyı üzerinde adeta özel mülkiyet tesis edildiği, ihale sonuçlanana kadar kamuoyuyla hiçbir bilgi paylaşılmadığı, ihale sürecinin şeffaf yürütülmediği, ihale ilanının kanuna aykırı olduğu ileri sürülmüştür.
 
@@ -77,6 +81,8 @@ Bu durumda, davacılar tarafından ihalenin şehircilik ilkelerine, kamu yararı
 yeni bir marina inşaatına ilişkin olmadığı, amacın Yat Limanının alt yapı ve üst yapı yatırımlarının yapılması, teknik ve hukuki sorunlarına çözüm üretilmesi olduğu, söz konusu hususların aktarılan 17/03/2015 tarih ve 2015/13 sayılı Kurul kararının iptali istemiyle Danıştay Altıncı Dairesinin 2015/6635, 2015/6581 ve 2015/4305 sayılı esaslarına kayden açılan davalar, 25/08/2017 tarih ve 4786 sayılı Kültür ve Turizm Bakanlığı İstanbul V Numaralı Kültür ve Tabiat Varlıklarını Koruma Bölge Kurulu kararının iptali istemiyle açılan Danıştay Altıncı Dairesinin 2018/8857 sayılı esasına kayden açılan dava, ... tarih ve ... sayılı Kurul kararı ile "Fenerbahçe-Kalamış Yat Limanı"nın 4046 sayılı Kanun uyarınca 36 (otuzaltı) yıl süreyle "İşletme Hakkının Verilmesi" yöntemiyle özelleştirilmesine ilişkin ihale ilanının iptali istemiyle Dairemizin 2017/2971 sayılı esasına kayden açılan dava ve diğer davalarda da iddia konusu olduğu ve bu hususların değerlendirilerek davaların reddine karar verildiği ve kararların temyiz incelemesinden geçerek kesinleştikleri anlaşılmıştır.
 
 ## Danıştay 6. D. 2021/218 E., 2025/832 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187624800)
 
 Kentsel dönüşüm ve gelişim proje alanı ilan edilen ve büyük ölçüde boş olan bölgede dönüştürülmesi gereken yapıların bulunmadığı, dönüşüm ihtiyacı olmayan, eskimeyen veya işlevini yitirmeyen, çöküntü hale gelmeyen alanlarda kentsel dönüşüm alanı ilan edilemeyeceği, kentsel dönüşüm ve gelişim proje alanı ilanı için 5393 sayılı Belediye Kanunun 73. maddesinde öngörülen koşulların oluşmadığı, dava konusu işlemin mevzuata, şehircilik ilkelerine, planlama esaslarına ve kamu yararına aykırı olduğu, işlemin iptali gerektiği ileri sürülmektedir.
 
@@ -106,6 +112,8 @@ Dava konusu işlemin 1 numaralı plan notu bakımından iptali, diğer kısımla
 
 ## Danıştay 6. D. 2024/4230 E., 2024/6214 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108484300)
+
 Temyize konu kararda; yerinde yaptırılan keşif ve bilirkişi incelemesi sonucunda düzenlenen rapor ile dosyada yer alan bilgi ve belgelerin birlikte değerlendirilmesinden, dava konusu yapıya ait arşiv ve dava dosyasındaki bilgi ve belgeler ile uydu fotoğrafları incelendiğinde, yapıda sanat tarihi açısından önem arz eden geleneksel mimariye ait tarihi özelliğinin, estetik değerin, süslemenin veya süsleme elemanlarının görülmediği, ayakta kalan antik dönem yapıları ile daha geç dönemde yapılmış ... özelindeki tescilli olan kültür varlığı niteliğindeki yapıların cephelerindeki mimari görünümün taklit edilerek uygulama yapıldığı anlaşıldığından, parselde yer alan yapının geleneksel yapı olarak belirlenmesine ilişkin dava konusu ... Antik Kenti 1/1000 ölçekli koruma amaçlı revizyon uygulama imar planında hukuka ve mevzuata uyarlık bulunmadığı sonucuna varılmıştır.
 
 …
@@ -121,6 +129,8 @@ Bu kapsamda inceleme yapıldığında, bilirkişi raporunda, davaya konu yapıda
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize konu ... İdare Mahkemesinin ... tarih ve E:...
 
 ## Danıştay 13. D. 2023/2718 E., 2024/4999 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1136885400)
 
 Öncelikle adli yargıda dava açıldığı ve davanın görev yönünden reddine karar verilmesi üzerine 30 günlük süre içerisinde bakılan davanın açıldığı, İhale Şartnamesi ve Tanıtım Dokümanı'nda taşınmazın niteliği, imar durumu gibi değerini etkileyen tüm hususların açıklandığı, taşınmazın konut alanında bulunduğunun belirtildiği, turizm yatırımları olan bir şirket olduğundan taşınmazı da bu alanda yatırım yapmak amacıyla satın almak istenildiği, ihalenin üzerinde kaldığı, ancak imar planına karşı açılan davalarda verilen kararlar sonucunda söz konusu alanın plansız yer haline geldiği, imar durumunun turizm yatırımı yapmaya uygun olması değerlendirilerek ihalede yüksek bir bedel teklifinde bulunulduğu, ancak sözleşme imzalanarak devir gerçekleşmeden önce imar planına karşı açılan davada imar planlarının esastan iptaline karar verildiği, yargı kararı gereği imar planının aynı nitelikte yeniden yapılmasının imkansız hale geldiği, bu durumun ihale koşullarında esaslı bir değişiklik oluşturduğu ve tamamen kendisi dışında gerçekleşen bu hukuki duruma katlanmasının beklenemeyeceği, idari işlemlerin hukuka uygunluk karinesinden yararlandığı, ihaleye mevcut imar planları hukuka uygun kabul
 edilerek teklif verildiği, davanın varlığından haberdar olunmasının kesinlikle bu davaların sonucunda ortaya çıkacak olumsuz sonuçların kabul edileceği anlamına gelmediği, aksine davaya müdahil olunmasının imar durumunun korunmasına yönelik çaba gösterilmesi ve taşınmazı satın alma konusundaki irade ve iyi niyeti gösterdiği, ayrıca davalı idarece şartnameye, imar planlarına karşı açılmış/açılacak davaların hukuki sonuçlarının kendilerini bağlamayacağına dair bir hüküm ekleyebilecek olduğu, hiçbir basiretli tacirin imar durumunun olumsuz şekilde sonuçlanacağını bile bile teklif vermeyeceği, hayatın olağan akışına aykırı olduğu, elbette davanın lehe sonuçlanacağına bir garanti verilemeyeceği, ancak olumsuz sonuçlanan bir davanın sonuçlarının da görmezden gelinemeyeceği, ihalenin iptal edilerek yeni koşullara ve taşınmazın yeni imar durumuna göre tekrarlanması gerekirken, sözleşme imzalamaya zorlanmasının haklı bir yasal dayanağı ve nedeni olmadığı, haksız şekilde bir yaptırıma maruz kaldığı, kamu yararı bulunmadığı ileri sürülmektedir.
@@ -139,6 +149,8 @@ Tepesi'nin güneyindeki alanların, dava konusu çevre düzeni planında turizm 
 Beldesine ait sit alanları hariç 3038 hektar büyüklüğündeki alanı kapsayan revizyon+ilave 1/5000 ölçekli nazım imar planı ve 1/1000 ölçekli uygulama imar planlarının imar mevzuatına, planlama tekniklerine, şehircilik ilkelerine ve kamu yararına uygun olmadığı" gerekçesiyle söz konusu işlemlerin iptaline karar verildiği, anılan karara karşı yapılan temyiz başvurusu üzerine Danıştay Altıncı Dairesinin 12/10/2023 tarih ve E:2022/9183, K:2023/7402 sayılı kararıyla, "... Dava konusu planlama alanının 28/05/2009 tarih ve 27241 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Bakanlar Kurulu Kararı ile “..., ... ...-...
 
 ## Danıştay 6. D. 2020/4502 E., 2024/1676 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1057648800)
 
 Çevre ve Şehircilik Bakanlığının … tarih ve … sayılı olur'u ile onaylanan NİP -…, UİP-…
 

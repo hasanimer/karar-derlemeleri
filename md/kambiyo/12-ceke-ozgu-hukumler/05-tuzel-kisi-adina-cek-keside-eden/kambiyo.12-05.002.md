@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2024/1721 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1124424100)
+
 Davacı vekili dava dilekçesinde; müvekkili şirketin sigorta poliçesi tanzim ettiği müşterisi olan Sarılar İnşaattan aldığı çekin rızası hilafına elinden çıktığını, çekin iptali davasında ödeme yasağı konulduğunu, müvekkilinden çeki aldığı iddia edilen çekte ciranta olarak görünen ... Oto Kiralama İnşaat Ltd.Şti'ne (...
 
 …
@@ -37,6 +39,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile ç
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2023/5555 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/963268100)
 
 Davacı vekili dava dilekçesinde; müvekkili şirket merkezinden çalınan çeklerden biri olan davaya konu çekin davalı şirket tarafından bankaya ibraz edildiğini, çekteki ciro imzasının müvekkili şirket yetkilisine ait olmadığını ileri sürerek müvekkili şirketin söz konusu çekin haklı ve yetkili hamili sıfatıyla alacaklı olduğunun tespitine ve çekin istirdadına karar verilmesini talep etmiştir.
 
@@ -58,6 +62,8 @@ Mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 12. HD 2023/5427 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009507100)
+
 Borçluya ödeme emrinin 09.09.2019 tarihinde tebliğ edildiği, yasal beş günlük sürenin son günü olan 14.09.2019 tarihinin Cumartesi gününe denk geldiği anlaşılmakla 16.09.2019 tarihinde yapılan imzaya itirazın süresinde olduğu, alacaklı tarafça sunulan 05.06.2018, 11.06.2018 ve 04.03.2019 tarihli çek bordroları borçlu şirket yetkilisinin imzasını taşımadığından çeklerin ileri tarihli düzenlendiği iddiasının ispatlanamadığı, 29.07.2021 tarihli Adli Tıp Kurumu raporu ile takibe konu çeklerde atılı keşideci imzaları ile anılan tarihlerdeki borçlu şirket yetkilileri ... ve ...'in mukayese imzaları arasında ilgi ve irtibat tespit edilemediğinin tespit edildiği, İİK'nın 170/3 maddesi gereği imzaya itirazın kabulü halinde takibin durdurulmasına karar verilmesi gerektiği, takibe konu çeklerde alacaklı lehdar, borçlunun ise keşideci olduğu, bu durumda, alacaklı ile borçlu arasında doğrudan ilişki bulunduğundan, bir başka deyişle yüz yüzelik olduğundan, alacaklının takibe dayanak çeklerdeki imzaların borçlu şirket yetkilisine ait olup olmadığını bilebilecek durumda olduğu, bu nedenle alacaklının senedi takibe koymada kötü niyetli veya ağır kusurlu olduğu kabul edilerek alacaklı aleyhine
 tazminat ve para cezasına hükmedilmesi gerektiği gerekçesi ile alacaklının istinaf başvurusunun esastan reddine; borçlunun istinaf başvurusunun kısmen kabulü ile mahkeme kararının kaldırılmasına, imzaya itirazın kabulü ile takibin durdurulmasına, takip konusu alacağın (302.004,00 TL) % 20'si oranında hesaplanan 60.400,80 TL tazminatın alacaklıdan alınarak borçluya verilmesine, takip konusu alacağın (302.004,00 TL) % 10'u oranında hesaplanan 30.200,40 TL para cezasının alacaklıdan tahsiline karar verilmiştir.
 
@@ -66,6 +72,8 @@ tazminat ve para cezasına hükmedilmesi gerektiği gerekçesi ile alacaklının
 Temyiz olunan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanunun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 370. maddeleri uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2023/3947 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/940577100)
 
 Davacı vekili dava dilekçesinde; davalı bankaya ait, 90.000,00 TL bedelli, 10.02.2010 keşide tarihli, davacıya ait bir adet çekin 12.01.2010 tarihli protokol ile teminat olarak dava dışı Ak-İnn Dış Tic. Ltd.
 
@@ -83,6 +91,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 12. HD 2023/2949 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919016900)
+
 Davacı vekili dava dilekçesinde; takibe dayanak çekteki imzanın müvekkili şirket yetkilisine ait olmadığını, alacaklıya borcu olmadığını ileri sürerek takibin durdurulmasını, davalı aleyhine %20'den aşağı olmamak üzere kötü niyet tazminat ve %10'u tutarında para cezasına hükmedilmesini talep etmiştir.
 
 …
@@ -99,6 +109,8 @@ sair istinaf isteminin reddine karar verilmiştir.
 Temyiz olunan Bölge Adliye Mahkemesi kararının 2004 sayılı Kanun'un 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2023/2375 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/933432400)
 
 Davacılar vekili dava dilekçesinde, müvekkillerinden İma Mühendislik Makinenin kullanacağı krediye teminat olması için, diğer davacı İma İnşaatın banka hesabından tanzim edilmiş davaya konu iki adet hatır çekinin de içinde bulunduğu bir kısım çeklerin lehtar İma Makine nezdinde iken kaybolduğunu, Bakırköy 3. Asliye Ticaret Mahkemesinin 2015/249 esasına kayden çek iptal davası açıldığını, dava konusu iki çekle ilgili olarak davalı tarafından alınan ihtiyati haciz kararına istinaden haklarında icra takibi başlatıldığını, çeklerdeki lehtar ve ilk ciranta konumundaki davacı İma Makineye izafe edilen imzaların şirketin yetkilisi ...tarafından atılmadığını, İma Makinenin kendinden sonraki ciranta olan dava dışı 5.
 
@@ -118,6 +130,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 12. HD 2023/2157 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/897988900)
+
 Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile;
 Ticaret Sicil Gazetesi'nden temin edilen evraka göre keşide tarihlerinde borçlu şirketin tek yetkilisinin ... olduğu, mahkemece talimat yolu ile aldırılan 25.03.2020 tarihli bilirkişi raporunda senetlerdeki imzaların borçlu şirket yetkilisine ait olmadığı hususunda kesin kanaat bildirildiği, icra takibine konu çeklerdeki imzaların, davacı borçlu şirket yetkisinin eli ürünü olduğu alacaklı tarafından ispatlanamadığından senet ve imza asılları üzerinden inceleme yapılan denetime elverişli, kesin kanaat içeren, yeterli nitelikteki raporun, mahkemece hükme esas alınarak itirazın kabulüne karar verilmesi usul ve yasaya uygun olduğu, soruşturma dosyası ile dava dışı kişilerce açılan çek iptali davaları incelenmeden karar verildiği ve borçlunun kötü niyetli olduğu ileri sürülmüş ise de imza itirazı ile sınırlı inceleme yapması gereken dar yetkili icra mahkemesinde anılan hususların tartışılamayacağı, bununla birlikte; borçlu tarafından takibin iptaline ve tazminata karar verilmesi talep edilmiş, mahkemece verilen kararda ise "takibin iptali talebinin reddi" yerine "itirazın iptali talebinin reddine" karar verilmiş ise de sonuçta itirazın kısmen kabulü ile takibin durdurulmasına karar
 verilmiş olduğundan sonuca etkisi olmayan hükümdeki anılan hata, istinaf başvurusunda bulunan alacaklı yönünden de hüküm ifade etmediği gibi; yine mahkemece verilen kararda lehtar konumunda olan alacaklı hakkında hükmedilen "%20 tazminat"ın borçlu lehine hükmedildiği açıkça belirtilmemiş ise de anılan hükme karşı borçlu ya da alacaklı vekilinin herhangi bir istinafı bulunmadığından, anılan hususların hükmün kaldırılması nedeni yapılmadığı gerekçesiyle istinaf başvurusunun esastan reddine karar verilmiştir.
@@ -128,6 +142,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanun ile deği�
 
 ## Yargıtay 12. HD 2023/2037 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/898080100)
+
 Alacaklı tarafından borçlular hakkında bir adet çeke dayalı kambiyo senetlerine özgü haciz yoluyla başlatılan ilamsız icra takibine karşı borçlu şirket ve avalistin yasal beş günlük süre içerisinde icra mahkemesine başvurularında; takibe dayanak çekteki keşideci ve avalist imzalarının şirket yetkilisine ve avaliste ait olmadığını ileri sürerek hem keşideci imzasına hem de avalist imzasına itirazları üzerine yapılan yargılamada, İlk Derece Mahkemesinin 10.01.2020 tarihli duruşma zaptının beş numaralı bendinde icra takibine dayanak çekin keşideci ve aval kısmındaki imzalara ilişkin imza incelemesi yapılmak üzere dosyanın bilirkişiye tevdiine karar verildiği, hükme esas alınan 09.06.2020 tarihli bilirkişi raporunda; çek aslındaki keşideci ... Bilgisayar Sistemleri Ticaret A.Ş.'ne atfen atılı imzanın şahsın gerçek imzası model alınarak atılmaya çalışıldığı, şirket yetkilisi ...'ın eli ürünü olmadığı kanaatine varıldığının bildirildiği görülmüştür.
 Ancak çekin ön yüzünde yer alan " şahsi avalimdir" kısmı altındaki imzanın borçlulardan ...'a ait olup olmadığı hususunun bilirkişi raporunda incelenmediğinin mahkemece de tespiti üzerine, 18.06.2020 tarihli duruşma zaptının bir numaralı bendinde; çekin ön yüzünde yer alan " şahsi avalimdir" kısmı altındaki imzanın borçlulardan ...'a ait olup olmadığı hususunda ek rapor tanzim edilmek üzere dosyanın aynı bilirkişiye tevdii yönünde ara karar kurulmasına rağmen 22.06.2020 tarihli ek raporda bilirkişi tarafından avalistin imzasının ...'a ait olup olmadığı hususunun incelenmediği, mahkemenin ara kararı yanlış yorumlanmak suretiyle raporun "istek" başlığı altında çek aslındaki "şahsi avalimdir ..." yazısının ...'a ait olup olmadığının incelenmesinin istendiği belirtilerek yapılan yazı incelemesi sonucunda çek aslındaki "şahsi avalimdir ..." yazısının ...'a ait olmadığı kanaatine varıldığı anlaşılmaktadır.
 
@@ -136,6 +152,8 @@ Ancak çekin ön yüzünde yer alan " şahsi avalimdir" kısmı altındaki imzan
 2\. ... 21. İcra Hukuk Mahkemesi’nin 24.6.2021 tarih ve 2019/68 E. - 2021/462 K. sayılı kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2023/1385 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/912279200)
 
 Davacı vekili dava dilekçesinde; müvekkiline ait fabrikada 31.01.2014 tarihinde hırsızlık olayı gerçekletiğini ve hırsızların kasada bulunan bir takım çek ve senetleri çaldıklarını, müvekkilinin çalınmak suretiyle zayi olan çeklerin iptali için dava açtığını, davalının davaya konu 30.06.2014 keşide tarihli, 6.000,00 TL bedelli çekin uhdesinde olduğunu bildirerek davaya müdahil olduğunu, çekte müvekkili kaşesi altına atılı gözüken imzanın müvekkili şirket yetkililerin eli ürünü olmadığını, çekin sahte imzayla tedavüle çıkarıldığını, sahtecilik definin herkese karşı ileri sürülebileceğini, davalının meşru hamil olmadığını ileri sürerek, davaya konu çekin istirdadına karar verilmesini talep etmiştir.
 
@@ -152,6 +170,8 @@ Mahkemenin, 30.06.2016 tarih, 2014/757 E. ve 2016/565 K. sayılı kararı ile da
 Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2023/865 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/894594800)
 
 Davacı vekili dava dilekçesinde; davacının dava konusu çeki hatır çeki olarak dava dışı ... adlı kişiye verirken ilk keşide tarihinde tarafların anlaşamadığını ve davacının ilk tarihi çizerek kendi imzası ile tasdik edip ikinci tarihi attığını, bu sebeple davacının çekte iki imzasının bulunduğunu, süresi geçen çeki işler hâle getirmek için davacının imzası taklit edilerek tarih bölümünde oynama yapıldığını, ... ya da Abhaz İnşaat Firmasının adını bilmedikleri yetkililerinin çeki sahte tarihle davalı bankaya vererek kredi kullandıklarını ileri sürerek dava konusu çekten dolayı davacının borçlu olmadığının ve çekin sahte olduğunun tespitine karar verilmesini talep etmiştir.
 
@@ -174,6 +194,8 @@ Davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 12. HD 2023/662 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/873299800)
+
 Davacı vekili dava dilekçesinde, takibe konu çek üzerindeki imza ve kaşenin şirketlerine ait olmadığını, takibe konu olan davalıya böyle bir borçlarının olmadığını, çek sahibi gözüken Auto Lojistik A.Ş. ile herhangi bir ticareti ve çek alışverişinin olmadığını beyanla davanın kabulü ile takibin iptaline, davalı alacaklı aleyhine tazminata ve para cezasına karar verilmesini talep etmiştir.
 
 …
@@ -191,6 +213,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 11. HD 2023/212 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/936121600)
+
 Davacı vekili dava dilekçesinde; davacı aleyhine takip başlatıldığını, haciz baskısı altında bir miktar ödeme yapmak zorunda kaldıklarını; ancak gerçekte davalı tarafa borçları olmadığını, alacağa dayanak yapılan faturanın alacağın varlığını ispata yeterli bulunmadığını, mal teslimi gibi hususların ayrıca ispatı gerektiğini, faturanın tek başına mal teslimini göstermeyeceğini, taraflar tacir olduğuna göre defter kayıtlarında buna ilişkin kayıt bulunması gerektiğini, geçerli bir sözleşme bulunmadığını, takibe dayanak yapılan çekin davacı şirket yetkilisi tarafından ihdas edilmediğini ileri sürerek borçlu olmadıklarının tespitine davalının kötü niyet tazminatına mahkum edilmesine karar verilmesini talep ve dava etmiştir.
 
 …
@@ -206,6 +230,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile da
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 12. HD 2023/58 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/870801600)
 
 Davacı borçlu vekili dava dilekçesinde; müvekkili aleyhine çeke dayalı kambiyo takibi başlatıldığını, takibe konu çeklerdeki imzanın müvekkiline ait olmadığını, alacaklıya borcu bulunmadığını, müvekkilinin keşideci şirketin eski ortağı olduğunu, çeklerde tek bir imza bulunması nedeniyle keşideci şirketin borçlu olduğunun kabulünün gerektiğini, müvekkilinin ciro veya avali olmadığını iddia ederek takibin iptaline karar verilmesini talep etmiştir.
 
@@ -223,6 +249,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 12. HD 2022/12095 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/843802500)
+
 Bonoya dayalı kambiyo senetlerine mahsus haciz yolu ile başlatılan takiplerde, borçlu vekilince; imzanın şirket yetkilisine ait olmadığından bahisle çeklerdeki imzaya ve borca itiraz edilerek takiplerin iptali ile tazminat ve para cezasına hükmedilmesinin talep edildiği, ilk derece mahkemesince "davacı borçlu şirketin her iki icra dosyasına ilişkin olarak imzaya itirazının ayrı ayrı reddine, İcra takipleri tedbiren durdurulmadığından, davacı borçlu aleyhine tazminata ve para cezasına hükmedilmesine yer olmadığına, davacı borçlu şirket vekilinin ... İcra Müdürlüğü'nün 2019/39217 E. sayılı icra dosyasında yaptığı borca itirazın kısmen kabülüne, davacı borçlu şirket vekilinin ... İcra Müdürlüğü'nün 2019/35018 E. sayılı icra dosyasında borca ve borcun ferilerine ilişkin yaptığı itirazın reddine’’ hükmedildiği borçlunun istinaf talebinde bulunması üzerine, Bölge Adliye Mahkemesi'nce; istinaf talebinin kabulü ile ilk derece mahkemesi kararının kaldırılmasına, davanın kabulü ile davacı borçlu hakkında ...
 İcra Müdürlüğünün 2019/39217 Esas ve 2019/35018 Esas sayılı dosyaları ile başlatılan takiplerin durdurulmasına, davacı lehine tazminat ve para cezasına hükmedilmesine yer olmadığına karar verildiği görülmektedir.
 
@@ -231,6 +259,8 @@ Bonoya dayalı kambiyo senetlerine mahsus haciz yolu ile başlatılan takiplerde
 SONUÇ :Borçlunun temyiz itirazlarının kabulü ile, ... Bölge Adliye Mahkemesi 8. Hukuk Dairesinin 01.03.2022 tarih ve 2022/28 E.-2022/426 K. sayılı kararının yukarıda yazılı nedenlerle, 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 373/2. maddeleri uyarınca BOZULMASINA …
 
 ## Yargıtay 11. HD 2022/6827 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/840029300)
 
 Davalı Petrol Şirketi vekili, fesih tarihi itibarı ile davacının borcunun olmadığı iddiasının doğru olmadığını, dava konusu çekin davalıya bizzat davacı tarafından doldurulmak suretiyle bayilik sözleşmesi gereği davalıdan almış olduğu akaryakıt bedellerinin ödenmesi için verildiğini, müvekkilinin de akaryakıt faturaları ekinde bu çeki faktoring işleminde kullandığını, dava konusu çekin, davacının müvekkilinden almış olduğu 28-11-2011 tarihli 46.898,76 TL, 21-09-2011 tarihli 8,218,31 TL ve 21-09-2011 tarihli ve 45.227,65 TL tutarlı mal alımları nedeniyle düzenlenen faturalara istinaden müvekkili şirketin 2006 yılından beri faktoring sözleşmesi yaptığı Fiba Grubuna verildiğini, söz konusu çekin karşılıksız işleminden sonra davalı ... tarafından icra takibine konu edildiğini savunarak davanın reddini istemiştir.
 

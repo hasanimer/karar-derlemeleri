@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 4. D. 2024/2922 E., 2025/5554 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191069700)
+
 …
 
 ... İnşaat Turizm Yatırım Sanayi ve Ticaret A.Ş. isimli şirkete ait "... Plaza Yıkım Masrafları Bedeli" konulu ve 7.236.859,69-TL tutarlı kamu borcunun, şirketin mal varlığından tahsil edilme imkanı olmaması ve 6183 sayılı Kanun'un 35. ve mükerrer 35. maddeleri kapsamında şirket ortağı/kanuni temsilcisi muris ...'un mirasçısı olan davacı hakkında Bursa Büyükşehir Belediyesi Mali Hizmetler Dairesi Başkanlığı Gelirler Şube Müdürlüğü'nce tesis edilen ... tarihli ve 7.236.859,69-TL tutarlı ödeme emrinin iptali istenilmiştir.
@@ -52,6 +54,8 @@ Temyize konu ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin ... tarih ve
 
 ## Danıştay 6. D. 2024/1397 E., 2025/1282 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1151899500)
+
 Denizli ili, ... Mahallesi, ... ada, ... sayılı parsel üzerinde inşa edilen taşınmazın yıkımı sonucunda uğranıldığı ileri sürülen 253.596,00-TL zararın tazmini istenilmiştir.
 
 …
@@ -70,9 +74,13 @@ Yukarıda özetlenen gerekçeyle davanın ... TL'lik kısmının kabulüne, fazl
 
 ## Danıştay 6. D. 2024/6465 E., 2024/6924 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188062100)
+
 Bu durumda, temyiz incelemesine konu uyuşmazlığın 367.133,00-TL'lik idari para cezası, yıkım kararı ve 2.195,89-TL'lik yıkım masrafı ile 10.000-TL'lik tazminat talebine ilişkin olduğu, yıkım işleminin 2577 sayılı Kanunun 46. maddesinde sayılan temyize tabi dava konuları arasında bulunmadığı ve idari para cezası, yıkım masrafları ile 10.000-TL'lik tazminat talebinin ise 2024 yılı için belirlenen temyiz sınırının altında kaldığı dikkate alındığında, işbu davaya ilişkin olarak verilen İdare Mahkemesi kararına yönelik istinaf başvurusunun kısmen kabulü ile kararın kısmen kaldırılması, idari para cezasının kısmen iptaline, kararın diğer kısımları yönünden taraflarca yapılan istinaf başvurularının reddine ilişkin Bölge İdare Mahkemesi kararının taraflarca aleyhe olan kısımlarının bozulması istemiyle yapılan temyiz istemlerinin incelenmesine hukuken olanak bulunmamaktadır.
 
 ## Danıştay 6. D. 2022/1031 E., 2022/8037 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/849909200)
 
 Aydın İli, Kuşadası İlçesi, … Mahallesi, … ada, … sayılı parsel sayılı taşınmaz üzerindeki inşaat çalışmaları nedeniyle meydana gelen zemin kaymasının tehlike oluşturduğundan bahisle, tehlikenin önlenmesi için yapılan çalışmalar nedeniyle Kuşadası Belediye Başkanlığı tarafından yapılan harcamaların 3194 sayılı İmar Kanunu'nun 39 ve 40. maddeleri uyarınca %20 fazlası ile 3.405.270,20-TL olarak yapı müteahhidi olan davacının da aralarında bulunduğu sorumlulardan müştereken ve/veya müteselsilen tahsiline ilişkin Kuşadası Belediye Encümeninin … tarih ve … sayılı kararının davacıya ilişkin kısmının iptali istenilmiştir.
 
@@ -102,6 +110,8 @@ Yukarıda özetlenen gerekçeyle davanın reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2022/3061 E., 2022/6921 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/787797200)
+
 Danıştay Altıncı Dairesince verilen 18/01/2022 tarih ve E:2021/10349, K:2022/367 sayılı kararın, 2577 sayılı İdari Yargılama Usulü Kanununun 54. maddesi uyarınca düzeltilmesi istenilmektedir.
 
 …
@@ -112,6 +122,8 @@ Dosyanın incelenmesinden; Şanlıurfa İli, Birecik İlçesi, ...Mahallesi, ...
 Bu durumda; yargılamanın kesinleşen yıkıma ilişkin kısmı yönünden iddialar ileri sürülerek, temyiz kararının düzeltilmesini talep eden, adı geçen tarafın karar düzeltme isteminin esasının incelenmesine olanak bulunmamaktadır.
 
 ## Danıştay 6. D. 2021/6329 E., 2021/9929 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/697777800)
 
 Trabzon İli, Ortahisar İlçesi, … Mahallesi, … ada, … parsel sayılı taşınmaz üzerinde ruhsatsız baz istasyonu inşaa edildiğinden bahisle 3194 sayılı İmar Kanununun 42/3. maddesi uyarınca 2.994,33-TL para cezası verilmesine ve aynı Kanunun 32. maddesi uyarınca yıkımına ve yıkım masrafının %20 fazlası ile tahsil edilmesine ilişkin … tarih ve … sayılı Ortahisar Belediye Encümeni kararı ile bu kararın bildirilmesine ilişkin … tarih ve … sayılı davalı idare işleminin iptali istemiyle açılan davanın reddi yolundaki İdare Mahkemesi kararının Danıştay Altıncı Dairesinin 07/11/2019 tarih ve E:2019/6162, K:2019/10538 sayılı kararıyla kısmen onanıp, kısmen bozulması üzerine bozma kararına uyularak … tarih ve … sayılı encümen kararının; yıkım masraflarının %20 fazlası ile yapı sahibinden tahsil edileceğine yönelik kısmının iptali yolunda … İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
 
@@ -125,6 +137,8 @@ Mahallesi, … ada, … sayılı parsel sayılı taşınmaz üzerinde ruhsatsız
 … İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı karar ve dayandığı gerekçe hukuk ve usule uygun olup, bozulmasını gerektirecek bir sebep bulunmadığından, davalının temyiz isteminin reddi ile anılan kararın ONANMASINA …
 
 ## Danıştay 6. D. 2019/11037 E., 2020/11586 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/784950100)
 
 İstanbul İli, … İlçesi, … Mahallesi, … pafta, … da, …. parsel sayılı taşınmaz üzerinde bulunan yapının haksız ve hukuka aykırı olarak yıkıldığından bahisle uğranıldığı öne sürülen, bina bedeli için 1.000.000,00-TL ve yıkım bedeli için 79.146,26-TL olmak üzere toplam 1.079.146,26-TL maddi zararın, bina bedeli için yıkım tarihi olan 03/08/2009 tarihinden, yıkım bedeli için de ödeme tarihi olan 15/10/2009 tarihinden itibaren işleyecek yasal faiziyle birlikte tazmini istenilmiştir.
 
@@ -151,6 +165,8 @@ Temyize konu … Bölge İdare Mahkemesi …. İdari Dava Dairesinin … tarih v
 
 ## Danıştay 6. D. 2019/10970 E., 2020/10504 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/630735400)
+
 …
 
 … ili, … ilçesi, imarın … ada, … parsel sayılı taşınmazda ruhsatsız olarak çelik konstrüksiyon üzerine çadır branda kapatılmak suretiyle 90x27 m ve 36x20 m ebadında toplam 3.150 m2' lik iki adet kapalı alan elde edildiğinden bahisle 3194 sayılı İmar Kanununun 42. maddesi uyarınca 197.132,34-TL idari para cezası verilmesine ve aynı Kanunun 32. maddesi uyarınca bahse konu yapıların yıkılmasına ve yıkım masraflarının yapı sahibinden tahsiline ilişkin Sincan Belediye Encümeninin … tarih ve … sayılı kararının iptali istenilmiştir.
@@ -171,6 +187,8 @@ Davanın yukarıda özetlenen gerekçeyle kısmen reddine, kısmen iptaline ili�
 
 ## Danıştay 14. D. 2014/8365 E., 2017/2611 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/348544900)
+
 İdare Mahkemesinin ünlü, E:, K: sayılı kararının; usul ve yasaya uygun olmadığı ileri sürülerek bozulması istenilmektedir.
 
 …
@@ -189,6 +207,8 @@ Temyize konu İdare Mahkemesi kararının yıkıma ilişkin kısmı ile yıkım�
 Açıklanan nedenlerle; İdare Mahkemesinin günlü, E:, K: sayılı kararının yıkıma ve yıkımın yapılacağı zamanı bildiren işlemine ilişkin kısmının ONANMASINA …
 
 ## Yargıtay HGK 2019/120 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/499001400)
 
 Davalı, vekili davanın reddini savunmuştur.
 
@@ -214,6 +234,8 @@ SONUÇ: Davalı vekilinin temyiz itirazlarının reddi ile direnme kararının y
 
 ## Yargıtay CGK 2015/413 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/137440000)
+
 TCK'nun 184/5. maddesinin uygulanabilmesi için, sanığın kaçak yapıyı yıkması veya yapının belediyece yıkılmış olması halinde yıkıma karşı olumsuz bir tavrı bulunmayan sanığın yıkım masraflarını ödemiş olması gerektiği, yargılamaya konu olayda kaçak yapının belediye görevlileri tarafından yıkıldığının anlaşılması karşısında, yıkım masrafını ödeyip ödemediği, yıkıma yönelik istek ve iradesi bulunup bulunmadığı araştırıldıktan sonra hukuki durumunun tayin ve takdiri gerekirken, eksik araştırma ve yetersiz gerekçeyle düşme hükmü kurulması" isabetsizliğinden bozulmasına karar verilmiştir.
 
 …
@@ -222,6 +244,8 @@ Bursa 13. Asliye Ceza Mahkemesinin 27.01.2015 gün ve 834-40 sayılı direnme ka
 
 ## Yargıtay 4. CD 2024/7804 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1060456100)
+
 Sanığın savunmasında suça konu sundurmayı kaldırdığını belirtmesi karşısında, bu imalatın sanık tarafından yıkılıp yıkılmadığının araştırılması, yıkılmış ise bu işlemlerin ilgili belediye tarafından gerçekleştirilmiş olması halinde, sanığın 5237 sayılı Kanun'un 184 üncü maddesinin beşinci fıkrasındaki düzenlemeden faydalanabilmesi için, yıkım masraflarını karşılayıp karşılamadığı ve sanığa yıkım masrafları açısından katılan ... tarafından bildirimde bulunulup bulunulmadığı belirlendikten sonra sanığın hukuki durumunun tayin ve takdiri gerektiği gözetilmeden eksik incelemeyle hüküm kurulması, …
 
 …
@@ -229,6 +253,8 @@ Sanığın savunmasında suça konu sundurmayı kaldırdığını belirtmesi kar
 Gerekçe bölümünde açıklanan nedenle Yerel Mahkemenin kararına yönelik sanığın temyiz isteği yerinde görüldüğünden hükmün, 1412 sayılı Kanun'un 321 inci maddesi gereği, Tebliğname'ye uygun olarak, oy birliğiyle BOZULMASINA …
 
 ## Yargıtay 4. CD 2024/7477 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1057686400)
 
 Bu açıklamaya göre somut olayda ruhsat almaksızın inşaat yapan sanığın 06.12.2019 tarihli savunmasında "yapıyı yıktıktan sonra belediye ekiplerinin gelerek ondülin tabir edilen malzemeyi yerinden kaldırdığı"na ilişkin savunması ve katılan ...'nın 03.01.2017 tarihli yazısı içeriğinde kaçak yapının iki duvar tuğlalarının kırılarak kısmen yıkıldığının tespit edilmiş olduğunun bildirilmesi ile yıkımın belediye tarafından gerçekleştirildiğine ilişkin 22.02.2017 tarihli yazısı karşısında suça konu binanın yıkımının kim tarafından yapıldığı kesin bir şekilde tespit edilerek, yıkım masraflarının ödenmesi açısından katılan ... tarafından bildirimde bulunulup bulunulmadığı ve yıkım masraflarının sanık tarafından ilgili belediyeye ödenip ödenmediği araştırılmadan eksik incelemeyle mahkumiyet kararı verilmesi hukuka aykırı bulunmuştur.
 

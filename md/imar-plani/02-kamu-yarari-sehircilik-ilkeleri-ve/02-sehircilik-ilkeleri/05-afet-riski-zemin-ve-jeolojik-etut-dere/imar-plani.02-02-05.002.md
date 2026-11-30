@@ -50,6 +50,8 @@ DAVA KONUSU İŞLEMİN İPTALİNE …
 
 ## Danıştay 6. D. 2021/2450 E., 2025/3826 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191375500)
+
 …
 
 ... İdare Mahkemesince verilen... tarih ve E:..., K:..., sayılı kararda; dosyanın ve mahallinde yaptırılan keşif ve bilirkişi incelemesi sonucu düzenlenen raporun birlikte değerlendirilmesinden, imar planı değişikliği yapılmasını gerektiren bilimsel, teknik nesnel gerekçelerin olmaması ve kamusal açık alanların, halk sağlığı ve afet durumlarında kullanılabilmesi için de korunarak çoğaltılması gerekmesi karşısında yeşil ya da açık alan miktarını azaltmak yerine arttıran imar planı değişikliklerinin kentin gelişimine katkı sağlayacağı sonucuna varılmıştır.
@@ -95,6 +97,8 @@ Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kısmen kabulü
 
 ## Danıştay İdare Dava Daireleri Kurulu 2025/1806 E., 2025/2970 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203144200)
+
 Davacı tarafından, dosya kapsamında yer alan bilirkişi raporunun dikkate alınmadığı, oysa dava konusu değişikliğin imar mevzuatına aykırı olduğu gibi tarım alanlarının kaybına da neden olacağı, alanda ilave kentsel alanına ihtiyaç bulunmadığı, parçacıl nitelikte değişiklik yapılmasının kamu yararına da aykırı olduğu ileri sürülmektedir.
 
 …
@@ -107,6 +111,8 @@ belirlenmesi, g) Çevre sorunlarına neden olan kaynaklara yönelik önleyici st
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Danıştay Altıncı Dairesinin temyize konu 19/03/2025 tarih ve E:2020/11356, K:2025/1529 sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2024/889 E., 2025/2065 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1162845600)
 
 …
 
@@ -145,6 +151,8 @@ Diğer açılardan DAVANIN REDDİNE …
 
 ## Danıştay 13. D. 2024/1279 E., 2025/1457 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1165076700)
+
 Murisi ...tarafından uyuşmazlığa konu taşınmaz üzerinde konut, kömürlük, bahçe ve müştemilat olmak üzere inşa edilen sair yapılar hakkında yapılan başvuru üzerine 27/10/2018 tarihli yapı kayıt belgesi düzenlendiği, murisi tarafından kullanılan 1.125,00 m2'lik alan için ecrimisil ödendiği, taşınmaz üzerindeki zilyetliğin uzun süredir meşru bir kullanıma ve hak sahipliğine dayandığı, hiçbir şekilde haksız şagil sıfatı bulunmadığı, zilyetlikten doğan haklardan yararlanıldığı, yükümlülüklerin de eksiksiz olarak yerine getirildiği, 3096 sayılı İmar Kanunu’nun Geçici 16. maddesinin yedinci fıkrası uyarınca 30/12/2012 tarihli dilekçe ile taşınmazın kendisine satışı için talepte bulunduğu, talebine cevap verilmemesi nedeniyle oluşan zımni ret işleminin iptali istemiyle ...
 İdare Mahkemesinin...sayılı esasına kayden dava açıldığı, yapılan araştırmada taşınmazın özelleştirme portföyüne dahil edildiğinin tespit edildiği, söz konusu işlemin meşru satın alma hakkı ile taşınmaz üzerindeki zilyetliğini açıkça ihlal ettiği, satış talebi tam ve gereği gibi yerine getirilmeden taşınmazın özelleştirme portföyüne alınmasının, kanundan doğan satın alma hakkını kullanılamaz hale getirdiği ileri sürülmektedir.
 
@@ -155,6 +163,8 @@ Yukarıda yer verilen mevzuat hükümlerinin değerlendirilmesinden; afet riskle
 bu taşınmazların Bakanlığa tahsis edileceği, yapı kayıt belgesi sahipleri ile bunların kanuni veya akdi haleflerinin 31/12/2022 tarihine kadar yapacakları satın alma talepleri üzerine taşınmazların Bakanlıkça rayiç bedel üzerinden doğrudan satılacağına yönelik düzenleme getirilmiş olup, aynı Kanun hükmü uyarınca yapı kayıt belgesi verilemeyecek yapılardan olduğu ya da alanlarda bulunduğu anlaşılan ya da Kanun'da açıkça belirtildiği üzere 31/12/2017 tarihinde ve bu tarihten sonra yapıldığı tespit edilen veyahut ilgili özel kanunlarındaki düzenlemeler ile korunan doğal, tarihi ve arkeolojik sit alanları, kültür varlıkları, ormanlar, meralar ve kıyılar gibi alanlarda bulunan yapılar hakkında, aslında düzenlenmemesi gereken yapı kayıt belgesinin düzenlendiğinin anlaşılması durumunda ise, söz konusu yapı kayıt belgesinin, yetki ve usulde paralellik ilkesi uyarınca yapı kayıt belgesini düzenleyen idare (Bakanlık) veya Bakanlık tarafından yetkilendirecek kurum veya kuruluş tarafından iptal edilmesi gerektiğine kuşku bulunmamaktadır. …
 
 ## Danıştay 6. D. 2024/4480 E., 2025/887 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163015900)
 
 …
 
@@ -185,6 +195,8 @@ Ankara ilinin 1/25.000 ölçekli 2023 Başkent Ankara Nazım İmar Planı sını
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Danıştay Altıncı Dairesinin temyize konu 15/10/2024 tarih ve E:2022/9047, K:2024/5509 sayılı kararının ONANMASINA …
 
 ## Danıştay 6. D. 2023/5447 E., 2024/7728 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117859900)
 
 Gümrük tesis alanından geçen Tuzla Sanayi Deresinin işletme bandı sınırlarının imar planına işlendiği, ancak dere işletme bandının gümrük tesis alanı olarak planlandığı, bölgenin kuzeyinden geçen gümrük tesis alanında ve güneydeki lojistik tesis alanında dere işletme bandının planlara işlenmediği, plan notlarına eklenen 23 sayılı not ile İstanbul Su ve Kanalizasyon İdaresi Başkanlığı'ndan (İSKİ) dere ıslah projesi onayı alınmadan uygulama yapılmayacağı düzenlenmiş ise de dere işletme bandının yol ve yeşil alan olarak plana işlenmesine dair davacı talebinin karşılanmadığı, Tuzla Deresi ve Tuzla Sanayi Deresinin içinden geçtiği planlama sahasının kısmen taşkın önlemli yapılaşma alanında kaldığı, anılan derelerin mevcut altyapı tesislerinin bir kısmının plana işlenmediği, ... tarih ve ... sayılı İSKİ Yönetim Kurulu kararı gereği dere ve kolektörlerin temizlik, bakım ve servisi için ayrılan dere işletme bantlarının servis yolu/imar yolu veya yeşil alan olarak korunması, yapılaşmaya izin verilmemesi, derenin doğal akışını engelleyecek herhangi bir çalışma yapılmaması gerektiği, dava konusu imar planları ile bu alanların otel, resmi kurum alanı ve lojistik alanı olarak planlanmasının
 uygun olmadığı, açık mecraların kapalı mecraya çevrilmesi nedeniyle her yıl yapılması gereken bakım-onarım hizmetlerinin imkansız hale geldiği, mecra kesitlerinin dolmasının su taşkınlarına neden olduğu, dere yataklarının yol olarak kullanılmasının ve önceden inşa edilmiş taşkın kontrol tesislerinin üzerinin kapatılmasının uygun olmadığı, dava konusu işlemlerin iptaline karar verilmesi gerektiği ileri sürülmektedir.

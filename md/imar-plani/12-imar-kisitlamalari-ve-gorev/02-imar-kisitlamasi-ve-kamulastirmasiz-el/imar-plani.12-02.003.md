@@ -34,6 +34,8 @@ SONUÇ : Davanın çözümünde İDARİ YARGININ görevli olduğuna, bu nedenle 
 
 ## Yargıtay HGK 2024/36 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1007550200)
+
 Davacı vekili dava dilekçesinde; Ankara ili Etimesgut ilçesi Etimesgut mahallesi, 47440 ada 1 parsel sayılı taşınmazda müvekkilinin paydaş olduğunu, davalı belediyenin taşınmaza fiilen el attığını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydı ile 10.000,00 TL'nin tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -50,6 +52,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2021/1703 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/737189200)
+
 4\.
 
 …
@@ -65,6 +69,8 @@ Bu nedenle mahkemece mahallinde keşif yapılmak suretiyle fen bilirkişi raporu
 C bendinde (§55-56) gösterilen gerekçelerle (3) numaralı uyuşmazlık yönünden temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerle BOZULMASINA …
 
 ## Yargıtay HGK 2021/1392 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/744310100)
 
 Davacılar vekili dava dilekçesinde; müvekkiline ait Bursa ili Osmangazi ilçesi Çekirge Mahallesi, 4177 ada 67 parsel sayılı taşınmaza asfalt ve stabilize yol yapılarak kamulaştırmasız olarak el atıldığını, el atmanın kalıcı nitelikte ve kamuya tahsis amaçlı olduğunu, bölgenin Osmangazi Belediyesi sınırları içerisinde kaldığını, imara açık olup yoğun yapılaşmanın mevcut olduğunu, el atılan kısım dışında kalan fiilen kullanımı mümkün olmayacak kısmın da bedel karşılığında davalı idareye bırakılmasını talep ettiklerini belirterek fazlaya ilişkin hakları saklı kalmak kaydı ile şimdilik 8.000TL kamulaştırmasız el atma tazminatının davalılardan tahsiline karar verilmesini talep etmiş, 19.04.2012 harç tarihli ıslah dilekçesi ile talebini artırmıştır.
 
@@ -90,6 +96,8 @@ Davacılar vekilinin temyiz itirazlarının kabulü ile direnme kararının Öze
 
 ## Yargıtay HGK 2015/1479 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/115272200)
+
 Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
 
 Mahkemece, davaya bakmanın idari yargının görevi dahilinde olduğu kabul edilerek, dava dilekçesinin görev yönünden reddine karar verilmiş; hüküm, davacılar vekilince temyiz edilmiştir.
@@ -106,6 +114,8 @@ Bu kısıtlamalar dışında idarenin kişilerin taşınmazına eylemli olarak e
 S O N U Ç : Davacılar vekilinin temyiz itirazlarının kabulü ile, direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay HGK 2008/709 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16751300)
 
 Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
 
@@ -124,6 +134,8 @@ Hal böyle olunca; Yerel Mahkemece, kamulaştırmasız el atmadan arta kalan 575
 S 0 N U Ç: Davalı vekilinin temyiz itirazlarının reddi ile, direnme kararının yukarıda açıklanan nedenlerle ONANMASINA ve aşağıda dökümü yazılı (2.037.10) YTL.bakiye temyiz ilam harcının temyiz edenden alınmasına …
 
 ## Yargıtay HGK 2005/17 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76557100)
 
 Mahkemece davanın kabulüne karar verilmiş, hüküm davalı idare vekilince temyiz edilmiştir.
 
@@ -224,6 +236,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla dav
 Davalı idare vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 5. HD 2026/5260 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205453100)
 
 Mahallesi 2 27... parsel sayılı taşınmazın 1/1000 ölçekli Uygulama İmar Planında ... eğitim alanı olarak planlı olduğu, dava konusu taşınmazın imar planına ayrılış amacına uygun şekilde makul süre içerisinde kamulaştırma yapılmadığı, bu haliyle davacıların mülkiyet hakkının kısıtlandığının kabulünün gerektiği, dava konusu taşınmazın 1/1000 ölçekli Uygulama İmar Planı içerisinde kalması nedeniyle arsa vasfında kabul edilerek emsal araştırma yöntemi ile dava konusu taşınmazın değerinin tespiti yoluna gidilmesinde yöntem olarak isabetsizlik bulunmadığı, dava konusu taşınmaz ile emsal taşınmazın eksik ve üstün yanlarının hükme esas alınan bilirkişi raporunda tartışıldığı, emsal taşınmazın dava konusu taşınmazdan daha değerli kabul edilerek dava tarihi olan 26.01.2023 tarihi itibarıyla metrekare birim fiyatının 7.112,00 TL olarak tespitinin yerinde olduğu, ancak davanın hukuki el atmadan kaynaklandığı, hukuki el atmadan kaynaklanan kamulaştırmasız el atma davalarında maktu vekâlet ücreti takdiri gerektiği halde davalı aleyhine nispi vekâlet ücreti takdirinin hatalı olduğu, ayrıca davalı kurum harçtan muaf olmasına rağmen harçtan sorumlu tutulmasının hatalı olduğu gerekçesi ile istinaf
 başvurusunun kısmen kabulü ile İlk Derece Mahkemesi kararı kaldırılarak yeniden esas hakkında hüküm kurulmak suretiyle davanın kabulüne karar verilmiştir.

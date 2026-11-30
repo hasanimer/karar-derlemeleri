@@ -31,6 +31,8 @@ Borçlu vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2025/635 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179737300)
+
 Türk Ticaret Kanunu'nun 777. maddesinin 3 ve 4. fıkraları uyarınca bononun alternatif zorunlu unsurları düzenleme yeri ve ödeme yeridir. Kanun koyucu bu unsurların bonoda yer almasının zorunlu olduğunu ancak bunların bonoda bulunmaması hâlinde alternatif olarak bonodaki başka unsurların bunların yerine geçeceğini, böylece senedin bono niteliğini kaybetmeyeceğini kabul etmiştir.
 
 Türk Ticaret Kanunu'nun 776/1-f maddesi gereğince bononun "düzenlenme tarihini ve yerini" içermesi zorunludur. Bonoda düzenleme yerinin gösterilmemesi hâlinde senet bono niteliğini kaybetmez; düzenleyenin adının yanında yazılı yer düzenleme yeri sayılır (TTK md. 777/4). Buna karşılık düzenleyenin adının yanında da herhangi bir yer gösterilmemiş ise senet bono niteliğini kaybeder (TTK md. 777/1).
@@ -43,6 +45,8 @@ Tüm bu nedenlerle direnme kararının Özel Daire bozma kararında gösterilen 
 
 ## Yargıtay HGK 2025/539 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174679400)
+
 İİK'nın "Takibin kabulü şartları" kenar başlıklı 167/1. maddesine göre alacaklının kambiyo senetlerine özgü haciz yoluyla takip yapabilmesi için alacağının mutlaka bir kambiyo senedine bağlı olması gerekir. Bu bağlamda TTK'nın 776. maddesinde bononun zorunlu ve geçerliliğini etkileyecek olan zorunlu unsurlar sayılmış olup zorunlu unsurlardan birini içermeyen bir senet bono sayılmaz.
 
 TTK'nın 776/1-g maddesi uyarınca bononun "düzenleyenin imzasını" içermesi zorunludur. Düzenleyenin imzasının nereye atılması gerektiği Kanun’da açıkça düzenlenmemiş olmakla birlikte imzanın bono metnini kapsayacak şekilde senedin altına atılması gerekir. Senedi düzenleyen kişinin, senedin metnini kapsayacak şekilde atacağı tek imza, düzenleyeni o senet dolayısıyla sorumluluk altına sokar.
@@ -52,6 +56,8 @@ TTK'nın 776/1-g maddesi uyarınca bononun "düzenleyenin imzasını" içermesi 
 Alacaklı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesinin göndermesiyle uygulanması gereken 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (HMK) 371. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2025/59 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131602200)
 
 3\. 6102 sayılı Kanun'un 776. maddesinde bononun zorunlu ve geçerliliğini etkileyecek olan zorunlu unsurlar sayılmıştır. Zorunlu unsurlardan birini içermeyen bir senet bono sayılmaz.
 
@@ -65,6 +71,8 @@ Tüm bu nedenlerle direnme kararının onanması gerektiği kanaatiyle, direnme 
 
 ## Yargıtay HGK 2023/174 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/895643800)
+
 1\. 2004 sayılı Kanun'un 167 nci maddesinin birinci fıkrasına göre alacaklının kambiyo senetlerine özgü haciz yolu ile takip yapabilmesi için alacağının mutlaka bir kambiyo senedine bağlı olması gerekir. 2004 sayılı Kanun'un 168 inci maddesinin üçüncü ve 170/a maddesinin birinci fıkrasına göre kambiyo senetlerine özgü haciz yolu ile takipte borçlu ödeme emri tebliğinden itibaren beş gün içinde icra mahkemesine başvurarak, takibe dayanak senedin kambiyo senedi niteliğinde olmadığını ileri sürerek takibin iptalini talep edebilir. 2004 sayılı Kanun'un 170/a maddesinin ikinci fıkrasına göre süresinde yapılmak kaydıyla borçlu tarafından başka bir şikâyet veya itirazda bulunulması ile bu husus icra mahkemesince kendiliğinden ve öncelikle dikkate alınır. Bu inceleme sonucunda icra mahkemesi takip dayanağı senedin kambiyo senedi niteliğinde olmadığı kanısına varır ise icra takibinin iptaline karar verir. Ancak 2004 sayılı Kanun'un 170/a maddesinin son fıkrasına göre her ne suretle olursa olsun imza inkârı itirazı geri alınmış veya borç kısmen veya tamamen kabul edilmiş ise bu madde hükmü uygulanmaz.
 
 2\. 6102 sayılı Kanun'un 776 maddesinin birinci fıkrasının b bendine göre bono kayıtsız ve şartsız belirli bir bedeli ödemek vaadini içermelidir. Bu hüküm öncelikle belirli bir bedeli ihtiva etmesi gerektiğini düzenlemektedir. Bedelin belirli olması şartı, senette bedelle birlikte para biriminin de belirtilmesi ile gerçekleşir. Belirtilen bu unsur bononun zorunlu ve geçerliliğini etkileyecek olan zorunlu unsurlardandır. Zorunlu unsurlardan birini içermeyen bir senet bono sayılmaz.
@@ -76,6 +84,8 @@ Tüm bu nedenlerle direnme kararının onanması gerektiği kanaatiyle, direnme 
 Alacaklılar vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 5311 sayılı Kanun ile değişik 2004 sayılı Kanun'un 364 üncü maddesinin ikinci fıkrasının göndermesiyle uygulanması gereken 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 371 inci maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2021/1694 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/737103800)
 
 Davacı vekili dava dilekçesinde; müvekkili şirketten çalınan 23.10.2010 tarihli 7.832TL bedelli çekin sahte ciro ile tedavüle çıkarıldığını ve davalı tarafından müvekkili aleyhine icra takibi başlatıldığını, müvekkilince icra tehdidi altında ödeme yapıldığını, çekin çalıntı olduğunun davalı tarafından bilindiğini ileri sürerek 13.947,87TL’nin davalıdan istirdadına karar verilmesini talep etmiştir.
 
@@ -90,6 +100,8 @@ Türk Hukuk Lûgatında çek; 6102 sayılı TTK’nın 780. maddesi esas alınar
 Bu havalenin yazılı şekilde yapılması, belli şekil şartlarını içermesi ve kayıtsız şartsız bir ödeme yetkisi biçiminde olması gerekir. Diğer kambiyo senetlerinde olduğu gibi çekte de sıkı sıkıya şekle bağlılık esası geçerlidir. Zorunlu unsurlardan birinin bile eksikliği çekin bu niteliğini ortadan kaldırır. Çekin zorunlu unsurları, mülga 6762 sayılı eTTK’nın 692-693. maddelerinde gösterilmiştir (6102 sayılı TTK m.780, 781).
 
 ## Yargıtay HGK 2021/240 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/660638000)
 
 Davacı vekili; müvekkili şirket tarafından Kulalılar İnş. Mal.
 
@@ -111,6 +123,8 @@ hakları saldırıya uğramıştır. Nasıl ki bu saldırıdan dolayı maddi ve 
 
 ## Yargıtay HGK 2020/695 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/634246900)
+
 12\. 2004 sayılı İcra ve İflas Kanunu (İİK)'nun 167. maddesinin 1. fıkrasına göre alacaklının kambiyo senetlerine özgü haciz yolu ile takip yapabilmesi için alacağının mutlaka bir kambiyo senedine bağlı olması gerekir. İİK'nın 168. maddesinin 3 ve 170/a maddesinin 1. fıkrasına göre kambiyo senetlerine özgü haciz yolu ile takipte borçlu ödeme emri tebliğinden itibaren 5 gün içinde icra mahkemesine başvurarak, takibe dayanak senedin kambiyo senedi niteliğinde olmadığını ileri sürerek takibin iptalini talep edebilir. İİK'nın 170/a maddesinin 2. fıkrasına göre süresinde yapılmak kaydıyla borçlu tarafından başka bir şikâyet veya itirazda bulunulması ile bu husus icra mahkemesince kendiliğinden ve öncelikle dikkate alınır. Bu inceleme sonucunda icra mahkemesi takip dayanağı senedin kambiyo senedi niteliğinde olmadığı kanısına varır ise icra takibinin iptaline karar verir. Ancak İİK'nın 170/a maddesinin son fıkrasına göre her ne suretle olursa olsun imza inkârı itirazı geri alınmış veya borç kısmen veya tamamen kabul edilmiş ise bu madde hükmü uygulanmaz.
 
 Diğer senetlerden ayrılabilmesi için kıymetli evrak özel şekil şartlarına tabi tutulmuştur. Sıkı şekil şartları en katı tarzda kambiyo senetlerinde görülür. Güven ihtiyacının bir sonucu olarak kıymetli evrakta modern hukukun ve özellikle ticaret hukukunun kabul ettiği şekilsizlik prensibinden ayrılınmıştır. Kıymetli evraka hâkim sert şekil şartlarına bağlılık olgusu ortaya “ senet nasılsa ve ne diyorsa ona göre işlem yapılır”, yani kıymetli evrakta senet metni ve şekil şartları tarafların muhtemel iradelerine ve senet dışındaki olaylara göre yorumlanamaz ilkesini çıkarır (Poroy, R./ Tekinalp,Ü.: Kıymetli Evrak Hukuku Esasları. 15. B. İstanbul 2001, s.29). Kambiyo senetlerinde “sıkı sıkıya şekle bağlılık” geçerlidir. Ticari senet kendisi ile ilgili gerekli bilgiyi münhasıran kendisi vermelidir (Öztan, F.: Kıymetli Evrak Hukuku, Ankara 1997, s. 370).
@@ -122,6 +136,8 @@ TTK’nın 776. maddesine göre bono veya emre muharrer senet, senet metninde bo
 Borçlu vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay HGK 2019/416 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/512387700)
 
 Yerel Mahkemece;
 Yargıtay’ın yerleşik içtihatları ve görüşüne göre, bir senedin teminat senedi vasfını taşıyabilmesi için ya senet üzerinde neden teminat verildiği ayrıntılı olarak belirtileceği ya da ayrı bir belge ile söz konusu senedin teminat senedi olduğunun belirleneceği, aksi hâlde senedin teminat senedi vasfını taşımayacağı, bu nedenledir ki; teminat senedi vasfını taşımayan senedin bono niteliğinde olacağı ve kambiyo senetlerine özgü haciz yolu ile takip konusu edilebileceği, senette ya da başka bir belge ile teminatın ne için verildiğinin belirlenmesi durumunda teminat senedinin kambiyo senetlerine özgü haciz yolu ile icra takibine konu edilemeyeceği, genel haciz yolu ile takip yapılabileceği ya da bir alacak davasına konu edilebileceği, somut olayda takip dayanağı belgenin kambiyo senedi vasfında olduğu, takip alacaklısı ve takip borçlusu arasında ipotekli bir borç ilişkisi mevcut bulunsa da alacaklının tahsilde tekerrüre meydan vermemek kaydı ile isterse bonoyu kambiyo senetlerine mahsus takip yolu ile takipte icra takibine konu edebileceği veya ipoteğin paraya çevrilmesi yolu ile icra takibi başlatabileceği, aradaki kredi borcu ilişkisinin münhasıran takip dayanağı belgeyi kambiyo
@@ -139,11 +155,15 @@ Davanın niteliğinin ne olduğunun tespitinde bakmamız gereken öncelikli düz
 
 ## Yargıtay HGK 2019/324 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/510775600)
+
 Buna göre, bonoya dayalı takip, genel yetkili yer olan borçlunun yerleşim yerindeki icra dairesinde (HMK. 6.md.), bonoda öngörülen ödeme yerinde (6102 sayılı TTK.nun 777/3. maddesine göre ödeme yeri gösterilmeyen bonoda, ödeme yeri olarak tanzim yeri kabul edilir.) (HMK. 10.md.) ve ayrıca İİK.nun 50/1.maddesi uyarınca bononun tanzim edildiği yerdeki icra dairesinde yapılabilir.
 
 Somut olayda, ödeme emrinin borçlu Kordon...Ltd. Şti.'ne Karşıyaka adresinde 11.09.2014 tarihinde, borçlu ...'e Karşıyaka adresinde 11.09.2014 tarihinde tebliğ edildiği, bononun tanzim yerinin Karşıyaka olduğu, bonoda İzmir Mahkemelerinin yetkili olduğu belirtilmiş ise de, HMK'nun 17. maddesi uyarınca yetki sözleşmesi, ancak tacirler ve kamu tüzel kişileri arasında yapılabileceğinden ve gerçek kişi olan alacaklı lehtarın tacir olduklarına ilişkin bir belge dosyada bulunmadığından söz konusu yetki sözleşmesi geçerli olmadığı anlaşılmaktadır.
 
 ## Yargıtay HGK 2018/1892 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/470142000)
 
 Davacı-borçlu vekili, alacaklı tarafından müvekkili aleyhine haksız ve hukuka aykırı olarak icra takibi yapıldığını, müvekkili ile alacaklı arasında 2011 yılı ürünü olan fındığı teslim etmesi karşılığında müvekkilinin de davalı-alacaklıya bedelini taksitler halinde ödeyeceğini, bu ilişkinin teminatı olarak tarihsiz ve miktarsız bononun imzalanıp teminat amaçlı alacaklıya teslim edildiğini, alacaklının müvekkiline eski tarihli fındık teslim etmek istemesi üzerine müvekkilinin fındığı teslim almaktan imtina ettiğini, bunun üzerine davalı-alacaklının sanki fındık teslimi yapılmış gibi fatura düzenleyerek Giresun Fındık Borsasına bildirdiğini, müvekkilinin fatura içeriğini kabul etmediğini ve bononun iadesi talebini içerir ihtarname keşide ettiğini ileri sürerek takibin iptaline karar verilmesini talep etmiştir.
 
@@ -163,11 +183,15 @@ Bu nedenlerle, takip dayanağı senedin TTK’nın 776-777. maddelerine uygun ol
 
 ## Yargıtay HGK 2018/1192 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/421512900)
+
 Öncelikle belirtilmelidir ki çek 6102 sayılı Türk Ticaret Kanunu’na göre kıymetli evrak vasfında bir kambiyo senedi ve hukuki nitelikçe de çifte yetki veren bir havaledir. Bu havalenin yazılı şekilde yapılması, yasada aranan şekil şartlarını ve kayıtsız şartsız bir ödeme yetkisini içermesi gerekir. Çekte sıkı sıkıya şekle bağlılık esası geçerlidir; zorunlu unsurlardan sadece birinin bile eksikliği çekin çek olma niteliğini ortadan kaldırır.
 
 6102 sayılı Türk Ticaret Kanunu’nun 780. maddesinde (eTTK m.692) sayılan çekin zorunlu unsurlarından birisi düzenleme (keşide) yerinin varlığıdır. Çekin yazıldığı, keşide edildiği yerin çekin ön yüzünde gösterilmesi zorunludur. Bu zorunlu unsurun eksikliği kural olarak çekin çek olma vasfını ortadan kaldırır.
 
 ## Yargıtay HGK 2013/1404 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/87157500)
 
 Mahkemece, yaptırılan inceleme sonucu düzenlenen bilirkişi raporunda, takip dayanağı çekin keşide tarihi kısmında bulunan paraf imzasının keşidecinin vekiline ait bulunduğu, yıl hanesindeki değişikliği yapan kalem ile parafı yapan kalemin aynı olduğu, ancak ay hanesindeki değişikliğin başka bir kalemle daha sonra yapıldığı, parafın bu düzeltmeyi kapsamadığı, ilk yazılan rakamların da okunamadığının bildirilmesi üzerine, keşide tarihinin ay hanesindeki düzeltmenin parafsız olması ve önceden yazılan rakamlarında okunamaması nedeniyle keşide tarihinin bulunmadığı ve bu nedenle çek vasfında olmadığının bildirildiği, mahkemece de anılan rapora dayalı olarak takibin iptaline karar verildiği görülmüştür.
 
@@ -186,6 +210,8 @@ Somut olayda, dava konusu çeklerin keşide tarihlerinin ay, yıl ve kısmen de 
 Mahkemece dava konusu çeklerin keşide tarihlerinin ay ve yıl bölümünde 2 ayrı değişiklik yapıldığı ve çeklerdeki tek parafın yıl bölümünde kalemle yapılan değişikliği kapsadığı, değişiklik ve parafın aynı kalemle olduğu, ay bölümünde kimyasal maddeyle yapıldığı çekişmesiz olan değişikliği kapsamadığı sonucuna varılarak buna göre davanın kabulüne karar verilmiş, Yüksek Özel Dairece ise çeklerde yer alan tek parafın varlığı çekişmesiz olan her iki değişikliği de kapsadığı gerekçesiyle mahkeme kararının bozulmasına karar verilmiştir. Bu durumda Yüksek Kurulca yapılacak iş …
 
 ## Yargıtay HGK 2005/363 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76773400)
 
 Dava, kambiyo senetlerine mahsus yolla girişilen icra takibinin iptali istemine ilişkindir.
 

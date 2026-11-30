@@ -21,12 +21,16 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 16. HD 2024/1928 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1100361400)
+
 G E R E K Ç E: Asıl ve birleşen dava, kambiyo senetlerinden kaynaklanan ve çekte tahrifat yapıldığına dayalı menfi tespit davasıdır. Mahkemece asıl davada davalı ... Bankası A.Ş. hakkında açılan davanın açılmamış sayılmasına, davalı ... İhracat San. Tic. Ltd. Şti.’ne yönelik açılan davanın kabulü ile davacının ... Şubesine ait ... çek nolu 27/07/2016 keşide tarihli 30.000,00-TL bedelli çekten borçlu olmadığının tespitine, birleşen 2016/935 esas sayılı dosyası bakımından; davalı ... A.Ş.2ne yönelik açılan davanın kabulü ile davacının ... Şubesine ait ... çek nolu 27/07/2016 keşide tarihli 30.000,00-TL bedelli çekten borçlu olmadığının tespitine karar verilmiş, karar birleşen davada temlik alan davalı ... A.Ş. vekili tarafından istinaf edilmiştir.İstinaf incelemesi, HMK'nın 355. maddesi gereğince, ileri sürülen istinaf başvuru nedenleri ve kamu düzeni yönüyle sınırlı olarak yapılmıştır. Her ne kadar birleşen davada davalı ... San. Tic. Ltd. Şti. hakkında açılan davayla ilgili Mahkemece bir karar verilmemişse de, bu konuda tarafların istinaf talebi bulunmadığından, bu hususa değinilmekle yetinilmiştir.Davalı temlik alan ...
 A.Ş. vekilinin istinaf talepleriyle sınırlı olarak yapılan incelemede; gerek İstanbul 10. İcra Hukuk Mahkemesinin imzaya itiraz nedeniyle açılan takibin iptali davasında, gerekse işbu davada alınan bilirkişi raporları ile dava ve takibe konu çekteki keşide tarihinde yapılan değişiklikle ilgili atılan parafın çeki keşide eden davacı şirket yetkilisine ait olmadığının tespit edildiği, Adli Tıp Kurumu’ndan alınan bilirkişi raporunda davacı şirket yetkilisinin imzalarının bulunduğu yeterli sayıda belgelerin incelendiği, bilirkişi raporunun denetime uygun olduğu, imza inkarı mutlak defilerden olup, herkese karşı ileri sürülebileceği, mahkemece birleşen davanın kabulüne karar verilmesinin yerinde olduğu, birleşen davada davalı ... A.Ş.’nin alacağı temlik aldığı ... A.Ş.’nin halefi olması nedeniyle, yargılama giderlerinden sorumlu tutulmasında usule aykırılık bulunmadığı, bu nedenle birleşen davada davalı davalı ... A.Ş. vekilinin istinaf istemlerinin yerinde olmadığı anlaşılmakla, istinaf talebinin reddine karar verilmiştir.
 
 H Ü K Ü M: Yukarıda açıklanan gerekçe ile: 1-6100 sayılı HMK.'nın 353/1-b-1 maddesi gereğince birleşen davada davalı ... A.Ş. vekilinin yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2024/1922 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1099557900)
 
 MAHKEME KARARI:İstanbul 2.Asliye Ticaret Mahkemesi'nin 02/03/2023 tarihli 2021/602E. - 2023/161 K. sayılı kararıyla; "...Somut olayda alonj üzerine atılan ibraz şerhinin sahte olduğu, bankaya yazılan müzekkere cevabından anlaşılmakla birlikte keşide tarihinde tahrifat yapıldığı ve gerçek keşide tarihinde de çeklerin ibraz edilmediği, bu haliyle davalının çeklere dayalı olarak keşideciye başvuru hakkını kaybettiği, davacı tarafça takipten dolayı borçlu olunmadığının tespitinin talep edildiği hususları bir arada değerlendirildiğinde Yargıtay 11. Hukuk Dairesi'nin 2021/3747 Esas 2022/5458 Karar sayılı ilamında da belirtildiği üzere kambiyo niteliğinde olmayan bir belge ile kambiyo senetlerine mahsus bir takip yapılamayacağından davanın kabulüne karar vermek gerekmiş, davacının kötü niyet tazminatı talebi yönünden davalının takibinde kötü niyetli olduğu bu aşamada ispat edilemediğinden kötü niyet tazminat talebinin reddine dair; 1-Davanın KABULÜ İLE; 2-Davacının keşidecisi olduğu 31/07/2021 tarihli 500.000,00 TL bedelli ve 30/06/2022 tarihli 500.000,00 TL bedelli ... Bankası'na ait çeklere dayalı olarak kambiyo senetlerine özgü haciz yolu ile başlatılan İstanbul ....
 İcra Dairesi'nin 2021/19814 Esas sayılı dosyasındaki takip nedeniyle davacının davalıya borçlu olmadığının tespitine, 3-Davacının kötü niyet tazminat talebinin reddine.." karar verildiği görülmüştür.
@@ -36,6 +40,8 @@ MAHKEME KARARI:İstanbul 2.Asliye Ticaret Mahkemesi'nin 02/03/2023 tarihli 2021/
 H Ü K Ü M:Yukarıda açıklanan gerekçe ile:1-6100 sayılı HMK.'nın 353/1-b-1 maddesi gereğince davalı vekilinin yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2024/1557 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1073781100)
 
 İHTİYATİ HACZE İTİRAZIN REDDİ KARARI: İlk derece mahkemesince 16/04/2024 tarihli ek karar ile; somut olayda itiraz eden tarafından çekin üzerinde tahrifat yapılarak düzenlendiğinden bahisle borca ve yetkiye itiraz ile ihtiyati haczin kaldırılması talep edildiği, borca yönelik itirazın İİK 265. maddesinde açıklanan tahdidi itiraz sebepleri arasında yer almadığı, borçlulardan ... Tic. Ltd. Şti'nin adresi Sirkeci-Fatih/İstanbul olduğundan, mahkemenin yetkili olduğu gerekçesiyle, ihtiyati hacze itirazın reddine karar verilmiştir.
 
@@ -57,9 +63,13 @@ Somut olayda dava ve takibe konu bononun lehtarı ...'ın Konya ..Ağır Ceza Ma
 
 ## İzmir BAM 14. HD 2024/1443 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1078269000)
+
 İstemde bulunan (Borçlu) vekili tarafından karşı tarafın eser sözleşmesi kapsamında verilen teminat senedine dayalı olarak icra takibi başlattığı, karşı tarafın ayrıca senette tahrifat yaptığı iddiasıyla zorunlu arabuluculuk süreci ve dava ikame edilinceye kadar hak kaybına uğramaması için İİK 72/3 maddesi uyarınca Manisa İcra Dairesi'nin 2023/111331 Esas sayılı dosyasına yatırılacak olan paranın alacaklıya ödenmemesi konusunda tedbir kararı verilmesini talep ettiği, …
 
 ## Ankara BAM 22. HD 2024/1359 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1085221700)
 
 Mahkemece, toplanan delillere ve tüm dosya kapsamına göre, yanlar arasında çekin ilk keşide edildiği tarih hususunda çekişme bulunmadığı, davacı yanın çekteki tahrifatın kendisinin bilgisi ve izni dahilinde yapılmadığını ileri sürdüğü, yapılan değişiklikler ve bilirkişi raporu incelendiğinde, çekin zorunlu unsuru olan keşide tarihinin değiştirildiği ve ödemeden sonra tahrifat yapıldığı, dava konusu edilen çekin tahrifattan önceki keşide tarihine göre ibraz süresi içerisinde çekin ibraz edilmediği, elden ödeme yapıldığı, süresinde ibraz edilmemiş çekin kambiyo vasfını yitirmiş olduğu belirtilerek davanın kabulüne, koşulları oluşmadığından kötüniyet tazminatı isteminin reddine karar verilmiştir.
 
@@ -69,6 +79,8 @@ Uyuşmazlık takibe dayanak çekin keşide tarihinde tahrifat olup olmadığı v
 
 ## Ankara BAM 22. HD 2024/1163 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1083884100)
+
 Mahkemece yapılan yargılama sonunda, tarafların bildirmiş olduğu deliller toplandıktan sonra dosyanın Grafolog bilirkişiye tevdi edildiği, söz konusu bilirkişi tarafından hazırlanan 14/02/2022 tarihli rapora göre, dava konusu, ...
 
 …
@@ -76,6 +88,8 @@ Mahkemece yapılan yargılama sonunda, tarafların bildirmiş olduğu deliller t
 Dosya incelendiğinde davaya konu çekin tahrif edilmemiş halinin 20/06/2016 tarihli olduğu, bedelinin ise 24.000,00 TL ancak çekin süresinde bankaya ibraz edilmediği, daha sonra çekin keşide tarihinin 30/11/2016 olarak bedelinin de 84.000,00 TL olarak tahrif anlaşılmaktadır. Bu haliyle süresinde bankaya ibraz edilmediğinden çek, kambiyo vasfını yitirmiştir.
 
 ## Ankara BAM 22. HD 2024/1161 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1074503500)
 
 Mahkemece; bankanın kanundan doğan özen yükümlülüğünü yerine getirirken uyguladığı işlem nedeniyle sorumlu tutulmayacağı, kaldı ki banka çalışanlarının kriminal uzman olmadığı için kendilerinden beklenenin ilk bakışta veya herhangi bir teknik destek almadan yaptıkları incelemeyle senedin sahte olup olmadığını belirlemeleri gerektiği, nitekim dosya kapsamında bulunan Büyükçekmece 6.
 
@@ -105,6 +119,8 @@ Tahrifat iddiası sebebiyle lehtar şirket yetkilisi ... ve hamil ... hakkında 
 2-6100 sayılı HMK'nın 353/1-a-6 maddesi gereğince Antalya 1. Asliye Ticaret Mahkemesi'nin 15/06/2021 tarih ve ...Esas ... Karar sayılı kararının KALDIRILMASINA …
 
 ## Diyarbakır BAM 11. HD 2024/346 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1088745000)
 
 Davacı vekili; müvekkilinin dava dışı .… Ltd.Şti’den aldığı ....Bankasına ait, keşidecisi ... olan .... keşide tarihli....TL bedelli.. nolu çeki, dava dışı başka bir şirkete ciroladığını, dava dışı hamil tarafından çekin bankaya ibrazı üzerine, imza uyuşmazlığı sebebiyle muhatap banka tarafından ödemenin yapılmadığını, bunun üzerine müvekkili şirketin ciro silsilesi içerisinde kendisinden sonra gelen cirantaya çekin ödemesini yaparak çek aslını teslim aldığını, çek aslının geri gelmesi ile müvekkili şirketin yeniden hamil olduğunu, çek aslının önceki cirantaya ödeme nedeniyle teslim edilecekken, çek aslının müvekkili şirket yetkilisinin cebinde yıkanarak zayi olduğunu belirterek çekin iptaline karar verilmesini talep etmiştir.
 

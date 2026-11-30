@@ -23,17 +23,23 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 12. HD 2012/30447 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/61050800)
+
 Somut olayda, takibe konu senette tahrifat yapılması nedeniyle asıl alacağın 30.000,00 TL kısmının ve işlemiş faizinin iptal edildiği görülmektedir. Yukarıda açıklana İİK.nun 169/a maddesinde, alacaklı aleyhine tazminata ilişkin düzenleme getirildiği halde, para cezasına ilişkin hükme yer verilmemiştir. Bu durumda, mahkemece, İİK.nun 169/a-5 maddesi hükmüne aykırı olarak takibin durması yerine iptaline karar verilmesi ve İİK.nun 169/a-6.maddesi hükmüne aykırı olarak alacaklı aleyhine para cezasına hükmedilmesi isabetsiz olup, kararın bu nedenle bozulması gerekir ise de, anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden kararın düzeltilerek onanmasına karar verilmiştir.
 
 SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile, Kadıköy 2.İcra Mahkemesinin 01/03/2012 tarih ve 2011/790 E.-2012/184 K. sayılı kararının hüküm bölümünün birinci bendinde yer alan “iptaline” ifadesinin karar metninden çıkarılmasına …
 
 ## Yargıtay 12. HD 2012/14627 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/58602000)
+
 4949 sayılı yasa ile değişik İİK.nun 170/3.maddesi uyarınca takip geçici olarak durdurulmuş ise itirazın reddi halinde borçlu tazminata ve para cezasına mahkum edileceği hükmü düzenlenmiştir. Somut olayda 08.09.2008 vadeli 192.000,00 TL miktarlı senede dayalı olarak kambiyo senetlerine mahsus haciz yoluyla yapılan takipte, alacaklı 192.000,00 TL asıl alacak üzerinden takibe geçmiş olup imzaya itiraz üzerine takip mahkemenin tensip kararıyla durdurulmuştur. Yapılan yargılama sonunda istemin mahkemece reddine karar verilmiş, ayrıca takip durdurulduğundan asıl alacak üzerinden %40 tazminata, takip konusu alacağın da %10 oranında 26.949,12 TL para cezasına mahkum etmiştir. Yukarıda anılan madde hükmüne göre para cezası asıl alacak üzerinden verilmesi gerekirken takip konusu alacağın tamamı üzerinden verilmesi isabetsiz olup, kararın bu nedenle bozulması gerekir ise de, anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması yoluna gidilmiştir.
 
 SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile Milas İcra Mahkemesi'nin 28.12.2011 tarih ve 2010/237 E.-2011/320 K. sayılı kararının hüküm bölümünün para cezasına ilişkin 3. paragrafındaki “Davacının, takip konusu alacağın %10'u üzerinden İcra İflas Kanunu’nun 170/3 maddesi uyarınca 26.949,12 TL para cezası ile cezalandırılmasına” ibaresinin karar metninden çıkarılmasına, yerine “Davacının, takip konusu asıl alacağın %10’u olan 19.200,00 TL para cezası ile cezalandırılmasına” kelimelerinin yazılmasına, kararın düzeltilmiş bu şekliyle İİK 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA)
 
 ## Yargıtay 12. HD 2012/3763 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/60747600)
 
 4949 Sayılı Kanunla değişik İİK.'nun 169/a-6. maddesi uyarınca takip durdurulmuş ise itirazın reddi halinde borçlu, diğer tarafın isteği üzerine takip konusu alacağın %40'ndan aşağı olmamak üzere tazminata mahkum edilir. Somut olayda 15.000'er TL bedelli iki adet bonoya dayalı olarak kambiyo senetlerine mahsus haciz yoluyla yapılan takipte, alacaklı 30.000,00 TL asıl alacak üzerinden takibe geçmiş olup borca itiraz üzerine takibin 20.000 TL'lik kısmı mahkemenin tensip kararıyla durdurulmuştur. Yapılan yargılama sonunda istemin reddedilmesi üzerine mahkemece, bonolarda tahrifat olmadığından itirazın reddi ile, 30.000,00 TL üzerinden alacaklı lehine tazminata karar verilmiş ise de, yukarıda anılan madde hükmüne göre tazminata, takipteki itiraz edilen asıl alacak yerine asıl alacağın tamamı üzerinden hükmedilmesi isabetsiz olduğu gibi, borçlunun icra mahkemesine başvurusu borca itiraz niteliğinde olup, borca itiraz hakkında uygulanması gereken İİK.nun 169/a-son maddesinde itirazın reddi halinde borçlunun para cezası ile sorumlu tutulacağına ilişkin bir hüküm bulunmadığı halde aleyhine para cezasına hükmedilmesi de isabetsizdir.
 Kararın bu nedenlerle bozulması gerekir ise de, anılan yanlışlıkların giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması yoluna gidilmiştir.
@@ -42,17 +48,23 @@ SONUÇ :Borçlunun temyiz itirazlarının kısmen kabulü ile Konya 3. İcra Mah
 
 ## Yargıtay 12. HD 2012/439 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/57296600)
+
 Borçlular söz konusu taleplerinde sadece senette tahrifat yapılmasına ilişkin olup, ayrıca ödeme emrinin iptaline ilişkin bir talepleri bulunmamaktadır. Bu durumda mahkemece tahrifat yapılan kısım yönünden itirazın kabulüne karar vermek gerekirken, talep olmamasına rağmen ödeme emrinin iptaline karar verilmesi isabetsizdir. Ayrıca borçlunun icra mahkemesine başvurusu borca itiraz niteliğinde olup, İİK.'nun 169/a maddesinde itirazın kabulü halinde alacaklının, takip konusu alacağın %20'sinden aşağı olmamak üzere tazminatla sorumlu olacağı belirlenmiş, para cezasına ilişkin bir hüküm olmadığı halde mahkemece para cezasına hükmedilmesi de doğru değildir. Mahkemece kararın bu nedenle bozulması gerekir ise de, yapılan yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden kararın düzeltilerek onanması yoluna gidilmiştir.
 
 SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile Afyonkarahisar 1. İcra Hukuk Mahkemesi'nin 2010/98 Esas, 2011/69 K. sayılı kararının hüküm bölümünün ödeme emrinin iptaline ilişkin 2 nolu bendinin ve para cezasına ilişkin 4 nolu bendinin karar metninden çıkarılmasına …
 
 ## Yargıtay 12. HD 2011/15434 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/62697400)
+
 İİK.nun 169/a-6. maddesi uyarınca, mahkemece borca itirazın kabulüne karar verilmesi halinde, icra takibinin durdurulmasına karar verilmesi gerekirken, takibin iptaline karar verilmesi ve alacaklının İİK.nun 169/a-3-6 maddesi hükmüne göre %10 para cezası ve %20 tazminata mahkum edilmesi gerekirken, kambiyo senetlerine mahsus yola ilişkin imzaya itiraz halinde uygulanması gereken 170/son maddesine göre tazminat ve para cezasına hükmedilmesi isabetsiz olup, hükmün bu nedenlerle bozulması gerekir ise de; sonuçta verilen tazminat ve para cezası yukarıda açıklanan yasa hükümlerine göre de uygun olduğundan hatalı değerlendirme bozma nedeni yapılmayarak diğer yanlışlığın düzeltilerek onanması yoluna gidilmiştir.
 
 SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile Bursa 1. İcra Mahkemesinin 11.11.2010 tarih ve 2010/247 Esas, 2010/1176 Karar sayılı kararının hüküm kısmının birinci bendindeki "takibin 170/a-b maddesi gereğince iptaline" sözcüklerinin karar metninden çıkarılmasına …
 
 ## Yargıtay 12. HD 2011/994 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/56415700)
 
 Somut olayda, takip dayanağı bonolarda tanzim yeri gösterilmediği gibi, tanzim edenin adı ve soyadı yanında yazılı olan "....... Mah. ...... Cad. ...... Apt. ...... ESK" adresinde idari birim de yazılı değildir. Tanzim yerinin hiçbir kuşku ve duraksamaya yer vermeyecek şekilde açıkça gösterilmesi gerekir. 14.12.1992 tarih ve 1991/1-1992/5 sayılı İçtihadı Birleştirme Kararında açıklandığı üzere, kısaltılmış olarak yazılan keşide yerinin yukarıda yazılı ilkeye uygun bulunmaması halinde takip dayanağı belgenin kambiyo vasfında kabulü mümkün değildir. Borçlunun İİK.nun 170/a-son maddesi anlamında borcu kısmen veya tamamen kabulü de bulunmamaktadır. O halde takibin İİK.nun 170/a maddesi uyarınca iptali yerine, işin esası incelenerek yazılı gerekçelerle iptali sonucu itibari ile doğrudur. Ancak iptal kararının yasal dayanağının İİK.nun 170/a maddesi olması gerektiğinden ve bu maddede tazminat öngörülmediğinden borçlu yararına tazminata hükmedilmesi isabetsiz olup, hükmün bu nedenle bozulması gerekir ise de, anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması yoluna gidilmiştir.
 
@@ -62,11 +74,15 @@ SONUÇ :Alacaklı vekilinin temyiz itirazlarının kısmen kabulü ile Eskişehi
 
 ## Yargıtay 12. HD 2010/31738 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/58504800)
+
 İİK. nun 170/3.maddesine göre icra mahkemesi aynı kanunun 68/a maddesine göre yapacağı inceleme sonunda inkar edilen imzanın borçluya ait olmadığı kanaatine varırsa itirazın kabulü birlikte takibin durdurulmasına ve 4.fıkra uyarınca alacaklının senedi takibe koymada kötü niyeti veya ağır kusuru bulunduğu takdirde, borçlu yararına takip konusu alacağın %20’sinden aşağı olmamak üzere tazminata ve alacağın %10’u oranında para cezasına karar verir.Somut olayda, imzaya itirazı kabul edilen borçlu A. K. takip dayanağı bonoların tanzim edenidir. Bonolar lehdarın cirosu ile 3.kişiye, onun cirosu ile de alacaklı ........... İç ve Dış Tic. Ltd. Şti.ne geçmiş olup yetkili hamil olan alacaklının arada başka ciroların bulunması nedeniyle, tanzim eden borçlu ile doğrudan ilişki içinde bulunmadığının kabulü zorunludur. Bu durumda adı geçenin bonoyu takibe koymada ne surette kötü niyetli veya ağır kusurlu olduğu kanıtlanmadan tazminat ve para cezası ile sorumlu tutulması doğru değildir.
 
 SONUÇ : Borçlu ......... Et. Amb. Kırt. San. ve Tic. Ltd. Şti. vekilinin ve alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda (1).maddede yazılı nedenlerle borçlu ........ Et. Amb. Kırt. San. ve Tic. Ltd. Şti. yararına, (2).maddede yazılı nedenlerle alacaklı yararına İ.İ.K. 366 ve H.U.M.K.’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2010/16499 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/65786100)
 
 TTK.nun 688. maddesi uyarınca vade bononun unsurlarından olsa da, aynı kanunun 689/2. maddesi gereğince vadesi gösterilmemiş bir bono görüldüğünde ödenmesi şart bir bono sayılır. TTK.nun 690. maddesi uyarınca bonolar hakkında da uygulanması gereken poliçelerdeki vadeye ilişkin aynı kanunun 616. maddesi "Görüldüğünde ödenmek üzere keşide olunan poliçe, ibrazında ödenir. Böyle bir poliçenin keşide gününden itibaren 1 yıl içinde ödenmesi için ibrazı lazımdır" hükmünü içermektedir.
 
@@ -76,6 +92,8 @@ SONUÇ :Alacaklı vekilinin temyiz itirazlarının kabulü ile Ankara 1.İcra Ma
 
 ## Yargıtay 12. HD 2010/11898 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/65356100)
+
 Kambiyo senetlerine mahsus haciz yolu ile takipte borçlu şirket ve borçlu ... yönünden İİK'nun 170.maddesinin üçüncü fıkrası ile takibin durdurulmasına karar verilmiş olup, aynı maddenin son fıkrası uyarınca senedi takibe koymada kötü niyeti ve ağır kusuru bulunan alacaklı aleyhine takip konusu alacağın %20'sinden aşağı olmamak üzere tazminata ve %10 oranında para cezasına mahkum edilir.
 
 …
@@ -84,11 +102,15 @@ SONUÇ : Alacaklı vekilinin temyiz itirazlarının kısmen kabulü ile Marmaris
 
 ## Yargıtay 12. HD 2008/8269 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/71923100)
+
 Alacaklının kambiyo senetlerine mahsus haciz yoluyla başlattığı takipte dayanak senet TTK. 688/6. maddesinde belirtilen tanzim yerini unsurunu taşımadığı gibi, aynı kanunun 689. maddesinde de belirtildiği gibi, tanzim edenin ad ve soyadı yanında da yazılı bir yer belirtilmediğinden bono vasfında değildir. Mahkemece bu nedenle İİK. 170/a maddesi gereğince re'sen takibin iptaline karar vermek gerekirken işin esası incelenerek alacaklı aleyhine %40 icra inkar tazminatı ve %10 para cezasına hükmolunması doğru görülmemiştir.
 
 SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2006/25029 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/66510100)
 
 Borçlu şirketin yetkilisi olan ...'nun takip konusu bonolarda iki imzasının bulunduğu görülmektedir. İtirazla ilgili 688/7.maddesi hükmü aynen "senedi tanzim edenin imzasını" içermekte olup bu yasal düzenleme karşısında bonoda sorumluluk altına girmek için bir imzanın yeterli olduğu, birden ziyade imzanın zorunlu olmadığı bu durumda adı geçen şirket yetkilisinin imzalarından birinin kendi adına, diğerinin de senetlerde borçlu olarak gözüken yetkilisi olduğu şirket adına atıldığının kabulü gerekir.
 Ayrıca ilgili senetlerin herbirinde borçlu şirketin ünvanının tam olarak yazılmış olması nedeniyle TTK.nun 322.maddesine de aykırı herhangi bir durum bulunmadığından borçlu şirket vekilinin bu hususlara yönelik temyiz itirazları yerinde değil ise de, borçlunun İcra Mahkemesine başvurusu; imzaya itiraz değil, borca itiraz niteliğinde olup, bu hususa ilişkin 4949 Sayılı Kanunla değişik İİK.nun 169a-6.maddesi uyarınca takibin mahkemece durdurulması ve borçlunun itirazı reddi halinde sadece icra inkar tazminatına hükmedilmesi gerekirken ayrıca asıl alacağın %10'u oranında para cezasına da hükmedilmesi isabetsiz olup, kararın bu nedenle bozulması gerekir ise de, yapılan bu yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması yoluna gidilmiştir.
@@ -96,6 +118,8 @@ Ayrıca ilgili senetlerin herbirinde borçlu şirketin ünvanının tam olarak y
 SONUÇ :Borçlu vekilinin temyiz itirazlarının kısmen kabulü ile İstanbul 1.İcra Mahkemesinin 28.09.2006 tarih ve 2006/329 E. - 2006/1698 K. sayılı kararının hüküm bölümünün 2 nolu fıkrasının "B" bendindeki para cezası ile ilgili kısmın karar metninden çıkarılmasına, kararın düzeltilmiş bu şekliyle İİK.366. ve HUMK.438. maddeleri uyarınca (ONANMASINA)
 
 ## Yargıtay 12. HD 2006/22409 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/75404900)
 
 Kambiyo senetlerine mahsus haciz yoluyla icra takibi senet lehdarı tarafından borçlu keşideci aleyhine başlatılmıştır. Alacaklının takipten feragatı borçlunun itirazından sonradır. İtiraz tarihi itibariyle uygulanması gereken İİK'nun 4949 sayılı Kanunla değişik 170/4.maddesinde icra mahkemesince itirazın kabulüne karar verilmesi halinde senedi takibe koymadan kötüniyeti veya ağır kusuru bulunduğu taktirde alacaklıyı senede dayanan takip konusu alacağın %20'sinden aşağı olmamak üzere icra inkar tazminatına ve alacağın %10'u oranında para cezasına mahkum eder yasal düzenlemesine yer verilmiştir. Bu durumda, borçlunun imzaya itirazının kabulü halinde lehdar konumunda olan alacaklı aleyhine icra inkar tazminatına ve para cezasına hükmedilebileceğinden, bu durumda borçlunun istemin sonuçlandırılması gerekirken yazılı şekildeki mahkemenin aksine görüşünde isabet bulunmamaktadır.
 
@@ -115,6 +139,8 @@ Davacı vekilinin ihtiyati tedbir talebinin reddine dair ilk derece mahkemesinin
 
 ## İstanbul BAM 13. HD 2025/716 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1149008100)
+
 Bakırköy .. İcra Müdürlüğü'nün ... esas sayılı dosyası kapsamından, davacının davalı aleyhine beş adet bonoya dayalı olarak 15.000,00-TL asıl alacak, 285,66-TL işlemiş faiz olmak üzere, toplam 15.285,66-TL'nin tahsili amacıyla kambiyo takibi başlatıldığı anlaşılmıştır. Bakırköy 4 İcra Hukuk Mahkemesi'nin 2016/1043 esas, 2018/125 karar sayılı dosyası kapsamından, eldeki dosya davalısının İİK'nun 170 maddesi kapsamında yasal süre içerisinde, takip dayanağı bonolardaki imzaya itiraz ettiği, mahkemece yaptırılan imza incelemesi sonucu, bonolardaki imzanın davalıya ait olmadığının tespit edildiği ve 08/02/2018 tarihli karar ile itirazın kabulüne ve takibin durdurulmasına karar verildiği, anılan kararın taraflarca kanun yoluna başvurulmaması üzerine 10/04/2018 tarihinde kesinleştiği, böylece anılan kambiyo takibinin iptal olduğu anlaşılmıştır. İİK'nun 170/3 fıkrası uyarınca, icra mahkemesi İİK'nun 68/a maddesinin dördüncü fıkrasına göre yapacağı imza incelemesi sonucunda, inkar edilen imzanın borçluya ait olmadığına kanaat getirirse itirazın kabulüne karar verir. Bu karar ile takip durur. Alacaklının genel hükümlere göre dava açma hakkı saklıdır.
 İcra mahkemesi tarafından imza itirazının kabul edilmesi yanında, alacaklı aleyhine tazminat ve para cezasına da hükmedilmiş, ancak alacaklı genel hükümlere göre dava açmış ise para cezasının tahsili genel mahkemede görülen davanın sonuna kadar tehir olunur.
 
@@ -123,6 +149,8 @@ Bakırköy .. İcra Müdürlüğü'nün ... esas sayılı dosyası kapsamından,
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2024/999 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1051031200)
 
 Şti. ve dava dışı …
 
@@ -160,6 +188,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davalının istinaf b
 
 ## Sakarya BAM 7. HD 2024/840 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1027118100)
+
 Davalı vekili cevap dilekçesinde özetle; Davacının imza itirazında bulunmuş olsa da, dava konusu senetler; karşı yanın Han Mimarlık firmasının müvekkil şirkete olan borcuna istinaden müvekkil şirkete ciro edilerek ...’ın eşi ... tarafından, imzalı bir şekilde müvekkile teslim edildiğini, davacının imza itirazlarını kabul etmemekle birlikte; bir ihtimal, bu senetlerin davacı yanın eşi ile birlikte davacı adına imzalanmış olabileceğini, zira, davaya konu dört senet incelendiğinde; bu senetlerin dördünün “Han Mimarlık ...” adına imzalanmakla birlikte, bir tanesinin ... adı yazılarak imzalandığı, ancak sonrasında bu imzanın ve ... adının üzeri çizilerek tekrardan Han Mimarlık ...” yazılarak imzalandığını, burada önemli olan husus, ... adına atılan imza ile ... adına atılan imzanın birebir aynı olduğunu, bu durum, senetlerin davacı ... ve dava dışı eşi ... tarafından Han Mimarlık ... adına müvekkile ciro edildiği sonucunu ortaya koyduğunu, bu nedenlerle davanın reddini talep etmiştir.
 
 …
@@ -176,6 +206,8 @@ Dava menfi tespit talebine ilişkindir.
 İlamın kesinleşmesi üzerine münderecatına göre ve ayrıca hükme hacet kalmadan icra kısmen veya tamamen eski hale iade edilir. Borçluyu menfi tespit davası açmaya zorlayan takibin haksız ve kötü niyetli olduğu anlaşılırsa, talebi üzerine, borçlunun dava sebebi ile uğradığı zararın da alacaklıdan tahsiline karar verilir. Takdir edilecek zarar, haksızlığı anlaşılan takip konusu alacağın yüzde yirmisinden aşağı olamaz. Davacı istirdat davasında yalnız paranın verilmesi lazım gelmediğini ispata mecburdur. Kambiyo senetlerine dayalı olarak başlatılan takiplerde imzaya itiraz İİK.nın 170. maddesinde düzenlenmiş olup, bu maddenin üçüncü fıkrasında, icra mahkemesince imza incelemesinin aynı Kanunun 68/a maddesinin dördüncü fıkrasına göre yapılması gerektiğine işaret edilmiştir. İİK.nun 68/a maddesinin dördüncü fıkrasında ise; “İmza tatbikinde Hukuk Usulü Muhakemeleri Kanunu'nun bilirkişiye ait hükümleri ile 309. maddesinin 2. 3. ve 4. fıkraları ve 310. 311. ve 312. maddeleri hükümleri uygulanır.” hükmü yer almaktadır.
 
 ## Sakarya BAM 7. HD 2024/108 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/993610200)
 
 Davacı vekili dava dilekçesinde özetle; davalı tarafça müvekkili şirket aleyhine kambiyo senetlerine mahsus haciz yolu ile icra takibi başlatıldığını, toplam beş adet senedin icra takibine konu edildiğini, Gebze İcra dairesi 2021/24799 Esas sayılı dosyasından müvekkili şirkete tebligat yapılmadığını, müvekkili şirketin icra takibini bu nedenle öğrenemediğini, zamanında itiraz edemediğini, bu nedenle müvekkili şirketin taşınmazlarının haciz edildiğini, ilgili icra dosyasında yer alan dayanak belgelerdeki imzaların müvekkili şirketi temsile yetkili olan ...'a ait olmadığını, mahkememizce bilirkişi incelemesi yapıldığı vakit senette yer alan imzaların müvekkili şirket yetkilisinin el ürünü olmadığının ortaya çıkacağını, şirketin böyle bir borcu bulunmadığını, davalı şahıs ile şirketin geçmişe dayalı herhangi bir ticareti olmadığı gibi şirket yetkilisi ve çalışanlarının davalıyı kesinlikle tanımadıklarını, senedin asıl lehtarı olan ... ile de müvekkili şirkettin herhangi bir ticaretinin söz konusu olmadığını, bu şahsın defalarca müvekkili şirket yetkilisinden para talep ettiğini, bunun üzerine şirket yetkilisi hakkında karakola şikayetçi olduğunu, bu nedenle lehtar ...'ın senedi ...'e
 ciro ederek takip yaptığını, söz konusu bu şahısların dava dosyalarında olduğu gibi sahte senetler düzenlediğini ve mağdurlardan bu senetler karşılığında para talep ettiklerini, davalı tarafın icra takibi başlatmadan önce defalarca şirket yetkilisine ve çalışanlarına ulaşarak para talep ettiğini, ancak müvekkil şirket yetkilerinin şahsın bu talepleri ve tehditleri sonucunda karakola giderek hakkında şikayetçi olduklarını, yetkileri olmadığı halde şirket çalışanları tarafından bu senetlerin doldurulmuş olma olasılığı veya şirket kaşesinin taklit edilerek bu senetlerin doldurulduğunun muhtemel olduğunu, dolayısıyla senetlerdeki imzalar sahte olduğu gibi gerçek bir borç ilişkisi de söz konusu olmadığını, hakkında icra takibi yapılmış olmasının müvekkili şirketin ticari geleceğini olumsuz şekilde etkileyebileceğinden ve senetler üzerindeki imzaların müvekkili şirket yetkilisine ait olmaması nedeniyle telafisi güç durumların yaşanmasının muhtemel olduğunu, müvekkilinin taşınmazlarının haciz edildiğini, açıklanan nedenlerle icra veznesine yatırılan paranın alacaklı tarafa ödenmemesi için belli bir teminat karşılığında tedbir kararı verilmesini talep ettiklerini, tüm bu nedenlerle her

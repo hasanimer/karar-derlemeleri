@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 12. HD 2024/9602 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1100158700)
+
 Takip dayanağı bononun bedel bölümünde tahrifat yapıldığının saptanması halinde, senedin tahrifattan önceki miktar için geçerli sayılması gerektiğinden bononun 500,00 TL bedelli olmasına rağmen tahrifat yapılarak 852.500,00 TL'ye dönüştürüldüğü kabul edilerek bu bonoya dayanılarak başlatılan takibe itirazın kabulü ile takibin 852.000,00 TL'lik kısım ve fer'ileri için durdurulmasına, takibin 500,000 TL asıl alacak üzerinden devamına karar verilmesinin yerinde olduğu görülmekle Bölge Adliye Mahkemesince, imza itirazının reddi yönünden hükmedilen inkar tazminatı ve para cezasının takibin devamına karar verilen 500,00 TL asıl alacak üzerinden hükmedilmesi gerekirken belirsizliğe sebep olacak şekilde hüküm tesisi isabetsiz olup, bu husus bozma sebebi ise de anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından, Bölge Adliye Mahkemesi kararının düzeltilerek onanması gerekmiştir.
 
 …
@@ -29,6 +31,8 @@ Takip dayanağı bononun bedel bölümünde tahrifat yapıldığının saptanmas
 Borçlunun temyiz itirazlarının kabulü ile Samsun Bölge Adliye Mahkemesi 4. Hukuk Dairesi’nin 12.06.2024 tarih ve 2024/897 E - 2024/1625 K. sayılı kararının hüküm fıkrasının imza itirazına ilişkin 1) numaralı bendinde yazılı “… asıl alacağın … asıl alacağın …” sözcüklerinin çıkartılarak yerine “… asıl alacak 500,000 TL’nin … asıl alacak 500.00 TL’nin….. …” sözcüklerinin yazılmasına, Bölge Adliye Mahkemesi kararının yukarıda yazılı gerekçe ile 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesinin göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 370/2. maddesi uyarınca bu şekli ile DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 11. HD 2024/7887 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1099401900)
 
 Davalı vekili cevap dilekçesinde; davacı tarafından icra takibine ve imzaya icra mahkemesi nezdinde itiraz edildiğini, aynı konu hakkında derdest bir davanın olması ve hukuki yarar yokluğu nedeni ile davanın reddine karar verilmesi gerektiğini, dava konusu çekin kredi borçlarının bir kısmının ödenmesi amacı ile temlik cirosu ile dava dışı şirket tarafından müvekkili bankaya verildiğini, çek ile ilgili olarak davalı bankanın alacaklı olması nedeni ile icra takibi başlatıldığını, çek üzerinde çıplak gözle yapılan incelemede çekin tüm şekli unsurlarının tam olduğunu, çek üzerindeki keşide tarihinde yapılan düzeltmenin ise imza ile onandığının anlaşıldığını, davalı bankanın ciro yolu ile kendisine devredilen ve ödenmeyen alacakları tahsil için çeke dayalı olarak icra takibi yapmasında hukuka aykırılık olmadığını, çek ile ilgili olarak yasal hakkını kullanan ve kötü niyetli olmayan müvekkili ile ilgili manevi tazminat talebinin de reddi gerektiğini savunarak davanın reddini istemiştir.
 

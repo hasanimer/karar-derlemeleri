@@ -46,6 +46,8 @@ Dava konusu işlemlerin iptaline ilişkin...İdare Mahkemesi kararına yönelik 
 
 ## Danıştay 13. D. 2019/617 E., 2024/1502 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1089549500)
+
 Bayilik lisansı sahibi davacıya ait akaryakıt istasyonunda 13/09/2017 tarihinde gerçekleştirilen denetimde ilan panosunda belirtilenin üstünde bir fiyattan akaryakıt satıldığının tespit edildiğinden bahisle 5015 sayılı Petrol Piyasası Kanunu'nun 19. maddesinin yedinci fıkrası uyarınca 87.814,00-TL idarî para cezası verilmesine ilişkin ... tarih ve ... sayılı Enerji Piyasası Düzenleme Kurulu (Kurul) kararının iptali istenilmiştir.
 
 …
@@ -68,6 +70,8 @@ Dava konusu işlemin iptaline ilişkin İdare Mahkemesi kararına yönelik istin
 
 ## Danıştay 4. D. 2023/6772 E., 2023/7253 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1058095500)
+
 İzmir ili, Bornova İlçesi, … Mahallesi, … Sokak, No:… adresinde, unlu mamuller, şuruplu ve sütlü tatlılar pasta ve pastacılık ürünleri imalatı alanında faaliyet gösteren davacı şirketin 2013/236 sayılı işyeri açma ve çalıştırma ruhsatının iptaline ilişkin … gün ve … sayılı işlemin iptali istenilmiştir.
 
 …
@@ -89,6 +93,8 @@ giderilmediğinin tespit edildiği ve davacı şirkete ait işyeri açma ve çal
 Temyize konu … Bölge İdare Mahkemesi … İdare Dava Dairesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 4. D. 2023/7169 E., 2023/7166 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1050955700)
 
 Davacı tarafından, Ankara İli, Çankaya İlçesi, ... Mahallesi, ... Caddesi, No:... adresinde Emlak Bürosu olarak faaliyet gösteren işyerinde 31/10/2019 tarihinde yapılan kontrolde, işyeri açma ve çalışma ruhsatı olmadan faaliyette bulunulduğunun tespit edildiğinden bahisle, 1608 sayılı Kanunun 1. maddesi uyarınca davacıya 320,00-TL idari para cezası verilmesine, ayrıca işyeri açma ve çalışma ruhsatı alınıncaya kadar 3572 sayılı Kanun ve İşyeri Açma ve Çalışma Ruhsatlarına İlişkin Yönetmelik hükümleri uyarınca işyerinin kapatılmasına ilişkin Çankaya Belediye Encümeninin ... tarih ve ... sayılı işlemi ile Çankaya Belediye Başkanlığı Zabıta Müdürlüğü'nün 25/11/2019 tarihli mühürleme tutanağının iptali istenilmiştir.
 
@@ -114,6 +120,8 @@ Temyize konu ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin ... tarih ve
 
 ## Danıştay 4. D. 2023/9114 E., 2023/6741 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1048104500)
+
 "Kırıkkale İli, … Mahallesi, … Sok No:…" adresinde Otel ve Lokanta olarak faaliyet gösteren davacı şirkete ait işyerinin ruhsatsız olarak faaliyet gösterdiğinden bahisle kapatılmasına ilişkin … tarih ve … sayılı Zabıta Müdürlüğü işleminin iptali istenilmiştir.
 
 …
@@ -136,6 +144,8 @@ Temyize konu … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararın
 
 ## Danıştay 4. D. 2023/8554 E., 2023/6628 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1049105200)
+
 Eskişehir ili, Odunpazarı ilçesi, ... Mahallesi, ... Bulvarı, No:… adresinde, "..." isimli işyerinde, İşyeri Açma ve Çalışma Ruhsatı olmadan faaliyet gösterildiğinden bahisle, 1608 sayılı Kanun'un 1. maddesi uyarınca ruhsat alınıncaya kadar işletmenin faaliyetinin men'ine ve davacıya 227,00-TL para cezası verilmesine ilişkin … tarih ve … sayılı Odunpazarı Belediye Encümeni kararının iptali istenilmiştir.
 
 …
@@ -155,6 +165,8 @@ Bu durumda; davacı tarafından işletilen işyerinin, işyeri açma ve çalış
 Temyize konu … Bölge İdare Mahkemesi ... İdare Dava Dairesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 4. D. 2023/7787 E., 2023/6271 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047076600)
 
 Ankara İli, Etimesgut İlçesi, …Mahallesi, …Caddesi, No:…adresinde faaliyet gösteren işyerine ait lokanta faaliyet konulu …tarih ve …sayılı işyeri açma ve çalışma ruhsatının iptaline ilişkin …tarihli ve …sayılı işleminin iptali istenilmiştir.
 
@@ -183,6 +195,8 @@ sayılı kararının BOZULMASINA …
 
 ## Danıştay 4. D. 2023/8990 E., 2023/6062 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1042822000)
+
 Davacıya ait "haber ajansı" faaliyet konulu işyerinin faaliyetten men edilmesine ve idari para cezası ile cezalandırılmasına ilişkin, … tarih ve … sayılı Ereğli Belediyesi Encümen Kararı'nın iptali istenilmiştir.
 
 …
@@ -203,6 +217,8 @@ tarih ve … sayılı yazısı ile isteğe bağlı yayın hizmeti lisansı belge
 Temyize konu … Bölge İdare Mahkemesi ... İdare Dava Dairesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 4. D. 2023/7084 E., 2023/5519 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1024862100)
 
 Ankara ili, Çankaya ilçesi, … Mahallesi, … caddesi, No:… adresinde bulunan güzellik salonu olarak faaliyette bulunan işyerinde yapılan denetimde işyeri açma ve çalışma ruhsatı olmadan faaliyet gösterildiğinden bahisle 392,00 TL para cezası uygulanmasına ve işyeri açma çalışma ruhsatını alıncaya kadar işyerinin kapatılmasına ilişkin Çankaya Belediye Encümeninin … tarihli ve … sayılı işlemi ile 23/01/2021 tarihinde kapamaya hazır hale getirilmesine ilişkin 18/01/2021 tarihli Çankaya Belediye Başkanlığı Zabıta Müdürlüğü işleminin iptali istenilmiştir.
 
@@ -227,6 +243,8 @@ Bu durumda, davacının ruhsatsız olarak faaliyette bulunduğuna ilişkin tutan
 Temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2021/10300 E., 2023/5420 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998036800)
 
 Mersin ili, Anamur ilçesi, ... Mahallesi, ... Mevkiinde bulunan ... ada, ... parsel sayılı taşınmazda, davacı şirket tarafından izinsiz sera inşaatı yapıldığından bahisle; 3194 sayılı İmar Kanunu'nun 42. maddesinin ikinci fıkrası uyarınca davacı şirkete 3.813.497,76-TL para cezası verilmesine ilişkin ... gün ve .. sayılı Anamur Belediye Encümeni kararı ile anılan encümen kararının dayanağı niteliğindeki 01/10/2019 tarihli yapı tatil zaptının iptali istenilmiştir.
 

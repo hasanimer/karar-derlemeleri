@@ -94,6 +94,8 @@ Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile an�
 
 ## Danıştay 6. D. 2023/7651 E., 2025/4346 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188933500)
+
 Uyuşmazlık konusu çevre düzeni planında değişiklik yapma yetkisinin Çevre, Şehircilik ve İklim Değişikliği Bakanlığında olduğu, dava konusu taşınmazın tarım arazisi olduğu, yapılaşmaya açılmasının uygun olmadığı ileri sürmektedir.
 
 …
@@ -105,6 +107,8 @@ Uyuşmazlık konusu çevre düzeni planında değişiklik yapma yetkisinin Çevr
 Bu durumda anılan plan değişikliğinin hazırlık aşamasında olduğunun ve onaylanmak üzere Bakanlığa gönderildiğinin kabul edilebilmesi için belediye internet sayfasında ilan edilmemesi gerektiği gibi ilanda belediye meclisince onaylanan planın öneri plan olduğu ve Bakanlığa sunulacağının da belirtilmediği, bu nedenle plan değişikliğinin kesin ve yürütülmesi gereken bir idari işlem niteliğinde olduğu, anılan belediye meclisince onaylanan plan değişikliğinin ise davalı belediye ilan yerinde askıya çıkarılmadığı, bunun İmar Kanununda hükme bağlanan usule aykırı olduğu sonucuna ulaşılmıştır.
 
 ## Danıştay 6. D. 2023/5941 E., 2025/4249 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187773900)
 
 …
 
@@ -123,6 +127,8 @@ Merkezi konumdaki büyük yüz ölçümlü hazineye ait taşınmazların ihtiya�
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının yukarıda yer verilen gerekçe ile ONANMASINA …
 
 ## Danıştay 6. D. 2021/10847 E., 2025/3295 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183501600)
 
 …
 
@@ -144,6 +150,8 @@ Davanın yukarıda özetlenen gerekçeyle incelenmeksizin reddine ilişkin Mahke
 
 ## Danıştay İdare Dava Daireleri Kurulu 2025/2029 E., 2025/1927 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194853500)
+
 Bu durumda, davacı tarafından, ihalenin şehircilik ilkelerine, kamu yararına ve hukuka aykırı olduğu, Yat Limanı'nın 1. derece doğal sit alanı olan ...
 Yarımadası'nın komşuluğunda ve kıyı kenar çizgisi ile deniz arasında kaldığı, koruma amaçlı imar planına ilişkin Kurul kararlarının kıyı yapılaşma ve koruma ölçülerine aykırı olarak komşu sit planı ile birlikte ve bütünleşik bir yaklaşım içerisinde hazırlanmadığı, koruma ilkelerinin ihlal edildiği, koruma amaçlı imar planı değişikliklerine ilişkin 06/11/2017 tarih ve 2017/106 sayılı Kurul kararının 1/1000 alt ölçekli koruma amaçlı imar planı ve 1/5000 ölçekli koruma amaçlı nazım imar planından önce askıya çıkarıldığı, meri imar planı hükümlerine uyulmadan ihaleye çıkıldığı, özelleştirme işlemine dayanak herhangi bir imar planın askıya çıkarılmadığı, araziye ilişkin yeni kullanım kararları alınmadığı, kıyı siluetinin ve ekolojik dengenin bozulacağı, inşaat yoğunluğu ile ilave gündüz nüfusu ve taşıt yoğunluğu oluşacağı, bölgenin karakteristik dokusunun bozulacağı, ÇED raporu alınmadığı, İstanbul'da halihazırda 7 marina bulunduğu, yeni marinaya ihtiyaç olmadığı, halkın kıyıdan yararlanma hakkının engellendiği iddia edilmiş ise de, ihalenin yeni bir marina inşaatına ilişkin olmadığı, amacın, Yat Limanı'nın alt yapı ve üst yapı yatırımlarının yapılması, teknik ve hukuki sorunlarına
 çözüm üretilmesi olduğu, söz konusu hususların 17/03/2015 tarih ve 2015/13 sayılı Kurul kararının iptali istemiyle Danıştay Altıncı Dairesinin 2015/6635, 2015/6581 ve 2015/4305 sayılı esaslarına kayden açılan davalar, 25/08/2017 tarih ve 4786 sayılı Kültür ve Turizm Bakanlığı İstanbul V Numaralı Kültür ve Tabiat Varlıklarını Koruma Bölge Kurulu kararının iptali istemiyle açılan Danıştay Altıncı Dairesinin 2018/8857 sayılı esasına kayden açılan dava, 06/11/2017 tarih ve 2017/106 sayılı Kurul kararı ile "...-... Yat Limanı"nın 4046 sayılı Kanun uyarınca 36 (otuzaltı) yıl süreyle "İşletme Hakkının Verilmesi" yöntemiyle özelleştirilmesine ilişkin ihale ilanının iptali istemiyle Dairelerinin 2017/2971 sayılı esasına kayden açılan dava ve diğer davalarda da iddia konusu olduğu ve bu hususların değerlendirilerek davaların reddine karar verildiği ve kararların temyiz incelemesinden geçerek kesinleştikleri;
@@ -155,6 +163,8 @@ Davanın reddine ilişkin Danıştay Onüçüncü Dairesinin temyize konu 06/05/
 …
 
 ## Danıştay 13. D. 2024/2596 E., 2025/1842 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1176531800)
 
 Kadıköy Belediye Meclis üyesi olduğu, aynı zamanda Yat Limanıyla aynı mahallede ikamet eden, Kalamış Marina ve Kalamış Parkı etrafında oturan, bölgede yapılacak her türlü işletme, büyütme işlemleri ile inşaat faaliyetlerinin, deniz ve karanın genel olarak doğanın tahrip edilmesinden doğrudan etkilenecek, hukuki menfaati ve dava ehliyeti bulunan kişilerden biri olduğu, maddi ve manevi olarak etkilendikleri ve zararlarının oluştuğu, ihalenin şehircilik ilkelerine, kamu yararına ve hukuka aykırı olduğu, Yat Limanının 1. derece doğal sit alanı olan Fenerbahçe Yarımadasının komşuluğunda ve kıyı kenar çizgisi ile deniz arasında kaldığı, koruma amaçlı imar planına ilişkin Özelleştirme Yüksek Kurulu (Kurul) kararlarının kıyı yapılaşma ve koruma ölçülerine aykırı olarak komşu sit planı ile birlikte ve bütünleşik bir yaklaşım içerisinde hazırlanmadığı, koruma ilkelerinin ihlal edildiği, koruma amaçlı imar planı değişikliklerine ilişkin ... tarih ve ... sayılı Kurul kararının 1/1000 alt ölçekli koruma amaçlı imar planı ve 1/5000 ölçekli koruma amaçlı nazım imar planından önce askıya çıkarıldığı, meri imar planı hükümlerine uyulmadan ihaleye çıkıldığı, özelleştirme işlemine dayanak herhangi
 bir imar planının askıya çıkarılmadığı, araziye ilişkin yeni kullanım kararları alınmadığı, kıyı siluetinin bozulacağı, ekolojik dengenin bozulacağı, inşaat yoğunluğu ile ilave gündüz nüfusu ve taşıt yoğunluğu oluşacağı, bölgenin karakteristik dokusunun bozulacağı, Çevresel Etki Değerledirme (ÇED) Raporu alınmadığı, imar planıyla Yat Limanının toplam alanının 100.00 m2 artırıldığı, 15.000 m2'ye yakın yeni bir alanın inşaata açıldığı, daha başka değişikliklikler de yapıldığı, bunların ihalenin ne denli kamu yararına saldırı niteliğinde olduğunu gösterdiği, İstanbul'da halihazırda 7 marina bulunduğu, yeni bir marina ihtiyacının olmadığı, kıyıların ne bir kişinin ne bir topluluğun olmaması gerektiği, halkın kıyıdan yararlanma hakkının engellendiği, uzun süreli kiraya verme yoluyla kıyı üzerinde adeta özel mülkiyet tesis edildiği, ihale sonuçlanana kadar kamuoyuyla hiçbir bilgi paylaşılmadığı, ihale sürecinin şeffaf yürütülmediği, ihale ilanının kanuna aykırı olduğu ileri sürülmüştür.
@@ -169,6 +179,8 @@ Bu durumda, davacılar tarafından ihalenin şehircilik ilkelerine, kamu yararı
 yeni bir marina inşaatına ilişkin olmadığı, amacın Yat Limanının alt yapı ve üst yapı yatırımlarının yapılması, teknik ve hukuki sorunlarına çözüm üretilmesi olduğu, söz konusu hususların aktarılan 17/03/2015 tarih ve 2015/13 sayılı Kurul kararının iptali istemiyle Danıştay Altıncı Dairesinin 2015/6635, 2015/6581 ve 2015/4305 sayılı esaslarına kayden açılan davalar, 25/08/2017 tarih ve 4786 sayılı Kültür ve Turizm Bakanlığı İstanbul V Numaralı Kültür ve Tabiat Varlıklarını Koruma Bölge Kurulu kararının iptali istemiyle açılan Danıştay Altıncı Dairesinin 2018/8857 sayılı esasına kayden açılan dava, ... tarih ve ... sayılı Kurul kararı ile "Fenerbahçe-Kalamış Yat Limanı"nın 4046 sayılı Kanun uyarınca 36 (otuzaltı) yıl süreyle "İşletme Hakkının Verilmesi" yöntemiyle özelleştirilmesine ilişkin ihale ilanının iptali istemiyle Dairemizin 2017/2971 sayılı esasına kayden açılan dava ve diğer davalarda da iddia konusu olduğu ve bu hususların değerlendirilerek davaların reddine karar verildiği ve kararların temyiz incelemesinden geçerek kesinleştikleri anlaşılmıştır.
 
 ## Danıştay 6. D. 2023/5881 E., 2024/7748 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1135035400)
 
 …
 
@@ -190,6 +202,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle kısmen iptali kısmen dav
 
 ## Danıştay 6. D. 2024/4741 E., 2024/7702 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1135063400)
+
 Temyize konu kararın usul ve hukuka aykırı olduğu iddiasıyla bozulması gerektiği ileri sürülmektedir.
 
 …
@@ -203,6 +217,8 @@ Balıkesir Büyükşehir Belediye Encümeninin ... tarih ve ... sayılı kararı
 Davanın yukarıda özetlenen gerekçeyle kısmen incelenmeksizin reddine, kısmen süre aşımı nedeniyle reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ...tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2021/1485 E., 2024/6704 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1113759300)
 
 …
 
@@ -222,6 +238,8 @@ Buna göre İdarenin cevap verme süresinin bir aylık askı sürenin bittiği t
 Davanın yukarıda özetlenen gerekçeyle süre aşımı nedeniyle reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2024/5264 E., 2024/6651 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183574100)
 
 Mülkiyeti hazineye ait Hatay ili, Belen ilçesi, ... Mahallesi, ... parsel sayılı taşınmazı kapsayan alanda yapılan Hatay Büyükşehir Belediye Meclisinin ... tarihli, ... sayılı kararı ile kabul edilen 1/5000 ölçekli ilave ve revizyon nazım imar planının iptali istemiyle açılan davanın süre aşımı nedeniyle reddi yolundaki ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararına karşı yapılan istinaf başvurusunun reddine dair ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen ... tarih ve E:..., K:... sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
 

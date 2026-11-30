@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2021/6308 E., 2021/11601 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/772804500)
+
 Mersin ili, Mezitli ilçesi, ... Mahallesi, ... ada ... parsel sayılı taşınmazın "tarım alanı" olarak belirlenmesine yönelik Akdeniz-Toroslar-Yenişehir-Mezitli İlçeleri 1/5000 ölçekli revizyon nazım imar planının kabulüne ilişkin Mersin Büyükşehir Belediye Meclisi'nin ... tarih ve ... sayılı kararının iptali istenilmiştir.
 
 …
@@ -44,6 +46,8 @@ Kaldı ki; Uyuşmazlığın esasını oluşturan çevre düzeni planının plan 
 Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile anılan kararının kaldırılarak yukarıda özetlenen gerekçeyle dava konusu işlemin iptali yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2019/12560 E., 2021/10700 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/743795900)
 
 …
 
@@ -70,6 +74,8 @@ Planlanan yörenin nüfus, çevre, ulaşım, trafik gibi ilişkilerinin kapsaml�
 
 ## Danıştay 6. D. 2018/3303 E., 2021/9918 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/735092900)
+
 Dava konusu taşınmazlara yönelik önceki imar planlarının yargı kararlarıyla iptaline karar verildiği, planların 1/25.000 ölçekli 2023 Başkent Ankara Nazım İmar Planının amaç ve hedeflerine aykırı olduğu, yarattığı yoğunluk artışının planın nüfus kabulü, teknik ve sosyal altyapı ile ulaşım ihtiyacını bozar nitelikte olduğu, değişikliklerin parsele özel ve yoğunluk artırıcı nitelikte olduğu, alanda yapı ve nüfus yoğunluğunun artırıldığı, ancak alanda oluşacak yaya ve trafik yoğunluğuna ilişkin herhangi bir çalışma yapılmadığı, hemen kuzeyinde Etlik Kadın, Etlik İhtisas, Gülhane Eğitim ve Araştırma Hastanesi gibi sağlık tesisleri kompleks alanı bulunan bir alanın kamu kullanımından çıkarılarak konut ve ticaret alanına dönüştürülmesinin bölgede yaratacağı yoğun trafik yükünün göz ardı edildiği, bölgede kamu elinde kalan son arazilerden olan alanın kamu yararına kullanılması yerine hem yapı hem de nüfus yoğunluğunun artırılmasına sebep olacak şekilde alınan plan kararlarının kamu yararına aykırı olduğu, yoğunluk artışı yapılan bir alanda, bu yoğunluk artışı için gerekli yeşil alan, sosyo kültürel altyapı standardının sağlanmasına yönelik bir kararın alınmadığı, sosyal donatı dengesinin
 bozulduğu, planlama alanında Ankara'daki mevcut emsallerin üstüne çıkan bir yapı yoğunluğunun getirildiği, ancak bu tür bir yapı yoğunluğunun olası etkilerinin dikkate alınmadığı, böyle bir yapı yoğunluğunun, yoğun ve kesintisiz trafik akışının bulunduğu bir ana yolun kenarında konumlanmış olması nedeniyle yalnızca ulaşım ve yola katılımda sorunlara sebep olmakla kalmayacağı, bulunduğu bölgeyi de olumsuz etkileyeceği, plan değişiklikleri ile yapı ve kullanıcı yoğunluğunun artırılmasının teknik altyapı sorunlarına neden olabileceği, plan değişikliklerinin şehircilik ilkelerine, planlama esaslarına ve plan hiyerarşisine aykırı nitelik taşıdığı ileri sürülmüştür.
 
@@ -90,6 +96,8 @@ Davacı TMMOB Mimarlar Odası Ankara Şubesi vekili tarafından aynı imar planl
 
 ## Danıştay 6. D. 2016/1831 E., 2021/6641 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/770438100)
+
 Çevre ve Şehircilik Bakanlığının 16/11/2015 tarihli işlemiyle onaylanan İzmir-Manisa Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planının iptali istenilmektedir.
 
 …
@@ -105,6 +113,8 @@ Söz konusu bölgenin mülga Tarım İl Müdürlüğü'nün 14.07.2003 tarihli g
 Diğer kısımlar yönünden DAVANIN REDDİNE …
 
 ## Danıştay 10. D. 2016/394 E., 2021/6536 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/746393400)
 
 Dava; İstanbul ili, Sarıyer ilçesi, … Mahallesinde bulunan ve gerçek kişiler adına kayıtlı iken Milli Savunma Bakanlığı tarafından kamulaştırılmak suretiyle Hazine adına tescil edilen ve Milli Savunma Bakanlığı'na tahsisi yapılan 34 adet taşınmazın Milli Savunma Bakanlığı ile Toplu Konut İdaresi Başkanlığı arasında yapılan protokolle Toplu Konut İdaresi Başkanlığı'na devrinin uygun görülmesine ilişkin Genelkurmay Başkanlığı'nın … tarih ve … sayılı işlemi ile bu taşınmazların Toplu Konut İdaresi Başkanlığı'na devrine ilişkin Hazine ve Maliye Bakanlığı'nın … tarih ve … sayılı olur işleminin; orman niteliğinde olan bu alanda konut yapılmasına sebep olacak işlemlerin açıkça Anayasa'ya aykırı olduğu iddialarıyla iptali istemine ilişkindir.
 
@@ -128,6 +138,8 @@ Davanın reddine ilişkin temyize konu ... İdare Mahkemesinin … tarih ve E:�
 
 ## Danıştay 6. D. 2019/16383 E., 2021/6216 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685980400)
+
 Dava konusu çevre düzeni planının ilgili mevzuata ve şehircilik ilkelerine ve hukuka aykırı olduğu, alt ölçekli planlara zemin hazırlamak amacıyla üst ölçekli planlarda değişiklik yapıldığı, yargı kararı gereği taşınmazın konut alanı olarak kalması gerektiği, kamu yararının gözetilmediği, gerekli araştırma ve incelemelerin yapılmadığı ileri sürülmektedir.
 
 …
@@ -139,6 +151,8 @@ Davacının işbu davada ehliyetli olmadığı, davanın süresinde açılmadı�
 Bu itibarla, taşınmazın bulunduğu alana yönelik dava konusu plan değişikliğinin parsel bazında olmayıp 120 hektarlık bir alanın sanayi alanı olarak planlanmasına ilişkin olduğu, alanda sanayi tesislerinin de bulunduğu göz önünde bulundurulduğunda alt ölçekli plan kararlarına esas olacak yapılaşma şartlarını ortaya koyan genel arazi kullanım kararlarının üretildiği davaya konu çevre düzeni planında şehircilik ilkelerine, planlama esaslarına ve kamu yararına aykırılık görülmemiştir.
 
 ## Danıştay 6. D. 2019/20408 E., 2021/575 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/676887900)
 
 Erzurum ili, Palandöken ilçesi, … Mahallesi, … ada, … parsel sayılı taşınmazın yapılaşma koşulunun değiştirilmesine ilişkin Palandöken Belediye Meclisinin … tarih ve … sayılı kararının reddine dair Erzurum Büyükşehir Belediye Meclisinin … tarih ve … sayılı kararının iptali istenilmiştir.
 
@@ -164,6 +178,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize 
 
 ## Danıştay 6. D. 2016/1179 E., 2020/13032 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/667509200)
+
 Davaya konu planın aşağıda her bir başlık ayrıntılı olarak yer verilen iddialar doğrultusunda şehircilik ilkelerine, planlama esaslarına ve kamu yararına aykırı olduğu ileri sürülmektedir.
 
 …
@@ -181,6 +197,8 @@ alanların bir alt ölçekte yeniden planlamaya konu edilmesi gereksiz olduğu, 
 Dava konusu 1/100000 ölçekli Çevre Düzeni Planının Isparta Şarkikaraağaç, Güneykent-Keçiborlu, Atabey, İslamköy, Beydere, Eğirdir (gelişme ve turizm alanları), Tefenni, Çörten Altınyayla, Antalya Ekşili, Antalya Demirtaş, Antalya merkezi ve havaalanı arasındaki bölgede, Antalya Havaalanı güneyinde ve doğusundaki bölgede, Antalya Konyaaltı, Karadayı, Hasyurt, Beykonak, Gazipaşa bölgelerinde getirilen gelişme alanları ile Perkakende ve Oymapınar barajının güneyindeki golf alanları, Kaş Limanağzı'nda öngörülen turizm tesis alanı ve Burdur Gölü'ne ilişkin plan kararları ile 5.35, 9.39 sayılı plan hükmünün 1. paragrafında düzenlenen yer seçiminin 50 hektardan küçük alanlarda olması durumunda, çevre düzeni planı düzeyinde ele alınmamasına ilişkin kısmının, 9.7'nin 3. paragrafının oybirliğiyle, 5.36 plan notu bakımından oyçokluğuyla İPTALİNE …
 
 ## Danıştay 6. D. 2019/2481 E., 2020/12782 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/644810400)
 
 Dava konusu Yönetmeliğin "Kapsam" başlıklı 2. maddesinde yer alan "doğal sit alanları hariç" ifadesiyle, doğal sit alanlarının, 2863 sayılı Yasa'ya aykırı olarak, koruma amaçlı imar planlarının kapsamı dışında bırakıldığı; 6. maddesinin (d) bendinde yer alan "ihtiyaç duyulması halinde" ifadesiyle, koruma amaçlı imar planı hazırlanırken 2863 sayılı Yasa uyarınca belirlenmesi zorunlu olan etkileşim geçiş sahalarının belirlenmesinin koruma bölge kurullarının inisiyatifine bırakıldığı; aynı maddenin (g) bendinde yer alan "... koruma amaçlı imar planları parsel ölçeğindeyapılabilir." ifadesiyle Sit Alanlarında Kalan Taşınmazların Hazine Taşınmazları İle Değiştirilmesi Hakkında Yönetmelik'te parsel bazında planlama yapılmasını gerektiren herhangi bir düzenlemeye yer verilmediği, söz konusu düzenlemeyle parçacıl planlama anlayışı getirildiği ve bunun sit alanlarının bütününü kapsayacak şekilde plan hazırlanması esasına aykırı olduğu; esas Yönetmelik'in 6.
 
@@ -209,6 +227,8 @@ Yönetmeliğin 1, 4, 15 ve 17. maddeleri ile, Ana Yönetmeliğin 2. maddesine ek
 
 ## Danıştay 6. D. 2020/10295 E., 2020/12418 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/635098500)
+
 Dava konusu imar planlarının hukuka aykırı olduğu, koruma kurulunun onayından geçmediği, daha önce verilen iptal kararlarının gerekçelerine uyulmaksızın aynı doğrultuda planlama yapıldığı, parsel ölçeğinde yapılan planlamanın mevzuata aykırı olduğu, ayrıcalıklı imar haklarının tanındığı, E:3.00 değerinin olumsuz etkileri bertaraf edilemezken bodrum katların emsale dahil edilmemesinin kabul edilemeyeceği, İstanbul'un silüetini olumsuz etkilediği iddialarıyla iptali istenilmektedir.
 
 …
@@ -223,6 +243,8 @@ vb. kullanımların yoğun olduğu işlevsel bir zenginliğe sahip olduğu, pars
 etkisinin olduğu, plan notlarında emsal dışı olarak tarif edilen alanların turizm kullanımının tamamlayıcısı niteliğinde kabul edilebileceği, proje doğrultusunda yapılan karşılaştırmalar sonucunda Emsal=3 değerinin, plan notu ile belirlenen esaslar dahilinde kullanıldığının gösterildiği, ancak bodrum katlardaki yaklaşık 5000m² nin projede verildiğinden farklı kullanılması halinde emsal değerinin aşılacağı tespit ve değerlendirmelerine yer verilmiştir.
 
 ## Danıştay 6. D. 1988/1915 E., 1988/1168 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17797600)
 
 MAHALLİNDE YAPILAN KEŞİF VE BİLİRKİŞİ İNCELEMESİ SONUCU BİLİRKİŞİLERCE DÜZENLENEN RAPORDA, DAVA KONUSU İMAR PLANI DEĞİŞİKLİĞİNİN PLAN BÜTÜNLÜĞÜ İÇERİSİNDE DEĞERLENDİRİLMESİ YAPILIP, ŞEHİRCİLİK İLKELERİ, PLANLAMA ESASLARI VE KAMU YARARINA UYGUN OLUP OLMADIĞI ORTAYA KONULMAMIŞ, SADECE PARSELDEKİ YAPILAŞMA NEDENİYLE DAVACILARIN DAİRELERİNİN UĞRAYACAĞI DEĞER KAYBI İNCELEME KONUSU YAPILMIŞ BULUNDUĞUNDAN, MAHKEMECE BU RAPORA İSTİNADEN KARAR VERİLMESİNDE İSABET GÖRÜLMEDİĞİ HK. \< …
 

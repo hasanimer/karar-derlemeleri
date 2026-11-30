@@ -22,10 +22,14 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 1. D. 2011/819 E., 2011/1087 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/45343800)
+
 Dosyanın incelenmesinden, şikayetçi ...'in ... Cumhuriyet Başsavcılığına verdiği 29.12.2010 tarihli şikayet dilekçesinde, kıyı kenar çizgisi içerisinde bulunan kaçak yapıların yıkımının yapılmadığını iddia ederek Belediye Başkanı hakkında suç duyurusunda bulunduğu, Başsavcılığın 23.11.2010 tarih ve 2010/2222 sayılı yazısıyla şikayet evrakının 4483 sayılı Yasa uyarınca gereğinin takdir ve ifası için İçişleri Bakanlığına gönderildiği, Bakanlıkça ... Valiliğine yaptırılan araştırma sonucunda düzenlenen 4.3.2011 tarihli raporda, Belediye ekiplerince 9.2.2011 tarihine kadar kıyı kenar çizgisi içerisinde yer alan 105 adet kaçak yapının yıkımının gerçekleştirildiği, kalan yapıların yıkım işlemlerine devam edildiği, bazı yapı sahiplerinin idari yargıya başvurması nedeniyle söz konusu yapılarla ilgili yıkım sürecinin uzadığı, ayrıca aynı eylem nedeniyle Belediye Başkanı hakkında İçişleri Bakanının ... tarih ve Kont.Bşk.... sayılı kararıyla soruşturma izni verilmesi üzerine ... Cumhuriyet Başsavcılığınca yapılan soruşturma neticesinde, adı geçenin ...
 Sulh Ceza Mahkemesinin E:... sayılı dosyasında yargılandığı hususlarının tespit edildiği, dolayısıyla aynı eylem nedeniyle mükerrer soruşturma yapılamayacağı, bu nedenle şikayetin, anılan 5 inci madde kapsamında ön inceleme yapılmasını gerektirmediği anlaşıldığından, İçişleri Bakanının ... tarih ve İNS:... sayılı şikayetin işleme konulmaması kararına yapılan itirazın reddine, dosyanın İçişleri Bakanlığına, kararın bir örneğinin şikayetçiye gönderilmesine 30.6.2011 tarihinde oybirliğiyle karar verildi.
 
 ## Danıştay 14. D. 2011/10527 E., 2011/312 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/45479900)
 
 …
 
@@ -43,9 +47,13 @@ Açıklanan nedenlerle, … İdare Mahkemesinin … günlü, E:…, K:… sayıl
 
 ## Danıştay 2. D. 2001/214 E., 2001/800 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17668100)
+
 Ayrışık Oy: 1-b maddesinden haklarında soruşturma izni verilen …, … ile …'in, … Malmüdürlüğünün muhtelif tarih ve sayılı yazılarıyla 3621 sayılı Kıyı Kanununa aykırı olarak yapılan bazı işgallerin 2886 sayılı Devlet İhale Kanununun 75 inci maddesi hükmü uyarınca tahliye edilmesi için … Kaymakamlığına başvurması üzerine, Kaymakamlıkça İlçe Belediye ve mücavir alanları içinde kalanlar yönünden gereğinin yapılması için Belediye Başkanlığına havale edilmesine rağmen 8 adet işgalle ilgili olarak 3621 sayılı Kıyı Kanununun 13, 14, 15 ve 3194 sayılı İmar Kanununun 32 nci maddeleri hükümlerine aykırı olarak yıkım ve para cezası kararları almadıkları ve sözü edilen işgalleri de kaldırmadıkları dosyadaki bilgi ve belgelerden anlaşıldığından, itirazlarının reddine karar verilmesi gerekeceği görüşü ile aksi yönde oluşan çoğunluk kararına katılmıyorum.
 
 ## Yargıtay HGK 2021/1284 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/730034900)
 
 Davacı vekili dava dilekçesinde; müvekkilinin Çavuşköy Belediye Başkanı olduğunu, davalının da Çavuşköy Beldesinde yaşadığını ve Çavuşköy Belediye Başkanlığına hitaben bir dilekçe yazdığını, dilekçede eleştiri sınırlarını aşarak davacının onur, şeref ve saygınlığını zedelediğini, davalı hakkında Kumluca Cumhuriyet Başsavcılığına suç duyurusunda bulunduklarını, Kumluca Sulh Ceza Mahkemesinin 29.04.2011 tarihli ve 2010/659 E., 2011/326 K. sayılı kararı ile davalının hakaret suçundan mahkûmiyetine karar verildiğini, müvekkilinin kişilik haklarının saldırıya uğradığını ileri sürerek 10.000TL manevi tazminatın davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -60,10 +68,14 @@ verildiği görülmüştür.
 
 ## Yargıtay 5. HD 2025/8842 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1171298900)
+
 Dosyanın incelenmesinde dava konusu taşınmazın kıyı kenar çizgisi durum tespiti hakkındaki 11.01.2023 tarihli Çevre, Şehircilik ve İklim Değişikliği İl Müdürlüğü yazısında;'' .... Mahallesi 102 ada 259, 260, 261, 262, 263 parsel, 119 ada 12, 3, 44, 5, 6, 11, 12, 13, 14 parsel, 122 ada 3, 4 ve 5 parsel ve 123 ada 4, 5, 10, 11 parsel, 146 ada 11, 12 parsel, 172 ada 5, 10 parsel 183 ada 4, 5, 6, 10, 11 nolu parsellerin 3621 sayılı Kıyı Kanunu (3621 sayılı Kanun) kapsamında kıyı kaldığı, ... Mahallesi 172 ada 2, 3 parsel, 180 ada 6 ve 181 ada 3 nolu parsellerin bir kısmının 3621 sayılı Kanun kapsamında kıyı kenar çizgisinin deniz tarafında yani kıyıda, bir kısmının da kıyı kenar çizgisinin kara tarafında kaldığı, ... Mahallesi 107 ada 321 nolu parselin F25-d-12-a-3-b sayılı pafta üzerinde kaldığı, taşınmazın bulunduğu bölgede, ...
 Asliye Hukuk Mahkemesinin 1988/250 Esas, 1992/41 Karar sayılı kararı ile tespit edilen ve Mülkiyet Hukuku açısından geçerli kıyı kenar çizgisi Müdürlükleri tarafından tespit edilerek 28.12.2007 tarihinde mülga Bayındırlık ve İskan Bakanlığınca onaylanan ve İmar Hukuku (planlama, uygulama, imar, yıkım, ruhsat ve iskân gibi) yönünden geçerli kıyı kenar çizgisi bulunduğu, söz konusu 107 ada 321 parsel sayılı taşınmazın, Asliye Hukuk Mahkemesi tarafından belirlenen kıyı kenar çizgisinin kara tarafında, Bakanlık tarafından onaylı kıyı kenar çizgisinin ise bir kısmı deniz tarafında büyük bir kısmı kara tarafında kaldığı, sahil şeridinde kalıp kalmadığının Karasu Belediye Başkanlığına sorulması gerektiği belirtilmiş ise de tespit kesin olarak yapılamamıştır.
 
 ## Yargıtay 1. HD 2024/3582 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1050745500)
 
 Mahkemece bozmaya uyularak yapılan yargılama sonucunda davanın kabulüne karar verilmiş, karar bir kısım davalılar vekilleri tarafından süresinde temyiz edilmiş olmakla Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
 
@@ -81,6 +93,8 @@ Bir kısım davalılar vekillerinin yerinde görülmeyen tüm temyiz itirazları
 
 ## Yargıtay 1. HD 2023/3924 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/926719200)
+
 Davacı Hazine, dava konusu ... ili ... ilçesi ... mahallesi 46 ada 15 parsel sayılı taşınmazın tamamının kıyı kenar çizgisi içerisinde kaldığını ileri sürerek, 621 sayılı Kıyı Kanunu uyarınca kıyı kenar çizgisi içerisinde kalan taşınmazın tapu kaydının iptali ve tapudan terkinine, taşınmaz üzerinde yapının bulunması halinde kaline karar verilmesini istemiştir.
 
 …
@@ -97,6 +111,8 @@ Davalı ...'nin, davalı ...'ın, davalı ... mirasçılarının ve davalı ...'
 
 ## Yargıtay 1. HD 2023/2031 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/917166800)
+
 Davacı Hazine vekili, Narlı Köyü’nde bulunan 2490 parselin 166,80 m2'lik kısmının kıyı kenar çizgisi içinde yer aldığını ve parsel üzerine beton iskele yapıldığını belirtereki 166,80 m2’lik bölüme ilişkin tapu kaydının iptaline, taşınmaz üzerindeki beton iskelenin kal’ine karar verilmesini talep etmiş, bilirkişi raporu sonrası isteğini 1187 m2 olarak ıslah etmiştir.
 
 …
@@ -112,6 +128,8 @@ Mahkemenin 16/02/2016 tarihli ve 2015/726 Esas, 2016/99 Karar sayılı kararı i
 Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan ek kararın ONANMASINA …
 
 ## Yargıtay 1. HD 2023/1933 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/923000400)
 
 Mahkemece, bozmaya uyularak yeniden yapılan yargılama sonucunda; dava konusu taşınmazın kıyı kenar çizgisi içerisinde kaldığına dair önceki kararın onanması ile birlikte kesinleştiği bu nedenle bu konuda yeniden hüküm kurulmasına yer olmadığına, dava konusu taşınmaz üzerindeki yapının kullananın davalı ...’nın elatmanın önlenmesine ve 5 m²’lik kısmın kâl’ine, diğer davalı ... Başkanlığının elatması olmadığından men’i müdahale isteğinin reddine karar verilmiştir.
 
@@ -133,6 +151,8 @@ Davacı Hazine vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA
 
 ## Yargıtay 1. HD 2022/4084 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/815476600)
+
 Davalı ve birleştirilen davalarda davalılar, davanın reddini savunmuşlardır.
 
 …
@@ -148,6 +168,8 @@ Mahkemenin 04.06.2013 tarihli ve 2012/520 Esas, 2013/550 Karar sayılı kararıy
 Taraf vekillerinin (IV/6.3) no.lu paragrafta açıklanan nedenlerle değinilen yön itibariyle yerinde bulunan temyiz itirazlarının kabulü ile hükmün 6100 sayılı Yasa'nın geçici 3. maddesi yollaması ile 1086 sayılı HUMK'un 428. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 1. HD 2022/32 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/728177100)
 
 Davacı vekili dava dilekçesinde; idarelerince yapılan denetim ve tespitlerde, davalının, devletin hüküm ve tasarrufu altında bulunan kıyı kenar çizgisi içinde kalan taşınmaz ve deniz yüzeyine, malzeme koyma yeri, portatif bina, depo, kayraktaş kaplamalı alan üzerine portatif bina-depo, bar, ahşap güneşlenme terası, su sporları iskelesi, şemsiye şezlong alanı şeklinde müdahalede bulunduğunun tespit edildiğini ileri sürerek, davalının müdahalesinin menine ve üzerindeki muhdesatların kaline karar verilmesi istemiştir.
 
@@ -165,6 +187,8 @@ Açıklanan nedenlerle; davalı vekilinin temyiz itirazlarının reddiyle usul v
 
 ## Yargıtay 8. HD 2020/8263 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/623589300)
+
 Davacı ... vekili, dava konusu 1261 parsel sayılı taşınmazın yaklaşık 3.853 m2’sinin kıyı içinde kaldığını açıklayarak, taşınmazın tapu kaydının iptali ile tespit dışı bırakılmasına, davalıların taşınmaza tecavüzlerinin men’ine, taşınmaz üzerindeki muhdesatların kal’ine karar verilmesini istemiştir.
 
 …
@@ -176,6 +200,8 @@ c)3402 sayılı Kadastro Kanunu’nun 36/A maddesinde, kadastro işlemi ile olu�
 SONUÇ: Yukarıda açıklanan nedenlerle, davalılardan ...ile davalılardan ...Lastikçilik Ltd. Şti. vekilinin temyiz itirazları yerinde görüldüğünden kabulüyle usul ve yasaya uygun bulunmayan hükmün 6100 sayılı HMK'nin Geçici 3.maddesi yollamasıyla 1086 sayılı HUMK'un 428. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 8. HD 2017/15158 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/380106900)
 
 Davacı ... vekili, dava konusu 57 parsel sayılı taşınmazın kıyı kenar çizgisi içinde kalan 14m2 sinin tapusunun iptali ile üzerindeki bahçeli kagir binanın kal’ini ve 57 parsel önünde yer alan devletin hüküm ve tasarrufu altındaki kıyının 92 m2 inin işgalinden dolayı müdahalesinin men’i ile kal’ini talep etmiştir. Her ne kadar dava dilekçesinde 54 parselden söz edilmişse de maddi hata olan bu hususu yargılama sırasında düzeltmiştir.
 
@@ -191,15 +217,21 @@ hükmün 3. fıkrasında yer alan “Balıkesir ili, Edremit ilçesi, Güre Maha
 
 ## Yargıtay 19. CD 2016/19408 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/234377900)
+
 Muteriz şirket hakkında, kıyı ve sahil şeridini iskele ve depo yapmak suretiyle işgal etmek eyleminden dolayı idare tarafından uygulanan idari para cezası ile birlikte idarece işgal konusu yapıların belirli bir süre içerisinde kaldırılmasına dair 20/11/2013 tarihli ve 4552 sayılı işlem tesis edildiği ve muteriz şirket tarafından bahse konu tahliye kararı aleyhine idare mahkemesinde dava açıldığının anlaşılması karşısında, 5326 sayılı Kabahatler Kanunu’nun 27/8. maddesinde yer alan, “İdarî yaptırım kararının verildiği işlem kapsamında aynı kişi ile ilgili olarak İdarî yargının görev alanına giren kararların da verilmiş olması halinde; İdarî yaptırım kararına ilişkin hukuka aykırılık iddiaları bu işlemin iptali talebiyle birlikte İdarî yargı merciinde görülür.” şeklindeki düzenlemeye nazaran, görevsizlik kararı verilmesi gerektiği gözetilmeden yazılı şekilde karar verilmesinde isabet görülmediği gerekçesiyle 5271 sayılı Ceza Muhakemesi Kanunu'nun 309. maddesi uyarınca anılan kararın kanun yararına bozulması isteminde bulunulmakla gereği görüşülüp düşünüldü;
 
 Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden, ... Sulh Ceza Hâkimliğinin 11/02/2015 tarihli ve 2014/2927 değişik iş sayılı kararının CMK'nın 309/4. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 7. HD 2016/14177 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/238060800)
+
 İnceleme konusu karar,3621 sayılı Yasadan kaynaklanan tapu iptal, sicil kaydının kütükten terkini ve yıkım isteklerine ilişkin olup, belirgin şekilde Yargıtay Birinci Başkanlık Kurulu kararı gereği Dairemizin inceleme kapsamı dışında bulunmakta ve niteliği bakımından Yargıtay 1.Hukuk Dairesinin iş bölümü alanı içine girmektedir.
 
 ## Yargıtay 20. HD 2016/10608 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/281482200)
 
 Mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne ve toplam 138.792,50.- TL tazminatın dava tarihi olan 11/04/2014 tarihinden itibaren işleyecek ve hesaplanacak yasal faiziyle beraber davalı Hazineden alınarak davacı ...’ye ödenmesine karar verilmiş, hüküm davacı ile davalı Hazine vekilleri tarafından temyiz edilmiştir.
 
@@ -211,6 +243,8 @@ Tazminat isteğine dayanak 1868 parsel sayılı taşınmaz avlulu kargir ev nite
 
 ## Yargıtay 20. HD 2016/5548 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/235852600)
+
 Tazminat isteğine dayanak 2156 parsel sayılı taşınmaz “Kargir Ev” niteliğiyle ve 62,00 m² yüzölçümüyle davacıların murisi adına tapuda kayıtlı iken, ... Asliye Hukuk Mahkemesinin 09.02.2012 gün ve 2011/88 E. - 2012/10 K. sayılı kararı ile 2156 parsel sayılı taşınmazın kıyı kenar çizgisi içerisinde kaldığı gerekçesiyle tapu kaydının iptali ile tescil harici bırakılmasına ve taşınmazın üzerindeki zeminde 62,00 m² büyüklüğündeki dört katlı toplamda 314,00 m² büyüklüğündeki betonarme yapının yıkılması suretiyle müdahalenin önlenmesine karar verilmiş, bu karar Yargıtay denetiminden geçerek 20.12.2012 tarihinde kesinleşmiştir.
 
 …
@@ -218,6 +252,8 @@ Tazminat isteğine dayanak 2156 parsel sayılı taşınmaz “Kargir Ev” nitel
 İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve özellikle keşif sonucu düzenlenen bilirkişi raporuyla taşınmazın değeri usûlüne uygun belirlendiğine göre, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA …
 
 ## Yargıtay 8. HD 2016/2028 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/210639800)
 
 Davacı vekili, Devletin hüküm ve tasarrufu altında bulunan ve kıyı kenar çizgisi kapsamında bulunan yere davalılar tarafından çeşitli imalatlar yapılmak suretiyle el atıldığını ileri sürerek, el atmanın önlenmesine ve imalatların kaldırılmasına karar verilmesini istemiştir.
 
@@ -233,6 +269,8 @@ SONUÇ: Yukarıda (2) nolu bentte yazılı nedenlerle; davalı vekilinin temyiz 
 
 ## Yargıtay 8. HD 2014/19218 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/332690700)
+
 Davalılar vekili cevap dilekçesinde; idarenin belirlemiş olduğu kıyı kenar çizgisinin 13.07.1977 tarihinde tebligat yapılmaksızın kesinleştiğini, ayrıca 2981 sayılı İmar Affı Yasası'ndan yararlanmak için müracaat edildiğini, davanın reddine karar verilmesini savunmuştur.
 
 Mahkemece, asıl ve birleştirilen davalar için; asıl davada davalılar ... ile ...’ın dava tarihinden önce ölmüş olmaları nedeniyle ölü kişi aleyhine dava açılamayacağından bu kişilerle ilgili davanın bu nedenle reddine, davalı ... dava tarihinde malik olmadığından bu kişi aleyhine açılan davanın pasif husumet yokluğu nedeniyle reddine, diğer davalılar aleyhine açılan davanın reddine, birleşen dava yönünden davanın kesin hüküm nedeniyle reddine karar verilmiştir.
@@ -243,6 +281,8 @@ Yukarıda incelemesi yapılan ve kesin hüküm olduğu iddia edilen karar belirt
 Belirttiğim nedenlerle, mahalli mahkemece birleşen dava dosyası nedeniyle vermiş olduğu kararın bozulması gerektiği kanaatindeyim. 27.10.2014 …
 
 ## Yargıtay 8. HD 2012/10945 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/640817800)
 
 Davacı Hazine, ... İli, Gemlik İlçesi, Kurşunlu Mahallesindeki 222 parsel sayılı taşınmazın ön tarafındaki Gemlik-Kurşunlu sahil yolunun altında kalan ve " Can İskelesi" olarak adlandırılan 47 metre uzunluğundaki iskelenin deniz içerisinde bulunması nedeniyle 3621 sayılı Yasanın 6. maddesi dikkate alınarak men, kal ve eski hale getirme talep etmiştir.
 
@@ -258,6 +298,8 @@ Hazine vekilinin temyiz itirazları açıklanan nedenlerle yerindedir. Kabulü i
 
 ## Yargıtay 1. HD 2012/8190 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/79558400)
+
 Mahkemece, davanın kabulüne karar verilmiştir.
 
 Toplanan delillerden ve tüm dosya içeriğinden; Hazine tarafından dava dışı çok sayıda şahıs aleyhine S.B. Ş. ile K.arasında kalan 482 adet taşınmazın kayıt miktar fazlası olup, devletin hüküm ve tasarrrufu altında bulunan yerlerden olduğu ve kıyı kenar çizgisi içinde kaldığı iddiasıyla tapu iptal, terkin, elatmanın önlenmesi ve yıkım istekli dava açıldığı, davanın kısmen kabulüne dair son olarak verilen kararın Dairece; 11.07.2007 tarih, 2007/6613 Esas, 2007/7852 Karar sayılı bozma ilamı ile; diğer hususların yanısıra belirlenen kıyı kenar çizgisinin tespitine yönelik incelemenin yetersiz olduğu belirtilmek suretiyle eksik uygulama ve araştırma sebebi ile bozulduğu ve dosyanın Samsun 3. Asliye Hukuk Mahkemesi'nin 2008/55 Esasına kaydedildiği anlaşılmaktadır.
@@ -268,6 +310,8 @@ Davacı vekili ile davalı vekilinin belirtilen nedenlerle temyiz itirazları ye
 
 ## Yargıtay 1. HD 2012/7465 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/79415400)
+
 Mahkemece; davalının, M.ili, B.İlçesi, Y. Beldesi, K.mevkiinde, 960 ve 961 parsellerin güneybatısında yer alan, kıyı kenar çizgisi içerisinde kalan bilirkişi heyetinin, 03/11/2010 tarihli, krokili raporunda (A) harfi ile gösterilen 45.86 m2'lik ahşap istkele, (B) harfi ile gösterilen 17,92 m2'lik kayrak kaplı zemin, (C1 ) ile gösterilen 28.70 m2 'lik taş-duvar merdiven ve kayrak zemin, (D_1) harfi ile gösterilen 89.09 m2'lik istinat duvarı, yeşil alan, bahçe, (E) harfi ile gösterilen 15 metre uzunluğunda yığma- taş duvar inşaa etmek suretiyle yapılan elatmanın önlenmesine, muhdesatın yıkımına karar verilmiştir.
 
 Dosya içeriği ve toplanan delillerden; devletin hüküm ve tasarrufu altında bulunan kıyı kenar çizgisi içinde kalan taşınmaza davalının iskele, beton dolgu ve bahçe duvarı yapmak suretiyle müdahale ettiği keşfen belirlenmek ve benimsenmek suretiyle elatmanın önlenmesi ve yıkıma öte yandan davacı Hazinenin 492 sayılı Harçlar Yasasının 13/j maddesine göre harçtan muaf olduğu gözetilerek keşfen belirlenen değer üzerinden davacı yararına nispi avukatlık ücretine hükmedilmesinde kural olarak bir isabetsizlik yoktur.
@@ -277,6 +321,8 @@ Dosya içeriği ve toplanan delillerden; devletin hüküm ve tasarrufu altında 
 Davalının, bu yöne değinen temyiz itirazları yerindedir. Kabulüyle, hükmün açıklanan nedenlerden ötürü (6100 sayılı Yasanın geçici 3.maddesi yollaması ile) 1086 sayılı HUMK.'nın 428.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 1. HD 2012/6813 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919497700)
 
 Davacı, davalı adına kayıtlı olan 160 ada 56 parsel sayılı taşınmazın bir bölümünün kıyı kenar çizgisi kapsamında kaldığını ileri sürerek, tapu kaydının iptaline ve bu bölümdeki yapının yıkımına karar verilmesini istemiştir.
 

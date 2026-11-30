@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 44. HD 2026/569 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203976900)
+
 Bankası ... şubesine ait 48.090,00 TL bedelli çek alacağı, 4.809,00 TL karşılıksız çek tazminatı, 144,27 TL komisyon, 244,07 TL işlemiş faiz olmak üzere toplam 53.287,34 TL alacağın tahsili ile istemi ile kambiyo senedine dayalı icra takibi başlatılmıştır.İstanbul Adli Tıp Kurumu Başkanlığı Fizik İhtisas Dairesi'nin ...-... sayılı raporunda; inceleme konusu çekte atılı keşideci imzasının teşhise götürecek önemli karakteristik materyal ve yazı unsuru içermeyen, tersimi basit taklidi kolay imza olması nedeniyle söz konusu imzanın aidiyetinin, bu meyanda sorulduğu üzere ...'ın eli ürünü olup olmadığının tespit edilemediği belirtiilmiştir.Jandarma Genel Komutanlığı İstanbul Jandarma Kriminal Laboratuvar Amirliği'nce düzenlenen 20/07/2022 tarihli ... uzmanlık numaralı raporda özetle;
 "inceleme konusu çekin ön yüzünde “..."” adına atfen atılı bulunan imza üzerinde yapılan incelemede; söz konusu imzanın, kişiye atfedilebilecek nitelikte kaligrafik ve karakteristik özellikler içermeyen, kolaylıkla atılabilecek tarzda basit tersimli bir imza olduğu kanaatine varıldığı, ...'ın mevcut mukayese imzaları üzerinde yapılan incelemede; söz konusu mukayese imzalarının da, kişiye atfedilebilecek nitelikte kaligrafik ve karakteristik özellikler içermeyen, kolaylıkla atılabilecek tarzda basit tersimli imzalar oldukları kanaatine varıldığı, inceleme konusu çekin ön yüzünde “...” adına atfen atılı bulunan imza ile ...'ın mevcut mukayese imzaları arasında yapılan inceleme ve karşılaştırmada; yukarıda birinci ve ikinci maddelerde belirtilen sebepler nedeniyle, inceleme konusu çekin ön yüzünde “...” adına atfen atılı bulunan söz konusu imzanın ... eli ürünü olup-olmadığı hususunda müspet ya da menfi bir kanaat bildirmenin mümkün olmadığı" belirtilmiştir.Somut olayda toplanan tüm deliller birlikte değerlendirildiğinde davacı tarafından icra takibine konu çekteki imzanın kendisine ait olmadığını, karşılıksız çek keşide etme suçundan verilen kararın infazı aşamasında icra dosyasından
 haberdar olduğunu ve yakınları tarafından kararın infaz edilmemesi için takip alacaklısı vekiline ödeme yapıldığını ve ödenen bedelin temerrüt tarihinden itibaren faizi ile birlikte tahsilini talep ve dava ettiği, alınan ATK raporu ve İstanbul Jandarma Kriminal Laboratuvar Amirliği'nce düzenlenen raporda icra takibine konu çekteki imzanın davacının eli ürünü olup-olmadığı hususunda müspet ya da menfi bir kanaat bildirmenin mümkün olmadığı tespit edilmiş olmakla, mahkemece, imzaların aidiyetinin belirlenememesi sebebiyle kesin kanaat bildirilemeyen raporların borçlu lehine yorumlanması gerektiği, dosya kapsamında toplanan deliller, ilk derece mahkemesinin olay nitelendirilmesi ve gerekçesi nazara alındığında, mahkemece aldırılan bilirkişi raporlarında yapılan tespit, hesaplama ve sair değerlendirmelerin dosya içeriğine ve yürürlükteki mevzuata uygun olduğu, mahkemenin kanıtları takdirinde herhangi bir isabetsizlik bulunmadığı anlaşıldığından, davanın kabulüne ilişkin olarak verilen kararın dosya kapsamına göre yerinde olduğu anlaşılmıştır.Saptanan ve hukuksal durum bu olunca; tarafların dayandıkları belgelere, hukuki ilişkinin nitelendirilmesine, dosyadaki tespitlere ve uyuşmazlığa
@@ -33,6 +35,8 @@ Usûl ve yasaya uygun İstanbul Anadolu 7. Asliye Ticaret Mahkemesi'nin 11/10/20
 
 ## İstanbul BAM 13. HD 2026/526 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200927200)
+
 Dava; davacının davalı bankaya konkordato mühletinden önce tahsil amacıyla verildiğini iddia ettiği çeklerin, davacı şirket hakkında konkordato dosyasında geçici mühlet kararı verilmesinden sonra ve geçici mühlet hükümlerine aykırı olarak tahsil edilip kredi borcuna mahsup edildiklerinden bahisle bedellerinin tahsiline karar verilmesi talebine ilişkindir.
 
 …
@@ -43,6 +47,8 @@ Ancak konkordato talep eden, çeklerin şeklen temlik cirosuyla devredilmiş olm
 verildiğinin kabul edildiği 23. ana ve alt maddeleri uyarınca dava konusu çeklerin temlik cirosu ile ifa uğruna verildiğinin, aksinin davacı tarafından yazılı olarak ispat edilmediğinin tespit edilmesi üzerine Mahkemece de söz konusu tespit usul ve yasaya uygun olarak hükme esas alınarak çeklerin temlik cirosu ile verildiği kabul edilmiş, bu tespite ilişkin gerekçeye davacı vekili tarafından istinafa gelinmediğinden kesinleşmiştir. Davacı tarafından dava dilekçesi ve cevaba cevap dilekçesinde çeklerin teminat çeki olarak verildiği iddia edilmemiş olup, çek tevdii bordrolarında "çek çıkış teminat" ibaresinin bulunması da tek başına çeklerin teminat amacıyla verildiğini ispatlar nitelikte olmadığından ve davalı tarafından kredi borcundan mahsup edildiği de gözetilerek, Mahkemece çeklerin temlik cirosu ile verildiğini kabul ettikten sonra çelişkili bir şekilde teminat (rehin) amacıyla verildiğinin kabulü yerinde olmamış ise de bu husus sonuca etkili olmadığından kaldırma sebebi yapılmamıştır.
 
 ## Adana BAM 9. HD 2026/260 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194569100)
 
 Davacı vekili dava dilekçesinde özetle; ... A.Ş. Bankası ... şubesi'nde çek hesabı bulunan dava dışı ....
 
@@ -62,6 +68,8 @@ Somut olayda banka sistemindeki imza sirküleri ile davaya konu çekler üzerind
 
 ## Ankara BAM 22. HD 2026/41 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194900300)
+
 Mahkemece; Dairemizin 2021/1479 Esas, 2024/183 Karar 04/03/2024 tarihli kabul kaldırma kararı ve benimsenen bilirkişi raporu doğrultusunda : Davalı bankanın araştırma ve özen yükümlülüğünü tam olarak yerine getirmediği ve kusurlu olduğu, yine davacının da olayda müterafik kusurunun bulunduğu, bu nedenle zararın gideriminden sorumlu olduğu toplam 227.910,00 TL zarar tutarından davacı yanın kusuruna tekabül eden %50 oranında indirim yapılması gerektiği, davalı bankanın kusur sorumluluğuna bağlı olarak; tespit edilen zararın yarısı oranında 113.955,00 TL'nin tazmini gerektiği gerekçesiyle davanın kabulü ile; 113.955,00 TL tazminatın dava tarihi olan 13/05/2016 tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan alınarak davacıya verilmesine, karar verilmiş hükme karşı davalı banka vekilince istinaf yasa yoluna başvurulmuştur.
 
 …
@@ -78,6 +86,8 @@ Banka müşterisine çek hesabı açmak suretiyle gayrinakdi kredi kullandırabi
 
 ## İstanbul BAM 44. HD 2026/34 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194510600)
+
 Davalı vekili istinafa cevap dilekçesinde özetle; davaya konu çeklerin müvekkili Banka tarafından teminat olarak alındığını ve müvekkili Bankanın davaya konu çekin/çeklerin yetkili hamili olmadığını iddia ettiğini, ileri sürerek İstanbul 5.
 
 …
@@ -90,6 +100,8 @@ Bankası Suadiye Şubesi'ne ait 29.03.2018 keşide tarihli ve 210.000,00 TL bede
 Usûl ve yasaya uygun İstanbul 5. Asliye Ticaret Mahkemesi'nin 09/07/2025 tarih ve 2024/366 E., 2025/488 K. sayılı kararına karşı davacı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2025/2782 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186003700)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili şirketin... tarafından 2013 yılında kurulduğu, tarımsal üretim ve satış alanında çalıştığını, ... Tar. Ürn.
 
@@ -106,6 +118,8 @@ edilebilecek ara karar niteliğinde olmayıp, İİK'nın 287/son maddesi uyarın
 
 ## Sakarya BAM 7. HD 2025/2169 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186773800)
+
 Davacı vekili dava dilekçesinde özetle; Banka’nın Gebze Organize Sanayi Ticari Şubesi kredi müşterisi olan Sanıkey Seramik Sağlık Gereçleri Sanayi Ve Ticaret Anonim Şirketi lehine Key Banyo ve Mutfak Ürünleri Dış Ticaret Anonim Şirketi, ...’ın ve ...’ın müteselsil kefaletleriyle krediler kullandırıldığını, ancak kredi kat ihtarında detaylı açıklandığı üzere kullandırılan kredilerin geri dönüşünün gerçekleşmemesi nedeniyle, hesabın kat edildiği ve borcun ödenmesi gerektiği hususlarını içerir Beyoğlu 48. Noterliği’nin 01.08.2025 tarih ve ... yevmiye no’lu hesap kat ihtarnamesi borçlulara tebliğ edilmesine rağmen borç ödenmediğini, İİK. nun 257. madde hükmü gereğince, vadesi gelmiş (muaccel) bir para borcunun alacaklısı, borçlunun yedinde veya üçüncü şahısta olan taşınır ve taşınmaz mallarını ve alacakları ile diğer haklarını ihtiyaten haczettirebilir.
 
 …
@@ -117,6 +131,8 @@ Davacı vekili dava dilekçesinde özetle; Banka’nın Gebze Organize Sanayi Ti
 Banka ile müşterisi arasında yapılan teminat mektubu veya çek hesabı açma sözleşmelerinde banka lehine risk gerçekleşmeden teminat mektubu bedeli veya karşılıksız çek bedelinden bankanın ödemek zorunda kalacağı meblağın depo edilmesini isteme yetkisinin kefiller yönünden geçerli olabilmesi için sözleşmelerde bu hususta açık bir düzenleme bulunması gerekmekte olup (Benzer yönde Yargıtay İçtihatları Birleştirme Hukuk Genel Kurulunun, 27.12.2017 tarih, 2016/1 E., 2017/6 K. sayılı kararı). dosyaya sunulan genel kredi sözleşmelerinin incelenmesinde kefillerin gayrinakdi kredilerden sorumlu olduklarına dair açık bir hüküm bulunmadığından mahkemece gayrinakdi depo bedelleri yönünden talebin reddine karar verilmesi isabetlidir.
 
 ## İstanbul BAM 14. HD 2025/1870 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184647500)
 
 Davacı taraf, davalı bankaya ait çekin karşılıksız çıktığını, karşılıksız çıkan çek ile ilgili icra takibine girişildiğini, ancak borçlu şirkete ait mal varlığı çıkmadığını, davalı bankanın çek hesabı açılan müşteriye yeterli mal varlığı olmamasına rağmen çok yapraklı çek karnesi verdiğini, semeresiz kalan takip borcu nedeniyle davalı bankanın sorumlu olduğunu beyanla şimdilik 5.000-TL olmak üzere çek bedeli kadar madde tazminatın icra takip tarihinden itibaren hesaplanacak faizi ile birlikte davalı bankadan tahsiline karar verilmesini talep etmiştir.Davalı taraf, karşılıksız çıkan çek ile ilgili bir sorumluluğu olmadığını beyanla davanın reddine karar verilmesini talep etmiştir.Davacı tarafça 03/09/2019 tarihinde Mahkememize sunulan dava dilekçesi ekinde arabuluculuk anlaşmazlık tutanağının sunulmadığı, dava dilekçesi içeriğinde arabuluculuk başvurusu yapıldığına dair bir beyanda bulunulmadığı, Uyap dosya ayrıntı bilgileri bölümünden yapılan incelemede Arubulculuk dosyasının eklenmediğinden Uyap sistemi üzerinden de davacı tarafın dava açmadan önce arabuluculuk başvurusunda bulunduğunun tespitinin mümkün olmadığı anlaşılmakla "...6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk
 Kanunun m.18/A-f.2 hükmü gereğince davanın dava şartı yokluğu nedeni ile usulden reddine..." karar verildiği, davacı tarafın istinaf yoluna başvurduğu, İstanbul Bölge Adliye Mahkemesi 14.
@@ -158,6 +174,8 @@ Dava, menfi tespit istemine ilişkindir.
 
 ## Kayseri BAM 6. HD 2025/1656 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1169253100)
+
 Talep tarihi itibariyle yürürlükte olan 5941 Sayılı Çek Kanunu'nun 3. maddesinin 6. fıkrası hükmü nedeniyle , ihtiyati haciz isteyen alacaklının sunduğu ve banka tarafından yukarıdaki yasal düzenleme uyarınca aslına uygunluğu tasdik edilen çek fotokopisi ihtiyati haciz talebinde bulunmaya yeterli olup, mahkemece, sunulan tasdikli çek fotokopisinin sıhhatı yönünden tereddüt etmesi ve bu yönden gerek görmesi halinde de çek aslının alıkonulduğu iddia edilen ilgili banka şubesine yazı yazarak çek aslını istemesi ya da teyit ettirmesi suretiyle gelecek cevaba göre ve yine gerek görmesi halinde ihtiyati haciz kararı yönünden İİK 258/2 md uyarınca mahkeme iki tarafı dinleyip dinlememekte serbest olduğundan ihtiyati haciz isteminin takdiren duruşmalı inceleme yapmak suretiyle de sözkonusu ihtiyati haciz talebinin değerlendirilmesi ve sonucuna göre, bankanın kısmi ödeme tutarı dışında kalan alacak miktarı yönünden olmak üzere ve taleple bağlılık kuralı uyarınca sözkonusu miktar yönünden ihtiyati haciz talebin kabulü gerekirken eksik inceleme ve değerlendirme ile ihtiyati haciz talebinin reddine karar verilmiş olması usul ve yasaya aykırı olmuştur.
 
 …
@@ -165,6 +183,8 @@ Talep tarihi itibariyle yürürlükte olan 5941 Sayılı Çek Kanunu'nun 3. madd
 HMK'nın 353/1-a.6 md. gereğince, KAYSERİ 2. ASLİYE TİCARET MAHKEMESİNİN istinafa konu edilen 26/08/2025 tarih ve 2025/491 D.İŞ ESAS-2025/491 D.İŞ KARAR sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2025/647 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160267300)
 
 Dava yukarıda açıklandığı üzere borca batık durumda bulunan davacıların resen borca batık durumda olduğunun belirtilerek iflasın ihbarı niteliğinde bulunan iflas davası istemine ilişkindir.
 
@@ -178,6 +198,8 @@ Dolayısıyla rayiç değerli bilançoda alacaklı ve borçlu oldukları bedelle
 H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere;1.Davacı vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2025/647 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152810300)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "Dosya kapsamında toplanan deliller incelenmiş ve değerlendirilmiş, bu delillerden davacının iddiasını ispatlayamadığı sonuç ve kanaatine ulaşılmıştır. Dava konusu uyuşmazlığın çözümü noktasında bilirkişi incelemesi yapılmasına karar verilmiş olmasına rağmen davacı tarafça bilirkişi ücreti de yatırılmadığından inceleme de yapılamamıştır.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2014/5803 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/88196900)
+
 Davacı müvekkilinin taraflar arasında haricen düzenlenen satış vaadi sözleşmesi ile davalının .. İlçesinde yapmış olduğu inşaatlardan bir bağımsız bölüm satın aldığını, 39.000,00 TL'nin nakit olarak ödendiğini, kalan kısım için 30.05.2012 vade tarihli bir adet 79.000,00 TL'lik bono düzenleyerek .. Yapı A.Ş.ye teslim ettiğini, ancak davalının vaat edilen teslim süresinde taşınmazı müvekkiline teslim etmediği için verilen bono iptal edilerek, 30.09.2012 tarihinde taşınmazın teslimi vaat edilip yeni bir senet düzenlendiğini, ancak bu tarihte de taşınmazın teslim edilmediğini, ayrıca düzenlenen senet nama yazılı olarak düzenlenmediği, emre yazılı olarak düzenlendiğini, bu senedin kambiyo senedi olmadığı için iptaline ve senet nedeniyle borçlu olmadığının tespitine karar verilmesini gerektiğini, 30.09.2012 tarihli senedin ..
 
 …
@@ -38,6 +40,8 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 19. HD 2013/16802 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/515276400)
+
 Davalı vekili, davanın reddini istemiştir.
 
 Mahkemece yapılan yargılama sonucunda toplanan delillere göre davacının takibe konu bononun teminat senedi olduğuna dair iddialarını yazılı delil ile ispat edemediği gibi yemin deliline de dava dilekçesinde dayanmadığı gerekçesiyle davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
@@ -48,6 +52,8 @@ SONUÇ: Yukarıda açıklanan nedenle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2013/11922 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/542541100)
+
 Davalı vekili; 19.000,00 TL’nin nakit olarak müvekkilince ödenmek suretiyle aracın davacıdan satın alındığını ve senedin davacı tarafından keşide edilerek müvekkiline verildiğini, aracın resmi devrinin verilememesi üzerine davacıya iade edildiğini sonrasında davacının bono bedelini ödememesi üzerine takibin başlatıldığını bildirerek davanın reddini savunmuştur.
 
 Mahkemece; gayri resmi şekilde araç alım satımı konusunda yanlar arasında ihtilaf olmadığını, araç bedelinin 9.000,00 TL’lik kısmının davacıya ödenmediğinin kesin olarak tespit edildiğini, davalı yanın 19.000,00 TL davacıya ödemede bulunduğunu kanıtlayamadığı gerekçesiyle davanın kabulüne takibe konu asıl alacağın 10.000,00 TL’si yönünden davacının davalıya borçlu olmadığının tespitine karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
@@ -57,6 +63,8 @@ Takibe konu bononun bedelsiz kaldığı iddiasının davacı keşideci tarafınd
 SONUÇ : Yukarıda açıklanan nedenlerle hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2010/93 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/658985500)
 
 Davacı ile davalı yüklenici şirket arasında eser sözleşmesi 12.06.2006 tarihli, davalılar arasındaki faktoring sözleşmesi de 14.02.2006 tarihlidir. Yaptırılan bilirkişi incelemesi ve davalı ...Ş.nin kabul beyanına istinaden davalı yüklenici şirket hakkındaki davanın kabulüne, diğer davalı faktoring şirketinin iyiniyetli hamil olup, temel borç ilişkisinden kaynaklanan def’iler kendisine karşı ileri sürülemeyeceğinden hakkındaki davanın reddine karar verilmiştir. Dosya kapsamı ve alınan bilirkişi raporundan dava konusu çekin davalı ...Ş. tarafından diğer davalı ...18.09.2006 tarihli çek senet tevdi bordrosu ile temlik edildiği, 15.08.2006 tarihli, 18.006,80 TL’lik fatura üzerine de 13.500,00 TL’lik kısmının davalı faktoring şirketine temlik edildiği şerh edildiği tespit edilmiştir.
 Davacı ile davalı yüklenici arasındaki eser sözleşmesi ve davalıların kendi aralarında imzaladıkları faktoring sözleşmesi tarihlerine göre, somut olayda uygulanması gerekli 21.12.1994 tarih, 22148 sayılı resmi gazetede yayımlanan “Faktoring Şirketlerinin Kuruluş ve Esasları Hakkındaki Yönetmelik”in 1. maddesinde faktoring işlemlerinde esas alınacak temlik konusu alacakların “Faturaya veya mal ya da hizmet satışından doğmuş olduğunu tevsik eden diğer belgelere dayalı bulunması” ve 8. maddenin 6. bendinde de “Faktoring şirketlerinin kambiyo senetlerine dayalı olsa bile fatura veya alacağın bir mal veya hizmet satışından doğmuş olduğunu tevsik eden benzeri belgelerle ilişkilendirilmeyen alacakları satın alamayacakları” belirtilmiştir. Bu düzenlemeye göre, davalılar arasındaki hukuki ilişki alacağın temliki ilişkisi niteliğinde olduğundan davacı borçlu, temlik eden davalı alacaklı yükleniciye karşı haiz olduğu tüm def’i ve itirazları BK’nın 167/I. maddesi hükmünce temellük eden faktoring şirketine karşı da ileri sürme olanağına sahiptir.Bu durumda davacı, davalı ...Ş.ye karşı ileri sürebileceği def’i ve itirazları alacağı temlik alan ...

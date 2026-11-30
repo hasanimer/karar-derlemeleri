@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2021/5991 E., 2023/3224 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/988004500)
+
 …
 
 ...
@@ -43,6 +45,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2019/19903 E., 2023/3223 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/990029100)
+
 Hükme esas alınan bilirkişi raporunda, dava konusu alanda, bu Çevre Düzeni Planının (ÇDP) belirlediği yerleşme lekesi içerisinde kalması itibariyle bu plana bir aykırılığının olmadığı; ancak 1/25000 ölçekli nazım planın esaslarında belirtildiği gibi ön görülen Özel Proje Bölgesi ve Özel Proje Alanı kapsamında bütüncül olarak ele alınmaması, parsel bazlı parçacı bir planlama yaklaşımı sergilemesi bakımından, dava konusu 1/5000 ölçekli nazım plan değişikliğinin, 1/100.000 ölçekli en üst kademe ÇDP’nin 4.3.11. sayılı ilkesine uygun düşmediği yolunda görüş belirtildiği, ancak ÇDP yerleşme lekesi içerisinde, meskun (yerleşik) ve planlı alanlar” olarak ifade edilen alanda kalması, 4.3.11 sayılı plan hükmündeki "kentsel yerleşime açılacak alanlar" içerisinde yer almaması karşısında, bilirkişi raporunda ulaşılan bu sonuca itibar edilmeyerek üst ölçekli olan bu plana aykırı düşen bir yön görülmediği, 1/5000 ölçekli nazım imar planında, "Konut alanlarında E=1.50 ve Yençok=Serbesttir.
 Planlama alanında nüfus yoğunluğu brüt 192" (s.16) olarak belirtildiği, bu haliyle yoğunluk açısından üst ölçekli planla çelişmediği gibi dava konusu 1/5000 ölçekli nazım planıyla; bu planlama bölgesininde 85.06 hektarlık bir etaba ilişkin olduğu dikkate alındığında, bu yönüyle üst ölçekli bu plana aykırı düşen, çelişen bir yönünün bulunmadığı, dava konusu nazım imar planın, plan yapım süreci, jeolojik ve jeoteknik etüd, dere yatağı, donatı alanları, belediye proje alanı ve arazinin doğal yapısına uygun olmaması yönlerinden hukuka aykırı olduğu,…, …, …, … sayılı plan notlarının imar mevzuata aykırı düzenlemeler içermesi nedeniyle hukuka aykırı olduğu, dava konusu nazım imar planının, plan yapım sürecine ilişkin eksiklik, jeolojik ve jeoteknik etüd raporunun eksik olması, dere yatağına ilişkin hususlara uyulmaması, donatı alanlarındaki eksiklikler, mevzuatta olmayan belediye proje alanının öngörülmesi, arazinin doğal yapısına uygun olmaması ile plan notlarından …, …, … ve … sayılı plan notları hukuka aykırılık taşıması nedeniyle sözü geçen yönlerden dava konusu işlemde hukuka aykırı olduğundan, dava konusu işlemin iptali yolundaki mahkeme kararında sonucu itibariyle isabetsizlik
 bulunmadığı sonucuna varılarak 2577 sayılı İdari Yargılama Usulü Kanununun 45. maddesinin 3. fıkrası uyarınca istinaf başvurusunun reddine karar verilmiştir.
@@ -52,6 +56,8 @@ bulunmadığı sonucuna varılarak 2577 sayılı İdari Yargılama Usulü Kanunu
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun gerekçeli reddi yolundaki temyize konu … Bölge İdare Mahkemesi … İdari Dava Dairesinin … tarih ve E:…
 
 ## Danıştay 6. D. 2019/1762 E., 2023/2961 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/986936600)
 
 …
 
@@ -71,6 +77,8 @@ Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile an�
 
 ## Danıştay 6. D. 2018/6611 E., 2023/2497 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/990672500)
+
 Dava konusu İzmir-Manisa Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planının, aşağıda ayrıntısı yazılı itirazlar ile dava dilekçesinde sayılan plan hükümleri yönünden şehircilik ilkeleri, planlama esasları ve kamu yararına aykırı olduğundan iptali gerektiği iddia edilmektedir.
 
 …
@@ -89,6 +97,8 @@ Dava konusu plan değişikliğinin Karabağlar ilçesinde öngörülen 101 ha.l�
 
 ## Danıştay İdare Dava Daireleri Kurulu 2022/3007 E., 2023/1198 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998029100)
+
 Trabzon İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla …
 
 …
@@ -104,6 +114,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin İdare Mahkemesi kara
 
 ## Danıştay İdare Dava Daireleri Kurulu 2022/3239 E., 2023/1196 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/997513900)
+
 Davacı tarafından, Danıştay Altıncı Dairesince verilen kararın usul ve hukuka uygun bulunduğu ve temyiz dilekçesinde öne sürülen nedenlerin, kararın bozulmasını gerektirecek nitelikte olmadığı belirtilerek temyiz isteminin reddi gerektiği savunulmaktadır.
 
 …
@@ -116,6 +128,8 @@ veya esaslı tamir görecek resmi ve özel bütün yapıların tabi olacağı te
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Danıştay Altıncı Dairesinin 01/06/2022 tarih ve E:2020/10802 …
 
 ## Danıştay 6. D. 2022/3465 E., 2023/139 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/894916500)
 
 …
 
@@ -143,6 +157,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2021/10798 E., 2022/12377 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/903987300)
+
 Dava konusu işlemde, olağan kamulaştırma gerekçeleri dışında acelelik halinin gerektiren nedenin, bu prosedüre başvurulmasına neden ihtiyaç duyulduğunun ve acele kamulaştırma yoluna gidilmediği takdirde kamunun uğraması muhtemel zararların neler olduğunun açıkça ortaya konulmadığı, acele kamulaştırmanın istisnai bir yöntem olduğu, sel ve heyelanın 28 Eylül 2017 tarihinde meydana geldiği, afetzedelerin kalıcı barınma ihtiyacını karşılamak için olağan prosedür uygulanarak kamulaştırma işlemi yapmak imkanı varken dört sene geçtikten sonra herhangi bir plan, araştırma, analiz, tespit ve inceleme yapılmadan acele kamulaştırma kararının alındığı, dava konusu taşınmazın da sel felaketinden etkilendiği ve zarar gördüğü, davaya konu arazinin içinden geçen ırmağın, yağmurun etkisi ile sel oluşturduğu, sel felaketi nedeniyle bu arazide ev yapılamadığı, ilerde yaşanabilecek sel felaketi nedeniyle yapılacak konutların da yıkılmasının kuvvetle muhtemel olduğu, sel veya heyelan nedeniyle zarar görebilecek bir yerde afet konutları yapılmasının hem devletin mali kaynaklarının israfına, hem de ilerde yaşanabilecek can ve mal kayıplarına neden olabileceği, bu nedenle dava konusu kararda üstün kamu
 yararının bulunmadığı, Kaptanpaşa Köyü'nde hem yüzölçümü olarak daha büyük hem de sel-heyelan riski arz etmeyen taşınmazları afet konutu yapımı için devlete rızası ile satacak kişilerin bulunduğu, devlete ait olan ve atıl durumda bulunan arazilerin de mevcut olduğu, satın alma yolu ile daha uygun yer temin edilebileceği, mülkiyet hakkının ihlal edildiği ileri sürülmektedir.
 
@@ -157,6 +173,8 @@ Bedelsiz temin edilecek arsa ve arazilerin temin edilemediğinde, durumun Yer Se
 Dava konusu işlemin uyuşmazlığa konu parsele ilişkin kısmının İPTALİNE …
 
 ## Danıştay 6. D. 2019/14466 E., 2022/12273 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/889365900)
 
 …
 
@@ -180,6 +198,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2021/7844 E., 2022/12057 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/922406400)
+
 Temyize konu kararda; dava konusu 1/1000 ölçekli uygulama imar planında taşınmazda ayrılan 10, 12 ve 15 metre en kesitli yolların 1/5000 ölçekli nazım imar planında gösterilmediği, ayrıca 1/5000 ölçekli nazım imar planında ayrılan yeşil alanın 1/1000 ölçekli uygulama imar planında düzenlenmediği, bu yönüyle dava konusu imar planları arasında uyumsuzluk bulunduğu, 1/1000 ölçekli uygulama imar planına dayanılarak tesis edilen dava konusu parselasyon işleminde de hukuka uygunluk bulunmadığı sonucuna varılmıştır.
 
 …
@@ -192,6 +212,8 @@ Dava konusu işlemlerin yukarıda özetlenen gerekçeyle iptaline ilişkin temyi
 
 ## Danıştay 6. D. 2020/5067 E., 2022/12045 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919692400)
+
 Toplu Konut İdaresi Başkanlığı'nın … tarih ve … sayılı işlemi ile onaylanan Ankara ili, Çankaya ilçesi, … Mahallesi Gecekondu Önleme Bölgesine ilişkin 1/25000 ve 1/5000 ölçekli nazım imar planlarının ve 1/1000 ölçekli uygulama imar planının iptali istemiyle açılan davanın reddi yolundaki ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararına karşı yapılan istinaf başvurusunun reddine dair … Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen … tarih ve E:…, K:… sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
 
 …
@@ -203,6 +225,8 @@ Toplu Konut İdaresi Başkanlığı'nın … tarih ve … sayılı işlemi ile o
 … Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen … tarih ve E:…, K:… sayılı karar ve dayandığı gerekçe hukuk ve usule uygun olup bozulmasını gerektirecek bir sebep bulunmadığından, anılan kararın ONANMASINA …
 
 ## Danıştay 6. D. 2021/10597 E., 2022/12041 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887353700)
 
 …
 

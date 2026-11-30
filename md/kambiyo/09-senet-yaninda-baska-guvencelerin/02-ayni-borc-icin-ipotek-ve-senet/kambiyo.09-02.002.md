@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2022/9318 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/869236000)
+
 Davacı vekili, davalının keşide edip müvekkiline verdiği 05.03.2017 tarihli, 435.000 TL bedelli çekin öncelikle süresinde takasa sunulduğunu, davalının ticari itibarının sarsılmaması için takastan çekilmesini istediğini, müvekkilinin de davalının ödeme taahhüdü nedeniyle takastan çekip süresinde ibraz etmediğini, dolayısıyla kambiyo senedi vasfını yitirdiğini, böylece davalının sebepsiz zenginleştiğini, TTK’nın 732. maddesine, bu talebin kabul edilmemesi halinde temel ilişkiye dayandıklarını, müvekkilinin davalı şirketin sahibinden 435.000 TL bedelle üzerinde ipotek bulunan arsa satın aldığını, 01.01.2017 tarihine kadar ipoteğin kaldırılacağının taahhüt edildiğini, çekin ipoteğin karşılığı teminat olarak verildiğini, ipotek kaldırıldığında çekin iade edileceğinin kararlaştırıldığını, arsa bedelinin nakit ödendiğini, 07.11.2016 tarihli protokolde bu hususun belirtildiğini, ipoteğin kaldırılmadığını, çekin teminat olmaktan çıkıp borç belgesi haline geldiğini, çekin tahsili için başlatılan icra takibine davalının itiraz ettiğini ileri sürerek itirazın iptali ile icra inkar tazminatının tahsilini talep ve dava etmiştir.
 
 Davalı vekili, taşınmazın ipotekle birlikte rayicin altında davacıya satıldığını, dava dışı müvekkili ...tarafından ipoteğin fekkedilmemesi halinde taşınmaz bedelinin aynen ödenerek taşınmazın iadesi amacıyla satış miktarını aynen içeren çekin davalı şirketçe keşide edilip davacıya verildiğini, “ipoteğin fekkinin sağlanamadığının, yeni bir teminat çeki verilebileceğinin, ya da taşınmazın satış bedelinin ödenerek taşınmazın iade alınabileceğinin, tapuyu iade etmeksizin çek hakkında yapılacak işlemin kötüniyet arzedeceğinin” davacıya bildirilmesine rağmen çekin kötüniyetle takibe konulduğunu, taşınmaz üzerindeki ipotek fekkedilemediğinden davacının ipoteğin fekkini bekleyebileceğini, ipotek nedeniyle taşınmaz üzerinde bir risk doğarsa güvence olan çeki işleme koyabileceğini, taşınmazı iade bildiriminde bulunup bedelinin iadesini isteyebileceğini, çeki güvence sayarak sözleşmeden dönme hakkını kullanıp taşınmazı iade edebileceğini, ancak davacının taşınmazı iade etmediğini, aktin feshini talep etmediğini, taşınmazın satış bedelini haksız tahsil etme gayesi güttüğünü, sebepsiz zenginleşmek istediğini savunarak davanın reddini, kötüniyet tazminatının tahsilini, müvekkili ...’ın davayı
@@ -44,6 +46,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz isteminin reddi
 
 ## Yargıtay 7. HD 2022/7175 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/856951200)
+
 Davacılar vekili, müvekkillerinin maliki olduğu Bursa ili, Yenişehir ilçesi, 76 parsel, 132 ada 2 ve 3 parsel, 128 ada 10 parsel sayılı taşınmazlar üzerinde davalı yararına teminat ipoteği tesis edildiğini, davalıya borçlarının bulunmadığını ileri sürerek, ipoteğin fekkini istemiştir.
 
 Davalı, davacılara verilen borç nedeniyle ipotek tesis edildiğini, bedel ödenmeden ipoteğin res'en sona ermeyeceğini belirterek davanın reddini savunmuştur.
@@ -60,6 +64,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle; davacılar vekilinin temyiz itirazlar�
 
 ## Yargıtay 12. HD 2022/1907 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/757472000)
+
 Bu açıklamalar ışığında somut olayın değerlendirilmesinde; şikayetçi borçluların örnek 10 takipte ödeme emri tebliği üzerine yasal sürede, dayanak senedin teminat senedi olduğu, illetten mücerret olmadığı, bu senede bağlı olarak kambiyo senetlerine mahsus yolla takip yapılamayacağı iddiasıyla icra mahkemesine başvurdukları, bu iddialarını güçlendirmek için de aynı borca ilişkin ipotekli takip yapıldığını belirttikleri, ancak; mükerrer takip iddiasında bulunmadıkları, ilk derece mahkemesince isabetli olarak, teminat iddiasının kanıtlanmadığından itirazın reddine karar verildiği, ancak Bölge Adliye Mahkemesince mükerrer takip yapıldığı hususu re'sen ele alınarak takibin iptaline karar verildiği, oysa istinaf incelemesinin dava dilekçesi ve istinaf sebepleriyle sınırlı olarak yapılması gerektiği, resen mükerrer takip nedeniyle takibin iptaline karar verilemeyeceğinden Bölge Adliye Mahkemesince istinaf başvurusunun esastan reddine karar verilmesi gerekirken yazılı şekilde hüküm tesisi isabetsizdir.
 
 …
@@ -67,6 +73,8 @@ Bu açıklamalar ışığında somut olayın değerlendirilmesinde; şikayetçi 
 Alacaklının temyiz itirazlarının kabulü ile, ... Bölge Adliye Mahkemesi 22. Hukuk Dairesinin 06.07.2021 tarih ve 2021/283 E. - 2021/1961 K. sayılı kararının yukarıda yazılı nedenlerle, 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 373/2. maddeleri uyarınca BOZULMASINA …
 
 ## Yargıtay 11. HD 2021/6688 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/723386500)
 
 Davalılar vekili, davalıların davaya konu ipotekli taşınmazları ipotekle yükümlü olarak satın alan iyiniyetli üçüncü kişiler olduklarını, taşınmazlarla ilgili olarak devam eden tasarrufun iptali davalarının bulunduğunu, davacı bankanın asıl borçludan hiç bir alacağın kalmaması sebebiyle kendilerinden alacak talep edilemeyeceğini, davacı bankanın bir başka şubesindeki alacakları yönünden takip başlattığını ancak taşınmazları ipotek yüküyle devralan davalıların diğer şube alacakları yönünden hiçbir sorumluluklarının olmadığını, davalıların taşınmazları üzerindeki ipoteklerin dayanaklarının kalmadığını belirterek davanın reddini istemiştir.
 
@@ -82,6 +90,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, taraf vekillerinin temyiz istemlerinin r
 
 ## Yargıtay 12. HD 2020/8458 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/621058600)
+
 Şikayete konu taşınmaz üzerindeki ipoteğe ilişkin resmi senette yer alan; “Türkiye... Bankası A.Ş. Merkez ve ..... Şubesi ile diğer tüm şubeleri tarafından, kendisine/kendilerine açılmış ve/veya açılacak her türlü krediden, ..., doğmuş ve doğacak diğer diğer bütün borçlardan ve sebepsiz zenginleşme, haksız fiil, kanun gibi diğer her türlü sebeplerden bankanın merkez ve şubelerine karşı doğmuş ve doğacak tüm borçlarının 120.000,00 Türk Lirasına kadar olan alacakları ... ipotek etmeyi kabul ettiğini/ettiklerini” şeklindeki kayıtlar nedeniyle, söz konusu ipoteğin, borçlunun kullandığı/kullanacağı her türlü kredinin teminatı olarak tesis edildiği ve dolayısıyla zorunlu ipotek olmadığı anlaşılmaktadır. Resmi senette yer alan söz konusu kayıtlar karşısında, lehine ipotek tesis edilen T.C.... Bankası A.Ş.'nin 13/08/2018 tarihli cevabi yazısında, ipoteğin konut finasmanı kredi sözleşmesinden kaynaklandığının bildirilmesinin sonuca etkisi bulunmamaktadır.
 
 …
@@ -89,6 +99,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, taraf vekillerinin temyiz istemlerinin r
 SONUÇ: Alacaklının temyiz itirazlarının kabulü ile, ... Bölge Adliye Mahkemesi 6. Hukuk Dairesinin 06.11.2019 tarihli, 2019/2041 E.- 2289 K. sayılı kararının yukarıda yazılı nedenlerle, 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 373/2. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 19. HD 2019/5218 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/567678100)
 
 Davacı vekili, davacının, dava dışı şirketin davalı bankadan kullanacağı kredilere teminat olarak taşınmazını ipotek verdiğini, kredilerin dava dışı şirket tarafından kapatıldığını, ancak bankanın ipoteği kaldırmadığını, daha sonra davacıya 61.769,00 TL borçlu olduğundan bahisle bu borcun ihtarnamenin tebliğinden itibaren 5 iş günü içinde ödenmesini talep ettiğini, bunun gerekçesinin ise 3. kişi ... Enerji Limited Şirketinin borcu nedeniyle bankaya verdiği çeklerde dava dışı ... Hazır Beton İnşaat Tic.Taş.Ltd.Şti.'nin imzasının bulunmasını gösterdiğini, bu ihtarname içeriğinde talep edilen borç ile davacının ipotek senedindeki sorumluluklarının sınırının aşıldığını, ipoteğin ...
 
@@ -108,6 +120,8 @@ Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere ve �
 
 ## Yargıtay 19. HD 2016/6143 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/213309000)
+
 Mahkemece, ihtiyati hacze konu alacağın aleyhine ihtiyati haciz istenen ...'nin taşınmazına alacaklı lehine ipotek tesisiyle teminat altına alındığı, bu hali ile borçlu şirket yönünden alacağın rehin ile temin edilmeme koşulunun gerçekleşmediği, aleyhine ihtiyati haciz kararı verilen ... yönünden ise, alınan tespit raporuyla imza ve yazıların baskı yöntemiyle oluşturulduğunun saptanması, borç tasfiye protokolünde imzasının bulunmaması, 25/06/2015 tarihli çekin karşılıksız kaldığına dair belge ibraz edilmeden İİK'nun 257/2. maddesindeki sebebe dayanılamayacağı bu nedenle de ... yönünden de ihtiyati haciz kararına itirazın kabulü gerektiği belirtilerek, ihtiyati haczin kaldırılmasına karar verilmiş, karar ihtiyati haciz isteyen vekilince temyiz edilmiştir.
 
 İİK'nun 45/3. maddesi yollamasıyla aynı Kanun'un 167/1. maddesi uyarınca alacağı çek, poliçe veya emre muharrer senede müstenit olan alacaklı, alacak rehinle temin edilmiş olsa bile, bu bölümdeki hususi usullere göre haciz yolu ile veya borçlu iflasa tabi şahıslardan ise iflas yolu ile takipte bulunabilir. Bu nedenle çek bedellerinin ipotekle teminat altına alındığı gerekçesi ile avalistlerin ihtiyati hacze itirazlarının kabulü doğru olmadığı gibi dosyada mevcut 25/06/2015 tarihli çekin incelenmesinde bankaya ibraz ile karşılıksız şerhi verildiği de sabit olduğundan ipotek akit sözleşmesinin 8. maddesinde çeklerden birinin vadesinde ödenmemesi halinde diğer çeklerin muaccel hale geleceği de hüküm altına alınmış olmakla İİK'nun 257. maddesindeki ihtiyati haciz koşullarının da oluştuğu anlaşıldığından mahkemece bu yönlerin nazara alınarak ihtiyati hacze itirazın reddi gerekirken, yanılgılı gerekçelerle ihtiyati haciz kararına itirazın kabulüne karar verilmesi doğru olmadığından kararın bozulması gerekmiştir.
@@ -116,11 +130,15 @@ SONUÇ:Yukarıda açıklanan nedenlerle ihtiyati haciz isteyen vekilinin temyiz 
 
 ## Yargıtay 11. HD 2014/1954 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/101541600)
+
 İstem, ihtiyati hacze itiraz istemine ilişkindir. Mahkemece, asıl borçlu yönünden ihtiyati haciz kararın dayanağı olan bononun kredi sözleşmesinin teminatı olarak verildiği ve kredi sözleşmesi nedeniyle asıl borçlu lehine ipotek tesis edildiği, diğer borçlular yönünden de aynı borç nedeniyle daha önce ihtiyati haciz kararı verildiği gerekçesiyle itirazın kabulü ile ihtiyati haciz kararının kaldırılmasına karar verilmiştir. Ancak, ihtiyati haciz isteminin dayanağı borçlu şirketin keşideci, diğer borçluların aval veren olarak yer aldıkları bono olup, İİK'nın 167/1 maddesi uyarınca alacak rehinle temin edilmiş olsa bile kambiyo senetlerine mahsus yolla takip yapılmasına engel yoktur. Bu nedenle, asıl borçlu yönünden itirazın kabulüne karar verilmesi doğru olmadığı gibi, diğer borçlular yönünden daha önce verilen ihtiyati haciz kararı kredi sözleşmesine ilişkin olduğundan, tahsilde tekerrürü olmamak kaydıyla, bonoya dayalı takip yapılmasında da engel bulunmamaktadır. Bu bakımdan mahkemenin diğer borçlular yönünden de itirazın kabulüne karar verilmesi doğru olmamış kararın ihtiyati haciz isteyen yararına bozulmasına karar vermek gerekmiştir.
 
 SONUÇ: Yukarıda (1) no'lu bentte yazılı nedenlerle ihtiyati haciz isteyen (alacaklı) vekilinin sair temyiz itirazlarının reddine, (2) no'lu bentte yazılı nedenlerle ihtiyati haciz isteyen alacaklı temyiz itirazlarının kabulü ile kararın ihtiyati haciz isteyen (alacaklı) yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2013/14236 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/526081900)
 
 Davacı, davalı şirkete satılan ve teslim edilen mal bedelinin ödenmediği iddiası ile bu ticari ilişkinin teminatı olarak 3. kişi davalı ...’nin taşınmazına tesis edilen teminat ipoteğinin paraya çevrilmesi yolu ile icra takibine başlamıştır. Davacı takibinde ipotek akit belgesi, faturalar ve bonolara dayanmıştır.
 
@@ -130,6 +148,8 @@ Yine dosyada mevcut ipotek akit belgesinde ise davalılardan ...’nin davalı �
 SONUÇ: Yukarıda açıklanan nedenlerle davalılardan ... vekilinin karar düzeltme isteminin kabulü ile Dairemizin 07.02.2013 gün, 2012/16429 Esas, 2013/2331 Karar sayılı kararının kaldırılmasına …
 
 ## Yargıtay 11. HD 2013/10072 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/516146200)
 
 Davacı vekili, müvekkilinin davalı şirketin kullandığı kredilere karşılık ipotek vererek bu şirketin nakit ihtiyacını giderdiğini, karşılığında da şirket yetkilisi olan davalı ... tarafından müvekkiline ileri vadeli teminat çeki verildiğini, krediler ödenmeyince müvekkilinin elindeki çeke güvenerek ipotek veren sıfatıyla kredi borçlarını ödediğini, müvekkilinin elindeki 200.000,00 TL’lik çekin ödenmemesi üzerine icra takibi başlattığını, davalı şirketin çekteki imzanın şirket yetkilisi ...a ait olmadığını iddia ederek takibe itiraz ettiğini, ... 5.
 
@@ -151,6 +171,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 19. HD 2012/6669 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/807352900)
+
 Mahkemece, itirazda bulunanın itirazının İİK'nun 265'inci maddesinde yer alan sebeplerden birine uymadığı, itirazların taraflar arasındaki uyuşmazlığın esasına yönelik olduğu gerekçesiyle itirazın reddine karar verilmiş, hüküm muteriz vekili tarafından temyiz edilmiştir.
 
 İİK.nun 257.maddesinin 1.fıkrasına göre, “Rehinle temin edilmemiş ve vadesi gelmiş bir para borcunun alacaklısı, borçlunun yedinde veya 3.şahısta olan taşınır ve taşınmaz mallarını ve alacaklarıyla diğer haklarını ihtiyaten haczettirebilir”. Bu hükme göre, rehinle temin edilmemiş bir para alacağının muaccel hale gelmesi durumunda alacaklı ihtiyati haciz talebinde bulunabilecektir. Tapu ve ipotek kayıtlarından borç ipotekle teminat altına alındığı gibi 15/08/2011 tarihinde dava konusu çekler karşılığında bonolar verilmek suretiyle borcun vadesinin uzatıldığı ve çeklerin iade edileceğinin protokolde belirtildiği anlaşıldığından mahkemece yukarıda açıklanan hukuki esaslar çerçevesinde alacağın vadesinin yenilendiği de dikkate alınarak ihtiyati haciz talebinin buna göre değerlendirilerek varılacak uygun sonuç dairesinde bir karar verilmesi gerekirken, yazılı şekilde hüküm kurulması doğru görülmemiştir.
@@ -158,6 +180,8 @@ Mahkemece, itirazda bulunanın itirazının İİK'nun 265'inci maddesinde yer al
 SONUÇ: Yukarıda açıklanan nedenlerle, ihtiyati haciz isteyen vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2007/1531 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/890974200)
 
 Davacılar vekili, müvekkili ...'e ait gayrimenkulun 1/6 hissesinin (4.kattaki bir dairenin) Ziraat Bankası lehine ipotekli olarak davalıya satıldığını, icra takibine konu edilen 20.000.000.000.TL'lik keşidecisi ..., cirantası ... olan çekin davalıya ipoteğin kaldırılmasının garantisi olarak verildiğini, ipotekten kaynaklanan davalının bir zararının söz konusu olmadığı halde takibe girişmesinin haksız olduğunu ileri sürmüş ve müvekkillerinin söz konusu çek nedeniyle borçlu olmadığının tesbitine, takibin iptaline karar verilmesini talep ve dava etmiştir.
 
@@ -192,6 +216,8 @@ Mahkemece; ihtiyati haciz talebine konu edilen alacağın muaccel olduğu, yakla
 İhtiyati haczin borçlu şirket yönünden kaldırılmasına ilişkin ek karara yönelik alacaklı tarafın istinaf başvurusunun 6100 Sayılı HMK'nın 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2026/651 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203049800)
 
 GEREKÇE: Dava; genel kredi sözleşmesinden kaynaklanan, davacı adına kayıtlı taşınmaz üzerinde 15.02.2007 tarihinde tesis edilen 1. dereceden 375.000-TL bedelli ipoteğin kaldırılması istemine ilişkindir. Alacak sona erdiği halde alacaklı, terkin taahhüdünü iradesiyle yerine getirmezse, taşınmaz maliki ipoteğin fekkini (kaldırılmasını) dava yolu ile isteyebilir. Somut uyuşmazlıkta, 15.02.2007 günlü resmi akit tablosu içeriği gereği ipotek “ ...kredi sözleşmelerden doğmuş, doğacak bilcümle alacakların, kambiyo senetlerinden asaleten ve kefaleten alacaklarına karşılık teminat olarak” tesis edilmiştir. Bu durumda ipotek ileride gerçekleşecek veya gerçekleşmesi muhtemel olan bir alacağın teminatı olarak tesis edilmiştir. Bu haliyle ipotek, azami meblağ (üst sınır ipoteği) ipoteğidir. Esasen bu konu uyuşmazlık olmayıp, banka icra takibinde de limit miktarı ile sınırlı olarak talepde bulunmuştur. Davacının borcun varlığına bir itirazı olmadığı gibi; borcunu mahkeme veznesine yatıracağını beyan ederek elde ki davayı açmıştır.
 Somut olaya emsal olan Yargıtay 19 HD nin 2018/2119 esas,2019/4616 esas sayılı ve 3/10/2019 tarihli ilamında "Elbette genel olarak dava, dava tarihindeki hukuki duruma göre sonuçlandırılır. Ancak somut olayda usul ekonomisi de gözetilerek ipotekle teminat altına alınan davalı alacağının davacı tarafından mahkemenin göstereceği bir mercie veya mahkeme veznesine yatırıldığı takdirde davanın kabul edilmesi gerekir. Davalı, dava tarihi itibariyle haklı olduğu için karar harcı ile davacının yargılama giderleri ve vekalet ücreti ile sorumlu olmaz iken, davacı ise karar harcı ile davalının yargılama gideri ve vekalet ücretinden sorumlu olacak ve ipoteğin de fekkine karar verilecektir." denilmiştir. Dava konusu ipoteğin fekkine konu değer 375.000-TL'dir. İpoteğin kaldırılmasına ilişkin davalar menfi tespit istemini de içerdiğinden ipotek değeri üzerinden nispi harca ve vekalet ücretine tabiidir. Açıklanan nedenlerle; yukarıda yazılı Yargıtay ilamında yazıldığı üzere ipoteğin fekki istemlerine özgü olarak davacının ipotek sorumluluğundan doğan borcunun yargılama sırasında ödendiği anlaşılmakla ipoteğin fekkine karar verilmesi gerektiğinden, davanın kabulüne karar verilmesi yerindedir.

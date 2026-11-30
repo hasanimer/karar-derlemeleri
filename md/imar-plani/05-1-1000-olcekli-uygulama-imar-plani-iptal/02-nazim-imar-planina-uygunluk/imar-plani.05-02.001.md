@@ -110,6 +110,8 @@ Uyuşmazlık konusu taşınmazlardan geçen 10 metrelik yol yönünden dava konu
 
 ## Danıştay 6. D. 2022/5194 E., 2025/5477 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205347400)
+
 İzmir ili, Çiğli ilçesi, ... Mahallesi, ... Mevkii, ... pafta, ... parsel sayılı taşınmazı kapsayan alanda Çiğli Belediye Meclisinin ... tarihli, ... sayılı kararıyla kabul edilen İzmir Büyükşehir Belediye Meclisinin ... tarihli ... sayılı kararıyla onaylanan 1/1.000 ölçekli ... Mahallesi Revizyon Uygulama İmar Planı ve dayanağı 1/5000 ölçekli Harmandalı Nazım İmar Planı ile ve imar durum belgesi verilmesi talebinin reddine ilişkin Çiğli Belediye Başkanlığı İmar ve Şehircilik Müdürlüğünün ... tarihli, ... sayılı işleminin iptali istenilmiştir.
 
 …
@@ -135,6 +137,8 @@ Dava konusu 1/1000 ölçekli ... Mahallesi Revizyon İmar Planı yönünden dava
 
 ## Danıştay 6. D. 2024/3047 E., 2025/5236 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202403300)
+
 İstanbul İli, Kartal İlçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmaza yönelik Kartal Belediye Meclisinin ... tarihli, ... sayılı ve İstanbul Büyükşehir Belediye Meclisinin ... tarihli, ... sayılı kararlarıyla onaylanan 1/1000 ölçekli Kartal Merkez S-2 Alt Bölgesi Uygulama İmar Planının iptali istenilmiştir.
 
 …
@@ -155,6 +159,8 @@ Diğer taraftan, İdare Mahkemesince iptal kararına dayanak oluşturan 1/5000 �
 Dava konusu işlemin iptaline dair İdare Mahkemesi kararına karşı yapılan istinaf başvurularının gerekçeli reddi yolundaki ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:...
 
 ## Danıştay 6. D. 2024/7340 E., 2025/4609 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188156600)
 
 İstanbul ili, Esenyurt ilçesi, ... Mahallesi, eski ... ve ... sayılı parselleri (yeni ... ada, ... parsel) kapsayan alanda İstanbul Büyükşehir Belediye Meclisinin ... tarih ve ... sayılı kararıyla onaylanan 1/1000 ölçekli Esenyurt 3. Etap TEM Güneyi Uygulama İmar Planının iptali istenilmiştir.
 
@@ -177,6 +183,8 @@ Dosyada yer alan bilgi ve belgeler ile İdare Mahkemesince yerinde yaptırılan 
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize konu ... İdare Mahkemesinin ... tarih ve E:...
 
 ## Danıştay 6. D. 2024/466 E., 2025/2898 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184072800)
 
 Torbalı Belediye Meclisinin...tarihli, ...sayılı kararı ve İzmir Büyükşehir Belediye Meclisinin ... tarihli, ...sayılı kararıyla kabul edilen 1/1000 ölçekli uygulama imar planının mülkiyeti hazineye ait İzmir İli, Torbalı İlçesi, ... Mahallesi, ... parsel sayılı taşınmaza ilişkin kısmının iptali istenilmiştir.
 

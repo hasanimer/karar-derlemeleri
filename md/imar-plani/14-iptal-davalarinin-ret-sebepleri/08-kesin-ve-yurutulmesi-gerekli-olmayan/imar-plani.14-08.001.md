@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 8. D. 2023/3132 E., 2025/6843 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183640800)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; olayda, dava dosyasındaki mevcut bilgi belgelerle birlikte bilirkişi raporları bir bütün olarak değerlendirildiğinde; ... Bölge İdare Mahkemesi ...
@@ -44,6 +46,8 @@ tespiti halinde Kanun'un 7. maddesinin 21. fıkrası gereğince işlem tesis edi
 
 ## Danıştay 6. D. 2023/8492 E., 2025/3965 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191496700)
+
 DANIŞTAY TETKİK HAKİMİ ...NİN DÜŞÜNCESİ : Davacının temyiz isteminin kısmen reddi ile kısmen kabulüne; 1/5000 ölçekli nazım imar planı değişikliği yönünden konusuz kalan dava hakkında karar verilmesine yer olmadığına dair mahkeme kararına yönelik yapılan istinaf başvurusunun reddine dair kısmının onanmasına, 1/1000 ölçekli revizyon uygulama imar planı yönünden kesin ve yürütülebilir bir işlem bulunmadığı gerekçesiyle davanın incelenmeksizin reddine dair kısmına karşı yapılan istinaf başvurusunun reddine dair kısmının bozulmasına, Davalı Mudanya Belediye Başkanlığının temyiz isteminin kabulüne, 1/5000 ölçekli nazım imar planı değişikliği yönünden konusu kalmayan dava hakkında karar verilmesine yer olmadığı yolundaki Mahkeme kararının davalı Mudanya Belediye Başkanlığı aleyhine hükmedilen yargılama giderleri ve yargılama giderlerinden olan vekalet ücretine ilişkin kısmına yönelik olarak yapılan istinaf başvurusunun reddine dair kısmının bozulmasına karar verilmesi gerektiği düşünülmektedir.
 
 …
@@ -51,6 +55,8 @@ DANIŞTAY TETKİK HAKİMİ ...NİN DÜŞÜNCESİ : Davacının temyiz isteminin 
 Davalı Mudanya Belediye Başkanlığının temyiz isteminin kabulüne, temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının, 1/5000 ölçekli nazım imar planı değişikliği yönünden konusu kalmayan dava hakkında karar verilmesine yer olmadığı yolundaki Mahkeme kararının davalı Mudanya Belediye Başkanlığı aleyhine hükmedilen yargılama giderleri ve yargılama giderlerinden olan vekalet ücretine ilişkin kısmına yönelik olarak yapılan istinaf başvurusunun reddine dair kısmının BOZULMASINA …
 
 ## Danıştay 6. D. 2022/465 E., 2025/3296 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183707700)
 
 …
 
@@ -80,6 +86,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Danıştay Onüçünc
 
 ## Danıştay 6. D. 2021/5839 E., 2024/2910 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1075740000)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; dosyada yer alan bilgi ve belgeler ile yerinde yapılan keşif incelemesi sonucu düzenlenen bilirkişi raporunun birlikte değerlendirilmesinden; ''belediye hizmet alanı'' tanımı altında hangi işlevin geliştirileceği hususunda belirsizlik içeren ve plan hiyerarşisi yönünden 1/5000 ölçekli nazım imar planına ve kamu yararı ile şehircilik, planlama esaslarına uygun olmayan dava konusu uygulama imar planı değişikliğinde hukuka uygunluk bulunmadığı; dava konusu ... tarih ve ... sayılı Osmangazi Belediye Encümen kararının ise, imar programına alınan taşınmazın kamulaştırılması amacıyla davacının uzlaşma komisyonuna davet edilmesine ilişkin hazırlık işlemi niteliğinde olduğu, davacı bakımından tek başına hukuki bir sonuç doğurmadığı, dolayısıyla idari davaya konu olabilecek kesin ve yürütülebilir bir işlem olmadığı gerekçesiyle, dava konusu ... tarih ve ... sayılı Osmangazi Belediye Encümen kararı yönünden davanın incelenmeksizin reddine, uygulama imar planı değişikliğinin davacının taşınmazına ilişkin kısmının iptaline karar verilmiştir.
@@ -98,6 +106,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2023/8986 E., 2024/681 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1054789400)
+
 …
 
 … İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararda; Trabzon Büyükşehir Belediye Meclisinin … tarih ve … sayılı kararı ile onaylanan dava konusu 1/1000 ölçekli revizyon + ilave uygulama imar planının, … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararı ile iptaline karar verilmesi nedeniyle davanın açıldığı tarih itibarıyla dava konusu işlemin yürürlükte olmadığı gerekçesiyle esasının incelenmesine olanak bulunmadığı sonucuna ulaşılan davanın incelenmeksizin reddine karar verilmiştir.
@@ -115,6 +125,8 @@ Dosyanın incelenmesinden; Trabzon ili, Akçaabat ilçesi, … Mahallesi, … ad
 Davanın yukarıda özetlenen gerekçeyle incelenmeksizin reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2021/286 E., 2023/8108 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1034668800)
 
 …
 
@@ -135,6 +147,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin İdare Mahkemesi kara
 
 ## Danıştay 6. D. 2022/9213 E., 2023/7556 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1028932500)
+
 …
 
 … İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararda; Safranbolu Belediye Meclisinin … tarih ve … sayılı kararı yönünden, … Mahallesi … ada, … parsel sayılı taşınmazın maliki tarafından, taşınmazın bulunduğu alanda mevcut imar planında yer alan yolun açılması talebiyle davalı idareye yapılan başvurunun kabulü yönünde bir karar olmadığı, davacıların iddialarının aksine anılan meclis kararı ile imar yollarının açılması yönünde tesis edilen bir işlemin söz konusu olmadığı, bu haliyle "imar yolunun açılmasına ilişkin kararın hukuka aykırı olduğu, menfaatinin ihlal edildiği iddiasıyla açılan davada davacıların kişisel, meşru, güncel bir menfaat ihlalinin söz konusu olmadığı, bu nedenle 2577 sayılı Kanun'un 2/1-a maddesi uyarınca davacıların dava açma ehliyetlerinin bulunmadığı;
@@ -154,6 +168,8 @@ Davanın yukarıda özetlenen gerekçeyle … tarih ve … sayılı belediye mec
 
 ## Danıştay 6. D. 2020/3794 E., 2023/6245 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1004256100)
+
 …
 
 … İdare Mahkemesince verilen … tarih ve E:…, K:…, sayılı kararda; yerinde yaptırılan keşif ve bilirkişi incelemesi sonucunda düzenlenen bilirkişi raporu ile dosyadaki belgeler birlikte değerlendirilmesinden, dava konusu parselasyon planı içinde bazı taşınmazlardan düzenleme ortaklık payı (DOP) kesintisi yapılmadığı, DOP kesintisi yapılmayan taşınmazlarından daha önceden 3194 sayılı Yasanın 15. ve 16. madde uygulaması görerek terkin yaptıklarına ilişkin bilginin davalı idareler tarafından ortaya konulamadığı, daha önce terkin yapılan parseller varsa yapılan terkinlerin parsel yüz ölçümüne eklenerek düzenlemeye alınması, belirlenen DOP oranında kesintiye gidilmesi gerekirken bu hususa riayet edilmediği, bazı parsellerden DOP alınmamasının eşitlik ilkesine aykırı olduğu ve DOP alınmayan parseller sebebiyle DOP oranının hatalı hesaplandığı görüldüğünden dava konusu … tarih ve … sayılı Serdivan Belediyesi Encümen kararı ile bu kararın uygun bulunmasına dair tesis edilen … tarih ve … sayılı Sakarya Büyükşehir Belediye Encümeni kararında hukuka uygunluk bulunmadığı sonucuna varıldığı …
@@ -165,6 +181,8 @@ Davanın, … tarih ve … sayılı 1/2000 ölçekli imar planına ilişkin kıs
 Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile anılan kararının parselasyon işlemine yönelik kısmının kaldırılması, bu kısım yönünden davanın süre aşımı yönünden reddi, davanın 1/2000 ölçekli imar planına ilişkin kısmının reddi yolundaki temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2020/2664 E., 2023/4430 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/995631200)
 
 …
 
@@ -183,6 +201,8 @@ Uyuşmazlıkta, her ne kadar, dava konusu edilen 1997 tarihli yer seçimi raporu
 Davanın imar planlarına ilişkin kısmının süre aşımı nedeniyle reddine, yer seçim raporuna ilişkin kısmının ise incelenmeksizin reddine dair Mahkeme kararına yönelik olarak davacı tarafından yapılan istinaf başvurusunun reddine, davalı idarenin istinaf başvurusunun ise kabulüne, ... İdare Mahkemesi'nin ... tarih ve E:... , K:... sayılı kararının hüküm fıkrasının yargılama giderlerinin vekâlet ücretine ilişkin kısmının kaldırılması yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:... , K:... sayılı kararın, imar planlarına ilişkin kısmının ONANMASINA …
 
 ## Danıştay 6. D. 2020/4889 E., 2023/3544 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/990509200)
 
 …
 
@@ -204,6 +224,8 @@ Davanın 1/5000 ölçekli koruma amaçlı nazım imar planına ilişkin kısmı 
 
 ## Danıştay 13. D. 2021/3501 E., 2023/2949 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1026216100)
+
 İhaleye çıkarılan taşınmaza bitişik taşınmazda bağımsız bölüm maliki olduğu, sitenin inşa edildiği tarihten beri kendisine ait bağımsız bölüme giriş çıkışı sağlamak için ihaleye konu taşınmazı kullandığı, bunun yanı sıra taşınmaz üzerinde 1 adet konuk odası ve 2 adet depo niteliğinde müştemilat inşa ettiği, 3194 sayılı İmar Kanunu'na 11/05/2018 tarihinde eklenen Geçici 16. maddeden yararlanarak taşınmaz üzerindeki 4 ayrı yapı için adına 4 ayrı yapı kayıt belgesi düzenlendiği, taşınmazın yapı kayıt belgelerinde belirtilen büyüklükteki kısmının satışı için satın alma başvurusunda bulunulduğu, başvurunun zımnen reddi üzerine Muğla 2.
 
 …
@@ -215,6 +237,8 @@ Esasa ilişkin olarak ise, 4046 sayılı Kanun'un 1. maddesine göre Maliye taş
 açılmış ve hâlen devam ediyor olmasının taşınmazın özelleştirilmek üzere satışı için ihaleye çıkarılmasına ve kapsam ve programa alınmasına engel teşkil etmediği, davacının imar planlarının iptali için açtığı davanın süre aşımı nedeniyle reddine karar verildiği, benzer taleple açılan davaların reddine karar verildiği, dava konusu işlemlerin hukuka uygun olduğu savunulmuştur.
 
 ## Danıştay 13. D. 2017/2084 E., 2023/2815 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1006008500)
 
 …
 

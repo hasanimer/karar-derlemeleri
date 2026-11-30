@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 43. HD 2024/94 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1005361000)
+
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki talep hakkında yapılan yargılama sonunda, "somut uyuşmazlıkta, davacı vekili, 25 yapraklı çek defterinin ve aynı hesapta düzenlenen ... seri numaralı boş ve imzasız çekin kaybolduğunu bildirerek, 6102 sayılı TTK'nun 82/7 maddesi uyarınca zayi belgesi verilmesini istemiştir.
 
 …
@@ -33,6 +35,8 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Talep eden vekilinin
 
 ## İstanbul BAM 16. HD 2023/2007 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/977661200)
+
 İLK DERECE MAHKEMESİ KARARI: İstanbul Anadolu 5.Asliye Ticaret Mahkemesi'nin 15/12/2022 tarih ve 2014/1615 Esas - 2022/1066 Karar sayılı kararıyla; "... davacı/borçlu, davalı/alacaklı ile arasındaki borç ilişkisini ve çeklerdeki imzayı inkar etmektedir. Mahkememizce imza incelemesi için dosya alanında uzman bilirkişiye tevdi edilmiş, alınan raporda dava konusu çekteki imzaların davacı şirket yetkilisi ... olduğu tespit edilmiştir.
 
 …
@@ -42,6 +46,8 @@ GEREKÇE: Dava, İİK'nun 72.maddesi uyarınca icra takibinden sonra açıan men
 HÜKÜM: Yukarıda açıklanan nedenlerle;1-Davacı vekilinin istinaf talebinin HMK'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2023/1925 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/976685100)
 
 GEREKÇE: Dava, istirdat istemine yöneliktir.İlk derece mahkemesi tarafından, "-Davanın KABULÜNE, davacının İstanbul ... İcra Müdürlüğü'nün ... esas sayılı icra dosyasında borçlu olmadığının tespiti ile davacı tarafından İstanbul .. İcra Müdürlüğü'nün ... esas sayılı dosyasına yatırılan 24.786,00 TL nin ödeme tarihi olan 29/07/2019 tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan alınarak davacıya verilmesine." karar verilmiştir.Hüküm davalı vekili tarafından istinaf edilmiştir. İnceleme, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun(HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır. Davacı şirketin takibe konu 31/12/2018 keşide tarihli, 16.875,00 TL tutarlı çekin keşidecisi göründüğü, davacının çekteki keşideci imzasının şirket yetkilisine ait olmadığından bahisle menfi tespit (istirdat) isteminde bulunduğu, mahkemece aldırılan ve denetime elverişli bulunan Adli Tıp Kurumu raporu ile "Çekteki davacı şirket adına atılı imzanın davacı şirket yetkililerinin eli ürünü olduğu hususun tespit edilemediği" sabit olmuştur.
 Sahtecilik iddiasının mutlak defi olması ve herkese karşı ileri sürülebilecek olması nedeniyle davalının iyiniyetli hamil olduğu iddiasının sonuca etkili olmadığı, çekteki imzanın davacı tarafa ait olduğunun ispat edilememiş olması karşısında başkaca araştırılacak hususun bulunmadığı, tüm bu hususlar gözetildiğinde ilk derece mahkemesinin davanın kabulüne dair vermiş olduğu kararının isabetli olduğu anlaşıldığından davalı vekilinin istinaf isteminin reddine karar verilmiştir.
@@ -66,6 +72,8 @@ Tüzel kişi borçluların keşideci olduğu senetler üzerindeki iki imzanın b
 
 ## İzmir BAM 17. HD 2023/1190 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/926990200)
+
 Davalı vekili cevap dilekçesinde; davacının ticari uyuşmazlıklarda dava şartı olan arabuluculuk yoluna başvurmadığını, davanın şartı yokluğu sebebiyle reddinin gerektiğini, davacı ile davalı arasında uzun yıllar süregelmiş ticari bir ilişki mevcut olduğunu, bu ilişki çerçevesinde davacının bildirmiş olduğu alacak tutarının konkordato ödeme planına dahil edildiğini ve bu planın İzmir 1.Asliye Ticaret Mahkemesinin 2018/1312 E. 2020/311 K. - Yeni 2021/43 E.
 
 …
@@ -87,6 +95,8 @@ Firmasına 10 adet fatura karşılığı toplam 31.039,00 TL tutarında fatura d
 
 ## Bursa BAM 5. HD 2023/1026 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/931498500)
+
 Davacı vekili, müvekkili şirket aleyhine davalı şirket tarafından Bursa 16.
 
 …
@@ -94,6 +104,8 @@ Davacı vekili, müvekkili şirket aleyhine davalı şirket tarafından Bursa 16
 Her ne kadar davacı taraf, dava ve takip konusu çekin şirket yetkilisi tarafından ihdas edilmediğini ileri sürmekte ise de dava konusu çekin ileri tarihli keşide edildiği 29/09/2016 tarihli tahsilat/tediye makbuzu ile sabit olup çekte imzası bulunan ...'in çek keşide tarihinde şirketi temsil ve ilzama yetkili olduğu dosya kapsamında bulunan belgelerden anlaşılmaktadır.
 
 ## İstanbul BAM 12. HD 2023/948 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/905277200)
 
 GEREKÇE: Davacı şirketin tek ortaklı olarak ... tarafından kurulduğu, ...'in 02.09.2019 tarihinde vefat ettiği, dava tarihinin 26.02.2021 olduğu, dava tarihi itibariyle davacı şirketi temsilen vekaletname verenin ölü olduğu gerekçesiyle sunulan vekaletnamenin geçersiz olduğu gerekçesiyle davanın usulden reddine karar verildiği anlaşılmaktadır. HMK'nın 114/f maddesinde; “Vekil aracılığıyla takip edilen davalarda, vekilin davaya vekâlet ehliyetine sahip olması ve usulüne uygun düzenlenmiş bir vekâletnamesinin bulunması” gerektiği belirtilmiştir. 6098 sayılı Türk Borçlar Kanunu (TBK)’nun 'Vekalet Sözleşmesinin Sona Ermesi' başlıklı 512. maddesinde; “Vekâlet veren ve vekil, her zaman sözleşmeyi tek taraflı olarak sona erdirebilir. Ancak, uygun olmayan zamanda sözleşmeyi sona erdiren taraf, diğerinin bundan doğan zararını gidermekle yükümlüdür”, yine aynı kanunun 513. maddesinde ise; “Sözleşmeden veya işin niteliğinden aksi anlaşılmadıkça sözleşme, vekilin veya vekâlet verenin ölümü, ehliyetini kaybetmesi ya da iflası ile kendiliğinden sona ermiş olur. Bu hüküm, taraflardan birinin tüzel kişi olması durumunda, bu tüzel kişiliğin sona ermesinde de uygulanır.
 Vekâletin sona ermesi, vekâlet verenin menfaatlerini tehlikeye düşürüyorsa, vekâlet veren veya mirasçısı ya da temsilcisi, işleri kendi başına görebilecek duruma gelinceye kadar, vekil veya mirasçısı ya da temsilcisi, vekâleti ifaya devam etmekle yükümlüdür” düzenlemeleri yer almaktadır. Ticaret sicil kayıtlarına göre, şirket temsilcisinin aksi karar alınana kadar borçlu şirketi, münferiden temsile yetkili kılındığı, dolayısı ile vekaletnamenin düzenlendiği tarihte ...'in şirketi temsile yetkili olduğu, vekaletnamenin süreli olmadığı, borçlu şirket tarafından vekilin azledilmediği ve şirketin tüzel kişiliğinin son bulmadığı görülmektedir. Borçlu şirketin, şirket yetkilisinin gerçek kişiliğinden ayrı bir tüzel kişiliği olmakla, tüzel kişiliğin devamlılığı esas olup, mevcut durumda da tüzel kişiliğin son bulmadığı, bu durumda, yapılan açıklamalar doğrultusunda, vekaletnamenin düzenlendiği tarihte şirketi temsile yetkili olduğu anlaşılan ... tarafından verilen vekaletin geçerli olduğu anlaşılmaktadır. (Yargıtay 12.
@@ -103,6 +115,8 @@ Açıklanan nedenlerle, davacı vekilinin istinaf nedeni yerinde olduğundan kar
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun kabulüne; İstanbul Anadolu 9. Asliye Ticaret Mahkemesi'nin 24/05/2022 Tarih 2021/127 Esas - 2022/382 Karar sayılı hükmün HMK.'nın 353(1)a-4-6 gereği KALDIRILMASINA; "Davanın yeniden görülmek üzere dosyanın kararı veren mahkemeye gönderilmesine" Davacı tarafından yatırılan 80 …
 
 ## İzmir BAM 11. HD 2023/853 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/900575600)
 
 Davalı ... Ltd.
 
@@ -128,6 +142,8 @@ Davalı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun
 
 ## Ankara BAM 22. HD 2023/618 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/893631500)
+
 Davalı vekili cevap dilekçesinde özetle; taraflar arasında ticari ilişki bulunduğunu, dava dışı .... Şti.'nin hem müvekkili hem de davacı ile ticari ilişkisinin bulunduğunu, dava dışı ....
 
 …
@@ -144,6 +160,8 @@ Somut olayda, davacının lehtar, davalının lehtardan sonraki ciranta olarak y
 
 ## İstanbul BAM 16. HD 2023/329 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/866505300)
+
 İLK DERECE MAHKEMESİNİN KARARI: ".... davacının sübut bulmayan davasının tümden reddine, davacı lehine verilen tüm tedbir kararlarının 17/12/2020 tarihi itibari ile tümden kaldırılmasına, davalı aleyhine infaz edilen ve duran bir icra takibi olmadığından davalı lehine tazminat kararı verilmesine yer olmadığına..." karar verilmiştir.
 
 …
@@ -156,6 +174,8 @@ Somut olayda, davacının lehtar, davalının lehtardan sonraki ciranta olarak y
 HÜKÜM: Gerekçesi ayrıntılı kararda açıklandığı üzere;1-Davacı vekilinin istinaf isteminin HMK 353/1.b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2023/170 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/861879300)
 
 İLK DERECE MAHKEMESİNİN KARARI: "....Davacının Davasının KISMEN KABULÜ İLE, 24.200,00TL nin 04/07/2019 tarihinden itibaren işleyecek yasal faizi ile birlikte, davalıdan istirdatı ile, davacıya verilmesine, Davacının İstanbul ... İcra müdürlüğü' nün ...
 
@@ -170,6 +190,8 @@ HÜKÜM: Gerekçesi ayrıntılı kararda açıklandığı üzere;1-Davacı vekil
 HÜKÜM: Gerekçesi ayrıntılı kararda açıklandığı üzere;1-Davacı vekilinin istinafının ESASTAN REDDİNE …
 
 ## Bursa BAM 5. HD 2023/77 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/870345700)
 
 Davalı ... vekili cevap dilekçesi ile; açılan davayı kabul etmediklerini, davalı şirketin takip tarihinden uzun bir süre sonra bu davayı açtığını, mahkemenin yetkisiz olduğunu, müvekkilinin 667 Sayılı KHK ile kapatılan Özel A.Ş.'ye davalılardan ...'ın teşviki üzerine ortak olduğunu, okulu işletmeye başladıklarında müvekkilinin çatı katında örgüte ait kitap ve dökümanları gördüğünü, bunun üzerine şirket çalışanlarına örgütle bağlarını kesmesi için baskı yaptığını, ...'ın mesuliyetlerini yerine getirmemesi üzerine müvekkilinin onun hissesini satın almayı teklif ettiğini ancak bu şahsın yüksek miktarda para talep ettiğini, bu sırada ... isimli şahsın devreye girerek, müvekkilinin hissesini satın aldığını buna karşılık dava konusu çekleri verdiğini belirterek davanın reddi ile davacı aleyhine kötü niyet tazminatına hükmedilmesini talep etmiştir.
 
@@ -191,6 +213,8 @@ Davacının istinaf başvurusunun 6100 sayılı HMK 353/1-b-1 maddesi gereğince
 
 ## Adana BAM 9. HD 2023/46 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/879376400)
+
 Davacı vekili, müvekkilinin davalı bankaya ... ... ... adlı şahıstan ciro yoluyla aldığı 16 adet 1.290,00.TL'nin üzeri bedelleri içeren ... ... Ticari Merkez Şube başlıklı çekin tahsili için başvurduğunu, ancak söz konusu çekler bankada karşılıksız olduğundan çekteki bedel müvekkile ödenmediğini, çeklerin her bir bedelinin 1.290,00.TL olduğundan 15/07/2016 tarihinde ... 4.
 
 …
@@ -208,6 +232,8 @@ olabileceği yönünde inceleme ve kontrol yapma yükümlülüğü olmadığı, 
 1-6100 sayılı HMK'nın 353/1-b-1 maddesi gereğince davacı vekilinin ilk derece mahkemesi kararına ilişkin istinaf başvurusunun ESASTAN REDDİNE …
 
 ## Erzurum BAM 3. HD 2022/2483 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/856129700)
 
 Davalı vekili cevap dilekçesinde özetle; yetki itirazında bulunarak davanın yetkili Büyükçekmece mahkemelerinde görülmesi gerektiğini, davanın zamanaşımı süresi içerisinde açılmadığından esasa girilmeden reddiğinin gerektiğini, davacının meyadana gelen zararında müvekkilinin herhangi bir kusurunun bulunmadığını, hesap açılırken ve ve çek karnesi verilirken devletin resmi kurumları olan İTO, Noter, Vergi Dairesi ve Muhtarlık Kayıtları esas alınarak işlemler yapıldığını, devletin resmi kurumlarının kayıtlarına güvenerek işlem yapıldığını, çek karnesi verildiği dönemde söz konusu şirketin ortak ve müdürlerine ilişkin herhangi bir usulsüzlük bulunmadığını, bu nedenlerle haksız ve hukuki dayanaktan yoksun maddi ve manevi tazminat taleplerinin reddine karar verilmesini savunmuştur.
 

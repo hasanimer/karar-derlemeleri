@@ -42,6 +42,8 @@ Borçlu vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2025/59 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131602200)
+
 Önemle belirtmek gerekir ki Hukuk Genel Kurulunun 21.06.2000 tarihli ve 2000/12-1011 Esas ve 2000/1076 Karar sayılı kararında bononun tanzim tarihinin 30.02.1997 olarak yazılması hâlinde senedin kambiyo vasfının ortadan kalkacağının kabulünün aşırı şekilcilik olup hak kaybına neden olacağı, tanzim tarihinin bu şekilde gösterildiği hâllerde bunun yanılgıdan kaynaklandığının ve tanzim tarihinin Şubat ayının son günü olarak yazıldığının kabulü gerektiği, bu eksikliğin bononun niteliğini etkilemediği vurgulanmıştır.
 Hukuk Genel Kurulunun 08.03.2023 tarihli ve 2021/12-862 Esas ve 2023/174 Karar sayılı kararında da 6102 sayılı Kanun'un 776/1-b maddesine göre bononun kayıtsız ve şartsız belirli bir bedeli ödemek vaadini içermesi gerektiği, bedelin belirli olması şartının senette bedelle birlikte para biriminin de belirtilmesiyle gerçekleşeceği, kambiyo senetlerine özgü haciz yolu ile takibe dayanak senedin bedel bölümüne rakamla 2.250.000 yazıldıktan sonra yanına Amerikan Doları yazıldığı, senet metninde bedelin yazı ile belirtilen kısmına da iki milyon iki yüz elli bin Amerikan Doları yazıldığı, dolayısıyla yazı ve rakam ile belirlenen bedelin aynı olduğu, para biriminin de senet metninde ve üst kısımına açıkça Amerikan Doları olarak belirtildiği, para birimleri arasında herhangi bir çelişki bulunmadığı gibi bonodaki bedel ve para birimi konusunda tahrifat iddiasının da bulunmadığı, takibe dayanak bononun 2.250.000 Amerikan Doları olarak düzenlendiğinin ve senedin kambiyo vasfının bulunduğunun kabulü gerektiği, matbu senetteki TL ve Türk Lirası yazılarının ise hukuki sonuç doğurmayacağı, aksinin kabulünün aşırı şekilcilik olup hak kaybına neden olacağı benimsenmiştir.
 
@@ -110,6 +112,8 @@ Bu itibarla, İİK’nın 170/a maddesi uyarınca takibin iptaline karar verilme
 
 ## Yargıtay 12. HD 2026/1305 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209258500)
+
 Bonoya dayalı kambiyo senetlerine mahsus haciz yoluyla takipte, borçlunun icra mahkemesine başvurusunda; sair itirazlarının yanı sıra takibin dayanağı olan 500.000,00 TL bedelli bononun tahrifen 4.500.000,00 TL'ye dönüştürüldüğünü ileri sürerek ödeme emrinin ve takibin iptaline karar verilmesini istediği, İlk Derece Mahkemesince; tahrifat iddiasına yönelik borca itirazın kabulü ile takibin borçlu yönünden durdurulmasına karar verildiği, taraflarca istinaf yoluna başvurulduğu, Bölge Adliye Mahkemesince; borçlunun istinaf başvurusunun esastan reddine, alacaklının istinaf başvurusunun kısmen kabulü ile mahkeme kararının kaldırılmasına, borca itirazın kısmen kabulü ile takibin 4.000.000,00 TL'lik asıl alacak kısmının ve buna ilişkin işlemiş faizin borçlu yönünden durdurulmasına, takibin iptaline ilişkin talebin reddine, İİK'nın 169/a-6 madesi gereğince ciranta takip alacaklının senedi takibe koymakta kötü niyeti ve ağır kusurundan söz edilemeyeceğinden alacaklı aleyhine kötü niyet tazminatına hükmedilmesine yer olmadığına karar verildiği, kararın borçlu tarafından tazminat yönüyle temyiz edildiği anlaşılmıştır.
 
 …
@@ -118,6 +122,8 @@ Borçlunun temyiz itirazlarının kabulü ile, yukarıda yazılı nedenlerle 531
 
 ## Yargıtay 12. HD 2026/653 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203424600)
+
 Her ne kadar, Bölge Adliye Mahkemesinin gerekçesinde senet metninde tahrifat bulunmaması halinde 6102 sayılı TTK md. 778/2-c göndermesi ile bonolar hakkında da uygulanması gereken aynı Kanun md. 676/1 gereğince, bonoda rakamla gösterilen bedel ile yazı ile gösterilen bedel arasında fark olması durumunda, yazı ile gösterilen bedele itibar edilmesi gerektiği yönünde değerlendirme yapılmış olup içtihatlarımız da bu yönde ise de somut olayda, takip konusu senedin rakamla gösterilen bedeli 1.675.000,00 TL, yazı kısmındaki bedeli ise bin altı yüz yetmiş beş bin olup gerçek ve farklı bir rakamı ifade etmediği, yazı ile gösterilen bedeldeki durum maddi hataya müstenit olup bir bütün olarak değerlendirildiğinde, senet metninde gösterilen bedelin 1.675.000 TL'yi ifade ettiği anlaşılmaktadır. Aksi yöndeki kabul aşırı şekilcilik olup, ağır hak kaybına sebebiyet verecek niteliktedir.
 
 …
@@ -125,6 +131,8 @@ Her ne kadar, Bölge Adliye Mahkemesinin gerekçesinde senet metninde tahrifat b
 Akşehir İcra Hukuk Mahkemesinin 11.04.2025 tarih ve 2024/95 E.-2025/29 K. sayılı kararının BOZULMASINA …
 
 ## Yargıtay 12. HD 2026/169 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202139300)
 
 Her ne kadar, mahkemece alınan bilirkişi raporunda, takip dayanağı bononun düzenleme tarihinde bir düzeltme yapıldığı sabit olmakla birlikte, İlk Derece Mahkemesince de, düzenleme tarihinde değişiklik yapıldığının bilirkişi raporu ile sabit olması ve bu değişiklikte paraf bulunmaması nedeniyle düzeltmeden önceki halinin esas alınması gerektiğine işaret edilerek, gerçek düzenleme tarihinin, vade tarihinden sonraki bir tarihe denk gelmesi nedeniyle senedin kambiyo vasfında olmadığı gerekçesiyle takibin iptaline karar verilmiş ise de; şikayetçi borçluların icra mahkemesine sunduğu 19.12.2022 tarihli başvuru dilekçesinin incelenmesinde, dilekçenin birinci sayfasının “hadise” başlıklı kısmının birinci paragrafında yazılı “ Yine takibe konu bono, güvence olarak arkadaşı olduğu ...’ın ticari hayatına devam etmesi için verildiğinden hiçbir şekilde senetteki maddi hatalara dikkat edilmemiş; düzenleme tarihi üzerinde oynama olmasına rağmen paraf atılmamış, lehtar ve daha sonradan doldurulan malen kısmı boş bir şekilde verilmiştir.” içerikli beyandan, borçluların senedin düzenlenmesi sırasında düzenleme tarihinde düzeltme yapıldığını bildikleri anlaşılmış olup, bu beyan karşısında takip
 konusu bononun düzenleme tarihinde yapılan değişikliğin tahrifat olmayıp düzeltme olduğu ve borçluların bilgisi ve muvafakatı doğrultusunda yapıldığının kabulü gerekir. Borçluların, İcra mahkemesine başvuru dilekçesindeki beyanları, HMK'nın 308. maddesindeki düzenleme uyarınca bağlayıcı olduğundan, mahkemenin, senedin bu gerekçeyle kambiyo vasfında olmadığı yönündeki tespiti doğru bulunmamıştır.
@@ -135,6 +143,8 @@ SONUÇ: Alacaklının temyiz isteminin kabulü ile, yukarıda yazılı nedenlerl
 
 ## Yargıtay 12. HD 2025/5814 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186354200)
+
 Bonoya dayalı olarak başlatılan kambiyo senetlerine mahsus haciz yoluyla takipte; bir kısım borçlular vekilince, takibe konu senette tahrifat iddiası ile senedin kambiyo vasfına ve borca itiraz edildiği ve ödeme emri ile takibin iptali ve aleyhe tazminat istemiyle icra mahkemesine başvurulduğu, İlk Derece Mahkemesince davanın reddine ve tazminata hükmedildiği, borçlular vekili tarafından istinaf kanun yoluna başvurulması üzerine Bölge Adliye Mahkemesince; davacıların istinaf başvurusunun kısmen kabulüne, İlk Derece Mahkemesi kararının kaldırılmasına, borca itirazın kısmen kabulüne ve tazminata karar verildiği, kararın taraf vekillerince temyiz edilmesi üzerine Dairemizce; davacı borçlular vekilinin yerinde bulunmayan temyiz itirazlarının reddine, davalı alacaklı vekilinin temyiz itirazlarının ise kabulü ile kararın bozulmasına hükmedildiği, Bölge Adliye Mahkemesi tarafından Dairemiz bozma ilamına uyularak davacılar vekilinin istinaf başvurusunun esastan reddine karar verildiği anlaşılmaktadır.
 
 …
@@ -142,6 +152,8 @@ Bonoya dayalı olarak başlatılan kambiyo senetlerine mahsus haciz yoluyla taki
 SONUÇ: Davacı/Borçlular vekilinin temyiz itirazlarının kısmen kabulü ile Antalya Bölge Adliye Mahkemesi 12. Hukuk Dairesinin 18.04.2025 tarih ve 2024/2364 E. - 2025/886 K. sayılı kararının yukarıda yazılı nedenlerle, 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 373/2. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 11. HD 2025/5813 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187423000)
 
 Davacı vekili dava dilekçesinde; ... Bankası ... Sivas Şubesine ait çekin araç satışından dolayı ... tarafından keşide edilerek müvekkiline verildiğini, bu hususta başkaca çeklerin de verildiğini ancak şuan davaya konu edilmediğini, ... tarafından müvekkiline verilen çekin tahrifatlardan önceki halinin 70.000,00 TL bedelli ve 28.02.2019 keşide tarihli olduğunu, müvekkili şirketin söz konusu çeki ...
 
@@ -159,6 +171,8 @@ VI. SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekili
 
 ## Yargıtay 12. HD 2025/5640 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184283100)
+
 O halde Bölge Adliye Mahkemesince, hükme elverişli olacak şekilde yeni bir bilirkişi incelemesi yaptırılarak bononun keşide ve vade tarihlerinde tahrifat yapılıp yapılmadığının yapılmış ise tahrifattan önceki halinin tespiti ile bononun tahrifat öncesi gerçek keşide ve vade tarihlerine göre kambiyo vasfını taşıyıp taşımadığı ve yine zamanaşımı süresinin dolup dolmadığı hususu değerlendirilerek oluşacak sonuca göre bir karar verilmesi gerekirken eksik inceleme ile yazılı şekilde hüküm tesisi isabetsiz olup bozmayı gerektirmiştir.
 
 …
@@ -166,6 +180,8 @@ O halde Bölge Adliye Mahkemesince, hükme elverişli olacak şekilde yeni bir b
 Borçluların temyiz isteminin kabulü ile yukarıda yazılı nedenlerle; Kayseri Bölge Adliye Mahkemesi 5. Hukuk Dairesinin 20.03.2025 tarih ve 2025/335 E. - 2025/363 K. sayılı kararının yukarıda yazılı nedenlerle, 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 373/2. maddeleri uyarınca BOZULMASINA …
 
 ## Yargıtay 11. HD 2025/5438 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186929700)
 
 Davalı vekili cevap dilekçesinde; ispat yükünün davacı üzerinde olduğunu, ancak bu deliller de senede karşı senetle ispat kuralı gereği yazılı olmak zorunda olduğunu, davacının tanık dinletmesine muvafakat etmediklerini, İstanbul Anadolu 16.
 
@@ -180,6 +196,8 @@ V.SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazları
 
 ## Yargıtay 12. HD 2025/4890 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1165740000)
+
 İİK’nın 170/b maddesinin göndermesiyle uygulanması gereken aynı Kanun’un 63. maddesi uyarınca, itiraz eden borçlu, alacaklının dayandığı senet metninden anlaşılanlar dışında itiraz sebeplerini değiştiremez ve genişletemez. Senedin bedel hanesinde tahrifat yapıldığı iddiası, senet metninden anlaşılan itiraz sebepleri arasında olup (Prof.Dr. Baki Kuru, İcra ve iflas Hukuku I-Cilt, 1988, sayfa 242 ve devamı), süresinde yapılmış bir itiraz yada şikayetin incelenmesi sırasında ileri sürülebilir.
 
 …
@@ -187,6 +205,8 @@ V.SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazları
 Bodrum 1. İcra Hukuk Mahkemesi'nin 24.12.2024 tarih ve 2024/56 Esas, 2024/515 Karar sayılı kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2025/4000 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1165205900)
 
 Davacı vekili dava dilekçesinde; davalı ... tarafından davacı aleyhine başlatılan icra takibine konu bononun 26.09.2008 tanzim, 12.11.2008 vade tarihli ve 325.000,00 YTL bedelli olup, üzerinde eski tarihli damga pulunun mevcut olduğunu, bononun rakam ile değer gösteren bölümünün son kısmındaki iki adet (00) rakamı ile yazı ve rakamla değer gösteren bölümlerdeki YTL harflerinin baş tarafındaki (Y) harflerinin bulundukları yere sonradan ilave edilmiş olduklarını, bono altındaki pulun eskiliği de nazara alındığında “TL” olarak düzenlenen bononun belirlenen ilaveler ile “YTL” şekline getirildiğini, davacının bono lehtarı ve hamil davalılarla hiçbir ticari ilişkisi olmadığını ileri sürerek bonodan dolayı borçlu olunmadığının tespitini talep etmiştir.
 
@@ -206,9 +226,13 @@ V.SONUÇ: Yukarıda açıklanan nedenlerle davalı ... vekilinin temyiz itirazla
 
 ## Yargıtay 12. HD 2025/2082 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1137546200)
+
 HMK’nın 207. maddesi hükmü gereğince senetteki düzeltmelerin (keşideci) tarafından paraf edilmesi gereklidir. Düzeltmelerin onaylı olmaması veya imzanın keşideciye ait olmadığının anlaşılması halinde düzeltme yok hükmünde olup, senedin düzeltme öncesi durumuna göre değerlendirme yapılır. Böyle bir durumda çek keşide tarihinde tahrifat olduğu ispatlanır ise tahrifat öncesi çek keşide tarihi olan 20.8.2021 tarihinden sonra çek ibraz süresi geçirilerek 30.11.2022 tarihinde ibraz edildiği için çek niteliğini kaybedeceğinden İİK 170 a/ 2 maddesine göre takibin iptali söz konusu olacaktır. Aynı şekilde çek bedelinde tahrifat ispatlanır ise tahrifat öncesi çek miktarı esas alınarak şikayetçinin borca itirazı kabul olacaktır. Şayet çek üzerindeki paraf imzalar keşideciye ait çıkar ise, şikayetçi çek lehtarı, kendi cirosunu iptal etmeden çeki keşideciye geri verdiği iddiası icra mahkemesinde ileri sürülemeyeceğinden şikayetçinin tahrifat iddiasının reddine karar verilmelidir.
 
 ## Yargıtay 11. HD 2025/2002 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1135657000)
 
 Davacı vekili dava dilekçesinde; davalılardan ...'nin müvekkilinin otuz yıllık tanıdığı olduğunu, müteahhit olarak iş yapan davalı ...'nin müvekkili ile iş yapmak istediğini, müvekkilini ikna ettiğini, yapacağı proje için ruhsat, izin vs. almak için paraya ihtiyacı olduğunu söylediğini, müvekkilinin sözleşme akdedildiğinde verilmek üzere davaya konu bonoyu zorunlu unsurları eksik bırakmak suretiyle hazırladığını, ancak davalıya teslim etmediğini, davalı ...'nin müvekkilinin evine girip çıktığı sırada müvekkilinin çalışma odasının çekmecesinde duran davaya konu bonoyu izinsiz olarak ele geçirdiğini, müvekkilleri ile davalılar arasında hiç bir ticari ilişkinin bulunmadığını, hile ve doladırıcılık yoluyla ele geçirilen kambiyo vasfı taşımayan senede sonradan adres eklenmek sureti ile tahrifat yapıldığını, keşideci adresinin farklı bir kalem ve el yazısı ile sonradan davaya konu senede eklendiğini ileri sürerek İstanbul 4.
 
@@ -226,9 +250,13 @@ VI. SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlar
 
 ## Yargıtay 12. HD 2025/1840 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1137060000)
+
 Senet düzenlenirken matbu senetteki TL ve Türk Lirası yazılarının çizilerek yabancı para biriminin yazılmasının tahrifat olarak kabul edilmeyeceği Yargıtay HGK'nın 08.03.2023 tarih ve 2021/862 E., 2023/174 K. sayılı kararı ile Yargıtay 12. Hukuk Dairesinin yerleşik içtihatlarında kabul edilmektedir. Ancak ne var ki takibe dayanak bonoda bu para birimlerinin hiçbirinin üstü çizili olmadığından bu içtihatların uygulanmasını gerektiren bir durum bulunmamaktadır. TTK'nın 776 maddesinin (b) bendine göre bononun kayıtsız şartsız muayyen bir bedeli ödeme vaadi içermesi gerekir.
 
 ## Yargıtay 11. HD 2025/1807 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159170800)
 
 Davacı vekili dava dilekçesinde; müvekkili tarafından davalı şirkete teminat olarak 27.12.2007 keşide tarihli çek verildiğini, davalı şirketin bu çeki yine teminat olarak diğer davalı bankaya verdiğini, çekin keşide tarihi üzerinde tahrifat yapılarak keşide tarihinin 27.12.2008 tarihine çevrildiğini, çekin tahrifat nedeni ile kambiyo senedi vasfını kaybettiğini ve bedelsiz olduğu için iptalinin gerektiğini, davalı bankanın başlangıçtan itibaren dava konusu çekin bedelsiz ve teminat çeki olduğunu bildiğini ve bu şekilde kabul ettiğini ileri sürerek çekin iptaline ve müvekkil şirketin davalılara borçlu olmadığının tespitine karar verilmesini talep etmiştir.
 
@@ -247,6 +275,8 @@ Mahkemece bozma ilamına uyularak Adli Tıp Kurumu Fizik İhtisas Kurulu raporun
 V.SONUÇ: Yukarıda açıklanan nedenlerle Mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 12. HD 2024/10520 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1106046400)
 
 Alacaklının ikrarı ile ödeme belgesinde yazılı ödemelerin takibe konu bono borcu ile ilgili olduğu ve belge altındaki imzanın kendisine ait olduğu çekişmesiz olup belgede tahrifat yapılarak belgeye sonradan “senede; istinaden 3.537.000 TL verdim” ibaresinin eklendiği iddiasının ispatı alacaklıya aittir. Ödeme belgesi içeriğinde HMK’nın 207. maddesi kapsamında çıkıntı, kazıntı veya silinti görülmediğinden, imzası ikrar edilen bu belge İİK’nın 169/a maddesinin birinci fıkrasında yazılı ödeme (itfa) belgesi niteliğindedir.
 

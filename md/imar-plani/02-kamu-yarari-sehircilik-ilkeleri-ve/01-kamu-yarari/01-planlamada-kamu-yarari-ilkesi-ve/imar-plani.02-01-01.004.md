@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2019/16542 E., 2023/6752 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008746800)
+
 Davalı … Büyükşehir Belediye Başkanlığı tarafından: Davacı mesek odasının davayı açmakta meşru ve güncel bir menfaati bulunmadığından davanın ehliyet yönünden reddi gerektiği, 2577 sayılı İdari Yargılama Usulü Kanununa aykırı olarak yapılan keşif ve bilirkişi incelemesine, davacıyı temsilen teknik personel …'ın ve Ankara Şubesi Sekreteri …'ın katıldığı, bu nedenle keşfin yenilenmesi gerektiği, dava konusu parselde mevcutta yer alan binanın TRT stüdyosu olarak kullanıldığı, davacı TMMOB Mimarlar Odası tarafından söz konusu binanın korunması gerekli kültür varlığı olarak tescilinin sağlanması istemiyle Kültür ve Turizm Bakanlığı Ankara 1 nolu Kültür Varlıklarını Koruma Bölge Kurulu Müdürlüğüne başvuruda bulunulduğu, ancak kurulun … tarih ve … sayılı kararı ile yapının korunacak eser olarak tesciline gerek olmadığı kararı verildiği, müdahiller tarafından yapılan plan değişikliği teklifinin Ankara Büyükşehir Belediye Meclisinin … tarih ve …
 
 sayılı kararıyla emsal değeri 2.00 olmak üzere tadilen onaylanarak 13/12/2016 tarihinden itibaren 1 ay süreyle ilana çıkarıldığı, davacı tarafından askı süresinde itirazda bulunulmadığından imar planının kesinleştiği, dava konusu işlemde herhangi bir hukuka aykırılık bulunmadığı, bu nedenle dava konusu işlemin iptali yolundaki kararın bozulması gerektiği ileri sürülmüştür.
@@ -38,6 +40,8 @@ Aynı Yönetmeliğin "Mekânsal planlama kademeleri ve ilişkileri" başlıklı 
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi …İdari Dava Dairesinin … tarih ve E:…
 
 ## Danıştay 6. D. 2019/13420 E., 2023/6554 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009157300)
 
 …
 
@@ -59,6 +63,8 @@ kabulü ile Bölge İdare Mahkemesi İdari Dava Dairesi kararının bozulmasına
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:... , K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2023/357 E., 2023/3155 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1052436800)
 
 …
 
@@ -82,14 +88,20 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin İdare M
 
 ## Danıştay 13. D. 2022/4578 E., 2023/2984 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1029680500)
+
 4046 sayılı Kanun'un yukarıda anılan genel gerekçesinde belirtilen amacın gerçekleştirilmesine yönelik olarak Kanun'un 1. maddesinde sayılan kuruluşların özelleştirme kapsam ve programına alınması konusunda verilen görev ve yetkinin, kamu yararı ve hizmet gerekleri ile özelleştirmeye konu varlığın niteliği, fiili ve hukukî durumu gözetilerek hukuka uygun bir şekilde kullanılması gerektiği kuşkusuzdur. Her ne kadar davaya konu Karar, kamu kaynaklarının etkin ve verimli kullanılması, ekonomide verimlilik artışı ve hazineye ait taşınmazların değerlendirilmesi suretiyle gelir elde edilmesi amacıyla tesis edilmiş olmakla birlikte hukuka uygunluğunun, özelleştirme kapsam ve programına alınan taşınmazların bulunduğu yerleri, nitelikleri, fiili ve hukukî durumları ile imar planlarında belli bir amaç için ayrılıp ayrılmadığı yönlerinden de incelenerek mevcut durumda özelleştirme kapsam ve programına alınarak özelleştirilip özelleştirilemeyeceğinin değerlendirilmesi gerekmektedir.
 
 ## Danıştay 13. D. 2021/5001 E., 2023/2948 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1031330800)
 
 Esasa ilişkin olarak ise, 21/06/2021 tarih ve 4098 sayılı Cumhurbaşkanı kararı ile onaylanan imar planı değişikliklerinin 3194 sayılı İmar Kanunu'nun Ek 3. maddesi çerçevesinde ilgili kurum görüşleri alınarak imar mevzuatı hükümlerine uygun olarak planlama ilkeleri ve şehircilik esasları çerçevesinde kamu yararı esas alınarak yapılmış olup usul ve hukuka uygun olduğu, 3194 sayılı Kanun'un Ek 3. maddesi gereğince özelleştirme kapsamında bulunan taşınmazlara yönelik her tür ve ölçekteki plan yapma yetkisinin idareye, onaylama yetkisinin ise 4046 sayılı Kanun'un Geçici 29. maddesi gereğince Cumhurbaşkanına ait olduğu, plan değişikliklerinin kamu elinde bulunan ve atıl vaziyette olan kaynakların etkin ve verimli bir şekilde değerlendirilmesi ilkesi bağlamında hazırlandığı, taşınmazın özelleştirme kapsam ve programına alındığı tarih itibarıyla her türlü tasarrufun Cumhurbaşkanlığı makamına ait olduğu, alanın mülkiyeti ... sitesine ait olmadığı hâlde, işgalci olarak senelerce site tarafından kullanıldığı, sitenin herhangi bir yasal hakkı ve tasarruf yetkisi bulunmadığı, ihalenin gerçekleştirilerek en yüksek teklif sahibi üzerinde bırakıldığı ve ihale sonucunun da Cumhurbaşkanı kararı ile
 onaylandığı, sözleşme imzalanarak taşınmazın devrinin gerçekleştirildiği, ilgili mevzuata uygun olarak gerçekleştirilen ihalede hukuka aykırılık bulunmadığı, davacıların ihaleye katılarak taşınmazı satın alma imkânı bulunmaktayken ihaleye katılmak yerine dava açmalarının hukuka aykırı olduğu, açılan davaların taşınmazın özelleştirme kapsam ve programa alınması ile özelleştirmek üzere satışı için ihaleye çıkarılmasına engel teşkil etmediği, imar planının iptali istemiyle açılan davanın hâlen devam ettiği, taşınmazın özelleştirme kapsam ve programına alınması kararına karşı açılan davalarda yürütmenin durdurulması isteminin reddine karar verildiği savunulmuştur.
 
 ## Danıştay İdare Dava Daireleri Kurulu 2022/422 E., 2023/385 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/899880900)
 
 …
 
@@ -109,6 +121,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin İdare M
 
 ## Danıştay 6. D. 2021/7196 E., 2023/201 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/922384700)
+
 Temyize konu kararda; mahallinde yaptırılan keşif ve bilirkişi incelemesi sonucunda düzenlenen ilk bilirkişi raporu, ek bilirkişi raporu ve Danıştay Altıncı Dairesinin bozma kararına uyularak mahallinde yeniden yaptırılan keşif ve bilirkişi incelemesi sonucunda düzenlenen bilirkişi raporu ile dosyada yer alan bilgi ve belgelerin birlikte değerlendirilmesinden, taşınmaz için yapı ruhsatının düzenlendiği tarihte yürürlükte olan 1/1.000 ölçekli uygulama imar planında taşınmaza yönelik herhangi bir yapılaşma koşulu öngörülmediği, ruhsata aykırı şekilde yapıldığı tespit edilen imalatlar binanın yerleşimi, kat adedi ve kat yüksekliğinde herhangi bir değişiklik meydana getirmediğinden, dava konusu işlemin tesis edildiği tarihte yürürlükte bulunan Planlı Alanlar Tip İmar Yönetmeliğinde belirlenen bina çekme mesafelerine, kat adedine, kat yüksekliğine, bina cephesine aykırılık oluşturmadığı, yapılan ilavelerin yapı bütünlüğünü bozmadığı anlaşıldığından, taşınmazda ruhsatsız şekilde yapılan ilave imalatlar için yapı ruhsatı düzenlenmesinde teknik olarak bir sakınca bulunmadığı sonucuna varılmıştır.
 
 …
@@ -125,6 +139,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize 
 
 ## Danıştay İdare Dava Daireleri Kurulu 2023/7 E., 2023/8 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/999224100)
+
 " hükmüne yer verilmişken, 27/12/2018 tarih ve 7159 sayılı Kanun ile yapılan değişiklik ile, "2960 sayılı Kanun" uyarınca alınan yaptırım kararlarının da iptaline karar verileceği düzenlemiş olup, bu değişikliğin iptali istemiyle Anayasa Mahkemesine başvurulması neticesinde, Yüksek Mahkemenin 24/09/2020 tarih ve E:2019/21, K:2020/51 sayılı kararı ile, "...İstanbul Boğaziçi Alanında yapılanma yasağı öngören Kanun’un 1. maddesinde Kanun’un amacı, 'İstanbul Boğaziçi Alanının kültürel ve tarihi değerlerini ve doğal güzelliklerini kamu yararı gözetilerek korumak ve geliştirmek ve bu alandaki nüfus yoğunluğunu artıracak çeşitli yapılanma çalışmalarını sınırlamak için uygulanacak imar mevzuatını belirlemek ve düzenlemek' olarak ifade edilmiştir. 20. maddede ise İmar Kanunu’nun ve diğer kanunların bu Kanun’a aykırı hükümlerinin uygulanmayacağı hükme bağlanmıştır.
 
 …
@@ -132,6 +148,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize 
 Açıklanan nedenlerle kurallar Anayasa’nın 56. ve 63. maddelerine aykırıdır. İptalleri gerekir." gerekçesiyle, 3194 sayılı İmar Kanunu’nun geçici 16. maddesinin dördüncü fıkrasına eklenen “…ve 2960 sayılı Kanun…” ibaresinin iptaline karar verilmiştir.
 
 ## Danıştay 6. D. 2019/21017 E., 2022/10706 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/873724000)
 
 Davacı tarafından ... sitenin ortasında yer alan dava konusu taşınmazın, sitenin kurulduğu tarihten bu yana, site kat malikleri ile yine kat maliklerince kurulan … Derneği tarafından özenle yeşillendirildiği, yöreye özgü yüzlerce endemik bitki ve ağaçların bu alana dikildiği, hepsinin tek tek belgelendirildiği, toplam 800 adet ağacın, söz konusu bölgeyi ormana çevirdiği ve yöre sakinlerinin oksijen kaynağı haline geldiği, plan değişikliği ile yeşil alanın yok edilerek yapı yoğunluğunun arttırıldığı, plan değişikliklerinin Mekansal Planlar Yapım Yönetmeliğine, şehircilik ve planlama ilkelerine aykırı olduğu ileri sürülerek dava konusu işlemin iptali istenilmiştir.
 
@@ -145,6 +163,8 @@ Kıyı Kanununa ve Yönetmeliğine aykırı olarak sahil şeridinin ilk 50 metre
 1\. 2577 sayılı İdari Yargılama Usulü Kanununun "İvedi yargılama usulü" başlıklı 20/A maddesi kapsamında kalan DAVANIN REDDİNE …
 
 ## Danıştay 6. D. 2020/7753 E., 2022/10483 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/873660800)
 
 …
 
@@ -164,6 +184,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2022/4354 E., 2022/9177 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/860941900)
+
 …
 
 … İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararda;
@@ -181,6 +203,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin ... İdare Mahkemesin
 …, K:… sayılı kararının, dava konusu taşınmazların tahsis amacı dışına çıkarılması isteminin reddi işlemi yönünden davanın reddine ilişkin kısmının ONANMASINA …
 
 ## Danıştay 6. D. 2019/1076 E., 2022/8250 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/892687000)
 
 …
 
@@ -200,6 +224,8 @@ Dava konusu işlemin iptali yolundaki İdare Mahkemesi kararına yönelik olarak
 
 ## Danıştay 6. D. 2019/15036 E., 2022/7983 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/849921500)
+
 …
 
 ... İdare Mahkemesince verilen … tarih ve E:…, K:...sayılı kararda; Mahkemece yapılan 06.04.2017 ve 04.05.2017 tarihli ara kararlarıyla davalı idareden, plan değişikliği yapılırken Milli Eğitim Bakanlığından görüş alınıp alınmadığının ve kaldırılan eğitim alanı yerine eşdeğer alan ayrılıp ayrılmadığının sorulduğu, verilen cevapta, plan değişikliği yapılırken, Milli Eğitim Bakanlığından görüş alınmadığı, eğitim alanı yerine ise revizyon imar planında tüm alanın ihtiyacı olan eğitim tesisleri ayrılmış olduğundan ve dava konusu alandan kaldırılan eğitim alanı yerine eşdeğer alan ayrılması gerekmediğinden yeni bir alan ayrılmadığının belirtildiği, bu durumda, dava konusu taşınmazın, sağlık alanı olarak kullanılmak amacıyla eğitim alanı kullanımından çıkarılması konusunda Milli Eğitim Bakanlığından görüş alınmaksızın ve eş değer alan ayrılmaksızın tesis edildiği anlaşılan Samsun Büyükşehir Belediye Meclisinin … tarih ve … sayılı kararında hukuka ve mevzuata uyarlık bulunmadığı gerekçesiyle dava konusu işlemin iptaline karar verilmiştir.
@@ -218,6 +244,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2019/14342 E., 2022/7968 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/849920200)
+
 …
 
 ... İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararda; yerinde yaptırılan keşif ve bilirkişi incelemesi sonucu düzenlenen rapor ile dosyadaki bilgi ve belgelerin birlikte değerlendirilmesinden, dava konusu taşınmazların imar planı değişikliği öncesinde ibadet alanında kaldığı, …
@@ -233,6 +261,8 @@ değişikliği hukuka aykırı bulunduğundan, dava konusu 1/1000 ölçekli uygu
 Dava konusu işlemlerin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…
 
 ## Danıştay 6. D. 2020/742 E., 2022/6451 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/812823400)
 
 …
 

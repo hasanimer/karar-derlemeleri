@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay İdare Dava Daireleri Kurulu 2020/164 E., 2021/118 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/822237800)
+
 …
 
 ... Belediye Başkanlığınca tesis edilen ... tarih ve ....sayılı yapı ruhsatının ve anılan ruhsatın dayanağı İstanbul İli, Maltepe İlçesi, ... ada, ... sayılı parsellerin; ... ada, .... sayılı parsellerin; ... ada, ... sayılı parselin ''Ticaret Alanı + Konut Alanı'', ''Park'' ve ''Dini Tesis Alanı'' olarak belirlenmesine ilişkin 21/11/2013 onay tarihli 1/5000 ölçekli Nazım İmar Planı değişikliği ile 1/1000 ölçekli Uygulama İmar Planı değişikliğinin iptali istenilmiştir.
@@ -47,6 +49,8 @@ Davanın reddine ilişkin İdare Mahkemesi kararına yönelik olarak yapılan is
 
 ## Danıştay 6. D. 2016/57 E., 2020/12010 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/637231600)
+
 …
 
 … İli, … İlçesi, … Mahallesi, … ada, …-… parsel sayılı mülkiyeti davacıya ait taşınmazları da içine alan bölgenin 3194 sayılı Kanunun 18.maddesi uyarınca uygulama yapılmak üzere parselasyon düzenleme sınırı içine dahil edilmesine ilişkin … tarih ve … sayılı Bornova Belediye Encümeni kararının iptali istenilmiştir.
@@ -71,6 +75,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin temyize konu … İda
 
 ## Danıştay 6. D. 2016/1203 E., 2020/11614 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/639125800)
+
 İstanbul Büyükşehir Belediye Meclisinin … tarihli, …sayılı kararıyla uygun bulunan 1/1000 ölçekli Esenyurt 5. Etap TEM Güneyi Uygulama İmar Planı ile dayanağı olan aynı belediye meclisinin … tarihli, … sayılı kararıyla kabul edilen 1/5000 ölçekli Esenyurt TEM Güneyi Nazım İmar Planının, İstanbul ili, Esenyurt ilçesi, … Mahallesi, … pafta, … sayılı parsele (eski … ada, …, …, … ve …sayılı parseller) yönelik kısmının iptali istenilmiştir.
 
 …
@@ -92,6 +98,8 @@ Bu itibarla, jeoteknik etüt raporu; jeolojik etüt raporuna göre zemin etüdü
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize konu … İdare Mahkemesinin … tarih ve E:…
 
 ## Danıştay 6. D. 2016/8648 E., 2020/10841 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/636117000)
 
 İzmir ili, … ilçesi, … ada, … parsel sayılı taşınmaza ilişkin olarak düzenlenen yapı ruhsatında tadilat yapılması talebiyle yapılan başvurunun reddine ilişkin … tarih ve … sayılı işlemin iptali istenilmiştir.
 
@@ -120,6 +128,8 @@ Bunun üzerine mahkemeye sunulan 26.02.2016 tarihli ek bilirkişi raporunda;
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize konu … İdare Mahkemesinin … tarih ve E:…
 
 ## Danıştay 6. D. 2016/3945 E., 2020/10350 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/628600900)
 
 …
 
@@ -152,6 +162,8 @@ Dava konusu işlemin iptali yolundaki … İdare Mahkemesinin … tarih ve E:…
 
 ## Danıştay 6. D. 2019/11073 E., 2020/9846 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/633697900)
+
 İstanbul İli, Büyükçekmece İlçesi, Kumburgaz, … Mahallesi, … pafta, … ada, … parselde sayılı taşınmaz maliki davacı tarafından, alana ilişkin imar planının ve yapı ruhsatının yargı kararı ile iptali üzerine davalı idare tarafından 3194 sayılı İmar Kanununun 32. maddesi kapsamında alınan … tarih ve … sayılı yıkım kararı sonucunda uğranıldığı ileri sürülen, binanın yapım bedeli olan 335.846,70-TL, arsanın rayiç değer farkı tutarı 135.000,00-TL ve işlemiş yasal faizi 109.350,00-TL, proje çizim bedeli 15.000,00-TL, belediye ruhsat harçları 44.442,00-TL, elektrik tesisatı 12.780,00-TL, yapı denetim hizmeti bedeli 11.456,00-TL, İSKİ kanal bağlama ve harç bedeli 11.295,00-TL ve 5 yıllık yasal faiz tutarı 42.737,99-TL olmak üzere, 717.906,70-TL zararın dava tarihinden itibaren işleyecek yasal faizi ile tazmini istenilmiştir.
 
 …
@@ -173,6 +185,8 @@ Hukuka aykırılığı açılan dava sonucunda yargı kararıyla saptanan, ancak
 Davanın yukarıda özetlenen gerekçeyle kısmen kabulüne, kısmen reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E: …, K: … sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2018/8951 E., 2020/9556 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/635474100)
 
 Kocaeli ili, Gölcük ilçesi, … Köyü, … Mevkii, … parsel sayılı taşınmazın uygulama imar planında ağaçlandırılacak alan olarak belirlenmesine rağmen uzun yıllardır kamulaştırılmayarak, mülkiyet hakkının kısıtlanması nedeniyle uğranıldığı ileri sürülen 125.250,00 TL (ıslah edilmiş haliyle) maddi zararın faiziyle birlikte tazminine karar verilmesi istenilmiştir.
 
@@ -196,6 +210,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin temyize konu ... İda
 
 ## Danıştay İdare Dava Daireleri Kurulu 2020/1126 E., 2020/2893 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/642939100)
+
 Ankara İli, ... İlçesi, ... Mahallesi, ... ada, …, …, … ve … parsel sayılı taşınmazlara yönelik 1/1000 ölçekli uygulama imar planı değişikliğinin kabulüne ilişkin ... Belediye Meclisinin … tarih ve … sayılı kararı ile bu kararın onaylanmasına ilişkin Ankara Büyükşehir Belediye Meclisinin … tarih ve … sayılı kararının ve aynı alanda Ankara Büyükşehir Belediye Meclisinin … tarih ve … sayılı kararı ile onaylanan 1/5000 ölçekli nazım imar planı değişikliğinin iptali istenilmiştir.
 
 …
@@ -217,6 +233,8 @@ Daire kararında da belirtildiği üzere, 1/25000 ölçekli Başkent Ankara Naz�
 Dava konusu işlemlerin iptaline ilişkin .... İdare Mahkemesinin temyize konu ... tarih ve E:...
 
 ## Yargıtay HGK 2021/1560 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/736918000)
 
 Davacılar vekili dava dilekçesinde; müvekkillerinin Isparta ili, İstiklal 2 Mahallesi 3 ada 56 parsel sayılı bağ vasfında taşınmazın maliki olduklarını, taşınmazın 1022,26 m2'sinin tapunun 04.09.1986 tarihli ve 3412 yevmiye numarası ile bedelsiz olarak yola terk edildiğini, yola terk edilen kısmın ...
 

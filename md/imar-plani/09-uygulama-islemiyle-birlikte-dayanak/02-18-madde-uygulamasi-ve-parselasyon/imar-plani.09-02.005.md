@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2024/6605 E., 2025/2485 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161591800)
+
 İstanbul ili, Başakşehir ilçesi, ... Mahallesi, ... ada, ... sayılı parseli de kapsayan alanda Toplu Konut İdaresi Başkanlığınca 21/09/2021 tarihinde onaylanan ve Başakşehir Belediye Başkanlığı tarafından 12/11/2021 tarihinde askıya çıkarılan Doğu Resneli Çiftliği Mevkii Gecekondu Önleme Bölgesinin Bir Kısmına İlişkin 1/5000 ölçekli nazım imar planı ve 1/1000 ölçekli uygulama imar planı ile parselasyon işleminin davacıya ait taşınmaza ilişkin kısmının iptali istenilmiştir.
 
 …
@@ -45,6 +47,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2022/965 E., 2025/2025 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160865400)
+
 Muğla ili, Ula ilçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmazı kapsayan alanda 3194 sayılı İmar Kanununun 18. maddesi uyarınca Muğla Büyükşehir Belediye Encümeninin ... tarih ve ... sayılı kararıyla kabul edilen parselasyon işlemi ile parselasyon işlemine yapılan itirazın reddine dair Muğla Büyükşehir Belediye Encümeninin ... tarih ve ... sayılı kararının iptali istenilmiştir.
 
 …
@@ -64,6 +68,8 @@ Dava konusu olayda, Muğla ili, Ula İlçesinde kent içi taşıt yolunun düzen
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:...
 
 ## Danıştay 6. D. 2022/8705 E., 2025/1983 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161366200)
 
 7181 sayılı Yasayla 3194 sayılı Yasa'nın 18. maddesine eklenen hükme göre imar planlarının kesinleşme tarihinden itibaren beş yıl içinde parselasyon planlarının yapılması ve onaylaması esas iken Arazi ve Arsa Düzenlemeleri Hakkında Yönetmelik'in 9. maddesinin 2. fıkrasında yer alan uyuşmazlığa konu "10/7/2019 tarihinden önce yapılmış imar planlarında 10/7/2019 tarihinden itibaren 5 yıl içerisinde" ibaresi ile 7181 sayılı Yasa değişikliğinin yürürlüğe girdiği 10/07/2019 tarihinden önce imar planı onaylanan alanlarda parselasyon planlarının yapılması için 5 yıl ek bir süre uygulanacağının öngörülmesi suretiyle, Yasayla belirlenen sürelere ek bir süre kabul edilmiştir.
 
@@ -86,6 +92,8 @@ Dosyanın ve Dairemizin E:2021/11159 sayılı dosyasının birlikte incelenmesin
 ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen ... tarih ve E:..., K:... sayılı kararının temyiz edilen bölümü ve dayandığı gerekçe hukuk ve usule uygun olup bozulmasını gerektirecek bir sebep bulunmadığından, anılan kararın temyiz edilen kısmının ONANMASINA …
 
 ## Danıştay 6. D. 2024/6390 E., 2025/1819 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161543100)
 
 Ankara ili, Çankaya ilçesi, ... Mahallesi Köy Yerleşik Alanında yer alan ... sayılı kadastro parselini kapsayan alanda yapılan... sayılı parselasyon işlemine ilişkin Ankara Büyükşehir Belediye Encümeninin ... tarih ve ... sayılı kararı ile dayanağı Ankara Büyükşehir Belediye Meclisinin... tarih ve ... sayılı kararı ile onaylanan 1/1000 ölçekli uygulama imar planının iptali istenilmiştir.
 
@@ -113,6 +121,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2024/5620 E., 2025/1671 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152316000)
+
 Ankara İli, Çankaya İlçesi, ... (...) Mahallesi, ... ada, ... parsel sayılı taşınmaza ilişkin Çevre ve Şehircilik Bakanlığının ... tarihli, ... sayılı oluruyla onaylanan parselasyon işleminin iptali istenilmiştir.
 
 …
@@ -128,6 +138,8 @@ Bu durumda, uyuşmazlık konusu parselasyon işleminin dayanağı imar planları
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun açıklamalı reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen ... tarih ve E:...
 
 ## Danıştay 6. D. 2023/6393 E., 2025/1485 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1153835300)
 
 Kocaeli ili, Çayırova ilçesi, ... Mahallesi, ... parsel sayılı taşınmazı kapsayan alanda Çayırova Belediyesi Encümeni’nin ... tarih ve ... sayılı kararı ile kabul edilen Şekerpınar 5. Etap parselasyon işlemi ile bu işleme karşı yapılan itirazın reddine ilişkin Çayırova Belediye Encümeni'nin ... tarih ve ... sayılı kararının iptali istenilmiştir.
 
@@ -154,6 +166,8 @@ Bu durumda, davacılara ait kök parsele daha yakın ve eşdeğer nitelikte tahs
 Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile anılan kararın kaldırılarak yukarıda özetlenen gerekçeyle dava konusu işlemin iptali yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2024/3602 E., 2025/1455 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161525100)
 
 Antalya ili, Manavgat ilçesi, ... (... Mahallesi), ... ada, ... parsel sayılı taşınmazı kapsayan alanda 3194 sayılı İmar Kanununun 18. maddesi uyarınca parselasyon yapılmasına ilişkin Manavgat Belediye Encümeninin ...tarihli, ... sayılı kararı ile parselasyonun dayanağı 1/1000 ölçekli uygulama imar planının iptali istenilmiştir.
 
@@ -223,6 +237,8 @@ Dava konusu işlemin iptali ile ödenen ... TL tutarın davacılara iadesine ili
 
 ## Danıştay 6. D. 2021/6634 E., 2025/993 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152316200)
+
 Siirt ili, Kurtalan ilçesi, ... (...) Mahallesi, ... pafta, ... parsel sayılı taşınmaza ilişkin ... tarih ve ... sayılı işlem ile bu işlemin anılan taşınmaz yönünden değiştirilmesi istemiyle yapılan başvurunun reddine ilişkin ... tarih ve ... sayılı Kurtalan Belediye Başkanlığı işleminin iptali istenilmiştir.
 
 …
@@ -261,6 +277,8 @@ Davacı tarafından, savunma verilmemiştir.
 Arazi ve Arsa Düzenlemeleri Hakkında Yönetmeliğin Geçici 1. maddesinde yer alan; "Bu şekilde devam eden arazi ve arsa düzenlemelerinin 10/7/2021 tarihine kadar sonuçlandırılması gerekir." ibaresi ile "10/7/2019 tarihinden önce onaylanıp da parselasyon planında imar planı değişikliği ile yapılan düzeltme ve değişiklikler sonucunda, 10/7/2019 tarihinden sonra tekrar onaylanmak zorunda kalınan parselasyon planları, yürürlükteki İmar Kanunu ve bu Yönetmelik hükümlerine göre düzenlenir." ibaresi yönünden davanın reddi, "Ancak idareler istediği takdirde yürürlükteki imar mevzuatına göre parselasyon planlarını yeniden yapabilir, onaylayabilir." ibaresinin ve Aliağa Belediyesi Emlak ve İstimlak Müdürlüğünün ... tarih ve E-...
 
 ## Danıştay 6. D. 2024/2989 E., 2025/831 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187537900)
 
 Dava konusu kamulaştırma kararına dayanak teşkil eden bir kamu yararı kararının bulunmadığı, uluslararası sözleşmelerle de korunan mülkiyet hakkının ölçüsüz ve ciddi şekilde ihlal edildiği, acelelik unsurunun somut olayda gerçekleşmediğinden bahisle dava konusu işlemin hukuka aykırı olduğu, dava konusu işlemin iptaline karar verilmesi gerektiği ileri sürülmektedir.
 

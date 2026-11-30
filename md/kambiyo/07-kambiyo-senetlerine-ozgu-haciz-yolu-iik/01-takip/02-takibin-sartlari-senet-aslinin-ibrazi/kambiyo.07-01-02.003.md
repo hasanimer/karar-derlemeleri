@@ -57,6 +57,8 @@ Davalı ...'in istinaf başvurusunun KABULÜ ile İstanbul ..... Asliye Ticaret 
 
 ## İstanbul BAM 16. HD 2026/390 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197423100)
+
 Davacı vekili dava dilekçesinde özetle; davalı firma tarafından müvekkil firma aleyhine İstanbul 1. İcra Müdürlüğü'nün ... E. sayılı dosyasıyla icra takibi yapıldığını, söz konusu dosyanın takipsizlik sebebiyle düşmesi üzerine yenilenerek ...
 
 …
@@ -79,6 +81,8 @@ Davalı vekilinin istinaf talebinin HMK'nun 353/1-b-1 maddesi uyarınca ESASTAN 
 
 ## İstanbul BAM 12. HD 2024/1336 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1078960400)
+
 …
 
 : Dava, ipoteğin paraya çevrilmesi yolu ile yapılan icra takibine vaki itirazın iptali talebine ilişkindir. Taraflar arasında 14.7.2017 tarihli bayilik sözleşmesi nedeniyle verilen bonolara dayalı olarak davacının önce İstanbul ... İcra Dairesinin ... esas sayılı dosyası ile 119.716,48-TL, İstanbul ... İcra Dairesinin ... sayılı dosyasında 206.827,57-TL asıl alacak için kambiyo senetlerine mahsus haciz yoluyla takip yaptığı, sonrasında davaya konu İstanbul ... İcra Dairesinin .. esas sayılı dosyası ile ipoteğin paraya çevrilmesi yolu ile 723.827,57-TL alacak için icra takibi başlatıldığı, ipotekli takipden sonra da vadesi dolan senetler kambiyo takibine kanılmuştur. İİK nın 167 maddesi hükmü gereği ipoteğin varlığına rağmen kambiyo senedine dayalı takip yapılabilir ise de yargı uygulamasında takip yollarından birinin tercih edilmesi gerektiği kabul edildiğinden ilk derece mahkemesince tercih hakkı kambiyo senedinden yana kullanıldığı kabul edilerek itirazın iptali davası red edilmiştir.
@@ -90,6 +94,8 @@ Ancak İİKnın 45 maddesi gereği önce rehne başvurulması kuralı olup sonra
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 17. HD 2024/515 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009936500)
 
 Davacı vekili istinaf dilekçesinde özetle; yerel mahkeme kararının hatalı olduğunu, mahkeme gerekçesinde davacı tarafından toplam 644.582,89 TL' lik 142 adet fatura düzenlendiğini, işbu faturalardan 602.581,08 TL tutarındaki 134 adet faturanın davalının kabulünde olduğu, 8 adet ihtilaflı faturanın BA formları ve alıcıların SGK dökümleri incelendiğinde 5 adedinin davalının kabulünde sayılacağı, 3 adet faturanın ihtilaflı olacağının belirtildiği, ancak davacının davaya konu İzmir 1. İcra Müdürlüğü'nün 2017/4948 Esas sayılı dosyasından alacağı olamayacağı şeklinde hüküm kurulduğunu, yerel mahkemenin gerekçesinin kendi içerisinde çelişkili olduğu ve müvekkili şirketin neden herhangi bir alacağı olmadığının açıklanmadığını, gerekçeye dayanak bilirkişi raporunun da eksik ve hatalı düzenlendiğini, gerek mahkemece gerekse bilirkişi raporunda borçlunun Iğdır 2.
 
@@ -104,6 +110,8 @@ Davacı vekili istinaf dilekçesinde özetle; yerel mahkeme kararının hatalı 
 
 ## İstanbul BAM 43. HD 2022/124 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/730637500)
+
 GEREKÇE: Talep, ihtiyati hacze itiraza ilişkindir. İlk derece mahkemesince, yukarıda açıklanan gerekçe doğrultusunda ihtiyati hacze itirazın reddine karar verilmiş, bu karara karşı, itiraz eden borçlular vekili tarafından yasal süresi içerisinde istinaf kanun yoluna başvurulmuştur. İstinaf incelemesi, HMK'nın 355. maddesi uyarınca, ileri sürülen istinaf başvuru sebepleriyle sınırlı olarak ve kamu düzenine aykırılık yönüyle re'sen yapılmıştır.İhtiyati haciz isteyebilmek için İİK’nun 257/1. maddesine göre, alacağın muaccel olması ve rehinle temin edilmemiş olması yeterlidir. İİK'nın 265. maddesinde ihtiyati haciz kararına karşı itiraz sebepleri sınırlı şekilde sayılmış olup, bu sayılanlar dışında başka bir sebebe dayanılarak ihtiyati hacze itiraz edilmesi mümkün değildir.
 Somut olayda, borçlular vekilince, genel kredi sözleşmesi dışında bankaya karşı bir yükümlülüğe neden olacak bir belgenin imzalanmadığı, ihtiyati hacze dayanak senedin genel kredi sözleşmesinin teminatı olarak verildiği ve kambiyo vasfının bulunmadığı, kredi ödenmesinde temerrüde düşülmediğinden teminat senedine dayalı olarak ihtiyati haciz verilmeyeceği gibi kambiyo takibine de konu edilmeyeceğini ileri sürerek ihtiyati haczin kaldırılması talep edilmiştir. İhtiyati hacze dayanak senedin TTK hükümleri uyarınca bononun tüm unsurlarını taşıdığı anlaşıldığı gibi İİK'nın 167/1 maddesi uyarınca alacak rehinle temin edilmiş olsa bile kambiyo senetlerine mahsus yolla icra takibi yapılabilir. Zira, İİK'nın 45. maddesinde poliçe ve emre muharrer senetlerle çekler hakkındaki 167 nci madde hükmü mahfuz tutulmuş olup, alacağın rehinle temin edilmiş olması kambiyo takibi yapılmasına veya ihtiyati hacze engel teşkil etmez.
 Öte yandan senedin, teminat senedi olduğu ve imzanın sahte olduğu iddiaları İİK 265. maddesinde sınırlı olarak sayılan ihtiyati hacze itiraz nedenlerinden olmayıp, ancak açılacak bir davada iddia veya açılan bir davada savunma olarak ileri sürülebilecek nitelikte bulunmasına göre ilk derece mahkemesince itirazın reddine karar verilmesinde bir isabetsizlik bulunmadığından borçlular vekilinin istinaf başvurusunun esastan reddine dair aşağıdaki hüküm kurulmuştur.
@@ -111,6 +119,8 @@ Somut olayda, borçlular vekilince, genel kredi sözleşmesi dışında bankaya 
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-İhtiyati hacze itiraz eden borçlular vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 20. HD 2022/110 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/727059600)
 
 Mahkemece 20/10/2021 tarihli ara karar ile; "...ihtiyati hacze itiraz eden borçluların itirazlarının REDDİNE..." şeklinde karar verildiği görülmüştür.
 
@@ -123,6 +133,8 @@ Mahkemece 20/10/2021 tarihli ara karar ile; "...ihtiyati hacze itiraz eden borç
 İzmir 7. Asliye Ticaret Mahkemesinin 20/10/2021 tarihli, 2019/137 D.İş esas ve 2019/137 D.İş karar sayılı ek kararına karşı istinaf eden karşı taraflar vekilinin istinaf başvuru sebeplerinin HMK 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Gaziantep BAM 11. HD 2021/1795 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/704742400)
 
 Davacı vekili; Davalı tarafından ...İcra Müdürlüğünün ... Esas sayılı dosyası ile ....tarihli .... TL bedelli çeke dayalı olarak icra takibi başlatıldığını, takip dayanağı çekin sahte olduğunu, çekteki imzanın müvekkili belediyenin yetkilisine ait olmadığını ileri sürerek müvekkilinin çek nedeniyle borçlu olmadığının tespitine karar verilmesini talep etmiştir.
 
@@ -137,6 +149,8 @@ Cumhuriyet Başsavcılığı'nın .... soruşturma sayılı dosyasında yürüt�
 
 ## İzmir BAM 11. HD 2021/927 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/675029800)
+
 İhtiyati haciz talebine dayanak bonoda keşide tarihi 18.08.2017 tarihi olup, kefiller için alınan imzaların üstünde kefalet tarihinin 18.05.2017 olarak belirtilmesi bononun kambiyo senedi vasfını ortadan kaldırmaz. Bonoda ve genel kredi sözleşmesinde talebe dayanak bononun teminat senedi olarak verildiğine dair herhangi bir ibare bulunmadığı gibi bu bononun teminat senedi olarak verildiğine yönelik herhangi bir yazılı delil de sunulmamıştır. Bonoların teminat senedi niteliğinde olması, kambiyo senedi vasfını ortadan kaldırmadığı gibi, bu şekilde düzenlenen teminat senetlerine dayanılarak ihtiyati haciz istenilebilecektir. Bono yönünden alacağın muaccel olması için kat ihtarının yapılması da gerekmemektedir. İİK'nın 45. maddesi yollamasıyla aynı yasanın 167. maddesi uyarınca alacağın rehinle teminat altına alınması, kambiyo senetlerine mahsus haciz yoluyla takip yapılmasına da engel teşkil etmez. İİK'nın 167.maddesi gereğince alacağı emre muharrer senede müstenit olan bankanın alacağı rehinle temin edilmiş olsa bile kambiyo senetlerine mahsus icra takibinde bulunabilecektir.
 İhtiyati hacze itiraz sebepleri olarak bildirilen bu itirazlar İİK.265. maddesinde sınırlı olarak belirtilen itiraz sebepleri arasında olmadığı gibi söz konusu itirazların açılacak ayrı bir davada yargılama konusunu oluşturabileceği, kambiyo senedi vasfını haiz bononun illetten mücerret olması ve vadesinin geçmiş olması nedeniyle ihtiyati haciz için yaklaşık ispat koşulunun yerine getirildiği anlaşılmakla ; ihtiyati haciz talep tarihi itibarıyla alacak muaccel olup rehinle de teminat altına alınmadığından İİK'nın 257/1. maddesindeki ihtiyati haciz şartları bulunmaktadır. İİK'nın 257/2. maddesinde muaccel olmayan olan alacaklar için belirlenen koşullar da aranmayacağından açıklanan sebeplerle, ilk derece mahkemesince ihtiyati hacze itiraz eden borçlular ..., ... ve ...'un itirazlarının reddine karar verilmesinde bir isabetsizlik bulunmadığından itiraz eden borçlular vekilinin istinaf itirazları yerinde değildir.
 
@@ -145,6 +159,8 @@ Cumhuriyet Başsavcılığı'nın .... soruşturma sayılı dosyasında yürüt�
 İhtiyati haciz isteyen (alacaklı) vekilinin istinaf başvurusunun KABULÜ ile İzmir 7.Asliye Ticaret Mahkemesinin 09.12.2020 tarih 2020/326 D.iş E. - 2020/327 D.iş K. sayılı ek kararının ihtiyati hacze itiraz eden borçlu ... yönünden Hukuk Muhakemeleri Kanunu'nun 353/1-b-2 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2021/806 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/671020100)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemenin 19/02/2021 tarihli ara kararı ile, "dava 2004 sayılı İİK' nun 171 vd. maddesine dayalı olarak alacaklı tarafından açılmış borçlunun itirazının kaldırılması ve iflas talebine ilişkin olup iş bu davada öncelikle tarafların iddia ve savunmalarının genel hükümlere göre incelenerek davacının alacaklı davalının ise borçlu olup olmadığının maddi hukuk kurallarına göre tespiti gerekmektedir. Mahkemece alacağın varlığı tespit edildikten sonra depo kararı ve gerekirse iflas kararı verilir.
 
@@ -156,11 +172,15 @@ Yasal düzenlemeler ve dosya kapsamı değerlendirildiğinde; ödeme emrine kar�
 
 ## İstanbul BAM 43. HD 2021/465 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/649413400)
+
 GEREKÇE: Talep, İİK'nın 265. maddesi uyarınca ihtiyati hacze itirazın reddi kararının istinafına ilişkindir. İstinaf incelemesi, HMK'nın 355. maddesi uyarınca istinaf başvuru nedenleri ve kamu düzenine aykırılık yönüyle sınırlı olarak yapılmıştır. Alacaklının ihtiyati haciz istemi bonoya dayalı olup, İİK'nın 167. maddesi gereğince, alacağı emre muharrer senede müstenit olan alacaklının, alacak rehinle temin edilmiş olsa bile kambiyo senetlerine mahsus icra takibinde bulunabileceği belirtilmiş olup, bu husus İİK'nın 45. maddesinin istisnasını teşkil etmektedir. Kredi sözleşmesinden kaynaklanan alacağın ipotekle (rehinle) temin edildiği ileri sürülerek karar istinaf edilmiş ise de; aynı alacak için kambiyo senedi düzenlenmiş olması halinde, rehin paraya çevrilmeden, kambiyo senedine dayalı olarak takip yapılmasında veya ihtiyati haciz verilmesinde yasaya aykırılık bulunmadığından borçlu vekilinin yerinde görülmeyen istinaf başvurusunun HMK 353/1-b1 maddesi uyarınca esastan reddine dair aşağıdaki karar verilmiştir.
 
 HÜKÜM:Yukarıda açıklanan nedenlerle: 1-İhtiyati hacze itiraz eden borçlu vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2020/644 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/585300600)
 
 İLK DERECE MAHKEMESİ KARARI:Mahkemece; ihtiyati haciz talebinin kabulüyle 4.232.765-TL alacak yönünden borçluların taşınır ve taşınmaz malları ile üçüncü şahıslardaki hak ve alacakları üzerine %15 teminat karşılığı ihtiyati haciz konulmasına karar verilmiştir.
 
@@ -172,6 +192,8 @@ Alacak rehinle temin edilmiş olsa dahi, aynı alacak için kambiyo senedi düze
 HÜKÜM :Yukarıda açıklanan nedenlerle: Muterizler ... ve ... vekilinin istinaf başvurusunun HMK 'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Trabzon BAM 4. HD 2020/387 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/697972200)
 
 Davacılar vekili dava dilekçesinde özetle; müvekkillerinden ...... İnş. Tur.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2021/10380 E., 2024/1538 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1050098500)
+
 DANIŞTAY TETKİK HAKİMİ …'IN DÜŞÜNCESİ: 06/06/2018 tarihli, 30443 sayılı Resmi Gazete'de yayımlanan "Yapı Kayıt Belgesi Verilmesine İlişkin Usul ve Esaslar" başlıklı Tebliğ'in 8. maddesinin 2. fıkrasında yer alan "Yapı Kayıt Belgesi düzenlenemeyecek yapılar için bu belgenin düzenlendiğinin tespit edilmesi durumunda, Yapı Kayıt Belgesi iptal edilir, bu belgenin sağlamış olduğu haklar geri alınır" ibaresi yönünden Dairemiz kararında belirtilen gerekçe doğrultusunda davanın reddine; "Yapı Kayıt Belgesi bedeli olarak yatırılmış olan bedel iade edilmez" ibaresi ile İstanbul Valiliği Çevre ve Şehircilik Müdürlüğünün … tarihli, … sayılı işleminin ve aynı doğrultuda Hazine ve Maliye Bakanlığına yapılan 23/09/2021 tarihli başvurunun zımnen reddedilmesine ilişkin işlemin … pafta, … ada, … parsel sayılı taşınmaz hakkında düzenlenen … tarihli ve … belge numaralı yapı kayıt belgesi bedeline (94.723,50-TL) ilişkin kısmı yönünden ise, Dairemiz kararında belirtilen gerekçe doğrultusunda dava konusu işlemlerin iptaline karar verilmesi gerektiği düşünülmektedir.
 
 …
@@ -29,6 +31,8 @@ DANIŞTAY TETKİK HAKİMİ …'IN DÜŞÜNCESİ: 06/06/2018 tarihli, 30443 sayı
 İstanbul Valiliği Çevre ve Şehircilik Müdürlüğünün … tarihli, … sayılı işleminin ve aynı doğrultuda Hazine ve Maliye Bakanlığına yapılan 23/09/2021 tarihli başvurunun zımnen reddine ilişkin işlemin … pafta, … ada, … parsel sayılı taşınmaz hakkında düzenlenen … tarih ve … belge numaralı yapı kayıt belgesi bedeline (...-TL) ilişkin kısmının esasta oybirliğiyle, gerekçede oyçokluğuyla İPTALİNE …
 
 ## Danıştay 4. D. 2023/7400 E., 2024/1181 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1060330600)
 
 Davalı idare tarafından; uyuşmazlığın 2863 sayılı Kanunu ilgilendirdiği, 2863 sayılı Kanunun 61. maddesine göre de belediyelerin Koruma Yüksek Kurulu ve Koruma Bölge Kurulu kararlarına uyma zorunluluğunun bulunduğu, kentsel sit alanında kalan ve yürürlükteki koruma amaçlı imar planında konut alanı olarak gösterilen taşınmaza ticaret işleviyle işletme ruhsatı verilmesinde ve taşınmazın bitişiğindeki tescilli yapıya rağmen kurulun izni alınmadan inşa edilmesinde 2863 sayılı Kanuna muhalefet bulunması nedeniyle Koruma Kurulu tarafından talep edilmesi üzerine dava konusu işlemin tesis edildiği, ayrıca taşınmaz hakkında yapı kayıt belgesi düzenlenmiş ise de bu durumun taşınmazdaki aykırılığı ortadan kaldırmadığı iddia edilerek, temyize konu kararın bozulması gerektiği ileri sürülmüştür.
 
@@ -41,6 +45,8 @@ Bu durumda; taşınmazın kentsel sit alanında bulunması nedeniyle yapı kayı
 Temyize konu … Bölge İdare Mahkemesi … İdare Dava Dairesinin … tarih ve E:… , K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 4. D. 2023/7280 E., 2024/1180 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1060331200)
 
 Bursa İli, Mudanya İlçesi, … Mahallesi, … Caddesi, No:… adresinde faaliyette bulunan ve davacı tarafından işletilen "… " ünvanlı işyeri hakkında düzenlenen … tarih ve … sayılı işyeri açma ve çalışma ruhsatının iptaline ilişkin … tarih ve … sayılı Mudanya Belediye Başkanlığı işleminin iptali istenilmiştir.
 
@@ -70,6 +76,8 @@ Temyize konu … Bölge İdare Mahkemesi … İdare Dava Dairesinin …tarih ve 
 
 ## Danıştay 6. D. 2023/1310 E., 2024/1154 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1052835600)
+
 …
 
 ... İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararda; mahallinde yaptırılan keşif ve bilirkişi incelemesi üzerine düzenlenen rapor ile dosyada bulunan bilgi ve belgelerin birlikte incelenmesi sonucunda, bölgenin önceki planının Tarım İl Müdürlüğünden görüş alınmadığı gerekçesiyle İdare Mahkemesince iptaline karar verilmesi nedeniyle yargı kararının gereği yerine getirilerek dava konusu planların yürürlüğe konulduğu, davacının işgal ettiği alanın (yakın çevresinde de bu nitelikte işgale konu alanların mevcut olduğu) tarım arazisi olması gerektiği iddiası ile bu davayı açtığı, ancak parselin bulunduğu alana getirilen turizm tesis alanı ve günübirlik tesis alanı kullanım kararının çevresindeki aynı kullanıma tahsisli alanlar ile bütünlük oluşturduğu, bu yerin işgal nedenine göre imar planındaki kullanım kararının belirlenmesinin kabul edilemeyeceği ve bu yönüyle planlarda şehircilik ve planlama ilkeleri ile kamu yararına aykırılık bulunmadığı sonucuna varılmıştır.
@@ -88,6 +96,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay İdare Dava Daireleri Kurulu 2024/398 E., 2024/1042 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1069914200)
+
 Bu itibarla, dava konusu taşınmazların ve üzerinde bulunan yapıların (varlıkların) 10/07/2021 tarih ve 31537 sayılı Resmi Gazete'de yayımlanan 09/07/2021 tarih ve 4264 sayılı Cumhurbaşkanı Kararı ile özelleştirme kapsam ve programına alındığı, hazine mülkiyetinde bulunan dava konusu taşınmazlara yönelik olarak davacının tapu veya tapu tahsis belgesinin bulunmadığı, davanın zilyetlik iddiası ve yapı kayıt belgesine dayalı olarak açıldığı, ancak bu yapı kayıt belgelerinin de idarece iptaline karar verildiği ve iptale ilişkin işlemin iptali istemiyle de dava açıldığının anlaşıldığı, …
 
 …
@@ -95,6 +105,8 @@ Bu itibarla, dava konusu taşınmazların ve üzerinde bulunan yapıların (varl
 Davanın ehliyet yönünden reddine ilişkin Danıştay Altıncı Dairesinin temyize konu 02/11/2023 tarih E:2023/4206, K:2023/7867 sayılı kararının BOZULMASINA …
 
 ## Danıştay 4. D. 2023/7647 E., 2024/627 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1053935300)
 
 …
 
@@ -114,6 +126,8 @@ Temyize konu … Bölge İdare Mahkemesi … İdari Dava Dairesinin … tarih ve
 
 ## Danıştay 13. D. 2023/3135 E., 2024/286 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1057554700)
+
 …
 
 ... İdare Mahkemesi'nce verilen kararda; Milas Kaymakamlığı'nın … tarih ve … sayılı Oluru ile Muğla ili, Milas ilçesi, Ören Mahallesi, … mevkiinde bulunan ve Maliye Hazinesi adına kayıtlı … ada … parsel sayılı taşınmazın açık teklif usulü ile satışına karar verildiği, Tahmin Edilen Bedel Tespit Komisyonu'nca yapılan araştırma neticesinde davaya konu taşınmazın muhammen bedelinin 1.011.000,00-TL olarak belirlendiği, akabinde davalı idarece söz konusu taşınmazın satışına ilişkin şartnamenin tanzim edildiği, satış ihalesinin ilgili kamu kurum ve kuruluşları ile mahalli gazetede ilan edildiği, 22/06/2023 tarihinde yapılan satış ihalesine sadece H.A.A adlı isteklinin katıldığı, ihalenin 1.020.000,00-TL bedelle anılan şahsın uhdesinde kaldığı, ita amirince ihale kararının onaylandığı, Muğla ili, Milas ilçesi, … Mahallesi, … mevkii, … ada, … parsel sayılı taşınmazda bulunan 169/9 numaralı bağımsız bölümün maliki olan davacı tarafından, söz konusu ihalenin iptali istemiyle bakılan davanın açıldığı …
@@ -127,6 +141,8 @@ Ayrıca, davacı tarafından her ne kadar dava konusu taşınmaz üzerinde bulun
 Davanın yukarıda özetlenen gerekçeyle reddi yolundaki ... İdare Mahkemesi'nin … tarih ve E:…, K:… sayılı temyize konu kararında, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde sayılan bozma nedenlerinden hiçbirisi bulunmadığından anılan Mahkeme kararının ONANMASINA …
 
 ## Danıştay 13. D. 2023/2671 E., 2024/98 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1057546600)
 
 …
 
@@ -144,6 +160,8 @@ Davanın yukarıda özetlenen gerekçeyle reddi yolundaki ... İdare Mahkemesi'n
 
 ## Danıştay İdare Dava Daireleri Kurulu 2023/2405 E., 2024/67 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1059088900)
+
 Bu itibarla, ihaleye konu taşınmazın özelleştirme kapsam ve programına alındığı 02/04/2018 tarihli Kurul kararı itibarıyla davalı idareye devredilerek bağlı oldukları bakanlık ve kurumla ilişkileri kesilerek idareye bağlanmış sayıldığı, bu kapsamda davalı idarece ihaleye konu taşınmazın tapu kaydının "Taşınmaz Şerh/Beyan/İrtifak" bölümünün "Beyan" hanesine ... tarih ve ... yevmiye numarası ile “Kullanım amacı:
 4046 sayılı Özelleştirme Uygulamaları Hakkında Kanun hükümlerine tâbidir.” açıklamasının da eklendiği dikkate alındığında, 3194 sayılı Kanun'a Kurul karar tarihinden sonra 18/05/2018 tarihinde eklenen geçici 16. maddenin davacıya bir hak sağlamayacağı; öte yandan, 3194 sayılı Kanun'un geçici 16. maddesine dayanılarak hazırlanan Usul ve Esaslar'ın 7. maddesinin 1. fıkrasında, yapı kayıt belgesi alınan yapıların Hazineye ait taşınmazlar üzerinde inşa edilmiş olması hâlinde, bu taşınmazlardan özel kanunları kapsamında kalan ve bu özel kanunlara göre değerlendirilmesi gerekenler dışında kalanların Bakanlığa tahsis edileceğinin kurala bağlandığı, diğer taraftan, ihaleye konu taşınmaza ilişkin olarak davacı adına düzenlenen yapı kayıt belgesinin iptaline ilişkin ... tarih ve ... sayılı Yapı Kayıt Belgesi Değerlendirme Komisyonu kararının iptali istemiyle açılan dava ile taşınmaza ilişkin 1/5000 ölçekli Nazım İmar Planı değişikliği ile 1/1000 ölçekli Uygulama İmar Planı değişikliğinin iptali istemiyle açılan davaların reddedilerek kesinleştiği hususları da birlikte değerlendirildiğinde, taşınmazın satışı amacıyla 4046 sayılı Kanun'da yer alan usul ile ekonomide verimlilik artışı, kamu
 giderlerinde azalma sağlamak ve Hazineye ait taşınmazları değerlendirmek suretiyle kamuya gelir elde etme amacına uygun olarak ihaleye çıkarılmasında hukuka aykırılık bulunmadığı sonucuna varıldığı gerekçesiyle davanın reddine karar verilmiştir.
@@ -153,6 +171,8 @@ giderlerinde azalma sağlamak ve Hazineye ait taşınmazları değerlendirmek su
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Danıştay Onüçüncü Dairesinin temyize konu 08/06/2023 tarih ve E:2021/3179, K:2023/2947 sayılı kararının ONANMASINA …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2024/19 E., 2024/40 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1114541300)
 
 Davacı tarafından, Rize ili, İkizdere ilçesi, ... Köyü, ... ada, ... parsel sayılı taşınmazda bulunan yapıya ait 22/12/2018 tarih ve 4424718 başvuru numaralı yapı kayıt belgesinin iptaline ilişkin Rize Valiliği Çevre, Şehircilik ve İklim Değişikliği İl Müdürlüğünün ... tarih ve ... sayılı işlemi ile bu işlemin bildirimine ilişkin 21/07/2022 tarihli işlemin iptali istenilmiştir.
 
@@ -169,6 +189,8 @@ Yukarıda belirtildiği gibi yapı kayıt belgesinin ruhsatsız ve ruhsata aykı
 
 ## Danıştay İdare Dava Daireleri Kurulu 2023/47 E., 2024/8 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1114432800)
+
 …
 
 in özeti: İstanbul ili, Pendik ilçesi, ... (eski ...) Mahallesi, ... ada, ... parsel sayılı taşınmaz üzerinde bulunan yapıya yönelik olarak "Yapı Kayıt Belgesi" düzenlendiği gerekçesiyle, 3194 sayılı İmar Kanunu'nun geçici 16. maddesi uyarınca taşınmazın rayiç değeri üzerinden satılması istemiyle yapılan başvurunun reddine dair ... tarih ve ... sayılı Pendik Belediye Meclisi Kararının iptali istenilmiştir.
@@ -180,6 +202,8 @@ Aykırılığa konu edilen kararların incelenmesinden; belediyelerin özel mül
 Hem İmar Kanunu'nun geçici 16. maddesinde, hem de Yapı Kayıt Belgesi Verilmesine İlişkin Usul ve Esaslar'da, yapı kayıt belgesi düzenlenen yapı sahiplerinin talebi halinde, Hazine veya belediyelere ait taşınmazların talep sahibi kişilere doğrudan satılacağı hüküm altına alınmış olmakla birlikte, yukarıda ilgili maddesine yer verilen 396 sıra sayılı Tebliğ uyarınca, Hazine'ye ait taşınmazlar üzerinde yer alan yapılara ilişkin yapı kayıt belgesi düzenlenmiş olması halinde, üzerinde ruhsatsız veya ruhsat eklerine aykırı yapı bulunan taşınmazların, ilgili kişilere her durumda satılmayacağı, örneğin, anılan Tebliğ kapsamında kalan taşınmazlardan Çevre, Şehircilik ve İklim Değişikliği Bakanlığınca satışı uygun görülmeyen taşınmazların da talep sahiplerine satılmayacağının kurala bağlandığı anlaşılmaktadır.
 
 ## Danıştay 6. D. 2021/1478 E., 2023/10142 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1046780500)
 
 …
 

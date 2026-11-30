@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2022/2270 E., 2025/3400 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183707600)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; uyuşmazlığa konu imalatlara ilişkin düzenlenen ... tarihli ve ... numaralı yapı kayıt belgesinin sonradan güncelleme yoluyla yenilenen ... tarihli ve ... numaralı yapı kayıt belgesinin "(A) ve (G) blokta 31/12/2017 tarihinden sonra ilave inşaat alanı ihdas edilmiş olması" gerekçesiyle Muğla Valiliği Çevre ve Şehircilik İl Müdürlüğü Yapı Kayıt Belgesi Değerlendirme Komisyonunun ... tarihli ve ... sayılı kararıyla iptal edildiği; uyuşmazlığa konu imalatların ruhsat gerektiren esaslı değişiklikler olduğu ve anılan imalatların tespitine ve mühürlenmesine ilişkin 16/09/2019 tarihli yapı tatil tutanağının iptali istemiyle açılan davanın ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla reddedildiği ve bu karara karşı davacı tarafından yapılan istinaf başvurusunun ... Bölge İdare Mahkemesi ...
@@ -40,6 +42,8 @@ Uyuşmazlığa konu imatlara ilişkin düzenlenen ... tarihli ve ... numaralı y
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2024/6415 E., 2025/3037 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188617800)
 
 Adana ili, Seyhan ilçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmaz üzerinde bulunan 4 katlı (arsa alanı 161 m2, toplam yapı alanı 520 m2) binanın tamamı için 3194 sayılı İmar Kanununun Geçici 16. maddesi uyarınca 19/06/2019 tarihli, ... başvuru numaralı, ...belge numaralı yapı kayıt belgesinin düzenlendiği, bu nedenle tarafınca cins değişikliği yapılması istemiyle Seyhan Kaymakamlığı Tapu Müdürlüğüne yapılan 25/07/2019 tarihli başvurunun reddedilmesine ilişkin ...tarih ve ... Seyhan Kaymakamlığı Tapu Müdürlüğü işleminde ve bu işleme dayanak gösterilen Çevre ve Şehircilik Bakanlığı Tapu ve Kadastro Genel Müdürlüğü Tapu Dairesi Başkanlığının "3194 sayılı İmar Kanununun Geçici 16. maddesi (İmar Barışı) Uyarınca Yapılacak Olan İşlemler" konulu, 06/07/2018 tarih ve 1787 (2018/8) sayılı Genelgesine ... tarih ve ... sayılı Makam Oluru ile eklenen ilgili kısımlarda hukuka uyarlık bulunmadığı; söz konusu Genelgenin 3194 sayılı Kanun'un Geçici 16. maddesine aykırı olduğu, uyuşmazlık konusu binanın yeri ve konumu belli olduğundan kat mülkiyetine konu edilebileceği ileri sürülmüştür.
 
@@ -74,6 +78,8 @@ Davacı tarafından, savunma verilmemiştir.
 
 ## Danıştay 6. D. 2023/1456 E., 2025/1857 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161713000)
+
 Davacı tarafından, davaya konu taşınmazı 13.11.2018 tarihinde satın aldığı, 20.07.2020 tarihinde ise devrettiği, taşınmaz üzerindeki yapılar için yapı kayıt belgesi başvurusunda bulunduğu ve 4 ayrı yapı kayıt belgesi aldığı, ... ve ... sayılı parsellerin tevhidi sonucunda oluşan ... sayılı parsel için tekrar başvuru yapılarak yapı kayıt belgelerinin güncellenmesinin talep edildiği ve talebin kabul edilerek yapı kayıt belgelerinin güncellendiği, bu başvuruya verilen cevap ile birlikte yapı kayıt belgelerinin geçerliliğinin teyit edilmiş olduğu, yapı kayıt belgesi verilmesine ilişkin iş ve işlemlerin 3194 sayılı Kanunun Geçici 16. maddesi uyarınca Çevre, Şehircilik ve İklim Değişikliği Bakanlığı tarafından denetlenebileceğinin ifade edildiği, ancak bu denetimin nasıl, hangi birim tarafından icra edileceği konusunda düzenlemenin öngörülmediği, 3194 sayılı Kanunun Geçici 16. maddesi veya başka bir Kanun ile yapı kayıt belgesi iptalinin düzenlenmediği, herhangi bir kurumun da yetkilendirilmediği, buna rağmen dava konusu düzenleyici işlemlerle Valiliklerin yetkilendirildiği, ilgili mevzuatta iptale yetkili birimler açıkça tanımlanmadan Valilik Oluru ile işlem tesis edilmesinin
 Anayasanın 13. maddesine aykırı olduğu, yine Muğla Çevre, Şehircilik ve İklim Değişikliği İl Müdürlüğü Yapı Kayıt Belgesi Değerlendirme Komisyonunun yapı kayıt belgelerini iptal yetkisinin bulunmadığı, yetkide ve usulde paralellik ilkesi gereği doğal sit alanı veya nitelikli doğal koruma alanlarında karar almaya yetkili organın Tabiat Varlıkları Koruma Bölge Komisyonlarının olduğu ve bu Komisyonun yetkisine giren bir konuda komisyon kararı alınmadan tesis edilen işlemin şekil ve yetki açısından hukuka aykırı olduğu ileri sürülmektedir.
 
@@ -84,6 +90,8 @@ Mahallesi, ... parsel sayılı taşınmaz üzerindeki yapılar için 3194 sayıl
 görülen, ... tarih ve ... sayılı Bakanlık Makam Oluru ile onaylanan ve 09/07/2022 tarih ve 31891 sayılı Resmi Gazete'de yayımlanarak tescil işlemleri tamamlanan "Nitelikli Doğal Koruma Alanı" sınırları içerisinde yer aldığı, mülga Kültür ve Tabiat Varlıklarını Koruma Yüksek Kurulunun Doğal Sitler, Koruma ve Kullanma Koşulları ile ilgili 728 sayılı İlke Kararına göre I.Derece Doğal Sit Alanlarında konut yapılmasının mümkün olmadığı, bununla birlikte söz konusu parselin bir kısmının 3621 sayılı Kıyı Kanunu kapsamında olduğu ve bu kanun kapsamında da konut yapılmasının mümkün olmadığı, bu yapı kayıt belgelerine konu yapıların Tabiat Varlıklarını Koruma Genel Müdürlüğünün 15703/2021 tarih ve 156865 sayılı yazısında bahsi geçen "yapılması mümkün olmayan izinsiz yapılaşma" olduğu anlaşıldığından 3194 sayılı İmar Kanununun Geçici 16. maddesi ve "Yapı Kayıt Belgesi Verilmesine İlişkin Usul ve Esaslar" başlıklı Tebliğin 4., 8., ve 10. maddeleri kapsamında iptal edilmesine karar verildiği ve bu kararın ... tarih ve E-... sayılı Muğla Çevre, Şehircilik ve İklim Değişikliği İl Müdürlüğü işlemi ile bildirildiği, bunun üzerine bakılmakta olan davanın açıldığı anlaşılmaktadır.
 
 ## Danıştay 6. D. 2023/1455 E., 2025/1856 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161481700)
 
 Davacı tarafından, maliki olduğu taşınmaz üzerinde yer alan yapılar için alınan yapı kayıt belgelerinin hukuka uygun olarak alındığı, yapı kayıt belgesi verilmesine ilişkin iş ve işlemlerin 3194 sayılı Kanunun Geçici 16. maddesi uyarınca Çevre, Şehircilik ve İklim Değişikliği Bakanlığı tarafından denetlenebileceğinin ifade edildiği, ancak bu denetimin nasıl, hangi birim tarafından icra edileceği konusunda düzenlemenin öngörülmediği, 3194 sayılı Kanunun Geçici 16. maddesi veya başka bir Kanun ile yapı kayıt belgesi iptalinin düzenlenmediği, herhangi bir kurumun da yetkilendirilmediği, buna rağmen dava konusu düzenleyici işlemlerle Valiliklerin yetkilendirildiği, ilgili mevzuatta iptale yetkili birimler açıkça tanımlanmadan Valilik Oluru ile işlem tesis edilmesinin Anayasanın 13. maddesine aykırı olduğu, yine Muğla Çevre, Şehircilik ve İklim Değişikliği İl Müdürlüğü Yapı Kayıt Belgesi Değerlendirme Komisyonunun yapı kayıt belgelerini iptal yetkisinin bulunmadığı, yetkide ve usulde paralellik ilkesi gereği doğal sit alanı veya nitelikli doğal koruma alanlarında karar almaya yetkili organın Tabiat Varlıkları Koruma Bölge Komisyonlarının olduğu ve bu Komisyonun yetkisine giren bir
 konuda komisyon kararı alınmadan tesis edilen işlemin şekil ve yetki açısından hukuka aykırı olduğu, taşınmazın bulunduğu alanın 1.derece doğal sit alanı olmaktan çıkarıldığı ve nitelikli doğal koruma alanına dönüştüğü, yapı kayıt belgesi alınan yapıların günübirlik yapılar olması nedeniyle oluşan duruma aykırılık teşkil etmediği ileri sürülmektedir.
@@ -99,6 +107,8 @@ Savaşları Gelibolu Tarihi Alan Başkanlığı Kurulması Hakkında Kanunun 2. 
 Yukarıda metnine yer verilen 3194 sayılı İmar Kanununun Geçici 16. maddesi ile bu madde uyarınca yürürlüğe konulan Tebliğ kapsamında başvuranların beyanına göre Bakanlık veya yetkilendireceği kurum ve kuruluşlarca düzenlenen yapı kayıt belgelerinin, imar mevzuatına aykırı yapıların kullanımına imkân sağladığı, yeniden yapılmasına veya kentsel dönüşüm uygulamasına kadar hüküm ifade ettiği ve ilgililere geçici süreliğine bazı haklar tanıdığı anlaşılmaktadır.
 
 ## Danıştay 13. D. 2023/720 E., 2025/1453 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1164761900)
 
 Dava konusu taşınmazı işgalci olarak uzun yıllardır kullandığı, birçok satın alma başvurusunda bulunduğu ve taleplerinin reddedildiği, en son... tarih ve ... belge numaralı yapı kayıt belgesi uyarınca 27/12/2019 tarihinde yapılan satın alma talebine cevap verilmediği, taşınmazı satın alma konusunda kazanılmış hakkı ve haklı beklentisinin olduğu, dava konusu taşınmazın özelleştirme usulü ile satışına yönelik ihale ilanının hukuka aykırı olduğu ileri sürülmüştür.
 
@@ -119,6 +129,8 @@ Aktarılan imar mevzuatına göre afet risklerine hazırlık kapsamında ruhsats
 bağlanacağının anlaşıldığı;
 
 ## Danıştay 4. D. 2025/549 E., 2025/1153 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183543200)
 
 Davacı tarafından, İzmir ili, Çeşme ilçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmazda bulunan yapı hakkında 3194 sayılı İmar Kanunu'nun geçici 16. maddesi uyarınca ... tarih ve ... belge numaralı yapı kayıt belgesinin alındığı, 26/12/2019 tarihli ve 30990 sayılı Resmi Gazete'de yayımlanan 396 sıra numaralı Milli Emlak Genel Tebliği uyarınca yapı kayıt belgesi düzenlenen yapının bulunduğu Hazine adına kayıtlı taşınmazın tarafına satılması için 27/12/2019 tarihli dilekçe ile başvuru yapıldığı, söz konusu başvurunun 26/12/2019 tarihli ve 30990 sayılı Resmi Gazete'de yayımlanan 396 sıra numaralı Milli Emlak Genel Tebliği'nin 4. maddesinin birinci fıkrasının (l) bendi uyarınca, uyuşmazlık konusu taşınmaz üzerinde bulunan yapının konteyner olduğu, sabit taşınmaz bulunmadığı, konteynerin taşındığı, ayrıca ilave bina yapıldığı gerekçesiyle reddedildiği;
 3194 sayılı İmar Kanunu'nun geçici 16. maddesinde üzerinde yapı kayıt belgeli yapılar bulunan Hazine'ye ait taşınmazların yapı malikine satışlarına ilişkin herhangi bir sınırlamaya yer verilmediği, bu konuda sınırlamalar getiren dava konusu Tebliğ hükümlerinin, Kanun'a aykırı olduğu, belirtilen nedenlerle, dava konusu işlemlerin iptali gerektiği ileri sürülmektedir.

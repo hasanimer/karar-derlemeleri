@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2017/7571 E., 2021/1127 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/665808900)
+
 Bu değişiklikler ile önceden öngörülmesi mümkün olmayan hükümlerin yönetmeliğin yayımı tarihinden önceki bir tarihten geçerli olmak üzere geriye yürütülmekle birlikte, hiçbir mevzuatta yer almayan “noter onaylı kat karşılığı inşaat sözleşmesi düzenlenmesi” şartı getirildiği, zira noter onaylı kat karşılığı inşaat sözleşmesinin malikler açısından hukuki bir güvence olduğu, fakat bu hüküm ile maliklerin mağdur edildiği, Planlı Alanlar İmar Yönetmeliğinin 03.07.2017 tarih ve 30113 sayılı Resmi Gazete’de yayımlandığı, bu Yönetmeliğin geçici 3.maddesinin yayımı tarihinde, diğer maddelerin ise 1/10/2017 tarihinde yürürlüğe gireceğinin belirtildiği, bu yönetmeliğin bazı maddelerinde değişiklik yapan 30.09.2017 tarih ve 30196 sayılı Resmi Gazete’de yayımlanan yönetmeliğin de geçici 3.maddesinin 03.7.2017 tarihinde, diğer maddelerin ise 01/10/2017 tarihinde yürürlüğe gireceğinin belirtildiği, her iki Yönetmeliğin geçici 3.maddelerinin 3 Temmuz 2017 tarihinden önce başlanan işlemlerin eski yönetmelik hükümlerine göre sürdürülebileceğine ilişkin hükümleri içerse de 22/5/2014 tarihinden önce yapı ruhsatı almaya yönelik olarak işlemlere başlanılmış olma şartın getirerek sınırlandırmakta ve yeni
 yönetmeliğin diğer tüm maddelerinin 01.10.2017 tarihinde yürürlüğe gireceğinin göz ardı edildiği, çünkü Yönetmeliğin yayım tarihinin 3 Temmuz 2017 olup asıl hükümlerinin yürürlük tarihinin 01.10.2017 tarihi olduğu, bu duruma göre 3 Temmuz 2017 tarihinden sonra yapılacak işlemlerde yürürlük tarihinin 01.10.2017 olan yönetmelik hükümlerini uygulama olanağının bulunmadığı, zira imara ilişkin mevzuatlarda yapı ruhsatı almayla ilgili işlemlerin birçoğu için resmi kurumlarda geçecek azami sürelerin belirtilmediğinden işlemlere başladıktan sonra bitirinceye kadar geçecek sürenin ne kadar olacağının da belirsiz olduğu, örneğin riskli bina tespiti için yapılan başvuru tarihinin 7 Haziran 2017 olmasına rağmen, raporun Bursa Çevre ve Şehircilik İl Müdürlüğü tarafından 04.08.2017 tarihinde onaylandığı, sadece bu işlemin yaklaşık 2 ay sürdüğü, bu yönetmelikten önceki yönetmelik kapsamında Nisan 2017 tarihinde başlanmış olan ve Bursa Büyükşehir Belediyesi Meclisi tarafından 24.05.2017 tarihinde kabul edilen nazım imar planı ve uygulama imar planı değişikliği ve bunun Bursa Büyükşehir Belediyesi tarafından …
 Esas No… tarih ve … sayılı onayı ile 07 Haziran 2017 tarihli dilekçe üzerine 23.06.2017 tarihinde yapı kayıt tarihi verilen ve 04.08.2017 tarihinde sonuçlanan Riskli Bina Tespit Raporunun; … tarih ve … sayılı yıkım raporları ve sonrasında yapılan işlemlerin 01.10.2017 tarihinden önce yürürlükte bulunan hükümler dikkate alınarak sürdürüldüğü, fakat 30.09.2017 tarihinde Planlı Alanlar İmar Yönetmeliğine eklenen ve geçici 14.maddenin üçüncü fıkrası ve 15.maddenin (a) bendinin, tüm bu işlemleri göz ardı ederek noter onaylı kat karşılığı inşaat sözleşmesi yapılmış olmasını ve 3 Temmuz 2017 tarihine kadar riskli bina tespiti yapılması koşulunu getirilerek eşitlik ve adalet ilkelerine aykırı davranıldığı, ayrıca noter onaylı kat karşılığı inşaat sözleşmesi malikler açısından hukuki bir güvence olup genel olarak yapı ruhsatı alındıktan sonra düzenlendiği, yönetmeliğe böyle bir hükmün konulması ile maliklerin mağdur edildiği, önceki yönetmelik ile elde edilen hakların engellendiği, konutların yıkılmış olduğu ve sadece sınırlı bir süre ve yeterli olmayan bir kira yardımı ile kiraya çıkmış malikler olarak telafisi mümkün olmayacak şekilde zarara uğranıldığı, hukuk güvenliği, hak, adalet ve
@@ -37,6 +39,8 @@ Planlı Alanlar Tip İmar Yönetmeliğinin geçici 6'ıncı maddesinde, "Bu madd
 Ancak bu madde hükmü hiçbir şekilde yapının plânla belirlenen kat adedini ve emsalini artırmak amacıyla uygulanamaz ve bu amaçla yapı ruhsatı düzenlenemez." hükmüne yer verilmiştir.
 
 ## Danıştay İdare Dava Daireleri Kurulu 2021/777 E., 2021/1052 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/678259800)
 
 Danıştay İdari Dava Daireleri Kurulunca verilen, … İdare Mahkemesinin … tarih ve E:…, K:… sayılı ısrar kararının bozulmasına ilişkin 11/11/2020 tarih ve E:2020/53, K:2020/2367 sayılı karara karşı, davacı karar düzeltme isteminde bulunmaktadır.
 
@@ -58,6 +62,8 @@ Dava konusu işlemin davacıya ait yapının zemin ve 1. katlarına yönelik kı
 
 ## Danıştay 2. D. 2021/820 E., 2021/827 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/669862800)
+
 Danıştay Sekizinci Dairesinin 25/03/2014 günlü, E:2011/9253, K:2014/2357 sayılı bozma kararına uyularak verilen ... İdare Mahkemesinin ... günlü, E:..., K:... sayılı temyize konu kararıyla; davacı Belediye tarafından bir başka şirkete kiralanan işyerinin "çok katlı kapalı otopark" olarak işletildiği ve işyeri için davacı Büyükşehir Belediye Başkanlığından işyeri açma ve çalıştırma ruhsatı alnması gerekirken ruhsat alınmadığı sabit olduğundan, ruhsatsız olarak faaliyet gösteren işyeri hakkında tesis edilen dava konusu işlemde hukuka aykırılık bulunmadığı gerekçesiyle dava reddedilmiştir.
 
 …
@@ -74,6 +80,8 @@ Dava konusu otoparkın belediye bünyesinde kurulacak bir işletme ile işlettir
 
 ## Danıştay 6. D. 2019/21862 E., 2020/13827 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/638656700)
+
 Danıştay Altıncı Dairesince verilen 08/10/2019 tarih ve E:2019/6008, K:2019/8783 sayılı kararın, 2577 sayılı İdari Yargılama Usulü Kanununun 54. maddesi uyarınca düzeltilmesi istenilmektedir.
 
 …
@@ -87,6 +95,8 @@ Kanun'un amacının, can ve mal güvenliğini teminen, imar plânına, fen, sana
 ayrılması halinde yapı sahibince yeniden yapı denetim kuruluşu görevlendirilmedikçe ilgili idare tarafından yapının devamına izin verilmeyeceği, 12. maddesinde ise "Bu Kanunda hüküm bulunmayan hallerde 3194 sayılı İmar Kanunu ve ilgili mevzuat hükümleri uygulanır" düzenlemesine yer verilmiştir.
 
 ## Danıştay 6. D. 2020/3378 E., 2020/13681 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/643981400)
 
 …
 
@@ -108,6 +118,8 @@ hukuken itibar edilebilir bir saptama yapılmadan, yapı tatil tutanağının d�
 
 ## Danıştay 6. D. 2020/3857 E., 2020/12876 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785784900)
+
 …
 
 … İdare Mahkemesince verilen … tarih ve E…. K:… sayılı kararda; davacı tarafından yapı ile ilgili olarak usulüne uygun yapı tatil tutanağı düzenlenmediği ve yapıya asılmadığı ileri sürülmüş ise de, uyuşmazlığa konu yapının Boğaziçi öngörünüm bölgesi sınırları içinde kalması nedeniyle mahallinde yapılan tespite istinaden …. tarih …. sıra numaralı yapı tatil tutanağı düzenlenerek yapıya asıldığı anlaşılmış olup, davacının bu yöndeki itirazlarına itibar edilmemiştir.
@@ -121,6 +133,8 @@ hukuken itibar edilebilir bir saptama yapılmadan, yapı tatil tutanağının d�
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun, yapı tatil tutanağı yönünden gerekçeli, diğer kısımlar yönünden reddi yolundaki temyize konu … Bölge İdare Mahkemesi …. İdari Dava Dairesinin … tarih ve E:…, K:…. sayılı kararının, yapı tatil tutanağı ile bildirim işlemine ilişkin kısmının ONANMASINA …
 
 ## Danıştay 6. D. 2019/11313 E., 2020/12616 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/636499200)
 
 Ankara İli, Çankaya İlçesi, … Mahallesi, … parsel sayılı taşınmazda ruhsatsız imalat yapıldığından bahisle, 3194 sayılı İmar Kanununun 32. maddesi uyarınca yapının yıkım programına alınarak, yıkım tarihi kesin olarak belirlendikten sonra Ankara Büyükşehir Belediye Meclisinin … gün ve … sayılı kararına istinaden yıkım tarihinden bir gün önceden yapının elektrik ve suyunun kesilmesi hususunda ilgili kurumlara yazı yazılmasına yönelik … gün ve … sayılı Çankaya Belediye Encümeni kararı ile davacıya aynı Kanunun 42. maddesi uyarınca para cezası verilmesine ilişkin … gün ve … sayılı Çankaya Belediye Encümeni kararının ve bu kararlara dayanak teşkil eden durum tespitini içeren … gün ve … sayılı zabıtnamenin (yapı tatil tutanağı) iptali istenilmiştir.
 
@@ -142,6 +156,8 @@ MADDİ OLAY : Ankara İli, Çankaya İlçesi, … Mahallesi, … parsel sayılı
 
 ## Danıştay 6. D. 2019/11037 E., 2020/11586 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/784950100)
+
 Dosyanın incelenmesinden; İstanbul İli, Beykoz İlçesi, … Mahallesi, … pafta, … da, … parsel sayılı taşınmazın, 02/12/2005 onay tarihli Boğaziçi Geri Görünüm ve Etkileme Bölgeleri Revizyon İmar Planında 'Kavacık Mesire Alanı' olarak ayrıldığı, davalı idare görevlilerince 09/09/2008 tarihinde yapılan denetimde, söz konusu parsel üzerinde bulunan ve tapuda kayıtlı olan 'kargir ev'in yerine çelik konstrüksiyon ve betonarme karkas sistemle 5 katlı yeni bir bina yapıldığının tespit edildiği, inşaat mahallinde inşaatla ilgili bilgilerin (ruhsat, yapı müteahhidi vs.) yer alması gereken tabelanın bulunmadığının görülmesi üzerine, davalı idarenin 09/10/2008 tarih ve ... sayılı yazısıyla ilçe belediyesi olan Beykoz Belediye Başkanlığına durum bildirilerek, taşınmazın imar dosyasının tetkiki sonucu yasal işlemlerin yapılarak 5 gün içerisinde idareye bilgi verilmesinin istenildiği, Beykoz Belediye Başkanlığınca cevap verilmemesi üzerine, … tarih ve … sayılı yapı tatil tutanağının düzenlendiği, söz konusu tutanağa istinaden de ruhsatsız yapının yıkımı ve idari para cezası verilmesine ilişkin … tarih ve … sayılı …
 Büyükşehir Belediye Encümeni kararının alındığı, anılan encümen kararının iptali ve yürütmesinin durdurulması istemiyle açılan davada, … İdare Mahkemesinin .... tarih ve E:… sayılı kararı ile yürütmenin durdurulması isteminin reddedildiği, bu karara yapılan itirazın … Bölge İdare Mahkemesinin … tarih ve E:… sayılı kararı ile reddine karar verilmesi üzerine de, ruhsatsız yapının yıkım işlemlerine başlanıldığı ve … tarihinde yıkımın gerçekleştirildiği, … İdare Mahkemesinin … tarih ve E:
 
@@ -154,6 +170,8 @@ Büyükşehir Belediye Encümeni kararının alındığı, anılan encümen kara
 Temyize konu … Bölge İdare Mahkemesi …. İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının, Mahkeme kararının bina bedeli için 1.000.000,00-TL'nin, yıkım tarihi olan 03/08/2009 tarihinden işleyecek yasal faiziyle birlikte tazmini istemi yönünden davanın reddine ilişkin kısmına karşı yapılan istinaf başvurusunun reddine ilişkin kısmının ONANMASINA …
 
 ## Danıştay 6. D. 2020/1049 E., 2020/10890 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/782258800)
 
 Temyize konu kararda; davacının ortaya çıkan zarardan sorumlu olan diğer kişiler aleyhine açtığı davaya ait ... Ticaret Mahkemesinin E:… sayılı dosyası getirtildikten sonra yapılan değerlendirme sonucunda, davacıya ait bağımsız bölümlerin bulunduğu binanın üst kotta bulunan komşu binaya ait istinat duvarının çökmesi sonucunda yıkıldığı, istinat duvarının yıkılmasına ise inşaat halindeki yapının plan, proje, ruhsat, izin ve teknik icaplara aykırı olarak yapılmasının neden olduğu, bu aykırılıklar konusunda yapı denetim şirketinin davalı idareye herhangi bir bildirimde bulunmadığı, komşu parsel maliki, yapı müteahhidi, yapı denetim şirketi ile ortak ve denetçilerinin mevzuatta öngörülen yükümlülüklerini yerine getirmemeleri nedeniyle istinat duvarının çökmesi sonucunda bina yıkıldığından meydana gelen zarardan davalı idarenin sorumlu tutulamayacağı sonucuna varılmıştır.
 
@@ -170,6 +188,8 @@ Aksi takdirde, ruhsat iptal edilir, ruhsata aykırı veya ruhsatsız yapılan bi
 Davanın reddine ilişkin temyize konu ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararının maddi tazminat istemine ilişkin kısmının yukarıda belirtilen gerekçe ile ONANMASINA …
 
 ## Danıştay 6. D. 2019/10700 E., 2020/10498 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/780786100)
 
 Nevşehir ili, Ürgüp ilçesi, … Köyü, … pafta, … parsel sayılı taşınmazda, ruhsata aykırı inşaat yapıldığından bahisle 3194 sayılı İmar Kanununun 42. maddesi uyarınca 250.725,65-TL imar para cezası verilmesine ve yapılan inşaatın "izinsiz kısımlarının durdurulmasına" ilişkin … tarih ve .. sayılı Nevşehir İl Özel İdaresi İl Encümeni kararının iptali istenilmiştir.
 
@@ -195,6 +215,8 @@ Davanın yukarıda özetlenen gerekçeyle kısmen reddine, kısmen dava konusu i
 
 ## Danıştay 6. D. 2019/18861 E., 2020/10321 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/630416100)
+
 …
 
 … İdare Mahkemesince; davacının bağımsız bölüm sahibi olduğu yapıları inşa eden müteahhit … Yapı San. ve Tic. Ltd.
@@ -210,6 +232,8 @@ Belediye Başkanlığınca dava konusu inşai faaliyetlerle ilgili olarak herhan
 Dava konusu işlemlerin iptaline ilişkin …
 
 ## Danıştay 8. D. 2018/6737 E., 2020/5600 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/639649800)
 
 …
 

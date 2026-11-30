@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2023/108 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919402300)
+
 Davacı vekili; müvekkilinin 25.10.2013 tarihinde davalı sigorta şirketi nezdinde bir yıllık gelir koruma sigortası yaptırdığını, 03.03.2005 tarihinden bu yana çalıştığı işyerindeki iş sözleşmesinin 06.06.2014 tarihinde feshedildiğini, bu hususta işe iade davası açtığını, davalıdan talep edilen işsizlik teminatının müvekkiline ödenmediğini ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla belirsiz alacak davası olarak 2.000,00 TL’nin mevduata uygulanan en yüksek faiz ile davalıdan tahsiline karar verilmesini talep etmiş, 09.09.2016 tarihli ıslah dilekçesiyle talebini 4.500,00 TL’ye çıkarmıştır.
 
 …
@@ -39,6 +41,8 @@ Sonuç olarak, yukarıda izah olunan gerekçelerle Yargıtay 11. Hukuk Dairesini
 
 ## Yargıtay HGK 2022/1938 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/863756700)
+
 Üçüncü kişi ... tarafından 14.04.2015 tarihinde icra müdürlüğüne başvurularak, “TBK 190 maddesi gereğince “alacak senedi ile ellerinde bulunan ispatla ilgili diğer belgeleri teslim ve alacağın ileri sürülmesi için gerekli bilgileri” tarafıma teslimi ve kanunen temlik alınan alacağın teminatı olan diğer dosyaların ve alacağın teminatı sözleşme ve kambiyo senetlerinin tarafıma teslimi ile dosyada yukarıda belirtilen taşınmazlara ilişkin ipoteklerin de tarafımıza, aynı sıra ve aynı derecede intikali hususunda dosya alacaklısına muhtıra tebliğini, UYAP sistemi üzerinden gerekli düzenlemenin yapılarak, temellik alanın sistemden silinmesi ve tarafımın eklenmesini” talep etmiştir. İcra müdürlüğünce 10.04.2015 tarihinde yapılan dosya hesabına göre bakiye borç miktarı 267.925,04TL hesaplanmış ve üçüncü kişi ... tarafından 14.04.2015 tarihinde 267.925,04TL icra dosyasına ödenmiştir.
 
 …
@@ -46,6 +50,8 @@ Sonuç olarak, yukarıda izah olunan gerekçelerle Yargıtay 11. Hukuk Dairesini
 Borçlular ..., ... ve ... vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay HGK 2022/1545 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/862418200)
 
 Davalı ...; davacı ile arasında dostluk nedeniyle bir kısım para alışverişi olduğunu, davacının içinde bulunduğu dar boğazı gerekçe göstererek kendisinden borç para istediğini, bunun üzerinde davacıya 460.000TL borç verdiğini, dava konusu senedin bu nedenle düzenlendiğini, davacının ödeme konusunda kendisini oyaladığını, söz konusu senedi borçlu olduğu firmaya ciro ettiğini belirterek davanın reddini savunmuştur.
 
@@ -63,6 +69,8 @@ Davalılar vekillerinin temyiz itirazlarının kabulü ile direnme kararının y
 
 ## Yargıtay HGK 2021/1610 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/737147300)
+
 Borçlunun icra mahkemesine başvurusu bu hâli ile İİK’nın 170/a maddesi kapsamında takibe konu senedin kambiyo senedi niteliğinde olmadığına yönelik şikâyet niteliğindedir. Takibe dayanak senette teminat kaydı var ise de neyin teminatı olduğu belirtilmediğinden bu kayıt senedin kambiyo vasfını etkilemez. Takibe dayanak senet TTK’nın 776. maddesinin 1. fıkrasının (b) bendine göre kayıtsız ve şartsız belirli bir bedeli ödemek vaadini içermekte olup, kambiyo senetlerine özgü haciz yolu ile takip yapılmasında usulsüzlük bulunmamaktadır.
 
 O hâlde takibe dayanak senet kambiyo senedi niteliğinde olduğundan borçlunun İİK’nın 170/a maddesine dayalı takibin iptaline ilişkin şikâyetinin reddi gerekir.
@@ -72,6 +80,8 @@ O hâlde takibe dayanak senet kambiyo senedi niteliğinde olduğundan borçlunun
 Alacaklı vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarıda açıklanan değişik gerekçe ve nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay HGK 2021/379 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/678490900)
 
 Davacı vekili dava dilekçesinde; müvekkilinin işyerinin ve emtiaların davalı şirket nezdinde sigortalandığını, işyerinde 04.12.2002-08.12.2002 tarihleri arasında işyeri kapısının demir bağlantı noktalarından kesilmesi şeklinde meydana gelen hırsızlık olayı sonucu, mal stoku, demirbaş eşya ve üretimde kullanılan yaklaşık 130.000TL değerinde teçhizatın çalındığını, komşu işyerleri tarafından olayın bildirilmesi üzerine emniyete başvurularak gerekli müracaatın yapıldığını, davalının yapılan başvuru ve çekilen ihtara rağmen hasarın teminat dışı kaldığından bahisle ödeme yapmadığını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydı ile 5.000TL’nin 11.12.2002 tarihinden itibaren işleyecek reeskont faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş; ıslah dilekçesiyle maddi tazminat miktarını 100.000TL’ye yükseltmiştir.
 
@@ -145,6 +155,8 @@ VI. SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacının di
 
 ## Yargıtay 6. HD 2025/2890 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1176978900)
+
 Davacı vekili dava dilekçesinde; müvekkili şirket hakkında verilen konkordato mühleti kararından önce davalı banka Beylikdüzü Şubesine tahsil amacıyla muhtelif tarihli çekler verildiğini, geçici mühlet kararının ilanı tarihinden itibaren müvekkili şirkete ödenmesi gereken çek bedellerinin banka tarafından ödenmediğini belirterek, fazlaya ilişkin hakları saklı kalmak kaydı ile şimdilik 130.000,00 TL'nin, çek bedellerinin tahsil edildiği tarihten itibaren işleyecek reeskont faizi ile birlikte davalıdan tahsili ile müvekkiline ödenmesine karar verilmesini talep etmiştir.
 
 …
@@ -164,6 +176,8 @@ Somut olayda, davalı bankanın davacı çeklerini davacının ödenmeyen kredi 
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370/1. maddesi hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2025/770 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1133862100)
 
 Davacılar vekili dava dilekçesinde; müvekkili ... diğer davacı şirketin yetkilisi ve sahibi olduğunu, davalının ise şirketin müdürü, sigortalı çalışanı ve müvekkilinin ceza evinde kaldığı dönemde vasisi olduğunu, ceza evinden çıktıktan sonra mal alımı için dava dışı şirkete senet bırakıldığını, ödeme yapıldıktan sonra senedin aynen geri alındığını ve davalının uhdesinde saklandığını, senedin teminat amacıyla verildiğini, senet hamilinin davalı olmadığını, vade ve bedelin sonradan davalı tarafından doldurulduğunu, davalı ile aralarında ticari ilişki bulunmadığından senedin malen verilmesinin bir anlamı olmadığını, davalı tarafından aleyhine kambiyo senetlerine özgü haciz yoluyla icra takibi başlatıldığını belirterek takip dosyası dolayısıyla davalıya borçlu olmadığının tespitine ve davalı aleyhine kötü niyet tazminatına hükmedilmesine karar verilmesini talep etmiştir.
 
@@ -191,6 +205,8 @@ VI. SONUÇ: Yukarıda açıklanan nedenlerle davalının temyiz itirazlarının 
 
 ## Yargıtay 11. HD 2024/8746 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112721800)
+
 Davalı vekili cevap dilekçesinde; dava dışı ... Karabükspor Kulübü Derneği ile müvekkili şirket arasında aktedilen faktoring sözleşmelerine istinaden adı geçen spor kulübünün Türkiye Futbol Federasyonu (TFF) da dahil olmak üzere doğmuş ve doğacak alacakları karşılığında spor kulübüne muhtelif tarihlerde finansman sağlandığını, adı geçen spor kulübünün içinde bulunduğu sportif ve mali koşullar nedeniyle finansmana konu edilen alacaklarının tahakkuk ve tahsili imkanının büyük ölçüde ortadan kalktığını ve bu durum beraberinde müvekkili şirketin alacağının tahsili imkanının da tehlikeye düştüğünü, bunun üzerine Beşiktaş 19.
 
 …
@@ -205,6 +221,8 @@ verenin, keşidecinin bu yöndeki iddia, savunma ve def’ilerine dayanması da 
 VI. SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacının temyiz itirazlarının kabulü ile Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2024/8470 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1102537700)
 
 Davacı vekili dava dilekçesinde; takibe konu senedin müvekkili şirket yetkilisi ... tarafından davalılardan ...'e muvazaalı olarak düzenlenip verildiğini, dosya alacaklısı ...'in de daha sonra dosyayı 03.02.2016 tarihinde diğer davalı ... Şirketi'ne yine muvazalı olarak temlik ettiğini, savcılık dosyasında ...'nin bonoyu ...'e bankalardan kredi çekebilmesi için teminat olarak verdiğini söylediğini, ...'in de 500.000,00 TL verdiği borca karşılık 700.000,00 TL'lik bono aldığı beyanında bulunduğunu iddia ederek borçlu olunmadığının tespitine karar verilmesini talep etmiştir.
 
@@ -227,6 +245,8 @@ A.Ş.'ye 03.02.2016 tarihli alacağın temliki sözleşmesi ile dava tarihinden 
 VI.SONUÇ: Yukarıda açıklanan nedenlerle, davacının temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince verilen kararın 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/3842 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1075362400)
 
 İstanbul 3.
 Asliye Hukuk Mahkemesinin 16.04.2015 tarihli kararı ile davaya konu bononun kıymetli evrakın tüm zorunlu unsurlarını ihtiva ettiği, bononun keşideci tarafından teminat olarak verildiğini ve başkalarına ciro yolu ile devredilemeyeceğini yazılı delillerle ispat yükünün davacıya ait olduğu, taraflar arasında yapılan protokolün düzenleme tarihinin takibe konu bononun düzenlenme tarihinden önce olduğu, takibe konu bononun verileceğine ilişkin protokolde herhangi bir ibarenin yer almadığı, senet üzerinde de teminat olarak verildiğine ilişkin kayıt olmadığı, kambiyo senedinin teminat senedi olduğu ve bedelsiz kaldığı yönündeki iddiaların ancak yazılı delillerle ispatlanabileceği, davacının bu yönde yazılı delili mevcut olmadığı gibi davalı senet lehtarı ile alacaklı arasındaki baba-oğul ilişkisi nedeniyle davacıya yemin teklifi hakkı hatırlatıldığı, davacının yemin teklifinde bulunulmayacağını bildirdiği, asıl davanın davalısının alacaklı sıfatı bulunmadığı, birleşen davanın ise kanıtlanamadığı gerekçesiyle asıl ve birleşen davanın reddine, alacaklının başlattığı takip nedeniyle ihtiyati tedbir kararı verilip infaz edilerek davalının alacağına kavuşması engellendiğinden davalı lehine

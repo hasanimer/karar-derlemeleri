@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2024/1336 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1078960400)
+
 …
 
 : Dava, ipoteğin paraya çevrilmesi yolu ile yapılan icra takibine vaki itirazın iptali talebine ilişkindir. Taraflar arasında 14.7.2017 tarihli bayilik sözleşmesi nedeniyle verilen bonolara dayalı olarak davacının önce İstanbul ... İcra Dairesinin ... esas sayılı dosyası ile 119.716,48-TL, İstanbul ... İcra Dairesinin ... sayılı dosyasında 206.827,57-TL asıl alacak için kambiyo senetlerine mahsus haciz yoluyla takip yaptığı, sonrasında davaya konu İstanbul ... İcra Dairesinin .. esas sayılı dosyası ile ipoteğin paraya çevrilmesi yolu ile 723.827,57-TL alacak için icra takibi başlatıldığı, ipotekli takipden sonra da vadesi dolan senetler kambiyo takibine kanılmuştur. İİK nın 167 maddesi hükmü gereği ipoteğin varlığına rağmen kambiyo senedine dayalı takip yapılabilir ise de yargı uygulamasında takip yollarından birinin tercih edilmesi gerektiği kabul edildiğinden ilk derece mahkemesince tercih hakkı kambiyo senedinden yana kullanıldığı kabul edilerek itirazın iptali davası red edilmiştir.
@@ -51,6 +53,8 @@ Davacı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince 
 
 ## İstanbul BAM 16. HD 2024/1286 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1054940500)
+
 Maddesi gereği de banka tarafından ödenmesi garanti edilen, ödemekle sorumlu olduğu tutarların müşteri tarafından depo edilmesini talep etmeye her zaman ve herhangi bir neden göstermeksizin yetkilidir. Bu nedenle müşterinin kullanılması için banka tarafından teslim edilen çek koçanlarından geriye kalan 5 adet çek yaprağı için (5 x 660,00) 3.300,00 TL sının, ileride oluşacak risk için depo talep edilmesinde bankanın haklı olduğu kanaati oluşmaktadır." şeklinde görüş bildirildiği tespit edilmiştir.İlk derece mahkemesince bankacı ... ’dan alınan 08/02/2016 tarihli bilirkişi raporunda;
 
 …
@@ -64,6 +68,8 @@ H Ü K Ü M : Yukarıda açıklanan gerekçe ile:1-Asıl davada davacı-birleşe
 
 ## İstanbul BAM 16. HD 2024/1009 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1037230800)
+
 İLK DERECE MAHKEMESİ KARARI: İlk derece mahkemesince yapılan yargılama sonucunda; dava konusu bono üzerinde tahrifat ve ekleme yapılıp yapılmadığı hususunda bilirkişi incelemesi yaptırıldığı ve bilirkişi incelemesi sonrasında senetteki "1" rakamı ve "on" sözcüğünün, bu bölümlerdeki "3100 - üç bin yüz" sayı ve yazıları ile aynı anda yazılmadıkları, sonradan yapıldığı ve davacının eli ürünü olmadığının tespit edildiği, davacının dava konusu senetteki miktar kadar davalıya borçlu olmadığı gerekçesiyle, davacının davalıya borçlu olmamasına davaya konu icra takip dosyasındaki takipte icra tehdidi altında ödediği 23.831,77-TL nin ödeme tarihi olan 17/09/2019 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsili ile davacıya verilmesine karar verilmiştir.
 
 …
@@ -75,6 +81,8 @@ H Ü K Ü M : Yukarıda açıklanan gerekçe ile:1-Asıl davada davacı-birleşe
 HÜKÜM: Gerekçesi ayrıntılı kararda açıklandığı üzere; 1-Davalı vekilinin istinaf isteminin kısmen kabulüne, 2- Bakırköy 4. Asliye Ticaret Mahkemesi'nin 19/07/2022 gün ve 2021/296 E. 2022/709K.sayılı kararının 6100 sayılı HMK'nın 353/1-a-6 maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2024/700 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1024460500)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 11/03/2021 tarih 2019/1086 Esas - 2021/236 Karar sayılı kararında; "Mahkememizce yapılan yargılama, toplanan deliller ve tüm dosya kapsamına göre; dava, davacı banka tarafından davalı borçlu aleyhine açılan genel kredi sözleşmesinden kaynaklanan alacağa ilişkin başlatılan icra takibine davalı tarafından yapılan itirazın iptali istemine ilişkindir.Davacı tarafça dava dışı şirkete kullandırılan kredi borcunun ödenmemesi nedeniyle hesabın kat edilerek takibe geçildiğini, davalı tarafından icra takibine yapılan haksız itirazın iptaline ve davalı aleyhine icra inkar tazminatına karar verilmesini talep etmiştir.Davalı taraf ise davacı tarafça başlatılan icra takibinin usulsüz olduğunu, takibe itirazın haklı olduğunu, davanın reddine karar verilerek davacı aleyhine kötü niyet tazminatına karar verilmesini talep etmişlerdir.
 
@@ -94,6 +102,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6
 
 ## İstanbul BAM 8. HD 2024/638 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1024533700)
+
 Sigorta A.Ş'nin müteveffa destek ...'nın kullandığı ... plakalı aracın zorunlu trafik sigortacısı olduğu, davacının babasının vefatı nedeniyle doğan 68.786,95-TL, annesinin vefatı nedeniyle doğan 68.700,75-TL zararı bulunduğu, müteveffa sürücüsü ...'nın kaza nedeniyle %65 kusurlu bulunduğu da göz önüne alındığında kusur indirimi nedeniyle de davalı ... Sigorta'nın sorumluluğunun baba desteği için 50.528,91-TL, anne desteği için 50.528,91-TL olduğu, davalılar ... ve ...şirketinin davacının gerçek maddi zararı olan 137.487,20-TL'den sorumlu oldukları, ... Sigorta tarafından her ne kadar limitin tükendiği savunulmuş ise de, maksimum kasko sigorta poliçesi nedeniyle -tahsilde tekerrür olmamak kaydı ile- müşterek ve müteselsil sorumlu sayıldığı, her ne kadar manevi tazminat talebinden de sorumlu tutulması talep edilmiş ise de, ...
 Sigorta şirketinin kasko poliçesi nedeniyle manevi tazminat davasından sorumluluğu bulunmadığı, kazanın oluş şekli, tarafların kusur oranları, davacının yaşı, anne ve babasının kaybından kaynaklanacak elem, keder, kaza sonrası süreç, her iki tarafın da ekonomik durumları sosyal statüleri de değerlendirildiğinde manevi tazminat talebinin kısmen kabulü gerektiği kanaati ile; "1-Davanın maddi tazminat davası yönünden KABULÜNE, a)Davalılar ... San. Tic. Limited Şirketi ve ... 137.487,20TL maddi tazminatın kaza tarihinden itibaren işleyecek yasal faizi ile Davalı ... Sigorta A.ş. Yönünden ise TAHSİLDE TEKERRÜRE SEBEBİYET VERİLMEMEK KAYDI İLE 137.487,20TL maddi tazminatın dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müşterek ve müteselsil tahsili ile davacıya ödenmesine, b)Maddi tazminat davasının; - Müteveffa baba İlhan'dan kaynaklanan destek tazminatı yönünden davalı ... Sigorta A.ş. Yönünden kısmen kabulü ile 18.258,04TL'sının 27/05/2011 tarihinden itibaren, -... Sigorta A.ş.
 Yönünden ise 50.528,91TL'sının 29/09/2017 tarihinden itibaren işleyecek yasal faizi ile birlikte, -Müteveffa annesi ...'dan kaynaklı destek tazminatı yönünden 18.171,84TL maddi tazminatın 13/05/2011 tarihinden itibaren yasal faizi ile birlikte ... Sigorta A.ş.
@@ -104,6 +114,8 @@ GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1-Bakırköy 5. Asliye Ticaret Mahk
 
 ## İstanbul BAM 12. HD 2024/612 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1033473800)
+
 Takibe konu senet şirketin kayıtlarına alınıp şirket tarafından icra takibine konu edilmesine göre ,şirketin cari hesap alacağına karşılık alındığının kabulü gerekir.Davalı şirketin ortak ... tarafından elden verilen borca karşılık alındığını ileri sürmekte ise de ,hem senedin şirket tarafından alacaklı sıfatıyla icra takibine konulması ,hem de tarafların kabulünde olan cari hesap alacağından başkaca bir borç kaydı olmaması gözetildiğinde davalının savunması çelişkili,hayatın olağan akışına uygun bulunmamıştır.Davacı şirket tarafından Bakırköy ... İcra Dairesinin ... esas sayılı dosyasına yapılan ödemenin davacı defterlerinde cari borçtan düşüldüğü, davalının ise ödemeyi bono bedelinden mahsup ederek bakiye kısım üzerinden takibe devam ettiği, ticari defterlerde 100.000-USD lik bono bedeline karşılık gelebilecek herhangi bir ticari alım satımdan kaynaklı borcun bulunmadığı, taraflar arasında 34.544,31-USD'ye karşılık gelebilecek bir alım satımın olmadığının tespit edildiği görülmüştür. Eldeki davada taraflar arasında ticari ilişki olduğu ve bunun sonlandırıldığı sabittir. Dava konusu senedin baskı ve tehdit ile zorla alındığı kanıtlanamamıştır.
 Taraflar arasındaki cari hesap alacağının 65.454,74 -USD olduğu ve bu bedelin faiz ve ferileri ile asıl davaya konu Bakırköy ...
 
@@ -113,6 +125,8 @@ Cari hesap borcuna karşılık senet verilmesi halinde tahsilde tekerrür olmama
 HÜKÜM:Yukarıda açıklanan nedenlerle: Asıl davada davalı-birleşen davada davacı vekilinin ve katılma yoluyla asıl davada davacılar-birleşen davada davalı vekilinin istinaf başvurularının HMK.'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE Asıl davada davalı-birleşen davada davacıdan alınması gereken 13.568 …
 
 ## İzmir BAM 17. HD 2024/519 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1010088600)
 
 Davalı vekili cevap dilekçesi ile, davacı tarafın dava dilekçesinde belirttiği alacağı için İzmir 26.
 
@@ -135,6 +149,8 @@ Bu durumda mahkemece yapılması gereken iş, davacılar vekilinin ödemelerle i
 
 ## İzmir BAM 17. HD 2024/515 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009936500)
+
 Davacı vekili istinaf dilekçesinde özetle; yerel mahkeme kararının hatalı olduğunu, mahkeme gerekçesinde davacı tarafından toplam 644.582,89 TL' lik 142 adet fatura düzenlendiğini, işbu faturalardan 602.581,08 TL tutarındaki 134 adet faturanın davalının kabulünde olduğu, 8 adet ihtilaflı faturanın BA formları ve alıcıların SGK dökümleri incelendiğinde 5 adedinin davalının kabulünde sayılacağı, 3 adet faturanın ihtilaflı olacağının belirtildiği, ancak davacının davaya konu İzmir 1. İcra Müdürlüğü'nün 2017/4948 Esas sayılı dosyasından alacağı olamayacağı şeklinde hüküm kurulduğunu, yerel mahkemenin gerekçesinin kendi içerisinde çelişkili olduğu ve müvekkili şirketin neden herhangi bir alacağı olmadığının açıklanmadığını, gerekçeye dayanak bilirkişi raporunun da eksik ve hatalı düzenlendiğini, gerek mahkemece gerekse bilirkişi raporunda borçlunun Iğdır 2.
 
 …
@@ -147,6 +163,8 @@ Davacı vekili istinaf dilekçesinde özetle; yerel mahkeme kararının hatalı 
 İcra Müdürlüğü'ne bu konuda yazı yazılmış olup, gelen 19/02/2024 tarihli cevabi yazıda, dosyaya 30/12/2020 tarihinde 76.231,31 TL ve 148.350,00 TL ödemelerin geldiğinin bildirilmiş ise de, daha sonra dosyamıza gönderilen 26/02/2024 tarihli ayrıntılı cevabi yazıda ise, SGK'dan gelen tahsilatların ilgili kurum e-haciz ekranından tesis edilen hacizler üzerine geldiği, hacizlerin terkin edilmesi nedeniyle ilgili tutarların toplamının tekrardan SGK'ya iade edildiğinin bildirildiğinden iş bu cevabi yazı ve eklerinden bu şekilde icra takip dosyasından bir tahsilat yapılmadığı anlaşılmıştır. Bu nedenle davalı tarafından cari hesaba mahsuben davacıya ödeme olarak verilen vadeli senetlerin vadesinde ödenmemesi halinde ödeme olarak icra takip tutarından mahsubu mümkün değildir. İİK 167. maddesi gereğince davacının iş bu dava konusu alacakla tahsilde tekerrür oluşturmamak kaydıyla kambiyo vasfında olan iş bu 4 adet senedi ayrıca takibe konu etmesi mümkündür. Bu nedenle davacı tarafın bu yöndeki istinaf sebebi yerinde görülmüştür.
 
 ## İstanbul BAM 14. HD 2024/435 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1014425800)
 
 Dava, şirket yöneticisinin sorumluluğundan kaynaklı tazminat istemine ilişkindir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2021/1858 E., 2022/3611 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/789880300)
+
 Danıştay Altıncı Dairesince verilen 13/10/2020 tarih ve E:2016/11238, K:2020/9190 sayılı kararının; 2577 sayılı İdari Yargılama Usulü Kanununun Geçici 8. maddesi uyarınca uygulanmasına devam edilen 3622 sayılı Kanun ile değişik 54. maddesi uyarınca düzeltilmesi istenilmektedir.
 
 …
@@ -36,6 +38,8 @@ Dosyanın incelenmesinden, uyuşmazlığa konu taşınmazın bir kısmının uyg
 Açıklanan nedenlerle, …İdare Mahkemesince verilen …tarih ve E:…K:…sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2018/1382 E., 2021/12701 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/725310000)
 
 İstanbul ili, Pendik ilçesi, ... ve ... Mahallelerinin bir kısmına ait İstanbul Büyükşehir Belediye Meclisi'nin ... tarih ve ... sayılı kararı ile kabul edilen ve 09.07.2012 tarihinde onaylanan 1/5000 ölçekli nazım imar planı değişikliğinin iptali istenilmiştir.
 
@@ -52,6 +56,8 @@ Yukarıya alıntılanan mevzuat hükümlerine göre nazım imar planının büy�
 Yukarıda özetlenen gerekçeylex dava konusu 1/5000 ölçekli nazım imar planının ... ada, ... parsel, ... ada, ... parsel, ... ada, ... parsel, ... ada ... parsel (yeni ... ada, ... sayılı parsel, ... sayılı parsel ve ... sayılı parsel) sayılı taşınmazlar yönünden iptali, davanın ..., ..., ..., ..., ... ve ... sayılı adalara ilişkin kısım yönünden reddi yolunda ... İdare Mahkemesince verilen ... tarihli, E: ..., K: ... sayılı kararın temyiz edilen iptale ilişkin kısmının 2577 sayılı Kanunun 49. maddesi uyarınca BOZULMASINA …
 
 ## Danıştay 6. D. 2021/3612 E., 2021/12084 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/719586500)
 
 Danıştay Altıncı Dairesince verilen 22.12.2020 tarihli, E:2020/491, K:2020/13281 sayılı kararın, davanın reddi kısmının onanmasına ilişkin bölümü davacı vekili tarafından, iptale ilişkin kısmının onanmasına dair bölümü davalı İstanbul Büyükşehir Belediye Başkanlığı ile Fatih Belediye Başkanlığı vekili tarafından 2577 sayılı İdari Yargılama Usulü Kanununun 54. maddesi uyarınca düzeltilmesi istenilmektedir.
 
@@ -73,6 +79,8 @@ Açıklanan nedenlerle, .... İdare Mahkemesince verilen ...tarih ve E:..., K:..
 
 ## Danıştay 6. D. 2016/4761 E., 2021/11912 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/730226300)
+
 Dava konusu İzmir-Manisa Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planının, aşağıda ayrıntısı yazılı itirazlar ile şehircilik ilkeleri, planlama esasları ve kamu yararına aykırı olduğundan iptali gerektiği iddia edilmektedir.
 
 …
@@ -86,6 +94,8 @@ Uygulamaya ilişkin kararlar, yörenin koşulları, parselin bulunduğu bölgeni
 
 ## Danıştay 6. D. 2021/3614 E., 2021/10278 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/704527600)
+
 Davada süreaşımı bulunduğu, dava konusu işlemlerin esas yönünden de hukuka uygun olduğu belirtilerek davanın reddi gerektiği savunulmuştur.
 
 …
@@ -95,6 +105,8 @@ Uyuşmazlıkta, davacı tarafından taşınmazın bulunduğu alanın Didim Kült
 Bu durumda 09.03.2011 onay tarihli Aydın-Muğla-Denizli Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planına karşı ise anılan planın askıya çıkarılması üzerine son ilan tarihinden itibaren 60 gün içinde açılması gerekirken, bu süreler geçirilerek 1/100.000 ölçekli Çevre Düzeni Planının uygulama işlemi niteliğinde olmayan Kültür ve Turizm Bakanlığı Plan İnceleme ve Değerlendirme Kurulunun ... tarihli, ... sayılı kararıyla onaylanan 1/5000 ölçekli revizyon nazım imar planı ile 1/1000 ölçekli revizyon uygulama imar planının askıya çıkarılması üzerine dilekçe ret kararı öncesinde 06.11.2020 tarihinde açılan davanın süreaşımı yönünden incelenme olanağı bulunmamaktadır.
 
 ## Danıştay 6. D. 2018/3784 E., 2021/9268 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/717610600)
 
 3194 sayılı İmar Kanunun 8. maddesi uyarınca imar planlarına askı süresi bir ay olarak, itirazların değerlendirilmesi süreci 15 gün olarak belirlendiği halde Mekansal Planlar Yapım Yönetmeliğinin 33. maddesinde anılan sürenin 30 güne düşürüldüğü, itirazların değerlendirilmesi süresinin ise 30 güne çıkarıldığı, bu nedenle İzmir Büyükşehir Belediye Meclisi tarafından kabul edilen ve 24.01.2018 -22.02.2018 tarihleri arasında askıya çıkarılan imar planlarına askı süresinin 30 gün olarak esas alınması nedeniyle 23.02.2018 tarihinde yapılan itirazın askı süresi içinde kabul edilmemesi nedeniyle mağdur olduğu, Yasa ile tanınan askı sürelerinin yönetmelik hükmü ile daraltılamayacağı bu nedenlerle Mekansal Planlar Yapım Yönetmeliğinin 33. maddesinin 1. fıkrasında yer alan "...otuz gün süreyle..." ibaresinin, 4. fıkrasında yer alan "...otuz günlük ilan süresi içinde..." ibaresinin ve 5. fıkrasında yer alan "...en geç otuz gün içinde karara bağlanarak..." ibaresinin iptali gerektiği ileri sürülmüştür.
 
@@ -112,6 +124,8 @@ Uyuşmazlıkta her ne kadar dava konusu Yönetmeliğin 33. maddesinin 5. fıkras
 Mekansal Planlar Yönetmeliğinin 33. maddesinin 1. ve 4. fıkrası yönünden oy birliği ile DAVANIN REDDİNE …
 
 ## Danıştay 6. D. 2018/9630 E., 2021/8515 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/688237200)
 
 Davacı tarafından, Uşak İli, Banaz İlçesi, ... Mahallesi, ... ada, ... sayılı parselde yer alan akaryakıt ve LPG istasyonu ile ilgili imar planları ve yapı ruhsatının yargı kararları ile iptaline karar verilmesine rağmen faaliyetine devam ettiğinin görülmesi üzerine iptal kararı doğrultusunda hangi işlemlerin tesis edildiği sorularak herhangi bir işlem tesis edilmiş olması durumunda bu işlemlerin iptal edilmesi istemiyle yapılan 20/11/2015 tarihli başvurunun reddine ilişkin ... tarih ve ... sayılı Banaz Belediye Başkanlığı işlemi ile 1/5000 ölçekli revizyon nazım imar planı ve 1/1000 ölçekli revizyon uygulama imar planı revizyonun onaylanmasına dair Banaz Belediye Meclisinin ... tarih ve ... sayılı kararının iptali istenilmiştir.
 
@@ -140,6 +154,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2016/1831 E., 2021/6641 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/770438100)
+
 Çevre ve Şehircilik Bakanlığının 16/11/2015 tarihli işlemiyle onaylanan İzmir-Manisa Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planının iptali istenilmektedir.
 
 …
@@ -160,12 +176,16 @@ Diğer kısımlar yönünden DAVANIN REDDİNE …
 
 ## Danıştay 6. D. 2021/3665 E., 2021/6313 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686460000)
+
 Dosyanın incelenmesinden; dava dilekçesinin konu bölümünde, Bakanlar Kurulunun Adana, Yüreğir İlçesi, … Mahallesi sınırları içerisinde bulunan ve ekli kroki ile listede sınır ve koordinatları gösterilen alanın riskli alan ilan edilmesi;
 Çevre ve Şehircilik Bakanlığının 13/11/2013 tarihli ve 7314 sayılı yazısı üzerine, 6306 sayılı Afet Riski Altındaki Alanların Dönüştürülmesi Hakkında Kanunun 2. maddesine göre Bakanlar Kurulunun 26/11/2013 tarihli, 2013/5679 sayılı kararı ile kabul edilen 18/12/2013 tarihli, 28855 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren, 27/03/2018 tarihinde Adana Çevre ve Şehircilik İl Müdürlüğünde askıya çıkartılan ve imar durumunu öğrenmek için yapılan başvuru sonucu, taşınmazın riskli alan içerisinde kaldığı 29/03/2021 tarihinde öğrenilen riskli alan ilan edilmesi kararının iptali isteminde bulunulduğu, içeriğinde ise iptali istenen 1/5000 ölçekli Nazım İmar Planının Yüreğir Belediyesi tarafından hazırlandığı, iptali istenen planın 3194 sayılı Kanunun 9. maddesi uyarınca 13/03/2018 tarihinde Bakanlık tarafından onaylandığı, 27/03/2018 tarihinde Adana Çevre ve Şehircilik İl Müdürlüğünde askıya çıkartıldığının belirtildiği, dilekçede hangi işlemin iptalinin istenildiğinin tereddüde yer bırakmayacak şekilde açıklanmadığı ve iptali istenen işlem veya işlemlerin dilekçenin konu, içerik ve sonuç bölümlerinde çelişkili olmayacak şekilde gösterilmediği anlaşılmıştır.
 
 Uyuşmazlıkta, riskli alan ilan edilmesine ilişkin 26/11/2013 tarihli, 2013/5679 sayılı Bakanlar Kurulu Kararı ile birlikte 3194 sayılı Kanunun 9. maddesi uyarınca 13/03/2018 tarihinde Bakanlık tarafından onaylanan ve 27/03/2018 tarihinde Adana Çevre ve Şehircilik İl Müdürlüğünde askıya çıkartıldığı belirtilen imar planlarının da dava konusu edilip edilmediği hususunun açıkça ortaya konulması gerekmektedir. Bu haliyle, dava dilekçesinin 2577 sayılı Kanun'un 3. maddesine uygun biçimde düzenlenmediği sonucuna varılmaktadır.
 
 ## Danıştay 6. D. 2018/6636 E., 2021/6231 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685422700)
 
 İstanbul ili, Kartal ilçesi, … Pafta, … Ada, ...,…,…,…,…,…,… parsel sayılı taşınmazlara komşu parsel maliki olan davacı tarafından, Kartal Belediye Meclisi'nin … tarih ve … sayılı kararı ile kabul edilen ve İstanbul Büyükşehir Belediye Başkanınca … tarih ve … sayılı karar ile onaylanan 1/1000 ölçekli uygulama imar planı değişikliği ile bu plan değişkliğine yapılan itirazın zımnen reddine ilişkin işlemin iptali istemiyle açılan davanın reddi yolundaki … İdare Mahkemesi'nin … tarih ve E:…, K:… sayılı kararına karşı yapılan istinaf başvurusunun reddine dair … Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen … tarih ve E:…, K:… sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
 

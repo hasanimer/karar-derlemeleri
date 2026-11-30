@@ -75,6 +75,8 @@ Yukarıda özetlenen gerekçeyle dava konusu işlemin iptaline ilişkin temyize 
 
 ## Danıştay 6. D. 2023/8816 E., 2025/5478 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205068300)
+
 Temyize konu kararda; yerinde yaptırılan keşif ve bilirkişi incelemesi sonucu düzenlenen rapor ile dosyadaki bilgi ve belgelerin birlikte değerlendirilmesinden, İstanbul ili, Şile ilçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmaz için düzenlenen yapı ruhsatı ve yapı kullanma izin belgesinin, dayanak plan hükümlerine, 3194 sayılı İmar Kanununa, 2863 sayılı Kültür ve Tabiat Varlıklarını Koruma Kanunununa ve meri plana ve plan notlarına uygun olduğu, hmax değerinin aşılmadığı, Tabiat Varlıklarını Koruma Komisyonunun da yapı ile ilgili uygun görüşü bulunduğu anlaşıldığından, dava konusu işlemlerde hukuka aykırılık görülmediği sonucuna varılmıştır.
 
 …
@@ -128,6 +130,8 @@ numaralı yapı kayıt belgesinin iptal edildiği, anılan işlemi tesis etmeye 
 
 ## Danıştay 6. D. 2024/7632 E., 2025/4847 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194852600)
+
 …
 
 ...
@@ -148,6 +152,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2025/2559 E., 2025/4671 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194853300)
+
 E:..., K:... sayılı kararda; davacılar tarafından ibraz edilen dava dilekçesi incelendiğinde, dava dilekçesinde yer verilen iddiaların dava konusu planlama sahasında bulunan taşınmazlara yönelik tesis olunan rezerv yapı alanı ilanının hukuka aykırı olduğuna ilişkin iddialardan oluştuğu, planlamanın nihai olarak uygulamasının, doğurduğu sonucunun etkisinin davacıların gerek taşınmazlarına olan etkisi ve gerekse komşuluk hukuku bakımından etkileri menfaat ihlali noktasında ele alınabilecekse de, davacıların hukuka aykırılık iddialarının bu kapsama girmediği, davacıların ileri sürdüğü iddiaların planlamanın muhatabı olan rezerv yapı alanı ilanı kapsamında yer alan taşınmaz malikleri tarafından öne sürülebilecek bir iddia olduğu, ayrıca, davacılar tarafından dava konusu planlama sahasının rezerv yapı alanı olarak ilan edilmesine ilişkin makam olurunun iptali istemiyle açılan davada ise Mahkememizin 30/11/2022 tarih ve E:2022/2627, K:2022/2203 sayılı kararıyla davanın ehliyet yönünden reddine karar verildiği ve bu kararın kesinleştiği görülmektedir.
 
 …
@@ -167,6 +173,8 @@ Davanın yukarıda özetlenen gerekçeyle ehliyet yönünden reddine ilişkin Ma
 …
 
 ## Danıştay 6. D. 2022/6933 E., 2025/4412 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188448200)
 
 …
 

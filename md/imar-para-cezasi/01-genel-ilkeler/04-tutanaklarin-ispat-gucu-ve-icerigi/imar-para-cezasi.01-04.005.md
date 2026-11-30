@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2021/1722 E., 2022/1214 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/753721300)
+
 İstanbul İli, Maltepe İlçesi, … Mahallesi, …pafta, … ada, … parsel sayılı taşınmazda ruhsat ve eki projesine aykırı yapı yapıldığından bahisle, söz konusu yapının 3194 sayılı İmar Kanunu'nun 32. maddesi uyarınca yıkımına ve aynı Kanun'un 42. maddesi uyarınca para cezası verilmesine ilişkin … tarih ve … sayılı Maltepe Belediye Encümeni kararının iptali istenilmiştir.
 
 …
@@ -53,6 +55,8 @@ Dava konusu imar para cezasının yukarıda özetlenen gerekçeyle iptali yolund
 
 ## Danıştay 6. D. 2019/15871 E., 2022/918 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/753719500)
+
 Kahramanmaraş İli, Onikişubat İlçesi, … Mahallesi, … ada, … parsel sayılı taşınmazda ruhsata aykırı imalatlar yapıldığından bahisle 3194 sayılı İmar Kanununun 42. maddesinin 2. fıkrası uyarınca 194.746,16-TL para cezası verilmesine ilişkin … tarih ve … sayılı Onikişubat Belediye Encümeni kararının iptali istenilmiştir.
 
 …
@@ -72,6 +76,8 @@ Bu itibarla; yapı denetim şirketi olan davacı tarafından, yapı tatil zaptı
 Davanın yukarıda belirtilen gerekçeyle kısmen reddine, kısmen iptaline ilişkin Mahkeme kararının iptale ilişkin kısmına yönelik olarak davalı idare tarafından yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi … İdari Dava Dairesinin … tarih ve E:…
 
 ## Danıştay 6. D. 2019/18089 E., 2021/13416 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/729484200)
 
 İstanbul İli, Fatih İlçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmazda ruhsata aykırı imalatlar yapıldığından bahisle, 3194 sayılı İmar Kanununun 42. maddesi uyarınca 488.937,02-TL para cezası verilmesine ilişkin ... tarih ve ... sayılı Fatih Belediye Encümeni kararının ve dayanağı ... tarih ve ... cilt/sahife numaralı yapı tatil tutanağının iptali istenilmiştir.
 
@@ -98,6 +104,8 @@ Bu durumda, yapı tatil tutanaklarında tespit edilen uygulamaların yapının f
 Davanın yukarıda özetlenen gerekçeyle kısmen süre aşımı yönünden reddine, kısmen iptaline …
 
 ## Danıştay 6. D. 2021/9480 E., 2021/12591 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/726086700)
 
 Ankara İli, Yenimahalle İlçesi, ... Mahallesi, ... sayılı parselde bulunan yapıların ruhsatsız olduğundan bahisle, 3194 sayılı İmar Kanununun 42. maddesi uyarınca ... tarihli, ... sayılı Yenimahalle Belediye Encümeni kararı ile verilen 22.554,87-TL para cezasının tahsili amacıyla düzenlenen ... tarihli, ... sıra numaralı ödeme emrinin iptali istenilmiştir.
 
@@ -126,6 +134,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize 
 
 ## Danıştay 6. D. 2019/2399 E., 2021/11334 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/717893000)
+
 Tekirdağ İli, Marmaraereğlisi İlçesi, … Mahallesi, …
 Mevkii, … pafta, … parsel sayılı davacıya ait taşınmaz üzerinde 2.720 m² ebadında bir adet çelikten yapılmış depo, 63,59 m² ebadında bir adet silo yapısı, 68 m² ebadında bir adet elektrik odası olarak kullanılan depo, tek katlı betonarme bina ve bitişiğinde 12 m² ebadında gaz tesis alanı, fabrika binasının ön kısmında toz toplama alanı olarak kullanılan yerde muhtelif ebatlarda toplam sekiz adet çelik yapı, idari binanın arka kısmında 34,8 m² ebadında gaz tankı yapıldığına ve yapıların mühürlendiğine ilişkin davalı idare tarafından düzenlenen 10/02/2017 tarihli yapı tatil zaptının ve 10/02/2017 tarihli mühürleme işleminin, bu işlemlerin tesisinden sonra 10/02/2017 tarihli yapı tatil zaptında 3194 sayılı İmar Kanununun 42. maddesinin (c) bendinin 5. alt bendi uyarınca taşınmazın uygulama imar planı bulunan bir alanda yapılıp yapılmadığına ilişkin tespitin ''evet'' olarak yazılması gerekirken ''hayır'' olarak yazıldığının anlaşılması üzerine bu alt bende ilişkin olarak artırım yapılmasının uygun olduğuna ilişkin tespitin de bulunduğu yapı tatil tutanağının yeniden düzenlendiğine dair açıklamaya yer verilmek suretiyle, 10/02/2017 tarihli yapı tatil zaptında belirtilen aynı tespitlere
 ve yapıların mühürlendiğine ilişkin olarak tanzim edilen 17/02/2017 tarihli yapı tatil zaptı ile 17/02/2017 tarihli mühürleme işleminin ve taşınmaz üzerindeki ruhsatsız yapılar nedeniyle davacı şirkete 3194 sayılı İmar Kanununun 42. maddesi uyarınca 171.136,01-TL idari para cezası verilmesine ve aynı Kanunun 32. maddesi uyarınca yapıların ruhsata bağlatılması için 30 gün süre verilmesine ilişkin … tarihli ve …sayılı Marmaraereğlisi Belediye Encümeni kararının iptali istenilmiştir.
@@ -145,6 +155,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle kısmen iptaline …
 
 ## Danıştay 6. D. 2021/3955 E., 2021/8779 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/679789400)
+
 İstanbul İli, Beykoz İlçesi, … Mahallesi, … pafta, … ada, … parsel sayılı taşınmaz üzerindeki yapıya ait düzenlenen yapı ruhsatının iptal edildiğinden ve söz konusu yapının ruhsatsız duruma düştüğünden bahisle, 5216 sayılı Büyükşehir Belediyesi Kanununun 11. maddesi ile 3194 sayılı İmar Kanununun 42. maddesinin 2. ve 3. fıkraları uyarınca, davacı şirkete fenni mesul sıfatıyla idari para cezası verilmesine ilişkin … tarih ve …-… sayılı İstanbul Büyükşehir Belediye Encümeni kararının iptali istemiyle açılmıştır.
 
 …
@@ -162,6 +174,8 @@ Dava konusu uyuşmazlıkta; söz konusu yapıda ruhsat ve eki projeye aykırıl�
 Dava konusu işlemin iptaline ilişkin …
 
 ## Danıştay 6. D. 2019/15283 E., 2021/8314 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/787014100)
 
 Çerkezköy Organize Sanayi Bölge sınırları içinde yer alan ... ada, ... parsel sayılı taşınmazda, Çerkezköy OSB İmar Müdürlüğünce düzenlenen 25/07/2014 günlü tutanak ile "ruhsatsız ve izinsiz olarak parsel sol cephesinde ve arka cephesinde çevre yeşili ve yapı yaklaşma sınırı içerisinde yapılar yapıldığı tespit edilerek" 08/09/2014 günlü yazı ekinde davalı idareye bildirimde bulunulduğu, bu bildirim yazısı ve eki tutanağa istinaden, 3194 sayılı İmar Kanununun 32. maddesi uyarınca, toplam alanı 246 m2 depo amaçlı kullanımı, 2/C sınıfında inşa edilen yapının yıkımına ve aynı Kanunun 42. maddesinin 2. fıkrası uyarınca temel para cezası ve bu cezaya aynı Kanunun 42. maddesinin 2. fıkrasının (c) bendinin 6., 7., 8. ve 12. alt bentleri uyarınca artırım yapılmak ve aynı Kanunun 42. maddesinin 3. fıkrası uyarınca verilen ceza da eklenmek suretiyle toplamda 18.519,50 TL imar para cezası verilmesine dair ... günlü, ... sayılı Çerezköy Belediye Encümen kararının iptali istenilmiştir.
 
@@ -187,6 +201,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize 
 
 ## Danıştay 6. D. 2019/14276 E., 2021/7774 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/682527000)
+
 Ankara İli, Çankaya İlçesi, ... Mahallesi, ... parsel sayılı taşınmazda ruhsatsız yapı yapıldığından bahisle, 3194 sayılı İmar Kanununun 32. maddesi uyarınca anılan yapının yıkımına, yıkımdan 1 gün önce yapının elektrik ve suyunun kesilmesine ilişkin ... tarih ve ... sayılı Çankaya Belediye Encümeni kararı ile aynı Kanunun 42. maddesi uyarınca para cezası verilmesine ilişkin ... tarih ve ... sayılı Çankaya Belediye Encümeni kararının iptali istenilmiştir.
 
 …
@@ -208,6 +224,8 @@ Bu durumda; dava konusu para cezası hakkında anılan temel para cezası ve art
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize konu ... İdare Mahkemesinin ... tarih ve E: ...
 
 ## Danıştay 6. D. 2019/17963 E., 2021/7534 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/682454000)
 
 Sivas İli, Gemerek İlçesi, … Mahallesi, … ada, … parsel sayılı taşınmaz üzerinde ruhsatsız inşaat yapıldığından bahisle anılan yapının 3194 sayılı İmar Kanununun 32. maddesi uyarınca 30 gün içerisinde mevzuata uygun hale getirilmesine, aksi takdirde yıkılmasına ve aynı Kanunun 42. maddesi uyarınca …'a 23.772,80 TL para cezası verilmesine ilişkin … günlü, … sayılı Yeniçubuk Belediye Encümeni kararı ile bu kararın davacıya bildirilmesine ilişkin … günlü, … sayılı Yeniçubuk Belediye Başkanlığı Fen İşleri Müdürlüğü işleminin iptali istenilmiştir.
 

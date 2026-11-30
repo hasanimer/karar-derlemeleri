@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2025/1658 E., 2025/3970 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191590100)
+
 İstanbul ili, Fatih ilçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmaz üzerinde bulunan otelin bitişiğindeki tescil dışı alana ruhsatsız olarak yapıldığı tespit edilen 432,59 m² büyüklüğündeki yapı için 3194 sayılı İmar Kanunu'nun 42. maddesinin 2. fıkrasının (a) ve (ç) bentleri uyarınca toplam 56.221.542,03-TL idari para cezası verilmesine ilişkin... tarih ve ... sayılı İstanbul Büyükşehir Belediye Encümeni kararının iptali istenilmiştir.
 
 …
@@ -49,6 +51,8 @@ Ruhsatsız veya ruhsatına aykırı imalat yapıldığı tespit edilen yapılar 
 Yukarıda özetlenen gerekçeyle davanın reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun gerekçeli reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin... tarih ve E:...
 
 ## Danıştay 6. D. 2022/7514 E., 2025/3318 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183836200)
 
 İzmir İli, Bornova İlçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmaz üzerinde ruhsatsız yapı yapıldığının tespit edildiğinden bahisle 3194 sayılı İmar Kanunu'nun 6. fıkrası uyarınca tekerrür hükmü uygulanmak suretiyle, aynı Kanunun 42. maddesinin 2. fıkrasının (a) ve (ç) bentleri uyarınca toplam 799.814,90-TL idari para cezası verilmesine ilişkin ... tarih ve ... sayılı Bornova Belediye Encümeni kararının iptali istenilmiştir.
 
@@ -84,6 +88,8 @@ Temyize konu Bölge İdare Mahkemesi kararının,... tarih ve ... sayılı Kurul
 
 ## Danıştay 6. D. 2023/5518 E., 2025/2042 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1162844700)
+
 İstanbul İli, Çatalca İlçesi, ... Mahallesi, ... parsel sayılı taşınmaz üzerinde ruhsatsız olarak çeşitli ebatlarda temel betonu atılmış vaziyette 21 adet yapı ile zemin kattan ibaret 23 adet yapı yapıldığının (toplam 44 adet yapı) ... tarih ve ... cilt/sıra numaralı yapı tatil tutanağı ile tespit edilerek mühürlenmesine rağmen anılan yapıların toplam 33 adedinde mührün fek edilerek inşai faaliyetlere devam edildiğinin ... tarih ve ... cilt/sıra numaralı yapı tatil tutanağı ile tespit edildiğinden bahisle, 3194 sayılı İmar Kanununun 32. maddesi uyarınca taşınmazın 1/100.000 ölçekli İstanbul Çevre Düzeni Planında korunacak alanda yer aldığından bir aylık süre içinde yapıların ruhsata bağlanmasının mümkün olmadığı belirtilerek ruhsatsız yapıların yıkımına ve aynı Kanunun 42. maddesi uyarınca mührün fek edilerek inşai faaliyete devam edildiğinden para cezasının 1 kat arttırılarak toplam 717.523,86 TL idari para cezası verilmesine dair ... tarih ve ... sayılı Çatalca Belediye Encümeni kararının iptali istenilmiştir.
 
 …
@@ -101,6 +107,8 @@ dava konusu idari para cezasında hukuka uyarlık bulunmadığı sonucuna varıl
 Yukarıda özetlenen gerekçeyle dava konusu işlemin idari para cezasına ilişkin kısmının iptaline …
 
 ## Danıştay 13. D. 2023/1974 E., 2025/1852 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1176774400)
 
 …
 
@@ -123,6 +131,8 @@ Bu durumda, davacının idari para cezasına konu fiil işlendikten sonra 02/12/
 Dava konusu işlemin iptaline ilişkin İdare Mahkemesi kararına yönelik istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:...
 
 ## Danıştay İdare Dava Daireleri Kurulu 2024/3041 E., 2025/1161 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1171622900)
 
 Davacı şirket tarafından, 01/07/2015-31/12/2015, 01/01/2016-30/06/2016 ve 01/07/2016-31/12/2016 tarihleri arası dönemler için deaktivasyon sürelerine ilişkin yükümlülüklerini ihlâl ettiğinden bahisle 679.675,86-TL idari para cezası uygulanmasına ilişkin ... tarih ve ... sayılı Bilgi Teknolojileri ve İletişim Kurulu (Kurul) kararının 4. maddesi ile ... tarih ve ... sayılı yazı ekinde gönderilen idari para cezası karar tutanağı ve tahakkuk fişinin iptali istenilmiştir.
 
@@ -149,6 +159,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin İdare M
 
 ## Danıştay 13. D. 2022/3962 E., 2025/8 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163260400)
+
 5809 sayılı Elektronik Haberleşme Kanunu'nun 52. maddesinin dördüncü fıkrasına aykırı olarak 2016 veya 2017 yılında “Yazlık İnternet 2016” paketine abone olan ve 2018 yılında da aynı paketi kullanmaya devam eden abonelere sistemsel aksaklık sonucu ücret artışı yapıldığından bahisle Bilgi Teknolojileri ve İletişim Kurumu İdari Yaptırımlar Yönetmeliği'nin 12. maddesinin birinci fıkrasının (a) bendinin (2) numaralı alt bendi uyarınca, işletmeciye ... tarih ve ...sayılı Bilgi Teknolojileri ve İletişim Kurulu (Kurul) kararı ile aynı yükümlülüğün ihlali nedeniyle idari para cezası verildiği de dikkate alınarak aynı Yönetmeliğin “Tekerrür” başlıklı 43. maddesinin birinci fıkrası ve “Yaptırım Ölçütleri” başlıklı 44. maddesinde yer alan ölçütler çerçevesinde, 2018 yılı net satış tutarının onbinde biri (%0,01) oranında idari para cezası verilmesine ve fazladan yansıtılan tutarların abonelere iade edilmesine ilişkin ... tarih ve ... sayılı işlemle bildirilen...tarih ve... sayılı Kurul kararı ile 589.904,92-TL tutarındaki idari para cezası karar tutanağı ve tahakkuk fişinin iptali istenilmiştir.
 
 …
@@ -174,6 +186,8 @@ Bilgi Teknolojileri ve İletişim Kurumu İdari Yaptırımlar Yönetmeliği'nin 
 Dava konusu işlemin iptaline ilişkin İdare Mahkemesi kararına yönelik istinaf başvurusunun kabulü ile İdare Mahkemesi kararının kaldırılması ve davanın reddi yolundaki temyize konu ... Bölge İdare Mahkemesi... İdari Dava Dairesinin ... tarih ve E:...
 
 ## Danıştay 13. D. 2021/746 E., 2024/4674 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1122356200)
 
 Dağıtıcı lisansı sahibi davacı şirkete 1240 sayılı Kurul kararında yer alan "Otomasyon Sistem Kılavuzu"nda tanımlanan tüm yükümlülüklerini tam olarak yerine getirmediğinin tespit edildiğinden bahisle 5015 sayılı Petrol Piyasası Kanunu'nun 19. maddesinin ikinci fıkrasının (c) bendinin (3) numaralı alt bendi uyarınca 1.220.624,00-TL idari para cezası verilmesine ilişkin... tarih ve... Enerji Piyasası Düzenleme Kurulu (Kurul) kararının iptali istenilmiştir.
 

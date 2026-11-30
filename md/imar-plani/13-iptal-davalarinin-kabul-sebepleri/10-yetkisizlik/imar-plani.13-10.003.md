@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2024/4231 E., 2025/349 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1145584600)
+
 …
 
 ... İdari Dava Dairesince verilen ... tarih ve E:..., K:... sayılı kararının temyizen incelenerek bozulması istenilmektedir.
@@ -41,6 +43,8 @@ Dava konusu işlemin iptali yolundaki idare mahkemesi kararına karşı yapılan
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun gerekçeli reddi yolundaki temyize konu ... İdari Dava Dairesince verilen ... tarih ve E:...
 
 ## Danıştay 6. D. 2021/441 E., 2025/53 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1136784300)
 
 …
 
@@ -62,6 +66,8 @@ anlaşıldığından, bu planın ilçe belediye meclisi kararı olmaksızın do�
 Dava konusu imar planlarının, taşınmazın zeminaltı katlı otopark alanı ve yol alanı fonksiyonları yönünden davanın reddi, ticaret+konut alanı ve park alanı fonksiyonları yönünden dava konusu işlemin iptali yolunda İdare Mahkemesince verilen kararın iptale ilişkin kısmına yönelik olarak yapılan istinaf başvurusunun gerekçeli reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının yukarıda belirtilen gerekçe ile ONANMASINA …
 
 ## Danıştay 6. D. 2024/2340 E., 2025/27 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152791300)
 
 …
 
@@ -87,6 +93,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2024/7024 E., 2024/8095 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1147162900)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; inşa edilen karayolunun meri imar planı tasarımı ile uyumsuz olduğu, bu sebeple dava konusu parselin yoldan cephe alamadığı, ancak söz konusu tasarım ile birlikte dahi trafik güvenliği açısından kavşağa olan mesafe kapsamında yeterli olmayacağı, meri imar planlarının mevcut uygulamaya göre yola geçiş izni verilmediği, söz konusu durumun imar planlama sürecinin uygulama araçlarından olan 3194 sayılı Kanunun 18. maddesi kapsamında imar uygulamaları ile çözülme imkanına yönelik süreçlerin planın onay tarihinden itibaren 5 yıl +5 yıl toplamda 10 yıl geçmesine rağmen değerlendirilmediği, meri mevzuatta trafik güvenliği açısından 45 m’lik karayolundan mahreç alamayacağı açıkken bu kapsamda soruna yönelik hiçbir karar ve aksiyon almadığı, çözüm odaklı olmayan bir revizyon imar planı olduğu, bu nedenle şehircilik ilkelerine, planlama esaslarına, kamu yararına uygun olmadığı sonucuna varılmıştır.
@@ -104,6 +112,8 @@ Diğer taraftan yeniden karar verilirken, kanunda aksine düzenleme bulunmadık�
 Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile anılan kararın kaldırılarak yukarıda özetlenen gerekçeyle davanın süre aşımı nedeniyle reddi yolundaki temyize konu ... Bölge İdare Mahkemesi... İdari Dava Dairesince verilen...tarihli, E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2021/1440 E., 2024/8019 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1115949100)
 
 …
 
@@ -123,6 +133,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2022/5534 E., 2024/7983 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1116853300)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:..., K:... kararda; dava dosyası içerisinde bulunan bilgi ve belgeler ile yerinde yaptırılan keşif ve bilirkişi incelemesi sonucu düzenlenen rapor bir bütün halinde değerlendirildiğinde; uyuşmazlığa konu parselasyon işleminin 1/1000 ölçekli uygulama imar planına uygun olarak yapıldığı, mahkemece verilen iptal kararı uyarınca kök parsellere dönüşlerin yapıldığı, düzenleme sahası ile düzenleme sınırının, düzenleme sonucu alınan düzenleme ortaklık payının (DOP) doğru olduğu, parselasyon işlemi sonucunda kapanan kadastral yollardan edinilen alanların dağıtım esnasında DOP alanından düşüldüğü, davacının mevcut taşınmazının müstakil olarak korunmasının hukuki ve teknik olarak mümkün olmadığı ve düzenleme sonucunda verilen taşınmazlarda kök parsellere göre değer kaybı olmadığı aksine taşınmazın değerinin arttığı, davacıya hisseli parsel tahsis edilmesinin mevzuatta belirtilen esas ve ilkelere uygun olduğu anlaşıldığından dolayısıyla dava konusu parselasyon işleminde hukuka aykırılık bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
@@ -140,6 +152,8 @@ Dosyanın incelenmesinden, 5216 sayılı Kanunda, parselasyon planlarının ilç
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:...
 
 ## Danıştay 6. D. 2020/8186 E., 2024/7282 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1130679100)
 
 …
 
@@ -175,6 +189,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize 
 
 ## Danıştay 13. D. 2023/2718 E., 2024/4999 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1136885400)
+
 Öncelikle adli yargıda dava açıldığı ve davanın görev yönünden reddine karar verilmesi üzerine 30 günlük süre içerisinde bakılan davanın açıldığı, İhale Şartnamesi ve Tanıtım Dokümanı'nda taşınmazın niteliği, imar durumu gibi değerini etkileyen tüm hususların açıklandığı, taşınmazın konut alanında bulunduğunun belirtildiği, turizm yatırımları olan bir şirket olduğundan taşınmazı da bu alanda yatırım yapmak amacıyla satın almak istenildiği, ihalenin üzerinde kaldığı, ancak imar planına karşı açılan davalarda verilen kararlar sonucunda söz konusu alanın plansız yer haline geldiği, imar durumunun turizm yatırımı yapmaya uygun olması değerlendirilerek ihalede yüksek bir bedel teklifinde bulunulduğu, ancak sözleşme imzalanarak devir gerçekleşmeden önce imar planına karşı açılan davada imar planlarının esastan iptaline karar verildiği, yargı kararı gereği imar planının aynı nitelikte yeniden yapılmasının imkansız hale geldiği, bu durumun ihale koşullarında esaslı bir değişiklik oluşturduğu ve tamamen kendisi dışında gerçekleşen bu hukuki duruma katlanmasının beklenemeyeceği, idari işlemlerin hukuka uygunluk karinesinden yararlandığı, ihaleye mevcut imar planları hukuka uygun kabul
 edilerek teklif verildiği, davanın varlığından haberdar olunmasının kesinlikle bu davaların sonucunda ortaya çıkacak olumsuz sonuçların kabul edileceği anlamına gelmediği, aksine davaya müdahil olunmasının imar durumunun korunmasına yönelik çaba gösterilmesi ve taşınmazı satın alma konusundaki irade ve iyi niyeti gösterdiği, ayrıca davalı idarece şartnameye, imar planlarına karşı açılmış/açılacak davaların hukuki sonuçlarının kendilerini bağlamayacağına dair bir hüküm ekleyebilecek olduğu, hiçbir basiretli tacirin imar durumunun olumsuz şekilde sonuçlanacağını bile bile teklif vermeyeceği, hayatın olağan akışına aykırı olduğu, elbette davanın lehe sonuçlanacağına bir garanti verilemeyeceği, ancak olumsuz sonuçlanan bir davanın sonuçlarının da görmezden gelinemeyeceği, ihalenin iptal edilerek yeni koşullara ve taşınmazın yeni imar durumuna göre tekrarlanması gerekirken, sözleşme imzalamaya zorlanmasının haklı bir yasal dayanağı ve nedeni olmadığı, haksız şekilde bir yaptırıma maruz kaldığı, kamu yararı bulunmadığı ileri sürülmektedir.
 
@@ -189,6 +205,8 @@ K:... sayılı iptal kararının da Danıştay Altıncı Dairesi tarafından 11/
 
 ## Danıştay 6. D. 2021/7795 E., 2024/4745 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1088209400)
+
 Kararın, dava konusu taşınmazdan geçen yolun kaldırılarak planlamanın düzeltilmesi istemiyle yapılan başvurunun reddine yönelik ... tarih ve E:... sayılı Trabzon Büyükşehir Belediye Başkanlığı İmar ve Şehircilik Dairesi Başkanlığı işlemine ilişkin kısmına gelince; 3194 sayılı İmar Kanununda, imar planlarının ve değişikliklerinin yapılmasına, yürürlüğe girmesine, itirazlara ve onaylanmış planlarda değişiklik yapılması istemiyle yapılan başvurulara ilişkin değerlendirmenin belediye meclisince yapılacağı kurala bağlanmış olup, davacının imar plan değişikliği isteminin belediye meclisi tarafından görüşülüp karara bağlanması gerekirken, söz konusu istemin belediye meclisine sunulmaksızın Trabzon Büyükşehir Belediye Başkanlığı İmar ve Şehircilik Dairesi Başkanlığınca reddedilmesinde yetki yönünden hukuka uygunluk, davanın bu kısmının da reddi yolundaki İdare Mahkemesi kararında hukuki isabet görülmediği sonucuna ulaşıldığından davacının istinaf başvurusunun kabulüne, ... İdare Mahkemesi'nce verilen istinaf başvurusuna konu .. günlü, E:..., K:... sayılı kararın kaldırılmasına, dava konusu işlemlerin iptaline, karar verilmiştir.
 
 …
@@ -196,6 +214,8 @@ Kararın, dava konusu taşınmazdan geçen yolun kaldırılarak planlamanın dü
 Davanın reddine dair Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile anılan kararının kaldırılarak yukarıda özetlenen gerekçeyle dava konusu işlemlerin iptali yolundaki temyize konu ... Bölge İdare Mahkemesi .... İdari Dava Dairesinin ... tarih ve E:... K:...sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2021/9449 E., 2024/4382 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1091375100)
 
 …
 
@@ -213,6 +233,8 @@ Bu nedenle, dava konusu 1/1000 ölçekli uygulama imar planının ve parselasyon
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarihli ve E:...
 
 ## Danıştay 6. D. 2024/2115 E., 2024/3639 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1086695800)
 
 Davanın reddi yolundaki İdare Mahkemesi kararının bozulmasına ilişkin Danıştay Altıncı Dairesinin 22/04/2009 tarihli, E:2008/11977, K:2009/4536 sayılı kararına uyularak, dava konusu işlemin iptali yolunda verilen .... İdare Mahkemesinin ... tarihli, E:..., K:... sayılı kararının bozulmasına ilişkin Danıştay Altıncı Dairesinin 22/10/2013 tarihli, E:2012/3684, K:2013/6002 sayılı kararına uyularak davanın reddi yolunda .... İdare Mahkemesince verilen ... tarihli, E:..., K:... sayılı kararın, Danıştay Altıncı Dairesinin 18/10/2017 tarihli, E:2016/10616, K:2017/7849 sayılı kararıyla onanması ve bu karara yönelik karar düzeltme isteminin Danıştay Altıncı Dairesinin 13/11/2018 tarih ve E:2018/2593, K:2018/9132 sayılı kararıyla reddine karar verilmesi üzerine davacı tarafından Anayasa Mahkemesine yapılan bireysel başvuru neticesinde, Anayasa Mahkemesince 10/11/2022 tarih ve 2019/1255 başvuru numaralı kararla davacının Anayasa'nın 35. maddesinde yer alan mülkiyet hakkının ihlal edildiğine ve ihlalin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere dosyanın Mahkemesine gönderilmesine karar verilmesi üzerine yeniden yapılan yargılama neticesinde ....
 İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda, kamulaştırma işleminin tesis edildiği tarihte 2942 sayılı Kanunun 6. maddesi gereğince zorunlu kılınan kamu yararı kararının veya uygulama imar planının bulunmadığı, dolayısıyla anılan işlemin hukuki dayanaktan yoksun olduğu ve bu sebeple mevzuata ve hukuka aykırı şekilde tesis edildiği sonucuna ulaşılmıştır.
@@ -233,6 +255,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin …
 
 ## Danıştay 6. D. 2020/4753 E., 2024/3263 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1072529200)
+
 Davacı tarafından, idarenin yaptığı bir işlem nedeniyle müvekkilin mali külfete katlanmak suretiyle rapor hazırlatmasının Anayasanın ilgili maddelerine ve hak arama hürriyetine aykırı olduğu, davanın esasına girilerek bir karar verilmesi gerektiği ileri sürülmektedir.
 
 …
@@ -249,6 +273,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2020/10360 E., 2024/2888 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129175100)
+
 Arazi ve Arsa Düzenlemeleri Hakkında Yönetmeliğin …
 
 …
@@ -260,6 +286,8 @@ Danıştay Altıncı Dairesinin 28/11/2008 tarihli, E:2007/5904, K:2008/8408 say
 Arazi Ve Arsa Düzenlenmeleri Hakkında Yönetmeliğin 8.maddesi yönünden DAVANIN REDDİNE …
 
 ## Danıştay 6. D. 2020/7805 E., 2024/2851 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1070291400)
 
 …
 

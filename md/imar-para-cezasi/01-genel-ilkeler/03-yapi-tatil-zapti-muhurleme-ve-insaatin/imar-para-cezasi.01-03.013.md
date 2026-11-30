@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2021/3461 E., 2023/3483 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/991204600)
+
 İstanbul ili, Gaziosmanpaşa ilçesi, ...Mahallesi, ...ada, ...parsel sayılı taşınmaz üzerinde ruhsat ve eki projesine aykırı imalatlar yapıldığından bahisle, 3194 sayılı İmar Kanunu'nun 42. maddesinin ikinci fıkrası uyarınca davacıya yapı sahibi sıfatıyla 244.848,70-TL idari para cezasına verilmesine ilişkin ...tarih ve ...sayılı Gaziosmanpaşa Belediye Encümeni sayılı kararının iptali istenilmektedir.
 
 …
@@ -46,9 +48,13 @@ Dava konusu işlemin iptaline ilişkin Mahkeme kararına yönelik olarak yapıla
 
 ## Danıştay 6. D. 2023/1158 E., 2023/3158 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/987424800)
+
 Bakılan davanın, İstanbul İli, Bahçelievler İlçesi, … Mahallesi, … Sokak, … ada, …parsel sayılı taşınmaz üzerinde bodrum + zemin + 1 normal kat için düzenlenen … tarih ve … sayılı Yapı Ruhsatına istinaden inşasına başlanan ve projesine aykırı olarak 2., 3., 4. ve çekme kat inşa edildiğinden bahisle … tarihli, … sayılı ve … tarihli, … sayılı yapı tatil tutanakları düzenlenen bodrum kat + zemin kat + 4 normal kat + çekme kattan ibaret toplam 7 katlı yapıda ruhsat alınmadan kolon ve kirişlerde güçlendirme yapıldığının … tarihli, … sayılı yapı tatil tutanağı ile tespit edildiğinden bahisle yapı sahibi sıfatıyla aralarında davacının da bulunduğu kat maliklerine 3194 sayılı İmar Kanununun 42. maddesi uyarınca 1.000,00-TL para cezası verilmesine ilişkin … tarihli, … sayılı Bahçelievler Belediye Encümeni kararının ve dayanağı … tarihli, … sayılı yapı tatil tutanağının iptali istemiyle açıldığı anlaşıldığından, bu uyuşmazlıkla ilgili bölge idare mahkemesi idari dava dairesince yapılan istinaf incelemesi neticesinde verilen kararın temyiz edilmesi, yukarıda anılan Kanun hükümleri kapsamında mümkün değildir.
 
 ## Danıştay İdare Dava Daireleri Kurulu 2022/3130 E., 2023/1499 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/997428100)
 
 Tekirdağ ili, Süleymanpaşa ilçesi, … Mahallesi, … ada, … parsel sayılı taşınmazda, ruhsatsız yapı yapıldığından bahisle, 3194 sayılı İmar Kanunu'nun 42. maddesi uyarınca idari para cezası verilmesine ilişkin Süleymanpaşa Belediye Encümeninin … tarih ve … sayılı kararı ile bu karar uyarınca düzenlenen 26/09/2018 tarihli ödeme emrinin iptali istenilmiştir.
 
@@ -96,6 +102,8 @@ Hukuka aykırı olup, açıklanan nedenle katılan vekilinin temyiz istemleri ye
 
 ## Yargıtay 12. CD 2025/9002 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191527100)
+
 30.03.2015 tarihli yapı tatil zaptı ile sanığın III. Derece doğal sit alanında bulunan yapıda izinsiz müdahalelerde bulunduğu tespit edilerek inşaatın mühürlendiği, 28.04.2015 tarihli tespitte de; mühre rağmen inşaata devam edildiğinin tespit edildiği, sanığın III. Derece doğal sit alanında izinsiz olarak zincirleme biçimde müdahalelerde bulunduğu, eyleminin inşai müdahale niteliğinde olduğunun sabit olduğu anlaşılan dosya kapsamında;
 
 2863 sayılı Kanun'un ek 4. Maddesindeki (Ek: 8/8/2011-KHK-648/51 md.) ; "Taşınır tabiat varlıkları hariç tabiat varlıkları, doğal sit alanları ve bunlara ilişkin koruma alanları ile ilgili olarak bu Kanunda öngörülen iş, işlem ve kararlar bakımından görevli ve yetkili bakanlık, Çevre ve Şehircilik Bakanlığıdır." şeklindeki düzenleme karşısında, doğal sit alanlarında yapılan müdahalelerin Çevre ve Şehircilik Bakanlığı ve buna bağlı Çevre ve Şehircilik İl Müdürlüklerinin sorumluluk alanında bulunduğu, Koruma Uygulama ve Denetim Bürolarının doğal sit alanlarında yetkili olmadığı, dosya kapsamında mevcut olan Muğla Büyükşehir Belediye Başkanlığı'nın 27.05.2016 tarihli yazısında da; doğal sit alanlarının Koruma Uygulama ve Denetim Bürolarının sorumluluk alanında kalmadığının belirtildiği gözetilmeksizin, sanığın 2863 sayılı Kanun'un 65/1-2.cümlesi uyarınca cezalandırılmasına karar verilmesi gerekirken, 65/4. Maddesi gereğince ceza tayini, …
@@ -105,6 +113,8 @@ Hukuka aykırı olup, açıklanan nedenle katılan vekilinin temyiz istemleri ye
 Kanuna aykırı olup, katılan vekilinin temyiz istemi yerinde görüldüğünden İzmir Bölge Adliye Mahkemesi 6. Ceza Dairesinin kararının 5271 sayılı CMK'nın 302/2. maddesi gereği, Tebliğname’ye aykırı olarak, oy birliğiyle BOZULMASINA …
 
 ## Yargıtay 3. HD 2025/2146 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1162474400)
 
 Davacı vekili; müvekkilinin davalı ile imzaladığı 02.12.2017 tarihli ve adi yazılı sözleşme ile büro niteliğinde bir taşınmazı davalıdan satın aldığını, davalının taşınmazı teslim etmekle birlikte mülkiyetini müvekkiline devretmediğini, sözleşmenin (7.2.) maddesine göre müvekkilinin taşınmaz üzerinde gerekli gördüğü şekilde tadilat ve dekorasyon işlemi yapma hakkı bulunduğunu, müvekkilinin bu hakkı kullanarak taşınmaz üzerinde tadilat ve harcama yaptığını, taşınmaz satış bedelini ödeyemediğinden davalının sözleşmenin (6.2) maddesi uyarınca sözleşmeyi feshettiğini ve ödenen bedelden 350.000,00 TL cezai şart bedelini keserek bakiye 277.570,00 TL'yi müvekkiline iade ettiğini, ancak sözleşme geçersiz olduğundan cezai şartın da geçersiz olduğunu ileri sürerek; müvekkili tarafından yapılan ödemelerin yasal faizi ile birlikte (şimdilik 10.000,00 TL) davalıdan tahsilini, yine müvekkili tarafından dava konusu büro niteliğindeki bağımsız bölüm için yapılan yenilemelerin tespiti ile belirlenecek bedelin davalıdan tahsiline karar verilmesini talep etmiş, ıslah dilekçesiyle talebini 350.000,00 TL davalı tarafından cezai şart olarak kesilen bedel ve kalan kısım tadilat ve dekorasyon için yaptığı
 harcamalar olmak üzere toplam 764.500,00 TL'ye yükseltmiştir.
@@ -123,6 +133,8 @@ Hal böyle olunca, İlk Derece Mahkemesince; dava konusu taşınmaza ilişkin il
 
 ## Yargıtay 12. CD 2025/1844 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1130621900)
+
 Yerel mahkemece ... Oteli'ne ilişkin imar kirliliğine neden olma eylemi ile ilgili olarak yapılan keşif ve bilirkişi incelemesinde, inşaat bilirkişisi tarafından düzenlenen 16.12.2019 tarihli rapor içeriğine göre; otelin çatıdaki inşaat alanının artırılması ve kullanım amacının değiştirilmesi, çatı altında ve bina izdüşüm alanı içerisinde olması nedeni ile yeni bir bina olarak değerlendirilemeyeceği, ilave yapı olarak değerlendirilmesi gerektiği, imar kirliliği suçunu oluşturmayacağı yönündeki mütalaasına yerel mahkemece değer izafe edilerek, sanığın üzerine atılı imar kirliliğine neden olma ve mühür bozma suçları yönünden beraatine karar verilmiştir.
 
 …
@@ -138,6 +150,8 @@ Hukuka aykırı olup, sanık müdafinin temyiz istemi yerinde görüldüğünden
 
 ## Yargıtay 4. CD 2025/1496 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1125790200)
+
 Sanık savunmaları, yapı tatil tutanağı, keşif, bilirkişi raporları, müzekkere cevapları ve tüm dosya kapsamına göre sanığın atılı suçu işlediğine,suçu işledikten sonra yargılama sürecinde gösterdiği pişmanlık dolayısıyla tekrar suç işlemeyeceği konusunda kanaat oluşmadığı, Yargıtay Ceza Genel Kurulu'nun 2014/567 Esas, 2015/11 Karar sayılı kararında da belirttiği üzere suçun niteliği gereği sanık hakkındaki hükmün açıklanmasının geri bırakılmasına yer olmadığı nedenleriyle, hakkında 5237 sayılı Kanun'un 51. ile 5271 sayılı Kanun'un 231. maddelerinin uygulanmaması yönünde Mahkemenin takdir ve gerekçesinde hukuka aykırılık bulunmadığı anlaşılmıştır.
 
 Sanığa yükletilen imar kirliliğine neden olma eylemiyle ulaşılan çözümü haklı kılıcı zorunlu öğelerinin ve bu eylemin sanık tarafından işlendiğinin Kanun'a uygun olarak yürütülen duruşma sonucu saptandığı, bütün kanıtlarla aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde ve eksiksiz sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, …
@@ -147,6 +161,8 @@ Sanığa yükletilen imar kirliliğine neden olma eylemiyle ulaşılan çözüm�
 Gerekçe bölümünde açıklanan nedenle Yerel Mahkemenin kararına yönelik sanık müdafiinin temyiz isteği yerinde görüldüğünden hükmün, 1412 sayılı Kanun'un 321. maddesi gereği BOZULMASINA …
 
 ## Yargıtay 12. CD 2025/641 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129978600)
 
 İlk derece mahkemesince sanığın 2863 sayılı Kanuna aykırılık suçundan, 2863 sayılı Kanun 65/1, TCK'nın 62, 53 ve 51. maddeleri uyarınca 1 yıl 8 ay hapis 80 TL adli para cezası ile cezlandırılmasına karar verilmiş, katılan vekilinin istinaf başvurusunun kabulü ile 5271 sayılı CMK'nın 280/1-g bendi uyarınca duruşmalı yapılan inceleme neticesinde aynı Kanun’un 280/2. fıkrası uyarınca İlk Derece Mahkemesi kararının kaldırılması ile sanığın 2863 sayılı Kanun 65/1, TCK'nın 62, 53 ve 51. maddeleri uyarınca 2 yıl 1 ay hapis 100 TL adli para cezası ile mahkumiyetine karar verilmiş, Yargıtay Cumhuriyet Başsavcılığınca tanzim olunan temyiz isteminin esastan reddi ile hükmün onanması görüşünü içerir tebliğname ile dava dosyası Daireye tevdii edilmiştir.
 
@@ -160,6 +176,8 @@ Hukuka aykırı olup, sanık müdafinin temyiz istemi yerinde görüldüğünden
 
 ## Yargıtay 4. CD 2024/9271 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1070481600)
+
 Yapı tatil zaptı, inşai faaliyetin bina niteliğinde olduğu ve 2018 yılında yapıldığı yönündeki bilirkişi raporu, fotoğraflar, alınan beyanlar ile tüm dosya kapsamı birlikte değerlendirildiğinde, bina niteliğindeki inşai faaliyetin 2018 yılında tamamlanmış olduğunun anlaşılması karşısında, sanığın atılı suçtan cezalandırılması yönündeki Mahkemenin inanç ve takdirinde hukuka aykırılık görülmemiş, temyiz istemine de itibar edilmemiştir.
 
 Sanığa yükletilen imar kirliliğine neden olma eylemiyle ulaşılan çözümü haklı kılıcı zorunlu öğelerin ve bu eylemin sanık tarafından işlendiğinin Kanuna uygun olarak yürütülen duruşma sonucu saptandığı, bütün kanıtlarla aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde ve eksiksiz sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, …
@@ -169,6 +187,8 @@ Sanığa yükletilen imar kirliliğine neden olma eylemiyle ulaşılan çözüm�
 Gerekçe bölümünde açıklanan nedenle Bölge Adliye Mahkemesinin kararında sanık tarafından öne sürülen temyiz sebepleri ve 5271 sayılı Kanun'un 289 uncu maddesinin birinci fıkrası ile sınırlı olarak yapılan temyiz incelemesi sonucunda hukuka aykırılık görülmediğinden 5271 sayılı Kanun'un 302 nci maddesinin birinci fıkrası gereği, Tebliğname'ye uygun olarak, oy birliğiyle TEMYİZ İSTEMİNİN ESASTAN REDDİ İLE HÜKMÜN ONANMASINA …
 
 ## Yargıtay 4. CD 2024/9265 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1070495500)
 
 Yapı tatil zaptı, bilirkişi raporları, fotoğraflar, alınan beyanlar ile tüm dosya kapsamı birlikte değerlendirildiğinde, suça konu edilen teras kapatma biçimindeki eylemin, 3194 sayılı Kanun'un 5 inci maddesi kapsamında bina niteliğinde olduğunun anlaşılması karşısında, sanığın atılı suçtan cezalandırılması yönündeki Mahkemenin inanç ve takdirinde hukuka aykırılık görülmemiş, yerinde görülmeyen temyiz istemine itibar edilmemiştir.
 
@@ -180,6 +200,8 @@ Gerekçe bölümünde açıklanan nedenle Bölge Adliye Mahkemesinin kararında 
 
 ## Yargıtay 4. CD 2024/9263 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1070474900)
+
 Yapı tatil zaptı, alınan bilirkişi raporu, dosyadaki fotoğraflar ile tüm dosya kapsamı birlikte değerlendirildiğinde, sanık tarafından gerçekleştirilen inşai faaliyetin 3194 sayılı İmar Kanunu'nun 5 inci maddesinde belirtilen bina vasfında olduğunun anlaşılması karşısında, sanığın atılı suçtan cezalandırılması yönündeki Mahkemenin inanç ve takdirinde hukuka aykırılık görülmemiş, temyiz istemine itibar edilmemiştir.
 
 Sanığa yükletilen imar kirliliğine neden olma eylemiyle ulaşılan çözümü haklı kılıcı zorunlu öğelerin ve bu eylemin sanık tarafından işlendiğinin Kanuna uygun olarak yürütülen duruşma sonucu saptandığı, bütün kanıtlarla aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde ve eksiksiz sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, …
@@ -189,6 +211,8 @@ Sanığa yükletilen imar kirliliğine neden olma eylemiyle ulaşılan çözüm�
 Gerekçe bölümünde açıklanan nedenle Bölge Adliye Mahkemesinin kararında sanık müdafii tarafından öne sürülen temyiz sebepleri ve 5271 sayılı Kanun'un 289 uncu maddesinin birinci fıkrası ile sınırlı olarak yapılan temyiz incelemesi sonucunda hukuka aykırılık görülmediğinden 5271 sayılı Kanun'un 302 nci maddesinin birinci fıkrası gereği, Tebliğname'ye uygun olarak, oy birliğiyle TEMYİZ İSTEMİNİN ESASTAN REDDİ İLE HÜKMÜN ONANMASINA …
 
 ## Yargıtay 4. CD 2024/9035 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1066574800)
 
 08.04.2015 ve 08.05.2015 tarihli yapı tatil tutanağı ile kovuşturma aşamasında alınan 06.09.2021 havale tarihli teknik bilirkişi raporu ve ekindeki fotoğraftan anlaşılacağı üzere, yapının mevcut durumu itibarıyla taşıyıcı sisteminin (kolonlarının) betonarme (prefabrik) olarak imal edildiği, etrafının duvarlarla çevrili olduğu, çatısının çelik konstükrsiyon ile kapatıldığı, kapı pencere ve imalatların bitirildiği, tarımsal depo olarak kullanıldığı ve kalıcı amaçlı olarak tasarlandığı, 3194 sayılı İmar Kanunu'nun (3194 sayılı Kanun) 5 inci maddesine göre bina niteliğinde olduğu gözetilerek sanığın mahkumiyetine ilişkin değerlendirmenin yerinde olduğu, …
 
@@ -200,6 +224,8 @@ Gerekçe bölümünde açıklanan nedenlerle Yerel Mahkemenin kararında sanık 
 
 ## Yargıtay 4. CD 2024/7929 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1061449900)
+
 Sanık hakkında, suça konu yer ile ilgili olarak tanzim edilen 13.04.2014 tarihli yapı tatil zaptı uyarınca 16.05.2014 tarihinde düzenlenen iddianame ile dava açıldıktan sonra, aynı yer ile ilgili olarak işbu davaya konu 16.06.2015 tarihli yapı tatil tutanağı uyarınca 21.10.2015 tarihli iddianame düzenlendiği, ikinci tutanaktaki inşaatın ilk iddianame düzenlendikten sonra yapıldığının ve bu suretle hukuki kesintinin gerçekleştiğinin belirlenmesi karşısında, yargılamaya konu eylemin ayrı bir suç oluşturduğu gözetilmemiş, sanık hakkında mahsup hükümleri uygulanırken netice ceza olan adli para cezasından indirim yapılması gerekirken hapis cezası üzerinden indirim yapılmış ve tekerrüre esas sabıkası bulunan sanık hakkında 5237 sayılı Kanun'un 58 inci maddesi uygulanmamış ise de aleyhe temyiz olmadığından bozma yapılamayacağı, …
 
 …
@@ -207,6 +233,8 @@ Sanık hakkında, suça konu yer ile ilgili olarak tanzim edilen 13.04.2014 tari
 Gerekçe bölümünde açıklanan nedenlerle Yerel Mahkemenin kararında sanık müdafii tarafından öne sürülen temyiz sebepleri ve dikkate alınan sair hususlar yönünden herhangi bir hukuka aykırılık görülmediğinden temyiz sebeplerinin reddiyle HÜKMÜN, Tebliğname'ye aykırı olarak, oy birliğiyle ONANMASINA …
 
 ## Yargıtay 4. CD 2024/7739 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1059689600)
 
 Denizli Cumhuriyet Başsavcılığının 25.07.2018 tarihli 2018/8389 Esas numaralı iddianamesi içeriğine göre sanık hakkında tanzim olunan 07.06.2018 ve 28.06.2018 tarihli yapı tatil tutanaklarında tespit edilen aykırılıklar nedeniyle imar kirliliğine neden olma suçundan kamu davası açılmış olup sanığın 07.06.2018 tarihli yapı tatil tutanağına konu eylemi edeniyle ayrıca Denizli Cumhuriyet Başsavcılığının 02.01.2019 tarihli 2019/79 Esas numaralı iddianamesi ile açılan kamu davasında Denizli 13. Asliye Ceza Mahkemesinin 2019/234 Esas, 2019/309 Karar sayılı 17.07.2019 tarihli kararıyla aynı eyleme ilişkin temyiz incelemesine konu olan dosyada karar verildiğinden davanın reddi kararı verildiği ve bu karar 04.09.2019 tarihinde kesinleştiğinden; sanık hakkında 07.06.2018 ve 28.06.2018 tarihli imar kirliliğine neden olma eylemleri nedeniyle, 5237 sayılı Kanun'un 43 üncü maddesinin birinci fıkrasının uygulanması gerektiği gözetilmemiş ise de, aleyhe temyiz olmadığından bozma yapılamayacağı, …
 
@@ -216,6 +244,8 @@ Gerekçe bölümünde açıklanan nedenlerle Antalya Bölge Adliye Mahkemesi 9. 
 
 ## Yargıtay 4. CD 2024/7645 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1059584400)
+
 Sanık savunması, yapı tatil zaptı, bilirkişi raporu, dosya içerisindeki yapı kayıt belgesi ile bu yapı kayıt belgesinin yapı tatil tutanağında belirtilen toplam alanı kapsadığına ilişkin ...'nün 29.05.2019 tarihli yazı içeriği ve tüm dosya kapsamı karşısında; sanık hakkında düşme kararı verilmesine ve sanık lehine vekalet ücreti tayin edilmemesine ilişkin Mahkemenin takdir ve gerekçesinde hukuka aykırılık görülmemiştir.
 
 …
@@ -223,6 +253,8 @@ Sanık savunması, yapı tatil zaptı, bilirkişi raporu, dosya içerisindeki ya
 Gerekçe bölümünde açıklanan nedenlerle Bölge Adliye Mahkemesi Ceza Dairesi kararında sanık müdafii tarafından öne sürülen temyiz sebepleri ve 5271 sayılı Kanun'un 289 uncu maddesinin birinci fıkrası ile sair nedenler yönünden yapılan temyiz incelemesi sonucunda hukuka aykırılık görülmediğinden, 5271 sayılı Kanun'un 302 nci maddesinin birinci fıkrası gereği, Tebliğname'ye aykırı olarak, oy birliğiyle TEMYİZ İSTEMİNİN ESASTAN REDDİ İLE HÜKMÜN ONANMASINA …
 
 ## Yargıtay 4. CD 2024/7630 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1059576900)
 
 Sanık savunması, yapı tatil tutanağı, fotoğraf, keşif, bilirkişi raporu, ilgili belediyenin ve Çevre ve Şehircilik İl Müdürlüğünün yazıları ile tüm dosya kapsamından; suçun sübuta erdiğinin kabulü ile sanığın mahkumiyeti yönündeki Mahkemenin inanç ve takdirinin yerinde olduğu, 5271 sayılı Kanun'un 231 inci maddesinin uygulanmasına yer olmadığına dair kanaat ve gerekçenin yerinde olduğu anlaşılmakla, sanık müdafiinin temyiz sebepleri yerinde görülmemiştir.
 

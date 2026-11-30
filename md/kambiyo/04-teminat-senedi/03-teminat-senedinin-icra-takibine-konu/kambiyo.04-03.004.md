@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 12. HD 2006/4954 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/74773800)
+
 Alacaklı tarafından borçlu hakkında kambiyo senetlerine mahsus yolla başlatılan icra takibi sonucu borçlunun icra mahkemesine başvurusu, yapılan takipte kendisine gönderilen ödeme emri tebligatının usulüne uygun olarak yapılmadığını ve takip konusu senedin de teminat senedi olduğunu öne sürerek takibin iptaline karar verilmesini istediği anlaşılmaktadır. Mahkemece borçlunun usulsüz tebligat konusunda şikayeti hakkında herhangi bir inceleme yapılmadan öne sürdüğü teminat iddiası yönünden tahkikat yaparak ve bu iddianın da genel mahkemenin görevine girdiğinden bahisle görevsizlik kararı verildiği görülmektedir. Anılan konuda mahkemece itirazın sabit görülmemesi halinde İİK.nun 169/a maddesi uyarınca borçlunun isteminin reddine karar verilmesi gerekirken işin yargılamayı zorunlu kıldığından bahisle yazılı şekilde görevsizlik kararı yönünde hüküm kurulması isabetsizdir.
 
 SONUÇ :Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK.366. ve HUMK.428. maddeleri uyarınca (BOZULMASINA)
@@ -44,6 +46,8 @@ Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 
 
 ## Kayseri BAM 6. HD 2026/549 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199327900)
+
 İlk derece mahkemesi tarafından yapılan yargılama sonucunda "...Somut olay değerlendirildiğinde: davacı, kambiyo senedinden dolayı borçlu olmadığının tespitini istediğine göre, konunun hem kambiyo hem de ispat hukuku açısından ele alınıp, değerlendirilmesi gerekir. Somut olayda, davacı borçlu, emre yazılı bonodalarda yer alan imzasını inkâr etmiş değildir. Senet sebepten mücerret olmakla, davacının ileri sürdüğü iddiaların varlığını yazılı delille ispat yükü altında olduğunun kabulü gereklidir. Davalı tarafından davacı aleyhine bonoya dayanılarak takip yapılmış, davacı takibe konu edilen senedin teminat senedi olduğuna dayanmış ve borcu bulunmadığını ileri sürerek eldeki davayı açmıştır. Davacı bedelsizlik iddiasını HMK'nun 200 ve 201. maddesi hükümleri uyarınca kesin delille (yazılı delille) ispatlaması gerektiğinden davacı tarafça ispat edilemediği, dava dilekçesinde yemine dayanmadığı anlaşılmakla ispat edilemeyen asıl ve birleşen davanın reddine karar vermek gerekmiştir.
 
 …
@@ -51,6 +55,8 @@ Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 
 Davacılar vekili ile davalı vekilinin istinaf başvurularının HMK'nın 353/1-a,6 maddesi uyarınca KABULÜ ile; Kayseri 1. Asliye Ticaret Mahkemesi'nin 16/09/2025 tarih ve 2023/658 Esas ve 2025/783 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 44. HD 2025/1357 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182804600)
 
 Davalı vekili cevap dilekçesinde özetle; takibe konu senedin davacının iddia ettiği gibi teminat senedi niteliğinde olmadığını, senedin davalı faktoring şirketine 20/03/2018 tarihli faktoring sözleşmesi ile doğan borca karşılık olarak davacılar tarafından verildiğini, bir senedin teminat senedi olduğunun açıkça senet metninde belirtilmesi ya da teminat senedine konu sözleşmede teminat senedi olduğunun belirlenebilmesi gerektiğini, senet incelendiğinde ne senet metninde bir ibarenin ne de davacının delilleri arasında senede atıf yapılan bir sözleşmenin bulunmadığının görüldüğünü, bu nedenle takibe dayanak senedin teminat senedi olmayıp kambiyo vasfına haiz olduğunu, Yargıtayın yerleşik içtihatları ve görüşüne göre bir senedin teminat vasfını taşıyabilmesi için senet üzerine neden teminat verildiğinin ayrıntılı olarak belirtileceği ya da ayrı bir belge ile söz konusu senedin teminat senedi olduğunun belirlenmesi gerektiğini, aksi halde senedin teminat senedi vasfını taşımayacağı ve bono niteliğinde olup kambiyo senetlerine özgü haciz yoluyla takip konusu edilebileceğini, senedin teminat olarak verildiğini ve aynı şekilde boş olarak verilip sonradan doldurulduğu iddiasını ispat yükü
 davacılar üzerinde olup davacı yanca senedin teminat olarak verildiğine ve sonradan doldurulduğuna ilişkin kanıt olarak hiçbir yazılı belge sunulmadığını, taraflarınca İstanbul 9.İcra Müdürlüğünün ... esas sayılı dosyası ile davacılar aleyhine senetten kaynaklı olarak icra takibi başlatıldığını ve borçlular hakkında icrai işlemler yapıldığını, ancak açılan takip sonucu davalının alacağının tahsil edilemediğini, bunun üzerine vadesi gelen çek için İstanbul 9.İcra Müdürlüğünün ... esas sayılı dosyası ile çek keşidecisine ve cirantalara karşı İstanbul 9.İcra Müdürlüğünün ... esas sayılı dosyası ile tahsilde tekerrür olmamak kaydıyla icra takibi başlatılarak takiplerin birbirinden bağımsız olmadığının açıklandığını, davacı tarafın derdestlik itirazında bulunmasının kötü niyetle itiraz ettiğinin göstergesi olduğunu, tahsilde tekerrür olmamak kaydıyla birden fazla takip yapılabilmesinde de usul ve yasaya aykırı bir durum bulunmadığını, faktoring şirketlerinin de bankalar gibi Türkiye Bankalar Birliği altındaki risk merkezi tarafından üyeleriyle paylaşılan karşılıksız çek bilgileri, kredi limit, risk ya da temerrüte uğramış alacaklar ve bunun gibi finansal bilgilere ulaşma hakkına sahip
@@ -73,6 +79,8 @@ Noterliği'nin düzenlenen 06/07/2018 tarih ... yev.nolu ihtarnamesi ile hesabı
 
 ## İstanbul BAM 16. HD 2025/1331 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175729900)
+
 Somut olayda; takibe konu bonoda davacının keşideci, lehtarın ... olduğu, bononun lehtarın cirosu ile takip yapan davalı alacaklıya geçtiği, cirolarda tarih bulunmadığı, bononun ön ve arka yüzünde teminat senedi olduğuna, ciro edilemeyeceğine ve temlik cirosu yapıldığına ilişkin kaydın bulunmadığı, davacının da bononun protestodan sonra davalı/alacaklıya ciro edildiğini İİK'nın 169/a maddesinde sayılan belgelerden biri ile ispatlayamadığı, bankadan gelen cevabın bu nitelikte bir belge olmadığı, bu nedenler ile ilk derece Mahkemesince davacının davalı alacaklı aleyhine açtığı davanın reddine karar verilmesi gerekirken banka cevabi yazısı gerekçe gösterilerek davanın kabulüne karar verilmesi isabetsiz olduğundan, davalının istinaf isteminin kabulüne, mahkeme kararının kaldırılmasına, davanın reddine ve koşulları oluşmadığından davalının tazminat talebinin reddine..." karar verilmiştir. UYAP üzerinden yapılan incelemede Yargıtay 12. HD'nin 13/09/2022 tarihli, 2022/1536 Esas, 2022/8714 Karar sayılı kararı ile onanarak kesinleştiği tespit edilmiştir.
 
 …
@@ -80,6 +88,8 @@ Somut olayda; takibe konu bonoda davacının keşideci, lehtarın ... olduğu, b
 1-6100 sayılı HMK.'nın 353/1-b-1 maddesi gereğince davacı vekilinin yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2025/1160 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178549600)
 
 Davalı ... vekili cevap dilekçesinde özetle; müvekkili, davalı şirketin ortaklarının aynı zamanda icra takibine konu senedin lehdarı ... inş. Mimarlık Müh, San. ve Tic.
 
@@ -97,6 +107,8 @@ Asıl ve birleşen davada davalılar vekilinin istinaf başvurusunun HMK'nın 35
 
 ## İstanbul BAM 3. HD 2025/991 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1132324800)
+
 Maddesi menfi tespit davalarında ihtiyati tedbir ile ilgili özel düzenleme olup davanın takipten önce veya sonra açılması, verilecek tedbirin şekli yönünden değişikliğe yol açmaktadır.Buna göre, davacı senedin teminat amaçlı olarak verildiğini ileri sürerek 25/12/2023 tarihinde eldeki davayı açmış, icra takibi ise 17.10.2024 tarihinde başlatılmış, kambiyo senetlerine (çek, poliçe ve emre muharrer senet) özgü haciz yolu ile yapılacak takipte ödeme emrinin davacı-borçluya tebliğe çıkarılmıştır.Somut olayda, davacı takibe konu senedin illiyetten mücerret olmaması ve teminat senedi olması nedeniyle hükümsüzlüğünün ve bedelsizliğinin tespitine verilmesini talep ettiği, davanın takipten önce açıldığı, anlaşılmasına göre davacının tedbir talebinin kabulüyle, senede dayalı olarak takip açılması ve takip başlatılmış ise takibin dava sonunda dek durdurulmasına karar vermek gerekmiştir, denilerek, "Davacının tedbir talebinin kabulüyle İİK'nın 72/2 maddesi gereğince takibin davadan sonra başlatıldığı anlaşılmakla takibin teminat karşılığı durdurulmasına,Davaya konu edilen senet bedelinin %15 i oranında nakdi yada kesin ve süresiz banka teminat mektubunun davacı tarafça tebliğden itibaren 1
 hafta içerisinde yatırılmasına, Teminat yatırıldığında icra müdürlüğüne yazı yazılmasına" karar verilmiş,Daha sonra da göreve ilişkin olarak yapılan inceleme sonunda 2024/2856 E. 2024/3427 K. Nolu 12.12.2024 tarihli ilam ile; uyuşmazlığın çözümünde Ticaret Mahkemesi'nin görevli olduğu işaret edilerek mahkemenin kararının HMK 353/1-a- 6 maddesi gereğince kaldırılması yoluna gidilmiş dosya yeniden ilk derece mahkemesine gönderilmiştir.Davalı vekili ilk derece mahkemesine sunduğu 30.01.2025 tarihli dilekçesinde; İstanbul Bölge Adliye Mahkemesi 3. Hukuk Dairesi tarafından 2024/2856 sayılı dos- yada 06.12.2024 tarihli ara karar ile İstanbul Anadolu ... İcra Müdürlüğü'nün ... E. sayılı dosyası ile " ilgili teminat karşılığında takibin durdurulmasına" karar verildiğini, taraflarınca İstanbul Anadolu ... İcra Dairesi Müdürlüğü'nün dosyası kapsamında kambiyo senetlerine özgü haciz yolu ile takip yapıldığını, davacının bu takibe ilişkin borca itirazının İstanbul Anadolu 22.
 
@@ -106,6 +118,8 @@ taraflar arasındaki sözleşme kapsamında oluşacak her türlü sorun, SGK, ma
 
 ## İstanbul BAM 13. HD 2025/522 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1145642800)
+
 Şubesi'nin davacı ...'e devredilmesi karşılığında davacı ...'in keşideci, davacı ... ile dava dışı müteveffa ...'ün aval sıfatıyla imzaladıkları boş senedin teminat olarak davalıya verildiği, davalının 11/08/2016 tarihinde acentelik sözleşmesini feshettiği ve elinde bulundurduğu teminat senedini sonradan doldurduğu, akabinde takibe koyduğu, senedin düzenleme tarihinin dahi 12/08/2016 olduğu, oysa bonoda aval sıfatıyla imzası bulunan ...'ün 26/07/2016 tarihinde vefat ettiği, kambiyo takibine karşı İstanbul 3 İcra Hukuk Mahkemesi'nde de borca itiraz davası açıldığını ileri sürülerek, davalının rıza hilafına doldurduğu ve teminat senedi niteliğindeki 50.000,00-USD bedelli bonodan ötürü davalıya borçlu olunmadığının tespiti talep edilmiştir.Davalı tarafından, davacı ile 31/03/2014 tarihli acentelik sözleşmesi yapıldığı, bu sözleşmenin kasa açığı tespit edilmesi üzerine 12/08/2016 tarihinde davalı tarafından haklı nedenle feshedildiği, fesihten sonra kasa açığı nedeniyle ortaya çıkan davalı zararının karşılanması amacıyla takip dayanağı bononun davacı tarafından keşide edilerek davalıya verildiği, bononun teminat bonosu olmadığı, senedin düzenleme tarihinin sözleşme tarihinden sonra
 olduğu, davacıların senedin teminat senedi olduğu iddialarını yazılı delil ile kantlamaları gerektiği savunularak davanın reddi talep edilmiştir.Mahkemece taraf delilleri toplanarak davalı şirket defter ve kayıtları üzerinde mali bilirkişi incelemesi yaptırılmış, akabinde dava konusu bononun teminat bonosu olduğunun davacılar tarafından ispatlanamadığı, davalının bononun sözleşmeye aykırılık nedeniyle ortaya çıkan borcun ödenmesi amacıyla verildiğine yönelik savunması karşısında bu alacağın varlığı ve miktarının tespiti için yaptırılan bilirkişi incelemesi neticesinde davalının davacı ...'den takip tarihi itibariyle kendi defterlerine göre acentelik sözleşmesinden doğan 8.938,14-TL alacağı bulunduğu, başkaca alacağının mevcut olmadığı, davalının senedi elinde bulundurması ve fazlaya ilişkin haklarını saklı tutarak kısmi takip yapmış olması karşısında davacıların senedin tamamından ötürü borçlu olmadıklarının tespitini talep etmekte hukuki yararlarının bulunduğu gerekçeleriyle davanın kısmen kabulüne, davacıların takip dayanağı bonodan ötürü davalıya 8.938,14-TL'yi aşan kısım bakımından borçlu olmadıklarının tespitine karar verilmiş olup, dosya içeriği belgeler, davacı iddiası ile
 davalı savunmasına göre, tüm delillerin tartışılıp değerlendirildiği, fazlaya ilişkin haklar saklı tutularak takibe konulmuş bononun 8.938,14-TL'yi aşan kısmı bakımında bedelsiz olduğunun davalı istinafını da karşılar şekilde gerekçesi ile ortaya konulduğu, icra hukuk mahkemesindeki borca itiraz davasında verilen kararın, menfi tespit davası bakımından kesin hüküm teşkil etmeyeceği de gözetildiğinde, mahkemece davanın kısmen kabulüne dair verilen kararda usul ve yasaya aykırı bir yön bulunmadığı anlaşılmış, aksi yöndeki istinaf sebebi yerinde görülmemiştir.Davalı yanın vekalet ücretine yönelik istinaf sebebi değerlendirildiğinde, mahkeme gerekçesinde belirtildiği ve yukarıda icra dosyası kapsamı ile de ortaya konulduğu üzere, bononun fazlaya ilişkin haklar saklı tutulmak kaydıyla takibe konulduğu, cevap dilekçesinde dava konusu bonodan ötürü takibe konu edilen tutardan başka bir alacağın mevcut olmadığı yönünde açıklama yapılmamış olduğu, aksine yalnızca bononun teminat bonosu olmadığı ve borcun ifası uğruna verildiğinin savunulduğu, davacıların 01/10/2018 dava tarihi itibariyle zamanaşımı süresi dolmamış ve davalı elinde bulunan bononun tüm bedeli bakımından menfi tespit talep
@@ -114,6 +128,8 @@ etmekte hukuki yararlarının mevcut olduğu, nitekim netice-i talebin de bu yö
 HÜKÜM:Yukarıda açıklanan nedenlerle;1-Davalının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2024/1572 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1072765500)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 25/10/2023 tarih ve 2023/492 Esas - 2023/787 Karar sayılı kararında; "......Tüm dosya kapsamı birlikte değerlendirildiğinde; Dava; Davacılar aleyhine başlatılan .... sayılı icra dosyasındaki takibe esas teşkil eden bonodan dolayı borçlu olunmadığının tespitine yönelik menfi tespit davası ve icra dosyasından çekilen para ile makbuz karşılığı ödenen paranın tahsiline yönelik olarak açılan istirdat davasıdır.... esas sayılı dosyası incelendiğinde, takip tarihinin 08.10.2013 tarihi olduğu, 12.03.2013 keşide tarihli, 12.05.2013 vade tarihli 250.000 TL miktarlı bono sebep gösterilerek kambiyo senetlerine özgü haciz yoluyla takip yapıldığı, 150.000 TL asıl alacak üzerinden takibe geçildiği, iş bu bono nedeniyle aynı bonoya dayalı İstanbul 35.
 
@@ -127,6 +143,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle;1-Davalının istinaf başvurusunun 610
 HÜKÜM:Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İzmir BAM 14. HD 2024/1439 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1079876400)
 
 Davacı vekili tarafından verilen dava dilekçesinde özetle; Davalı tarafından İzmir 28. İcra Müdürlüğü'nün 2020/6176 Esas sayılı dosyasıyla müvekkili şirket aleyhine icra takibi başlatıldığını, takibin dayanağı olarak ...
 

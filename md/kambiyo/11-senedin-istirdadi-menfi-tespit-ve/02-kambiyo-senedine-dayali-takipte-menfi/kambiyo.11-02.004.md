@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 19. HD 2016/1941 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/211247800)
+
 Dava, davalı tarafından takibe konulan çekteki keşideci imzasının davacıya ait olmadığından bahisle çek ve bu çek yerine verilen bono nedeniyle borçlu olunmadığının tespiti ile bononun iptali ve davalıya yapılan ödemelerin tahsili istemine ilişkindir.
 
 Davalı vekili, davanın reddini istemiştir.
@@ -36,6 +38,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 3. HD 2015/18205 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/144734600)
+
 Davacı vekili dilekçesinde; müvekkilinin 13.07.2012 tarihli sözleşme ile davalıya ait konutu satın aldığını, 290.000 TL olan satış bedelinden 49.500 TL nin sözleşme ile davalıya ödendiğini, geriye kalan miktarın ise 30 gün içinde müvekkiline ait taşınmazların satılması ile ödeneceğinin kararlaştırıldığını, müvekkilinin bu nedenle 240.000 TL bedelli bonoyu düzenleyerek davalıya verdiğini, ancak müvekkiline ait taşınmazların satılamadığını, ayrıca sözleşmeye konu konutun tapuda davalı adına kayıtlı olmadığının tespit edildiğini ileri sürerek; ödenen 49.500 TL ile cezai şart olarak kararlaştırılan 50.000 TL'nin davalıdan tahsilini, ayrıca davalının elinde bulunan 240.000 TL bedelli bono nedeniyle müvekkilinin borçlu olmadığının tespiti ile bononun iptalini talep etmiştir.
 
 Davalı vekili cevap dilekçesinde; davacı tarafından müvekkiline verilen bononun üzerinde teminat senedi olarak verildiğinin yazılı olduğunu, bu haliyle bononun kıymetli evrak vasfında olmaması nedeniyle davacı tarafın menfi tespit davası açmakta hukuki bir menfaatinin olmadığını, ayrıca aslı dosyaya sunulan bononun davacı tarafa iade edilebileceğini, alacak istemi yönünden ise; sözleşmeden dönen tarafın davacı olduğunu, bu nedenle müvekkilinin 49.500 TL yi cezai şart olarak uhdesinde tuttuğunu savunarak; davanın reddini istemiştir.
@@ -49,6 +53,8 @@ Bu durumda, mahkemece; bonoya ilişkin menfi tespit isteminin konusuz kalması n
 SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın, yazılı şekilde hüküm tesisi isabetsiz, davacı tarafın temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 13. HD 2015/12729 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/182835300)
 
 Davacı, davalı ile yapılan sözlü anlaşmayla aralarındaki cari hesap ilişkisine dayalı olarak önce 4.000 TL bedelli ve daha sonra dava konusu olan 10.000 YTL bedelli teminat çeklerini verdiğini, davalının çekin diğer kısımlarını doldurarak bankaya ibraz ettiğini çekin karşılıksız çıkması nedeniyle açılan ceza davası sonucu mahkumiyet kararı verildiğini, ayrıca dava konusu çeki icra takibine koyduğunu, yapılan icra takibi sonucu evine üç kez haciz yapılarak ev eşyalarının satıldığını, aracına haciz konulduğunu, bu süreçte aile huzurunun bozulduğunu ve maddi sıkıntılar nedeniyle kredilerini ödeyemez hale geldiğini ve bankaların çek karnelerini geri talep ederek vadeli borçlarının derhal ödenmesinin talep edildiğini, iş ve ev telefonlarının kapandığını, ev kiralarını ödeyemediğini, bağkur borçlarını ödeyemediğini, işyerini kapatmak zorunda kaldığını ileri sürerek, 15.000 TL maddi ve 50.000 TL manevi tazminatın davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -66,6 +72,8 @@ Mahkemece tarafların sosyal ve ekonomik durumları, zararın miktarı, davacın
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacının sair temyiz itirazlarının reddine, 2. bentte açıklanan nedenlerle temyiz edilen hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2015/4871 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/126938500)
 
 Davacılar vekili, müvekkili şirket ile davalı K..
 
@@ -89,6 +97,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan kararın davacılar yarar
 
 ## Yargıtay 19. HD 2015/3939 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/196810000)
+
 Davacılar tarafından davalı aleyhine açılan menfi tespit davasının mahkemece yapılan yargılaması sonunda, davacıların iddialarını kanıtlayamadıkları gerekçesiyle davanın reddine dair verilen ilk kararın taraf vekillerince temyiz edilmesi üzerine Dairemizce yapılan temyiz incelemesi sonucunda, davacı yararına bozulduğu, davalı vekilinin temyiz itirazlarının ise bozma nedenine göre şimdilik incelenmesine yer olmadığına karar verildiği görülmüş, mahkemece Dairemiz bozma kararına uyularak yeniden yapılan yargılama sonucunda davacıların murisi ile davalının aynı evde resmi nikah olmaksızın karı koca hayatı yaşadıkları ve taraflar arasında herhangi bir ticari ilişki bulunmadığı hususu da gözetildiğinde davacıların davalıya dava konusu çekten dolayı borçlu olmadıkları kanaatine varıldığı gerekçesiyle davanın kabulüne karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
 
 Hükmüne uyulan Dairemiz bozma kararında özetle; “Davacıların iş bu menfi tespit davasında dava konusu çekte tahrifat iddiasına dayandıkları gibi, çekin veriliş nedeninin ahlaka ve adaba aykırı olduğu iddiasına da dayanıldığı, İİK'nın 72. maddesi uyarınca açılacak menfi tespit davalarında davacı tarafın birbiriyle çelişmemek kaydıyla birden fazla sebebe dayanabileceği, somut olayda, mahkemece davacıların çekte tahrifat iddiası yönünden Adli Tıp Kurumu ve Jandarma Kriminal Laboratuvarından alınan raporlarda, çekteki yazıyla miktar ve imzanın davacıların murisinin eli ürünü olduğunun saptanmış olmasından ve icra mahkemesi kararının kesin hüküm oluşturmayacak bulunması konusunda verilen karar yerinde ise de, davacı tarafın diğer iddiası olan dava konusu çekin ahlaka ve adaba aykırı verildiği iddiası üzerinde yeterince durulmadan ve karar yerinde tartışılmadan, keza bu yönde taraf delilleri toplanılmadan yazılı şekilde hüküm kurulmasının doğru görülmediği” belirtilmiştir.
@@ -99,6 +109,8 @@ SONUÇ: Hükmün temyiz eden davalı yararına BOZULMASINA …
 
 ## Yargıtay 12. HD 2015/1782 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/174062700)
+
 Alacaklının borçlu aleyhine bonoya dayalı olarak kambiyo senetlerine özgü haciz yolu ile takip başlattığı, takibin kesinleştiği, borçlunun Asliye Ticaret Mahkemesinde menfi tespit davası açtığı, bu mahkemeden alınan derkenar ile icra müdürlüğüne başvurup, sahtelik iddiasına dayanarak açılan menfi tespit davası nedeniyle icra takibinin HMK.nun 209. maddesi uyarınca durdurulması talebinde bulunduğu, bu talebin reddi üzerine icra mahkemesine şikayet yoluna başvurduğu, mahkemece şikayetin kabulü ile HMK.nun 209. maddesi uyarınca takibin şikayetçi borçlu yönünden durdurulmasına karar verildiği anlaşılmaktadır.
 
 …
@@ -106,6 +118,8 @@ Alacaklının borçlu aleyhine bonoya dayalı olarak kambiyo senetlerine özgü 
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 19. HD 2015/679 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/190783500)
 
 Davacı vekili, müvekkili aleyhine davalı yanca çeke dayalı olarak icra takibine girişildiğini, müvekkilinin çeki 25.06.2011 tarihli 6.000 TL bedelli olarak kendinden önceki ciranta olan dava dışı ... Şti'nden aldığını, daha sonradan sehven çekteki cirosunu iptal etmeyerek çeki anılan dava dışı şirkete iade ettiğini, dava dışı şirket tarafından da çekin keşideciye teslim edildiğini, bankaya ibraz edilmeden keşideciye iade edilen çekte keşideci tarafından çekin vade ve bedel kısmında tahrifat yapılarak 25.12.2011 tarihli 16.000 TL olarak tedavüle çıkartıldığını, iade edilen çekin yeniden tedavüle çıkartılması halinde cirantanın sorumluluğunun bulunmadığını ileri sürerek, çeke dayalı icra takibinden dolayı borçlu olmadığının tespitine ve %40 tazminata karar verilmesini talep ve dava etmiştir.
 
@@ -119,6 +133,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün temyiz eden davalı yararına 
 
 ## Yargıtay 12. HD 2014/28586 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/87912600)
+
 Takip dayanağı bononun, tanzim tarihi itibariyle uygulanması gereken 6762 sayılı TTK 'nun 688. maddesindeki unsurları tam olarak taşıması nedeniyle kambiyo senedi niteliğinde bulunduğu anlaşılmaktadır. Bu durumda, takip konusu bono yönünden, 6762 sayılı TTK 'nun 690. maddesi göndermesiyle aynı Kanun'un 661, 662 ve 663. maddelerinin uygulanması gerekir. TTK 'nun 661/l. maddesi gereğince, poliçeyi kabul eden muhataba (bonoyu düzenleyen keşideciye) karşı başlatılacak takiplerde zamanaşımı süresi vadeden itibaren üç yıldır.
 
 818 Sayılı Borçlar Kanunu’nun 133. maddesine göre daha özel nitelikte bulunan TTK'nun 662. maddesinde ise; zamanaşımının hangi sebeplerle kesileceği sınırlı bir şekilde açıklanmıştır. Bu sebeplerden birisi de dava açılmasıdır. TTK'nun 662. maddesinde belirtilen davadan anlaşılması gereken, alacaklı tarafından, kambiyo senetleri hukukuna ilişkin bir talep dolayısıyla yetkili mahkeme nezdinde açılmış bir eda davası olup, ayrıca borçlu tarafından açılacak davada, alacaklı durumundaki davalının itirazını def'i yolu ile ileri sürmesi halinde, açılan menfi tespit davasının da bu nedenle zamanaşımını keseceğinin kabulü gerekir. Nitekim Yargıtay HGK.nun 20.01.1996 tarih ve 1996/12-654 Esas, 1996/805 Karar sayılı kararı ile de aynı ilke kabul edilmiş olup, alacaklı durumundaki davalının itirazını def'i yolu ile ileri sürdüğü menfi tespit davası, zamanaşımını keser ve kararın kesinleşme tarihine kadar zamanaşımı işlemez.
@@ -129,6 +145,8 @@ SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yu
 
 ## Yargıtay 19. HD 2014/16057 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107503800)
+
 Mahkemece, toplanan delillere göre, davalıların adresi Eskişehir olup çeklerin keşide yerinin İskilip olduğu, davalı bankanın yetki itirazında seçimlik hakkını Eskişehir mahkemesinden yana kullandığı, bu durumda yetkili ve görevli mahkemenin Eskişehir Asliye Ticaret Mahkemesi olduğu gerekçesiyle mahkemenin yetkisizliğine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
 
 Dava çeke dayalı menfi tespit davası olup, dava tarihi itibariyle girişilmiş bir icra takibi bulunmamaktadır. İcra takibinden önce açılan menfi tespit davalarında yetkili mahkeme genel yetki kurallarına göre belirlenir. Dava konusu çekte ödeme yeri İskilip olduğuna göre İskilip mahkemeleri de yetkili bulunmaktadır. Her ne kadar yerel mahkemece yetki itirazında bulunanın seçimlik hakkından söz edilmiş ise de, bu hak davanın yetkisiz mahkemede açılması ve ortada birden fazla yetkili mahkeme bulunması hallerinde kullanılabilir. Oysa somut olayda dava yetkili mahkemelerden birinde yani ödeme yeri olan İskilip'teki Asliye Hukuk Mahkemesi'nde açılmıştır. Bu durumda yerel mahkemenin bu yöndeki gerekçesi somut olaya uygun düşmemektedir. O halde mahkemece yetki itirazının reddi ile işin esasına girilerek iddia ve savunma çerçevesinde deliller toplanıp hep birlikte değerlendirilerek sonucuna göre bir karar verilmesi gerekirken yanılgılı gerekçelerle yazılı şekilde karar verilmesi doğru görülmemiştir.
@@ -136,6 +154,8 @@ Dava çeke dayalı menfi tespit davası olup, dava tarihi itibariyle girişilmi�
 SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 6. HD 2014/12579 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/520229600)
 
 Davacılar vekili asıl ve birleşen davada; davalı ... ile müvekkili şirket arasında davalıya ait tesisin kiralanması konusunda 29.02.2012 başlangıç tarihli ve 10 yıl süreli sözleşme yapıldığını, sözleşmeyi diğer davacıların şahit ve kefil olarak imzaladıklarını, müvekkilinin kira sözleşmesi uyarınca 30.06.2012 tarihli 37.000 bedelli çek ve 15.05.2013 vade tarihli 40.000 TL bedelli senet düzenleyip davalıya verdiğini, ancak davalının kiralanan yeri müvekkiline teslim etmeden önce dava dışı ...’a kiralayarak sözleşmenin ifasını imkansız kıldığını, ifa imkanı kalmayan sözleşme uyarınca alınan çek ve senetlerin iadesi gerektiğini, davalının söz konusu çek ve senedi kötü niyetli olarak ... devir ve ciro ederek takibe koyduklarını belirterek sözleşmenin feshine, kira bedeli karşılığı davalıya verilen çek ve senedin iptaline, mecur için yapılan 500 TL harcamanın davalıdan tahsiline karar verilmesini istemiştir.
 
@@ -150,6 +170,8 @@ SONUÇ: Davacı vekilinin karar düzeltme isteğinin kabulü ile Dairemizin 30.0
 
 ## Yargıtay 7. HD 2014/9775 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/98060500)
+
 Davacı vekili, davacının 19/07/2007-29/10/2010 tarihleri arasında davalı şirkette tır şöförü olarak çalıştığını, davacı işe girerken boş senet imzalattığını, davacının davalı şirket tarafından işten çıkarıldığını alacakları ödenmeyen davacının alacakları ile senedin iadesi için dava açtığını boş olarak imzalanan senedin şirket müdürü Y.
 
 …
@@ -163,6 +185,8 @@ Davacının iddiası, senedin davalı şirkete teminat amaçlı olarak verildiğ
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2014/8957 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107044600)
 
 Dava, teminat olarak verildiği iddia olunan çek nedeniyle borçlu olunmadığının tespiti istemine ilişkindir.
 
@@ -184,6 +208,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA
 
 ## Yargıtay 23. HD 2014/8085 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/118663600)
+
 Davalı vekili, müvekkilinin bir süredir davacıya verdiği hizmetin bedellerini alamadığını, davacının müvekkiline verdiği 25.000,00 TL bedelli çekin karşılıksız kaldığını ve bu nedenle icra takibi başlattıklarını, davacının alacağın tahsilini geciktirmek amacıyla dava açtığını savunarak, davanın reddini istemiştir.
 
 Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve dosya kapsamına göre; taraflar arasında imzalanan 09.11.2011 tarihli grup sözleşmesi gereğince davacının davalıya 27.01.2012 tarihli çekle beraber dava konusu yapılmayan diğer 4 adet çeki verdiği, dava tarihinde yürürlükte bulunan BK'nın 182. maddesi uyarınca asıl olanın peşin satış olduğu, peşin satışta mal ve bedelinin aynı anda verildiği yönünde karine bulunduğu, çek ödeme vasıtası olduğundan satışın peşin yapıldığının kabulü gerektiği, aksini ispat yükünün davacı üzerinde olduğu, davacı, davalıdan 10.120,00 TL cari hesap alacağı ve davalının sözleşmeye aykırı hareket etmesinden dolayı 15.480,00 TL olmak üzere toplam 25.600,00 TL alacaklı olduğunu iddia etmiş ise de; davacının ihtilaflı döneme ilişkin ticari defterlerini ibraz etmediği, ayrıca davalının sözleşmeye aykırı davrandığı iddialarıyla ilgili olarak dosyaya bir delil ibraz etmediği, davacının iddialarını ispat edemediği gerekçesiyle, davanın reddine karar verilmiştir.
@@ -200,9 +226,13 @@ SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı vekilinin 
 
 ## Yargıtay 17. HD 2014/5670 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/404505900)
+
 Somut olayda davacı aleyhine bonodan kaynaklanan alacak nedeniyle yapılan ... takibinden dolayı borçlu olmadığının tespiti istenmektedir. Menfi tespit davasına konu alacak bonoya dayanmaktadır. 6102 sayılı Türk Ticaret Kanunu’nun 776 ve devam maddelerinde bono düzenlenmiştir. Anılan kanunun 3. maddesinde “Bu Kanunda düzenlenen hususlarla bir ticari işletmeyi ilgilendiren bütün işlem ve fiiller ticari işlerdendir.” hükmüne yer verilmiş, 4. maddesinde bu kanunda düzenlenen hususlardan doğan hukuk davalarının ticari dava sayıldığı belirtilmiştir. Yine aynı kanunun 5. maddesinde tüm ticari davalara Asliye Ticaret Mahkemesinde bakılacağı bildirilmiştir. Davanın Türk Ticaret Kanunu’nun 776 ve devam maddelerinde düzenlenen bonoya dayalı alacaktan kaynaklanmış olmasına göre uyuşmazlığın Asliye Ticaret Mahkemesi’nde görülüp sonuçlandırılması gerekmektedir.
 
 ## Yargıtay 19. HD 2014/2998 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/106856400)
 
 Mahkemece yapılan yargılama, toplanan deliller neticesinde çekteki imzanın davacı şirket yetkilisi D. F..'a ait olmadığı, sahtecilik iddiasının herkese karşı ileri sürülebileceği gerekçeleri ile asıl davanın kabulüne icra takibine konu lehdarı ....-Yön...
 
@@ -214,6 +244,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı U... Ltd. vekil
 
 ## Yargıtay 12. HD 2014/159 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/84313800)
+
 Buna göre, takip dayanağı bonoda senedi düzenleyen şikayetçi borçlu tarafından açılmış bir menfi tespit davası bulunmadığından ve 6102 sayılı TTK.nun 778/1-h (6762 sayılı TTK.nun 690.) maddesi göndermesi ile bonolar hakkında da uygulanması gereken aynı kanunun 749/1. (6762 sayılı TTK.nun 661/1.) maddesi gereğince üç yıllık zamanaşımı süresi içerisinde şikayetçi borçlu aleyhinde zamanaşımını kesecek nitelikte işlem yapılmadığından bu borçlu yönünden zamanaşımının gerçekleştiğinin kabulü gerekir.
 
 …
@@ -221,6 +253,8 @@ Buna göre, takip dayanağı bonoda senedi düzenleyen şikayetçi borçlu taraf
 SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2013/23890 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/52799200)
 
 Alacaklının 08/10/2010 tarihinde bonoya dayalı olarak kambiyo senetlerine mahsus haciz yoluyla takibe başlandığı, borçlunun teminat senedi iddiası ile icra mahkemesine başvurması sonucu Ankara 9. İcra Mahkemesinin 24/11/2011 tarih ve 2010/1109 E.- 2011/1087 K.sayılı kararı ile İİK.nun 170/a maddesi gereğince iş bu takibin iptaline karar verildiği, bu arada borçlu tarafından yine takip dayanağı senedin teminat amaçlı verildiği iddiası ile 09/11/2010 tarihinde açılan menfi tespit davasının Ankara Asliye Onbirinci Ticaret Mahkemesince 16/04/2012 tarih ve 2011/329 E.-2012/97 K.sayılı kararı ile reddine karar verildiği, kararın 31/10/2012 tarihinde kesinleştiği; menfi tespit davasının reddi üzerine alacaklı tarafından aynı senede dayalı olarak 14/05/2012 tarihinde yeniden kambiyo senetlerine mahsus haciz yoluyla takibe başlandığı görülmektedir.
 
@@ -232,11 +266,15 @@ SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yu
 
 ## Yargıtay 12. HD 2013/20489 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/53268700)
+
 Her ne kadar borçlu tarafından açılan menfi tesbit davası zamanaşımını keseceğinden mahkemenin aksi yöndeki gerekçesinde isabet yoksa da menfi tespit davası açılmadan önce yukarıda belirtilen tarihler arasında, çekin ibraz süresinin dolduğu tarih itibariyle uygulanması gereken TTK 726 maddesinde öngörülen altı aylık zamanaşımı süresi dolduğundan, mahkemenin icranın geri bırakılmasına dair kararı sonucu itibariyle doğru olup, kararın bu nedenle onanması gerekmiştir.
 
 SONUÇ : Alacaklının temyiz itirazlarının reddi ile sonucu doğru mahkeme kararının yukarıda yazılı nedenlerle İİK. 366 ve HUMK.’nun 438. maddeleri uyarınca (ONANMASINA)
 
 ## Yargıtay 19. HD 2013/6381 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/807680400)
 
 Davacı vekili, davalı ... A.Ş.'ye faktoring işlemlerinde kullanılmak üzere müvekkili tarafından hatır çeki olarak keşide edilen icra takibine konu 26.04.2011 keşide tarihli ve 120.000 TL. bedelli çekin, haricen öğrenildiğine göre ... A.Ş tarafından faktoring işlemi yapılması için ...'a verildiğini, çek ...'da iken davalı ...
 

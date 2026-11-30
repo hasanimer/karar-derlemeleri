@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2019/15641 E., 2023/9832 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047069200)
+
 …
 
 …. İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararda; 246 ada 4 parsel sayılı taşınmaza ilişkin olarak 23.07.2009 onay tarihli, 1/1000 ölçekli uygulama imar planı değişikliğinin hukuka aykırı olduğu gerekçesiyle ... İdare Mahkemesi'nin … tarih, E:…, K:
@@ -42,6 +44,8 @@ Davanın yukarıda özetlenen gerekçeyle kısmen kabulü, kısmen reddine iliş
 
 ## Danıştay 6. D. 2021/3361 E., 2023/7812 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1026524200)
+
 …
 
 … İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararda; davaya konu ruhsatsız inşaatın, bilirkişi raporunda belirtildiği üzere 3194 sayılı Kanunda belirtilen yapı tanımına uyan bir yapı olduğu, her ne kadar şantiye alanı içerisinde inşa edilmiş olsa da yapı ruhsatının olmadığı bir alanda inşa edilmiş olması ve yapı ruhsatının dava konusu yapıyı kapsamadığı, anılan yapıya ilişkin yapı ruhsatı bulunmadığı, yapı grubu/sınıfının ve alanın doğru bir şekilde hesap edildiği, ancak inşa edildiği alanın yapılaşmaya yasaklı bir alan olduğuna dair herhangi bir bilgi ve belge bulunmamasına rağmen bu artırım sebebinin uygulanamayacağı, 822.078,81-TL para cezası uygulanmasına yönelik işlemin 657.663,04-TL'lik kısmında hukuka aykırılık, 164.415,77 TL'lik kısmında ise hukuka uygunluk bulunmadığı sonucuna varılmıştır.
@@ -59,6 +63,8 @@ Uyuşmazlıkta; dava konusu taşınmazın bulunduğu alan, 04/10/2019 gün ve 30
 Davanın kısmen reddine, kısmen dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararının davanın reddine ilişkin kısmına yönelik olarak yapılan istinaf başvurusunun kabulüne …
 
 ## Danıştay 4. D. 2023/13934 E., 2023/7297 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1055588100)
 
 …
 
@@ -84,6 +90,8 @@ Temyize konu … Bölge İdare Mahkemesi … İdare Dava Dairesinin … tarih ve
 
 ## Danıştay 4. D. 2023/8233 E., 2023/6869 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1049443900)
+
 Isparta ili, ... Mahallesi ... Cad. No:... adresinde ... isimli işyerinde oto yıkama faaliyeti yürüten davacı tarafından, işyeri açma ve çalışma ruhsatı olmadan faaliyet gösterdiği gerekçesiyle 392,00 TL para cezası verilmesine ve ruhsat alıncaya kadar işyerinin mühürlemesine ilişkin Isparta Belediye Encümeninin ... tarih ve ... sayılı kararının iptali istenilmiştir.
 
 …
@@ -107,6 +115,8 @@ Temyize konu ...Bölge İdare Mahkemesi ... İdare Dava Dairesinin ...tarih ve E
 
 ## Danıştay 4. D. 2023/9273 E., 2023/6457 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1049157900)
+
 …
 
 ... İdare Mahkemesince verilen … tarih ve E:…, K: … sayılı kararda; davacı tarafından işletilen açık otoparka 03/06/2016 tarihli işyeri açma ve çalışma ruhsatının tanzim edildiği, 18/11/2016 tarihinde yapılan denetimde, söz konusu alana taşınabilir koyteyner konulduğunun tespit edildiği ve yapı tatil tutanağı düzenlendiği, Arnavutköy Belediyesi tarafından durumun İstanbul Büyükşehir Belediyesi'ne bildirilmesi üzerine otoparkın çalışma ruhsatının iptal edildiği, konunun, izinsiz yerlerin yıkılması durumunda o işyerindeki faaliyetin sürdürülüp sürdürülemeyeceği noktasında değerlendirilmesi gerektiği, konteyner kullanımının otopark işletmesi için zorunululuk arzetmediği, imara ilişkin düzenlemeler işyeri açma ve çalışma ruhsatında kriter olarak belirlenmiş olsa da sözü geçen aykırılığın işyerinin bütününe (otoparka) yönelik olmadığı gibi çalışma prensiplerine etki etmeyeceği gerçeği karşısında işyeri açma ve çalışma ruhsatının doğrudan iptal edilerek işyerinin faaliyetten men edilmesine ilişkin işlemlerde hukuka uyarlık bulunmadığı sonucuna varılmıştır.
@@ -128,6 +138,8 @@ Dosyasının incelenmesinden; davacıya ait işyerinin 03/06/2016 tarihli "açı
 Temyize konu … Bölge İdare Mahkemesi ... İdare Dava Dairesinin … tarih ve E:…, K:… sayılı kararının yukarıda belirtilen gerekçeyle ONANMASINA …
 
 ## Danıştay 4. D. 2023/7370 E., 2023/6232 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047076400)
 
 Ankara ili, Keçiören ilçesi, …Mahallesi, …Caddesi No:…adresinde oto lastik satışı faaliyeti gösteren davacı tarafından, İşyeri Açma ve Çalışma Ruhsatlarına İlişkin Yönetmeliğin 13. maddesi gereğince 30 günlük süre içinde ruhsat heyetince mevcut adreste yapılan denetimde, tespit edilen eksikliklerin giderilmesi için verilen 15 günlük süre içerisinde eksikliklerin tamamının giderilmediğinden bahisle anılan mevzuatın 13/3. maddesi gereğince işyeri açma ve çalışma ruhsatının iptaline ilişkin Keçiören Belediyesi 08/04/2021 tarihli ve 807 sayılı Başkanlık Olur'u ile buna bağlı olarak işyerinin faaliyetten men edilmesine ilişkin …tarihli ve …sayılı encümen kararının ve ruhsatsız faaliyet nedeniyle 1608 sayılı Kanun uyarınca 427,00-TL idari para cezası ile cezalandırılmasına ilişkin …tarihli ve …sayılı encümen kararının iptali istenilmiştir.
 
@@ -159,6 +171,8 @@ sayılı kararının davanın görev yönünden reddine ilişkin kısmının ONA
 
 ## Danıştay 6. D. 2022/1567 E., 2023/6207 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1004227900)
+
 …
 
 … İdare Mahkemesi'nin … tarih, E:…, K:… sayılı kararının temyizen incelenerek bozulması istenilmektedir.
@@ -176,6 +190,8 @@ Dava konusu encümen kararına dayanak alınan yapı tatil tutanağının usulü
 Yukarıda özetlenen gerekçeyle kısmen davanın reddine …
 
 ## Danıştay 4. D. 2023/7084 E., 2023/5519 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1024862100)
 
 …
 
@@ -199,6 +215,8 @@ Temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve
 
 ## Danıştay 6. D. 2023/1603 E., 2023/5354 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998484800)
+
 …
 
 ... İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararda;
@@ -220,6 +238,8 @@ Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kısmen reddi; 
 
 ## Danıştay 6. D. 2022/3280 E., 2023/4501 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/993581800)
+
 Davanın süre aşımı yönünden reddi yolundaki İdare Mahkemesi kararının Danıştay Altıncı Dairesince verilen 18/02/2020 tarih ve E:2019/4466, K:2020/2017 sayılı kararıyla bozulması üzerine, bozma kararına uyularak, dava konusu uyuşmazlık ile ilgili yapılan bilirkişi incelemesi sonucunda, encümen kararına konu yapının 20.06.2007 onay tarihli projesine aykırı bulunan tadilatlarının son onaylı projesine uygun olduğu, yapının mevcut durumuna ilişkin Çevre ve Şehircilik Bakanlığı tarafından 28.06.2018 tarihli yapı ruhsatının verildiği görüldüğünden, hukuka uyarlık bulunmadığı gerekçesiyle dava konusu işlemin iptaline karar verilmiştir.
 
 …
@@ -239,6 +259,8 @@ Yapı ruhsatı alınması karşısında yıkım işleminin hükümsüz hale geld
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize konu ... İdare Mahkemesinin … tarih ve E:…
 
 ## Danıştay 6. D. 2023/545 E., 2023/4437 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/995633500)
 
 …
 

@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2022/9123 E., 2023/6454 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008875700)
+
 Kamulaştırmama işleminin iptali istemiyle açılacak davada, idarenin kamulaştırma işlemi tesis etmek ve kamulaştırma bedeli ödemek suretiyle taşınmaz mülkiyetini üzerine alması sağlanmak istenmektedir. İmar planının uygulanması nedeniyle mülkiyet hakkının kısıtlanıp kısıtlanmadığı, kamulaştırma zorunluluğunun bulunup bulunmadığı, kamulaştırma yapması gereken idarenin tespiti, kanunda öngörülen sürede kamulaştırma işleminin yapılıp yapılmadığı, idarenin İmar Kanununda ve Kamulaştırma Kanununda düzenlenen usul ve hükümlere uygun hareket edip etmediği ancak kamulaştırmama işleminin iptali istemiyle idari yargıda açılacak dava yoluyla denetlenebilecektir. İdarenin kamulaştırmama işleminin hukuka aykırı bulunarak iptaline karar verilmesi halinde karar gereğinin yerine getirilmesi için idarece kamulaştırma işleminin tesisi gerekeceğinden, kamulaştırma yükümlülüğü Mahkeme kararıyla tespit edilen idare tarafından adli yargıda açılması gereken ve mülkiyetin bedele çevrilmesini amaçlayan bedel tespiti ve tescil davası ise kamulaştırma işleminin sonucu ve tamamlayıcısıdır.
 Sonuç olarak, hukuki el atma nedeniyle mülkiyet hakkından kaynaklanan davalar, öncelikle imar kanununun uygulanmasından doğan idari işlemlerin iptali istemiyle idari yargıda açılan iptal davaları, akabinde bedele ilişkin Asliye Hukuk Mahkemelerinde açılan bedel tespiti ve tescil davalarından oluşmaktadır.
 
@@ -29,6 +31,8 @@ Sonuç olarak, hukuki el atma nedeniyle mülkiyet hakkından kaynaklanan davalar
 Açıklanan nedenlerle, 2942 sayılı Kanunun Ek 1. maddesinin 1. fıkrasına 7421 sayılı Kanunun 3. maddesiyle eklenen cümlenin idari yargıda halen devam eden hukuki el atma davalarının görülmesine engel olmayacağı, bu nedenle yapılmakta olan temyiz incelemesine devam edilmesi gerektiği oyuyla, söz konusu yasa değişikliği gerekçe gösterilerek İdari Dava Dairesi kararının görev nedeniyle bozulmasına ilişkin çoğunluk kararına katılmıyorum.
 
 ## Danıştay 6. D. 2023/2840 E., 2023/6119 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1004353000)
 
 İstanbul İli, Büyükçekmece İlçesi, ... ... ve ... parsel sayılı taşınmazların maliki olan davacılar tarafından, taşınmazlarının imar planlarında yapı yaklaşma mesafesi (mutlak koruma alanı) kaldığı, bu durumun mülkiyet haklarını ihlal ettiği ileri sürülerek, 298.788,12.-TL kamulaştırmasız el atma bedelinin adli yargıda dava açma tarihi olan 19.01.2012 tarihinden itibaren işletilecek yasal faiziyle birlikte taraflarına ödenmesine karar verilmesi istemiyle açılan davada, davanın kabulü yolundaki İdare Mahkemesi kararının Danıştay Altıncı Dairesinin 14/02/2017 tarih ve E:2016/3524, K:2017/916 sayılı kararıyla bozulması üzerine, bozma kararına uyularak davanın görev yönünden reddi yolunda ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararın, vekalet ücreti ve yargılama giderleri yönünden usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
 
@@ -41,6 +45,8 @@ Dosyanın incelenmesinden; İstanbul İli, Büyükçekmece İlçesi,... ... ve .
 ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı karar ve dayandığı gerekçe hukuk ve usule uygun olup bozulmasını gerektirecek bir sebep bulunmadığından, İdare Mahkemesi kararının hüküm fıkrasının yargılama giderlerine ilişkin kısmının "aşağıda dökümü yapılan ve davacılar tarafından karşılanan 167,50-TL yargılama giderinin davacılar üzerinde bırakılmasına; davalı idare tarafından karşılanan 229,80-TL yargılama giderinin davalı idare üzerinde bırakılmasına" şeklinde DÜZELTİLEREK ONANMASINA …
 
 ## Danıştay 8. D. 2023/130 E., 2023/5894 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044421100)
 
 …
 
@@ -59,6 +65,8 @@ Açıklanan nedenlerle, temyiz istemlerinin reddi ile anılan kararın yukarıda
 
 ## Danıştay İdare Dava Daireleri Kurulu 2022/3752 E., 2023/160 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/957443800)
+
 …
 
 … İdare Mahkemesinin … tarih ve E:…, K:…. sayılı kararıyla …
@@ -72,6 +80,8 @@ Bu durumda, … Bölge İdare Mahkemesi ... (sehven kararda ... Daire olarak yaz
 Yargılama giderinin davalı idareler üzerinde bırakılması ve davalı idareler aleyhine vekalet ücretine hükmedilmesi yolundaki .. Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı ısrar kararının ONANMASINA …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2022/3579 E., 2023/159 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/913394600)
 
 …
 
@@ -90,6 +100,8 @@ Davalı idarelerden ... Bakanlığı tarafından, davanın süresinde açılmad�
 Davanın yukarıda özetlenen gerekçeyle kabulüne ilişkin İdare Mahkemesi kararına yönelik yapılan istinaf başvurusunun reddi yolundaki … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı ısrar kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2022/2296 E., 2022/7328 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/810125100)
 
 …
 
@@ -112,6 +124,8 @@ Buna göre, uyuşmazlığa konu taşınmaz 1/1000 ölçekli uygulama imar planı
 Davanın kabulüne ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2022/330 E., 2022/7115 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/848815000)
 
 Mersin İli, Tarsus İlçesi, … Mahallesi, … ada, … parsel sayılı taşınmazın imar planında "ilköğretim alanı" olarak belirlenmesine rağmen uzun yıllardır kamulaştırılmayarak, mülkiyet hakkının kısıtlandığından bahisle 1.007,389-TL kamulaştırmasız el atma bedelinin yasal faiziyle birlikte tazminine karar verilmesi istenilmiştir.
 
@@ -138,6 +152,8 @@ Davanın kabulüne ilişkin temyize konu ... İdare Mahkemesinin … tarih ve E:
 
 ## Danıştay 6. D. 2021/8261 E., 2022/6643 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/818295700)
+
 Davanın kabulü ile 126.360,00 TL maddi tazminatın dava tarihi olan 21.07.2014 tarihinden itibaren işletilecek yasal faiziyle birlikte davacılara ödenmesi yolundaki İdare Mahkemesi kararının Danıştay Altıncı Dairesinin 31/10/2016 tarih ve E:2016/296, K:2016/6278 sayılı kararıyla bozulması üzerine, bozma kararına uyularak dava hakkında karar verilmesine yer olmadığı yolundaki İdare Mahkemesi kararının Danıştay Altıncı Dairesinin 17/10/2018 tarih ve E:2018/5976, K:2018/8029 sayılı kararıyla yeniden bozulması üzerine, bozma kararına uyularak İdare Mahkemesince, mahallinde yaptırılan keşif ve bilirkişi incelemesi neticesinde davacının maliki olduğu taşınmazın bir kısmında, Tire Belediye Başkanlığınca spor alanı yapılmak suretiyle fiilen kullanıldığı hususunun tespit edildiğinin görüldüğü, diğer yandan …İdare Mahkemesi'nin …günlü ve E:…, K:…sayılı kararı ile uyuşmazlık konusu parselin …ve …nolu parsele ayrılmasına ilişkin işlemlerin iptaline karar verildiği, bu suretle taşınmazın yeniden tek parsel halini aldığı, dolayısıyla spor alanı yapılmak suretiyle anılan taşınmazın gerek fiili olarak, gerekse hukuken el atılan kısımları yönünden davalının sorumluluğunun ve tazminat yükümlülüğünün
 belirlenmesinin ancak parselin bir bütün halinde ele alınması ile mümkün olacağı anlaşıldığından; taşınmaz bakımından el atmadan doğan zararın tazminine yönelik davanın görüm ve çözümünün haksız fiile ilişkin özel hukuk hükümlerine göre adli yargı yerinin görevine girdiği sonucuna varıldığı gerekçesiyle davanın, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 15/1-a hükmü uyarınca görev yönünden reddine karar verilmiştir.
 
@@ -162,6 +178,8 @@ Davanın yukarıda özetlenen gerekçeyle görev yönünden reddine ilişkin tem
 
 ## Danıştay 6. D. 2021/5693 E., 2022/6176 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/808667700)
+
 Davada kısmen ehliyet ret, kısmen davanın esası hakkında karar verilmesine yer olmadığı yolundaki İdare Mahkemesi kararına karşı yapılan istinaf başvurusunun reddine dair ...Bölge İdare Mahkemesi .... İdari Dava Dairesinin ...tarih ve E:..., K:...sayılı kararının Danıştay Altıncı Dairesinin 04/03/2019 tarih ve E:2017/3154, K:2019/1103 sayılı kararıyla bozulması üzerine bozma kararına uyularak, davacıların istinaf başvurularının kabulü, İdare Mahkemesi kararının kaldırılması dosyanın mahkemesine gönderilmesi yolundaki ...Bölge İdare Mahkemesi ....
 İdari Dava Dairesinin ...tarih ve E:..., K:...sayılı kararı üzerine, davacılar ..., ..., ..., ..., ...ve ...yönünden davanın ehliyet nedeniyle reddine, diğer davacılar yönünden ise "Uyuşmazlık konusu taşınmazlar üzerindeki kısıtlılık halinin özel kanunlardan değil, uygulama imar planından kaynaklandığı, söz konusu uygulama imar planında, taşınmazın kullanım kararının "İlköğretim Tesisleri Alanı" olarak belirlenmekle yapı yapılamaz ve ruhsat verilemez durumda olduğu, bu hususun ise mülkiyet hakkı üzerinde bir kısıtlılık hali teşkil ettiğinin açık olduğu dikkate alındığında uygulama imar planından kaynaklanan kısıtlılık haline davacıların beş yıldan çok uzun bir süredir katlanmakta oldukları görülmekle taşınmazdaki tasarruf imkânının mülkiyet hakkının özüne dokunacak şekilde kısıtlandığının kabul edilmesi gerekmektedir." gerekçesiyle tazminat isteminin1.441.338,06-TL'lik kısmının kabulüne, fazlaya ilişkin tazminat isteminin reddine, kabul edilen 1.441.338,06-TL maddi tazminatın; dava dilekçesiyle talep edilen 50.000,00-TL'ye isabet eden kısmının dava tarihi olan 02/09/2014 tarihinden itibaren, ıslah dilekçesiyle artırılan 1.391.338,06-TL'ye isabet eden kısmının ise ıslah dilekçesinin
 Mahkeme kayıtlarına girdiği 22/08/2016 tarihinden itibaren hesaplanacak yasal faiziyle birlikte davacılar tarafından tapuda ferağ verilmesi koşuluyla, davacılara ödenmesine karar verilmiştir.
@@ -184,6 +202,8 @@ Davanın yukarıda özetlenen gerekçeyle kısmen ehliyet yönünden reddine, k�
 
 ## Danıştay 6. D. 2021/5327 E., 2022/5480 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785314700)
+
 Davanın kısmen kabulü, kısmen reddi yolundaki İdare Mahkemesi kararının Danıştay Altıncı Dairesinin 16/11/2017 tarih ve E:2016/9211, K:2017/9371 sayılı kararıyla bozulması üzerine, bozma kararına uyularak verilen temyize konu kararda; yaptırılan keşif ve bilirkişi incelemesi sonucunda hazırlanan bilirkişi raporunda özetle davacıların hissesine düşen değerin 70.285,37-TL olduğunun belirtildiği, davacıların mülkiyet haklarının belirsiz bir süre ile kısıtlandığı, buna göre davacılara toplam 70.285,37-TL'nin ödenmesi gerektiği, bu tutarı aşan istemin ise reddine karar verilmesi gerektiği gerekçesiyle davanın kısmen kabulüne, kısmen reddine karar verilmiştir.
 
 …
@@ -198,6 +218,8 @@ Davaya konu … ada, … parsel sayılı taşınmazın diğer hissedarları tara
 Yukarıda özetlenen gerekçeyle davanın kısmen kabulü, kısmen reddi yolundaki temyize konu … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2022/3100 E., 2022/3711 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/872433100)
 
 Danıştay İdari Dava Daireleri Kurulunca verilen ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararının, ısrara ilişkin kısmının onanmasına, uyuşmazlığın esası hakkında karar verilmesi için dosyanın Danıştay Altıncı Dairesine gönderilmesine ilişkin 23/06/2022 tarih ve E:2022/646, K:2022/2306 sayılı karara karşı, davalı idare kararın düzeltilmesi isteminde bulunmaktadır.
 
@@ -219,6 +241,8 @@ Davanın yukarıda özetlenen gerekçeyle kabulüne ilişkin ... İdare Mahkemes
 
 ## Danıştay 6. D. 2021/8303 E., 2021/14597 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/746780300)
+
 Temyize konu kararda; davanın kısmen kabulü, kısmen reddi yolundaki İdare Mahkemesi kararının Danıştay Altıncı Dairesinin 30/12/2016 tarih ve E:2016/884, K:2016/10072 sayılı kararıyla bozulması üzerine bozma kararına uyularak dava hakkında karar verilmesine yer olmadığı yolundaki İdare Mahkemesi kararının Danıştay Altıncı Dairesinin 30/10/2018 tarih ve E:2018/8406, K:2018/8623 sayılı kararıyla bozulması üzerine bozma kararına uyularak davacıların hukuki kısıtlama nedeniyle uğranılan zarardan kaynaklı tazminat isteminin davalılardan İstanbul Büyükşehir Başkanlığı ve Milli Eğitim Bakanlığı yönünden kabulü ile, taşınmaz için belirlenen 5.396.036,10-TL tazminat tutarının; yol alanında kalan kısmının bedeli olan 964.878,26-TL yönünden;
 5.000,00-TL'lik kısmının dava tarihi olan 15/01/2013 tarihinde itibaren işleyecek yasal faizi ile birlikte, kalan 959.878,26-TL'lik kısmının ise ıslah dilekçesinin Mahkememiz kayıtlarına girdiği tarih olan 06/05/2021 tarihinden itibaren işleyecek yasal faizi ile birlikte kamulaştırmadan sorumlu olan davalı İstanbul Büyükşehir Belediye Başkanlığı tarafından (taşınmazın davacıları hissesine isabet eden kısmının her türlü takyidattan ari bir şekilde tapudan terkini ve davalı idarelere teslimi ve tescili şartıyla) davalı idarece davacılara ödenmesine, Ortaöğretim Tesis alanında kalan kısmının bedeli olan 4.431.157,84-TL yönünden;
 5.000,00-TL'lik kısmının dava tarihi olan 15/01/2013 tarihinde itibaren işleyecek yasal faizi ile birlikte, kalan 4.426.157,84-TL'lik kısmının ise ıslah dilekçesinin Mahkememiz kayıtlarına girdiği tarih olan 06/05/2021 tarihinden itibaren işleyecek yasal faizi ile birlikte kamulaştırmadan sorumlu olan davalı Milli Eğitim Bakanlığı tarafından (taşınmazın davacıları hissesine isabet eden kısmının her türlü takyidattan ari bir şekilde tapudan terkini ve davalı idarelere teslimi ve tescili şartıyla) davalı idarece davacılara ödenmesine, davacının fazlaya ilişkin tazminat isteminin ise reddine, diğer davalı Küçükçekmece Belediye Başkanlığı açısından ise davanın reddine karar verilmiştir.
@@ -233,6 +257,8 @@ Davanın yukarıda özetlenen gerekçeyle kısmen kabulüne, kısmen reddine ili
 
 ## Danıştay 6. D. 2017/1185 E., 2021/14563 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/736462800)
+
 İdare Mahkemesince; davacının taşınmazının imar planında kısmen ilkokul, kısmen ortaokulu ve lise, kısmen yol alanında kaldığı ve bu suretle davacıya ait taşınmazın mülkiyet hakkının ihlal edilmesi sonucunu doğuracak şekilde uzun süre taşınmazının imar programlarına alınmadan bekletildiği görüldüğünden, davacının kamulaştırmaz el atma nedeniyle uğradığı zararın davalı idarece ödenmesi gerektiği gerekçesiyle, Davanın kabulü ile İstanbul Büyükşehir Belediye Başkanlığı'ndan 139.052,20-TL, Avcılar Belediye Başkanlığı'ndan 808.176,60-TL, Milli Eğitim Bakanlığı'ndan 17.595.350,00-TL'nin adli yargıda dava açma tarihi olan 04.07.2011 tarihinden işleyecek yasal faiziyle birlikte davacıya ödenmesine karar verilmiştir.
 
 …
@@ -244,6 +270,8 @@ Davanın yukarıda özetlenen gerekçeyle kısmen kabulüne, kısmen reddine ili
 Davanın yukarıda özetlenen gerekçeyle kabulüne ilişkin … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararının 2577 sayılı Kanunun 49. maddesi uyarınca BOZULMASINA …
 
 ## Danıştay 6. D. 2017/1523 E., 2021/14165 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/735981900)
 
 …
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 19. HD 2018/5756 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/462459600)
+
 Davacı vekili, davacı ile davalılardan ... arasındaki ticari ilişki nedeniyle sipariş olunan mallara karşılık davaya konu 3 adet avans çeki verildiğini, ancak malların teslim edilmediğini, edimin ifa edilmemesi nedeniyle bedelsiz kalan çeklerin davacıya iade de edilmediğini, 10.000 TL bedelli çekin davalılardan ... Yönetim A.Ş.ye, 5.000 TL ve 1.840 TL bedelli 2 adet çekin ise davalılardan ... A.Ş.ye ciro edildiğini ileri sürerek, bedelsiz kalan çekler sebebiyle davacının davalılara borçlu olmadığının tespitine, dava konusu çeklerin istirdatına ve kötüniyetli davalılar aleyhine % 20'den az olmamak üzere tazminata hükmedilmesine karar verilmesini talep ve dava etmiştir.
 
 …
@@ -43,6 +45,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA 
 
 ## Yargıtay 19. HD 2018/4658 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/474351100)
+
 6762 sayılı TTK'nın 599. maddesi (6102 sayılı TTK md.687) uyarınca keşideci ile lehtar arasındaki hukuki ilişkiden kaynaklanan şahsi defilerin hamile karşı ileri sürülebilmesi, hamilin bu çeki keşidecinin borçlu olmadığını bile bile devralması koşuluna bağlıdır. Başka bir anlatımla hamilin çeki kötü niyetle iktisap ettiği kanıtlanmadıkça keşidecinin lehdara karşı ileri sürebileceği şahsi defileri iyiniyetli hamile karşı ileri sürmesi mümkün değildir. Somut olayda davacılardan ... Ürünleri San. Tic. Ltd. Şti. tarafından davalının davaya konu çeki kötü niyetle iktisap ettiği iddia ve ispat edilmiş değildir.
 
 …
@@ -50,6 +54,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA 
 SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin karar düzeltme talebinin kabulü ile Dairemizin 24/11/2016 tarihli ve 2016/4219-2016/15081 E.-K. sayılı onama kararının kaldırılarak, hükmün belirtilen gerekçelerle BOZULMASINA …
 
 ## Yargıtay 19. HD 2018/791 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/409165800)
 
 Davalı ... vekili, bonoda sıfatlarının bulunmadığını, davanın husumet nedeniyle reddini istemiştir.
 
@@ -65,6 +71,8 @@ SONUÇ: Yukarıda açıklanan nedenle hükmün davalı ... yararına BOZULMASINA
 
 ## Yargıtay 19. HD 2017/3898 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/395700300)
+
 Davalı ... vekili davacının takip dosyasına itiraz etmediğini, borcu kabul ettiğini, müvekkilinin dava konusu senedin bedelsiz olduğunu bilmediğini, iyiniyetli olduğunu savunarak, davanın reddini istemiştir.
 
 …
@@ -79,6 +87,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 12. HD 2017/1945 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/303534700)
+
 Hamilin icra takibi yapabilmesi için haklı hamil olması gerekmeyip yetkili hamil olması yeterlidir. TTK' nun 825. maddesi “(1) Borçlu, emre yazılı bir senetten doğan alacağa karşı ancak senedin geçersizliğine ilişkin veya senet metninden anlaşılan def’ilerle alacaklı kim ise ona karşı, şahsen haiz bulunduğu def’ileri ileri sürebilir. (2) Borçlu ile önceki hamillerden biri veya senedi düzenleyen kişi arasında doğrudan doğruya varolan ilişkilere dayanan def’ilerin ileri sürülmesi, ancak senedi iktisap ederken hamilin bilerek borçlunun zararına hareket etmiş olması hâlinde caizdir” şeklinde düzenlenmiştir.
 
 Buna göre, takibe konu bonoların, üçüncü kişi lehtar ...Tic. Ltd. Şti.'nin kullandığı kredilerin teminatı olarak alacaklı bankaya verildiği iddiası, şahsi def’i niteliğinde olup, alacaklı bankanın, iyiniyetli hamil olmadığı yönünde bir iddiada da bulunulmadığından bu def’i alacaklı bankaya karşı ileri sürülemez.
@@ -88,6 +98,8 @@ Buna göre, takibe konu bonoların, üçüncü kişi lehtar ...Tic. Ltd. Şti.'n
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 19. HD 2017/802 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/300410800)
 
 Davacı vekili, müvekkilinin ...Köyü Muhtarlığı'ndan taşınmaz satın aldığını, satış bedelinin teminatı olarak bono düzenleyerek yeğeni olan köy muhtarı davalı ...'e verdiğini, satış bedelinin ödemesiyle bononun bedelsiz kaldığını, davalı ...'in bedelsiz kalmış bonoyu iade etmeyerek kullandığı hatır çeklerinin teminatı olarak diğer davalı ...'e ciro ile devrettiğini, bononun davalı ... tarafından takibe konulduğunu, davalılar yakın akraba olup bono bedelinin ödendiğini bilecek durumda olduklarından takibin kötüniyetle başlatıldığını ileri sürerek takip ve dayanağı bono nedeniyle davalılara borçlu olunmadığının tespitine ve davalılar hakkında %...'den az olmamak üzere kötüniyet tazminatına karar verilmesini talep ve dava etmiştir.
 
@@ -107,6 +119,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 19. HD 2017/306 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/299386900)
+
 Davacı vekili, müvekkilinin davalılardan ...'nun ½ hissine sahip olduğu taşınmazı 43.000 TL bedelle satın almak için aralarında gayrimankul satış vaadi sözleşmesi yaptıklarını, müvekkilinin satış bedeline karşılık 32 adet bono verdiğini, bono bedellerinin ödenmiş olmasına rağmen bonoların müvekkiline iade edilmeyerek davalı ... tarafından muvazaalı şekilde diğer davalıya devredildiğini, davalı ... ...'nin bonoları ... İcra Müdürlüğü'nün 2007/1619 Esas sayılı dosyası ile takibe koyduğunu ileri sürerek, takip dosyası ve takibe konu bonolar nedeniyle borçlu olunmadığının tespitine karar verilmesini talep ve dava etmiştir.
 
 Davalılar vekili, bonoların ... tarafından aralarındaki hayvan satışına istinaden ...'ye devredildiğini, davacının senet bedellerini ödememesi üzerine takip başlatıldığını savunarak davanın reddini istemişlerdir.
@@ -121,6 +135,8 @@ SONUÇ: Yukarıda açıklanan (1) numaralı bentte açıklanan nedenlerle daval�
 
 ## Yargıtay 12. HD 2016/10427 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/226813000)
+
 Bu durumda mahkemece, 6102 sayılı TTK’nun 687.maddesi hükmü gereği borçlunun “senedin tüketici senedi olarak verilmesi nedeni ile TKHK’nun 6/A maddesi gereğince nama yazılı düzenlenmesi gerektiği iddiasını” takip alacaklısına karşı ileri süremeyeceği gibi, keşidecinin bu durumu sonradan iyiniyetli hamile karşı da ileri sürmesi mümkün değildir. Hukuk Genel Kurulu’nun 21.05.2014 gün ve 2014/12-404 E. 2014/683 K. , 05.03.2014 gün ve 2013/12-1286 E., 2014/207 K.; 05.03.2014 gün ve 2013/12-1514 E., 2014/208 K. sayılı ilamlarında da aynı ilkeler kabul edilmiştir.
 
 …
@@ -129,10 +145,14 @@ SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yu
 
 ## Yargıtay 12. HD 2015/28753 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/404934300)
+
 Alacaklı tarafından çeke dayalı olarak kambiyo senetlerine mahsus haciz yolu ile icra takibine başlandığı örnek 10 numaralı ödeme emri tebliği üzerine borçlunun icra mahkemesine başvurusunda, sair itirazları ile birlikte bononun kendisi ile ciranta ... Maden Sanayi A.Ş arasında düzenlenen protokole binaen teminat olarak verildiğini belirterek takibin iptalini istediği, mahkemece itirazın reddine karar verildiği anlaşılmıştır.6102 sayılı TTK.'nun 818. maddesi göndermesi ile çekler hakkında da uygulanması gerekli olan aynı Kanunun 687. maddesi gereğince, çeklerden dolayı kendisine müracaat edilen kimse önceki hamillerden birisiyle kendisi arasında doğrudan doğruya mevcut olan münasebetlere dayanan şahsi def’ilerini yetkili hamile karşı ileri süremez. Ancak, hamilin çeki iktisap ederken bile bile borçlunun zararına hareket ettiğinin takip hukuku açısından geçerli yazılı bir belge ile kanıtlanması halinde anılan def’iler yetkili hamile karşı da ileri sürülebilir.Somut olayda, takip dayanağı çekin incelenmesinde, muteriz borçlunun keşideci, lehtarın ise ... ... İş Ortaklığı olduğu ve lehtarın cirosundan sonra ...
 Maden Sanayi A.Ş'nin cirosu ile çeki devralan alacaklı ...Nakliyeciler Motorlu Taşıyıcılar Koop'nin yetkili hamil sıfatı taşıdığı, edildiği görülmüştür.Bu durumda, borçlu icra mahkemesine başvurusunda TTK.'nun 687. maddesinde belirtildiği gibi alacaklı hamilin çeki iktisap ederken bile bile zararına hareket ettiğini iddia ve ispat etmediğine göre mahkemece itirazın yukarıda yazılı nedenlerle reddi yerine yazılı gerekçe ile reddine karar verilmesi isabetsiz ise de sonuçta istem reddedildiğinden sonucu doğru kararın onanması gerekmiştir.SONUÇ : Borçlunun temyiz itirazlarının reddi ile sonucu doğru mahkeme kararının yukarıda yazılı nedenlerle İİK.'nun 366. ve HUMK.'nun 438.
 
 ## Yargıtay 12. HD 2015/16832 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/177495700)
 
 Hamilin icra takibi yapabilmesi için haklı hamil olması gerekmeyip yetkili hamil olması yeterlidir. TTK' nun 818. maddesinin göndermesiyle çekler hakkında da uygulanması gereken aynı kanunun 687. maddesi gereğince, keşideci borçlu, lehtara ve cirantalara karşı ileri sürebileceği şahsi def'ilerini, iyiniyetli hamile karşı ileri süremeyeceği gibi, keşidecinin, lehtar ciranta ile hamil arasındaki ilişkilere dayanarak def'ide bulunamayacağı da açıktır.
 
@@ -141,6 +161,8 @@ Hamilin icra takibi yapabilmesi için haklı hamil olması gerekmeyip yetkili ha
 SONUÇ :Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda (2) nolu bentte yazılı nedenlerle İİK'nun 366 ve HUMK'nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 19. HD 2015/15671 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/139261500)
 
 Davalı vekili, davanın reddini istemiştir.
 
@@ -156,10 +178,14 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin sair 
 
 ## Yargıtay 12. HD 2015/9717 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/397324500)
+
 Takip dayanağı çekin incelenmesinde borçlunun çekin lehtarı, alacaklının ise yetkili son hamil olduğu ve arada ciroların bulunduğu, borçlunun itirazına dayanak yaptığı 19.06.2013 ve 18.12.2013 tarihli belgelerin ise 3. kişi ... Ltd. Şti. tarafından düzenlenmiş olup, alacaklının herhangi bir imzasının bulunmadığı görülmüştür.6102 sayılı TTK.nun 818. maddesinin göndermesi ile çekler hakkında da uygulanması gereken aynı Kanunun 687. maddesi gereğince borçlu, düzenleyen veya önceki hamillerden biriyle kendi arasında doğrudan doğruya var olan ilişkilere dayanan def’ileri müracaatta bulunan yetkili hamile karşı ileri süremez. Ancak, aynı maddeye göre hamil, çeki iktisap ederken bile bile borçlunun zararına hareket ederse bu kural uygulanmaz. Bir başka anlatımla, borçlu şahsi def’ilerini hamile karşı ancak bu koşul ile ileri sürebilir.Bu durumda, borçlu icra mahkemesine başvurusunda TTK.nun 687.maddesinde belirtildiği gibi alacaklı hamilin çeki iktisap ederken bile bile zararına hareket ettiğini iddia ve ispat etmediğine göre mahkemece itirazın reddi yerine yazılı gerekçe ile takibin iptali yönünde hüküm tesisi isabetsizdir.SONUÇ :
 Alacaklının temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428.
 
 ## Yargıtay 12. HD 2015/7991 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/184714400)
 
 Öte yandan, dosya kapsamına dahil edilen ve lehtar (iş veren) ile keşideci (taşeron) arasında imzalanan 14.03.2013 tarihil sözleşmede, itiraz eden borçlu ...'un taraf olmadığı, takibe konu senedin unsurlarına atfın olmadığı anlaşıldığı, başkaca belge sunulmadığı, alacaklının da bu yönde kabulü olmadığından, takibe konu senedin teminat amaçlı olarak verildiğinin kabulü mümkün olmadığı gibi bu sözleşmede taraf olmayan ...'un bu sözleşeme hükümlerinden yararlanarak teminat iddiasının ileri sürmesi mümkün değildir. Kaldı ki 6102 Sayılı TTK'nun 687. maddesine göre icra mahkemesine başvuran cirantanın kural olarak keşideci ile lehtar arasındaki ilişkiyi iyi niyetli hamile karşı ileri sürebilmesi mümkün değildir, meğerki hamil, çeki iktisap ederken bile bile borçlunun zararına hareket etmiş olsun.
 
@@ -168,6 +194,8 @@ Alacaklının temyiz itirazlarının kısmen kabulü ile mahkeme kararının yuk
 SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 19. HD 2014/16609 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107440900)
 
 Davalı M.. Ç.. vekili, müvekkilinin icra dosyasında alacağı 02.03.2011 tarihli temlikname ile temlik aldığını, müvekkili ile davacı arasında hukuki ya da ticari ilişki bulunmadığını, takibe konu bonoda teminat ibaresinin bulunmadığını bildirerek davanın reddini istemiştir.
 
@@ -185,6 +213,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davalı M.. Ç.. yararına BOZ
 
 ## Yargıtay 19. HD 2014/16321 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107505100)
+
 Mahkemece toplanan deliller ve dosya kapsamına göre; takip konusu çekin hukuka aykırı yollarla elde edilip sahtecilik yapılmak suretiyle takibe konulduğu dosya içerisinde bulunan kesinleşmiş ceza mahkemesi ilamı ile kanıtlandığı, bu sebeple davacı tarafın bu senet sebebiyle sorumlu tutulmasının mümkün olmadığı, diğer davalı Ö.. G..'ın takipte ya da davaya konu çekte taraf olmadığı, bu nedenle davalı Ö..
 
 …
@@ -196,6 +226,8 @@ Mahkemece toplanan deliller ve dosya kapsamına göre; takip konusu çekin hukuk
 SONUÇ: Yukarıda açıklanan nedenlerle davalı D.. Boya Fab. San. ve Tic. A.Ş. vekilinin temyiz itirazlarının kabulü ile hükmün temyiz eden davalı D.. Boya Fab. San. ve Tic. A.Ş. yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2014/11341 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107297600)
 
 Davacı vekili, davalı Ş.. Ç..'den 7.500 TL'ye satın aldığı araç için 2.000 TL peşin ödediğini, bakiye 5.500 TL için bono verdiğini, ayrıca 2.000 TL daha elden ödediğini, davalının aracın satışını vermekten çekindiğini ve senedi ciro yolu ile devralan diğer davalı İ.. G.. tarafından takibe geçildiğini ileri sürerek davalılara borçlu olmadığının tespiti ile haksız alınan paranın istirdadına karar verilmesini talep ve dava etmiştir.
 
@@ -215,6 +247,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün temyiz eden davacı yararına 
 
 ## Yargıtay 19. HD 2014/9554 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107184500)
+
 Davacı vekili, müvekkilinin davalı İ.. S..'den zeytin alıp karşılığında 31.03.2012 keşide tarihli 6.000 TL 'lik ve 30.04.2012 keşide tarihli 6.000 TL bedelli çekleri verdiğini, zeytinlerin ayıplı olduğunun anlaşıldğını, davalının malları iade almadığı gibi çekleri de geri vermediğini ileri sürerek çeklerden dolayı davalıya borçlu olunmadığının tespitine, çeklerin iptaline karar verilmesini talep ve dava etmiştir.
 
 Davalı İ.. S.., davaya cevap vermemiştir.
@@ -230,6 +264,8 @@ Bu durumda TTK.nun 730/5.maddesi göndermesi ile çekler hakkında da uygulanmas
 SONUÇ: Yukarıda açıklanan nedenlerle asli müdahil A.. A...vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2014/2996 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107065300)
 
 Davacı vekili, müvekkilinin davalı ....Makine San. AŞ.'nin bayii olduğunu, sipariş edilen traktörler için İş bankası Akdağmadeni Şb. Ait 10.07.2008 vadeli 50.000 TL bedelli ve 25.08.2008 vadeli 175.000 TL bedelli çeklerin ,....
 
@@ -249,6 +285,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle hükmün temyiz eden davalılar yararın
 
 ## Yargıtay 19. HD 2014/1789 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107242500)
+
 Davacı H.. K.. vekili, birleşen davada, asıl davadaki iddialarını tekrar ederek, asıl davaya konu edilen senetlerin asıl davanın davalısı tarafından birleşen davanın davalısı Finansbank A.Ş'ye tevdi edildiğini, davalı bankanın da senetleri takibe koyduğunu ve bilerek müvekkilinin zararına hareket ettiğini belirterek müvekkilinin borçlu olmadığının tespitine, senetlerin iadesine ve tazminata karar verilmesini talep ve dava etmiştir.
 
 Davalı Finansbank A.Ş vekili, dava konusu senetlerin müvekkiline ciro yoluyla intikal ettiğini, müvekkilinin iyiniyetli meşru hamil olduğunu bildirerek davanın reddini istemiştir.
@@ -265,6 +303,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün temyiz eden birleşen davanın
 
 ## Yargıtay 12. HD 2013/18089 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/52755400)
+
 6762 Sayılı TTK'nun 690. maddesi (6102 Sayılı T.T.K.’nun 778.maddesi) göndermesiyle bonolarda da uygulanması gereken 6762 Sayılı Kanunun 599. maddesi (6102 Sayılı TTK'nun 687.maddesi hükmü) gereğince keşideci, lehdar ile kendi arasında doğrudan doğruya mevcut olan münasebetlere dayanan def'ileri iyi niyetli hamile karşı ileri süremez.
 
 …
@@ -272,6 +312,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün temyiz eden birleşen davanın
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 19. HD 2013/13827 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/522787500)
 
 Davalılar davaya cevap vermemişlerdir.
 
@@ -284,6 +326,8 @@ Keşideci ile lehtar arasındaki şahsi defilerin bonoyu ciro yoluyla eline geç
 SONUÇ:Yukarıda açıklanan nedenlerden dolayı hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2013/12834 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/532997000)
 
 Davacı vekili, davalı ... Tekstil Madencilik Ltd. Şti.’nin icra takibine konu ettiği bonoların müvekkilinin bir süre müdürlüğünü yaptığı diğer davalı ...Ş.tarafından tahsil edilemeyen alacaklardan sorumlu olduğu gerekçesi ile zorla alındığını, davalıların birlikte işbirliği içerisinde olduğunu ileri sürerek müvekkilinin borçlu olmadığının tespiti ile takibin iptaline karar verilmesini talep ve dava etmiştir.
 
@@ -306,6 +350,8 @@ Mahkemece, senetlere ciro yolu ile hamil olan davalı ... Tekstil Madencilik Ltd
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün temyiz eden davalı yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2013/12336 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/528900000)
 
 Davalı ... vekili; müvekkilinin senedi iyiniyetli olarak diğer davalıdan ciro yoluyla devraldığını belirterek, davanın reddine ve %40 tazminata karar verilmesini talep etmiş, diğer davalı ... vekili; davacıların dosyaya ibraz ettikleri ibranamenin dava konusu senede ilişkin olmadığını belirterek davanın reddini savunmuştur.
 

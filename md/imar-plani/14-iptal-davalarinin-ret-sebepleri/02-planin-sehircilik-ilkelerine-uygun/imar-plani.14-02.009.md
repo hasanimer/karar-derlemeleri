@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2019/1254 E., 2022/5396 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/787309000)
+
 …
 
 .... İdare Mahkemesince verilen ...tarih ve E:..., K:...sayılı kararda; dosyadaki bilgi ve belgeler ile yerinde yaptırılan keşif ve bilirkişi incelemesi sonucu düzenlenen raporun birlikte değerlendirilmesinden, dava konusu olan 1/5000 ölçekli nazım imar planı revizyonuyla "düşük yoğunluklu konut alanı" olarak ayrılan 49.500 metrekarelik alanın 22.300 metrekarelik kısmının "orta yoğunluklu konut alanı" kullanımına dönüştürüldüğü, oluşan yoğunluk artışı sebebiyle gelecek ek nüfus için teknik- sosyal altyapı ihtiyacı doğduğu ancak dava konusu imar planı revizyonuyla gelecek ek nüfus için gerekli teknik-sosyal altyapı ihtiyacının karşılanmadığı, Mekansal Planlar Yapım Yönetmeliğinde öngörülen asgari alan büyülüğünde teknik-sosyal altyapı alanı ayrılmadığı anlaşıldığından dava konusu işlemlerde hukuka uyarlık bulunmadığı sonucuna varılmıştır.
@@ -42,6 +44,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 13. D. 2022/1879 E., 2022/4295 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/871413900)
+
 Mahkemelerince S plaka sayısının 400 adet artırılmasının gerekip gerekmediği, servis araçlarına olan ihtiyaç durumu, yolcu talepleri, yolcu sayısı, fiilen çalışan araçların kapasite ve sayısı ile yeterli olup olmadıkları, yeni ihdas edilecek plakaların trafik güvenliği ile şehircilik ve planlama ilkelerine uygunluğunun tespit edilmesi gerekli görüldüğünden bilirkişi incelemesi yaptırılmasına karar verildiği, alınan bilirkişi raporunda özetle; "Kentsel ulaşımda amaçlanan kentte yaşayanların günlük ulaşım faaliyetlerinin yine kullanıcılarının beklentileri doğrultusunda karşılanmasıdır. Kullanıcılar genel anlamda kısa zamanda, düşük ücretle ve belirli bir konforla ulaşmak istemektedirler.
 
 …
@@ -56,6 +60,8 @@ Davanın reddi yolundaki ... İdare Mahkemesi'nin ... tarih ve E:..., K:... say�
 
 ## Danıştay 6. D. 2019/19496 E., 2022/4029 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/786739700)
+
 İdare Mahkemesince, dava dosyasının ve mahallinde yaptırılan keşif ve bilirkişi incelemesi sonucunda düzenlenen bilirkişi raporunun birlikte değerlendirilmesinden, taşınmazın 1/25000 ölçekli Yalova İl Çevre Düzeni Planında "fuar, panayır ve festival alanı" olarak, 1/5000 ölçekli nazım imar planı ile 1/1000 ölçekli uygulama imar planında da "fuar ve çiçekçilik organize sanayi alanı" olarak belirlendiği, ölçekler arası tutarlılığın sağladığı, 1/25000 ölçekli Yalova İl Çevre Düzeni Planında öngörülen "fuar, panayır ve festival alanının" kuzeyinde bulunan devlet hastanesi ve Kazimiye Deresi ile bütünlük oluşturduğu, çevre düzeni planında öngörülen kentsel gelişme alanları içerisinde yakın çevredeki kullanımlardan farklı olarak öngörülen bu kullanım kararının tüm kentliye ve yakın çevreye hizmet verecek bir kullanım olmasının şehircilik ilkelerine aykırı olmadığı, ancak dava konusu 1/25000 ölçekli çevre düzeni planı ile 1/5000 ölçekli nazım imar ve 1/1000 ölçekli uygulama imar planı hükümlerine göre fuar alanında KAKS=0,20 değerini aşmamak koşuluyla yapı inşa edilmesinin mümkün olduğu, taşkın sahasında ise her türlü yapılaşmanın yasak olduğu dikkate alındığında, dava konusu imar
 planlarının şehircilik ilkelerine, planlama esaslarına ve kamu yararına aykırı olduğu sonucuna ulaşıldığı gerekçesiyle iptaline karar verilmiş.
 
@@ -68,6 +74,8 @@ imar planı ile 1/1000 ölçekli uygulama imar planı revizyonuna yapılan itira
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptali yolundaki ... İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı temyize konu kararının yukarıda yer verilen ek gerekçe ile ONANMASINA …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2022/1035 E., 2022/2508 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847388300)
 
 …
 
@@ -84,6 +92,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin İdare Mahkemesi kara
 
 ## Danıştay İdare Dava Daireleri Kurulu 2021/2039 E., 2022/2377 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/915630900)
+
 Bu itibarla bölgede mevcut durumda sanayi yapılaşmalarının bulunduğu alanda sanayinin gelişme yönünün belirlenmesinde çevre düzeni planı amaç yöntem ve teknikleri ile şehircilik ilkelerine aykırılık bulunmadığı, …
 
 …
@@ -92,6 +102,8 @@ Danıştay Altıncı Dairesinin 30/12/2020 tarih ve E:2014/10295, K:2020/14079 s
 
 ## Danıştay 13. D. 2021/3067 E., 2022/2105 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/789768300)
+
 Taşınmazın kullanım şeklini değiştiren imar planlarının iptali istemiyle Danıştay 6. Dairesi nezdinde dava açıldığı, söz konusu davada karar verilmeden nizalı olan taşınmazın satışının yapılmasının ekonomide verimliliğin sağlanması ilkesine uygun olmadığı, taşınmazın satış işleminin imar planlarına karşı açılan dava süreci tamamlandıktan sonra yapılması gerektiği, mevcut hâliyle satış yapılmasının kamu yararı ve hizmet gereklerine uygun olmadığı, dava konusu işlemin hukuka aykırı olduğu ileri sürülmüştür.
 
 …
@@ -99,6 +111,8 @@ Taşınmazın kullanım şeklini değiştiren imar planlarının iptali istemiyl
 Esasa ilişkin olarak ise, taşınmaza ilişkin imar planlarının askı sürecinde herhangi bir itiraz olmaksızın kesinleştiği, imar planlarının kesinleşmesini müteakiben taşınmazın satış yöntemi ve pazarlık usulü uygulanmak suretiyle özelleştirilmesi amacıyla yapılan ihalede 12 teklif alındığı ve ihalenin açık artırma yoluyla sonuçlandırıldığı, taşınmazın imar planında "ticaret-turizm-konut alanı, park ve yol" fonksiyonunda planlandığı, imar planlarının şehircilik ilkeleri ve imar mevzuatına uygun olduğu, kamu elinde bulunan ve atıl vaziyette olan kaynakların, etkin ve verimli şekilde değerlendirilmesinin amaçlandığı, tanıtım dokümanında taşınmaz ile ilgili daha önce açılan ve hâlen derdest olan bir davanın varlığı bilgisinin yatırımcılarla paylaşıldığı, imar planlarına karşı dava açılmış olmasının taşınmaz satışının yapılmasına engel teşkil etmediği, tesis edilen işlemde hukuka aykırılık bulunmadığı savunulmaktadır.
 
 ## Danıştay 6. D. 2018/9461 E., 2022/2030 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/762719000)
 
 …
 
@@ -115,6 +129,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay İdare Dava Daireleri Kurulu 2022/258 E., 2022/1668 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/804411600)
+
 …
 
 ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla …
@@ -126,6 +142,8 @@ Dosyada bulunan bilgi ve belgeler ile Mahkemelerinin E:… sayılı dosyasında 
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin … İdare Mahkemesi kararına yönelik yapılan istinaf başvurusunun gerekçeli reddi yolundaki … Bölge İdare Mahkemesi ... İdare Dava Dairesinin temyize konu … tarih ve E:…, K:… sayılı ısrar kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2018/1707 E., 2022/1450 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/762185800)
 
 …
 
@@ -150,6 +168,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2019/640 E., 2021/12745 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/727788100)
+
 Mersin İli, Erdemli İlçesi, …. Mahallesi, … ada … parsel, … ada … parsel, … ada … parsel sayılı taşınmazların maliki olan davacı tarafından, Erdemli yerleşimine ait kent bütününe ilişkin olarak yapılan ve belediye meclisinin … tarih ve … sayılı kararı ile onaylanan 1/5000 ölçekli nazım imar planı ile 1/1000 ölçekli uygulama imar planının … ada, … parsel sayılı taşınmaza ilişkin kısmı yönünden iptali istemiyle açılan davanın reddine ilişkin …. İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararının, 1/1000 ölçekli uygulama imar planının 8. sırasındaki plan notunun ilk cümlesinde yer alan "inşaat ruhsatı veya" kısmının bozulmasına, temyiz edilen diğer kısmının onanmasına yönelik Danıştay Altıncı Dairesinin 16/11/2016 tarih ve E:2015/6033 K:2016/7406 sayılı kararın bozulan kısmına uyularak; dava konusu 1/1000 ölçekli uygulama imar planının 8. sırasındaki plan notunun ilk cümlesinde yer alan "inşaat ruhsatı veya" kısmının iptali yolunda …. İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
 
 …
@@ -162,6 +182,8 @@ Bu durumda, 1/1000 ölçekli uygulama imar planının 8. sırasındaki plan notu
 
 ## Danıştay 6. D. 2019/20061 E., 2021/12187 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/786970600)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; yerinde yaptırılan keşif ve bilirkişi incelemesi sonucunda düzenlenen bilirkişi raporu ile dosyadaki bilgi ve belgelerin değerlendirilmesi sonucuna aşağıda yer verilen şekilde karar verilmiştir …
@@ -173,6 +195,8 @@ Bu durumda, 1/1000 ölçekli uygulama imar planının 8. sırasındaki plan notu
 2\. ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının avan proje yönünden kaldırılmasına ve bu kısma yönelik davanın incelenmeksizin reddine ilişkin kısmının BOZULMASINA …
 
 ## Danıştay 6. D. 2021/3612 E., 2021/12084 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/719586500)
 
 Danıştay Altıncı Dairesince verilen 22.12.2020 tarihli, E:2020/491, K:2020/13281 sayılı kararın, davanın reddi kısmının onanmasına ilişkin bölümü davacı vekili tarafından, iptale ilişkin kısmının onanmasına dair bölümü davalı İstanbul Büyükşehir Belediye Başkanlığı ile Fatih Belediye Başkanlığı vekili tarafından 2577 sayılı İdari Yargılama Usulü Kanununun 54. maddesi uyarınca düzeltilmesi istenilmektedir.
 
@@ -187,6 +211,8 @@ planının I-16 sayılı plan notu ile birebir aynı yönde hükümler taşıyan
 Açıklanan nedenlerle, .... İdare Mahkemesince verilen ...tarih ve E:..., K:...sayılı " 1/1000 ölçekli Fatih Tarihi Yarımada Koruma Amaçlı Uygulama İmar Planına yapılan itirazın zımnen reddine ilişkin işlemin iptali, uygulama imar planı notunun I-20 sayılı maddesi yönünden davanın reddi" yolunda .... İdare Mahkemesince verilen ...tarih ve E:..., K:...sayılı kararın uygulama imar planı notunun I-20 sayılı maddesi yönünden BOZULMASINA …
 
 ## Danıştay 6. D. 2016/1577 E., 2021/11917 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/801071200)
 
 Dava konusu İzmir-Manisa Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planının, aşağıda ayrıntısı yazılı itirazlar ile dava dilekçesinde sayılan plan hükümleri yönünden şehircilik ilkeleri, planlama esasları ve kamu yararına aykırı olduğundan iptali gerektiği iddia edilmektedir.
 
@@ -204,6 +230,8 @@ Dava konusu A (Genel iddialar yönünden) B- 2, B- 4, B- 5, B- 7, B- 13,B- 14, B
 
 ## Danıştay 6. D. 2020/4377 E., 2021/11520 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/703091800)
+
 …
 
 ... İdare Mahkemesi'nin … tarih ve E:…, K:… sayılı kararı ile; mahallinde yaptırılan keşif ve bilirkişi incelemesi sonucunda hazırlanan bilirkişi raporundaki tespitler ile dava dosyasında yer alan diğer tüm bilgi ve belgelerin birlikte değerlendirilmesinden, uyuşmazlık konusu taşınmazı kapsayan alanda 12.12.2014 tarihinde onaylanan 1/5000 ölçekli Pendik Tersane Kavşağı ve Çevresine ilişkin Nazım İmar Planı ile bu plana yapılan 06.08.2015 tarihli itirazın zımnen reddine ilişkin işlemde anılan parsel bakımından şehircilik ilkelerine, planlama esaslarına ve hukuka aykırılık bulunmadığı sonucuna ulaşıldığı gerekçesiyle davanın reddine karar verilmiştir.
@@ -213,6 +241,8 @@ Dava konusu A (Genel iddialar yönünden) B- 2, B- 4, B- 5, B- 7, B- 13,B- 14, B
 Davanın yukarıda özetlenen gerekçeyle reddine yönelik olarak yapılan istinaf başvurusunun kabulü ile anılan mahkeme kararının kaldırılarak, yukarıda özetlenen gerekçeyle dava konusu işlemlerin iptali yolundaki temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2019/18327 E., 2021/10761 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/743982800)
 
 …
 

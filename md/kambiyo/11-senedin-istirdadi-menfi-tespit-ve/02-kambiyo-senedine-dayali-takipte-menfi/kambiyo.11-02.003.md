@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2022/9301 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/875923600)
+
 Davacı vekili, davalı tarafından müvekkili ve ... aleyhine kambiyo senetlerine mahsus takip yoluyla icra takibi başlatıldığını, dava konusu bononun müvekkiline ait olduğunu, tahsil edilmesi için dava dışı...a teslim edildiğini ve haksız şekilde davalının eline geçtiğini, Bakırköy Cumhuriyet Başsavcılığı'nın 2019/36023 esas sayılı dosya üzerinden suç duyurusunda bulunulduğunu, soruşturmanın halen devam ettiğini, dava konusu bononun müvekkilinin rızasına aykırı olarak tedavüle çıkarıldığını, davalı ... ile müvekkili arasında hiçbir ilişki bulunmadığını ileri sürerek anılan bononun haklı bir sebebe istinaden davalıda bulunmadığının tespitine, haksız takibin iptaline, karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davacının haksız ve mesnetsiz itirazları ile kendisine ciro yolu ile geçen senedini ödemek istemediğini, davacının tüm ifadelerinde avukatı...dan bahsettiğini ancak onun hakkında dava açmadığını, bu durumun beraber hareket ettiklerini gösterdiğini, senedin tarafına beyaz ciro yolu ile geçmiş bir senet olduğunu, senedin üzerinde nakden ibaresinin yazılı olduğunu, senedin üzerindeki bilgileri davacının kendisinin yazdırdığını savunarak davanın reddine karar verilmesini talep etmiştir.
@@ -41,6 +43,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalının temyiz isteminin kabulü i
 
 ## Yargıtay 11. HD 2022/6923 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/863441100)
+
 Davacı vekili, teminat amacı ile düzenlemiş, vade tarihi boş şekilde tanzim edilerek davalı tarafa verilen ve davalı tarafça davacının rızası hilafına vade kısmına 04/01/2013 tarih yazılarak doldurulan senedin İstanbul 2.
 
 …
@@ -59,6 +63,8 @@ Bu açıklamalardan sonra somut olaya gelindiğinde, yapılan ödemelerin avalis
 Somut olayımızda borcun tamamı ödenmediğinden aval verenin sorumluluğu devam ettiğinden davanın reddine karar verilmesi bu gerekçe yönünden doğru olup …
 
 ## Yargıtay 11. HD 2022/6293 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/838307000)
 
 Davacılar vekili; müvekkillerinin tekstil işi ile uğraştıklarını ve Daima Tekstil'in de yetkilileri olduklarını, davalılarında tekstil işi ile uğraştığını, davacı müvekkillerinin davalı şirketten kumaş sipariş ettiğini ve kumaş piyasasında çok yaygın olduğu üzere davalı tarafından müvekkillerinden teminat istendiğini, sipariş edilen kumaşlara teminat olmak üzere istirdatı istenen 30/06/2016 tarihli 100.000 USD bedelli ve 30/9/2016 tarihli 100.000 USD bedelli senetlerin teminat olarak verildiğini, kumaş alım satım işleminin gerçekleştiğini müvekkillerinin söz verdikleri kumaşları davalıdan aldıklarını ancak verilen teminat senetlerinin taraflarına iade edilmediğini ayrıca icra takibine konu edildiğini belirterek senetlerin istirdatına ve borçlu olmadıklarının tespitine karar verilmesini talep etmiştir.
 
@@ -83,6 +89,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacılar vekilinin temyiz isteminin ka
 
 ## Yargıtay 12. HD 2021/9566 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/700807600)
+
 Takip dayanağı çekin lehtar Paradise Tarım Sebze Meyve İth.İhr.Tic.San.Ltd.Şti. adına düzenlendiği, çekte ilk cironun lehtara ait olduğu ve borçlu dava dışı ... ... Tarım Sebze ve Meyve Kom.Soğuk Hava Deposu Petrol Ürün.İnş.Kuym.San.Tic.Ltd.Şti.ne ciro edildiği, ciranta ... ... Tarım Sebze ve Meyve Kom. Soğuk Hava Deposu Petrol Ürün. İnş. Kuym. San.Tic. Ltd. Şti tarafından şikayetçi borçlu ... Nakliyat Meyve Suları Yaş Sebze Meyve Komisyonculuğu Oto Alım Satğm İnşaat Turizm Pazarlama San. Tic. Ltd Şti.ne ciro edildiği, şikayetçi ciranta tarafından da ... ... Tarım Sebze ve Meyve Kom. Soğuk Hava Deposu Petrol Ürün. İnş. Kuym. San.Tic. Ltd. Şti.ne geriye ciro edildiği ve son olarak dava dışı ciranta ... ... Tarım Sebze ve Meyve Kom.Soğuk Hava Deposu Petrol Ürün.İnş.Kuym.San.Tic.Ltd.Şti. tarafından takip alacaklısı Türk Ekonomi Bankası A.Ş.ye ciro edildiği görülmekle, çek tedavüle çıktıktan sonra ödenerek ilk cirantaya döndükten sonra tekrar tedavüle çıktığından ikinci tedavülden önceki ikinci cirantanın sorumluluğu açıklandığı üzere bulunmamakta, ancak keşideci,lehtar ciranta ve ilk ciranta ile takip alacaklısı hamil arasında sorumluluk bulunmaktadır.
 Zira ilk ciranta çeki yeniden tedavüle sokmakla ikinci cirantaya ciro etmeden önceki durumuna dönmüştür ve alacaklı tarafından ikinci ciranta hakkında takip yapılamayacağının kabulü gerekir.
 
@@ -91,6 +99,8 @@ O halde, ilk derece mahkemesince resen İİK'nun 170/a maddesi uyarınca takibin
 SONUÇ: Borçlunun temyiz itirazlarının kabulü ile, yukarıda yazılı nedenlerle 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesinin göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 373/1. maddesi uyarınca, Antalya Bölge Adliye Mahkemesi 12. Hukuk Dairesi’nin 03.02.2021 tarih ve 2020/1554 E.-2021/230 K. sayılı istinaf isteminin esastan reddine ilişkin kararının KALDIRILMASINA …
 
 ## Yargıtay 11. HD 2021/3951 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/670660400)
 
 Davacı vekili, davacı aleyhine davalı tarafından 130.000.-TL'lik borcu içeren bonoya (kambiyo senedine) dayalı olarak takip başlatıldığını, davalının davacının damadı olduğunu, 2014'ün yaz aylarında davalının davacıya "baba kredi çekeceğim kefil olur musun" diyerek senede imza attırdığını, davacının öz kızının eşine banka kredisi konusunda yardımcı olma maksadıyla imza attığını ve kandırıldığını, taraflar arasında böyle bir borcun olmadığını, senette "malen" kaydının da olduğunu ve bir mal alışverişinin de bulunmadığını belirterek, haksız ve kötü niyetli takip nedeni ile davacının borçlu olmadığının tespitine ve davalının %20 kötü niyet tazminatı ödemesine karar verilmesini istemiştir.
 
@@ -106,6 +116,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz isteminin kab
 
 ## Yargıtay 20. HD 2020/1073 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/592568900)
+
 Dava, kambiyo senedinden kaynaklanan menfi tesbit istemine ilişkindir.
 
 …
@@ -116,6 +128,8 @@ Adana 3. Asliye Hukuk Mahkemesince 6102 sayılı Türk Ticaret Kanununun 4. madd
 
 ## Yargıtay 12. HD 2020/217 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/575687000)
+
 Hal böyle olunca, çekin keşide tarihinde değişiklik yapılmasına ilişkin parafın keşideciye ait olmadığı iddia edilmiş olmakla, dairemizin yerleşik içtihatlarına göre paraf imzanın sahteliği iddiası ve buna göre de keşide tarihinin önceki haliyle ibraz süresinin geçirilmiş olması senedin kambiyo vasfını etkileyeceğinden ve ciranta tarafından da bu husus ileri sürülebileceğinden, mahkemece, HMK'nun 266. maddesi uyarınca yöntemince bilirkişi incelemesi yaptırılarak keşide tarihi üzerindeki paraf imzasının keşideci imzası ile aynı el ürünü olup olmadığı belirlenerek sonucuna göre bir karar verilmesi gerekirken eksik inceleme ve yazılı gerekçe ile hüküm tesisi isabetsizdir.
 
 Öte yandan ... Anadolu 11. İcra Hukuk Mahkemesi'nce 14.09.2017 tarihli celsede " Davacı yan takibe dayanak çekteki keşide tarihinin altındaki paraf imzanın keşideciye ait olmadığını iddia ettiğinden iş bu dosyada keşidecinin davanın taraf olmaması sebebi ile mahkememizce bu husus incelenemeyeceğinden davacı yana bu hususta ait olduğu hukuk mahkemesinde menfi tespit davası açması için 20 günlük kesin mehil verilmesine aksi halde iş bu dava dosyasında keşideci davanın tarafı olmadığından paraf imzanın keşideciye ait olup olmadığı yönünde bilirkişi incelemesinin mahkemece yapılamayacağı hususunun davacı vekiline ihtar edilmesine" şeklinde ara karar tesis edilmesi ve akabinde davacı tarafın verilen kesin sürede belirtilen husustaki iddiaları yönünden menfi tespit davası açmadığından bahisle yanılgılı değerlendirmeyle yazılı şekilde hüküm kurulması da doğru görülmemiştir.
@@ -123,6 +137,8 @@ Hal böyle olunca, çekin keşide tarihinde değişiklik yapılmasına ilişkin 
 SONUÇ : Borçluların temyiz itirazlarının kabulü ile ilk derece mahkemesince bir karar verilmek üzere Bölge Adliyesi Mahkemesi kararının, 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 373/1. maddeleri uyarınca KALDIRILMASINA …
 
 ## Yargıtay 15. HD 2019/5277 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/555899000)
 
 Asıl dava yönünden de; iş sahibince davalıya ciro edilerek verilen çekin tahsil edilip edilmediği araştırılıp, birleşen davada tespit edilecek eksik ve kusurlu işlerin giderim bedeli de dikkate alınarak menfi tespit isteminin esası ile ilgili hüküm kurulması, tamamı ile ilgili menfi tespit isteminde haklı olduğu kabul edilse dahi yapılacak araştırma sonucuna göre ciro edilen çek ödenmişse çekin ödendiği tarihten itibaren avans faizi ile birlikte bedelinin istirdatına karar verilmesi, icra takibine konu edilip ihtiyatî tedbir nedeni ile ödenmeyen bono ile ilgili istirdat kararı verilemeyeceğinden sadece borçlu bulunulmadığının tespitinin gerektiği'' belirtilmiş ise de; bu kez yapılan incelemede dosyada bulunan Türkiye İş Bankası ... Şubesi'nin 24.12.2012 tarihli yazısından asıl davanın konusu olan ve iş sahibi kooperatif tarafından davalı yükleniciye ciro edilerek verilen 25.08.2011 keşide tarihli, 12.500,00 TL bedelli 3240458 seri nolu çekin 25.08.2011 tarihinde ödendiği anlaşılmıştır.
 
@@ -134,6 +150,8 @@ dikkate alınarak menfi tespit isteminin esası ile ilgili hüküm kurulması, t
 
 ## Yargıtay 19. HD 2019/428 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/500618300)
+
 Mahkemece yapılan yargılama ve toplanan delillere göre, davanın kambiyo senetlerine mahsus haciz yolu ile başlatılan takibe dayanak 98.500.-TL bedelli, borçlusu ..., lehtar ... olan 31/04/1992 tanzim ve 15/02/2010 vade tarihli senet nedeniyle borçlu olmadığının tespiti ile bononun iptaline ilişkin olduğu, davacı tarafça senedin zamanaşımına uğradığı, bono üzerindeki miktarın düzenlenme tarihine göre değerlendirilerek alacağın 98,50 TL olduğu, davacının davalıya herhangi bir borcu bulunmadığı iddia edilmiş ise de T.T.K. hükümleri uyarınca açık senet düzenlenmesinin mümkün olduğu, senedin geçerli olduğu ve mevcut hali ile takibe konulmasında hukuka aykırılık bulunmadığı, alacağın zamanaşımına uğramadığı, senedin ödendiğinin ispat edilemediği ve davacı tarafça ileri sürülen hususların yazılı delille ispatlanamadığı gerekçesiyle davanın reddi ile davacı aleyhine tazminata hükmedilmesine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
 
 Dava kambiyo senetlerine mahsus yolla yapılan takibe yönelik menfi tespit davasıdır. Takip 06/06/2012 tarihinde bonoya dayalı olarak 98.500,00.-TL asıl alacak ve işlemiş faizi yönünden yapılmıştır. Takip dayanağı bononun tanzim tarihi 31/04/1992 ve vade tarihi 15/02/2010’dur. Davacının bu bonoya yönelik olarak keşideci sıfatıyla atılan imzanın eli ürünü olmadığı ve bononun zamanaşımına uğradığı yönündeki iddialarının mahkemece kabule şayan görülmemesi doğru ise de mahkemenin sair hususları incelemeden davayı reddetmesi doğru görülmemiştir. Takip dayanağı bononun tanzim tarihinde bono bedeli 98.500.-TL olup, 01/01/2005 tarihinde TL’den 6 sıfır atılarak YTL’ye geçilmiş, bu uygulama 01/01/2009 tarihinde kaldırılarak YTL’ye eşdeğer TL para birimi olarak kabul edilmiştir. Takip YTL’ye eşdeğer TL döneminde yapıldığına göre bono üzerindeki meblağın Eski TL dönemindeki meblağ olduğu dikkate alınarak, bundan 6 sıfır atılarak bono bedelinin takip tarihinde geçerli para birimine göre 0,0985 TL (YTL’ye eşdeğer TL) olduğunun kabulü gerekir.
@@ -142,6 +160,8 @@ Bu durumda mahkemece bono bedelinin bu kadar olduğu kabul edilip, bononun vades
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2018/6208 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/462880900)
 
 Mahkemece, davalı şirkete ait çeklerin çalındığı, ... . Sulh Hukuk Mahkemesi'nin 03/05/2012 tarih 2012/231 E.
 
@@ -154,6 +174,8 @@ Dava daha önceden bankaya ibraz edilmeyen çek yaprakları ile ilgili depo edil
 SONUÇ:Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2018/422 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/409276800)
 
 Davacı vekili, davalı ... Turizm AŞ tarafından davacı hakkında başlatılan icra takibine dayanak senedin bir kısım unsurları eksik olarak diğer davalı ... Turizm Ltd.
 
@@ -174,6 +196,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2017/1506 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/319224500)
+
 Davacı vekili, müvekkili şirket aleyhine iki adet bonodan dolayı davalı tarafından.... İcra Müdürlüğü'nün 2013/1336 Esas sayılı dosyasından takip başlatıldığını, oysa ki müvekkili şirketin yetkilisi ... 12.05.2012 de vefat ettiğini, şirket adına temsilci olarak ...
 
 …
@@ -187,6 +211,8 @@ Mahkemece, yapılan yargılama ve Adli tıp raporuna göre, nüfus ve ticaret si
 SONUÇ: Yukarıda açıklanan nedenlere hükmün BOZULMASINA …
 
 ## Yargıtay 9. HD 2017/164 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/318080000)
 
 Yerel mahkemece, davanın kabulüne karar verilmiştir.
 
@@ -209,6 +235,8 @@ Hüküm fıkrasının 4 numaralı bendindeki “2.880,00” rakamının çıkart
 …
 
 ## Yargıtay 12. HD 2016/14925 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/222796000)
 
 Somut olayda, alacaklının 14.11.2008 tarihinde takibe başladığı, borçlu şirkete çıkarılan ödeme emrinin bila tebliğ iade geldiği, borçlu ...'a ise 27/11/2008 tarihinde tebliğ edildiği, takibin borçlu ... yönünden kesinleştiği, alacaklının 24.11.2015'te takibi yenilediği ve yenileme emri ile birlikte ödeme emrinin borçlu şirkete 01.12.2015 tarihinde tebliğ edildiği, borçluların 20.03.2009 tarihinde Sulh Hukuk Mahkemesinde alacaklı aleyhine menfi tespit davası açtığı, bu davada alacaklının alacağını def'i yoluyla ileri sürdüğü, ... Sulh Hukuk Mahkemesi'nin 2009/465 E.-2013/186 K.sayılı kararı ile menfi tespit davasının reddine karar verildiği, kararın 03.12.2013 tarihinde kesinleştiği görülmektedir. Bu durumda, menfi tespit davasının reddine yönelik anılan bu mahkeme kararının davaya karşı itiraz ve def'ilerini sunan alacaklı yönünden bağlayıcı olduğu ve alacaklı hakkında zamanaşımını keseceği kuşkusuzdur.
 

@@ -20,6 +20,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay İdare Dava Daireleri Kurulu 2024/2796 E., 2025/1011 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1172051300)
+
 …
 
 ... İdare Mahkemesinin... tarih ve E:..., K:... sayılı kararıyla; dosyadaki bilgi ve belgeler ile yerinde yaptırılan keşif ve bilirkişi incelemesi sonucu düzenlenen raporun birlikte değerlendirilmesinden, davacı tarafından Ankara ili, Polatlı ilçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmaza ilişkin olarak 19/07/2017 kayıt tarihli dilekçe ile yapılan akaryakıt+LPG istasyonu kullanım amaçlı 1/5000 ölçekli nazım imar planı teklifinin reddine ilişkin ... tarih ve ... sayılı Büyükşehir Belediye Meclisi Kararının şehircilik ilkelerine, kamu yararı ve planlama esaslarına, imar mevzuatına aykırı olduğu gerekçesiyle iptaline karar verilmiştir.
@@ -42,6 +44,8 @@ Dava konusu işlemin iptaline ilişkin ... İdare Mahkemesi kararına yönelik y
 
 ## Danıştay 6. D. 2024/722 E., 2024/6103 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178721100)
+
 Ankara ili, Gölbaşı ilçesi, ... Mahallesi, 90 hektarlık alanda Ankara Büyükşehir Belediye Meclisinin ... tarih ve ... sayılı kararıyla ve Ankara Büyükşehir Belediye Meclisinin ... tarih ve ... sayılı kararıyla onaylanan 1/5000 ölçekli nazım ve 1/1000 ölçekli uygulama imar planı değişikliklerine dönülmesine ilişkin İmar ve Bayındırlık Komisyonu Raporu'nun 7. sayfasının ilk paragrafı olan "Park alanı düzenlenmesi gerektiği" şeklinde biten paragrafın tamamı çıkarılarak onaylanmasına yönelik Ankara Büyükşehir Belediye Meclisinin ... tarih ve ... sayılı kararının 5216 sayılı Büyükşehir Belediyesi Kanunu'nun 14. maddesi uyarınca yeniden görüşülmek üzere belediye meclisine iadesine ilişkin Ankara Büyükşehir Belediye Başkanlığının ... tarih ve ... sayılı kararının iptali istemiyle açılan davada, dava konusu işlemin iptali yolundaki ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararına karşı yapılan istinaf başvurusunun reddine dair ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen ... tarih ve E:..., K:... sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
 
 …
@@ -54,6 +58,8 @@ Açıklanan nedenlerle, imar planları yargı kararı ile iptaline karar verilen
 
 ## Danıştay 6. D. 2024/6364 E., 2024/6102 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178834300)
+
 Ankara ili, Gölbaşı ilçesi, ... Mahallesindeki yaklaşık 1200 Ha alanda plan değişikliğine yönelik ... tarih ve ... sayılı, ... tarih ve ... sayılı ve ... tarih ve ... sayılı kararlarla onaylanan imar planlarına ilişkin yargı kararlarının ve Ankara Büyükşehir Belediye Meclisinin ... tarih ve ... sayılı kararının uygulanması talebiyle yapılan başvurunun yargı sürecinin tamamlanmadığı gerekçesiyle reddine dair Ankara Büyükşehir Belediye Başkanlığının ... tarih ve ... sayılı kararının iptali istemiyle açılan davada, dava konusu işlemin iptali yolundaki ... İdare Mahkemesinin ... günlü, E:..., K:... sayılı kararına karşı yapılan istinaf başvurusunun reddine dair ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen ... tarih ve E:..., K:... sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
 
 …
@@ -65,6 +71,8 @@ Açıklanan nedenlerle, imar planları yargı kararı ile iptaline karar verilen
 ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen ... tarih ve E:..., K:... sayılı karar ve dayandığı gerekçe hukuk ve usule uygun olup bozulmasını gerektirecek bir sebep bulunmadığından, anılan kararın ONANMASINA …
 
 ## Danıştay 6. D. 2020/8503 E., 2024/3344 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1072348400)
 
 …
 
@@ -85,6 +93,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize 
 
 ## Danıştay 6. D. 2020/4052 E., 2024/2890 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108508500)
+
 Dava konusu Yönetmelik hükümlerinin aşağıda ayrıntısı yazılı iddialarla hukuka uyarlık bulunmadığı ileri sürülerek iptaline karar verilmesi gerektiği ileri sürülmektedir.
 
 …
@@ -97,6 +107,8 @@ Dava konusu Ankara Büyükşehir Belediye Başkanlığı Harita Şube Müdürlü
 
 ## Danıştay İdare Dava Daireleri Kurulu 2022/284 E., 2024/2605 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129872400)
+
 5216 ve 5393 sayılı Kanun'ların yukarıda anılan maddelerinde karayolu, yol, cadde, sokak, meydan ve benzeri yerler üzerinde araç park yerlerini tespit etmek, kapalı ve açık otoparklar yapmak, yaptırmak, işletmek, işlettirmek veya kiraya vermek bakımından belediyelere görev ve yetki verildiği, Kanunlar ile kendisine verilen yetkileri kullanmakta takdir yetkisi olan belediyelerin, bu yetkiyi kullanırken imar mevzuatına ve planlama yapılan alanda yürürlükte bulunan imar planı notlarına ve plan esas kararlarına uygun hareket ederek görevinin gereğini yerine getirmesi gerektiği, …
 
 …
@@ -104,6 +116,8 @@ Dava konusu Ankara Büyükşehir Belediye Başkanlığı Harita Şube Müdürlü
 Temyize konu kararın, Otopark Yönetmeliği'nin; 3. maddesinin 1. fıkrasının (k) bendinin "yeşil saha, parklar ile kamu kurum ve kuruluşlarına ait veya tahsisli taşınmazların bahçelerinin" ibareleri ile 6. maddesinin 4. fıkrasının "yeşil saha ve parklar ile ilgili kamu kurum ve kuruluşlarınca uygun görülen, Milli Eğitim Bakanlığına bağlı eğitim tesis alanları hariç, bu kuruluşlara ait veya tahsisli taşınmazların bahçeleri" ibarelerine ilişkin kısmının yukarıda belirtilen gerekçe ile ONANMASINA …
 
 ## Danıştay 8. D. 2022/811 E., 2022/7131 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/939624000)
 
 Kanunlarda belirtilmiş özel durumlar haricinde gerçek kişiler ile özel ve kamu hukuk tüzel kişileri arasında ayrım yapılamayacağı, bu durumun Anayasa ile güvence altına alınan "eşitlik" ilkesine aykırı olacağı, yürürlükten kaldırılan Genel Tebliğ'de doğrudan gerçek kişilerin ağaçlandırma amaçlı kiralama yapmasının engellenmediği, kademeli olarak öncelik sırasına göre gerçek kişilerin de bu tür yerleri kiralamasına izin verildiği, ancak dava konusu Genel Tebliğ'de belediye ve mücavir alan sınırları içerisinde ve onaylı nazım ve uygulama imar planlarında ağaçlandırılacak alan olarak ayrılan yerlerin sadece genel yönetim kapsamındaki kamu idareleri ile köy tüzel kişiliklerine tahsisine izin verildiği, gerçek ve tüzel kişilerin kiralamaya yönelik taleplerinin değerlendirilmeyeceğinin kural altına alındığı, ağaçlandırılacak yerlere birden fazla talep olması halinde istekliler arasında bir öncelik sıralaması yapılabileceği, ama yasaklama konulamayacağı; öte yandan, dava konusu 9. maddede belediye sınırları içerisinde ve onaylı nazım ve uygulama imar planlarında ağaçlandırılacak alan olarak ayrılan yerlerin köy tüzel kişilerine tahsisinin yapılabileceği belirtilmiş ise de, belediye
 sınırları içerisinde köy tüzel kişiliğinin bulunmasının hukuken mümkün olmadığı, tahsis yapılsa bile belediye sınırları dışındaki köy tüzel kişiliğinin bu sefer de ağaçlandırma yapamayacağı, büyükşehir belediyesinin sınırlarının il sınırlarıyla çakışır halde olduğu, bu haliyle sınırları dahilindeki tüm köylerin tüzel kişiliğinin son bulduğu; genel yönetim kapsamındaki idarelerin amaç ve yetkilerinde ağaçlandırma yapmanın sayılmadığı, bütçelerinde bunun için ödenek ayrılmadığı; dava konusu birel işlemde söz konusu taşınmazların Hazine çıkarlarına uygun olarak başka amaçlarda da kullanılabileceğinin belirtildiği; ancak, bu alanların imar planında "ağaçlandırma alanı" olarak belirlendiği, dolayısıyla başka amaçlarla değerlendirilemeyecekleri ileri sürülmektedir.
@@ -119,6 +133,8 @@ Nitekim, Tebliğ'in dava konusu 9. maddesinde de taşınmazların belediye ve m�
 
 ## Danıştay 6. D. 2021/5523 E., 2022/4891 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/786915400)
+
 …
 
 ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararına karşı yapılan istinaf başvurusunun kabulü ile mahkeme kararının kaldırılması ve dava konusu işlemlerin iptaline dair … Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen … tarih ve E:…, K:… sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
@@ -132,6 +148,8 @@ Mevcut imar planının mahkeme kararıyla iptaline karar verilmesi üzerine yap�
 Açıklanan nedenlerle, … Bölge İdare Mahkemesi …. İdari Dava Dairesince verilen … tarih ve E:…, K:… sayılı kararın BOZULMASINA …
 
 ## Danıştay 6. D. 2018/4085 E., 2021/14499 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/745188100)
 
 İzmir ili, Karabağlar ilçesi, ...Mahallesi, ...pafta, ...ada, ...sayılı parselin üzerindeki "resmi tesis alanı" şerhinin kaldırılması yönünde uygulama imar planı değişikliği için yapılan başvurunun zımmen reddine ilişkin işlemin iptali istemiyle iptali istemiyle açılmıştır.
 
@@ -153,6 +171,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin .... İd
 
 ## Danıştay 6. D. 2019/12981 E., 2021/8605 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/787198200)
+
 …
 
 ...
@@ -170,6 +190,8 @@ Taşınmazın kamulaştırılmasının davalı idarelerin bütçe imkanları dah
 
 ## Danıştay İdare Dava Daireleri Kurulu 2020/695 E., 2021/2108 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/716607100)
+
 Davalı idare tarafından, savunma dilekçesinde açıklanan nedenlerle, tesis edilen işlemlerde hukuka aykırı bir yön bulunmadığı ileri sürülmektedir.
 
 …
@@ -185,6 +207,8 @@ Nitekim, Tebliğ'in dava konusu 9. maddesinde de taşınmazların belediye ve m�
 Dava konusu işlemlerin yukarıda özetlenen gerekçeyle iptaline ilişkin Danıştay Sekizinci Dairesinin temyize konu 04/10/2019 tarih ve E:2015/8176 …
 
 ## Danıştay 6. D. 2019/12973 E., 2020/13585 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/786966600)
 
 Dava konusu imar planlarından önce, … Büyükşehir Belediye Meclisinin … tarih ve … sayılı kararı ile onaylanarak yürürlüğe giren 1/5.000 ölçekli nazım imar planına karşı davacı tarafından açılan davada …
 İdare Mahkemesince dava konusu işlemin iptali yolunda verilen … tarih ve E:…, K:.. sayılı karar gereklerinin yerine getirilmesi amacıyla dava konusu imar planlarının hazırlandığı, anılan kararda yapılan değerlendirme uyarınca gerekli bulunmayan belediye hizmet alanı ve sosyal kültürel tesis alanının kaldırıldığı, davacı taşınmazının orta yoğunluklu konut alanında planlandığı, bölge bütünüyle uyumlu planlama yapıldığı, dava konusu imar planları bakımından üst ölçekli plan niteliğinde olan 1/100.000 ölçekli çevre düzeni planında dava konusu planlama alanının mevcut plan stoku alanında kaldığı, gerekli donatı alanlarının ayrılması koşulu ile alt ölçekli planlarda konut veya konut+ticaret alanı kullanımı getirilmesinin plan hiyerarşisine aykırılık oluşturmadığı, konut alanı olarak planlanan alanın orta yoğunluklu olarak belirlenmesi kararının uygun olduğu gerekçesiyle davanın nazım imar planına yönelik kısmının reddine, 1/5.000 ölçekli imar planında konut alanı için belirlenen orta yoğunluk kararının 150-300 ki/ha yoğunluk değerini ifade ettiği, yoğunluk değerinin üst sınır olan 300 ki/ha olarak alınması halinde emsal değerinin 1,70, bu değerin 150 ki/ha olarak alınarak hesaplama

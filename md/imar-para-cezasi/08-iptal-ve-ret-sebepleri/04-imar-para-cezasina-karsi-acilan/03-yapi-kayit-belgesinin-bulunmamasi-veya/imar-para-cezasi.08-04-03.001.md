@@ -114,6 +114,8 @@ Temyize konu ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin ...tarih ve 
 
 ## Danıştay 6. D. 2022/2270 E., 2025/3400 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183707600)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; uyuşmazlığa konu imalatlara ilişkin düzenlenen ... tarihli ve ... numaralı yapı kayıt belgesinin sonradan güncelleme yoluyla yenilenen ... tarihli ve ... numaralı yapı kayıt belgesinin "(A) ve (G) blokta 31/12/2017 tarihinden sonra ilave inşaat alanı ihdas edilmiş olması" gerekçesiyle Muğla Valiliği Çevre ve Şehircilik İl Müdürlüğü Yapı Kayıt Belgesi Değerlendirme Komisyonunun ... tarihli ve ... sayılı kararıyla iptal edildiği; uyuşmazlığa konu imalatların ruhsat gerektiren esaslı değişiklikler olduğu ve anılan imalatların tespitine ve mühürlenmesine ilişkin 16/09/2019 tarihli yapı tatil tutanağının iptali istemiyle açılan davanın ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla reddedildiği ve bu karara karşı davacı tarafından yapılan istinaf başvurusunun ... Bölge İdare Mahkemesi ...
@@ -133,6 +135,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay İdare Dava Daireleri Kurulu 2024/572 E., 2025/59 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159248500)
+
 …
 
 ... İdare Mahkemesi'nin ... tarih ve E:..., K:... sayılı kararıyla …
@@ -147,6 +151,8 @@ Kararda yer verilen mevzuat hükümlerinin değerlendirilmesinden; afet riskleri
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin İdare Mahkemesi kararına yönelik yapılan istinaf başvurusunun gerekçe eklenerek reddi yolundaki ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı temyize konu ısrar kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2018/5259 E., 2024/7589 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131019200)
 
 Yapı Kayıt Belgesi Verilmesine İlişkin Usul ve Esaslar" başlıklı Tebliğin 8. maddenin 2. fıkrasındaki, yatırılan bedelin geri alınmayacağı ibaresinin idari bir yaptırım olduğu ve tebliğ ile düzenlenmesinin mümkün olmadığı, 4. maddenin 1. fıkrasının 5. bendinde yer alan "...31.12.2017..." tarihinin eşitliğe aykırı olduğu, zira bu tarihten sonra yapımına başlanan, kanun ve tebliğe kadar yapılan yapılar için belge verilmemesinin eşitlik ilkesi ile bağdaşmayacağı, 5. maddenin 1. fıkrasının b bendinin 5 numaralı cümlesindeki "lüks binalardan" ibaresinden kastedilenin ne olduğunun anlaşılamadığı, hastaneler ile lüks binaların bir tutulmasının da sosyal devlet anlayışı ile bağdaşmadığı, 5. maddenin 2. fıkrasının a bendinde belirsizliklerin bulunduğu, yapı ruhsatı bulunduğu halde yapı kullanma izni belgesi bulunmayan yapılardan bahsedilmediği, bedele eşit olarak katılım zorunluluğunun adaletsizlik olduğu, zira her bağımsız bölümün ekonomik değerinin farklı olduğu, 6. maddenin 2. fıkrasında yer alan “geçici olarak” ibaresinin mevzuata aykırı olduğu, verilen yapı kayıt belgesinin sağladığı imkanların daimi olması gerektiği, 6. maddenin 3. fıkrasının eşitlik ilkesine aykırı olduğu, yakın
 zamanda yapısı yıkılan veya ceza ödeyen vatandaşlar açısından adaletsizlik oluştuğu, yine 3194 sayılı Kanunun 42. maddesi uyarınca para cezalarının denetim şirketine veya yapı sahibine uygulandığı halde, Tebliğ ile getirilen düzenlemelerde yapı denetim şirketlerinin durumunun düzenlenmediği, 6. maddenin 8. fıkrasının mevzuata aykırı olduğu, zira yapı kullanma izin belgesi alınmadan işyeri açma ve çalışma ruhsatı düzenlenemeyeceği, 7. maddesinin 1 numaralı bendinde taksitlendirme imkanı tanınırken 4 numaralı bendinde tanınmamasının eşitliğe aykırı olduğu, 9. maddenin 1. fıkrasının son cümlesinde sorumluluğun maliklere bırakılmasının hukuka aykırı olduğu, zira doğacak zarardan idarelerin sorumlu olması gerektiği, 10. maddenin 2. fıkrasında yer alan “yanlış beyanda” ibaresinin Türk Ceza Kanununa aykırı olduğu ileri sürülmüştür.
@@ -164,6 +170,8 @@ Yapı kayıt belgesinin ilgilinin beyanı üzerine düzenlendiği göz önünde 
 1- 06/06/2018 tarihli, 30443 sayılı Resmi Gazetede yayımlanan "Yapı Kayıt Belgesi Verilmesine İlişkin Usul ve Esaslar" başlıklı Tebliğin 4. maddesinin 1. fıkrasının 1. cümlesi yönünden, 5. maddesinin 1. fıkrasının b) bendinin beş numaralı alt bendinde yer alan "lüks binalar" ve "hastane" sözcükleri yönünden ve aynı maddenin 2. fıkrasının (a) bendinin ilk cümlesi yönünden, 6. maddesinin 2. fıkrasında yer alan "...geçici olarak..." ibaresi ile 3. ve 8. fıkraları yönünden, 7. maddesinin 4. fıkrası yönünden, 8. maddesinin 2. fıkrasında yer alan "Yapı Kayıt Belgesi düzenlenemeyecek yapılar için bu belgenin düzenlendiğinin tespit edilmesi durumunda, Yapı Kayıt Belgesi iptal edilir, bu belgenin sağlamış olduğu haklar geri alınır" ibaresi yönünden DAVANIN REDDİNE oybirliğiyle …
 
 ## Danıştay 4. D. 2023/7047 E., 2024/1055 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1060384400)
 
 …
 
@@ -189,6 +197,8 @@ Temyize konu … Bölge İdare Mahkemesi ... İdare Dava Dairesinin … tarih ve
 
 ## Danıştay İdare Dava Daireleri Kurulu 2022/3130 E., 2023/1499 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/997428100)
+
 …
 
 … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla …
@@ -203,6 +213,8 @@ Davanın yukarıda özetlenen gerekçeyle kısmen süre aşımı nedeniyle kısm
 
 ## Danıştay 6. D. 2020/1853 E., 2022/10048 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/918448600)
+
 İstanbul İli, Tuzla İlçesi, … Mahallesi, … pafta, … parsel sayılı taşınmazda ruhsatsız yapılar yapıldığından bahisle, 3194 sayılı İmar Kanununun 42. maddesi uyarınca 156.941,18-TL para cezası verilmesine ilişkin … tarih ve … sayılı Tuzla Belediye Encümeni kararının iptali istemiyle açılan davanın reddi yolundaki ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararına karşı yapılan istinaf başvurusunun reddine dair … Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen … tarih ve E:…, K:… sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
 
 …
@@ -212,6 +224,8 @@ Davanın yukarıda özetlenen gerekçeyle kısmen süre aşımı nedeniyle kısm
 … Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen … tarih ve E:…, K:… sayılı karar ve dayandığı gerekçe hukuk ve usule uygun olup bozulmasını gerektirecek bir sebep bulunmadığından, anılan kararın ONANMASINA …
 
 ## Danıştay 6. D. 2021/6023 E., 2022/4670 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/788577500)
 
 Davanın reddi yolundaki İdare Mahkemesi kararının Danıştay Altıncı Dairesinin 10/10/2019 tarih ve E:2019/6057, K:2019/9092 sayılı kararıyla bozulması üzerine bozma kararına uyularak, uyuşmazlığa konu encümen kararına dayanak yapı tatil tutanağında yalnızca teras olan kısmın üstü kapatılarak kapalı alan oluşturulduğu yönünde beyana ve yalnızca ilgili alanın ruhsata aykırı yapılan alan olarak çizilmesine (taralı) rağmen, para cezasının bütün yapı üzerinden hesaplandığı;
 2981 sayılı Kanunun ilgili hükümleri uyarınca, süresi içerisinde yapılan af başvurularını, idarelerin belli bir sürede sonuçlandırma yükümlülüğü bulunduğu halde, somut olayda, idarece başvurunun sonuçlandırılmadığı ve buna ilişkin herhangi bir makul gerekçenin de belirtilmediği, bu durumda, yapının tamamın ruhsata aykırı olarak kabul edilmesinin ve aykırılıktan etkilenen alanın bütün yapı üzerinden hesaplanmasının mümkün olmadığı, dolayısıyla, yapının bütünü üzerinden hesaplanan (375m²) işbu davaya konu para cezasına ilişkin encümen kararında hukuka uyarlık bulunmadığı; öte yandan davacının bu yapı ile ilgili olarak 3194 sayılı İmar Kanununun geçici 16.maddesi uyarınca Yapı Kayıt Belgesi aldığı ve davalı idareye başvurduğu, her ne kadar idarece henüz bir değerlendirme yapılmadığı belirtilmiş ise de yapıda 31/12/2017 tarihinden sonra yapılan ilave ve değişiklikler hariç olmak üzere dava konusu encümen kararına konu kısımların İmar Barışı kapsamında kalması nedeniyle de dava konusu işlemin iptali gerektiği sonuç ve kanaatine varılmıştır.

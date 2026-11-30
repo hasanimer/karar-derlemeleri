@@ -112,6 +112,8 @@ Aydın Asliye Ticaret Mahkemesi'nin 08/01/2026 tarih ve 2024/469 Esas 2026/13 Ka
 
 ## İstanbul BAM 13. HD 2026/736 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203064500)
+
 Dava, 6102 sayılı TTK'nun 792 maddesi kapsamında açılan çek istirdadı istemine ilişkindir.
 
 …
@@ -137,6 +139,8 @@ Sigorta şirketine karşı açılan tazminat davası yönünden, özel kanun nit
 
 ## Adana BAM 9. HD 2026/635 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203235400)
+
 Davalı vekili cevap dilekçesi ile; dava konusu ... numaralı Üretici Kart ... Sigortası Poliçesi, ... numaralı Çiftçim Güvende Ferdi Kaza Sigortası Poliçesi, ... numaralı Çiftçim Güvende Ferdi Kaza Sigortası Poliçesi, ... numaralı Ferdi Kaza Sigortası Poliçesi, ... numaralı Ferdi Kaza Sigortası poliçesinde ... ...
 
 …
@@ -146,6 +150,8 @@ A.Ş. arasında ... müşteri numarası ile Genel Kredi Sözleşmesi imzalandı�
 başvurulmaksızın eldeki davanın açıldığı, bu itibarla eldeki davada bu davacı yönünden dava şartının gerçekleşmediği, anılan dava şartının dava açıldıktan sonra giderilebilecek dava şartı niteliğinde olmadığı anlaşılmakla 6100 sayılı HMK'nın 115/1. ve 114/2.maddeleri ile 6102 sayılı Türk Ticaret Kanununun 5/A maddesi hükümleri gözetilerek 6100 sayılı HMK'nın 115/2.maddesi gereğince işbu davacı yönünden dava şartı noksanlığından davanın usulden reddine karar verildiği anlaşılmıştır.
 
 ## Kayseri BAM 6. HD 2026/511 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196573400)
 
 Davalı vekili cevap dilekçesinde özetle; davacı tarafından ikame edilen davanın usul ve yasaya aykırı olduğundan davanın öncelikle usulden reddini, kabul edilmemesi halinde esastan reddi gerektiğinin, davacıların, sebepsiz zenginleşmeye dayalı tazminat talebi ile açtığı haksız ve mesnetsiz davanın reddi gerektiğinin, davacıların iddia ve taleplerinin tamamen haksız, ayrıca kötü niyetli olduğunu, her türlü talep ve dava hakkı saklı kalmak kaydıyla, müvekkili aleyhine kurulan ihtiyati haciz ara kararının kaldırılmasını, haksız ve mesnetsiz davanın reddini, yargılama giderleri ve ücreti vekaletin davacı tarafa yükletilmesine karar verilmesini arz ve talep ettikleri görülmüştür.
 
@@ -167,6 +173,8 @@ KAYSERİ 2.ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 24/12/2025 tarih
 
 ## İstanbul BAM 13. HD 2026/392 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195954700)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:Mahkemece; 6100 sayılı HMK'nın 392. maddesi uyarınca ihtiyati tedbir talep edenin haksız çıktığı takdirde karşı tarafın ve üçüncü kişilerin bu yüzden uğrayacakları muhtemel zararlara karşılık teminat göstermek zorunda olduğu, bu nedenle ihtiyatı tedbire hükmedilirken karşı tarafın uğraması muhtemel zarara karşılık tarafların hak ve menfaat dengelerine uygun bir teminat takdir edildiği, uyuşmazlığa konu çekin tahsil edilmesi halinde "Mevcut durumda meydana gelebilecek bir değişme sebebiyle hakkın elde edilmesinin önemli ölçüde zorlaşacağından ya da tamamen imkansız hale geleceğinden veya gecikme sebebiyle bir sakıncanın yahut ciddi bir zararın doğacağından endişe edilmesi" halinin mevcut olacağı, İzmir 3.
 
 …
@@ -179,6 +187,8 @@ A.Ş.'nin işbu dosyada taraf olmayan ancak karşı yan ile aynı işi yapan ...
 Davacının istinaf başvurusunun KISMEN KABULÜ İLE,İstanbul 19. Asliye Ticaret Mahkemesi'nin 07/01/2026 tarihli ve 2025/804 Esas sayılı ara kararının HMK'nın 353/1-b2 maddesi uyarınca KALDIRILMASINA …
 
 ## Sakarya BAM 7. HD 2026/360 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199686800)
 
 İlk derece mahkemesince yapılan yargılama ve tüm dosya kapsamı birlikte değerlendirildiğinde; " ... 1-Arabuluculuk dava şartının bulunmaması sebebiyle davanın USULDEN REDDİNE ...
 
@@ -236,6 +246,8 @@ Somut olayda, davacı tarafından dava konusu çek sebebiyle davalıya borçlu o
 
 ## İstanbul BAM 15. HD 2026/82 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190815100)
+
 Dava; şirketin borçlu olmadığının tespiti ile çeklerin iptaline ve icra tazminatına ilişkin olup, mahkemece davacı vekilinin davasının davanın arabulucuya başvurmadan açılmış olduğu anlaşıldığından HMK 114, TTK 5/A ve Arabuluculuk Kanunu 18/A-2 maddesi gereğince davanın usulden reddine dair verilen karara karşı davacı yanca yanca istinaf talebinde bulunulmuştur.
 
 …
@@ -259,6 +271,8 @@ DAVACI TARAFINDAN İLERİ SÜRÜLEN İSTİNAF SEBEPLERİ :
 Somut olayda, uyuşmazlığın kambiyo senedinden kaynaklandığı dolayısıyla, ticari dava olduğu ve Ticaret Mahkemesi'nin görevli olduğu, davanın 10/10/2024 tarihinde açıldığı ve dava tarihi itibariyle menfi tespit ve istirdat davalarının zorunlu arabuluculuğa tabi olduğu anlaşılmaktadır.
 
 ## Kayseri BAM 6. HD 2025/2379 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182733400)
 
 Davacı vekilinin dava dilekçesinden özetle; müvekkilinin kuyumcuda çalıştığını, davalıların müvekkilinden altın aldıklarını, altın bedelini ödeyeceklerine ilişkin müvekkilinde güven oluşturduklarını ve ödeme aracı olarak 31.08.2024 düzenleme tarihli senedi düzenlediklerini, senedin ödeme tarihinin 10/09/2024 olduğunu, müvekkilinin davalıları tanıdığından hemen ödeme tarihinde senedi icra takibine konu etmediğini, ödeme yapılmaması üzerine Kayseri Genel İcra Dairesinde ... sayılı icra takibini başlattığını, takibe davalıların haksız olarak itiraz ettiklerini beyan ederek, alacağının davalılardan müşterek ve müteselsilen 10.09.2024 tarihinden itibaren işleyecek faizi ile birlikte tahsilini, yargılama giderleri ile vekalet ücretinin davalılar üzerinde bırakılmasına karar verilmesini talep etmiştir.
 

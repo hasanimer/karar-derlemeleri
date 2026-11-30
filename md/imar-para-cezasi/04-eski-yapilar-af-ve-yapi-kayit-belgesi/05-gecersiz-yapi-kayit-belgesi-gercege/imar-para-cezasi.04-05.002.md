@@ -125,6 +125,8 @@ Yukarıda aktarılan mevzuat hükümlerinin değerlendirilmesinden; yalnızca 31
 
 ## Danıştay 4. D. 2025/361 E., 2025/4823 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194883400)
+
 İstanbul ili, Beykoz ilçesi, ... Mahallesi, ... Caddesi, No:... kapı numaralı, ... ada, ... parsel sayılı taşınmazda ruhsatsız inşai faaliyet yapıldığının 2960 sayılı Boğaziçi Kanunu uyarınca düzenlenen ... tarih ve ... sayılı yapı tatil tutanağı ile tespit edildiğinden bahisle 3194 sayılı İmar Kanununun 42. maddesi uyarınca davacıya toplam 1.900.107,92-TL para cezası verilmesine ve 2960 sayılı Boğaziçi Kanunu'nun 13. maddesi uyarınca ruhsatsız yapının yıkılmasına ilişkin ... tarih, .../... sayılı Beykoz Belediye Encümeni kararının iptali istenilmiştir.
 
 …

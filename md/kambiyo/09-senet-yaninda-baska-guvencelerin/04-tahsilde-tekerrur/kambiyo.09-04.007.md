@@ -59,6 +59,8 @@ Tüm dosya kapsamı üzerinden yapılan değerlendirmede; davacının 06/05/2023
 
 ## Ankara BAM 26. HD 2026/356 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199356900)
+
 Davalı ... Sigorta Anonim Şirketi vekili, ... plakalı aracın davalı sigorta şirketi nezdinde 01.04.2018-01.04.2019 tarihleri arasında ihtiyari mali mesuliyet teminatını havi genişletilmiş kasko sigorta poliçesi ile sigortalı olduğunu, sigortalı araç sürücüsü ...'ün kazanın meydana geldiği anda 1.63 promil alkollü olması ve ehliyetinin bulunmaması sebebiyle davalı sigorta şirketinin sorumluluğunun bulunmadığını, kabul anlamına gelmemek kaydıyla davalı şirketin sorumluluğunun poliçe limiti olan 50.000,00TL ile sınırlı olduğunu belirterek davanın reddini savunmuştur.
 
 …
@@ -67,6 +69,8 @@ Somut olayda, davanın kısmen kabulü ile, tahsilde tekerrür teşkil etmemek k
 Sigorta Anonim Şirketinin Zorunlu trafik sigortası kapsamında hüküm altına alınan 182.309,64-TL hasar tazminatı ve 120.000,00-TL araç değer kaybı ile poliçe limiti dahilinde sınırlı sorumlu olmak kaydıyla) (davalı ... Sigorta A.Ş. Poliçe limiti dahilinde işbu karar ile hüküm altına alınan araç hasar tazminatı ve değer kaybı ile araç mahrumiyet bedelinden sorumlu olmak kaydıyla) karar verilmiş, dosyada sadece davalı sigorta şirketlerinin davalı olması ve sorumluluklarının poliçe limiti ile sınırlı olmasına rağmen hem poliçe limiti ile sınırlı hemde tazminatın tamamından sorumlu olacak şekilde denetim ve infazda tereddüt yaratacak şekilde hüküm kurulduğu gibi gerekçe ile hüküm arasında çelişki de bulunduğundan HMK'nın 297/2 ve 298/2. maddesindeki aykırı şekilde kurulan hükmün kaldırılmasına karar vermek gerekmiştir.
 
 ## İstanbul BAM 12. HD 2026/351 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198593900)
 
 İLK DERECE MAHKEME KARARI :
 Mahkemece, bilirkişi raporunda takipten sonra yapılan tahsilatlar dikkate alınarak dava tarihi itibariyle davacının davalıdan, 409.282,95-TL asıl alacak, 10.247,62-TL asıl alacak, 40.305,29-TL asıl alacak olmak üzere toplam 459.835,86-TL asıl alacak ve taleple bağlı kalınarak 38.241,33 TL işlemiş faiz olmak üzere toplam 498.077,19-TL nakdi alacak; kredi sözleşmesi gereği iade edilmeyen 8 adet çek yaprağı yönünden 12.800-TL gayrinakdi alacağının bulunduğu; kredi sözleşmesini 500.000-TL kefalet limitiyle müşterek borçlu müteselsil kefil sıfatı ile imzalayan davalının borcun tamamından kefalet limiti ile sorumlu tutulması gerektiği ve davalının, krediyi kullanan şirket ortaklığından ayrılmış olmasının kefalet sorumluluğunu kaldırmayacağı gerekçesiyle, davanın kabulü ile dava tarihi itibariyle davalının icra takibine toplam 459.835,86-TL asıl alacak ve taleple bağlı kalınarak 38.241,33-TL işlemiş faiz olmak üzere toplam 498.077,19-TL nakdi alacağa ve 12.800-TL gayrinakdi alacağa yönelik itirazının iptali ile takibin, dava tarihi olan 09/01/2020 tarihinden itibaren 10.247,62-TL ve 409.282,95-TL olmak üzere toplam 419.530,57-TL asıl alacak miktarına yıllık %90;
@@ -77,6 +81,8 @@ Mahkemece, bilirkişi raporunda takipten sonra yapılan tahsilatlar dikkate alı
 Davalı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2026/350 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198577100)
 
 Dava; Alacak istemine ilişkindir.
 
@@ -92,6 +98,8 @@ Esas sayılı icra dosyalarına konu borcun 29/11/2022 tarihinde ödendiği ve s
 İlk derce mahkemesince mükerrer tahsilat bulunmadığına dair kabulü açıklanan gerekçe nedeniyle yerinde değildir.Bu kapsamda, çek lehtarı davacı tarafından, çekin teminat altına aldığı asıl borcun ödenmesi sonrasında davalı yönünden çekin bedelsiz kaldığı ve bedelsiz çekin davacıya teslimi gerektiği halde, iade edilmeyerek çek keşidecisinden yeniden tahsilat yapılması ile davalının sebepsiz zenginleştiği anlaşıldığı gibi çekin doğrudan keşideciye tesliminden kaynaklı olarak çek lehtarı davacının kambiyo hukukundan kaynaklı olarak keşideciye başvuru imkanını yitirdiği ve davacının en fazla çek bedeli kadar zarara uğradığının kabul edilmesi gerekir. Davaya cevap dilekçesi sunmayan ve 6100 sayılı HMK m.
 
 ## Sakarya BAM 7. HD 2026/318 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199583600)
 
 Davalı vekili cevap dilekçesinde özetle; dava açmadan önce zorunlu arabuluculuk kanun yoluna başvurulmadığını, bu sebeple davanın usulden reddinin gerektiğini, menfi tespit talebi ve ecrimisil talebine ilişkin dava değeri belirtilmediğini, menfi tespit davasının belirsiz alacak davası olarak açılamayacağını, davacı tarafından 125.000,00-TL maddi 125.00,00-TL manevi tazminat talep edilmesine rağmen menfi tespit ve ecrimisil talebi için bir dava değeri belirtilmediğini, bu sebeple bu taleplerinin usulen reddini gerektiğini, Şile İcra Dairesinin 2018/1644 Esas sayılı dosyası bakımından davalı banka ile borçlu şirket arasında Genel Kredi Sözleşmesi imzalandığı ve diğer davacıların bu sözleşmeye kefil olduklarını, GKS kapsamında borçluya krediler kullandırıldığını ve kredili mevduat hesabı açıldığını, davacıların ihtiyaç kredisi sözleşmesi ve kredili mevduat hesabı sözleşmesinden kaynaklı borçlarından dolayı davacılara ihtarname gönderildiğini ve mevcut borçlarının yasal süresi içerisinde ödenmesi aksi halde takibe geçileceğinin belirtildiği, davacıların ihtarnameye rağmen borçlarını ödemediklerini, davacılar tarafından Şile İcra Hukuk Mahkemesinin 2019/76 Esas sayılı dosyası ile takibe
 ve yetkiye itiraz ettiklerini, mahkemece işbu davanın reddine karar verildiğini, İstanbul 25.
@@ -112,6 +120,8 @@ Eldeki davada; Yargıtay İBBGK'nun 2021/2 E., 2023/1 K. ve 20.1.2023 tarihli ka
 
 ## İstanbul BAM 12. HD 2026/310 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198346200)
+
 Buna göre davalı yöneticinin TTK'nın 553. maddesi kapsamındaki eylemi nedeniyle sorumluluğuna yol açan davacılara verdiği zararın bulunup bulunmadığı ve varsa bu zararın yönetici davalı ile sigorta poliçesi kapsamında davalı sigorta şirketinden istenip istenemeyeceği belirlenerek sonucuna göre karar verilmelidir. Tabidir ki yargılama sonucunda alacak tespit edilir ise, söz konusu Yargıtay ilamında belirtildiği üzere, aynı alacağın dava dışı şirketin iflas masasına kayıtlı olduğu gözetilerek, tahsilde tekerrür olmamak kaydıyla varsa davacıların alacağının tahsiline hükmedilmesi gerekmektedir.
 
 …
@@ -119,6 +129,8 @@ Buna göre davalı yöneticinin TTK'nın 553. maddesi kapsamındaki eylemi neden
 Davacı vekilinin istinaf başvurusunun kabulüne; İstanbul Anadolu ... Asliye Ticaret Mahkemesi'nin .../10/2024 Tarih 2020/.... Esas 2024..... Karar sayılı kararın HMK'nın 353(1)a-6 gereği KALDIRILMASINA;
 
 ## İstanbul BAM 9. HD 2026/276 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195752100)
 
 2-)Davacı (Baba) ...'ın maddi tazminat (...) davasının KABULÜ ile, toplam 82.682,45 TL maddi tazminatın; davalılar ... ve .... Şti. yönünden haksız fiil/kaza tarihi olan 29.11.2017 tarihinden itibaren işleyecek yasal faiziyle birlikte ; davalı sigorta şirketi yönünden ise toplam 10.821,21 TL maddi tazminatın temerrüt tarihi olan 08.02.2018 tarihinden itibaren işleyecek yasal faiziyle birlikte davalılardan (davalı sigorta şirketin, trafik sigorta poliçesi limiti olan 330.000 TL ile sınırlı ve sorumlu olması ve tüm davalılar yönünden tahsilde tekerrür olmamak kaydıyla) müştereken ve müteselsilen alınarak davacı ...'a verilmesine, …
 
@@ -140,6 +152,8 @@ Davalı Sigorta şirketi vekili cevap dilekçesinde özetle; davanın yetkisiz m
 
 ## İstanbul BAM 16. HD 2026/249 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193750300)
+
 Dava, imza inkarına dayalı menfi tespit istemine ilişkindir.İlk derece mahkemesince davanın kabulüne karar verilmiştir. Bu karara karşı davalı vekili, yasal süresi içinde istinaf kanun yoluna başvurmuştur.İstinaf incelemesi, HMK'nın 355. maddesi gereğince, ileri sürülen istinaf başvuru nedenleri ve kamu düzeni yönüyle sınırlı olarak yapılmıştır.Davalı vekilinin usule ilişkin istinaf sebepleri; davanın İstanbul ....İcra Dairesi'nin ... Esas sayılı dosya yönünden konusuz kaldığı, davacının menfi tespit davası açmakta hukuki yararı olmadığına ilişkindir. Dava konusu olan her iki çekte davacı keşideci konumunda olmakla davacının menfi tespit davası açmakta hukuki yararı vardır. Dava konusu olmayan İstanbul ...İcra Dairesi'nin ... Esas sayılı dosyasında takip; dava konusu olan İstanbul ....İcra Dairesi'nin ...
 Esas sayılı dosyası ile tahsilde tekerrür olmamak üzere başlatılmış ve takip dosyası infazen kapatılmış ise de; davacı ilgili dosyada borçlu konumunda olmayıp UYAP'taki tahsilat makbuzlarına göre ödemeler de takip borçlusu ... ..ŞTİ tarafından yapıldığı, iş bu davaya konu çekte davacının keşideci sıfatı ile yer aldığı, çekin davacıya iade edildiğine dair bir bilgi ve belge de olmadığı dikkate alındığında davanın kısmen konusuz kaldığı iddiası yerinde görülmemiş, esasa ilişkin istinaf istemleri incelenmiştir.Somut uyuşmazlıkta; ATK önraporuna istinaden mahkemece dava konusu çeklerin tarihlerinden önceki ve sonraki tarihli yeteri kadar mukayese belge aslı toplandığı, kök raporda ise çeklerde yer alan keşideci imzalarının basit tersimli olduğu belirtilerek;
 " ...keşideci imzaları ile ... ...'ün mukayese imzaları arasında; tersim biçimi, işleklik derecesi, alışkanlıklar, istif, eğim, doğrultu, seyir, hız ve baskı derecesi bakımından farklılıklar saptandığından söz konusu imzaların mevcut mukayese imzalarına kıyasla kuvvetle muhtemel .... ...'ün eli ürünü olmadığı,..." yönünde kanaat bildirildiği, davalının süresi içinde aksi yönde delil bildirmediği, imza sahteliğinin mutlak defi niteliğinde olup herkese karşı ileri sürülebileceği de dikkate alındığında mahkemece yeterli nitelikteki ATK raporuna göre davanın kabulüne karar verilmesinde usul ve esas yönünden hukuka aykırılık görülmemiş, davalı vekilinin istinaf isteminin esastan reddine karar verilmiştir.
@@ -149,6 +163,8 @@ Esas sayılı dosyası ile tahsilde tekerrür olmamak üzere başlatılmış ve 
 1-6100 sayılı HMK'nın 353/1-b-1 maddesi gereğince, davalı vekilinin yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2026/228 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200484900)
 
 Davacı dava dilekçesinde özetle; Davalı Banka tarafından Gaziantep 3. Noterliği'nin 26/11/2017 tarih ve 25154 yevmiye no'su ile ... Bankası A.Ş. tarafından gönderilen hesap kat ihtarnamesi ile kredi hesaplarının kat edildiğini, usulüne uygun eş muvafakati alınmadığını, bu nedenle kefaletin geçerli olmadığını, Davacı bankanın, aleyhine başlattığı Gaziantep 13.İcra Müdürlüğü'nün 2017/107358 Esas sayılı icra takibinin kefaletin geçerli olmaması nedeni ile iptali gerektiğini ileri sürerek borçlu olmadığının tespitine ve davalı tarafın kötüniyet tazminatına mahkum edilmesine karar verilmesini talep ve dava etmiştir.
 
@@ -171,6 +187,8 @@ Yukarıda açıklanan ilke ve kurallar göz önünde bulundurulmak suretiyle bu 
 Ankara 5. Asliye Ticaret Mahkemesi'nin10/05/2023 tarih ve 2018/369 Esas 2023/327 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2026/220 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195955400)
 
 Kaldı ki müşteri fonlarının korunmasına ilişkin düzenlemeler, -haciz edilir ise istihkak prosedürü kapsamında- icra takibinin aşamalarında ileri sürülebilecek hususlar olup, ihtiyati haciz kararının kaldırılması talebinin değerlendirilmesinde dikkate alınacak bir husus değildir.İtiraz eden vekilinin, müvekkil şirketin kambiyo senedinden kaynaklanan doğrudan bir borcu bulunmadığı yönündeki iddiası yerinde görülmemiştir. Dosyada mevcut bono incelendiğinde, itiraz eden şirketin senet üzerinde borçlu/keşideci/kefil/ciranta sıfatlarından biri ile yer aldığı, dolayısıyla kambiyo senedinden kaynaklanan müteselsil sorumluluk kapsamında alacaklıya karşı sorumlu olduğu anlaşılmaktadır. TTK'nın 778. maddesi atfıyla 724. maddesi uyarınca, poliçeyi düzenleyen, kabul eden, ciro eden veya aval veren kişiler, hamile karşı müteselsilen sorumludurlar. Bu nedenle borçlunun kambiyo senedinden kaynaklanan sorumluluğu bulunmaktadır.İtiraz eden vekilinin, alacağın çekişmeli ve yargılamayı gerektirdiği yönündeki iddiası da yerinde değildir. İhtiyati haciz kararı verilebilmesi için alacağın kesin olarak ispatlanması gerekmeyip, "yaklaşık ispat" yeterlidir.
 Kambiyo senetleri, kıymetli evrak niteliğinde olup, kayıtsız şartsız borç ikrarını içermektedir. Alacaklı tarafından ibraz edilen bono, alacağın varlığını yaklaşık olarak ispata yeterli güçte bir belgedir. Yargılama gerektiren iddiaların varlığı, ihtiyati haciz kararının kaldırılması için tek başına yeterli bir gerekçe değildir. Zira ihtiyati haciz, geçici hukuki koruma tedbiri niteliğinde olup, asıl uyuşmazlığın çözümünden önce alacağın teminat altına alınmasını amaçlamaktadır.İtiraz eden vekilinin, müvekkil şirketin iş dünyasında saygın bir kuruluş olduğu ve mal kaçırmaya tenezzül etmeyeceği yönündeki beyanları, hukuki bir itiraz mahiyetinde olmayıp, ihtiyati haciz kararının kaldırılması için yasal bir dayanak teşkil etmemektedir. İhtiyati haciz kararının verilmesi, borçlunun güvenilirliği veya itibarına göre değil, İİK'da aranan objektif şartlara göre değerlendirilmektedir.
@@ -198,6 +216,8 @@ Mahkemece davalı sigorta şirketinin sorumluluğunun maddi tazminat davasında 
 Asıl ve birleşen dava davalısı ... ... Sigorta Şirketi vekilinin istinaf kanun yolu başvurusunun KISMEN KABULÜ ile, mahkemece verilen hükmün HMK’nın 353/(1)-a-.... maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 12. HD 2026/116 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189556400)
 
 İHTİYATİ HACİZ KARARI : Mahkemece; alacaklı banka vekilinin bir adet bonoya dayalı talepde bulunması üzerine, 01.08.2025 tarihli d.iş karar ile; alacaklının borçlulardan alacağı olan (143.595.574,35-TL)'nin tahsilinin ifasını temin bakımından, vaki isteği İ.İ.K.'nun 257.maddesi 1.fıkrasına uygun bulunduğundan borçlunun/borçluların ve üçüncü şahısların muhtemel zarar ve ziyanlarına karşı %15 oranında (21.539.336,15-TL) teminat yatırılması suretiyle tahsilde tekerrür olmamak kaydıyla, borçlunun/borçluların taşınır ve taşınmaz malları ile üçüncü şahıslardaki hak ve alacaklarının borca yeter miktarının İcra İflas Kanunu'nda gösterilen muayyen tahditler dairesinde ihtiyaten haczine karar verilmiştir.
 

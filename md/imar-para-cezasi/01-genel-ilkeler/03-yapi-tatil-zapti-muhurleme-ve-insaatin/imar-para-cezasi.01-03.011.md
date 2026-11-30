@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 4. D. 2023/8792 E., 2024/3796 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1090350500)
+
 Davacı tarafından, Edirne İli, Lüleburgaz İlçesi'nde bulunan "..." ünvanlı işyeri ile ilgili 19/07/2022 tarihinde tutulan tutanak doğrultusunda ruhsat iptaline ilişkin işlemin geri alınması ve mühürleme işleminin kaldırılmasına ilişkin talebin reddine dair ... tarih ve ... sayılı işlem ile 20/09/2022 tarihli mühürleme işleminin iptali istenilmiştir.
 
 …
@@ -45,6 +47,8 @@ getirilmesinin mümkün bulunmadığı, ayrıca, işyeri açma ve çalışma ruh
 Temyize konu ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2024/446 E., 2024/3596 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158763400)
 
 İstanbul ili, Bakırköy ilçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmaz üzerindeki yapıda ruhsat ve eklerine aykırı imalatlar yapıldığından bahisle 3194 sayılı İmar Kanunu'nun 42. maddesinin 2. ve 3. fıkraları uyarınca idari para cezası verilmesine ilişkin ... tarih ve ... sayılı Bakırköy Belediye Encümeni kararının iptali istemiyle açılan davada; ... İdare Mahkemesinin ... tarih ve E:... sayılı kararı ile dava konusu işlemin yürütmesinin durdurulmasına karar verilmesi üzerine, kararda yer verilen gerekçeler doğrultusunda tesis edilen 3194 sayılı Kanun'un 42. maddesinin 2. fıkrası uyarınca 310.586,45.-TL ve aynı maddenin 3. fıkrası uyarınca 4.649,14-TL olmak üzere toplam 315.235,59-TL idari para cezası verilmesine ilişkin ... tarih ve ... sayılı Bakırköy Belediye Encümeni kararının iptali istenilmiştir.
 
@@ -75,6 +79,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin İdare M
 
 ## Danıştay İdare Dava Daireleri Kurulu 2023/2475 E., 2024/1347 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1084907300)
+
 Davacıya ait İstanbul ili, Beşiktaş ilçesi, ... ada, ...parsel sayılı taşınmazda bulunan binada ve komşu taşınmazda ... tarih ve ... sıra sayılı yapı tatil tutanağı ile tespit edilen imara aykırılıklar ile birlikte binanın tamamının 2960 sayılı Boğaziçi Kanunu'nun 13. maddesinin 1. fıkrasının (a) bendi uyarınca yıktırılmasına ilişkin İstanbul Büyükşehir Belediye Encümeninin... tarih ve... sayılı kararının iptali istenilmiştir.
 
 …
@@ -102,6 +108,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin İdare Mahkemesi kara
 
 ## Danıştay İdare Dava Daireleri Kurulu 2023/1023 E., 2024/1344 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1096537000)
+
 Davacıya ait İstanbul ili, Üsküdar ilçesi, ... (... ) Mahallesi, ... ada, ... parsel sayılı taşınmazda, imara aykırı faaliyet nedeniyle tanzim edilen ... tarih ve ... sıra sayılı yapı tatil tutanağı ile tespit edilen aykırılıkların tamamının 2960 sayılı Boğaziçi Kanunu'nun 13. maddesinin 1. fıkrasının (b) bendi uyarınca yıktırılarak projesine uygun hale getirilmesine ilişkin İstanbul Büyükşehir Belediye Encümeninin ... tarih ve... sayılı kararının iptali istenilmiştir.
 
 …
@@ -126,6 +134,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin İdare Mahkemesi kara
 
 ## Danıştay 8. D. 2021/2282 E., 2024/1211 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1064685600)
+
 Davacı şirkete ait Özel Haliç Doğa Bilim İlkokulu, Ortaokulu ve Anadolu Lisesi'nin Eyüp Belediye Encümeni'nin … tarih ve … sayılı yapıdaki imara aykırı kısımlara ilişkin yıkım kararı doğrultusunda süresiz kapatılmasına ilişkin Milli Eğitim Bakanlığı Özel Öğretim Kurumları Genel Müdürlüğü'nün … tarih ve … sayılı işleminin iptali istenilmiştir.
 
 …
@@ -147,6 +157,8 @@ Davalı idare tarafından, kararın hukuka aykırı olduğu ileri sürülmektedi
 … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … gün ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 4. D. 2023/7962 E., 2024/1138 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1061477400)
 
 Davacı tarafından, İstanbul İli, Fatih ilçesi, ... Mahallesi, ... Caddesi, ... Han, No:.. adresinde faaliyet gösteren işyeri ile ilgili olarak, İşyeri Açma ve Çalışma Ruhsatlarına İlişkin Yönetmelikin 13. maddesine istinaden yapılan denetim sonucunda tanzim edilen yapı tatil tutanağında belirtilen aykırılıkların 15 gün içerisinde giderilmediği takdirde çalışma ruhsatının iptal edilerek, faaliyetten men edileceğine ilişkin tesis edilen Fatih Belediye Başkanlığı Ruhsat ve Denetim Müdürlüğünün ... tarih, ... sayılı işlemi ile bu işlemin dayanağı olan ... tarih, ... cilt, ... sahife nolu yapı tatil tutanağının ve ... tarih, ... sayılı yapı tatil tutanağının iptali istenilmiştir.
 
@@ -172,15 +184,21 @@ Temyize konu ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin ... tarih ve
 
 ## Danıştay 6. D. 2023/8113 E., 2024/279 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1053107200)
+
 Dosyanın incelenmesinden; Ankara ili, Çankaya ilçesi, … Mahallesi, … ada, … parsel sayılı taşınmaz üzerindeki yapıda mimari projesine aykırı imalatlar yapıldığından bahisle düzenlenen 01/06/2022 tarihli yapı tatil zaptının, aynı tarihli mühürleme işleminin ve mimari projesine aykırılıklar sebebiyle 3194 sayılı İmar Kanununun 42. maddesi uyarınca toplam 736.193,28-TL imar para cezası uygulanmasına ilişkin … tarih ve … sayılı Çankaya Belediye Encümeni kararının iptali istemiyle açılan davanın reddi yolunda ... İdare Mahkemesince verilen … tarihli, E:…, K:… sayılı kararın 01/06/2022 tarihli yapı tatil zaptı ile aynı tarihli mühürleme işlemine yönelik kısımları yönünden istinaf başvurusunun reddi, … tarih ve … sayılı Çankaya Belediye Encümeni kararına yönelik kısmı yönünden istinaf başvurusunun kabulü, mahkeme kararının bu kısmının kaldırılması, bu işleme ilişkin davacının istinaf başvurusu hakkında feragat nedeniyle karar verilmesine yer olmadığı yolunda … Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen … tarihli, E:…, K:… sayılı kararın 01/06/2022 tarihli yapı tatil zaptı ile aynı tarihli mühürleme işlemine yönelik kısmının davacı tarafından temyiz edildiği anlaşılmıştır.
 
 Yukarıda anılan 2577 sayılı Kanunun 46. maddesinde, bölge idare mahkemesinin temyiz incelemesine tabi tutulacak kararları sınırlı olarak sayılmış olup bakılan davanın konusunun, yapı tatil zaptı ile mühürleme işlemi olduğu ve 3194 sayılı İmar Kanununun 42. maddesi uyarınca toplam 736.193,28-TL imar para cezası uygulanmasına ilişkin … tarih ve … sayılı Çankaya Belediye Encümeni kararının istinaf aşamasında kesinleştiği dikkate alındığında, bölge idare mahkemesi idari dava dairesince yapılan istinaf incelemesi neticesinde verilen kararın kesin olarak verilmesi gereken dava konularına ilişkin olduğu, dolayısıyla temyiz istemine konu edilmesine anılan Kanun kapsamında imkan bulunmadığı sonucuna ulaşılmıştır.
 
 ## Danıştay 6. D. 2023/7445 E., 2023/7673 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1045301100)
+
 Dosyanın incelenmesinden; İstanbul ili, Ataşehir İlçesi, … Mahallesi, … pafta, … parsel sayılı taşınmaz üzerinde ruhsatsız yapı inşa edildiğinden bahisle düzenlenen … tarih ve … sayılı yapı tatil tutanağının ve anılan tutanak esas alınarak yapı sahibi sıfatıyla davacıya 3194 sayılı İmar Kanununun 42. maddesi uyarınca 531.040,05-TL idari para cezası verilmesine ilişkin … tarih ve … sayılı Ataşehir Belediye Encümeni Kararının iptali istemiyle bakılan davanın açıldığı; davanın konusuna bakıldığında, yukarıda aktarılan Kanun maddesi uyarınca konu itibarıyla ve parasal miktar bakımından bölge idare mahkemesi idari dava dairesince istinaf incelemesi neticesinde verilen kararın kesin niteliklikte olduğu ve temyiz edilmesinin, yukarıda anılan Kanun hükümleri kapsamında mümkün olmadığı sonucuna varılmıştır.
 
 ## Danıştay 4. D. 2023/7952 E., 2023/7133 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1049364800)
 
 İzmir ili, Bornova ilçesi, ... Mahallesi, … Sokak, No:… adresinde bulunan kafeterya faaliyet konulu işyerine ait işyeri açma ve çalıştırma ruhsatının, işyerindeki imara aykırı hususların verilen süre içerisinde giderilemediğinden bahisle iptaline ilişkin … tarih ve … sayılı Bornova Belediye Başkanlığı işleminin iptali istenilmiştir.
 

@@ -71,6 +71,8 @@ TTK'nın 788/1 hükmü uyarınca emre yazılı veya belirli bir kimse lehine dü
 
 ## Sakarya BAM 7. HD 2026/743 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207198100)
+
 İlk derece mahkemesince 28/11/2025 tarihli ara karar ile; " ... 1-Davacı vekilinin ihtiyati tedbir talebinin REDDİNE ...
 
 …

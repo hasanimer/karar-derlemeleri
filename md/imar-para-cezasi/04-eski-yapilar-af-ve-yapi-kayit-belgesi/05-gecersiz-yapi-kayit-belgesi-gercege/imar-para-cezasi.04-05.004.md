@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay İdare Dava Daireleri Kurulu 2023/2709 E., 2025/465 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159835700)
+
 …
 
 ... ili, ... ilçesi, ... Mahallesi, ... ada, ... parsel (eski ... ada, ... parsel) sayılı taşınmaz üzerinde 149,70 m2 bodrumlu tek katlı yapı için 3194 sayılı İmar Kanunu'nun Geçici 16. maddesi uyarınca düzenlenen ... tarih ve ... belge numaralı yapı kayıt belgesinin ... tarih ve ... sayılı yapı kayıt belgesi iptal tutanağı ile iptal edildiği hususunun bildirilmesine ilişkin ... Valiliği Çevre ve Şehircilik İl Müdürlüğünün ... tarih ve ... sayılı işlemi; aynı parsel üzerinde 149,67 m2 bodrumlu tek katlı yapı için 3194 sayılı İmar Kanunu'nun Geçici 16. maddesi uyarınca düzenlenen ... tarih ve ... belge numaralı yapı kayıt belgesinin ... tarih ve ... sayılı yapı kayıt belgesi iptal tutanağı ile iptal edildiği hususunun bildirilmesine ilişkin ... Valiliği Çevre ve Şehircilik İl Müdürlüğünün... tarih ve ... sayılı işlemi; aynı parsel üzerinde 1513,24 m2'lik arsa alanı üzerinde 362 m'lik istinat duvarı, dolgu alanı, havuz, spor sahaları vb. bina niteliğinde olmayan havuz ve havuz terası niteliğindeki yapılar için 3194 sayılı İmar Kanunu'nun Geçici 16. maddesi uyarınca düzenlenen ... tarih ve ... belge numaralı yapı kayıt belgesinin iptal edildiği hususunun bildirilmesine ilişkin ...
@@ -46,6 +48,8 @@ Davanın reddine ilişkin Danıştay Altıncı Dairesinin temyize konu 03/05/202
 
 ## Danıştay İdare Dava Daireleri Kurulu 2024/1881 E., 2025/460 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159658900)
+
 Uyuşmazlıkta, davacılar tarafından, 06/06/2018 tarih ve 30443 sayılı Resmi Gazete'de yayımlanan "Yapı Kayıt Belgesi Verilmesine İlişkin Usul ve Esaslar" başlıklı Tebliğ'in 8. maddesinin 2. fıkrasında yer alan "Yapı Kayıt Belgesi bedeli olarak yatırılmış olan bedel iade edilmez" ibaresinde hukuka uyarlık bulunmadığı; zira, yapı kayıt belgesinin iptal edilmesi durumunda bedelin iade edilmeyeceğine yönelik 3194 sayılı İmar Kanunu'nun Geçici 16. maddesinde herhangi bir kurala yer verilmeksizin, doğrudan düzenleyici işlem ile bu yönde bir kural getirilmek suretiyle, kişilerin cezalandırılabilmesinin hukuka aykırılık teşkil ettiği iddia edilmekte ise de, yukarıda yer alan mevzuat hükümleri ile dosyada yer alan bilgi ve belgelerin birlikte değerlendirilmesinden, bahse konu düzenlemenin, Geçici 16. maddeye aykırılık içermediği, zira Geçici 16. maddede, 31/12/2017 tarihinden önce ruhsatsız veya ruhsat ve eklerine aykırı olarak yapılmış yapılar/aykırılıklar için yapı sahiplerince yapıya ilişkin bilgilerin beyan edilmesi ve yapı kayıt bedelinin ödenmesi suretiyle e-devlet sistemi üzerinden yapı kayıt belgesi alınması imkanı getirilirken yapı sahibinin beyanının esas alındığı, dolayısıyla yapı
 sahibine Geçici 16. maddede belirtilen şartları sağlayan yapılarla ilgili doğru bilgileri verme yükümlülüğünün getirildiği, bu yükümlülüğün yerine getirilmemesi ve yapı kayıt belgesi düzenlenemeyecek yapılar için bu belgenin düzenlendiğinin tespit edilmesi durumunda ne yönde işlem yapılacağının Yapı Kayıt Belgesi Verilmesine İlişkin Usul ve Esaslar'da düzenlenmesinin Kanun'un verdiği yetki çerçevesinde ve Geçici 16. maddenin düzenlenme amacına uygun olduğu, diğer yandan, yapı kayıt belgesi için ödenen ücretin, idarenin bir hizmeti karşılığında alınan bedel niteliğinde olduğu, yapı kayıt belgesi düzenlenerek bu hizmetin sunulduğu ve davacının bu hizmetten yararlandığı, davacının mevzuata aykırı beyanının sonucu olarak tesis edilen işlemin hizmetten yararlandığı gerçeğini değiştirmediği sonucuna ulaşılmıştır.
 
@@ -54,6 +58,8 @@ sahibine Geçici 16. maddede belirtilen şartları sağlayan yapılarla ilgili d
 Anılan kararın davanın reddine ilişkin kısmının ONANMASINA oybirliğiyle …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2024/572 E., 2025/59 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159248500)
 
 …
 
@@ -71,9 +77,13 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin İdare Mahkemesi kara
 
 ## Danıştay 10. D. 2024/6668 E., 2024/7645 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193938700)
+
 Bu durumda; davacı tarafından, Antalya ili, Manavgat ilçesi, ... Mahallesi, ... ada, ... parselde bulunan ve yapı kayıt belgesi alınan Hazineye ait taşınmazın Çevre, Şehircilik ve İklim Değişikliği Bakanlığı Milli Emlak Genel Müdürlüğünün ... tarih ve ... sayılı yazısıyla uygun görülerek 15/11/2021 tarihinde Manavgat Organize Sanayi Bölgesi tüzel kişiliğine devredilmesine yönelik işlemin iptaline karar verilmesi istemiyle açılan dava 2577 sayılı Kanun'un 46. maddesinde sayılan davalar arasında yer almadığından, ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen karar her ne kadar temyiz yolu açık olmak üzere verilmiş ise de kesin olup, anılan kararın temyizen incelenmesine hukuki olanak bulunmamaktadır.
 
 ## Danıştay 4. D. 2023/8392 E., 2024/7197 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1132900000)
 
 …
 
@@ -93,6 +103,8 @@ Temyize konu ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin ... tarih ve
 
 ## Danıştay 13. D. 2024/1711 E., 2024/5033 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189544900)
+
 Davacılar tarafından, dava konusu taşınmazın kendi taşınmazlarının hemen bitişiğinde yer aldığı, bu hususun uydu görüntüleriyle tespitinin mümkün olduğu, bu taşınmazın bir kısmını kapsayacak şekilde satışa konu taşınmaza bitişik 2013 yılında yapmış oldukları 2 bağımsız bölümü konut, üç bağımsız bölümü iş yeri olan iki katlı yapıları bulunduğu, dava konusu taşınmazın 19/01/2017 tarihi itibarıyla boş ve işgalsiz olduğunun yalnızca milli emlak kayıtlarına dayanılarak belirtildiği, oysa uydu görüntülerinin incelenmesiyle 2013 yılından itibaren söz konusu alanda bir yapının mevcut olduğunun anlaşılabileceği, kendi yapılarına 26/12/2017 tarihinde yapı ruhsatı, 13/05/2019 tarihinde yapı kullanma izin belgesi aldıkları, Bakanlığın vermiş olduğu ret kararında yer alan 30/03/2104 tarihinden önce üzerinde yapılanma olan taşınmazların öncelikle yapı sahipleri ile bunların kanuni veya akdi haleflerine rayiç bedel üzerinden doğrudan satılabilir hükmü gereği Hazineye ait ... ada, ... parsel sayılı taşınmazın üçüncü kişiye satışının iptali ve kendilerine rayiç bedel üzerinden satışının yapılmasının kanuni bir zorunluluk olduğu ileri sürülmektedir.
 
 KARŞI TARAFIN SAVUNMASI : Davalı idare tarafından, davacıların yapılarının bulunduğu ... ada, ... parsele bitişik konumda olan dava konusu taşınmazın rayiç bedel üzerinden kendilerine doğrudan satılması gerektiği iddia edilse de 3194 sayılı İmar Kanunu'nun Geçici 16. maddesi kapsamında Hazineye ait taşınmazların üzerinde bulunan yapıların hak sahiplerine satılması amacıyla çıkarılan Kanun'a istinaden davacılar tarafından alınmış herhangi bir yapı kayıt belgesi bulunmadığı, 396 sıra sayılı Milli Emlak Genel Tebliği'nin satılamayacak taşınmazlar başlıklı maddesinde "Taşkın yapı durumunda olanlar hariç; üzerinde havuz, spor sahası, konteyner ve benzeri bina niteliğinde olmayan yapı bulunan taşınmazlar" denildiğinden dava dilekçesinin ekinde sunulan resimlerden de anlaşılacağı üzere hak iddia edilen taşınmaz üzerinde doğrudan satın alma hakkı doğurabilecek bir yapıya rastlanmadığı, anılan Tebliğ'in "Satış İşlemleri" başlıklı 5. maddesinde "...
@@ -103,6 +115,8 @@ Taşkın yapı için satılacak Hazine taşınmazının alanı, yapı kayıt bel
 Davanın yukarıda özetlenen gerekçeyle reddi yolundaki ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı temyize konu kararında, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde sayılan bozma nedenlerinden hiçbirisi bulunmadığından anılan Mahkeme kararının ONANMASINA …
 
 ## Danıştay 13. D. 2024/1193 E., 2024/4663 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1121878600)
 
 Mülkiyeti Hazineye ait olan ve ... ili, ... ilçesi, ... Mahallesi, ... ada, ... parselde bulunan 22 m² yüzölçümlü taşınmazın 2886 sayılı Devlet İhale Kanunu'nun 45. maddesi uyarınca açık teklif usulü ile satışına ilişkin gerçekleştirilen 26/07/2023 tarihli ihalenin iptali istenilmiştir.
 
@@ -127,6 +141,8 @@ Davacı tarafından, ihale konusu taşınmaz üzerinde kendisine ait 3 katlı ya
 
 ## Danıştay 13. D. 2023/2725 E., 2024/4558 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1124335300)
+
 Söz konusu taşınmazda 25-30 yıldır ikamet ettiği, ecrimisil bedellerini istenen miktarlarda ödediği, imar barışının uygulanmaya başlaması ile Milli Emlak Müdürlüğüne başvurduğunda emsal artışı için dava açıldığı, biraz daha beklemesi gerektiğinin söylendiği, emsal artışı istemediğini söylediği, ancak emsalin düşük olduğunu, kendisinden yazılı beyan alacaklarını, emsal artışı yaptırılabilinirse biraz daha para alınacağının söylendiği, mecburen ona da katlandığı, çağrılması üzerine gittiği, hazırlıklarını yapması gerektiği, değer tespitine başlandığı, satış yapılacağının belirtildiği, zemin tespit tutanağı yaptırmasının söylendiği, zemin tespit tutanağının nasıl bir şey olduğunu öğrenmek için gittiğinde gecekondunun Özelleştirme İdaresine geçtiği, yapılacak birşey olmadığının söylendiği, oysa daha güvende hissedilmesi için imar barışının getirildiği, bölgede mesken olarak kullanılan taşınmazlardan sadece kendi bulunduğu taşınmazın özelleştirme kapsamına alındığı ileri sürülmüştür.
 
 …
@@ -139,6 +155,8 @@ başvurularında bulunduğu, 4046 sayılı Kanun'un 37. maddesine göre özelle�
 Dava konusu 18/05/2022 tarih ve 5591 sayılı Cumhurbaşkanı kararının, Ankara ili, Çankaya ilçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmaza yönelik kısmının İPTALİNE …
 
 ## Danıştay 10. D. 2021/966 E., 2024/4233 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1124521300)
 
 Davacı tarafından, 3194 sayılı İmar Kanunu'nun Geçici 16. maddesi ile Usul ve Esaslar'da, üzerinde yapı kayıt belgeli yapı bulunan Hazineye ait taşınmazların yapı maliklerine satışına ilişkin herhangi bir sınırlamaya yer verilmediği, bu konuda üst normlara aykırı olarak sınırlamalar getiren dava konusu Tebliğ hükümlerinin, normlar hiyerarşisi, haklı beklenti, kanuni idare prensipleri ile Anayasa'nın 35. maddesine aykırı olduğu gibi, idareye sınırları belirsiz bir takdir alanı bırakması nedeniyle hukuki güvenlik ilkesini de ihlal ettiği ileri sürülmektedir.
 

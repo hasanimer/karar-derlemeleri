@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 13. D. 2024/818 E., 2024/1846 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158289300)
+
 …
 
 ... İdare Mahkemesi'nce, davanın ehliyet yönünden reddine ilişkin kararın Dairemizin ... tarih ve E:..., K:...sayılı kararıyla bozulması üzerine işin esasına yönelik verilen kararda; TRT Genel Müdürlüğü önü kavşağı katlı kavşak yapım işinin yapılabilmesi hususunda verilen Başkanlık Makamının 14/07/2021 tarihli oluru üzerine ... Büyükşehir Belediye Başkanlığı tarafından ... ihale kayıt numaralı "TRT Genel Müdürlüğü Önü Kavşağı Katlı Kavşak Yapım İşi" ihalesinin 4734 sayılı Kanun'un 19. maddesine göre açık ihale usulü ile 25/08/2021 tarihinde gerçekleştirildiği, söz konusu ihalenin KDV hariç 27.800.000,00 TL teklif eden ...
@@ -38,6 +40,8 @@ Bulvarı üzerinde yaşanılan trafik problemlerinin (kaza, sıkışıklık, zam
 Davanın yukarıda özetlenen gerekçeyle reddi yolundaki ... İdare Mahkemesi'nin... tarih ve E:..., K:... sayılı temyize konu kararında, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde sayılan bozma nedenlerinden hiçbirisi bulunmadığından anılan Mahkeme kararının ONANMASINA …
 
 ## Danıştay 6. D. 2023/3949 E., 2024/1835 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1058055600)
 
 …
 
@@ -60,6 +64,8 @@ Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki
 
 ## Danıştay İdare Dava Daireleri Kurulu 2023/2707 E., 2024/1343 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1140314600)
+
 Bu durumda, herhangi bir yapılaşmanın bulunmadığı imar adalarında yer alan parsellerde; taşınmaz sahibince talepte bulunulması halinde, parselin atıl durumda kalması yerine geçici süreli de olsa ekonomiye kazandırılması ve kamu yararına yönelik ihtiyaç duyulan tarım ürünlerinin yetiştirilmesinin sağlanmasına imkan tanınması amacıyla, 3194 sayılı Kanun'un 3. maddesine aykırılık oluşturmayacak şekilde, söz konusu parselde uygulama imar planındaki kullanım amacına uygun yapı yapılmak istenilmesi halinde yıkılarak tasfiye edilmek ve İl Tarım ve Orman Müdürlüğünün uygun görüşü alınmış olmak kaydıyla, entegre nitelikte olmayan tarımsal amaçlı seralara, Planlı Alanlar İmar Yönetmeliği'nin 61. maddesinde yer alan 250 m2’den fazla olmama haricindeki diğer şartların da varlığı halinde, muvakkat yapı izni verilebileceğine yönelik dava konusu düzenlemede, hukuka ve kamu yararına aykırılık bulunmadığı sonucuna varıldığı gerekçesiyle davanın reddine karar verilmiştir.
 
 …
@@ -67,6 +73,8 @@ Bu durumda, herhangi bir yapılaşmanın bulunmadığı imar adalarında yer ala
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Danıştay Altıncı Dairesinin temyize konu 02/05/2023 tarih ve E:2020/4899, K:2023/4205 sayılı kararının ONANMASINA …
 
 ## Danıştay 6. D. 2022/1914 E., 2024/1056 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1051611800)
 
 …
 
@@ -92,9 +100,13 @@ Her ne kadar müteveffa davacı tarafından, belde sakini sıfatıyla kamu yarar
 
 ## Danıştay 8. D. 2018/1600 E., 2024/949 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1060954600)
+
 Bölme beldesinin yüksek katlı imara izin verilmeyen ve bu nedenle Uşak ili merkezine göre daha nezih bir yaşam imkanı sunan bir yerleşim merkezi olduğu, belediye tüzel kişiliğinin sona erdirilmesi için Belediye Kanunu uyarınca genel imar düzeni veya temel altyapı hizmetlerinin gerekli kılmasının şart olduğu, belediyenin 1/5000 ve 1/1000 ölçekli planlarının hazır olduğu, imar planlarının halihazırda 3.000 olan belde nüfusunun 14.000 nüfusa çıkması halinde dahi yetecek düzeyde olduğu, belde belediyesinin belde halkının mahalli müşterek ihtiyaçlarını rahatlıkla karşıladığı, altyapı ve belediyecilik hizmetlerini son derece iyi şekilde yerine getirdiği, yapılaşmanın olduğu yolların %95’lik kısmında yol, su, kanalizasyon ve yüzey sularına yönelik drenaj işlerinin tamamlandığı, içme suyu ihtiyacının karşılandığı, atık suların bertaraf edildiği, sonuç olarak, belde belediyesince hizmetlerin eksiksiz şekilde yerine getirilmesi nedeniyle belediyenin kapatılmasında somut bir neden ve kamu yararı bulunmadığı ileri sürülmektedir.
 
 ## Danıştay 6. D. 2022/1109 E., 2024/707 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1052830000)
 
 …
 
@@ -115,6 +127,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2022/3608 E., 2024/706 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1052830800)
+
 …
 
 ... İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararda; mahallinde yaptırılan keşif ve bilirkişi incelemesi üzerine düzenlenen rapor ile dosyada bulunan bilgi ve belgelerin birlikte incelenmesi sonucunda, 24/12/2019 tarihinde onaylanan 1/25.000 ölçekli nazım imar planı plan notu değişikliği ile “seyrek yoğunluklu gelişme konut alanı” yapılaşma koşullarının “E:0.10, Yençok:7.50 m.
@@ -132,6 +146,8 @@ Dava konusu planlara askı süresi içinde yapılan itirazlar sonucunda 13/01/20
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…
 
 ## Danıştay 6. D. 2020/212 E., 2024/86 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047842600)
 
 …
 
@@ -151,6 +167,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize 
 
 ## Danıştay 6. D. 2022/4813 E., 2023/7129 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1022859800)
+
 Temyize konu kararda; koruma kurulunca kayıp eserlere yönelik ihya kararı alınırken, ihya edilecek yapıların ihyaları ve rekonstrüksiyonlarının sağlam verilere dayalı koruma mevzuatı ile evrensel koruma ilkeleri ve yüksek kurul ilke kararları doğrultusunda bilimsel verilere dayalı olarak onaylanan projelere göre yapılabileceği, kayıp kültür varlıklarının koruma bölge kurulu kararı doğrultusunda ihya kararının gerçekleştirilebilmesi için taşınmaz üzerinde yer alan eski eserlere ilişkin ilgili kurum ve kuruluş arşivlerinden her türlü görsel ve yazılı bilgi ve belgenin toplanması, değerlendirilmesi gerektiği, sürecin öncelikle Koruma Kurulu tarafından ihya edilecek korunması gerekli kültür varlığına ilişkin gerekli inceleme ve araştırmayı yaptıktan sonra ihyaya karar vermesi ve bu kararın imar planında işlenmesi suretiyle gerçekleştirilmesi gerektiği, uyuşmazlıkta belediye tarafından koruma kurulu tarafından herhangi bir inceleme yapılmadan ihyaya karar verilerek imar planına işlenmesinde hukuka uyarlık bulunmadığı sonucuna varılarak dava konusu işlemin iptaline karar verilmiştir.
 
 …
@@ -163,6 +181,8 @@ dini tesis alanına dönüştürülmesinin kamu yararına aykırı olduğu, alan
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize konu ... İdare Mahkemesinin … tarih ve E:…
 
 ## Danıştay 6. D. 2020/3430 E., 2023/6416 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1006809500)
 
 …
 
@@ -181,6 +201,8 @@ Yukarıda ayrıntısına yer verilen 3194 sayılı İmar Kanununun 3. maddesinde
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2022/3441 E., 2023/4979 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1002022000)
 
 İdare Mahkemesince, Danıştay Altıncı Dairesinin 20/05/2021 tarihli, E:2018/1668, K:2021/6538 sayılı bozma kararına uyularak verilen kararda, mahallinde yaptırılan keşif ve bilirkişi incelemesi sonucu düzenlenen bilirkişi raporu ile dosyadaki bilgi ve belgelerin birlikte değerlendirilmesinden, taşınmazın bulunduğu alanda düzenleme sınırının mevzuata uygun olarak geçirildiği, düzenleme ortaklık payının(DOP) doğru hesaplandığı ve DOP kesintisinin ilgili mevzuatta belirtilen yerler için yapıldığı, ayrıca kapanan kadastro yollarından ihdasla belediye adına parsel oluşturulmadığı, yoldan ihdas yerlerinin DOP'a tahsis edildiği, uygulamada düzenleme sahası içinde kalan kadastro parsellerinden ve davacıya ait parselden eşit oranda (%19.49) DOP kesintisi yapıldığı, ancak dava konusu parsel üzerinde 09/05/1985 tarihinden önce zeminde fiili yapılaşma olmadığı ve özel parselasyon planı bulunmadığı halde Ek-1.
 
@@ -203,11 +225,15 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin temyize konu ... İda
 
 ## Danıştay 6. D. 2020/7833 E., 2023/4207 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1000984300)
+
 Nazım ve uygulama imar planlarının uyuşmazlık konusu alanı kapsayan 1/100.000 ölçekli Mersin-Adana Çevre Düzeni Planının enerji üretim ve depolama alanlarına dair hükümlerine ve 1/50.000 ölçekli İskenderun Körfezi (Adana-Mersin-Hatay) Bütünleşik Kıyı Alanları Planına da aykırı olduğu, nazım imar planı hükümlerinin sadece uygulama imar planı hükümlerine bağlandığı, imar planlarının 2009/10 sayılı Orman ve Su İşleri Bakanlığının Deniz Kaplumbağalarının Korunmasına Yönelik Genelgesinin hükümlerini de ihlal ettiği, deniz kaplumbağası yuvalama alanı üzerinde bir kömürlü termik santrale yönelik kazıklı iskele ve kıyı yapıları önerilmesinin açıkça Genelgeye aykırı olduğu, Genelgede belirtilen Sugözü-Akkum kumsalı deniz kaplumbağası koruma alanlarının 1/100.000 ölçekli çevre düzeni planında gösterilmediği, Orman ve Su İşleri Bakanlığı 7.
 Bölge Müdürlüğünün plan askıdayken yaptığı itirazların da dikkate alınmadığı, Doğa Koruma ve Milli Parklar Genel Müdürlüğünün imar planlarına ilişkin olarak 10.05.2018 tarih ve 110810 sayılı yazısında Akkum Alt Bölgesi Sugözü Kumsallarının deniz kaplumbağası toplam yuvalamasının %70’inden fazlasınının gerçekleştiği bakir bir kumsal olduğu yönündeki saptamalarının herhangi bir değerlendirmeye tabi tutulmadan bir plan kararı olarak değerlendirilerek plan notuna olduğu gibi yansıtılmamasının hukuka aykırı olduğu, termik santralın iklim değişikliğine etkisi ve iklim değişikliği ile yaşanan değişimlerin santralın çalışmasına olası olumsuz etkilerinin imar planı yapımı kapsamında dikkate alınmadığı, Çukurova’nın Büyük Ova ilan edildiği termik santral kararının tarımsal verim ve üretim kaybına neden olacak bir plan kararı olduğu, dava konusu İmar Planlarının plan konusu termik santral tesisini tesis bazlı ele aldığı, üst ölçek imar planlarının üst mahkemelerin kararlarında hükmettiği kümülatiflik ilkesine göre değerlendirmediği için planlama ilkelerine ve hukuka aykırı olduğu, termik santralin kara ve deniz kısmına ilişkin planlarının planlama süreçlerinin ayrı ayrı yürütülmesinin doğru
 bir planlama yaklaşımı olmadığı, bunun sonucunda kara kısmına ilişkin imar planları ile deniz yapılarına ilişkin imar planlarının plan hükümleri arasında tutarsızlıklar olduğu, imar planlarının sadece termik santral alanını paftaya aktardığı, santralin ulaşım ağı ile ilişkisinin, kömür temin edeceği denizel-kıyısal alanlarla ilişkisinin, çevresindeki koruma alanları, yerleşim alanları ve diğer enerji tesisleri ile ilişkisinin kurulmadığı, plan kararlarında da belirtildiği gibi ithal kömür ile işletilecek bir termik santralın kurulmasında kamu yararı bulunmadığı, dava konusu imar planlarının üstün kamu yararı, üstün ekosistem yararı, sürdürülebilir kalkınma ve sürdürülebilir yaşam açısından sakıncaları bulunduğundan iptali gerektiği ileri sürülmektedir.
 
 ## Danıştay 6. D. 2019/18013 E., 2023/3806 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/992481400)
 
 …
 
@@ -227,6 +253,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 13. D. 2023/1577 E., 2023/3770 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1031619500)
+
 …
 
 ... İdare Mahkemesi'nce verilen kararda; davalı idarelerin usule ilişkin itirazlarının geçerli görülmediği …
@@ -240,6 +268,8 @@ Bu itibarla, Millet Bahçesi gibi yapıldığı yerde sağlıklı ve güvenli bi
 Temyize konu İdare Mahkemesi kararının, devlet ormanı niteliğinde olan İzzet Arseven Söğütlük Kent Ormanı’nın millet bahçesi yapılmasına ilişkin Orman Genel Müdürlüğü tarafından verilen iznin iptale ilişkin kısmının 2577 sayılı Kanun'un 49. maddesi uyarınca BOZULMASINA …
 
 ## Danıştay 6. D. 2019/15652 E., 2023/2895 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/987513200)
 
 …
 
@@ -258,6 +288,8 @@ KARŞI TARAFIN SAVUNMASI : 1946 yılından beri meteoroljik hizmetlerin aynı me
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun değişik gerekçeyle reddi yolundaki temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…
 
 ## Danıştay 6. D. 2019/14111 E., 2023/2308 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/992778700)
 
 İdare Mahkemesince; yerinde yaptırılan keşif ve bilirkişi incelemesi üzerine düzenlenen bilirkişi raporu ile dosyada yer alan bilgi ve belgelerin birlikte değerlendirilmesinden, sosyal donatı (park alanı) olarak kullanılan yerin fonksiyonunun değiştirilmesine rağmen ortadan kaldırılan bir park alanının yakın çevrede veya plan sınırları içinde başka bir yerde ayrılmamış olması ve bununla birlikte park alanının sosyal kültürel tesis alanına dönüşmesine karşın bu sosyal tesis alanının satışa izin verilmek üzere özel olarak da yaptırılabileceği yönünde plan notu düzenlenerek kamunun kullanımının sınırlanması ile birlikte özel kullanıma açılması nedeniyle dava konusu imar planı tadilatının imar mevzuatına, şehircilik ilkelerine ve kamu yararına aykırı olduğu gerekçesiyle iptaline karar verilmiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2019/15152 E., 2022/3304 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/825519700)
+
 3194 sayılı İmar Kanununun dava konusu imar planlarının onaylandığı tarihte yürürlükte olan haliyle 5. maddesinde, "Nazım İmar Planı; varsa bölge veya çevre düzeni planlarına uygun olarak halihazır haritalar üzerine, yine varsa kadastral durumu işlenmiş olarak çizilen ve arazi parçalarının; genel kullanış biçimlerini, yerleşme alanlarının gelişme yön ve büyüklüklerini, nüfus yoğunlukları ve eşiklerini, ulaşım sistemlerini göstermek ve uygulama imar planlarının hazırlanmasına esas olmak üzere düzenlenen, plan hükümleri ve raporuyla beraber bütün olan plan" olarak, uygulama imar planı; tasdikli halihazır haritalar üzerine varsa kadastral durumu işlenmiş olarak nazım imar planı esaslarına göre çizilen ve çeşitli bölgelerin yapı adalarını, bunların yoğunluk ve düzenini, yolları ve uygulama için gerekli imar uygulama programlarına esas olacak uygulama etaplarını ve diğer bilgileri ayrıntıları ile gösteren plan" olarak tanımlanmıştır.
 
 Yukarıda yer verilen hükümlerdeki tanımlardan anlaşılacağı üzere planların kademeli birlikteliği olarak da adlandırılan planlama hiyerarşisi gereği alt ölçekli planların üst ölçekli planlarda belirlenen planlama ana ilkeleri, stratejileri ve kararlarıyla uyumlu olması zorunludur. Dolayısıyla planlar arasındaki hiyerarşi kapsamında nazım imar planından sonra yapılacak olan uygulama imar planının nazım imar planına uygun olarak yapılması gerekmektedir.
@@ -34,6 +36,8 @@ Açıklanan nedenlerle, .... İdare Mahkemesince verilen ... tarih ve E:..., K:.
 
 ## Danıştay 6. D. 2018/4572 E., 2022/2593 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/768125800)
+
 10 metre en kesitli taşıt yolunun, genişliği ve niteliği itibarıyla ulaşım sisteminin bütünlüğü ve sürekliliği açısından 1/5000 nazım imar planı hazırlanırken öngörülmesi gerekmektedir. Bu durumda, dayanak nazım imar planında gösterilmeyen söz konusu yolun uygulama imar planı değişikliği ile kaldırılmasında dayanağı nazım imar planına aykırılık bulunmadığı sonucuna ulaşıldığından, dava konusu plan değişikliğinin reddine ilişkin dava konusu işlemde bu yönüyle hukuka uygunluk bulunmamaktadır.
 
 …
@@ -41,6 +45,8 @@ Açıklanan nedenlerle, .... İdare Mahkemesince verilen ... tarih ve E:..., K:.
 Açıklanan nedenlerle, …. İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararın yukarıda belirtilen gerekçe ile ONANMASINA …
 
 ## Danıştay 6. D. 2020/10439 E., 2022/2476 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/783934700)
 
 Bursa İli, Osmangazi İlçesi, ... Mahallesi, ...ada ile ...adayı kapsayan alanda onaylanan 1/5000 ölçekli nazım imar planı ile 1/1.000 ölçekli uygulama imar planı değişikliğine dair ...tarih ve ...sayılı büyükşehir belediye meclisi kararının iptali istenilmiştir.
 
@@ -68,6 +74,8 @@ Dava konusu işlemlerin iptaline ilişkin Mahkeme kararına yönelik olarak yap�
 
 ## Danıştay 6. D. 2018/3393 E., 2022/1745 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/762619600)
+
 1/1000 ölçekli uygulama imar planında kısmen eğitim tesis alanına ayrılan Tekirdağ ili, Şarköy ilçesi, … Mahallesi, … ada, … parsel sayılı taşınmazdaki kısıtlılığın; kamulaştırma olmadığı takdirde imar planı değişikliği yapılarak giderilmesi için davalı idareye 27.11.2014 tarihinde yapılan başvurunun reddine dair … tarihli, … sayılı işlemin iptali istenilmiştir.
 
 …
@@ -90,6 +98,8 @@ Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile an�
 
 ## Danıştay 6. D. 2018/3726 E., 2022/1638 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/762124700)
+
 21.07.2014 tarihinde onaylanan 1/1000 ölçekli … Mahallesi … ve …Köyü Uygulama İmar Planının İstanbul ili, Çekmeköy ilçesi, … Mahallesi, … ada, … parsel sayılı taşınmaza ilişkin kısmının iptali istenilmiştir.
 
 …
@@ -109,6 +119,8 @@ Bu durumda, dayanak nazım imar planında gösterilmeyen uyuşmazlık konusu ta�
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi … İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2018/5112 E., 2022/1637 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/762537600)
 
 İstanbul ili, Ümraniye ilçesi, … Mahallesi, … ada, … sayılı taşınmazın 1/5000 ölçekli nazım imar planı değişikliği ile ''park ve dinlenme alanları'' olarak belirlenen fonksiyonunun ''konut alanı'' olarak değiştirilmesi istemiyle yapılan başvurunun reddine ilişkin İstanbul Büyükşehir Belediye Meclisi'nin … tarih ve … sayılı kararının iptali istenilmiştir.
 
@@ -133,6 +145,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2018/2938 E., 2022/118 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/815544600)
+
 İmar planlarında öngörülen ulaşım sisteminin bir parçası olan imar yollarının güzergahının belirlenmesi sırasında yolun devamlılığının ve diğer yollarla bağlantısının gözönünde bulundurulması zorunludur.
 
 Bu durumda, 1/5000 ölçekli nazım imar planında öngörülmeyen 10 metrelik yolun 1/1000 ölçekli uygulama imar planıyla belirlenmesinde hukuka uyarlık bulunmadığından dava konusu uygulama imar planının bu kısmının iptali gerekirken, davanın reddi yolundaki idare mahkemesi kararında hukuki isabet görülmemiştir.
@@ -140,6 +154,8 @@ Bu durumda, 1/5000 ölçekli nazım imar planında öngörülmeyen 10 metrelik y
 Açıklanan nedenlerle, … Bölge İdare Mahkemesi … İdari Dava Dairesince verilen … tarih ve E:…, K:… sayılı kararın, dava konusu uygulama imar planın 10 metrelik yola ilişkin kısmı yönünden oyçokluğu ile BOZULMASINA …
 
 ## Danıştay 6. D. 2019/13443 E., 2021/13398 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/738321500)
 
 Kültür ve Turizm Bakanlığı Plan İnceleme ve Değerlendirme Kurulunun … tarihli, … sayılı kararı doğrultusunda 27.01.2016 tarihinde 2634 sayılı Turizmi Teşvik Kanunun 7.maddesi uyarınca onaylanan Muğla ili, Marmaris ilçesi, Armutalan Mahallesi 1/5000 ölçekli Nazım ve 1/1000 ölçekli Uygulama İmar Planı Revizyonunun iptali istenilmiştir.
 
@@ -166,6 +182,8 @@ Dava konusu işlemlerin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahke
 
 ## Danıştay 6. D. 2019/18305 E., 2021/13025 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/723491500)
+
 31.12.2007 onay tarihli Kağıthane 4. Etap 1/1000 ölçekli Uygulama İmar Planı'nın İstanbul İli, Kağıthane İlçesi, … Mahallesi, … pafta, … parsel sayılı taşınmazlar yönünden iptali istenilmiştir.
 
 …
@@ -187,6 +205,8 @@ Bu durumda İdare Mahkemesince öncelikle dava konusu plan değişikliğinin yap
 Davanın yukarıda özetlenen gerekçeyle davanın reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu …Bölge İdare Mahkemesi …. İdari Dava Dairesinin … tarih ve E:…
 
 ## Danıştay 6. D. 2019/15503 E., 2021/12020 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/746754500)
 
 Sarıyer Belediye Meclisinin ...tarihli, ...sayılı ve ...tarihli, ...sayılı kararları ile 2981 sayılı Yasa uyarınca hazırlanan "Sarıyer Gerigörünüm ve Etkilenme Bölgesi, Cumhuriyet Mahallesi Islah İmar Planı" teklifinin İstanbul Büyükşehir Belediye Meclisinin onayına sunulmadan iadesine yönelik İstanbul Büyükşehir Belediye Başkanlığı, İmar ve Şehircilik Daire Başkanlığı, Şehir Planlama Müdürlüğünün ... tarih ve İBB:... sayılı işleminin iptali istenilmiştir.
 
@@ -214,6 +234,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2019/709 E., 2021/10545 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/787270800)
+
 Dava, İstanbul İli, Sarıyer İlçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmazın maliki olan davacılar tarafından, 18/03/2016 tasdik tarihli 1/1000 ölçekli Ayazağa Uygulama İmar Planının iptali istemiyle açılmıştır.
 
 …
@@ -234,6 +256,8 @@ Danıştay Altıncı Dairesinin yerleşmiş içtihatlarına göre, 10.00 metre e
 Davacıların temyiz isteminin kararın 1/1.000 ölçekli uygulama imar planının tamamının iptali ve dava konusu taşınmazının K1 fonksiyonunda gösterilmesine ilişkin kısmı yönünden ise oybirliği ile ONANMASINA …
 
 ## Danıştay 6. D. 2020/6386 E., 2021/8862 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685307800)
 
 Trabzon İli, Çarşıbaşı İlçesi, … Mahallesi, … ada, … parsel sayılı taşınmazı da kapsayan alanda yapılan 1/1000 ölçekli uygulama imar planının kabulüne ilişkin … tarihli, ..sayılı belediye meclisi kararının iptali istenilmiştir.
 
@@ -256,6 +280,8 @@ Bu durumda, taşınmazın kısmen 10 ve 12 metre en kesitli imar yollarında kal
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline lişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile İdare Mahkemesi kararının kaldırılması …
 
 ## Danıştay 6. D. 2020/10537 E., 2021/8513 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686100900)
 
 İstanbul ili, Arnavutköy ilçesi, … mevkii, … ada, … parsel sayılı taşınmazın bulunduğu alanda parselasyon yapılmasına ilişkin … tarihli, … sayılı belediye encümeni kararı ile bu kararın dayanağı olan 21/04/2010 onay tarihli 1/5000 ölçekli Arnavutköy Merkez ve Çevresi Revizyon Nazım İmar Planı ve 14/06/2010 onay tarihli 1/1000 ölçekli Arnavutköy Merkez ve Çevresi Uygulama İmar Planının iptali istenilmiştir.
 

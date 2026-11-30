@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2026/569 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200280500)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili şirket aleyhine ......İcra Müdürlüğü’nün ... E sayılı takip dosyasında kambiyo senetlerine mahsus örnek 10 ödeme emri düzenlenerek gönderildiğinin öğrenildiğini, ödeme emrinin henüz müvekkiline tebliğ edilmediğini, takipten 01.06.2018 tarihinde .... İcra Müdürlüğü’nün ... talimat nolu dosyası ile uygulanan ihtiyati haciz nedeniyle haberdar olunduğunu ve icra takip dosyasında inceleme yapıldığını, icra takip dosyasının dayanağını oluşturan ...
 
 …
@@ -33,6 +35,8 @@ Davacının istinaf başvurusunun KABULÜ ile; İstanbul ..... Asliye Ticaret Ma
 
 ## İstanbul BAM 44. HD 2026/560 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203211000)
+
 Ağır Ceza Mahkemesinin 2022/531 Eass sayılı dosyası incelendiğinde; sanık ...'ın söz konusu çeki daha önce doğmuş olan 700.000 TL'lik borcundan dolayı, aralarındaki ticari ilişki nedeniyle davalı şirkete verdiğini beyan ettiği, ilk derece mahkemesince sanık ...'ın çeki ... Tekstilden almadığı ancak borcuna karşı ... tekstil şirketine verdiği değerlendirilerek dolandırılıcılık suçundan beraatine, resmi belgede sahtecilik suçundan mahkumiyetine karar verdiği görülmüş, kararın kesinleşmediği anlaşılmıştır.Dava, rıza dışı elden çıkan çekin istirdatı ile çek nedeniyle borçlu olunmadığının tespiti istemine ilişkindir.
 TTK’nın 792. maddesine göre, "Çek, herhangi bir suretle hamilin elinden çıkmış bulunursa, ister hamile yazılı, ister ciro yoluyla devredilebilen bir çek söz konusu olup da hamil hakkını 790'ıncı maddeye göre ispat etsin, çek eline geçmiş bulunan yeni hamil ancak çeki kötüniyetle iktisap etmiş olduğu veya iktisapta ağır bir kusuru bulunduğu takdirde o çeki geri vermekle yükümlüdür.''TTK'nın 790. maddesinde ise, "cirosu kabil bir çeki elinde bulunduran kişi, son ciro beyaz ciro olsa bile, kendi hakkı müteselsil ve birbirine bağlı cirolardan anlaşıldığı takdirde yetkili hamil sayılır" hükmü düzenlenmiştir.Çek istirdatı davalarında davacının; çekin yetkili hamili olduğunu, çekin rızası hilafına elinden çıktığını ve davalının çeki kötüniyetle iktisap etmiş veya çeki iktisapta ağır kusurlu bulunduğunu kanıtlaması gerekmektedir.
 
@@ -44,6 +48,8 @@ Tekstile zaten daha önce doğmuş bulunan borcuma karşılık vermiştim, aram�
 Usûl ve yasaya uygun Bakırköy 7. Asliye Ticaret Mahkemesi'nin 13/09/2023 tarih ve 2021/90 E., 2023/849 K. sayılı kararına karşı davacı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2026/520 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204366600)
 
 Davacı vekili dava dilekçesinde; müvekkili ile müflis .... Ltd.
 
@@ -66,6 +72,8 @@ Davalı vekilinin istinaf başvurusunun KABULÜ ile, İstanbul 2. Asliye Ticaret
 
 ## İstanbul BAM 43. HD 2026/486 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206940300)
+
 İLK DERECE MAHKEMESİ KARARI:İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, " , ...Davalı defterlerinde, dava dışı ...şirketi ile Şubat 2020 tarihinde ticari kayıt bulunduğu ve bunun da sadece çek kayıtlarına ilişkin olduğu, çek girişleri dışında herhangi bir nakit hareketinin bulunmadığı, davalı defterlerinin asıllarının bilirkişiye verilmediği, sadece fotokopilerinin verilmiş olduğu anlaşılmıştır. Davalı hakkında mahkememizce daha önce görülmüş başka dosya olan 2021/175 E.
 
 …
@@ -81,6 +89,8 @@ Sayılı dosya bulunması dolayısıyla taraf olduğu dosyalar sorgulandığı, 
 Davalı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2026/339 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200281500)
 
 Davacılar vekili asıl davaya ilişkin dava dilekçesinde özetle; dava konusu icra dosyasında ....- ...ve ortağı da borçlu sıfatıyla takip talebinde belirtilmişse de, adi ortaklığın tüzel kişiliği olmadığından aktif ve pasif dava ehliyeti bulunmadığını, bu nedenle, iş bu davada ".... –...ve ortağı"nın davacı olarak gösterilmediğini, tüzel kişiliği bulunmayan adi ortaklık hakkında başlatılan takibin iptaline karar verilmesi gerektiğini, menfi tespit davalarının arabuluculuğa tabi olmaması nedeniyle 2 iş bu dava arabulucuya başvurulmaksızın dava açıldığını, davalı alacaklı ile müvekkilleri arasında 04.10.2018 tarihinde satım sözleşmesi tanzim edildiğini, iş bu sözleşme ile, davalı alacaklı ...- .... ......... Makinası ile, ...-......
 
@@ -102,6 +112,8 @@ Hukuk Dairesi'nin 2020/4083 Esas ve 2021/4099 Karar sayılı, 26/04/2021 tarihli
 
 ## İstanbul BAM 17. HD 2026/305 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198159100)
+
 Davalı iflas idare memurları cevap dilekçesinde; dava şartı olan zorunlu arabuluculuğa başvurulmadığından davanın reddi gerektiğini, davanın yasal süresinde açılmadığını, davacı tarafından alacak kayıt başvurusunda alacağının dayanağı olabilecek bir belge sunulmadığını, müflisin ticari kayıtlarında da davacıya ilişkin bir kayıt bulunmadığını, ayrıca faturaya konu mal ve hizmetin yerine getirilip getirilmediği, bedelinin ödenip ödenmediği hususlarının yargılamaya muhtaç olduğunu belirterek davanın usulden aksi halde esastan reddine karar verilmesini savunmuştur.
 
 …
@@ -117,6 +129,8 @@ Kambiyo senetleri kural olarak illetten mücerret sayılsalar da, bunlar tek ba�
 Davacı ve müflis arasındaki ticari ilişkinin açık hesap şeklinde devam ettiği, zira önceki borçlar tahsil edilmemesine rağmen ticari ilişkinin devam ettiği, söz konusu çekin de bu kapsamda alınıp verildiği, bu çekin başka bir alacak ve hukuki ilişki nedeniyle verildiğinin de ispatlanamadığı anlaşılmakla davacı ancak bu açık hesap ilişkisi kapsamında alacaklı olduğu tutarın iflas masasına kaydını talep edebilecektir.
 
 ## İstanbul BAM 43. HD 2026/151 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195741500)
 
 Davalı... davaya cevap vermemiştir.
 

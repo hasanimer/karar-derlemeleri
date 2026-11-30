@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2020/7095 E., 2021/3191 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/667958100)
+
 Kocaeli İli, Gebze İlçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmaz için tapu tahsis belgesinin tapuya dönüştürülmesi istemiyle davalı idareye yapılan 15.04.2013 tarihli başvurunun zımnen reddine yönelik işlemin iptali istemiyle açılmıştır.
 
 …
@@ -45,6 +47,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin ... İda
 
 ## Danıştay 6. D. 2020/6847 E., 2021/2149 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/661433400)
+
 İstanbul İli, … İlçesi, … Mahallesi, (eski) … pafta, … parsel sayılı taşınmazın 2981 sayılı Yasa uyarınca kendilerine devredilerek tapu verilmesi yolundaki başvurularının zımnen reddine ilişkin işlemin iptali istemiyle açılmıştır.
 
 …
@@ -63,6 +67,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin … İda
 
 ## Danıştay 6. D. 2021/45 E., 2021/573 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/660486400)
+
 İzmir İli, … İlçesi, … ada, … parsel sayılı taşınmaz üzerinde ruhsatsız yapı yapıldığından bahisle yapının zemin kat + 1.kat + 2.kat + 3.kat ve 4.katının mühürlenmesine ilişkin … tarihli yapı tatil tutanağı ile 3194 sayılı İmar Kanununun 42. maddesinin 2. fıkrası uyarınca yapının 2. , 3. ve 4.katı (teras) için 51.026,00-TL para cezası verilmesine ilişkin … tarihli, … sayılı Buca Belediye Encümeni kararının iptali istemiyle açılmıştır.
 
 …
@@ -79,6 +85,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin … İda
 2\. ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararının 2577 sayılı Kanunun 49. maddesi uyarınca tekerrüre ilişkin kısmının BOZULMASINA …
 
 ## Danıştay 6. D. 2019/10455 E., 2020/11776 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/635505300)
 
 İstanbul İli, … İlçesi, … Mahallesi, … pafta, … ada, … parsel sayılı taşınmaz üzerinde bulunan davacıya ait gecekondunun 775 sayılı Gecekondu Kanununun 18. maddesi uyarınca kaldırılması, aksi takdirde tahliye ve yıkımın yapılacağının bildirilmesine ilişkin Üsküdar Belediye Başkanlığının … tarihli, … sayılı işlemi ile dayanağı olan İstanbul Büyükşehir Belediye Başkanlığının … tarihli, … sayılı işleminin iptali istenilmiştir.
 
@@ -101,6 +109,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize 
 
 ## Danıştay 6. D. 2019/10618 E., 2020/11618 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/784969000)
+
 İzmir ili, Bayraklı ilçesi, … Mahallesi, … ada, … parsel sayılı taşınmazda ruhsatsız ilave yapıldığından bahisle, 3194 sayılı İmar Kanununun 32. maddesi uyarınca yıkımına ve aynı Kanunun 42. maddesi uyarınca 5.888,00-TL imar para cezası verilmesine ilişkin ... tarih ve …. sayılı … Belediye Encümeni kararının iptali istenilmiştir.
 
 …
@@ -118,6 +128,8 @@ Buna göre "zemin katına" ilişkin 2981 sayılı Kanun uyarınca imar affı bul
 Davanın yukarıda özetlenen gerekçeyle kısmen iptaline …
 
 ## Danıştay 6. D. 2020/4444 E., 2020/11134 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/633565600)
 
 Ankara ili, … ilçesi, … Mahallesi, ... Sokak No:… adresinde bulunan davacıya ait tehlikeli yapının 3194 sayılı İmar Kanununun 39. maddesi uyarınca 11/11/2013 tarihinde yıkımı dolayısıyla uğranıldığı iddia edilen 60.000,00 TL zararın yıkım tarihinden itibaren işletilecek yasal faiziyle birlikte tazmini istemiyle açılmıştır.
 
@@ -142,6 +154,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin, ... İdare Mahkemesi
 
 ## Danıştay 6. D. 2014/383 E., 2018/2201 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/677146600)
+
 Kentsel dönüşüm ve gelişim proje alanlarındaki gayrimenkul sahipleri ve 24/2/1984 tarihli ve 2981 sayılı İmar ve Gecekondu Mevzuatına Aykırı Yapılara Uygulanacak Bazı İşlemler ve 6785 Sayılı İmar Kanununun Bir Maddesinin Değiştirilmesi Hakkında Kanuna istinaden, hak sahibi olmuş kimselerle anlaşmaları halinde kentsel dönüşüm ve gelişim proje alanında hakları verilir. (Ek cümle: 10/9/2014 - 6552/122 md.) Anlaşma sonucu belediye mülkiyetine geçen gayrimenkuller haczedilemez. 2981 sayılı Kanun kapsamına girmeyen gecekondu sahiplerine enkaz ve ağaç bedelleri verilir veya belediye imkanları ölçüsünde kentsel dönüşüm ve gelişim proje alanı dışında arsa veya konut satışı yapılabilir. Bu kapsamda bulunanlara Toplu Konut İdaresi Başkanlığı ile işbirliği yapılmak suretiyle konut satışı da yapılabilir. Enkaz ve ağaç bedelleri arsa veya konut bedellerinden mahsup edilir.
 
 Kentsel dönüşüm ve gelişim alanı ilan edilen yerlerde belediyelere ait gayrimenkuller ile belediyelerin anlaşma sağladığı veya kamulaştırdıkları gayrimenkuller üzerindeki inşaatların tamamı belediyeler tarafından yapılır veya yaptırılır. Belediye ile anlaşma yapmayan veya belediyece kamulaştırılmasına gerek duyulmayan gayrimenkul sahiplerinden proje alanında kendilerine 3194 sayılı Kanunun 18 inci maddesine göre ayrı ada ve parselde imar hakkı verilmemiş olanlar kamulaştırmasız el atma davası açabilir.
@@ -151,6 +165,8 @@ Kentsel dönüşüm ve gelişim alanı ilan edilen yerlerde belediyelere ait gay
 Açıklanan nedenlerle, dava konusu işlemin iptaline …
 
 ## Danıştay 14. D. 2014/6749 E., 2016/3287 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1050639200)
 
 …
 
@@ -167,6 +183,8 @@ Bu durumda; her ne kadar davacı tarafından imar affı başvurusu ile buna ili�
 Açıklanan nedenlerle, … İdare Mahkemesinin … günlü; E:…, K:… sayılı kararının para cezasına ilişkin kısmının ONANMASINA …
 
 ## Danıştay 14. D. 2011/10144 E., 2012/6943 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/54800100)
 
 …
 
@@ -186,6 +204,8 @@ Açıklanan nedenlerle, … İdare Mahkemesi'nin … günlü, E:…, K:… sayı
 
 ## Danıştay 6. D. 1989/2043 E., 1989/2436 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18062700)
+
 Dava, taşınmaz üzerindeki ruhsatsız inşaatın yıktırılmasına ilişkin belediye encümeni kararının iptali istemiyle açılmış, İdare Mahkemesince 10.12.1987 günlü mühürleme tutanağında, davacı tarafından ruhsatsız yapı yapıldığının belirlendiği, ancak inşaatın başlama tarihinin açıklığa kavuşturulmadığı, bu bu tutanağa dayanılarak yapıya 10.11.1985 tarihinden sonra başlanıldığının kabulüne olanak bulunmadığı, davacının 2981 sayılı yasadan yararlanmak üzere başvurusu bulunduğundan, bu yasa hükümleri uyarınca yapılacak tesbit ve değerlendirme sonucu beklenmeksizin bu konuda yıkım kararı verilmesinde hukuka uyarlık bulunmadığı gerekçesiyle dava konusu belediye encümeni kararı iptal edilmiş, karar davalı belediye tarafından temyiz edilmiştir.
 
 8.3.1984 günlü, 18335 sayılı Resmi Gazete'de yayınlanarak aynı gün yürürlüğe giren 2981 sayılı İmar ve Gecekondu Mevzuatına Aykırı Yapılara Uygulanacak Bazı İşlemler ve 6785 sayılı İmar Kanununun Bir Maddesinin Değiştirilmesi Hakkında Kanunun 1.maddesinde, bu Kanunun amacının;
@@ -196,6 +216,8 @@ Dava, taşınmaz üzerindeki ruhsatsız inşaatın yıktırılmasına ilişkin b
 Açıklanan nedenlerle eksik incelemeye dayalı temyize konu İdare Mahkemesi kararının bozulmasına karar verildi.
 
 ## Danıştay 6. D. 1989/2323 E., 1989/2227 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18062900)
 
 İmar ve Gecekondu mevzuatına aykırı biçimde yapılan yapılar hakkında düzenlemeleri içeren ve 16.3.1983 gününde kabul edilen 2805 sayılı Kanunun 3.maddesinde, ... ve ... Boğazları ile diğer bazı alanlarda bu kanun hükümlerinin uygulanmayacağı, buralardaki yapılanma esaslarının özel kanunlarla düzenleneceği öngörülmüş, 18.11.1983 günün de kabul edilen 2960 sayılı ... Kanunu ile ... alanı ile ilgili özel düzenleme getirilmiş, aynı Kanunun geçici 6.maddesiyle Kanunun yürürlüğe girdiği 22 Kasım 1983 tarihinden önce ... alanında imar mevzuatına aykırı olarak yapılan yapılar hakkında yapılacak işlemler açıklanmış, 24.2.1984 gününde kabul edilen 2981 sayılı Kanun, özel Kanun çıkarılıncaya kadar ... ve ... Boğazlarındaki yapılarda bu Kanun hükümlerinin uygulanmıyacağı hükmüne yer vermiş, ancak 22. maddesiyle ... Kanundaki 16.3.1983 tarih ve 2805 sayılı Kanunla ilgili hükümler yerine bu Kanun hükümlerinin uygulanacağı belirtilmiş, 3.5.1985 gününde kabul edilen 3194 sayılı İmar Kanununun 46 ve müteakip maddeleriyle 2960 sayılı ...
 Kanununun bazı maddeleri değiştirilerek öngörünüm ve geri görünüm bölgelerinde yapılanma koşulları hakkında da düzenlemelere yer verilmiş, geçici 7.maddesiyle de ... ve ... Boğazlarındaki yapılar müracaat edilmek ve bitmiş olmaları koşuluyla af kapsamına alınmıştır. Ancak, Anayasa Mahkemesi ... günlü, E:... K:... sayılı kararı ile; 3194 sayılı İmar Kanununun bazı maddeleri yanında Kanunun öngörünüm bölgesinde bazı koşullarla yapılanma olanağı sağlayan 47.maddesinin 2960 sayılı ... Kanununun 3.maddesinin (g) fıkrasını değiştiren hükmü ile ... alanındaki yapıların af kapsamına alınmasını öngören geçici 7.maddesinin birinci fıkrasını Anayasaya aykırı bularak iptal etmiştir. Anılan kararda ayrıntılı biçimde açıklandığı üzere boğazların bu madde ile kıyı ve sahil şeridi yönünden hiçbir ayırıma tabi tutulmaksızın af kapsamına alındığı, Anayasanın 43.maddesi karşısında kıyı ve sahil şeridinde bulunan yapıların aftan yararlanmasının mümkün bulunmadığı vurgulanmıştır. Daha sonra 2981 sayılı Yasanın bazı maddelerinin değiştirilmesini öngören ve 22.5.1986 gününde kabul edilen 3290 sayılı Yasa ile sadece ... Boğazı sahil şeridi ve öngörünüm bölgeleri ile ...
@@ -209,6 +231,8 @@ Anılan kararda 3290 sayılı Yasanın geçici 3.maddesiyle, 3194 sayılı Yasan
 Açıklanan nedenlerle temyize konu İdare Mahkemesi kararında isabet görülmediğinden bozulmasına …
 
 ## Danıştay 6. D. 1988/1752 E., 1989/1923 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18062500)
 
 Dava, davacının paydaşı bulunduğu, parsel üzerindeki ruhsatsız yapının, 3194 sayılı imar yasasının 32.maddesi uyarınca yıktırılmasına ilişkin belediye encümeni kararının iptali istemiyle açılmış, İdare Mahkemesince, davacının ruhsatsız yapı için 2981/3290 sayılı yasa hükümlerine uygun olarak ve süresi içinde ruhsat almak için başvurduğu,bu amaçla yeminli özel teknik büro tarafından yapılan tesbit ve değerlendirme sonucunda, yapının 10.11.1985 tarihinden önce inşaasına başlanıp sömel betonlarının dökülmüş korunması gerekli yapılardan olduğunun tespit edildiği davalı belediye tarafından ise, yapıya sözü geçen tarihten sonra başlandığı yolunda herhangi bir kanıt ve belge ibraz edilmediği, bu durumda imar affından yararlanacak durumdaki yapı hakkında yıkım kararı verilmesine isabet bulunmadığı gerekçesiyle işlem iptal edilmiş, karar davalı belediye tarafından temyiz edilmiştir.
 

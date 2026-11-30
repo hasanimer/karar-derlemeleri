@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2022/6110 E., 2023/3027 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/986765100)
+
 İstanbul İli, Beşiktaş İlçesi, ... Mahallesi, … ada, … parselde yer alan ve … ve Anıtlar Yüksek Kurulunun … tarih ve … sayılı kararı uyarınca "… sit alanı"nda, aynı Kurulun … tarih ve … sayılı kararı ile uygun bulunarak 22/07/1983 tarihinde yürürlüğe giren "… ve … Değerlerini İçeren Nazım İmar Planı"nda "şehir merkezine bağımlı etkilenme bölgesi" sınırları içerisinde kalan özel mülkiyete konu taşınmaz üzerinde bulunan yapılar ile ilgili olarak, 3194 sayılı İmar Kanunu'nun geçici 16. maddesi uyarınca düzenlenen yapı kayıt belgeleri kapsamında, anılan Kanun'un geçici 16/5 hükmü uyarınca davacı tarafından yapılan cins değişikliği talebinin, uyuşmazlık konusu yapıların 2960 sayılı Boğaziçi Kanunu'nda belirtilen yapılaşma koşullarına aykırı olduğu ve boğaziçi sit koşullarını olumsuz etkileyebileceği gerekçesiyle reddedilmesine ilişkin … Bakanlığı … Numaralı Tabiat Varlıklarını Koruma Bölge Komisyonunun … tarih ve … sayılı kararının iptali istenilmektedir.
 
 …
@@ -46,6 +48,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2019/1762 E., 2023/2961 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/986936600)
+
 Bursa ili, Yıldırım İlçesi, … Mahallesi, … ada, …, .., …, …, …, … ve … parsel sayılı taşınmazlara ilişkin … Belediye Meclisinin … tarih ve … sayılı kararıyla kabul edilen, Bursa Büyükşehir Belediye Meclisinin … tarih ve … sayılı kararıyla onaylanan 1/1000 ölçekli uygulama imar planı değişikliğinin iptali istenilmiştir.
 
 …
@@ -66,6 +70,8 @@ Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile an�
 
 ## Danıştay 6. D. 2021/7669 E., 2023/1964 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/991810800)
+
 İstanbul ili, Üsküdar ilçesi, ... Mahallesi, … ada, … parsel sayılı taşınmazın bulunduğu alanda … tarihli, … sayılı büyükşehir belediye meclisi kararı ile kabul edilen 2. Etap 1/5000 ölçekli Üsküdar Boğaziçi Gerigörünüm ve Etkilenme Bölgeleri Koruma Amaçlı Revizyon Nazım İmar Planının iptali istenilmiştir.
 
 …
@@ -85,6 +91,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2020/2034 E., 2023/1908 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/986952700)
+
 Davacı, TMMOB Şehir Plancıları Odasının kamu kurumu niteliğinde bir meslek örgütü olduğu ve dava açma ehliyetinin bulunduğu, dava konusu imar planı değişikliği kararlarının hiçbir bilimsel, teknik, nesnel gerekçesinin bulunmadığı, 1/25000 ölçekli 2023 Başkent Ankara Nazım İmar Planının üst ölçekli plan olduğu, dava konusu imar planı değişikliklerinin planı ele alış biçimi ve yaklaşımı, yapılan yetersiz analiz ve sentez çalışmaları ve bütünlükten yoksun planlama kararları bakımından üst ölçekli plan ile çeliştiği, planların kademeli birliktelik ilkesine aykırı olduğu, üst ölçekli planın bölge için belirlediği mekânsal plan kararlarının hiçe sayıldığı, parsel ölçeğinde plan değişikliği yapılmasının planlama ilkelerine aykırı olduğu, dava konusu imar planı değişiklikleri kamu yararı göz ardı edilerek onaylandığından çok fazla sorun barındırdığı, kent bütünü ölçeğinde, gerekli ve yeterli analizler yapılmaksızın gerçekleştirilen böylesi parçacı plan uygulamalarının plan ana kararlarını, sürekliliğini, bütünlüğünü bozucu nitelikte olduğu ve yoğun nüfüs ve konut kullanımı öngörüsünün hangi gerekçelere dayandığı, niçin yoğunluk artışı yapıldığına dair herhangi bir bilimsel ve çevresel
 etüde dayalı teknik gerekçenin olmadığı, plan değişikliği ile oluşturulan yeni kullanımın çevresiyle kurduğu ilişkinin, yapı yoğunluğunun irdelenmediği, yakın çevresindeki ulaşım-dolaşım sistemine etkileri, kent bütününe etkisi ve zorunlu alt yapı alanlarının dağılımına etkileri gibi zorunlu teknik çalışma ve değerlendirmelerin yapılmadığı, plan değişikliğine konu parselin bulunduğu bölgenin mevcut trafik yüküne ilave gelecek trafik yükünün hesaplanmadığı, çevre fonksiyonlarla ilişkilerine ve doğacak altyapı gereksinimlerine ilişkin hiçbir değerlendirmenin yapılmadığı, Mekansal Planlar Yapım Yönetmeliğindeki düzenlemelerin göz ardı edildiği, dava konusu imar planı değişikliğinde nüfus artışının getireceği trafik yükünün, sosyal donatı, otopark ihtiyacı ve altyapı ihtiyacının gözetilmediği, dava konusu işlemin mevzuata, şehircilik ilkeleri, planlama esasları ve kamu yararına aykırı olduğu belirtilerek iptaline karar verilmesi istenilmiştir.
 
@@ -98,6 +106,8 @@ değerlendirilmesinin gerektiği, dava konusu plan değişiklikleri ile önerile
 Bu itibarla, uyuşmazlıkta, dava konusu işlem tesis edilirken yürürlükte olan ancak işlemin dava konusu edilmesinden sonraki bir tarihte hukuka aykırılığı yargı kararı ile tespit edilerek iptaline karar verilen ana planın bir kısmında değişiklik yapılmasına yönelik dava konusu 1/100.000 ölçekli çevre düzeni planı değişikliğinin hüküm ifade etmediği ve bu nedenle davanın bu kısmı hakkında karar verilmesine yer olmadığına karar verilmesi gerektiği sonucuna ulaşılmıştır.
 
 ## Danıştay 6. D. 2020/4112 E., 2022/12215 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/889362800)
 
 İzmir Büyükşehir Belediye Meclisinin … tarih ve … sayılı kararı ile kabul edilen 1/5.000 ölçekli Yeni Kent Merkezi Nazım İmar Planının plan notlarında yer alan ''Turizm+Ticaret+Kültür'' tanımının yeniden düzenlenmesine ilişkin plan notu değişikliğinin iptali istenilmiştir.
 
@@ -121,6 +131,8 @@ Dava konusu işlemin iptali yolundaki Mahkeme kararına yönelik olarak yapılan
 
 ## Danıştay 6. D. 2019/21017 E., 2022/10706 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/873724000)
+
 Davacı tarafından ... sitenin ortasında yer alan dava konusu taşınmazın, sitenin kurulduğu tarihten bu yana, site kat malikleri ile yine kat maliklerince kurulan … Derneği tarafından özenle yeşillendirildiği, yöreye özgü yüzlerce endemik bitki ve ağaçların bu alana dikildiği, hepsinin tek tek belgelendirildiği, toplam 800 adet ağacın, söz konusu bölgeyi ormana çevirdiği ve yöre sakinlerinin oksijen kaynağı haline geldiği, plan değişikliği ile yeşil alanın yok edilerek yapı yoğunluğunun arttırıldığı, plan değişikliklerinin Mekansal Planlar Yapım Yönetmeliğine, şehircilik ve planlama ilkelerine aykırı olduğu ileri sürülerek dava konusu işlemin iptali istenilmiştir.
 
 …
@@ -136,6 +148,8 @@ Tatil Sitesinin yapılı çevresiyle olan taşıt yolu bağlantılarında sürek
 1\. 2577 sayılı İdari Yargılama Usulü Kanununun "İvedi yargılama usulü" başlıklı 20/A maddesi kapsamında kalan DAVANIN REDDİNE …
 
 ## Danıştay 6. D. 2021/1048 E., 2022/6051 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/808499900)
 
 Ankara İli, Çankaya İlçesi, ... Mahallesi, ... ada, eski ..., .... ve ... (yeni ...) parsel sayılı taşınmazlara ilişkin ... Bakanlığının ... tarih ve ... sayılı işlemi ile onaylanan 1/5000 ölçekli nazım ve 1/1000 ölçekli uygulama imar planı değişikliklerinin iptali istenilmiştir.
 
@@ -162,6 +176,8 @@ raporunda somut bir inceleme yapılmadığı, bu haliyle eksik incelemeye dayal�
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun değişik gerekçe ile reddi yolundaki temyize konu ... Bölge İdare Mahkemesi .... İdari Dava Dairesinin ... tarih ve E:...
 
 ## Danıştay 6. D. 2019/15452 E., 2022/4275 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/807770500)
 
 Ankara İli, Mamak İlçesi, …Mahallesi, …ada, …parsel sayılı taşınmaza ilişkin Ankara Büyükşehir Belediye Meclisinin …tarih ve …sayılı kararı ile onaylanan 1/25.000 ölçekli nazım, 1/5000 ölçekli nazım ve 1/1000 ölçekli uygulama imar planı değişikliklerinin iptali istenilmiştir.
 

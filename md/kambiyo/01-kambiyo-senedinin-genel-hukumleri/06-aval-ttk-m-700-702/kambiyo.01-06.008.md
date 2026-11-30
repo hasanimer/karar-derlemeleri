@@ -180,6 +180,8 @@ Asıl ve birleşen davada davacılar vekilinin ilk derece mahkemesi kararına il
 
 ## İzmir BAM 11. HD 2026/584 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203048600)
+
 Dava, kambiyo takibine konu bonodan kaynaklı menfi tespit istemine ilişkin olup, ilk derece mahkemesince yukarıda yazılı gerekçeyle davanın kabulüne karar verilmiştir.
 
 …
@@ -194,6 +196,8 @@ TTK’nun 688/7. maddesi ile 613/7. maddesi birlikte değerlendirildiğinde, bon
 
 ## Ankara BAM 22. HD 2026/357 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199894000)
+
 Mahkemece; senet incelendiğinde, talep sahibi ...'ın aleyhine talepte bulunulan ... ile birlikte müşterek borçlu müteselsil kefil olduğu, hamil sıfatıyla alacaklı olduğuna ilişkin senet arkasında ciro bulunmadığı, borçlular arasındaki iç ilişkinin yargılamaya muhtaç olduğu gerekçesiyle ihtiyati haciz talebinin reddine karar verilmiş, karara karşı talep eden vekilince istinaf yasa yoluna başvurulmuştur.
 
 …
@@ -205,6 +209,8 @@ Türk Borçlar Kanunu'nda düzenlenmiş olan kefalet ve Türk Ticaret Kanunu'nda
 6102 sayılı TTK'nın 701. maddesinin 3. fıkrasında; muhatabın veya düzenleyenin imzaları hariç olmak üzere, poliçenin yüzüne atılan her imza aval şerhi sayılacağı, 4. fıkrasında; kimin için verildiği belirtilmemişse avalin, düzenleyici için verilmiş sayılacağı düzenlenmiştir.
 
 ## İstanbul BAM 14. HD 2026/278 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198908900)
 
 Talep konusu bononun incelenmesinde; keşidecisinin ... AŞ, lehtarının... Bankası AŞ olduğu, 25.12.2025 düzenleme tarihli, 30.06.2025 ödeme tarihli ve 500.000.000 TL bedelli olduğu, ihtilaf halinde İstanbul mahkemelerinin yetkili kılındığı, bononun itiraz e den borçlu tarafından aval veren sıfatıyla imzalandığı, ''Aval içindir'' yazılı olduğu, bononun talep eden alacaklı vekilince vadesinde ödenmediği iddia edilerek ihtiyati haciz kararı verilmesinin talep edildiği, mahkemece %15 oranındaki teminat karşılığında 01.08.2025 tarihinde ihtiyati haciz kararı verildiği, bu karar karşı karşı taraf/borçlu vekilince itiraz edildiği, itiraz üzerine mahkemece itirazın reddine dair eldeki ek kararın verildiği anlaşılmaktadır. İhtiyati haciz, alacaklının bir para alacağının zamanında ödenmesini garanti altına almak için mahkeme kararıyla borçlunun mallarına önceden geçici olarak el konulmasıdır. İhtiyati hacze ilişkin yasal düzenleme İİK'nın 257 ila 268. maddesinde yer almaktadır. Bilindiği gibi ihtiyati haciz talep edebilme koşulları İİK’nın 257. maddesinde gösterilmiş olup maddede hem vadesi gelen hem de henüz vadesi gelmemiş para alacakları için ihtiyati haciz şartları düzenlenmiştir.
 Bunlar muaccel alacaklarda alacağın vadesinin gelmiş olması ve alacağın rehinle temin edilmemiş olmasıdır. Müeccel alacaklarda ise kural ihtiyati haciz istenemeyeceği ise de borçlunun belli bir adresinin olmaması veya borçlunun taahhütlerinden kurtulmak amacıyla mallarını gizlemeye, kaçırmaya veya kendisi kaçmaya hazırlanır yahut kaçar ya da bu amaçla alacaklının haklarını ihlal eden hileli işlemlerde bulunursa vadesi gelmemiş alacaklarda da ihtiyati haciz kararı verilebilir. Sözü edilen maddede bunun dışında herhangi bir koşul öngörülmemiştir.Öte yandan, İİK’nın 258. maddesi “Alacaklı alacağı ve icabında haciz sebepleri hakkında mahkemeye kanaat getirecek deliller göstermeye mecburdur” hükmünü içermekte olup ihtiyati haciz kararı verilebilmesi için alacağın varlığı ve miktarı hakkında kanaate varılması yeterlidir.

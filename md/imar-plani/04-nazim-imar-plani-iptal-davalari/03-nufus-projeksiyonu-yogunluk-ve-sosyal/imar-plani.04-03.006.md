@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2020/9828 E., 2023/8883 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044693900)
+
 Trabzon ili, Sürmene ilçesi, … mahallesi, … ada …, …, …, … ve … parsel sayılı taşınmazları da kapsayan alanda yapılan Trabzon Büyükşehir Belediye Meclisinin … tarih ve … sayılı kararıyla onaylanan Sürmene İlçesi Merkez ve Mahalleleri 1/5000 ölçekli Revizyon Nazım İmar Planı ve bu planın dayanağı aynı belediye meclisinin … tarih ve … sayılı kararıyla onaylanan 1/25.000 ölçekli nazım imar planının iptali istenilmiştir.
 
 …
@@ -48,6 +50,8 @@ Davanın yukarıda özetlenen gerekçeyle kısmen reddine, dava konusu işlemin 
 
 ## Danıştay 6. D. 2022/2446 E., 2023/8464 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044711200)
+
 Dava konusu imar planı değişikliklerine yaptıkları itirazların tam olarak karşılanmadığı, imar planı değişiklikleri ile planlanan ''sağlık tesis alanı'' ve ''rekreasyon alanının'' kaldırılan alanlara eşdeğer nitelikte olmadığı, önceki planlarda yer alan park alanlarının küçültüldüğü ve bu alanlarının bir kısmının kültürel tesis alanı, sağlık tesis alanı ve teknik altyapı alanı olarak planlandığı, tüm bu işlemlerin Mekansal Planlar Yapım Yönetmeliği'nin 26. maddesine aykırı olduğu, plan değişikliği ile önerilen gelişme alanlarının getireceği nüfus ve taşıt yoğunluğunun göz önünde bulundurularak ulaşım kademelenmesi yapılması ve hazırlanan her ölçekteki imar planı veya değişikliklerinin ulaşım master planının öngördüğü ulaşım sistemine entegre olacak şekilde düzenlenmesi gerektiği, dava konusu imar planı değişiklikleriyle önceki planda planlama alanının güneyinde bulunan belediye hizmet alanı (sosyal tesis alanı) ile lise alanı ve rekreasyon alanı ile lise alanı arasında planlanan 7 metre enkesitli yolların kaldırıldığı, alan içerisinde kuzey - güney istikametindeki 15 metre enkesitli yolun genişliğinin ise 12 metreye düşürüldüğü, bu yolun alanda önerilen gelişme konut alanlarının
 getireceği nüfus yoğunluğunu karşılayabilecek kapasitede olmadığı, dava konusu imar planı değişikliklerinin plan ana kararlarını, sürekliliğini, bütünlüğünü, sosyal ve teknik altyapı dengesini, altyapı ve ulaşım sistemini bozacak nitelikte, kamu yararı gözetilmeden, teknik ve nesnel gerekçelere dayandırılmadan, sadece mülkiyet durumu gözetilerek, alanda nüfus ve yapı yoğunluğunu artıracak şekilde yapıldığı ve şehircilik ilkelerine, planlama esaslarına, kamu yararına ve mevzuat hükümlerine uygun olmadığından iptaline karar verilmesi istenilmektedir.
 
@@ -62,6 +66,8 @@ Davanın süresinde açılmadığı, davacının dava açmada hukuki menfaatinin
 Mekansal Planlar Yapım Yönetmeliği'nin 21. maddesinin 10. fıkrasında, imar planlarında ticaret+konut karma kullanım alanlarında konut kullanımına da yer verilmesi halinde konut kullanım oranları belirlenerek, konut kullanımının gerektirdiği sosyal ve teknik altyapı alanlarının ayrılmasının zorunlu olduğunun hüküm altına alındığı, anılan hüküm uyarınca dava konusu imar planlarında da ticaret-konut alanlarında konut kullanımlarının bu alanlardaki parselin toplam emsalinin %75'ini aşamayacağının düzenlendiği, ayrıca planlama alanında önerilen konut alanlarında yaşayacak yaklaşık 810 kişilik ilave kalıcı nüfusun ihtiyacı olan (anaokulu, ilkokul, ortaokul, lise, sağlık tesisi, cami, sosyal tesis, trafo, rekreasyon ve park alanı) sosyal donatı alanlarının ayrıldığı görüldüğünden, yapılan değişikliğin sosyal ve teknik altyapı dengesini etkileyecek nitelikte olmadığı sonucuna ulaşılmıştır.
 
 ## Danıştay 6. D. 2020/8382 E., 2023/8229 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043779800)
 
 Ankara İli, Çankaya İlçesi, ... Mahallesi, ... ada ..., ..., ..., ... parsel ile ... ada, ...parsel sayılı taşınmazları kapsayan alanda 1/1000 ölçekli uygulama imar planı değişikliği yapılmasına ilişkin ... tarihli, ... sayılı Çankaya Belediye Meclisi kararının iptali istenilmiştir.
 
@@ -83,6 +89,8 @@ Uyuşmazlığa konu parsel, dava konusu imar planı değişiklikleriyle park ve 
 Davanın yukarıda özetlenen gerekçeyle kısmen iptaline kısmen reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:...
 
 ## Danıştay 6. D. 2021/621 E., 2023/7945 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1028045300)
 
 Kocaeli ili, Gebze ilçesi, … Mahallesi, … ada, … parsel sayılı taşınmazı kapsayan alanda Gebze Belediye Meclisi’nin … tarih ve … sayılı kararı ile kabul edilerek Kocaeli Büyükşehir Belediye Meclisi’nin … tarih ve … sayılı kararı ile onaylanan 1/1000 ölçekli revizyon uygulama imar planının iptali istenilmiştir.
 
@@ -109,6 +117,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2021/1804 E., 2023/7939 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1030164200)
+
 Kocaeli ili, Gebze ilçesi, … Köyü, … ada, … parsel sayılı taşınmazı kapsayan alanda Gebze Belediye Meclisi’nin … tarih ve … sayılı kararı ile kabul edilerek Kocaeli Büyükşehir Belediye Meclisi’nin … tarih ve … sayılı kararı ile onaylanan 1/1000 ölçekli imar planı ile emsal yapılaşma yoğunluğunun 1,5 olarak belirlenmesine ve konut yapılaşma koşulunun kaldırılmasına dair 4.2.10 sayılı plan notunun iptali istenilmiştir.
 
 …
@@ -132,6 +142,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2021/5001 E., 2023/7496 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1026700200)
+
 Dava konusu alanın kamu hizmeti fonksiyonun devam ettirilmesi gerektiği, konut alanına ihtiyaç bulunmadığı, taşınmazın en yoğun ulaşım aksında yer aldığı, yaşanacak trafik yoğunluğunun gözetilmediği, taşınmazın konumunun konut alanına uygun olmadığı, plan değişikliği ile kaldırılan donatı alanı kadar yer ayrılmadığı, yeterli bilimsel inceleme, gerekli araştırma ve analiz çalışmalarının yapılmadığı, kurum görüşlerinin alınmadığı ileri sürülerek imar planlarının iptali istenilmektedir.
 
 …
@@ -143,6 +155,8 @@ Ayrıca Danıştay Altıncı Dairesinin 21/11/2021 tarihli, E:2019/1879, K:2021/
 Öte yandan dava konusu planlara ilişkin sosyal ve teknik altyapı etki değerlendirme raporunda uyuşmazlık konusu alanda yerleşime izin verilebilmesi için planla getirilecek olan nüfusun ihtiyacı olan altyapı tesislerinin tamamlatılması gerektiği belirtilmiştir.
 
 ## Danıştay 6. D. 2022/5512 E., 2023/7420 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1026791100)
 
 Çankırı ili, Orta ilçesi, Yaylakent Beldesi, … Mahallesi muhtarı olarak görev yapan davacı tarafından, Yaylakent Beldesini kapsayan alanda yapılan ilave ve revizyon 1/5000 ölçekli nazım 1/1000 ölçekli uygulama imar planlarının onaylanmasına ilişkin … tarih ve … sayılı Yaylakent Belediye Meclisi kararının iptali istenilmiştir.
 

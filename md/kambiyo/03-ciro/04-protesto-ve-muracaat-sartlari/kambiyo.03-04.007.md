@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Gaziantep BAM 11. HD 2022/541 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/743040600)
+
 Davalı taraf süresinde cevap dilekçesi sunmamıştır.
 
 …
@@ -34,6 +36,8 @@ Mahkemece davacı vekilinin mazeret dilekçesi hakkında olumlu - olumsuz bir ka
 
 ## İzmir BAM 20. HD 2022/500 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/744984000)
+
 İlk derece mahkemesince ; "....İhtiyati hacze itiraz eden borçlular ... ve ... Ltd.
 
 …
@@ -45,6 +49,8 @@ Somut olayda, incelenen dosya kapsamına göre; ihtiyati haciz isteyenin talebin
 İhtiyati haciz kararına itiraz eden/borçlular vekilinin İzmir 5. Asliye Ticaret Mahkemesinin 21/09/2021 tarihli ve 2021/266 D.iş Esas - 2021/266 D.İş karar sayılı ek kararına yönelik istinaf itirazlarının HMK’nın 353/1-b.1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2022/469 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/738637600)
 
 MAHKEMENİN İTİRAZIN REDDİ KARARI;Yukarıda belirtilen istinaf kararı üzerine ilk derece mahkemesi tarafından 02.12.2021 tarihli ara karar ile; 2021/205 D.iş sayılı dosyasında yapılan ihtiyati hacze itirazın esas hakkında dava açılması nedeniyle Mahkememizin iş bu esası üzerinden incelenmesine karar verilmiş ve mürafaalı olarak yapılan inceleme sonucunda, itiraz eden vekilinin; ihtiyati hacze konu kambiyo senedinin ekinde ihtarname ve protesto olmadığından bahisle ihtiyati haczin koşullarının oluşmadığı yönündeki itirazının, borçlu şirketin keşideci olması nedeni ile yerinde olmadığı, sair itirazlarının İİK.m.265'te sayılan sınırlı sebeplerden olmadığı anlaşıldığından ihtiyati hacze itirazın reddine" karar veriliştir.
 

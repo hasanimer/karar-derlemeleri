@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 13. D. 2019/2906 E., 2019/3284 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/551661600)
+
 …
 
 … İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararda; Maliye Bakanlığı Vergi Denetim Kurulu Başkanlığının tarih ve sayılı yazısı ekinde gönderilen … Ltd. Şti.'nin 2010, 2011 ve 2012 takvim yıllarına ilişkin işlemlerinin incelenmesi neticesinde düzenlendiği anlaşılan tarihli ve numaralı vergi tekniği raporunda 'nin, 2011 takvim yılında ithal ettiği baz yağları üretimde kullanmaksızın doğrudan … Ltd.
@@ -39,6 +41,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin … İdare Mahkemesin
 …, K:… sayılı kararının ONANMASINA …
 
 ## Danıştay 15. D. 2018/577 E., 2019/528 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/499997300)
 
 Dava, davacı şirkete, ihale ile üzerine aldığı personel taşımacığı işleri ile ilgili olarak yapılan inceleme sonucunda düzenlenen 25/11/2014 tarih ve ... sayılı rapora istinaden, 5510 sayılı Kanunun 102. maddesi uyarınca toplam ...-TL idari para cezası verilmesine ilişkin ... Sosyal Güvenlik Merkezi'nin 19/01/2015 tarih, ... sayılı ve 19/01/2015 tarih ve ... sayılı davalı idare işlemlerinin iptali istemiyle açılmıştır.
 
@@ -64,6 +68,8 @@ Davanın; yukarıda özetlenen gerekçeyle reddine ilişkin ... İdare Mahkemesi
 
 ## Danıştay 13. D. 2015/5824 E., 2018/1536 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/559480800)
+
 4054 sayılı Kanun'un "Tanımlar" başlıklı 3. maddesinde yer alan, bu Kanun'un uygulanmasında piyasada mal veya hizmet üreten, pazarlayan, satan gerçek ve tüzel kişilerin teşebbüs sayılacağı kuralı karşısında, davacı şirket ile yaptıkları sözleşmelere dayalı olarak uydu yer hizmeti satan şirketlerin rekabet hukuku uygulamasında teşebbüs sayılacakları, davacı şirketin yasal tekel hakkının var olduğu kabul edilse bile bu şirketlerin uydu yer hizmeti vermelerine bizzat kendisi imkân sağlayan davacının rekabet hukuku kurallarına aykırı davranma hakkının bulunmadığı, davacı şirketin ücret tarifesini Ulaştırma Bakanı'nın onayına sunma konusunda yasal bir zorunluluk olmadığı, davacı şirketin uydu yer istasyonu çalıştıranlara bir anlamda kendi ruhsatını kiralaması nedeniyle gelir elde ettiği, herhangi bir maliyet artışı söz konusu olmadığı hâlde, rakip teşebbüslerin faaliyetlerinin zorlaşması ve piyasa dışına itilmeleri sonucunu doğuracak şekilde mevcut tarifeyi 2.4 ila 63 kat arasında değişen oranda artırarak hâkim durumunu kötüye kullandığı, dava konusu işlemde hukuka aykırılık bulunmadığı belirtilerek davanın reddi gerektiği savunulmaktadır.
 
 …
@@ -74,6 +80,8 @@ Danıştay İdari Dava Daireleri Kurulu'nun 25.02.2013 tarih ve E:2008/653, K:20
 5326 sayılı Kabahatler Kanunu'nun 20. maddesinin 3. fıkrasında nispî idarî para cezasını gerektiren kabahatlerde zamanaşımı süresi sekiz yıl olarak öngörülmüş ise de, Danıştay'ın bu konuya ilişkin olarak yerleşmiş kararlarında belirtildiği üzere, zamanaşımı süresi geçirilmeden verilmiş bir idarî yaptırım kararının, idarî yargı yerince aynı konuda yeniden işlem tesisini gerektirecek biçimde iptali üzerine verilen idarî yaptırım kararlarında, zamanaşımı süresinin işletilmesi mümkün değildir.
 
 ## Danıştay 13. D. 2015/5730 E., 2017/392 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/343658200)
 
 …
 
@@ -90,6 +98,8 @@ Davanın yukarıda özetlenen gerekçeyle reddi yolundaki temyize konu …. 8. �
 
 ## Danıştay 15. D. 2011/270 E., 2011/3442 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18494600)
+
 Davacı şirket tarafından düzenlenen kampanyalı konut satışına ilişkin sözleşmelerde 4077 sayılı Tüketicinin Korunması Hakkında Kanun'un 7. maddesine aykırı olarak, satış bedelinin Türk Lirası olarak belirlenmemesi ve kampanya bitiş tarihinin yazılmaması nedeniyle aynı Kanun'un 25. maddesinin ikinci fıkrası uyarınca 67 sözleşme için toplam …- TL idarî para cezası verilmesine ilişkin 12.03.2007 tarih ve 30 sayılı işlemin iptali istemiyle açılan davada, dava konusu işlemi yetki yönünden iptal eden … İdare Mahkemesi'nin … tarih ve E:…, K:… sayılı kararının; davalı idarenin başvurusu üzerine Danıştay Başsavcılığı tarafından 2577 sayılı İdari Yargılama Usulü Kanunu'nun 51. maddesi uyarınca kanun yararına bozulması istenilmektedir.
 
 …
@@ -102,6 +112,8 @@ Türk Lirası idari para cezası verileceği, "Cezalarda Yetki, İtiraz ve Zaman
 … İdare Mahkemesi'nce; dava konusu para cezasına ilişkin işlemin, davacı şirketin genel merkezinin …'da olması ve konut satış sözleşmeleri ile şirket kayıtlarının şirket merkezinde bulundurulması, sözleşmelerin …'da imzalandığına dair bir kanıt bulunmaması nedeniyle şirket merkezinin bulunduğu yer mülki amiri …Valiliği'nce tesis edilmiş ise de, dava dosyasına sunulan inceleme raporu ve eklerinin incelenmesinden, satış sözleşmelerine göre alıcıların …'da mukim olduğu, satış işlemlerinin Merkeze bağlı … Yatırım Projeleri Koordinatörlüğünde yürütüldüğü, bu Koordinatörlüğün İstanbul'da bulunan … Konutları şantiyesi içinde hizmet verdiği, bu hususların, satış sözleşmelerinin konutların yapıldığı … ilinde imzalandığı sonucunu doğurduğu, cezaya esas eylemlerin …'da gerçekleştiği anlaşıldığından, davaya konusu işlemin fiilin gerçekleştiği yer itibariyle … Valisi tarafından tesis edilmesi gerekirken … Valisi'nin onayı ile tesis olunan işlemde yetki yönünden hukuka uygunluk görülmediği gerekçesiyle dava konusu işlemin iptaline karar verilmiştir.
 
 ## Danıştay 13. D. 2008/3874 E., 2011/2603 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/45478600)
 
 …
 
@@ -133,6 +145,8 @@ Açıklanan nedenlerle; davanın reddine …
 
 ## Danıştay 13. D. 2007/9328 E., 2009/9333 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18407000)
+
 5015 sayılı Kanun'un 14. maddesinin verdiği yetki çerçevesinde yapılan denetimlerde, davacının bayisi olduğu dağıtıcı dışında akaryakıt ikmali yaptığının tespit edildiği, bu tespite dayanılarak verilen idari para cezasında Kanun'a aykırılık bulunmadığı belirtilerek, davanın reddi gerektiği savunulmaktadır.
 
 …
@@ -145,6 +159,8 @@ Açıklanan nedenlerle; davanın reddine …
 
 ## Yargıtay CGK 2022/139 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/753765200)
+
 5326 sayılı Kabahatler Kanunu'nun 20. maddesinin birinci fıkrasında, soruşturma zamanaşımının dolması hâlinde kabahatten dolayı kişi hakkında idarî para cezasına karar verilemeyeceği; ikinci fıkrasında, maktu idarî para cezası gerektiren kabahat eylemlerindeki zamanaşımı süreleri düzenlenmiş olup üçüncü fıkrasında ise nispî idarî para cezasını gerektiren kabahatlerde zamanaşımı süresinin 8 yıl olacağı hükme bağlanmıştır. Aynı maddenin dördüncü fıkrası uyarınca da zamanaşımı süresinin kabahate ilişkin tanımdaki fiilin işlenmesiyle veya neticenin gerçekleşmesiyle işlemeye başlayacağı hüküm altına alınmıştır.
 
 …
@@ -153,12 +169,16 @@ Açıklanan nedenlerle; davanın reddine …
 
 ## Yargıtay CGK 2021/162 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685686400)
+
 1163 sayılı Kooperatifler Kanunu’nun 62/3. maddesindeki; kooperatif yönetim kurulu üyeleri ve memurlarının suç teşkil eden fiil ve hareketlerinden ve özellikle kooperatifin para ve malları bilanço, tutanak, rapor ve başka evrak, defter ve belgeleri üzerinde işledikleri suçlardan dolayı kamu görevlisi gibi cezalandırılacağı düzenlenmekle birlikte, S.S. Kent Konut Yapı Kooperatifi yönetim kurulu ikinci başkanı olan sanığın, hakkı olmayan yere tecavüz suçundan yargılandığı davada Mersin 8.
 Asliye Ceza Mahkemesince, “şikâyetçi ...'in kooperatif üyeliğinden çıkarılıp çıkarılmadığı, çıkarılmış ise buna ilişkin tüm belgelerin gönderilmesine” ilişkin 06.10.2011 ve 05.12.2011 ve 26.01.2012 tarihlerinde anılan kooperatife yazılan yazılara cevap vermemesi şeklindeki eylemi nedeniyle 1163 sayılı Kanun’un 62/3. maddesi uyarınca kamu görevlisi gibi cezalandırılamayacak olması, CMK’nın 332. maddesindeki özel düzenleme uyarınca suçların soruşturma ve kovuşturması sırasında Cumhuriyet savcısı, hâkim veya mahkeme tarafından kendisinden yazılı olarak belge istenen kişilerin, tanık, tercüman ve bilirkişi görevlendirilmesinde olduğu gibi TCK’nın 6. maddesinde söz edildiği üzere kamusal bir faaliyet olan yargı görevinin işleyişine "herhangi bir surette" katılan sıfatının bulunmaması, zira bu yönde mahkemece geçici ve zorunlu olarak bir görevlendirme yapılmaması ve kamu görevlisi olan bilirkişiler CMK’nın 66/3-4. maddesi uyarınca yararlı görülecek tedbirlerin alınmasını isteme yahut şüpheliye, sanığa ya da mağdura soru sorma gibi yetkileri kullamak suretiyle bu sürece katılmaktayken CMK’nın 332. maddesinde belirtilen faaliyetin ise bilgi vermekten ibaret olması, aksi yöndeki kabulün
 görevi kötüye kullanma suçunun özgü suç olma özelliği ile çelişecek bulunması, CMK’nın 332. maddesi ile TCK’nın 6 ve 257. maddelerinin lafzı ile Kanun’un sistematiği bir bütün olarak göz önüne alındığında ve Türk Ceza Kanunu’nun "Suçta ve cezada kanunilik ilkesi" başlıklı 2. maddesi uyarınca da kanunun açıkça suç saymadığı bir fiil için kimseye ceza verilemeyeceği gibi ceza hukuku normlarının sanığın zararına olarak, kıyas niteliğinde, genişletici biçimde yorumlanmasının kanunilik ilkesine ters düşecek olması karşısında, sanığa atılı eylemin ihmali davranışla görevi kötüye kullanma suçunu değil 5326 sayılı Kabahatler Kanunu’nun 32. maddesinde düzenlenen emre aykırı davranış kabahatini oluşturduğu, 5326 sayılı Kabahatler Kanunu’nun “İdarî para cezası” başlıklı 17. maddesinin yedinci fıkrası doğrultusunda yeniden değerleme oranları da dikkate alındığında, “emre aykırı davranış” kabahati nedeniyle öngörülen idari para cezasının miktarı itibarıyla soruşturma zamanaşımı süresinin aynı Kanun’un 20. maddesinin ikinci fıkrasının (c) bendi uyarınca üç yıl olduğu ve kabahatin işlendiği 26.01.2012 tarihinden itibaren başlayan zamanaşımı süresinin, Yerel Mahkemenin karar tarihinden sonra,
 26.01.2015 tarihinde dolduğu ve Özel Dairece sanığın eyleminin kabahat oluşturduğu kabul edilerek Yerel Mahkeme hükmünün bozulmasına ve soruşturma zamanaşımı süresi dolduğundan idari para cezası verilmesine yer olmadığına dair verilen kararın yerinde olduğu kabul edilmelidir.
 
 ## Yargıtay CGK 2008/217 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16677600)
 
 5326 sayılı Kabahatler Kanununun 20/2-d maddesine göre yirmi bin Türk Lirasına kadar idari para cezasını gerektiren kabahatlerde iki yıllık zamanaşımı süresi öngörülmüştür. Suç tarihi 14.02.2005 olup, itirazın da Ağır Ceza Mahkemesince 29.09.2006 tarihinde incelenmiş olması karşısında eylemin zamanaşımına uğradığını kabul etmek mümkün görülmemiştir.
 
@@ -167,6 +187,8 @@ görevi kötüye kullanma suçunun özgü suç olma özelliği ile çelişecek b
 Bu nedenle, Özel Dairece idari para cezasına hükmedilmesi yerine, sair işlemlerin mahallinde yapılmasına karar verilmesi isabetsiz olup, Yargıtay C.Başsavcılığı itirazının kabulü ile Özel Daire kararının kaldırılmasına …
 
 ## Yargıtay CGK 2008/58 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16684000)
 
 4926 sayılı Yasa hükümlerine göre sanıklara atılı suça ağır para cezası uygulanabileceği ve bu durumda asli dava zamanaşımı süresinin 5 yıl olduğu sanık yararına olan bu düzenlemenin 765 sayılı TCK.nun 2. maddesi uyarınca gözetilmesinin zorunluluğu ve suç tarihi ile hükmün kesinleştiği tarih arasında TCK.nun 102/4, 104/2. maddelerinde belirtilen 7,5 yıllık kesintili zamanaşımı süresinin dolduğu anlaşıldığından tebliğnamedeki düşünceye iştirak edilmemiştir.
 

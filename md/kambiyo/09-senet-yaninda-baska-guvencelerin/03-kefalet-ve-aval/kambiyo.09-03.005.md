@@ -113,6 +113,8 @@ Asıl davada ve birleşen İstanbul 5. Asliye Ticaret Mahkemesi'nin 2019/610 Esa
 
 ## İzmir BAM 11. HD 2026/754 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206599700)
+
 Dava, kefalet sözleşmesinin geçersiz olduğunun tespiti ve davalı banka nezdinde kullandırılan genel kredi sözleşmesi kapsamında verildiği iddia olunan çeke dayalı olarak başlatılan icra takibi nedeniyle borçlu olunmadığının tespiti istemlerine ilişkin olup, ilk derece mahkemesince yukarıda yazılı gerekçeyle davanın kabulüne karar verilmiştir.
 
 …
@@ -125,6 +127,8 @@ Asliye Ceza Mahkemesinin 2018/884 Esas 2022/82 Karar sayılı dosyasında sanık
 Davalının istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2026/688 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208862400)
 
 İLK DERECE MAHKEMESİ KARARI:İlk Derece Mahkemesin kararıyla;...Davacımızda zaten icra takibine konu edilen senetler sebebiyle davalı tarafa borçlu olduğunu, önceden aldığı bu borcu ödemek için ve senet bedellerine karşı bu paraları ödediğini iddia etmektedir. Ortada icra takibine konan 8 senet, bu senetlerin vade tarihlerine uyumlu olarak yapılan ve tam senet bedellerine eşit bir ödeme söz konusu olup; artık bu ödemelerin icra takibine konu senetlere ilişkin olmadığının; taraflar arasındaki 2. ve 3.
 
@@ -140,6 +144,8 @@ Madde deki karine dikkate alınarak davacının ödeme iddiasını ispatlayıp i
 İstanbul Anadolu 7. Asliye Ticaret Mahkemesi'nin 25/12/2023 tarih, 2023/366 E. 2023/940 K. Sayılı Kararının 6100 Sayılı HMK'nın 353/1-a-6. maddesi gereğince KALDIRILMASINA …
 
 ## Ankara BAM 21. HD 2026/570 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209204300)
 
 Davalılar vekili cevap dilekçesinde özetle; alacağı teminat altına alan ipotek bulunduğunu, davacının ipoteğin paraya çevrilmesi yoluyla takip yapması gerektiğini, müvekkillerinin temerrüde düşmediğini, müvekkili kefillerin kefaletinin banka teminat mektuplarını kapsamadığını, davacı tarafından takibe konu edilen çek yapraklarına ilişkin teminat bedellerini de kabul etmediklerini, tarafların mutabakata vardığı bir faiz oranının da olmadığını, faiz oranının fahiş olduğunu bildirerek davanın reddine istemiştir.
 
@@ -175,6 +181,8 @@ Davacı vekili, müvekkilinin davalının kefil olarak yer aldığı 01.05.2020 
 2-6100 sayılı HMK'nın 353/1-a-6 maddesi gereğince ANTALYA 1. ASLİYE TİCARET MAHKEMESİ'nin 11/02/2026 tarih ve ... Esas ... Karar sayılı kararının KALDIRILMASINA …
 
 ## Sakarya BAM 7. HD 2026/538 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202297900)
 
 Davacı vekili dava dilekçesinde özetle; dava dışı Finansbank A.Ş. şirketi tarafından müvekkili aleyhine Kocaeli İcra Müdürlüğünün 2022/52830 (eski no:
 2020/66614 - 2014/8512) esas sayılı dosyası ile ilamsız icra takibi gerçekleştirildiğini, davalı taraf alacağın temliki sözleşmesi ile dava dışı bankadan söz konusu icra takibe konu alacağı temlik almış ve icra takibinde alacaklı sıfatına haiz olduğunu, takip talebi incelendiğinde davalının 25 adet farklı kredi için müvekkilli aleyhine takibe geçmiş olduğu, iş bu talep edilen kredi alacağının 20 tanesinin çek taahhüt bedeli olduğu, kalan 5 tanesinin ise nakit kredi olduğu görüldüğünü, müvekkilinin şahsi olarak sorumluluk altına girmiş olduğu herhangi bir çek bulunmadığını, söz konusu çekler Özgürmak Makine şirketi tarafından keşide edilmiş olup, çek taahhüt bedellerinden de tüzel kişiliğin kendisi sorumlu olduğunu, müvekkil ...'un çek taahüt bedellerinden sorumlu tutulmasının mümkün olmadığını, dava dışı bankanın çek taahhüt bedellerini hamillere ödeyip ödemediği de belirgin olmadığını, ödenmemiş taahhüt bedellerinin icra dosyası ile talep edilemeyeceğini, alacaklı tarafın iş bu çek bedellerinin ödenmiş olduğunu, ödeme dekontları ile ispat etmesi gerektiğini, ödendiği iddia edilen çeklerin kambiyo vasfına sahip olup olmadığı, ibraz tarihlerinin geçip geçmediği, ciro silsilesinin

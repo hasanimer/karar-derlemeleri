@@ -43,6 +43,8 @@ Alacaklı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel
 
 ## Yargıtay HGK 2024/184 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1031692400)
+
 25\. 6762 sayılı Kanun'un 708 ve 720 nci (6102 sayılı Kanun md. 796 ve 808) maddeleri gereğince çekin yasada belirlenen sürede muhatap bankaya veya takas odasına ibrazı veya ödemeden imtina keyfiyetinin resmî bir protesto vesikası ile saptanması zorunludur. Aksi hâlde hamil, 6762 sayılı Kanun'un 718 ve 720 nci maddeleri gereğince müracaat hakkını kaybeder. Bir başka anlatımla, böyle bir çek kambiyo senedi vasfını taşımayan (adi havale) belge niteliğini alır. Bu husus Hukuk Genel Kurulunun 08.04.2015 tarihli ve 2013/12-2013 Esas, 2015/1182 Karar sayılı kararında da benimsenmiştir.
 
 Bu itibarla çekin keşide tarihindeki düzeltmenin paraflı olmaması veya yapılacak bilirkişi incelemesi sonucunda paraf imzasının keşideciye ait olmadığının anlaşılması hâlinde düzeltme yok hükmünde olacağından, senedin düzeltme öncesi durumuna göre değerlendirme yapılarak çekin 6762 sayılı Kanun'un 708 ve 720 nci (6102 sayılı Kanun md. 796 ve 808) maddelerinde öngörülen yasal süreden sonra ibraz edildiği sonucuna varılır ise 2004 sayılı Kanun'un 170/a maddesinin ikinci fıkrası uyarınca takibin iptaline karar verilmesi gerekir. Ancak 2004 sayılı Kanun'un 170/a maddesinin son fıkrasına göre her ne suretle olursa olsun imza inkârı itirazı geri alınmış veya borç kısmen veya tamamen kabul edilmiş ise icra mahkemesi 2004 sayılı Kanun'un 170/a maddesine göre şikâyet üzerine veya resen takibin iptaline karar veremez.
@@ -52,6 +54,8 @@ Bu itibarla çekin keşide tarihindeki düzeltmenin paraflı olmaması veya yap�
 Borçlu vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında belirtilen ve yukarıda açıklanan genişletilmiş ilave gerekçe ve nedenlerden dolayı BOZULMASINA (III-B)
 
 ## Yargıtay HGK 2024/82 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008178400)
 
 Davacı vekili; müvekkilinin siparişe konu mal karşılığı davalı şirkete avans olarak 06.09.2016 ve 15.09.2016 keşide tarihli her biri 156.900,00 TL bedelli çekleri teslim ettiğini, davalı şirketin siparişe konu demir malzemelerini eksiksiz teslim edeceğini ve teslim edememesi durumunda çeklerin bedelsiz kalacağını taahhüt etmesine rağmen mal teslimini gerçekleştirmeden çekleri diğer davalı bankaya kullandığı kredilerin teminatı olarak teslim ettiğini, bedelsiz kalan çeklerin rehin cirosuyla devri nedeniyle davalı bankanın herhangi bir hak talebinde bulunamayacağını ileri sürerek bedelsiz kalan çekler nedeniyle müvekkilinin borçlu olmadığının tespitine karar verilmesini istemiş, yargılama sırasında çeklerin bedelinin ödenmesi sebebiyle bu bedelin davalı bankadan istirdadına karar verilmesini talep etmiştir.
 
@@ -70,6 +74,8 @@ Davalı banka vekili cevap dilekçesinde; çeklerin temlik cirosuyla müvekkilin
 İkinci uyuşmazlık yönünden (B) bendinde açıklanan nedenlerle; davacı vekilinin temyiz itirazlarının reddi ile direnme kararının ONANMASINA …
 
 ## Yargıtay HGK 2021/868 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686785700)
 
 Davacı vekili dava dilekçesinde; müvekkilinin davalı bankanın müşterisi olup, 1999-2000 ve 2001 yıllarında bankadan teslim aldığı çek yapraklarından bir kısmının çalınmak suretiyle elden çıkması sonucunda çek yapraklarının bankaya iade edilemediğini, zamanaşımına uğrayan bu çekler sebebiyle müvekkilinin 83.000TL’lik hesabına bloke konulduğunu, kaybedilen boş çek yapraklarının çek olarak nitelendirilmesinin mümkün olmadığını, bankaya gönderilen ihtarnamede çek yapraklarının boş ve imzasız olarak kaybedildiği bildirilerek hesaptaki blokenin kaldırılmasının istendiğini, ancak blokenin kaldırılmadığını, bu bedelin ödenmesi için başlatılan icra takibine haksız olarak itiraz edildiğini ileri sürerek itirazın iptali ile icra takibinin devamına, asıl alacağın %20 oranından az olmamak üzere icra inkâr tazminatının davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -92,6 +98,8 @@ Bu ödeme külfeti, sözü edilen Kanun gereğince bankalara yükletilmiş oldu�
 Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6217 sayılı Kanun’un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2018/1186 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/421448500)
 
 Davalı ...Ahşap San. Dış Tic.
 
@@ -119,6 +127,8 @@ S O N U Ç: Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararı
 
 ## Yargıtay HGK 2015/1182 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/113485800)
+
 Görüldüğü üzere, hamilin müracaat hakkını düzenleyen TTK.nun 720. maddesinin (6102 sayılı Türk Ticaret Kanununun 808. maddesi) açık hükmü gereği, vaktinde ibraz edilmiş olan çekin ödenmemiş olduğu ve ödenmeden imtina keyfiyeti, muhatap tarafından, ibraz günü de gösterilmek suretiyle, “çekin üzerine yazılmış olan tarihli bir beyanla” sabit bulunduğu takdirde hamil; cirantalar, keşideci ve diğer çek borçlularına karşı müracaat haklarını kullanabilir.
 
 Somut olayda ise; takibe konu çek arkasında ibraz şerhi varsa da ibraz tarihi gösterilmemiştir. Bu hali ile TTK. Nun 720. maddesine (6102 sayılı Türk Ticaret Kanununun 808. maddesine) uygun bir ibrazın varlığından söz edilemez. Bu hususun icra hakimliğince İİK.170/a maddesi gereğince kendiliğinden göz önüne alınması gerekir. İcra mahkemesince, bankaya sorulmak sureti ile ibraz tarihinin belirlenmesi ise, yukarıda açıklanan TTK.720. maddesi içeriğine aykırıdır.
@@ -128,6 +138,8 @@ Somut olayda ise; takibe konu çek arkasında ibraz şerhi varsa da ibraz tarihi
 SONUÇ: Alacaklı vekilinin temyiz itirazlarının reddi ile, direnme kararının yukarıda açıklanan nedenlerle 6217 sayılı Kanun'un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu'na eklenen Geçici Madde 3 atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 429. maddesi uyarınca ONANMASINA …
 
 ## Yargıtay HGK 2014/658 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/84469500)
 
 Davalı 3.kişi vekili, müvekkili ile borçlu arasında akdedilen kredi sözleşmesi nedeniyle, borçlunun şube nezdinde doğmuş ve doğacak, vadesi gelmiş veya gelecek tüm hak ve alacaklarının müvekkili bankaya rehinli olduğunu, 24.7.2009 tarihli “Nakit Teminat İçin Bloke ve Rehin Talimat Mektubu” gereğince, rehin, hapis, takas ve mahsup haklarının bulunduğunu ve davanın reddi gerektiğini savunmuştur.
 
@@ -149,6 +161,8 @@ SONUÇ: Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının
 
 ## Yargıtay HGK 2013/400 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/86455300)
+
 Mahkemece yapılan yargılama sonunda, çekin 30.5.2008 keşide tarihli olup, keşidecisinin davalı, lehtarın dava dışı şirket hamilin davacı banka olduğu çekin bankaya ibraz edilmemiş olduğu, davacı ile davalı arasında akdi ilişki bulunmadığı, bu halde hamilin keşideciye karşı T.T.K'nun 644. maddesi uyarınca sebepsiz zenginleşme davası açabileceği, davalının süresinde zamanaşımı definde bulunduğu, somut olayda davaya konu çekin keşide tarihinin 30.5.2008 olup, çekin ibrazı gereken sürenin ilavesiyle 9.6.2008 tarihinden itibaren (1) yıllık zamanaşımı süresi içinde talepte bulunulması gerektiği ancak icra takibinin bu süre geçtikten sonra 20.11.2009 tarihinde yapıldığı böylece zamanaşımı süresinin dolmuş olduğu gerekçesiyle davanın reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
 
 …
@@ -167,6 +181,8 @@ SONUÇ: Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının
 
 ## Yargıtay HGK 2012/783 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77418800)
+
 Söz konusu Yasal düzenleme ışığında iddia, buna ilişkin sunulan dava dilekçesi ve ekleri incelendiğinde, verilen ihtiyati haciz kararına mesnet çek muhatabına ibraz edilmemiş olmakla, TTK'nun 720. maddesi uyarınca dava dışı alacaklının mezkur karar tarihinde bu çeke dayalı başvuru hakkını yitirdiği, bu itibarla verilen ihtiyati haciz kararının yerinde olmadığı, bir diğer deyimle hukuka aykırı olduğu ortadadır. Ancak davaya konu kararın infaz edilip edilmediğine, buna bağlı olarak davacının bir zarara uğrayıp uğramadığına ilişkin dava dosyasına sunulmuş somut bir delil bulunmadığı gibi, bir an için ileri sürülen zararın varlığı kabul olunsa dahi, mezkur kararın özel bir kasta dayalı olarak yahut temin edilmiş bir menfaate istinaden verildiğine ilişkin davacı yanca bir iddia ileri sürülüp ispatlanmamıştır. Öte yandan, davaya konu kararda, kararın alacaklı tarafından sunulan belgeye (çeke) dayalı olarak verildiği açıkça belirtilmiş olup belgenin ihtiyati haciz isteminde bulunana karar tarihi itibariyle bir alacak hakkı bahşetmediğinin gözden kaçırılmış olması hatalı bir hukuksal değerlendirmedir.
 Bu nedenle, ortada açıklanması mümkün olmayacak derecede hatalı bir hukuksal değerlendirmenin varlığından, bir diğer söyleyişle kararı veren hakimin açık ve ağır kusurundan söz etmek mümkün değildir. Arzu edilmese de hatalı hukuksal değerlendirmeye dayalı olarak karar verilmesi halinin hakimlerin hukuksal sorumluluğuna yol açmayacağı, aksini düşünmenin her hatalı karardan ötürü devlet aleyhine tazminat davası açılabileceğinin kabulü anlamına geleceği, bu durumun yasa koyucu tarafından istenen bir hal olmadığı kanısına varılmış, HUMK'nun 573. maddesinde sayılan sınırlı hallerden hiçbirinin kapsamında bulunmadığı değerlendirilen davanın reddine dair aşağıdaki kararın verilmesi gerekmiştir.
 
@@ -175,6 +191,8 @@ Bu nedenle, ortada açıklanması mümkün olmayacak derecede hatalı bir hukuks
 S O N U Ç : Davacı vekilinin temyiz itirazlarının reddi ile 4.Hukuk Dairesinin ilk derece mahkemesi sıfatıyla verdiği kararın yukarıda açıklanan nedenlerle ONANMASINA …
 
 ## Yargıtay HGK 2011/671 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77291200)
 
 Dava, itirazın iptali istemine ilişkindir.
 
@@ -203,6 +221,8 @@ S O N U Ç : Takip alacaklısı/karşı taraf banka vekilinin temyiz itirazları
 
 ## Yargıtay HGK 2008/452 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76796100)
+
 Dava, borca itiraza ilişkindir.
 
 …
@@ -223,6 +243,8 @@ S O N U Ç : Davacı/borçlu vekilinin temyiz itirazlarının kabulü ile, diren
 
 ## Yargıtay HGK 2005/229 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76694300)
+
 Davalı vekili, çekin nama yazılı olup, T.Ticaret Kanunu hükümlerine göre müvekkiline geçtiğini, çekin keşideci ile lehdarı arasındaki ticari ilişkiye istinaden tanzim edildiğini, illetten mücerret bulunduğunu, şekil şartları dışında müvekkilinin araştıracağı hususun olmadığını savunarak, davanın reddini istemiştir.
 
 Mahkemece, iddia, savunma, toplanan kanıtlar ve benimsenen bilirkişi raporuna göre, çekin rıza hilafına elden çıktığı hususunun ispat edilemediği, gerçek bir alışveriş nedeniyle muhataba verildiği, usulüne uygun olarak davalıya devredildiği, süresinde ibraz edilerek bedelinin tahsil edildiği ve davalının bedeli iade yükümlülüğü bulunmadığı gerekçesiyle, davanın reddine karar verilmiştir.
@@ -240,6 +262,8 @@ S O N U Ç : Davacı vekilinin temyiz itirazlarının kabulü ile, direnme karar
 
 ## Yargıtay 11. HD 2025/6984 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200915900)
+
 6102 sayılı TTK'nın 780 ve devamı maddelerinde kambiyo senetlerine ilişkin hükümler düzenlenmiştir. Kambiyo senetleri, kanunen emre yazılı senetler olup belirli bir miktar para alacağını içerirler. Poliçe, bono ve çek birer ibraz senetleridir. Kıymetli evrakın ibrazı yapıldığı kişi ve sonuçları bakımından farklılık gösterir. İbraz, poliçede muhataba, bonoda tanzim edene, çekte ise muhatap bankaya yapılır.
 
 Çekin ödeme için ibrazı, TTK'nın 796. maddesinde düzenlenmiş olup bu maddeye göre, bir çek, düzenlendiği yerde ödenecekse on gün; düzenlendiği yerden başka bir yerde ödenecekse bir ay içinde muhataba ibraz edilmelidir. İbraz süresinin kaçırılması, çekin kambiyo senedi niteliğinin sona ermesine sebep olacaktır. Süresinde ibraz edilen çek, hesapta karşılığının bulunması, yetkili hamil olma, hesapta ihtiyati haciz ya da tedbir bulunmaması ve sair şartların sağlanması halinde tahsil edilebilecektir.
@@ -247,6 +271,8 @@ S O N U Ç : Davacı vekilinin temyiz itirazlarının kabulü ile, direnme karar
 6102 sayılı TTK'nın 808. maddesi ise çekin ödenmemesi halinde hamilin başvurma haklarını düzenlemiştir. Zamanında ibraz edilmiş olan çekin ödenmemiş olduğu ve ödememe hâli; protesto ile, muhatap tarafından, ibraz günü de gösterilmek suretiyle çekin üzerine yazılmış olan tarihli bir beyanla, bir takas odasının, çek zamanında teslim edildiği hâlde ödenmediğini tespit eden tarihli bir beyanıyla sabit bulunduğu takdirde hamil; cirantalar, düzenleyen ve diğer çek borçlularına karşı başvurma haklarını kullanabilecektir.
 
 ## Yargıtay 12. HD 2025/1067 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1126174300)
 
 Takibe konu çekin keşide tarihinde yürürlükte olan 6102 sayılı TTK'nın 808/1. maddesine göre, çekin süresinde muhatap bankaya ibraz edildiğinin, ibraz günü de gösterilmek suretiyle çekin üzerine yazılmış olan tarihli bir beyanla tespiti zorunlu olup, ibraz hususunun belge üzerine yazılan bu şerh ile kanıtlanması gerekmektedir. Süresinde ibraz edilen çekin ödenmediğinin, aynı Kanunun 808/2. maddesi gereğince, muhatap tarafından, ibraz günü de gösterilmek suretiyle "çekin üzerine yazılmış olan tarihli bir beyanla" belirlenmesi halinde hamilin, cirantalar, keşideci ve diğer çek borçlularına karşı başvurma hakkı bulunmaktadır. Aksi takdirde, alacaklı müracaat hakkını kaybeder.
 
@@ -257,6 +283,8 @@ TTK'nın 796/1. maddesi gereğince çek, düzenlendiği yerde ödenecekse on gü
 Alacaklının temyiz itirazlarının kısmen kabulü ile İstanbul Bölge Adliye Mahkemesi 20. Hukuk Dairesinin 02.10.2024 tarih ve 2023/1911 E. - 2024/2997 K. sayılı kararının, 5311 sayılı Kanun ile değişik İİK'nin 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nin 373/1. maddeleri uyarınca KALDIRILMASINA …
 
 ## Yargıtay 11. HD 2024/1098 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018145400)
 
 Davacı vekili dava dilekçesinde; müvekkilinin davalı şirketin keşideci, davalı ... kişinin ise avalist olarak imzaladığı çeke dayalı alacağının tahsili için davalılar aleyhine Malatya İcra Müdürlüğünün 2017/29556 E. sayılı icra dosyası ile icra takibi başlatıldığını, borçluların takibe itiraz ettiğini, davalı ... kişinin diğer davalı şirketin yetkilisi olduğunu, davalı şirketin müvekkilinden yem satın aldığını, karşılığında borcun ödenmemesi üzerine bu borcun yapılandırılarak her biri 418.950,00 TL bedelli 4 adet çekin müvekkiline verildiğini, bu çeklerden üçünün dava konusu icra takibine konu edildiğini, davalının içinde bulunduğu durum sebebiyle Malatya 6.
 
@@ -274,6 +302,8 @@ Avaliste karşı ... ilişkiye dayanılarak talepte bulunulamayacağından Bölg
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 ... maddesinin birinci fıkrası ve 373 üncü maddesinin beşinci fıkraları uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2023/1625 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/965239900)
 
 Davacı vekili; istinaf dilekçesinde sunduğu nedenleri tekrar ederek, kararın bozulmasını talep etmiştir.
 

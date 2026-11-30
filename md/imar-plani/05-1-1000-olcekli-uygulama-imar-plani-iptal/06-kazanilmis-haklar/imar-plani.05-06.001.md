@@ -39,6 +39,8 @@ Ancak, Genel Müdürlükçe işletme ruhsatı verildikten sonra, işletme ruhsat
 
 ## Danıştay 8. D. 2023/885 E., 2025/8768 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197058400)
+
 Madencilik faaliyetinin ekosistem üzerinde sebep olduğu ve olacağı olumsuz etkiler ile orman, mera, SİT alanları gibi özellik arz eden yerlere etkileri dikkate alındığında, dava konusu Yönetmelik maddelerinin yaşam, barınma, sağlık ve çevre hakkı gibi Anayasal haklar, Çevre Kanunu ve Çevresel Etki Değerlendirmesi Yönetmeliğinde öngörülen düzenlemelere aykırılık teşkil ettiği, bu nedenle iptalinin gerektiği ileri sürülmektedir.
 
 …
@@ -174,6 +176,8 @@ Dava dilekçesinin incelenmesinden; davanın, davacı tarafından önceden yapı
 Dava konusu işlemin iptali yolunda verilen İdare Mahkemesi kararına yönelik olarak yapılan istinaf başvurusunun teknik altyapı alanı kullanım kararı bakımından reddi, yapı yasaklı alan kullanımı bakımından kabulüne, kararın anılan kısmının kaldırılmasına …
 
 ## Danıştay 6. D. 2022/1755 E., 2025/4789 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189175800)
 
 …
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2008/14684 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/837930100)
+
 Davalı, çekin yasal sürede bankaya ibraz edilmemesi ve takibe konulmaması nedeniyle çek vasfını kaybettiğinden adi senet olarak kabul edilemeyeceğini savunarak davanın reddini istemiştir.
 
 Mahkemece; yasal sürede Muhatap bankaya ibraz edilmeyen ve kambiyo senetlerine mahsus takip yoluna gidilmeyen çekin "yazılı delil başlangıcı niteliğinde belge" olduğu belirtilerek tanık beyanlarına göre davanın kabulüne karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
@@ -48,6 +50,8 @@ S o n u ç: 1. bentte açıklanan nedenlerle davacı tarafın davalılardan H.Ö
 
 ## Yargıtay 19. HD 2008/2231 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887515200)
+
 Davalılar vekili,takibe konu çeklerin süresinde bankaya ibraz edilmediğini ve karşılıksız kaşesi vurulmadığını, bu nedenle kambiyo vasfını yitirdiklerini, davacının kendi cirantasına müracaat etmesi gerektiğini bildirerek davanın reddi gerektiğini savunmuştur.
 
 Mahkemece, toplanan delillere göre, davacı yanca taraflar arasında temel borç ilişkisi bulunduğuna dair delil sunulmadığı gibi bu hususun da ispat edilemediği gerekçeleriyle davanın reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
@@ -57,6 +61,8 @@ Dava konusu çeklerde, davacı hamil, davalılardan ... ise keşidecidir. Söz k
 SONUÇ.Yukarıda açıklanan nedenlerle hükmün temyiz eden davacı yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2008/679 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887853900)
 
 Dava, iki adet çeke dayalı alacak için başlatılan takibe yapılan itirazın iptali istemine ilişkindir.
 
@@ -74,6 +80,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davacı vekilinin temyi
 
 ## Yargıtay 19. HD 2007/3455 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/888108800)
+
 Davacı vekili, ...' ın tahsil etmesi için çeki müvekkiline ciro ettiğini davalının isteği üzerine çekin arkasının yazdırılmadığını iddia etmiştir.
 
 Davalı vekili ...' tan alınan borç para karşılığı ...' ye bir evin tapusunun ve dava konusu çekin teminat olarak verildiğini, bankadan kullanılan kredinin ...' a ödendiği ve evin tapusunun geri alındığı, alacak borç ilişkisi kalmadığını ancak, çekin iade edilmeyip ...' nin yeğeni davacıya ciro edildiğini belirterek davanın reddini istemiştir.
@@ -89,6 +97,8 @@ Bu durumda davalının ( keşidecinin) TTK.' nun 644. madde gereğince sebepsiz 
 SONUÇ:Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2004/5493 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16372400)
 
 Davacı vekili, davalı Sadullah'ın müvekkilinden teminat gayesi ile aldığı çekleri doldurup bankadan tahsil ettiğini, çeklerde imza dışındaki yazıların müvekkiline ait olmadığını, 5.3.1999 tarihli çekin arkası yazılırken karşılıksız çıktığı tarihin tahrifat yapılarak değiştirildiğini, 25.2.1999 tarihli çekin ise arkasındaki tarihin tahrifata uğradığını ve bu çekin de diğeri gibi süresi dışında yazılmış olduğunu ileri sürerek davalılara söz konusu çeklerden dolayı müvekkilinin borçlu olmadığının tespitine %40 tazminata karar verilmesini talep ve dava etmiştir.
 

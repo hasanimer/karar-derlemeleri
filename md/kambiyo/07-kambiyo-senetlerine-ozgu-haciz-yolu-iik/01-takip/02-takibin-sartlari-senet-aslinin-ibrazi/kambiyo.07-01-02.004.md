@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2020/291 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577253800)
+
 İLK DERECE MAHKEMESİ KARARI:Mahkemece, alacaklının borçlulardan alacağı olan (2.500.000)-TL alınmasının temini bakımından vaki isteği İcra İflas Kanunu'nun 257. maddesinin 1. fıkrasına uygun bulunduğu, alacağın rehinle temin edilmediği ve diğer taraflarla üçüncü şahısların muhtemel zarar ve ziyanlarına karşı kafi teminat da alınmış bulunduğundan borçlu; ... ve ...'nin malları ile 3. şahıslardaki hak ve alacaklarının; İcra ve İflas Kanununda muayyen tahditler dairesinde, ihtiyaten haczine karar verilmiştir.
 
 …
@@ -32,6 +34,8 @@ Asıl borçlu bakımından kredi sözleşmesinden kaynaklanan alacak rehinle tem
 HÜKÜM: Yukarıda açıklanan nedenlerle: Alacaklı vekilinin istinaf başvurusunun KABULÜNE; İstanbul 15.Asliye Ticaret Mahkemesi'nin 2019/997 D.İş 2019/997 Karar sayılı 12/12/2019 tarihli ek kararın HMK'nın 353(1)b-2 gereği KALDIRILMASINA; "İhtiyati hacze itirazın REDDİNE"İlk derece mahkemesine ilişkin olarak;"750-TL vekalet ücreti ile 31 …
 
 ## İstanbul BAM 45. HD 2020/243 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/614743400)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece,'' 'Feragat, tek taraflı ve davayı sona erdiren kesin bir hükmün hukuki sonuçlarını doğuran işlem olup, feragatın hüküm ifade etmesi mahkemenin ve karşı tarafın kabulüne bağlı değildir. Dava, tarafların serbestçe tasarruf edebileceği davalardandır.
 
@@ -47,6 +51,8 @@ E sayılı dosyasının incelenmesinde; davacı tarafça davalı aleyhine 25.09.
 
 ## İstanbul BAM 12. HD 2020/104 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/569965700)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; 620.000-TL alacak yönünden borçluların taşınır ve taşınmaz malları ile üçüncü şahıslardaki hak ve alacakları üzerine teminatsız olarak ihtiyati haciz konulmasına oy çokluğu ile karar verilmiştir.
 
 …
@@ -59,6 +65,8 @@ HÜKÜM :Yukarıda açıklanan nedenlerle: İhtiyati hacze itiraz eden borçlu .
 
 ## İstanbul BAM 14. HD 2019/1808 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/562037300)
+
 İLK DERECE MAHKEMESİ KARARI ÖZETİ İlk Derece Mahkemesi, itirazı değerlendirdiği 23.09.2019 tarihli ek kararında; "...İtiraz edenin, ihtiyati haciz talep şartlarının oluşmadığı yönündeki beyanına itibar edilmesi mümkün olmadığı gibi borçluya vasi tayin olunması gerektiğine yönelik iddia ise gerektiğinde genel mahkemelerde açılacak bir menfi tespit davasının konusu olabilecek niteliktedir. Açıklanan nedenler karşısında ihtiyati haciz kararına yönelik itirazlarının kabulü mümkün olmadığından...", itirazın reddine karar verilmiştir.Bu ek karara karşı, ihtiyati hacze itiraz eden borçlu vasisi istinaf başvurusunda bulunmuştur.
 
 …
@@ -69,6 +77,8 @@ Keşideci ..., alacaklı lehine kendi adına kayıtlı ... nolu parsel üzerinde
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-HMK'nın 353/1.b.1 ve İİK'nın 265/son maddeleri uyarınca istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 12. HD 2019/1183 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/529397600)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, alacaklının, talep dayanağı belgede yer verilen alacak bakımından vaki isteği, İcra ve İflas Kanunun 257. maddesinin l. fıkrasına uygun görüldüğünden, aleyhine ihtiyati haciz istenilen ile üçüncü kişilerin muhtemel zarar ve ziyanlarını karşılamak üzere alacağın, % 15 oranında nakit veya kesin ve süresiz banka teminat mektubu ibraz olunduğunda, borçlu-borçluların menkul, gayrimenkul malları ve üçüncü şahıslarda olan hak ve alacaklarının, borç tutarı ile sınırlı olmak kaydıyla ve İcra ve İflas Kanununda muayyen tahditler dairesinde ihtiyaten haczine karar verilmiştir.
 
@@ -82,6 +92,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: Muteriz ...San. Ve Tic. A.Ş vekilini
 
 ## İstanbul BAM 12. HD 2019/1073 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/525972600)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece 2.558.000- TL alacağın %15'i oranında teminat yatırılmak suretiyle borçluların menkul ve gayrimenkul malları ile üçüncü şahıslardaki hak ve alacaklarının borca yeter miktarı kadar ihtiyaten haczine karar verilmiştir.
 
 …
@@ -93,12 +105,16 @@ HÜKÜM :Yukarıda açıklanan nedenlerle: Muterizler vekilinin istinaf başvuru
 
 ## İstanbul BAM 12. HD 2019/844 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/512745500)
+
 GEREKÇE :İhtiyati haciz kararı verilmesinin koşulları İİK'nın 257/1. maddesinde düzenlenmiş olup , Rehinle temin edilmemiş ve vadesi gelmiş bir para borcunun alacaklısı, borçlunun yedinde veya üçüncü şahısta olan taşınır ve taşınmaz mallarını ve alacaklariyle diğer haklarını ihtiyaten haczini talep edebilir.İhtiyati hacze İtiraz ise İİK'nın 265. Maddesinde düzenlenmiş olup; Borçlu kendisi dinlenmeden verilen ihtiyatî haczin dayandığı sebeplere, mahkemenin yetkisine ve teminata karşı; huzuriyle yapılan hacizlerde haczin tatbiki, aksi hâlde haciz tutanağının kendisine tebliği tarihinden itibaren yedi gün içinde mahkemeye müracaatla itiraz edebilir.Mahkeme, gösterilen sebeplere hasren tetkikat yaparak itirazı kabul veya reddeder.İhtiyati haciz vadesi geçmiş ,borç ikrarı mahiyetinde bulunan bonoya dayalı olarak verilmiştir.İİK'nın 167. maddesi gereğince alacağı emre muharrer senede müstenit olan alacaklının, alacak rehinle temin edilmiş olsa bile kambiyo senetlerine mahsus icra takibinde bulunabileceği belirtilmiş olup bu husus İİK'nın 45. maddesinin istisnasını teşkil etmektedir.
 Bu nedenle, her ne kadar borçlu bakımından alacak rehinle temin edilmiş olsa dahi alacak için kambiyo senedi düzenlenmiş olması halinde, rehin paraya çevrilmeden, kambiyo senedine dayalı olarak takip yapılmasında yasaya bir aykırılık bulunmamaktadır.İstinaf edenin ileri sürdüğü itiraz ve istinaf sebebleri borçlu tarafından alacaklıya karşı İ.İ.K.'nun 72. maddesi kapsamında açılabilecek bir menfi tespit davasında incelenebilecek hususlar olup, senedin üzerinde teminat olarak verildiğine dair kayıt olmadığı, teminat senedi olarak verildiğine ilişkin itirazı İ.İ.K.'nun 265. Maddesindeki itiraz nedenlerinden sayılmadığı,mahkemenin bu gerekçeyle itirazı reddetmesinde isabetsizlik bulunmadığından yerinde olmayan istinaf sebebleri nedeniyle , muteriz borçlular vekilinin istinaf başvurusunun esastan reddine karar verilmiştir.
 
 HÜKÜM :Yukarıda açıklanan nedenlerle: Mıuteriz-borçlular vekilinin istinaf başvurusunun HMK 'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2018/135 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/392308100)
 
 Kaldı ki ihtiyati haciz istemi bonoya dayalı olup, İİK 167. maddesi gereğince, alacağı emre muharrer senede müstenit olan alacaklının, alacak rehinle temin edilmiş olsa bile kambiyo senetlerine mahsus icra takibinde bulunulabileceği belirtilmiş olup, bu husus İİK 45. maddesinin istisnasını teşkil etmektedir. Haczin dayanağı kambiyo senedinin teminatlandırılması söz konusu değildir. Bu nedenle senedi borçlu sıfatıyla imzalayan ve itiraz eden asıl borçlu bakımından kredi sözleşmesinden kaynaklanan alacak rehin ile temin edilmiş olsa bile aynı alacak için kambiyo senedi düzenlenmesi halinde, rehnin paraya çevrilmeden, kambiyo senedine dayalı olarak takip yapılmasında ve ihtiyati haciz talep edilmesinde yasaya aykırılık bulunmamaktadır (Yargıtay 11.H.D'si 15/03/2017 tarih, 2017/790 E., 20171545 K, 22/11/2016 tarih, 2016/11743 E., 2016/9022 K sayılı ilamları). Bu sebeple ilk derece mahkemesince verilen haciz kararında hukuka aykırılık bulunmamaktadır.
 

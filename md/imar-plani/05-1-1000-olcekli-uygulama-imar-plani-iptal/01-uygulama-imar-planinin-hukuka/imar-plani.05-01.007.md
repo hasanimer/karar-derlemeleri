@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2016/13371 E., 2020/11764 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/635505500)
+
 İstanbul ili, … ilçesi, … mahallesi, … pafta, … ada, … parsel sayılı taşınmazı kapsayan alanda yapılan 16.07.2005 onay tarihli 1/5000 ölçekli nazım imar planı ile 09.08.2007 onay tarihli 1/1000 ölçekli Beşiktaş - Dikilitaş - Balmumcu Uygulama İmar Planı değişikliğinin iptali istenilmiştir.
 
 …
@@ -42,6 +44,8 @@ Bu itibarla, İdare Mahkemesince, taşınmazın sağlık tesisi olarak belirlenm
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin temyize konu … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2016/10881 E., 2020/11301 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/633507800)
 
 …
 
@@ -68,6 +72,8 @@ Bu durumda, önceki uygulama imar planının yürürlüğe gireceğine ilişkin 
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin temyize konu … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2016/10646 E., 2020/9681 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/661962800)
 
 Samsun ili, Tekkeköy ilçesi, ... Mahallesi, … mevkii, … ada, … parsel ve … ada, … parsel sayılı taşınmazların bulunduğu alanda sayılı büyükşehir belediye meclisi kararı ile kabul edilen 1/5000 ölçekli revizyon nazım imar planının, bu plana yapılan itirazın reddine ilişkin sayılı büyükşehir belediye meclisi kararının ve bu kararın bildirimine ilişkin sayılı işlemin iptali istenilmiştir.
 
@@ -96,6 +102,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin temyize konu .. İdar
 
 ## Danıştay 6. D. 2019/21505 E., 2020/9124 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/781925100)
+
 Mülkiyeti hazineye ait olan İstanbul ili, Kadıköy ilçesi, … Mahallesi, … ada, eski … parsel (yeni … parsel) sayılı taşınmazda, kat karşılığı inşaat sözleşmesine istinaden davacı şirket tarafından başlanılan inşaatın, davalı ilçe belediyesinin kasıtlı ve hukuka aykırı eylem ve işlemleri nedeniyle zamanında bitirilemediğinden bahisle inşaatın geciktirildiği dönemde katlanılmak zorunda kalınan malzeme, işçilik vb. inşaat maliyetlerindeki artıştan doğan zararın karşılığı olarak 44.159.478,66 TL ve kullanılmak zorunda kalınan banka kredileri için ödenen kredi faizlerinden doğan finansman maliyetinin karşılığı olarak 122.439.412,72 TL olmak üzere toplam 166.598.891,38 TL maddi ve 1.000.000,00 TL manevi tazminatın adli yargıda dava açılış tarihi olan 13.03.2015 tarihinden itibaren işletilecek yasal faizi ile birlikte tazminine karar verilmesi istenilmiştir.
 
 …
@@ -115,11 +123,15 @@ Yukarıda özetlenen gerekçeyle maddi tazminat isteminin … TL'lik kısmının
 
 ## Danıştay 1. D. 1998/55 E., 1998/68 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17604200)
+
 …
 
 … Belediye Meclisinin 25.6.1992 günlü ve 181 sayılı 1/1000 ölçekli uygulama imar planı değişikliği kararı ile … Büyükşehir Belediye Meclisince alınan 4.12.1992 günlü ve 934 sayılı, 1/1000 ölçekli bu değişiklik planını tadilen kabul eden ve 1/5000 ölçekli … Nazım İmar Planını bu değişikliklere göre revize eden kararın, 3194 sayılı İmar Kanunu ve mevzuatı ile 3030 sayılı Kanunun 6 ncı maddesine aykırı olduğu, kamu yararı bulunmadığı ve kişilere menfaat sağlandığı öne sürülerek, 1580 sayılı Belediye Kanununun 74 ncü maddesi uyarınca iptalleri istemine ilişkin İçişleri Bakanlığının 30.3.1998 günlü ve B.050.MAH.00.60001.521.98.34.83/54624 sayılı yazısında aynen:
 
 ## Danıştay 6. D. 1990/1518 E., 1991/2851 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17824100)
 
 İmar planlarının yargısal denetiminde de bütün bu hususlara uyulup uyulmadığının taşınmazın yer, büyüklük, konuma ve işlevi açısından imar planında ayrıldığı amaca şehircilik ilkeleri, planlama esasları ve kamu yararı açısından uygun olup olmadığının incelenmesi gerekmektedir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2022/2179 E., 2022/6768 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/790040800)
+
 Hatay İli, Defne İlçesi, … Mahallesi, … parsel sayılı taşınmazın, imar planında "ağaçlandırlacak alan" olarak planlanmasına rağmen uzun süredir kamulaştırılmaması nedeniyle mülkiyet hakkının süresi belirsiz şekilde kısıtlandığından bahisle taşınmaz bedeline karşılık olarak 1.000.000,00-TL tazminatın yasal faiziyle birlikte ödenmesine karar verilmesi istenilmiştir.
 
 …
@@ -43,6 +45,8 @@ Taşınmaz üzerindeki mülkiyet hakkının kısıtlandığından söz edilebilm
 Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile anılan kararının kaldırılarak yukarıda özetlenen gerekçeyle davanın reddi yolundaki temyize konu … Bölge İdare Mahkemesi … İdari Dava Dairesinin … tarih ve E:… , K:… sayılı kararının, dava konusu taşınmazın "imar yolu" ve "dere yatağı" kullanımında kalan kısmına ilişkin kısmının BOZULMASINA …
 
 ## Danıştay 6. D. 2019/16132 E., 2022/5962 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/807707900)
 
 Antalya İli, Manavgat İlçesi, ... /... Mahallesi,... ada, ... parsel sayılı taşınmazın imar planında "kongre merkezi alanı" olarak belirlenmesine rağmen uzun yıllardır kamulaştırılmayarak, mülkiyet hakkının kısıtlanması nedeniyle uğranıldığı ileri sürülen 1.675.000,00 TL maddi zararın yasal faiziyle birlikte tazminine karar verilmesi istenilmiştir.
 
@@ -66,6 +70,8 @@ açısından benzer özellikleri olan taşınmazlar arasından seçilmeli, davay
 Davanın kısmen kabulü, kısmen reddine ilişkin temyize konu ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2021/5633 E., 2022/5372 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/789893000)
 
 İstanbul ili, Arnavutköy İiçesi, …Bölgesi, … parsel sayılı taşınmazın bulunduğu alanda, Arnavutköy Belediye Encümeninin …tarihli …sayılı kararı ile yapılan parselasyon işlemi ile dayanağı 1/1000 ölçekli uygulama imar planı ve 1/5000 ölçekli nazım imar planının iptali istenilmiştir.
 
@@ -91,6 +97,8 @@ Aksine bir uygulamayla, İmar Kanununun 18 inci Maddesi Uyarınca Yapılacak Ara
 
 ## Danıştay 6. D. 2020/11160 E., 2022/5134 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/780257900)
+
 Aydın İli, Merkez İlçesi, … Mahallesi, … ada, … parsel sayılı taşınmazın imar planında ortaöğretim tesis alanı olarak ayrılmasına rağmen kullanım amacı doğrultusunda kamulaştırılmaması nedeniyle mülkiyet hakkının süresi belirsiz şekilde kısıtlandığından bahisle fazlaya ilişkin hakları saklı kalmak üzere taşınmazın değerine karşılık 868.800,00 TL'nin dava tarihinden itibaren işletilecek yasal faizi ile birlikte ödenmesine karar verilmesi istenilmiştir.
 
 …
@@ -106,6 +114,8 @@ Danıştay Altıncı Dairesinin 14/11/2018 tarih ve E:2018/4486, K:2018/9216 say
 Davanın yukarıda özetlenen gerekçeyle kısmen kabulüne, kısmen reddine ilişkin temyize konu … İdare Mahkemesinin … tarih ve E: …, K: … sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2022/1160 E., 2022/4994 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/771976700)
 
 Mersin İli, Yenişehir İlçesi, …Köyü, … ada, … parsel sayılı taşınmazın imar planında belediye hizmet alanı olarak belirlenerek tasarruf hakkı kısıtlandığından bahisle taşınmazın fonksiyonunun değiştirilerek kısıtlılığın kaldırılması, bu mümkün değil ise kamulaştırılması, bu da mümkün değil ise taşınmaz bedelinin ödenmesi istemiyle yapılan başvuruların zımnen reddine ilişkin işlemlerin iptali istenilmiştir.
 
@@ -125,6 +135,8 @@ Konusu kalmayan dava hakkında karar verilmesine yer olmadığına ilişkin temy
 
 ## Danıştay 6. D. 2019/1805 E., 2022/2197 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/764499200)
+
 Mersin İli, Yenişehir İlçesi, ... Köyü, ... ada, ... parsel sayılı taşınmazın, 1/25000 ve 1/5000 ölçekli nazım ile 1/1000 ölçekli uygulama imar planında belediye hizmet alanı olarak belirlenerek tasarruf hakkı kısıtlandığından bahisle taşınmazın fonksiyonunun değiştirilerek kısıtlılığın kaldırılması, bu mümkün değil ise kamulaştırılması, bu da mümkün değil ise taşınmaz bedelinin ödenmesi istemiyle yapılan başvuruların zımnen reddine ilişkin işlemlerin iptali istenilmiştir.
 
 …
@@ -141,6 +153,8 @@ Yukarıda özetlenen gerekçeyle konusu kalmayan dava hakkında karar verilmesin
 
 ## Danıştay 6. D. 2018/6946 E., 2022/1659 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/762188200)
+
 Davacı tarafından, maliki olunan ve 1/1000 ölçekli Uygulama İmar Planı kapsamında "hastane alanı" olarak belirlenen Ankara İli, Yenimahalle İlçesi, … Mahallesi, … ada, … parsel sayılı taşınmaza yönelik olarak herhangi bir yasal işlemin yapılmaması nedeniyle mülkiyet hakkının kısıtlanmasında davalı idarelerin hizmet kusuru bulunduğundan bahisle taşınmaz bedeli olarak 120.225,00-TL tazminatın ilk dava tarihinden itibaren işleyecek ve kamu alacaklarına uygulanacak en yüksek faiziyle birlikte ödenmesine karar verilmesi istenilmiştir.
 
 …
@@ -156,6 +170,8 @@ Bu durumda; davalı idare tarafından davaya konu parselde yapılan imar planı 
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi …. İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2021/3525 E., 2022/1293 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/762233600)
 
 Eskişehir İli, Odunpazarı İlçesi, ...Mahallesi, ...ada, ...parsel (...ada, ...parsel) sayılı taşınmazın, imar planında "park ve yol'' olarak planlanmasına rağmen uzun süredir kamulaştırılmaması nedeniyle mülkiyet hakkının süresi belirsiz şekilde kısıtlandığından bahisle taşınmaz bedeline karşılık olarak 854.450,00-TL tazminatın yasal faiziyle birlikte ödenmesine karar verilmesi istenilmiştir.
 
@@ -181,6 +197,8 @@ Davanın yukarıda özetlenen gerekçeyle kabulüne ilişkin Mahkeme kararına y
 
 ## Danıştay 6. D. 2021/5930 E., 2022/400 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/753680900)
+
 Ankara İli, Çankaya İlçesi, ...Mahallesi, ...ada ve ...parsel sayılı taşınmazın hissedarı olan (...101 m2, ...83 m2) davacılar tarafından, söz konusu taşınmazın imar planıyla "Kentsel rekreasyon alanı" olarak ayrıldığı iddia edilerek kamulaştırmasız el atmadan dolayı 40.000,00-TL'nin (198.720,00-TL olarak ıslah edilen) dava tarihinden itibaren kamu alacaklarına uygulanacak en yüksek faiziyle tahsili istenilmiştir.
 
 …
@@ -200,6 +218,8 @@ Yukarıda anılan Mekansal Planlar Yapım Yönetmeliği Ek-2 de yer alan 8 sayı
 Davanın yukarıda özetlenen gerekçeyle kabulüne ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile Mahkeme kararının kaldırılması ve davanın reddi yolundaki temyize konu ...Bölge İdare Mahkemesi .... İdari Dava Dairesinin ...tarih ve E:..., K:...sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2018/7813 E., 2021/14612 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/746433600)
 
 Kocaeli ili, İzmit ilçesi, ...Mahallesi, ...ada, ...parsel sayılı taşınmazın 1/1000 ölçekli uygulama imar planında ağaçlandırılacak alan olarak düzenlenmesine rağmen uzun yıllardır kamulaştırılmayarak, mülkiyet hakkının kısıtlanması nedeniyle uğranıldığı ileri sürülen 1.503,480 TL maddi zararın yasal faiziyle birlikte tazminine karar verilmesi istenilmiştir.
 
@@ -223,6 +243,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin temyize konu .... İd
 
 ## Danıştay 6. D. 2020/7985 E., 2021/14194 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/735793300)
+
 Antalya İli, Konyaaltı İlçesi, … Mahallesi, … ada, … parsel, … ada, … parsel ve … ada, … ile … parsel sayılı taşınmazların imar planında açık spor tesisi alanı ve sosyal tesis alanı olarak ayrılmasına rağmen kullanım amacı doğrultusunda kamulaştırılmaması nedeniyle mülkiyet hakkının süresi belirsiz şekilde kısıtlandığından bahisle taşınmazın değerine karşılık 2.991.733,82 TL'nin yasal faiziyle birlikte ödenmesine karar verilmesi istenilmiştir.
 
 …
@@ -243,6 +265,8 @@ Davanın yukarıda özetlenen gerekçeyle kısmen kabulüne kısmen reddine ili�
 
 ## Danıştay 6. D. 2021/5934 E., 2021/12170 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/719651400)
+
 İstanbul ili, Tuzla ilçesi, ...Köyü, ...pafta, ...sayılı parselde yer alan taşınmazın 1/1000 ölçekli uygulama imar planlında kısmen yol, kısmen park alanı olarak ayrıldığı halde kamulaştırılmaması nedeniyle mülkiyet hakkının süresi belirsiz şekilde kısıtlandığından bahisle taşınmazın değerine karşılık fazlaya ilişkin hakları saklı tutulmak kaydıyla 8.269.000,00-TL tazminatın dava tarihinden itibaren işleyecek en yüksek banka mevduat faiziyle birlikte davalı idarelerden müştereken ve müteselsilen tahsiline karar verilmesi istemiyle açılmıştır.
 
 …
@@ -260,6 +284,8 @@ Dosyanın incelenmesinden; davaya konu taşınmazın tamamının 03/12/2004 tasd
 Davanın yukarıda özetlenen gerekçeyle kısmen kabulüne, kısmen reddine ilişkin .... İdare Mahkemesinin ...tarih ve E:..., K:...sayılı kararının, 2577 sayılı Kanunun 49. maddesi uyarınca tazminat isteminin kısmen kabulüne, kısmen reddine ilişkin kısmının BOZULMASINA …
 
 ## Danıştay 6. D. 2021/5423 E., 2021/12167 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/705689000)
 
 Danıştay Altıncı Dairesince verilen 23/12/2020 tarihli, E:2016/654, K:2020/13524 sayılı kararın, 2577 sayılı İdari Yargılama Usulü Kanununun 54. maddesi uyarınca düzeltilmesi istenilmektedir.
 

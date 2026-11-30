@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2021/10777 E., 2025/3257 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183498600)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; yerinde yaptırılan keşif ve bilirkişi incelemesi sonucunda düzenlenen rapor ile dosyada yer alan bilgi ve belgelerin birlikte değerlendirilmesinden, parselasyon işleminin dayanağı uygulama imar planına uygun olduğu, düzenleme sınırının ilgili Yönetmelik hükümlerine uygun geçirildiği, düzenleme ortaklık payının mevzuatın öngördüğü yasal ölçüler içerisinde alındığı, davacıya eski yerine isabet eden yerden ve mevcut binasını koruyacak şekilde imar parseli tahsis edildiği, uygulama sonrasında davacıya tahsis edilen yeni parselin ekonomik yönden ve imar hukuku açısından eski parseli ile eşdeğer olduğu, dolayısıyla davalı idarece tesis edilen işlemin dava konusu edilen parsel yönünden hukuka uygun olduğu sonucuna varılmıştır.
@@ -40,6 +42,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2021/10854 E., 2025/3252 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183498300)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; ... tarih ve ... sayılı Seyhan Belediye Encümeni kararı yönünden, aynı işleme karşı başka bir hissedar tarafından açılan davada, ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla dava konusu işlemin iptaline karar verildiği görüldüğünden uyuşmazlığın bu kısmı yönünden davanın konusuz kaldığı, dava konusu edilen imar planlarında şehircilik ilkeleri ve planlama esaslarına aykırılık bulunmadığı, davacılara ait yapıların imar yolunda kalması nedeniyle yapının bulunduğu yerde imar parseli oluşturulmasının mümkün olmadığı, ancak hak edişlerinin tamamına karşılık kadastral parselin bulunduğu alanda oluşturulan imar parselinden tahsis yapıldığı anlaşıldığından, parselasyon işleminde de hukuka aykırılık bulunmadığı sonucuna varılmıştır.
@@ -54,6 +58,8 @@ konusu işlemlerin incelenmesi gerektiği sonucuna ulaşıldığından, eksik in
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2021/7392 E., 2025/3111 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183657100)
 
 …
 
@@ -92,6 +98,8 @@ DANIŞTAY TETKİK HAKİMİ ...'IN DÜŞÜNCESİ : Temyiz isteminin kabulü ile d
 
 ## Danıştay 6. D. 2024/8086 E., 2025/3002 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183496900)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; davacı şirketten istenen altyapı katılım bedelinin imar planı notlarına istinaden talep edildiği, İmar Kanunu ve Mekansal Planlar Yapım Yönetmeliğinde her ölçekteki planların plan notları ve raporuyla bir bütün olarak hazırlanacağının belirtildiği, plan notu ile planın uygulanmasına ilişkin kuralların gösterildiği, planlarda belirlenen koşulları açıklayıcı, belirleyici ve bütünleyici nitelikte olduğu ve yapılaşma şartları, parsel büyüklüğü, parsel derinliği, kat adedi, yükseklik gibi hususlara yer verdiği, bu durumda, 3194 sayılı Kanunun 23. maddesi kapsamında altyapı katılım bedeli gibi bir yükümlendirici işlemin imar planı notlarıyla düzenlenerek davacı şirketten talep edilmesine ilişkin dava konusu işlemde hukuka uyarlık bulunmadığı gerekçesiyle dava konusu işlemin iptaline karar verilmiştir.
@@ -110,6 +118,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2024/6614 E., 2025/2848 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183275300)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:... , K:... sayılı kararda; bilirkişi raporundaki tespitler ile dosyadaki bilgi ve belgelerin değerlendirilmesinden, dava konusu ... parsel sayılı taşınmaz için belirlenen konut alanı kullanım kararı ve konut için düzenlenen imar durum belgesi bakımından, uyuşmazlık konusu alana ilişkin 1/5000 ölçekli nazım imar planına aynı davacılar tarafından açılan davada konut alanı fonksiyonu bakımından iptal kararı verildiği , bu nedenle ... parsel sayılı taşınmaz için düzenlenen imar durum belgesinin de hukuka uygun olmadığı, dava konusu parsellerin diğer fonksiyonlarının üst ölçekli plan kararlarına, şehircilik ilkeleri, planlama esasları ve tekniklerine uygun olması nedeniyle hukuka aykırılık bulunmadığı ve diğer parseller yönünden verilen imar durum belgesininde hukuka uygun olduğu sonucuna varılmıştır.
@@ -123,6 +133,8 @@ Dosyanın incelenmesinden, aynı davacılar tarafından üst ölçekli 1/5000 ö
 Davanın yukarıda özetlenen gerekçeyle konut alanı kullanım kararı bakımından iptaline …
 
 ## Danıştay 6. D. 2024/7771 E., 2025/2687 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186206700)
 
 …
 
@@ -180,6 +192,8 @@ Dava konusu işlemin iptali ile ödenen ... TL tutarın davacılara iadesine ili
 
 ## Danıştay 6. D. 2024/2648 E., 2025/873 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1146592500)
+
 Temyize konu kararda; Antalya Büyükşehir Belediye Meclisinin ... tarihli ... sayılı kararı ile onaylanan 1/25000 ölçekli nazım imar planı revizyonunun iptali istemiyle açılan davada, ... İdare Mahkemesinin ... tarihli, E:..., K:... sayılı kararıyla planın tamamının iptal edildiği ve bu kararın Danıştay Altıncı Dairesinin 08/03/2017 tarih ve E:2016/13125, K:2017/1533 sayılı kararıyla onandığı, karar düzeltme isteminin de Danıştay Altıncı Dairesinin 25/03/2019 tarih ve E:2017/4253, K:2019/1693 sayılı kararı ile reddedildiği anlaşıldığından, uyuşmazlığa konu bölgeye ilişkin iptal edilen 1/25.000 ölçekli nazım imar planı dayanak alınarak hazırlanan dava konusu 1/5000 ölçekli nazım imar planı ve bu plana göre onaylanan 1/1000 ölçekli uygulama imar planı ile bu uygulama imar planına dayanılarak yapılan parselasyon işleminde hukuka uygunluk bulunmadığı sonucuna varılmıştır.
 
 …
@@ -192,6 +206,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize 
 
 ## Danıştay 6. D. 2020/5882 E., 2024/7969 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1147482700)
+
 Dava dosyasının ve... İdare Mahkemesinin E:... sayılı dosyasında yerinde yaptırılan keşif ve bilirkişi incelemesi sonucu düzenlenen raporun birlikte değerlendirilmesinden, davalı idarece, ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararı sonrası yeniden düzenlenen imar durum belgesinde arka bahçe mesafesinin kaldırılarak bina yüksekliğinin 18 metre olarak belirlendiği , yeni imar durum belgesine uygun olarak dava konusu yapı ruhsatının düzenlendiği belirtilmişse de, Mahkemelerinin 25/11/2015 tarihli ara kararı üzerine gönderilen bilgi ve belgelerden anılan parsele ilişkin olarak 1/1000 ölçekli uygulama imar planında herhangi bir değişiklik yapılmadığı görüldüğünden yapı ruhsatının imar planında öngörülen yapılaşma koşullarına aykırı olduğu anlaşıldığından dava konusu ... tarih ve ... sayılı yapı ruhsatında hukuka uyarlık bulunmadığı sonucuna varıldığı gerekçesiyle iptaline karar verilmiştir.
 
 …
@@ -203,6 +219,8 @@ Bu durumda, ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararı �
 Yukarıda özetlenen gerekçeyle yargılanmanın yenilenmesi isteminin reddine ilişkin, ... İdare Mahkemesince verilen... tarihli, E:..., K:... sayılı kararının 2577 sayılı Kanunun 49. maddesi uyarınca BOZULMASINA …
 
 ## Danıştay 6. D. 2021/171 E., 2024/7754 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1140742800)
 
 …
 
@@ -221,6 +239,8 @@ Uyuşmazlıkta dava sırasında davacı tarafından yapılan plan değişikliği
 Dava konusu imar planları yönünden karar verilmesine yer olmadığına, parselasyon işlemi yönünden ise davanın reddine ilişkin idare mahkemesi kararının davanın reddine ilişkin kısmına karşı yapılan istinaf başvurusunun kabulü ile kararın anılan kısmının kaldırılmasına dava konusu parselasyon işleminin iptaline dair temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:...
 
 ## Danıştay 6. D. 2021/4861 E., 2024/7645 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1116256300)
 
 Şanlıurfa İli, Viranşehir İlçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmazın sağlık tesis alanı olan kullanım kararının park ve ticaret+konut alanına dönüştürülmesine ilişkin Toplu Konut İdaresi Başkanlığınca hazırlanarak Çevre, Şehircilik ve İklim Değişikliği Bakanlığınca 14.12.2017 tarihinde onaylanan 1/5000 ölçekli Nazım İmar Planı değişikliği ile 1/1000 ölçekli Uygulama İmar Planı değişikliğinin iptali istenilmiştir.
 

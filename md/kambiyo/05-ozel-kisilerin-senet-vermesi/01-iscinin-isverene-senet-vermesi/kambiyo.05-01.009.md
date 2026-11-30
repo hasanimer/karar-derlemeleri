@@ -26,12 +26,16 @@ belirtilmekle birlikte, teminatın hem işten çıkartılan 12 işçinin parası
 
 ## İstanbul BAM 16. HD 2020/2340 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/620284500)
+
 G E R E K Ç E :Dava, İİK'nun 72.maddesi uyarınca bonoya dayalı olarak açılan menfi tespit davasıdır. Davacının, davalının ortağı olduğu şirkette, iş akdinin feshedildiği 20.07.2015 tarihine kadar, müşteri temsilcisi olarak çalıştığı, tarafların kabulündedir. Davalı vekili istinaf dilekçesinde davacının dava dışı şirkette çalıştığını kabul etmekle birlikte, bononun işe giriş tarihinden 1,5 yıl sonra kendisine verdiği borç nedeniyle alındığını beyan etmiştir. Dava konusu bono fotokopisinden, 12/04/2014 tanzim ve 12/04/2016 ödeme tarihli, 15.000 TL bedelli olduğu, davacı tarafından, keşide edildiği, lehtarının davalı olduğu görülmüştür. Uyuşmazlık işçi-işveren ilişkileri nedeniyle verildiği iddia edilen bonodan dolayı borçlu bulunulmadığının tespiti istemine ilişkindir. İşe girerken veya iş akdi devam ederken işveren tarafından işçiden aralarındaki iş akdi ile ilgili olarak alınan senetten dolayı çıkan uyuşmazlıklarda iş hukukunun uygulanması gerekir. Dolayısıyla bu hususlarda yapılacak yargılamada iş mahkemeleri görevlidir. Mahkemenin görevli olup olmadığı, HMK 1. Maddesi gereğince kamu düzeni ile ilgilidir ve resen incelenmesi gerekir.
 Mahkemece verilen görevsizlik kararının yerinde olduğu kanaatiyle, davalı vekilinin istinaf başvurusunun reddine karar vermek gerekmiştir.
 
 H Ü K Ü M : Yukarıda açıklanan gerekçe ile:1-6100 sayılı HMK.'nın 353/1-b-1 maddesi gereğince davalı vekilinin yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2020/1876 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/601831800)
 
 İLK DERECE MAHKEMESİ KARARI: İlk derece mahkemesi, Davacının açmış olduğu dava ile dava dışı ...'ın iş yerinde geçirdiği kaza sonucu Bursa 10.
 
@@ -46,9 +50,13 @@ HÜKÜM: Gerekçesi Yukarıda Açıklandığı Üzere 1-Davalı tarafın istinaf
 
 ## İstanbul BAM 16. HD 2020/971 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579126700)
+
 Uyuşmazlık işçi-işveren ilişkileri nedeniyle verildiği iddia edilen bonodan dolayı borçlu bulunulmadığının tespiti istemine ilişkindir. İşe girerken veya iş akdi devam ederken işveren tarafından işçiden aralarındaki iş akdi ile ilgili olarak alınan senetten dolayı çıkan uyuşmazlıklarda iş hukukunun uygulanması gerekir. Dolayısıyla bu hususlarda yapılacak yargılamada iş mahkemeleri görevlidir. Görev hususu kamu düzeninden olup yargılamanın her aşamasında gözetilmesi gerekir. İlk derece mahkemesince, Dairemizin 6100 Sayılı HMK 353/1-a-3 maddesi gereğince verilen ve kesin nitelikte olan 24/01/2020 tarihli 2020/114 Esas-2020/104 Karar sayılı kararı gereğince, görevsizlik nedeniyle davanın usulden reddine ve dosyanın görevli İstanbul İş Mahkemesine gönderilmesine karar verilmekle, davalı vekilinin istinaf başvurusu yerinde görülmeyerek reddine karar verilmiştir.
 
 ## İstanbul BAM 16. HD 2020/104 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/561365300)
 
 …
 
@@ -57,6 +65,8 @@ Uyuşmazlık işçi-işveren ilişkileri nedeniyle verildiği iddia edilen bonod
 HÜKÜM: Yukarıda açıklanan nedenlerle;1-Taraf vekillerinin istinaf taleplerinin esasa dair yönler incelenmeksizin KABULÜNE,2-İstanbul 5.Asliye Ticaret Mahkemesi'nin 18/09/2019 tarih, 2018/622 esas, 2019/826 karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 12. HD 2019/1672 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/554780100)
 
 EK KARAR: Mahkemenin 02/05/2019 tarihli ek kararı ile, ihtiyati hacze itirazın kural olarak ihtiyati haczin verildiği mahkemeye verilecek dilekçe ile yapılması gerektiği, ancak ihtiyati hacze konu alacak veya borç ile ilgili esas hakkında dava açılması halinde itirazın nereye yapılacağı hususunda İcra İflas Kanununda açık bir hüküm bulunmadığı, Mahkemece TTK hükümlerine göre tüm unsurlara haiz bonoya dayalı olarak ihtiyati haciz verilmiş ise de, anılan bononun işçi işveren çerçevesi içinde verilen teminat bonosu olduğu iddiasıyla İstanbul 24.
 İş Mahkemesinin 2019/215 Esas sayılı dosyasında aleyhine ihtiyati haciz verilen tarafından menfi tespit davası açıldığı, itirazın, esas hakkındaki davanın açılmasından önce olmasının neticeye bir etkisinin olamayacağı, zira esas hakkındaki davaya bakan mahkemenin iş mahkemesi olması, davaya dayanak teşkil eden iddiaların işçi işveren ilişkisi çerçevesinde ileri sürülmesi nedeniyle esas hakkında hüküm verecek mahkemenin işçi işveren arasındaki ihtilafları çözme konusunda münhasır görevli olması, yargılama usulünün ve ispat kurallarının tamamen farklı bulunması dikkate alınarak, işçi işveren arasındaki ilişkiye dayalı olarak teminat bonosu şeklinde düzenlendiği belirtilen senede istinaden verilen ihtiyati hacze itirazın da esas hakkındaki davanın görüldüğü İş Mahkemesinde değerlendirilmesi gerektiği gerekçesiyle dosyanın İstanbul 24. İş Mahkemesi'nin 2019/215 Esas sayılı dosyasına gönderilmesine karar verilmiştir.
@@ -71,6 +81,8 @@ Mahkemenin de kabulünde olduğu üzere taraflar arasında işçi ve işveren il
 
 ## İstanbul BAM 16. HD 2018/2585 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/453822800)
+
 Davacı vekilinin dava dilekçesinde ; davalının müvekkili hakkında İstanbul Anadolu .. İcra Müdürlüğü 'nün .. Esas sayılı dosyası ile kambiyo senetlerine mahsus icra takibi yaptığını, müvekkilinin davalıya karşı borçlu olmadığını, takip konusu kambiyo senedinde bulunan imzanın şirket yetkilisine ait olmadığını, ayrıca davalıya karşı senet mesnedi olabilecek hiç bir borcu bulunmadığını, davalının müvekkili şirkette 01/05/2013 tarihinde çalışmaya başladığını, Kadıköy ..
 
 …
@@ -84,6 +96,8 @@ Davalı vekili cevap dilekçesinde; açılan davanın işçilik alacakları ve i
 6100 sayılı HMK.'nın 353/1-b-1 maddesi gereğince yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2018/2197 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/441413900)
 
 Karar sayılı ilamıyla; uyuşmazlığın işçi ve işveren ilişkisi sebebiyle verildiği iddia edilen senetten kaynaklandığı gerekçesiyle görevsizlik kararı verdiği, davalı vekilinin takibin bonoya dayandığı, kambiyo senetlerine müstenit icra takibi yapıldığı, kambiyo senetlerinin illetten mücerret olduğu gerekçesiyle mahkemenin görevsizlik kararının kaldırılmasını talep ettiği anlaşılmıştır.
 

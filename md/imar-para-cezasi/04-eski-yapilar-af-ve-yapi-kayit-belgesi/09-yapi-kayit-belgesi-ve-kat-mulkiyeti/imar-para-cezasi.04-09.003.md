@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 5. HD 2025/11677 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177608900)
+
 Davacı vekili dava dilekçesinde özetle; davalının.... numaralı bağımsız bölümünde mevcut olan dubleks dairesinin yanına onaylı mimari projeye, yönetim planına ve imar yasalarına aykırı olacak ve davacıların manzara hakkını kapatacak şekilde izinsiz tek katlı yeni bir bina inşa ettiğini belirterek yapılan müdahalenin önlenmesini ve eski hale getirilmesine karar verilmesini talep etmiştir.
 
 …
@@ -37,6 +39,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile da
 Davalılar vekilinin temyiz itirazlarının reddi ile usul ve kanuna uygun olan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 5. HD 2025/11388 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1176154700)
 
 Davacı vekili dava dilekçesinde özetle; davalının dairesine, müvekkilin deniz manzarasını tamamen kapatan eklenti olan camekanın kaldırılması ve eski hale getirilmesine karar verilmesini talep etmiştir.
 
@@ -55,6 +59,8 @@ teşkil etmeyeceği ve yapılan müdahalenin kat maliklerinin mülkiyet hakkı a
 
 ## Yargıtay 5. HD 2025/10029 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174209000)
+
 Davacı vekili dava dilekçesinde; ... ili ... ilçesi ... Mahallesi 200 ada 2 parselde kayıtlı taşınmazda 12 nolu dubleks bağımsız bölüm maliki olduğunu, davalının da 16 nolu dubleks bağımsız bölüm maliki olduğunu, davalının ruhsata ve projeye aykırı olarak ortak alana önce küçük bir depo yaptığını, daha sonra bu depoyu büyüterek bina haline getirdiğini ve kullanıma tahsis ettiğini, bu nedenlerle davalının bağımsız bölüme yapmış olduğu ilave imalat ve inşaatların imara, yerleşim planına, ruhsata, projeye aykırı bulunan müdahalesinin menine ve eski hale getirilmesine karar verilmesini talep etmiştir.
 
 …
@@ -70,6 +76,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile ta
 Davalı vekilinin temyiz itirazlarının reddi ile usul ve kanuna uygun olan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 5. HD 2025/9151 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1172099000)
 
 Davacılar vekili dava dilekçesinde özetle; ... ili, ..., ... Mahallesi 7862 ada 9 parselde bulunan tapuya kayıtlı ana taşınmaz üzerinde bulunan, 5 numaralı bağımsız bölümüne çatı piyesi şeklinde olan dairenin altının normal daire konumuna getirilerek, imara, kanuna ve usule aykırı olarak yapılan ve ana taşınmazın kat mülkiyetine geçmesine engel teşkil edecek ve ana taşınmaza zarar verecek şekilde yapılan müdahalenin önlenmesine, çatı piyesinde yapmış olduğu katın kaldırılarak eski hale getirilmesine, eski hale getirme kararına hükmedildiği takdirde ve buna uyulmaması halinde 634 sayılı Kat Mülkiyeti Kanunu'un (634 sayılı Kanun) 25 inci maddesi uyarınca davalının müstakil bölümü üzerindeki mülkiyet hakkının satılmak suretiyle sonlandırılmasına karar verilmesini talep etmiştir.
 
@@ -88,6 +96,8 @@ Davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul
 
 ## Yargıtay 5. HD 2025/8731 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1171112300)
+
 Davacı vekili dava dilekçesinde; ... ili ... ilçesi 413 ada 56 parselde kayıtlı taşınmazda bağımsız bölüm maliki olduğunu, davalının da 9 numaralı bağımsız bölüm maliki olduğunu, davalının ortak alan olan teras katına mimari projeye aykırı yapılar yaptığını, burayı malikmiş gibi kullandığını, uyarılara rağmen kullanımına devam ettiğini, davalının terasın 55 m²lik kısmını işgal ettiğini, kendi taşınmazının ön ve yan cephesini ortak alana taşacak şekilde sundurma ile kapattığını, evinin ön tarafına ilave oda yaptığını, ortak alana dolap taktırarak mutfak yaptırdığını, eşyalar koyduğunu, terasa açılan kısma demir kapı yaptırdığını, diğer maliklerin terasa çıkışını engellemeye çalıştığını belirterek yapılan müdahalelerin önlenmesine ve eski hale getirilmesine karar verilmesini talep etmiştir.
 
 …
@@ -103,6 +113,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile da
 Davalı vekilinin temyiz itirazlarının reddi ile usul ve kanuna uygun olan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 5. HD 2025/8458 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190475200)
 
 Davacılar vekili dava dilekçesinde özetle; müvekkillerinin Mersin ili, ... ilçesi, .... Mahallesi, 2 86... parsel sayılı 6 adet villadan oluşan ... Sitesinde 12A numaralı taşınmazın maliki olduğunu, müvekkilleri ve davalıları...
 
@@ -122,6 +134,8 @@ Davalı ... vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle 
 
 ## Yargıtay 5. HD 2025/8237 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189877900)
+
 Davalı vekili cevap dilekçesinde özetle; tarafınca imar barışı kapsamında yapı kayıt belgesi alındığını belirterek davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -136,6 +150,8 @@ yazılı olduğu şekilde verilen eski hâle getirme kararının yerinde olduğu
 Dahili davalı ... vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 5. HD 2025/7302 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181344700)
 
 Davacı vekili dava dilekçesinde özetle; dava konusu ...i ili, .... ilçesi, .. Mahallesi 22 12... parsel sayılı taşınmazdaki 1, 2, 3, 4, 5, 6, 7, 8 ve 9 No.lu bağımsız bölümlerin arsa paylarının düzeltilmesine ve yeni arsa paylarına göre kat irtifakı ve kat mülkiyeti kurulmasına, 3, 4, 5, 6, 7, 8 ve 9 No.lu bağımsız bölümlerin cins tashihi yapılarak Tapu Müdürlüğü kayıtlarında işyeri olarak tescil ettirilmesine ve bu hususta davacıya yetki verilmesine karar verilmesini talep etmiştir.
 
@@ -154,6 +170,8 @@ Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul
 
 ## Yargıtay 5. HD 2025/7004 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175169300)
+
 Davacı vekili dava dilekçesinde özetle; müvekkilinin ... ili, ....ilçesi, .... Mahallesi, 215 ada 2 parselde kayıtlı taşınmazın 6 numaralı bağımsız bölümünün 1/3 payla maliki olduğunu, davalının da aynı yer 1 numaralı bağımsız bölüm maliki olduğunu, davalının ortak alana müdahale ettiğini, mimari projeye aykırı eklentiler ve kapatmalar yaptığını, davalının onaylı mimari projeye aykırı olarak beton aksamlı bina izdüşümü alanı içerisinde kalan balkonu kapatarak m²sini büyüttüğünü, ortak alan olan bahçeye şıngıl çatılı veranda tarzı balkon ve ortak alanda bağımsız bölüme eklenti tarzında tuvalet yaptığını belirterek yapılan müdahalelerin önlenmesini, eski hale getirilmesini talep etmiştir.
 
 …
@@ -170,6 +188,8 @@ Davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul
 
 ## Yargıtay 6. HD 2025/4515 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200776300)
+
 Yapı ruhsatı alıp da yapı kullanma izin belgesi almamış veya yapı ruhsatı bulunmayan yapılarda, Yapı Kayıt Belgesi ile maliklerin tamamının muvafakatinin bulunması ve imar planlarında umumi hizmet alanlarına denk gelen alanların terk edilmesi halinde yapı kullanma izin belgesi aranmaksızın cins değişikliği ve kat mülkiyeti tesis edilebilecektir (3194 s.K. geçici m.16/5). Görüldüğü gibi, Kanun aslında yapı kayıt belgesini, kat mülkiyeti kurulabilmesi için gerekli olan “Yapı Kullanma İzin Belgesi” yerine kabul etmekte aynı fonksiyonu yüklemektedir. Bir başka değişle yapı kayıt belgesi sahibi bu belgeye istinaden imara aykırı olan yapıyı-hiçbir aykırılık yokmuş gibi- hatta, imara uygun yapı yapan bir kişiden daha az harç ve vergi ödemek suretiyle kat mülkiyetine dönüştürebilmekte her bağımsız bölümü kat mülkiyeti kütüğüne kaydedebilmekte ve bu mülkiyet üzerinde bir malikin kullanabileceği tüm hakları kullanabilmektedir.
 
 …
@@ -177,6 +197,8 @@ Yapı ruhsatı alıp da yapı kullanma izin belgesi almamış veya yapı ruhsat�
 Bu nedenle iskân ruhsatı alınamaması halinde, iskan ruhsatı yerine alınan yapı kayıt belgesi dikkate alınarak; yapının,iskan ruhsatına sahip olması ile yapı kayıt belgesine sahip olması arasında piyasada bir değer düşüklüğü varsa bu değer bilirkişiye tespit ettirilerek ve depo ettirilmek suretiyle sözleşmenin geçerli ve ifanın yerine getirildiği kabul edilerek sözleşmenin feshine dair asıl ve birleşen davanın reddine karar verilmesi gerekçesiyle kararın bozulması ve bu gerekçeyle karar düzeltme talebinin kabulü gerekirken …
 
 ## Yargıtay 5. HD 2025/3981 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1143587800)
 
 Davacı vekili dava dilekçesinde özetle; İstanbul ili, Kartal ilçesi, ...
 
@@ -195,6 +217,8 @@ Asıl davada davalılar- karşı davada davacılar ... vd. vekili ile karşı da
 
 ## Yargıtay 6. HD 2025/3898 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193742800)
+
 Davacı vekili dava dilekçesinde; müvekkili ile davalılardan ... arasında.... Noterliği’nin 19.08.2003 tarih ve 19591 sayılı düzenleme şeklinde gayrimenkul satış vaadi ve kat karşılığı inşaat sözleşmesi yapıldığını, sözleşme çerçevesinde yüklenici ... ve yükleniciden bağımsız bölüm alan diğer davalılara hisse devri yapıldığını, dairelerin eşit yapılacağı kararlaştırıldığı halde müvekkile ait dairelerin daha küçük yapıldığını, davalı yüklenicinin imâr mevzuatı ve projeye aykırı imalât yapması nedeniyle iskân ruhsatı alınamadığını ileri sürerek sözleşmenin feshi ile davalılar adına olan tapu kaydının iptali ile davacı adına tesciline karar verilmesini talep etmiştir.
 
 …
@@ -211,6 +235,8 @@ Davalılar ..., ... ve ... vekilinin temyiz itirazlarının kabulü ile kararın
 
 ## Yargıtay 5. HD 2025/2656 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1132626000)
+
 Davalı ... vekili cevap dilekçesinde özetle; davaya konu bağımsız bölümün malikinin müvekkili olmadığını, husumetin kendisine yönlendirilemeyeceğini, söz konusu bağımsız bölümlerde ve ortak alanlarda 634 sayılı Kanun'a ve yönetim planına aykırı tadilat ve onarım yapıldığına dair herhangi bir tespit bulunmadığını belirterek davanın pasif husumet yokluğu ve esastan reddini talep etmiştir.
 
 …
@@ -223,6 +249,8 @@ olmadığından davalı vekilinin istinaf başvurusunun esastan reddine karar ve
 Davalı...Kauçuk Sanayi ve Ticaret A.Ş vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 5. HD 2025/1722 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1135420100)
 
 Davacı ... vekili dava dilekçesinde özetle; Balıkesir ili, ..., 1837 ada 2 parsel sayılı taşınmaz üzerinde bulunan sitenin numaralı bağımsız bölüm maliki olan davalının, kat maliklerinin onayı olmadan ve yönetim planındaki düzenlemeye aykırı olacak şekilde pek çok sayıda hayvan beslediğini, kötü koku ve gürültüye sebebiyet verdiğini, ön ve arka balkonları kapattığını, yine balkonun yarısına kadar mimari görünümü etkiler şekilde ahşap kafes yaptırdığını, yönetim planının 17 nci maddesinde, site sakinlerinin münhasıran kendi bağımsız bölümlerinde ve ortak yerlerde kedi, köpek ve tavuk vb. hayvanları barındırıp besleyemeyeceği; 18 inci maddesinde ise, bağımsız bölümlerde yapının orjinal mimari görünümünü etkileyecek ve bilhassa dış cephe üzerinde herhangi bir değişiklik ve ilaveler yapamayacağının düzenlendiğini, davalının haksız müdahalesinin önlenmesi amacıyla noterden ihtar çekildiğini, ancak bugüne kadar sonuç alınamadığını ileri sürerek müdahalenin önlenmesi ve kapatılan balkonların ve yapıların kaldırılarak eski hale getirilmesini, davalının site içerisinde ya da kendi bağımsız bölümünde hayvan barındırma ve beslemesinin önlenmesini talep ve dava etmiştir.
 
@@ -241,6 +269,8 @@ hayvanların davalının ikamet ettiği adresten uzaklaştırılmasına karar ve
 Davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2025/1236 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1148247800)
 
 Mahkemece bozmaya uyularak verilen kararı asıl davada davalı ... vekilince duruşmalı, asıl ve birleşen davada davacı ...İnş. Tic. ve San.
 

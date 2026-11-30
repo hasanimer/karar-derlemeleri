@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2018/5736 E., 2022/1978 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/772806800)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
@@ -50,6 +52,8 @@ Dava konusu edilen 1/1000 ölçekli uygulama imar planında öngörülen 7 metre
 Dava konusu işlemlerin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize konu ... İdare Mahkemesinin ... tarih ve E:...
 
 ## Danıştay 6. D. 2020/10037 E., 2022/1426 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/787041200)
 
 …
 
@@ -83,6 +87,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 10. D. 2021/2849 E., 2022/1382 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/760180700)
+
 Antalya Batı Çevre Yolunun Konyaaltı ilçesi hudutları içerisinde bulunan, ... Çayı - ... Çayı arasında kalan 282.40 ha yüzölçümüne sahip ve 1900 m uzunluğundaki mutlak ve dikili tarım arazisi niteliğindeki alanın tarım dışı amaçlı kullanılmasının uygun görülmesine ilişkin Antalya Toprak Koruma Kurulunun ... tarih ve ... sayılı kararının iptali istenilmektedir.
 
 …
@@ -108,6 +114,8 @@ Dava konusu işlemin iptaline ilişkin temyize konu ... İdare Mahkemesinin ... 
 
 ## Danıştay 6. D. 2020/3791 E., 2021/14084 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785349100)
+
 İstanbul İli, Beykoz İlçesi, … Mahallesi, … pafta … ve … sayılı parseller ile … ada … parsele ilişkin olarak Çevre ve Şehircilik Bakanlığının … tarih ve … sayılı oluru ile onaylanan ve 22/05/2017-20/06/2017 tarihleri arasında askıya çıkarılan 1/5000 ölçekli koruma amaçlı nazım imar planı ve 1/1000 ölçekli koruma amaçlı uygulama imar planlarının iptali istenilmiştir.
 
 …
@@ -128,6 +136,8 @@ gözeterek hazırlanmadığı, koruma amaçlı imar planlarının bütüncül ol
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … İdari Dava Dairesinin … tarih ve E:…
 
 ## Danıştay 6. D. 2018/5370 E., 2021/13918 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/734075100)
 
 Sakarya ili, Sapanca ilçesi, … Köyü, … pafta, … parsel sayılı taşınmazın bulunduğu alanda yapılan 1/5000 ölçekli ilave ve revizyon nazım imar planının onaylanmasına ilşkin … tarihli, … sayılı büyükşehir belediye meclisi kararı ile bu karara yapılan itirazın reddine dair … tarihli, … sayılı büyükşehir belediye meclisi kararının iptali istenilmiştir.
 
@@ -150,6 +160,8 @@ Dosyanın incelenmesinden, üst ölçekli çevre düzeni planında davacıya ait
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin, … İdare Mahkemesince verilen … tarihli, E:…, K:… sayılı kararının 2577 sayılı Kanunun 49. maddesi uyarınca BOZULMASINA …
 
 ## Danıştay 6. D. 2020/2033 E., 2021/13720 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/758059500)
 
 Çevre ve Şehircilik Bakanlığının … tarih ve … sayılı oluru ile onaylanan Kuşadası Kumsal-Dolfen-Park ve Liman (Kruvaziyer) amaçlı 1/5000 ölçekli nazım imar planı ve 1/1000 ölçekli uygulama imar planı ile plan notlarının iptali istenilmiştir.
 

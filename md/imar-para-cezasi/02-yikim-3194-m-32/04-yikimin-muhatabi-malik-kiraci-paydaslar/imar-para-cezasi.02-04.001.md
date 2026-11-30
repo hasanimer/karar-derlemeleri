@@ -20,6 +20,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2018/5259 E., 2024/7589 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131019200)
+
 Yapı Kayıt Belgesi Verilmesine İlişkin Usul ve Esaslar" başlıklı Tebliğin 8. maddenin 2. fıkrasındaki, yatırılan bedelin geri alınmayacağı ibaresinin idari bir yaptırım olduğu ve tebliğ ile düzenlenmesinin mümkün olmadığı, 4. maddenin 1. fıkrasının 5. bendinde yer alan "...31.12.2017..." tarihinin eşitliğe aykırı olduğu, zira bu tarihten sonra yapımına başlanan, kanun ve tebliğe kadar yapılan yapılar için belge verilmemesinin eşitlik ilkesi ile bağdaşmayacağı, 5. maddenin 1. fıkrasının b bendinin 5 numaralı cümlesindeki "lüks binalardan" ibaresinden kastedilenin ne olduğunun anlaşılamadığı, hastaneler ile lüks binaların bir tutulmasının da sosyal devlet anlayışı ile bağdaşmadığı, 5. maddenin 2. fıkrasının a bendinde belirsizliklerin bulunduğu, yapı ruhsatı bulunduğu halde yapı kullanma izni belgesi bulunmayan yapılardan bahsedilmediği, bedele eşit olarak katılım zorunluluğunun adaletsizlik olduğu, zira her bağımsız bölümün ekonomik değerinin farklı olduğu, 6. maddenin 2. fıkrasında yer alan “geçici olarak” ibaresinin mevzuata aykırı olduğu, verilen yapı kayıt belgesinin sağladığı imkanların daimi olması gerektiği, 6. maddenin 3. fıkrasının eşitlik ilkesine aykırı olduğu, yakın
 zamanda yapısı yıkılan veya ceza ödeyen vatandaşlar açısından adaletsizlik oluştuğu, yine 3194 sayılı Kanunun 42. maddesi uyarınca para cezalarının denetim şirketine veya yapı sahibine uygulandığı halde, Tebliğ ile getirilen düzenlemelerde yapı denetim şirketlerinin durumunun düzenlenmediği, 6. maddenin 8. fıkrasının mevzuata aykırı olduğu, zira yapı kullanma izin belgesi alınmadan işyeri açma ve çalışma ruhsatı düzenlenemeyeceği, 7. maddesinin 1 numaralı bendinde taksitlendirme imkanı tanınırken 4 numaralı bendinde tanınmamasının eşitliğe aykırı olduğu, 9. maddenin 1. fıkrasının son cümlesinde sorumluluğun maliklere bırakılmasının hukuka aykırı olduğu, zira doğacak zarardan idarelerin sorumlu olması gerektiği, 10. maddenin 2. fıkrasında yer alan “yanlış beyanda” ibaresinin Türk Ceza Kanununa aykırı olduğu ileri sürülmüştür.
 
@@ -37,6 +39,8 @@ imar affı niteliği taşıdığı sonucuna varılmıştır.
 1- 06/06/2018 tarihli, 30443 sayılı Resmi Gazetede yayımlanan "Yapı Kayıt Belgesi Verilmesine İlişkin Usul ve Esaslar" başlıklı Tebliğin 4. maddesinin 1. fıkrasının 1. cümlesi yönünden, 5. maddesinin 1. fıkrasının b) bendinin beş numaralı alt bendinde yer alan "lüks binalar" ve "hastane" sözcükleri yönünden ve aynı maddenin 2. fıkrasının (a) bendinin ilk cümlesi yönünden, 6. maddesinin 2. fıkrasında yer alan "...geçici olarak..." ibaresi ile 3. ve 8. fıkraları yönünden, 7. maddesinin 4. fıkrası yönünden, 8. maddesinin 2. fıkrasında yer alan "Yapı Kayıt Belgesi düzenlenemeyecek yapılar için bu belgenin düzenlendiğinin tespit edilmesi durumunda, Yapı Kayıt Belgesi iptal edilir, bu belgenin sağlamış olduğu haklar geri alınır" ibaresi yönünden DAVANIN REDDİNE oybirliğiyle …
 
 ## Danıştay 6. D. 2020/2433 E., 2022/5814 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/791559100)
 
 Davanın reddi yolundaki İdare Mahkemesi kararının Danıştay Ondördüncü Dairesinin 24/09/2018 tarih ve E:2015/6849, K:2018/5628 sayılı kararıyla bozulması üzerine, bozma kararına uyularak dava konusu işlemin iptaline karar verilmiştir.
 
@@ -58,6 +62,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize 
 
 ## Danıştay 6. D. 2019/14571 E., 2021/5245 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/679696800)
+
 Davanın kabulü yolundaki İdare Mahkemesi kararının Danıştay Ondördüncü Dairesinin 04/05/2017 tarih ve E:2016/7412, K:2017/3024 sayılı kararıyla bozulması üzerine, bozma kararına uyularak verilen temyize konu kararda; yürürlükte bulunan mevzuat hükümleri uyarınca; su havzaları mutlak koruma alanlarında kesin yapı yasağının bulunduğu, bu alanların suyu kullanan idare tarafından kamulaştırılmasının öngörüldüğü, 2560 sayılı Kanunun 20. maddesinin, daha önceden alınmış geçerli bir yapı ruhsatı bulunmayan su havzaları için zararlı tesis ve yapıların yıkımı konusunda davalı idareye yetki verdiği, mutlak koruma alanında bulunan taşınmazın üzerindeki dava konusu yapıların ruhsatı bulunmadığından, bu yapıların yıkılmasından dolayı idareye hizmet kusuru yüklenemeyeceği, davacının uğradığını ileri sürdüğü zararın, davalı idare tarafından tazmin edilmesi talebinin kabul edilemeyeceği gerekçesiyle davanın reddine karar verilmiştir.
 
 …
@@ -77,6 +83,8 @@ Davanın reddi yolundaki … İdare Mahkemesinin … tarih ve E:…, K:… sayı
 
 ## Danıştay 14. D. 2014/2263 E., 2017/163 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/341295600)
+
 İdare Mahkemesinin günlü, E, K: sayılı kararının; usul ve yasaya uygun olmadığı ileri sürülerek bozulması istenilmektedir.
 
 …
@@ -95,6 +103,8 @@ Açıklanan nedenlerle;İdare Mahkemesinin günlü, E:, K: sayılı kararının 
 
 ## Danıştay 14. D. 2011/5212 E., 2011/7 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/45479500)
+
 …
 
 … İdare Mahkemesinin … günlü, E:…, K:… sayılı kararının, usul ve yasaya uygun olmadığı ileri sürülerek bozulması istenilmektedir.
@@ -109,6 +119,8 @@ Açıklanan nedenlerle, … İdare Mahkemesinin … günlü, E:…, K:… sayıl
 
 ## Danıştay 6. D. 2003/2824 E., 2004/6883 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17989700)
+
 …
 
 .... İdare Mahkemesinin ... günlü, E:..., K:... sayılı kararının usul ve yasaya aykırı olduğu ileri sürülerek bozulması istenilmektedir.
@@ -122,6 +134,8 @@ Anılan hükümlerin birlikte değerlendirilmesinden, bir yapının ruhsatsız y
 Açıklanan nedenlerle, .... İdare Mahkemesinin … günlü, E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2002/6073 E., 2004/3442 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18233600)
 
 …
 
@@ -141,6 +155,8 @@ Açıklanan nedenlerle .... İdare Mahkemesinin ... günlü, E:..., K:... sayıl
 
 ## Yargıtay CGK 2019/702 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/570113300)
+
 10.05.2011 tarihli ve 514 sayılı Encümen kararına göre; mühürlenerek yapımı durdurulan kaçak inşaatın 3194 sayılı İmar Kanunu’nun 32. maddesine istinaden, kararın yapı sahibine tebliğ edildiği tarihten itibaren en çok beş gün içerisinde ruhsatlı hâle getirilmesine, getirilmediği takdirde kendisi tarafından yıkılmasına, yıkılmaması hâlinde yıkım işleminin Belediye görevlilerince yerine getirilerek masrafların yapı sahibinden tahsiline karar verildiği, …
 
 …
@@ -150,6 +166,8 @@ Bursa 13. Asliye Ceza Mahkemesinin 29.01.2015 tarihli ve 844-62 sayılı direnme
 …
 
 ## Yargıtay 5. HD 2025/8886 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1171105600)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kabulüne karar verilmiştir.
 

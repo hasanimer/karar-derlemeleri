@@ -167,6 +167,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2022/3302 E., 2025/5543 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205053700)
+
 Mersin ili, Toroslar ilçesi, ... Mahallesi, ... ada, ... ve ... parsel ile ... ada, ... parsel sayılı taşınmazların bulunduğu alanda 1/5000 ölçekli nazım imar planı yapılmasına ilişkin Mersin Büyükşehir Belediye Meclisinin ... tarih ve ... sayılı kararının iptali istenilmiştir.
 
 …
@@ -210,6 +212,8 @@ Bu durumda, imar planları ile getirilen kullanım kararlarının ve yapılaşma
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi... İdari Dava Dairesince verilen... tarih ve E:..., K:... sayılı kararının, 1/5000 ölçekli revizyon nazım imar planına ilişkin kısmının ONANMASINA …
 
 ## Danıştay 6. D. 2025/3542 E., 2025/5338 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203058000)
 
 Davacı tarafından; davalı idare ile aralarında 11.04.2013 tarihinde uyuşmazlığa konu taşınmazın satın alınmasına ilişkin varlık satış sözleşmesinin imzalandığı, ne tanıtım dokümanında ne ihale şartnamesinde uyuşmazlığa konu taşınmazı kapsayan alanda yapılan 1/25.000 ölçekli çevre düzeni planı, 1/5000 ölçekli nazım imar planı ve 1/1000 ölçekli uygulama imar planının iptali istemiyle 2012 yılında açılmış bir davanın bulunduğuna dair bilgi yer almadığı, taşınmaz değerinin idarece 0,30 emsal değere göre tespit ve beyan edildiği ve bu değer üzerinden taşınmazın satın alındığı, imar planının yargı kararıyla iptaline karar verilmesi üzerine yeniden yapılan 1/25.000 ölçekli çevre düzeni planı, 1/5000 ölçekli nazım imar planı ve 1/1000 ölçekli uygulama imar planında taşınmazın emsal değerinin 0,20 olarak olarak belirlenmesi nedeniyle zarara uğranıldığı iddia edilmektedir.
 

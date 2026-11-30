@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2019/499 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/520363200)
+
 Davacı, 24.06.1985 tarihli tapu tahsis belgesi ile kendisine tapuda Hazine adına kayıtlı 221 pafta, 1212 ada, 5 parsel sayılı taşınmazdan 390 m2 yer tahsis edildiğini, daha sonra gecekondusunun bulunduğu alanda imar ıslah planı yapıldığını ancak tahsis bedelini ödemesine rağmen taşınmazın adına tescilinin yapılmadığını belirterek davalı Hazine adına olan tapu kaydının iptali adına tesciline, uygun görülmediği takdirde “davalı hesabına yatırılan bedelin günümüz rayiç bedeline uyarlanarak tespitine, tespit edilen miktarın ödeme tarihinden itibaren yasal faizi ile birlikte tahsiline” karar verilmesini istemiştir.
 
 Davalı Hazine vekili, taşınmazın 13.02.2008 tarihli revizyon uygulama imar planında İSKİ Dere Koruma Kuşağı ve Yeşil Alanında kaldığını, tescilinin mümkün bulunmadığını, davalı idareye husumet yöneltilemeyeceğini, davacıya tahsis edilen taşınmaza karşılık başka bir yer verilmesi gerektiğini, davanın reddini savunmuştur.
@@ -45,6 +47,8 @@ SONUÇ: Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının
 
 ## Yargıtay 15. HD 2021/65 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/634363400)
+
 Dava, eser sözleşmesinin bir türü olan arsa payı karşılığı inşaat sözleşmesi gereğince tapu iptâli ve tescil istemine ilişkindir.
 
 Davacılar vekili, davacıların murisi yüklenici ... ile davalıların murisi ...arasında 26.10.1989 tarihli arsa payı karşılığı inşaat sözleşmesi imzalandığını, yüklenicinin sözleşme uyarınca üzerine düşen edimini yerine getirip inşaatı uzun zaman önce davalılara teslim etmesine ve yine sözleşmeye göre kendisine düşen bağımsız bölümü fiilen teslim alıp yıllardır kullanıyor olmasına rağmen davalıların tapu devrini yapmadıklarını ileri sürerek, (G) blok 2. katta bulunan bağımsız bölümün tapu kaydının iptali ile davacılar adına tapuya tescilini talep ve dava etmiştir.
@@ -66,6 +70,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalılar vekillerinin karar düzeltme
 
 ## Yargıtay 5. HD 2018/9248 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/423618700)
+
 Dava, kamulaştırmasız el atılan yapı bedelinin tahsili istemine ilişkindir.
 
 Mahkemece, ... Büyükşehir Belediye Başkanlığı yönünden husumetten reddine, ... yönünden davanın kabulüne karar verilmiş; hüküm, davalı ... vekilince temyiz edilmiştir.
@@ -77,6 +83,8 @@ Dosya içindeki bilgi ve belgelere göre, imar affı müracaatı ve tapu tahsis 
 Davalı ... vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U.M.K.nun 428. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 13. HD 2015/13794 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/185424900)
 
 Davacı, davalı belediye ile 14.6.2016 tarihinde Dikmen Vadisi 3, 4 ve 5.etap Kentsel Dönüşüm Projesi kapsamında imzalanan sözleşmeyle arsasını davalıya verdiğini, arsa üzerinde bulunan ev, muhdesat ve ağaçların yıkıldığını, ancak belediyenin daha sonra projeden vazgeçtiğini ileri sürerek, taşınmazın ve ağaçların tapu devir tarihindeki Bayındırlık birim fiyatlarına göre hesaplanan değerinden fazlası saklı kalmak üzere 10.000 TL.nin tahsilini istemiştir.
 
@@ -94,6 +102,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle hükmün davalı y
 
 ## Yargıtay 5. HD 2015/13425 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/147241900)
+
 Dava, tapu tahsis belgesi iptal olunan gecekonduya ve zeminine kamulaştırmasız el atıldığı iddiası ile açılan tazminat istemine ilişkindir.
 
 Mahkemece davaya bakmanın idari yargının görevi dahilinde bulunduğundan bahisle dava dilekçesinin görev yönünden reddine karar verilmiş; hüküm, davacı vekilince temyiz edilmiştir.
@@ -106,6 +116,8 @@ Belediye Encümeninin 16.10.2012 tarihli kararı ile tapu tahsis belgesinin ipta
 Davacı vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U.M.K.nun 428. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 1. HD 2014/9427 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/84167700)
 
 Dava, imar parseline elatmanın önlenmesi ve yıkım isteklerine ilişkindir.
 
@@ -121,6 +133,8 @@ Bilindiği üzere; Yasal ayrıcalıkların dışında ayrılmaz parçanın (müt
 Davalı vekilinin temyiz itirazı belirtilen nedenlerle yerindedir. Kabulüyle hükmün açıklanan nedenlerden ötürü (6100 sayılı Yasanın geçici 3.maddesi yollaması ile) 1086 sayılı HUMK'nun 428.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 1. HD 2014/4487 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/84149400)
 
 Dava, imar parseline elatmanın önlenmesi ve yıkım isteklerine ilişkindir.
 
@@ -140,6 +154,8 @@ Taraf vekillerinin temyiz itirazları belirtilen nedenlerle yerindedir. Kabulüy
 
 ## Yargıtay 1. HD 2013/1668 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/79374400)
+
 Dava, çaplı taşınmaza elatmanın önlenmesi ve ecrimisil isteğine ilişkindir.
 
 Mahkemece, davanın reddine karar verilmiştir.
@@ -156,11 +172,15 @@ Davacının, temyiz itirazları yerindedir. Kabulü ile, hükmün açıklanan ne
 
 ## Yargıtay 4. CD 2012/7266 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/979489200)
+
 Sanığa atılı, taşınmazına zemin, 1 ve 2 kattan ibaret imar affından faydalanıp kaçak yaptığı binanın üzerine suç tarihinde kaçak ve ruhsatsız 3. katı yapmak biçimindeki imar kirliliğine neden olma suçunun kişilere veya kamu idaresine karşı doğrudan bir zarara yol açtığının kanıtlanmamış bulunması ve ruhsatsız yapının eski hale getirilmesinin ise ancak TCY'nın 184/5. maddesinde ön görülen etkin pişmanlık hükmünün uygulanması bakımından gözetilebilmesi karşısında, sanık hakkında CYY'nın 231. maddesinde düzenlenen hükmün açıklanmasının geri bırakılması husunun uygulanma koşullarının bu doğrultuda değerlendirilmesi gerekirken, yasal ve yeterli olmayan gerekçeyle CYY'nın 231. maddesinde düzenlenen hükmün açıklanmasının geri bırakılması hükümlerinin uygulanmaması, …
 
 Yasaya aykırı ve sanık ... müdafinin temyiz nedenleri ile tebliğnamedeki düşünce yerinde görüldüğünden HÜKMÜN BOZULMASINA …
 
 ## Yargıtay 1. HD 2011/3767 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/78860100)
 
 Davacı, kayden Hazineye ait 608 parsel sayılı taşınmazın 305 m²'lik kısmı üzerine davalının babası Ş.tarafından sağlığında bina yaparak müdahale edildiğini, işgali davalının sürdürdüğünü, taşınmazın imar planında yol, yeşil alan ve kavun tarlası olarak ayrıldığından, davalıya satışının ve kiraya verilmesinin mümkün olmadığını ileri sürüp, elatmanın önlenemesi ve binanın yıkımını istemiş, 27.2.2002 tarihli dilekçesiyle Ş.E. sağ olduğunun öğrenildiğini belirtip, adı geçenin davaya dahil edilmesi talebinde bulunmuştur.
 
@@ -182,6 +202,8 @@ Davacı Hazinenin, temyiz itirazları yerindedir. Kabulü ile, hükmün açıkla
 
 ## Yargıtay 20. HD 2010/11718 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/823396700)
+
 3194 Sayılı İmar Yasasının 4.
 Maddesindeki "... diğer özel yasalar ile belirlenen veya belirlenecek olan yerlerde, bu (imar) yasanın özel yasalara aykırı olmayan hükümleri uygulanır" hükmü ile 2981 Sayılı Yasanın 3290 Sayılı Yasa ile değişik Geçici 2. maddesinin (e) bendi hükmünü iptal eden, Anayasa Mahkemesinin 27.09.1995 gün ve 1995/13-51 Sayılı kararı ve H.G.K.'nun 07.12.1997 gün ve 1997/1-655-1003 Sayılı kararı ile kabul edilen ilkeye göre idari mercilerin yasadan kaynaklanan bir yetkileri bulunmayan konularda aldıkları kararlar yok hükmünde ve buna dayanan tescilinde, M.Y.'nın 1024.(932.) maddesi gereğince yolsuz tescil niteliğinde olduğundan ve "Anayasanın 169 ve 170. maddeleri ile Orman Yasasında ve 3402 Sayılı Yasanın 16/D maddesinde özel olarak düzenlenen Devlet Ormanları ve özel ormanlar özel yasalarına tabii olması nedeniyle H.G.K'nun 24.03.1999 gün 1999/1-170-167 ve 21.02.1990 gün 1989/1-700-101 kararlarında belirtildiği gibi, aslında özel mülkiyete konu olmayan (somut olayda aslında özel orman olan) taşınmazlar her nasılsa (somut olayda taşınmazın özel orman cinsinin yetkisiz Orman İşletme Müdürünün yazısı ile kaldırılıp) tapuya tescil edilmiş olsa dahi, bu durum taşınmazın niteliğini
 değiştirmeyeceğinden tescil işlemi yok hükmünde olup, bu tür taşınmazlar hakkında M.Y.'nın 1023. (931.) maddesinde belirtilen iyi niyetle iktisap iddiasında bulunulamayacağı, (somut olayda inşaat izinin verildiği tarihten beri ... 6 sayılı özel orman parselin de ... ismiyle anılan inşaatlar, yazılı ve görsel basın tarafından gündemde tutulduğu ve kamu oyunca bilindiği, konuyla ilgili olarak düzenlenen birçok soruşturma ve müfettiş raporlarına da yazılmıştır) yasalarımızın, nasıl oluşursa oluşsun, yanlış ve yolsuz tescillere dayalı olarak tapu sicilinde yapılacak değişiklikleri …
@@ -191,6 +213,8 @@ değiştirmeyeceğinden tescil işlemi yok hükmünde olup, bu tür taşınmazla
 Yukarıda açıklanan nedenlerle; Orman Yönetiminin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 1. HD 2010/10093 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/78535500)
 
 Davacı, kayden maliki olduğu 4564 ada 13 parsel sayılı taşınmazına, komşu 12 parsel maliki tarafından taşkın bina yapılarak müdahale edildiğini ileri sürerek, elatmanın önlenmesi ve yıkım isteklerinde bulunulmuştur.
 
@@ -214,6 +238,8 @@ Davacının, temyiz itirazları yerindedir. Kabulüyle hükmün açıklanan nede
 
 ## Yargıtay 4. HD 2010/4375 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1013665100)
+
 Davalı ..., 2981 sayılı Yasa uyarınca yapılan imar uygulaması sonucu yeşil alan ve yol kapsamında kalan davacıya ait ruhsatsız ve gece kondu niteliğindeki binayı 775 sayılı Gecekondu Yasası'nın 18. maddesi uyarınca yıkmıştır. Düzenli yapılaşmayı sağlamak, çağdaş kent anlayışı ile imar uygulaması yapmak ve bu kapsamda kaçak yapılaşmayı önlemek için gerekli önlemleri almak, kamu yasaları uyarınca belediyelere verilmiş kamu görevleri arasında olup bu görevin hiç veya gereği gibi yerine getirilmemesi, belediyelerin hizmet kusurunu oluşturur. Hizmet kusuru niteliğindeki idari işlem ve eylemlerden dolayı uğranılan zararların ödetilmesi istekleri, 11.2.1959 gün ve 17/15 sayılı Yargıtay İçtihadı Birleştirme Kararı’nın II. bendi gereğince tam yargı davasının konusunu oluştur ve bu tür davalara İdari Yargılama Usulü Yasası’nın 2/1-b maddesi gereğince idareye karşı, idari yargı yerinde tam yargı davası açılması gerekir. Görev konusu kamu düzenine ilişkin olup taraflarca ileri sürülmesi bile mahkemelerce kendiliğinden gözetilir.
 
 …
@@ -222,11 +248,15 @@ SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenle BOZULMASINA; bozma 
 
 ## Yargıtay 8. HD 2010/1124 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/519715600)
+
 Davacı- karşı davalı Hazine vekili, Devletin hüküm ve tasarrufu altında bulunan taşınmaz bölümüne davalı ...’ın haksız elatmasının önlenilmesine, üzerindeki yapıların yıkılmasına ve Hazine adına tesciline karar verilmesini istemiştir.
 
 Davalı- karşı davacı ... vekili, imar-ihya, miras yolu ile intikal, taksim ve kazanmayı sağlayan zilyetlik nedeniyle aynı taşınmazın vekil edeni adına tesciline, Hazinenin açtığı davanın reddine karar verilmesini savunmuştur.
 
 ## Yargıtay 1. HD 2010/490 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/78513100)
 
 Dava, çaplı taşınmaza elatmanın önlenmesi, yıkım ve ecrimisil isteklerine ilişkindir.
 
@@ -239,6 +269,8 @@ O halde, davalıya yasal düzenleme doğrultusunda bir tapu tahsis belgesi veril
 Davalının, temyiz itirazları yerindedir.Kabulü ile, hükmün açıklanan nedenlerden ötürü HUMK.'nun 428.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 1. HD 2008/3496 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/78364000)
 
 Davacılar, kayden paydaşı oldukları 36608 ada 6 parsel sayılı taşınmaza, davalıların gecekondu yapmak suretiyle müdahale ettiklerini ileri sürerek, elatmanın önlenmesi ve yıkım isteğinde bulunmuşlardır.
 
@@ -258,6 +290,8 @@ Hal böyle olunca, davalı E... yararına asgari levazım bedeline hükmedilmeks
 
 ## Yargıtay 1. HD 2007/2351 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/78040500)
+
 Davacı, kayden maliki olduğu ..ada .parsel sayılı taşınmaza davalının bina yapmak suretiyle müdahalede bulunduğunu ileri sürüp,elatmanın önlenmesi ve yıkım istemiştir.
 
 Davalı,çekişmeli taşınmaza ilişkin tapu sicil kütüğüne şerh edilmiş tapu tahsis belgesi olduğunu belirtip,davanın reddini savunmuştur.
@@ -273,6 +307,8 @@ Dava, çaplı taşınmaza elatmanın önlenmesi ve yıkım isteğine ilişkindir
 Ne var ki, davalıya ait tapu tahsis belgesi yerine uygulanmak suretiyle kapsamı keşfen belirlenmemiştir Hal böyle olunca, davalının dayandığı tapu tahsis belgesinin yerinde uygulanarak kapsamının keşfen belirlenmesi,dava konusu yere ait olduğunun saptanması halinde 3194 Sayılı Yasanın 18. maddesi gözetilmek suretiyle tecavüzlü yapının imar uygulamasından önce mi yoksa sonramı yapıldığı,bir başka anlatımla tecavüzlü yapının imar uygulaması sonucu mu meydana geldiğinin açıklığa kavuşturulması,kaim bedele hükmedilip hükmedilmeyeceğinin değerlendirilmesi,toplanan ve toplanacak deliller hep birlikte değerlendirilerek varılacak sonuç çerçevesinde bir hüküm kurulması gerekirken yazılı olduğu şekilde karar verilmiş olması doğru değildir.Davalının temyiz itirazları yerindedir.Kabulüyle hükmün açıklanan nedenlerden ötürü H.U.M.K.'nun 428.
 
 ## Yargıtay 1. HD 2005/7032 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16427000)
 
 Davacı vekili, idarenin maliki bulunduğu 11 parsel sayılı taşınmaza davalının bina yapmak suretiyle elattığını ileri sürerek elatmanın önlenmesi, yıkım ve ecrimisil isteklerinde bulunmuştur.
 

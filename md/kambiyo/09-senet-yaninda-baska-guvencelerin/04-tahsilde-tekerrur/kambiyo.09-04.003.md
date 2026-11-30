@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2023/817 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/932073800)
+
 Davacı vekili dava dilekçesinde; müvekkili ile dava dışı Acarağa Day...Ltd. Şti. arasında 26.11.2010 tarihli "BOSCH" münhasır Bayilik Sözleşmesi imzalandığını, dava dışı bayinin o dönem hissedarları olan davalıların 27.05.2011 tarihli kefaletnameyi imzaladıklarını, davalıların anılan kefaletnameden dolayı 100.000,00 TL' ye kadar müteselsil kefil olduklarını, bu kefaletname ile çek ve senetlerden veya diğer bir alacağın herhangi birinin ödenmemesi halinde vadesi gelmemiş diğer borçların da muaccel olacağının kabul edildiğini, dava dışı bayinin müvekkili şirketin alacaklı olduğu bonoları vadesinde ödememesi üzerine İstanbul 10. İcra Dairesinin 2017/3892 E. sayılı dosyası ile ipoteğin paraya çevrilmesi yoluyla icra takibi ile İstanbul 14.
 
 …
@@ -40,6 +42,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2022/9367 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/800334200)
+
 Davacı vekili, davacıya ait işyerinin davalı nezdinde sigortalı olduğunu, 26/05/2015 tarihinde iş yerinde meydana gelen hırsızlık neticesinde ziynet eşyası, nakit para ve demirbaşların çalındığını, davalı tarafından 6.973,32 TL ödeme yapıldığını ancak davacı tarafın hırsızlık neticesinde uğradığı zararın 243.142,81 TL olduğunu, sigorta poliçesinde 70.000,00 TL ziynet eşyası, 30.000,00 TL nakit para ve 50.000,00 TL demirbaş bedeli olmak üzere toplamda 150.000,00 TL teminat verildiğini belirtilerek, iş bu teminat bedelinin davalıdan tahsilini talep etmiştir.
 
 …
@@ -51,6 +55,8 @@ Dosya içerisindeki bilgi ve belgelere, Sigorta Hakem Heyetinin kararının gere
 
 ## Yargıtay 12. HD 2021/4204 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/664798500)
+
 Kambiyo senetlerine mahsus yolla takibin ve ilamsız takibin aynı alacağa ilişkin olarak tahsilde tekerrür olmamak kaydıyla birlikte sürdürülmesi mümkün olup, mükerrer tahsilat yapıldığı takdirde bu hususta şikayet yoluna gidilebileceğinin tabi bulunmasına, tarafların iddia ve savunmalarına, dosya içeriğindeki bilgi ve belgelere ve kararın gerekçesine göre borçluların yukarıda zikredilen takip dosyası hakkındaki temyiz itirazlarının REDDİNE, …
 
 …
@@ -58,6 +64,8 @@ Kambiyo senetlerine mahsus yolla takibin ve ilamsız takibin aynı alacağa ili�
 Yukarıda açıklanan gerekçeden de anlaşılacağı üzere Bölge Adliye Mahkemesince istinaf talebinin esastan reddine ilişkin kararın onanması gerekirken …
 
 ## Yargıtay 17. HD 2020/5605 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/610171100)
 
 Davacılar vekili asıl ve birleşen davalarda; davalıların işleteni, sürücüsü ZMMS ve KASKO sigortacısı olduğu aracın, 15.07.2007 tarihinde, davacıların eşi, oğulları ve kardeşleri olan ... ...'ün kullandığı ve içinde oğlu ...'ın yolcu olarak bulunduğu araca arkadan çarpmasıyla meydana gelen kazada, baba-oğul ... ve ...'ün vefat ettiğini, davacılardan eş ...'ün eşi ve oğlunun, ... ve ...'ün ise, oğullarının desteğinden yoksun kaldıklarını,kaza sonrası muris ...'in kullandığı ... plaka sayılı aracın kullanılamaz duruma geldiğini, davacıların eşi, oğulları, kardeşleri torunları ve yeğenlerinin olan müteveffaların ölümleri nedeniyle telafisi imkansız büyük üzüntü yaşadıklarını ileri sürerek, fazlaya dair haklar saklı kalmak kaydıyla,asıl davada davacı ...'ın eşi ... ...'ün ölümü nedeniyle 75.000,00 TL, oğlu ...'ün ölümü nedeniyle 75.000,00 TL olmak üzere toplam 150.000,00 TL manevi tazminatın, birleşen İzmir 5.
 
@@ -73,6 +81,8 @@ nolu bentte açıklanan nedenlerle; asıl dosya davacısı vekilinin, davacı ..
 
 ## Yargıtay 19. HD 2019/676 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/522873100)
+
 Davacı vekili, davalının davacıdan mal alıp karşılığında 09.11.2011 vade tarihli 8.000,00 TL bedelli senet verdiğini, ancak davalının senet nedeniyle açtığı menfi tespit davası sonucunda senedin miktar hanesindeki tahrifattan dolayı davacıya 5.000,00 TL borçlu olmadığına karar verildiğini, kararın kesinleştiğini, davacının bu kere 01.10.2011 tarihli 8.000,00 TL'lik faturaya dayalı olarak bakiye 5.000,00 TL'nin tahsili için icra takibi başlattığını, davalının takibe haksız olarak itiraz ettiğini ileri sürerek itirazın iptali ile takibin devamına ve % 20 icra inkar tazminatının davalıdan alınmasına karar verilmesini talep ve dava etmiştir.
 
 …
@@ -87,11 +97,15 @@ SONUÇ : Yukarıda (1) numaralı bentte açıklanan nedenlerle davalının sair 
 
 ## Yargıtay 12. HD 2016/5436 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/218595300)
+
 Aynı alacak için tahsilde tekerrür olmamak kaydıyla birden fazla takip yapılmasına kural olarak yasal bir engel yoktur. Başka bir ifadeyle aynı alacak nedeniyle genel haciz yoluyla ilamsız takipten ayrı olarak tahsilde tekerrür olmamak kaydıyla kambiyo senetlerine mahsus yolla takip yapılması mümkün olup somut olayda mükerrerlik söz konusu olmadığından, borçluların diğer itiraz ve şikayetlerin incelenerek oluşacak sonuca göre bir karar verilmesi gerekirken, yazılı gerekçe ile takibin iptali yönünde hüküm tesisi isabetsizdir.
 
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 23. HD 2016/3349 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/247007200)
 
 Davacı vekili, müvekkili kooperatifin genel kurul kararı gereğince her ortaktan alınması kararlaştırılan 28.138,00 Euro alacağın genel kurullarda kararlaştırılan işlemiş faizi ile birlikte tahsili için başlatılan icra takibinin davalının itirazı üzerine durduğunu ileri sürerek, 28.138,00 Euro asıl alacak karşılığı 66.124,00 TL ve 12.873,00 Euro işlemiş faiz karşılığı 30.303,00 TL'nin dava tarihinden itibaren asıl alacağa genel kurulda kararlaştırılan oranda işleyecek faiziyle birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -109,6 +123,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalının diğe
 
 ## Yargıtay 19. HD 2016/2538 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/229066200)
+
 Davalı vekili, davanın reddini istemiştir.
 
 Mahkemece, dava konusu 2 adet bononun teminat olarak alındığının banka kayıtlarında açıkça belirtilmiş olduğu, alınan bilirkişi raporu ile davalının bakiye alacak miktarı olan 26.827,82 TL'nin kesinleşen ilamsız icra takibi ile teminat altında tutulduğu, bonolar nedeniyle davalının alacağının bulunmadığı gerekçesiyle davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
@@ -124,6 +140,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenle davalı vekilinin sair tem
 
 ## Yargıtay 12. HD 2015/31493 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/184196900)
+
 Öte yandan icra takibinin mükerrer yapıldığına ilişkin şikâyetin, icra emrinin tebliğinden itibaren 7 günlük sürede icra mahkemesine yapılması gerekir. İpoteğin paraya çevrilmesi yolu ile takip yapıldıktan sonra, bu takip devam ederken aynı alacaklı tarafından başka bir icra takip dosyasından aynı ipoteğin paraya çevrilmesi istenemez. Aynı alacak nedeniyle ipoteğin paraya çevrilmesi yoluyla yapılan takipten ayrı olarak tahsilde tekerrür olmamak kaydıyla genel haciz yoluyla ya da kambiyo senetlerine mahsus yolla takip yapılması ise mümkündür. Aynı alacak için aynı ipoteğin ise tahsilde tekerrür olmamak kaydı ile dahi olsa ilk takip devam ederken, yeniden takibe konulması mükerrerlik oluşturur.
 
 …
@@ -132,19 +150,27 @@ SONUÇ : Şikayetçilerin temyiz itirazlarının kısmen kabulü ile mahkeme kar
 
 ## Yargıtay 12. HD 2015/9708 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/397299800)
+
 Buna durumda, takip dayanağı bononun tahsilde tekerrür olmamak üzere takibe konulmasında yasaya aykırılık olmayıp borçlunun herhangi bir ödeme iddiası olmadığı gibi İİK. nun 169/a-1.maddesine uygun ödeme belgesi sunmadığına göre mükerrerlik de söz konusu olmadığından, mahkemece itirazın reddine karar verilmesi gerekirken yazılı gerekçe ile takibin iptali yönünde hüküm tesisi isabetsizdir.SONUÇ: Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428.
 
 ## Yargıtay 12. HD 2013/35268 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/54895200)
+
 İlamsız takibin ve kambiyo senetlerine mahsus yolla takibin aynı alacağa ilişkin olduğu hususu taraflar arasında uyuşmazlık konusu değildir. Tahsilde tekerrür olmamak kaydıyla her iki takibin de sürdürülmesi mümkün olup, mükerrer tahsilat yapıldığı takdirde bu konuda şikayet hakkının da bulunmasına, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun mahkeme kararının İİK.'nun 366. ve HUMK.'nun 438.
 
 ## Yargıtay 12. HD 2011/4166 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/57546600)
 
 Borçlu aleyhinde Alaşehir İcra Müdürlüğü’nün 2010/185 Esas sayılı dosyasında 8.775 TL akaryakıt bedeli için genel haciz yolu ile tahsilde tekerrür olmama kaydı ile ilamsız icra takibi yapıldığı, takibe itiraz edilmesi üzerine takibin durdurulduğu, daha sonra aynı alacaklı tarafından 04.05.2001 tarihinde borçlu aleyhinde Alaşehir İcra Müdürlüğü’nün 2010/2164 Esas sayılı dosyası ile tahsilde tekerrür olmama kaydı ile bonoya dayalı olarak 6.780,00 TL asıl alacak için kambiyo senetlerine mahsus haciz yolu ile takip başlatıldığı görülmüştür. Borçlu bu takibin mükerrer olduğu itirazında bulunduğuna göre, alacaklının da diyecekleri sorulmak sureti ile bu konuda mahkemece olumlu yada olumsuz bir karar verilmesi gerekirken herhangi bir inceleme yapılmaksızın yazılı şekilde hüküm tesisi isabetsizdir.
 
 SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 19. HD 2009/5336 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/886109400)
 
 Davacı vekili, davalının müvekkili aleyhine toplam tutarı 7.450.000.000 TL olan (2) adet çeke dayalı olarak takibe geçtiğini, müvekkilinin çeklerden birini, davalı şirketin banka hesabına havale yapmak sureti ile ödediğini, ancak davalının ödemeye rağmen, bu çeke istinaden takibe geçtiğini, bu nedenle dava açma zarureti doğduğunu belirterek müvekkilinin 20.05.2002 tarih 3.750.000.000 TL bedelli çekten dolayı davalıya borçlu olmadığının tespiti ile % 40 tazminata karar verilmesini talep ve dava etmiştir. Davacı daha sonra müvekkilinin dosya borcunu ödediği için davaya istirdat davası olarak devam edilmesini istemiştir.
 

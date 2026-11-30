@@ -30,6 +30,8 @@ Bu itibarla, davacı Belediye tarafından imar planlarına yönelik iddialar ile
 
 ## Danıştay 6. D. 2025/314 E., 2025/2745 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161417600)
+
 …
 
 ...
@@ -50,6 +52,8 @@ Davanın yukarıda özetlenen gerekçeyle plan değişikliğine ilişkin kısım
 
 ## Danıştay 13. D. 2025/2164 E., 2025/2659 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182843700)
+
 Anayasa'nın 135. maddesi ile 6235 ve 3458 sayılı Kanunlara göre kurulan TMMOB'a bağlı kamu kurumu niteliğinde, tüzel kişiliği haiz bir meslek örgütü olup, alanına ilişkin tek meslek odası olduğu, mesleğin ve meslektaşların hak ve çıkarlarını korumak, şehir planları ve uygulamalarının, planlama esaslarına, şehircilik ilkelerine ve kamu yararına uygun yapılmasını denetlemek, bu konudaki eksiklik ve yanlışlıkları ortadan kaldırmak için gerekli çalışmaları yapmakla yükümlü olduğu, ilgili kurum ve kuruluşlarla ilişki içerisinde ülkemizin sağlıklı ve düzenli kentleşmesi, kent planlarının şehircilik esaslarına ve meslek ilkelerine uygun yapılması içim yazışma ve görüşme girişimleriyle düzeltilmesini başaramadığı hatalı plan, karar ve uygulamaları yargıya götürerek yargı yoluyla bu çabalarını sürdürmekte olduğu, söz konusu taşınmazlara ilişkin uygulama işlemi niteliğinde olan imar planlarına karşı Danıştay Altıncı Dairesinde dava açıldığı, imar planlarının dayanağı olan düzenleyici işlemin iptali için de bakılan davanın açıldığı, imar planına ilişkin iptal gerekçelerinin dava konusu işleme karşı iptal gerekçelerini de oluşturduğu, taşınmazın yapılaşmaya açılmasıyla göle, gölde barınan
 kanatlı hayvanlara ve bölgede bulunan kendisine özel bitki örtüsüne zarar verilmesinin kaçınılmaz olduğu ileri sürülmektedir.
 
@@ -58,6 +62,8 @@ kanatlı hayvanlara ve bölgede bulunan kendisine özel bitki örtüsüne zarar 
 Uyuşmazlıkta, dava konusu Özelleştirme Yüksek Kurulu kararı ile davacı Odaların kuruluş amaçları ve görev alanı birlikte değerlendirildiğinde, davacı Odaların, dava konusu işlem ile arasında somut, güncel ve meşru bir menfaat alâkasının bulunmadığı, menfaatlerinin etkilenmediği, dava konusu işlemin, Odalarının ve meslek mensuplarının ne tür bir menfaatini ihlâl ettiği hususunun açık, anlaşılır ve somut bir biçimde ortaya konulamadığı, davacı Odaların kuruluş amaçlarıyla bir ilgisinin bulunmadığı, ayrıca davacılar tarafından imar planı değişikliklerine ilişkin açılan davada ileri sürülebilecek iddiaların bu davanın konusunu oluşturmadığı dolayısıyla davanın ehliyet yönünden reddi gerektiği sonucuna ulaşılmıştır." gerekçesiyle Dairemiz kararının gerekçeli olarak onanmasına karar verilmiştir.
 
 ## Danıştay 6. D. 2021/5241 E., 2025/2259 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161462600)
 
 …
 
@@ -78,6 +84,8 @@ Temyize konu kararın usul ve hukuka aykırı olduğu iddiasıyla bozulması ger
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2023/6417 E., 2025/2024 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160856000)
 
 Temyize konu kararın usul ve hukuka aykırı olduğu iddiasıyla bozulması gerektiği ileri sürülmektedir.
 
@@ -102,6 +110,8 @@ Dosyanın ve Dairemizin E:2021/11159 sayılı dosyasının birlikte incelenmesin
 ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen ... tarih ve E:..., K:... sayılı kararının temyiz edilen bölümü ve dayandığı gerekçe hukuk ve usule uygun olup bozulmasını gerektirecek bir sebep bulunmadığından, anılan kararın temyiz edilen kısmının ONANMASINA …
 
 ## Danıştay 6. D. 2022/6627 E., 2025/1252 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163786700)
 
 Hatay İli, Samandağ İlçesi, ... Mahallesi,... parsel sayılı taşınmazın da bulunduğu alanda yapılan ve Kültür ve Turizm Bakanlığı Plan İnceleme ve Değerlendirme Kurulunun ... tarih ve ... sayılı kararı ile onaylanan Turizm Bölgesi 1. Etap İlave ve Revizyon 1/5000 ölçekli nazım imar planı ve 1/1000 ölçekli uygulama imar planlarının tamamının iptali istenilmiştir.
 
@@ -139,6 +149,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Danıştay Altıncı 
 
 ## Danıştay 6. D. 2021/4450 E., 2025/360 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1145415200)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; dava konusu taşınmazın park alanı olan kullanım kararının ticaret + konut alanı olarak değiştirilmesinin bilimsel, nesnel ve teknik bir gerekçesi olmadığı, kaldırılan park alanı kadar eş değer alan ayrılmadığı ve plan değişikliğinin sosyal donatı standardını düşürdüğü, bu sebeple nazım imar planı değişikliğinin şehircilik ilkeleri, planlama esasları ve kamu yararına uygun olmadığı, uygulama imar planı değişikliğinin ilçe belediye meclisince alınmış bir karar olmadan doğrudan büyükşehir belediye meclisince onaylanmasının yetki yönünden hukuka aykırı olduğu, parselasyon işlemi yönünden ise, iki ayrı düzenleme sahasının birleştirildiği ve yalnızca büyükşehir belediyesine ait taşınmazları kapsadığı, bu yönüyle düzenleme sınırının mevzuata uygun olmadığı sonucuna varılmıştır.
@@ -157,9 +169,13 @@ Dava konusu işlemlerin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahke
 
 ## Danıştay 6. D. 2024/6268 E., 2024/7123 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187419500)
+
 Uyuşmazlık konusu 1/5000 ölçekli nazım imar planına karşı açılan davada, ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararı ile davanın davacı Baro yönünden ehliyet yönünden reddine, diğer davacılar yönünden dava konusu işlemin iptaline ilişkin kararının dava konusu işlemin iptaline yönelik kısmına yapılan istinaf başvurusunun reddi yolundaki ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının, Danıştay Altıncı Dairesinin 21/11/2023 tarihli, E:2019/14814, K:2023/8475 sayılı kararı ile, dava konusu Bursa Kültür Varlıklarını Koruma Bölge Kurulunun ... tarih, ... sayılı kararının ve Bursa Büyükşehir Belediye Meclisinin ... tarih ve ... sayılı kararının ve 1/1000 ölçekli uygulama imar planına yönelik kısmı yönünden onanması, 1/5000 ölçekli nazım imar planına yönelik kısmı yönünden bozulması üzerine, ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararı ile bozma kararına uyularak istinaf başvurusunun kabulüne, davanın reddine karar verilmiştir.
 
 ## Danıştay 6. D. 2023/6712 E., 2024/7034 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1130792100)
 
 Uyuşmazlık konusu taşınmazları kapsayan ve Çevre, Şehircilik ve İklim Değişikliği Bakanlığının ... tarih ve E-... sayılı oluru ile kabul edilen parselasyon işleminin dayanağı olan Çevre, Şehircilik ve İklim Değişikliği Bakanlığınca 16/11/2015 tarihinde onaylanan İzmir-Manisa Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planında dava konusu taşınmazlar için getirilen "tercihli kullanım alanı” kullanım kararının şehircilik ilkelerine, planlama esaslarına ve kamu yararına aykırı olduğu, davalı idarece yargı kararlarının uygulanmadığı, Danıştay içtihatlarına göre; kamu yararını gerçekleştirmek amacıyla üretilmiş birer belge niteliğinde olan imar planlarının, yöre halkının sağlığını ve çevreyi korumak, sosyal ve kültürel ihtiyaçlarını, iyi yaşama düzenini, çalışma koşullarını ve güvenliğini, o çevrede yaşayan halkın yerel ortak gereksinimlerini sağlamak amacıyla yapılması gerektiği, “tarım alanı” olarak belirlenmesi gereken alanın yargı kararlarına rağmen tercihli kullanım alanında kalmasının kamu yararı ve bütüncül planlama yaklaşımı ile planlama esasları ve şehircilik ilkelerine uygun olmadığından iptaline karar verilmesi gerektiği ileri sürülmektedir.
 
@@ -173,6 +189,8 @@ Dava konusu çevre düzeni planının uygulama işlemi niteliğinde olduğu iler
 İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı karara karşı yapılan istinaf başvurusunun reddine dair ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen ... tarih ve E:... K:... sayılı kararın Dairemizin 26/11/2024 tarihli, E:2024/3158, K:2024/7033 sayılı kararıyla onanmasına karar verilmiştir.
 
 ## Danıştay 6. D. 2020/8392 E., 2024/6631 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1126972200)
 
 …
 
@@ -196,6 +214,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin İdare Mahkemesi kara
 
 ## Danıştay 6. D. 2024/2936 E., 2024/6113 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108581000)
+
 …
 
 ...
@@ -212,6 +232,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2021/9449 E., 2024/4382 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1091375100)
+
 …
 
 ...
@@ -227,6 +249,8 @@ yeterli gelmediğinden imar mevzuatına aykırı olarak kök parsellerin belediy
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarihli ve E:...
 
 ## Danıştay 6. D. 2020/6401 E., 2024/3297 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1071569400)
 
 …
 
@@ -248,6 +272,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2020/8657 E., 2024/3166 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1072433300)
+
 …
 
 …. İdare Mahkemesince verilen .. tarih ve E:.., K:… sayılı kararda; Ankara Büyükşehir Belediyesi Meclisinin .. tarih ve … sayılı kararı ile onaylanan 1/1000 ölçekli uygulama imar planı değişikliğine karşı açılan diğer bir davada …. İdare Mahkemesinin .. tarih ve E:.., K:… sayılı kararı ile dava konusu işlemin iptaline kararı verildiği; dava konusu parselasyon yönünden ise; iptaline karar verilen Ankara Büyükşehir Belediyesi Meclisinin … tarih ve … sayılı kararı ile onaylanan 1/1000 ölçekli uygulama imar planının hukuka aykırı bulunarak iptaline karar verildiğinden konusu kalmayan parselasyon işleminin hukuka aykırı hale geldiği sonucuna varılmıştır.
@@ -265,6 +291,8 @@ Düzenleyici işlem niteliğinde olan imar planlarına karşı, bu planların uy
 Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile anılan kararının kaldırılarak yukarıda özetlenen gerekçeyle davanın ehliyet yönünden reddi yolundaki temyize konu … Bölge İdare Mahkemesi …. İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2023/4825 E., 2024/2368 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1140637300)
 
 …
 

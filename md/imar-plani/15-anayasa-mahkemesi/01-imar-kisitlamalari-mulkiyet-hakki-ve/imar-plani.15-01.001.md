@@ -74,6 +74,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2024/3484 E., 2025/5473 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205670800)
+
 Mersin ili, Mezitli ilçesi, ... Mahallesi, ... parsel sayılı taşınmazın çocuk bahçesi, ... parsel sayılı taşınmazın park alanı olarak işlevlendirilmesine ilişkin Mersin Büyükşehir Belediyesi Meclisinin ... tarihli, ... sayılı kararıyla kabul edilen 1/1000 ölçekli uygulama imar planı değişikliği ve 1/5000 ölçekli nazım imar planı değişikliğinin anılan taşınmazlar yönünden iptali istenilmiştir.
 
 …
@@ -94,6 +96,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin temyize konu ... İda
 
 ## Danıştay 6. D. 2024/6625 E., 2025/5312 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202283500)
+
 Konut projesinin hazırlanmakta olan imar planına uygun bir şekilde davacı tarafından hayata geçirildiği, 2016 yılında meydana gelen heyelan afeti sebebiyle acele kamulaştırma kararının alındığı, somut olayda aceleliğin bulunmadığı, davaya konu taşınmazların kamulaştırılmasının 2942 sayılı Kanunun 27. maddesinde sayılan haller kapsamında değerlendirilemeyeceği, afetin üzerinden en az 8 yıl geçtikten sonra acele kamulaştırma kararının alındığı, konut satmak ve kar etmek amacıyla hareket edildiği, sekiz yılda birçok yer olağan kamulaştırma usulü ile kamulaştırılabilecekken, bunca yılın ardından acele usulle kamulaştırma yapılması hukuka aykırı olduğu, kamulaştırma işleminin uygulanmaması halinde ne gibi zararlar meydana geleceğinin belirtilmediği, kamulaştırmayı gerektirecek hukuki bir kamu yararı bulunmadığı, heyelanının çatak ilçesinde meydana geldiği, afet konutlarının heyelan alanından yaklaşık 130 km uzaklıkta olduğu, buradaki insanlar için bu kadar uzak mesafede afet konutu yapılmasında herhangi bir kamu yararının bulunmadığı belirtilerek dava konusu acele kamulaştırma kararının iptaline karar verilmesi gerektiği ileri sürülmektedir.
 
 …
@@ -107,6 +111,8 @@ Anayasa'nın 35. maddesinin mülkiyet hakkının kamu yararı amacıyla ve kanun
 Dava konusu acele kamulaştırma kararının ... ada, ... parsel sayılı taşınmazın 48,25 m²’lik kısmının İPTALİNE; ... ada …
 
 ## Danıştay 6. D. 2022/9136 E., 2025/4690 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194848600)
 
 İstanbul İli, Üsküdar İlçesi, ... Mahallesi, ... ada,... parsel sayılı taşınmazı kapsayan alana yönelik Üsküdar Belediye Meclisi'nin... tarihli, ... sayılı kararıyla kabul edilip İstanbul Büyükşehir Belediye Meclisi'nin ... tarihli, ... sayılı kararıyla uygun bulunan 1/1000 ölçekli Üsküdar Merkez Bölgesi Uygulama İmar Planı'nın iptali istenilmiştir.
 
@@ -132,6 +138,8 @@ Davanın yukarıda özetlenen gerekçeyle süreaşımı nedeniyle reddine ilişk
 
 ## Danıştay 6. D. 2021/6833 E., 2025/2337 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161824800)
+
 Aydın-Muğla-Denizli Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planının usule ve mevzuata uygun olmadığı, Mülga Çevre Düzeni Planlarına Dair Yönetmelik'te 1/50.000 ve 1/100.000'de “Doğal Karakteri Korunacak Alanlar” gösterimlerine yer verildiği, oysa ki ilan edilen çevre düzeni planında “Doğal ve Ekolojik Yapısı Korunacak Alan” denildiği anılan gösterimin Yönetmelikte bulunmadığı, mevzuat dışına çıkılarak üretildiği, dava dilekçesi ekinde sunulan uzman görüşünde belirtildiği üzere alanın Ege Bölgesi Bodrum Yarımadası Önemli Doğa Alanı (ÖDA NO: ...) sınırları içinde olmadığı, önemli doğa alanının sınırları içinde yer almış olsa dahi, önemli doğa alanının Türkiye için ulusal veya uluslararası ölçekte yasal bir bağlayıcılığı olmaması nedeni ile ilgili karara yasal bir dayanak olarak sunulmasının açıkça hukuka aykırı olduğu, alanın hali hazırda 3. derece doğal sit alanı stalüsünde olduğu, plan kararı ile bu statünün üzerinde, bu statüyü geçersiz kılacak bir koruma kararı getirilmesinin bu kararın da bilimsel yöntemlerle değil şehir ve bölge plancılarının teklifi ile onay mercilerinin inisiyatifi ile alınmış olmasının şehircilik ilkeleri ve planlama esaslarına aykırı olduğu, alanın
 bilimsel ve ekolojik çalışmalar yapılmadan “Doğal ve Ekolojik Yapısı Korunacak Alan” kararıyla yapılaşmaya tamamen kapatıldığı, dava dilekçesi ekinde bilimsel değerlendirme raporunda da görüleceği üzere davaya konu alanın, tür kompozisyonu ve habitat durumu, ulusal ve uluslararası ekolojik kriterler açısından “Doğal ve Ekolojik Yapısı Korunacak Alan” özelliği göstermediği ve alanla ilgili herhangi bilimsel ekolojik bir çalışma yapılmadan ve doğal değerleri ortaya konulmadarı (nesli tehlike altında, endemik, nadir türlerin varlığı) “Doğal ve Ekolojik Yapısı Korunacak Alan” olarak ilan edilerek mülkiyet hakkının kısıtlandığından dava konusu çevre düzeni planının taşınmazları yönünden iptali gerektiği ileri sürülmüştür.
 
@@ -146,6 +154,8 @@ oluşabilecek nüfus ve yapı yoğunluğunun aşırı ısınmaya sebep olacağı
 Öte yandan davacı tarafından 1/100.000 ölçekli çevre düzeni planında taşınmazların doğal ve ekolojik yapısı korunacak alan kullanımında kalması nedeniyle taşınmazda yapılaşmaya gidilemediği için mülkiyet hakkının ihlal edildiği bu nedenle leke plan niteliğinde olan 1/100.000 ölçekli çevre düzeni planınında parsel bazlı olarak doğal ve ekolojik yapısı korunacak alan fonksiyonunun iptali istenilmiş ise de, parsel bazlı olarak leke planda değişiklik yapılamayacağı açık olmakla birlikte, çevre düzeni planları yapımında sürdürülebilir kalkınma amacına uygun olarak ekolojik ve ekonomik kararlar bir arada değerlendirilerek doğal yapının, ekolojik dengenin ve ekosistemin sürekliliğinin korunması amacıyla arazi kullanım bütünlüğü sağlanarak imar planlarına esas olacak şematik ve grafik dil kullanılarak arazi kullanım kararları ile koruma ve gelişmenin sağlanması ilkeleri esas alındığından, taşınmazın çevre düzeni planındaki kullanımı nedeniyle tasarruf edilememesinden kaynaklı mülkiyet hakkı ihlali durumu taşınmazın çevre düzeni planındaki kullanımının değiştirilmesi için zorunlu ve teknik bir sebep olarak gösterilemez.
 
 ## Danıştay 6. D. 2024/8166 E., 2025/1982 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163418400)
 
 İstanbul İli, Ataşehir İlçesi, ... Mahallesi, ... pafta, ... ada, ... parsel sayılı taşınmaza ilişkin İstanbul Büyükşehir Belediye Meclisinin ... tarihli, ... sayılı ve ... tarihli, ... sayılı kararlarıyla onaylanan 1/5000 ölçekli nazım imar planı değişikliğinin iptali istenilmiştir.
 
@@ -168,6 +178,8 @@ Anayasal güvence altındaki temel hak ve özgürlüklerden olan mülkiyet hakk�
 Davanın yukarıda özetlenen gerekçeyle süre aşımı nedeniyle reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2021/7589 E., 2025/1004 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1162960900)
 
 Ordu ili, Ünye ilçesi, ... Köyünde bulunan 794 sayılı kadastral parselin (kadastro yenileme çalışması sonrasında ... ada, ... parsel) 3194 sayılı İmar Kanununun 18. maddesi ve 2981/3290 sayılı Kanunun Ek 1. maddesi uyarınca düzenleme sınırının belirlenmesine, gereği için karar ve dosyanın İmar ve Şehircilik Müdürlüğüne gönderilmesine karar verilmesine ilişkin ... tarih ve ... sayılı Ünye Belediye Encümeni kararının iptali istenilmiştir.
 
@@ -193,6 +205,8 @@ alınmayan alanının imara uygun olarak teşekkül etmediği tespitleri yapılm
 Yukarıda özetlenen gerekçeyle dava konusu işlemin iptali yolundaki ... İdare Mahkemesinin ... tarih ve E:..., K:...sayılı temyize konu kararının yukarıda belirtilen gerekçeyle ONANMASINA …
 
 ## Danıştay 6. D. 2024/4109 E., 2025/974 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1162666900)
 
 Samsun İli, İlkadım İlçesi, ... Mahallesi, ... ada, ... parsel sayılı davacıların hissedarı olduğu taşınmazın 1/1000 ölçekli koruma amaçlı uygulama imar planında arkeolojik sit alanı olarak belirlenmesine rağmen uzun yıllar kamulaştırılmaması nedeniyle uğranıldığı ileri sürülen zarara karşılık, 1.725.048,03-TL taşınmaz bedelinin koruma amaçlı uygulama imar planının onaylama tarihi olan 06/02/2001 tarihinden itibaren hesaplanacak yasal faiziyle birlikte ödenmesine karar verilmesi istenilmiştir.
 

@@ -95,6 +95,8 @@ Karşı tarafların ihtiyati hacze yönelik itirazının KABULÜ İLE; Konya ...
 
 ## Ankara BAM 22. HD 2026/293 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199028300)
+
 Mahkemece; dosyasının incelenmesinde ihtiyati haciz talebinin ekinde senet aslının veyahut aslı gibidir onaylı örneğinin sunulmadığı, talep dilekçesinde de senet aslının icra dairesinde olduğunun belirtildiği, ancak yapılan incelemede senet aslının icra dairesine sunulmamış olduğunun icra dairesinin 01.09.2025 tarihli tutanağı ile tespit edildiği anlaşılmakla yaklaşık ispat koşullarını içermeyen ihtiyati haciz isteminin reddine karar verilmiş, karara karşı talep eden vekilince istinaf yasa yoluna başvurulmuştur.
 
 …
@@ -105,6 +107,8 @@ Mahkemece; dosyasının incelenmesinde ihtiyati haciz talebinin ekinde senet asl
 
 ## İstanbul BAM 44. HD 2026/166 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191601700)
+
 Dosyanın tetkikinde; ... Bankası A.Ş. ... şubesine ait, 07/10/2025 keşide tarihli, keşide yeri ... olan 520.000-TL bedelli çeke dayalı olarak ihtiyati haciz kararının verildiği görülmekle İİK'nın 258. maddesi gereğince ihtiyati hacze 50. maddeye göre yetkili mahkeme tarafından karar verilmesi mümkün olup kambiyo senetlerine bağlı alacaklar aranacak borçlardan olduğundan (6102 sayılı TTK'nın 755, 796. maddeleri gereğince) götürülecek borçlar hakkında uygulanabilen TBK’nın 89/1 maddesi bu alacaklar hakkında uygulanamayacaktır. Ayrıca ihtiyati hacze konu çekin bankaya ibraz edilmesi sonrasında çekin arkasına karşılıksız kaşesinin vurulmuş olmasının çeki aranacak borç olmaktan çıkararak götürülecek borç haline getirmeyeceği, böyle bir durumda TBK'nın 89/1. maddesi uyarınca alacaklının yerleşim yeri mahkemesinin ihtiyati haciz kararı verilmesi hususunda yetkili hale gelmeyeceği de nazara alınmalıdır. (Emsal ilam: Yargıtay 11.
 Hukuk Dairesinin 2018/2421 esas, 2018/4395 karar sayılı ilamı) Türk Ticaret Kanunu'nun 781/2. maddesine göre, çekte açıklık yoksa muhatabın ticaret unvanı yanında gösterilen yer ödeme yeri sayılmakta olup böyle bir açıklık ve başka bir kayıt da yoksa, çek muhatabın merkezinin bulunduğu yerde ödenir ve düzenlenme yeri gösterilmemiş olan çek, düzenleyenin adı yanında yazılı olan yerde düzenlenmiş sayılır. Bu açıklamalara göre, çekten kaynaklanan borcun alacaklısı, borçlunun yerleşim yerinde, çekin keşide yerinde veya ödeme yerinde ihtiyati haciz talebinde bulunabilecektir. Yukarıda belirtilen açıklamalar ışığında somut olaya bakıldığında; ihtiyati hacze konu çekin keşide/ödeme yeri ile itiraz eden borçlu şirketin yerleşim yerinin .../Muğla olduğu, itiraz eden yönünden taraf olmadığı ... sözleşmesindeki yetki şartının uygulanamayacağı, dolayısıyla ilk derece mahkemesinin yetkisine yönelik itirazın yerinde olduğu anlaşılmıştır. Böylece itiraz eden yönünden yetki itirazının kabul edilmesinde isabetsizlik görülmemiştir. Saptanan hukuksal durum kapsamında;
 HMK'nın 355. maddesi gereğince istinaf sebepleriyle sınırlı olarak yapılan inceleme sonucunda ilk derece mahkemesi kararında usul ve esas yönünden hukuka aykırılık bulunmadığı anlaşılmakla, yapılan inceleme neticesinde ihtiyati haciz talep eden vekilinin istinaf başvurusunun HMK'nın 353/1-b/1. maddesi gereğince esastan reddine karar verilmesi gerektiği kanaat ve …
@@ -114,6 +118,8 @@ HMK'nın 355. maddesi gereğince istinaf sebepleriyle sınırlı olarak yapılan
 Usûl ve yasaya uygun İstanbul 8. Asliye Ticaret Mahkemesi'nin 26/11/2025 tarih ve 2025/3287 D.iş ve 2025/3289K. Sayılı Ek kararına karşı ihtiyati haciz talep eden vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2026/116 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189556400)
 
 …
 
@@ -135,6 +141,8 @@ Diğer borçlular bakımından itiraz edenler vekilinin istinaf başvurusunun HM
 
 ## Sakarya BAM 7. HD 2025/2086 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183450100)
+
 İlk derece mahkemesince; "... Talep eden vekilinin ihtiyati haciz talebinin REDDİNE, ..." şeklinde hüküm kurulmuştur.
 
 …
@@ -146,6 +154,8 @@ Davalı tarafından istinaf başvurusuna karşı cevap dilekçesi verilmemiştir
 Somut uyuşmazlıkta; ihtiyati haciz talep eden tarafın talebe dayanak yaptığı bonoların ödeme tarihlerinin 23.08.2025, 16.08.2025, 09.08.2025, 23.07.2025 ve 11.07.2025 tarihli olduğu, talep tarihi olan 01.07.2025 tarihi itibariyle bonoların ödeme tarihlerinin henüz gelmemiş olduğu, bu nedenle 2004 sayılı yasanın 257/1.maddesindeki “vadesi gelmiş” şartının eldeki istem yönünden bulunmadığı; vadesi gelmemiş borçtan dolayı ise 257/2. maddesindeki şartların bulunmasının gerektiği, talep eden tarafından borçlunun taahhütlerinden kurtulmak maksadıyla mallarını gizlemeye, kaçırmaya veya kendisi kaçmaya hazırlandığı yahut bu maksatla alacaklının haklarını ihlal eden hileli işlemlerde bulunduğuna dair bir delil de sunulmadığından mahkemece ihtiyati haciz talebinin reddine karar verilmesi isabetlidir.
 
 ## İstanbul BAM 14. HD 2025/2036 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185038700)
 
 İlk Derece Mahkemesince ihtiyati haciz talebinin değerlendirildiği 07.10.2025 tarihli kararında; "...İstemin niteliğine göre, duruşma yapılmasına gerek görülmeksizin dilekçeye ekli olarak sunulan yukarıda nitelikleri belirtilen çek ve mahiyetindeki diğer belgeler ve evrak kapsamına göre, çekin ...'a keşide edildiği, çek ... tarafından imzalandığından, davalı ... Ambalaj Anonim Şirketi hakkında talep edilen ihtiyati haciz talebinin reddine, ... ... için ise ihtiyati haciz için aranan İİK'nin 257. maddesindeki yasal koşulların gerçekleştiği..." gerekçesiyle, ihtiyati haciz talebinin kısmen kabulü ile ...
 
@@ -161,6 +171,8 @@ Buna göre, alacağın çekten kaynaklanması nedeniyle teminat alınması gerek
 
 ## İstanbul BAM 13. HD 2025/1850 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177412300)
+
 İİK’nın 258. maddesinde ise ihtiyati hacze 50. maddeye göre yetkili mahkeme tarafından karar verileceği belirtilmiş, aynı Kanunun 50. maddesinde ise ihtiyati hacizde yetkili mahkemenin belirlenmesi hususunda HMK’nın yetkiye ilişkin hükümlerine atıfta bulunulmuştur. Bu durumda, çekten kaynaklanan borcun alacaklısı borçlunun yerleşim yerinde, birden fazla borçlu bulunması halinde borçlulardan birinin yerleşim yeri ,çekin keşide yeri veya ödeme yerinde ihtiyati haciz talebinde bulunabilir. Ancak, muhatap bankaya ibraz edilen ve karşılıksız kalan çeke dayalı borç, bu şekilde aranması tüketildikten sonra götürülecek borç niteliği kazanır ve HMK’nın 10. maddesi gereğince ifa yeri olarak 6098 sayılı TBK’nın 89. maddesinde belirtilen alacaklının yerleşim yeri mahkemesi de ihtiyati haciz talebinde yetkili mahkeme haline gelir. (Emsal: Yargıtay 11. HD 2016/12815 Esas 2016/9299 Karar) Somut olaya dönüldüğünde; talep dayanağı 30/07/2025 Keşide Tarihli, ... Seri Numaralı, 2 000.000,00 TL Bedelli çekin, ... Turhal/Tokat şubesi nezdindeki hesaptan keşide edildiği, çekin süresi içinde .../ Beylikdüzü Şubesine ibraz edildiği, ihtiyati haciz talep eden alacaklı ...'ın yerleşim yeri adresinin;
 Beylikdüzü/İstanbul olduğu, aleyhine ihtiyati haciz talep edilen borçlulardan lehtar ...'un adresi Küçükçekmece/ İstanbul olduğu, diğer borçlu keşideci ...'nın adresinin ise Turhal/ Tokat olduğu, talep dilekçesinde ayrıca her iki borçlunun 2. Adresi olarak Beşiktaş/İstanbul adresinin gösterildiği, uyap sisteminden borçluların mernis adresleri sorgulandığında ilk yazılan adreslerin mernis adresleri olduğu, her iki borçlununda Beşiktaş/ İstanbul adresinin mernis adresleri olmadığından bu 2. yazılan adresin borçluların yerleşim yeri adresleri olmadığının tespit edildiği, buna göre ne alacaklının yerleşim yeri, ne borçluların yerleşim yerleri, ne keşide yeri ne de ödeme yerinin İstanbul Asliye Ticaret Mahkemeleri'nin yetki sınırları dahilinde bulunmadıkları, mahkemece bu gerekçelerle yetki itirazının kabulüne karar verilmesi gerekirken reddine karar verilmesi isabetsiz olmuş, bu yöndeki istinaf sebebi haklı bulunmuştur.
 
@@ -169,6 +181,8 @@ Beylikdüzü/İstanbul olduğu, aleyhine ihtiyati haciz talep edilen borçlulard
 İhtiyati hacze itiraz eden ...'nın istinaf başvurusunun KABULÜ ile; İstanbul 4. Asliye Ticaret Mahkemesi'nin 09/09/2025 tarih ve 2025/459 D.İş Esas - 2025/464 Karar sayılı ek kararının HMK'nın 353/1-b2 maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 16. HD 2025/1588 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187050100)
 
 Dairemiz önüne gelen uyuşmazlık ise; ihtiyati hacize itirazın kısmen kabul edilerek karşı taraflardan ... ... ve ... Oto. Lastik ve Yedek Parça Tic. Ve San. Ltd. Şti. yönünden ihtiyati haczin kaldırılmasına ilişkin 01/08/2025 tarihli Ek Kararın istinaf incelemesine yöneliktir.İhtiyati haciz talep eden tarafından her ne kadar ... Oto. Lastik ve Yedek Parça Tic. Ve San. Ltd. Şti. Tarafından ileri sürülen yetki itirazının usulüne uygun olmadığı belirtilmiş ise de; İtiraz beyanlarında açıkça "muhatap banka şubesinin Kayseri olduğu, çekin keşide yerinin Kayseri olduğu, yerleşim yeri ile ticaret sicil adreslerinin Kayseri olduğu" şeklinde tek bir yerleşim yeri ifade edilmek ve itiraz iradesi kesin şekilde gösterilmek suretiyle itirazda bulunulduğu görülmekle yetki itirazının usulüne uygun şekilde ileri sürdüğünün kabulü gerekir.Somut uyuşmazlıkta; karşı taraflardan ... ... ve ... Oto. Lastik ve Yedek Parça Tic. Ve San. Ltd. Şti.'nin ihtiyati haciz kararına itirazlarının süresinde olduğu, talep konusu çekte keşidecinin ... ... ve lehtar ciranta ... Oto. Lastik ve Yedek Parça Tic. Ve San. Ltd. Şti. adreslerinin Kayseri olduğu, muhattap bankanın ...
 Bankası Yeni Sanayi Sitesi Kayseri Şubesi olduğu, itiraz edenlerin borçlu ve/veya kefil sıfatıyla faktoring sözleşmesinde taraf olarak yer almadıklarından sözleşmedeki yetki şartının itiraz edenler yönünden uygulanamayacağı, karşılıksız çıkan çek alacağının götürülecek borç haline geldiğini kabul etme imkanı bulunmadığı, mahkemece yetki itirazının kabul edilerek ihtiyati haciz kararının itiraz edenler yönünden kaldırılmasına dair 01/08/2025 tarihli Ek Kararının yerinde olduğu anlaşılmakla, ihtiyati haciz talep eden vekilinin istinaf isteminin HMK 353/1.b.1 maddesi gereğince esastan reddi gerekmiştir.
@@ -188,6 +202,8 @@ Bankası Yeni Sanayi Sitesi Kayseri Şubesi olduğu, itiraz edenlerin borçlu ve
 1-....... Mahkemesi'nin ....... Değişik iş sayılı dosyasında verilen ....... tarihli ara karara karşı aleyhine ihtiyati haciz talep edilenler vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2025/1533 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174793300)
 
 Davacı vekili, dava dilekçesinde özetle; konkordato başvurusunda bulunduğu Gebze Asliye Ticaret Mahkemesinin 2018/718-E. sayılı dosyasından 14.09.2018 tarihinden başlamak üzere üç ay süre ile geçici mühlet kararı verildiğini, geçici mühlet kararının 14.12.2018 tarihinden itibaren iki ay süre ile uzatıldığını, 11.02.2019 tarihli duruşmada ise bir yıllık kesin mühlet kararı verildiğini; geçici ve kesin süreler kapsamında mahkemece verilen ihtiyati tedbir ve İİK yasaklamalara rağmen davalının hesaptan hukuka aykırı olarak rızası olmadan, komiser onayı bulunmadan faiz, masraf tahsilatı ve sair açıklamalar ile kesintiler yapıldığını, müşteri çeklerinin davalı tarafından tahsil edilmesinin ardından hukuka aykırı kesintiler yapılması üzerine İstanbul 26. İcra Müdürlüğünün ...
 

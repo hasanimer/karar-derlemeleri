@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2022/9429 E., 2025/2238 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160855700)
+
 Denizli ili, Pamukkale ilçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmaz üzerinde ruhsata ve projesine aykırı yapı yapıldığının tespit edildiğinden bahisle, 3194 sayılı İmar Kanunu'nun 32. maddesi uyarınca işlem tesis edilmesine ve aynı Kanunun 42. maddesinin 2. fıkrasının (a) ve (ç) bentleri uyarınca toplam 268.405,37-TL idari para cezası verilmesine ilişkin ... tarih ve ... sayılı Pamukkale Belediye Encümeni kararının ve bu kararın dayanağı ... tarih ve ... sayılı yapı tatil tutanağının iptali istenilmiştir.
 
 …
@@ -48,6 +50,8 @@ Kararın; yapı tatil tutanağına ve 3194 sayılı İmar Kanunun 32. maddesi uy
 
 ## Danıştay 6. D. 2022/7825 E., 2025/2237 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160852400)
+
 Denizli ili, Pamukkale ilçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmaz üzerinde ruhsata ve projesine aykırı yapı yapıldığının tespit edildiğinden bahisle, 3194 sayılı İmar Kanunu'nun 32. maddesi uyarınca işlem tesis edilmesine ve aynı Kanunun 42. maddesinin 2. fıkrasının (a) ve (ç) bentleri uyarınca toplam 268.405,37-TL idari para cezası verilmesine ilişkin ... tarih ve ... sayılı Pamukkale Belediye Encümeni kararının ve bu kararın dayanağı ... tarih ve ... sayılı yapı tatil tutanağının iptali istenilmiştir.
 
 …
@@ -69,6 +73,8 @@ Kararın; para cezasına ilişkin kısmının yukarıda belirtilen gerekçe ile 
 
 ## Danıştay 6. D. 2022/3506 E., 2025/2079 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160855300)
+
 Van ili, Edremit ilçesi, ... Mahallesi, ... pafta, ... ada, ... parsel sayılı taşınmaz üzerinde bulunan yapının imar mevzuatına aykırı yapılması ve inşaatın devam etmesi nedeniyle yapının denetiminden sorumlu olan davacı şirkete, 3194 sayılı İmar Kanununun 42. maddesi uyarınca 1.218.003,01-TL idari para cezası verilmesine ilişkin ... tarih ve ... sayılı Edremit Belediye Encümeni kararının iptali istenilmiştir.
 
 …
@@ -88,6 +94,8 @@ MADDİ OLAY : Van ili, Edremit ilçesi, ... Mahallesi, ... pafta, ... ada, ... p
 kararının yukarıda belirtilen gerekçeyle ONANMASINA …
 
 ## Danıştay 6. D. 2022/6250 E., 2025/2069 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161454800)
 
 Aydın İli, Didim İlçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmazda ruhsatsız olarak inşai faaliyetlerde bulunulduğundan bahisle 3194 sayılı İmar Kanunu'nun 42. maddesi uyarınca yapı müteahhidi sıfatıyla davacıya 798.610,22-TL idari para cezası verilmesine ilişkin Didim Belediye Encümeninin ... tarihli, ... sayılı kararının iptali istenilmiştir.
 
@@ -110,6 +118,8 @@ Bu itibarla, Bölge İdare Mahkemesince, davalı idarenin iddiaları doğrultusu
 Mahkeme kararının davanın kısmen reddine ilişkin kısmına yönelik olarak yapılan istinaf başvurusunun kabulü ile anılan kararının belirtilen kısmının kaldırılarak yukarıda özetlenen gerekçeyle dava konusu işlemin iptali yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2024/1988 E., 2025/1956 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152324500)
 
 Tekirdağ ili, Merkez, ... Köyü, ... parsel sayılı taşınmaz üzerinde bulunan yapının ruhsatsız yapıldığından bahisle, 3194 sayılı İmar Kanununun 32. maddesi uyarınca yıktırılmasına ilişkin ... tarih ve ... sayılı Tekirdağ İl Encümeni kararının iptali istenilmiştir.
 
@@ -136,6 +146,8 @@ Yukarıda özetlenen gerekçeyle davanın reddine ilişkin temyize konu ... İda
 
 ## Danıştay 6. D. 2022/6690 E., 2025/1951 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1149158600)
+
 1/5000 ölçekli nazım imar planında 1. derece doğal sit alanında kalan Bursa ili, Osmangazi ilçesi, ... Mahallesi, ... ada, ...-... parsel sayılı taşınmazlar üzerinde ruhsatsız yapı yapıldığının tespit edildiğinden bahisle, 3194 sayılı İmar Kanunu'nun 32. maddesi uyarınca yapının belediye tarafından yıktırılmasına ve yıkım masraflarının yapı sahibinden alınmasına ve aynı Kanunun 42. maddesinin 2. fıkrasının (a) ve (ç) bentleri uyarınca toplam 1.683.411,00-TL idari para cezası verilmesine ilişkin ... tarih ve ... sayılı Osmangazi Belediye Encümeni kararının para cezası verilmesine ilişkin kısmının ve bu kararın dayanağı … tarih ve … sayılı yapı tatil tutanağının iptali istenilmiştir.
 
 …
@@ -161,6 +173,8 @@ Kararın, yapı tatil tutanağına ilişkin kısmının BOZULMASINA …
 
 ## Danıştay 4. D. 2023/12283 E., 2025/1423 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159617000)
+
 Uşak ili, ... Mahallesi, ... Meydanı, No:... adresinde yer alan işyeri için "...." faaliyet konulu işyeri açma ve çalışma ruhsatı düzenlenmesi istemli ... tarihli ve ... sayılı başvurunun zımnen reddine ilişkin işlemin iptali istenilmiştir.
 
 …
@@ -185,6 +199,8 @@ Temyiz isteminin reddi gerektiği savunulmuştur.
 Temyize konu ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 4. D. 2024/2292 E., 2025/1402 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159720100)
 
 Davacı şirket tarafından, Burdur ili, Bucak ilçesi, ... Mahallesi ... Bulvarı No:... adresinde faaliyet gösteren akaryakıt istasyonunun işyeri açma ve çalışma ruhsatının iptal edilerek mühürlenmesi istemiyle yapmış olduğu başvurunun reddine ilişkin ... tarih ve E:... sayılı işlemin iptali istenilmiştir.
 

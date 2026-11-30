@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 16. HD 2025/1458 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177996700)
+
 MAHKEME KARARI: İstanbul 16. Asliye Ticaret Mahkemesi 27/05/2025 tarihli 2024/521 E. - 2025/418K. sayılı kararıyla; "...Yargılama devam ederken davanın açıldığı 04.09.2024 tarihinden sonra, İstanbul 11. İcra Hukuk Mahkemesinin 2024/461 esas ve 2024/675 karar sayılı kesin kararı ile 05.12.2024 tarihinde, takip dayanağı senedin vade kısmında 12.11.2024 yazılı bulunan tarihteki "4" rakamının üzeri çizilerek yanına "3'' rakamının yazılmak sureti ile vade tarihinin 12/11/2023 tarihine getirildiği bu düzeltmede keşideci imza veya parafının bulunmadığı bu nedenle düzeltmeden önceden vade tarihi olan 12/11/2024 tarihinin dikkate alınması gerektiği, senedin metin kısmında ise vade tarihi olarak 12/11/2023 tarihinin yazılı olduğu, bu durumda senette 12/11/2024 ve 12/11/2023 olmak üzere iki vade tarihi bulunduğu bu haliyle, takibe dayanak teşkil eden söz konusu belgede çift vade bulunduğundan, senet bono niteliğinde bulunmadığından İİK 170/a maddesi uyarınca İstanbul 2.
 İcra Müdürlüğünün ... esas sayılı takip dosyasından icra takibinin davacılar yönünden iptaline dair karar verildiği, anılan karar ile davaya konu senedin kambiyo vasfının bulunmadığının tespiti ile eldeki davaya konu takibin de iptaline kesin olarak karar verildiği, davacının mahkememiz dosyasındaki taleplerine yönelik uyuşmazlığın bu karar ile çözülmüş olduğu, takibin iptal edildiği anlaşılmakla konusuz kalan davanın esası hakkında karar tesisine yer olmadığına, davacılar dava açmakta haklı olduğundan yargılama gideri ve vekalet ücretinin davalıdan tahsiline, taraflar arasında hukuki ilişki bulunduğuna yönelik davalı savunmaları bulunduğu görülmekle davalının takipte kötüniyetli olduğu ispat edilemediğinden şartları oluşmayan kötü niyet tazminatı talebinin reddine dair aşağıdaki şekilde karar vermek gerekmiştir.
 
@@ -31,6 +33,8 @@ MAHKEME KARARI: İstanbul 16. Asliye Ticaret Mahkemesi 27/05/2025 tarihli 2024/5
 1-6100 sayılı HMK.'nın 353/1-b-1 maddesi gereğince davalı vekilinin yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2025/1173 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173703900)
 
 İlk Derece Mahkemesi kararı ile; Takibe konu senetteki imzanın davacıya ait olması ve İstanbul 12. İcra Hukuk Mahkemesi'nin 2019/390 E.
 
@@ -53,6 +57,8 @@ Davacı vekilinin istinaf isteminin KABULÜ ile;2- İstanbul 19. Asliye Ticaret 
 
 ## İstanbul BAM 44. HD 2025/965 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159628800)
+
 Gerekçe ve Sonuç: HMK'nın 355. Maddesi gereği, kamu düzenine aykırılık teşkil eden hususlar hariç tutularak, istinaf neden ve gerekçeleri ile sınırlı olmak üzere yapılan incelemede; Dava, takibe konu senetlerdeki imzanın davacının murisine ait olmadığından bahisle menfi tespit istemine ilişkindir. İstanbul ... İcra Dairesi'nin ... sayılı dosyasında ; davalı tarafından senet borçlusunun mirasçıları olan davacı ve diğer mirasçı aleyhine icra takibi başlatıldığı, 92.579,78 TL asıl alacak, 6.514,29 TL işlemiş faiz, 126,65 TL protesto gider ve 277,74 TL komisyon alacağı olmak üzere toplam 99.498,46 TL alacağının tahsili için kambiyo senetlerine özgü takibe geçildiği, takibin dayanağının; davacının murisi ...'in keşideci, ... A.Ş. İstanbul Şubesinin lehtar olduğu 03/03/2017 düzenlenme, 15/06/2017 vade tarihli, 86.309 TL bedelli senet ve 05/04/2017 düzenlenme ve 15/07/2017 vade tarihli 85.130 TL bedelli senetler olduğu görülmüştür. İstanbul Adli Tıp Kurumu Fizik İhtisas Kurulu'nun 07.02.2022 tarihli raporunda;
 "...İnceleme konusu senetlerde atılı basit tersimli borçlu imzaları ile ...'in mukayese imzaları arasında; tersim biçimi, işleklik derecesi, alışkanlıklar, istif, eğim, doğrultu, seyir, hız ve baskı derecesi bakımından farklılıklar saptandığından, söz konusu imzaların mevcut mukayese imzalarına kıyasla kuvvetle muhtemel ...'in eli ürünü olmadığı " belirtilmiştir. Mahkemece takip dayanağı senetlerdeki keşideci imzasının davacının murisine ait olmadığının tespiti gerekçesi ile davanın kabulüne, imza incelemesi teknik bir inceleme olmakla kötü niyet tazminat talebinin ise reddine karar verilmiş davacı vekili kötüniyet tazminatı talebinin reddi kararına karşı istinaf talep etmiştir. 2004 Sayılı İcra ve İflas Kanunu'nun 72. maddesi uyarınca menfi tespit davası açan borçlunun tazminat isteme hakkı vardır. Anılan maddenin 5. fıkrası aynen; “Dava borçlu lehine hükme bağlanırsa derhal takip durur. İlamın kesinleşmesi üzerine münderecatına göre ve ayrıca hükme hacet kalmadan icra kısmen veya tamamen eski hale iade edilir.
 Borçluyu menfi tespit davası açmaya zorlayan takibin haksız ve kötü niyetli olduğu anlaşılırsa, talebi üzerine, borçlunun dava sebebi ile uğradığı zararın da alacaklıdan tahsiline karar verilir. Takdir edilecek zarar, haksızlığı anlaşılan takip konusu alacağın yüzde yirmisinden aşağı olamaz.” hükmünü içermektedir.Madde metninden de açıkça anlaşıldığı üzere menfi tespit davası açmak zorunda bırakılan borçlunun tazminat talep edebilmesi için gerekli koşullar; bu yönde bir talep olması, borçluya karşı icra takibi yapılmış bulunması ile takibin haksız ve kötüniyetli olmasıdır.
@@ -62,6 +68,8 @@ Davacı vekilinin istinaf başvurusunun kabulü ile HMK 353/1-b-2 maddesi gereğ
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Davacı vekilinin istinaf isteminin KISMEN KABULÜ ile, 2- İstanbul 16. Asliye Ticaret Mahkemesinin 15/11/2022 tarih, 2018/415 E., 2022/689 K. Sayılı kararının 6100 Sayılı HMK'nın 353/1-b-2. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 44. HD 2025/774 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1154321400)
 
 İLK DERECE MAHKEMESİ KARARI: İlk Derece Mahkemesin kararıyla; "Davaya konu edilen kambiyo senetlerinin, davacının işletmeciliğini yaptığı ... adlı işletmenin ticari faaliyetleri nedeniyle verildiği konusunda taraflar arasında bir ihtilaf bulunmamaktadır. Dava dışı ..., Trabzon ...
 
@@ -74,6 +82,8 @@ Tüm bu nedenlerle davacının istinaf başvurusunun 6100 sayılı HMK 353/1-b/2
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Davacının istinaf isteminin KABULÜ ile, 2- İSTANBUL 3. ASLİYE TİCARET MAHKEMESİnin 04/10/2022 tarih, 2022/253 E., 2022/658 K. Sayılı kararının 6100 Sayılı HMK'nın 353/1-b-2. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 44. HD 2025/548 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1137510300)
 
 …
 
@@ -93,6 +103,8 @@ HÜKÜM:Gerekçesi yukarıda açıklandığı üzere;1-Usûl ve yasaya uygun İs
 Konya .. İcra Müdürlüğü'nün .... Esas sayılı dosyasında takibe konulan senette senet metni içerisinde vade tarihinin yazı ile yirmi sekiz mart ikibinyirmi yazıldığı, senedin üst kısmında ise ödeme günü olarak 28.04.2020 yazıldığı, senette çift vade bulunduğundan TTK’nın 778. maddesinin atfıyla uygulanması gereken aynı Kanunun 703. maddesinin 2. fıkrasına göre senedin batıl olduğu, bu senede dayalı kambiyo senetlerine mahsus haciz yolu ile takip yapılamayacağından davanın kabulüne karar verilmesi gerekirken davanın reddine karar verilmesi usul ve yasaya uygun bulunmadığından davacının istinaf başvuru talebinin kabulü ile ilk derece mahkemesi kararının kaldırılmasına, HMK'nın 353/1.b.2. maddesi gereğince davanın kabulü ile; davacının Konya .. İcra Müdürlüğü'nün .... Esas sayılı dosyasında yapılan takipten dolayı davalıya borçlu olmadığının tespitine ve takibin iptaline, davacının davalının kötüniyetli takip yaptığını ispat edemediğinden davacının kötüniyet tazminatı talebinin reddine şeklinde yeniden karar verilmesi gerektiği sonuç ve kanaatiyle aşağıdaki şekilde hüküm kurulmuştur.
 
 ## İstanbul BAM 16. HD 2024/1922 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1099557900)
 
 G E R E K Ç E:Dava; ... sayılı kambiyo senetlerine dayalı takip nedeniyle borçlu olmadığının tespiti ve kötü niyet tazminatına ilişkindir.Mahkemece davanın kabulüne, kötüniyet tazminatı talebinin reddine karar verilmiş, karara karşı davalı vekili tarafından istinaf yargı yoluna başvurulmuştur.İstinaf incelemesi, HMK'nın 355. maddesi gereğince, ileri sürülen istinaf başvuru nedenleri ve kamu düzeni yönüyle sınırlı olarak yapılmıştır.Davalı vekilinin istinaf taleplerinin incelenmesinde, ... Bankası A.Ş. tarafından gerek işbu dosyaya, gerekse Cumhuriyet Başsavcılığınca yürütülen ceza soruşturması dosyasına gönderilen müzekkere cevapları ile davaya konu çeklerin bankalarında işlem görmediğinin ve arkalarındaki şerhlerin bankalarınca yazılmadığının bildirildiği anlaşılmıştır. Süresinde bankaya ibraz edilmeyen dava konusu çeklerle ilgili davalının davacıya müracaat hakkını kaybettiği ve kambiyo senedine mahsus icra takibi yapamayacağından, davacının ıslah talebinin de usulüne uygun olduğu anlaşılmakla, Mahkemece ıslah talebine uygun olarak davanın kabulüne karar verilmesi yerindedir. Tüm bu nedenlerle; davalı vekilinin istinaf talebinin reddine karar verilmiştir.
 
@@ -114,6 +126,8 @@ Haksız ihtiyati haciz nedeniyle manevi tazminata hükmedilebilmesi için daval�
 
 ## İstanbul BAM 16. HD 2024/1662 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1077546500)
+
 G E R E K Ç E:Dava, imza inkarına dayanılarak, icra takibinden sonra açılan menfi tespit davasıdır. Mahkemece davanın kabulüne, %20 kötüniyet tazminatının davalıdan alınarak davacıya verilmesine karar verilmiş, karara karşı davalı vekili tarafından istinaf kanun yoluna başvurulmuştur.İstinaf incelemesi, HMK'nın 355. maddesi gereğince, ileri sürülen istinaf başvuru nedenleri ve kamu düzeni yönüyle sınırlı olarak yapılmıştır.Davaya konu icra takibi, imzası davacı şirket yetkilisine ait olmadığı bilirkişi raporları ile tespit edilen çeke dayanılarak başlatılan kambiyo senetlerine mahsus icra takibi olup, davacı şirketin bu çekten dolayı davalı ile kambiyo ilişkisinin bulunmadığı ve çekten kaynaklanan bir borcu olmadığının kabulüne dair mahkeme kararında bir isabetsizlik bulunmamaktadır.
 Davalı vekili istinaf dilekçesinde; davacı ile davalı arasındaki ticari ilişki nedeniyle davacının davalı tarafa borçlu olduğu, imzanın sahte olmasının davacıyı bu borçtan kurtarmayacağı gerekçesiyle de istinaf talebinde bulunmuşsa da, açılan dava ve Mahkemece verilen karar yalnızca takibe konu çekle ilgili olup, davalının varsa alacağını ilamsız icra takibi yolu ile davacı şirketten tahsil etmesine engel teşkil etmeyecektir.
 Davalı vekilinin kötüniyet tazminatıyla ilgili istinaf taleplerinin incelenmesinde ise; alınan bilirkişi raporunda da belirtildiği gibi, davaya konu çek üzerindeki keşideci imzasının davacı şirket yetkilisine ait olmadığının tespit edildiği, dava konusu çekte davalının lehtar, davacının ise keşideci oldukları, davalı ile davacının doğrudan ilişki içinde olması ve taraflar arasında yüzyüzelik bulunması nedeniyle davalının, davacının imzasının adı geçen şirket yetkilisine ait olup olmadığını bilebilecek durumda olduğu, çekteki imzanın davacı şirket yetkisinin eli ürünü olduğunu kontrol etmeden ya da imzanın huzurunda atılmasını sağlamadan, bu çeke dayalı olarak başlatılan takipte, davalının ağır kusurlu kabul edilmesinde ve tazminat ile sorumlu tutulmasında hukuka aykırılık bulunmadığı kanaatine varılmakla, davalı vekilinin kötüniyet tazminatıyla ilgili istinaf talebinin de reddine karar vermek gerekmiştir.
@@ -121,6 +135,8 @@ Davalı vekilinin kötüniyet tazminatıyla ilgili istinaf taleplerinin incelenm
 H Ü K Ü M: Yukarıda açıklanan gerekçe ile: 1-6100 sayılı HMK.'nın 353/1-b-1 maddesi gereğince davalı vekilinin yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2024/1017 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1037082100)
 
 İlk Derece Mahkemesi Kararı: Mahkemece; "DAVANIN KABULÜ İLE; İstanbul ... İcra Müdürlüğünün ...
 
@@ -134,6 +150,8 @@ Sonuç olarak , menfi tespit talebinin kabulünde, ve kötü niyet tazminatı ta
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Usûl ve yasaya uygun İstanbul 9. Asliye Ticaret Mahkemesi'nin 08/07/2021 tarih ve 2019/643 E., 2021/518 K. sayılı kararına karşı taraf vekilleri tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## İzmir BAM 20. HD 2024/857 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1031691600)
 
 Davalı vekili cevap dilekçesinde özetle; davacının ödeme yaptığı iddiası ile sunmuş olduğu dekontların hiçbirinde müvekkilinin isminin olmadığını ve ödemelerin müvekkili şirkete yapılmadığını, ... isimli kişinin şirketiyle alakası olmadığını, şirketin müdürünün ... olduğunu, davacını ödeme yaptığını iddia ettiği 3.
 
@@ -154,6 +172,8 @@ Dosya kapsamı, mevcut delil durumu ve ileri sürülen istinaf sebepleri dikkate
 Taraf vekillerinin İzmir 3. Asliye Ticaret Mahkemesi'nin 2020/604 Esas - 2021/684 Karar sayılı kararına yönelik istinaf itirazlarının HMK’nın 353/1-b.1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2023/1485 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/940412400)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, davacıların davaya konu bonoları ödediklerini ispat edemedikleri, dosyaya sunulan PTT ödeme belgelerinde de bonolara ilişkin yapılan ödemeler olduğu hususunda her hangi bir açıklamanın bulunmadığı, kayıtların da süre itibariyle silinmiş olması sebebiyle PTT'den celp edilemediği, davalının ödeme iddiasını kabul etmediği, davacıların yemin deliline de dayanmadıkları ve iddialarını ispatlayamadıkları gerekçesiyle, davanın reddine karar verilmiştir.
 

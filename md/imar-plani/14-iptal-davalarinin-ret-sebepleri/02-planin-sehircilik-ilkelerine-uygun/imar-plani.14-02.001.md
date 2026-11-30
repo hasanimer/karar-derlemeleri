@@ -47,6 +47,8 @@ Bu itibarla yukarıda yapılan değerlendirmeler ışığında dava konusu imar 
 
 ## Danıştay 6. D. 2023/9091 E., 2025/5483 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202450500)
+
 Dava konusu imar planları ile semt spor alanı kullanım kararının kaldırılarak gelişme konut alanı fonksiyonunun getirildiği, böylece sosyal ve teknik altyapı dengesinin bozulduğu, yapı yoğunluğu artmasına karşın yakın çevresinde sosyal, kültürel, teknik alt yapı kullanım kararları planlanmadığı, sosyal ve teknik altyapı dengesini, altyapı ve ulaşım sistemini bozacak nitelikte, kamu yararı gözetilmeden, teknik ve nesnel gerekçelere dayandırılmadan, alanda nüfus ve yapı yoğunluğunu artıracak şekilde yapılan imar planı değişikliklerinin şehircilik ilkelerine, planlama esaslarına, kamu yararına ve mevzuat hükümlerine uygun olmadığı, bu nedenle davaya konu işlemin iptaline karar verilmesi gerektiği ileri sürülmektedir.
 
 …
@@ -59,6 +61,8 @@ Yukarıda özetine yer verilen bilirkişi raporunda uyuşmazlık konusu imar pla
 çevrili olan dava konusu parsele getirilen çevresindeki konut alanları ile aynı yapı yoğunluğuna sahip gelişme konut alanı fonksiyonu getirilmesinin çevresiyle uyumlu olduğu, toplam 19.522,24 m2 olan alanın 8.960,81 metrekaresinin gelişme konut alanı olarak planlandığı, uyuşmazlık konusu plan değişiklikleriyle taşınmazlarda önerilen konut alanında yaşayacak nüfusun ihtiyacı olan yeşil alanın ayrıldığı, taşınmazın yaklaşık %53,05'lik kısmının park alanı, açık spor tesis alanı ve yol (sosyal donatı alanı) olarak ayrıldığı, çevre ve imar bütünlüğünün bozulmadığı, dava konusu imar planı değişikliklerinde önerilen 10 metre genişliğindeki yolun taşınmazın çevresi ile bağlantısını sağlayacağı, bu bakımdan şehircilik ilkelerine uygun olduğu sonucuna ulaşılmıştır.
 
 ## Danıştay 6. D. 2024/5563 E., 2025/5232 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202495100)
 
 …
 
@@ -90,6 +94,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 8. D. 2020/5575 E., 2025/4454 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1166490300)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; dava konusu, Samsun ili, Canik ilçesi, ... Korusunda yer alan ormanlık alanda yapılan ve Orman Genel Müdürlüğü Odun Dışı Ürün ve Hizmetler Daire Başkanlığınca ... tarihinde onaylanan ... Korusu ... Tipi Mesire Yeri Gelişim ve Yönetim Planının, inşası devam etmekte olan Kır Lokantasına ilişkin kısmı yönünden; dava konusu planda 250 m2 taban alanıyla planlanmış olan Kır Lokantasının; yaklaşık 370 m2 taban alanına oturtulduğu, dolayısıyla; Mesire Yerleri Uygulama tebliğinde önerilen azami 250 m2 taban alanı şartını taşımadığı ve bu haliyle önerilen Kır Lokantası inşaatının da dava konusu plana, Mesire Yerleri Uygulama Tebliğine ve Mesire Alanları Yönetmeliğine aykırı olduğu anlaşıldığından uyuşmazlık konusu ... Korusu ... Tipi Mesire Yeri Gelişim ve Yönetim Planının bu kısmında hukuka uygunluk görülmediği gerekçesiyle bu kısım yönünden dava konusu işlemin iptaline, davanın, ... Korusu ...
@@ -114,6 +120,8 @@ ve inşaat alanı bağlamında dava konusu plana, Mesire Yerleri Uygulama Tebli�
 
 ## Danıştay 6. D. 2022/523 E., 2025/4148 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202955500)
+
 …
 
 ...
@@ -134,6 +142,8 @@ yaşayan kişi sayısının azalacağı, bu durumun şehircilik ilkelerine, plan
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:...
 
 ## Danıştay 6. D. 2024/5253 E., 2025/4078 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188070600)
 
 …
 
@@ -165,6 +175,8 @@ Davanın yukarıda özetlenen gerekçeyle reddi yolundaki Mahkeme kararına yön
 
 ## Danıştay 6. D. 2022/1175 E., 2025/3767 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188033200)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:..., K:...sayılı kararda; mahallinde yaptırılan keşif ve bilirkişi incelemesi üzerine düzenlenen rapor ile dosyada bulunan bilgi ve belgelerin birlikte incelenmesi sonucunda, dava konusu taşınmaz ve komşuluğundaki parsellerin fiili yapılaşma ve kullanımları ile dava konusu plandaki ilk öğretim tesis alanı kararı arasında uyumsuzluk olduğu, ilgili İlçe Milli Eğitim Müdürlüğünün kamulaştırmaya gerek olmadığı yönünde görüşü bulunduğu, kamulaştırılma maliyetleri, parsellerdeki mevcut apartmanların yıkılmasıyla kullanıcı ve maliklerin yaşam ve iş etkinliklerine yapılacak müdahaleler, taşınmaz ile okul arasındaki sokağın kaldırılmasının bölgenin yaya ve taşıt ulaşımı üzerinde olumsuz etkiler doğuracağı, bu nedenle alana getirilen ilk öğretim alanı fonksiyonun, şehircilik ilkeleri, planlama esasları ve kamu yararına uygun olmadığı, söz konusu taşınmazın, plan tadilatı yapılarak ilk öğretim tesis alanından çıkarılması istemiyle yapılan başvurunun zımnen reddine ilişkin işlemde hukuka uyarlık bulunmadığı sonucuna ulaşılmıştır.
@@ -182,6 +194,8 @@ standartlarının sağlanamamış olması ve mevcut ... İlköğretim Okuluna ai
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi... İdari Dava Dairesinin... tarih ve E:...
 
 ## Danıştay 6. D. 2024/5676 E., 2025/2708 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186205800)
 
 …
 

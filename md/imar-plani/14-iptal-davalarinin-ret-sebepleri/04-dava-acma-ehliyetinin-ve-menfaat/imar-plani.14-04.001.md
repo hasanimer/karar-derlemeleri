@@ -55,6 +55,8 @@ Yukarıda özetlenen gerekçeyle davanın ehliyet nedeniyle reddine ilişkin Mah
 
 ## Danıştay 8. D. 2020/1567 E., 2025/7877 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191796100)
+
 Usule ilişkin olarak, davanın ehliyet yokluğu ve süre aşımı yönünden reddi gerektiği; esasa ilişkin olarak ise; baz istasyonlarının kurulması sürecinde istasyonun kurulmak istendiği yer için etraftaki okul, park, bahçe, hastane gibi özellikli alanların da dikkate alındığı, gerekli güvenlik mesafelerini tespit eden planlara yönelik kroki ve diğer bilgilerin güvenlik sertifikası alınmadan önce Bilgi Teknolojileri ve İletişim Kurumu'na gönderildiği, güvenlik mesafesi uygun ise Kurum'un güvenlik sertifikası verdiği, 5393 sayılı Kanun’un 15. maddesi ile Elektronik Haberleşme İstasyonlarına Yer Seçim Belgesinin Verilmesi ve Ücretlerinin Belirlenmesine İlişkin Yönetmelik ve Planlı Alanlar İmar Yönetmeliği’nin 62. maddesinin 4. ve 5. fıkraları kapsamında, işletmecinin yer seçim belgesi almak için ilgili belediyeye başvurması gerektiği, bu başvuruda belediyenin, kent ve yapı estetiği ile elektronik haberleşme hizmeti gereklerini birlikte ele alarak, o yerde kule ve direğin kurulup kurulamayacağına dair değerlendirme yapacağı ve değerlendirme sonucunda belediyece yer seçim belgesi başvurusu uygun bulunursa işletmeci tarafından gerekli ücret ödenerek yer seçim belgesinin alınacağı, baz
 istasyonları kurulduktan sonra Elektronik Haberleşme Cihazları Güvenlik Sertifikası Yönetmeliği kapsamında yetkili kuruluşlarca elektromanyetik alan şiddetinin ölçüldüğü, ölçüm değerleri formu düzenlendiği, bu değerlerin uygun olup olmadığının kontrol edildiği ve ilave olarak yerinde denetimlerin de yapıldığı, bunlara ek olarak 17/11/2020 tarihli Resmi Gazete’de yayımlanan 7256 sayılı Kanun ile 3194 sayılı İmar Kanunu’na Ek madde 9 ve Geçici 24. maddenin eklendiği, yasal düzenlemelerde elektronik haberleşme istasyonlarıyla ilgili ruhsat ve izne ilişkin hükümlerin yer aldığı, dava konusu Yönetmelik ile, 5393 sayılı Kanun kapsamında baz istasyonlarının kent ve yapı estetiği ile elektronik haberleşme hizmetinin gereklerinin belediyeler tarafından denetlenmesinin sağlandığı, bunun da Anayasa’da güvence altına alınan sağlıklı ve dengeli bir çevrede yaşama hakkına uygun olduğu, dava konusu Yönetmeliğin dayanağı kanunlar arasında 3194 sayılı İmar Kanunu'nun bulunmadığı, bununla birlikte, bu Yönetmelikte 3194 sayılı Kanun ve ilgili mevzuatını yok sayan ya da imar mevzuatına aykırı olan herhangi bir hükmün de yer almadığı, baz istasyonlarının, dayanağı farklı kanunlar olan, “Güvenlik
 Sertifikası”, “Ölçüm Değerleri Formu”, “Yer Seçim Belgesi” ve “ruhsat”ının birbirleri ile ilişkilendirilmemesi gerektiği, Şanlıurfa Büyükşehir Belediyesi tarafından yer seçim belgesi verilen baz istasyonuna ilişkin olarak Güvenlik Sertifikası verilmeden önce gerekli incelemenin yapıldığı, ölçüm sonuçlarının Elektronik Haberleşme Cihazları Güvenlik Sertifikası Yönetmeliği’nde belirtilen limit değerlerin altında kaldığı, davacıların, dava konusuyla ilgisi bulunmayan Kanun maddelerinin iptalini istediği, öte yandan imar mevzuatında gerekli değişiklikler yapıldığından dosyanın Anayasa Mahkemesi'ne gönderilmesinde usuli yararın da bulunmadığı, düzenlemelerin hukuka uygun olduğu savunulmuştur.
@@ -147,6 +149,8 @@ Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile an�
 
 ## Danıştay 6. D. 2025/1848 E., 2025/4903 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188906400)
+
 Temyize konu kararda; 1/5000 ölçekli nazım imar planı değişikliğinin onaylanmasına ilişkin dava konusu ... tarih ve ... sayılı büyükşehir belediye meclisi kararının, ...
 İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla iptaline karar verildiğinden ... tarih ve ... sayılı büyükşehir belediye meclisi kararı yönünden davanın konusuz kaldığı, ... tarih ve ... sayılı ilçe belediye meclisi kararı ile reddedilerek ... tarih ve ... sayılı büyükşehir belediye meclisi kararı ile onaylanan 1/1000 ölçekli uygulama imar planı değişikliğinin ise dayanağı 1/5000 ölçekli nazım imar planının yargı kararıyla iptaline karar verilmesi nedeniyle dayanaksız kaldığı, dolayısıyla 1/1000 ölçekli uygulama imar planı değişikliğine yapılan itirazın reddine ilişkin ... tarih ve ... sayılı büyükşehir belediye meclisi kararında hukuka uyarlık bulunmadığı gerekçesiyle, 1/5000 ölçekli nazım imar planı değişikliğinin onaylanmasına ilişkin ... tarih ve ... sayılı büyükşehir belediye meclisi kararı yönünden dava hakkında karar verilmesine yer olmadığına, ... tarih ve ... sayılı ilçe belediye meclisi kararı ile reddedilerek ... tarih ve ... sayılı büyükşehir belediye meclisi kararı ile onaylanan 1/1000 ölçekli uygulama imar planı değişikliğine yapılan itirazın reddine ilişkin ... tarih ve ... sayılı büyükşehir belediye meclisi kararının iptaline karar verilmiştir.
 
@@ -165,6 +169,8 @@ Konusu kalmayan dava hakkında karar verilmesine yer olmadığına ilişkin temy
 
 ## Danıştay 6. D. 2025/145 E., 2025/4650 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188946800)
+
 Temyize konu kararın usul ve hukuka aykırı olduğu iddiasıyla bozulması gerektiği ileri sürülmektedir.
 
 …
@@ -178,6 +184,8 @@ Davanın yukarıda özetlenen gerekçeyle kısmen karar verilmesine yer olmadı�
 …
 
 ## Danıştay 6. D. 2024/1173 E., 2025/4647 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188690000)
 
 …
 
@@ -198,6 +206,8 @@ Bölge İdare Mahkemesi ...İdare Dava Dairesinin E:...sayılı dosyasında hen�
 Dava konusu işlemin iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile anılan kararının kaldırılarak yukarıda özetlenen gerekçeyle davanın ehliyet yönünden reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen... tarih ve E:...
 
 ## Danıştay 6. D. 2021/2372 E., 2025/3955 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190996100)
 
 …
 

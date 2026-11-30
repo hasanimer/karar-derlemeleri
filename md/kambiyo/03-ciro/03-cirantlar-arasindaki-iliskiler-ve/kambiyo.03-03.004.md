@@ -22,11 +22,15 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 12. HD 2007/4796 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/72677800)
+
 Takip dayanağı belge TTK.nun 708-720.maddeleri uyarınca ibraz olunmadığından (ibraz tarihi bulunmadığından) hamil keşideci ve cirantalara karşı müracaat hakkını yitirmiştir. Bu nedenle çek vasfında olmadığından kambiyo takibine konu edilemez. İİK.nun 170/a maddesi hükmü uyarınca takibin iptaline karar verilmesi gerekirken yazılı şekilde itirazın reddi yönünde hüküm kurulması isabetsizdir.
 
 SONUÇ :Borçlu vekilinin temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK.366. ve HUMK.428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2007/1232 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/73116200)
 
 T.T.K.690. maddesi göndermesiyle bonolar hakkında da uygulanması gereken aynı kanunun 634. maddesine göre keşideci ciranta ve aval veren kimseler, yani müracaat borçluları hamili protesto düzenlemek mecburiyetinden muaf tutabilir. Protestodan muafiyeti belirten kaydın şeklide aynı maddenin ilk fıkrasında yazılıdır. Buna göre muafiyeti ifade eden ibarenin poliçe üzerine yazılması ve kaydın altının kaydı koyan tarafından imzalanması lazımdır. Somut olayda senetler üzerinde "masrafsız iade olunacaktır" beyanı yeralmakta ise de bu beyan kaydı koyan cirantanın imzasını taşımadığından yukarıdaki yasal düzenlemenin uygulama yeri yoktur. Bu durumda T.T.K. 626. ve 642. maddeleri gereğince cirantanın takibi için gerekli olan protesto koşulu yerine getirilmediğinden alacaklının muterize karşı müracaat hakkı düşmüştür.
 
@@ -35,6 +39,8 @@ T.T.K.690. maddesi göndermesiyle bonolar hakkında da uygulanması gereken ayn�
 SONUÇ : Borçlu vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İ.İ.K. 366 ve H.U.M.K.’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2006/15028 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/75398100)
 
 TTK'nun 690.maddesinin göndermesiyle bonolar hakkında uygulanması gereken TTK'nun 626 ve 642. maddeleri gereğince keşideci protesto edilmediği taktirde hamil ancak lehtar ve varsa diğer cirantalara karşı müracaat hakkını kaybeder. Olayımızda hamil keşideci borçluları takip ettiğinden bu durumda borçluların protesto edilmemiş olması haklarında takip yapılmasına engel değildir. Mahkemece yukarıda belirtilen gerekçelerle bu husustaki şikayetin reddi ile borçluların diğer itiraz nedeni incelenerek olumlu olumsuz bir karar vermek gerekirken yazılı şeklide hüküm tesisi isabetsizdir.
 
@@ -152,6 +158,8 @@ Belirtmek gerekir ki, 6102 Sayılı Türk Ticaret Kanunu'nun 788. Maddesinde emr
 
 ## Kayseri BAM 6. HD 2026/219 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191547600)
+
 Davalı vekilinin cevap dilekçesinden özetle; iş bu dava, zamanaşımı ve hak düşürücü süreler geçtikten sonra açıldığını, bu sebeple itirazlarımızın kabulü ile davanın öncelikle usulden reddini talep ettiklerini, 26/02/2024 tarihinde davacı tarafla yapılan anlaşma gereği çekler teslim alındığını, verilecek siparişlere uygun olarak her türlü malzemeler hazır edildiğini, teslim alınan çekler sipariş verilen malzemecilere ciro edildiğini, sipariş verilmesi ve verilecek siparişlerin teslim alınması beklenirken davacı taraf haksız olarak bu davayı ikame edildiğini, çeklerin davacı tarafa iade edilme imkanı bulunmadığı gibi sözleşmeye uygun olarak sipariş verilip akabinde çeklerin iadesinin istenmesi müvekkil şirket açısından telafisi imkansız zararlar oluşturabilecek mahiyette olduğunu, davacı, borçlu olmadığını belirtmekle birlikte bunu ispatlayacak herhangi bir belge, delil sunmadığını, bedelsizlik davacının öne sürdüğü bir vakıa olduğuna göre bunu ispat yükü de davacıya ait olduğunu, davacının haksız davasının reddi ile yargılama giderleri ile vekalet ücretinin davacı taraf üzerinde bırakılmasına karar verilmesini talep ve dava etmiştir.
 
 …
@@ -166,9 +174,13 @@ KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 21/11/2025 tari
 
 ## Adana BAM 9. HD 2025/2869 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187208400)
+
 Kural olarak çek yasal süresi içerisinde bankaya ibraz edilmediği takdirde TTK'nun 808.maddesi uyarınca hamil kambiyo hukukuna dayalı müracaat hakkını kaybeder. Kambiyo hukukuna dayalı müracaat hakkını yitirmiş olan hamilin alacağına kavuşabilmesi için aralarında temel ilişki bulunan keşideci yada cirantaya karşı çeke delil başlangıcı olarak dayanarak dava açması yada TTK'nun 818. yollamasıyla çeklerde uygulanması gereken 732.madde uyarınca sebepsiz zenginleşme hükümleri çerçevesinde keşideciden alacağını talep etmesi gerekmektedir.
 
 ## Sakarya BAM 7. HD 2025/1736 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177612500)
 
 İlk derece mahkemesince yapılan yargılama ve tüm dosya kapsamı birlikte değerlendirildiğinde; " ... Davanın KABÜLÜ ile Davacının Sakarya 2.
 
@@ -179,6 +191,8 @@ Bu nedenle, bu bonolar yönünden davacının borçlu olunmadığına karar veri
 
 ## İstanbul BAM 16. HD 2025/1734 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187227400)
+
 MAHKEME KARARI: Bakırköy 6.Asliye Ticaret Mahkemesi 18/03/2024 tarihli 2022/500E. - 2024/298K. sayılı kararıyla; "...Somut olayda; davaya konu çeklerin tamamında davacıdan sonra davalının ciranta olduğu ve davalının tekrar çeki devralarak davacıdan sonraki ciranta konumunda olduğu, bu durumda borçluya karşı müracaat sorumlusu durumunda olan davalı-cirantanın çeki geriye ciro yoluyla alması ve başkalarına ciro etmesi mümkün ise de, bu şekilde çeki ciro yolu ile devraldıktan sonra gerek kendisinin gerekse çeki ciro yoluyla devrettiği diğer cirantaların bu cirantanın sorumlu olduğu kimselere müracaat borçlusu olarak başvurmasının mümkün olmadığı, geriye ciro yoluyla çeki devralan ciranta-davalının çeki devretmeden önceki durumuna döneceği ve bu şekilde kimlere başvurma hakkı varsa ancak onlara karşı takip yapma imkanı bulunduğu , davalının davacıya karşı sorumlu olduğu, davacıya başvuru imkanının bulunmadığı anlaşıldığından davanın kabulüne karar verilerek aşağıdaki şekilde hüküm tesis edilmiştir. (Emsal İstanbul BAM 16.HD.
 2018/2332 Esas 2021/755 Karar sayılı ilamı) Büyükçekmece 2.İcra Hukuk Mahkemesinin 20.09.2022 tarih 2022/479 esas 2022/1835 karar ilamı ile borçlu ... aleyhindeki takibin iptaline karar verildiğinden bu borçlunun mahkememizde menfi tespit davası açmasında hukuki yararı olmadığı savunması, çeki elinde bulunduran davalı tarafça her zaman davacıya karşı yeni bir takip başlatılabileceğinden yerinde görülmemiştir.Davacı tarafça davalının takibi kötüniyetli olarak başlattığı ispatlanamadığından kötüniyet tazminatı talebinin reddine karar verilerek aşağıdaki şekilde hüküm tesis edilmiştir.
 
@@ -188,6 +202,8 @@ MAHKEME KARARI: Bakırköy 6.Asliye Ticaret Mahkemesi 18/03/2024 tarihli 2022/50
 
 ## İstanbul BAM 43. HD 2025/1679 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184184500)
+
 GEREKÇE :Talep İİK 265. maddesi uyarınca ihtiyati hacze itirazın kabulüne ilişkin ilişkin ek kararın kaldırılması istemine ilişkindir.İlk derece mahkemesince verilen ihtiyati haciz kararına itiraz eden tarafından yapılan itiraz üzerine mahkemece ek karar ile itirazın kabulüne karar karar verilmiş bu ek karara karşı ihtiyati haciz talep eden vekili istinaf kanun yoluna başvurulmuştur.İhtiyati hacze itiraz İİK'nın 265. maddesinde düzenlenmiş olup; borçlu kendisi dinlenmeden verilen ihtiyatî haczin dayandığı sebeplere, mahkemenin yetkisine ve teminata karşı; huzuriyle yapılan hacizlerde haczin tatbiki, aksi hâlde haciz tutanağının kendisine tebliği tarihinden itibaren yedi gün içinde mahkemeye müracaatla itiraz edebilir.Mahkeme, gösterilen sebeplere hasren tetkikat yaparak itirazı kabul veya reddeder.Somut olayda, ihtiyati hacze itiraz eden şirket ile çekde lehdar ve ilk ciranta olarak yer alan şirket ünvanları farklı olup,talebe konu çek de itiraz eden şirket gerek keşideci gerekse lehdar olarak bir sıfatı bulumadığı gibi ciro silsilesi içerinde müracaat borçlusu ciranta olarak da bulunmamaktadır.
 Bu hale göre itiraz eden şirketin itirazı kabul edilerek çek de borçlu sıfatı bulunmayan itiraz eden şirket yönünden ihtiyati haczin kaldırılmasına karar verilmesinde bir isabetsizlik bulunmamaktadır.Açıklanan nedenlerle, HMK 'nın 355. Maddesi uyarınca kamu düzenine aykırılık ve istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılan istinaf incelemesi sonunda istinaf nedenleri yerinde görülmeyen ihtiyati haciz isteyen vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca esastan reddine dair aşağıdaki karar verilmiştir.
 
@@ -196,6 +212,8 @@ Bu hale göre itiraz eden şirketin itirazı kabul edilerek çek de borçlu sıf
 İhtiyati haciz isteyen vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2025/1596 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179873700)
 
 HMK'nın 355. maddesine göre istinaf incelemesi; istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırılık görüldüğü takdirde ise resen gözetilmek suretiyle yapılmıştır. Talep; kambiyo senedine (çek) dayalı ihtiyati haciz istemine ilişkin olup, mahkemece 23/07/2025 tarih, 2025/402 D.İş esas ve 2025/402 karar sayılı kararı ile ihtiyati haciz talebinin kabulüne karar verilmiş, karara karşı çekte ciranta olan ... tarafından itiraz yasa yoluna başvurulması üzerine Mahkemece 15/08/2025 tarihli ek kararı ile itirazın kabulüne karar verilmiş, ek karara karşı ihtiyati haciz talep eden vekili tarafından istinaf başvurusunda bulunulmuştur. İİK'nın 257/1. fıkrası uyarınca; rehinle temin edilmemiş ve vadesi gelmiş bir para borcunun alacaklısı, borçlunun yedinde veya üçüncü şahısta olan taşınır ve taşınmaz mallarını ve alacakları ile diğer haklarını ihtiyaten haczettirebilir.İİK'nın 258. maddesi uyarınca; ihtiyati haciz talep eden alacaklı alacağı ve icabında haciz sebepleri hakkında mahkemeye kanaat getirecek deliller göstermeğe mecburdur. Burada aranan ölçü yaklaşık ispat ölçüsüdür.
 İİK'nın 265. maddesi hükmü gereğince, borçlu kendisi dinlenilmeden verilen ihtiyati haciz kararına yönelik haczin dayandığı sebeplere, mahkemenin yetkisine ve teminata, huzuru ile yapılan hacizlerde haczin uygulandığı, aksi halde haciz tutanağının kendisine tebliği tarihinden itibaren yedi gün içinde itiraz edebilir. Bu durumda mahkeme, gösterilen itiraz sebepleri ile bağlı inceleme yaparak itirazı kabul veya reddeder.Somut uyuşmazlıkta; talebe konu ...

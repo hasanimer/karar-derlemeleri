@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2023/914 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/960948900)
+
 Davacı- üçüncü kişi vekili dava dilekçesinde; davalı alacaklının davalı borçlu ... ... İplik Gıda İth. Teks.
 
 …
@@ -39,6 +41,8 @@ Davacı üçüncü kişi vekilinin temyiz itirazlarının kabulü ile direnme ka
 
 ## Yargıtay HGK 2022/82 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/747774600)
+
 Davacılar vekili dava dilekçesinde; müvekkillerinden ...’ın 2007 yılında Almanya’dan Türkiye ye geldiğini ve ticarete başladığını, 2009 yılında ... ... Tekstil San. ve Dış Tic.
 
 …
@@ -55,6 +59,8 @@ Bahsi geçen protokol içerikleri ile davacı asılın duruşmadaki beyanı ve d
 
 ## Yargıtay HGK 2022/46 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/745832700)
+
 Davacı vekili dava dilekçesinde; müvekkilinin nakliyecilik işi ile uğraştığını, ... plakalı çekicinin satışı konusunda davalı ... Tic. ve San.
 
 …
@@ -66,6 +72,8 @@ Davalı banka vekili cevap dilekçesinde; müvekkilinin icra takibine konu etti�
 Alacaklının, borçludan alacağına karşılık teminat olarak kendisine çek vermesini istemesi hâlinde borçlu, borcunun miktarına ve vadesine uygun nitelikte ileri tarihli bir çek düzenleyerek alacaklısına vermekte ya da hamili bulunduğu bu niteliklere sahip ileri tarihli bir çeki bu kişiye ciro etmektedir. Borçlunun borcunu vadesinde ödediği durumlarda alacaklının, hamili bulunduğu bu çeki aralarındaki inançlı işleme istinaden borçluya iade etmesi gerekir. Buna karşılık, alacaklı alacağını vadesinde tahsil edemeyecek olursa, kendisine teminat olarak verilen çeki muhatap bankaya ibraz ederek alacağını tahsil yoluna gidebilecektir.
 
 ## Yargıtay HGK 2021/1051 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/720099300)
 
 Davacılar vekili; davalılar murisi ...'ın 2005 yılı Aralık ayından vefat ettiği tarihe kadar dava dışı...nk hesabından toplam 700.000TL bedelli üç adet hatır çeki verdiğini,...’ın vefatından sonra ise ...’a olan borçların ödenmesi konusunda 11.11.2010 tarihli protokol imzalandığını, protokol gereğince davacılar murisi adına kayıtlı taşınmazın 600.000TL değerinde kabul edilerek alacaklı ... devir edilerek hatır çeklerinin geri alındığını, murisin kefil olarak 600.000TL ödeme yapmasıyla alacaklının haklarına halef olduğunu ileri sürerek 600.000TL'nin taşınmazın devredildiği tarihten itibaren faiziyle birlikte davalılardan müteselsilen tahsiline karar verilmesini talep etmiştir.
 
@@ -82,6 +90,8 @@ Ticari hayatta yaygın olarak ileri tarihli çek düzenlenerek çekin kredi veya
 Sonuç olarak hükmün yukarıda açıklanan nedenlerle değişik gerekçeyle bozulması gerektiği görüşünde olduğumdan davacı delilleri üzerinde durularak araştırma ve değerlendirme yapılması için hükmün bozulmasına değinen Özel Daire kararı gibi hükmün bozulması yönünde oluşan değerli çoğunluk görüşüne katılamıyorum.
 
 ## Yargıtay HGK 2020/763 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/638260400)
 
 Davacı vekili dava dilekçesinde; davaya konu 08.03.2012-09.03.2012-13.03.2012 ve 16.03.2012 keşide tarihli 4 adet çekin 19.01.2012 tarihinde muhatap banka olan davalının İnegöl(Bursa) şubesine ibraz edildiğini ve karşılığının olmadığının anlaşılarak bu hususun çekin arka yüzüne şerh edildiğini, bilahare bu çeklerin sorumluluk bedelinin tahsili için davalı bankanın Gazcılar şubesine 26.12.2012 tarihinde ibraz edildiğini ve davalı banka tarafından şartları oluşmadığı belirtilerek çeklerin sorumluluk bedellerinin ödenmediğini, bu nedenle davalı aleyhine Bursa 17. İcra Müdürlüğünün 2012/13480 E. sayılı dosyasında icra takibi başlatıldığını, davalının takibe aynı gerekçe ile itiraz ettiğini, oysa ki 5941 s.
 
@@ -100,6 +110,8 @@ Anılan mülga 6762 sayılı TTK’nın707. madde hükmüne göre, çekte gerçe
 Hükmün davalı vekilince temyizi üzerine Özel Dairece, “.. çek asıllarının bankaya bırakıldığına dair delil bulunmadığı gibi aksine 26.12.2012 tarihinde ikinci defa davacı tarafından bankaya ibraz edildiğine dair davacı beyanına göre, ilk ibraz tarihi itibariyle çeklerin bankaya bırakılmamış olduğu kabul edilmiştir. Bu durumda mahkemece 5941 sayılı Yasa’nın 3/6 maddesi (3167 sayılı Yasa 4/son) uyarınca bankanın sorumluluk tutarını ödeme yükümlülüğünün çek aslını bankaya bırakılması hâlinde söz konusu olabileceği yönündeki Yargıtay’ın kararlı uygulaması da gözetilerek bir karar vermesi gerekirken, çek asıllarının bankaya bırakılmadığı husus dikkate alınmadan yazılı şekilde karar verilmesi doğru görülmemiştir.” gerekçesi ile kararın davalı banka yararına bozulmasına karar vermiş olup yerel mahkeme yazılı gerekçe ile direnme kararı vermiştir.
 
 ## Yargıtay HGK 2020/7 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579549300)
 
 Davacı vekili 28.02.2012 harç tarihli dava dilekçesinde; müvekkiline olan borcun tahsili amacıyla davalı borçlu ... aleyhine Malatya 2. İcra Dairesinin 2011/4050 ve Malatya 1.
 
@@ -121,6 +133,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2019/396 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/510893000)
+
 Davalı vekili, riziko tarihi itibariyle poliçe priminin ödenmediğini ve hasar teminat dışında kaldığından davanın reddi gerektiğini savunmuştur.
 
 Mahkemece, toplanan delillere göre, davanın 10.350,00 TL. tazminat yönünden kısmen kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
@@ -140,6 +154,8 @@ SONUÇ: Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının
 
 ## Yargıtay HGK 2015/1342 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/115704000)
+
 Davacı vekili, müvekkilinin davalıya hırdavat malzemesi sattığını, davalının bakiye borcunu ödememesi üzerine 14.771,00 TL alacağın tahsili için yapılan icra takibinin davalının haksız itirazı nedeniyle durduğunu, davalının itirazından sonra borcuna mahsuben 500 TL nakit ve 29.10.2010 keşide tarihli 7.662,92 TL bedelli çek verdiğini ileri sürerek davalının 14.271,00 TL'ye itirazının iptaline, % 40 tazminata karar verilmesini talep ve dava etmiştir.
 
 …
@@ -156,6 +172,8 @@ Her dava açıldığı tarihteki duruma göre karara bağlanacağından borcun �
 SONUÇ: Davacı vekilinin temyiz itirazlarının kabulü ile, direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay HGK 2014/531 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/84164300)
 
 Davacı-borçlu vekili, Konya 2.İcra Müdürlüğü’nün 2009/8409 esas sayılı dosyası üzerinden müvekkili şirket aleyhine icra takibi yapıldığını, takibe konu çek asıllarında tek imza olduğunu, müvekkil şirket temsilcilerinin yapacakları işlemlerde tek imza ile yetkili olmadıkları, müşterek imza ile yetkili olduklarını, ayrıca takibe dayanak çeklerin altındaki imzaların şirket yetkililerine ait olmadığını belirterek, takibin iptaline karar verilmesini talep etmiştir.
 
@@ -178,6 +196,8 @@ temsile ilişkin TTK'nın 678. maddesi kapsamında şirket eski yöneticisi aley
 
 ## Yargıtay 6. HD 2025/2890 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1176978900)
+
 Davacı vekili dava dilekçesinde; müvekkili şirket hakkında verilen konkordato mühleti kararından önce davalı banka Beylikdüzü Şubesine tahsil amacıyla muhtelif tarihli çekler verildiğini, geçici mühlet kararının ilanı tarihinden itibaren müvekkili şirkete ödenmesi gereken çek bedellerinin banka tarafından ödenmediğini belirterek, fazlaya ilişkin hakları saklı kalmak kaydı ile şimdilik 130.000,00 TL'nin, çek bedellerinin tahsil edildiği tarihten itibaren işleyecek reeskont faizi ile birlikte davalıdan tahsili ile müvekkiline ödenmesine karar verilmesini talep etmiştir.
 
 …
@@ -196,6 +216,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 11. HD 2025/2200 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1146585700)
+
 Davacı vekili dava dilekçesinde; müvekkili şirketin Ege Bölgesinde faaliyet gösteren en köklü ve en eski bitkisel yağ firmalarından biri olduğunu, Akbank ve Garanti Bankasının müvekkili ile 27.05.2019 tarihinde telefonla irtibat kurarak davaya konu 15.05.2019 keşide tarihli 400.000,00 TL bedelli Z 9100439 seri numaralı çekin de bulunduğu bir kısım çeklerde keşideci sıfatı ile imzalarının bulunduğu ve bu çekleri ödeyip ödemeyeceklerini sorduklarını ancak müvekkilinin kayıtlarında böyle bir çekin bulunmadığını, davaya konu çekin sahte kaşe ve imza ile davalı ... Tüketim Malları Tic. Ve San.
 
 …
@@ -209,6 +231,8 @@ Dava, imza inkarına dayanan menfi tespit istemine ilişkindir. Bilirkişi incel
 VI. SONUÇ: Yukarıda açıklanan nedenlerle, davalı ...Ş. vekilinin temyiz itirazlarının kabulü ile İlk Derece Mahkemesince verilen karara yönelik istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının BOZULARAK KALDIRILMASINA …
 
 ## Yargıtay 11. HD 2025/554 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1130375600)
 
 Davacı vekili dava dilekçesinde; davalının 600.000,00 TL bedelli çeke dayalı olarak müvekkili hakkında icra takibine giriştiğini, müvekkilinin bu çekten dolayı borcunun bulunmadığını, davacı şirketin davalıdan inşaat malzemesi satın aldığını, bedelini nakit, banka havaleleri ve çeklerle ödediğini, bu inşaat işinde davalıya boş olarak imzalayarak verdiği çekin, davalı tarafından 05.12.2006 keşide tarihli ve 600.000,00 TL bedelli düzenlenerek icra takibine geçildiğini, taraflar arasında 600.000,00 TL bedele karşılık gelen ticari alım satım ilişkisi olmadığını, icra takibine konu çekten sonraki çek koçanlarının 2000-2002 yıllarında kullanıldığını, davalının bu çekten dolayı görülen ceza davasında, çeki mal karşılığında keşide tarihinden en az 1 yıl önce aldığını belirtiğini, Ceza Mahkemesince, çekin 2003 tarihinde önce keşide edilmiş olduğunun tespit edilmiş olduğunu, belirtilen hususların çekin keşide tarihinin en az 5 yıl sonraki bir tarihte ve 600.000,00 TL bedelle davalı tarafça doldurulup bankaya ibraz edildiğini ve davalının haksız kazanç peşinde olduğunu açıkça ortaya koyduğunu, ayrıca çekin verildiği tarih olarak kabul gören tarihte YTL biriminin olmaması ve olmayan bir para
 birimi ile çek doldurulamayacağının davalının haksızlığını ortaya koyduğunu ileri sürerek davaya konu çekten dolayı borçlu bulunmadığının tespitine, takibe konu çekin taraflarına iadesine, icra takibinin iptaline, alacağın %40'ı oranında tazminata karar verilmesini talep etmiştir.
@@ -228,6 +252,8 @@ Dava dosyası içerisindeki bilgi ve belgelere, Mahkeme kararının gerekçesind
 V. SONUÇ: Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 4. HD 2025/25 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1168798700)
 
 Davacı vekili dava dilekçesinde; davacının davalılardan ...'ın ciranta olduğu çeklerin hamili olduğunu, çekleri yasal süresi içerisinde bankaya ibraz ettiğini, fakat ibraz edilen çeklerin karşılığının çıkmadığını, bunun üzerine çeklerin tahsili amacıyla ...1. İcra Müdürlüğü'nün 2018/1168 esas sayılı dosyası üzerinden icra takibi başlatıldığını, ...'ın takipten sonra ...ili ...Bağları Mah. 125 ada 1 parselde mukim taşınmaz ile yine ...ili Merkez ilçesi, ...bağları mah.
 

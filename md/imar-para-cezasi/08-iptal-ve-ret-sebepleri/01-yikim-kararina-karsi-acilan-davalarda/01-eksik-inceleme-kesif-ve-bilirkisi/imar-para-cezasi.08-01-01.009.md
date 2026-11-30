@@ -22,11 +22,15 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 15. HD 2008/1207 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858457600)
+
 Kesin hükmün varlığı, tarafları ve konusu aynı olan bir davada yeniden karar oluşturulmasını engelleyen sebeplerden olup mahkemece re’sen dikkate alınması gereklidir. Yukarıda da açıklandığı gibi eldeki davanın konusu inşaatın plân ve projesine aykırı yapımı ve yıkımıyla ilgilidir. Oysa daha önce açılan ve taraflar arasında görülüp sonuçlanan davalarda eldeki davanın konusu ile ilgili bir talep yer almamıştır. Bu nedenle mahkemece inşaatla ilgili plân ve projelerin belediyeden celp edilerek ve mahallinde keşif yapılarak inşatta sonradan ortaya çıkan gizli ayıplı imalât bulunup bulunmadığı, binanın gerçekten yıkılmayı gerektirir şekilde kusurlu yapılıp yapılmadığının bilirkişiden alınacak ek raporla saptanması, yıkım gerekiyor ise yıkımına karar verilmesi, inşaatın takviye suretiyle kullanıma uygun hale getirilmesi mümkün ise bunun için gerekli masrafların saptanıp davalıdan tahsiline karar verilmesi gerekirken eksik inceleme ve yanlış değerlendirme ile davanın reddi doğru olmamış, kararın bozulması gerekmiştir.
 
 SONUÇ:Yukarıda açıklanan sebeplerle hükmün temyiz eden davacı yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2008/741 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/856696400)
 
 Davalı, eksik işler bulunduğundan kesin hesapta çıkarılmadığından davanın reddini savunmuştur. Mahkemenin davanın reddine dair kararı davacı tarafından temyiz edilmiştir.
 
@@ -37,11 +41,15 @@ SONUÇ:Yukarıda açıklanan nedenlerle davacı tarafın temyiz itirazlarının 
 
 ## Yargıtay 12. HD 2007/12926 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/73823800)
+
 Borçlu şikayetinde, binanın yıkılması halinde fahiş zarar oluşacağının yanı sıra icra müdürlüğünce belirlenen yıkım bedelinin de yüksek olduğunu ileri sürdüğüne göre, mahkemece mahallinde yapılacak bilirkişi incelemesi sonucunda yıkım işleminin ne miktarda bedel üzerinden yapılabileceğinin tespiti gerekir. Mahkemece eksik inceleme ile sonuca gidilmesi isabetsizdir.
 
 SONUÇ : Borçlular vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 14. HD 2007/9407 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/853334800)
 
 Davacı, davalılara ait 306 ada 11 parsel sayılı taşınmazın 36,90 m2 lik kısmının idarece tesbit edilen kıyı kenar çizgisi kapsamında kaldığını ileri sürerek bu kısma ilişkin tapu kaydının iptalini ve müdahalenin menini ve muhdesatların kalini istemiştir.
 
@@ -52,6 +60,8 @@ Bu değerleri yok saymak ta olmaz.Bu nedenle mahkemece ,aralarında bu konuda uz
 SONUÇ: Yukarıda açıklanan nedenlerle davacı idare temsilcisinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 15. HD 2007/4473 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/862525100)
 
 Davalı, inşaatın projesine uygun ve nitelikli malzeme kullanılarak yapıldığından davanın reddini savunmuş, birleşen davasında imalât karşılığı 10.000,00 YTL.nın tahsilini istemiş, daha sonra talebini 381.780,00 YTL olarak ıslah etmiştir.
 
@@ -66,11 +76,15 @@ SONUÇ:Yukarıda açıklanan nedenlerle davalı ve karşı davacı kooperatifin 
 
 ## Yargıtay 15. HD 2007/2061 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/15998300)
+
 Bu durumda mahkemece öncelikle, dava konusu taşınmazın son durumunu gösterir tapu kaydı getirtilip davacılara, dava dışı diğer paydaşların muvafakatlerini sağlaması, bunun mümkün olmaması halinde haklarında bu dava ile birleştirilmek üzere dava açmak üzere süre verilip bu şekilde taraf teşkili tamamlandıktan sonra, bilirkişi kurulundan kaçak katlar ile projeye aykırı kısımların projeye uygun hale getirilmesi bedelleri konusunda ek rapor alınıp, kaçak 4. normal kat ile teras katının kaili ve otopark rampasının projeye uygun hale getirilmesine ve bunların yıkılarak yasal hale getirilmesi için gereken masrafların talep de dikkate alınarak hüküm altına alınması gerekirken, yanlış değerlendirme ve eksik inceleme sonucu yazılı şekilde karar verilmesi doğru olmamış, bozulması uygun bulunmuştur.
 
 Sonuç: Yukarıda (i.) bentte yazılı nedenlerle davacıların diğer temyiz itirazlarının reddine, (2.) bent uyarınca kabulü ile hükmün davacılar yararına (BOZULMASINA)
 
 ## Yargıtay 13. HD 2006/11871 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/840950500)
 
 Davacı davalılardan beş adet parseli kiraladığını, 29.11.2003 tarihinde mahkeme kararı ile tahliye ettiğini , yaptığı eklentiler nedeniyle 100.000.000.000 lira tazminatın tahsiline karar verilmesini istemiştir.
 
@@ -90,6 +104,8 @@ Dava tarihinde yürürlükte bulunan 6102 sayılı Kanun'un 22 nci maddesi uyar�
 
 ## Ankara BAM 27. HD 2025/529 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1143978900)
+
 Davacı, imzalanan sözleşmelere göre taahhüt edilen işlerin tamamının bitirildiğini ve 2004 yılında sitenin iskana açıldığını, ana sözleşmede yer almayan ancak taraflar arasında imzalanan 27.06.2006 tarihli sözleşme ile yapımına karar verilen F blokunda bitirilip teslim edildiğini ancak vekaletnamelerin iptal edilmesi ve daha sonra yeni vekaletname verilmemesi nedeniyle F bloğa ilişkin olarak proje tadilatı ve kat irtifakı kurulamadığından iskan ruhsatı da alınamadığını, iskan ruhsatının alınmaması nedeniyle inşaatın eksiksiz olarak bitirilmesine rağmen yükleniciye isabet eden dairelerin satış yetkisinin verilmemesinin Medeni Kanunun 2. maddesine aykırı olduğunu, kooperatifin sözleşmeye aykırı olarak 8 bağımsız bölümün satış yetkisini elinde tuttuğunu, beyan ederek iskana bırakılanlar hariç ... parselde kayıtlı B blok 1,9 ve 13 numaralı dairelerin tapusunun iptali ile adına tesciline karar verilmesini talep etmiştir.
 
 …
@@ -102,6 +118,8 @@ gerekirken eksik inceleme ve hatalı değerlendirme ile yazılı şekilde hükü
 Ankara 5. Asliye Ticaret Mahkemesi'nin 24.02.2023 tarih,2022/621 Esas-2023/96 Karar sayılı kararının HMK'nın 353/1-a.6 maddesi gereğince kaldırılmasına …
 
 ## İzmir BAM 17. HD 2024/1743 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1076772300)
 
 Davalı vekili cevap dilekçesinde özetle; sözleşmenin 9.B maddesinde her ne kadar İzmir Mahkemelerinin yetkili olduğu kabul edilmiş ise de 9.A maddesinde ihtilaf halinde hangi İl - İlçe Tarım Müdürlüğünün yetkili olduğu kısmının boş bırakıldığını, buna göre Karacabey İlçe Tarım Müdürlüğünün verilerinin esas alınacağını, TMK 685'nci madde gereğince taşınmazın malikinin onun ürünlerinin de maliki olduğunu, doğal ürünler taşınmazdan ayrılıncaya kadar onun bütünleyici parçası olduğunu, taşınmazın Karacabey'de kayıtlı olduğundan, yetkili mahkemenin Bursa Nöbetçi Asliye Ticaret Mahkemeleri olduğunu, esasa ilişkin olarak 2018 yılında Karacabey ilçesinde Mildiyö hastalığının domates üretiminde büyük tarımsal kayıplara sebebiyet verdiğini, üreticinin çok az ürün elde ettiğini, masrafları dahi karşılayamayıp zarar ettiğini, hastalıkla Karacabey İlçe Tarım Müdürlüğünce de mücadele edilmesine rağmen salgının önlenemediğini, müvekkili şirketin beklenen verimin çok altında ürün yetiştirebildiğini, asıl borç sonradan borçlunun sonradan sorumlu tutulamayacak bir sebeple imkansız hale gelmiş ise TBK 182.
 
@@ -120,6 +138,8 @@ Bu durumda, sözleşmede borçlu davalı şirketin ekonomik yönden yıkımına 
 Asıl dava davacı vekilinin istinaf kanun yolu başvurusunun KISMEN KABULÜ ile, İzmir 6. Asliye Ticaret Mahkemesi'nin 08/04/2021 tarih ve 2018/588 Esas 2021/238 Karar sayılı hükmünün 6100 sayılı HMK’nın 353/(1)-a-6. maddesi gereğince KALDIRILMASINA …
 
 ## Ankara BAM 22. HD 2023/1549 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/977410100)
 
 Davacı vekili 29/09/2014 tarihinde talebini ıslah dilekçesi ile arttırmıştır. Toplam 702.739,17-Euro talep etmiştir.
 

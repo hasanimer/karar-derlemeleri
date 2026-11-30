@@ -50,6 +50,8 @@ Temyize konu ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin ... tarih ve
 
 ## Danıştay 8. D. 2021/1541 E., 2025/5684 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170234100)
+
 Burdur ili, Bucak ilçesi sınırları dahilinde ... ruhsat numaralı ll-b grubu maden işletme ruhsat sahibi olan davacı tarafından, ruhsat sahasından üretilerek sevk edilen 23.058,63 ton mermerin genel müdürlüğe beyan edilmediği gerekçesiyle hesaplanan devlet hakkının beş katı tutarında 1.811.762,70-TL idari para cezası ve yapılan üretimin idareye bildirilmemesi nedeniyle gerçek dışı ve yanıltıcı beyanda bulunduğundan bahisle 62.743,00-TL idari para cezası verillebihe ilişkin ... tarih ve E... sayılı Maden ve Petrol İşleri Genel Müdürlüğü işleminin iptali istenilmiştir.
 
 …
@@ -159,6 +161,8 @@ Bu çerçevede, uyuşmazlıkta, bilirkişi incelemesi ile para cezasına ilişki
 Temyize konu ... Bölge İdare Mahkemesi ...İdare Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2023/6316 E., 2025/5171 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194831500)
 
 Bursa ili, Mudanya ilçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmazda tespit edilen imara aykırılıklar sebebiyle yapının denetiminden sorumlu olan davacı şirkete, 3194 sayılı İmar Kanununun 42. maddesi uyarınca toplam 263.014,11-TL idari para cezası verilmesine ilişkin Mudanya Belediye Encümenin... tarih ve ... sayılı kararının iptali istenilmiştir.
 

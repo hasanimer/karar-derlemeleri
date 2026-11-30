@@ -89,6 +89,8 @@ Ltd Şti'nin yetki itirazının kabulü ile mahkememizce verilen 08/10/2025 tari
 
 ## İstanbul BAM 16. HD 2026/637 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203910200)
+
 Davalı ... davaya cevap vermemiştir.
 
 …
@@ -130,6 +132,8 @@ Takibe konu çekin keşide tarihinde yürürlükte olan 6102 sayılı TTK'nın 8
 
 ## Ankara BAM 22. HD 2026/572 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208103200)
+
 Mahkemece toplanan deliller ve benimsenen bilirkişi raporu doğrultusunda; asıl davaya konu değerlendirmede, asıl davaya konu ... Siteler Şubesi'nin 11/04/2019 keşide tarihli keşidecisi davacı, lehtarının ise ...
 
 …
@@ -138,6 +142,8 @@ Dosya kapsamı ile davaya konu çeklerin üzerindeki keşide tarihindeki düzelt
 Taraflar arasında temel ilişki bulunmaması halinde ise çeke ciro yolu ile hamil, dava tarihinde yürürlükte bulunan 6102 sayılı TTK'nun 818/1.-m maddesi yollaması ile çeklerde de uygulanan aynı kanunun 732. maddesine dayalı sebepsiz zenginleşme nedeniyle alacak talebinde bulunabilecektir. Somut olayın değerlendirilmesine gelince; davalı, çeke ciro yoluyla hamil olduğundan anılan yasa hükmü uyarınca sebepsiz zenginleşme hükümleri çerçevesinde davacı keşideciden alacak talebinde bulunabilir. Böyle bir durumda sebepsiz zenginleşmediğinin keşideci tarafından kanıtlanması gerekir.
 
 ## Sakarya BAM 7. HD 2026/543 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202309000)
 
 Davalı vekili cevap dilekçesinde özetle; müvekkilinin Körfez'de faaliyet gösteren yıllar önce kurulmuş ve araç ve gayrimenkulleri olan, iş hacmi yüksek ve borcu olmayan bir şirket olduğunu, davacı tarafından açılan haksız takipler dışında hiçbir takipleri olmadığını, borca batık olmadıklarını, ancak takibe konu edilen çekin çek vasfında olmadığını, çekte ciro silsilesinin eksik olduğunu beyan ederek davanın reddini talep etmiştir.
 
@@ -163,6 +169,8 @@ Davacının İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun HMK'n
 
 ## Kayseri BAM 6. HD 2026/341 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193626000)
+
 Çeke dayanan alacaklar yönünden istenen ihtiyati haciz kararlarını vermeye yetkili mahkemeler; borçlunun yerleşim yeri, ödeme yeri, ödeme yeri belirtilmemişse muhatap bankanın bulunduğu yer, çekin keşide yeri, keşide yeri gösterilmemiş olan çekte keşidecinin ad ve soyadının yanında yazılı olan yer (TTK'nın 781/2-3. maddesi) ve ihtiyati haciz istenen keşideci, lehtar, ciranta ve avalistlerden herhangi birinin yerleşim yeri mahkemelerdir. Çekin ödeme için ibrazından sonra çekin niteliği ve kambiyo hukukundan kaynaklanan alacağın niteliği değişmez.
 
 …
@@ -170,6 +178,8 @@ Davacının İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun HMK'n
 Kayseri 1. Asliye Ticaret Mahkemesi 'nin 2025/612 D.İş ESAS- 2025/613 D.İş KARAR sayılı, 12/11/2025 tarihli ek kararının hukuka uygun olduğunun anlaşılması nedeniyle itiraz ve istinaf eden karşı taraf ... LİMİTED ŞİRKETİ - vekilinin istinaf başvurusunun H.M.K. 'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 22. HD 2026/293 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199028300)
 
 Mahkemece; dosyasının incelenmesinde ihtiyati haciz talebinin ekinde senet aslının veyahut aslı gibidir onaylı örneğinin sunulmadığı, talep dilekçesinde de senet aslının icra dairesinde olduğunun belirtildiği, ancak yapılan incelemede senet aslının icra dairesine sunulmamış olduğunun icra dairesinin 01.09.2025 tarihli tutanağı ile tespit edildiği anlaşılmakla yaklaşık ispat koşullarını içermeyen ihtiyati haciz isteminin reddine karar verilmiş, karara karşı talep eden vekilince istinaf yasa yoluna başvurulmuştur.
 
@@ -183,6 +193,8 @@ Davaya konu çekler.. düzenleme tarihlidir. İhtiyati haciz başvuru tarihi ise
 
 ## Adana BAM 9. HD 2026/260 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194569100)
+
 Davacı vekili dava dilekçesinde özetle; ... A.Ş. Bankası ... şubesi'nde çek hesabı bulunan dava dışı ....
 
 …
@@ -194,6 +206,8 @@ Davalı vekili cevap dilekçesinde özetle;davacı tarafın, dava dışı ... ta
 Muhatap banka tarafından çek hesabında yeterli karşılık varsa çek bedelinin hamile ödenmesi zorunludur. Çek hesabında yeterli karşılık bulunmuyorsa, bu durumda yetkili hamilin talebi üzerine, 5941 sayılı Kanun'un 3/4. maddesinde yazılı hususlar çekin arkasına yazılmak suretiyle karşılıksızdır işlemi yapılması zorunludur.
 
 ## Ankara BAM 22. HD 2026/237 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197934400)
 
 Mahkemece 24/04/2025 tarihli karar ile, ihtiyati haciz için İİK’nun 257. maddesinde aranan yasal koşulların gerçekleştiği gerekçesiyle teminat karşılığı ihtiyati haciz talebinin kabulüne yönelik karar verilmiştir.
 
@@ -218,6 +232,8 @@ Mahkemece, "... takibe dayanak süresinde ibraz edilmeyen çekin kambiyo vasfın
 …
 
 ## İstanbul BAM 16. HD 2026/160 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190567400)
 
 Dairemiz önüne gelen uyuşmazlık ise; ihtiyati hacze itirazın kabul edilerek karşı taraflardan ... Limited Şirketi yönünden ihtiyati haczin kaldırılmasına ilişkin 02/10/2025 tarihli Ek Kararın istinaf incelemesine yöneliktir.İhtiyati haciz talep eden tarafından her ne kadar ... Limited Şirketi tarafından ileri sürülen yetki itirazının yerinde olmadığı belirtilmiş ise de; karara konu çekin muhatap banka şubesinin Adana olduğu, çekin keşide yerinin Adana olduğu, itiraz edenin yerleşim yeri adresinin Adana olduğu, itiraz edenin borçlu ve/veya kefil sıfatıyla faktoring sözleşmesinde taraf olarak yer almadığından sözleşmedeki yetki şartının itiraz eden yönünden uygulanamayacağı, karşılıksız çıkan çek alacağının götürülecek borç haline geldiğini kabul etme imkanı bulunmadığı, mahkemece yetki itirazının kabul edilerek ihtiyati haciz kararının itiraz eden yönünden kaldırılmasına dair 02/10/2025 tarihli Ek Kararının yerinde olduğu anlaşılmakla, ihtiyati haciz talep eden vekilinin istinaf isteminin reddine karar verilmiştir.
 
@@ -245,6 +261,8 @@ Noterliği'nin 03.12.2025 tarih ve ... yevmiye sayılı ödememe protestosu ile 
 …
 
 ## İstanbul BAM 16. HD 2026/116 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190562400)
 
 İlk derece mahkemesince 13/06/2025 tarihli değişik iş kararı ile; .talebin yasal dayanağının İİK'nın 257 vd. Maddeler olduğu, talep sahibinin dilekçesi ve ekindeki belgelerin incelenmesinden; rehinle temin edilmemiş ve vadesi gelmiş bir para borcunun süresinde ödenmediğine kanaat getirecek delillerin İİK'nın 258/1. fıkrası uyarınca sunulduğu ve yaklaşık ispatın da bu aşamada var olduğu kanaatine varılmakla İİK'nın 257/1. fıkrası uyarınca ihtiyati haciz talebinin kabulüne karar verilmiştir.
 
@@ -283,6 +301,8 @@ Somut olayda, takip dayanağı 20/08/2017 keşide tarihli olan çekin arkasına,
 
 ## Kayseri BAM 6. HD 2026/1 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186007700)
+
 Dosya kapsamına göre talebe dayanak yapılan çekin keşide tarihinin henüz gelmemiş yani ileri tarihli olması, çekin arkasında işbu çekin muhatap bankasına ibraz edildiğine ve karşılığının bulunmadığına dair herhangi bir ibraz şerhinin olmaması dikkate alınarak çeklerle ilgili hukuki takip yapılabilmesi için, çekin üzerindeki düzenleme tarihine göre kanuni ibraz süresi içinde bankaya ibraz edilmesi ve karşılıksızdır işlemine tabi tutulmasının şart olması, talep eden tarafça sunulan findeks raporunda son 10 yılda borçlunun 9 çeki ibraz edildiği sadece 2 tanesi ödenmediği hususu da dikkate alınarak; İİK'nun 257/2. maddesinde yazılı koşulların gerçekleşiğini ispat etmeye elverişli, mahkememize yaklaşık ölçüde kanaat verici delil sunmadığından talep dilekçesi ve eklerinin kapsamı itibarı ile ihtiyati haciz talebinin reddine karar vermek gerekmiştir. KARAR : Yukarıda açıklanan nedenlerle;
 
 …
@@ -290,5 +310,7 @@ Dosya kapsamına göre talebe dayanak yapılan çekin keşide tarihinin henüz g
 Kayseri 1. Asliye Ticaret Mahkemesi 'nin 2025/783 D.İş Esas- 2025/784 D.İş Karar sayılı, 09/12/2025 tarihli kararının hukuka uygun olduğunun anlaşılması nedeniyle ihtiyati haciz talep eden vekilinin istinaf başvurusunun H.M.K. 'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2025/2905 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189092000)
 
 Somut olayda, ihtiyati haciz kararına itiraz eden borçlunun yerleşim yerinin ..., çekin keşide yerinin, muhatap bankanın adresinin ise... olduğu, ihtiyati haciz talep eden tarafından, ihtiyati hacze konu olan çekin bankaya ibraz edilmesi sonrasında, çekteki imza ile keşideci imzası tutmadığından ödeme yapılmamış olmasının çeki, aranacak borç olmaktan çıkarıp götürülecek borç haline getirmeyeceğinden, mahkemece yetkili mahkemenin ... Mahkemesi olması nedeniyle borçlunun yetki itirazının kabulü ile ihtiyati haczin kaldırılmasına dair verilen ek kararın usul ve yasaya uygun olduğu, bu nedenle talep eden vekilinin aksi yöndeki istinaf sebeplerinin yerinde olmadığı anlaşılmıştır.

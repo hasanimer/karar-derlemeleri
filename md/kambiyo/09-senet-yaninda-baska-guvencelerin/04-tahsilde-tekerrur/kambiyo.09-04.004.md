@@ -94,6 +94,8 @@ A-Davacı eş ... için Ankara 43. İş Mahkemesi'nin 18.03.2021 tarih ve 2018/4
 
 ## Adana BAM 3. HD 2026/1567 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207245800)
+
 Davalı ... Sigorta A.Ş vekili dilekçesinde; yetki itirazlarının kabul edilerek dosyanın yetkili mahkemeye gönderilmesini, mahkeme aksi kanaatteyse usule yönelik cevapları dikkate alınarak davanın esastan ve usulden reddine, yargılama giderleri ve vekalet ücretinin davacı üzerinde bırakılmasını talep etmiştir.
 
 …

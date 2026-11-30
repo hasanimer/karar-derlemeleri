@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2023/6603 E., 2023/9760 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047810200)
+
 Malatya ili, Yeşilyurt ilçesi, … Mahallesi … parsel sayılı taşınmazı da kapsayan alanda Malatya Büyükşehir Belediye Meclisi'nin … tarih ve … sayılı kararıyla onaylanan 1/5000 ölçekli ilave revizyon nazım imar planının iptali istenilmektedir.
 
 …
@@ -48,6 +50,8 @@ Davanın yukarıda özetlenen gerekçeyle süre aşımı nedeniyle reddine iliş
 
 ## Danıştay 6. D. 2021/9155 E., 2023/8441 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044813500)
+
 Antalya ili, Kepez ilçesi, Duacı Mahallesi … ada … sayılı parseli de içine alan Antalya ili, Aksu, Döşemealtı, Kepez, Konyaaltı, Muratpaşa ve Serik ilçelerini kapsayan … tarihli … sayılı Antalya Büyükşehir Belediyesi Meclisi kararıyla kabul edilen 1/25.000 ölçekli nazım imar planının iptali istenilmiştir.
 
 …
@@ -73,6 +77,8 @@ Dava konusu işlemin iptali yolundaki idare mahkemesi kararına karşı yapılan
 
 ## Danıştay 6. D. 2022/5195 E., 2023/6841 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1021671900)
+
 Aydın İli, Germencik İlçesi, … Mahallesi … ada … parsel sayılı taşınmazın "belediye hizmet alanı" olarak belirlenmesine ilişkin Aydın Büyükşehir Belediye Meclisinin … tarihli ve … sayılı kararıyla kabul edilen 1/5000 ölçekli nazım imar planı değişikliğinin ve taşınmazın bulunduğu parselin sosyal tesis alanı (ziraat odası) olarak düzenlenmesi yönündeki plan değişikliği talebine ilişkin 28/09/2021 tarihli başvurunun zımnen reddine ilişkin işlemin iptali istenilmiştir.
 
 …
@@ -97,6 +103,8 @@ Davanın yukarıda özetlenen gerekçeyle süre aşımı nedeniyle reddine iliş
 
 ## Danıştay 6. D. 2021/11079 E., 2023/5554 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1001853400)
+
 Adana ili, Karataş ilçesi, ... Mahallesi, ... parsel sayılı taşınmazı kapsayan alanda Kültür ve Turizm Bakanlığı tarafından 30/01/2018 tarihinde onaylanan 1/5000 ölçekli revizyon nazım ve 1/1000 ölçekli revizyon uygulama imar planlarına ve bu planlara yapılan itirazın reddine ilişkin Karataş Belediye Başkanlığının ... tarihli, ... sayılı işleminin iptali istenilmiştir.
 
 …
@@ -119,6 +127,8 @@ Davanın yukarıda özetlenen gerekçeyle süre aşımı nedeniyle reddine iliş
 
 ## Danıştay 6. D. 2021/3 E., 2023/4339 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/976868800)
+
 …
 
 … ili, … ilçesi, … Mahallesi,… ada … parsel ile …. ada, … ve … parsel sayılı taşınmazları kapsayan alanda Canik Belediye Meclisinin … tarih ve … sayılı kararıyla kabul edilen 1/1000 ölçekli uygulama imar planının değiştirilerek onaylanmasına ilişkin Samsun Büyükşehir Belediye Meclisinin … tarih ve … sayılı kararı ile aynı alanda yapılan 1/5000 ölçekli nazım imar planı değişikliğine ilişkin Samsun Büyükşehir Belediye Meclisinin … tarih ve … sayılı kararının iptali istemiyle açılan davanın süre aşımı nedeniyle reddi yolundaki …. İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararına karşı yapılan istinaf başvurusunun reddine dair … Bölge İdare Mahkemesi … İdari Dava Dairesince verilen … tarih ve E:…, K:… sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
@@ -132,6 +142,8 @@ Davanın yukarıda özetlenen gerekçeyle süre aşımı nedeniyle reddine iliş
 … Bölge İdare Mahkemesi …. İdari Dava Dairesince verilen … tarih ve E:…, K:… sayılı karar ve dayandığı gerekçe hukuk ve usule uygun olup bozulmasını gerektirecek bir sebep bulunmadığından, anılan kararın ONANMASINA …
 
 ## Danıştay 6. D. 2023/818 E., 2023/2158 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/922485200)
 
 Edirne ili, İpsala ilçesi, … Mahallesi, … ada, … sayılı parselin hisseli maliki olan davacı tarafından, taşınmazının imar durumunda değişiklik yapılmasına neden olunan 1/5000 ölçekli nazım ve 1/1000 ölçekli uygulama imar planı revizyonuna dair … tarih ve … sayılı belediye meclisi kararının iptali istenilmiştir.
 
@@ -152,6 +164,8 @@ Temyize konu kararın usul ve hukuka aykırı olduğu iddiasıyla bozulması ger
 Davanın yukarıda özetlenen gerekçeyle süre aşımı yönünden reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının ONANMASINA …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2022/3007 E., 2023/1198 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998029100)
 
 Davacıya ait Trabzon İli, ... İlçesi, ... Mahallesi, … ada, … parsel sayılı taşınmazın kısmen "park alanı" olarak belirlenmesine ilişkin Trabzon Büyükşehir Belediye Meclisinin … tarih ve … sayılı kararıyla onaylanan 1/5000 ölçekli ... İlçesi Merkez ve Mahalleleri Revizyon Nazım İmar Planının iptali istenilmiştir.
 
@@ -178,6 +192,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin İdare Mahkemesi kara
 
 ## Danıştay İdare Dava Daireleri Kurulu 2023/1152 E., 2023/1108 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/990675100)
+
 Balıkesir-Çanakkale Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planı'nda değişiklik yapılması talebiyle 25/07/2022 tarihinde Çanakkale İl Özel İdaresine yapılan başvurunun zımnen reddine dair işlemin iptali istenilmiştir.
 
 …
@@ -198,6 +214,8 @@ Davanın süre aşımı nedeniyle reddine ilişkin Danıştay Altıncı Dairesin
 
 ## Danıştay 6. D. 2022/7746 E., 2022/10723 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/872754500)
+
 3194 sayılı İmar Kanununun, işlem tarihinde yürürlükte bulunan halinde, "Planların hazırlanması ve yürürlüğe konulması" başlıklı 8. maddesinin (b) bendinde ise: "İmar Planları; Nazım İmar Planı ve Uygulama İmar Planından meydana gelir. Mevcut ise bölge planı ve çevre düzeni plan kararlarına uygunluğu sağlanarak, belediye sınırları içinde kalan yerlerin nazım ve uygulama imar planları ilgili belediyelerce yapılır veya yaptırılır. Belediye meclisince onaylanarak yürürlüğe girer. Bu planlar onay tarihinden itibaren belediye başkanlığınca tesbit edilen ilan yerlerinde bir ay süre ile ilan edilir. Bir aylık ilan süresi içinde planlara itiraz edilebilir. Belediye Başkanlığınca belediye meclisine gönderilen itirazlar ve planları belediye meclisi onbeş gün içinde inceleyerek kesin karara bağlar" kuralı yer almaktadır.
 
 Anılan maddelerin birlikte değerlendirilmesinden, imar planlarına karşı, 2577 sayılı Kanunun 11. maddesi kapsamında başvuru için, özel bir Kanun olan 3194 sayılı Yasanın 8/b maddesi ile özel bir itiraz süresi getirildiği anlaşılmaktadır.
@@ -205,6 +223,8 @@ Bu durum karşısında, imar planlarına karşı, bir aylık askı süresi için
 dava açılabileceği sonucuna varılmaktadır.
 
 ## Danıştay 6. D. 2022/200 E., 2022/7253 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/898116400)
 
 Ankara ili, Çankaya ilçesi, …Mahallesi, …Yolu …Bulvarı Kavşağı, …ada, …sayılı parsele yönelik Ankara Büyükşehir Belediye Meclisinin …tarihli ve …sayılı kararı ile onaylanan 1/5000 ölçekli nazım imar planı ve 1/1000 ölçekli uygulama imar planı değişiklikleri ile bu karara askı süresi içinde 13/09/2018 tarihinde yapılan itirazın reddine dair Ankara Büyükşehir Belediye Meclisinin …tarih ve …sayılı kararının iptali istemiyle açılan davada, dava konusu işlemin iptali yolundaki …İdare Mahkemesinin …tarih ve E:…, K:…sayılı kararına karşı yapılan istinaf başvurusunun kabulüne, İdare Mahkemesi kararının kaldırılmasına, davanın süre aşımı nedeniyle reddine dair …Bölge İdare Mahkemesi … İdari Dava Dairesince verilen …tarih ve E:…, K:…sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
 
@@ -217,6 +237,8 @@ Uyuşmazlık konusu olayda, imar planına askı süresi içinde itiraz edildiği
 …Bölge İdare Mahkemesi … İdari Dava Dairesince verilen …tarih ve E:…, K:…sayılı karar ve dayandığı gerekçe hukuk ve usule uygun olup bozulmasını gerektirecek bir sebep bulunmadığından, anılan kararın ONANMASINA …
 
 ## Danıştay 6. D. 2021/4675 E., 2022/6873 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/833968800)
 
 Antalya ili, Muratpaşa ilçesi, … Mahallesi, … ada, … sayılı parselin akaryakıt ve servis istasyonu alanı olarak belirlenmesine yönelik nazım imar planının iptal edilmesi istemiyle yapılan başvurunun reddine ilişkin … tarih ve … sayılı büyükşehir belediye başkanlığı işlemi ile uygulama imar planının iptal edilmesi istemiyle yapılan başvurunun reddine ilişkin … tarih ve … sayılı ilçe belediye başkanlığı işleminin iptali istenilmiştir.
 
@@ -236,6 +258,8 @@ Dava konusu işlemlerin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahke
 
 ## Danıştay 6. D. 2018/442 E., 2021/12339 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/769820000)
+
 Danıştay Altıncı Dairesince verilen 22/06/2017 tarihli, E:2015/7080, K:2017/5165 sayılı kararın, 2577 sayılı İdari Yargılama Usulü Kanununun 54. maddesi uyarınca düzeltilmesi istenilmektedir.
 
 …
@@ -251,6 +275,8 @@ Danıştay Altıncı Dairesince verilen 22/06/2017 tarihli, E:2015/7080, K:2017/
 2....İdare Mahkemesince verilen ...tarihli E:..., K:...sayılı kararın BOZULMASINA …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2021/2986 E., 2021/2595 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/722596600)
 
 Adana İli, Kozan İlçesi, ...Mahallesi, ...ada, ...parsel sayılı taşınmazı kapsayan alanda Adana Büyükşehir Belediye Meclisi'nin ...tarih ... sayılı kararı ile onaylanan Adana-Kozan 4. Etap İlave ve Revizyon Nazım İmar Planı'nın iptali istenilmiştir.
 
@@ -276,6 +302,8 @@ Bu durumda, imar planına askıda yapılan itiraza askı süresinin son günün�
 
 ## Danıştay 6. D. 2016/9257 E., 2020/9941 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/633730900)
+
 İstanbul ili, Çatalca ilçesi, … Mahallesi, … Civarı, … pafta, … parsel sayılı taşınmazı kapsayan alanda yapılan 21.07.2014 onay tarihli 1/1000 ölçekli Çakıl Mahallesi Uygulama İmar Planı ile bu plana yapılan itirazın reddine ilişkin işlemin iptali istenilmiştir.
 
 …
@@ -299,6 +327,8 @@ Bu itibarla, davacının imar planına askı süresi içerisinde yaptığı itir
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize konu ... İdare Mahkemesinin … tarih ve E: …
 
 ## Danıştay 6. D. 2016/1790 E., 2020/9612 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/628640700)
 
 …
 

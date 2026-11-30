@@ -79,6 +79,8 @@ Somut olayda davacı taraf takibe konu bonoların mal alımı için verildiğini
 
 ## İstanbul BAM 13. HD 2026/569 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200280500)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili şirket aleyhine ......İcra Müdürlüğü’nün ... E sayılı takip dosyasında kambiyo senetlerine mahsus örnek 10 ödeme emri düzenlenerek gönderildiğinin öğrenildiğini, ödeme emrinin henüz müvekkiline tebliğ edilmediğini, takipten 01.06.2018 tarihinde .... İcra Müdürlüğü’nün ... talimat nolu dosyası ile uygulanan ihtiyati haciz nedeniyle haberdar olunduğunu ve icra takip dosyasında inceleme yapıldığını, icra takip dosyasının dayanağını oluşturan ...
 
 …
@@ -111,6 +113,8 @@ Dava, hukuki niteliği itibariyle dava konusu çek nedeniyle davacının davalı
 
 ## İstanbul BAM 44. HD 2026/454 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202206800)
+
 İcra Müdürlüğü'nün ... sayılı takip dosyasının incelenmesinde; davalı takip alacaklısı tarafından davacı takip borçlusuna karşı 250.000,00 TL'lik 3 adet bonolara dayalı olarak asıl alacak ve işlemiş faizi ile toplam 760.556,51 TL'nin tahsili için kambiyo senetlerine özgü haciz yolu ile takip başlatıldığı görülmüştür.04/07/2023 havale tarihli alınan bilirkişi raporunda özetle; borçlusu ..., kefili ..., alacaklısı ..., düzenleme tarihleri 31.12.2021, miktarları 250.000-TL olan 3 adet senet üzerinde ...'e atfen atılmış kefil imzalarının, ...'a ait karşılaştırma imzalarına kıyasla, ...'ın eli ürünü olmadığı kanaatine varıldığı sonucu bildirilmiştir.Davalı tarafça ön inceleme duruşmasının yokluklarında yapıldığı, ileri sürülmüş ise de, davanın mutlak defi niteliğinde imza itirazından kaynaklandığı, sunulu istinaf dilekçesine bakıldığında davalı yönünden hak kaybına uğratacak bir ihlalin bulunmadığı, davalı tarafça sunulacak bir delil bulunmadığı, savunma hakkı kısıtlanmamış olmakla bu nedenle istinaf talebinini yerinde bulunmadığı anlaşılmıştır.Menfi tespit davasında borçlu borcun varlığını inkar ediyorsa, kural olarak, hukukî ilişkinin varlığını ispat yükü davalı/alacaklıdadır ve
 alacaklı hukukî ilişkinin ( borcun ) varlığını kanıtlamak durumundadır.Senetteki imzanın borçluya ait olduğunun ispat külfeti senet elinde olup, takibe başlayan ve imzanın borçluya ait olduğunu iddia eden alacaklıya aittir. (HGK 26/04/2006 tarih, 2006/12-259 E., 2006/231 K. sayılı kararı) Bu durumda davanın niteliği itibari ile imzanın borçluya ait olduğunu kanıtlama külfeti alacaklıya aittir. Bu kapsamda imza inkarı tüm senet ilgililerine karşı öne sürülebilen mutlak def'i niteliğindedir.Bu açıklamalara göre, eldeki dava dava konusu bonolardaki kefil imzasının sahte olduğu iddiasına dayalı açılmıştır.
 
@@ -127,12 +131,16 @@ Bakırköy 4. Asliye Ticaret Mahkemesi'nin 25/10/2023 tarih, 2022/897 E., 2023/8
 
 ## İstanbul BAM 44. HD 2026/436 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202320900)
+
 31.10.2018 vadeli 10.000 USD tutarlı senet 05.11.2018 tarihinde senet şubeye ulaşmadığından ... hesabına senet karşılığı olarak havale edildiği, senet aslı teslim alınmadığı, 30.11.2018 vadeli 10,000 USD tutarlı senet 04.12.2018 tarihinde protesto edilip 07.12.2018 tarihinde protestolu olarak ... tarafından 5.600 USD nakit, 4.400 USD hesabından çekilerek ödenip senet teslim edildiği, 31.01.2019 vadeli senet 30.01.2019 tarihinde ... tarafından nakit olarak ödenerek senet teslim edildiği belirtilmiştir.Somut olayda davacılar tarafından İstanbul 3. İcra Müdürlüğü'nün .... sayılı icra takibine konu bonoların, ön yüzünde borçlu sıfatıyla ...'nun kefil sıfatı ile de ...'nun isimleri ve imzaların kendilerine ait olmadığını ileri sürdükleri, yapılan bilirkişi incelemesi neticesinde imzanın davacıların eli ürünü olmadığının tespit Bankada bulunmadığı gibi , taraflarca da dosyaya sunulamadığı, aynı imzaların atılıp atılmadığının tespit edilemediği gibi davacılar tarafından da ödendiğinin ispatlanamadığı, bu durumda davacıların aynı şekilde düzenlenen çekleri itirazsız ödeyerek davacıda güven oluşturduğu ve çelişkili davrandığı yönünde kanaat oluşmadığı anlaşılmaktadır.
 Bu durumda mahkemece davanın kabulüne karar verilmesi gerekirken, ödeme yapan ... ile organik bağ bulunduğu gerekçesiyle davanın reddine karar verilmesi yerinde görülmemiş, davacılar vekilinin istinaf başvurularının kabulüne, mahkeme kararının 6100 Sayılı HMK 353/1-b-2 maddesi gereğince kaldırılmasına, imza inkarı mutlak defilerden olup herkese karşı ileri sürülebileceğinden davanın kabulüne, davacıların davaya konu çeklerden dolayı davalıya borçlu olmadığının tespitine karar vermek gerekmiştir.İİK 72/5'e göre, "Dava borçlu lehine hükme bağlanırsa derhal takip durur.İlamın kesinleşmesi üzerine münderecatına göre ve ayrıca hükme hacet kalmadan icra kısmen veya tamamen eski hale iade edilir. Borçluyu menfi tespit davası açmaya zorlayan takibin haksız ve kötü niyetli olduğu anlaşılırsa, talebi üzerine, borçlunun dava sebebi ile uğradığı zararın da alacaklıdan tahsiline karar verilir.
 
 Takdir edilecek zarar, haksızlığı anlaşılan takip konusu alacağın (Değişik ibare:02/07/2012-6352 S.K./15.md.) yüzde yirmisinden aşağı olamaz."Somut olayda, çeklerin keşidecisi ve kefilinin davacı, lehtarının davalı olduğu anlaşılıyorsa da, bu durum davalı tarafın alacaklı olmadığını bile bile icra takibi başlattığına kesin olarak karine teşkil etmediğinden , somut olayda taraf iddia ve savunmaları göz önüne alınarak davacıları menfi tespit davası açmaya zorlayan takibin kötü niyetli olduğu dosya kapsamında ispat edilemediğinden davacıların kötü niyet tazminat talebinin de reddi gerekmiştir.Davalı alacaklı istinaf dilekçesinde, lehine kötü niyet tazminatına hükmedilmesi gerektiğini ileri sürmüş ise de, davanın kabulüne karar verilmekle, davalı vekilinin istinaf başvurusunun esastan reddine karar vermek gerekmiştir.Tüm bu nedenlerle davacılar vekilinin istinaf başvurusunun 6100 sayılı HMK 353/1-b/2 maddesi gereğince kabulüne, mahkeme kararının kaldırılmasına, davanın kabulüne, davalının istinaf başvurusunun 6100 sayılı HMK 353/1-b-1 maddesi gereğince esastan reddine dair karar verilmesi gerektiği kanaat ve sonucuna varılarak aşağıdaki hüküm kurulmuştur.
 
 ## Diyarbakır BAM 11. HD 2026/370 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202533600)
 
 Davalı taraf davaya cevap vermemiştir.
 
@@ -145,6 +153,8 @@ Kambiyo senetlerine ilişkin menfi tespit davalarında bedelsizlik iddiasının 
 1-) Davalı vekilinin istinaf isteminin KABULÜNE, İlk Derece Mahkemesinin yukarıda anılan kararının 6100 sayılı HMK'nın 353/1-a-6 maddesi uyarınca KALDIRILMASINA …
 
 ## Sakarya BAM 7. HD 2026/360 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199686800)
 
 İlk derece mahkemesince yapılan yargılama ve tüm dosya kapsamı birlikte değerlendirildiğinde; " ... 1-Arabuluculuk dava şartının bulunmaması sebebiyle davanın USULDEN REDDİNE ...
 
@@ -161,6 +171,8 @@ Dava; istirdat istemine ilişkindir.
 Hal böyle olunca düzenlemedeki istirdat davasının konusu rıza dışı elden çıkan çekin geri verilmesi davasını düzenleyen 6102 sayılı TTK'nın 792. maddesindeki davayı kapsamadığı, her ne kadar menfi tespit davası zorunlu arabuluculuğa tabi ise de; çek istirdatı ile birlikte açıldığından eldeki davanın arabuluculuğa tabi olmadığından istinaf başvurunun kabulü ile yerel mahkeme kararının kaldırılması gerektiği değerlendirmesiyle çoğunluk görüşüne katılmamaktayım.
 
 ## Ankara BAM 27. HD 2026/296 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197958300)
 
 Moritanyaya personel gönderilmesi ve sahada bazı işlere başlandığı iddiası ve nihayet taraflar arasındaki yoğun WhatsApp yazışmaları ile bir kısım fotoğraflar; sözleşmeye uygun olup olmadığı tam ispat edilememiş olmakla birlikte; bazı işlere ve faaliyetlere girişilmiş olduğunu gösterdiğini, bu bakımdan; davacının; davalı taşeronun hiçbir faaliyet gerçekleştirmediği şeklindeki fesih sebebinin haklı olup olmayacağını takdir yetkisinin mahkemeye ait olduğunu, dava konusu teminat çekinin kullanılabilmesi için; hakedişlerin ödenmemiş olması şartının gerçekleşmesi gerektiği, somut olayda; hak edişlerin ödenmediği her iki tarafın da kabulünde olduğu; çekin amacı; davalının hakedişlerinin ödenmemesi halinde bu riski güvence altına almak olduğu göz önünde bulundurularak; bu konudaki takdir yetkisinin mahkemeye ait olduğunu, taraflar arasında akdedilen taşeronluk sözleşmesinde; teminat olarak verilmesi kararlaştırılan senede ilişkin detaylı ve senedi ferdileştirecek bilgilere yer verilmediği; senet üzerinde de bu konuda bir bilgi olmadığı; ancak her iki taraf da bu senedin bir teminat senedi olduğu konusundaki kabulleri karşısında; bunun bir teminat çeki olup olmayacağı konusundaki takdir
 yetkisinin mahkemeye ait olduğunu, davalı tarafında ticari defter kayıtlarına göre davacıdan alacaklı olduğu 161.081,20-TL bedelli alacağının 01.12.2019 tarihinde davalı tarafından davacı adına düzenlenen A-011311 seri nolu, 28.000-USD bedelli, konusu "Suudi Arabistan Elçiliği (Moritanya) Elektrik ve Mekanik İşleri Yapım İşi Bedeli" olarak belirtilen bir faturadan kaynaklandığı belirtildiği belirtilen bu bilirkişi kurulunun raporu denetime açık ve hüküm kurmaya uygun olduğu kanaatine ulaşıldığı borçlu olmadığının tespitini isteyen davacı şirketin davalı şirketten Moritanya ülkesinde Suudi Arabistan Büyükelçilik binasının yapım işi için 20/09/2019 tarihli taşeron sözlemesi imzaladıkları, davacı taraf "Sözleşmenin imzalandığı tarihten bugüne kadar ne bir danışmanlık ne de bir işçilik faaliyeti gerçekleştirilemediği; ayrıca sözleşmenin 6.

@@ -103,6 +103,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2025/145 E., 2025/4650 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188946800)
+
 Temyize konu kararın usul ve hukuka aykırı olduğu iddiasıyla bozulması gerektiği ileri sürülmektedir.
 
 …
@@ -116,6 +118,8 @@ Davanın yukarıda özetlenen gerekçeyle kısmen karar verilmesine yer olmadı�
 …
 
 ## Danıştay 6. D. 2024/1173 E., 2025/4647 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188690000)
 
 …
 
@@ -137,6 +141,8 @@ Dava konusu işlemin iptaline ilişkin Mahkeme kararına yönelik olarak yapıla
 
 ## Danıştay 6. D. 2021/2450 E., 2025/3826 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191375500)
+
 …
 
 ... İdare Mahkemesince verilen... tarih ve E:..., K:..., sayılı kararda; dosyanın ve mahallinde yaptırılan keşif ve bilirkişi incelemesi sonucu düzenlenen raporun birlikte değerlendirilmesinden, imar planı değişikliği yapılmasını gerektiren bilimsel, teknik nesnel gerekçelerin olmaması ve kamusal açık alanların, halk sağlığı ve afet durumlarında kullanılabilmesi için de korunarak çoğaltılması gerekmesi karşısında yeşil ya da açık alan miktarını azaltmak yerine arttıran imar planı değişikliklerinin kentin gelişimine katkı sağlayacağı sonucuna varılmıştır.
@@ -154,6 +160,8 @@ Yargılama devam ederken, 1/5000 ölçekli nazım imar planı bulunmayan bölge 
 Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile anılan kararının kaldırılarak yukarıda özetlenen gerekçeyle davanın reddi yolundaki temyize konu ... Bölge İdare Mahkemesi... İdari Dava Dairesinin... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2022/9380 E., 2025/3382 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183706800)
 
 …
 
@@ -173,6 +181,8 @@ Dosyanın incelenmesinden, uyuşmazlık konusu taşınmazın Kombina Kentsel Dö
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:...
 
 ## Danıştay 6. D. 2021/6804 E., 2025/2412 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163411500)
 
 Mülkiyeti hazineye ait Antalya ili, Serik ilçesi, ... Mahallesi, ... ada, .. parsel sayılı taşınmaza yönelik olarak Kültür ve Turizm Bakanlığınca 08/05/2014 tarihinde onaylanan 1/5000 ölçekli nazım ve 1/1000 ölçekli uygulama imar planı değişikliklerinin iptali istenilmiştir.
 
@@ -247,6 +257,8 @@ olanak bulunmamaktadır.'' gerekçeleriyle bozulduğu ve dava konusu işlemin ip
 Dava konusu işlemin İPTALİNE …
 
 ## Danıştay 6. D. 2023/5135 E., 2025/1284 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1154304600)
 
 Dava konusu taşınmaz üzerinde düzenli dikilmiş çok sayıda ağaç ve dört adet yapının bulunduğu, uyuşmazlık konusu 1/5000 ölçekli nazım ve 1/1000 ölçekli uygulama imar plan değişikliğinin hazırlık aşamasında bölgede yaşayanların talep, istek ve itirazlarına yönelik anket çalışması yapılmadığı, plan değişikliğinin bilimsel ve teknik bir gerekçeye dayanmadığı, parsele özel ve yoğunluk artırıcı nitelik taşıdığı, taşınmazın bulunduğu mahallede konut ihtiyacı bulunduğuna ilişkin bir verinin bulunmadığı, plan değişikliğiyle artan nüfusun ihtiyacı olan sosyal ve teknik alt yapı alanının ayrılmadığı, yine tanımlanan nüfustan kaynaklanan trafik ve otopark sorunlarına yönelik herhangi bir öneri getirilmediği, eşdeğer alan ayrılmadığı, bölgenin genel plan kurgusunun parsel bazında yapılan plan değişikliğiyle bozulduğu, 6.2. sayılı plan notunda park alanında kapalı otopark yapılabileceğinin öngörüldüğü, planda park alanı ayrılmış şekilde gösterilmişse de konut alanının ihtiyacı olan otoparkın da park alanında yapılacağının anlaşıldığı ve kapalı otoparkın inşaat emsaline dahil olup olmadığının belirli olmadığı iddialarıyla dava konusu plan değişikliklerinin hukuka aykırı olduğu ileri sürülerek
 iptali istenilmektedir.

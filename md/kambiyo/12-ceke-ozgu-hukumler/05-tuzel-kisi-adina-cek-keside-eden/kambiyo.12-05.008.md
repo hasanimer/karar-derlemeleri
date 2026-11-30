@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Kayseri BAM 6. HD 2022/2338 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/830747600)
+
 DAVALI VEKİLİ'NİN İLK DERECE MAHKEMESİNE SUNMUŞ OLDUĞU CEVAP DİLEKÇESİNDEN ÖZETLE: Davacının itirazlarında temel olarak borcun mevcut olmadığını, kambiyo evrakının ve imzanın sahte olduğunu iddia etmiş ise de; öncesinde davacı vekili tarafından takibin iptali ve imzaya itiraz için açılan davada, Kayseri 3. İcra Hukuk Mahkemesi'nin 2020/739 Esas ve 2021/155 Karar sayılı ilamı ile ödeme emrini öğrenme tarihinin 20/11/2020 olarak tespitine ve süre aşımı nedeniyle imzaya itiraz davasının reddine karar verildiğini, kararın Kayseri Bölge Adliyesi 5.
 
 …
@@ -35,6 +37,8 @@ HMK'nın 353/1-a.6 md. gereğince, KAYSERİ 1.ASLİYE TİCARET MAHKEMESİ'nin is
 
 ## Erzurum BAM 1. HD 2022/1855 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/831866400)
+
 Davalı vekili cevap dilekçesinde özetle, davacı tarafa hiçbir borcunun bulunmadığını, davacı ile arasında varılan sözlü mutabakat uyarınca davacının .....
 
 …
@@ -48,6 +52,8 @@ Davalı vekilinin istinaf başvurusunun KABULÜ ile, HMK’nın 353/1-a.6 maddes
 
 ## Ankara BAM 22. HD 2022/1800 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847771100)
+
 Mahkemece, davaya konu her iki çekte davacı keşideci şirket adına atılı imzaların davacı şirket yetkililerinin eli ürünü olduğunun kesin olarak kanıtlanamadığı, bu nedenle davacı şirketin davaya konu iki adet çek ve bu çeklere dayanılarak başlatılan icra takibi nedeni ile davalıya borçlu olmadığının kabulü gerektiği, davalı çeki ciro yolu ile elde ettiği için keşidecinin imzasının şirket yetkililerinin eli ürünü olup olmadığını bilmesinin mümkün olmadığı, bu nedenle davacının tazminat isteğinin koşulları oluşmadığı gerekçesi ile Davanın Kabulüne, Davacının davalıya Ankara 28. İcra Müdürlüğünün 2013/17031 Esas sayılı icra takip dosyasının dayanağı olan ...
 
 …
@@ -55,6 +61,8 @@ Mahkemece, davaya konu her iki çekte davacı keşideci şirket adına atılı i
 ATK Fizik İhtisas Dairesi Adli Belge İnceleme Şubesi tarafından düzenlenen 21.11.2018 tarihli raporda ise, temin edilen şirket yetkililerine ait imzalar iki grupta değerlendirilmiş, birinci grup mukayese imzalar ile çeklerde yer alan şirket yetkilisine ait imzalar arasında uygunluk ve benzerlikler tespit edilmekle birlikte, ikinci grup mukayese imzalar ile çeklerde yer alan imzalar arasında farklılıklar bulunduğu tespit edilmiştir.
 
 ## Ankara BAM 22. HD 2022/1467 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/829026900)
 
 İhtiyati tedbire itiraz eden davalı vekili tarafından; Çekin keşide tarihinin tahrif edildiği/sahte olduğu iddiası mesnetsiz olup somut deliller ile çürütüldüğünden 'sahtecilik' gerekçesinin dosya kapsamı ile uyumsuz olduğu, Savcılık dosyasına, Ankara 10.
 İcra Mahkemesinin 2021/35 E. sayılı dosyasına yansıyan ve dosyaya sunulan cevap dilekçesi ekinde yer alan 'çek teslim bordrosu'na göre 27.02.2020 tarihinde çekin davacı-borçlu şirket yetkilisine teslim alan sıfatı ile teslim edildiği, çek bilgilerinin dava konusu çeke ait olduğu ve keşide tarihinin açıkça 04.01.2021 tarihi olduğu görüldüğü, çek teslim bordrosunda teslim alan kısmında ise davacı-şirketin kaşesi ile yetkilisinin imzasının olduğunun da hiçbir kuşkuya yer vermeyecek şekilde ortada olduğu, dolayısıyla davacı-borçlunun çekin keşide tarihinde kendilerinden sonra tahrifat yapıldığı ve bundan kendilerinin haberi ve sorumluluğu olmadığı yönündeki iddialarının gerçek dışı olduğu, çek davacı tarafından ...'a ibraz edildikten sonra ve bankada herhangi bir işlem görmeden geri alınmış ve keşide tarihi keşidecinin bizzat kendi parafı ile onanarak 04.01.2021 olarak değiştirilmiş ve akabinde davacı borçluya verildiği, davacı-borçlu tarafından da kendisinden sonra gelen cirantaya teslim edildiği, ayrıca çekin keşide tarihi yanında keşideci tarafından atılmış paraf da bulunduğu, cirodaki temsile yönelik iddiaların da soyut mesnetsiz olduğundan bu gerekçe ile verilen tedbir kararının

@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2018/3375 E., 2021/10601 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/710737200)
+
 Dava konusu imar planı değişikliğinin bilimsel, nesnel, ve teknik gerekçelere dayanmaması nedeniyle Mekansal Planlar Yapım Yönetmeliğine aykırı olduğu, 22.355,28 m2 yüzölçümüne sahip alanın, imar planındaki kentsel ve ortak bir kullanım olan ve kamusal bir işlev taşıyan kamu tesis alanı kullanımının özel bir işlev olan turizm+ticaret+konut alanına çevrilmesinin, Mekansal Planlar Yapım Yönetmeliğinin işlemin kamu yararı amacıyla yapılması gerektiği kuralını ihlal ettiği, kamu tesis alanının teknik olarak uygulanmasının mümkün olmadığını kanıtlayan bir analizin plan açıklama raporunda yer almadığı, dava konusu parselin metropoliten alan içerisinde yer alan büküklük yönünden ender, dolayısıyla değeri yüksek bir taşınmaz olduğu, parsel bazında yapılan müdahale ile kamusal kullanımdan çıkartılması halinde gelecekte kamuya ayrılan arazilerin kalmaması riskinin bulunduğu, kamusal kullanımdan ticari kullanıma dönüştürülmesi sonucunda taşınmazın değerinde önemli bir artışın gerçekleşeceği ve ihtiyaç halinde çok yüksek maliyetlerle kamulaştırma yapılmasının gerekeceği, kamu tesis alanının eş değeri ayrılmadan kaldırılmasının imar mevzuatına aykırı olduğu, dava konusu imar planı
 değişikliğinin bölgedeki yoğunluğu artırıcı nitelikte olduğu, konut kullanımının turizm+ticaret+konut alanının %70'ini aşmaması gerektiğine ilişkin plan hükmüne göre yapılan hesaplama sonucunda 246 kişi ilave nüfus tespit edildiği, bu ilave nüfusun ihtiyacı olan gerekli sosyal ve teknik altyapı alanının ayrılmadığı, alt ve üst yapı açısından ciddi sorunlar yaratacağı, söz konusu plan değişikliği ile ayrılan park ve yol alanının Yönetmelikte belirtilen standartları karşılamadığı, işlemin iptaline karar verilmesi gerektiği ileri sürmektedir.
 
@@ -42,6 +44,8 @@ Planlama alanı içerisinde sosyal altyapı alanı olarak sadece park alanının
 
 ## Danıştay 6. D. 2018/6139 E., 2021/10541 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/701626600)
+
 İdare Mahkemesince, uyuşmazlığa konu alana ilişkin olarak dava konusu 1/5000 ölçekli nazım imar planında kabul edilen hakim arazi kullanım kararlarının, alt ölçekli planlar için bağlayıcı etkisi bulunan üst ölçekli plan olan 1/25000 ölçekli revizyon nazım imar planına uygun olmadığı anlaşıldığından, planların kademeli birlikteliği ilkesinin yerine getirilmemiş olması nedeniyle dava konusu 1/5000 ölçekli nazım imar planı değişikliğine ilişkin belediye meclis kararında hukuka uyarlık bulunmadığı sonucuna varılmıştır.
 
 …
@@ -57,6 +61,8 @@ Her ne kadar idare mahkemesince dava konusu parselin 1/25000 ölçekli nazım im
 Yukarıda özetlenen gerekçeyle dava konusu işlemin iptali yolunda verilen .... İdare Mahkemesinin ... tarihli, E:…, K:... sayılı kararına karşı yapılan istinaf başvurusunun reddine dair ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararın BOZULMASINA …
 
 ## Danıştay 6. D. 2016/1937 E., 2021/6642 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/713956800)
 
 16.11.2015 onay tarihli İzmir-Manisa Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planı değişikliğinin iptali istenilmektedir.
 
@@ -75,6 +81,8 @@ Diğer kısımlar yönünden DAVANIN REDDİNE …
 
 ## Danıştay 6. D. 2019/19379 E., 2021/6603 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686958600)
+
 Davacının sübjektif dava açma ehliyetinin bulunmadığı, dava konusu Yönetmeliğin yürütmenin durdurulması kararı verilen hükümlerinin uygulanmasına zaten hukuken imkan olmadığı, belirtilen dava konusu düzenlemelerin tamamının Danıştay Altıncı Dairesi ile Danıştay İdari Dava Daireleri Kurulu kararları ve değerlendirmeleri doğrultusunda yapıldığı, dava konusu 25/07/2019 tarih ve 34082 sayılı Resmi Gazete'de yayımlanan Planlı Alanlar İmar Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmeliği Genel Gerekçesinde;
 "TMMOB Mimarlar Odası tarafından "03/07/2017 tarihli Resmi Gazete'de yayımlanan Planlı Alanlar İmar Yönetmeliğinde değişiklik yapılmasına dair 30/09/2017 tarihli Resmi Gazete'de yayımlanan Yönetmelik değişikliğinin bir kısım maddelerinin iptali ve yürütülmesinin durdurulması" talebiyle, Bakanlık aleyhine Danıştay Altıncı Dairesinin E:2017/7567, E:207/4783, E:2017/4842 ile E:2017/4840 sayılı dosyalarında açılan davalarda, Planlı Alanlar İmar Yönetmeliğinin muhtelif maddelerinin yürütmesinin durdurulmasına karar verildiği, yürütmenin durdurulması kararlarına karşı yapılan itirazların incelenmesi neticesinde, Danıştay İdari Dava Daireleri Kurulunun kararlarında; itirazların bir kısmının reddedildiği, bir kısmının kabul edildiği ve yürütmenin durdurulması kararının kaldırıldığı, Planlı Alanlar İmar Yönetmeliği söz konusu kararlar ve gerekçeleri dikkate alınarak revize edildiği ifadesinin yer aldığı, yargı kararı gereğinin yerine getirildiği, dava konusu işlemde hukuka aykırılık bulunmadığı savunulmaktadır.
 
@@ -83,6 +91,8 @@ Davacının sübjektif dava açma ehliyetinin bulunmadığı, dava konusu Yönet
 Uyuşmazlık bu çerçevede ele alındığında, Yönetmeliğin 19. maddesinin 1. fıkrasının (f) bendinin 1. alt bendinde yer alan "muayenehane", "lokanta", "pastane" ve "sağlık kabini" kullanımlarının, Mekansal Planlar Yapım Yönetmeliği eki plan gösterimlerinde herhangi bir lejant ile gösterilmediği, bu fonksiyonlara karşılık gelen başka herhangi bir lejant da bulunmadığı anlaşılmakta olup, bu haliyle bunların yer seçimi kararlarının, imar planında konut kullanımından bağımsız, ayrı ayrı değerlendirilmesi zorunluluğunun olmadığı, diğer bir deyişle bu kullanımların konut kullanımı kapsamında yer alabileceğinin kabulü gerekmektedir.
 
 ## Danıştay 6. D. 2017/3629 E., 2021/6375 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685524600)
 
 Uyuşmazlık konusu 1/100.000 ölçekli Mersin-Adana Çevre Düzeni Planının, aşağıda başlıklar halinde detaylı olarak yer verilen iddialar ile hukuka aykırı olduğu ileri sürülerek iptali istenilmektedir.
 
@@ -101,6 +111,8 @@ Dahası, bu inceleme sürecinin sonucunda ulaşılan bulgular somut plan kararla
 
 ## Danıştay 6. D. 2016/13803 E., 2021/6215 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686429800)
+
 Dava konusu işlemde şehircilik ilkelerine, planlama esaslarına ve kamu yararına aykırılık bulunmadığı ileri sürülerek davanın reddi gerektiği savunulmaktadır.
 
 …
@@ -112,6 +124,8 @@ Ancak sorun bunun ötesinde ilgili plan ve plan lejantında yer alamayan bir kul
 Yayla Koridoru-Yeşil Yol Projesi" hususu yönünden oyçokluğu, diğer hususlara ilişkin olarak oybirliği ile davanın DAVANIN REDDİNE …
 
 ## Danıştay 6. D. 2018/7547 E., 2021/6105 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/677121000)
 
 …
 
@@ -127,6 +141,8 @@ Açıklanan nedenlerle,… Bölge İdare Mahkemesi … İdari Dava Dairesince ve
 
 ## Danıştay 6. D. 2019/19213 E., 2021/6069 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/680178100)
+
 Mekansal Planlar Yapım Yönetmeliğinde teknik alt yapı alanları içerisinde yer alan trafo alanları ayrı bir lejant gösterimine sahip olup, yönetmelik eki tabloda belirtilen asgari alan büyüklüklerinin azaltılması mümkün değildir. Büyük alan kullanımı gerektiren trafo kullanımlarının nazım ve uygulama imar planı ölçeğinde, küçük alan kullanımı gerektiren trafo kullanımlarının ise uygulama imar planında gösterilmesi gerekmektedir. Trafo merkezlerinin yaşamsal tehlike barındıran kullanımlar olması nedeniyle bu tehlikenin bertaraf edilmesi için çevresinden usulüne uygun bir biçimde izole edilmesi, planlama sırasında da trafo alanlarına komşuluğu bulunan çevre kullanımlarının bu niteliğine uygun olarak belirlenmesi gerekmektedir. Trafo alanının imar mevzuatında düzenlenme şekli ve belirtilen niteliği göz önünde bulundurulduğunda, park kullanımı ile bağdaşmadığı açık olup, bu nedenle hangi koşulda olursa olsun park ile trafonun bir arada bulunmaması, birbirinden ayrılması gerektiğinden, park alanı içerisinde trafo yapılmasına olanak sağlayan dava konusu düzenlemede imar mevzuatına ve kamu yararına uyarlık bulunmamaktadır.
 
 …
@@ -136,6 +152,8 @@ Yönetmeliğin eki Ek-10 Form-19 ile Ek-10 Form-19 Yapı Ruhsatı Formu Föy2/a 
 …
 
 ## Danıştay 6. D. 2018/1160 E., 2021/6014 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/677130200)
 
 …
 
@@ -151,6 +169,8 @@ Açıklanan nedenlerle, ... İdare Mahkemesince verilen … tarih ve E:…, K:�
 
 ## Danıştay İdare Dava Daireleri Kurulu 2020/2062 E., 2021/449 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785092000)
+
 …
 
 nda belirtildiği gibi TBMM tarafından kabul edilen ve kesinlik kazanan uluslararası anlaşmanın 7. maddesi uyarınca Türkiye Cumhuriyetinin nükleer güç santral bileşeni olarak belirlenen alanı yükleniciye lisansı ve alt yapısı kesin bir şekilde tahsis etmekle yükümlü kılındığı gözetildiğinde, yer seçimi yapılıp Türkiye Atom Enerjisi Kurumunca 1976 yılında lisans verilen ve Orman Genel Müdürlüğünce arazi tahsisi yapılan bir kamu yatırımın 1/100.000 ölçekli plana işlenmesinin planlama sürecinin doğal ve zorunlu bir parçası olduğu, …
@@ -164,6 +184,8 @@ Nitekim söz konusu turizm tesis alanına yönelik gösterimin, dava konusu Çev
 Kararın, yukarıda belirtilen kısımlar dışında kalan dava konusu planın iptaline ve karar verilmesine yer olmadığına yönelik hüküm fıkrasının ONANMASINA …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2020/1890 E., 2021/290 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685942300)
 
 …
 
@@ -180,6 +202,8 @@ Parsel malikinin ... tarih ve ... sayılı kararla onaylanan 1/1000 ölçekli uy
 
 ## Danıştay İdare Dava Daireleri Kurulu 2019/3021 E., 2021/119 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/669165000)
+
 …
 
 .... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; bilirkişi ücretinin yatırılmaması nedeniyle, dosya üzerinden yapılan inceleme sonucunda dava konusu imar planı değişikliğinde şehircilik ilkelerine, planlama esaslarına ve kamu yararına aykırılık bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
@@ -193,6 +217,8 @@ Bir çok parseli içine alan planda özellikle uygulama imar planı aşamasında
 Davanın reddine ilişkin İdare Mahkemesi kararına yönelik olarak yapılan istinaf başvurusunun yukarıda özetlenen gerekçeyle kabulü, kararın kaldırılması, dava konusu imar planlarının iptali yolundaki ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin temyize konu ... tarih ve E:..., K:... sayılı ısrar kararının yukarıda belirtilen gerekçeyle ONANMASINA …
 
 ## Danıştay 6. D. 2019/19471 E., 2020/13663 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/643759600)
 
 Danıştay Altıncı Dairesinin 06/06/2016 tarihli, E:2016/931, K:2016/3635 sayılı bozma kararına uyularak verilen temyize konu kararda, dosyada bulunan bilgi ve belgelerin birlikte değerlendirilmesinden, dava konusu imar planlarının dayanağını oluşturan İzmir Valiliğinin … tarih ve … sayılı toplu konut sahası belirleme işlemin iptali istemiyle açılan davanın ... İdare Mahkemesinin … tarihli E:…, K:…. sayılı kararı ile reddine karar verildiği dikkate alındığında;
 İzmir İli, Karşıyaka İlçesi, … bölgesinde yaklaşık 135 ha.lık alanın toplu konut alanı olarak ilan edilmesi üzerine hazırlanan dava konusu 1/25.000, 1/5.000 ve 1/1000 ölçekli imar planı değişikliklerinin; söz konusu bölgede deprem yönetmeliğine göre toplu konut yapılmasında gerekli zemin iyileştirmeleri ve depreme dayanıklı yapı yapılması koşuluyla jeolojik olarak sakınca bulunmadığı, plan değişikliğine konu bölgenin geçmişten gelen eğilimler doğrultusunda toplu konut yapılaşmasına aykırı bir bölge olmaması nedeni ile davaya konu plan değişikliklerinde şehircilik ilkelerine ve kamu yararına aykırılık taşımadığı gibi üst ölçekli planlarla kademeli birliktelik ilkesine uygun olduğu, toplu konut alanı olarak ilan edilen bölgenin plana işlenmesi amacını taşımakla birlikte nesnel ve teknik gerekçelere dayandırılmış olduğu, bu çerçevede 2985 sayılı Toplu Konut Kanununun amaç ve kapsamı doğrultusunda verilen görevlerin yerine getirilmesi amacıyla 135 ha.lık alanın toplu konut alanı olarak ilan edilmesi üzerine bölgeye ilişkin olarak ilgili yasanın verdiği görev ve yetkiye dayanarak çevre ve imar bütünlüğünü bozmayacak şekilde hazırlanan dava konusu … bölgesi 1/25.000, 1/5.000 ve 1/1000
@@ -216,6 +242,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin temyize konu … İda
 
 ## Danıştay 6. D. 2015/5974 E., 2020/13035 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/673461700)
+
 Davaya konu planın aşağıda her bir başlıkta ayrıntılı olarak yer verilen iddialar doğrultusunda şehircilik ilkelerine, planlama esaslarına ve kamu yararına aykırı olduğu ileri sürülmektedir.
 
 …
@@ -231,6 +259,8 @@ II-2 Dava dilekçesinde; Planın 5.23. sayılı maddesinde: "Bu planda kentsel y
 Dava konusu 1/100000 ölçekli Çevre Düzeni Planının Antalya merkez yerleşmesi ile havaalanı arasındaki ... bölgesi, Antalya ... bölgesi, Antalya Batı Çevre Yolu olarak tanımlanan bölgede ... ve ... Çayları arası Antalya ..., Antalya ... ve Antalya ... ve ..., Isparta ...-... Beldesi, Antalya ...-...-..., ...'ün güneyinde bulunan 2B alanlarının tercihli kullanımına ilişkin plan kararları ile 9.7 sayılı plan notu bakımından oybirliğiyle, 5.36 plan notu bakımından oyçokluğuyla İPTALİNE …
 
 ## Danıştay 6. D. 2016/8260 E., 2020/11727 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/641948900)
 
 …
 

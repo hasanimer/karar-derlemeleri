@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2020/5854 E., 2024/3139 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1072529500)
+
 …
 
 ....
@@ -44,6 +46,8 @@ Davanın yukarıda özetlenen gerekçeyle parselasyon işleminin iptali, imar pl
 
 ## Danıştay 6. D. 2023/7105 E., 2024/3029 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1072318700)
+
 Yapılaşma ve nüfus yoğunluğunu arttıran, parçacıl bir yaklaşımla ele alınan dava konusu imar planlarının, meri imar planlarının bütünselliğini zedeleyici nitelikte olması nedeniyle uyuşmazlık konusu taşınmazın bulunduğu alandaki sosyal ve teknik alt yapı alanları dengesi ile merkez fonksiyonunun bozulduğu, alana ilave edilen nüfusa hizmet etmek üzere gerekli sosyal ve teknik alt yapı alanları ayrılmadığı gibi kaldırılan sosyal kültürel tesis alanına karşılık mahiyetindeki eş değer yerin ayrılmadığı, dava konusu işlemlerin iptali ve öncelikle yürütmesinin durdurulması gerektiği, ileri sürülmüştür.
 
 …
@@ -55,6 +59,8 @@ TMMOB Mimarlar Odası, yasalara, planlama ve şehircilik ilkelerine aykırı ima
 1\. 12.04.2023 tarihli, 7074 sayılı Cumhurbaşkanlığı kararı ile onaylanan ve 13.04.2023 tarihli, 32162 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 1/5000 ölçekli nazım ve 1/1000 ölçekli uygulama imar planlarının İPTALİNE …
 
 ## Danıştay 13. D. 2023/1418 E., 2024/2923 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170287400)
 
 …
 
@@ -74,6 +80,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptali yolundaki... İdare
 
 ## Danıştay 6. D. 2020/10360 E., 2024/2888 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129175100)
+
 Arazi ve Arsa Düzenlemeleri Hakkında Yönetmeliğin …
 
 …
@@ -89,6 +97,8 @@ Yönetmeliğin iptali istenilen diğer maddelerinin ise İmar Kanununa göre yap
 Arazi Ve Arsa Düzenlenmeleri Hakkında Yönetmeliğin 8.maddesi yönünden DAVANIN REDDİNE …
 
 ## Danıştay 6. D. 2021/10645 E., 2024/2713 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1069538900)
 
 …
 
@@ -111,6 +121,8 @@ Parselasyon işleminde imar planına ve Yönetmelik kullarına göre düzenleme 
 Davanın yukarıda özetlenen gerekçeyle ehliyet yönünden reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2020/313 E., 2024/1529 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1054941500)
 
 …
 
@@ -136,10 +148,14 @@ Davanın yukarıda özetlenen gerekçeyle süre aşımı nedeniyle reddine iliş
 
 ## Danıştay İdare Dava Daireleri Kurulu 2022/3864 E., 2024/1375 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1096149100)
+
 Dava konusu taşınmaza ilişkin imar planlarına dava açıldığından bu planlara dayanak olan karara karşı dava açma ehliyetlerinin olduğu, anılan taşınmazın özelleştirme kapsam ve programına alınmasıyla planlama yetkisinin özelleştirme idaresine geçtiği, kamu kullanımına tahsis edilmiş olan taşınmazın özelleştirilmesi suretiyle imar planlarında şahıslar lehine özel kullanım kararlarının alındığı, Cumhurbaşkanı kararının kamu yararı, planlama esasları ve şehircilik ilkelerine aykırı olduğu, dava konusu parselin özelleştirme programına alındığı tarihte 1/5000 ölçekli Nazım İmar Planında, “Kamu Eğitim ve Dinlenme Tesisleri Alanı” ve 1/1000 ölçekli Nazım İmar Planında “Üniversite Eğitim ve Dinlenme Alanı” olarak kullanım kararlarında yer aldığı, imar planındaki bu kullanım kararının Mekansal Planlar Yapım Yönetmeliğinde “Sosyal Altyapı Alanı” olarak tarif edildiği, İmar Kanunu ve ilgili yönetmelik uyarınca sosyal altyapı alanlarının imar planı değişiklikleriyle kaldırılamayacağı, dava konusu kararın anılan parsele yönelik imar planlarının hukuka aykırı şekilde değiştirilmesine neden olduğu, imar planlarındaki kullanım kararları ve imar planı değişikliği yapılıp yapılamayacağı
 gözetilmeksizin parselin özelleştirme kapsam ve programına alınmasının hukuka aykırı olduğu ileri sürülmüştür.
 
 ## Danıştay 6. D. 2022/1376 E., 2024/1341 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1057879100)
 
 …
 
@@ -162,6 +178,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına kar
 …
 
 ## Danıştay 6. D. 2022/1914 E., 2024/1056 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1051611800)
 
 …
 
@@ -187,6 +205,8 @@ Her ne kadar müteveffa davacı tarafından, belde sakini sıfatıyla kamu yarar
 
 ## Danıştay İdare Dava Daireleri Kurulu 2024/398 E., 2024/1042 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1069914200)
+
 Bu durumda, imar planlarına karşı açılacak olan davaların, bu planlardan doğrudan meşru ve güncel menfaati ihlal edilen parsel malikleri tarafından açılabileceği, parselde zilyet veya parsel üzerindeki taşınmazlara ilişkin yapı kayıt belgesi bulunan kişilerin dava açma haklarının bulunmadığı, dava tarihi itibarıyla dava konusu taşınmazlarda mülkiyet ilişkisi bulunmayan davacının planlara karşı dava açmakta meşru ve güncel menfaatinin bulunmadığı gerekçesiyle davanın ehliyet yönünden reddine karar verilmiştir.
 
 …
@@ -194,6 +214,8 @@ Bu durumda, imar planlarına karşı açılacak olan davaların, bu planlardan d
 Davanın ehliyet yönünden reddine ilişkin Danıştay Altıncı Dairesinin temyize konu 02/11/2023 tarih E:2023/4206, K:2023/7867 sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2022/9216 E., 2024/1037 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1052430500)
 
 …
 
@@ -214,6 +236,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin İdare M
 
 ## Danıştay İdare Dava Daireleri Kurulu 2023/2711 E., 2024/521 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1111890500)
+
 Uyuşmazlıkta, 1136 sayılı Kanun'un 76. maddesinde sayılan Baroların görevleri göz önünde bulundurulduğunda, dava konusu 1/25000 ölçekli ... İl Çevre Düzeni Planında yapılan değişikliğin, doğrudan davacı Baro'nun hak ve menfaatlerini etkilemediği; anılan Kanun maddesinin de davacı Baro'ya hukuken böyle bir hak tanımayacağı açık olduğundan dava konusu plan değişikliği ile ... Barosu arasında menfaat ilişkisinin bulunmadığı sonucuna ulaşıldığı gerekçesiyle davacılardan ... Basrosu bakımından davanın ehliyet yönünden reddine karar verilmiştir.
 
 …
@@ -221,6 +245,8 @@ Uyuşmazlıkta, 1136 sayılı Kanun'un 76. maddesinde sayılan Baroların görev
 Davacılardan ... Barosu bakımından davanın ehliyet yönünden reddine ilişkin Danıştay Altıncı Dairesinin temyize konu 18/05/2023 tarih ve E:2022/8843, K:2023/4792 sayılı kararının ONANMASINA …
 
 ## Danıştay 6. D. 2021/11140 E., 2024/55 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1051173600)
 
 …
 
@@ -239,6 +265,8 @@ Dava konusu parselasyonun dayanağı olan Manavgat (Antalya) ... 1/1000 ölçekl
 Davanın yukarıda özetlenen gerekçeyle kısmen reddine kısmen karar verilmesine yer olmadığına ilişkin mahkeme kararına yönelik olarak yapılan istinaf başvurusunun gerekçe eklenilmek suretiyle reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:... , K:.. sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2019/21426 E., 2024/9 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047995300)
 
 …
 
@@ -259,6 +287,8 @@ Davanın reddine dair İdare Mahkemesi kararına karşı yapılan istinaf başvu
 …, K:… sayılı kararının, dava konusu 1/5000 nazım imar planında; taşınmazın ''12 metre enkesitli yol alanına'' ilişkin kısmının ONANMASINA …
 
 ## Danıştay 6. D. 2021/5954 E., 2023/10154 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1096562600)
 
 Çevre ve Şehircilik Bakanlığının... tarih ve ... sayılı işlemi ile onaylanan parselasyonun İstanbul ili, Başakşehir ilçesi, ... Mahallesi, ... sayılı parseli de kapsaması gerektiği yönünde anılan parselasyona askı süresi içerisinde yapılan itirazın zımnen reddine ilişkin işleminin iptali istemiyle açılan davanın ehliyet yönünden reddi yolundaki... İdare Mahkemesinin ...tarih ve E:..., K:... sayılı kararına karşı yapılan istinaf başvurusunun reddine dair ... Bölge İdare Mahkemesi... İdari Dava Dairesince verilen ... tarih ve E:..., K:... sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
 

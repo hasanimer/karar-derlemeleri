@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2023/6823 E., 2023/9919 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047810000)
+
 Antalya ili, Muratpaşa ilçesi, .. Mahallesi, … ada, … sayılı parselin 722 m²sinin 2.093.800,00.-TL bedel karşılığında davacıya satışının uygun bulunmasına ilişkin … tarih ve … sayılı belediye encümeni kararının, söz konusu taşınmazın m² rayiç değerinin tespitine ve taşınmazın toplam değerinin 2.093.800,00.-TL olarak belirlenmesine ilişkin kısımlarının iptali istenilmiştir.
 
 …
@@ -44,6 +46,8 @@ Davanın yukarıda özetlenen gerekçeyle davanın görev yönünden reddine ili
 
 ## Danıştay 6. D. 2023/2183 E., 2023/7394 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1024266500)
+
 …
 
 … İdare Mahkemesince verilen … tarih ve E:…, K:.. sayılı kararda; uyuşmazlığın 3194 sayılı İmar Kanununun Geçici 16. maddesi çerçevesinde satış bedelinden kaynaklandığı, bahsi geçen Kanunda satış bedelinden kaynaklanan ihtilafların çözümüne ilişkin görevli yargı merci hususunda özel bir düzenleme getirilmediği ancak bu konularda anılan Kanunun 17. maddesi uyarınca 2942 sayılı Kamulaştırma Kanununa atıf yapıldığı, atıf yapılan 2942 sayılı Kamulaştırma Kanununun 14. maddesi gereğince davanın görüm ve çözümünde adli yargının görevli olduğu gerekçesiyle, davanın 2577 sayılı İdari Yargılama Usulü Kanununun 14 ve 15/1-(a) maddeleri uyarınca görev yönünden reddine karar verilmiştir.
@@ -62,6 +66,8 @@ Davanın görev yönünden reddine ilişkin Mahkeme kararına yönelik olarak ya
 
 ## Danıştay 6. D. 2022/1741 E., 2023/7304 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1026721900)
+
 Planlama alanının bitişiğinde yer alan davacının maliki olduğu …Mahallesi, … parsel sayılı taşınmazların dava konusu plan değişikliklerine dahil edilerek bütüncül şekilde planlama yapılması gerekirken, plan onama sınırı dışında bırakılmalarının imar mevzuatına, şehircilik ilkelerine ve planlama esaslarına aykırı olduğu, ayrıca dava konusu plan değişikliklerine konu edilen …Mahallesi, … parsel sayılı taşınmaz üzerinde uzun yıllardır davacı tarafından kullanılan konut, ahır ve müştemilatların bulunduğu, bu yapılar için hazineye ecrimisil ödendiği ve yapı kayıt belgesi alındığı, davacının satın alma hakkının bulunduğu yapı kayıt belgeli bu alana dava konusu plan değişiklikleriyle yeşil alan kullanımı getirilmek suretiyle mülkiyet hakkının ihlal edildiği, davanın reddine karar verilmesi gerektiği ileri sürülmektedir.
 
 KARŞI TARAFIN SAVUNMALARI:
@@ -74,6 +80,8 @@ Uyuşmazlığın … Mahallesi, … parsel sayılı taşınmazlara yönelik kıs
 
 ## Danıştay 4. D. 2023/12216 E., 2023/7108 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1049366900)
+
 İşyeri Açma ve Çalışma Ruhsatlarına İlişkin Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik’in 15. maddesi ile ana Yönetmelik’e eklenen, "Bu maddenin yürürlüğe girdiği tarihte ticari amaca yönelik verilen yapı kayıt belgesine sahip yapılarda açılmak istenen iş yerleri, faaliyet konusu itibarıyla ruhsatlandırma için gerekli olan can ve mal güvenliği ile ilgili bu Yönetmeliğin ve ilgili diğer mevzuatın amir hükümlerinde belirtilen şartları taşıması halinde yapının yeniden yapılmasına veya kentsel dönüşüm uygulamasına kadar yapı kullanma izin belgesi aranmaksızın ruhsatlandırılır." şeklindeki geçici 7. maddeyle, belediyelere, görev ve sorumluluklarında olmayan yükümlülükler yüklendiği ve belediyeler açısından işlem yapılamaz bir durumun oluştuğu, oysa ki 7143 sayılı Kanunla 3194 sayılı İmar Kanunu'na eklenen geçici madde 16.'da "...Yapı Ruhsatı alıp da yapı kullanma izin belgesi almamış veya yapı ruhsatı bulunmayan yapılarda, Yapı Kayıt Belgesi ile maliklerin tamamının muvafakatinin bulunması ve imar planlarında umumi hizmet alanlarına denk gelen alanların terk edilmesi halinde yapı kullanma izin helgesi aranmaksızın cins değişikliği ve kat mülkiyeti tesis edilebilir." hükmünün
 getirildiği, 06/06/2018 tarih ve 30443 sayılı Resmî Gazete’de yayımlanan Yapı Kayıt Belgesi Verilmesine İlişkin Usul ve Esaslar’ın 6. maddesinde; “Yapı Kayıt Belgesi verilen yapılarda işyeri açma ve çalışma ruhsatı yapı kullanma izin belgesi aranmaksızın verilir.” denildiği, 9. maddesinde; “Yapı Kayıt Belgesi, yapının yeniden yapılmasına veya kentsel dönüşüm uygulamasına kadar geçerlidir.
 
@@ -84,6 +92,8 @@ getirildiği, 06/06/2018 tarih ve 30443 sayılı Resmî Gazete’de yayımlanan 
 Davaya konu Yönetmelik maddesi ile de, 3194 sayılı İmar Kanunu'nun Geçici 16. maddesi ile getirilen düzenlemenin amacına uygun olarak ticari amaca yönelik verilen yapı kayıt belgesine sahip yapılarda yapının yeniden yapılmasına veya kentsel dönüşüm uygulamasına kadar yapı kullanma izin belgesi aranmaksızın ruhsatlandırılma imkanı sağlanmış olduğu anlaşılmaktadır.
 
 ## Danıştay 4. D. 2023/7549 E., 2023/5129 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1021657300)
 
 …
 
@@ -103,6 +113,8 @@ Temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve
 
 ## Danıştay 6. D. 2021/11103 E., 2023/4385 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998473800)
+
 İzmir ili, Urla ilçesi, ... Mahallesi, ... ada, ... parsel (eski ... ada, ... parsel) sayılı taşınmaz üzerinde bulunan yapılar hakkında 3194 sayılı İmar Kanunu'nun geçici 16. maddesi uyarınca düzenlenen 03/01/2019 tarihli, ..., ..., ve ... belge numaralı yapı kayıt belgelerinin, anılan yapı kayıt belgelerine konu yapıların 31/12/2017 tarihinden sonra yapıldığından bahisle iptal edilmesine yönelik tesis edilen İzmir Valiliği Çevre ve Şehircilik İl Müdürlüğünün 05/10/2021 tarihli, ... sayılı; 06/10/2021 tarihli, ... sayılı;
 06/10/2021 tarihli, ... sayılı işlemleri ile anılan parsel üzerinde bulunan yapılar hakkında 3194 sayılı İmar Kanunu'nun geçici 16. maddesi uyarınca düzenlenen 03/01/2019 tarihli, ... belge numaralı yapı kayıt belgelerine konu yapıların bir kısmının 31/12/2017 tarihinden sonra yapıldığından bahisle, anılan başvurunun güncellenmesi gerektiği, aksi halde yapı kayıt belgesinin iptal edileceğinin bildirilmesine yönelik tesis edilen İzmir Valiliği Çevre ve Şehircilik İl Müdürlüğünün ... tarih ve ... sayılı işleminde hukuka uyarlık bulunmadığı; zira, anılan işlemleri tesis etmeye yetkili idarenin, 3194 sayılı İmar Kanunu'nun geçici 16. maddesi uyarınca Çevre, Şehircilik ve İklim Değişikliği Bakanlığı olduğu, bu konuda İzmir Valiliğine usulüne uygun olarak yapılmış bir yetki devrinin de bulunmadığı dikkate alındığında, İzmir Valiliğinin dava konusu işlemlerinde yetki yönünden hukuka uyarlık bulunmadığı; kaldı ki, tespite konu yapıların 31/12/2017 tarihinden sonra inşa edilmediği ve belirtilen tarihten sonra yapıldığını gösteren bilgi ve belgelerin de davalı idare tarafından kendileri ile paylaşılmadığı, davalı idarenin belirttiğinin aksine uydu görüntüleri ile tespite konu yapıların yapım
 tarihlerinin kanıtlanmasının, söz konusu uydu görüntülerinin güncel olmaması nedeniyle mümkün olmadığı, yerinde inceleme yapılmadan tesis edilen İzmir Valiliği Çevre ve Şehircilik İl Müdürlüğünün dava konusu işlemlerinde hukuka uyarlık bulunmadığı ileri sürülmektedir.
@@ -119,6 +131,8 @@ bulunmadığı sonucuna varılmıştır.
 
 ## Danıştay 13. D. 2021/3252 E., 2023/3581 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1029460400)
+
 İhale konusu taşınmaza bitişik … Sitesi'nde konut sahibi olduğu, taşınmaza yönelik yapılan imar planı değişikliğinden olumsuz etkilendiği için bu değişikliğe karşı Danıştay Altıncı Dairesi'nde dava açtığı, 04/01/2019 düzenleme tarihli yapı kayıt belgeleri bulunduğu ve ihaleye konu taşınmazda yasal hakları oluştuğu, ancak bu belgelerin iptaline karar verildiği, bu işlemin iptali istemiyle ...
 İdare Mahkemesi'nin … esasına kayden dava açtığı, taşınmazın çok sonraki bir tarih olan 05/04/2021 tarihinde Çevre, Şehircilik ve İklim Değişikliği İl Müdürlüğü'ne devredilmiş olmasının başvuru tarihindeki Hazine arazisi sıfatını ve imar barışı yasasından yararlanma haklarını bertaraf etmeyeceği, birçok kuruma başvuruda bulunduğu ancak sonuç alamadığı ve bu arazideki yapı kayıt belgelerine konu alanların mülkiyetinin henüz işlemlerin başlamadığı gerekçesiyle satış suretiyle devri işleminin gerçekleşemediği, yapı kayıt başvuru tarihi ile satış talepleri tarihleri itibarıyla Hazine adına tapuda kayıtlı taşınmazda lehine kazanılmış hak doğduğunun açık olduğu, taşınmazın sonradan devrinin kazanılmış hakkını ortadan kaldırmayacağı, yapı kayıt belgelerinde belirtilen aykırılıkları oluşturan hususların tamamıyla kullanma zorunluluğuna dayalı olduğu, Türk Medeni Kanunu hükümleri kapsamında üst geçit hakkı oluşturacak nitelikte olduğu, yaş ve sağlık durumu itibarıyla kendi konutunu kullanabilmesi ve evine ulaşım sağlayabilmesi için dik ve uçurumlu araziden evin yaşam alanına doğru bir rampa olarak tabir edilen düzenlemenin yapıldığı, bu rampa sayesinde sedye ve tekerlekli sandalye
 kullanılarak evine girmesi, ambulans ya da diyaliz araçlarının yaklaşarak hastayı araca alabilmesi için bu alanda dönüş ve manevra yapabilmesi amacıyla yapılmış eklentiler olduğu, konut vasfında olmayıp konutun kullanımını mümkün kılacak eklentilerin 31/12/2017 tarihinden önce mevcudiyetinin en azından 2000 yılına ait uydu fotoğrafları ile Google Earth görüntülerinden de tespit edilebileceği ileri sürülmüştür.
@@ -133,11 +147,15 @@ Esasa ilişkin olarak ise, 4046 sayılı Özelleştirme Uygulamaları Hakkında 
 
 ## Danıştay 6. D. 2021/10385 E., 2023/3090 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/930610800)
+
 Bakılan davanın; ... İli, ... İlçesi, ... Mahallesi, ... pafta, ... ada, ... parsel üzerinde bulunan konut amaçlı yapı için 3194 sayılı İmar Kanununun 7143 sayılı Kanunla eklenen geçici 16’ncı maddesi uyarınca düzenlenen 26/01/2019 düzenleme tarihli, ... belge numaralı Yapı Kayıt Belgesinin, söz konusu yapının 31/12/2017 tarihinden sonra yapıldığının tespit edildiğinden bahisle iptaline ilişkin ... tarih ve E... sayılı İstanbul Valiliği Çevre ve Şehircilik İl Müdürlüğü işleminin iptali istemiyle açıldığı, ... İdare Mahkemesi'nin ... tarih ve E:..., K:... sayılı kararında, Boğaziçi Öngörünüm Bölgesi içinde bulunan yapılar hakkında yapı kayıt belgesi düzenlenemeyeceğinden, dava konusu edilen yapı kayıt belgesinin iptaline ilişkin işlemde hukuka aykırılık bulunmadığı gerekçesiyle, davanın reddine karar verildiği, anılan karara karşı davacı tarafından yapılan istinaf başvurusunun ise, ... Bölge İdare Mahkemesi ... İdari Dava Dairesi'nin ... tarihli, E:..., K:... sayılı kararı ile temyiz yolu açık olmak üzere reddedildiği anlaşılmıştır.
 
 Bu itibarla; uyuşmazlığın, 3194 sayılı İmar Kanunu'nun Geçici 16. maddesinden kaynaklandığı, anılan Kanun hükmü uyarınca, hakkında yapı kayıt belgesi düzenlenen ve yapı kayıt belgesi davalı idare tarafından iptal edilen taşınmazın, 2960 sayılı Boğaziçi Kanunu uyarınca "boğaziçi alanı"nda kalmasının, bakılan davayı, 2577 sayılı Kanun'un 46. maddesinin birinci fıkrasının (g) bendinde kapsamında "2960 sayılı Boğaziçi Kanunu'nun uygulanmasından doğan dava" olarak değerlendirilmesi sonucuna yol açmayacağı, bu nedenle, işbu uyuşmazlıkla ilgili bölge idare mahkemesi idari dava dairesince yapılan istinaf incelemesi neticesinde verilen kararın temyiz edilmesinin, yukarıda anılan Kanun kapsamında mümkün olmadığı değerlendirilmektedir.
 
 ## Danıştay 6. D. 2022/6110 E., 2023/3027 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/986765100)
 
 …
 
@@ -160,6 +178,8 @@ Numaralı Tabiat Varlıklarını Koruma Bölge Komisyonunun … tarih ve … say
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2021/7003 E., 2023/3025 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/989375500)
 
 …
 
@@ -185,6 +205,8 @@ verilen İdare Mahkemesi kararının kaldırılarak dava konusu işlemin iptalin
 Davanın reddine ilişkin İdare Mahkemesi kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile İdare Mahkemesi kararının kaldırılarak, yukarıda özetlenen gerekçe ile dava konusu işlemin iptali yolundaki temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının yukarıda belirtilen gerekçenin de eklenmesi suretiyle ONANMASINA …
 
 ## Danıştay 6. D. 2021/9485 E., 2023/3024 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/935202500)
 
 Bakılan davanın, İstanbul ili, Beykoz ilçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmaz üzerinde bulunan taşınmaz üzerinde ... başvuru numarası ile alınan ... başvuru tarihli ve ... belge numaralı yapı kayıt belgesinin; uyuşmazlık konusu yapının, 3194 sayılı İmar Kanunu'nun geçici 16. maddesi ve 06/06/2018 tarih ve 30443 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren "Yapı Kayıt Belgesi Verilmesine İlişkin Usul ve Esaslar" başlıklı Tebliğ hükümleri uyarınca, 18/11/1983 tarihli, 2960 sayılı Boğaziçi Kanunu'nda tanımlanan "boğaziçi sahil şeridi ve öngörünüm" bölgesi içerisinde, 3194 sayılı Kanun'un geçici 16. maddesi uyarınca adı geçen Kanun'a ekli kroki ile listede sınır ve koordinatları gösterilen alanda yapılmış olduğundan bahisle iptal edilmesine ilişkin ... tarihli, E.... sayılı İstanbul Valiliği Çevre ve Şehircilik İl Müdürlüğü işleminin iptali istemiyle açıldığı görülmektedir.
 

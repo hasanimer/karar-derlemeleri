@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 19. HD 2012/6865 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/807948200)
+
 Davacı vekili, davalının haksız olarak Ankara 18.İcra Müdürlüğünün 2005/518 ve 519 sayılı dosyaları ile müvekkili aleyhine icra takibine giriştiğini, müvekkilinin haberi olmadan takibin kesinleştiğini, icra tehdidi altında iki dosyaya mecburen toplam 42.369,53 TL ödeme yapmak zorunda kaldığını, müvekkilinin davalıya borcunun bulunmadığını, takibin dayanağı 20.06.1998 ve 20.05.1998 vade tarihli bonoların kambiyo hükmünü kaybettiğini, müvekkilinin 1997 yılında kısa bir süre davalının işyerinde araba alım-satımı yaptığını, hem davalının işyerine yardım edip hem de kendi adına oto alım satım işlemi yaptığını, o dönemden kalan bu iki senedin 8 yıl sonra icra takibine konu edildiğini ileri sürerek müvekkilinin borçlu olmadığının tespiti ile ödediği 42.369,53 TL’nin ödeme tarihinden itibaren işleyecek %42 faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, bu senetlerin tarafların birlikte iş yaptığı döneme ait borçlarına mukabil müvekkiline verilen senetler olduğunu, iddianın yerinde bulunmadığını belirterek davanın reddini istemiştir.
@@ -39,6 +41,8 @@ Zamanaşımına uğrayan bonolar yönünden kambiyo hukukundan kaynaklanan hakla
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalının tüm, davacının öteki temyiz itirazlarının reddine, (2) nolu bentte belirtilen sebeplerle hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2009/3936 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/856066600)
 
 Mahkemece davanın reddine karar verilmiş ve verilen karar davacılar vekilince temyiz edilmiştir.
 

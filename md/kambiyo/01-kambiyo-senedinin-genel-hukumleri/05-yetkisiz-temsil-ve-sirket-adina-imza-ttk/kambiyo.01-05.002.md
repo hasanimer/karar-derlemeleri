@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2021/3467 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/657806700)
+
 Davacı vekili, davacı şirketin dava dışı EDT End. Tük. Mad.
 
 …
@@ -58,6 +60,8 @@ Bu durumda, çift imza ile şirketi temsilen ciro edilen dava konusu 139.000,00T
 
 ## Yargıtay 11. HD 2021/1939 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/646152700)
+
 Davalı ... vekili, davacının işletme ruhsatına sahip olduğu maden sahası için rödovans sözleşmesi imzalandığını, sözleşme nedeniyle davacı şirkete ve davalı ...'ya 200.000,00 TL ayrı ayrı ödeme yapıldığını, davalı ...'nın işletme ruhsatının alınamayacağını bildirmesi üzerine yapılan ödemeler karşılığında dava konusu senetleri imzalayıp verdiğini, senetlerin düzenlenme tarihinde ...'nın şirketi temsile yetkili olduğunu, bu kişinin açılan soruşturma dosyasında ve şirketin taraf olduğu başka dosyalarda imzaların aidiyetini kabul ettiğini savunarak davanın reddini istemiştir.
 
 …
@@ -74,6 +78,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davalı ... ve ... vekillerinin temyiz i
 
 ## Yargıtay 19. HD 2019/1645 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/518867300)
+
 Mahkemece, yapılan yargılama ve tüm dosya kapsamına göre, davanın reddine karar verilmiş, hükmün davacı vekili tarafından temyiz edilmesi üzerine Dairemizin 15/05/2014 tarih ve 2014/1153-9247 E.K. sayılı ilamıyla "Birleştirme kararı verildikten sonra da dava ve birleştirilen davalar bağımsızlıklarını korurlar. Bu durumda mahkemece dava ve birleştirilen dava yönünden ayrı ayrı hüküm kurulması gerekirken yazılı şekilde birleştirilen dava hakkında olumlu ya da olumsuz bir hüküm kurulmaması doğru değildir" gerekçesiyle bozulmasına karar verilmiştir.
 
 …
@@ -86,6 +92,8 @@ SONUÇ : Yukarıda (1) ve (2) no’lu bentlerde açıklanan nedenlerle hükmün 
 
 ## Yargıtay 12. HD 2018/11295 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/464770600)
+
 Alacaklı tarafından bonoya dayalı olarak kambiyo senetlerine mahsus haciz yolu ile başlatılan icra takibine karşı borçlunun, takibe konu senetteki imzaların her ikisinin de diğer borçlu şirket kaşesi üzerine şirketi temsilen atıldığı, şahsi sorumluluğu bulunmadığını iddia ederek takibin iptali istemi ile icra mahkemesine başvurduğu, mahkemece, itirazın reddine karar verildiği, borçlunun itirazın reddi kararına karşı istinaf yoluna başvurduğu, ... Bölge Adliye Mahkemesi 12. Hukuk Dairesinin 29.03.2017 tarih ve 2017/198 E. - 2017/728 K. sayılı kararı ile “6100 sayılı Hukuk Muhakemeleri Kanununun 353/1-b/2. maddesi uyarınca davacının istinaf kanun yoluna başvuru talebinin esastan kabulüne, ... 1. İcra Hukuk Mahkemesinin 2016/252 E. - 2016/468 K. sayılı kararının kaldırılmasına, davanın kabulü ile ... 3. İcra Dairesinin 2016/2469 E. sayılı dosyası ile yapılan takibin borçlu ... yönünden iptaline karar verildiği, kararın alacaklı tarafından temyiz edildiği görülmektedir.
 
 Bölge Adliye Mahkemesince, takip dayanağı bonodaki imzaların borçlu şirket kaşesi üzerinde olduğu, açığa atılmış imza bulunmadığından davacının avalist olarak sorumluluğundan söz edilemeyeceği kabul edilmiş olup, bu durumda İİK'nun 170/3. maddesi hükmü uyarınca 68/a maddesinin dördüncü fıkrasına göre yapacağı inceleme sonunda, inkar edilen imzanın borçluya ait olmadığına kanaat getirirse itirazın kabulüne karar verilir. İtirazın kabulü kararı ile takip durur. Bu durumda takibin durdurulması yerine iptaline karar verilmesi yerinde değildir.
@@ -96,6 +104,8 @@ SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile ... Bölge Adl
 
 ## Yargıtay 12. HD 2018/4527 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/424281700)
+
 6098 sayılı Türk Borçlar Kanunu'nun 637. maddesinin 3.fıkrasının ilk cümlesinde; "Kendisine yönetim görevi verilen ortağın, ortaklığı veya bütün ortakları üçüncü kişilere karşı temsil etme yetkisi var sayılır" hükmü yer almaktadır. Ortaklık sözleşmesi ile kendisine yasada belirtilen idare yetkisi tanınan kişi, ortak ya da üçüncü bir şahıs olabilir. Dolayısı ile bu kişinin, TBK'nun 42. ve 46. maddeleri ile aynı Kanunun 637. maddesinde açıklanan ortaklığı temsil yetkisi olduğunun kabulü gerekir. Bu durumda, ortaklığı idare yetkisi bulunan temsilcinin yapacağı işlem, ortakları, üçüncü şahıslara karşı eşit olarak sorumlu kılar. Bu sebeple adi ortaklığı temsilen idareci şerikin (ortak-temsilcinin) imzaladığı bonolardan dolayı ortaklar sorumlu olur. Temsil yetkisi, zımnen icazet, temsil belgesi, adi ortaklık sözleşmesi veya ortaklık kararı ile verilebilir.
 
 …
@@ -103,6 +113,8 @@ SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile ... Bölge Adl
 SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 3. HD 2017/13475 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/375286800)
 
 Davalı ... duruşmada, dava dışı ...nde daha önce işçi olarak çalıştığını, iş yeri sahibinin çekmecesinde önceden imzalanmış, boş senetler bulunduğunu, 5.000,00.-TL. bedelli bir çeki kendisine vererek davacıya vermesini söylediğini, bunun üzerine senedi davacıya verdiğini, kendisinin davacı ile bir alışverişi olmadığını belirterek davanın reddini dilemiştir.
 
@@ -116,6 +128,8 @@ SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şek
 
 ## Yargıtay 12. HD 2017/11584 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/369993300)
+
 TTK"nun 776/1-f maddesi gereğince senette düzenlenme yerinin yazılı olması gereklidir. Aynı Kanunun 777/4. maddesine göre ise, düzenlendiği yer gösterilmeyen bir bononun, düzenleyenin adının yanında yazılı olan yerde düzenlenmiş sayılacağı hükme bağlanmıştır. Düzenlenme yeri olarak idari birim adı (kent, ilçe, bucak, köy gibi) yazılması yeterli olup ayrıca adres gösterilmesi zorunluluğu bulunmamaktadır. 14.12.1992 tarih ve 1991/1 E, 1992/5 K. sayılı Yargıtay İçtihadı Birleştirme kararında da açıklandığı üzere, kısaltılmış olarak yazılan tanzim yerinin kabul edilebilmesi için, bunun belirgin ve duraksamaya mahal bırakmayacak bir yeri göstermesi gereklidir. Senette bulunması zorunlu olan düzenlenme yeri ve düzenleyenin adresi, senedi düzenleyen için gerekli olup, TTK.nun 702. maddesi hükmüne göre, kimin için taahhüt altına girmiş ise tıpkı onun gibi senetteki borçtan sorumlu olan avalistlerin adreslerinin senette yazılı olması hali yukarıda açıklanan zorunluluğu gidermez.
 
 Somut olayda, takibe dayanak yapılan senette, TTK.nun 776/1-f. maddesinde zorunlu kılınan düzenlenme yeri bulunmadığı gibi, aynı kanunun 777/son maddesine uygun biçimde bonoyu düzenleyenin ad ve soyadı yanında da yazılı bir idari birim gösterilmemiştir.Borçlu şirket kaşesi altında yazan “Yalova V.D.” ise düzenlenme yeri olarak kabul edilemez. Bu durumda, borçlunun İİK.nun 170/a-son maddesi anlamında borcu kısmen veya tamamen kabulü de bulunmadığından düzenlenme yeri belirlenmeyen bu belgenin kambiyo vasfı yoktur. Hukuk Genel Kurulu’nun 02.10.1996 gün ve 1996/12-5 sayılı kararı ile benimsendiği üzere, İİK.nun 170/a-2. maddesi gereğince, bu husus icra mahkemesince re’sen nazara alınarak takibin iptaline karar verilmesi yerine, borca itirazın esasının incelenerek, senedin keşide tarihinde senette imzası bulunan ...'ün davacı borçlu şirketi temsile yetkili olmadığı, senedin yetkisiz temsille düzenlendiği gerekçesiyle takibin iptali isabetsiz ise de, sonuçta takibin iptaline karar verildiğinden bu husus bozma nedeni yapılmamıştır.
@@ -125,6 +139,8 @@ Somut olayda, takibe dayanak yapılan senette, TTK.nun 776/1-f. maddesinde zorun
 SONUÇ : Alacaklının ve borçlu ...’ün temyiz itirazlarının kısmen kabulü ile Yalova İcra Hukuk Mahkemesi’nin 18.12.2015 tarih ve 2014/228 E. - 2015/582 K. sayılı kararında, yukarıda (1) nolu bentte yazılı nedenlerle, hüküm bölümünün A1-b bendinde yer alan; "Asıl alacak miktarı olan 153.751,26 TL'nin % 20'si oranında tazminatın davalıdan alarak davacıya verilmesine," şeklindeki cümlenin ve yine yukarıda (2) nolu bentte yazılı nedenlerle, hüküm bölümünün B1-c bendinde yer alan; "Asıl alacak miktarı olan 153.751,26 TL'nin % 10'u oranında para cezasının davacı ...'den tahsili ile Hazine'ye gelir kaydedilmesine," şeklindeki cümlenin karar metninden çıkarılmalarına, kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA)
 
 ## Yargıtay 19. HD 2017/4286 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/395179900)
 
 Davacı vekili, davalı tarafından ... 12. İcra Müdürlüğü 2013/13626 esas sayılı dosya ile senetten dolayı müvekkili hakkında icra takibi başlatıldığını, takibe konu senette bulunan her iki imzanın da üzerinde şirket kaşesi olduğunu, alacaklı tarafça kötü niyetli olarak kefil kısmına müvekkilinin ismi yazılıp şahsi borçlu haline getirilmeye çalışıldığını, oysa ki söz konusu senedin keşidecisinin tüzel kişi dava dışı ...
 
@@ -140,6 +156,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 12. HD 2017/2905 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/319910100)
+
 Takibe konu bononun tanzim tarihi itibariyle yürürlükte bulunan 6762 sayılı TTK'nun 678-687. maddeleri hükümleri, düzenleme, senede dahil olma ve ödeme yerleri değişik devletlerde bulunan veya muhatap, ciranta veya bunların kefilleri gibi sorumlulukları farklı uyruklara tâbi poliçelerde, birçok yönden hangi devlet kanununun uygulanacağını göstermektedir. Anılan madde hükümlerinin, TTK'nun 690. maddesinin yollaması ile bonolar hakkında da uygulanması gerekmektedir.
 
 …
@@ -147,6 +165,8 @@ Takibe konu bononun tanzim tarihi itibariyle yürürlükte bulunan 6762 sayılı
 SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2016/25201 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/274701100)
 
 TTK.'nun 776/1-g maddesi gereğince, takip konusu belgenin kambiyo vasfını taşıması için "senedi düzenleyenin imzasını" içermesi zorunludur. Anılan maddede sorumluluk için sadece imzadan söz edilmiş, birden fazla imzanın bulunması koşul olarak öngörülmemiştir. TTK.nun 778. maddesi göndermesiyle bonolar hakkında da uygulanması gereken aynı Kanun'un 678. maddesi gereğince şirket yetkilisinin, şirket kaşesi dışında senet üzerine atmış olduğu imza bizatihi kendisini sorumlu kılar. Yine TTK.nun 778. maddesi göndermesi ile bonolar hakkında da uygulanması gereken aynı Kanun'un 701 ve 702. maddeleri gereğince, keşideci imzası dışında bononun ön yüzüne konulan her imza aval şerhi sayılır. .... için sadece imza yeterli olup, ayrıca ad ve soyadın yazılması gerekli değildir.
 
@@ -160,9 +180,13 @@ SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yu
 
 ## Yargıtay 12. HD 2016/23904 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/276686200)
+
 Borçlu ...'in bononun ön yüzünde şirket kaşesi dışında imzası olduğundan, keşideci olduğunun kabulünün gerekmesine, bu kabule göre de, hem keşideci hem de lehtar sıfatının bulunması nedeniyle İİK'nun 170/a maddesi uyarınca takibe konu senedin kambiyo vasfında olmadığının anlaşılmasına, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun mahkeme kararının İİK'nun 366. ve HUMK'nun 438.
 
 ## Yargıtay 12. HD 2016/16129 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/225500200)
 
 Bu durumda, her ne kadar lehtar konumundaki şirket kaşesi üzerine yetkilisi tarafından atıldığı anlaşılan imza nedeniyle muteriz borçlunun şahsen sorumlu olmayacağı sabit ise de, mahkemece; alacaklının ileri sürdüğü beyanlar doğrultusunda, keşideci konumunda olan .....Ltd.Şti'nin, çekin düzenlenme tarihindeki yetkililerinin ilgili ticaret sicil müdürlüğünden araştırılıp, muteriz borçlu ...'ün şirketin yetkilisi olmadığının anlaşılması halinde, bu imzadan dolayı adı geçen şirketin sorumlu olmayacağı dikkate alınarak, imzanın borçludan sorulması ve kendisine ait olduğunu kabul etmemesi halinde bilirkişi incelemesi yaptırılması, şayet keşideci imzasının borçluya ait olduğu anlaşılır ise, borçlunun, TTK'nun 818/1-c maddesi göndermesiyle aynı Kanun'un 678. maddesi uyarınca şahsen sorumlu olacağının kabulü ile itirazın reddine karar verilmesi gerekir.
 
@@ -171,6 +195,8 @@ Bu durumda, her ne kadar lehtar konumundaki şirket kaşesi üzerine yetkilisi t
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2016/6684 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/237703100)
 
 Senedin keşideci bölümünde şirket temsilcisinin elinden çıkmış iki imzanın bulunması halinde, imzalardan şirket kaşesi üzerine atılanın şirketi, açığa atılan diğer imzanın ise imza sahibinin şahsı adına atılmış olduğunun kabulü zorunludur. Zira, senetteki borçtan sorumlu olmak için keşidecinin tek imzası yeterli olup, birden fazla imza atılmasına gerek bulunmamaktadır.
 
@@ -181,6 +207,8 @@ Bu açıklamalar ışığında sorumluluk doğması için keşidecinin atacağı
 SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 19. HD 2016/4357 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/212164800)
 
 Davalı vekili, davacının adının bononun tanzimi sırasında yazıldığını, davacının hem yetkilisi olduğu şirket adına hem de kefil olarak imza attığını, kaldı ki imzalardan birinin kaşenin altındaki boşluğa atıldığını, davacının benzer şekilde imzaladığı dava konusu dışındaki bir bonoya dayalı olarak başlattıkları icra takibinde davacının icra müdürlüğüne borcu kabul edip ödeme taahhüdünde bulunduğu, davacının kötüniyetli olduğunu bildirerek, davanın reddini istemiştir.
 
@@ -194,6 +222,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davalı yararına BOZULMASINA 
 
 ## Yargıtay 12. HD 2015/28798 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/128787700)
+
 Takip konusu 17.06.2014 vade tarihli, 3.868 TL bedelli senet üzerinde her iki imzanın da, keşideci şirket kaşesi üzerinde olduğu görülmektedir. Düzeltilmesi istenen Yargıtay ilamıyla bunda atıf yapılan mahkeme kararında yazılı gerekçeler ve dosyada mevcut belgeler karşısında, söz konusu senede ilişkin karar düzeltme isteği yerinde görülmediği gibi HUMK. nun 440. maddesinde yazılı dört halden hiç birine de uymadığından İİK.nun 366. ve HUMK.nun 442.
 
 …
@@ -202,10 +232,14 @@ SONUÇ : Alacaklının karar düzeltme isteminin kısmen kabulü ile Dairemizin 
 
 ## Yargıtay 12. HD 2015/28619 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/402027000)
+
 Alacaklı tarafından iki adet bonoya dayalı olarak kambiyo senetlerine mahsus haciz yoluyla icra takibine başlandığı, örnek (10) numaralı ödeme emrinin tebliği üzerine borçlunun yasal sürede icra mahkemesine yaptığı başvuruda, dayanak bonoda bulunan imzayı şirket temsilcisi sıfatıyla şirket adına attığını, bonodan sorumlu olmadığını ileri sürerek borca itirazda bulunduğu, mahkemece itirazın reddine karar verildiği anlaşılmaktadır.Dairemizin yerleşik içtihatlarına göre, senetten dolayı sorumluluk için tek imza yeterli olup, şirket yetkilisi tarafından da olsa, şirket kaşesi olmadan ya da şirket kaşesi dışına atılan ikinci imza, aval olarak kabul edilir ve bu imza sahibi borçtan şahsen sorumlu olur. Ancak her iki imza da şirket kaşesi üzerine atılmışsa, burada artık aval olgusundan söz edilemez.Somut olayda takip konusu bonoların ön yüzünde bulunan her iki imzanın da keşideci şirket kaşesi üzerine şirket yetkilisi ve borçlu ... tarafından atıldığı görülmektedir. Buna göre atılan ikinci imza aval şerhi olarak kabul edilemez.
 Başka bir anlatımla her iki imza da borçlu şirket yetkilisi ... tarafından şirket yetkilisi sıfatıyla borçlu şirketin kaşesi üzerine atılmış olup, bu durumda şirket yetkilisi ... borçtan sorumlu tutulamaz.O halde mahkemece adı geçenin borca itirazının kabulü ile hakkındaki takibin İİK'nun 169/a-5 maddesi gereğince durdurulmasına karar verilmesi gerekirken, yazılı gerekçeyle hüküm kurulması isabetsizdir.SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428.
 
 ## Yargıtay 12. HD 2015/15803 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/171736000)
 
 TTK'nun 776/1-g maddesi gereğince, takip konusu belgenin kambiyo vasfını taşıması için "senedi tanzim edenin imzasını" ihtiva etmesi zorunludur. Anılan maddede sorumluluk için sadece imzadan söz edilmiş, birden fazla imzanın bulunması koşul olarak öngörülmemiştir. TTK'nun 778. maddesi göndermesiyle bonolar hakkında da uygulanması gereken aynı Kanunun 678.maddesi gereğince şirket yetkilisinin şirket kaşesi dışında senet üzerine atmış olduğu imza bizatihi kendisini sorumlu kılar. Yine TTK'nun 778. maddesi göndermesi ile bonolar hakkında da uygulanması gereken aynı Kanunun 701 ve 702. maddeleri gereğince, keşideci imzası dışında bononun ön yüzüne konulan her imza aval şerhi sayılır. Aval için sadece imza yeterli olup, ayrıca ad ve soyadın yazılması gerekli değildir.
 
@@ -219,6 +253,8 @@ SONUÇ : Mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK
 
 ## Yargıtay 12. HD 2015/15439 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/170721800)
+
 Takip ve senet tanzim tarihi itibarı ile yürürlükte bulunan ve 6102 Sayılı TTK’nun 629. maddesi göndermesi ile Limited Şirketlerde de uygulanması gereken aynı kanunun temsil yetkisinin kapsamı ve sınırları başlıklı 371.maddesinin (1.) bendi (mülga 6762 Sayılı kanunun 542. Maddesi göndermesi ile aynı kanunun 321. Maddesi) uyarınca; temsile yetkili olanların şirketin amacına ve işletme konusuna giren her tür işleri ve hukuki işlemleri, şirket adına yapabileceği ve bunun için şirket unvanını kullanabileceği, kanuna ve esas sözleşmeye aykırı işlemler dolayısıyla şirketin rücû hakkının saklı olduğu belirtilmiştir.
 Aynı maddenin (3.) bendinde temsil yetkisinin sınırlandırılmasının, iyiniyet sahibi üçüncü kişilere karşı hüküm ifade etmeyeceği; ancak, temsil yetkisinin sadece merkezin veya bir şubenin işlerine özgülendiğine veya birlikte kullanılmasına ilişkin tescil ve ilan edilen sınırlamalar geçerli olacağı düzenlemesine yer verilmiş ve nihayet bu maddenin (4.) bendinde de temsile yetkili kişiler tarafından yapılan işlemin esas sözleşmeye veya genel kurul kararına aykırı olmasının, iyiniyet sahibi üçüncü kişilerin o işlemden dolayı şirkete başvurmalarına engel olmayacağı hükme bağlanmıştır.
 
@@ -230,6 +266,8 @@ SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yu
 
 ## Yargıtay 12. HD 2015/425 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/169841200)
+
 6102 sayılı TTK'nun 778. maddesi göndermesiyle bonolar hakkında da uygulanması gereken aynı Kanun'un 677. maddesi gereğince, şirketi temsile yetkili temsilcinin şirket kaşesi dışında senet üzerine atmış olduğu imza bizatihi kendisini sorumlu kılar. Yine TTK'nun 778. maddesi göndermesi ile bonolar hakkında da uygulanması gereken aynı Kanun'un 701. ve 702/l. maddeleri gereğince, keşideci imzası dışında bononun ön yüzüne konulan her imza aval şerhi sayılır. Aval için sadece imza yeterli olup, ayrıca ad ve soyadın yazılması gerekli değildir. Buna göre şirket kaşesi dışına atılan imza aval olarak değerlendirilir (HGK.nun 05/10/2011 tarih ve 2011/12-480 sayılı kararı). 6102 sayılı TTK'nun 678. maddesinde ise “temsile selahiyetli olmadığı halde” temsilci sıfatı ile imza eden kişinin bonodan dolayı şahsen sorumlu olacağı düzenlenmiştir.
 
 Takip dayanağı bononun ön yüzünde yer alan iki imzasının da keşidec...... kaşesi üzerine atıldığı görülmektedir. Mahkemece; keşideci şirketin senedin tanzim tarihi itibariyle müşterek imza ile yetkili ticari mümessileri ....ve...... ile, ticari mümessillerce ticari vekil olarak atanan ve vekaletname içeriğine göre müşterek imza ile yetkili oldukları anlaşılan ... ile .....'in imzalarının bulunduğu belge asılları toplanarak, borçlu şirket adına atılan imzaların adı geçen yetkililere ait olup olmadığı hususunda bilirkişi incelemesi yaptırılıp oluşacak sonuca göre bir karar verilmesi gerekirken eksik inceleme ile yazılı gerekçe ile hüküm tesisi isabetsizdir.
@@ -237,6 +275,8 @@ Takip dayanağı bononun ön yüzünde yer alan iki imzasının da keşidec.....
 SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 19. HD 2014/4824 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/106983800)
 
 Davacı vekili, davalı tarafından müvekkili aleyhine Düzce 3. İcra Müdürlüğü'nün 2010/5254 E. sayılı dosyası ile kambiyo senetlerine mahsus takip yoluyla icra takibi yapıldığını, takibe dayanak bonoda müvekkiline atfen atılı avalist imzasının müvekkili şirketin yetkilisi tarafından imzalanmadığını, söz konusu imzanın Düzce şubesi yetkilisi C.. P.. tarafından yetki sınırları aşılmak suretiyle atıldığını, davalı tarafın iyi niyet iddiasında bulunamayacağını belirterek müvekkilinin yetkisiz temsil nedeniyle davalıya borçlu olmadığının tespitine, müvekkili lehine %20 kötü niyet tazminatına karar verilmesini talep ve dava etmiştir.
 
@@ -251,6 +291,8 @@ Dava konusu senet ile ilgili olarak Düzce Cumhuriyet Başsavcılığı'nın 201
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2014/3599 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/106816800)
 
 Davalı vekili; müvekkili şirketin davacıdan alacaklı olduğunu, ticari defterlerin tacirler arası delil olduğunu, bu nedenle davacının müvekkili şirketin ticari defter ve kayıtlarına dayanamayacağını, senetlerin temel borç ilişkisinden mücerret olduğunu savunarak davanın reddini talep etmiştir.
 

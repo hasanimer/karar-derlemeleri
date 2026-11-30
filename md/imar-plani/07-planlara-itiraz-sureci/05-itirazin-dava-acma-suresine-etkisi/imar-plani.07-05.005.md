@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2020/4343 E., 2024/613 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1052180900)
+
 …
 
 … İdare Mahkemesince verilen … tarih ve E:… , K:… sayılı kararda; mahallinde yaptırılan keşif ve bilirkişi incelemesi sonucunda hazırlanan bilirkişi raporlarındaki tespitler ile dava dosyasında yer alan diğer tüm bilgi ve belgelerin birlikte değerlendirilmesinden, …
@@ -39,6 +41,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2020/5287 E., 2023/10214 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047311900)
+
 …
 
 …. İdare Mahkemesince; yerinde yaptırılan keşif ve bilirkişi incelemesi üzerine düzenlenen rapor ile dosyadaki bilgi ve belgelerin birlikte değerlendirilmesinden, dava konusu olan alanın yürürlükteki 1/5.000 ölçekli nazım imar planında tamamının konut alanı olarak planlanmış olmasına rağmen Şahinbey Belediye Meclisinin … tarihli … sayılı kararı ile kabul edilen ve Gaziantep Büyükşehir Belediye Meclisinin … tarihli … sayılı kararı ile onaylanan dava konusu 1/1.000 ölçekli uygulama imar planı değişikliğinde ticaret+konut alanı olarak planlanmasının şehircilik ilkelerine, planlama esaslarına, kamu yararına, imar kanununa ve ilgili mevzuata aykırı olduğu sonucuna varıldığı gerekçesiyle iptaline karar verilmiştir.
@@ -52,6 +56,8 @@ Uyuşmazlığa konu olayda, imar planına askı tarihleri içinde itiraz eden da
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin …
 
 ## Danıştay 6. D. 2022/8589 E., 2023/9215 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1045084800)
 
 Van İli, Edremit İlçesi, … Mahallesi … ada … parsel sayılı taşınmaza ilişkin Van Büyükşehir Belediye Meclisin … tarih ve … sayılı kararıyla değiştirilerek kabul edilen 1/1000 ölçekli uygulama imar planı değişikliğinin iptali istenilmiştir.
 
@@ -75,6 +81,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2022/1219 E., 2023/8442 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043566900)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:... , K:... sayılı kararda; dava konusu edilen alana ilişkin 1/5000 nazım imar planının ... tarihli ... sayılı kararla Antalya Büyükşehir Belediyesi Meclisince revize edildiği, revize edilen plana uygun şekilde 1/1000 ölçekli uygulama imar planının Alanya Belediye Meclisinin ... tarihli, ... sayılı kararıyla ve Antalya Büyükşehir Belediye Meclisinin ... tarihli, ... sayılı kararı ile onaylandığı, davacının söz konusu planların yapılma sürecinde planlara herhangi bir itirazının olmadığı, davacı tarafından her ne kadar Antalya ili, Alanya ilçesi, ...
@@ -95,6 +103,8 @@ Davanın yukarıda özetlenen gerekçeyle süre aşımı yönünden reddine ili�
 
 ## Danıştay 6. D. 2021/314 E., 2023/8109 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1034911200)
+
 …
 
 …. İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararda; İdare Mahkemesince yerinde yaptırılan keşif ve bilirkişi incelemesi neticesinde düzenlenen raporun ve dosyanın birlikte incelenmesinden, dava konusu 12/07/2013 tasdik tarihli 1/5000 ölçekli Paşaköy Deresi ve Kolları ile Yakın Çevresi Nazım İmar Planı Değişikliği ve 1/1000 ölçekli Uygulama İmar Planı Değişikliği yapılırken ilgili kurum ve kuruluşlardan alınması gereken görüşlerin alınmamasının planlama esaslarına aykırı olduğu, kaldırılan yeşil alan kullanımı yerine eşdeğer alan ayrılmamasının imar mevzuatına aykırılık taşıdığı, imar planları kapsamında park alanına ilişkin ihtiyacın değerlendirilmediği, Plan Yapımına Ait Esaslara Dair Yönetmeliğin Ek-1 listesinde, endüstri meslek liseleri için belirlenen asgari alan büyüklüğünün altında kalacak şekilde meslek lisesi kullanım kararı getirildiği, alanda imar planı değişikliği yapılması gerekçesinin oluşmadığı, kentsel mekanda oluşacak fiziki ve sosyal etkinin açıklama raporuna yansıtılmaması nedeniyle şehircilik ilkelerine, planlama esaslarına, kamu yararına ve dolayısıyla hukuka uygun olmadığı sonucuna varılmıştır.
@@ -113,6 +123,8 @@ Bununla birlikte, 04/12/2018 tarihinde davacı tarafından, bu davanın da konus
 Dava konusu işlemlerin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile kararın kaldırılması …
 
 ## Danıştay 6. D. 2022/8774 E., 2023/7899 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1048689600)
 
 …
 
@@ -136,6 +148,8 @@ Davanın yukarıda özetlenen gerekçeyle süre aşımı nedeniyle reddine iliş
 
 ## Danıştay 6. D. 2022/8266 E., 2023/7890 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043765600)
+
 (Kapatılan) ... İdare Mahkemesince verilen ... tarih ve E:... , K:... sayılı kararda; dava dosyası ile ... İdare Mahkemesinin E.... sayılı dava dosyasının incelenmesinden, parselasyon işleminin 05/10/2021-03/11/2021 tarihleri arasında askıya çıkarıldığı, ... tarih ve ... sayılı yazıyla parselasyon işleminden davacıların haberdar edildiği, bunun üzerine davacılar tarafından parselasyon işlemine 09/11/2021 tarihinde itiraz edildiği, askı süreleri içinde olmayan itirazın, 2577 sayılı Kanunun 11. maddesi kapsamında sayılarak 30 gün sonra 09/12/2021 tarihinde zımnen reddedildiği, itirazın reddine yönelik işlemin davacıya 17/12/2021 tarihinde tebliğ edildiği, ancak itirazın zımnen reddedildiği 09/12/2021 tarihinden itibaren 60 gün içerisinde en geç 09/02/2022 tarihinde dava açılması gerekirken bu sürenin geçirildiği, 1/1000 ve 1/5000 ölçekli planlara ilişkin ise;
 2577 sayılı Kanunun 10. maddesi uyarınca 1/1000 ölçekli uygulama imar planı ve 1/5000 ölçekli nazım imar planına karşı davalı idareye yapılan bir başvurunun olmadığı ve 27/10/2020-25/11/2020 tarihleri arasında askıya çıkarılan 1/1000 ve 1/5000 ölçekli imar planlarına karşı askı süresini izleyen son günden itibaren dava açılması gerekirken bu süreler geçirildikten sonra 15/02/2022 tarihinde açılan işbu davanın esasının süre aşımı nedeniyle nedeniyle incelenmesine olanak bulunmadığı sonucuna varılmıştır.
 
@@ -154,6 +168,8 @@ kabulü gerekmekle birlikte, 27/10/2020-25/11/2020 tarihleri arasında askıda i
 Davanın yukarıda özetlenen gerekçeyle süre aşımı yönünden reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen ... tarih ve E:..., K:... sayılı kararının yukarıda belirtilen gerekçe ile ONANMASINA …
 
 ## Danıştay 6. D. 2021/8195 E., 2023/7715 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1028040000)
 
 Hatay İli, Arsuz İlçesi, …Mahallesi …Ada, …parsel sayılı taşınmazın maliki olan davacı tarafından, Hatay Büyükşehir Belediye Meclisinin …tarih ve …sayılı kararıyla kabul edilen 1/5000 ölçekli ilave ve revizyon nazım imar planına karşı yapılan itirazın reddine ilişkin Hatay Büyükşehir Belediye Başkanlığı İmar ve Şehircilik Dairesi Başkanlığının …tarih ve …sayılı işleminin iptali istenilmiştir.
 
@@ -182,6 +198,8 @@ kararının yukarıda belirtilen gerekçeyle ONANMASINA …
 
 ## Danıştay 6. D. 2021/8489 E., 2023/7629 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1026980100)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:... , K:... sayılı kararda; dava konusu belediye meclis kararına davacılar tarafından 28.05.2015 tarihinde yapılan itirazlar sonucunda, ... tarih ve ... sayılı belediye meclis kararı ile ... ada ... ve ... parsel sayılı park alanı olarak belirlenen taşınmazların içerisinden geçirilen 10 metrelik kuzey-güney doğrultulu yol ile taşınmazlar üzerindeki park tahsisi kararının kaldırıldığı ve bu kararın 27.11.2015 tarihinde ilan edildiği görüldüğünden, davanın... ada ... ve .. sayılı parsellerin park alanı olarak belirlenmesine ve parsellerin içerisinden 10 metrelik kuzey-güney doğrultulu yol geçirilmesine ilişkin kısmının esasının inceleme olanağı bulunmadığı gerekçesiyle bu kısım yönünden davanın incelenmeksizin reddine; ... ada ... sayılı parselin güneyinden geçirilen 15 metrelik yola ilişkin kısmı bakımından ise; taşınmazın bulunduğu bölgede konut gelişmesinin olması nedeniyle, parselin bir kısmının yola denk gelmesinin mülkiyetin özü, şehircilik ve planlama ilkeleri ile kamu yararına uygun olduğu sonucuna ulaşıldığı gerekçesi ile işlem hukuka uygun bulunarak davanın bu kısmının reddine karar verilmiştir.
@@ -200,6 +218,8 @@ Davanın kısmen reddi kısmen de incelenmeksizin reddine dair mahkeme kararına
 
 ## Danıştay 6. D. 2019/19900 E., 2023/7549 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1028470800)
+
 Temyize konu kararda;
 Danıştay Altıncı Dairesinin 26/04/2016 tarih ve E:2015/2443, K:2016/2206 sayılı bozma kararına uyularak, yerinde yaptırılan keşif ve bilirkişi incelemesi sonucunda düzenlenen raporda; uygulama imar planı yönünden, dava konusu planın üst ölçekli planlara, mevzuata, planların kademeli birlikteliği esasına uygun olduğu, uyuşmazlığa konu imar adasının plan notlarına, şehircilik ilke ve planlama esaslarına uygun düzenlendiği; parselasyon planı yönünden ise, arazide mevcut yapı ve kullanımların dikkate alınmadan parsel oluşturulmasının mümkün olmadığı, dava konusu alana tekabül eden Hazine taşınmazının, kullanıcılar tarafından kullanılan alan üzerindeki yapı müştemilat ve diğer tesisler dikkate alınarak tam hisseli olarak şuyulandırılmasının ve Hazine adına tescil edilmesinin mevzuata uygun olduğu; bu durumda, davacının kullanımında olan alanda, İmar Kanunu'nun 18. maddesi ve 2981 sayılı Kanun'un Ek-1. maddesi uyarınca parselasyon yapılmasına ilişkin … tarihli ve … sayılı Gölbaşı Belediye Encümeni kararı ve dayanağı 1/1000 ölçekli imar planının şehircilik ilkeleri, planlama esasları ile kamu yararına ve hukuka aykırılık bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -216,6 +236,8 @@ Dosyanın incelenmesinden; parselasyon yapılmasına ilişkin … tarih ve … s
 Davanın yukarıda özetlenen gerekçeyle reddi yolundaki ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı temyize konu kararının yukarıda belirtilen gerekçe ile ONANMASINA …
 
 ## Danıştay 6. D. 2019/20814 E., 2023/7464 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1024307800)
 
 …
 

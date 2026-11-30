@@ -69,6 +69,8 @@ Dosyadaki belgelere, ilk derece mahkemesi kararının gerekçesine, kararın day
 
 ## Adana BAM 9. HD 2025/1411 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157517400)
+
 Dava, ihtiyati hacze itirazın reddi kararının kaldırılması talebine ilişkindir.
 
 …
@@ -83,6 +85,8 @@ Maddeleri gereğince, alacağın rehinle teminat altına alınmış olmasının 
 
 ## İstanbul BAM 13. HD 2025/1348 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170360600)
+
 Mahkemece taraf delilleri toplanmış, dava konusu kambiyo takibi dosyası, İstanbul 18 Asliye Ticaret Mahkemesi'nin 2017/162 esas sayılı dosyası celbedilmiş, tarafların ticari defter ve kayıtları üzerinde bir mali müşavir ve bir hukukçu bilirkişiye inceleme yaptırılmasına karar verilmiş, taraflarca defter sunulmadığı için, dosya üzerinden yapılan inceleme sonucu alınan rapor üzerine tahkikat bitirilmiş, taraflar arasında yazılı bir sözleşme olmadığı, takip dayanağı bono üzerinde, bononun herhangi bir sözleşmenin teminatı olduğuna dair kayıt bulunmadığı, bononun teminat bonosu olduğunu gösterir başkaca bir yazılı delil de sunulmadığı, bononun teminat bonosu olduğunun ispat olunamadığı gerekçesi ile davanın reddine karar verilmiştir.
 Davacı tarafından ileri sürülen istinaf sebepleri; davalı şirket tarafından davacıya gönderilen e-postaya ekli iki adet yazının yazılı delil başlangıcı niteliğinde olduğu, bononun teminat bonosu olduğunu ispat için dava dilekçesinde gösterdikleri iki tanığın, yazılı delil başlangıcının varlığı da dikkate alınarak dinlenmesi gerekirken, bu taleplerinin mahkemece değerlendirilmediği ve tanıkların dinlenmediği, ayrıca taraflar arasında başkaca bir ticari ilişki bulunmadığını ve davalı kayıtlarına göre davacının davalıya herhangi bir borcu bulunmadığının, bononun bedelsiz olduğunun bilirkişi raporları ile tespit edildiği, mahkemece davanın kabulüne karar verilmesi gerektiği yönündedir. Bir kambiyo senedinin teminat senedi olduğu yazılı delil ile ispat yükü 6100 Sayılı HMK'nun 201/1 fıkrası uyarınca bunu iddia eden kambiyo borçlusuna aittir ve bu iddianın tanıkla ispatı kural olarak mümkün değildir. Ancak aynı Kanunun 202/1 fıkrası uyarınca senetle ispat zorunluluğu bulunan hallerde delil başlangıcı bulunursa tanık dinlenebilir.
 Hükmün 2. fıkrasında delil başlangıcı, iddia konusu hukuki işlemin tamamen ispatına yeterli olmamakla birlikte, söz konusu hukuki işlemi muhtemel gösteren ve kendisine karşı ileri sürülen kimse veya temsilcisi tarafından verilmiş veya gönderilmiş belge olarak tanımlanmıştır.
@@ -96,6 +100,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun K
 
 ## İstanbul BAM 12. HD 2025/1101 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159993300)
+
 İLK DERECE MAHKEMESİ KARARI:Mahkemece; dava konusu çeklerin dava dışı ...bank AŞ'de olduğu, dava konusu bir kısım çeklerin dava dışı ...bank tarafından icra takiplerine konu edildiği, davalı tarafın çekilen krediye teminat amacı ile işbu çeklerin dava dışı bankaya verildiğini ve dava açıldığı tarihteki yetkili hamilin kendileri olmadığını beyan ettiği, dava dışı bankadan gelen yazı cevabı uyarınca dava tarihindeki yetkili hamilin banka olduğunun anlaşıldığı, her ne kadar dava konusu çeklerde davacının imzasının yer almadığı anlaşılmış ise de, işbu davanın çeki elinde bulunduran yetkili hamile karşı açılması gerektiği gerekçesiyle, davanın pasif husumet ehliyeti yokluğu sebebi ile reddine karar verilmiştir.
 
 …
@@ -107,6 +113,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun K
 HÜKÜM:Yukarıda açıklanan nedenlerle:Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2025/724 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1153086400)
 
 Sanayi ve Ticaret A.Ş. olan şirketle davalı banka arasında 11.12.2014 tarihinde 300.000 TL limitli, 16.11.2015 tarihinde 500.000 TL limitli kredi sözleşmesi imzalandığı ve davacı ...'ın hissesini devrettiği dava dışı ...'un anılan sözleşmelere ilişkin kefaletnameyi aynı limitle müteselsil kefil sıfatıyla imzaladığı, davalı banka tarafından dava dışı ... Sanayi ve Ticaret A.Ş.'ne 02.05.2016 ve 09.05.2016 tarihlerinde iki ayrı kredili mevduat hesabı kredisi kullandırıldığı ve ayrıca 5350-9195740-351 numaralı hesaptan 26.05.2016-22.09.2016-05.10.2016 tarihlerinde çek karnesi tevdii edildiği görülmektedir. Kefalet sözleşmesi alacaklı ile kefil arasında kurulan ve alacaklıya kişisel güvence sağlayan bağımsız nitelikte bir borç ilişkisidir. Kefil, asıl borçlunun borcunu alacaklıya karşı ifa edememesi tehlikesini kişisel olarak üstlenmektedir. Ayrıca kredi sözleşmeleri karşılıklı taahhütleri içerdiğinden kefil veya kefiller tek yanlı olarak bildirdikleri irade beyanı ile kefaletten vazgeçemez.Kefil olunan şirketin ortaklığından ayrılmak tek başına kefaleti son erdiren bir sebep olmayıp,bu şekilde bir bildirim, akdin diğer tarafınca açıkça kabul edilmedikçe sonuç doğurmaz.
 Kefiller kefalet limiti kapsamında asıl borçlunun borcundan ve ayrıca kendi temerrüdünün sonuçlarından sorumludur. Kefilin imzasını taşıyan bankacılık hizmetleri sözleşmesinden kaynaklanan borcun bir noktada ödenmiş olması kefilin, kefalet sorumluluğunu; daha sonra aynı sözleşmeye dayalı olarak kullandırılan krediler yönünden sona erdirmez. Ancak banka tarafından yeni bir sözleşme düzenlenerek kredi kullandırılması halinde şayet yeni sözleşmede ilk sözlemeye kefalet eden kefilin imzası bulunmaz ve ilk sözleşmede yeni imzalanan sözleşmeye atıfta bulunulmaz ise bu yeni kullandırılan krediden dolayı borcu ödenerek kapatılan ilk sözleşmeye kefalet eden kefilin sorumluluğundan söz edilemez.Davacı tarafça, 2004 sayılı İcra ve İflas Kanunu'nun 72. maddesi uyarınca dava konusu bononun dava dışı ... İnşaat Sanayi ve Ticaret Ltd.
@@ -121,6 +129,8 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Temlik alan davalı 
 
 ## İstanbul BAM 44. HD 2025/530 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131894800)
+
 Sayılı dosyasındaki ''...'ın annesi ... ve kardeşi ... benim bankadan çektiğim toplam 20.000 TL kredi nedeniyle bana 20.000 TL lik teminat senedi verdiler bundan sonra telefon paralarını ve bankalara olan kredi borçlarını ... ödeyecekti teminat senedindeki alacaklı bendim borçlular da ... ve ...'dı kardeşleri ...'a yardımcı olmak istediler daha sonra ... telefon borçlarını ödememiş 8.000,00 TL telefon borcu geldi ayrıca bankalara da kredi borcunu ödememiş ödemiş olsaydı teminat senedini onlara geri verecektim ancak ödemeyince bu paraları ben ödemek zorunda kaldım bunun üzerine paramı tahsil etsin diye senedi İstanbul'da avukatıma verdim senet bedelsiz değildir ...'ın borcu nedeniyle ... ve ... tarafından verilmiştir...'' şeklindeki beyanını esas alarak davanın kabulüne karar verilmiş ise de, davacıların beyanına göre takip konusu senedin açığa senet şeklinde düzenlendiği , dava konusu senedin dava dışı ...'dan alınan borca karşılık verildiğine ilişkin delil bulunmadığı, ... ve ...'nın ceza mahkemesinde eldeki dava konusu senetle ilgileri bulunmadığını, alacaklarını tahsil ettiklerini beyan ettikleri, ... isimli kişinin senette isminin ve imzasının bulunmadığı, senet lehtarının
 davalı olduğu, dava dışı kişiye yapılan ödeme ve ibra beyanı içeren belgede dava konusu senede atıf bulunmadığı, davalının imzasının yer almadığı belgenin iddianın ispatı noktasında delil niteliği bulunmadığı , ayrıca davalının ceza mahkemesindeki beyanının içeriğinin davacıların kardeşleri ...'a verilen borcun temini için verildiği yönünde olup senet metninde veya ayrı yazılı bir belge ile ilgili senedin teminat senedi olduğuna dair ispat vasıtası bulunmadığından davalının beyanına göre teminat senedi olarak kabulüne de olanak bulunmadığı, davacıların senedin teminat senedi olduğu ve bedelsiz kaldığı iddiasını yazılı delil ile ispatlayamadıkları bu nedenlerle davanın reddi yerine kabulüne karar verilmesinin dosya kapsamındaki delillere ve hukuka uygun olmadığı, istinaf talebinin kabulü gerektiği kanaatine varılmıştır.
 
@@ -131,6 +141,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Davacılar vekili taraf�
 …
 
 ## Adana BAM 9. HD 2025/503 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1134121800)
 
 Yerel mahkemece verilen karar ile; " davacısının kullanmış olduğu kredi nedeniyle yapmış olduğu ödemeler de göz önüne alındığında, davalı ... AŞ'nin alacağının 75.995,01.TL olduğu, buna rağmen bankanın 18/10/2012 ve 02/01/2013 tarihlerinde yapılan ödemeler ile icra dosyasında fazladan 112.214,43.TL tahsil ettiği , davacının yatırmış olduğu bu bedeli davalıdan geri istemekte haklı olduğu, mahkememizin ...
 
@@ -149,6 +161,8 @@ Varlık Yönetim AŞ'nin temlik alan sıfatıyla takip ettiği icra dosyasındak
 
 ## İstanbul BAM 14. HD 2025/91 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1115449300)
+
 28.03.2018 tarihli ve 2017/12-1140 E., 2018/563 K. sayılı ile 11.02.2020 tarihli ve 2017/12-743 E., 2020/129 K. kararlarında da vurgulandığı üzere, bononun teminat amaçlı verildiğinin kabul edilebilmesi için, neyin teminatı olarak verildiğinin ya bononun önündeki veya arkasındaki yazılar veya ayrı bir belge ile teminat senedi olduğunun kanıtlanması gerekir. Davalı, 25.04.2018 tarihli yazısı ile, davacı ile yapılmış olan 18.04.2017 tarihli ilk sözleşmesinin sözleşmenin 6.maddesi uyarınca, davacının performansı yeterli görülemediğinden 20.04.2018 tarihi itibariyle feshedildiğini ve 20.madde uyarınca teminat evrakı iadesi yapılmayacağını bildirmiştir. Davalı aynı tarihte, ikinci sözleşmeyi yani 16.03.2018 tarihli sözleşmeyi de feshetmiş, bu sözleşme gereği aldığı dört adet teminat senedini ise davacıya iade etmiştir. Bu bilgilere göre davacı ve davalı arasında dava konusu senedin ve dava konusu olmayan 30.03.2018 vadeli diğer bir senedin teminat senedi olarak taraflar arasındaki 18.04.2017 tarihli ilk bayili sözleşmesi kapsamında teminat senedi olarak verildiği noktasında uyuşmazlık bulunmamaktadır.
 Bir diğer deyişle, taraflar arasında iki ayrı bayilik sözleşmesi akdedilmiş olup yukarıda da belirtildiği üzere taraflar, davacının davalıya verdiği senetlerin sözleşmeler uyarınca teminat senedi olduğunu kabul etmektedirler. Bu durumda dava konusu senedin davalı elinde kalmasını haklı kılacak bir sebebin bulunması gerekir. Davalı, ilk sözleşmenin davacının performansının yeterli görülmemesi sebebiyle feshedildiğini belirtmiş ancak buna ilişkin bir delil sunmamıştır. Ayrıca, ilk sözleşmenin ardında davacı ile 16.03.2018 tarihli yeni bir bayilik sözleşmesi yaparak çelişkiye düşmüştür. Bu sebeple ilk sözleşmenin davalı yanca haklı sebeple feshedildiğinden söz edilemez. Davalının sözleşmeden doğan zararı bulunduğu ispatlanamamıştır. Öte yandan, davalı vekili, ilk sözleşmenin 4.20.maddesi uyarınca, teminat evrakı niteliğindeki senetleri iade yükümlülüğü olmadığını ileri sürmektedir. Sözleşmenin 4.20 maddesinde her ne kadar "Bayi tarafından üreticiye verilen teminat evrağının miktarı ücretici tarafından bölgede hedeflenen minimum satışa göre belirlenir.
 
@@ -157,6 +171,8 @@ Bir diğer deyişle, taraflar arasında iki ayrı bayilik sözleşmesi akdedilmi
 HÜKÜM:Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.b.1. maddesi uyarınca, davalı vekilinin istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 44. HD 2025/37 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107175500)
 
 İş Mahkemesi’nin 2021/42 E. sayılı dosyası ile dava açıldığını ve bunun üzerine davaya konu bononun işleme konulduğunu, Davalı şirketin İş davası sonrası ödemek zorunda kalacağı tazminata karşılık müvekkili mağdur etmeye çalıştığını,-davalı şirketin icra takibine konu ettiği bonoda “...” ibaresi bulunduğunu, şirket kayıtlarında borç miktarına ilişkin düzenlenmiş faturalar bulunması gerektiğini, ancak yerel mahkemece şirketin faturuaları için bilirkişi incelemesi yapılmadığını, -Davalı şirketin davaya cevap dilekçesinde kira ilişkisinden bahsettiğini, Müvekkilinin kirası ödememiş olsa idi 10 yıl taşınmazda ikamet edilmesine müsaade edilmesinin hayatın olağan akışına aykırı olacağını, kabul etmemekle birlikte müvekkilinin kira ödememiş olsa idi dahi davalı şirketin 5 yıl geriye dönük alacaklarını talep edebileceğini, bononun 5 yıllık kira bedelinin neredeyse 10 katı olduğunu, bu nedenlerle kararın kaldırılmasına karar verilmesini talep etmiştir.İnceleme, 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun(HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır.Dava, açık bononun
 anlaşmaya aykırı doldurulduğu iddiasına dayalı menfi tespit istemine ilişkindir.Dava konusu ... sayılı dosyanın incelenmesinde; alacaklısının davalı şirket, borçlusunun davacı ... olduğu, takip dayanağının 01/12/2011 tanzim tarihli, 30/10/2019 vade tarihli, 128.475,00 TL bedelli bono olduğu, alacaklı tarafından işlemiş faizi ile birlikte toplam 129.887,14 TL alacak yönünden, asıl alacağa işleyecek avans faizi ile birlikte tahsili istemi olduğu anlaşıldı.Takip dayanağı bononun incelenmesinde; 01/12/2011 tanzim tarihli, ..., Tekirdağ tanzim yerli, 30/10/2019 vade tarihli, 128.475,00 TL bedelli, keşidecisinin davacı anne ... olduğu, lehtarının davalı olduğu bono olduğu, bono üzerinde bedelin nakden alındığına dair kayıt bulunduğu anlaşılmıştır. ... sayılı takip dosyanın incelenmesinde; alacaklısının dava dışı ...bank A.Ş., borçlularının dava dışı ... ve ... oldukları anlaşılmıştır.Tekirdağ 2.

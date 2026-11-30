@@ -30,6 +30,8 @@ Koruma Bölge Kurulunun aynı alanla ilgili yıkıma ilişkin ve yasaklayıcı d
 
 ## Danıştay 6. D. 2023/710 E., 2023/8431 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1045876100)
+
 Uyuşmazlığa konu taşınmazın kültür varlığı olduğu, yakın zamanda tescil edileceği, Diyarbakır Kültür ve Tabiat Varlıklarını Koruma Bölge Kurulunun tescil kararının beklenmesi gerektiği, Sur olayları nedeniyle yapılar yıkılıncaya kadar ikamet edildiği, davacıya taşınmaz üzerinde yapı inşa edilmesine dair belge imzalatılmasına rağmen, bu hususta idarece hiçbir işlem yapılmadığı, taşınmazı kullanmaya devam edebilseydi kiraya vererek elde edebileceği kira bedelinden mahrum kaldığından kamulaştırma tarihi olan 21/03/2016 tarihi ile dava tarihi arasındaki süreye ilişkin emsal kira bedelinin ödenmesi gerektiği, mülkiyet hakkının ihlal edildiği, somut olayda kamu yararının ve kamulaştırmanın gerekçesinin bulunmadığı, dava konusu işlemin iptaline ve maddi zararın kabulüne karar verilmesi gerektiği ileri sürülmektedir.
 
 …
@@ -38,6 +40,8 @@ Dosyanın incelenmesinden; davacı vekili tarafından dava dilekçesinde, acele 
 uyuşmazlık konusu taşınmazın tapu kaydının beyanlar hanesinde 1984, 2002, 2007, 2008, 2010, 10/01/2022 ve en son 17/10/2023 tarihli korunması gerekli taşınmaz kültür varlığı olduğu yolunda beyanların bulunduğu ve taşınmaza acele el konulmasına dair beyanın bulunmadığı anlaşılmaktadır.
 
 ## Danıştay 6. D. 2022/5798 E., 2023/4850 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/995106800)
 
 Davalı belediye tarafından kantar binasına ilişkin 6.500-TL bedelin ödeneceği hususunun … tarihli, … sayılı yazı ile taraflarına bildirildiği, Danıştay tarafından verilen bozma kararında yapının ruhsatsız olması hali göz önünde bulundurularak bir değerlendirme yapılmasına karşın, İdare Mahkemesince yeniden davanın reddine karar verilmesinde hukuka ve usule uyarlık bulunmadığı ileri sürülmektedir.
 
@@ -52,6 +56,8 @@ Tehlike durumu o yapı ve civarının boşaltılmasını icabettiriyorsa mahkeme
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin temyize konu … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararının ...-TL arsa bedeli ve ...-TL kantar tesisi bedelinin tazmini istemine ilişkin kısmının oybirliğiyle ONANMASINA …
 
 ## Danıştay 7. D. 2020/985 E., 2023/1336 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919543400)
 
 Bozma kararı üzerine, davacı adına tescilli beyanname muhteviyatı eşyanın ithalatı ile ilgili olarak açılmış olan ceza davasında ... Ağır Ceza Mahkemesinin ... tarih ve E:... , K:.. sayılı kararıyla, davacı şirketin yetkilisi hakkında beraat kararı verildiği, anılan kararın ... Ceza Dairesinin ... tarih ve E:..., K:... sayılı kararıyla onandığı anlaşıldığından, 4458 sayılı Gümrük Kanunu'nun olay tarihinde yürürlükte bulunan şekliyle 197. maddesinin 4. fıkrasının ve 231. maddesinin uygulanma koşullarının oluşmaması üzerine, dava konusu para cezası kararlarının, beyannamenin tescil edildiği 08/06/2004 tarihinden itibaren üç yıllık zamanaşımı süresi geçirildikten sonra, 06/10/2008 tarihinde davacıya tebliğ edilmesi nedeniyle zaman aşımına uğradığı anlaşılmakla, dava konusu para cezalarının 4458 sayılı Kanun'un 211. maddesi kapsamında geri verilmesi yolundaki başvurunun reddine ilişkin işlemde hukuka uyarlık görülmediği gerekçesiyle dava konusu işlemin iptaline karar verilmiştir.
 
@@ -69,6 +75,8 @@ Davacı hakkında karara bağlanan para cezasının 06/10/2008 tarihinde tebliğ
 Bu itibarla, Mahkemece 08/06/2004 tarihli beyanname muhteviyatı eşyaya ilişkin ek tahakkukların 05/05/2008 tarihinde tebliğ edildiği, beraatle sonuçlanan ceza davasının açıldığı ve beyannamenin tescil tarihinden itibaren üç yıllık zamanaşımı süresi geçirildikten sonra tebliğ edilen para cezasının zamanaşımına uğradığı gerekçesiyle dava konusu işlemin iptaline karar verilmiş ise de …
 
 ## Danıştay 6. D. 2020/1157 E., 2022/10741 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/867134800)
 
 …
 
@@ -92,6 +100,8 @@ kısım kısım yapıldığının anlaşıldığı" yönünde görüş bildirild
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi … İdari Dava Dairesinin … tarih ve E:…
 
 ## Danıştay 6. D. 2022/1031 E., 2022/8037 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/849909200)
 
 …
 
@@ -118,6 +128,8 @@ Yukarıda özetlenen gerekçeyle davanın reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2020/2433 E., 2022/5814 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/791559100)
+
 Davanın reddi yolundaki İdare Mahkemesi kararının Danıştay Ondördüncü Dairesinin 24/09/2018 tarih ve E:2015/6849, K:2018/5628 sayılı kararıyla bozulması üzerine, bozma kararına uyularak dava konusu işlemin iptaline karar verilmiştir.
 
 …
@@ -137,6 +149,8 @@ Bu durumda her ne kadar İdare Mahkemesince usulsüz şekilde yapılan tebliğ i
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize konu ... İdare Mahkemesinin … tarih ve E:…
 
 ## Danıştay 13. D. 2022/1577 E., 2022/2596 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/824434000)
 
 …
 
@@ -160,6 +174,8 @@ Bu kısım yönünden DAVANIN REDDİNE …
 
 ## Danıştay 6. D. 2019/10911 E., 2020/9938 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/628642100)
+
 …
 
 ... İdare Mahkemesi tarafından verilen … tarih ve E:…, K:… sayılı kararda; idarenin eyleminden kaynaklı tam yargı davası şeklinde açılan uyuşmazlıkta, dava açma süresinin eylem tarihinden itibaren başlayacağı, dava konusu binanın ise 07/10/2013 tarihinde yıkıldığının sabit olduğu, bu tarihten itibaren 1 yıl içerisinde idareye başvurulması gerekirken, 09/10/2017 tarihinde idareye yapılan başvurunun dava açma süresini canlandırmayacağı, bu nedenle 22/12/2017 tarihinde kayda giren dilekçe ile açılan davada süre aşımı bulunduğu gerekçesiyle, davanın süre aşımı nedeniyle reddine karar verilmiştir.
@@ -178,11 +194,15 @@ Davanın yukarıda özetlenen gerekçeyle süre aşımı nedeniyle reddine iliş
 
 ## Danıştay 2. D. 2000/636 E., 2001/1443 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17680800)
+
 …
 
 … İlçesi … Mahallesi, … mevkii … ada ve … parselde bulunan … Otelin 5. ve 6. katlarının ve bahçesinde bulunan restorant olarak kullanılan yapının komşu parsellerden çevre mesafesine uyulmadan ruhsatsız ve kaçak olarak ve restoran inşaatının otelin doğusundaki yola 2.71 m2 tecavüz edilerek yapıldığı, kaçak yapıların yıktırılması ve tecavüzün önlenmesi hususunda 15 nolu parselde bulunan … Apartmanında daire sahibi olanların Belediyeye yaptıkları müracaatların dikkate alınmadığı, Belediye Encümeninin … gün ve … sayılı yıkım ve para cezası kararının mülk sahibine tebliğ edilmediği ve uygulanmadığı dosyada bulunan bilgi ve belgelerden anlaşıldığından …, …, …, … ile …'ın haklarında soruşturma izni verilmesine ilişkin … gün ve … sayılı karara karşı yaptıkları itirazların reddine, dosyanın … Cumhuriyet Başsavcılığına, kararın bir örneğinin bilgi için İçişleri Bakanlığına gönderilmesine 29.5.2001 gününde oyçcokluğu ile karar verildi.
 
 ## Yargıtay CGK 2021/563 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/731646500)
 
 Yerel Mahkemece 06.06.2017 tarih 1349-957 sayı ile; uzlaşma sağlanamadığı gerekçesiyle infazın durdurulmasına dair kararın kaldırılmasına ve hükmün aynen infazına karar verildiği, …
 
@@ -196,6 +216,8 @@ Yargıtay (Kapatılan) 15. Ceza Dairesinin 16.09.2019 tarihli ve 6145-8286 sayı
 
 ## Yargıtay 12. HD 2023/775 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/886654000)
+
 Davacı borçlu tarafından; yapılan tüm tebligatların usulsüz olduğu, takipte borçlunun ünvanının eksik olarak gösterilmesi sebebiyle takibin öğrenilemediği, kesinleşmeyen takipte yapılan ihalenin de feshinin gerektiği, usule uygun satış talep edilmediğinden ve avans yatırılmadığından taşınmazlardaki haczin düştüğü, düşmüş hacze dayanılarak yapılan ihalenin feshi gerektiği ileri sürülerek ihalenin feshine karar verilmesi talep edilmiştir.
 
 …
@@ -207,6 +229,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; t
 Temyiz olunan Bölge Adliye Mahkemesi kararının 2004 sayılı Kanun'un 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2022/7694 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/834339300)
 
 Davacı; maliki olduğu 3 katlı binanın davalılardan Mehmet’e ait bitişik taşınmazdaki hafriyat çalışmaları esnasında gerekli tedbirlerin alınmaması nedeniyle zarar gördüğünü, müracaatı üzerine 31/03/2011 tarihli belediyece düzenlenen statik raporda bu hafriyat çalışması nedeniyle maliki bulunduğu 3 katlı yapının giriş merdiveni, giriş cephesi duvarlarında ve taşıyıcı olmayan iç duvarlarda kısmen çatlamalar gözlendiği, söz konusu yerin 3194 sayılı İmar Kanunu'nun 39 ve 40. maddelerine göre tehlike arz ettiği, güvenlik önlemi alınıncaya kadar can ve mal güvenliği açısından nüfus ve eşyanın tahliye edilmesinin ve gereken tedbirlerin alınması gerektiğinin belirtildiğini, dava dışı belediye tarafından bu tespitin davalılardan Mehmet ve İstanbul Sistem Yapı Denetim Limited Şirketine de tebliğ edildiğini, davalılarca gereken önlemler alınmadığından zararın daha da arttığını, 04/04/2011 tarihinde mahkeme aracılığı ile delil tespiti yaptırdığını, tespit dosyasında alınan rapor ile toplam 235.000 TL’lik zararının olduğunun belirlendiğini, savcılığa yaptığı şikayet neticesinde açılan ceza davasının derdest olduğunu, mühürlenmesi ve içinde oturulamayacak durumda olması nedeniyle binayı tahliye
 ettiğini ve neticeten de 2014 yılı sonunda hasarlı bu binayı yıktırdığını, davalılardan Mehmet'in taşınmaz maliki olarak, yapı yüklenicisinin TBK'nın 49. maddesine göre, yapı denetim firmasının yapı denetimi hakkındaki kanun uyarınca, davalı ...
@@ -228,6 +252,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle HMK'nın 371. maddesi uyarınca temyiz 
 
 ## Yargıtay 12. CD 2016/3209 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/166992000)
+
 Bu bilgiler ışığında; Trabzon Kültür ve Tabiat Varlıklarını Koruma Kurulu'nun 19/05/1998 tarih, 3148 sayılı kararı ile doğal sit alanı olarak tescil edilen sınırlar dahilinde kalmakta olan, Rize ili, Çamlıhemşin ilçesi, Ayder yaylası, Aşağı Ambarlık mevkii, 102 ada 188 parsel sayılı taşınmaz üzerinde daha önce varolan mutfağın çürüme sebebiyle yıkılıp, 4.20x7.60 metre kare ebatlarında, ahşaptan mutfak ve oturma yeri yapıldığının tespit edildiği, bölgenin doğal sit alanı olarak tesciline ilişkin ilgili Koruma Kurulu kararının sanığa tebliğ edilmediği görülmekle birlikte, somut olayda, 6498 sayılı Kanun ile yapılan değişiklikler de dikkate alındığında, böyle bir zorunluluğun bulunmadığı, kaldı ki, dava konusu taşınmazın bulunduğu yerin doğal sit alanı tesciline ilişkin ilgili koruma kurulu kararlarının 1998 ve 2009 yıllarında mahallinde usulüne uygun olarak ilan edildiği, ayrıca dava konusu taşınmazın bulunduğu bölgenin niteliğinin herkes tarafından bilinmesi gereken mutat yerlerden olması hususu da gözetildiğinde, sanığın, bölgenin doğal sit alanı vasfında olduğunu bildiğinin kabulü gerektiği, anlaşılmakla;
 
 …
@@ -235,6 +261,8 @@ Bu bilgiler ışığında; Trabzon Kültür ve Tabiat Varlıklarını Koruma Kur
 Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince sanığın beraatine ilişkin hükmün isteme aykırı olarak BOZULMASINA …
 
 ## Yargıtay 1. HD 2016/1168 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/216148600)
 
 Davacı, ... İcra Müdürlüğü'nün 2009/208 Esas sayılı dosyasından, davalının hakkında yaptığı icra takibini, 06.05.2013 günlü dilekçe ile yenilemesi sebebi ile 2013/149 Esas numarası üzerinden borcun ödenmesi konusunda yenileme ihtarı gönderildiğini, oysa ki takibe konu borcu haricen ödediğini ve bu konuda 03.09.2009 tarihli belge düzenlendiğini, buna rağmen kötüniyetli olarak takibe devam edildiğini ileri sürerek, İcra İflas Kanunu'nun 72/3. maddesi gözetilerek anılan takip sebebi ile borçlu olmadığının tespitine, takibin durdurulmasına ve %20'den aşağı olmamak üzere tazminata mahkum edilmesine karar verilmesini istemiştir.
 
@@ -252,6 +280,8 @@ Davacı vekilinin temyiz itirazları yerinde değildir. Davalı vekilinin temyiz
 
 ## Yargıtay 5. HD 2015/13425 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/147241900)
+
 Mahkemece davaya bakmanın idari yargının görevi dahilinde bulunduğundan bahisle dava dilekçesinin görev yönünden reddine karar verilmiş; hüküm, davacı vekilince temyiz edilmiştir.
 
 …
@@ -264,6 +294,8 @@ Davacı vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan ne
 
 ## Yargıtay 4. CD 2013/15955 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/976834500)
+
 Suça konu yapının bulunduğu yerin 1. derecede arkeolojik sit alanı içinde kalması nedeniyle ruhsata bağlanmasının mümkün olmadığına dair Denizli Belediyesi İmar ve Şehircilik Müdürlüğü'nün dosyada mevcut cevabi yazılarına göre, suç ile meydana gelen zararın ancak yapının yıkımı ve dolayısıyla eski hale getirme suretiyle giderilebileceği, ancak yıkım yapılmadığı bu suretle zararın giderilmediğinin anlaşılması karşısında tebliğnamedeki bozma düşüncesine iştirak edilemeyeceği, …
 
 …
@@ -271,6 +303,8 @@ Suça konu yapının bulunduğu yerin 1. derecede arkeolojik sit alanı içinde 
 Sanığın Laodikya Antik Kenti içerisinde birinci derece arkeolojik sit alanına ruhsatsız inşaat yapma eylemiyle, hem 2863 sayılı Kanunun 65/b maddesini hem de 5237 sayılı TCK'nın 184/1. maddesini ihlal etmiş olması karşısında; iddianamede anlatılmayan 2863 sayılı Kanuna muhalefet suçundan kamu davası açtırılarak, TCK’nın 44. maddesinde tanımlanan fikri içtima kuralları da göz önünde bulundurulup, sonucuna göre sanığın hukuki durumunun belirlenmesi gerekirken, eksik kovuşturma ile hüküm kurulması, Kanuna aykırı ve sanık ... müdafiinin temyiz nedenleri yerinde görüldüğünden tebliğnameye uygun olarak HÜKMÜN BOZULMASINA …
 
 ## Yargıtay 1. HD 2013/14492 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/79593000)
 
 Mahkemece, davanın kabulüne karar verilmiştir.
 

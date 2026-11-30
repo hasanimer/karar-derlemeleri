@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Adana BAM 9. HD 2025/2889 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187241800)
+
 İlk derece mahkemesince ihtiyati haciz talebinin kabulüne karar verildiği, karara karşı borçlu/karşı taraf vekili tarafından itirazda bulunulduğu ve ilk derece mahkemesince verilen 15/08/2025 tarihli ek karar ile itirazın reddine karar verildiği, işbu karara karşı aleyhine ihtiyati haciz kararı verilenler vekili tarafından istinaf başvurusunda bulunulduğu anlaşılmıştır.
 
 …
@@ -30,6 +32,8 @@ Somut olayda, ihtiyati haciz kararına itiraz eden borçlu şirketlerin yerleşi
 
 ## Kayseri BAM 6. HD 2025/2311 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181486700)
+
 "...Dosya kapsamına göre ihtiyati haciz kararına konu çekin keşide yerinin İstanbul, borçlu/muterizin yerleşim yerinin/adresinin İstanbul ve muhatap bankanın adresinin de.../İstanbul olduğu, itiraz etmeyen diğer borçlu ... Ltd Şti'nin adresinin de .../Ankara olduğu, yani hiçbirinin Kayseri ilinde olmadığı anlaşıldığından ve ayrıca hamilin çek borçlusunu takip ve çeki ibraz zorunluluğu bulunması sebebiyle yetkili mahkemenin genel yetki kuralları uyarınca İstanbul veya Ankara mahkemeleri olduğu, Kayseri mahkemesinin yetkili olmadığı, TBK'nın 89. maddesi hükümlerinin somut olaya uygulanmasının mümkün olmadığı, bu nedenle de itiraz edenin yetki itirazında haklı olduğu sonuç ve kanaatine varıldığından mahkememizce verilen ihtiyati haciz kararının itiraz eden yönünden yetkisizlik nedeniyle kaldırılmasına karar vermek gerekmiş ve aşağıdaki hüküm kurulmuştur.
 
 …
@@ -37,6 +41,8 @@ Somut olayda, ihtiyati haciz kararına itiraz eden borçlu şirketlerin yerleşi
 Kayseri 1. Asliye Ticaret Mahkemesi 'nin 2025/581 D.İş ESAS- 2025/581 D.İş KARAR sayılı, 22/10/2025 tarihli ek kararının hukuka uygun olduğunun anlaşılması nedeniyle ihtiyati haciz isteyen alacaklı... ANONİM ŞİRKETİ vekilinin istinaf başvurusunun H.M.K. 'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Kayseri BAM 6. HD 2025/2183 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180910000)
 
 Davacılar vekili dava dilekçesinde özetle; müvekkili şirket ile davalı şirket arasında ...Mahallesi, ... Cadde, No: ..., ... No: ..., .../ Kayseri adresinde bulunan iş yeri kirasına ilişkin sözleşme 2021 yılının 6. ayında taraflar arasında imzalandığını, davalı ile davacı müvekkili şirket arasında ticari tanışıklık oluştuğunu, yetkilisi olduğu ...Limited Şirketi'nin bir çok yerde maden ocağı sahibi olduğunu, müvekkilinin üretimini yaptığı bazalt cinsli taşları çıkardığını, müvekkili şirketin ise ham olarak çıkarılan işbu taşı işleyip ihracat yaptığını ve ülke içerisinde bir kaç firmaya sattığını, tarafların ticari hayatı devam ederken müvekkili şirketin ihracata konu üretimini yapmış olduğu bazalt cinsli doğaltaşa ilişkin ham madde ihtiyacının karşılanması adına taraflar arasında şifahen anlaşma yapıldığını, müvekkillerden ...
 
@@ -73,6 +79,8 @@ hukuka uygun olduğu anlaşıldığından davalı vekilinin istinaf başvurusunu
 
 ## Adana BAM 9. HD 2025/2059 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175137900)
+
 Davacı vekili dava dilekçesinde özetle, müvekkili hakkında .... İcra Ceza Mahkemesinin 2024/194 Esas sayılı dosyası ile karşılıksız çek keşide etmek suçundan dolayı dava açıldığını ancak işbu çekteki imzanın müvekkilinin eli ürünü olmadığını belirterek müvekkilinin davalıya borçlu olmadığının tespitine karar verilmesini talep etmiş, davalı vekili ise mahkemenin yetkisiz olduğunu, yetkili mahkemenin genel yetkili mahkeme olan İstanbul Mahkemeleri olduğunu, ayrıca müvekkilinin çeki devralırken kanun gereği gerekli araştırmaları yaptığını belirterek davanın reddine karar verilmesini talep etmiş olup, neticede mahkemece yazılı gerekçe ile mahkemenin yetkisizliği sebebiyle dava dilekçesinin reddine karar verilmiştir. İşbu karara karşı davacı vekili tarafından istinaf kanun yoluna başvurulduğu anlaşılmıştır.
 
 …
@@ -80,6 +88,8 @@ Davacı vekili dava dilekçesinde özetle, müvekkili hakkında .... İcra Ceza 
 Somut olayda; her ne kadar ilk derece mahkemesince yetkisizlik sebebiyle dava dilekçesinin reddine karar verilmiş ise de, dava konusu çekin keşide yerinin ve muhatap banka adresinin Adana olduğu, 6100 sayılı Kanunun 10. maddesi ve 6102 sayılı TTK'nın 757. maddesi nazara alındığında işbu davada genel yetkili mahkemelerin yanında Adana mahkemelerinin de yetkili olduğu ve davacının Adana'da dava açarak seçim hakkını bu şekilde kullanmış olduğu(bkz. Yargıtay 5. Hukuk Dairesinin 2024/11141 Esas, 2025/3112 Karar sayılı kararı), neticede mahkemenin yetkili olduğu nazara alınarak işin esasına girilmesi gerekirken aksi düşünce ile verilen yetkisizlik kararının usul ve yasaya aykırı olduğu, davacı vekilinin bu sebeple istinaf talebinde haklı olduğu anlaşılmakla davacı vekilinin istinaf talebinin kabulü ile istinafa konu kararın kaldırılmasına ve dosyanın yeniden yargılama yapılmak üzere ilk derece mahkemesine gönderilmesine dair aşağıdaki şekilde karar verilmiştir.
 
 ## Adana BAM 9. HD 2025/1951 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175514400)
 
 Davacı vekili dava dilekçesinde özetle;.Müvekkilim aleyhine , davalı tarafından 05.01.2019 vade tarihli 65.000,00 TL 'lik çek üzerinden .... İcra Müdürlüğünün 2019/7542 Esas sayılı dosyası ile icra takibi başlanmıştır. İcra takibine ilişkin tebligat usulsüz olarak muhtara tebliğ edilmesi sebebiyle tarafımızca süresinden sonra bilgi sahibi olunması nedeniyle menfi tespit davası açılması zarureti hasıl olmuştur.
 
@@ -97,6 +107,8 @@ Dosya kapsamındaki bilgi ve belgelerden, ....İcra Müdürlüğü'nün 2019/754
 Buna göre, çekin arka yüzündeki 2.ciroda davacı ...'a atfen atılan imzanın davacının eli ürünü olduğu ispatlanamadığından, ciro zincirinde 3.sırada yer alan davalı ...'nun çekin meşru hamili olduğundan söz edilemez. Bu durumda, eldeki menfi tespit davasının, çeki takibe konu eden davalıya karşı açılmış olup, davanın aynı zamanda lehtara ve diğer cirantalara yöneltilmemiş olması davalının pasif husumet ehliyetine etkili olmadığı, davalı takibinde haksız bulunmuş olmakla birlikte kötüniyetli hareket ettiğine dair dosyaya yansıyan bir delil olmadığından davacının kötüniyet tazminatı talebinin reddine karar verilmesinde isabetsizlik bulunmadığı anlaşılmakla ilk derece mahkemesince yazılı şekilde davanın kabulüne karar verilmesinin usul ve esas bakımından hukuka uygun olduğundan, davacı ve davalı vekillerinin aksi yöndeki istinaf sebepleri yerinde görülmemiştir.
 
 ## İzmir BAM 11. HD 2025/1934 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188834500)
 
 İlk derece mahkemesince taraf ticari defterlerinin incelenmesi neticesinde davalı keşidecinin dava konusu çekle ilgili olarak davacı çek hamiline bir ödeme yapmadığının tespit edildiği, dava dışı çek lehtarı .....Şti.'ne yapılan ödemelerin çeki yetkili hamil sıfatıyla elinde bulunduran davacıya karşı sonuç doğurmayacağı kabulüyle davanın kabulüne karar verilmiştir.
 
@@ -120,6 +132,8 @@ KARAR: Mahkemece "...6102 sayılı TTK 818-1/s maddesi yollamasıyla çeklerde d
 
 ## İstanbul BAM 12. HD 2025/1805 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183918700)
+
 İLK DERECE MAHKEME KARARI: Mahkemece; davalı bankanın ödeme yükümlülüğünün doğması için çek aslının,bankaya bırakılmasının zorunlu olduğu, dava dosyasında çek aslının bankaya bırakıldığına dair bir delil bulunmadığı gibi, aksine çek aslının bankaya ibrazdan sonra davacı tarafından dava dışı çek keşidecisi aleyhine İstanbul 6. İcra Dairesinin ... Esas sayılı dosyasında kambiyo yoluyla icra takibine konu edildiği, çekin bankaya bırakılmadığı, 5941 sayılı Çek Yasası'nın 3/6. maddesi (3167 sayılı Yasa 4/son) uyarınca bankanın sorumluluk tutarını ödemekle yükümlülüğünün çek aslının bankaya bırakılması halinde sözkonusu olabileceği gerekçesiyle davanın reddine karar verilmiştir.
 
 …
@@ -127,6 +141,8 @@ KARAR: Mahkemece "...6102 sayılı TTK 818-1/s maddesi yollamasıyla çeklerde d
 Taraf vekillerinin istinaf başvurusunun kabulüne; İstanbul 15. Asliye Ticaret Mahkemesi'nin 14/09/2022 Tarih 2021/679 Esas - 2022/639 Karar sayılı hükmün HMK.'nın 353(1)a-4-6 gereği KALDIRILMASINA; "Dava yeniden görülmek üzere dosyanın kararı veren mahkemeye gönderilmesine …
 
 ## Adana BAM 9. HD 2025/1734 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170960000)
 
 Somut olayda davacı bankanın ...'nde bulunan ... numaralı 1.750.000.TL tutarlı çek bankanın elindeyken arşivde kaybolduğu, çekin zayi olduğu anlaşıldığından kıymetli evrakın iptali için dava açıldığı ve kötü niyetli şahıslarca ele geçirilerek kullanılması ihtimali bulunduğundan öncelikle ödeme yasağına ilişkin ihtiyati tedbir talebinde bulunulduğu, dava konusu çekte muhatap bankanın bizzat davacı banka olduğu ve çekin dava tarihi itibariyle ibraz sürelerinin geçtiği anlaşıldığı, 31/01/2023 tarihli çek yönünden ibraz süresi geçmiş olmakla hukuki yarar bulunmadığından talebin reddine karar vermek gerekmiş, buna dair aşağıdaki hüküm kurulmuştur.
 
@@ -136,6 +152,8 @@ Somut olayda davacı bankanın ...'nde bulunan ... numaralı 1.750.000.TL tutarl
 
 ## Kayseri BAM 6. HD 2025/1656 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1169253100)
+
 (5) Muhatap bankanın üçüncü fıkraya göre ödemekle yükümlü olduğu tutar dahil, kısmî ödemenin hamil tarafından kabul edilmemesi hâlinde, ikinci fıkra hükmüne göre karşılıksızdır işlemi yapılır; ibraz tarihi ile ödememe nedeni çekin üzerine yazılır ve çek, üzerine imzası alınarak hamiline geri verilir; ön ve arka yüzünün fotokopisi banka tarafından saklanır. Çek hesabında hiç karşılığın bulunmaması ve hamilin sadece muhatap bankanın üçüncü fıkraya göre ödemekle yükümlü olduğu tutarın ödenmesini talep etmesi hâlinde de bu fıkra hükmüne göre işlem yapılır.
 
 …
@@ -143,6 +161,8 @@ Somut olayda davacı bankanın ...'nde bulunan ... numaralı 1.750.000.TL tutarl
 HMK'nın 353/1-a.6 md. gereğince, KAYSERİ 2. ASLİYE TİCARET MAHKEMESİNİN istinafa konu edilen 26/08/2025 tarih ve 2025/491 D.İŞ ESAS-2025/491 D.İŞ KARAR sayılı kararının KALDIRILMASINA …
 
 ## Adana BAM 9. HD 2025/1655 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1169026400)
 
 Takibe konu çekin düzenleme yeri İstanbul, çekin muhatap bankası (çeki veren banka) şubesi de İstanbul il merkezindedir. İhtiyati hacze konu çekin düzenleme yeri bankanın ve borçlunun adresinin İstanbul olması nedeniyle, kambiyo senetlerine bağlı alacaklar aranacak borçlardan olduğundan götürülecek borçlar hakkında uygulanabilen TBK’nın 89. maddesinin 1. fıkrası bu alacaklar hakkında uygulanamayacağından ilk derece mahkemesince verilen ihtiyati haczin kaldırılması kararı isabetli bulunmuştur.
 
@@ -182,6 +202,8 @@ Davacı vekili, ... ... A.Ş. adına, ... Bankası A.Ş. adına ... ...
 
 ## İstanbul BAM 16. HD 2025/1625 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187259600)
+
 G E R E K Ç E : Dava, imza inkarına dayalı, icra takibinden önce açılan menfi tespit davasıdır.İlk derece mahkemesince davanın kabulüne karar verilmiş, karara karşı davalı ... ... A.Ş. vekili istinaf yargı yoluna başvurmuştur.İstinaf incelemesi, HMK'nın 355. maddesi gereğince, ileri sürülen istinaf başvuru nedenleri ve kamu düzeni yönüyle sınırlı olarak yapılmıştır.Dosya incelendiğinde; dava dilekçesinin ekinde sunulan çek örneğinde davalı ... ... A.Ş.’nin son ciranta olduğu, cirosunun iptal edildiğine dair bir kaydın bulunmadığı, imza inkarı mutlak defilerden olup herkese karşı ileri sürülebileceği, uzman bilirkişiden alınan raporla çek üzerindeki imzanın davacıya ait olmadığının tespit edildiği, davalı ... ... A.Ş. vekili çekin kendileri tarafından muhatap bankaya ibraz edildiğini beyan ettiği, davalı ... ... A.Ş.’nin pasif husumetinin mevcut olduğu, bu nedenlerle Mahkemece davanın kabulüne karar verilmesinde hukuka aykırılık bulunmadığı anlaşılmakla, davalı ... ... A.Ş. vekilinin istinaf talebinin reddine karar verilmiştir.
 
 …
@@ -189,6 +211,8 @@ G E R E K Ç E : Dava, imza inkarına dayalı, icra takibinden önce açılan me
 1-6100 sayılı HMK.'nın 353/1-b-1 maddesi gereğince davalı ... ... A.Ş. vekilinin yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2025/1588 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187050100)
 
 Dairemiz önüne gelen uyuşmazlık ise; ihtiyati hacize itirazın kısmen kabul edilerek karşı taraflardan ... ... ve ... Oto. Lastik ve Yedek Parça Tic. Ve San. Ltd. Şti. yönünden ihtiyati haczin kaldırılmasına ilişkin 01/08/2025 tarihli Ek Kararın istinaf incelemesine yöneliktir.İhtiyati haciz talep eden tarafından her ne kadar ... Oto. Lastik ve Yedek Parça Tic. Ve San. Ltd. Şti. Tarafından ileri sürülen yetki itirazının usulüne uygun olmadığı belirtilmiş ise de; İtiraz beyanlarında açıkça "muhatap banka şubesinin Kayseri olduğu, çekin keşide yerinin Kayseri olduğu, yerleşim yeri ile ticaret sicil adreslerinin Kayseri olduğu" şeklinde tek bir yerleşim yeri ifade edilmek ve itiraz iradesi kesin şekilde gösterilmek suretiyle itirazda bulunulduğu görülmekle yetki itirazının usulüne uygun şekilde ileri sürdüğünün kabulü gerekir.Somut uyuşmazlıkta; karşı taraflardan ... ... ve ... Oto. Lastik ve Yedek Parça Tic. Ve San. Ltd. Şti.'nin ihtiyati haciz kararına itirazlarının süresinde olduğu, talep konusu çekte keşidecinin ... ... ve lehtar ciranta ... Oto. Lastik ve Yedek Parça Tic. Ve San. Ltd. Şti. adreslerinin Kayseri olduğu, muhattap bankanın ...
 Bankası Yeni Sanayi Sitesi Kayseri Şubesi olduğu, itiraz edenlerin borçlu ve/veya kefil sıfatıyla faktoring sözleşmesinde taraf olarak yer almadıklarından sözleşmedeki yetki şartının itiraz edenler yönünden uygulanamayacağı, karşılıksız çıkan çek alacağının götürülecek borç haline geldiğini kabul etme imkanı bulunmadığı, mahkemece yetki itirazının kabul edilerek ihtiyati haciz kararının itiraz edenler yönünden kaldırılmasına dair 01/08/2025 tarihli Ek Kararının yerinde olduğu anlaşılmakla, ihtiyati haciz talep eden vekilinin istinaf isteminin HMK 353/1.b.1 maddesi gereğince esastan reddi gerekmiştir.
@@ -211,9 +235,13 @@ Dosya kapsamı içerisindeki bilgi ve belgeler, ilk derece mahkeme gerekçesinde
 
 ## Ankara BAM 22. HD 2025/1456 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183038200)
+
 Uyuşmazlık; 5941 sayılı yasanın 2. maddesi kapsamında davalı banka tarafından basılan ve dava dışı ... Toptan Perakende ...Ltd. Şti.şirketine verilen ve daha sonra keşideci tarafından düzenlenerek dolaşıma sokulan ve davacının hamil konumuna geldiği c1-1658134 ve c1-1658123 seri numaralı çeklerin dava dışı şirkete verilmesi ve davacının eline geçtikten sonra davacının söz konusu çeklerde keşideci olarak görünen dava dışı şirketin aslında var olmaması iddiası sebebiyle çekleri tahsil edememesinde davalı bankanın sorumluluğunun bulunup bulunmadığı ve var ise kapsamı noktasında toplanmaktadır.
 
 ## Sakarya BAM 7. HD 2025/1456 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1172980100)
 
 İlk derece mahkemesince yapılan yargılama ve tüm dosya kapsamı birlikte değerlendirildiğinde; " ... Talep eden vekilinin ihtiyati tedbir talebinin reddine ...
 
@@ -222,6 +250,8 @@ Uyuşmazlık; 5941 sayılı yasanın 2. maddesi kapsamında davalı banka taraf�
 Eldeki olayda; Tevdi mahalli olarak muhatap bankada tutulan çek bedelinin davalılara ödenmemesi yönündeki istem yönünden; anılan çek bedelinin keşideci tarafından Bakırköy 8. Asliye Ticaret Mahkemesi'nin 2024/482 E. sayılı dosyasındaki tensip 3 numaralı ara karar ile çeke ilişkin ödeme yasağı konulduğu, çek iptali davası sırasında verilmiş olan ödeme yasağı kararı zamanında çek istirdat davası açılması durumunda çek istirdat davasının kesinleşmesine kadar devam edeceğinden anılan tedbir istemi yönünden talep edenin hukuki yararının bulunmadığı yönündeki ilk derece mahkemesi kararı isabetlidir.
 
 ## İstanbul BAM 16. HD 2025/1444 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184787400)
 
 DELİLLER: İhtiyati tedbire konu çek örnekleri incelendiğinde; a) T.C. ... Bankası Anonim Şirketi Diyarbakır Ticari Şubesi'ne ait, keşidecisi ... İnşaat Mühendislik Müşavirlik Sanayi ve Ticaret Anonim Şirketi, ... Mimarlık Mühendislik İnşaat Taahhüt İnşaat Malzemeleri Petrol Ürünleri Yurt İşletmeciliği Sanayi ve Ticaret Anonim Şirketi iş ortaklığı, lehtarı ... Seramik ve İnşaat Yapı Malzemeleri Sanayi Ticaret Limited Şirketi olan 30.07.2025 keşide tarihli, 0040340 seri numaralı ve 1.030.000,00.-TL bedelli,b) T.C. ... Bankası Anonim Şirketi Diyarbakır Ticari Şubesi'ne ait, keşidecisi ... İnşaat Mühendislik Müşavirlik Sanayi ve Ticaret Anonim Şirketi, ... Mimarlık Mühendislik İnşaat Taahhüt İnşaat Malzemeleri Petrol Ürünleri Yurt İşletmeciliği Sanayi ve Ticaret Anonim Şirketi iş ortaklığı, lehtarı ...
 Seramik ve İnşaat Yapı Malzemeleri Sanayi Ticaret Limited Şirketi olan 30.08.2025 keşide tarihli, 0040216 seri numaralı ve 1.100.000,00.-TL bedelli çekler oldukları tespit edilmiştir.Diyarbakır Asliye Ticaret Mahkemesinin 26/06/2025 tarihli, 2025/832 Esas sayılı ara kararı incelendiğinde "…talep eden tarafından dosyaya sunulan sözleşme incelendiğinde, ihtiyati tedbir talebine konu çeklerin davacı iş ortaklığı tarafından davalıya verildiği sabittir. Mevcut delil durumuna göre telafisi imkansız zararlara yol açılmaması bakımından talebe konu çekler yönünden aleyhine tedbir talep edilen davalıya yönelik muhatap banka tarafından çek bedellerinin ödenmemesine yönelik ihtiyati tedbir talebinin kabulüne karar verilmesi gerekir.
@@ -232,6 +262,8 @@ Talebin sadece sözleşmede taraf olan davalıya karşı yöneltildiği, geçici
 Aleyhine ihtiyati tedbir kararı verilen vekilinin Mahkemenin 17/07/2025 tarihli, 2025/1721 D.İş - 2025/1718 Karar sayılı ek kararıyla ilgili istinaf talebinin HMK’nın 341/1 ve 355/1. maddeleri uyarınca USULDEN REDDİNE,2-Aleyhine ihtiyati tedbir kararı verilen vekilinin Mahkemenin 17/09/2025 tarihli, 2025/1721 D.İş - 2025/1718 Karar sayılı ek kararıyla ilgili istinaf talebinin KABULÜNE, HMK'nın 355/1 ve 353/1-a-6. maddeleri uyarınca İstanbul 6. Asliye Ticaret Mahkemesinin 17/09/2025 tarihli, 2025/1721 D.İş - 2025/1718 Karar sayılı ihtiyati tedbir kararına yapılan itirazın reddine dair ek kararın KALDIRILMASINA …
 
 ## İstanbul BAM 16. HD 2025/1443 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184650700)
 
 İstanbul 9. Asliye Ticaret Mahkemesi 25/06/2025 Tarih 2025/1089 D.İş - 2025/1141 Karar sayılı Ek Kararıyla; "...İ.İ.K.'nın 265. maddesi gereğince ihtiyati haciz kararına itirazdır. İhtiyati haciz kararına itiraz eden Mahkememizin yetkisine itiraz etmiştir. İ.İ.K'nın 258. maddesinde ihtiyati haciz kararının 50. maddeye göre yetkili Mahkeme tarafından verileceği belirtilmiş olup aynı yasanın 50. maddesinde ihtiyati hacizde yetkili Mahkemenin belirlenmesi hususunda HMK'nın yetkiye ilişkin hükümlerine atıfta bulunulmuştur.İhtiyati haciz talebine dayanak belge çek olup, ihtiyati haciz talebi yönünden yetkinin; çekin keşide yerine, muhatap banka adresine ve borçlunun yerleşim yerine göre belirlenmesi gerekmektedir. (İstanbul BAM 16. H.D 2020/1987 E- 2020/2100 K. sayılı kararı) Buna göre ihtiyati hacze konu çek incelendiğinde, muhatap bankanın bulunduğu yerin Ankara, çekin keşide yerinin ve ihtiyati hacze itiraz edenin yerleşim yerinin Ankara olduğu, bu şekilde Mahkememizin yetkili olmadığının anlaşıldığı gözetilerek İİK 265/1. maddesine göre yetkiye itiraz eden ...
 Plaj Ürünleri Tekstil Turizm Gıda İnşaat Emlak Sanayi Ve Ticaret Limited Şirketi'in yetki itirazının kabulü ile mahkememizce verilen 23/05/2025 tarihli ihtiyati haciz kararının ... Plaj Ürünleri Tekstil Turizm Gıda İnşaat Emlak Sanayi Ve Ticaret Limited Şirketi yönünden kaldırılmasına karar vermek gerekmiş ve aşağıdaki hüküm kurulmuştur.HÜKÜM: Yukarıda açıklanan nedenlerle; 1-İhtiyati hacze itiraz eden ... Plaj Ürünleri Tekstil Turizm Gıda İnşaat Emlak Sanayi Ve Ticaret Limited Şirketi'nin yetki itirazının kabulü ile mahkememizce verilen 23/05/2025 tarihli ihtiyati haciz kararının bu borçlu yönünden kaldırılmasına," karar verildiği görülmüştür.

@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2018/6636 E., 2021/6231 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685422700)
+
 İstanbul ili, Kartal ilçesi, … Pafta, … Ada, ...,…,…,…,…,…,… parsel sayılı taşınmazlara komşu parsel maliki olan davacı tarafından, Kartal Belediye Meclisi'nin … tarih ve … sayılı kararı ile kabul edilen ve İstanbul Büyükşehir Belediye Başkanınca … tarih ve … sayılı karar ile onaylanan 1/1000 ölçekli uygulama imar planı değişikliği ile bu plan değişkliğine yapılan itirazın zımnen reddine ilişkin işlemin iptali istemiyle açılan davanın reddi yolundaki … İdare Mahkemesi'nin … tarih ve E:…, K:… sayılı kararına karşı yapılan istinaf başvurusunun reddine dair … Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen … tarih ve E:…, K:… sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
 
 …
@@ -36,6 +38,8 @@ Bakılan uyuşmazlıkta, İstanbul Büyükşehir Belediye Meclisi'nin 12.04.2013
 
 ## Danıştay 6. D. 2017/3649 E., 2021/3215 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/661437300)
+
 Danıştay Altıncı Dairesince verilen 12/12/2016 tarih ve E:2016/11680, K:2016/8363 sayılı kararın, 2577 sayılı İdari Yargılama Usulü Kanununun 54. maddesi uyarınca düzeltilmesi istenilmektedir.
 
 …
@@ -47,6 +51,8 @@ Dava konusu 1/5000 ölçekli nazım imar planı revizyonunun Antalya ili, … il
 Açıklanan nedenlerle, ... İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2018/5535 E., 2021/1536 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/669417300)
 
 Danıştay Altıncı Dairesinin 20/11/2013 tarihli, E:2013/3753, K:2013/7165 sayılı bozma kararına uyularak ...
 İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararı ile, davaya konu taşınmaza ilişkin yapılan/yapılacak koruma imar planları düzenirken vakıf kültür varlıklarıyla ilgili hususlarda Vakıflar Genel Müdürlüğünün olumlu görüşünün alınması gerektiği, Genel Müdürlüğe ve mazbut vakıflara ait taşınmaz mallarla ilgili olarak belediyeler ile diğer kamu kurum ve kuruluşlarınca yapılan uygulama imar ve parselasyon planlarının, askıya çıkarılmadan önce ilgili idareler tarafından Genel Müdürlüğe bildirilmesinin zorunlu olduğu, Mazbut vakıf taşınmazlarında akar niteliğini koruyacak şekilde imar düzenlemesi yapılması gerektiği ve akar nitelikli vakıf taşınmazlara, imar planlarında park, çocuk bahçesi gibi akar niteliği olmayan fonksiyonlar verilemeyeceğinin 5737 sayılı Kanun ve Vakıflar Yönetmeliğinin 180. maddesi ile hüküm altına alındığı görüldüğünden bildirim ve olumlu görüş alınmaksızın yapılan ve söz konusu taşınmazın parklar ve dinlenme alanı olarak düzenlenmesine ilişkin dava konusu planda hukuka uyarlık bulunmadığı gerekçesiyle (temyiz yolu açık olmak üzere karar verilmesi gerekirken istinaf yolu açık olmak üzere) dava konusu işlemin iptaline karar verilmiş, bu karara karşı davalı
@@ -60,6 +66,8 @@ idarece yapılan istinaf başvurusu kabul edilerek … İdare Mahkemesinin … t
 
 ## Danıştay 6. D. 2016/2193 E., 2020/12780 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785774100)
+
 Davanın 1/5000 ölçekli nazım ve 1/1000 ölçekli uygulama imar planlarının tamamına karşı açıldığı, ancak dosyada sadece davacının taşınmazları yönünden inceleme yapılarak karar verildiği, dava dilekçesinde ileri sürülen hususların tamamının araştırılmadığı, alanda henüz parselasyon yapılmadığı halde, ruhsatsız şekilde inşaatına devam edilen cami ve yurt yapılarının korunması amacıyla 25 metre genişliğindeki yolun güzergahının davacının parsellerinden geçecek şekilde daha güneyde belirlendiği, bu şekilde davacının taşınmazlarının kullanılamaz hale getirildiği, bu hususta bilirkişilerce herhangi bir değerlendirme yapılmadığı, yine mutlak tarım arazisi olan ... sayılı parselin, yol geçirilmek üzere bir kısmının plan onama sınırı içine alınmasının 5403 sayılı Kanuna aykırı olduğu, dava konusu 1/1000 ölçekli uygulama imar planına askıda yapılan itirazlar kısmen kabul edilerek, söz konusu planın 19.11.2014 tarihinde yeniden onaylandığı, ancak henüz askıya çıkarılmadığı ve kesinleşmediği, çalışmalarına devam edildiği anlaşılan 1/1000 ölçekli uygulama imar planının uygun olduğu yönündeki bilirkişi değerlendirmesinin kabul edilebilir olmadığı, ileri sürülmektedir.
 
 …
@@ -72,6 +80,8 @@ Belediye Meclisinin … tarih ve … sayılı kararında, planlama alanı geneli
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin temyize konu ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararının, … ve … parsel sayılı taşınmazlara ilişkin kısmının ONANMASINA …
 
 ## Danıştay 6. D. 2016/8971 E., 2020/12718 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/640084200)
 
 Temyize konu kararda;dava dosyasındaki mevcut bilgi ve belgeler ile mahallinde yaptırılan keşif ve bilirkişi incelemesi neticesinde hazırlanan bilirkişi raporunun birlikte değerlendirilmesinden, dava konusu planlama alanının 2981 sayılı Kanunda belirtilen koşulları taşıdığı ve bölgenin ıslah imar planı kapsamında düzenlenebileceği, 1/5000 ölçekli nazım imar planında ve dava konusu 1/1000 ölçekli 2.
 
@@ -89,6 +99,8 @@ Davanın yukarıda özetlenen gerekçeyle davanın reddine ilişkin temyize konu
 
 ## Danıştay 13. D. 2015/4486 E., 2020/3213 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/633185300)
+
 …
 
 .... İdare Mahkemesi'nce verilen kararda; Tuzluca Belediye Başkanlığı tarafından "... Akaryakıt" adına akaryakıt ve LPG satış istasyonu faaliyeti için 25/08/2011 günlü işyeri açma ve çalıştırma ruhsatı düzenlendiği, bu ruhsatla ve gerekli diğer belgelerle birlikte davalı idareye başvurulması üzerine anılan şirket için 30/09/2011 tarihli bayilik lisansının verildiği, 25/08/2011 tarihli işyeri açma ve çalıştırma ruhsatının iptali istemiyle davacı şirket tarafından açılan davada, .... İdare Mahkemesi'nin … tarih ve E:… sayılı kararıyla dava konusu işlemin yürütülmesinin durdurulmasına karar verilmesi üzerine, anılan şirkete gerekli işyeri açma ve çalışma ruhsatını sunması için davalı idarece 15 günlük süre verildiği, verilen süre içerisinde ruhsat sunulmaması üzerine 30/09/2011 tarihli bayilik lisansının iptal edildiği, anılan şirket tarafından bu kez 15/02/2013 tarihli işyeri açma ve çalışma ruhsatı ile bayilik lisansı başvurusunda bulunulması üzerine ... tarih ve ... sayılı bayilik lisansının düzenlendiği, bu lisansın iptalinin talep edildiği, uyuşmazlığa konu akaryakıt istasyonunun faaliyette bulunduğu alanı kapsayan imar planı değişikliğinin iptali istemiyle açılan davada ...
@@ -104,6 +116,8 @@ Belediye Meclisinin … tarih ve … sayılı kararı ile onaylanarak yürürlü
 2\. 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesi uyarınca .... İdare Mahkemesi'nin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2008/3984 E., 2010/3389 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18486900)
 
 …
 

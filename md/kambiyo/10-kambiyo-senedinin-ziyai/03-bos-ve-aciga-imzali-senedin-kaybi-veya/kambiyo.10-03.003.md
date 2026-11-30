@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2023/561 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/892498200)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, boş çek yaprakları kambiyo senedi niteliğinde olmadığı gibi keşideci olan davacının iş bu iptal davasını açmakta hukuki yararının bulunmadığı gerekçesiyle 6100 sayılı HMK'nın 114/1-h ve 115/1-2 maddeleri gereğince davanın dava şartı noksanlığı nedeniyle usulden reddine karar verilmiştir.
 
 …
@@ -32,6 +34,8 @@ Kıymetli evrakta hakkın senede bağlı olması nedeniyle, senedin zayi olması
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 22. HD 2023/494 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885750900)
 
 Davalı cevap dilekçesi sunmamıştır.
 
@@ -61,6 +65,8 @@ Davacının istinaf başvuru talebinin ESASTAN REDDİNE …
 
 ## Kayseri BAM 6. HD 2023/64 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/852142700)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ:Tekmil dosya mündericatı birlikte değerlendirildiğinde; "...Yukarıda yazılı yasa maddeleri ve Yargıtay içtihatları bir bütün halinde değerlendirildiğinde; davacının keşideci olması ve ayrıca iptali istenen çek yapraklarının boş olması nedeniyle davacının işbu davayı açmakta hukuki yararının bulunmadığı, ayrıca boş çek yaprakları kıymetli evrak vasfını taşımadığından zayi olması nedeniyle çekin iptalinin istenemeyeceği kanaatine varıldığından davanın reddine ilişkin aşağıdaki hüküm kurulmuştur.-Davanın REDDİNE,..." şeklinde karar verilmiştir.Bu karara karşı davacı tarafça yasal süresinde istinafa başvurulmuştur.
 
 …
@@ -85,6 +91,8 @@ Bu açıklamalar uyarınca; davacı tarafından eldeki dava ile imzasız boş ç
 
 ## Ankara BAM 22. HD 2022/1933 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/854581400)
+
 Davacı vekili; emlak komisyonculuğu işi nedeniyle verilen senetlerin zayi olduğunu belirterek ilk derece mahkemesinin kararının kaldırılarak davanın kabulüne karar verilmesini istemiştir.
 
 …
@@ -92,6 +100,8 @@ Davacı vekili; emlak komisyonculuğu işi nedeniyle verilen senetlerin zayi old
 6102 sayılı TTK'nun 651 ve TTK 'nun 818/s bendi yollaması ile aynı Kanunun 757 ve devamı maddelerine göre açılacak kıymetli evrakın zayi nedeniyle iptali istemine ilişkin davalarda, dava açma yetkisinin hamile ait olduğu, keşidecinin zayi nedeniyle iptal davası açma hakkı bulunmadığı ve ayrıca davaya konu çeklerin boş çek yaprakları olup, TTK’nun 780. maddesi uyarınca kambiyo senedi vasfını haiz olmadığından kıymetli evrak vasfı taşımadığı, zayi nedeniyle iptal davalarında amacın, keşidecinin mükerrer ödeme yapmasını önlemek ve kaybedilen kambiyo senedi yerine mahkemece verilecek iptal kararını keşideciye/muhataba ibraz etmek olduğu gözetildiğinde, keşidecinin kendisine ibraz edilmek üzere iptal kararı istemesi bu yolun hukuki niteliği ile bağdaşmaz. Kaldı ki istinaf dilekçesinde belirtildiği üzere, senetlerin kimin elinde olduğunun bilinmemesi bu davanın hasımsız açılmasına ilişkin diğer koşul olup, senetlerin kimin elinde olduğu biliniyorsa, bu durumda TTK'nun 792.maddesine göre hasımlı olarak istirdat davacı açılması gerekir.
 
 ## Ankara BAM 22. HD 2022/1750 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/854545400)
 
 Davacı vekili, Ankara 12. İcra Müdürlüğü'nün 2013/248E sayılı icra dosyası ile müvekkili aleyhine icra takibi yapıldığını, takibe dayanak bononun müvekkilinden hile ile alınan senetlerden olduğunu, sonradan boş kısımlarının doldurularak davalı tarafından icra takibine konu edildiğini, müvekkilinin şikayeti üzerine Ankara 2. Ağır Ceza Mahkemesi'nin 2014/7 E. sayılı dosyası ile dava dışı kişiler hakkında dolandırıcılık iddiası ile açılan davanın halen derdest olduğunu, davalının da bu kişilerle bağlantılı olarak dava konusu senedi icra takibine konu ettiğinden bahisle savcılığa suç duyurusunda bulunduğunu belirterek HMK 290/1 maddesi gereğince teminatsız olarak ihtiyati tedbir kararı verilmesini talep etmiştir.
 
@@ -104,6 +114,8 @@ Mahkemece; davanın esasını çözer mahiyette tedbir kararı verilemeyeceğind
 Somut olayda, hile ile elinden çıktığını iddia ettiği senette tahrifat yapıldığına ilişkin herhangi bir grafolojik tespit, rapor ve belge bulunmadığı gibi TTK'nun 778.maddesi atfıyla bonolarda da uygulanması gereken TTK'nun 680.maddesi gereğince açığa imza suretiyle bono düzenlenmesi mümkün olduğundan, davacı iddiasını HMK'nun 390.maddesi gereğince "yaklaşık ispat" ölçüsünde senette tahrifat iddialarının delil ve belgelere dayalı olarak sunulmamış olmamış gerekçesi ile tedbir talebinin reddi kararı yerindedir.
 
 ## İzmir BAM 21. HD 2022/1370 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/775049900)
 
 Davacı vekili, davacının ev arkadaşı olan dava dışı ...'in arkadaşı olan davalı ..., davacıdan, arkadaşı olan ve son zamanlarda arası bozulan dava dışı ... ile aralarını düzeltmesini istediğini, davacının kabul etmemesi üzerine, davalının davcıyı silahla tehdit ederek, daha önce vermiş olduğu 1.500,00 TL borca karşılık boş senet imzalattığını, bilahare onun bilgisi ve rızası dışında gerçek borç miktarının çok üzerinde miktar (50.000 TL) yazmak suretiyle senedi doldurarak davacı hakkında İzmir 25. İcra Dairesi'nde 2016/15166 esas sayılı dosya numarasıyla icra takibi yaptığını, bu eylem neticesinde davacının, davalıdan şikayetçi olduğunu, yapılan yargılama sonunda İzmir 9.
 
@@ -118,6 +130,8 @@ Asliye Ceza Mahkemesinin 2019/471 esas - 2019/860 karar sayılı ilamı ile, "..
 
 ## İzmir BAM 11. HD 2022/919 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/772917300)
+
 Davacı vekili 12/04/2021 havale tarihli beyan dilekçesi ile, ...'ne ait 2019, 2018, 2017, 2016, 2015, 2014, 2013, 2012, 2011 yıllarına ilişkin yevmiye defteri, kebir defteri ve envanter defterlerinin, ...'ne ait 2019, 2018, 2017, 2016, 2015, 2014 yıllarına ilişkin ticari defter ve belgeler ile bunların yanında 2014 yılı öncesi tarih ve sayıları tespit edilemeyen yevmiye defteri, kebir defteri ve envanter defterlerinin, her iki şirkete ait 2008 yılı ile 2020 yılı arası bütün taşıma irsaliyeleri, 2008 yılı ile 2020 yılı arası gelir ve gider faturaları, elektronik mühür, personel özlük dosyaları, personel iş güvenlik talimat ve belgeleri, şirket araçlarına ait k1 belgeleri, takograf kalibrasyon belgeleri, araç ve iş makinesi ruhsatları, dosya ruhsatları, imza sirküleri, faaliyet belgesi, vekaletnameler, boş çek koçanlarının yangın nedeni ile zayi olduğunu belirterek her iki davacı şirket bakımından belirtilen ticari defter ve belgeler hakkında yangın nedeni ile zayi belgesi verilmesini talep etmiştir.
 
 …
@@ -129,6 +143,8 @@ TTK hükümleri gereğince ticari defter ve belgelerin 10 yıllık yasal muhafaz
 Davacılar vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2022/556 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/743228800)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: İlk derece mahkemesince iddia ve toplanan tüm delillerin değerlendirilmesi sonucunda; iptali istenen çeklerin keşide edildiğine dair veya kim tarafından keşide edildiğin gösterir bilgi bulunmadığı, bu hali ile boş çek yaprağı olarak kabulü gerektiğini, çek vasfı olmadığı bu hali ile ele geçirenlerce imzalanıp doldurulması sonrasında menfi tespit davası açılabileceği sonuç ve kanaatine varılarak davanın reddine karar verilmiştir.
 
@@ -142,6 +158,8 @@ Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 
 
 ## İstanbul BAM 43. HD 2022/150 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/732369400)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; zayi nedeni ile iptal kararı verilebilmesi için iptali istenen evrağın kıymetli evrak niteliğinde olması gerektiği, bu yüzden kaybolduğu iddia edilen çeklerin TTK'nun 776. maddesinde belirtilen unsurları taşımasının dava şartı olduğu, iptali istenen çek yapraklarında davacının beyanına göre tüm bölümler boş olup, bu hali ile de TK. 776. maddesindeki yasal unsurları bulunmadığından çek niteliğinde sayılmayacağı ve haklarında zayi nedeni ile iptal kararı verilemeyeceği gerekçesiyle davanın reddine karar verilmiştir.
 
 …
@@ -152,6 +170,8 @@ TTK 780 maddesinde çekin unsurları sayılmış olup,anılan madde uyarınca bo
 HÜKÜM: Yukarıda açıklanan nedenlerle: 1-Davacı asilin istinaf başvurusunun HMK 'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2021/2197 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/716074200)
 
 Davacı vekili dava dilekçesinde özetle; müvekkiline ait 59 adet boş çek yaprağı, 01/11/2014-03/11/2014 tarihleri arasında müvekkile ait iş yerinde kasa hırsızlığı sonucu çalındığını, hırsızlık olayı ve şüphelilerle ilgili Büyükçekmece Cumhuriyet Savcılığı'na 2014/36510 Hazırlık numarası ile soruşturma açıldığını, TEB Esenyurt Şubesi'nden verilme 6964388 nolu çekin boş olarak çalınan çeklerden birisi olduğunu, dava konusu TEB Altıparmak/Bursa Şubesi'ne tahsil edilmek üzere ibraz edildiğini ve herhangi bir işlem yapılmayarak iade edildiğini, TEB Esenyurt Şubesi'nden verilme 6964388 numaralı 28/01/2015 ödeme tarihli, 25.000,00-TL miktarlı çekin tesliminin istenmesi ve yapılan inceleme neticesinde, sahte olarak düzenlenen çekin iptalini ve müvekkilinin borçlu olmadığının tespitini talep etmiştir.
 
@@ -169,6 +189,8 @@ Davalı ...n 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Trabzon BAM 4. HD 2021/1641 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/700140200)
+
 Davacı vekili dava dilekçesinde özetle; müvekkiline ait \* adresinde bulunan iş yerinde 29.12.2020 tarihinde yangın çıktığını, yangın sırasında müvekkilinin hamili olduğu QNB Finansbank Değirmendere Şubesine ait keşidecisi, dava dışı \* olan, 30.04.2021 keşide tarihli, \* seri nolu, 10.000,00-TL bedelli çekin yanarak zayi olduğunu, bunun yanı sıra T.C. Ziraat Bankası A.Ş. Yomra Şubesi ve T.
 
 …
@@ -176,6 +198,8 @@ Davacı vekili dava dilekçesinde özetle; müvekkiline ait \* adresinde bulunan
 Dosyadaki belgelere, kararın dayandığı delillerle, usul ve yasaya uygun gerektirici nedenlere ve özellikle; mahkemece zayi belgesi verilmesine ilişkin talebin hak düşürücü süre yönünden reddinde bir isabetsizlik bulunmadığı gibi, davanın hak düşürücü süre zarfında açıldığının kabulü halinde bile; dava konusu boş çek yapraklarının ve pos cihazının TTK'nun 82. maddesi uyarınca tacirin saklamakla yükümlü olduğu defter ve belgelerden olmaması nedeniyle aynı Kanun'un 7. fıkrası uyarıca zayi belgesi verilmesi istemine konu edilemeyecek olduğundan, talebin bu gerekçelerle reddinin gerekmesine göre; kanunun olaya uygulanmasında ve gerekçede hata edilmediği, ihtilafın doğru tanımlandığı, inceleme konusu kararın usul ve esas yönünden hukuka uygun olduğu anlaşıldığından davacı vekilinin yerinde bulunmayan istinaf kanun yolu başvurusunun HMK'nun 353/(1)-b-1. maddesi gereğince esastan reddine dair aşağıda belirtilen şekilde karar verilmiştir.
 
 ## İstanbul BAM 43. HD 2021/1598 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/716839700)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, " dava konusu çeklerin boş olduğu, boş çek yaprağının Türk Ticaret Kanunu'nda hüküm altına alınan ve kıymetli bir evrak olan çekin zorunlu unsurlarını taşımadığı, bir senedin çek niteliğinde olabilmesi için anılan Kanun'da düzenlenen zorunlu unsurları bulundurması gerektiği, çek hukuki statüsünde olmayan boş çek yaprağının kıymetli evrak niteliğinde de olmadığı gözetilerek; zayi sebebine dayalı kıymetli evrak (çek) iptali davasının reddine , ..." karar verilmiştir.
 
@@ -189,6 +213,8 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; Talep eden vekilinin i
 
 ## İstanbul BAM 14. HD 2021/1487 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/716954500)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Dava; 10 adet çekin zayi nedeniyle iptali istemine ilişkin davadır. ... bankasına yazılan müzekkereye yanıt verildiği, dava konusu edilen ve unsurları tamam olan, ..., ..., ..., ... seri numaralı çeklerin ibraz edildiği, ibraz eden kişi bilgilerinin mahkememize gönderildiği anlaşılmıştır. Davacı tarafa, TTK m.763 uyarınca çeki elinde bulunduran hamillere karşı istirdat davası açmak üzere süre verilmiş, verilen süre içerisinde davacı tarafından hamiller aleyhine İstanbul 21.
 
 …
@@ -199,6 +225,8 @@ Davacı vekili, çek yapraklarının kesin olarak imzalı olduklarını da iddia
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-HMK'nın 353/1.b.1. maddesi uyarınca, davacı vekilinin istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 12. HD 2021/1162 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/670260000)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; çek iptali davası açma hakkı hamile tanınmış olup keşidecinin dava açma hakkının bulunmadığı, boş çek yaprağının TTK'da hüküm altına alınan ve kıymetli bir evrak olan çekin zorunlu unsurlarını taşımadığı, bir senedin çek niteliğinde olabilmesi için anılan Kanun'da düzenlenen zorunlu unsurları bulundurması gerektiği, boş olan, bedeli yazılı olmayan, keşideci imzası bulunmayan bu sebeple de çek hukuki statüsünde bulunmayan çek yaprağının kıymetli evrak niteliğinde olmadığı gerekçesiyle; şartları oluşmayan zayi sebebine dayalı kıymetli evrak (çek) iptali davasının reddine karar verilmiştir.
 

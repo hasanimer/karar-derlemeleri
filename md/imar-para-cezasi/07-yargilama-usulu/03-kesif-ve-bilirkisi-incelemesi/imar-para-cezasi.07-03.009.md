@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 4. CD 2012/28158 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/992096800)
+
 1-3194 sayılı İmar Kanunu'nun 21/3 maddesine göre "derz, iç ve dış sıva, boya, badana, oluk, dere, doğrama, döşeme ve tavan kaplamaları, elektrik ve sıhhi tesisat tamirleri ile çatı onarımı ve kiremit aktarılması ve yönetmeliğe uygun olarak mahallin hususiyetine göre belediyelerce hazırlanacak imar yönetmeliklerinde belirtilecek taşıyıcı unsuru etkilemeyen diğer tadilatlar ve tamiratlar ruhsata tabi değildir". Planlı Alanlar Tip İmar Yönetmeliği'nin 14 ve 3030 sayılı Kanun Kapsamı Dışında Kalan Belediyeler Tip İmar Yönetmeliği'nin 16. maddesine göre esaslı tadilat, "yapılarda taşıyıcı unsuru etkileyen ve/veya inşaat alanını ve ruhsat eki projelerini değiştiren işlemler" şeklinde tanımlanarak, esaslı tadilatın, ruhsata tabi olduğu ifade edilmiştir.
 
 Yapı tatil tutanağında, 8/B nolu işyerinin sokak cephesine doğru büyütüldüğü belirtildiği halde bilirkişi raporunda bu hususa değinilmemesi, suça konu büro ve dükkanlardaki hangi tadilatın hangi sanık tarafından yapıldığının dosyadan anlaşılamaması karşısında; binanın kapalı alanı dışındaki bir bölümün kapatılıp yer kazanılarak binaya dahil edilmesinin ruhsatsız bina yapmak olarak nitelendirilebileceği, binanın kapalı alanı içerisinde mevcut olup planında da görülen ancak kullanım alanı tadilat ruhsatı almadan değiştirilen yerler bakımından bu suçun oluşmayacağı, bu halde İmar Kanunu'nun 32 ve devamı maddeleri uyarınca işlem yapılabileceği gözetilerek somut olayda sanıklar tarafından yapılan tadilatların hangi vasıfta olduğu ve hangi sanık tarafından yapıldığı araştırılıp sonucuna göre hüküm kurulması gerektiğinin gözetilmemesi, …
@@ -30,6 +32,8 @@ Yapı tatil tutanağında, 8/B nolu işyerinin sokak cephesine doğru büyütül
 Yasaya aykırı, sanıklar ... ve ...'ün temyiz nedenleri ile tebliğnamedeki düşünce yerinde görüldüğünden HÜKÜMLERİN BOZULMASINA …
 
 ## Yargıtay 4. CD 2012/25762 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/988477300)
 
 Bilirkişi raporunda “ruhsatsız yapılan kaçak çatı katının mevcudiyetini koruduğu” belirtilmiş ise de, sanığın temyiz dilekçesine ekli Ümraniye Belediye Başkanlığının 26.06.2008 tarihli yazısında, “yeni yapılan kaçak çekme katın 19.11.2007 tarihinde yıkılarak, üzerine çatı yapıldığının” bildirilmesi karşısında, sanık hakkında TCK’nın 184/5. maddesinin uygulanıp uygulanmayacağının ve hukuki durumunun yeniden değerlendirilmesi zorunluluğu, …
 
@@ -41,6 +45,8 @@ Bozmayı gerektirmiş, sanık ... ve müşteki ... vekilinin temyiz nedenleri il
 
 ## Yargıtay 4. CD 2012/22841 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/983320900)
+
 1-5237 sayılı TCK'nın 184. maddesinin 1. fıkrasında; "yapı ruhsatiyesi alınmadan veya ruhsata aykırı olarak bina yapma ve yaptırma", aynı maddenin 2. fıkrasında "yapı ruhsatiyesi almadan başlatılan inşaatlar dolayısıyla kurulan şantiyelere elektrik, su veya telefon bağlantısı yapılmasına müsaade etme", 3. fıkrasında ise "yapı kullanma izni alınmamış binalarda herhangi bir sınai faaliyetin icrasına müsaade etme" fiilleri suç olarak düzenlenmiş olup, yine aynı maddenin 4. fıkrasında, "üçüncü fıkra hariç, bu madde hükümleri ancak belediye sınırları içinde veya özel imar rejimine tabi yerlerde uygulanır" hükmü ile, 1. ve 2. fıkralar bakımından maddenin uygulanacağı yerler "belediye sınırları içerisi" veya "özel imar rejimine tabi yerler" biçiminde sınırlandırılmıştır.
 
 Yahyalı Belediyesi'nin 09.11.2009 tarihli yazısında ev yaptırılan parselin belediye mücavir alan sınırları içinde kaldığının bildirilmesi karşısında; sanığın ruhsatsız olarak yaptığı iddia edilen yerin özel imar rejimine tabi yerlerden olup olmadığı, mülkiyetinin kime ait olduğu ve hukuki niteliği tapu kaydı ya da keşifle saptanarak sonucuna göre sanığın hukuki durumunun belirlenmesi gerektiği gözetilmeden imar kirliliğine neden olma suçundan hükümlülük kararı verilmesi, …
@@ -50,6 +56,8 @@ Kabule göre de; imar kirliliğine neden olma suçunda ruhsatsız yapının eski
 Yasaya aykırı ve sanık ...'nun temyiz nedenleri ile tebliğnamedeki düşünce yerinde görüldüğünden HÜKMÜN BOZULMASINA …
 
 ## Yargıtay 4. CD 2012/17269 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/988614500)
 
 1-3194 sayılı İmar Kanunu'nun 21/3 maddesine göre "derz, iç ve dış sıva, boya, badana, oluk, ..., doğrama, döşeme ve tavan kaplamaları, elektrik ve sıhhi tesisat tamirleri ile çatı onarımı ve kiremit aktarılması ve yönetmeliğe uygun olarak mahallin hususiyetine göre belediyelerce hazırlanacak imar yönetmeliklerinde belirtilecek taşıyıcı unsuru etkilemeyen diğer tadilatlar ve tamiratlar ruhsata tabi değildir". Planlı Alanlar Tip İmar Yönetmeliği'nin 14 ve 3030 sayılı Kanun Kapsamı Dışında Kalan Belediyeler Tip İmar Yönetmeliği'nin 16. maddesine göre esaslı tadilat, "yapılarda taşıyıcı unsuru etkileyen ve/veya inşaat alanını ve ruhsat eki projelerini değiştiren işlemler" şeklinde tanımlanarak, esaslı tadilatın, ruhsata tabi olduğu ifade edilmiştir.
 
@@ -61,6 +69,8 @@ Yasaya aykırı ve sanık ... müdafiinin temyiz nedenleri ile tebliğnamedeki d
 
 ## Yargıtay 15. HD 2012/3793 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/767234400)
+
 Davada Bingöl ilinde davalı yüklenici tarafından yapılan hizmet binası, 2 adet 8 daireli lojman, çevre ihata duvarı ile 750 m2 kapalı ambar tesislerinin 02.05.2003 tarihinde meydana gelen depremde hasar görmesi nedeniyle inşaatların yıkım, yeniden yapımı ve onarım bedelinin tahsili istenilmiş, ıslahla talep edilen miktar arttırılmıştır. Yanlar arasında 20.01.1991 tarihinde imzalanan sözleşme ile davalı yüklenici, davacı iş sahibine ait hizmet binası, lojman, sosyal tesis ve altyapı inşaatlarının yapımını üstlenmiş ve gerçekleştirmiştir. Hükme esas alınan bilirkişi raporuna göre hizmet binasının yıkılıp yeniden yapılması gerektiği belirtilmesine ve yeniden yapım bedeli hesaplanmasına rağmen, hesaba yıkım bedeli dahil edilmemiştir. Yine dava dilekçesinde 2 blok halinde 8 dairelik lojmanla ilgili talepte bulunulduğu ve sözleşmede davalı yüklenici 2 blok 8 dairelik lojman inşaatını üstlenip yaptığı halde, hükme esas alınan bilirkişi raporunda A, B ve C blok olmak üzere toplam 3 blok lojmanla ilgili takviye ile yıkım hariç yeniden yapım bedeli hesaplanmak suretiyle talep aşılmıştır.
 
 …
@@ -68,6 +78,8 @@ Davada Bingöl ilinde davalı yüklenici tarafından yapılan hizmet binası, 2 
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacı iş sahibi ile davalı yüklenicinin diğer temyiz itirazlarının reddine, 2. bent uyarınca kabulü ile hükmün temyiz eden taraflar yararına BOZULMASINA …
 
 ## Yargıtay 1. HD 2009/13932 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/78816300)
 
 Davacı, kayden maliki olduğu 5 imar parsel sayılı taşınmaza davalılar tarafından taşkın bina yapılmak suretiyle, müdahale edildiğini ileri sürerek, elatmanın önlenmesi ve yıkım isteğinde bulunmuştur.
 
@@ -88,6 +100,8 @@ O halde, davacı ve birkısım davalıların temyiz itirazları yerindedir.Kabul
 
 ## Yargıtay 1. HD 2009/13032 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/78693900)
+
 Davacı, maliki olduğu 2 ada 48 parsel sayılı taşınmazın 800 m2’lik kısmının, konut ve bahçe yapmak suretiyle davalı tarafından kullanıldığını, işgal edilen 400 metrekarelik kısmın tapu tahsis fazlası niteliğinde olduğunu ileri sürerek, el atmanın önlenmesi, yıkım ve ecrimisil isteğinde bulunmuştur.
 
 Davalı, davaya konu taşınmazda işgalci olmayıp tapu tahsis belgesi sahibi olduğunu ve tahsis miktarı kadar yer kullandığını, fazladan bir kullanımının olmadığını belirterek davanın reddini savunmuştur.
@@ -102,6 +116,8 @@ Davacının temyiz itirazları yerindedir. Kabulüyle hükmün açıklanan neden
 
 ## Yargıtay 14. HD 2009/8938 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847295700)
+
 Mahkemece, davacılardan .... taşınmaza kayden malik olmadığından açtığı davanın reddine, ...’ın açtığı elatmanın önlenmesi talebinin kabulüne ve 5 parsel sayılı taşınmazdan karşı davacı ve davalı ...’nin tahliyesine, 1000,00 TL ecrimisin tahsiline, birleşen davadaki ecrimisil talebinin kabulüne, karşı davanın reddine karar verilmiş, hüküm asıl davanın davalısı karşı davanın davacısı ... tarafından temyiz edilmiş, yerel mahkeme hükmü Dairemizin 14.05.2007 tarih 2007/4486-6510 sayılı ilamıyla bozulmuştur.
 
 …
@@ -114,6 +130,8 @@ O yüzden mahkemece yetkili merci olan belediyeden inşaata ruhsata alınıp al�
 SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 1. HD 2009/3411 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/78270200)
 
 Davacı, kayden maliki olduğu dava konusu 36176 ada 8 parsel sayılı taşınmazına davalılar tarafından haksız olarak elatıldığını ileri sürerek elatmanın önlenmesi, yıkım, ecrimisil ve tazminat isteklerinde bulunmuştur.
 
@@ -133,6 +151,8 @@ Hal böyle olunca, bedel ödenmeksizin elatmanın önlenmesi ile birlikte yıkı
 
 ## İzmir BAM 17. HD 2024/1743 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1076772300)
+
 Davalı vekili cevap dilekçesinde özetle; sözleşmenin 9.B maddesinde her ne kadar İzmir Mahkemelerinin yetkili olduğu kabul edilmiş ise de 9.A maddesinde ihtilaf halinde hangi İl - İlçe Tarım Müdürlüğünün yetkili olduğu kısmının boş bırakıldığını, buna göre Karacabey İlçe Tarım Müdürlüğünün verilerinin esas alınacağını, TMK 685'nci madde gereğince taşınmazın malikinin onun ürünlerinin de maliki olduğunu, doğal ürünler taşınmazdan ayrılıncaya kadar onun bütünleyici parçası olduğunu, taşınmazın Karacabey'de kayıtlı olduğundan, yetkili mahkemenin Bursa Nöbetçi Asliye Ticaret Mahkemeleri olduğunu, esasa ilişkin olarak 2018 yılında Karacabey ilçesinde Mildiyö hastalığının domates üretiminde büyük tarımsal kayıplara sebebiyet verdiğini, üreticinin çok az ürün elde ettiğini, masrafları dahi karşılayamayıp zarar ettiğini, hastalıkla Karacabey İlçe Tarım Müdürlüğünce de mücadele edilmesine rağmen salgının önlenemediğini, müvekkili şirketin beklenen verimin çok altında ürün yetiştirebildiğini, asıl borç sonradan borçlunun sonradan sorumlu tutulamayacak bir sebeple imkansız hale gelmiş ise TBK 182.
 
 …
@@ -151,6 +171,8 @@ Asıl dava davacı vekilinin istinaf kanun yolu başvurusunun KISMEN KABULÜ ile
 
 ## Ankara BAM 22. HD 2024/367 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1021746800)
+
 Dava, bayilik sözleşmesinin haklı nedenle feshi ile ödenen katkı payının iadesi ve cezai şart alacağının tahsili istemine ilişkindir.
 
 …
@@ -163,6 +185,8 @@ TTK'nın 22. maddesi uyarınca tacir sıfatını haiz bir borçlu, fahiş olduğ
 Hükmedilen cezai şartın dosya kapsamına uygun olduğu değerlendirildiğinden davacının cezai şartın indirilmemesi gerektiği, yönündeki istinaf itirazları yerinde görülmemiştir.
 
 ## İstanbul BAM 43. HD 2023/1221 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/969224200)
 
 …
 
@@ -191,6 +215,8 @@ Tespit raporu ve bilirkişi raporlarına göre totem tabelanın bakımının dü
 Davalı vekili bilirkişi raporları arasında çelişki olduğunu, yeterli inceleme yapılmadan rapor hazırlandığını ileri sürmüş ise de tespit raporundan sonra keşif yapılarak tekrar bilirkişi incelemesi yapılması, önceki seçilen bilirkişiler arasında metalürji mühendisi bulunmamasına rağmen hükme esas alınan raporu düzenleyen bilirkişi heyetinin metalürji mühendisi ile inşaat mühendisi bilirkişilerden oluşması, bu bilirkişiler tarafından düzenlenen 19/8/2019 tarihli rapor ile 9/12/2019 havale tarihli ek raporda önceki raporları da değerlendirecek şekilde açıklamalar yapılması, raporun ayrıntılı ve denetime elverişli olması, raporun ve ek raporun ayrıntılı ve denetime elverişli olması nedeniyle davalının bilirkişi raporu ile ilgili itirazları yerinde olmadığı gibi yapılan imalat ile ilgi dosyada proje veya benzeri bir belge bulunmaması nedeniyle numune alınmadan rapor düzenlendiği yönündeki itirazlar da yerinde görülmemiştir.
 
 ## Kayseri BAM 4. HD 2022/1527 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/834082800)
 
 Dava eser sözleşmesine dayalı sözleşme dışı işler nedeniyle alacak istemine ilişkindir.
 
@@ -224,6 +250,8 @@ Somut olayda yangının başlangıç noktasının ruhsatsız olduğu anlaşılan
 Davalı vekilinin istinaf başvurusunun HMK'nun 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2018/358 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/395162900)
 
 Dava, DASK sigorta Poliçesi kapsamında hasar bedelinin tahsili istemine ilişkindir.
 

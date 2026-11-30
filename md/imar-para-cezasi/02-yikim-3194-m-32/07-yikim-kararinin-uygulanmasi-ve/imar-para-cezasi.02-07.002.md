@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2022/1531 E., 2022/9355 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859100000)
+
 Hatay İli, İskenderun İlçesi, … Mahallesi, … Bulvarı üzerinde 3621 sayılı Kanun kapsamında doldurma yoluyla elde edilen alandaki İskele Kafe adlı yerin işletmecisi olan davacı tarafından, ruhsatsız olarak inşaat yaptığı gerekçesiyle 775 sayılı Kanunun 18. maddesi uyarınca yapının 07.03.2019 tarihinde yıkılması aksi halde 08.03.2019 tarihinde belediyelerince yıkılarak %20 fazla masraf tahsil edileceğine dair … tarihli ve … sayılı İskenderun Belediye Başkanlığı İmar ve Şehircilik Müdürlüğü işleminin iptali ile 08.03.2019 tarihinde yıkılan yapı için yapılan imalat bedeli olarak 190.000,00-TL, kafeteryanın işletilmemesinden kaynaklı olarak da 10.000,00-TL olmak üzere fazlaya ilişkin hakları saklı kalmak kaydıyla toplam 200.000,00-TL maddi tazminatın yasal faiziyle birlikte tazmini istenilmiştir.
 
 …
@@ -43,6 +45,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ve tazminat istem
 
 ## Danıştay 6. D. 2019/20061 E., 2021/12187 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/786970600)
+
 İstanbul, Fatih İlçesi, ... Mahallesi, ... ada, ... ,... ve ... parsel sayılı taşınmazlara ilişkin 04.10.2012 tarihli 1/1000 ölçekli Fatih Tarihi Yarımada Koruma Amaçlı Uygulama İmar Planının ve ... tarihli, ... sayılı belediye meclisi karar ile uygun bulunan yenileme avan projesinin iptali istenilmiştir.
 
 …
@@ -63,6 +67,8 @@ Bu durumda, avan projenin ilçe belediyesince taşınmazlar için tahliye/yıkı
 
 ## Danıştay 6. D. 2021/6211 E., 2021/9640 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/776531600)
+
 Danıştay Altıncı Dairesince verilen … tarih ve E:…, K:… sayılı kararın, 2577 sayılı İdari Yargılama Usulü Kanununun 54. maddesi uyarınca düzeltilmesi istenilmektedir.
 
 …
@@ -76,6 +82,8 @@ Kısım Mahallesi, … ada, … parsel sayılı taşınmazda ruhsat ve eki proje
 yolunda … İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararın, davalı idare vekili tarafından temyiz edilmesi üzerine, Danıştay Altıncı Dairesinin 01/04/2021 tarih ve E:2019/16912, K:2021/4958 sayılı kararıyla söz konusu kararın onanması üzerine, taraf vekillerince usul ve hukuka aykırı olduğu ileri sürülerek kararın düzeltilmesi istenilmektedir.
 
 ## Danıştay 6. D. 2019/17659 E., 2021/7795 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/787014800)
 
 …
 
@@ -101,6 +109,8 @@ Dava konusu encümen kararı yönünden davanın reddine …
 
 ## Danıştay 6. D. 2016/9143 E., 2021/4975 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/673865000)
+
 …
 
 ... İdare Mahkemesince verilen … tarihli, E:…, K:… sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
@@ -117,6 +127,8 @@ Dosyanın incelenmesinden; dava konusu parsel üzerinde inşa edilen yapıya ili
 Açıklanan nedenlerle, ... İdare Mahkemesince verilen … tarihli, E:…, K:… sayılı kararın BOZULMASINA …
 
 ## Danıştay 6. D. 2019/11389 E., 2021/4187 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/676648600)
 
 İstanbul İli, Güngören İlçesi, ... Mahallesi, … pafta, … parsel sayılı taşınmazda ruhsat ve eklerine aykırı yapı yapıldığından bahisle 3194 sayılı İmar Kanununun 42. maddesi uyarınca 11.792,93-TL para cezası verilmesine ilişkin … tarihli, … sayılı Güngören Belediye Encümeni kararının iptali istenilmiştir.
 
@@ -138,6 +150,8 @@ Dosyanın incelenmesinden; açılan davada, para cezasına ilişkin … tarihli,
 Davalı idarenin temyiz isteminin reddi ile ... İdare Mahkemesinin … tarih ve E:… K:… sayılı kararının iptale ilişkin kısmının ONANMASINA …
 
 ## Danıştay 6. D. 2019/10911 E., 2020/9938 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/628642100)
 
 …
 
@@ -161,10 +175,14 @@ Davanın yukarıda özetlenen gerekçeyle süre aşımı nedeniyle reddine iliş
 
 ## Danıştay 1. D. 2010/2077 E., 2011/134 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18458700)
+
 Dosyanın incelenmesinden, arkeolojik sit alanı ilan edilen yerlerde yapılan izinsiz inşaatlar hakkında gerekli işlemleri yapmadıkları iddiası ile ilgili olarak yapılan ön incelemede; Kültür ve Tabiat Varlıklarını Koruma Yüksek Kurulu kararıyla 1 ve 2 nci derece arkeolojik sit alanı ilan edilen …, Hayati …, … ve … Mahallelerinde kaçak yapılaşmaya göz yumulduğu ve bu kaçak yapılara ilişkin alınan yıkım kararlarının uygulanmadığı iddiasıyla ilgili olarak ön inceleme yapıldığı ve … ve … hakkında İçişleri Bakanı tarafından soruşturma izni verilmesine ilişkin … tarih ve Kont. Bşk…. sayılı kararın verildiği; ilgililer tarafından yapılan itirazın da Dairemizin 6.4.2010 tarih ve E:2010/364, K:2010/573 sayılı kararı ile reddedilerek kesinleştiği ve gerekli soruşturmanın yapılması amacıyla dosyanın … Cumhuriyet Başsavcılığına gönderildiği; bunun yanı sıra, … Mahallesinde, … ve …. tarafından yapılan izinsiz inşaatların yıkılmasına ilişkin …
 Kültür ve Tabiat Varlıklarını Koruma Bölge Kurulunca … tarih ve …sayılı kararın alındığı; bu karar uyarınca Belediye Encümeni tarafından adı geçen kişiler tarafından yapılan iki adet izinsiz inşaatın yıkılmasına ilişkin … tarih ve … sayılı kararın verildiği; bu yıkım kararının ilgililer tarafından uygulanmadığı gerekçesi ile … ve … hakkında soruşturma izni verilmesinin önerildiği; yetkili merci tarafından da adı geçen ilgililer hakkında … tarih ve Kont.Bşk. … sayılı soruşturma izninin verildiği; ancak, incelenen dosyada ilgililere isnat edilen bu eylemin tarihi ve niteliği itibariyle daha önce ön inceleme yapılan eylemin kapsamında kaldığından adı geçenler hakkında yetkili merci tarafından isnat edilen eylem nedeniyle herhangi bir karar verilmemesi gerekirken mükerrer karar verildiği anlaşıldığından, itirazların kabulüyle, İçişleri Bakanının … ve … hakkında soruşturma izni verilmesine ilişkin … tarih ve Kont.Bşk. … sayılı kararının kaldırılmasına, dosyanın İçişleri Bakanlığına, kararın bir örneğinin itiraz edenlere gönderilmesine 27.1.2011 tarihinde oybirliğiyle karar verildi.
 
 ## Danıştay 6. D. 2007/8640 E., 2008/2358 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18322000)
 
 …
 
@@ -184,15 +202,21 @@ Açıklanan nedenlerle, temyize konu .... İdare Mahkemesinin ... günlü, E:...
 
 ## Danıştay 2. D. 2001/157 E., 2001/659 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17665300)
+
 Mülkiyeti … ile …'ya ait … Mahallesi, … Sokak, … pafta,… ada ve … no'lu parsel üzerine yapılan binanın ruhsata bağlanamayan (kaçak) ilave kısımlarının yıkımı konusunda Belediye Encümenince … gün ve …, … gün ve … sayı ile alınan kararların, hakkında soruşturma izni verilenlerin göreve gelmelerinden 10 yıl önce alınmasının yanında, İlçede hakkında yıkım kararı alınan 2407 adet kaçak yapının bulunması nedeniyle teknik olanaklar dahilinde kararların gereğinin yerine getirileceği dosya kapsamından anlaşıldığından, …, …, …, ile … tarafından yapılan itirazların kabulü ile … gün ve … sayılı kararın itiraz edenler yönünden kaldırılmasına 16.03.2001 tarihinde oyçokluğu ile karar verildi.
 
 Ayrışık Oy: Mülkiyeti … ile …'ya ait … Mahallesi, … Sokak, … pafta, … ada ve … no'lu parsel üzerine yapılan binanın kaçak kısımlarının yıkımı konusunda Belediye Encümenince … gün ve …, … gün ve … sayı ile alınan yıkım kararlarının uygulanmaması üzerine, yakınıcı … Vekili Avukat … tarafından Belediye Başkanlığına 16.01.1998 tarihli dilekçenin verilmesine rağmen, haklarında soruşturma izni verilenlerce soruşturmanın sona erdiği 21.06.2000 tarihi itibariyle sözkonusu kararların gereğinin yapılmadığı anlaşıldığından, yapılan itirazların reddi gerekeceği görüşü ile aksi yönde alınan çoğunluk kararına katılmıyorum.
 
 ## Danıştay 2. D. 2000/3658 E., 2001/21 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17655000)
+
 Hakkında soruşturma izni verilen …'in, … İlçesi, … Mahallesi … ada, … parselde ve … Mahallesi … alanında yapılan kaçak yapılar hakkında Belediye Encümenince verilen … gün ve …, … gün ve … sayılı yıkım kararlarını, yapı sahiplerinin sözkonusu Belediye Encümeni kararlarının iptali istemiyle idari yargıda dava açmaları üzerine, bu kararların uygulanması halinde telafisi güç ve imkansız zararlara neden olmamak amacıyla uygulamayarak yargı kararı sonucunu beklediği, sözü edilen yıkım kararlarının iptali istemlerinin reddi yolunda verilen … İdare Mahkemesinin … gün ve E:…, K:…, … gün ve E:…, K:… nolu kararların 13.9.2000 tarihinde Belediye'ye tebliğ edildiği, ancak anılan mahkeme kararlarının Belediye'ye tebliğinden sonra yıkım kararlarının uygulanıp uygulanmadığı hususunda bir tesbitin bulunmadığı, dolayısıyla adı geçenin bu konuda herhangi bir ihmalinden ve kusurundan sözedilemeyeceği dosyadaki bilgi ve belgelerden anlaşıldığından, itirazın kabulü ile İçişleri Bakanı tarafından soruşturma izni verilmesine ilişkin … gün ve … sayılı kararın kaldırılmasına 9.1.2001 gününde oybirliği ile karar verildi.
 
 ## Danıştay 2. D. 2000/2548 E., 2000/3279 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17645200)
 
 …
 
@@ -201,6 +225,8 @@ Hakkında soruşturma izni verilen …'in, … İlçesi, … Mahallesi … ada, 
 Ayrışık Oy: … mevkiinde bulunan arsalar üzerinde ruhsatsız inşaata başlayan kooperatifler hakkında İmar Kanunun 32 ve 42 nci madde hükümlerine göre yıkım ve para cezası verilmesine karar verildiği, yıkım kararlarının yerine getirilmesi görevinin Gecekondu ve Sosyal Konutlar Müdürlüğüne ait olduğu öte yandan, geniş bir alanda yapılan toplu konut inşaatlarının, personel yetersizliği nedeniyle denetimlerinde aksamalar olduğu anlaşıldığından, itirazların kabulü ile yetkili merci kararının kaldırılması gerektiği görüşü ile aksine verilen çoğunluk kararına katılmıyorum.
 
 ## Danıştay 6. D. 1992/2724 E., 1993/1368 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17789200)
 
 ÖZEL KİŞİLERE AİT TAŞINMAZA TECAVÜZLÜ ŞEKİLDE YAPILAN YAPILARIN, TECAVÜZLÜ TAŞINMAZ MALİKLERİNİN BAŞVURUSU ÜZERİNE BELEDİYECE 775 SAYILI YASANIN 18.MADDESİ HÜKMÜNÜN UYGULANMASI GEREKECEĞİNDEN MAHKEMECE YIKIM KONUSUNDA 3194 SAYILI YASANIN 18.MADDESİNDEKİ USULE GÖRE ALINMIŞ BİR ENCÜMEN KARARI BULUNMADIĞI GEREKÇESİYLE İŞLEMİN İPTALİNE KARAR VERİLMESİNDE İSABET BULUNMADIĞI HK.\< …
 
@@ -220,6 +246,8 @@ SONUÇ : Davanın çözümünde İDARİ YARGININ görevli olduğuna, bu nedenle 
 
 ## Yargıtay CGK 2019/703 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/570111600)
+
 Yargılamamıza konu somut olayda Yargıtay 4 Ceza Dairesince imar kirliliğine neden olma suçundaki zararın dairece somut bir zarar olarak kabul edilmemesi, yine kamulaştırılarak yıkılan bina nedeniyle düşme kararını onaması, oysa kamulaştırma hâlinde mülkiyet idareye geçmiş ise de ödenen bedelin bina ve arsanın değeri olduğu, yıkım masraflarının bina değeri üzerinden düşülmediği, bu hâliyle yıkım giderlerinin belediye üzerinde kaldığı, bu olayda Yargıtay 4. Ceza Dairesinin yıkım giderleriyle ilgili bir değerlendirme yapmadığı, Yargıtay 4. Ceza Dairesinin bu kararın olaya ve 5237 Sayılı yasanın 184/5. maddesine daha uygun düştüğü anlaşılmaktadır.
 
 5237 Sayılı TCY’nin 184/5 .maddesi kamu davasının düşürülmesi koşullarını sayarken 'Kişinin' diyerek sanık tarafından yerine getirilmesi gereken koşulları sıralamış, imar planına ya da ruhsatına uygun hale getirmekten bahsetmiş, yıkım ya da eski hâle getirmekle ilgili bir düzenleme yapmamıştır.
@@ -232,6 +260,8 @@ Bursa 13. Asliye Ceza Mahkemesinin 24.12.2014 tarihli ve 760-789 sayılı direnm
 
 ## Yargıtay CGK 2015/167 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/111242100)
+
 Binanın yıkılması ile idarenin zararının olduğunu kabul edecek olursak veya işlenen suç nedeniyle somut bir zarar söz konusu olmadığı halde zararın varlığı kabul edilecek olursa, her suçtan dolaylı olarak zarar meydana gelmiş olacağından 231 nci maddenin hiç uygulanmaması gerekecektir. Örneğin, bir hakaret suçu nedeniyle mağdurun adliyeye gitmesi ve şikayetçi olması da bir zarardır. O halde böyle bir zarar var diyerek, hakaret suçundan 231 nci maddenin uygulanmaması düşünülemez.
 
 Diğer yandan, sanığın binayı ruhsata aykırı yapması nedeniyle idarenin harç vs. gelirden mahrum olması 231 nci maddede yer alan zarar kavramı içerisinde değerlendirilemez. Çünkü, 231 nci maddedeki zarar suçun işlenmesi nedeniyle doğrudan meydana gelen maddi zarardır. Sanığın belediyeye harç veya vergi vermemesi suçun işlenmesiyle ortaya çıkmış doğrudan bir zarar değildir. Varsa mahrum olunan kar/gelir, suçun işlenmesi sonucu değildir. Çünkü, böyle bir zarardan söz edebilmek için, örneğin bina yapılmadan önce süreklilik arzeden veya belli periyotla elde edilen gelirin bina yapılmasıyla kesilmesi; yahut, bina yapılmasıyla idarenin bu fiilden dolayı maddi bir zarara uğraması; maddi zararın fiilden doğması gerekir. Aksi takdirde, her suçta, örneğin kolluk veya adliyeye gidip gelme veya işinden olma ile uğranılan zararın varlığından söz edilerek CYY’nın 231 nci maddesinin uygulanmaması gerekecektir. Böyle bir yaklaşım karşısında ise, yasama organının adli sistemde getirdiği iyileştirmelerin anlamsız kalması söz konusu olacaktır.
@@ -241,6 +271,8 @@ Diğer yandan, sanığın binayı ruhsata aykırı yapması nedeniyle idarenin h
 Sonucu itibariyle isabetli olan Bakırköy 28. Asliye Ceza Mahkemesinin 19.06.2013 gün ve 177-746 sayılı direnme hükmünün ONANMASINA …
 
 ## Yargıtay CGK 2010/109 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76813300)
 
 28.03.2008 tarihli Fethiye, Ula ve Ortaca İlçelerine bağlı köylerde bulunan kaçak yapıların yıkımına ilişkin hazırlanan olur yazılarının ise, “2008 bütçesindeki ödenek yasal yönden zorunlu binalardan başlamak üzere ödenek temin edildiği sürece devam edilmesi” ve “Tüm yıllar dahil olmak üzere” şerhleri düşülerek iade edildiği, …
 

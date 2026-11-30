@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2016/11742 E., 2020/9641 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/781968800)
+
 Samsun ili, Tekkeköy ilçesi, …Mahallesi, … ada, … parsel sayılı taşınmazın bulunduğu alanda … tarihli, … sayılı büyükşehir belediye meclisi kararı ile kabul edilen 1/5000 ölçekli revizyon nazım imar planının ve 1/1000 ölçekli revizyon uygulama imar planının iptali istenilmiştir.
 
 …
@@ -45,6 +47,8 @@ Dava konusu işlemlerin yukarıda özetlenen gerekçeyle iptaline ilişkin temyi
 
 ## Danıştay İdare Dava Daireleri Kurulu 2020/2514 E., 2020/3144 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/644384600)
+
 İzmir İli, Bornova İlçesi, ... Mahallesi, … ada, … parsel sayılı taşınmaza ilişkin Cumhurbaşkanlığının 13/11/2018 tarih ve 342 sayılı kararıyla onaylanarak 14/11/2018 tarih ve 30595 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 1/5000 ölçekli Nazım ve 1/1000 ölçekli Uygulama imar planı değişikliğinin iptali istenilmiştir.
 
 …
@@ -60,6 +64,8 @@ Davacı tarafından, dava konusu imar planı değişikliklerinin Mekansal Planla
 DAVA KONUSU İŞLEMİN İPTALİNE …
 
 ## Danıştay 6. D. 1997/2722 E., 1998/1549 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17488500)
 
 …
 

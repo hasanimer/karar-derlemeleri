@@ -142,6 +142,8 @@ Davanın yukarıda özetlenen gerekçeyle İmar Komisyon Raporu yönünden davan
 
 ## Danıştay 6. D. 2024/4901 E., 2025/5265 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202492500)
+
 İstanbul ili, Silivri ilçesi, ... Mahallesi, ... ada, ... sayılı parselin (... ada, ... sayılı parsel) bulunduğu alana yönelik Silivri Belediye Meclisi’nin ... tarih ve ... sayılı kararı ile kabul edilerek İstanbul Büyükşehir Belediye Meclisi’nin ... tarihli, ... sayılı kararıyla onaylanan 1/1000 ölçekli Silivri Merkez Sahil Bölgesi Uygulama İmar Planı'nın iptali istenilmiştir.
 
 …
@@ -188,6 +190,8 @@ Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile an�
 
 ## Danıştay İdare Dava Daireleri Kurulu 2025/2323 E., 2025/3018 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203177300)
+
 Samsun ili, Atakum ilçesi, ... Mahallesi, ... ada, ..., ..., ..., ..., ..., ..., ..., ... ve ... sayılı parsellerin komşuluğunda bulunan ve mülkiyeti davalı idareye ait ... ada, ... sayılı parseli kapsayan alana ilişkin 3194 sayılı İmar Kanunu'nun 18. maddesi uyarınca ... tarih ve ... sayılı Samsun Büyükşehir Belediye Encümeni kararıyla onaylanan parselasyon işlemi ile ... tarih ve ... sayılı Samsun Büyükşehir Belediye Meclisi kararıyla onaylanan 1/5000 ölçekli nazım imar planı değişikliği ve 1/1000 ölçekli uygulama imar planı değişikliğinin iptali istenilmiştir.
 
 …
@@ -214,6 +218,8 @@ Dava konusu işlemlerin yukarıda özetlenen gerekçeyle iptaline ilişkin İdar
 
 ## Danıştay 6. D. 2021/8681 E., 2025/2879 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183343600)
+
 Giresun ili, Tirebolu ilçesi, ... Mahallesi, ... ada, ... ve ... parsel sayılı taşınmaz malikleri tarafından aynı adada bulunan ... , ... , ... , ... , ... , ... , ... , ... , ... , ... , ... , ... , ... , ... ve ... parsel sayılı taşınmazlara ilişkin olarak 1/1000 ölçekli uygulama imar plan değişikliğinin onaylanmasına dair ... tarih ve ... sayılı;... tarih ve ... sayılı; ... tarih ve ... sayılı belediye meclis kararları ile son plan değişikliğine yapılan itirazın reddine dair... tarih ve... sayılı belediye meclisi kararının iptali istenilmiştir.
 
 …
@@ -235,6 +241,8 @@ Dava konusu plan değişikliğiyle dağınık olan konut alanlarının bir araya
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize konu ... İdare Mahkemesinin... tarih ve E:...
 
 ## Danıştay 6. D. 2023/6060 E., 2025/1617 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163790500)
 
 Hatay İli, Samandağ İlçesi, ... Mahallesi, ... ada ... parsel sayılı taşınmazın da bulunduğu alanda yapılan ve Kültür ve Turizm Bakanlığı Plan İnceleme ve Değerlendirme Kurulunun ... tarih ve ... sayılı kararı ile onaylanan Turizm Bölgesi 1. Etap İlave ve Revizyon 1/5000 ölçekli nazım imar planı ve 1/1000 ölçekli uygulama imar planlarının iptali istenilmiştir.
 

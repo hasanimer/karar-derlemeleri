@@ -39,6 +39,8 @@ Dava konusu plan kararlarından Seferihisar İlçesi, Doğanbey Termal Turizm Me
 
 ## Danıştay 6. D. 2019/12045 E., 2025/3758 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191416700)
+
 Çevre, Şehircilik ve İklim Değişikliği Bakanlığı tarafından 10/10/2018 tarihinde onaylanan İzmir-Manisa Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planının aşağıda ayrıntısı yazılı nedenlerle iptali istenilmektedir.
 
 …
@@ -55,6 +57,8 @@ Dava konusu planın diğer kısımlarına yönelik DAVANIN REDDİNE …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2025/1806 E., 2025/2970 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203144200)
+
 Bu durumda; dava konusu çevre düzeni planı değişikliğinin ilgili kurumlardan alınan görüşlere uygun olarak çevredeki kullanımlar göz önünde bulundurularak yapılmış olduğu, dikili tarım arazisi ve mutlak tarım arazisi olan yerler ile orman arazilerinin kurum görüşleri doğrultusunda planlama alanı kapsamı dışına alındığı ve plan sınırının buna göre belirlendiği, kentsel gelişme alanlarının tamamının alt ölçekli planlarda yerleşime açılacağı anlamına gelmediği, kamu yatırımlarına ve değişen verilere bağlı olarak planın güncellenmesine dair yeterli ve geçerli sebeplere dayalı olarak dava konusu taşınmazları kapsayan yaklaşık 25 hektarlık alanın, "kentsel gelişme alanı" olarak belirlenmesinde, çevre düzeni planının ilke, hedef ve stratejileri ile planlama esaslarına ve imar mevzuatına aykırlık bulunmadığı gerekçesiyle, …
 
 …
@@ -62,6 +66,8 @@ Bu durumda; dava konusu çevre düzeni planı değişikliğinin ilgili kurumlard
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Danıştay Altıncı Dairesinin temyize konu 19/03/2025 tarih ve E:2020/11356, K:2025/1529 sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2024/7247 E., 2025/2940 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183631600)
 
 Dava konusu işlemin aşağıda belirtilen nedenlerle şehircilik ilkelerine, planlama esaslarına ve kamu yararına aykırı olduğu ileri sürülerek iptali gerektiği ileri sürülmektedir.
 
@@ -88,6 +94,8 @@ Sonuç itibariyle dava kısmen ret, kısmen iptal ile sonuçlandığından ödem
 
 ## Danıştay 6. D. 2024/6414 E., 2025/2771 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187555300)
+
 Çevre ve Şehircilik Bakanlığınca 07.07.2020 tarihinde onaylanan İzmir - Manisa Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planı Değişikliğinin, ... Mahallesine ilişkin bir değişiklik getirmediği, güncel duruma bakılmadan yerleşme sınırlarının 35 yıl önce belirlenen köy yerleşik alan sınırları dikkate alınarak belirlendiği, Mekansal Planlar Yapım Yönetmeliğinin 19. maddesine, plan ilke ve esaslarına aykırı hareket edilerek bölgesel gelişmelerin dikkate alınmadığı, planlamanın gelecekteki gereksinimleri karşılamak için yapılması gerektiği, ... Mahallesinin çevresinde yeni yatırım kararlarının bulunduğu, bu kararların çevre düzeni planı yansıtılmayarak kamu zararı oluşturulduğu, bölgenin gelişmeye açılması gerektiği, ...
 Mahallesinin sosyal yapısını çoğunlukla doğu ve güneydoğu bölgesinden gelen vatandaşların oluşturduğu, davalı tarafından son 35 yıldaki gelişmeler dikkate alınmayarak ayrımcılık yapıldığı kamu hizmetinden yararlandırılmadığı, bu durumun Anayasanın eşitlik ilkesine ve planlamanın genellik ilkesine açıkça aykırı olduğu, çevre düzeni planı değişikliğinde genel arazi kullanım kararlarının dikkate alınmayarak, kimi taşınmazların planlama alanı dışında tutularak planlamanın bütüncüllük ilkesi ve süreklilik ilkesine aykırı davranıldığı, ... Mahallesinin plansız bırakıldığı ileri sürülmektedir.
 
@@ -99,6 +107,8 @@ Mahallesinin bulunduğu bölgeye ilişkin yerel yönetimlerden kentsel gelişme 
 DANIŞTAY TETKİK HAKİMİ ...'NİN DÜŞÜNCESİ : Dava konusu çevre düzeni planı değişikliği ile ... Mahallesine ilişkin yeni bir kullanım kararı getirilmediği, bu alanlarda resmi kurumlarca verilmiş olan plana altlık teşkil eden kurum görüşleri ve onaylı planların geçerli olup ihtiyaç bulunması durumunda çevre düzeni planında düzenlenme yapılmasına gerek olmaksızın kırsal yerleşim alanlarının alt ölçekli planlarla kentsel gelişme alanı olarak belirlenebileceği açık olduğundan, dava konusu işlemde eşitlik ilkesine, şehircilik ilkelerine, planlama esaslarına, kamu yararına aykırılık bulunmadığından davanın reddine karar verilmesi gerektiği düşünülmektedir.
 
 ## Danıştay 6. D. 2021/6833 E., 2025/2337 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161824800)
 
 Aydın-Muğla-Denizli Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planının usule ve mevzuata uygun olmadığı, Mülga Çevre Düzeni Planlarına Dair Yönetmelik'te 1/50.000 ve 1/100.000'de “Doğal Karakteri Korunacak Alanlar” gösterimlerine yer verildiği, oysa ki ilan edilen çevre düzeni planında “Doğal ve Ekolojik Yapısı Korunacak Alan” denildiği anılan gösterimin Yönetmelikte bulunmadığı, mevzuat dışına çıkılarak üretildiği, dava dilekçesi ekinde sunulan uzman görüşünde belirtildiği üzere alanın Ege Bölgesi Bodrum Yarımadası Önemli Doğa Alanı (ÖDA NO: ...) sınırları içinde olmadığı, önemli doğa alanının sınırları içinde yer almış olsa dahi, önemli doğa alanının Türkiye için ulusal veya uluslararası ölçekte yasal bir bağlayıcılığı olmaması nedeni ile ilgili karara yasal bir dayanak olarak sunulmasının açıkça hukuka aykırı olduğu, alanın hali hazırda 3. derece doğal sit alanı stalüsünde olduğu, plan kararı ile bu statünün üzerinde, bu statüyü geçersiz kılacak bir koruma kararı getirilmesinin bu kararın da bilimsel yöntemlerle değil şehir ve bölge plancılarının teklifi ile onay mercilerinin inisiyatifi ile alınmış olmasının şehircilik ilkeleri ve planlama esaslarına aykırı olduğu, alanın
 bilimsel ve ekolojik çalışmalar yapılmadan “Doğal ve Ekolojik Yapısı Korunacak Alan” kararıyla yapılaşmaya tamamen kapatıldığı, dava dilekçesi ekinde bilimsel değerlendirme raporunda da görüleceği üzere davaya konu alanın, tür kompozisyonu ve habitat durumu, ulusal ve uluslararası ekolojik kriterler açısından “Doğal ve Ekolojik Yapısı Korunacak Alan” özelliği göstermediği ve alanla ilgili herhangi bilimsel ekolojik bir çalışma yapılmadan ve doğal değerleri ortaya konulmadarı (nesli tehlike altında, endemik, nadir türlerin varlığı) “Doğal ve Ekolojik Yapısı Korunacak Alan” olarak ilan edilerek mülkiyet hakkının kısıtlandığından dava konusu çevre düzeni planının taşınmazları yönünden iptali gerektiği ileri sürülmüştür.
@@ -155,6 +165,8 @@ Diğer açılardan DAVANIN REDDİNE …
 
 ## Danıştay 6. D. 2021/2685 E., 2025/703 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1145415100)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; dava konusu taşınmazları kapsayan yaklaşık 20 hektarlık alanda Çevre, Şehircilik ve İklim Değişikliği Bakanlığı tarafından 3194 sayılı İmar Kanunu ve 644 sayılı Çevre ve Şehircilik Bakanlığının Teşkilat ve Görevleri Hakkında Kanun Hükmünde Kararname uyarınca kendisine verilen yetkiyi kullanarak re'sen plan değişikliği yapıldığı, Çevre, Şehircilik ve İklim Değişikliği Bakanlığının plan değişikliği yaptığı alanı kapsayacak şekilde ve Bakanlığın yaptığı plan henüz yürürlükteyken onay veya izni olmaksızın davalı Büyükşehir Belediyesi tarafından yapılan dava konusu plan değişikliklerinde hukuka uyarlık görülmediği sonucuna varılmıştır.
@@ -174,6 +186,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2021/3876 E., 2025/600 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161496500)
+
 Öte yandan, dava konusu kentsel servis alanının kuzey-doğu köşesinde bulunan 23.910 m2'lik orman alanı vasıflı hazine taşınmazının uyuşmazlık konusu ÇDP değişikliği kapsamında kentsel servis alanı olarak planlanmasının 6831 sayılı Orman Kanununa ve 1/100.000 ölçekli revizyon ÇDP'nın ilgili plan hükümlerine de aykırılık teşkil ettiği kuşkusuzdur.Bu durumda, Çevre, Şehircilik ve İklim Değişikliği Bakanlığınca 19/02/2020 tarihinde onaylanan uyuşmazlığa konu Mersin-Adana Planlama Bölgesi 1/100.000 ölçekli Revizyon Çevre Düzeni Planı Değişikliğinin planlama ve şehircilik ilkeleri ile kamu yararına uygun olmadığı sonucuna varılmıştır.
 
 …
@@ -181,6 +195,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 Dava konusu 19/02/2020 tarihinde onaylanan Mersin-Adana Planlama Bölgesi 1/100.000 ölçekli Revizyon Çevre Düzeni Planı Değişikliğinin anılan parsele yönelik kısmının İPTALİNE …
 
 ## Danıştay 6. D. 2024/5789 E., 2024/7761 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194407600)
 
 Danıştay Altıncı Dairesinin 25/10/2021 tarihli, E:2020/3878, K:2021/11781 sayılı bozma kararına uyularak ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen ... tarih ve E:..., K:... sayılı istinaf isteminin kısmen reddine, kısmen kabulüne yönelik kararın, dava konusu işlemin iptaline ilişkin kısımları yönünden davalı idare, davanın reddine ilişkin kısımları yönünden davacı tarafından, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
 
@@ -196,6 +212,8 @@ Danıştay Altıncı Dairesinin 25/10/2021 tarihli, E:2020/3878, K:2021/11781 sa
 
 ## Danıştay 6. D. 2022/3406 E., 2024/5491 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112986400)
+
 …
 
 ... ili, ... ilçesinde yer alan ve sınırları ... ... Plastik İhtisas OSB olarak kesinleştirilen 254 hektar büyüklüğündeki alanın "organize sanayi bölgesi" olarak belirlenmesine ilişkin Çevre, Şehircilik ve İklim Değişikliği Bakanlığının 03/11/2021 tarihli işlemiyle onaylanan Trakya Alt Bölgesi ... Havzası 1/100.000 ölçekli Revizyon Çevre Düzeni Planı Değişikliği, ... ili 1/25.000 ölçekli Çevre Düzeni Planı Değişikliği ile anılan planlara davacı tarafından yapılan ... tarihli, ... sayılı itirazın zımnen reddine ilişkin işlemin iptali istenilmektedir.
@@ -210,6 +228,8 @@ Bu doğrultuda, tarımsal üretim standartlarının ve üretim-pazarlama süreci
 Dava konusu işlemin İPTALİNE …
 
 ## Danıştay 8. D. 2020/4801 E., 2024/4945 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108431700)
 
 …
 

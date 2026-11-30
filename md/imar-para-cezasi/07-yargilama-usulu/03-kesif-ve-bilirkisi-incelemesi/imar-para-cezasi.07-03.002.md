@@ -78,6 +78,8 @@ Temyize konu ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin ... tarih ve
 
 ## Danıştay 8. D. 2021/2658 E., 2025/6097 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170218500)
+
 Davacı şirket uhdesinde ve Nevşehir ili, Merkez ilçesi hudutlarında bulunan S:... sayılı IV (a) grubu ruhsat sahasına ilişkin olarak toplam 1.591.571,85-TL tutarında idari para cezası verilmesine ilişkin Maden İşleri Genel Müdürlüğünün ... tarih ve E... sayılı işleminin iptali istenilmiştir.
 
 …
@@ -156,6 +158,8 @@ Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile an�
 
 ## Danıştay 6. D. 2023/8816 E., 2025/5478 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205068300)
+
 İstanbul ili, Şile ilçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmaz maliki tarafından, komşu ... sayılı parsel için davalı idarece düzenlenen ... tarihli, ... sayılı yapı ruhsatı ile ... tarihli, ... sayılı yapı kullanma izin belgesinin iptali istenilmiştir.
 
 …
@@ -178,6 +182,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin temyize konu ... İda
 
 ## Danıştay 6. D. 2022/8329 E., 2025/4305 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188493200)
+
 Denizli ili, Pamukkale ilçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmaza ait yapı kayıt belgesinin iptali üzerine yapılan denetim neticesinde ruhsata aykırı olarak bodrum ve zemin katında arka bahçe mesafesini doldurulduğu ve asma kat oluşturulduğu, çatı katında ise yeni bağımsız bölümler oluşturulduğu ve çatı alanının tamamının kullanıldığından bahisle, 3194 sayılı İmar Kanununun 32. maddesi uyarınca işlem yapılmasına ve aynı Kanunun 42. maddesi uyarınca 555.460,86-TL idari para cezası verilmesine ilişkin ... tarih ve ... sayılı Pamukkale Belediye Encümeni kararının iptali istenilmiştir.
 
 …
@@ -199,6 +205,8 @@ Bu durumda; bodrum ve zemin kattaki ruhsata aykırı imalatların 3194 sayılı 
 Davanın yukarıda özetlenen gerekçeyle yıkım yönünden davanın reddine …
 
 ## Danıştay 6. D. 2022/6342 E., 2025/4303 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188162300)
 
 Kocaeli İli, İzmit İlçesi, ... Mahallesi, ... ada, ... ve ... parsel sayılı taşınmazlar üzerinde bulunan konut amaçlı yapılar için 3194 sayılı İmar Kanununun geçici 16. maddesi uyarınca düzenlenen ... tarihli, ... belge numaralı ve ... tarihli, ... belge numaralı yapı kayıt belgelerinin Kocaeli Valiliği Çevre, Şehircilik ve İklim Değişikliği İl Müdürlüğünce iptal edildiğinden bahisle, söz konusu yapı için düzenlenen 12/02/2022 tarihli tutanak esas alınarak, yapı sahibi sıfatı ile davacıya 3194 sayılı İmar Kanununun 42. maddesi uyarınca 211.144,65-TL idari para cezası verilmesine ilişkin ... tarih ve ... sayılı İzmit Belediye Encümeni kararının ve bu kararın bildirimine dair İzmit Belediye Başkanlığı Yapı Kontrol Müdürlüğünün ... tarih ve ... sayılı işleminin iptali istenilmiştir.
 

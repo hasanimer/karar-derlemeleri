@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2021/6833 E., 2025/2337 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161824800)
+
 Aydın-Muğla-Denizli Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planının usule ve mevzuata uygun olmadığı, Mülga Çevre Düzeni Planlarına Dair Yönetmelik'te 1/50.000 ve 1/100.000'de “Doğal Karakteri Korunacak Alanlar” gösterimlerine yer verildiği, oysa ki ilan edilen çevre düzeni planında “Doğal ve Ekolojik Yapısı Korunacak Alan” denildiği anılan gösterimin Yönetmelikte bulunmadığı, mevzuat dışına çıkılarak üretildiği, dava dilekçesi ekinde sunulan uzman görüşünde belirtildiği üzere alanın Ege Bölgesi Bodrum Yarımadası Önemli Doğa Alanı (ÖDA NO: ...) sınırları içinde olmadığı, önemli doğa alanının sınırları içinde yer almış olsa dahi, önemli doğa alanının Türkiye için ulusal veya uluslararası ölçekte yasal bir bağlayıcılığı olmaması nedeni ile ilgili karara yasal bir dayanak olarak sunulmasının açıkça hukuka aykırı olduğu, alanın hali hazırda 3. derece doğal sit alanı stalüsünde olduğu, plan kararı ile bu statünün üzerinde, bu statüyü geçersiz kılacak bir koruma kararı getirilmesinin bu kararın da bilimsel yöntemlerle değil şehir ve bölge plancılarının teklifi ile onay mercilerinin inisiyatifi ile alınmış olmasının şehircilik ilkeleri ve planlama esaslarına aykırı olduğu, alanın
 bilimsel ve ekolojik çalışmalar yapılmadan “Doğal ve Ekolojik Yapısı Korunacak Alan” kararıyla yapılaşmaya tamamen kapatıldığı, dava dilekçesi ekinde bilimsel değerlendirme raporunda da görüleceği üzere davaya konu alanın, tür kompozisyonu ve habitat durumu, ulusal ve uluslararası ekolojik kriterler açısından “Doğal ve Ekolojik Yapısı Korunacak Alan” özelliği göstermediği ve alanla ilgili herhangi bilimsel ekolojik bir çalışma yapılmadan ve doğal değerleri ortaya konulmadarı (nesli tehlike altında, endemik, nadir türlerin varlığı) “Doğal ve Ekolojik Yapısı Korunacak Alan” olarak ilan edilerek mülkiyet hakkının kısıtlandığından dava konusu çevre düzeni planının taşınmazları yönünden iptali gerektiği ileri sürülmüştür.
 
@@ -66,6 +68,8 @@ Dava konusu olayda, taşınmazın park alanı olarak düzenlenmesine ilişkin 1/
 
 ## Danıştay 6. D. 2021/10402 E., 2025/2011 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163705500)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:.., K:... sayılı kararda; dosyadaki bilgi ve belgeler ile yerinde yaptırılan keşif ve bilirkişi incelemesi üzerine hazırlanan bilirkişi raporunun birlikte değerlendirilmesinden; 28.01.2013 tarihinde Mavikent 1/25.000 ölçekli çevre düzeni planının onaylandığı, bu planda taşınmazın kentsel yerleşik alan (orta yoğunlukta) ve günübirlik turizm alanı olarak belirlendiği, uyuşmazlık konusu uygulama imar planı değişikliği ile Mekansal Planlar Yapım Yönetmeliğinde tanımlanan sosyal ve teknik altyapıya ilişkin mekansal büyüklükleri ve gerekliliklerin sağlamadığı, bu anlamda yapılan 1/1000 ölçekli plan değişikliğinin revizyon niteliğinde olmayıp, üst ölçekli 1/25.000 ölçekli çevre düzeni planına göre mevcut planın sayısallaştırılması gerekçesine dayandırılmasının imar mevzuatına, planlama tekniğine ve şehircilik ilkelerine uygun olmadığı sonucuna varılmıştır.
@@ -79,6 +83,8 @@ Mevzuat gereği kazanılmış hakkı bulunan taşınmazların imar planlarında 
 Davanın yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:...
 
 ## Danıştay 6. D. 2023/8436 E., 2025/1842 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1153622600)
 
 Temyize konu kararda; plan açıklama raporunda dava konusu plan değişiklikleri açısından bilimsel ve teknik gerekçelere yer verilmediği, açıklama raporunda alanda bir kültürel tesis alanının belirlendiğinin ifade edildiği ancak, söz konusu ibarenin belirsizlik oluşturduğu, bir donatı alanı olarak kültürel tesis alanı mı yoksa söz konusu yerin meydan yapılması sebebiyle sosyalleşmenin sağlanacağı hususunun belirsiz olduğu, netice itibarıyla anılan yere kültürel tesis alanından kasıt olarak bir binanın mı yapılacağı, şayet yapılacaksa nereye yapılacağı hususlarının belli olmadığı (nitekim yapı ruhsatı verilen yerlere kültürel tesis binası olarak belediye lokali yapılması durumunda lejantın değişmesi durumunda olduğu gibi), imar planı değişikliğine ilişkin açıklama raporu ile plan paftalarının uyumsuz olduğu, uyuşmazlık konusu imar planı tadilatının şehircilik ilkelerine, planlama esaslarına ve kamu yararına uygun olmadığı anlaşıldığından, plan tadilatının eski haline dönüştürülmesi istemiyle yapılan başvurunun reddine ilişkin işlemde hukuka uyarlık bulunmadığı sonucuna varılmıştır.
 
@@ -96,6 +102,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize 
 
 ## Danıştay 6. D. 2023/4412 E., 2025/1697 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1151901000)
+
 Temyize konu kararda, davacının maliki olduğu taşınmazın, dava konusu 1/1000 ölçekli uygulama imar planı ile kısmen ağaçlandırılacak alan, kısmen tarım alanı olarak belirlendiği, bir kısmının da plan onama sınırı dışında bırakıldığı, plan onama sınırı dışındaki kısmının ise, karayolları yol koruma kuşağı sınırları içerisinde kaldığı, anılan taşınmazın üst ölçekli 05.03.2009 onay tarihli nazım imar planında da, kısmen ağaçlandırılacak alan, kısmen tarım alanı olarak belirlendiği ve bir kısmının da plan onama sınırları dışında bırakıldığı, plan onama sınırları dışındaki kısmının ise, karayolları yol koruma kuşağı sınırları içinde kaldığı dolayısıyla söz konusu taşınmaz için, dava konusu plan ve dayanağı nazım imar planında aynı fonksiyonların belirlenmiş olduğu, uyuşmazlık konusu uygulama imar planının üst ölçekli plana uygun olduğu ayrıca, her iki ölçekte de plansız kalan alanın karayolları yol koruma kuşağında kaldığı anlaşıldığından dava konusu uygulama imar planında hukuka aykırılık bulunmadığı sonuç ve kanaatine varıldığı gerekçesiyle davanın reddine karar verilmiştir.
 
 …
@@ -111,6 +119,8 @@ Uyuşmazlıkta, dava konusu taşınmazın 1/1000 ölçekli uygulama imar planın
 Davanın yukarıda özetlenen gerekçeyle reddi yolundaki ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararının yukarıda belirtilen gerekçeyle ONANMASINA …
 
 ## Danıştay 6. D. 2021/7446 E., 2025/1525 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1165938000)
 
 Davacı tarafından; planlama yapılan alana 700 metre mesafede taşınmazlarının bulunduğundan bahisle dava konusu planlama bölgesindeki yoğunluk, ulaşım gibi düzenlemelerin taşınmazlarını etkileyeceği, dava konusu plan değişiklikleri ile yapılmak istenen üniversite kampüsünün çevresi ile nasıl bir ilişki içinde olacağının yeterince tanımlanmadığı, İzmir’in kentsel yerleşik alan sınırında bulunan bir bölgeye yerleştirilen kampüsün bölgenin ve İzmir’in kentsel morfolojisini nasıl etkileyeceği yönünde üst ölçekten gelen kararlarla desteklenmiş ve kentsel gelişmeye olası etkileri hakkında bilimsel normlara ve araştırmalara dayalı herhangi bir açıklamaya plan raporlarında yer verilmediği, üniversite alanının yer seçimini içeren kullanım kararının, yerleşmenin gelişme yönü, büyüklüğü, nüfus ve yapı yoğunluğu ve ulaşım sisteminin etkilenmesine neden olacağı, bahsedilen özellikleri içeren analiz çalışmaları yapılmadan gerçekleştirilen plan değişikliğinin planlama esaslarına aykırı olduğu, plan değişikliğinin şehircilik ilkeleri ve kamu yararı açısından zorunlu olduğunun bilimsel olarak ortaya koyulmadığı, onaylanan plan değişikliklerinin parçacı bir yaklaşımla hazırlandığı, bütünlüklü bir
 kentsel çevre oluşturmaktan uzak ve bölgedeki doğal alanlar üstünde yapılaşma baskısını arttırıcı bir durum doğurduğu, koruma alanları ile doğal, yapay ve yasal eşiklerin dikkate alınmasının belirtilmesine rağmen yasal eşik kriterinin dikkate alınmadığı, üst ölçekli plan kararları için hesaplanmış olan nüfus öngörüsü üzerinde, bölgede öngörülen üniversite kampüsünün ve bitişiğinde yer alan konut alanlarının nasıl bir etki yapabileceğine dair bir bilgiye plan raporlarında detaylı bir şekilde yer verilmediği, planların İzmir Çevre Yolu ve bağlantı yolları ile söz konusu bölgedeki kent içi yollar üzerine getireceği muhtemel trafik yüklerinin yaratabileceği olumsuzluklara ve bu olumsuzlukların nasıl giderilebileceğine dair bir çözüm önerisine yer verilmediği, dava konusu plan değişikliği önerilerinin doğal alanlar üzerindeki yapılaşma baskısını arttıracağı gibi yeşil kuşak ilkesinin bütünlüğünün bozulacağı, alanın engebeli ve eğimli topografik yapısı göz önünde bulundurulduğunda, kamu kaynaklarının etkin bir şekilde kullanılması ilkesi ile plan kararları çeliştiğinden iptali gerektiği ileri sürülmektedir.

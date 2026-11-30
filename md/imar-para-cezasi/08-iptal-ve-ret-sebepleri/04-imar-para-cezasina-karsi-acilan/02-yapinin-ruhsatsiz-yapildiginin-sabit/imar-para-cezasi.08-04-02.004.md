@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2019/7114 E., 2020/7678 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/621434700)
+
 Temyize konu kararda; davacı tarafından yapılan imalatın ... Organize Sanayi Bölgesi sınırları dışında denize dolgu alanı içinde ve uygulama imar planında gösterilen alanlardan farklı saha içinde yapıldığı bu anlamda davalı idarece yapılan tespitlerin yerinde ve doğru olduğunun yapılan keşif ve bilirkişi incelemesi sonucunda anlaşılması ve davacı hakkında düzenlenen para cezasının da bilirkişi raporlarında belirtildiği üzere 3194 sayılı yasada belirtilen kriterlere aykırılık taşımadığının görülmesi karşısında tesis edilen işlemde hukuka aykırılık bulunmadığı sonucuna varılmıştır.
 
 …
@@ -37,6 +39,8 @@ Davacı tarafından, İdare Mahkemesince bilirkişi raporunun hatalı yorumland�
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin temyize konu ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2020/699 E., 2020/1893 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/637170500)
 
 …
 
@@ -76,6 +80,8 @@ Açıklanan nedenlerle, Danıştay Başsavcılığı tarafından yapılan kanun 
 
 ## Yargıtay 10. HD 2023/10048 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/952250700)
+
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kabulüne karar verilmiştir.
 
 …
@@ -96,6 +102,8 @@ Davalı Kurum vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi i
 
 ## Yargıtay 12. CD 2023/5034 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/988158800)
+
 13.10.2014 tarihli yapı tatil zaptı ile I. derece arkeolojik sit alanında bulunan 140 ada 30 parsel sayılı taşınmaz üzerinde demir konstrüksiyon üzeri prefabrik yapı, arka cephesinde müştemilat ve su deposu yapıldığı tespit edilmesi üzerine sanık hakkında 2863 sayılı Kanuna aykırılık suçundan kamu davası açıldığı, yargılama aşamasında yapılan keşif akabinde alınan mimar bilirkişi raporunda yapının 15.12.2013 tarihli uydu fotoğraflarında henüz görülmediği, bu sebeple bu tarihten sonra yapılmış olabileceği, bina niteliğinde ve ruhsatsız yapıldığı, eylemlerin zemine fiziki müdahale işlemleri arasında sayıldığı, 2863 sayılı Kanun'un 65 inci maddesi kapsamında kaldığı kanaatine varıldığı anlaşılmakla;
 
 …
@@ -103,6 +111,8 @@ Davalı Kurum vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi i
 Gerekçe bölümünde açıklanan nedenleÇeşme 2. Asliye Ceza Mahkemesinin, 22.12.2015 tarihli ve 2015/215 Esas, 2015/788 Karar sayılı kararına yönelik sanık müdafiinin temyiz isteği yerinde görüldüğünden hükmün, 1412 sayılı Kanun’un 321 inci maddesi gereği, Tebliğname’ye aykırı olarak, oy birliğiyle BOZULMASINA …
 
 ## Yargıtay 12. CD 2023/2071 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919356900)
 
 Dosya kapsamında mevcut tüm bilgi ve belgeler, bilirkişi raporları ve sanık savunmaları birlikte değerlendirildiğinde, suça konu istinat duvarının ruhsatsız olarak inşa edildiği anlaşıldığından, sanık müdafiinin bu husustaki temyiz sebebi yerinde görülmemiştir.
 

@@ -31,6 +31,8 @@ Başvurucunun 12/11/2013 tarihli ve 1/5.000 ölçekli nâzım imar planı ile 1/
 
 ## Danıştay 6. D. 2024/313 E., 2024/4909 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1111007400)
+
 …
 
 ... ili, ... İlçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmazın, 24/02/2023 tarih ve 126 sayılı Cumhurbaşkanlığı Kararnamesiyle 24/02/2023 tarihinde meydana gelen depremler dolayısıyla genel hayata etkili afet bölgesi kabul edilen yerlerde afetten etkilenenlerin geçici veya kesin iskan edilmelerini sağlamak amacıyla anılan Kararnamenin 2. maddesinin 7. fıkrasına dayanılarak... tarih ve ... sayılı Çevre, Şehircilik ve İklim Değişikliği Bakanlığı oluru uyarınca verilen yetkiye istinaden Toplu Konut İdaresi Başkanlığı tarafından 2942 sayılı Kamulaştırma Kanununun 27. maddesi uyarınca acele kamulaştırılmasına ilişkin işlemin iptali istenilmiştir.
@@ -51,9 +53,13 @@ Yukarıda özetlenen gerekçeyle dava konusu işlemin iptaline ilişkin temyize 
 
 ## Danıştay 10. D. 2021/654 E., 2024/4106 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1136986100)
+
 Her ne kadar davacılar tarafından, uyuşmazlık konusu alana ilişkin imar planında değişiklik yapılmadan münferit yatırım yeri olarak tahsis edilmesinin hukuka aykırı olduğu ileri sürülmüş ise de; kanun koyucunun, koşulların oluşması kaydıyla, alanın münferit yatırım yeri olarak tahsisini öncelikli kamu yararı olarak kabul ettiği, tahsis kararının ardından kamulaştırma işlemlerinin tamamlanarak yatırımcı lehine irtifak hakkı tesis edilmesini / kullanım izni verilmesini, ancak bu aşamadan sonra yatırımcının (başvuru sahibinin) imar planlarını hazırlatarak Bakanlığın onayına sunacağını öngördüğü anlaşıldığından, bu iddiaya itibar edilmemiştir. Nitekim uyuşmazlıkta da imar planlarında tahsise uygun değişikliklerin yapılması bilahare ilgili büyükşehir belediyesinden istenilmiştir.
 
 ## Danıştay 6. D. 2024/2115 E., 2024/3639 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1086695800)
 
 İstanbul İli, ... İlçesi, ... Beldesi, ... Köyü sınırları içerisinde bulunan ve karar eki haritada gösterilen -mülkiyeti davacıya ait ..., ... pafta, ..., ... ve ... parsel sayılı taşınmazları da içeren- alandaki özel mülkiyete konu taşınmazların, 1164 sayılı Arsa Üretimi ve Değerlendirilmesi Hakkında Kanunun amaçları doğrultusunda değerlendirilmek üzere, 2942 sayılı Kanun uyarınca kamulaştırılmasına ilişkin TC Başbakanlık Toplu Konut İdaresi Başkanlığının ... tarihli, ... sayılı işleminin iptali istenilmektedir.
 
@@ -78,6 +84,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin …
 
 ## Danıştay 6. D. 2023/3918 E., 2024/884 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1062948800)
+
 2942 sayılı Kanunun 27. maddesinde sayılan haller kapsamında olmadığı, davacının geçimini sağladığı tarım arazilerinin kamulaştırılmasında hiçbir kamu yararının bulunmadığı, olağan kamulaştırma gerekçeleri dışında bu yöntemin uygulanma gerekçesinin, olağanüstü durumların, bu yönteme başvurulması ile amaçlanan kamu yararının, kamu düzeninin korunmasını gerektiren hallerin somut olarak ortaya konulması gerektiği, davalı idarece karar alınırken hiçbir bilimsel araştırma yapılmadığı, hiçbir jeolojik veri ortaya konulmadığı, dava konusu işlemin öncelikle maddi, hukuk, sosyolojik ve demografik yönden gerekçesinin, sonra da bölgenin hangi jeolojik verilerle riskli alan olduğunun ortaya konulması gerektiği, şehir hastanesi yapımı için milyonlarca metrekarelik kamuya ait yer bulunduğu, alanın doğal tabi alanları kapsadığı, hastane alanının hem riskli hem de tabii bir alan içinde olması idarenin kamu yararı bulunmadığını gösterdiği, deprem felaketi sonrasında, bölge halkının sağlıklı çevrede yaşama hakkı, barınma hakkı ve mülkiyet hakkı ihlal edilmeksizin, bilimsel çalışmalar dikkate alınarak değerlendirme yapılması gerektiği, Antakya'nın dağlarında olan ve köy niteliğinde sayılacak bu bölge
 dışında riskli olmayan bir çok bölge varken çok hızlı bir şekilde anılan bölgenin hastane alanı olarak ilan edilmesinin izah edilemeyeceği, alanın Danıştay’ın riskli alan ilanı için gerekli gördüğü kriterleri taşımadığı, dava konusu acele kamulaştırma kararının iptaline karar verilmesi gerektiği ileri sürülmektedir.
 
@@ -89,6 +97,8 @@ dışında riskli olmayan bir çok bölge varken çok hızlı bir şekilde anıl
 
 ## Danıştay 6. D. 2021/6572 E., 2023/9990 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047527300)
+
 Yukarıda yer verilen idarelerin ara karar cevaplarının birlikte değerlendirilmesinden, uyuşmazlığa konu taşınmazın acele kamulaştırılmasına ilişkin Cumhurbaşkanlığı kararının 29/01/2021 tarihinde tesis edildiği, davalı idareler tarafından acele kamulaştırma işleminin dayanağı olarak sunulan imar planının dava konusu işlemin tesis edildiği tarihten sonra Kayseri Kültür Varlıklarını Koruma Bölge Kurulu tarafından 29/07/2021 tarihinde onaylandığı, diğer taraftan söz konusu alana ilişkin olarak alınan kamu yararı kararının ise dava konusu işlemin tesis edildiği tarihten sonra 26/04/2022 tarihinde alındığı, başka bir ifade ile, iptali istenilen acele kamulaştırma kararının tesis edildiği tarihte kamu yararı kararının veya uygulama imar planının bulunmadığı anlaşılmaktadır.
 
 Bu durumda, dava konusu işlemden sonra Kayseri Kültür Varlıklarını Koruma Bölge Kurulu tarafından onaylanan Koruma Amaçlı İmar Planının ve ... tarih ve ... sayılı Niğde Belediye Encümeni kararıyla alındığı belirtilen kamu yararı kararının dava konusu acele kamulaştırma işleminin dayanağı olamayacağı, dolayısıyla, davaya konu acele kamulaştırma kararının tesis edildiği 29/01/2021 tarihinde dayanağının bulunmadığı anlaşıldığından, dava konusu işlemde hukuka uyarlık görülmemiştir.
@@ -98,6 +108,8 @@ Bu durumda, dava konusu işlemden sonra Kayseri Kültür Varlıklarını Koruma 
 Dava konusu işlemin uyuşmazlığa konu taşınmaza ilişkin kısmının İPTALİNE …
 
 ## Danıştay 6. D. 2022/7716 E., 2023/7900 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1034912900)
 
 Davacıların elbirliği mülkiyetinde bulunan Konya İli, Meram İlçesi, … Mahallesi, … ada, … parsel sayılı (eski … ada, … parsel sayılı) taşınmazın bulunduğu alanda, Meram Belediye Meclisinin … tarih ve … sayılı kararı ile kabul edilen 1/1000 ölçekli uygulama imar planı ve plan hükümlerinin (notlarının) iptali istenilmiştir.
 
@@ -121,6 +133,8 @@ Davanın yukarıda özetlenen gerekçeyle davanın süre aşımı nedeniyle redd
 
 ## Danıştay 6. D. 2022/3924 E., 2023/7793 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1040471000)
+
 Acele kamulaştırma usulünün istisnai bir yöntem olduğu, uyuşmazlığa konu taşınmazın acele kamulaştırılmasını gerektirecek olağanüstü bir koşulun mevcut olmadığı, Antik Selinos Kanalı Restorasyonu ve Islahı için acelelik durumunun söz konusu olmadığı ileri sürülmüştür.
 
 …
@@ -129,11 +143,15 @@ Bununla birlikte, dava konusu taşınmazın 04/07/2012 onay tarihli, 1/1000 öl�
 
 ## Danıştay 6. D. 2022/6359 E., 2023/7336 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1029078500)
+
 Dosyanın incelenmesinden; 28/01/2013 tarihli, 2013/4267 sayılı Bakanlar Kurulu kararıyla, Trabzon Şehir Geçişi Kanuni Bulvarı Km: 0+000.00-19+294,73 arasında yol yapım çalışmalarının tamamlanması amacıyla karar eki haritada gösterilen güzergahta bulunan taşınmazların Karayolları Genel Müdürlüğü tarafından 2942 sayılı Kamulaştırma Kanununun 27. maddesi uyarınca acele kamulaştırılmasına karar verildiği; daha sonra, belirtilen güzergahta Km:7+716.00-8+179.00 ve 8+808.00-9+433.00 arasında yapılan Trabzon Şehir Geçişi Kanuni Bulvarı ile Akyazı ve Sahil Bağlantı Yolları Proje Revizyonu nedeniyle, Karayolları Genel Müdürlüğünün 06/07/2021 tarihli, 79523 sayılı kararıyla, yol yapım ve emniyet sahası olarak ihtiyaç duyulan Trabzon İli, Ortahisar İlçesi, ... , ... ve ... Mahalleleri sınırları içerisinde bulunan ve dava konusu taşınmazı da kapsayan bazı taşınmazların, bu kesime ait onaylı imar planı bulunduğundan, kamu yararı kararı ve Bakan onayı alınmaksızın, 2942 sayılı Kamulaştırma Kanununun 6. maddesinin 3. fıkrası uyarınca ek kamulaştırılması işlemlerine başlanılmasına karar verildiği; davalı idareler tarafından, dava konusu taşınmazın, projede, ...
 Caddesi Bağlantı Kavşağı kolunda kaldığının ve Trabzon Şehir Geçişi Kanunu Bulvarı ile Akyazı ve Sahil Bağlantı Yolları Yenicuma 2 Kavşağı ... Bağlantı Yolu Kavşak Kolu Kesimine ilişkin olarak açılmış bir davanın bulunmadığının bildirildiği; dava konusu taşınmazın 1/1000 ölçekli Uygulama İmar Planı kapsamında kısmen yol, kısmen park, kısmen konut alanında kaldığı; taşınmazla ilgili olarak, bakılan davaya konu Bakanlar Kurulu kararı ile kamulaştırma işlemlerine başlanmasına ilişkin Karayolları Genel Müdürlüğü Kararı doğrultusunda, ... Asliye Hukuk Mahkemesinin E:... sayılı dosyasında açılan acele el koyma davasında yaptırılan keşif ve bilirkişi incelemesi neticesinde belirlenen acele kamulaştırma bedelinin yeterli ödenek bulunmaması sebebiyle bloke edilememesi üzerine acele el koyma isteminin reddine karar verildiği; ancak sonrasında taşınmaz hakkında ...
 Asliye Hukuk Mahkemesinin E:... sayılı dosyası üzerinden açılan acele el koyma davasında bilirkişilerce belirlenen acele kamulaştırma bedelinin bankaya bloke edildiği ve Mahkemenin ... tarihli, E:... , K:... sayılı kararıyla dava konusu taşınmaza acele el konulmasına karar verildiği; dava konusu taşınmazın, yol inşaat ve emniyet sahası tesis edilmesi amacıyla kamulaştırıldığı ve davalı idarelerce, özellikle yol güzergahı üzerinde bulunan taşınmazların çok hissedarlı olduğu ve bu taşınmazlara ait tapu kayıtlarında çok sayıda takyidatların bulunduğu hallerde, olağan kamulaştırma prosedürünün tamamlanmasının çok uzun zaman alması nedeniyle yol yapım bütünlüğünün sağlanamadığı göz önünde bulundurularak, kamunun gecikme nedeniyle uğraması muhtemel kayıplarının engellenmesi amacıyla acele kamulaştırma usulünün tercih edildiğinin belirtildiği; UYAP kayıtlarının incelenmesinden ise, Trabzon Şehir Geçişi Kanuni Bulvarı ile Akyazı ve Sahil Bağlantı Yolları güzergahının dava konusu taşınmazı kapsayan kesimine ilişkin 1/5000 ölçekli nazım ve 1/1000 ölçekli uygulama imar planı kısmi revizyon ve değişikliklerine dair işlemlerle ilgili olarak açılmış bir davanın bulunmadığı anlaşılmıştır.
 
 ## Danıştay 6. D. 2021/6159 E., 2023/4136 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1002020500)
 
 Acele kamulaştırmaya ilişkin dava konusu Cumhurbaşkanı kararına dayanak yapılan 5366 sayılı Yıpranan Tarihi ve Kültürel Taşınmaz Varlıkların Yenilenerek Korunması ve Yaşatılarak Kullanılması Kanununda acele kamulaştırma prosedürünün öngörülmediği, Niğde Belediye Başkanlığı tarafından yenileme alanı ilanına ilişkin bir ön karar alınmadan Cumhurbaşkanı tarafından doğrudan yenileme alanı ilanına ilişkin karar alındığı, 2942 sayılı Kamulaştırma Kanununun 27. maddesinde belirtilen acele kamulaştırma şartlarının oluşmadığı ileri sürülmüştür.
 
@@ -148,6 +166,8 @@ Bu durumda; dava konusu işlemden sonra Kayseri Kültür Varlıklarını Koruma 
 Dava konusu 29/01/2021 tarih ve 3466 sayılı Cumhurbaşkanı Kararının uyuşmazlığa konu taşınmaz yönünden İPTALİNE …
 
 ## Danıştay 6. D. 2022/1368 E., 2023/4109 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/996384600)
 
 Dava konusu acele kamulaştırma kararında acelelik unsurunun ve kamu yararının olmadığı, kamulaştırma kararının güncel olmadığı, dava konusu yerin hemen bitişiğindeki parselde davalı TEDAŞ'ın onayıyla davacı tarafından trafo binası inşa edilerek, 99 yıllığın TEDAŞ'ın kullanımına tahsis edildiği, buna rağmen dava konusu taşınmazın acele kamulaştırılmasına karar verildiği, belirtilen nedenlerle dava konusu işlemin hukuka aykırı olduğu ileri sürülmektedir.
 
@@ -164,6 +184,8 @@ Dava konusu 29/10/2021 tarih ve 4721 sayılı Cumhurbaşkanı Kararının uyuşm
 
 ## Danıştay 6. D. 2021/11105 E., 2023/3506 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/994722900)
+
 Davacı tarafından, acele kamulaştırma kararının alınabilmesi için gerekli olan acelelik halinin ve olağanüstü koşulların somut olayda gerçekleşmediği, acele kamulaştırma işleminde kamu yararı bulunmadığı, mülkiyet hakkının ihlal edildiği, dava konusu işlemin iptali gerektiği ileri sürülmektedir.
 
 …
@@ -179,6 +201,8 @@ Bu durumda; yaşanılan sel ve heyelan afeti sonucu yaraların acilen sarılmas�
 Dava konusu işlemin uyuşmazlığa konu parsele ilişkin kısmının İPTALİNE …
 
 ## Danıştay 6. D. 2022/4700 E., 2023/2006 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/986951300)
 
 Balıkesir ili, Gömeç ilçesi, … Mevkii, … pafta, … parsel (yeni … ada, … parsel) sayılı taşınmazın 227.05 m²'lik kısmının kamulaştırılmasına yönelik tesis edilen … tarih ve … sayılı kamu yararı kararının iptali istenilmiştir.
 
@@ -197,6 +221,8 @@ işlemine başlanmasına kararı olarak kabulü gerektiği sonucuna varılmışt
 Davanın yukarıda özetlenen gerekçeyle ehliyet yönünden reddine ilişkin … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararının 2577 sayılı Kanunun 49. maddesi uyarınca BOZULMASINA …
 
 ## Danıştay 13. D. 2022/4511 E., 2023/859 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/925871000)
 
 Muğla ili, Bodrum ilçesi'nde yer alan Geriş RES üretim tesisine ilişkin ... Elektrik Üretim A.Ş. adına düzenlenen ... tarih ve ... sayılı üretim lisansının iptali istenilmiştir.
 
@@ -217,6 +243,8 @@ Davacılar tarafından, savunma verilmemiştir.
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin İdare Mahkemesi kararına yönelik istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ...tarih ve E:...
 
 ## Danıştay 6. D. 2021/4916 E., 2022/9769 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/863016700)
 
 Davacı tarafından, acele kamulaştırma kararının alınabilmesi için gerekli olan acelelik halinin ve olağanüstü koşulların somut olayda gerçekleşmediği, acele kamulaştırma işleminde kamu yararı bulunmadığı, dava konusu işlemin iptali gerektiği ileri sürülmektedir.
 

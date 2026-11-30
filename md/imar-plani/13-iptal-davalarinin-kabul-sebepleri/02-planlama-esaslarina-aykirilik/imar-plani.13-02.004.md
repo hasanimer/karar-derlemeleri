@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2021/7120 E., 2025/1406 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1148849900)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; yerinde yaptırılan keşif ve bilirkişi incelemesi sonucu düzenlenen rapor ile dosyadaki bilgi ve belgelerin birlikte değerlendirilmesinden, dava konusu taşınmazın bir kısmının “Manavgat Büyük Ova Koruma Alanı” sınırları içerisinde kaldığı anlaşılmaktaysa da 23/10/2018 tarihli ve 204 sayılı Cumhurbaşkanlığı Kararının Eki Kararın Büyük Ova Koruma Alanları başlıklı 1.maddenin 2.fıkrasında "Kararın yayımı tarihi itibari ile ilgili mevzuatı uyarınca tarım dışı kullanma izin verilmiş olan alanlar kapsam dışındadır” düzenlemesine yer verildiği hususu ile davaya konu Antalya İli, Manavgat İlçesi, 1/25.000 ölçekli Nazım İmar Planı planlama çalışmaları aşamasında dava konusu taşınmazın mevcut durumu dikkate alınmadan, alanda yeterli teknik analiz çalışması yapılmadan plan kararı getirildiği hususları birlikte değerlendirildiğinde dava konusu 1/25000 ölçekli nazım imar planının planlama esasları, şehircilik ilkeleri, kamu yararına ve hukuka uygun olmadığı gerekçesiyle iptaline karar verilmiştir.
@@ -58,6 +60,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2023/1864 E., 2025/1171 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1153592800)
+
 Davacı tarafından, dava konusu 1/100.000 ölçekli çevre düzeni planı değişikliğinin nesnel ve teknik gerekçelere dayanmaksızın, alana ilişkin mevcut plan kararlarını yok sayarak hazırlandığı ve alanın bütünlüğü ile sosyal altyapı dengesini bozucu mahiyette olduğu, mevcut plan kararları ile çeliştiği, geçmişte kamulaştırılacağı ifade edilerek askeri alana dahil edilen şahıs parsellerinin günümüze kadar kamulaştırma işlemlerinin yapılmadığı, gelinen noktada bahsi geçen parsellerin kamulaştırma davalarına konu olması sebebiyle askeri alan sınırları dışına çıkarılarak sorunun yüzeysel sekilde çözülmeye çalışılmasının amaçlandığı, imar planında yeşil alan kullanımındaki bölgenin ise askeri alan sınırına dahil edildiği, söz konusu düzenlemenin Mekansal Planlar Yapım Yönetmeliğinin 26. maddesinin 3. fıkrasına aykırı olduğu, aynı zamanda alan içerisinde belediye hizmet alanı ve orman alanı olarak planlanan bölgelerin askeri alan sınırlarına dahil edildiği, Naldöken askeri alanı ve askeri yasak bölgesinin güneyinde yer alan, 1/25.000 ölçekli İzmir Büyükşehir Bütünü Çevre Düzeni Planında "... askeri alan ve güvenlik bölgesi" olarak belirlenen bölgeye denk gelen alanın dava konusu 1/100.000
 ölçekli çevre düzeni planı değişikliği ile "askeri yasaklı bölge" gösteriminin kaldırıldığı, gösterimin kaldırılmasını gerektiren herhangi bir gerekçe bulunmamakla birlikte dava konusu 1/100.000 ölçekli çevre düzeni planı değişikliği plan açıklama raporunda da konuya ilişkin herhangi bir hükmün yer almadığı, dava konusu plan değişikliği ile yalnızca Milli Savunma Bakanlığının üzerindeki kamulaştırma yükünün kaldırılmasının amaçlandığı, yine bir kamu kurumu olan idarelerinin bu yükün altına itildiği ve kamu kurumları arasında eşitsiz bir tutum sergilendiği, dava konusu 1/100.000 ölçekli çevre düzeni planı değişikliğinin mevcut planın ana kararlarını, bütünlüğünü ve sosyal ve teknik altyapı dengesini bozacak nitelik taşıması, idarelerine hakkaniyete aykırı şekilde kamulaştırma yükü getirmesi, 3194 sayılı İmar Kanunu ve ilgili mevzuat hükümlerine, kamu yararına, planlama esasları ve şehircilik ilkelerine aykırı olması sebepleri ile iptaline karar verilmesi gerekiği ileri sürülmektedir.
 
@@ -68,6 +72,8 @@ Davalı tarafından, askeri alanlar ve askeri yasak güvenlik bölgelerinin, pla
 DANIŞTAY TETKİK HAKİMİ ...'İN DÜŞÜNCESİ : Dosyadaki belgelerin incelenmesinden, çevre düzeni planı değişikliğine konu olabilecek alanda yer alan dava konusu alanda, anılan 1/100.000 ölçekli çevre düzeni planı değişikliğinin plan hazırlık çalışmaları sırasında elde edilen kurum verileri çerçevesinde, askeri alanlar ve askeri yasak güvenlik bölgesi sınırlarının plana işlendiği ve plan kararlarına altlık teşkil ettiği, bu doğrultuda lejant gösterimine uygun olarak plan kullamınının getirildiği, dava konusu plan değişikliğinde özel statülü alanların (yasal statülü) ve bu alanlara ilişkin verilerin plana işlenmesinin planlama sürecinin doğal ve zorunlu bir parçası olduğu, ayrıca çevre düzeni planı üzerinden ölçü alınarak uygulama yapılamayacağından, alt ölçekli planlarda ilgili idarelerin yetkileri dahilinde uygulama yapılabileceği, davacının öne sürdüğü iddiaların planı kusurlandırmadığı anlaşıldığından dava konusu çevre düzeni planı değişikliğinde çevre düzeni planının ilke, hedef ve stratejileri ile planlama esaslarına ve imar mevzuatına aykırılık bulunmadığı sonucuna varıldığından davanın reddi gerektiği düşünülmektedir.
 
 ## Danıştay İdare Dava Daireleri Kurulu 2025/692 E., 2025/1084 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1172641200)
 
 Davacı tarafından, dosyadaki teknik bilirkişi raporunun dikkate alınmadığı, önceki yargı kararının gereğinin yerine getirilmediği, dava konusu imar planlarının imar mevzuatında hükme bağlanan hususlara aykırı olarak tesis edildiği ileri sürülmektedir.
 
@@ -85,6 +91,8 @@ Dava konusu işlemin İPTALİNE …
 
 ## Danıştay 6. D. 2020/11196 E., 2025/785 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1153902800)
+
 Planlama alanının bir kısmının 1/100.000 ölçekli çevre düzeni planında Mihalıççık-Çatacık planlama bölgesi içerisinde kaldığı, bu plana ait plan uygulama hükümlerinde; planlama alt bölgelerindeki gösterimlerin sadece planın algılanmasını kolaylaştırmak amacıyla hazırlandığı 1/100.000 plan kararı niteliğinde değerlendirilemeyeceği hükmünün yer aldığı, plan açıklama raporunda ise Mihalıççık-Çatacık planlama bölgesinde 1/25.000 ölçekli nazım imar planlarını yapma ve onama yetkisinin Çevre ve Orman Bakanlığı'na ait olduğu belirtilerek ormanlık ve engebeli bir arazi alanına sahip olan planlama alanının koruma kullanma dengesine dayalı mevcut gelişiminin devam ettirilmesinin temel ilkelerden biri olduğuna, kaplıcaların, ormanın ve su kaynaklarının bölgede yer alması nedeniyle bölgede turizm tesis alanı önerilmesi, yaban hayatı koruma sahasının bir kısmını da içerisinde barındıran bölgenin potansiyelinin korunması açısından bölgede kirletici sanayinin yer almaması gerektiğine dair açıklamalara yer verildiği, Ankara ve Eskişehir il mülki sınırları içerisinde yer alan planlama alanında il sınırı net olmadığından Eskişehir 1/100.000 ölçekli Çevre Düzeni planı plan hükmü gereği İçişleri
 Bakanlığı'ndan il sınırı konusunda alınması gereken görüşün alınmadığı, Kültür ve Turizm Bakanlığı Müzeler Genel Müdürlüğü'nün; Eskişehir Kültür Varlıklarını Koruma Bölge Kurulu'nun 05.06.2013 tarihli kararı gereği I. derece arkeolojik sit alanı içerisinde kalan tescili Hakimtepe Frig kale ve yerleşiminın 1/5000 ölçekli nazım imar planına işlenmesi gerektiğine dair görüşünün uygulanmadığı, Mihalıççık-Dümrek mahalle yolunun bir kısmının sular altında kalacak olması nedeniyle öngörülen yeni yol güzergahı ile ilgili Belediyelerinden nihai görüşün alınmadığı, dava konusu imar planlarının yeterli araştırma ve analiz yapılmadan, ilçe belediyesinden ve belediyelerinden görüş alınmadan onaylandığı, dava konusu imar planlarının imar mevzuatına, şehircilik ilkelerine ve planlama esaslarına aykırı olduğu iddia edilerek iptaline karar verilmesi istenilmektedir.
 
@@ -99,6 +107,8 @@ belirtilerek davanın reddine karar verilmesi gerektiği savunulmaktadır.
 
 ## Danıştay 6. D. 2021/3876 E., 2025/600 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161496500)
+
 Bilirkişi raporunun, dosyadaki bilgi ve belgelerle birlikte değerlendirilmesinden,uyuşmazlık konusu taşınmazın da içinde yer aldığı alanın, 19/02/2020 tarihinde onaylanan Mersin-Adana Planlama Bölgesi 1/100.000 ölçekli Revizyon Çevre Düzeni Planı Değişikliği ile organize tarım ve hayvancılık alanın bir kısmının kentsel servis alanına dönüştürüldüğü, bunun ÇDP'na yapılan noktasal bir müdahale niteliğinde olduğu, ÇDP'nın koruma-kullanma dengesinin gözetilmediği, arazi bütünlüğünün bozulduğu, plan değişikliğinin nesnel gerekçelere ve alana ilişkin detaylı bir analiz ve incelemeye dayanmadığı,küçük sanayi alanı kullanımının alanda yaratacağı istihdamın ve bölgeye getireceği nüfus yüküne ilişkin inceleme ve değerlendirme yapılmadığı,Tece bölgesinde, kentsel servis alanı olarak planlanmış alanın fiilen yapılaşmış olması sebebiyle planın uygulanmasında güçlüklerle karşılaşıldığından bahisle 20/09/2019 tarihli ÇDP değişikliğinin yapılmış ise de kaldırılan kentsel servis alanındaki yapılaşma oranı ile kaldırılan organize tarım ve hayvancılık alanındaki yerleşme oranı arasında ciddi bir fark bulunmadığı gibi 20/09/2019 tarihli ÇDP değişikliğinin gerekçesi olarak otoyolun doğu ve batısında
 bulunan organize tarım ve hayvancılık bölgesinin, yeterli büyüklükte olmaması gösterildiği halde itirazlar üzerine yapılan davaya konu 19/02/2020 tarihli ÇDP değişikliği ile yetersiz olduğundan bahisle kaldırılan alandan çok daha küçük bir alanın organize tarım ve hayvancılık bölgesi olarak planlandığı dikkate alındığında, plan değişiklikleri ile gerekçeleri arasında çelişki bulunduğu , kentsel servis alanı olarak belirlenen alanın sulu dikili tarım arazisi olduğu, bu alan üzerinde halihazırda çok sayıda narenciye (limon, portakal, mandalina vb.) ve zeytin ağaçları bulunduğu, tarımsal bütünlüğü bozulmamış olan alanda tarım faaliyetine devam edildiği, 03/04/2017 ve 19/07/2017 onay tarihli ÇDP revizyonlarında organize tarım ve hayvancılık alanı olarak öngörülen uyuşmazlık konusu alanın, planda önerilen otoyol bağlantısı boyunca tarım alanlarında yapılaşmanın önüne geçebilecek bir tampon bölge olarak planlandığı gözetildiğinde, otoyolun batı kesiminde getirilen kentsel servis alanı kullanımının 1/100.000 ölçekli revizyon ÇDP'nın temel kurgusu ile bağdaşmadığı,Mezitli ilçesindeki küçük sanayi sitesi ihtiyacının, konumu ve özellikleri itibariyle amaçlanan hizmeti sunmaya oldukça
 elverişli olan mevcut sanayi sitesinin yerinde dönüşümü suretiyle karşılanmasının mümkün olduğu, dava konusu işlemle kentsel servis alanı olarak ayrılan yaklaşık 33 hektarlık alanın, mevcut küçük sanayi alanının yaklaşık 8 katı büyüklüğünde olduğu ve çevre ilçelerde de sanayi sitesi alanlarının bulunduğu dikkate alındığında, ihtiyacın çok üzerindeki büyüklükte kentsel servis alanı planlaması yapılmasının şehircilik ilkeleri ve planlama esasları bakımından uygun olmadığı,dava konusu kentsel servis alanının kuzey-doğu köşesinde bulunan 23.910 m2'lik orman alanı vasıflı hazine taşınmazının uyuşmazlık konusu ÇDP değişikliği kapsamında kentsel servis alanı olarak planlanmasının 6831 sayılı Orman Kanununa ve 1/100.000 ölçekli revizyon ÇDP'nın ilgili plan hükümlerine de aykırılık teşkil ettiği sonucuna varılmıştır.
@@ -108,6 +118,8 @@ elverişli olan mevcut sanayi sitesinin yerinde dönüşümü suretiyle karşıl
 Dava konusu 19/02/2020 tarihinde onaylanan Mersin-Adana Planlama Bölgesi 1/100.000 ölçekli Revizyon Çevre Düzeni Planı Değişikliğinin anılan parsele yönelik kısmının İPTALİNE …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2024/2279 E., 2025/502 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159236300)
 
 Davanın süre aşımı nedeniyle reddine ilişkin İdare Mahkemesi kararının bozulmasına dair Danıştay Altıncı Dairesinin E:2016/5808, K:2017/8505 sayılı bozma kararına uyularak verilen ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla …
 
@@ -129,6 +141,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Danışt
 
 ## Danıştay 6. D. 2024/6730 E., 2025/327 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152840700)
+
 Kıyı Kanununun Geçici maddesinde 17.04.1990 tarihinin baz alındığı, dava konusu Yönetmelik maddesinde 11.07.1992 tarihinin baz alınmasının Kanuna açık aykırılık oluşturduğu, Kanunda kısmen yapılaşma kavramının detaylarının belirtilmediği, ilgili Yönetmelikte kısmı yapılaşma kavramının çok geniş yorumlandığı, bu durumun Anayasanın kıyıların korunmasına yönelik hüküm ve amaçlarına aykırı durum oluşturduğu, Kıyı Kanunu Geçici maddesinin kanun tasarısında bulunmadığı, daha sonradan Kanuna eklendiği, Geçici madde ile kıyılarda yapılaşmanın önünün açıldığı, dava konusu Yönetmelik maddesinin dayanağı olan Kıyı Kanununun Geçici maddesinin Anayasa aykırı olduğu ileri sürülmektedir.
 
 …
@@ -145,6 +159,8 @@ Bu husus göz önüne alındığında kanun ve yönetmelik hükmü gereği kazan
 Dava konusuu Kıyı Kanununun Uygulanmasına Daire Yönetmeliğin 16. maddesinin birinci fıkrasının (b) bendinin İPTALİNE …
 
 ## Danıştay 6. D. 2022/7732 E., 2025/321 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1151886600)
 
 Dava konusu plan öncesinde yürürlükte olan imar planında kamu hizmeti alanı olarak planlandığı, ancak dava konusu imar planı değişiklikleri ile uyuşmazlık konusu taşınmazın tamamen kamunu elinden çıkarıldığı, plan değişikliğinin parçacıl bir şekilde hazırlandığı, plan değişikliğine ilişkin hazırlanan plan açıklama raporlarının yetersiz olduğu, plan değişikliğine esas olacak herhangi bir kurum görüşü alınmadığı, plan değişikliği ile kaldırılan kamu alanlarına eşdeğer alan ayrılmadığı, plan değişikliği ile alanda nüfus artışı meydana gelmesine karşın bu nüfusun ihtiyacı sosyal ver teknik alt yapı alanının arttırılmadığı ileri sürülerek, dava konusu plan değişikliklerinin iptaline karar verilmesi istenilmektedir.
 
@@ -172,6 +188,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin ... İda
 
 ## Danıştay 6. D. 2020/6677 E., 2024/8158 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159650300)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; 1/1000 ölçekli uygulama imar planı ile 1/5000 ölçekli nazım imar planı birbiriyle uyumlu olmakla birlikte anılan imar planlarının birbirinin büyütülmüş kopyaları olduğu, lejant gösterimlerinin ve plan açıklama raporlarının aynı olduğu, plan raporları içinde proje alanında nüfus yoğunluğuna ilişkin herhangi bir bilginin bulunmadığından sosyal donatı alanlarının yeterli olup olmadığının hesaplanamadığı, bazı sosyal donatı alanlarının yetersiz olduğu, uygulama imar planıyla yüksek yoğunluklu yapılaşma öngörüldüğü, 1/5000 ölçekli nazım imar planında yer alan sosyal donatı ve ticaret+konut fonksiyonlarının 1/100.000 ölçekli çevre düzeni planına uygun olmadığı dolayısıyla planların kademeli birlikteliği ilkesinin sağlanamadığı görüldüğünden dava konusu imar planlarının şehircilik ilkelerine, planlama esaslarına aykırı olduğu sonucuna varıldığı gerekçesiyle iptaline karar verilmiştir.
@@ -186,6 +204,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2020/11050 E., 2024/8056 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1137033100)
+
 Davacı tarafından, 1/25.000 ölçekli çevre düzeni planı doğrultusunda çalışmaları sürdürülen 1/5000 ölçekli nazım imar planı kapsamında "doğal ve ağaçlık karakteri korunacak alan" olarak tanımlanan bölgenin bütüncül olarak etüt edilmediği, İzmir 4.
 
 …
@@ -197,6 +217,8 @@ Davalı tarafından, dava konusu taşınmazların mülkiyetinin TOKİ Başkanlı
 Dava konusu planlama konusunun bir kamu yatırımı olması tek başına plan değişikliğini gerekli kılmamaktadır. Üst ölçekli plan kararlarına aykırı biçimde onaylanan, bu nedenle iptaline yönelik davalar ve mahkeme kararları bulunan bir planlama sürecinde alanın yapılaşmaya açılması, yapılaşmasını büyük ölçüde tamamlaması üst ölçekli plana aykırılık konusunu ve mahkeme kararlarıyla ortaya konan olumsuzlukları gidermemektedir. Bu aykırılık ve olumsuzluklara rağmen, planlama esasları ve şehircilik ilkelerine aykırı gelişen bu durumu üst ölçek planlarda değişiklik yapılmasını gerektiren bir koşul olarak sunmak planlama ve şehircilik ilke ve esaslarıyla bağdaşmamaktadır." tespitlerine yer verilmiştir.
 
 ## Danıştay 6. D. 2024/5789 E., 2024/7761 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194407600)
 
 Danıştay Altıncı Dairesinin 25/10/2021 tarihli, E:2020/3878, K:2021/11781 sayılı bozma kararına uyularak ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen ... tarih ve E:..., K:... sayılı istinaf isteminin kısmen reddine, kısmen kabulüne yönelik kararın, dava konusu işlemin iptaline ilişkin kısımları yönünden davalı idare, davanın reddine ilişkin kısımları yönünden davacı tarafından, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
 
@@ -214,6 +236,8 @@ Danıştay Altıncı Dairesinin 25/10/2021 tarihli, E:2020/3878, K:2021/11781 sa
 
 ## Danıştay 6. D. 2021/1494 E., 2024/7252 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189064600)
+
 Adana ili, Sarıçam ilçesi, ... Mahallesi,...... ada,... parsel sayılı taşınmazı kapsayan alanda Adana Büyükşehir Belediye Meclisi'nin... tarih ve ... sayılı kararı ile onaylanan 1/5000 ölçekli nazım imar planı değişikliğinin iptali istemiyle açılan davanın reddi yolundaki ... İdare Mahkemesi'nin ... tarih ve E:..., K:... sayılı kararına karşı yapılan istinaf başvurusunun reddine dair ... Bölge İdare Mahkemesi ...İdari Dava Dairesince verilen ... tarih ve E:... K:... sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
 
 …
@@ -221,6 +245,8 @@ Adana ili, Sarıçam ilçesi, ... Mahallesi,...... ada,... parsel sayılı taş�
 Uyuşmazlıkta, her ne kadar davacı taşınmazı dava konusu plan onama sınırı dışında kalmakta ise de nazım imar planı değişikliği bir bütün olarak dava konusu yapıldığından, incelemenin yalnızca davacı taşınmazına yönelik değil, plan değişikliği ile taşınmazlara getirilen fonksiyonlara yönelik olarakta yapılması gerektiği, bu kapsamda yapılan incelemede; dava konusu imar planı değişikliği ile ticaret alanı kullanımı ile birlikte getirilen ''konut alanı'' kullanımının alanda kalıcı nüfus yoğunluğu-nüfus artışı sağladığı ancak alana getirilen nüfusun ihtiyacı olan sosyal ve teknik donatı alanının ayrılmadığı anlaşıldığından, dava konusu imar planı değişikliğinin şehircilik ilkelerine, planlama esaslarına ve imar mevzuatına aykırı olduğu sonucuna ulaşıldığı gerekçesiyle temyize konu ... Bölge İdare Mahkemesi .... İdari Dava Dairesi kararının bozulması gerektiği oyuyla Dairemiz kararına katılmıyorum.
 
 ## Danıştay 6. D. 2020/7742 E., 2024/6332 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180078000)
 
 Denizli İli, Pamukkale İlçesi, ... Mahalesi, ... ada, ... parsel sayılı taşınmazı kapsayan alanda 1/1000 ölçekli uygulama imar planı revizyonu yapılmasına ilişkin ... tarih ve ... sayılı Pamukkale Belediye Meclisi kararının değiştirilerek onaylanmasına dair ... tarih ve ... sayılı Denizli Büyükşehir Belediye Meclisi kararının iptali istemiyle açılan davada, dava konusu işlemin iptali yolundaki ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararına karşı yapılan istinaf başvurusunun gerekçeli olarak reddine dair ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen ... tarih ve E:..., K:... sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
 

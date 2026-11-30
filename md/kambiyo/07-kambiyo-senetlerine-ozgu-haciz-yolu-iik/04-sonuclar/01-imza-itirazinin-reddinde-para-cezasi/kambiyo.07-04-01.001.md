@@ -28,6 +28,8 @@ Bu açıklamalar ışığında somut olay incelendiğinde başvuruya konu olayda
 
 ## Yargıtay HGK 2019/1219 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579508100)
+
 Bu yasal düzenlemeler göstermektedir ki borçlunun kambiyo senedindeki imzaya itirazını ödeme emrinin tebliğinden itibaren 5 gün içinde icra mahkemesine bildirmesi, icra mahkemesinin de bu itirazı İİK'nın 170. maddesi ile atıf yapılan aynı Kanunun 68/a maddesinin 4. fıkrasında yer alan yönteme göre denetlemesi gerekir. Bu inceleme sonucunda imzanın borçlunun eli ürünü olmadığının belirlenmesi hâlinde ise itirazın kabulüne karar verilerek senedi takibe koymada kötü niyeti veya ağır kusuru bulunduğu belirlenen alacaklının senede dayanan takip konusu alacağın yüzde yirmisinden aşağı olmamak üzere tazminata ve alacağın yüzde onu oranında para cezasına mahkûm edilmesi icap eder.
 
 Alacaklının tazminata mahkûm edilebilmesi için imzaya itirazın kabul edilmesi tek başına yeterli değildir. Madde metninden de anlaşılacağı üzere alacaklının “kötüniyetli veya ağır kusurlu” olduğunun da ispat edilmesi gerekir. Örneğin; ciranta tarafından keşideci aleyhine yapılan takipte, ciranta kambiyo senedindeki imzanın keşideciye ait olup olmadığını bilebilecek durumda olmadığından itirazın kabulüne karar veren mahkemenin ciranta aleyhine tazminata karar vermemesi gerekir (Kuru, B.: İcra ve İflas Hukuku El Kitabı, 2. Baskı, Ankara 2013, s. 803).
@@ -37,6 +39,8 @@ Alacaklının tazminata mahkûm edilebilmesi için imzaya itirazın kabul edilme
 SONUÇ: Borçlu vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay HGK 2017/779 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/342519200)
 
 Yerel Mahkemece istemin şikayet niteliğinde olduğu benimsenerek kambiyo senetlerine özgü haciz yoluyla takipte takibin dayanağı olan 24.10.2011 düzenleme, 30.08.2012 vade tarihli, 12.720,00 TL tutarlı bononun lehtarının Kale Madencilik San. ve Tic.
 
@@ -51,6 +55,8 @@ Bilindiği üzere 2004 sayılı İcra ve İflas Kanunu’nun (İİK) 168. maddes
 S O N U Ç : Alacaklı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay HGK 2015/1542 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/115179600)
 
 Dava, kambiyo senetlerine özgü haciz yoluyla yapılan takipte imzaya ve borca itiraza ilişkindir.
 
@@ -67,6 +73,8 @@ S O N U Ç: Davacılar/borçlular vekilinin temyiz itirazlarının kabulü ile, 
 
 ## Yargıtay 12. HD 2025/6766 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186613000)
+
 Kambiyo senetlerine mahsus icra takibinde asıl ve birleşen dosyalarda borçluların; takibe dayanak senetteki imzanın keşideci murislerine ait olmadığı ve böyle bir borcun da bulunmadığı itirazları ile icra mahkemesine başvurdukları, İlk Derece Mahkemesince asıl davada borçluların imzaya ve borca itirazının reddine, şartları oluşmadığından davalının tazminat talebinin reddine ve yine şartları oluşmadığından davacılar aleyhine para cezasına hükmolunmasına yer olmadığına;
 Birleşen 2022/83 Esas ve Birleşen 2022/84 Esas sayılı davalarda ise ayrı ayrı borçluların imzaya ve borca itirazının reddine, şartları oluşmadığından davalının tazminat talebinin reddine ve yine şartları oluşmadığından davacı aleyhine para cezasına hükmolunmasına yer olmadığına karar verildiği, istinaf başvurusunda bulunulması üzerine Bölge Adliye Mahkemesince; davacı borçluların istinaf başvurunun esastan kabulü ile İlk Derece Mahkemesi kararı kaldırılarak asıl dava yönünden; imza itirazının reddi ile borca itirazın kabulüne, anılan takibin davacılar yönünden İİK’nın 170. maddesi gereğince durdurulmasına ve talep olmadığından davalı aleyhine tazminata hükmedilmesine yer olmadığına Birleşen 2022/83 Esas ve Birleşen 2022/84 Esas sayılı dosyalarda ise ayrı ayrı imza itirazının reddine, borca itirazın kabulüne, anılan takibin davacılar yönünden İİK’nın 170. maddesi gereğince durdurulmasına ve yine talep olmadığından davalı aleyhine tazminata hükmedilmesine yer olmadığına karar verildiği, iş bu kararın alacaklı tarafından temyiz edildiği görülmektedir.
 
@@ -78,6 +86,8 @@ Yukarıda izah edilen sebeplerle Alacaklının temyiz isteminin kabulü ile Anta
 
 ## Yargıtay 12. HD 2024/10556 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117017700)
+
 Bonoya dayalı kambiyo senetlerine özgü haciz yolu ile ilamsız takipte borçlunun, sair itiraz ve şikayetleri ile birlikte, alacak miktarının takipteki gibi 2.000.000 TL değil 2 TL olması gerektiğini, tanzim tarihine bakıldığında o dönemdeki iki milyon Türk Lirasından altı sıfır atıldığı takdirde senet değerinin bugünün iki Türk Lirası olması gerektiğini ileri sürerek takibin iptalini talep ettiği, İlk Derece Mahkemesince; davanın reddine, alacağın %20'si oranında inkar tazminatına ve %10 oranında para cezasına davacı aleyhine hükmedilmesine karar verildiği, borçlu tarafından istinaf yoluna başvurulması üzerine, Bölge Adliye Mahkemesince; istinaf başvurusunun kısmen kabulüne, İlk Derece Mahkemesi kararının kaldırılmasına, davanın kısmen kabulüne; takibin 1.999.998 TL asıl alacak ve 694.122,59 TL faiz yönünden durdurulmasına, davalının tazminat talebinin reddine, davacı aleyhine para cezasına hükmedilmesine yer olmadığına, davanın kabul edilen kısmı olan 1.999.998 TL asıl alacağın %20'si oranında hesaplanan 399.999,60 TL tazminatın davalıdan alınarak davacıya ödenmesine, karar verildiği görülmektedir.
 
 …
@@ -85,6 +95,8 @@ Bonoya dayalı kambiyo senetlerine özgü haciz yolu ile ilamsız takipte borçl
 SONUÇ: Alacaklının temyiz itirazlarının kısmen kabulü ile Diyarbakır Bölge Adliye Mahkemesi 6. Hukuk Dairesinin 14.03.2024 tarih ve 2023/94 E.- 2024/836 K. sayılı kararının hüküm bölümünün “I” nolu fıkrasının, tazminata ilişkin “3” numaralı bendinde yazılı “Davanın kabul edilen kısmı olan 1.999.998 TL asıl alacağın %20'si oranında hesaplanan 399.999,60 TL tazminatın davalıdan alınarak davacıya ÖDENMESİNE,” cümlesinin tamamen silinerek karar metninden çıkarılmasına, yerine "Alacaklı aleyhine tazminata hükmedilmesine yer olmadığına" sözcüklerinin yazılmasına, kararın düzeltilmiş bu şekliyle 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesinin göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 370/2. maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 12. HD 2024/3773 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1061624900)
 
 Alacaklı tarafından keşidecinin takip tarihinden önce ölmüş olması nedeniyle mirasçılar hakkında başlatılan bonoya dayalı kambiyo senetlerine mahsus haciz yolu ile ilamsız icra takibinde, borçlu mirasçı ...’ın imzaya ve borca itirazları ile birlikte takip konusu senedin kambiyo vasfında olmadığına dair şikayetini ileri sürerek takibin durdurulmasını ve alacaklı aleyhine en az %20 oranında tazminata ve %10 oranında para cezasına hükmedilmesini talep ettiği, İlk Derece Mahkemesince, alınan bilirkişi raporlarında senetteki imzanın murise ait olduğunun tespit edilmesi nedeniyle istemin reddine ve tazminat ile para cezasına yer olmadığına karar verildiği, kararın muteriz borçlu tarafından istinaf edilmesi üzerine Bölge Adliye Mahkemesince başvurunun esastan reddine hükmedildiği, muteriz borçlunun kararı temyiz etmesi neticesinde Dairemizce, TBK’nın 74. maddesi gereğince Ağır Ceza Mahkemesince verilmiş kesinleşmiş mahkumiyet kararının bağlayıcı olduğuna işaret edilerek, Kocaeli 3.
 Ağır Ceza Mahkemesinin 03.3.2022 tarih ve 2021/235 E. - 2022/70 K. sayılı kararı nazara alınarak karar verilmesi gerektiğinden bahisle İlk Derece Mahkemesi kararının bozulduğu, bozma üzerine İlk Derece Mahkemesince verilen kararla; istemin kısmen kabul kısmen reddi ile, imza itirazının reddine ve muteriz borçlu aleyhine tazminat ve para cezasına hükmedilmesine yer olmadığına, kambiyo vasfına ilişkin şikayetin reddine, borca itirazın ise kabulü ile takibin muteriz borçlu yönünden durdurulmasına ve Ağır Ceza Mahkemesinin mahkumiyet kararı nedeniyle alacaklının kötü niyetli olduğu kanaatiyle asıl alacağın % 20’si oranında kötü niyet tazminatına hükmedilmesine karar verildiği, kararın alacaklı tarafından temyiz edildiği görülmüştür.
@@ -94,6 +106,8 @@ Ağır Ceza Mahkemesinin 03.3.2022 tarih ve 2021/235 E. - 2022/70 K. sayılı ka
 SONUÇ :Alacaklının temyiz itirazlarının kısmen kabulü ile Kocaeli 1. İcra Hukuk Mahkemesinin 21.12.2023 tarih ve 2023/233 E. - 2023/616 K. sayılı kararının hüküm bölümünün 3 numaralı bendinin tazminata ilişkin “ Alacaklı yanın kötü niyeti olduğu ( Kocaeli 3. Ağır Ceza Mahkemesi 2021/235 esas 2021/170 karar sayılı mahkumiyet hükmü) kanaatiyle takip konusu asıl alacağın %20’si oranında kötü niyet tazminatının davalıdan alınarak davacıya verilmesine,” şeklindeki cümlesinin karar metninden tamamen çıkartılmasına, yerine “ alacaklı aleyhine tazminata hükmedilmesine yer olmadığına” ibaresinin yazılmasına, kararın düzeltilmiş bu şekliyle 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesinin göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 370/2. maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 12. HD 2024/1561 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1037595000)
 
 Mahkemece takip konusu çekte keşideci-aval veren konumunda olan borçlunun imza incelemesi hususunda bilirkişiden rapor alınmış, 20.04.2022 tarihli bilirkişi raporunda; "... çek üzerinde bulunan keşideci imzasının ve çekin sol alt kısmındaki avalimdir ... içerikli yazıların sağ tarafında atılı bulunan imzanın ... elinden çıkmadığı (hakiki imzaların model alınması suretiyle adına sahte olarak atıldığı) ..." belirtilmiş ve mahkemece bu bilirkişi raporu esas alınarak takibin durdurulmasına karar verilmiştir.
 
@@ -107,6 +121,8 @@ Antalya 1. İcra Hukuk Mahkemesinin 28.06.2022 tarih ve 2021/486 Esas - 2022/472
 
 ## Yargıtay 12. HD 2023/8758 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/997873500)
+
 Alacaklı tarafından borçlu aleyhine bonoya dayalı olarak kambiyo senetlerine özgü haciz yolu ile takip başlatıldığı, örnek 10 numaralı ödeme emrinin tebliği üzerine borçlu tarafından yasal süre içerisinde icra mahkemesine başvurularak borca ve imzaya itiraz edildiği, bilahare 21.06.2022 tarihli beyan dilekçesi ile de, senedin bedel hanesinde tahrifat yapıldığına ilişkin borca itirazın ileri sürüldüğü, İlk Derece Mahkemesince, imza itirazı istemin reddedildiği, takibin 852.000 TL asıl alacak ve 27.281,58 TL işlemiş faiz yönünden İİK'nın 169/5. maddesi uyarınca durdurulmasına, şartları oluşmadığından davalı aleyhine tazminata hükmedilmesine yer olmadığına karar verildiği, hükmün taraflarca istinaf edilmesi üzerine Bölge Adliye Mahkemesince; borçlunun istinaf başvurusunun esastan reddine, alacaklının istinaf başvurusunun kabulü ile mahkeme kararının kaldırılmasına, davacının imzaya itirazın reddine, takip tedbiren durdurulduğundan İİK'nın 170/3. maddesi uyarınca asıl alacağın %20 oranında inkar tazminatının davacıdan alınarak davalıya verilmesine, davacının asıl alacağın %10'u oranda para cezası ile cezalandırılmasına, usulünce tahrifat iddiasına yönelik açılmış bir dava
 bulunmadığından bu konuda karar verilmesine yer olmadığına karar verildiği görülmüştür.
 
@@ -117,6 +133,8 @@ bulunmadığından bu konuda karar verilmesine yer olmadığına karar verildiğ
 SONUÇ : Borçlunun temyiz itirazlarının kabulü ile Samsun Bölge Adliye Mahkemesi 4. Hukuk Dairesinin 10.11.2022 tarih ve 2022/3022 E. - 2022/3407 K. sayılı kararının yukarıda yazılı nedenlerle, 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 373/2. maddeleri uyarınca BOZULMASINA …
 
 ## Yargıtay 12. HD 2023/5180 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/989087600)
 
 …
 
@@ -134,6 +152,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 5311 Sayılı Kanun ile deği�
 
 ## Yargıtay 12. HD 2023/3301 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/918777200)
+
 Somut uyuşmazlıkta; borçlunun icra mahkemesine başvurusu, senette yer alan borçlu imzasının sahtecilikle oluşturulduğuna dair olduğundan, istemin, bu hâli ile İİK’nın 168. maddesinin 5. fıkrası kapsamında borca itiraz niteliğinde olduğunun kabulü gerekir. Bu suretle, anılan maddede para cezası öngörülmediğinden, İlk Derece Mahkemesince borçlu aleyhine para cezasına hükmedilmesi hatalı olup, anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından İlk Derece Mahkemesi kararının düzeltilerek onanması gerekmiştir.
 
 …
@@ -141,6 +161,8 @@ Somut uyuşmazlıkta; borçlunun icra mahkemesine başvurusu, senette yer alan b
 İstanbul 19. İcra Hukuk Mahkemesinin 07.7.2021 tarih ve 2021/48 E. - 2021/1036 K. sayılı kararının hüküm fıkrasının 2. bendinde yer alan "170/3" ibaresi çıkartılarak yerine "169/a-5" ibaresinin yazılmasına, aynı bendin ikinci fıkrasında yazılı " Asıl alacağın takip tarihindeki Türkiye Cumhuriyet Merkez Bankası'nın efektif satış kuru üzerinden belirlenen Türk Lirası karşılığının %10'u oranında para cezasının davacıdan alınarak hazineye gelir kaydına" kısmının tamamen çıkartılmasına, İlk Derece Mahkemesi kararının 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesi yollamasıyla uygulanması gereken HMK'nın 370/2. maddesi uyarınca bu şekli ile DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 12. HD 2023/3220 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/929482300)
 
 Devralan alacaklı olduğu 500.000 TL ye mahsuben bu işletmeyi devralmıştır. İşbu sözleşmenin gerekleri yerine getirilmediği takdirde aşağıda şartları yazan senet metni takibe konulacaktır.
 Taraflar bu hususu kabul etmiştir.'' ibaresinin yazılı olduğu, senedin şarta bağlı olarak düzenlendiği, kayıtsız şartsız bir ödeme vaadini içermediği ve bu hali ile senedin bono vasfında olmadığı,mahkemece İİK'nın 170/a maddesi gereğince bu husus re'sen gözetilerek takibin iptaline karar verilmesi gerekirken yazılı gerekçe ile sonuca gidilmesi isabetsiz ise de; istinaf yoluna davalı alacaklı tarafından başvurulduğundan takibin durdurulması yönündeki mahkeme kararında yer alan ibarelerin hüküm fıkrasında korunması gerektiği, İİK'nın 170/a maddesinde tazminat öngörülmediğinden davalı alacaklı aleyhine takip konusu alacağın %20'si oranında icra inkar tazminatı ve %10 oranında para cezasına hükmedilmesinin isabetsiz olduğu, ancak anılan bu yanlışlığın giderilmesinin yeniden yargılama yapılmasını gerekli kılmadığı gerekçesiyle alacaklının istinaf başvurusunun esastan reddine, kararın HMK'nın 355 ve 353-1-b-2 maddeleri gereğince kaldırılmasına, davanın kabulü ile takibin borçlu yönünden durdurulmasına, koşulları oluşmadığından davalı alacaklı aleyhine icra inkar tazminatı ve para cezasına hükmedilmesine yer olmadığına karar verilmiştir.
@@ -150,6 +172,8 @@ Taraflar bu hususu kabul etmiştir.'' ibaresinin yazılı olduğu, senedin şart
 Temyiz olunan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 12. HD 2023/1236 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/884461700)
 
 Davacı vekili dava dilekçesinde; senetlerdeki imza ve yazıların borçlunun yetkilisine ait olmadığı, alacaklı ile borçlu arasında herhangi bir bağ olmadığı, 1.250.000,00 Dolar bedelli senet verilmesini gerektirir herhangi bir sebep bulunmadığı, ... Cumhuriyet Başsavcılığına suç duyurusunda bulunulduğu, borçlu şirket yetkilisi ...'ın alacaklı ve alacaklının adamları tarafından darp edildiği, alacaklı aleyhine dava açıldığı, şikayetten vazgeçilmesi için borçlunun yetkilisine baskı yapıldığını ileri sürerek imzaya itiraz ederek takibin iptalini ve lehine tazminat ve para cezası verilmesini talep etmiştir.
 
@@ -165,6 +189,8 @@ Alacaklı tarafından kambiyo senetlerine mahsus haciz yolu ile başlatılan icr
 
 ## Yargıtay 12. HD 2022/13333 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/849227200)
+
 Alacaklı tarafından bonoya dayalı olarak başlatılan kambiyo senetlerine özgü haciz yolu ile icra takibinde, borçlunun icra mahkemesine başvurusunda; bonodaki imzaya itiraz ettiği, İlk Derece Mahkemesince, 26.04.2021 tarihli bilirkişi raporunda imzaların borçlunun eli ürünü olmadığının tespit edildiği gerekçesi ile imzaya itirazın kabulü ile takibin borçlu yönünden durdurulmasına, alacaklı aleyhine tazminat ve para cezasına hükmedildiği, alacaklının bilirkişi raporunun hükme esas alınabilecek nitelik ve yeterliliğe sahip olmadığını ileri sürerek ve sair nedenlerle istinaf yoluna başvurduğu, Bölge Adliye Mahkemesince, fotokopi belgeler üzerinden inceleme yapılması doğru değil ise de bu hususun açıkça istinaf sebebi yapılmadığı gerekçesi ile istinaf nedenlerinin yerinde görülmediği ancak kamu düzeni yönünde yapılan incelemede para cezasının miktarı yönüyle hükümde hata edildiği gerekçesi ile mahkeme kararının kaldırıldığı ve imzaya itirazın kabulü ile takibin borçlu yönünden durdurulmasına ve alacaklı aleyhine tazminat ve para cezasına hükmedildiği, hükmün alacaklı tarafından temyiz edildiği görülmüştür.
 
 Kambiyo senetlerine dayalı olarak başlatılan takiplerde imzaya itiraz, İİK'nun 170. maddesinde düzenlenmiş olup bu maddenin üçüncü fıkrasında, icra mahkemesince imza incelemesinin aynı Kanunun 68/a. maddesinin dördüncü fıkrasına göre yapılması gerektiğine işaret edildiği, İİK'nun 68/a maddesinin dördüncü fıkrasında ise; "İmza tatbikinde Hukuk Usulü Muhakemeleri Kanunu'nun bilirkişiye ait hükümleri ile 309. maddesinin 2., 3. ve 4. fıkraları ve 310, 311 ve 312. maddeleri hükümleri uygulanır." hükmüne yer verilmiştir.
@@ -176,6 +202,8 @@ SONUÇ: Alacaklının temyiz itirazlarının kabulü ile ... Bölge Adliye Mahke
 
 ## Yargıtay 12. HD 2022/5834 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/771120200)
+
 Alacaklı tarafından başlatılan kambiyo senetlerine mahsus haciz yoluyla ilamsız icra takibinde, borçluların takibe konu bonolardaki imzaların şirket yetkilisine ait olmadığından bahisle imzaya itiraz ettikleri,mahkemece, davanın hem şirket hem de avalist yönünden reddi ile şirket aleyhine tazminat ve para cezasına hükmedildiği, borçlular tarafından istinaf kanun yoluna başvurulması üzerine Bölge Adliye Mahkemesi’nce alacaklı tarafından takibe konu 2 adet bono yönünden takipten feragat edildiğinden borçlu şirket aleyhine takibe devam edilen 1.000.000-TL nin %20 si oranında tazminat ve para cezasına hükmedilmesi gerektiğinden bahisle istinaf başvurusunun kısmen kabulü ile ilk derece mahkemesi kararının kaldırılmasına ve davanın reddi ile 1.000.000-TL nin %20 si nispetinde tazminatın davacıdan alınarak davalıya verilmesine, 1.000.000-TL nin %10 u oranında para cezasının davacıdan alınarak hazineye verilmesine karar verildiği görülmektedir.
 
 Somut olayda, Bölge Adliye Mahkemesi’nce takibe konu edilen 3 adet senetten diğer iki senet için takipten feragat edildiğinden bilirkişi incelemesinin sadece 1.000.000,00 TL bedelli senet yönünden yapıldığı için mahkemece davacılar aleyhine 1.000.000,00 TL alacağın %20'si oranında icra inkar tazminatı ve %10'u oranında para cezasına hükmedilmesi gerekirken, infazda tereddüt oluşturacak şekilde takip konusu alacağın %20'si oranında tazminat ve %10'u oranında para cezasına hükmedilmesinin usul ve yasaya aykırı olduğundan istinaf başvurusunun kısmen kabulüne, ilk derece mahkeme kararının kaldırılmasına, davacı ... Ambalaj Sanayi Ticaret A.Ş.yönünden açılan davanın reddine, 1.000.000,00 TL'nin %20'si nispetinde tazminatın davacıdan alınarak davalıya verilmesine, 1000.000,00 TL'nin %10 'u oranında para cezasının davacıdan alınarak hazineye gelir kaydına, davacı ... yönünden davanın reddine karar verilmesi gerektiği belirtilmesine karşın hüküm kısmında davanın reddi ile, 1.000.000,00 TL'nin %20'si nispetinde tazminatın davacıdan alınarak davalıya verilmesine, 1.000.000,00 TL'nin %10 'u oranında para cezasının davacıdan alınarak Hazineye gelir kaydına, karar verildiği anlaşılmaktadır.
@@ -185,6 +213,8 @@ Somut olayda, Bölge Adliye Mahkemesi’nce takibe konu edilen 3 adet senetten d
 SONUÇ: Borçluların temyiz istemlerinin kısmen kabulü ile, ... Bölge Adliye Mahkemesi 21. Hukuk Dairesinin 09/11/2021 tarih ve 2021/1051 E.-2021/2935 K. sayılı kararının hüküm bölümünün ikinci maddesinin 3. bendindeki “DAVACIDAN ”kelimesinin tamamen silinerek karar metninden çıkartılmasına, yerine; "davacı ... Ambalaj San.Tic.A.Ş.’den " cümlesinin yazılmasına, kararın düzeltilmiş bu şekliyle 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesinin göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 370/2. maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 12. HD 2022/4126 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/767447200)
 
 Alacaklı tarafından bonoya dayalı olarak başlatılan kambiyo senetlerine özgü haciz yolu ile icra takibinde borçlu mirasçılarının icra mahkemesine başvurarak bonodaki imzanın murislerine ait olmadığını ileri sürerek takibin iptalini talep ettikleri, mahkemece ...
 Kriminal Polis Laboratuvarı Müdürlüğü'nce düzenlenen rapor esas alınarak imza itirazının kabulüne ve takibin durdurulmasına karar verildiği, alacaklının temyiz yoluna başvurduğu, Dairemizce temyiz talebinin süre aşımından reddine karar verildiği, akabinde karar düzeltme talebinin de reddine karar verildiği, alacaklının Anayasa Mahkemesi’ne bireysel başvuruda bulunması üzerine temyiz isteminin süreden reddine karar verilmesi nedeniyle erişim hakkı ihlal edildiğinden bahisle ihlalin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere ilgili Yargıtay dairesine gönderilmesine karar verildiği, Anayasa Mahkemesinin bahsi geçen kararı üzerine Dairemizce temyiz itirazlarının esası incelenerek onama kararı verildiği, karar düzeltme talebinin incelenmesinde ise kısa kararla gerekçeli kararın çelişkili olması sebebiyle çelişkinin giderilmesi gerektiği gerekçesiyle karar düzeltme talebinin kabulüne karar verildiği, mahkemece bozma ilamına uyularak davacıların imzaya itirazının kabulüne, takibin davacılar yönünden durdurulmasına, alacaklı aleyhine %20 oranında kötü niyet tazminatına, %10 oranında para cezasına karar verildiği, alacaklının temyiz talebinde bulunduğu
@@ -196,6 +226,8 @@ SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yu
 
 ## Yargıtay 12. HD 2021/11377 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/723572600)
+
 Çeke dayalı kambiyo senetlerine mahsus haciz yolu ile takipte örnek 10 numaralı ödeme emri tebliği üzerine borçlunun İİK’nun 168/4. maddesinde öngörülen yasal 5 günlük sürede icra mahkemesine başvurarak, imzaya itiraz ettiği, mahkemece imza itirazının kabulüne davacı yönünden takibin durdurulmasına, asıl alacağın %20’si oranında tazminata ve %10 ‘u oranında para cezasına hükmedildiği, alacaklı tarafın istinaf talebi üzerine Bölge Adliye Mahkemesince istinaf talebinin esastan reddine karar verildiği, kararın alacaklı tarafından temyiz edildiği görülmektedir.
 
 Somut olayda, mahkemece yaptırılan inceleme sonucunda garafoloji ve sahtecilik uzmanı Bilirkişi ...’dan alınan 07.03.2019 tarihli raporda “ …davacı şirkete atfen atılmış keşideci imzası ile çekin miktar bölümlerindeki düzeltmelere ilişkin imzaların mevcut mukayese imzalarına kıyasla davacı şirket yetkilisi ...'in eli ürünü olmadığı” kanaat bildirildiği, alacaklı tarafın talebi üzerine aynı bilirkişiden alınan 09.03.2020 tarihli ek raporda “…çekin ön yüzündeki keşideci imzası ile çekin miktar bölümlerindeki düzeltmelere ilişkin paraf imzaların yukarıda evsafı yazılı üç adet ödenmiş çeklerde davacı şirkete atfen atılmış keşideci imzaları ile aynı el ürünü olduğu ” kanaati bildirildiği , bilirkişi raporunda takip konusu çek üzerindeki imzanın keşideci şirket yetkilisinin eli ürünü olmadığının belirtmesine rağmen ek raporda takip dayanağı çek üzerindeki keşideci imzası ile keşideci şirkete ait olan 3 adet ödenmiş çeklerdeki keşideci imzaları ile aynı el ürünü olduğu, haliyle anılan raporların sonuçları itibariyle çelişkili olduğu ve aralarındaki mübayenet giderilmeden, hangi raporun hükme esas alındığı belirtilmeden sonuca gidilmesinin doğru olmadığı açıktır.
@@ -205,6 +237,8 @@ Somut olayda, mahkemece yaptırılan inceleme sonucunda garafoloji ve sahtecilik
 SONUÇ: Alacaklının temyiz itirazlarının kabulü ile, yukarıda yazılı nedenlerle, 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesinin göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 373/1. maddesi uyarınca, İstanbul Bölge Adliye Mahkemesi 20. Hukuk Dairesi’nin istinaf talebinin esastan reddine ilişkin 14/04/2021 tarih ve 2020/1909 E. - 2021/1247 K. sayılı kararının KALDIRILMASINA ve İstanbul Anadolu 5. İcra Hukuk Mahkemesi'nin 14/07/2020 tarih ve 2018/652 Esas -2020/587 Karar sayılı kararının BOZULMASINA …
 
 ## Yargıtay 12. HD 2021/6295 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/668265000)
 
 Alacaklı tarafından borçlu aleyhine bonoya dayalı olarak kambiyo senetlerine mahsus haciz yolu ile başlatılan icra takibinde; borçlunun örnek (10) numaralı ödeme emrinin tebliği üzerine İİK'nun 168/4. maddesinde öngörülen yasal sürede icra mahkemesine başvurarak imzaya itiraz ettiği, icra mahkemesince imzaya itirazın kabulü ile takibin durdurulmasına ve alacaklının tazminat ile para cezasına mahkum edilmesine karar verildiği, Dairemizce hükme esas alınan raporlarda imzaların borçluya aidiyeti kesin olarak tespit edilemediği ve dolayısıyla alacaklının senedi takibe koymada kötüniyetli veya ağır kusurlu olduğu kesin olarak kanıtlanamadığından, tazminat ve para cezası ile sorumlu tutulması isabetsiz olduğu gerekçesiyle kararın düzeltilerek onandığı görülmektedir.
 

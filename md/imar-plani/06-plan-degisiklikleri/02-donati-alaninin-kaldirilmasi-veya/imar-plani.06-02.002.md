@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2021/286 E., 2023/8108 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1034668800)
+
 İstanbul ili, Sancaktepe ilçesi, … ada, … parsel sayılı taşınmazın bulunduğu alanda yapılan imar planı değişikliğinin iptali ile taşınmazın eski hale getirilmesi istemiyle İstanbul Büyükşehir Belediye Başkanlığına yapılan başvurunun zımnen reddine ilişkin işlemin ve … tarih ve … sayılı İstanbul Büyükşehir Belediye Meclisi kararı ile onaylanan 1/5000 ölçekli nazım imar planı ve 1/1000 ölçekli uygulama imar planı değişikliğinin iptali istenilmiştir.
 
 …
@@ -45,6 +47,8 @@ Bununla birlikte, davacı tarafından İstanbul Büyükşehir Belediye Başkanl�
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin İdare Mahkemesi kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen … tarih ve E:…, K:… sayılı kararının yukarıda yer verilen gerekçe ile ONANMASINA …
 
 ## Danıştay 6. D. 2020/2051 E., 2023/7699 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1022855000)
 
 Denizli ili, ... Mahallesi ... ada, ... parsel ile ... ada ... parsel sayılı taşınmazları kapsayan alanda Denizli Belediye Meclisinin … tarihli, ve … sayılı kararı ile kabul edilen 1/5000 ölçekli nazım ve 1/1000 ölçekli uygulama imar planı değişikliğinin iptali istenilmektedir.
 
@@ -70,6 +74,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin …
 
 ## Danıştay 6. D. 2022/3761 E., 2023/5048 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1001002900)
+
 …
 
 … İli, … İlçesi, … pafta, … parsel ve güneyindeki tescil dışı alan yönünden … Büyükşehir Belediye Meclisinin ... tarihli, ... sayılı kararı ile kabul edilen 1/5000 ölçekli nazım imar planı tadilatının iptali istenilmiştir.
@@ -93,6 +99,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize 
 
 ## Danıştay 6. D. 2021/3497 E., 2023/2965 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/987018500)
+
 Van ili, İpekyolu İlçesi, … Mahallesi, … ada, … parsel (yeni … parsel) sayılı taşınmazın park alanından çıkarılarak resmi kurum alanı olarak belirlenmesine ilişkin … Bakanlığının … tarih ve … sayılı işlemi ile onaylanan Van Merkez ve Çevresi (… Etabı) İlave-Revizyon 1/5000 ölçekli Nazım İmar Planı ile 1/1000 ölçekli Uygulama İmar Planının iptali istenilmiştir.
 
 …
@@ -114,6 +122,8 @@ Bu durumda, dava konusu plan değişikliğinin, … Belediye Başkanlığı ile 
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize konu … İdare Mahkemesinin … tarih ve E:…
 
 ## Danıştay 6. D. 2019/14111 E., 2023/2308 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/992778700)
 
 İstanbul İli, Kartal İlçesi, …, … ada, … parsel sayılı taşınmazın kullanım amacının değiştirilmesine dair 16/08/2011 tarihinde onaylanan 1/5000 ölçekli nazım imar plan değişikliğinin iptali istenilmiştir.
 
@@ -139,6 +149,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin ... İda
 
 ## Danıştay 6. D. 2020/1191 E., 2022/12390 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/899997000)
+
 Davacıların hissedarı oldukları Antalya İli, Alanya İlçesi, … Mahallesi, … ada, … (yeni … ada, … parsel) sayılı taşınmazın “park alanı”ndan çıkartılmasına yönelik 1/5000 ölçekli nazım ve 1/1000 ölçekli uygulama imar planı değişiklikleri yapılması istemiyle yapılan başvurunun reddine ilişkin Kültür ve Turizm Bakanlığının … tarihli, … sayılı işlemi ve aynı Bakanlığın 07/03/2008 tarihli işlemiyle onaylanan taşınmazı kapsayan 1/5000 ölçekli nazım ve 1/1000 ölçekli uygulama imar planlarının iptali istenilmiştir.
 
 …
@@ -163,6 +175,8 @@ Bu durumda, dava konusu imar planları ile sahil şeridinin ilk 50 metrelik kıs
 
 ## Danıştay 6. D. 2020/433 E., 2022/11716 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/896471100)
+
 Dava konusu planların aşağıda açıklanan nedenlerle hukuka aykırı olduğu ileri sürülerek iptali istenilmektedir.
 
 …
@@ -180,6 +194,8 @@ Dava konusu parsellerin … tarih ve … sayılı Özelleştirme Yüksek Kurulu 
 Dava konusu 1/25.000 ve 1/5000 ölçekli nazım imar planları yönünden davanın REDDİNE, 1/1000 ölçekli uygulama imar planı yönünden dava konusu işlemin İPTALİNE …
 
 ## Danıştay 6. D. 2019/12977 E., 2022/11623 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/882342100)
 
 İstanbul ili, Beyoğlu ilçesi, ...Mahallesinde riskli alan ilan edilen bölge için hazırlanan ve Çevre ve Şehircilik Bakanlığınca 06.03.2014 tarihinde onaylanan 1/5000 ölçekli nazım imar planı ve 1/1000 ölçekli uygulama imar planı değişikliğinin, ...sayılı ada yönünden iptali istenilmiştir.
 
@@ -200,6 +216,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin …
 
 ## Danıştay 6. D. 2020/6056 E., 2022/7988 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/849897400)
+
 Samsun ili, Terme ilçesi, … Mahallesi, … ada, … parsel sayılı taşınmazı da kapsayan alanda Samsun Büyükşehir Belediye Meclisinin … tarih ve … sayılı kararıyla kabul edilen 1/5000 ölçekli revizyon nazım imar planı ile bu plana yapılan itirazın reddine ilişkin Samsun Büyükşehir Belediye Meclisinin … tarih ve … sayılı kararının iptali istemiyle açılan davada, dava konusu işlemin iptali yolundaki … İdare Mahkemesince verilen … tarih ve E:
 
 …, K:… sayılı kararına karşı yapılan istinaf başvurusunun reddine dair …Bölge İdare Mahkemesi … İdari Dava Dairesince verilen … tarih ve E:…, K:…sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
@@ -214,6 +232,8 @@ Ancak 1/100.000 ölçekli çevre düzeni planında dava konusu parselin büyük 
 … Bölge İdare Mahkemesi … İdari Dava Dairesince verilen … tarih ve E:…, K:… sayılı karar ve dayandığı gerekçe hukuk ve usule uygun olup bozulmasını gerektirecek bir sebep bulunmadığından, anılan kararın yukarıda yer alan açıklamayla ONANMASINA …
 
 ## Danıştay 6. D. 2020/2577 E., 2022/7047 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/831209000)
 
 Davacı sitenin mülkiyetinde iken 3194 sayılı yasanın 18.madde uyarınca parselasyon işlemi ile "yeşil alan ve park alanı" olarak kullanılmak üzere tescil edilen, İstanbul İli, Üsküdar İlçesi, … Mahallesi, … ada, … parsel sayılı taşınmazın 3.936,58 m2 kısmının yeşil alandan orta öğretim alanına dönüştürülmesine ilişkin 21.07.2007 t.t. 1/5000 ölçekli Ünalan, Örnek, Esatpaşa ve Fetih Mahalleleri Revizyon Nazım İmar Planı ile 13.02.2008 t.t.
 

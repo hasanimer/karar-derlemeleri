@@ -40,6 +40,8 @@ Davacının başvurusunun reddine ilişkin 30/04/2018 günlü işlemin İPTALİN
 
 ## Danıştay 8. D. 2023/1283 E., 2025/9736 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200748600)
+
 Konya ili, Karapınar ilçesi sınırları içerisinde bulunan Sicil:... sayılı IV. grup maden sahasında maden arama ve işletme ruhsatına sahip olan davacı şirket tarafından, Maden Kanunu'nun 7. maddesine göre alınması gerekli olan izinlerin sunulmadığından bahisle aynı Kanun'un Geçici 22. maddesi ve 24/11. maddesi uyarınca 381.807,00-TL tutarında idari para cezası uygulanmasına ilişkin Maden ve Petrol İşleri Genel Müdürlüğü'nün ... tarih ve ... sayılı işleminin iptali istenilmiştir.
 
 …
@@ -65,6 +67,8 @@ b) Dava konusu işlemin, Maden Kanunu'nun Geçici 22. maddesi gereği 2015 yıl�
 
 ## Danıştay 8. D. 2021/6133 E., 2025/6113 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183157600)
+
 Davacı şirket tarafından, Adana İli, Ceyhan İlçesi sınırları içerisinde S:... sayılı ruhsatlı sahada bulunan maden ocağına ait ruhsatının iptaline ve 139.740,00 TL idari para cezası verilmesine ilişkin ... gün ve ... sayılı işleminin iptali istenilmiştir.
 
 …
@@ -86,6 +90,8 @@ Olayda, ... tarih ve ... sayılı görevlendirme Oluru kapsamında 12-15/10/2018
 b) Dava konusu işlemin, Maden Kanunu'nun 10. maddesinin 4. fıkrası maddesi uyarınca ...- TL idari para cezası verilmesine ilişkin kısmı yönünden BOZULMASINA …
 
 ## Danıştay 6. D. 2025/1658 E., 2025/3970 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191590100)
 
 İstanbul ili, Fatih ilçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmaz üzerinde bulunan otelin bitişiğindeki tescil dışı alana ruhsatsız olarak yapıldığı tespit edilen 432,59 m² büyüklüğündeki yapı için 3194 sayılı İmar Kanunu'nun 42. maddesinin 2. fıkrasının (a) ve (ç) bentleri uyarınca toplam 56.221.542,03-TL idari para cezası verilmesine ilişkin... tarih ve ... sayılı İstanbul Büyükşehir Belediye Encümeni kararının iptali istenilmiştir.
 
@@ -113,6 +119,8 @@ Yukarıda özetlenen gerekçeyle davanın reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 8. D. 2021/6481 E., 2025/3908 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163283900)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; S:... sayılı ruhsat sahası ile ilgili olarak Y:..., Y:... temsili koordinatlarda açılmış olan ocakların orman izinleri dışında kaldığından 3213 sayılı Maden Kanunu'nun 7'nci maddesinin ihlal edildiğinden bahisle yeniden değerleme oranında artış yapılarak davacıya 46.579,00-TL idari para cezası verilmesine ilişkin kısım açısından, …
@@ -126,6 +134,8 @@ S:200703584 sayılı ruhsat sahasının krom işletme izni için Genel Müdürl�
 b) Dava konusu işlemin, 3213 sayılı Maden Kanunu'nun 29/4. maddesinin ihlal edildiğinden bahisle davacıya verilen toplam ...-TL idari para cezasının (2013-2014-2015-2016-2017) yılları için idari para cezası verilmesine ilişkin kısmının ONANMASINA …
 
 ## Danıştay 13. D. 2021/296 E., 2025/1750 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1176515900)
 
 Davacı adına Ankara Vergi Dairesi Başkanlığınca düzenlenen ... tarih ve ... ana takip dosya numaralı ve 537.932,75-TL tutarındaki ödeme emrinin iptali istenilmiştir.
 
@@ -151,6 +161,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin İdare Mahkemesi kara
 
 ## Danıştay 13. D. 2021/2722 E., 2025/492 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1144257200)
+
 …
 
 ...
@@ -166,6 +178,8 @@ Davanın reddine ilişkin İdare Mahkemesi kararına yönelik olarak yapılan is
 
 ## Danıştay 13. D. 2022/2363 E., 2024/5855 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195425200)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; davacı şirkete ait tesiste 27/09/2012 tarihinde yapılan denetimde alınan numunelerin akredite olan ODTÜ PAL Petrol Araştırma Merkezi'ne gönderildiği, ODTÜ PAL tarafından hazırlanan raporda söz konusu LPG numunelerinin koku özelliği itibarıyla standartlara uygun olunmadığının tespit edilmesi üzerine idari para cezasının uygulandığı …
@@ -179,6 +193,8 @@ Bakılan davada, davacı şirkete ait numunelerin koku özelliği itibarıyla st
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin İdare Mahkemesi kararına yönelik istinaf başvurusunun reddi yolundaki ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı temyize konu kararında, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde sayılan bozma nedenlerinden hiçbirisi bulunmadığından, anılan kararın ONANMASINA …
 
 ## Danıştay 13. D. 2019/3212 E., 2024/5377 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1142397800)
 
 …
 
@@ -197,6 +213,8 @@ Davalı idare tarafından, savunma ve istinaf başvurusuna cevap dilekçelerinde
 Davanın reddine ilişkin İdare Mahkemesi kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi...İdari Dava Dairesinin ...tarih ve E:..., K:... sayılı kararında, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde sayılan bozma nedenlerinden hiçbirisi bulunmadığından, anılan kararın yukarıda belirtilen GEREKÇEYLE ONANMASINA …
 
 ## Danıştay 13. D. 2021/1670 E., 2024/5354 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192187200)
 
 …
 

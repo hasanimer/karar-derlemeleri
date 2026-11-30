@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 4. D. 2023/7280 E., 2024/1180 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1060331200)
+
 Davalı idare tarafından; öncelikle dava konusu taşınmazın kıyı kenar çizgisi içerisinde kalması nedeniyle adli yargıda tapusunun terkinine karar verilerek, kamuya terk edildiği, ayrıca taşınmazın tescilli yapı karşısında bulunması nedeniyle yapılacak değişikliklerde izin gerektiği, söz konusu taşınmazda yapılan değişiklikler nedeniyle 3194 sayılı Kanun gereğince para cezası ve yıkım kararı verildiği, taşınmazın kentsel sit alanında kalması nedeniyle uyuşmazlığın 2863 sayılı Kanunu ilgilendirdiği, 2863 sayılı Kanunun 61. maddesine göre de belediyelerin Koruma Yüksek Kurulu ve Koruma Bölge Kurulu kararlarına uyma zorunluluğunun bulunduğu, kentsel sit alanında kalan ve yürürlükteki koruma amaçlı imar planında konut alanı olarak gösterilen taşınmaza ticaret işleviyle işletme ruhsatı verilmesinde ve taşınmazın karşısındaki tescilli yapıya rağmen kurulun izni alınmadan inşa edilmesinde 2863 sayılı Kanuna muhalefet bulunması nedeniyle Koruma Kurulu tarafından talep edilmesi üzerine dava konusu işlemin tesis edildiği, ayrıca taşınmaz hakkında yapı kayıt belgesi düzenlenmiş ise de bu durumun taşınmazdaki aykırılığı ortadan kaldırmadığı iddia edilerek, temyize konu kararın bozulması
 gerektiği ileri sürülmüştür.
 
@@ -36,6 +38,8 @@ Temyize konu … Bölge İdare Mahkemesi … İdare Dava Dairesinin …tarih ve 
 
 ## Danıştay 4. D. 2023/11911 E., 2024/987 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1053938600)
+
 …
 
 ... İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararda; yaptırılan keşif sonucu düzenlenen bilirkişi raporu ile dosyada bulunan bilgi ve belgelerin birlikte değerlendirilmesinden, davacı şirketin mülkiyetinde olan İstanbul ili, Beykoz ilçesi, … Mahallesi, … Sokak, … pafta, … ada, … parsel üzerinden bulunan 13 kapı sayılı taşınmazın, Gayrimenkul Eski Eserler ve Anıtlar Yüksek Kurulu tarafından … tarih … sayılı kararı ile ilan edilen Boğaziçi Doğal ve Tarihi Sit Alanında, … tarih ve … sayılı kararı ile sınırları belirlenen ve 1/5000 ölçekli Koruma Amaçlı Nazım İmar Planı ve1/1000 ölçekli Koruma Amaçlı Uygulama İmar Planı uygun bulunan öngörünüm bölgesinde kaldığı, taşınmazın üzerinde bulunan yapı için 12/08/1957 tarihli İstanbul …
@@ -49,6 +53,8 @@ Belediyesinin yapı muayene raporuna bağlı olarak kullanma izni verilen kısı
 Temyize konu … Bölge İdare Mahkemesi ... İdare Dava Dairesinin … tarih ve E:… K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 4. D. 2023/12362 E., 2024/802 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1058595500)
 
 Davalı idare tarafından; temyize konu bölge idare mahkemesi kararının bozulması gerektiği, temyize konu karara dayanak yapılan, Aydın Kültür Varlıklarını Koruma Bölge Kurulunca … günü alınan … sayılı kararın, ... İdare Mahkemesinin … tarihli ve E:…, K:… sayılı Kararı gereği tesis edildiği, belirtilen kararın ve Aydın Kültür Varlıklarını Koruma Bölge Kurulu'nun … tarihli, … sayılı kararının, Mahkeme kararının uygulanması mahiyetinde olduğu, sondaj kararının aynı site ilişkin oluşturulan iki farklı Mahkeme kararının yeniden değerlendirilmesine dayanak oluşturabilecek potansiyel sit varlığının tespiti ile ilgili somut veriye ulaşmak amacıyla alındığı ileri sürülmektedir.
 
@@ -68,6 +74,8 @@ Temyize konu … Bölge İdare Mahkemesi ... İdare Dava Dairesinin … tarih ve
 
 ## Danıştay 4. D. 2023/11939 E., 2024/801 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1056042200)
+
 Dava konusu işlemler bakımından iptal ve istinaf kararlarının hukuki dayanağının bulunmadığı, Koruma Bölge Kurulunun … tarihli, … sayılı Kararında;
 “...söz konusu alanda kültür varlığı bulunup bulunmadığının tespitine yönelik ilgili Müze Müdürlüğü denetiminde arkeolojik sondaj kazısı yapılarak, sondaj sonuçlarına ilişkin hazırlanacak teknik rapor ve fotoğrafların Kurulumuza iletilmesine...” şeklinde karar alındığı ve karar gereği yapılan sondaj sonuçlarının Milet Müze Müdürlüğü tarafından iletilmesi sonrasında 26/10/2022 tarih ve 14345 sayılı kararında "...Milet Müze Müdürlüğü uzmanlarınca yapılmış olan arkeolojik sondaj sonucunun Kurulumuz üyelerince yerinde incelenerek değerlendirilmesine, konuya ilişkin Kurulca nihai bir karar alınıncaya kadar taşınmazda herhangi bir uygulamaya gidilmemesine ve sondaj kazı alanlarında gerekli güvenlik tedbirlerinin alınması gerektiği..." şeklinde karar alındığı, Kurul üyelerince yerinde yapılan yerinde inceleme sonrasında … tarih ve … sayılı Kararda "Millet Müze Müdürlüğü uzmanlarınca arkeolojik sondaj çalışması yapılan alandaki sondaj çukurlarının bir bölümünde açığa çıkarılan mimari dokunun 2863 sayılı kanun kapsamında korunması gerekli taşınmaz kültür varlığı olduğu anlaşıldığından, Kültür Varlığı yayılımı gösteren alanın 2863 sayılı Kanunun 7'nci maddesi ile 13.03.2012 tarihli ve 28232
 sayılı Resmi Gazete 'de yayımlanarak yürürlüğe giren “Korunması Gerekli Taşınmaz Kültür Varlıklarının ve Sitlerin Tespit ve Tescili Hakkındaki Yönetmelik gereğince I. ve III.
@@ -86,9 +94,13 @@ Temyize konu … Bölge İdare Mahkemesi ... İdare Dava Dairesinin … tarih ve
 
 ## Danıştay 4. D. 2024/147 E., 2024/396 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1058599600)
+
 Dava dosyasının incelenmesinden; davanın İstanbul ili, … ilçesi, … mahallesi, … pafta, … ada, … parsel sayılı taşınmazda bulunan binaya ilişkin "İzin alınmadan 4. normal kat üzerinde ruhsatsız ilave çekme kat yapıldığından bahisle ilgililer hakkında suç duyurusunda bulunulması ve izinsiz yapının KUDEB denetiminde kaldırılması"na ilişkin İstanbul II Numaralı Kültür Varlıklarını Koruma Bölge Kurulu'nun … tarih ve … sayılı işleminin iptali istemiyle açıldığı, iptali istenen işlemin 2577 sayılı Kanunun 46. maddesinde tahdidi olarak sayılan temyize açık uyuşmazlıklar arasında yer almadığı anlaşılmıştır.
 
 ## Danıştay 6. D. 2023/710 E., 2023/8431 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1045876100)
 
 Uyuşmazlığa konu taşınmazın kültür varlığı olduğu, yakın zamanda tescil edileceği, Diyarbakır Kültür ve Tabiat Varlıklarını Koruma Bölge Kurulunun tescil kararının beklenmesi gerektiği, Sur olayları nedeniyle yapılar yıkılıncaya kadar ikamet edildiği, davacıya taşınmaz üzerinde yapı inşa edilmesine dair belge imzalatılmasına rağmen, bu hususta idarece hiçbir işlem yapılmadığı, taşınmazı kullanmaya devam edebilseydi kiraya vererek elde edebileceği kira bedelinden mahrum kaldığından kamulaştırma tarihi olan 21/03/2016 tarihi ile dava tarihi arasındaki süreye ilişkin emsal kira bedelinin ödenmesi gerektiği, mülkiyet hakkının ihlal edildiği, somut olayda kamu yararının ve kamulaştırmanın gerekçesinin bulunmadığı, dava konusu işlemin iptaline ve maddi zararın kabulüne karar verilmesi gerektiği ileri sürülmektedir.
 
@@ -100,6 +112,8 @@ yapılan başvuru üzerine dava konusu Bakanlar Kurulu kararının alındığı;
 
 ## Danıştay 6. D. 2022/8126 E., 2023/8429 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043559600)
+
 Taşınmazın bulunduğu yerde yapılacak konut talebinden bulunan ve davalı idare ile bu konuda anlaşarak konut sözleşmesi imzalayan ve konutun kendisine teslim edilmesini beklerken davalı idarece yerinde yeni konut ya da işyeri yapılmayacağı, hak sahibi olduğu konuta dair Gayrimenkul Satış Sözleşmesinin hazırlandığı, ancak uzlaşma sağlanmadığının tespit edildiği belirtilerek uzlaşma görüşmelerinin sonlandırıldığı, ... İdare Mahkemesinin … tarih … Esas, … Karar sayılı kararıyla Diyarbakır Çevre ve Şehircilik İl Müdürlüğü … tarih ve … sayılı işleminin iptaline karar verildiği, anılan iptal kararının gereğini yerine getirmeyen davalı idare tarafından 07/09/2022 tarihinde ... Asliye Hukuk Mahkemesinde bedel tespiti ve tescili davası açıldığı, yargı kararının hüküm ve sonuçlarını etkisiz bırakmaya yönelik olarak dava konusu kamulaştırma işleminin tesis edildiği, mülkiyet hakkının ihlal edildiği, somut olayda kamu yararının ve kamulaştırmanın gerekçesinin bulunmadığı, dava konusu işlemin iptaline karar verilmesi gerektiği ileri sürülmektedir.
 
 …
@@ -109,6 +123,8 @@ Dava konusu acele kamulaştırma kararının 25/03/2016 tarihli Resmi Gazete'de 
 İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla iptaline karar verildiği hususları dikkate alındığında, bu aşamada somut olayda acelelik şartlarının bulunmadığı, dava konusu acele kamulaştırma kararının uyuşmazlığa konu parsel yönünden iptaline karar verilmesi gerektiği gerektiği düşünülmektedir.
 
 ## Danıştay 6. D. 2023/5180 E., 2023/7625 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044820600)
 
 Şanlıurfa İli, Halfeti İlçesi, ... Mahallesi,... ada, ... parsel sayılı taşınmaz üzerinde bulunan yapının (turistik konaklama tesisi/otel), kentsel sit alanında Kültür ve Tabiat Varlıkları Bölge Kurulunun görüş ve onayı alınmadan ve yapı ruhsatı ve eki mimari projeye aykırı olarak yapıldığından bahisle, 3194 sayılı İmar Kanununun 32. maddesi uyarınca yıktırılmasına ilişkin ... gün ve ... sayılı Halfeti Belediyesi Encümeni Kararı ile aynı Kanunun 42. maddesi uyarınca 814.336,71 TL imar para cezası verilmesine ilişkin ... tarihli, ... sayılı Halfeti Belediyesi Encümeni Kararının iptali istemiyle açılan davanın, dava konusu işlemlerden yıkım kararı yönünden reddi, idari para cezası yönünden ise, söz konusu işlemin kısmen iptali, davanın kısmen reddi yolunda ... İdare Mahkemesince verilen ... tarihli, E:..., K:.. sayılı karara karşı taraflarca yapılan istinaf başvurusunun yıkım kararı yönünden reddi, idari para cezası açısından davanın reddine ilişkin kısmı yönünden ise kısmen kabulü ile kararın bu kısmının kaldırılması ve anılan işlemin bu kısım yönünden de iptali yolunda (para cezasının iptale ilişkin kısmı için istinaf yoluna başvurulmamıştır.) ... Bölge İdare Mahkemesi ...
 İdari Dava Dairesince verilen ... tarihli, E:... K:... sayılı kararın, yıkım kararı yönünden istinaf başvurusunun reddine ilişkin kısmının davacı tarafından, idari para cezasının iptaline ilişkin kısmı yönünden ise davalı idare tarafından usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
@@ -126,6 +142,8 @@ Bu durumda, temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesince 
 
 ## Danıştay 6. D. 2022/4813 E., 2023/7129 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1022859800)
+
 Temyize konu kararda; koruma kurulunca kayıp eserlere yönelik ihya kararı alınırken, ihya edilecek yapıların ihyaları ve rekonstrüksiyonlarının sağlam verilere dayalı koruma mevzuatı ile evrensel koruma ilkeleri ve yüksek kurul ilke kararları doğrultusunda bilimsel verilere dayalı olarak onaylanan projelere göre yapılabileceği, kayıp kültür varlıklarının koruma bölge kurulu kararı doğrultusunda ihya kararının gerçekleştirilebilmesi için taşınmaz üzerinde yer alan eski eserlere ilişkin ilgili kurum ve kuruluş arşivlerinden her türlü görsel ve yazılı bilgi ve belgenin toplanması, değerlendirilmesi gerektiği, sürecin öncelikle Koruma Kurulu tarafından ihya edilecek korunması gerekli kültür varlığına ilişkin gerekli inceleme ve araştırmayı yaptıktan sonra ihyaya karar vermesi ve bu kararın imar planında işlenmesi suretiyle gerçekleştirilmesi gerektiği, uyuşmazlıkta belediye tarafından koruma kurulu tarafından herhangi bir inceleme yapılmadan ihyaya karar verilerek imar planına işlenmesinde hukuka uyarlık bulunmadığı sonucuna varılarak dava konusu işlemin iptaline karar verilmiştir.
 
 …
@@ -138,6 +156,8 @@ Camiinin plana işlenerek özgün kullanımına uygun bir şekilde değerlendiri
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize konu ... İdare Mahkemesinin … tarih ve E:…
 
 ## Danıştay 6. D. 2023/1603 E., 2023/5354 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998484800)
 
 …
 
@@ -154,6 +174,8 @@ Göreme Belediye Başkanlığı tarafından; … tarih ve … sıra numarası il
 Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kısmen reddi; istinaf başvurusunun kısmen kabulü ile yargılama giderlerine ilişkin kısmına ilişkin yeniden hüküm kurulması yolundaki temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2022/7438 E., 2023/4851 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/997450400)
 
 Dava konusu taşınmazlarının bulunduğu alanın I. ve III. derece arkeolojik sit alanı olarak tescil edilmesine ilişkin işlem ile bu işleme yapılan itirazın reddedilmesine ilişkin işlemin, ilgili mevzuat hükümlerine ve bilimsel esaslara uygun olduğu, arkeolojik sitin derecesi ve sınırları itibarıyla herhangi bir aykırılık bulunmadığı gerekçesiyle davanın reddi yolunda verilen İdare Mahkemesi kararının, Danıştay Altıncı Dairesinin12/12/2019 tarih ve E:2019/7975, K:2019/14108 sayılı kararıyla; jeoloji mühendisi, arkeolog ve harita-kadastro mühendisi olmak üzere, alanın özelliğine göre konusunda uzman bilirkişilerden yeni bir bilirkişi heyeti oluşturularak mahallinde yeniden inceleme yaptırılması ve davacı tarafından Pamukkale Üniversitesi Mühendislik Fakültesi … Mühendisliği Bölümü Öğretim Üyesi Doç.
 
@@ -177,5 +199,7 @@ Mühendisliği Bölümü Öğretim Üyesi Doç. Dr. … tarafından 04/02/2014 t
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin temyize konu … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararının; Aydın Kültür Varlıklarını Koruma Bölge Kurulunun … tarih ve … sayılı kararının, davacının maliki olduğu taşınmazlardan Denizli İli, Merkezefendi İlçesi, …Mahallesi …Mevkii, … pafta, … ve … parsel sayılı taşınmazların I. derece arkeolojik sit alanı olarak tescil edilmesine ilişkin kısmı ile anılan karara yapılan itirazın reddedilmesine ilişkin Aydın Kültür Varlıklarını Koruma Bölge Kurulunun … tarih ve … sayılı kararının anılan parsellere ilişkin kısmının ONANMASINA; Aydın Kültür Varlıklarını Koruma Bölge Kurulunun … tarih ve … sayılı kararının …
 
 ## Danıştay 6. D. 2021/2314 E., 2023/4147 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/976886100)
 
 Bakılan davanın, … İli, … İlçesi, … Mahallesi, … ada, … parsel numarasında kayıtlı taşınmazın, 2863 sayılı Yasa girebilecek özellikler gösterdiğinden bahisle yıkımının uygun olmadığına, tescil evraklarının hazırlanarak Kurula sunulmasına ilişkin Edirne Kültür Varlıklarını Koruma Bölge Kurulunun ... tarihli, ... sayılı kararıyla, aynı Kurulun, taşınmazın, 2. grup korunması gerekli taşınmaz kültür varlığı olarak tesciline ilişkin … tarihli, … sayılı kararının ve davacı vekili tarafından bu kararlara karşı 12.06.2018 tarihinde yapılan itirazın, söz konusu Kurul kararlarının yargıya intikal etmiş olması sebebiyle, Yüksek Kurul gündemine alınamayacağına ilişkin … tarihli, E…. sayılı Kültür ve Turizm Bakanlığı Kültür Varlıkları ve Müzeler Genel Müdürlüğü işleminin iptali istemiyle açıldığı anlaşıldığından, bu uyuşmazlıkla ilgili bölge idare mahkemesi idari dava dairesince yapılan istinaf incelemesi neticesinde verilen kararın temyiz edilmesi, yukarıda anılan Kanun hükümleri kapsamında mümkün değildir.

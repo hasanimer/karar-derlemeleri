@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay İdare Dava Daireleri Kurulu 2022/3195 E., 2023/221 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/970645900)
+
 Ankara ili, Şereflikoçhisar ilçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmaza ilişkin Özelleştirme İdaresi Başkanlığı tarafından hazırlanan ve ... tarih ve ... sayılı Cumhurbaşkanı kararı ile onaylanan 1/5000 ölçekli nazım imar planı ile 1/1.000 ölçekli uygulama imar planı değişikliğinin iptali istenilmiştir.
 
 …
@@ -45,6 +47,8 @@ Daire kararının, diğer hususlara ilişkin kısmının yukarıda belirtilen ge
 
 ## Danıştay 6. D. 2020/4112 E., 2022/12215 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/889362800)
+
 İzmir Büyükşehir Belediye Meclisinin … tarih ve … sayılı kararı ile kabul edilen 1/5.000 ölçekli Yeni Kent Merkezi Nazım İmar Planının plan notlarında yer alan ''Turizm+Ticaret+Kültür'' tanımının yeniden düzenlenmesine ilişkin plan notu değişikliğinin iptali istenilmiştir.
 
 …
@@ -67,6 +71,8 @@ Dava konusu işlemin iptali yolundaki Mahkeme kararına yönelik olarak yapılan
 
 ## Danıştay 6. D. 2020/5067 E., 2022/12045 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919692400)
+
 Toplu Konut İdaresi Başkanlığı'nın … tarih ve … sayılı işlemi ile onaylanan Ankara ili, Çankaya ilçesi, … Mahallesi Gecekondu Önleme Bölgesine ilişkin 1/25000 ve 1/5000 ölçekli nazım imar planlarının ve 1/1000 ölçekli uygulama imar planının iptali istemiyle açılan davanın reddi yolundaki ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararına karşı yapılan istinaf başvurusunun reddine dair … Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen … tarih ve E:…, K:… sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
 
 …
@@ -78,6 +84,8 @@ Toplu Konut İdaresi Başkanlığı'nın … tarih ve … sayılı işlemi ile o
 … Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen … tarih ve E:…, K:… sayılı karar ve dayandığı gerekçe hukuk ve usule uygun olup bozulmasını gerektirecek bir sebep bulunmadığından, anılan kararın ONANMASINA …
 
 ## Danıştay 6. D. 2021/10597 E., 2022/12041 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887353700)
 
 İstanbul ili, Kadıköy ilçesi, ... (... ) Mahallesi, ... pafta, ... ada, ... sayılı parsele yönelik olarak İmar Kanununun 9. maddesi uyarınca Çevre ve Şehircilik Bakanlığınca 13/12/2016 tarihinde onaylanan ve plan notlarına ilişkin olarak yapılan 1/1000 ölçekli uygulama imar planı değişikliğinin iptali istenilmiştir.
 
@@ -101,6 +109,8 @@ Davanın yukarıda özetlenen gerekçeyle kısmen iptal kısmen reddine ilişkin
 
 ## Danıştay 6. D. 2021/3985 E., 2022/11805 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885291300)
+
 İzmir İli, Urla İlçesi, …Mahallesi, … Mevkii, …ve …parsel sayılı taşınmazlara yönelik İzmir Büyükşehir Belediye Meclisinin … tarihli, … sayılı kararıyla onaylanan 1/25.000 ölçekli çevre düzeni planı değişikliğinin iptali istenilmiştir.
 
 …
@@ -123,6 +133,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2019/21017 E., 2022/10706 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/873724000)
+
 Davacı tarafından ... sitenin ortasında yer alan dava konusu taşınmazın, sitenin kurulduğu tarihten bu yana, site kat malikleri ile yine kat maliklerince kurulan … Derneği tarafından özenle yeşillendirildiği, yöreye özgü yüzlerce endemik bitki ve ağaçların bu alana dikildiği, hepsinin tek tek belgelendirildiği, toplam 800 adet ağacın, söz konusu bölgeyi ormana çevirdiği ve yöre sakinlerinin oksijen kaynağı haline geldiği, plan değişikliği ile yeşil alanın yok edilerek yapı yoğunluğunun arttırıldığı, plan değişikliklerinin Mekansal Planlar Yapım Yönetmeliğine, şehircilik ve planlama ilkelerine aykırı olduğu ileri sürülerek dava konusu işlemin iptali istenilmiştir.
 
 …
@@ -138,6 +150,8 @@ Tatil Sitesinin yapılı çevresiyle olan taşıt yolu bağlantılarında sürek
 1\. 2577 sayılı İdari Yargılama Usulü Kanununun "İvedi yargılama usulü" başlıklı 20/A maddesi kapsamında kalan DAVANIN REDDİNE …
 
 ## Danıştay 6. D. 2022/4574 E., 2022/10332 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/922390800)
 
 İstanbul İli, Silivri İlçesi, … Mahallesi, … ada, … ve … parsel sayılı taşınmazlara yönelik İstanbul Büyükşehir Belediye Meclisinin … tarih ve … sayılı kararı ile kabul edilerek, 10.12.2012 tarihinde onaylanan 1/5000 ölçekli Silivri Merkez Sahil Bölgesine Nazım İmar Planının iptali istenilmektedir.
 
@@ -162,6 +176,8 @@ Yukarıda belirtilen gerekçeyle uyuşmazlığa konu … parsel sayılı taşın
 
 ## Danıştay 6. D. 2019/17040 E., 2022/9940 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/867095200)
+
 Balıkesir ili, Ayvalık ilçesi, … Beldesi, … pafta, … parsel sayılı taşınmazla ilgili olarak belediye meclisinin 06/12/2012 tarihli, 2012/60 sayılı kararıyla kabul edilen 1/1000 ölçekli uygulama imar planı değişikliğinin, … Bakanlığı Mekansal Planlama Genel Müdürlüğünün … tarihli, … sayılı yazısı ile bildirilen olumsuz görüşü nedeniyle iptaline ilişkin … tarihli, … sayılı belediye meclisi kararının iptali istenilmiştir.
 
 …
@@ -182,6 +198,8 @@ Bu durumda davalı idare savunmasında yer verilen " Plan Yapımına Ait Esaslar
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin …
 
 ## Danıştay 6. D. 2020/8130 E., 2022/8578 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/872827500)
 
 Mekansal Planlar Yapım Yönetmeliğinde ve üst ölçekli plan kararlarında bulunmayan “U” koşulunun getirildiği, “U” koşulunun imar uygulaması görmüş dava konusu parseli de kapsadığı ve plan notlarında “U” koşulunun “Kamu Adına Ayrılan Alanların Kamu Adına Terk İşlemi Yapılmadan Uygulamaya Geçilemez” şeklinde tanımlanarak bedelsiz terk işlemine zorlandığı, geçmiş dönemde max. terk oranı olan %35 oranında terk yapıldığı, 18. madde uygulaması sonucu oluşan parsellerden tekrar terk yapılamayacağı, ayrıca dava konusu parselin “ticaret” kullanımında olduğu, çevredeki plan kararlarının “konut+ticaret” olarak düzenlendiği, bu durumun eşitsizlik yarattığı, bu nedenlerle dava konusu planın hukuka aykırı olduğu ileri sürülerek iptali istenilmektedir.
 

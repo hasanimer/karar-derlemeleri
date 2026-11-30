@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 20. HD 2024/772 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1041515300)
+
 Davacı vekili dava dilekçesinde özetle; müvekkil banka ile davalı ... Sanayi ve Ticaret Limited Şirketi arasında 10.04.2018 tarihinde Genel Kredi Sözleşmesi imzalandığını, imzalanan sözleşmeye davalı ...'nin müteselsil kefaleti ile krediler açıldığını ve kullandırıldığını, çek karnesi teslim edildiği, davalının borçlarının ödenmemesi üzerine hesapların kat edilerek Beşiktaş 1.Noterliğinin 25.01.2019 tarihli, 4886 yevmiye nolu ihtarnamesi ile ihtar edildiğini ancak borcun ödenmediğini, ihtarnameye rağmen borçların ödenmemesi üzerine İzmir 9.
 
 …
@@ -39,9 +41,13 @@ Nolu çek kredisi için 1.600,00 TL Asıl alacak, 161,14 TL İşlemiş Faiz, 8,0
 
 ## Ankara BAM 23. HD 2024/632 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018347300)
+
 Toplanan delillere göre, davacının imzalamış olduğu teklifname ve salon kiralaması başlıklı belgeye göre belirtilen tarihlerde fuara katılımı kabul ettiği ve davalıya da belgelerde yazılan ödemelerden 185.000 TL'yi daha sonra ödeyip, bakiye bedel için ... Şubesine ait 07/12/2020 tarihli, 8031228 seri nolu 434.500,00 TL'lik çeki verdiği, COVİD 19 salgını nedeniyle davacının sözleşmeden dönme hakkını haklı olarak kullandığı, bu durumda da davacının fuar katılım belgesinden dolayı herhangi bir borcunun bulunmadığı, bu durumda da davacının ödediği parayı faizi ile isteyebileceği, verdiği çekin de iptali ile kendisine iadesini isteyebileceği" gerekçesiyle, davanın kabulüne, davalının organize edeceği EİF 2020 Uluslararası Enerji Kongresi ve Fuar ile ilgili organizasyon nedeniyle davacının davalıya borçlu olmadığının tespitine, bedelsiz olduğu belirlenen ... Şubesine ait 07.12.2020 tarihli, 8031228 seri nolu 434.500,00 TL'lik çekin iptaline, davacıya iadesine, yapılan ödeme olan 185.000,00 TL'nin dava tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmiştir.
 
 ## İstanbul BAM 12. HD 2024/611 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1038604000)
 
 İLK DERECE MAHKEME KARARI: Mahkemece ; davalı tarafça Protokol gereği yeni bonolar alınıp, eski kambiyo senetlerinin iadesinin kararlaştırıldığı, borcun yenilendiği, ödenmesinin yeni vadeye ve şekle bağlandığı iddia edilerek iş bu alacak davasına dayanak çekler nedeniyle borcun bulunmadığı iddia edilmiş ise de;
 TBKnın 133 maddesi ve davacı şirketin protokol imza tarihinde çift imza ile temsil edilmesi gerekmesine rağmen yetkililerden sadece birinin(genel müdürün) imzası bulunduğu, protokolün davacıyı bağlamayacağı, yetkisiz temsile rağmen yapılan işlemin bağlayıcı olması için yetkisiz temsil ile yapılan işlemin kabulü gerektiği,protokolün davacı tarafça kabul edilmediği, protokoldeki yükümlülüklerin (edimlerin) ifa edilmediği, protokole konu çeklerin iadesinin davacı defterlerine işlendiği, ancak bunun protokol tarihinden çok önce düşülmüş olup fiilen çeklerin davacı elinde olması nedeniyle protokol yükümlülüğün yerine getirilmediğinin açık olduğu, davalı tarafça protokol gereği 6.500.000 -TL' bedelli üç adet bono ve yine 6.500.000- TL bedelli teminat bonosu verildiğini iddia edilmiş ise de; bunun davalı defterlerinde dahi kayıtlı olmadığı, bu nedenle davacının iyiniyete aykırı davrandığı iddiasının yerinde olmadığı gibi kayden ve protokol tarihinden önce kayıt edilmesi,birleşen dosyanın ilişkili olduğu icra dosyasının kayıp olmasının dikkat çekici olması karşısında davacı tarafça icra takibindeki kalemlere göre neticei talep miktarı belirlendiğinden , keşideci davalının süresinde ibraz
@@ -54,6 +60,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: 1-Davalı vekilinin asıl davaya yön
 
 ## İzmir BAM 20. HD 2024/596 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1021558500)
+
 Davalı ... Sigorta A.Ş. vekili cevap dilekçesinde özetle; Sigorta şirketine başvuru dava şartı yokluğu nedeniyle öncelikle usulden reddini, esasa yönelik olarak da öncelikle esastan reddini, davacı yanın da kusurunun dikkate alınmasını, sigortalı aracın kusurlu bulunması halinde sorumluluğun azami limit ve sadece davacının maddi zararları ile sınırlı olacağını, kabul anlamına gelmemek üzere dava tarihinden itibaren yasal faize hükmedilmesini, yargılama gideri ve vekalet ücretinin davacı tarafa yükletilmesine karar verilmesin. arz ve talep etmiştir.
 
 …
@@ -65,6 +73,8 @@ Mahkemece, ''....Davalıların zamanaşımı itirazlarının zamanaşımı süre
 2-2918 sayılı KTK.nun 98. ve 99.maddesi ile Zorunlu Mali Sorumluluk Sigorta Poliçesi Genel Şartları\`nın B.2-b.maddesi uyarınca rizikonun, bilgi ve belgeleri ile birlikte sigortacıya ihbar edildiği tarihten itibaren 8 iş günü içinde sigortacının tazminatı ödeme yükümlülüğü bulunmaktadır. Bu sürenin sonunda ödememe halinde temerrüdün gerçekleştiği ve davalının temerrüt faizinden sorumlu olduğunun kabulü gerekir. Sigortaya başvurulmadan dava açılması veya icra takibi başlatılması halinde ise dava tarihinde veya icra takip tarihinde temerrüt gerçekleşir.
 
 ## İstanbul BAM 12. HD 2024/476 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1017102600)
 
 İLK DERECE MAHKEME KARARI: Mahkemece; davacı banka ile dava dışı ... arasında akdedilen 02/03/2014 tarihli genel kredi sözleşmesini davalıların müteselsil kefil sıfatı ile imzaladıkları, Üsküdar ...
 Noterliğinin 04/03/2019 tarihli ihtarnamesi ile hesabın kat edildiği, verilen 1 günlük süre sonunda davalı ...'un 08/03/2019, ... ve ...'in 07/03/2019 tarihinde temerrüde düştükleri,sözleşmenin 12/2 maddesinde temerrüde düşülen borç için temerrüdün gerçekleştiği tarihte akdi faiz oranının 2 katı oranında temerrüt faizi işletileceğinin kararlaştırıldığı, ticari krediler, diğer nakti krediler ve kredili mevduat için davacının banka akdi faiz oranlarının tespit edildiği, KMHndan kaynaklanan kredi faiz oranına ilişkin olarak 5464 sayılı yasanın 26. maddesi uyarınca TCMB nin azami akdi ve gecikme faiz oranlarının uygulanması gerektiği, asıl borçlu açısından konkordato mahkemesince kesin mühlet kararı verilmesinin kefillerin takip edilmesine engel oluşturmayacağı, gayri nakti krediler için garanti bedelinin asıl borçlu ve kefillerden istenebilmesi için, taraflar arasındaki genel kredi sözleşmesinde açık hüküm bulunması gerektiği, taraflar arasında akdedilen sözleşmede davacı bankanın kefillerden çek yapraklarına ilişkin banka sorumluluk bedellerinin depo edilmesini isteyebileceğine ilişkin açık bir hüküm bulunmadığı, davacının davalı kefillerden gayri nakit alacak açısından depo
@@ -107,6 +117,8 @@ Yukarıda açıklandığı üzere, dava konusu icra takiplerinde kredi kartı kr
 
 ## İstanbul BAM 16. HD 2024/349 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998435800)
+
 DELİLLER: İstanbul Anadolu 2. Fikri ve Sınai Haklar Hukuk Mahkemesinin 2019/112 Esas sayılı dosyası incelendiğinde; davacının ..., davalıların ..., ... ve ... oldukları, aynı intihal iddiasıyla dava açıldığı, yapılan yargılama sonucunda 16/07/2019 tarihli, 2019/63 Karar sayılı kararı ile sözleşmenin feshi, imha talepleri hakkındaki karar kesinleşmiş olduğundan, yeniden karar verilmesine yer olmadığına, maddi ve manevi tazminat davasının kısmen kabulüne, 11.691,72 TL maddi tazminat ile 20.000,00 TL manevi tazminatın davalılardan müteselsilen alınarak davacıya verilmesine, fazlaya ilişkin talebin reddine karar verildiği, kararın davalılar vekili tarafından temyiz edilmesi üzerine Yargıtay 11. Hukuk Dairesi'nin 22/06/2020 tarihli, 2019/4762 Esas, 2020/3057 Karar sayılı kararı ile yalnızca vekalet ücretleri yönünden düzeltilerek onanmasına karar verildiği, kararın 08/09/2020 tarihinde kesinleştiği tespit edilmiştir.İlk derece mahkemesince Bilirkişi ...'ndan alınan 02/02/2021 tarihli raporda;
 "...Yargıtay’ ın bu konudaki yerleşik içtihatlarına göre faiz alacağı doğduktan sonra açıkça vazgeçilmedikçe ayrı dava ve takip konusu yapılabileceğinden Davacının faiz talep edebileceği, Davalı tarafa ait ... eserinin 2010 yılında ilk baskısının çıktığı anlaşıldığından ihlalin 2010 yılında gerçekleştiğinin kabulü ile bu tarihten itibaren dava tarihine kadar faiz hesabı yapılabileceği, Söz konusu olaya haksız fiil hükümleri uygulanacağından davacının yasal faiz talep edebileceği, Davacının, ihlalin gerçekleştiği 2010 yılından işbu dava tarihi olan 2019 yılına kadar 9 yıl için işlemiş yasal faiz alacağının maddi tazminat alacağı yönünden 9.470,29 TL; manevi tazminat alacağı yönünden 16.200,00 TL olmakla toplam 25.670,29 TL olduğu, sonucuna varılmış olup, tüm delillerin takdiri ve 6754 sayılı Bilirkişilik Kanunu’ nun 3/2 maddesi uyarınca hukuki değerlendirmenin tamamı Sayın Mahkeme’ ye ait olduğu", yönünde rapor sundukları görülmüştür. İlk derece mahkemesince aynı bilirkişiden alınan 31/05/2021 tarihli ek raporda: "Davacının, ilk bandrolün alındığı tarih olan 27/10/2010 tarihinden itibaren işbu dava tarihi olan 03/10/2019 tarihine kadar 3216 gün için işlemiş yasal faiz alacağının;
 Maddi Tazminat yönünden toplam 9.400,14 TL olduğu, Manevi Tazminat yönünden toplam 16.080,00 TL olduğu, Davacının, ilk bandrolün alındığı tarih olan 27/10/2010 tarihinden itibaren işbu dava tarihi olan 03/10/2019 tarihine kadar 3216 gün için işlemiş ticari temerrüt faizi alacağının; Maddi Tazminat yönünden toplam 14.078,86 TL olduğu, Manevi Tazminat yönünden toplam 24.083,48 TL olduğu" yönünde görüş bildirilmiştir.
@@ -117,6 +129,8 @@ H Ü K Ü M: Yukarıda açıklanan gerekçe ile: 1-Davalı ... vekili ile daval�
 
 ## Ankara BAM 35. HD 2024/333 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1010639700)
+
 Davalı ...
 
 …
@@ -124,6 +138,8 @@ Davalı ...
 26/04/2016 tarihinde 2918 Sayılı Yasa'nın 99. maddesinde yapılan değişiklik ile getirilen "Sigortacılar, hak sahibinin Zorunlu Mali Sorumluluk Sigortası Genel Şartlarıyla belirlenen belgeleri, sigortacının merkez veya kuruluşlarından birine ilettiği tarihten itibaren sekiz iş günü içinde Zorunlu Mali Sorumluluk Sigortası sınırları içinde kalan miktarları hak sahibine ödemek zorundadırlar." düzenlemesi gereğince, sigortanın temerrüdü için Genel Şartlar'da belirtilen belgeler ile sigorta şirketine müracaat zorunludur. Davacının eksik evrak ile müracaat etmesi halinde davalının temerrüdü gerçekleşmeyeceğinden davacı ancak dava tarihinden itibaren temerrüt faizi talep edebilir.
 
 ## Ankara BAM 21. HD 2024/308 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1007956600)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili şirket tarafından borçlu şirket aleyhine Ankara 20. İcra Müdürlüğü’nün 2018/5862 E. sayılı dosyası ile “Çek Kanunu gereği Banka kaynağından ödenmiş olan 14 adet çek yaprağı ve Bankaya iade edilmeyen 11 adet çek yaprağı nedeniyle sorumluluk bedeline” ilişkin icra takibi başlatıldığını, davalı/borçlunun başlatılan icra takibinde borca itiraz ettiğini ve yapılan itiraz sonucunda takibin durduğunu, davalı şirketin diğer dosya borçlusu ... İnşaat İth.
 
@@ -154,6 +170,8 @@ Davaya konu; Antalya 8. İcra Müdürlüğü'nün .... Esas sayılı takip dosya
 
 ## Ankara BAM 35. HD 2024/268 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1000846600)
+
 Davacılar vekili dava dilekçesinde; 12.09.2019 tarihinde ... plakalı aracın yaptığı kaza sonucu, yaya ...'ın çarpmanın etkisiyle vefat ettiğini, murisin vefatı nedeniyle geride maddi ve manevi desteğinden yoksun bir eşi ve annesinin kaldığını, desteğin eşinin ve annesinin uğradığı maddi zarar için davalı sigorta şirketine başvuru yapıldığını ancak uzlaşı sağlanamadığını belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla müvekkillerinin uğramış olduğu maddi zararlardan dolayı şimdilik ayrı ayrı 6.000,00'er TL maddi tazminatın kaza tarihinden itibaren işletilecek avans faizi ile birlikte davalıdan tahsil edilmesine karar verilmesini talep etmiştir.
 
 …
@@ -175,6 +193,8 @@ Yukarıda açıklanan nedenlerle davacılar vekilinin istinaf talebinin HMK'nın
 
 ## Ankara BAM 22. HD 2024/222 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1013654300)
+
 Mahkemece, davacının dava dışı takip dayanağı bonoda kaşesi bulunan ...
 
 …
@@ -183,6 +203,8 @@ Ankara 2. İcra Müdürlüğünün 2020/2804 esaslı dosyanın incelenmesinde; .
 
 ## İstanbul BAM 12. HD 2024/182 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/997358400)
+
 İLK DERECE MAHKEME KARARI: Mahkemece, ipoteğin üst sınır ipoteği olduğu, takibe konu 2.525.422,60-TL asıl alacakla ilgili çekişme olmadığı, takibe konu alacağın ödenmeyen çeklerden kaynaklandığı, işlemiş faiz için çeklerdeki ödeme tarihinden takip tarihine kadar ticari faizi ile 2.240.550-TL hesaplandığı, karşılıksız kalan çeklerden %10 oranda 252.542,26-TL çek tazminatı isteyebileceği, toplamda 5.018.613,55-TL takipte alacak talebinde haklı olduğu alacağının olduğu, davacının 432.402,78-TL den harç yatırdığı, ... ada ... parselin kamulaştırma bedelinden davalıya 5.000.000-TL ödendiği belirtilerek 2.474.577,40-TL harca esas değer bildirilerek eksik harcın tamamlandığı, davacının ipotek limiti dışında kalan 432.402,78 TL den miktardan sorumlu ve borçlu olmadığı iddiasının ikmal edilen harç miktarı gözetilerek, ıslah olmadığından davanın kısmen kabulüne, İstanbul ... İcra Dairesinin ... esas sayılı dosyasında işlemiş faiz ve çek tazminatı yönünden 18.613,55-TL'den borçlu olmadığının tespitine, fazla talebin reddine karar verilmiştir.
 
 …
@@ -190,6 +212,8 @@ Ankara 2. İcra Müdürlüğünün 2020/2804 esaslı dosyanın incelenmesinde; .
 HÜKÜM: Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin istinaf başvurusunun HMK.'nin 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 17. HD 2024/136 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/989318000)
 
 Mahkememizce taraflarca ileri sürülen deliller toplandıktan sonra bilirkişi incelemesi yaptırılmış 02.08.2016 tarihli bilirkişi raporu: Davacı tarafın ticari iş hacminin bilanço usulü defter tutma hadlerinden düşük olması nedeniyle işletme defteri tuttuğu, işletme defterine gelir, gider, emtia alışı ya da emtia satışı dışında olan kayıtlar, verilen çek ve senetler, havale, ödemeler ve tahsilat kayıtlarının işlenmeyeceği, bu nedenle sayın mahkemenin görev tanımında belirtmiş olduğu, davalının davacıya çek verip vermediğinin tespitinin defterler üzerinden yapılmasının mümkün olmadığı. Dava konusu faturalar 9 adet ve toplam 100.016.84 TL olduğu bunların toplam 71.038.80 TL bedelli 7 adedinin davalı defterine kaydının bulunduğu, kaydı olmayan faturalar ( 100.016.84-71.038.80=28.978.04 ) 2 adet ve 28.978.04. TL olduğu, bu meblağla dava konusu 58.000 TL lik çek bedelinin miktar bakımından mukayese edildiğinde uyumsuz olduğu, davalı tarafın davacıdan satın almış olduğu mallar karşılığında verdiği çek ve yaptığı ödemelere ilişkin dosyaya herhangi bilgi ve belge sunmadığı. Davacının davalı defter kayıtlarında olmayan 2 adet ve 28.978.04.
 TL toplam bedelli faturaların davalıya teslim edildiğine ilişkin olarak dosyaya sunmuş olduğu kargo belgelerinin incelenmesi neticesinde belgelerin bu faturaların tebliğine ilişkin olabileceği sonucuna varıldığı, neticesinde dava konusu 58.000 TL bedelli çekin davacı şirkete davalının istemi ve bilgisi dahilinde verilmiş olabileceği değerlendirilmiştir. Bu çerçevede davacı şirketin defterinin incelemesi neticesinde, bu çekin verildiğine ilişkin kaydın olması, defterlerin açılış, kapanış onaylarının zamanında yapıldığı ve usulüne uygun tutulduğunun tespiti durumunda davacı şirketin kayıtlarının geçerli sayılmasının uygun olacağı sonuç ve kanaatine varılmıştır. Davanın kabulü halinde sayın mahkemece değerlendirilmek üzere ... bankasının ilan ettiği ticari avans faizi oranları üzerinden çek tarihinin ( 27.01.12 ) dava tarihi olan 16.04.2015 tarihine kadar hesaplanan ticari avans faizi 24.800.96 TL'dir.

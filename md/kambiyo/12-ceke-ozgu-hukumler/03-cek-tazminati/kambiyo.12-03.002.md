@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 12. HD 2010/11443 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/64913800)
+
 Somut olayda, takip dayanağı çek arkasının incelenmesinde, takip alacaklısı M. Ç.nın ciro silsilesi içerisinde yer almadığı tespit edilmiştir. Adı geçene, ibrazdan sonra yapılmış ve alacağın temliki hükümlerini doğuracak bir ciro da yoktur. Çek üzerinde bulunan unsurların TTK. nu hükümlerine göre gerçekleştiği anda anda takip konusu yapılır.Çek üzerinde ciro olup olmadığı husus bankaya sorularak fiili durum yaratılamaz. O halde, İİK'nun 170a-2. maddesi gereğince bu husus re'sen gözetilerek mahkemece takibin borçlu ... yönünden iptaline karar verilmesi gerekirken yazılı şekilde hüküm tesisi isabetsizdir.
 
 Kabulü göre de; TTK'nun 695/son maddesi hükmüne göre %5 oranındaki çek tazminatı, çeki keşide edenden istenebilir. H. A.çekte ciranta olup, kendisinden çek tazminatı istenemeyeceği gibi, avans faiz oranlarının 12/06/2009 tarihinden itibaren %19 uygulanacağı Merkez Bankasınca belinlendiğine göre faize ilişkin itirazın reddi de doğru değildir.
@@ -30,6 +32,8 @@ SONUÇ : Borçlu H.A.'ın temyiz itirazlarının kabulü ile mahkeme kararının
 
 ## Yargıtay 15. HD 2010/3123 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/774551300)
+
 Davacı kooperatif tarafından iş bedeline mahsuben davalı yüklenici şirkete verilen iki adet çekin ödenmemesi sonucu İzmir 11. İcra Müdürlüğü’nün 2004/794 sayılı takip dosyasıyla icra takibi başlatılmıştır. Davacı kooperatifin fazla ödemesi olup olmadığı belirlenirken, icra dosyasına ödenen vekâlet ücretinin, icra tahsil harcının, çek tazminatının, işlemiş faizin ve icra giderlerinin hesaplamayla dahil edilmemesi gerekir. Dosyaya rapor veren bilirkişiler yapılan tüm ödeme miktarlarını dikkate alarak istirdat davasının yerinde olduğu sonucuna varmışlardır. Raporlarda bu ödemeler içerisinde icra vekâlet ücreti, tahsil harcı, çek tazminatı, işlemiş faiz ve icra giderlerinin dahil olup olmadığı konusunda bir açıklama bulunmamaktadır. Dosyada bulunan bilirkişi raporları hüküm kurmaya yeterli nitelikte değildir. Davacı kooperatifin icra dosyasına ödediği yukarıda da sayılan vekâlet ücreti, tahsil harcı, çek tazminatı, işlemiş faiz ve icra giderlerinin davacı kooperatif ödemelerine dahil edilmeden fazla ödeme olup olmadığının belirlenmesi gerekir. Mahkemece yeterli olmayan bilirkişi raporlarına dayalı olarak istirdat isteminin kabulüne karar verilmesi doğru olmamıştır.
 
 …
@@ -37,6 +41,8 @@ Davacı kooperatif tarafından iş bedeline mahsuben davalı yüklenici şirkete
 SONUÇ:Yukarıda 1. bentte açıklanan nedenlerle davalının sair temyiz itirazlarının reddine, 2. bent uyarınca kararın davalı yüklenici şirket yararına BOZULMASINA …
 
 ## Yargıtay 12. HD 2009/18591 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/62944100)
 
 Takibe konu bononun kefil kısmında ..... yazılı olduğu, borçlu kısmında ise ... isminin yazılı olduğu görülmüştür. Bu bonoda borçlu gerçek şahıs olup, ..... Kefil (avalist) kısmında bulunan ........... hükmü şahsiyeti bulunmadığından borçlu kabul edilerek firma hakkında takip yapılması mümkün değildir.Mahkemece; bu şikayete ilişkin istemin kabulü yerine reddi isabetsizdir.
 
@@ -47,6 +53,8 @@ Diğer yandan, alacaklı ...Ltd.Şti ile ..... firması adına ....arasında 140
 SONUÇ : Borçlu vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İ.İ.K. 366 ve H.U.M.K.’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2006/25036 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/66580300)
 
 Mahkemece çek tazminatına ilişkin talebin kabulü ile, müşteki yönünden çek tazminatının takip talebinden çıkarılmasına, diğer yönlere ilişkin talebin reddine karar verilmiştir.
 
@@ -144,6 +152,8 @@ Bununla birlikte davacı aşamalardaki beyanında, müvekkilinin keşideci konum
 
 ## İstanbul BAM 43. HD 2026/361 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199418900)
+
 İLK DERECE MAHKEMESİ KARARI:İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "...Noterlik tarafından tasdik edilen ve aslının aynı olduğu tespit edilen çek için, bu belgenin çek aslı yerine geçecek mahkememizin kabulündedir. Bu nedenle ilk kararımızda da çek aslı davacı tarafından ibraz edilmesi halinde davanın kabulüne karar verileceği bildirilmiştir.
 
 …
@@ -155,6 +165,8 @@ Davaya konu edilen icra takibinin ilamsız icra takibi olması ve bu takip yolun
 Maddesinde itirazın iptali davasında, (...) takibinde haksız ve kötü niyetli görülürse alacaklının diğer tarafın talebi üzerine iki tarafın durumuna, davanın ve hükmolunan şeyin tahammülüne göre, red veya hükmolunan meblağın yüzde yirmisinden aşağı olmamak üzere, uygun bir tazminatla mahkum edileceği düzenlenmiştir.Eldeki davada dava konusu alacak likit (belirlenebilir) olup, davalının takibe itirazının haksız olmasına göre kabul edilen miktar üzerinden davacı yararına icra inkar tazminatına hükmedilmesine karar vermek gerekmiştir.Hukuk Genel Kurulunun 23.03.1974 tarihli ve 1971/8-143 E., 1974/262 K. sayılı kararında da vurgulandığı üzere dava açan kişinin kötüniyetli olması, yani hiçbir hakkı olmadığını bilmesi ya da durumu icabı bilmesi gerektiği hâlde sırf aleyhine dava açtığı kişiyi ızrar kastı taşıması gerekmektedir. Kendisini haklı bilerek dava açan kişinin davasının reddedilmesi hâlinde maddenin uygulanması düşünülemez (Yargıtay HGK'nın 08.04.2021 tarih ve 2017/1-1228 E. - 2021/443 K. sayılı kararı).
 
 ## İstanbul BAM 12. HD 2026/314 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197663000)
 
 Dava, kambiyo senedinden dolayı borçlu olmadığının tespiti ve senedin iadesi/iptali istemine ilişkindir.
 
@@ -171,6 +183,8 @@ Davacı vekili ve davalı ... ...AŞ'nin istinaf başvurusunun kabulüne; Bakır
 
 ## İstanbul BAM 44. HD 2026/8 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192115500)
+
 Şti. arasındaki ticari ilişkiyi gösterir fatura ile müvekkiline devredildiğini, müvekkilinin çek bedelini müşterisine ödediğini, çek üzerinde ciranta olan davacıya ait imzanın sahte olup olmadığını bilebilecek durumda olmamakla beraber bu hususta hukuken araştırma yapma mecburiyeti de kanunen bulunmadığını, -Eksik inceleme ile hüküm kurulduğunu, Davacının vekalet ile kambiyo senedi düzenleme imzalama ve cirolama konusunda 3. şahıslara yetki verip vermediği, eğer verdiyse bu 3. şahıslara ait bilgilerin ve varsa bu şahıslara ait imza örneklerinin de istenilerek gerekli incelemelerin yapılmasının talep edildiğini, senedin "vekaleten" imzalandığı yazılmasa dahi vekalet veren, vekil tarafından imzalanan senetten dolayı sorumlu olduğunu, bu nedenle; davacı ile üçüncü şahıslar arasında vekalet ilişkisi olup olmadığının araştırılarak vekil tayin edilen kişilerin de imza incelemesinin yapılması gerektiğini, Davacı şirketin çekteki ilgili bankaya, Ticaret Sicil Müdürlüğüne ve Noterler Birliği’ne çek keşide edilmesi hususunda 3. şahsa yetki verip vermediği, Çek hesabının bulunduğu ilgili bankaya davacının aynı imza ile ödenmiş başkaca çeklerinin olup olmadığı, hususları araştırılmadan karar
 verildiğini, bu nedenlerle kararın kaldırılmasına karar verilmesini talep etmiştir.İnceleme, 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun(HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır.Dava, icra takibinden sonra açılan ve takibe dayanak senetteki imzanın davacı şirket yetkilisine ait olmadığı iddiasına yönelik menfi tespit istemine ilişkindir. İst. 35. İcra Müdürlüğünün ... esas sayılı icra dosyasındaki takibe dayanak çekteki ciranta ... ... ...
 
@@ -185,6 +199,8 @@ Dosya içerisinde bilirkişi raporu incelendiğinde, Bilirkişi raporunda, incel
 Usûl ve yasaya uygun İstanbul 4. Asliye Ticaret Mahkemesi'nin 18/10/2022 tarih ve 2017/693 E., 2022/638 K. sayılı kararına karşı davalı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2025/2052 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191135300)
 
 Davalı vekili cevap dilekçesinde özetle; Aynı kredi borcuna dayalı olarak İstanbul ... Müdürlüğünün ...
 

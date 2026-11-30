@@ -47,6 +47,8 @@ Dava konusu plan kararlarından Seferihisar İlçesi, Doğanbey Termal Turizm Me
 
 ## Danıştay 6. D. 2024/5563 E., 2025/5232 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202495100)
+
 …
 
 ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; dava dosyasında yer alan bilgi ve belgelerin incelenmesinden; 1/1000 ölçekli uygulama imar planında dava konusu taşınmazda planlanan 6 metrelik yolun, dayanağı 1/5000 ölçekli nazım imar planında gösterilmemişse de, uygulama imar planında parselin kısmen 6 metrelik yol olarak planlanan kısmının, 10 metre ve üzeri trafik yolu olmaması nedeniyle uygulama imar planında düzenlenebilecek yol niteliğinde olduğu ve 1/5000 ölçekli nazım imar …
@@ -64,6 +66,8 @@ Bu durumda, davacı taşınmazından geçen yolun genişliği tespit edilmek sur
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2021/9523 E., 2025/2571 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163926000)
 
 Muğla ili, Bodrum ilçesi, ... Mahallesi, ... ada ..., ..., ..., ..., ..., ..., ..., ..., ... sayılı parsellere yönelik 23.04.2021 tarihli, 31463 sayılı Resmi Gazetede yayımlanan 22.04.2021 tarihli, 3905 sayılı Cumhurbaşkanlığı kararıyla kabul edilen 1/100.000 ölçekli çevre düzeni planı, 1/25.000 ölçekli nazım imar planı, 1/5000 ölçekli koruma amaçlı nazım imar planı ile 1/1000 ölçekli koruma amaçlı uygulama imar planı değişikliklerine yapılan itirazın reddine ilişkin 08.09.2021 tarihli, 4488 sayılı Cumhurbaşkanlığı kararının iptali istenilmektedir.
 
@@ -83,6 +87,8 @@ Dava konusu işlemin İPTALİNE …
 
 ## Danıştay 6. D. 2022/8328 E., 2025/2247 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163016900)
+
 Dava dosyasının incelenmesinden; uyuşmazlık konusu taşınmazın 3621 sayılı Kıyı Kanununa göre, kıyı kenar çizgisinden itibaren kara yönünde yatay olarak ilk 100 metrelik sahil şeridinde kalıp kalmadığı tespit edilerek, şayet kalıyor ise anılan taşınmazın bulunduğu alanda 11/07/1992 tarihinden önce kısmi yapılaşmanın tamamlandığına dair Seferihisar Belediye Başkanlığı İmar ve Şehircilik Müdürlüğü'nün ... tarihli ve ... sayılı tespit raporu da dikkate alınarak, dava konusu 1/5000 ölçekli nazım imar planı ve 1/1000 ölçekli uygulama imar planı değişikliklerinin; a) Dava konusu taşınmaz açısından geçmişten itibaren belirlenen fonksiyon/fonksiyonların değerlendirilmesi suretiyle, uyuşmazlık konusu edilen imar planı değişiklikleri ile getirilen kullanım kararlarının ve yapılaşma koşullarının çevre ve imar bütünlüğünü ve sosyal donatı dengesini bozucu nitelikte olup olmadığının, bozuyor ise sosyal donatı dengesini hangi yönlerden bozduğunun, b) Üst ölçekli imar planları ile imar planlarının kademeli birlikteliği ilkesine uygun olup olmadığının, c)Uyuşmazlığa konu taşınmaza verilen fonksiyonların yer seçiminin uygunluğunun, d)Uyuşmazlığa konu alanda belirlenen fonksiyonlar açısından alanın
 kendi içerisinde ve çevresi ile birlikte ulaşım kademelenmesi yönünden incelenerek, belirlenen yol kullanımlarının planlama esasları ve şehircilik ilkeleri yönünden uygunluğunun, e) Uyuşmazlığa konu alanda belirlenen fonksiyonlar açısından planlama esasları, şehircilik ilkeleri, imar mevzuatına ilişkin hükümler ile Kıyı Kanunu ve Kıyı Kanununun Uygulanmasına Dair Yönetmelik'e uygunluğu, incelenmesi amacıyla 21/09/2022 tarihli Dairemiz kararı üzerine 19/04/2024 tarihinde Naip Üye ... niyabetinde ... , ... ve ... 'dan oluşturulan bilirkişi kurulunun katılımıyla yerinde keşif ve bilirkişi incelemesi yaptırılması sonucunda düzenlenen 22/07/2024 havale tarihli bilirkişi raporu alınmıştır.
 
@@ -91,6 +97,8 @@ kendi içerisinde ve çevresi ile birlikte ulaşım kademelenmesi yönünden inc
 Dava konusu imar planlarının diğer kısımları yönünden DAVANIN REDDİNE …
 
 ## Danıştay 6. D. 2021/7446 E., 2025/1525 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1165938000)
 
 Davacı tarafından; planlama yapılan alana 700 metre mesafede taşınmazlarının bulunduğundan bahisle dava konusu planlama bölgesindeki yoğunluk, ulaşım gibi düzenlemelerin taşınmazlarını etkileyeceği, dava konusu plan değişiklikleri ile yapılmak istenen üniversite kampüsünün çevresi ile nasıl bir ilişki içinde olacağının yeterince tanımlanmadığı, İzmir’in kentsel yerleşik alan sınırında bulunan bir bölgeye yerleştirilen kampüsün bölgenin ve İzmir’in kentsel morfolojisini nasıl etkileyeceği yönünde üst ölçekten gelen kararlarla desteklenmiş ve kentsel gelişmeye olası etkileri hakkında bilimsel normlara ve araştırmalara dayalı herhangi bir açıklamaya plan raporlarında yer verilmediği, üniversite alanının yer seçimini içeren kullanım kararının, yerleşmenin gelişme yönü, büyüklüğü, nüfus ve yapı yoğunluğu ve ulaşım sisteminin etkilenmesine neden olacağı, bahsedilen özellikleri içeren analiz çalışmaları yapılmadan gerçekleştirilen plan değişikliğinin planlama esaslarına aykırı olduğu, plan değişikliğinin şehircilik ilkeleri ve kamu yararı açısından zorunlu olduğunun bilimsel olarak ortaya koyulmadığı, onaylanan plan değişikliklerinin parçacı bir yaklaşımla hazırlandığı, bütünlüklü bir
 kentsel çevre oluşturmaktan uzak ve bölgedeki doğal alanlar üstünde yapılaşma baskısını arttırıcı bir durum doğurduğu, koruma alanları ile doğal, yapay ve yasal eşiklerin dikkate alınmasının belirtilmesine rağmen yasal eşik kriterinin dikkate alınmadığı, üst ölçekli plan kararları için hesaplanmış olan nüfus öngörüsü üzerinde, bölgede öngörülen üniversite kampüsünün ve bitişiğinde yer alan konut alanlarının nasıl bir etki yapabileceğine dair bir bilgiye plan raporlarında detaylı bir şekilde yer verilmediği, planların İzmir Çevre Yolu ve bağlantı yolları ile söz konusu bölgedeki kent içi yollar üzerine getireceği muhtemel trafik yüklerinin yaratabileceği olumsuzluklara ve bu olumsuzlukların nasıl giderilebileceğine dair bir çözüm önerisine yer verilmediği, dava konusu plan değişikliği önerilerinin doğal alanlar üzerindeki yapılaşma baskısını arttıracağı gibi yeşil kuşak ilkesinin bütünlüğünün bozulacağı, alanın engebeli ve eğimli topografik yapısı göz önünde bulundurulduğunda, kamu kaynaklarının etkin bir şekilde kullanılması ilkesi ile plan kararları çeliştiğinden iptali gerektiği ileri sürülmektedir.
@@ -131,6 +139,8 @@ Dava konusu İstanbul İli, Kartal İlçesi, ... Mahallesi, ... ada, ... parsel 
 
 ## Danıştay 6. D. 2024/5789 E., 2024/7761 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194407600)
+
 Danıştay Altıncı Dairesinin 25/10/2021 tarihli, E:2020/3878, K:2021/11781 sayılı bozma kararına uyularak ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen ... tarih ve E:..., K:... sayılı istinaf isteminin kısmen reddine, kısmen kabulüne yönelik kararın, dava konusu işlemin iptaline ilişkin kısımları yönünden davalı idare, davanın reddine ilişkin kısımları yönünden davacı tarafından, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
 
 …
@@ -147,6 +157,8 @@ Danıştay Altıncı Dairesinin 25/10/2021 tarihli, E:2020/3878, K:2021/11781 sa
 
 ## Danıştay 6. D. 2022/6770 E., 2024/5510 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127738700)
+
 Uyuşmazlık konusu taşınmaza ilişkin 13.11.2018 tarih ve 342 sayılı Cumhurbaşkanlığı kararı ile onaylanan 1/5000 ölçekli nazım imar planı ile 1/1000 ölçekli uygulama imar planının yargı kararıyla iptaline karar verildiği, söz konusu yargı kararının gerekleri yerine getirilmeyerek iptal edilen imar planlarının bir benzerinin yapıldığı, dava konusu imar planlarının, İzmir Büyükşehir Bütünü 1/25.000 ölçekli Çevre Düzeni Planının genel ilke ve stratejileri ile plan uygulama hükümlerine, üst ölçekli planlara, planların kademeli birlikteliği ilkesine aykırı olduğu, kurumlarınca verilen görüş dikkate alınmaksızın planlama bölgesi için uzun vadeli olarak öngörülen planlama stratejilerine aykırı bir işlem tesis edildiği, uyuşmazlık konusu parsel gibi gibi kent merkezinde kalan, kamuya ait, kentin olası gereksinimlerinin karşılanması için büyük önem arz eden bu alanların kamusal niteliklerini yitirmesi halinde yeniden kazanımı için yüksek kamulaştırma bedelleri ödenmesi gerekeceğinden bu tür alanların korunması gerektiği, dava konusu imar planlarının şehircilik ilkelerine, planlama esaslarına ve kamu yararına aykırı olduğu ileri sürülerek iptali istenilmiştir.
 
 …
@@ -157,6 +169,8 @@ kamu kullanımı ve mülkiyetindeki bir taşınmazın özel mülkiyete konu olma
 
 ## Danıştay 6. D. 2021/9649 E., 2024/5066 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127489700)
+
 Davacı tarafından özet olarak uzun devreli gelişme planına konu olan alanın değerli bir ekosistem içinde bulunduğu, anılan alanda inşai faaliyetler başlatılarak akabinde insan ve araç trafiğinin daha yoğunlaşacağı, bu kitlesel hareketliliğin olumsuz etkilerinin böylesi değerli bir ekosistemi, doğa, yaşam alanını geri dönülmez şekilde yok edeceği ileri sürülerek dava dilekçesinde ve aşağıda hukuki değerlendirme kısmında tek tek başlıklar halinde değerlendirilen iddialarla dava konusu planın hukuka aykırı olduğu, iptali gerektiği ileri sürülmektedir.
 
 …
@@ -165,6 +179,8 @@ Davacı tarafından özet olarak uzun devreli gelişme planına konu olan alanı
 Bu davada Danıştay Altıncı dairesince verilen yürütmenin durdurulması isteminin kabulü yolundaki yargı kararının gereğinin yerine getirilmesi amacıyla, kış spor alanları ve kayak merkezi gösteriminden vazgeçilerek, plan üzerindeki buna ilişkin sembol ile ilgili plan lejantı kaldırılmış, "Kış Sporu ve Kayak Merkezi"ne ilişkin plan hükmünde, “alanın varsa koruma statüsü veya sit derecesine göre” karar verileceği bölümü çıkarılarak 4.2.21.4 "Kış Sporu ve Kayak Merkezi: Kayak yapılması amacıyla farklı noktalar arasında ulaşıma yönelik teleferik, telesiyej, teleski, telekabin gibi mekanik düzenlemeler ile konaklama tesislerinin yer alabileceği alanlardır." hükmü getirilmiştir.
 
 ## Danıştay 6. D. 2023/2463 E., 2024/3782 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1091717100)
 
 Temyize konu kararda; davacı tarafından dosyaya betonarme proje bedeli olarak 13.010,00-TL tutarında banka dekontu sunulduğu halde, 16/11/2017 tarihli ilk bilirkişi raporunda bu bedelin düşük olduğu değerlendirilerek bilirkişilerce yapılan piyasa araştırması neticesinde ilave olarak 150.000,00-TL maddi tazminatın daha davacıya ödenmesinin uygun görüldüğü, bu tutara davalı idarelerce itiraz edilmesine karşın, alınan ek raporda bilirkişilerin ilk görüşlerinde ısrar ettiği, ancak mali müşavir tarafından davacı şirkete ait ticari defterler incelenmek suretiyle düzenlenen 17/07/2018 tarihli bilirkişi raporunda, anılan bedele ilişkin herhangi bir tespitte bulunulmadığı ve belirtilen 150.000,00-TL zararın oluştuğuna dair dosya kapsamında herhangi bir bilgi veya belge bulunmadığı, bu durumda betonarme proje bedelinin 150.000,00-TL'lik kısmının tazmininin mümkün olmadığı sonucuna varılmıştır.
 
@@ -188,6 +204,8 @@ Kabul edilen ve reddedilen maddi tazminat miktarı üzerinden hesaplanan vekalet
 
 ## Danıştay 6. D. 2020/9083 E., 2024/1497 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1057607000)
+
 …
 
 …
@@ -209,6 +227,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin, … İdare Mahkemesi
 …
 
 ## Danıştay 6. D. 2021/2838 E., 2024/1074 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1067796100)
 
 1/25.000 ölçekli nazım imar planında mevcut konut alanına (seyrek 50 ki/ha) isabet eden uyuşmazlık konusu taşınmazın 1/5000 ölçekli nazım imar planında yüksek yoğunlukta gelişme konut alanı, sağlık alanı ve park alanı ve yol, 1/1000 ölçekli uygulama imar planında E:1.20, Yençok: 5 kat yapılaşma koşullu yüksek yoğunlukta gelişme konut alanı, E:0.50, Yençok:
 3 kat yapılaşma koşullu sağlık alanı, park alanı ve yol olarak planlandığı, bu durumun üst ölçekli plana aykırı olduğu, konut alanı olarak planlanan alana getirilen 251-400 ki/ha yoğunluğun bölgeye ek nüfusuda beraberinde getireceği ancak dava konusu imar planlarına ait plan açıklama raporlarında konut alanlarında önerilen bu nüfusa ilişkin hiçbir hesaplamaya rastlanılmadığı gibi artırılan nüfusun ihtiyacı olan sosyal ve teknik altyapı alanlarının da ayrılmadığı, 26.07.2002 tarihinde onaylanan 1/5000 ölçekli nazım imar planında sağlık tesis alanı olarak planlanan parselde imar planları ile kaldırılan bu alana karşılık hizmet etki alanı içerisinde eşdeğer yeni bir alan ayrılmadığı, planlama alanına komşu adalarda yapılaşma koşullarının E:0.30 ve E:0.70 olduğu, dava konusu 1/1000 ölçekli uygulama imar planı ile parselde planlanan konut alanı için çevre emsal değerlerin çok üzerinde E:1.20 yapılaşma koşulu getirildiği, bu yapılaşma koşulunun bölgenin siluetini bozacağı ve diğer alanlara da emsal teşkil edeceği, plan değişikliği tekliflerinde hazırlanması gereken sosyal ve teknik altyapı etki değerlendirme raporunun plan dosyasında yer almadığı, plan dosyasında plan işlem numarasının

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2020/3372 E., 2024/1667 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1057503500)
+
 15.10.2012 onay tarihli 1/5000 ölçekli ... - İhsaniye Köyleri Nazım İmar Planının; mülkiyeti hazineye ait İstanbul İli, Eyüp İlçesi, … Köyü, … ada, … parsel sayılı taşınmaza ilişkin kısmının iptali istenilmiştir.
 
 …
@@ -42,6 +44,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize 
 
 ## Danıştay 6. D. 2020/5905 E., 2023/8053 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1045874200)
+
 Dava konusu alanların öncesinde Serik Belediye Başkanlığı'na tahsis edildiği ancak süresi içinde tahsise yönelik iş ve işlemler gerçekleştirilmeyerek uyuşmazlık konusu alanda kaçak yapılaşma başladığından tahsis işleminin iptal edildiği, alandan halkın maksimum yararlanmasına yönelik plan değişikliği yapıldığı, günübirlik alan kullanımı yanında turizm tesis alanı olarak planlanmasında kamu yararı bulunduğu, bu alanın turizm sektörü adına Belek Turizm Merkezinin marka değerine katkı sağlayacağı ve turizm faaliyetlerinin üstün kamu yararı taşıdığı, alanda bulunan fıstık çamı ağaçlarının korunmasına yönelik plan hükümleri getirildiği, taraflarınca halkın faydalanmasına açık, girişi ücretsiz olan halk plajının hizmete açıldığı, yine alanın doğusunda Kadriye Halk Plajı ve Mesire Alanın hizmete açıldığı, Serik ilçesinde yaşayanların bu alanlardan yararlandığı, oluşturulan turizm tesis alanı için mevzuata uygun olarak yapılaşma koşulları getirildiği, Tarım ve Orman Bakanlığı'nın dava konusu plan değişikliğine ilişkin askı süresi içinde itirazı bulunmadığı savunulmaktadır.
 
 …
@@ -56,6 +60,8 @@ Dava konusu Kültür ve Turizm Bakanlığı Plan İnceleme Kurulunun … tarihli
 
 ## Danıştay 6. D. 2020/6177 E., 2023/4216 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/976875300)
+
 Kıyı Kanununun Uygulanmasına Dair Yönetmeliğin 4. maddesinde yer alan kısmi yapılaşma tanımının kazanılmış hakları ortadan kaldırdığı, Kıyı Mevzuatının genel koruma amaçları ile çeliştiği, kıyıların Anayasa ile korunduğu ancak yapılaşma konusunda getirilen kısıtlamalardan önceki mevzuata uygun olarak kazanılmış hakların korunduğu ancak Kıyı Kanununun Uygulanmasına Dair Yönetmeliğin 4.maddesinde kısmi yapılaşma ile ilgili getirilen düzenleme ile mevzuatın koruma için esas aldığı tarihten çok önce mevzuatına uygun olarak yapılmış yapılar korumadan yararlanamazken halen üzerinde yapı bulunmayan bazı parsellerin 11.07.1992 tarihinden önce imar planı olması halinde kısmi yapılaşma imtiyazından yararlandığı, maliki bulunduğu taşınmazda belediyenin zamanında uygulama imar planı yapmadığı için kısmi yapılaşma durumundan yararlanamadığı bu nedenle taşınmazının 1/5000 ölçekli nazım ve 1/1000 ölçekli uygulama imar planında yeşil alan ve günübirlik alan olarak belirlendiği bu durumun eşitlik ilkesine aykırı olduğu ileri sürülerek iptaline karar verilmesi istenilmektedir.
 
 …
@@ -63,6 +69,8 @@ Kıyı Kanununun Uygulanmasına Dair Yönetmeliğin 4. maddesinde yer alan kısm
 Uyuşmazlıkta 03.08.1990 tarihli, 20594 sayılı Resmi Gazetede yayımlanan Kıyı Kanunun Uygulanmasına Dair Yönetmelik'in 30.03.1994 tarihli, 21890 sayılı Resmi Gazetede yayımlanan Kıyı Kanunun Uygulanmasına Dair Yönetmeliğin Bazı Maddelerinin Değiştirilmesi Hakkında Yönetmelik'in 1.maddesinin "Kısmi Yapılaşma" başlığı ile değiştirilen 4.maddesinin Kısmi Yapılaşma başlıklı kısmının (a) fıkrasının "belirli bir kullanım amacına dayalı olarak onaylanmış 1/1000 ölçekli mevzii imar planlarının" ,"ki imar adalarında ,üzerinde " "plan" ibarelerinin iptaline karar verilmesi de istenilmiş ise de anılan yönetmeliğin Resmi Gazetede yayımı tarihinden itibaren 60 günlük yasal sürede dava açılmadığı gibi yönetmeliğin uygulaması olan 1/1000 ölçekli uygulama imar planına karşı da süresinde dava açılmamış olması nedeniyle Kıyı Kanununun Uygulanmasına Dair Yönetmeliğin dava konusu edilen maddesi bakımından da davanın süresinde açılmadığı sonucuna varılmıştır.
 
 ## Danıştay 6. D. 2021/6159 E., 2023/4136 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1002020500)
 
 Acele kamulaştırmaya ilişkin dava konusu Cumhurbaşkanı kararına dayanak yapılan 5366 sayılı Yıpranan Tarihi ve Kültürel Taşınmaz Varlıkların Yenilenerek Korunması ve Yaşatılarak Kullanılması Kanununda acele kamulaştırma prosedürünün öngörülmediği, Niğde Belediye Başkanlığı tarafından yenileme alanı ilanına ilişkin bir ön karar alınmadan Cumhurbaşkanı tarafından doğrudan yenileme alanı ilanına ilişkin karar alındığı, 2942 sayılı Kamulaştırma Kanununun 27. maddesinde belirtilen acele kamulaştırma şartlarının oluşmadığı ileri sürülmüştür.
 
@@ -77,6 +85,8 @@ Bu durumda; dava konusu işlemden sonra Kayseri Kültür Varlıklarını Koruma 
 Dava konusu 29/01/2021 tarih ve 3466 sayılı Cumhurbaşkanı Kararının uyuşmazlığa konu taşınmaz yönünden İPTALİNE …
 
 ## Danıştay 6. D. 2022/67 E., 2023/3979 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/990211700)
 
 İstanbul Büyükşehir Belediyesi Meclisinin … tarih ve … sayılı kararıyla onaylanan 1/5000 ölçekli Fatih Tarihi Yarımada Koruma Amaçlı Nazım İmar Planının I-10 sayılı maddesi ve 1/1000 ölçekli Fatih Tarihi Yarımada Koruma Amaçlı Uygulama İmar Planı notunun I-15 sayılı maddesinin; "İlgili Kültür Varlıklarını Koruma Bölge Kurulunca tesciline ve/veya ihyasına karar verilen medrese, hamam, sebil, çeşme, mescid, cami gibi kültür varlığı taşınmazların ihya ve restorasyon uygulamasının hızlı ve etkin şekilde yürütülerek kamuya kazandırılması amacıyla fonksiyon değişikliği ve/veya tescil kararının plana işlenmesine ilişkin plan değişikliği sürecinin beklenmeksizin İstanbul Büyükşehir Belediye Başkanlığı'nın, Fatih İlçe Belediye Başkanlığı'nın ve Vakıflar Genel Müdürlüğü'nün ilgili birimince hazırlanan ve ilgili Kültür Varlıklarını Koruma Bölge Kurulunca halihazır harita üzerinde konum ve sınırları belirlenerek onaylanan restitüsyon, restorasyon ve rekonstrüksiyon projeleri doğrultusunda ihya ve restorasyon uygulamaları yapılabilirler" şeklinde uygun bulunmasına uygun bulunmasına ilişkin İstanbul IV.
 
@@ -97,6 +107,8 @@ Anılan plan notunun incelenmesinden, mevcut koruma amaçlı imar planında gös
 Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile anılan kararının kaldırılarak yukarıda özetlenen gerekçeyle davanın reddi yolundaki temyize konu …Bölge İdare Mahkemesi … İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2022/6110 E., 2023/3027 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/986765100)
 
 İstanbul İli, Beşiktaş İlçesi, ... Mahallesi, … ada, … parselde yer alan ve … ve Anıtlar Yüksek Kurulunun … tarih ve … sayılı kararı uyarınca "… sit alanı"nda, aynı Kurulun … tarih ve … sayılı kararı ile uygun bulunarak 22/07/1983 tarihinde yürürlüğe giren "… ve … Değerlerini İçeren Nazım İmar Planı"nda "şehir merkezine bağımlı etkilenme bölgesi" sınırları içerisinde kalan özel mülkiyete konu taşınmaz üzerinde bulunan yapılar ile ilgili olarak, 3194 sayılı İmar Kanunu'nun geçici 16. maddesi uyarınca düzenlenen yapı kayıt belgeleri kapsamında, anılan Kanun'un geçici 16/5 hükmü uyarınca davacı tarafından yapılan cins değişikliği talebinin, uyuşmazlık konusu yapıların 2960 sayılı Boğaziçi Kanunu'nda belirtilen yapılaşma koşullarına aykırı olduğu ve boğaziçi sit koşullarını olumsuz etkileyebileceği gerekçesiyle reddedilmesine ilişkin … Bakanlığı … Numaralı Tabiat Varlıklarını Koruma Bölge Komisyonunun … tarih ve … sayılı kararının iptali istenilmektedir.
 
@@ -122,6 +134,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2019/21017 E., 2022/10706 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/873724000)
+
 Davacı tarafından ... sitenin ortasında yer alan dava konusu taşınmazın, sitenin kurulduğu tarihten bu yana, site kat malikleri ile yine kat maliklerince kurulan … Derneği tarafından özenle yeşillendirildiği, yöreye özgü yüzlerce endemik bitki ve ağaçların bu alana dikildiği, hepsinin tek tek belgelendirildiği, toplam 800 adet ağacın, söz konusu bölgeyi ormana çevirdiği ve yöre sakinlerinin oksijen kaynağı haline geldiği, plan değişikliği ile yeşil alanın yok edilerek yapı yoğunluğunun arttırıldığı, plan değişikliklerinin Mekansal Planlar Yapım Yönetmeliğine, şehircilik ve planlama ilkelerine aykırı olduğu ileri sürülerek dava konusu işlemin iptali istenilmiştir.
 
 …
@@ -137,6 +151,8 @@ Tatil Sitesinin ilgili Yönetmelikteki “kısmi yapılaşma” tanımına uydu�
 1\. 2577 sayılı İdari Yargılama Usulü Kanununun "İvedi yargılama usulü" başlıklı 20/A maddesi kapsamında kalan DAVANIN REDDİNE …
 
 ## Danıştay 6. D. 2021/1080 E., 2022/7266 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/804988300)
 
 Ankara ili, Çankaya ilçesi, … Mahallesi, … sayılı parsele yönelik Çevre ve Şehircilik Bakanlığının … tarih ve … sayılı kararı ile onaylanan 1/25000 ölçekli nazım imar planı revizyonu ile 1/5000 ölçekli koruma amaçlı nazım imar planı ve 1/1000 ölçekli koruma amaçlı uygulama imar planı değişikliklerinin iptali istenilmiştir.
 
@@ -161,6 +177,8 @@ Bu itibarla, dava konusu 1/25000 ölçekli nazım imar planı, 1/5000 ölçekli 
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi … İdari Dava Dairesinin … tarih ve E:…
 
 ## Danıştay 6. D. 2018/275 E., 2022/4533 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/763790900)
 
 Muğla İli, Marmaris İlçesi, … Köyü, … Mevkii, … pafta, … parsel sayılı taşınmazın bulunduğu alanda Kültür ve Turizm Bakanlığının 23.07.2014 tarihli kararı ile onaylanan 1/5000 ölçekli Marmaris ve Çevresi Turizm Alanı Kumlubük Arkeolojik Sit Koruma Amaçlı Nazım İmar Planı ile 1/1000 ölçekli Koruma Amaçlı Uygulama İmar Planının iptali istenilmiştir.
 

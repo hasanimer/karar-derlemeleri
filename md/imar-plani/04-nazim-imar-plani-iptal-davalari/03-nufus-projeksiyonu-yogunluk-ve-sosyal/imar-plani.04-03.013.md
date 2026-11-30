@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2018/3376 E., 2021/11098 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/717989900)
+
 22/02/2018 tarih ve 30340 sayılı Resmi Gazete'de yayımlanan Otopark Yönetmeliğinin; 3. maddesinin 1. fıkrasının b) bendinin "gerektiğinde binaların arka bahçeleri de kullanılarak" ibaresinin, 3. maddesinin 1. fıkrasının ı) bendinin, 3. maddesinin 1. fıkrasının k) bendinin "Yol, meydan, yeşil saha, parklar ile kamu kurum ve kuruluşlarına ait tahsisli taşınmazların bahçelerinin" ibaresinin, 4. maddesinin 1. fıkrasının ö) bendinin, 5. maddesinin 1. fıkrasının b) bendinin, 5. maddesinin 1. fıkrasının e) bendinin, 6. maddesinin 4. fıkrasının, geçici 3. maddesinin 2. fıkrasının iptali istenilmektedir.
 
 …
@@ -35,6 +37,8 @@ parkların kentin nefes almasını sağlamaya yönelik alanlar olduğu, altında
 şehir merkezi dışında “Park et-devam et otoparkları” yapılmasının öngörüldüğü, ancak dava konusu edilen madde ile bu amacın tersine bir düzenleme getirildiğinden yeni ulaşım sorunlarına neden olacak olan dava konusu maddelerin Yönetmeliğin 7. maddesine aykırı olduğu, Mekansal Planlar Yapım Yönetmeliğinde, planlama alanında bulunması gereken fonksiyonlara ilişkin standartların zeminde fiilen varlığının korunmasının esas olduğu, Mekansal Planlar Yapım Yönetmeliğinde park ve yeşil alan gibi yerlerin sosyal altyapı alanları arasında olduğu, bu alanların altında getirilmesi planlanan otoparkların ise teknik altyapı alanları arasında yer aldığı, Yönetmelikte otopark lejantının sosyal altyapı alanları lejantından farklı olduğu, aynı yerde iki ayrı fonksiyonun gösterilmesi nedeniyle karmaşa yaşanabileceği, sosyal altyapı alanları altında getirilebilecek yan kullanımların öncelikle sosyal altyapı alanları ile bütünleşecek nitelikteki fonksiyonlar olması ve kendisinden beklenen temel kullanıma olumsuz etki etmemesi gerektiği iddiaları ileri sürülmüştür.
 
 ## Danıştay 6. D. 2017/6600 E., 2021/10176 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/704662800)
 
 Davacı tarafından;
 1/100.000 ölçekli çevre düzeni planının E28 ve F28 sayılı paftalarına Filyos Serbest Bölgesinin işlendiğinin görüldüğü, bu paftaların serbest bölge olarak planlanan bölümünün iptal edilmesi gerektiği, Filyos vadisinin serbest bölge için doğru bir yer seçimi kararı olup olmadığının değerlendirilmesi gerektiği, Filyos vadisini her iki yandan sınırlayan tepelik alanların kireçsiz kahverengi orman toprakları ve kahverengi orman toprakları ile kaplanmış olduğu, Filyos çayı ve yan kollarının oluşturdukları vadi tabanlarını kaplayan alüvyal toprakların henüz oluşumlarını tamamlamamış ancak son derece verimli topraklar olduğu, bu nedenle vadi boyunca uzanan yerleşmelerin en önemli ziraat alanlarını meydana getirdikleri, dolayısıyla bölgedeki toprak yapısının bu alana yönelik arazi kullanım kararları geliştirilirken esas alınacak önemli bir kriter olduğu, bölgenin sel ve taşkına yönelik hassasiyetinin bulunduğu, vadideki arazi kullanım kararlarının doğal afet risklerini artıracak yönde değil, tam tersi riskleri en aza indirecek ve bölgenin iklim değişikliğine uyum ve dayanıklılığını artırıcı yönde olması gerektiği ancak dava konusu plan kararının bölgenin verimli ve kıt tarım arazilerinin
@@ -56,6 +60,8 @@ V.38 sayılı maddesinde; "Bu plan kapsamındaki alanlarda, Toplu Konut İdaresi
 Çevre ve Şehircilik Bakanlığı tarafından 06.07.2017 tarihinde onaylanan Zonguldak Bartın-Karabük Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planı değişikliğinin plan uygulama hükümlerinin V.37, sayılı maddesi, V.38 sayılı maddesi ve VI.29.11. sayılı maddesinin üçüncü paragrafı yönünden İPTALİNE …
 
 ## Danıştay 6. D. 2019/13344 E., 2021/7844 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/683108000)
 
 İstanbul ili, Büyükçekmece ilçesi, … mahallesi, … ada, … parsel sayılı taşınmazı kapsayan alanda 17.06.2016 tarihinde onaylanan 1/5000 ölçekli Kemerburgaz TEM Bağlantı Yolu Doğusu ve Kartaltepe Revizyon Nazım İmar Planı Güzelce Etabının iptali istenilmiştir.
 
@@ -80,6 +86,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 6. D. 2016/7326 E., 2021/6530 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/677134700)
+
 …
 
 … İdare Mahkemesince verilen … tarihli, E:…, K:… sayılı kararın, usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
@@ -102,6 +110,8 @@ Dava konusu işlemlerin yukarıda özetlenen gerekçeyle iptaline ilişkin temyi
 
 ## Danıştay 6. D. 2019/17950 E., 2021/6127 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/677532500)
+
 Danıştay Altıncı Dairesince verilen 27/02/2019 tarihli, E:2015/2802, K:2019/1004 sayılı kararın, 2577 sayılı İdari Yargılama Usulü Kanununun 54. maddesi uyarınca düzeltilmesi istenilmektedir.
 
 …
@@ -118,6 +128,8 @@ Açıklanan nedenlerle, … İdare Mahkemesinin … tarih ve E:…, K:… sayıl
 
 ## Danıştay 6. D. 2019/19422 E., 2021/6071 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685977700)
+
 Dava konusu işlemle baz istasyonlarının kurulma ve işletilme alanlarının kısıtlandığı, iletişimin kesilmesine neden olunacağı, klasik imar mevzuatına göre baz istasyonları için tüm belgelerin tamamlanmasının imkansız olduğu, baz istasyonlarının İmar Kanununun 44.maddesinin 1.fıkrasının (a) bendine göre yapı ruhsatına tabi olmaması gerektiği, Yönetmeliğin Mevzuat Hazırlama Usul ve Esasları Hakkında Yönetmelik hükümlerine aykırı olarak hazırlandığı, baz istasyonları ile ilgili düzenlemelerin Bilgi Teknolojileri ve İletişim Kurumunun sorumluluğunda olduğu, dava konusu işlemin kamu hizmetinin sürekliliği ilkesine aykırı bulunduğu, haberleşme hürriyetinin ihlaline neden olduğu ileri sürmektedir.
 
 …
@@ -131,6 +143,8 @@ Sabit elektronik haberleşme sistemi (baz istasyonu), teknik altyapı niteliğin
 Bu bağlamda, baz istasyonlarının kuruluşunun imar planlarının yapımı ile amaçlanan planlama esasları çerçevesinde gerçekleştirilmesi, fiziksel çevreyi sağlıklı bir yapıya kavuşturmak açısından bir gerekliliktir. Bu nedenle insan sağlığının ve çevrenin korunması bakımından baz istasyonları konu ile ilgili teknik şartlar da gözetilerek olumsuz etkilerinin en az hissedileceği yerlere kurulmalı ve baz istasyonlarının kurulabileceği yerlerin planlanması aşamasında, ilgili kurum ve kuruluşların görüş ve önerileri alınmalıdır.
 
 ## Danıştay 6. D. 2018/9029 E., 2021/5061 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/676374600)
 
 Mülkiyeti davacıların murisine ait Ankara ili, Etimesgut ilçesi ... Mahallesi, 5453 metrekare yüzölçümündeki ... parsel sayılı taşınmazın bulunduğu bölgede, Etimesgut Belediye Encümeni'nin ... tarih ve ... sayılı kararıyla kabul edilen ve Ankara Büyükşehir Belediye Encümeninin ... tarih ve ... sayılı kararıyla onaylanan ... sayılı parselasyon işleminin ve bu parselasyon işleminin dayanağı olan Etimesgut Belediye Meclisi'nin ... tarih ve ... sayılı kararı ve bu kararın onaylanmasına ilişkin Ankara Büyükşehir Belediye Meclisi'nin ... tarih ve ... sayılı kararı ile 1/5000 ve 1/25000 ölçekli nazım imar planlarının ... -... parsel sayılı taşınmazlara ilişkin kısımlarının iptali istenilmiştir.
 
@@ -152,6 +166,8 @@ Yukarıda özetlenen gerekçeyle dava konusu işlemlerin iptali yolunda ... İda
 
 ## Danıştay 6. D. 2020/6294 E., 2021/3392 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/661380300)
+
 Ankara İli, … İlçesi, … Mahallesi, … ada, … parsel sayılı taşınmazın 1/1000 ölçekli uygulama imar planı ile "teknik altyapı alanı" olarak ayrılmasına rağmen, davalı idareler tarafından kullanım amacı doğrultusunda kamulaştırma görevinin yerine getirilmeyerek mülkiyet hakkının süresi belirsiz şekilde kısıtlandığından bahisle fazlaya ilişkin hakları saklı kalmak üzere taşınmazın değerine karşılık 286.580,00 TL'nin faizi ile birlikte ödenmesine karar verilmesi istemiyle açılmıştır.
 
 …
@@ -169,6 +185,8 @@ Bu durumda, uyuşmazlık konusu taşınmazın ''özel sosyal altyapı alanına''
 Yukarıda özetlenen gerekçeyle davanın kabulüne ilişkin temyize konu … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2017/7944 E., 2021/2845 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/668123500)
 
 …
 
@@ -194,6 +212,8 @@ Dosyanın incelenmesinden; dava konusu parselin plan değişikliğinden önceki 
 Davanın reddine ilişkin Mahkeme kararına karşı yapılan istinaf başvurusunun kabulü ile anılan kararın kaldırılarak dava konusu işlemin iptali yolunda verilen … Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen … tarih ve E:…, K:… sayılı kararın BOZULMASINA …
 
 ## Danıştay 6. D. 2017/6598 E., 2021/1984 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/665806300)
 
 Dava konusu taşınmaz için Özelleştirme İdaresi Başkanlığı’nın 2009 tarihli planlarının iptali istemiyle İstanbul Büyükşehir Belediye Başkanlığınca, ve Bakırköy Belediye Başkanlığınca açılan davalarda; Danıştay Altıncı Dairesi’nin 11.06.2013 tarihli, E:2009/7639, K:2013/4090 sayılı kararı ve Danıştay Altıncı Dairesi’nin 26.10.2011 tarihli, E:2009/2437, K: 2011/3992 sayılı kararları ile 1/5000 ölçekli ve 1/1000 ölçekli imar planı değişikliklerinin iptaline karar verildiği, kararların henüz kesinleşmediği, yeni imar planı değişikliğinin anılan kararlar göz ardı edilerek iptal edilen planla aynı doğrultuda yapıldığı, 14.01.2009 onanlı 1/5000 ölçekli ve 1/1000 ölçekli imar planı değişikliklerinde teknik altyapı alanı olarak ayrılmış alanın ticaret alanına ayrılmasının plan bütünlüğünü bozucu, donatı alanını azaltıcı nitelikte olması nedeniyle bölgede yürürlükte bulunan planlarla uyumlu olmadığı, ticaret fonksiyonunun yapı ve trafik yoğunluğunu artırıcı nitelik taşıdığı ve artan yoğunluğun ihtiyacı olan teknik altyapı alanlarının ayrılmadığı, şehircilik ve planlama ilkelerine aykırı nitelik taşıdığı dava konusu işlemin iptaline karar verilmesi gerektiği ileri sürülmüştür.
 

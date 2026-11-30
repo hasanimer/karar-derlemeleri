@@ -95,6 +95,8 @@ Tazı Kanyonunda "Hassas Koruma Bölgesinin" "Kontrollü Kullanım Bölgesine" D
 
 ## Danıştay 6. D. 2022/9136 E., 2025/4690 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194848600)
+
 İstanbul İli, Üsküdar İlçesi, ... Mahallesi, ... ada,... parsel sayılı taşınmazı kapsayan alana yönelik Üsküdar Belediye Meclisi'nin... tarihli, ... sayılı kararıyla kabul edilip İstanbul Büyükşehir Belediye Meclisi'nin ... tarihli, ... sayılı kararıyla uygun bulunan 1/1000 ölçekli Üsküdar Merkez Bölgesi Uygulama İmar Planı'nın iptali istenilmiştir.
 
 …
@@ -120,6 +122,8 @@ Davanın yukarıda özetlenen gerekçeyle süreaşımı nedeniyle reddine ilişk
 
 ## Danıştay 6. D. 2023/5941 E., 2025/4249 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187773900)
+
 İzmir ili, Menemen ilçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmazı kapsayan 1/5000 ölçekli Menemen (Merkez, Asarlık, Koyundere, Ulukent, Yahşelli) Nazım İmar Planı Revizyonu ve İlavesinin onaylanmasına dair ... tarihli ve ... sayılı İzmir Büyükşehir Belediye Meclisi kararı ile söz konusu planın devamı niteliğindeki 1/5000 ölçekli nazım imar planı değişikliğinin onaylanmasına ilişkin ... tarih ve ... sayılı İzmir Büyükşehir Belediye Meclisi kararının iptali istenilmiştir.
 
 …
@@ -141,6 +145,8 @@ Bu durumda; 21/07/2020-19/08/2020 tarihleri arasında askıya çıkarılarak ila
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının yukarıda yer verilen gerekçe ile ONANMASINA …
 
 ## Danıştay 6. D. 2023/8492 E., 2025/3965 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191496700)
 
 Mülkiyeti davacılara ait Bursa İli, Mudanya İlçesi, ... Mahallesi, ... ada, ... ve ... parsel sayılı (... Mahallesi, ... ada, ... ve... parsel sayılı) taşınmazları da kapsayan alanda 1/1000 ölçekli Güzelyalı Revizyon Uygulama İmar Planının kabulüne ilişkin Mudanya Belediyesi Meclisinin ... tarih ve... sayılı kararı ve bu kararın tadilen onaylanmasına dair Bursa Büyükşehir Belediye Meclisinin ... tarih ve ... sayılı kararı ile anılan kararlara karşı askı süresinde yapılan ... tarih ve ... sayılı itirazın zımnen reddine dair işlem ve Bursa İli, Mudanya İlçesi, ... ve ... Mahallelerinin bir kısmını kapsayan alana ilişkin 1/5000 ölçekli Güzelyalı Nazım İmar Planı değişikliğinin kabul edilmesine dair Bursa Büyükşehir Belediye Meclisinin ... tarih ve ... sayılı kararı ile bu karara karşı askı süresinde yapılan ... tarih ve ... sayılı itiraz ve...tarihinde yapılan ek itirazın zımnen reddine dair işlemin iptali istenilmiştir.
 
@@ -165,6 +171,8 @@ Davalı Mudanya Belediye Başkanlığının temyiz isteminin kabulüne, temyize 
 
 ## Danıştay 6. D. 2021/10847 E., 2025/3295 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183501600)
+
 Davalı belediye iştiraklerinden olan davacı şirket adına kayıtlı, İstanbul İli, Şişli İlçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmazın "park alanı" olarak ayrılmasına yönelik 1/5000 ölçekli nazım imar planı ve 1/1000 ölçekli uygulama imar planı değişikliklerinin kabulüne ilişkin ... tarihli, ... sayılı İstanbul Büyükşehir Belediye Meclisi kararında belediye meclisinin üye tam sayısının salt çoğunluğuyla ısrar edilmesine yönelik ... tarihli, ... sayılı İstanbul Büyükşehir Belediye Meclisi kararının iptali istenilmiştir.
 
 …
@@ -186,6 +194,8 @@ Davanın yukarıda özetlenen gerekçeyle incelenmeksizin reddine ilişkin Mahke
 …
 
 ## Danıştay 6. D. 2024/7954 E., 2025/1994 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163308000)
 
 Gaziantep ili, Şehitkâmil ilçesi, ..., ..., ... ve ... Mahallelerini kapsayan alanda Şehitkamil Belediye Meclisinin ... tarih ve ... sayılı kararı ile kabul edilerek Gaziantep Büyükşehir Belediye Mecisinin ... tarih ve ... sayılı kararıyla onaylanan 1/1000 ölçekli ilave revizyon uygulama imar planının Gaziantep ili, Şehitkâmil ilçesi, ... Mahallesi ... Ada ... Parsel sayılı taşınmaza ilişkin kısmının iptali istenilmiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2014/4106 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/88172700)
+
 Davacı vekili dava dilekçesinde; davalının 22.04.2011 tarihli 10.000,00 TL bedelli çekin bedelini ödemediğini, hakkında başlattıkları ilamsız icra takibine de haksız yere itiraz ettiğini, çek bedelini ödemeyen davalının müvekkili aleyhine sebepsiz zenginleştiğini belirterek; itirazın iptali ile icra inkar tazminatının davalıdan tahsiline karar verilmesini talep etmiştir.
 
 Davalı vekili cevap dilekçesinde; müvekkilinin, icra takibine konu çeki, kendisine gönderilen malların karşılığı olarak dava dışı .. Ticarete verdiğini, mallarda meyve sineği ve depo çürüklerinin çıkması nedeniyle ilgili kurumlarca ihracaata izin verilmediğini, müvekkilinin aldığı malları çöpe döktüğünü, ..
@@ -38,6 +40,8 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 19. HD 2014/1320 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/106948800)
+
 Davalı taraf davaya cevap vermemiştir.
 
 Mahkemece iddia, cevap ve toplanan deliller doğrultusunda takibe konu çeklerin zaman aşımına uğraması nedeniyle yazılı delil başlangıcı olarak kabul edileceği, davacı şirketin çekleri ciro yoluyla iktisap etmesi nedeniyle davalı şirket ile aralarında temel ilişki olmadığı, her ne kadar çeklerin lehtarı olan dava dışı K. Ltd.Şti.nin alacaklı olduğu belirlense de çeklerdeki keşideci imzasının davalıya ait olmadığının Mersin 1.İcra Hukuk Mahkemesi’nin 2009/28 Esas sayılı dosyasında anlaşıldığı gerekçesiyle davanın reddine karar verilmiş , hüküm davacı vekilince temyiz edilmiştir.
@@ -47,6 +51,8 @@ Dava zamanaşımına uğramış çeklere dayanılarak başlatılan takibe yönel
 SONUÇ: Yukarıda açıklanan nedenlerden dolayı hükmün BOZULMASINA …
 
 ## Yargıtay 11. HD 2013/21552 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/632805800)
 
 Davacı vekili, davalı aleyhine girişilen icra takibinde, Alanya İcra Hukuk Mahkemesinin 2008/517 E. sayılı dosyası ile takibin geri bırakılmasına karar verildiğini ve kararın kesinleştiğini, takibe konu çeklerin kambiyo senedi niteliğinde olduğunu, davalının sebepsiz zenginleştiğini ileri sürerek, 76.600,00 TL'nin çeklerin vade tarihlerinden itibaren işleyecek reeskont faizi ile birlikte davalıdan tahsilini talep ve dava etmiştir.
 
@@ -67,6 +73,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin 
 
 ## Yargıtay 19. HD 2013/18952 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/488416400)
+
 Davalı davaya cevap vermemiştir.
 
 Mahkemece, hükme esas alınan bilirkişi raporuna göre TTK'nun 644. maddesinde düzenlenen sebepsiz zenginleşme davasının bir yıllık zamanaşımına tabi olduğu, bir yıllık sürenin çekin zamanaşımına uğradığı tarihden başlayacağı somut olayda zamanaşımına uğramış çeke dayalı icra takibinin bu bir yıllık süre dolduktan sonra yapıldığı ve böylece davacının 6762 sayılı TTK'nun 644. maddesindeki haktan yararlanamayacağı, anılan yasa maddesinde öngörülen yasal şartların oluşmadığı gerekçesiyle davanın reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
@@ -76,6 +84,8 @@ Taraflar arasındaki uyuşmazlık zamanaşımına uğramış çeke dayanılarak 
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2013/15187 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/489527200)
 
 Davacı, davalı aleyhine çeke dayalı olarak başlatılan icra takibinin davalının haksız itirazı sonucu durduğunu ileri sürerek itirazın iptali ile takibin devamına ve icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
@@ -93,6 +103,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA 
 
 ## Yargıtay 19. HD 2013/13358 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/521835800)
+
 Davalı davaya cevap vermemiştir.
 
 Mahkemece toplanan delillere göre; davalının icra takibine itirazında belirtmiş olduğu senedin lehdar ile arasında gerçekleşen araç alım satımının teminatı niteliğinde olduğu, bir bölümünün sonradan doldurulduğu ve borcun ödendiği yönündeki savunmasını yazılı delille ispat edemediği, davalının bu savunmasının senetteki malen kaydına da uymadığı, bunun yanında davacının işlemiş faiz talebinde kısmen haklı olduğu gerekçesiyle davanın kısmen kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
@@ -104,6 +116,8 @@ Dava konusu bononun takip tarihi itibariyle zamanaşımına uğradığı dosya i
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 11. HD 2013/12863 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1038854800)
 
 Davacı vekili, müvekkilinin meşru hamili olduğu 13.03.2009 keşide tarihli 3.000,00 TL bedelli ve davalı şirket tarafından keşide edilen çeki süresinde muhatap bankaya ibraz ettiğini, çekin ödenmemesi üzerine davalı hakkında takibe giriştiklerini, davalı tarafından takibin iptali için açılan davada çekin kambiyo vasfında bulunmadığından bahisle takibin iptaline karar verildiğini,davalının takibe konu çeke ve çekin altındaki imzaya itirazda bulunmadığını, zımni olarak imzanın kendisine ait olduğunu ve borcun varlığını kabul ettiği ancak dava konusu çekin kambiyo vasfına haiz olmadığına zira söz konusu davada yalnızca keşide tarihinde tahrifat yapıldığını ileri sürdüğünü, davalının keşide ettiği çek bedelini ödememekle TTK'nın 644. maddesi gereği haksız yere zenginleştiğini ileri sürerek, 3.000,00 TL çek bedelinin temerrüt faizle birlikte davalıdan tahsilini talep ve dava etmiştir.
 
@@ -118,6 +132,8 @@ Mahkemece, dosya kapsamına göre; davacının davada ispat yükümlülüğünü
 SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının reddi ile HUMK'un 438/son maddesi uyarınca sonucu itibariyle doğru bulunan kararın ONANMASINA …
 
 ## Yargıtay 19. HD 2013/10431 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/533953600)
 
 Davalı vekili, davaya konu senedin zamanaşımına uğradığını ve bu hususun kesinleştiğini bildirerek davanın reddini savunmuştur.
 
@@ -135,6 +151,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davalı yararına BOZULMASINA 
 
 ## Yargıtay 19. HD 2013/10347 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/533801900)
+
 Davalı ..., duruşmadaki beyanında davacıların murisi ile alışveriş yaptıklarını, murisin verdiği senedi davalı ...'e verdiğini beyan etmiştir.
 
 Mahkemece, toplanan delillere göre; davacıların murisinin icra takibinden önce vefat ettiği, ölü kişi aleyhine icra takibi yapılamayacağı, takibe konu 01/06/2006-29/06/2006- 13/07/2006-20/07/2006 vade tarihli bonoların zamanaşımına uğraması nedeniyle kambiyo senetlerine mahsus yolla takip dayanağı yapılamayacağı, ilgili bonoların teminatı olarak ve bonoların ödenmemesi halinde kullanılmak üzere davacıların murisi tarafından davalı ...'e verilen 130.000 TL tutarlı teminat bonosunun davacıların murisine iade edildiği, bu nedenle takip konusu bonoların ödendiğinin kabulü gerekeceği gerekçesiyle davalı ... yönünden açılan davanın kabulüne, davacıların icra takibi nedeniyle borçlu olmadıklarının tespitine, davalı ... hakkındaki davanın feragat sebebiyle reddine karar verilmiş, hüküm davalı ... vekili tarafından temyiz edilmiştir.
@@ -151,6 +169,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davalı ... yararına BOZULMAS
 
 ## Yargıtay 19. HD 2013/9699 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/572054800)
+
 Mahkemece toplanan deliller ve dosya kapsamına göre; davacı tarafından süresi geçtikten sonra icra takibine konu edilen çekin kambiyo senedi niteliğini kaybettiği, bu itibarla davacı tarafın alacağını başka delillerle ispat etmesi gerektiği, taraflar arasındaki fatura ve fişlerin davacı yanca davalıların cari hesabına kayıt edilmemesi nedeniyle taraflar arasındaki borç-alacak bakiye bilgilerinin görülemediği, yine takip konusu çeke ilişkin olarak davacının ticari defterlerinde herhangi bir kaydın bulunmadığı, davacı tarafın davalılardan olan alacağını ispat edemediği gerekçesiyle davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
 
 Dava zamanaşımına uğramış olan çeke dayalı icra takibine yönelik itirazın iptali istemine ilişkindir.
@@ -164,6 +184,8 @@ Zamanaşımına uğrayan çek nedeniyle kambiyo hukukundan kaynaklanan haklar yi
 SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2013/7332 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/810859200)
 
 Davacı vekili, 25.10.2003 keşide 25.10.2004 vade tarihli 2.500,00 TL bedelli borçlusu davalı ... kefili davalı ... olan bonodan kaynaklanan bakiye alacağın tahsili için girişilen genel haciz yolu ile takibe davalılarca haksız olarak itiraz edildiğini, zamanaşımına uğramış kıymetli evrak vasfını yitirmiş bononun keşideci ile lehdar arasındaki ilişki yönünden yazılı delil başlangıcı niteliğinde olduğunu alacağın tanık dahil her türlü delille ispatlanabileceğini ileri sürerek itirazın iptali ile takibin devamına %40 icra inkar tazminatının davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -179,12 +201,16 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA 
 
 ## Yargıtay 3. HD 2012/18575 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/531464000)
+
 Yukarıda açıklandığı üzere, alacaklı üç yıl içinde müracaat hakkını kullanmadığından zamanaşımına uğramış bono adi senet sayılamayacaktır.Dava konusu bono ile ilgili olarak, vadeyi takip eden üç yıldan sonra sebepsiz zenginleşme hükümlerine göre ve bir yıl içinde borçluya başvurulması gerekmektedir.Somut olayda dava, bonoya ilişkin alacak istemine ilişkindir.
 Bonolarda üç yıllık zamanaşımı süresi dolduktan sonra, bono hamili tarafından B.K.'nun 61 vd. maddeleri uyarınca bir yıllık süre içinde sebepsiz zenginleşme hükümlerine göre alacak davası açılabileceğinden, mahkemece davalının bu yön üzerinde süresinde bulunmuş olduğu zamanaşımı defi hususunun tartışılmaması doğru görülmemiştir.Kabule göre de; dava konusu alacağın dayanağı olan bono senet vasfını kaybetmiş olup buna bağlı olarak bonodaki vadeye ilişkin belirleme hükümsüz hale geldiğinden artık asıl alacağa vade tarihinden itibaren faiz talep edilemez.''...Temerrüt faizi, borçlunun para borcunu zamanında ödememesi ve temerrüde düşmesi üzerine, yasa gereği olarak kendiliğinden, temerrüdü takip eden günden itibaren başlayan ve temerrüt devam ettikçe varlığını sürdüren, hüküm altına alınabilmesi için alacaklının açık bir talebinin varlığı zorunlu olan bir karşılıktır...'' (HGK, 26.05.2004, 2004/12-318-310).
 
 818 sayılı BK'nun 101. maddesinde "Muaccel bir borcun borçlusu alacaklının ihtarıyla mütemerrit olur" hükmü getirilmiştir. 6098 sayılı Borçlar Kanunun 117. maddesinde bu hüküm ''Muaccel bir borcun borçlusu, alacaklının ihtarıyla temerrüde düşer'' şeklinde düzenlenmiştir. Temerrüt, ya bir ihtar ile ya da dava açılması vs. suretiyle gerçekleşir. Alacaklı takip tarihinden evvel davalı borçluyu temerrüde düşürecek bir ihtarda bulunmamış, 19.01.2010 tarihinde davalı aleyhine icra takibi yaptığına göre, temerrüt olgusu bu tarihte gerçekleşmiştir. Somut olayda, asıl alacağa yukarıda anılan takip tarihinden itibaren işlemiş yasal faiz yürütülebilir. Bu nedenle, mahkemece; zamanaşımına uğramış bononun vade tarihinden itibaren işlemiş faizinde hüküm altına alınmış olması, doğru görülmemiştir.Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 11. HD 2012/17828 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1065257300)
 
 Davacı vekili, davalı tarafından müvekkili aleyhine zamanaşımına uğramış çek nedeniyle takip başlatıldığını, borcun bir kısmının haciz ihbarnamesi üzerine T.C. Ziraat Bankası Çeşme Şubesi'nce gönderilen havale ile, bir kısmının ise müvekkili tarafından cebri icra tehditi altında ödendiğini, ödemeden sonra çekin kambiyo senedi vasfını yitirmesine rağmen, çek tazminatı talep edildiğinin ve keşide tarihinden itibaren faiz işletildiğinin tespit edildiğini, alacaklının talebinin hukuka aykırı olduğunu ileri sürerek, müvekkilinden tahsil edilen 6.354,10 Euro çek tazminatı ve 640,71 Euro çekin keşide tarihinden itibaren işlemiş faiz olmak üzere toplam 6.994,81 Euro'nun dövizli mevduata uygulanan en yüksek mevduat faiziyle birlikte istirdatını talep ve dava etmiştir.
 
@@ -202,6 +228,8 @@ SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin sair t
 
 ## Yargıtay 19. HD 2012/14614 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/808450500)
+
 Davacı vekili, müvekkili banka ile ... Ltd. Şti arasında 23/05/2007 tarihinde 100.000,00 TL'lik Genel Kredi Sözleşmesi imzalandığını ve borçlu cari hesabı açılarak kredi kullandırıldığını, borçlu şirketin kullandığı kredinin ödenmesine yönelik olarak iş yaptığı müşterilerinden aldığı bir kısım çekleri müvekkili bankaya verdiğini, çekler ödendiğinde bedellerinin kredi hesabına ödeme olarak yansıtılmasını istediğini, bu kapsamda müşterisi ...'ten aldığı keşidecisi ... olan 25/02/2009 keşideli, ...
 
 …
@@ -218,6 +246,8 @@ Takibe konu çekin keşide tarihi 25.02.2009 olup, aynı tarihte bankaya ibraz e
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 11. HD 2012/14240 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1062974100)
 
 Davacı vekili, müvekkili ile dava dışı Ünlüsoy Yapı Malz. Ltd. Şti. arasında 11.06.2008 tarihli faktoring sözleşmesi imzalandığını, 07.09.2008 keşide tarihli, 33.000 TL bedelli, keşidecisi davalı olan çeki davacıya temlik ettiğini, çeki bankaya ibraz ettiklerini keşidecinin men talimatı gereğince kendilerine ödemede bulunulmadığını, davalının sebepsiz olarak zenginleştiğini ileri sürerek, TTK'nun 644. maddesi uyarınca 33.000 TL'nın faiziyle birlikte davalıdan tahsilini talep ve dava etmiştir.
 
@@ -240,6 +270,8 @@ Somut uyuşmazlık itibariyle davacının temlik aldığı çekin tanziminde ibr
 SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin karar düzeltme isteminin kabulü ile Dairemizin 02.04.2012 Tarih, 2010/14398 Esas- 2012/5097 Karar sayılı onama kararının kaldırılarak yukarıda açıklanan nedenlerle kararın davalı yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2012/12749 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/808006900)
 
 Mahkemece, yapılan yargılama sonunda toplanan delillere göre; Türk Ticaret Kanunu'nun 644. maddesi gereği sebepsiz zenginleşmeye dayalı itirazın iptali davasında takip tarihi itibariyle kambiyo vasfını yitiren çek nedeniyle 1 yıllık zamanaşımının dolmadığı, ispat külfetinin davalıda olduğu, söz konusu çekin davalı yüklenicinin inşa ettiği sitenin kanal bağlantı işinin yapımı karşılığında davacıya verildiği, davalının iş bedelini ödediğini ispat edemediği gerekçesiyle davacının davasının asıl alacağa ilişkin kısmın kabulüne, işlemiş faize ilişkin talebin reddine, davalı tarafça icra takip dosyasına yapılan itirazın iptali ile takibin asıl alacak üzerinden işleyecek yasal faizi ile birlikte takibin devamına, fazla istemin reddine ve %40 icra inkar tazminatının davalıdan alınarak davacıya verilmesine karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
 

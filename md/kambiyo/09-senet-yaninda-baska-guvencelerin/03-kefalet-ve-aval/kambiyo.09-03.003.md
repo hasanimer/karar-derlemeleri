@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 19. HD 2020/694 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/586396000)
+
 Davalı vekili, davacının taşınmazı üzerinde tesis edilen ipoteğin dava dışı ...'nin sadece kredi sözleşmesinden kaynaklanan borçlarını değil davalı bankaya olan tüm borçlarını teminat altına aldığını, ipotek senedinde davalının kambiyo senetlerinden de sorumlu olduğunun belirtildiğini savunarak davanın reddini istemiştir.
 
 Mahkemece, yapılan yargılama ve benimsenen bilirkişi raporuna göre, ipotek ile teminat altına alınan genel kredi sözleşmesinden doğan borcun kapatıldığı konusunda taraflar arasında ihtilaf bulunmadığı, dava dışı ... tarafından dava dışı bir şirket lehine keşide edilen ve tahsil amacı ile davalı bankaya ciro edilen çekin ipoteğin teminatı kapsamında olmadığı gerekçesiyle davanın kabulüne karar verilmiş, hükme karşı davalı vekili tarafından istinaf kanun yoluna başvurulmuştur.
@@ -34,9 +36,13 @@ Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, deli
 
 ## Yargıtay 12. HD 2019/17365 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/551081600)
+
 6098 sayılı Türk Borçlar Kanunu’nun 584/1. maddesinde “Eşlerden biri mahkemece verilmiş bir ayrılık kararı olmadıkça veya yasal olarak ayrı yaşama hakkı doğmadıkça, ancak diğerinin yazılı rızasıyla kefil olabilir; bu rızanın sözleşmenin kurulmasından önce ya da en geç kurulması anında verilmiş olması şarttır.” şeklinde yer alan düzenleme karşısında, icra takibine dayanak olan bono kefili sanığın dosya içerisinde mevcut nüfus kaydına göre takip konusu bononun düzenlenme tarihinde evli olduğu ve bononun düzenlenmesi öncesinde veya sonrasında eşinin rızasının alınıp alınmadığının tespit edilmemesi karşısında, sanığın bono kefilliğinin ve bu bono sebebiyle yapılan icra takibi ile verilen taahhüdün geçersiz olduğu cihetle, sanığın beraatine karar verilmesi gerektiği gözetilmeden, itirazın kabulü yerine yazılı şekilde reddine karar verilmesinde, isabet görülmediği gerekçesiyle 5271 Sayılı Ceza Muhakemesi Kanunu’nun 309.maddesi uyarınca anılan kararın kanun yararına bozulması isteminde bulunulmakla gereği görüşülüp düşünüldü;
 
 ## Yargıtay 12. HD 2017/15573 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/387799200)
 
 6102 sayılı T.T.K.’nun 778. maddesinin göndermesi ile bonolar hakkında da uygulanması gereken aynı Kanunun 701. maddesi gereğince; bononun yüzüne konulan her imza aval niteliğinde olduğundan ve bono üzerine "kefil" ibaresi konsa dahi bu ibare, aval olarak nitelendirileceğinden, takip dayanağı senedi kefil sıfatıyla imzalayan muteriz borçlu da aval veren sıfatını taşır.
 
@@ -48,6 +54,8 @@ SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukar
 
 ## Yargıtay 12. HD 2017/8360 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/363589500)
+
 Aval ile kefaleti birbirinden ayırmak gereklidir. Kefalet, fer'i nitelikte olmasına karşın, aval, bağımsız ve aslî bir nitelik taşır. Aval veren, lehine aval verilenin ileri sürebileceği ve senedin şekline ilişkin olanlardan başka geçersizlik sebeplerini def'i veya itiraz olarak alacaklıya karşı ileri süremez. Oysa kefil, asıl borçluya ait kişisel def’ilerden yararlanabilir. Kefaletin, mutlaka asıl borç senedi üzerinde gösterilmesine lüzum olmadığı halde, aval şerhinin mutlaka poliçe, bono veya alonj üzerine yazılması gerekir. Bono üzerine "kefil" ibaresi konsa dahi bu, aval olarak nitelendirilir ve aval veren, bonoda kimin için taahhüt altına girmişse onun gibi sorumlu olur(6102 sayılı TTK.’nun 778/3,702).
 
 …
@@ -55,6 +63,8 @@ Aval ile kefaleti birbirinden ayırmak gereklidir. Kefalet, fer'i nitelikte olma
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 19. HD 2017/4380 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/395669100)
 
 Davacı vekili, müvekkili aleyhine davalının başlattığı icra takiplerine ait borçların sonlandırılması amacıyla müvekkilinin kızı ve yetkili temsilcisi olan ... ile davalı vekilinin 08.06.2012 tarihli protokol imzaladıklarını, protokole göre icra dosyalarının toplam borcu olan toplam 55.836 TL bedeline karşılık gelmek üzere her biri 5000 TL bedelli senetlerin ... tarafından davalıya verildiğini, protokol ile borcun yenilendiğini, protokol ile verilen senetlerden vadesi gelenler ödenmesine rağmen davalının icra dosyalarındaki hacizleri sürdürerek mükerrer tahsilat yapmaya çalıştığını ileri sürerek, söz konusu icra dosyaları sebebiyle davalıya borçlu olunmadığının tespitine karar verilmesini talep ve dava etmiştir.
 
@@ -68,6 +78,8 @@ SONUÇ : Yukarıda açıklanan sebeplerle hükmün BOZULMASINA …
 
 ## Yargıtay 11. HD 2016/9022 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/278723700)
+
 Mahkemece, kredinin ipotek karşılığı kullandırıldığı ve alacağın rehinle temin edildiği, bu haliyle rehinle teminat altına alınmış bulunan bir alacak hakkında ihtiyati haciz kararı verilemeyeceği gerekçesi ile itirazın kabulüne, ihtiyati haciz kararının kaldırılmasına karar verilmiştir.
 
 …
@@ -80,6 +92,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle alacaklı vekilinin temyiz itirazların
 
 ## Yargıtay 12. HD 2015/24880 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/138153300)
+
 Alacaklı tarafından bonoya dayalı olarak kambiyo senetlerine mahsus haciz yolu ile borçlular E... D... ve Ş.. Ö.. aleyhine yapılan takibe karşı bonoda kefil olarak adı yazılı olan Ş.. Ö.. tarafından senette imzasının bulunmadığı ve kefaletin Türk Borçlar Kanunu'nun 584. maddesi uyarınca geçerli olmadığı belirtilerek hakkındaki takibin iptali talep edilmiş, mahkemece şikayetin kabulü ile takibin davacı kefil Ş.. Ö.. yönünde iptaline karar verildiği görülmüştür.
 
 Somut olayda, takip dayanağı bononun incelemesinde kefil olarak gösterilen Ş.. Ö..'in adının karşısında imzasının bulunmadığı anlaşılmıştır. Takip dosyası içerisinde bu borçlunun icra kefili olduğuna dair bir tutanak da tespit edilememiştir. Ayrıca alacaklı vekilinin temyiz dilekçesinde, şikayetçi borçlunun takibe ilişkin olarak icra kefaletinin olmadığını belirtmesi karşısında, mahkeme gerekçesindeki icra kefaletine ilişkin tespitler doğru değildir.
@@ -90,9 +104,13 @@ SONUÇ: Alacaklının temyiz itirazlarının reddi ile sonucu doğru mahkeme kar
 
 ## Yargıtay 12. HD 2015/23384 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/434453400)
+
 Bu cümleden olarak, TTK’nun 690. maddesi yollaması ile bonolarda da uygulanması gereken aynı Kanunun 661. maddesinde, poliçeyi kabul edene (bonolarda keşideciye ve dolayısıyla kefile) karşı açılacak davaların vadenin geldiği tarihten itibaren 3 (üç) yıl geçmekle zamanaşımına uğrayacağı öngörülmüştür. Öyleyse; alacaklı, senet borçlusu keşideciye karşı senetten doğan alacak hakkını vadeden itibaren 3 (üç) yıl içinde kullanmadığında borçluya karşı müracaat hakkını yitirecek; senedin “bono” vasfında bir değişiklik söz konusu olmadığı için de, genel haciz yoluyla dahi olsa keşideciye karşı müracaat olanağı kalmayacaktır.Somut olayda; takip dayanağı belgenin zamanaşıma uğramış bono olduğu anlaşılmakla, İİK'nun 68/1. maddesi anlamında itirazın kaldırılmasını sağlayan bir belge niteliğinde değildir.O halde; mahkemece, itirazın kaldırılması isteminin reddi gerekirken, kabulü yönünde yanılgılı gerekçe ile yazılı şekilde hüküm tesisi isabetsizdir.SONUÇ : Borçluların temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428.
 
 ## Yargıtay 12. HD 2015/12501 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/170479100)
 
 Bononun vade tarihi itibariyle yürürlükte bulunan 6762 Sayılı TTK'nun 690.maddesinin yollaması ile uygulanması gereken aynı yasanın 661/1.maddesi gereğince, bonoda keşideci ve onun gibi sorumlu olan kefile (avaliste) karşı yapılacak takiplerde zamanaşımı süresi üç yıldır.
 
@@ -101,6 +119,8 @@ Bononun vade tarihi itibariyle yürürlükte bulunan 6762 Sayılı TTK'nun 690.m
 SONUÇ : Borçlunun karar düzeltme isteminin kabulü ile Dairemizin 25.12.2014 tarih ve 2014/25929 E., 2014/31599 K. sayılı onama kararının kaldırılmasına …
 
 ## Yargıtay 19. HD 2015/466 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/190133800)
 
 Mahkemece, yapılan yargılama sonunda; taraflar arasındaki protokolde daha önceki borç nedeniyle verilen çeklerin iade edilmemesi halinde senedin bedelsiz kalacağının yazılı olduğu, ancak çeklere ilişkin icra takip dosyası resmi olarak kapatılmadığından söz konusu çeklerin halen icra dosyasında olduğu, icra tahsil harçları yatırılmadığı için çek asıllarının alınıp borçluya iade edilemediği, protokole göre resmi harç ve masraflardan borçlunun sorumlu olduğu, davaya konu bono bedelinin de ödenmediğinin anlaşıldığı gerekçesiyle davanın reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
 
@@ -112,6 +132,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 12. HD 2014/16841 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/85544100)
+
 6102 Sayılı TTK'nun 776/1. maddesinin (b) bendinde bono veya emre yazılı senedin kayıtsız ve şartsız belirli bir bedeli ödemek vaadini içermesi gerektiği, 777. maddesinde de bu unsuru içermeyen bir senedin bono sayılmayacağı hükme bağlanmıştır.
 
 Somut olayda, takibin tarafları arasında düzenlenen 14.12.2009 tarihli kefalet sözleşmesinde borçlunun dava dışı Yavuzlar şirketinin borcuna kefil olduğu, takibe konulan iki senedin vade ve miktarları belirtildikten sonra sözleşmenin 3. maddesinde "Belirtilen senetler kefil olan tarafından borçlu .. İnşaat şirketinin borcuna karşılık olarak verilmiş olup alacaklı ile borçlu arasında alacak – borç ilişkisi sona erince kefaletten kaynaklanan borç da sora ermiş olacaktır." şeklinde düzenlendiği, sözkonusu maddenin yukarıda açıklanan yasa maddesinde belirtilen ve bononun kayıtsız şartsız muayyen bir bedeli ödeme vaadini içermesi gerektiğine ilişkin hükme aykırı olduğu anlaşılmaktadır. Bu haliyle senetten doğan alacağın varlık ve miktarı ile tahsilinin gerekip gerekmediği yargılamaya muhtaç hale geldiğinden takibe dayanak senet bono vasfını kaybetmiş olup bu haliyle kambiyo senetlerine özgü takibe konulamaz.
@@ -122,6 +144,8 @@ SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukar
 
 ## Yargıtay 19. HD 2014/5638 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/106857000)
+
 Mahkemece, toplanan deliller ve bilirkişi raporuna göre, takibe konu bonolardan ve 15.10. 2008 tarihli sözleşmeden kaynaklanan borçların ödenmesi gerekçesiyle asıl davanın ve asıl davada davalının tazminat talebinin reddine; Birleşen İstanbul 11.
 
 …
@@ -131,6 +155,8 @@ Açıklanan bono metnindeki ifade ve teslim tesellüm belgesi içeriği gözetil
 SONUÇ : Yukarıda açıklanan nedenlerle asıl dava yönünden hükmün davacılar yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2013/6716 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/810679100)
 
 Mahkemece toplanan deliller ve dosya kapsamına göre; dava konusu senetlerin verilmesine dayanak oluşturan Antalya 4. İcra Müdürlüğünün 2002/574 esas no.lu dosyasında mündemiç olan alacağın muacceliyet tarihinden itibaren 10 yıllık zamanaşımı süresi içerisinde takibe girişilmediğinden davanın zamanaşımı nedeniyle reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
 
@@ -146,6 +172,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 19. HD 2013/6583 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/810079600)
+
 Davacı vekili, davalı şirketin müvekkili şirketten almış olduğu muhtelif emtia karşılığı dava konusu üç adet çeki keşide ederek diğer davalıların cirosu ile müvekkili şirkete verdiğini, çeklerin karşılıksız kalması üzerine davalılar aleyhine icra takibine girişildiğini, takibin kesinleştiğini ancak borçluların haczi kabil mal varlığına ulaşılamadığından icra dosyasının takipsiz kaldığını, bilahare yenilendiğini, ancak davalılar vekilinin takip konusu çeklerin zamanaşımına uğradığından bahisle yaptığı şikayet üzerine İcra Hukuk Mahkemesi’nce icranın geri bırakılmasına karar verildiğini, kararın kesinleştiğini, davalıların çeklerdeki imzalara bir itirazları mevcut olmayıp, alacak miktarının davalıların kabulünde olup, temel ilişkide davalılardan faturalara dayalı olarak 69.000.00 TL.müvekkili şirketin alacağı bulunduğunu iddia ederek müvekkili şirketin davalılardan 69.000.00 TL.alacağının halen mevcut olduğunun, zamanaşımına uğramadığının tespitine karar verilmesini talep ve dava etmiştir.
 
 Davalılar davaya cevap vermemişlerdir.
@@ -156,6 +184,8 @@ miktarın açıkça yazılı olması koşullarına bağlayan hükmü uyarınca, 
 Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 12. HD 2013/288 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/55593000)
 
 Mahkemece yaptırılan inceleme sonucunda grafoloji ve sahtecilik uzmanı bilirkişinin düzenlediği 08/04/2011 tarihli ve 22/08/2011 tarihli raporlarda bonolardaki kefil imzalarının borçlu C... G....nun eli ürünü olup olmadığının tespit edilemediğinin bildirildiği görülmektedir.
 
@@ -168,6 +198,8 @@ SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile mahkeme karar�
 
 ## Yargıtay 12. HD 2012/35288 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/620749200)
+
 Borçlar Kanunu'nun 114. (6098 sayılı Türk Borçlar Kanunu'nun 133.) maddesinde; "Mevcut bir borç için kambiyo taahhüdünde bulunmak veya yeni bir alacak senedi veya yeni bir kefaletname imza etmek tecdidi tazammun etmez. Bununla beraber, bu hükmün aksine dair addolunan mukaveleler muteberdir" düzenlemesine yer verilmiştir. Yenileme, yeni bir borcun ihdası suretiyle eski borcun ıskatı anlamına gelir. Yeni alacağın eskisi yerine kaim olması, önemli iki sonuç doğurur. Birisi, eski alacağı sakatlayan fesat sebeplerinin ve iş bu alacağa karşı ileri sürülebilen def'ilerin yeni alacağa tesir etmemesi, diğeri de eski alacağa ilişkin teminatların eski alacakla birlikte sâkıt olmasıdır. Borçlar Kanunu'nun 114/2. (6098 Sayılı Türk Borçlar Kanunu'nun 133/2.) maddesinde yer alan karineye göre, yenileme iddiasında olan kimse, tarafların bu husustaki anlaşmasını ispat ile mükelleftir. Kural olarak, açık bir anlaşma olmaksızın, kambiyo senedine bağlı bir borcun süresinin salt yeni bir senet düzenlenerek uzatılması yenileme anlamına gelmez. Ne var ki, eski kambiyo senedinin iadesi karşılığında daha uzun süreli yeni bir kambiyo senedi verilmesi yönünde anlaşma, yenileme mahiyetindedir (HGK.
 30/03/2005 gün 2005/12-188 E.-2005/204 K.). Bu açıklamalar ışığında, sonuç olarak, alacaklının eski senedi iadesi veya iade iradesini ortaya koyması ya da eski borç için ödeme makbuzu düzenlemesinin zımni yenileme olarak kabulü gerekecektir.
 
@@ -179,11 +211,15 @@ SONUÇ :Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yuk
 
 ## Yargıtay 12. HD 2012/5383 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/63463500)
+
 Takip alacaklısı, takip dayanağı bonoda lehtar sıfatını taşımakta olup, lehtar, bonodaki imzanın keşideci lehine aval veren (kefil) borçluya ait olup olmadığını bilebilecek durumdadır. Bonodaki imzanın borçlunun eli ürünü olduğunu kontrol etmeden ya da imzanın huzurunda atılmasını sağlamadan bonoyu alan alacaklı imzaya itirazı kabul edilen keşideci lehine aval veren (kefil) borçluya karşı başlattığı takipte kötü niyetli ve ağır kusurlu kabul edilmelidir. O halde, Mahkemece alacaklının takip konusu asıl alacağın %20’si nispetinde icra inkar tazminatına mahkum edilmesi gerekirken yazılı gerekçe ile bu istemin reddine karar verilmesi isabetsizdir.
 
 SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2012/3534 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/60305800)
 
 İcra takibinin dayanağı olan 10.09.2008 tanzim, 29.08.2009 vadeli 37.000,00 TL bedelli senedin tanzim yerinin bulunmadığı tespit edilmiştir. TTK.nun 688/6. maddesinde, bonoda tanzim yerinin zorunlu unsur olduğu belirtilmiştir. Bu durumda, takip dayanağı belge bono vasfında olmayıp adi senet niteliğindedir. Borçlu M.,, Ç.. ise takip dayanağı senedi kefil olarak imzalamıştır. Dayanak belge kambiyo senedi vasfında olmadığından, borçlunun kefaletinin de adi kefalet niteliğinde olduğunun kabulü gerekir.
 
@@ -195,6 +231,8 @@ SONUÇ :Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukar�
 
 ## Yargıtay 12. HD 2011/28458 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/67525500)
+
 818 Sayılı Borçlar Kanununun 114. maddesi "Mevcut bir borç için kambiyo taahhüdünde, bulunmak veya yeni bir alacak senedi veya yeni bir kefaletname imza etmek tecdidi tazammun etmez. Bununla beraber, bu hükmün aksine dair addolunan mukaveleler muteberdir." düzenlemesine yer vermiştir. Yenilere (tecdit) yeni bir borcun ihdası sureti ile eski bir borcun iskatı anlamına gelir. Borçlar Kanununun 114/2. maddesindeki karineye göre bir tecdit iddiasında olan kimse, tarafların bu husustaki anlaşmasını ispat ile mükelleftir. Kural olarak, açık bir anlaşma olmaksızın salt yeni bir senet düzenlenmesi tecdit anlamına gelmemektedir. Kambiyo senedine bağlı bir borcun süresi salt yeni bir senetle uzatılırsa bu yenileme değildir. Ancak eski kambiyo senedinin iadesi karşılığında daha uzun süreli yeni bir kambiyo senedi verilmesi yönündeki anlaşma yenileme mahiyetindedir (HGK. 30.03.2005 gün, 2005/12-188 E., 2005/204 K.)
 
 …
@@ -202,6 +240,8 @@ SONUÇ :Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukar�
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 19. HD 2011/8242 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/811028600)
 
 Davacı vekili, müvekkilinin, ortaklığı bulunduğu ... Plastik Ltd. Şti. adına davalı bankadan Mart 2004 tarihinde kredi kullanarak kendisine ait taşınmaz üzerinde davalı banka lehine ipotek tesis ettirdiğini, müvekkilinin 2005 yılında şirket ortaklığından ayrıldığını ve borç ödendiğinden davalı bankaya müracaat ederek ipoteğin kaldırılmasını talep ettiğini ancak gönderilen ihtarnameye rağmen de ipoteğin kaldırılmadığını bildirerek söz konusu ipoteğin, ipoteğe konu kredi sözleşmesindeki borcun ödenmesi nedeniyle kaldırılmasına karar verilmesini talep ve dava etmiştir.
 
@@ -217,6 +257,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle hükmün davalı yararına BOZULMASINA
 
 ## Yargıtay 12. HD 2010/28008 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/71104700)
+
 Kural olarak avalin amacı senedin ödenme ihtimalini artırmak ve tedavülünü güçlendirmek düşüncesi ile kambiyo hukukunda yapılan bir işlem olmasıdır. O nedenledir ki lehine aval verilen kimse bono da mutlaka borçlu konumunda olmalıdır. Bonodaki borçtan sorumlu olmayan kişi için verilen aval geçersizdir.
 
 Bu kurallar ışığında somut olayın incelenmesinde; keşideci borçlu T. Ö..'ın düzenlediği senet de F. Ö.. lehtar konumundadır. Bonodaki borçdan sorumlu olmayan lehtarın kefil (avalist) olarak senedin ön yüzüne koyduğu aval şerhi geçersiz olup, bono vasfına etkili değildir. İcra mahkemesinin gerekçesinde yer aldığı gibi bu durumda alacaklı ve borçlu sıfatının birleşmesinden söz edilemez. O halde senet, TTK.nun 688.maddesinde yazılı unsurları hali bono vasfında olup, kambiyo takibine konu edilmesinde usul ve yasaya uymayan bir yön bulunmamaktadır. Bu itibarla borçlunun takip hukukuna ilişkin olarak yaptığı sair itirazların (borca, işlemiş faize, faiz oranına) yöntemince incelenerek karar verilmesi gerekirken somut olaya uygun düşmeyen gerekçe ile yazılı şekilde takibin iptaline dair hüküm tesisi isabetsizdir.
@@ -224,6 +266,8 @@ Bu kurallar ışığında somut olayın incelenmesinde; keşideci borçlu T. Ö.
 SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda (2) nolu bentte yazılı nedenlerle İ.İ.K. 366 ve H.U.M.K.’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2010/17040 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/66622600)
 
 TTK’nun 690.maddesi yollamasıyla bonolar hakkında da uygulanan aynı yasanın 613/3.maddesine göre bononun önyüzüne atılan her imza aval niteliğinde olduğundan ve bono üzerine “kefil” ibaresi konulsa dahi, bu “aval” olarak nitelendirileceğinden, takip dayanağı bonoları kefil sıfatıyla imzalayan borçlu aval veren sıfatını taşır. TTK’nun 614.maddesi hükmüne göre de aval veren kimse kimin için taahhüt altına girmiş ise tıpkı onun gibi sorumludur. Ayrıca TTK’nun 636.maddesi hükmü gereğince de, kambiyo senetlerinde müteselsil sorumluluk esası olduğundan bu tür senetlerde imzası olan herkes hamile karşı müteselsilen sorumludur.
 

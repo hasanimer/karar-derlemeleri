@@ -88,6 +88,8 @@ Temyize konu ... Bölge İdare Mahkemesi ...İdare Dava Dairesinin ... tarih ve 
 
 ## Danıştay 4. D. 2025/549 E., 2025/1153 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183543200)
+
 Davacı tarafından, İzmir ili, Çeşme ilçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmazda bulunan yapı hakkında 3194 sayılı İmar Kanunu'nun geçici 16. maddesi uyarınca ... tarih ve ... belge numaralı yapı kayıt belgesinin alındığı, 26/12/2019 tarihli ve 30990 sayılı Resmi Gazete'de yayımlanan 396 sıra numaralı Milli Emlak Genel Tebliği uyarınca yapı kayıt belgesi düzenlenen yapının bulunduğu Hazine adına kayıtlı taşınmazın tarafına satılması için 27/12/2019 tarihli dilekçe ile başvuru yapıldığı, söz konusu başvurunun 26/12/2019 tarihli ve 30990 sayılı Resmi Gazete'de yayımlanan 396 sıra numaralı Milli Emlak Genel Tebliği'nin 4. maddesinin birinci fıkrasının (l) bendi uyarınca, uyuşmazlık konusu taşınmaz üzerinde bulunan yapının konteyner olduğu, sabit taşınmaz bulunmadığı, konteynerin taşındığı, ayrıca ilave bina yapıldığı gerekçesiyle reddedildiği;
 3194 sayılı İmar Kanunu'nun geçici 16. maddesinde üzerinde yapı kayıt belgeli yapılar bulunan Hazine'ye ait taşınmazların yapı malikine satışlarına ilişkin herhangi bir sınırlamaya yer verilmediği, bu konuda sınırlamalar getiren dava konusu Tebliğ hükümlerinin, Kanun'a aykırı olduğu, belirtilen nedenlerle, dava konusu işlemlerin iptali gerektiği ileri sürülmektedir.
 
@@ -97,6 +99,8 @@ Davacı tarafından, İzmir ili, Çeşme ilçesi, ... Mahallesi, ... ada, ... pa
 Yapı Kayıt Belgesinin yapının kullanım amacına yönelik olduğu, Yapı Kayıt Belgesi alınan yapıların, Hazineye ait taşınmazlar üzerine inşa edilmiş olması halinde, bu taşınmazların Bakanlığa tahsis edileceği, Yapı Kayıt Belgesi sahipleri ile bunların kanuni veya akdi haleflerinin talepleri üzerine taşınmazların Bakanlıkça rayiç bedel üzerinden doğrudan satılacağı; Yapı Kayıt Belgesinin, yapının yeniden yapılmasına veya kentsel dönüşüm uygulamasına kadar geçerli olduğu, Yapı Kayıt Belgesi düzenlenen yapıların yenilenmesi durumunda yürürlükte olan imar mevzuatı hükümlerinin uygulanacağı; bu maddenin uygulanmasına ilişkin usul ve esasların Bakanlık ve Maliye Bakanlığı tarafından müştereken belirleneceği kurala bağlanmıştır.
 
 ## Danıştay 6. D. 2018/5259 E., 2024/7589 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131019200)
 
 Yapı Kayıt Belgesi Verilmesine İlişkin Usul ve Esaslar" başlıklı Tebliğin 8. maddenin 2. fıkrasındaki, yatırılan bedelin geri alınmayacağı ibaresinin idari bir yaptırım olduğu ve tebliğ ile düzenlenmesinin mümkün olmadığı, 4. maddenin 1. fıkrasının 5. bendinde yer alan "...31.12.2017..." tarihinin eşitliğe aykırı olduğu, zira bu tarihten sonra yapımına başlanan, kanun ve tebliğe kadar yapılan yapılar için belge verilmemesinin eşitlik ilkesi ile bağdaşmayacağı, 5. maddenin 1. fıkrasının b bendinin 5 numaralı cümlesindeki "lüks binalardan" ibaresinden kastedilenin ne olduğunun anlaşılamadığı, hastaneler ile lüks binaların bir tutulmasının da sosyal devlet anlayışı ile bağdaşmadığı, 5. maddenin 2. fıkrasının a bendinde belirsizliklerin bulunduğu, yapı ruhsatı bulunduğu halde yapı kullanma izni belgesi bulunmayan yapılardan bahsedilmediği, bedele eşit olarak katılım zorunluluğunun adaletsizlik olduğu, zira her bağımsız bölümün ekonomik değerinin farklı olduğu, 6. maddenin 2. fıkrasında yer alan “geçici olarak” ibaresinin mevzuata aykırı olduğu, verilen yapı kayıt belgesinin sağladığı imkanların daimi olması gerektiği, 6. maddenin 3. fıkrasının eşitlik ilkesine aykırı olduğu, yakın
 zamanda yapısı yıkılan veya ceza ödeyen vatandaşlar açısından adaletsizlik oluştuğu, yine 3194 sayılı Kanunun 42. maddesi uyarınca para cezalarının denetim şirketine veya yapı sahibine uygulandığı halde, Tebliğ ile getirilen düzenlemelerde yapı denetim şirketlerinin durumunun düzenlenmediği, 6. maddenin 8. fıkrasının mevzuata aykırı olduğu, zira yapı kullanma izin belgesi alınmadan işyeri açma ve çalışma ruhsatı düzenlenemeyeceği, 7. maddesinin 1 numaralı bendinde taksitlendirme imkanı tanınırken 4 numaralı bendinde tanınmamasının eşitliğe aykırı olduğu, 9. maddenin 1. fıkrasının son cümlesinde sorumluluğun maliklere bırakılmasının hukuka aykırı olduğu, zira doğacak zarardan idarelerin sorumlu olması gerektiği, 10. maddenin 2. fıkrasında yer alan “yanlış beyanda” ibaresinin Türk Ceza Kanununa aykırı olduğu ileri sürülmüştür.
@@ -141,6 +145,8 @@ Davanın yukarıda özetlenen gerekçeyle reddi yolundaki ... İdare Mahkemesini
 
 ## Danıştay 4. D. 2023/7400 E., 2024/1181 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1060330600)
+
 Bursa İli, Mudanya İlçesi, … Mahallesi, … Caddesi, No: … adresinde faaliyette bulunan ve davacı tarafından işletilen "… " ünvanlı işyeri hakkında düzenlenen … tarih ve … sayılı işyeri açma ve çalışma ruhsatının iptaline ilişkin … tarih ve … sayılı Mudanya Belediye Başkanlığı işleminin iptali istenilmiştir.
 
 …
@@ -163,6 +169,8 @@ Anılan Koruma Kurulunun … tarih ve … sayılı yazısında, söz konusu taş
 Temyize konu … Bölge İdare Mahkemesi … İdare Dava Dairesinin … tarih ve E:… , K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2021/9272 E., 2023/3114 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/987792900)
 
 …
 

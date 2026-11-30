@@ -66,6 +66,8 @@ Temyize konu ... Bölge İdare Mahkemesi ...İdare Dava Dairesinin ... tarih ve 
 
 ## Danıştay 4. D. 2025/873 E., 2025/4844 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194695400)
+
 …
 
 ... İdare Mahkemesince verilen ...tarih ve E:..., K:... sayılı kararda; genel nitelikli tespitler içeren, ruhsata aykırılıkları somut olarak ortaya koymayan... tarih ve ... sıra nolu yapı tatil tutanağı esas alınarak tesis edilen dava konusu işlemde hukuka uygunluk bulunmadığı sonucuna varılmıştır. Belirtilen gerekçelerle dava konusu işlemin iptaline karar verilmiştir.
@@ -94,6 +96,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Danıştay Dördünc�
 
 ## Danıştay İdare Dava Daireleri Kurulu 2023/2896 E., 2024/1838 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107629000)
+
 …
 
 ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; İstanbul ili, Sarıyer ilçesi, ...
@@ -109,6 +113,8 @@ Dosyanın incelenmesinden; İstanbul ili, Sarıyer ilçesi, ... Mahallesi, ... a
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin İdare Mahkemesi kararına yönelik yapılan istinaf başvurusunun reddi yolundaki ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:...
 
 ## Danıştay İdare Dava Daireleri Kurulu 2023/2475 E., 2024/1347 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1084907300)
 
 …
 
@@ -132,6 +138,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin İdare Mahkemesi kara
 
 ## Danıştay İdare Dava Daireleri Kurulu 2023/1644 E., 2024/1184 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1070979100)
+
 Davalı idare tarafından, Danıştay Altıncı Dairesince verilen kararın usul ve hukuka uygun olduğu ve temyiz dilekçesinde öne sürülen nedenlerin, kararın bozulmasını gerektirecek nitelikte olmadığı belirtilerek temyiz istemlerinin reddi gerektiği savunulmaktadır.
 
 …
@@ -144,6 +152,8 @@ Ancak, 8 inci maddenin ikinci fıkra hükümleri saklıdır." şeklindeki kurald
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Danıştay Altıncı Dairesinin temyize konu 20/02/2023 tarih ve E:2021/3238, K:2023/1612 sayılı kararının BOZULMASINA …
 
 ## Danıştay 4. D. 2023/7280 E., 2024/1180 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1060331200)
 
 Davalı idare tarafından; öncelikle dava konusu taşınmazın kıyı kenar çizgisi içerisinde kalması nedeniyle adli yargıda tapusunun terkinine karar verilerek, kamuya terk edildiği, ayrıca taşınmazın tescilli yapı karşısında bulunması nedeniyle yapılacak değişikliklerde izin gerektiği, söz konusu taşınmazda yapılan değişiklikler nedeniyle 3194 sayılı Kanun gereğince para cezası ve yıkım kararı verildiği, taşınmazın kentsel sit alanında kalması nedeniyle uyuşmazlığın 2863 sayılı Kanunu ilgilendirdiği, 2863 sayılı Kanunun 61. maddesine göre de belediyelerin Koruma Yüksek Kurulu ve Koruma Bölge Kurulu kararlarına uyma zorunluluğunun bulunduğu, kentsel sit alanında kalan ve yürürlükteki koruma amaçlı imar planında konut alanı olarak gösterilen taşınmaza ticaret işleviyle işletme ruhsatı verilmesinde ve taşınmazın karşısındaki tescilli yapıya rağmen kurulun izni alınmadan inşa edilmesinde 2863 sayılı Kanuna muhalefet bulunması nedeniyle Koruma Kurulu tarafından talep edilmesi üzerine dava konusu işlemin tesis edildiği, ayrıca taşınmaz hakkında yapı kayıt belgesi düzenlenmiş ise de bu durumun taşınmazdaki aykırılığı ortadan kaldırmadığı iddia edilerek, temyize konu kararın bozulması
 gerektiği ileri sürülmüştür.
@@ -159,6 +169,8 @@ Bursa Kültür Varlıklarını Koruma Bölge Kurulunun … tarih ve … sayılı
 Temyize konu … Bölge İdare Mahkemesi … İdare Dava Dairesinin …tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 5. D. 2022/7148 E., 2023/15111 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1063030800)
 
 Dava konusu kararın usul ve yasaya aykırı olduğu, vuku bulduğu belirtilen olayların aslının soruşturma raporunda belirtildiği gibi olmadığı, bu hususun disiplin soruşturması aşamasında davalı idareye verilen savunmada da detaylı şekilde açıklandığı, soruşturma raporunda yer alan husumetli tanık beyanlarına göre meslekten çıkarma cezası verilmesinin hukuka uygun olmadığı, düğün döneminde alınan borcun rüşvet olarak değerlendirilemeyeceği, eşinin ailesinin ekonomik durumunun yerinde olduğu, düğün aşamasında borç alınmasının hayatın olağan akışına uygun olduğu, bu durumun basit bir araştırma ile ortaya çıkacağı, soruşturma dosyasında şahsına hangi suçun isnat edildiğinin açıkça belirtilmediği, bu hususun hukuki güvenlik ilkesine aykırı olduğu, isnat edilen fiilleri net olarak bilmemesinden dolayı savunma hakkının kısıtlandığı, masumiyet karinesinin ihlal edildiği, hakkında kesinleşmiş bir mahkumiyet kararı bulunmadığı, eşinin kız kardeşinin soruşturmayı yürüten müfettiş hakkındaki şikayetinin araştırılmadığı, soruşturma dosyasındaki savunmalarının dikkate alınması gerektiği, dava konusu kararın hukuka aykırı olduğu ileri sürülerek iptali istenilmektedir.
 
@@ -177,6 +189,8 @@ Hakimler ve Savcılar Kurulu ... Dairesi'nin ... tarihli ve E:..., K:... sayıl�
 
 ## Danıştay 6. D. 2023/663 E., 2023/2150 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/986950400)
+
 Uyuşmazlığa konu Tebliğ'in 5. maddesinin ikinci fıkrasının (a) bendinde, yapı ruhsatı veya yapı kullanma izni bulunmayan yapılardaki aykırılıklarda, yapının tamamı için hesaplanan yapı kayıt belgesi bedeline, maliklerin eşit olarak katılmak zorunda olduğu, yapı kayıt belgesi bedelinin tamamı ödenmeden yapı kayıt belgesi düzenlenemeyeceği, paylı mülkiyetin bulunduğu taşınmazlarda, yapı kayıt belgesi bedelinin tamamını ödeyen yapı maliklerinden birinin genel hükümler çerçevesinde diğer yapı maliklerinden kendi paylarına düşen miktarı talep etme hakkına sahip olduğunun hüküm altına alındığı; paylı maliki olduğu yapı hakkında başka bir paylı malik tarafından yapı kayıt belgesi düzenlenmesi amacı ile başvuru yapılmasında ve bu kapsamda yapı kayıt belgesi bedeli ödenmesinde tarafının rızasının bulunmadığı, bu bağlamda paylı mülkiyete konu taşınmazlar hakkında ödenen yapı kayıt belgesi bedelinin, paylı maliklere payları oranında rücu edilmesine dayanak oluşturan dava konusu Tebliğ hükmünün, Anayasa'ya, 4721 sayılı Türk Medeni Kanunu'na ve dava konusu Tebliğ'in dayanağı 3194 sayılı İmar Kanunu'nun geçici 16. maddesine aykırı olduğu ileri sürülmektedir.
 
 …
@@ -190,6 +204,8 @@ kıyılarını çevreleyen sahil şeritlerinden yararlanmada öncelikle kamu yar
 Dava konusu "Yapı Kayıt Belgesi Verilmesine İlişkin Usul ve Esaslar" başlıklı Tebliğ'in 5. maddesinin ikinci fıkrasının (a) bendinde yer alan "...Yapı Kayıt Belgesi bedelinin tamamını ödeyen yapı maliki genel hükümler çerçevesinde diğer yapı maliklerinden kendi paylarına düşen miktarı talep etme hakkına sahiptir." ibaresinin İPTALİNE …
 
 ## Danıştay 6. D. 2021/6740 E., 2022/10510 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/864342800)
 
 Dava konusu işlemin iptali yolundaki İdare Mahkemesi kararına karşı davalı tarafından yapılan istinaf başvurusunun … Bölge İdare Mahkemesi … İdari Dava Dairesinin … tarih ve E:… K:… sayılı kararı ile kabul edilerek İdare Mahkemesi kararının kaldırılması ve 2577 sayılı Kanun'un 45. maddesinin 5. fıkrası uyarınca dosyanın İdare Mahkemesine gönderilmesi üzerine, dava konusu işlemin iptali yolunda verilen … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla; işleme konu yapının üzerinde bulunduğu İstanbul İli, Sarıyer İlçesi, … Mahallesi, … pafta, … ada, … parselin, 22/07/1983 onanlı 1/1000 ölçekli Boğaziçi Sahil Şeridi ve Öngörünüm Bölgesi Uygulama İmar Planında kısmen "jeolojik alan" kısmen "tarım alanı" kısmen"yol" alanında kaldığı ve söz konusu planın kesinleşmiş olduğu, planda sosyal donatı alanı olarak belirlenmiş olan taşınmaz üzerinde yapıldığı sabit olan yapıların ise Geçici 16.madde ile sağlanan haklardan yararlanma imkanı bulunmadığı anlaşıldığından yapı kayıt belgesine dayalı hak iddia edilemeyeceği sonucuna varıldığından davanın reddine karar verilmiştir.
 

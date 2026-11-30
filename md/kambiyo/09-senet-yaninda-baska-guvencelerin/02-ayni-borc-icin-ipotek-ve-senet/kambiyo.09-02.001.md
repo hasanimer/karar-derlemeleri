@@ -29,6 +29,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2023/800 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/943375500)
+
 Bölge Adliye Mahkemesinin 18.12.2019 tarihli ve 2019/86 Esas, 2019/93 Karar sayılı kararı ile;
 2004 sayılı Kanun’un 167 nci maddesinin birinci fıkrası metninden, alacaklıya seçimlik hak verildiği sonucunun çıkarılamayacağı, verilen borç karşılığında borçludan veya borçlu lehine üçüncü kişilerden alınan rehin ya da ipotek ile ödeme yahut yine teminat amacı ile alınan kambiyo senedinin borcun ödenmesini kolaylaştırmak amacı ile verilmiş olduğu düşünüldüğünde alacaklıdan, elinde bulunan takip imkânlarını sıraya koymasını beklemenin "asıl olan borcun ödenmesi, bir diğer ifade ile alacaklının alacağına kavuşmasıdır" ilkesine aykırı düştüğü, "tahsilde tekerrür olmama" kaydını belirttiği için alacaklının başlatmış olduğu takibin, borçlunun mükerrerlik şikâyeti sonucu iptal edilmesinin 2004 sayılı Kanun’un ve icra hukukunun amacına uygun düşmediği, alacağı ipotek ile teminat altına alınmış olan alacaklının ipoteğin paraya çevrilmesi yolu ile takibe başladıktan sonra ''tahsilde tekerrür olmamak kaydı ile'' başlatmış olduğu bonoya dayalı olarak kambiyo senetlerine özgü haciz yoluyla takibin mükerrer olmadığı gerekçesiyle alacaklı vekilinin istinaf başvurusunun esastan kabulü ile İlk Derece Mahkemesi kararının kaldırılarak yeniden esas hakkında hüküm kurulmak suretiyle şikâyetin
 reddine karar verilmiştir.
@@ -38,6 +40,8 @@ reddine karar verilmiştir.
 A bendinde (§1-10) gösterilen gerekçeyle borçlu ... Bilişim Teknoloji Ürünleri Gıda Teks. Petr. İnş. Sağl. ve Med. Otomotiv İth. İhr. San. Tic. Ltd. Şti. vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen ve yukarıda açıklanan ilave gerekçe ve nedenlerden dolayı 5311 sayılı Kanun ile değişik 2004 sayılı Kanun'un 364 üncü maddesinin ikinci fıkrasının göndermesiyle uygulanması gereken 6100 sayılı Kanun'un 371 inci maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2014/658 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/84469500)
 
 Davalı 3.kişi vekili, müvekkili ile borçlu arasında akdedilen kredi sözleşmesi nedeniyle, borçlunun şube nezdinde doğmuş ve doğacak, vadesi gelmiş veya gelecek tüm hak ve alacaklarının müvekkili bankaya rehinli olduğunu, 24.7.2009 tarihli “Nakit Teminat İçin Bloke ve Rehin Talimat Mektubu” gereğince, rehin, hapis, takas ve mahsup haklarının bulunduğunu ve davanın reddi gerektiğini savunmuştur.
 
@@ -52,6 +56,8 @@ Açıklanan bu gayri nakdi kredi sözleşmesi nedeniyle bankalar, çek karnesi v
 SONUÇ: Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6217 sayılı Kanunun 30.maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. Maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2009/543 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77067200)
 
 Davalılar vekili, davanın reddi gerektiğini savunmuştur.
 
@@ -80,6 +86,8 @@ VI. SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazlar
 
 ## Yargıtay 11. HD 2025/5969 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191039600)
+
 2\.
 
 …
@@ -100,16 +108,22 @@ VI. SONUÇ: Yukarıda açıklanan nedenlerle asıl davada davalılar vekili ile 
 
 ## Yargıtay 12. HD 2025/4239 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159608200)
+
 …
 
 ... İcra Müdürlüğünün 2024/4824 E. sayılı dosyasında ise ipotekle teminat altına alınmayan bonodaki bakiye alacak kalemleri için takip başlatılmasında herhangi bir usulsüzlük bulunmadığından ve şikayetçi/borçlu ... yönünden yalnızca örnek 10 nolu kambiyo senetlerine mahsus haciz yoluyla icra takibi yapıldığından, şikayetin reddine dair karar usul ve yasaya uygundur.
 
 ## Yargıtay 12. HD 2025/3195 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158427400)
+
 Alacaklı takip talebinde 7.090.000,00 TL anapara ve 2.051.243 TL faiziyle birlikte toplam 9.141.243,84 TL’nin tahsilini talep ettiğine, ipoteğin, kesin borç ipoteği olması nedeniyle anapara dışında TMK'nın 875. maddesinde yazılı faizleri de kapsadığına göre, ipotek akit tablosunda yazılı faiz oranı dikkate alınıp ipotek sözleşmesinde yazılı borç kaynağı olan bononun vade tarihinden takip tarihine kadar işlemiş faizin hesaplanarak oluşacak sonuca göre anapara 7.090.000,00 TL ile birlikte işlemiş faiz üzerinden itirazın kaldırılmasına karar verilmesi gerektiği görüşünde olduğumdan, Bölge adliye mahkemesinin takibe dayanak ipoteği 7.090.000,00 TL limitli üst sınır ipoteği olduğu şeklinde nitelendirdikten sonra bu nitelendirme ile çelişecek şekilde asıl borçlu tarafından keşide edilen 27.09.2019 keşide 15.08.2020 vade tarihli bonosunun ipotekle teminat altına alındığı bononun İİK'nın 68. maddesi anlamında kayıtsız şartsız ödeme vaadi içerdiğinden bahisle 7.090.000,00 TL’lik alacakları için itirazın kaldırılmasına, ancak limit ipoteği olması nedeniyle 7.090.000,00 TL limiti aşan kısım yönünden itirazın kaldırılması isteminin reddine karar verilmesi kararının bozulması gerektiği
 görüşündeyim. Bu nedenle alacaklının borçlu şirket yönünden temyiz isteminin kabulü ile bölge adliye mahkeme kararının bozulması görüşünde olduğumdan, çoğunluğun onama yönündeki görüşüne katılamıyorum.
 
 ## Yargıtay 3. HD 2025/987 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157786900)
 
 Davacı vekili; davalı banka tarafından dava dışı ..... San. ve Tic.
 
@@ -129,6 +143,8 @@ Açıklanan nedenlerle dava konusu ipoteğin konut kredisinin teminatı olduğu 
 
 ## Yargıtay 11. HD 2024/5373 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1063874400)
+
 Davalı vekili cevap dilekçesinde; davacının icra takiplerinde zorunlu takip arkadaşlığı kuralı gereğince sadece taşınmaz maliki sıfatı ile muhatap bulunduğunu, öncelikle davacı borçlunun tarafı olmadığı icra takibi ile ilgili iddialarının mesmu olmadığını, huzurdaki davada ileri sürülmesinin mümkün olmadığını, haksız ve hukuka aykırı iddialarının bulunduğunu, davanın süreci sebepsiz sürüncemede bırakmak adına tamamen kötü niyetli açıldığını, alacak rehinle teminat altına alınmış olsa bile borçlu aleyhine kambiyo senedine mahsus haciz yolu ile takip yapılabileceğinin İİK'nın 167 nci maddesinin istisna, açık ve amir hükmü gereğince tartışmasız olduğunu, TTK'nın 776 ncı maddesinde yazılı tüm unsurları taşıyan mezkur bononun kredi borçlarının ödenmesi amacı ile verildiğini, teminat senedi niteliği olmadığını, takip dayanağı bononun teminat senedi olarak verilmiş olduğu iddiasının soyut ve asılsız olduğu gibi yerleşik Yargıtay kararları gereğince de yazılı ispata mecbur olduğunu, bononun teminat seneni olduğuna dair asılsız iddialarının yanı sıra bononun üzerinde oynama yapıldığı iddiasının da dayanıksız ve asılsız olduğunu, ipotek konusu taşınmazın mesken niteliğinde olmadığını TMK'nın
 194 üncü maddesi gereğince aile konutu kavramına dahil edilemeyeceğinden eş rızasının aranmasına gerek olmadığını, takdir dilen teminat miktarının İİK'nın 72/3 maddesine aykırı olduğunu, icra takibinden sonra %115 oranında teminat alınması gerektiğini, davacı ve beraberindeki diğer kişilerce açılan ihalenin feshi davasının reddedildiğini, haksız ve kötü niyetle açılan davada tarafın adli teşkilatı kötü niyetle meşgul etmesi nedeni ile cezalandırılması gerektiğini, davacının ipotek maliki sıfatı ile ipotekli taşınmazla sınırlı olarak borçlu olduğunun tartışması olması nedeni ile de haksız ve hukuka aykırı davanın reddine karar verilmesi gerektiğini, tüm bu nedenlerle; haksız ve hukuka aykırı davanın esastan reddine, tedbire ilişkin tensiben verilen kararın kaldırılmasına yahut teminat miktarının değiştirilmesine, davacının HMK'nın 329 maddesi kapsamında disiplin ve tazminata hükmedilmesine, davacılar aleyhine harca esas değer üzerinden en az %20 oranında tazminata hükmedilmesine karar verilmesini talep etmiştir. istemiştir.
 
@@ -143,9 +159,13 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 12. HD 2024/5316 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1067490500)
+
 Somut olayda ipoteğin paraya çevrilmesi yolu ile takip Çukurova Eğitim Ltd. şirketinin kullandığı krediye kefil olup kefaletinin teminat olarak ipotek veren ... ile ipotekli taşınmazı devralan yeni malik ... aleyhinde başlatılması usule uygundur. İpotekli takibin daha önce aynı borçtan dolayı başlatılan kambiyo senetlerine mahsus haciz yolu ile takiple derdest (mükerrer) bir takip olup iptali gerektiği yönündeki borçlu şikâyetinin incelenerek sonucuna göre bir karar verilmesi gerekirken, ipotekli takipte, takip talebinde borçlu sıfatı ile kredi borçlusu Çukurova Eğitim Ltd. ‘nin de gösterilmesi gerekirken gösterilmediği, kefil ...’un kefaletinden kaynaklanan borcun da ipotek kapsamında yer almasının kefili asıl borçlu haline getirmeyeceği gerekçesi ile Bölge Adliye Mahkemesince verilen takibin iptali kararının onanması görüşündeki çoğunluk kararına katılamıyorum. 23.05.2024 …
 
 ## Yargıtay 11. HD 2024/1999 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1021695800)
 
 Davacı vekili dava dilekçesinde; davacı müvekkilinin yıllardır restaurant işletmeciliği yaptığını, davalı tarafın 3 yıl süreyle davacının belirli aralıklarla yanında çalıştığını, müvekkilinin yaptığı iş nedeniyle zaman zaman ekonomik durumunun bozulduğunu, ilk olarak 2010 yılında paraya ihtiyacı olduğunu, davalının 2010 yılı yaz sezonunda yanında çalıştığını, 2010 yılının sezon sonunda krediye ihtiyacı olduğunu, ...'a bu hususta başvuru yaptığını, banka tarafından ipoteksiz taşınmaz teminatı gösterilmesi istediğini, kendi taşınmazının önceki almış olduğu krediler nedeniyle ipotekli olduğunu, bu durumu davalıya söylediğini, davalının kendisine ait taşınmazı ipotek gösterebileceğini söylediğini, ...
 
@@ -158,6 +178,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile ta
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 ... maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2023/7700 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/990229100)
 
 Davacılar vekili dava dilekçesinde; davalının haklarında 39.000,00 TL bedelli bonoya dayalı icra takibi başlattığını, takibe konu edilen bononun davacılardan ...’ın bankadan çekeceği kredi için davalının taşınmazı üzerine ipotek tesis edilmesi nedeniyle teminat olarak boş bir şekilde imzalanarak verildiğini, davalının bu bonoyu doldurarak icra takibi başlattığını, davacıların davalı hakkında yaptığı şikayete ilişkin ceza yargılamasının safhalarında davalının çelişkili ifadeler verdiğini, icra takibi nedeniyle davacıların taşınmazlarının haczedilerek satıldığını, davalı ile davacılar arasında bono düzenlenmesini gerektirecek mal alışverişi olmadığını ileri sürerek, davacıların takibe konu edilen bonodan dolayı borçlu olmadıklarının tespitine, takibin iptaline, icra takibi neticesinde satışı yapılan taşınmazların satışının ve tapu kaydının iptaline ve kötüniyet tazminatının davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -176,6 +198,8 @@ Davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 12. HD 2023/5600 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/949573400)
+
 Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; alacaklı banka tarafından 24.05.2017 ve 26.05.2017 tarihli genel kredi sözleşmeleri ve ihtarnameye dayalı olarak müşterek borçlu ve müteselsil kefiller aleyhine 17.12.2018 tarihinde genel haciz yoluyla ilamsız takip başlatıldığı, ayrıca ... 4.
 İcra Müdürlüğü’nün 2018/11641 Esas sayılı dosyasında 17.09.2018 tarihinde ipoteğin paraya çevrilmesi yoluyla takibe geçildiği, bu takip dosyasında yer alan ve davacı tarafından delil olarak dosyaya sunulan ipotek resmi senetlerinde, dava dışı taşınmaz maliki tarafından şikayetçi borçlunun davalı banka ile yapmış olduğu veya yapacağı ...borçlu, keşideci,....kefil,...ve sair sıfatlarla imzasını havi olarak işleme kabul ettiği ...sözleşme....gibi her türlü sebepten doğmuş ve doğacak borçlarının teminatı olarak ipotekler tesis edildiği, şikayetçi borçlunun kefalet borcunun, bu ipoteklerin teminatı kapsamında olduğu, İİK'nın 45. maddesinin amir hükmü gereği hakkında öncelikle rehnin paraya çevrilmesi yoluyla takip yapılmasının zorunlu olduğu, amir yasa hükmü karşısında sözleşmede yer alan aksi düzenlemenin hüküm ifade etmeyeceği, İlk Derece Mahkemesince borçlunun şikayetinin kabulü ile takibin iptaline karar verilmesi gerekirken şikayetin reddine karar verilmesinin isabetsiz olduğu gerekçesi ile istinaf başvurusunun kabulü ile kararın HMK 353/1-b(2) maddesi uyarınca kaldırılmasına, davanın kabulü ile ... 1.
 İcra Müdürlüğünün 2018/15597 Esas sayılı dosyasında yürütülen genel haciz yoluyla ilamsız takibin iptaline karar verilmiştir.
@@ -185,6 +209,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; a
 Temyiz olunan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2023/3139 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/933277400)
 
 Davacı vekili dava dilekçesinde; davalının müvekkilinden alacaklı olduğu iddiasıyla kambiyo senetlerine mahsus icra takibi başlattığını, takibe konu bononun teminat amaçlı verildiğini, bononun arka yüzünde "teminat senedidir. 735 ada 239 parsel bağımsız bölüm no: ... Isparta'da bulunan gayrimenkulümün ipotek miktarı tapudan resmen değiştirildiği takdirde bu senet hükümsüz kalacaktır" ibaresi bulunduğunu, ipotekle ilgili olarak davalı tarafından ipoteğin paraya çevrilmesi yolu ile takip başlatıldığını, davacının takibe konu borcu ödediğini ileri sürerek davacının Isparta 2.
 
@@ -201,6 +227,8 @@ Davalı vekili cevap dilekçesinde; senedin arka yüzündeki yazının senedi te
 Bu halde davalı vekilinin temyiz isteminin kabulü ile Bölge Adliye Mahkemesi kararının bozulmasına karar verilmesi gerekirken yazılı şekilde davalı vekilinin temyiz isteminin reddi ile kararın onanması doğru değildir.
 
 ## Yargıtay 12. HD 2023/2226 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/922009900)
 
 Davalı alacaklı vekili cevap dilekçesinde; yargılamaya konu icra dosyasının örnek no 7 genel haciz yoluyla ilamsız takibe dayalı başlatıldığını, bu sebeple itiraz merciinin icra hukuk mahkemesi olmayıp takibin başlatıldığını icra dairesi olduğunu, bu sebeple davanın usulden reddinin gerektiğini, senedin teminat senedi olmadığını, yine dava dilekçesinde belirtilen ipotek senedinde davacının taraf olmadığını, kambiyo senetlerinin temelindeki borç ilişkisinden soyut olup mücerretlik ilkesinin haiz olduğunu belirterek reddini istemiştir.
 

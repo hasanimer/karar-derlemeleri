@@ -119,6 +119,8 @@ Bilirkişi raporunda, "Dava konusu 1/5000 ölçekli plan ve 1/1000 ölçekli pla
 
 ## Danıştay 6. D. 2021/7420 E., 2025/4268 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191411000)
+
 Malatya İli, Akçadağ İlçesi, ... Mahallesi, ... ve ... parsel sayılı taşınmazları kapsayan alanda 3194 sayılı İmar Kanununun 18. maddesi uyarınca Akçadağ Belediye Encümeninin ... tarihli, ... sayılı kararıyla onaylanan parselasyon işlemi ile dayanağı 1/1.000 ölçekli uygulama imar planı ve 1/5.000 ölçekli nazım imar planının kabulüne dair Malatya Büyükşehir Belediye Meclisinin ... tarih ve ... sayılı kararının iptali istenilmiştir.
 
 …
@@ -146,6 +148,8 @@ Kanun ve yönetmelikte öngörülen ilke ve kurallara uyulmak ve ölçeğinin ge
 Davanın reddine dair İdare Mahkemesi kararına karşı yapılan istinaf başvurularının reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:... K:... sayılı kararının, dava konusu 1/5000 ölçekli nazım imar planı yönünden ONANMASINA …
 
 ## Danıştay 6. D. 2023/8492 E., 2025/3965 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191496700)
 
 Mülkiyeti davacılara ait Bursa İli, Mudanya İlçesi, ... Mahallesi, ... ada, ... ve ... parsel sayılı (... Mahallesi, ... ada, ... ve... parsel sayılı) taşınmazları da kapsayan alanda 1/1000 ölçekli Güzelyalı Revizyon Uygulama İmar Planının kabulüne ilişkin Mudanya Belediyesi Meclisinin ... tarih ve... sayılı kararı ve bu kararın tadilen onaylanmasına dair Bursa Büyükşehir Belediye Meclisinin ... tarih ve ... sayılı kararı ile anılan kararlara karşı askı süresinde yapılan ... tarih ve ... sayılı itirazın zımnen reddine dair işlem ve Bursa İli, Mudanya İlçesi, ... ve ... Mahallelerinin bir kısmını kapsayan alana ilişkin 1/5000 ölçekli Güzelyalı Nazım İmar Planı değişikliğinin kabul edilmesine dair Bursa Büyükşehir Belediye Meclisinin ... tarih ve ... sayılı kararı ile bu karara karşı askı süresinde yapılan ... tarih ve ... sayılı itiraz ve...tarihinde yapılan ek itirazın zımnen reddine dair işlemin iptali istenilmiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 19. HD 2016/6573 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/213792200)
+
 Davacı vekili, müvekkili ile davalı arasında devam eden davada müvekkilinin davadan feragat etmesi karşılığında davalının müvekkiline toplam 15.000 TL bedelli iki adet bono verdiğini, müvekkilinin davadan feragati ile davanın sonlandırıldığını, verilen bono bedellerine mahsuben gününde 1.900 TL ödendiğini, bakiye miktarın 13.100 TL olduğunu, davalı aleyhine bu borç nedeniyle Mersin 1. İcra Müdürlüğü'nün 2014/11492 nolu dosyası ile 13.000 TL miktarlı takip başlattıklarını, davalının alacağın 9.000 TL'lik kısmına itiraz ettiğini ve bu kısım yönünden takibin durduğunu ileri sürerek, itirazın iptaline ve % 20'den az olmamak üzere icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
 Davalı asil, bonodan kaynaklanan borcun itiraz ettiği kısmını takip öncesinde kısım kısım ödediğini, aradaki kardeşlik bağı nedeniyle belge almadığını, takip dayanağı bonoların da zamanaşımına uğradığını savunarak, davanın reddine ve % 20'den az olmamak üzere kötüniyet tazminatına karar verilmesini istemiştir.
@@ -38,6 +40,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2016/5702 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/231441000)
+
 Davacı vekili, müvekkili şirket ile davalı arasında fiili ve hukuki ilişkinin mevcut olmadığını ileri sürerek, müvekkilinin davalıya Ankara 10. İcra Müdürlüğü'nün 2011/10333 Esas sayılı takip dosyası ve bu dosyaya sunulan 30.07.2011 vadeli senetten dolayı borçlu olmadığının tespitine, bononun iptaline, kötüniyet tazminatına karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davacı şirket ile keşide tarihinde şirket yetkilisi olan bono keşidecisi arasındaki def'ilerin iyiniyetli alacaklı müvekkiline karşı ileri sürülemeyeceğini savunarak, davanın reddini istemiştir.
@@ -51,6 +55,8 @@ Kambiyo senetleri illetten mücerret olup senet borçlusu tarafından senedin ge
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2016/2552 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/215494400)
 
 Davacı vekili, müvekkilinin ciro olmaksızın bir müşterisinden aldığı 25.000 TL bedelli çeki tahsil edilmek üzere davalı bankaya teslim ettiğini, ibraz tarihinde çekin karşılığının bulunmadığını, davalı banka çalışanının müvekkiline ulaşarak muhatap banka görevlisinin, çek arkasının yazılmaması için keşideci adına ricada bulunduğunu bildirdiğini, çekin takastan geri çekilmesi konusunda müvekkilinin ikna edildiğini, takastan çekildikten sonra müvekkilinin ibraz tarihi bitmeden çekin ibraz edilmesi konusunda davalı bankaya yazılı talimat verdiğini, iadeden sonra davalı banka tarafından tekrar takas işlemlerine başlanmış ise de ibraz süresi geçirildiğinden çek hakkında herhangi bir işlem yapılamadığını, davalı bankanın söz konusu çekin, kambiyo senedi vasfını kaybetmesine yol açtığını ve müvekkilinin çeke dayalı müracaat haklarını kullanamadığını, çek bedelinin de tahsil edilemediğini, meydana gelen zarardan davalı bankanın sorumlu bulunduğunu ileri sürerek, 25.000 TL'nin faiziyle birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -67,6 +73,8 @@ Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesind
 Tüm bu nedenlerle yerel mahkeme hükmünün davacı yararına bozulması görüşünde bulunduğumdan, Dairemizin muhterem çoğunluğunun kararın onanmasına ilişkin görüşüne katılamıyorum.
 
 ## Yargıtay 19. HD 2016/1780 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/229098600)
 
 Davacı vekili, müvekkili şirketin tek yetkilisi ve temsilcisi olan ...'in evinde 09.02.2010 tarihinde meydana gelen hırsızlık olayı sonucunda dava konusu çekle birlikte bir çok kıymetli evrak ve ziynet eşyalarının çalındığını, bu konuda müvekkilinin evinde çalışan yabancı uyruklu hizmetlisi hakkında ceza davasının açıldığını, davanın halen derdest olduğunu, dava konusu çekin dava dışı ....'ne keşide edildiğini, ödeme nedeni ile çekin müvekkiline iade edildiğini, 18.06.2010 tarihinde dava konusu çekin bankaya ibraz edildiğinin öğrenildiğini, çekteki “10.04.2010” olan keşide tarihinin “10.06.2010” olarak değiştirildiğinin ve değişiklik parafının davacıya ait olmadığının tespit edildiğini, dava konusu çalıntı çeki tahrif ederek kullanan davalılar ile müvekkili şirket arasında hukuki ya da ticari münasebetin olmadığı gibi dava dışı lehtar ..'nin de dava konusu çeki cirolayan kişilerle ticari ilişkisinin bulunmadığını ileri sürerek dava konusu çekten dolayı davacının davalılara borçlu bulunmadığının tespitine ve çekin davalılardan istirdadına karar verilmesini talep ve dava etmiştir.
 
@@ -86,6 +94,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle hükmün davalı ... lehine BOZULMASIN
 
 ## Yargıtay 6. HD 2015/2045 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/146715300)
+
 Dava, menfi tespit istemine ilişkindir.
 
 …
@@ -103,6 +113,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacının temyiz itirazlarının kabu
 
 ## Yargıtay 19. HD 2015/931 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/191112700)
+
 Davalı vekili; senedin doldurulmuş şekilde davacı tarafından müvekkiline verildiğini, kaldı ki senet sonradan doldurulmuş olsa bile anlaşmaya aykırı doldurulduğu hususunun davacı tarafından ispatlanması gerektiğini belirterek davanın reddini savunmuştur.
 
 Mahkemece yapılan yargılama ve toplanan delillere göre; dava dışı...hakkında dolandırıcılık suçundan karara çıkmış veya derdest olan birçok ceza dosyasının bulunduğu,...ile eşi olan davalının birlikte hareket ederek davacıdan aldıkları ve yırttıklarını söyledikleri senedi daha sonra icra takibine konu ederek haksız menfaat temin etmeye çalıştıkları vicdani kanaatine varıldığı gerekçesiyle davanın kabulü ile davacının ...1.
@@ -116,6 +128,8 @@ Kambiyo senetleri sebepten mücerret olup, davacı tarafın bono nedeniyle borç
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2014/12164 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107196200)
 
 Davacı vekili asıl davada; müvekkili şirket ile davalı şirket arasında 23.05.2009 tarihinde Kasım 2009 ve Aralık 2009 tarihlerinde teslim edilmek kaydıyla 237.180,00 TL. Değerinde 300.000 adet plastik kasa alımı ve 03.10.2009 tarihli sözleşme ile de 11.210 TL. Değerinde 10.000 adet kasa alımı için anlaşma yapıldığını, müvekkilinin sözleşme gereği 300.000 adet kasa karşılığı KDV siz bedelleri üzerinden verilen 8 adet çekten 30.12.2009 tarihli ve 21.000 TL.
 
@@ -132,6 +146,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle hükmün temyiz eden davalı yararına
 
 ## Yargıtay 19. HD 2014/9872 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107225000)
+
 Davalı vekili, takibe konu bonoların zamanaşımına uğradığını, bu nedenle bu bonolara dayalı olarak hiçbir şekilde takip yapılamayacağını, davacının iddialarının doğru olmadığını, tır satışının sözkonusu olmadığını, resmi kayıtlar incelendiğinde de bunun ortaya çıkacağını beyanla, davanın reddini talep etmiştir.
 
 Mahkemece yapılan yargılama sonucunda, bonoyu tanzim eden keşideci hakkındaki üç yıllık zamanaşımının vade tarihinden itibaren işlemeye başladığı, kambiyo senetlerine dayanarak genel haciz yoluyla takip yapılması halinde de kambiyo senetlerine ilişkin zamanaşımı sürelerinin uygulanacağı, takibe konu kambiyo senetlerindeki tarihe göre senetlerin zamanaşımına uğradığı ve davacı alacaklının da zamanaşımının kesildiğini veya tatil edildiğini belge ile ispat edememiş olduğu gerekçeleriyle, davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
@@ -141,6 +157,8 @@ Mahkemece yapılan yargılama sonucunda, bonoyu tanzim eden keşideci hakkındak
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2014/8857 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107000700)
 
 Davacı vekili, müvekkili tarafından davacı aleyhine çeke dayalı olarak başlatılan ilamsız icra takibinin davalının itirazı sonucu durduğunu, dava konusu süresi içerisinde bankaya ibraz edilmeyen çekte müvekkilinin hamil olup, davalının keşideci olduğunu, çekteki imzaya itiraz edilmediğini, davalının sebepsiz zenginleşmediğini ispatlaması gerektiğini ileri sürerek itirazın iptali ile takibin devamına ve icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
@@ -160,6 +178,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davalı yararına BOZULMASINA 
 
 ## Yargıtay 19. HD 2014/8057 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107173500)
+
 Dava, bonoya istinaden yapılan icra takibine vaki itirazın iptali istemine ilişkindir.
 
 Davalı vekili, süresinde ödememe protestosu çekilmemiş olmasından dolayı müracaat borçlusu olan müvekkilinden herhangi bir talepte bulunulamayacağını, dava dilekçesine eklenen, taşınmaz satış sözleşmesinin tarafının müvekkili olmadığını, taraflar arasında ticari ilişki bulunmadığını belirterek davanın reddini savunmuştur.
@@ -174,6 +194,8 @@ SONUÇ: Yukarıda açıklanan nedenle davalı vekilinin temyiz itirazlarının k
 
 ## Yargıtay 19. HD 2014/6129 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107221000)
+
 Mahkemece toplanan deliller ve dosya kapsamına göre; takibe konu senetlerin işyerinin eski maliki olan davacıya davalı tarafından verildiği, senetlerdeki imzaların inkar edilmediği, senetlerin delil başlangıcı olarak kabul edilmesi durumunda dinlenen tanık anlatımlarına göre de işyerinin devri karşılığında senetlerin davacıya verildiği, buna karşılık davalı tarafından senet bedellerinin ödendiği hususunun kanıtlanamadığı gerekçesiyle davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
 
 Dava zamanaşımına uğramış bono nedeniyle taraflar arasındaki temel ilişkiye dayalı itirazın iptali davasıdır. Taraflar arasındaki temel ilişkinin ticari işletme devri ile ilgili olduğu dosya içeriğinden anlaşılmaktadır. Bu durumda dava, 6102 sayılı TTK'nın 4. maddesi kapsamında ticari dava niteliğindedir. Aynı Kanunun 6335 sayılı Kanunla değişik 5. maddesi uyarınca asliye hukuk mahkemeleri ile ticaret mahkemeleri arasındaki ilişki iş bölümü ilişkisi olmaktan çıkarılıp görev ilişkisine dönüştürülmüştür. Görev kamu düzenine ilişkin olduğundan mahkemece re'sen gözetilmelidir. Bu durumda mahkemece dava tarihi de dikkate alındığında davanın asliye ticaret mahkemesinin görevine girdiği gözetilerek görevsizlik kararı verilmesi gerekirken işin esasına girilerek yazılı şekilde hüküm kurulması doğru görülmemiştir.
@@ -181,6 +203,8 @@ Dava zamanaşımına uğramış bono nedeniyle taraflar arasındaki temel ilişk
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2014/6008 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/106882500)
 
 Davalı vekili, müvekkilinin iyi niyetli hamil olduğunu, ayrıca davacının icra dosyasında borcu ihtirazi kayıt koymaksızın ödediğini belirterek davanın reddini istemiştir.
 
@@ -193,6 +217,8 @@ Dava davacı tarafın davaya konu çekin rızası dışında elinden çıktığ�
 SONUÇ: Yukarıda açıklanan nedenlerden dolayı hükmün BOZULMASINA …
 
 ## Yargıtay 3. HD 2014/834 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/87984300)
 
 Davalılar cevaplarında; davacı ile aralarında hayvan ortaklık sözleşmesi yapıldığını, davacıyla 3 yıl için anlaştıkları halde ikinci yılın bitiminde davacının ortaklıktan vazgeçtiğini ana parayı karşılayacak kadar koyunun davacıya teslim edildiğini, davacının koyunları satmak suretiyle parasına kavuştuğunu ancak senedin iade edilmediğini belirterek, davanın reddine karar verilmesini savunmuşlardır.
 
@@ -207,6 +233,8 @@ Zamanaşımına uğramış bono nedeniyle kambiyo hukukundan doğan haklar yitir
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 11. HD 2013/23267 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/571734200)
 
 Davacı vekili, davalı şirket ile müvekkili arasındaki ticari ilişki nedeni ile davalı tarafından 23/10/2007 keşide tarihli 4.000 USD bedelli, ... nolu çekin keşide edilerek verildiğini, bu çekin önce İstanbul 11 İcra Müdürlüğü'nün 2007/15859 esas sayılı dosyası ile kambiyo takibine konu edildiğini, yetki itirazları nedeni ile Antalya 7.
 
@@ -226,6 +254,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle, davacı-karşı daval�
 
 ## Yargıtay 19. HD 2013/15539 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/489783700)
+
 Dava, bedelsiz kaldığı iddia edilen çek nedeniyle davacının borçlu olmadığının tespiti istemine ilişkindir.
 
 Davalı vekili, müvekkilinin davacıya verdiği borç para karşılığında dava konusu çeki aldığını belirterek, davanın reddini savunmuştur.
@@ -239,6 +269,8 @@ BK'nun 182/2 maddesi uyarınca “hilafına adet veya mukavele mevcut değil ise
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2013/9436 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/571709400)
 
 Davalılar, davadışı lehdar ... ile aralarında gayriresmi şekilde akdolunan araç satım sözleşmesi kapsamında davaya konu senedin lehdara teminat amacıyla verildiğini, sonrasında resmi satım işlemi gerçekleşmeyerek senet bedelsiz hale geldiği halde iade olunmayarak davalı tarafından takibe konu edildiğini bildirerek, davanın reddini savunmuşlardır.
 
@@ -254,6 +286,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle hüküm davalılar yararına BOZULMASINA
 
 ## Yargıtay 19. HD 2013/8789 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/569284800)
+
 Davalı vekili; davacının savcılığa yaptığı suç duyurusu sonucunda bonodaki imzanın davacıya ait olduğu tespit edilerek takipsizlik kararı verildiğini, davacının borçlu olmadığını yazılı delille ispatlaması gerektiğini bildirerek davanın reddini istemiştir.
 
 …
@@ -265,6 +299,8 @@ Temlik eden davalı ... dava konusu senette lehtar, davacı ise borçludur. Kamb
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün temyiz eden davalı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2013/5622 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/488986500)
 
 Davalılar vekilleri, yetkili mahkemenin ... Asliye Ticaret Mahkemesi olduğunu, davanın dayanağını oluşturan sözleşme ve taahhütlere taraf bulunmayan müvekkillerine husumet yöneltilemeyeceğini, Çukurova Grubu ile ... ve ... arasında imzalanan 31/01/2003 tarihli borç tasfiye sözleşmesi uyarınca dava konusu hisse satış sözleşmesi kapsamında ana para ve ferilerinin tasfiyeye tabi tutulduğunu, davacı satıcıların hisse devrine konu şirketlerin mali durumlarını gizlemekle 03/06/1999 tarihli sözleşme hükümlerini ihlal ettiğini savunarak, davanın reddini istemişlerdir.
 

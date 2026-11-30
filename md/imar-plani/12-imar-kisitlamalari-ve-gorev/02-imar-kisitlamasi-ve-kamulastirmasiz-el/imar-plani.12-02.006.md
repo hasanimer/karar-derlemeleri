@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 18. HD 2014/11571 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107249400)
+
 Bilirkişi kurulu raporunda emsal olarak incelenen . sayılı parselin Dairenin geri çevirme kararı üzerine dosyaya getirtilen belediye başkanlığı yazı cevabına göre 3194 sayılı İmar Kanununun 15 ve 16. maddeleri gereğince ifraz, tevhid ve yola terk işlemleri yapılarak oluşmuş imar parseli, dava konusu taşınmazın ise dava tarihi itibarıyla kadastro parseli olduğu anlaşıldığından; dava konusu taşınmazın emsalle karşılaştırma sonucu bulunan kamulaştırma bedelinden düzenleme ortaklık payına karşılık gelecek oranda indirim yapılması gerektiği düşünülmeden, kamulaştırma bedelini yüksek tespit eden rapora göre karar verilmesi, …
 
 Dava konusu taşınmazın, fen bilirkişisinin krokili raporunda imar yolu ve imar parkı olarak gösterilen kısımlarına fiili el atma bulunmayıp idare tarafından 3194 sayılı İmar Kanunu'nun 7. ve 8. maddeleri uyarınca düzenlenen 1/1000 ölçekli imar uygulama planına göre kamu hizmetine tahsis edilmesi nedeniyle kullanım hakkının kısıtlanmasının söz konusu olduğu ve bu kısımların bedeline bu sebeple hükmedildiği belirtilmiş ise de, bu bölümler imar planında park alanı ve yol olarak ayrılmış olup, davalı belediyenin fiilen el attığı kısım itibarıyla proje bütünlüğünden de söz edilemez.
@@ -31,6 +33,8 @@ Dava konusu taşınmazın, fen bilirkişisinin krokili raporunda imar yolu ve im
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 18. HD 2014/7343 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107172000)
 
 Mahkemece taşınmazın bir kısmına el atılarak doğal yapısının bozulması ve taşınmazın imar planında rekreasyon alanında kalması nedeniyle kamulaştırmasız el atıldığı kabul edilerek 29.12.2009 tarihli 2009/520E- 2010/385K sayı ile davanın kabulüne karar verilmiş, bu karar Yargıtay 5.HD 2011/2538-10583 sayılı ilamı ile taşınmazın bedelinin tespiti ile ilgili değerlendirme yanlışlığı yönünden bozulması üzerine bozmaya uyularak yapılan yargılama sonucunda yeniden davanın kabulüne karar verilmiştir.
 
@@ -45,6 +49,8 @@ Bu nedenle mahkemece açıklanan hususları kapsayan ek bilirkişi raporu alına
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 18. HD 2014/1513 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/106451000)
 
 Davacı dava dilekçesinde, maliki bulunduğu .... İli ...i İlçesi .... Mahallesi 11444 ada 8 parsel sayılı taşınmaza davalılar tarafından fiilen el atıldığını ve ayrıca 25-30 yıldır 1/1000 ölçekli uygulama imar planında yol, park ve otopark gibi kamu hizmetine ayrılarak tahsis edildiğini ileri sürerek şimdilik 250.000 TL tazminatın dava tarihinden yasal faiziyle tahsili istenilmiştir.
 
@@ -64,6 +70,8 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 5. HD 2013/21297 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/268619300)
+
 Dava, kamulaştırmasız el atılan taşınmazlar bedelinin tahsili istemine ilişkindir.
 
 Mahkemece, davanın kabulüne karar verilmiş; hüküm, davalı idareler vekillerince temyiz edilmiştir.
@@ -73,6 +81,8 @@ Mahkemece, davanın kabulüne karar verilmiş; hüküm, davalı idareler vekille
 Yasalarımıza “kamulaştırmasız el atma” kavramı 5999 sayılı Kamulaştırma Kanununda değişiklik yapılmasına ilişkin kanun ile 30.06.2010 tarihinde 2942 sayılı Yasaya eklenen geçici .... madde ile girmiştir. Maddenin başlığı “ Kamulaştırmasız el koyma sebebiyle tazmin” olup, 09.....1956 tarihi ile 04.....1983 tarihi arasında “ fiilen kamu hizmetine ayrılan veya kamu yararına ilişkin bir ihtiyaca tahsis edilerek tesis yapılan taşınmazlara veya kaynaklara; kısmen veya tamamen irtifak hakkı tesis etmek suretiyle malikin rızası olmaksızın fiili olarak el konulması sebebiyle malik tarafından ilgili idareden tazminat talebinde bulunulması” halinde izlenecek yasal prosedür düzenlemiştir.
 
 ## Yargıtay 18. HD 2013/13511 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/797795000)
 
 Yukarıda belirtilen her iki dosyada bulunan fen bilirkişi raporları arasında 6551 ada 3 parsel sayılı taşınmazdaki fiili el atma durumu yönündeki çelişki giderilerek dava konusu 6551 ada 3 parsel sayılı taşınmaza fiilen el atılıp atılmadığı kesin olarak belirlendikten sonra bu parsel yönünden fiili el atma varsa sadece el atılan bölüm yönünden kamulaştırmasız el atma bedelinin tespiti ile bu kısmın idare adına tesciline karar verilmesi gerektiğinin düşünülmemesi, …
 
@@ -84,6 +94,8 @@ açılabilir. Bu madde hükümleri karara bağlanmamış veya kararı kesinleşm
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 5. HD 2010/22072 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1034280000)
 
 Mahkemece bir kısım davacılar yönünden feragat nedeniyle davanın reddine, bir kısım davacılar yönünden ise kabulüne karar verilmiş, hüküm davalı idare vekilince temyiz edilmiştir.
 

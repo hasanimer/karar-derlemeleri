@@ -117,6 +117,8 @@ Dava konusu parsele imar durum belgesi verilmesi istemiyle yapılan başvurunun 
 
 ## Danıştay 6. D. 2023/5941 E., 2025/4249 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187773900)
+
 İzmir ili, Menemen ilçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmazı kapsayan 1/5000 ölçekli Menemen (Merkez, Asarlık, Koyundere, Ulukent, Yahşelli) Nazım İmar Planı Revizyonu ve İlavesinin onaylanmasına dair ... tarihli ve ... sayılı İzmir Büyükşehir Belediye Meclisi kararı ile söz konusu planın devamı niteliğindeki 1/5000 ölçekli nazım imar planı değişikliğinin onaylanmasına ilişkin ... tarih ve ... sayılı İzmir Büyükşehir Belediye Meclisi kararının iptali istenilmiştir.
 
 …
@@ -138,6 +140,8 @@ Bu durumda; 21/07/2020-19/08/2020 tarihleri arasında askıya çıkarılarak ila
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının yukarıda yer verilen gerekçe ile ONANMASINA …
 
 ## Danıştay 6. D. 2023/8492 E., 2025/3965 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191496700)
 
 Mülkiyeti davacılara ait Bursa İli, Mudanya İlçesi, ... Mahallesi, ... ada, ... ve ... parsel sayılı (... Mahallesi, ... ada, ... ve... parsel sayılı) taşınmazları da kapsayan alanda 1/1000 ölçekli Güzelyalı Revizyon Uygulama İmar Planının kabulüne ilişkin Mudanya Belediyesi Meclisinin ... tarih ve... sayılı kararı ve bu kararın tadilen onaylanmasına dair Bursa Büyükşehir Belediye Meclisinin ... tarih ve ... sayılı kararı ile anılan kararlara karşı askı süresinde yapılan ... tarih ve ... sayılı itirazın zımnen reddine dair işlem ve Bursa İli, Mudanya İlçesi, ... ve ... Mahallelerinin bir kısmını kapsayan alana ilişkin 1/5000 ölçekli Güzelyalı Nazım İmar Planı değişikliğinin kabul edilmesine dair Bursa Büyükşehir Belediye Meclisinin ... tarih ve ... sayılı kararı ile bu karara karşı askı süresinde yapılan ... tarih ve ... sayılı itiraz ve...tarihinde yapılan ek itirazın zımnen reddine dair işlemin iptali istenilmiştir.
 
@@ -162,6 +166,8 @@ Davalı Mudanya Belediye Başkanlığının temyiz isteminin kabulüne, temyize 
 
 ## Danıştay 6. D. 2023/3790 E., 2025/2791 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186204400)
+
 Kayseri ili, Kocasinan ilçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmazın kamulaştırma amacı doğrultusunda fuar alanı ve kamu hizmeti alanı olarak planlanması istemiyle yapılan başvurunun reddine ilişkin Kayseri Büyükşehir Belediyesi İmar ve Şehircilik Daire Başkanlığının ... tarih ve E.... sayılı işlemi ile Kayseri Büyükşehir Belediye Meclisinin ... tarih ve ... sayılı kararıyla kabul edilen 1/5000 ölçekli nazım ve 1/1000 ölçekli uygulama imar planı değişikliğinin ve Kayseri Büyükşehir Belediye Encümeninin ... tarih ve ... sayılı kararıyla kabul edilen parselasyon işleminin iptali istenilmektedir.
 
 …
@@ -184,6 +190,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2022/8681 E., 2025/1877 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1165498400)
+
 Antalya ili, Kaş ilçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmaza yönelik 1/5000 ölçekli nazım imar planında ve 1/1000 ölçekli uygulama imar planında değişiklik yapılması istemiyle yapılan ... tarihli, ... sayılı başvurunun reddine dair Kaş Belediye Başkanlığı İmar ve Şehircilik Müdürlüğünün ... tarihli, ... sayılı işlemi ile Antalya Büyükşehir Belediyesince cevap verilmemek suretiyle zımnen reddine ilişkin işlemin iptali istenilmiştir.
 
 …
@@ -199,6 +207,8 @@ Uyuşmazlıkta davacının 1/5000 ölçekli nazım imar planı değişikliği ba
 Davanın yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun gerekçeli reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:...
 
 ## Danıştay 6. D. 2024/7592 E., 2025/911 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1146513500)
 
 Zonguldak ili, Merkez ilçe, ... Mahallesi, ... ada, ... parsel sayılı taşınmazın otopark alanı olarak planlanmasına ilişkin Zonguldak Belediye Meclisi'nin ... tarih ve ...-... sayılı kararları ile kabul edilen 1/5000 ölçekli revizyon-ilave nazım imar planı ile 1/1000 ölçekli revizyon- ilave uygulama imar planının iptali istenilmiştir.
 

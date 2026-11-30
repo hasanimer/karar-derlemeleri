@@ -55,6 +55,8 @@ genel olarak ilkesel anlamda merkez-çeper ilişkisine koşut bir yoğunluk kara
 
 ## Danıştay 6. D. 2022/8328 E., 2025/2247 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163016900)
+
 Dava dosyasının incelenmesinden; uyuşmazlık konusu taşınmazın 3621 sayılı Kıyı Kanununa göre, kıyı kenar çizgisinden itibaren kara yönünde yatay olarak ilk 100 metrelik sahil şeridinde kalıp kalmadığı tespit edilerek, şayet kalıyor ise anılan taşınmazın bulunduğu alanda 11/07/1992 tarihinden önce kısmi yapılaşmanın tamamlandığına dair Seferihisar Belediye Başkanlığı İmar ve Şehircilik Müdürlüğü'nün ... tarihli ve ... sayılı tespit raporu da dikkate alınarak, dava konusu 1/5000 ölçekli nazım imar planı ve 1/1000 ölçekli uygulama imar planı değişikliklerinin; a) Dava konusu taşınmaz açısından geçmişten itibaren belirlenen fonksiyon/fonksiyonların değerlendirilmesi suretiyle, uyuşmazlık konusu edilen imar planı değişiklikleri ile getirilen kullanım kararlarının ve yapılaşma koşullarının çevre ve imar bütünlüğünü ve sosyal donatı dengesini bozucu nitelikte olup olmadığının, bozuyor ise sosyal donatı dengesini hangi yönlerden bozduğunun, b) Üst ölçekli imar planları ile imar planlarının kademeli birlikteliği ilkesine uygun olup olmadığının, c)Uyuşmazlığa konu taşınmaza verilen fonksiyonların yer seçiminin uygunluğunun, d)Uyuşmazlığa konu alanda belirlenen fonksiyonlar açısından alanın
 kendi içerisinde ve çevresi ile birlikte ulaşım kademelenmesi yönünden incelenerek, belirlenen yol kullanımlarının planlama esasları ve şehircilik ilkeleri yönünden uygunluğunun, e) Uyuşmazlığa konu alanda belirlenen fonksiyonlar açısından planlama esasları, şehircilik ilkeleri, imar mevzuatına ilişkin hükümler ile Kıyı Kanunu ve Kıyı Kanununun Uygulanmasına Dair Yönetmelik'e uygunluğu, incelenmesi amacıyla 21/09/2022 tarihli Dairemiz kararı üzerine 19/04/2024 tarihinde Naip Üye ... niyabetinde ... , ... ve ... 'dan oluşturulan bilirkişi kurulunun katılımıyla yerinde keşif ve bilirkişi incelemesi yaptırılması sonucunda düzenlenen 22/07/2024 havale tarihli bilirkişi raporu alınmıştır.
 
@@ -63,6 +65,8 @@ kendi içerisinde ve çevresi ile birlikte ulaşım kademelenmesi yönünden inc
 Dava konusu imar planlarının diğer kısımları yönünden DAVANIN REDDİNE …
 
 ## Danıştay 6. D. 2021/7446 E., 2025/1525 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1165938000)
 
 Davacı tarafından; planlama yapılan alana 700 metre mesafede taşınmazlarının bulunduğundan bahisle dava konusu planlama bölgesindeki yoğunluk, ulaşım gibi düzenlemelerin taşınmazlarını etkileyeceği, dava konusu plan değişiklikleri ile yapılmak istenen üniversite kampüsünün çevresi ile nasıl bir ilişki içinde olacağının yeterince tanımlanmadığı, İzmir’in kentsel yerleşik alan sınırında bulunan bir bölgeye yerleştirilen kampüsün bölgenin ve İzmir’in kentsel morfolojisini nasıl etkileyeceği yönünde üst ölçekten gelen kararlarla desteklenmiş ve kentsel gelişmeye olası etkileri hakkında bilimsel normlara ve araştırmalara dayalı herhangi bir açıklamaya plan raporlarında yer verilmediği, üniversite alanının yer seçimini içeren kullanım kararının, yerleşmenin gelişme yönü, büyüklüğü, nüfus ve yapı yoğunluğu ve ulaşım sisteminin etkilenmesine neden olacağı, bahsedilen özellikleri içeren analiz çalışmaları yapılmadan gerçekleştirilen plan değişikliğinin planlama esaslarına aykırı olduğu, plan değişikliğinin şehircilik ilkeleri ve kamu yararı açısından zorunlu olduğunun bilimsel olarak ortaya koyulmadığı, onaylanan plan değişikliklerinin parçacı bir yaklaşımla hazırlandığı, bütünlüklü bir
 kentsel çevre oluşturmaktan uzak ve bölgedeki doğal alanlar üstünde yapılaşma baskısını arttırıcı bir durum doğurduğu, koruma alanları ile doğal, yapay ve yasal eşiklerin dikkate alınmasının belirtilmesine rağmen yasal eşik kriterinin dikkate alınmadığı, üst ölçekli plan kararları için hesaplanmış olan nüfus öngörüsü üzerinde, bölgede öngörülen üniversite kampüsünün ve bitişiğinde yer alan konut alanlarının nasıl bir etki yapabileceğine dair bir bilgiye plan raporlarında detaylı bir şekilde yer verilmediği, planların İzmir Çevre Yolu ve bağlantı yolları ile söz konusu bölgedeki kent içi yollar üzerine getireceği muhtemel trafik yüklerinin yaratabileceği olumsuzluklara ve bu olumsuzlukların nasıl giderilebileceğine dair bir çözüm önerisine yer verilmediği, dava konusu plan değişikliği önerilerinin doğal alanlar üzerindeki yapılaşma baskısını arttıracağı gibi yeşil kuşak ilkesinin bütünlüğünün bozulacağı, alanın engebeli ve eğimli topografik yapısı göz önünde bulundurulduğunda, kamu kaynaklarının etkin bir şekilde kullanılması ilkesi ile plan kararları çeliştiğinden iptali gerektiği ileri sürülmektedir.
@@ -77,6 +81,8 @@ Aynı plan değişikliği işleminin iptali istemiyle açılan başka bir davada
 sonuçlandığı, herhangi bir bilimsel açıklama ve değerlendirme yapılmaksızın üst ölçekte alana farklı bir kullanım getirilmesinin Çevre Düzeni Planının genel yaklaşımlarına ve ana stratejilerine aykırı bir plan kararı olduğu gibi, planların kademeli birlikteliği ilkesine de aykırı olduğu ve bu yönüyle de Mekansal Planlar Yapım Yönetmeliğine aykırılık taşıdığı, dava konusu plan değişikliğinde bilimsel modellere dayalı bir nüfus öngörüsünü temel almayan yeni gelişme alanı önerisi, şehircilik ilkeleri ve planlama esaslarına aykırı olduğu ve plan değişikliği ulaşım planlaması ve ulaşım kademelenmesi yönünden yetersiz olması nedeniyle de planlama ilkeleriyle bağdaşmadığı belirtilmiştir.
 
 ## Danıştay 6. D. 2020/4753 E., 2024/3263 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1072529200)
 
 Davacı tarafından, idarenin yaptığı bir işlem nedeniyle müvekkilin mali külfete katlanmak suretiyle rapor hazırlatmasının Anayasanın ilgili maddelerine ve hak arama hürriyetine aykırı olduğu, davanın esasına girilerek bir karar verilmesi gerektiği ileri sürülmektedir.
 
@@ -95,6 +101,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay İdare Dava Daireleri Kurulu 2024/673 E., 2024/1057 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1070372600)
+
 Anılan Sosyal ve Teknik Altyapı Etki Değerlendirme Raporunda sayfa 7'de verilen ve aşağıda sunulan tablo Mekânsal Planlar Yapım Yönetmeliğine göre bu ilave nüfusun gereksinimi olan donatı alanlarının hesabını vermektedir. Bu tabloda 977 kişi için Yönetmelik uyarınca ayrılması gereken kişi başı 10 m2 yeşil alan hesaplanarak plan değişikliğiyle getirilen ilave nüfus için 9770 m2 yeşil alan oluşturulması gerekeceği belirtilmiş; plandaki toplam alanın ise 7007,85 m? olduğu yine tabloda gösterilmiştir. Yani plan değişikliği ile getirilen ilave nüfusun gereksiniminden yaklaşık 2763m2 daha az yeşil alan ayrılmıştır. Buna rağmen, Sosyal ve Teknik Altyapı Etki Değerlendirme Raporunda “plan kararları sonucu alana getirilen nüfus için yeterli olacak açık ve yeşil alanlara plan değişikliğinde büyük ölçüde yer verildiği görülmektedir” biçiminde bir ifade yer almaktadır. Bu ifadenin bilimsel bir temeli bulunmamaktadır. Hesaplara göre yönetmelik koşullarının zorunlu kıldığı düzeyden daha az yeşil alan ayrılmıştır. Sağlanması gereken yeşil alanın “büyük ölçüde” planlanması gibi bir açıklama söz konusu olamaz.
 Yönetmelik maddesi kesinlik içeren bir hesap içermektedir ve plan değişikliği yapmanın koşulu olarak bu hesabın sağlanması gereklidir. Bunun yapılmadığı; ilave nüfusun gereksinimi olan yeşil alanın sağlanmadığı görülmektedir. Bu durum planlama esaslarına ve Mekânsal Planlar Yapım Yönetmeliğine aykırıdır.
 
@@ -103,6 +111,8 @@ Yönetmelik maddesi kesinlik içeren bir hesap içermektedir ve plan değişikli
 Daire kararının, 1/5000 ölçekli nazım ve 1/1000 ölçekli uygulama imar planı değişikliklerine ilişkin kısmının BOZULMASINA …
 
 ## Danıştay 6. D. 2022/1219 E., 2023/8442 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043566900)
 
 …
 
@@ -125,6 +135,8 @@ Davanın yukarıda özetlenen gerekçeyle süre aşımı yönünden reddine ili�
 
 ## Danıştay 6. D. 2022/1351 E., 2023/3612 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/995614200)
+
 Davacı tarafından, davaya konu plan değişikliklerinin nüfus ve trafik yoğunluğunu arttıracağı, nüfus artışı ile beraber sosyal donatı ihtiyacı oluşacağı, mevcutta alandaki sosyal donatı alanlarının zaten yetersiz olduğu, uyuşmazlık konusu plan değişiklikleri ile donatı alanlarının daha da azalacağı, idarelerince 21.07.2014 tarihinde onaylanan 1/5000 ölçekli nazım imar planında olduğu gibi anılan taşınmazlara kentsel hizmet alanı fonksiyonu verilmesi gerektiği ileri sürülmüştür.
 
 …
@@ -136,6 +148,8 @@ Davalılar tarafından, davaya konu plan değişikliklerinde çevre ve imar büt
 Her ne kadar 4046 sayılı Kanunun amaçlarından birisi Hazineye ait taşınmazları değerlendirmek suretiyle kamuya gelir elde etmek ise de, bu durumun yapılacak plan değişikliklerinde şehircilik ilkeleri ve planlama esaslarından feragat etmek anlamına gelmediği açık olup, imar planı değişikliklerinde nüfus ve yapı yoğunluğunda getirilen artışa karşılık sosyal donatı ve teknik alt yapı alanında meydana gelen azalmanın Mekansal Planlar Yapım Yönetmeliğinin 26. maddesi uyarınca gözetilmesi gerekmektedir.
 
 ## Danıştay 6. D. 2020/8150 E., 2023/2856 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/994721400)
 
 Planlamanın imar mevzuatı hükümlerine aykırı olduğu , eşdeğer alan ayrılmadığı, şehircilik ilkeleri, planlama esasları ve kamu yararı açısından hukuka uygun olmadığı gerekçesiyle dava konusu işlemin iptali istenilmiştir.
 
@@ -150,6 +164,8 @@ Dosyada yer alan bilgi ve belgeler ile anılan bilirkişi raporunun birlikte de�
 
 ## Danıştay 6. D. 2020/9736 E., 2022/10428 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/875253600)
+
 …
 
 genel olarak ilkesel anlamda merkez-çeper ilişkisini dikkate alacak yoğunluk kararları getirilmesi gerekirken bu gerekliliklerin hiçbirinin yerine getirilmediği, 1/25.000 ölçeğinde olsa da bir nazım imar planı olduğundan ölçeği kapsamında nazım imar planının taşıması nitelikleri taşımadığından planlama esasları ve teknikleri açısından uygun olmadığı, Mekânsal Planlar Yapım Yönetmeliğinde yer alan nazım imar planının tanımına da aykırılık taşıdığı, “kentsel gelişme alanlarında, plan notunun bu genellik düzeyinde belirlenmesinin nazım imar planı için doğru bir yaklaşım olmadığından şehircilik ilkeleri, planlama esasları, kamu yararı ve imar mevzuatına aykırı olduğu sonucuna varılmıştır.
@@ -159,6 +175,8 @@ genel olarak ilkesel anlamda merkez-çeper ilişkisini dikkate alacak yoğunluk 
 1\. 2577 sayılı İdari Yargılama Usulü Kanununun "İvedi Yargılama Usulü" başlıklı 20/A maddesi kapsamında kalan dava konusu işlemin İPTALİNE …
 
 ## Danıştay 6. D. 2021/8690 E., 2022/8946 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859222600)
 
 …
 
@@ -181,6 +199,8 @@ Yönetmeliğin "Araştırma ve analiz" başlıklı 8. maddesi, "(1) Mekânsal pl
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile anılan kararının kaldırılarak yukarıda özetlenen gerekçeyle davanın reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:...
 
 ## Danıştay 6. D. 2020/3568 E., 2022/5384 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/787613600)
 
 Davacı tarafından, mülkiyeti ... Fabrikaları A.Ş. adına kayıtlı olan ve özelleştirme kapsamında bulunan dava konusu parsele, halihazır imar planında “resmi kurum alanı” iken davaya konu işlemle gelişme konut alanı (Ayrık Nizam 3 kat, TAKS:
 0,30 KAKS:0,90) park alanı ve yol kullanım kararları getirildiği, Mekansal Planlar Yapım Yönetmeliğinin 26. maddesinin 7. bendi uyarınca yoğunluk arttıran veya kentsel ulaşım sistemini etkileyen plan değişikliklerinde kentsel teknik altyapıya olan etkilerin belirlenmesi ve gerekli önlemlerin alınması amacıyla ayrıca kentsel teknik altyapı etki değerlendirmesi raporu hazırlanacağı veya hazırlatılacağı, dava konusu plan değişikliğinde bu gerekliliğin gözardı edildiği, dava konusu işlem resmi kurum alanının konut alanına dönüştürdüğü ve burada nüfus yoğunluğunu arttırdığı için 1/100.000 ölçekli 2038 Ankara Çevre Düzeni Planına aykırı olduğu, nüfus yoğunluğu arttırılırken yaya ve trafik yoğunluğuna ilişkin herhangi bir çalışma yapılmadığı, plan değişikliği ile sosyal donatı dengesinin bozulduğu, doğabilecek altyapı sorunlarına ilişkin herhangi bir öneri getirilmediği, yoğunluk ve kullanım değişikliğinin çevre fonksiyonlarla ilişkisi ve etkisinin irdelenmediği, dava konusu işlemin planlama hiyerarşisine, parsel ölçeğinde yapılmasının da planlama ilkelerine aykırı olduğu, yapılaşma koşullarının hangi gerekçelere dayandığına yönelik bilimsel ve çevresel etüde dayalı teknik gerekçe

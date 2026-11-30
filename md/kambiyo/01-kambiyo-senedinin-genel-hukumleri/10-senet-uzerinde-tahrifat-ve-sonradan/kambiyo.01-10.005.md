@@ -44,6 +44,8 @@ Davacı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun
 
 ## Kayseri BAM 6. HD 2025/1625 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170116500)
+
 Davacı vekili dava dilekçesinde özetle; Kayseri Genel İcra Dairesi'nin ...
 
 …
@@ -60,6 +62,8 @@ Kayseri 1. Asliye Ticaret Mahkemesi 'nin 2023/166 Esas 2025/385 sayılı kararı
 
 ## Erzurum BAM 3. HD 2025/1520 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182419400)
+
 Davalı vekili, davacının müvekkili ile olan ticari faaliyetleri nedeniyle senetlerin müvekkiline verildiğini, 30.000,00 TL bedelli senedin ödenmemesi üzerine başlatılan icra takibi sonrasında davacının aracının yakalanması üzerine dosya borcunu ödeyerek borcu kapattığını, 19.000,00 TL bedelli senedin de ödenmediğini, Erzurum Asliye Ticaret Mahkemesi'nin 2022/... D.İş sayılı kararı ile ihtiyati haciz kararı alındığını, davacının karara itiraz etmediğini, davacının iddialarını yazılı belgelerle ispat etmesi gerektiğini belirterek davanın reddini, davacının %20'den aşağı olmamak üzere icra inkar tazminatına mahkum edilmesini istemiştir.
 
 …
@@ -71,6 +75,8 @@ Dava konusu senedin soyut borç ikrarı içermesi, senetteki tahrifat iddiasın�
 Davacı vekilinin istinaf itirazlarının 6100 sayılı HMK'nın 353/(1)-b.1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 22. HD 2025/1459 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181710200)
 
 Davacı vekili, müvekkilinin davalıya bir kredi çıkarılması işleminden dolayı komisyon olarak 1.500,00 TL kıymetinde bir kambiyo senedini düzenleyerek teslim ettiğini, krediyi kullandıktan sonra davalıya hitaben bu kredinin çıkarılmasına bir etkisinin olmaması nedeniyle senedin iadesini talep ettiğini, ancak davalının senedi iade etmediği gibi senedi tahrif ederek 2 ekleyerek senedin bedelini 21.500,00 TL’ye çevirerek Eskişehir 6. İcra Müdürlüğü'nün 2019/3265 E. sayılı dosyası ile icra takibi yaptığını belirterek müvekkilinin 20.000,00 TL için davalıya borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
 
@@ -88,6 +94,8 @@ Dosya kapsamında alınan ATK raporu incelenildiğinde, inceleme konusu senette 
 
 ## İstanbul BAM 16. HD 2025/1458 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177996700)
+
 DELİLLER: İstanbul 2.İcra Müdürlüğünün ... Esas sayılı dosyası incelendiğinde; Ankara 6. İcra Müdürlüğünün ... Esas sayılı dosyası ile takip başlatıldığı, yetkisizlik nedeniyle dosyanın İstanbul 2. İcra Müdürlüğüne gönderildiği, alacaklının ..., borçluların ... ve ... olduğu, 64.241,40 TL asıl alacak olmak üzere toplam 65.720,55 TL alacak için 22/03/2024 tarihinde kambiyo senetlerine mahsus icra takibi başlatıldığı, takip dayanağının 2.000,00 USD miktarlı, 05/01/2023 tanzim tarihli, 12/11/2023 vade tarihli senet olduğu tespit edilmiştir.Takibe konu bono örneği incelendiğinde; 05/11/2023 tanzim tarihli, 2.000,00 USD bedelli bono olduğu, ödeyecek borçluların ... ve ..., lehtarının ... oldukları, bedelinin nakden ahzolunduğunun yazıldığı, vade tarihinin 12/11/2024 olarak yazıldıktan sonra 4 rakamının üzeri çizilerek 3 rakamının yazıldığı, senet metninde ise 12/11/2023 tarihinde bono mukabilinde ...’na ödeme yapılacağının yazılı olduğu tespit edilmiştir.İstanbul 11. İcra Hukuk Mahkemesinin 05/12/2024 tarihli, 2024/461 Esas, 2024/675 Karar sayılı ilamı incelendiğinde; davacıların ... ve ..., davalının ... olduğu, davalı alacaklı tarafından davacılar aleyhine İstanbul 2.
 İcra Müdürlüğünün ... esas sayılı dosyasından kambiyo senetlerine özgü haciz yolu ile icra takibi başlatıldığı, takibe konu bonoda her ne kadar vade tarihi 12/11/2024 yazılmış ise de senet metninde tahrifat yapılarak vade kısmının 12/11/2023 olarak değiştirildiği, senedin vadesi gelmeden takibe konulduğu, alacaklı tarafın senette tahrifat yaparak senedin vadesi gelmiş gibi göstermeye çalıştığı iddiasıyla takibin iptalini talep ettikleri, yargılama sonucunda şikayetin kabulüne ve icra takibinin davacılar yönünden iptaline kesin olarak karar verildiği tespit edilmiştir.
 
@@ -97,6 +105,8 @@ DELİLLER: İstanbul 2.İcra Müdürlüğünün ... Esas sayılı dosyası incel
 
 ## Ankara BAM 22. HD 2025/1436 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183635000)
+
 Mahkemece; Öncelikle senedin rakam ve yazı ile yazılı kısımları arasında farklılık olması halinde yazı ile yazılı kısma itibar edilmesi gerektiği gerek doktrin gerekse yerleşik içtihatlar ile sabit olmakla birlikte, bu durumun rakam ile yazılı kısımda tahrifat olmaması halinde geçerli olacağı, senedin rakam ile yazılı kısmında bulunan "YTL" ibaresi üzerine daha sonra farklı bir mürekkepli kalem ile tahrifen " 000" yazıldığı tespit edildiği, bu hali ile senetteki yazı kısmına itibar edilemeyecek ve senedin rakam ile yazılı kısmında tahrifat öncesi hali ile geçerli sayılacağı, YTL ibaresinin 2005 yılından sonra kullanılmaya başlandığı, 250.000 YTL'nin değerinin 6 sıfır atılmış hali ile 0,25 TL'ye tekabül edeceği, bu miktar üzerinden icra takibinin geçerli olması gerektiği, davanın kısmen kabulüne dava konusu Ankara 5.
 
 …
@@ -104,6 +114,8 @@ Mahkemece; Öncelikle senedin rakam ve yazı ile yazılı kısımları arasında
 Somut olaya dair bono incelendiğinde; rakam kısmında tahrif edilmemiş haliyle "250.000'' yazılı iken, yazı ile bedel hanesinde ''İKİ YÜZ ELLİ MİLYAR'' şeklinde yazılmış, yazı ile yazılan kısmın yanında herhangi bir tahrifat bulunmamaktadır. Davacının aval veren sıfatı banka ile aralarındaki kredi işlemleri, daha önce yapılan takip tarihi gözetildiğinde taraflar arasında kredi ilişkisi mevcut olduğundan paranın alım gücü beraber düşünüldüğünde senedin tanzim tarihi olan 01/12/199 tarihi gözetildiğinde 250.000TL için bono düzenlenmesinin hayatın olağan akışına aykırı olacaktır.
 
 ## Ankara BAM 22. HD 2025/1402 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181852400)
 
 Davacı vekili, davalı tarafından müvekkili aleyhine Akyurt İcra Müdürlüğü’nün 2020/180 Esas sayılı dosyasıyla kambiyo senetlerine mahsus icra takibi başlatıldığını, müvekkilinin takibe konu senetten kaynaklı davalıya herhangi bir borcu bulunmadığını, müvekkilinin davalıdan 14.01.2016 tarihli eser sözleşmesinden kaynaklanan alacağını tahsil için 27.09.2017 tarihinde Akyurt İcra Müdürlüğü’nün 2017/634 Esas sayılı dosyası ile davalı aleyhine icra takibi başlattığını, davalının icra takibine haksız itirazı neticesinde yapılan sözleşmeye göre müvekkilinin davalıya ait Ankara ili Akyurt ilçesinde bulunan inşaatta birtakım inşaat işleri yapacağı ve sözleşme ile kararlaştırılan işlerin bedeli olarak davalının işlerin yapıldığı inşaatta bulunan 7 numaralı daireyi ve 110.000,00 TL ödemeyi kabul ettiğini, sözleşmenin gereklerini yerine getiren müvekkilinin 7 numaralı dairenin devrini ve 110.000,00 TL ödenmesini talep ettiğini, davalının daireyi verdiğini, ancak ödemesi gereken 110.000,00 TL’ nin sadece 30.000,00 TL'sini ödediğini, kalan ödeme için müvekkilinin birçok kez davalı ile görüştüğünü, ancak netice alamadığını, bunun üzerine davalı hakkında 80.000,00 TL’lik icra takibi başlattığını,
 bu takibe itiraz edildiğinden itirazın iptali davası açtıklarını, Ankara 14.
@@ -122,6 +134,8 @@ Kabule göre de dava konusu senedin tahrifattan önceki vadesi 25/02/2017 olup d
 
 ## Sakarya BAM 7. HD 2025/1329 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158529700)
+
 Davalı vekili cevap dilekçesinde özetle; somut olayda uyuşmazlığın kambiyo senedinden kaynaklanmakta olduğunu, TTK'nın 4. ve 5. maddeleri uyarınca ticari uyuşmazlıkların çözümünde asliye ticaret mahkemesinin görevli olması ve uyuşmazlığın ticari olması karşısında işbu dava zorunlu arabuluculuk dava şartı kapsamında yer aldığını, davacı taraf işbu davasını açmadan önce zorunlu arabuluculuk kapsamında herhangi bir arabuluculuk başvurusu yapmadığı gibi dava şartlarından olan işbu usul eksikliğinin de sonradan tamamlanması mümkün olmadığından davanın usulden reddi gerektiğini, dava dilekçesinde iddiaların tümü borçtan kurtulmaya yönelik olup gerçekliği olmayan soyut beyanlar olduğunu, TTK’nın 778/1-f maddesinin yollaması ile 680/1. maddesi uyarınca tedavüle çıkarılırken tamamen doldurulmamış bono düzenlenmesinin mümkün olduğunu, senedin tedavüle çıkarılırken anlaşmaya aykırı doldurulduğunu iddia eden davacının iddiasını yazılı delille ispat etmesi gerektiğini, davacının senedin anlaşmaya aykırı doldurulduğunu kanıtlamaya elverişli yazılı delil bildirmediğini, bonolarda görülen ikinci imzaların ikinci kaşenin üzerine değil kaşelerin dışına atıldığının sabit olduğunu, davacının borçtan
 kurtulmaya yönelik hukuki mesnetten uzak soyut beyanlarına itibar edilemeyeceğini, senetlere vurulan ikinci kaşelerin üzeri boş olup ikinci imzalar da bu kaşelerin dışına atıldığını, her ikinci imza da ikinci kaşenin dışına atıldığı gibi davacının ismini ve bilgilerini yazıp ikinci imzalarını hemen isminin önüne/yanına atması karşısında işbu mesnetsiz davanın reddine karar verilmesini talep etmiştir.
 
@@ -135,12 +149,16 @@ Hal böyle olunca, her ne kadar ... nedeniyle tahrifat iddiası yönünden ATK r
 
 ## İstanbul BAM 12. HD 2025/1259 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1164321300)
+
 GEREKÇE: İtiraz eden borçlu vekili dayanak çekte kendisinden evvel cirantanın imzasının ibrazdan sonra muvazalı olarak karşı yan tarafından karalanarak çekte tahrifat yapıldığı,cirosu iptal edilen ... hakkında başlattıkları icra takibini akamete uğratmak amacıyla borç olmayan çeke dayanarak ihtiyati haciz kararı alındığı ileri sürülerek ihtiyati haciz kararına itiraz edilmiştir. İhtiyati hacze itiraz İİK'nın 265. maddesinde düzenlenmiş olup; borçlu kendisi dinlenmeden verilen ihtiyatî haczin dayandığı sebeplere, mahkemenin yetkisine ve teminata karşı itiraz edebilir. İhtiyati haciz isteyen alacaklının çekte son hamil olduğu ve talebe dayanak çekteki ciro silsilesinde kopukluğun bulunmadığı, talebe dayanak çekin, yasal süresi içinde muhatap bankaya ibraz edildiği, çek lehdarı tarafından yapılan beyaz cirodan sonra tahrifat olduğu ileri sürülen cironun çizildiği, akabinde itiraz eden ...,... ve ihtiyati haciz kararı isteyen, ...'nun yetkilisi olduğu ... şirketi tarafından ibraz edildiği karşılıksız şerhi yazıldığı anlaşılmaktadır.
 İhtiyati haciz kararının süresinde ibraz edilen karşılıksız çeke dayalı olarak verildiği, kambiyo senetlerinin borç ikrarı niteliği taşıdığı, İİK 265. maddesinde ihtiyati hacze itiraz sebepleri tek tek sayılmış olup; itiraz sebepleri mahkemenin yetkisine, teminata, ihtiyati haczin dayandığı nedenlere ilişkin olduğu,ileri sürülen itiraz nedenleri kanunda sayılan sebeplerden olmadığı,çizilen cironun yazılmamış sayılacağı, lehdardan sonra çizilen cironun hukuka uygun çizilip çizilmediği ancak bir menfi tespit davasında ileri sürülebileceği, ihtiyati hacze itiraz aşamasında tahkikat yapmak mümkün olmadığından itirazların incelenmesi mümkün değildir. Açıklanan nedenlerle,itiraz sebebleri İİKnın 265. maddesinde yazılı sebeplerden olmadığından,itirazın reddine ilişkin ek kararda bir isabetsizlik görülmemiş itiraz eden borçlu vekilinin istinaf başvurusunun esastan reddine karar verilmiştir.
 
 HÜKÜM:Yukarıda açıklanan nedenlerle: İhtiyati hacze itiraz eden vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Tekirdağ BAM 4. HD 2025/1116 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179602200)
 
 Davalı vekilinin sunduğu cevap dilekçesinde özetle; dava konusu senette herhangi bir tahrifatın söz konusu olmadığını, borç miktarının hem sayıyla hem yazıyla 1.000.000,00 TL (bir milyon) olarak düzenlendiğini, takip konusu senette hiçbir tahrifat bulunmamakla, davacının da senet üzerindeki imzanın kendisine ait olduğunu ikrar ettiğini, davada ispat yükünün davacı üzerinde olduğunu, davacının iddiasını yazılı delillerle ispatlayabileceğini, tanık deliline dayanılamayacağını, icra takibinden sonra açılan menfi tesbit davasında ihtiyati tedbir yolu ile takibin durdurulmasına karar verilemeyeceğini belirterek, haksız davanın ve taleplerin reddini savunmuştur.
 
@@ -171,6 +189,8 @@ Davalının İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun HMK'n
 
 ## Sakarya BAM 7. HD 2025/1069 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1153352800)
+
 Davalı vekilinin sunmuş olduğu cevap dilekçesinde özetle; davacı yanın dava şartı arabuluculuk süreci yerine getirilmeksizin dava açıldığından, davanın usulden reddi gerektiği, davalının davaya konu senedin teminat senedi olmasına dayanak sözleşmenin tarafı olmadığı, anılan sözleşmenin sözleşme dışı üçüncü kişi olan davalı bakımından bağlayıcılığı olmadığı, takibe konu senedin Lotuıs Müt. Plan İnş.
 
 …
@@ -198,6 +218,8 @@ Davacı vekili istinaf dilekçesinde özetle; Takip konusu bonoların zimmet ola
 HMK'nın 359/3 maddesi uyarınca; dosya kapsamındaki yazı, belge ve bilgilere, yasaya uygun gerektirici nedenlere, ilk derece mahkemesi kararının gerekçesinde dayanılan delillerle, delillerin tartışılması sonucu maddi olay ve hukuki değerlendirmede usul ve yasaya aykırı bir yön bulunmamasına, HMK'nın 355/1 maddesi gereği incelemenin istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılıp, re'sen gözetilmesi gereken, kamu düzenine herhangi bir aykırılığın da bulunmamasına, kambiyo senetlerinin mücerretlik özelliği karşısında, davacının, takip konusu senetlerin zimmete ilişkin olduğu ve tahrifata uğradığı iddialarını ispat edememesine, hükme esas alınan grafoloji uzmanı bilirkişinin raporunun bilimsel yöntemlere uygun gerekçesinin tatminkar olmasına, kararın usul ve esas yönünden hukuka uygun olduğunun anlaşılmasına göre; davacı vekilinin istinaf itirazları yerinde görülmediğinden istinaf başvurusunun esastan reddine karar verilmiştir.
 
 ## Diyarbakır BAM 11. HD 2025/980 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175068000)
 
 İlk Derece Mahkemesince 21.02.2025 tarihli karar ile talebin kabulüne borçluların toplam 2.300.000,00 TL bedelli çek yönünden borcu karşılayacak tutar ve yeterlilikte menkul, gayrimenkul malları ile üçüncü şahıslar nezdindeki hak ve alacaklarına alacağın %20'si tutarındaki nakdi teminat veya kesin ve süresiz banka teminat mektubu mukabilinde ihtiyati haciz konulmasına karar verilmiştir.
 

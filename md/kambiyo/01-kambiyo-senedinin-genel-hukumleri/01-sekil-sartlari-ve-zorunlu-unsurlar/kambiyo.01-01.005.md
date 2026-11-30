@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 12. HD 2013/9019 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/53055600)
+
 Ne var ki TTK.'nun 780. maddesinde (eski TTK 692) çekin unsurları sayılırken lehtarın gösterilmesine yer verilmemiştir. Bu nedenle lehtar çekin zorunlu unsuru olmayıp, çekte lehtarın yazılıp yazılmaması ya da gerçek veya tüzel kişiliğinin bulunup bulunmaması çek niteliğini etkilemez. Bu durumda çekin lehtar hanesinde gerçek ya da tüzel kişiliği bulunmayan firma isminin yazılı olması çekin unsurlarını etkileyen bir husus değildir. TTK.'nun 785. maddesine (eski TTK. 697/3) göre, kimin lehine keşide edildiği gösterilmemiş olan bir çekin hamiline düzenlendiğinin kabulü gerekir. Buna göre çeklerde ilk ciranta konumunda olan l ...... ve onun cirosundan sonra çeki ciro eden .... Turizm ...Ltd. Şti'nin ciroları geçerli olup, ciro ile çekleri devralan alacaklı .... Turizm Ltd. Şti.'nin yetkili hamil olarak, TTK'nun 724. maddesi(eski TTK. 636) uyarınca borçlu hakkında takip yapmasında yasaya aykırılık yoktur.
 
 …
@@ -29,6 +31,8 @@ Ne var ki TTK.'nun 780. maddesinde (eski TTK 692) çekin unsurları sayılırken
 SONUÇ:Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK. 366 ve HUMK.’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 3. HD 2013/6946 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/258759800)
 
 Davalı, senedin nakden verilen ödünç para karşılığı düzenlendiğini belirterek, davanın reddini savunmuştur.
 
@@ -46,6 +50,8 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 12. HD 2013/6067 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/54101700)
+
 6102 Sayılı TTK. 776. (6762 Sayılı TTK.nun 688) maddesi hükmüne göre, bonoda tanzim tarihinin bulunması zorunludur. Ancak, bu tarihin gerçeğe uygun olması gerekmez. Tanzim edildiği tarihten önce veya sonraki bir tarihi taşıyan bonoda geçerlidir. 6102 Sayılı TTK 680. (6762 Sayılı TTK.nun 592) maddesi uyarınca açık bono düzenlenmesi mümkündür. Alacaklı, bonoyu tedavüle çıkarırken tanzim tarihini doldurabilir. Bononun anlaşmaya aykırı olarak doldurulduğunu borçlu ancak yazılı bir belgeyle kanıtlayabilir. Tanzim tarihi vadeden önce bir tarih içeriyor ise senet kambiyo vasfını yitirir ayrıca kıstlı avalistin sorumluluğu yönünden kısıtlılık tarihinden önceki veya sonraki bir tarihi içeriyor olup olmadığının tespiti için tahrifattan önceki tanzim tarihinin saptanması gerekir.
 
 …
@@ -54,6 +60,8 @@ SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yu
 
 ## Yargıtay 17. HD 2013/4418 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/599605300)
+
 Sulh Hukuk Mahkemesi, TTK nın 780 ve devamı maddelerinde düzenlenen kambiyo senetlerinin zayii nedeniyle iptaline ilişkin davaların ticari dava niteliğinde olması nedeniyle kıymetli evrakın zayi nedeniyle iptal davasında Ticaret Mahkemesinin görevli olduğu gerekçesiyle görevsizlik kararı vermiştir.
 
 …
@@ -61,6 +69,8 @@ Sulh Hukuk Mahkemesi, TTK nın 780 ve devamı maddelerinde düzenlenen kambiyo s
 Bu durumda, kıymetli evrakın zayii nedeniyle iptaline ve ödeme yasağı konulmasına ilişkin uyuşmazlık …
 
 ## Yargıtay 19. HD 2013/1744 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/100725800)
 
 Davacı vekili, taraflar arasındaki tarla satışı nedeniyle icra takibine konu bononun müvekkilince imzalandığını, ödemeler yapılmasına rağmen senedin iade edilmediği gibi tapunun da verilmediğini, senedin tanzim tarihi sonradan doldurulduğu için kambiyo vasfını yitirdiğini, tanzim tarihi olan 17.04.2007 tarihinde müvekkilinin Fransa’da bulunduğunu, senedin esaslı unsuru olan tanzim tarihinin sonradan doldurulmasının senedin kambiyo senedi vasfını ortadan kaldırdığını, senedin taraflar arasında yapılan sözleşme tarihi olan 19.02.2005 tarihinde imzalandığını ileri sürerek müvekkilinin borcunun bulunmadığının tespitine karar verilmesini talep ve dava etmiştir.
 
@@ -76,6 +86,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davalı yararına BOZULMASINA 
 
 ## Yargıtay 12. HD 2013/1452 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/54478100)
+
 Hisse senedi, sermayesi paylara bölünmüş ortaklıklar tarafından çıkarılan ve ortaklık sermayesine katılma payını temsil eden, kanuni şekil şartlarına uygun olarak düzenlenen kıymetli evraktır. Diğer bir ifade ile menkul kıymettir. Hisse senetlerinin ne şekilde düzenleneceği Türk Ticaret Kanunu'nun 413. maddesinde belirlenmiştir. Geçici ilmühaberler, anonim şirketler tarafından hisse senetlerinin yerini tutmak amacıyla çıkartılan menkul kıymetlerdir (232 Seri No.1u Gelir Vergisi Kanunu Genel Tebliği'nin "Geçici ilmühaberler" başlıklı 5. bölümü).
 
 TTK'nın "ilmühaberler" başlıklı 411. maddesinde "Nama yazılı hisse senetleri yerini tutmak üzere çıkarılan ilmühaberlerin nama yazılı olması lazımdır. Bunların devri nama yazılı hisse senetlerinin devrine ait hükümlere tabidir. Hamiline yazılı hisse senetleri yerine tanzim olunan nama yazılı ilmühaberler ancak alacağın devri hakkındaki hükümlere göre devrolunabilirler. Şu kadar ki; devir, şirkete karşı ancak ihbar tarihinden itibaren hüküm ifade eder." Madde hükmünden, ilmühaberlerin, hisse senedinin yerini tuttuğu anlaşılmaktadır.
@@ -85,6 +97,8 @@ TTK'nın "ilmühaberler" başlıklı 411. maddesinde "Nama yazılı hisse senetl
 SONUÇ : Şikayetçinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK. 366 ve HUMK.’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 11. HD 2012/14240 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1062974100)
 
 Davacı vekili, müvekkili ile dava dışı Ünlüsoy Yapı Malz. Ltd. Şti. arasında 11.06.2008 tarihli faktoring sözleşmesi imzalandığını, 07.09.2008 keşide tarihli, 33.000 TL bedelli, keşidecisi davalı olan çeki davacıya temlik ettiğini, çeki bankaya ibraz ettiklerini keşidecinin men talimatı gereğince kendilerine ödemede bulunulmadığını, davalının sebepsiz olarak zenginleştiğini ileri sürerek, TTK'nun 644. maddesi uyarınca 33.000 TL'nın faiziyle birlikte davalıdan tahsilini talep ve dava etmiştir.
 
@@ -106,11 +120,15 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin karar düzeltme istem
 
 ## Yargıtay 12. HD 2011/19396 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/62725300)
+
 B.K.nun 14.maddesi; "imza, üzerine borç alan kimsenin el yazısı olmak lazımdır" düzenlemesini getirmiştir. El yazısı ile atılacak imzanın ne şekilde olacağı konusunda ayrı bir şekil şartı yoktur. Kişi, kendisine özgü, belirli karakteri içeren sembolleri göstererek imza atabileceği gibi ad ve soyadını yazmak suretiyle de imza atabilir. Ancak kişi, bu şekilde karakterleri ve sembolleri kullanırken veya ad ve soyadını yazarken imza atmayı amaç edinmelidir. Bu husus kişinin uygulamada hangi imza şeklini benimsediğinin tespiti ile anlaşılabilir. Alacaklıya yukarıdaki açıklamalar ışığında delil ve örnek imza sunması için imkan tanınmamıştır. Davanın niteliği gözetildiğinde ispat külfetinin alacaklıya ait olduğu düşünülerek ve borçlunun 21.07.2009 tarihinde yapılan menkul haczi sırasında senetteki isminin yazılı olduğu el yazısının kendisine ait olduğuna dair beyanı da gözönüne alınıp, borçlunun ad ve soyadını yazmak suretiyle imza atmak şeklinde bir uygulaması olup olmadığı araştırılmadan eksik inceleme ile yazılı şekilde hüküm tesisi isabetsizdir.
 
 SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 19. HD 2011/12018 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/812343300)
 
 Mahkemece yapılan yargılama sonunda, Adli Tıp Kurumundan alınan rapora göre belgedeki imzanın davalının eli ürünü olduğu, takip dayanağı belgenin TTK’da düzenlenen bono vasfında olup, 3 yıllık zamanaşımı süresi geçirildikten sonra takibe konulmakla kambiyo hukukundan kaynaklanan hakkın kaybedildiği, bu şekli ile temel borç ilişkisi bakımından yazılı delil başlangıcı niteliğinde olduğu, temel ilişkiye dayanılarak talepte bulunulabileceği ve bu konuda tanık dinlenilmesinin mümkün olduğu, davacının aradaki temel ilişkinin varlığını kanıtlama yükümünde olduğu halde tanık listesi vermediği bu suretle de davanın kanıtlanamadığı gerekçesiyle reddine karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
 
@@ -124,6 +142,8 @@ SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenle davalı vekilinin temyiz is
 
 ## Yargıtay 19. HD 2011/8801 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/811084100)
+
 Davalı vekili, senedin davacı ... tarafından bizzat düzenlenip müvekkiline verildiğini, müvekkilinin alacaklı olduğunu belirterek davanın reddi gerektiğini savunmuştur.
 
 Mahkemece yapılan yargılama sonunda dava ve takip dayanağı senette hem keşideci hemde lehtarın davacı ... olduğu, ayrıca bu kişinin senette cirosunun olmadığı ancak davacı ...'ın Samsun Cumhuriyet Savcılığının 2007/19001 sayılı hazırlık soruşturmasındaki ifadesinde senedin kira borcuna karşılık verildiğini, imzasının da kendisine ait olduğunu kabul ettiği bu durumda adı geçen davacının kabulü nedeni ile diğer davacıların ise senette kefil olarak görünen murisleri ...'ın mirasçıları olmaları nedeni ile sorumlu bulundukları gerekçesi ile davanın reddine karar verilmiş, hüküm davacılar vekilince temyiz edilmiştir.
@@ -133,6 +153,8 @@ Dava konusu 2.4.2005 keşide, 2.5.2005 vade tarihli 2.700.000.000 TL bedelli bon
 SONUÇ:Yukurıda açıklanan nedenlerle davacılar vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 15. HD 2011/6042 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/765800900)
 
 Dava, eser sözleşmesi ilişkisi nedeniyle verilen senetten dolayı borçlu bulunulmadığının tespiti istemine ilişkindir.
 
@@ -146,6 +168,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile hük
 
 ## Yargıtay 12. HD 2010/19251 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/67023900)
+
 TTK'nun 689.maddesi hükmü gereğince bonoda vadenin bulunması zorunlu unsurlardan değildir. Ne var ki, bonoya vadenin dercedilmesi halinde bu vadenin TTK'nun 690.maddesi göndermesiyle bonolarda da uygulanması gereken TTK'nun 615.maddesi hükmünde belirlenen biçimde olması zorunludur. Alacaklının kambiyo senetlerine mahsus haciz yoluyla başlattığı takipte, dayanak bonolar 31.08.2007 ve 31.10.2007 tanzim tarihli olup, vade kaydını ihtiva etmediğinden TTK'nun 616.maddesi hükmü gereğince görüldüğünde ödenmek üzere tanzim edilmiş bono vasfındadır.
 
 Bu nedenle her iki bononun da tanzim tarihinden itibaren (1) yıl içinde ödenmesi için ibrazı zorunludur. (1) yıl içinde ibraz edilmeyen bononun hamili, cirantalara ve lehdara karşı müracaat hakkını kaybeder; ancak senet keşidecisi ve avalistlerin senetteki borçtan sorumlulukları bu halde de devam eder.
@@ -155,6 +179,8 @@ Bu nedenle her iki bononun da tanzim tarihinden itibaren (1) yıl içinde ödenm
 SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2010/18614 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/66418700)
 
 Somut olayda, dayanak senedin vade bölümünde 12/05/2009, ödeme tarihi bölümünde 15/06/2009 tarihi gösterilmiş olup, iki vadeli bu senet bono niteliğinde değildir.
 
@@ -166,6 +192,8 @@ SONUÇ : Borçlu vekilinin temyiz itirazlarının kabulü ile mahkeme kararını
 
 ## Yargıtay 19. HD 2010/9992 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/813979300)
+
 Mahkemece toplanan delillere göre, davacı tarafından, dava konusu senedin boşanma davası sırasında birleşmek amacıyla teminat olarak boş bir şekilde verildiği iddia edilmiş ise de, bu iddianın senetle ispat edilemediği, bunun üzerine davacıya yemin teklif hakkı hatırlatıldığı, davalının 14.05.2009 tarihli celsede usulüne uygun olarak" senedin boş olarak alındığına, teminat senedi olmadığına, borç miktarını kendisinin doldurduğuna" yemin ettiği, bu beyanla davaya konu senedin boş olarak düzenlendiğinin kesinleştiği, bu durumda Yargıtay İçtihatları (19.HD.
 
 …
@@ -176,6 +204,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle hükmün davalı yararına BOZULMASINA �
 
 ## Yargıtay 12. HD 2010/3950 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/65364100)
+
 Öte yandan TTK. nun 692/6. maddesi uyarınca keşideci imzası çekin zorunlu unsurudur. Buna göre keşideciye atfen atılmış imzanın bulunması yeterli olup bu imzanın keşideciye ait olup olmaması veya temsil ve ilzama yeterli olup olmaması çek vasfına etkili olmaz. Ayrıca borcun kabul edildiği de nazara alındığında İİK.nun 170/a-son maddesi uyarınca çekin kambiyo senedi vasfında olmadığı nedeni ile takibin iptaline de karar verilmez.
 
 …
@@ -184,11 +214,15 @@ SONUÇ :Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararın�
 
 ## Yargıtay 12. HD 2009/26779 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/70054400)
+
 TTK.nun 688/6.maddesinde senedin tanzim edildiği yer zorunlu unsurlar arasında sayılmıştır. Takibe konu 7.11.2008 vade tarihli ve 5.000 TL bedelli senet ile 11.12.2008 vade tarihli ve 5.000 TL bedelli senette tanzim yeri bulunmadığından anılan senetler bono vasfında değildir. Bu nedenle alacaklının kambiyo senetlerine mahsus haciz yolu ile takip yapması mümkün bulunmadığından, icra mahkemesince belirtilen senetler yönünden İİK.nun 170/a maddesi gereğince resen takibin iptaline karar verilmesi gerekirken yazılı şekilde sonuca gidilmesi isabetsizdir.
 
 SONUÇ : Borçlular vekilinin temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İ.İ.K. 366 ve H.U.M.K.’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2008/18620 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/71578100)
 
 İcra takibinin dayanağı senedin lehdar hanesinde “SDÜ Tıp Fakültesi Döner Sermaye İşletmesi” ibaresinin yazılı olduğu görülmektedir. TTK.nun 688/5. maddesi lehdar bononun zorunlu unsuru olup, belgenin bono vasfında olabilmesi için lehdarın gerçek ya da tüzel kişi olması gereklidir. Somut olayda lehdar olarak gösterilen ibare yukarıda yazılı madde anlamında gerçek veya tüzel kişiyi içermemektedir. Bu nedenle takip dayanağı belge kambiyo senedi vasfında değildir.
 
@@ -198,11 +232,15 @@ SONUÇ :Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararın�
 
 ## Yargıtay 12. HD 2007/5367 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/72135100)
+
 Alacaklının kambiyo senetlerine mahsus haciz yoluyla takibine dayanak yaptığı bono aslı 15.02.2006 vade 16.01.2006 tanzim tarihini taşımaktadır. Ayrıca TTK. 688. maddesinde belirtilen tüm zorunlu unsurları da taşımaktadır. Borçlunun yasal süresi içerisinde İcra Mahkemesinde ileri sürdüğü itirazı: Senetteki 15.02.2006 vade tarihinin gerçekte 31.07.2006 tarihi olması gerekirken alacaklı tarafça anlaşmaya aykırı olarak doldurulduğuna ilişkindir.
 
 Öncelikle belirtelim ki; TTK 630. madde göndermesi ile bonolarda da uygulanması gereken aynı kanun 592. madde hükmüne göre açık bono düzenlenebilir. Bu işlemin taraflar arasındaki anlaşmaya aykırı olarak yapıldığı yazılı belge ile kanıtlanmadığı sürece sonuç doğurmaz. Ne varki, somut olayımızda alacaklı tarafça senedin gerçekte 31.07.2006 tarihine kadar ödeneceğinin açıkça kabulü karşısında takibin senet lehtarı tarafından keşideciler hakkında yapıldığı gözönüne alınırsa bu bonoya ilişkin olarak faiz isteminin 31.07.2006 tarihinden başlayacağı tartışmasızdır. Ancak alacaklının 27.03.2006 tarihli takip tarihinde senedin henüz muaccel olmadığı ileri sürülüp ispat edildiğine göre Mahkemece takibin iptali açıklanan nedenlerle doğru olduğu gibi İİK'nun 169/a maddesi hükmüne göre de kefilin duruşmaya katılmasının zorunlu bulunmamasına, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre yerinde bulunmayan temyiz sebeplerinin reddiyle usul ve kanuna uygun mahkeme kararının İİK.nun 366. ve HUMK.nun 438. maddeleri uyarınca (ONANMASINA)
 
 ## Yargıtay 13. HD 2006/15859 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/843295000)
 
 Davacı, davalıdan satın aldığı sunta karşılığı, ihdas nedeni olarak "malen" kaydı taşıyan bonolar verdiğini, davalının satışa konu suntaları teslim etmediği halde bonoları icra takibine koyduğunu belirterek, bonlardan dolayı borçlu olmadığının tespitine karar verilmesini istemiştir.
 

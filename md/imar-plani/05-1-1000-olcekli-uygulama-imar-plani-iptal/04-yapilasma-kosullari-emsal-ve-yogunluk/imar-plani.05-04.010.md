@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2019/1741 E., 2022/6274 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/809455600)
+
 Ankara İli, Çankaya İlçesi, ...ada, ...parsel (konut alanı - Devlet Planlama Teşkilatı lojmanları), ...ada, ...ve ...parseller (diplomatik site ve kültürel tesis alanı), ...ada, ...parsel (oyun ve spor alanı), ...ada, ...parsel (rekreasyon alanı), ...ada, ...parsel (belediye hizmet alanı), ...ada, ...parsel (temel eğitim alanı) ve ...ada, ...parsel (bölge parkı) sayılı taşınmazlar ile Oran, Dikmen ve Çaldağ Mahalleleri ve Mevlana Bulvarı Bağlantı Yoluna yönelik 1/5000 ölçekli nazım imar planı değişikliğinin onaylanmasına ilşkin Ankara Büyükşehir Belediye Meclisinin ...tarih ve ...sayılı kararının iptali istenilmiştir.
 
 …
@@ -52,6 +54,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin İdare Mahkemesi kara
 
 ## Danıştay 6. D. 2021/1048 E., 2022/6051 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/808499900)
+
 Ankara İli, Çankaya İlçesi, ... Mahallesi, ... ada, eski ..., .... ve ... (yeni ...) parsel sayılı taşınmazlara ilişkin ... Bakanlığının ... tarih ve ... sayılı işlemi ile onaylanan 1/5000 ölçekli nazım ve 1/1000 ölçekli uygulama imar planı değişikliklerinin iptali istenilmiştir.
 
 …
@@ -75,6 +79,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2018/2832 E., 2022/6005 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/807649100)
+
 Bilirkişi raporunda, ruhsat eki onaylı mimari projede belirlenen emsal alanın, işlem tarihinde yürürlükte olan Planlı Alanlar Tip İmar Yönetmeliğinin 16 maddesi 4. fıkrasındaki ölçütler esas alındığında (uyuşmazlığa konu yapı ruhsatında emsal harici alan hesaplaması yapılarak ) emsal alanının aşılıp aşılmadığına ilişkin olarak ve 1/1000 ölçekli uygulama imar plan notunun, 22. maddesinde " planın öngördüğü yapı hakları toplamının ( TAKS/KAKS belirtilen alanlarda) %60'ı zemin katta kullanılabilir" kuralına göre uyuşmazlık konusu taşınmazda taban alanı kat sayısı (TAKS) bakımından mevzuat ve imar planına uygunluk olup olmadığı hakkında değerlendirmelerin yapılmadığı görülmüştür.
 
 Bu durumda İdare Mahkemesince, dava konusu yapı ruhsatının, düzenlendiği tarihte yürürlükte bulunan Planlı Alanlar Tip İmar Yönetmeliği, dayanağı imar planı ve imar planı notlarında öngörülen düzenlemeler dikkate alınarak taşınmaza yönelik taban alanı kat sayısına göre inşaat alanının ne olması gerektiği, mevcut yapı ruhsatında öngörülen inşaat alanının buna uygun olup olmadığı, uyuşmazlığa konu yapı ruhsatında emsal harici alan hesaplaması yapılarak emsal alanının aşılıp aşılmadığı hususlarının gerekirse yeniden bilirkişi incelemesi yaptırılmak suretiyle açıklığa kavuşturulmasından sonra dava konusu yapı ruhsatı hakkında yeniden bir karar verilmesi gerektiğinden, anılan hususlar araştırılmadan eksik inceleme sonucu verilen idare mahkemesi kararında isabet görülmemiştir.
@@ -82,6 +88,8 @@ Bu durumda İdare Mahkemesince, dava konusu yapı ruhsatının, düzenlendiği t
 Açıklanan nedenlerle, .... İdare Mahkemesince verilen ...tarihli, E:..., K:...sayılı kararın BOZULMASINA …
 
 ## Danıştay 6. D. 2020/8596 E., 2022/5665 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/787823700)
 
 Bursa İli, Osmangazi İlçesi, ...Mahallesi, ...ada, ...parsel sayılı taşınmazın hissedarı olan davacılar tarafından, taşınmazın 1/1000 ölçekli Geçit Mahallesi ve İhtisaslaşmış Küçük Sanayi Alanları Uygulama İmar Planı kapsamında "Rekreasyon Alanı" olarak belirlenmesi nedeniyle mülkiyet hakkının kısıtlandığı ileri sürülerek hukuki el atmadan kaynaklanan 10.000,00-TL (ıslah sonrası 496.234,75-TL) taşınmaz bedelinin tazmini istenilmiştir.
 
@@ -105,6 +113,8 @@ Davanın kabulüne ilişkin temyize konu .... İdare Mahkemesinin ...tarih ve E:
 
 ## Danıştay 6. D. 2019/15646 E., 2022/4809 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/792524400)
+
 Burdur ili, Bucak ilçesi, ...Mahallesi, ...ada, ...parsel sayılı taşınmazın bulunduğu adadaki emsal değerinin 1.20'den 0.90'a düşürülmesine ilişkin Bucak Belediye Meclisinin ...tarih ve ...sayılı kararıyla onaylanan 1/5000 ölçekli 5. etap revizyon nazım imar planı ile ...aynı tarihli ...sayılı kararıyla onaylanan 1/1000 ölçekli 5. etap revizyon uygulama imar planının iptali istenilmiştir.
 
 …
@@ -127,6 +137,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 6. D. 2019/15452 E., 2022/4275 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/807770500)
+
 Ankara İli, Mamak İlçesi, …Mahallesi, …ada, …parsel sayılı taşınmaza ilişkin Ankara Büyükşehir Belediye Meclisinin …tarih ve …sayılı kararı ile onaylanan 1/25.000 ölçekli nazım, 1/5000 ölçekli nazım ve 1/1000 ölçekli uygulama imar planı değişikliklerinin iptali istenilmiştir.
 
 …
@@ -147,6 +159,8 @@ Yukarıda yer verilen gerekçeyle dava konusu işlemin iptali yolundaki Mahkeme 
 
 ## Danıştay 6. D. 2021/5709 E., 2022/4018 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/789894100)
+
 Dava konusu işlemin tesis edildiği tarihte yürürlükte olan 3194 sayılı İmar Kanununun “Tanımlar” başlıklı 5. maddesinde; nazım imar planı; varsa bölge ve çevre düzeni planlarına uygun olarak halihazır haritalar üzerine yine varsa kadastral durumu işlenmiş olarak çizilen ve arazi parçalarının genel kullanış biçimlerini, başlıca bölge tiplerini bölgelerin gelecekteki nüfus yoğunluklarını, gerektiğinde yapı yoğunluğunu, çeşitli yerleşme alanlarının gelişme yön ve büyüklükleri ilkelerini, ulaşım sistemlerini ve problemlerinin çözümü gibi hususları göstermek ve uygulama imar planlarının hazırlanmasına esas olmak üzere düzenlenen detaylı bir raporla açıklanan ve raporuyla bütün olan plan olarak; uygulama imar planı ise; tasdikli halihazır haritalar üzerine varsa kadastral durumu işlenmiş olarak nazım imar planı esaslarına göre çizilen ve çeşitli bölgelerin yapı adalarını, bunların yoğunluk düzenini, yolları ve uygulama için gerekli imar uygulama programlarına esas olacak uygulama etaplarını ve diğer bilgilerini ayrıntıları ile gösteren plan olarak tanımlanmıştır.
 
 İşlem tarihinden sonra yürürlüğe giren Mekansal Planlar Yapım Yönetmeliğinin 4.maddesinin (i) bendinde "Nazım imar planı:
@@ -160,6 +174,8 @@ Aynı Yönetmeliğin "İmar planı değişiklikleri" başlıklı 26.maddesinde, 
 Açıklanan nedenlerle, …İdare Mahkemesince verilen …tarihli, E:…, K:…sayılı kararın BOZULMASINA …
 
 ## Danıştay 6. D. 2019/14335 E., 2022/3807 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/801133600)
 
 Bursa ili, Nilüfer ilçesi, … Mahallesi, … ada, … parsel sayılı taşınmaza ilişkin olarak kentsel dönüşüm amacıyla hazırlanan 1/5000 ölçekli nazım imar planı değişikliğinin kabulüne dair … tarih ve .. sayılı Bursa Büyükşehir Belediye Meclisi kararı ile Nilüfer Belediye Meclisinin … tarih ve … sayılı kararı ile uygun bulunmayarak Bursa Büyükşehir Belediye Meclisi'nin … tarih ve … sayılı kararıyla değiştirilerek onaylanan 1/1000 Ataevler Uygulama İmar Planı değişikliğinin iptali istenilmiştir.
 
@@ -185,6 +201,8 @@ Diğer taraftan, ticaret işlevinin gerektirdiği altyapı ihtiyacı ile konut i
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu… Bölge İdare Mahkemesi … İdari Dava Dairesinin … tarih ve E:…
 
 ## Danıştay 6. D. 2019/17413 E., 2022/3509 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/807267900)
 
 Ankara İli, Mamak İlçesi, Yeni Bayındır, Bayındır, Ortaköy ve Kıbrıs Mahallelerini kapsayan 2.036 ha büyüklüğündeki alana ilişkin Ankara Büyükşehir Belediye Meclisinin …
 

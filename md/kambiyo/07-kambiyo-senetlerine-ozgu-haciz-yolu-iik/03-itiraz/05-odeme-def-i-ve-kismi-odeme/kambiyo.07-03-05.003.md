@@ -157,6 +157,8 @@ Davalı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESAS
 
 ## Adana BAM 9. HD 2026/748 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203714200)
+
 Davalı vekili, davacı, dilekçesinde müvekkil ile aralarında faize para alışverişinden dolayı müvekkilden birden fazla borç senedi aldığını beyan etmiş ise de bu durum gerçeği yansıtmadığını, müvekkilinin davalıdan almış olduğu borca karşılık alacağını tahsil edebilmek amacıyla icra takibinde bulunmuş ve akabinde icra dairesi tarafından ödeme emri düzenlendiğini, müvekkil hiç bir zaman vermiş olduğu borç para için faiz talep etmediğini, HMK madde 200 "Bir hakkın doğumu, düşürülmesi, devri, değiştirilmesi, yenilenmesi, ertelenmesi, ikrarı ve itfası amacıyla yapılan hukuki işlemlerin yapıldıkları zamanki, miktar veya değerleri ikibinbeş yüz Türk Lirasını geçtiği takdirde senetle ispat olunması gerekir.
 
 …
@@ -184,6 +186,8 @@ Asıl davada davalı-Birleşen davada davacı vekilinin ilk derece mahkemesi kar
 …
 
 ## İstanbul BAM 16. HD 2026/708 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208539800)
 
 Davalı vekili cevap dilekçesinde özetle; Davacı tarafından müvekkiline keşide edilen çekin bedeli ödenmediğinden davacı aleyhine icra takibi başlatıldığını, davaya konu söz konusu çekin vadesi gelmiş olmasına rağmen ödenmesi gereken bedel müvekkiline ödenmediğini, ardından borçlu ile iletişime geçildiğini, ancak yapılan tüm şifahi görüşmeler sonuçsuz kaldığını, bu nedenle 23/06/2023 tarihinde Bakırköy 3. İcra Dairesinde ...
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2025/451 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1133463000)
+
 Dava, icra takibine konu edilen bonodaki davacıya atfen atılan keşideci imzasının sahte olduğu iddiasına dayalı borçlu olunmadığının tespiti istemine ilişkindir.
 
 Senede karşı mutlak defiler, senede hamil olan herkese karşı ileri sürülebilir. Senedin hükümsüzlüğünü gerektiren defiler senet ve eklentilerinden anlaşılsın anlaşılmasın bütün ya da bir kısım sorunları bakımından hükümsüz sayılmasını gerektiren defilerdir. Bu defilerin bir kısmı mutlak, bir kısmı nispi (kişisel) defi niteliğindedir. Hangisinin mutlak, hangisinin nisbi defi sayılacağı, ‘görünüşe itimat (güven)’, ‘iyiniyet’ ilkesiyle, ‘kambiyo senetlerine ilişkin işlemlerdeki emniyetin korunması’ ilkelerinden hangisine öncelik tanınacağı sorunuyla ilgilidir. Bu iki çıkarın karşılıklı olarak çatıştığı bazı durumları kanun koyucu özel olarak ele alıp hangi çıkarın korunacağını kendisi (örneğin, Türk Ticaret Kanunu'nun 659/2 ve 592. maddeleri ile Türk Borçlar Kanunu'nun 19/1 ve 605/2. maddelerinde olduğu gibi) düzenlemiştir.
@@ -42,6 +44,8 @@ Davalı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESA
 
 ## İstanbul BAM 44. HD 2024/2048 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1097151300)
+
 İlk Derece Mahkemesi Kararı:Mahkemece; " Talep eden tarafın ... sayılı dosyasındaki takibin durdurulması ilişkin talebinin reddine," karar verilmiştir.
 
 …
@@ -53,6 +57,8 @@ Davacılar vekilinin, istinaf başvurusunun reddi gerektiği anlaşılmıştır.
 HÜKÜM:Gerekçesi yukarıda açıklandığı üzere; 1- Usûl ve yasaya uygun İstanbul 3. Asliye Ticaret Mahkemesi'nin 30/01/2024 tarih ve 2024/35 E., 2024/43 K. Sayılı D.iş kararına karşı davacılar vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2024/1914 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1090826500)
 
 A.Ş. olan ... numaralı 31/05/2018 tarihli 10.000,00 TL bedelli çek dayanak yapılarak toplam 11.644,58 TL üzerinden kambiyo senetlerine özgü haciz yolu ile 12/06/2018 tarihinde takip başlatıldığı, 18/06/2018 tarihinde ...San. A.Ş.'ye ödeme emrinin tebliğ edildiği, 20/07/2018 tarihinde... San. A.Ş. Tarafından 4.385,04 TL ödemenin icra dosyasına yapıldığı anlaşılmıştır.İstanbul 3. İcra Hukuk Mahkemesi'nin 2018/753 esas 2020/47 karar sayılı dosyası üzerinde yapılan incelemede davacısının ... San. A.Ş., davalısının ... Faktoring A.Ş. olduğu 20/06/2018 tarihinde açılan imzaya itiraz davasının yapılan yargılaması neticesinde 23/01/2020 tarihinde davacının imzaya itirazının kabulü ile davacı-borçlu hakkındaki icra takibinin durdurulmasına dair miktar itibariyle kesin olarak karar verildiği görüldü. 25/06/2021 tarihli bilirkişi raporunda özetle;
 İnceleme konusu çekte ...San ve Tic Anonim Şirketine atfen atılmış imza ile Şirket yetkilileri ...'na ait mevcut karşılaştırma imzaları arasında yapılan karşılaştırmada; genel kabul görmüş karakteristik tanı unsurlarından; işleklik derecesi, alışkanlıklar, tersim biçimi, istif, eğim, doğrultu, seyir, hız ve baskı derecesi bakımından değerlendirildiğinde; inceleme konusu çekteki birinci ciranta imzanın ...'nun eli ürünü olmadığı, takliden atılmış imza niteliğinde olduğu, inceleme konusu çekte ... San ve Tic Anonim Şirketine atfen atılmış imza ile Şirket yetkilileri ...'na ait mevcut karşılaştırma imzaları arasında yapılan karşılaştırmada; başlangıç hareketlerinde, bitiş hareketlerinde, ara gramlarında farklılıklar görüldüğü, genel kabul görmüş karakteristik tanı unsurlarından; işleklik derecesi, alışkanlıklar, tersim biçimi, istif, eğim, doğrultu, seyir, hız ve baskı derecesi bakımından değerlendirildiğinde; inceleme konusu çekteki ciranta imzanın H...'nun eli ürünü olduğunu gösterir nitelikte ve yeterlilikte bulgu saptanmadığı görüş ve kanaatine varıldığını bildirmişlerdir.
@@ -66,6 +72,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Usûl ve yasaya uygun 
 
 ## İstanbul BAM 44. HD 2024/1748 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1084286100)
+
 İlk Derece Mahkemesi Kararı: Mahkemece; "Davanın REDDİNE," karar verilmiştir.
 
 …
@@ -78,6 +86,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Usûl ve yasaya uygun 
 
 ## İstanbul BAM 44. HD 2024/92 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/986374500)
+
 İcra Müdürlüğü’nün ... esas sayılı dosyası ile davacı aleyhine 5.000.000,00-TL tutarındaki senet ile kambiyo senetlerine özgü haciz yolu ile başlatılan takibin tedbiren durdurulmasını talep etmiş, İlk derece mahkemesi tarafından; "İcra takibinden sonra açılan menfi tespit davalarında İİK 72/3 gereğince takibin durdurulmasına karar verilemeyeceğinden, davacının takibin durdurulmasına yönelik ihtiyati tedbir talebinin reddine." karar verilmiş, davacı vekili tarafından yukarıda belirtilen nedenlerle istinaf edilmiştir. İİK 72/3 maddesinde; "İcra takibinden sonra açılan menfi tesbit davasında ihtiyati tedbir yolu ile takibin durdurulmasına karar verilemez. Ancak, borçlu gecikmeden doğan zararları karşılamak ve alacağın yüzde onbeşinden aşağı olmamak üzere göstereceği teminat karşılığında, mahkemeden ihtiyati tedbir yoluyle icra veznesindeki paranın alacaklıya verilmemesini isteyebilir." hükmü düzenlenmiştir. Davacı vekili tedbir talebinin HMK 209.maddesi uyarınca kabulü gerektiğini ileri sürmüştür.
 Kambiyo senetlerine özgü haciz yolu ile yapılan takipte, takibe konu kambiyo senedi altındaki imzaya itiraz, İİK'nun 170. maddesinde özel olarak düzenlendiğinden, imza inkarı nedenine dayalı sahtelik iddiası hakkında, sonraki genel kanun olan HMK'nun 209. maddesi uygulanamaz. Sahtelik iddiasının imza itirazı dışındaki bir nedene dayanması halinde de borca itiraz söz konusu olacağından bu konunun da İİK'nın 169/a maddesinde düzenlenmiş olması nedeniyle, HMK 209/1. maddesi hükmünün, icra takipleri ve İİK 72. maddesindeki menfi tesbit davalarında uygulanması mümkün değildir. Zira İİK hükümleri, HMK 209/1 hükmüne göre daha özel hüküm niteliğindedir. (Baki Kuru Medeni Usul Hukuku El kitabı, Cilt 1. shf. 671). HMK, İİK'nda bir hüküm olmayan hallerde, ancak İİK'da açıkça gönderme olması veya bu kanunun özel veya genel hükümlerine aykırı olmaması hallerinde uygulanabilir. HMK 209 maddesinin icra takiplerinde uygulanması gerektiğine ilişkin İİK' da bir hüküm bulunmamaktadır. Bu nedenle , takibin kesinleşmesi öncesi veya sonrasında takibe konu senedin sahteliğinin iddia edilmesi, HMK'nun 209. maddesi uyarınca takibin durdurulması sonucunu doğurmaz.
 
@@ -86,6 +96,8 @@ Kambiyo senetlerine özgü haciz yolu ile yapılan takipte, takibe konu kambiyo 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Davacı vekilinin istinaf isteminin KISMEN KABULÜ ile;2-İstanbul 8. Asliye Ticaret Mahkemesi'nin 05/09/2023 tarih, 2023/533 Sayılı Kararının 6100 Sayılı HMK'nın 353/1-a-6. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 44. HD 2023/1558 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/977299400)
 
 İlk Derece Mahkemesince; "Tüm dosya kapsamı birlikte değerlendirildiğinde; dava hukuki niteliği itibariyle İcra İflas Kanunu 72. Madde kapsamında davacının icra takibine konu Çek'den dolayı borçlu olmadığının tespitine yönelik Menfi Tespit talebine ilişkin olup, Celp edilen İst. And. ...İcra Müdürlüğü'nün ... Es. sayılı dosyasının incelenemesinde; davalı tarafından 32.000,00 TL Çek ile 3.200,00 TL karşılıksız çek tazminatı, 96,00 TL komisyon ve 690,41 TL işlemiş faiz olmak üzere toplam 35.986,41 TL'nin davacı ile ... İşlt.San.ve Tic.Ltd.Şti. Aleyhine Kambiyo Senetlerine Mahsus Haciz Yolu ile icra takibi başlatıldığı, davacı hakkında haciz tatbik edildiği anlaşılmıştır. İst. Anadolu 2.İcra Hukuk Mahkemesinin 2016/422 Es. Sayılı dosyası celp edilip incelenmiş, tetkikinde; Davacı vekili tarafından davalı aleyhine İst.Anad...İcra Müdürlüğünün ... Es. Sayılı dosyasına dayanak 32.000,00 TL tutarlı Çekteki imzaya itiraz ile ilgili davanın 15.04.2016 tarihinde açıldığı, mahkemenin 2016/502 karar sayılı 07.06.2016 tarihli kararı ile davanın İİK'nun 68/A maddesi gereğince reddine karar verildiği ve kararın kesinleşmiş olduğu anlaşılmıştır.
 Davacının imza örnekleri toplanarak dosya imza incelemesi için Adli Tıp Kurumuna gönderilerek rapor alınmıştır. Alınan Adli Tıp Fizik İhtisas Dairesi Adli Belge İnceleme Şubesi raporunda; Tersim biçimi, işleklik derecesi, alışkanlıklar, istif, eğim, doğrultu, seyir, hız ve baskı derecesi bakımından yapılan incelemede;
@@ -100,6 +112,8 @@ Bu genel açıklamalardan sonra somut olay değerlendirildiğinde; davalı alaca
 
 ## İzmir BAM 11. HD 2023/1176 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/930019600)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Muğla Asliye Ticaret Mahkemesi'nin 2023/402 E. 2023/273 K. sayılı kararı ile, Ticaret Mahkemesinin görevlerinin kanunda belirtildiği, İcra Hukuk Mahkemelerince verilen para cezalarının kaldırılması yönünde bir görevinin bulunmadığı, İcra Hukuk Mahkemesince verilen kararın takip hukukunu ilgilendiren bir karar olduğu, Asliye Ticaret Mahkemesi'nin takip hukukunu ilgilendiren hususlarda karar verme ve başka bir ilk derece mahkemesince verilen kararı kaldırma gibi bir görev ve yetkisinin bulunmadığı, Milas 3.
 
 …
@@ -111,6 +125,8 @@ Bu genel açıklamalardan sonra somut olay değerlendirildiğinde; davalı alaca
 Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2023/637 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/882102400)
 
 DELİLLER: Dosya arasında bulunan İstanbul ...İcra Müdürlüğünün ... esas sayılı dosyasının incelenmesinde; alacaklı ... Bankası AŞ tarafından ... Tic Ltd Şti, ..., ..., ... aleyhine 13/03/2013 düzenleme tarihli 2.500.000,00TL bedelli bir adet bonoya dayanılarak 1.989.908,89TL üzerinden, kambiyo senetlerine özgü takip başlattığı görülmüştür. Dosya arasında bulunan İstanbul 22.İcra Hukuk Mahkemesinin 2017/1100 esas sayılı dosyasının incelenmesinde; borçlu ... tarafından alacaklı ... Bankası AŞ aleyhine imzaya itiraz talebinde bulunulduğu, yaptırılan bilirkişi incelemesi sonucu tanzim olunan 15/08/2018 tarihli bilirkişi raporunda; inceleme konusu 2.500.000TL bedelli senedin ön yüzündeki ... isim yazısı altındaki 1 adet "...
 Tic Ltd Şti kaşesi alt kısmındaki 2 adet imzanın, davacı ...'ın eli ürünü olmadıklarının belirtildiği, yargılama sonucunda mahkemenin 2017/1100 esas 2018/736 karar sayılı 20/09/2018 tarihli kararı ile imzaya itirazın kabulüne, borçlu yönünden takibin durdurulmasına karar verildiği, kararın davalı tarafça istinaf edildiği, İstanbul BAM 22.Hukuk Dairesinin 2018/3242 esas 2019/851 karar sayılı 30/04/2019 tarihli kararı ile istinaf başvurusunun esastan reddine karar verildiği anlaşılmıştır. Davalı banka vekili tarafından, istinaf mahkemesi kararının temyiz edildiği ve Yargıtay 12.Hukuk Dairesinin 2019/11196 esas 2020/5789 karar sayılı 29/06/2020 tarihli ilamı ile; aval şerhinin mutlaka poliçe, bono veya alonj üzerine yazılması gerektiği, somut olayda bononun keşidecisinin ... Ltd. Şti. Lehtarının ... Bankası A.Ş.
@@ -141,6 +157,8 @@ Davacı vekilinin İlk Derece Mahkemesi ara kararına ilişkin istinaf başvurus
 
 ## İstanbul BAM 44. HD 2022/1394 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/813673200)
+
 Senette borçlu olarak gözüken kimse, senet altındaki imzanın kendisine ait olmadığının ve dolayısıyla, senet borçlusu konumunda bulunmadığının tespiti amacıyla, cebri icra tehdidi ile karşı karşıya ise, icra takibinin yapılmasından önce; süresi içinde ödeme emrine karşı imzaya itiraz yoluyla itirazda bulunmayı ihmal etmiş ve takip kesinleşmişse, takibe başlanılmasından sonraki evrede sahtelik davası açabilir, böyle bir sahtelik davası hukukî niteliği itibariyle 2004 sayılı İİK 72’de düzenlenmiş olan menfi tespit davasıdır (Tanrıver, S.: Medenî Usul Hukuku, C.1, Ankara 2016, s. 844-845). Menfi tespit davasında ispat yükü, kural olarak davalı alacaklıya düşer; fakat, davacıya (borçluya) düştüğü hâller de vardır; davacı (borçlu), davalının (alacaklının) varlığını iddia ettiği hukuki ilişkiyi (meselâ borcu) sadece inkâr etmekle yetinmekte ise, yani bu hukuki ilişkinin (borcun) hiç doğmadığını ileri sürmekte ise ispat yükü davalıya düşer. Çünkü hukuki ilişkinin (borcun) varlığını iddia eden davalı olduğu için, ispat yükü davalı alacaklıya düşer (6100 sayılı HMK m. 190; 4721 sayılı Türk Medeni Kanunu (TMK) m. 6).
 Fakat, alacaklının dayandığı senedin karşılıksız olduğunu ispat yükü, davacıya (borçluya) düşer. Bunun gibi, davacı (borçlu), davalının (alacaklının) iddia ettiği alacağın ödeme, ibra ve takas gibi bir sebeple son bulduğunu ileri sürerse, bu iddiayı ispat yükü de davacı borçluya düşer (Kuru-El Kitabı, s.322-323). Kambiyo senetlerine dayalı olarak başlatılan takiplerde imzaya itiraz konusuna değinmek gerekirse, bu husus 2004 sayılı İİK’nın 170. maddesinde düzenlenmiştir. Ancak bu inceleme icra hukuk mahkemelerindeki yapılan incelemeye yönelik olup HMK atfı içerir. Eldeki davada menfi tespit davası olmakla ve senetlerde avalist sıfatı bulunan davacı- borçlu tarafından imza inkarında bulunulmakla benzer mahiyette değerlendirme ile 6100 sayılı HMK'nın 208, 211 ve 217. maddelerine göre imza incelemesi yapılması gerekmektedir.
 
@@ -152,6 +170,8 @@ Fakat, alacaklının dayandığı senedin karşılıksız olduğunu ispat yükü
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Davalı vekilinin istinaf isteminin KABULÜ ile; 2- İstanbul 1. Asliye Ticaret Mahkemesi'nin 14/06/2022 tarih, 2019/686 Esas- 2022/589 Karar sayılı kararının 6100 Sayılı HMK'nın 353/1-a-6. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2022/535 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/766825800)
 
 Somut olayda; ihtiyati haciz talebine ilişkin, takibe dayanak yapılan senetler incelendiğinde; her biri 2.500.000,00 TL bedelli 31/08/2021 keşide tarihli, 30/04/2021, 30/06/2021 ve 30/08/2021 vade tarihli 3 adet bono olduğu, bonolardaki keşideci ve kefil kısmında davalı şirketlerin kaşelerin üzerinde imzaların bulunduğu görülmüş olup davalılar vekili, taraflar arasında temel borç ilişkisi bulunmadığını, sahte düzenlenen senetlerle icra takibi yapıldığını ileri sürmüştür. Yargıtay Hukuk Genel Kurulu'nun 08/06/2016 tarih 2014/12-1128 E. 2016/774 K. Sayılı ilamında ifade edildiği şekilde "6100 sayılı HMK'nun 209/1. maddesinde; "Adi bir senetteki yazı veya imza inkâr edildiğinde bu konuda bir karar verilinceye kadar, o senet herhangi bir işleme tabi tutulamaz" düzenlemesi yer almaktadır. Bu maddeyi kapsamı itibari ile ikiye ayırmak gerekir. Bunlardan birincisi senetteki imzanın inkâr edilmesi, diğeri ise yazının inkârıdır. Kambiyo senetlerine mahsus haciz yoluyla icra takibinde, imzaya itiraz, İcra ve İflas Kanunu'nun 170. maddesinde açıkça düzenlenmiş olmasına rağmen, aynı takipler yönünden yazının sahteliği iddiası konusunda aynı kanunda özel bir hüküm mevcut değildir.
 İcra ve İflas Kanunu icra takip hukuku açısından Hukuk Muhakemeleri Kanununa göre özel kanun olup, takip hukukuna ilişkin uyuşmazlıklarda öncelikle İcra ve İflas Kanunu hükümlerinin, bu kanunda hüküm bulunmayan durumlarda ise anılan kanuna aykırılık teşkil etmemek koşuluyla genel nitelikte olan Hukuk Muhakemeleri Kanunu hükümlerinin uygulanması gerekir. Buna göre imzaya itiraz İcra ve İflas Kanununda özel olarak düzenlendiğine göre anılan itiraz hakkında bu kanunun 170. maddesinin uygulanması zorunlu olduğundan, imzanın inkârı nedenine dayalı sahtelik iddiası hakkında genel nitelikte olan 6100 sayılı HMK'nun 209. maddesinin uygulama yeri yoktur. İmzaya itiraz hakkında uygulanması gereken İİK'nın 170/1.maddesi uyarınca itiraz satıştan başka icra takip muamelelerini durdurmaz.
@@ -165,6 +185,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davalılar vekilinin 
 
 ## İstanbul BAM 12. HD 2022/217 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/731411000)
+
 …
 
 :İhtiyati haciz kararı verilmesinin koşulları İ.İ.K.'nın 257/1. maddesinde düzenlenmiş olup, rehinle temin edilmemiş ve vadesi gelmiş bir para borcunun alacaklısı, borçlunun yedinde veya üçüncü şahısta olan taşınır ve taşınmaz mallarını ve alacaklariyle diğer haklarını ihtiyaten haczini talep edebilir.İhtiyati hacze İtiraz ise İİK'nın 265. maddesinde düzenlenmiş olup; Borçlu kendisi dinlenmeden verilen ihtiyatî haczin dayandığı sebeplere, mahkemenin yetkisine ve teminata karşı; huzuriyle yapılan hacizlerde haczin tatbiki, aksi hâlde haciz tutanağının kendisine tebliği tarihinden itibaren yedi gün içinde mahkemeye müracaatla itiraz edebilir. Mahkeme, gösterilen sebeplere hasren tetkikat yaparak itirazı kabul veya reddeder. Menfaati ihlâl edilen üçüncü kişiler de ihtiyatî haczi öğrendiği tarihten itibaren yedi gün içinde ihtiyatî haczin dayandığı sebeplere veya teminata itiraz edebilir. Somut olayda ihtiyati haciz kararı borç ikrarı niteliğinde olan vadesi geçmiş kambiyo senedine dayalı verilmiş olup, itiraz eden borçlunun itirazı senetteki imzaya itiraz mahiyetindedir.İmza itirazı İİK 265. maddesinde düzenlenen itiraz nedenlerinden değildir.
@@ -175,6 +197,8 @@ Borçlu imzaya itirazını ancak borçlu tarafça açılacak menfi tespit davas�
 HÜKÜM:Yukarıda açıklanan nedenlerle: İhtiyati hacze itiraz eden borçlu vekilinin istinaf başvurusunun HMK 'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2021/2033 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/708711100)
 
 …
 

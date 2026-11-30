@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay İdare Dava Daireleri Kurulu 2021/3513 E., 2022/789 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/811311200)
+
 4562 sayılı Kanun'un 4. maddesinin dava konusu Yönetmelik'in yayımlandığı tarihte yürürlükte olan halinde, organize sanayi bölgelerinin, Yer Seçimi Yönetmeliği'ne göre uygun görülen yerlerde Bakanlığın onayı ile kurulacağı, OSB’lere ait yer seçiminin Bakanlığın koordinatörlüğünde ilgili kurum ve kuruluşların temsilcilerinin katılımıyla oluşan Yer Seçimi Komisyonunun yerinde yaptığı inceleme sonucunda, varsa 1/25000 ölçekli çevre düzeni planı kararları dikkate alınarak oybirliği ile yapılacağı ve OSB ilan edileceği, mer’i mevzuat gereğince korunması gereken ve sanayi tesislerinin kurulmasına izin verilmeyen alanların OSB yeri olarak incelemeye alınamayacağı, yer seçiminin kesinleşmesinden sonra OSB sınırları dışında kalan alanların planlanmasının Bayındırlık ve İskân Bakanlığı veya ilgili belediye tarafından en geç bir yıl içinde yapılacağı, bununla ilgili usul ve esasların Bakanlık ve Bayındırlık ve İskân Bakanlığınca müştereken belirleneceği hükmüne yer verilmiş olup; maddenin 10. fıkrasında, OSB, kurulması öngörülen yerde varsa sanayi odası, yoksa ticaret ve sanayi odası, o da yoksa ticaret odasından en az biri ile talepleri halinde il özel idaresi, il özel idaresi bulunmayan
 illerde Yatırım İzleme ve Koordinasyon Başkanlığı veya OSB’nin içinde bulunacağı il, ilçe veya belde belediyesinin, büyükşehirlerde ayrıca büyükşehir belediyesinin temsilcilerince imzalı ve valinin olumlu görüşünü muhtevi kuruluş protokolünün Bakanlıkça onaylanması ve sicile kaydı ile tüzel kişilik kazanacağı, bu madde ile ilgili esas ve usullerin yönetmelikle belirleneceği …
 
@@ -29,6 +31,8 @@ illerde Yatırım İzleme ve Koordinasyon Başkanlığı veya OSB’nin içinde 
 Davanın yukarıda özetlenen gerekçeyle kısmen reddine, kısmen iptale yönelik Danıştay Onuncu Dairesinin 27/04/2021 tarih ve E:2016/260, K:2021/1965 sayılı kararının temyize konu iptale ve davacı aleyhine hükmedilen vekalet ücretine ilişkin kısımlarının ONANMASINA …
 
 ## Danıştay 6. D. 2017/691 E., 2021/10175 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/704658200)
 
 Davacı tarafından; daha önce çeşitli yargı kararlarıyla Filyos Deltasının sanayi amaçlı kullanılmasının uygun olmadığına karar verilmesine rağmen bu kararlar yok sayılarak bölgenin endüstri bölgesi olarak planlandığı, termik santralin neden olacağı hava kirliliğinin de katı atıkların karasal ve denizel alanları, turizm sektörünü nasıl etkileyeceğinin değerlendirilmediği, plan değişikliğinin iklim değişikliği, sürdürülebilirlik, stratejik planlama, kümülatif bakış açısı ve eşik değerler yönünden değerlendirildiğinde eksik ve yetersiz olduğu, çevre düzeni planı değişikliğinin, değişiklik öncesinde planlama bölgesinin bütünü için düzenlenen, planlamadaki ilke ve esasları ortaya koyan plan açıklama raporunda yer alan amaçlarla çeliştiği, çevre düzeni planı ana kararlarını, sürekliliğini ve bütünlüğünü bozduğu, bölgedeki turizm faaliyetini sonlandıracağı ve bölge ekonomisini derinden etkileyeceği, anılan değişikliğin sağlıklı çevrede yaşama hakkına, çevre mevzuatına, uluslararası mevzuata ve kamu yararına aykırılık teşkil ettiği ileri sürülmektedir.
 
@@ -48,6 +52,8 @@ istemiyle açılan davada Danıştay Onuncu Dairesinin 16.12.2020 tarihli, E:201
 
 ## Danıştay 6. D. 2016/6417 E., 2021/9125 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685715300)
+
 …
 
 -Dava alanla ilgili 2016 onanlı üst ölçekli ve alt ölçekli planların; planlama sürecine bakıldığında; üst ölçekli 1980, 1995, 2006 ve 2009 onanlı Çevre Düzeni Planlarında alanın "Askeri Alan" olarak planlandığı, bu alanın devir edilmesindeki temel koşulun Askeri Tesisler Yapımı karşılığında olması ve 15.06.2009 onanlı 1/100.000 ölçekli İstanbul İl Çevre Düzeni Planı’daki hükümler doğrultusunda; dava konusu alanın "askeri alanlarda süre gelen işlevlerin, Milli Savunma Bakanlığı’nın programı dâhilinde askeri alan dışına çıkarılması halinde, bu alanların öncelikle eksik olan sosyal ve teknik altyapı (eğitim, sağlık, kültürel tesis, hal, mezarlık, yeşil alan vb.) alanları olarak kullanılacaktır." hükmüne aykırı plan kararları üretmesi, plan bütünlüğünden uzak üst ölçekli plan kararları ile uygun olmayan hükümler ve yapılaşma koşulları getirmesi, 2.20 emsal değerine sahip konut+ticaret alanları önerisinin, 1/100.000 ölçekli İstanbul İl Çevre Düzeni Planı’nda belirtilen orman alanlarının korunması ve ormana yönelik gelişme baskısının engellenmesine yönelik ilkeye aykırı olması ve orman alanları üzerinde baskıya neden olması, orman alanı komşuluğunda özel konumu nedeniyle, TAKS;
@@ -59,6 +65,8 @@ alan hesaplarının sağlanamamış olması (7171 nüfusa yönelik sosyal altyap
 Dava konusu Toplu Konut İdaresi Başkanlığı (TOKİ) tarafından hazırlanan, Çevre ve Şehircilik Bakanlığı tarafından 19.01.2016 tarihinde onaylanan İstanbul İli, Sarıyer İlçesi, (… ada …, …, …, … parsel, … ada … parsel, … ada …,… parsel, … ada … parsel sayılı taşınmazlar ve çevresindeki alanı kapsayan) Ayazağa Gecekondu Önleme Bölgesi, 1/100.000 ölçekli İÇDP-17092,2 plan işlem numaralı İstanbul İli Çevre Düzeni Planı değişikliği, 1/5.000 ölçekli NİP-17063 plan işlem numaralı Nazım İmar Planı ve 1/1.000 ölçekli ... plan işlem numaralı Uygulama İmar Planının İPTALİNE …
 
 ## Danıştay 6. D. 2016/1831 E., 2021/6641 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/770438100)
 
 Çevre ve Şehircilik Bakanlığının 16/11/2015 tarihli işlemiyle onaylanan İzmir-Manisa Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planının iptali istenilmektedir.
 
@@ -77,6 +85,8 @@ Diğer kısımlar yönünden DAVANIN REDDİNE …
 
 ## Danıştay 6. D. 2020/4212 E., 2021/6214 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/713764900)
+
 Davalı idare tarafından, planlama işlerinin yapım süresinin sözleşme tarihi ile ilgili idarenin planları onayladığı tarih arasındaki süre olduğu, davacının kullandığı ilk doğum izninin rastladığı 24/02/2015 - 04/05/2018 tarihleri arasında "Bartın - Merkez 1/5000 ölçekli Revizyon + İlave Nazım İmar Planı, 1/1000 ölçekli Revizyon + İlave Uygulama İmar Planı, İlave Halihazır Harita Yapımı" işinin durdurulduğu kabul edilse dahi ikinci doğum izninin planların askıya çıkarıldığı ve gelen itirazların değerlendirilerek düzeltmelerin yapıldığı aşamaya denk geldiği ve dolayısıyla davacının planlama işinin bu safhasında yer almadığı, Yönetmeliğe göre özel planlama firmasınca tamamlanan planlama işlerinin firma çalışanları bakımından kendi haiz oldukları belge grubundan bir iş bitirme sayılabilmesi için çalışanın planlama işinin devamı süresince firmada aktif olarak çalıştığını sigorta primleri ile belgelemesi gerektiği;
 "1/50.000 ölçekli Mersin İl Çevre Düzeni Planı ve Kent Bütünü Araştırma Analitik Etüt Çalışmalarına Ait Danışmanlık Hizmet Alımı" işinin A grubu plan yapım yeterlilik belgesi gerektiren bir iş olduğu, işin yüklenildiği 11/02/2015 tarihinde firma sahibi … 'ın B grubu plan yapım yeterlilik belgesinin bulunduğu, dolayısıyla firmanın da B grubu belgeye sahip bir firma olduğu, firma yetkilisi … 'ın A grubu yeterlilik belgesine sahip olsa bile plan müellifi olarak imza yetkisinin olmadığı, firmanın Yönetmeliğe aykırı şekilde haiz olunan plan yapım yeterlilik belgesi grubunun üzerinde bir işi alarak tamamladığı, sadece planın onaylanması aşamasında prosedürel bir gereklilik olduğu için A grubu belge sahibi … 'ın 03/07/2017 tarihinde firmaya ortak edildiği, Yönetmeliğe aykırı olarak haiz olunan plan yapım yeterlilik belgesinin üzerinde yüklenilen ve tamamlanan bir işin belge grubu yükselmesinde kullanılmasının mümkün olmadığı; iptali istenen yönetmelik maddelerinin dayanağı Kanun ve Anayasaya uygun olduğu, daha önce bu maddelerin iptali istemiyle açılan davaların reddine karar verildiği belirtilerek davanın reddi gerektiği savunulmuştur.
 
@@ -87,6 +97,8 @@ Yine davacının şehir plancısı olarak çalıştığı firmanın A grubu plan
 
 ## Danıştay 6. D. 2017/1973 E., 2021/5564 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/678199600)
+
 Dava konusu planda taşınmazın tarımsal niteliği korunacak alan olarak planlandığı, fakat taşınmazın tarım niteliğinin bulunmadığı, 1989 yılında onaylanan çevre düzeni planında 2. derece konut alanı olarak planlandığı ileri sürülmektedir.
 
 …
@@ -96,6 +108,8 @@ Davacının parselinin 2634 sayılı Turizmi Teşvik Kanunu uyarınca 08/12/2016
 DANIŞTAY TETKİK HAKİMİ …'İN DÜŞÜNCESİ : Uyuşmazlıkta, dava konusu 21/05/2015 onay tarihli Kocaeli Sakarya Kıyı Bandı Kültür ve Turizm Koruma ve Gelişim Bölgesi 1/25000 ölçekli Çevre Düzeni Planı revizyonunun Kandıra Belediye Başkanlığı tarafından 29/05/2015 - 29/06/2015 tarihleri arasında askıya çıkarıldığı, davacı tarafından 17/06/2015 tarihinde plana itiraz edildiği, askı süresinin son gününü izleyen 60 gün içerisinde davalı idare tarafından bir cevap verilmeyerek itirazın zımnen reddedildiği, zımnen ret tarihini izleyen günden itibaren 60 gün içinde, en son 27/10/2015 tarihinde dava açılması gerekirken bu süre geçirildikten sonra 11/03/2016 tarihli dilekçe ile görülmekte olan davanın açıldığı anlaşılmaktadır. Davacının askı süresi içinde yapmış olduğu itirazının reddine ilişkin işlem davacıya 11/02/2016 tarihinde tebliğ edilmiş ise de yukarıda belirtilen 2577 sayılı Kanunun 11. maddesi uyarınca askı süresinin son gününü izleyen günden itibaren 60 günlük zımnen ret süresi geçtikten sonra idare tarafından verilen cevap dava açma süresini canlandırmayacağından görülmekte olan davada süre aşımı olduğu açıktır. Bu nedenle, davanın süre aşımı yönünden reddi gerektiği düşünülmektedir.
 
 ## Danıştay 10. D. 2020/1605 E., 2021/3579 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/694949000)
 
 …
 
@@ -112,6 +126,8 @@ kararının yerinde olmadığı kanaatine varılmakla, dava konusu işlemde huku
 Dava konusu işlemin iptaline ilişkin ... İdare Mahkemesi kararına yönelik olarak yapılan istinaf başvurularının reddi yolundaki temyize konu … Bölge İdare Mahkemesi ... İdare Dava Dairesinin … tarih ve E:…
 
 ## Danıştay İdare Dava Daireleri Kurulu 2020/3042 E., 2021/2893 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/726274900)
 
 Davacı tarafından, Danıştay Altıncı Dairesi nezdinde açılan diğer davalar kapsamında, dava konusu taşınmazları da kapsayan, Çevre ve Şehircilik Bakanlığı tarafından 08/10/2015 tarihinde onaylanan 1/100.000 ölçekli Trakya Alt Bölgesi Ergene Havzası Revizyon Çevre Düzeni Planı değişikliği ile 1/25.000 ölçekli Tekirdağ İl Çevre Düzeni Planı değişikliğinin iptaline karar verildiğinden, dava konusu taşınmazlar yönünden de anılan planların iptali gerektiği, bu kararlarda söz konusu planların sürdürülebilirlik ilkesi, planlama esasları ve kamu yararı ile hukuka uygun olmadıklarının tespit edildiği, bu nedenle Daire kararının bozulması gerektiği ileri sürülmektedir.
 
@@ -131,6 +147,8 @@ Davanın reddine ilişkin Danıştay Altıncı Dairesinin temyize konu 12/05/202
 
 ## Danıştay İdare Dava Daireleri Kurulu 2021/3079 E., 2021/2594 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/722596500)
+
 Daire kararının özeti: Danıştay Altıncı Dairesinin 20/05/2021 tarih ve E:2021/916, K:2021/6516 sayılı kararıyla; davacılar tarafından 27/08/2015 tarihinde Çevre ve Şehircilik Bakanlığınca onaylanan Antalya-Burdur-Isparta Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planının askıya çıkarılması üzerine son ilan tarihinden itibaren 60 gün içinde dava açılması gerekirken, bu süre geçirilerek 1/100.000 ölçekli çevre düzeni planının uygulama işlemi niteliğinde olmayan Çevre ve Şehircilik Bakanlığının 29/05/2020 tarih ve 108137 sayılı kararıyla onaylanan 1/25.000 ölçekli nazım imar planının askıya çıkarılması üzerine, 02/09/2020 tarihinde açılan davanın süreaşımı yönünden incelenme olanağı bulunmadığı gerekçesiyle davanın süreaşımı yönünden reddine karar verilmiştir.
 
 …
@@ -139,9 +157,13 @@ Davanın yukarıda özetlenen gerekçeyle süre aşımı nedeniyle reddine iliş
 
 ## Danıştay İdare Dava Daireleri Kurulu 2021/815 E., 2021/968 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/700135500)
+
 Bu durumda, dava konusu çevre düzeni planı ve imar planlarına karşı, askı tarihinin son gününü izleyen 12/10/2020 tarihinden itibaren işletilecek 60 günlük dava açma süresi içerisinde ve en son 10/12/2020 tarihinde dava açılması gerekirken, 15/12/2020 tarihinde açılan davanın süre aşımı nedeniyle incelenme olanağı bulunmadığı gerekçesiyle davanın süre aşımı nedeniyle reddine karar verilmiştir.
 
 ## Danıştay 6. D. 2012/7445 E., 2017/11743 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1075354800)
 
 Dava konusu işlemde şehircilik ilkelerine, planlama esaslarına ve kamu yararına aykırılık bulunmadığı ileri sürülerek davanın reddi gerektiği savunulmaktadır.
 
@@ -154,6 +176,8 @@ Dava konusu işlemde şehircilik ilkelerine, planlama esaslarına ve kamu yarar�
 Açıklanan nedenlerle, dava konusu Zonguldak-Bartın-Karabük planlama bölgesi 1/100.000 ölçekli Çevre Düzeni Planının Filyos Vadisinin belirlenen bölgesel çalışma alınına ilişkin kısmının ve Bartın İlinde belirlenen bölgesel çalışma alanına ilişkin kısmının iptaline; aşağıda dökümü yapılan toplam 5.640 …
 
 ## Danıştay 6. D. 2006/527 E., 2008/1720 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18323000)
 
 Dava konusu işlemde mevzuata aykırılık bulunmadığı öne sürülerek davanın reddi gerektiği savunulmaktadır.
 
