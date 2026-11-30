@@ -8,8 +8,8 @@ konu:
   - "I. DAVANIN NİTELİĞİ: ŞAHSİ DAVA VE CEBRİ İCRA YETKİSİ"
 bolum: "01-01"
 parca: "13/13"
-sira: "229-247"
-karar_sayisi: 19
+sira: "230-247"
+karar_sayisi: 18
 onceki: "tasarrufun-iptali.01-01.012.md"
 kaynak_pdf: "https://drive.google.com/file/d/1Fu67-M7s6Fao6kPol5FlhTUB6QrORmAB/view"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."
@@ -17,24 +17,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # I. DAVANIN NİTELİĞİ: ŞAHSİ DAVA VE CEBRİ İCRA YETKİSİ
 
-> Av. Hakan Dimdik, "Tasarrufun İptali Davasına İlişkin Emsal Kararlar" › §1. DAVANIN NİTELİĞİ VE DAVA ŞARTLARI › I. DAVANIN NİTELİĞİ: ŞAHSİ DAVA VE CEBRİ İCRA YETKİSİ · parça 13/13 · sıra 229-247. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
-
-## Bursa BAM 14. HD 2025/1779 K.
-
-Davacı vekili, müvekkili şirket ile davalı arasında imzalanan gayrimenkul satış sözleşmesi gereği 470.000,00.-TL bedel ödendiğini, ancak sözleşmeden dönülerek, bedelin iadesi için Bursa .... İcra Dairesi'nin ...sayılı dosyasında yapılan takibin kesinleştiğini, yine aynı şahıs tarafından 30.10.2018 tarihli 600.000,00.-TL bedelli çek hakkında Bursa ....
-
-…
-
-Mahkemece dosya üzerinden yapılan yargılama neticesinde...tarih....esas .... karar sayılı ilam ile davacı vekilinin dava dilekçesinde, davalının tüketici olduğunu belirterek taşınmaz satımına ilişkin temel işleminde tüketici işlemi olduğunu ortaya koyduğu gerekçesiyle davanın görev nedeni ile usulden reddi ile dosyanın görevli Bursa Tüketici Mahkemesine gönderilmesine karar verildiği, karara karşı davacı vekilince istinaf kanun yoluna başvurulması üzerine, …
-
-…
-
-Davalı vekili, davacı hakkında müvekkilince Bursa ... İcra Müdürlüğünün ...sayılı dosyasında başlatılan takibin kesinleştiğini, takibin dayanağının 30/10/2018 keşide tarihli ...
-
-…
-
-Bursa .... Asliye Hukuk Mahkemesinin... karar sayılı dosyasında, ... tarafından, ...İnşaat şirketi aleyhine Bursa ... İcra Müdürlüğünün ... esas sayılı dosyası kapsamında yapılan takip ile ilgili, borçlu şirketin adına kayıtlı taşınmazın diğer davalıya devir edilmesi nedeni ile İİK'nın 277 maddesi uyarınca yapılan tasarrufun iptali için açılan dava sonucunda mahkemece, "Davanın kabulü ile, Bursa... İcra Müdürlüğünün ... esas sayılı dosyasındaki alacak ve fer'ileri ile sınırlı olmak üzere dava konusu ... Kat ve Çatı katı, ...no'lu bağımsız bölümün 03/08/2017 tarih .... yevmiye numaralı işlemle davalı ....'a devrine ilişkin tasarrufun iptaline, davacı tarafa Bursa .... İcra Müdürlüğünün ....esas sayılı dosyasındaki alacak ve fer'ileri ile sınırlı olarak davaya konu ...'lu bağımsız bölüm üzerinde cebri icra yetkisi tanınmasına," karar verildiği, karara karşı istinaf kanun yoluna başvurulması üzerine Bursa ....'nin 28/04/2022 tarih ...karar sayılı ilamında icra takibine konu borcun 29/05/2017 tarihli satış sözleşmesinden kaynaklandığının kabul edildiği yine söz konusu karara karşı temyiz yasa yoluna başvurulması üzerine Yargıtay 4.H.D.'nin 2022/9582 E.
-2022/16265 K. sayılı ilamında da "Dava konusu ... parselde kain G Blok 15 nolu düğün salonunun tasarruf tarihindeki gerçek değeri (3.681.324,00-TL) ile davalı 3. kişi ... tarafından ödendiği iddia edilen 502.840 USD (1.769.996,80-TL) arasında misli aşan fark olduğunun anlaşılmasına ve İİK'nın 278/III-2 maddesinde edimler arasındaki aşırı farkın bağışlama hükmünde sayılıp yapılan tasarrufun iptale tabi olmasına, alacağın davacı ile davalı borçlu arasında düzenlenen 29.05.2017 tarihli satım sözleşmesine dayanmasına (dosya içerisinde bir örneği ibraz edilen, davalı borçlu tarafından davacıya verilen 10.07.2017 tarihli çek ilişkisine göre de tasarrufun borçtan sonra doğduğunun anlaşılmasına) ve davanın dayanağı olan icra takip dosyasına davalı borçlunun itiraz etmeyerek takibin kesinleştirilmiş olmasına göre davalı ... vekilinin temyiz itirazlarının reddi ile usul ve yasaya uygun Bölge Adliye Mahkemesi kararının onanmasına, " karar verildiği görülmüştür.
+> Av. Hakan Dimdik, "Tasarrufun İptali Davasına İlişkin Emsal Kararlar" › §1. DAVANIN NİTELİĞİ VE DAVA ŞARTLARI › I. DAVANIN NİTELİĞİ: ŞAHSİ DAVA VE CEBRİ İCRA YETKİSİ · parça 13/13 · sıra 230-247. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Adana BAM 9. HD 2025/1611 K.
 

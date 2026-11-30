@@ -9,7 +9,7 @@ karar_sayisi: 103
 dosya_sayisi: 25
 kaynak_pdf: "https://drive.google.com/file/d/18QEEL-K2Je-kVvYl0EcKTBAzQxHJxer-/view"
 paylasim: "https://x.com/hakandimdik/status/2122564591293022527"
-surum_tarihi: "2026-11-28"
+surum_tarihi: "2026-11-30"
 dogrulama: "tam eşleşme"
 durum: "guncel"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."

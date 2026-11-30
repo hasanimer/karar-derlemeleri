@@ -8,8 +8,8 @@ konu:
   - "I. DAVANIN NİTELİĞİ: ŞAHSİ DAVA VE CEBRİ İCRA YETKİSİ"
 bolum: "01-01"
 parca: "7/13"
-sira: "111-129"
-karar_sayisi: 19
+sira: "111-130"
+karar_sayisi: 20
 onceki: "tasarrufun-iptali.01-01.006.md"
 sonraki: "tasarrufun-iptali.01-01.008.md"
 kaynak_pdf: "https://drive.google.com/file/d/1Fu67-M7s6Fao6kPol5FlhTUB6QrORmAB/view"
@@ -18,7 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # I. DAVANIN NİTELİĞİ: ŞAHSİ DAVA VE CEBRİ İCRA YETKİSİ
 
-> Av. Hakan Dimdik, "Tasarrufun İptali Davasına İlişkin Emsal Kararlar" › §1. DAVANIN NİTELİĞİ VE DAVA ŞARTLARI › I. DAVANIN NİTELİĞİ: ŞAHSİ DAVA VE CEBRİ İCRA YETKİSİ · parça 7/13 · sıra 111-129. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Tasarrufun İptali Davasına İlişkin Emsal Kararlar" › §1. DAVANIN NİTELİĞİ VE DAVA ŞARTLARI › I. DAVANIN NİTELİĞİ: ŞAHSİ DAVA VE CEBRİ İCRA YETKİSİ · parça 7/13 · sıra 111-130. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Yargıtay 4. HD 2023/13807 K.
 
@@ -64,8 +64,8 @@ Davalı ... vekili cevap dilekçesinde; davanın 2 yıllık hak düşürücü s�
 
 …
 
-Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; davalılar arasındaki uzak akrabalık bağı, taşınmazların birer gün arayla satılması, ... ilinde bulunan taşınmazı satın alan davalı ...'ın ...'da oturması, davalı ...'ın satın aldığı taşınmazda davalı borçlu ...'in annesinin oturuyor olması birlikte değerlendirildiğinde yerel mahkemece davanın kabulüne karar verilmesinde isabetsizlik görülmediği, ancak harç ve vekalet ücreti hesaplanırken her davalı açısından ayrı ayrı (yaptıkları tasarruf dikkate alınarak) değerlendirme yapılması gerektiği, ayrıca yerel mahkemece kurulan hükmün infaza elverişli olmadığı, hangi tasarrufların iptaline karar verildiği hususunun hükümde açıkça yazılmadığı gerekçeleriyle davalı ... vekilinin istinaf başvurusunun reddine, davalılar Yaşar ve Ramazan vekillerinin istinaf başvurularının kısmen kabulüne, ... 1.
-Asliye Hukuk Mahkemesi'nin 17.01.2019 tarihli 2017/613 Esas 2019/25 Karar sayılı kararının HMK.nun 353/1-b.2. maddesi gereğince kaldırılmasına, yeniden hüküm kurulmasına, davanın kabulüne, ... ili Kestel ilçesi Vanimehmet 281 ada 10 no'lu parselin davalı ...'a 05.11.2014 tarihinde satışına ve yine ... ili ...ilçesi ...Mah. 45299 ada 7 parsel sayılı 8, 9, 10 nolu bağımsız bölümlerin davalı ...'a 06.11.2014 tarihinde satışına ilişkin tasarrufların ayrı ayrı iptaline, davacı alacaklıya bu taşınmazlar üzerinde ... 4. İcra Müdürlüğünün 2015/5512 sayılı takip dosyasındaki asıl alacak ve ferileri ile sınırlı olmak üzere cebri icra yetkisi tanınmasına, karar verilmiştir.
+Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; davalılar arasındaki uzak akrabalık bağı, taşınmazların birer gün arayla satılması, ... ilinde bulunan taşınmazı satın alan davalı ...'ın ...'da oturması, davalı ...'ın satın aldığı taşınmazda davalı borçlu ...'in annesinin oturuyor olması birlikte değerlendirildiğinde yerel mahkemece davanın kabulüne karar verilmesinde isabetsizlik görülmediği, ancak harç ve vekalet ücreti hesaplanırken her davalı açısından ayrı ayrı (yaptıkları tasarruf dikkate alınarak) değerlendirme yapılması gerektiği, ayrıca yerel mahkemece kurulan hükmün infaza elverişli olmadığı, hangi tasarrufların iptaline karar verildiği hususunun hükümde açıkça yazılmadığı gerekçeleriyle davalı ... vekilinin istinaf başvurusunun reddine, davalılar Yaşar ve Ramazan vekillerinin istinaf başvurularının kısmen kabulüne, ... 1. Asliye Hukuk Mahkemesi'nin 17.01.2019 tarihli 2017/613 Esas 2019/25 Karar sayılı kararının HMK.nun 353/1-b.2. maddesi gereğince kaldırılmasına, yeniden hüküm kurulmasına, davanın kabulüne, ... ili Kestel ilçesi Vanimehmet 281 ada 10 no'lu parselin davalı ...'a 05.11.2014 tarihinde satışına ve yine ... ili ...ilçesi ...Mah.
+45299 ada 7 parsel sayılı 8, 9, 10 nolu bağımsız bölümlerin davalı ...'a 06.11.2014 tarihinde satışına ilişkin tasarrufların ayrı ayrı iptaline, davacı alacaklıya bu taşınmazlar üzerinde ... 4. İcra Müdürlüğünün 2015/5512 sayılı takip dosyasındaki asıl alacak ve ferileri ile sınırlı olmak üzere cebri icra yetkisi tanınmasına, karar verilmiştir.
 
 …
 
@@ -382,3 +382,25 @@ Diğer davalılar bakımından açılan davada ise, borçlu davalı ...'ın, ...
 …
 
 Davalılar ..., .....,....,....., ve ... vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
+
+## Yargıtay 4. HD 2023/9846 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/977616800)
+
+Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kabulüne karar verilmiştir.
+
+…
+
+Davacı vekili dava dilekçesinde; davalı ...'un müvekkiline olan borcu nedeniyle hakkında yaptıkları takip sırasında borcunu karşılayacak haczi kabil malının bulunmadığını, alacaklılardan mal kaçırma amacıyla dava konusu taşınmazı 10.08.2011 tarihinde davalı ...'a onun da 31.01.2012 tarihinde davalılar ... ... ve Yakıp ...'a sattığını öne sürerek davalılar arasındaki tasarrufun iptaline karar verilmesini talep etmiştir.
+
+…
+
+Davalılar vekilleri haksız açılan davanın reddini savunmuştur.
+
+…
+
+Kabule göre, davacı alacaklının açtığı iptal davası sabit olduğu takdirde, tasarruf konusu mal üzerinde cebri icra yolu ile hakkını almak yetkisini elde eder ve tasarruf konusu taşınmaz mal ise, davalı üçüncü şahıs üzerindeki kaydın düzeltilmesine gerek olmadan o taşınmazın haciz ve satışını isteyebilir (İİK.md.283/1). Somut olayda davanın kabulüne karar verildiğine göre, davacı alacaklıya takip konusu alacak ve ferileri ile sınırlı olarak dava konusu taşınmaz üzerinde haciz ve satış isteme yetkisi verilmesi gerekirken, tapu kaydının iptali ile borçlu adına tesciline karar verilmesi de usul ve yasaya aykırıdı …
+
+…
+
+Davalı ... vekili ve ..., ... ve ...'un Bölge Adliye Mahkemesi kararına yönelik temyiz itirazının kabulü ile Bölge Adliye Mahkemesi kararının hüküm fıkrasının (1) numaralı bendinde yer alan " ...'dan; davalı ...'a taşınmazı elden çıkarttığı 13.06.2016 tarihindeki taşınmazın değeri olan 209.604,80 TL bedelin ...'tan; davalı ...'tan taşınmazı elden çıkarttığı 13.06.2016 tarihindeki taşınmazın değeri olan 209.604,80 TL bedelin \*...'tan " ibaresinin çıkartılarak yerine “..., ... ve ... ...'tan müştereken ve müteselsilen tahsiline, kalan 210.672,00 TL nin davalılar ... ve ...'tan müştereken ve müteselsilen .. ” ibaresinin yazılması suretiyle DÜZELTİLEREK ONANMASINA …

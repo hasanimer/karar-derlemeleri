@@ -8,7 +8,7 @@ konu:
   - "I. DAVANIN NİTELİĞİ: ŞAHSİ DAVA VE CEBRİ İCRA YETKİSİ"
 bolum: "01-01"
 parca: "11/13"
-sira: "191-211"
+sira: "192-212"
 karar_sayisi: 21
 onceki: "tasarrufun-iptali.01-01.010.md"
 sonraki: "tasarrufun-iptali.01-01.012.md"
@@ -18,22 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # I. DAVANIN NİTELİĞİ: ŞAHSİ DAVA VE CEBRİ İCRA YETKİSİ
 
-> Av. Hakan Dimdik, "Tasarrufun İptali Davasına İlişkin Emsal Kararlar" › §1. DAVANIN NİTELİĞİ VE DAVA ŞARTLARI › I. DAVANIN NİTELİĞİ: ŞAHSİ DAVA VE CEBRİ İCRA YETKİSİ · parça 11/13 · sıra 191-211. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
-
-## Yargıtay 4. HD 2021/7421 K.
-
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/734578200)
-
-Davalı ... Tarım ve Gıda San. ve Tic.A.Ş. ve davalı yetkilisi ... vekili; şirketin ödeme güçlüğü çektiği dönemlerde zaman zaman ekonomik sıkıntıların aşılabilmesi amacıyla çeşitli tasarruflar yapıldığını, yargılama konusu taşınmaz satışlarının bu tasarruflardan kaynaklandığını, davacının ...
-
-…
-
-... Bölge Adliye Mahkemesince, davalı-3 kişi ... Organik Tarım Ltd. Şirketi vekilinin istinaf talebinin reddine, davacı vekilinin ve davalı-borçlular vekilinin istinaf taleplerinin kamu düzeni gereğince kabulüne,davalı ... vekilinin istinaf talebinin esastan kabulüne, ... 2.Asliye Hukuk Mahkemesinin 03/10/2018 tarih, 2017/511 Esas ve 2018/677 Karar sayılı ilamının 353/1-b.3. maddesi uyarınca kaldırılmasına, esasa ilişkin yeni hüküm tesisine, davanın kısmen kabulü ile, borçlu-davalı ... Tarım ve Gıda Ürünleri San ve Tic. A,Ş tarafından davalı-3.kişi ... Organik Tarım Ürünleri ve Gıda Ticaret LTD. ŞTİ'ne yapılan; ... ilçesi, ... Mahalle, ... mevkii, 116 ada, 8 parsel, ... ilçesi, ... Mahalle, 518 parsel,... ilçesi, ... Mahalle, 514 parsel sayılı taşınmazların satışına ilişkin 29/08/2014 tarihli tasarrufların, davacının alacaklı olduğu ... İcra Müdürlüğü'nün 2016/1748 sayılı dosyası yönünden alacak ve ferileri ile sınırlı olmak üzere iptaline, davacıya, bu taşınmazlar üzerinde ... İcra Müdürlüğü'nün 2016/1748 E sayılı dosyası yönünden alacak ve ferileri ile sınırlı olmak üzere cebri icra yetkisi verilmesine, Borçlu-davalı ... tarafından, davalı-3.kişi ...'a yapılan; ... ilçesi, ...
-Mahalle, ... mevkii, 571 sayılı taşınmazda, ...'un müştereken maliki olduğu 3/16 hissenin,... ilçesi, ... Mahalle, ... mevkii, 571 sayılı taşınmazda, 4/16 hisse ile müşterek maliklerinden olan annesi ...'un vefatı nedeniyle, iştiraken mülkiyete konu olan bu 4/16 hissede, (davalı-borçlu ...'un miras payına karşılık gelen) iştiraken malik olduğu 1/16 hissenin, 25/06/2015 tarihli tasarrufların, davacının alacaklı olduğu ... İcra Müdürlüğü'nün 2016/1748 sayılı dosyası yönünden alacak ve ferileri ile sınırlı olmak üzere iptaline,davacıya, bu taşınmazda tasarrufa konu edilen hisse üzerinde ... İcra Müdürlüğü'nün 2016/1748 sayılı dosyası yönünden alacak ve ferileri ile sınırlı olmak üzere cebri icra yetkisi verilmesine, davalı ...’e açılan davanın reddine, davalı ...'ya açılan davanın reddine, karar verilmiş, Bölge Adliye Mahkemesi kararı, davacı vekili ve davalı ... Organik Tarım Ürn.ve Gıda Tic.Ltd.Şti.vekili tarafından temyiz edilmiştir.
-
-…
-
-SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenlerle davalı ... Organik Tarım Ürn.ve Gıda Tic.Ltd.Şti. vekilinin temyiz dilekçesinin feragat nedeniyle REDDİNE, (2) nolu bentte açıklanan nedenlerle, davacı vekilinin temyiz isteminin kabulü ile Bölge Adliye Mahkemesi kararının BOZULMASINA; (3) nolu bentte açıklanan nedenlerle davacı vekilinin temyiz itirazlarının şimdilik incelenmesine yer olmadığına Bölge Adliye Mahkemesi kararının kaldırılmasına …
+> Av. Hakan Dimdik, "Tasarrufun İptali Davasına İlişkin Emsal Kararlar" › §1. DAVANIN NİTELİĞİ VE DAVA ŞARTLARI › I. DAVANIN NİTELİĞİ: ŞAHSİ DAVA VE CEBRİ İCRA YETKİSİ · parça 11/13 · sıra 192-212. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Yargıtay 4. HD 2021/5774 K.
 
@@ -325,3 +310,26 @@ Kat 4 nolu bağımsız bölümün tamamı hakkında cebri icra yetkisi verilmesi
 SONUÇ: Yukarıda açıklanan nedenlerle, davalı ... vekilinin temyiz isteminin reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1. maddesi uyarınca ONANMASINA
 
 …
+
+## Yargıtay 17. HD 2020/8768 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/626240600)
+
+Davacı vekili; müvekkil bankanın davalılar ... Gıda Pazarlama San. ve Tic. Ltd.
+
+…
+
+Davalı ... Otomotiv San. ve Tic.
+
+…
+
+Mahkemece, davalılar ...ile ... hakkında açılan davanın kabulü ile ... İli ...İlçesi Zafer Mahallesi 383 ada 5 parselde kayıtlı taşınmazın tasarrufunun iptali ile davacıya bu taşınmaz üzerinde ...
+
+…
+
+... Bölge Adliye Mahkemesince, davalı ... Ltd. Şti. vekilinin istinaf başvurusunun kısmen kabulü ile 6100 sayılı Hukuk Muhakemeleri Kanununun 353/1-b/2. maddesi hükmü uyarınca düzelterek yeniden esas hakkında karar verilmek üzere ... 2. Asliye Hukuk Mahkemesinin 28/03/2018 tarih ve 2015/184 Esas, 2018/167 sayılı kararının kaldırılmasına, davalılar ... ile ... hakkında açılan davanın kabulüyle ... İli ...İlçesi Zafer Mahallesi 383 ada 5 parselde kayıtlı taşınmazın tasarrufun iptali ile, davacıya bu taşınmaz üzerinde ... 6. İcra Müdürlüğünün 2015/1041 sayılı dosyasındaki alacak ve ferileri ile sınırlı olmak kaydı ile cebri icra yetkisinin verilmesine, davalılar ... Gıda Pazarlama San. Tic. Ltd. Şirketi ve ... Nakliye Gıda ve Toprak Mah. San. Tic. Ltd. şirketi hakkında açılan davanın kabulü ile ... plaka sayılı araçların devrine ilişkin tazminat isteminin kabulüne, ... 6. İcra Müdürlüğünün 2015/1041 sayılı dosyasındaki alacak ve ferileri ile sınırlı olmak kaydı ile alacağı karşılayacak kadar ve dava konusu araçların devir tarihindeki bedeli olan 160.250,00 TL'nin davalı ... Nakliye Gıda ve Toprak Mah. San. Tic. Ltd. şirketinden alınarak davacıya verilmesine, davalı ... Otomotiv San.
+Tic.Ltd.Şirketi hakkında açılan davanın kabulü ile, ... plaka sayılı araçların devrine ilişkin tazminat isteminin kabulü ile ... 6 İcra Müdürlüğünün 2015/1041 Esas sayılı dosyasındaki alacak ve ferileri ile sınırlı olmak kaydı ile alacağı karşılayacak kadar ve dava konusu araçların devir tarihindeki bedeli olan 234.000,00 TL'nin davalı ... Otomotiv San. Tic. Ltd. Şirketinden alınarak davacıya verilmesine, karar verilmiş, Bölge Adliye Mahkemesi kararı, davalı ... Otomotiv San. ve Tic. Ltd. Şti. vekili tarafından temyiz edilmiştir.
+
+…
+
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı ... Otomotiv San. ve Tic. Ltd. Şti. vekilinin temyiz isteminin reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1. maddesi uyarınca ONANMASINA …

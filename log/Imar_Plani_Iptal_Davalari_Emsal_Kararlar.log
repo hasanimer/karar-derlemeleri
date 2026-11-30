@@ -1,0 +1,51 @@
+Dosya        : Imar_Plani_Iptal_Davalari_Emsal_Kararlar.pdf
+Sayfa        : 5172 (incelenen: 6–5172) | Üretici: LibreOffice 24.2 | Başlık: İmar Planı İptal Davalarına İlişkin Emsal Kararlar
+Metin        : sayfa başına ortanca 3026 karakter; yalnız görselden oluşan sayfa: 0/5167
+Yer imi      : 98 (ilki s. 6: §1. GENEL İLKELER)
+İçindekiler  : bulunamadı
+Üst/altbilgi (atılacak): 'Sayfa # / #'×5167
+Gövde stili  : 11.5
+Başlık adayları (stil → düzey | satır sayısı | ilk örnek):
+      16b → 1 [yer imi] |     18 | s.6: §1. GENEL İLKELER
+      13b → 2 [yer imi] |     95 | s.6: I. İMAR PLANLARININ HUKUKİ NİTELİĞİ, PLAN KADEMELENMESİ
+      12b → 3 [yer imi] |     15 | s.110: 1. PLANLAMADA KAMU YARARI İLKESİ VE ÖNCELİĞİ
+    11.5b → 4 |   6019 | s.6: AYM 18.10.2012 tarihli, 2010/82 E., 2012/159 K.:
+Paragraf     : satır sonu boşluk %80, sağ kenara dayanan %81 → kip: space
+Örneklem (15 sayfa): 0 görsel, 0 tablo
+Uyarılar     : yok
+Sonuç        : UYGUN
+=== convert (start-page 6 )
+Yazıldı      : ara/Imar_Plani_Iptal_Davalari_Emsal_Kararlar/Imar_Plani_Iptal_Davalari_Emsal_Kararlar.md (17.5 MB)
+Sayfa aralığı: 6–5172
+Başlıklar    : h1: 15, h2: 70, h3: 13, h4: 6019 | paragraf: 40132 | liste maddesi: 30 | aralıktaki yer imi: 98
+Başlık eşlemi: {'16b': 1, '13b': 2, '12b': 3, '11.5b': 4} | paragraf kipi: space
+Atılan satır : üst/altbilgi 5167, --drop 0, içindekiler 0, döndürülmüş 0
+  üst/altbilgi: 'Sayfa # / #'×5167
+Not          : dosya 2 MB'ı aşıyor; --split-level ile bölümlere ayırmayı düşün
+=== verify
+Karşılaştırma motoru: pdftotext -raw | sayfa 6–5172
+Karakter (boşluksuz) : PDF 13868538 | MD 13868538
+Bilerek atılan, karşılaştırma dışı: üst/altbilgi 5167 satır / 71246 karakter
+  üst/altbilgi: 'Sayfa # / #'×5167
+PDF'te olup MD'de olmayan : 0 yer, 0 karakter
+MD'de olup PDF'te olmayan : 0 yer, 0 karakter
+Tek karakter farkı        : 0
+Sonuç: TAM EŞLEŞME — fark oranı %0.0000
+Not: bu denetim metnin eksiksizliğini ölçer; paragraf sınırlarını, başlık düzeylerini, sözcük arası boşlukları ve bilerek atılan satırların doğru seçilip seçilmediğini ölçmez.
+=== exit 0
+=== yapi satirlar
+# ek/<ad>.satirlar.tsv ile sınıflandırmadan önce değiştirilen kaynak satırları
+# satır	kaynakta	yerine
+(yok)
+=== yapi basliklar
+# kural 0 (ek/<ad>.basliklar.tsv), 6 (rakamsız BÜYÜK HARF -> KONU) ve 7 (hiçbir kalıba uymayan) kararları
+# satır	düzey	sınıf	kural	metin
+(yok)
+=== yapi
+kod: imar-plani
+KONU: 98  KUNYE: 6019  ALT: 0  GOVDE: 0
+metinsiz künye: 0  konu notu: 0  tekrar (tekrar_sira > 0): 1094
+dosya: 484  bayt: 17976781  en büyük dosya: 47599
+tür: aym=98  danistay=5670  uyusmazlik=28  yargitay=223
+bayrak: (yok)
+KVKK maskesi (ek/maske.tsv): 7 değişiklik, 3 kayıt

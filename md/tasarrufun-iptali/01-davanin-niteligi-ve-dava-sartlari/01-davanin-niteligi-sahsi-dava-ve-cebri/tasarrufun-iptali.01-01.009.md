@@ -8,8 +8,8 @@ konu:
   - "I. DAVANIN NİTELİĞİ: ŞAHSİ DAVA VE CEBRİ İCRA YETKİSİ"
 bolum: "01-01"
 parca: "9/13"
-sira: "151-169"
-karar_sayisi: 19
+sira: "152-171"
+karar_sayisi: 20
 onceki: "tasarrufun-iptali.01-01.008.md"
 sonraki: "tasarrufun-iptali.01-01.010.md"
 kaynak_pdf: "https://drive.google.com/file/d/1Fu67-M7s6Fao6kPol5FlhTUB6QrORmAB/view"
@@ -18,25 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # I. DAVANIN NİTELİĞİ: ŞAHSİ DAVA VE CEBRİ İCRA YETKİSİ
 
-> Av. Hakan Dimdik, "Tasarrufun İptali Davasına İlişkin Emsal Kararlar" › §1. DAVANIN NİTELİĞİ VE DAVA ŞARTLARI › I. DAVANIN NİTELİĞİ: ŞAHSİ DAVA VE CEBRİ İCRA YETKİSİ · parça 9/13 · sıra 151-169. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
-
-## Yargıtay 4. HD 2023/2005 K.
-
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/947375800)
-
-Davacı vekili dava dilekçesinde; Konya Vergi dairesine bağlı Selçuklu Vergi Dairesi mükellefi olan davalı şirketin 23.11.2012 tarihi itibariyle 151.922,18 TL vergi borcunun bulunduğunu, 6183 sayılı Amme Alacakları Tahsili Usulü Hakkındaki Kanun uyarınca davalı şirket hakkında takibe geçildiğini ancak şirket adına kayıtlı gayrimenkul malvarlığı ile araç kaydının bulunmaması nedeniyle şirket müdürü diğer davalı ...'e 22.02.2012 tarihinde tebligat yapıldığını, bu şahsın malvarlığı ile yapılan araştırma sonucunda da borca yeter mal olmadığının tespit edildiğini, ancak annesi olan ...'in 25.04.2008 tarihinde vefat etmesi nedeniyle annesinden dolayı hissesine isabet eden İzmir İli Konak İlçesi 2. ...
-
-…
-
-Davalı ... cevap dilekçesinde, davaya konu taşınmazın 5 katlı olup her katta bir dairenin bulunduğunu, müvekkilinin halen taşınmazda oturduğunu, taşınmazın 5. katındaki daireyi satın alırken davaya konu 53/293 arsa paylı bodrum kat 1 nolu dairesinin 1/6 hissesini de satıcı ...
-
-…
-
-Mahkemenin yukarıda tarih ve sayısı belirtilen kararı ile; bedelde muvazaa olmadığı gibi muvazaanın diğer türlerini çağrıştıracak bir özellik bulunmadığı gerekçesiyle davalı ...'a devredilen taşınmaz payı yönünden davanın reddine, davalı ...'a yapılan taşınmaz devri yönünden, akdin yapıldığı sıradaki değerine göre borçlunun ivaz olarak pek aşağı bir fiyat kabul ettiği akit kapsamına girdiğinden davalı ...'in hissesinin 21.666,66 TL değerde bedeli ile davalı ...'a muvazaalı olarak satışının yapıldığı gerekçesiyle davalı ... yönünden davanın kabulü ile; İzmir Konak ilçesi İkinci ... Mahallesi 2882 ada 51 parsel sayılı taşınmazda ikinci kat dört nolu meskende davalı ...'e intikal eden hissenin davalı ...'a devrine dair tasarrufun iptaline, alacaklı Gelir İdaresi Başkanlığına ve dava konusu olan Vergi alacağının tahsili için bu taşınmaz üzerinde cebri icra yetkisi tanınmasına karar verilmiştir.
-
-…
-
-Değerlendirme bölümünün 2 numaralı bendinde açıklanan sebeplerle davacı vekilinin tüm temyiz itirazlarının REDDİNE, değerlendirme bölümünün 3 numaralı bendinde açıklanan sebeplerle davalı ... vekilinin temyiz itirazlarının kabulü ile İlk Derece Mahkemesinin 08.01.2015 tarih ve 2012/642 E., 2015/13 K. sayılı kararının BOZULMASINA …
+> Av. Hakan Dimdik, "Tasarrufun İptali Davasına İlişkin Emsal Kararlar" › §1. DAVANIN NİTELİĞİ VE DAVA ŞARTLARI › I. DAVANIN NİTELİĞİ: ŞAHSİ DAVA VE CEBRİ İCRA YETKİSİ · parça 9/13 · sıra 152-171. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Yargıtay 4. HD 2023/1766 K.
 
@@ -329,3 +311,21 @@ Asıl dava yönünden; Dava İİK 277 ve devamı maddelerine dayalı tasarrufun 
 …
 
 SONUÇ: Yukarıda (1) bentte açıklanan nedenlerle davalı ... vekilinin tüm, davacı Türk Ekonomi Bankası A.Ş.'den temlik alan ..... Yönetim A.Ş vekilinin sair temyiz itirazlarının reddine (2) nolu bentte açıklanan nedenlerle hükmün resen düzeltilmesine, (3) nolu bentte açıklanan nedenlerle davacı Türk Ekonomi Bankası A.Ş.'den temlik alan ....Yönetim A.Ş vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA HMK 373/2 hükmü gereğince dosyanın İzmir Bölge Adliye Mahkemesi 5. Hukuk Dairesine gönderilmesine …
+
+## Yargıtay 4. HD 2022/7588 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/800669400)
+
+Davalılar davanın reddini talep etmiştir.
+
+…
+
+İzmir 1.Asliye Hukuk Mahkemesinin 05/06/2018 tarih, 2015/900 Esas ve 2018/424 karar sayılı kararının, HMK'nın 353/1-b-2 maddesi uyarınca düzeltilmesine, yeni hüküm tesisine; davanın kabulü ile dava konusu İzmir ili, .... ilçesi, .... mah 32433 ada, 26 parsel zemin kat 5 nolu bağımsız bölümün davalı borçlu ... tarafından davalı 3.kişi Kare. ..... Dekorasyon ticaret ve Ltd. Şirketine 11/02/2015 tarih ve 3354 yevmiye numarası ile devrine ilişkin yapılan tasarrufun davacı yönünden İzmir 26.İcra müdürlüğünün 2015/10669 , 2015/10670, 2015/10672, 2015/10674 Esas saylı dosyasındaki alacaklar ve ferileri ile sınırlı olmak üzere İPTALİ ile İİK 283/1 maddesi uyarınca taşınmaz üzerinde İzmir 26.İcra müdürlüğünün 2015/10669, 2015/10670, 2015/10672, 2015/10674 Esas sayılı takip dosyalarındaki alacak ve ferileriyle sınırlı olmak kaydıyla davacıya cebri icra yetkisi tanınmasına karar verilmiş, karar davalı .... İnşaat Dek. Ve San Tic. Ltd. Şti vekili tarafından temyiz edilmiştir.
+
+İlk Derece Mahkemesince verilen karara yönelik olarak davacı vekilinin istinaf başvurusu üzerine HMK'nın 355 vd. maddeleri kapsamında yöntemince yapılan inceleme sonucunda Bölge Adliye Mahkemesince esastan verilen nihai kararda, dosya kapsamına göre saptanan somut uyuşmazlık bakımından uygulanması gereken hukuk kurallarına aykırı bir yön olmadığı gibi, HMK'nın 371. maddesinin uygulanmasını gerektirici nedenlerin de bulunmamasına, dava konusu gayrımenkulün davalılara arasında imzalanan adi nitelikteki satış protokolünden sonra sadece 5.000,00 TL alınarak(ki alınan çeklerin ödenip ödenmeyeceği de belli olmaksızın) tapuda devir yapılmasının ve akabinde davalı borçlu tarafından da söz konusu gayrımenkulün devredilmesinin hayatın olağan akışına uygun olmamasına göre davalı..... İnşaat Dek. Ve San Tic. Ltd. Şti vekilinin temyiz itirazlarının reddi ile usul ve yasaya uygun Bölge Adliye Mahkemesi kararının ONANMASINA …
+
+## Yargıtay 5. HD 2022/7342 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/757954200)
+
+Alanya 4. Asliye Hukuk Mahkemesince, davanın, davacının alacağına kavuşmak için yapılmış olan tasarrufların İİK 277 ve devamı maddeleri, olmazsa TBK 19. maddesi uyarınca iptali isteğine ilişkin olduğu, bu davaların tasarruf konusu taşınmazların aynına yönelik olmayıp, alacaktan kaynaklı şahsi hakka ilişkin olduğu, yani, bu davalarda davacı tarafın şahsi hakkına dayalı olarak, işlemden zarar gören 3. kişi sıfatıyla talepte bulunduğu, amacının tasarrufa konu taşınır ve taşınmaz mallar üzerinde iptal ve tescil işlemine gerek olmadan cebri icra yetkisi elde etmek olduğu, bu nedenle tasarrufun iptali davalarında genel yetki kurallarının geçerli olduğu, terditli talep olan muvazaanın ise özünde haksız fiil olduğu için, yetkili mahkemenin HMK 16. maddesinde belirtilen mahkemeler veya HMK 6. maddesinde belirtilen davalıların ikametgahı mahkemesi olduğu, davalı ... ve davalı şirketin sistemde kayıtlı adreslerinin ... İli olduğu, ayrıca dava konusu taşınmazın da ... İlinde bulunduğu gerekçesiyle yetkisizlik kararı verilmiştir.

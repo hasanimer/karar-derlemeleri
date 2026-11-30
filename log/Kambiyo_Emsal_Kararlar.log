@@ -1,0 +1,51 @@
+Dosya        : Kambiyo_Emsal_Kararlar.pdf
+Sayfa        : 4351 (incelenen: 5–4351) | Üretici: LibreOffice 24.2 | Başlık: Kambiyo Senetlerine İlişkin Emsal Kararlar
+Metin        : sayfa başına ortanca 3032 karakter; yalnız görselden oluşan sayfa: 0/4347
+Yer imi      : 82 (ilki s. 5: §1. KAMBİYO SENEDİNİN GENEL HÜKÜMLERİ)
+İçindekiler  : bulunamadı
+Üst/altbilgi (atılacak): 'Sayfa # / #'×4347
+Gövde stili  : 11.5
+Başlık adayları (stil → düzey | satır sayısı | ilk örnek):
+      16b → 1 [yer imi] |     17 | s.5: §1. KAMBİYO SENEDİNİN GENEL HÜKÜMLERİ
+      13b → 2 [yer imi] |     64 | s.5: I. ŞEKİL ŞARTLARI VE ZORUNLU UNSURLAR
+      12b → 3 [yer imi] |     11 | s.2312: A. 10 ÖRNEK ÖDEME EMRİ
+    11.5b → 4 |   6667 | s.5: Yargıtay HGK 2026/64 K.:
+Paragraf     : satır sonu boşluk %82, sağ kenara dayanan %82 → kip: space
+Örneklem (15 sayfa): 0 görsel, 0 tablo
+Uyarılar     : yok
+Sonuç        : UYGUN
+=== convert (start-page 5 )
+Yazıldı      : ara/Kambiyo_Emsal_Kararlar/Kambiyo_Emsal_Kararlar.md (14.6 MB)
+Sayfa aralığı: 5–4351
+Başlıklar    : h1: 15, h2: 56, h3: 11, h4: 6667 | paragraf: 30398 | liste maddesi: 0 | aralıktaki yer imi: 82
+Başlık eşlemi: {'16b': 1, '13b': 2, '12b': 3, '11.5b': 4} | paragraf kipi: space
+Atılan satır : üst/altbilgi 4347, --drop 0, içindekiler 0, döndürülmüş 0
+  üst/altbilgi: 'Sayfa # / #'×4347
+Not          : dosya 2 MB'ı aşıyor; --split-level ile bölümlere ayırmayı düşün
+=== verify
+Karşılaştırma motoru: pdftotext -raw | sayfa 5–4351
+Karakter (boşluksuz) : PDF 11684676 | MD 11684676
+Bilerek atılan, karşılaştırma dışı: üst/altbilgi 4347 satır / 59763 karakter
+  üst/altbilgi: 'Sayfa # / #'×4347
+PDF'te olup MD'de olmayan : 0 yer, 0 karakter
+MD'de olup PDF'te olmayan : 0 yer, 0 karakter
+Tek karakter farkı        : 0
+Sonuç: TAM EŞLEŞME — fark oranı %0.0000
+Not: bu denetim metnin eksiksizliğini ölçer; paragraf sınırlarını, başlık düzeylerini, sözcük arası boşlukları ve bilerek atılan satırların doğru seçilip seçilmediğini ölçmez.
+=== exit 0
+=== yapi satirlar
+# ek/<ad>.satirlar.tsv ile sınıflandırmadan önce değiştirilen kaynak satırları
+# satır	kaynakta	yerine
+(yok)
+=== yapi basliklar
+# kural 0 (ek/<ad>.basliklar.tsv), 6 (rakamsız BÜYÜK HARF -> KONU) ve 7 (hiçbir kalıba uymayan) kararları
+# satır	düzey	sınıf	kural	metin
+(yok)
+=== yapi
+kod: kambiyo
+KONU: 82  KUNYE: 6667  ALT: 0  GOVDE: 0
+metinsiz künye: 0  konu notu: 0  tekrar (tekrar_sira > 0): 1276
+dosya: 402  bayt: 14968589  en büyük dosya: 46437
+tür: aym=49  bam=2575  yargitay=4043
+bayrak: (yok)
+KVKK maskesi (ek/maske.tsv): 41 değişiklik, 37 kayıt

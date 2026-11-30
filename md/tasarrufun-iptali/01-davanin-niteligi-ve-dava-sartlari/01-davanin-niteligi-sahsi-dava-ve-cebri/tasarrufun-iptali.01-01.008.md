@@ -8,7 +8,7 @@ konu:
   - "I. DAVANIN NİTELİĞİ: ŞAHSİ DAVA VE CEBRİ İCRA YETKİSİ"
 bolum: "01-01"
 parca: "8/13"
-sira: "130-150"
+sira: "131-151"
 karar_sayisi: 21
 onceki: "tasarrufun-iptali.01-01.007.md"
 sonraki: "tasarrufun-iptali.01-01.009.md"
@@ -18,29 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # I. DAVANIN NİTELİĞİ: ŞAHSİ DAVA VE CEBRİ İCRA YETKİSİ
 
-> Av. Hakan Dimdik, "Tasarrufun İptali Davasına İlişkin Emsal Kararlar" › §1. DAVANIN NİTELİĞİ VE DAVA ŞARTLARI › I. DAVANIN NİTELİĞİ: ŞAHSİ DAVA VE CEBRİ İCRA YETKİSİ · parça 8/13 · sıra 130-150. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
-
-## Yargıtay 4. HD 2023/9846 K.
-
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/977616800)
-
-Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kabulüne karar verilmiştir.
-
-…
-
-Davacı vekili dava dilekçesinde; davalı ...'un müvekkiline olan borcu nedeniyle hakkında yaptıkları takip sırasında borcunu karşılayacak haczi kabil malının bulunmadığını, alacaklılardan mal kaçırma amacıyla dava konusu taşınmazı 10.08.2011 tarihinde davalı ...'a onun da 31.01.2012 tarihinde davalılar ... ... ve Yakıp ...'a sattığını öne sürerek davalılar arasındaki tasarrufun iptaline karar verilmesini talep etmiştir.
-
-…
-
-Davalılar vekilleri haksız açılan davanın reddini savunmuştur.
-
-…
-
-Kabule göre, davacı alacaklının açtığı iptal davası sabit olduğu takdirde, tasarruf konusu mal üzerinde cebri icra yolu ile hakkını almak yetkisini elde eder ve tasarruf konusu taşınmaz mal ise, davalı üçüncü şahıs üzerindeki kaydın düzeltilmesine gerek olmadan o taşınmazın haciz ve satışını isteyebilir (İİK.md.283/1). Somut olayda davanın kabulüne karar verildiğine göre, davacı alacaklıya takip konusu alacak ve ferileri ile sınırlı olarak dava konusu taşınmaz üzerinde haciz ve satış isteme yetkisi verilmesi gerekirken, tapu kaydının iptali ile borçlu adına tesciline karar verilmesi de usul ve yasaya aykırıdı …
-
-…
-
-Davalı ... vekili ve ..., ... ve ...'un Bölge Adliye Mahkemesi kararına yönelik temyiz itirazının kabulü ile Bölge Adliye Mahkemesi kararının hüküm fıkrasının (1) numaralı bendinde yer alan " ...'dan; davalı ...'a taşınmazı elden çıkarttığı 13.06.2016 tarihindeki taşınmazın değeri olan 209.604,80 TL bedelin ...'tan; davalı ...'tan taşınmazı elden çıkarttığı 13.06.2016 tarihindeki taşınmazın değeri olan 209.604,80 TL bedelin \*...'tan " ibaresinin çıkartılarak yerine “..., ... ve ... ...'tan müştereken ve müteselsilen tahsiline, kalan 210.672,00 TL nin davalılar ... ve ...'tan müştereken ve müteselsilen .. ” ibaresinin yazılması suretiyle DÜZELTİLEREK ONANMASINA …
+> Av. Hakan Dimdik, "Tasarrufun İptali Davasına İlişkin Emsal Kararlar" › §1. DAVANIN NİTELİĞİ VE DAVA ŞARTLARI › I. DAVANIN NİTELİĞİ: ŞAHSİ DAVA VE CEBRİ İCRA YETKİSİ · parça 8/13 · sıra 131-151. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Yargıtay 4. HD 2023/9668 K.
 
@@ -378,3 +356,21 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; d
 …
 
 Değerlendirme bölümünün (2) ve (3) numaralı bendinde açıklanan sebeplerle davalılar ... ve ... vekilinin temyiz itirazlarının kabulü ile temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
+
+## Yargıtay 4. HD 2023/2005 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/947375800)
+
+Davacı vekili dava dilekçesinde; Konya Vergi dairesine bağlı Selçuklu Vergi Dairesi mükellefi olan davalı şirketin 23.11.2012 tarihi itibariyle 151.922,18 TL vergi borcunun bulunduğunu, 6183 sayılı Amme Alacakları Tahsili Usulü Hakkındaki Kanun uyarınca davalı şirket hakkında takibe geçildiğini ancak şirket adına kayıtlı gayrimenkul malvarlığı ile araç kaydının bulunmaması nedeniyle şirket müdürü diğer davalı ...'e 22.02.2012 tarihinde tebligat yapıldığını, bu şahsın malvarlığı ile yapılan araştırma sonucunda da borca yeter mal olmadığının tespit edildiğini, ancak annesi olan ...'in 25.04.2008 tarihinde vefat etmesi nedeniyle annesinden dolayı hissesine isabet eden İzmir İli Konak İlçesi 2. ...
+
+…
+
+Davalı ... cevap dilekçesinde, davaya konu taşınmazın 5 katlı olup her katta bir dairenin bulunduğunu, müvekkilinin halen taşınmazda oturduğunu, taşınmazın 5. katındaki daireyi satın alırken davaya konu 53/293 arsa paylı bodrum kat 1 nolu dairesinin 1/6 hissesini de satıcı ...
+
+…
+
+Mahkemenin yukarıda tarih ve sayısı belirtilen kararı ile; bedelde muvazaa olmadığı gibi muvazaanın diğer türlerini çağrıştıracak bir özellik bulunmadığı gerekçesiyle davalı ...'a devredilen taşınmaz payı yönünden davanın reddine, davalı ...'a yapılan taşınmaz devri yönünden, akdin yapıldığı sıradaki değerine göre borçlunun ivaz olarak pek aşağı bir fiyat kabul ettiği akit kapsamına girdiğinden davalı ...'in hissesinin 21.666,66 TL değerde bedeli ile davalı ...'a muvazaalı olarak satışının yapıldığı gerekçesiyle davalı ... yönünden davanın kabulü ile; İzmir Konak ilçesi İkinci ... Mahallesi 2882 ada 51 parsel sayılı taşınmazda ikinci kat dört nolu meskende davalı ...'e intikal eden hissenin davalı ...'a devrine dair tasarrufun iptaline, alacaklı Gelir İdaresi Başkanlığına ve dava konusu olan Vergi alacağının tahsili için bu taşınmaz üzerinde cebri icra yetkisi tanınmasına karar verilmiştir.
+
+…
+
+Değerlendirme bölümünün 2 numaralı bendinde açıklanan sebeplerle davacı vekilinin tüm temyiz itirazlarının REDDİNE, değerlendirme bölümünün 3 numaralı bendinde açıklanan sebeplerle davalı ... vekilinin temyiz itirazlarının kabulü ile İlk Derece Mahkemesinin 08.01.2015 tarih ve 2012/642 E., 2015/13 K. sayılı kararının BOZULMASINA …

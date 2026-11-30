@@ -9,7 +9,7 @@ karar_sayisi: 254
 dosya_sayisi: 32
 kaynak_pdf: "https://drive.google.com/file/d/1Uhk-ZNNk4Xskj3k2lSl8PlQEBF4RxzIE/view"
 paylasim: "https://x.com/hakandimdik/status/2121856528135213458"
-surum_tarihi: "2026-11-28"
+surum_tarihi: "2026-11-30"
 dogrulama: "tam eşleşme"
 durum: "guncel"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."

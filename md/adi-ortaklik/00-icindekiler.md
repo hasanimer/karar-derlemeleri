@@ -9,7 +9,7 @@ karar_sayisi: 2421
 dosya_sayisi: 165
 kaynak_pdf: "https://drive.google.com/file/d/1mxjfvWUORiih8Fi47levqi6phEZ4drVa/view"
 paylasim: "https://x.com/hakandimdik/status/2125321992522150357"
-surum_tarihi: "2026-11-28"
+surum_tarihi: "2026-11-30"
 dogrulama: "tam eşleşme"
 durum: "guncel"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."

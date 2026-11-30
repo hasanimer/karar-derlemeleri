@@ -1,0 +1,56 @@
+Dosya        : Imar_Para_Cezasi_ve_Yikim_Emsal_Kararlar.pdf
+Sayfa        : 3060 (incelenen: 5–3060) | Üretici: LibreOffice 24.2 | Başlık: İmar Para Cezası ve Yıkıma İlişkin Emsal Kararlar
+Metin        : sayfa başına ortanca 3047 karakter; yalnız görselden oluşan sayfa: 0/3056
+Yer imi      : 90 (ilki s. 5: §1. GENEL İLKELER)
+İçindekiler  : bulunamadı
+Üst/altbilgi (atılacak): 'Sayfa # / #'×3056
+Gövde stili  : 11.5
+Başlık adayları (stil → düzey | satır sayısı | ilk örnek):
+      16b → 1 [yer imi] |     11 | s.5: §1. GENEL İLKELER
+      13b → 2 [yer imi] |     76 | s.5: I. İMAR KOLLUĞU: YAPI DENETİMİ VE YAPTIRIM YETKİSİ
+      12b → 3 [yer imi] |     22 | s.1975: 1. EKSİK İNCELEME: KEŞİF VE BİLİRKİŞİ İNCELEMESİ YAPILMAMASI
+    11.5b → 4 |   4198 | s.5: AYM 25.06.2025 tarihli, 2020/25079 Başvuru No.:
+Paragraf     : satır sonu boşluk %82, sağ kenara dayanan %82 → kip: space
+Örneklem (15 sayfa): 0 görsel, 0 tablo
+Uyarılar     : yok
+Sonuç        : UYGUN
+=== convert (start-page 5 )
+Yazıldı      : ara/Imar_Para_Cezasi_ve_Yikim_Emsal_Kararlar/Imar_Para_Cezasi_ve_Yikim_Emsal_Kararlar.md (10.3 MB)
+Sayfa aralığı: 5–3060
+Başlıklar    : h1: 10, h2: 58, h3: 22, h4: 4198 | paragraf: 21750 | liste maddesi: 0 | aralıktaki yer imi: 90
+Başlık eşlemi: {'16b': 1, '13b': 2, '12b': 3, '11.5b': 4} | paragraf kipi: space
+Atılan satır : üst/altbilgi 3056, --drop 0, içindekiler 0, döndürülmüş 0
+  üst/altbilgi: 'Sayfa # / #'×3056
+Not          : dosya 2 MB'ı aşıyor; --split-level ile bölümlere ayırmayı düşün
+=== verify
+Karşılaştırma motoru: pdftotext -raw | sayfa 5–3060
+Karakter (boşluksuz) : PDF 8179612 | MD 8179609
+Bilerek atılan, karşılaştırma dışı: üst/altbilgi 3056 satır / 41689 karakter
+  üst/altbilgi: 'Sayfa # / #'×3056
+PDF'te olup MD'de olmayan : 4 yer, 4 karakter
+MD'de olup PDF'te olmayan : 1 yer, 1 karakter
+Tek karakter farkı        : 16
+  EKSİK [1] …..sayılıkararıileiptaledilmiş,▶
+  EKSİK [1] …BELEDİYESINIRI”KAVRAMIKULLANIL▶-
+  EKSİK [1] …NDIRMAYETKİSİİÇERİSİNDEKALANMÜ▶-
+  EKSİK [1] …LAMAŞEKLİNDEYETKİVEGÖREVLERİBU▶-
+  FAZLA [1] …42.maddesininbirincifıkrasının▶
+Sonuç: KABUL EDİLEBİLİR (her farkı oku ve açıkla) — fark oranı %0.0003
+Not: bu denetim metnin eksiksizliğini ölçer; paragraf sınırlarını, başlık düzeylerini, sözcük arası boşlukları ve bilerek atılan satırların doğru seçilip seçilmediğini ölçmez.
+=== exit 0
+=== yapi satirlar
+# ek/<ad>.satirlar.tsv ile sınıflandırmadan önce değiştirilen kaynak satırları
+# satır	kaynakta	yerine
+(yok)
+=== yapi basliklar
+# kural 0 (ek/<ad>.basliklar.tsv), 6 (rakamsız BÜYÜK HARF -> KONU) ve 7 (hiçbir kalıba uymayan) kararları
+# satır	düzey	sınıf	kural	metin
+(yok)
+=== yapi
+kod: imar-para-cezasi
+KONU: 90  KUNYE: 4198  ALT: 0  GOVDE: 0
+metinsiz künye: 0  konu notu: 0  tekrar (tekrar_sira > 0): 497
+dosya: 303  bayt: 10622498  en büyük dosya: 46807
+tür: aym=145  bam=55  danistay=1952  uyusmazlik=5  yargitay=2041
+bayrak: karar_no_yok=3
+KVKK maskesi (ek/maske.tsv): 51 değişiklik, 40 kayıt

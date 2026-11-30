@@ -9,7 +9,7 @@ karar_sayisi: 3166
 dosya_sayisi: 127
 kaynak_pdf: "https://drive.google.com/file/d/16zY2S9V_TShKKIStfKX0IM7g4xaXqyh7/view"
 paylasim: "https://x.com/hakandimdik/status/2124838622704607329"
-surum_tarihi: "2026-11-28"
+surum_tarihi: "2026-11-30"
 dogrulama: "tam eşleşme"
 durum: "guncel"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."

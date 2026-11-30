@@ -4,7 +4,7 @@
 
 Bu depodaki emsal karar derlemelerinin tamamını Av. Hakan Dimdik hazırlamış ve X hesabında herkesin yararlanması için paylaşmıştır. Kararların seçimi, konulara göre tasnifi ve başlıklandırılması onun emeğidir. Bu depo yalnızca biçim dönüştürür: PDF'leri, başlık hiyerarşisini koruyarak Markdown'a çevirir; arama, not alma (Obsidian) ve yapay zekâ araçlarına yükleme kolaylaşsın diye.
 
-**41 derleme · 93.605 sayfa · yaklaşık 173 bin karar künyesi.** İndirme ve dönüştürme tarihi: 28.11.2026.
+**44 derleme · 106.188 sayfa · yaklaşık 190 bin karar künyesi.** İndirme ve dönüştürme tarihi: 30.11.2026.
 
 **Yapay zekâ araçları:** önce [AGENTS.md](AGENTS.md) dosyasını okuyun; konu dizini: [dizin/derlemeler.md](dizin/derlemeler.md).
 
@@ -52,7 +52,14 @@ Dosyalarda `#` konu başlığı, `##` karar künyesidir (ör. `Yargıtay HGK 202
 | El Atmanın Önlenmesine İlişkin Emsal Kararlar | 4.140 | 6.290 | 14,0 | [el-atma](md/el-atma/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1GHPDJqIk8VpBFaT41bxJtvhVlCTxoY0O/view) | [gönderi](https://x.com/hakandimdik/status/2125974297445327239) |
 | Ecrimisile İlişkin Emsal Kararlar | 1.433 | 3.396 | 5,1 | [ecrimisil](md/ecrimisil/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1tpOUlhpvXjDguHOAZHFxcLp4EWlZPaiM/view) | [gönderi](https://x.com/hakandimdik/status/2125205873844768942) |
 | Ortaklığın Giderilmesi Davasına İlişkin Emsal Kararlar | 1.341 | 3.166 | 4,7 | [ortakligin-giderilmesi](md/ortakligin-giderilmesi/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/16zY2S9V_TShKKIStfKX0IM7g4xaXqyh7/view) | [gönderi](https://x.com/hakandimdik/status/2124838622704607329) |
-| Sınırlı Ayni Haklara İlişkin Emsal Kararlar | 3.746 | 5.661 | 12,4 | [sinirli-ayni-haklar](md/sinirli-ayni-haklar/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1HWLGun89fFpE3wSweHvxXye0oi9KHDr7/view) | [gönderi](https://x.com/hakandimdik/status/2126398973757796357) |
+| Sınırlı Ayni Haklara İlişkin Emsal Kararlar | 3.746 | 5.661 | 12,8 | [sinirli-ayni-haklar](md/sinirli-ayni-haklar/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1HWLGun89fFpE3wSweHvxXye0oi9KHDr7/view) | [gönderi](https://x.com/hakandimdik/status/2126398973757796357) |
+
+## İmar hukuku
+
+| Derleme | Sayfa | Karar | MB | Dizin | Özgün PDF | Paylaşım |
+|---|--:|--:|--:|---|---|---|
+| İmar Planı İptal Davalarına İlişkin Emsal Kararlar | 5.172 | 6.019 | 18,0 | [imar-plani](md/imar-plani/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1bO5gEhz4g4eoKPJhZbGExzr8LiAZCT42/view) | [gönderi](https://x.com/hakandimdik/status/2127035942120849886) |
+| İmar Para Cezası ve Yıkıma İlişkin Emsal Kararlar | 3.060 | 4.198 | 10,6 | [imar-para-cezasi](md/imar-para-cezasi/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/172T-swMh1LBFHW8xGE8y7PDISq_2SkSH/view) | [gönderi](https://x.com/hakandimdik/status/2127155186107904039) |
 
 ## Aile ve miras hukuku
 
@@ -61,23 +68,24 @@ Dosyalarda `#` konu başlığı, `##` karar künyesidir (ör. `Yargıtay HGK 202
 | Boşanma Davalarına İlişkin Emsal Kararlar | 7.566 | 27.137 | 27,3 | [bosanma](md/bosanma/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1wUKTzu-MpNYCjnKlOPSOzoHY3euhqBg1/view) | [gönderi](https://x.com/hakandimdik/status/2124110639895355572) |
 | Mal Rejiminin Tasfiyesine İlişkin Emsal Kararlar | 1.345 | 3.757 | 5,1 | [mal-rejimi](md/mal-rejimi/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1dH645N1EIDHusmCfsWvNWn2kyTim3a8q/view) | [gönderi](https://x.com/hakandimdik/status/2124148860784345519) |
 | Miras Hukukuna İlişkin Emsal Kararlar (V2) | 3.253 | 7.713 | 11,8 | [miras](md/miras/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1s4Uxu30tKzleDbePq996nvHd_TTgqDlP/view) | [gönderi](https://x.com/hakandimdik/status/2124817867946266977) |
-| Nafakaya İlişkin Emsal Kararlar | 2.505 | 4.008 | 8,4 | [nafaka](md/nafaka/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1FInSYCAr8jSuVbHOLfqLtfu6lHlHIpaX/view) | [gönderi](https://x.com/hakandimdik/status/2126770060718989571) |
+| Nafakaya İlişkin Emsal Kararlar | 2.505 | 4.008 | 8,7 | [nafaka](md/nafaka/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1FInSYCAr8jSuVbHOLfqLtfu6lHlHIpaX/view) | [gönderi](https://x.com/hakandimdik/status/2126770060718989571) |
 
 ## İcra ve iflas hukuku
 
 | Derleme | Sayfa | Karar | MB | Dizin | Özgün PDF | Paylaşım |
 |---|--:|--:|--:|---|---|---|
-| Takibe İtiraz, İtirazın Kaldırılması ve İtirazın İptaline İlişkin Emsal Kararlar | 8.475 | 11.158 | 31,1 | [itiraz](md/itiraz/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1ybv6rgW5rIIwyYYOJR9ctkwfLp1Ck2jJ/view) | [gönderi](https://x.com/hakandimdik/status/2126093665944649754) |
-| İcra Hukukunda Şikâyete İlişkin Emsal Kararlar | 4.661 | 9.903 | 15,4 | [sikayet](md/sikayet/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/14tGrLA3RyIlJ8sOBsb74arght3QINNRR/view) | [gönderi](https://x.com/hakandimdik/status/2126061525886455833) |
-| Menfi Tespit, İstirdat ve Borçtan Kurtulma Davalarına İlişkin Emsal Kararlar | 10.208 | 13.526 | 36,7 | [menfi-tespit](md/menfi-tespit/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1VoeNRqjbkW8i7Per2JmMZUWqU4Kc3PpY/view) | [gönderi](https://x.com/hakandimdik/status/2126192082326798830) |
-| İstihkak Davalarına İlişkin Emsal Kararlar | 1.861 | 3.194 | 6,0 | [istihkak](md/istihkak/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1uF9GuBm87kx4m_0ps3oTAj81Aw2LTjO2/view) | [gönderi](https://x.com/hakandimdik/status/2126577092976615860) |
-| Tasarrufun İptali Davasına İlişkin Emsal Kararlar | 6.103 | 9.071 | 19,9 | [tasarrufun-iptali](md/tasarrufun-iptali/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1Fu67-M7s6Fao6kPol5FlhTUB6QrORmAB/view) | [gönderi](https://x.com/hakandimdik/status/2126216046868673018) |
+| Takibe İtiraz, İtirazın Kaldırılması ve İtirazın İptaline İlişkin Emsal Kararlar | 8.475 | 11.158 | 31,7 | [itiraz](md/itiraz/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1ybv6rgW5rIIwyYYOJR9ctkwfLp1Ck2jJ/view) | [gönderi](https://x.com/hakandimdik/status/2126093665944649754) |
+| İcra Hukukunda Şikâyete İlişkin Emsal Kararlar | 4.661 | 9.903 | 16,1 | [sikayet](md/sikayet/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/14tGrLA3RyIlJ8sOBsb74arght3QINNRR/view) | [gönderi](https://x.com/hakandimdik/status/2126061525886455833) |
+| Menfi Tespit, İstirdat ve Borçtan Kurtulma Davalarına İlişkin Emsal Kararlar | 10.208 | 13.526 | 37,5 | [menfi-tespit](md/menfi-tespit/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1VoeNRqjbkW8i7Per2JmMZUWqU4Kc3PpY/view) | [gönderi](https://x.com/hakandimdik/status/2126192082326798830) |
+| İstihkak Davalarına İlişkin Emsal Kararlar | 1.861 | 3.194 | 6,2 | [istihkak](md/istihkak/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1uF9GuBm87kx4m_0ps3oTAj81Aw2LTjO2/view) | [gönderi](https://x.com/hakandimdik/status/2126577092976615860) |
+| Tasarrufun İptali Davasına İlişkin Emsal Kararlar | 6.103 | 9.071 | 20,6 | [tasarrufun-iptali](md/tasarrufun-iptali/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1Fu67-M7s6Fao6kPol5FlhTUB6QrORmAB/view) | [gönderi](https://x.com/hakandimdik/status/2126216046868673018) |
+| Kambiyo Senetlerine İlişkin Emsal Kararlar | 4.351 | 6.667 | 15,0 | [kambiyo](md/kambiyo/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1T01tthbwBrdbJkx0A5bdlaaTRamOO826/view) | [gönderi](https://x.com/hakandimdik/status/2127007023866978503) |
 
 ## Tazminat ve sorumluluk
 
 | Derleme | Sayfa | Karar | MB | Dizin | Özgün PDF | Paylaşım |
 |---|--:|--:|--:|---|---|---|
-| Malpraktis Davalarına İlişkin Emsal Kararlar | 5.230 | 6.750 | 18,1 | [malpraktis](md/malpraktis/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1wg_S8q2PblyejBOO-1W1ly27pJuBpCji/view) | [gönderi](https://x.com/hakandimdik/status/2126020087886856210) |
+| Malpraktis Davalarına İlişkin Emsal Kararlar | 5.230 | 6.750 | 18,6 | [malpraktis](md/malpraktis/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1wg_S8q2PblyejBOO-1W1ly27pJuBpCji/view) | [gönderi](https://x.com/hakandimdik/status/2126020087886856210) |
 | Trafik Kazalarından Doğan Tazminat Davalarına İlişkin Emsal Kararlar | 84 | 263 | 0,2 | [trafik](md/trafik/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1toJugLsSwKfuN3dKEM1hJKEXWTFP03Ih/view) | [gönderi](https://x.com/hakandimdik/status/2121973692531917161) |
 
 ## İş hukuku
@@ -90,26 +98,26 @@ Dosyalarda `#` konu başlığı, `##` karar künyesidir (ör. `Yargıtay HGK 202
 
 | Derleme | Sayfa | Karar | MB | Dizin | Özgün PDF | Paylaşım |
 |---|--:|--:|--:|---|---|---|
-| Medenî Usul Hukukunda İspata İlişkin Emsal Kararlar | 6.354 | 8.090 | 21,9 | [ispat](md/ispat/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1_-0bPXl51rzqX5jCgx-bkLBsYlHyAgYZ/view) | [gönderi](https://x.com/hakandimdik/status/2126747846158282902) |
-| Tanıma ve Tenfize İlişkin Emsal Kararlar | 1.863 | 2.734 | 6,3 | [tanima-tenfiz](md/tanima-tenfiz/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1Dz8kqcJNGo0cFsa6KOXcvqRoEZB8WFSd/view) | [gönderi](https://x.com/hakandimdik/status/2126550183219458194) |
+| Medenî Usul Hukukunda İspata İlişkin Emsal Kararlar | 6.354 | 8.090 | 22,4 | [ispat](md/ispat/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1_-0bPXl51rzqX5jCgx-bkLBsYlHyAgYZ/view) | [gönderi](https://x.com/hakandimdik/status/2126747846158282902) |
+| Tanıma ve Tenfize İlişkin Emsal Kararlar | 1.863 | 2.734 | 6,5 | [tanima-tenfiz](md/tanima-tenfiz/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1Dz8kqcJNGo0cFsa6KOXcvqRoEZB8WFSd/view) | [gönderi](https://x.com/hakandimdik/status/2126550183219458194) |
 
 ## Arabuluculuk ve tahkim
 
 | Derleme | Sayfa | Karar | MB | Dizin | Özgün PDF | Paylaşım |
 |---|--:|--:|--:|---|---|---|
 | Dava Şartı Arabuluculuğa İlişkin Emsal Kararlar — Cilt 1 | 58 | 120 | 0,2 | [arabuluculuk-c1](md/arabuluculuk-c1/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1gRVphTadY4OpLETUFCx3Ie7k3xlmAvrB/view) | [gönderi](https://x.com/hakandimdik/status/2122071734677389525) |
-| Dava Şartı Arabuluculuğa İlişkin Emsal Kararlar — Cilt 2 | 674 | 2.382 | 2,3 | [arabuluculuk-c2](md/arabuluculuk-c2/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1k57zv8-SoVeLawqmHJt_XTUrS0wc9f1l/view) | [gönderi](https://x.com/hakandimdik/status/2122071734677389525) |
-| Dava Şartı Arabuluculuğa İlişkin Emsal Kararlar — Cilt 3 | 600 | 978 | 2,2 | [arabuluculuk-c3](md/arabuluculuk-c3/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1CUWA7H8phBWtGHVFImENdwgV4Mfx-Z6j/view) | [gönderi](https://x.com/hakandimdik/status/2122071734677389525) |
-| Dava Şartı Arabuluculuğa İlişkin Emsal Kararlar — Cilt 4 | 72 | 97 | 0,2 | [arabuluculuk-c4](md/arabuluculuk-c4/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1xxmnoF3LjFrqiKB25XJt12wTiqBXw5KI/view) | [gönderi](https://x.com/hakandimdik/status/2122071734677389525) |
+| Dava Şartı Arabuluculuğa İlişkin Emsal Kararlar — Cilt 2 | 674 | 2.382 | 2,4 | [arabuluculuk-c2](md/arabuluculuk-c2/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1k57zv8-SoVeLawqmHJt_XTUrS0wc9f1l/view) | [gönderi](https://x.com/hakandimdik/status/2122071734677389525) |
+| Dava Şartı Arabuluculuğa İlişkin Emsal Kararlar — Cilt 3 | 600 | 978 | 2,3 | [arabuluculuk-c3](md/arabuluculuk-c3/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1CUWA7H8phBWtGHVFImENdwgV4Mfx-Z6j/view) | [gönderi](https://x.com/hakandimdik/status/2122071734677389525) |
+| Dava Şartı Arabuluculuğa İlişkin Emsal Kararlar — Cilt 4 | 72 | 97 | 0,3 | [arabuluculuk-c4](md/arabuluculuk-c4/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1xxmnoF3LjFrqiKB25XJt12wTiqBXw5KI/view) | [gönderi](https://x.com/hakandimdik/status/2122071734677389525) |
 | Dava Şartı Arabuluculuğa İlişkin Emsal Kararlar — Cilt 5 | 59 | 67 | 0,2 | [arabuluculuk-c5](md/arabuluculuk-c5/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1Yvyd4xp8pVVvrTx5L-fY4RQmHnhGv8d4/view) | [gönderi](https://x.com/hakandimdik/status/2122071734677389525) |
 | Dava Şartı Arabuluculuğa İlişkin Emsal Kararlar — Cilt 6 | 12 | 8 | <0,1 | [arabuluculuk-c6](md/arabuluculuk-c6/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/11NGFVizha2aM60ZTO1xDJlzFdgmf-ESd/view) | [gönderi](https://x.com/hakandimdik/status/2122071734677389525) |
 | Dava Şartı Arabuluculuğa İlişkin Emsal Kararlar — Cilt 7 | 6 | 4 | <0,1 | [arabuluculuk-c7](md/arabuluculuk-c7/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1DjSFdmeqPUbrb1VZcEyQcWKp2WuCeYGP/view) | [gönderi](https://x.com/hakandimdik/status/2122071734677389525) |
 | Dava Şartı Arabuluculuğa İlişkin Emsal Kararlar — Cilt 8 | 6 | 7 | <0,1 | [arabuluculuk-c8](md/arabuluculuk-c8/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1UpTr7_4VWBng7n0-5oEeKECSuN0UZx0g/view) | [gönderi](https://x.com/hakandimdik/status/2122071734677389525) |
-| Tahkime İlişkin Emsal Kararlar (V3) | 4.882 | 6.536 | 16,9 | [tahkim](md/tahkim/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/10GP9NTdKF6QKnFl1o1VBSQwsADBhtday/view) | [gönderi](https://x.com/hakandimdik/status/2126326712367829160) |
+| Tahkime İlişkin Emsal Kararlar (V3) | 4.882 | 6.536 | 17,3 | [tahkim](md/tahkim/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/10GP9NTdKF6QKnFl1o1VBSQwsADBhtday/view) | [gönderi](https://x.com/hakandimdik/status/2126326712367829160) |
 
 ## Dönüştürme ve doğrulama
 
-Dönüştürme [pdf-md](https://github.com/hasanimer/pdf-md-skill) betiğiyle yapıldı. Her çıktı, PDF'ten ikinci bir motorla (`pdftotext`) çıkarılan metinle boşluklar atılarak karakter karakter karşılaştırıldı: 36 derleme tam eşleşti.
+Dönüştürme [pdf-md](https://github.com/hasanimer/pdf-md-skill) betiğiyle yapıldı. Her çıktı, PDF'ten ikinci bir motorla (`pdftotext`) çıkarılan metinle boşluklar atılarak karakter karakter karşılaştırıldı: 38 derleme tam eşleşti.
 
 - Kapak ve içindekiler sayfaları atlandı (ilk yer imine kadar), `Sayfa N / M` altbilgileri atıldı, karar künyelerinin sonundaki `:` silindi.
 - *Arsa Payı Karşılığı İnşaat ve Kentsel Dönüşüm* derlemesindeki 3 fark kayıp değildir: başka yazı tipiyle basılmış `₺` ve `III` parçalarını başvuru metni satır sonuna atıyor, Markdown doğru yerde tutuyor.
@@ -124,8 +132,8 @@ Her dosyanın yoklama, dönüştürme ve doğrulama çıktısı `log/<ad>.log` i
 - *Kira Hukuku V7*'de s. 1061 ve s. 4301 çevresinde 12 punto kalın olmayan bir bölüm var. Gövde metni başlık sanılmasın diye bu stil başlık sayılmadı. Bu yüzden düz satır olarak çıkan 3 kaynak satırı elle düzeltildi (`ek/Kira_Hukuku_Emsal_Kararlar_V7.satirlar.tsv`): `- Yargıtay 8. HD 2017/15084 K.:` → `#### Yargıtay 8. HD 2017/15084 K.`; `A. ARABULUCULUK ŞARTI SAĞLANMIŞ OLMAZ` → `### A. ARABULUCULUK ŞARTI SAĞLANMIŞ OLMAZ`; `B. ARABULUCULUK ŞARTI SAĞLANMIŞ OLUR` → `### B. ARABULUCULUK ŞARTI SAĞLANMIŞ OLUR`. Başlığa çevrilen satırlar konu başlığı ya da karar künyesi olarak işlenir; künyede baştaki liste tiresi ve sondaki iki nokta atılmıştır. Düzeltmeler `log/<ad>.log` içinde `=== yapi satirlar` altında, `log/yapi.log` içinde de yazılıdır.
 - Metin Unicode NFC biçimine getirilir (dönüştürücü çıktısındaki birkaç ayrık harf+işaret çifti birleşik harf olur); doğrulama da NFC'den sonra karşılaştırır. Kaynaktaki küçük kusurlar olduğu gibi kalır (ör. Boşanma derlemesinde `#` ile başlayan iki gövde satırı).
 - Başlıklar biçimine göre sınıflanır (konu, karar künyesi, FIDIC'te özgün metin/çeviri ara başlığı). Künye biçiminde olmayan 39 başlık satırı (Kira Hukuku V7'de başlık stiliyle yazılmış gövde cümleleri) düz paragraf olarak yazıldı. Sınıflayıcının kararsız kaldığı başlıklar `log/<ad>.log` içinde `=== yapi basliklar` altındadır; düzeltme `ek/<ad>.basliklar.tsv` (başlığın sınıfı) ya da `ek/<ad>.satirlar.tsv` (kaynak satırının kendisi) ile yapılır.
-- Künyelerin yalnız %2,2'inde esas numarası vardır; 1.265 künyenin altında metin yoktur (çoğu art arda sıralanmış seri kararlardır; hangi komşu alıntıyı paylaştıklarını kaynak söylemez, metin kopyalanmamıştır). Kayıtların yaklaşık %22'i başka bir kayıtla aynı alıntıyı taşır; künye sayısı bağımsız karar sayısı değildir.
-- Kişisel veriler (KVKK): 3.638 kayıtta 5.305 yer `...` olarak maskelendi (künye ve başlıklar hariç). Maskeleme otomatik tespit ve okuyucu denetimiyle yapıldı; gözden kaçan adlar olabilir. `id` ve `es` maskelemeden önceki metinden hesaplanır, kimlikler değişmez.
+- Künyelerin yalnız %6,1'inde esas numarası vardır; 1.265 künyenin altında metin yoktur (çoğu art arda sıralanmış seri kararlardır; hangi komşu alıntıyı paylaştıklarını kaynak söylemez, metin kopyalanmamıştır). Kayıtların yaklaşık %21'i başka bir kayıtla aynı alıntıyı taşır; künye sayısı bağımsız karar sayısı değildir.
+- Kişisel veriler (KVKK): 3.744 kayıtta 5.405 yer `...` olarak maskelendi (künye ve başlıklar hariç). Maskeleme otomatik tespit ve okuyucu denetimiyle yapıldı; gözden kaçan adlar olabilir. `id` ve `es` maskelemeden önceki metinden hesaplanır, kimlikler değişmez.
 - Alınmayanlar: eski sürümler (Kira V2–V6, Tahkim V1–V2) ve karar derlemesi olmayan paylaşımlar (dilekçe örnekleri, sunumlar, bilgi notları).
 - X araması eksiksiz olmayabilir; Google Drive dışında bir bağlantıyla paylaşılmış derleme varsa burada yoktur.
 

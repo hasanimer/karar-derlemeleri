@@ -8,8 +8,8 @@ konu:
   - "I. DAVANIN NİTELİĞİ: ŞAHSİ DAVA VE CEBRİ İCRA YETKİSİ"
 bolum: "01-01"
 parca: "10/13"
-sira: "170-190"
-karar_sayisi: 21
+sira: "172-191"
+karar_sayisi: 20
 onceki: "tasarrufun-iptali.01-01.009.md"
 sonraki: "tasarrufun-iptali.01-01.011.md"
 kaynak_pdf: "https://drive.google.com/file/d/1Fu67-M7s6Fao6kPol5FlhTUB6QrORmAB/view"
@@ -18,25 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # I. DAVANIN NİTELİĞİ: ŞAHSİ DAVA VE CEBRİ İCRA YETKİSİ
 
-> Av. Hakan Dimdik, "Tasarrufun İptali Davasına İlişkin Emsal Kararlar" › §1. DAVANIN NİTELİĞİ VE DAVA ŞARTLARI › I. DAVANIN NİTELİĞİ: ŞAHSİ DAVA VE CEBRİ İCRA YETKİSİ · parça 10/13 · sıra 170-190. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
-
-## Yargıtay 4. HD 2022/7588 K.
-
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/800669400)
-
-Davalılar davanın reddini talep etmiştir.
-
-…
-
-İzmir 1.Asliye Hukuk Mahkemesinin 05/06/2018 tarih, 2015/900 Esas ve 2018/424 karar sayılı kararının, HMK'nın 353/1-b-2 maddesi uyarınca düzeltilmesine, yeni hüküm tesisine; davanın kabulü ile dava konusu İzmir ili, .... ilçesi, .... mah 32433 ada, 26 parsel zemin kat 5 nolu bağımsız bölümün davalı borçlu ... tarafından davalı 3.kişi Kare. ..... Dekorasyon ticaret ve Ltd. Şirketine 11/02/2015 tarih ve 3354 yevmiye numarası ile devrine ilişkin yapılan tasarrufun davacı yönünden İzmir 26.İcra müdürlüğünün 2015/10669 , 2015/10670, 2015/10672, 2015/10674 Esas saylı dosyasındaki alacaklar ve ferileri ile sınırlı olmak üzere İPTALİ ile İİK 283/1 maddesi uyarınca taşınmaz üzerinde İzmir 26.İcra müdürlüğünün 2015/10669, 2015/10670, 2015/10672, 2015/10674 Esas sayılı takip dosyalarındaki alacak ve ferileriyle sınırlı olmak kaydıyla davacıya cebri icra yetkisi tanınmasına karar verilmiş, karar davalı .... İnşaat Dek. Ve San Tic. Ltd. Şti vekili tarafından temyiz edilmiştir.
-
-İlk Derece Mahkemesince verilen karara yönelik olarak davacı vekilinin istinaf başvurusu üzerine HMK'nın 355 vd. maddeleri kapsamında yöntemince yapılan inceleme sonucunda Bölge Adliye Mahkemesince esastan verilen nihai kararda, dosya kapsamına göre saptanan somut uyuşmazlık bakımından uygulanması gereken hukuk kurallarına aykırı bir yön olmadığı gibi, HMK'nın 371. maddesinin uygulanmasını gerektirici nedenlerin de bulunmamasına, dava konusu gayrımenkulün davalılara arasında imzalanan adi nitelikteki satış protokolünden sonra sadece 5.000,00 TL alınarak(ki alınan çeklerin ödenip ödenmeyeceği de belli olmaksızın) tapuda devir yapılmasının ve akabinde davalı borçlu tarafından da söz konusu gayrımenkulün devredilmesinin hayatın olağan akışına uygun olmamasına göre davalı..... İnşaat Dek. Ve San Tic. Ltd. Şti vekilinin temyiz itirazlarının reddi ile usul ve yasaya uygun Bölge Adliye Mahkemesi kararının ONANMASINA …
-
-## Yargıtay 5. HD 2022/7342 K.
-
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/757954200)
-
-Alanya 4. Asliye Hukuk Mahkemesince, davanın, davacının alacağına kavuşmak için yapılmış olan tasarrufların İİK 277 ve devamı maddeleri, olmazsa TBK 19. maddesi uyarınca iptali isteğine ilişkin olduğu, bu davaların tasarruf konusu taşınmazların aynına yönelik olmayıp, alacaktan kaynaklı şahsi hakka ilişkin olduğu, yani, bu davalarda davacı tarafın şahsi hakkına dayalı olarak, işlemden zarar gören 3. kişi sıfatıyla talepte bulunduğu, amacının tasarrufa konu taşınır ve taşınmaz mallar üzerinde iptal ve tescil işlemine gerek olmadan cebri icra yetkisi elde etmek olduğu, bu nedenle tasarrufun iptali davalarında genel yetki kurallarının geçerli olduğu, terditli talep olan muvazaanın ise özünde haksız fiil olduğu için, yetkili mahkemenin HMK 16. maddesinde belirtilen mahkemeler veya HMK 6. maddesinde belirtilen davalıların ikametgahı mahkemesi olduğu, davalı ... ve davalı şirketin sistemde kayıtlı adreslerinin ... İli olduğu, ayrıca dava konusu taşınmazın da ... İlinde bulunduğu gerekçesiyle yetkisizlik kararı verilmiştir.
+> Av. Hakan Dimdik, "Tasarrufun İptali Davasına İlişkin Emsal Kararlar" › §1. DAVANIN NİTELİĞİ VE DAVA ŞARTLARI › I. DAVANIN NİTELİĞİ: ŞAHSİ DAVA VE CEBRİ İCRA YETKİSİ · parça 10/13 · sıra 172-191. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Yargıtay 4. HD 2022/7313 K.
 
@@ -357,3 +339,18 @@ Antalya Bölge Adliye Mahkemesince, tüm dosya kapsamına göre, Davalılar ... 
 SONUÇ: Yukarıda açıklanan nedenlerle, davalılar vekilinin temyiz isteminin reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1. maddesi uyarınca ONANMASINA
 
 …
+
+## Yargıtay 4. HD 2021/7421 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/734578200)
+
+Davalı ... Tarım ve Gıda San. ve Tic.A.Ş. ve davalı yetkilisi ... vekili; şirketin ödeme güçlüğü çektiği dönemlerde zaman zaman ekonomik sıkıntıların aşılabilmesi amacıyla çeşitli tasarruflar yapıldığını, yargılama konusu taşınmaz satışlarının bu tasarruflardan kaynaklandığını, davacının ...
+
+…
+
+... Bölge Adliye Mahkemesince, davalı-3 kişi ... Organik Tarım Ltd. Şirketi vekilinin istinaf talebinin reddine, davacı vekilinin ve davalı-borçlular vekilinin istinaf taleplerinin kamu düzeni gereğince kabulüne,davalı ... vekilinin istinaf talebinin esastan kabulüne, ... 2.Asliye Hukuk Mahkemesinin 03/10/2018 tarih, 2017/511 Esas ve 2018/677 Karar sayılı ilamının 353/1-b.3. maddesi uyarınca kaldırılmasına, esasa ilişkin yeni hüküm tesisine, davanın kısmen kabulü ile, borçlu-davalı ... Tarım ve Gıda Ürünleri San ve Tic. A,Ş tarafından davalı-3.kişi ... Organik Tarım Ürünleri ve Gıda Ticaret LTD. ŞTİ'ne yapılan; ... ilçesi, ... Mahalle, ... mevkii, 116 ada, 8 parsel, ... ilçesi, ... Mahalle, 518 parsel,... ilçesi, ... Mahalle, 514 parsel sayılı taşınmazların satışına ilişkin 29/08/2014 tarihli tasarrufların, davacının alacaklı olduğu ... İcra Müdürlüğü'nün 2016/1748 sayılı dosyası yönünden alacak ve ferileri ile sınırlı olmak üzere iptaline, davacıya, bu taşınmazlar üzerinde ... İcra Müdürlüğü'nün 2016/1748 E sayılı dosyası yönünden alacak ve ferileri ile sınırlı olmak üzere cebri icra yetkisi verilmesine, Borçlu-davalı ... tarafından, davalı-3.kişi ...'a yapılan; ... ilçesi, ...
+Mahalle, ... mevkii, 571 sayılı taşınmazda, ...'un müştereken maliki olduğu 3/16 hissenin,... ilçesi, ... Mahalle, ... mevkii, 571 sayılı taşınmazda, 4/16 hisse ile müşterek maliklerinden olan annesi ...'un vefatı nedeniyle, iştiraken mülkiyete konu olan bu 4/16 hissede, (davalı-borçlu ...'un miras payına karşılık gelen) iştiraken malik olduğu 1/16 hissenin, 25/06/2015 tarihli tasarrufların, davacının alacaklı olduğu ... İcra Müdürlüğü'nün 2016/1748 sayılı dosyası yönünden alacak ve ferileri ile sınırlı olmak üzere iptaline,davacıya, bu taşınmazda tasarrufa konu edilen hisse üzerinde ... İcra Müdürlüğü'nün 2016/1748 sayılı dosyası yönünden alacak ve ferileri ile sınırlı olmak üzere cebri icra yetkisi verilmesine, davalı ...’e açılan davanın reddine, davalı ...'ya açılan davanın reddine, karar verilmiş, Bölge Adliye Mahkemesi kararı, davacı vekili ve davalı ... Organik Tarım Ürn.ve Gıda Tic.Ltd.Şti.vekili tarafından temyiz edilmiştir.
+
+…
+
+SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenlerle davalı ... Organik Tarım Ürn.ve Gıda Tic.Ltd.Şti. vekilinin temyiz dilekçesinin feragat nedeniyle REDDİNE, (2) nolu bentte açıklanan nedenlerle, davacı vekilinin temyiz isteminin kabulü ile Bölge Adliye Mahkemesi kararının BOZULMASINA; (3) nolu bentte açıklanan nedenlerle davacı vekilinin temyiz itirazlarının şimdilik incelenmesine yer olmadığına Bölge Adliye Mahkemesi kararının kaldırılmasına …

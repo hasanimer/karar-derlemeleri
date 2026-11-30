@@ -42,8 +42,8 @@ import unicodedata
 KOK = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(KOK, "araclar"))
 import bedesten_bagla  # noqa: E402  (yalnız standart kitaplık; Bedesten bağlantıları metadata'dan okunur)
-SURUM_TARIHI = "2026-11-28"          # sabit; saatten okunmaz
-SURUM = "2026.11.28"
+SURUM_TARIHI = "2026-11-30"          # sabit; saatten okunmaz
+SURUM = "2026.11.30"
 SEMA = 1
 DEPO = "hasanimer/karar-derlemeleri"
 DERLEYEN = "Av. Hakan Dimdik"

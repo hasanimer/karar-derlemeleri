@@ -1,10 +1,10 @@
 # Karar Derlemeleri: yapay zekâ araçları için kılavuz
 
 ## Bu depo nedir
-Av. Hakan Dimdik'in (x.com/hakandimdik) hazırlayıp X'te paylaştığı 41 emsal karar derlemesinin Markdown çevirisi: 93.605 sayfa, yaklaşık 173 bin karar alıntısı. Kararların seçimi, konulara göre tasnifi ve başlıklar derleyenin emeğidir; bu depo yalnız biçim dönüştürür. İndirme tarihi 28.11.2026'dır; sonraki kararlar ve mevzuat değişiklikleri burada yoktur.
+Av. Hakan Dimdik'in (x.com/hakandimdik) hazırlayıp X'te paylaştığı 44 emsal karar derlemesinin Markdown çevirisi: 106.188 sayfa, yaklaşık 190 bin karar alıntısı. Kararların seçimi, konulara göre tasnifi ve başlıklar derleyenin emeğidir; bu depo yalnız biçim dönüştürür. İndirme tarihi 30.11.2026'dır; sonraki kararlar ve mevzuat değişiklikleri burada yoktur.
 
 ## Yerleşim
-- `dizin/derlemeler.md`: 41 derleme, hukuk alanına göre, ana bölümleriyle. İlk okunacak dosya.
+- `dizin/derlemeler.md`: 44 derleme, hukuk alanına göre, ana bölümleriyle. İlk okunacak dosya.
 - `md/<kod>/00-icindekiler.md`: bir derlemenin konu başlıkları, karar ve dosya sayılarıyla. `kira` dizini iki düzeydir; alt başlıklar `00-icindekiler-<NN>.md` dosyalarındadır.
 - `md/<kod>/<NN-konu>/…/<kod>.<bölüm>.<NNN>.md`: metin. Her dosya tek konudur, en çok 51 KB'tır, tek seferde okunur. `#` konu başlığı, `##` karar künyesi; künyenin altındaki paragraflar o karardan alıntıdır. Uzun paragraf birkaç satıra bölünmüş olabilir; paragraf sınırı boş satırdır.
 - `dizin/konular.tsv`: bütün konu başlıkları. `ara` sütunu küçük harfli, Türkçe harfleri sadeleştirilmiş konu yoludur; boş başlıkta `yol` boştur.
@@ -29,10 +29,10 @@ Alıntıyı tırnak içinde, kelimesi kelimesine verin; özetliyorsanız özet o
 
 ## Hukuki doğruluk (zorunlu)
 - Metinler derleyenin seçtiği ALINTILARDIR, kararın tamamı değildir. Tek başına `…` satırı atlanmış metni, metin içindeki `...` gizlenmiş adı gösterir. Kişisel veriler ayrıca (KVKK) `...` ile maskelendi; `id` ve `es` maskesiz metinden hesaplanır.
-- Künyelerin çoğunda esas numarası ve tarih yoktur (yalnız %2,2'inde E. vardır). Olmayan esas numarasını, tarihi, daireyi eklemeyin, künyeyi düzeltmeyin; bu depoda bulamadığınız bir kararı bu depoya dayandırmayın.
+- Künyelerin çoğunda esas numarası ve tarih yoktur (yalnız %6,1'inde E. vardır). Olmayan esas numarasını, tarihi, daireyi eklemeyin, künyeyi düzeltmeyin; bu depoda bulamadığınız bir kararı bu depoya dayandırmayın.
 - Alıntıdan kararın sonucu (onama, bozma) çıkmıyorsa sonucu bilmediğinizi söyleyin.
 - Altında metin olmayan künyeye (1.265 tane) kaynak metin koymamıştır; çoğu art arda sıralanmış seri karardır, hangi komşu alıntıyı paylaştıkları yazmaz. Önceki ya da sonraki metni onlara mal etmeyin.
-- Aynı alıntı birden çok konuda, aynı paragraf birçok künyenin altında tekrar eder (kayıtların yaklaşık %22'i). Künye sayısı bağımsız karar sayısı değildir; `es` değeri aynı olanları bir kez sayın.
+- Aynı alıntı birden çok konuda, aynı paragraf birçok künyenin altında tekrar eder (kayıtların yaklaşık %21'i). Künye sayısı bağımsız karar sayısı değildir; `es` değeri aynı olanları bir kez sayın.
 - Konu başlıkları derleyenin tasnifidir, mahkemenin cümlesi değildir.
 - Merciin düzeyini her zaman belirtin (İBK, HGK, daire, BAM, ilk derece, yabancı/hakem). Çelişen alıntılar varsa ikisini de gösterin, yeni tarihliyi belirtin.
 - Kararın güncelliği (içtihat ya da kanun değişikliği, sonraki İBK) bu depodan anlaşılamaz; bunu açıkça söyleyin. `ESKİ SÜRÜM` işaretli derlemeyi yalnız kullanıcı isterse kullanın.

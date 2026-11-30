@@ -17,26 +17,29 @@ el-atma	El_Atmanin_Onlenmesi_Emsal_Kararlar	El Atmanın Önlenmesine İlişkin E
 ecrimisil	Ecrimisil_Emsal_Kararlar	Ecrimisile İlişkin Emsal Kararlar	Ecrimisil	Taşınmaz ve eşya hukuku		guncel			16	0
 ortakligin-giderilmesi	Ortakligin_Giderilmesi_Emsal_Kararlar	Ortaklığın Giderilmesi Davasına İlişkin Emsal Kararlar	Ortaklığın Giderilmesi	Taşınmaz ve eşya hukuku		guncel			17	0
 sinirli-ayni-haklar	Sinirli_Ayni_Haklar_Emsal_Kararlar	Sınırlı Ayni Haklara İlişkin Emsal Kararlar	Sınırlı Ayni Haklar	Taşınmaz ve eşya hukuku		guncel			18	0
-bosanma	Bosanma_Davalari_Emsal_Kararlar	Boşanma Davalarına İlişkin Emsal Kararlar	Boşanma Davaları	Aile ve miras hukuku		guncel			19	0
-mal-rejimi	Mal_Rejiminin_Tasfiyesi_Emsal_Kararlar	Mal Rejiminin Tasfiyesine İlişkin Emsal Kararlar	Mal Rejiminin Tasfiyesi	Aile ve miras hukuku		guncel			20	0
-miras	Miras_Hukuku_Emsal_Kararlar_V2	Miras Hukukuna İlişkin Emsal Kararlar	Miras Hukuku V2	Aile ve miras hukuku	V2	guncel			21	0
-nafaka	Nafaka_Emsal_Kararlar	Nafakaya İlişkin Emsal Kararlar	Nafaka	Aile ve miras hukuku		guncel			22	0
-itiraz	Itiraz_Emsal_Kararlar	Takibe İtiraz, İtirazın Kaldırılması ve İtirazın İptaline İlişkin Emsal Kararlar	Takibe İtiraz	İcra ve iflas hukuku		guncel			23	0
-sikayet	Sikayet_Emsal_Kararlar	İcra Hukukunda Şikâyete İlişkin Emsal Kararlar	İcra Hukukunda Şikâyet	İcra ve iflas hukuku		guncel			24	0
-menfi-tespit	Menfi_Tespit_Istirdat_Emsal_Kararlar	Menfi Tespit, İstirdat ve Borçtan Kurtulma Davalarına İlişkin Emsal Kararlar	Menfi Tespit ve İstirdat	İcra ve iflas hukuku		guncel			25	0
-istihkak	Istihkak_Emsal_Kararlar	İstihkak Davalarına İlişkin Emsal Kararlar	İstihkak Davaları	İcra ve iflas hukuku		guncel			26	0
-tasarrufun-iptali	Tasarrufun_Iptali_Emsal_Kararlar	Tasarrufun İptali Davasına İlişkin Emsal Kararlar	Tasarrufun İptali	İcra ve iflas hukuku		guncel			27	0
-malpraktis	Malpraktis_Davalari_Emsal_Kararlar	Malpraktis Davalarına İlişkin Emsal Kararlar	Malpraktis Davaları	Tazminat ve sorumluluk		guncel			28	0
-trafik	Trafik_Kazalari_Emsal_Kararlar	Trafik Kazalarından Doğan Tazminat Davalarına İlişkin Emsal Kararlar	Trafik Kazaları	Tazminat ve sorumluluk		guncel			29	0
-is-hukuku	Is_Hukuku_Emsal_Kararlar	İş Hukukuna İlişkin Emsal Kararlar	İş Hukuku	İş hukuku		guncel			30	0
-ispat	Ispat_Emsal_Kararlar	Medenî Usul Hukukunda İspata İlişkin Emsal Kararlar	İspat Hukuku	Usul hukuku		guncel			31	0
-tanima-tenfiz	Tanima_Tenfiz_Emsal_Kararlar	Tanıma ve Tenfize İlişkin Emsal Kararlar	Tanıma ve Tenfiz	Usul hukuku		guncel			32	0
-arabuluculuk-c1	Dava_Sarti_Arabuluculuk_Emsal_Kararlar_Cilt_1	Dava Şartı Arabuluculuğa İlişkin Emsal Kararlar — Cilt 1	Dava Şartı Arabuluculuk Cilt 1	Arabuluculuk ve tahkim	Cilt 1	guncel		arabuluculuk	33	0
-arabuluculuk-c2	Dava_Sarti_Arabuluculuk_Emsal_Kararlar_Cilt_2	Dava Şartı Arabuluculuğa İlişkin Emsal Kararlar — Cilt 2	Dava Şartı Arabuluculuk Cilt 2	Arabuluculuk ve tahkim	Cilt 2	guncel		arabuluculuk	34	0
-arabuluculuk-c3	Dava_Sarti_Arabuluculuk_Emsal_Kararlar_Cilt_3	Dava Şartı Arabuluculuğa İlişkin Emsal Kararlar — Cilt 3	Dava Şartı Arabuluculuk Cilt 3	Arabuluculuk ve tahkim	Cilt 3	guncel		arabuluculuk	35	0
-arabuluculuk-c4	Dava_Sarti_Arabuluculuk_Emsal_Kararlar_Cilt_4	Dava Şartı Arabuluculuğa İlişkin Emsal Kararlar — Cilt 4	Dava Şartı Arabuluculuk Cilt 4	Arabuluculuk ve tahkim	Cilt 4	guncel		arabuluculuk	36	0
-arabuluculuk-c5	Dava_Sarti_Arabuluculuk_Emsal_Kararlar_Cilt_5	Dava Şartı Arabuluculuğa İlişkin Emsal Kararlar — Cilt 5	Dava Şartı Arabuluculuk Cilt 5	Arabuluculuk ve tahkim	Cilt 5	guncel		arabuluculuk	37	0
-arabuluculuk-c6	Dava_Sarti_Arabuluculuk_Emsal_Kararlar_Cilt_6	Dava Şartı Arabuluculuğa İlişkin Emsal Kararlar — Cilt 6	Dava Şartı Arabuluculuk Cilt 6	Arabuluculuk ve tahkim	Cilt 6	guncel		arabuluculuk	38	0
-arabuluculuk-c7	Dava_Sarti_Arabuluculuk_Emsal_Kararlar_Cilt_7	Dava Şartı Arabuluculuğa İlişkin Emsal Kararlar — Cilt 7	Dava Şartı Arabuluculuk Cilt 7	Arabuluculuk ve tahkim	Cilt 7	guncel		arabuluculuk	39	0
-arabuluculuk-c8	Dava_Sarti_Arabuluculuk_Emsal_Kararlar_Cilt_8	Dava Şartı Arabuluculuğa İlişkin Emsal Kararlar — Cilt 8	Dava Şartı Arabuluculuk Cilt 8	Arabuluculuk ve tahkim	Cilt 8	guncel		arabuluculuk	40	0
-tahkim	Tahkim_Emsal_Kararlar_V3	Tahkime İlişkin Emsal Kararlar	Tahkim V3	Arabuluculuk ve tahkim	V3	guncel			41	1
+imar-plani	Imar_Plani_Iptal_Davalari_Emsal_Kararlar	İmar Planı İptal Davalarına İlişkin Emsal Kararlar	İmar Planı İptali	İmar hukuku		guncel			19	0
+imar-para-cezasi	Imar_Para_Cezasi_ve_Yikim_Emsal_Kararlar	İmar Para Cezası ve Yıkıma İlişkin Emsal Kararlar	İmar Para Cezası ve Yıkım	İmar hukuku		guncel			20	0
+bosanma	Bosanma_Davalari_Emsal_Kararlar	Boşanma Davalarına İlişkin Emsal Kararlar	Boşanma Davaları	Aile ve miras hukuku		guncel			21	0
+mal-rejimi	Mal_Rejiminin_Tasfiyesi_Emsal_Kararlar	Mal Rejiminin Tasfiyesine İlişkin Emsal Kararlar	Mal Rejiminin Tasfiyesi	Aile ve miras hukuku		guncel			22	0
+miras	Miras_Hukuku_Emsal_Kararlar_V2	Miras Hukukuna İlişkin Emsal Kararlar	Miras Hukuku V2	Aile ve miras hukuku	V2	guncel			23	0
+nafaka	Nafaka_Emsal_Kararlar	Nafakaya İlişkin Emsal Kararlar	Nafaka	Aile ve miras hukuku		guncel			24	0
+itiraz	Itiraz_Emsal_Kararlar	Takibe İtiraz, İtirazın Kaldırılması ve İtirazın İptaline İlişkin Emsal Kararlar	Takibe İtiraz	İcra ve iflas hukuku		guncel			25	0
+sikayet	Sikayet_Emsal_Kararlar	İcra Hukukunda Şikâyete İlişkin Emsal Kararlar	İcra Hukukunda Şikâyet	İcra ve iflas hukuku		guncel			26	0
+menfi-tespit	Menfi_Tespit_Istirdat_Emsal_Kararlar	Menfi Tespit, İstirdat ve Borçtan Kurtulma Davalarına İlişkin Emsal Kararlar	Menfi Tespit ve İstirdat	İcra ve iflas hukuku		guncel			27	0
+istihkak	Istihkak_Emsal_Kararlar	İstihkak Davalarına İlişkin Emsal Kararlar	İstihkak Davaları	İcra ve iflas hukuku		guncel			28	0
+tasarrufun-iptali	Tasarrufun_Iptali_Emsal_Kararlar	Tasarrufun İptali Davasına İlişkin Emsal Kararlar	Tasarrufun İptali	İcra ve iflas hukuku		guncel			29	0
+kambiyo	Kambiyo_Emsal_Kararlar	Kambiyo Senetlerine İlişkin Emsal Kararlar	Kambiyo Senetleri	İcra ve iflas hukuku		guncel			30	0
+malpraktis	Malpraktis_Davalari_Emsal_Kararlar	Malpraktis Davalarına İlişkin Emsal Kararlar	Malpraktis Davaları	Tazminat ve sorumluluk		guncel			31	0
+trafik	Trafik_Kazalari_Emsal_Kararlar	Trafik Kazalarından Doğan Tazminat Davalarına İlişkin Emsal Kararlar	Trafik Kazaları	Tazminat ve sorumluluk		guncel			32	0
+is-hukuku	Is_Hukuku_Emsal_Kararlar	İş Hukukuna İlişkin Emsal Kararlar	İş Hukuku	İş hukuku		guncel			33	0
+ispat	Ispat_Emsal_Kararlar	Medenî Usul Hukukunda İspata İlişkin Emsal Kararlar	İspat Hukuku	Usul hukuku		guncel			34	0
+tanima-tenfiz	Tanima_Tenfiz_Emsal_Kararlar	Tanıma ve Tenfize İlişkin Emsal Kararlar	Tanıma ve Tenfiz	Usul hukuku		guncel			35	0
+arabuluculuk-c1	Dava_Sarti_Arabuluculuk_Emsal_Kararlar_Cilt_1	Dava Şartı Arabuluculuğa İlişkin Emsal Kararlar — Cilt 1	Dava Şartı Arabuluculuk Cilt 1	Arabuluculuk ve tahkim	Cilt 1	guncel		arabuluculuk	36	0
+arabuluculuk-c2	Dava_Sarti_Arabuluculuk_Emsal_Kararlar_Cilt_2	Dava Şartı Arabuluculuğa İlişkin Emsal Kararlar — Cilt 2	Dava Şartı Arabuluculuk Cilt 2	Arabuluculuk ve tahkim	Cilt 2	guncel		arabuluculuk	37	0
+arabuluculuk-c3	Dava_Sarti_Arabuluculuk_Emsal_Kararlar_Cilt_3	Dava Şartı Arabuluculuğa İlişkin Emsal Kararlar — Cilt 3	Dava Şartı Arabuluculuk Cilt 3	Arabuluculuk ve tahkim	Cilt 3	guncel		arabuluculuk	38	0
+arabuluculuk-c4	Dava_Sarti_Arabuluculuk_Emsal_Kararlar_Cilt_4	Dava Şartı Arabuluculuğa İlişkin Emsal Kararlar — Cilt 4	Dava Şartı Arabuluculuk Cilt 4	Arabuluculuk ve tahkim	Cilt 4	guncel		arabuluculuk	39	0
+arabuluculuk-c5	Dava_Sarti_Arabuluculuk_Emsal_Kararlar_Cilt_5	Dava Şartı Arabuluculuğa İlişkin Emsal Kararlar — Cilt 5	Dava Şartı Arabuluculuk Cilt 5	Arabuluculuk ve tahkim	Cilt 5	guncel		arabuluculuk	40	0
+arabuluculuk-c6	Dava_Sarti_Arabuluculuk_Emsal_Kararlar_Cilt_6	Dava Şartı Arabuluculuğa İlişkin Emsal Kararlar — Cilt 6	Dava Şartı Arabuluculuk Cilt 6	Arabuluculuk ve tahkim	Cilt 6	guncel		arabuluculuk	41	0
+arabuluculuk-c7	Dava_Sarti_Arabuluculuk_Emsal_Kararlar_Cilt_7	Dava Şartı Arabuluculuğa İlişkin Emsal Kararlar — Cilt 7	Dava Şartı Arabuluculuk Cilt 7	Arabuluculuk ve tahkim	Cilt 7	guncel		arabuluculuk	42	0
+arabuluculuk-c8	Dava_Sarti_Arabuluculuk_Emsal_Kararlar_Cilt_8	Dava Şartı Arabuluculuğa İlişkin Emsal Kararlar — Cilt 8	Dava Şartı Arabuluculuk Cilt 8	Arabuluculuk ve tahkim	Cilt 8	guncel		arabuluculuk	43	0
+tahkim	Tahkim_Emsal_Kararlar_V3	Tahkime İlişkin Emsal Kararlar	Tahkim V3	Arabuluculuk ve tahkim	V3	guncel			44	1

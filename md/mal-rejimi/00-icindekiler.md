@@ -9,7 +9,7 @@ karar_sayisi: 3757
 dosya_sayisi: 132
 kaynak_pdf: "https://drive.google.com/file/d/1dH645N1EIDHusmCfsWvNWn2kyTim3a8q/view"
 paylasim: "https://x.com/hakandimdik/status/2124148860784345519"
-surum_tarihi: "2026-11-28"
+surum_tarihi: "2026-11-30"
 dogrulama: "tam eşleşme"
 durum: "guncel"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."

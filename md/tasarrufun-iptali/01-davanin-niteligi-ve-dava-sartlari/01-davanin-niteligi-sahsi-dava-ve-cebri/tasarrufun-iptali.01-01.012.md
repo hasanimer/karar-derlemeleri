@@ -8,7 +8,7 @@ konu:
   - "I. DAVANIN NİTELİĞİ: ŞAHSİ DAVA VE CEBRİ İCRA YETKİSİ"
 bolum: "01-01"
 parca: "12/13"
-sira: "212-228"
+sira: "213-229"
 karar_sayisi: 17
 onceki: "tasarrufun-iptali.01-01.011.md"
 sonraki: "tasarrufun-iptali.01-01.013.md"
@@ -18,30 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # I. DAVANIN NİTELİĞİ: ŞAHSİ DAVA VE CEBRİ İCRA YETKİSİ
 
-> Av. Hakan Dimdik, "Tasarrufun İptali Davasına İlişkin Emsal Kararlar" › §1. DAVANIN NİTELİĞİ VE DAVA ŞARTLARI › I. DAVANIN NİTELİĞİ: ŞAHSİ DAVA VE CEBRİ İCRA YETKİSİ · parça 12/13 · sıra 212-228. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
-
-## Yargıtay 17. HD 2020/8768 K.
-
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/626240600)
-
-Davacı vekili; müvekkil bankanın davalılar ... Gıda Pazarlama San. ve Tic. Ltd.
-
-…
-
-Davalı ... Otomotiv San. ve Tic.
-
-…
-
-Mahkemece, davalılar ...ile ... hakkında açılan davanın kabulü ile ... İli ...İlçesi Zafer Mahallesi 383 ada 5 parselde kayıtlı taşınmazın tasarrufunun iptali ile davacıya bu taşınmaz üzerinde ...
-
-…
-
-... Bölge Adliye Mahkemesince, davalı ... Ltd. Şti. vekilinin istinaf başvurusunun kısmen kabulü ile 6100 sayılı Hukuk Muhakemeleri Kanununun 353/1-b/2. maddesi hükmü uyarınca düzelterek yeniden esas hakkında karar verilmek üzere ... 2. Asliye Hukuk Mahkemesinin 28/03/2018 tarih ve 2015/184 Esas, 2018/167 sayılı kararının kaldırılmasına, davalılar ... ile ... hakkında açılan davanın kabulüyle ... İli ...İlçesi Zafer Mahallesi 383 ada 5 parselde kayıtlı taşınmazın tasarrufun iptali ile, davacıya bu taşınmaz üzerinde ... 6. İcra Müdürlüğünün 2015/1041 sayılı dosyasındaki alacak ve ferileri ile sınırlı olmak kaydı ile cebri icra yetkisinin verilmesine, davalılar ... Gıda Pazarlama San. Tic. Ltd. Şirketi ve ... Nakliye Gıda ve Toprak Mah. San. Tic. Ltd. şirketi hakkında açılan davanın kabulü ile ... plaka sayılı araçların devrine ilişkin tazminat isteminin kabulüne, ... 6. İcra Müdürlüğünün 2015/1041 sayılı dosyasındaki alacak ve ferileri ile sınırlı olmak kaydı ile alacağı karşılayacak kadar ve dava konusu araçların devir tarihindeki bedeli olan 160.250,00 TL'nin davalı ... Nakliye Gıda ve Toprak Mah. San. Tic. Ltd. şirketinden alınarak davacıya verilmesine, davalı ... Otomotiv San.
-Tic.Ltd.Şirketi hakkında açılan davanın kabulü ile, ... plaka sayılı araçların devrine ilişkin tazminat isteminin kabulü ile ... 6 İcra Müdürlüğünün 2015/1041 Esas sayılı dosyasındaki alacak ve ferileri ile sınırlı olmak kaydı ile alacağı karşılayacak kadar ve dava konusu araçların devir tarihindeki bedeli olan 234.000,00 TL'nin davalı ... Otomotiv San. Tic. Ltd. Şirketinden alınarak davacıya verilmesine, karar verilmiş, Bölge Adliye Mahkemesi kararı, davalı ... Otomotiv San. ve Tic. Ltd. Şti. vekili tarafından temyiz edilmiştir.
-
-…
-
-SONUÇ: Yukarıda açıklanan nedenlerle, davalı ... Otomotiv San. ve Tic. Ltd. Şti. vekilinin temyiz isteminin reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1. maddesi uyarınca ONANMASINA …
+> Av. Hakan Dimdik, "Tasarrufun İptali Davasına İlişkin Emsal Kararlar" › §1. DAVANIN NİTELİĞİ VE DAVA ŞARTLARI › I. DAVANIN NİTELİĞİ: ŞAHSİ DAVA VE CEBRİ İCRA YETKİSİ · parça 12/13 · sıra 213-229. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Yargıtay 17. HD 2020/8154 K.
 
@@ -300,3 +277,20 @@ Somut olayda; İstanbul 12.Asliye Ticaret Mahkemesinin 2014/713 E. - 2017/459 K.
 Davacı ... vekili, davalı ... vekili, davalı ... vekili, davalı ... vekili, davalı davalı ... .... A.Ş. vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA
 
 …
+
+## Bursa BAM 14. HD 2025/1779 K.
+
+Davacı vekili, müvekkili şirket ile davalı arasında imzalanan gayrimenkul satış sözleşmesi gereği 470.000,00.-TL bedel ödendiğini, ancak sözleşmeden dönülerek, bedelin iadesi için Bursa .... İcra Dairesi'nin ...sayılı dosyasında yapılan takibin kesinleştiğini, yine aynı şahıs tarafından 30.10.2018 tarihli 600.000,00.-TL bedelli çek hakkında Bursa ....
+
+…
+
+Mahkemece dosya üzerinden yapılan yargılama neticesinde...tarih....esas .... karar sayılı ilam ile davacı vekilinin dava dilekçesinde, davalının tüketici olduğunu belirterek taşınmaz satımına ilişkin temel işleminde tüketici işlemi olduğunu ortaya koyduğu gerekçesiyle davanın görev nedeni ile usulden reddi ile dosyanın görevli Bursa Tüketici Mahkemesine gönderilmesine karar verildiği, karara karşı davacı vekilince istinaf kanun yoluna başvurulması üzerine, …
+
+…
+
+Davalı vekili, davacı hakkında müvekkilince Bursa ... İcra Müdürlüğünün ...sayılı dosyasında başlatılan takibin kesinleştiğini, takibin dayanağının 30/10/2018 keşide tarihli ...
+
+…
+
+Bursa .... Asliye Hukuk Mahkemesinin... karar sayılı dosyasında, ... tarafından, ...İnşaat şirketi aleyhine Bursa ... İcra Müdürlüğünün ... esas sayılı dosyası kapsamında yapılan takip ile ilgili, borçlu şirketin adına kayıtlı taşınmazın diğer davalıya devir edilmesi nedeni ile İİK'nın 277 maddesi uyarınca yapılan tasarrufun iptali için açılan dava sonucunda mahkemece, "Davanın kabulü ile, Bursa... İcra Müdürlüğünün ... esas sayılı dosyasındaki alacak ve fer'ileri ile sınırlı olmak üzere dava konusu ... Kat ve Çatı katı, ...no'lu bağımsız bölümün 03/08/2017 tarih .... yevmiye numaralı işlemle davalı ....'a devrine ilişkin tasarrufun iptaline, davacı tarafa Bursa .... İcra Müdürlüğünün ....esas sayılı dosyasındaki alacak ve fer'ileri ile sınırlı olarak davaya konu ...'lu bağımsız bölüm üzerinde cebri icra yetkisi tanınmasına," karar verildiği, karara karşı istinaf kanun yoluna başvurulması üzerine Bursa ....'nin 28/04/2022 tarih ...karar sayılı ilamında icra takibine konu borcun 29/05/2017 tarihli satış sözleşmesinden kaynaklandığının kabul edildiği yine söz konusu karara karşı temyiz yasa yoluna başvurulması üzerine Yargıtay 4.H.D.'nin 2022/9582 E.
+2022/16265 K. sayılı ilamında da "Dava konusu ... parselde kain G Blok 15 nolu düğün salonunun tasarruf tarihindeki gerçek değeri (3.681.324,00-TL) ile davalı 3. kişi ... tarafından ödendiği iddia edilen 502.840 USD (1.769.996,80-TL) arasında misli aşan fark olduğunun anlaşılmasına ve İİK'nın 278/III-2 maddesinde edimler arasındaki aşırı farkın bağışlama hükmünde sayılıp yapılan tasarrufun iptale tabi olmasına, alacağın davacı ile davalı borçlu arasında düzenlenen 29.05.2017 tarihli satım sözleşmesine dayanmasına (dosya içerisinde bir örneği ibraz edilen, davalı borçlu tarafından davacıya verilen 10.07.2017 tarihli çek ilişkisine göre de tasarrufun borçtan sonra doğduğunun anlaşılmasına) ve davanın dayanağı olan icra takip dosyasına davalı borçlunun itiraz etmeyerek takibin kesinleştirilmiş olmasına göre davalı ... vekilinin temyiz itirazlarının reddi ile usul ve yasaya uygun Bölge Adliye Mahkemesi kararının onanmasına, " karar verildiği görülmüştür.
