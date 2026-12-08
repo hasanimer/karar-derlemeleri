@@ -162,6 +162,8 @@ Derlemeleri hazırlayan ve bu depoda yayımlanmasına izin veren Av. Hakan Dimdi
 
 Önerilen atıf biçimi: *Av. Hakan Dimdik, "<derlemenin adı>", X (@hakandimdik), 2026.*
 
+**Lisans.** Yalnız dönüştürme araçları ve betikler (`araclar/`, `*.py`, `*.sh`) [MIT lisanslıdır](LICENSE). Lisans derleme içeriğini (`md/`, `dizin/`, `veri/` ve derlemelerin seçimi, tasnifi, başlıkları, alıntıları) kapsamaz; o içerik üzerindeki haklar derleyene aittir.
+
 ## Yeniden üretme
 
 Özgün PDF'ler depoda tutulmaz (`pdf/` yok sayılır); `indir.tsv` içindeki Drive kimliklerinden yeniden indirilir.
