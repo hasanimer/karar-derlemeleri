@@ -70,9 +70,36 @@ def main():
         if gel != bek:
             hata += 1
             print(f"HATA: {ad}: beklenen {bek!r}, gelen {gel!r}")
+    # kaldirilan.jsonl: geri alınan bağlantılar eklenmez, geçersiz satır reddedilir
+    import json
+    import tempfile
+    import bedesten_bagla as BB
+    with tempfile.TemporaryDirectory() as kok:
+        os.makedirs(os.path.join(kok, "veri", "bedesten", "eslesmeler"))
+        satir = {"match_status": "kesin", "bedesten_document_id": "1145502000",
+                 "bedesten_url": "https://mevzuat.adalet.gov.tr/ictihat/1145502000"}
+        with open(os.path.join(kok, BB.ESLESME_DIZIN, "parti-01.jsonl"), "w", encoding="utf-8") as f:
+            for i in ("a:1", "a:2"):
+                f.write(json.dumps(dict(satir, id=i)) + "\n")
+        kald = os.path.join(kok, BB.KALDIRILAN)
+        with open(kald, "w", encoding="utf-8") as f:
+            f.write(json.dumps({"id": "a:1", "bedesten_document_id": "1145502000", "neden": "bedesten_cift_kunye"}) + "\n")
+        if set(BB.baglantilari_oku(kok)) != {"a:2"}:
+            hata += 1
+            print("HATA: kaldirilan.jsonl kaydı bağlantıyı kaldırmadı")
+        for kotu in ({"id": "a:2", "bedesten_document_id": "999999", "neden": "bedesten_cift_kunye"},
+                     {"id": "a:2", "bedesten_document_id": "1145502000", "neden": "baska"}):
+            with open(kald, "w", encoding="utf-8") as f:
+                f.write(json.dumps(kotu) + "\n")
+            try:
+                BB.baglantilari_oku(kok)
+                hata += 1
+                print(f"HATA: geçersiz kaldırma kaydı kabul edildi: {kotu}")
+            except ValueError:
+                pass
     if hata:
         sys.exit(f"test_bedesten.py: {hata} hata")
-    print(f"test_bedesten.py: {len(DURUMLAR)} denetim geçti")
+    print(f"test_bedesten.py: {len(DURUMLAR)} başlık + 3 kaldırma denetimi geçti")
 
 
 if __name__ == "__main__":

@@ -68,6 +68,38 @@ def baglantilari_oku(kok=KOK):
                     if o["id"] in out and out[o["id"]] != url:
                         raise ValueError(f"{o['id']}: elle doğrulanan ile parti bağlantısı farklı")
                     out[o["id"]] = url
+    # bağlantısı geri alınan kayıtlar (veri/bedesten/kaldirilan.jsonl): partide ya da elle doğrulanmış olsa da eklenmez
+    for o in kaldirilanlari_oku(kok):
+        url = f"https://mevzuat.adalet.gov.tr/ictihat/{o['bedesten_document_id']}"
+        if out.get(o["id"]) not in (None, url):
+            raise ValueError(f"{o['id']}: kaldırılan bağlantı ({url}) eşleşmedeki bağlantıyla farklı: {out[o['id']]}")
+        out.pop(o["id"], None)
+    return out
+
+
+KALDIRILAN = "veri/bedesten/kaldirilan.jsonl"
+KALDIRMA_NEDENLERI = {"bedesten_cift_kunye"}
+
+
+def kaldirilanlari_oku(kok=KOK):
+    """Bağlantısı elle geri alınan kayıtlar. Künye ve alıntı değişmez; yalnız UYAP bağlantı satırı eklenmez."""
+    p = os.path.join(kok, KALDIRILAN)
+    if not os.path.exists(p):
+        return []
+    out, gorulen = [], set()
+    with open(p, encoding="utf-8") as f:
+        for no, line in enumerate(f, 1):
+            if not line.strip():
+                continue
+            o = json.loads(line)
+            if not o.get("id") or not re.fullmatch(r"[0-9]{5,12}", str(o.get("bedesten_document_id") or "")):
+                raise ValueError(f"{p}:{no}: id ve bedesten_document_id gerekli")
+            if o.get("neden") not in KALDIRMA_NEDENLERI:
+                raise ValueError(f"{p}:{no}: bilinmeyen neden {o.get('neden')!r}")
+            if o["id"] in gorulen:
+                raise ValueError(f"{p}:{no}: {o['id']} iki kez")
+            gorulen.add(o["id"])
+            out.append(o)
     return out
 
 
