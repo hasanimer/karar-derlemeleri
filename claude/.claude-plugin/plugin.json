@@ -1,0 +1,9 @@
+{
+  "name": "karar-derlemeleri",
+  "description": "Av. Hakan Dimdik'in emsal karar derlemelerinde konuya veya künyeye göre karar bulur; künyeyi ve alıntıyı kaynaktaki gibi verir, resmî kaynaktan doğrulamaya yönlendirir.",
+  "author": { "name": "Hasan İmer Akın" },
+  "homepage": "https://github.com/hasanimer/karar-derlemeleri",
+  "repository": "https://github.com/hasanimer/karar-derlemeleri",
+  "license": "MIT",
+  "skills": ["./karar-derlemeleri"]
+}

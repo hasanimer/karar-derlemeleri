@@ -1,0 +1,13 @@
+{
+  "name": "karar-derlemeleri",
+  "owner": { "name": "Hasan İmer Akın" },
+  "description": "Av. Hakan Dimdik'in emsal karar derlemeleri için Claude becerisi.",
+  "plugins": [
+    {
+      "name": "karar-derlemeleri",
+      "source": "./claude",
+      "description": "Av. Hakan Dimdik'in emsal karar derlemelerinde konuya veya künyeye göre karar bulur; künyeyi ve alıntıyı kaynaktaki gibi verir, resmî kaynaktan doğrulamaya yönlendirir.",
+      "category": "legal"
+    }
+  ]
+}

@@ -10,6 +10,16 @@ Bu klasördeki **karar-derlemeleri** becerisi, Claude'a bu arşivde nasıl arama
 
 Skills bölümü görünmüyorsa **Ayarlar → Capabilities** altında dosya oluşturma ve kod çalıştırma (Code execution and file creation) seçeneğini açın. Skill yükleme ücretli planlarda (Pro, Max, Team, Enterprise) vardır. Ayrıntılar: [Claude'da skill kullanımı](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
 
+## Claude Code ve kuruluş plugin'i olarak (depodan güncellenir)
+
+Bu depo aynı zamanda bir Claude plugin marketplace'idir (`.claude-plugin/marketplace.json`, plugin kökü `claude/`). Buradan kurulan beceri, depo güncellendikçe güncellenir; ZIP'i yeniden yüklemek gerekmez.
+
+```
+/plugin install karar-derlemeleri --marketplace hasanimer/karar-derlemeleri
+```
+
+Güncellemek için: `/plugin marketplace update karar-derlemeleri`. Claude kuruluş yönetiminde plugin kaynağı olarak GitHub deposu `hasanimer/karar-derlemeleri` gösterilebilir.
+
 ## Kullanım
 
 Yeni bir sohbette sorunuzu düz Türkçe yazın. Örnek:
@@ -21,7 +31,7 @@ Claude künyeyi derlemede yazdığı gibi, alıntıyı kelimesi kelimesine ve de
 ## Dosyalar
 
 - `karar-derlemeleri.zip`: claude.ai'ye yüklenecek dosya (içinde yalnız `karar-derlemeleri/SKILL.md`).
-- `karar-derlemeleri/SKILL.md`: aynı becerinin okunabilir kaynağı. Değiştirirseniz ZIP'i yeniden oluşturun: `karar-derlemeleri/` klasörü ZIP'in kökünde olmalı, açıklama (description) en çok 200 karakter.
+- `karar-derlemeleri/SKILL.md`: aynı becerinin okunabilir kaynağı; plugin de bu dosyayı kullanır (`.claude-plugin/plugin.json`). Değiştirirseniz ZIP'i yeniden oluşturun: `karar-derlemeleri/` klasörü ZIP'in kökünde olmalı, açıklama (description) en çok 200 karakter.
 
 Codex ve benzeri araçlar için becerinin özgün sürümü `.agents/skills/karar-derlemeleri/SKILL.md` dosyasındadır.
 
