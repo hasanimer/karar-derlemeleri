@@ -9,7 +9,7 @@ karar_sayisi: 3194
 dosya_sayisi: 162
 kaynak_pdf: "https://drive.google.com/file/d/1uF9GuBm87kx4m_0ps3oTAj81Aw2LTjO2/view"
 paylasim: "https://x.com/hakandimdik/status/2126577092976615860"
-surum_tarihi: "2026-11-30"
+surum_tarihi: "2026-12-10"
 dogrulama: "kabul edilebilir"
 durum: "guncel"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."

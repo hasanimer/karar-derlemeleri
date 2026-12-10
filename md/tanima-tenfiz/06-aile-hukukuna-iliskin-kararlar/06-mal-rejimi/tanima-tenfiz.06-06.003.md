@@ -72,7 +72,7 @@ Tanıma kararının verilmesinde mahkeme öncelikle Milletlerarası Özel Hukuk 
 
 Davacı vekili, tarafların 2010 yılında boşandıklarını, davacının mal paylaşımı için İngiltere ... Mahkemesi'ne başvurarak dava açtığını, Mahkemenin davacının talebini haklı görerek kabul ettiğini, Ekli Mahkeme kararında belirtildiği üzere davalı koca .... iki adet taşınmazını davacıya devretmesine karar verildiğini, kararın kesinleştiğini, alacağın tahsili ve infaz edilmesi için mal rejiminin tasfiyesine ilişkin yabancı mahkeme kararının tenfizine ve diğer davalı .... tarafından muvazaalı şekilde davaya konu taşınmazlar üzerine konulan haczin kaldırılmasına karar verilmesini istemiştir.
 
-Davalı vekili ve davalı Mustafa vekili davanın reddine karar verilmesini savunmuşlardır..
+Davalı vekili ve davalı ... vekili davanın reddine karar verilmesini savunmuşlardır..
 
 …
 
@@ -156,7 +156,7 @@ Yukarıda açıklanan nedenlerle, davalı vekilinin usul ve yasaya uygun olamaya
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/98709800)
 
-Davacı vekili, dava dilekçesinde vekil edeni ile davalının yurtdışında boşandıklarını, yabancı mahkeme boşanma kararını Türkiye'de tanındığını ve tenfiz edildiğini, taraflar Hollanda da çalışmakta iken çalışmaları sonucu biriktirdikleri para ile Hollanda'da bir ev aldıklarını, eşinin ısrarı üzerine, Hollanda'daki bu evi kardeşi Ahmet'e satarak Karaman'da bir ev almaya karar verdiklerini, kardeşine satılan evin bedeli olan 125.000 Florin'i ( yaklaşık 35.000 Euro)'yu eşine vererek Karaman'daki evi aldıklarını, aynı ev için ayrıca bir miktar daha para gönderdiğini, Hollanda'daki işlerinin yoğun olması nedeniyle vekil edeninin Karaman'a gitmediğini, evin eşi Fatma adına alındığını, daha sonra davalı tarafından art niyetli ve muvazaalı bir şekilde bu evin diğer davalı M..
+Davacı vekili, dava dilekçesinde vekil edeni ile davalının yurtdışında boşandıklarını, yabancı mahkeme boşanma kararını Türkiye'de tanındığını ve tenfiz edildiğini, taraflar Hollanda da çalışmakta iken çalışmaları sonucu biriktirdikleri para ile Hollanda'da bir ev aldıklarını, eşinin ısrarı üzerine, Hollanda'daki bu evi kardeşi ...'e satarak Karaman'da bir ev almaya karar verdiklerini, kardeşine satılan evin bedeli olan 125.000 Florin'i ( yaklaşık 35.000 Euro)'yu eşine vererek Karaman'daki evi aldıklarını, aynı ev için ayrıca bir miktar daha para gönderdiğini, Hollanda'daki işlerinin yoğun olması nedeniyle vekil edeninin Karaman'a gitmediğini, evin eşi ... adına alındığını, daha sonra davalı tarafından art niyetli ve muvazaalı bir şekilde bu evin diğer davalı M..
 
 …
 
@@ -220,9 +220,9 @@ yer alan 10 yıllık zamanaşımı süresinin uygulanacağının öngörüldüğ
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/98539600)
 
-Davacı Aysel vekili, tarafların 2007 yılında boşandıklarını, davacının İsviçre Sigortada biriken alacakları için İsviçre 1. Bölge Kanton Mahkemesi'ne başvurarak alacak davası açtığını, Mahkemenin davacının talebini haklı görerek kabul ettiğini, Ekli Will 1. Bölge Mahkemesi kararında davalının davacıya 19.487,60 İsviçre Frankı ödemesine karar verildiğini, kararın kesinleştiğini, alacağın tahsili ve infaz edilmesi için tenfiz edilmesi gerektiğini açıklayarak alacağının tahsiline dair yabancı mahkeme kararının tenfizine karar verilmesini istemiştir.
+Davacı ... vekili, tarafların 2007 yılında boşandıklarını, davacının İsviçre Sigortada biriken alacakları için İsviçre 1. Bölge Kanton Mahkemesi'ne başvurarak alacak davası açtığını, Mahkemenin davacının talebini haklı görerek kabul ettiğini, Ekli Will 1. Bölge Mahkemesi kararında davalının davacıya 19.487,60 İsviçre Frankı ödemesine karar verildiğini, kararın kesinleştiğini, alacağın tahsili ve infaz edilmesi için tenfiz edilmesi gerektiğini açıklayarak alacağının tahsiline dair yabancı mahkeme kararının tenfizine karar verilmesini istemiştir.
 
-Davalı Yılmaz vekili, tenfizi istenen hükme ilişkin yargılamayı yapan mahkemeye kendilerinin yargılama yetkisini tanımadıklarına ilişkin dilekçeyi Perşembe Adliyesi aracılığıyla 26.08.2008 tarihinde gönderdiklerini, bu nedenle İsviçre Mahkemesi'nden dosyanın istenmesi gerektiğini, davanın "kanunlar ihtilafı" çerçevesinde çözümlenebileceğini, tarafların Türkiye'de boşandıklarını ve kararın kesinleştiğini, ayrıca davacı tarafın mal paylaşımına dayalı olarak açtığı davanın tarafların sulhü ile sonuçlandığını, bizzat bu davada davacı vekili olan avukatın imzası bulunan yazılı anlaşmalar yapıldığını, davacının davalıdan herhangi bir alacağının bulunmadığının kendilerine yazılı olarak bildirildiğini açıklayarak davanın reddini savunmuştur …
+Davalı ... vekili, tenfizi istenen hükme ilişkin yargılamayı yapan mahkemeye kendilerinin yargılama yetkisini tanımadıklarına ilişkin dilekçeyi Perşembe Adliyesi aracılığıyla 26.08.2008 tarihinde gönderdiklerini, bu nedenle İsviçre Mahkemesi'nden dosyanın istenmesi gerektiğini, davanın "kanunlar ihtilafı" çerçevesinde çözümlenebileceğini, tarafların Türkiye'de boşandıklarını ve kararın kesinleştiğini, ayrıca davacı tarafın mal paylaşımına dayalı olarak açtığı davanın tarafların sulhü ile sonuçlandığını, bizzat bu davada davacı vekili olan avukatın imzası bulunan yazılı anlaşmalar yapıldığını, davacının davalıdan herhangi bir alacağının bulunmadığının kendilerine yazılı olarak bildirildiğini açıklayarak davanın reddini savunmuştur …
 
 …
 

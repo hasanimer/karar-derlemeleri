@@ -9,7 +9,7 @@ karar_sayisi: 6019
 dosya_sayisi: 484
 kaynak_pdf: "https://drive.google.com/file/d/1bO5gEhz4g4eoKPJhZbGExzr8LiAZCT42/view"
 paylasim: "https://x.com/hakandimdik/status/2127035942120849886"
-surum_tarihi: "2026-11-30"
+surum_tarihi: "2026-12-10"
 dogrulama: "tam eşleşme"
 durum: "guncel"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."

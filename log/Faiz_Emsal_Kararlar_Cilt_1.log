@@ -1,0 +1,50 @@
+Dosya        : Faiz_Emsal_Kararlar_Cilt_1.pdf
+Sayfa        : 1772 (incelenen: 3–1772) | Üretici: LibreOffice 24.2 | Başlık: Faize İlişkin Emsal Kararlar – Cilt I
+Metin        : sayfa başına ortanca 2836 karakter; yalnız görselden oluşan sayfa: 0/1770
+Yer imi      : 10 (ilki s. 3: §1. FAİZ TÜRLERİ: KANUNİ FAİZLER VE AKDİ FAİZ)
+İçindekiler  : bulunamadı
+Üst/altbilgi (atılacak): 'Sayfa # / #'×1770
+Gövde stili  : 11.5
+Başlık adayları (stil → düzey | satır sayısı | ilk örnek):
+      16b → 1 [yer imi] |      1 | s.3: §1. FAİZ TÜRLERİ: KANUNİ FAİZLER VE AKDİ FAİZ
+      13b → 2 [yer imi] |     11 | s.3: I. FAİZİN HUKUKİ NİTELİĞİ VE FER'İLİĞİ
+    11.5b → 3 |   3072 | s.3: Yargıtay İBK 22.03.2002 tarihli, 2000/2 E., 2002/1 K.:
+Paragraf     : satır sonu boşluk %77, sağ kenara dayanan %78 → kip: space
+Örneklem (15 sayfa): 0 görsel, 0 tablo
+Uyarılar     : yok
+Sonuç        : UYGUN
+=== convert (start-page 3 )
+Yazıldı      : ara/Faiz_Emsal_Kararlar_Cilt_1/Faiz_Emsal_Kararlar_Cilt_1.md (5.6 MB)
+Sayfa aralığı: 3–1772
+Başlıklar    : h1: 1, h2: 9, h3: 3072 | paragraf: 15217 | liste maddesi: 0 | aralıktaki yer imi: 10
+Başlık eşlemi: {'16b': 1, '13b': 2, '11.5b': 3} | paragraf kipi: space
+Atılan satır : üst/altbilgi 1770, --drop 0, içindekiler 0, döndürülmüş 0
+  üst/altbilgi: 'Sayfa # / #'×1770
+Not          : dosya 2 MB'ı aşıyor; --split-level ile bölümlere ayırmayı düşün
+=== verify
+Karşılaştırma motoru: pdftotext -raw | sayfa 3–1772
+Karakter (boşluksuz) : PDF 4461356 | MD 4461356
+Bilerek atılan, karşılaştırma dışı: üst/altbilgi 1770 satır / 23679 karakter
+  üst/altbilgi: 'Sayfa # / #'×1770
+PDF'te olup MD'de olmayan : 0 yer, 0 karakter
+MD'de olup PDF'te olmayan : 0 yer, 0 karakter
+Tek karakter farkı        : 0
+Sonuç: TAM EŞLEŞME — fark oranı %0.0000
+Not: bu denetim metnin eksiksizliğini ölçer; paragraf sınırlarını, başlık düzeylerini, sözcük arası boşlukları ve bilerek atılan satırların doğru seçilip seçilmediğini ölçmez.
+=== exit 0
+=== yapi satirlar
+# ek/<ad>.satirlar.tsv ile sınıflandırmadan önce değiştirilen kaynak satırları
+# satır	kaynakta	yerine
+(yok)
+=== yapi basliklar
+# kural 0 (ek/<ad>.basliklar.tsv), 6 (rakamsız BÜYÜK HARF -> KONU) ve 7 (hiçbir kalıba uymayan) kararları
+# satır	düzey	sınıf	kural	metin
+(yok)
+=== yapi
+kod: faiz-c1
+KONU: 10  KUNYE: 3072  ALT: 0  GOVDE: 0
+metinsiz künye: 0  konu notu: 0  tekrar (tekrar_sira > 0): 22
+dosya: 146  bayt: 5927680  en büyük dosya: 48146
+tür: bam=765  danistay=128  yargitay=2179
+bayrak: (yok)
+KVKK maskesi (ek/maske.tsv): 62 değişiklik, 43 kayıt

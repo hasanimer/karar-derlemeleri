@@ -156,7 +156,7 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1060865500)
 
-Davalı- karşı davacı kadın vekili cevap ve karşı dava dilekçesinde özetle; erkeğin yurt dışında yaşarken kendi başına Türkiye'ye döndüğünü, bu süreçte birlik görevlerini yerine getirmediğini, sadakate aykırı davrandığını, başınızın çaresine bakın dediğini belirterek evlilik birliğinin temelinden sarsılması sebebiyle tarafların boşanmalarına, ortak çocuk Esra’nın velâyetinin kendisine verilmesine, ortak çocuklar yararına ayrı ayrı aylık 1.000,00 Euro tedbir ve iştirak nafakasına, kendisi için yasal faiziyle birlikte 1.000.000,00 TL maddî ve 1.000.000,00 TL manevî tazminata karar verilmesini talep ve dava etmiştir.
+Davalı- karşı davacı kadın vekili cevap ve karşı dava dilekçesinde özetle; erkeğin yurt dışında yaşarken kendi başına Türkiye'ye döndüğünü, bu süreçte birlik görevlerini yerine getirmediğini, sadakate aykırı davrandığını, başınızın çaresine bakın dediğini belirterek evlilik birliğinin temelinden sarsılması sebebiyle tarafların boşanmalarına, ortak çocuk ...’nın velâyetinin kendisine verilmesine, ortak çocuklar yararına ayrı ayrı aylık 1.000,00 Euro tedbir ve iştirak nafakasına, kendisi için yasal faiziyle birlikte 1.000.000,00 TL maddî ve 1.000.000,00 TL manevî tazminata karar verilmesini talep ve dava etmiştir.
 
 …
 

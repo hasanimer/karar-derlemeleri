@@ -9,7 +9,7 @@ karar_sayisi: 22
 dosya_sayisi: 9
 kaynak_pdf: "https://drive.google.com/file/d/11qXFVBAeykRHDVaQV-m0imZOUaLJ08Es/view"
 paylasim: "https://x.com/hakandimdik/status/2121496753039966621"
-surum_tarihi: "2026-11-30"
+surum_tarihi: "2026-12-10"
 dogrulama: "tam eşleşme"
 durum: "guncel"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."

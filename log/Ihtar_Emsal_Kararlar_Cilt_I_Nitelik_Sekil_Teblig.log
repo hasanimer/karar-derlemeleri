@@ -1,0 +1,49 @@
+Dosya        : Ihtar_Emsal_Kararlar_Cilt_I_Nitelik_Sekil_Teblig.pdf
+Sayfa        : 576 (incelenen: 3–576) | Üretici: LibreOffice 24.2 | Başlık: İhtar ve İhtarnameye İlişkin Emsal Kararlar – Cilt I
+Metin        : sayfa başına ortanca 2932 karakter; yalnız görselden oluşan sayfa: 0/574
+Yer imi      : 7 (ilki s. 3: §1. İHTARIN HUKUKİ NİTELİĞİ, ŞEKLİ VE TEBLİĞİ)
+İçindekiler  : bulunamadı
+Üst/altbilgi (atılacak): 'Sayfa # / #'×574
+Gövde stili  : 11.5
+Başlık adayları (stil → düzey | satır sayısı | ilk örnek):
+      16b → 1 [yer imi] |      1 | s.3: §1. İHTARIN HUKUKİ NİTELİĞİ, ŞEKLİ VE TEBLİĞİ
+      13b → 2 [yer imi] |      9 | s.3: I. İHTARIN HUKUKİ NİTELİĞİ: VARMASI GEREKLİ İRADE
+    11.5b → 3 |    967 | s.3: Yargıtay HGK 2023/134 K.:
+Paragraf     : satır sonu boşluk %80, sağ kenara dayanan %80 → kip: space
+Örneklem (15 sayfa): 0 görsel, 0 tablo
+Uyarılar     : yok
+Sonuç        : UYGUN
+=== convert (start-page 3 )
+Yazıldı      : ara/Ihtar_Emsal_Kararlar_Cilt_I_Nitelik_Sekil_Teblig/Ihtar_Emsal_Kararlar_Cilt_I_Nitelik_Sekil_Teblig.md (1.9 MB)
+Sayfa aralığı: 3–576
+Başlıklar    : h1: 1, h2: 6, h3: 967 | paragraf: 4420 | liste maddesi: 0 | aralıktaki yer imi: 7
+Başlık eşlemi: {'16b': 1, '13b': 2, '11.5b': 3} | paragraf kipi: space
+Atılan satır : üst/altbilgi 574, --drop 0, içindekiler 0, döndürülmüş 0
+  üst/altbilgi: 'Sayfa # / #'×574
+=== verify
+Karşılaştırma motoru: pdftotext -raw | sayfa 3–576
+Karakter (boşluksuz) : PDF 1491708 | MD 1491708
+Bilerek atılan, karşılaştırma dışı: üst/altbilgi 574 satır / 6784 karakter
+  üst/altbilgi: 'Sayfa # / #'×574
+PDF'te olup MD'de olmayan : 0 yer, 0 karakter
+MD'de olup PDF'te olmayan : 0 yer, 0 karakter
+Tek karakter farkı        : 0
+Sonuç: TAM EŞLEŞME — fark oranı %0.0000
+Not: bu denetim metnin eksiksizliğini ölçer; paragraf sınırlarını, başlık düzeylerini, sözcük arası boşlukları ve bilerek atılan satırların doğru seçilip seçilmediğini ölçmez.
+=== exit 0
+=== yapi satirlar
+# ek/<ad>.satirlar.tsv ile sınıflandırmadan önce değiştirilen kaynak satırları
+# satır	kaynakta	yerine
+(yok)
+=== yapi basliklar
+# kural 0 (ek/<ad>.basliklar.tsv), 6 (rakamsız BÜYÜK HARF -> KONU) ve 7 (hiçbir kalıba uymayan) kararları
+# satır	düzey	sınıf	kural	metin
+(yok)
+=== yapi
+kod: ihtar-c1
+KONU: 7  KUNYE: 967  ALT: 0  GOVDE: 0
+metinsiz künye: 0  konu notu: 0  tekrar (tekrar_sira > 0): 31
+dosya: 50  bayt: 1977176  en büyük dosya: 45771
+tür: bam=326  yargitay=641
+bayrak: (yok)
+KVKK maskesi (ek/maske.tsv): 30 değişiklik, 23 kayıt

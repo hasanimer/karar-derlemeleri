@@ -197,7 +197,7 @@ SONUÇ: Temyiz edilen hükmün yukarıda gösterilen sebeple BOZULMASINA …
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/98709800)
 
-Davacı vekili, dava dilekçesinde vekil edeni ile davalının yurtdışında boşandıklarını, yabancı mahkeme boşanma kararını Türkiye'de tanındığını ve tenfiz edildiğini, taraflar Hollanda da çalışmakta iken çalışmaları sonucu biriktirdikleri para ile Hollanda'da bir ev aldıklarını, eşinin ısrarı üzerine, Hollanda'daki bu evi kardeşi Ahmet'e satarak Karaman'da bir ev almaya karar verdiklerini, kardeşine satılan evin bedeli olan 125.000 Florin'i ( yaklaşık 35.000 Euro)'yu eşine vererek Karaman'daki evi aldıklarını, aynı ev için ayrıca bir miktar daha para gönderdiğini, Hollanda'daki işlerinin yoğun olması nedeniyle vekil edeninin Karaman'a gitmediğini, evin eşi Fatma adına alındığını, daha sonra davalı tarafından art niyetli ve muvazaalı bir şekilde bu evin diğer davalı M..
+Davacı vekili, dava dilekçesinde vekil edeni ile davalının yurtdışında boşandıklarını, yabancı mahkeme boşanma kararını Türkiye'de tanındığını ve tenfiz edildiğini, taraflar Hollanda da çalışmakta iken çalışmaları sonucu biriktirdikleri para ile Hollanda'da bir ev aldıklarını, eşinin ısrarı üzerine, Hollanda'daki bu evi kardeşi ...'e satarak Karaman'da bir ev almaya karar verdiklerini, kardeşine satılan evin bedeli olan 125.000 Florin'i ( yaklaşık 35.000 Euro)'yu eşine vererek Karaman'daki evi aldıklarını, aynı ev için ayrıca bir miktar daha para gönderdiğini, Hollanda'daki işlerinin yoğun olması nedeniyle vekil edeninin Karaman'a gitmediğini, evin eşi ... adına alındığını, daha sonra davalı tarafından art niyetli ve muvazaalı bir şekilde bu evin diğer davalı M..
 
 …
 

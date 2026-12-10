@@ -9,7 +9,7 @@ karar_sayisi: 6536
 dosya_sayisi: 476
 kaynak_pdf: "https://drive.google.com/file/d/10GP9NTdKF6QKnFl1o1VBSQwsADBhtday/view"
 paylasim: "https://x.com/hakandimdik/status/2126326712367829160"
-surum_tarihi: "2026-11-30"
+surum_tarihi: "2026-12-10"
 dogrulama: "tam eşleşme"
 durum: "guncel"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."

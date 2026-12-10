@@ -1,5 +1,5 @@
 # Karar Derlemeleri: derleme ve konu dizini
-Derleyen: Av. Hakan Dimdik (x.com/hakandimdik). 44 derleme · 106.188 sayfa · 190.047 karar alıntısı · 10.363 dosya.
+Derleyen: Av. Hakan Dimdik (x.com/hakandimdik). 75 derleme · 136.723 sayfa · 233.108 karar alıntısı · 13.169 dosya.
 Metinler derleyenin seçtiği alıntılardır, kararın tamamı değildir; künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce resmî kaynaktan doğrulayın. Kılavuz: [AGENTS.md](../AGENTS.md).
 
 ## Borçlar ve sözleşmeler
@@ -39,6 +39,16 @@ Metinler derleyenin seçtiği alıntılardır, kararın tamamı değildir; küny
 - 09 §9. DAVA ŞARTI ARABULUCULUK — 85 karar
 - 10 §10. KİRA İLE İLGİLİ İCRA TAKİPLERİ — 1.299 karar
 - 11 §11. USUL — 2.574 karar
+
+### Kira Tespit Davasında Karşı Vekâlet Ücretine İlişkin Emsal Kararlar — [md/kira-tespit-vekalet/](../md/kira-tespit-vekalet/00-icindekiler.md)
+324 s. · 456 karar · 35 dosya · 1,1 MB · sürüm: V2
+- 01 §1. KİRA TESPİT DAVASINDA VEKÂLET ÜCRETİNİN HESAPLANMASI — 26 karar
+- 02 §2. KISMEN KABULDE KARŞI VEKÂLET ÜCRETİ — 27 karar
+- 03 §3. HAKKANİYET İNDİRİMİ NEDENİYLE KARŞI VEKÂLET ÜCRETİNE HÜKMEDİLEMEYECEĞİ — 2 karar
+- 04 §4. İNDİRİMİN TAKDİRİ OLMASI VE DAVACININ BUNU BİLEBİLECEK DURUMDA OLMAMASI NEDENİYLE KARŞI VEKÂLET ÜCRETİNE HÜKMEDİLEMEYECEĞİ — 4 karar
+- 05 §5. HÂKİME TAKDİR HAKKI TANIYAN DİĞER HUKUK DALLARINDA İNDİRİM NEDENİYLE KARŞI VEKÂLET ÜCRETİNE HÜKMEDİLEMEYECEĞİ — 355 karar
+- 06 §6. DAVANIN REDDİ VE VEKÂLET ÜCRETİ — 1 karar
+- 07 §7. YARGILAMA GİDERLERİ VE HARÇ — 41 karar
 
 ### Adi Ortaklığa İlişkin Emsal Kararlar — [md/adi-ortaklik/](../md/adi-ortaklik/00-icindekiler.md)
 1.490 s. · 2.421 karar · 165 dosya · 6,0 MB · sürüm: –
@@ -95,6 +105,71 @@ Metinler derleyenin seçtiği alıntılardır, kararın tamamı değildir; küny
 - 03 §3. SATICININ BORÇLARI VE MALLARIN SÖZLEŞMEYE UYGUNLUĞU — 7 karar
 - 04 §4. SÖZLEŞMEYE AYKIRILIĞIN SONUÇLARI — 3 karar
 - 05 §5. CISG UYUŞMAZLIKLARINDA TAHKİM — 2 karar
+
+### Taşınır Satış Sözleşmesine İlişkin Emsal Kararlar — [md/tasinir-satis/](../md/tasinir-satis/00-icindekiler.md)
+3.152 s. · 3.260 karar · 330 dosya · 12,0 MB · sürüm: –
+- 01 §1. SATIŞ SÖZLEŞMESİNİN GENEL HÜKÜMLERİ — 191 karar
+- 02 §2. ZAPTTAN SORUMLULUK — 51 karar
+- 03 §3. AYIPTAN SORUMLULUK — 772 karar
+- 04 §4. MOTORLU ARAÇ SATIŞI — 388 karar
+- 05 §5. GEMİ, YAT, TEKNE VE HAVA ARACI SATIŞI — 46 karar
+- 06 §6. MAKİNE SATIŞI — 193 karar
+- 07 §7. DİĞER TAŞINIR SATIŞLARI — 417 karar
+- 08 §8. SATIŞIN ÖZEL TÜRLERİ — 118 karar
+- 09 §9. SATIŞ SÖZLEŞMESİNDEN DÖNME — 95 karar
+- 10 §10. TACİRLER ARASI SATIŞ — 281 karar
+- 11 §11. SÜREKLİ SATIŞ VE ÇERÇEVE SÖZLEŞMELER — 110 karar
+- 12 §12. SATIŞ SÖZLEŞMESİ HAZIRLANIRKEN DİKKAT EDİLMESİ GEREKEN HUSUSLAR — 277 karar
+- 13 §13. YARGILAMA — 321 karar
+
+### Eser Sözleşmesine İlişkin Emsal Kararlar — [md/eser/](../md/eser/00-icindekiler.md)
+4.257 s. · 4.947 karar · 429 dosya · 16,0 MB · sürüm: –
+- 01 §1. ESER SÖZLEŞMESİNİN GENEL HÜKÜMLERİ — 223 karar
+- 02 §2. ESER SÖZLEŞMESİNİ SATIŞ SÖZLEŞMESİNDEN AYIRMA — 164 karar
+- 03 §3. YÜKLENİCİNİN BORÇLARI — 347 karar
+- 04 §4. YÜKLENİCİNİN AYIPTAN SORUMLULUĞU — 744 karar
+- 05 §5. İŞ SAHİBİNİN BORÇLARI — 672 karar
+- 06 §6. HASAR — 2 karar
+- 07 §7. SÖZLEŞMENİN SONA ERMESİ — 234 karar
+- 08 §8. İNŞAAT ESER SÖZLEŞMELERİ — 289 karar
+- 09 §9. ÖZEL ESER SÖZLEŞMESİ TÜRLERİ — 503 karar
+- 10 §10. İKİ TACİR ARASINDA SÜREKLİ ESER SÖZLEŞMESİ VE ÇERÇEVE SÖZLEŞME — 184 karar
+- 11 §11. ALT YÜKLENİCİ VE ÜÇÜNCÜ KİŞİLER — 267 karar
+- 12 §12. KAMU İHALE SÖZLEŞMELERİ (4735 SAYILI KANUN) — 165 karar
+- 13 §13. SÖZLEŞME HAZIRLANIRKEN DİKKAT EDİLMESİ GEREKEN HUSUSLAR — 837 karar
+- 14 §14. YARGILAMA — 316 karar
+
+### Müspet ve Menfi Zarara İlişkin Emsal Kararlar — [md/muspet-menfi-zarar/](../md/muspet-menfi-zarar/00-icindekiler.md)
+811 s. · 1.175 karar · 78 dosya · 2,8 MB · sürüm: –
+- 01 §1. MÜSPET VE MENFİ ZARAR KAVRAMLARI VE FARKI — 237 karar
+- 02 §2. SEÇİMLİK HAKLAR VE SÖZLEŞMENİN AYAKTA OLMASI — 221 karar
+- 03 §3. KAÇIRILAN FIRSAT — 102 karar
+- 04 §4. ZARARIN HESAPLANMASI — 339 karar
+- 05 §5. SÖZLEŞME TÜRLERİNE GÖRE MÜSPET VE MENFİ ZARAR — 262 karar
+- 06 §6. USUL — 14 karar
+
+### Faiz (14 cilt)
+- [Cilt 1](../md/faiz-c1/00-icindekiler.md) §1. FAİZ TÜRLERİ: KANUNİ FAİZLER VE AKDİ FAİZ — 1.772 s. · 3.072 karar · 146 dosya · 5,9 MB · 9 alt başlık
+- [Cilt 2](../md/faiz-c2/00-icindekiler.md) §2. FAİZ TÜRLERİ: BİLEŞİK FAİZ, YABANCI PARA, KAMU ALACAKLARI, KREDİ KARTI VE DEĞİŞKEN FAİZ — 1.109 s. · 2.096 karar · 91 dosya · 3,7 MB · 5 alt başlık
+- [Cilt 3](../md/faiz-c3/00-icindekiler.md) §3. FAİZE İLİŞKİN GENEL HÜKÜMLER — 1.255 s. · 2.099 karar · 102 dosya · 4,1 MB · 10 alt başlık
+- [Cilt 4](../md/faiz-c4/00-icindekiler.md) §4. BORÇLAR HUKUKUNDA FAİZ — 768 s. · 1.239 karar · 66 dosya · 2,6 MB · 9 alt başlık
+- [Cilt 5](../md/faiz-c5/00-icindekiler.md) §5. TÜKETİCİ HUKUKUNDA FAİZ — 129 s. · 182 karar · 12 dosya · 0,4 MB · 4 alt başlık
+- [Cilt 6](../md/faiz-c6/00-icindekiler.md) §6. TİCARET HUKUKUNDA FAİZ — 767 s. · 1.129 karar · 67 dosya · 2,6 MB · 7 alt başlık
+- [Cilt 7](../md/faiz-c7/00-icindekiler.md) §7. İŞ HUKUKU VE SOSYAL GÜVENLİK HUKUKUNDA FAİZ — 740 s. · 1.281 karar · 56 dosya · 2,2 MB · 6 alt başlık
+- [Cilt 8](../md/faiz-c8/00-icindekiler.md) §8. AİLE HUKUKUNDA FAİZ — 246 s. · 528 karar · 20 dosya · 0,8 MB · 3 alt başlık
+- [Cilt 9](../md/faiz-c9/00-icindekiler.md) §9. MİRAS HUKUKUNDA FAİZ — 83 s. · 126 karar · 7 dosya · 0,3 MB · 1 alt başlık
+- [Cilt 10](../md/faiz-c10/00-icindekiler.md) §10. TAŞINMAZ HUKUKUNDAN KAYNAKLANAN FAİZLER — 229 s. · 413 karar · 18 dosya · 0,7 MB · 2 alt başlık
+- [Cilt 11](../md/faiz-c11/00-icindekiler.md) §11. KAMU HUKUKUNDA FAİZ — 774 s. · 1.537 karar · 62 dosya · 2,5 MB · 5 alt başlık
+- [Cilt 12](../md/faiz-c12/00-icindekiler.md) §12. İCRA VE İFLAS HUKUKUNDA FAİZ — 767 s. · 1.617 karar · 63 dosya · 2,5 MB · 4 alt başlık
+- [Cilt 13](../md/faiz-c13/00-icindekiler.md) §13. USUL HUKUKUNDA FAİZ — 772 s. · 1.235 karar · 61 dosya · 2,5 MB · 3 alt başlık
+- [Cilt 14](../md/faiz-c14/00-icindekiler.md) §14. MİLLETLERARASI HUKUK VE TAHKİMDE FAİZ — 268 s. · 374 karar · 51 dosya · 0,9 MB · 4 alt başlık
+
+### İhtar (5 cilt)
+- [Cilt I](../md/ihtar-c1/00-icindekiler.md) §1. İHTARIN HUKUKİ NİTELİĞİ, ŞEKLİ VE TEBLİĞİ — 576 s. · 967 karar · 50 dosya · 2,0 MB · 6 alt başlık
+- [Cilt II](../md/ihtar-c2/00-icindekiler.md) §2. İHTAR VE TEMERRÜT — 740 s. · 1.200 karar · 63 dosya · 2,5 MB · 10 alt başlık
+- [Cilt III](../md/ihtar-c3/00-icindekiler.md) §3. İHTARA YANIT VERMEMENİN SONUÇLARI; §4. KİRA HUKUKUNDA İHTAR; §5. İŞ HUKUKUNDA İHTAR — 417 s. · 664 karar · 38 dosya · 1,4 MB · 11 alt başlık
+- [Cilt IV](../md/ihtar-c4/00-icindekiler.md) §6. ÖTEKİ ÖZEL İHTAR VE İHBARLAR — 1.107 s. · 1.681 karar · 97 dosya · 3,9 MB · 5 alt başlık
+- [Cilt V](../md/ihtar-c5/00-icindekiler.md) §7. ARABULUCULUK VE İHTAR; §8. USUL — 455 s. · 679 karar · 40 dosya · 1,6 MB · 5 alt başlık
 
 ## Taşınmaz ve eşya hukuku
 
@@ -221,7 +296,7 @@ Metinler derleyenin seçtiği alıntılardır, kararın tamamı değildir; küny
 ## İmar hukuku
 
 ### İmar Planı İptal Davalarına İlişkin Emsal Kararlar — [md/imar-plani/](../md/imar-plani/00-icindekiler.md)
-5.172 s. · 6.019 karar · 484 dosya · 18,0 MB · sürüm: –
+5.172 s. · 6.019 karar · 484 dosya · 18,4 MB · sürüm: –
 - 01 §1. GENEL İLKELER — 106 karar
 - 02 §2. KAMU YARARI, ŞEHİRCİLİK İLKELERİ VE PLANLAMA ESASLARI — 865 karar
 - 03 §3. ÇEVRE DÜZENİ PLANI — 512 karar
@@ -239,7 +314,7 @@ Metinler derleyenin seçtiği alıntılardır, kararın tamamı değildir; küny
 - 15 §15. ANAYASA MAHKEMESİ — 60 karar
 
 ### İmar Para Cezası ve Yıkıma İlişkin Emsal Kararlar — [md/imar-para-cezasi/](../md/imar-para-cezasi/00-icindekiler.md)
-3.060 s. · 4.198 karar · 303 dosya · 10,6 MB · sürüm: –
+3.060 s. · 4.198 karar · 303 dosya · 10,9 MB · sürüm: –
 - 01 §1. GENEL İLKELER — 466 karar
 - 02 §2. YIKIM (3194 m. 32) — 388 karar
 - 03 §3. İMAR PARA CEZASI (3194 m. 42) — 392 karar
@@ -250,6 +325,13 @@ Metinler derleyenin seçtiği alıntılardır, kararın tamamı değildir; küny
 - 08 §8. İPTAL VE RET SEBEPLERİ — 830 karar
 - 09 §9. ANAYASA MAHKEMESİ — 96 karar
 - 10 §10. CEZA HUKUKU BOYUTU — 958 karar
+
+### İmar İhya (5 cilt)
+- [Cilt I](../md/imar-ihya-c1/00-icindekiler.md) §1. İMAR-İHYANIN TANIMI VE YASAL DAYANAĞI; §2. İMAR-İHYA YOLUYLA KAZANMANIN KOŞULLARI — 335 s. · 450 karar · 29 dosya · 1,1 MB · 6 alt başlık
+- [Cilt II](../md/imar-ihya-c2/00-icindekiler.md) §3. İMAR-İHYA YOLUYLA KAZANILAMAYAN VEYA ÖZEL REJİME TABİ YERLER — 934 s. · 1.244 karar · 84 dosya · 3,3 MB · 7 alt başlık
+- [Cilt III](../md/imar-ihya-c3/00-icindekiler.md) §4. İSPAT VE KEŞİF; §5. İHYA EDİLEN YERİN DEVRİ VE MİRAS; §6. USULE İLİŞKİN MESELELER — 1.047 s. · 1.241 karar · 99 dosya · 3,8 MB · 11 alt başlık
+- [Cilt IV](../md/imar-ihya-c4/00-icindekiler.md) §7. DAVANIN KAYBEDİLME NEDENLERİ; §8. DAVANIN KAZANILMA NEDENLERİ — 323 s. · 578 karar · 34 dosya · 1,0 MB · 16 alt başlık
+- [Cilt V](../md/imar-ihya-c5/00-icindekiler.md) §9. DAVA AÇMADAN ÖNCE DİKKAT EDİLECEK HUSUSLAR; §10. DAVA DİLEKÇESİNİN HAZIRLANMASI — 2.041 s. · 3.008 karar · 185 dosya · 7,3 MB · 12 alt başlık
 
 ## Aile ve miras hukuku
 
@@ -265,17 +347,18 @@ Metinler derleyenin seçtiği alıntılardır, kararın tamamı değildir; küny
 - 08 §8. YABANCI MAHKEME BOŞANMA KARARLARININ TANINMASI VE TENFİZİ — 71 karar
 
 ### Mal Rejiminin Tasfiyesine İlişkin Emsal Kararlar — [md/mal-rejimi/](../md/mal-rejimi/00-icindekiler.md)
-1.345 s. · 3.757 karar · 132 dosya · 5,1 MB · sürüm: –
-- 01 §1. GENEL HÜKÜMLER — 1.113 karar
-- 02 §2. EDİNİLMİŞ MALLAR VE KİŞİSEL MALLAR — 626 karar
-- 03 §3. KATILMA ALACAĞI — 639 karar
-- 04 §4. DEĞER ARTIŞ PAYI — 151 karar
-- 05 §5. KATKI PAYI ALACAĞI — 346 karar
-- 06 §6. DİĞER MAL REJİMLERİ — 28 karar
-- 07 §7. MİRAS HUKUKU İLE İLİŞKİ VE ÖNCELİK — 268 karar
-- 08 §8. USUL — 451 karar
-- 09 §9. ZAMANAŞIMI — 113 karar
-- 10 §10. TANIMA VE TENFİZ — 22 karar
+1.945 s. · 2.570 karar · 183 dosya · 6,8 MB · sürüm: V2
+- 01 §1. GENEL HÜKÜMLER VE MAL REJİMİNİN SONA ERMESİ — 381 karar
+- 02 §2. EDİNİLMİŞ MALLAR VE KİŞİSEL MALLAR — 503 karar
+- 03 §3. KATILMA ALACAĞI — 168 karar
+- 04 §4. DEĞER ARTIŞ PAYI — 93 karar
+- 05 §5. KATKI PAYI ALACAĞI (MAL AYRILIĞI DÖNEMİ) — 125 karar
+- 06 §6. DİĞER MAL REJİMLERİ — 15 karar
+- 07 §7. ŞİRKETLER VE ŞİRKET HİSSELERİ — 543 karar
+- 08 §8. YURT DIŞINDAKİ VARLIKLAR VE YABANCI UNSURLU UYUŞMAZLIKLAR — 205 karar
+- 09 §9. ÖLÜM VE MİRAS İLE İLİŞKİ — 64 karar
+- 10 §10. USUL HÜKÜMLERİ — 433 karar
+- 11 §11. ZAMANAŞIMI — 40 karar
 
 ### Miras Hukukuna İlişkin Emsal Kararlar — [md/miras/](../md/miras/00-icindekiler.md)
 3.253 s. · 7.713 karar · 320 dosya · 11,8 MB · sürüm: V2
@@ -371,7 +454,7 @@ Metinler derleyenin seçtiği alıntılardır, kararın tamamı değildir; küny
 - 11 §11. ARABULUCULUK VE KANUN YOLLARI — 95 karar
 
 ### Kambiyo Senetlerine İlişkin Emsal Kararlar — [md/kambiyo/](../md/kambiyo/00-icindekiler.md)
-4.351 s. · 6.667 karar · 402 dosya · 15,0 MB · sürüm: –
+4.351 s. · 6.667 karar · 402 dosya · 15,4 MB · sürüm: –
 - 01 §1. KAMBİYO SENEDİNİN GENEL HÜKÜMLERİ — 1.312 karar
 - 02 §2. NAMA YAZILI VE EMRE YAZILI SENET — 208 karar
 - 03 §3. CİRO — 559 karar
@@ -444,6 +527,23 @@ Metinler derleyenin seçtiği alıntılardır, kararın tamamı değildir; küny
 - 14 §14. HMK DIŞINDAKİ KANUNLARDA İSPAT — 316 karar
 - 15 §15. ANAYASA MAHKEMESİ — 63 karar
 
+### Yemin Deliline İlişkin Emsal Kararlar — [md/yemin-delili/](../md/yemin-delili/00-icindekiler.md)
+2.293 s. · 3.746 karar · 194 dosya · 7,6 MB · sürüm: –
+- 01 §1. YEMİN DELİLİNİN NİTELİĞİ VE KONUSU — 412 karar
+- 02 §2. HÂKİMİN YEMİN HAKKINI HATIRLATMASI — 2.085 karar
+- 03 §3. USUL — 248 karar
+- 04 §4. YEMİNİN SONUÇLARI — 131 karar
+- 05 §5. DAVA TÜRLERİNE GÖRE YEMİN DELİLİ — 268 karar
+- 06 §6. USULE AYKIRILIK VE BOZMA SEBEPLERİ — 602 karar
+
+### İsticvaba İlişkin Emsal Kararlar — [md/isticvap/](../md/isticvap/00-icindekiler.md)
+648 s. · 1.046 karar · 59 dosya · 2,1 MB · sürüm: –
+- 01 §1. İSTİCVABIN NİTELİĞİ VE ŞARTLARI — 162 karar
+- 02 §2. USUL — 309 karar
+- 03 §3. İSTİCVABIN SONUÇLARI — 175 karar
+- 04 §4. DAVA TÜRLERİNE GÖRE İSTİCVAP — 175 karar
+- 05 §5. USULE AYKIRILIK VE BOZMA SEBEPLERİ — 225 karar
+
 ### Tanıma ve Tenfize İlişkin Emsal Kararlar — [md/tanima-tenfiz/](../md/tanima-tenfiz/00-icindekiler.md)
 1.863 s. · 2.734 karar · 172 dosya · 6,5 MB · sürüm: –
 - 01 §1. GENEL HÜKÜMLER — 377 karar
@@ -468,6 +568,17 @@ Metinler derleyenin seçtiği alıntılardır, kararın tamamı değildir; küny
 - [Cilt 6](../md/arabuluculuk-c6/00-icindekiler.md) PAYLAŞTIRMA VE ORTAKLIĞIN GİDERİLMESİ DAVALARINDA DAVA ŞARTI ARABULUCULUK — 12 s. · 8 karar · 6 dosya · <0,1 MB · 6 alt başlık
 - [Cilt 7](../md/arabuluculuk-c7/00-icindekiler.md) KAT MÜLKİYETİ KANUNUNDAN KAYNAKLANAN UYUŞMAZLIKLARDA DAVA ŞARTI ARABULUCULUK — 6 s. · 4 karar · 4 dosya · <0,1 MB · 4 alt başlık
 - [Cilt 8](../md/arabuluculuk-c8/00-icindekiler.md) KOMŞU HAKKINDAN KAYNAKLANAN UYUŞMAZLIKLARDA DAVA ŞARTI ARABULUCULUK — 6 s. · 7 karar · 3 dosya · <0,1 MB · 3 alt başlık
+
+### İhtiyari Arabuluculuğa İlişkin Emsal Kararlar — [md/ihtiyari-arabuluculuk/](../md/ihtiyari-arabuluculuk/00-icindekiler.md)
+796 s. · 978 karar · 89 dosya · 2,7 MB · sürüm: –
+- 01 §1. İHTİYARİ ARABULUCULUĞUN GENEL ESASLARI — 127 karar
+- 02 §2. ARABULUCULUK SÜRECİ — 135 karar
+- 03 §3. ANLAŞMA BELGESİ VE İCRA EDİLEBİLİRLİK — 119 karar
+- 04 §4. ANLAŞMA BELGESİNİN İPTALİ — 158 karar
+- 05 §5. UYUŞMAZLIK TÜRLERİNE GÖRE İHTİYARİ ARABULUCULUK — 146 karar
+- 06 §6. ÜCRET VE MASRAFLAR — 193 karar
+- 07 §7. DAVA ŞARTI ARABULUCULUKLA KESİŞEN SORUNLAR — 43 karar
+- 08 §8. YARGILAMA — 57 karar
 
 ### Tahkime İlişkin Emsal Kararlar — [md/tahkim/](../md/tahkim/00-icindekiler.md)
 4.882 s. · 6.536 karar · 476 dosya · 17,3 MB · sürüm: V3

@@ -1,0 +1,50 @@
+Dosya        : Faiz_Emsal_Kararlar_Cilt_6.pdf
+Sayfa        : 767 (incelenen: 3–767) | Üretici: LibreOffice 24.2 | Başlık: Faize İlişkin Emsal Kararlar – Cilt VI
+Metin        : sayfa başına ortanca 2921 karakter; yalnız görselden oluşan sayfa: 0/765
+Yer imi      : 8 (ilki s. 3: §6. TİCARET HUKUKUNDA FAİZ)
+İçindekiler  : bulunamadı
+Üst/altbilgi (atılacak): 'Sayfa # / #'×765
+Gövde stili  : 11.5
+Başlık adayları (stil → düzey | satır sayısı | ilk örnek):
+      16b → 1 [yer imi] |      1 | s.3: §6. TİCARET HUKUKUNDA FAİZ
+      13b → 2 [yer imi] |      9 | s.3: I. CARİ HESAPTA FAİZ
+    11.5b → 3 |   1129 | s.3: Yargıtay HGK 2020/809 K.:
+Paragraf     : satır sonu boşluk %78, sağ kenara dayanan %79 → kip: space
+Örneklem (15 sayfa): 0 görsel, 0 tablo
+Uyarılar     : yok
+Sonuç        : UYGUN
+=== convert (start-page 3 )
+Yazıldı      : ara/Faiz_Emsal_Kararlar_Cilt_6/Faiz_Emsal_Kararlar_Cilt_6.md (2.5 MB)
+Sayfa aralığı: 3–767
+Başlıklar    : h1: 1, h2: 7, h3: 1129 | paragraf: 6380 | liste maddesi: 0 | aralıktaki yer imi: 8
+Başlık eşlemi: {'16b': 1, '13b': 2, '11.5b': 3} | paragraf kipi: space
+Atılan satır : üst/altbilgi 765, --drop 0, içindekiler 0, döndürülmüş 0
+  üst/altbilgi: 'Sayfa # / #'×765
+Not          : dosya 2 MB'ı aşıyor; --split-level ile bölümlere ayırmayı düşün
+=== verify
+Karşılaştırma motoru: pdftotext -raw | sayfa 3–767
+Karakter (boşluksuz) : PDF 1972602 | MD 1972602
+Bilerek atılan, karşılaştırma dışı: üst/altbilgi 765 satır / 9076 karakter
+  üst/altbilgi: 'Sayfa # / #'×765
+PDF'te olup MD'de olmayan : 0 yer, 0 karakter
+MD'de olup PDF'te olmayan : 0 yer, 0 karakter
+Tek karakter farkı        : 0
+Sonuç: TAM EŞLEŞME — fark oranı %0.0000
+Not: bu denetim metnin eksiksizliğini ölçer; paragraf sınırlarını, başlık düzeylerini, sözcük arası boşlukları ve bilerek atılan satırların doğru seçilip seçilmediğini ölçmez.
+=== exit 0
+=== yapi satirlar
+# ek/<ad>.satirlar.tsv ile sınıflandırmadan önce değiştirilen kaynak satırları
+# satır	kaynakta	yerine
+(yok)
+=== yapi basliklar
+# kural 0 (ek/<ad>.basliklar.tsv), 6 (rakamsız BÜYÜK HARF -> KONU) ve 7 (hiçbir kalıba uymayan) kararları
+# satır	düzey	sınıf	kural	metin
+(yok)
+=== yapi
+kod: faiz-c6
+KONU: 8  KUNYE: 1129  ALT: 0  GOVDE: 0
+metinsiz künye: 0  konu notu: 0  tekrar (tekrar_sira > 0): 0
+dosya: 67  bayt: 2584299  en büyük dosya: 42568
+tür: bam=573  danistay=2  yargitay=554
+bayrak: (yok)
+KVKK maskesi (ek/maske.tsv): 114 değişiklik, 39 kayıt

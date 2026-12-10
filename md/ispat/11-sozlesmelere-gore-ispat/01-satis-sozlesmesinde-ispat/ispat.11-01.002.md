@@ -133,7 +133,7 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalı ...' tüm temyiz itir
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/130635300)
 
-Davacılar vekili, davalının müvekkili şirketin müdürü olduğu dönemde şirkete ait 3 adet otobüsü satarak bunların parasını şirkete aktarmadığını, haksız olarak el koyduğunu, 6762 sayılı TTK 320. ve 342. maddeleri uyarınca şirket müdürünün sorumlu bulunduğunu, yine davacı H.. T..'nin, davalının güvenlerini kötüye kullanması, özen ve sadakat borcuna aykırı davranması nedeniyle üzüntü duyduğunu ileri sürerek, şirket için 20.000 TL maddi tazminatın, davacı Hüseyin için ise 10.000 TL manevi tazminatın ticari reeskont faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiş, ıslah yoluyla maddi tazminat talebini 350.000 TL'ye yükseltmiştir.
+Davacılar vekili, davalının müvekkili şirketin müdürü olduğu dönemde şirkete ait 3 adet otobüsü satarak bunların parasını şirkete aktarmadığını, haksız olarak el koyduğunu, 6762 sayılı TTK 320. ve 342. maddeleri uyarınca şirket müdürünün sorumlu bulunduğunu, yine davacı H.. T..'nin, davalının güvenlerini kötüye kullanması, özen ve sadakat borcuna aykırı davranması nedeniyle üzüntü duyduğunu ileri sürerek, şirket için 20.000 TL maddi tazminatın, davacı ... için ise 10.000 TL manevi tazminatın ticari reeskont faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiş, ıslah yoluyla maddi tazminat talebini 350.000 TL'ye yükseltmiştir.
 
 Davalı vekili, söz konusu araçların satışı sonrası müvekkilinin ibra edildiğini, araçların satıldığı dava dışı şirketin müvekkilinin hesabına gönderdiği araç bedellerinin, davacı şirketin kredi borcunun kapatılmasında kullanıldığını savunarak, davanın reddini istemiştir.
 

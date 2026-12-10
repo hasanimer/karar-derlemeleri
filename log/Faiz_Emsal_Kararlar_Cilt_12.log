@@ -1,0 +1,50 @@
+Dosya        : Faiz_Emsal_Kararlar_Cilt_12.pdf
+Sayfa        : 767 (incelenen: 3–767) | Üretici: LibreOffice 24.2 | Başlık: Faize İlişkin Emsal Kararlar – Cilt XII
+Metin        : sayfa başına ortanca 2771 karakter; yalnız görselden oluşan sayfa: 0/765
+Yer imi      : 5 (ilki s. 3: §12. İCRA VE İFLAS HUKUKUNDA FAİZ)
+İçindekiler  : bulunamadı
+Üst/altbilgi (atılacak): 'Sayfa # / #'×765
+Gövde stili  : 11.5
+Başlık adayları (stil → düzey | satır sayısı | ilk örnek):
+      16b → 1 [yer imi] |      1 | s.3: §12. İCRA VE İFLAS HUKUKUNDA FAİZ
+      13b → 2 [yer imi] |      4 | s.3: I. İCRA TAKİBİNDE İŞLEMİŞ VE İŞLEYECEK FAİZ
+    11.5b → 3 |   1617 | s.3: Yargıtay HGK 2026/254 K.:
+Paragraf     : satır sonu boşluk %76, sağ kenara dayanan %77 → kip: space
+Örneklem (15 sayfa): 0 görsel, 0 tablo
+Uyarılar     : yok
+Sonuç        : UYGUN
+=== convert (start-page 3 )
+Yazıldı      : ara/Faiz_Emsal_Kararlar_Cilt_12/Faiz_Emsal_Kararlar_Cilt_12.md (2.3 MB)
+Sayfa aralığı: 3–767
+Başlıklar    : h1: 1, h2: 4, h3: 1617 | paragraf: 6504 | liste maddesi: 0 | aralıktaki yer imi: 5
+Başlık eşlemi: {'16b': 1, '13b': 2, '11.5b': 3} | paragraf kipi: space
+Atılan satır : üst/altbilgi 765, --drop 0, içindekiler 0, döndürülmüş 0
+  üst/altbilgi: 'Sayfa # / #'×765
+Not          : dosya 2 MB'ı aşıyor; --split-level ile bölümlere ayırmayı düşün
+=== verify
+Karşılaştırma motoru: pdftotext -raw | sayfa 3–767
+Karakter (boşluksuz) : PDF 1881643 | MD 1881643
+Bilerek atılan, karşılaştırma dışı: üst/altbilgi 765 satır / 9076 karakter
+  üst/altbilgi: 'Sayfa # / #'×765
+PDF'te olup MD'de olmayan : 0 yer, 0 karakter
+MD'de olup PDF'te olmayan : 0 yer, 0 karakter
+Tek karakter farkı        : 0
+Sonuç: TAM EŞLEŞME — fark oranı %0.0000
+Not: bu denetim metnin eksiksizliğini ölçer; paragraf sınırlarını, başlık düzeylerini, sözcük arası boşlukları ve bilerek atılan satırların doğru seçilip seçilmediğini ölçmez.
+=== exit 0
+=== yapi satirlar
+# ek/<ad>.satirlar.tsv ile sınıflandırmadan önce değiştirilen kaynak satırları
+# satır	kaynakta	yerine
+(yok)
+=== yapi basliklar
+# kural 0 (ek/<ad>.basliklar.tsv), 6 (rakamsız BÜYÜK HARF -> KONU) ve 7 (hiçbir kalıba uymayan) kararları
+# satır	düzey	sınıf	kural	metin
+(yok)
+=== yapi
+kod: faiz-c12
+KONU: 5  KUNYE: 1617  ALT: 0  GOVDE: 0
+metinsiz künye: 0  konu notu: 0  tekrar (tekrar_sira > 0): 2
+dosya: 63  bayt: 2524338  en büyük dosya: 44139
+tür: bam=350  yargitay=1267
+bayrak: karar_no_yok=1
+KVKK maskesi (ek/maske.tsv): 16 değişiklik, 15 kayıt

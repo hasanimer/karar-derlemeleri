@@ -205,7 +205,7 @@ SONUÇ : Yukarda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının
 
 Davacı vekili, dava dilekçesinde, tarafların 1991 yılında evlendiklerini, evlilik birliği içerisinde elde edilen gelirlerin davalı eş tarafından değerlendirildiğini, ortak gelirle alınan dava konusu 3704 ada parsel üzerindeki 4 nolu bağımsız bölümün muvazaalı olarak paylı mülkiyet şeklinde davalı eş ve annesi G.. adına tescil edildiğini, davalı eşin adına kayıtlı 1/2 payın ortaklıktan mal kaçırmak maksadıyla 12.07.2006 tarihinde annesi G.. G..’ye devredildiğini açıklayarak, devredilen 1/2 paya ilişkin muvazaaya dayalı temliki tasarrufun iptaline, mümkün olmaması halinde, devir tarihindeki gerçek değeri belirlenerek yasal faiziyle birlikte müteselsilen davalılardan alınmasına karar verilmesini istemiştir.
 
-Davalılar vekili, husumetin doğru yöneltilmediğini, taşınmazın Gülsüm üzerinde kayıtlı olduğunu, vekil edeni G.. E..’nun taşınmazda malik olmadığından husumet yöneltilemeyeceğini, taşınmazın vekili edenlerinin malı olup, davacı tarafından katkı yapılmadığını, müvekkillerinin malları üzerinde serbestçe tasarrufta bulunabileceğini açıklayarak davanın reddine karar verilmesini savunmuştur.
+Davalılar vekili, husumetin doğru yöneltilmediğini, taşınmazın ... üzerinde kayıtlı olduğunu, vekil edeni G.. E..’nun taşınmazda malik olmadığından husumet yöneltilemeyeceğini, taşınmazın vekili edenlerinin malı olup, davacı tarafından katkı yapılmadığını, müvekkillerinin malları üzerinde serbestçe tasarrufta bulunabileceğini açıklayarak davanın reddine karar verilmesini savunmuştur.
 
 …
 

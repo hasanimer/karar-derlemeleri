@@ -201,7 +201,7 @@ Davacılar vekili, davacı ... in maliki olduğu ... parsel sayılı taşınmaz 
 
 …
 
-Davalı, dava dilekçesindeki anlatıma göre husumetin İbrahim'e de yöneltilmesi gerektiği halde onun davacı konumunda yeralmasının hakkın kötüye kullanılması niteliğinde olduğunu, şirket sahibi olan davacıların Türk Ticaret Kanunu hükümleri gereği basiretli davranmaları gerektiğinden gabin iddiasında bulunamayacaklarını, taşınmaz için gerçekte davacılara riskler hariç 400.000.-TL ödediğini, gabin yönünden yasal şartların oluşmadığını, davacı ...'in ortağı olduğu şirkete bir dönem kendisinin de ortak olup şirketin borçlarından kendisinin de sorumlu olduğunu, ... firmasına karşı garantörlüğünün devam ettiğini, iddiaların doğru olmadığını belirterek davanın reddini savunmuştur.
+Davalı, dava dilekçesindeki anlatıma göre husumetin ...'e de yöneltilmesi gerektiği halde onun davacı konumunda yeralmasının hakkın kötüye kullanılması niteliğinde olduğunu, şirket sahibi olan davacıların Türk Ticaret Kanunu hükümleri gereği basiretli davranmaları gerektiğinden gabin iddiasında bulunamayacaklarını, taşınmaz için gerçekte davacılara riskler hariç 400.000.-TL ödediğini, gabin yönünden yasal şartların oluşmadığını, davacı ...'in ortağı olduğu şirkete bir dönem kendisinin de ortak olup şirketin borçlarından kendisinin de sorumlu olduğunu, ... firmasına karşı garantörlüğünün devam ettiğini, iddiaların doğru olmadığını belirterek davanın reddini savunmuştur.
 
 …
 

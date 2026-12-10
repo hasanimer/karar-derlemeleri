@@ -162,7 +162,7 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı üçüncü kişi vekilinin temy
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/702413300)
 
-Davacı vekili, borçlu ... hakkında takip başlatıldığını, takibin semeresiz kaldığını, dava konusu taşınmazlarını 25.03.2011 tarihinde davalı babası Mehmet'e onun da 26.09.2011 tarihinde kardeşi ...'a sattığını, belirterek bu tasarrufların iptalini talep etmiştir.
+Davacı vekili, borçlu ... hakkında takip başlatıldığını, takibin semeresiz kaldığını, dava konusu taşınmazlarını 25.03.2011 tarihinde davalı babası ...'e onun da 26.09.2011 tarihinde kardeşi ...'a sattığını, belirterek bu tasarrufların iptalini talep etmiştir.
 
 Mahkemece, takibe konu bonoların tanzim tarihlerinin 04.12.2012 olduğu, dava konusu taşınmazların bu tarihten önce 25.03.2011 tarihinde satıldığı, borcun doğumunun tasarruf tarihinden önce olduğunun ispatlanmamış olması nedeni ile davanın reddine ilişkin kararı Yargıtay 17.
 

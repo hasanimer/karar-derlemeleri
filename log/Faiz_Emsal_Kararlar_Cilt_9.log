@@ -1,0 +1,49 @@
+Dosya        : Faiz_Emsal_Kararlar_Cilt_9.pdf
+Sayfa        : 83 (incelenen: 3–83) | Üretici: LibreOffice 24.2 | Başlık: Faize İlişkin Emsal Kararlar – Cilt IX
+Metin        : sayfa başına ortanca 2871 karakter; yalnız görselden oluşan sayfa: 0/81
+Yer imi      : 2 (ilki s. 3: §9. MİRAS HUKUKUNDA FAİZ)
+İçindekiler  : bulunamadı
+Üst/altbilgi (atılacak): 'Sayfa # / #'×81
+Gövde stili  : 11.5
+Başlık adayları (stil → düzey | satır sayısı | ilk örnek):
+      16b → 1 [yer imi] |      1 | s.3: §9. MİRAS HUKUKUNDA FAİZ
+      13b → 2 [yer imi] |      1 | s.3: I. MİRAS HUKUKU UYUŞMAZLIKLARINDA FAİZ
+    11.5b → 3 |    126 | s.3: Yargıtay HGK 2022/1281 K.:
+Paragraf     : satır sonu boşluk %77, sağ kenara dayanan %77 → kip: space
+Örneklem (15 sayfa): 0 görsel, 0 tablo
+Uyarılar     : yok
+Sonuç        : UYGUN
+=== convert (start-page 3 )
+Yazıldı      : ara/Faiz_Emsal_Kararlar_Cilt_9/Faiz_Emsal_Kararlar_Cilt_9.md (0.3 MB)
+Sayfa aralığı: 3–83
+Başlıklar    : h1: 1, h2: 1, h3: 126 | paragraf: 709 | liste maddesi: 0 | aralıktaki yer imi: 2
+Başlık eşlemi: {'16b': 1, '13b': 2, '11.5b': 3} | paragraf kipi: space
+Atılan satır : üst/altbilgi 81, --drop 0, içindekiler 0, döndürülmüş 0
+  üst/altbilgi: 'Sayfa # / #'×81
+=== verify
+Karşılaştırma motoru: pdftotext -raw | sayfa 3–83
+Karakter (boşluksuz) : PDF 203908 | MD 203908
+Bilerek atılan, karşılaştırma dışı: üst/altbilgi 81 satır / 803 karakter
+  üst/altbilgi: 'Sayfa # / #'×81
+PDF'te olup MD'de olmayan : 0 yer, 0 karakter
+MD'de olup PDF'te olmayan : 0 yer, 0 karakter
+Tek karakter farkı        : 0
+Sonuç: TAM EŞLEŞME — fark oranı %0.0000
+Not: bu denetim metnin eksiksizliğini ölçer; paragraf sınırlarını, başlık düzeylerini, sözcük arası boşlukları ve bilerek atılan satırların doğru seçilip seçilmediğini ölçmez.
+=== exit 0
+=== yapi satirlar
+# ek/<ad>.satirlar.tsv ile sınıflandırmadan önce değiştirilen kaynak satırları
+# satır	kaynakta	yerine
+(yok)
+=== yapi basliklar
+# kural 0 (ek/<ad>.basliklar.tsv), 6 (rakamsız BÜYÜK HARF -> KONU) ve 7 (hiçbir kalıba uymayan) kararları
+# satır	düzey	sınıf	kural	metin
+(yok)
+=== yapi
+kod: faiz-c9
+KONU: 2  KUNYE: 126  ALT: 0  GOVDE: 0
+metinsiz künye: 0  konu notu: 0  tekrar (tekrar_sira > 0): 1
+dosya: 7  bayt: 270120  en büyük dosya: 42351
+tür: bam=21  yargitay=105
+bayrak: (yok)
+KVKK maskesi (ek/maske.tsv): 16 değişiklik, 12 kayıt

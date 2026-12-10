@@ -77,9 +77,9 @@ eğim ve toprak yapısı yönlerinden komşu taşınmazlarla karşılaştırmal�
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/123301000)
 
-Davacı Bülent vekili, .. Köyü 1190 parsel sayılı taşınmazda davalı lehine tesis edilen intifa hakkı üzerinde, tasfiye tarihindeki sürüm değerinin yarısının kanun gereği davacının katılma alacağı olduğunu, intifa hakkı tesisi için ödenen bedelin büyük bir kısmının da davacı tarafından ödendiği gibi ayrıca evin içine tadilat yapılması, bahçe düzenlenmesi gibi bakım ve onarım işlerinin tamamının davacı tarafından yapıldığını açıklayarak katılma alacağı olarak şimdilik 10.000 TL, davacının taşınmazın iyileştirilmesine ve korunmasına karşılık değer artış payı olarak şimdilik 5.000 TL alacağın dava tarihinden itibaren yasal faiziyle birlikte davalıdan tahsiline karar verilmesini istemiş, 27.06.2012 tarihinde harcını yatırdığı dilekçesi ile değer artış payı alacağı isteğini 1.400.000 TL, katılma alacağı isteğini ise 1.000.000 TL. olarak ıslah etmiştir.
+Davacı ... vekili, .. Köyü 1190 parsel sayılı taşınmazda davalı lehine tesis edilen intifa hakkı üzerinde, tasfiye tarihindeki sürüm değerinin yarısının kanun gereği davacının katılma alacağı olduğunu, intifa hakkı tesisi için ödenen bedelin büyük bir kısmının da davacı tarafından ödendiği gibi ayrıca evin içine tadilat yapılması, bahçe düzenlenmesi gibi bakım ve onarım işlerinin tamamının davacı tarafından yapıldığını açıklayarak katılma alacağı olarak şimdilik 10.000 TL, davacının taşınmazın iyileştirilmesine ve korunmasına karşılık değer artış payı olarak şimdilik 5.000 TL alacağın dava tarihinden itibaren yasal faiziyle birlikte davalıdan tahsiline karar verilmesini istemiş, 27.06.2012 tarihinde harcını yatırdığı dilekçesi ile değer artış payı alacağı isteğini 1.400.000 TL, katılma alacağı isteğini ise 1.000.000 TL. olarak ıslah etmiştir.
 
-Davalı Hümeyra vekili, tasfiye konusu 1190 parselin mülkiyetinin üçüncü kişi adına olduğunu, taşınmaz hakkında Eyüp 2. Asliye Hukuk Mahkemesi'nde 2010/352 Esas sayılı dosya ile davacısı Orman Genel Müdürlüğü tarafından üst hakkı tesis edilen ..
+Davalı ... vekili, tasfiye konusu 1190 parselin mülkiyetinin üçüncü kişi adına olduğunu, taşınmaz hakkında Eyüp 2. Asliye Hukuk Mahkemesi'nde 2010/352 Esas sayılı dosya ile davacısı Orman Genel Müdürlüğü tarafından üst hakkı tesis edilen ..
 
 …
 

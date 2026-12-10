@@ -1,0 +1,50 @@
+Dosya        : Mal_Rejiminin_Tasfiyesi_Emsal_Kararlar_V2.pdf
+Sayfa        : 1945 (incelenen: 4–1945) | Üretici: LibreOffice 24.2 | Başlık: Mal Rejiminin Tasfiyesine İlişkin Emsal Kararlar
+Metin        : sayfa başına ortanca 3026 karakter; yalnız görselden oluşan sayfa: 0/1942
+Yer imi      : 60 (ilki s. 4: §1. GENEL HÜKÜMLER VE MAL REJİMİNİN SONA ERMESİ)
+İçindekiler  : bulunamadı
+Üst/altbilgi (atılacak): 'Sayfa # / #'×1942
+Gövde stili  : 11.5
+Başlık adayları (stil → düzey | satır sayısı | ilk örnek):
+      16b → 1 [yer imi] |     13 | s.4: §1. GENEL HÜKÜMLER VE MAL REJİMİNİN SONA
+      13b → 2 [yer imi] |     66 | s.4: I. 4722 SAYILI KANUN VE GEÇİŞ DÖNEMİ: 01.01.2002 ÖNCESİ VE
+    11.5b → 3 |   2570 | s.4: Yargıtay HGK 2023/1101 K.:
+Paragraf     : satır sonu boşluk %80, sağ kenara dayanan %80 → kip: space
+Örneklem (15 sayfa): 0 görsel, 0 tablo
+Uyarılar     : yok
+Sonuç        : UYGUN
+=== convert (start-page 4 )
+Yazıldı      : ara/Mal_Rejiminin_Tasfiyesi_Emsal_Kararlar_V2/Mal_Rejiminin_Tasfiyesi_Emsal_Kararlar_V2.md (6.5 MB)
+Sayfa aralığı: 4–1945
+Başlıklar    : h1: 11, h2: 49, h3: 2570 | paragraf: 15006 | liste maddesi: 0 | aralıktaki yer imi: 60
+Başlık eşlemi: {'16b': 1, '13b': 2, '11.5b': 3} | paragraf kipi: space
+Atılan satır : üst/altbilgi 1942, --drop 0, içindekiler 0, döndürülmüş 0
+  üst/altbilgi: 'Sayfa # / #'×1942
+Not          : dosya 2 MB'ı aşıyor; --split-level ile bölümlere ayırmayı düşün
+=== verify
+Karşılaştırma motoru: pdftotext -raw | sayfa 4–1945
+Karakter (boşluksuz) : PDF 5152592 | MD 5152592
+Bilerek atılan, karşılaştırma dışı: üst/altbilgi 1942 satır / 26090 karakter
+  üst/altbilgi: 'Sayfa # / #'×1942
+PDF'te olup MD'de olmayan : 0 yer, 0 karakter
+MD'de olup PDF'te olmayan : 0 yer, 0 karakter
+Tek karakter farkı        : 0
+Sonuç: TAM EŞLEŞME — fark oranı %0.0000
+Not: bu denetim metnin eksiksizliğini ölçer; paragraf sınırlarını, başlık düzeylerini, sözcük arası boşlukları ve bilerek atılan satırların doğru seçilip seçilmediğini ölçmez.
+=== exit 0
+=== yapi satirlar
+# ek/<ad>.satirlar.tsv ile sınıflandırmadan önce değiştirilen kaynak satırları
+# satır	kaynakta	yerine
+(yok)
+=== yapi basliklar
+# kural 0 (ek/<ad>.basliklar.tsv), 6 (rakamsız BÜYÜK HARF -> KONU) ve 7 (hiçbir kalıba uymayan) kararları
+# satır	düzey	sınıf	kural	metin
+(yok)
+=== yapi
+kod: mal-rejimi
+KONU: 60  KUNYE: 2570  ALT: 0  GOVDE: 0
+metinsiz künye: 0  konu notu: 0  tekrar (tekrar_sira > 0): 66
+dosya: 183  bayt: 6847594  en büyük dosya: 49169
+tür: bam=66  yargitay=2504
+bayrak: karar_no_yok=1
+KVKK maskesi (ek/maske.tsv): 918 değişiklik, 483 kayıt

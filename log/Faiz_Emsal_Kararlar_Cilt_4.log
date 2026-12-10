@@ -1,0 +1,50 @@
+Dosya        : Faiz_Emsal_Kararlar_Cilt_4.pdf
+Sayfa        : 768 (incelenen: 3–768) | Üretici: LibreOffice 24.2 | Başlık: Faize İlişkin Emsal Kararlar – Cilt IV
+Metin        : sayfa başına ortanca 2844 karakter; yalnız görselden oluşan sayfa: 0/766
+Yer imi      : 10 (ilki s. 3: §4. BORÇLAR HUKUKUNDA FAİZ)
+İçindekiler  : bulunamadı
+Üst/altbilgi (atılacak): 'Sayfa # / #'×766
+Gövde stili  : 11.5
+Başlık adayları (stil → düzey | satır sayısı | ilk örnek):
+      16b → 1 [yer imi] |      1 | s.3: §4. BORÇLAR HUKUKUNDA FAİZ
+      13b → 2 [yer imi] |     10 | s.3: I. HAKSIZ FİİL TAZMİNATINDA FAİZ
+    11.5b → 3 |   1239 | s.3: Yargıtay HGK 2025/264 K.:
+Paragraf     : satır sonu boşluk %77, sağ kenara dayanan %77 → kip: space
+Örneklem (15 sayfa): 0 görsel, 0 tablo
+Uyarılar     : yok
+Sonuç        : UYGUN
+=== convert (start-page 3 )
+Yazıldı      : ara/Faiz_Emsal_Kararlar_Cilt_4/Faiz_Emsal_Kararlar_Cilt_4.md (2.4 MB)
+Sayfa aralığı: 3–768
+Başlıklar    : h1: 1, h2: 9, h3: 1239 | paragraf: 6612 | liste maddesi: 0 | aralıktaki yer imi: 10
+Başlık eşlemi: {'16b': 1, '13b': 2, '11.5b': 3} | paragraf kipi: space
+Atılan satır : üst/altbilgi 766, --drop 0, içindekiler 0, döndürülmüş 0
+  üst/altbilgi: 'Sayfa # / #'×766
+Not          : dosya 2 MB'ı aşıyor; --split-level ile bölümlere ayırmayı düşün
+=== verify
+Karşılaştırma motoru: pdftotext -raw | sayfa 3–768
+Karakter (boşluksuz) : PDF 1937471 | MD 1937471
+Bilerek atılan, karşılaştırma dışı: üst/altbilgi 766 satır / 9088 karakter
+  üst/altbilgi: 'Sayfa # / #'×766
+PDF'te olup MD'de olmayan : 0 yer, 0 karakter
+MD'de olup PDF'te olmayan : 0 yer, 0 karakter
+Tek karakter farkı        : 0
+Sonuç: TAM EŞLEŞME — fark oranı %0.0000
+Not: bu denetim metnin eksiksizliğini ölçer; paragraf sınırlarını, başlık düzeylerini, sözcük arası boşlukları ve bilerek atılan satırların doğru seçilip seçilmediğini ölçmez.
+=== exit 0
+=== yapi satirlar
+# ek/<ad>.satirlar.tsv ile sınıflandırmadan önce değiştirilen kaynak satırları
+# satır	kaynakta	yerine
+(yok)
+=== yapi basliklar
+# kural 0 (ek/<ad>.basliklar.tsv), 6 (rakamsız BÜYÜK HARF -> KONU) ve 7 (hiçbir kalıba uymayan) kararları
+# satır	düzey	sınıf	kural	metin
+(yok)
+=== yapi
+kod: faiz-c4
+KONU: 10  KUNYE: 1239  ALT: 0  GOVDE: 0
+metinsiz künye: 0  konu notu: 0  tekrar (tekrar_sira > 0): 5
+dosya: 66  bayt: 2560429  en büyük dosya: 43999
+tür: bam=281  yargitay=958
+bayrak: (yok)
+KVKK maskesi (ek/maske.tsv): 127 değişiklik, 60 kayıt

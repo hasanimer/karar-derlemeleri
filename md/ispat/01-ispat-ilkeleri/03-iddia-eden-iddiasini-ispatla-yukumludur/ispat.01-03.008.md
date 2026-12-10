@@ -73,11 +73,11 @@ Davacı vekilinin temyiz itirazları bu bakımdan yerinde olduğundan kabulü il
 
 Davacı vekili, evlilik birliği içerisinde düğünde takılan değeri yaklaşık 20.000 TL olan altınların satılarak edinilip davalı eşi ... adına tescil edilen 226 ada 11 parselde kayıtlı arsa ile ada ve parsel numaraları liste halinde bildirilen diğer taşınmazlarda hakkı bulunduğunu, davalının alacağını azaltmak amacıyla bu taşınmazları üçüncü kişilere devrettiğini açıklayarak fazlaya ilişin hakkının saklı kalmak kaydıyla şimdilik 4000 TL'nin tahsiline karar verilmesini istemiştir.
 
-Davalı vekili, altınların satılmadığını, davacıda kaldığını, 226 ada 11 parselde kayıtlı arsanın işvereni olan ...'nun başka bir şahıstan olan alacağına karşılık, Hamdi tarafından üzerine alınmayarak kendisine hediye edildiğini, Hamdi yanında ücretli olarak çalıştığını, kendisine güven duyduğu için ticari ilişkilerinde kendisinin Hamdi adına hareket ettiğini, ada ve parsel numaraları bildirilen dava konusu taşınmazların da esasında ...Nakliyat Sanayi ve Ticaret Ltd.
+Davalı vekili, altınların satılmadığını, davacıda kaldığını, 226 ada 11 parselde kayıtlı arsanın işvereni olan ...'nun başka bir şahıstan olan alacağına karşılık, ... tarafından üzerine alınmayarak kendisine hediye edildiğini, ... yanında ücretli olarak çalıştığını, kendisine güven duyduğu için ticari ilişkilerinde kendisinin ... adına hareket ettiğini, ada ve parsel numaraları bildirilen dava konusu taşınmazların da esasında ...Nakliyat Sanayi ve Ticaret Ltd.
 
 …
 
-Mahkemece, dava konusu taşınmazların ...Şirketi sahibi ...'nun iş gereği teminat olarak aldığı ve ödemeler yapıldıktan sonra iş sahiplerine iade edilen taşınmazlar olduğu ve davalının gelir durumuna göre bu taşınmazları alabilecek maddi güce sahip olmadığı, 226 ada 11 parselde kayıtlı taşınmazın ise Hamdi tarafından davalıya hediye edildiği sebebiyle kişisel malı olduğu, davacının katkısının bulunmadığı gerekçeleriyle davanın reddine karar verilmiştir. Hüküm; davacı vekili tarafından temyiz edilmiştir.
+Mahkemece, dava konusu taşınmazların ...Şirketi sahibi ...'nun iş gereği teminat olarak aldığı ve ödemeler yapıldıktan sonra iş sahiplerine iade edilen taşınmazlar olduğu ve davalının gelir durumuna göre bu taşınmazları alabilecek maddi güce sahip olmadığı, 226 ada 11 parselde kayıtlı taşınmazın ise ... tarafından davalıya hediye edildiği sebebiyle kişisel malı olduğu, davacının katkısının bulunmadığı gerekçeleriyle davanın reddine karar verilmiştir. Hüküm; davacı vekili tarafından temyiz edilmiştir.
 
 …
 

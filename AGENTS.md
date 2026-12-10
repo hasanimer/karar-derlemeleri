@@ -1,12 +1,12 @@
 # Karar Derlemeleri: yapay zekâ araçları için kılavuz
 
 ## Bu depo nedir
-Av. Hakan Dimdik'in (x.com/hakandimdik) hazırlayıp X'te paylaştığı 44 emsal karar derlemesinin Markdown çevirisi: 106.188 sayfa, yaklaşık 190 bin karar alıntısı. Kararların seçimi, konulara göre tasnifi ve başlıklar derleyenin emeğidir; bu depo yalnız biçim dönüştürür. İndirme tarihi 30.11.2026'dır; sonraki kararlar ve mevzuat değişiklikleri burada yoktur.
+Av. Hakan Dimdik'in (x.com/hakandimdik) hazırlayıp X'te paylaştığı 75 emsal karar derlemesinin Markdown çevirisi: 136.723 sayfa, yaklaşık 233 bin karar alıntısı. Kararların seçimi, konulara göre tasnifi ve başlıklar derleyenin emeğidir; bu depo yalnız biçim dönüştürür. İndirme tarihi 10.12.2026'dır; sonraki kararlar ve mevzuat değişiklikleri burada yoktur.
 
 ## Yerleşim
-- `dizin/derlemeler.md`: 44 derleme, hukuk alanına göre, ana bölümleriyle. İlk okunacak dosya.
+- `dizin/derlemeler.md`: 75 derleme, hukuk alanına göre, ana bölümleriyle. İlk okunacak dosya.
 - `md/<kod>/00-icindekiler.md`: bir derlemenin konu başlıkları, karar ve dosya sayılarıyla. `kira` dizini iki düzeydir; alt başlıklar `00-icindekiler-<NN>.md` dosyalarındadır.
-- `md/<kod>/<NN-konu>/…/<kod>.<bölüm>.<NNN>.md`: metin. Her dosya tek konudur, en çok 51 KB'tır, tek seferde okunur. `#` konu başlığı, `##` karar künyesi; künyenin altındaki paragraflar o karardan alıntıdır. Uzun paragraf birkaç satıra bölünmüş olabilir; paragraf sınırı boş satırdır.
+- `md/<kod>/<NN-konu>/…/<kod>.<bölüm>.<NNN>.md`: metin. Her dosya tek konudur, en çok 52 KB'tır, tek seferde okunur. `#` konu başlığı, `##` karar künyesi; künyenin altındaki paragraflar o karardan alıntıdır. Uzun paragraf birkaç satıra bölünmüş olabilir; paragraf sınırı boş satırdır.
 - `dizin/konular.tsv`: bütün konu başlıkları. `ara` sütunu küçük harfli, Türkçe harfleri sadeleştirilmiş konu yoludur; boş başlıkta `yol` boştur.
 - `dizin/kararlar/<kod>.tsv`: her künye numarası için bir satır (mahkeme, daire, karar no, yıl, dosya, satır). `anahtar` sütunu `<tür>|<birim>|k<karar no>` biçimindedir (ör. `3hd`, `hgk`, `istanbul-bam-12hd`).
 - `veri/kararlar/<kod>.jsonl.gz`: aynı içerik kayıt kayıt (RAG ve analiz için). Önce `veri/README.md` dosyasını okuyun; kararları ayıklamak için `md/` altını ayrıştırmayın.
@@ -29,10 +29,10 @@ Alıntıyı tırnak içinde, kelimesi kelimesine verin; özetliyorsanız özet o
 
 ## Hukuki doğruluk (zorunlu)
 - Metinler derleyenin seçtiği ALINTILARDIR, kararın tamamı değildir. Tek başına `…` satırı atlanmış metni, metin içindeki `...` gizlenmiş adı gösterir. Kişisel veriler ayrıca (KVKK) `...` ile maskelendi; `id` ve `es` maskesiz metinden hesaplanır.
-- Künyelerin çoğunda esas numarası ve tarih yoktur (yalnız %6,1'inde E. vardır). Olmayan esas numarasını, tarihi, daireyi eklemeyin, künyeyi düzeltmeyin; bu depoda bulamadığınız bir kararı bu depoya dayandırmayın.
+- Künyelerin çoğunda esas numarası ve tarih yoktur (yalnız %5,5'inde E. vardır). Olmayan esas numarasını, tarihi, daireyi eklemeyin, künyeyi düzeltmeyin; bu depoda bulamadığınız bir kararı bu depoya dayandırmayın.
 - Alıntıdan kararın sonucu (onama, bozma) çıkmıyorsa sonucu bilmediğinizi söyleyin.
 - Altında metin olmayan künyeye (1.265 tane) kaynak metin koymamıştır; çoğu art arda sıralanmış seri karardır, hangi komşu alıntıyı paylaştıkları yazmaz. Önceki ya da sonraki metni onlara mal etmeyin.
-- Aynı alıntı birden çok konuda, aynı paragraf birçok künyenin altında tekrar eder (kayıtların yaklaşık %21'i). Künye sayısı bağımsız karar sayısı değildir; `es` değeri aynı olanları bir kez sayın.
+- Aynı alıntı birden çok konuda, aynı paragraf birçok künyenin altında tekrar eder (kayıtların yaklaşık %19'i). Künye sayısı bağımsız karar sayısı değildir; `es` değeri aynı olanları bir kez sayın.
 - Konu başlıkları derleyenin tasnifidir, mahkemenin cümlesi değildir.
 - Merciin düzeyini her zaman belirtin (İBK, HGK, daire, BAM, ilk derece, yabancı/hakem). Çelişen alıntılar varsa ikisini de gösterin, yeni tarihliyi belirtin.
 - Kararın güncelliği (içtihat ya da kanun değişikliği, sonraki İBK) bu depodan anlaşılamaz; bunu açıkça söyleyin. `ESKİ SÜRÜM` işaretli derlemeyi yalnız kullanıcı isterse kullanın.

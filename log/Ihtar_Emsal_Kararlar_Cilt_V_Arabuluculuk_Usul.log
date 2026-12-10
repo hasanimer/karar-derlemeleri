@@ -1,0 +1,49 @@
+Dosya        : Ihtar_Emsal_Kararlar_Cilt_V_Arabuluculuk_Usul.pdf
+Sayfa        : 455 (incelenen: 3–455) | Üretici: LibreOffice 24.2 | Başlık: İhtar ve İhtarnameye İlişkin Emsal Kararlar – Cilt V
+Metin        : sayfa başına ortanca 2936 karakter; yalnız görselden oluşan sayfa: 0/453
+Yer imi      : 7 (ilki s. 3: §7. ARABULUCULUK VE İHTAR)
+İçindekiler  : bulunamadı
+Üst/altbilgi (atılacak): 'Sayfa # / #'×453
+Gövde stili  : 11.5
+Başlık adayları (stil → düzey | satır sayısı | ilk örnek):
+      16b → 1 [yer imi] |      2 | s.3: §7. ARABULUCULUK VE İHTAR
+      13b → 2 [yer imi] |      7 | s.3: I. ARABULUCULUĞA BAŞVURUNUN ALACAK DAVASINDA
+    11.5b → 3 |    679 | s.3: Yargıtay HGK 2026/521 K.:
+Paragraf     : satır sonu boşluk %80, sağ kenara dayanan %80 → kip: space
+Örneklem (15 sayfa): 0 görsel, 0 tablo
+Uyarılar     : yok
+Sonuç        : UYGUN
+=== convert (start-page 3 )
+Yazıldı      : ara/Ihtar_Emsal_Kararlar_Cilt_V_Arabuluculuk_Usul/Ihtar_Emsal_Kararlar_Cilt_V_Arabuluculuk_Usul.md (1.5 MB)
+Sayfa aralığı: 3–455
+Başlıklar    : h1: 2, h2: 5, h3: 679 | paragraf: 3571 | liste maddesi: 0 | aralıktaki yer imi: 7
+Başlık eşlemi: {'16b': 1, '13b': 2, '11.5b': 3} | paragraf kipi: space
+Atılan satır : üst/altbilgi 453, --drop 0, içindekiler 0, döndürülmüş 0
+  üst/altbilgi: 'Sayfa # / #'×453
+=== verify
+Karşılaştırma motoru: pdftotext -raw | sayfa 3–455
+Karakter (boşluksuz) : PDF 1181145 | MD 1181145
+Bilerek atılan, karşılaştırma dışı: üst/altbilgi 453 satır / 5332 karakter
+  üst/altbilgi: 'Sayfa # / #'×453
+PDF'te olup MD'de olmayan : 0 yer, 0 karakter
+MD'de olup PDF'te olmayan : 0 yer, 0 karakter
+Tek karakter farkı        : 0
+Sonuç: TAM EŞLEŞME — fark oranı %0.0000
+Not: bu denetim metnin eksiksizliğini ölçer; paragraf sınırlarını, başlık düzeylerini, sözcük arası boşlukları ve bilerek atılan satırların doğru seçilip seçilmediğini ölçmez.
+=== exit 0
+=== yapi satirlar
+# ek/<ad>.satirlar.tsv ile sınıflandırmadan önce değiştirilen kaynak satırları
+# satır	kaynakta	yerine
+(yok)
+=== yapi basliklar
+# kural 0 (ek/<ad>.basliklar.tsv), 6 (rakamsız BÜYÜK HARF -> KONU) ve 7 (hiçbir kalıba uymayan) kararları
+# satır	düzey	sınıf	kural	metin
+(yok)
+=== yapi
+kod: ihtar-c5
+KONU: 7  KUNYE: 679  ALT: 0  GOVDE: 0
+metinsiz künye: 0  konu notu: 0  tekrar (tekrar_sira > 0): 58
+dosya: 40  bayt: 1555977  en büyük dosya: 42870
+tür: bam=320  yargitay=359
+bayrak: (yok)
+KVKK maskesi (ek/maske.tsv): 24 değişiklik, 8 kayıt

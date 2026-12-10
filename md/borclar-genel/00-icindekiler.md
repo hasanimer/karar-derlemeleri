@@ -9,7 +9,7 @@ karar_sayisi: 3752
 dosya_sayisi: 127
 kaynak_pdf: "https://drive.google.com/file/d/1Tds94HCnpZfAApwepPXlVd-jhQcg61t6/view"
 paylasim: "https://x.com/hakandimdik/status/2124090681207472476"
-surum_tarihi: "2026-11-30"
+surum_tarihi: "2026-12-10"
 dogrulama: "tam eşleşme"
 durum: "guncel"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."

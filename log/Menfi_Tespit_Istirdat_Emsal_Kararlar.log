@@ -43,8 +43,8 @@ Not: bu denetim metnin eksiksizliğini ölçer; paragraf sınırlarını, başl�
 === yapi
 kod: menfi-tespit
 KONU: 78  KUNYE: 13526  ALT: 0  GOVDE: 0
-metinsiz künye: 0  konu notu: 0  tekrar (tekrar_sira > 0): 3337
-dosya: 958  bayt: 37499793  en büyük dosya: 46472
+metinsiz künye: 0  konu notu: 0  tekrar (tekrar_sira > 0): 3449
+dosya: 958  bayt: 37499706  en büyük dosya: 46472
 tür: aym=17  bam=9205  danistay=51  uyusmazlik=1  yargitay=4252
 bayrak: mahkeme_cikarim=1
-KVKK maskesi (ek/maske.tsv): 373 değişiklik, 245 kayıt
+KVKK maskesi (ek/maske.tsv): 387 değişiklik, 256 kayıt

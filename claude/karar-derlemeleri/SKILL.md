@@ -5,7 +5,7 @@ description: Av. Hakan Dimdik'in emsal karar derlemelerinde konuya veya künyeye
 
 # Karar Derlemeleri (Claude.ai sürümü)
 
-Kaynak: herkese açık GitHub deposu **hasanimer/karar-derlemeleri**. Av. Hakan Dimdik'in hazırlayıp paylaştığı 35 emsal karar derlemesinin Markdown çevirisidir (yaklaşık 134 bin karar alıntısı). Metinler derleyenin seçtiği **alıntılardır**, kararın tamamı değildir. Kullanıcı bu derlemelerde karar aradığında, bir künyeyi kontrol etmek ya da bir alıntıyı kaynaklandırmak istediğinde bu beceriyi kullan.
+Kaynak: herkese açık GitHub deposu **hasanimer/karar-derlemeleri**. Av. Hakan Dimdik'in hazırlayıp paylaştığı emsal karar derlemelerinin Markdown çevirisidir (güncel derleme ve karar sayısı `dizin/derlemeler.md` dosyasının başındadır). Metinler derleyenin seçtiği **alıntılardır**, kararın tamamı değildir. Kullanıcı bu derlemelerde karar aradığında, bir künyeyi kontrol etmek ya da bir alıntıyı kaynaklandırmak istediğinde bu beceriyi kullan.
 
 Ham dosya kökü: `https://raw.githubusercontent.com/hasanimer/karar-derlemeleri/main/`
 Bağlantı vermek için sayfa kökü: `https://github.com/hasanimer/karar-derlemeleri/blob/main/`
@@ -18,7 +18,7 @@ Bağlantı vermek için sayfa kökü: `https://github.com/hasanimer/karar-derlem
 
 ## Konuya göre bulma
 
-1. `dizin/derlemeler.md`: 35 derleme, hukuk alanına göre; her derlemenin kodu (`md/<kod>/`) ve ana bölümleri.
+1. `dizin/derlemeler.md`: bütün derlemeler, hukuk alanına göre; her derlemenin kodu (`md/<kod>/`) ve ana bölümleri.
 2. `md/<kod>/00-icindekiler.md`: o derlemenin konu başlıkları ve dosya bağlantıları (bağlantılar bu dosyaya göredir). **Kira** derlemesi iki düzeylidir: bir bölümün tüm alt başlıkları `md/kira/00-icindekiler-<NN>.md` dosyasındadır (ör. tahliye için `00-icindekiler-04.md`).
 3. Konu dosyası: `md/<kod>/<bölüm>/<konu>/<kod>.<no>.<NNN>.md`. Bir konu birkaç parçaya bölünmüş olabilir (`.001`, `.002` …); dosya başındaki `sonraki` alanı bir sonraki parçayı gösterir. Aradığını ilk parçada bulamazsan sonraki parçalara geç ve kaç parçaya baktığını söyle.
 4. Dosyada `#` konu başlığı, `##` karar künyesidir; künyenin altındaki paragraflar o karardan alıntıdır. Dosya başındaki `derleme`, `surum`, `konu` alanlarını atıfta kullan.

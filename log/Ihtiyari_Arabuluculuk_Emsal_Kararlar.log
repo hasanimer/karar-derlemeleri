@@ -1,0 +1,51 @@
+Dosya        : Ihtiyari_Arabuluculuk_Emsal_Kararlar.pdf
+Sayfa        : 796 (incelenen: 4–796) | Üretici: LibreOffice 24.2 | Başlık: İhtiyari Arabuluculuğa İlişkin Emsal Kararlar
+Metin        : sayfa başına ortanca 2987 karakter; yalnız görselden oluşan sayfa: 0/793
+Yer imi      : 53 (ilki s. 4: §1. İHTİYARİ ARABULUCULUĞUN GENEL ESASLARI)
+İçindekiler  : bulunamadı
+Üst/altbilgi (atılacak): 'Sayfa # / #'×793
+Gövde stili  : 11.5
+Başlık adayları (stil → düzey | satır sayısı | ilk örnek):
+      16b → 1 [yer imi] |     10 | s.4: §1. İHTİYARİ ARABULUCULUĞUN GENEL ESASLARI
+      13b → 2 [yer imi] |     31 | s.4: I. ARABULUCULUĞA ELVERİŞLİ UYUŞMAZLIKLAR VE KAMU
+      12b → 3 [yer imi] |     18 | s.330: A. İPTAL DAVASININ NİTELİĞİ VE ŞARTLARI
+    11.5b → 4 |    978 | s.4: Yargıtay HGK 2025/329 K.:
+Paragraf     : satır sonu boşluk %81, sağ kenara dayanan %81 → kip: space
+Örneklem (15 sayfa): 0 görsel, 0 tablo
+Uyarılar     : yok
+Sonuç        : UYGUN
+=== convert (start-page 4 )
+Yazıldı      : ara/Ihtiyari_Arabuluculuk_Emsal_Kararlar/Ihtiyari_Arabuluculuk_Emsal_Kararlar.md (2.6 MB)
+Sayfa aralığı: 4–796
+Başlıklar    : h1: 8, h2: 28, h3: 17, h4: 978 | paragraf: 5842 | liste maddesi: 0 | aralıktaki yer imi: 53
+Başlık eşlemi: {'16b': 1, '13b': 2, '12b': 3, '11.5b': 4} | paragraf kipi: space
+Atılan satır : üst/altbilgi 793, --drop 0, içindekiler 0, döndürülmüş 0
+  üst/altbilgi: 'Sayfa # / #'×793
+Not          : dosya 2 MB'ı aşıyor; --split-level ile bölümlere ayırmayı düşün
+=== verify
+Karşılaştırma motoru: pdftotext -raw | sayfa 4–796
+Karakter (boşluksuz) : PDF 2055044 | MD 2055044
+Bilerek atılan, karşılaştırma dışı: üst/altbilgi 793 satır / 9414 karakter
+  üst/altbilgi: 'Sayfa # / #'×793
+PDF'te olup MD'de olmayan : 0 yer, 0 karakter
+MD'de olup PDF'te olmayan : 0 yer, 0 karakter
+Tek karakter farkı        : 0
+Sonuç: TAM EŞLEŞME — fark oranı %0.0000
+Not: bu denetim metnin eksiksizliğini ölçer; paragraf sınırlarını, başlık düzeylerini, sözcük arası boşlukları ve bilerek atılan satırların doğru seçilip seçilmediğini ölçmez.
+=== exit 0
+=== yapi satirlar
+# ek/<ad>.satirlar.tsv ile sınıflandırmadan önce değiştirilen kaynak satırları
+# satır	kaynakta	yerine
+(yok)
+=== yapi basliklar
+# kural 0 (ek/<ad>.basliklar.tsv), 6 (rakamsız BÜYÜK HARF -> KONU) ve 7 (hiçbir kalıba uymayan) kararları
+# satır	düzey	sınıf	kural	metin
+(yok)
+=== yapi
+kod: ihtiyari-arabuluculuk
+KONU: 53  KUNYE: 978  ALT: 0  GOVDE: 0
+metinsiz künye: 0  konu notu: 0  tekrar (tekrar_sira > 0): 178
+dosya: 89  bayt: 2703924  en büyük dosya: 46808
+tür: bam=566  yargitay=412
+bayrak: (yok)
+KVKK maskesi (ek/maske.tsv): 16 değişiklik, 15 kayıt

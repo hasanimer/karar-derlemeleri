@@ -173,7 +173,7 @@ Boşanma, şahsa sıkı sıkıya bağlı bir hak olduğuna göre, boşanmaya ili
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/158240800)
 
-Davalı Hüdadan vekili; davanın reddini savunmuştur.
+Davalı ... vekili; davanın reddini savunmuştur.
 
 …
 
@@ -213,9 +213,9 @@ SONUÇ: Temyiz edilen hükmün yukarıda gösterilen sebeple BOZULMASINA …
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/151600300)
 
-Davacı Sultan vekili, mal rejiminin tasfiyesi ile alacak isteğinde bulunmuştur.
+Davacı ... vekili, mal rejiminin tasfiyesi ile alacak isteğinde bulunmuştur.
 
-Davalı Selim vekili, davanın reddine karar verilmesini savunmuştur.
+Davalı ... vekili, davanın reddine karar verilmesini savunmuştur.
 
 …
 

@@ -9,7 +9,7 @@ karar_sayisi: 120
 dosya_sayisi: 13
 kaynak_pdf: "https://drive.google.com/file/d/1gRVphTadY4OpLETUFCx3Ie7k3xlmAvrB/view"
 paylasim: "https://x.com/hakandimdik/status/2122071734677389525"
-surum_tarihi: "2026-11-30"
+surum_tarihi: "2026-12-10"
 dogrulama: "tam eşleşme"
 durum: "guncel"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."

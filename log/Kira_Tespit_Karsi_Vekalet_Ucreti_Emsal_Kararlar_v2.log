@@ -1,0 +1,49 @@
+Dosya        : Kira_Tespit_Karsi_Vekalet_Ucreti_Emsal_Kararlar_v2.pdf
+Sayfa        : 324 (incelenen: 3–324) | Üretici: LibreOffice 24.2 | Başlık: Kira Tespit Davasında Karşı Vekâlet Ücretine İlişkin Emsal Kararlar
+Metin        : sayfa başına ortanca 3008 karakter; yalnız görselden oluşan sayfa: 0/322
+Yer imi      : 19 (ilki s. 3: §1. KİRA TESPİT DAVASINDA VEKÂLET ÜCRETİNİN HESAPL)
+İçindekiler  : bulunamadı
+Üst/altbilgi (atılacak): 'Sayfa # / #'×322
+Gövde stili  : 11.5
+Başlık adayları (stil → düzey | satır sayısı | ilk örnek):
+      16b → 1 [yer imi] |     13 | s.3: §1. KİRA TESPİT DAVASINDA VEKÂLET ÜCRETİNİN
+      13b → 2 [yer imi] |     17 | s.3: I. AVUKATLIK ASGARİ ÜCRET TARİFESİ VE BİR YILLIK KİRA
+    11.5b → 3 |    456 | s.3: Yargıtay HGK 2016/1074 K.:
+Paragraf     : satır sonu boşluk %81, sağ kenara dayanan %82 → kip: space
+Örneklem (15 sayfa): 0 görsel, 0 tablo
+Uyarılar     : yok
+Sonuç        : UYGUN
+=== convert (start-page 3 )
+Yazıldı      : ara/Kira_Tespit_Karsi_Vekalet_Ucreti_Emsal_Kararlar_v2/Kira_Tespit_Karsi_Vekalet_Ucreti_Emsal_Kararlar_v2.md (1.1 MB)
+Sayfa aralığı: 3–324
+Başlıklar    : h1: 7, h2: 12, h3: 456 | paragraf: 2303 | liste maddesi: 0 | aralıktaki yer imi: 19
+Başlık eşlemi: {'16b': 1, '13b': 2, '11.5b': 3} | paragraf kipi: space
+Atılan satır : üst/altbilgi 322, --drop 0, içindekiler 0, döndürülmüş 0
+  üst/altbilgi: 'Sayfa # / #'×322
+=== verify
+Karşılaştırma motoru: pdftotext -raw | sayfa 3–324
+Karakter (boşluksuz) : PDF 853017 | MD 853017
+Bilerek atılan, karşılaştırma dışı: üst/altbilgi 322 satır / 3760 karakter
+  üst/altbilgi: 'Sayfa # / #'×322
+PDF'te olup MD'de olmayan : 0 yer, 0 karakter
+MD'de olup PDF'te olmayan : 0 yer, 0 karakter
+Tek karakter farkı        : 0
+Sonuç: TAM EŞLEŞME — fark oranı %0.0000
+Not: bu denetim metnin eksiksizliğini ölçer; paragraf sınırlarını, başlık düzeylerini, sözcük arası boşlukları ve bilerek atılan satırların doğru seçilip seçilmediğini ölçmez.
+=== exit 0
+=== yapi satirlar
+# ek/<ad>.satirlar.tsv ile sınıflandırmadan önce değiştirilen kaynak satırları
+# satır	kaynakta	yerine
+(yok)
+=== yapi basliklar
+# kural 0 (ek/<ad>.basliklar.tsv), 6 (rakamsız BÜYÜK HARF -> KONU) ve 7 (hiçbir kalıba uymayan) kararları
+# satır	düzey	sınıf	kural	metin
+(yok)
+=== yapi
+kod: kira-tespit-vekalet
+KONU: 19  KUNYE: 456  ALT: 0  GOVDE: 0
+metinsiz künye: 0  konu notu: 0  tekrar (tekrar_sira > 0): 1
+dosya: 35  bayt: 1133653  en büyük dosya: 43014
+tür: bam=209  yargitay=247
+bayrak: (yok)
+KVKK maskesi (ek/maske.tsv): 25 değişiklik, 14 kayıt

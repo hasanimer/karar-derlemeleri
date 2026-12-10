@@ -170,7 +170,7 @@ Açıklanan nedenlerle; asıl davada davalılar (birleştirilen davada davacı) 
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/799623100)
 
-Davacı, yaşlı olmasından ve yalnız yaşamasından yararlanan davalılar ... ve ...’in, kendisine; “biz sana ölünceye kadar sahip çıkıp bakacağız, ayda da sana 300 TL para göndereceğiz” şeklindeki beyanlarına inanarak maliki olduğu dava konusu 1233 ada 36 sayılı parseldeki 3 no’lu bağımsız bölümünü bedelsiz olarak ve fakat satış göstererek davalılara devrettiğini, devirden sonra 2.950,00 TL tapu devir masrafı ile 6 ay boyunca 300,00’er TL’nin gönderildiğini, aldatıldığını anlaması üzerine verilen paraları iade ederek taşınmazının iadesini istediğini, davalıların ise kötüniyetli olarak 30.000,00 TL talep ettiğini ileri sürerek, tapu kaydının iptali ile adına tescilini istemiş, cevaba cevap dilekçesi ile ½ pay sahibi Hakan’ın davaya dahil edilmesini talep etmiştir.
+Davacı, yaşlı olmasından ve yalnız yaşamasından yararlanan davalılar ... ve ...’in, kendisine; “biz sana ölünceye kadar sahip çıkıp bakacağız, ayda da sana 300 TL para göndereceğiz” şeklindeki beyanlarına inanarak maliki olduğu dava konusu 1233 ada 36 sayılı parseldeki 3 no’lu bağımsız bölümünü bedelsiz olarak ve fakat satış göstererek davalılara devrettiğini, devirden sonra 2.950,00 TL tapu devir masrafı ile 6 ay boyunca 300,00’er TL’nin gönderildiğini, aldatıldığını anlaması üzerine verilen paraları iade ederek taşınmazının iadesini istediğini, davalıların ise kötüniyetli olarak 30.000,00 TL talep ettiğini ileri sürerek, tapu kaydının iptali ile adına tescilini istemiş, cevaba cevap dilekçesi ile ½ pay sahibi ...’ın davaya dahil edilmesini talep etmiştir.
 
 …
 

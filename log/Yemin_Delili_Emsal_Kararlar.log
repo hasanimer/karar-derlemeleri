@@ -1,0 +1,50 @@
+Dosya        : Yemin_Delili_Emsal_Kararlar.pdf
+Sayfa        : 2293 (incelenen: 3–2293) | Üretici: LibreOffice 24.2 | Başlık: Yemin Deliline İlişkin Emsal Kararlar
+Metin        : sayfa başına ortanca 2805 karakter; yalnız görselden oluşan sayfa: 0/2291
+Yer imi      : 28 (ilki s. 3: §1. YEMİN DELİLİNİN NİTELİĞİ VE KONUSU)
+İçindekiler  : bulunamadı
+Üst/altbilgi (atılacak): 'Sayfa # / #'×2291
+Gövde stili  : 11.5
+Başlık adayları (stil → düzey | satır sayısı | ilk örnek):
+      16b → 1 [yer imi] |      6 | s.3: §1. YEMİN DELİLİNİN NİTELİĞİ VE KONUSU
+      13b → 2 [yer imi] |     25 | s.3: I. YEMİNİN KESİN DELİL NİTELİĞİ (HMK m. 225)
+    11.5b → 3 |   3746 | s.3: Yargıtay HGK 2022/1945 K.:
+Paragraf     : satır sonu boşluk %76, sağ kenara dayanan %76 → kip: space
+Örneklem (15 sayfa): 0 görsel, 0 tablo
+Uyarılar     : yok
+Sonuç        : UYGUN
+=== convert (start-page 3 )
+Yazıldı      : ara/Yemin_Delili_Emsal_Kararlar/Yemin_Delili_Emsal_Kararlar.md (7.2 MB)
+Sayfa aralığı: 3–2293
+Başlıklar    : h1: 6, h2: 22, h3: 3746 | paragraf: 20738 | liste maddesi: 0 | aralıktaki yer imi: 28
+Başlık eşlemi: {'16b': 1, '13b': 2, '11.5b': 3} | paragraf kipi: space
+Atılan satır : üst/altbilgi 2291, --drop 0, içindekiler 0, döndürülmüş 0
+  üst/altbilgi: 'Sayfa # / #'×2291
+Not          : dosya 2 MB'ı aşıyor; --split-level ile bölümlere ayırmayı düşün
+=== verify
+Karşılaştırma motoru: pdftotext -raw | sayfa 3–2293
+Karakter (boşluksuz) : PDF 5707107 | MD 5707107
+Bilerek atılan, karşılaştırma dışı: üst/altbilgi 2291 satır / 30973 karakter
+  üst/altbilgi: 'Sayfa # / #'×2291
+PDF'te olup MD'de olmayan : 0 yer, 0 karakter
+MD'de olup PDF'te olmayan : 0 yer, 0 karakter
+Tek karakter farkı        : 0
+Sonuç: TAM EŞLEŞME — fark oranı %0.0000
+Not: bu denetim metnin eksiksizliğini ölçer; paragraf sınırlarını, başlık düzeylerini, sözcük arası boşlukları ve bilerek atılan satırların doğru seçilip seçilmediğini ölçmez.
+=== exit 0
+=== yapi satirlar
+# ek/<ad>.satirlar.tsv ile sınıflandırmadan önce değiştirilen kaynak satırları
+# satır	kaynakta	yerine
+(yok)
+=== yapi basliklar
+# kural 0 (ek/<ad>.basliklar.tsv), 6 (rakamsız BÜYÜK HARF -> KONU) ve 7 (hiçbir kalıba uymayan) kararları
+# satır	düzey	sınıf	kural	metin
+(yok)
+=== yapi
+kod: yemin-delili
+KONU: 28  KUNYE: 3746  ALT: 0  GOVDE: 0
+metinsiz künye: 0  konu notu: 0  tekrar (tekrar_sira > 0): 437
+dosya: 194  bayt: 7607542  en büyük dosya: 46078
+tür: bam=1025  yargitay=2721
+bayrak: (yok)
+KVKK maskesi (ek/maske.tsv): 348 değişiklik, 178 kayıt

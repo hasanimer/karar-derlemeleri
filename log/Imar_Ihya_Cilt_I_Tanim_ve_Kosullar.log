@@ -1,0 +1,49 @@
+Dosya        : Imar_Ihya_Cilt_I_Tanim_ve_Kosullar.pdf
+Sayfa        : 335 (incelenen: 3–335) | Üretici: LibreOffice 24.2 | Başlık: Taşınmazlarda İmar-İhya Davasına İlişkin Emsal Kararlar
+Metin        : sayfa başına ortanca 2927 karakter; yalnız görselden oluşan sayfa: 0/333
+Yer imi      : 8 (ilki s. 3: §1. İMAR-İHYANIN TANIMI VE YASAL DAYANAĞI)
+İçindekiler  : bulunamadı
+Üst/altbilgi (atılacak): 'Sayfa # / #'×333
+Gövde stili  : 11.5
+Başlık adayları (stil → düzey | satır sayısı | ilk örnek):
+      16b → 1 [yer imi] |      2 | s.3: §1. İMAR-İHYANIN TANIMI VE YASAL DAYANAĞI
+      13b → 2 [yer imi] |      9 | s.3: I. İMAR-İHYANIN TANIMI: EMEK VE MASRAFLA TARIMA
+    11.5b → 3 |    450 | s.3: Yargıtay İBK 2004/1 E., 2010/1 K.:
+Paragraf     : satır sonu boşluk %78, sağ kenara dayanan %79 → kip: space
+Örneklem (15 sayfa): 0 görsel, 0 tablo
+Uyarılar     : yok
+Sonuç        : UYGUN
+=== convert (start-page 3 )
+Yazıldı      : ara/Imar_Ihya_Cilt_I_Tanim_ve_Kosullar/Imar_Ihya_Cilt_I_Tanim_ve_Kosullar.md (1.1 MB)
+Sayfa aralığı: 3–335
+Başlıklar    : h1: 2, h2: 6, h3: 450 | paragraf: 2785 | liste maddesi: 0 | aralıktaki yer imi: 8
+Başlık eşlemi: {'16b': 1, '13b': 2, '11.5b': 3} | paragraf kipi: space
+Atılan satır : üst/altbilgi 333, --drop 0, içindekiler 0, döndürülmüş 0
+  üst/altbilgi: 'Sayfa # / #'×333
+=== verify
+Karşılaştırma motoru: pdftotext -raw | sayfa 3–335
+Karakter (boşluksuz) : PDF 859422 | MD 859422
+Bilerek atılan, karşılaştırma dışı: üst/altbilgi 333 satır / 3892 karakter
+  üst/altbilgi: 'Sayfa # / #'×333
+PDF'te olup MD'de olmayan : 0 yer, 0 karakter
+MD'de olup PDF'te olmayan : 0 yer, 0 karakter
+Tek karakter farkı        : 0
+Sonuç: TAM EŞLEŞME — fark oranı %0.0000
+Not: bu denetim metnin eksiksizliğini ölçer; paragraf sınırlarını, başlık düzeylerini, sözcük arası boşlukları ve bilerek atılan satırların doğru seçilip seçilmediğini ölçmez.
+=== exit 0
+=== yapi satirlar
+# ek/<ad>.satirlar.tsv ile sınıflandırmadan önce değiştirilen kaynak satırları
+# satır	kaynakta	yerine
+(yok)
+=== yapi basliklar
+# kural 0 (ek/<ad>.basliklar.tsv), 6 (rakamsız BÜYÜK HARF -> KONU) ve 7 (hiçbir kalıba uymayan) kararları
+# satır	düzey	sınıf	kural	metin
+(yok)
+=== yapi
+kod: imar-ihya-c1
+KONU: 8  KUNYE: 450  ALT: 0  GOVDE: 0
+metinsiz künye: 0  konu notu: 0  tekrar (tekrar_sira > 0): 0
+dosya: 29  bayt: 1142416  en büyük dosya: 43402
+tür: yargitay=450
+bayrak: (yok)
+KVKK maskesi (ek/maske.tsv): 35 değişiklik, 24 kayıt

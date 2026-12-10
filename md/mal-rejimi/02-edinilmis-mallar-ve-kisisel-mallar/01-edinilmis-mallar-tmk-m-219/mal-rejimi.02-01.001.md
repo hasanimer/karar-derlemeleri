@@ -1,212 +1,308 @@
 ---
 derleme: "Mal Rejiminin Tasfiyesine İlişkin Emsal Kararlar"
 kod: mal-rejimi
-surum: ""
+surum: "V2"
 derleyen: "Av. Hakan Dimdik (x.com/hakandimdik)"
 konu:
   - "§2. EDİNİLMİŞ MALLAR VE KİŞİSEL MALLAR"
   - "I. EDİNİLMİŞ MALLAR (TMK m. 219)"
 bolum: "02-01"
-parca: "1/7"
-sira: "1114-1144"
-karar_sayisi: 31
+parca: "1/5"
+sira: "382-399"
+karar_sayisi: 18
 sonraki: "mal-rejimi.02-01.002.md"
-kaynak_pdf: "https://drive.google.com/file/d/1dH645N1EIDHusmCfsWvNWn2kyTim3a8q/view"
+kaynak_pdf: "https://drive.google.com/file/d/1hZqKdm3U7Es9saYituJdoA8EoQ2CKtsu/view"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."
 ---
 
 # I. EDİNİLMİŞ MALLAR (TMK m. 219)
 
-> Av. Hakan Dimdik, "Mal Rejiminin Tasfiyesine İlişkin Emsal Kararlar" › §2. EDİNİLMİŞ MALLAR VE KİŞİSEL MALLAR › I. EDİNİLMİŞ MALLAR (TMK m. 219) · parça 1/7 · sıra 1114-1144. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Mal Rejiminin Tasfiyesine İlişkin Emsal Kararlar" › §2. EDİNİLMİŞ MALLAR VE KİŞİSEL MALLAR › I. EDİNİLMİŞ MALLAR (TMK m. 219) · parça 1/5 · sıra 382-399. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
-## Yargıtay HGK 2026/267 K.
+## Yargıtay HGK 2025/646 K.
 
-Dolayısıyla somut olayın koşullarında davacı kocanın boşanma davasının kesinleştiği gün Mahkemeye sunduğu dilekçe ile evlilik dönemi içinde edinilmiş mallara ilişkin olarak mal rejiminin tasfiyesinden kaynaklanan alacak hakkından vazgeçtiğinin ve bu katılma alacağına dair hakkını boşandığı eşi olan davalıya hibe ettiğinin kabulü gerekmektedir.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196623900)
 
-## Yargıtay HGK 2025/498 K.
+Davacı vekili dava dilekçesinde; tarafların 16.08.2002 tarihinde evlendiklerini, evlendikten kısa bir süre sonra müvekkilinin ısrarı ve desteği ile tapuda davalı adına kayıtlı bulunan taşınmazın satın alındığını ileri sürerek dava konusu taşınmazın 1/2 payının müvekkili adına tesciline, bunun mümkün olmaması hâlinde fazlaya ilişkin hakları saklı kalmak üzere şimdilik 20.000,00 TL katılma alacağının müvekkiline ödenmesini talep etmişken, 19.01.2017 tarihli ıslah dilekçesi ile 575.000,00 TL katılma alacağının müvekkiline ödenmesine karar verilmesini talep etmiştir.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1171882500)
+…
 
-Edinilmiş mallara katılma rejiminin tasfiyesi için tasfiyeye konu malın hangi grupta yer aldığının belirlenmesi zorunludur. Zira mal varlığının yer aldığı grup, bu mal varlığının tasfiyeye girip girmeyeceği veya tasfiyeye girmesi hâlinde ne şekilde tasfiye edileceği açısından büyük önem taşımaktadır. Ayrıca belirtmek gerekir ki; edinilmiş mallara katılma rejiminde kural, mal gruplarının değişmezliğidir. 4721 sayılı Kanun'un 221. maddesinin 1 ve 2. fıkraları ile açıklanan istisnalar dışında, eşler; mal gruplarını değiştiremezler, aksine ilişkin sözleşmeler geçersizdir. Bir eşin bütün malları, aksi ispat edilinceye kadar edinilmiş mal olarak kabul edilir (TMK md. 222/3).
+Davalı vekili cevap dilekçesinde; tüm iddiaları inkârla, evlilik süresince aile konutu olarak kullanılan taşınmazın evlendikten beş ay sonra 14.01.2003 tarihinde müvekkili tarafından satın alındığını, aşamalardaki beyanlarında malın edinim kaynağının müvekkilin babasına ait ...’deki iş hanının satışından gelen para olduğunu, satıştan elde edilen para ile yaklaşık aynı tarihlerde ve aynı semtte biri dava konusu olan müvekkile, diğerleri müvekkilin annesi ve ablasına olmak üzere üç adet daire alındığını belirterek dava konusu taşınmazın kişisel mal olduğunu ve davacının katılma alacağının bulunmadığını savunmuştur.
 
-## Yargıtay HGK 2022/850 K.
+…
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/790219800)
+Türk Medeni Kanunu'nun 219. maddesinde düzenleme altına alınan yasal mal rejiminin tasfiyesine konu edinilmiş mal; her bir eşin, mal rejiminin devamı süresince karşılığını vererek elde ettiği malvarlığı değerleri olarak tanımlanmıştır. Buna göre bir malvarlığının edinilmiş mal sayılabilmesi için öncelikle; mal rejimin devamı süresince edinilmesi ve malvarlığının karşılığı verilerek elde edilmiş olması gerekir. 4721 sayılı Kanun'la yasal mal rejimi olarak benimsenen edinilmiş mallara katılma rejiminin amacı; eşlerin evlilik akdi ile gerçekleştirdiği kader birliği ve adalet duygusunun ekonomik alanda da kendini gösterme çabasıdır. Yasal mal rejiminin devamı süresince; eşlerin evlilik birliğine sağladıkları maddi ve manevi tüm emeklerinin karşılığı olarak, her bir eşin diğer eşin artık değeri üzerinden yarı oranında alacak hakkına sahip olacağı kabul edilmiştir. Dolayısıyla rejimin tasfiyesindeki ana amaç, tarafların ekonomik gücünü arttırmak değil eşler arasındaki ekonomik adaletin sağlanmasından ibarettir.
 
-Bilindiği üzere TMK’nın 202. maddesinin 1. fıkrası uyarınca eşler arasında edinilmiş mallara katılma rejiminin uygulanması asıldır. Yasal mal rejimi olan edinilmiş mallara katılma rejimine yönelik düzenlemeler TMK’nın 218 ilâ 241. maddeleri arasında yer almaktadır. Edinilmiş mallara katılma rejimi, edinilmiş mallar (TMK m. 219) ile eşlerden her birinin kişisel mallarını (TMK m. 220-221) kapsar.
+Dosya kapsamı bir bütün olarak değerlendirildiğinde; davalının babasına ait iş hanının satışından elde edildiği anlaşılan 500.000 USD'nin 20.06.2002 tarihinde davalının hesabına yatırıldığı, bu para ile 17.07.2002 tarihinde davalının annesine ev alındığı, hemen sonra tarafların 16.08.2002 tarihinde evlendikleri, bu tarihten çok kısa bir süre sonra 29.08.2002 tarihinde davalının ablasına bir ev daha alındığı, tanık beyanlarından açıkça anlaşıldığı üzere eşlerin evlilik öncesi ev bulamadıkları için kısa bir süre kirada oturdukları ve iş hanının satışından elde edilen para ile davaya konu meskenin 14.01.2003 tarihinde satın alındığı, dosyada mevcut 05.04.2018 tarihli bilirkişi raporuna göre alınan üç evin de aynı semtte ve rakamsal olarak birbirine eş değer olduğu gibi alım tarihlerinin de birbirine yakınlığı gözetildiğinde mal rejiminin yürürlüğe girmesinden dört ay sonra alınan dava konusu evin edinilmiş mal grubunda olmadığı, evin alımında yapılması gereken ödemenin davalının kişisel malvarlığı grubundan karşılanarak satın alındığının kabulü gerekir.
 
-## Yargıtay HGK 2022/123 K.
+…
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/759612800)
+Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarıda açıklanan değişik gerekçe ve nedenlerden dolayı 6100 sayılı Kanun'un 371 inci maddesi gereğince BOZULMASINA …
 
-Türk Medeni Kanunu’nun 219. maddesinin 1. fıkrasında yer alan “Edinilmiş mal, her eşin bu mal rejiminin devamı süresince karşılığını vererek elde ettiği malvarlığı değerleridir” şeklindeki tanıma göre edinilmiş mal kavramının üç unsurdan oluştuğunun kabulü gerekir. Bunlardan ilki; edinilmiş mal, mal rejiminin devamı süresince diğer bir ifadeyle yasal mal rejiminin başlangıcından sonuna kadar olan süreç içinde edinilmiş olmalıdır. Bu unsur gereğince eşler arasında yasal mal rejiminin başladığı tarihten önce edinilmiş olanlar ile mal rejiminin sona ermesinden sonra edinilmiş olan malvarlıkları diğer unsurlara bakılmaksızın, o eşin kişisel malı sayılır. İkincisi “karşılığı verilerek edinilmiş” olmalıdır, kaldı ki bu unsur esasen “edinilmiş mal” tanımının başlıca koşuludur, zira bir malın yasal mal rejimi kapsamında edinilmiş mal sayılması, bu malın ivazlı şekilde elde edilmiş olmasına bağlıdır. Üçüncü unsur ise; bir eşin edinilmiş malından bahsedilmek için kural olarak o malın mülkiyet hakkına sahip olunması gerekir.
+## Yargıtay HGK 2022/79 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/755796200)
+
+Davacı vekili dava dilekçesinde; tarafların 31.08.1994 tarihinde evlendiklerini, Ankara 3. Aile Mahkemesinin 19.03.2012 tarihli ve 2010/868 E., 2012/436 K. sayılı kararı ile boşandıklarını, evlilik birliği içerisinde aile konutu olarak kullanılan taşınmazın davalı adına kayıtlı olduğunu, davalının mal rejiminden kaynaklanan alacak hakkını davacıya ödemediğini ileri sürerek bu taşınmaza ilişkin artık değere katılma alacağının davalıdan alınarak davacıya ödenmesine karar verilmesini talep etmiştir.
+
+…
+
+14\. 01.01.2002 tarihinde yürürlüğe giren 4721 sayılı TMK’nın 202. maddesinin 1. fıkrası uyarınca eşler arasında edinilmiş mallara katılma rejimi kabul edilmiştir. Yasal mal rejimi olan edinilmiş mallara katılma rejimine yönelik düzenlemeler TMK’nın 218 ilâ 241. maddeleri arasında yer almaktadır. Edinilmiş mallara katılma rejimi, edinilmiş mallar (TMK m. 219) ile eşlerden her birinin kişisel mallarını (TMK m. 220-221) kapsar.
+
+…
+
+Davacının temyiz itirazının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici Madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA …
+
+## Yargıtay HGK 2021/1728 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/736989200)
+
+Davacı vekili dava dilekçesinde; tarafların 19.06.2003 tarihinde evlendiklerini, Eskişehir 2. Aile Mahkemesinin 2013/331 E., 2014/40 K. sayılı kararı ile boşandıklarını, müvekkilinin evlilik birliğinin ömür boyu süreceği düşüncesiyle kendi adına kayıtlı kişisel malı niteliğindeki taşınmazını 29.11.2006 tarihinde 35.000TL bedel karşılığında davalıya sattığını, satılan bu taşınmazın Türk Medeni Kanunu hükümleri uyarınca edinilmiş mal olduğunu, taşınmazın davalıya devrinden sonra davalının çeşitli bahaneler uydurarak ailesinin yanına gittiğini ileri sürerek mal rejiminden kaynaklanan alacağın davalıdan tahsiline karar verilmesini talep etmiştir.
+
+…
+
+Davalı vekili cevap dilekçesinde; tüm iddiaları inkârla, davacının çok sayıda taşınmazının bulunduğunu, satış tarihinde müvekkiline bu evi satmasını gerektirecek bir durumunun olmadığını, davacının taşınmazı bağış kastı ile davalıya devrettiğini, müvekkilinin edinilen malın karşılığını ödeyecek güçte bulunmadığını, işlemi satış kabul edilmesi durumunda dahi tarafların karşılıklı yükümlülüklerini ifa etmeleri nedeniyle davacının alacak talep etmesinin hukuken mümkün olmadığını belirterek davanın reddini savunmuştur.
+
+…
+
+Somut olayda, tapuda satış görünen işlemin bağış olduğu yani resmi işlemin muvazaalı yapıldığı yazılı belge ile kanıtlanamamıştır. TMK'nun 222/son. maddesine göre davalı eş satın aldığı tasfiyeye konu taşınmazın kişisel malı olduğunu kanıtlayamamıştır. Tasfiyeye konu taşınmazın TMK'nun 219.maddesi uyarınca edinilmiş mal olduğunun kabulü ile davacının artık değere katılma alacağının bulunduğunun kabulü gerekir.
+
+…
+
+Davacı vekilinin temyiz itirazının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici Madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2021/889 K.
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686098300)
 
+Davacı-karşı davalı vekili 25.03.2016 tarihli ıslah dilekçesi ile; katılma alacağı davalarını daha önce 5.000TL üzerinden açtıklarını, fazlaya ilişkin hakları saklı kalmak üzere dava konusu Mahmudiye Mahallesi 42 no'lu bağımsız bölüm için 65.000TL, Tece'de bulunan daire için 20.000TL, ... Sağlık Hizmetleri Turizm İnş.
+
+…
+
+15\. 01.01.2002 tarihinden itibaren yürürlüğe giren TMK ise, edinilmiş mallara katılma rejimini yasal (kural) mal rejimi olarak benimsemiş olup; taraflarca mal ayrılığı, paylaşmalı mal ayrılığı ve mal ortaklığı rejimlerinden biri de istenilirse seçilebilecektir (TMK m. 202; 4722 s. Türk Medeni Kanunu'nun Yürürlüğü ve Uygulama Şekli Hakkında Kanun m. 10).
+
 Türk Medeni Kanunu ile kabul edilen edinilmiş mallara katılma rejimi, edinilmiş mallar ile eşlerden her birinin kişisel mallarını kapsar (TMK m. 218). Edinilmiş malı tanımlayan TMK’nın 219. maddesi ''Edinilmiş mal, her eşin bu mal rejiminin devamı süresince karşılığını vererek elde ettiği malvarlığı değerleridir.
 
-## Yargıtay HGK 2019/1370 K.
+…
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579508800)
+Davacı-karşı davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerle 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Geçici 3. maddesine göre uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 429. maddesi gereğince BOZULMASINA …
 
-01.01.2002 tarihinde yürürlüğe giren 4721 sayılı Türk Medeni Kanunu'nda (TMK) ise "edinilmiş mallara katılma" rejimi yasal mal rejimi olarak kabul edilmiştir. Anılan mal rejiminde, eşler arasındaki dayanışmanın bir gereği olarak, evlilik birliği içinde edinmiş mallar üzerinde diğer eşe bir alacak hakkı tanınmıştır. Öğretide “katılma alacağı” olarak adlandırılan bu alacak "edinilmiş mallara katılma" rejimine ilişkin bir kavram olup, TMK’nın 218-241. maddelerinde düzenlenmiştir.
+## Yargıtay HGK 2019/561 K.
 
-## Yargıtay HGK 2018/469 K.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/520423800)
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/402701700)
+Davalı, adına kayıtlı araç bulunmadığını, arkadaşına ait aracı zaman zaman ödünç alarak kullandığını bildirerek davanın reddini savunmuştur.
 
-Bundan ayrı, TMK'nun 222. maddesi son fıkrası hükmüne göre; bir eşin 01.01.2002 tarihinden sonra edindiği bütün malları aksi ispat edilinceye kadar edinilmiş mal olarak kabul edileceği tartışmasızdır. Aksini ispat eden eş (kişisel mal -kişisel mal yerine geçen kain değer), iddiasını ispatlamakla yükümlüdür. TMK'nun 222. maddesi kapsamında, yasa ile adi karine olarak edinilmiş mal hükmünde bulunan bir mala ilişkin katılma alacağı talebinde bulunan davacının, malın alımında katkı sağlaması gerekmediği, yasadan dolayı katılma alacağı bulunduğu tartışmasızdır. Bu kapsamda; dava konusu evin yapım tarihi taraflara açıklatılmamıştır. Davacı tanığı ... ise tarafların 2005-2006 yıllarında köy içindeki eski bir avluya iki katlı yeni bir ev yaptıklarını bildirmiştir.
-Bu durumda, taraflara uyuşmazlık konusu evin inşaatının başlama ve bitiş tarihlerinin açıklattırılması, bu konuda evin inşaatına başlama ve bitirme tarihlerinin 01.01.2002 tarihinden önce veyahut sonra olup olmadığının belirlenmesi, 01.01.2002 tarihinden önce ise yukarıda açıklandığı üzere, hakkaniyet ve fedakarlığın denkleştirilmesi ilkesi ve 6098 sayılı TBK'nun 50. ve 51. maddeleri kapsamda uygun bir katkı payı alacağına hükmedilmesi, 01.01.2002 tarihinden sonra ise 4721 sayılı TMK'nun edinilmiş mallara katılma alacağını düzenleyen hükümleri çerçevsinde iddia ve savunma kapsamında toplanan ve toplanacak tüm deliller birlikte değerlendirilerek uyuşmazlığın çözümüne gidilmesi gerekirken, eksik araştırma ve inceleme ile hüküm kurulması isabetsizdir...."…
+Mahkemece, niza konusu aracın davalı adına kayıtlı olmadığı ve aracın varlığının kanıtlanamadığı gerekçesiyle davanın reddine karar verilmiştir. Hüküm, davacı vekili tarafından temyiz edilmiştir.
 
-## Yargıtay HGK 2014/843 K.
+…
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/84078400)
+Davacı taraf, niza konusu aracın evlilik birliği içinde satın alınmasına rağmen trafik sicilinde devrinin yapılmadığı iddiasıyla talepte bulunmuş; davalı taraf ise arkadaşı adına kayıtlı aracı kullanmak üzere bazı zamanlar aldığını, adına kayıtlı bulunmadığı gibi, satın da alınmadığını savunmuştur. Niza konusu aracın trafik sicilinde davalı adına kayıtlı olmadığı ihtilaf konusu değildir. Temyiz incelemesine konu dava, boşanma davasıyla birlikte açılmış ve tefrik edilmiştir.
 
-Katılma alacağına konu edilen taşınmazlar ile otomobil bakımından ise; öncelikle edinilmiş mallara katılma rejimi açısından bu malların niteliklerinin belirlenmesi gerekmektedir. Bu nedenle tarafların sunduğu deliller çerçevesinde değerlendirme yapılmalı, gerektiğinde bu konuda TMK m. 222 uyarınca sonuca gidilmelidir. Davaya konu taşınır ve taşınmazların edinilmiş mal olduğu tespit edildiği takdirde, eklenecek değerlerden (TMK.m.229) ve denkleştirmeden (TMK.m.230) elde edilen miktarlar nazara alınmak suretiyle, edinilmiş malların değerinden (TMK.m.219) mallara ilişkin borçlar çıkarıldıktan sonra kalan değerin (TMK.m.231) yarısı üzerinden davacını katılma alacağının (TMK.m.236/1) bulunduğunun kabulü gerekir. Artık değerin belirlenmesinde, davaya konu taşınır ve taşınmazların tasfiye tarihindeki değerlerinin belirlenmesinde yasal zorunluluk bulunduğundan, bu konuda keşif ve gerektiğinde uzman bilirkişi/bilirkişilerden denetime elverişli rapor alınmalıdır.
+…
 
-## Yargıtay HGK 2013/1601 K.
+Hukuk Genel Kurulunda yapılan görüşmeler sırasında, araç üçüncü kişi adına kayıtlı olsa bile, gerek birbirini doğrulayan tanık beyanları gerekse dava konusu aracın kasko ödemesinin davalı tarafından yapılması hususları birlikte dikkate alındığında dava konusu aracın evlilik birliği içinde davalı tarafından edinildiğinin kanıtlandığı, zira muvazaa iddiasının her türlü delil ile ispatının mümkün olduğu, o hâlde mahkemece aracın tam olarak hangi tarihte alındığı belirlendikten sonra dava konusu aracın 01.01.2002 tarihinden önce edinildiğinin belirlenmesi hâlinde, tarafların evlenme tarihinden edinim tarihine kadar gelir bilgilerinin getirtilerek usule uygun şekilde davacının katkı payı alacağının tespiti, aracın 01.01.2002 tarihinden sonra edinildiğinin saptanması hâlinde ise davacının katılma alacağının TMK'nın 219, 231, 235 ve 236. maddelerine göre belirlenmesi gerektiğine işaret eden Özel Daire bozma kararının yerinde olduğu ve direnme hükmünün bozulması gerektiği yönünde ileri sürülen görüş Kurul çoğunluğu tarafından benimsenmemiştir.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77625700)
+…
 
-Taraflar 26.05.2002 tarihinde evlenmiş, 12.10.2009 tarihinde açılan anlaşmalı boşanma kararının 13.10.2009 tarihinde kesinleşmesiyle boşanmışlardır. Evlilik tarihinden boşanma davasının açıldığı 12.10.2009 tarihine kadar eşler başka bir mal rejimini de seçtiklerini ileri sürmediklerinden aralarında yasal mal rejimi olarak kabul edilen edinilmiş mallara katılma rejimi geçerlidir ( TMK.m. 202,4722 S.K.m.10). Eşler arasındaki yasal mal rejimi boşanma davasının açıldığı tarihte sona ermiştir (TMK.m.225/2). Eldeki davaya konu olan mesken eşler arasında edinilmiş mallara katılma rejiminin geçerli olduğu dönemde 28.12.2007 tarihinde davalı eş (koca) adına alınmıştır. Her iki eşte çalışmakta olup, belirli bir gelire sahip oldukları anlaşılmaktadır. Ancak, edinilmiş mallara katılma rejimi döneminde edinilen mallardan kaynaklanan katılma alacağı açısından istekte bulunan eşin çalışıp çalışmamasının yada bir gelire sahip bulunup bulunmamasının herhangi bir önemi bulunmamaktadır. Kanun gereği, diğer eşin edinilmiş malları üzerinde yarı oranında katılma alacağı hakkı mevcuttur (TMK.m.236/1).
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının reddi ile direnme kararının ONANMASINA …
 
-## Yargıtay HGK 2013/816 K.
+## Yargıtay HGK 2019/419 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77396300)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/512391700)
 
-4721 Sayılı Türk Medeni Kanunu’na bakıldığında, yasal mal rejimi olarak kabul edilen edinilmiş mallara katılma rejiminde, katılma alacağına özgü olarak bir zamanaşımı süresi öngörülmemiştir. Bu durum, edinilmiş mallara katılma rejiminden doğan katılma alacağına uygulanacak zamanaşımı konusunda tartışmalara neden olmuştur (Kılıçoğlu, Ahmet: “Katılma Alacağında Zamanaşımı”, Fırat Öztan’a Armağan, C. I, Ankara 2010, s. 1289; Acar, Faruk: Aile Konutu, Mal Rejimleri, Eşin Yasal Miras Payı, 3.B, Seçkin Yayınevi, Anaka 2012, s. 275; Sonsuzoğlu, Elif: Medeni Kanun’da Mal Rejimi Düzenlemeleri ve Vergi Hukukundaki Etkileri, Legal Yayıncılık, İstanbul 2006, s. 50; Özuğur, Ali İhsan: Mal Rejimleri, 5. B. , Seçkin Yayınevi, Ankara 2008, s. 82).
+Davalı vekili, dava konusu taşınmaz bedeli davalının çalışmasıyla ödendiğinden davanın reddine karar verilmesini savunmuştur.
 
-## Yargıtay HGK 2013/520 K.
+…
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/86946200)
+Mahkemece, davanın reddine karar verilmişse de, bu görüşe katılmak mümkün bulunmamaktadır. Taşınmaz 25.09.2006 tarihinde tapuda satış gösterilmek suretiyle davalı adına tapuya tescil edilmiştir.
 
-Bu açıklamalar ışığında katılma alacağının niteliğine baktığımızda; katılma alacağının kanundan doğan bir (parasal) alacak hakkı olduğu görülür(AKINTÜRK, Turgut/ATEŞ KARAMAN, Derya: Türk Medeni Hukuku: Aile Hukuku, C. 2, 14. B., Beta Yayınevi, İstanbul 2012, s. 174; ZEYTİN, Zafer: Edinilmiş Mallara Katılma Rejimi ve Tasfiyesi, 2. B, Seçkin Yayınevi, Ankara 2008, s. 234; YETİK, Nurten: Boşanma, Anlaşmalı Boşanma ve Mal Rejimleri, 3. B, Bilge Yayınevi, Ankara 2008, s. 128; KIRMIZI, Mustafa: Edinilmiş Mallara Katılma Rejimi ve Aile Konutu, Yargın Hukuk Yayınları, İstanbul 2012, s. 245). Bu niteliği gereğiyle; katılma alacağının doğumuyla bu alacak artık temlik edilebilir, haczedilebilir ve rehnedilebilir(GÜMÜŞ, Mustafa Alper: Teori ve Uygulamada Evliliğin Genel Hükümleri ve Mal Rejimleri, Vedat Kitapçılık, İstanbul 2008, s. 380). Katılma alacağı kanundan doğan bir alacak olduğundan, TMK m. 5 yollaması ile Borçlar Kanunu genel hükümlerinin bu alacak bakımından da uygulanacağı açıktır(ŞIPKA, Şükran: “Edinilmiş Mallara Katılma Rejiminde, Tasfiyeyi ve Katılma Alacağını Talep Hakkına İlişkin Zamanaşımı Süreleri”, Bilge Öztan’a Armağan, Turhan Kitabevi, Ankara 2008, s. 843)…
+…
 
-## Yargıtay HGK 2013/494 K.
+Dava, katılma alacağı istemine ilişkindir.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/45611200)
+Davacı vekili, müvekkili ile davalının 1973 yılında evlendiklerini, şiddetli geçimsizliğe dayalı boşanma davası açıldığını ve davanın hâlen derdest olduğunu, evlilik birliği içerisinde edinilen 5290 ada 16 parsel B blok 4. Kat 7 nolu (eski 653 ada 9 parsel 7 nolu) bağımsız bölümün davacı ...'in babası ...'dan davacı ... ve ...'a miras olarak kaldığını, davacı dâhil tüm mirasçıların hisselerini davalı ...'ye 25.09.2006 tarihinde bedelsiz olarak tapuda devrettiklerini ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydı ile şimdilik 10.000TL katılma alacağının dava tarihinden geçerli yasal faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
-Dosya arasında bulunan bilgi ve belgelere göre; taraflar 27.03.1986 tarihinde evlenmiş, 03.09.2007 tarihinde açılan boşanma davasının kabulüne ilişkin hükmün 15.09.2008 tarihinde kesinleşmesiyle boşanmışlardır. Başka mal rejimi seçilmediğinden; taraflar arasında 01.01.2002 tarihine kadar 743 sayılı TKM.nun 170.maddesi gereğince mal ayrılığı, bu tarihten mal rejiminin sona erdiği boşanma davasının açılma tarihine kadar yasal edinilmiş mallara katılma rejimi geçerlidir (4721 sayılı TMK.nun 202 m). TMK.nun 225.maddesi uyarınca başka bir mal rejimi seçilemediğinden (eşler tarafından) boşanma davasının açılmasıyla yasal edinilmiş mallara katılma rejimi sonra ermiştir. Dava konusu taşınmaz, davalı eş Nuri tarafından 25.02.2004 tarihinde edinildiğine göre; taraflar arasındaki uyuşmazlığın edinilmiş mallara katılma rejimi kuralları gereğince çözüme kavuşturulması gerektiği konusunda duraksamamak gerekir. (TMK.m. 218, 219, 229, 230, 231, 232, 235, 236).
+…
 
-## Yargıtay HGK 2012/629 K.
+Tasfiyeye konu taşınmaz, davalı tarafından edinildiği tarih itibariyle edinilmiş mal niteliğinde olup aksi davalı tarafça TMK’nın 6. ve 222. maddeleri uyarınca kanıtlanamadığına göre mahkemece davacının değer artış payı ve katılma alacağına yönelik istekleri bakımından bozma kararında belirtilen şekilde araştırma yapılarak tasfiyeye konu taşınmaz yönünden bozmadan sonra verilecek karar tarihi itibariyle sürüm (rayiç) değeri belirlenerek davacı lehine katılma alacağına hükmedilmelidir.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77360200)
+…
 
-Ön soruna ilişkin uyuşmazlığın çözümü için, katılma alacağı davasının niteliğinin de irdelenmesinde yarar bulunmaktadır: Yukarıda bahsedilen yasal mal rejimi olan edinilmiş mallara katılma rejiminde yer alan ilkelerden biri de, bu rejimin kural olarak nispi hak tanıması ilkesidir.Başka bir deyişle, rejim süresince edinilen mallara ilişkin eşlerin bir alacak hakkı yani şahsi bir hakkı söz konusudur. Yoksa rejim süresince edinilen mallarda eşler ayni hak sahibi değillerdir.(İstisna TMK 240.madde) Mal rejimi sona erdiğinde eşlerin edinilmiş mallara ilişkin artık değerler üzerinde karşılıklı alacak hakları bulunmaktadır.
+SONUÇ: Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında açıklanan nedenlerden dolayı 6100 sayılı Hukuk Muhakemeleri Kanunu’nun Geçici 3’üncü maddesi atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429’uncu maddesi gereğince BOZULMASINA …
 
-## Yargıtay 2. HD 2026/4561 K.
+## Yargıtay HGK 2018/1550 K.
 
-Yukarıda açıklanan kanuni düzenleme ve ilkeler uyarınca yapılan incelemede; davacı erkek noterde dava konusu taşınmaza yönelik hak ve taleplerinden ileriye dönük vazgeçtiğini düzenleyen bir feragatname imzalamış ise de; noterde tek taraflı olarak düzenlenen bu feragatname, mal rejiminden doğan haklardan feragat niteliğinde olmayıp mahkemece bu feragatnameye geçerlilik tanınmaması yerinde ise de, davanın yukarıda yazılı gerekçeyle reddi de doğru görülmemiştir. Şöyle ki tarafların 23.06.1993 tarihinde evlendiği, 26.09.2019 tarihinde açılan boşanma davası sonucu 2021 tarihinde kesinleşen ilamla boşandıkları, taşınmazın edinme tarihi itibariyle (07.09.2016) edinilmiş mal olduğu, evlilik birliği içerisinde edinilen bu taşınmazın bazı ödemelerinin kadının çalışması karşılığında yapılmasının taşınmazın edinilmiş mal olması kuralını değiştirmeyeceği ancak davalı kadının tasfiye konusu taşınmazın bir kısmının kardeşi ve yengesi tarafından verilen paralarla alındığına yönelik kişisel mal savunması bulunduğu anlaşılmıştır.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/457021800)
 
-## Yargıtay 2. HD 2025/12024 K.
+Davalı vekili, dava konusu evin vekil edenine ait yüklü miktardaki ziynetlerin satılması ve annesinin maddi yardımı ile alındığını, davacının katkısı bulunmadığını açıklayarak davanın reddine savunmuştur.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205401200)
+…
 
-Yukarıda açıklanan kanuni düzenleme ve ilkeler uyarınca yapılan incelemede; somut olayda, Mahkemece, tasfiye konusu taşınmazların edinilmiş mal olduğuna yönelik kabulü yerinde ise de, edinilmiş mal oranına yönelik yapılan araştırma ve inceleme yeterli değildir. Şöyle ki, davalının çektiği kredilerin teminatı amacıyla tasfiye konusu taşınmazlar üzerine ipotekler kurulduğu, tasfiye konusu taşınmazların bedelinin tamamının ya da bir kısmının işbu krediler ile karşılanıp karşılanmadığının araştırılmadığı anlaşılmaktadır. O halde, Mahkemece, ilgili bankalardan taşınmazların üzerideki ipoteklerin sebebini oluşturan kredi sözleşmesi ve kredi borcu ödeme tablosu getirtilerek, kredilerin taşınmazların edinilmesinde kullanılıp kullanılmadığı belirlenerek sonucuna göre, katılma alacağının hesaplanması gerekirken yazılı şekilde eksik araştırma ve inceleme ile karar verilmesi hatalı olmuş, bozmayı gerektirmiştir.
+Davacı, evlilik birliği içerisinde edinilen taşınmaza katkısını ileri sürerek katkısı oranında öncelikle dava konusu taşınmazın tapu kaydının iptali ile adına tesciline istemiştir. Dava konusu taşınmaz evlilik birliği içerisinde yasal edinilmiş mallara katılma rejimi döneminde edinilmiş olup TMK.nun 706 (MK. 634 md) maddesi gereğince düzenlenmiş mülkiyetin aktarımı ile ilgili resmi bir sözleşme bulunmamaktadır.
 
-## Yargıtay 2. HD 2025/11577 K.
+…
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204685800)
+Dava konusu taşınmazın edinilmesine davacının evlenmeden evvel sahip olduğu kişisel malı niteliğindeki (TMK.nun 220.md) 9388 ada 37 parselde kayıtlı 24 nolu taşınmazın 7.5.2002 tarihinde satışından elde edilen paranın değerlendirilmesi amacıyla, sonraki tarihlerde başkaca taşınmazlar alınıp satıldığı, en son 14.3.2006 tarihinde satın alınan 6135 ada 8 parselde kayıtlı 1 nolu bağımsız bölümün 20.2.2007 tarihinde satıldığı, satış bedelinin yine aynı tarihte (20.2.2007 ) edinilen dava konusu taşınmazın edinilmesinde kullanıldığı dosya kapsamından anlaşılmaktadır. Şu halde davacının kişisel mal grubundan davalının edinilmiş mal grubuna katkı yapılmış olduğundan, bu katkının yöntemine uygun bir biçimde belirlenmesi gerekmektedir. Davacının kişisel malı olan 37 parselde kayıtlı 24 numaralı taşınmazının satıldığı tarihte, taraflar arasında yasal edinilmiş mallara katılma rejimi geçerli bulunmaktadır. Diğer bir anlatımla taşınmazın satım bedeli edinilmiş mallara katılma rejimine davacı kocanın kişisel malı olarak girmiştir (TMK.nun 220/2) Edinilmiş mal değildir.
+Bu bedel kullanılarak ve ayrıca bedel eklenerek 2002'den sonra alınıp satılan taşınmazlar edinilmiş mal niteliğinde iseler de bu taşınmazlara sözü edilen miktarda kişisel mal ile katkı sağlanmış olmaktadır. Buna göre, davacı adına kişisel mal grubundan davalının edinilmiş mal grubuna katkı yapılmış olduğundan, satılarak bedeli katkı olarak verilen taşınmazın (kişisel mal olan taşınmazın satıldığı 7.5.2002 tarihindeki) uzman bilirkişiler aracılığıyla sürüm değerinin (TMK.nun 232) saptanması, davacının katkı yaptığı bu tarihteki, belirlenecek dava konusu taşınmazın değerine oranının bulunması ve bu oranın dava konusu taşınmazın tasfiye tarihindeki (karar tarihine yakın bir tarihteki değer TMK.nun 235/1) sürüm değeri ile çarpılarak çıkacak miktarın değer artış payı olarak karar altına alınması gerektiği (TMK.nun 227), davacının katılma alacağı isteği (TMK.nun 236 ve 239. Mad.) bakımından ise; az yukarıda açıklanan esaslar çerçevesinde belirlenecek değer artış payı alacağı miktarının, dava konusu taşınmazın tasfiye tarihindeki sürüm değerinden düşülmesi sonucu kalan artık değerin (TMK.231 md) yarısı oranındaki miktara katılma alacağı olarak hükmedilmesi gerekir…"
 
-Mahkemece davalı kadın adına 07.09.2016 tarihinde satış yolu ile tescil edilen taşınmazın 4271 sayılı Türk Medeni Kanunu'nun 2 19... . maddeleri uyarınca edinilmiş mal olarak kabul edilerek, davanın kabulü ile davacı yararına katılma alacağına hükmedilmiş ise de; mezkur taşınmazın ilk olarak 29.01.2013 tarihinde evlilik birliliği içeresinde davacı erkek adına satış sureti ile tescil edildiği, davacı erkeğin bu taşınmazı 07.09.2016 tarihinde, davalı kadına tapuda satış yolu ile devrettiği akabinde tarafların 09.09.2016 tarihinde açılan boşanma davası sonucunda 4271 sayılı Kanun'un 166/3. maddesi uyarınca boşandıkları anlaşılmıştır. Dosya kapsamı, taşınmazın davalı kadına devir tarihi, tarafların anlaşmalı boşanmadaki imzalı beyanları bir bütün olarak değerlendirildiğinde, tarafların anlaşmalı boşanma dosyasında yer alan beyanlarının katılma alacağından feragat niteliğinde olduğu, sonrasında eldeki davanın açılmasının Türk Medeni Kanunun 2. maddesine aykırı olacak şekilde hakkın kötüye kullanılması niteliğinde olduğu, davacı tarafın katılma alacağının bulunmadığı nazara alınarak, davanın reddine karar verilmesi gerekirken, yazılı şekilde hüküm kurulması bozmayı gerektirmiştir.
+…
 
-## Yargıtay 2. HD 2025/9629 K.
+SONUÇ: Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında açıklanan nedenlerden dolayı 6100 sayılı Hukuk Muhakemeleri Kanunu’nun Geçici 3’üncü maddesi atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429’uncu maddesi gereğince BOZULMASINA …
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184959300)
+## Yargıtay 2. HD 2026/8279 K.
 
-Yukarıda açıklanan yasal düzenleme ve ilkeler uyarınca; somut olayda, Mahkemece tasfiye konusu 51... plakalı aracın edinilmiş mal olduğu kabul edilerek yazılı şekilde karar verilmiş ise de, karar hatalı olmuştur. Şöyle ki, işbu aracın 13.10.2000 tarihli sahiplik belgesine istinaden 18.03.2002 tarihinde davalı erkek adına tescil edildiği, aracın edinme tarihinin tescil tarihi değil, sahiplik belge tarihi olduğunun göz ardı edildiği anlaşılmaktadır. O halde, Mahkemece, işbu araç edinilmiş mallara katılma rejiminin başlangıcından önce davalı erkek adına edildiğinden, davalı erkeğin kişisel malı niteliğinde olduğundan işbu araç yönünden davanın reddine karar verilmesi gerekirken edinme tarihinin hatalı belirlenmesi nedeniyle yazılı şekilde karar verilmesi hatalı olmuş, bozmayı gerektirmiştir.
+Yukarıda açıklanan yasal düzenlemeler uyarınca; Mahkemece işbu taşınmaz yönünden yazılı şekilde davanın reddine karar verilmiş ise de, karar hatalı olmuştur. Şöyle ki, işbu taşınmazın edinme tarihi itibari ile edinilmiş mal olduğu (TMK md. 219/1), aksinin iddia eden eş tarafından ispatlanması gerektiği (TMK md. 222/3); davalının süresinde cevap dilekçesi ve delil listesi sunmadığı, kanuni süre geçtikten sonra davalının işbu taşınmazın bağış olduğuna yönelik savunmasını ileri sürdüğü, somut olayda savunmanın genişletilmesi ve değiştirilmesi yasağının istisnalarının da bulunmadığı anlaşılmaktadır.
 
-## Yargıtay 2. HD 2025/7721 K.
+…
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180146300)
+Davacı erkek vekilinin temyiz itirazlarının kısmen kabulü ile, temyiz olunan İlk Derece Mahkemesi kararının yukarıda (2) nolu bentte açıklanan sebeplerle BOZULMASINA …
 
-Kooperatif ödemelerinin bir kısmının mal ayrılığı bir kısmının da edinilmiş mallara katılma rejiminin geçerli olduğu dönemlerde yapılmasında; mal ayrılığı dönemindeki ödemelere her bir eşin yaptığı katkı oranı, daha sonra geçerli olacak edinilmiş mallara katılma rejimine kişisel mal olarak geçeceği kabul edilmektedir.
+## Yargıtay 2. HD 2026/7439 K.
 
-## Yargıtay 2. HD 2025/4227 K.
+Davacı kadın dava dilekçesi ile bir kısım ziynet eşyalarının erkek tarafından müşterek konuttan alındığını ve kadına iade edilmediğini ileri sürerek ziynetlerin aynen iadesini, aynen iade mümkün olmadığı takdirde bedelinin ödenmesini talep ve dava etmiştir. İlk Derece Mahkemesince müşterek konuttan alındığı iddia olunan altınların düğün takıları olup olmadığı yönünde kanaat oluşmadığı, kadın eş tarafından biriktirildiği iddia olunan altınların aile mahkemesi nezdinde ziynet alacağı davasına konu edilemeyeceği gerekçesiyle ispatlanamayan davanın reddine karar verilmiştir.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1150311600)
+…
 
-TMK'nin 219. maddesinde edinilmiş mallar, her eşin bu mal rejiminin devamı süresince karşılığını vererek elde ettiği malvarlığı değerleri olarak tanımlanmıştır. Aynı Kanun'un 220. maddesinde de kişisel mallar sayılmış olup düzenlemeye göre, eşlerden birinin yalnız kişisel kullanımına yarayan eşyalar, mal rejiminin başlangıcında eşlerden birine ait bulunan veya bir eşin sonradan miras yoluyla ya da herhangi bir şekilde karşılıksız kazanma yoluyla elde ettiği malvarlığı değerleri, manevi tazminat alacakları ve kişisel mallar yerine geçen değerler kişisel maldır.
+Hâkimin, uyuşmazlığın sağlıklı biçimde çözümlenebilmesi için tarafların iddia ve savunmalarını açıklattırma ve belirsiz hususları aydınlatma yükümlülüğü bulunduğu kuşkusuzdur. Bu kapsamda, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 31. maddesinde yer alan "hakimin davayı aydınlatma yükümlülüğü" gereğince davacı kadına açıklama yaptırılarak talep edilen ziynet eşyalarından hangilerinin düğünde kendisine takılan ziynetler, hangilerinin ise evlilik birliği içerisinde biriktirilerek edinilen ziynetler olduğu hususu duraksamaya yer vermeyecek biçimde ortaya konulmalı; bu açıklama sonucunda düğünde takıldığı belirlenen ziynet eşyaları yönünden toplanan deliller çerçevesinde hasıl olacak sonuca göre bir karar verilmesi, evlilik birliği içerisinde edinildiği belirlenen altınlar yönünden ise bunların edinilmiş mal niteliğinde bulunduğu gözetilerek eldeki davada esasa ilişkin hüküm kurulması mümkün bulunmadığından bu hususta karar verilmesine yer olmadığına karar verilmesi gerekirken eksik inceleme ve araştırma sonucu, üstelik edinilmiş mal niteliğindeki talepler yönünden de kesin hüküm oluşturacak şekilde davanın tümden reddine karar verilmesi doğru görülmemiş, bozmayı gerektirmiştir.
 
-## Yargıtay 2. HD 2024/4531 K.
+…
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1073624300)
+İlk Derece Mahkemesi kararının BOZULMASINA …
 
-Bölge Adliye Mahkemesinin yukarıda başlıkta tarih ve sayısı belirtilen kararı ile, asıl dava yönünden; davacı-davalı maaş gelirleri, evdeki çalışmaları ve ziynetleri ile katkısı olduğunu açıklayarak katkı payı alacağı istemiş ise de, evlilik birliğinin 2006 yılında kurulduğu, taraflar arasında edinilmiş mallara katılma rejimi geçerli olup edinilen malların edinme tarihleri itibariyle edinilmiş mal niteliğinde bulunduğu, eşlerin çalışma karşılığı gelirlerinin ve bu gelirlerle alınan malların da edinilmiş mal niteliğinde bulunduğu, düğünde takılan ziynetlerr davacı-davalının kişisel malı niteliği ise de, davacı-davalının kendi adına kayıtlı taşınmazın edinilmesinde kullanıldığını ileri sürdüğü, ancak bu iddianın da dosya kapsamından ispatlanmadığından Mahkemece anılan talep yönünden davanın reddine karar verilmiş olmasında bir isabetsizlik bulunmadığı gerekçesiyle; davacı-davalı kadın vekilinin başvurusunun esastan reddine karar verilmiştir.
+## Yargıtay 2. HD 2025/7728 K.
 
-## Yargıtay 2. HD 2024/4100 K.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175716800)
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1066221000)
+Yukarıda açıklanan yasal düzenleme ve ilkeler uyarınca; Mahkemece, tasfiye konusu arsanın edinilmiş mal olmadığı gerekçesiyle işbu taşınmaz yönünden davanın reddine karar verilmiş ise de, karar hatalı olmuştur. Şöyle ki, öncelikle tasfiye konusu arsa evlilik birliği içinde edinilmiş mallara katılma rejiminin geçerli olduğu dönemde erkek adına satın alındığından edinilmiş mal niteliğinde olup davalı erkeğin taşınmazın üçüncü kişiye ait olduğuna yönelik iddiası yönünden de tanık delili dışında delili bulunmadığından mevcut delil itibariyle davalı tarafından taşınmazın üçüncü kişiye ait olduğunun ispatlanamadığının kabulü hatalıdır.
 
-Ayrıca, kural olarak mal rejiminin sona erdiği sırada mevcut olan edinilmiş mallar tasfiye edilir (4721 sayılı Kanun md. 235/1). Eşlere ait kişisel ve edinilmiş mallar, mal rejiminin sonra ermesi anındaki durumlarına (nitelik, seviye, aşama vs.) göre değerlendirilir (4721 sayılı Kanun md. 228/1).
+…
 
-## Yargıtay 2. HD 2024/4057 K.
+Temyiz olunan İlk Derece Mahkemesi kararının 386 ada 11 parsel sayılı arsa yönünden BOZULMASINA …
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1065665700)
+## Yargıtay 2. HD 2025/4216 K.
 
-Bölge Adliye Mahkemesinin yukarıda başlıkta tarih ve sayısı belirtilen kararı ile, taşınmazın arsa olarak 03.04.2002 tarihinde davalı adına satın alma sureti ile edinildiği, üzerinde bulunan evin inşaat ruhsatının Ağustos/2002 yılında alınarak evin inşasına başlandığı, dolayısıyla arsa ve üzerindeki evin edinilmiş mallara katılma rejimine tabi olduğu, davalının arsa alınırken ve ev yapılırken düğünde takılan ziynetleri ve evlilik birliği içinde çalışması karşılığında kazandığı para ile birikim olarak aldığı altınların kullanıldığını iddia ettiği, evlilik birliği içinde çalışma karşılığı elde edilen para ile alınan altının kişisel mal olmayacağı, zira çalışma karşılığı elde edilen kazancın edinilmiş mal olup onunla alınan altının da edinilmiş mal olması nedeni ile davalı lehine denkleştirme alacağı hesaplanmasına gerek olmayacağı, ancak davalının arsa alınırken ve ev yapılırken düğünde takılan altınlarının da kullanıldığını iddia ettiği, kaldırma kararından sonra davalının taşınmaz için harcanan düğünde takılan altınlarını açıkladığı, ancak bu altınların taşınmaz için kullanıldığı yönündeki iddiası kapsamında yemin delilini kullanmadığı, bu konuda dinlenen tanık beyanlarının da
-soyut olması sebebi ile itibar edilemeyeceği, hal böyle olunca düğünde takılan altınların taşınmaz için harcandığının davalı tarafça ispatlanamaması sebebi ile davalı lehine denkleştirme alacağı hesaplanamayacağı, murisin ölümünden sonra murise ait mal varlığı için taksim sözleşmesi yapılmış olmasının davalı adına kayıtlı mal varlığının tasfiyesine engel olmayacağı, hal böyle olunca edinilmiş mal olan davalı adına kayıtlı taşınmaz yönünden davacı lehine miras payı oranında tasfiye alacağına hükmedilmesinde isabetsizlik olmadığı gerekçesiyle; başvurunun esastan reddine karar verilmiştir.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1150307000)
 
-## Yargıtay 2. HD 2024/4053 K.
+Davacı kadın vekilinin eklenecek değer iddiasına yönelik temyiz itirazlarının incelemesinde;
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1065650100)
+Mal rejiminin devamı süresince, bir eşin sahip olduğu edinilmiş malda, diğer eşin artık değerin yarısı oranında katılma alacağı hakkı vardır. Artık değere katılma alacağı; eklenecek değerlerden (TMK md. 229) ve denkleştirmeden (TMK md. 230) elde edilen miktarlar da dahil olmak üzere, eşin edinilmiş mallarının (TMK md. 219) toplam değerinden, bu mallara ilişkin borçlar çıktıktan sonra kalan artık değerin (TMK md. 231) yarısı üzerindeki diğer eşin alacak hakkıdır (TMK md. 236/1). Katılma alacağı, kanundan kaynaklanan bir hak olup bu hakkı talep eden eşin gelirinin olmasına veya söz konusu mal varlığının edinilmesine, iyileştirilmesine ya da korunmasına katkıda bulunulmasına gerek yoktur.
 
-Yukarıda açıklanan yasal düzenleme ve ilkeler uyarınca yapılan incelemede somut olayda; Mahkemece, 1675 ada 6 parsel sayılı taşınmaz ve üzerinde bulunan muhdesatın kişisel mal olduğu kabul edilerek işbu taşınmaz yönünden davanın reddine karar verilmiş ise de, yapılan araştırma ve inceleme yeterli değildir. Şöyle ki, tasfiye konusu taşınmazın muris eş adına eşler arasında edinilmiş mallara katılma rejiminin geçerli olduğu dönemde edinildiği ve muhdesatın da edinilmiş mallara katılma rejiminin geçerli olduğu dönemde yapıldığı, Mahkemece işbu taşınmazın edinilmesinde dava dışı muris eş adına kayıtlı 22909 ada 5 parsel sayılı taşınmazın satışından elde edilen paranın kullanıldığı kabulü yerinde ise de, dava dışı taşınmazın devir bedeli ile tasfiye konusu taşınmazın edinme bedelinin belirlenmediği; tasfiye konusu taşınmaz üzerine yapılan muhdesatın da murisin mirasçısı davalı ... tarafından yapıldığına yönelik delil olarak sunulan her zaman düzenlenmesi mümkün olan 26.07.2006 tarihli adi yazılı belge ve soyut tanık beyanı dışında başkaca delil bulunmadığı; işbu delil durumuna göre de muhdesatın murisin mirasçısı davalı ... tarafından yapıldığının ispatlanamadığı anlaşılmaktadır.
-O halde, Mahkemece yapılacak iş, öncelikle tasfiye konusu taşınmazın (muhdesatsız) satın alma tarihindeki değeri ile dava dışı taşınmazın devir tarihindeki değeri belirlenerek dava dışı taşınmazın devir bedelinin tasfiye konusu taşınmazın edinme bedelinin tamamını karşılayıp karşılamadığı belirlenerek, sonucuna göre dava dışı taşınmazın tasfiye konusu taşınmazın bedelinin tamamını karşılanmadığının tespit edilmesi halinde, bakiye kısmın kişisel malla karşılandığının iddia ve ispat da edilemediğine göre edinilmiş maldan karşılandığı kabul edilerek, taşınmazın edinilmesinde dava dışı taşınmazın devir bedeli dışındaki bakiye kısım ve muhdesat yönünden davacı lehine katılma alacağının hesaplanması gerekirken yazılı şekilde karar verilmesi hatalı olmuş, bozmayı gerektirmiştir.
+…
+
+Davacı kadın vekilinin temyiz itirazlarının kısmen kabulü ile, hükmün (2) ve (3) nolu bentlerde açıklanan sebeplerle BOZULMASINA …
 
 ## Yargıtay 2. HD 2024/3554 K.
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1068416000)
 
+Davacı kadın vekili 09.02.2022 tarihli dilekçesinde; davalının devrettiği 162 ada 38 parsel 1-2 ve 4 nolu bağımsız bölümlerin de tasfiyeye dahil olduğunu ileri sürmüştür.
+
+…
+
+Davalı erkek vekili cevap dilekçesinde; davanın yetkisiz mahkemede açıldığını, 162 ada 38 parsel 8 nolu bağımsız bölümün müvekkiline babasından intikal ettiğini, müvekkilinin borçları nedeniyle taşınmazı sattığını, ekonomik durumu düzelince tekrar devraldığını, aracın ticari araç olduğunu ve aracı müvekkilinin kendi kazancı ile aldığını, davacının katkısının olmadığını belirterek; davanın reddini savunmuştur.
+
+…
+
+Dava, katılma alacağı istemine ilişkindir.
+
+…
+
 4\. 4721 sayılı Kanun'un 219 uncu maddesinin birinci fıkrasında edinilmiş mallar, her eşin bu mal rejiminin devamı süresince karşılığını vererek elde ettiği malvarlığı değerleri olarak tanımlanmış olup aynı maddesinin ikinci fıkrasının (1) nolu alt bendinde de bir eşin çalışmasının karşılığı olan edinimlerin edinilmiş mal olduğu düzenlenmiştir.
 
-## Yargıtay 2. HD 2024/3048 K.
+5\. 4721 sayılı Kanun’un 222 nci maddesinin birinci fıkrası uyarınca, belirli bir malın eşlerden birine ait olduğunu iddia eden kimse, iddiasını ispat etmekle yükümlüdür. 4721 sayılı Kanun'un 222 inci maddesinin üçüncü fıkrası uyarınca da, bir eşin bütün malları, aksi ispat edilinceye kadar edinilmiş maldır.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1065041300)
+…
 
-İlk Derece Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile asıl dava yönünden yapılan incelemede; tüm dosya kapsamı bir arada değerlendirildiğinde, 1258 ada, 6 parsel sayılı, erkeğin babasına ait olan taşınmaz üzerine tarafların evlilik birliği içerisinde (mahalli bilirkişi raporuna göre 2013-2016 yılları arası) yapılmış olan üçüncü katta bulunan konutun edinilmiş mal kapsamında olduğu, 2620 parsel üzerinde kurulu olan 2.500 metre karelik plastik seranın, kurulduğu tarih itibari ile edinilmiş mal kapsamında olduğu, trafik şube müdürlüğünden gelen yazı cevabından anlşıldığı üzere, 2001 model Peugeot marka aracın (... plaka sayılı) 04.04.2012 tarihinde miras yolu ile erkeğe intikal ettiği ve erkeğin kişisel mal kapsamında olduğu, ... plaka sayılı aracın 02.09.2014 tarihinde erkek tarafından satın alınarak, adına tescil edildiği, edinme tarihi itibari ile edinilmiş mal kapsamında olduğu, ... plaka sayılı motosikletin, 13.03.2013 tarihinde, fatura ile erkek tarafından satın alınarak adına tescil edildiği, edinme tarihi itibari ile edinilmiş mal kapsamında olduğu, ... plaka sayılı aracın, 19.12.2011 erkek tarafından satın alınarak adına tescil edildiği, edinme tarihi itibari
-ile edinilmiş mal kapsamında olduğu, 2 adet inek ve 1 adet buzağının edinme tarihleri itibari ile edinilmiş mal kapsamında olduğu, her ne kadar havyan sayısı 4 adet inek ve 2 adet buzağı olarak hesaplanmışsa da ilçe tarım müdürlüğünden gelen yazı cevabına göre işletmedeki hayvanlardan TR48502230 ve TR48814957 küpe numaralı hayvanların 25.01.2013 tarihinde işletmeden çıkışlarının yapıldığı, akabinde işletmeye 29.04.2013 tarihinde TR48512963 ve TR48803605 küpe numaralı hayvanların gelmiş oldu, TR48985087 küpe numaralı hayvanın ise 01.03.2015 işletmeye katıldığı, bu hayvanın, muhtemelen işletmedeki hayvanlardan birisinin buzağısı olduğu, kayıtlara göre işletmede 2 inek ve 1 buzağıdan başka hayvan bulunmadığının belirtildiği, karşı dava yönünden yapılan incelemede ise kadastro tutanağına göre, taşınmazın, davacının annesi olan ... zilyetliğinde iken, nizasız fasılasız ve malik sıfatı ile zilyet ve tasarrufunda iken, 2003 yılında 4 taksim ederek 687 ada 21 parsel sayılı taşınmazı bedeli mukabilinde kızı ...'e sattığı, yapılan devir işlemi her ne kadar satış gibi görünmekte ise de bu devir işleminin edinme sebebinin bağış olduğunun kabulünün gerektiği, ayrıca edinme sebebinin satış
-olduğu kabul edilse dahi, satış ve devir tarihinin 2003 yılı olması sebebi ile de dava konusu taşınmazın kadının kişisel malı olduğu, ziynet alacağı yönünden ise kadının dava dilekçesindeki iddiasını ispatlayamadığı gerekçesiyle; asıl davanın kısmen kabulü ile 1258 ada 6 parsel sayılı taşınmaz üzerindeki üçüncü katta bulanan konuttan dolayı 27.353,50 TL, 2620 parsel üzerinde bulunan plastik seradan dolayı 54.494,00 TL, ... plaka sayılı araçtan dolayı 19.500,00 TL, ... plaka sayılı araçtan dolayı 1.000,00 TL, ... plaka sayılı araçtan dolayı 3.750,00 TL, 2 adet inek(8.000,00 TL), 1 adet buzağıdan (1.250,00 TL) dolayı 9.250,00 TL katılma olmak üzere toplam 115.347,50 TL katılma alacağının karar tarihinden itibaren işleyecek yasal faizi ile erkekten alınarak kadına ödenmesine, fazlaya ilişkin talebin reddine, ziynet alacağı davasının ve karşı davanın ise ayrı ayrı esastan reddine karar verilmiştir.
+Davacı kadın vekilinin tasfiye konusu araca yönelik temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
-## Yargıtay 2. HD 2024/3038 K.
+## Yargıtay 2. HD 2023/4422 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1064936300)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/968281200)
 
-Bölge Adliye Mahkemesinin yukarıda başlıkta tarih ve sayısı belirtilen kararı ile celp edilen araç trafik tescil kaydı uyarınca dava konusu aracın davalı tarafından evlilik birliği içinde ile satın alındığı, bu kapsamada davalının edinilmiş malı olduğu, dava konusu taşınmaz da edinilmiş mal olduğu, dava konusu taşınmaza 25.000,00TL kişisel mal olarak katkıda bulunduğunun ispatlanılamadığı, davalı tanık beyanlarının soyut ve genel olduğu, bu beyanlara itibar edilmediği, davalının başka delille de iddialarını ispatlayamadığı, davacının dava konusu ettiği ev eşyalarının evlilik süresi içerisinde alındığını davacı tarafından halen kullanılmakta olduğunu iki taraf da kabul ettiği, ev eşyalarının da edinilmiş mal olduğu, evlilik içerisinde edinilen ev eşyalarının davacının hakimiyetinde ve zilyetliğinde bulunması, davalının da ev eşyaları yönünden katılma alacağı bulunması ve bu konuda takas talep etmesine rağmen İlk Derece Mahkemesince ev eşyalarında davalının takas talebi değerlendirilmeden hüküm kurulmasının isabetsiz olduğu, davalının 2.150,00 TL katılma alacağının davacının araç ve taşınmaz için toplam 161.777,78 TL katılma alacağından mahsubuna karar verildiği, İlk derece
-mahkemesince 2 çift küpe, 6 adet hediyelik bilezik ile 1 adet 20 gram bilezik olmak üzere toplam 7 adet bileziğin iadesine karar verilmiş ise de davacı birleşen dava dilekçesinde 1 çift küpe ve 5 adet bilezik talep edildiği, talepten fazlaya hükmedilmesinin doğru olmadığı, Mahkemece ilk kararda davacı tarafından talep edilen 1 adet 60 gram hasır bilezik yönünden karar verilmediği ve davacı tarafından istinaf yoluna başvurulmadığı, buna rağmen Mahkemece 1 adet 60 gram hasır bilezik yönünden davalı aleyhine hüküm kurulmasının doğru olmadığı, İlk derece mahkemesince davacı vekili tarafından sunulan 20.04.2022 tarihli dilekçe gözönüne alınarak karar verilmiş ise de, birleşen dosyada davacı dava dilekçesinde açık bir şekilde "asıl davada çeyiz senedi ile istenen ziynetler için mükerrer olmamak kaydıyla ziynet eşya alacağı talep ettiğini" belirttiği, derece mahkemesince davacının asıl davada talep ettiği 1 adet 100 gram uzay yolu takım,3 adet 54 gr.
+İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; asıl dava yönünden kesinleşen yönlerden karar verilmesine yer olmadığına ve reddine, birleşen dava yönünden de kesinleşen yönlerden karar verilmesine yer olmadığına ve kısmen kabulüne kısmen reddine karar verilmiştir.
 
-## Yargıtay 2. HD 2024/2585 K.
+…
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1060751600)
+Davalı-davacı erkek cevap dilekçesinde; aracı kendi kazancı ile aldığını, 2613 ve 2775 parsel sayılı taşınmazların aslında annesine ait olduğunu, annesine para ödemediğini, annesinin çocukların zeytin dikmesi için taşınmaz verdiğini, diğer taşınmazlara da davacı-davalının katkısının olmadığını belirterek davanın reddini savunmuştur.
 
-4721 sayılı Kanun'un 222 nci maddesi hükmü uyarınca, belirli bir malın eşlerden birine ait olduğunu iddia eden kimse, iddiasını ispat etmekle yükümlüdür. Eşlerden hangisine ait olduğu ispat edilemeyen mallar onların paylı mülkiyetinde sayılır. Bir eşin bütün malları, aksi ispat edilinceye kadar edinilmiş mal olarak kabul edilir. Öncelikle, tasfiyeye konu taşınmaz evlilik birliği içinde 28.04.2010 tarihinde satın alınarak davalı erkek adına tescil edilmiş olup, edinme tarihi itibariyle edinilmiş maldır. Aksini, yani kişisel mal veya ikame mal olduğunu ispat külfeti davalıdadır. O halde, taşınmaz kanuni karine gereğince edinilmiş mal olduğundan, Bölge Adliye Mahkemesince taşınmazın edinme bedelinin edinilmiş maldan karşılandığını ispat külfetinin davacı da olduğunun kabul edilmesi hatalı olmuştur.
-Diğer yandan dinlenen tanık beyanları ve banka kayıtları gereğince dava konusu taşınmazın satım bedelinin 35.000,58 TL'lik kısmının davalı erkeğin annesi tarafından taşınmazı satan ... isimli kişiye gönderildiği, banka kayıtlarında açıklama kısmında taşınmazın satış bedeli olarak yazıldığı, havalenin yapıldığı tarih ve taşınmazın satın alındığı tarihin aynı gün olduğu dikkate alındığında dava konusu taşınmazın satım bedelinin 35.000,58 TL'lik kısmının davalı erkeğin annesi tarafından davalı erkeğe bağışlandığı ve onun kişisel malı olduğu, Bölge Adliye Mahkemesinin bu yöndeki kabulünün isabetli olduğu, ancak dava konusu taşınmazın satım bedelinin kalan 14.999,42 TL'sinin davalı erkeğin annesi tarafından erkeğe bağışlandığı iddiasının ispatlanamadığı, yukarıda belirtildiği üzere dava konusu taşınmazın evlilik birliği içerisinde satış hukuki sebebiyle davalı erkek adına tescil edildiği, taşınmazın satım bedelinin 14.999,42 TL'lik kısmının kişisel mal ile karşılandığının davalı erkek tarafından ispatlanamadığı ve kadının bu kısım üzerinde katılma alacağı hakkının olduğu anlaşılmaktadır.
+…
 
-## Yargıtay 2. HD 2024/2186 K.
+Asıl dava yönünden yapılan incelemede; temyizen ..., tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, uyuşmazlığa uygulanması gereken hukuk kuralları ile hukuki ilişkinin nitelendirilmesine, dava şartlarına, yargılama ve ispat kuralları ile kararda belirtilen gerekçelere, 01.01.2002 tarihinden sonra davalı-davacı erkek adına edinilen taşınmazlar her ne kadar kanuni karine gereğince edinilmiş mal ise de, tüm dosya kapsamındaki bilgi ve belgelere göre, davalı-davacının taşınmaz hisselerinin karşılıksız verildiğini ispatladığı anlaşılmasına göre usul ve kanuna uygun olup ... kadın vekilince temyiz dilekçesinde ileri sürülen nedenler kararın bozulmasını gerektirecek nitelikte görülmemiştir.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1040152400)
+…
 
-36840 ada 8 parsel 13 nolu bağımsız bölümün taraflar adına 1/2'şer hisse ile satış nedeniyle 29.07.2008 tarihinde tescil edildiği, eşlerin kendi aralarında taksimi gerçekleştirmiş oldukları, davacı-davalının davalı-davacıya ait 1/2 hisseye yaptığı fazla ödeme için talepte bulunma olanağı bulunmadığı, ayrıca taşınmazın tüm bedeli edinilmiş mal olan davacı-davalının maaş geliri ile ödense ve davalı-davacının işi ve geliri olmasa dahi davalı-davacının taşınmaz değerinin yarısı üzerinde katılma alacağı hakkı olduğu; taraflar arasındaki boşanma dava tarihinin 04.06.2014 tarihi olup davacı-davalının Ağustos 2008 yılı-Mart 2013 dönemi için kira talebinde bulunduğu, eşlerin birliğin giderlerine güçleri oranında emek ve mal varlıkları ile katılması gerektiği, talebin haksız olduğu, ayrıca mal rejiminin sona erdiği boşanma dava tarihinde kira geliri edinilmiş mal ise de de kira gelirinin davalı-davacıda mevcut olduğunun kanıtlanması gerektiği, bu hususun da kanıtlanamadığı gerekçesiyle; asıl davanın reddine karar verilmiştir.
+Temyiz olunan İlk Derece Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca taraf vekillerinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
-## Yargıtay 2. HD 2024/171 K.
+## Yargıtay 2. HD 2023/2554 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/994788300)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/930421800)
 
-Mal rejiminin devamı süresince, bir eşin sahip olduğu edinilmiş malda, diğer eşin artık değerin yarısı oranında katılma alacağı hakkı vardır. Artık değere katılma alacağı; eklenecek değerlerden (4721 sayılı Kanun md. 229) ve denkleştirmeden (4721 sayılı Kanun md. 230) elde edilen miktarlar da dahil olmak üzere, eşin edinilmiş mallarının (4721 sayılı Kanun md. 219) toplam değerinden, bu mallara ilişkin borçlar çıktıktan sonra kalan artık değerin (4721 sayılı Kanun md. 231) yarısı üzerindeki diğer eşin alacak hakkıdır (4721 sayılı Kanun md. 236/1). Katılma alacağı, Kanun'dan kaynaklanan bir hak olup, bu hakkı talep eden eşin gelirinin olmasına veya söz konusu mal varlığının edinilmesine, iyileştirilmesine ya da korunmasına katkıda bulunulmasına gerek yoktur.
+Davacı kadın vekili dava dilekçesinde; müvekkilinin kazandığı tüm gelirleri davalının hesabına yatırdığını, davalının özellikle 2002 yılından sonra edindiği taşınmazlarının bulunduğunu, davalının adına kayıtlı dört adet taşınmazın bulunduğunu ileri sürerek katkı payı alacağını saklı tutarak, katılma alacağı olarak fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 100.000,00 TL'nin dava tarihinden itibaren işleyecek en yüksek faizi ile birlikte tahsilini talep etmiştir.
 
-## Yargıtay 2. HD 2023/5513 K.
+…
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984698700)
+Davalı erkek vekili cevap dilekçesinde; taşınmazların edinilmiş mal olmadığını, müvekkilinin miras yoluyla edindiği taşınmazlar olduğunu, müvekkilinin anne ve babasının malların aile arasında paylaştırılması şeklinde taşınmazların sadece kuru mülkiyetlerinin edinildiğini ileri sürerek davanın reddini savunmuştur.
 
-117 ada 18 parsel 92 nolu bağımsız bölümün 14.10.2009 tarihinde davalı adına satın alındığı ve davalının edinilmiş malı olduğu, kooperatif yazısında, davalının 16.01.1990 tarihinde kooperatife üye olduğu, ödemelerini yapmadığı için 27.09.1993 tarihinde üyelikten çıkarıldığı, o yıllarda muhasebe kayıtları bulunmadığı için ödeme yapıp yapmadığının tespit edilemediği, kooperatifin 2000 yılında ferdi mülkiyete geçtiği, davalının 14.04.2009 tarihinde sitede yeni bir villa alarak kooperatif üyesi olduğunun bildirildiği, davalının üyelikten çıktığı 1993 tarihindeki kooperatif hissesine karşılık gelen taşınmazın bedelini 16 yıl sonra 2009 yılında edindiği taşınmaz alımında kullandığı savunması hayatın olağan akışına aykırı olduğu, önceki taşınmaz bedelinin bir banka hesabında muhafaza edilerek nemalandırıldığına ilişkin somut savunma ve delil de bulunmadığı, diğer bir anlatımla davalının kişisel malından edinilmiş malına yönelik kayma olduğu savunmasının ispatlanamadığı, taşınmazla ilgili olarak denetime ve hükme elverişli bulunan hesap raporuna göre, davacının 205.000,00 TL katılma alacağının bulunduğu; her ne kadar dava dilekçesinde davalıya ait aracın plakası ... olarak beyan edilmiş
-ise de, aracın ... plakalı araç olduğu, davacı vekilinin araç plakası yönünden maddî hata yaptığı, ... plakalı aracın 09.05.2012 tarihinde davalı adına satın alındığı, davalının edinilmiş malı olduğu, davalı vekilince 1989 yılında alınan Doğan marka, 1992 yılında alınan Opel Vectra marka ve 1996 yılında alınan Renault Flash marka araçlarla ilgili olarak somut bir bilgi ve belge ibraz edilemediği gibi araştırmaya esas tescil plakası da bildirilmediği, davalı adına tescil gören tüm araçlara ait tescil ve vergi kayıtları da celp edildiği, bu araçlara ait bir kayda ulaşılamadığı, yalnızca ... plakalı aracın 24.04.2006-07.07.2011 tarihleri arasında davalı adına kayıtlı olduğu, ... plakalı aracın 09.05.2012 tarihinde davalı adına tescil edildiği, bu haliyle davalının mal ayrılığı rejimi süresince satın aldığı savunulan araçlara ilişkin savunmayı doğrulayacak somut bilgi ve belge bulunmadığı gibi, araç bedellerinin nemalandırılarak banka hesabında değerlendirildiğine yönelik somut bir bilgi ve belge de bulunmadığı, yalnızca davalının 24.04.2006 tarihinde aldığı ve edinilmiş malı olan ... plakalı aracı 07.07.2011 tarihinde sattığı onun yerine ... plakalı aracın satın aldığı, edinilmiş
-malın yerine geçen değerinde edinilmiş mal olduğu, edinilmiş mal niteliğinde bulunan araçla ilgili olarak denetime ve hükme elverişli hesap raporuna göre davacının 43.750,00 TL katılma alacağının bulunduğu gerekçesiyle; davacının katılma alacağına yönelik talebinin kısmen kabulü ile, 248.750,00 TL katılma alacağının karar tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsili ile davacıya verilmesine, fazlaya ilişkin talebin reddine, davacının katkı payı alacağına yönelik talebinin reddine karar verilmiştir.
+…
 
-## Yargıtay 2. HD 2023/4795 K.
+Uyuşmalık, kişisel mal-edinilmiş mal ayrımı ve ispatı ile talep edilen alacağın niteliği noktasında toplanmaktadır. Dava, katılma alacağı istemine ilişkindir.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/968865400)
+…
 
-Yukarıda açıklanan yasal düzenleme ve ilkeler uyarınca yapılan incelemede; ne var ki, Mahkemece, bozmaya uyulduğu halde bozma gerekleri tam olarak yerine getirilmemiştir. Şöyle ki, bozma ilamında taşınmazın edinme tarihi olan 02.05.2003 itibariyle mevcut nitelik ve özelliklerine göre değeri tespit edilerek bu miktar ile belediye tahsis ücreti toplanarak taşınmazın toplam değeri bulunması gerektiği belirtilmesine rağmen, Mahkemece, taşınmazın edinme tarihindeki mevcut nitelik ve özellikleri göz ardı edilerek, diğer bir deyişle taşınmazın edinme tarihinde üzerinde tek kat yapı bulunmasına rağmen sadece taşınmaz zemin değeri ile tahsis ücretinin toplanarak taşınmazın toplam değerinin bulunarak edinilmiş mal oranın hesaplanarak alacağın belirlenmesi hatalı olmuştur. O halde, Mahkemece, Yargıtay 8.
-Hukuk Dairesinin 12.06.2018 tarihli bozma ilamında belirtildiği şekilde, taşınmazın edinme tarihindeki mevcut nitelik ve özellikleri dikkate alınarak, taşınmaz edinildiğinde üzerinde bulunan tek katlı binanın bulunduğu da gözetilerek taşınmazın değeri ile belediye tahsis ücreti toplanarak taşınmazın toplam değeri bulunarak edinilmiş mal oranı ile katılma alacağının hesaplanması gerekirken yazılı şekilde karar verilmesi hatalı olmuş, bozmayı gerektirmiştir.
+Temyiz olunan Mahkeme kararının ONANMASINA …
+
+## Yargıtay 2. HD 2022/9986 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/867005500)
+
+Somut olayda, mahkemece 00016226 nolu hesabın (evveliyatı 01000314, 01084597 nolu hesaplar, devamı 00308668 ve 00556483 nolu hesaplar) kaynağının davalının babasından gelen para olması sebebi ile kişisel mal olduğu kabul edilerek yazılı şekilde karar verilmiş ise de karar hatalı olmuştur. Şöyle ki, öncelikle, davalının ‘çalışması sonucu elde ettiği tüm birikimlerini Merkez Bankası’na yatırdığı’ savunduğu, banka hesabının kaynağının babasından gelen para olduğuna yönelik savunması olmadığı anlaşılmaktadır. Taraflarca getirilme ilkesi gereğince, hakim, iki taraftan birinin söylemediği şeyi veya vakıaları kendiliğinden dikkate alamaz (HMK m. 25). Diğer yandan, kişisel malların gelirleri edinilmiş mal (TMK 219/2, 4. bent) olduğuna göre, dayanağı 01.01.2002 öncesi olan banka hesabındaki paranın faizi edinilmiş maldır. O halde, mahkemece, davalının dayanmadığı vakıaların hükme esas alınması ve kişisel malların geliri niteliğinde olan faizinin edinilmiş mal olduğu gözardı edilerek karar verilmesi hatalı olmuş, bozmayı gerektirmiştir.
+
+SONUÇ: Temyiz edilen hükmün yukarıda 1.b, 2.b. bentlerinde gösterilen sebeplerle BOZULMASINA …
+
+## Yargıtay 2. HD 2022/1579 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/739365500)
+
+Somut olayda, mahkemece işbu taşınmaz yönünden davanın reddine karar verilmiş ise de, yapılan araştırma ve inceleme yeterli olmamıştır. Şöyle ki, davalının cevap dilekçesinde ‘davalının miras kalan taşınmazın arsa payı karşılığı kat karşılığı inşaat sözleşmesi ile edindiği 5 adet daireden kira geliri elde ettiği, davacının ev hanımı olup geliri olmadığı, davalı adına kayıtlı diğer taşınır ve taşınmaz malların ticari kazacı ve kişisel mallarından elde ettiği kira geliri ile alındığını’ beyan ettiği, ... ada ... parsel sayılı taşınmazın boşanma dava tarihinden (05.10.2011) sonra 1/8 hissesinin 12.10.2011 tarihinde 3/8 hissesinin de 25.10.2011 tarihinde satın alınarak davalı erkek adına tescil edildiği anlaşılmaktadır. TMK 219. maddesine göre, bir eşin çalışmasının karşılığı olan edinimler ile kişisel mallarının gelirleri edinilmiş mal olup, davalının cevap dilekçesindeki taşınmazın kazanç ve kira geliri ile alındığına yönelik beyanı göz önünde bulundurulduğunda taşınmazın kazanç ve kira gelirleri ile alındığının kabulü gerekir.
+O halde, Mahkemece, davalı erkeğin boşanma dava tarihinde kadar olan kazanç ve kira gelirleri belirlendikten sonra taşınmazın edinme tarihindeki değerine oranlaması yapılarak artık değere katılma alacağına hükmedilmesi gerekirken, yazılı şekilde karar verilmesi hatalı olmuş, bozmayı gerektirmiştir.
+
+SONUÇ: Yukarıda 2. bentte açıklanan sebeple bölge adliye mahkemesi kararının KALDIRILMASINA …
+
+## Yargıtay 8. HD 2021/3188 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/668520000)
+
+Davacı ... vekili, evlilik birliği içerisinde davacının katkısı ile edinilen davalı adına kayıtlı taşınmaz yönünden, fazlaya ilişkin hakları saklı kalmak kaydıyla 20.000,00 TL alacağın faiziyle birlikte tahsilini talep etmiş, 05.12.2018 tarihli harcı da yatırılan dilekçe ile talep miktarı 2.206.000,00 TL'ye arttırılmıştır.
+
+Davalı ... vekili, davanın reddini savunmuştur.
+
+Mahkemece, dava konusu edilen taşınmazın dava dışı anne ... isimli kişi adına kayıtlı iken 14.04.2008 tarihinde oğlu davalı ... adına tescil edildiği, davacı tarafın bu taşınmazla ilgili inanç anlaşmasından kaynaklı muvazaalı devir iddiası olduğu, davacı tarafın inanç sözleşmesi iddiasına yönelik dosyaya herhangi bir yazılı belge sunmadığı, Mahkemece davacı tarafa sözleşmenin iptali yönünde 07.09.2018 tarihli celsede ek dava açması hususunda süre verildiği ancak davacı tarafça, 07.12.2018 tarihli celsede ek dava açmayacakları, taşınmazın edinilmiş mallara katılma rejimi kapsamında değerlendirilmesini istenmiş olmakla; toplanan deliller göz önüne alındığında dava dışı ... tarafından oğlu ... adına yapılan tescil işlemi sonrası dava konusu taşınmazın davalının kişisel malı niteliğinde olduğu, davacının bu taşınmazda katılma alacağının mevcut olmadığı, inançlı işlem iddiasını da kanıtlayamadığı sonucuna varıldığından açılan davanın reddine karar verilmiştir.
+
+…
+
+Mal rejiminin devamı süresince, bir eşin sahip olduğu edinilmiş malda, diğer eşin artık değerin yarısı oranında katılma alacağı hakkı vardır. Edinilmiş mallar, TMK’nin 219. maddesinde düzenlenmiştir. Maddede edinilmiş mal, her eşin bu mal rejiminin devamı süresince karşılığını vererek elde ettiği malvarlığı değerleri olarak tanımlanmıştır. Buna göre bir malvarlığının edinilmiş mal sayılabilmesi için kural olarak öncelikle; mal rejiminin devamı süresince edinilmiş olması ve malvarlığının karşılığı verilerek elde edilmiş olması gerekmektedir. Örnekleme ile sayılan edinilmiş mallardan ilki, TMK’nin 219. maddesinin ikinci fıkrasının birinci bendinde düzenlenmiştir. Buna göre bir eşin çalışmasının (emeğinin) karşılığı olarak edinilen malvarlığı edinilmiş mal kabul edilecektir.
+
+Ölünceye kadar bakma akdi sonucu edinilen edinimler de bu kapsamda edinilmiş maldır. Ölünceye kadar bakma akdi, TBK’nin 611 ve devamı maddelerinde düzenlenmiş olup, tam iki tarafa borç yükleyen sözleşmedir. Karşılıklı taahhüt ve ivazlar içermektedir. Bakım borçlusu ölene kadar bakmak, bakım alacaklısı ise sözleşmeye konu malı bakım alacaklısına devretme taahhüdü altındadır. Ölünceye kadar bakma akdi karşılığında eşe herhangi bir malvarlığı devredilecekse bu malvarlığının edinilmiş mal olduğu ve diğer eşin bu malvarlığı üzerinde kural olarak yarı pay oranında katılma alacağı hakkının olduğu söylenebilir. Ancak, burada dikkat edilmesi gereken husus, borçlu eşin bakım süresi ve bu sürenin geçtiği dönemdir. Bakım süresinin bir kısmının mal rejimi içinde bir kısmının ise mal rejiminin dışında geçmesi durumunda ise kıdem tazminatına benzer bir hesaplama yöntemi ile mal rejimi dışındaki sürenin karşılığına denk gelen malvarlığı bölümü kişisel mal, mal rejimi devamı sürecindeki bakım süresine denk gelen malvarlığı bölümü ise edinilmiş mal kabul edilerek oranlama yapılmalıdır.
+
+…
+
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazları yerinde olduğundan kabulüyle hükmün 6100 sayılı HMK’nin Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK’un 428. maddesi uyarınca BOZULMASINA …
+
+## Yargıtay 8. HD 2019/5440 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/647185600)
+
+Davacı ... vekili, tarafların şiddetli geçimsizlik sebebiyle Almanya’da boşandıklarını, kararın tenfiz edilip kesinleştiğini, tarafların evlendikleri dönemde Almanya’da yaşadıklarını, müvekkilinin evlilik öncesi ve sonrasında çalıştığını, evlilik birliği içinde taşınır ve taşınmaz mal edinilip davalı adına kaydedildiğini, müvekkilinin davalı tarafından üçüncü kişilere devredilen taşınmazlar üzerinde de hakkı bulunduğunu, mal rejiminin edinilmiş mallara katılma rejimine göre paylaştırılması gerektiğini açıklayarak, fazlaya ilişkin hakları saklı kalmak üzere davalı adına bankalarda bulunan mevduatlar ve taşınmazlar bakımından 5.000 TL’nin davalıdan tahsiline karar verilmesini istemiş, dava dilekçesinde taşınmazları 366, 1861, 1862, 1863, 1864 ve 1818 parseller olarak bildirmiştir.
+
+Davalı ... vekili, talebin gerçeğe ve hukuka aykırı bulunduğunu, davacının davalının hayatına kast etmesi sebebiyle tarafların boşandıklarını, TMK’nin 236/2. maddesi gereği davacının artık değerdeki pay oranının hakkaniyete uygun olarak kaldırılması gerektiğini, ayrıca davacının hiçbir zaman çalışmadığını, katkısı olmadığını, dava konusu malların davalının kişisel malı olduğunu açıklayarak, davanın reddini savunmuştur.
+
+Mahkemece, tarafların Almanya Medlen Sulh Aile Mahkemesinin 15 F 190/12 sayılı kararı ile davacı tarafından davalının hayatına kast edilmesi sebebiyle boşandıkları, TMK’nin 236/2. maddesi gereği hakimin, kusurlu eşin artık değerdeki pay oranını hakkaniyete uygun olarak azaltabileceği veya kaldırabileceği, olayda boşanma nedeninin hayata kast olduğu dikkate alınarak davacının artık değerdeki pay oranının kaldırılması gerektiği gerekçesiyle, davanın reddine karar verilmiş, hüküm, davacı vekili tarafından temyiz edilmiştir.
+
+…
+
+Dosya kapsamı ve toplanan delillere göre davacının çalışarak gelir elde ettiğini ispatlayamaması, ispat halinde dahi edinilmiş mallara katılma rejiminin geçerli olduğu dönemde edinilen mallar ve açılan banka hesapları bakımından TMK’nin 219/1. maddesi karşısında davacı lehine katkı payı alacağı doğmayacağına, davacı kadına verilen çocuk parası da davacı lehine katkı sayılamayacağına göre davacının katkı iddiasının yerinde olmadığı açıktır. Kural olarak, edinilmiş mallara katılma rejimi döneminde edinilen taşınmazlar ve açılan banka hesapları bakımından, aksi ispat edilemediği takdirde edinilmiş mal olarak kabulleri gerektiği gözetildiğinde davacı lehine yasa gereği artık değerin yarısı oranında katılma alacağı hakkı bulunmaktadır. Mahkeme tarafından TMK’nin 236/2. maddesi uygulanmak suretiyle davanın reddine karar verilmiş ise de bu görüşe katılma olanağı bulunmamaktadır.
+
+…
+
+SONUÇ: Davacı vekilinin temyiz itirazları yukarıda gösterilen sebeplerle yerinde görüldüğünden kabulü ile hükmün, 6100 Sayılı HMK'nin Geçici 3.maddesi yollamasıyla 1086 sayılı HUMK'un 428. maddesi uyarınca BOZULMASINA …

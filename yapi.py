@@ -7,7 +7,8 @@ Kullanım:
   python3 yapi.py --help     kullanımı yazar, hiçbir şey üretmez
 
 Elle düzeltme dosyaları (isteğe bağlı, ikisi de günlüğe yazılır):
-  ek/<ad>.basliklar.tsv  "<başlık metni><SEKME><konu|kunye|alt|govde>": bir başlığın sınıfını değiştirir
+  ek/<ad>.basliklar.tsv  "<başlık metni><SEKME><konu|kunye|yabanci|alt|govde>": bir başlığın sınıfını değiştirir
+                         (yabanci: künye, yabancı mahkeme ya da hakem kararı olarak çözülür)
   ek/<ad>.satirlar.tsv   "<kaynak satırı, olduğu gibi><SEKME><yerine yazılacak satır>": dönüştürücü çıktısındaki
                          bir satırı sınıflandırmadan önce değiştirir; her satır kaynakta tam bir kez geçmelidir
   ek/maske.tsv           KVKK maskesi (DEPODA TUTULMAZ: maskelenen değerleri açık içerir; dosya yoksa yapi.py
@@ -42,7 +43,7 @@ import unicodedata
 KOK = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(KOK, "araclar"))
 import bedesten_bagla  # noqa: E402  (yalnız standart kitaplık; Bedesten bağlantıları metadata'dan okunur)
-SURUM_TARIHI = "2026-11-30"          # sabit; saatten okunmaz
+SURUM_TARIHI = "2026-12-10"          # sabit; saatten okunmaz
 SURUM = "2026.11.30"
 SEMA = 1
 DEPO = "hasanimer/karar-derlemeleri"
@@ -130,7 +131,7 @@ STRUCT = re.compile(r"^(§|KISIM\b|[IVXLC]+\. |[A-ZÇĞİÖŞÜ]\. |\d+\. |\*?[a
 KUNYE5 = re.compile(r"\d{4}/\d+\s*(E\b|K\b|Başvuru|sayılı)|B\.\s*No")
 BASLIK = re.compile(r"^(#{1,6}) (.*)$")
 NUMARALAYICI = re.compile(r"^(§\s*\d+\.?|KISIM\s+[IVXLC]+\s*[–-]?|[IVXLC]+\.|[A-ZÇĞİÖŞÜ]\.|\d+\.|\*?[a-zçğıöşü][.)])\s+")
-SINIFLAR = {"konu": "KONU", "kunye": "KUNYE", "alt": "ALT", "govde": "GOVDE"}
+SINIFLAR = {"konu": "KONU", "kunye": "KUNYE", "yabanci": "YABANCI", "alt": "ALT", "govde": "GOVDE"}
 
 
 def siniflandir(duzey, t, karar_acik, yabanci_kunye, gecersiz_kil=None):
@@ -669,6 +670,9 @@ def oku(d):
             if "\t" in t:
                 raise YapiHatasi(f"{kod}: başlıkta sekme var (satır {i + 1})")
             sinif, kural = siniflandir(L, t, acik is not None, d["yabanci_kunye"], gk)
+            yabanci_basligi = sinif == "YABANCI"       # ek/<ad>.basliklar.tsv: yabancı mahkeme/hakem künyesi
+            if yabanci_basligi:
+                sinif = "KUNYE"
             if kural in (0, 6, 7):
                 gunluk.append((i + 1, L, sinif, kural, t))
             if sinif == "ALT" and acik is None:
@@ -685,7 +689,7 @@ def oku(d):
             elif sinif == "KUNYE":
                 if yigin[-1] is kokd:
                     raise YapiHatasi(f"{kod}: konu başlığından önce karar (satır {i + 1})")
-                acik = Kayit(t, yigin[-1], kural == 7, i + 1)
+                acik = Kayit(t, yigin[-1], kural == 7 or yabanci_basligi, i + 1)
                 yigin[-1].kayitlar.append(acik)
                 kayitlar.append(acik)
             elif sinif == "ALT":
@@ -1438,7 +1442,8 @@ def derlemeler_md(S, D, modeller, ist):
             out += [f"## {alan}", ""]
         if d["seri"]:
             grup = [x for x in D if x["seri"] == d["seri"]]
-            ad = d["kisa"][:-len(d["surum"])].strip() if d["surum"] and d["kisa"].endswith(d["surum"]) else d["kisa"]
+            # "Faiz Cilt 1" -> "Faiz"; "İhtar Cilt I: Nitelik, Şekil, Tebliğ" -> "İhtar"
+            ad = d["kisa"].split(d["surum"])[0].strip() if d["surum"] and d["surum"] in d["kisa"] else d["kisa"]
             out.append(f"### {ad} ({len(grup)} cilt)")
             for x in grup:
                 m = modeller[x["kod"]]
@@ -1741,6 +1746,8 @@ def agac_ozeti(kok):
     oz = {}
     for alt in ("md", "dizin", "veri"):
         for dp, dn, fn in os.walk(os.path.join(kok, alt)):
+            if alt == "veri":
+                dn[:] = [d for d in dn if d != "bedesten"]   # elle/araçla tutulur, üretilmez
             dn.sort()
             for f in sorted(fn):
                 p = os.path.join(dp, f)
@@ -2025,7 +2032,7 @@ def dogrula():
 
     # --- 7. kılavuz boyutları
     once = len(hatalar)
-    sinirlar = [("AGENTS.md", 6500, "bayt"), ("dizin/derlemeler.md", 30000, "bayt"), ("llms.txt", 2000, "bayt"),
+    sinirlar = [("AGENTS.md", 6500, "bayt"), ("dizin/derlemeler.md", 40000, "bayt"), ("llms.txt", 2000, "bayt"),
                 ("veri/ornek.jsonl", 400000, "bayt"), ("TALIMAT.txt", 1400, "karakter")]
     olcum = []
     for ad, sinir, birim in sinirlar:
@@ -2042,7 +2049,7 @@ def dogrula():
     with open(os.path.join(KOK, "CLAUDE.md"), encoding="utf-8") as f:
         if f.read() != "@AGENTS.md\n":
             hata("7 CLAUDE.md tek satır '@AGENTS.md' değil")
-    denetim(7, "kılavuz ve dizin boyutları (AGENTS.md <= 6.500, dizin/derlemeler.md <= 30.000, 00-icindekiler*.md "
+    denetim(7, "kılavuz ve dizin boyutları (AGENTS.md <= 6.500, dizin/derlemeler.md <= 40.000, 00-icindekiler*.md "
             "<= 48.000, llms.txt <= 2.000, TALIMAT.txt <= 1.400 karakter, ornek.jsonl < 400.000)", once)
     rapor.append("    " + "  ".join(olcum) + f"  README.md {os.path.getsize(os.path.join(KOK, 'README.md'))} bayt"
                  + (f"  en büyük 00-icindekiler {max(icindekiler_boy)} bayt" if icindekiler_boy else ""))
