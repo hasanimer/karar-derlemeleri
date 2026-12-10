@@ -388,7 +388,8 @@ def defter_oku():
     kaynak = {s[0]: (s[1], s[2]) for s in tsv_oku(os.path.join(KOK, "kaynaklar.tsv"))}
     seri_kaynak = {}
     for ad, v in kaynak.items():
-        seri_kaynak[F(ad).split("_")[0]] = v
+        # Faiz_14_Cilt_KLASOR -> faiz, Imar_Ihya_5_Cilt_KLASOR -> imar-ihya (cilt sayısından önceki kısım)
+        seri_kaynak[re.split(r"_\d", F(ad))[0].replace("_", "-")] = v
     D, kodlar, adlar = [], set(), set()
     for s in sat[1:]:
         s = s + [""] * (len(REG_SUTUN) - len(s))
