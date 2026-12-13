@@ -160,7 +160,7 @@ Dosya kapsamının birlikte değerlendirilmesiyle yapılan inceleme sonucunda, u
 
 ## Yargıtay 12. HD 2019/5925 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/505921400)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/505921400) ⚠ Bedesten künyesindeki karar tarihi (09.04.2019) metindeki hüküm tarihiyle (16.04.2019) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Alacaklı tarafından borçlu aleyhine başlatılan ilamlı icra takibinde;borçlunun icra mahkemesine başvurusunda; sair şikayetleri ile birlikte takip dayanağı olan menfi tespit ilamının İİK.nun 72/6. maddesi gereğince istirdata dönüştüğünü, bu nevi ilamların kesinleşmeden icra takibine konulamayacağını ileri sürerek takibin iptaline karar verilmesini talep ettiği, mahkemece; söz konusu ilamın menfi tespit davasına ilişkin hüküm içermediği, icra dosyasına ödenen paranın istirdatına hükmedildiği,takibe konu ilamın kesinleşmesine gerek bulunmadığı gerekçesi ile şikayetin reddine karar verilmiştir.
 

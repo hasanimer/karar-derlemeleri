@@ -22,7 +22,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2007/13015 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/840445800)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/840445800) ⚠ Bedesten künyesindeki karar tarihi (06.11.2007) metindeki hüküm tarihiyle (25.10.2007) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı, davalılarla 28.10.1995 tarihli sözleşme ile 134.000 DM bedelle konut satın aldığını, bedelini ödediğini, 22.12.1997 tarihinde tapuyu alıp eve taşındığını, ancak ... iskanının alınmadığını bir kısım işlerin hiç yapılmadığını, bir kısım işlerin ayıplı yapılması nedeniyle ayıplarının kendisi tarafından giderildiğini, iskan izninin alınmadığını belirterek davalılar tarafından yapılması gerektiği halde hiç yapılmayan, ayıplı işlerin ayıplarının giderilmesi için yaptığı masraflar ile iskan alınması için yapılması gereken masraf toplam 45.000.000.000 TL ile 10.000.000.000 TL manevi tazminat olmak üzere 55.000.000.000 TL'nin davalılardan sözleşme tarihinden yasal faizi ile tahsiline fazlaya ilişkin haklarının saklı tutulmasına karar verilmesini istemiştir.
 

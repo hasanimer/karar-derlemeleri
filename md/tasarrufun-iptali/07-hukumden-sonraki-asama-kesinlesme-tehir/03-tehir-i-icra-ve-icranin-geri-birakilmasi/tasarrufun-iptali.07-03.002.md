@@ -21,7 +21,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 17. HD 2017/8841 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/372195800)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/372195800) ⚠ Bedesten künyesindeki karar tarihi (10.10.2017) metindeki hüküm tarihiyle (11.10.2017) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili, davalı borçlu ...Ltd. Şti.'nin alacaklılarından mal kaçırmak amacıyla adına kayıtlı taşınmazlarını 31.12.2008 tarihinde diğer davalılara sattığını belirterek davalılar arasındaki tasarrufun iptalini talep etmiştir.
 

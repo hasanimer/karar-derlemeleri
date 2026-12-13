@@ -262,7 +262,7 @@ Ancak kadının, erkek tarafından açılan boşanma davasına karşı çıkmas�
 
 ## Yargıtay 2. HD 2015/23373 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/131272700)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/131272700) ⚠ Bedesten künyesindeki karar tarihi (08.12.2015) metindeki hüküm tarihiyle (07.12.2015) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Toplanan delillerden davacı erkeğin, eşine fiziksel şiddet uyguladığı ailesinin evliliğe müdahalesine sessiz kaldığı ve eşini istemediğini söylediği bu durumda boşanmaya neden olan olaylarda erkeğin tam kusurlu olduğu; davalı-davacı kadının ise kusurlu bir davranışının ispatlanamadığı anlaşılmaktadır.
 

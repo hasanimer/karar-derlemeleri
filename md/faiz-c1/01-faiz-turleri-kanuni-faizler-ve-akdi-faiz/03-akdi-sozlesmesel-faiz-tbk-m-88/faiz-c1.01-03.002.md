@@ -60,7 +60,7 @@ S O N U Ç : Davacı/alacaklı banka vekilinin temyiz itirazlarının kabulü il
 
 ## Yargıtay HGK 2008/269 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76700800)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76700800) ⚠ Bedesten künyesindeki karar tarihi (19.03.2008) metindeki hüküm tarihiyle (26.03.2008) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Somut olayda borçlu hesap özetine 1 aylık süre içinde itiraz etmemiştir. Bu durumda, itiraz edilmeyen hesap özeti İİK’ nun 68/b maddesi gereğince aynı kanunun 68/1.maddesinde yazılı belge niteliğini kazanmıştır. Asıl alacak ve faiz oranı bu nedenle kesinleşmiştir. Banka kredi sözleşmelerinden doğan uyuşmazlıklarda alacaklı kredi alacağı için hesabın işlediği dönemde ihtar tebliğine kadar ki bölüm için TTK’ nun 8.maddesi ve sözleşme hükümlerine göre hesaplanacak faizi talep edebilir. Ayrıca, açıklanan bu akdi faizin dışında hesabın kat edilip bunun tebliğinden sonra ise temerrüt faizi işlemeye başlayacaktır.
 O halde, Mahkemece Yargıtay denetimine olanak tanıyacak şekilde bilirkişi incelemesi yaptırılarak faize yönelik itiraz değerlendirildikten ve takipte talep edilen alacak miktarının kesinleşen hesap özetine uygunluğu denetlendikten sonra oluşacak sonuca göre bir karar verilmesi gerekirken, yazılı gerekçe ile alacaklının itirazın kaldırılması isteminin reddine karar verilmesi isabetsizdir (Hukuk Genel Kurulu 13.03.2002 tarih ve 2002/12-111 esas 2002/182 karar...) gerekçesiyle bozularak dosya yerine geri çevrilmekle, yeniden yapılan yargılama sonunda, mahkemece önceki kararda direnilmiştir.

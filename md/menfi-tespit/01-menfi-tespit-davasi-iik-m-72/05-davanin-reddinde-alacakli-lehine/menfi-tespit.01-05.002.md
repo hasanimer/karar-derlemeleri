@@ -130,7 +130,7 @@ V. SONUÇ: Taraf vekillerinin yerinde görülmeyen tüm temyiz itirazlarının r
 
 ## Yargıtay 11. HD 2025/1083 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131765200)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131765200) ⚠ Bedesten künyesindeki karar tarihi (19.02.2025) metindeki hüküm tarihiyle (12.02.2025) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili dava dilekçesinde; 1.930.000,00 TL bedelli, lehtarı ..., keşidecisi ... olan bonodan dolayı müvekkiline ihtarname tebliğ edildiğini, müvekkilinin bu senetten ya da başka bir sebepten dolayı davalıya bir borcunun bulunmadığını, keşideci ... tarafından böyle bir senedin müvekkiline verilmediğini, müvekkilinin de cirolamadığını, davalının sahte bir senet düzenleyerek ...'ı borçlu gösterdiğini, senedin arkasına hile ile müvekkiline imza attırıldığını, senet suretindeki imzanın incelenmesinde imzanın sol alt kısmının olmadığının ve imzanın yarım kaldığının görüldüğünü, konu ile ilgili olarak Gaziantep Cumhuriyet Başsavcılığına suç duyurusunda bulunduklarını ileri sürerek söz konusu bono nedeniyle müvekkilinin davalıya borcu olmadığının tespitine karar verilmesini talep etmiştir.
 

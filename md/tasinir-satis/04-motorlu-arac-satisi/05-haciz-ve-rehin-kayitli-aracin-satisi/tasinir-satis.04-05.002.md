@@ -99,7 +99,7 @@ SONUÇ; Yukarıda 2 ve 3 numaralı bentlerde açıklanan nedenlerle, davacı vek
 
 ## Yargıtay 13. HD 2012/7823 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/755945300)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/755945300) ⚠ Bedesten künyesindeki karar tarihi (22.03.2012) metindeki hüküm tarihiyle (13.02.2012) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalı, davanın reddini dilemiş, karşı dava ile de aracı dava dışı şirketin aracılığıyla sattıklarını, ancak davacıya tüketici kredisi kullandırıldığını, kredi sözleşmesi uyarınca davacıdan alacaklı bulunduklarını, kredi sözleşmelerindeki imzanın davacıya ait olmaması durumunda ise sebepsiz zenginleşme hükümleri uyarınca fazlaya ilişkin hakları saklı kalmak kaydıyla, 1000, TL'nin davacı karşı davalıdan tahsilini istemiştir.
 

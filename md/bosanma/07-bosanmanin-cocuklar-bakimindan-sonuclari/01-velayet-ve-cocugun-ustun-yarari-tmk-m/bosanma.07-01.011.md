@@ -230,7 +230,7 @@ Müşterek çocuklar ....06.08.2002, ...07.10.2004 ...ise 24.12.2006 doğumlu ol
 
 ## Yargıtay 2. HD 2016/2285 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/205511500)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/205511500) ⚠ Bedesten künyesindeki karar tarihi (12.02.2016) metindeki hüküm tarihiyle (11.02.2016) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Velayeti anneye verilen ortak çocuklar ... 2000, ... ise 2001 doğumludur. Mahkemece velayet düzenlemesi yapılırken, herhangi bir gerekçeye yer verilmemiştir. Çocuklar 2000 ve 2001 doğumlu olduğuna göre idrak çağındadır. Çocuk Hakları Sözleşmesinin 12. ve Çocuk Haklarının Kullanılmasına İlişkin Avrupa Sözleşmesinin 3. ve 6. maddeleri, iç hukuk tarafından çocuğun idrak gücüne sahip olduğunun kabul edildiği durumlarda, çocuğa adli merci önündeki kendilerini ilgilendiren davalarda kendi görüşünü ifade etmesine müsaade edilmesini ve yüksek çıkarına açıkça ters düşmediği takdirde ifade ettiği görüşe gereken önemin verilmesi gerekliğini öngörmektedir. Mahkemece çocuklara görüşünü ifade etmesi olanağı tanınmadığı gibi, velayetin düzenlenmesine esas olmak üzere herhangi bir uzman incelemesi de yaptırılmamıştır.
 Mahkemece yapılacak iş; çocukların olası sonuçları hakkında bilgilendirilerek velayeti ile ilgili tercihinin sorulması ve mahkeme nezdindeki aile mahkemesi uzman veya uzmanlardan çocukların velayetine esas teşkil etmek üzere rapor alınması, tüm deliller birlikte değerlendirilerek, çocukların üstün yararının velayetlerinin ebeveynlerden hangisine bırakılmasında olduğunun saptanması, hasıl olacak sonucuna göre karar vermekten ibarettir. Açıklanan hususların üzerinde durulmaksızın eksik inceleme ile hüküm kurulması doğru bulunmamıştır.

@@ -46,7 +46,7 @@ Ancak, bu yanlışlığın düzeltilmesi yeniden yargılama yapılmasını gerek
 
 ## Yargıtay 2. HD 2015/2609 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/397428700)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/397428700) ⚠ Bedesten künyesindeki karar tarihi (24.02.2015) metindeki hüküm tarihiyle (26.02.2015) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Tarafların gerçekleşen sosyal ve ekonomik durumlarına, nafakanın niteliğine, günün ekonomik koşullarına göre müşterek çocuk yararına takdir olunan iştirak nafakası azdır. Mahkemece Medeni Kanunun 4. maddesindeki hakkaniyet ilkesi de dikkate alınarak daha uygun nafakaya hükmedilmesi gerekir. Bu yön gözetilmeden yazılı şekilde hüküm kurulması usul ve yasaya aykırıdır.
 

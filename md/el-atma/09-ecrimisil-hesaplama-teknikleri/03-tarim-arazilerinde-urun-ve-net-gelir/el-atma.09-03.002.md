@@ -172,7 +172,7 @@ Davalı idare vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi i
 
 ## Yargıtay 5. HD 2024/813 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1029593200)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1029593200) ⚠ Bedesten künyesindeki karar tarihi (22.01.2024) metindeki hüküm tarihiyle (21.01.2024) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalı idare vekili cevap dilekçesinde özetle; dava konusu taşınmaza el atmanın olmadığını, yargı yolu itirazında bulunduklarını, davacının kanun hükümlerine göre uzlaşma talebinde bulunmadan dava açtığından davanın bu yönüyle reddi gerektiğini ayrıca davacının taşınmazdan yol geçmesine zımni olarak rıza gösterdiğinden ecrimisil talebi koşullarının gerçekleşmediğini belirterek davanın reddini talep etmiştir.
 
@@ -191,7 +191,7 @@ Kapama fıstık niteliğindeki dava konusu Siirt ili, Merkez ilçesi, ... köyü
 
 ## Yargıtay 8. HD 2023/4978 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981971400)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981971400) ⚠ Bedesten künyesindeki karar tarihi (05.10.2023) metindeki hüküm tarihiyle (20.02.2023) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 

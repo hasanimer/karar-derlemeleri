@@ -198,7 +198,7 @@ SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenlerle davalılar vekilinin yer
 
 ## Yargıtay 17. HD 2010/2023 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/793012200)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/793012200) ⚠ Bedesten künyesindeki karar tarihi (08.03.2010) metindeki hüküm tarihiyle (09.03.2010) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili, davalı borçlu ...’ın alacaklısından mal kaçırmak amacıyla ..., ..., 285 Ada, 10 parselde, zemin kat, 1 nolu bağımsız bölümü, 13.12.2002 tarihinde davalı ...’a, onun da 13.5.2003 tarihinde davalı ...’e sattığını belirterek tasarrufun iptalini dava ve talep etmiştir.
 
@@ -216,7 +216,7 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı ...’ın temyi
 
 ## Yargıtay 17. HD 2010/97 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/474425400)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/474425400) ⚠ Bedesten künyesindeki karar tarihi (18.01.2010) metindeki hüküm tarihiyle (19.01.2010) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili, davalı borçlu ...'nın alacaklısından mal kaçırmak amacıyla ... parselde kayıtlı arsa üzerinde inşa edilmiş bulunan binadaki her daireye bir hisse teşkil edecek şekilde 15/128 hisseyi kızı davalı ...'ye, 15/128 hisseyi kızı Leyla'ya, 15/128 hisseyi kızı Nurhan'a, 15/128 hisseyi kızı Saliha'ya, 15/128 hisseyi de damadı davalı ...'a sattığını belirterek 25.4.2000 tarihli tasarrufun iptaline, iptal edilecek hisselerin davalı borçluya aidiyetine karar verilmesini dava ve talep etmiştir.
 

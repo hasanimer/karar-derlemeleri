@@ -183,7 +183,7 @@ BK'nun 163/1. maddesinde "Tahriri şekilde yapılmış olmadıkça alacağın te
 
 ## Yargıtay 17. HD 2010/4865 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/792277200)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/792277200) ⚠ Bedesten künyesindeki karar tarihi (27.05.2010) metindeki hüküm tarihiyle (28.05.2010) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Oturmak amacı ile konut satın alan kişi ile yüklenici arasında düzenlenen sözleşme, BK’nun 162. maddesi hükmüne göre alacağın temliki mahiyetinde olup, bu tür sözleşmelerin resmi biçimde yapılması zorunlu değildir. Somut olayda, düzenlenen yazılı sözleşmenin de bu nitelikte olduğu ve konut satışının da 4077 Sayılı Yasa kapsamında bulunduğu anlaşılmaktadır.
 

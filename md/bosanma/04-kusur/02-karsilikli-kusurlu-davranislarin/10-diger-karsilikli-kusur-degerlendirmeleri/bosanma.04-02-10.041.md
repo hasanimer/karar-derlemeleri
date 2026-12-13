@@ -140,7 +140,7 @@ Yukarıda 2. bentte de açıklandığı üzere boşanmaya sebebiyet veren olayla
 
 ## Yargıtay 2. HD 2018/11101 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/451290200)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/451290200) ⚠ Bedesten künyesindeki karar tarihi (16.10.2018) metindeki hüküm tarihiyle (18.10.2018) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Mahkemece boşanmaya sebebiyet veren olaylarda, davalı-karşı davacı erkek tam kusurlu kabul edilerek erkeğin boşanma davasının reddine, kadının davasının ise kabulüyle tarafların boşanmalarına karar verilmiş ise de, yapılan yargılama ve toplanan delillerden, davacı-karşı davalı kadının "erkeğin önceki evliliğinden olan oğlunu istemediği ve erkeği önceki eşiyle kıyasladığı" anlaşılmaktadır. Gerçekleşen bu duruma göre, erkek de dava açmakta haklıdır. Öyleyse erkeğin davasının da kabulü ile boşanmaya karar verilecek yerde, davasının reddi doğru olmayıp, bozmayı gerektirmiştir.
 

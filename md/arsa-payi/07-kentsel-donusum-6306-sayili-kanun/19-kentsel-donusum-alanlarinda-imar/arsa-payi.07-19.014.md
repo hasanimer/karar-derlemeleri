@@ -228,7 +228,7 @@ Davanın yukarıda özetlenen gerekçeyle kabulüne ilişkin Mahkeme kararına y
 
 ## Danıştay 6. D. 2019/15006 E., 2022/580 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/800095300)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/800095300) ⚠ Bedesten künyesindeki karar tarihi (25.01.2022) metindeki hüküm tarihiyle (21.01.2022) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesince verilen … tarih ve E:…, K:
 

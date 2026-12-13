@@ -34,6 +34,7 @@ Alıntıyı tırnak içinde, kelimesi kelimesine verin; özetliyorsanız özet o
 - Altında metin olmayan künyeye (1.265 tane) kaynak metin koymamıştır; çoğu art arda sıralanmış seri karardır, hangi komşu alıntıyı paylaştıkları yazmaz. Önceki ya da sonraki metni onlara mal etmeyin.
 - Aynı alıntı birden çok konuda, aynı paragraf birçok künyenin altında tekrar eder (kayıtların yaklaşık %19'i). Künye sayısı bağımsız karar sayısı değildir; `es` değeri aynı olanları bir kez sayın.
 - Konu başlıkları derleyenin tasnifidir, mahkemenin cümlesi değildir.
+- Künyenin altındaki `[UYAP – Kararın tam metni]` bağlantısı veri setiyle eşleştirilmiş metadata'dır, derleyenin değil. Satırın sonunda `⚠` varsa Bedesten'deki belgenin künye tarihi metnin hüküm tarihiyle uyuşmuyor: o metni bu künyenin tam metni diye sunmayın, uyarıyı aktarın (bkz. `veri/bedesten/README.md`).
 - Merciin düzeyini her zaman belirtin (İBK, HGK, daire, BAM, ilk derece, yabancı/hakem). Çelişen alıntılar varsa ikisini de gösterin, yeni tarihliyi belirtin.
 - Kararın güncelliği (içtihat ya da kanun değişikliği, sonraki İBK) bu depodan anlaşılamaz; bunu açıkça söyleyin. `ESKİ SÜRÜM` işaretli derlemeyi yalnız kullanıcı isterse kullanın.
 - Bulamazsanız "derlemelerde bulamadım" deyin; genel bilgi veriyorsanız derleme dışı olduğunu ayırın.

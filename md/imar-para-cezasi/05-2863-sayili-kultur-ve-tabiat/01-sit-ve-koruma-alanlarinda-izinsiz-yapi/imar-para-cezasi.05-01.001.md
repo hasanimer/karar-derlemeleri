@@ -203,7 +203,7 @@ Açıklanan nedenlerle ....İdare Mahkemesinin ... günlü, E:..., K:... sayıl�
 
 ## Danıştay 2. D. 2001/496 E., 2001/1225 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17676600)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17676600) ⚠ Bedesten künyesindeki karar tarihi (08.05.2001) metindeki hüküm tarihiyle (04.05.2001) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Soruşturulacak Eylem : Sit alanı kapsamında olan Prens adalarında ormana, denize, sahillere, Devletin hüküm ve tasarrufu altında olup kamuya açık yerlere kaçak inşaat yapılmasına çöp ve moloz dökülmesine gözyummak, bu suretle meydana eden tecavüzlerin önlenmesi için 3194 sayılı Kanununun 32. ve 42. maddeleri gereğince Belediye Encümeninin aldığı kararları uygulamamak ve 3091 sayılı Kanun ile 2886 sayılı Kanunun 75. maddesi gereğince Kaymamaklıkça alınan kararlara uymamak.
 

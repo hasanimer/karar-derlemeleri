@@ -88,7 +88,7 @@ Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı ve ma
 
 ## Kayseri BAM 3. HD 2026/798 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207382700)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207382700) ⚠ Bedesten künyesindeki karar tarihi (13.05.2026) metindeki hüküm tarihiyle (12.05.2026) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Dava, trafik kazasından kaynaklanan destekten yoksun kalma nedeniyle maddi ve manevi tazminat istemlerine ilişkindir.
 

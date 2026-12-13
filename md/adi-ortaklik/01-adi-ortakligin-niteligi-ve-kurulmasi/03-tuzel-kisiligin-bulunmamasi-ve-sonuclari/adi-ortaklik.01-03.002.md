@@ -116,7 +116,7 @@ Ancak, davacı 01.01.2003-31.12.2003 tarihleri arasındaki dönemde ihaleye orta
 
 ## Yargıtay 19. HD 2013/18596 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/487133700)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/487133700) ⚠ Bedesten künyesindeki karar tarihi (21.11.2013) metindeki hüküm tarihiyle (24.11.2013) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 İİK’nun 67. maddesi hükmü gereğince açılan itirazın iptali davası takibe sıkı sıkıya bağlıdır. Hukuk davalarında olduğu gibi icra takibinin taraflarının da taraf ehliyetine sahip olmaları gerekir. Yukarıda yapılan açıklamalar dikkate alındığında takibin ortaklık aleyhine yapıldığı ve davanın da ortaklık aleyhine açıldığı anlaşılmaktadır. Bilindiği üzere adi ortaklığın tüzel kişiliği (taraf ehliyeti) bulunmamaktadır.
 

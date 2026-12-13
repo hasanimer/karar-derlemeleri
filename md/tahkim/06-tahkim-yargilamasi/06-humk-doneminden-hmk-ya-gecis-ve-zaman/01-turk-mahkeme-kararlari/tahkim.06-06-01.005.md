@@ -99,7 +99,7 @@ SONUÇ: Yukarıda açıklanan nedenlerle kararın BOZULMASINA …
 
 ## Yargıtay 15. HD 2009/7185 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859604500)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859604500) ⚠ Bedesten künyesindeki karar tarihi (28.12.2009) metindeki hüküm tarihiyle (27.12.2009) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 21.09.1995 tarihli sözleşmenin (uygulanabilir hukuk) başlıklı 28. maddesinde, uyuşmazlığın Türk Maddi ve Usul Hukukuna tâbi olduğu belirtildiğinden ve Yargıtay İçtihadı Birleştirme Hukuk Genel Kurulu’nun 28.01.1994 gün ve 1993/4 Esas, 1994/1 Karar sayılı kararında, tarafların tahkim sözleşmesi veya şartında, hakemlerin uyuşmazlığı maddi hukuk kurallarına göre çözümlenmesini öngördükleri takdirde buna aykırı karar verilmesinin temyiz nedeni oluşturacağı kabul edildiğinden hakem kararı HUMK’nın 533. maddesinde sayılan nedenler dışında yasa ve sözleşme hükümlerine aykırılık olması durumunda da bozulabileceğinden dosya ve temyiz nedenleri bu doğrultuda incelenmiştir.
 

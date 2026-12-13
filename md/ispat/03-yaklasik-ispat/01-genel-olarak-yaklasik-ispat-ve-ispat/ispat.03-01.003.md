@@ -229,7 +229,7 @@ Yukarıda yapılan tespit ve açıklamalar nazara alındığında; Yargıtay 3. 
 
 ## Ankara BAM 17. HD 2025/1089 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170389700)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170389700) ⚠ Bedesten künyesindeki karar tarihi (11.09.2025) metindeki hüküm tarihiyle (12.09.2025) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili; arsa sahibi davalılar ile yüklenici olan davalı şirket arasında ... parsel sayılı taşınmaza ilişkin Ankara 45. Noterliği'nin 03/03/2015 tarih 05527 ve 01/04/2015 tarih 08454 yevmiye sayılı Kat Karşılığı İnşaat Sözleşmeleri yapıldığını, davacı ile yüklenici şirket arasında Ankara 58. Noterliği'nin 02/08/2018 tarih 28999 yevmiye numaralı Gayrimenkul Satış Vaadi Sözleşmesinin imzalandığını, davalı yüklenicinin 39 numaralı bağımsız bölümün satışını 180.000,00 TL'ye vaadettiğini, inşaatın tamamlanmış olmasına rağmen davalı arsa sahiplerinin taşınmazın tapusunu devretmediklerini belirterek, dava konusu 39 numaralı dairenin davalılar adına olan tapu kaydının iptali ile ...
 

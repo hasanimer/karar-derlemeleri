@@ -30,7 +30,7 @@ hakkında davanın reddine karar verilmesi gerekirken, yazılı şekilde karar v
 
 ## Gaziantep BAM 17. HD 2022/562 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/889252100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/889252100) ⚠ Bedesten künyesindeki karar tarihi (27.12.2022) metindeki hüküm tarihiyle (29.12.2022) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Gaziantep 3. Asliye Hukuk Mahkemesi 2016/5 E., 20177357 K. sayılı dosyası ve tüm dosya kapsamı itibariyle davalı ....... San. ve Tic. A.Ş'nin işleten olmadığı, araç kiralama sözleşmesine göre işletenin ....... Teknoloji Hizmetleri San. Ve Tic. Ltd. Şti.
 

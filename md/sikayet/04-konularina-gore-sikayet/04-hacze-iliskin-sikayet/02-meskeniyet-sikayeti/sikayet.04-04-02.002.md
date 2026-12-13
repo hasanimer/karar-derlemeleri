@@ -321,7 +321,7 @@ Somut olayda; temyize konu Bölge Adliye Mahkemesi kararında davacının istina
 
 ## Yargıtay 12. HD 2025/865 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1120067900)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1120067900) ⚠ Bedesten künyesindeki karar tarihi (10.02.2025) metindeki hüküm tarihiyle (17.02.2025) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Borçlunun meskeniyet şikayetinde bulunarak, haczin kaldırılmasına karar verilmesini talep ettiği, İlk Derece Mahkemesince, tensip zaptının 9. bendi ile "Davacı tarafa HMK 114 ve 120. maddeleri gereğince 571,90 TL keşif harcı, (keşif harcı sekmesinden yatırılması gerekmektedir) 400 TL araç ücreti, her bir bilirkişi için 650 TL bilirkişi ücreti takdir edilerek 3 kişilik heyet bilirkişi için 1.950,00 TL bilirkişi ücreti olmak üzere toplam 2.350,00 TL avans ve 571,90 TL harcın ayrı ayrı, tensip 3 nolu ara karar gereğince çıkartılacak tebligatın tebliğinden itibaren 2 haftalık kesin süre içinde taraflarınca mahkeme veznesine yatırılması, aksi takdirde mevcut duruma göre karar verileceğinin İHTARATINA," karar verildiği, tensip zaptının 29/06/2022 tarihinde davacıya tebliğ edildiği, keşif harcının süresinden sonra 18/07/2022 tarihinde yatırıldığı, bilirkişi ücretinin ise yatırılmadığı görülmüştür.
 

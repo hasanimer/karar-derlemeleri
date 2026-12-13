@@ -179,7 +179,7 @@ Açıklanan nedenlerle ....İdare Mahkemesinin ... günlü, E:..., K:... sayıl�
 
 ## Yargıtay 8. HD 2020/7464 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/623042200)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/623042200) ⚠ Bedesten künyesindeki karar tarihi (23.11.2020) metindeki hüküm tarihiyle (01.12.2020) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili, davalının 528 ada 1 parselde kayıtlı tescilsiz taşınmaz üzerine izinsiz yapı yaptığını, ... Kültür ve Tabiat Varlıklarını Koruma Bölge Kurulu'nun 29.09.2009 tarihli ve 2461 sayılı kararına rağmen izinsiz uygulamayı kaldırma yönünde bir işlem yapmadığını, söz konusu tescilsiz taşınmazın kentsel sit alanı içinde kalmakta olduğunu açıklayarak, izinsiz yapılaşmanın kaldırılmasını talep etmiştir.
 

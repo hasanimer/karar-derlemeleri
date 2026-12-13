@@ -56,7 +56,7 @@ Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeple
 
 ## Yargıtay 2. HD 2020/5589 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/616581500)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/616581500) ⚠ Bedesten künyesindeki karar tarihi (10.11.2020) metindeki hüküm tarihiyle (11.11.2020) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Dava; TMK m. 166/1 hükmüne dayalı karşılıklı boşanma istemine ilişkin olup mahalli mahkemece 25.12.2015 tarih ve 2014/507 esas, 2015/1636 karar sayılı ilamı ile her iki boşanma davasının kabulü ile tarafların boşanmalarına, tarafların eşit kusurlu olması sebebi ile davacı kadının tazminat taleplerinin reddine ve kadın yararına aylık 250,00 TL tedbir nafakası, 350,00 TL yoksulluk nafakası karar vermiştir. Hüküm, davalı-davacı ... mirasçıları tarafından temyiz edilmiştir.
 Dairemizin 16.04.2019 tarih ve 2019/2649 esas, 2019/4773 karar sayılı ilamı ile davalı-davacı erkeğin 17.03.2016 tarihinde vefat ettiği, evlilik birliğinin ölüm ile sona erdiği, konusuz kalan boşanma davası hakkında karar verilmesine yer olmadığına dair karar vermek ve kusur belirlemesi yönünden davaya devam edilerek sağ kalan eşin boşanmaya sebebiyet verecek derecede kusurunun bulunup bulunmadığı hakkında karar verilmek üzere hükmün bozulmasına karar verilmiş, mahalli mahkemece bozma sonrası yapılan yargılama neticesinde, taraflarca açılan boşanma davası konusuz kaldığından karar verilmesine yer olmadığına, davacı-davalı kadının boşanmaya sebebiyet verecek derecede kusurlu olduğunun tespitine karar verilmiş, karar davacı-davalı kadın tarafından temyiz edilmiştir.
@@ -140,7 +140,7 @@ Mahkemece davacı erkeğin eşini kovduğu, ona küfür ettiği, güven sarsıc�
 
 ## Yargıtay 2. HD 2020/1922 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579205500)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579205500) ⚠ Bedesten künyesindeki karar tarihi (05.03.2020) metindeki hüküm tarihiyle (16.03.2020) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 İlk derece mahkemesi kararına karşı taraflarca istinaf kanun yoluna başvurulmuş ve bölge adliye mahkemesince; eşine, eşinin ailesine ve ortak çocuğa hakaret eden ve sık sık tartışma çıkararak evi terk eden kadın ile eşine fiziksel şiddet uygulayarak onu kovan erkeğin eşit kusurlu olduğundan bahisle; tarafların başvurularının esastan reddine karar verilmiştir. Tarafların bölge adliye mahkemesi tarafından kabul edilen ve gerçekleşen kusur durumlarına göre, davalı-karşı davacı erkek, davacı-karşı davalı kadına göre ağır kusurludur. Bu itibarla, bölge adliye mahkemesince tarafların eşit kusurlu olduğuna hükmedilmesi doğru bulunmamıştır. Gerçekleşen bu durum karşısında, boşanmaya sebep olan olaylar yüzünden kişilik hakları zarar gören, mevcut ve beklenen menfaatleri zedelenen az kusurlu davacı-karşı davalı kadın yararına Türk Medeni Kanunu'nun 174. maddesi gereğince uygun miktarda maddi ve manevi tazminata hükmedilmesi gerekirken, bu taleplerinin reddi doğru bulunmamış, bozmayı gerektirmiştir.
 

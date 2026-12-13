@@ -158,7 +158,7 @@ SONUÇ: Temyiz olunan kararın gösterilen nedenle BOZULMASINA ve peşin alınan
 
 ## Yargıtay 17. HD 2012/12814 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/788696500)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/788696500) ⚠ Bedesten künyesindeki karar tarihi (20.11.2012) metindeki hüküm tarihiyle (22.11.2012) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili, davalı borçlu ...'nun alacaklılarından mal kaçırmak amacıyla adına kayıtlı ...Mahallesi 1110 Ada 1 parsel 16 nolu dubleks mesken ile, ... mahallesi 558 parselde kayıtlı dükkanını 29.4.2009 tarihinde bacanağı davalı ...'e sattığını belirterek tasarrufun iptalini dava ve talep etmiştir.
 

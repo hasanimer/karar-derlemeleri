@@ -222,7 +222,7 @@ Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 4. HD 2024/8437 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1106361600)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1106361600) ⚠ Bedesten künyesindeki karar tarihi (02.10.2024) metindeki hüküm tarihiyle (18.09.2024) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalılar ayrı ayrı verdikleri cevap dilekçelerinde davanın reddini talep etmişlerdir.
 

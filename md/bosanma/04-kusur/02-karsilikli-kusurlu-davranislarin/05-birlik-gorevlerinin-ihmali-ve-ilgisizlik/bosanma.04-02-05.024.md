@@ -102,7 +102,7 @@ Mahkemece taraflar eşit kusurlu kabul edilerek boşanmaya karar verilmiştir. Y
 
 ## Yargıtay 2. HD 2015/12629 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/396476600)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/396476600) ⚠ Bedesten künyesindeki karar tarihi (15.06.2015) metindeki hüküm tarihiyle (08.06.2015) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Mahkemece, yukarıda açıklandığı şekilde hataya düşülerek davalı-karşı davacı erkeğin şiddet uyguladığı kabul edilerek daha ağır kusurlu olduğu gerekçesi ile her iki tarafın davasının kabulü suretiyle boşanmalarına karar verilmiş ise de; yapılan yargılama ve toplanan delillerden; kocanın eşine tedavide destek olmadığı, eşine ilgi göstermediği, buna karşılık kadının da eşyalara zarar vererek birlik görevlerini yerine getirmekten kaçındığı anlaşılmaktadır. Gerçekleşen bu duruma göre, boşanmaya neden olan olaylarda tarafların eşit kusurlu olduğunun kabulü gerekir. Hal böyle iken, davalı-karşı davacı erkeğin ağır kusurlu kabul edilmesi ve bu hatalı kusur belirlemesine bağlı olarak davacı-karşı davalı kadın yararına maddi ve manevi tazminata hükmedilmesi doğru görülmemiş bozmayı gerektirmiştir.
 
@@ -139,7 +139,7 @@ Toplanan delillerden evlilik birliğinin temelinden sarsılmasına neden olan ol
 
 ## Yargıtay 2. HD 2015/11859 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/396347000)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/396347000) ⚠ Bedesten künyesindeki karar tarihi (03.06.2015) metindeki hüküm tarihiyle (28.05.2015) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Mahkemece, taraflar eşit kusurlu kabul edilerek boşanmalarına karar verilmiş ise de; yapılan yargılama ve toplanan delillerden, davalı kocanın 2 ve 3. kız çocukları doğduktan sonra evlilik birliğinin gerektirdiği birlik görevlerini yerine getirmediği, tarafların sorunlarını ailelerine yansıttıkları anlaşılmaktadır. Tarafların gerçekleşen kusurlu davranışları dikkate alındığında evlilik birliğinin temelinden sarsılmasında ve boşanmaya neden olan olaylarda davalı kocanın daha fazla, davacı kadının ise az kusurlu olduğunun kabulü gerekmektedir. Hal böyle iken; mahkemece tarafların eşit kusurlu olduğu kabul edilerek, bu hatalı kusur belirlemesine göre davacı kadının maddi tazminat (TMK. md. 174/1) talebinin reddi doğru olmamıştır.
 
@@ -242,7 +242,7 @@ Mahkemece tarafların eşit kusurlu olduğu kabul edilerek her iki boşanma dava
 
 ## Yargıtay 2. HD 2015/9609 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/207927800)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/207927800) ⚠ Bedesten künyesindeki karar tarihi (08.05.2015) metindeki hüküm tarihiyle (29.04.2015) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Mahkemece, davalı ağır kusurlu kabul edilerek boşanmaya karar verilmiş ise de; yapılan soruşturma ve toplanan delillerden, davacının eşine, annesi ve kardeşine hakaret ettiği ve özellikle de davacının kullandığı telefonun iletişim tespit raporlarından fiili ayrılık döneminde Ramazan isimli kişi ile telefonda sık sık görüşmek suretiyle güven sarsıcı davranışlarda bulunduğu, buna karşılık davalının ise eşi ve çocuklarının ihtiyaçları ile ilgilenmeyerek birlik görevlerini yerine getirmediği, şiddet uyguladığı anlaşılmaktadır. Gerçekleşen bu durum karşısında, boşanmaya sebep olan olaylarda tarafların eşit kusurlu olduklarının kabulü gerekir. Hal böyleyken davalının ağır kusurlu kabul edilmesi ve buna bağlı olarak davacı yararına maddi ve manevi tazminata hükmedilmesi doğru görülmemiştir.
 

@@ -136,7 +136,7 @@ Davacının yatırdığı 17.15 TL. Peşin harç ile 407.50 TL. Islah harcının
 
 ## Yargıtay 7. HD 2014/1142 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/309200600)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/309200600) ⚠ Bedesten künyesindeki karar tarihi (28.01.2014) metindeki hüküm tarihiyle (21.01.2014) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili, davacının 1991-2010 yılları arasında çalıştığını bildirerek Toplu İş Sözleşmesinden kaynaklı ödenmeyen eksik kıdem tazminatı, kıdemlilik zammı, ikramiye ve ilave ikramiye, ücret zammı, giyim yardımı, kira yardımı, yıllık izin, yakacak yardımı, yemek yardımı alacaklarının tahsilini talep etmiştir.
 

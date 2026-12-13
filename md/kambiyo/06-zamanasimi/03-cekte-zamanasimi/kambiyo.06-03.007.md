@@ -93,7 +93,7 @@ Davacının istinaf başvurusunun KABULÜ ile; İstanbul ..... Asliye Ticaret Ma
 
 ## Adana BAM 9. HD 2026/512 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201909900)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201909900) ⚠ Bedesten künyesindeki karar tarihi (10.03.2026) metindeki hüküm tarihiyle (13.03.2026) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Yerel mahkemece verilen karar ile; Davacı bankanın yetkili hamil olduğu istem konusu evrakın ziyaa uğradığı kanaatine varılmıştır. Yapılan ilanlara karşılık evrak mahkememize sunulmamıştır.
 

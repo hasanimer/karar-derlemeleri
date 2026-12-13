@@ -82,7 +82,7 @@ Davalı vekilinin Kayseri 1.Asliye Ticaret Mahkemesi 'nin 18/01/2022 tarih ve 20
 
 ## Ankara BAM 23. HD 2022/779 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/759223300)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/759223300) ⚠ Bedesten künyesindeki karar tarihi (12.05.2022) metindeki hüküm tarihiyle (11.05.2022) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili; müvekkillerinin murisinin davalı kooperatifin üyesi olduğunu, davalı kooperatif bünyesinde çalışan yetkili personeller hakkında başlatılan soruşturmalar kapsamında kooperatif yetkililerinin ortaklarca ödenen paraları sahte tahsil fişi düzenleyerek zimmetlerine geçirdikleri, sahte imza ve sözleşmelerle ortakları borçlandırdıkları, ortakların güvenlerini kötüye kullanarak imzalarını almak suretiyle ürünlerini satılmış gibi göstererek zimmetlerine geçirdikleri, bu suretle hem kurumu hem de müvekkillerinin de aralarında bulunduğu pek çok ortağı zarara uğrattıklarının tespit edildiğini, bu şahıslar hakkında adli ve idari soruşturmalara devam edildiğini, 09.11.2012 tarih ve 10.500.00 TL meblağlı, 27.11.2012 tarih ve 2.000,00 TL meblağlı, 27.11.2012 tarih ve 4.800.00 TL meblağlı, 07.12.2012 tarih ve 1.000,00 TL meblağlı, 24.12.2012 tarih ve 294,44 TL meblağlı, 04.04.2013 tarih ve ve 280.00 TL meblağlı ve 29.06.2012 tarih ve 5.300,00 TL meblağlı senetlerin tamamı davalı kooperatife ödenmiş olmasına karşın yapılan ödemelerin borçtan düşülmediğini, 17.12.2012 tarih ve 7.000,00 TL meblağlı senet ile ilgili sözleşmedeki imza müvekkiline ait olmasına rağmen davalıdan bu yönde bir
 ürün kullanılmadığını, 01.04.2013 tarih ve 9.500,00 TL meblağlı senede konu 9,5 ton kimyevi gübrenin 7 tonu kullanılmış olup.

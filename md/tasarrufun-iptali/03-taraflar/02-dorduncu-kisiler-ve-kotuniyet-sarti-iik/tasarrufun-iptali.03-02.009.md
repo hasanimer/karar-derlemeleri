@@ -118,7 +118,7 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 4. HD 2022/17783 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/944049900)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/944049900) ⚠ Bedesten künyesindeki karar tarihi (27.12.2022) metindeki hüküm tarihiyle (26.12.2022) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalı .... San.
 

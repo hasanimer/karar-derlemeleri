@@ -37,8 +37,6 @@ hareketi ile neden olduğunun ispatlanamamış olduğu gözetilerek müterafik k
 
 ## Konya BAM 3. HD 2025/359 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1124103900)
-
 Davalı vekili cevap dilekçesinde özetle; davacının usulsüz ve eksik olarak sigorta şirketine başvurduğunu, davanın usulden reddine karar verilmesini, davalı sigorta şirketinin sorumluluğunun sigortalısının kusuru oranında olduğunu, Adli Tıp Kurumu Trafik İhtisas Dairesi'nden rapor alınması gerektiğini, davacının uygun yönetmelikler doğrultusunda maluliyetinin belirlenmesi gerektiğini, davalı sigorta şirketinin geçici iş göremezlik tazminatından, tedavi/bakıcı giderlerinden sorumlu olmadığını, müterafik kusur varlığının araştırılması gerektiğini, ayrıca hatır taşıması indiriminin uygulanması gerektiğini, davalı sigorta şirketinin temerrüde düşmediğini, faiz talebinin yerinde olmadığını, davanın öncelikle dava şartı yokluğu nedeniyle reddine, bu mümkün olmaz ise esastan reddine karar verilmesini talep etmiştir.
 
 …
@@ -163,7 +161,7 @@ Bu durumda mahkemece davalı sigorta şirketinin süresinde hatır taşıması o
 
 ## İzmir BAM 20. HD 2022/1091 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/782691500)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/782691500) ⚠ Bedesten künyesindeki karar tarihi (29.06.2022) metindeki hüküm tarihiyle (16.06.2022) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalı vekili cevap dilekçesinde özetle, kazaya karışan ... plakalı aracın müvekkili şirket nezdinde zorunlu mali mesuliyet sigortası ile sigortalı olduğunu, müvekkili şirketin sorumluluğunun poliçe limiti ile sınırlı olup, bedeni zararlar halinde maddi tazminat talepleri için şahıs başına azami poliçe teminat limitinin 268.000,00-TL olduğunu, sürücülerin kusur durumunun, davacının sakat kalıp kalmadığı ve sakatlık oranının tespiti için Adli Tıp Kurumu 3.
 

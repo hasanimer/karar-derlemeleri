@@ -381,7 +381,7 @@ Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 4. HD 2023/5826 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/983848100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/983848100) ⚠ Bedesten künyesindeki karar tarihi (02.05.2023) metindeki hüküm tarihiyle (11.05.2023) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili; dava dilekçesinde, borçlu ... aleyhine yapılan takibin semeresiz kaldığını, borçlunun alacaklılarından mal kaçırma amacı ile dava konusu taşınmazlarını 20.06.2014 tarihinde davalı ...'e sattığını belirterek, bu tasarrufların iptaline karar verilmesini talep etmiştir.
 

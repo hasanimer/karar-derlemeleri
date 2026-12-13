@@ -93,7 +93,7 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 inci
 
 ## Yargıtay 2. HD 2024/3195 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1066559900)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1066559900) ⚠ Bedesten künyesindeki karar tarihi (07.05.2024) metindeki hüküm tarihiyle (16.04.2024) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 İlk Derece Mahkemesince kaldırma kararı sonrasında yeniden yapılan yargılamada davacının davasının reddine karar verilmiştir.
 

@@ -192,7 +192,7 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenle, davacılar vekilinin diğ
 
 ## Yargıtay 17. HD 2015/11495 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/134256400)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/134256400) ⚠ Bedesten künyesindeki karar tarihi (02.11.2015) metindeki hüküm tarihiyle (03.11.2015) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı alacaklı vekili, davalı borçlu hakkında takip başlatıldığını, borçluların alacağı karşılayacak mal varlığı bulunmadığı ve haklarındaki takipleri sonuçsuz bırakmak için dava konusu taşınmazı diğer davalı S.'e devrettiğini, bu tasarrufun iptaline karar verilmesini istemiştir.
 

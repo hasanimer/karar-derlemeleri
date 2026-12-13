@@ -67,7 +67,7 @@ Davacı Hazine vekilinin temyiz itirazlarının kabulü ile direnme kararının 
 
 ## Yargıtay HGK 2022/1154 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/825463200)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/825463200) ⚠ Bedesten künyesindeki karar tarihi (27.09.2022) metindeki hüküm tarihiyle (07.09.2022) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı asıl dava dilekçesinde; Dicle ilçesi Ulubaş köyünde bulunan tespit harici taşınmazda meydana getirmiş olduğu fıstık ağaçlarına Eğil-Dicle karayolunun yapımı sırasında kamulaştırma yapılmaksızın el atıldığını ileri sürerek fıstık ağaçlarının kendisine ait olduğunun tespiti ile fazlaya ilişkin hakları saklı kalmak kaydıyla 5.000TL tazminatın davalı ... Müdürlüğünden tahsiline karar verilmesini talep etmiştir.
 

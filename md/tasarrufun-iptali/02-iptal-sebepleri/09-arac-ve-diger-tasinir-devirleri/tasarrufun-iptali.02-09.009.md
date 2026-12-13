@@ -166,7 +166,7 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalı borçlu ... ... Yapı İnş. Sa
 
 ## Yargıtay 17. HD 2017/4165 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/333064200)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/333064200) ⚠ Bedesten künyesindeki karar tarihi (18.04.2017) metindeki hüküm tarihiyle (17.04.2017) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili, davalılardan .... Madencilik İnş. Haf.
 
@@ -344,7 +344,7 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 17. HD 2016/3615 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/191178500)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/191178500) ⚠ Bedesten künyesindeki karar tarihi (22.03.2016) metindeki hüküm tarihiyle (23.03.2016) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı alacaklı vekili, borçlu davalı........ hakkında takipler başlatıldığını, borçlunun alacağı karşılayacak mal varlığı bulunmadığı ve hakkındaki takipleri sonuçsuz bırakmak için kendisine ait taşınmazları davalı........'a devrettiğinden bu devirlere ilişkin tasarrufun iptaline karar verilmesini istemiştir.
 

@@ -296,7 +296,7 @@ SONUÇ: Yukarıda açıklanan nedenlerle taraf vekillerinin tüm temyiz itirazla
 
 ## Yargıtay 13. HD 2012/19231 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/749210000)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/749210000) ⚠ Bedesten künyesindeki karar tarihi (12.09.2012) metindeki hüküm tarihiyle (11.09.2012) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı, davalı şirket ile kredi kullanmak üzere 2003 yılında sözleşme imzaladığını fakat takibe dayanak yapılan kredi sözleşmesini imzalamadığını, böyle bir sözleşmenin davalı tarafından imzalanmadığı gibi kendisi tarafından da kredi kullanılmadığını ileri sürerek ... 5. İcra Müdürlüğü' nün 2010/975 esas sayılı dosyası ile başlatılan takipten dolayı borçlu olmadığının tespiti ile davalı aleyhine % 40' tan aşağı olmamak üzere kötü niyet tazminatına hükmedilmesine karar verilmesini talep ve dava etmiştir.
 

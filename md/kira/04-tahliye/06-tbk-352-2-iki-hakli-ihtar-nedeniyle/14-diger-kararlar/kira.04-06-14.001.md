@@ -98,7 +98,7 @@ Bu durumda sözleşmede düzenlenen muacceliyet şartı davalı hakkında uygula
 
 ## Yargıtay 3. HD 2017/1620 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/318327900)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/318327900) ⚠ Bedesten künyesindeki karar tarihi (20.02.2017) metindeki hüküm tarihiyle (13.02.2017) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 6098 Sayılı TBK.’nun 352/2. maddesi uyarınca iki haklı ihtar nedeni ile açılacak davalarda dava hakkı kural olarak kiraya verene aittir. Kiralanan paylı mülkiyete konu ise pay ve paydaş çoğunluğunun sağlanması, elbirliği halinde mülkiyete konu teşkil ediyorsa tüm ortakların davaya katılmaları gerekir. Bu koşullar birlikte dava açma şeklinde gerçekleşebileceği gibi bir paydaş tarafından açılan davaya sonradan diğer paydaşların onaylarının alınması şeklinde de sağlanabilir. Elbirliği mülkiyetinde, ortakların davaya katılmaları sağlanamaz ise miras bırakanın terekesine temsilci atanması sağlanarak temsilci huzuruyla dava yürütülür. Dava hakkına ilişkin olan bu hususların mahkemece kendiliğinden göz önünde bulundurulması gerekir.
 

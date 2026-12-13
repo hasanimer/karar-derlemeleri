@@ -43,7 +43,7 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazının k
 
 ## Yargıtay 9. HD 2010/5393 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/623174500)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/623174500) ⚠ Bedesten künyesindeki karar tarihi (01.03.2010) metindeki hüküm tarihiyle (22.03.2010) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı işveren vekili, müvekkilinin davalı işyerinde 05.10.2002-08.07.2003 ve 24.09.2003-04.01.2006 tarihleri arasında çalıştığını, haber vermeden şirketi zora sokacak şekilde işe gelmediğini, kendisine bu yüzden iki kez ihtarda bulunulduğunu, şirketten fazladan 2.144,00 TL avans çektiğini, Ocak ve Şubat aylarında da sigortalı olarak gösterildiğini, 471,00 TL sigorta priminin ödendiğini, bu nedenle, değinilen alacaklar yönünden, davalı hakkında icra takibi başlatıldığını ancak davacının bu takibe itiraz ettiğini belirterek, davalı borçlunun icra takibine yaptığı itirazın iptali ile takibin devamına ve müvekkili lehine alacağın %40 ından aşağı olmamak üzere icra inkar tazminatına hükmedilmesini talep etmiştir.
 

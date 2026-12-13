@@ -63,7 +63,7 @@ SONUÇ:Yukarıda açıklanan nedenlerle davalılar vekilinin temyiz itirazının
 
 ## Yargıtay 19. HD 2013/14255 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/525628700)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/525628700) ⚠ Bedesten künyesindeki karar tarihi (19.09.2013) metindeki hüküm tarihiyle (18.09.2013) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalı vekili, davacı Yunan uyruklu şirket olduğundan teminat yatırmakla yükümlü olduğunu, dava konusu olayda Türk mahkemelerinin milletlerarası yetkisinin bulunmadığını, zira taraflar arasındaki münhasır ithalat sözleşmesinin (K) bendinde taraflar arasında doğabilecek her türlü uyuşmazlıkların karşılıklı anlayış içinde çözümleneceği ancak anlaşmaya varılamaması durumunda uyuşmazlığın davacının faaliyet gösterdiği mahaldeki mahkeme tarafından nihai olarak karara bağlanacağının açıkça belirtildiğini, sözleşmede mevcut tahkim şartı gereği dava konusu uyuşmazlığın tahkim usulü ile çözülmesi gerektiğini ileri sürerek davanın reddini istemiştir.
 

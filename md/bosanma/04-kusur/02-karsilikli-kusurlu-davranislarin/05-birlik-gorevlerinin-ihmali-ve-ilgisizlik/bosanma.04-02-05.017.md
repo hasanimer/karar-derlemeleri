@@ -153,7 +153,7 @@ O halde, kadın tarafından açılan davanın kabulü ile boşanma kararı veril
 
 ## Yargıtay 2. HD 2017/12747 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/377057600)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/377057600) ⚠ Bedesten künyesindeki karar tarihi (14.11.2017) metindeki hüküm tarihiyle (26.09.2017) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle tarafların mahkemece kabul edilen kusurlu davranışları yanında davacı-karşı davalı erkeğin birlik görevlerini yerine getirmediği ve eşini istemediği, boşanmaya sebebiyet veren vakıalarda kadının ağır kusurlu olduğunun anlaşılmasına göre, tarafların yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, adli müzaharetten yararlanması sebebiyle başlangıçta alınmamış olan aşağıda yazılı karar ve ilam harcı ile temyiz başvuru harcının Gülbahar'a yükletilmesine, aşağıda yazılı harcın temyiz eden Abidin'e yükletilmesine, peşin alınan harcın mahsubuna ve 143.50 TL. temyiz başvuru harcı peşin alındığından başkaca harç alınmasına yer olmadığına, işbu kararın tebliğinden itibaren onbeş gün içinde karar düzeltme yolu açık olmak üzere oybirliğiyle karar verildi. 26.09.2017…
 

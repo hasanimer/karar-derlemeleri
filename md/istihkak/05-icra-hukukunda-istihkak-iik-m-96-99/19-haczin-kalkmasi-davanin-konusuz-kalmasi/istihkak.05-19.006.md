@@ -153,7 +153,7 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı alacaklı vekil
 
 ## Yargıtay 8. HD 2014/1243 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/98573500)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/98573500) ⚠ Bedesten künyesindeki karar tarihi (28.01.2014) metindeki hüküm tarihiyle (08.01.2014) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı üçüncü kişi vekili, Ankara 17. İcra Müdürlüğü’nün 2009/12014 sayılı Takip dosyasında alınan 26.03.2012 tarihli karar ile davacı adına kayıtlı 222.148.406 adet Ş. T.A.Ş. hissesinin haczinin kararlaştırıldığını, yazılan talimat uyarınca İstanbul 17.
 

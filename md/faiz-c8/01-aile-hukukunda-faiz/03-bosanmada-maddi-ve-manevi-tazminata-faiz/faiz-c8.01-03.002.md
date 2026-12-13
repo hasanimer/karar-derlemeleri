@@ -22,7 +22,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 2. HD 2024/6823 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112065000)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112065000) ⚠ Bedesten künyesindeki karar tarihi (03.10.2024) metindeki hüküm tarihiyle (13.10.2024) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı-karşı davalı erkek vekili dava dilekçesi ile; davalının 2013 yılında müvekkilinden ve aile hayatından bıktığını söyleyerek ortak konutu terk ettiğini, Yozgat'ta yaşadığını, müvekkilinin terk ihtarı çektiğini, davalının geri dönmediğini ileri sürerek terk sebebiyle boşanmalarına, ...'nun velâyetinin anneye verilmesine, kabul olmadığı taktirde müvekkiline verilmesine karar verilmesini talep ve dava etmiştir.
 

@@ -58,7 +58,7 @@ Toplanan delillerden; davacı-karşı davalı kocanın eşinin hastalığının 
 
 ## Yargıtay 2. HD 2013/3153 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/82809200)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/82809200) ⚠ Bedesten künyesindeki karar tarihi (11.02.2013) metindeki hüküm tarihiyle (12.02.2013) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Yapılan soruşturma ve toplanan delillerden, mahkemenin de kabulünde olduğu üzere, davalı-davacı kadının 2009 yılı Haziran ayında ortak konutu kendiliğinden terk ettiği, tarafların o tarihten sonra ayrı yaşamaya başladıkları, bu tarihten kısa bir süre sonra kalp ameliyatı olan davacı-davalı eşini, kendisine haber verilmesine rağmen arayıp sormadığı, geçmiş olsun dileğinde dahi bulunmadığı, hastalığı ve tedavisi ile ilgilenmediği anlaşılmaktadır. Gerçekleşen bu durum karşısında boşanmaya sebep olan olaylarda davalı-davacı kadının tam kusurlu olduğunun kabulü gerekir. Davalı-davacı kadının gerçekleşen eylemleri, kocanın kişilik değerlerine saldırı niteliğinde olup, manevi tazminatı gerektirir. Öyleyse boşanmada kusuru bulunmayan davacı-davalı koca yararına uygun miktarda manevi tazminata (TMK.m. 174/2) hükmedilmesi gerekirken, bu isteğin reddi doğru görülmemiştir.
 

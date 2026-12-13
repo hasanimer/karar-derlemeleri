@@ -176,7 +176,7 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulüyle hükm
 
 ## Yargıtay 14. HD 2009/14583 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/848216000)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/848216000) ⚠ Bedesten künyesindeki karar tarihi (24.12.2009) metindeki hüküm tarihiyle (23.12.2009) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Dava, yüklenicinin temliki işlemi nedenine dayalı tapu iptali ve tescil, ikinci kademedeki istek ise yapılan ödemenin istirdadı taleplerine ilişkindir.
 

@@ -185,7 +185,7 @@ bölge adliye mahkemesi kararında yazılı gerekçelere göre yerinde bulunmaya
 
 ## Yargıtay 23. HD 2019/5408 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/563263300)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/563263300) ⚠ Bedesten künyesindeki karar tarihi (18.12.2019) metindeki hüküm tarihiyle (25.12.2019) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Mahkemece, iddia, savunma, bilirkişi raporu ve dosya kapsamına göre, tasarrufun iptali davasının 01.10.2012 tarihinde kabulü ile şikayet olunanın ihtiyati haczinin kesin hacze dönüştüğü, şikayet olunanın kesin haciz tarihinin, şikayetçinin haciz tarihinden sonra olması tasarrufu iptal ettiren alacaklıya karşı hüküm ifade etmeyeceğinden şikayetin reddine karar verilmiştir. Şikayetçi vekilinin istinaf başvurusu mahkemenin ek kararı ile süre yönünden red edilmiş olup şikayetçi vekilinin ek karara karşı istinaf başvurusu ...
 

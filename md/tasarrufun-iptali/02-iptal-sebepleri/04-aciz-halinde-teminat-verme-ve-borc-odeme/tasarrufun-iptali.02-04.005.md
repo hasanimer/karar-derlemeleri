@@ -126,7 +126,7 @@ Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2023/875 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/940439600)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/940439600) ⚠ Bedesten künyesindeki karar tarihi (24.01.2023) metindeki hüküm tarihiyle (23.01.2023) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kabuüne karar verilmiştir.
 

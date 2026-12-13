@@ -181,7 +181,7 @@ Açıklanan nedenlerle temyiz isteminin kabulüne, … Vergi Mahkemesi'nin … t
 
 ## Danıştay 3. D. 2002/1357 E., 2003/4407 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18158500)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18158500) ⚠ Bedesten künyesindeki karar tarihi (22.09.2003) metindeki hüküm tarihiyle (24.09.2003) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Yasal nedenlerle reddi gerekip de istihkak sahiplerinin muaccel borçlarına mahsup yoluyla reddini düzenleyen 6183 sayılı Yasanın 23'üncü maddesinin genel; 3065 sayılı Yasanın üçüncü kişilerin borcuna da mahsuben iadeyi öngören kurallarının özel düzenleme içermesi nedeniyle davanın 3065 sayılı Yasa kurallarına göre çözümü gerekmektedir.
 

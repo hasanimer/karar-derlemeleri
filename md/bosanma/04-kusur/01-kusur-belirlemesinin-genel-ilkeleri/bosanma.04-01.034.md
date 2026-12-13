@@ -126,7 +126,7 @@ Yukarıda 2/b bentte açıklandığı üzere, boşanmaya neden olan olaylarda ta
 
 ## Yargıtay 2. HD 2014/19104 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/87425100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/87425100) ⚠ Bedesten künyesindeki karar tarihi (01.10.2014) metindeki hüküm tarihiyle (29.09.2014) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Boşanma davasında manevi tazminata karar verilebilmesi için, tazminat isteyenin kusursuz veya az kusurlu olmasının yanında, kişilik haklarına saldırıda bulunulması da gerekmektedir. Boşanma sebebi olarak kocaya yüklenen kusurlu davranışlar, kadının kişilik haklarına saldırı niteliğinde bulunmamaktadır. Türk Medeni Kanununun 174/2. maddesi kadın lehine gerçekleşmediği halde, yararına manevi tazminat verilmesi yanlış olmuştur.
 

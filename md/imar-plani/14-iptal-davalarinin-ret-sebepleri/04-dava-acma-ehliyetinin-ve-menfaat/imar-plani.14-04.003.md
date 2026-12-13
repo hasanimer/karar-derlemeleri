@@ -54,7 +54,7 @@ ekonomide verimlilik artışı ve kamu giderlerinde azalma sağlanması, Haziney
 
 ## Danıştay İdare Dava Daireleri Kurulu 2022/3864 E., 2024/1375 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1096149100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1096149100) ⚠ Bedesten künyesindeki karar tarihi (12.06.2024) metindeki hüküm tarihiyle (09.05.2024) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Öncelikle, usule ilişkin olarak, davanın süresi içinde açılmadığından süre aşımı yönünden; davacıların dava açılmasında hukukî menfaati bulunmadığından ehliyet yönünden reddi gerektiği; esasa ilişkin olarak ise, dava konusu işlemin usul ve hukuka uygun olduğu, hazine ve muhtelif kamu kurum ve kuruluşlarının mülkiyetinde bulunan kamu sosyal tesislerinin özelleştirme kapsam ve programına alınabileceği, özelleştirme sonucu elde edilen gelirlerin sosyal tesisi elinde bulunduran kurumlara aktarılacağı ve bu gelirlerin kullanılmasıyla kamu yararı oluşacağı, ekonomik verimlilik ve istihdamın artırılmasıyla tesislerin ekonomiye kazandırılmasının hedeflendiği, özelleştirme ile herkesin eşit şekilde bu tesislerden yararlanabileceği, özelleştirme kapsam ve programına almaya Cumhurbaşkanının yetkisinin bulunduğu, dava konusu kararda imar planlarına ilişkin bir düzenlemenin yer almadığı savunulmuştur.
 

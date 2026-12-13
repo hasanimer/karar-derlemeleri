@@ -140,7 +140,7 @@ SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile Mahkeme kararın
 
 ## Yargıtay 8. HD 2013/2657 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/432957600)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/432957600) ⚠ Bedesten künyesindeki karar tarihi (04.03.2013) metindeki hüküm tarihiyle (25.02.2013) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 TMK hükümlerine göre gayrimenkul ipoteği veren malik üçüncü kişinin alacaklıya karşı sorumluluğu, ipoteğin paraya çevrilmesi yoluyla gayrimenkulün satılması ile sona erer ise de, borçtan müşterek borçlu ve müteselsil kefil olarak da sorumlu olan ipotek veren aleyhinde de asıl borçlu gibi İİK'nun 150/f ve 152. maddelerinde yer verilen rehin açığı belgesi düzenlenebilir. Bu belge ile ipotek veren aleyhinde de takip yapılabilir.
 
@@ -262,7 +262,7 @@ Mahkeme kararının yukarıda yazılı gerekçe ile bozulması gerekirken, bozma
 
 ## Yargıtay 19. HD 2012/6823 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/807888100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/807888100) ⚠ Bedesten künyesindeki karar tarihi (24.04.2012) metindeki hüküm tarihiyle (25.04.2012) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Dava, ipoteğin paraya çevrilmesi yolu ile başlatılan icra takibine vaki itirazın iptali ve % 40 icra inkar tazminatına hükmedilmesi istemine ilişkindir.
 

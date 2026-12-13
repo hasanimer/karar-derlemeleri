@@ -93,7 +93,7 @@ Bu nedenle,HUMK.nun 288.maddesi uyarınca l.l.1998 tarihinden itibaren 40.000.00
 
 ## Yargıtay 1. HD 2007/901 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77895700)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77895700) ⚠ Bedesten künyesindeki karar tarihi (20.02.2007) metindeki hüküm tarihiyle (01.02.2007) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Bilindiği üzere; kira ilişkisinin varlığı ve geçerli bulunduğunun saptanması halinde işgalin haksızlığından sözedilemez.Dosya içeriğine ve toplanan delillere göre davacı ile davalı arasında yapılmış geçerli bir kira sözleşmesi bulunmadığı gibi yargılama aşamasında davalı tarafından kiracılık savunmasında da bulunulmamıştır.Bu durumda davalının davacıya ait taşınmazda oturmasının haklı ve geçerli bir nedene dayandığı söylenemez.
 

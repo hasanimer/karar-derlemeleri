@@ -273,7 +273,7 @@ SONUÇ: Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının
 
 ## Yargıtay HGK 2012/1352 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77655700)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77655700) ⚠ Bedesten künyesindeki karar tarihi (28.12.2012) metindeki hüküm tarihiyle (26.12.2012) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Mahkemece, şikayetin kabulü ile tahliye emrinin iptaline karar verilmiştir.
 

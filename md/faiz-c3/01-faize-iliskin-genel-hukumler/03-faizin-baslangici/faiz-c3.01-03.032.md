@@ -86,7 +86,7 @@ Sebepsiz zenginleşmede, TBK'nın 117/2. maddesi uyarınca sebepsiz zenginleşen
 
 ## Samsun BAM 3. HD 2023/572 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/881567700)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/881567700) ⚠ Bedesten künyesindeki karar tarihi (30.03.2023) metindeki hüküm tarihiyle (31.03.2023) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalı vekilinin cevap dilekçesinde özetle; davadan önce sigorta şirketine yapılan müracaatın davacıdan kaynaklı sebeplerle sonuçlandırılmadığını ve buna göre dava şartının usulüne uygun şekilde yerine getirilmediğini, ....plakalı aracın 09.08.2019-2020 vade tarihli ZMMS ile davalıya sigortalandığını, ancak sorumluluğun sigortalının kusuru ve poliçe limiti ile sınırlı olduğunu, bu minvalde kusur, maluliyet ve aktüerya konusunda rapor aldırılması gerektiğini, davacının sigortalı araçta hatır için taşındığını ve ayrıca gerek emniyet kemeri takmaması gerekse alkollü olduğunu bildiği sürücünün aracına binmesi sebebiyle müterafik kusurlu olduğunu, geçici işgöremezlik zararının teminat kapsamında olmadığını beyanla, davanın reddini talep ettiği anlaşılmıştır.
 

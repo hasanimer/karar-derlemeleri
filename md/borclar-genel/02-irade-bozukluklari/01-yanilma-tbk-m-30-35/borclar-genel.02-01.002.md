@@ -57,7 +57,7 @@ Hemen belirtilmelidir ki; sözleşmenin konusu, niteliği ve ödenecek miktar gi
 
 ## Yargıtay 11. HD 2011/9108 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1030245700)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1030245700) ⚠ Bedesten künyesindeki karar tarihi (20.07.2011) metindeki hüküm tarihiyle (18.07.2011) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Bir hatanın esaslı sayılabilmesi ve iptal hakkı bahşedebilmesi için, BK’nun 24/1-4 ve 25/1. maddelerindeki koşulların bir araya gelmesi gerekir. Esaslı hata, yanılan için o konuda yanılmasaydı sözleşmeyi yapmayacak olduğu ve iş hayatında objektif iyiniyet kuralları gereğince de bu önemi kabul eden belli bir duruma ilişkin öyle bir hatadır ki, onun öne sürülmesi dahi iptal beyanın yapıldığı anda , objektif iyiniyet kurallarına aykırı düşmemelidir. Hata hem objektif hemde subjektif bakımından esaslı olmalıdır. Subjektif unsur gereğince, hata öyle bir belirgin duruma ilişkin olacaktır ki, yanılan o durumda hata ettiğini bilmiş olsa idi sözleşmeyi yapmayacaktı. Bu husus doktrinde hatanın illi olması , sözleşmenin yapılması ile hata arasında bir nedensellik bağı bulunması şeklinde ifade edilmektedir. Objektif unsur gereğince ise, iş hayatındaki dürüstlük kuralları yasanın deyimi ile söz konusu belli durum, sözleşmenin iptalini haklı gösterecek bir önemde görülebilmelidir. Bu unsurlar var olduğu takdirde sözleşmenin niteliğinde , eşyada, kişide ve miktarda hataya düşen kişi esaslı hata nedeniyle sözleşmenin irade beyanının iptalini dava edebilir.
 

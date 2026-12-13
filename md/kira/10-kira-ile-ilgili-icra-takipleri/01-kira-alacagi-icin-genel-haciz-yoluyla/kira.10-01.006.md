@@ -199,7 +199,7 @@ Bu durumda dayanak yazılı sözleşme, İİK'nun 68. maddesinde sayılan belge 
 
 ## Yargıtay 8. HD 2017/8748 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/351385400)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/351385400) ⚠ Bedesten künyesindeki karar tarihi (12.06.2017) metindeki hüküm tarihiyle (13.06.2017) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Bu durumda mahkemece davacı tarafından açılan itirazın kaldırılmasına yönelik ve red ile sonuçlanan dava dosyasının kesinleşmesinin beklenmesi gerekir. İtirazın kaldırılmasına ilişkin talebin reddine ilişkin kararın kesinleşmesi halinde davacı icra mahkemesinden tahliye talebinde bulunmayacağından tahliye davasının reddine karar verilmesi gerekir. Bu durumda itirazın kaldırılmasına ilişkin kesinleşmiş bir karar olmadan yazılı gerekçe ile tahliye kararı verilmesi doğru değildir.
 

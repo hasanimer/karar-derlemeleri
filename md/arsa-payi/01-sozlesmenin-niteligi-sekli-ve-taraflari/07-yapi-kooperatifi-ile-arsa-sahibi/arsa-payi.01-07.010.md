@@ -186,7 +186,7 @@ SONUÇ: Yukarıda açıklanan sebeplerle davalılar vekilinin temyiz itirazları
 
 ## Yargıtay 15. HD 2012/5409 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/525839900)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/525839900) ⚠ Bedesten künyesindeki karar tarihi (13.07.2012) metindeki hüküm tarihiyle (07.06.2012) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacılar arsa sahibi, davalı kooperatif ise yüklenicidir. Yanlar arasındaki 23.02.1998 tarihli sözleşmeye göre arsa sahiplerine ait 271 parsel sayılı taşınmaz üzerine birden fazla bloktan oluşan 168 adet daire yapılacak, %40 tutarında 67 daire arsa sahiplerine teslim edilecektir. İmar değişikliği sonucu taşınmaz üzerine toplam 147 daire yapılmış olup, sözleşmedeki paylaşım oranına göre davacı arsa sahiplerinin alması gereken daire sayısı 58.80 dairedir. Sözleşmenin 5. maddesine göre gayrimenkul üzerine yapılacak olan daireler 168 daireden fazla çıkarsa çıkan dairelerin %40'ı mal sahiplerine verilecek, eğer 168 daireden az daire yapılırsa mal sahiplerinden aynı oranda (%40 oranında) verilen daire sayılarından düşülecektir. Sözleşmenin 6/c maddesinde ise daire karşılığı olarak yapılacak 168 dairenin %40'ına tekabül eden 67 daire mal sahiplerine verilecektir. Bu daireler A bloktan 24, B bloktan 24, C bloktan 5, D bloktan 5, E bloktan 5, F bloktan da 4 daire olmak üzere anlaşmaya varılmış olup, geri kalan tüm haklar kooperatifin uhdesinde kalacaktır.
 

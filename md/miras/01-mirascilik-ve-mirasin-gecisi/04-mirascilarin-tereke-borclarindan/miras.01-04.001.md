@@ -114,7 +114,7 @@ Buna göre, mahkemece Dairemiz bozma kararına uyulduğu halde bozma gerekleri t
 
 ## Yargıtay 17. HD 2017/9961 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/389618500)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/389618500) ⚠ Bedesten künyesindeki karar tarihi (01.11.2017) metindeki hüküm tarihiyle (18.10.2017) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Tereke borçlarından dolayı müteselsilen sorumluluk ancak mirasçılık sıfatı olmayan alacaklılar için geçerlidir. Murisin alacaklıları arasında mirasçısı da bulunuyor ise söz konusu mirasçının muristen olan alacağı için diğer mirasçıların müteselsil sorumluluğu bulunmamaktadır. Buna göre tereke alacaklısı mirasçının bu alacağı, terekenin paylaşımı sırasında hesaba katılarak ve mirasçıların paylarından mahsup edilmek veya tereke mallarından tahsil edilmesi gerekir. Alacağın tereke mallarından tahsili mümkün olmazsa, diğer mirasçılar sadece miras payları oranında sorumlu olurlar. Burada müteselsil borçlulardan birinin şahsında alacaklı ve borçlu sıfatının birleşmesi durumu söz konusu olur. Bu durum külli halefiyet prensibi sayesinde alacaklının borçluya mirasçı olması ile gerçekleşmektedir. Böyle bir durumda diğer borçlular birleşme şahsında gerçekleşen borçlunun iç ilişkide payına düşen miktar oranında borçtan kurtulurlar. Bunun yanı sıra alacaklı borluya mirasçı olması durumunda alacağının tamamını müteselsil borçlu sıfatı ile diğer mirasçılardan talep edemez.
 Ancak iç ilişkide kendisine miras payı oranında isabet eden borç miktarını tenzil ettikten sonra geri kalan kısım için diğer mirasçılara müteselsilen başvurabilir.

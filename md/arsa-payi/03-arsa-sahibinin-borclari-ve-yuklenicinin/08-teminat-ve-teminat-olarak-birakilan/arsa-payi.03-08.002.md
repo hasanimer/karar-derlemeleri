@@ -45,7 +45,7 @@ SONUÇ:Yukarıda 1. bentte yazılı nedenlerle davalı-arsa sahibinin diğer tem
 
 ## Yargıtay 15. HD 2011/6674 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/766165700)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/766165700) ⚠ Bedesten künyesindeki karar tarihi (17.11.2011) metindeki hüküm tarihiyle (18.11.2011) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili, yanlar arasındaki arsa payı karşılığı inşaat sözleşmesine konu taşınmaza fazladan yapılan bodrum kattaki bir dairenin yüklenici tarafından satılması sebebiyle şimdilik bu satış bedelinden 7.250,00 TL'nin, inşaatın zamanında teslim edilmemesi nedeniyle 750,00 TL kira bedelinin, eksik işler bedelinden 1.000,00 TL'nin, iskân izni alınmaması ve kat mülkiyeti tapusu verilmemesi nedeniyle 1.000,00 TL'nin toplamı olan 10.000,00 TL maddi tazminatın davalıdan tahsiline karar verilmesini istemiştir.
 

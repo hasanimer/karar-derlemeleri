@@ -212,7 +212,7 @@ Yerel mahkemenin hangi delillerle sonuca ulaştığını değil, dayanılan deli
 
 ## Yargıtay 2. HD 2018/12509 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/452909900)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/452909900) ⚠ Bedesten künyesindeki karar tarihi (06.11.2018) metindeki hüküm tarihiyle (01.11.2018) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Mahkemece, bozma ilamına uyulmasına karar verilmekle, Dairemizin bozma ilamı kesinleşmiş, taraflar lehine usuli kazanılmış hak oluşmuştur. Eş söyleyişle, bozma ilamına uyulmasına karar veren mahkemenin, bozma ilamı doğrultusunda hüküm tesis etmesi zorunludur. Mahkemece bozmadan sonra yapılan yargılamada bozma ilamına uyulmasına rağmen 21.09.2017 tarihli kararda davalı kadına bozma ilamında kusur olarak yüklenen tehdit eyleminin dışında kadına ayrıca hakaret eyleminin de kusur olarak yüklenmesi doğru olmamıştır. Dairemizin 04.04.2016 tarihli bozma ilamında tespit edilen ve bozmaya uyulmakla kesinleşen kadının eşini tehdit etmesi eyleminin yanında yapılan yargılama ve toplanan delillerden davacı erkeğin mahkemenin kabulünde olduğu üzere güven sarsıcı davranışlarda bulunduğu anlaşılmaktadır. Gerçekleşen bu durum karşısında boşanmaya sebep olan olaylarda davacı erkeğin ağır kusurlu olduğunun kabulü gerekir. Durum böyle iken tarafların eşit kusurlu kabul edilmesi doğru görülmeyip bozmayı gerektirmiştir.
 

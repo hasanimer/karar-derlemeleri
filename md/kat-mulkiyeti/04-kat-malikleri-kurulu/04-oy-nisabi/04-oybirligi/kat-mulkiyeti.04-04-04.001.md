@@ -215,8 +215,6 @@ Kat Mülkiyeti Kanununun 19. maddesi hükmüne göre kat malikleri anataşınmaz
 
 ## Yargıtay 18. HD 2016/1139 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/162776800)
-
 KMK'nın 19. maddesi gereğince ana taşınmazda proje değişikliği yapılmak suretiyle ortak yer tesisinin gerektiği hallerde oy birliği ile karar alınması gerekir. 27.01.2012 tarihli kat malikleri kurul kararı ile iş hanının iç dış boyasının yapılması, ara kat merdivenlerinin yıkılması, çatı ve kapıcı dairesi bakım ve tamiratları, kullanılmayan asansör motor ve kabin kapıları, kalorifer kazanının satılarak değerlendirilmesi hakkında yöneticiye yetki verilmesine ve bu kararların uygulanması için aidat toplanmasına karar verilmiş ancak, bu kararlar içinde toplantı odasının yapılması yönünde karar alınmamıştır. Bu durumda davacıdan istenebilecek aidat tutarı karar altına alınan tadilatlarla sınırlı olup, toplantı odası ile ilgili bir ücret talep edilemeyecektir. Mahkemece bu doğrultuda bir inceleme yapılıp, sonucuna göre karar verilmesi gerekirken davalının dava tarihinden sonra yaptığı ödemelerin ve bilirkişi raporunda yapılan tadilatlar nedeniyle tespit edilen fazla faturalandırma nedeniyle fazla talep edilen miktarın da dikkate alınmayarak davanın reddine karar verilmesi doğru görülmemiştir.
 
 ## Yargıtay 18. HD 2016/545 K.

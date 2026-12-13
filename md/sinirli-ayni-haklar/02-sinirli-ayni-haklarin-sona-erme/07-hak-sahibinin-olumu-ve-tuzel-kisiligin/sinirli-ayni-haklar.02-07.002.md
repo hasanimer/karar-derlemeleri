@@ -21,7 +21,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 14. HD 2015/6494 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/137265200)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/137265200) ⚠ Bedesten künyesindeki karar tarihi (11.06.2015) metindeki hüküm tarihiyle (25.06.2015) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili, Karşıyaka 3. Sulh hukuk Mahkemesi'nin 14.06.2013 tarihli 2012/988 Esas, 2013/699 Karar sayılı ilamı ile muris R... E..'un çocuksuz olarak vefat etmesi nedeniyle terekenin tamamının 32 pay kabul edilerek kardeşinin çocukları ve torunlarına verildiğini, murisin eşi A..
 

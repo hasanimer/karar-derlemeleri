@@ -187,7 +187,7 @@ Davalı ... vekilinin temyiz itirazlarının kabulü ile, direnme kararının ı
 
 ## Yargıtay HGK 2010/670 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77171300)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77171300) ⚠ Bedesten künyesindeki karar tarihi (22.12.2010) metindeki hüküm tarihiyle (15.12.2010) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacılar, küçük çocukları U... B...'ı muayene eden davalı doktor ile iğne yapan davalı hemşirenin, gerekli dikkat ve özeni göstermeyerek, küçükte kalıcı sakatlığa yol açtıklarını belirterek uğradıkları maddi ve manevi zararın ödetilmesini istemişlerdir.
 

@@ -53,7 +53,7 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 8. HD 2014/2032 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/88519200)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/88519200) ⚠ Bedesten künyesindeki karar tarihi (11.02.2014) metindeki hüküm tarihiyle (17.02.2014) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalı vekili cevap dilekçesi ile TMK.nun 178. maddesi uyarınca, davanın evliliğin sona ermesinden itibaren bir yıl içinde açılmadığından bu sebeple davanın zamanaşımı nedeniyle reddine karar verilmesi gerektiğini , davalının davacıya hiçbir zaman “senin hakkını vermeyeceğim” demediğini, davacının söz konusu taşınmazlara ve araca hiçbir katkısının olmadığını belirterek zamanaşımı ve esastan davanın reddine karar verilmesini savunmuştur.
 

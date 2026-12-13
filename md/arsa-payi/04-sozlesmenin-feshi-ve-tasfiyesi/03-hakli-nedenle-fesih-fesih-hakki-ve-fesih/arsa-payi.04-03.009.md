@@ -124,7 +124,7 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacının tüm temyiz itira
 
 ## Yargıtay 6. HD 2022/113 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/733211900)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/733211900) ⚠ Bedesten künyesindeki karar tarihi (18.01.2022) metindeki hüküm tarihiyle (08.01.2022) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Sözleşme tarihinde yürürlükte bulunan 818 Sayılı Borçlar Kanunu'nun 358/I maddesinde “Müteahhit, işe zamanında başlamaz veya mukavele şartlarına muhalif olarak işi tehir eder yahut iş sahibinin kusuru olmaksızın vaki olan teehhür bütün tahminlere nazaran müteahhidin işi muayyen zamanda bitirmesine imkan vermeyecek derecede olursa, iş sahibi teslim için tayin edilen zamanı beklemeye mecbur olmaksızın akdi feshedebilir” düzenlemesine yer verilmiştir. Bu maddede ifa zamanından önce sözleşmeden dönme hakkı doğuran durumlar sayılmış; işe başlamada gecikme, iş görme faaliyetinin yavaş yürümesi ve ertelenmesi, kararlaştırılan tarihe kadar eserin tamamlanamayacağının anlaşılması hallerinde iş sahibinin sözleşmede kararlaştırılan teslim süresini beklemeden akdi feshedebileceği öngörülmüştür. İşe başlamada gecikilmesi ve bu gecikmenin iş sahibine isnadı mümkün nedenlerden ya da yüklenicinin iradesi dışında gerçekleşen ve öngörülmesi mümkün olmayan nedenlerden kaynaklanmaması halinde iş sahibi sözleşmede kararlaştırılan teslim süresini beklemeden akdi feshedebilir.
 

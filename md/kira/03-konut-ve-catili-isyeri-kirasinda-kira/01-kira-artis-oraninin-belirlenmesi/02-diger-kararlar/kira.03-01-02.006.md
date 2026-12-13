@@ -178,7 +178,7 @@ Bu nedenle sözleşmede kira artışının olduğunun kabulü gerekir.Sözleşme
 
 ## Yargıtay 6. HD 2015/8354 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/124498900)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/124498900) ⚠ Bedesten künyesindeki karar tarihi (13.10.2015) metindeki hüküm tarihiyle (12.10.2015) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 31.10.2009 tarihi itibariyle davalı tarafından aylık kira bedelinin 2.080,00 TL olarak ödendiği tespit edildiğine göre, bu miktar üzerinden her yıl kira sözleşmesinde öngörülen atış oranı olan TEFE (ÜFE) oranı uygulanmak suretiyle ödenmesi gereken aylık kira bedeli ile ödenen aylık kira bedelinin belirlenmesi ve sonucuna göre karar verilmesi gerekirken, davalının kendiliğinden yaptığı artışların zımni kabul olarak değerlendirilip, bu bedel üzerinden TEFE (ÜFE) oranının uygulanmak suretiyle hatalı şekilde alacak miktarının belirlenerek yazılı şekilde karar verilmesi doğru değildir.
 

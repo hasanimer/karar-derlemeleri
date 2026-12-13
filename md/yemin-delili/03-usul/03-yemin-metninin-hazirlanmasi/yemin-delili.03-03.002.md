@@ -140,7 +140,7 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalının temyiz itirazları yerinde
 
 ## Yargıtay 16. HD 2020/6500 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/646296200)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/646296200) ⚠ Bedesten künyesindeki karar tarihi (28.12.2020) metindeki hüküm tarihiyle (24.12.2020) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Yargıtay bozma ilamında özetle; HMK'nın 227. maddesine göre yemin delilinden önce davacının dayandığı diğer deliller toplanarak davacının bu delillerle davasını ispat edemeyeceğinin anlaşılması durumunda, yemin teklif edilen tarafın yemin metnini de içerir meşruhatlı davetiye ile duruşmaya davet edilmesi ve sonucuna göre karar verilmesi gerektiği belirtilerek Mahkemece taraf delillerinin toplanması, mahalli bilirkişi ve tanıklar eşliğinde usulüne uygun olarak keşif yapılması ve tüm bu işlemler neticesinde delillerin yeteriz olduğunun anlaşılması halinde yemin deliline başvurulması" gereğine değinilmiştir. Mahkemece, bozma ilamına uyularak yapılan yargılama sonunda davanın kabulüne, çekişmeli 124 ada 17 parsel sayılı taşınmazın 06.09.2017 havale tarihli bilirkişi raporunda (B) harfi ile gösterilen kısmının tapu kaydının iptali ile 124 ada 20 parsel sayılı taşınmaz ile bir bütün oluşturacak şekilde son parsel numarası verilerek davacı adına tapuya kayıt ve tesciline karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
 

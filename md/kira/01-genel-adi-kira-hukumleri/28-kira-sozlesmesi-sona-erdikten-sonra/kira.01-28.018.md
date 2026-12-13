@@ -103,7 +103,7 @@ Arsa niteliğindeki taşınmazın bulunduğu mevkideki diğer arsaların dava ta
 
 ## Yargıtay 3. HD 2011/5868 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/965977100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/965977100) ⚠ Bedesten künyesindeki karar tarihi (11.04.2011) metindeki hüküm tarihiyle (04.04.2011) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Yerleşmiş Yargıtay uygulamalarına göre kira geliri üzerinden ecrimisil belirlenmesinde ise, taraflardan öncelikle emsalleri istenmeli, mahkemece de emsaller celbedilip, keşif esnasında da bilirkişiler tarafından re'sen emsaller bulunup dava konusu taşınmaz ile karşılaştırılmalı, bu şekilde emsal ve rayiç kiralar belirlendikten sonra ecrimisil istenen ilk dönem kira geliri belirlenerek bunun üzerine ÜFE'nin tamamı yansıtılmak suretiyle sonraki dönemler için getirebileceği kira geliri belirlenmeli ve bu miktarlardan az olmamak koşulu ile bulunacak miktarlar toplam ecrimisil olarak hüküm altına alınmalıdır.
 

@@ -36,7 +36,7 @@ Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESA
 
 ## İstanbul BAM 12. HD 2026/478 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205041900)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205041900) ⚠ Bedesten künyesindeki karar tarihi (13.03.2026) metindeki hüküm tarihiyle (18.03.2026) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Dava, ipoteğin paraya çevrilmesi yoluyla takip nedeniyle borçlu olunmadığının tespiti istemine ilişkindir.
 

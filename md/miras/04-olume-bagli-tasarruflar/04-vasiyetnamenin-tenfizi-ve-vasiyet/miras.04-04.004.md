@@ -21,7 +21,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2012/22907 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/490215800)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/490215800) ⚠ Bedesten künyesindeki karar tarihi (07.11.2012) metindeki hüküm tarihiyle (17.10.2012) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Türk Medeni Kanunun 542.maddesinde; miras bırakan, vasiyetname için kanunda öngörülen şekillerden birine uymak suretiyle, yeni bir vasiyetname yaparak önceki vasiyetnameden her zaman dönebilir. Hükmü, 543.maddesinde miras bırakan, yok etmek suretiyle de vasiyetnameden dönebilir. Aynı yasanın 544/1.maddesinde; mirasbırakan, önceki vasiyetnamesini ortadan kaldırmaksızın yeni bir vasiyetname yaparsa kuşkuya yer bırakmayacak surette önceki vasiyetnameyi tamamlamadıkça sonraki vasiyetname onun yerini alır. 2.fıkrasında belirli mal bırakma vasiyetide vasiyetnamede aksi belirtilmedikçe, mirasbırakanın sonradan o mal üzerinde bu vasiyetle bağdaşmayan başka bir tasarufta bulunmasıyla ortadan kalkar" hükümleri yer almaktadır.Yargıtay Hukuk Genel Kurulunun 06/11/2002 günlü 2002/2-874 E.- 893 K.sayılı ve 19/09/2011 tarihi; 2012/3-235 E.-600 K.sayılı ilamlarında da bahsedildiği gibi vasiyetten dönmenin gerçekleşmesi için sağlararası kazandırmanın geçerli bir satışa dayanması gerektiği belirtilmiştir.Somut olayda, muris 08/01/1997 yılında noterde yaptığı vasiyetnamesi ile sahibi bulunduğu meskeni muayyen mal vasiyeti ile davacıya temliki tasarrufta bulunmuştur.
 

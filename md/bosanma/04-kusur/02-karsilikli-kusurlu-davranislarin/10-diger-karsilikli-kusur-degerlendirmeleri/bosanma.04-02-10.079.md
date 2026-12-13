@@ -79,7 +79,7 @@ Evliliğin boşanma sebebiyle sona ermesinden sonra açılan, boşanmanın fer'i
 
 ## Yargıtay 2. HD 2013/25781 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/83018100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/83018100) ⚠ Bedesten künyesindeki karar tarihi (07.11.2013) metindeki hüküm tarihiyle (11.11.2013) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Boşanma yüzünden yoksulluğa düşecek taraf, kusuru daha ağır olmamak koşuluyla geçimi için diğer taraftan mali gücü oranında süresiz olarak nafaka isteyebilir. Nafaka yükümlüsünün kusuru aranmaz. (TMK.m.175) Toplanan delillerle, boşanmaya sebep olan olaylarda davacı kadının daha ağır kusurlu olmadığı, her hangi bir geliri ve malvarlığının bulunmadığı, boşanma yüzünden yoksulluğa düşeceği gerçekleşmiştir. O halde, davacı kadın yararına geçimi için uygun miktarda yoksulluk nafakası takdiri gerekirken isteğin reddi doğru görülmemiştir.
 
@@ -151,14 +151,14 @@ Boşanma yüzünden yoksulluğa düşecek taraf, kusuru daha ağır olmamak koş
 
 ## Yargıtay 2. HD 2013/24870 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/82595500)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/82595500) ⚠ Bedesten künyesindeki karar tarihi (01.11.2013) metindeki hüküm tarihiyle (04.11.2013) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Mahkemece, boşanmaya neden olan olaylarda davalı-davacı kocanın daha ağır, davacı-davalı kadının daha az kusurlu olduğu kabul edilerek, tarafların davalarının kabulü ile boşanmalarına karar verilmiş ise de; yapılan yargılama ve toplanan delilerden davacı-davalı kadın boşanma davasını 19.01.2011 tarihinde, davalı-davacı kocanın ise 30.05.2011 tarihinde açtığı ve her iki boşanma davasının birleştirilerek birlikte görüldüğü anlaşılmaktadır.
 Davacı-davalı kadın tarafından Cumhuriyet Başsavcılığına verilen 24.01.2011 tarihli " eşinin tehdidiyle" ilgili şikayet dosyasındaki 24.02.2011 tarihli ifadesinde "..... boşanma davası açtım, ancak daha sonra barıştık, birlikte tekrar aynı yerde yaşamaya başladık" şeklinde beyanda bulunduğu, barıştıktan sonra tarafların birlikte Kars'a döndükleri tanık beyanlarıyla da sabit olduğuna göre, her iki tarafında birbirlerinin bu tarihe kadar olan tüm kusurlarını affettikleri veya en azından hoşgörü ile karşıladıkları, yine kocanın, barışıp bir araya geldikten sonra dava tarihi olan 30.05.2011 tarihine kadar, kadından kaynaklanan, boşanmayı gerektirir yeni bir olayı da kanıtlayamadığına göre, affedilen olaylarda, boşanma nedeni sayılamayacağından her iki tarafın boşanma davalarının reddine karar verilmesi gerekirken, bu olaylara dayanılarak, tarafların davalarının kabulüne karar verilmesi doğru olmamıştır.
 
 ## Yargıtay 2. HD 2013/24869 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/82595300)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/82595300) ⚠ Bedesten künyesindeki karar tarihi (01.11.2013) metindeki hüküm tarihiyle (04.11.2013) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Mahkemece, "davalı tam kusurlu" kabul edilerek tarafların boşanmalarına karar verilmiştir. Oysa davacının evlilik birliğine ilişkin görevlerini yerine getirmediği, ailesinin eşine müdahalesine kayıtsız kaldığı ve eşini istemediğini söylediği yapılan soruşturma ve toplanan delillerden anlaşılmaktadır. Davacının gerçekleşen bu kusurlu tutum ve davranışları ile davalının gerçekleşen ve mahkemece de sabit görülen kusurları karşılaştırıldığında boşanmaya sebep olan olaylarda her ikisinin de aynı oranda kusurlu olduklarının kabulü gerekir.
 Kocanın gerçekleşen kusuru nazara alınmadan boşanmaya sebep olan olaylarda kadının "tam kusurlu" kabul edilmesi doğru değil ise de, eşit kusurlu halinde de boşanmaya karar verileceğine göre, davalının hükmün boşanmaya ilişkin kısmına yönelik temyiz itirazları bu sebeple yerinde görülmemiş, verilen boşanma hükmü neticesi bakımından doğru bulunmuş; davalının bu yöne ilişkin temyiz itirazları ile G.isimli bir tanığının bulunmadığının anlaşılması karşısında eksik tahkikata ilişkin temyiz itirazları ve ara kararı ile lehine hükmedilen tedbir nafakasının da dava tarihinden kaldırma tarihine kadar geçerli olacağının tabii bulunmasına göre, aşağıdaki bentlerin kapsamı dışında kalan temyiz itirazları da yersiz bulunmuştur.

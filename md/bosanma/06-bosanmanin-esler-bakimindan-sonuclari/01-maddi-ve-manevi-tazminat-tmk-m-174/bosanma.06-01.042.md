@@ -390,7 +390,7 @@ Boşanmaya neden olan olaylarda tarafların eşit kusurlu oldukları anlaşılma
 
 ## Yargıtay 2. HD 2008/6371 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/479317000)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/479317000) ⚠ Bedesten künyesindeki karar tarihi (02.05.2008) metindeki hüküm tarihiyle (05.05.2008) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Boşanmanın eki niteliğindeki maddi tazminat boşanma hükmünün kesinleşmesi ile muaccel hale gelir. Bu nedenle Türk Medeni Kanununun 174/1. maddesinden kaynaklanan maddi tazminata dava tarihinden itibaren faize hükmedilmesi usul ve yasaya aykırı ise de; bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden, hükmün bu yönden düzeltilerek onanması gerekmiştir. (HUMK.mad.438/7)…
 

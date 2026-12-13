@@ -213,7 +213,7 @@ Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeple
 
 ## Yargıtay 2. HD 2018/5798 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/421279900)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/421279900) ⚠ Bedesten künyesindeki karar tarihi (03.05.2018) metindeki hüküm tarihiyle (16.04.2018) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle velayeti anneye verilen ortak çocuk 29.06.1999 doğumlu Görkem’in inceleme tarihi itibariyle ergin olduğu, davalı erkeğin eşine hakaretler ettiği vakıasına davacı kadının dilekçelerin karşılıklı verilmesi aşamasında dayanmadığı, bu nedenle belirtilen vakıanın erkeğe kusur olarak yüklenemeyeceğinin ancak boşanmaya sebebiyet veren vakıalarda yine de tarafların eşit kusurlu olduğunun anlaşılmasına göre davacı kadının tüm, davalı erkeğin aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yersizdir.
 

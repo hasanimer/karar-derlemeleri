@@ -255,7 +255,7 @@ Finansal Kiralama A.Ş nin işleten durumunda olmadığından bu davalı hakkın
 
 ## Yargıtay 17. HD 2012/4634 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/789100100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/789100100) ⚠ Bedesten künyesindeki karar tarihi (12.04.2012) metindeki hüküm tarihiyle (13.04.2012) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalı ...Ş.nin temyiz dilekçesine ekli Beşiktaş 16. Noterliğince düzenlenen 6.7.2007 gün 84073 nolu düzenleme şeklinde finansal kiralama sözleşmesi içeriğinden ... plakalı aracın davalı tarafından ... A.Ş ye 36 süreli kiralandığı anlaşılmaktadır. 3226 sayılı Finansal Kiralama Kanununun 9. Ve 7 maddesine göre kiralanan aracın mülkiyeti finansal kiralama şirketine ait ise de aynı yasanın 13. Maddesine göre kiracı sözleşme süresince finansal kiralamaya konu malın zilyedi olup sözleşmenin amacına uygun olarak her türlü faydayı elde etmek hakkına sahiptir. 2918 sayılı yasanın 3. Maddesinde " aracın uzun süreli kiralama, ariyet ve rehin gibi hallerde kiracının işleten sayılacağı" hükmüne yer verilmiş
 

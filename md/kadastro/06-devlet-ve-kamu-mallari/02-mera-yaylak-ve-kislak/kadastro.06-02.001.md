@@ -69,7 +69,7 @@ Dolayısıyla, askı ilanı davalı Belediye ile yine aynı hüküm uyarınca bu
 
 ## Yargıtay HGK 2007/969 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76874400)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76874400) ⚠ Bedesten künyesindeki karar tarihi (18.12.2007) metindeki hüküm tarihiyle (05.12.2007) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 4342 sayılı Mera Kanununun 3/b maddesinde meralar, hayvanların otlatılması ve otundan yararlanılması için tahsis edilen veya kadimden beri bu amaçla kullanılan yerler olarak tanımlanmıştır. Aynı Kanunun 4.maddesi,meraların amaçları dışında kullanılamayacağını,kazandırıcı zamanaşımının uygulanamayacağını düzenlemiştir. Böyle yerlerin mera niteliği kanunlarda belirtilen yetkili organlarca değiştirilmedikçe zilyetlik süresi neye ulaşırsa ulaşsın zilyetlikle kazanılamaz ve tapu siciline tescil edilemez.
 

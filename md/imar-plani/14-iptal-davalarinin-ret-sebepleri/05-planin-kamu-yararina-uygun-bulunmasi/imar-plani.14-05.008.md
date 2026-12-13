@@ -253,7 +253,7 @@ Plan değişikliği ile kaldırılan resmi kurum alanına eş değer alan getiri
 
 ## Danıştay 6. D. 2019/15168 E., 2020/13872 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/650268800)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/650268800) ⚠ Bedesten künyesindeki karar tarihi (28.12.2020) metindeki hüküm tarihiyle (15.12.2020) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Dava konusu düzenlemeyle, koruma amaçlı imar planlarında gabari, kütle, malzeme, renk, cephe/plan/parsel tipolojisi analizlerinin bulunması gerekliliğinin kural altına alındığı, bu yaklaşımın, kentsel sit alanlarının doku bütünlüğünün korunması açısından destekleyici olduğu, davalı idarenin savunma dilekçesinde, dava konusu 681 sayılı ilke kararı yürürlüğe girene kadar geçen sürede, yürürlükten kaldırılan 720 sayılı ilke kararına uygun olarak hazırlanan koruma amaçlı imar planının koruma bölge kurullarınca onaylanarak yürürlüğe girmiş olduğunun belirtildiği, söz konusu planların, ilke kararında belirtilen yeni esaslar doğrultuda revize edilmesi sürecinde, kentsel sit alanlarında zorunlu uygulamaların mevcut koruma amaçlı imar planlarına göre yürütülmesinin mülkiyet hakkının korunmasına ve kamu yararına uygun olduğu, öte yandan, bir kentsel sit alanında, hem revize koruma amaçlı imar planı yapımından hem de o alanda mevcut koruma amaçlı imar planlarına göre yapılacak uygulamalara izin ve onay vermekten aynı koruma bölge kurulunun yetkili ve görevli olduğu hususları dikkate alındığında, ilke kararının iptali istenen kısmında hukuka aykırılık görülmemiştir.
 

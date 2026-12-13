@@ -312,7 +312,7 @@ SONUÇ; Yukarıda (1) nolu bentte açıklanan nedenlerle, davalı (alacaklı) ..
 
 ## Yargıtay 3. HD 2011/9100 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/970488600)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/970488600) ⚠ Bedesten künyesindeki karar tarihi (30.05.2011) metindeki hüküm tarihiyle (23.05.2011) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı dilekçesinde; babası ... hakkında başlatılan icra takibi nedeniyle kendisine ait işyerinde haciz işlemi gerçekleştirilerek kardeşleriyle birlikte satın almış olduğu üç tane dikiş makinesinin muhafaza altına alındığını, yapılan işleme karşı istihkak davası açmış ise de icra mahkemesince davanın reddedildiğini ileri sürerek; haczedilen dikiş makinelerinin kendisine ait olduğunun tespitini talep etmiştir.
 

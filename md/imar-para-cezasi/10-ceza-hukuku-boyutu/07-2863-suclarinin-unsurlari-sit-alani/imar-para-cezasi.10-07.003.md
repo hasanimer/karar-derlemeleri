@@ -184,7 +184,7 @@ Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu nedenle yerinde g
 
 ## Yargıtay 12. CD 2021/8710 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/719069800)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/719069800) ⚠ Bedesten künyesindeki karar tarihi (08.12.2021) metindeki hüküm tarihiyle (09.12.2021) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 …
 

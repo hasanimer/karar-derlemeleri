@@ -160,7 +160,7 @@ Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, deli
 
 ## Yargıtay 19. HD 2006/8946 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/891472500)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/891472500) ⚠ Bedesten künyesindeki karar tarihi (28.09.2006) metindeki hüküm tarihiyle (21.02.2006) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalı vekili, davanın reddi gerektiğini savunmuştur.
 

@@ -22,7 +22,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 2. HD 2016/9291 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/202622900)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/202622900) ⚠ Bedesten künyesindeki karar tarihi (04.05.2016) metindeki hüküm tarihiyle (05.05.2016) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Hükmedilen ziynet eşyalarının değeri hükümde ayrı ayrı gösterilmemiştir. 6100 sayılı Hukuk Muhakemeleri Kanununun 297. maddesinin (2). fıkrasında: hükmün sonuç kısmında gerekçeye ait herhangi bir söz tekrar edilmeksizin, taleplerden her biri hakkında verilen hükümle, taraflara yüklenen borç ve tanınan hakların, sıra numarası altında: açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gerektiği, aynı Yasanın 298. maddesinin (2.) fıkrasında da, gerekçeli kararın, tefhim edilen hükme aykırı olamayacağı hükme bağlanmıştır. Bu düzenlemeye göre; dava dilekçesi, bilirkişi raporu gibi herhangi bir belgeye atıf yapılarak hüküm kurulamaz. Gerek tefhim edilen ve zabıtla belirlenen kararda, gerekse buna uygun düzenlenmesi zorunlu gerekçeli kararda hüküm altına alınan eşyanın cins, nitelik, miktar ve değerlerinin ayrı ayrı gösterilmesi ve taraflara yüklenen borç ile tanınan hakkın infazda güçlük çıkarmayacak biçimde belirtilmesi gerekir. Bu yön gözetilmeden, yazılı şekilde hüküm kurulması usul ve yasaya aykırıdır.
 

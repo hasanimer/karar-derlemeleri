@@ -287,7 +287,7 @@ S O N U Ç :Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı alacak
 
 ## Yargıtay 17. HD 2012/5240 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/789415600)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/789415600) ⚠ Bedesten künyesindeki karar tarihi (26.04.2012) metindeki hüküm tarihiyle (25.04.2012) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı (üçüncü kişi) vekili, Adana 8. İcra Müdürlüğü’nün 2005/6164 Takip sayılı dosyasında trafik kaydına 17.11.2006’da haciz konulan ... plaka sayılı aracın üçüncü kişi tarafından noterde yapılan sözleşme ile 16.09.2004’te satın alındığını, mülkiyetin davacıya geçtiğini, 1 yıl içinde satış istenmediğinden haczin düştüğünü, istihkak iddiasının kabulü ile haczin kaldırılmasına karar verilmesi istemi ile yaptıkları başvurunun İcra Müdürlüğü tarafından reddedildiğini belirterek 07.05.2007 tarihli kararın ve haczin kaldırılmasına ve tazminata karar verilmesini istemiştir.
 

@@ -186,7 +186,7 @@ SONUÇ;Yukarıda yazılı nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 14. HD 2011/12961 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/558705500)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/558705500) ⚠ Bedesten künyesindeki karar tarihi (28.10.2011) metindeki hüküm tarihiyle (27.10.2011) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalı, 01.07.2007 tarihine kadar olan döneme ait kira bedellerinin ödendiğini, davacının veraset ve intikal vergisini ödemediği için iskan ruhsatının alınamadığını savunarak davanın reddini istemiştir.
 
@@ -229,7 +229,7 @@ SONUÇ:Yukarıda açıklanan nedenlerle hükmün temyiz eden davacı yararına B
 
 ## Yargıtay 14. HD 2011/7808 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/764269900)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/764269900) ⚠ Bedesten künyesindeki karar tarihi (15.06.2011) metindeki hüküm tarihiyle (20.01.2011) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Dava, yüklenicinin temliki nedeniyle kazanılan kişisel hakka dayalı tapu iptali ve tescil istemine ilişkindir.
 

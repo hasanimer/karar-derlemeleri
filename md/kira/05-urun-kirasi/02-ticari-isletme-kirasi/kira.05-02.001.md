@@ -131,7 +131,7 @@ Taraflar bu durumda açık bir anlaşma olmaksızın kira ilişkisini sürdürü
 
 ## Yargıtay 3. HD 2018/7141 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/430171600)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/430171600) ⚠ Bedesten künyesindeki karar tarihi (26.06.2018) metindeki hüküm tarihiyle (05.06.2018) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Bu arada davalı kiraya veren de, 26.01.2009 tarihinde ... Belediyesi'ne başvurarak otelin içlerinde kiralananın da bulunduğu dahili tadilatların incelenerek çizimlerin onaylanması isteminde bulunmuştur. Ne var ki o dönemde arşiv dosyasının bir soruşturma nedeniyle ... C. Başsavcılığı'nda bulunması nedeniyle gerekli onaylama işlemi yapılamamıştır. Bununla birlikte belediyece 27.05.2009 tarihinde yapılan denetimler sonucunda kiralananın mimari projesine uygun olmadığı tespit edilerek, bu aksaklığın giderilmesi için verilen süreyi takiben 12.06.2009 tarihinde davacının iş yeri açma ve çalışma ruhsatı iptal edilmiş, kiralanan da 06.07.2009 tarihinde mühürlenmiştir. Bunun üzerine davacı tarafından kira
 

@@ -36,8 +36,6 @@ GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/Davacı vekilinin istinaf başvur
 
 ## Konya BAM 3. HD 2025/359 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1124103900)
-
 Davalı vekili cevap dilekçesinde özetle; davacının usulsüz ve eksik olarak sigorta şirketine başvurduğunu, davanın usulden reddine karar verilmesini, davalı sigorta şirketinin sorumluluğunun sigortalısının kusuru oranında olduğunu, Adli Tıp Kurumu Trafik İhtisas Dairesi'nden rapor alınması gerektiğini, davacının uygun yönetmelikler doğrultusunda maluliyetinin belirlenmesi gerektiğini, davalı sigorta şirketinin geçici iş göremezlik tazminatından, tedavi/bakıcı giderlerinden sorumlu olmadığını, müterafik kusur varlığının araştırılması gerektiğini, ayrıca hatır taşıması indiriminin uygulanması gerektiğini, davalı sigorta şirketinin temerrüde düşmediğini, faiz talebinin yerinde olmadığını, davanın öncelikle dava şartı yokluğu nedeniyle reddine, bu mümkün olmaz ise esastan reddine karar verilmesini talep etmiştir.
 
 …

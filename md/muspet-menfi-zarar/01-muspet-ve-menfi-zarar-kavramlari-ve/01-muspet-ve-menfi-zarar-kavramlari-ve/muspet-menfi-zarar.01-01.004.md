@@ -199,7 +199,7 @@ SONUÇ: Yukarıda .... bentte yazılı nedenlerle davacı vekilinin sair temyiz 
 
 ## Yargıtay 15. HD 2013/3415 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/256764200)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/256764200) ⚠ Bedesten künyesindeki karar tarihi (27.05.2013) metindeki hüküm tarihiyle (28.05.2013) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 …
 

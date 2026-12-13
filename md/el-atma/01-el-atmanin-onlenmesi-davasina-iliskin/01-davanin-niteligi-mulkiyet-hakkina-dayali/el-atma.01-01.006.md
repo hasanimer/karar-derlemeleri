@@ -228,7 +228,7 @@ SONUÇ: Temyiz edilen hükmün yukarıda (2.) bentte gösterilen sebeple BOZULMA
 
 ## Yargıtay 14. HD 2010/12042 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/770008000)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/770008000) ⚠ Bedesten künyesindeki karar tarihi (04.11.2010) metindeki hüküm tarihiyle (02.11.2010) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalılar, çekişmeli 3 numaralı bağımsız bölümün önceki maliki olduklarını bu yeri teminat amaçlı olarak dava dışı ...’a devrettiklerini ...’un da tapuyla malik oldukları bu yeri davacıya sattığını, açılan davanın reddini savunmuştur.
 
@@ -416,7 +416,7 @@ Hal böyle olunca, davanın kabulüne karar verilmesi gerekirken aksine düşün
 
 ## Yargıtay 14. HD 2009/12606 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/850795900)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/850795900) ⚠ Bedesten künyesindeki karar tarihi (10.11.2009) metindeki hüküm tarihiyle (17.02.2009) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı, davalının dere yatağına çeşme yapmak ve paylı malik olduğu 301 ve 306 sayılı parsellerden bu çeşmeye su getirmek, için boru geçirmek suretiyle yaptığı yersiz el atmanın önlenmesine, çeşmenin ve boruların kal'ine karar verilmesini istemiştir.
 

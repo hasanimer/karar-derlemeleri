@@ -104,7 +104,7 @@ Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeple
 
 ## Yargıtay 2. HD 2016/11915 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/218396200)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/218396200) ⚠ Bedesten künyesindeki karar tarihi (20.06.2016) metindeki hüküm tarihiyle (28.06.2016) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle davacı erkek tarafından delil listesinde olmayan, yasal olarak elde edilip edilmediği belli olmayan ve süresinden sonra sunulan görüntü kayıtlarına ilişkin CD'nin hukuka aykırı delil niteliğinde olduğunun, dosya kapsamından davalı kadının eylemlerinin sadakatsizlik boyutunda olmayan güven sarsıcı davranış niteliğinde olduğunun ve davalı kadının boşanmaya sebep olan olaylarda tam kusurlu olduğunun anlaşılmasına göre, ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine, peşin alınan harcın mahsubuna ve 136.00 TL. temyiz başvuru harcı peşin alındığından başkaca harç alınmasına yer olmadığına, işbu kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere oybirliğiyle karar verildi. 28.06.2016 (Salı)…
 

@@ -89,7 +89,7 @@ Dosyadaki yazılara, kararın dayandığı kanıtlar ile yasal gerektirici neden
 
 ## Yargıtay 5. HD 2021/3109 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/680834700)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/680834700) ⚠ Bedesten künyesindeki karar tarihi (10.03.2021) metindeki hüküm tarihiyle (11.03.2021) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili, apartmanın ön bahçesinin kiraya verilmesine ilişkin imza listesinin yok hükmünde olduğunun ve kira sözleşmesinin bağlayıcılığı olmadığının tespitine, apartmanın ortak yerlerine yapılan tadilatların kaldırılmasına ve apartman ortak kullanım alanının eski hale getirilmesine karar verilmesini talep etmiştir.
 

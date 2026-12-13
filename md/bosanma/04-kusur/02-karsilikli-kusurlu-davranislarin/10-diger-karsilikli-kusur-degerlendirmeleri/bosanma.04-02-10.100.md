@@ -59,7 +59,7 @@ Türk Medeni Kanununun 174/1. maddesi mevcut veya beklenen bir menfaati boşanma
 
 ## Yargıtay 2. HD 2010/9426 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/81076400)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/81076400) ⚠ Bedesten künyesindeki karar tarihi (11.05.2010) metindeki hüküm tarihiyle (10.05.2010) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Türk Medeni Kanununun 174/2 maddesi, boşanmaya sebebiyet vermiş olan olaylar yüzünden kişilik hakları saldırıya uğrayan tarafın, kusurlu olandan manevi tazminat isteyebileceğini öngörmüştür. Toplanan delillerden evlilik birliğinin temelinden sarsılmasına sebep olan olaylarda tazminat isteyen davalı-davacı kadının ağır ya da eşit kusurlu olmadığı, bu olayların kişilik haklarına saldırı teşkil ettiği anlaşılmaktadır. O halde mahkemece, tarafların sosyal ve ekonomik durumları, tazminata esas olan fiilin ağırlığı ile hakkaniyet kuralları (TMK. md.4 BK. md. 42,43,44,49) dikkate alınarak davalı-davacı kadın yararına uygun miktarda manevi tazminata hükmedilmesi gerekir. Bu yönün dikkate alınmaması doğru görülmemiştir.
 SONUÇ:Temyiz edilen hükmün yukarıda 2.bentte gösterilen sebeplerle BOZULMASINA, bozma kapsamı dışında kalan diğer bölümlerinin yukarıda 1.bentte gösterilen nedenlerle ONANMASINA, aşağıda yazılı harcın Y..'a yükletilmesine, peşin harcın mahsubuna ve 67.20 TL. temyiz başvuru harcı peşin alındığından başkaca harç alınmasına yer olmadığına, temyiz peşin harcının yatıran M.'e geri verilmesine, işbu kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere oybirliğiyle karar verildi. 10.05.2010 (Pzt.)…

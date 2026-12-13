@@ -64,7 +64,7 @@ Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESA
 
 ## Samsun BAM 3. HD 2025/2075 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187068000)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187068000) ⚠ Bedesten künyesindeki karar tarihi (26.12.2025) metindeki hüküm tarihiyle (31.12.2025) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalı vekilinin cevap dilekçesinde özetle; davanın yetkili mahkemede açılmadığını, yetkili mahkemenin ...
 

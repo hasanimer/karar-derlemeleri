@@ -78,7 +78,7 @@ SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulüyle hükm�
 
 ## Yargıtay 15. HD 2014/815 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/105769800)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/105769800) ⚠ Bedesten künyesindeki karar tarihi (10.02.2014) metindeki hüküm tarihiyle (16.02.2014) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Dava, eser sözleşmesinden kaynaklanan sözleşme dışı ilave işler bedeli, sözleşmenin feshi nedeniyle mahrum kalınan kâr, manevi tazminat ile idarenin kusuru nedeniyle teslimde gecikmeden doğan fazla işçilik maliyetlerinin tahsili istemine ilişkin olup, mahkemece davanın kısmen kabulüne dair verilen karar taraf vekillerince temyiz edilmiştir.
 

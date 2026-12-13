@@ -148,7 +148,7 @@ Davanın yukarıda özetlenen gerekçeyle davanın ehliyet yönünden reddine il
 
 ## Danıştay 6. D. 2022/2565 E., 2023/7465 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1026700900)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1026700900) ⚠ Bedesten künyesindeki karar tarihi (16.10.2023) metindeki hüküm tarihiyle (12.06.2023) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Kahramanmaraş ili, Onikişubat ilçesi, … Mahallesi, … ada, … parsel sayılı taşınmazı kapsayan alanda Kahramanmaraş Belediye Meclisi’nin … tarih ve … sayılı kararı ile kabul edilen 1/5000 ölçekli ilave revizyon nazım imar planı ile 1/1000 ölçekli ilave revizyon uygulama imar planının ve bu planlara yapılan itirazın reddine ilişkin Onikişubat Belediyesi İmar ve Şehircilik Müdürlüğü'nün … tarih ve … sayılı işleminin iptali istenilmiştir.
 

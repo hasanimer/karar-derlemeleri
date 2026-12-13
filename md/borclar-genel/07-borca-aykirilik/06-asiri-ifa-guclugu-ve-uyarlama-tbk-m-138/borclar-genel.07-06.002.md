@@ -106,7 +106,7 @@ Yargıtay tarafından benimsenen ve sözleşmeye bağlılık ilkesinin istinası
 
 ## Yargıtay 13. HD 2014/2061 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/102770800)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/102770800) ⚠ Bedesten künyesindeki karar tarihi (28.01.2014) metindeki hüküm tarihiyle (27.01.2014) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 6098 sayılı T.B.K yürürlüğe girmesinden evvel, mevzuatımızda uyarlama kurumuna ilişkin bir düzenleme olmamakla birlikte, taraflar arasındaki sözleşme koşullarının daha sonra önemli ölçüde değişmesi halinde değişen bu koşullar karşısında (Clausula Rebüs Sic Stantibus -beklenmeyen hal şartı- sözleşmenin değişen şartlara uydurulması ) ilkesi bağlamında ve M.K. 2. maddesinden de yararlanılmak suretiyle sözleşmenin yeniden düzenlenmesinin mümkün bulunduğu ve karşılıklı sözleşmelerde edimler arasındaki dengenin bozularak "işlem temelinin çökmesi" halinde M.K. 1, 2 ve 4'üncü maddelerinden yararlanılması gerektiğine dair öğreti ve uygulamada yerleşik bir kabul mevcut iken 01.07.2012 tarihinde yürürlüğe giren TBK’nın 138 nci maddesi ile bu husus yasal bir düzenlemeye de kavuşturulmuştur.
 

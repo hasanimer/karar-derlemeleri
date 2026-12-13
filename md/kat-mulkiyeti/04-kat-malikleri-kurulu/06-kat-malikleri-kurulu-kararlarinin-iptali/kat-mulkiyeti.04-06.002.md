@@ -206,7 +206,7 @@ Bundan ayrı anataşınmazda eldeki dava açılmadan önce 04.01.2009, 31.01.201
 
 ## Yargıtay 18. HD 2014/18929 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107231900)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107231900) ⚠ Bedesten künyesindeki karar tarihi (24.12.2014) metindeki hüküm tarihiyle (25.12.2014) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Anataşınmazda yönetimin sürekliliği esas olup yönetici ve denetici seçimine ilişkin kararlar iptal edilinceye kadar geçerli olduğundan yok hükmünde sayılamazlar. Kat malikleri kurulu kararının iptalinin istenebilmesi için Kat Mülkiyeti Yasası'nın 33. maddesi uyarınca kararın öğrenilmesinden başlayarak bir ay her halde karar tarihinden başlayarak altı ay içerisinde iptal davası açılması gerekir. Dava, bir aylık süre geçtikten sonra açılmış olmakla hak düşürücü süre yönünden istemin reddine karar verilmesi yerine davanın kabulü doğru görülmemiştir.
 

@@ -169,7 +169,7 @@ Somut olayda ise; davacılar ve davalıların tümü aynı kök murisin mirasç�
 
 ## Yargıtay 14. HD 2017/3640 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/361237400)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/361237400) ⚠ Bedesten künyesindeki karar tarihi (02.05.2017) metindeki hüküm tarihiyle (03.05.2017) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Dava, ortaklığın giderilmesi isteğine ilişkindir.
 

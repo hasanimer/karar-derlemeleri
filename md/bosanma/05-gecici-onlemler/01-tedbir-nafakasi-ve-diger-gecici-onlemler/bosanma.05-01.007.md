@@ -190,7 +190,7 @@ Yukarıda birinci bentte açıklanan olaylar gözönüne alındığında; daval�
 
 ## Yargıtay 2. HD 2013/8483 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/83748300)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/83748300) ⚠ Bedesten künyesindeki karar tarihi (27.03.2013) metindeki hüküm tarihiyle (28.03.2013) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Toplanan delillerden; davacı kadının dava tarihinde çalıştığı, eşinden daha fazla gelire sahip olduğu ancak 30.05.2011 tarihinde işten çıkarıldığı anlaşılmaktadır. Gerçekleşen bu durum karşısında tarafların gelir durumları nazara alındığında davacı kadının çalıştığı dönemler yönünden Türk Medeni Kanunun 169. maddesi gereğince tedbir nafakası koşullarının oluşmadığının kabulü gerekir. O halde davacı kadın yararına işten çıkarıldığı tarihten itibaren tedbir nafakasına karar vermek gerekirken, dava tarihinden itibaren karar verilmesi doğru olmamıştır.
 
@@ -214,7 +214,7 @@ Toplanan delillerden davalı kadının ev hanımı olup geçimini annesinin temi
 
 ## Yargıtay 3. HD 2013/5558 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/254951800)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/254951800) ⚠ Bedesten künyesindeki karar tarihi (02.04.2013) metindeki hüküm tarihiyle (26.03.2013) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Her dava açıldığı tarihteki şartlara tabidir. Davacı, ayrı yaşamakta haklılık iddiasıyla ....04.2012 tarihinde açtığı nafaka davasında, davalı kocadan kendisi ve müşterek çocuklar için tedbir nafakası istemektedir. Bağımsız olarak açılan nafaka davasından sonra, davalı kocanın açtığı boşanma davası sırasında (02.....2012 tarihli ara kararı ile) davacı taraf için tedbir nafakasına hükmedilmiş olması; iş bu davadaki nafaka talebinin reddini gerektirmez. Zira, iş bu davanın dava tarihi çok önceye dayandığı gibi nafaka isteminin gerekçesi ve şartları da boşanma davasındaki hükmedilen nafaka şartlarından farklılık arzeder.
 

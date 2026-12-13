@@ -42,7 +42,7 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacılar vekili
 
 ## Yargıtay 15. HD 2014/6806 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/105949600)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/105949600) ⚠ Bedesten künyesindeki karar tarihi (24.11.2014) metindeki hüküm tarihiyle (21.11.2014) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalı, cevap ve karşı dava dilekçesinde asıl davanın reddini ve iş bedelinden ödenmeyen 24.800,00 TL'nin tahsilini talep etmiştir.
 

@@ -62,7 +62,7 @@ SONUÇ: Temyiz edilen hükmün yukarıda gösterilen sebeple BOZULMASINA …
 
 ## Yargıtay 2. HD 2017/11369 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/387103600)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/387103600) ⚠ Bedesten künyesindeki karar tarihi (19.10.2017) metindeki hüküm tarihiyle (28.09.2017) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Yabancı mahkeme ilamında ortak çocuk....'nın anne yanında kalmasına karar verilerek çocuk yararına 300 TL. iştirak nafakasına hükmedildiğine göre mahkemece, ortak çocuk yararına hükmedilen iştirak nafaka hükmünün tenfizine karar verilmesi gerekirken reddi doğru görülmemiş ve bozmayı gerektirmiştir.
 

@@ -256,7 +256,7 @@ S o n u ç: 1. bent gereğince davalının tüm temyiz itirazının reddine, 2. 
 
 ## Yargıtay 6. HD 2012/11293 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1056923500)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1056923500) ⚠ Bedesten künyesindeki karar tarihi (11.09.2012) metindeki hüküm tarihiyle (10.09.2012) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı, 26.04.2010 günlü icra takibi ile ödenmediği iddia olunan kira bedellerinin tahsili amacıyla kefil sıfatıyla aleyhine yapılan icra takibine itiraz edememesi sebebiyle icra takibinin kesinleştiğini, takibe dayanak sözleşmenin kendisince imzalanmadığını, ayrıca sözleşmeyi imzalasa bile takibe konu borcun sözleşme süresi olan bir yılın bitiminden sonraki borç olması sebebiyle bu borçtan sorumlu tutulmasının doğru olmadığından bahisle, borçlu olmadığının tespitini, icra dosyasına yatırılan paraların iadesini talep etmiştir. Davalı, davanın reddini savunmuş, mahkemece davalının sözleşmeyi kefil sıfatıyla imzaladığı kabul edilerek takibe itiraz edilmemesi sebebiyle davacının borca itirazında haklı olmadığı gerekçesiyle davanın reddine karar verilmiştir.
 

@@ -52,7 +52,7 @@ SONUÇ:Yukarıda açıklanan nedenlerle davalının temyiz itirazlarının kabul
 
 ## Yargıtay 15. HD 2015/839 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/181582300)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/181582300) ⚠ Bedesten künyesindeki karar tarihi (18.02.2015) metindeki hüküm tarihiyle (28.02.2015) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı iş sahibi ile davalı firma ... arasında imzalanan 07.12.2006 tarihli sözleşme ile davalı firma,....... Camii onarım işi ile ilgili ihale dosyasının hazırlanması ve onarım kontrollük işini üstlenmiştir. Müşavir firmanın bu iş için hazırladığı mahal listesi ve ihale dökümanları ile tespit ettiği yaklaşık maliyetin iş sahibi idare tarafından onaylanmasından sonra yapılan ihale sonucunda davalı yüklenici ... ile 03.08.2007 gün ..... yevmiye nolu sözleşme imzalanmıştır. Sözleşme 6/1. maddesine göre anahtar teslimi götürü bedellidir. Bunlara ilişkin mahal listelerine dayalı olarak işin bedeli 412.897,90 TL'dir. 7. maddede KDV'nin sözleşme bedeline dahil olmayıp idare tarafından yükleniciye ödeneceği kararlaştırılmıştır. İşin geçici ve kesin kabulü yapılmamış, sözleşme konusu işle ilgili 2 adet hakediş düzenlenmiştir. Geçici kabul, kesin hesap ile kesin kabul işlemlerinin yapılmadığı ve davalı yüklenicinin işi tamamlamadığı dosya kapsamından anlaşılmaktadır.
 

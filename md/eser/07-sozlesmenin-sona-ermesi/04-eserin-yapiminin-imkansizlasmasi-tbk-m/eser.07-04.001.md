@@ -162,7 +162,7 @@ SONUÇ: Yukarıda açıklanan nedenlerle mahkeme kararının gerekçesinin DÜZE
 
 ## Yargıtay 15. HD 2015/1875 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/181140100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/181140100) ⚠ Bedesten künyesindeki karar tarihi (10.04.2015) metindeki hüküm tarihiyle (08.04.2015) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Dava, eser sözleşmesinden kaynaklanan menfi ve müsbet zararların tazminine ilişkin olup, mahkemece davanın ksımen kabul ve kısmen reddine dair verilen hüküm taraf vekillerince temyiz olunmuştur.
 

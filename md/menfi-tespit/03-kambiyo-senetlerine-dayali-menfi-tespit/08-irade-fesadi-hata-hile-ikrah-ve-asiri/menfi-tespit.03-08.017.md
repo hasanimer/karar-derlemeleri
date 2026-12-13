@@ -77,7 +77,7 @@ H Ü K Ü M :Yukarıda açıklanan gerekçe ile 1 - Davacı yanın istinaf başv
 
 ## İstanbul BAM 14. HD 2018/1487 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/455906100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/455906100) ⚠ Bedesten künyesindeki karar tarihi (11.12.2018) metindeki hüküm tarihiyle (12.12.2018) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Her ne kadar istinaf incelemesi için dosya Dairemize gönderilmiş ise de davacının menfi tespit talebi kambiyo senedine ilişkin olup, bu senedin davacının iradesi sakatlanarak imzalandığı, tehdit ve hile ile imzalatıldığı, senetteki "nakten" ibaresinin gerçeği yansıtmadığı, senedin zorla imzalatıldığı, bu konuda savcılık soruşturması bulunduğu iddiasına dayandırılmaktadır. Bu durumda dava, ticari dava niteliğinde menfi tespit davası olup, Hakimler ve Savcılar Kurulunun 13.02.2018 gün ve 208 sayılı iş bölümü kararına göre istinaf talebini inceleme görevi İstanbul Bölge Adliye Mahkemesi 16. Hukuk Dairesine ait olduğundan, dava dosyasının görevli daireye gönderilmesine dair aşağıdaki karar verilmiştir.
 

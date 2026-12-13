@@ -68,7 +68,7 @@ SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yu
 
 ## Yargıtay 12. HD 2013/23361 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/52317500)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/52317500) ⚠ Bedesten künyesindeki karar tarihi (20.06.2013) metindeki hüküm tarihiyle (21.06.2013) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Borçluya karşı genel haciz yolu ile takip yapmış olan alacaklı, takip kesinleşmeden (kendisine kesin haciz isteme yetkisi gelmeden, m.78) önce, hakkını tehlikede görmüş ve (aynı alacak için) borçlunun mallarına ihtiyati haciz koydurtmuş olabilir. Bu halde alacaklının artık yeni bir takip talebinde bulunmasına (m.264,1)gerek yoktur. Fakat alacaklı, m. 264/2'deki sürelere uymak zorundadır; aksi halde ihtiyati haciz hükümsüz kalır. (md. 264/4). Buna göre borçlu ödeme emrine itiraz ederse, bu itiraz alacaklıya hemen tebliğ olunur. Alacaklı itirazın kendisine tebliğinden itibaren yedi gün içinde ya icra mahkemesinden itirazın kaldırılmasını istemek (m. 68-70) veya mahkemede itirazın iptali davası açmak (m.67) zorundadır (m. 264,2 c.1 ve c.2). İcra mahkemesi itirazın kaldırılması talebini redderse, alacaklının, bu ret kararının tefhim veya tebliğinden itibaren yedi gün içinde genel mahkemede borçluya karşı alacak davası açması gerekir. (m. 264/2, c.3) (Prof. Dr. Baki Kuru, İcra ve İflas Hukuku El Kitabı, syf. 913 vd.)
 

@@ -52,7 +52,7 @@ Tarafların gerçekleşen sosyal ve ekonomik durumlarına, nafakanın niteliğin
 
 ## Yargıtay 2. HD 2019/8442 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/529485200)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/529485200) ⚠ Bedesten künyesindeki karar tarihi (09.09.2019) metindeki hüküm tarihiyle (10.09.2019) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Tarafların gerçekleşen sosyal ve ekonomik durumlarına, nafakanın niteliğine, günün ekonomik koşullarına göre, küçükler Çınar Salih ve Elif Türkan’ın ihtiyaçlarına nazaran takdir edilen iştirak nafakası azdır. Mahkemece Türk Medeni Kanun'un 4. maddesindeki hakkaniyet ilkesi de dikkate alınarak adı geçen küçükler lehine daha uygun miktarda iştirak nafakasına hükmedilmesi gerekir. Bu yön gözetilmeden yazılı şekilde hüküm kurulması usul ve yasaya aykırıdır.
 
@@ -151,7 +151,7 @@ Tarafların gerçekleşen sosyal ve ekonomik durumlarına, nafakanın niteliğin
 
 ## Yargıtay 2. HD 2018/14856 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/468602500)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/468602500) ⚠ Bedesten künyesindeki karar tarihi (18.12.2018) metindeki hüküm tarihiyle (24.12.2018) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Tarafların gerçekleşen sosyal ve ekonomik durumlarına, nafakanın niteliğine, günün ekonomik koşullarına göre velayeti anneye bırakılan ortak çocuğun ihtiyaçlarına nazaran takdir edilen iştirak nafakası azdır. Mahkemece Türk Medeni Kanunu'nun 4. maddesindeki hakkaniyet ilkesi de dikkate alınarak daha uygun nafakaya hükmedilmesi gerekir. Bu yön gözetilmeden yazılı şekilde hüküm kurulması usul ve yasaya aykırıdır.
 

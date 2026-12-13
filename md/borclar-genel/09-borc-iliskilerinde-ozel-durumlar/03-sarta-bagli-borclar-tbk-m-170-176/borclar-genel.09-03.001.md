@@ -49,7 +49,7 @@ Her ne kadar lisans alma konusunda satıcıların sözleşme gereğince yüküml
 
 ## Yargıtay 23. HD 2014/7766 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/119267700)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/119267700) ⚠ Bedesten künyesindeki karar tarihi (02.12.2014) metindeki hüküm tarihiyle (01.12.2014) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Şarta bağlı borçlar, TBK’nın 170-182. maddeleri (BK'nın m. 149-155.) arasında düzenlenmiştir. Şart, bir sözleşmenin varlığının veya hukuki sonuçlarının gerçekleşeceği kesin olmayan gelecekteki bir olaya bağlanmasıdır. Şayet sözleşmenin hukuki sonuçlarının doğması şarta bağlanmışsa erteleyici (taliki) şart, sona ermesi şarta bağlanmışsa bozucu “infisahi” şart söz konusu olur. Şartın gerçekleşmesi tarafların iradesine, taraflarla birlikte üçüncü şahsın iradesine veya dış olaylara bağlanabilir. Erteleyici şarta bağlı sözleşme, şartın gerçekleşmesinden önce tarafları bağlar. Ancak sözleşmenin sonuçları şartın gerçekleşmesiyle birlikte doğar. Şart gerçekleşinceye kadar sözleşme hükümleri askıda olup, alacaklının ifayı isteme hakkı, borçlunun da ifa yükümlülüğü yoktur.
 

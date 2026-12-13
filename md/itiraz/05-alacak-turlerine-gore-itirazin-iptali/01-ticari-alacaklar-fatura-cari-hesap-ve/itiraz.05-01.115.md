@@ -228,7 +228,7 @@ sözleşmenin 7.maddesinde ödemenin düzenlendiği, 7.1.maddede, sözleşme ger
 
 ## İstanbul BAM 14. HD 2018/367 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/400385400)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/400385400) ⚠ Bedesten künyesindeki karar tarihi (06.04.2018) metindeki hüküm tarihiyle (13.04.2018) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 İlk derece mahkemesi olan İstanbul 6.Asliye Ticaret Mahkemesince 01.02.2017 tarihli istinaf formu ile dosyanın İstanbul BAM.16.
 Hukuk Dairesine gönderildiği, bu Daire tarafından 09.03.2017 tarihli görevsizlik kararıyla uyuşmazlığın bankacılık işleminden kaynaklandığı gerekçesiyle İstanbul BAM.13.Hukuk Dairesine gönderildiği, bu Dairece yapılan inceleme sonucunda 30.03.2017 tarihli görevsizlik kararıyla Başkanlar Kurulunun 03.05.2016 tarihli iş bölümünün 3.1.maddesinde belirtildiği şekilde İİK.67.maddesine göre açılan ticari dava niteliğindeki itirazın iptali davalarına bakma görevinin 16.Hukuk Dairesinin görevinde kalması nedeniyle görevsizlik kararı verip her iki Daire arasında oluşan görev uyuşmazlığının çözümü için dosyasının Başkanlar Kuruluna gönderildiği, Başkanlar Kurulunun 21.04.2017 tarihli 2017/72 Esas - 72 Karar sayılı kararıyla görev uyuşmazlığının giderilerek 16.Hukuk Dairesinin görevli olduğu belirtilerek dosyanın 16.Hukuk Dairesine gönderildiği, Başkanlar Kurulunun bu gönderme kararından sonra yukarıda değinildiği şekilde 16.Hukuk Dairesinin dosyayı mevduat hesabından talimatı olmaksızın para çekilmesi nedenine dayalı itirazın iptali davası olduğu gerekçesiyle 18.Hukuk Dairesine gönderdiği, bu Daire tarafından da dosyanın bankacılık işlemindeki usulsüzlükten doğan zararın tazmini için

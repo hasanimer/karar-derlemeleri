@@ -51,7 +51,7 @@ Davanın 04.03.3014 tarihinde süresinde ve 6098 Sayılı kanunun yürürlüğe 
 
 ## Yargıtay 6. HD 2015/3287 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/146968400)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/146968400) ⚠ Bedesten künyesindeki karar tarihi (02.04.2015) metindeki hüküm tarihiyle (16.04.2015) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Olayımızda; Davaya konu büfenin 2886 Sayılı Yasa uyarınca ihale sonucunda 17.05.2010 başlangıç tarihli ve üç yıl süreli kira sözleşmesi ile davacıya kiraya verilmiştir. Bu durumda 2886 Sayılı Kanun'un 75. Maddesi gereğince kira ilişkisi sözleşme süresinin bitiminde sona ereceğinden davanın reddine karar verilmesi gerekirken yazılı gerekçe ile istemin kabulüne karar verilmesi doğru olmadığından hükmün bozulması gerekmiştir.
 

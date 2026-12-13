@@ -156,7 +156,7 @@ Adi ortaklığın tüzel kişiliği olmadığı için, taraf ehliyeti de yoktur.
 
 ## Yargıtay 1. HD 2018/15748 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/470282600)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/470282600) ⚠ Bedesten künyesindeki karar tarihi (20.12.2018) metindeki hüküm tarihiyle (25.10.2018) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Bilindiği üzere, 4721 Sayılı Türk medeni Kanununun(TMK) 701 ila 703 maddelerinde düzenlenen bu tür mülkiyetin (ortaklığın) tüzel kişiliğ olmadığı gibi ........ üzerinde ortaklardan her birinin doğrudan doğruya bir hakkıda yoktur. Mülkiyet bir bütün olarak ortakların tümüne aittir. Başka bir anlatımla ortaklık tasfiye oluncaya kadar ortaklardan birinin ayrı mal veya hak sahibliği bulunmayıp, hak sahibi ortaklıktır. Değinilen mülkiyet türünde malikler mülkiyet payları ayrılmadığından paydaş değil, ortaktır. Bu kural, Türk medeni Kanununun 701. maddesinde "...Kanun veya kanunda öngörülen sözleşmeler uyarınca oluşan topluluk dolayısıyla mallara birlikte malik olanların mülkiyeti, elbirliği mülkiyetidir. Elbirliği mülkiyetinde ortakların belirlenmiş payları olmayıp her birinin hakkı, ortaklığa giren malların tamamına yaygındır" biçiminde açıklanmıştır. Elbirliği (iştirak) halinde mülkiyetin bu özelliği itibariyle ortaklar arasında zorunlu dava arkdaşlığı bulunmaktadır.
 Şayet yasa veya elbirliği (iştirak) halinde mülkiyeti oluşturan anlaşmada ortaklık adına hareket etme yetisinin kime ait olacağı belirtilmemişse, ortaklığın tasfiyesini isteme hakkı dışındaki tüm işlemlerde ortakların (iştirakçilerin) oybirliği ile karar almaları ve birlikte hareet etmeleri zorunluluğu vardır.

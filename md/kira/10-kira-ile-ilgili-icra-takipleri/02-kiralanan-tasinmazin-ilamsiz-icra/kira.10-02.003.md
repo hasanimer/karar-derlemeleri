@@ -173,7 +173,7 @@ Kiralayan ... tarafından kiracı ... aleyhine kira bedelinin ödenmemesi nedeni
 
 ## Yargıtay 8. HD 2018/11108 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/420594700)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/420594700) ⚠ Bedesten künyesindeki karar tarihi (10.04.2018) metindeki hüküm tarihiyle (27.03.2018) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 İİK.nun 269/2 maddesinde ''borçlu itirazında kira akdini ve varsa buna ait sözleşmedeki imzasını açık ve kesin olarak reddetmezse akdi kabul etmiş sayılır,'' İİK.nun 269/b maddesinde de “Borçlu itirazında kira akdini ve varsa mukavelenamede kendisine izafe olunan imzayı reddettiği takdirde alacaklı; noterlikçe re’sen tanzim veya imzası tastik edilmiş bir mukavelenameye istinat ediyorsa merciden itirazın kaldırılmasını ve ihtar müddeti içinde paranın ödenmemesi sebebiyle kiralananın tahliyesini istiyebilir.” düzenlemesi bulunmaktadır.
 

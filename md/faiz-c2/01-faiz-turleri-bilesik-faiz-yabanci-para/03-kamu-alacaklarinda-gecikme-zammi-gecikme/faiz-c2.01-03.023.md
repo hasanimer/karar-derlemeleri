@@ -60,7 +60,7 @@ SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 3. HD 2022/1737 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/748214600)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/748214600) ⚠ Bedesten künyesindeki karar tarihi (02.03.2022) metindeki hüküm tarihiyle (17.02.2022) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 İlk derece mahkemesince; davanın kabulü ile, 84.576,63 TL alacağın dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine, karar verilmiş; karara karşı davacı vekili istinaf yoluna başvurmuştur.
 

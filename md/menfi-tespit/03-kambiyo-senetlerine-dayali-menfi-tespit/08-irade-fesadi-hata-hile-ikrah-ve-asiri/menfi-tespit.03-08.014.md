@@ -114,7 +114,7 @@ Hukuk Dairesinin 2021/4218 esas 2023/334 karar sayılı ilamları)
 
 ## Samsun BAM 3. HD 2024/222 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1038601800)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1038601800) ⚠ Bedesten künyesindeki karar tarihi (07.02.2024) metindeki hüküm tarihiyle (09.02.2024) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalı vekilinin cevap dilekçesinde özetle; müvekkili davalı tarafından Samsun İcra Dairesi'nin .... Esas sayılı takip dosyasından aleyhine icra takibine girişilen ....'in, resmi olarak boşanmış olmasına rağmen davacı ile birlikte yaşamaya devam ettiğinin öğrenilmesi üzerine, takibin kesinleşmesinden çok sonra 01.11.2021 tarihinde, davacının adresine hacze gidildiğini ve davacının haciz esnasında borcu ödeme taahhüdünde bulunarak takip dosyalarına dayanak senetleri imzaladığını, senet bedelleri toplamının haciz tarihi itibariyle geçerli borç tutarının altında olduğunu, ....
 

@@ -69,7 +69,7 @@ Mahkemece taraflar eşit kusurlu kabul edilerek boşanmalarına karar verilmiş 
 
 ## Yargıtay 2. HD 2019/2414 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/499028300)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/499028300) ⚠ Bedesten künyesindeki karar tarihi (07.03.2019) metindeki hüküm tarihiyle (14.02.2019) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 İlk derece mahkemesi kararında, davacı-karşı davalı erkeğin eşine şiddet uyguladığı, erkeğin annesinin kadına hakaret ettiği ve 45 gün süren fiili birliktelik sırasında erkeğin ailesinin sürekli tarafların evinde kaldığı; buna karşılık davalı-karşı davacı kadının da davacıyı kendi ailesinin yakınında bir eve yerleştirmeye çalıştığı, bu nedenle taraflar arasında huzursuzluk çıktığı, kadının annesinin eşlerin evliliğine karıştığı ve en son ayrılık sebebinin de kadının annesi olduğu tespitlerine yer verilerek davacı-karşı davalı erkek daha ağır kusurlu görülmüştür. Hüküm sadece davacı-karşı davalı erkek tarafından istinaf edildiğinden, ilk derece mahkemesince kadına yüklenen kusurlar erkek yönünden usuli kazanılmış hak teşkil etmiştir. O halde, davacı-karşı davalı erkek boşanma davası açmakta haklıdır. Bu nedenle, erkeğin boşanma davasının kabulüne karar verilecek yerde, kadının kusurunun olmadığının belirtilerek davanın reddedilmesi yerinde görülmemiş ve bozmayı gerektirmiştir.
 

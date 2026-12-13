@@ -97,7 +97,7 @@ SONUÇ: Yukarıda (1-a) numaralı bentte açıklanan nedenlerle, birleşen 2010/
 
 ## Yargıtay 23. HD 2014/4587 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/115444000)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/115444000) ⚠ Bedesten künyesindeki karar tarihi (16.06.2014) metindeki hüküm tarihiyle (06.06.2014) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili, taraflar arasındaki arsa payı karşılığı inşaat sözleşmesi gereğince, inşaatın seviyesi itibariyle davacı yüklenicinin hakettiği bağımsız bölümlerin devredilmediğini, davalılardan kaynaklanan nedenlerle gecikme olduğunu ileri sürerek, dava konusu bağımsız bölümlerin tapu kayıtlarının iptali ile davacı adına tescilini, inşaatın tamamlanması için ek süre verilmesini ve maddi tazminatın tahsilini; karşı davada, arsa sahipleri vekili, inşaatın süresinde teslim edilmediğini ileri sürerek, nama ifaya izin, gecikme tazminatı ve değer düşüklüğü nedeniyle maddi tazminatın tahsilini talep ve dava etmişlerdir.Birleşen davada, davacı vekili, yüklenici şirketten bağımsız bölüm satın aldığını belirterek, tapu iptal ve tescil istemiştir.
 
@@ -188,7 +188,7 @@ SONUÇ: Yukarıda 1. bentte yazılı nedenlerle tarafların sair temyiz itirazla
 
 ## Yargıtay 15. HD 2011/7495 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/489753100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/489753100) ⚠ Bedesten künyesindeki karar tarihi (14.12.2011) metindeki hüküm tarihiyle (16.12.2011) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Yüklenici edimini sözleşmeye uygun biçimde ifa ettiğini kanıtlayamadığına göre davacıların BK’nın 106. maddesi uyarınca ifa yerine geçen müspet zararlarını istemekte haklı oldukları kabul edilmelidir. Mahkemenin bu yönde kısmi kabul kararı yerinde ise de ıslahla artırılan miktar için zamanaşımından bahisle istemin reddine karar verilmesi isabetsizdir. Zira BK’nın 126/4. maddesi uyarınca, bazı durumlar ayrık olmak üzere, eser sözleşmesinden kaynaklanan bütün davalar beş yıllık zamanaşımı süresine tabidir (Hukuk Genel Kurulu’nun 17.10.1962 gün ve 14/35, 06.01.1968 gün ve 1728-6, 15.H.D 10.03.2008 gün ve 2007/7205 …
 

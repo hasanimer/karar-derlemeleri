@@ -28,7 +28,7 @@ Türk Medeni Kanununun 426/2. maddesine göre, bir işte yasal temsilcinin menfa
 
 ## Yargıtay 2. HD 2013/3994 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/83019000)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/83019000) ⚠ Bedesten künyesindeki karar tarihi (19.02.2013) metindeki hüküm tarihiyle (18.02.2013) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Olayları açıklamak taraflara hukuki nitelendirme hakime aittir (HMK. md.26). Mirasbırakanın ölüm tarihi itibarıyla mirasın gerçek reddi davası için kanunda öngörülen 3 aylık dava açma süresinin geçmiş olması ve dava dilekçesinde yer alan açıklamalardan davanın Türk Medeni Kanununun 605/2. maddesi uyarınca açıldığı anlaşılmaktadır. Mirasın hükmen reddine dair davalar mirasbırakanın alacaklıları hasım gösterilerek açılır. Bu davalarda yetkili mahkemeler davalının dava tarihinde yerleşim yeri mahkemesi, görevli mahkemeler ise dava tarihi itibarıyla dava konusu alacağın değerine göre sulh ya da asliye hukuk mahkemesidir. Mahkemece öncelikle davacılara mirasbırakanın alacaklılarını ve alacak miktarlarını belirtmeleri için süre verilerek görevli mahkemenin belirlenmesi, alacak miktarına göre mahkemenin görevli olması halinde yetki hususunda değerlendirme yapılması, alacak miktarına göre görevli bulunulmadığının tespiti halinde ise görevsizlik kararı verilmesi gerekirken yazılı şekilde hüküm tesisi bozmayı gerektirmiştir.
 

@@ -321,8 +321,6 @@ SONUÇ :Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukar�
 
 ## Yargıtay 19. HD 2014/5351 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107198400)
-
 Davacı vekili, müvekkili banka bünyesinde devren birleştirilen Toprank Bank AŞ ile davalı arasında genel kredi sözleşmesi akdedildiğini, davalının sözleşmeden kaynaklı edimlerini yerine getirmediğini, bunun üzerine hesabın kat edilerek borçlulara noter kanalıyla ihtarname keşide edildiğini, teminat mektupları komisyon alacağının tahsili ve teminat mektuplarının bir hesaba depo edilmesi için borçlular aleyhine başlatılan icra takibinin davalının itirazı sonucu durduğunu ileri sürerek itirazın iptali ile takibin devamına ve icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
 …

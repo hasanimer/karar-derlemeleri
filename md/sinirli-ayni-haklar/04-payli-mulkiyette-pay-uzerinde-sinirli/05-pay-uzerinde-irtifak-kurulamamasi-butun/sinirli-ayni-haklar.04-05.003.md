@@ -303,7 +303,7 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 5. HD 2015/13143 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/146698900)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/146698900) ⚠ Bedesten künyesindeki karar tarihi (09.06.2015) metindeki hüküm tarihiyle (22.01.2015) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Mahkemece uyulan bozma kararı gereğince inceleme ve işlem yapılarak hüküm kurulmuş; karar, davacı idare vekilince temyiz edilmiştir.
 

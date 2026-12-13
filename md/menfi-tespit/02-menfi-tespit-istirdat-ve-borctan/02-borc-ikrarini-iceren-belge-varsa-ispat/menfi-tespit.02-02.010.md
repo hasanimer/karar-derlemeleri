@@ -70,7 +70,7 @@ Davalı vekili cevap dilekçesinde özetle; müvekkilinin davacı şirketten ala
 
 ## Samsun BAM 3. HD 2026/556 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201069000)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201069000) ⚠ Bedesten künyesindeki karar tarihi (18.03.2026) metindeki hüküm tarihiyle (24.03.2026) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekilinin dava dilekçesinde özetle; Samsun İcra Dairesi'nin .... esas sayılı dosyasında üzerinden başlatılan icra takip dosyasına ait ödeme emrinin müvekkili tarafından 18/08//2023 tarihinde tebliğ alındığını, başlatılan icra takibine itiraz edildiğini ve müvekkiline ait olduğu iddia edilen imzaya Samsun 1.
 

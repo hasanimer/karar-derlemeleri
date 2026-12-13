@@ -156,7 +156,7 @@ SONUÇ: 1. bentte açıklanan nedenlerle temyiz edilen hükmün temyiz eden dava
 
 ## Yargıtay 15. HD 2009/3616 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/854761600)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/854761600) ⚠ Bedesten künyesindeki karar tarihi (29.05.2009) metindeki hüküm tarihiyle (15.06.2009) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı-k.davalı ... ile davalı-k.davacı ... arasındaki davadan dolayı Ankara 13. Asliye Hukuk Hakimliğince verilen 19.09.2007 gün ve 2006/475-2007/368 sayılı hükmü bozan Dairemizin 24.11.2008 gün ve 2007/7442-2008/6969 sayılı ilamı aleyhinde davalı-k.davacı ... vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
 

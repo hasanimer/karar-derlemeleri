@@ -128,7 +128,7 @@ Alacaklı vekilinin temyiz itirazlarının kısmen kabulü ile mahkeme kararın�
 
 ## Yargıtay 8. HD 2012/11445 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/641030100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/641030100) ⚠ Bedesten künyesindeki karar tarihi (30.11.2012) metindeki hüküm tarihiyle (16.11.2012) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Somut olayda, icra mahkemesince taraflara uygulanmasını talep ettikleri faiz oranları ile ilgili bankaları bildirmesi imkanı sağlanmadan, Merkez Bankasınca bankaların mevduat faizine uygulamış oldukları en yüksek mevduat faizleri kapsamında hesaplama yapan bilirkişi incelemesine göre sonuca gidilmesi isabetsizdir.
 

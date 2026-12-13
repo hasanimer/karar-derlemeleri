@@ -29,7 +29,7 @@ Davada dayanılan ve hükme esas alınan 12.10.1998 başlangıç tarihli 15 yıl
 
 ## Yargıtay 6. HD 2015/3287 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/146968400)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/146968400) ⚠ Bedesten künyesindeki karar tarihi (02.04.2015) metindeki hüküm tarihiyle (16.04.2015) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 2886 Sayılı Devlet İhale Kanunu'nun 5737 Sayılı Kanunun 79/c maddesi ile değişik “Ecrimisil ve Tahliye” başlıklı 75.maddesinin 3. ve 4.fıkrasında; “kira sözleşmesinin bitim tarihinden itibaren işgalin devam etmesi halinde, sözleşmede hüküm var ise ona göre hareket edilir. Aksi halde ecrimisil alınır. İşgal edilen taşınmaz mal, idarenin talebi üzerine bulunduğu yer mülkiye amirince en geç onbeş gün içinde tahliye ettirilerek, idareye teslim edilir.” hükmü bulunmaktadır. Bu madde önceleri sadece Hazine tarafından bu kanun hükümlerine göre kiraya verilen taşınmazlar hakkında uygulanırken, 13.07.2005 tarihinde yürürlüğe giren 5393 Sayılı Belediye Kanun'unun 15/p-3 maddesi hükmüyle Belediyeye, 5538 Sayılı Kanun'un 26/b maddesi uyarınca İl Özel İdarelerine ve son olarak 5737 Sayılı Kanunun 79/c maddesi uyarınca Vakıflar Genel Müdürlüğüne ait taşınmazlar hakkında da uygulanması öngörülmüştür. Bu madde ile adı geçen kurumlara tahliye konusunda bir ayrıcalık tanınmıştır. Yasal süre bitiminden itibaren ecrimisil alınacağı hüküm altına
 

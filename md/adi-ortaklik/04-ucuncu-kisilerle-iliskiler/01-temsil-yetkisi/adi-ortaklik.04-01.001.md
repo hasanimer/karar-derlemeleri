@@ -77,7 +77,7 @@ Noterliğinin 16826 yevmiye no.su ile imza altına alınmış olan Kat Karşıl�
 
 ## Yargıtay 3. HD 2023/910 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/911966600)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/911966600) ⚠ Bedesten künyesindeki karar tarihi (03.04.2023) metindeki hüküm tarihiyle (13.03.2023) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 3\. 6098 sayılı Kanun'un 147 nci maddesine göre; "Bir ortaklıkta, ortaklık sözleşmesinden doğan ve ortakların birbirleri veya kendileri ile ortaklık arasındaki; bir ortaklığın müdürleri, temsilcileri, denetçileri ile ortaklık veya ortaklar arasındaki alacaklar.", beş yıllık zamanaşımına tabidir.
 

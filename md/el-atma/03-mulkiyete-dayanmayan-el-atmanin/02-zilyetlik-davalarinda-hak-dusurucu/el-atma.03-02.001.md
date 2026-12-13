@@ -21,7 +21,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2010/544 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76984100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76984100) ⚠ Bedesten künyesindeki karar tarihi (20.10.2010) metindeki hüküm tarihiyle (27.10.2010) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
 

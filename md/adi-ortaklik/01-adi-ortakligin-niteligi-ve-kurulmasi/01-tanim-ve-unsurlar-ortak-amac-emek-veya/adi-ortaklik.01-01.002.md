@@ -58,7 +58,7 @@ Adi ortaklık sözleşmesi, iki yada daha fazla kişinin emeklerini ve malların
 
 ## Yargıtay 11. HD 2015/12063 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/185326500)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/185326500) ⚠ Bedesten künyesindeki karar tarihi (16.11.2015) metindeki hüküm tarihiyle (19.11.2015) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Dava, adi ortaklığa konulan sermayenin diğer ortaktan tahsili istemine ilişkin olup, mahkemece ortaklığın son bulduğu gerekçesiyle davacının sermaye olarak koyduğu paranın tamamının tahsiline karar verilmiştir.
 
@@ -191,7 +191,7 @@ BK. 520.maddesine göre adi ortaklığın tüzel kişiliği yoktur. Adi ortaklı
 
 ## Yargıtay 13. HD 2011/20918 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/759202400)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/759202400) ⚠ Bedesten künyesindeki karar tarihi (28.12.2011) metindeki hüküm tarihiyle (26.12.2011) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Taraflar arasında 12.08.2003 tarihli protokol ile adi ortaklık kurulduğu anlaşıldığı gibi,2.maddesi ile de... Mağazası'ndaki davacı ...'a ait tüm ticari malların karşılıklı anlaşılan fiyatlardan ...'e devredildiği belirtilmiştir. Kaldı ki adi ortaklık sözleşmesi gereğince davalının ödemeler yaptığı da dosya kapsamından anlaşılmaktadır.
 

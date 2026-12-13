@@ -338,7 +338,7 @@ S O N U Ç : Davalı vekilinin temyiz itirazlarının reddi ile, direnme kararı
 
 ## Yargıtay HGK 2007/620 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76631300)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76631300) ⚠ Bedesten künyesindeki karar tarihi (26.09.2007) metindeki hüküm tarihiyle (29.09.2007) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Mahkemece, davaların kısmen kabulüne karar verilmiştir.
 

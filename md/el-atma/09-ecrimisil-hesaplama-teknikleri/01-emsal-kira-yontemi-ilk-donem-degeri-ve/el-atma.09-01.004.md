@@ -152,7 +152,7 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulüne, usul 
 
 ## Yargıtay 8. HD 2021/57 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/636986000)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/636986000) ⚠ Bedesten künyesindeki karar tarihi (11.01.2021) metindeki hüküm tarihiyle (12.01.2021) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalı vekili, dava konusu taşınmazın belediye tarafından kullanılmadığını ve şartların varlığı halinde de eski hale getirme bedelinin talep edilemeyeceğini beyan ederek, davanın reddini savunmuştur.
 

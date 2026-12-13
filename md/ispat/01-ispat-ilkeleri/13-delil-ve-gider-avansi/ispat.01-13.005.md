@@ -180,7 +180,7 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 3. HD 2019/1686 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/488494900)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/488494900) ⚠ Bedesten künyesindeki karar tarihi (28.02.2019) metindeki hüküm tarihiyle (21.02.2019) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı; davalı kiracının taşınmazı hasarlı olarak tahliye ettiğini, 2014 yılı Mart, Nisan ayları kira bedelini ödemediğini, erken tahliye nedeniyle dönem sonuna kadar kira gelirinden yoksun kaldığını ileri sürerek fazlaya dair haklarını saklı tutarak 6.601 TL nin davalıdan tahsiline karar verilmesini istemiştir.
 

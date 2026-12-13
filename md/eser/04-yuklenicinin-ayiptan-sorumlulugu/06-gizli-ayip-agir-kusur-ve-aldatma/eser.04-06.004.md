@@ -22,7 +22,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 14. HD 2011/9780 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/768850800)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/768850800) ⚠ Bedesten künyesindeki karar tarihi (25.07.2011) metindeki hüküm tarihiyle (05.07.2011) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Dava, eser bedelinin tahsili için girişilen icra takibine itirazın iptali, takibin devamı, inkar tazminatı tahsili istemlerine ilişkindir.
 

@@ -182,7 +182,7 @@ Muris ...’ın terekesi TMK.nun 701 ve 702.maddeleri gereğince elbirliği mül
 
 ## Yargıtay 1. HD 2011/1258 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/78806400)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/78806400) ⚠ Bedesten künyesindeki karar tarihi (11.02.2011) metindeki hüküm tarihiyle (10.02.2011) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Dava, ehliyetsizlik hukuksal nedenine dayalı tapu iptali ve tescil isteğine ilişkindir.
 

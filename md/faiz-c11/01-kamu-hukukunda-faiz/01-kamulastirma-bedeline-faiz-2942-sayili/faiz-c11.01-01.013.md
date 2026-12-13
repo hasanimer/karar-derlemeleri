@@ -21,8 +21,6 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 5. HD 2016/4924 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/168141200)
-
 Mahkemece tavzih isteminin reddine karar verilmiş;hüküm, tavzih isteyen davalı vekilince temyiz edilmiştir.
 
 Somut olayımızda dava 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10.maddesine dayanan kamulaştırma bedelinin tespiti ve tescili davası olup, 2942 sayılı Kamulaştırma Kanununun 30.maddesine 6459 sayılı Yasanın 6.maddesi ile eklenen hüküm uyarınca kamulaştırma bedelinin tespiti için açılan dava dört ay içinde sonuçlandırılamadığından, tespit edilen bedele bu sürenin bitiminden itibaren davalı lehine kanuni faize karar verilmesi gerekirken hatalı olarak faizin davalıdan alınıp davacıya verilmesine şeklinde hüküm kurulduğu anlaşılmaktadır.

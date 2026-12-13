@@ -22,7 +22,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 17. HD 2007/1883 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/15998800)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/15998800) ⚠ Bedesten künyesindeki karar tarihi (21.05.2007) metindeki hüküm tarihiyle (31.05.2007) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı Y... K... Bankası vekili, davalılar İsmail, Cüneyt ve Şafak hakkında İzmir Ondördüncü İcra Müdürlüğü'nün 2003/885 sayılı takip dosyasıyla 9.976.436 USD alacaklı olduklarını, takibin kesinleştiğini, alacaklarını teminen aldıkları ihtiyati haciz kararının icra dosyasında uygulandığını, borçlu şirketin borcu karşılamaya yeterli malvarlığının bulunamadığını, icra dosyasındaki haciz tutanaklarının İİK'nın 105. maddesi uyarınca geçici aciz belgesi niteliğinde olduğunu, bu arada davalılar İsmail, Cüneyt ve Şafak ile dava dışı Ayla'nın iştiraken malik bulundukları sekiz adet taşınmazı davalılar A...
 

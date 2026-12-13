@@ -253,7 +253,7 @@ SONUÇ : Alacaklının karar düzeltme isteminin kabulü ile Dairemizin 02/04/20
 
 ## Yargıtay 12. HD 2013/23361 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/52317500)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/52317500) ⚠ Bedesten künyesindeki karar tarihi (20.06.2013) metindeki hüküm tarihiyle (21.06.2013) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Somut olayda; alacaklı tarafından 26.03.2012 tarihinde başlatılan takipte, borçlu tarafından ödeme emrinin 27.03.2012 tarihinde tebliği üzerine yasal 7 günlük süresinde 03.04.2012 tarihinde icra takibine itiraz edildiği, alacaklının Gaziantep 5. Asliye Ticaret Mahkemesi’nin 2012/115 D. İş Sayılı 10.08.2012 tarihli ihtiyati haciz kararı ile borçlunun maaşına haciz koydurduğu, itiraz dilekçesinin alacaklı vekiline 21.09.2012 tarihinde tebliğ edildiği görülmektedir. Mahkemece, takibin ihtiyati haciz kararına dayanılarak başlatılmadığı, sonradan ihtiyati haciz kararı alınıp uygulandığı, bu durumda İİK'nun 264/2. maddesinin uygulanmasının mümkün olmadığı gerekçesi ile şikayetin reddine karar verildiği anlaşılmıştır.
 

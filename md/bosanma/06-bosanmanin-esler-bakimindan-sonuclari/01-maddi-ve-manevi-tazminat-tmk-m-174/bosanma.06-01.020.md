@@ -264,7 +264,7 @@ Türk Medeni Kanununun 174/2. maddesi, boşanmaya sebebiyet vermiş olan olaylar
 
 ## Yargıtay 2. HD 2017/10942 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/380147200)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/380147200) ⚠ Bedesten künyesindeki karar tarihi (11.10.2017) metindeki hüküm tarihiyle (04.10.2017) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Yukarıda 1. bentte belirtildiği üzere boşanmaya sebebiyet veren olaylarda tarafların kusuru ispat olunamamıştır. Kadın yararına Türk Medeni Kanununun 174/1-2 maddesi koşulları oluşmamıştır. Bu husus gözetilmeden davalı erkeğin kusurlu olduğunun kabulü ve bu hatalı kusur belirlemesine bağlı olarak davacı kadın yararına maddi- manevi tazminata hükmedilmesi doğru olmamıştır.
 

@@ -127,7 +127,7 @@ Miras bırakan ... ... ...'ın 21.03.2008 tarihinde evli ve çocuksuz olarak öl
 
 ## Yargıtay 17. HD 2011/7615 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/791241100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/791241100) ⚠ Bedesten künyesindeki karar tarihi (15.07.2011) metindeki hüküm tarihiyle (14.07.2011) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Dava, davacının vefat eden eşine ait taşınmazın aile konutu olduğunun tesbiti, tapuya şerh verilmesi, taşınmazın miras hakkına mahsuben adına tescili, olmazsa oturma hakkı tanınması istemine ilişkindir.
 

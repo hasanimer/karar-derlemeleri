@@ -193,7 +193,7 @@ SONUÇ:Yukarıda 1. bentte açıklanan nedenlerle davalıların sair temyiz itir
 
 ## Yargıtay 15. HD 2010/7170 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/778284500)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/778284500) ⚠ Bedesten künyesindeki karar tarihi (22.12.2010) metindeki hüküm tarihiyle (21.12.2010) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Bu durumda davalılar Nazire ve İzzet'in fesih davası ile ilgili yargılama gideri ve vekâlet ücretinden sorumlu tutulmamaları gerekirken tam dava değeri üzerinden sorumlulukları cihetine gidilmesi doğru olmamıştır. Şu halde adı geçen davalıların sadece adlarına tapuda kayıtlı olupta iptâline karar verilen arsa paylarının değeri üzerinden vekâlet ücreti ve bu değerin taşınmazın bütününe olan oranı üzerinden diğer yargılama giderlerinden sorumlu tutulmaları zorunlu bulunmaktadır.
 

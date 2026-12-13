@@ -106,7 +106,7 @@ S O N U Ç : Hükmün 1 numaralı bendinde yer alan “24/04/2013 ödeme tarihin
 
 ## Yargıtay 3. HD 2015/12536 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/141284100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/141284100) ⚠ Bedesten künyesindeki karar tarihi (08.07.2015) metindeki hüküm tarihiyle (02.07.2015) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili dilekçesinde; fazlaya ilişkin hakları saklı kalmak kaydıyla 17.956,30 TL, muhtelif aboneliklere ilişkin su bedelinden kaynaklanan asıl alacak, 11.943,25 TL gecikme cezası, 2.149,81 TL KDV olmak üzere toplam 32.049,36 TL asıl alacaklarının 12.08.2008 tarihinden ödeme tarihine kadar geçecek süre için her ay yürürlükteki 6183 sayılı kanunun 51. Maddesinde belirtilen gecikme cezası ve bu cezaya işletilecek KDV ile birlikte tahsilini, sadece ceza ve KDV kalemlerine ise yasal faiz yürütülerek davalıdan tahsilini istemiştir.
 

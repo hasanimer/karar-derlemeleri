@@ -241,7 +241,7 @@ SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 14. HD 2012/2412 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/667597400)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/667597400) ⚠ Bedesten künyesindeki karar tarihi (22.02.2012) metindeki hüküm tarihiyle (21.02.2012) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Dava, mecra irtifakı kurulması istemine ilişkindir.
 
@@ -277,7 +277,7 @@ SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 14. HD 2011/5606 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/761488200)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/761488200) ⚠ Bedesten künyesindeki karar tarihi (12.04.2011) metindeki hüküm tarihiyle (26.04.2011) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı, 2 parsel sayılı taşınmazda bulunan apartmanın yöneticisi ve aynı zamanda bağımsız bölüm maliki olduğunu, 1985 yılında davalılara ait 17 parsel sayılı taşınmaz yararına, 2 parsel sayılı taşınmazın bahçe seviyesinin bir metre altından pis su (kanalizasyon) geçirilmesi için mecra irtifakı tesis edildiğini, davalıların ayrı bir hattan pis su (kanalizasyon) hattını geçirmeleri gerektiği halde 2 parsel sayılı taşınmazın hattına bağlantı yaptıklarını, bunun da hattın tıkanmasına neden olduğunu ileri sürerek, davalılara ait taşınmazın pis su (kanalizasyon) hattının 2 parsel sayılı taşınmazın pis su hattından ayrılmak suretiyle elatmanın önlenmesini istemiştir.
 

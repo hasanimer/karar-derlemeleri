@@ -49,7 +49,7 @@ TBK 347 maddesi uyarınca davacı tahliye davasını ya sürenin sonunda ya da b
 
 ## Yargıtay 3. HD 2025/6197 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207220600)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207220600) ⚠ Bedesten künyesindeki karar tarihi (17.12.2025) metindeki hüküm tarihiyle (24.12.2025) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Yapılan bu açıklamalar ışığında somut olay incelendiğinde, taraflar arasındaki kira sözleşmesinin 11.04.2012 başlangıç tarihli ve on yıl süreli olduğu gözetildiğinde **davanın erken açıldığı** anlaşılmakla…
 

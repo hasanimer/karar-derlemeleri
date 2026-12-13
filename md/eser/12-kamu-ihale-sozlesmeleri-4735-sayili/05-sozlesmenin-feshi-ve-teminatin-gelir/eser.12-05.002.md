@@ -143,7 +143,7 @@ SONUÇ: Yukarıda 1.bentte açıklanan nedenlerle davacının diğer karar düze
 
 ## Yargıtay 15. HD 2014/7435 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/105929900)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/105929900) ⚠ Bedesten künyesindeki karar tarihi (22.12.2014) metindeki hüküm tarihiyle (24.12.2014) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Taraflar arasında düzenlenen 13.09.2006 tarihli sözleşmede 7666 öğrenciye verilecek öğle yemeği işinin ekli teknik şartname ve ihale dökümanına uygun olarak teslimi kararlaştırılmıştır. Sözleşmenin 27. maddesinde idarenin sözleşmeyi feshetme usulü düzenlenmiş, sözleşmenin uygulanması sırasında yüklenicinin 4735 sayılı Kanun'un 25. maddesinde belirtilen yasak fiil ve davranışlarda bulunduğunu tespit edilmesi halinde idarenin ayrıca protesto çekmeye gerek kalmaksızın, kesin teminatının gelir kaydedileceği, sözleşmesi feshedilerek genel hükümlere göre tasfiye yapılacağı belirtilmiştir. 4735 sayılı Kamu İhale Sözleşmeleri Kanunu'nun 25/c maddesine göre, sözleşme konusu işin yapılması veya teslimi sırasında hileli malzeme, araç ve usuller kullanmak, fen ve sanat kurallarına aykırı, eksik, hatalı veya kusurlu imalât yapmak yasak fiil ve davranışları oluşturmaktadır.
 Davalı iş sahibi davacıya gönderdiği ihtarda, Tarım İl Müdürlüğü elemanlarınca yapılan kontrol sırasında, asgari hijyenik koşulların mevcut olmadığı bir ortamda üretim yapıldığı ve üretim yerinde miadı geçmiş, menşei belli olmayan gıda maddelerinin bulunduğunun tespit edildiği, bu nedenle 30 gün süreyle üretimi durdurma cezası verilmesi, ayrıca hamburger yerine salamlı sandviç verilmesi nedeniyle de 4735 sayılı yasanın 25/c bendi uyarınca ve sözleşmenin 27. ve 32. maddeleri gereğince feshedildiği davacıya bildirilmiştir. Mahkemece üç ayrı bilirkişi incelemesi yaptırılmış, alınan raporlardan idarenin fesih gerekçesinin sözleşmeye uygun bulunmadığı, idari şartnamenin 52. maddesi uyarınca cezai müeyyide uygulanması gerektiği, fesih nedenlerinin sözleşmeye aykırı olduğu kabul edilmiştir. Oysa 52. madde de, işin ifasına yönelik ceza ve kesintiler düzenlenmiştir. Davacı ve karşı davalı yüklenicinin iş yerinin hijyenik koşullara uymaması, menşei belli olmayan ve süresi geçmiş malzeme kullanması, 7666 öğrencinin sağlığını ilgilendiren bir hususta büyük oranda güven sarsıcı olup böyle bir imalâthaneden sağlıklı yemek üretilmesi beklenemez.
@@ -155,7 +155,7 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalı-karşı davacının temyiz itir
 
 ## Yargıtay 15. HD 2014/7241 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/105901100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/105901100) ⚠ Bedesten künyesindeki karar tarihi (12.12.2014) metindeki hüküm tarihiyle (11.12.2014) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Mahkemece bilirkişi kurulu tarafından düzenlenen 27.06.2012 tarihli rapor ve 30.11.2012 tarihli ek rapor benimsenerek davalının fesihte haksız olduğu kabul edilmiş ve 791.181,85 TL bakiye imalât bedeli, 70.707,26 TL sigorta primleri ve gecikme bedeli, 72.814,33 TL gecikme cezası ve kesin teminatın güncelleme faizi, 13.126,37 TL sözleşme masrafları olmak üzere toplam 986.916,06 TL alacağın davalıdan tahsiline karar verilmiştir.
 

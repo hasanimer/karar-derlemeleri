@@ -21,7 +21,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2012/11440 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/559674800)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/559674800) ⚠ Bedesten künyesindeki karar tarihi (26.04.2012) metindeki hüküm tarihiyle (20.04.2012) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Dairemizin 19.01.2012 gün ve 2011/18239 E. - 2012/1244 K.sayılı ilamı ile “Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, sair temyiz itirazları yerinde değildir. Somut olayda; davacı yargılamada "yazılı beyanlarını tekrar ettiğini ve ayrıca vasiyetnamenin davalıların baskısı ile yapıldığını" ifade etmiştir. Davacının yazılı beyanlarını içeren 27.04.2001 tarihli dilekçesinde ise; "...vasiyetnamenin iptalini, olmazsa mahfuz hissesinin mahfuziyetine dair kararda şerh düşülmesini" içeren talep mevcuttur. Davacının bu talebi, saklı payının gözetilerek, tasarrufun tenkisi isteğine ilişkindir. Vasiyetname yasa gereğince mutlak tenkise tabidir.
 (TMK.519.md.) O halde talep, tenkis hükümlerine göre incelenerek, TMK 507/4 ve diğer maddeleri uyarınca davacının mahfuz hissesi incelenerek karar verilmesi gerekirken, yanılgılı gerekçe ile yazılı şekilde hüküm kurulması doğru görülmemiştir.” gerekçesiyle hükmün bozulmasına karar verilmiş, davalı taraf bozma ilamına karşı karar düzeltme isteğinde bulunmuştur.Dava dilekçesindeki sözlerden ve belirtilen olaylardan; davacının, davalıların manevi baskısı sonucu mirasbırakanca düzenlenen vasiyetnamenin iptalini talep ettiği anlaşılmaktadır.

@@ -32,7 +32,7 @@ SONUÇ : Borçlu vekilinin temyiz itirazlarının kabulü ile mahkeme kararını
 
 ## Yargıtay 15. HD 2008/7825 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858730700)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858730700) ⚠ Bedesten künyesindeki karar tarihi (30.12.2008) metindeki hüküm tarihiyle (31.12.2008) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Bu ihtarın davalı İdareye tebliğ tarihi dosyada bulunmamaktadır. Ancak davalı İdare davacı vekiline yazdığı 03.03.2003 tarihli yazıda ödeme yapılmayacağını beyan ettiğinden, davalı İdarenin 03.03.2003 tarihinde temerrüde düştüğünü kabul etmek gerekir. Mahkemece bu durum gözden kaçırılarak, dava tarihinden itibaren faiz uygulanmasına karar verilmesi ve reeskont faizi yerine yasal faiz uygulanmak suretiyle karar oluşturulması doğru olmamıştır. Kararın bu nedenle bozulması gerekmişse de; bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden, kararın HUMK’nın 438/VII. maddesi uyarınca düzeltilerek onanması uygun bulunmuştur.
 

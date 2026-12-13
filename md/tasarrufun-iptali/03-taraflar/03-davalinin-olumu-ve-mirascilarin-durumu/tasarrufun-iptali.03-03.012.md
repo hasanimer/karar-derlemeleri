@@ -63,7 +63,7 @@ SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile mahkeme karar�
 
 ## Yargıtay 17. HD 2017/9961 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/389618500)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/389618500) ⚠ Bedesten künyesindeki karar tarihi (01.11.2017) metindeki hüküm tarihiyle (18.10.2017) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Mahkemece yazılı gerekçe ile davanın reddine karar verilmiş ise de yapılan araştırma inceleme hüküm vermeye yeterli değildir. BK 116 maddesi(6098 sayılı yasanın 135. maddesi )hükmüne göre alacaklı ile borçlu sıfatlarının aynı kişide birleşmesiyle borç sona erer.
 

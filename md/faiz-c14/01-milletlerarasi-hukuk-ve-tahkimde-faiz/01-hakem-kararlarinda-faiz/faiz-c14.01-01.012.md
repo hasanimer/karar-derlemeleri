@@ -149,7 +149,7 @@ Değerlendirme bölümünün (2) numaralı bendinde açıklanan sebeplerle daval
 
 ## Yargıtay 4. HD 2023/4457 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108796400)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108796400) ⚠ Bedesten künyesindeki karar tarihi (27.03.2023) metindeki hüküm tarihiyle (06.03.2023) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili dava dilekçesinde, davalıya zorunlu mali sorumluluk sigortası poliçesi ile sigortalı araç sürücüsünün kusurlu hareketi ile gerçekleşen kazada davacının yaralandığını ve malul kaldığını açıklayıp fazlaya dair hakları saklı kalmak kaydı ile 200,00 TL maddi tazminatın temerrüt tarihinden faiz ile tahsiline karar verilmesini talep etmiş, talebini 310.000,00 TL olarak artırmıştır.
 

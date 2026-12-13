@@ -95,7 +95,7 @@ SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle davalılar... vekil
 
 ## Yargıtay 17. HD 2012/1274 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/786931200)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/786931200) ⚠ Bedesten künyesindeki karar tarihi (07.02.2012) metindeki hüküm tarihiyle (08.02.2012) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili, davalı borçlu ... aleyhine icra takibi yaptıklarını, borcu karşılayacak malı bulunamadığını ileri sürerek borçlunun, dava konusu taşınmazlarını davalı kardeşi ...’a onun da bir taşınmazı davalı ...’ye satışına ilişkin tasarrufların iptalini talep ve dava etmiştir.
 

@@ -271,7 +271,7 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 3. HD 2023/137 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885129400)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885129400) ⚠ Bedesten künyesindeki karar tarihi (18.01.2023) metindeki hüküm tarihiyle (17.01.2023) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı;Kuzey Ankara Kentsel Dönüşüm Projesi Kanunu ve buna bağlı yönetmelik ile belediye meclisi kararına dayanarak evini kendisine konut verilmesi karşılığında davalı belediyeye devrettiğini 1714-1715 numaralı kıymet takdir komisyonu raporunda bina, müştemilat ve ağaç bedelinin 23.550,00 TL olarak belirlendiğini, davalının bu bedelin tamamını ödemesi gerekirken sadece enkaz bedeli ödediğini ileri sürerek fazlası saklı kalmak üzere 20.065,50 TL'nin tahsilini istemiş, ıslah dilekçesi ile talebini 13.230,00 TL'ye indirmiştir.
 

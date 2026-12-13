@@ -175,7 +175,7 @@ hakkındaki takip sonuçsuz kalmadan davalı kiracı ile birlikte kefil hakkınd
 
 ## Yargıtay 8. HD 2019/1802 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/490297200)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/490297200) ⚠ Bedesten künyesindeki karar tarihi (21.02.2019) metindeki hüküm tarihiyle (14.02.2019) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Takibe konu edilen ve hükme esas alınan 06.12.2011 başlangıç 06.12.2016 bitiş tarihli kira sözleşmesi konusunda uyuşmazlık bulunmamaktadır. Sözleşme ile aylık kira parasının 1.200.00 TL olduğu ve her ayın l’i ila 5'i arasında peşin olarak ödeneceği kararlaştırılmıştır. Davalı kefil ... sözleşmeyi müteselsil kefil sıfatıyla imzalamıştır. Davacı tarafından 28.04.2017 tarihinde davalı kefil ... ile birlikte davalı kiracı hakkında başlatılan icra takibinde toplam 58.961,54 TL kira ve işlemiş faiz alacağının tahsilinin istediği görülmüştür. Kira sözleşmesinin akdedildiği ve takibe konu edilen kira dönemi itibariyle yürürlükte bulunan 818 sayılı BK.nun 484. maddesi hükmüne göre kefaletin geçerli olabilmesi için kefalet süresinin ve kefilin sorumlu olacağı miktarın sözleşmede gösterilmesi gerekir. Kefalet süresinin ve kefilin sorumlu olacağı azami tutarın gösterilmemesi halinde kefalet ancak kira sözleşmesinde kararlaştırılan kira süresi için geçerlidir.
 

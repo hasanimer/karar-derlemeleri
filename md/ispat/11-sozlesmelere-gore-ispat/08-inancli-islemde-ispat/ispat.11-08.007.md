@@ -22,7 +22,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 14. HD 2010/4251 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/769004400)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/769004400) ⚠ Bedesten künyesindeki karar tarihi (13.04.2010) metindeki hüküm tarihiyle (03.04.2010) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı, 3367 sayılı Kanun gereğince köy tüzel kişiliği tarafından satışa çıkartılan 104 ada 2 parsel numaralı taşınmazın bedelini kendisinin ödediğini, yasal engeller nedeniyle tapunun babası adına düzenlendiğini, devir yasağı sona ermeden babasının öldüğünü belirterek tapu kaydının iptali ile adına tescil ve taşınmaz üzerindeki muhdesatın kendisine ait olduğunun tespiti isteğinde bulunmuştur.
 

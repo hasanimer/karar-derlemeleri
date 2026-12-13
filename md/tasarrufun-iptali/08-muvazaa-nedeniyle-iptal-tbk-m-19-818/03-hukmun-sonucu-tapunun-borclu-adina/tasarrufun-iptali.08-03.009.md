@@ -165,7 +165,7 @@ Bu durumda,katkı payı alacağı davasına ilişkin davanın Bursa 1.Aile Mahke
 
 ## Yargıtay 17. HD 2012/10334 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/791050800)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/791050800) ⚠ Bedesten künyesindeki karar tarihi (01.10.2012) metindeki hüküm tarihiyle (02.10.2012) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili, davalı borçlu ...'ın alacaklılarından mal kaçırmak amacıyla adına kayıtlı taşınmazın 1/4 hissesini 3/5/2007 tarihinde kardeşi davalı ...'a sattığını belirterek tapunun iptaliyle borçlu adına tesciline karar verilmesini dava ve talep etmiştir.
 

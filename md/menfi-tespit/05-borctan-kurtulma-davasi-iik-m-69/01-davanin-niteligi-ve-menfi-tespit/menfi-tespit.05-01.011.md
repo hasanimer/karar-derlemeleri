@@ -83,7 +83,7 @@ Davacının, davalı şirketin sözleşmede belirttiği adrese fatura düzenledi
 
 ## İstanbul BAM 14. HD 2018/83 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/393703700)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/393703700) ⚠ Bedesten künyesindeki karar tarihi (26.01.2018) metindeki hüküm tarihiyle (25.01.2018) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalılar vekili cevap dilekçesi ile, davacı ile müvekkilleri arasında müvekkillerinin sahip olduğu ...AŞ.deki hisselerinin tamamını toplam 14.500.000 USD karşılığında davacıya devri konusunda 26/04/2013 tarihinde sözleşme imzalandığını, sözleşmede belirlenen 5.000.000,00 USD peşinatın davacı şirket tarafından 2012 yılı Genel Kurulunun yapılmasını müteakip engeç 75 gün içinde ödeneceğini, hisse devrinin de peşinatın ödendiği tarihte gerçekleştirileceği, sözleşmede, yapılacak 2012 yılı Genel Kurul Toplantısında yönetim kuruluna ...i ve ..nin seçileceğini, bakiye borcun ödenmesi için düzenlenecek senetlere ....AŞ.nin müşterek borçlu-müteselsil kefil olacağını, bu maddenin de genel kuruldan geçirileceği hususlarının kararlaştırıldığını, müvekkili ...'nin .....AŞ.nin kurucu ve en büyük ortağı olduğunu, diğer ortakların devamlı müvekkili ....'a zorluklar çıkarması üzerine şirketteki hisselerini gerçek bedelin altında satmasına razı olduğunu, gerçek kişi ortaklar satış bedelini ancak dava dışı ...
 

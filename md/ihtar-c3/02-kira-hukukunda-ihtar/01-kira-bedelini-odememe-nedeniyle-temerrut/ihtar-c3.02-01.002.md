@@ -54,7 +54,7 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle hükmün HUMK.nun 428. m
 
 ## Yargıtay 3. HD 2017/18235 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/390078300)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/390078300) ⚠ Bedesten künyesindeki karar tarihi (26.12.2017) metindeki hüküm tarihiyle (12.12.2017) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı; davalı ile akdetmiş oldukları 07.01.2011 tarihli sözleşme ile ... ili, ... ilçesi, ... köyü yakınında bulunan ... erişim nolu maden arama ruhsatının davalı tarafından devralındığını, yapılan devir karşılığında 50.000 USD nakdi ödeme yapılması ve sözleşmenin 5. maddesine göre işletme devam ettiği sürece altı ayda bir hesaplanacak net karın % 12'sinin ödeneceği ve söz konusu net karın hesabının yapılmasını sağlamak için davacıya istediği bilgi ve belgeleri kontrol etme hakkı tanındığını, sözleşmenin 6. maddesinde de maden ruhsatını devralacak 3. kişinin davalı şirketin bu sözleşmeden doğan sorumluluğunu aynen üstleneceği ve ayrıca davalı şirketin de devralan 3. kişiyle davacıya karşı müteselsilen sorumlu olacağının belirtildiğini, her ne kadar dava konusu sözleşmeyi taraflar satış sözleşmesi olarak nitelemiş iseler de bu sözleşmenin sürekli kardan ödeme öngörmesi ve devirle ilgili kısıtlama ve kayıtlamalar getirmesi nedeniyle satış değil rödovans sözleşmesi niteliğinde olduğunu, TBKnun.19/1 maddesinde sözleşmenin yorumunda tarafların gerçek iradesine bakılacağı hükmüne yer verildiğini, sözleşme maddelerinin birlikte yorumundan tarafların ruhsatın satışı değil de ruhsatın
 kullanımının devrini amaçladıklarının anlaşıldığını, davalı şirketin sözleşmede öngörülen yükümlülüklerini yerine getirmeyerek, talep edilmesine rağmen yapılan üretim hakkında bilgi vermediğini, sevk irsaliyelerini ve satış bilgi formlarını incelettirmediklerini ve karın tespiti için mali kayıtları ibraz etmediğini, sözleşmenin 5. maddesinde öngörülen % 12'lik kar payı/rödovans ödemesinde bulunmadığını, şirketin sözleşme şartlarını ihlal ettiğini belirterek, taraflar arasında maden ruhsatının devrinin dayanağını oluşturan rödovans sözleşmesinin feshine ve dava konusu ruhsatın maden sicilindeki davalı şirket adına olan kaydının iptaline bu ruhsatın tekrar davacı adına maden sicilinde tesciline karar verilmesini istemiştir.
@@ -74,7 +74,7 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davalının sair temyiz 
 
 ## Yargıtay 3. HD 2017/16284 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/390231800)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/390231800) ⚠ Bedesten künyesindeki karar tarihi (21.11.2017) metindeki hüküm tarihiyle (14.11.2017) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı, davalının 01.06.2014 başlangıç tarihli kira sözleşmesi ile davacıya ait taşınmazda kiracı olduğunu, davalının işyerine ait kira bedellerini ödemediğini, davalının birikmiş kira borçlarının ödenmesi için kiracıya çok sayıda ihtarname çekildiğini, davalının buna rağmen kira bedellerini ödemediğini, dava tarihine kadar birikmiş 765 TL kira alacağı olduğunu belirterek, temerrüt nedeni ile davalının tahliyesini, 765 TL kira alacağı ile 267 TL ihtar giderinin tahsiline karar verilmesini istemiştir.
 

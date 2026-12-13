@@ -22,7 +22,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 16. HD 2024/1419 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1066343600)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1066343600) ⚠ Bedesten künyesindeki karar tarihi (26.09.2024) metindeki hüküm tarihiyle (25.09.2024) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 İHTİYATİ HACİZ KARARINA YAPILAN İTİRAZIN REDDİ KARARI: İstanbul 7.Asliye Ticaret Mahkemesi'nin 20/02/2024 tarih ve 2024/166 D.İş, 2024/165 Karar sayılı kararıyla; "İhtiyati hacze itiraz nedenlerinin ihtiyati haczin dayandığı sebeplere, teminata ve yetkiye olmak üzere İİK'nun 265.maddesinde sınırlı olarak düzenlendiği, itiraz edenin itiraz nedenlerinin işin esasına yönelik olduğu, menfi tespit ya da istirdat davasının konusunu teşkil edebileceği ve dava aşamasında dinlenebileceği, İİK. 265. maddesinde sayılan itiraz nedenlerinden olmadığı ihtiyati haczin şartlarının bulunduğu anlaşılmakla itirazların reddine" kararı verilmiştir.
 

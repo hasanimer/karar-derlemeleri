@@ -85,7 +85,7 @@ SONUÇ: Temyiz edilen kararın yukarıda (2/a-b) sayılı bentlerde gösterilen 
 
 ## Yargıtay 1. HD 2014/18669 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/300874500)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/300874500) ⚠ Bedesten künyesindeki karar tarihi (01.12.2014) metindeki hüküm tarihiyle (02.12.2014) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı, 8 parsel sayılı taşınmazdaki davalı adına olan kaydın, yolsuz tescil gerekçesiyle iptali ile davacı adına tesciline karar verildiğini ve kararın 12.05.2010 tarihinde kesinleştiğini belirterek; tapunun davalı adına devir tarihi olan 28.05.2007 tarihinden, mahkemece tescile ilişkin verilen kararın kesinleşme tarihi olan 12.05.2010 tarihine kadar işlemiş olan ecrimisilin tahsilini istemiştir.
 

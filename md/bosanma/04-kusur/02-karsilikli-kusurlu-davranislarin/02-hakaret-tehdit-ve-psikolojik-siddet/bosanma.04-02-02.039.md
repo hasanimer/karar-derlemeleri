@@ -29,7 +29,7 @@ Mahkemece, taraflar eşit kusurlu kabul edilerek boşanmaya hükmolunmuş ise de
 
 ## Yargıtay 2. HD 2015/9609 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/207927800)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/207927800) ⚠ Bedesten künyesindeki karar tarihi (08.05.2015) metindeki hüküm tarihiyle (29.04.2015) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Mahkemece, davalı ağır kusurlu kabul edilerek boşanmaya karar verilmiş ise de; yapılan soruşturma ve toplanan delillerden, davacının eşine, annesi ve kardeşine hakaret ettiği ve özellikle de davacının kullandığı telefonun iletişim tespit raporlarından fiili ayrılık döneminde Ramazan isimli kişi ile telefonda sık sık görüşmek suretiyle güven sarsıcı davranışlarda bulunduğu, buna karşılık davalının ise eşi ve çocuklarının ihtiyaçları ile ilgilenmeyerek birlik görevlerini yerine getirmediği, şiddet uyguladığı anlaşılmaktadır. Gerçekleşen bu durum karşısında, boşanmaya sebep olan olaylarda tarafların eşit kusurlu olduklarının kabulü gerekir. Hal böyleyken davalının ağır kusurlu kabul edilmesi ve buna bağlı olarak davacı yararına maddi ve manevi tazminata hükmedilmesi doğru görülmemiştir.
 

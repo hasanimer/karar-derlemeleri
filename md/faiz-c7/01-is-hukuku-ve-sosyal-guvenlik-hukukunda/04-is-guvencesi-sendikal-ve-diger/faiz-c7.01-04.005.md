@@ -21,7 +21,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 9. HD 2010/8119 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/638757900)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/638757900) ⚠ Bedesten künyesindeki karar tarihi (25.03.2010) metindeki hüküm tarihiyle (28.03.2010) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı kesinleşen işe iade kararına rağmen işe başlatılmadığını belirterek fark kıdem tazminatı talebinde bulunmuştur.
 

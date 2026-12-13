@@ -44,7 +44,7 @@ Kambiyo senetlerine dayalı olarak başlatılan takiplerde imzaya itiraz konusun
 
 ## Sakarya BAM 7. HD 2023/1825 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/956371500)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/956371500) ⚠ Bedesten künyesindeki karar tarihi (08.11.2023) metindeki hüküm tarihiyle (09.11.2023) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalı vekili cevap dilekçesinde özetle; dava açılmadan önce TTK M. 5/A kapsamında zorunlu arabuluculuk şartı yerine getirilmemiş olduğundan işbu davanın dava şartı yokluğundan usulden reddine karar verilmesi gerektiğini, davaya konu edilen senedin 3 yıllık zaman aşımına uğramış olması sebebiyle kambiyo senedi vasfını yitirmiş olduğundan davanın usulden reddi gerektiğini, davaya konu edilen senede ilişkin davalının borcu bulunmadığından davanın esastan reddine karar verilmesini talep etmiştir.
 

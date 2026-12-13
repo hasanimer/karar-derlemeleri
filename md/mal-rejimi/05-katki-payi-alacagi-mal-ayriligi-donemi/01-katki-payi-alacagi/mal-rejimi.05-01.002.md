@@ -244,7 +244,7 @@ SONUÇ: Temyiz edilen hükmün yukarıda 2.3. ve 4. bentte gösterilen sebeplerl
 
 ## Yargıtay 2. HD 2019/3630 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/504096900)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/504096900) ⚠ Bedesten künyesindeki karar tarihi (28.03.2019) metindeki hüküm tarihiyle (27.03.2019) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Mahkeme kararında, dava, 743 sayılı Türk Medeni Kanunu'nun 170’ncı maddesine dayanan katkı payı alacağı davası olarak vasıflandırılmıştır. Bu vasıflandırmaya göre inceleme görevi Yargıtay Büyük Genel Kurulunun 30.01.2019 tarihli ve 2019/1 sayılı işbölümü kararı uyarınca Yargıtay 8.Hukuk Dairesine aittir. Hal böyle olmakla dosyanın 8. Hukuk Dairesine gönderilmesi gerekmiştir.
 

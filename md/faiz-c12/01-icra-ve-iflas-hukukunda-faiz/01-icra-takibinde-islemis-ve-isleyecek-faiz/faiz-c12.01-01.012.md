@@ -252,7 +252,7 @@ SONUÇ :Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararını
 
 ## Yargıtay 7. HD 2013/22414 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1099331700)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1099331700) ⚠ Bedesten künyesindeki karar tarihi (17.12.2013) metindeki hüküm tarihiyle (07.12.2013) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı, Belediyede yetkili sendika olduğunu ve TIS’ler imzalandığını, sendika üyelerinden Sendikalar Kanununun 61. maddesine göre kesilen ve sendika hesabına yatırılması gereken üyelik aidatlarının yatırılmadığını, yapılan icra takibine Belediye tarafından itiraz edildiğini belirterek, Silifke İcra Müdürlüğünün 2011/1836 sayılı takip dosyasında asıl alacağın 17.025,16 TL’lik kısmına ve faiz alacağının tamamına ilişkin itirazın iptaline, haksız itiraz nedeniyle %40 icra inkar tazminatının davalıdan tahsiline karar verilmesini talep etmiştir.
 

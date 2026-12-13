@@ -22,7 +22,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 8. HD 2022/7607 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/868188200)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/868188200) ⚠ Bedesten künyesindeki karar tarihi (03.10.2022) metindeki hüküm tarihiyle (19.09.2022) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı ... Hazinesi vekili, 01.03.1993 havale tarihli asıl ve birleşen dosyalara sunduğu dava dilekçelerinde özetle, ... ili Bodrum ilçesi Mumcular Bucağında kadastro tespit işlemlerinin 1981 yılında yapıldığını ve 14 pafta 1566, 1563, 1569, 1564, 1571, 1562 ve 1570 parsel sayılı taşınmazların davalılar adına tespit gördüğünü, Bodrum Mal Müdürlüğünün kadastro tespitine yapmış olduğu itirazların Kadastro Komisyonunca reddedildiğini, taşınmazlara ilişkin kadastro tespitinin hatalı olduğunu, taşınmazların zilyetlik yoluyla iktisap edilmesinin mümkün olmadığını ileri sürerek, yolsuz kaydın iptali ile taşınmazların Hazine adına tesciline karar verilmesi istemiyle dava açmıştır.
 

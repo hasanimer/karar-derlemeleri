@@ -64,7 +64,7 @@ Tarafların gerçekleşen sosyal ve ekonomik durumlarına, nafakanın niteliğin
 
 ## Yargıtay 2. HD 2025/5360 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1151668200)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1151668200) ⚠ Bedesten künyesindeki karar tarihi (27.05.2025) metindeki hüküm tarihiyle (12.12.2025) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Tarafların gerçekleşen sosyal ve ekonomik durumlarına, nafakanın niteliğine, günün ekonomik koşullarına göre ortak çocuklar yararına takdir edilen iştirak nafakaları azdır. Mahkemece 4721 sayılı Kanunun " hakkaniyet ilkesi" ile ilgili dördüncü maddesinin de dikkate alınarak daha uygun miktarda nafakaya hükmedilmesi gerekir. Bu yön gözetilmeden yazılı şekilde hüküm tesisi usûl ve kanuna aykırı olup bozmayı gerektirmiştir.
 

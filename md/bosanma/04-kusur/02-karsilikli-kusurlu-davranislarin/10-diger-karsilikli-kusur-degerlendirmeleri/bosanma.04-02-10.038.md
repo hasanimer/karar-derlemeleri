@@ -287,7 +287,7 @@ Yukarıda 2. bentte açıklandığı üzere boşanmaya sebebiyet veren vakıalar
 
 ## Yargıtay 2. HD 2018/14181 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/474928000)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/474928000) ⚠ Bedesten künyesindeki karar tarihi (10.12.2018) metindeki hüküm tarihiyle (05.11.2018) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Yukarıda 2. bentte açıklandığı üzere, evlilik birliğinin sarsılmasına sebep olan olaylarda tazminat isteyen davacı-karşı davalı kadının ağır ya da eşit kusurlu olmadığı, bu olayların onun kişilik haklarına saldırı teşkil ettiği anlaşılmaktadır. Boşanma sonucu bu eş, en azından diğerinin maddi desteğini yitirmiştir. O halde Bölge Adliye Mahkemesince, tarafların sosyal ve ekonomik durumları, tazminata esas olan fiilin ağırlığı ile hakkaniyet kuralları (TMK m.4), dikkate alınarak ilk derece mahkemesinin kadın yararına verdiği maddi ve manevi tazminatın miktarı bakımından istinaf incelemesi yapılması gerekirken, hatalı kusur belirlemesinin sonucu olarak yazılı şekilde hüküm kurulması doğru görülmemiş ve bozmayı gerektirmiştir.
 

@@ -134,7 +134,7 @@ Y.A.i simli şahsı öğrenmesine rağmen beyan dilekçelerinde vakıa olarak bi
 
 ## Yargıtay 2. HD 2024/187 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/994802600)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/994802600) ⚠ Bedesten künyesindeki karar tarihi (11.01.2024) metindeki hüküm tarihiyle (17.01.2024) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalı-davacı erkek cevap dilekçesi sunmamıştır.
 

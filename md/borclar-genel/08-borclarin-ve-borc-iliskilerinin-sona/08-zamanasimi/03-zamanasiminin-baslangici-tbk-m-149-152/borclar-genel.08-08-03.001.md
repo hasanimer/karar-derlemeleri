@@ -255,7 +255,7 @@ Zamanaşımı süresinin başlangıcına gelince; 818 Sayılı Borçlar Kanunu'n
 
 ## Yargıtay 13. HD 2014/6772 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/102834000)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/102834000) ⚠ Bedesten künyesindeki karar tarihi (11.03.2014) metindeki hüküm tarihiyle (13.03.2014) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Sözleşmeden doğan alacaklarda zamanaşımının alacağın muaccel olduğu tarihten başlayacağı tartışmasızdır. BK’nun 74.maddesi gereğince, borcun yerine getirilmesi bir süreye bağlanmamışsa, borcun doğumu ile alacak muaccel olur, yine BK’nun 128.maddesi gereğince de zamanaşımı alacağın muaccel olduğu tarihte başlar. Bu anlamda ifa anının gelmesine borcun muaccel olması denilir. Alacaklı ancak bundan sonradır ki alacağını dava edebilir, alacak için zamanaşımı bu andan itibaren işlemeye başlar.
 

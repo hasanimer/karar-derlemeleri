@@ -22,7 +22,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 2. HD 2022/9440 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/852505100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/852505100) ⚠ Bedesten künyesindeki karar tarihi (22.11.2022) metindeki hüküm tarihiyle (21.11.2022) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Tarafların gerçekleşen sosyal ve ekonomik durumlarına, nafakanın niteliğine, günün ekonomik koşullarına göre davalı-karşı davacı kadın yararına takdir edilen yoksulluk nafakası miktarı azdır. Mahkemece Türk Medeni Kanunu'nun 4. maddesindeki hakkaniyet ilkesi de dikkate alınarak daha uygun miktarda nafakaya hükmedilmesi gerekir. Bu yön gözetilmeden yazılı şekilde hüküm kurulması usul ve kanuna aykırı olup, bozmayı gerektirmiştir.
 

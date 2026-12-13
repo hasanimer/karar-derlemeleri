@@ -110,14 +110,14 @@ Boşanma yüzünden yoksulluğa düşecek taraf, kusuru daha ağır olmamak koş
 
 ## Yargıtay 2. HD 2017/6577 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/364751900)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/364751900) ⚠ Bedesten künyesindeki karar tarihi (30.05.2017) metindeki hüküm tarihiyle (31.05.2017) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Yerel mahkemece ilk kararda, davalı-davacı kadının kusurunun daha ağır olduğu gerekçesiyle yoksulluk nafakasının reddine karar verilmiştir. Dairemizin 03.06.2015 tarihli 2014/26348 esas, 2015/11597 karar sayılı bozma ilamı ile tarafların eşit kusurlu olduğu belirlenerek hükmün gerekçesi düzeltilmek suretiyle onandığı, tarafların eşit kusurlu olduklarının belirlenmesi ve "Herhangi bir geliri ve malvarlığı bulunmayan, boşanma yüzünden yoksulluğa düşecek olması sebebiyle davalı-davacı kadın yararına yoksulluk nafakası (TMK m.175) takdiri gerektiği" yönünde hüküm bozulmuş, mahkemece bozma ilamına uyulduktan sonra, taraf vekillerinin talebi doğrultusunda yeniden araştırma yapılmış ve sonuçta davalı-davacı kadın yararına yoksulluk nafakası ödemesi yönünde hüküm kurulmuştur. Ancak, bozma ilamından sonra taraf vekillerinin talebi üzerine toplanan yeni delillere göre, davalı-davacı kadının çalıştığı, asgari yaşam giderlerini karşılamaya yeterli ve düzenli gelirinin bulunduğu ve tarafların gelirlerinin birbirlerine yakın olduğu anlaşılmaktadır. Hal böyle olunca, Türk Medeni Kanununun 175. madde koşullarının gerçekleştiğinden söz edilemez.
 O halde, davalı-davacı kadının yoksulluk nafakası isteğinin reddi gerekirken, yazılı şekilde yoksulluk nafakası takdiri doğru görülmemiştir.
 
 ## Yargıtay 2. HD 2017/6574 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/364753800)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/364753800) ⚠ Bedesten künyesindeki karar tarihi (30.05.2017) metindeki hüküm tarihiyle (31.05.2017) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Boşanma yüzünden yoksulluğa düşecek taraf, kusuru daha ağır olmamak koşuluyla geçimi için diğer taraftan mali gücü oranında süresiz olarak nafaka isteyebilir. Nafaka yükümlüsünün kusuru aranmaz. (TMK m.175) Toplanan delillerle, boşanmaya sebep olan olaylarda davalı kadının daha ağır kusurlu olmadığı, her hangi bir geliri ve malvarlığının bulunmadığı, boşanma yüzünden yoksulluğa düşeceği gerçekleşmiştir. O halde, davalı kadın yararına geçimi için uygun miktarda yoksulluk nafakası takdiri gerekirken isteğin reddi doğru görülmemiştir.
 

@@ -100,7 +100,7 @@ Değerlendirme bölümünün (2) numaralı bendinde açıklanan nedenlerle, dava
 
 ## Yargıtay 4. HD 2024/4367 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1060690000)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1060690000) ⚠ Bedesten künyesindeki karar tarihi (08.05.2024) metindeki hüküm tarihiyle (18.05.2024) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili dava dilekçesinde; 12.02.2021 tarihinde davacı ve sürücü ... sevk ve idaresindeki aracın Çanakkale ili, Ezine ilçesi, Geyikli beldesinde denize yakın bir yerde durakladığı esnada hava koşullarından dolayı sürüklenerek denize düşmesi sonucu meydana gelen kazada hasara uğradığını belirterek ve belirsiz alacak davası olarak fazlaya ilişkin hakları saklı kalmak kaydıyla 5.100,00 TL tazminatının temerrüt tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş; bedel artırım dilekçesiyle taleplerini 138.000,00 TL'ye yükseltmiştir.
 

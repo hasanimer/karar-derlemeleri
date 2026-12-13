@@ -22,7 +22,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 2. HD 2013/12069 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/82901100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/82901100) ⚠ Bedesten künyesindeki karar tarihi (30.04.2013) metindeki hüküm tarihiyle (29.04.2013) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Toplanan delillerden; evlilik birliğinin temelinden sarsılmasına sebebiyet veren olaylarda; eşine hakaret edip, aşağılayan, aile mahremiyetine ilişkin olayları başkalarına anlatan, birlik görevlerini ihmal eden, eşinin ilk evliliğinden olma çocuklarının müşterek eve gelmesini istemeyen davalı-davacı kocanın tam kusurlu olduğu anlaşılmaktadır.Gerçekleşen bu durum karşısında davacı-davalı kadın yararına Türk Medeni Kanununun 174/1-2. maddesi uyarınca maddi ve manevi tazminata hükmedilmemesi isabetsiz olup bozmayı gerektirmiştir.
 
@@ -349,7 +349,7 @@ Yukarıda l. bentte açıklandığı gibi boşanmaya neden olan olaylarda tarafl
 
 ## Yargıtay 2. HD 2013/3986 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/83020000)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/83020000) ⚠ Bedesten künyesindeki karar tarihi (19.02.2013) metindeki hüküm tarihiyle (18.02.2013) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Sadakat yükümlülüğü boşanma hükmünün kesinleşmesine kadar devam eder. (TMK md. 185/3). Toplanan delillerden, davacı-davalı kocanın bağımsız konut sağlamaya yanaşmadığı, babasının eşine ve evliliğe müdahalesine sessiz kaldğı, eşinin eşyalarını baba evine göndererek birlikte yaşamaktan kaçındığı ve başka bir kadınla yaşayarak sadakat yükümlülüğüne aykırı davrandığı, buna karşılık davalı-davacı kadının da evlilik birliği devam ederken başka bir erkekle yaşamaya başladığı ve bu suretle sadakat yükümlülüğünü ihlal ettiği anlaşılmaktadır. Evlilik birliğinin temelinden sarsılmasına neden olan olaylarda davacı-davalı koca daha ziyade kusurludur. Türk Medeni Kanununun 174/2 maddesi, boşanmaya sebep olan olaylar yüzünden kişilik hakkı saldırıya uğrayan tarafın, kusurlu olandan manevi tazminat isteyebileceğini öngörmüştür. Evlilik birliğinin temelinden sarsılmasına sebep olan olaylarda tazminat isteyen davalı-davacı kadın ağır ya da eşit kusurlu olmayıp, bu olaylar kadının kişilik haklarına saldırı teşkil etmektedir. O halde mahkemece, tarafların sosyal ve ekonomik durumları, tazminata esas olan fiilin ağırlığı ile hakkaniyet kuralları (TMK.m.4, TBK.
 50,51,52,58) dikkate alınarak davalı- davacı kadın yararına uygun miktarda manevi tazminata hükmedilmesi gerekir. Bu yönün dikkate alınmaması doğru görülmemiştir.

@@ -178,7 +178,7 @@ SONUÇ : Borçluların temyiz itirazlarının kabulü ile mahkeme kararının yu
 
 ## Yargıtay 11. HD 2016/1245 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/215703900)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/215703900) ⚠ Bedesten künyesindeki karar tarihi (10.02.2016) metindeki hüküm tarihiyle (09.03.2016) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili, müvekkili ile davalılar arasında 16/10/1995 tarihinde tarımsal kredi sözleşmesi imzalandığını, kredi borcunun ödenmediğini ileri sürerek, fazlaya ilişkin hakları saklı kalmak üzere 63.822,34 TL alacağın vade tarihinden itibaren işleyecek temerrüt faizi ile birlikte davalılardan tahsilini talep etmiştir.
 

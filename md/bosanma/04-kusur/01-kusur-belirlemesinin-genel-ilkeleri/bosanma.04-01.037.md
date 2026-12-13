@@ -28,7 +28,7 @@ Dosyadaki yazılara, kararın dayandığı delillerle kanuna uygun sebeplere ve 
 
 ## Yargıtay 2. HD 2013/21058 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/83603200)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/83603200) ⚠ Bedesten künyesindeki karar tarihi (16.09.2013) metindeki hüküm tarihiyle (17.09.2013) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Dosyadaki yazılara ve mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına göre davalı-karşı davacı kocanın aşağıdaki bentlerin kapsamı dışında kalan temyiz itirazları yersizdir -Boşanmada manevi tazminatın amacı, boşanmaya sebep olan olaylar yüzünden kişilik hakkı saldırıya uğrayan tarafın, bozulan ruhsal dengesini telafi etmek, manevi değerlerindeki eksilmeyi karşılamaktır. Onun için, kişilik haklarını ihlal eden fiille, tazminat miktarı arasında makul bir oranın bulunması gerekir. Bir tarafın zenginleşmesine yol açacak sonuçlar doğurur miktarda manevi tazminat takdiri, müesseseyi amacından saptırır. Hakim, tazminat miktarını saptarken, bir yandan kişilik hakları zedelenen tarafın, ekonomik ve sosyal durumunu ve boşanmada kusuru bulunup bulunmadığını ve varsa kusur derecesini, fiilin ağırlığını; öbür yandan da, kişilik haklarına saldırıda bulunanın kusur derecesini, ekonomik ve sosyal durumunu göz önünde bulundurmak zorundadır. Açıklanan ilkeler gözetildiğinde davacı-karşı davalı kadın yararına takdir edilen manevi tazminat miktarı orantısız ve çoktur. Daha uygun miktarda tazminat takdiri gerekirken yazılı şekilde hüküm kurulması doğru bulunmamıştır.
 

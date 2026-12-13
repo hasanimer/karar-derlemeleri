@@ -232,7 +232,7 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 2. HD 2023/4573 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/943259400)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/943259400) ⚠ Bedesten künyesindeki karar tarihi (05.10.2023) metindeki hüküm tarihiyle (19.09.2023) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı-karşı davalı erkek vekili dava dilekçesinde özetle; 2016 yılında davalı kadının açtığı boşanma davasının davadan feragati ile kesinleştiğini, sonrasında üç dört ay kadar beraber yaşadıklarını ancak davalı kadının çocukları arasında katlanılmaz derecede ayrım yapması, çocuklarının ve kendisinin aile hayatlarına aşırı müdahaleci tutumu, olumsuz müdahaleleri ile çocuklarının boşanmasına sebep olduğu ve çocukları ile aralarını açmaya çabaladığını, davacının boşanan gelinine yardım etmesini dahi sorun haline getirdiğini, maruz kaldığı bu duygusal ve sosyal şiddetler neticesinde, hayatta en değer verdiği torunları ve çocuklarının yuvasının yıkılmış olmasına bu denli kayıtsız kalan, bir arada kalmaları için gayret sarf edip, nasihat etmek bir yana, sebep olan bir eş ile daha fazla birarada yaşamak istemediği ve bu sebep ile müşterek haneden ayrıldığını, bir kaç gün sonra bir kısım eşyalarını almak istediğinde davalının kıyafetleri vermediği gibi asılsız iddialarla polis çağırarak davacı aleyhine uzaklaştırma kararı aldığını belirterek tarafların 4721 sayılı Türk Medeni Kanunu’nun (4721 sayılı Kanun) 166 ncı maddesi gereğince boşanmalarına karar verilmesini talep etmiştir.
 

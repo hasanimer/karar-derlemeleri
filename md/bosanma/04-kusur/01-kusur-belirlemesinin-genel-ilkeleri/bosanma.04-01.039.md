@@ -139,7 +139,7 @@ Her ne kadar boşanmaya; kocasına göre davalı kadının daha fazla kusurlu ol
 
 ## Yargıtay 2. HD 2013/3986 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/83020000)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/83020000) ⚠ Bedesten künyesindeki karar tarihi (19.02.2013) metindeki hüküm tarihiyle (18.02.2013) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Sadakat yükümlülüğü boşanma hükmünün kesinleşmesine kadar devam eder. (TMK md. 185/3). Toplanan delillerden, davacı-davalı kocanın bağımsız konut sağlamaya yanaşmadığı, babasının eşine ve evliliğe müdahalesine sessiz kaldğı, eşinin eşyalarını baba evine göndererek birlikte yaşamaktan kaçındığı ve başka bir kadınla yaşayarak sadakat yükümlülüğüne aykırı davrandığı, buna karşılık davalı-davacı kadının da evlilik birliği devam ederken başka bir erkekle yaşamaya başladığı ve bu suretle sadakat yükümlülüğünü ihlal ettiği anlaşılmaktadır. Evlilik birliğinin temelinden sarsılmasına neden olan olaylarda davacı-davalı koca daha ziyade kusurludur. Türk Medeni Kanununun 174/2 maddesi, boşanmaya sebep olan olaylar yüzünden kişilik hakkı saldırıya uğrayan tarafın, kusurlu olandan manevi tazminat isteyebileceğini öngörmüştür. Evlilik birliğinin temelinden sarsılmasına sebep olan olaylarda tazminat isteyen davalı-davacı kadın ağır ya da eşit kusurlu olmayıp, bu olaylar kadının kişilik haklarına saldırı teşkil etmektedir. O halde mahkemece, tarafların sosyal ve ekonomik durumları, tazminata esas olan fiilin ağırlığı ile hakkaniyet kuralları (TMK.m.4, TBK.
 50,51,52,58) dikkate alınarak davalı- davacı kadın yararına uygun miktarda manevi tazminata hükmedilmesi gerekir. Bu yönün dikkate alınmaması doğru görülmemiştir.
@@ -172,7 +172,7 @@ Bu durumda, açıklanan nedenle isteğin reddi gerekirken; tarafların boşanma 
 
 ## Yargıtay 2. HD 2013/3153 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/82809200)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/82809200) ⚠ Bedesten künyesindeki karar tarihi (11.02.2013) metindeki hüküm tarihiyle (12.02.2013) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Yapılan soruşturma ve toplanan delillerden, mahkemenin de kabulünde olduğu üzere, davalı-davacı kadının 2009 yılı Haziran ayında ortak konutu kendiliğinden terk ettiği, tarafların o tarihten sonra ayrı yaşamaya başladıkları, bu tarihten kısa bir süre sonra kalp ameliyatı olan davacı-davalı eşini, kendisine haber verilmesine rağmen arayıp sormadığı, geçmiş olsun dileğinde dahi bulunmadığı, hastalığı ve tedavisi ile ilgilenmediği anlaşılmaktadır. Gerçekleşen bu durum karşısında boşanmaya sebep olan olaylarda davalı-davacı kadının tam kusurlu olduğunun kabulü gerekir. Davalı-davacı kadının gerçekleşen eylemleri, kocanın kişilik değerlerine saldırı niteliğinde olup, manevi tazminatı gerektirir. Öyleyse boşanmada kusuru bulunmayan davacı-davalı koca yararına uygun miktarda manevi tazminata (TMK.m. 174/2) hükmedilmesi gerekirken, bu isteğin reddi doğru görülmemiştir.
 

@@ -264,7 +264,7 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle hükmün HUMK.nun 428. m
 
 ## Yargıtay 3. HD 2019/1553 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/487681300)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/487681300) ⚠ Bedesten künyesindeki karar tarihi (26.02.2019) metindeki hüküm tarihiyle (19.02.2019) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı, davalının aylık 1.400 TL kira bedeli ödediğini, ödenen kira bedelinin rayiçlere göre düşük olduğunu belirterek 15/06/2015-15/06/2016 dönemi kira bedelinin aylık 5.000 TL olarak tespitini talep etmiştir.
 

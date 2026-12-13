@@ -70,7 +70,7 @@ Aksine ciddi ve inandırıcı delil ve olaylar bulunmadıkça asıl olan tanıkl
 
 ## Yargıtay 2. HD 2012/13456 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/83165000)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/83165000) ⚠ Bedesten künyesindeki karar tarihi (21.05.2012) metindeki hüküm tarihiyle (17.05.2012) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Boşanma veya ayrılık davası açılınca hakim, davanın devamı süresince gerekli olan, özellikle eşlerin barınmasına, geçimine,mallarının yönetimine ve çocukların bakım ve korunmasına ilişkin geçici önlemleri bu hususta talep olup olmadığına bakmaksızın kendiliğinden (res’en) almak zorundadır (TMK.md.169). Yasada yazılı geçici nitelikteki bu tedbirlerin alınmasında tarafların kusurlu olup olmadıklarının önemi bulunmamaktadır. Kanunda “kusur” unsuruna yer verilmemiştir. Kusurlu eş yararına dahi, bu tedbirlerin alınması mümkündür. Davacı-karşı davalı (kadın) tedbir nafakası talep ettiğine göre, dava tarihinden itibaren geçerli olmak üzere yararına uygun miktarda tedbir nafakasına hükmedilmesi gerekirken, bu isteğin “kusurlu” olduğundan bahisle reddi doğru bulunmamıştır.
 

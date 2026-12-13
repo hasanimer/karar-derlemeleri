@@ -307,7 +307,7 @@ SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 14. HD 2011/9780 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/768850800)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/768850800) ⚠ Bedesten künyesindeki karar tarihi (25.07.2011) metindeki hüküm tarihiyle (05.07.2011) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalı, sistemin deneme amaçlı olarak kurulduğunu, kaldı ki ayıplı olduğunu, kurulduğu yerden kaldırıldığını, davanın reddini savunmuştur.
 
@@ -322,7 +322,7 @@ SONUÇ: yukarıda açıklanan nedenlerle temyiz olunan kararın BOZULMASINA …
 
 ## Yargıtay 14. HD 2011/9686 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/768255200)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/768255200) ⚠ Bedesten künyesindeki karar tarihi (20.07.2011) metindeki hüküm tarihiyle (21.07.2011) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalı, takip dayanağı fatura muhteviyatı emtianın yurt dışına gönderildiğini, yurt dışındaki firmanın davacının imal ettiği tişörtlerde ayıp saptadığını, o firmayla yazışmalar yapıldığını, bu yazışmalar sonucu sipariş konusu malların kabul edilmediğini, Almanya’daki depoda saklandığını, durumun davacıya bildirildiğini ve reklamasyon faturası gönderildiğini, davacı bedele hak kazanmadığından açılan davanın reddini savunmuştur.
 

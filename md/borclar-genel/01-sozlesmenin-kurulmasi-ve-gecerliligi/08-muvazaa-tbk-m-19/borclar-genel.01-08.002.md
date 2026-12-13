@@ -111,7 +111,7 @@ Ayrıca davacıların muris muvazaası hukuksal nedenine dayalı olarak açtıkl
 
 ## İzmir BAM 1. HD 2024/246 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1002219200)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1002219200) ⚠ Bedesten künyesindeki karar tarihi (27.02.2024) metindeki hüküm tarihiyle (28.02.2024) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 01/04/1974 tarihli 1/2 sayılı içtihatı birleştirme kararı, miras bırakanın üzerinde tapuda kayıtlı olan taşınmazların miras bırakan tarafından aslında bağış olduğu halde satış biçiminde temlik edilmesi durumunda uygulama olanağı bulur. İçtihatı birleştirme kararları kapsamları ile sınırlı gerekçeleriyle yol gösterici ve sonuçları ile bağlayıcı kararlar olduğundan tapuda yapılan temlikler dışındaki işlemler yönünden belirtilen içtihatı birleştirme kararı uygulanamaz. Ancak, böyle hallerde genel muvazaa hükümlerinin uygulanması gerekir. 6098 sayılı TBK'nın 19 maddesi ile genel muvazaa düzenlenmiştir. Mirasçı sözleşmenin tarafı olmadığından sözleşmenin muvazaalı olarak yapıldığı iddiası her türlü delille kanıtlanabilir. Özellikle, resmi sicillere bağlı tutulan malların muvazaalı devrinde TBK'nın 19.maddesinin uygulanabileceği ve muvazaa iddiasının araştırılabileceği, yasal ve yargısal uygulama gereğidir. Şirket hisselerinin devri yönünden TBK'nın 19.maddesi kapsamında değerlendirme yapılıp sonucuna göre karar verilmesi gerekir.
 

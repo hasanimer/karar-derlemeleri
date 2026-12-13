@@ -250,7 +250,7 @@ Davalı işverenler vekili, davacının çalıştığı sürelerin bildirildiği
 
 ## Yargıtay 10. HD 2023/11321 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1017795600)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1017795600) ⚠ Bedesten künyesindeki karar tarihi (15.11.2023) metindeki hüküm tarihiyle (22.11.2023) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne dair karar verilmiştir.
 

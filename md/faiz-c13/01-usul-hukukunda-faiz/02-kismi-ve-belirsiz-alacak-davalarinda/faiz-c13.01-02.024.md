@@ -303,7 +303,7 @@ Mahkemece; ".. maddi tazminat yönünden: davanın kabulüne, 85.000,00-TL maddi
 
 ## İzmir BAM 20. HD 2023/825 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/891493500)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/891493500) ⚠ Bedesten künyesindeki karar tarihi (12.05.2023) metindeki hüküm tarihiyle (11.05.2023) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalı vekili cevap dilekçesinde özetle; belirsiz alacak davası açmakta davacının hukuki yararının bulunmadığını, davanın usulden reddinin gerektiğini, müvekkilinin zarardan ancak poliçe limiti ile sorumlu tutulabileceğini, delil tespiti giderlerinin asıl alacağa dahil edilemeyeceğini, değer kaybının ZMM Genel şartlarına göre belirlenmesi gerektiğini bildirerek, davanın reddine karar verilmesini talep ettiği görülmüştür.
 

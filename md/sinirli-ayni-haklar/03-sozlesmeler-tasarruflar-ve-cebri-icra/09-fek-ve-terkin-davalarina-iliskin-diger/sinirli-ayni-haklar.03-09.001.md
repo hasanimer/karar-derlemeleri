@@ -134,7 +134,7 @@ SONUÇ : Alacaklıların temyiz itirazlarının kabulü ile mahkeme kararının 
 
 ## Yargıtay 8. HD 2014/7536 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/98600100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/98600100) ⚠ Bedesten künyesindeki karar tarihi (18.04.2014) metindeki hüküm tarihiyle (11.04.2014) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 İpotekli takibe konu edilen 23.07.2004 tarih 6137 yevmiye numaralı ipotek akit tablosu incelendiğinde ipoteğin "fekki bildirilinceye kadar" müddetle düzenlendiği görülmektedir. İpotek akit tablosunda yer alan alacağın muaccel olması ipotek borçlusuna ipoteğin fekkinin bir ihtarla bildirilmesi bu durumda da ipotekli alacağın ihtarda ödeme için süre verilmiş ise bu sürenin sonunda, süre verilmemiş ise ihtarın tebliğ tarihinde muaccel olacağının kabulü gerekir.
 

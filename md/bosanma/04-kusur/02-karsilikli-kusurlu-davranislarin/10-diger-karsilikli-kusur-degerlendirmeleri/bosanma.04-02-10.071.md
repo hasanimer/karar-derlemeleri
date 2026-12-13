@@ -292,7 +292,7 @@ Yukarıda açıklandığı gibi; boşanmaya sebep olan olaylarda taraflar eşit 
 
 ## Yargıtay 2. HD 2014/23931 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/297243300)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/297243300) ⚠ Bedesten künyesindeki karar tarihi (26.11.2014) metindeki hüküm tarihiyle (19.11.2014) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Mahkemece, evlilik birliğinin temelinden sarsılmasında, davalı-karşı davacı (kadın)'ın ağır kusurlu, kocanın ise az kusurlu olduğu belirtilerek, tarafların davaları kabul edilerek, boşanmalarına karar verilmiş ise de; yapılan yargılama ve toplanan delillerden; her iki tarafın da birlikte yaşamaktan kaçındığı anlaşılmaktadır. Tarafların gerçekleşen kusurlu davranışları dikkate alındığında, birinin kusurunun diğerinden üstün tutulamayacağından, boşanmaya neden olan olaylarda, tarafların eşit kusurlu olduğunun kabulü gerekmektedir. Gerçekleşen bu durum karşısında mahkemece, kocanın az, kadının ağır kusurlu kabul edilmesi doğru değil ise de; taraflar arasında ortak hayatı temelinden sarsacak derecede ve birliğin devamına imkan bırakmayacak nitelikte bir geçimsizlik mevcut ve sabit olduğuna göre, davacı-karşı davalı (koca)'nın boşanma davasının da kabulü sonucu itibarı ile doğrudur.
 Bu sebeple kocanın boşanma davası yönünden boşanma hükmünün kusura ilişkin gerekçesinin değiştirilmek suretiyle onanmasına (HUMK.md.438/son) karar verilmesi gerekmiş, davalı-karşı davacı (kadın)'ın bu yöne ilişkin temyiz itirazı ile aşağıdaki bendin kapsamı dışında kalan yönlere ilişkin temyiz itirazları yerinde görülmemiştir.

@@ -154,7 +154,7 @@ Sağ kalan eşin, aile konutunu, ipoteksiz şekilde terekeye döndürme ve bunun
 
 ## Yargıtay 2. HD 2015/3451 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/140083400)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/140083400) ⚠ Bedesten künyesindeki karar tarihi (03.03.2015) metindeki hüküm tarihiyle (02.03.2015) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı, davalı bankadan konut kredisi aldığını, kredinin teminatı olarak mülkiyeti kendisine ait konut üzerine davalı banka lehine ipotek tesis edildiğini, konut kredisi borcunu ödediğini, ancak davalı bankanın bir takım hileli işlemlerle ipoteği daha sonraki ticari kredinin üzerine kaydırdığını, ardından da ticari kredi borcunu ödemediği gerekçesiyle, aleyhinde ipoteğin paraya çevrilmesi yoluyla icra takibi başlattığını ileri sürerek, borçlu olmadığının tespitini ve konut üzerindeki ipoteğin fekkini istemiş; mahkemece, "aile konutu üzerindeki ipoteğin ancak rızası alınmayan eş tarafından fekkinin istenebileceği, davacının bunu talep edemeyeceği" gerekçesiyle ipoteğin fekkine ilişkin talep bakımından davanın husumet sebebiyle reddine karar verilmiş, kararı davacı temyiz etmiştir.
 

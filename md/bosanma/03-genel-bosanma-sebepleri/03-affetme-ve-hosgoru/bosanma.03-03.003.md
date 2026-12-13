@@ -159,7 +159,7 @@ O halde, davacı-davalı (kadın)'ın davasının da reddine karar verilmesi ger
 
 ## Yargıtay 2. HD 2013/27571 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/83451100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/83451100) ⚠ Bedesten künyesindeki karar tarihi (25.11.2013) metindeki hüküm tarihiyle (26.11.2013) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Yapılan soruşturma ve toplanan delillerden; tanık beyanlarında geçen olaylardan sonra tarafların 2011 yılı Temmuz ayında birlikte Kuşadası'nda tatil yaptıkları, davacı- karşı davalı koca tarafından kadının kusurlarının affedildiği en azından hoşgörü ile karşılandığı, davalı - karşı davacı kadının da 12.09.2012 tarihli oturumda boşanma davasından feragat ettiği, dolayısıyla davalı-karşı davacı kadın tarafından da kocanın kusurlarının affedildiği anlaşılmaktadır. Affedilen veya hoşgörü ile karşılanan olaylar boşanma davasında taraflara kusur olarak yüklenemez. Taraflara kusur olarak atfedilecek başka bir olayın varlığı da kanıtlanamamıştır. Bu itibarla davacı-karşı davalı kocanın boşanma davasının reddine karar vermek gerekirken, delillerin takdirinde hataya düşülerek boşanmaya karar verilmesi doğru görülmemiştir.
 

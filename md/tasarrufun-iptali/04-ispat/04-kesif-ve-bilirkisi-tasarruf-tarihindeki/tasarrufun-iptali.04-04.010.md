@@ -268,7 +268,7 @@ Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere ve bo
 
 ## Yargıtay 17. HD 2019/8181 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/543980100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/543980100) ⚠ Bedesten künyesindeki karar tarihi (17.09.2019) metindeki hüküm tarihiyle (18.09.2019) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalı borçlu ... davayı kabul etmiştir. Davalı ... vekili, davalı borçluya borç verildiğini, alacağına karşılık söz konusu gayrımenkulün devralındığını beyan ederek davanın reddini talep etmiştir.
 

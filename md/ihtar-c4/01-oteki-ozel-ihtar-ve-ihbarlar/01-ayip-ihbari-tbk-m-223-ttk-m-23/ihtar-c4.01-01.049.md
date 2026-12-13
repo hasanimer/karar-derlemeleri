@@ -22,7 +22,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Sakarya BAM 5. HD 2023/239 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/863323800)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/863323800) ⚠ Bedesten künyesindeki karar tarihi (16.02.2023) metindeki hüküm tarihiyle (19.01.2023) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili dava dilekçesinde özetle; vekil eden ile davalı firma arasında site ortak alanı için havuz, hamam ve sauna yapımı için 04/12/2015 tarihinde sözleşme yaptıklarını, bu sözleşme uyarınca vekil eden firma söz konusu yapıları inşa etmeyi yüklenirken davalı firma toplamda 194.700,00-TL tutarında ücreti vekil edene ödemeyi taahhüt ettiğini, buna ilaveten ek işlerle birlikte alacak miktarının artığını fakat ek işler bakımından fatura kesilmediğini, sözleşme uyarınca vekil edenin bir kısım ödeme yapıldığını fakat 19.300,00-TL'lik bedelin ödenmediğini, bu sebeple Gebze 2. İcra Müdürlüğü'nün 2016/11690 E.nolu dosyası ile ilamsız takip yaptığını, ifade ve özetle; itirazın iptaline, icra takibinin devamına, %40'dan az olmamak kaydıyla icra inkar tazminatının davalıdan tahsiline karar verilmesini talep etmiştir.
 

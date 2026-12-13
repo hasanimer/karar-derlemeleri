@@ -39,7 +39,7 @@ SONUÇ: Yukarıda açıklanan nedenlerle kararın davacı yararına BOZULMASINA 
 
 ## Yargıtay 15. HD 2013/1427 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/256170100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/256170100) ⚠ Bedesten künyesindeki karar tarihi (01.03.2013) metindeki hüküm tarihiyle (28.02.2013) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekilinin temyiz itirazları incelendiğinde; yukarıda açıklandığı gibi, Hakem Kurulu'nca verilen kararın 1086 Sayılı HUMK'nın 536. maddesi hükmü gereğince, mahkemece onaylanması gerekirken, istemin reddine karar verilmesinin doğru olmadığı ileri sürülerek, yukarıda sayısı açıklanan mahkeme kararı temyiz edilmiştir.
 
@@ -82,7 +82,7 @@ SONUÇ:Yukarıda 1. bentte açıklanan nedenlerle tarafların sair temyiz itiraz
 
 ## Yargıtay 15. HD 2012/7317 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/517203200)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/517203200) ⚠ Bedesten künyesindeki karar tarihi (22.11.2012) metindeki hüküm tarihiyle (28.11.2012) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Dosya kapsamından; yanlar arasında düzenlenen 19.09.2008 tarihli “Serbest Şehircilik Hizmetleri Tip Sözleşmesi” ve bu sözleşmeye ek sözleşme ile yüklenici ... Planlama Araştırma Proje Danışmanlık Hizmetleri İnş. San. Tic. Ltd. Şti.'nin “... ilçesi Pancar beldesi Çiftlik mevkiindeki 7 adet parselin bulunduğu alana ait 1/5000 ve 1/1000 ölçekli halihazır haritaların yaptırılması, jeolojik raporun temin edilmesi ve 1/5000 ve 1/1000 ölçekli imar planlarının hazırlanarak uygulanmak üzere ilgili belediyelere sunulması” işini üstlendiği, asıl sözleşmenin “Anlaşmazlıkların Çözümü” başlıklı 9. maddesinde “Serbest Şehircilik Bürosu (yüklenici) ile işveren arasında çıkacak anlaşmazlıklar sulh yoluyla çözülemediği takdirde taraflardan herhangi birinin isteği üzerine Şehir Plancıları Odasının atayacağı hakem tarafından çözülür” hükmüne yer verildiği anlaşılmaktadır.
 

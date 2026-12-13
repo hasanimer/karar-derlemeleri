@@ -225,7 +225,7 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 17. HD 2010/100 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/474543800)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/474543800) ⚠ Bedesten künyesindeki karar tarihi (18.01.2010) metindeki hüküm tarihiyle (19.01.2010) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili, dava dilekçesiyle, davalı borçlu ...'nun amme alacağının tahsilini imkansız hale getirmek amacıyla ... kayıtlı taşınmazını 15.10.2004 tarihinde kardeşi davalı ...'na sattığını belirterek, tasarrufun iptalini dava ve talep etmiştir.
 

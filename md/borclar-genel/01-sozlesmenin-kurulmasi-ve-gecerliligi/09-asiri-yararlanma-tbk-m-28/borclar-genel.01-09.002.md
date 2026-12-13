@@ -41,7 +41,7 @@ Bilindiği üzere, sözleşmenin gabin (aşırı yararlanma) nedeniyle illetli o
 
 ## Yargıtay 15. HD 2017/2370 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/349810700)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/349810700) ⚠ Bedesten künyesindeki karar tarihi (06.06.2017) metindeki hüküm tarihiyle (01.06.2017) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davada aşırı yararlanma (gabin) ve aldatma (hile) hukuksal nedenlerine dayanılmış olup sözleşme 20.12.2012 tarihinde imzalanmış, dava da 07.04.2014 tarihinde açılmıştır. Davadan önce davacının aşırı yararlanma ya da aldatma nedeniyle sözleşme ile bağlı bulunmadığına dair davalıya ulaşmış bir bildirimi bulunmamaktadır. 6098 sayılı TBK'nın 28. maddesinin 2. fıkrasında bu hakkın düşüncesizlik ve deneyimsizliğin öğrenildiği, zor durumda kalmada ise bu durumun ortadan kalktığından itibaren 1 yıl ve her halde sözleşme tarihinden itibaren 5 yıl içinde kullanılabileceği, 39. maddesinin 1. fıkrasında da aldatma…
 

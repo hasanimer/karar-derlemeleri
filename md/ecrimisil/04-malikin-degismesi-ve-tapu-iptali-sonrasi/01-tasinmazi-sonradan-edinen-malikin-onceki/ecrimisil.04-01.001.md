@@ -169,7 +169,7 @@ Diğer taraftan; gerek 1086 sayılı HUMK gerekse 6100 sayılı HMK' de dava hak
 
 ## Yargıtay 3. HD 2018/11263 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/463206700)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/463206700) ⚠ Bedesten künyesindeki karar tarihi (08.11.2018) metindeki hüküm tarihiyle (15.11.2018) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 İİK 134. Maddesine göre icra dairesi tarafından taşınmaz kendisine ihale edilen alıcı o taşınmazın mülkiyetini iktisap etmiş olur. Alıcı, ihale ile, ihale tarihinde gayrimenkulun mülkiyetini -nefi ve hasarı ile birlikte-iktisap eder. İhaleden sonra ve fakat tescilden önce, taşınmaz üzerinde «mülkiyeti başkalarına geçirici nitelikte bulunmayan» işlemlerde bulunabilir. Örneğin, o gayrimenkulü kiraya verebilir. İhale edilen taşınmazda kiracı varsa, ihale tarihinden sonra, ihale kesinleşinceye kadar, kiracının kira paralarını icra dairesine ödemesi (İİK.md.92/11), ihale kesinleşince icra dairesinin, bu paraları alıcıya vermesi gerekir. Mülkiyet «ihale» ile alıcıya geçtiğinden, ihale tarihinden sonraki yarar (nefi) ve zarar (hasar) da alıcıya ait olur. Bu nedenle, taşınmazı ihalede satın almış olan alıcı, taşınmazı işgal eden üçüncü kişiden «ihalenin kesinleşmesi» tarihinden değil «ihale tarihinden itibaren» ecrimisil istemeye hak kazanır.
 

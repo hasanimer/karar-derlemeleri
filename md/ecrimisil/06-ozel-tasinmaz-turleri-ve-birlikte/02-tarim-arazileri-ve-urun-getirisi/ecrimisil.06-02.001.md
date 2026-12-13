@@ -190,6 +190,6 @@ yer alan haciz şerhinin hükmedilen bedele yansıtılması gerektiğinin düş�
 
 ## Yargıtay 5. HD 2024/813 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1029593200)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1029593200) ⚠ Bedesten künyesindeki karar tarihi (22.01.2024) metindeki hüküm tarihiyle (21.01.2024) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Kapama fıstık niteliğindeki dava konusu Siirt ili, Merkez ilçesi, ... köyü 145 ada 1 parsel sayılı taşınmaza 2942 sayılı Kanun'un 11 inci maddesinin birinci fıkrasının (f) bendi uyarınca net gelir esas alınarak, üzerindeki yapılara ise resmi birim fiyatları esas alınıp yıpranma payı düşülerek değer biçilmesine ve alınan rapor uyarınca belirlenen el atma ve ecrimisil bedelinin bedelin davalı idareden tahsiline karar verilmesi yerindedir.

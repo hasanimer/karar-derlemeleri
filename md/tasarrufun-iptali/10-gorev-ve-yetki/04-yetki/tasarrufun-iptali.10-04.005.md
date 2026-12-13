@@ -236,7 +236,7 @@ temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün ONANMASIN
 
 ## Yargıtay 17. HD 2012/10460 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/788803600)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/788803600) ⚠ Bedesten künyesindeki karar tarihi (02.10.2012) metindeki hüküm tarihiyle (03.10.2012) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili, davalı borçlu ... aleyhine icra takibi yaptıklarını, borcu karşılayacak malı bulunmadığını ileri sürerek davalı borçlu ...'in adına kayıtlı şirket hissesini mal kaçırma amaçlı davalı ...'a devrettiğini belirterek tasarrufun iptaline karar verilmesini talep ve dava etmiştir.
 

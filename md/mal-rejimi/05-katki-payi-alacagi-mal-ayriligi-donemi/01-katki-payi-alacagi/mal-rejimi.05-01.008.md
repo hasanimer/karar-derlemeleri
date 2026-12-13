@@ -22,7 +22,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 8. HD 2013/16060 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/443974300)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/443974300) ⚠ Bedesten künyesindeki karar tarihi (07.11.2013) metindeki hüküm tarihiyle (06.11.2013) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili, vekil edeni ile davalının 1990 yılında evlenip 2008 yılında boşandıklarını, evlilik birliği içinde müşterek kazanç ile edinilen 291 ada 21 parsel ve 2420 parsel 22 numaralı bağımsız bölümün davalı adına tescil edildiğini açıklayarak 2420 parsel 22 numaralı bağımsız bölümün davalı üzerindeki tapu kaydının iptaliyle 1/2 payın vekil eden adına tesciline ve 291 ada 21 parsel için 20.000 TL katkı payı alacağının tahsiline karar verilmesini istemiştir.
 

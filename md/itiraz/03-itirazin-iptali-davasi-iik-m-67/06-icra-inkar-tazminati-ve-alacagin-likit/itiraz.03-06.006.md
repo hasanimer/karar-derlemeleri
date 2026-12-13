@@ -154,7 +154,7 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı vekilinin
 
 ## Yargıtay 15. HD 2014/2483 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/288100100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/288100100) ⚠ Bedesten künyesindeki karar tarihi (09.04.2014) metindeki hüküm tarihiyle (15.04.2014) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 İtirazın iptâli davası sonucunda alacaklı yararına icra inkâr tazminatına hükmedilebilmesi için davalı borçlunun takibe itirazında haksız ve alacağın likid olması gerekir. Somut olayda davacı icra takibinde, 8.885,90 TL asıl alacak ve 49,25 TL işlemiş faizin tahsilini istemiş, davalı ise 21.08.2007 tarihinde 2.500,00 TL ödeme yaptıklarını da belirterek takibe itiraz etmiştir. Davacı davalının ödeme itirazını kabul ederek kısmi olarak itirazın iptali için dava açmıştır. Davacı alacaklı tarafından 2.500,00 TL ödeme düşülmeksizin takip yapılmış olup davalı ödeme ile ilgili bu kısımda itirazında haklı olduğundan alacak likid değildir.
 

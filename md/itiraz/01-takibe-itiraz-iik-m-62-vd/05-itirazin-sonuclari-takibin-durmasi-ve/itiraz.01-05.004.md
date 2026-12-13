@@ -46,7 +46,7 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davacı vekilinin temyi
 
 ## Yargıtay 10. HD 2019/5944 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/606917200)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/606917200) ⚠ Bedesten künyesindeki karar tarihi (10.07.2019) metindeki hüküm tarihiyle (02.07.2019) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Mahkemece, ilamında belirtilen gerekçelerde davanın reddine karar verilmiştir.
 

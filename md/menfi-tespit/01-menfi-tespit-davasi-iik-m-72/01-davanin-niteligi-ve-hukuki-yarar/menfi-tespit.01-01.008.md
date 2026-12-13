@@ -120,7 +120,7 @@ SONUÇ : Yukarıda açıklanan nedenlerle hükmün temyiz eden davacı yararına
 
 ## Yargıtay 19. HD 2014/9157 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107147000)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107147000) ⚠ Bedesten künyesindeki karar tarihi (15.05.2014) metindeki hüküm tarihiyle (14.05.2014) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili, taraflar arasındaki ticari ilişki kapsamında davalıdan satın alınan mala karşılık 50.000,00 TL tutarlı bir adet çekin avans olarak müvekkilince davalıya verildiğini, sonrasında mal teslim edilmediği gibi 07.04.2009 tarihi itibariyle müvekkilinin 47.303,98 TL davalıdan alacaklı hale geldiği ve anılan çekin bedelsiz olarak davalı elinde kaldığı halde iade edilmediğini belirterek, müvekkilinin davalıya 47.303,98 TL borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir. Yargılama sürerken davaya konu çekin davalı yanca davacı aleyhine takibe konu edilmesi üzerine icra dosyasına müvekkilince 70.153,00 ödeme yapıldığını bildirerek bu tutarın istirdatına karar verilmesini istemiştir.
 
@@ -319,7 +319,7 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazının k
 
 ## Yargıtay 13. HD 2013/31660 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/499178600)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/499178600) ⚠ Bedesten künyesindeki karar tarihi (18.12.2013) metindeki hüküm tarihiyle (17.12.2013) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalı davanın reddini dilemiştir.
 

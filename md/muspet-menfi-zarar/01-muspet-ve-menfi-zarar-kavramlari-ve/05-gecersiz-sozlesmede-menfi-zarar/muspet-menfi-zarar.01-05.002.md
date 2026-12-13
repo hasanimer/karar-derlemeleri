@@ -223,7 +223,7 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalının diğer temyiz iti
 
 ## Yargıtay 15. HD 2018/819 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/408168900)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/408168900) ⚠ Bedesten künyesindeki karar tarihi (28.02.2018) metindeki hüküm tarihiyle (27.02.2018) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalı yüklenici vekili; davacıya ait aracın iç dizaynının yapılması için davacı ile anlaştıklarını, bu iş için 23.288,48 TL parça ücreti ve 5.000,00 TL işçilik ücreti konusunda anlaştıklarını, araç üzerinde gereken işlemleri yaptığını ancak işçilik ücretinin ödenmediğini, aracın icra kanalı ile elinden alındığını belirterek davanın haksız olduğunu savunmuştur.
 

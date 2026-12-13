@@ -53,7 +53,7 @@ Tarafların mahkemece belirlenen kusurları yanında davalı erkeğin, eşinden 
 
 ## Yargıtay 2. HD 2017/7957 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/364972700)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/364972700) ⚠ Bedesten künyesindeki karar tarihi (21.06.2017) metindeki hüküm tarihiyle (20.06.2017) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Yukarıda l. bentte gösterilen sebeple boşanmaya sebep olan olaylarda, erkek tam kusurlu olup kusurlu davranışlar aynı zamanda kadının kişilik haklarına da saldırı niteliğindedir. Boşanma sonucu kadın, eşinin maddi desteğini de yitirmiştir. O halde, davacı kadın yararına Türk Medeni Kanununun 174/1-2. maddesi koşulları oluşmuştur. Hal böyle iken mahkemece tarafların eşit kusurlu kabul edilmesi ve bu hatalı kusur belirlemesine bağlı olarak davacı kadının maddi ve manevi tazminat taleplerinin reddi doğru olmayıp, bozmayı gerektirmiştir.
 

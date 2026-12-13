@@ -22,7 +22,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2013/6675 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/404691300)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/404691300) ⚠ Bedesten künyesindeki karar tarihi (10.04.2013) metindeki hüküm tarihiyle (11.04.2013) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 6098 Sayılı TBK'nun 351 maddesinde düzenlenen “yeni malikin gereksinimi” nedeniyle tahliye istemi konut ve çatılı işyerlerinin kiralanmasında uygulanabilecek bir düzenlemedir. Taraflar arasındaki kira sözleşmesi ise baz istasyonu konulmak üzere belirli bir alanın kiralanmasına yönelik olup, 6098 Sayılı TBK.nun 351 maddesi gereğince kiralananın tahliyesi talep edilemez. Ayrıca TBK.nun 310. maddesi “Sözleşmenin kurulmasından sonra
 

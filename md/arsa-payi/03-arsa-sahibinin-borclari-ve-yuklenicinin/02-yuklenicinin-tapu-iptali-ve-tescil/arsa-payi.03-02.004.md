@@ -155,7 +155,7 @@ Dolayısı ile davacının icra dosyasına konu edilen talebinin, müteahhit ile
 
 ## Yargıtay 23. HD 2019/3721 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/541231700)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/541231700) ⚠ Bedesten künyesindeki karar tarihi (19.09.2019) metindeki hüküm tarihiyle (18.10.2019) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili, müvekkili yüklenici ile davalı arsa sahibi arasında 13.02.2013 tarihinde adi yazılı şekilde arsa payı inşaat sözleşmesi imzalandığını, müvekkilinin sözleşmede belirlenen edimlerini yerine getirdiğini, davalının müvekkiline verilmesi kararlaştırılan bağımsız bölümü devretmediğini ileri sürerek 2286 ada 6 parsel sayılı 1 no.lu bağımsız bölümün davalı adına olan tapu kaydının iptali ile müvekkili adına tesciline, bu mümkün olmadığı takdirde bağımsız bölümün değerinin davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 

@@ -127,7 +127,7 @@ Kabule göre de, özellikle bir taraftan haksız işgal tazminatı niteliğindek
 
 ## İzmir BAM 1. HD 2024/2177 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1102681100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1102681100) ⚠ Bedesten künyesindeki karar tarihi (27.12.2024) metindeki hüküm tarihiyle (30.12.2024) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı;mülkiyeti davacı şirkete ait olan ... İli, ... İlçesi, ... köyü, ... mevkii, ... Ada, ... parsel ile ... parsel numaralı taşınmazlarda davalı şirketin haksız işgal ve kullanımı nedeniyle ecrimisil bedelinin tespiti ile davalıdan alınmasına yönelik olarak HMK 107/1. Maddesine göre belirsiz alacak davası açtıklarını, İzmir 3.
 Asliye Ticaret Mahkemesi' nin 2016/1114 Esas sayılı dosyasında görülen davada, mahkeme tarafından benimsenip hükme esas alınan 25/08/2017 tarihli ek bilirkişi raporunda "davalı tarafından haksız işgal edilen 12.000 m2 alan ve üzerinde kurulu yapı ve tesislerin 09/09/2011 ile 28/01/2016 tarihleri arası dönem için ecri misil bedeli 39.608,22-TL" olarak hesaplandığını, söz konusu ek bilirkişi raporundaki eksik hesaplamaya karşı itirazların mahkeme tarafından reddedildiğini, mahkeme tarafından verilen 30/10/2018 tarihli nihai kararda, söz konusu ek raporda belirlenen ecri misil miktarı kabul edilerek, davada talep edilen 5.000,00-TL ecri misil bedelinin dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine, davacının fazlaya ilişkin ecri misil talebinin saklı tutulmasına karar verildiğini, karara karşı istinaf kanun yoluna başvuru üzerine, İzmir Bölge Adliye Mahkemesi 1.

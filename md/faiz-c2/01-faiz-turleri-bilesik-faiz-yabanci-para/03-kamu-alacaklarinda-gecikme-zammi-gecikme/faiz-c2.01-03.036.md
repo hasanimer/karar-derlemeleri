@@ -218,7 +218,7 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün temyiz eden davacı yararına 
 
 ## Yargıtay 13. HD 2007/9581 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/839116700)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/839116700) ⚠ Bedesten künyesindeki karar tarihi (04.07.2007) metindeki hüküm tarihiyle (03.07.2007) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı, su ve atık su abonesi olan davalının muhtelif aboneliklere ait su bedellerini geç ödemesine rağmen gecikme zammını ödemediğini, 26.6.2003 tarihine kadar geç ödenen su bedelleri sebebiyle gecikme cezası ve KDV olmak üzere toplam 94.602.023.963 Tl.nın 26.6.2003 tarihinden itibaren yasal faiziyle tahsiline karar verilmesini istemiştir.
 

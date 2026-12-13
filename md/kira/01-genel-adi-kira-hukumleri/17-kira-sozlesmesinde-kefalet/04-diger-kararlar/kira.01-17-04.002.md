@@ -165,7 +165,7 @@ Taraflar arasında düzenlenmiş 01.11.2010 başlangıç tarihli ve yedi ay sür
 
 ## Yargıtay 8. HD 2017/3400 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/325353300)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/325353300) ⚠ Bedesten künyesindeki karar tarihi (13.03.2017) metindeki hüküm tarihiyle (07.03.2017) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Ne var ki 01.07.2012 tarihinde yürürlüğe giren 6098 sayılı TBK’nun 583 maddesinde “ kefalet sözleşmesi yazılı şekilde yapılmadıkça ve kefilin sorumlu olacağı azami miktarı ile kefalet tarihi belirtilmedikçe geçerli olmaz. Kefilin sorumlu olduğu azami miktarı kefalet tarihini, ortak zincirleme kefil olması durumunda bu sıfatla veya bu anlama gelen herhangi bir ifadeyle yükümlülük altına girdiğini kefalet sözleşmesinde kendi el yazısı ile belirtmesi şarttır” düzenlemesi bulunmakta olup, anılan Yasa az önce yukarıda da belirtildiği üzere kefaletin geçerli olması için gereken şartları sıralamıştır. Davaya ve takibe konu yazılı kira sözleşmesinde düzenlemeye uygun bir kefaletin mevcut olmadığı anlaşılmaktadır. Bu halde kefalet sözleşmesinin geçerli olmadığı gözetilerek itirazın kaldırılması davasının davalı ... yönünden reddine karar verilmesi gerekirken yazılı gerekçe ile kefil davalının da kira borçlarından sorumlu tutulması doğru değildir.
 

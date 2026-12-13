@@ -56,7 +56,7 @@ Mahkemece, süresinde açılmayan davanın reddine karar verilmesi gerekirken, y
 
 ## Yargıtay 6. HD 2015/8008 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/123755600)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/123755600) ⚠ Bedesten künyesindeki karar tarihi (06.10.2015) metindeki hüküm tarihiyle (01.10.2015) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 TBK. nun 299. maddesine göre "kira sözleşmesi kiraya verenin bir şeyin kullanılmasını veya kullanmayla birlikte ondan yararlanılmasını kiracıya bırakmayı, kiracının da buna karşılık kararlaştırılan kira bedelini ödemeyi üstlendiği sözleşmedir." şeklinde tanımlanmaktadır. Buna göre kiracının borcu kira sözleşmesi karşılığı bir bedel ödemek, kiraya verenin borcu da belli bir süre için kiralananı kiracının emrinde hazır bulundurmaktır.
 

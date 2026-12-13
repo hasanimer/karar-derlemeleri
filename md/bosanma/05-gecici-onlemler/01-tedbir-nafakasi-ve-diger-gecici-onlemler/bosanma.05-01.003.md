@@ -156,7 +156,7 @@ Dava; karşılıklı açılan Türk Medeni Kanunu'nun 166/1 maddesinde düzenlen
 
 ## Yargıtay 2. HD 2019/1538 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/495096200)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/495096200) ⚠ Bedesten künyesindeki karar tarihi (21.02.2019) metindeki hüküm tarihiyle (14.02.2019) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Tarafların gerçekleşen sosyal ve ekonomik durumlarına, nafakanın niteliğine, günün ekonomik koşullarına göre davacı kadın lehine verilen tedbir nafakası azdır. Mahkemece Türk Medeni Kanunu'nun 4. maddesindeki hakkaniyet ilkesi de dikkate alınarak daha uygun miktarda nafakaya hükmedilmesi gerekir. Bu yön gözetilmeden yazılı şekilde hüküm kurulması usul ve yasaya aykırıdır.
 

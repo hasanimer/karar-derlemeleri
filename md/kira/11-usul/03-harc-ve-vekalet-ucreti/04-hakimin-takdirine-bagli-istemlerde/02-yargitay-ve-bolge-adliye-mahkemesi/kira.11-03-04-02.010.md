@@ -148,7 +148,7 @@ Gerek yasal, gerekse hakkaniyet ve takdiri indirimler nedeniyle davanın kısmen
 
 ## Yargıtay 7. HD 2014/1139 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/98147300)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/98147300) ⚠ Bedesten künyesindeki karar tarihi (28.01.2014) metindeki hüküm tarihiyle (27.01.2014) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 İşçinin davasını açtığı veya ıslah yoluyla dava konusunu arttırdığı aşamada, mahkemece ne miktarda indirim yapılacağı işçi tarafından bilenemeyeceğinden, bu tür indirimden kaynaklanan ret sebebiyle davalı yararına avukatlık ücretine karar verilmesi adaletsizliğe yol açtığından yapılan indirim nedeniyle reddine karar verilen miktar bakımından, kendisini vekille temsil ettiren davalı yararına avukatlık ücretine hükmedilemeyeceği Dairemizce kabul edilmektedir.
 

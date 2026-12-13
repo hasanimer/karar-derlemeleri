@@ -230,7 +230,7 @@ SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 
 
 ## Yargıtay 19. HD 2013/7840 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/806785400)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/806785400) ⚠ Bedesten künyesindeki karar tarihi (30.04.2013) metindeki hüküm tarihiyle (29.04.2013) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalı davaya cevap vermemiştir.
 

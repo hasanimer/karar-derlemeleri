@@ -229,7 +229,7 @@ Bilindiği üzere, 6098 sayılı TBK’nın 97. maddesinde; "Karşılıklı bor�
 
 ## Yargıtay 23. HD 2019/3721 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/541231700)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/541231700) ⚠ Bedesten künyesindeki karar tarihi (19.09.2019) metindeki hüküm tarihiyle (18.10.2019) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 818 Sayılı BK'nın 81. (TBK'nın 97.) maddesine göre karşılıklı borç yükleyen bir sözleşmenin ifasını talep eden kimse sözleşmede aksine bir hüküm yoksa, kural olarak kendi borcunu ifa etmedikçe karşı taraftan edimin ifasını isteyemez. Arsa sahibinin sözleşmeden doğan haklarını, teminat altına alabilmek amacıyla elde tutulan bağımsız bölüm veya bölümlerin eksik ve ayıplı işleri tamamlamadan veya eksik ve ayıplı işleri bedeli ile gecikme tazminatı ödenmeden sözleşmeye uygun olarak teslim olgusunun gerçekleştiği kabul edilemeyeceğinden yüklenici tescile hak kazanamaz. Somut olayda, sözleşmeye göre davacı yüklenicinin yükümlülüğünde bulunan iskan ruhsatının alınmadığı ve eksik imalatların bulunduğu görülmüştür. Bu durumda mahkemece, edimini tam olarak ifa etmeyen davacı yüklenicinin davalı arsa sahibinden karşı edim olan tapu iptali ve tescil isteyemeyeceği gözetilerek davanın reddine karar verilmesi gerekirken kabule karar verilmesi doğru görülmemiş kararın bu nedenle bozulması gerekmiştir.
 

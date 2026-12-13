@@ -188,7 +188,7 @@ Ne var ki, mahkemece muvazaa olgusunun kanıtlanamadığı, davacılara da miras
 
 ## Yargıtay 1. HD 2011/13598 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919579900)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919579900) ⚠ Bedesten künyesindeki karar tarihi (23.12.2011) metindeki hüküm tarihiyle (26.12.2011) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Özellikle miras bırakanın bir kısım mirasçılarına hiçbir taşınmaz yada mal temlikinde bulunmadığı gözetildiğinde yöntemine uygun bir denkleştirmeden sözedilemeyeceği, diğer yönüyle aslında bağış olmasına karşın satış biçiminde temlik edilmiş olmakla muris muvazaası iddiasının kanıtlandığı; varsa davalıların bina inşa etmelerinden kaynaklanan kişisel hakka dayalı ayrı bir dava açabilecekleri; öte yandan ... Medeni Kanununun 28.maddesi gözetildiğinde Dairenin bozma kararının doğru olduğu, ileri sürülen nedenlerin HUMK. 440.maddesinde 6100 sayılı geçici 3.maddesi uyarınca gösterilen dört halden hiçbirine uymadığından karar düzeltme isteğinin REDDİNE, davalılardan usulün 442/3. maddesi ve 4421 Sayılı Yasa gereğince takdiren 185.00.'er -TL. para cezası ile 38.20.-TL. red harcının alınarak Hazineye gelir kaydına, 26.12.2011 tarihinde oybirliğiyle karar verildi.
 

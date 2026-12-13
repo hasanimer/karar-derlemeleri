@@ -97,7 +97,7 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davalı vekilinin istin
 
 ## Adana BAM 6. HD 2023/665 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/911157900)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/911157900) ⚠ Bedesten künyesindeki karar tarihi (22.06.2023) metindeki hüküm tarihiyle (03.07.2023) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 DAVALI VEKİLİ CEVAP DİLEKÇESİNDE ÖZETLE: Dava konusu bonoların "...-... 100 Yataklı Devlet Hastanesi İnşaatı" işinden kaynaklanan bonolar olduğunu, bu bonoların yapılan iş bedeli olarak sözleşme uyarınca müvekkiline verildiğini, yetki itirazında bulunduklarını, işbu davada kambiyo senetlerinin iptali istenmesine rağmen bu konuda hukuki bir delil sunulmadığını, menfi tespit davasında %40 tazminat istenmesinin hukuka aykırı olduğunu, "...-...
 

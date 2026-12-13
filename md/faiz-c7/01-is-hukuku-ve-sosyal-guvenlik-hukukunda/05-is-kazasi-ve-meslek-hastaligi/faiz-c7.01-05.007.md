@@ -243,7 +243,7 @@ SONUÇ:Yukarıda açıklanan nedenlerle kararın davalılar A.. Madencilik A.Ş,
 
 ## Yargıtay 21. HD 2014/5082 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107839200)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107839200) ⚠ Bedesten künyesindeki karar tarihi (18.03.2014) metindeki hüküm tarihiyle (17.03.2014) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı, iş kazası sonucu malüliyetinden doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.
 
@@ -296,7 +296,7 @@ SONUÇ : Yukarıda açıklanan nedenlerde 13/09/2013 tarihli hükmün 2. bendini
 
 ## Yargıtay 21. HD 2014/1605 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107762800)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107762800) ⚠ Bedesten künyesindeki karar tarihi (30.01.2014) metindeki hüküm tarihiyle (16.01.2014) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı, iş kazası sonucu maluliyetinden doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.
 

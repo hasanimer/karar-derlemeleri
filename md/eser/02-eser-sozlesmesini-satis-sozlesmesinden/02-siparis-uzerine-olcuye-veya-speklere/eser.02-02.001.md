@@ -105,7 +105,7 @@ Yanlar arasındaki sözleşmede davacı şirket tedarikçi, davalı şirket ise 
 
 ## Yargıtay 15. HD 2007/1547 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16004800)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16004800) ⚠ Bedesten künyesindeki karar tarihi (13.03.2007) metindeki hüküm tarihiyle (12.03.2007) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 01.07.2004 günlü sipariş belgesinden davacının bir kısım imalât ve montaj işini üstlendiği anlaşılmaktadır. Bu nedenle taraflar arasındaki sözleşme BK.nun 355 ve devamı maddelerinde düzenlenen eser sözleşmesidir. Uyuşmazlığın eser sözleşmesi hükümlerine göre çözümlenmesi gerekir. Mahkemece taraflar arasındaki sözleşmenin satış sözleşmesi olarak değerlendirilmiş olması doğru değildir.
 

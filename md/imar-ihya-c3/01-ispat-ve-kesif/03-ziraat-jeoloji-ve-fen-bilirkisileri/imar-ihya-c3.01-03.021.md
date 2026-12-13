@@ -172,7 +172,7 @@ Davalı ... vekilinin temyiz itirazları açıklanan nedenlerle yerinde olduğun
 
 ## Yargıtay 16. HD 2013/3656 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/775622900)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/775622900) ⚠ Bedesten künyesindeki karar tarihi (15.04.2013) metindeki hüküm tarihiyle (19.04.2013) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Yargıtay bozma ilamında özetle;
 "davacının aynı zamanda davalı belediyenin başkanı olması nedeniyle 5393 sayılı Belediye Kanunu’nun 43. maddesi gereğince davalı belediyenin belediye meclisi birinci başkan vekili tarafından temsil edilmesi, nizalı taşınmazın davacıya intikal şekli üzerinde durularak miras yoluyla intikal ettiğinin ve taksim yapılmadığının anlaşılması halinde davanın reddedilmesi, tespit dışı bırakılma nedeninin belirlenerek buna göre zilyetlik koşullarının ve zilyetliğin ne şekilde sürdürüldüğünün araştırılması, ziraatçi bilirkişiden taşınmazın niteliği, jeolog bilirkişiden ise dere yatağı veya derenin etki alanında kalan yerlerden olup olmadığı hususlarında gerekçeli rapor alınması, davalı taşınmaz belediye sınırları içinde bulunduğundan 3402 sayılı Kadastro Kanunu'nun 17/son maddesinin göz önünde bulundurularak; nizalı taşınmaz bölümünün niteliği itibariyle imar ve ihya yoluyla kazanılabilecek yerlerden olduğunun belirlenmesi halinde imar ve ihyanın tamamlandığı tarihten imar planına alındığı tarihe kadar kazanmayı sağlayan sürenin dolup dolmadığının saptanması, belgesizden edinilen taşınmazlara ilişkin miktar araştırması da yapılarak sonucuna göre hüküm kurulması" gereğine değinilmiştir.

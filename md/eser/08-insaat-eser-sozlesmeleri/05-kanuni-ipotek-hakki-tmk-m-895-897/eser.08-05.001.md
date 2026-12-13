@@ -53,7 +53,7 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 1. HD 2022/5904 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847754700)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847754700) ⚠ Bedesten künyesindeki karar tarihi (19.09.2022) metindeki hüküm tarihiyle (12.09.2022) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili dava dilekçesinde; davacının maliki olduğu 37207 ada 1 parsel sayılı taşınmazdaki 1 numaralı bağımsız bölümün, davalı ...’in yapacağı işin karşılığı olarak işin bitiminde fek olunmak üzere ipotekli olarak devri hususunda davalı ... ile anlaştıklarını, bu amaçla davacının davalı ...’a verdiği vekaletnamede açıkça “65.000 TL ipotek bedelli satmaya” şeklinde şart belirtildiğini, buna rağmen ...'un ipotek şerhini işletmeksizin taşınmazı belediyece belirlenen rayiç değeri ile davalı ...'e sattığını, davacıya bedel ödemediğini, satışın tarafı olacak ....’in tapu memurlarını aldatarak taşınmazın ipoteksiz olarak satılmasını ve kendi borçlarının olması nedeniyle arkadaşı ...’a devrini sağladığını, ...’ın da taşınmazı 49 gün sonra ...’in ortağının kardeşi olan davalı ... üzerine kaçırdığını, tapu memurlarının vekaletnamedeki şarta rağmen ipoteksiz satış yapmalarında hizmet kusurunun bulunduğunu, tüm davalıların sorumlu olduklarını ileri sürerek taşınmazın tapu kaydının iptali ile davacı adına tesciline, taşınmazın rayiç değerinin tüm davalılardan müteselsilen tahsilini talep etmiştir.
 

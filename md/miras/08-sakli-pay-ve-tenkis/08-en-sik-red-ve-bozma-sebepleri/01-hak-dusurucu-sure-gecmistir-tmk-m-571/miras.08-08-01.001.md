@@ -230,6 +230,6 @@ Karar sayılı dosyasıyla açılan ...’nin vasiyetnamesinin iptali ile çeki�
 
 ## Yargıtay 3. HD 2015/10599 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/142225500)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/142225500) ⚠ Bedesten künyesindeki karar tarihi (09.06.2015) metindeki hüküm tarihiyle (04.06.2015) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Karar düzeltme istemi üzerine yeniden yapılan incelemede; davacı tarafın vasiyetnameden 06.04.2011 tarihinde haberdar oldukları, dava ve birleşen davalarını ise 26.04.2011 tarihinde açtıkları asıl davada sadece vasiyetnamenin iptali talep edildiği, davacı vekili tarafından “ 26.04.2013 tarihinde” ıslah ile davasının “tenkis” olarak değiştirildiği bu durumda, ıslah tarihi olan 26.04.2013 tarihi itibariyle TMK 571. maddesinde öngörülen 1 yıllık hak düşürücü sürenin geçmiş olduğu anlaşılmaktadır.

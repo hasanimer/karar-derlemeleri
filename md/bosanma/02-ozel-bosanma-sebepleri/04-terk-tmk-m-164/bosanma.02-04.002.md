@@ -146,7 +146,7 @@ Toplanan delillerden davalı-davacı kocanın çekmiş olduğu ihtarın Türk Me
 
 ## Yargıtay 2. HD 2013/2121 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/82557600)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/82557600) ⚠ Bedesten künyesindeki karar tarihi (28.01.2013) metindeki hüküm tarihiyle (29.01.2013) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Yapılan soruşturma ve toplanan delillerle, kararın dayandığı kanuni gerektirici sebeplere ve özellikle ihtarın Türk Medeni Kanununun 164. maddesi ile 27.03.1957 gün 10/1 sayılı İçtihadı Birleştirme Kararına uygun bulunmasına, davanın süresinde açılmış olmasına, davalı kadının kanunen korunmaya değer bir sebep olmaksızın ortak konuda dönmediğinin anlaşılmasına göre davacının terke dayalı davasının kabulüne karar vermek gerekirken, reddine karar verilmesi usul ve yasaya aykırı olup, bozmayı gerektirmiştir.
 

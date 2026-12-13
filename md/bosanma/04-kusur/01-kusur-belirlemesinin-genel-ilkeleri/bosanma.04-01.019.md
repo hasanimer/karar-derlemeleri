@@ -108,7 +108,7 @@ Dairemizin 19.06.2018 tarihli ilamında da belirtildiği üzere taraflar yabanc�
 
 ## Yargıtay 2. HD 2019/2180 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/523814700)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/523814700) ⚠ Bedesten künyesindeki karar tarihi (06.03.2019) metindeki hüküm tarihiyle (05.03.2019) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 O halde, somut olayda her üç boşanma davasındaki deliller birlikte değerlendirilerek, tüm kusurlu davranışlar birlikte ele alınıp, taraflar için bir kez kusur oranı belirlendikten sonra, davacı-karşı davalı kadının maddi-manevi tazminat talepleri konusunda, bir kez hüküm kurulması gerekirken, evlilik birliğinin sarsılması sebebine dayalı boşanma davalarında asıl dava da ayrı birleşen davalarda (dava ve karşı davada) ayrı kusur belirlenip, maddi-manevi tazminat talepleri hakkında iki ayrı hüküm (ret ve kısmen kabul) kurulması bozmayı gerektirmiştir.
 
@@ -144,7 +144,7 @@ Dairemizin 31.05.2016 tarihli bozma ilamında da belirtildiği üzere; araların
 
 ## Yargıtay 2. HD 2019/1618 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/498996800)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/498996800) ⚠ Bedesten künyesindeki karar tarihi (25.02.2019) metindeki hüküm tarihiyle (18.02.2019) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Dava; karşılıklı açılan Türk Medeni Kanunu'nun 166/1 maddesinde düzenlenen evlilik birliğinin temelinden sarsılması hukuki nedenine dayalı boşanma davası olup ilk derece mahkemesince yapılan yargılama sonucunda; her iki boşanma davasının kabulü ile tarafların boşanmalarına, davacı-karşı davalı kadın lehine dava tarihinden karar kesinleşinceye kadar hükmedilen aylık 175,00 TL tedbir nafakasının kararın kesinleşmesine müteakip 200,00 TL yoksulluk nafakası olarak her ay davacı-karşı davalıdan alınarak davalı-karşı davacıya verilmesine, yine davalı-karşı davacı kadın lehine 3.000,00 TL maddi, 2.000,00 TL manevi tazminatın karar kesinleşme tarihinden itibaren işleyecek yasal faizi ile birlikte davacı-karşı davalıdan alınarak davalı-karşı davacıya verilmesine karar verilmiş, ilk derece mahkemesince verilen 14.02.2017 tarihli bu karar davacı-karşı davalı erkek tarafından, kusur belirlemesi, tazminatlar, nafakalar yönünden, davalı-karşı davacı kadın tarafından ise kusur belirlemesi, tazminat miktarları yönünden istinaf edilmiştir.
 

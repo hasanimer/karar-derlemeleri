@@ -42,7 +42,7 @@ O halde, Mahkemece, tarafların sosyal ve ekonomik durumları, tazminata esas ol
 
 ## Yargıtay 2. HD 2025/5257 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158419900)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158419900) ⚠ Bedesten künyesindeki karar tarihi (26.05.2025) metindeki hüküm tarihiyle (16.04.2025) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 3.4721 sayılı Türk Madeni Kanunu'nun 174 üncü maddesinin birinci fıkrasında mevcut veya beklenen menfaatleri boşanma yüzünden zedelenen kusursuz veya daha az kusurlu olan tarafın, kusurlu taraftan uygun bir maddî tazminat isteyebileceği, aynı maddenin ikinci fıkrasında boşanmaya sebep olan olaylar yüzünden kişilik hakkı saldırıya uğrayan tarafın, kusurlu olan diğer taraftan manevî tazminat olarak uygun miktarda bir para ödenmesini isteyebileceği öngörülmüştür. Yukarıda (2) numaralı paragrafta açıklandığı üzere, evlilik birliğinin sarsılmasına sebep olan olaylarda tazminat isteyen davacı-davalı kadının ağır ya da eşit kusurlu olmadığı, erkeğin kusurlu eylemlerinin kadının kişilik haklarına saldırı teşkil ettiği ve boşanma sonucu bu eşin, en azından diğerinin maddî desteğini yitirdiği anlaşılmıştır.
 O halde, mahkemece, tarafların sosyal ve ekonomik durumları, tazminata esas olan fiilin ağırlığı, 4721 sayılı Kanun'un 4 üncü maddesi ile 6098 sayılı Türk Borçlar Kanunu'nun 50 inci ve 51 inci maddelerinde düzenlenen hakkaniyet kuralları da dikkate alınarak davacı-davalı kadın yararına uygun miktarda maddî ve manevî tazminata hükmedilmesi gerekirken, hatalı kusur belirlemesinin sonucu olarak yazılı şekilde hüküm kurulması doğru görülmemiş, bozmayı gerektirmiştir.

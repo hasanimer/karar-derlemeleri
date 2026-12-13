@@ -189,7 +189,7 @@ SONUÇ: Yukarıda (1) ve (2) nolu bentte açıklanan nedenlerle davacı vekilini
 
 ## Yargıtay 17. HD 2018/8891 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/485646200)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/485646200) ⚠ Bedesten künyesindeki karar tarihi (09.10.2018) metindeki hüküm tarihiyle (10.10.2018) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalı ... ve ... vekili cevap dilekçesinde; müvekkillerinin borçlarını ödemek için davaya konu malları, birlikte hissedarı oldukları kardeşleri ...'e sattıklarını, satışın gerçek olup bundan daha doğal birşey olamayacağını belirterek davanın reddini savunmuştur.
 

@@ -165,7 +165,7 @@ SONUÇ;Yukarıda 1. bentte açıklanan nedenlerle davalının diğer temyiz itir
 
 ## Yargıtay 14. HD 2011/5608 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/761489300)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/761489300) ⚠ Bedesten künyesindeki karar tarihi (12.04.2011) metindeki hüküm tarihiyle (26.04.2011) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı, davalının işletmekte olduğu otelin su sporları bölümünü 13.04.2005 başlangıç tarihli sözleşmeyle kiraladığını, kiranın 2 yıl süreli olduğunu, ancak davalının 02.06.2006 tarihli ihtarı ile sözleşmeyi haksız feshettiğini, haksız fesih sebebiyle 100.000,-EURO kar kaybı zararının davalıdan tahsiline karar verilmesini istemiştir.
 

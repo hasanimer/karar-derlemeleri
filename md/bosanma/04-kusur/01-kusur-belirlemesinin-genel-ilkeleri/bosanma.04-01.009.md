@@ -203,7 +203,7 @@ Dairemiz 14.12.2023 tarihli ilamı ile davalı-karşı davacı erkeğe Mahkemece
 
 ## Yargıtay 2. HD 2024/6238 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1120842300)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1120842300) ⚠ Bedesten künyesindeki karar tarihi (23.09.2024) metindeki hüküm tarihiyle (14.10.2023) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Tarafların tespit edilen ekonomik ve sosyal durumlarına, boşanmaya yol açan olaylardaki kusur derecelerine, paranın alım gücüne, kişilik haklarına yapılan saldırının ağırlığına nazaran davacı-davalı kadın yararına hükmolunan manevî tazminat azdır. 4721 sayılı Kanun'un 4 üncü maddesindeki hakkaniyet ilkesi ile 6098 sayılı Kanun'un 50 nci ve 51 inci madde hükümleri nazara alınarak, 4721 sayılı Kanun'un 174 üncü maddesinin ikinci fıkrası uyarınca kadın yararına daha uygun miktarda manevî tazminat takdiri gerekirken, yazılı şekilde hüküm kurulması bozmayı gerektirmiştir.
 

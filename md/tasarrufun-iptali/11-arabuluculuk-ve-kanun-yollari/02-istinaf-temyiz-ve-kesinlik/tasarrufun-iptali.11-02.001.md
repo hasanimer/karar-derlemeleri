@@ -172,7 +172,7 @@ Dosya içeriğine göre, alacağın dayandığı Bakırköy 13.İcra Müdürlü�
 
 ## Yargıtay 4. HD 2025/6376 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1171128300)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1171128300) ⚠ Bedesten künyesindeki karar tarihi (22.04.2025) metindeki hüküm tarihiyle (24.04.2025) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Dosya içeriğine göre, dava dosyasının dayanağı olan Büyükçekmece 2. İcra Müdürlüğü'nün 2014/ 5126 E. sayılı icra dosyası alacağı olarak 70.797,29 TL takibe konu edildiğini, dava konusu gayrımenkulün tasarruf tarihindeki gerçek değerinin ise 269.000,00 TL olduğu tasarrufun iptali davalarında düşük bedel hangisi ise (onun) üzerinden temyiz sınırının belirleneceği anlaşılmış olup, dava, konusu itibari ile Bölge Adliye Mahkemesinin karar tarihi itibari ile kesinlik sınırı olan 107.090,00 TL’nin altında kalmaktadır.
 

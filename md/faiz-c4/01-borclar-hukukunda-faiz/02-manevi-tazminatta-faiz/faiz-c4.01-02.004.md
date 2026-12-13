@@ -213,7 +213,7 @@ SONUÇ:Temyiz elden hükmün 2. bentte gösterilen nedenlerle kararın hüküm f
 
 ## Yargıtay 4. HD 2007/16428 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/855275300)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/855275300) ⚠ Bedesten künyesindeki karar tarihi (26.12.2007) metindeki hüküm tarihiyle (29.12.2007) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 …
 

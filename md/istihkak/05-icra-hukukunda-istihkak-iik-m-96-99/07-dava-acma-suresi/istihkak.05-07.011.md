@@ -153,7 +153,7 @@ SONUÇ:Yukarıda açıklanan nedenlerle davacı 3.kişi vekilinin temyiz itirazl
 
 ## Yargıtay 17. HD 2011/8396 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/792184100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/792184100) ⚠ Bedesten künyesindeki karar tarihi (29.09.2011) metindeki hüküm tarihiyle (22.09.2011) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı (üçüncü kişi), ... 2. İcra Müdürlüğü’nün 2010/562 Takip sayılı dosyasında evinin önünde yapılan 18.10.2010 günlü hacze konu ... plakalı traktörü noterde yapılan sözleşme ile 23.11.1995’te satın aldığını, belirterek istihkak iddiasının kabulü ile haczin kaldırılmasına karar verilmesini istemiştir.
 

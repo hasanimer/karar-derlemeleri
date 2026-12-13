@@ -69,7 +69,7 @@ H Ü K Ü M: Yukarıda açıklanan gerekçe ile:1-Davalılar vekilinin HMK’nun
 
 ## İstanbul BAM 16. HD 2024/1421 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1066330800)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1066330800) ⚠ Bedesten künyesindeki karar tarihi (26.09.2024) metindeki hüküm tarihiyle (25.09.2024) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 İHTİYATİ TEDBİR KABUL KARARI: İstanbul 4.Asliye Ticaret Mahkemesi'nin 07/03/2024 tarih ve 2024/150 Esas sayılı ara kararıyla; "İcra takibinden sonra açılan iş bu menfi tespit davasında ihtiyati tedbir için aranan yaklaşık ispat şartı koşullarının oluştuğu kanaatine varılmakla, iş bu dava sonuçlanıncaya kadar icra veznesindeki paranın % 20 oranında teminat karşılığı tedbiren davalı alacaklıya ödenmemesine" şeklinde gerekçe ile "İİK 72/3.maddesine göre İstanbul ... İcra Müdürlüğü'nün ... esas sayılı takibe konu alacağın takdiren, takip talebinde yazılı alacağın (2.926.294,43 TL) % 20 si kadar nakit teminat (592.458, 88 TL) yatırıldığında veya bu değerde banka teminat mektubu ibraz edildiğinde icra veznesine yatırılacak borca ilişkin paranın alacaklıya ihtiyati tedbir yolu ile ödenmesinin engellenmesine" karar verilmiştir.
 

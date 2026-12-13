@@ -118,7 +118,7 @@ SONUÇ: Yukarıda 1. bentte yazılı nedenlerle davacı karşı davalının diğ
 
 ## Yargıtay 15. HD 2016/333 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/171255600)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/171255600) ⚠ Bedesten künyesindeki karar tarihi (18.02.2016) metindeki hüküm tarihiyle (21.01.2016) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı .. .. ile davalı .. .. arasındaki davadan dolayı 3. Asliye Hukuk Hakimliğince verilen gün ve sayılı hükmü düzelterek onayan Dairemizin 26/01/2015 gün ve 2014/6838-2015/380 sayılı ilâmı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış, eksiklik nedeniyle mahalline iade edilen dosya ikmâl edilerek gelmiş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
 

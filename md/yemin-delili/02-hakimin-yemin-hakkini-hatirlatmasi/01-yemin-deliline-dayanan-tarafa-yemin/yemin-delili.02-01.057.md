@@ -49,7 +49,7 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 3. HD 2010/21128 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/978530400)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/978530400) ⚠ Bedesten künyesindeki karar tarihi (21.12.2010) metindeki hüküm tarihiyle (22.12.2010) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Mahkemece, davanın reddine karar verilmiş, iş bu karar Dairemiz tarafından “ MK. mad. 6 gereğince kural olarak herkes iddiasını ispat etmekle yükümlüdür.
 
@@ -131,7 +131,7 @@ SONUÇ:Temyiz edilen hükmün yukarıda 2/a-b bentlerinde gösterilen sebeplerle
 
 ## Yargıtay 13. HD 2010/18276 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/776687700)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/776687700) ⚠ Bedesten künyesindeki karar tarihi (29.12.2010) metindeki hüküm tarihiyle (28.12.2010) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacılar, 2007 yılı hasat sonucu elde edilen pamuk ve mısırı davalı tarafa teslim ettikleri halde davalıların fatura tanzim edip vermediklerini, fatura alamadıkları için destekleme pirimi alamadıklarını ileri sürerek 7510,00 TL doğrudan gelir desteği alacaklarının faizi ile tahsiline karar verilmesini istemişlerdir.
 
@@ -272,7 +272,7 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarını
 
 ## Yargıtay 13. HD 2010/12664 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/773030400)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/773030400) ⚠ Bedesten künyesindeki karar tarihi (04.10.2010) metindeki hüküm tarihiyle (05.10.2010) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı, birlikte lokanta işletmek hususunda davalı ile anlaşarak bu konuda yazılı sözleşme yaptıklarını, ancak davalının sözleşme hükümlerine uymaması nedeniyle adi ortaklığın fiilen kurulamadığını, davalının ödenen 70.000.00 TL.nın iade etmediğini ileri sürerek 70.000.00 TL.nin faizi ile birlikte tahsilini istemiştir.
 

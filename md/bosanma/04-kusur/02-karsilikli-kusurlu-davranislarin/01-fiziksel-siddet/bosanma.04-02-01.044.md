@@ -144,7 +144,7 @@ Yapılan soruşturma ve toplanan delillerden; davacı-karşı davalı kadının 
 
 ## Yargıtay 2. HD 2013/24262 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/83634600)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/83634600) ⚠ Bedesten künyesindeki karar tarihi (30.10.2013) metindeki hüküm tarihiyle (25.10.2013) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Yukarıdaki bentte açıklandığı gibi boşanmaya sebep olan olaylarda kusur tamamen davacı-davalı kocaya aittir. Kusursuz olan eş, diğer taraftan maddi tazminat talep edebilir (TMK. md. 174/9). O halde, davalı-davacı kadının maddi tazminat talebinin eşit kusurlu olduğu gerekçesiyle reddine karar verilmesi isabetsiz olmuş, bozmayı gerektirmiştir.
 
@@ -180,7 +180,7 @@ Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeple
 
 ## Yargıtay 2. HD 2013/22798 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/83387800)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/83387800) ⚠ Bedesten künyesindeki karar tarihi (07.10.2013) metindeki hüküm tarihiyle (03.10.2013) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Mahkemece taraflar eşit kusurlu kabul edilerek boşanma kararı verilmiş ise de toplanan delillerden davalı kocanın eşine şiddet uyguladığı, annesinin evliliğe müdahalesine sessiz kaldığı, eşini akrabalarının evine bıraktığı, kadının akrabaları ile görüşmesini engellediği, hakaret ettiği, kadının kardeşini arayıp eşini götürmesini istediği, davacı kadının da kıskançlık yaptığı, evlilik birliğinin temelden sarsılmasına neden olan olaylarda, davalı kocanın daha fazla kusurlu olduğu anlaşılmaktadır. Hal böyle iken tarafların eşit kusurlu kabul edilmesi ve bu hatalı kusur tespitine bağlı olarak davacı-kadının maddi ve manevi tazminat isteklerinin reddedilmesi doğru değildir.
 

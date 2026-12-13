@@ -151,7 +151,7 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davacı tarafın tüm, d
 
 ## Yargıtay 8. HD 2020/7363 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/626031300)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/626031300) ⚠ Bedesten künyesindeki karar tarihi (18.11.2020) metindeki hüküm tarihiyle (08.11.2020) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili, vekil edenine ait 629 ada 29 parsele, davalılar tarafından müdahalede bulunulduğunu belirterek, davalıların müdahalesinin önlenmesini ve davalılara ait yapıların kâl’ine karar verilmesini talep etmiştir.
 

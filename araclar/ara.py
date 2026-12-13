@@ -227,6 +227,8 @@ def yuru(kod_listesi):
 # ----------------------------------------------------------------------------- parça dosyası
 
 _YAML_KACIS = re.compile(r"\\(.)")
+# künyenin altındaki UYAP tam metin bağlantısı (ve varsa ⚠ uyarısı) alıntı değildir: aranmaz, özete girmez
+_BAGLANTI_ONEK = "[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/"
 
 
 def dosya_coz(satirlar):
@@ -293,14 +295,15 @@ def dosyada_ara(yol, s, sozcukler):
     dizin = yol.rsplit("/", 1)[0] + "/"
     cikti = []
     for satir, bas, son in kararlar:
+        aralik = [j for j in range(bas, son) if not satirlar[j].startswith(_BAGLANTI_ONEK)]
         if s.b:
             katli = " ".join((katli_satirlar[satir - 1][3:] + " › " + katli_konu).split())
         else:
-            katli = " ".join(" ".join(katli_satirlar[bas:son]).split())
+            katli = " ".join(" ".join(katli_satirlar[j] for j in aralik).split())
         if any(t not in katli for t in s.terimler):
             continue
         kunye = satirlar[satir - 1][3:]
-        govde = " ".join(" ".join(satirlar[bas:son]).split())
+        govde = " ".join(" ".join(satirlar[j] for j in aralik).split())
         ozgun = " ".join((kunye + " › " + konu_yolu).split()) if s.b else govde
         if len(ozgun) != len(katli):
             katli = katla_esit(ozgun)

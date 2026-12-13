@@ -72,7 +72,7 @@ Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeple
 
 ## Yargıtay 2. HD 2016/8835 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/202736600)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/202736600) ⚠ Bedesten künyesindeki karar tarihi (03.05.2016) metindeki hüküm tarihiyle (02.05.2016) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Tarafların tespit edilen ekonomik ve sosyal durumlarına, paranın alım gücüne, kişilik haklarına, özellikle aile bütünlüğüne yapılan saldırının ağırlığına, manevi tazminat isteyenin boşanmaya yol açan olaylarda ağır ya da eşit kusurlu olmadığı anlaşılmasına nazaran davalı-karşı davacı kadın yararına hükmolunan manevi tazminat azdır. Türk Medeni Kanununun 4. maddesindeki hakkaniyet ilkesi ile, Türk Borçlar Kanununun 52. ve 58. maddeleri nazara alınarak daha uygun miktarda manevi tazminat (TMK m. 174/2) takdiri gerekirken, yazılı şekilde hüküm kurulması bozmayı gerektirmiştir.
 
@@ -126,7 +126,7 @@ Tarafların tespit edilen ekonomik ve sosyal durumlarına, paranın alım gücü
 
 ## Yargıtay 2. HD 2016/7320 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/215254800)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/215254800) ⚠ Bedesten künyesindeki karar tarihi (11.04.2016) metindeki hüküm tarihiyle (12.04.2016) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Tarafların tespit edilen ekonomik ve sosyal durumlarına, paranın alım gücüne, kişilik haklarına, özellikle aile bütünlüğüne yapılan saldırının ağırlığına, manevi tazminat isteyenin boşanmaya yol açan olaylarda ağır ya da eşit kusurlu olmadığı anlaşılmasına nazaran davacı erkek yararına hükmolunan manevi tazminat azdır. Türk medeni Kanununun 4. maddesindeki hakkaniyet ilkesi ile Borçlar Kanununun 44. ve 49. maddeleri nazara alınarak daha uygun miktarda manevi tazminat (TMK m. 174/2) takdiri gerekirken yazılı şekilde hüküm kurulması bozmayı gerektirmiştir.
 

@@ -183,7 +183,7 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunu
 
 ## İstanbul BAM 14. HD 2022/958 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/787063500)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/787063500) ⚠ Bedesten künyesindeki karar tarihi (30.06.2022) metindeki hüküm tarihiyle (07.07.2022) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Dolayısıyla davacı banka tarafından aynı alacaktan dolayı hem alacak hem itirazın iptali davası açılamayacağı, alacağın 13/07/2015 tarihli kredi sözleşmesinden kaynaklı olduğunun tüm tarafların kabulünde ve delil ve belgelerle doğrulandığı, alacaklı banka tarafından itirazın iptali davası alacak davasına dönüştürülmekle, alacak olarak davalılardan tahsiline karar verildiği, ancak takibin derdestliğini devam ettirdiği, işbu dosya ile mahkememizin 2018/692 Esas sayılı dava dosyası ile birleşen İstanbul 2 Asliye Ticaret Mahkemesinin 30127/973 esas sayılı dosyasında, borçlu- davacılar tarafından menfi tespit davası açılmasında hukuki yararları bulunduğu anlaşılmakla, birleşen davanın kabulüne, davacı ...
 

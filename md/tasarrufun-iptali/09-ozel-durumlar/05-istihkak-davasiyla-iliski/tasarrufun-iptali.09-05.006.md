@@ -382,7 +382,7 @@ SONUÇ: Yukarıda açıklanan nedenlerle Dairemizin 2.2.2006 tarihli 2005-6754 E
 
 ## Yargıtay 19. HD 2006/5557 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/889591800)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/889591800) ⚠ Bedesten künyesindeki karar tarihi (25.05.2006) metindeki hüküm tarihiyle (22.05.2006) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Mahkemece, ...Bankası A.Ş.’nin alacağının daha önce uygulanan ihtiyati hacizle teminat altına alındığı, tekrar ihtiyati haciz istenemeyeceği gerekçesiyle ihtiyati haczin kaldırılmasına karar verilmiş, hüküm banka vekili tarafından temyiz edilmiştir.
 

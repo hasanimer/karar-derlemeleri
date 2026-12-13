@@ -220,13 +220,13 @@ Mahkemece; davalı erkeğin tamamen kusurlu olduğundan bahisle tarafların boş
 
 ## Yargıtay 2. HD 2016/14421 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/327367300)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/327367300) ⚠ Bedesten künyesindeki karar tarihi (01.11.2016) metindeki hüküm tarihiyle (03.11.2016) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Mahkemece, boşanmaya sebep olan olaylarda davacı erkeğin ağır kusurlu olduğu kabul edilerek tarafların boşanmalarına karar verilmiş ise de, yapılan yargılama ve toplanan delillerden; tarafların kabul edilen ve ve gerçekleşen kusurlu davranışları yanında davalı kadının eşine sürekli hakaret ettiği de gerçekleşmiştir. Bu nedenle boşanmaya sebep olan olaylarda tarafların eşit kusurlu oldukları anlaşılmaktadır. Gerçekleşen bu duruma göre davacı erkeğin ağır kusurlu olduğunun kabulü ile bu hatalı kusur belirlemesine bağlı olarak davalı kadın lehine maddi tazminata (TMK m. 174/1) hükmedilmesi usul ve yasaya aykırı olup bozmayı gerektirmiştir.
 
 ## Yargıtay 2. HD 2016/14406 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/327366000)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/327366000) ⚠ Bedesten künyesindeki karar tarihi (01.11.2016) metindeki hüküm tarihiyle (03.11.2016) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı-davalı kadın, bu davadan önce 14/05/2014 tarihinde açtığı boşanma davasından, 04/06/2014 tarihinde barıştıkları gerekçesiyle feragat etmiştir. Mahkemece davalı- davacı erkek ağır kusurlu kabul edilerek tarafların boşanmalarına karar verilmiş ise de, yapılan yargılama ve toplanan delillerden; davalı-davacı erkeğe kusur olarak yüklenen “Eşine sinkaflı küfürler etmesi" vakıasının davacı kadının feragatından önce gerçekleştiği ve evlilik birliği bu olaydan sonra devam ettiğine göre davacı-davalı kadının, davalı-davacı erkeğin önceki döneme ait kusurlu davranışlarını affettiği, en azından hoşgörü ile karşıladığı kabul edilmelidir. Bu durumda affedilen veya hoşgörü ile karşılanan olaylar taraflara kusur olarak yüklenemez. Dosya kapsamından davalı-davacı erkeğin birlik görevlerini yerine getirmediği, eşi ve çocuklarına ilgisiz olduğu, davacı-davalı kadının da eşine mesajlarla hakaretler ettiği anlaşılmaktadır. Gerçekleşen bu durumda boşanmaya sebep olan olaylarda tarafların eşit kusurlu olduklarının kabulü ile davacı-davalı kadının tazminat taleplerinin reddine karar verilmesi gerekirken, bu hatalı kusur belirlemesine bağlı olarak kadın lehine maddi ve manevi tazminata ( TMK m.
 174/1-2) hükmedilmesi usul ve yasaya aykırı olup bozmayı gerektirmiştir.

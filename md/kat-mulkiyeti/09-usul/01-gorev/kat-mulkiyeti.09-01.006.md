@@ -377,7 +377,7 @@ Kat mülkiyetli bağımsız bölümlerle ilgili uyuşmazlıkların Kat Mülkiyet
 
 ## Yargıtay 18. HD 2012/1107 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/797115700)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/797115700) ⚠ Bedesten künyesindeki karar tarihi (19.01.2012) metindeki hüküm tarihiyle (07.02.2012) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 634 sayılı Kat Mülkiyeti Yasası'nın ek birinci maddesi hükmü uyarınca bu Yasanın uygulanmasından doğan her türlü anlaşmazlığın sulh hukuk mahkemesinde çözümleneceği gözetilerek davaya sulh hukuk mahkemesinde bakılmak üzere görevsizlik kararı verilmesi gerekirken, asliye hukuk mahkemesince işin esası hakkında hüküm kurulmasının doğru olmaması nedeniyle kararın bozulması gerekirken onandığı anlaşıldığından, davacı vekilinin yerinde görülen karar düzeltme isteminin kabulüne, Dairenin 04.04.2011 gün ve 2011/3124 Esas, 2011/4378 Karar sayılı onama kararının kaldırılmasına, yerel mahkemenin kat irtifakının iptali isteminin reddine ilişkin kararının yukarıda açıklanan gerekçe ile BOZULMASINA, 07.02.2012 gününde oybirliğiyle karar verildi.
 

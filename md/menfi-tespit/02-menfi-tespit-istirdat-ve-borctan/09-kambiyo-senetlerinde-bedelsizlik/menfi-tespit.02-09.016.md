@@ -215,7 +215,7 @@ Davacı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun
 
 ## İzmir BAM 17. HD 2023/170 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/865316400)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/865316400) ⚠ Bedesten künyesindeki karar tarihi (26.01.2023) metindeki hüküm tarihiyle (25.01.2023) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Somut uyuşmazlıkta İzmir 6.İcra Dairesi'nin 2020/10660 Esas sayılı icra takip dosyasının alacaklısı senedi ciro yoluyla iktisap ettiği anlaşılan dava dışı Türkiye ... Bankası A.Ş. olup, takip dosyası içeriğindeki bonoların üzerinde teminat kaydı bulunmadığına göre takip alacaklısı Türkiye ... Bankası A.Ş.'nin kötü niyeti ispat edilmedikçe bedelsizlik definin takip alacaklısına yönetilmesi mümkün değildir. Davacı tarafça takip alacaklısının kötü niyeti hususunda yaklaşık ispata yarar bilgi ve belgeler sunulmadığı gibi takip alacaklısı Türkiye ... Bankası A.Ş. dosyamızda taraf olarak yer almamakta olup 3. Kişinin haklarının doğrudan etkilenebileceği şekilde tedbir hükmü kurulması usul ve yasaya uygun değildir.
 

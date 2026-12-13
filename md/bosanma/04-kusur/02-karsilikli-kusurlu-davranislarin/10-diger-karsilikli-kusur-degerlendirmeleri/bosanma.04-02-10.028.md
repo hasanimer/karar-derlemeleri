@@ -248,7 +248,7 @@ Boşanma yüzünden yoksulluğa düşecek taraf, kusuru daha ağır olmamak koş
 
 ## Yargıtay 2. HD 2020/5474 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/616328700)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/616328700) ⚠ Bedesten künyesindeki karar tarihi (05.11.2020) metindeki hüküm tarihiyle (10.11.2020) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle davacı-karşı davalı kadın tarafından açılan boşanma davasında yapılan yargılama sonucunda, erkeğe kusur olarak yüklenen "Davacı-karşı davalı kadının ailesi ve arkadaşlarından uzak tuttu, görüştürmedi" vakıasına davacı-karşı davalı kadın tarafından dayanılmadığının, usulünce dayanılmayan bu eylemlerin erkeğe kusur olarak yüklenemeyeceğinin, fakat kabul edilen ve gerçekleşen diğer vakıalara göre erkeğin yine de ağır kusurlu olduğunun anlaşılmasına göre, yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine, peşin alınan harcın mahsubuna ve 267.80 TL. temyiz başvuru harcı peşin alındığından başkaca harç alınmasına yer olmadığına, dosyanın ilk derece mahkemesine, karardan bir örneğinin ilgili bölge adliye mahkemesi hukuk dairesine gönderilmesine oybirliğiyle karar verildi. 10.11.2020 (Salı)…
 

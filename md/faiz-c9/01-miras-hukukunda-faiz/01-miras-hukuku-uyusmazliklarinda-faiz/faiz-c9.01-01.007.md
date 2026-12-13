@@ -71,7 +71,7 @@ Bu durumda, ilk derece mahkemesince, davalının davacılar murisi adına bankay
 
 ## Samsun BAM 3. HD 2023/285 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/869041700)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/869041700) ⚠ Bedesten künyesindeki karar tarihi (21.02.2023) metindeki hüküm tarihiyle (22.02.2023) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalı vekilinin cevap dilekçesinde özetle; görevli mahkemenin ticaret mahkemesi olduğunu belirterek görev itirazında bulunmuş, davalı ....'nun dava öncesinde müvekkiline yapılan başvurularda destekten yoksun kalma tazminatı talep eden hak sahipleri arasında yer almadığını, işbu davada taraf olarak dava açmasının söz konusu olmadığını belirterek, bu davacı yönünden husumet yokluğu, diğer davacılar yönünden de görev yönünden dava şartı yokluğu nedeniyle davanın reddine karar verilmesini talep ettiği anlaşılmıştır.
 

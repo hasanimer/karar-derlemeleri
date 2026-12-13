@@ -98,7 +98,7 @@ SONUÇ : Şikayetçinin temyiz itirazlarının kısmen kabulü ile Eskişehir 3.
 
 ## Yargıtay 17. HD 2012/6739 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/809218100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/809218100) ⚠ Bedesten künyesindeki karar tarihi (24.05.2012) metindeki hüküm tarihiyle (25.05.2012) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 İstihkak ve şikayet davaları süre, harç, yargılama prosedürü ve temyiz inceleme yeri yönünden farklı usule tabi olduğundan mahkemece davacı 3.kişi tarafından açılan istihkak davası ile alacaklı tarafından açılan şikayet davasına ayrı ayrı bakılması gerekirken davaların birleştirilmesi doğru görülmemiştir. Mahkemece davalar tefrik edilerek yargılamaya istihkak ve memur muamalesini şikayet olarak ayrı ayrı bakılmalı ve sonucuna göre ayrı ayrı karar verilmesi gereğine değenilmiştir.
 
@@ -206,7 +206,7 @@ SONUÇ :Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukar�
 
 ## Yargıtay 12. HD 2011/17856 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/61485400)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/61485400) ⚠ Bedesten künyesindeki karar tarihi (04.10.2011) metindeki hüküm tarihiyle (03.10.2011) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Şikayetçiler icra mahkemesine başvurarak İİK'nun 133. maddesine dayalı olarak ihalenin feshini istemişlerdir. Bu maddede para cezası öngörülmediğinden istemi reddedilen şikayetçilerin para cezası ile sorumlu tutulmaları isabetsiz olup, kararın bu nedenle bozulması gerekir ise de, anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden kararın düzeltilerek onanması yoluna gidilmiştir.
 

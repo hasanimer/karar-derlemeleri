@@ -76,7 +76,7 @@ HÜKÜM:Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.b.1 maddesi uyarı
 
 ## İstanbul BAM 12. HD 2024/1736 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1101968700)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1101968700) ⚠ Bedesten künyesindeki karar tarihi (28.11.2024) metindeki hüküm tarihiyle (27.11.2024) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 …
 

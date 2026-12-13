@@ -170,7 +170,7 @@ Tasfiyenin B.K.nun 538. ve devamı maddeleri gereğince yapılması için mahkem
 
 ## Yargıtay 13. HD 2008/13727 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/838780000)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/838780000) ⚠ Bedesten künyesindeki karar tarihi (17.11.2008) metindeki hüküm tarihiyle (18.11.2008) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Dava, adi ortaklıktan kaynaklanan kar pay alacağının tahsili istemine ilişkindir.
 

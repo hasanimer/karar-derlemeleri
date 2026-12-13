@@ -172,7 +172,7 @@ SONUÇ :Temyiz edilen hükmün yukarıda 2.bentte gösterilen sebeple BOZULMASIN
 
 ## Yargıtay 2. HD 2013/16195 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/83340800)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/83340800) ⚠ Bedesten künyesindeki karar tarihi (06.06.2013) metindeki hüküm tarihiyle (11.06.2013) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalı-davacı kadın 14.12.2009 tarihli birleştirilen davası ile kendisi ve müşterek çocuk için nafaka talep etmiş (TK.md.197) nispi harcını da yatırmıştır. Boşanma davasının açılmasıyla birlikte, mahkemece: re'sen kadın ve müşterek çocuk yararına tedbir nafakasına hükmedilmiştir (TMK md. 169). Mahkemece, Türk Medeni Kanunun 169.maddesi uyarınca takdir edilen tedbir nafakası açılan boşanma davası kapsamında alınan geçici nitelikteki bir önlem olarak hakim tarafından yargılama sırasında kaldırılmadığı takdirde boşanma davasından verilen kararın kesinleşmesi ile sona erer. Oysa Türk Medeni Kanununu 197. maddesi uyarınca talep edilen nafaka bağımsız bir talep ve davanın konusu olarak, eşlerin ayrı yaşama durumunun devamı süresince geçerli olur. Bu bakımdan ; boşanma davası için verilen tedbir nafakası kadının bağımsız nafaka davası hakkında karar verilmesine engel teşkil etmeyip, davalı-karşı davacı kadının Türk Medeni Kanununun 197.maddesine dayanan bağımsız tedbir nafakası talebi hakkında olumlu ya da olumsuz bir hüküm kurulmamış olması doğru görülmemiştir (HMK. md. 26).
 
@@ -259,7 +259,7 @@ SONUÇ:Temyiz edilen hükmün yukarıda gösterilen sebeple BOZULMASINA …
 
 ## Yargıtay 3. HD 2013/5558 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/254951800)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/254951800) ⚠ Bedesten künyesindeki karar tarihi (02.04.2013) metindeki hüküm tarihiyle (26.03.2013) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacılar vekili ....04.2012 tarihli dilekçesi ile; müvekkili davacı ... ile davalının ........1997 tarihinde evlendiklerini, bu evliliklerinden ... çocuklarının bulunduğunu, tarafların 2010 yılı Kasım ayından beri ayrı yaşadıklarını; davalının, müvekkillerine ekonomik anlamda bakmadığını iddia ederek; davacı eş ve çocuklar için, ayrı ayrı 400 TL olmak üzere toplam 1600 TL tedbir nafakasına karar verilmesini talep ve dava etmiştir.
 

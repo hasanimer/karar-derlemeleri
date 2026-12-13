@@ -229,7 +229,7 @@ Velâyetin düzenlenmesinde asıl olan çocuğun üstün yararıdır. Mahkemece 
 
 ## Yargıtay 2. HD 2025/6791 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161257200)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161257200) ⚠ Bedesten künyesindeki karar tarihi (02.07.2025) metindeki hüküm tarihiyle (01.07.2025) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Velâyet; sadece anne ve babaya tanınan, ergin olmayan çocuklarının veya kısıtlanmış ergin çocuklarının kişi varlığına, malvarlığına ve bu iki husus hakkında onları temsiline ilişkin sahip oldukları hakların ve yükümlülüklerin bütününe denir (...: Türk Medeni Kanunu C.2, Aile Hukuku, İstanbul 2002, s. 400). Velayet, çocuk ergin oluncaya kadar onunla ilgili alınması zorunlu kararları alma hususunda veliye sorumluluk yükler ve onları yetkili kılar. Bu bakımdan modern hukukta velayet, bir hak olduğu kadar aslında çocuğun üstün yararının sağlanması bakımından yetki ve sorumluluk da içerdiğinden, hak ve yükümlülüklerin toplamı olarak kabul edilmektedir. Velâyetin nihai amacı, henüz erginliğe ulaşmamış küçüğün, ileride bir yetişkin olarak gelecekteki hayata hazırlanmasını sağlamaktır (... Hukuku Çocuk Haklarının Korunması, 2012 s.220). Velayet bu haliyle sadece anne babayı çocuğa karşı sorumlu kılmayıp aynı zamanda çocuğun iş ve eylemleri nedeniyle dış dünyaya karşı da sorumlu kılar. Bu nedenle 4721 sayılı Kanun’un 344. maddesi, anne ve baba, velayet hakları çerçevesinde üçüncü kişilere karşı çocukların yasal temsilcisi sıfatını taşıdıklarını hüküm altına almıştır.
 

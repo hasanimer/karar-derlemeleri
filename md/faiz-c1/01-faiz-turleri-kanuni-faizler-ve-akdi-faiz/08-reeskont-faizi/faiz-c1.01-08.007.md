@@ -107,7 +107,7 @@ SONUÇ:Yukarıda (2) No'lu bentte yazılı nedenlerle davacı vekilinin faizin n
 
 ## Yargıtay 8. HD 2012/12682 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/988565200)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/988565200) ⚠ Bedesten künyesindeki karar tarihi (20.12.2012) metindeki hüküm tarihiyle (27.12.2012) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Bu durumda Mahkemece yukarıda ifade edilen Yargıtay'ın yerleşmiş içtihatları ve ilam hükmü nazara alınarak, takip öncesi istenen faiz miktarının ilamda belirtilen reeskont faiz oranlarına göre hesaplanması için bilirkişiden ek rapor alınarak oluşacak sonuca göre yine takip sonrası için uygulanacak faiz oranının da reeskont faiz oranları dikkate alınarak düzeltilmesine karar verilmesi gerekirken, hatalı bilirkişi raporu ve eksik inceleme ile yazılı şekilde hüküm kurulması isabetsizdir. Dairemizce açıklanan nedenlerle kararın bozulması
 

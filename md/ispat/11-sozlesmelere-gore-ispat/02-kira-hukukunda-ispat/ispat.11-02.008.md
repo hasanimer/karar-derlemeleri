@@ -267,7 +267,7 @@ SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle davacı vekilinin tahliye
 
 ## Yargıtay 8. HD 2018/11108 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/420594700)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/420594700) ⚠ Bedesten künyesindeki karar tarihi (10.04.2018) metindeki hüküm tarihiyle (27.03.2018) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Takip dayanağı kira sözleşmesinin varlığı hususunda bir uyuşmazlık bulunmamaktadır. Uyuşmazlık aylık kira bedeline yöneliktir. Takip dayanağı kira sözleşmesinde aylık kiranın 280,00 TL olacağı kararlaştırılmış, artış şartı öngörülmemiştir. Aylık kira miktarını ispat yükü kiraya verene, ödeme savunmasını ispat yükü de kiracıya aittir. Alacaklı kira parasının ne miktar olduğunu İcra İflas Kanunu’nun 68. maddesinde sayılan belgelerle kanıtlayamadığına göre davalının beyan ettiği aylık kira bedeli kabul edilmelidir. Davalı kiracı, aylık 280,00 TL olan kira bedelinin ödendiğini ve istenemeyeceğini ileri sürmüşse de, İİK' nun 269/c maddesinde belirtildiği şekilde kira parasını ödediğini kanıtlayamamıştır. Bu durumda Mahkemece aylık kira bedelinin 280,00 TL olduğu kabul edilerek itirazın kaldırılmasına karar verilmesi gerekirken, aylık kira bedelinin 420,00 TL olduğu benimsenerek yazılı gerekçe ile itirazın tümden kaldırılmasına karar verilmesi doğru değildir.
 

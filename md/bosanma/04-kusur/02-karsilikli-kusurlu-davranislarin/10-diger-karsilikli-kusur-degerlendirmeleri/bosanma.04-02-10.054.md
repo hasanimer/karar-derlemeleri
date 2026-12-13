@@ -119,7 +119,7 @@ Yapılan yargılama ve toplanan delillerden, yukarıda 1. bentte de açıklandı
 
 ## Yargıtay 2. HD 2017/11094 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/371825500)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/371825500) ⚠ Bedesten künyesindeki karar tarihi (16.10.2017) metindeki hüküm tarihiyle (06.10.2017) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Türk Medeni Kanununun 166/1-2 maddesi uyarınca boşanma kararı verilebilmesi için evlilik birliğinin ortak hayatı sürdürmeleri eşlerden beklenmeyecek derecede sarsıldığının sabit olması gerekir. Mahkemece, davalı-karşı davacı erkek tam kusurlu kabul edilerek erkeğin davasının reddine, davacı-karşı davalı kadının davasının kabulü ile tarafların boşanmalarına karar verilmiş ise de; yapılan yargılama ve toplanan delillerden; erkeğe kusur olarak yüklenen davranışlardan sonra tarafların bir araya geldikleri anlaşılmaktadır. Bu durumda davacı-karşı davalı kadının, davalı-karşı davacı erkekten kaynaklanan kusurlu…
 

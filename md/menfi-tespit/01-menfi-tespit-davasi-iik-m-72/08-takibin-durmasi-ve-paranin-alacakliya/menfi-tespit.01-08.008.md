@@ -106,7 +106,7 @@ Kayseri 2. Asliye Ticaret Mahkemesi'nin 01/12/2025 tarihli, 2025/490 Esas sayıl
 
 ## Samsun BAM 3. HD 2026/111 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189353000)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189353000) ⚠ Bedesten künyesindeki karar tarihi (22.01.2026) metindeki hüküm tarihiyle (23.01.2026) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekilinin 06/06/2023 tarihli dava dilekçesinde özetle; müvekkilinin Çorum ili Alaca ilçesinde .... işletmesinin sahibi olduğunu, unlu mamuller için kullandığı unları 2019 yılından sonra davalı şirketten tedarik etmeye başladığını ve bu tarihten sonra davalı şirketin Çorum bölge temsilcisi olarak çalışan .... tarafından organize edildiğini, bu kişinin covid döneminde unların bedelini şirket hesabına değil satış temsilcisi hesabına yapılacağını, unları ise ...
 

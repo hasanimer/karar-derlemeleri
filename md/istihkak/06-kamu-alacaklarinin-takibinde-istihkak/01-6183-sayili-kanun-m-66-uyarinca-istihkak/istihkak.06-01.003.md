@@ -55,7 +55,7 @@ SONUÇ:Yukarıda 1. bentte yazılı nedenlerle davalı Vergi Dairesinin diğer t
 
 ## Yargıtay 21. HD 2010/3026 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/824912800)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/824912800) ⚠ Bedesten künyesindeki karar tarihi (18.03.2010) metindeki hüküm tarihiyle (08.04.2010) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 İnceleme konusu karar, 6183 Sayılı Yasa'dan kaynaklanan istihkak davasına ilişkin olup belirgin şekilde 14'ncü maddenin kapsamı dışında bulunmakta ve niteliği bakımından Yargıtay 15 Hukuk Dairesinin işbölümü alanı içine girmektedir.
 

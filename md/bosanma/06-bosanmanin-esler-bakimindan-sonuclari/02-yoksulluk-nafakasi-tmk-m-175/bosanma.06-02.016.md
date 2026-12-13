@@ -425,7 +425,7 @@ O halde, tarafların gerçekleşen sosyal ve ekonomik durumları, yoksulluk nafa
 
 ## Yargıtay 2. HD 2015/20203 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/399659600)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/399659600) ⚠ Bedesten künyesindeki karar tarihi (02.11.2015) metindeki hüküm tarihiyle (03.11.2015) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Toplanan delillerden davalı kadının çalıştığı, düzenli ve sürekli gelirinin bulunduğu anlaşılmaktadır. Bu durumda davalı kadın yönünden Türk Medeni Kanununun 175. maddesi koşulları gerçekleşmemiştir. O halde mahkemece davalı kadının yoksulluk nafakası talebinin reddine karar verilmesi gerekirken kabulü doğru bulunmamıştır.
 

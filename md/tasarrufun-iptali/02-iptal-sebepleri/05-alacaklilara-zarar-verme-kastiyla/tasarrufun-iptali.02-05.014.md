@@ -139,7 +139,7 @@ SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin s
 
 ## Yargıtay 17. HD 2012/5101 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/788377200)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/788377200) ⚠ Bedesten künyesindeki karar tarihi (24.04.2012) metindeki hüküm tarihiyle (25.04.2012) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Mahkemece, bozmaya uyularak yapılan yargılama sonunda görevsizlik kararı verilmiş ve görevli mahkemece taşınmazın satışının baba-kız arasında gerçekleştiği gerekçesi ile davanın kabulüne karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
 
@@ -187,7 +187,7 @@ SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenler ile dosya içeriğine
 
 ## Yargıtay 17. HD 2012/1274 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/786931200)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/786931200) ⚠ Bedesten künyesindeki karar tarihi (07.02.2012) metindeki hüküm tarihiyle (08.02.2012) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili, davalı borçlu ... aleyhine icra takibi yaptıklarını, borcu karşılayacak malı bulunamadığını ileri sürerek borçlunun, dava konusu taşınmazlarını davalı kardeşi ...’a onun da bir taşınmazı davalı ...’ye satışına ilişkin tasarrufların iptalini talep ve dava etmiştir.
 

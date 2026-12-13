@@ -77,7 +77,7 @@ Yukarıda (2) numaralı paragrafta açıklandığı üzere boşanmaya sebebiyet 
 
 ## Yargıtay 2. HD 2025/11731 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205181300)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205181300) ⚠ Bedesten künyesindeki karar tarihi (23.12.2025) metindeki hüküm tarihiyle (24.12.2025) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Mahkemece her ne kadar davacı kadının kusursuz olduğu ve boşanma ile yoksulluğa düşeceği gerekçesi ile davacı kadın yararına yoksulluk nafakasına hükmedilmiş ise de; toplanan delillerden, davalı erkeğin sağ bacağında kurşun yarası olduğu , bu nedenle engelli maaşı aldığı, başka bir gelirinin olmadığı anlaşıldığından kendisi de yoksul olan ve çalışacak durumda bulunmayan davalı erkeğin yoksulluk nafakasından sorumlu tutulamayacağı gözetilmeden, davacı kadın yararına yoksulluk nafakasına hükmedilmesi doğru olmamış ve bozmayı gerektirmiştir.
 

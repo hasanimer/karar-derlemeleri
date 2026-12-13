@@ -41,7 +41,7 @@ Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeple
 
 ## Yargıtay 2. HD 2016/14407 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/327366500)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/327366500) ⚠ Bedesten künyesindeki karar tarihi (01.11.2016) metindeki hüküm tarihiyle (03.11.2016) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Hal böyle iken davacı kadının daha fazla kusurlu kabul edilmesi ve bu hatalı kusur belirlemesine bağlı olarak yoksulluk nafakası (TMK m.175) talebinin reddine karar verilmesi usul ve yasaya aykırı olup bozmayı gerektirmiştir.
 
@@ -265,7 +265,7 @@ Yukarıda 2. bentde açıklandığı üzere taraflar boşanmaya sebep olan olayl
 
 ## Yargıtay 2. HD 2016/13495 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/251185500)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/251185500) ⚠ Bedesten künyesindeki karar tarihi (03.10.2016) metindeki hüküm tarihiyle (04.10.2016) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Mahkemece, davalı erkek ağır kusurlu kabul edilerek, tarafların boşanmalarına karar verilmiş ise de; mahkemece kabul edilen ve gerçekleşen tarafların kusurlu davranışlarına göre boşanmaya sebep olan olaylarda eşit kusurlu olduklarının kabulü gerekir. Bu husus gözetilmeden davalı erkeğin ağır kusurlu kabul edilmesi ve bu hatalı kusur belirlemesine bağlı olarak davacı kadın lehine maddi ve manevi tazminata (TMK m. 174/1-2) hükmedilmesi doğru bulunmamıştır.
 
@@ -332,7 +332,7 @@ Türk Medeni Kanununun 174/1. maddesi mevcut veya beklenen bir menfaati boşanma
 
 ## Yargıtay 2. HD 2016/12629 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/220965500)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/220965500) ⚠ Bedesten künyesindeki karar tarihi (27.06.2016) metindeki hüküm tarihiyle (16.06.2016) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Yukarıda 2. bentte açıklandığı üzere boşanmaya sebep olan olaylarda kadının daha ağır kusurlu olmadığı, düzenli bir geliri ve malvarlığının bulunmadığı, boşanma yüzünden yoksulluğa düşeceği gerçekleşmiştir. O halde, davacı kadın yararına geçimi için uygun miktarda yoksulluk nafakası (TMK m. l75) takdiri gerekirken, isteğin reddi doğru görülmemiştir.
 

@@ -91,7 +91,7 @@ Türk Kanunu Medenisi döneminde evin seçimi kocaya aittir. (TKM.md.152) Buna g
 
 ## Yargıtay 2. HD 2021/8687 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/723293000)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/723293000) ⚠ Bedesten künyesindeki karar tarihi (22.11.2021) metindeki hüküm tarihiyle (23.11.2021) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Yapılan yargılama ve toplanan delillerden, davalı kadının Kahramanmaraş'ta bulunan müşterek konutu terk ederek Ankara'ya gittiği, tarafların o tarihten beri fiilen ayrı yaşadıkları sabit ise de davacı erkeğin terk (TMK m.164) hukuksal nedenine dayalı olarak açılmış bir davası bulunmadığından bu vakıa davalı kadına kusur olarak yüklenemez. Türk Medeni Kanununun 166/1-2. maddesi uyarınca boşanma kararı verilebilmesi için; evlilik birliğinin, ortak hayatı sürdürmeleri eşlerden beklenmeyecek derecede temelinden sarsılmış olduğunun ve sonuçta davalının az da olsa kusurlu bir davranışının usulünce kanıtlanması gerekir. Hüküm davacı erkek tarafından istinaf ve temyiz de edilmediğinden davalı kadına başka bir kusur atfı da mümkün değildir. O halde, ispatlanamayan davanın reddine karar verilmesi gerekirken yazılı şekilde kabulü doğru görülmemiş, bozmayı gerektirmiştir.
 
@@ -122,7 +122,7 @@ Bu sebeple, davalı-karşı davacı kadının erkeğin davasının kabulüne yö
 
 ## Yargıtay 2. HD 2019/2172 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/493010600)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/493010600) ⚠ Bedesten künyesindeki karar tarihi (06.03.2019) metindeki hüküm tarihiyle (05.03.2019) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Tüm dosya kapsamından, tarafların 2001 yılından bu yana ayrı oldukları, bir kısım davacı erkek tanıklarının beyanından da anlaşıldığı üzere davacı erkeğin ihtar çekmeden önce barışma girişimlerinde de bulunduğu, davalı kadının ve ortak çocuğun ise bir takım şartlar ileri sürerek eve dönmediği anlaşılmaktadır. Davalı kadın tanıklarınca bahsedilen, tarafların 2001 yılında ayrılığına neden olan hadiselerin gerçekleştiği tarih ile erkek tarafından çekilen ihtar tarihi arasında geçen uzun süre dikkate alındığında, kadının ileri sürdüğü hadiselerin de bir etkisinin kalmadığının kabulü gerekmektedir. Öyleyse, tarafların uzun süre devam eden ayrılıklarını nihayete erdirmek isteyen davacı tarafından eve dönmesi için usulüne uygun şekilde yapılan ihtara icabet etmeyen davalı kadın, eve dönmemekte haklılığını ispatlayamamıştır. Gerçekleşen bu durum karşısında; mahkemece, Türk Medeni Kanunu’nun 164. maddesi uyarınca davacı erkeğin davasının kabulü gerekirken, yazılı gerekçeyle reddine karar verilmesi usul ve kanuna aykırı olup, bozmayı gerektirmiştir.
 

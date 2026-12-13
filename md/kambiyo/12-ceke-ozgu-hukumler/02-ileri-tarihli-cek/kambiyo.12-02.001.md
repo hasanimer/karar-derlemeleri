@@ -196,7 +196,7 @@ temsile ilişkin TTK'nın 678. maddesi kapsamında şirket eski yöneticisi aley
 
 ## Yargıtay 6. HD 2025/2890 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1176978900)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1176978900) ⚠ Bedesten künyesindeki karar tarihi (15.09.2025) metindeki hüküm tarihiyle (09.09.2025) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili dava dilekçesinde; müvekkili şirket hakkında verilen konkordato mühleti kararından önce davalı banka Beylikdüzü Şubesine tahsil amacıyla muhtelif tarihli çekler verildiğini, geçici mühlet kararının ilanı tarihinden itibaren müvekkili şirkete ödenmesi gereken çek bedellerinin banka tarafından ödenmediğini belirterek, fazlaya ilişkin hakları saklı kalmak kaydı ile şimdilik 130.000,00 TL'nin, çek bedellerinin tahsil edildiği tarihten itibaren işleyecek reeskont faizi ile birlikte davalıdan tahsili ile müvekkiline ödenmesine karar verilmesini talep etmiştir.
 

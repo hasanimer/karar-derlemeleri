@@ -62,7 +62,7 @@ Buna göre, kiranın tespiti kararları diğer tespit davalarında olduğu gibi 
 
 ## Yargıtay HGK 2012/1352 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77655700)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77655700) ⚠ Bedesten künyesindeki karar tarihi (28.12.2012) metindeki hüküm tarihiyle (26.12.2012) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Ne varki, Hukuk Genel Kurulu'nda yapılan görüşmede bir kısım üyelerce, 03.09.2009 tarihli kira sözleşmesi adi yazılı nitelikte ise de, bu sözleşmenin dayanağı niteliğinde bulunan ve dosyaya ibraz edilen 11.1.2000 ve 12.06.2003 tarihli kira sözleşmelerinin noterden onaylı olmaları nedeniyle yasanın aradığı nitelikte resmi bir belge olduğu, bu nedenle yerel mahkeme kararının onanması gerektiği ileri sürülmüş ise de, çoğunlukça bu görüş benimsenmemiştir.
 

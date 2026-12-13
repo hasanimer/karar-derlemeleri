@@ -22,7 +22,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 8. HD 2018/17479 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/471431500)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/471431500) ⚠ Bedesten künyesindeki karar tarihi (17.10.2018) metindeki hüküm tarihiyle (10.10.2018) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı alacaklı 01.06.2014 başlangıç tarihli yazılı ...... akdine dayanarak 06.08.2015 tarihinde haciz ve tahliye talepli olarak başlattığı icra takibi ile aylık 116,00 TL’den 2015 yılı ...... ayları bakiye ...... alacağı ile aylık 1.720,00 TL’den ödenmeyen ve muacceliyet şartı uyarınca muaccel hale gelen 2015 yılı ...... ayından 2016 yılı ...... ayına kadarki ...... alacağı 17.432,00 TL’nin faiziyle tahsilini talep etmiş, ödeme emri davalı borçluya 11.08.2015 tarihinde tebliğ edilmiştir.
 

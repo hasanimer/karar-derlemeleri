@@ -32,7 +32,7 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalı vekilinin sair temyiz
 
 ## Yargıtay 15. HD 2015/4061 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/134559500)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/134559500) ⚠ Bedesten künyesindeki karar tarihi (09.07.2015) metindeki hüküm tarihiyle (08.07.2015) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalılar kusurları bulunmadığını belirterek davanın reddini savunmuşlar, mahkemece davanın cezai şarta ilişkin kısmının ıslah olunan miktar üzerinden kabulüne karar verilmiş, karar, tarafların temyizi üzerine Dairemizce, sistemdeki ayıbın uzman bilirkişiye incelettirilerek kabul edilemeyecek derecede ayıplı ise iş bedelinin istirdadına, ayıp ve kusurlar reddini gerektirmeyecek derecede ise bunların giderilme bedeli belirlenerek davalıdan tahsiline, sistemin reddi halinde ifaya ekli ceza istenemeyeceğinden cezai şart isteminin reddine, reddi gerekmiyorsa ifaya ekli cezai şart talebinin de değerlendirilmesi gerekçesiyle bozulmuş, bozma ilâmına uyularak yaptırılan bilirkişi incelemesinde, eserdeki ayıbın derecesinin eserin reddini gerektirmediği, kabul edilemez boyutta olmadığı, sistemdeki sorunların giderilmesi için yaklaşık maliyetin 15.000,00 TL olduğu saptanmış, mahkemece, 15.000,00 TL ayıp giderim bedeli ile toplam 36.456,00 TL cezai şartın davalılardan müştereken-müteselsilen tahsiline karar verilmiş, davalı S..
 
@@ -89,7 +89,7 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacı-karşı davalı yükl
 
 ## Yargıtay 15. HD 2015/1875 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/181140100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/181140100) ⚠ Bedesten künyesindeki karar tarihi (10.04.2015) metindeki hüküm tarihiyle (08.04.2015) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Dava, eser sözleşmesinden kaynaklanan menfi ve müsbet zararların tazminine ilişkin olup, mahkemece davanın ksımen kabul ve kısmen reddine dair verilen hüküm taraf vekillerince temyiz olunmuştur.
 

@@ -215,7 +215,7 @@ SONUÇ: Yukarıda yazılı nedenlerle davalı vekilinin temyiz itirazının kabu
 
 ## Yargıtay 3. HD 2014/9261 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/289066200)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/289066200) ⚠ Bedesten künyesindeki karar tarihi (10.06.2014) metindeki hüküm tarihiyle (03.06.2014) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Mahkemece, davanın kabulüne karar verilmiş, verilen bu kararın davacı vekili tarafından temyizi üzerine, Dairemizin 12.12.2012 tarih 2012/21420 -25619 sayılı kararı ve "05.10.1961 tarihli Lahey Sözleşmesinin 3. ve 4.maddelerinde tanımlanan şekilde ilamın aslına uygun olduğunun teyidi için onay şerhinin belgenin verildiği devletin yetkili makamlarınca karara işletilmesi, bundan sonra tercümenin orada bulunan Türk yetkili makamlarınca tasdikinin sağlanması gerekmektedir.
 

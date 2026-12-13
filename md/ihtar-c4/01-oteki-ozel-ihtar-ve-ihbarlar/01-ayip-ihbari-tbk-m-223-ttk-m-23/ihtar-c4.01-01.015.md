@@ -261,7 +261,7 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacının katılım yolu il
 
 ## Yargıtay 15. HD 2017/87 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/296578400)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/296578400) ⚠ Bedesten künyesindeki karar tarihi (26.01.2017) metindeki hüküm tarihiyle (10.01.2017) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı yüklenicinin 09.07.2012 tarihli teklif formu ve davalı iş sahibinin kabulü sonucu taraflar arasında eser sözleşmesi ilişkisi kurulmuştur. Teklif formunda sözleşmeye konu edilen lobi kenar bant avize ile lobi orta avizenin teknik özellikleri gösterilmiştir. Davalı iş sahibi davacı tarafça yapılıp monte edilen avizelerin bu özellikleri taşımadığı ve ayıplı olduğu ileri sürülerek ihbarda bulunulmuş ve iade faturası düzenlenmiştir.
 

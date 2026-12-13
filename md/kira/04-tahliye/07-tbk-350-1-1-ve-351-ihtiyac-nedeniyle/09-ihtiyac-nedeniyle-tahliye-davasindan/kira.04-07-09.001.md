@@ -21,7 +21,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2019/1687 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/488498000)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/488498000) ⚠ Bedesten künyesindeki karar tarihi (28.02.2019) metindeki hüküm tarihiyle (21.02.2019) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 … Türk Borçlar Kanununun yeniden kiralama yasağı başlıklı 355. maddesinde; "Kiraya veren, gereksinim amacıyla kiralananın boşaltılmasını sağladığında, haklı sebep olmaksızın, kiralananı üç yıl geçmedikçe eski kiracısından başkasına kiralayamaz. Yeniden inşa ve imar amacıyla boşaltılması sağlanan taşınmazlar, eski hâli ile, haklı sebep olmaksızın üç yıl geçmedikçe başkasına kiralanamaz. Eski kiracının, yeniden inşa ve imarı gerçekleştirilen taşınmazları, yeni durumu ve yeni kira bedeli ile kiralama konusunda öncelik hakkı vardır. Bu hakkın, kiraya verenin yapacağı yazılı bildirimi izleyen bir ay içinde kullanılması gerekir; bu öncelik hakkı sona erdirilmedikçe, taşınmaz üç yıl geçmeden başkasına kiralanamaz. Kiraya veren, bu hükümlere aykırı davrandığı takdirde, eski kiracısına son kira yılında ödenmiş olan bir yıllık kirabedelinden az olmamak üzere tazminat ödemekle yükümlüdür." düzenlemesi bulunmaktadır.
 

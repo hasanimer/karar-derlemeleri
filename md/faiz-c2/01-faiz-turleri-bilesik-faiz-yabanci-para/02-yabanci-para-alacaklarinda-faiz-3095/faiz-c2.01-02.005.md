@@ -34,7 +34,7 @@ Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsene
 
 ## Yargıtay 3. HD 2022/1337 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/765742200)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/765742200) ⚠ Bedesten künyesindeki karar tarihi (26.04.2022) metindeki hüküm tarihiyle (21.02.2022) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı; davalı ile taşınmaz satışına ilişkin 11.04.2014 tarihli adi yazılı sözleşme imzaladığını, bu sözleşme uyarınca davalının, dairesini 30.09.2014 tarihinde devretme borcu altına girdiğini, 135.420 USD olan satış bedelini davalıya ödediğini ancak davalının daireyi teslim etmediği gibi tapusunuda devretmediğini ileri sürerek; davaya konu dairenin tapusunun tüm takyidatlardan ari olarak adına tesciline, bunun mümkün olmaması durumunda sözleşmenin hukuken geçersizliğinin tespiti ile ödediği 135.420 USD’ nin ödeme yapıldığı tarihten itibaren devlet bankalarına uygulanan en yüksek avans faizi ile birlikte davalıdan tahsilini talep etmiş; 24.01.2020 havale tarihli dilekçesi ile de tescil talebi yerine doğrudan alternatif talepleri olan davalıya ödenen 135.420 USD'nin ödeme yapıldığı tarihten itibaren devlet bankalarına uygulanan en yüksek avans faizi ile birlikte davalıdan tahsilini istemiştir.
 

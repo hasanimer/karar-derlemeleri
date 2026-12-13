@@ -177,8 +177,6 @@ SONUÇ : Borçlunun karar düzeltme isteminin kabulü ile Dairemizin 11/01/2016 
 
 ## Yargıtay 12. HD 2016/7559 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/165942700)
-
 Bu durumda, mahkemece, şikayetin kabulü ile ödeme emri tebliğ işleminin iptaline karar verilmesi gerekirken, somut olaya uygun olmayan gerekçe ile şikayetin reddi yönünde hüküm tesisi isabetsizdir.
 
 …

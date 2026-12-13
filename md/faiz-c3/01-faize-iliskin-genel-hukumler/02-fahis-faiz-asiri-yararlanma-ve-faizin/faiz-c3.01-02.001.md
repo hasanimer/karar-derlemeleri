@@ -43,7 +43,7 @@ Bankalar, para alım satımı işi ile uğraşan güven kurumlarıdır. Yüksek 
 
 ## Yargıtay HGK 2007/52 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16503600)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16503600) ⚠ Bedesten künyesindeki karar tarihi (27.02.2007) metindeki hüküm tarihiyle (07.02.2007) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalı vekili cevap ve karşı dava dilekçesinde davacının 15.2.2001 ve 14.3.2001 tarihleri arasında gecelik 1.4854' e varan faiz aldığını, bankanın yönetim ve denetiminin 15.3.2001 tarihinde TMSF'na devredildiğini, gabin teşkil eden bu fahiş faiz oranının aynı zamanda BK.nun 20'ye de aykırı olduğunu, bankanın müzayaka halinde olmasından ve ekonomik krizden faydalanmak isteyen kişilerin bir yılda alamayacağı faizi bir gecede aldığını, davacıya ödenen faizin çok yüksek olup, yeni yönetimin fahiş faizleri tenkisata tabi tuttuğunu belirterek davacının davasının reddini ve karşı dava olarak 2.280.673.138.602.TL borçlu olmadıklarının tespitini istemiştir.
 

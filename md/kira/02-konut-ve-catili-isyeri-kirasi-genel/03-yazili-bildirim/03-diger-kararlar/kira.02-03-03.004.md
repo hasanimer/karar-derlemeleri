@@ -30,7 +30,7 @@ Bu durumda uyuşmazlığın çözümü için öncelikle kiralananın galip vasf�
 
 ## Yargıtay 8. HD 2017/9218 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/352245600)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/352245600) ⚠ Bedesten künyesindeki karar tarihi (19.06.2017) metindeki hüküm tarihiyle (10.05.2017) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Takip dayanağı kira sözleşmesini davalı borçlu ..... müteselsil kefil olarak imzalamıştır. Ne var ki, 01.07.2012 tarihinde yürürlüğe giren 6098 sayılı TBK’nun 583. maddesinde “Kefalet sözleşmesi, yazılı şekilde yapılmadıkça ve kefilin sorumlu olacağı azami miktar ile kefalet tarihi belirtilmedikçe geçerli olmaz. Kefilin, sorumlu olduğu azami miktarı, kefalet tarihini ve müteselsil kefil olması durumunda, bu sıfatla veya bu anlama gelen herhangi bir ifadeyle yükümlülük altına girdiğini kefalet sözleşmesinde kendi el yazısıyla belirtmesi şarttır. Kendi adına kefil olma konusunda özel yetki verilmesi ve diğer tarafa veya bir üçüncü kişiye kefil olma vaadinde bulunulması da aynı şekil koşullarına bağlıdır. Taraflar, yazılı şekle uyarak
 

@@ -44,7 +44,7 @@ SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle davacı alacaklı vekilin
 
 ## Yargıtay 17. HD 2017/1800 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/359979000)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/359979000) ⚠ Bedesten künyesindeki karar tarihi (21.02.2017) metindeki hüküm tarihiyle (22.02.2017) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalılar ayrı ayrı verdiği dilekçe ile iş bu davanın reddini talep etmişlerdir.
 

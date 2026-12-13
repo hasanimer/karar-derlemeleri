@@ -163,7 +163,7 @@ Boşanma kararı ile birlikte velayeti anneye bırakılan müşterek çocuk ile 
 
 ## Yargıtay 2. HD 2016/14400 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/327363100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/327363100) ⚠ Bedesten künyesindeki karar tarihi (01.11.2016) metindeki hüküm tarihiyle (03.11.2016) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Kişisel ilişki düzenlenirken, çocuğun yararının yanında, analık ve babalık duygusunun tatmin edilmesine ve geliştirilmesine de özen gösterilmeli, görüşme süresi yeterli olmalıdır. Tarafların ... ilinde oturdukları anlaşılmaktadır. Bu husus gözetilerek, çocuk ile davalı baba arasında daha uygun süreli ve çocuğun baba yanında yatıya kalacağı şekilde kişisel ilişki tesisi gerekirken; yazılı şekilde hüküm kurulması doğru bulunmamıştır. Ancak, bu husus yeniden yargılama yapılmasını gerektirmediğinden; Hukuk Usulü Muhakemeleri Kanununun 438/7. maddesi gereğince hükmün bu bölümünün düzeltilerek onanması gerekmiştir.
 

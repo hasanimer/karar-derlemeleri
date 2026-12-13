@@ -236,7 +236,7 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı taraf yararına BOZULM
 
 ## Yargıtay 19. HD 2012/11199 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/806882100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/806882100) ⚠ Bedesten künyesindeki karar tarihi (05.07.2012) metindeki hüküm tarihiyle (27.06.2012) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Mahkemece yapılan yargılama sonucunda davacı vekilinin duruşmada davanın takip hukukuna yönelik olduğu şeklindeki beyanda bulunduğu, bu beyanla icra mahkemesinde de dava açıldığı, davacının talebinin maddi hukuka yönelik bulunmaması ve icra mahkemesinde de takip hukukuna ilişkin dava açılması nedeniyle hukuki yarar yokluğu nedeniyle davanın reddine karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
 

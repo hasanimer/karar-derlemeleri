@@ -42,7 +42,7 @@ Zira 506 sayılı Kanun'un 78. maddesine göre, “...günlük kazançları alt 
 
 ## Yargıtay 21. HD 2020/317 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/586430300)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/586430300) ⚠ Bedesten künyesindeki karar tarihi (28.01.2020) metindeki hüküm tarihiyle (04.02.2020) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı, davalı işyerinde çalıştığı sürelerdeki prime esas kazancının tespitini talep etmiştir.
 

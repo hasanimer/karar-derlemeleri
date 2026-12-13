@@ -184,7 +184,7 @@ ana taşınmazın bulunduğu yer mahkemesi yetkili olacaktır. Açıklanan özel
 
 ## Yargıtay 5. HD 2021/3109 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/680834700)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/680834700) ⚠ Bedesten künyesindeki karar tarihi (10.03.2021) metindeki hüküm tarihiyle (11.03.2021) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Kanunun 22. maddesinde ise (Değişik birinci fıkra: 13/4/1983 - 2814/10 md.), “Kat malikinin, 20 nci madde uyarınca payına düşecek gider ve avans borcundan ve gecikme tazminatından, bağımsız bölümlerin birinde kira akdine, oturma (sükna) hakkına veya başka bir sebebe dayanarak devamlı bir şekilde faydalananlar da müştereken ve müteselsilen sorumludur. Ancak, kiracının sorumluluğu ödemekle yükümlü olduğu kira miktarı ile sınırlı olup, yaptığı ödeme kira borcundan düşülür” hükümleri,…
 

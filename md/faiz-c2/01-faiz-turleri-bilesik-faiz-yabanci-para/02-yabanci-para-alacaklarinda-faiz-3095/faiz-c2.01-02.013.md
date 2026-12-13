@@ -114,7 +114,7 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle, davacı vekilinin tüm
 
 ## Yargıtay 11. HD 2010/5376 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018791600)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018791600) ⚠ Bedesten künyesindeki karar tarihi (14.05.2010) metindeki hüküm tarihiyle (06.05.2010) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalı vekili, feshe dayanak gösterilen gabin koşullarının bulunmadığını, taraflar arasındaki eylemli ilişkinin 1995 yılına dayandığını, müvekkilince davacının eski yapımcısına fesih karşılığı (45.000) USD ödendiğini ve davacının satın aldığı daire ön ödemelerinin müvekkilince yapıldığını, davacının tek yanlı feshettiği sözleşmeye dayanarak talepte bulunamayacağı, fesih için BK.nun 106. maddesinin aradığı koşulların bulunmadığı gerekçesiyle davanın reddini istemiş, karşılık davada ise sözleşmenin haksız ve tek yanlı feshinden dolayı sözleşmenin 8. madde ile kararlaştırılan (250.000) USD cezai şart ve (20.000.000.000) TL. manevi tazminatın karşı davalıdan tahsilini talep etmiştir.
 

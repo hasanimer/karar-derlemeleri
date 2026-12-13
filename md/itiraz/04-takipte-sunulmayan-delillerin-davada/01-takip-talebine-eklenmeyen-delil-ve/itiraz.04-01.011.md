@@ -145,7 +145,7 @@ Ankara 5. Asliye Ticaret Mahkemesi'nin 19/11/2020 tarih ve 2019/193 Esas 2020/63
 
 ## İstanbul BAM 14. HD 2022/1788 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/848193800)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/848193800) ⚠ Bedesten künyesindeki karar tarihi (22.12.2022) metindeki hüküm tarihiyle (21.12.2022) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Dosya ve tüm deliller birlikte değerlendirildiğinde; davacının yabancı para alacağının tahsili amacıyla davalılar hakkında icra takibi başlattığı; dosyamız arasına celp edilen icra dosyasının incelenmesinde takip talebinde ve ödeme emrinde yabancı para alacağının Türk parası karşılığının gösterilmediği tespit edilmekle itirazın iptali davasına konu usulüne uygun bir icra takibinin olmadığının kabulü ile (aynı yönde Yargıtay 19. Hukuk Dairesi'nin 2014/12593 E., 2015/9366 K. ve 24/06/2015 tarihli kararı; İstanbul BAM 17.
 

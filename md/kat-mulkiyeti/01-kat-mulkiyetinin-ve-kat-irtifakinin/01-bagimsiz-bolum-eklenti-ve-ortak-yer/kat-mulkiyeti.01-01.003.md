@@ -180,7 +180,7 @@ Dava konusu 4 numaralı bağımsız bölüm, tapuda ve projede dükkan niteliği
 
 ## Yargıtay 1. HD 2016/2071 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/214277300)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/214277300) ⚠ Bedesten künyesindeki karar tarihi (23.02.2016) metindeki hüküm tarihiyle (26.02.2016) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Toplanan deliller ve tüm dosya içeriğinden, çekişme konusu 270 m2 büyüklüğündeki arsa vasıflı 6402 parsel sayılı taşınmazın 02/04/1968 tarihinde mirasbırakan... tarafından satın alındığı, mirasbırakanın 12/07/1977 tarihli işlemle taşınmazın 1/3 payını uhdesinde bırakıp, 1/3’er payı eşi ... ve oğlu ...’a satış suretiyle temlik ettiği, 30/07/1981 tarihli satış işlemi ile paydaşların bir kısım paylarını devrederek, 90/450’şer payla muris ...ve davalılar .... .... ... ve Kenan adına sicil kaydının oluştuğu, bu paylar doğrultusunda taşınmazda 28/05/1985 tarihinde kat mülkiyeti kurulduğu, 1 nolu dükkan vasfındaki bağımsız bölümle, 8, 12 ve 13 nolu mesken niteliğindeki bağımsız bölümlerin davalı ..., 2 nolu dükkan vasfındaki bağımsız bölümle, 7 ve 10 nolu mesken niteliğindeki bağımsız bölümün davalı ..., 3 nolu dükkan vasfındaki bağımsız bölümle, 9 ve 11 nolu mesken niteliğindeki bağımsız bölümlerin davalı ..., 4 ve 5 nolu mesken niteliğindeki bağımsız bölümlerin mirasbırakan ..., 6 nolu mesken niteliğindeki bağımsız bölümün davalı ... adına tescil edildiği, mirasbırakanın 4 ve 5 nolu bağımsız bölümleri 05/10/2005 tarihinde satış suretiyle davalı ...’a temlik ettiği, ...’un adına kayıtlı
 12 nolu bağımsız bölümü 09/01/2009 tarihinde satış suretiyle davacı ...’ye devrettiği,....Asliye Hukuk Mahkemesi’nin 2001/196 E. sayılı dosyası ile ... ... ve ... tarafından ... aleyhine 6402 parsel sayılı taşınmazdaki 1 dükkan ve 2 dairenin muvazaalı olarak devredildiğinden bahisle 06/12/2001 tarihinde açtıkları davanın reddine
@@ -233,7 +233,7 @@ Kat mülkiyeti ya da kat irtifakı kurulu yapılardaki bağımsız bölüm satı
 
 ## Yargıtay 14. HD 2015/7936 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/178780900)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/178780900) ⚠ Bedesten künyesindeki karar tarihi (08.09.2015) metindeki hüküm tarihiyle (14.10.2014) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Tapuda arsa niteliğinde kayıtlı olmasına rağmen ileride kat irtifakı veya kat mülkiyeti kurulduğunda arsa payına bağlanacak bağımsız bölümün ayrı bir taşınmaz niteliği kazanmadan önce satışının vaat edilmesi veya alacağın temliki suretiyle hakkın üçüncü bir kişiye nakli halinde temlik işlemine değer tanımak ve temlik edilen bağımsız bölümün nitelikleri gözetilerek yapıda ileride kurulacak kat irtifakına esas bağımsız bölüme düşecek arsa payının bilirkişiye belirletilmesi suretiyle bu payın temlik alacaklısı adına tesciline olanak vardır.
 

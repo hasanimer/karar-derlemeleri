@@ -87,13 +87,13 @@ Mahkemece davacı erkeğin davasının kabulü ile tarafların boşanmalarına, 
 
 ## Yargıtay 2. HD 2017/3734 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/324279200)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/324279200) ⚠ Bedesten künyesindeki karar tarihi (04.04.2017) metindeki hüküm tarihiyle (03.04.2017) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Boşanma yüzünden yoksulluğa düşecek taraf, kusuru daha ağır olmamak koşuluyla geçimi için diğer taraftan mali gücü oranında süresiz olarak nafaka isteyebilir. Nafaka yükümlüsünün kusuru aranmaz. (TMK m. 175). Mahkemece, davalı kadının boşanmaya sebebiyet veren olaylarda daha fazla kusurlu bulunduğu dikkate alındığında, yoksulluk nafakası talebinin reddine karar verilmesi gerekirken, yazılı olduğu haliyle kabulüne karar verilmesi usul ve yasaya aykırı olup bozmayı gerektirmiştir.
 
 ## Yargıtay 2. HD 2017/3725 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/324277800)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/324277800) ⚠ Bedesten künyesindeki karar tarihi (04.04.2017) metindeki hüküm tarihiyle (03.04.2017) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Boşanma yüzünden yoksulluğa düşecek taraf, kusuru daha ağır olmamak koşuluyla geçimi için diğer taraftan mali gücü oranında süresiz olarak nafaka isteyebilir. Nafaka yükümlüsünün kusuru aranmaz. (TMK m. 175), Mahkemece, davalı-karşı davacı kadının boşanmaya sebebiyet veren olaylarda kusurlu bulunduğu ve davacı-karşı davalı erkeğe bir kusur yüklenmediği dikkate alındığında, davalı-davacının yoksulluk nafakası talebinin reddine karar verilmesi gerekirken, yazılı olduğu haliyle kabulüne karar verilmesi usul ve yasaya aykırı olup bozmayı gerektirmiştir.
 

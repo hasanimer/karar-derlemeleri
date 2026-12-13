@@ -176,7 +176,7 @@ SONUÇ: Yukarıda açıklanan nedenlerle; davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 16. HD 2014/9195 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/106222600)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/106222600) ⚠ Bedesten künyesindeki karar tarihi (26.06.2014) metindeki hüküm tarihiyle (22.06.2014) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 …
 

@@ -120,7 +120,7 @@ Davacı vekillinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile us
 
 ## Yargıtay 4. HD 2023/4194 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984874600)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984874600) ⚠ Bedesten künyesindeki karar tarihi (22.03.2023) metindeki hüküm tarihiyle (28.02.2023) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalı ... vekili cevap dilekçesinde; davacının alacağının garanti altına alındığını, davanın koşullarının oluşmadığını, söz konusu satışların kötü niyetle yapılmadığını beyan ederek davanın reddini talep etmiştir.
 

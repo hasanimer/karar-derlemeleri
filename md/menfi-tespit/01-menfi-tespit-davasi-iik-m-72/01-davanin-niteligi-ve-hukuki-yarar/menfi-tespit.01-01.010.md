@@ -213,7 +213,7 @@ Davacının, temyiz itirazları yerindedir. Kabulüyle hükmün açıklanan nede
 
 ## Yargıtay 11. HD 2011/17257 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1040982700)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1040982700) ⚠ Bedesten künyesindeki karar tarihi (19.12.2011) metindeki hüküm tarihiyle (12.12.2011) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili, müvekkilinin 6 yıldır ERİNOKS ticaret ünvanı ve markası ile hizmet verdiğini, davacının tanıtım işaretine yoğun emek ve maddi harcama yaparak ayırtedicilik kazandırdığını, davalıların yıllarca suskun kaldıktan sonra müvekkili şirkete keşide ettiği ihtarname ile marka hakkına tecavüz edildiği iddiasında bulunduğunu, oysa yıllardır sessiz kalarak hak kaybına uğranıldığını, davalıların iyiniyet kurallarına aykırı davranışının haksız rekabet oluşturduğunu ileri sürerek, davacının ticari işlerine yönelik olarak yanlış, yanıltıcı ve lüzumsuz yere incitici beyanlarla ihtarname keşide etmek suretiyle ortaya konulan muarazanın giderilmesine, bu yolla vaki haksız rekabetin men'ine, karar özetinin trajı yüksek bir gazetede ilanına karar verilmesini talep ve dava etmiştir.
 

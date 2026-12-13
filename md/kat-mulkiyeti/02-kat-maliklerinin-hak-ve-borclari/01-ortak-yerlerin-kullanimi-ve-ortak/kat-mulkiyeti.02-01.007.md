@@ -94,8 +94,6 @@ Dosya içindeki bilgi ve belgelerle bilirkişi kurulu raporu içeriğinden, dava
 
 ## Yargıtay 18. HD 2016/2039 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/171360100)
-
 Anataşınmazın ortak yerlerine yapılan müdahalenin önlenmesi ve onaylı mimari projeye aykırılıkların eski hale getirilmesine ilişkin davalar mülkiyet hakkına dayanılarak açılır. Kat Mülkiyeti Kanunu'nun 35. maddesi, yöneticinin görev ve yetkilerini belirlemiş olup, bunların arasında mülkiyet hakkı ile sıkı sıkıya bağlantısı olan müdahalenin önlenmesi ve projeye aykırılıkların eski hale getirilmesi davası açma yetki ve görevi bulunmamaktadır. Ancak kat mülkiyeti hukukunun özelliği itibarıyla uygulamada kat maliki olmayan yönetici, kat malikleri kurulu tarafından yetkilendirilmesi halinde böyle bir davayı açabilir.
 
 ## Yargıtay 18. HD 2016/1248 K.

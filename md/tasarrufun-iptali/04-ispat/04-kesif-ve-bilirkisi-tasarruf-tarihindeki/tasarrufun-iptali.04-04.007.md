@@ -66,7 +66,7 @@ Dosyadan aldırılan bilirkişi raporuna göre dava konusu gayrimenkulün devir 
 
 ## Yargıtay 4. HD 2023/3818 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984696900)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984696900) ⚠ Bedesten künyesindeki karar tarihi (15.03.2023) metindeki hüküm tarihiyle (18.01.2023) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalı borçlu vekili davanın reddini istemiştir.
 

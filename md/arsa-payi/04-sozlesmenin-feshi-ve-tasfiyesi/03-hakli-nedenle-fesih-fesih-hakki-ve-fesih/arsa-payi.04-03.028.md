@@ -153,7 +153,7 @@ SONUÇ:Yukarıda 1. bentte açıklanan nedenlerle tarafların diğer temyiz itir
 
 ## Yargıtay 15. HD 2011/6143 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/765162600)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/765162600) ⚠ Bedesten künyesindeki karar tarihi (24.10.2011) metindeki hüküm tarihiyle (20.10.2011) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Arsa payı karşılığı inşaat yapım sözleşmeleri eser ve satış vaadi sözleşmelerinden oluşan karma nitelikli akitlerden olup satış vaadini de içerdiğinden tek taraflı irade beyanı ile feshi mümkün değildir. Dairemizin kararlılık gösteren içtihatlarında bu tip sözleşmelerin tarafların iradelerinin birleşmesi halinde ya da haklı sebeplerin bulunması durumunda mahkemenin vereceği fesih kararı ile sona ereceği kabul edilmektedir. Davacı fesih iradesini açıklamış ise de davalı cevabında hatta temyiz dilekçesinde dahi davacının fesih iradesini kabul etmemiş, sözleşmenin ayakta olduğunu savunmuştur. Karşı davadaki taleplerini de feshin varlığını kabul anlamına gelmemek üzere ileri sürdüğünden karşı dava ile fesih iradelerinin birleştiğinin kabulüne de olanak bulunmamaktadır. Bu durumda davacı yüklenici ancak davalı karşı davacı arsa sahibinin kusuru ile ya da imkânsızlık hukuki nedenine dayanarak sözleşmeyi feshedebilir. Somut olayda imkânsızlık bulunduğu ileri sürülüp kanıtlanmamıştır.
 

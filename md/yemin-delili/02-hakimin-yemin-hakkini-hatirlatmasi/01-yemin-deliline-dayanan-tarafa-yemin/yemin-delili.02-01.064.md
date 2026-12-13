@@ -22,7 +22,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 15. HD 2008/7826 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858732600)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858732600) ⚠ Bedesten künyesindeki karar tarihi (30.12.2008) metindeki hüküm tarihiyle (31.12.2008) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı taraf 09.03.2004 tarihli sözleşme başlıklı belgeye dayanarak davalarını açmıştır. Bu belgedeki imza davalı iş sahibi tarafından inkâr edilmemiştir. Sözkonusu belgede davalı şirkete ait ...
 

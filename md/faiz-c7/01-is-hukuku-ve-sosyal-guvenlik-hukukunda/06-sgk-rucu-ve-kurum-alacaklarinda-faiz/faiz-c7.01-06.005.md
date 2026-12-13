@@ -355,7 +355,7 @@ SONUÇ: Hüküm fıkrasının (1) numaralı bendine yer alan “3.486,00 TL lik 
 
 ## Yargıtay 10. HD 2014/1117 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/100691900)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/100691900) ⚠ Bedesten künyesindeki karar tarihi (23.01.2014) metindeki hüküm tarihiyle (24.01.2014) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Mahkemece, konusuz kalan dava hakkında karar verilmesine yer olmadığı yönünde hüküm kurulmuştur.
 

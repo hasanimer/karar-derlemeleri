@@ -225,7 +225,7 @@ Davada, velayet sahibi baba ile çocuk arasında menfaat çatışması vardır. 
 
 ## Yargıtay 2. HD 2016/8352 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/210119800)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/210119800) ⚠ Bedesten künyesindeki karar tarihi (25.04.2016) metindeki hüküm tarihiyle (11.04.2016) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Velayet kamu düzenine ilişkindir. Karardan sonra velayeti anneye bırakılan çocuklardan 15.12.2010 doğumlu .....'in anne yanında iken cinsel istismara uğradığı iddiasıyla ......Cumhuriyet Başsavcılığınca 6T-2016/7834 nolu soruşturmanın başlatıldığı anlaşılmaktadır. Mahkemece bu dosya getirtilip incelenerek, Aile Mahkemelerinin Kuruluş, Görev ve Yargılama Usullerine Dair Kanununun 5. maddesi uyarınca uzmanlardan da rapor alınarak deliller hep birlikle değerlendirilip, gerçekleşecek sonucu uyarınca bir karar verilmek üzere hükmün bozulması gerekmiştir.
 

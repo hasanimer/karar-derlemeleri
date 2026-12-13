@@ -123,7 +123,7 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalıların temyiz itirazlarının ka
 
 ## Yargıtay 14. HD 2008/15773 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/856097100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/856097100) ⚠ Bedesten künyesindeki karar tarihi (25.12.2008) metindeki hüküm tarihiyle (26.12.2008) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Bundan ayrı geçitle yükümlü kılınan parsellerden 1092 numaralı olanının ... adına kayıtlı bulunduğu anlaşılmaktadır. Adı geçen ... davada taraf kılınmamıştır. Bu kişiye harcı verilmiş dilekçe ile husumet yöneltilmeden taşınmazının geçit için yükümlendirilmesi yargılama hukukuna uygun düşmez. Davacı tarafa bu eksiklik hatırlatılarak ayrı bir dava açması halinde eldeki davayla birleştirildikten sonra ...'ın savunmasının da alınması sağlanarak sonucuna göre bir karar verilmesi gerekir.
 

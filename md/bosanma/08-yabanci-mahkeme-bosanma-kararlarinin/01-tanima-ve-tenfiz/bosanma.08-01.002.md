@@ -27,7 +27,7 @@ Aile Mahkemelerinin Kuruluş, Görev ve Yargılama Usullerine Dair Kanun’un 4.
 
 ## Yargıtay 3. HD 2014/9261 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/289066200)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/289066200) ⚠ Bedesten künyesindeki karar tarihi (10.06.2014) metindeki hüküm tarihiyle (03.06.2014) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Öyle ise mahkemece; bu ilke ve esaslar gözetilerek, tenfizi istenilen yabancı mahkeme kararının açıkca kamu düzenine aykırılık teşkil etmediğinin anlaşılması karşısında, mahkemece, tenfizi istenilen yabancı mahkeme kararının aynen tenfizine ve tanınmasına karar verilmesi gerekirken, yanılgılı değerlendirme sonucu, tenfizi istenilen karara bir takım ilaveler yapmak suretiyle bu şekilde tenfize karar verilmesi doğru görülmemiştir.
 

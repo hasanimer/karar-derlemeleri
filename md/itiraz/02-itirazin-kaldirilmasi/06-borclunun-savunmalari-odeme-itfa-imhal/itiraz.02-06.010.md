@@ -97,7 +97,7 @@ Davalı ... ... Şarküteri Gıda ve Temizlik Maddeleri- .... Sebze ve Mey. Dağ
 
 ## İzmir BAM 4. HD 2025/2379 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183001100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183001100) ⚠ Bedesten künyesindeki karar tarihi (15.12.2025) metindeki hüküm tarihiyle (16.12.2025) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili dava dilekçesinde özetle; davalı tarafın İzmir 22. İcra Müdürlüğü'nün 2019/1759 E.
 

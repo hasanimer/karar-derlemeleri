@@ -116,7 +116,7 @@ O halde mahkemece davalıya savunmasını kanıtlamaya elverişli delilleri vars
 
 ## İstanbul BAM 43. HD 2023/117 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/875992700)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/875992700) ⚠ Bedesten künyesindeki karar tarihi (09.02.2023) metindeki hüküm tarihiyle (02.03.2023) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 İLK DERECE MAHKEMESİ KARARI:
 İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "...Anılan bilirkişi raporlarının birbiriyle uyumlu olduğu, gerek dosyaya sunulan raporlar, gerek tarafların iddia ve savunmaları ve gerekse ve tüm deliller birlikte değerlendirildiğinde, taraflar arasındaki çekişmenin kaynağının davacı yanın davalı yana tanzim etmiş olduğu ve toplamı 9.452,53 TL.’lik olan 2 adet faturadan oluştuğu, ancak davacı yanın bu iki faturayı davalı yana tanzim etme hakkı ve ... nolu fatura muhteviyatı 1.100 kilo ürünü davalı yana teslim-iade etmiş olduğunun dosyadaki bilgi ve belgelere göre davacı tarafca ispatlanamadığı, davacı hesabının 2015 yıl sonu itibariyle 7.952,53.TL tutarında (borç) bakiyesi ile sonuçlandığı ve bu tutarın takip talebinde belirtilen tutar ile uyumlu olduğu, ancak ispat yükü üzerinde olan davalıya davacı tarafça yemin teklifinde bulunulduğu fakat davalının yemin için belirlenen gün ve saatte duruşmaya katılmayarak yemini eda etmediği, böylelikle yemini eda etmekten kaçınmış ve yemin konusu vakıaları ikrar etmiş sayılması gerektiği, sonuç olarak davacının üzerine düşen ispat yükünü yerine getirdiği ve davanın kabulüne karar

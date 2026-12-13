@@ -172,7 +172,7 @@ SONUÇ: Yukarıda açıklanan nedenlerle Yargıtay (kapatılan) 13. Hukuk Daires
 
 ## Yargıtay 8. HD 2019/11038 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/569018000)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/569018000) ⚠ Bedesten künyesindeki karar tarihi (05.12.2019) metindeki hüküm tarihiyle (15.12.2019) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalı alacaklı vekili, dava konusu aracın piyasa değeri 150.000 TL olmasına rağmen, davacı tarafından 11.200 TL’ye satın alındığını, bu durumun davacının iyi niyetle hareket etmediğini gösterdiğini açıklayarak, davanın reddine karar verilmesi gerektiğini savunmuştur.
 

@@ -170,7 +170,7 @@ SONUÇ:Yukarıda 1. bentte açıklanan nedenlerle davacı vekilinin diğer temyi
 
 ## Yargıtay 13. HD 2011/14147 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/758417800)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/758417800) ⚠ Bedesten künyesindeki karar tarihi (10.10.2011) metindeki hüküm tarihiyle (27.10.2011) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı; 28.1.2005 tarihli sözleşmeyle davalının 30 ton ağaç talaşı alım işini 7.800 TL bedelle üstlendiğini, bilahare edimin ifa edilmeyeceğinin bildirilmesi üzerine yanlar arasındaki sözleşmenin feshedilerek ikinci ihaleye çıkıldığını ve işin 42.900,00 TL bedelle ... Ltd.Şti.ne ihale edildiğini, iki ihale arasındaki fark nedeniyle 35.000,00 TL, ilan bedeli nedeniyle 590,00 TL, yeni sözleşme için ödenen damga pulu nedeniyle 193,05 TL olmak üzere toplam 35.884,00 TL zarara uğradığını belirterek 16.9.2005 tarihinden itibaren reeskont/ticari faiziyle birlikte davalıdan tahsiline karar verilmesini istemiştir.
 

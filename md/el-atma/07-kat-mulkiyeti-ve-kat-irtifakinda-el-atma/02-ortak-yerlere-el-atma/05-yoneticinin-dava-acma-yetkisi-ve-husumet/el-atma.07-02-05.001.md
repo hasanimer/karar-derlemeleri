@@ -239,7 +239,7 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 18. HD 2014/18916 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107230000)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107230000) ⚠ Bedesten künyesindeki karar tarihi (24.12.2014) metindeki hüküm tarihiyle (25.12.2014) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı dava dilekçesinde, bina ortak alanı olan kapıcı dairesine müdahalenin sona erdirilerek ortak alanların mimari projeye uygun eski hale getirilerek yönetime teslimine karar verilmesini talep etmiştir. Mahkemece davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
 

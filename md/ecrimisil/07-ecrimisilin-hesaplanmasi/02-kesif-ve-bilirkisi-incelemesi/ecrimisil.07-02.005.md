@@ -84,7 +84,7 @@ Hâl böyle olunca; yukarıda yapılan açıklama ışığında yol ve kaldırı
 
 ## Yargıtay 1. HD 2016/1526 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/203999100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/203999100) ⚠ Bedesten künyesindeki karar tarihi (11.02.2016) metindeki hüküm tarihiyle (10.03.2016) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Hâl böyle olunca; mahkemece suların en az olduğu dönemde mahallinde... bilirkişi vasıtasıyla keşif yapılarak ( bilirkişi tarafından bu keşif tarihi itibariyle ölçüm ve değerlendirme yapılarak) suyun özel su mu yoksa yeraltı suyu mu olduğunun tam olarak belirlenmesi, yeraltı suyu olduğu saptanması halinde yukarıda belirtilen yasal düzenlemelerin gözetilmesi, özel su olduğu saptanması halinde ise dava konusu edilen dönemde kullanılacak su miktarının saptanarak buna göre tazminat miktarı yönünden hüküm kurulması gerekirken eksik inceleme ve yanılgılı değerlendirme ile sadece davacının taşınmazındaki kuyunun yözölçümü kadar ekilemeyen kısım için ecrimisile hükmedilmiş olması doğru değildir.
 

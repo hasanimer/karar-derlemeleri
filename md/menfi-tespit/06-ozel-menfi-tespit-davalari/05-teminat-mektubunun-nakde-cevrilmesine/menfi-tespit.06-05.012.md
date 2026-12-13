@@ -190,7 +190,7 @@ Yerel mahkeme kararının esası incelenmeksizin ORTADAN KALDIRILMASINA ve davan
 
 ## Bursa BAM 5. HD 2023/297 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/879563400)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/879563400) ⚠ Bedesten künyesindeki karar tarihi (13.03.2023) metindeki hüküm tarihiyle (14.03.2023) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili, davalı tarafından müvekkili aleyhine Bursa 18.İcra Müdürlüğünün 2018/7119 Esas sayılı dosyasında icra takibi başlatıldığını, takibe konu senetteki imzanın müvekkiline ait olduğunu ancak bedelsiz senedin sonradan doldurularak icra takibine konulduğu, müvekkilinin şirket müdürü olduğu dönemlerde kullandırılan kredilerinin tamamının ödendiğini, icra takibine konulan senedin teminat senedi olarak verilmiş olabileceğini ancak kredilerin ödenmesi nedeniyle senedin bedelsiz kaldığını, kötü niyetli olarak senedin takibe konulduğunu ileri sürerek Bursa 18.İcra Müdürlüğünün 2018/7119 Esas sayılı dosyasında takibe konu senet nedeniyle müvekkilinin davalı bankaya 506.939,66 TL borçlu olmadığının tespitine karar verilmesini talep etmiştir.
 

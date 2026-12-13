@@ -137,7 +137,7 @@ Yukarıda 2. bentte de belirtildiği üzere toplanan delillerden, davalı-davac�
 
 ## Yargıtay 2. HD 2018/4030 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/419221600)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/419221600) ⚠ Bedesten künyesindeki karar tarihi (28.03.2018) metindeki hüküm tarihiyle (20.03.2018) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı kadın tarafından açılan boşanma davası, münhasıran Türk Medeni Kanunu’nun 162. maddesinde düzenlenen "hayata kast” ve "pek kötü davranış” sebebi ile ve Türk Medeni Kanunu’nun 166/son maddesine dayalı olarak açılmıştır. Davacı kadının ayrıca Türk Medeni Kanunu’nun 166/1-2. maddesi uyarınca,evlilik birliğinin temelinden sarsılması nedenine dayalı bir davası bulunmamaktadır. Bu durumda mahkemece genel boşanma sebebine (TMK m. 166/1-2) dayalı olarak boşanmaya karar verilmesi mümkün değildir. Zira hakim tarafların talep sonuçlarıyla bağlıdır (HMK m. 26/l). Ondan fazlasına veya başka bir şeye karar veremez. Yapılan yargılama ve toplanan delilllerden, davalı erkeğin eşine sürekli fiziksel şiddet uyguladığı, en son olayda da davacı kadını bıçak doğrultarak "Seni keserim” diye tehdit ettiği ve üzerine yürüyerek yumrukları ile darp ettiği anlaşılmaktadır. Bu durumda, Türk Medeni Kanunu’nun 162. maddesinde düzenlenen koşullar gerçekleşmiştir. O halde, pek kötü davranış sebebiyle boşanmaya karar verilmesi gerekirken, mahkemece TMK 166/2. maddesine göre boşanmaya karar verilmesi doğru olmayıp, bozmayı gerektirmiştir.
 

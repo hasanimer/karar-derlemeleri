@@ -114,7 +114,7 @@ S O N U Ç : Davalı ... vekilinin temyiz itirazlarının kabulü ile direnme ka
 
 ## Yargıtay HGK 2010/511 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76969300)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76969300) ⚠ Bedesten künyesindeki karar tarihi (20.10.2010) metindeki hüküm tarihiyle (13.10.2010) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 İcra takibinde işlemiş faiz için de takip tarihinden itibaren faiz talep edilmiş olması durumunda, itirazın iptali ile takibin devamına karar verilmesi, faize faiz yürütülmesi anlamına gelir ki, Borçlar Kanunun 104/son ve 3095 sayılı yasanın 3. maddesi uyarınca faize faiz yürütülmesi mümkün olmaz. Bu halde, asıl alacak bakımından takip tarihinden itibaren faiz yürütülmesine karar verilmek suretiyle, faize faiz yürütülmeyecek şekilde hüküm kurulmalıdır.
 

@@ -70,8 +70,6 @@ Davalı ... Sigorta A.Ş. vekilinin istinaf başvurusunun KABULÜ ile; HMK.nın 
 
 ## Ankara BAM 26. HD 2021/1997 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/697931000)
-
 Davacı vekili dava dilekçesinde; davalılardan ... kullandığı ve sahibi olduğu, davalı şirkete ZMMS poliçesi ile sigortalı aracın 06/02/2015 tarihinde yaya olan davacı ...'a çarparak yaralanmasına yol açtığını, davalı sürücünün kusurlu olduğunu belirterek şimdilik 3.000,00 TL maddi tazminat ile ağır yaralanma nedeni ile duyulan elem ve ızdıraptan ötürü, 10.0000,00 TL manevi tazminatın (sadece davalı ...’tan) davalılardan kaza tarihinden itibaren işleyecek avans faizi ile birlikte tahsilini talep etmiş; 21/06/2018 tarihli ıslah dilekçesi ile maddi tazminat talebini 21.477,35 TL'ye yükseltmiştir.
 
 Davalı ... Sigorta AŞ. vekili cevap dilekçesinde; aracın kaza tarihi itibari ile davalı şirket nezdinde sigortalı olduğunu, araç sürücüsünün kusuru oranında olmak kaydı ile, bedeni zararlarda sorumluluklarının poliçede belirlenen teminat tutarı ile sınırlı olduğunu, usulünce başvuru olmadığı için dava tarihi öncesi temerrütün oluşmadığını belirterek davanın reddini savunmuştur.

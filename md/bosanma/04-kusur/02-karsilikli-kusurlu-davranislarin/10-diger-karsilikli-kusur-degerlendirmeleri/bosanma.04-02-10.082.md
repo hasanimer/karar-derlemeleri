@@ -120,7 +120,7 @@ Yukarıdaki bentte açıklandığı üzere boşanmaya neden olan olaylarda davac
 
 ## Yargıtay 2. HD 2013/10116 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/82749700)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/82749700) ⚠ Bedesten künyesindeki karar tarihi (11.04.2013) metindeki hüküm tarihiyle (10.04.2013) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Mahkemece de kabul edildiği üzere, boşanmaya sebep olan olaylarda taraflar eşit kusurludur. Boşanma yüzünden yoksulluğa düşecek taraf, kusuru daha ağır olmamak koşuluyla geçimi için diğer taraftan mali gücü oranında süresiz olarak nafaka isteyebilir. Nafaka yükümlüsünün kusuru aranmaz. (TMK.m.175) Toplanan delillerle; boşanmaya sebep olan olaylarda, davacı kadının daha ağır kusurlu olmadığı, her hangi bir geliri ve malvarlığının bulunmadığı, boşanma yüzünden yoksulluğa düşeceği gerçekleşmiştir. O halde; davacı kadın yararına geçimi için uygun miktarda yoksulluk nafakası takdiri gerekirken, isteğin reddi doğru görülmemiştir.
 

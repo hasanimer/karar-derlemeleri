@@ -226,7 +226,7 @@ Davalı vekili cevap dilekçesinde; davacının ergin kızı adına tanıma-tenf
 
 ## Yargıtay 2. HD 2024/3301 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1066830400)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1066830400) ⚠ Bedesten künyesindeki karar tarihi (09.05.2024) metindeki hüküm tarihiyle (30.04.2024) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalı-davacı erkek vekili cevap dilekçesinde özetle;davacının maddî ve manevî tazminat talebinin ve nafaka talebinin reddine ve tarafların boşanmalarına karar verilmesini talep etmiştir.
 

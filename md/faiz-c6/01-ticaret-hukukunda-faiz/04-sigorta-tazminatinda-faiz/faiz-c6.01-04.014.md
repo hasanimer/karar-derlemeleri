@@ -141,7 +141,7 @@ Somut olayda; davacının, yaralanması nedeniyle, maluliyet raporu eklenmeksizi
 
 ## Samsun BAM 3. HD 2023/329 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/869448400)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/869448400) ⚠ Bedesten künyesindeki karar tarihi (24.02.2023) metindeki hüküm tarihiyle (27.02.2023) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalı .... vekilinin cevap dilekçesinde özetle; davadan önce 14.05.2018 tarihinde davacıya 16.920-TL tutarında ödeme yapıldığını ve yasadan kaynaklı sorumluluğun bu suretle sona erdiğini, davalının ödeme sebebiyle ibraz edilmiş olmasına göre dava açılmasına olanak bulunmadığını, aksinin kabulü halinde ise kusur, maluliyet ve aktüerya konusunda rapor aldırılması gerektiğini, ZMMS Genel Şartları uyarınca (geçici işgöremezlik) kazanç kaybı zararının talep edilemeyeceğini beyanla, davanın reddini talep ettiği anlaşılmıştır.
 

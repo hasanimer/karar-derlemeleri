@@ -33,7 +33,7 @@ Diğer bir ifadeyle bir davada taraflardan birinin, aktif ya da pasif husumet eh
 
 ## Yargıtay HGK 2010/544 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76984100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76984100) ⚠ Bedesten künyesindeki karar tarihi (20.10.2010) metindeki hüküm tarihiyle (27.10.2010) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Burada hemen belirtilmelidir ki; yerleşmiş ve sapma göstermeyen uygulamaya göre, zilyetlik olgusuna dayanılarak açılan kamulaştırmasız el koyma nedeniyle bedel davalarında, dava hakkının (aktif husumet ehliyetinin) varlığı hemen kabul edilmemekte, taşınmaz malın mülkiyet hakkını kazandığına ilişkin dava açarak alacağı ilamı ibraz etmesi için davacıya önel verilmektedir (Y.H.G.K 02.04.1997 gün ve E: 1997/5-5 K: 1997/274). Şu hale göre; mahkemelerce verilen tescil kararı ile yasal olarak korunmakta olan eylemli durumu gösteren “zilyetlik”, mülkiyet hakkına dönüştüğünden ve mülkiyet hakkı ayni bir hak olup tapu kütüğüne tescille doğduğundan; kamulaştırmasız el koyma nedenine dayalı olarak açılmış bulunan tazminat ve el atmanın önlenmesi davalarında, aktif husumet ehliyetinin, ancak mülkiyet hakkının tespit edilmesi ile kazanılabileceğinin ve 2942 sayılı Kamulaştırma Kanununun 38. maddesinde öngörülen 20 yıllık hak düşürücü sürenin de bu tarihten itibaren işlemeye başlayacağının kabulü zorunludur.
 

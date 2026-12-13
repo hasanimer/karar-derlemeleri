@@ -159,7 +159,7 @@ Temyiz olunan kararın, yukarıda yazılı sebepten dolayı BOZULMASINA …
 
 ## Yargıtay 10. HD 2021/14822 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/716115400)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/716115400) ⚠ Bedesten künyesindeki karar tarihi (24.11.2021) metindeki hüküm tarihiyle (17.11.2021) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Mahkemece, bozmaya uyularak ilamında belirtildiği şekilde davanın kısmen kabulüne karar verilmiştir.
 

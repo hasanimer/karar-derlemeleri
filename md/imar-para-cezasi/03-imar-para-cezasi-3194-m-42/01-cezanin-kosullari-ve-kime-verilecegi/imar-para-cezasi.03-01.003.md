@@ -207,7 +207,7 @@ Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile an�
 
 ## Danıştay 6. D. 2021/7579 E., 2022/2959 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/789878700)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/789878700) ⚠ Bedesten künyesindeki karar tarihi (14.03.2022) metindeki hüküm tarihiyle (05.04.2022) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Nevşehir İli, Gülşehir İlçesi, ...
 Köyü, ... ada, ... parsel sayılı taşınmaz üzerinde ruhsatsız inşaat yapıldığından bahisle, 3194 sayılı İmar Kanununun 32. maddesi uyarınca anılan yapının yıkılmasına, aynı Kanunun 42. maddesi uyarınca ... ve ...'e para cezası verilmesine ilişkin Nevşehir İl Encümeninin ... günlü, ... sayılı kararının iptali istemiyle açılan davada; yapının ruhsat muafiyetinin bulunmaması ve muhtarlık izninin olmaması nedeniyle yıkımına ilişkin kısmında hukuka aykırılık bulunmadığı gerekçesiyle bu kısım yönünden davanın reddine, söz konusu yapının yola taşan kısmı açısından 3194 sayılı Kanun uyarınca para cezasının uygulanması mümkün olmadığından para cezasına ilişkin kısım yönünden ise işlemin iptaline dair verilen İdare Mahkemesi kararının Danıştay Ondördüncü Dairesinin 15/02/2018 tarih ve E:2015/6021, K:2018/643 sayılı kararıyla; davacılardan ... yönünden yıkıma ilişkin kısmının onanması, para cezasının ...'e ilişkin kısmı ile yıkım ve para cezasının ...'e ilişkin kısmının ise bozulması üzerine, bozma kararına uyularak, davacılardan ... yönünden davanın ehliyet nedeniyle reddi, ... açısından ise para cezasına ilişkin kısım yönünden davanın reddi yolunda verilen ...

@@ -62,7 +62,7 @@ SONUÇ: Davacılar ... ve arkadaşları vekili ile dahili davalı Hazine vekilin
 
 ## Yargıtay HGK 2015/2646 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/329590100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/329590100) ⚠ Bedesten künyesindeki karar tarihi (18.11.2015) metindeki hüküm tarihiyle (11.11.2015) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, bu yolla saptanan dava niteliği ile dosya kapsamında toplanıp değerlendirilen delillere göre davacı ...'in aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazları yerinde değildir.
 

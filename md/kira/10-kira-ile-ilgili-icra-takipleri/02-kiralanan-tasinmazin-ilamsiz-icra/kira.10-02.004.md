@@ -214,7 +214,7 @@ Davacı seçimlik hakkını kullanmak suretiyle 05.10.2015 tarihinde Sulh Hukuk 
 
 ## Yargıtay 8. HD 2017/8748 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/351385400)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/351385400) ⚠ Bedesten künyesindeki karar tarihi (12.06.2017) metindeki hüküm tarihiyle (13.06.2017) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Ödeme emrine itiraz ile duran ilamsız tahliye takibine devam edilebilmesi için, alacaklı kiraya veren icra mahkemesinden, borçlu kiracının itirazının kaldırılmasını ve taşınmazın tahliye etmesini İİK'nun 269/b-269/c maddelerine dayanak isteyebilir. İtiraz kaldırılmadan ya da iptal edilmeden icra mahkemesince tahliyeye karar verilemez. Davacı sadece itirazın kaldırılması talebiyle müstakil bir dava açar ise, itirazın kaldırılması kararının kesinleşmesinden sonraki altı ay içerisinde de tahliye isteminde bulunabilecektir.
 

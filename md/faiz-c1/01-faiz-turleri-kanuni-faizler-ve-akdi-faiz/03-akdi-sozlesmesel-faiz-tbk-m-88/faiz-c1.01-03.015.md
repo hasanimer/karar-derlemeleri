@@ -316,7 +316,7 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacı ve davalının sair t
 
 ## Yargıtay 13. HD 2011/19202 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/481710100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/481710100) ⚠ Bedesten künyesindeki karar tarihi (15.12.2011) metindeki hüküm tarihiyle (08.12.2011) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı, davalı ile 15.7.2008 tarihinde yapılan tellallık sözleşmesi gereği satışına aracılık yaptığı gayrimenkulün kendisinden habersiz satılması nedeniyle cezai şart ile birlikte toplam 11.000,00.TL alacağı olduğunu ileri sürerek bu miktarın aylık %5 akdi faizi ile tahsiline karar verilmesini istemiştir.
 

@@ -117,7 +117,7 @@ Yüksek 4. Ceza Dairesinin imar kirliliğine neden olmak suçundan istikrar bulm
 
 ## Yargıtay 4. CD 2013/28843 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/983271000)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/983271000) ⚠ Bedesten künyesindeki karar tarihi (20.11.2013) metindeki hüküm tarihiyle (13.11.2013) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Sabıkasız olan sanığa yükletilen, kendi arsasına bina yapmak suretiyle imar kirliliğine neden olma suçunda, kamunun uğradığı maddi (somut) bir zarar bulunmadığı ve TCK'nın 184/5. maddesindeki etkin pişmanlık düzenlemesinin, hükmün açıklanmasının geri bırakılması hükümlerinin uygulanmasına engel oluşturmayacağı gözetilmeden "TCK'nın 184/5. maddesi, gereğince ruhsatsız olarak yaptırdığı binayı imar planına uygun hale getirmesi halinde açılmış kamu davasının düşecek olması ve mahkum olunan cezanın bütün sonuçlarıyla ortadan kalkacak olması" biçimindeki kanuni olmayan gerekçeyle sanık hakkında CMK'nın 231/5. maddesinin uygulanmasına yer olmadığına karar verilmesi, …
 

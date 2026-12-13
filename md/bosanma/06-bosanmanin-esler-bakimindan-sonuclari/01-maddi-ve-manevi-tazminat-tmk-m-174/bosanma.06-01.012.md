@@ -46,7 +46,7 @@ Boşanmanın eki niteliğindeki maddi ve manevi (TMK m. 174/1-2) tazminatlar “
 
 ## Yargıtay 2. HD 2020/3967 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/605828500)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/605828500) ⚠ Bedesten künyesindeki karar tarihi (21.09.2020) metindeki hüküm tarihiyle (05.10.2020) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Tarafların tespit edilen ekonomik ve sosyal durumları, boşanmaya yol açan olaylardaki kusur dereceleri, paranın alım gücü, kişilik haklarına yapılan saldın ile ihlâl edilen mevcut ve beklenen menfaat dikkate alındığında davacı-karşı davalı kadın yararına takdir edilen maddi tazminat azdır. Türk Medeni Kanunu'nun 4. maddesindeki hakkaniyet ilkesi ile Türk Borçlar Kanunu'nun 50 ve 51. maddesi hükmü dikkate alınarak daha uygun miktarda maddi (TMK m. 174/1) tazminat takdiri gerekir. Bu yönler gözetilmeden hüküm tesisi doğru bulunmamıştır.
 
@@ -269,7 +269,7 @@ Tarafların tespit edilen ekonomik ve sosyal durumları, boşanmaya yol açan ol
 
 ## Yargıtay 2. HD 2019/11862 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/564105500)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/564105500) ⚠ Bedesten künyesindeki karar tarihi (03.12.2019) metindeki hüküm tarihiyle (12.12.2019) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Yukarıda 2. bentte açıklandığı üzere boşanmaya neden olan olaylarda davalı-karşı davacı erkek ağır kusurlu olup, Türk Medeni Kanunu'nun 174/1-2. maddesi koşulları kadın yararına oluşmuştur. Tarafların ekonomik ve sosyal durumları kusur durumu, hakkaniyet kuralları gözetilerek davacı- karşı davalı kadın yararına uygun miktarda maddi ve manevi tazminata hükmedilmesi gerekirken, hatalı kusur belirlemesine bağlı olarak bu taleplerinin reddine karar verilmesi doğru görülmemiş ve bozmayı gerektirmiştir.
 

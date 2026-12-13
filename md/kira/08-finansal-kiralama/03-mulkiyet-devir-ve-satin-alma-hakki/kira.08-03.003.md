@@ -130,7 +130,7 @@ istihkak iddiasına konu mahcuzların anılan sözleşme kapsamında kalıp kalm
 
 ## Yargıtay 17. HD 2010/2176 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/793618800)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/793618800) ⚠ Bedesten künyesindeki karar tarihi (11.03.2010) metindeki hüküm tarihiyle (24.03.2010) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 3226 sayılı Yasa’nın 17 ve 19/2. maddeleri uyarınca, finansal kiralama sözleşmesi kapsamındaki hacizli mala ilişkin istihkak iddiasını ileri sürme hakkı kiralayana tanınmışsa da; sözleşme süresinin sonunda tüm yükümlülüklerini yerine getirdiğini,mülkiyetin kendisine geçtiğini iddia eden kiracının üçüncü kişi sıfatı ile ve mülkiyet hakkına dayalı olarak genel hükümler uyarınca istihkak davası açmasına engel bir düzenleme bulunmamaktadır.
 

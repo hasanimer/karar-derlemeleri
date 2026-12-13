@@ -302,7 +302,7 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 2. HD 2024/1033 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1022312200)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1022312200) ⚠ Bedesten künyesindeki karar tarihi (21.02.2024) metindeki hüküm tarihiyle (20.02.2024) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı dava dilekçesinde özetle; davalı ... adına kayıtlı olan taşımazın aile konutu olduğunu, bilgisi ve rızası dışında diğer davalı banka tarafından taşınmaza ipotek konulduğunu iddia ederek, davalı banka yararına konulan ipoteğin kaldırılmasını talep ve dava etmiştir.
 

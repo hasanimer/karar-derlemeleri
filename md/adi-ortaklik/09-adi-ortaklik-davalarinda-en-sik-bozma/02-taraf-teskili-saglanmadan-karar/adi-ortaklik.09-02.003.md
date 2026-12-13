@@ -88,7 +88,7 @@ Davanın konusu paradan başka bir şey ise davanın (mecburi dava arkadaşı ol
 
 ## İstanbul BAM 15. HD 2022/153 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/726374000)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/726374000) ⚠ Bedesten künyesindeki karar tarihi (27.01.2022) metindeki hüküm tarihiyle (26.01.2022) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Dava, taraflar arasında imzalanmış olan taşeron sözleşmesi kapsamında yapılan işler bedelinden ödenmeyen kısmın tahsili için yapılan takibe itirazın iptaline ilişkindir.
 

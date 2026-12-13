@@ -21,7 +21,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 7. HD 2024/4307 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1093095700)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1093095700) ⚠ Bedesten künyesindeki karar tarihi (07.10.2024) metindeki hüküm tarihiyle (14.10.2024) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Yasal düzenlemelerde belirtildiği üzere; imar uygulamasıyla tecavüzlü duruma gelen yapılar bakımından muhdesat bedeli ödenmedikçe kaydı yeni edinen kişinin muhdesat sahibini imar parselinde men edemeyeceği gibi, ecrimisil istemesinin de olanaksız bulunduğu tartışmasızdır.
 

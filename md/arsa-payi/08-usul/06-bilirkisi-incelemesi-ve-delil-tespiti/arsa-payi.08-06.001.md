@@ -179,7 +179,7 @@ Diğer yandan, asıl ve birleşen davalarda davacı arsa sahipleri lehine hükme
 
 ## Yargıtay 6. HD 2025/2359 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186934100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186934100) ⚠ Bedesten künyesindeki karar tarihi (17.06.2025) metindeki hüküm tarihiyle (15.05.2025) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 İlk Derece Mahkemesi kararı davalılar ..., ... İnş.
 

@@ -52,7 +52,7 @@ Dürüstlüğe aykırı davranışlarla başkasının maddi çıkarının ihlali
 
 ## Yargıtay HGK 2007/52 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16503600)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16503600) ⚠ Bedesten künyesindeki karar tarihi (27.02.2007) metindeki hüküm tarihiyle (07.02.2007) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 BK.nun 1.maddesine göre tarafların karşılıklı ve birbirine uygun rızalarını beyan ettikleri takdirde, sözleşme kurulmuş olur. Taraflar akdin konusunu kanunun getirdiği sınır dairesinde serbestçe tayin edebilirler (BK.mad.19).Hukuk sistemimizde sözleşme yapma özgürlüğü vardır. Ancak sözleşme yapma özgürlüğü de maddi ve hukuki yönden bazı sınırlamalara tabi tutulmuştur. (BK.md. 19-20) Gabin de sözleşme yapma özgürlüğüne getirilen bir sınır olup, kanun koyucu BK.nun 21.maddesinde öngörülen şartların oluşması halinde sözleşmede karşılıklı edimlerin kapsamının serbestçe tayin edilmesini sınırlamıştır. Hükme göre "bir sözleşmede ivazlar arasında açık bir nispetsizlik bulunduğu takdirde eğer gabin zarar görenin müzayaka halinde bulunmasından veya hiffetinden, yahut tecrübesizliğinden istifade suretiyle vukua getirilmiş ise, zarar gören bir sene zarfında akdi feshettiğini beyan ederek verdiği şeyi geri alabilir". Görüldüğü gibi gabinin söz konusu olabilmesi için edimler arasında aşırı bir değer farkı olması, bu durumun diğer tarafın müzayaka (darda kalma) veya hiffetinden veya tecrübesizliğinden yararlanılarak meydana getirilmiş bulunması gerekir.
 Nitekim hükme esas alınan bilirkişi raporunda da davalı bankanın 28.2.2001 ile 15.3.2001 tarihleri arasında fona devredilmeyen banka ile aracı kurumların uyguladıkları faiz oranlarının üzerinde faiz ödediği de saptanmıştır.

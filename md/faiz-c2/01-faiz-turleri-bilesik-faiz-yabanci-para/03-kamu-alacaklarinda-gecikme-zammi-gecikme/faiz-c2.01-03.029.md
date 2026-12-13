@@ -153,7 +153,7 @@ Taraflar arasındaki uyuşmazlığın niteliğine ve Yargıtay Büyük Genel Kur
 
 ## Yargıtay 21. HD 2014/21638 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/108047300)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/108047300) ⚠ Bedesten künyesindeki karar tarihi (28.10.2014) metindeki hüküm tarihiyle (21.10.2014) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı, Kurum işleminin iptaline, kesilen aylığın yeniden bağlanmasına, ödenmeyen aylıkların faiziyle tahsiline karar verilmesini istemiştir.
 

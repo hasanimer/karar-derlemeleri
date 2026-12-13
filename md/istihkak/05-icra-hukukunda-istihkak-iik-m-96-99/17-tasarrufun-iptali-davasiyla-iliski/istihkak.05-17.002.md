@@ -152,7 +152,7 @@ Yukarıda (1) numaralı bentte açıklanan nedenlerle 04.05.2012 günlü hacze y
 
 ## Yargıtay 8. HD 2014/14716 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/98762800)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/98762800) ⚠ Bedesten künyesindeki karar tarihi (10.07.2014) metindeki hüküm tarihiyle (11.07.2014) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı üçüncü kişi vekili, Bursa 18. İcra Müdürlüğü’nün 2012/2205 sayılı takip dosyasında yapılan 03.05.2012 günlü hacze konu menkullerin davacı üçüncü kişiye ait olduğunu, borçlu ile ilgisinin bulunmadığın belirterek istihkak iddiasının kabulü ile haczin kaldırılmasına karar verilmesini istemiştir.
 

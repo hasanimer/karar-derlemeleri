@@ -79,7 +79,7 @@ SONUÇ:Yukarıda açıklanan nedenlerle, davacı-karşılık davalı 3.kişi vek
 
 ## Yargıtay 17. HD 2010/11134 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/794487500)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/794487500) ⚠ Bedesten künyesindeki karar tarihi (16.12.2010) metindeki hüküm tarihiyle (02.12.2010) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı (karşı davalı üçüncü kişi) vekili, İzmir 14. İcra Müdürlüğü’nün 2008/11234 Esas sayılı dosyasında trafik kaydına 22.09.2008’de haciz konulan ... plaka sayılı aracın üçüncü kişi tarafından noterde yapılan sözleşme ile 27.08.2008’de satın aldığını ve mülkiyetin hacizden önce üçüncü kişiye geçtiğini, satış tarihinin tek başına tasarrufun iptali nedeni olamayacağını belirterek istihkak iddiasının kabulü ile haczin kaldırılmasına ve tazminata, karşı davanın reddine karar verilmesini istemiştir.
 
@@ -288,7 +288,7 @@ SONUÇ: Yukarıda açıklanan nedenlerle Dairemizin 2.2.2006 tarihli 2005-6754 E
 
 ## Yargıtay 19. HD 2006/5557 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/889591800)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/889591800) ⚠ Bedesten künyesindeki karar tarihi (25.05.2006) metindeki hüküm tarihiyle (22.05.2006) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Mahkemece, ...Bankası A.Ş.’nin alacağının daha önce uygulanan ihtiyati hacizle teminat altına alındığı, tekrar ihtiyati haciz istenemeyeceği gerekçesiyle ihtiyati haczin kaldırılmasına karar verilmiş, hüküm banka vekili tarafından temyiz edilmiştir.
 

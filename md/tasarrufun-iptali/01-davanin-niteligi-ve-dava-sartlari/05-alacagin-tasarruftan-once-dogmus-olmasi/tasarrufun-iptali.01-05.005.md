@@ -219,7 +219,7 @@ Davacı vekilinin tüm temyiz itirazlarının reddi ile temyiz olunan Bölge Adl
 
 ## Yargıtay 4. HD 2024/8108 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1115103100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1115103100) ⚠ Bedesten künyesindeki karar tarihi (25.09.2024) metindeki hüküm tarihiyle (18.09.2024) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalılar ayrı ayrı verdikleri cevap dilekçelerinde davanın reddini talep etmişlerdir.
 
@@ -342,7 +342,7 @@ Davalı ... vekilinin, davalı ... vekilinin ve davalı ... vekilinin yerinde g�
 
 ## Yargıtay 4. HD 2024/6797 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1102105700)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1102105700) ⚠ Bedesten künyesindeki karar tarihi (02.07.2024) metindeki hüküm tarihiyle (04.07.2024) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Mahkemece yeniden yapılan yargılama sonucunda kısmen direnme karar verilmesi üzerine Yargıtay Hukuk Genel Kurulu'nca direnme kararının yerinde olduğu, uyulan kısım yönünden inceleme yapılmak üzere dosyanın özel daireye gönderilmesine karar verilmiştir.
 

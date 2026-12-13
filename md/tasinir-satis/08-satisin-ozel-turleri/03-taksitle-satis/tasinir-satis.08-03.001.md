@@ -161,7 +161,7 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenle davalının bütün t
 
 ## Yargıtay 4. HD 2010/9938 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009230800)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009230800) ⚠ Bedesten künyesindeki karar tarihi (05.10.2010) metindeki hüküm tarihiyle (07.10.2010) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Dava, taksitle satın alındığı halde teslim edilmeyen eşya bedelinin ödetilmesi istemine ilişkindir.
 

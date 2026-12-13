@@ -186,7 +186,7 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalı ... Tic. A.Ş.'nin istinaf 
 
 ## İstanbul BAM 14. HD 2020/169 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577166900)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577166900) ⚠ Bedesten künyesindeki karar tarihi (13.02.2020) metindeki hüküm tarihiyle (14.02.2020) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Dava, nakliyat sigorta poliçesine dayalı rücuan tazminat istemine ilişkin olup, davacı nezdinde sigortalı emtianın davalı tarafından Almanya/Türkiye arası taşınması sırasında hasarlandığı, bu taşımanın CMR hükümlerine tabi olduğu hususları uyuşmazlık konusu değildir.
 

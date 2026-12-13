@@ -182,7 +182,7 @@ Mahkemece, ilama uygun olarak yapılmış icra takibine yönelik iptal isteminin
 
 ## Yargıtay 6. HD 2012/11293 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1056923500)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1056923500) ⚠ Bedesten künyesindeki karar tarihi (11.09.2012) metindeki hüküm tarihiyle (10.09.2012) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Dava, davacının borçlu olmadığının tespiti ve istirdat istemine ilişkindir.
 

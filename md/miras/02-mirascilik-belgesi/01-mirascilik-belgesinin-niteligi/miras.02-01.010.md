@@ -239,7 +239,7 @@ Az yukarıda açıklanan hukuksal olgu uyarınca mirasçılığın her türlü d
 
 ## Yargıtay 12. HD 2009/20606 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/61304300)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/61304300) ⚠ Bedesten künyesindeki karar tarihi (27.10.2009) metindeki hüküm tarihiyle (22.10.2009) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Alacaklı tarafından, borçlu muris ............. hakkında ipoteğin paraya çevrilmesi yolu ile takibin başlatıldığı, takibin kesinleşmesinden sonra 01/04/2002 tarihinde murisin ölümü üzerine, alacaklının takibi veraset belgesine göre mirasçı olarak kalan iki oğluna karşı yönlendirdiği, bunların da mirası reddetmesi üzerine, mahkemeden aldığı veraset belgesine göre takibi 2. derecede mirasçı olan şikayetçilere yönlendirdiği görülmektedir. Şikayetçilerin, haklarında alınan ve takibe esas teşkil eden mirasçılık belgesinin iptali istemi ile Kırıkhan Sulh Hukuk Mahkemesine açtıkları dava, 11/03/2009 tarihinde sonuçlanmış ve 2008/576 Esas, 2009/134 sayılı karar ile veraset belgesinin iptaline karar verilmiştir. Anılan mahkeme hükmü gereğince şikayetçiler murisin mirasçısı olmadıklarından, alacaklı tarafından takip onlara yönlendirilemez. Zira TMK'nun 612. maddesinin; "En yakın yasal mirasçıların tamamı tarafından reddolunan miras, sulh mahkemesince iflas hükümlerine göre tasfiye edilir." hükmüne göre miras reddedilmiş olmakla tasfiyeye tabi tutulur. Yoksa 2. derece mirasçılarına yönlendirilmez. Bu durumda mahkemece şikayetin kabulüne karar vermek gerekirken reddi isabetsizdir.
 

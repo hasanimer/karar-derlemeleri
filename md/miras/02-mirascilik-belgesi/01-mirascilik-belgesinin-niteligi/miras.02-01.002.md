@@ -40,7 +40,7 @@ Noterliğince düzenlenen 27.03.2015 tarihli vasiyetnamenin tenfizi hükmünü i
 
 ## Yargıtay 2. HD 2023/5255 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/973920800)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/973920800) ⚠ Bedesten künyesindeki karar tarihi (08.11.2023) metindeki hüküm tarihiyle (17.10.2023) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Dava, katılma alacağı istemine ilişkindir.
 

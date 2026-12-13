@@ -135,7 +135,7 @@ SONUÇ: Temyiz olunan kararın yukarıda yazılı sebepten BOZULMASINA …
 
 ## Yargıtay 11. HD 2013/18494 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1034772500)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1034772500) ⚠ Bedesten künyesindeki karar tarihi (22.10.2013) metindeki hüküm tarihiyle (08.10.2013) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalılar ... ve ... vekili, davacı tarafın alacak davası açma hakkı olmadığını, hak düşürücü süre ve zaman aşımının söz konusu olduğunu savunarak davanın reddini istemiştir.
 

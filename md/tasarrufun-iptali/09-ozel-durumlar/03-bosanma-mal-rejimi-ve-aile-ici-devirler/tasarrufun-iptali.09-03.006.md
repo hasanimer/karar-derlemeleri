@@ -288,7 +288,7 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 17. HD 2016/3717 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/225945600)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/225945600) ⚠ Bedesten künyesindeki karar tarihi (24.03.2016) metindeki hüküm tarihiyle (23.04.2016) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili, müvekkili ile davalı ............... ........
 

@@ -140,7 +140,7 @@ tenfizi istenen yabancı mahkeme kararının usulüne uygun olarak tebliğ edili
 
 ## Yargıtay 13. HD 2012/10211 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/749685500)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/749685500) ⚠ Bedesten künyesindeki karar tarihi (12.04.2012) metindeki hüküm tarihiyle (04.04.2012) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı, davalıdan olan alacağı için Alman mahkemelerinde dava açıp kazandığını bildirerek kararın tenfiz edilmesini talep etmiştir.
 

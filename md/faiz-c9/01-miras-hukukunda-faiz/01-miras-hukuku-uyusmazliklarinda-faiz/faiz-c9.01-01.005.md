@@ -170,7 +170,7 @@ SONUÇ: Temyiz edilen hükmün yukarıda gösterilen sebeple BOZULMASINA …
 
 ## Yargıtay 8. HD 2013/16055 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/438056300)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/438056300) ⚠ Bedesten künyesindeki karar tarihi (07.11.2013) metindeki hüküm tarihiyle (06.11.2013) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalı taraf savunmasında özetle; davacıların açmış olduğu iş bu davanın alacak hükmünde olup, HUMK’nun 9.maddesi gereğince genel kurala tabi olduğundan.......etkili olduğu, ayrıca, tarafların miras bırakanının 19.08.2006 tarihinde öldüğünü, evliliğin ölümle son bulduğunu, herhangi bir boşanma davasının olmadığını, tüm bu nedenlerle mal rejimine ilişkin hükümlerin değil, miras hukukuna ilişkin hükümlerin göz önünde bulundurularak uyuşmazlığın çözümlenmesi gerektiği ve görevli mahkemenin Asliye Hukuk Mahkemesi olduğunu, ayrıca, davacıların aktif dava ehliyeti bulunmadığından bahisle davanın reddini savunmuşlardır.
 

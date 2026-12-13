@@ -295,7 +295,7 @@ Mahkemenin de kabulünde olduğu üzere boşanmaya sebep olan olaylarda davacı-
 
 ## Yargıtay 2. HD 2013/3296 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/82884000)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/82884000) ⚠ Bedesten künyesindeki karar tarihi (13.02.2013) metindeki hüküm tarihiyle (12.02.2013) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Yukarıda birinci bentte açıklandığı gibi taraflar boşanmaya neden olan olaylarda eşit kusurludur. Eşit kusurlu eş yararına maddi tazminata (TMK md. 174/1) hükmedilemez. Durum böyleyken istemin reddi yerine, davacı-davalı kadın yararına maddi tazminat verilmesi isabetsiz olup, bozma nedenidir.
 
@@ -307,7 +307,7 @@ Türk Medeni Kanununun 174/1. maddesi mevcut veya beklenen bir menfaati boşanma
 
 ## Yargıtay 2. HD 2013/3153 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/82809200)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/82809200) ⚠ Bedesten künyesindeki karar tarihi (11.02.2013) metindeki hüküm tarihiyle (12.02.2013) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Boşanma yüzünden yoksulluğa düşecek taraf, kusuru daha ağır olmamak koşuluyla geçimi için diğer taraftan mali gücü oranında süresiz olarak nafaka isteyebilir. Nafaka yükümlüsünün kusuru aranmaz. (TMK.m.175) Yukarıda birinci bentte açıklandığı üzere boşanmaya neden olan olaylarda tam kusurlu davalı-davacı kadının yoksulluk nafakası talebinin reddine karar vermek gerekirken yazılı şekilde hüküm kurulması doğru görülmemiştir.
 

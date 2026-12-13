@@ -162,7 +162,7 @@ Yukarıda 1. bentte açıklandığı üzere, boşanmaya sebep olan olaylarda dav
 
 ## Yargıtay 2. HD 2015/18844 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/403903600)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/403903600) ⚠ Bedesten künyesindeki karar tarihi (20.10.2015) metindeki hüküm tarihiyle (13.10.2015) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Boşanma yüzünden yoksulluğa düşecek taraf, kusuru daha ağır olmamak koşuluyla geçimi için diğer taraftan mali gücü oranında süresiz olarak nafaka isteyebilir. Nafaka yükümlüsünün kusuru aranmaz. (TMK.m.175) Toplanan delillerle, boşanmaya sebep olan olaylarda davacı-karşı davalının (kadın) daha ağır kusurlu olmadığı, her hangi bir geliri ve malvarlığının bulunmadığı, boşanma yüzünden yoksulluğa düşeceği gerçekleşmiştir. O halde, davacı-karşı davalı (kadın) yararına geçimi için uygun miktarda yoksulluk nafakası takdiri gerekirken isteğin reddi doğru görülmemiştir.
 

@@ -35,7 +35,7 @@ Bu durumda iş bu sözleşme hükmünün değerlendirilerek konunun açıklığa
 
 ## Yargıtay 3. HD 2018/7141 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/430171600)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/430171600) ⚠ Bedesten künyesindeki karar tarihi (26.06.2018) metindeki hüküm tarihiyle (05.06.2018) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Kural olarak kiracı tarafından kiralanana yapılan faydalı ve zorunlu imalat bedellerinin dava tarihi itibarıyla uygulanması gereken vekâletsiz işgörme ( BK.nun m. 414) ve sebepsiz zenginleşme (BK.nun m. 61 vd.) hükümlerine göre kiraya verenden istenmesi mümkündür. Yerleşik uygulama, kiracının kiralanana yaptığı faydalı ve zorunlu masrafların yapıldığı tarih itibariyle 6098 Sayılı Türk Borçlar Kanunu'nun 527. maddesi ( mülga 818 Sayılı Borçlar Kanunu'nun, 414. maddesi ) kapsamında vekâletsiz iş görme hükümlerine göre kiraya verenden isteme hakkı olduğu yönündedir. Kural olarak bu gibi zorunlu ve faydalı masrafların kira sözleşmesinin başlangıcında yapılmış olduğu kabul edilmektedir. Bu nedenle kiracı kiralananda kalan ve kiraya veren tarafından benimsenen imalat için sebepsiz zenginleşilen oranda ve yapıldıkları tarih itibarıyla rayiç bedeller üzerinden bedelin tazminini talep edebilir.
 

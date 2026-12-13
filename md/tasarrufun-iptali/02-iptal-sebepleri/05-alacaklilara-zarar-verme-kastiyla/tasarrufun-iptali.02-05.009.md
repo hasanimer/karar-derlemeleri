@@ -191,7 +191,7 @@ davalı olarak gösterilmesi gerekmektedir. Bundan sonra üçüncü kişiden dö
 
 ## Yargıtay 17. HD 2018/683 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/409960400)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/409960400) ⚠ Bedesten künyesindeki karar tarihi (07.02.2018) metindeki hüküm tarihiyle (06.02.2018) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 İİK 280. Maddesi “Malvarlığı borçlarına yetmeyen bir borçlunun, alacaklılarına zarar verme kastıyla yaptığı tüm işlemler, borçlunun içinde bulunduğu malî durumun ve zarar verme kastının, işlemin diğer tarafınca bilindiği veya bilinmesini gerektiren açık emarelerin bulunduğu hâllerde iptal edilebilir. Şu kadar ki, işlemin gerçekleştiği tarihten itibaren beş yıl içinde borçlu aleyhine haciz veya iflâs yoluyla takipte bulunulmuş olmalıdır. “ hükmünü öngörmektedir.Davalı 3. kişi ...'in mahkemeye ibraz ettiği cevap dilekçesinde ve mahkemedeki beyanlarında, davalı tanıklarından ... ve tanık ... beyanında davalı 3. kişi, ... ve ...'ın komşu oldukları belirtilmiştir.
 Dava konusu gayrımenkulün davalı 3. kişi Kurban'ın dükkanı ile yan yana olması, tanık beyanları da dikkate alınarak İİK 280 hükmü gereğince davalı 3. kişi Kurban'ın borçlu davalının alacaklıları ızrar kastını bilebilecek kişilerden olup olamayacaklarının kararda irdelenerek, yine tasarrufa konu taşınmazın işyeri olması nedeniyle olayda İİK.nun 280/son maddesinin uygulanıp uygulanamayacağının tartışılması, satım tarihinde dava konusu gayrımenkulün kim tarafından ne şekilde kullanıldığının da araştırılarak sonucuna göre karar verilmesi gerekirken yazılı gerekçelerle davanın reddine karar verilmesi doğru değildir.

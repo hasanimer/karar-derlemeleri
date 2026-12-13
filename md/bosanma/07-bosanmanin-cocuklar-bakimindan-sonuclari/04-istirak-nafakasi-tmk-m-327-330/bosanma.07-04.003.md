@@ -82,7 +82,7 @@ Tarafların gerçekleşen sosyal ve ekonomik durumlarına, nafakanın niteliğin
 
 ## Yargıtay 2. HD 2024/497 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008630400)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008630400) ⚠ Bedesten künyesindeki karar tarihi (25.01.2024) metindeki hüküm tarihiyle (28.01.2024) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Tarafların gerçekleşen sosyal ve ekonomik durumlarına, nafakanın niteliğine, günün ekonomik koşullarına göre, velâyeti anneye verilen ortak çocuk 2006 doğumlu Sümeyra yararına takdir edilen iştirak nafakası azdır. Mahkemece 4721 sayılı Kanun’un hakkaniyet ilkesi ile ilgili 4 üncü maddesi de dikkate alınarak daha uygun miktarda nafakaya hükmedilmesi gerekir. Bu yön gözetilmeden yazılı şekilde hüküm tesisi usul ve kanuna aykırı olup bozmayı gerektirmiştir.
 
@@ -382,7 +382,7 @@ Tarafların gerçekleşen sosyal ve ekonomik durumlarına, nafakanın niteliğin
 
 ## Yargıtay 2. HD 2022/9440 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/852505100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/852505100) ⚠ Bedesten künyesindeki karar tarihi (22.11.2022) metindeki hüküm tarihiyle (21.11.2022) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Tarafların gerçekleşen sosyal ve ekonomik durumlarına, nafakanın niteliğine, günün ekonomik koşullarına göre müşterek çocuk ... ... ve ... yararına takdir edilen iştirak nafakası miktarı azdır. Mahkemece Türk Medeni Kanunu'nun 4. maddesindeki hakkaniyet ilkesi de dikkate alınarak daha uygun miktarda nafakaya hükmedilmesi gerekir. Bu yön gözetilmeden yazılı şekilde hüküm kurulması usul ve kanuna aykırı olup, bozmayı gerektirmiştir.
 

@@ -39,7 +39,7 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin ve katılma yoluyla d
 
 ## Yargıtay 11. HD 2010/8095 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1027143900)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1027143900) ⚠ Bedesten künyesindeki karar tarihi (08.07.2010) metindeki hüküm tarihiyle (06.07.2010) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili, müvekkili tarafından davalı şirket ve yönetim kurulu başkanı aleyhine Stutgart Asliye Hukuk Mahkemesinde alacak davası açıldığını ve davanın kabulüne karar verildiğini, 86.919.62.Euro anaparanın 17/05/2006 tarihinden itibaren % 5 temel faizi ile birlikte müvekkiline ödenmesine karar verildiğini ve yerel mahkemenin kararının 24.10.2006 tarihinde kesinleştiğini ve apostil ile onandığını ileri sürerek, Stutgart Asliye Hukuk Mahkemesi tarafından verilen 8 O 511/05 sayılı kararın ve masraf tespitine ilişkin ek karar ile usulüne uygun onaylanmış tercümesinin tenfizine karar verilmesini talep ve dava etmiştir.
 

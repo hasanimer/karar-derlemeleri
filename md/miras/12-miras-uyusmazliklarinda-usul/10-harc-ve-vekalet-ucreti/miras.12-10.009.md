@@ -249,7 +249,7 @@ Diğer taraftan; harca esas dava değerinin, çekişmeli taşınmazın dava tari
 
 ## Yargıtay 1. HD 2008/8028 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/78365100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/78365100) ⚠ Bedesten künyesindeki karar tarihi (25.06.2008) metindeki hüküm tarihiyle (26.06.2008) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Ote yandan;davalı M..'nın ilk oturumda davayı kabul beyanı ve davanın açılmasına sebebiyet verdiği dikkate alınarak 492 sayılı Harçlar yasasının 22.maddesi, HUMK.nun 416.maddesi ve Avukatlık Asgari Ücret Tarifesinin 6.maddesi gözetilmek suretiyle harç ve yargılama giderinin anılan davalı yönünden takdir edilmemiş olması da doğru değildir. Ayrıca;dava konusu taşınmazların yargılama sırasında harcı tamamlanan ve davacıların miras payı oranında belirlenen miktar üzerinden harç ve avukatlık parasının tayin ve takdiri gerekirken yazılı olduğu üzere hüküm tesisi isabetsizdir. Tarafların bu yönlere değinen temyiz itirazları yerindedir. Kabulü ile hükmün açıklanan nedenlerle HUMK.nun 428.maddesi gereğince BOZULMASINA, peşin harcın temyiz edene geri verilmesine, 26.6.2008 tarihinde oybirliğiyle karar verildi.
 

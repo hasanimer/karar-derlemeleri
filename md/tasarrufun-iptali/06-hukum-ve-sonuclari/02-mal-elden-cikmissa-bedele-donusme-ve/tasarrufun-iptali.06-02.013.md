@@ -175,7 +175,7 @@ SONUÇ: Yukarıdaki (1) nolu bentte açıklanan nedenlerle davalılar ... ve ...
 
 ## Yargıtay 17. HD 2010/2019 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/792973100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/792973100) ⚠ Bedesten künyesindeki karar tarihi (08.03.2010) metindeki hüküm tarihiyle (09.03.2010) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili, davalı borçlulardan ...'un alacaklısından mal kaçırmak amacıyla Eskil 72, 949, 1132, 961, 957 parselde kayıtlı taşınmazlarını 2.2.2005 tarihinde davalı ...'a onunda 961 parsel nolu taşınmazı 4.2.2005 tarihinde borçlunun amcası ...'a, ... ise Eskil 72, 949, 991, 1134,5568, 5569 ve 2 parselde kayıtlı taşınmazlarını 2 parselde kayıtlı taşınmazlarını 2.2.2005 tarihinde davalı ...'a sattığını belirterek tasarrufun iptalini dava ve talep etmiş, 24.12.2008 tarihli duruşmada dava konusu 5568 ve 5569 parsel nolu taşınmazlarla ilgili talebini atiye bırakmıştır.
 

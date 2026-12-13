@@ -196,7 +196,7 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: İhtiyati tedbir talep eden davacı v
 
 ## İzmir BAM 17. HD 2023/170 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/865316400)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/865316400) ⚠ Bedesten künyesindeki karar tarihi (26.01.2023) metindeki hüküm tarihiyle (25.01.2023) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacılar vekili istinaf dilekçesinde özetle; senet hamili tarafından temlik alınan senetlerde açıkça malen ibaresinin yazdığını, malen ibaresinin bile araştırmasının yapılmadığını ve banka tarafından senetlerin temlik alındığını, senet hamilinin bu aşamalarda iyi niyetli davrandığı hususunun hayatın olağan akışına aykırı olduğunu, davalı şirket tarafından teminat amaçlı kullanılan bedelsiz senetler üzerinde senet hamili tarafından yapılacak araştırma sonucunda senedin hem malen olduğu hem de müvekkillerin riskli durumları görülebilecekken bu araştırmaları yapmamasının iyi niyet olarak belirtilemeyeceğini, davalı şirket yetkilisinin borçluya mal vermediğini kabul ettiğini, ayrıca müvekkili davacının yetkili bulunduğu şirketin ticari defter ve kayıtlarında da mal (yavru balıkların) tesliminin yapıldığına dair bir kayıt bulunmadığını, anılan defterlerin celbi ile bu durumun ispatlanacağını, müvekkilleri adına kayıtlı taşınır ve taşınmaz mallara haciz konulduğunu ve banka hacizleri uygulandığını, müvekkili ...'nın hayatını devam ettirmede zorluk yaşadığını ve yine banka hacizlerinin olağan hayatının akışını engellediğini, ilgili takibin devam etmesi durumunda, telafisi imkansız maddi
 ve manevi zarara uğrayacağını, mahkemece verilen tedbir kararının reddine ilişkin kararın kaldırılmasını istinaf başvuru sebebi olarak ileri sürmüştür.
@@ -282,7 +282,7 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacı vekilinin istinaf talebinin
 
 ## İzmir BAM 20. HD 2022/1214 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/786913100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/786913100) ⚠ Bedesten künyesindeki karar tarihi (01.08.2022) metindeki hüküm tarihiyle (29.07.2022) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Mahkemece; ihtiyati tedbir talebinin reddine karar verilmiş olup, karar ihtiyati tedbir talep edenler (davacılar) vekili tarafından istinaf edilmiştir.
 

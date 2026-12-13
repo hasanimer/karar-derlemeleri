@@ -208,7 +208,7 @@ Olayda çocukların babası M. D. 24.11.2005 tarihinde ölmüştür. Velayet hak
 
 ## Yargıtay 2. HD 2006/18600 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/593024200)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/593024200) ⚠ Bedesten künyesindeki karar tarihi (28.12.2006) metindeki hüküm tarihiyle (08.12.2006) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Türk Medeni Kanunun 348. madde uyarınca, müşterek çocuk 1998 doğumlu yönünden velayetin davalılardan kaldırılmasına karar verildiği ve hükmün Türk Medeni Kanununun 348/sonmaddesi koşullarını taşıdığı anlaşılmaktadır. Velayeti kaldırılan yönünden vasi atanması için Vesayet Makamına ihbarda bulunulması da usul ve yasaya uygundur. Ancak; velayetlerinin kaldırılması istenmeyen nihai kararda da bu konuda hüküm bulunmayan tarafların diğer müşterek çocukları 20.3.2001 doğumlu ve 20.5.2002 doğumluyi de ilgilendirecek şekilde "çocuklara vasi tayini için Sulh Hukuk Mahkemesine yazı yazılmasına" dair karar doğru olmamıştır. Ne var ki bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmeyip, hükmün bu bölümünün Hukuk Usulü Muhakemeleri Kanununun 438/1. maddesi uyarınca düzeltilerek onanması gerekmiştir.
 

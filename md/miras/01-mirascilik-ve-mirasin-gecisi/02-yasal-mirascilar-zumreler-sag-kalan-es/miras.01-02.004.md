@@ -214,7 +214,7 @@ Somut olaya gelince; davacıların beyanlarında bahsettiği ... ili, ... ilçes
 
 ## Yargıtay 14. HD 2020/3596 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/588230400)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/588230400) ⚠ Bedesten künyesindeki karar tarihi (11.06.2020) metindeki hüküm tarihiyle (10.06.2020) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 4721 sayılı Türk Medeni Kanununun 495. maddesi uyarınca, mirasbırakanın birinci derece mirasçıları, onun altsoyudur ve çocuklar eşit olarak mirasçıdırlar. Aynı Kanunun 499/1 maddesi uyarınca, sağ kalan eş, mirasbırakanın altsoyu ile birlikte mirasçı olursa, mirasın dörtte biri oranında mirasçı olur.
 

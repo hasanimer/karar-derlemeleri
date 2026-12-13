@@ -227,7 +227,7 @@ SONUÇ: Temyiz edilen hükmün yukarıda gösterilen sebeple BOZULMASINA …
 
 ## Yargıtay 11. HD 2016/3272 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/218297000)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/218297000) ⚠ Bedesten künyesindeki karar tarihi (23.03.2016) metindeki hüküm tarihiyle (22.03.2016) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalı vekili, davanın reddini savunmuştur.
 

@@ -145,7 +145,7 @@ Boşanma kararı yabancı mahkemece verilmiş, bu karar Türkiye'de tanınmış,
 
 ## Yargıtay 2. HD 2018/12297 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/460536000)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/460536000) ⚠ Bedesten künyesindeki karar tarihi (01.11.2018) metindeki hüküm tarihiyle (29.10.2018) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Yukarıda 2. bentte açıklandığı üzere boşanmaya neden olan olaylarda davalı erkek ağır kusurlu olup, bu kusurlu davranışlar aynı zamanda kadının kişilik haklarına saldırı teşkil eder niteliktedir. Kadın boşanma sonucu eşin maddi desteğinden yoksun kalacaktır. Türk Medeni Kanunu'nun 174/1-2. maddesi koşulları kadın yararına oluşmuştur. Bu durumda tarafların ekonomik ve sosyal durumları, kusurun ağırlığı, hakkaniyet kuralları gözetilerek davacı kadın yararına uygun miktarda maddi ve manevi tazminata hükmedilmesi gerekirken, hatalı kusur belirlemesine bağlı olarak kadının maddi ve manevi tazminat taleplerinin reddi doğru görülmemiş ve bozmayı gerektirmiştir.
 

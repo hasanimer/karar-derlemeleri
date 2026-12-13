@@ -144,7 +144,7 @@ Davacının, temyiz itirazı yerindedir. Kabulüyle hükmün (6100 Sayılı HMK'
 
 ## Yargıtay 1. HD 2011/6449 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/79319300)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/79319300) ⚠ Bedesten künyesindeki karar tarihi (31.05.2011) metindeki hüküm tarihiyle (30.05.2011) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacılar, ortak miras bırakanları M... E...ve A... E...‘ın bir trafik kazasında çocuksuz öldüklerini, M...olay yerinde, A...
 

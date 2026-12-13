@@ -202,7 +202,7 @@ SONUÇ:Yukarıda 1. bentte yazılı nedenlerle davacı-karşı davalı yüklenic
 
 ## Yargıtay 11. HD 2014/4546 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/101657400)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/101657400) ⚠ Bedesten künyesindeki karar tarihi (10.03.2014) metindeki hüküm tarihiyle (07.04.2014) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili, müvekkili şirket ile davalı şirketin belirli bir meblağ üzerinde mutabık kalarak 1 Ocak 2008 tarihinde lisans sözleşmesi imzalandığını, bu sözleşmeye göre müvekkili şirketin davalı şirkete Know How'ını ve Türkiye'de bu Know How'ı kullanarak davalı şirketin kendi fabrikasında münhasıran üretim yapma hakkını verdiğini, ayrıca aynı tarihte dava konusu dışında ayrı bir dava konusu yapılacak bir de ticari marka sözleşmesi imzalandığını, yapılan tüm çağrılara ve verilen sürelere rağmen sözleşme gereği müvekkili şirketlere ticari marka sözleşmesinden ve lisans sözleşmesinden doğan ve 2009 yılı Mayıs ayı sonuna kadar ödenmesi kararlaştırılmış meblağların ödenmediğini ileri sürerek, Lisans Sözleşmesinin IV. maddesinin 1. fıkrasında belirtilen orana göre belirlenecek ticari marka sözleşmesinden doğan alacağın fazlaya ilişkin haklar saklı kalmak üzere şimdilik 15.000 TL'sinin muaceliyet tarihi olan 31/05/2009 tarihinden itibaren işleyecek ticari faizi ile davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 

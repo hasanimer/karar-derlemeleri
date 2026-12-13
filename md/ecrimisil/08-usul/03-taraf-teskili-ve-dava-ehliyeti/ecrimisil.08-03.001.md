@@ -250,7 +250,7 @@ Hal böyle olunca; 3 ve 10 nolu bağımsız bölümler bakımından davalı M. h
 
 ## Yargıtay 4. HD 2011/4035 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1002128200)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1002128200) ⚠ Bedesten künyesindeki karar tarihi (13.04.2011) metindeki hüküm tarihiyle (12.04.2011) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Yerel mahkemece, davacının aktif dava ehliyetinin varlığı kabul edilip işin esasına girilerek, tarafların kanıtları değerlendirilmek, davacının ecrimisil ödediği yerlerden yararlanmasının engellenip engellenmediği ve bu yüzden bir zarara uğrayıp uğramadığı belirlenmek suretiyle varılacak sonuca göre bir karar verilmesi gerekirken, yerinde olmayan gerekçeyle, yazılı karar verilmiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
 

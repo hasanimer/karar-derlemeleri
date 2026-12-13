@@ -237,6 +237,6 @@ Hemen belirtilmelidir ki; S..T..'ın ölümü ile birlikte mirasçıları tereke
 
 ## Yargıtay 11. HD 2015/882 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/167781000)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/167781000) ⚠ Bedesten künyesindeki karar tarihi (22.01.2015) metindeki hüküm tarihiyle (20.01.2015) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Elbirliği mülkiyeti kuralları gereğince miras ortaklığının (terekenin) tümüne ilişkin davaların bütün mirasçılar tarafından mecburi dava arkadaşlığı ilkeleri uyarınca birlikte açılması gerekmektedir. Bu kapsamda sadece mirasçılardan biri tarafından açılan davanın mahkemece hemen reddedilmemesi gerekir. Mahkemece, diğer mirasçıların davaya katılmasının (icazet vermeleri) sağlaması veya terekeye temsilci tayin ettirilmesi için davacıya uygun bir süre vermesi gerekir.

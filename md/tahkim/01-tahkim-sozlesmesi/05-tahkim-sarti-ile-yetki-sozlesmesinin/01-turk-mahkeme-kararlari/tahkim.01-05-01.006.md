@@ -65,7 +65,7 @@ H Ü K Ü M :Gerekçesi yukarıda izah edildiği üzere,1-Tarafların istinaf ba
 
 ## İstanbul BAM 17. HD 2019/173 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/470460200)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/470460200) ⚠ Bedesten künyesindeki karar tarihi (04.02.2019) metindeki hüküm tarihiyle (24.01.2019) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Uyuşmazlık hakemince, dosyada bulunan bilgi ve belgeleri yeterli görerek ve taleple bağlılık ilkesi gereği de başvurunun kabulü ile 10.000,00 TL tazminatın 15/12/2017 tarihinden itibaren işlenecek yasal faizi ile sigorta şirketinden alınarak başvuru sahibine verilmesine karar verilmiş, uyuşmazlık hakem kararına karşı her iki tarafın itiraz etmesi üzerine, yüksek hakem heyeti 25/06/2018 tarihli kararında, karar verme süresi olan iki aylık süre sonunda karar aşamasına gelemeyeceği anlaşıldığından dosyanın karar verilmek üzere görevli ve yetkili mahkemeye gönderilmesine oy çokluğu (hakem ...' in muhalefeti ile )ile karar verilmiştir.
 

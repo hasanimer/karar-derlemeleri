@@ -81,7 +81,7 @@ TMK 634/1. maddesi de “Resmî tasfiye, sulh mahkemesince veya atayacağı bir 
 
 ## Yargıtay 3. HD 2022/7036 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/821479400)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/821479400) ⚠ Bedesten künyesindeki karar tarihi (26.09.2022) metindeki hüküm tarihiyle (27.09.2022) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Terekenin defterinin tutularak tespiti sonucunda mirasçılar mirasın reddi veya kabulü konusunda karar verebileceklerinden TMK'nın 625.maddesi gereğince resmi defter tutulması devam ettiği sürece mirasbırakanın borçları acele haller dışında davalara devam edilmeyeceği düzenlenmiştir.
 

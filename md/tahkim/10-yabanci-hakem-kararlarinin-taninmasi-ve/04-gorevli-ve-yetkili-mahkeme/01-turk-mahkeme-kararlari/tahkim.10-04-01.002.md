@@ -42,7 +42,7 @@ Davalılar ... ve ... vekillerinin yerinde görülmeyen tüm temyiz itirazların
 
 ## Yargıtay 6. HD 2023/1414 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/908309200)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/908309200) ⚠ Bedesten künyesindeki karar tarihi (13.04.2023) metindeki hüküm tarihiyle (12.04.2023) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili dava dilekçesinde; taraflar arasında imzalanan Genel Taahhüt Sözleşmesine göre davalının, ... şehri Dzerzhinskiy ilçesinde yeni polikliniğin "anahtar teslimi" donatılması ve bununla ilgili işlerin ifasını taahhüt ettiğini, davalının ifa etmesi gereken bazı yükümlülüklerini ifa etmemesi üzerine ... A.Ş’nin sözleşmeyi 18.09.2017 tarihinde feshettiğini ve akabinde bedeli ödenmiş ve davalı tarafından yerine getirilmemiş iş ve işlemlere ilişkin olarak bedel iadesi talebinde ve feshe bağlı sair taleplerde bulunmuş olduğunu, davalı tarafın bu ödemeyi yapmaması üzerine müvekkili ... A.Ş.’nin davalı ...
 

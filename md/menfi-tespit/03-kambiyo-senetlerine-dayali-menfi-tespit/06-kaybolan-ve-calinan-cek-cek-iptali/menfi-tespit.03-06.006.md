@@ -60,7 +60,7 @@ HMK'nın 353/1.b.1 maddesi uyarınca, davacı vekilinin istinaf başvurusunun es
 
 ## Samsun BAM 3. HD 2026/317 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197200200)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197200200) ⚠ Bedesten künyesindeki karar tarihi (20.02.2026) metindeki hüküm tarihiyle (24.02.2026) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Yerel Mahkemece, zayi nedeniyle açılan çek iptali davasında 06/102025 tarihli tensip tutanağının 8 numaralı bendi ile uyuşmazlık konusu çek için teminat karşılığında ödeme yasağı talebinin kabulüne karar verildiği, feri müdahil .. Ltd.
 

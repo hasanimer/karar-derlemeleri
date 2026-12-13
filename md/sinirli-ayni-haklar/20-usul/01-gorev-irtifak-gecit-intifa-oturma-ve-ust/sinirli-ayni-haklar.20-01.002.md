@@ -316,7 +316,7 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalının diğer
 
 ## Yargıtay 17. HD 2011/7615 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/791241100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/791241100) ⚠ Bedesten künyesindeki karar tarihi (15.07.2011) metindeki hüküm tarihiyle (14.07.2011) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Konya 3. Aile Mahkemesince, eşlerin birlikte yaşadığı konutun sağ kalan eşe miras hakkına mahsuben özgülenerek tapuda sağ eşe tesçil, bu olmadığı taktirde sağ eşe oturma hakkı tanınarak bunun tapuya şerh edilmesi isteği tereke malı olan konutun paylaştırılması niteliğinde olup, paylaştırmayla ilgili davalara bakmakla Sulh Hukuk Mahkemesinin görevli olduğunu bildirerek görevsizlik kararı verilmiştir.
 

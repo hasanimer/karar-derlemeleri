@@ -53,7 +53,7 @@ Bu arada Özel Daire bozma kararında; "ayrıca Borçlar Kanunun 55.maddesinin o
 
 ## Yargıtay HGK 2010/318 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16895100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16895100) ⚠ Bedesten künyesindeki karar tarihi (19.06.2010) metindeki hüküm tarihiyle (16.06.2010) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı, davasını tapu sicilinin tutulmasından doğan zarardan Devletin özel hukuk ilkeleri uyarınca sorumluluğunu düzenleyen TMK'nın 1007. maddesine dayandırmıştır. Bu maddeye göre Hazine'nin sorumlu tutulabilmesi için zararın tapu sicilinin tutulmasından kaynaklanmış olması gerekir. Oysa dava konusu zarara neden olan hatalı tespit, kadastro çalışması sırasında oluşmuş ve taşınmaz, orman niteliğinde olmasına rağmen üçüncü kişi adına tespit görmüştür.
 

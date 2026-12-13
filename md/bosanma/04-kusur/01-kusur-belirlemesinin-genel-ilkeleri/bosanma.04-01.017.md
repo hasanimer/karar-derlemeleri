@@ -166,7 +166,7 @@ Taraflarm tespit edilen ekonomik ve sosyal durumları, boşanmaya yol açan olay
 
 ## Yargıtay 2. HD 2019/11862 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/564105500)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/564105500) ⚠ Bedesten künyesindeki karar tarihi (03.12.2019) metindeki hüküm tarihiyle (12.12.2019) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Yukarıda 2. bentte açıklandığı üzere boşanmaya neden olan olaylarda davalı-karşı davacı erkek ağır kusurlu olup, Türk Medeni Kanunu'nun 174/1-2. maddesi koşulları kadın yararına oluşmuştur. Tarafların ekonomik ve sosyal durumları kusur durumu, hakkaniyet kuralları gözetilerek davacı- karşı davalı kadın yararına uygun miktarda maddi ve manevi tazminata hükmedilmesi gerekirken, hatalı kusur belirlemesine bağlı olarak bu taleplerinin reddine karar verilmesi doğru görülmemiş ve bozmayı gerektirmiştir.
 

@@ -136,7 +136,7 @@ Koca tarafından, davacı-davalı kadının çalıştığı ve taşınmazların�
 
 ## Yargıtay 2. HD 2013/23193 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/83444200)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/83444200) ⚠ Bedesten künyesindeki karar tarihi (09.10.2013) metindeki hüküm tarihiyle (08.10.2013) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Toplanan delillerden davacının düzenli olarak çalıştığı, sürekli ve yeterli gelirinin bulunduğu, boşanma nedeniyle yoksulluğa düşmeyeceği anlaşılmaktadır. Türk Medeni Kanununun 175. maddesi koşulları oluşmamıştır. Bu nedenle yoksulluk nafakası isteminin reddine karar verilmesi gerekirken, yazılı şekilde kabulü doğru görülmemiştir.
 

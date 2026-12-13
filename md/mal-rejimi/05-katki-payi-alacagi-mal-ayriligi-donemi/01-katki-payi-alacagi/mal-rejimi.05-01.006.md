@@ -188,7 +188,7 @@ Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazları yerinde g�
 
 ## Yargıtay 8. HD 2014/7831 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/98621400)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/98621400) ⚠ Bedesten künyesindeki karar tarihi (22.04.2014) metindeki hüküm tarihiyle (15.04.2014) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı T.. vekili, evlilik içinde 1991 yılında kredi çekilerek alınan dava konusu evin kredi ödemelerinin 2001 yılına kadar devam ettiğini ve ödemelerin müşterek yapıldığını açıklayarak fazlaya ilişkin hakları saklı tutularak 50.000 TL katkı payı alacağının davalıdan tahsiline karar verilmesini istemiştir.
 

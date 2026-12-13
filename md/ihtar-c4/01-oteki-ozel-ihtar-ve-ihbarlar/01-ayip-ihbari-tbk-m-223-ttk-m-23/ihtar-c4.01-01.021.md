@@ -112,7 +112,7 @@ SONUÇ: Yukarıda açıklanan nedenlerden dolayı hükmün BOZULMASINA …
 
 ## Yargıtay 13. HD 2014/781 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/102645700)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/102645700) ⚠ Bedesten künyesindeki karar tarihi (16.01.2014) metindeki hüküm tarihiyle (29.01.2014) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı, davalı şirket tarafından 1657 parselde inşa edilen Defne Blok’tan bağımsız bölüm satın alan dava dışı Ö.M.. K...’den 28.07.2008 tarihinde daire satın aldığını, ortak alanların projesine aykırı yapılması nedeniyle dairesinin değer kaybına uğradığını, bu konuda tespit yaptırıldığını ileri sürerek hatalı ve eksik imalatların giderilme bedelinin arsa payına oranlanarak fazlaya ilişkin hakları saklı kalmak üzere 5.000-TL’nin davalıdan tahsiline karar verilmesini istemiş, ıslah dilekçesi ile talebini 13.898,00-TL'ye yükseltmiştir.
 

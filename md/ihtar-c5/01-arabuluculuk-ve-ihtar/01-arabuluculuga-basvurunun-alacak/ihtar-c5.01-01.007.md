@@ -87,7 +87,7 @@ Dosya kapsamı incelendiğinde; davacı tarafın dava dilekçesi ekinde arabuluc
 
 ## Samsun BAM 3. HD 2025/1433 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183430800)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183430800) ⚠ Bedesten künyesindeki karar tarihi (18.09.2025) metindeki hüküm tarihiyle (19.09.2025) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekilinin dava dilekçesinde özetle: müvekkili sevk ve idaresinde bulunan ....plakalı araca .... ne ait ....'ın sevk ve idaresinde bulunan .... plakalı aracın arkadan çarpması sonucu trafik kazasının meydana geldiğini, kazanın.... plakalı araç sürücünün kusuru ile meydana geldiğini, kaza sebebi ile müvekkiline ait aracın değer kaybına uğradığını, maddi zararın tazmini için 05/12/2022 tarihinde davalı sigorta şirketine başvuru yapıldığını, sigorta şirketi tarafından herhangi bir ödemenin yapılmadığını, arabuluculuk görüşmelerinde de anlaşma sağlanamadığını beyanla HMK'nun 109. maddesi uyarınca şimdilik 1.000 TL maddi hasar tazminatının ve HMK'nun 107. maddesi uyarınca fazlaya ilişkin haklarımız saklı kalmak üzere şimdilik 1.000 TL değer kaybı tazminatının kaza tarihi olan 12/09/2022 tarihinden itibaren işleyecek yasal faiziyle birlikte (Davalı sigorta şirketi yönünden sorumluluk sınırına bağlı kalmak kaydıyla) davalılardan müştereken ve müteselsilen tahsiline ve davacıya verilmesine , 100 TL yoksunluk tazminatının davalı işleten ve davalı sürücüden müştereken ve müteselsilen tahsiline ve davacıya verilmesine karar verilmesini talep ettiği anlaşılmıştır.
 

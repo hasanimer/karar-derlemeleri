@@ -39,7 +39,7 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 3. HD 2023/1721 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/966807500)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/966807500) ⚠ Bedesten künyesindeki karar tarihi (01.06.2023) metindeki hüküm tarihiyle (15.06.2023) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili; müvekkiline ait ... plaka sayılı Mercedes-Benz marka 2006 ML280CDI model Jip niteliğinde olan aracın davalılar ve dava dışı ... tarafından dolandırılmak sureti ile ödenmesi gereken bedel ödenmeden davalı ... üzerine 11.08.2014 tarihinde tescil yapıldığını, dava dışı ... ve davalı ...'un kendilerini galerici olarak tanıtıp müvekkiline ait dava konusu aracı 42.000 Euro bedelle satış konusunda anlaştıklarını, fakat noterde parayı nakit değil, hesaba EFT yolu ile göndereceklerini söyleyip müvekkilin hesabına 42.000 Euro yerine sadece 42 Euro EFT yapıp müvekkiline dekontu gösterip acele noterde imza attırıp kendisini dolandırdıklarını, akabinde müvekkilinin aracını yine aynı gün 11.08.2014 tarihinde kötü niyetli olan davalı ... ve dava dışı ...'yle birlikte hareket eden diğer davalı ... üzerine tescil yolu ile hiçbir bedel ödemeden geçirdiklerini, aynı gün içinde 3 saat gibi çok kısa bir süre içerisinde bu aracın gerçek satışının imkansız olup hayatın olağan akışına aykırılık teşkil ettiğini ileri sürerek .. plakalı aracın 11.08.2014 tarihindeki her iki satışın ve tescillerin iptali ile eski haliyle müvekkili adına tesciline karar verilmesini istemiştir.
 
@@ -79,7 +79,7 @@ SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenlerle davalı yararın
 
 ## Yargıtay 14. HD 2012/10438 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/757236500)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/757236500) ⚠ Bedesten künyesindeki karar tarihi (17.09.2012) metindeki hüküm tarihiyle (18.09.2012) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Dava, kira sözleşmesine dayalı elatmanın önlenmesi isteğine ilişkindir.
 

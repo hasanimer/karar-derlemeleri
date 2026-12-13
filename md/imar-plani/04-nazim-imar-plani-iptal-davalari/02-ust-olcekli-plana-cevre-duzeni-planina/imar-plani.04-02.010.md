@@ -45,7 +45,7 @@ Davalı idare tarafından; dava konusu 1/5000 ölçekli nazım imar planında pl
 
 ## Danıştay 6. D. 2023/1323 E., 2023/5811 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1000137600)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1000137600) ⚠ Bedesten künyesindeki karar tarihi (12.06.2023) metindeki hüküm tarihiyle (02.06.2023) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 İstanbul ili, Başakşehir ilçesi, … Mahallesi, … pafta, … sayılı parselin kamulaştırılmasına ilişkin … tarihli, … sayılı Başakşehir Belediye Encümeni kararı ile dayanağı 1/1000 ölçekli uygulama ve 1/5000 ölçekli nazım imar planının iptali istenilmiştir.
 

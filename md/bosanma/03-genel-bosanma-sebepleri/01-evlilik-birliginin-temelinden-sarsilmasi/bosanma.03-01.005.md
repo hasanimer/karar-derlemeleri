@@ -129,7 +129,7 @@ Dava; taraflarca açılan Türk Medeni Kanunu'nun 166/1. maddesinde düzenlenen 
 
 ## Yargıtay 2. HD 2019/1618 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/498996800)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/498996800) ⚠ Bedesten künyesindeki karar tarihi (25.02.2019) metindeki hüküm tarihiyle (18.02.2019) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Dava; karşılıklı açılan Türk Medeni Kanunu'nun 166/1 maddesinde düzenlenen evlilik birliğinin temelinden sarsılması hukuki nedenine dayalı boşanma davası olup ilk derece mahkemesince yapılan yargılama sonucunda; her iki boşanma davasının kabulü ile tarafların boşanmalarına, davacı-karşı davalı kadın lehine dava tarihinden karar kesinleşinceye kadar hükmedilen aylık 175,00 TL tedbir nafakasının kararın kesinleşmesine müteakip 200,00 TL yoksulluk nafakası olarak her ay davacı-karşı davalıdan alınarak davalı-karşı davacıya verilmesine, yine davalı-karşı davacı kadın lehine 3.000,00 TL maddi, 2.000,00 TL manevi tazminatın karar kesinleşme tarihinden itibaren işleyecek yasal faizi ile birlikte davacı-karşı davalıdan alınarak davalı-karşı davacıya verilmesine karar verilmiş, ilk derece mahkemesince verilen 14.02.2017 tarihli bu karar davacı-karşı davalı erkek tarafından, kusur belirlemesi, tazminatlar, nafakalar yönünden, davalı-karşı davacı kadın tarafından ise kusur belirlemesi, tazminat miktarları yönünden istinaf edilmiştir.
 

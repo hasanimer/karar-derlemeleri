@@ -42,7 +42,7 @@ A.Ş.) davalı aleyhine açılan davanın bir arada görülebilmesi için görev
 
 ## Sakarya BAM 7. HD 2023/1812 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/956668700)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/956668700) ⚠ Bedesten künyesindeki karar tarihi (08.11.2023) metindeki hüküm tarihiyle (09.11.2023) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 ".... BAM kaldırma kararı doğrultusunda Asliye Ticaret Mahkemesi sıfatıyla değil Denizcilik İhtisas Mahkemesi sıfatıyla itirazın değerlendirilmesi yapılmış ve gemi malikinin İstanbul Anadolu 3. İcra Dairesinin 08/08/2018 tarih ve 2015/36 iflas yazısı gereği 20/09/2018 tarihinden itibaren malik/donatanı S.K.Y Petrol Madencilik İnşaat Nakliye Sanayi ve Ticaret Limited Şirketi olduğu, somut uyuşmazlıkta ihtiyati hacze konu olan faturalarda yakıtın geminin kiracısı olan ACM Petrol Ürünleri Ticaret Limited Şirketi'ne verildiği, anılan kiracının müzekkere cevabına göre geminin maliki olmadığı, TTK 1369/1.b maddesi gereğince deniz alacağı doğduğunda geminin kiracısı olan ACM Petrol şirketinin ihtiyati haczin uygulandığı sırada da bu borçtan sorumlu olup, geminin malikinin S.K.Y petrol şirketi olduğu tespit edilmiş olmakla, aleyhe ihtiyati haciz talep edenin TTK hükümlerine göre sorumluluğu bulunmadığından ihtiyati haciz kararına yapılan itirazın değerlendirilmesinde de ihtiyati haczin yerinde olmadığı kanaatine varılarak ihtiyati haczin kaldırılmasına karar vermek gerekmiştir..." şeklindeki gerekçeyle, İhtiyati hacze yapılan itirazın kabulü ile; Mahkemenin 2022/183 D.
 İş - 2022/183 Karar sayılı ihtiyati haczin kaldırılmasına, karar verilmiş karara karşı ihtiyati haciz talep eden vekili tarafından istinaf yoluna başvurulmuştur.

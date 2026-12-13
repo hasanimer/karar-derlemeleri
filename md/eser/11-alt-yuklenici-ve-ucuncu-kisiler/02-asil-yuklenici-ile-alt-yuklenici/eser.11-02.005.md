@@ -54,7 +54,7 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacı-karşı davalı ve bi
 
 ## Yargıtay 15. HD 2015/2833 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/184261100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/184261100) ⚠ Bedesten künyesindeki karar tarihi (26.05.2015) metindeki hüküm tarihiyle (28.05.2015) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı taşeron şirket tarafından 6 nolu hakediş bedeli ile sözleşme dışı fazla işler bedelinin tahsili için ...1. İcra Müdürlüğü'nün 2003/6898 sayılı dosyası ile yüklenici şirket aleyhine icra takibinde bulunulmuş, yüklenici şirketin takibe itirazı üzerine taşeron şirket tarafından, asıl dava dosyası ile birleşen .... Asliye Ticaret Mahkemesi'nin 2003/636 Esas sayılı davası açılarak itirazın iptâli, takibin devamı ve icra inkâr tazminatının tahsili talep edilmiştir.
 

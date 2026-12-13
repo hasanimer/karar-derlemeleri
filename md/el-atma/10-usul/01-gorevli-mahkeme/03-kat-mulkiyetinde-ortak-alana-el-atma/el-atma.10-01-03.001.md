@@ -337,7 +337,7 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 18. HD 2007/5575 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/880906200)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/880906200) ⚠ Bedesten künyesindeki karar tarihi (07.06.2007) metindeki hüküm tarihiyle (14.06.2007) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı dava dilekçesinde, diğer istemi yanında kaçak çatı katının kaldırılmasını, yapının projesine uygun eski hale getirilmesine karar verilmesini de istemiştir.
 

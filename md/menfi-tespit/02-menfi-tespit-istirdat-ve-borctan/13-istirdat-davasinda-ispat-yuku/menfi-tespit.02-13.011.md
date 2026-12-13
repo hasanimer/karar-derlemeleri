@@ -178,7 +178,7 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacı vekilinin istinaf talebinin
 
 ## Gaziantep BAM 11. HD 2022/1565 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/817181300)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/817181300) ⚠ Bedesten künyesindeki karar tarihi (20.10.2022) metindeki hüküm tarihiyle (19.10.2022) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Dava hukuksal niteliği itibariyle, ticari satıma konu dört adet faturaya dayalı menfi tespit ve istirdat istemine ilişkindir.
 

@@ -98,7 +98,7 @@ SONUÇ:Temyiz edilen hükmün yukarıda 1 ve 2. bentlerde gösterilen sebeplerle
 
 ## Yargıtay 2. HD 2012/29201 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/82624500)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/82624500) ⚠ Bedesten künyesindeki karar tarihi (04.12.2012) metindeki hüküm tarihiyle (05.12.2012) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Aksine ciddi ve inandırıcı delil ve olaylar bulunmadıkça asıl olan tanıkların gerçeği söylemiş olmalarıdır. (6100 s. HMK.m.255) Akrabalık veya diğer bir yakınlık başlı başına tanık beyanını değerden düşürücü bir sebep sayılamaz. Dosyada tanıkların olmamışı olmuş gibi ifade ettiklerini kabule yeterli delil ve olgu da yoktur. O halde davalı kocanın davacı kadının ilk evliliğinden olan çocuklarına, Türk Medeni Kanununun 338. maddesindeki yükümlülüğüne aykırı olarak kötü davranarak şiddet uyguladığını; birlik görevlerini yerine getirmediğini açıklayan ve olaylara çok yakın tanık sözlerine itibar edilerek; isteğin kabulü ile boşanmaya karar verilmesi (TMK.md.166/1) gerekirken, bu yön gözönünde tutulmadan yazılı şekilde hüküm kurulması, aykırı olmuş, bozmayı gerektirmiştir.
 

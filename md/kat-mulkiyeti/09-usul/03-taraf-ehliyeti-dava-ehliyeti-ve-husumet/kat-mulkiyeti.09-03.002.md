@@ -38,7 +38,7 @@ sonuçlandırılmıştır. Kaldı ki; 634 sayılı Kat Mülkiyeti Kanunun Ek-...
 
 ## Yargıtay 15. HD 2018/3137 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/432068500)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/432068500) ⚠ Bedesten künyesindeki karar tarihi (10.09.2018) metindeki hüküm tarihiyle (11.09.2018) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Taraf sıfatı, bir başka deyişle husumet ehliyeti,dava konusu hak ile kişiler arasında ki ilişkiyi ifade eder. Sıfat, bir maddi hukuk ilişkisinde tarafların o hak ile ilişkisinin olup olmadığının belirlenmesi anlamına gelir. Davacı sıfatı, dava konusu hakkın sahibini, davalı sıfatı ise dava konusu hakkın yükümlüsünü belirler. Uygulamada davacı sıfatı, aktif husumeti, davalı sıfatı ise pasif husumeti karşılayacak şekilde değerlendirilmektedir. Dava konusu şey üzerinde kim ya da kimler hak sahibi ise, davayı bu kişi veya kişilerin açması ve kime karşı hukuki koruma isteniyor ise o kişi veya kişilere davanın yöneltilmesi gerekir. Bir kimsenin davacı veya davalı sıfatına sahip olup olmadığı tıpkı hakkın mevcut olup olmadığının tayininde olduğu gibi maddi hukuka göre belirlenir. Taraf sıfatının bu anlamda önemli özelliği ise, def'i değil itiraz niteliğinde olması nedeniyle taraflarca süreye ve davanın aşamasına bakılmaksızın her zaman ileri sürülebileceği ve taraflar ileri sürmemiş olsalar bile mahkemece re'sen nazara alınmasıdır.Bu anlatımlar ışığında somut olaya geldiğimizde; Kurulduğu anlaşılan eser sözleşmesinin tarafları, davacının alacağı temlik aldığı ... Yapı San. ve Tic. Ltd.
 Şti. davacının oturduğu binanın kat malikleri adına bina yönetimidir. Davalı, sözleşmenin tarafı değildir Bir başka deyişle bu davalının taraf sıfatı bulunmamaktadır. Davalı ile yüklenici arasında dış cephe mantolaması yapımına ilişkin herhangi bir sözleşmenin düzenlenmediği, sözleşmenin tarafı olmayan kat maliklerine sözleşmede ödemelerin site yönetimince değil kat maliklerince yapılacağına dair düzenleme ile yükümlülük getirilemeyeceği, akdi ilişkinin yüklenici ile dava dışı site yönetimi arasında kurulduğu anlaşıldığından davalıya husumet yöneltilemeyeceği değerlendirilerek davanın pasif husumet yokluğu nedeniyle reddine karar verilmesi gerekirken kısmen kabulü doğru olmamış, kararın bozulması gerekmiştir.SONUÇ:…
@@ -115,7 +115,7 @@ Kat Mülkiyeti Yasasının 5711 sayılı Yasa ile değişik 38. maddesinin ikinc
 
 ## Yargıtay 18. HD 2014/18916 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107230000)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107230000) ⚠ Bedesten künyesindeki karar tarihi (24.12.2014) metindeki hüküm tarihiyle (25.12.2014) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Buna göre yönetici ile yaptığı kira kontratına dayanarak kiracı sıfatıyla ortak yeri kullanması nedeniyle davanın niteliği gereği davada taraf ehliyeti bulunduğundan bu yerin kiraya verilmesine ilişkin kat malikleri kurulu kararında olumlu oy kullanan kat malikleri de davaya dahil edilip taraf teşkili sağlandıktan sonra tarafların tüm delilleri toplanarak karar verilmesi gerektiğinin düşünülmemesi doğru görülmemiştir.
 
@@ -157,7 +157,7 @@ Kat maliki kendi bağımsız bölümünü başkasının kullanımına sunduğu i
 
 ## Yargıtay 8. HD 2012/13115 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/604892700)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/604892700) ⚠ Bedesten künyesindeki karar tarihi (20.12.2012) metindeki hüküm tarihiyle (25.12.2012) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 634 Sayılı Kat Mülkiyeti Kanunu'nun 38. maddesi gereğince yönetici kat maliklerine karşı aynen bir vekil gibi sorumludur. Bir davada veya takipte kimlerin taraf olacağı nasıl temsil edileceği ise HUMK.nun, Avukatlık Kanunu, B.K.nun vekalet akdine ilişkin hükümlerinde düzenlenmiş bulunmaktadır. Bu hükümlere uygun temsil yetkisi olmadıkça, yöneticinin 634 Sayılı Yasa'da sayılanlar dışında kat maliklerini temsil yetkisi olmadığından, apartman yöneticiliğinin aktif ve pasif taraf ehliyeti bulunmamaktadır. Bu nedenle kural olarak yöneticilik hakkında icra takibi yapılması mümkün bulunmamaktadır.
 

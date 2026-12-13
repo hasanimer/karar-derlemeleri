@@ -212,7 +212,7 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalı ... vekilinin temyiz itirazlar�
 
 ## Yargıtay 8. HD 2020/3719 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/596064800)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/596064800) ⚠ Bedesten künyesindeki karar tarihi (22.06.2020) metindeki hüküm tarihiyle (15.06.2020) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacılar vekili dava dilekçesinde, taşınmazın öncesinde ½ hisseyle murisleri adına kayıtlı iken, yolsuz tescille önce ... ve ... adına tescil ediliği, satış suretiyle el değiştirdiği, son olarak ... Kooperatifi tarafından kat maliklerine satıldığı, malikler hakkında açılan tapu iptali ve tescil davasının kabul edilerek kesinleştiğini, ancak davalıların işgalinin halen devam ettiğini belirterek, geriye dönük beş yıllık ecrimisil alacağı talep etmiştir.
 

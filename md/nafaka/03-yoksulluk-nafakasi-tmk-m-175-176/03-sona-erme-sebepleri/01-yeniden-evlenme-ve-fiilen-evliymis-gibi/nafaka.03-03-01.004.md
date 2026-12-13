@@ -78,7 +78,7 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 2. HD 2024/3430 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1067465400)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1067465400) ⚠ Bedesten künyesindeki karar tarihi (14.05.2024) metindeki hüküm tarihiyle (13.05.2024) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı- davalı erkek vekili dava dilekçesinde özetle; erkeğin Amerika ülkesinde yaşadığını, evlendikten bir süre sonra hep birlikte oraya dönme konusunda anlaştıklarını, Türkiye'de kaldığı süre zarfında davalı- davacının bir takım anlaşmazlıklar çıkardığını, artık evliliği istemediğini beyan ettiğini, 3 Eylülde davalı- davacı ile konuşmaya gittiklerinde, davalı- davacı tarafın, bu iş bitti, ben gelmek istemiyorum, davamı açtım, gidin siz de dilekçenizi verin diyerek artık evliliği kafasında bitirdiğini açıkça beyan ettiğini, kendisi aleyhine nafaka davası açığını öğrendiğini iddia ederek 4721 sayılı Türk Medeni Kanun'un (4721 sayılı Kanun) 166 ncı maddesi gereğince davasının kabulüne tarafların boşanmalarına, erkek yararına 50.000,00 TL manevî tazminata karar verilmesini talep ve dava etmiştir.
 

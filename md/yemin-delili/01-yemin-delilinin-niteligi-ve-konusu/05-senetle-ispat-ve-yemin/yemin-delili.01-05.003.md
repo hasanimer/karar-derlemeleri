@@ -58,7 +58,7 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 7. HD 2024/2912 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1053705000)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1053705000) ⚠ Bedesten künyesindeki karar tarihi (23.05.2024) metindeki hüküm tarihiyle (24.05.2024) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili; müvekkilinin, İstanbul ili, Büyükçekmece ilçesi, ... Mahallesi, 962 ada 5 parseldeki mesken nitelikli 9 (dokuz) bağımsız bölüm numaralı gayrimenkulü 240.0000,00 TL bedelle satın aldığını, satıcı ...'in hesabına müvekkili tarafından bedelin yatırıldığını, müvekkilinin o dönem ceza dosyalarından dolayı firari durumda olduğundan tapuya tescili adına yaptıramayıp davalı adına yaptırdığını, ancak artık sıkıntılarının kalmadığını, tapunun kendi adına devredilmesini davalıdan talep ettiğini, fakat davalının taşınmazı devretmediğini ileri sürerek; tapu kaydının iptal edilerek davacı adına tescilini talep etmiştir.
 

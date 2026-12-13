@@ -170,8 +170,6 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 12. HD 2016/3465 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/162338000)
-
 Alacaklı tarafından bonoya dayalı olarak kambiyo senetlerine mahsus haciz yolu ile icra takibine başlandığı, borçlunun icra mahkemesine başvurusunda, takibe konu bononun hatır senedi olarak verildiğini ileri sürerek borca itiraz ettiği, mahkemece, senette keşide yeri olmadığından, kambiyo vasfı bulunmadığı gerekçesiyle takibin iptaline karar verildiği görülmektedir.
 
 …

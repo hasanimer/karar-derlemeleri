@@ -99,7 +99,7 @@ Dava, haksız fesih nedeni ile uğranılan zararların tazmini istemine ilişkin
 
 ## Yargıtay 15. HD 2014/7241 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/105901100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/105901100) ⚠ Bedesten künyesindeki karar tarihi (12.12.2014) metindeki hüküm tarihiyle (11.12.2014) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Mahkemece bilirkişi kurulu tarafından düzenlenen 27.06.2012 tarihli rapor ve 30.11.2012 tarihli ek rapor benimsenerek davalının fesihte haksız olduğu kabul edilmiş ve 791.181,85 TL bakiye imalât bedeli, 70.707,26 TL sigorta primleri ve gecikme bedeli, 72.814,33 TL gecikme cezası ve kesin teminatın güncelleme faizi, 13.126,37 TL sözleşme masrafları olmak üzere toplam 986.916,06 TL alacağın davalıdan tahsiline karar verilmiştir.
 

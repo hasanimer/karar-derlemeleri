@@ -881,7 +881,7 @@ def yaz(kok, goreli, metin):
     return len(veri)
 
 
-def baglantili_blok(k, baglantilar):
+def baglantili_blok(k, baglantilar, uyarilar=None):
     """Doğrulanmış Bedesten bağlantısı varsa künyenin altına ekler. Parçalama bağlantısız blokla yapılır,
     böylece bağlantı eklemek dosya sınırlarını değiştirmez (bkz. araclar/bedesten_bagla.py)."""
     url = baglantilar.get(getattr(k, "id", None)) if k.kunye is not None else None
@@ -889,10 +889,11 @@ def baglantili_blok(k, baglantilar):
         return k.blok
     bas = "## " + k.kunye + "\n\n"
     assert k.blok.startswith(bas)
-    return bas + bedesten_bagla.baglanti_satiri(url) + "\n\n" + k.blok[len(bas):]
+    uyari = (uyarilar or {}).get(getattr(k, "id", None))
+    return bas + bedesten_bagla.baglanti_satiri(url, uyari) + "\n\n" + k.blok[len(bas):]
 
 
-def parcalari_yaz(M, kok, baglantilar=None):
+def parcalari_yaz(M, kok, baglantilar=None, uyarilar=None):
     """md/<kod>/ altındaki parça dosyalarını yazar; kayıtlara dosya ve satır atar."""
     baglantilar = baglantilar or {}
     d = M.d
@@ -917,7 +918,7 @@ def parcalari_yaz(M, kok, baglantilar=None):
             goreli = n.yol + adlar[j]
             for k in kayitlar:
                 k.dosya, k.satir = goreli, satir
-                blok = baglantili_blok(k, baglantilar)
+                blok = baglantili_blok(k, baglantilar, uyarilar)
                 parcalar.append(blok)
                 satir += blok.count("\n")
             metin = "".join(parcalar).rstrip("\n") + "\n"
@@ -1549,6 +1550,7 @@ def uret(kok, sessiz=False):
 
     # Bedesten eşleşmeleri (veri/bedesten/) üretilmez, elle/araçla tutulur: silinmez, bağlantılar oradan okunur
     baglantilar = bedesten_bagla.baglantilari_oku(KOK)
+    uyarilar = bedesten_bagla.uyarilari_oku(KOK, baglantilar)   # şüpheli bağlantılar (tarih_denetimi.jsonl)
     for alt in ("md", "dizin", "veri"):
         p = os.path.join(kok, alt)
         if not os.path.isdir(p):
@@ -1572,7 +1574,7 @@ def uret(kok, sessiz=False):
     for d in D:
         kod = d["kod"]
         M = oku(d)
-        parcalari_yaz(M, kok, baglantilar)
+        parcalari_yaz(M, kok, baglantilar, uyarilar)
         ic_dosyalar = icindekiler_yaz(M, kok)
         yaz(kok, f"dizin/kararlar/{kod}.tsv", kararlar_tsv(M, tekrar))
         satirlar = []

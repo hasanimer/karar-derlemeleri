@@ -135,7 +135,7 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin 
 
 ## Yargıtay 6. HD 2014/1474 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97238900)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97238900) ⚠ Bedesten künyesindeki karar tarihi (13.02.2014) metindeki hüküm tarihiyle (12.02.2014) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı, 15.2.2010 tarihli dilekçesinde davalının kiracısı olduğunu, kiralananı tahliye etmediğinden 13679 TL kira farkı parasının sözleşmenin özel şartlar 7. maddesi gereğince %30 akdi faizi ile birlikte tahsilini istemiştir. Yargılama sırasında 5.4.2011 tarihinde talep ıslah edilerek kiralananın 7.1.2011 tarihinde tahliye edilerek bu tarihe kadar olan kira bedelinin de tahsilini istemiştir. Davalı davanın reddini savunmuştur.
 

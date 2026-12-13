@@ -214,7 +214,7 @@ b-Davalı... A.Ş. Ve ... A.Ş.'ye açılan davanın KABULÜ ile; 34.554,06-TL t
 
 ## İstanbul BAM 12. HD 2026/478 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205041900)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205041900) ⚠ Bedesten künyesindeki karar tarihi (13.03.2026) metindeki hüküm tarihiyle (18.03.2026) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Mahkemece davacı ...'in davası bakımından tefrik kararı verilerek her iki davacı açısından ayrı ayrı yargılama yapılarak karar verilmiş, kararların istinafı üzerine İstanbul BAM 14. Hukuk Dairesinin 2021/1193 esas 2024/1351 karar sayılı ilamı ve Dairemizin 2022/38 esas 2024/1486 karar sayılı ilamları ile, her iki davanın birlikte görülmesi gerektiğinden bahisle ilk derece mahkemesi kararları kaldırılmış olup, mahkemece kaldırma kararları doğrultusunda davalar birleştirilerek işbu istinaf incelemesi konusu karar verilmiştir.
 

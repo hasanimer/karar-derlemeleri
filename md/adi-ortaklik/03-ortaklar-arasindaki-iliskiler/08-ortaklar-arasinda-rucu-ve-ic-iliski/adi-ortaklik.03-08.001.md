@@ -20,7 +20,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 15. HD 2021/2161 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/667010500)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/667010500) ⚠ Bedesten künyesindeki karar tarihi (24.05.2021) metindeki hüküm tarihiyle (25.05.2021) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Dosya içinde bulunan tarihsiz belge başlıklı muvafakatnamede davalı ...’nin R. ... tarafından yapılan satışlara muvafakat ettiği beyan edilmiştir. ... ... ile R. ... arasında kurulan adi ortaklığın 10.01.2004 tarihinde sona erdirilmesine rağmen 05.10.2004 tarihli arsa sahipleri ile yapılan ek sözleşmede kararlaştırılan edimlerden davalı ... ...’ın da sorumlu olduğu 2. Asliye Hukuk Mahkemesinin 2008/617 Esas, 2012/93 Karar sayılı ilamını onayan ... 23. Hukuk Dairesince kabul edilmiştir. Hal böyle olunca adi ortaklık tarafından imzalanan kat karşılığı inşaat sözleşmesi uyarınca taahhüt altına giren adi ortakların 3. kişilere karşı sözleşme sorumluluğunun devam ettiğinin kabulü gerekir.
 
@@ -65,7 +65,7 @@ vade tarihli 340.541,00 TL bedelli senetten dolayı davacının davalıdan 181.6
 
 ## İstanbul BAM 14. HD 2025/2078 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188090400)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188090400) ⚠ Bedesten künyesindeki karar tarihi (30.12.2025) metindeki hüküm tarihiyle (31.12.2025) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Her iki dosyadaki davaların farklı hukuki nedenlerle zarardan sorumlu oldukları, kusur oranının rücu ilişkisinde önemli olduğu, bu davada davalılar arasındaki rücu ilişkisinin değerlendirilmesine gerek olmadığı anlaşılmaktadır.Mahkemece alınan bilirkişi raporu, yapılan tespit ve değerlendirmeler, dosya kapsamındaki belgeler ve fotoğraflar eksper raporuyla örtüşmektedir. İtiraz üzerine alınan 21.06.2021 tarihli ek kurul raporunda da tarafların itirazları denetime elverişli ve ayrıntılı şekilde değerlendirilmiştir. Mahkemece HMK'nın 282. maddesi uyarınca bilirkişi raporu diğer deliller ile birlikte serbestçe değerlendirilerek ve dosya kapsamına uygun gerekçe oluşturularak karar verilmiştir. Her ne kadar görevsiz mahkemede yapılan işlemlerin sonradan tekrarlanmadığı ileri sürülerek istinaf başvurusunda bulunulmuş ise de davanın açıldığı Gaziosmanpaşa 5.
 Asliye Hukuk Mahkemesince 05.09.2019 tarihinde görevsizlik kararı verildiği, bu tarihe kadar sadece dilekçelerin teatisi aşamasının tamamlandığı, bunun dışında tekrarlanması gereken bir usul işlemi yapılmadığı, birleşen dava yönünden dilekçelerin teatisi aşamasının ayrıca yapıldığı ve her iki dosya bakımından deliller ortaklaşa toplanarak hasar dosyasının istendiği ve bilirkişi raporunun alındığı görülmüştür. İlk derece mahkemesince oluşturulan hükmün infazı kabildir. Asıl dava bakımından birden fazla takip borçlusu bulunması nedeniyle asıl davanın hüküm fıkrasında hangi takip borçlusunun borçlu olduğunun ayrıca vurgulandığı görülmüştür. Birleşen dava bakımından ise adi ortaklığın ortağı olan tüm borçluların birlikte ve müteselsilen borçtan sorumlu olmaları karşısında birleşen dava bakımından her bir borçlunun adının yeniden zikredilmesine gerek bulunmamaktadır.Takip talebinde talep edilen faiz oranı gösterilmiş olup, davalılarca faiz oranına veya 3095 sayılı Kanun'un 4/a maddesinin uygulanmasına ilişkin açık bir istinaf başvurusu ileri sürülmemiştir.
