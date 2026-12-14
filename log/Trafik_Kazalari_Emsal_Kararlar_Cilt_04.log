@@ -1,0 +1,49 @@
+Dosya        : Trafik_Kazalari_Emsal_Kararlar_Cilt_04.pdf
+Sayfa        : 495 (incelenen: 3–495) | Üretici: LibreOffice 24.2 | Başlık: Trafik Kazalarına İlişkin Emsal Kararlar – Cilt IV
+Metin        : sayfa başına ortanca 3208 karakter; yalnız görselden oluşan sayfa: 0/493
+Yer imi      : 4 (ilki s. 3: §1. SORUMLULUK ESASLARI (devam))
+İçindekiler  : bulunamadı
+Üst/altbilgi (atılacak): 'Sayfa # / #'×493
+Gövde stili  : 11.5
+Başlık adayları (stil → düzey | satır sayısı | ilk örnek):
+      16b → 1 [yer imi] |      1 | s.3: §1. SORUMLULUK ESASLARI (devam)
+      13b → 2 [yer imi] |      4 | s.3: VI. KUSURUN BELİRLENMESİ VE KUSUR RAPORU (devam)
+    11.5b → 3 |    521 | s.3: İstanbul BAM 8. HD 2022/1487 K.:
+Paragraf     : satır sonu boşluk %84, sağ kenara dayanan %85 → kip: space
+Örneklem (15 sayfa): 0 görsel, 0 tablo
+Uyarılar     : yok
+Sonuç        : UYGUN
+=== convert (start-page 3 )
+Yazıldı      : ara/Trafik_Kazalari_Emsal_Kararlar_Cilt_04/Trafik_Kazalari_Emsal_Kararlar_Cilt_04.md (1.8 MB)
+Sayfa aralığı: 3–495
+Başlıklar    : h1: 1, h2: 3, h3: 521 | paragraf: 3111 | liste maddesi: 0 | aralıktaki yer imi: 4
+Başlık eşlemi: {'16b': 1, '13b': 2, '11.5b': 3} | paragraf kipi: space
+Atılan satır : üst/altbilgi 493, --drop 0, içindekiler 0, döndürülmüş 0
+  üst/altbilgi: 'Sayfa # / #'×493
+=== verify
+Karşılaştırma motoru: pdftotext -raw | sayfa 3–495
+Karakter (boşluksuz) : PDF 1407423 | MD 1407423
+Bilerek atılan, karşılaştırma dışı: üst/altbilgi 493 satır / 5812 karakter
+  üst/altbilgi: 'Sayfa # / #'×493
+PDF'te olup MD'de olmayan : 0 yer, 0 karakter
+MD'de olup PDF'te olmayan : 0 yer, 0 karakter
+Tek karakter farkı        : 0
+Sonuç: TAM EŞLEŞME — fark oranı %0.0000
+Not: bu denetim metnin eksiksizliğini ölçer; paragraf sınırlarını, başlık düzeylerini, sözcük arası boşlukları ve bilerek atılan satırların doğru seçilip seçilmediğini ölçmez.
+=== exit 0
+=== yapi satirlar
+# ek/<ad>.satirlar.tsv ile sınıflandırmadan önce değiştirilen kaynak satırları
+# satır	kaynakta	yerine
+(yok)
+=== yapi basliklar
+# kural 0 (ek/<ad>.basliklar.tsv), 6 (rakamsız BÜYÜK HARF -> KONU) ve 7 (hiçbir kalıba uymayan) kararları
+# satır	düzey	sınıf	kural	metin
+(yok)
+=== yapi
+kod: trafik-c4
+KONU: 4  KUNYE: 521  ALT: 0  GOVDE: 0
+metinsiz künye: 0  konu notu: 0  tekrar (tekrar_sira > 0): 10
+dosya: 48  bayt: 1834724  en büyük dosya: 41644
+tür: bam=417  yargitay=104
+bayrak: (yok)
+KVKK maskesi (ek/maske.tsv): 51 değişiklik, 32 kayıt

@@ -4,7 +4,7 @@
 
 Bu depodaki emsal karar derlemelerinin tamamını Av. Hakan Dimdik hazırlamış ve X hesabında herkesin yararlanması için paylaşmıştır. Kararların seçimi, konulara göre tasnifi ve başlıklandırılması onun emeğidir. Bu depo yalnızca biçim dönüştürür: PDF'leri, başlık hiyerarşisini koruyarak Markdown'a çevirir; arama, not alma (Obsidian) ve yapay zekâ araçlarına yükleme kolaylaşsın diye.
 
-**75 derleme · 136.723 sayfa · yaklaşık 233 bin karar künyesi.** İndirme ve dönüştürme tarihi: 10.12.2026.
+**107 derleme · 152.579 sayfa · yaklaşık 251 bin karar künyesi.** İndirme ve dönüştürme tarihi: 14.12.2026.
 
 **Yapay zekâ araçları:** önce [AGENTS.md](AGENTS.md) dosyasını okuyun; konu dizini: [dizin/derlemeler.md](dizin/derlemeler.md).
 
@@ -115,6 +115,38 @@ Dosyalarda `#` konu başlığı, `##` karar künyesidir (ör. `Yargıtay HGK 202
 |---|--:|--:|--:|---|---|---|
 | Malpraktis Davalarına İlişkin Emsal Kararlar | 5.230 | 6.750 | 18,6 | [malpraktis](md/malpraktis/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1wg_S8q2PblyejBOO-1W1ly27pJuBpCji/view) | [gönderi](https://x.com/hakandimdik/status/2126020087886856210) |
 | Trafik Kazalarından Doğan Tazminat Davalarına İlişkin Emsal Kararlar | 84 | 263 | 0,2 | [trafik](md/trafik/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1toJugLsSwKfuN3dKEM1hJKEXWTFP03Ih/view) | [gönderi](https://x.com/hakandimdik/status/2121973692531917161) |
+| Trafik Kazalarına İlişkin Emsal Kararlar — Cilt I | 523 | 644 | 1,8 | [trafik-c1](md/trafik-c1/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1nCrletFdAClPIyyxQVicXNF0jvS0WBww/view) | [gönderi](https://x.com/hakandimdik/status/2131733708701102264) |
+| Trafik Kazalarına İlişkin Emsal Kararlar — Cilt II | 520 | 607 | 1,8 | [trafik-c2](md/trafik-c2/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1uichdZ0wQY7AWCBoTjl2MAswb80n8XPF/view) | [gönderi](https://x.com/hakandimdik/status/2131733708701102264) |
+| Trafik Kazalarına İlişkin Emsal Kararlar — Cilt III | 497 | 486 | 1,8 | [trafik-c3](md/trafik-c3/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1gjZJgLFk3XMXq6kHo2U6cidZRGlapmD-/view) | [gönderi](https://x.com/hakandimdik/status/2131733708701102264) |
+| Trafik Kazalarına İlişkin Emsal Kararlar — Cilt IV | 495 | 521 | 1,8 | [trafik-c4](md/trafik-c4/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/18W6m8KkMZnfcJ1rXUF4lQ1Fho9a1Pc77/view) | [gönderi](https://x.com/hakandimdik/status/2131733708701102264) |
+| Trafik Kazalarına İlişkin Emsal Kararlar — Cilt V | 490 | 492 | 1,8 | [trafik-c5](md/trafik-c5/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1amFN__QdLeqmQ-CHDog5vQ_fZPB-KCO1/view) | [gönderi](https://x.com/hakandimdik/status/2131733708701102264) |
+| Trafik Kazalarına İlişkin Emsal Kararlar — Cilt VI | 491 | 517 | 1,8 | [trafik-c6](md/trafik-c6/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1rUPTgGkZvijCWpxu8Pk4_JB-8-tixmyY/view) | [gönderi](https://x.com/hakandimdik/status/2131733708701102264) |
+| Trafik Kazalarına İlişkin Emsal Kararlar — Cilt VII | 504 | 593 | 1,8 | [trafik-c7](md/trafik-c7/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1WEBYw0GAue6Ai4F4Ax_iiW966-8yb69V/view) | [gönderi](https://x.com/hakandimdik/status/2131733708701102264) |
+| Trafik Kazalarına İlişkin Emsal Kararlar — Cilt VIII | 505 | 550 | 1,8 | [trafik-c8](md/trafik-c8/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1oWjYPuSN0sQU-GLCziqg6d2WXUcu8id6/view) | [gönderi](https://x.com/hakandimdik/status/2131733708701102264) |
+| Trafik Kazalarına İlişkin Emsal Kararlar — Cilt IX | 514 | 642 | 1,8 | [trafik-c9](md/trafik-c9/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1p2oMAz9eg2EWzpxKLm3yQaPG3lv4qLm1/view) | [gönderi](https://x.com/hakandimdik/status/2131733708701102264) |
+| Trafik Kazalarına İlişkin Emsal Kararlar — Cilt X | 515 | 593 | 1,8 | [trafik-c10](md/trafik-c10/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1Z09wSR0LYywTTAPnNQsBt4A6NT85Zcsh/view) | [gönderi](https://x.com/hakandimdik/status/2131733708701102264) |
+| Trafik Kazalarına İlişkin Emsal Kararlar — Cilt XI | 508 | 577 | 1,8 | [trafik-c11](md/trafik-c11/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1IDZ6qoa9ADSy4Z4jVBODNK7bTHd5m574/view) | [gönderi](https://x.com/hakandimdik/status/2131733708701102264) |
+| Trafik Kazalarına İlişkin Emsal Kararlar — Cilt XII | 487 | 459 | 1,9 | [trafik-c12](md/trafik-c12/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1lToHLKitArzQq4NOQWuRfVxWA0-b_dbA/view) | [gönderi](https://x.com/hakandimdik/status/2131733708701102264) |
+| Trafik Kazalarına İlişkin Emsal Kararlar — Cilt XIII | 494 | 502 | 1,8 | [trafik-c13](md/trafik-c13/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1th3SQ1oPE9P4VJ2tcY6f39WKQRFfSRpM/view) | [gönderi](https://x.com/hakandimdik/status/2131733708701102264) |
+| Trafik Kazalarına İlişkin Emsal Kararlar — Cilt XIV | 493 | 484 | 1,9 | [trafik-c14](md/trafik-c14/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1rJYAvIznYMldxOa9PZlsugazksR_pgUt/view) | [gönderi](https://x.com/hakandimdik/status/2131733708701102264) |
+| Trafik Kazalarına İlişkin Emsal Kararlar — Cilt XV | 500 | 535 | 1,8 | [trafik-c15](md/trafik-c15/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1W33cAeJ0UVCbPLu6pe9z5tqXTRL_lzmN/view) | [gönderi](https://x.com/hakandimdik/status/2131733708701102264) |
+| Trafik Kazalarına İlişkin Emsal Kararlar — Cilt XVI | 496 | 532 | 1,8 | [trafik-c16](md/trafik-c16/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1D1_iRCm-fzHAggeZQx-ITH4rrGhg-lsz/view) | [gönderi](https://x.com/hakandimdik/status/2131733708701102264) |
+| Trafik Kazalarına İlişkin Emsal Kararlar — Cilt XVII | 489 | 487 | 1,9 | [trafik-c17](md/trafik-c17/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/14feQ57ldZfrjVUknoWSHP2vgiNk-cv8a/view) | [gönderi](https://x.com/hakandimdik/status/2131733708701102264) |
+| Trafik Kazalarına İlişkin Emsal Kararlar — Cilt XVIII | 497 | 573 | 1,8 | [trafik-c18](md/trafik-c18/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1AJEEkz2NoMBlef1s0kIxkwLZrsgVvIbi/view) | [gönderi](https://x.com/hakandimdik/status/2131733708701102264) |
+| Trafik Kazalarına İlişkin Emsal Kararlar — Cilt XIX | 519 | 659 | 1,8 | [trafik-c19](md/trafik-c19/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/14rl1MJh5DToQSgZbJiDzqd_Fihke8KID/view) | [gönderi](https://x.com/hakandimdik/status/2131733708701102264) |
+| Trafik Kazalarına İlişkin Emsal Kararlar — Cilt XX | 514 | 615 | 1,8 | [trafik-c20](md/trafik-c20/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1ciXyfPbQ7nbdP7rb6A4NcutGNqdJUdBt/view) | [gönderi](https://x.com/hakandimdik/status/2131733708701102264) |
+| Trafik Kazalarına İlişkin Emsal Kararlar — Cilt XXI | 501 | 532 | 1,8 | [trafik-c21](md/trafik-c21/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1pT2Ql0n4e5U-jXlQZbKe5Fc4g1-rONcu/view) | [gönderi](https://x.com/hakandimdik/status/2131733708701102264) |
+| Trafik Kazalarına İlişkin Emsal Kararlar — Cilt XXII | 503 | 546 | 1,8 | [trafik-c22](md/trafik-c22/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1KVi1r-OLVhNvbzYvqN3shG6wDM2m-Y8Y/view) | [gönderi](https://x.com/hakandimdik/status/2131733708701102264) |
+| Trafik Kazalarına İlişkin Emsal Kararlar — Cilt XXIII | 500 | 543 | 1,8 | [trafik-c23](md/trafik-c23/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1CCKEQBN13hXxNN5EAEmZ5rfmtWdzQqwT/view) | [gönderi](https://x.com/hakandimdik/status/2131733708701102264) |
+| Trafik Kazalarına İlişkin Emsal Kararlar — Cilt XXIV | 508 | 616 | 1,8 | [trafik-c24](md/trafik-c24/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1z1372znbwpdVgyyJQHYK9Ny6qtUWktGJ/view) | [gönderi](https://x.com/hakandimdik/status/2131733708701102264) |
+| Trafik Kazalarına İlişkin Emsal Kararlar — Cilt XXV | 495 | 577 | 1,8 | [trafik-c25](md/trafik-c25/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1IohL-UC-ejesBssSOfwR-Yty_Ij3xiRc/view) | [gönderi](https://x.com/hakandimdik/status/2131733708701102264) |
+| Trafik Kazalarına İlişkin Emsal Kararlar — Cilt XXVI | 507 | 610 | 1,8 | [trafik-c26](md/trafik-c26/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1PCKjdrMfCuWbKiwyHmhmYuUxI7xAMoE9/view) | [gönderi](https://x.com/hakandimdik/status/2131733708701102264) |
+| Trafik Kazalarına İlişkin Emsal Kararlar — Cilt XXVII | 497 | 592 | 1,8 | [trafik-c27](md/trafik-c27/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1DYonhNQYRYjQzpx4DVwtQ0yeNEzN001N/view) | [gönderi](https://x.com/hakandimdik/status/2131733708701102264) |
+| Trafik Kazalarına İlişkin Emsal Kararlar — Cilt XXVIII | 505 | 589 | 1,8 | [trafik-c28](md/trafik-c28/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1Bl1e_c647HRwZq7iifDnzfh6YgqVS53g/view) | [gönderi](https://x.com/hakandimdik/status/2131733708701102264) |
+| Trafik Kazalarına İlişkin Emsal Kararlar — Cilt XXIX | 339 | 384 | 1,2 | [trafik-c29](md/trafik-c29/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/11h1Pm7kidlbE26R8SsYrGtrIaliHmM2l/view) | [gönderi](https://x.com/hakandimdik/status/2131733708701102264) |
+| Trafik Kazalarına İlişkin Emsal Kararlar — Cilt XXX | 491 | 553 | 1,8 | [trafik-c30](md/trafik-c30/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1kfWYWqieL0vztYSHYe7hE1O3UapIEaT7/view) | [gönderi](https://x.com/hakandimdik/status/2131733708701102264) |
+| Trafik Kazalarına İlişkin Emsal Kararlar — Cilt XXXI | 486 | 546 | 1,8 | [trafik-c31](md/trafik-c31/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1VJ9AHWs6xw4lznxOx6zm1v9FI2CBeICH/view) | [gönderi](https://x.com/hakandimdik/status/2131733708701102264) |
+| Trafik Kazalarına İlişkin Emsal Kararlar — Cilt XXXII | 473 | 512 | 1,8 | [trafik-c32](md/trafik-c32/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1vIm8K6mA78OArFK3-IXlCPFmd5xtvIJ6/view) | [gönderi](https://x.com/hakandimdik/status/2131733708701102264) |
 
 ## İş hukuku
 
@@ -148,10 +180,11 @@ Dosyalarda `#` konu başlığı, `##` karar künyesidir (ör. `Yargıtay HGK 202
 
 ## Dönüştürme ve doğrulama
 
-Dönüştürme [pdf-md](https://github.com/hasanimer/pdf-md-skill) betiğiyle yapıldı. Her çıktı, PDF'ten ikinci bir motorla (`pdftotext`) çıkarılan metinle boşluklar atılarak karakter karakter karşılaştırıldı: 68 derleme tam eşleşti.
+Dönüştürme [pdf-md](https://github.com/hasanimer/pdf-md-skill) betiğiyle yapıldı. Her çıktı, PDF'ten ikinci bir motorla (`pdftotext`) çıkarılan metinle boşluklar atılarak karakter karakter karşılaştırıldı: 99 derleme tam eşleşti.
 
 - Kapak ve içindekiler sayfaları atlandı (ilk yer imine kadar), `Sayfa N / M` altbilgileri atıldı, karar künyelerinin sonundaki `:` silindi.
 - *Arsa Payı Karşılığı İnşaat ve Kentsel Dönüşüm* derlemesindeki 3 fark kayıp değildir: başka yazı tipiyle basılmış `₺` ve `III` parçalarını başvuru metni satır sonuna atıyor, Markdown doğru yerde tutuyor.
+- *Trafik Kazaları, Cilt XV* için tek fark, 499. sayfada “sorumlusuna” sözcüğünü satır sonunda bölen tiredir. Markdown’da sözcük bitişik yazılıdır.
 - Yer imi sayısı ile başlık sayısı, Kira Hukuku V7 dışındaki tüm derlemelerde birebir tutuyor.
 - `yapi.py` dönüştürücü çıktısını konu başlıklarına göre parçalara böler; `python3 yapi.py --dogrula` parça dosyalarından yeniden kurulan başlık dizisini ve boşluksuz metni dönüştürücü çıktısıyla karşılaştırır, dizinlerle veri kümesinin tutarlılığını ve üretimin yinelenebilirliğini denetler (`log/yapi.log`).
 
@@ -163,8 +196,8 @@ Her dosyanın yoklama, dönüştürme ve doğrulama çıktısı `log/<ad>.log` i
 - *Kira Hukuku V7*'de s. 1061 ve s. 4301 çevresinde 12 punto kalın olmayan bir bölüm var. Gövde metni başlık sanılmasın diye bu stil başlık sayılmadı. Bu yüzden düz satır olarak çıkan 3 kaynak satırı elle düzeltildi (`ek/Kira_Hukuku_Emsal_Kararlar_V7.satirlar.tsv`): `- Yargıtay 8. HD 2017/15084 K.:` → `#### Yargıtay 8. HD 2017/15084 K.`; `A. ARABULUCULUK ŞARTI SAĞLANMIŞ OLMAZ` → `### A. ARABULUCULUK ŞARTI SAĞLANMIŞ OLMAZ`; `B. ARABULUCULUK ŞARTI SAĞLANMIŞ OLUR` → `### B. ARABULUCULUK ŞARTI SAĞLANMIŞ OLUR`. Başlığa çevrilen satırlar konu başlığı ya da karar künyesi olarak işlenir; künyede baştaki liste tiresi ve sondaki iki nokta atılmıştır. Düzeltmeler `log/<ad>.log` içinde `=== yapi satirlar` altında, `log/yapi.log` içinde de yazılıdır.
 - Metin Unicode NFC biçimine getirilir (dönüştürücü çıktısındaki birkaç ayrık harf+işaret çifti birleşik harf olur); doğrulama da NFC'den sonra karşılaştırır. Kaynaktaki küçük kusurlar olduğu gibi kalır (ör. Boşanma derlemesinde `#` ile başlayan iki gövde satırı).
 - Başlıklar biçimine göre sınıflanır (konu, karar künyesi, FIDIC'te özgün metin/çeviri ara başlığı). Künye biçiminde olmayan 39 başlık satırı (Kira Hukuku V7'de başlık stiliyle yazılmış gövde cümleleri) düz paragraf olarak yazıldı. Sınıflayıcının kararsız kaldığı başlıklar `log/<ad>.log` içinde `=== yapi basliklar` altındadır; düzeltme `ek/<ad>.basliklar.tsv` (başlığın sınıfı) ya da `ek/<ad>.satirlar.tsv` (kaynak satırının kendisi) ile yapılır.
-- Künyelerin yalnız %5,5'inde esas numarası vardır; 1.265 künyenin altında metin yoktur (çoğu art arda sıralanmış seri kararlardır; hangi komşu alıntıyı paylaştıklarını kaynak söylemez, metin kopyalanmamıştır). Kayıtların yaklaşık %19'i başka bir kayıtla aynı alıntıyı taşır; künye sayısı bağımsız karar sayısı değildir.
-- Kişisel veriler (KVKK): 5.204 kayıtta 8.161 yer `...` olarak maskelendi (künye ve başlıklar hariç). Maskeleme otomatik tespit ve okuyucu denetimiyle yapıldı; gözden kaçan adlar olabilir. `id` ve `es` maskelemeden önceki metinden hesaplanır, kimlikler değişmez.
+- Künyelerin yalnız %5,1'inde esas numarası vardır; 1.265 künyenin altında metin yoktur (çoğu art arda sıralanmış seri kararlardır; hangi komşu alıntıyı paylaştıklarını kaynak söylemez, metin kopyalanmamıştır). Kayıtların yaklaşık %19'i başka bir kayıtla aynı alıntıyı taşır; künye sayısı bağımsız karar sayısı değildir.
+- Kişisel veriler (KVKK): 6.029 kayıtta 9.614 yer `...` olarak maskelendi (künye ve başlıklar hariç). Otomatik taramada gözden kaçan adlar olabilir. `id` ve `es` maskelemeden önceki metinden hesaplanır, kimlikler değişmez.
 - Alınmayanlar: eski sürümler (Kira V2–V6, Tahkim V1–V2) ve karar derlemesi olmayan paylaşımlar (dilekçe örnekleri, sunumlar, bilgi notları).
 - X araması eksiksiz olmayabilir; Google Drive dışında bir bağlantıyla paylaşılmış derleme varsa burada yoktur.
 
@@ -172,7 +205,7 @@ Her dosyanın yoklama, dönüştürme ve doğrulama çıktısı `log/<ad>.log` i
 
 Resmî kaynaklar kararları anonimleştirerek yayımlar ve alıntılardaki adların çoğu zaten `...` ile gizlidir. Bu depoda ayrıca, derlemede açık kalmış gerçek kişi adları (taraflar, yakınları, tanıklar, bilirkişiler, vekiller), kişiye ait araç plakaları, konut adresleri ve telefon numaraları `...` ile maskelenmiştir. Akademisyen, hâkim ve kurum adları ile Anayasa Mahkemesi ve AİHM'in kendi yayımladığı başvuru adları maskelenmez.
 
-Maskeleme otomatik tespit ve okuyucu denetimiyle yapıldı; gözden kaçan bir ad olabilir. Adınızın ya da sizi tanıtan bir bilginin geçtiğini düşünüyorsanız dosya yolunu ve satırı belirterek **info@hasanimer.com** adresine yazın; başvurular 6698 sayılı KVKK m. 13 uyarınca en geç 30 gün içinde (pratikte en kısa sürede) sonuçlandırılır ve kayıt maskelenir. Maskeli adları başka kaynaklardan bulmaya ya da kişileri yeniden tanınır kılmaya çalışmayın.
+Trafik Kazaları serisinin 32 cildinde otomatik tarama ve örnek denetimi yapıldı. Önceki derlemelerde otomatik tarama ve okuyucu denetimi uygulandı. Gözden kaçan bilgiler olabilir. Adınızın ya da sizi tanıtan bir bilginin geçtiğini düşünüyorsanız dosya yolunu ve satırı belirterek **info@hasanimer.com** adresine yazın; başvurular 6698 sayılı KVKK m. 13 uyarınca en geç 30 gün içinde (pratikte en kısa sürede) sonuçlandırılır ve kayıt maskelenir. Maskeli adları başka kaynaklardan bulmaya ya da kişileri yeniden tanınır kılmaya çalışmayın.
 
 ### KVKK ve üretken yapay zekâ kullanım kuralları
 
@@ -209,16 +242,3 @@ python3 araclar/cilt.py            # isteğe bağlı: yükleme ciltleri (yukle/)
 KVKK maskesi `ek/maske.tsv` dosyasındadır. Dosya maskelenen değerlerin kendisini içerdiği için depoda tutulmaz; `yapi.py` bu dosya olmadan çalışmaz.
 
 `cevir.sh` betiği `~/.claude/skills/pdf-md/scripts/pdf2md.py` yolunda arar; başka yerdeyse `PDF2MD` değişkeniyle verin; çıktıyı `ara/<ad>/` altına yazar (depoda tutulmaz). Dosyaya özel seçenekler `ek/<ad>.args` içindedir. `derlemeler.tsv` derlemelerin kayıt defteridir (kod, ad, başlık, alan, sürüm, sıra); `yapi.py` (yalnız Python standart kitaplığı) `md/`, `dizin/`, `veri/` ile `AGENTS.md`, `llms.txt`, `TALIMAT.txt` ve bu dosyayı baştan üretir. `kaynaklar.tsv` her derlemenin paylaşım bağlantısını ve gönderi kimliğini tutar.
-
-
-## Gizli anahtar taraması (gitleaks)
-
-Anahtar, token ya da parola yanlışlıkla commit'lenmesin diye depoda [gitleaks](https://github.com/gitleaks/gitleaks) için bir `pre-commit` kancası vardır. Her geliştirici bir kez etkinleştirir:
-
-```bash
-pip install pre-commit        # veya: brew install pre-commit
-pre-commit install            # kancayı bu depoya kurar
-pre-commit run gitleaks --all-files   # (isteğe bağlı) mevcut dosyaları tara
-```
-
-Kanca, commit'lenecek değişiklikte gizli değer bulursa commit'i durdurur. Bulduğunuz değeri koda ya da `.env` benzeri izlenen dosyalara yazmayın; gizli değerler ortam değişkeni ya da ilgili platformun secrets yöneticisinde tutulur.

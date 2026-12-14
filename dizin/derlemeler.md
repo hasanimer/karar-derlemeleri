@@ -1,5 +1,5 @@
 # Karar Derlemeleri: derleme ve konu dizini
-Derleyen: Av. Hakan Dimdik (x.com/hakandimdik). 75 derleme · 136.723 sayfa · 233.108 karar alıntısı · 13.169 dosya.
+Derleyen: Av. Hakan Dimdik (x.com/hakandimdik). 107 derleme · 152.579 sayfa · 250.776 karar alıntısı · 14.658 dosya.
 Metinler derleyenin seçtiği alıntılardır, kararın tamamı değildir; künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce resmî kaynaktan doğrulayın. Kılavuz: [AGENTS.md](../AGENTS.md).
 
 ## Borçlar ve sözleşmeler
@@ -149,27 +149,27 @@ Metinler derleyenin seçtiği alıntılardır, kararın tamamı değildir; küny
 - 06 §6. USUL — 14 karar
 
 ### Faiz (14 cilt)
-- [Cilt 1](../md/faiz-c1/00-icindekiler.md) §1. FAİZ TÜRLERİ: KANUNİ FAİZLER VE AKDİ FAİZ — 1.772 s. · 3.072 karar · 146 dosya · 5,9 MB · 9 alt başlık
-- [Cilt 2](../md/faiz-c2/00-icindekiler.md) §2. FAİZ TÜRLERİ: BİLEŞİK FAİZ, YABANCI PARA, KAMU ALACAKLARI, KREDİ KARTI VE DEĞİŞKEN FAİZ — 1.109 s. · 2.096 karar · 91 dosya · 3,7 MB · 5 alt başlık
-- [Cilt 3](../md/faiz-c3/00-icindekiler.md) §3. FAİZE İLİŞKİN GENEL HÜKÜMLER — 1.255 s. · 2.099 karar · 102 dosya · 4,1 MB · 10 alt başlık
-- [Cilt 4](../md/faiz-c4/00-icindekiler.md) §4. BORÇLAR HUKUKUNDA FAİZ — 768 s. · 1.239 karar · 66 dosya · 2,6 MB · 9 alt başlık
-- [Cilt 5](../md/faiz-c5/00-icindekiler.md) §5. TÜKETİCİ HUKUKUNDA FAİZ — 129 s. · 182 karar · 12 dosya · 0,4 MB · 4 alt başlık
-- [Cilt 6](../md/faiz-c6/00-icindekiler.md) §6. TİCARET HUKUKUNDA FAİZ — 767 s. · 1.129 karar · 67 dosya · 2,6 MB · 7 alt başlık
-- [Cilt 7](../md/faiz-c7/00-icindekiler.md) §7. İŞ HUKUKU VE SOSYAL GÜVENLİK HUKUKUNDA FAİZ — 740 s. · 1.281 karar · 56 dosya · 2,2 MB · 6 alt başlık
-- [Cilt 8](../md/faiz-c8/00-icindekiler.md) §8. AİLE HUKUKUNDA FAİZ — 246 s. · 528 karar · 20 dosya · 0,8 MB · 3 alt başlık
-- [Cilt 9](../md/faiz-c9/00-icindekiler.md) §9. MİRAS HUKUKUNDA FAİZ — 83 s. · 126 karar · 7 dosya · 0,3 MB · 1 alt başlık
-- [Cilt 10](../md/faiz-c10/00-icindekiler.md) §10. TAŞINMAZ HUKUKUNDAN KAYNAKLANAN FAİZLER — 229 s. · 413 karar · 18 dosya · 0,7 MB · 2 alt başlık
-- [Cilt 11](../md/faiz-c11/00-icindekiler.md) §11. KAMU HUKUKUNDA FAİZ — 774 s. · 1.537 karar · 62 dosya · 2,5 MB · 5 alt başlık
-- [Cilt 12](../md/faiz-c12/00-icindekiler.md) §12. İCRA VE İFLAS HUKUKUNDA FAİZ — 767 s. · 1.617 karar · 63 dosya · 2,5 MB · 4 alt başlık
-- [Cilt 13](../md/faiz-c13/00-icindekiler.md) §13. USUL HUKUKUNDA FAİZ — 772 s. · 1.235 karar · 61 dosya · 2,5 MB · 3 alt başlık
-- [Cilt 14](../md/faiz-c14/00-icindekiler.md) §14. MİLLETLERARASI HUKUK VE TAHKİMDE FAİZ — 268 s. · 374 karar · 51 dosya · 0,9 MB · 4 alt başlık
+- [Cilt 1](../md/faiz-c1/00-icindekiler.md) §1. FAİZ TÜRLERİ: KANUNİ FAİZLER VE AKDİ FAİZ — 3.072 karar
+- [Cilt 2](../md/faiz-c2/00-icindekiler.md) §2. FAİZ TÜRLERİ: BİLEŞİK FAİZ, YABANCI PARA, KAMU ALACAKLARI, KREDİ KARTI VE DEĞİŞKEN FAİZ — 2.096 karar
+- [Cilt 3](../md/faiz-c3/00-icindekiler.md) §3. FAİZE İLİŞKİN GENEL HÜKÜMLER — 2.099 karar
+- [Cilt 4](../md/faiz-c4/00-icindekiler.md) §4. BORÇLAR HUKUKUNDA FAİZ — 1.239 karar
+- [Cilt 5](../md/faiz-c5/00-icindekiler.md) §5. TÜKETİCİ HUKUKUNDA FAİZ — 182 karar
+- [Cilt 6](../md/faiz-c6/00-icindekiler.md) §6. TİCARET HUKUKUNDA FAİZ — 1.129 karar
+- [Cilt 7](../md/faiz-c7/00-icindekiler.md) §7. İŞ HUKUKU VE SOSYAL GÜVENLİK HUKUKUNDA FAİZ — 1.281 karar
+- [Cilt 8](../md/faiz-c8/00-icindekiler.md) §8. AİLE HUKUKUNDA FAİZ — 528 karar
+- [Cilt 9](../md/faiz-c9/00-icindekiler.md) §9. MİRAS HUKUKUNDA FAİZ — 126 karar
+- [Cilt 10](../md/faiz-c10/00-icindekiler.md) §10. TAŞINMAZ HUKUKUNDAN KAYNAKLANAN FAİZLER — 413 karar
+- [Cilt 11](../md/faiz-c11/00-icindekiler.md) §11. KAMU HUKUKUNDA FAİZ — 1.537 karar
+- [Cilt 12](../md/faiz-c12/00-icindekiler.md) §12. İCRA VE İFLAS HUKUKUNDA FAİZ — 1.617 karar
+- [Cilt 13](../md/faiz-c13/00-icindekiler.md) §13. USUL HUKUKUNDA FAİZ — 1.235 karar
+- [Cilt 14](../md/faiz-c14/00-icindekiler.md) §14. MİLLETLERARASI HUKUK VE TAHKİMDE FAİZ — 374 karar
 
 ### İhtar (5 cilt)
-- [Cilt I](../md/ihtar-c1/00-icindekiler.md) §1. İHTARIN HUKUKİ NİTELİĞİ, ŞEKLİ VE TEBLİĞİ — 576 s. · 967 karar · 50 dosya · 2,0 MB · 6 alt başlık
-- [Cilt II](../md/ihtar-c2/00-icindekiler.md) §2. İHTAR VE TEMERRÜT — 740 s. · 1.200 karar · 63 dosya · 2,5 MB · 10 alt başlık
-- [Cilt III](../md/ihtar-c3/00-icindekiler.md) §3. İHTARA YANIT VERMEMENİN SONUÇLARI; §4. KİRA HUKUKUNDA İHTAR; §5. İŞ HUKUKUNDA İHTAR — 417 s. · 664 karar · 38 dosya · 1,4 MB · 11 alt başlık
-- [Cilt IV](../md/ihtar-c4/00-icindekiler.md) §6. ÖTEKİ ÖZEL İHTAR VE İHBARLAR — 1.107 s. · 1.681 karar · 97 dosya · 3,9 MB · 5 alt başlık
-- [Cilt V](../md/ihtar-c5/00-icindekiler.md) §7. ARABULUCULUK VE İHTAR; §8. USUL — 455 s. · 679 karar · 40 dosya · 1,6 MB · 5 alt başlık
+- [Cilt I](../md/ihtar-c1/00-icindekiler.md) §1. İHTARIN HUKUKİ NİTELİĞİ, ŞEKLİ VE TEBLİĞİ — 967 karar
+- [Cilt II](../md/ihtar-c2/00-icindekiler.md) §2. İHTAR VE TEMERRÜT — 1.200 karar
+- [Cilt III](../md/ihtar-c3/00-icindekiler.md) §3. İHTARA YANIT VERMEMENİN SONUÇLARI; §4. KİRA HUKUKUNDA İHTAR; §5. İŞ HUKUKUNDA İHTAR — 664 karar
+- [Cilt IV](../md/ihtar-c4/00-icindekiler.md) §6. ÖTEKİ ÖZEL İHTAR VE İHBARLAR — 1.681 karar
+- [Cilt V](../md/ihtar-c5/00-icindekiler.md) §7. ARABULUCULUK VE İHTAR; §8. USUL — 679 karar
 
 ## Taşınmaz ve eşya hukuku
 
@@ -327,11 +327,11 @@ Metinler derleyenin seçtiği alıntılardır, kararın tamamı değildir; küny
 - 10 §10. CEZA HUKUKU BOYUTU — 958 karar
 
 ### İmar İhya (5 cilt)
-- [Cilt I](../md/imar-ihya-c1/00-icindekiler.md) §1. İMAR-İHYANIN TANIMI VE YASAL DAYANAĞI; §2. İMAR-İHYA YOLUYLA KAZANMANIN KOŞULLARI — 335 s. · 450 karar · 29 dosya · 1,1 MB · 6 alt başlık
-- [Cilt II](../md/imar-ihya-c2/00-icindekiler.md) §3. İMAR-İHYA YOLUYLA KAZANILAMAYAN VEYA ÖZEL REJİME TABİ YERLER — 934 s. · 1.244 karar · 84 dosya · 3,3 MB · 7 alt başlık
-- [Cilt III](../md/imar-ihya-c3/00-icindekiler.md) §4. İSPAT VE KEŞİF; §5. İHYA EDİLEN YERİN DEVRİ VE MİRAS; §6. USULE İLİŞKİN MESELELER — 1.047 s. · 1.241 karar · 99 dosya · 3,8 MB · 11 alt başlık
-- [Cilt IV](../md/imar-ihya-c4/00-icindekiler.md) §7. DAVANIN KAYBEDİLME NEDENLERİ; §8. DAVANIN KAZANILMA NEDENLERİ — 323 s. · 578 karar · 34 dosya · 1,0 MB · 16 alt başlık
-- [Cilt V](../md/imar-ihya-c5/00-icindekiler.md) §9. DAVA AÇMADAN ÖNCE DİKKAT EDİLECEK HUSUSLAR; §10. DAVA DİLEKÇESİNİN HAZIRLANMASI — 2.041 s. · 3.008 karar · 185 dosya · 7,3 MB · 12 alt başlık
+- [Cilt I](../md/imar-ihya-c1/00-icindekiler.md) §1. İMAR-İHYANIN TANIMI VE YASAL DAYANAĞI; §2. İMAR-İHYA YOLUYLA KAZANMANIN KOŞULLARI — 450 karar
+- [Cilt II](../md/imar-ihya-c2/00-icindekiler.md) §3. İMAR-İHYA YOLUYLA KAZANILAMAYAN VEYA ÖZEL REJİME TABİ YERLER — 1.244 karar
+- [Cilt III](../md/imar-ihya-c3/00-icindekiler.md) §4. İSPAT VE KEŞİF; §5. İHYA EDİLEN YERİN DEVRİ VE MİRAS; §6. USULE İLİŞKİN MESELELER — 1.241 karar
+- [Cilt IV](../md/imar-ihya-c4/00-icindekiler.md) §7. DAVANIN KAYBEDİLME NEDENLERİ; §8. DAVANIN KAZANILMA NEDENLERİ — 578 karar
+- [Cilt V](../md/imar-ihya-c5/00-icindekiler.md) §9. DAVA AÇMADAN ÖNCE DİKKAT EDİLECEK HUSUSLAR; §10. DAVA DİLEKÇESİNİN HAZIRLANMASI — 3.008 karar
 
 ## Aile ve miras hukuku
 
@@ -496,6 +496,40 @@ Metinler derleyenin seçtiği alıntılardır, kararın tamamı değildir; küny
 - 06 §6. YARGILAMA USULÜ — 17 karar
 - 07 §7. ANAYASA MAHKEMESİ KARARLARI — 7 karar
 
+### Trafik Kazaları (32 cilt)
+- [Cilt I](../md/trafik-c1/00-icindekiler.md) §1. SORUMLULUK ESASLARI — 644 karar
+- [Cilt II](../md/trafik-c2/00-icindekiler.md) §1. SORUMLULUK ESASLARI (devam) — 607 karar
+- [Cilt III](../md/trafik-c3/00-icindekiler.md) §1. SORUMLULUK ESASLARI (devam) — 486 karar
+- [Cilt IV](../md/trafik-c4/00-icindekiler.md) §1. SORUMLULUK ESASLARI (devam) — 521 karar
+- [Cilt V](../md/trafik-c5/00-icindekiler.md) §1. SORUMLULUK ESASLARI (devam) — 492 karar
+- [Cilt VI](../md/trafik-c6/00-icindekiler.md) §1. SORUMLULUK ESASLARI (devam); §2. TEK TARAFLI KAZALAR VE YOLDAN KAYNAKLANAN KAZALAR — 517 karar
+- [Cilt VII](../md/trafik-c7/00-icindekiler.md) §2. TEK TARAFLI KAZALAR VE YOLDAN KAYNAKLANAN KAZALAR (devam); §3. ARAÇ HASARINDAN DOĞAN ZARARLAR — 593 karar
+- [Cilt VIII](../md/trafik-c8/00-icindekiler.md) §3. ARAÇ HASARINDAN DOĞAN ZARARLAR (devam) — 550 karar
+- [Cilt IX](../md/trafik-c9/00-icindekiler.md) §3. ARAÇ HASARINDAN DOĞAN ZARARLAR (devam); §4. ARAÇ DEĞER KAYBI — 642 karar
+- [Cilt X](../md/trafik-c10/00-icindekiler.md) §4. ARAÇ DEĞER KAYBI (devam); §5. İKAME ARAÇ, ARAÇ MAHRUMİYETİ VE KAZANÇ KAYBI — 593 karar
+- [Cilt XI](../md/trafik-c11/00-icindekiler.md) §5. İKAME ARAÇ, ARAÇ MAHRUMİYETİ VE KAZANÇ KAYBI (devam); §6. ÖLÜM VE BEDENSEL ZARARLAR — 577 karar
+- [Cilt XII](../md/trafik-c12/00-icindekiler.md) §6. ÖLÜM VE BEDENSEL ZARARLAR (devam) — 459 karar
+- [Cilt XIII](../md/trafik-c13/00-icindekiler.md) §6. ÖLÜM VE BEDENSEL ZARARLAR (devam) — 502 karar
+- [Cilt XIV](../md/trafik-c14/00-icindekiler.md) §6. ÖLÜM VE BEDENSEL ZARARLAR (devam) — 484 karar
+- [Cilt XV](../md/trafik-c15/00-icindekiler.md) §6. ÖLÜM VE BEDENSEL ZARARLAR (devam) — 535 karar
+- [Cilt XVI](../md/trafik-c16/00-icindekiler.md) §6. ÖLÜM VE BEDENSEL ZARARLAR (devam) — 532 karar
+- [Cilt XVII](../md/trafik-c17/00-icindekiler.md) §6. ÖLÜM VE BEDENSEL ZARARLAR (devam) — 487 karar
+- [Cilt XVIII](../md/trafik-c18/00-icindekiler.md) §6. ÖLÜM VE BEDENSEL ZARARLAR (devam); §7. ZORUNLU MALİ SORUMLULUK SİGORTASI VE DİĞER SİGORTALAR — 573 karar
+- [Cilt XIX](../md/trafik-c19/00-icindekiler.md) §7. ZORUNLU MALİ SORUMLULUK SİGORTASI VE DİĞER SİGORTALAR (devam) — 659 karar
+- [Cilt XX](../md/trafik-c20/00-icindekiler.md) §7. ZORUNLU MALİ SORUMLULUK SİGORTASI VE DİĞER SİGORTALAR (devam) — 615 karar
+- [Cilt XXI](../md/trafik-c21/00-icindekiler.md) §7. ZORUNLU MALİ SORUMLULUK SİGORTASI VE DİĞER SİGORTALAR (devam) — 532 karar
+- [Cilt XXII](../md/trafik-c22/00-icindekiler.md) §7. ZORUNLU MALİ SORUMLULUK SİGORTASI VE DİĞER SİGORTALAR (devam) — 546 karar
+- [Cilt XXIII](../md/trafik-c23/00-icindekiler.md) §7. ZORUNLU MALİ SORUMLULUK SİGORTASI VE DİĞER SİGORTALAR (devam) — 543 karar
+- [Cilt XXIV](../md/trafik-c24/00-icindekiler.md) §7. ZORUNLU MALİ SORUMLULUK SİGORTASI VE DİĞER SİGORTALAR (devam) — 616 karar
+- [Cilt XXV](../md/trafik-c25/00-icindekiler.md) §7. ZORUNLU MALİ SORUMLULUK SİGORTASI VE DİĞER SİGORTALAR (devam) — 577 karar
+- [Cilt XXVI](../md/trafik-c26/00-icindekiler.md) §7. ZORUNLU MALİ SORUMLULUK SİGORTASI VE DİĞER SİGORTALAR (devam) — 610 karar
+- [Cilt XXVII](../md/trafik-c27/00-icindekiler.md) §7. ZORUNLU MALİ SORUMLULUK SİGORTASI VE DİĞER SİGORTALAR (devam); §8. YARGILAMA USULÜ — 592 karar
+- [Cilt XXVIII](../md/trafik-c28/00-icindekiler.md) §8. YARGILAMA USULÜ (devam) — 589 karar
+- [Cilt XXIX](../md/trafik-c29/00-icindekiler.md) §8. YARGILAMA USULÜ (devam); §9. ANAYASA MAHKEMESİ KARARLARI — 384 karar
+- [Cilt XXX](../md/trafik-c30/00-icindekiler.md) §10. DAVALARIN KAYBEDİLME SEBEPLERİ — 553 karar
+- [Cilt XXXI](../md/trafik-c31/00-icindekiler.md) §10. DAVALARIN KAYBEDİLME SEBEPLERİ (devam) — 546 karar
+- [Cilt XXXII](../md/trafik-c32/00-icindekiler.md) §10. DAVALARIN KAYBEDİLME SEBEPLERİ (devam) — 512 karar
+
 ## İş hukuku
 
 ### İş Hukukuna İlişkin Emsal Kararlar — [md/is-hukuku/](../md/is-hukuku/00-icindekiler.md)
@@ -560,14 +594,14 @@ Metinler derleyenin seçtiği alıntılardır, kararın tamamı değildir; küny
 ## Arabuluculuk ve tahkim
 
 ### Dava Şartı Arabuluculuk (8 cilt)
-- [Cilt 1](../md/arabuluculuk-c1/00-icindekiler.md) DAVA ŞARTI ARABULUCULUĞA İLİŞKİN GENEL KARARLAR — 58 s. · 120 karar · 13 dosya · 0,2 MB · 12 alt başlık
-- [Cilt 2](../md/arabuluculuk-c2/00-icindekiler.md) İŞ UYUŞMAZLIKLARINDA DAVA ŞARTI ARABULUCULUK — 674 s. · 2.382 karar · 68 dosya · 2,4 MB · 16 alt başlık
-- [Cilt 3](../md/arabuluculuk-c3/00-icindekiler.md) TİCARİ DAVALARDA DAVA ŞARTI ARABULUCULUK — 600 s. · 978 karar · 64 dosya · 2,3 MB · 15 alt başlık
-- [Cilt 4](../md/arabuluculuk-c4/00-icindekiler.md) TÜKETİCİ UYUŞMAZLIKLARINDA DAVA ŞARTI ARABULUCULUK — 72 s. · 97 karar · 13 dosya · 0,3 MB · 12 alt başlık
-- [Cilt 5](../md/arabuluculuk-c5/00-icindekiler.md) KİRA İLİŞKİSİNDEN KAYNAKLANAN UYUŞMAZLIKLARDA DAVA ŞARTI ARABULUCULUK — 59 s. · 67 karar · 15 dosya · 0,2 MB · 15 alt başlık
-- [Cilt 6](../md/arabuluculuk-c6/00-icindekiler.md) PAYLAŞTIRMA VE ORTAKLIĞIN GİDERİLMESİ DAVALARINDA DAVA ŞARTI ARABULUCULUK — 12 s. · 8 karar · 6 dosya · <0,1 MB · 6 alt başlık
-- [Cilt 7](../md/arabuluculuk-c7/00-icindekiler.md) KAT MÜLKİYETİ KANUNUNDAN KAYNAKLANAN UYUŞMAZLIKLARDA DAVA ŞARTI ARABULUCULUK — 6 s. · 4 karar · 4 dosya · <0,1 MB · 4 alt başlık
-- [Cilt 8](../md/arabuluculuk-c8/00-icindekiler.md) KOMŞU HAKKINDAN KAYNAKLANAN UYUŞMAZLIKLARDA DAVA ŞARTI ARABULUCULUK — 6 s. · 7 karar · 3 dosya · <0,1 MB · 3 alt başlık
+- [Cilt 1](../md/arabuluculuk-c1/00-icindekiler.md) DAVA ŞARTI ARABULUCULUĞA İLİŞKİN GENEL KARARLAR — 120 karar
+- [Cilt 2](../md/arabuluculuk-c2/00-icindekiler.md) İŞ UYUŞMAZLIKLARINDA DAVA ŞARTI ARABULUCULUK — 2.382 karar
+- [Cilt 3](../md/arabuluculuk-c3/00-icindekiler.md) TİCARİ DAVALARDA DAVA ŞARTI ARABULUCULUK — 978 karar
+- [Cilt 4](../md/arabuluculuk-c4/00-icindekiler.md) TÜKETİCİ UYUŞMAZLIKLARINDA DAVA ŞARTI ARABULUCULUK — 97 karar
+- [Cilt 5](../md/arabuluculuk-c5/00-icindekiler.md) KİRA İLİŞKİSİNDEN KAYNAKLANAN UYUŞMAZLIKLARDA DAVA ŞARTI ARABULUCULUK — 67 karar
+- [Cilt 6](../md/arabuluculuk-c6/00-icindekiler.md) PAYLAŞTIRMA VE ORTAKLIĞIN GİDERİLMESİ DAVALARINDA DAVA ŞARTI ARABULUCULUK — 8 karar
+- [Cilt 7](../md/arabuluculuk-c7/00-icindekiler.md) KAT MÜLKİYETİ KANUNUNDAN KAYNAKLANAN UYUŞMAZLIKLARDA DAVA ŞARTI ARABULUCULUK — 4 karar
+- [Cilt 8](../md/arabuluculuk-c8/00-icindekiler.md) KOMŞU HAKKINDAN KAYNAKLANAN UYUŞMAZLIKLARDA DAVA ŞARTI ARABULUCULUK — 7 karar
 
 ### İhtiyari Arabuluculuğa İlişkin Emsal Kararlar — [md/ihtiyari-arabuluculuk/](../md/ihtiyari-arabuluculuk/00-icindekiler.md)
 796 s. · 978 karar · 89 dosya · 2,7 MB · sürüm: –

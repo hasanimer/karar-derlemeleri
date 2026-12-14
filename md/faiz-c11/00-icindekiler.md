@@ -9,7 +9,7 @@ karar_sayisi: 1537
 dosya_sayisi: 62
 kaynak_pdf: "https://drive.google.com/file/d/1OuMJx7PyckkBWLvcnip2VfS1wcTiiCvO/view"
 paylasim: "https://x.com/hakandimdik/status/2129139910045020279"
-surum_tarihi: "2026-12-10"
+surum_tarihi: "2026-12-14"
 dogrulama: "tam eşleşme"
 durum: "guncel"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."

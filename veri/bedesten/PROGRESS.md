@@ -4,42 +4,42 @@ Makine okunur hâli: `ilerleme.json`. **Bağlantılı (mrfg_id)**: künyenin mah
 
 | | sayı |
 |---|---:|
-| Toplam künye | 233,108 |
-| İşlenen | 233,108 (%100.0) |
-| Bağlantılı (mrfg_id) | 208,303 |
-| Bedesten'de kontrol edilen (örnek) | 6,853 (tutar 6853) |
-| Olası (bağlantı yok) | 7,167 |
-| Eşleşmeyen | 15,911 |
-| Birden çok aday | 180 |
+| Toplam künye | 250,776 |
+| İşlenen | 250,776 (%100.0) |
+| Bağlantılı (mrfg_id) | 222,862 |
+| Bedesten'de kontrol edilen (örnek) | 6,893 (tutar 6893) |
+| Olası (bağlantı yok) | 8,733 |
+| Eşleşmeyen | 17,394 |
+| Birden çok aday | 182 |
 | Hatalı/eksik künye | 60 |
-| Kapsam dışı (AYM, yabancı, Uyuşmazlık, ilk derece) | 1,487 |
+| Kapsam dışı (AYM, yabancı, Uyuşmazlık, ilk derece) | 1,545 |
 
 ## Nedenler
 
 | neden | sayı |
 |---|---:|
-| 2_aday | 180 |
+| 2_aday | 182 |
 | alinti_kismen_uyuyor | 7 |
 | alinti_yok | 1,171 |
-| esas_veya_tarih_uyusmuyor | 1,441 |
+| esas_veya_tarih_uyusmuyor | 1,450 |
 | hatali_kunye | 60 |
-| kapsam_disi | 1,487 |
+| kapsam_disi | 1,545 |
 | kisa_alinti | 17 |
-| metin_numarasi_farkli | 310 |
-| metinde_karar_no_yok | 5,662 |
-| veri_setinde_anahtar_yok | 14,470 |
+| metin_numarasi_farkli | 383 |
+| metinde_karar_no_yok | 7,155 |
+| veri_setinde_anahtar_yok | 15,944 |
 
 ## Mahkeme türüne göre (bağlantılı / işlenen)
 
 | tür | bağlantılı |
 |---|---:|
-| aym | 0 / 1,166 (%0.0) |
-| bam | 33,796 / 48,197 (%70.1) |
-| danistay | 11,105 / 12,329 (%90.1) |
+| aym | 0 / 1,205 (%0.0) |
+| bam | 43,292 / 60,541 (%71.5) |
+| danistay | 11,113 / 12,339 (%90.1) |
 | ilk-derece | 0 / 4 (%0.0) |
-| uyusmazlik | 0 / 64 (%0.0) |
+| uyusmazlik | 0 / 83 (%0.0) |
 | yabanci | 0 / 253 (%0.0) |
-| yargitay | 163,402 / 171,095 (%95.5) |
+| yargitay | 168,457 / 176,351 (%95.5) |
 
 ## Derlemeye göre (bağlantılı / işlenen)
 
@@ -118,9 +118,41 @@ Makine okunur hâli: `ilerleme.json`. **Bağlantılı (mrfg_id)**: künyenin mah
 | tasinir-satis | 2,739 / 3,260 (%84.0) |
 | temel-ilkeler | 328 / 469 (%69.9) |
 | trafik | 180 / 263 (%68.4) |
+| trafik-c1 | 542 / 644 (%84.2) |
+| trafik-c10 | 436 / 593 (%73.5) |
+| trafik-c11 | 428 / 577 (%74.2) |
+| trafik-c12 | 391 / 459 (%85.2) |
+| trafik-c13 | 420 / 502 (%83.7) |
+| trafik-c14 | 398 / 484 (%82.2) |
+| trafik-c15 | 468 / 535 (%87.5) |
+| trafik-c16 | 441 / 532 (%82.9) |
+| trafik-c17 | 437 / 487 (%89.7) |
+| trafik-c18 | 477 / 573 (%83.2) |
+| trafik-c19 | 568 / 659 (%86.2) |
+| trafik-c2 | 413 / 607 (%68.0) |
+| trafik-c20 | 517 / 615 (%84.1) |
+| trafik-c21 | 427 / 532 (%80.3) |
+| trafik-c22 | 429 / 546 (%78.6) |
+| trafik-c23 | 430 / 543 (%79.2) |
+| trafik-c24 | 530 / 616 (%86.0) |
+| trafik-c25 | 489 / 577 (%84.7) |
+| trafik-c26 | 509 / 610 (%83.4) |
+| trafik-c27 | 507 / 592 (%85.6) |
+| trafik-c28 | 513 / 589 (%87.1) |
+| trafik-c29 | 311 / 384 (%81.0) |
+| trafik-c3 | 399 / 486 (%82.1) |
+| trafik-c30 | 458 / 553 (%82.8) |
+| trafik-c31 | 446 / 546 (%81.7) |
+| trafik-c32 | 434 / 512 (%84.8) |
+| trafik-c4 | 431 / 521 (%82.7) |
+| trafik-c5 | 423 / 492 (%86.0) |
+| trafik-c6 | 447 / 517 (%86.5) |
+| trafik-c7 | 482 / 593 (%81.3) |
+| trafik-c8 | 459 / 550 (%83.5) |
+| trafik-c9 | 499 / 642 (%77.7) |
 | yemin-delili | 3,235 / 3,746 (%86.4) |
 | yukleniciden-satin-alan | 137 / 191 (%71.7) |
 
-Son checkpoint: parti 25 (240001-250000) 2026-12-10T18:56:44  
-Son commit: 243a9a67 Bedesten: batch 24 — 6,809 processed, 5,916 linked (mrfg_id), 20 Bedesten-checked  
-Son push: -
+Son checkpoint: parti 27 (243109-250776) 2026-12-14T14:08:07  
+Son commit: 53b38bad Trafik kazalarına ilişkin 32 ciltlik karar derlemesini ekle  
+Son push: 53b38bad

@@ -8,8 +8,8 @@ konu:
   - "VI. İCRA İNKÂR TAZMİNATI VE ALACAĞIN LİKİT OLMASI ŞARTI"
 bolum: "03-06"
 parca: "64/66"
-sira: "5461-5473"
-karar_sayisi: 13
+sira: "5462-5473"
+karar_sayisi: 12
 onceki: "itiraz.03-06.063.md"
 sonraki: "itiraz.03-06.065.md"
 kaynak_pdf: "https://drive.google.com/file/d/1ybv6rgW5rIIwyYYOJR9ctkwfLp1Ck2jJ/view"
@@ -18,17 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # VI. İCRA İNKÂR TAZMİNATI VE ALACAĞIN LİKİT OLMASI ŞARTI
 
-> Av. Hakan Dimdik, "Takibe İtiraz, İtirazın Kaldırılması ve İtirazın İptaline İlişkin Emsal Kararlar" › §3. İTİRAZIN İPTALİ DAVASI (İİK m. 67) › VI. İCRA İNKÂR TAZMİNATI VE ALACAĞIN LİKİT OLMASI ŞARTI · parça 64/66 · sıra 5461-5473. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
-
-## İstanbul BAM 13. HD 2019/1702 K.
-
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/546878800)
-
-Açıklanan nedenlerle, davacının sevk irsaliyeleri ile bu irsaliyelere göre düzenlenen faturalara göre usulüne uygun defterlerine kayıt ettiği kayıtlarına itibar edilmesi gerektiğini kanaati ile; Bakırköy .... İcra Dairesinin ... E. Sayılı dosyası nedeni ile bu dosyanın 31/03/2016 takip tarihi itibari ile 170.601,00 TL borcunun olduğu düşünülmektedir.Davalının Bakırköy .... İcra Müdürlüğünün .... E. Sayılı dosyasına yaptığı itirazın iptali ile takibin 170.601,00 TL üzerinden aynen devamına ve asıl alacak 170.601,00 TL'nin % 20' si oranında davalının icra inkar tazminatına mahkum edilmesine dair aşağıdaki hüküm kurulmuştur..."gerekçesi ile;1-Açılan davanın KABULÜNE, 2-Davalının Bakırköy .... İcra Müdürlüğünün ... E. sayılı dosyasına yaptığı itirazın iptali ile takibin 170.601,00 TL üzerinden aynen devamına, 3-Asıl alacak 170.601,00 TL' nin %20' si oranında davalının icra inkar tazminatına mahkum edilmesine, karar verilmiş ve karara karşı davalı vekili tarafından istinaf başvurusunda bulunulmuştur.
-
-…
-
-HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun 6100 sayılı HMK'nun 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
+> Av. Hakan Dimdik, "Takibe İtiraz, İtirazın Kaldırılması ve İtirazın İptaline İlişkin Emsal Kararlar" › §3. İTİRAZIN İPTALİ DAVASI (İİK m. 67) › VI. İCRA İNKÂR TAZMİNATI VE ALACAĞIN LİKİT OLMASI ŞARTI · parça 64/66 · sıra 5462-5473. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## İstanbul BAM 13. HD 2019/1658 K.
 
