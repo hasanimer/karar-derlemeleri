@@ -120,7 +120,7 @@ Davalı ... şirketi vekili cevap dilekçesiyle, sorumluluklarının kusur oran�
 
 …
 
-Mahkemece, iddia, savunma ve toplanan kanıtlara göre; davalı Sesam hakkındaki davanın husumet yokluğu nedeni ile reddine,-maddi ve manevi tazminat davasının kısmen kabulü ile:davacı ... için 3.430 YTL, ... için 698 YTL destekten yoksun kalma tazminatının davalılar ... yasal faizi ile müşterek ve müteselsilen tahsiline, bu miktarın ilk 500 YTL si için kaza tarihinden geriye kalan kısmı için de ıslah tarihinden faiz yürütülmesine, (davalı ... şirketi poliçe limiti ile sınırlı olarak), her bir davacı için 1.000 YTL manevi tazminatın kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ... dan tahsiline,karar verilmiş, hüküm davalı ... şirketi vekili tarafından temyiz edilmiştir.
+Mahkemece, iddia, savunma ve toplanan kanıtlara göre; davalı ... hakkındaki davanın husumet yokluğu nedeni ile reddine,-maddi ve manevi tazminat davasının kısmen kabulü ile:davacı ... için 3.430 YTL, ... için 698 YTL destekten yoksun kalma tazminatının davalılar ... yasal faizi ile müşterek ve müteselsilen tahsiline, bu miktarın ilk 500 YTL si için kaza tarihinden geriye kalan kısmı için de ıslah tarihinden faiz yürütülmesine, (davalı ... şirketi poliçe limiti ile sınırlı olarak), her bir davacı için 1.000 YTL manevi tazminatın kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ... dan tahsiline,karar verilmiş, hüküm davalı ... şirketi vekili tarafından temyiz edilmiştir.
 
 …
 

@@ -8,8 +8,8 @@ konu:
   - "VI. İCRA İNKÂR TAZMİNATI VE ALACAĞIN LİKİT OLMASI ŞARTI"
 bolum: "03-06"
 parca: "63/66"
-sira: "5449-5460"
-karar_sayisi: 12
+sira: "5449-5461"
+karar_sayisi: 13
 onceki: "itiraz.03-06.062.md"
 sonraki: "itiraz.03-06.064.md"
 kaynak_pdf: "https://drive.google.com/file/d/1ybv6rgW5rIIwyYYOJR9ctkwfLp1Ck2jJ/view"
@@ -18,7 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # VI. İCRA İNKÂR TAZMİNATI VE ALACAĞIN LİKİT OLMASI ŞARTI
 
-> Av. Hakan Dimdik, "Takibe İtiraz, İtirazın Kaldırılması ve İtirazın İptaline İlişkin Emsal Kararlar" › §3. İTİRAZIN İPTALİ DAVASI (İİK m. 67) › VI. İCRA İNKÂR TAZMİNATI VE ALACAĞIN LİKİT OLMASI ŞARTI · parça 63/66 · sıra 5449-5460. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Takibe İtiraz, İtirazın Kaldırılması ve İtirazın İptaline İlişkin Emsal Kararlar" › §3. İTİRAZIN İPTALİ DAVASI (İİK m. 67) › VI. İCRA İNKÂR TAZMİNATI VE ALACAĞIN LİKİT OLMASI ŞARTI · parça 63/66 · sıra 5449-5461. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## İstanbul BAM 44. HD 2020/231 K.
 
@@ -109,7 +109,7 @@ HÜKÜM: Gerekçesi açıklandığı üzere; A) 1- Davacı vekilinin istinaf tal
 Davanın KABULÜ ile,1-Beykoz İcra Müdürlüğü'nün ... Esas sayılı dosyasına davalı tarafça yapılan itirazın, ASIL ALACAK YÖNÜNDEN İPTALİ ile takibin kaldığı yerden devamına, asıl alacak miktarına takip tarihinden itibaren ticari avans faizi uygulanmasına, 2-İcra inkar tazminatı talebinin kabulü ile asıl alacak miktarının %20 si oranında belirlenen tazminatın davalıdan tahsili ile davacıya ödenmesine," karar verilmiş, karara karşı davalı ... şirketi vekili tarafından istinaf yoluna başvurulmuştur. Davalı ... şirketi vekilinin istinaf sebepleri; temlik sözleşmesinin geçerli olmadığı, alacağın kaynağının sözleşmede belirtilmediği, alacağın belirli olmadığı, alacağın likit olmaması nedeniyle icra inkar tazminatına hükmedilemeyeceği, alacağın devreden tarafından kötü niyetli olarak devredildiği, davacı ile dava dışı ... iyi niyetli olmadıkları ve birlikte hareket ettikleri, paranın bu şahıslar tarafından bankadan birlikte tahsil edildiği, buna ilişkin kamera kayıtlarının dosya arasına alınmadan karar verilmesinin hatalı olduğu hususlarına ilişkindir. Dairemizin 09/05/2019 tarih ve 2017/1796 E., 2019/884 K. Sayılı kararı ile;
 Dosya kapsamında istinaf incelemesi yapılabilmesi için alacağı temlik eden .... tarafından İstanbul Anadolu 2. Asliye Ticaret Mahkemesi'nin 2014/1712 E. sayılı dosyası ile açılan dava dosyası ile aynı kazadan kaynaklanan tazminat alacağının temlik edildiği .... tarafından İstanbul Anadolu 9. Asliye Ticaret Mahkemesi'nin 2015/387 E. Sayılı dosyası ile açılan dava dosyasının, istinaf incelemesine konu eldeki dava dosyası arasına alınması amacıyla dosyanın Mahkemesine geri çevrilmesine karar verilmiş, ilgili dava dosyalarının birer örneği dosya arasına alınarak dosyada Dairemize gönderilmiştir. Dava, temlik sözleşmesi ile alacağı devralan davacı tarafından başlatılan icra takibine davalı ... şirketince yapılan itirazın iptali talebine ilişkin bulunmaktadır. İstinaf edenin sıfatına, istinafın kapsam ve nedenine, dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde bir usulsüzlük bulunmamasına, icra takibine dayanak yapılan Bandırma ... Noterliği'nin 02/12/2014 tarih ve ... yevmiye numaralı alacağın devri sözleşmesi ile dava dışı ... tarafından ... A.
 Ş.'de bulunun 30.000,00-TL'lik alacağın ...'ya devredilmesine, alacağın devrine ilişkin belgenin 09/12/2014 tarihinde davalı ... şirketine tebliğ edilmesine, İstanbul Anadolu 2. Asliye Ticaret Mahkemesi'nin 2014/1712 Esas sayılı dosyası ile ... tarafından, davalı ... A. Ş. aleyhine 29/12/2014 tarihinde eşi ...'nun 01/06/2009 tarihinde meydana gelen trafik kazasında vefatı nedeniyle doğan destek zararının tazmini için dava açılması sonrasında davalı ... A. Ş. tarafından 04/02/2015 tarihinde ...'ya toplam 155.100,00-TL ödeme yapıldığının anlaşılmasına, yapılan ödeme sonrasında Mahkemenin 11/02/2015 tarihli 2014/1712 Esas ve 2015/121 Karar sayılı ilamı ile davanın feragat nedeniyle reddine karar verildiğinin anlaşılmasına, TBK 183, 186. maddeleri kapsamında yapılan değerlendirmeye göre, doğmuş veya doğacak bir alacağın temlikinin mümkün bulunmasına, alacak temlik edildikten sonra alacaklı ... tarafından borçlu ... A. Ş. aleyhine açılan İstanbul Anadolu 2. Asliye Ticaret Mahkemesi'nin 2014/1712 Esas sayılı dosyası kapsamında davalı ... A.
-Ş. tarafından ...'nun, sigorta şirketinden alacak hakkı bulunduğu kabul edilerek ödeme yapılmış olması dikkate alındığında alacaklı Kübra korucu'nun davalı ... şirketinden temlik tarihi itibariyle, doğacak bir alacağının bulunduğunun sabit olmasına, alacağın eldeki dosyanın davacısı ...'ya devredildiğine ilişkin belgenin davalı ... şirketine 09/12/2014 tarihinde tebliğ edilmesine rağmen sigorta şirketince bu tarihten daha sonra alacağın, alacağı temlik edene ödenmesi nedeniyle, sigorta şirketinin alacağı devralan davacıya karşı sorumluluğunun devam etmesine, davacının temlik alan alacaklı sıfatıyla davalıdan alacağını talep hakkı bulunmasına göre, Mahkemece yazılı gerekçe ile davanın kabulüne karar verilmesinde usul ve yasaya aykırılık bulunmamakta olup, davalı vekilinin istinaf talebinin HMK 353/1-b/1 maddesi gereğince esastan reddine karar verilmesi gerekmiştir.
+Ş. tarafından ...'nun, sigorta şirketinden alacak hakkı bulunduğu kabul edilerek ödeme yapılmış olması dikkate alındığında alacaklı ...'nun davalı ... şirketinden temlik tarihi itibariyle, doğacak bir alacağının bulunduğunun sabit olmasına, alacağın eldeki dosyanın davacısı ...'ya devredildiğine ilişkin belgenin davalı ... şirketine 09/12/2014 tarihinde tebliğ edilmesine rağmen sigorta şirketince bu tarihten daha sonra alacağın, alacağı temlik edene ödenmesi nedeniyle, sigorta şirketinin alacağı devralan davacıya karşı sorumluluğunun devam etmesine, davacının temlik alan alacaklı sıfatıyla davalıdan alacağını talep hakkı bulunmasına göre, Mahkemece yazılı gerekçe ile davanın kabulüne karar verilmesinde usul ve yasaya aykırılık bulunmamakta olup, davalı vekilinin istinaf talebinin HMK 353/1-b/1 maddesi gereğince esastan reddine karar verilmesi gerekmiştir.
 
 HÜKÜM: Gerekçe uyarınca;1-Usûl ve yasaya uygun İstanbul Anadolu 2. Asliye Ticaret Mahkemesi'nin 19/07/2017 tarih ve 2015/723 E., 2017/717 K. sayılı kararına karşı davalı vekili tarafından yapılan istinaf talebinin HMK 353/1-b/1 maddesi gereğince ESASTAN REDDİNE …
 
@@ -152,3 +152,13 @@ Sadece her iki takipte mükerrer tahsilata yer verilmemelidir. Mahkeme de hükm�
 Dava dosyası içerisindeki bilgi ve belgelere, istinaf sebeplerine göre, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmadığından mahkeme kararı usul ve yasaya uygun olmakla davalı vekilinin istinaf başvurusunun esastan reddine karar verilmesi gerektiği kanaatine varılarak aşağıdaki hüküm kurulmuştur.
 
 HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun 6100 Sayılı HMK'nun 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
+
+## İstanbul BAM 13. HD 2019/1702 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/546878800)
+
+Açıklanan nedenlerle, davacının sevk irsaliyeleri ile bu irsaliyelere göre düzenlenen faturalara göre usulüne uygun defterlerine kayıt ettiği kayıtlarına itibar edilmesi gerektiğini kanaati ile; Bakırköy .... İcra Dairesinin ... E. Sayılı dosyası nedeni ile bu dosyanın 31/03/2016 takip tarihi itibari ile 170.601,00 TL borcunun olduğu düşünülmektedir.Davalının Bakırköy .... İcra Müdürlüğünün .... E. Sayılı dosyasına yaptığı itirazın iptali ile takibin 170.601,00 TL üzerinden aynen devamına ve asıl alacak 170.601,00 TL'nin % 20' si oranında davalının icra inkar tazminatına mahkum edilmesine dair aşağıdaki hüküm kurulmuştur..."gerekçesi ile;1-Açılan davanın KABULÜNE, 2-Davalının Bakırköy .... İcra Müdürlüğünün ... E. sayılı dosyasına yaptığı itirazın iptali ile takibin 170.601,00 TL üzerinden aynen devamına, 3-Asıl alacak 170.601,00 TL' nin %20' si oranında davalının icra inkar tazminatına mahkum edilmesine, karar verilmiş ve karara karşı davalı vekili tarafından istinaf başvurusunda bulunulmuştur.
+
+…
+
+HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun 6100 sayılı HMK'nun 353/1-b1 maddesi gereğince ESASTAN REDDİNE …

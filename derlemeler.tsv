@@ -59,18 +59,50 @@ tasarrufun-iptali	Tasarrufun_Iptali_Emsal_Kararlar	Tasarrufun İptali Davasına 
 kambiyo	Kambiyo_Emsal_Kararlar	Kambiyo Senetlerine İlişkin Emsal Kararlar	Kambiyo Senetleri	İcra ve iflas hukuku		guncel			58	0
 malpraktis	Malpraktis_Davalari_Emsal_Kararlar	Malpraktis Davalarına İlişkin Emsal Kararlar	Malpraktis Davaları	Tazminat ve sorumluluk		guncel			59	0
 trafik	Trafik_Kazalari_Emsal_Kararlar	Trafik Kazalarından Doğan Tazminat Davalarına İlişkin Emsal Kararlar	Trafik Kazaları	Tazminat ve sorumluluk		guncel			60	0
-is-hukuku	Is_Hukuku_Emsal_Kararlar	İş Hukukuna İlişkin Emsal Kararlar	İş Hukuku	İş hukuku		guncel			61	0
-ispat	Ispat_Emsal_Kararlar	Medenî Usul Hukukunda İspata İlişkin Emsal Kararlar	İspat Hukuku	Usul hukuku		guncel			62	0
-yemin-delili	Yemin_Delili_Emsal_Kararlar	Yemin Deliline İlişkin Emsal Kararlar	Yemin Delili	Usul hukuku		guncel			63	0
-isticvap	Isticvap_Emsal_Kararlar	İsticvaba İlişkin Emsal Kararlar	İsticvap	Usul hukuku		guncel			64	0
-tanima-tenfiz	Tanima_Tenfiz_Emsal_Kararlar	Tanıma ve Tenfize İlişkin Emsal Kararlar	Tanıma ve Tenfiz	Usul hukuku		guncel			65	0
-arabuluculuk-c1	Dava_Sarti_Arabuluculuk_Emsal_Kararlar_Cilt_1	Dava Şartı Arabuluculuğa İlişkin Emsal Kararlar — Cilt 1	Dava Şartı Arabuluculuk Cilt 1	Arabuluculuk ve tahkim	Cilt 1	guncel		arabuluculuk	66	0
-arabuluculuk-c2	Dava_Sarti_Arabuluculuk_Emsal_Kararlar_Cilt_2	Dava Şartı Arabuluculuğa İlişkin Emsal Kararlar — Cilt 2	Dava Şartı Arabuluculuk Cilt 2	Arabuluculuk ve tahkim	Cilt 2	guncel		arabuluculuk	67	0
-arabuluculuk-c3	Dava_Sarti_Arabuluculuk_Emsal_Kararlar_Cilt_3	Dava Şartı Arabuluculuğa İlişkin Emsal Kararlar — Cilt 3	Dava Şartı Arabuluculuk Cilt 3	Arabuluculuk ve tahkim	Cilt 3	guncel		arabuluculuk	68	0
-arabuluculuk-c4	Dava_Sarti_Arabuluculuk_Emsal_Kararlar_Cilt_4	Dava Şartı Arabuluculuğa İlişkin Emsal Kararlar — Cilt 4	Dava Şartı Arabuluculuk Cilt 4	Arabuluculuk ve tahkim	Cilt 4	guncel		arabuluculuk	69	0
-arabuluculuk-c5	Dava_Sarti_Arabuluculuk_Emsal_Kararlar_Cilt_5	Dava Şartı Arabuluculuğa İlişkin Emsal Kararlar — Cilt 5	Dava Şartı Arabuluculuk Cilt 5	Arabuluculuk ve tahkim	Cilt 5	guncel		arabuluculuk	70	0
-arabuluculuk-c6	Dava_Sarti_Arabuluculuk_Emsal_Kararlar_Cilt_6	Dava Şartı Arabuluculuğa İlişkin Emsal Kararlar — Cilt 6	Dava Şartı Arabuluculuk Cilt 6	Arabuluculuk ve tahkim	Cilt 6	guncel		arabuluculuk	71	0
-arabuluculuk-c7	Dava_Sarti_Arabuluculuk_Emsal_Kararlar_Cilt_7	Dava Şartı Arabuluculuğa İlişkin Emsal Kararlar — Cilt 7	Dava Şartı Arabuluculuk Cilt 7	Arabuluculuk ve tahkim	Cilt 7	guncel		arabuluculuk	72	0
-arabuluculuk-c8	Dava_Sarti_Arabuluculuk_Emsal_Kararlar_Cilt_8	Dava Şartı Arabuluculuğa İlişkin Emsal Kararlar — Cilt 8	Dava Şartı Arabuluculuk Cilt 8	Arabuluculuk ve tahkim	Cilt 8	guncel		arabuluculuk	73	0
-ihtiyari-arabuluculuk	Ihtiyari_Arabuluculuk_Emsal_Kararlar	İhtiyari Arabuluculuğa İlişkin Emsal Kararlar	İhtiyari Arabuluculuk	Arabuluculuk ve tahkim		guncel			74	0
-tahkim	Tahkim_Emsal_Kararlar_V3	Tahkime İlişkin Emsal Kararlar	Tahkim V3	Arabuluculuk ve tahkim	V3	guncel			75	1
+trafik-c1	Trafik_Kazalari_Emsal_Kararlar_Cilt_01	Trafik Kazalarına İlişkin Emsal Kararlar — Cilt I	Trafik Kazaları Cilt I	Tazminat ve sorumluluk	Cilt I	guncel		trafik	61	0
+trafik-c2	Trafik_Kazalari_Emsal_Kararlar_Cilt_02	Trafik Kazalarına İlişkin Emsal Kararlar — Cilt II	Trafik Kazaları Cilt II	Tazminat ve sorumluluk	Cilt II	guncel		trafik	62	0
+trafik-c3	Trafik_Kazalari_Emsal_Kararlar_Cilt_03	Trafik Kazalarına İlişkin Emsal Kararlar — Cilt III	Trafik Kazaları Cilt III	Tazminat ve sorumluluk	Cilt III	guncel		trafik	63	0
+trafik-c4	Trafik_Kazalari_Emsal_Kararlar_Cilt_04	Trafik Kazalarına İlişkin Emsal Kararlar — Cilt IV	Trafik Kazaları Cilt IV	Tazminat ve sorumluluk	Cilt IV	guncel		trafik	64	0
+trafik-c5	Trafik_Kazalari_Emsal_Kararlar_Cilt_05	Trafik Kazalarına İlişkin Emsal Kararlar — Cilt V	Trafik Kazaları Cilt V	Tazminat ve sorumluluk	Cilt V	guncel		trafik	65	0
+trafik-c6	Trafik_Kazalari_Emsal_Kararlar_Cilt_06	Trafik Kazalarına İlişkin Emsal Kararlar — Cilt VI	Trafik Kazaları Cilt VI	Tazminat ve sorumluluk	Cilt VI	guncel		trafik	66	0
+trafik-c7	Trafik_Kazalari_Emsal_Kararlar_Cilt_07	Trafik Kazalarına İlişkin Emsal Kararlar — Cilt VII	Trafik Kazaları Cilt VII	Tazminat ve sorumluluk	Cilt VII	guncel		trafik	67	0
+trafik-c8	Trafik_Kazalari_Emsal_Kararlar_Cilt_08	Trafik Kazalarına İlişkin Emsal Kararlar — Cilt VIII	Trafik Kazaları Cilt VIII	Tazminat ve sorumluluk	Cilt VIII	guncel		trafik	68	0
+trafik-c9	Trafik_Kazalari_Emsal_Kararlar_Cilt_09	Trafik Kazalarına İlişkin Emsal Kararlar — Cilt IX	Trafik Kazaları Cilt IX	Tazminat ve sorumluluk	Cilt IX	guncel		trafik	69	0
+trafik-c10	Trafik_Kazalari_Emsal_Kararlar_Cilt_10	Trafik Kazalarına İlişkin Emsal Kararlar — Cilt X	Trafik Kazaları Cilt X	Tazminat ve sorumluluk	Cilt X	guncel		trafik	70	0
+trafik-c11	Trafik_Kazalari_Emsal_Kararlar_Cilt_11	Trafik Kazalarına İlişkin Emsal Kararlar — Cilt XI	Trafik Kazaları Cilt XI	Tazminat ve sorumluluk	Cilt XI	guncel		trafik	71	0
+trafik-c12	Trafik_Kazalari_Emsal_Kararlar_Cilt_12	Trafik Kazalarına İlişkin Emsal Kararlar — Cilt XII	Trafik Kazaları Cilt XII	Tazminat ve sorumluluk	Cilt XII	guncel		trafik	72	0
+trafik-c13	Trafik_Kazalari_Emsal_Kararlar_Cilt_13	Trafik Kazalarına İlişkin Emsal Kararlar — Cilt XIII	Trafik Kazaları Cilt XIII	Tazminat ve sorumluluk	Cilt XIII	guncel		trafik	73	0
+trafik-c14	Trafik_Kazalari_Emsal_Kararlar_Cilt_14	Trafik Kazalarına İlişkin Emsal Kararlar — Cilt XIV	Trafik Kazaları Cilt XIV	Tazminat ve sorumluluk	Cilt XIV	guncel		trafik	74	0
+trafik-c15	Trafik_Kazalari_Emsal_Kararlar_Cilt_15	Trafik Kazalarına İlişkin Emsal Kararlar — Cilt XV	Trafik Kazaları Cilt XV	Tazminat ve sorumluluk	Cilt XV	guncel		trafik	75	0
+trafik-c16	Trafik_Kazalari_Emsal_Kararlar_Cilt_16	Trafik Kazalarına İlişkin Emsal Kararlar — Cilt XVI	Trafik Kazaları Cilt XVI	Tazminat ve sorumluluk	Cilt XVI	guncel		trafik	76	0
+trafik-c17	Trafik_Kazalari_Emsal_Kararlar_Cilt_17	Trafik Kazalarına İlişkin Emsal Kararlar — Cilt XVII	Trafik Kazaları Cilt XVII	Tazminat ve sorumluluk	Cilt XVII	guncel		trafik	77	0
+trafik-c18	Trafik_Kazalari_Emsal_Kararlar_Cilt_18	Trafik Kazalarına İlişkin Emsal Kararlar — Cilt XVIII	Trafik Kazaları Cilt XVIII	Tazminat ve sorumluluk	Cilt XVIII	guncel		trafik	78	0
+trafik-c19	Trafik_Kazalari_Emsal_Kararlar_Cilt_19	Trafik Kazalarına İlişkin Emsal Kararlar — Cilt XIX	Trafik Kazaları Cilt XIX	Tazminat ve sorumluluk	Cilt XIX	guncel		trafik	79	0
+trafik-c20	Trafik_Kazalari_Emsal_Kararlar_Cilt_20	Trafik Kazalarına İlişkin Emsal Kararlar — Cilt XX	Trafik Kazaları Cilt XX	Tazminat ve sorumluluk	Cilt XX	guncel		trafik	80	0
+trafik-c21	Trafik_Kazalari_Emsal_Kararlar_Cilt_21	Trafik Kazalarına İlişkin Emsal Kararlar — Cilt XXI	Trafik Kazaları Cilt XXI	Tazminat ve sorumluluk	Cilt XXI	guncel		trafik	81	0
+trafik-c22	Trafik_Kazalari_Emsal_Kararlar_Cilt_22	Trafik Kazalarına İlişkin Emsal Kararlar — Cilt XXII	Trafik Kazaları Cilt XXII	Tazminat ve sorumluluk	Cilt XXII	guncel		trafik	82	0
+trafik-c23	Trafik_Kazalari_Emsal_Kararlar_Cilt_23	Trafik Kazalarına İlişkin Emsal Kararlar — Cilt XXIII	Trafik Kazaları Cilt XXIII	Tazminat ve sorumluluk	Cilt XXIII	guncel		trafik	83	0
+trafik-c24	Trafik_Kazalari_Emsal_Kararlar_Cilt_24	Trafik Kazalarına İlişkin Emsal Kararlar — Cilt XXIV	Trafik Kazaları Cilt XXIV	Tazminat ve sorumluluk	Cilt XXIV	guncel		trafik	84	0
+trafik-c25	Trafik_Kazalari_Emsal_Kararlar_Cilt_25	Trafik Kazalarına İlişkin Emsal Kararlar — Cilt XXV	Trafik Kazaları Cilt XXV	Tazminat ve sorumluluk	Cilt XXV	guncel		trafik	85	0
+trafik-c26	Trafik_Kazalari_Emsal_Kararlar_Cilt_26	Trafik Kazalarına İlişkin Emsal Kararlar — Cilt XXVI	Trafik Kazaları Cilt XXVI	Tazminat ve sorumluluk	Cilt XXVI	guncel		trafik	86	0
+trafik-c27	Trafik_Kazalari_Emsal_Kararlar_Cilt_27	Trafik Kazalarına İlişkin Emsal Kararlar — Cilt XXVII	Trafik Kazaları Cilt XXVII	Tazminat ve sorumluluk	Cilt XXVII	guncel		trafik	87	0
+trafik-c28	Trafik_Kazalari_Emsal_Kararlar_Cilt_28	Trafik Kazalarına İlişkin Emsal Kararlar — Cilt XXVIII	Trafik Kazaları Cilt XXVIII	Tazminat ve sorumluluk	Cilt XXVIII	guncel		trafik	88	0
+trafik-c29	Trafik_Kazalari_Emsal_Kararlar_Cilt_29	Trafik Kazalarına İlişkin Emsal Kararlar — Cilt XXIX	Trafik Kazaları Cilt XXIX	Tazminat ve sorumluluk	Cilt XXIX	guncel		trafik	89	0
+trafik-c30	Trafik_Kazalari_Emsal_Kararlar_Cilt_30	Trafik Kazalarına İlişkin Emsal Kararlar — Cilt XXX	Trafik Kazaları Cilt XXX	Tazminat ve sorumluluk	Cilt XXX	guncel		trafik	90	0
+trafik-c31	Trafik_Kazalari_Emsal_Kararlar_Cilt_31	Trafik Kazalarına İlişkin Emsal Kararlar — Cilt XXXI	Trafik Kazaları Cilt XXXI	Tazminat ve sorumluluk	Cilt XXXI	guncel		trafik	91	0
+trafik-c32	Trafik_Kazalari_Emsal_Kararlar_Cilt_32	Trafik Kazalarına İlişkin Emsal Kararlar — Cilt XXXII	Trafik Kazaları Cilt XXXII	Tazminat ve sorumluluk	Cilt XXXII	guncel		trafik	92	0
+is-hukuku	Is_Hukuku_Emsal_Kararlar	İş Hukukuna İlişkin Emsal Kararlar	İş Hukuku	İş hukuku		guncel			93	0
+ispat	Ispat_Emsal_Kararlar	Medenî Usul Hukukunda İspata İlişkin Emsal Kararlar	İspat Hukuku	Usul hukuku		guncel			94	0
+yemin-delili	Yemin_Delili_Emsal_Kararlar	Yemin Deliline İlişkin Emsal Kararlar	Yemin Delili	Usul hukuku		guncel			95	0
+isticvap	Isticvap_Emsal_Kararlar	İsticvaba İlişkin Emsal Kararlar	İsticvap	Usul hukuku		guncel			96	0
+tanima-tenfiz	Tanima_Tenfiz_Emsal_Kararlar	Tanıma ve Tenfize İlişkin Emsal Kararlar	Tanıma ve Tenfiz	Usul hukuku		guncel			97	0
+arabuluculuk-c1	Dava_Sarti_Arabuluculuk_Emsal_Kararlar_Cilt_1	Dava Şartı Arabuluculuğa İlişkin Emsal Kararlar — Cilt 1	Dava Şartı Arabuluculuk Cilt 1	Arabuluculuk ve tahkim	Cilt 1	guncel		arabuluculuk	98	0
+arabuluculuk-c2	Dava_Sarti_Arabuluculuk_Emsal_Kararlar_Cilt_2	Dava Şartı Arabuluculuğa İlişkin Emsal Kararlar — Cilt 2	Dava Şartı Arabuluculuk Cilt 2	Arabuluculuk ve tahkim	Cilt 2	guncel		arabuluculuk	99	0
+arabuluculuk-c3	Dava_Sarti_Arabuluculuk_Emsal_Kararlar_Cilt_3	Dava Şartı Arabuluculuğa İlişkin Emsal Kararlar — Cilt 3	Dava Şartı Arabuluculuk Cilt 3	Arabuluculuk ve tahkim	Cilt 3	guncel		arabuluculuk	100	0
+arabuluculuk-c4	Dava_Sarti_Arabuluculuk_Emsal_Kararlar_Cilt_4	Dava Şartı Arabuluculuğa İlişkin Emsal Kararlar — Cilt 4	Dava Şartı Arabuluculuk Cilt 4	Arabuluculuk ve tahkim	Cilt 4	guncel		arabuluculuk	101	0
+arabuluculuk-c5	Dava_Sarti_Arabuluculuk_Emsal_Kararlar_Cilt_5	Dava Şartı Arabuluculuğa İlişkin Emsal Kararlar — Cilt 5	Dava Şartı Arabuluculuk Cilt 5	Arabuluculuk ve tahkim	Cilt 5	guncel		arabuluculuk	102	0
+arabuluculuk-c6	Dava_Sarti_Arabuluculuk_Emsal_Kararlar_Cilt_6	Dava Şartı Arabuluculuğa İlişkin Emsal Kararlar — Cilt 6	Dava Şartı Arabuluculuk Cilt 6	Arabuluculuk ve tahkim	Cilt 6	guncel		arabuluculuk	103	0
+arabuluculuk-c7	Dava_Sarti_Arabuluculuk_Emsal_Kararlar_Cilt_7	Dava Şartı Arabuluculuğa İlişkin Emsal Kararlar — Cilt 7	Dava Şartı Arabuluculuk Cilt 7	Arabuluculuk ve tahkim	Cilt 7	guncel		arabuluculuk	104	0
+arabuluculuk-c8	Dava_Sarti_Arabuluculuk_Emsal_Kararlar_Cilt_8	Dava Şartı Arabuluculuğa İlişkin Emsal Kararlar — Cilt 8	Dava Şartı Arabuluculuk Cilt 8	Arabuluculuk ve tahkim	Cilt 8	guncel		arabuluculuk	105	0
+ihtiyari-arabuluculuk	Ihtiyari_Arabuluculuk_Emsal_Kararlar	İhtiyari Arabuluculuğa İlişkin Emsal Kararlar	İhtiyari Arabuluculuk	Arabuluculuk ve tahkim		guncel			106	0
+tahkim	Tahkim_Emsal_Kararlar_V3	Tahkime İlişkin Emsal Kararlar	Tahkim V3	Arabuluculuk ve tahkim	V3	guncel			107	1

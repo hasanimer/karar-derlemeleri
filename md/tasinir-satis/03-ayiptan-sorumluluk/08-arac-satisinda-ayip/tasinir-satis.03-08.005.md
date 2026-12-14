@@ -200,11 +200,11 @@ Dava konusu aracın davacı tarafından dava dışı kişiye devredildiği gör�
 
 ## Sakarya BAM 7. HD 2026/1194 K.
 
-Davalı Ekcan vekili cevap dilekçesi ile; müvekkilinin sadece aracın satışını yaptığı için aleyhine husumet yöneltilemeyeceğini, husumetin distribütöre yöneltilmesi gerektiğini, davacının ileri sürdüğü ayıpların kullanıcı hatasından kaynaklandığını, davacının taleplerinin zamanaşımına uğradığını, talebinin haksız olduğunu beyan ederek davanın reddini talep etmiştir.
+Davalı ... vekili cevap dilekçesi ile; müvekkilinin sadece aracın satışını yaptığı için aleyhine husumet yöneltilemeyeceğini, husumetin distribütöre yöneltilmesi gerektiğini, davacının ileri sürdüğü ayıpların kullanıcı hatasından kaynaklandığını, davacının taleplerinin zamanaşımına uğradığını, talebinin haksız olduğunu beyan ederek davanın reddini talep etmiştir.
 
 …
 
-Davacı vekili cevap dilekçesinde özetle; dava konusu araçtaki ayıp sebebiyle aracın değerinde fahiş oranda kaybın mevcut olduğunu, davalı Ekcan'ın istinaf dilekçesinde, dava konusu aracın şikayet olmaksızın yararlanıldığını iddia ettiğini, şikayetlerin varlığının dosya içerisinde bulunan servis formlarında açıkça anlaşılacağını, gizli ayıpların araçtan alınacak faydayı düşürdüğünü, araçta meydana gelen ayıpların dış etmenlerden kaynaklandığı iddialarının kabulünün mümkün olmadığını, herhangi bir haksız kazanç elde etme durumunun söz konusu olmadığını, davanın araç garanti süresi içerisinde açıldığını, gizli ayıpların varlığının bilirkişi raporu ile de sabit olduğunu, davacı kanununun kendisine tanıdığı seçimlik haklardan ayıpsız misli ile değişim seçimlik hakkını kullandığını belirterek; haksız istinaf başvurusunun reddine karar verilmesini talep etmiştir.
+Davacı vekili cevap dilekçesinde özetle; dava konusu araçtaki ayıp sebebiyle aracın değerinde fahiş oranda kaybın mevcut olduğunu, davalı ...'ın istinaf dilekçesinde, dava konusu aracın şikayet olmaksızın yararlanıldığını iddia ettiğini, şikayetlerin varlığının dosya içerisinde bulunan servis formlarında açıkça anlaşılacağını, gizli ayıpların araçtan alınacak faydayı düşürdüğünü, araçta meydana gelen ayıpların dış etmenlerden kaynaklandığı iddialarının kabulünün mümkün olmadığını, herhangi bir haksız kazanç elde etme durumunun söz konusu olmadığını, davanın araç garanti süresi içerisinde açıldığını, gizli ayıpların varlığının bilirkişi raporu ile de sabit olduğunu, davacı kanununun kendisine tanıdığı seçimlik haklardan ayıpsız misli ile değişim seçimlik hakkını kullandığını belirterek; haksız istinaf başvurusunun reddine karar verilmesini talep etmiştir.
 
 …
 

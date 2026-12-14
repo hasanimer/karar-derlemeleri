@@ -1,0 +1,49 @@
+Dosya        : Trafik_Kazalari_Emsal_Kararlar_Cilt_19.pdf
+Sayfa        : 519 (incelenen: 3–519) | Üretici: LibreOffice 24.2 | Başlık: Trafik Kazalarına İlişkin Emsal Kararlar – Cilt XIX
+Metin        : sayfa başına ortanca 2962 karakter; yalnız görselden oluşan sayfa: 0/517
+Yer imi      : 3 (ilki s. 3: §7. ZORUNLU MALİ SORUMLULUK SİGORTASI VE DİĞER SİG)
+İçindekiler  : bulunamadı
+Üst/altbilgi (atılacak): 'Sayfa # / #'×517
+Gövde stili  : 11.5
+Başlık adayları (stil → düzey | satır sayısı | ilk örnek):
+      16b → 1 [yer imi] |      2 | s.3: §7. ZORUNLU MALİ SORUMLULUK SİGORTASI VE
+      13b → 2 [yer imi] |      2 | s.3: I. ZORUNLU MALİ SORUMLULUK SİGORTASININ KAPSAMI (devam)
+    11.5b → 3 |    659 | s.3: Yargıtay 4. HD 2025/14834 K.:
+Paragraf     : satır sonu boşluk %78, sağ kenara dayanan %79 → kip: space
+Örneklem (15 sayfa): 0 görsel, 0 tablo
+Uyarılar     : yok
+Sonuç        : UYGUN
+=== convert (start-page 3 )
+Yazıldı      : ara/Trafik_Kazalari_Emsal_Kararlar_Cilt_19/Trafik_Kazalari_Emsal_Kararlar_Cilt_19.md (1.7 MB)
+Sayfa aralığı: 3–519
+Başlıklar    : h1: 1, h2: 2, h3: 659 | paragraf: 4330 | liste maddesi: 0 | aralıktaki yer imi: 3
+Başlık eşlemi: {'16b': 1, '13b': 2, '11.5b': 3} | paragraf kipi: space
+Atılan satır : üst/altbilgi 517, --drop 0, içindekiler 0, döndürülmüş 0
+  üst/altbilgi: 'Sayfa # / #'×517
+=== verify
+Karşılaştırma motoru: pdftotext -raw | sayfa 3–519
+Karakter (boşluksuz) : PDF 1364354 | MD 1364354
+Bilerek atılan, karşılaştırma dışı: üst/altbilgi 517 satır / 6100 karakter
+  üst/altbilgi: 'Sayfa # / #'×517
+PDF'te olup MD'de olmayan : 0 yer, 0 karakter
+MD'de olup PDF'te olmayan : 0 yer, 0 karakter
+Tek karakter farkı        : 0
+Sonuç: TAM EŞLEŞME — fark oranı %0.0000
+Not: bu denetim metnin eksiksizliğini ölçer; paragraf sınırlarını, başlık düzeylerini, sözcük arası boşlukları ve bilerek atılan satırların doğru seçilip seçilmediğini ölçmez.
+=== exit 0
+=== yapi satirlar
+# ek/<ad>.satirlar.tsv ile sınıflandırmadan önce değiştirilen kaynak satırları
+# satır	kaynakta	yerine
+(yok)
+=== yapi basliklar
+# kural 0 (ek/<ad>.basliklar.tsv), 6 (rakamsız BÜYÜK HARF -> KONU) ve 7 (hiçbir kalıba uymayan) kararları
+# satır	düzey	sınıf	kural	metin
+(yok)
+=== yapi
+kod: trafik-c19
+KONU: 3  KUNYE: 659  ALT: 0  GOVDE: 0
+metinsiz künye: 0  konu notu: 0  tekrar (tekrar_sira > 0): 52
+dosya: 45  bayt: 1746840  en büyük dosya: 40704
+tür: aym=1  bam=333  yargitay=325
+bayrak: (yok)
+KVKK maskesi (ek/maske.tsv): 104 değişiklik, 48 kayıt

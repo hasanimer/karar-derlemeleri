@@ -43,7 +43,7 @@ import unicodedata
 KOK = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(KOK, "araclar"))
 import bedesten_bagla  # noqa: E402  (yalnız standart kitaplık; Bedesten bağlantıları metadata'dan okunur)
-SURUM_TARIHI = "2026-12-10"          # sabit; saatten okunmaz
+SURUM_TARIHI = "2026-12-14"          # sabit; saatten okunmaz
 SURUM = "2026.11.30"
 SEMA = 1
 DEPO = "hasanimer/karar-derlemeleri"
@@ -1316,6 +1316,7 @@ Dönüştürme [pdf-md](https://github.com/hasanimer/pdf-md-skill) betiğiyle ya
 
 - Kapak ve içindekiler sayfaları atlandı (ilk yer imine kadar), `Sayfa N / M` altbilgileri atıldı, karar künyelerinin sonundaki `:` silindi.
 - *Arsa Payı Karşılığı İnşaat ve Kentsel Dönüşüm* derlemesindeki 3 fark kayıp değildir: başka yazı tipiyle basılmış `₺` ve `III` parçalarını başvuru metni satır sonuna atıyor, Markdown doğru yerde tutuyor.
+- *Trafik Kazaları, Cilt XV* için tek fark, 499. sayfada “sorumlusuna” sözcüğünü satır sonunda bölen tiredir. Markdown’da sözcük bitişik yazılıdır.
 - Yer imi sayısı ile başlık sayısı, Kira Hukuku V7 dışındaki tüm derlemelerde birebir tutuyor.
 - `yapi.py` dönüştürücü çıktısını konu başlıklarına göre parçalara böler; `python3 yapi.py --dogrula` parça dosyalarından yeniden kurulan başlık dizisini ve boşluksuz metni dönüştürücü çıktısıyla karşılaştırır, dizinlerle veri kümesinin tutarlılığını ve üretimin yinelenebilirliğini denetler (`log/yapi.log`).
 
@@ -1335,7 +1336,7 @@ Her dosyanın yoklama, dönüştürme ve doğrulama çıktısı `log/<ad>.log` i
 
 Resmî kaynaklar kararları anonimleştirerek yayımlar ve alıntılardaki adların çoğu zaten `...` ile gizlidir. Bu depoda ayrıca, derlemede açık kalmış gerçek kişi adları (taraflar, yakınları, tanıklar, bilirkişiler, vekiller), kişiye ait araç plakaları, konut adresleri ve telefon numaraları `...` ile maskelenmiştir. Akademisyen, hâkim ve kurum adları ile Anayasa Mahkemesi ve AİHM'in kendi yayımladığı başvuru adları maskelenmez.
 
-Maskeleme otomatik tespit ve okuyucu denetimiyle yapıldı; gözden kaçan bir ad olabilir. Adınızın ya da sizi tanıtan bir bilginin geçtiğini düşünüyorsanız dosya yolunu ve satırı belirterek **info@hasanimer.com** adresine yazın; başvurular 6698 sayılı KVKK m. 13 uyarınca en geç 30 gün içinde (pratikte en kısa sürede) sonuçlandırılır ve kayıt maskelenir. Maskeli adları başka kaynaklardan bulmaya ya da kişileri yeniden tanınır kılmaya çalışmayın.
+Trafik Kazaları serisinin 32 cildinde otomatik tarama ve örnek denetimi yapıldı. Önceki derlemelerde otomatik tarama ve okuyucu denetimi uygulandı. Gözden kaçan bilgiler olabilir. Adınızın ya da sizi tanıtan bir bilginin geçtiğini düşünüyorsanız dosya yolunu ve satırı belirterek **info@hasanimer.com** adresine yazın; başvurular 6698 sayılı KVKK m. 13 uyarınca en geç 30 gün içinde (pratikte en kısa sürede) sonuçlandırılır ve kayıt maskelenir. Maskeli adları başka kaynaklardan bulmaya ya da kişileri yeniden tanınır kılmaya çalışmayın.
 
 ### KVKK ve üretken yapay zekâ kullanım kuralları
 
@@ -1450,10 +1451,9 @@ def derlemeler_md(S, D, modeller, ist):
             for x in grup:
                 m = modeller[x["kod"]]
                 ust = "; ".join(c["baslik"] for c in m["ust"])
-                alt = sum(c["alt"] for c in m["ust"])
+                # Ciltlerin boyutları ve dosya sayıları içindekilerde ve README'de bulunur.
                 out.append(f"- [{x['surum'] or x['kod']}](../md/{x['kod']}/00-icindekiler.md) {ust} — "
-                           f"{binlik(m['sayfa'])} s. · {binlik(m['karar'])} karar · {m['dosya']} dosya · "
-                           f"{mb(m['bayt'])} MB · {alt} alt başlık")
+                           f"{binlik(m['karar'])} karar")
             out.append("")
             i += len(grup)
             continue
@@ -1696,7 +1696,7 @@ def uret(kok, sessiz=False):
                             "metinden hesaplanır.")
         S["maske_readme"] = (f"\n- Kişisel veriler (KVKK): {binlik(ist['maske_kayit'])} kayıtta "
                              f"{binlik(ist['maske'])} yer `...` olarak maskelendi (künye ve başlıklar hariç). "
-                             f"Maskeleme otomatik tespit ve okuyucu denetimiyle yapıldı; gözden kaçan adlar olabilir. "
+                             f"Otomatik taramada gözden kaçan adlar olabilir. "
                              f"`id` ve `es` maskelemeden önceki metinden hesaplanır, kimlikler değişmez.")
     if k0 is not None:
         n = k0.dugum
