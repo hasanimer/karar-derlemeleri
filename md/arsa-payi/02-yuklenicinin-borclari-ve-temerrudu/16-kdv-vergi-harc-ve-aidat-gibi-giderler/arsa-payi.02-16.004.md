@@ -40,7 +40,7 @@ SONUÇ : 1.bentte açıklanan nedenlerle davalı ...'nın tüm,davacının diğe
 
 ## Yargıtay 14. HD 2011/12961 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/558705500)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/558705500) ⚠ Bedesten künyesindeki karar tarihi (28.10.2011) metindeki hüküm tarihiyle (27.10.2011) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalı, 01.07.2007 tarihine kadar olan döneme ait kira bedellerinin ödendiğini, davacının veraset ve intikal vergisini ödemediği için iskan ruhsatının alınamadığını savunarak davanın reddini istemiştir.
 

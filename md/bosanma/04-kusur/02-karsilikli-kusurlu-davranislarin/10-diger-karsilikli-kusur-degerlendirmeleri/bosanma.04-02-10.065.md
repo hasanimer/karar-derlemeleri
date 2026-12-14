@@ -90,7 +90,7 @@ Yukarıda açıklandığı gibi; boşanmaya sebep olan olaylarda taraflar eşit 
 
 ## Yargıtay 2. HD 2015/23376 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/405049800)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/405049800) ⚠ Bedesten künyesindeki karar tarihi (08.12.2015) metindeki hüküm tarihiyle (07.12.2015) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Mahkemece, ''Selvi'nin annesinin ameliyatı için Türkiye'ye döndüğü bir daha da eşinin yanına dönmediği, davalı-davacı ...'nin eşini yanına aldırmak için gereken iyi niyeti göstermediği, yine her iki tarafın birbirlerini istemediklerini, hal ve hareketleri ile belli ettikleri”, gerekçesiyle taraflar eşit kusurlu bulunmuş, davacı-davalı kadının davası kabul, davalı-davacı erkeğin ise davası reddedilmiştir. Tüm dosya kapsamı ve toplanan delillerden, davalı-davacı erkeğin İngiltere'de çalıştığı, kendinden kaynaklanan nedenlerle eşini yanına aldıramadığı ve kendi ailesiyle yaşamaya mahkum bıraktığı, davacı-davalı kadının ise evlilik birliğinin sarsılmasına sebebiyet verecek bir kusurunun bulunmadığı anlaşılmaktadır. Gerçekleşen bu olaylara göre boşanmaya sebep olan olaylarda davalı-davacı erkek tam kusurludur. Mahkemece bu yön nazara alınmadan, tarafların eşit kusurlu olduğunun kabulü ve bu hatalı kusur belirlemesine bağlı olarak davacı-karşı davalı kadının maddi tazminat talebinin (TMK.md.174/1) reddi usul ve yasaya aykırı olup bozmayı gerektirmiştir.
 
@@ -246,7 +246,7 @@ Türk Medeni Kanununun 174/2. maddesi, boşanmaya sebebiyet vermiş olan olaylar
 
 ## Yargıtay 2. HD 2015/21793 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/131308800)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/131308800) ⚠ Bedesten künyesindeki karar tarihi (18.11.2015) metindeki hüküm tarihiyle (11.11.2015) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Yukarıda 1. bentte açıklandığı üzere boşanmaya sebep olan olaylarda taraflar eşit kusurludur. Mahkemece davalının ağır kusurlu kabul edilmesi ve bu hatalı kusur belirlemesine bağlı olarak davacı kadın yararına maddi tazminata (TMK md. 174-1) hükmedilmesi doğru olmayıp, bozmayı gerektirmiştir.
 

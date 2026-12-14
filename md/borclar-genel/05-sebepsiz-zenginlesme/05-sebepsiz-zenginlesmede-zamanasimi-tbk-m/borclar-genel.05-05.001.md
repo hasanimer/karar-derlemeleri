@@ -151,7 +151,7 @@ Geçersiz sözleşmelerde 07.06.1939 tarih ve 1936/31 E.- 1939/47 K.sayılı Yar
 
 ## Yargıtay 3. HD 2015/17278 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/122916900)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/122916900) ⚠ Bedesten künyesindeki karar tarihi (04.11.2015) metindeki hüküm tarihiyle (02.11.2015) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Taraflar arasında haricen düzenlenen 21.04.1996 ve 19.05.1996 tarihli taşınmaz satış sözleşmeleri nedeniyle, davacı tarafından davalıya 300.000.000 TL (yeni 300 TL) ödendiği, ancak tapuda resmi satışın yapılmadığı anlaşılmakta olup, satış tarihi itibariyle tapulu olan taşınmazın satışına ilişkin sözleşmeler, 743 sayılı TKM. md 634 (TMK. md 706), 818 sayılı BK. md. 213 (TBK. md 237), Tapu Kanunu md. 26 uyarınca resmi biçimde yapılmadığından hukuken geçersizdir. Bu durumda, taraflar sebepsiz zenginleşme hükümlerine göre karşılıklı olarak verdiklerini geri isteyebilirler. 07.06.1939 gün 1936/31 Esas 1939/47 Karar sayılı İçtihadı Birleştirme Kararında açıklandığı gibi, bu gibi davalar iade borcunun kapsamından dolayı 10 yıllık zamanaşımına tabidir. Bu nedenle uygulanması gereken zamanaşımı süresi TBK. nun 82. maddesinde gösterilen zamanaşımı süreleri olmayıp, aynı yasanın 146. (818 sayılı BK. nun 125.) maddesinde yer alan ve sözleşmelere uygulanan zamanaşımı süresidir. Zamanaşımı süresinin başlangıcı ise, sözleşmenin ifasının imkansız hale geldiği tarihtir.
 

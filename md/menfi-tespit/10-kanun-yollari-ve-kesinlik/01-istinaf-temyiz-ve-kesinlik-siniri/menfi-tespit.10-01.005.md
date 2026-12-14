@@ -45,7 +45,7 @@ Hukuk Dairesi'nin 2020/4083 Esas ve 2021/4099 Karar sayılı, 26/04/2021 tarihli
 
 ## Samsun BAM 3. HD 2026/317 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197200200)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197200200) ⚠ Bedesten künyesindeki karar tarihi (20.02.2026) metindeki hüküm tarihiyle (24.02.2026) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Yerel Mahkemece, zayi nedeniyle açılan çek iptali davasında 06/102025 tarihli tensip tutanağının 8 numaralı bendi ile uyuşmazlık konusu çek için teminat karşılığında ödeme yasağı talebinin kabulüne karar verildiği, feri müdahil .. Ltd.
 

@@ -214,7 +214,7 @@ Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 6. HD 2023/3667 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985248400)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985248400) ⚠ Bedesten künyesindeki karar tarihi (02.11.2023) metindeki hüküm tarihiyle (16.10.2023) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 İlk Derece Mahkemesi kararı taraf vekillerince duruşma istemli temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 16.10.2023 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 

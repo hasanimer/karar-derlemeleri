@@ -199,7 +199,7 @@ SONUÇ; Yukarıda 1. bentte yazılı nedenlerle asıl davada davalı ve birleşe
 
 ## Yargıtay 15. HD 2014/150 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/288377200)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/288377200) ⚠ Bedesten künyesindeki karar tarihi (09.01.2014) metindeki hüküm tarihiyle (10.09.2014) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Taraflar arasında 05.04.2005 tarihli eser sözleşmesi düzenlenmiştir. Davacı yüklenici; davalı iş sahibidir. Davacı yüklenici sözleşmede belirtilen miktarın üzerinde yapılan kömür nakli işinden dolayı fazlaya ilişkin hakları saklı kalmak üzere 30.000,00 TL alacağın geçici kabul tarihi olan 25.04.2008 tarihinden itibaren işleyecek ticari avans faiziyle birlikte davalıdan tahsiline karar verilmesini istemiş, 10.09.2012 tarihli ıslah ile de dava değerini 75.727,83 TL'ye yükseltmiştir. Mahkemece davanın kabulü ile 75.727,83 TL'nin dava tarihinden itibaren işleyecek ticari avans faiziyle birlikte davalıdan tahsiline karar verilmiştir. Mahkemece dava kabul edilmiş, ancak ıslah dikkate alınmaksızın alacağın tümüne dava tarihinden itibaren faiz uygulanması doğru olmamıştır. Kararın bu sebeple bozulması gerekir ise de, bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden kararın 6100 Sayılı HMK’nın geçici 3. maddesi yollaması ile 1086 sayılı HUMK’nın 438/VII. maddesi gereğince düzeltilerek onanması uygun bulunmuştur.
 

@@ -158,7 +158,7 @@ Boşanma yüzünden yoksulluğa düşecek taraf, kusuru daha ağır olmamak koş
 
 ## Yargıtay 2. HD 2012/13179 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/83066300)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/83066300) ⚠ Bedesten künyesindeki karar tarihi (15.05.2012) metindeki hüküm tarihiyle (16.05.2012) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı koca tarafından açılan terk sebebiyle boşanma davasının (TMK. md. 164) kabul edilerek tarafların boşanmalarına karar verildiği ve boşanma hükmünün temyiz edilmeyerek kesinleştiği anlaşılmaktadır. Terk sebebiyle boşanma kararı verildiğine göre boşanmaya sebep olan olaylarda davalı kadının tam kusurlu olduğu gözetilmeden davalı yararına yoksulluk nafakası (TMK. md.175) ve manevi tazminata hükmedilmesi (TMK.md.174/2) usul ve yasaya aykırı olup, bozmayı gerektirmiştir.
 

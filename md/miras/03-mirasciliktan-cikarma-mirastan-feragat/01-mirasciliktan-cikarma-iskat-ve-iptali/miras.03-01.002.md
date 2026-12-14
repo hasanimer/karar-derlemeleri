@@ -181,7 +181,7 @@ Yukarıda yapılan açıklamalar ve 27.11.1946 günlü ve 1943/28 E. 1946/15 K S
 
 ## Yargıtay 20. HD 2016/7051 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/215831500)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/215831500) ⚠ Bedesten künyesindeki karar tarihi (15.06.2016) metindeki hüküm tarihiyle (27.06.2016) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Düziçi Asliye Hukuk Mahkemesi ise ''.... mirasçısı olan ...'ün 13/02/2008 tarihinde imzaladığı belge ve diğer mirasçılarla aralarında anlaşmaları tarafların mirasçılıktan çıkarılmasına esas olamayacağı, dava konusu talebin rızai taksim uyarınca paylı mülkiyete dönüştürülmesi istemi olduğu, iş bu dava türüne bakmakla görevli mahkeme HMK'nın 4. maddesi uyarınca Sulh Hukuk Mahkemesi olduğu'' olduğu gerekçesiyle görevsizlik kararı vermişlerdir.
 

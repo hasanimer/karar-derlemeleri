@@ -22,7 +22,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 8. HD 2017/3400 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/325353300)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/325353300) ⚠ Bedesten künyesindeki karar tarihi (13.03.2017) metindeki hüküm tarihiyle (07.03.2017) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Dava itirazın kaldırılması ve kiralananın tahliyesi istemlerine ilişkindir.
 

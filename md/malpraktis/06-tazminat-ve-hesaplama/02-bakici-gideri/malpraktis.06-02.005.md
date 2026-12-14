@@ -110,8 +110,6 @@ Konya .... Asliye Ticaret Mahkemesi ... Esas ... Karar sayılı gerekçeli karar
 
 ## Erzurum BAM 3. HD 2025/1610 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200625400)
-
 Davalı ...
 
 …

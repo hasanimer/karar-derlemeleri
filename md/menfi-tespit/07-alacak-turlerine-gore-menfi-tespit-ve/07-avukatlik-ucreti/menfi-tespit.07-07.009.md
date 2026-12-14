@@ -85,7 +85,7 @@ Davanın kısmen kabulü ile,1-Davacının davalıya dava konusu tahakkuklar yö
 
 ## Adana BAM 9. HD 2024/2173 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1104989100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1104989100) ⚠ Bedesten künyesindeki karar tarihi (18.12.2024) metindeki hüküm tarihiyle (23.12.2024) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili dava dilekçesinde özetle; ... Marketçilik Ambalajı İnşaat ... tarafından davalı lehdar adına düzenlenen ... A.Ş ...
 

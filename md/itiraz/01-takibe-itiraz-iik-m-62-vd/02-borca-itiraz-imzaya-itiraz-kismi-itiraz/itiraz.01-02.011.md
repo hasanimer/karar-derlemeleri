@@ -107,7 +107,7 @@ Ankara 2.İcra Müdürlüğünün 2021/5613 Esas sayılı takip dosyasının yap
 
 ## Sakarya BAM 7. HD 2025/995 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1145867500)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1145867500) ⚠ Bedesten künyesindeki karar tarihi (22.05.2025) metindeki hüküm tarihiyle (23.05.2025) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Dava; Kambiyo senetlerine mahsus takipten doğan iflas (İİK 174) istemine ilişkindir.
 

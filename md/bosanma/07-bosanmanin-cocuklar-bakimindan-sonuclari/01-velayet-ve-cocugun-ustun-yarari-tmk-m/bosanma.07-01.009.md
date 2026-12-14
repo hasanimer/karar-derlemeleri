@@ -199,7 +199,7 @@ Velayet kamu düzenine ilişkin olup, re'sen araştırma ilkesi geçerlidir. Bu 
 
 ## Yargıtay 2. HD 2016/15655 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/271438300)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/271438300) ⚠ Bedesten künyesindeki karar tarihi (07.12.2016) metindeki hüküm tarihiyle (19.12.2016) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 03.12.2012 tarihinde kesinleşen boşanma kararıyla ortak çocuk .... velayeti babaya bırakılmış, davacı anne 01.09.2014 tarihinde velayetin kendisine verilmesi için bu davayı açmıştır. Velayet düzenlemesi yapılırken: gözönünde tutulması gereken temel ilke çocuğun "üstün yararı" (...m.1)dır. Çocuğun üstün yararı belirlenirken: onun bedensel, zihinsel, ruhsal, ahlaki ve toplumsal gelişiminin sağlanması amacının gözetilmesi gereklidir. Ana ve babanın yararları; ahlaki değer yaşamları, sosyal konumları gibi durumları, çocuğun üstün yararını da etkilemediği ölçüde gözönünde tutulur. 04.01.2016 tarihli uzman raporunda annenin ortak çocuk ile ilgili olarak sorumluluk üstlenebileceği, velayetin geçici olarak anneye verilmesi gerektiği belirtilmiştir. Dosya kapsamındaki delillerden ve tanık beyanlarından davalı babanın bir önceki eşinin çocuğa şiddet uyguladığı, çocuğa fiilen babaanne ve dedenin baktığı, bu suretle davalı babanın velayet görevini gereği gibi yerine getirmediği anlaşılmaktadır. Ortak çocuğun anne yanında kalmasının çocuğun bedeni, fikri ve ahlaki gelişmesine engel olacağı yönünde ciddi sebep ve deliller de bulunmamaktadır anlaşılmaktadır.
 O halde davanın kabulü gerekirken yazılı şekilde hüküm tesisi doğru bulunmamıştır.
@@ -212,7 +212,7 @@ Ana ve baba evli değilse velayet anaya aittir. (TMK m.337/1) Dava tarihinde, ev
 
 ## Yargıtay 2. HD 2016/15582 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/270723700)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/270723700) ⚠ Bedesten künyesindeki karar tarihi (05.12.2016) metindeki hüküm tarihiyle (14.12.2016) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Tüm dosya kapsamı ve toplanan delillerden; velayet kendisine verilen davalı annenin, velayet görevini yerine getirmediği yahut ihmal ettiği müşterek çocuklar ile davacı anne arasındaki kişisel ilişkiyi velayet hakkını kötüye kullanacak şekilde engellediği hususları kanıtlanmış değildir. İdrak çağındaki çocukların beyanı da dikkate alındığında davanın reddi gerekirken, yazılı şekilde kabulü isabetsiz olup bozmayı gerektirmiştir.
 

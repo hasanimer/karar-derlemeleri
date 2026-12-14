@@ -150,7 +150,7 @@ Müşterek çocuklardan... 2003 ve.... 2005 doğumludur. Birleşmiş Milletler �
 
 ## Yargıtay 2. HD 2016/8352 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/210119800)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/210119800) ⚠ Bedesten künyesindeki karar tarihi (25.04.2016) metindeki hüküm tarihiyle (11.04.2016) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Tarafların müşterek çocuklarından 2006 doğumlu...... temyiz inceleme tarihi itibarıyla idrak çağında bulunmaktadır. Birleşmiş Milletler Çocuk Hakları Sözleşmesinin 12, Çocuk Haklarının Kullanılmasına İlişkin Avrupa Sözleşmesinin 3. ve 6. maddeleri uyarınca çocuk kendisini ilgilendiren davalarda kendisine danışılmak ve görüşünü ifade etmek hakkına sahiptir. Çocuğun yüksek yararına açıkça ters düşmediği takdirde ifade ettiği görüşe gereken önem ve değer verilmelidir. Bu itibarla idrak çağında bulunan çocuğun mahkemece dinlenmesi ve tercihinin sorulması, gerekirse yeniden uzman raporu da alınarak, tüm deliller birlikte değerlendirilerek, kardeşlerin birbirlerinden ayrılmaması ilkesi de gözetilerek sonucu uyarınca karar verilmesi gerekirken, eksik inceleme ile hüküm kurulması doğru görülmemiştir.
 

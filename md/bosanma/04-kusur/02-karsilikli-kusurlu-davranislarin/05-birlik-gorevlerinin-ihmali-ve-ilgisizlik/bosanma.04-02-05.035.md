@@ -97,7 +97,7 @@ Toplanan delillerden, davalı kadının mali konularla ilgili olarak ve bir baş
 
 ## Yargıtay 2. HD 2012/17579 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/862964100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/862964100) ⚠ Bedesten künyesindeki karar tarihi (25.06.2012) metindeki hüküm tarihiyle (26.06.2012) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle davalı kadının birlik görevlerini yerine getirmemesine karşılık davacı kocanın da sadakat yükümlülüğüne aykırı hareket etmesine ve boşanmaya neden olan olaylarda her iki taraf da kusurlu olmakla birlikte davacı kocanın daha ağır kusurlu olmasına; böylece Türk Medeni Kanununun 166/2. maddesindeki boşanma koşullarının gerçekleşmesi nedeniyle boşanma kararı verilmiş olduğunun anlaşılmasına göre yerinde bulunmayan temyiz isteğinin reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine peşin alınan harcın mahsubuna ve 90.00 TL. temyiz başvuru harcı peşin alındığından başkaca harç alınmasına yer olmadığına, işbu kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere oybirliğiyle karar verildi. 26.06.2012 (salı)…
 

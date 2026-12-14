@@ -180,6 +180,6 @@ SONUÇ: Temyiz edilen hükmün yukarıda 2. bentte gösterilen sebeple BOZULMASI
 
 ## Yargıtay 17. HD 2011/7615 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/791241100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/791241100) ⚠ Bedesten künyesindeki karar tarihi (15.07.2011) metindeki hüküm tarihiyle (14.07.2011) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Olayları açıklamak taraflara, hukuki nitelendirme ise hakime aittir (HUMK.md.76).Evlilik ölümle sona ermiştir Davacı; 3342 ada 19 parsel üzerinde bulunan binanın "aile konutu" olduğunu iddia etmiş ve taşınmazın miras hakkına mahsuben adına tescilini, olmazsa oturma hakkı tanınmasını istemiştir. Dava; öncelikle taşınmazın "aile konutu olduğunun tespiti " (TMK.md.194) daha sonra ise bu taşınmazın sağ kalan eşe miras hakkına mahsuben özgülenmesine (TMK.md.652) ilişkindir. Türk Medeni Kanununun 652'nci maddesine dayanan özgüleme isteği, paylaşma sonucunu hasıl edeceğinden sulh hukuk mahkemesinin görevine girmektedir. Aile konutunun tespiti görevi ise Aile Mahkemesine aittir. Bu durumda; taşınmazın miras hakkına mahsuben davacı adına tescili, olmazsa oturma hakkı tanınmasına yönelik davanın Sulh Hukuk Mahkemesinde görülmesi, aile konutuyla ilgili tespit isteği hakkında ise tefrik kararı verilebileceği kabul edilebilir nitelikte görülmüştür.

@@ -200,7 +200,7 @@ Bankasından gelen ....11.2023 tarihli yazı cevabı ile ...,..., . seri numaral
 
 ## Ankara BAM 17. HD 2026/232 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196767200)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196767200) ⚠ Bedesten künyesindeki karar tarihi (11.02.2026) metindeki hüküm tarihiyle (12.02.2026) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili; ... Organize Sanayi Bölgesinde yer alan ... parsel sayılı taşınmazda davacının tahsis hakkı sahibi olduğunu, 4 parsel sayılı taşınmazda davalının tahsis hakkı sahibi olduğunu, davalının lehine tahsis bulunan taşınmaza fabrika inşaatına başlayıp aralarındaki sınıra istinat duvarı inşa ettirdiğini, ortak sınıra inşa edilecek istinat duvarlarına ilişkin Müteşebbis Heyeti'nin 18/08/2022 tarihli toplantısında karar alındığını, davalının OSB mevzuatına ve alıntılanan karara aykırı davranarak istinat duvar yapımına ilişkin fahiş bedel talep ettiğini, müvekkili aleyhine başlatılan Ankara Batı İcra Müdürlüğü'nün 2024/22181 Esas sayılı dosyasındaki takibin kesinleştiğini, elde olmayan nedenlerle takibe itiraz edilemediğini, icra takibine konu edilen miktarda bir alacağın bulunmadığını, davacı temerrüte düşürülmediğinden faiz istenemeyeceğini, Ankara Batı 3.
 

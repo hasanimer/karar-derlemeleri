@@ -113,7 +113,7 @@ SONUÇ : Alacaklının karar düzeltme isteminin kabulü ile Dairemizin 23.01.20
 
 ## Yargıtay 17. HD 2017/1800 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/359979000)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/359979000) ⚠ Bedesten künyesindeki karar tarihi (21.02.2017) metindeki hüküm tarihiyle (22.02.2017) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalılar ayrı ayrı verdiği dilekçe ile iş bu davanın reddini talep etmişlerdir.
 
@@ -338,7 +338,7 @@ Alacaklı vekilinin temyiz isteminin kabulü ile Mahkeme kararının yukarıda y
 
 ## Yargıtay 8. HD 2013/2657 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/432957600)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/432957600) ⚠ Bedesten künyesindeki karar tarihi (04.03.2013) metindeki hüküm tarihiyle (25.02.2013) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Bu durumda Mahkemece ipotek veren ...'nın takip konusu ipotekle teminat altına alınan alacağın limit miktarı kadarı için ipotek sözleşmesi 2. maddesine göre müşterek müteselsil borçlu ve müteselsil kefil olduğu nazara alınarak ihale bedeli ile limit miktarı arasında ki kısım için alacaklıya rehin açığı belgesi verilmesi gerektiği gözetilerek, alacaklı vekilinin bu yöndeki talebinin reddine dair icra dairesi kararının iptali yerine, yazılı gerekçelerle şikayetin reddi yönünde hüküm tesis edilmesi isabetsizdir.
 

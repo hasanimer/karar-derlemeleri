@@ -173,7 +173,7 @@ Görevsiz mahkemece alınan bilirkişi raporuna göre davacının 06/03/2009 tar
 
 ## İstanbul BAM 16. HD 2018/120 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/394472000)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/394472000) ⚠ Bedesten künyesindeki karar tarihi (29.01.2018) metindeki hüküm tarihiyle (02.02.2018) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Tedbire itiraz edenin sunduğu satın alma sözleşmesi ve 800.000 € (Euro) 'luk fatura ve gemi sicil kayıtlarından üretim yılı gemi sicilinde 2015 gösterilen ve ABD'de de gemi siciline ... ismiyle kayıtlı geminin İtalyadaki üretici firmanın tersanesinde üretilip tedbire itiraz eden
 

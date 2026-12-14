@@ -193,7 +193,7 @@ SONUÇ:Yukarıda 1. bentte açıklanan nedenlerle davalı-karşı davacı ve bir
 
 ## Yargıtay 13. HD 2009/13309 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/834404100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/834404100) ⚠ Bedesten künyesindeki karar tarihi (10.11.2009) metindeki hüküm tarihiyle (16.11.2009) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı, davalı müteahhitlerden 3 nolu bağımsız bölümü 2.700.000.000 TL’ye satın aldığını, dairenin taahhüt edilen tarihte teslim edilmediği gibi tapusunun da verilmediğini, kat karşılığı inşaat sözleşmesinin feshedilerek dava konusu taşınmazın başka bir müteahhide verildiğini ileri sürerek, ödediği bedelin dava tarihi itibariyle ulaşacağı değer olan 25.000.000.000-TL’nin ödetilmesini istemiştir.
 

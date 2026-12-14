@@ -169,7 +169,7 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 2. HD 2024/497 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008630400)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008630400) ⚠ Bedesten künyesindeki karar tarihi (25.01.2024) metindeki hüküm tarihiyle (28.01.2024) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalı erkek davaya cevap vermemiştir.
 

@@ -32,7 +32,7 @@ Söz konusu düzenleme ile başkasına ait veya paydaş olduğu taşınmaz üzer
 
 ## Yargıtay HGK 2022/1154 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/825463200)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/825463200) ⚠ Bedesten künyesindeki karar tarihi (27.09.2022) metindeki hüküm tarihiyle (07.09.2022) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Anılan değişiklikle kamu malları dışında, kamulaştırma konusu olabilecek başkası adına tapulu, sahipsiz ve zilyedi tarafından iktisap edilmemiş yer üzerinde bulunan muhdesat bedelinin zilyedine ödenip ödenmeyeceğine ilişkin bir düzenleme getirilmemiş; uygulamada ortaya çıkan sorunlar da dikkate alınarak 2942 sayılı Kamulaştırma Kanunu’nun 4650 sayılı Kanunla değişik 19. maddesine, 26.05.2004 tarihli ve 5177 sayılı Kanunun 35. maddesi ile; “Başkası adına tapulu, sahipsiz ve/veya zilyedi tarafından iktisap edilmemiş yerin kamulaştırmasında binaların asgarî levazım bedeli, ağaçların ise 11 inci madde çerçevesinde takdir olunan bedeli zilyedine ödenir” hükmü eklenmiştir.
 

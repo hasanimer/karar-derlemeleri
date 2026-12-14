@@ -171,7 +171,7 @@ SONUÇ: Yukarıda açıklanan sebeplerle hükmün temyiz eden davacı birleşen 
 
 ## Yargıtay 15. HD 2014/3369 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/105738100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/105738100) ⚠ Bedesten künyesindeki karar tarihi (15.05.2014) metindeki hüküm tarihiyle (26.05.2014) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Yanlar arasındaki ihtilaf, eser sözleşmesinden kaynaklanmış olup, eser sözleşmelerinde yetkili mahkeme kural olarak, davalının ikametgahı, sözleşmenin ifa yeri veya yetki sözleşmesi ile belirlenen yerlerden birisidir. Bu tür sözleşmelerde para alacakları yönünden yetkili mahkemeyi alacaklının yerleşim yeri mahkemesi olarak belirleyen ve sözleşme tarihinde yürürlükte bulunan 818 sayılı BK 73. maddesinin uygulama imkanı yoktur. Çünkü bu hüküm sadece para borçlarıyla sınırlı olarak uygulanabilir.
 

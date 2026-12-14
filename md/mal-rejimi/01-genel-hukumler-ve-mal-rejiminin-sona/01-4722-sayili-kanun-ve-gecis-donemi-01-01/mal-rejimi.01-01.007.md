@@ -22,7 +22,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 8. HD 2012/12988 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/988836500)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/988836500) ⚠ Bedesten künyesindeki karar tarihi (24.12.2012) metindeki hüküm tarihiyle (20.12.2012) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili, tarafların 1967 yılında evlendiklerini, Nördlingen Asliye Hukuk Mahkemesi kararıyla boşandıklarını, boşanma kararının Acıpayam Asliye Hukuk Mahkemesince tanındığını, 30 yılı aşkın süre Almanya’da işçi olarak çalıştığını, elde edilen gelir ve birikimlerle alınan taşınmazların örf ve adetler gereği davalı adına tescil edildiğini, yine ortak birikimlerle davalı adına mevduat hesabı açıldığını, taşınmazlar ve bankadaki mevduatlar üzerinde 1/2 alacağı bulunduğunu ileri sürerek fazlaya ilişkin haklar saklı kalmak üzere 100.000 TL'nin davalıdan alınmasına karar verilmesini istemiştir.
 
@@ -37,7 +37,7 @@ Davacı vekilinin temyiz itirazları açıklanan nedenlerle yerinde görüldüğ
 
 ## Yargıtay 8. HD 2012/12702 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/988580200)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/988580200) ⚠ Bedesten künyesindeki karar tarihi (20.12.2012) metindeki hüküm tarihiyle (13.12.2012) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı ... vekili dava dilekçesinde; evlilik birliği içinde davalı adına alınan 407 ada 7 parselde bulunan 1 nolu bağımsız bölüm nedeniyle fazlaya ilişkin haklar saklı kalmak şartıyla 10.000 YTL'nin katkı tarihi olan gayrimenkulün alım tarihinden itibaren yasal faizi ile birlikte davalıdan tahsilini talep etmiş, 24.06.2010 tarihli ıslah dilekçesi ile talep miktarı 40.500,00 TL'ye çıkarılmıştır.
 

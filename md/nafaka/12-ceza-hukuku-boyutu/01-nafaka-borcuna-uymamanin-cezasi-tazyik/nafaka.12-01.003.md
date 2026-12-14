@@ -296,7 +296,7 @@ Borçlu sanık ...'nin nafaka borcunu ödememe eyleminden dolayı 5358 sayılı 
 
 ## Yargıtay 17. HD 2007/248 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/870277700)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/870277700) ⚠ Bedesten künyesindeki karar tarihi (02.02.2007) metindeki hüküm tarihiyle (05.02.2007) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 İİK'nun 344. maddesinde düzenlenen "Nafaka borcunu Ödememek" suçunun suç tarihi itibariyle sanığın lehine olan 765 sayılı TCK'nun 102/5 ve 104/2 maddelerinde öngörülen 2-3 yıllık kesintili zamanaşımı süresine tabi olduğu, zamanaşımını kesen enson işlem olan mahkumiyet hükmünün verildiği 20.12.2004 tarihi ile inceleme tarihi arasında 2 yıllık sürenin gerçekleştiği anlaşıldığından sair yönler incelenmeksizin hükmün bu nedenle İİK'nun 366.
 

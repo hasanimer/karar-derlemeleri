@@ -112,7 +112,7 @@ kira tespit davası sonucu aylık kira parasının 15/05/2010 tarihinden geçerl
 
 ## Yargıtay 3. HD 2011/13348 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/962144200)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/962144200) ⚠ Bedesten künyesindeki karar tarihi (20.09.2011) metindeki hüküm tarihiyle (23.09.2011) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Öyle ise mahkemece, yukarıda açıklanan ilkeler dikkate alınarak ve kira bedelinin brüt olarak takdir edilmesi gerekeceği hususu gözetilerek bilirkişiden ek rapor alınıp, taşınmazın serbest şartlarda ve boş olarak getireceği brüt kira bedelinin tespit ettirilmesinden sonra bu miktardan hak ve nesafet indirimi yapılarak kira tespiti cihetine gidilmesi gerekirken, yanılgılı değerlendirme sonucu net olarak belirtilen kira parasından hak ve nesafet indirimi yapılarak yazılı şekilde hüküm tesisi bozmayı gerektirmiştir.
 

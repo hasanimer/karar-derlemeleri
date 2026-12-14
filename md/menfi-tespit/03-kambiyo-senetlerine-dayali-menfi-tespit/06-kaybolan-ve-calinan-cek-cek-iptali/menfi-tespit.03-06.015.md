@@ -59,7 +59,7 @@ H Ü K Ü M :Yukarıda açıklanan gerekçe ile 1 - Davalı yanın istinaf başv
 
 ## İstanbul BAM 14. HD 2020/405 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577507100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577507100) ⚠ Bedesten künyesindeki karar tarihi (13.04.2020) metindeki hüküm tarihiyle (14.04.2020) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Her ne kadar istinaf incelemesi için dosya Dairemize gönderilmiş ise de, inceleme konusu ilk derece mahkemesi kararına konu uyuşmazlıkta ihtiyati tedbire konu menfi tespit talebi, çalındığı iddia edilen çeke yöneliktir. Menfi tespit talebi, dairemizin görev alanında kalan her hangi bir akdi ilişkiye dayanmamaktadır. Dava, bu haliyle ticari dava niteliğinde menfi tespit davası ulup Hakimler ve Savcılar Kurulunun 13/02/2018 gün ve 208 sayılı iş bölümü kararına göre istinaf talebini inceleme görevi İstanbul Bölge Adliye Mahkemesi 16. Hukuk Dairesine ait olduğundan, dava dosyasının görevli daireye gönderilmesine dair aşağıdaki karar verilmiştir.
 

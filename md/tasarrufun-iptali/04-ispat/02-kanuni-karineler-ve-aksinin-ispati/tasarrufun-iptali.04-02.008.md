@@ -98,7 +98,7 @@ SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle davalı E..... G......'in
 
 ## Yargıtay 17. HD 2008/1406 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/869579000)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/869579000) ⚠ Bedesten künyesindeki karar tarihi (24.03.2008) metindeki hüküm tarihiyle (20.03.2008) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili 11.6.2001 tanzim 12.6.2002 vadeli 55.000 dolar bono karşılığı 26.3.2004 takip tarihi itibariyle 88.953.34.YTL borcu bulunan davalı .. .'nin Beşiktaş-Ortaköy Tören Sokak 658.. .10.2001 tarihinde 8.250.00.YTL bedelle kardeşi olan davalı .. .'ye sattığını belirterek tasarrufun iptalini talep etmiştir.
 

@@ -261,7 +261,7 @@ SONUÇ:Yukarıda 1 nolu bentte açıklanan nedenlerle davacının sair karar dü
 
 ## Yargıtay 13. HD 2006/10159 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/846993600)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/846993600) ⚠ Bedesten künyesindeki karar tarihi (19.06.2006) metindeki hüküm tarihiyle (15.06.2006) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı, ... adlı işyerinde birlikte çalıştığı davalı kayınbiraderine ... hesabina para yatırma ve çekme konusunda 25.9.2001 tarihinde yetki belgesi verdiğini, davalının çektiği paraları vermediğini, bunun üzerine 28.6.2002 tarihinde yetki belgesini iptal ettiğini, davalının yetkiyi kötüye kullanarak zarara uğrattığını öne sürerek, fazlası saklı 10.000.000.000 TL'nin tahsiline karar verilmesini istemiştir.
 

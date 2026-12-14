@@ -182,7 +182,7 @@ Ne var ki, dava konusu 443 parsel sayılı taşınmaz üzerindeki narenciye ağa
 
 ## Yargıtay 8. HD 2012/272 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/521626400)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/521626400) ⚠ Bedesten künyesindeki karar tarihi (23.01.2012) metindeki hüküm tarihiyle (16.01.2012) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı dava dilekçesinde; dava konusu 120 ada 6 sayılı parselin büyük dedesi ...’a ait iken ölümü ile mirasçılarına intikal ettiğini, mirasçıları olan çocukları ... ile ...in bu yerleri uzun süre birlikte kullandıkları bunların ölümü ile de taşınmazın mirasçılarına geçtiğini hiçbir şekilde paylaşımın yapılmadığını kadastro çalışmaları sırasında sanki paylaşım yapılmış gibi yalnızca davalı ... adına tespit ve tescil edildiğini açıklayarak anılan parselin tapu kaydının iptali ile ... ve ... mirasçıları adına tapuya kayıt ve tesciline karar verilmesini istemiştir.
 

@@ -86,7 +86,7 @@ SONUÇ: Şikayetçi vekilinin karar düzeltme isteminin kabulü ile Dairemizin 1
 
 ## Yargıtay 8. HD 2014/14719 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/98764200)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/98764200) ⚠ Bedesten künyesindeki karar tarihi (10.07.2014) metindeki hüküm tarihiyle (11.07.2014) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Yargıtay 17. Hukuk Dairesi’nin 21.05.2012 gün, 2011/7016–2012/6442 sayılı kararı uyarınca, davanın kabulüne yönelik ilk hüküm, eksik inceleme ve araştırma yapıldığı gerekçesi ile bozulmuş, İİK’nun 228. maddesi uyarınca iflastan doğan istihkak davalarında, dava açma süresinin istihkak iddiasının reddine dair kararın üçüncü kişiye tebliği ile başlayacağı, somut olayda davanın süresinde açıldığı ve işin esasına girilmesi gerektiği belirtilerek bozma kararı verilmiş; Mahkemece uyma kararı verilerek yapılan yargılama sonucunda: taraflarca takip edilmeyen davanın takipsiz bırakılmasından sonra üç aylık yasal süresi içerisinde yenilenmediği HMK’nun 150. maddesi uyarınca davanın açılmamış sayılmasına karar verilmesi gerektiği gerekçesi belirtildikten sonra davanın yenileninceye kadar işlemden kaldırılmasına karar verilmiş; hüküm, davalı alacaklı vekili tarafından temyiz edilmiştir.
 

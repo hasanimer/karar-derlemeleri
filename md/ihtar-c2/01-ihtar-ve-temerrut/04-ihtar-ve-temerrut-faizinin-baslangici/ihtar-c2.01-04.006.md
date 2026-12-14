@@ -190,7 +190,7 @@ SONUÇ: Yukarıda (1) numaralı bentte açıkalanan nedenlerle tarafların diğe
 
 ## Yargıtay 11. HD 2011/9105 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1030208700)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1030208700) ⚠ Bedesten künyesindeki karar tarihi (20.07.2011) metindeki hüküm tarihiyle (18.07.2011) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili, müvekkilinin "Anılarla Alpay" isimli yapımda "Sensizliğimin Şarkısı, Allahım Yeter" isimli müzik eserlerinin hak sahibi olduğunu, aynı zamanda “Anılarla Alpay” isimli yapımda yer alan diğer eserlerin yorumcusu ve icracı sanatçısı olduğunu, sözü edilen yapımın davalı tarafından müvekkilinden herhangi bir izin almaksızın çoğaltılarak piyasaya sürüldüğünü, bu durumun müvekkilinin FSEK'ten kaynaklanan haklarına tecavüz teşkil ettiğini ileri sürerek davalının vaki tecavüzün durdurulmasını, maddi ve manevi tazminatın davalıdan tahsilini, hüküm özetinin ilanını talep ve dava etmiştir.
 

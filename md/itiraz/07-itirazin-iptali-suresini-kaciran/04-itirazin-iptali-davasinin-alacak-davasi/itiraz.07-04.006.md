@@ -73,7 +73,7 @@ SONUÇ:Hükmün yukarıda iki nolu bentte yazılı nedenle vekalet ücretine has
 
 ## Yargıtay 3. HD 2012/6136 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/588684000)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/588684000) ⚠ Bedesten künyesindeki karar tarihi (07.03.2012) metindeki hüküm tarihiyle (08.03.2012) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili dilekçesinde; davalı hakkında kaçak elektrik bedelinin tahsili için giriştikleri takibe davalının gerçek dışı iddialarla itiraz ettiğini, davalının kaçak elektrik kullandığı halde bu güne dek ödeme yapmadığını belirterek 5.964.47 TL alacağın yasal faiziyle birlikte davalıdan tahsilini istemiştir.Davalı cevabında, talep edilen dönemdeki borcun kendisinden önceki malike ait olduğunu savunarak davanın reddini dilemiştir.
 

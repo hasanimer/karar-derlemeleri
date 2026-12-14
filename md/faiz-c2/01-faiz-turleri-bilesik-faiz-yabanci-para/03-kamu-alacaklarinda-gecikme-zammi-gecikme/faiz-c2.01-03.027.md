@@ -390,7 +390,7 @@ SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 3. HD 2015/16411 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/146756000)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/146756000) ⚠ Bedesten künyesindeki karar tarihi (22.10.2015) metindeki hüküm tarihiyle (15.10.2015) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalı vekili cevap dilekçesinde; davacının tebliğ edilen faturaya 8 gün içinde itiraz etmediğini, husumet, yetki ve zamanaşımı itirazlarında bulunarak davanın reddini istemiştir.
 

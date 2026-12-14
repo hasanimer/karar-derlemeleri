@@ -224,7 +224,7 @@ Yargıtay ilamında benimsenen gerektirici sebeplere, kararın henüz tebliğine
 
 ## Yargıtay 11. HD 2010/5886 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018860400)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018860400) ⚠ Bedesten künyesindeki karar tarihi (26.05.2010) metindeki hüküm tarihiyle (18.05.2010) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Ancak, ... karşı davasında; Şeker Leasing’den alınan malların toplam bedelinin 144.805.000.000 TL olduğu, taraflar arasında düzenlenen 28.8.1998 tarihli protokole göre 36.627.000.000 TL.’nı ... ve bakiye 108.177500.000 TL’nı ...’ın ödediğini, ...' nın ödediği miktarın müvekkili ...’in ödediği miktardan mahsubu ile (108.177.500.000TL – 36.627.000.000 TL) = 71.550.000.000 TL’nın faizi ile davalı-karşı davacıdan tahsilini talep etmiştir. Mahkemece, Laesing bedeli 144.805.000.000 TL olduğu, ana dava ile kabulüne karar verilen 36.627.500.000 TL’nin ...tarafından ödendiği ve karşılığında ...’den aynı miktarlı senet alındığı, bu hali ile Leasing bedelinden 36.627.500.000 TL’sinin ...tarafından ödenmiş olduğu, aynı miktarda ...’in ödeme yapması gerektiği, ikisinin toplamının 73.255.000.000 TL olup, protokol uyarınca bunun tamamını ödeyen ...’in yine protokol uyarınca %50’si olan 36.627.500.000 TL’nın davacı-karşı davalı ...’dan faizi ile tahsiline karar verilmiştir. Oysa karşı dava dilekçisinde 28.8.1998 tarihli protokolün ( c ) bendinde düzenlenen FİNANSAL KİRALAMA başlıklı bölümde, 73.255.000.000 TL olarak gösterilen önceden ...LTD. Şti. tarafından ödenen miktara yönelik bir dava yoktur.
 Kaldı ki, protokolün bu maddesi uyarınca ...’a verilen teminat senedi Adana 1. Asliye Ticaret Mahkemesinin 2000/687-2002/1059 sayılı dosyasında dava konusu olduğu da anlaşılmaktadır. Bu durumda mahkemece, karşı dava dilekçesindeki talep dikkate alınmak suretiyle işin esası hakkında karar verilmesi gerekirken, yazılı şekilde HUMK.74. madde hükmüne aykırı olarak talep aşılmak suretiyle karar verilmesi doğru görülmemiş, kararın davacı-karşı davalı ... yararına bozulmasına karar vermek gerekmiştir.
@@ -255,7 +255,7 @@ Davalı ... Kiralama AŞ.’nin temyizi yönünden dava konusu ipoteğe ilişkin
 
 ## Yargıtay 19. HD 2008/10374 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/888440800)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/888440800) ⚠ Bedesten künyesindeki karar tarihi (31.10.2008) metindeki hüküm tarihiyle (28.10.2008) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 3226 Sayılı Finansal Kiralama Kanunu’nun 16. maddesine göre, finansal kiralama konusu malın kiracıya teslim edilmemesi halinde B.K.nun 106. maddesi hükmü uygulanır. Finansal Kiralama şirketi anılan hüküm uyarınca sözleşme konusu malı kiracıya teslim etmesi gerekir. Finansal Kiralama Sözleşmesi’ne konu malın teslim edildiği kanıtlanamadığına
 

@@ -125,7 +125,7 @@ SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 15. HD 2012/8142 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/486071300)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/486071300) ⚠ Bedesten künyesindeki karar tarihi (26.12.2012) metindeki hüküm tarihiyle (25.12.2012) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Dava, yüklenici tarafından açılmış olup arsa payı karşılığı inşaat yapım sözleşmesi uyarınca tapu iptâli ve tescil istemine ilişkindir.
 

@@ -241,7 +241,7 @@ Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeple
 
 ## Yargıtay 2. HD 2021/4166 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/682152300)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/682152300) ⚠ Bedesten künyesindeki karar tarihi (31.05.2021) metindeki hüküm tarihiyle (07.06.2021) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Mahkemece, davacı kadının kardeşinin erkeğe şiddet uyguladığı, davalı erkeğin ise; eşine ve müşterek çocuklara fiziksel şiddet uyguladığı, eşine hakaret ettiği gerekçesiyle evlilik birliğinin temelinden sarsılmasında, erkeğin ağır kusurlu olduğu kabul edilerek, tarafların boşanmalarına karar verilmiştir. Ancak somut olaya göre kadının kardeşinin erkeğe şiddet uygulaması vakıası, kadına kusur olarak yüklenemez. Gerçekleşen bu duruma göre, boşanmaya sebep olan olaylarda davalı erkeğin tamamen kusurlu olduğunun kabulü gerekir. O halde davalı erkeğin ağır kusurlu olduğu kabul edilmesi doğru bulunmayıp bozmayı gerektirmiştir.
 

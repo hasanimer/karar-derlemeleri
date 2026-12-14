@@ -35,7 +35,7 @@ Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeple
 
 ## Yargıtay 2. HD 2021/3263 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/661337000)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/661337000) ⚠ Bedesten künyesindeki karar tarihi (20.04.2021) metindeki hüküm tarihiyle (26.04.2021) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Dosyadaki yazılara, kararın dayandığı delillerle kanuna uygun sebeplere ve özellikle mahkemece kabul edilen ve gerçekleşen kusurlu davranışlarının yanında davalı erkeğin davacı kadına sürekli olarak fiziksel şiddet uygulamak suretiyle de kusurlu olduğunun ancak yine de evlilik birliğinin temelinden sarsılmasına yol açan olaylarda davalı erkeğin ağır kusurlu olduğunun anlaşılmasına göre, tarafların yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlere yükletilmesine, peşin alınan harcın mahsubuna ve 292.10'ar TL. temyiz başvuru harcı peşin alındığından başkaca harç alınmasına yer olmadığına, dosyanın ilk derece mahkemesine, karardan bir örneğinin ilgili bölge adliye mahkemesi hukuk dairesine gönderilmesine kesin olarak oybirliğiyle karar verildi.26.04.2021 (Pzt.)…
 

@@ -246,7 +246,7 @@ fıkrasının 3. bendinde yer alan “Mahcuz malların değeri olan 20.000,00.-Y
 
 ## Yargıtay 17. HD 2009/7720 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/868363500)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/868363500) ⚠ Bedesten künyesindeki karar tarihi (19.11.2009) metindeki hüküm tarihiyle (12.11.2009) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı (alacaklı) vekili, Muğla 1. İcra Müdürlüğü’nün 2007/3408 Esas sayılı dosyasında yapılan 02.11.2007 günlü haciz sırasında, davalı üçüncü kişi şirket ortağının ileri sürdüğü istihkak iddiasının gerçeği yansıtmadığını, sunulan faturaların borçlu şirket tarafından düzenlendiğini ve haciz mahallinde borçluya ait evrakların görüldüğünü belirterek, danışıklı yapılan istihkak iddiasının reddine karar verilmesini istemiştir.
 

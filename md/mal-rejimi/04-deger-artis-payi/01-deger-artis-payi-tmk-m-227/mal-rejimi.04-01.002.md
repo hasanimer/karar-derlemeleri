@@ -262,7 +262,7 @@ SONUÇ: Temyiz olunan kararın yukarıda (2) nolu bentte gösterilen nedenlerle 
 
 ## Yargıtay 2. HD 2016/8833 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/202741500)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/202741500) ⚠ Bedesten künyesindeki karar tarihi (03.05.2016) metindeki hüküm tarihiyle (02.05.2016) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı-karşı davalı kadın, dava dilekçesinde; fazlaya ilişkin haklarını saklı tutarak 70 adet çeyrek altın, 12 yarım altın, 3 adet ata lira, 1 adet 2,5 lira altın ve 6 adet toplam 72 gr bileziğin aynen, aynen iade mümkün olmadığı takdirde bedelini talep etmiştir. Mahkemece belirtilen bu ziynetlere yönelik talep kabul edilmiş; ancak "dava dilekçesinde talep edilmeyen 1 adet incili kolye ve 2 adet incili bileklik bedeli" için de kabul kararı verilmiştir. Hakim tarafların talep sonuçlarıyla bağlıdır; ondan fazlasına karar verilemez ( HMK m.
 

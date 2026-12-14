@@ -38,7 +38,7 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalılar vekilinin temyiz itirazlar�
 
 ## Yargıtay 13. HD 2015/23475 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/174795300)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/174795300) ⚠ Bedesten künyesindeki karar tarihi (03.07.2015) metindeki hüküm tarihiyle (06.07.2015) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı, davalıdan sağladığı kredi ile dava dışı firmadan bir daire satın almak için sözleşme imzaladığını, tapusunu da aldığını ancak dava dışı yüklenicinin inşaata başlama tarihinden itibaren 12 ay sonra yani 2011 yılının Haziran ayında teslim etmesi gereken daireyi ihtarına rağmen teslim etmediğini, yüklenici şirkete 29.500TL peşin ödeme yaptığını, davalı bankanın bu daire nedeniyle sözleşmeyi garantör olarak imzaladığı krediden dolayı kredi miktarı kadar müteselsil sorumlu olduğunu, zamanında teslim edilmeyen daireden dolayı kira alacağı bedelinin, dava dışı şirkete yaptığı peşin ödemenin, kredi dosya masraflarının, aylık 714,70 TL den ödediği 25 taksit kredi ödemelerinin tespiti ile tahsiline, dilekçesinin 8. bendinde yazılı diğer zararların tespit edilerek fazlaya ilişkin hakları saklı kalmak kaydı ile şimdilik 500 TL belirsiz alacağın dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 

@@ -29,7 +29,7 @@ Boşanma sebebiyle maddi ve manevi tazminata hükmedilebilmesi için tazminat ta
 
 ## Yargıtay 2. HD 2016/14423 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/327368600)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/327368600) ⚠ Bedesten künyesindeki karar tarihi (01.11.2016) metindeki hüküm tarihiyle (03.11.2016) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Dava, Türk Medeni Kanununun 166/son maddesine yöneliktir. Fiili ayrılığa esas ilk boşanma davası; taraflardan davacı erkek tarafından, Türk Medeni Kanununun 166/1-2. maddesinde düzenlenen evlilik birliğinin sarsılması nedenine dayalı olarak açılmış ve dava, taraflar arasındaki geçimsizliğin ispatlanamadığından bahisle reddedilmiştir. Gerek ilk davada gerekse davalı kadın tarafından açılan tedbir nafakası talebine yönelik ... 1. Asliye (Aile) Hukuk Mahkemesinin 2013/453 esas ve 2014/190 karar sayılı dosyası ile temyize konu bu davada toplanan delillerle davacı erkeğin evi terk ederek gittiği ve birlik görevlerini yerine getirmediği anlaşılmaktadır. İlk davanın açılmasından sonra tarafların biraraya geldikleri iddia edilmediği gibi, fiili ayrılık döneminde kadından kaynaklanan ve ona kusur olarak yüklenebilecek yeni bir maddi olayın varlığı da kanıtlanamamıştır. Öyleyse davalı kadına bir kusur yüklenemez. Bu durumda; evlilik birliğinin sarsılmasını gerektiren olaylarda, ilk davayı da açarak boşanma sebebi yaratan davacı erkek tamamen kusurludur.
 Durum böyleyken; mahkeme gerekçesinde davalı kadın tarafından “Süresinde tanık bildirilmediğinden kusurun belirlenemediği” tespiti hatalı olup bozmayı gerektirmiştir.

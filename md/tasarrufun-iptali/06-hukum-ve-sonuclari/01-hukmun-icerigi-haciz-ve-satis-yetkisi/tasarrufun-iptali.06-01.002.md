@@ -198,7 +198,7 @@ Bursa 1. İcra Hukuk Mahkemesinin 16.05.2024 tarih ve 2023/481 E.-2024/287 K. sa
 
 ## Yargıtay 4. HD 2025/8148 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177251400)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177251400) ⚠ Bedesten künyesindeki karar tarihi (21.05.2025) metindeki hüküm tarihiyle (22.05.2025) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalı ... ... oto galericilik yaptığını, davalı borçluyu tanımadığını, hatta araçları devraldığı gün davalı borçluya da kendisinin başka bir araç sattığını beyan ederek davanın reddini talep etmiştir.
 

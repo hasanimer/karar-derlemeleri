@@ -210,7 +210,7 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 11. HD 2011/9109 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1030250700)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1030250700) ⚠ Bedesten künyesindeki karar tarihi (20.07.2011) metindeki hüküm tarihiyle (19.07.2011) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili, müvekkilinin davalı ... şirketine Avrupa Ülkeleri Muafiyetli Seyahat Vize Sigortası ile sigortalı olduğunu, poliçenin amacının yurt dışında seyahat eden Türk vatandaşlarını her türlü kaza ve yaralanma ve ölüm haline karşı sigortalamak olduğunu, müvekkilinin Almanya’da iken rahatsızlandığını ve kalbine pil takıldığını, bu nedenle toplam 26.839,27 Euro masraf yapıldığını, rizikonun davalıya ihbarına rağmen sigorta bedelinin ödenmediğini ileri sürerek anılan miktarın faizi ile davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 

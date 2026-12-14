@@ -93,7 +93,7 @@ Davalının, bu yöne ilişkin temyiz itirazları yerindedir. Kabulüyle, hükm�
 
 ## Yargıtay 1. HD 2013/16428 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/255110000)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/255110000) ⚠ Bedesten künyesindeki karar tarihi (21.11.2013) metindeki hüküm tarihiyle (25.11.2013) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Dava, muris muvazaası hukuksal nedenine dayalı tapu iptal, tescil olmadığı takdirde tenkis isteğine ilişkindir.
 

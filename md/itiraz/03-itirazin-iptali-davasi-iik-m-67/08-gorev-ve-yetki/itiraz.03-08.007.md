@@ -113,7 +113,7 @@ ibaresinin bulunduğu, bu nedenle sözleşmedeki yetki şartı ile münhasır ye
 
 ## Tekirdağ BAM 2. HD 2026/870 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208109500)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208109500) ⚠ Bedesten künyesindeki karar tarihi (24.04.2026) metindeki hüküm tarihiyle (16.04.2026) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 …
 

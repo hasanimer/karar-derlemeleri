@@ -95,7 +95,7 @@ Ankara 9. Asliye Ticaret Mahkemesi'nin 17/12/2019 tarih 2018/941 Esas 2019/1053 
 
 ## İstanbul BAM 43. HD 2022/1202 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847936900)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847936900) ⚠ Bedesten künyesindeki karar tarihi (01.11.2022) metindeki hüküm tarihiyle (04.11.2022) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 İLK DERECE MAHKEMESİ KARARI:İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "Yapılan yargılama, toplanan deliller ve bilirkişi raporları ile davacı ile davalı arasında imzalanan sözleşme hükümleri uyarınca davalının davacıya ait ürünleri satma taahhüdünde ancak sözleşmeye aykırı davrandığı, bu nedenle davacı tarafından davalıya gönderilen Kadıköy ...
 
@@ -176,7 +176,7 @@ Davacı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun
 
 ## İstanbul BAM 43. HD 2021/1438 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/704970200)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/704970200) ⚠ Bedesten künyesindeki karar tarihi (24.11.2021) metindeki hüküm tarihiyle (25.11.2021) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ İlk derece mahkemesince yapılan yargılama ve alınan bilirkişi raporu doğrultusunda, tarafların cari hesapları arasındaki farklılığın takibe konu edilen faturalardan kaynaklandığı, anlaşmazlık konusu olan faturalara ilişkin imzalı olan sevk irsaliyelerinin isticvap davetiyesi ile davalı tarafa tebliğ edildiği, davalı tarafın duruşmaya katılmadığı, bu hali ile imzalı sevk irsaliyeleri bakımından fatura alacağının ispat edildiği, sevk irsaliyesinde imza bulunmayan faturalar bakımından (5.611,90TL bedelli, 112,75 TL bedelli, 2.748,08 TL bedelli) bakımından ise davacı tarafın yemin delili bulunmadığı, bu hali ile davanın imzasız ve BA formunda da yer almayan 3 adet fatura toplamından geriye kalan (18.161,51 TL - 8472,73 TL) 9.689,04 TL asıl alacak bakımından talebin kabul edildiği gerekçesiyle davanın kısmen kabulüne, davalının itirazının 9.689,04 TL asıl alacak, 2.948,83 TL işlemiş faiz üzerinden devamına, asıl alacağa takip tarihinden itibaren avans faizi işletilmesine, fazlaya ilişkin taleplerin reddine ve davacı yararına %20'si oranında icra inkar tazminatına karar verilmiştir.
 

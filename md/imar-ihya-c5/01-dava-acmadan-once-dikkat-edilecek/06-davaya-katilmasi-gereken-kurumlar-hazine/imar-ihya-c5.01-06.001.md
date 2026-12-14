@@ -41,7 +41,7 @@ Asıl davada davacılar ...ve arkadaşları vekili ile davalı ... İdaresi ve d
 
 ## Yargıtay HGK 2021/932 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/681579300)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/681579300) ⚠ Bedesten künyesindeki karar tarihi (06.07.2021) metindeki hüküm tarihiyle (07.07.2021) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili dava dilekçesinde; müvekkilinin 11.07.2011 tarihinde ...'ndan tapusuz taşınmazın satış ve zilyetliğin devri sözleşmesi ile köyiçi mevkiinde kain yaklaşık 410 m2 yüzölçümünde, doğusu: mahalle cami, batısı: yol, kuzeyi: ... varisleri kullanımındaki yer, güneyi: yol ve gerisi satıcıya ait olan 594 parselde kayıtlı taşınmaz ile çevrili yeri devraldığını, satıcı ...'nun 40 yılı aşkın bir süre önce taşınmazı imar ve ihya ederek tarım arazisi hâline getirdiğini ve aralıksız nizasız malik sıfatıyla zilyet olduğunu, ... yönünden Türk Medeni Kanunu'nda öngörülen zilyetlikle kazanma koşullarının oluştuğunu, ...'nda geçen zilyetlik süresi ile kazanılan mülkiyet hakkı müvekkiline devredildiğinden sınırları belirtilen taşınmazın müvekkili adına kayıt ve tesciline karar verilmesini istemiştir.
 

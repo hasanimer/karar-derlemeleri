@@ -199,7 +199,7 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenle davalının sair temy
 
 ## Yargıtay 13. HD 2015/16043 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/175837100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/175837100) ⚠ Bedesten künyesindeki karar tarihi (18.05.2015) metindeki hüküm tarihiyle (10.05.2015) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı, davalı Bankadan konut kredisi kullandığını, kendisinden “dosya masrafı” “erken kapama bedeli” adı altında 3.924,25 TL kesinti yapıldığını, ileri sürerek, haksız olarak tahsil edilen toplam 3.924,25 TL’nin faizi ile birlikte tahsiline karar verilmesini istemiştir.
 

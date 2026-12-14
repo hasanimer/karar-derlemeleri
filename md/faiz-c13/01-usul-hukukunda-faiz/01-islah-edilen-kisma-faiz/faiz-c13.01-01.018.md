@@ -164,7 +164,7 @@ SONUÇ:Birinci bentte açıklanan nedenlerle davalının tüm, davacının sair 
 
 ## Yargıtay 15. HD 2011/7495 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/489753100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/489753100) ⚠ Bedesten künyesindeki karar tarihi (14.12.2011) metindeki hüküm tarihiyle (16.12.2011) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 E., 2008/1513 K.). Anılan Yasa’nın 128. maddesi uyarınca zamanaşımı eserin teslim tarihinden başlar. (15.H.D 27.05.2008 gün ve 2007/4804 E.-2008/3394 K.). Somut olayda dairenin teslimine dair herhangi bir belge bulunmadığı gibi esasen teslim yapıldığı da iddia edilmemiştir. O halde teslim kanıtlanamadığına göre dava tarihinde alacağın muaccel olduğu kabul edilerek bilirkişi raporunda saptanan daire değeri olan 70.621,00 TL’nin dava ve ıslah tarihleri gözetilerek faiziyle tahsiline karar verilmesi gerekirken, zamanaşımından bahisle ıslah ile istenen miktarın reddine karar verilmesi usul ve yasaya aykırı olmuş, bozulması uygun bulunmuştur.
 

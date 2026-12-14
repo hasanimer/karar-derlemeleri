@@ -171,7 +171,7 @@ SONUÇ: Yukarıda açıklanan nedenlerle İstanbıul Bölge Adliye Mahkemesi 17.
 
 ## Yargıtay 3. HD 2024/2191 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1088787000)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1088787000) ⚠ Bedesten künyesindeki karar tarihi (11.09.2024) metindeki hüküm tarihiyle (18.09.2024) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili; kiralananda 09.11.2009 tarihinde çıkan yangının kiracı olan davalının yatak odasında başladığını, yangına odaya yan odadan çekilen kablo üzerinden beslenen elektrikli alıcıların açık bırakılması ya da meydana gelen arızanın neden olduğunu, kiralananın kullanılamaz durumda olduğunu, yapılan tespit sonucu bilirkişilerce 15.962,00 TL zarar belirlenmiş ise de hasarın daha büyük olduğunu ileri sürerek; fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 50.000,00 TL'nin dava tarihinden itibaren yasal faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 

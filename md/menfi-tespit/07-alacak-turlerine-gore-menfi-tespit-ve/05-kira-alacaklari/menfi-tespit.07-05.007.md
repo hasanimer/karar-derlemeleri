@@ -103,7 +103,7 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle hükmün HUMK.nun 428. m
 
 ## Yargıtay 3. HD 2019/4913 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/513027200)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/513027200) ⚠ Bedesten künyesindeki karar tarihi (23.05.2019) metindeki hüküm tarihiyle (16.05.2019) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Mahkemece; davacı-karşı davalının taşınmazı süresinden önce tahliye ettiği, taşınmazın anahtarını teslim ettiğine ve taşınmazı tahliyesine ilişkin gerekçeleri ...
 

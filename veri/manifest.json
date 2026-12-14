@@ -28,13 +28,13 @@
     {
       "alan": "Borçlar ve sözleşmeler",
       "baslik": "Kira Hukuku Emsal Kararlar",
-      "bayt": 5723194,
+      "bayt": 5723193,
       "dosya": "kararlar/kira.jsonl.gz",
       "kayit": 14949,
       "kod": "kira",
       "md": "md/kira/",
       "sayfa": 5668,
-      "sha256": "5309e56d897f3a0323ade2207bd288fae63df8e59d4848e504e9444a1139668a",
+      "sha256": "03f1b300a90b58e9242b23c32a372a18bc9c17141abe4c9eea6b1b0d251c8fa9",
       "surum": "V7"
     },
     {
@@ -160,13 +160,13 @@
     {
       "alan": "Borçlar ve sözleşmeler",
       "baslik": "Faize İlişkin Emsal Kararlar — Cilt 1",
-      "bayt": 1613963,
+      "bayt": 1613964,
       "dosya": "kararlar/faiz-c1.jsonl.gz",
       "kayit": 3072,
       "kod": "faiz-c1",
       "md": "md/faiz-c1/",
       "sayfa": 1772,
-      "sha256": "8305f42ce37bb7c9deaee3c0ab7780a50fbb33d2fc387201b42cd69a23ed896d",
+      "sha256": "d38451f96b70e27e8636584a6fa00579ad77d5ccd7062c6ad5cd16429dba1553",
       "surum": "Cilt 1"
     },
     {
@@ -280,13 +280,13 @@
     {
       "alan": "Borçlar ve sözleşmeler",
       "baslik": "Faize İlişkin Emsal Kararlar — Cilt 11",
-      "bayt": 646031,
+      "bayt": 646030,
       "dosya": "kararlar/faiz-c11.jsonl.gz",
       "kayit": 1537,
       "kod": "faiz-c11",
       "md": "md/faiz-c11/",
       "sayfa": 774,
-      "sha256": "0bbeef62bc6cde6c4f669da65ae12b731fa31bc4e017cc976bb574049d795562",
+      "sha256": "3626d4039ad298b89e706d3f5719aca61b29224f862efd6f6d082b5da99e8c28",
       "surum": "Cilt 11"
     },
     {
@@ -436,13 +436,13 @@
     {
       "alan": "Taşınmaz ve eşya hukuku",
       "baslik": "Kat Mülkiyeti Hukukuna İlişkin Emsal Kararlar",
-      "bayt": 1654538,
+      "bayt": 1654541,
       "dosya": "kararlar/kat-mulkiyeti.jsonl.gz",
       "kayit": 5711,
       "kod": "kat-mulkiyeti",
       "md": "md/kat-mulkiyeti/",
       "sayfa": 1813,
-      "sha256": "a4f100310d1f27b89d58d8a415a1a1df3705f78245d1848170c9e1ddd980cb44",
+      "sha256": "70932c336d68977e4b5ed2a427b621f3d3114c7379d6afa4eda19d0632a163ca",
       "surum": null
     },
     {
@@ -640,13 +640,13 @@
     {
       "alan": "İcra ve iflas hukuku",
       "baslik": "İcra Hukukunda Şikâyete İlişkin Emsal Kararlar",
-      "bayt": 4282479,
+      "bayt": 4282476,
       "dosya": "kararlar/sikayet.jsonl.gz",
       "kayit": 9903,
       "kod": "sikayet",
       "md": "md/sikayet/",
       "sayfa": 4661,
-      "sha256": "5269704f686f39c025b13ff4a1c50a99ef856e591bb8af6c1d2a7dfd2a6d6409",
+      "sha256": "2b20ae6901df0e16e4a72ccfa6ea9ba360367011e93f91a7331586cd213cb2ad",
       "surum": null
     },
     {
@@ -688,25 +688,25 @@
     {
       "alan": "İcra ve iflas hukuku",
       "baslik": "Kambiyo Senetlerine İlişkin Emsal Kararlar",
-      "bayt": 4195507,
+      "bayt": 4195498,
       "dosya": "kararlar/kambiyo.jsonl.gz",
       "kayit": 6667,
       "kod": "kambiyo",
       "md": "md/kambiyo/",
       "sayfa": 4351,
-      "sha256": "30e23dd3bf5072c70ecc330d19c933f2324467c21430690f0a87dd8d93f7af9c",
+      "sha256": "db94788511c424ff4f80bc78f5c085b75c71ea1651053b0d275551873d758065",
       "surum": null
     },
     {
       "alan": "Tazminat ve sorumluluk",
       "baslik": "Malpraktis Davalarına İlişkin Emsal Kararlar",
-      "bayt": 5206610,
+      "bayt": 5206594,
       "dosya": "kararlar/malpraktis.jsonl.gz",
       "kayit": 6750,
       "kod": "malpraktis",
       "md": "md/malpraktis/",
       "sayfa": 5230,
-      "sha256": "944ab3acf39a81c6f6235e046746d4d0e4726a95d8d841133bb45df915ce3ee9",
+      "sha256": "dab4c4b55030b968ecf435c1ee053fab8c784a6f984ebe49577bc68261bfc750",
       "surum": null
     },
     {

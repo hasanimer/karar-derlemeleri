@@ -69,7 +69,7 @@ Yabancı mahkeme veya hakem heyeti tarafından verilen bir karar ile tespit edil
 
 ## İstanbul BAM 14. HD 2020/917 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/597805500)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/597805500) ⚠ Bedesten künyesindeki karar tarihi (17.09.2020) metindeki hüküm tarihiyle (07.09.2020) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Buna göre, “kesinleşmiş” ve “icra kabiliyeti kazanmış” veya “taraflar için bağlayıcı olan” yabancı hakem kararlarının tenfiz şartları, New York Sözleşmesi'ne paralel olarak düzenlenmiştir.MÖHUK'un 60/1. maddesinde "Kesinleşmiş ve icra kabiliyetini kazanmış veya taraflar için bağlayıcı olan yabancı hakem kararları tenfiz edilebilir." Aynı Yasa'nın 61. maddesine ve New York Sözleşmesi'nin IV. maddesine göre ise yabancı bir hakem kararının tenfizini isteyen tarafın dilekçesine tahkim sözleşmesi veya şartının aslı yahut usulüne göre onanmış örneğini, hakem kararının usulen kesinleşmiş ve icra kabiliyeti kazanmış veya taraflar için bağlayıcılık kazanmış aslı veya usulüne göre onanmış örneğini, sayılan belgelerin tercüme edilmiş ve usulen onanmış örneklerini eklemek zorundadır.Davacı vekili açmış olduğu iş bu davada, tahkim sözleşmesinin aslının onanmış sureti ile tercümesini, yabancı hakem kararının apostil şerhli ve tercümesi yapılmış belge örneklerini ibraz etmiştir.
 

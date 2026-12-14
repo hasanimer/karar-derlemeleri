@@ -105,7 +105,7 @@ e) Bilirkişi raporunda 5.416.67 TL olarak hesaplanan yıllık izin ve ücret al
 
 ## Yargıtay 11. HD 2015/10259 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/127000600)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/127000600) ⚠ Bedesten künyesindeki karar tarihi (09.10.2015) metindeki hüküm tarihiyle (08.10.2015) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacılar vekili asıl davada, müvekkillerinin büyükbabaları H.. K..'den vasiyetname ile miras kalan E. Sanayi A.Ş.'ne ait hisse senetlerini "talep ve teslim almaya, bu hisse senetlerinin temettülerini talep ve teslim almaya" babaları Z.
 

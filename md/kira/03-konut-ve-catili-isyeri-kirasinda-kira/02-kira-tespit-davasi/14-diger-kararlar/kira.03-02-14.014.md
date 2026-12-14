@@ -162,7 +162,7 @@ yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hü
 
 ## Yargıtay 13. HD 2012/5944 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/751084300)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/751084300) ⚠ Bedesten künyesindeki karar tarihi (09.03.2012) metindeki hüküm tarihiyle (08.03.2012) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davanın kiracılık sıfatının tespiti davası olduğu anlaşılmaktadır. Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 9. maddesi, kira tespiti davalarında tespit olunan kira bedeli farkının bir yıllık tutarı üzerinden Tarifenin üçüncü kısmı gereğince hesaplanacak miktarın tamamı, vekalet ücreti olarak hükmolunur ve Bu miktarlar, Tarifenin ikinci kısmının ikinci bölümünde davanın görüldüğü mahkemeye göre belirlenmiş bulunan ücretten az olamaz hükmünü ihtiva etmektedir. Bu noktada Yerel mahkemece davacının payına düşen kira bedelinin bir yıllık tutarı üzerinden nispi vekalet ücreti taktir edilmesi gerekirken ; taşınmazın 39 aylık kira bedelinin tamamı üzerinden nispi vekalet ücreti takdir edilemesi yasal görülmeyip bozma nedenidir.
 

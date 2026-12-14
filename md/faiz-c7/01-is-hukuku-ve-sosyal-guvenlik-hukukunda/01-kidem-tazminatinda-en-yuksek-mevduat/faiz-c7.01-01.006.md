@@ -532,7 +532,7 @@ istemin reddine” rakam ve sözcüklerinin yazılmasına ve hükmün bu şekild
 
 ## Yargıtay 9. HD 2015/13072 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/155253000)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/155253000) ⚠ Bedesten künyesindeki karar tarihi (02.04.2015) metindeki hüküm tarihiyle (01.04.2015) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı, emekli olmak için iş akdini feshettiğini ileri sürerek, kıdem tazminatı ile izin ücreti, fazla çalışma ücreti ve genel tatil ücreti alacaklarını talep etmiştir.
 

@@ -271,7 +271,7 @@ SONUÇ:Yukarıda 1. bentte açıklanan nedenlerle davalı iş sahibinin sair tem
 
 ## Yargıtay 4. HD 2011/1760 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/657293900)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/657293900) ⚠ Bedesten künyesindeki karar tarihi (24.02.2011) metindeki hüküm tarihiyle (23.02.2011) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davaya konu edilen zarar, haksız eylemden kaynaklanmakta olup yasal faize karar verilmesi gerekirken zarar tutarına reeskont faizi uygulanmış olması doğru değildir. Ne var ki bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden HUMK 438. maddesi uyarınca karar düzeltilerek onanmalıdır.
 

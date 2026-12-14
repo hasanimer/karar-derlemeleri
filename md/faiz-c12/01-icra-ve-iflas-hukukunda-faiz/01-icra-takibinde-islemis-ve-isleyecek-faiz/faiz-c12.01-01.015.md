@@ -376,7 +376,7 @@ SONUÇ : Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 13. HD 2011/13202 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/755928800)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/755928800) ⚠ Bedesten künyesindeki karar tarihi (28.09.2011) metindeki hüküm tarihiyle (12.09.2011) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı, murislerinin trafik kazasında ölmeleri üzerine 16.11.2007 tarihinde davalı avukata vekalet verdiğini, dava dışı .... Sigorta A.Ş. tarafından hasar dosyası üzerinden ölüm başına 15.000.00.TL’ nın davalı avukata gönderildiğini ve bu paranın davalı tarafından bankadan çekilmesine rağmen kendisine ödenmesi gereken 11.250.00.TL’ nın davalı tarafından ödenmemesi üzerine davalıyı Azlettiğini ve aleyhine 11.250.00.TL asıl alacağın 1.542.00.TL işlemiş faizi ile birlikte tahsili için icra takibi başlattığını ancak davalının haksız olarak itiraz ettiğini belirterek vaki itirazın iptali ile icra inkar tazminatına karar verilmesini istemiştir.
 

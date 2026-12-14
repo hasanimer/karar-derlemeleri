@@ -167,7 +167,7 @@ Miktar veya değeri kesinlik sınırını geçmeyen davalara ilişkin nihai kara
 
 ## Yargıtay 2. HD 2025/2198 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1155831000)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1155831000) ⚠ Bedesten künyesindeki karar tarihi (03.03.2025) metindeki hüküm tarihiyle (13.02.2025) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Diğer yandan gerek dosyadaki tanık beyanları, gerekse de davalı-davacı erkeğin ikrarından ziynet eşyalarının belli bir kısmının düğünde bir başkasından emanet olarak takıldığından bahisle davacı-davalı kadından geri alındığı anlaşılmaktadır. Dairemizin yerleşik içtihatlarına göre kaynağı ne olursa olsun kadına düğünde takılan kadına özgü ziynet eşyaları kadının kişisel malı kabul edilmektedir. Bu sebeple bilirkişi raporu doğrultusunda erkek tarafından emanet olarak alınıp kadına takıldığı ileri sürülen 1 adet künye ve 6 adet tanesi 10-12 gr ağırlığında bilezik yönünden de kabul kararı verilmesi gerekirken reddi doğru görülmemiş,bozmayı gerektirmiştir.
 

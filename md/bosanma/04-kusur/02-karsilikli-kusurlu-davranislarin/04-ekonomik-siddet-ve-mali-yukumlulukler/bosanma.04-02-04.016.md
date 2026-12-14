@@ -224,7 +224,7 @@ Tarafların tespit edilen ekonomik ve sosyal durumlarına, paranın alım gücü
 
 ## Yargıtay 2. HD 2013/14517 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/253193000)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/253193000) ⚠ Bedesten künyesindeki karar tarihi (27.05.2013) metindeki hüküm tarihiyle (28.05.2013) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle, boşanmaya sebep olan olaylarda tarafların eşit kusurlu olduğunun, davacı kadının çalıştığının sürekli ve düzenli gelirinin bulunduğunun ve tarafların ekonomik olarak aynı düzeyde olduklarının anlaşılmasına göre, yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, duruşma için takdir olunan 990 TL. vekalet ücretinin davacıdan alınıp davalıya verilmesine, aşağıda yazılı harcın temyiz edene yükletilmesine, peşin alınan harcın mahsubuna ve 103.50 TL. temyiz başvuru harcı peşin alındığından başkaca harç alınmasına yer olmadığına, işbu kararın tebliğinden itibaren onbeş gün içinde karar düzeltme yolu açık olmak üzere oybirliğiyle karar verildi.28.05.2013(Salı)…
 

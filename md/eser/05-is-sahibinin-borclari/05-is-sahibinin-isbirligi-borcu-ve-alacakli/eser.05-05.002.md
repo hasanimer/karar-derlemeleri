@@ -38,7 +38,7 @@ Bu durumda mahkemece az yukarıda bir kısmı yazılan sözleşme ile sözleşme
 
 ## Yargıtay 13. HD 2016/4244 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/219359800)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/219359800) ⚠ Bedesten künyesindeki karar tarihi (16.02.2016) metindeki hüküm tarihiyle (15.02.2016) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı; yeminli mali müşavir olarak çalıştığını, 05/01/2007 tarihinde davalı şirket ile bir yıllığına Denetim ve Tasdik Sözleşmesi yapıldığını, sözleşme bedelinin davalı şirketin yıllık cirosunun % 2 sinden az olmamak üzere aylık 1.400,00 TL + KDV olarak kararlaştırdıklarını, Sözleşmenin 8. maddesi uyarınca sözleşmenin sona ermesinin “en az 1 ay önce yazılı olarak bildirim koşuluna” bağlandığını, bildirimde bulunulmazsa sözleşmenin aynı süre için yenilenmiş sayılacağının hüküm altına alındığını, davalı firmanın sözleşmenin bu hükmünü göz ardı ederek herhangi bir fesih bildiriminde bulunmadan 2008 yılı ücretini ödemediğini, noterden çekilen ihtarnameye de cevap vermeyerek ödeme yapmadığını ileri sürerek KDV dâhil 19.824,00 TL olan yıllık sözleşme hizmet bedeli olan alacağının 01/01/2008 tarihinden itibaren işleyecek yasal faizi ile birlikte tahsilini istemiştir.
 
@@ -119,7 +119,7 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan hükmün davalılar yarar
 
 ## Yargıtay 15. HD 2014/7241 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/105901100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/105901100) ⚠ Bedesten künyesindeki karar tarihi (12.12.2014) metindeki hüküm tarihiyle (11.12.2014) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Mahkemece bilirkişi kurulu tarafından düzenlenen 27.06.2012 tarihli rapor ve 30.11.2012 tarihli ek rapor benimsenerek davalının fesihte haksız olduğu kabul edilmiş ve 791.181,85 TL bakiye imalât bedeli, 70.707,26 TL sigorta primleri ve gecikme bedeli, 72.814,33 TL gecikme cezası ve kesin teminatın güncelleme faizi, 13.126,37 TL sözleşme masrafları olmak üzere toplam 986.916,06 TL alacağın davalıdan tahsiline karar verilmiştir.
 

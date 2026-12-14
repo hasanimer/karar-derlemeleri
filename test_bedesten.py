@@ -97,9 +97,99 @@ def main():
                 print(f"HATA: geçersiz kaldırma kaydı kabul edildi: {kotu}")
             except ValueError:
                 pass
+    # tarih denetimi: hüküm cümlesindeki tarih (bedesten_tarih_denetle.py)
+    from bedesten_tarih_denetle import hukum_tarihi, yazim_farki_mi
+    for metin, bek in HUKUM:
+        gel = hukum_tarihi(metin)
+        if gel != bek:
+            hata += 1
+            print(f"HATA: hüküm tarihi {metin[-60:]!r}: beklenen {bek!r}, gelen {gel!r}")
+    from bedesten_tarih_denetle import sinifla
+    for k, h, e, bek in SINIF:
+        if sinifla(k, h, e) != bek:
+            hata += 1
+            print(f"HATA: sinifla({k}, {h}, {e}) = {sinifla(k, h, e)} != {bek}")
+    for k, h, bek in (("2009-05-28", "2008-05-28", True), ("2016-05-05", "2016-12-05", True),
+                      ("2021-03-04", "2021-04-03", True), ("2025-02-24", "2025-02-26", False)):
+        if yazim_farki_mi(k, h) != bek:
+            hata += 1
+            print(f"HATA: yazim_farki_mi({k}, {h}) != {bek}")
+    from bedesten_tarih_denetle import etiketli_tarihler
+    for metin, bek in (("İSTİNAF KARAR TARİHİ: 25/03/2026 ... KARAR YAZIM TARİHİ : 26/03/2026", {"2026-03-25"}),
+                       ("KARAR TARİHİ : 17/03/2021 GEREKÇELİ KARARIN YAZILDIĞI TARİH : 19/03/2021", {"2021-03-17"}),
+                       ("İSTİNAF KARARININ VERİLDİĞİ TARİH: 08/04/2026", {"2026-04-08"}),
+                       ("Karar Tarihi: 06/02/2025", {"2025-02-06"})):
+        if etiketli_tarihler(metin) != bek:
+            hata += 1
+            print(f"HATA: etiketli_tarihler({metin!r}) = {etiketli_tarihler(metin)} != {bek}")
+    # şüpheli bağlantı satırı: tanınır, ayikla ile çıkar, md bağlantısız hâline döner
+    url = "https://mevzuat.adalet.gov.tr/ictihat/1145502000"
+    uyarili = BB.baglanti_satiri(url, "Bedesten künyesindeki karar tarihi (24.02.2025) metindeki hüküm tarihiyle "
+                                      "(26.02.2025) uyuşmuyor; metin bu künyeye ait olmayabilir.")
+    for s, bek in ((BB.baglanti_satiri(url), True), (uyarili, True), (uyarili + " ⚠ ikinci", False),
+                   (BB.ONEK + url + ") ", False), (BB.ONEK + url + ")x", False)):
+        if BB.baglanti_mi(s) != bek:
+            hata += 1
+            print(f"HATA: baglanti_mi({s!r}) != {bek}")
+    for kotu in ("", " boşluklu", "iki\nsatır", "⚠ iç içe"):
+        try:
+            BB.baglanti_satiri(url, kotu or " ")
+            hata += 1
+            print(f"HATA: geçersiz uyarı kabul edildi: {kotu!r}")
+        except ValueError:
+            pass
+    md = ["## Yargıtay 3. HD 2025/1035 K.", "", "alıntı", ""]
+    if BB.ayikla(md[:2] + [uyarili, ""] + md[2:])[0] != md:
+        hata += 1
+        print("HATA: uyarılı bağlantı satırı ayikla ile çıkmadı")
     if hata:
         sys.exit(f"test_bedesten.py: {hata} hata")
-    print(f"test_bedesten.py: {len(DURUMLAR)} başlık + 3 kaldırma denetimi geçti")
+    print(f"test_bedesten.py: {len(DURUMLAR)} başlık + 3 kaldırma + {len(HUKUM)} hüküm tarihi + bağlantı satırı denetimleri geçti")
+
+
+HUKUM = [
+    ("ONANMASINA, 1086 sayılı Kanun’un 440. maddesi gereğince karar düzeltme yolu açık olmak üzere, "
+     "26.02.2025 tarihinde oy birliğiyle karar verildi.", "2025-02-26"),
+    ("temyiz itirazlarının reddine 21.2.2001 gününde oybirliği ile karar verildi.", "2001-02-21"),
+    ("KESİN olmak üzere oy birliği ile karar verildi. 09/10/2025 Başkan Üye", "2025-10-09"),
+    ("oy birliği ile karar verildi.16/05/2025 ... Başkan ... *e-imzalıdır*", "2025-05-16"),
+    ("açıkça okunup usulen anlatıldı. 04/11/2025\n\nKatip ... Hakim ...", "2025-11-04"),
+    # karşı oy sonda: hüküm cümlesi yine bulunur
+    ("ONANMASINA, 13.05.2015 tarihinde oyçokluğuyla karar verildi.\n\nKARŞI OY\n... 20.10.2012 tarihli "
+     "dilekçesiyle ... sayın çoğunluğun görüşüne katılmıyorum.", "2015-05-13"),
+    # olay anlatımı ("karar verildiği", "karar verilmiştir") hüküm cümlesi sayılmaz
+    ("mahkemece 12.03.2019 tarihinde davanın reddine karar verildiği anlaşılmıştır.", None),
+    ("Mahkemece ilk olarak 25.6.2012 tarihinde karar verilmiş, bu karar bozulmuştur.", None),
+    ("Kararın tebliğinden itibaren 15 gün içinde temyiz yolu açık olmak üzere karar verildi.", None),
+    # hüküm cümlesinden sonraki kâtip damgası / yazım tarihi sayılmaz
+    ("BOZULMASINA, 28.05.2013 tarihinde oybirliğiyle karar verildi.\n\n31.05.2013 / AY", "2013-05-28"),
+    # aynı cümlede iki tarih: "karar verildi"ye en yakını
+    ("18.08.2006 tarihinde yapılan pay satışına ilişkin hükmün BOZULMASINA 5.4.2010 tarihinde oybirliğiyle karar verildi.",
+     "2010-04-05"),
+    ("17.03.2015 tarihinde yapılan birinci müzakerede, 24.03.2015 tarihinde yapılan ikinci müzakerede oyçokluğuyla "
+     "karar verildi.", "2015-03-24"),
+    # karşı oydaki alıntı hükmü ezmez
+    ("ONANMASINA, 26.02.2025 tarihinde oy birliğiyle karar verildi.\n\nKARŞI OY\nDairenin reddine karar verildi. "
+     "01/02/2019 tarihli kararı ...", "2025-02-26"),
+    ("Dair, oy çokluğu ile karar verildi.29/09/2025\n\nMUHALEFET ŞERHİ\n... 14.07.2025 tarihinde ... karar verildi.",
+     "2025-09-29"),
+    # gövdede alıntılanan eski karar (son 2.500 karakterin dışında) hüküm sayılmaz
+    ("16.05.1956 tarihinde ilk toplantıda ittifakla karar verildi. " + "gerekçe " * 400
+     + "10.01.2024. tarihinde oy birliğiyle karar verildi.", "2024-01-10"),
+    # hüküm cümlesi tanınmazsa son eşleşme alıntı olabilir; sinifla bunu uzak_tarih sayar
+    ("16.05.1956 tarihinde ilk toplantıda ittifakla karar verildi. " + "gerekçe " * 400
+     + "tarihinde oy birliğiyle karar verilmiştir.", "1956-05-16"),
+]
+
+SINIF = [
+    ("2025-02-24", "2025-02-26", set(), "farkli"),
+    ("2025-02-26", "2025-02-26", set(), "uyusuyor"),
+    ("2026-03-25", "2026-03-26", {"2026-03-25"}, "etiketli"),
+    ("2009-05-28", "2008-05-28", set(), "yazim_farki"),
+    ("2008-05-28", "2019-05-28", set(), "uzak_tarih"),
+    ("2024-01-10", "1956-05-16", set(), "uzak_tarih"),
+    ("2023-07-06", "2023-09-26", set(), "farkli"),
+]
 
 
 if __name__ == "__main__":

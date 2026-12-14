@@ -122,7 +122,7 @@ Mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2023/524 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/920484400)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/920484400) ⚠ Bedesten künyesindeki karar tarihi (25.01.2023) metindeki hüküm tarihiyle (26.01.2023) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili dava dilekçesinde; müvekkilinin dava dışı Marshall firmasının satış noktalarındaki yeni tabelaların imal ve montaj işini üstlendiğini, bununla ilgili olarak malzeme tedarik amaçlı davalı ile 09.12.2011 tarihinde bir sözleşme akdettiğini, davacının Marshall'a karşı edimini ifa ettikten sonra teslim ve montajdan itibaren bir yıl geçmemiş olmasına karşın, beyaz renkli PS malzemelerin çoğunda solma ve kararma tespit edildiğine dair bildirim aldığını, 11.06.2013 günlü ihtarla ayıp bildiriminde bulunduğunu, davalının malzemelerle ilgili olarak 2 yıl garanti vermesine karşın gerekeni yapmadığını, ortaya çıkan maddi zararın kapsamının yapılan araştırmalardan sonra meydana çıkabileceğini ileri sürerek şimdilik 1.000,00 TL maddi tazminat, 50.000,00 TL manevi tazminat ve alacaklı olduğu 6.500,00 TL'nin davalıdan tahsilini talep etmiş, 05.11.2018 tarihli dilekçesi ile talep artırımında bulunmuştur.
 

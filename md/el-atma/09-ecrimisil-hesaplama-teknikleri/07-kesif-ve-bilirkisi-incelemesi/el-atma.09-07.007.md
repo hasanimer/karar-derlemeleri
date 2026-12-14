@@ -247,7 +247,7 @@ Davacı vekilinin bu yönlere değinen temyiz itirazları yerindedir. Kabulüyle
 
 ## Yargıtay 1. HD 2016/1526 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/203999100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/203999100) ⚠ Bedesten künyesindeki karar tarihi (11.02.2016) metindeki hüküm tarihiyle (10.03.2016) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı, kayden paydaşı olduğu 201 ada 21 parsel sayılı taşınmaza davalı ...'nin su kuyusu açmak suretiyle elattığını, davalının elde ettiği suyu 3.kişilere satmak suretiyle gelir elde ettiği halde hiçbir bedel ödemediğini ileri sürerek, ecrimisile karar verilmesini istemiştir.
 

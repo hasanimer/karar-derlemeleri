@@ -72,7 +72,7 @@ SONUÇ: Yukarıda 1. bentte yazılı nedenlerle tarafların sair temyiz itirazla
 
 ## Yargıtay 15. HD 2014/4491 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/105925400)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/105925400) ⚠ Bedesten künyesindeki karar tarihi (26.06.2014) metindeki hüküm tarihiyle (03.07.2014) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı sözleşme konusu iş nedeniyle davalı idarece, birinci hakedişte 2006 yılı ödeneği için 15.04.2007 tarihinden 13.09.2009 hakediş tarihine kadar fiyat farkı ödenmesi gerekirken, bu ödemenin yapılmadığını, 2006 yılına ait olan 254.931,28 TL ödeneğin (1) nolu hakedişte tamamen fiyat farksız olarak 2006 yılı sözleşme fiyatlarına göre ödendiğini, bu eksik ödemeden dolayı davacının hakediş tarihi itibariyle en az 30.000,00 TL civarında kaybı olduğunu belirterek fiyat farklarından kaynaklanan en az 30.000,00 TL alacağın tahsiline karar verilmesini talep etmiştir.
 

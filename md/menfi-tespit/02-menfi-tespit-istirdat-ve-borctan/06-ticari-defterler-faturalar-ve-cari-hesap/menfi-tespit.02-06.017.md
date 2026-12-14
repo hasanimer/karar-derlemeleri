@@ -97,7 +97,7 @@ Bu açıklamalardan sonra dosya kapsamı, mevcut delil durumu ve ileri sürülen
 
 ## Gaziantep BAM 11. HD 2022/1565 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/817181300)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/817181300) ⚠ Bedesten künyesindeki karar tarihi (20.10.2022) metindeki hüküm tarihiyle (19.10.2022) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Diyarbakır 9. Asliye Hukuk Mahkemesince 2017/902 E. 2019/8 K.
 Sayılı ilamıyla; fatura konusu malların davacıya teslimine ilişkin dosyaya delil sunulmadığı, tarafların ticari defterleri üzerinde yapılan incelemede de dava konusu edilen faturalardan 3 tanesinin davacının ticari defterlerinde kayıtlı olmadığı, kaldı ki bahsi geçen 3 adet faturanın (......) davacının ticari defterlerinde kayıtlı olduğu kabul edilse dahi faturaların kapalı fatura olarak düzenlenmesi nedeni ile bedellerinin ödendiğinin karine olarak kabulü gerektiği, dava konusu olan 1 adet faturanın (.....) davacının ticari defterlerinde kayıtlı olduğu bilirkişi incelemesinden anlaşılmış ise de bu faturanın da kapalı fatura olarak düzenlendiği, bu durumda bu fatura yönünden de ispat yükünün yine davalı alacaklı üzerinde olduğu, fatura düzenlenmesi ve dayanağı kanıtlanamayan faturaların davalının ticari defterlerinde kayıtlı olması ve faturaya itiraz edilmemiş olmasının tek başına akdi ilişkinin kanıtı olamayacağı, davalının yemin deliline dayandığı hususu da nazara alınarak kendisine 25/01/2019 tarihli celsede karşı tarafa yemin teklif etme hakkı olduğunun hatırlatılmakla yemin teklif etmeyeceklerini beyan ettikleri anlaşılmış olup, davanın kabulü ile .....

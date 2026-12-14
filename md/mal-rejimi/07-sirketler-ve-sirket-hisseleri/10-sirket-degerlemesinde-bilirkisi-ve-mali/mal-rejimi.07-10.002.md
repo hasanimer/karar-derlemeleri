@@ -40,7 +40,7 @@ Davacı-karşı davalı vekili ile davalı-karşı davacı vekilinin temyiz itir
 
 ## Yargıtay 8. HD 2012/12987 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/988573500)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/988573500) ⚠ Bedesten künyesindeki karar tarihi (24.12.2012) metindeki hüküm tarihiyle (20.12.2012) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili, evlilik birliği içinde alınarak davalı adına tapuya tescil edilen ve dava dilekçesinde ada ve parsel numaraları yazılı taşınmazlar üzerinde davacının katılma alacağı olduğunu açıklayarak, taşınmazların hisseli olarak, olmazsa satılarak taksim edilmesini, satılan taşınmaz bulunduğu takdirde bugünkü bedeli üzerinden davacının payının tazminat olarak davalıdan yasal faizi ile tahsiline karar verilmesini istemiş, dava dilekçesinde gösterilen 10.000 TL üzerinden harcını yatırmıştır.
 

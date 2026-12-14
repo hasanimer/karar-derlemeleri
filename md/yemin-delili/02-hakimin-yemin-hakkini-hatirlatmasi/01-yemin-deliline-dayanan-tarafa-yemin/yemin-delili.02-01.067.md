@@ -38,7 +38,7 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz edilen hükmün davalı yararın
 
 ## Yargıtay 13. HD 2006/16177 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/843302000)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/843302000) ⚠ Bedesten künyesindeki karar tarihi (04.12.2006) metindeki hüküm tarihiyle (11.12.2006) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı, sahibi olduğu üç katlı evi 31.7.2000 tarihli harici sözleşme ile 65.000 DM karşılığında davalıya sattığını, 7500 DM peşin alarak taşınmazı davalıya teslim ettiğini, davalının ... bir katında oturup diğer iki katını kiraya verdiğini, ancak davalının bakiye bedeli ödemediği gibi iki yıl sonra ödenen 7500 DM'ın davalının aldığı kiraya sayılmasına karar verilerek evi tahliye ettiğini, buna rağmen davalının 7500 DM'ın tahsili için takip yaptığını ileri sürerek boçlu olmadığının tesbitini istemiştir.
 

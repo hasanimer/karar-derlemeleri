@@ -188,7 +188,7 @@ Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeple
 
 ## Yargıtay 2. HD 2018/7998 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/427990100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/427990100) ⚠ Bedesten künyesindeki karar tarihi (25.06.2018) metindeki hüküm tarihiyle (26.06.2018) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle mahkemece davalı kadına kusur olarak yüklenen "Birlik görevlerini ihmal ettiği" vakıasının ispat edilemediğinin, ispat edilemeyen vakıanın kusur olarak yüklenemeyeceği, mahkemece kabul edilen ve gerçekleşen diğer vakıalara göre boşanmaya sebebiyet veren olaylarda davalı kadının yine de ağır kusurlu olduğunun anlaşılmasına göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı harcın temyiz edene yükletilmesine, peşin alınan harcın mahsubuna ve 143.50 TL. temyiz başvuru harcı peşin alındığından başkaca harç alınmasına yer olmadığına, işbu kararın tebliğinden itibaren onbeş gün içinde karar düzeltme yolu açık olmak üzere oybirliğiyle karar verildi. 26.06.2018 (Salı)…
 

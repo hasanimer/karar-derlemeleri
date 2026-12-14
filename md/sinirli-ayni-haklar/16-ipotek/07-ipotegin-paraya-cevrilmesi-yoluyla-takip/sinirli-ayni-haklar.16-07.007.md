@@ -162,7 +162,7 @@ Yukarıdaki bentte açıklanan nedenlerle, davalı vekilinin temyiz itirazların
 
 ## Yargıtay 8. HD 2013/2657 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/432957600)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/432957600) ⚠ Bedesten künyesindeki karar tarihi (04.03.2013) metindeki hüküm tarihiyle (25.02.2013) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 TMK hükümlerine göre gayrimenkul ipoteği veren malik üçüncü kişinin alacaklıya karşı sorumluluğu, ipoteğin paraya çevrilmesi yoluyla gayrimenkulün satılması ile sona erer ise de, borçtan müşterek borçlu ve müteselsil kefil olarak da sorumlu olan ipotek veren aleyhinde de asıl borçlu gibi İİK'nun 150/f ve 152. maddelerinde yer verilen rehin açığı belgesi düzenlenebilir. Bu belge ile ipotek veren aleyhinde de takip yapılabilir.
 

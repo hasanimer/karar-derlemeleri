@@ -49,7 +49,7 @@ SONUÇ : Borçlu vekilinin temyiz itirazlarının kabulü ile mahkeme kararını
 
 ## Yargıtay 12. HD 2008/4394 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/71826600)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/71826600) ⚠ Bedesten künyesindeki karar tarihi (06.03.2008) metindeki hüküm tarihiyle (07.03.2008) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 İİK. 134/2. maddesi uyarınca şikayetçi tasarrufun iptaline konu satış sözleşmesinin tarafı olup ihalenin feshini isteyebilecek ilgililerden olmayıp icra mahkemesince anılan madde gereğince işin esasına girilmeksizin husumeten istemin reddine karar verildiğinden şikayetçi aleyhine %10 para cezasına hükmedilmesi isabetsiz olup mahkeme kararının bu nedenle bozulması gerekir ise de yapılan hatanın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından mahkeme kararının düzeltilerek onanması gerekmiştir.
 

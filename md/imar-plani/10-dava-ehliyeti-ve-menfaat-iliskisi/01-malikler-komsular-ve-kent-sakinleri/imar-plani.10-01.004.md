@@ -148,7 +148,7 @@ Davanın yukarıda özetlenen gerekçeyle süre aşımı nedeniyle reddine iliş
 
 ## Danıştay İdare Dava Daireleri Kurulu 2022/3864 E., 2024/1375 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1096149100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1096149100) ⚠ Bedesten künyesindeki karar tarihi (12.06.2024) metindeki hüküm tarihiyle (09.05.2024) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Dava konusu taşınmaza ilişkin imar planlarına dava açıldığından bu planlara dayanak olan karara karşı dava açma ehliyetlerinin olduğu, anılan taşınmazın özelleştirme kapsam ve programına alınmasıyla planlama yetkisinin özelleştirme idaresine geçtiği, kamu kullanımına tahsis edilmiş olan taşınmazın özelleştirilmesi suretiyle imar planlarında şahıslar lehine özel kullanım kararlarının alındığı, Cumhurbaşkanı kararının kamu yararı, planlama esasları ve şehircilik ilkelerine aykırı olduğu, dava konusu parselin özelleştirme programına alındığı tarihte 1/5000 ölçekli Nazım İmar Planında, “Kamu Eğitim ve Dinlenme Tesisleri Alanı” ve 1/1000 ölçekli Nazım İmar Planında “Üniversite Eğitim ve Dinlenme Alanı” olarak kullanım kararlarında yer aldığı, imar planındaki bu kullanım kararının Mekansal Planlar Yapım Yönetmeliğinde “Sosyal Altyapı Alanı” olarak tarif edildiği, İmar Kanunu ve ilgili yönetmelik uyarınca sosyal altyapı alanlarının imar planı değişiklikleriyle kaldırılamayacağı, dava konusu kararın anılan parsele yönelik imar planlarının hukuka aykırı şekilde değiştirilmesine neden olduğu, imar planlarındaki kullanım kararları ve imar planı değişikliği yapılıp yapılamayacağı
 gözetilmeksizin parselin özelleştirme kapsam ve programına alınmasının hukuka aykırı olduğu ileri sürülmüştür.

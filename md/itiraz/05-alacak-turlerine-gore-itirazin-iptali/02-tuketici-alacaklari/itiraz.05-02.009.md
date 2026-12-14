@@ -81,7 +81,7 @@ Tüketici ceza bedelini gönderilecek ödeme ihtarı/fatura üzerine en geç 10 
 
 ## Adana BAM 4. HD 2026/510 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195750800)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195750800) ⚠ Bedesten künyesindeki karar tarihi (26.02.2026) metindeki hüküm tarihiyle (02.03.2026) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Somut olayda, davalı ...'in maliki olduğu, dava dışı ...'in sürücüsü olduğu ... plakalı araç ile davacı sigortalısına ait ... plakalı araç arasında maddi hasarlı trafik kazası meydana geldiği, ... plakalı aracın ... numaralı sigorta poliçesi ile davacı ... Sigorta A.Ş.'ne sigortalı olduğu, ....Genel İcra Dairesinin 2024/44115 E. Sayılı dosyasında 3. kişiye yapılan ödemenin rücuen tazmini için icra takibi başlatıldığı, davalının borca itirazı üzerine takibin durdurulmasına karar verilmesi nedeniyle eldeki itirazın iptali davasının açıldığı, davaya konu ... plakalı aracın trafik tescil kayıtlarına göre "Hususi Kullanım" amacıyla kullanıldığının belirtildiği ve poliçenin ruhsat bilgileri doğrultusunda düzenlendiği, davacı ile davalı arasında tüketici ilişkisi bulunduğu anlaşılmakla uyuşmazlığın tüketici mahkemesince çözümlenmesi gerektiği kanaatine varılmıştır.
 

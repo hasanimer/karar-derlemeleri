@@ -202,6 +202,6 @@ Bu açıklamalar ışığında somut olay değerlendirildiğinde; istinafa konu 
 
 ## İzmir BAM 20. HD 2021/210 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/644778100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/644778100) ⚠ Bedesten künyesindeki karar tarihi (12.03.2021) metindeki hüküm tarihiyle (17.03.2021) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Dava; tacir olan taraflar arasında cari hesap ilişkisine istinaden açılan menfi tespit davası olup, ticari nitelikteki alım-satım sözleşmesinden kaynaklanan her türlü davalar (ihtiyati haciz talebine ve ihtiyati hacze itiraza ilişkin davalar dâhil) sonunda verilen hüküm ve kararlardan kaynaklanan her türlü davalar sonucu verilen hüküm ve kararlarla ilgili işe bakma görevinin İzmir Bölge Adliye Mahkemesi 17. Hukuk Dairesine ait olacağından aşağıdaki şekilde hüküm kurmak gerekmiştir.

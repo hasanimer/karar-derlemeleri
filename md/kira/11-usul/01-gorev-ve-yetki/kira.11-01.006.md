@@ -66,7 +66,7 @@ Olayda; ... 2. Sulh Hukuk Mahkemesi; tarafların yetki ilk itirazı ileri sürme
 
 ## Yargıtay 6. HD 2015/9656 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/149114400)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/149114400) ⚠ Bedesten künyesindeki karar tarihi (09.11.2015) metindeki hüküm tarihiyle (02.11.2015) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Yukarıda açıklandığı üzere taraflar arasındaki uyuşmazlık kira sözleşmesinden kaynaklanmakta olup, birleşen dava tarihi 06.03.2012 dir. 01.10.2011 tarihinde yürürlüğe giren HMK'nın 4. maddesinde '' Sulh hukuk mahkemeleri, dava konusunun değer veya tutarına bakılmaksızın; Kiralanan taşınmazların, 9/6/1932 tarihli ve 2004 sayılı İcra ve İflas Kanununa göre ilamsız icra yoluyla tahliyesine ilişkin hükümler ayrık olmak üzere, kira ilişkisinden doğan alacak davaları da dâhil olmak üzere tüm uyuşmazlıkları konu alan davalar ile bu davalara karşı açılan davaları görürler '' düzenlemesiyle sulh hukuk mahkemelerinin görevi belirlenmiş, yine aynı kanunun 1. maddesinde '' Mahkemelerin görevi, ancak kanunla düzenlenir. Göreve ilişkin kurallar, kamu düzenindendir '' hükmüne yer verilmiştir. Bu durumda görev kurallarının yargılamanın her aşamasında dikkate alınacağı, görevli mahkemenin de sulh hukuk mahkemesi olduğu gözetilerek birleşen dosya yönünden görevsizlik kararı verilmesi gerekirken yazılı şekilde işin esasının incelenerek karar verilmesi doğru değildir.
 

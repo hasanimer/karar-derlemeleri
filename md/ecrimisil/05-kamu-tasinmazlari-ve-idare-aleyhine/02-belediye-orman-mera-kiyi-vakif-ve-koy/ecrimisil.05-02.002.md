@@ -210,7 +210,7 @@ Hükmüne uyulan bozma ilâmına, kararın dayandığı gerekçeye ve uzman orma
 
 ## Yargıtay 5. HD 2013/16999 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/268525000)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/268525000) ⚠ Bedesten künyesindeki karar tarihi (07.10.2013) metindeki hüküm tarihiyle (08.10.2013) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Dava kamulaştırmasız el atılan taşınmaz bedelinin tahsili ve ecrimisil istemine ilişkindir.
 

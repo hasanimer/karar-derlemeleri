@@ -376,7 +376,7 @@ Saptanan bu somut ve hukuki olgular karşısında davalı Hazine vekilinin esasa
 
 ## Yargıtay 8. HD 2011/1787 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/564658700)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/564658700) ⚠ Bedesten künyesindeki karar tarihi (29.03.2011) metindeki hüküm tarihiyle (22.03.2011) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı dava dilekçesinde mevkii ve sınırlarını açıkladığı ve kadastro çalışmaları sırasında Hazine adına tespit ve tescil edilen 171 ada 132 sayılı parsel içerisinde kalan taşınmazın 30 yılı aşkın bir süreden beri zilyet ve tasarrufunda olduğunu, babasının ölümünden sonra kendisine kaldığını açıklayarak 171 ada 132 sayılı parselin tapu kaydının iptali ile adına tapuya kayıt ve tesciline karar verilmesini istemiştir.
 

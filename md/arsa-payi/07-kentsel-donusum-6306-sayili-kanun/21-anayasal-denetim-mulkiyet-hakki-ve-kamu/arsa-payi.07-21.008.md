@@ -41,7 +41,7 @@ Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile an�
 
 ## Danıştay 6. D. 2023/1323 E., 2023/5811 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1000137600)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1000137600) ⚠ Bedesten künyesindeki karar tarihi (12.06.2023) metindeki hüküm tarihiyle (02.06.2023) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalı İstanbul Büyükşehir Belediye Başkanlığı tarafından, usul ve yasaya aykırı olan İdari Dava Dairesi kararının bozulması gerektiği savunulmuştur.
 

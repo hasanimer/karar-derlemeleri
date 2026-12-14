@@ -80,7 +80,7 @@ Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, del
 
 ## Trabzon BAM 4. HD 2022/637 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/762953400)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/762953400) ⚠ Bedesten künyesindeki karar tarihi (17.04.2022) metindeki hüküm tarihiyle (18.04.2022) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili dava dilekçesinde özetle; müvekkili ile davalı arasında ticari ilişki olduğunu, bu ilişki uyarınca davalıya satılıp teslim edilen mallar karşılığında takip dayanağı çekin alındığını, ne varki davalının oyalamaları nedeniyle çekin süresinde muhatap bankaya ibraz edilmediğini, çek bedelenin ödenmemesi nedeniyle davalı aleyhine Trabzon İcra Müdürlüğünün 2019/31827 Esas sayılı dosyası üzerinden ilamsız icra takibi yapıldığını, takibin davalının haksız ve kötü niyetli itirazı uyarınca durduğunu, dava öncesinde arabuluculuk görüşmelerinden de sonuç alınamadığını ileri sürerek icra takibine vaki itirazının iptali ile takibin devamına karar verilmesini, davalı aleyhine tazminata hükmedilmesini talep ve dava etmiştir.
 

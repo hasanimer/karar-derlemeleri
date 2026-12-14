@@ -23,7 +23,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2019/1553 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/487681300)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/487681300) ⚠ Bedesten künyesindeki karar tarihi (26.02.2019) metindeki hüküm tarihiyle (19.02.2019) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Hukuk Muhakemeleri Kanununun 331. maddesine göre; “Davanın konusuz kalması sebebiyle davanın esası hakkında bir karar verilmesine gerek bulunmayan hâllerde, hâkim, davanın açıldığı tarihteki tarafların haklılık durumuna göre yargılama giderlerini takdir ve hükmeder.” düzenlemesi yer almaktadır. Davanın konusuz kalması halinde, Mahkemece, yargılamaya devam edilerek, tarafların delilleri toplanmalı, davalının dava açılmasına sebebiyet verip vermediği araştırılarak, ortaya çıkacak sonuca göre, yargılama giderleri ve vekalet ücreti hakkında karar verilmesi gerekirken bu husus gözetilmeksizin eksik soruşturma ile davacının talep ettiği aylık kira bedeli esas alınarak davalı aleyhine yargılama giderlerine ve vekalet ücretine karar verilmesi doğru görülmemiş, bozmayı gerektirmiştir.
 
@@ -163,7 +163,7 @@ maddelerinde düzenlenen hasılat kirası hükümlerinin uygulanması gereken ye
 
 ## Yargıtay 6. HD 2016/3593 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/209230400)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/209230400) ⚠ Bedesten künyesindeki karar tarihi (03.05.2016) metindeki hüküm tarihiyle (31.05.2016) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Görev kamu düzenine ilişkin olup taraflarca ileri sürülmese bile mahkemece kendiliğinden göz önünde bulundurulması gerekir. 6100 sayılı Hukuk Muhakemeleri Kanunu 01.10.2011 tarihinde yürürlüğe girmiş olup anılan yasanın Geçici 1/1.maddesi uyarınca bu kanunun göreve ilişkin hükümleri, kanunun yürürlüğe girmesinden önceki tarihte açılmış olan davalarda uygulanmaz. Uyuşmazlığa konu dava kanunun yürürlüğe girmesinden önceki bir tarihte (05.03.2010’da) açılmış olup görevli mahkeme 1086 sayılı HUMK’na göre belirlenecektir. Anılan yasanın göreve ilişkin 8/II-1 maddesinde; kira sözleşmesine dayanan her türlü tahliye, akdin feshi, yahut tespit davaları bu davalarla birlikte açılmış kira alacağı ve tazminat davaları ve bunlara karşılık olarak açılan davalara bakmaya Sulh Hukuk Mahkemesi görevli kılınmıştır.
 

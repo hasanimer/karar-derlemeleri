@@ -73,7 +73,7 @@ SONUÇ: Borçlu vekilinin temyiz itirazlarının kısmen kabulü ile mahkeme kar
 
 ## Yargıtay 8. HD 2012/3002 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/603257800)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/603257800) ⚠ Bedesten künyesindeki karar tarihi (19.04.2012) metindeki hüküm tarihiyle (18.04.2012) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 İİK. 16/1. maddesinde “Kanunun hallini mahkemeye bıraktığı hususlar müstesna olmak üzere icra ve iflas dairelerinin yaptığı muameleler hakkında kanuna muhalif olmasından veya hadiseye uygun bulunmamasından dolayı İcra Mahkemesine şikayet olunabilir. Şikayet bu muamelelerin öğrenildiği, tarihten itibaren yedigün içinde yapılır 2. maddesinde ise “bir hakkın yerine getirilmemesinden veya sebepsiz sürüncemede bırakılmasından dolayı her zaman şikayet olunabilir” hükmü yer almaktadır. Kamulaştırmasız elatma nedeniyle verilen tazminata ilişkin ilamda taşınmazın mülkiyeti tartışma konusu yapılmayıp tazminat hususu tartışıldığından ilam taşınmazın aynı ile ilgili kabul edilemez. Bu hali ile HMK 367/2. maddesi kapsamına girmediğinden kesinleşmeden takip konusu yapılabilir. İlâmın kesinleşmeden takibe konulamayacağı ve 6111 sayılı Yasa nedeniyle takip yapılamayacağı yönündeki şikayet ilama aykırılık iddiası da içermediğinden İİK.16/1. madde kapsamında kalıp incelenmesi süreye tabidir.
 Borçlu vekiline takiple ilgili olarak İcra Emri 30.09.2011 tarihinde tebliğ edildiği halde maddede belirlenen 7 günlük şikayet süresi geçirilerek 28.11.2011 tarihinde İcra Mahkemesine gelindiğinden istemin süreden reddi yerine işin esası incelenerek yazılı şekilde kabul kararı verilmesi doğru değildir.

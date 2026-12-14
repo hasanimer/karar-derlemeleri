@@ -64,7 +64,7 @@ Yukanda 1. bentte açıklandığı üzere; evlilik birliğinin temelinden sarsı
 
 ## Yargıtay 2. HD 2016/12150 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/219298300)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/219298300) ⚠ Bedesten künyesindeki karar tarihi (22.06.2016) metindeki hüküm tarihiyle (23.06.2016) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Yapılan soruşturma ve toplanan delillerden, davalı erkeğin mahkemenin de kabulünde olduğu üzere birlik görevlerini ihmal ettiği anlaşılmaktadır. Mahkemece erkeğe yüklenen sadakatsizlik eylemi ise ispatlanamamıştır. O halde davalı erkeğin, davacı kadının kişilik haklarına saldırı teşkil edccek başka bir eylemi de bulunmamaktadır. Gerçekleşen bu durum karşısında Türk Medeni Kanununun 174/2. maddesinde düzenlenen manevi tazminat koşulları oluşmadığı halde, davacı kadın lehine manevi tazminat takdiri doğru olmayıp bozmayı gerektirmiştir.
 

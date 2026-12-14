@@ -89,7 +89,7 @@ Somut olayda mahkemece takipte birden fazla borçlu bulunduğu halde, yetki itir
 
 ## Yargıtay 12. HD 2015/25952 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/181939000)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/181939000) ⚠ Bedesten künyesindeki karar tarihi (25.10.2015) metindeki hüküm tarihiyle (26.10.2015) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Alacaklı tarafından borçlu aleyhine bonoya dayalı başlatılan kambiyo senetlerine mahsus haciz yolu ile takipte borçlunun yetki itirazının kabulü ve kararın onanarak kesinleşmesi üzerine takip dosyasının yetkili ....İcra Müdürlüğüne gönderildiği, alacaklı vekilinin yetkili icra dairesinden, icra takip dosyasında yapılan maaş kesintilerinin taraflarına ödenmesi talebinde bulunduğu icra müdürlüğünce, takibin yetkisiz icra dairesinde başlatılan takibin devamı niteliğinde olmadığı, yeniden harç yatırılması gerektiği gerekçesi ile reddedildiği, icra müdürlüğünün ret kararının şikayet konusu yapıldığı ve mahkemesince şikayetin reddine ve takibin açılmamış sayılmasına karar verildiği anlaşılmaktadır.
 

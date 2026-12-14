@@ -22,7 +22,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 15. HD 2015/1875 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/181140100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/181140100) ⚠ Bedesten künyesindeki karar tarihi (10.04.2015) metindeki hüküm tarihiyle (08.04.2015) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı yüklenici vekili, davalı kurum tarafından açılan ihaleyi müvekkilinin kazandığını, sözleşmenin imzalanıp inşaata başlanılmak üzere iken, taşınmazın ...'ya ait olduğu belirtilerek inşaatın durdurulduğunu, sözleşmesinin feshinde müvekkilinin bir kusuru bulunmadığını, tamamen hastane baştabipliğinin kusurundan dolayı zarara uğradıklarını ileri sürerek yapmış olduğu masraflar ile kâr kaybı da dahil olmak üzere fazlaya ilişkin hakları saklı kalmak kaydıyla 200.000,00 TL maddi ve 10.000,00 TL manevi tazminatın hüküm altına alınmasını istemiş, davalı ise, sıfat, husumet yokluğu ve zamanaşımı nedeniyle davanın reddi gerektiğini, ayrıca, hukuki imkansızlık sebebiyle sözleşmenin feshedildiğini, idarenin herhangi bir kusuru bulunmadığını, kaldı ki, idarenin kusurlu olduğu kabul edilse dahi, davacının da beklemeyi kabul etmesi nedeniyle sonucun meydana gelmesinde kusurlu bulunduğunu, dava konusu taşınmazla ilgili davadan davacının haberdar edildiğini, ayrıca manevi tazminat şartlarının da gerçekleşmediğini, zarar miktarının çok fahiş olduğunu, davanın reddine karar verilmesini istemiş, mahkemece, bilirkişi raporu gözetilerek davacı yüklenicinin talep edebileceği toplam tutar 65.425,66
 TL'nin tahsiline, kâr kaybına ilişkin talebi ile manevi tazminat koşulları oluşmadığından bu kalem istemin de reddine dair verilen karar taraf vekillerince temyiz edilmiştir.
@@ -131,7 +131,7 @@ SONUÇ:Yukarıda 1. bentte yazılı nedenlerle davalı vekilinin sair temyiz iti
 
 ## Yargıtay 15. HD 2014/815 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/105769800)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/105769800) ⚠ Bedesten künyesindeki karar tarihi (10.02.2014) metindeki hüküm tarihiyle (16.02.2014) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Taraflar arasında düzenlenen 05.10.2004 tarihli F..İ..İ... Okulu İkmâl İnşaatı işine ait sözleşme hukuki niteliği itibariyle 818 Sayılı Borçlar Kanunu'nun 355. maddesi uyarınca anahtar teslimi götürü bedelli eser sözleşmesi olup, sözleşmenin 9. maddesine göre Yapım İşleri Genel Şartnamesi sözleşmenin ekidir. İdarece 12.05.2005 tarihli karar ile yüklenicinin talebi doğrultusunda işin tasfiyesi kabul edilmiştir. Bu durumda sözleşmede aksi kararlaştırılmış olmadıkça sözleşme tarafların ortak iradesi ile tasfiye edilmiş olduğundan yüklenicinin müspet zarar kapsamında kâr kaybı talep etmesi mümkün değildir. Bu nedenle yüklenicinin kâr mahrumiyeti isteminin reddedilmesi gerekir.
 

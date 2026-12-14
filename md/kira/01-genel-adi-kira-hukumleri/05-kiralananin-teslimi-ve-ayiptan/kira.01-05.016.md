@@ -183,7 +183,7 @@ değiştirilmesini istediği, aracın yolda kaldığı ve davacının çekici ki
 
 ## İstanbul BAM 16. HD 2018/1087 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/402378200)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/402378200) ⚠ Bedesten künyesindeki karar tarihi (04.05.2018) metindeki hüküm tarihiyle (03.05.2018) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Uyuşmazlığın kira sözleşmesinden kaynaklanması ve dosyanın Dairemize geliş tarihine göre istinaf inceleme görevi Dairemize ait olmayıp, Başkanlar Kurulu kararı uyarınca İstanbul Bölge Adliye Mahkemesi 35 ve 36.Hukuk Dairelerine ait olduğundan görevsizliğe ilişkin aşağıdaki hüküm kurulmuştur.
 

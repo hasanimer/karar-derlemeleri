@@ -119,7 +119,7 @@ olmadığından reddedilen cezai şart miktarı üzerinden davalı yararına vek
 
 ## İzmir BAM 11. HD 2024/964 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1027844000)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1027844000) ⚠ Bedesten künyesindeki karar tarihi (02.05.2024) metindeki hüküm tarihiyle (09.05.2024) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 4\. 6100 sayılı HMK'nın 323/1-ğ. maddesi gereğince vekille takip edilen davalarda hükmedilecek vekalet ücreti yargılama giderleri kapsamında kaldığı aynı kanunun 326. maddesi gereğince de yargılama giderlerinin aleyhine hüküm verilen taraftan alınmasına, davada iki taraftan her biri kısmen haklı çıkarsa, mahkeme, yargılama giderlerini tarafların haklılık oranına göre paylaştırılmasına karar verileceği düzenlenmiştir. Davacılar ihtiyari dava arkadaşı olup, ihtiyari dava arkadaşı olan davacıların her birinin ayrı ayrı tazminat talebinde bulunmuş olması, her birinin davasının diğerinden bağımsız olması ve aralarında ihtiyari dava arkadaşlığı bulunanların usul ekonomisi ilkesi çerçevesinde birlikte dava açtıkları durumda da esasen birden fazla dava olduğu dikkate alınarak; her bir davacı yönünden kabul ve red edilen manevi tazminat talebi yönünden 6100 sayılı HMK'nın 323, 326/1. ile AAÜT 10.2-3 ve 3/2. maddesi gereğince ayrı ayrı vekalet ücretine hükmedilmelidir. (Yargıtay 4. HD'nın 29.09.2022 tarih ve 2021/22327 E. - 2022/11247 K. 20.06.2022 tarih ve 2022/3776 E. - 2022/9079 K.)…
 

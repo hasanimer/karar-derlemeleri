@@ -78,8 +78,6 @@ Dosyanın incelenmesinde; avukatlık mesleğini icra eden davacının davalı il
 
 ## Ankara BAM 35. HD 2025/1301 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174884600)
-
 Davacı vekili dava dilekçesinde; 11/10/2014 tarihinde meydana gelen trafik kazasında davacının yolcu konumunda olduğunu ve kazaya sebep olan araç ve kişi tespit edilememekle birlikte araçla yapmış olduğu iki taraflı trafik kazası sonucu ağır şekilde yaralanarak malul kaldığını belirterek, fazlaya ilişkin hakları saklı kalmak kaydı ile davacı için şimdilik 100,00 TL geçici ve sürekli iş göremezlik tazminatı ile 100,00 TL bakıcı gideri tazminatının kaza tarihinden itibaren işleyecek temerrüt faizi ile davalıdan tahsiline karar verilmesini talep etmiştir.
 
 Davalı vekili cevap dilekçesinde, davanın reddine karar verilmesini talep etmiştir.

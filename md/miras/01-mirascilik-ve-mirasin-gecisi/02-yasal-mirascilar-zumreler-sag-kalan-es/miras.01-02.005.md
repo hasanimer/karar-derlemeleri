@@ -165,7 +165,7 @@ Dava, 2008-2012 yıllarına ait ödenmeyen su borcu nedeniyle, abonelik sözleş
 
 ## Yargıtay 4. HD 2018/2953 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/418987800)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/418987800) ⚠ Bedesten künyesindeki karar tarihi (12.04.2018) metindeki hüküm tarihiyle (18.04.2018) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Bu durumda; ...'in yasal mirasçıları olan ..., ..., ... ve ... adına mahkemenin gerekçeli kararının ve davacı tarafın temyiz başvuru dilekçesinin öncelikle bilinen adreslerine Tebligat Kanunu'nun 10. maddesine göre tebliğe çıkarılması, iade halinde bu adres aynı zamanda mernis adresi ise mernis şerhi ile gönderilmesi, mernis adresi farklı ise bu adrese önce bilinen adres olarak kabul edilip normal tebligat, iade halinde mernis şerhi ile tebligat çıkarılmak üzere dosyanın mahalline geri çevrilmesi gerekmiştir.
 

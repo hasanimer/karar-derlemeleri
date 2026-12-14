@@ -105,7 +105,7 @@ SONUÇ: Yukarıda açıklanan nedenlerle; davacı Orman Yönetiminin temyiz itir
 
 ## Yargıtay 14. HD 2011/2560 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/761281100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/761281100) ⚠ Bedesten künyesindeki karar tarihi (21.02.2011) metindeki hüküm tarihiyle (02.03.2011) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalılar, 34 sayılı mera parseline 1982 yılında defin yaptıklarını, bu tarihten sonra dava konusu taşınmaza herhangi bir elatmalarının olmadığını, açılan davanın reddini savunmuştur.
 

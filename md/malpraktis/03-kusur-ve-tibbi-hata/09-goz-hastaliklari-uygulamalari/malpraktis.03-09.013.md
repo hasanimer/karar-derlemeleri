@@ -239,7 +239,7 @@ SONUÇ:Yukarıda açıklanan nedenlerle temyiz edilen kararın temyiz eden davac
 
 ## Yargıtay 13. HD 2009/8830 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/834574500)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/834574500) ⚠ Bedesten künyesindeki karar tarihi (25.06.2009) metindeki hüküm tarihiyle (26.06.2009) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı, davalı hastanede 3.7.2005 tarihinde doğum sırasında küçük Efecan’ın sağ kolunun sakatlandığını, yanlış müdahale sonucu bu sakatlığın meydana geldiğini ileri sürerek eldeki davayı açmıştır.
 

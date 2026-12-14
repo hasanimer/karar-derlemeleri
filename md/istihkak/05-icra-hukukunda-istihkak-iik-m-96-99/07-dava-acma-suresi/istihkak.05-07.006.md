@@ -101,7 +101,7 @@ SONUÇ: Yukarıda açıklanan nedenlerle tarafların temyiz itirazlarının kabu
 
 ## Yargıtay 8. HD 2017/9607 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/353621300)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/353621300) ⚠ Bedesten künyesindeki karar tarihi (22.06.2017) metindeki hüküm tarihiyle (15.06.2017) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalı alacaklı vekili, davanın reddini istemiştir.
 
@@ -119,7 +119,7 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı üçüncü kişi vekilinin temy
 
 ## Yargıtay 8. HD 2017/8864 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/352582900)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/352582900) ⚠ Bedesten künyesindeki karar tarihi (13.06.2017) metindeki hüküm tarihiyle (06.06.2017) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Mahkemece, 3. kişi Bankanın borçluya ait hesapta bulunan meblağ üzerinde, Banka ile borçlu arasında mevcut ticari ilişki çerçevesinde rehin ve alacak haklarının bulunduğunu bildirerek itiraz ettiği, bu itirazın istihkak iddiası niteliğinde olduğu, mevcut delil durumuna göre, İİKnun 96 ve 97. maddeleri gereğince karinelerin 3. kişi lehine olduğu gerekçesiyle, istihkak iddiasının kabulüne, takibin talikine, istihkak iddia eden 3. kişiden istihkak iddia ettiği miktarın %20 'si oranında teminat alınmasına, bu kararın tebliğinden itibaren alacaklıya ilgili İcra Hukuk Mahkemesi'nde istihkak iddiasının reddi davası açması için 7 gün süre verilmesine karar verilmiş, karar alacaklı tarafından temyiz edilmiş Dairemizin 2014/2357 Esas 2015/11297 Karar sayılı sayılı ilamı ile onama kararı verilmiş, alacaklı vekili tarafından karar düzeltme isteğinde bulunulmuştur.
 

@@ -206,7 +206,7 @@ SONUÇ:Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının
 
 ## Yargıtay 17. HD 2009/5799 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/868889100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/868889100) ⚠ Bedesten künyesindeki karar tarihi (29.09.2009) metindeki hüküm tarihiyle (08.10.2009) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı dava dilekçesiyle, davalı borçlu ...'ın alacaklısından mal kaçırmak amacıyla Çatalca Karacaköy 537 parselde kayıtlı taşınmazını 30.6.2004 tarihinde davalı ...'a sattığını belirterek tasarrufun iptalini dava ve talep etmiştir.
 

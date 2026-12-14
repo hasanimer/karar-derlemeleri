@@ -189,7 +189,7 @@ Dosyadaki belgelere, kararın dayandığı delillerle, usul ve yasaya uygun gere
 
 ## Samsun BAM 3. HD 2024/1794 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1078237100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1078237100) ⚠ Bedesten künyesindeki karar tarihi (25.10.2024) metindeki hüküm tarihiyle (26.10.2024) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalı vekili mahkememize sunduğu cevap dilekçesinde özetle; istirdat taleplerinin yasada öngörülen 1 yıllık hak düşürücü süre dolduğundan reddinin gerektiğini, mahkmenin aksi kanaatte olması halinde iki ayrı talebi içerir davanın ayrılmasını talep ettiklerini,....
 

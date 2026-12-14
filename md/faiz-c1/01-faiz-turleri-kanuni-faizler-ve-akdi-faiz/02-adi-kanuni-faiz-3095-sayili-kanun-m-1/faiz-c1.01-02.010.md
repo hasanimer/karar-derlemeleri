@@ -22,7 +22,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 22. HD 2020/7338 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/647253800)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/647253800) ⚠ Bedesten künyesindeki karar tarihi (22.06.2020) metindeki hüküm tarihiyle (29.06.2020) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalılar, iddiaların kabul etmediklerini, sorumlu ve borçlu olmadıklarını savunarak davanın reddini istemiştir.
 

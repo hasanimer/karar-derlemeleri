@@ -132,7 +132,7 @@ SONUÇ:Yukmarıda açıklanana nedenlerle temyiz olunan kararın davacı yararı
 
 ## Yargıtay 13. HD 2009/13752 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/836753500)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/836753500) ⚠ Bedesten künyesindeki karar tarihi (24.11.2009) metindeki hüküm tarihiyle (14.11.2009) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı, davalının velisi olduğu ...'nin 6.sınıfı okullarında okuduğunu, 2003-2004 yılı eğitim ücreti bakiyesinin ödenmediğini ileri sürerek, 1.201 YTL.nin 6.6.2003 tarihinden, 1.201 YTL.nin de 16.7.2003 tarihinden faizi ile ödetilmesini istemiştir.
 

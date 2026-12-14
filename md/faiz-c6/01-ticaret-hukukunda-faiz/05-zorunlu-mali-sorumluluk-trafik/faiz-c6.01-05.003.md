@@ -88,7 +88,7 @@ Mahkemece uyulan bozma kararı gereğince yargılama yapılmış olmasına, dosy
 
 ## Yargıtay 10. HD 2022/2242 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/743872400)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/743872400) ⚠ Bedesten künyesindeki karar tarihi (21.02.2022) metindeki hüküm tarihiyle (24.01.2022) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Mahkemece, ilamında belirtildiği şekilde asıl davanın kabulüne, birleşen davada davalı Kurum yönünden davanın reddine karar verilmiştir.
 

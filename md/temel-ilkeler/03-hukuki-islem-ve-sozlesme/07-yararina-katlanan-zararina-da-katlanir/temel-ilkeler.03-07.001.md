@@ -74,7 +74,7 @@ Gazetecinin meslek kıdemi, gazetecinin meslekte geçirdiği toplam süreyi ifad
 
 ## Yargıtay 13. HD 2013/18038 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/101608000)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/101608000) ⚠ Bedesten künyesindeki karar tarihi (28.06.2013) metindeki hüküm tarihiyle (01.07.2013) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Öncelikle, ortada iki ayrı rapor bulunması sebebiyle, davalı kurumun olayda tartışmasız şekilde sorumluluğunun belirlenmemiş olması eksik bulunmakla birlikte esasen, davacının aracı üniversite raporundan sonra değil, daha önceki tarihte satın almış olmasının değerlendirilmesi gerekmektedir. Gerek BK, gerekse TBK satıma ilişkin hükümleri incelendiğinde, satım akdi sonrasında taşınır malların yarar ve hasarının zilyetliğin devri ile birlikte alıcıya geçeceği açıktır. Noterde resmi satış akdi 05.09.2007 tarihinde düzenlenmiş ve zilyetlik alıcıya devredilmekle hasar ve yarar davacıya geçmiştir.
 

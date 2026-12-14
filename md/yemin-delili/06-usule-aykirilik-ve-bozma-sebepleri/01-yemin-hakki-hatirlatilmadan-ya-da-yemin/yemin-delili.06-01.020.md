@@ -293,7 +293,7 @@ SONUÇ:Yukarıda açıklanan nedenlerle kararın temyiz eden davalı-karşı dav
 
 ## Yargıtay 3. HD 2010/21128 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/978530400)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/978530400) ⚠ Bedesten künyesindeki karar tarihi (21.12.2010) metindeki hüküm tarihiyle (22.12.2010) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Mahkemece, davanın reddine karar verilmiş, iş bu karar Dairemiz tarafından “ MK. mad. 6 gereğince kural olarak herkes iddiasını ispat etmekle yükümlüdür.
 

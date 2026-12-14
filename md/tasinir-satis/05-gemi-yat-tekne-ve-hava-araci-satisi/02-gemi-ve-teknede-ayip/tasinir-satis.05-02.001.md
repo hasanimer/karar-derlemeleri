@@ -71,7 +71,7 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı Bureau Ver
 
 ## Yargıtay 11. HD 2010/807 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008212400)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008212400) ⚠ Bedesten künyesindeki karar tarihi (25.01.2010) metindeki hüküm tarihiyle (26.01.2010) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalı ...Ş. vekili, müvekkili ile davacı arasında doğrudan bir ilişki bulunmadığını, davanın öncelikle husumetten reddinin gerektiğini, müvekkili ile dava dışı ... Denizcilik A.Ş. arasında yapılan sözleşmenin gereğinin bu şirket tarafından yerine getirilmemesi nedeniyle finansal kiralama sözleşmesinin feshedildiğini, geminin iadesi için alınan tedbir kararının geminin yurt dışına kaçırılmış olması nedeniyle uygulanmadığını, bu arada ...
 

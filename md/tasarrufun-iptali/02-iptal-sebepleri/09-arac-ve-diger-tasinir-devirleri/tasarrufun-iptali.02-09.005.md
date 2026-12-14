@@ -172,7 +172,7 @@ Davacı karşı davalı ... ... Havacılık Turz. Rek. Ltd. Şti. vekilinin yeri
 
 ## Yargıtay 4. HD 2023/5576 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/978221500)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/978221500) ⚠ Bedesten künyesindeki karar tarihi (25.04.2023) metindeki hüküm tarihiyle (28.02.2023) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalı ... vekili cevap dilekçesinde; iptal konusu tasarrufun borcun doğumundan önce yapıldığını, müvekkilinin, dava konusu gayrımenkulü iyi niyetle satın alan kişi olduğunu, dava konusu gayrımenkulü ipotek yükü ile beraber satın aldığını, bedelin bir kısmının peşin, geri kalan kısmının ise gayrımenkulün kredi borcunun müvekkili tarafından ödendiğini, davalı borçlu ile aralarında herhangi bir yakınlık, iş ilişkisi bulunmadığını, müvekkilinin davalı borçludan başkaca bir gayrımenkulü de satın aldığını, dava konusu gayrımenkulü işletmek maksadı ile satın aldığını ancak ekonomik sebeplerden ötürü diğer davalı ...'ya devrettiğini beyan ederek davanın reddini talep etmiştir.
 
@@ -205,7 +205,7 @@ Yargıtay (Kapatılan) 17. Hukuk Dairesinin 08.07.2020 tarihli, 2019/1233 E., 20
 
 ## Yargıtay 4. HD 2023/3818 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984696900)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984696900) ⚠ Bedesten künyesindeki karar tarihi (15.03.2023) metindeki hüküm tarihiyle (18.01.2023) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalı borçlu vekili davanın reddini istemiştir.
 

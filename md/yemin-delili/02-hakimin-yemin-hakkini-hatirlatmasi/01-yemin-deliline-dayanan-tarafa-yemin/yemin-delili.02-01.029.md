@@ -299,7 +299,7 @@ SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şek
 
 ## Yargıtay 3. HD 2015/19296 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/145389600)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/145389600) ⚠ Bedesten künyesindeki karar tarihi (01.12.2015) metindeki hüküm tarihiyle (02.12.2015) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalı savunmasında; davacının eski damadı olduğunu, kızı ile olan evliliklerinin iyi gitmesi için onlara maddi ve manevi destek verdiğini, bunun için davacıya borç paralar verdiğini, davacının borcunu ödemediğini, yaptırdığı inşaat için 4.250 TL'yi kredi kartından çekip, bunu da kendisine olan borçtan mahsubunu davacının istediğini, boşanma gerçekleştikten sonra da, davacının kredi kartından çektirdiği 4.250 TL'yi bağımsız bir alacak gibi dava konusu yaptığını, davacıya borcunun bulunmadığını beyan ederek davanın reddine karar verilmesini istemiştir.
 

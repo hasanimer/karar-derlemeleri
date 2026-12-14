@@ -231,7 +231,7 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 5. HD 2015/18685 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/145260400)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/145260400) ⚠ Bedesten künyesindeki karar tarihi (26.10.2015) metindeki hüküm tarihiyle (27.10.2015) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
 

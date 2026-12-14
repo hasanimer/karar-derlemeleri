@@ -193,7 +193,7 @@ Hükmün 6. bendindeki “ Gecikme ücreti talebinin 500,00 TL sinin dava 2.984,
 
 ## Yargıtay 9. HD 2012/9382 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/653451000)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/653451000) ⚠ Bedesten künyesindeki karar tarihi (21.03.2012) metindeki hüküm tarihiyle (22.02.2012) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Somut olayda, davacının Üniversiteye gönderdiği ihtarname ve eki belge birlikte değerlendirildiğinde davacının davalıyı davadan önce temerrüde düşürdüğü anlaşıldığından ihbar tazminatı faizinin temerrüt tarihi yerine bilirkişinin yerinde olmayan mütalaasına itibar edilerek fesih tarihinden başlatılması, …
 

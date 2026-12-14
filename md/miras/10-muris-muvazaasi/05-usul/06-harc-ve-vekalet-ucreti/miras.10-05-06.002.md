@@ -151,7 +151,7 @@ Bilindiği üzere muris muvazaası hukuksal nedenine dayalı davalarda dava değ
 
 ## Yargıtay 1. HD 2018/13698 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/454291300)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/454291300) ⚠ Bedesten künyesindeki karar tarihi (18.10.2018) metindeki hüküm tarihiyle (17.10.2018) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Dava, muris muvazaası hukuksal nedenine dayalı tapu iptali-tescil isteğine ilişkindir.
 

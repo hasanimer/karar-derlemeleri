@@ -254,7 +254,7 @@ SONUÇ :Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukar�
 
 ## Yargıtay 12. HD 2013/31080 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/54238300)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/54238300) ⚠ Bedesten künyesindeki karar tarihi (02.10.2013) metindeki hüküm tarihiyle (03.10.2013) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Somut olayda, şikayetçi borçlu şirket hakkında İstanbul 10.İcra Müdürlüğü'nün 2012/2225 Esas sayılı dosyasında ipoteğin paraya çevrilmesi yoluyla yapılan takipte icra emrinin ve kıymet takdirinin "........ Beylikdüzü/İstanbul" adresine gönderildiği ve Tebligat Kanunu'nun 21. maddesine göre tebliğ edildiği, alacaklının talebiyle Ticaret Sicil Müdürlüğünden gelen aynı adrese bu kez icra emri ve kıymet takdirinin Tebligat Kanunu'nun 35.maddesine göre tebliğ edildiği, satış talimatında borçlu şirkete satış ilanının Tebligat Kanunu'nun 35.maddesine göre tebliğ edilmesine karar verildiği görülmektedir.
 

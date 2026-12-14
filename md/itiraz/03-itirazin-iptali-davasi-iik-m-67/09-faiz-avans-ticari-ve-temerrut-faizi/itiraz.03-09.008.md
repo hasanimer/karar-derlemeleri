@@ -101,7 +101,7 @@ Davalı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESA
 
 ## İstanbul BAM 14. HD 2026/188 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195737500)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195737500) ⚠ Bedesten künyesindeki karar tarihi (05.02.2026) metindeki hüküm tarihiyle (06.02.2026) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalı vekili, savunmasında özetle; davacı tarafından İstanbul Anadolu 2. İcra Müdürlüğünün ...
 

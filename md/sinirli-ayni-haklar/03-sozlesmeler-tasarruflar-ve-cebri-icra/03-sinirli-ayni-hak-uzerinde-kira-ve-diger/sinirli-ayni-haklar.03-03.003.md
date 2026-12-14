@@ -74,7 +74,7 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; Davacı/Birleşen dava
 
 ## İstanbul BAM 16. HD 2018/782 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/396749000)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/396749000) ⚠ Bedesten künyesindeki karar tarihi (23.03.2018) metindeki hüküm tarihiyle (28.03.2018) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili, "müvekkilinin Kocaeli ili İzmit ilçesinde intifa hakkı sahibi olduğu, taşınmazdaki hakkını, 04.01.2016 tarihli Bayilik sözleşmesi gereğince davalı şirket aracılığıyla kullanırken, davalının sözleşmeye aykırı olarak istasyonun faaliyetini durdurduğunu, alım-satım yapmadığını ve EPDK'nın yükümlülüklerine uymadığını, ihtara rağmen davalının sözleşmenin 6/b maddesine uymayıp, istasyonu kapalı tutmaya devam ettiğini, bu nedenle 07.08.2017 tarihli noter bildirimi ile haklı nedenle sözleşmeyi feshettiklerini, intifa hakkına konu gayrimenkulü 3 gün içinde tahliye etmesini ve ariyet malzemeyi de iade etmesini istediklerini, ancak davalının bu ihtara da uymadığını ve haksız işgalci durumuna düştüğünü, bundan dolayı müvekkilinin intifa hakkını kullanamadığını, istasyonun kapalı kalmasının, marka değerine de zarar verdiğini," iddia ile istasyonda tespit yapılarak durumun tespitini, davalının haksız müdahalesinin önlenmesini, taşınmazın müvekkiline teslimini talep ve dava etmiştir.
 

@@ -210,7 +210,7 @@ Cumhuriyet Başsavcılığınca yapılan itirazın reddine, diğer görevlilerin
 
 ## Danıştay 2. D. 2001/344 E., 2001/941 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17673100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17673100) ⚠ Bedesten künyesindeki karar tarihi (05.04.2001) metindeki hüküm tarihiyle (10.04.2001) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 1-a maddesinden …'nün, İmar Müdürlüğü görevlilerince ruhsat ve eklerine aykırı yapılan inşaatla ilgili olarak düzenlenen yapı tatil tutanağını Encümene havale etmede gecikme göstermiş isede, netice itibariyle havale edilip yıkım kararı alındığından, eylemin ceza soruşturmasını gerektirecek yeterlikte olmadığı, 1-b maddesinden, … isimli kişiye ait 3 no'lu parsel üzerinde yapılan inşaatın ruhsat ve eklerine aykırı komşu parselin bahçe mesafelerine tecavüz eden balkon çıkmalarının yıkımı konusunda Belediye Encümenince … gün ve … sayı ile alınan kararın, sözkonusu inşaatın kaçak balkon çıkmalarının binanın diğer kısımlarına zarar vermeyecek şekilde yıkımını yapacak teknik ekipman ve personelin belediyesinde bulunmaması ve açılan ihalelerden de sonuç alınamaması nedeniyle gerçekleştirilemediği anlaşıldığından, …'nün 1-a ve 1-b, …, …, ve …'un 1-b maddelerinden yaptıkları itirazların kabulü ile … gün ve … sayılı kararın itiraz edenler yönünden kaldırılmasına, itiraz etmeyen bakımından da gereğinin yapılmasına 10.04.2001 gününde oyçokluğu ile karar verildi.
 

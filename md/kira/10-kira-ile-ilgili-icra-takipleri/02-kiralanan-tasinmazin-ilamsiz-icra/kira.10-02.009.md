@@ -185,7 +185,7 @@ Bu düzenlemeye göre de İİK.nun 269 ve takip eden maddeleri gereğince İcra 
 
 ## Yargıtay 6. HD 2013/8643 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/549566000)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/549566000) ⚠ Bedesten künyesindeki karar tarihi (15.05.2013) metindeki hüküm tarihiyle (19.05.2013) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Kira parasının ödenmemesi nedeniyle İİK.nun 269 vd. maddeleri gereğince yapılan takiplerde, 22.6.1966 tarih ve 8/8 Sayılı İçtihadı Birleştirme Kararı ve İİK.nun 19/1. maddesi gereğince B.K.nun 260. maddesinde öngörülen 30 günlük sürenin hesabında ihtarın tebliğ edildiği ilk gün dikkate alınmaz. Ayrıca İİK.nun 19/3. maddesi hükmüne göre
 

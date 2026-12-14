@@ -113,7 +113,7 @@ Dosyadaki yazılara, kararın dayandığı delillerle kanuna uygun sebeplere ve 
 
 ## Yargıtay 2. HD 2018/13333 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/460237500)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/460237500) ⚠ Bedesten künyesindeki karar tarihi (22.11.2018) metindeki hüküm tarihiyle (21.11.2018) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle davalı erkeğe kusur olarak yüklenen "alkol alması" vakıasına davacı kadın tarafından usulüne uygun şekilde dayanılmaması sebebiyle davalı erkeğe kusur olarak yüklenemeyeceğinin mahkemece kabul edilen ve gerçekleşen diğer kusurlu davranışlarına göre davalı erkeğin boşanmaya sebep olan olaylarda tam kusurlu olduğu anlaşılmakla, yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı harcın temyiz edene yükletilmesine, peşin alınan harcın mahsubuna ve 154.30 TL. temyiz başvuru harcı peşin alındığından başkaca harç alınmasına yer olmadığına, işbu kararın tebliğinden itibaren onbeş gün içinde karar düzeltme yolu açık olmak üzere oybirliğiyle karar verildi. 21.11.2018(Çrş.)…
 

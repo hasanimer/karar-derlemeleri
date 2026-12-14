@@ -250,7 +250,7 @@ SONUÇ:Yukarıda açıklanan nedenlerle davalının temyiz itirazlarının kabul
 
 ## Yargıtay 6. HD 2012/13583 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1055097700)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1055097700) ⚠ Bedesten künyesindeki karar tarihi (17.10.2012) metindeki hüküm tarihiyle (18.10.2012) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Takipte dayanılan ve karara esas alınan Eylül 2008 başlangıç tarihli ve 4 yıl 3 ay süreli kira sözleşmesi konusunda taraflar arasında bir uyuşmazlık bulunmamaktadır. Davacı 8.9.2011 tarihinde başlatmış olduğu icra takibi ile 8420,78.- TL Eylül 2011 ayı kira parası ile 55,37.- TL işlemiş faizi ile birlikte toplam 8476,15.- TL bedelin tahsilini istemiştir. Borçlu itirazında açıkça aylık kira miktarına ve istenen toplam borç miktarına itiraz etmediğinden aylık kira miktarı ile toplam borç miktarı kesinleşmiştir. Borçlu, yasal ödeme süresi içerisinde İİK.'nun 269/c maddesinde nitelikleri yazılı belgelerden biri ile borcun ödendiğini kanıtlayamadığından itirazın kaldırılmasına, takibin devamına ve tahliyeye karar verilmesi gerekirken yazılı şekilde uyuşmazlığın halli yargılamayı gerektirdiğinden bahisle istemin reddine karar verilmesi doğru olmadığından kararın bozulması gerekmiştir.
 

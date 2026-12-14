@@ -156,7 +156,7 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalının karar düzeltme talebinin k
 
 ## Yargıtay 13. HD 2013/28332 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/509217900)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/509217900) ⚠ Bedesten künyesindeki karar tarihi (18.11.2013) metindeki hüküm tarihiyle (09.12.2013) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacılar, davalılardan ...'ın cerrah, ...'ın narkozcu olduğunu, davalıların ... hastası olan murisleri ... gerekli tetkik ve araştırma yapmadan ve gerekli önlemleri almadan gereğinden fazla narkoz vererek ölümüne sebep olduklarını ileri sürerek fazlaya dair haklar saklı kalmak üzere davacı .... için 5.000,00 TL, davacı ... için 3.000,00 TL tazminatın davalılardan müştereken ve müteselsilen alınmasına karar verilmesini istemişlerdir.
 

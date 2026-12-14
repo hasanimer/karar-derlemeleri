@@ -35,7 +35,7 @@ Yönetmeliğin amacı "ilgili mevzuatı uyarınca kamu taşınmazları üzerinde
 
 ## Danıştay 9. D. 2020/896 E., 2021/7655 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785215200)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785215200) ⚠ Bedesten künyesindeki karar tarihi (30.12.2021) metindeki hüküm tarihiyle (23.12.2021) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 İlk Derece Mahkemesi kararının özeti: ...Vergi Mahkemesinin ...tarih ve E:..., K:...sayılı kararıyla, davacı tarafından iadesi talep edilen katma değer vergisinin tarh, tahakkuk ve tahsiline ilgili vergi dairelerinin yetkili olduğu, davacı tarafından ödenen katma değer vergilerini ilgili döneme ilişkin kdv beyannameleri ile vergi dairesine beyan eden davalı belediyenin katma değer vergisi tarh, tahakkuk ve tahsil yetkisinin bulunmaması karşısında, katma değer vergisi konusunda işlem tesis etme yetkisi bulunmayan davalı belediyeye yapılan iade başvurusu üzerine davalı idarece verilen cevabın hukuki bir sonuç doğurmayacağı göz önüne alındığında dava konusu işlemin kesin ve yürütülmesi zorunlu bir işlem olmadığı sonucuna varıldığı gerekçesiyle davanın incelenmeksizin reddine karar verilmiştir.
 

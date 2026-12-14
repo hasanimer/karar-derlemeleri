@@ -21,7 +21,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 1. HD 2013/5324 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/79652200)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/79652200) ⚠ Bedesten künyesindeki karar tarihi (09.04.2013) metindeki hüküm tarihiyle (10.04.2013) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Dava, elatmanın önlenmesi, yıkım ve ecrimisil isteğine ilişkin olup, dosya içeriği ve toplanan deliller ile, kayden davacının maliki olduğu 177 parsel sayılı taşınmaza davalı A.
 

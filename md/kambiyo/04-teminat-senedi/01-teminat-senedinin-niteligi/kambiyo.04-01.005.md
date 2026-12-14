@@ -133,7 +133,7 @@ SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukar
 
 ## Yargıtay 12. HD 2012/3717 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/60480900)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/60480900) ⚠ Bedesten künyesindeki karar tarihi (14.02.2012) metindeki hüküm tarihiyle (07.02.2012) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Taraflar arasında düzenlenmiş olan borç tasfiye ve hisse devir protokolü başlıklı belgenin 2. maddesinde; "15.12.2009,15.01.2010,15.02.2010,15.03.2010,15.04.2010 tarihlerindeki ödemelere ilişkin aynı tarihli teminat senedi düzenlenmiş olup, fotokopileri ektedir. Senetler teminat senedi olup devir ve ciro edilemez" açıklaması ile takibe konu senetlere gönderme yapıldığı anlaşılmaktadır. Senetlerin bu haliyle teminat amacıyla düzenlendiği, dolayısıyla TTK.nun 688/2 maddesinde öngörülen “kayıtsız ve şartsız muayyen bir bedeli ödemek vaadini” içermediği görülmektedir.
 

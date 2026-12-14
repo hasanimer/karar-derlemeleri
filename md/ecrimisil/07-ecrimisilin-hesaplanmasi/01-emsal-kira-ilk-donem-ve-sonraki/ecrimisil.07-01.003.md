@@ -46,7 +46,7 @@ Buna göre hükme esas alınan rapor, bozma öncesinde olduğu gibi, hüküm kur
 
 ## Yargıtay 8. HD 2021/57 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/636986000)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/636986000) ⚠ Bedesten künyesindeki karar tarihi (11.01.2021) metindeki hüküm tarihiyle (12.01.2021) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Dava, mülkiyet hakkına dayalı taşınmaza elatmanın önlenmesi, eski hale getirme bedeli ile haksız kullanımdan doğan ecrimisil bedelinin tahsili istemlerine ilişkindir.
 

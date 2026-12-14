@@ -214,7 +214,7 @@ SONUÇ: Yukarıda açıklanan nedenlerle Gaziantep Bölge Adliye Mahkemesi 13. H
 
 ## Yargıtay 6. HD 2022/4404 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/837224400)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/837224400) ⚠ Bedesten künyesindeki karar tarihi (28.09.2022) metindeki hüküm tarihiyle (27.09.2022) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Bölge adliye mahkemesince kaldırılmasına karar verilen ilk derece mahkemesi kararında, sözleşmenin iş sahibi idarece feshi sebebiyle davacı yüklenicinin sözleşmenin ifa olanağının kalmaması nedeniyle elde edebileceği kârdan mahrum kaldığı, kâr kaybının bilirkişilerce tespit edildiği ancak müspet zarar niteliğindeki kâr kaybının istenebilmesi için birleşen dosyada talep edilen ihale karar pulu bedeli ve sözleşme damga vergisinin ödenmesinin zorunlu olduğu, bu giderler yapılmadan yoksun kalınan kâr talep edilemeyeceği gerekçesiyle asıl davada kâr kaybının tahsili isteminin kabulüne, birleşen davada giderlerin tahsili isteminin reddine karar verildiği anlaşılmıştır.
 

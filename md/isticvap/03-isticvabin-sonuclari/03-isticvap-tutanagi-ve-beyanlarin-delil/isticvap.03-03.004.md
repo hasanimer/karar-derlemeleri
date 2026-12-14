@@ -243,7 +243,7 @@ SONUÇ:Yukarıda açıklanan nedenle kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2010/12650 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/772985300)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/772985300) ⚠ Bedesten künyesindeki karar tarihi (04.10.2010) metindeki hüküm tarihiyle (05.10.2010) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı, davalılardan satın alıp bedelini ödediği dairenin zamanında teslim edilmediğini, eksik işlerinde bulunduğunu ileri sürerek eksik işler bedeli ile kirakaybı olarak toplam 7200 TL'nın tahsilini istemiş, 13.4.2009 tarihli ıslah dilekçesi ile de talebini 42.753,00 TL'na yükseltmiştir.
 
@@ -301,7 +301,7 @@ SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile hükm
 
 ## Yargıtay 15. HD 2009/7190 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859611100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859611100) ⚠ Bedesten künyesindeki karar tarihi (28.12.2009) metindeki hüküm tarihiyle (29.12.2009) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Bu durumda mahkemece; öncelikle davalı asılın HUMK’nın 230 ve devamı maddeleri uyarınca isticvap edilerek “ibranamedir” başlıklı belge altındaki imza ve içeriği konusunda beyanının alınması, imzanın kabul edilmemesi durumunda yine HUMK’nın 308 ve devamı maddeleri gereğince huzurda imza örnekleri alınıp, medarı tatbik imzaları bulunduğu belge asıllarının ilgili kurumlardan celbedilip, imza incelemesi yaptırıldıktan sonra imzanın davalıya ait olduğunun saptanması halinde ibra esas alınarak davanın sonuçlandırılması gerekir. İmzanın davalıya ait bulunmaması halinde, davalı çekin verilmesine neden olan işleri yaptığını kanıtlamak zorunda olduğundan davayı takip eden davalıya bu husustaki delilleri ibraz ettirilip toplandıktan sonra oluşacak kanaate göre, davanın esası hakkında karar verilmelidir. Bu hususlar üzerinde durulmadan eksik inceleme ve yanlış değerlendirme sonucu davanın reddi doğru olmamış, kararın bozulması uygun bulunmuştur.
 

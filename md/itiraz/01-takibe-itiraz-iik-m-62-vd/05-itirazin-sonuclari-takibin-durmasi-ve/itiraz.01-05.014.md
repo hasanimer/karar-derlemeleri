@@ -122,7 +122,7 @@ Bu yasal düzenlemeler karşısında, kanun yoluna başvuru konusu edilen karar�
 
 ## İzmir BAM 20. HD 2021/1207 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/703715000)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/703715000) ⚠ Bedesten künyesindeki karar tarihi (24.11.2021) metindeki hüküm tarihiyle (25.11.2021) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili 08/07/2021 tarihli dilekçesinde özetle; müvekkili banka ile davalı ... arasında düzenlenen sözleşmeler gereğince kredi kullandırıldığını, davalı ...'in borçtan müşterek borçlu-müteselsil kefil sıfatıyla sorumlu olduğunu, kredi sözleşmelerine dayalı olarak Kredi Garanti Fonu teminatlı olmak üzere 2009/15197, 2015/7331 ve 2016/9538 sayılı Bakanlar Kurulu kararları gereği Hazine destekli kefalet ile davalı borçlu şirkete kredi kullandırıldığını, Kahramanmaraş 2.
 

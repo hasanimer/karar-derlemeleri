@@ -22,7 +22,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 2. HD 2014/23931 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/297243300)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/297243300) ⚠ Bedesten künyesindeki karar tarihi (26.11.2014) metindeki hüküm tarihiyle (19.11.2014) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Yukarıda 1. bentte açıklanan sebeple, evlilik birliğinin temelinden sarsılmasında ve boşanmaya neden olan olaylarda taraflar eşit kusurlu olup, kadının boşanmakla yoksulluğa düşeceği ve Türk Medeni Kanununun 175. madde koşullarının kadın yararına gerçekleştiği halde, yoksulluk nafakası talebinin reddi yanlış olmuştur.
 

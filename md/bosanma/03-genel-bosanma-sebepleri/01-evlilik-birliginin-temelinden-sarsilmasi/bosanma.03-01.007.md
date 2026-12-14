@@ -168,7 +168,7 @@ Karşılıklı olarak açılan boşanma davalarının kabulüne karar verilerek,
 
 ## Yargıtay 2. HD 2017/3154 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/321189400)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/321189400) ⚠ Bedesten künyesindeki karar tarihi (22.03.2017) metindeki hüküm tarihiyle (27.03.2017) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Yapılan yargılama ve toplanan delillerden; davacı erkek tarafından açılıp ret ile sonuçlanan ilk boşanma davasının 1.06.2010 tarihinde kesinleştiği, işbu davanın erkek tarafından 10.3.2014 tarihinde açıldığı, toplanan tüm delillerden reddedilip kesinleşen davadan sonra tarafların ortak hayatı yeniden kurmak için bir araya gelmedikleri, ortak hayatın yeniden kurulmadığı, Türk Medeni Kanununun 166/son maddesi koşullarının açılan bu davada oluştuğu anlaşılmaktadır. Bu belirlemeler karşısında davacı erkeğin Türk Medeni Kanununun 166/son maddesine dayalı olarak açtığı boşanma davasının kabulüne karar verilmesi gerekirken, yazılı şekilde ret hükmü kurulması isabetsiz olup, bozmayı gerektirmiştir.
 

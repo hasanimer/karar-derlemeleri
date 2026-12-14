@@ -98,7 +98,7 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA 
 
 ## Yargıtay 10. HD 2018/3023 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/452271600)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/452271600) ⚠ Bedesten künyesindeki karar tarihi (05.04.2018) metindeki hüküm tarihiyle (12.04.2018) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Mahkemece, kararında belirtilen gerekçelerle davanın kabulüne karar verilmiştir.
 

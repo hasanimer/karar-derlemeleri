@@ -39,7 +39,7 @@ Davacı vekilinin istinaf başvurusunun KABULÜ İLE; istinaf incelemesine konu 
 
 ## İstanbul BAM 13. HD 2025/1088 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158568400)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158568400) ⚠ Bedesten künyesindeki karar tarihi (26.06.2025) metindeki hüküm tarihiyle (25.06.2025) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi'nin 16/06/2022 tarih 2020/731 Esas- 2022/613 Karar sayılı kararında;"Dava itirazın iptali davasıdır.Mahkememizin 2015/1021 esas, 2017/425 esas sayılı dosyası ile yargılama yapılmış olup mahkememizin"Davacı tarafın icra takibine yaptığı alacağı faturalara dayandırdığı, davalı tarafın ise yetki itirazı dışında faturaların tebliğ edilmediğin içeriğinin bilinmediğini söyleyerek itiraz etmesi nedeniyle taraf defterleri üzerinde inceleme yaptırılmış olup defterlerde fatura kayıtları izlenmiştir.her iki taraf defterlerinde de 2360 tl lık fatura haricinde tüm faturalarda tarafların tüm mutabakatlarının bulunduğu bilirkişi raporu ile belirlendiğinden ,davalı tarafça faturaların alındığı, defterlere kaydedildiği, davalının bunun karşılığında aldığı malları iade ettiği veya ödediğine dair herhangi bir belgenin olmadığı da anlaşıldığından mutabakata varılan faturalar toplamı kadar borçlu olduğu ve itirazın iptali gerektiği, haksız vaki itiraz nedeniyle de takdiren %20 icra inkar tazminatı ödemesi gerekeceği" şeklindeki gerekçesi ile karar verilmiş, iş bu karar davalı tarafça istinaf edilmekle, İstanbul Bölge Adliye Mahkemesi 16.
 

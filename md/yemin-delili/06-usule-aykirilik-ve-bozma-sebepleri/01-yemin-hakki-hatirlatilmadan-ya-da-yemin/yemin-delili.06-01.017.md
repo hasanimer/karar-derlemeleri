@@ -74,7 +74,7 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 13. HD 2013/7742 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/554946200)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/554946200) ⚠ Bedesten künyesindeki karar tarihi (27.03.2013) metindeki hüküm tarihiyle (13.03.2013) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı, 2000–2001 ve 2008 yıllarında davalı kuruma nalburiye malzemesi sattığını, sipariş fişleri ile ürünleri teslim ettiğini ve faturasını da kestiğini ancak davalının malzeme bedelini ödemediğini ileri sürerek 8.000.00.TL' nın davalıdan tahsiline karar verilmesini istemiştir.
 

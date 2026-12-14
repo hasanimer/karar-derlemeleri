@@ -96,7 +96,7 @@ mirasçıları vekili ve müdahil ... vekili yerinde görülmeyen bütün temyiz
 
 ## Yargıtay 4. HD 2020/3267 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/624201300)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/624201300) ⚠ Bedesten künyesindeki karar tarihi (08.10.2020) metindeki hüküm tarihiyle (09.10.2020) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili, 1941 doğumlu müvekkilinin bakıma ihtiyaç duyması ve evlenmek amacı ile davalı borçlu ... ile Eylül 2012 tarihinden itibaren bir süre birlikte yaşadığını davalı borçlunun, kızının yaşadığı ... İli, ... İlçesinde kendisine daire satın almak istediğini söyleyerek müvekkilinden 50.000 TL borç aldığını ve dava konusu taşınmazı satın aldığını, borç karşılığı alınan senedin vadesi gelmesine rağmen borcunu ödemediğini ve kayıplara karıştığını, hakkında icra takibi yapıldığını, dava konusu taşınmazı kızı olan diğer davalı ...'ya sattığını belirterek TBK.
 

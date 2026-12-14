@@ -159,7 +159,7 @@ Birden çok mirasçı bulunması halinde, mirasın geçmesiyle birlikte paylaşm
 
 ## Yargıtay 6. HD 2012/17661 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/269003300)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/269003300) ⚠ Bedesten künyesindeki karar tarihi (20.12.2012) metindeki hüküm tarihiyle (28.12.2012) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Dava, 4 adet taşınmaz ve iki adet taşınır üzerindeki ortaklığın giderilmesi istemine ilişkindir.
 

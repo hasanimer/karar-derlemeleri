@@ -242,7 +242,7 @@ SONUÇ: Temyiz olunan kararın yukarıda yazılı nedenlerle BOZULMASINA …
 
 ## Yargıtay 22. HD 2019/22536 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/567865900)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/567865900) ⚠ Bedesten künyesindeki karar tarihi (05.12.2019) metindeki hüküm tarihiyle (12.12.2019) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili, müvekkilinin 1990 yılının Ağustos ayında davalı ... işyerinde su işleri biriminde çalışmaya başladığını, 2004 yılında su pompası bekçisi olarak görevlendirildiğini, müvekkilinin sendika üyesi olduğunu ve toplu iş sözleşmeleri gereği ödenmesi gereken genel tatil, bayram tatili ücretleri ile fazla mesai ücretlerinin ödenmediğini beyanla ulusal bayram ve genel tatil ücreti ile fazla mesai alacaklarının tahsilini talep etmiştir.
 

@@ -40,7 +40,7 @@ Bozma öncesi verilen kararla boşanma davasının kabulü nedeniyle davacı (ko
 
 ## Yargıtay 2. HD 2014/21005 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/96029400)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/96029400) ⚠ Bedesten künyesindeki karar tarihi (27.10.2014) metindeki hüküm tarihiyle (28.10.2014) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Boşanmanın eki niteliğindeki manevi tazminat boşanmaya ilişkin hükmün kesinleşmesiyle muaccel hale gelir. Faize de bu tarihten itibaren hükmedilir. Bu bakımdan, hüküm altına alınan manevi tazminata dava tarihinden geçerli olacak şekilde yasal faiz yürütülmesine karar verilmesi doğru bulunmamıştır. Ne var ki, Kanuna uymayan bu husus hakkında yeniden yargılama yapılmasına da ihtiyaç yoktur. Bu sebeple, Hukuk Usulü Muhakemeleri Kanununun 438/7. maddesi gereğince hükmün bu bölümünün düzeltilerek onanmasın uygun bulunmuştur.
 

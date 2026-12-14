@@ -152,7 +152,7 @@ SONUÇ; Yukarıda 1. bentte açıklanan nedenlerle tarafların sair temyiz itira
 
 ## Yargıtay 21. HD 2017/4897 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/350727800)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/350727800) ⚠ Bedesten künyesindeki karar tarihi (05.06.2017) metindeki hüküm tarihiyle (22.05.2017) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı, davalı Kurum tarafından gönderilen ödeme emirlerinin iptaline karar verilmesini istemiştir.
 

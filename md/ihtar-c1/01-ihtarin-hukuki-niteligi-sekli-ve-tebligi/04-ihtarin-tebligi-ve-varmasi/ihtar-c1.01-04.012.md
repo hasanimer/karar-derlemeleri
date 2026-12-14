@@ -184,7 +184,7 @@ Her ne kadar davacı vekilince temerrüt tarihinin hatalı tespit edildiği iddi
 
 ## İstanbul BAM 14. HD 2020/753 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/586269100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/586269100) ⚠ Bedesten künyesindeki karar tarihi (16.07.2020) metindeki hüküm tarihiyle (17.07.2020) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesi 18/02.2020 tarihli, 2019/394 D. İş sayılı ek kararında; "...İncelenen tüm dosya kapsamına ve talebe dayanak belgeler içeriğine göre; kredi sözleşmesinde asıl borçlu ...Ltd.Şti'nin adresinin ...
 

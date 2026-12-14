@@ -105,7 +105,7 @@ SONUÇ: Yukarıda yazılı nedenlerle, temyiz itirazlarının kabulü ile hükm�
 
 ## Yargıtay 14. HD 2006/130 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/851526800)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/851526800) ⚠ Bedesten künyesindeki karar tarihi (24.01.2006) metindeki hüküm tarihiyle (26.01.2006) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacılar, davalı ... ile birlikte diğer davalı S.S. Zeytinler çiftlik evleri Konut yapı kooperatifinin üyesi olduklarını, kooperatifin ferdileşmediğini, ancak; 27 numaralı Dubleks mesken vasıflı bağımsız bölümün kendilerine, 26 numaralı Dubleks mesken vasıflı bağımsız bölümün davalılara tahsis edildiğini, davalı ... kendisine tahsis edilen bağımsız bölümün sınırına projeye ve komşuluk hukukuna aykırılık teşkil edecek şekilde istinat duvarı yaparak elattığını ileri sürerek, bağımsız bölümlerinde meydana gelen değer düşüklüğünün tespiti ile elatmanın önlenmesini ve duvarın yıkılmasını istemiştir.
 

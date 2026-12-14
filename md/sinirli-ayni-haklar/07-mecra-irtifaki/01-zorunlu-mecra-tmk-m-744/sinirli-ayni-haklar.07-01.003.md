@@ -226,7 +226,7 @@ SONUÇ : Yukarıda açıklanan nedenlerle; davacı – karşı davalıların tem
 
 ## Yargıtay 14. HD 2006/6602 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/854553000)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/854553000) ⚠ Bedesten künyesindeki karar tarihi (06.06.2006) metindeki hüküm tarihiyle (07.06.2006) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Bununla birlikte kanun koyucu mülkiyet hakkının kullanılmasına bazı kısıtlamalar getirmiştir. Bu kısıtlamalardan biri de düzenlenmesi Türk Medeni Kanunun 744.ncü maddesinde yapılan mecra irtifakı kurulmasına ilişkindir. Gerçekten sözü edilen bu hüküm uyarınca «her taşınmaz maliki zararın tamamının önceden ödenmesi koşuluyla su yolu, kurutma kanalı gaz ve benzerlerine ait boruların, elektrik hattı kablolarının başka yerden geçirilmesi …
 

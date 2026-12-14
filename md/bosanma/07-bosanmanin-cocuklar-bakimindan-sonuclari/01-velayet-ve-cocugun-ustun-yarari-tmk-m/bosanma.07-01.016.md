@@ -176,7 +176,7 @@ Tarafların müşterek çocukları 1996 doğumlu Veysel, 1997 doğumlu Oğuz ve 
 
 ## Yargıtay 2. HD 2013/11316 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/82996000)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/82996000) ⚠ Bedesten künyesindeki karar tarihi (25.04.2013) metindeki hüküm tarihiyle (24.04.2013) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Velayet düzenlemesi kamu düzenine ilişkindir. Tarafların müşterek çocuğu 7.5.2011 doğumlu Emrah'ın koruma altına alınmış olması, ana ve babanın çocuk üzerindeki kanundan doğan velayet hakkını, bu yönde alınmış bir karar olmadıkça kaldırmaz. Çocukla bir başka aile arasında evlatlık ilişkisi kurulduğuna dair bir hüküm de mevcut değildir. Kurumca, evlat edinmede ana-babanın rızasının aranmamasına ilişkin karar alınmış olması da, velayet hakkını ortadan kaldırmaz. Bu durumda boşanma kararı verildiğine göre küçük Emrah'ın velayeti ile ilgili düzenleme yapılması zorunludur. Bu yön gözetilmeden, yazılı olduğu şekilde karar verilmemesi doğru olmamıştır.
 

@@ -230,8 +230,6 @@ Dosya kapsamından sigortalı doktorun çalıştığı...Devlet Hastanesinde dav
 
 ## Konya BAM 5. HD 2026/373 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199265500)
-
 Davacılar vekili dava dilekçesinde özetle; davalı ........'ın müvekkilleri ........ ve ........'in kızları, diğer müvekkillerinin kardeşi olan ........'ın ameliyatı sırasında komplikasyon yönetiminde tıbbi hata sonucu ölümüne sebebiyet verdiğini, olay neticesinde Konya .... Asliye Ceza Mahkemesinin ...
 
 …

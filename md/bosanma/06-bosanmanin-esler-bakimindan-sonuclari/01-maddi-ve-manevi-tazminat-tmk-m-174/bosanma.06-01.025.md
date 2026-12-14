@@ -94,7 +94,7 @@ Toplanan delillerden evlilik birliğinin temelinden sarsılmasına ve geçimsizl
 
 ## Yargıtay 2. HD 2015/19875 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/405826600)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/405826600) ⚠ Bedesten künyesindeki karar tarihi (28.10.2015) metindeki hüküm tarihiyle (04.11.2015) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Bu sebeple tarafların dava tarihi itibariyle haklılık durumlarının tespiti için delillerini bildirmeleri için taraflara süre verilmesi, tarafların bildirmeleri halinde delillerinin toplanması ve sonucu uyarınca davacının boşanma davasının fer'isi niteliğindeki manevi tazminat (TMK. md.174/2) talebi ve yargılama giderleri konusunda karar verilmek üzere hükmün bozulması gerektiğini düşündüğüm için sayın çoğunluğun 2. bentteki bozma görüşüne katılmıyorum.
 
@@ -142,7 +142,7 @@ Yapılan yargılama ve toplanan delillerden, davalı erkekten kaynaklanan davac�
 
 ## Yargıtay 2. HD 2015/18360 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/402129100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/402129100) ⚠ Bedesten künyesindeki karar tarihi (14.10.2015) metindeki hüküm tarihiyle (07.10.2015) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Toplanan delillerden evlilik birliğinin temelinden sarsılmasına ve geçimsizliğe sebep olan olaylarda; davalı erkeğin eşine fiziksel şiddet uyguladığı, birlik görevlerini yerine getirmediği anlaşılmaktadır. Davacı kadının güven sarsıcı davranışta bulunduğu iddiası kanıtlanamamıştır. Gerçekleşen bu durum karşısında boşanmaya sebep olan olaylarda davalı erkek tam kusurlu olup, davacı kadın yararına Türk Medeni Kanununun 174/1-2. maddesi koşulları oluşmuştur. Hal böyleyken, mahkemece tarafların eşit kusurlu kabul edilmesi ve bu hatalı kusur belirlemesine bağlı olarak davacı kadının maddi ve manevi tazminat taleplerinin reddi doğru olmayıp, bozmayı gerektirmiştir.
 

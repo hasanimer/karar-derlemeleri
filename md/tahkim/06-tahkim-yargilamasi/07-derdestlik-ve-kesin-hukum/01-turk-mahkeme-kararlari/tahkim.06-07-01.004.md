@@ -41,7 +41,7 @@ Davalı vekilinin tüm temyiz itirazlarının reddi ile temyiz olunan İtiraz Ha
 
 ## Yargıtay 4. HD 2024/5573 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1068472300)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1068472300) ⚠ Bedesten künyesindeki karar tarihi (03.06.2024) metindeki hüküm tarihiyle (06.05.2024) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili dava dilekçesinde; davalı tarafından Zorunlu Mali Sorumluluk Sigortası (ZMSS) ile teminat altına alınan araç ile müvekkiline ait aracın karıştığı trafik kazası sonucunda müvekkiline ait araçta hasar meydana geldiğini belirterek fazlaya ilişkin talep hakkı saklı kalmak üzere 5.000,00 TL hasar bedelinin temerrüt tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsilini talep etmiştir. Davacı vekili ıslah dilekçesi ile dava değerini 51.086,96 TL'ye yükseltmiştir.
 

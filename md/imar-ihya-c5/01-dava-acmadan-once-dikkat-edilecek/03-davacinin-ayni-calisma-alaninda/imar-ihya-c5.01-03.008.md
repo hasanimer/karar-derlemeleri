@@ -70,7 +70,7 @@ taşınmaz hakkındaki beyanlar zilyetlik yönünden değerlendirilmeli, bu dosy
 
 ## Yargıtay 16. HD 2015/7153 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/183653000)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/183653000) ⚠ Bedesten künyesindeki karar tarihi (02.06.2015) metindeki hüküm tarihiyle (27.06.2015) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Yargıtay bozma ilamında özetle; “Mahkemece yapılan araştırma ve uygulamanın hüküm kurmaya elverişli olmadığı belirtilerek, dava konusu taşınmazların imar planı kapsamında kalıp kalmadıklarının belirlenmesi, hava fotoğrafları üzerinden yöntemince inceleme yapılması, aynı köyden belirlenecek yaşlı ve yansız üç mahalli bilirkişi huzuruyla keşif yapılarak, taşınmazların öncesine ilişkin, imar-ihya ve zilyetlik durumu ile kullanım biçimi hakkında olay ve zaman belirtilerek kapsamlı bilgi ve beyanlarının alınması ayrıca mera çalışmaları konusunun ilgili resmi mercilerden sorularak alınacak cevapların değerlendirilmesi ve tüm bu belirlemelerden sonra hasıl olacak sonuç çerçevesinde bir karar verilmesi" gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın kısmen kabulü kısmen reddi ile temyize konu edilen ve bilirkişi raporunda (A) ve (C) harfleri ile gösterilen 9.359 ve 12.273 metrekarelik bölümlerin davacı ... adına tapuya tesciline, (F), (G) ve (H) harfleri ile gösterilen 12.591, 21.329 ve 39.163 metrekarelik bölümlerin mera olarak sınırlandırılmasına, karar verilmiş; hüküm, davacı ... vekili ile davalılar ... ve ...
 

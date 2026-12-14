@@ -22,7 +22,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 14. HD 2009/856 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/854197400)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/854197400) ⚠ Bedesten künyesindeki karar tarihi (28.01.2009) metindeki hüküm tarihiyle (05.02.2009) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı Hazine, 911 parsel numaralı meranın 2778.66 metrekarelik kısmına, davalı tarafından otlakiye olarak kullanmak suretiyle müdahelede bulunulduğunu belirterek el atmanın önlenmesi, eski hale getirme ve ot bedelinin tahsili isteğinde bulunmuştur.
 

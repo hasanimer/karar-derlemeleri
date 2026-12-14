@@ -174,7 +174,7 @@ Bu durumda mahkemece bilirkişi raporunda ayrı kalem olarak tespit edilen işle
 
 ## İstanbul BAM 43. HD 2023/399 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/900768700)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/900768700) ⚠ Bedesten künyesindeki karar tarihi (13.04.2023) metindeki hüküm tarihiyle (07.05.2023) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "...Davalının genel kredi sözleşmesi kapsamında davacı bankanın Suadiye Şubesi nezdinde dava dışı şirketin kullanmış olduğu kredi borcuna 6.500,00-TL limitli olmak üzere kefil olduğu, borcun ödenmemesi üzerine davalı müteselsil kefil hakkında icra takibi başlatıldığı, takip tarihinin 26/10/1999 olduğu ve bu tarihte temerrüte düştüğü davalının kendi temerrütünün sonuçlarından sorumlu olduğu, sözleşme ile kararlaştırılan temerrüt faizi oranının cari genel faiz oranının 30 puan fazlası olan %140 olduğu, ancak davacının %187 faiz üzerinden takip başlattığı dikkate alındığında faiz isteminin yerinde bulunmadığı kefalet limitininde 6.500,00-TL olduğu göz önüne alındığında davacının ana para takip tutarı ile takipte işleyecek temerrüt faizi oranının yerinde olmadığı kanaatine varılarak dosya kapsamına uygun bilirkişi raporu doğrultusunda davanın kısmen kabulüne karar vermek gerekmiş, likit nitelikte banka alacağına haksız itiraz nedeni ile yasal koşulları bulunan icra inkar tazminatı talebinin de kabulüne" karar verilmiştir.
 

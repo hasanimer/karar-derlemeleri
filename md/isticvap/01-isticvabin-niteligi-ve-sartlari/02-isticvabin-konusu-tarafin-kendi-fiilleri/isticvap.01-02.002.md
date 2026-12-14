@@ -78,7 +78,7 @@ SONUÇ: Temyiz olunan kararın, yukarıda yazılı nedenle BOZULMASINA …
 
 ## Yargıtay 9. HD 2014/19031 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/99909800)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/99909800) ⚠ Bedesten künyesindeki karar tarihi (11.06.2014) metindeki hüküm tarihiyle (10.06.2014) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı, ücret, fazla mesai, hafta tatili alacaklarına yönelik icra takibi yaptıklarını, davalının borca itiraz ettiğini itirazının iptalini ve icra inkar tazminatına hükmedilmesini talep etmiştir.
 

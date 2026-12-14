@@ -86,7 +86,7 @@ Mülga 818 sayılı Borçlar Kanunu’nun, geri verilmesi gereken tutarın belir
 
 ## Yargıtay HGK 2015/1453 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/115764300)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/115764300) ⚠ Bedesten künyesindeki karar tarihi (27.05.2015) metindeki hüküm tarihiyle (07.05.2015) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 818 sayılı Borçlar Kanunun, geri verilmesi gereken tutarın belirlenmesinde genel hüküm niteliğinde bulunan 63.madde uyarınca; iyiniyetli zenginleşen, sebepsiz zenginleşme konusunun kendisinden istendiği tarihten önce elinden çıktığını iddia ve ispat ettiği miktar oranında ret ve geri vermekle yükümlü olmayacaktır. Buna karşın; zenginleşenin zenginleşme anında veya sonrasında mal varlığındaki artışın geçerli bir hukuki sebebe dayanmadığını biliyor veya bilmesi gerekiyor olması halinde kötü niyetli sayılacağında da kuşku bulunmamaktadır.
 

@@ -173,7 +173,7 @@ SONUÇ : İhale alıcısının temyiz itirazlarının kabulü ile mahkeme karar�
 
 ## Yargıtay 13. HD 2013/18038 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/101608000)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/101608000) ⚠ Bedesten künyesindeki karar tarihi (28.06.2013) metindeki hüküm tarihiyle (01.07.2013) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı, dava dışı kişiden noterde satın almış olduğu ... plakalı aracı, tescilden önce muayene ettirmek amacıyla, Trafik Tescil Müdürlüğüne başvurduğunu, ilgili Müdürlüğün yazışması sonucunda, davalı üniversitenin Makine Mühendisliği bölümünde yapılan inceleme sonucunda aracın motor ve şasi numaralarının orjinal olduğuna dair düzenlenen raporu esas alarak, trafik tescil müdürlüğünde bu aracı adına tescil ettirmesinden kısa süre sonra aracın hırsızlık ürünü olduğu gerekçesiyle araca el konulduğunu, bilahare Adana Kriminal Polis Laboratuvarı tarafından yapılan inceleme sonucunda motor ve şase numaralarının orjinal olmadığının rapor edilmesi sonucu hakkında Gaziantep 12.
 

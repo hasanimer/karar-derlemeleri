@@ -98,7 +98,7 @@ Bu durumda, ivedi yargılama usulüne tabi olan dava konusu imar planı değişi
 
 ## Danıştay 6. D. 2020/10513 E., 2021/2091 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/650456500)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/650456500) ⚠ Bedesten künyesindeki karar tarihi (18.02.2021) metindeki hüküm tarihiyle (20.01.2021) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Diğer yandan, imar planlarına askı süresi içinde bir itirazda bulunulmamış ise, davanın, 2577 sayılı Yasanın 7.maddesi uyarınca imar planının son ilan tarihini izleyen günden itibaren 60 gün içinde açılması gerektiği, ancak bu süreler içerisinde dava açılmamış olması halinde imar planının uygulanmaya konulması ile birlikte uygulama işlemi üzerine işlem ile birlikte imar planına veya doğrudan işlemin dayanağı olan imar planına karşı yeniden dava açma hakkının bulunduğu ve bu aşamada dava açma süresinin uygulama işleminin süresine tabi olduğunda tartışma bulunmamaktadır. Ancak dava konusu olayda davacı tarafından imar durumu belgesi istenilmesi üzerine, alanı kapsayan 1/1000 ve 1/5000 ölçekli imar planlarının bulunmaması nedeniyle imar durum belgesinin düzenlenmediği, imar durum belgesinin 1/100.000 ölçekli Çevre Düzeni Planının uygulama işlemi olmayıp 1/5000 ölçekli nazım imar planı ve 1/1000 ölçekli uygulama imar planına yönelik dava açma süresini başlatan işlemlerden olduğu gözetildiğinde bu başvuru esas alınarak davanın süresinde açıldığının kabulü mümkün değildir.
 

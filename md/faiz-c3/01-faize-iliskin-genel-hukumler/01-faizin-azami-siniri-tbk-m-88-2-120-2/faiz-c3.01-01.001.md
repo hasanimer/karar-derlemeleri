@@ -224,7 +224,7 @@ avans faizlerinin %100 fazlası uygulanmak suretiyle icra takibinin devamına ka
 
 ## Yargıtay 8. HD 2018/17064 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/454415100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/454415100) ⚠ Bedesten künyesindeki karar tarihi (10.10.2018) metindeki hüküm tarihiyle (26.09.2018) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı alacaklı 15/06/2012 başlangıç tarihli yazılı ...... akdine dayanarak 27.01.2015 tarihinde haciz ve tahliye talepli olarak başlattığı icra takibi ile 2013 yılı Nisan ayı bakiye ...... alacağı 164,00 TL ile aylık 485,00 TL’den 2013 yılı ...... ayından 2014 yılı ...... ayına kadar ki 21 aylık ...... alacağı 9.864,00 TL’nin aylık %10 işlemiş faizi ile birlikte toplam 20.590,68 TL’nin tahsilini talep etmiş, davalı borçlu adına gönderilen ödeme emri iade edilmiştir.
 

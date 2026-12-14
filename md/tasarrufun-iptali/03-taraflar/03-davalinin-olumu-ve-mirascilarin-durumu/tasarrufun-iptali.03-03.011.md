@@ -330,7 +330,7 @@ SONUÇ: Yukarıda birinci ve ikinci bentte açıklanan nedenlerle hükmün HUMK.
 
 ## Yargıtay 17. HD 2018/483 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/451428900)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/451428900) ⚠ Bedesten künyesindeki karar tarihi (31.01.2018) metindeki hüküm tarihiyle (30.01.2018) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 …
 

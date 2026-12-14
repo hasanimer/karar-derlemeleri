@@ -125,7 +125,7 @@ Hal böyle olunca, hükmün l0.4.l992 gün, l992/7 Esas, l992/4 sayılı Yargıt
 
 ## Yargıtay 14. HD 2007/535 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/849634400)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/849634400) ⚠ Bedesten künyesindeki karar tarihi (25.01.2007) metindeki hüküm tarihiyle (24.01.2007) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Dava, mülkiyet hakkına dayalı elatmanın önlenmesi ve ecrimisil tahsili, birleştirilen dava ise, taşınmaz mal satış vaadi sözleşmesine dayalı tapu kayıt iptali ve tescil, ikinci kademedeki istek ise, tazminat istemlerine ilişkindir.
 

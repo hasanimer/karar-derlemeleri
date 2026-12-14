@@ -92,7 +92,7 @@ Aile Mahkemesi’nin 2013/109 E. sayılı boşanma dava dosya suretinin dosyası
 
 ## Yargıtay 2. HD 2017/7002 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/350808300)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/350808300) ⚠ Bedesten künyesindeki karar tarihi (07.06.2017) metindeki hüküm tarihiyle (08.06.2017) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Velayeti dava konusu olan ortak çocuk ... 16.12.1999 doğumlu, ... 23.11.2006 doğumlu olup dava tarihi itibariyle idrak çağındadır. Ortak çocuklar kendilerini yakından ilgilendiren velayet konusunda mahkemece dinlenilmemiş, görüşlerine başvurulmamıştır. Çocuk Hakları Sözleşmesinin 12. ve Çocuk Haklarının Kullanılmasına ilişkin Avrupa Sözleşmesinin 3. ve 6. maddeleri, iç hukuk tarafından çocuğun idrak gücüne sahip olduğunun kabul edildiği durumlarda, çocukların adli merci önündeki kendilerini ilgilendiren davalarda kendi görüşlerini ifade etmesine müsaade edilmesini ve yüksek çıkarlarına açıkça ters düşmediği takdirde ifade ettikleri görüşlerine gereken önemin verilmesi gerektiğini öngörmektedir. Bu itibarla; idrak çağındaki çocukların mahkemece görüşlerine başvurulması ve velayetle ilgili tercihlerinin sorularak tüm deliller birlikte değerlendirilip, sosyal inceleme raporu alınarak velayet hakkında sonucu uyarınca karar verilmesi gerekirken, eksik incelemeyle yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup, bozmayı gerektirmiştir.
 

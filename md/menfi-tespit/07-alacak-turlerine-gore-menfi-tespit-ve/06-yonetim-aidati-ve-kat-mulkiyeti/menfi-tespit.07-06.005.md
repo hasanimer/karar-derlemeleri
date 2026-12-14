@@ -241,7 +241,7 @@ SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yu
 
 ## Yargıtay 18. HD 2014/18931 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/798555700)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/798555700) ⚠ Bedesten künyesindeki karar tarihi (24.12.2014) metindeki hüküm tarihiyle (25.12.2014) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Asıl dava dilekçesinde, menfi tespit, istirdat ve maddi tazminata hükmedilmesi, birleşen dosyalarda ise aidat alacağına ilişkin takibe yapılan itirazın iptaline karar verilmesi istenilmiştir. Mahkemece asıl davanın reddine, birleşen davaların kabulüne karar verilmiş, hüküm davacılar vekili tarafından temyiz edilmiştir.
 

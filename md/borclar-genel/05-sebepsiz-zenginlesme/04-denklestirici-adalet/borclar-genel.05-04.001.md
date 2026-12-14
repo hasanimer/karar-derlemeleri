@@ -26,7 +26,7 @@ Denkleştirici adalet ilkesi gereğince güncelleme yapılırken, güncellemeye 
 
 ## Yargıtay HGK 2023/232 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/889876100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/889876100) ⚠ Bedesten künyesindeki karar tarihi (22.03.2023) metindeki hüküm tarihiyle (08.03.2023) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Aralarında geçerli bir sözleşmenin bulunması hâlinde tarafların edimlerini ifa etmemeleri durumundaki hak ve yükümlülükleri temerrüde ilişkin genel hükümler çerçevesinde çözümlenebilecekken geçerli bir sebebe dayanmaksızın bir kişinin mal varlığından diğerinin mal varlığına intikal eden şeylerin iadesinin sebepsiz zenginleşme hükümleri ve denkleştirici adalet ilkesi çerçevesinde çözümleneceği açıktır. Denkleştirici adalet ilkesi ise haklı bir sebep olmaksızın başkasının mal varlığından istifade ederek kendi mal varlığını artıran kişinin elde ettiği bu kazanımı geri vermek zorunda olduğunu ifade eder.
 

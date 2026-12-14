@@ -137,7 +137,7 @@ Mahkemece, davalı-davacı kocanın tamamen kusurlu olduğu kabul edilmiş ise d
 
 ## Yargıtay 2. HD 2012/25715 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/83227000)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/83227000) ⚠ Bedesten künyesindeki karar tarihi (23.10.2012) metindeki hüküm tarihiyle (22.10.2012) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Mahkemece davalı tamamen kusurlu kabul edilerek boşanmaya karar verilmiş ise de toplanan delillerden kadının güven sarsıcı davranışı yanında kocanın da şiddet uyguladığı, boşanmaya sebep olan olaylarda tarafların eşit kusurlu olduğu anlaşılmıştır. Hal böyleyken davalı kadının tamamen kusurlu bulunduğuna yönelik kusur tespiti yerinde değildir. Tespit edilen eşit kusur durumuna göre boşanma kararı verilmesinin mümkün bulunması karşısında boşanma hükmü sonuç itibariyle doğru bulunduğundan boşanma kararının gerekçesinin kusur tespitine ilişkin kısmının düzeltilerek onanmasına karar verilmiş, davalı kadının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları da yerinde görülmemiştir.
 

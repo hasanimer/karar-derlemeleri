@@ -202,7 +202,7 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davacı 3.kişi vekilin
 
 ## Yargıtay 17. HD 2011/64 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/556201900)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/556201900) ⚠ Bedesten künyesindeki karar tarihi (18.01.2011) metindeki hüküm tarihiyle (19.01.2011) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı 3.kişi vekili, Mersin 2.İcra Müdürlüğü’nün 2008/2720-2721 Esas sayılı dosyalarından 05.12.2008 tarihinde trafik kaydına haciz konulan ... plakalı aracın, 30.06.2008 tarihinde borçlu şirketten satın aldığını belirterek istihkak iddiasının kabulü ile haczin kaldırılmasını %40 tazminatın davalıdan tahsilini dava ve talep etmiştir.
 

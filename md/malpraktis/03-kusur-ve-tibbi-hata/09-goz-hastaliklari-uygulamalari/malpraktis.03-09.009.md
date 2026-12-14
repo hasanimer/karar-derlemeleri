@@ -238,7 +238,7 @@ SONUÇ: Yukarıda açıklanan nedenle kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 4. HD 2019/3427 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/519475400)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/519475400) ⚠ Bedesten künyesindeki karar tarihi (19.06.2019) metindeki hüküm tarihiyle (10.06.2019) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalı vekili, davanın reddini savunmuştur.
 

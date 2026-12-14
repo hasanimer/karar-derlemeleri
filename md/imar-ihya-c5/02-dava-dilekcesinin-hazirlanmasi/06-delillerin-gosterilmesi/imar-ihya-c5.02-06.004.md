@@ -21,7 +21,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 8. HD 2012/6764 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/617524300)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/617524300) ⚠ Bedesten künyesindeki karar tarihi (05.07.2012) metindeki hüküm tarihiyle (21.06.2012) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili dava dilekçesinde; ..., ... ve ... zilyetliğinde iken 1992 yılında ...'a ve... tarafından 08.06.1992 tarihli senet ile davacıya satılan, 35-40 yıldan beri davacının eklemeli zilyetliğinde bulunan ve özel parselasyonda 141 parsel içinde kalan bir parça taşınmazın Kütahya Kadastro Mahkemesinin 2003/1 Esas, 2005/72 Karar sayılı ilamı ile 42 parsel olarak davalı ... adına tapuya tescil edildiğini açıklayarak davalı üzerindeki tapunun iptali ile davacı adına tesciline karar verilmesini istemiştir.
 

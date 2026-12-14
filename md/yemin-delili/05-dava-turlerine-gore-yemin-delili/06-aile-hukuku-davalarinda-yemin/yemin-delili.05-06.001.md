@@ -74,7 +74,7 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 3. HD 2018/6511 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/427978000)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/427978000) ⚠ Bedesten künyesindeki karar tarihi (06.06.2018) metindeki hüküm tarihiyle (30.05.2018) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı; davalı ... ile boşandıklarını, nişan ve evlilik merasimi sırasında hediye edilen ziynetlerin büyük bir kısmının düğün hazırlığı için davalıların yaptıkları masrafların ödenmesi, davalının ve ailesinin yatırım için istemeleri ve bir kısmının da davalı ile birlikte bozdurularak çeşitli ihtiyaçlar için harcandığını, kalan ziynetlerin ise; davalı ... tarafından bir nevi evden kovulması ve kilidi değiştirildiğinden müşterek haneye dönememiş olması nedeniyle davalı uhdesinde kaldığını ileri sürerek, ziynetlerin davalılar tarafından temin edilerek aynen iadesine, olmadığı takdirde bedeli 40.000,00 TL’nin davalılardan tahsiline karar verilmesini istemiştir.
 

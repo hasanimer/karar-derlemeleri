@@ -300,7 +300,7 @@ SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukar
 
 ## Yargıtay 11. HD 2013/5622 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/488986500)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/488986500) ⚠ Bedesten künyesindeki karar tarihi (21.03.2013) metindeki hüküm tarihiyle (14.02.2013) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalılar vekilleri, yetkili mahkemenin ... Asliye Ticaret Mahkemesi olduğunu, davanın dayanağını oluşturan sözleşme ve taahhütlere taraf bulunmayan müvekkillerine husumet yöneltilemeyeceğini, Çukurova Grubu ile ... ve ... arasında imzalanan 31/01/2003 tarihli borç tasfiye sözleşmesi uyarınca dava konusu hisse satış sözleşmesi kapsamında ana para ve ferilerinin tasfiyeye tabi tutulduğunu, davacı satıcıların hisse devrine konu şirketlerin mali durumlarını gizlemekle 03/06/1999 tarihli sözleşme hükümlerini ihlal ettiğini savunarak, davanın reddini istemişlerdir.
 

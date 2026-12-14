@@ -191,7 +191,7 @@ Türk Medeni Kanununun 174/2 maddesi, boşanmaya sebebiyet vermiş olan olaylar 
 
 ## Yargıtay 2. HD 2007/2896 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/416691000)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/416691000) ⚠ Bedesten künyesindeki karar tarihi (26.02.2007) metindeki hüküm tarihiyle (27.02.2007) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 \*Az kusurlu eş boşanmaya karşı çıkarsa bu halin tespiti dahi tek başına boşanma kararı verilebilmesi için yeterli olamaz. Az kusurlu eşin karşı çıkması hakkın kötüye kullanılması niteliğinde olmalı, eş ve çocuklar için korunmaya değer bir yararın kalmadığı anlaşılmalıdır. (TMK.md.166/2) #Mevcut olaylara göre evlilik birliğinin, devamı eşlerden beklenmeyecek derecede, temelinden sarsıldığı kuşkusuzdur. Ne var ki bu sonuca ulaşılması tamamen davacının tutum ve davranışlarından kaynaklanmış olup, davalıya atfı mümkün hiçbir kusur gerçekleşmemiştir. Bu durumda açıklanan nedenle isteğin reddi gerekirken yasa hükümlerinin yorumunda yanılgıya düşülerek boşanmaya karar verilmesi usul ve kanuna aykırıdır.Ancak bu yön temyiz edilmediğinden bozma sebebi sayılmamış yanlışlığa değinilmekle yetinilmiştir.
 

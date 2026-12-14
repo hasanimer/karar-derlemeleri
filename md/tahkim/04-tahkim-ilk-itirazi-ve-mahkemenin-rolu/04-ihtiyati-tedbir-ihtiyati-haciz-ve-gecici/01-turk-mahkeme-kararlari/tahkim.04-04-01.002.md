@@ -94,7 +94,7 @@ SONUÇ:Yukarıda açıklanan nedenlerle ihtiyati tedbir talep eden vekilinin tü
 
 ## Yargıtay 15. HD 2013/1427 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/256170100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/256170100) ⚠ Bedesten künyesindeki karar tarihi (01.03.2013) metindeki hüküm tarihiyle (28.02.2013) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekilinin temyiz itirazları incelendiğinde; yukarıda açıklandığı gibi, Hakem Kurulu'nca verilen kararın 1086 Sayılı HUMK'nın 536. maddesi hükmü gereğince, mahkemece onaylanması gerekirken, istemin reddine karar verilmesinin doğru olmadığı ileri sürülerek, yukarıda sayısı açıklanan mahkeme kararı temyiz edilmiştir.
 

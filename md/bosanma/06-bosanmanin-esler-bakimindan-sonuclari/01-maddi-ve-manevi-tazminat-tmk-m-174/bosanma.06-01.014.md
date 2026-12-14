@@ -40,7 +40,7 @@ Yukarıda 1. bentte açıklandığı üzere boşanmaya sebebiyet veren olaylarda
 
 ## Yargıtay 2. HD 2019/2178 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/493021900)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/493021900) ⚠ Bedesten künyesindeki karar tarihi (06.03.2019) metindeki hüküm tarihiyle (05.03.2019) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Boşanmanın eki niteliğindeki maddi ve manevi (TMK m. 174/1-2) tazminatlar “Boşanma hükmünün kesinleşmesi” ile muaccel (ödenir) hale gelir. Faize de bu tarihten itibaren hükmedilmesi gerekirken, “Tazminat kararının kesinleşme tarihinden itibaren” maddi ve manevi tazminatlara faiz yürütülmesi usul ve yasaya aykırı ise de; bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden hükmün bu bölümünün düzeltilerek onanmasına karar vermek gerekmiştir…
 

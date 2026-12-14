@@ -156,7 +156,7 @@ Dava belirsiz alacağın bir türü olan kısmi eda külli tespit davası olarak
 
 ## Yargıtay 10. HD 2018/11202 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/486059200)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/486059200) ⚠ Bedesten künyesindeki karar tarihi (26.12.2018) metindeki hüküm tarihiyle (29.12.2018) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Mahkemece,ilamında belirttiği şekilde davanın kısmen kabulüne kısmen reddine karar verilmiştir.
 

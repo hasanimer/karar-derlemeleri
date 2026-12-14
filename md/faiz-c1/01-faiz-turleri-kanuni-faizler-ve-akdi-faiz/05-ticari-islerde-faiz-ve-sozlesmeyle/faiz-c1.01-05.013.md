@@ -249,7 +249,7 @@ Uyuşmazlık, haksız eylemden kaynaklanmaktadır. Davacı vekili dava dilekçes
 
 ## Samsun BAM 3. HD 2025/1909 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184262700)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184262700) ⚠ Bedesten künyesindeki karar tarihi (27.11.2025) metindeki hüküm tarihiyle (01.12.2025) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalı vekilinin cevap dilekçesinde özetle, davanın kısmi dava olarak açılmasında hukuki yarar bulunmadığını, sigortacılık kanunu ve HMK gereği iş bu davanın dava şartı noksanlığından ve esas incelemesine girilmeksizin usulden reddinin gerektiğini, davaya konu hasar ve zararların teminat dışı olduğunu, araç mahrumiyet zararının karşılandığını, talep edilen hasar miktarının fahiş olduğunu, davalı şirketin sorumluluğu poliçe limiti ile sınırlı olduğunu, kabul anlamına gelmemekle davalı şirketin dava tarihinden itibaren yasal faizle sorumlu olabileceğini beyanla davanın reddini talep ettiği anlaşılmıştır.
 

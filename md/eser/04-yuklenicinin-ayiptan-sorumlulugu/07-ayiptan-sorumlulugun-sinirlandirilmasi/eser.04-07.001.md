@@ -139,7 +139,7 @@ SONUÇ: Yukarıda 1. bentte yazılı nedenlerle davalı vekilinin diğer temyiz 
 
 ## Yargıtay 15. HD 2016/4388 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/269947800)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/269947800) ⚠ Bedesten künyesindeki karar tarihi (31.10.2016) metindeki hüküm tarihiyle (26.10.2016) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili, müvekkilinin tekstil mühendisi olduğunu, tekstil makinelerin yapım ve tamiratı işi ile uğraştığını, davalının ise tekstil işi ile iştigal ettiğini, müvekkiline iş yerinde kullanılmak üzere makine yaptırdığını, makine bedeli için düzenlenen 18.07.2013 ve 15.07.2013 tarihli fatura bedellerinin kısmen ödenmesine rağmen, 71.980,00 TL'nin ödenmediğini, başlatılan takibe de itiraz edildiğini ileri sürerek, itirazın iptâli ile takibin devamı ve % 20 icra inkâr tazminatının davalıdan tahsiline karar verilmesini istemiştir. Davalı vekili ise, davacının imal ve montajını yaptığı işlerin sözleşme hükümlerine uygun olarak tamamlanmadığını, gönderilen ihtara da cevap vermediğini, ...
 

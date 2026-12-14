@@ -164,7 +164,7 @@ Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş
 
 ## Yargıtay 17. HD 2018/6431 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/431721200)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/431721200) ⚠ Bedesten künyesindeki karar tarihi (27.06.2018) metindeki hüküm tarihiyle (26.06.2018) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili dava dilekçesinde; müvekkili şirketin davalılardan ...'dan alacaklı olduğunu, bu alacağı nedeniyle yaptığı ... takibi sırasında alacaklarını karşılayacak haczi kabil mallarının bulunmadığını davalı ...'ın davalı ...'ın bitişik komşusu olduğunu, davalı ...'ın ... ili ... ilçesi ... Köyü ... ada ... nolu parsel üzerindeki 19 nolu işyerini mal kaçırmak amacıyla 18/08/2011 tarihinde bu davalıya devrettiğini ileri sürerek taşınmazın satışına ait tasarrufun iptaline karar verilmesini talep ve dava etmiştir.
 

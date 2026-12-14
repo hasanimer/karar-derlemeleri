@@ -199,7 +199,7 @@ Kayseri 1. Asliye Ticaret Mahkemesi, .... Karar sayılı ve 24/10/2018 tarihli k
 
 ## İstanbul BAM 43. HD 2021/1605 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/716426300)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/716426300) ⚠ Bedesten künyesindeki karar tarihi (23.12.2021) metindeki hüküm tarihiyle (24.12.2021) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, " Somut olayda İstanbul ... İcra Dairesi'nin ...
 

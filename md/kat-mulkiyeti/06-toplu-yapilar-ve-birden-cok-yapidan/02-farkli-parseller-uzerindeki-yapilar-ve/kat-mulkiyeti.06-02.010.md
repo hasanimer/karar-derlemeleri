@@ -149,7 +149,7 @@ Davaya konu birden fazla parsel üzerinde kurulu sitede, 5711 sayılı Yasa ile 
 
 ## Yargıtay 3. HD 2012/4720 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/611036400)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/611036400) ⚠ Bedesten künyesindeki karar tarihi (27.02.2012) metindeki hüküm tarihiyle (20.02.2012) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Her ne kadar dava birden fazla parsel üzerinde kurulu taşınmazda ortak gider alacağına ilişkin olduğundan bahisle, 18.Hukuk Dairesince dosya Dairemize gönderilmiş ise de, Yargıtay 18.Hukuk Dairesinin 12.10.2010 tarihli 2010/7458 E.- 2010/12959 K.sayılı ilamında da bahsedildiği gibi, site birden fazla parsel üzerinde kurulsa dahi dava konusu alacağa ilişkin taşınmaz müstakil parsel üzerinde kurulu olup, bu parsele ilişkin kat mülkiyeti kurulmuş ise uyuşmazlık kat mülkiyetine ilişkindir. Somut davada, davaya konu ortak komplekse ait dava konusu ortak gider alacağına ilişkin tüm taşınmazlar 112 ada 11 parsel üzerinde bulunduğundan ve bu parsele ilişkin yönetim planı mevcut olup, kat mülkiyeti de kurulmuştur. Davanın bu niteliğine göre inceleme görevi Yargıtay 18.Hukuk Dairesinindir. Bu itibarla dosyanın gerekli inceleme yapılmak üzere Yüksek 18.Hukuk Dairesine gönderilmesine, 20.02.2012 gününde oybirliğiyle karar verildi.
 

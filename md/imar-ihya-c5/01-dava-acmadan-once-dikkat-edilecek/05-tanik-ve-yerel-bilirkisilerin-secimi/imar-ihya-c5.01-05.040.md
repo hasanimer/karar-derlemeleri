@@ -205,7 +205,7 @@ Yasa ile özel ve tüzel kişilere ait tüm ormanlar devletleştirilmiş olması
 
 ## Yargıtay 16. HD 2007/3221 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/865316100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/865316100) ⚠ Bedesten künyesindeki karar tarihi (20.09.2007) metindeki hüküm tarihiyle (25.09.2007) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Doğru sonuca varılabilmesi için mahallinde yaşlı, tarafsız, yöreyi iyi bilen ve davada menfaati olmayan şahıslar arasından seçilecek yerel bilirkişilerle, taraf tanıkları ve uzman ziraat mühendisleri kurulu aracılığıyla keşif icra edilmelidir. Keşif sırasında yerel bilirkişi ve tanıklardan taşınmazın geçmişte ne durumda bulunduğu, kime ait olduğu, kimden kime ne surette intikal ettiği, kim tarafından ne zamandan beri ne şekilde kullanıldığı, komşu tarlalarda tahıl ziraati yapıldığı halde bu taşınmaz üzerinde ne sebeple tarımsal faaliyetin yürütülmediği etraflıca sorulup maddi olaylara dayalı olarak açıklattırılmalı, bilirkişi ve tanık sözleri komşu parsel tutanak ve dayanaklarıyla denetlenmeli, uzman ziraatçi bilirkişi kurulundan arazinin niteliğini belirtir önceki …
 

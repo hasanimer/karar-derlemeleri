@@ -30,7 +30,7 @@ Ne var ki, hem bunlar istisnai haller olup, aslolan tarafların iradesi ve sözl
 
 ## Yargıtay 13. HD 2020/3340 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/586679400)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/586679400) ⚠ Bedesten künyesindeki karar tarihi (13.03.2020) metindeki hüküm tarihiyle (12.03.2020) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı şirket vekili, davalı ... ve müvekkili şirket arasında 2010 ve 2011 yılarında yapılan Hizmet Alımı Sözleşmelerinin müvekkili şirket tarafından yürütüldüğünü ve tamamlandığını, hizmet sözleşmesi dönemi içerisinde 5510 sayılı Kanunun 81/1 bendi kapsamında 5 puanlık teşviklerin eksiksiz ödendiğini, bu tevşik tutarlarından herhangi bir kesinti yapılmadığını, bilahare Sayıştay tarafından yapılan inceleme sonucu hazırlanan raporda 5 puanlık teşviklerin yüklenici hakedişinden kesilmesi gerektiği halde yükleniciye ödenmesinin hatalı olduğu yönünde tespite yer verildiğini, 15.08.2016 tarihli yazısı ile davalı belediyece bahse konu 2010 ve 2011 yılları için teşviklerle ilgili olarak fazla ödenen 396.314,57 TL'nin istendiği aksi halde 31.10.2013 tarihli kesin teminat mektubunun irat kaydedileceğinin bildirildiğini, belediye işleminin hukuka aykırı olduğunu ileri sürerek; davalıya borçlu olunmadığının tespiti ile verilen teminat mektubunun iadesine karar verilmesini istemiştir.
 
@@ -140,7 +140,7 @@ Bu durumda mahkemece az yukarıda bir kısmı yazılan sözleşme ile sözleşme
 
 ## Yargıtay 15. HD 2014/7241 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/105901100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/105901100) ⚠ Bedesten künyesindeki karar tarihi (12.12.2014) metindeki hüküm tarihiyle (11.12.2014) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Mahkemece bilirkişi kurulu tarafından düzenlenen 27.06.2012 tarihli rapor ve 30.11.2012 tarihli ek rapor benimsenerek davalının fesihte haksız olduğu kabul edilmiş ve 791.181,85 TL bakiye imalât bedeli, 70.707,26 TL sigorta primleri ve gecikme bedeli, 72.814,33 TL gecikme cezası ve kesin teminatın güncelleme faizi, 13.126,37 TL sözleşme masrafları olmak üzere toplam 986.916,06 TL alacağın davalıdan tahsiline karar verilmiştir.
 

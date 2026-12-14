@@ -165,7 +165,7 @@ Bütün bu açıklamalar ışığında, mahkemece; davalının yönetici ortak o
 
 ## Yargıtay 3. HD 2018/5859 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/424913800)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/424913800) ⚠ Bedesten künyesindeki karar tarihi (28.05.2018) metindeki hüküm tarihiyle (18.05.2018) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Adi ortaklıkta tarafların birbirlerine karşı adi ortaklıktan doğan sorumlulukları ve talep hakları mevcut olup, taraflardan (ortaklardan) birinin yukarıda sayılın yükümlülüklerini ihlal etmesinin, TBK'nın 639/7. Maddesi hükmü gereğince adi ortaklığın feshini haklı kılacak nedenlerdendir.Adi ortaklığın sona erme sebeplerini düzenleyen TBK'nun 639/7. maddesinde "Haklı sebeplerin bulunması halinde, her zaman başkaca koşul aranmaksızın, fesih istemi üzerine mahkeme kararıyla" ortaklığın sona ereceği belirtilmiştir.Adi ortaklık sözleşmesinin haklı sebeple feshi için ortaklık süresinin önemi bulunmamaktadır. Haklı sebeple fesih hakkı mutlak ortaksal bir hak olup, bu hakkın ortaklık sözleşmesiyle sınırlandırılması veya tamamen ortadan kaldırılması olanaksızdır. Gerçekten ortaklar arasındaki ilişkinin devam etmesini haklı göstermeyecek bazı durumlar ortaya çıkarsa, bu durumda ortakların ortaklığın feshini mahkemeden istemesi mümkündür. Hatta belirli süreli ortaklıklarda da sözleşmede belirtilen ortaklık süresinin bitmesinden önce haklı sebeple sözleşmenin feshi davası açmak olanaklıdır.
 

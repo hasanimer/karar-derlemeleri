@@ -122,7 +122,7 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusun
 
 ## İstanbul BAM 12. HD 2024/1761 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1099502600)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1099502600) ⚠ Bedesten künyesindeki karar tarihi (04.12.2024) metindeki hüküm tarihiyle (05.12.2024) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 İLK DERECE MAHKEME KARARI:Mahkemece; davalı tarafından davacıya satılan yangın tüpü içerisindeki gazın türü bakımından taraflar arasında ihtilaf olduğu, yangın tüpünün davalıya 11/01/2019 tarihinde teslim edildiği, yangın tüpleri içerisinde yer alması gereken gazın ... gazı olması gerektiği, davacı vekilince alındığı beyan olunan ... çevre laboratuvarı deney raporunun 11/02/2020 tarihinde düzenlendiği, ihtarnamenin 22/04/2020 tarihinde gönderildiği, davacı tarafça davalıya yaklaşık 2,5 ay sonra ihtarname gönderildiği, davacının ayıp ihbarının süresinde olmadığı, davalığının ağır kusurunun da bulunmadığı gerekçesine davanın reddine karar verilmiştir.
 

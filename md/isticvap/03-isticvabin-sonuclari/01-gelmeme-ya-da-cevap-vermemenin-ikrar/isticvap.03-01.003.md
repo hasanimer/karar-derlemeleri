@@ -21,7 +21,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2011/6367 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/762592400)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/762592400) ⚠ Bedesten künyesindeki karar tarihi (20.04.2011) metindeki hüküm tarihiyle (23.04.2011) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı, ... 1.
 

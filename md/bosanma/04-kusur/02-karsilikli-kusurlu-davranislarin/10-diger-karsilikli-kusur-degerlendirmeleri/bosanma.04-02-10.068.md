@@ -29,7 +29,7 @@ Türk Medeni Kanununun 174/2. maddesi, boşanmaya sebebiyet vermiş olan olaylar
 
 ## Yargıtay 2. HD 2015/12628 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/396466200)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/396466200) ⚠ Bedesten künyesindeki karar tarihi (15.06.2015) metindeki hüküm tarihiyle (08.06.2015) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Boşanma yüzünden yoksulluğa düşecek taraf, kusuru daha ağır olmamak koşuluyla geçimi için diğer taraftan mali gücü oranında süresiz olarak nafaka isteyebilir. Nafaka yükümlüsünün kusuru aranmaz. (TMK.m.175) Toplanan delillerle, boşanmaya sebep olan olaylarda davalı-davacı kadının daha ağır kusurlu olmadığı, her hangi bir geliri ve malvarlığının bulunmadığı, boşanma yüzünden yoksulluğa düşeceği gerçekleşmiştir. Davalı- davacının yabancı ülkede işsizlik maaşı alması yoksulluğa düşmesine engel değildir. O halde, davalı-davacı kadın yararına geçimi için uygun miktarda yoksulluk nafakası takdiri gerekirken isteğin reddi doğru görülmemiştir.
 
@@ -54,7 +54,7 @@ Davacı-davalı erkeğin tazminat taleplerinin reddine ilişkin verilen karar te
 
 ## Yargıtay 2. HD 2015/12318 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/395477800)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/395477800) ⚠ Bedesten künyesindeki karar tarihi (10.06.2015) metindeki hüküm tarihiyle (11.06.2015) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı-karşı davalı(nın), herhangi bir geliri ve malvarlığının bulunmadığı, boşanma yüzünden yoksulluğa düşeceği yapılan soruşturma ve toplanan delillerden anlaşılmaktadır. Boşanmada daha ağır kusurlu olmadığı da gerçekleştiğine göre, Türk Medeni Kanununun 175. maddesi gereğince yararına diğer tarafın mali gücü oranında uygun miktarda yoksulluk nafakası tayini gerekirken, davacı-karşı davalı(nın) bu talebinin reddi isabetsiz olup, bozmayı gerektirmiştir.
 
@@ -84,7 +84,7 @@ Türk Medeni Kanununun 166/1. maddesi gereğince boşanma kararı verilebilmesi 
 
 ## Yargıtay 2. HD 2015/12062 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/398642800)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/398642800) ⚠ Bedesten künyesindeki karar tarihi (10.06.2015) metindeki hüküm tarihiyle (09.06.2015) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Mahkemece yapılan yargılama ve tahkikat sonunda, tarafların karşılıklı olarak açtıkları boşanma davalarının her ikisi de reddedilmiş , buna gerekçe olarak da; davalı-karşı davacı erkeğin tamamen kusurlu bulunduğu, hiç kimsenin kendi kusuruna dayanarak hak elde edemeyeceği, davacı-karşı davalı kadının ise yargılama sırasında eşine gönderdiği birçok mesajda boşanmak istemediğini belirtmesi nedeniyle eşini affetmesi gösterilmiştir. Davacı-karşı davalı kadının, mahkemece erkeğe kusur olarak yüklenen davranışların gerçekleşmesinden sonra, eşine gönderdiği mesajlar, sergilediği davranışlar ile eşinin kusurlu davranışlarını affettiği mahkemenin de kabulünde olduğuna göre, hükmün gerekçesinde davalı-karşı davacı erkeğe kusur yüklenmesi doğru bulunmamıştır.
 Her iki tarafın boşanma davalarının reddine karar verilmesi doğru ise de; mahkemenin kusur belirlemesi yerinde görülmediğinden, hükmün erkeğin boşanma davasına yönelik kusura ilişkin gerekçesi değiştirilmek suretiyle onanması gerekmiş (HUMK.md.438 son), yapılan yargılama, toplanan deliller, kanuni gerektirici nedenler ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre, tarafların diğer temyiz itirazları da yerinde görülmediğinden hükmün onanmasına karar verilmesi gerekmiştir.

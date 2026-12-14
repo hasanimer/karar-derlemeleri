@@ -167,7 +167,7 @@ Tüm bunlar birlikte değerlendirildiğinde; kesinleşen mahkeme kararıyla mül
 
 ## Yargıtay HGK 2012/1352 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77655700)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77655700) ⚠ Bedesten künyesindeki karar tarihi (28.12.2012) metindeki hüküm tarihiyle (26.12.2012) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 (…İstanbul 6.Asliye Ticaret Mahkemesi'nin 04.03.2003 tarih ve 2002/109 Esas, 2003/215 Karar sayılı ilamı ileOtelcilik ve Turizm AŞ'nin iflasına karar verildiği, İstanbul İflas Dairesinin 2003/4 sayılı dosyasından yapılan ihalede hazine adına kayıtlı 20 parsel sayılı taşınmaz üzerinde müflis şirket lehine bulunan irtifak hakkının İnşaat Turizm A.Ş'ne satıldığı ve satışın kesinleşmesinden sonra, şikayetçi üçüncü şahsa İİK.nun 135.maddesi gereğince tahliye emri gönderildiği anlaşılmıştır.
 

@@ -143,7 +143,7 @@ SONUÇ : Yukarıda (1) nolu bentte açıklanan nedenlerle davalının sair temyi
 
 ## Yargıtay 15. HD 2010/372 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/773296800)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/773296800) ⚠ Bedesten künyesindeki karar tarihi (29.01.2010) metindeki hüküm tarihiyle (27.01.2010) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Muaccel bir borcun borçlusu alacaklının ihtarıyla mütemerrit olur (BK 101/I. maddesi). Mahkemece 01.03.2000 tarihli yazı esas alınarak 02.03.2000 tarihinden itibaren faize hükmedilmiş ise de, temerrüde esas alınan bu yazıda, miktar belirtilmediği gibi ödeme istemi de yeralmadığından davalının temerrüde düşürüldüğünden sözedilemez. Davadan önce Yasanın öngördüğü biçimde başkaca temerrüdün varlığı da kanıtlanamadığına göre davalı temerrüdü davanın açılmasıyla gerçekleşmiştir. Kararın bu nedenle bozulması gerekir ise de düşülen hatanın giderilmesi yeniden yargılamaya ihtiyaç göstermediğinden hükmün HUMK’nın 438/VII. maddesi uyarınca düzeltilerek onanması uygun bulunmuştur.
 

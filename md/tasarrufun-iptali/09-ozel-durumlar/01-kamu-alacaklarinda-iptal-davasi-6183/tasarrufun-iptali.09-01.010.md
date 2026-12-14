@@ -261,7 +261,7 @@ Mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına dosyadaki 
 
 ## Yargıtay 17. HD 2019/7446 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/539455000)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/539455000) ⚠ Bedesten künyesindeki karar tarihi (12.06.2019) metindeki hüküm tarihiyle (29.05.2019) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalılar vekilleri ayrı ayrı davanın reddini savunmuşlardır.
 

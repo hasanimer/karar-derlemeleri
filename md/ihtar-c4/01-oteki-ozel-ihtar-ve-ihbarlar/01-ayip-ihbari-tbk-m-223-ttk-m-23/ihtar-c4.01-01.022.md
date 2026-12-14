@@ -101,7 +101,7 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün temyiz eden davacı yararına 
 
 ## Yargıtay 3. HD 2013/7461 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/259087800)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/259087800) ⚠ Bedesten künyesindeki karar tarihi (07.05.2013) metindeki hüküm tarihiyle (05.05.2013) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalı vekili, yazılı cevap dilekçesinde davalı şirketin ... Otomotiv’in yetkili servis ve satıcısı olduğunu, davacı firmanın 23.10.2010 tarihinde davalı firmaya başvurarak 105.000 km bakım, park freninin takılı kalması ve stop lambasının sönük yanması şikâyetleri ile davalı firmaya başvurduğunu ve tüm bu bakım ve servis işlemlerinin yanı sıra davalı firmanın yetkili servisi ile aynı binada bir şubesi bulunan...
 

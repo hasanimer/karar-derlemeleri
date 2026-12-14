@@ -43,7 +43,7 @@ SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenlerle taraflar yararı
 
 ## Yargıtay 4. HD 2010/3148 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009157500)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009157500) ⚠ Bedesten künyesindeki karar tarihi (19.03.2010) metindeki hüküm tarihiyle (22.03.2010) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Dava, icra takibine konu olan rehinli aracın teslim edilmemesi nedeniyle uğranılan zararın ödetilmesi istemine ilişkindir.
 

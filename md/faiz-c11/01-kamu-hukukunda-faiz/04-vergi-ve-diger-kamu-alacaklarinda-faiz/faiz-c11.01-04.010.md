@@ -22,7 +22,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 10. HD 2024/8814 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1080351900)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1080351900) ⚠ Bedesten künyesindeki karar tarihi (19.09.2024) metindeki hüküm tarihiyle (12.09.2024) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili, müvekkilinin 09.08.1994 - 06.08.1998 tarihleri arasında 1479 sayılı Kanun kapsamındaki sigortalılık süresine ait prim borcunu ödediğini, ancak davalı Kurumun bu sürede vergi kaydı bulunmadığı gerekçesi ile verilen bu süreleri, sonradan haksız yere iptal ettiğini, oysa davacının bu sürede de kendi nam ve hesabına bağımsız çalışmasının bulunduğunu belirterek, aksine işlemin iptali ile 09.08.1994 - 06.08.1998 tarihleri arasında primleri ödenmiş olan sürenin 1479 sayılı Kanun kapsamında sigortalılık süresi olarak tespiti ile yaşlılık aylığı tahsisi, sigortalılık süresinin verilmemesi halinde bu süre için ödenen primlerin yasal faiziyle iadesini talep etmiştir.
 
@@ -187,7 +187,7 @@ SONUÇ: ... Bölge Adliye Mahkemesi ... Hukuk Dairesi kararının HMK'nın 373/1
 
 ## Yargıtay 3. HD 2021/13848 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/733333300)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/733333300) ⚠ Bedesten künyesindeki karar tarihi (29.12.2021) metindeki hüküm tarihiyle (28.12.2021) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı; davalı tarafından aleyhine açılan kamulaştırmasız el atma davasının kabulüne dair verilen kararın kesinleşmeden icraya konu edildiğini, hüküm altına alınan bedeli icra dosyasına ödendiğini, ancak kararın temyiz edilmesi üzerine bozulduğunu, mahkemece bozmaya uyularak yapılan yargılama sonucunda görevsizlik nedeniyle davanın usulden reddine karar verildiğini, böylece bahse konu icra takibinin de konusuz kaldığını ileri sürerek; fazlaya ilişkin hakları saklı kalmak üzere, takip dosyasına ödemek zorunda kaldığı şimdilik 125.299,84 TL’nin ödeme tarihlerinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsilini talep etmiştir.
 

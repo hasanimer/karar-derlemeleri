@@ -302,7 +302,7 @@ Değerlendirme bölümününün (1) nolu bendinde yer alan sebeplerle davacı ve
 
 ## Yargıtay 4. HD 2025/6374 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1171127200)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1171127200) ⚠ Bedesten künyesindeki karar tarihi (22.04.2025) metindeki hüküm tarihiyle (24.04.2025) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalı ..., ..., ..., ... cevap dilekçeleri ile, dosyadan konan ihtiyati hacze itiraz ederek davanın da reddini savunmuştur.
 

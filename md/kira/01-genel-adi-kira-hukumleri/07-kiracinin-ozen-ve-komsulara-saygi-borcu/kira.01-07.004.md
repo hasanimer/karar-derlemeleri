@@ -57,8 +57,6 @@ Mülga 818 Sayılı Borçlar Kanunu'nun 256. ve 266 maddesi ve 6098 Sayılı Tü
 
 ## Yargıtay 6. HD 2013/14361 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/535105600)
-
 Türk Borçlar Kanununun 316.maddesi hükmü uyarınca kiracı kiralananı sözleşmeye uygun olarak özenle kullanmakla yükümlüdür. Kiracının bu yükümlülüğe aykırı davranması durumunda sözleşmeye aykırılık nedeniyle kiralanandan tahliyesine karar verilebilmesi için kiraya verenin konut ve çatılı işyeri kirasında kiracıya en az otuz gün süre vererek aykırılığın giderilmesini, aksi takdirde sözleşmeyi feshedeceğini yazılı olarak bildirmesi ve tanınan bu süre içerisinde de akde aykırılığın giderilmemiş olması gerekir. Diğer kira ilişkilerinde ise, kiraya veren, kiracıya önceden bir ihtarda bulunmaksızın, yazılı bir bildirimle sözleşmeyi hemen feshedebilir. Konut ve çatılı işyeri kirasında, kiracının kiralanana kasten ağır bir zarar vermesi, kiracıya verilecek sürenin yararsız olacağının anlaşılması veya kiracının bu yükümlülüğe aykırı davranışının kiraya veren veya aynı taşınmazda oturan kişiler ile komşular bakımından çekilmez olması durumlarında kiraya veren, yazılı bir bildirimle sözleşmeyi hemen feshedebilir.
 
 ## Yargıtay 6. HD 2013/14312 K.

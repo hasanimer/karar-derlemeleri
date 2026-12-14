@@ -199,7 +199,7 @@ SONUÇ: Yukarıda (1) ve(2) nolu bentte açıklanan nedenlerle temyiz edilen hü
 
 ## Yargıtay 3. HD 2020/7851 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/626412900)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/626412900) ⚠ Bedesten künyesindeki karar tarihi (15.12.2020) metindeki hüküm tarihiyle (14.12.2020) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı, ...,... adresindeki dükkanın 1984 yılında babası tarafından davalıya kiraya verildiğini, babasının 17/05/2000 tarihinde vefat ettiğini, bu tarihten sonra davalının kira bedeli ödemediğini, ödenmeyen 36.000 TL kira alacağının tahsili için Kartal 5. İcra Müdürlüğünün 2011/3300 Esas sayılı dosyası ile davalı aleyhine takip başlattığını ancak davalının takibe haksız olarak itiraz ettiğini belirterek, davalının itirazının iptali ile takibin devamına ve talep edilen alacağın % 40'ı oranında icra inkar tazminatına hükmedilmesini istemiştir.
 

@@ -68,7 +68,7 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davalı ....AŞ yararına BOZU
 
 ## Yargıtay 13. HD 2012/10979 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/755384000)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/755384000) ⚠ Bedesten künyesindeki karar tarihi (18.04.2012) metindeki hüküm tarihiyle (19.04.2012) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı, davalı ... yerinden 1.3.2010 tarihinde 200 TL karşılığı eski bulaşık makinesini vererek 2000 TL değerinde yeni Bosch marka bir bulaşık makinesi aldığını, makineyi kullanmaya başladıktan sonra yeterince temizleyemediği için yetkili servise 30.03.2010 tarihinde başvurup ayıp ihbarında bulunduğunu yetkili servis elemanlarının makinedeki kusuru kabul etmemeleri üzerine Tüketici Sorunları Hakem Heyetine başvurup makinenin ayıplı olduğu ve ödediği bedelin kendisine geri ödenmesi gerektiği yönünde karar aldığını buna rağmen davalı idarenin bedeli ödemeyerek kendisini mağdur ettiğini belirterek davalının satmış olduğu ayıplı bulaşık makinesinin geri alınarak satış bedeli olan 1800 TL’nin yasal faizi ile birlikte ve kendisinin verdiği 200 TL değerindeki eski bulaşık makinesinin aynen iadesine karar verilmesini istemiştir.
 

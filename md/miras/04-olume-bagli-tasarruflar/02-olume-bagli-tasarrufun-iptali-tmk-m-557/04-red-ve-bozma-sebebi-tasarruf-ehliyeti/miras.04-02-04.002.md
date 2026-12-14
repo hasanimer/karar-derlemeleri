@@ -43,7 +43,7 @@ Vasiyetnamenin iptali için TMK.nun 557 maddesinde belirtilen hususlar da dava a
 
 ## Yargıtay 4. HD 2011/6608 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1005194800)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1005194800) ⚠ Bedesten künyesindeki karar tarihi (07.06.2011) metindeki hüküm tarihiyle (08.06.2011) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Tarafların müşterek murisine ait Vakıflar Bankasında bulunan yabancı paranın vekaletnameye istinaden davalı ...........,'e 21.2.2007 – 9.4.2007 tarihlerinde ödendiği anlaşılmaktadır. Oysa dosya içinde bulunan müşterek murise ait 2.11.2006 tarihli Elazığ Ruh ve Sinir Hastalıkları Hastanesi tarafından verilmiş sağlık kurulu raporuna göre murisin işlem yapıldığı tarihte tasarruf ehliyetinin bulunmadığı belirlenmiştir. Yerel mahkemece, vekaletnamenin ve ekindeki sağlık kurulu raporunun getirtilip tasarruf ehliyeti olmayan kişiye noterde kişi adına vekalet düzenlenmesinin mümkün olmadığı gözetilerek murisin işlem tarihinde hukuki ehliyetinin bulunup bulunmadığı saptanmadan tanık anlatımlarına göre sağlık kurulu raporunu geçersiz sayıp buna göre karar verilmesi doğru değildir.
 

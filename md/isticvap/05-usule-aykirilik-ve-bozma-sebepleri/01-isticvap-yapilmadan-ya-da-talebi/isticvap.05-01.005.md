@@ -457,7 +457,7 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalının temyiz itirazlarının kabu
 
 ## Yargıtay 7. HD 2014/6250 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/98668900)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/98668900) ⚠ Bedesten künyesindeki karar tarihi (18.03.2014) metindeki hüküm tarihiyle (11.03.2014) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili, davacının 22.03.2004-10.06.2011 tarihleri arasında 10:00-22:00 saatleri arasında çalıştığını, ücretlerinin ödenmediğini sözleşmeyi kendisinin feshettiğini iddia ederek kıdem tazminatı ile fazla mesai, ulusal bayram genel tatil, hafta tatili ile yıllık ücretli izin alacaklarının tahsilini talep etmiştir.
 

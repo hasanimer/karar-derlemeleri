@@ -170,7 +170,7 @@ Tarafların müşterek çocuğu 2000 doğumlu ... davalı baba yanında kaldığ
 
 ## Yargıtay 2. HD 2015/18847 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/403926500)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/403926500) ⚠ Bedesten künyesindeki karar tarihi (20.10.2015) metindeki hüküm tarihiyle (05.11.2015) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Velayeti anneye verilen müşterek çocuklar, Mahsun 2000, ...2001 doğumlu olup, idrak çağındadırlar. Birleşmiş Milletler Çocuk Hakları Sözleşmesinin 12. ve Çocuk Haklarının Kullanılmasına İlişkin Avrupa Sözleşmesinin 3. ve 6. maddeleri uyarınca, çocuk, kendisini ilgilendiren davalarda kendisine danışılmak ve görüşünü ifade etmek hakkına sahiptir. Çocuğun çıkarına açıkça ters düşmediği takdirde ifade edeceği görüşe önem verilmelidir. Bu itibarla idrak çağındaki çocukların mahkemece dinlenilmesi ve tercihinin sorulması, gerektiğinde uzmanlardan da yararlanmak suretiyle velayet hakkındaki tüm deliller birlikte değerlendirilip, sonucu uyarınca karar verilmesi gerekirken, eksik incelemeyle yazılı şekilde hüküm tesisi doğru görülmemiştir.
 

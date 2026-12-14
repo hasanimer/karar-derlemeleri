@@ -162,7 +162,7 @@ Eksikler için giderim bedeli teslim tarihinden; ayıp halinde ayıbın ortaya �
 
 ## Sakarya BAM 5. HD 2022/806 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/768083600)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/768083600) ⚠ Bedesten künyesindeki karar tarihi (02.06.2022) metindeki hüküm tarihiyle (03.06.2022) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalı vekili cevap dilekçesinde özetle; davacı ile Kandıra Namazgah Barajı ve Terfi Sistem İnşaatı işi ile ilgili Birim Fiyat usulü ile sözleşme yaptıklarını, Buna göre yüklenicinin gerçekleştirdiği imalat kalemlerinin her ölçülebilir birimi için o imalat kaleminin birim fiyatı üzerinden ödenmesi şeklinde gerçekleştiğini, işin tamamlanma oranının tespitinde imalatın genel fiziki durumu kadar, muhammen bedelin güncel rakamlarının da dikkate alınarak muhammen bedel veya keşif artışı ile belirlenen bedelin tamamlama oranına göre tespitinin yapıldığını, buna göre yüklenicinin 2011 ve 2012 yıllarında toplam 15.458,64 TL tutarında ve %67,80 oranında iş gerçekleştirmesi gerekirken;
 25.12.2012 tarih ve 11 nolu 2012 yılı sonu hak edişi dikkate alınarak 2011-2012 yılları içinde toplam 7.396.290,18 TL tutarında ve %32 oranında gerçekleşme sağladığını, bu durumun Kandıra Sulh Hukuk Mahkemesinin 2012/2 D.İş sayılı dosyası ile alınan bilirkişi raporu ile de tespit ettirdiklerini, bunun yanında 2013 yılında yüklenici hakkında pek çok icra takipleri başladığını, hak edişlere hacizler geldiğini, yüklenici hakkında iflas ettiği ve iflas ertelemeye başvurduğu gibi duyumlar alındığı, nitekim daha sonra yüklenicinin Ankara 8.

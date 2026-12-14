@@ -98,7 +98,7 @@ Niza konusu taşınmazlardan 1170 parselin öncesinin miras bırakan R.’ye ait
 
 ## Yargıtay 1. HD 2009/1680 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/78276000)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/78276000) ⚠ Bedesten künyesindeki karar tarihi (09.02.2009) metindeki hüküm tarihiyle (11.02.2009) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Dava, muris muvazaası hukuksal nedenine dayalı tapu iptal tescil olmazsa tenkis isteklerine ilişkindir.
 

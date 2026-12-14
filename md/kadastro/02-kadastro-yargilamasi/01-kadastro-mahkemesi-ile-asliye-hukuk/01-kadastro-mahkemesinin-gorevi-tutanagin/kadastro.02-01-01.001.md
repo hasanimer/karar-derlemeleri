@@ -44,7 +44,7 @@ Bu nedenle düzenleme tertibi tamamen başka olan 2613 ve 5521 sayılı Kanunlar
 
 ## Yargıtay HGK 2014/307 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/84081000)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/84081000) ⚠ Bedesten künyesindeki karar tarihi (12.03.2014) metindeki hüküm tarihiyle (05.03.2014) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Kadastro Mahkemesinin genel olarak görevi, 3402 sayılı Yasanın 25. maddesinde, zaman bakımından görev ve yetkisi ise aynı Yasanın 27. maddesinde düzenlenmiştir. 3402 sayılı Yasanın 22/2-a gereğince yapılan tesbitte taşınmazın mülkiyeti, çapı ve yüzölçümü tartışma konusu edilemez, bu işlemde uygulama kabiliyeti bulunmayan ve harita tekniğine uymayan haritalar yerine, ülke koordinat sistemine uygun sayısal haritaları düzenlenerek, bu tesbitin kesinleşmesi halinde tapu malikleri adına tapuya tescil edilir.
 

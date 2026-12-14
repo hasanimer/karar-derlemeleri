@@ -101,7 +101,7 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2023/2653 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/932820600)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/932820600) ⚠ Bedesten künyesindeki karar tarihi (03.05.2023) metindeki hüküm tarihiyle (10.05.2023) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili dava dilekçesinde; müvekkili şirketin davalıya 2007 ila 2011 yılları arasında beş farklı finansal yardım sözleşmesi ile yüklü miktarda finansal yardım sağladığını, ancak davalının 3.996.728,38 USD ve 12.189.063,50 euro borcunu ödememesi üzerine finansal yardım sözleşmeleri uyarınca yetkili Kazakistan Mahkemesi nezdinde alacak davası açıldığını, yapılan yargılama sonucu Astana Şehri Özel Bölgelerarası Ekonomi Mahkemesi tarafından davanın kabulüne karar verildiğini ve kararın kesinleştiğini ileri sürerek, Astana Şehri Özel Bölgelerarası Ekonomi Mahkemesi'nin 10.05.2017 tarihli kararının tenfizine karar verilmesini talep etmiştir.
 
@@ -174,7 +174,7 @@ SONUÇ:Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının
 
 ## Yargıtay 11. HD 2016/3272 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/218297000)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/218297000) ⚠ Bedesten künyesindeki karar tarihi (23.03.2016) metindeki hüküm tarihiyle (22.03.2016) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalı vekili, davanın reddini savunmuştur.
 

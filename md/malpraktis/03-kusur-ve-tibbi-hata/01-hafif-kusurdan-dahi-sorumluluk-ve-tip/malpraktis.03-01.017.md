@@ -72,7 +72,7 @@ SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenlerle davacı yararın
 
 ## Yargıtay 13. HD 2010/5157 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/772348500)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/772348500) ⚠ Bedesten künyesindeki karar tarihi (07.04.2010) metindeki hüküm tarihiyle (15.04.2010) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı, murisi ...'nun gögüs ağrısı şikayeti ile davalı doktorun önerisi ile 6.2.2005 tarihinde davalı hastaneye yatırılarak tedavisine başlandığını murislerinin hakkında düzenlenen değerlendirme formunda ve yapılan muayenede akut kroner sendrom tanısı aldığını kalp damarlarında yaygın hastalık mevcut olduğu tespit edilmesine rağmen, davalılar tarafından gerekli tedbirlerin alınmadığını, beyin kanamasının tedavisindeki gecikmeden dolayı murisin 8.2.2005 tarihinde vefat ettiğini ileri sürerek, 60.000 YTL manevi tazminatın davalılardan müstereken ve müteselsilen tahsiline karar verilmesini istemiştir.
 

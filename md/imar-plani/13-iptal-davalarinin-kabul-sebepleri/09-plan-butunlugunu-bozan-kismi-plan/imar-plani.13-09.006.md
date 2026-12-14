@@ -195,7 +195,7 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Danıştay Altıncı 
 
 ## Danıştay 6. D. 2019/15168 E., 2020/13872 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/650268800)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/650268800) ⚠ Bedesten künyesindeki karar tarihi (28.12.2020) metindeki hüküm tarihiyle (15.12.2020) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Anılan maddelerin birlikte değerlendirilmesinden; dava konusu İlke Kararı ile getirilen düzenlemelerin, kentsel sit alanlarında, koruma amaçlı imar planı onaylanıncaya kadar meydana gelecek yapılaşmanın, koruma bölge kurulları denetiminde, alanın özellikleri göz önünde bulundurularak, koruma-kullanma dengesini sağlayacak ve sit alanı dokusunu ve bütünlüğünü bozmayacak şekilde gerçekleştirilmesinin amaçlandığı, 2863 sayılı Kanuna ve ilgili mevzuata uygun olarak kentsel sitlerin korunması, kullanılması ve yaşatılmasına yönelik olduğu anlaşıldığından anılan düzenlemelerde hukuka aykırılık bulunmadığı sonucuna ulaşılmıştır.
 

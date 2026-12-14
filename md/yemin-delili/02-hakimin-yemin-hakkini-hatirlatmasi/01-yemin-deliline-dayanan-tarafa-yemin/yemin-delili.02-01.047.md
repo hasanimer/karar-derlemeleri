@@ -292,7 +292,7 @@ SONUÇ:Yukarıda .... bentte açıklanan nedenlerle davalı ...’un diğer temy
 
 ## Yargıtay 13. HD 2013/248 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/247955700)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/247955700) ⚠ Bedesten künyesindeki karar tarihi (14.01.2013) metindeki hüküm tarihiyle (06.02.2013) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı, davalıya borç olarak banka havalesi ile 50.000 TL gönderdiğini,ancak bu borcun davalı tarafından geri ödenmediğini belirterek; 50.000 TL'nin 18.03.2010 tarihinden itibaren yasal faizi ile davalıdan tahsilini talep etmiştir.
 

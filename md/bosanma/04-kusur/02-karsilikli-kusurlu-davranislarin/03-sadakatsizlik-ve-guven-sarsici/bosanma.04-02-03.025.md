@@ -133,7 +133,7 @@ Mahkemece, taraflar eşit kusurlu kabul edilerek boşanmaya karar verilmiş ise 
 
 ## Yargıtay 2. HD 2015/18360 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/402129100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/402129100) ⚠ Bedesten künyesindeki karar tarihi (14.10.2015) metindeki hüküm tarihiyle (07.10.2015) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Toplanan delillerden evlilik birliğinin temelinden sarsılmasına ve geçimsizliğe sebep olan olaylarda; davalı erkeğin eşine fiziksel şiddet uyguladığı, birlik görevlerini yerine getirmediği anlaşılmaktadır. Davacı kadının güven sarsıcı davranışta bulunduğu iddiası kanıtlanamamıştır. Gerçekleşen bu durum karşısında boşanmaya sebep olan olaylarda davalı erkek tam kusurlu olup, davacı kadın yararına Türk Medeni Kanununun 174/1-2. maddesi koşulları oluşmuştur. Hal böyleyken, mahkemece tarafların eşit kusurlu kabul edilmesi ve bu hatalı kusur belirlemesine bağlı olarak davacı kadının maddi ve manevi tazminat taleplerinin reddi doğru olmayıp, bozmayı gerektirmiştir.
 

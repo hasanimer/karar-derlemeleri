@@ -155,7 +155,7 @@ Dava, rücuen tazminat istemine ilişkindir. Mahkemece, davacının E...yaralanm
 
 ## Yargıtay HGK 2010/602 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77027100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77027100) ⚠ Bedesten künyesindeki karar tarihi (05.11.2010) metindeki hüküm tarihiyle (24.11.2010) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Dava, 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 573/2 maddesine dayalı tazminat istemine ilişkindir.
 

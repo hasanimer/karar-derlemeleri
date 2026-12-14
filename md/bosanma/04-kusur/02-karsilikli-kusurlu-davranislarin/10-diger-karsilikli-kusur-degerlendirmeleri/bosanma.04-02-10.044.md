@@ -302,7 +302,7 @@ Türk Medeni Kanununun 174/2 maddesi, boşanmaya sebep olan olaylar yüzünden k
 
 ## Yargıtay 2. HD 2018/7987 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/427972300)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/427972300) ⚠ Bedesten künyesindeki karar tarihi (25.06.2018) metindeki hüküm tarihiyle (26.06.2018) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle mahkemece davacı-davalı erkeğe kusur olarak yüklenen "Birlik görevini ihmal ettiği" vakıasının ispat edilmediği, ispat edilemeyen vakıanın kusur olarak yüklenemeyeceği, gerçekleşen vakıalara göre boşanmaya sebebiyet veren olaylarda tarafların yine de eşit kusurlu olduğunun kabulünde bir isabetsizlik bulunmadığının anlaşılmasına göre, yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı harcın temyiz edenlere yükletilmesine, peşin alınan harcın mahsubuna ve 143.50'şer TL. temyiz başvuru harcı peşin alındığından başkaca harç alınmasına yer olmadığına, işbu kararın tebliğinden itibaren onbeş gün içinde karar düzeltme yolu açık olmak üzere oybirliğiyle karar verildi. 26.06.2018 (Salı)…
 

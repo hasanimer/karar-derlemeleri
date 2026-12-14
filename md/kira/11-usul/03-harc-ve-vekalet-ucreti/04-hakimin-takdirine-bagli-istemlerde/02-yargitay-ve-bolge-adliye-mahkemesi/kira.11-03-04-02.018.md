@@ -219,7 +219,7 @@ Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi gereğin
 
 ## Yargıtay 21. HD 2008/3818 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/876767200)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/876767200) ⚠ Bedesten künyesindeki karar tarihi (10.03.2008) metindeki hüküm tarihiyle (03.03.2008) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi gereğince, davacı ... yönünden hüküm altına alınan manevi tazminat miktarı üzerinden hesaplanan 3.600 YTL avukatlık ücretinin, davacı ... yönünden hüküm altına alınan manevi tazminat miktarı üzerinden hesaplanan 2.200 YTL avukatlık ücretinin, davacı ... yönünden hüküm altına alınan manevi tazminat miktarı üzerinden hesaplanan 450 YTL avukatlık ücretinin, davacı ... yönünden hüküm altına alınan manevi tazminat miktarı üzerinden hesaplanan 450 YTL avukatlık ücretinin, davacı ... yönünden hüküm altına alınan manevi tazminat miktarı üzerinden hesaplanan 450 YTL avukatlık ücretinin, davacı ... yönünden hüküm altına alınan manevi tazminat miktarı üzerinden hesaplanan 450 YTL avukatlık ücretinin, davacı ... yönünden hüküm altına alınan manevi tazminat miktarı üzerinden hesaplanan 450 YTL avukatlık ücretinin davalıdan alınarak davacılara verilmesine, reddedilen manevi tazminat miktarları üzerinden aynı tarife gereğince hesaplanan 3.600 YTL avukatlık ücretinin davacı ... den, 2.200YTL avukatlık ücretinin davacı ... den, 450YTL avukatlık ücretinin davacı ... den, 450YTL avukatlık ücretinin davacı ... ten, 450YTL avukatlık
 ücretinin davacı ... den, 450YTL avukatlık ücretinin davacı ... den, 450YTL avukatlık ücretinin davacı ... den ,alınarak davalıya verilmesine,…
@@ -300,7 +300,7 @@ nedenidir.
 
 ## Yargıtay 14. HD 2007/973 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/849947100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/849947100) ⚠ Bedesten künyesindeki karar tarihi (08.02.2007) metindeki hüküm tarihiyle (07.02.2007) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 HUMK.nun 423. maddesi hükmünce Avukatlık Asgari Ücret Tarifeleri uyarınca vekille temsil olunan taraf yararına takdir olunacak avukatlık ücreti mahkeme masrafları arasındadır. Yasanın 417. maddesi hükmüne göre de mahkeme masrafları aleyhine hüküm verilen taraf veya davada iki taraftan her biri kısmen haklı çıkarsa hakimin takdir edeceği taksim şekline göre paylaştırılır.
 

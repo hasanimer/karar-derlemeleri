@@ -173,7 +173,7 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle taraf vekillerinin
 
 ## Yargıtay 15. HD 2012/6419 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/517269500)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/517269500) ⚠ Bedesten künyesindeki karar tarihi (11.10.2012) metindeki hüküm tarihiyle (12.10.2012) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Dava, Borçlar Yasası'nın 355 ve devamı maddelerinde düzenlenen eser sözleşmesinden kaynaklanan eksik iş ve kira bedeli alacak istemine ilişkindir.
 

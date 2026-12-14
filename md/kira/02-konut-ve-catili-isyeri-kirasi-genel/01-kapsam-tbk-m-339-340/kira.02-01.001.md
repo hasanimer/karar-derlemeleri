@@ -73,7 +73,7 @@ Davada dayanılan ve hükme esas alınan 15.05.2003 başlangıç tarihli ve beş
 
 ## Yargıtay 3. HD 2017/12646 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/369864500)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/369864500) ⚠ Bedesten künyesindeki karar tarihi (25.09.2017) metindeki hüküm tarihiyle (24.09.2017) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davada dayanılan ve hükme esas alınan 01.05.2008 başlangıç tarihli ve bir yıl süreli kira sözleşmesi konusunda taraflar arasında uyuşmazlık bulunmamaktadır. Dava konusu yerin tarla vasfında olduğu ve musakkaf yapıda olmadığı anlaşılmaktadır. Bu niteliği itibariyle kiralanan Türk Borçlar Kanununun genel hükümlerine tabi olup hakkında Borçlar Kanununun Konut ve Çatılı İşyeri Kiraları hakkındaki hükümleri uygulanamaz.TBK’nun 344. ve devamı maddeleri gereği kira tespiti talebinin ancak konut ve çatılı işyeri kiralarından kaynaklanan uyuşmazlıklarda uygulanabileceği, bunun haricinde kira tespiti istenemeyeceğinden davanın bu nedenle reddi gerekirken, yazılı gerekçe ile davanın hukuki yarar yokluğundan reddine karar verilmesi usul ve yasaya aykırı olup bozmayı gerektirir.
 

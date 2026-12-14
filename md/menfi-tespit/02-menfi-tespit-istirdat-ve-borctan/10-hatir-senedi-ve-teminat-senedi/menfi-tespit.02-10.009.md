@@ -35,7 +35,7 @@ Araç mahrumiyet zararına ve araçta oluşan diğer zararlara ilişkin istinaf 
 
 ## İstanbul BAM 14. HD 2024/1269 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1066277500)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1066277500) ⚠ Bedesten künyesindeki karar tarihi (20.09.2024) metindeki hüküm tarihiyle (19.09.2024) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk derece mahkemesi, ihtiyati hacze itirazı değerlendirdiği 10.07.2024 tarihli ek kararıyla; "...incelenen tüm dosya kapsamı ve yukarıdaki gerekçeler ile; ihtiyati haciz kararına itiraz nedenlerinin şekli ve sınırlı olarak İİK.nun 265.maddesinde düzenlenmiş olduğu; ihtiyati haciz kararına itiraz eden borçluların; borçlarının bulunmadığı, söz konusu takibe konu senedin kambiyo vasfında olmadığı vb. ilişkin iddialarının ve itirazlarının menfi tespit yahut alacak davasına konu edilebileceği değerlendirilmiş, İİK'nun 265.maddesinde sayılan sebeplerden olmayan ihtiyati haciz kararına yapılan itirazın reddine..." karar verilmiştir.
 
@@ -149,7 +149,7 @@ HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 
 
 ## Samsun BAM 3. HD 2024/222 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1038601800)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1038601800) ⚠ Bedesten künyesindeki karar tarihi (07.02.2024) metindeki hüküm tarihiyle (09.02.2024) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalı vekilinin cevap dilekçesinde özetle; müvekkili davalı tarafından Samsun İcra Dairesi'nin .... Esas sayılı takip dosyasından aleyhine icra takibine girişilen ....'in, resmi olarak boşanmış olmasına rağmen davacı ile birlikte yaşamaya devam ettiğinin öğrenilmesi üzerine, takibin kesinleşmesinden çok sonra 01.11.2021 tarihinde, davacının adresine hacze gidildiğini ve davacının haciz esnasında borcu ödeme taahhüdünde bulunarak takip dosyalarına dayanak senetleri imzaladığını, senet bedelleri toplamının haciz tarihi itibariyle geçerli borç tutarının altında olduğunu, ....
 

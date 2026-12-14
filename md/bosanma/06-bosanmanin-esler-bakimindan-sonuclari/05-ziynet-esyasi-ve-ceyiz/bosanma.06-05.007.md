@@ -236,7 +236,7 @@ Mahkemelerin her türlü kararlarının gerekçeli olarak yazılması Anayasa h�
 
 ## Yargıtay 2. HD 2016/14343 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/327260600)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/327260600) ⚠ Bedesten künyesindeki karar tarihi (02.11.2016) metindeki hüküm tarihiyle (20.10.2016) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Kanunda aksine bir hüküm bulunmadıkça, taraflardan her biri, hakkını dayandırdığı olguların varlığını ispatla yükümlüdür (TMK m. 6). Somut olayda, davacı kadın, 12 adet 15'er gram bilezik, 56 adet çeyrek ve 1 adet 30 gram set takımı talebinde bulunmuş, mahkemece kadının işbu talebi kısmen kabul edilerek, 6 adet 15 gram 22 ayar bilezik, 4 adet 10 gram 22 ayar bilezik, 1 adet 30 gram 14 ayar set ve 15 adet çeyrek altına hükmolunmuştur. Davacı kadın dava dilekçesinde belirttiği ziynetlerin kabul olunmayan kısmı 2 adet bilezik, 41 adet çeyrek miktarı yönünden mevcut delillere göre ispat edememiştir. Davacı kadın delil listesinde yemin deliline de dayanmıştır. İspat yükü kendisine düşen ve ziynetlerin talep ettiği miktar kadar olduğunu iddia eden davacı kadına, ziynet eşyalarının miktarına ilişkin olarak diğer tarafa yemin teklif etme hakkı hatırlatılıp, Hukuk Muhakemeleri Kanununun 225 ve devamı maddelerindeki yeminle ilgili usul işlemleri yerine getirilip, gerçekleşecek sonucuna göre karar verilmesi gerekirken, eksik incelemeyle hüküm tesis edilerek ziynet alacağı talebinin reddine karar verilmcsi isabetsiz olup, bozmayı gerektirmiştir.
 

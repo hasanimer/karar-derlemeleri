@@ -68,7 +68,7 @@ dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 15.07.2011 tarihinde oybirliğiyle 
 
 ## Yargıtay 18. HD 2011/7341 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/805722100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/805722100) ⚠ Bedesten künyesindeki karar tarihi (20.06.2011) metindeki hüküm tarihiyle (23.06.2011) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davaya konu ... ... Merkezinin birden fazla parsel üzerde kurulu olup olmadığı, kat irtifakı veya kat mülkiyeti kurulup kurulmadığı birden fazla parselde ise 5711 sayılı Yasa ile değişik 634 sayılı Kat Mülkiyeti Yasası hükümlerine göre toplu ... yönetimi kurulmuş olup olmadığı, kurulmuş ise tarihi ile davalı ...nin kiracı olduğu bağımsız bölümleri gösteren tapu kaydının ve yönetim planının ilgili Tapu Müdürlüğünden,…
 

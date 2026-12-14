@@ -163,7 +163,7 @@ Yukarıda yapılan tüm açıklamalar sebebiyle davacının kendi adına açmı�
 
 ## Samsun BAM 3. HD 2024/761 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1052396300)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1052396300) ⚠ Bedesten künyesindeki karar tarihi (24.04.2024) metindeki hüküm tarihiyle (25.04.2024) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Somut olayda, taraflar arasında doğrudan bir ticari ilişki bulunmadığı gibi uyuşmazlık davalı alacaklı tarafından başlatılan icra takibinde, borçluya borçlu olduğu gerekçesiyle çıkarılan haciz ihbarnamelerine itiraz edilmemesi nedeniyle yedinde sayılan borçtan dolayı borçlu olmadığının tespiti istenmektedir. Bu itibarla, yerel mahkemece İİK'nın 89/3. maddesine dayalı olarak açılan davada, Asliye Hukuk Mahkemesinin görevli olduğu gerekçesiyle görevsizlik kararı verilmesinde bir isabetsizlik görülmemiştir.
 

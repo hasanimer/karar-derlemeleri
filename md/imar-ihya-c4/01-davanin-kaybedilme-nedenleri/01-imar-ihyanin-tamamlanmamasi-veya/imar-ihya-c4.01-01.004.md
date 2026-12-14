@@ -314,7 +314,7 @@ Ancak dosya içerisinde dava konusu taşınmaza ait fotoğraflar incelendiğinde
 
 ## Yargıtay 16. HD 2015/7153 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/183653000)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/183653000) ⚠ Bedesten künyesindeki karar tarihi (02.06.2015) metindeki hüküm tarihiyle (27.06.2015) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Hükmüne uyulan bozma ilamında, hava fotoğrafları üzerinden yöntemince inceleme yapılması gereğine de değinildiği halde bu hususta yapılan incelemede 1975 tarihli hava fotoğrafında (C) bölümüne ilişkin imar-ihya işlemlerinin tamamlanıp tamamlanmadığına dair bir açıklama yapılmadığı gibi 1983 tarihli hava fotoğrafı üzerinden ise bu bölüm için hiçbir araştırma yapılmadan yazılı olduğu şekilde hüküm kurulması isabetsiz olup, temyiz itirazları açıklanan nedenlerle yerinde görüldüğünden, kabulü ile hükmün BOZULMASINA, …
 

@@ -135,7 +135,7 @@ SONUÇ:Yukarıda açıklanan nedenlerle davalılar vekilinin temyiz itirazların
 
 ## Yargıtay 9. HD 2012/7797 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175444800)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175444800) ⚠ Bedesten künyesindeki karar tarihi (08.03.2012) metindeki hüküm tarihiyle (01.03.2012) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı, iş sözleşmesinin işverence haksız olarak feshedildiğini ileri sürerek, kıdem ve ihbar tazminatları ile yıllık izin, fazla mesai, vergi iadesi, bayram-genel tatil ve ücret alacaklarını istemiştir.
 
@@ -373,7 +373,7 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalıların sair temyiz iti
 
 ## Yargıtay 13. HD 2012/5919 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/751006500)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/751006500) ⚠ Bedesten künyesindeki karar tarihi (09.03.2012) metindeki hüküm tarihiyle (08.03.2012) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı, 12.07.2009 tarihli borç senedine dayanarak icra takibi yaptığını, davalının senet üzerindeki imzanın kendisine ait olmasına rağmen imzaya itiraz ettiğini itiraz üzerine takibin durduğunu belirterek itirazın iptaline, takibin devamına ve icra inkar tazminatına hükmedilmesini talep etmiştir.
 

@@ -178,7 +178,7 @@ Davalı Hazine temsilcisinin temyiz itirazlarının (IV.6.3.3) nolu bendinde aç
 
 ## Yargıtay 8. HD 2022/3047 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/751564100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/751564100) ⚠ Bedesten künyesindeki karar tarihi (29.03.2022) metindeki hüküm tarihiyle (22.03.2022) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Mahkemenin verdiği önceki karar ... tarafından bozulmuş olup, bozma ilamında özetle;
 “ Mahkemece davanın kabulüne karar verilmişse de eksik inceleme ve çelişkili raporlara göre hüküm kurulduğu, dava konusu taşınmazların en eski ve dava tarihinden 15-20 yıl öncesine ait memleket haritaları ve dayanağı stereoskopik hava fotoğrafları getirtilip, taşınmazların bu belgelerdeki niteliği, imar-ihya olgusunun gerçekleşip gerçekleşmediği, davacı yararına kazandırıcı zamanaşımı zilyetliği ile taşınmaz edinme koşullarının oluşup oluşmadığı hususlarının tartışılmadığı, mahalli bilirkişi ve tanık sözlerinin bu belgelerle denetlenmediği, fen bilirkişi raporuna ekli 2 nolu krokide (C) harfi ile gösterilen taşınmaz için, fen bilirkişisi 121 ada 317 nolu devlet ormanında kaldığını belirtmiş ise de, aynı taşınmaz için orman bilirkişisi bu taşınmazın orman kadastrosu sırasında orman sınırı dışında, 20 nolu orman iç parselinde kaldığı belirtilmiş olup mahkemece bu çelişki tartışılıp giderilmeden, bu kısma ilişkin “121 ada 317 sayılı tapu kaydının iptaline” denilerek hüküm kurulduğu, dosya içerisindeki tahdit haritasının incelenmesinde ise, bu taşınmazın orman bilirkişi raporunda belirtildiği gibi orman sınırı dışında kaldığı, ilk keşif sonucu düzenlenen fen bilirkişi raporunda 3.

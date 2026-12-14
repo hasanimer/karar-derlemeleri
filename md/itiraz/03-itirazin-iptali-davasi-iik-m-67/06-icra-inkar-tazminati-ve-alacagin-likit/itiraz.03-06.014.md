@@ -101,7 +101,7 @@ Hâl böyle olunca; tarafların karşılıklı iddia ve savunmalarına göre as�
 
 ## İstanbul BAM 14. HD 2025/2078 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188090400)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188090400) ⚠ Bedesten künyesindeki karar tarihi (30.12.2025) metindeki hüküm tarihiyle (31.12.2025) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ:İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Gerek dosya kapsamından gerekse aldırılan bilirkişi raporlarından olay günü hareketli olan aracın ... yetkilileri tarafından kullanılan araç olduğu, hasarın forkliftin altındaki...'nin kırılması sonucu oluştuğu, çöküntünün davalı tarafların iddia ettiği üzere yağmur ile gerçekleşmesinin imkansız olduğu, şantiyenin güvenliğinin ana müteahidin sorumluluğunda olduğu, çalışma emniyetinin ve ortam güvenliğinin 6331 Sayılı Yasanın 4-b maddesi gereği davalı... ortaklığında olduğu, ancak ... çalışanının da çalışacağı yerin güvenli olduğunu önceden tespit etmesi gerektiği böylece kusurlu davrandığı, neticeten...'nın %95 oranında ...'nin ise %5 oranında kusurlu oldukları kanaatine varılmıştır.Her ne kadar davalı taraflarca bilirkişi raporuna kusur yönünden itiraz edilmiş ise de yapılan itirazların; sigortalıya izafe edilecek bir kusurdan bahsetmediği, genel geçer ibarelerden oluştuğu, somut herhangi bir vakıadan bahsedilmediği, soyut beyanlardan ibaret olduğu anlaşılmakla itirazların reddine karar verilmiştir.
 

@@ -348,7 +348,7 @@ alacak bedeli yönünden davalı taraf temerrüde düşürülmemesine rağmen ma
 
 ## Yargıtay 3. HD 2015/9529 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/145340900)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/145340900) ⚠ Bedesten künyesindeki karar tarihi (26.05.2015) metindeki hüküm tarihiyle (20.05.2015) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalı vekili savunmasında, davacı tarafa Elektrik Piyasası Müşteri Hizmetleri Yönetmeliğinin Hatalı Bildirimde Bulunulması Başlıklı 23.maddesi doğrultusunda işlem yapıldığını, fazla tahsil edilen bedelin geri ödendiğini, faiz talebinin yerinde olmadığını beyan ederek, davanın reddine karar verilmesini istemiştir.
 

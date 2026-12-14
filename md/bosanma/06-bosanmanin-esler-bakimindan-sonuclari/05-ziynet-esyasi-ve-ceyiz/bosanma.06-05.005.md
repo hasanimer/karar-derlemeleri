@@ -267,6 +267,6 @@ Tarafların ziynet alacağı davasına yönelik temyiz itirazlarının incelenme
 
 ## Yargıtay 3. HD 2018/6511 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/427978000)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/427978000) ⚠ Bedesten künyesindeki karar tarihi (06.06.2018) metindeki hüküm tarihiyle (30.05.2018) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Yukarıda bahsedilen düzenlemeler ve ilkeler çerçevesinde; düğün ve nişan merasiminde takılan ziynetlerin kadına ait olduğunun kabulü gerektiği gibi, evlilik birliği içerisinde ortak giderler için bozdurulan ziynetlerin iade edilmemek üzere erkek eşe verildiği vakıasının ispatı halinde, davalı erkek lehine hak çıkacağından, ziynetlerin kadına iade edilmemek üzere bozdurulduğunu kanıtlama yükü de erkek eşe aittir. Öteki deyişle, ziynet eşyalarının iade edilmemek üzere erkek eşe verildiğinin, kadının isteği ve onayı ile bozdurulup ev ihtiyaçları için harcandığının davalı tarafça kanıtlanması halinde davalı koca ziynet eşyalarını iade yükünden kurtulur.

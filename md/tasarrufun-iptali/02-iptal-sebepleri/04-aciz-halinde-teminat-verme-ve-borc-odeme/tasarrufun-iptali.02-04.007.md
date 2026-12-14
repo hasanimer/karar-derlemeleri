@@ -211,7 +211,7 @@ SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenlerle, davalı ..., ..., ..., 
 
 ## Yargıtay 17. HD 2019/11462 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/578434500)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/578434500) ⚠ Bedesten künyesindeki karar tarihi (03.12.2019) metindeki hüküm tarihiyle (04.12.2019) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili; davalı ... Gıda Hay. Tem.
 

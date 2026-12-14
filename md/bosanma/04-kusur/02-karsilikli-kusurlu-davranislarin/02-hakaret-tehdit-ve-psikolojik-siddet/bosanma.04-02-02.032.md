@@ -66,7 +66,7 @@ Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeple
 
 ## Yargıtay 2. HD 2016/10926 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/216004000)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/216004000) ⚠ Bedesten künyesindeki karar tarihi (02.06.2016) metindeki hüküm tarihiyle (20.06.2016) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Mahkemece, taraflar eşit kusurlu kabul edilerek boşanmaya karar verilmiştir. Yapılan soruşturma ve toplanan delillerden; taralların mahkemece belirlenen ve gerçekleşen kusurlu davranışların yanında, davalı erkeğin eşine fiziksel şiddet uyguladığı ve hakaret ettiği anlaşılmaktadır. Evlilik birliğinin temelinden sarsılmasına sebep olan olaylarda her iki taraf da kusurlu olmakla birlikte, davacı kadına göre davalı erkek daha ağır kusurlu olup, bu vakıalar kadının kişilik haklarına saldırı teşkil edecek niteliktedir. Gerçekleşen bu durum karşısında, az kusurlu davacı kadın yararına maddi ve manevi tazminata (TMK m.174/1-2) hükmedilmesi gerekirken, hatalı kusur belirlemesine bağlı olarak tazminat taleplerinin reddi doğru görülmemiştir.
 

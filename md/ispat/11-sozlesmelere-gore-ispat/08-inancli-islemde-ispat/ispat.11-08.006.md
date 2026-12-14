@@ -103,7 +103,7 @@ Yukarıda açıklandığı gibi; davacının katılma alacağına ilişkin bir d
 
 ## Yargıtay 3. HD 2013/15470 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/258594800)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/258594800) ⚠ Bedesten künyesindeki karar tarihi (07.11.2013) metindeki hüküm tarihiyle (30.10.2013) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili dilekçesinde; ....
 

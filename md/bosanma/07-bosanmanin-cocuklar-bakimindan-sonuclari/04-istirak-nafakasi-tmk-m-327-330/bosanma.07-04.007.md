@@ -370,7 +370,7 @@ Günün ekonomik koşullarına göre müşterek çocuk 09.04.2012 doğumlu ... y
 
 ## Yargıtay 2. HD 2016/2964 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/206340500)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/206340500) ⚠ Bedesten künyesindeki karar tarihi (18.02.2016) metindeki hüküm tarihiyle (12.02.2016) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Tarafların gerçekleşen sosyal ve ekonomik durumlarına, nafakanın niteliğine, günün ekonomik koşullarına göre müşterek çocuğun ihtiyaçlarına nazaran takdir edilen iştirak nafakası azdır. Mahkemece Medeni Kanunun 4. maddesindeki hakkaniyet ilkesi de dikkate alınarak daha uygun nafakaya hükmedilmesi gerekir. Bu yön gözetilmeden yazılı şekilde hüküm kurulması usul ve yasaya aykırıdır.
 

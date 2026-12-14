@@ -196,7 +196,7 @@ Tedbir nafakası alacağı dava tarihinden itibaren her ... doğar ve yeniden i�
 
 ## Yargıtay 2. HD 2022/8372 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/843870100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/843870100) ⚠ Bedesten künyesindeki karar tarihi (19.10.2022) metindeki hüküm tarihiyle (01.11.2022) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 "Miktar veya değeri kırk bin Türk Lirasını (bu tutar dahil) geçmeyen davalara ilişkin kararlar" temyiz edilemez. 02.12.2016 tarihli 6763 sayılı Kanun'un 44. maddesi ile de 6100 sayılı Hukuk Muhakemeleri Kanunu'na eklenen ek madde 1 uyarınca temyiz parasal sınırlarının (HMK m. 341, 362) Vergi Usul Kanunu'nun mükerrer 298. maddesine göre her yıl tespit ve ilan edilecek yeniden değerleme oranında artırılması öngörülmüştür. Karar tarihi itibariyle bu miktar "107.090,00 TL" olarak belirlenmiştir. Somut olayda davalı-davacı kadın kendisi için aylık 4.000 TL bağımsız tedbir nafakasına hükmedilmesini talep etmiş, kadının bağımsız tedbir nafakası davası kısmen kabul edilerek kadın yararına aylık 500 TL bağımsız tedbir nafakasına hükmedilmiştir. Hüküm altına alınan bağımsız tedbir nafakasının bir yıllık miktarı göz önüne alındığında bölge adliye mahkemesince bağımsız tedbir nafakasına yönelik verilen karar kesindir. Bu nedenle davacı-davalı erkeğin bağımsız tedbir nafakası davasına yönelik temyiz dilekçesinin reddine karar verilmesi gerekmiştir.
 

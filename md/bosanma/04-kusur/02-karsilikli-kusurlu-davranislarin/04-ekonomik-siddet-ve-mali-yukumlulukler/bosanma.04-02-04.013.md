@@ -115,7 +115,7 @@ Tarafların tespit edilen ekonomik ve sosyal durumlarına, paranın alım gücü
 
 ## Yargıtay 2. HD 2017/8042 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/355269600)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/355269600) ⚠ Bedesten künyesindeki karar tarihi (22.06.2017) metindeki hüküm tarihiyle (20.06.2017) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Tarafların tespit edilen ekonomik ve sosyal durumlarına, paranın alım gücüne, kişilik haklarına, özellikle aile bütünlüğüne yapılan saldırının ağırlığına, manevi tazminat isteyenin boşanmaya yol açan olaylarda ağır ya da eşit kusurlu olmadığı anlaşılmasına nazaran davacı kadın yararına hükmolunan manevi tazminat azdır. Türk Medeni Kanununun 4. maddesindeki hakkaniyet ilkesi ile, Türk Borçlar Kanununun 52. ve 58. maddeleri nazara alınarak daha uygun miktarda manevi tazminat (TMK m. 174/2) takdiri gerekirken, yazılı şekilde hüküm kurulması bozmayı gerektirmiştir.
 
@@ -139,7 +139,7 @@ Tarafların tespit edilen ekonomik ve sosyal durumlarına, paranın alım gücü
 
 ## Yargıtay 2. HD 2017/5504 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/361082700)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/361082700) ⚠ Bedesten künyesindeki karar tarihi (08.05.2017) metindeki hüküm tarihiyle (24.04.2017) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Taraflann tespit edilen ekonomik ve sosyal durumlarına, paranın alım gücüne, kişilik haklarına, özellikle aile bütünlüğüne yapılan saldırının ağırlığına, manevi tazminat isteyenin boşanmaya yol açan olaylarda ağır ya da eşit kusurlu olmadığının anlaşılmasına nazaran davacı-karşı davalı erkek yararına hükmolunan manevi tazminat azdır. Türk Medeni Kanununun 4. maddesindeki hakkaniyet ilkesi ile, Türk Borçlar Kanununun 52. ve 58. maddeleri nazara alınarak daha uygun miktarda manevi tazminat (TMK m. 174/2) takdiri gerekirken yazılı şekilde hüküm kurulması bozmayı gerektirmiştir.
 
@@ -175,7 +175,7 @@ Tarafların tespit edilen ekonomik ve sosyal durumlarına, paranın alım gücü
 
 ## Yargıtay 2. HD 2017/3710 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/323232300)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/323232300) ⚠ Bedesten künyesindeki karar tarihi (04.04.2017) metindeki hüküm tarihiyle (03.04.2017) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Tarafların tespit edilen ekonomik ve sosyal durumlarına, paranın alım gücüne, kişilik haklarına, özellikle aile bütünlüğüne yapılan saldırının ağırlığına, manevi tazminat isteyenin boşanmaya yol açan olaylarda ağır ya da eşit kusurlu olmadığı anlaşılmasına nazaran davacı kadın yararına hükmolunan manevi tazminat azdır. Türk Medeni Kanununun 4. maddesindeki hakkaniyet ilkesi ile, Türk Borçlar Kanununun 52. ve 58. maddeleri nazara alınarak daha uygun miktarda manevi tazminat (TMK m. 174/2) takdiri gerekirken, yazılı şekilde hüküm kurulması bozmayı gerektirmiştir.
 

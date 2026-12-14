@@ -127,7 +127,7 @@ Hükme esas alınan bilirkişi raporunda, iflas tarihi itibariyle davacının, k
 
 ## Yargıtay 6. HD 2012/13595 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1054807800)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1054807800) ⚠ Bedesten künyesindeki karar tarihi (17.10.2012) metindeki hüküm tarihiyle (18.10.2012) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Takipte dayanılan ve hükme esas alınan 1.3.2007 başlangıç tarihli ve 10 yıl süreli kira sözleşmesi ile 6 ve 7 numaralı iki adet daire kiralanmıştır. Kira sözleşmesinde 18.000.- TL kira bedelinin peşin alındığı ve kiralananda oluşacak hasar bedeli karşılığı 10.000.- TL depozito bedeli ödendiği yazılıdır. Davacının 6 numaralı daireyi alt kiraya verdiği, 7 numaralı daire de ise kendi ikametinde kullandığı dosya kapsamından anlaşılmaktadır. Bu durumda her bir daire için 5.000.- TL depozito ve 9.000- TL peşin kira parası verildiği kabul edilmelidir. Davacı 7 nolu daireden 21.12.2011 tarihinde mahkeme kararı ile tahliye edilmiş ancak 6 nolu daire ile ilgili kira ilişkisi devam etmektedir. Bu nedenle mahkemece depozito bedelinin yarısına ve 7 numaralı daireye ilişkin olarak tahliye tarihine kadar hesaplanacak kira parası mahsup edildikten sonra kalan kira parası üzerinden itirazın iptaline karar verilmesi gerekirken yazılı şekilde 28.000.- TL üzerinde itirazın iptaline karar verilmesi doğru değildir.
 

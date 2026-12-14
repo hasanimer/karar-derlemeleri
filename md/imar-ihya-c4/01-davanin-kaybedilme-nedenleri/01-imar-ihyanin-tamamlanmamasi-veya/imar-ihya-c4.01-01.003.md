@@ -306,7 +306,7 @@ Davacı vekilinin, yerinde bulunmayan temyiz itirazının reddiyle, usul ve yasa
 
 ## Yargıtay 8. HD 2023/621 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/889076700)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/889076700) ⚠ Bedesten künyesindeki karar tarihi (13.02.2023) metindeki hüküm tarihiyle (20.02.2023) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı, ... ilçesi ... Mahallesi çalışma alanında 1964 yılında yapılan kadastro çalışmaları esnasında çalılık olduğu gerekçesiyle tescil harici bırakılan taşınmaz bölümü hakkında imar-ihya ve kazanmayı sağlayan zilyetlik nedeniyle taşınmazın adına tesciline karar verilmesini talep etmiştir.
 

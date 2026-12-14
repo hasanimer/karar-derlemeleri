@@ -173,7 +173,7 @@ Süresi içinde gönderilen hesap özetinin muhtevasına alındığından itibar
 
 ## Yargıtay 12. HD 2015/25739 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/182922000)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/182922000) ⚠ Bedesten künyesindeki karar tarihi (25.10.2015) metindeki hüküm tarihiyle (26.10.2015) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Somut olayda, alacaklı banka tarafından ... 2. Noterliği'nin 08/02/2013 tarih ve 01930 yevmiye nolu hesap kat ihtarının asıl borçlu, müteselsil kefiller ve ipotek verene 13/02/2013 tarihinde tebliğ edildiği ve ihtarnamenin tebliğinden itibaren 8 gün içerisinde noter aracılığıyla itirazda bulunduğuna dair belge dosyaya sunulmadığından İcra mahkemesinin İİK 150/ı maddesi çerçevesinde borcun varlığı ve miktarı çerçevesinde bir inceleme yapmasına gerek yoktur. Zira bu miktar kesinleşmiştir.
 

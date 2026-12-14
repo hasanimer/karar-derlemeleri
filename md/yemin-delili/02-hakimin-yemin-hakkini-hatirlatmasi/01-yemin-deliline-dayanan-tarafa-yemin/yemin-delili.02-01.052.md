@@ -148,7 +148,7 @@ SONUÇ: Yukarıda (1, 2 ve 3) no'lu bentlerde açıklanan nedenlerle, davalı ve
 
 ## Yargıtay 13. HD 2012/1082 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/621003400)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/621003400) ⚠ Bedesten künyesindeki karar tarihi (25.01.2012) metindeki hüküm tarihiyle (30.01.2012) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı, davalıya 100.000,00 TL bedelle taşınmazını sattığını, davalının bir kısım ödeme yapmakla birlikte, hala 11.500,00 TL borcu olduğundan bahisle 11.500,00 TL’ nin tapuda tescil tarihi olan 18.01.2008 tarihinden itibaren işleyecek faizi ile birlikte davalıdan tahsilini talep etmiştir.
 

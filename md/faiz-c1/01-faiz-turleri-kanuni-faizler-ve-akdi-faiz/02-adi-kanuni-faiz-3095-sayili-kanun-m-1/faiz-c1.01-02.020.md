@@ -84,7 +84,7 @@ Alacaklı vekilinin temyiz isteminin kabulü ile mahkeme kararının yukarıda a
 
 ## Yargıtay 8. HD 2012/11445 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/641030100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/641030100) ⚠ Bedesten künyesindeki karar tarihi (30.11.2012) metindeki hüküm tarihiyle (16.11.2012) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Takibe konu ilamda alacak kalemlerine “en yüksek banka mevduat faizi" işletilmesine karar verilmiş olduğu halde mahkemece takipten sonrası için “yasal faiz oranlarına uygulanmak sureti ile tahsiline” karar verilmesi de isabetsizdir.
 
@@ -181,7 +181,7 @@ SONUÇ: Yukarıda açıklanan nedenlerle taraf vekillerinin bütün temyiz itira
 
 ## Yargıtay 8. HD 2012/8700 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/627496900)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/627496900) ⚠ Bedesten künyesindeki karar tarihi (05.10.2012) metindeki hüküm tarihiyle (28.09.2012) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Bu durumda, takip dayanağı ilamda alacağın yasal faiziyle tahsiline karar verildiğine göre mahkemece, "01.01.2005-01.05.2005" tarihleri arasındaki dönem 3095 sayılı Yasanın 1. maddesi uyarınca %38 yasal faiz oranı esas alınarak hesaplama yapılması gerekirken, bu dönem içinde 5277 sayılı 2005 Mali Yılı Bütçe Kanununun 37/e maddesinde belirlenen faiz oranı üzerinden hesaplama yapan bilirkişi raporunda dayalı olarak sonuca gidilmesi isabetsizdir.
 

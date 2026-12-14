@@ -41,13 +41,13 @@ Yukarıda 2. bentte açıklandığı üzere boşanmaya sebebiyet veren vakıalar
 
 ## Yargıtay 2. HD 2018/7817 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/428719800)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/428719800) ⚠ Bedesten künyesindeki karar tarihi (19.06.2018) metindeki hüküm tarihiyle (21.06.2018) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Mahkemece, boşanmaya sebep olan olaylarda kadın tam kusurlu kabul edilerek tarafların boşanmalarına karar verilmiş ise de; yapılan yargılama ve toplanan delillerden davalı kadına yüklenen eşini küçümseme vakıasına erkek tarafından dayanılmadığı, kadının eşyalarla evden gitme vakıasına yönelik tanık ifadelerinin ise duyuma dayalı olduğu,ayrıca terke dayalı bir davanın da olmadığı, bu sebeplerle kadının kusurunun bulunmadığı anlaşılmaktadır. Davacı erkeğin boşanma davasının reddi gerekirken, kabulü doğru görülmemiştir. Ne var ki, hükmün bu bölümü temyizin kapsamı dışında bırakıldığından bu husus bozma sebebi yapılmamış, tenkit edilmekle yetinilmiştir.
 
 ## Yargıtay 2. HD 2018/7811 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/428702700)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/428702700) ⚠ Bedesten künyesindeki karar tarihi (19.06.2018) metindeki hüküm tarihiyle (21.06.2018) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Yukarıda 2. bentte gösterilen sebeple erkek boşanmaya sebep olan olaylarda kadına nazaran daha fazla kusurlu olup, TMK m.174/2 koşulları erkek yararına oluşmadığı halde, lehine manevi tazminat takdiri bozmayı gerektirmiştir.
 

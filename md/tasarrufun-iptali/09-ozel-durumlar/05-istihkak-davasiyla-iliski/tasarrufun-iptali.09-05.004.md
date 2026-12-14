@@ -56,7 +56,7 @@ Yukarıda (1) numaralı bentte açıklanan nedenlerle 04.05.2012 günlü hacze y
 
 ## Yargıtay 8. HD 2014/14718 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/98763700)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/98763700) ⚠ Bedesten künyesindeki karar tarihi (10.07.2014) metindeki hüküm tarihiyle (11.07.2014) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı üçüncü kişi vekili, Malatya 7. İcra Müdürlüğü’nün 2010/5342 sayılı Takip dosyasında yapılan 23.06.2011 günlü hacze konu menkullerin kendisine ait olduğunu, borçlu ile ilgisinin bulunmadığını belirterek istihkak iddiasının kabulü ile haczin kaldırılmasına karar verilmesini istemiştir.
 

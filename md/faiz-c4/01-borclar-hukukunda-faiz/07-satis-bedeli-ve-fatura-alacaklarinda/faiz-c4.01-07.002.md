@@ -74,7 +74,7 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalılar vekilinin di
 
 ## Yargıtay 13. HD 2007/5736 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/839952100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/839952100) ⚠ Bedesten künyesindeki karar tarihi (20.04.2007) metindeki hüküm tarihiyle (18.04.2007) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı, davalıya satıp teslim ettiği kalorifer yakıtı bedeli olan 10.000 YTL 'nin ödenmesi için hazırlanan çekin, davacı şirket adına düzenlenmesi gerekirken yanında çalıştırdığı işçisi ... ... adına düzenlenip bu kişiye verildiğini, ... ...'nin çeki muhatap ... ibraz ettiğinde, borcuna karşılık takas ve mahsup edildiğini, ... aleyhine açtıkları istirdat davasının reddedilip, Yargıtay aşamasından geçerek kesinleştiğini, davalının ... ... adına çek keşide etmekle geçerli bir ödeme yapmadığını belirterek 10.000 YTL yakıt bedeli ile 19.950 YTL işlemiş temerrüt faizi olmak üzere toplam 29.950 YTL'nin tahsiline karar verilmesini istemiştir.
 

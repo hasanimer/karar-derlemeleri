@@ -267,7 +267,7 @@ VI. SONUÇ: Yukarda açıklanan nedenlerle, davalı vekilinin temyiz itirazları
 
 ## Yargıtay 11. HD 2025/4445 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1168881700)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1168881700) ⚠ Bedesten künyesindeki karar tarihi (23.06.2025) metindeki hüküm tarihiyle (26.06.2025) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili dava dilekçesinde; müvekkilinin Türkiye'nin önde gelen ... firmalarından birisi haline geldiğini ve 2007/.. tescil numaralı ".. ... MÜŞAVİRLİK İNŞAAT TURİZM SANAYİ VE TİCARET LİMİTED ŞİRKETİ" markasını 36. sınıfta yer alan "Sigorta hizmetleri. Finansal ve parasal hizmetler.
 

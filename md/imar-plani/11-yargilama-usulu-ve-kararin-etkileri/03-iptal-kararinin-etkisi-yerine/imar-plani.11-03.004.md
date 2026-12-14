@@ -152,7 +152,7 @@ Davalı idarenin temyiz isteminin kararın 1/1.000 ölçekli uygulama imar plan�
 
 ## Danıştay 6. D. 2020/9513 E., 2021/4992 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/680549800)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/680549800) ⚠ Bedesten künyesindeki karar tarihi (05.04.2021) metindeki hüküm tarihiyle (08.03.2021) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Dosyanın incelenmesinden; yerinde yaptırılan keşif ve bilirkişi incelemesi sonucunda düzenlenen bilirkişi raporunda, düzenleme ortaklık payının (DOP) düzenlemede %0 olarak hesap edildiği, daha evvelki düzenlemelerde kapanan yollardan dolayı ihdas edilen alanların tamamının kamuya terk edilmesi gerektiği, kapanan yolların kamuya terk edilmemesi durumunda matematiksel olarak DOP ve kamu ortaklık payı (KOP) hesabının hatalı olacağı belirtilmekle birlikte dava konusu düzenlemede DOP oranının sıfır olarak hesaplanması nedeniyle bilirkişilerin DOP'un hatalı hesaplanacağına dair görüşüne itibar edilmediği, ancak bilirkişi raporuna göre dava konusu parselin bir kısım hak edişlerinin pratikte kullanılması olanaklı olmayacak şekilde kök parselinin dışında ve üzerlerinde başkalarına ait yapıların olduğu alanda oluşturulan imar parsellerinden verilmesi ve imar planında eğitim tesis alanı olarak görünen DOP’tan karşılanması gereken alanlara davacının paydaş yapılması dikkate alındığında dava konusu parseller yönünden hukuka uyarlık bulunmadığı sonucuna ulaşıldığı gerekçesiyle dava konusu işlemin iptaline karar verilmiştir.
 

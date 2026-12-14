@@ -218,7 +218,7 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalı-birleşen dosya davac
 
 ## Yargıtay 15. HD 2017/4505 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/387222000)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/387222000) ⚠ Bedesten künyesindeki karar tarihi (20.12.2017) metindeki hüküm tarihiyle (22.12.2017) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili, müvekkili ile 30.05.2010 tarihli taşeron sözleşmesi imzalandığını, davalının yüklenicisi olduğu AVM ve konut inşaatının duvar imalâtı işlerini yaptığını ve projeye uygun imalât gerçekleştirdiğini, müvekkilinin yapmış olduğu işlerle ilgili olarak 124.145,79 TL tutarında fatura düzenlendiğini, kısmi ödeme yapıldığını, ancak bakiye 16.987,00 TL'nin ödenmemesi üzerine toplam 18.884,42 TL üzerinden başlatılan takibe de itiraz ettiğini ileri sürerek dava açmıştır.
 

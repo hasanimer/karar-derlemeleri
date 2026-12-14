@@ -219,7 +219,7 @@ Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeple
 
 ## Yargıtay 2. HD 2015/23375 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/131450100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/131450100) ⚠ Bedesten künyesindeki karar tarihi (08.12.2015) metindeki hüküm tarihiyle (07.12.2015) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Mahkemece, her iki tarafın başkalarıyla ilişkileri olduğu ve üç yıldır tarafların biraraya gelmedikleri eşit kusurlu oldukları gerekçesiyle; erkeğin Türk Medeni Kanununun 166/son maddesi, kadının ise Türk Medeni Kanununun 161. maddesi uyarınca davalarının kabulüne ve boşanmalarına karar verilmiştir. Tüm dosya kapsamı ve toplanan delillerden davacı-karşı davalı erkeğin gayri resmi olarak başkasıyla yaşadığı anlaşılmakta ise de, davalı-karşı davacı kadına izafe edilecek bir kusur ispat edilemediği gibi davacı-karşı davalı erkek, eşinin sadakatsizliğine veya buna benzer bir vakıaya da dayanmanmıştır. Hal böyle iken, mahkemece tarafların eşit kusurlu kabul edilmesi ve bu hatalı kusur belirlemesine bağlı olarak davalı-karşı davacı kadının maddi ve manevi tazminat taleplerinin (TMK.md.174/1-2) reddi doğru olmayıp, bozmayı gerektirmiştir.
 

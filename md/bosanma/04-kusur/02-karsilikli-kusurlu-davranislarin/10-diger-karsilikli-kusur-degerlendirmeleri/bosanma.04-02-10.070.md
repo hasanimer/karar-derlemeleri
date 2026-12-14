@@ -205,7 +205,7 @@ Davacının düzenli ve sürekli bir gelirinin bulunmadığı, herhangi bir malv
 
 ## Yargıtay 2. HD 2015/2603 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/396635800)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/396635800) ⚠ Bedesten künyesindeki karar tarihi (24.02.2015) metindeki hüküm tarihiyle (26.02.2015) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Boşanmaya yol açan olaylarda davalı kadın eş ağır kusurludur. Mahkemenin kabulü de bu yöndedir. Ağır kusurlu eş yararına yoksulluk nafakası verilemez. Türk Medeni Kanununun 175. maddesi koşulları gerçekleşmediğinden yoksulluk nafakası hakkındaki isteğin reddi gerekirken yazılı şekilde kabulü usul ve yasaya aykırıdır.
 

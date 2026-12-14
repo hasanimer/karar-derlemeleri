@@ -197,7 +197,7 @@ SONUÇ: İstanbul Bölge Adliye Mahkemesi 49. Hukuk Dairesi’nin 30/03/2021 tar
 
 ## Yargıtay 10. HD 2021/13037 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/700486700)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/700486700) ⚠ Bedesten künyesindeki karar tarihi (16.11.2021) metindeki hüküm tarihiyle (27.10.2021) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Mahkemece, bozmaya uyularak ilâmında belirtildiği şekilde dava konusuz kaldığından karar verilmesine yer olmadığına karar verilmiştir.
 

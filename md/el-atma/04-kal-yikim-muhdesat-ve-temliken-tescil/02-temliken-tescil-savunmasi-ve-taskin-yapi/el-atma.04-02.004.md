@@ -244,7 +244,7 @@ Davada kal talebi de bulunduğundan ve bu doğrultuda hüküm kurulduğundan sav
 
 ## Yargıtay 14. HD 2007/975 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/849948100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/849948100) ⚠ Bedesten künyesindeki karar tarihi (08.02.2007) metindeki hüküm tarihiyle (07.02.2007) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 HUMK.nun 237.maddesi hükmünce olumsuz dava koşullarından olan kesin hükümden söz edebilmek için davanın tarafları, müddeabihi ve dayanılan hukuki sebebin sonradan açılan davada da benzerlik göstermesi gerekir. Az yukarıda sözü edildiği üzere, önceden açılan dava mülkiyet hakkına dayalı elatmanın önlenmesi ve kal istemine ilişkindir. Eldeki bu davada ise Türk Medeni Kanunun 724 ve 729.maddelerine dayanılarak temliken tescil isteminde bulunulmuştur.
 

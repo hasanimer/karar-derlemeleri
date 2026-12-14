@@ -97,7 +97,7 @@ Davada dayanılan ve hükme esas alınan 2001 Kasım başlangıç tarihli ve 3 y
 
 ## Yargıtay 14. HD 2010/7519 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/643897600)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/643897600) ⚠ Bedesten künyesindeki karar tarihi (01.07.2010) metindeki hüküm tarihiyle (30.06.2010) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Hasılat kirasında uygulanacak BK m.280 uyarınca kiralananda, esaslı tamirata zaruret hasıl olursa, kiracının keyfiyeti hemen kiralayana ihbar etmesi gerekir. Tüm dosya kapsamından somut uyuşmazlıkta davacının bu ihbar mükellefiyetin yerine getirmediği, tamirat ve harcamaları kendisinin yaptığı, daha sonra dava yoluyla davalı kiralayandan talep ettiği anlaşılmaktadır. Yasanın yukarıda belirtilen hükmü uyarınca ihbar mükellefiyetini yerine getirmeyen kiracı zarardan sorumlu olacağından davanın reddi usul ve yasaya uygundur.
 

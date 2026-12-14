@@ -10,6 +10,10 @@ Markdown'da künye satırının altına bir satır eklenir:
 
     <alıntı>
 
+Bedesten künyesindeki karar tarihi metindeki hüküm tarihiyle uyuşmayan (şüpheli) bağlantılarda satırın sonuna
+" ⚠ <uyarı>" eklenir (veri/bedesten/tarih_denetimi.jsonl, sınıf `supheli` ya da kaldırılmamış `ikiz_dogrulandi`;
+bkz. bedesten_tarih_denetle.py).
+
 Künye, alıntı, kimlik (id) ve metin özeti (es) değişmez. Eklenen satırlar yüzünden kayıtların `satir`
 değeri (sürüme özgüdür) ve parça dosyalarının bayt sayıları yeniden hesaplanır. Bağlantı satırları
 çıkarıldığında md dosyası bağlantısız hâline bayt bayt döner (`ayikla`). Yalnız standart kitaplık kullanır.
@@ -32,14 +36,59 @@ URL_KALIP = re.compile(r"^https://mevzuat\.adalet\.gov\.tr/ictihat/[0-9]{5,12}$"
 ESLESME_DIZIN = "veri/bedesten/eslesmeler"
 
 
-def baglanti_satiri(url):
+UYARI_AYRAC = " ⚠ "
+_SATIR_KALIP = re.compile(r"^" + re.escape(ONEK) + r"(https://mevzuat\.adalet\.gov\.tr/ictihat/[0-9]{5,12})\)"
+                         r"(?:" + re.escape(UYARI_AYRAC) + r"[^\n⚠]+)?$")
+
+
+def baglanti_satiri(url, uyari=None):
     if not URL_KALIP.match(url or ""):
         raise ValueError(f"geçersiz bağlantı: {url!r}")
-    return f"{ONEK}{url})"
+    if uyari is not None and (not uyari.strip() or "\n" in uyari or "⚠" in uyari or uyari != uyari.strip()):
+        raise ValueError(f"geçersiz uyarı: {uyari!r}")
+    return f"{ONEK}{url})" + (UYARI_AYRAC + uyari if uyari else "")
 
 
 def baglanti_mi(s):
-    return s.startswith(ONEK) and s.endswith(")") and URL_KALIP.match(s[len(ONEK):-1]) is not None
+    return _SATIR_KALIP.match(s) is not None
+
+
+TARIH_DENETIMI = "veri/bedesten/tarih_denetimi.jsonl"
+
+
+def uyarilari_oku(kok=KOK, baglantilar=None):
+    """id -> uyarı metni: tarih_denetimi.jsonl'de sınıfı `supheli` ya da (henüz kaldırılmamış)
+    `ikiz_dogrulandi` olan ve bağlantısı aynı belgeye duran kayıtlar. Başka belgeye bağlanmış kayıtta
+    (bayat satır) uyarı verilmez; bunu bedesten_tarih_denetle.py denetle hata sayar."""
+    p = os.path.join(kok, TARIH_DENETIMI)
+    out = {}
+    if not os.path.exists(p):
+        return out
+    if baglantilar is None:
+        baglantilar = baglantilari_oku(kok)
+    gorulen = set()
+    with open(p, encoding="utf-8") as f:
+        for no, line in enumerate(f, 1):
+            if not line.strip():
+                continue
+            o = json.loads(line)
+            if not o.get("id"):
+                raise ValueError(f"{p}:{no}: id yok")
+            if o["id"] in gorulen:
+                raise ValueError(f"{p}:{no}: {o['id']} iki kez")
+            gorulen.add(o.get("id"))
+            if o.get("sinif") not in ("supheli", "ikiz_dogrulandi"):
+                continue
+            k, h = o.get("kunye_tarihi") or "", o.get("hukum_tarihi") or ""
+            if not (re.fullmatch(r"\d{4}-\d{2}-\d{2}", k) and re.fullmatch(r"\d{4}-\d{2}-\d{2}", h)) or k == h:
+                raise ValueError(f"{p}:{no}: kunye_tarihi/hukum_tarihi geçersiz")
+            url = baglantilar.get(o["id"])
+            if url is None or url != f"https://mevzuat.adalet.gov.tr/ictihat/{o.get('bedesten_document_id')}":
+                continue
+            tr = lambda x: ".".join(reversed(x.split("-")))
+            out[o["id"]] = (f"Bedesten künyesindeki karar tarihi ({tr(k)}) metindeki hüküm tarihiyle ({tr(h)}) "
+                            "uyuşmuyor; metin bu künyeye ait olmayabilir.")
+    return out
 
 
 def baglantilari_oku(kok=KOK):
@@ -149,10 +198,12 @@ def _yaz(yol, metin):
     return True
 
 
-def uygula(kok=KOK, baglantilar=None, sessiz=False):
+def uygula(kok=KOK, baglantilar=None, sessiz=False, uyarilar=None):
     """Ağacı verilen bağlantı kümesine getirir (idempotent). -> istatistik sözlüğü"""
     if baglantilar is None:
         baglantilar = baglantilari_oku(kok)
+    if uyarilar is None:
+        uyarilar = uyarilari_oku(kok, baglantilar)
     manifest_yol = os.path.join(kok, "veri", "manifest.json")
     manifest = json.loads(_oku(manifest_yol))
     ist = collections.Counter()
@@ -178,7 +229,7 @@ def uygula(kok=KOK, baglantilar=None, sessiz=False):
                 if s0 is None or temiz[s0 - 1] != "## " + r["kunye"]:
                     raise ValueError(f"{dosya}:{r['satir']}: '## {r['kunye']}' satırı bulunamadı")
                 if r["id"] in baglantilar:
-                    ekle[s0] = baglanti_satiri(baglantilar[r["id"]])
+                    ekle[s0] = baglanti_satiri(baglantilar[r["id"]], uyarilar.get(r["id"]))
                     kullanilan.add(r["id"])
             cikti, kayma = [], {}
             for no, s in enumerate(temiz, 1):
@@ -258,12 +309,14 @@ def uygula(kok=KOK, baglantilar=None, sessiz=False):
     return ist
 
 
-def denetle(kok=KOK, baglantilar=None):
+def denetle(kok=KOK, baglantilar=None, uyarilar=None):
     """Bütünlük: her kaydın satir'ı '## künye'yi gösterir; bağlantı yalnız kesin kayıtlarda ve doğru adresle;
     bağlantılar çıkarılınca md'de başka fark yok sayılmaz (bunu git ile karşılaştırarak denetle.py yapar);
     manifest sha256 ve bayt değerleri dosyalarla aynı. -> hata listesi"""
     if baglantilar is None:
         baglantilar = baglantilari_oku(kok)
+    if uyarilar is None:
+        uyarilar = uyarilari_oku(kok, baglantilar)
     hatalar = []
     manifest = json.loads(_oku(os.path.join(kok, "veri", "manifest.json")))
     gorulen = set()
@@ -299,7 +352,7 @@ def denetle(kok=KOK, baglantilar=None):
             var = r["satir"] + 1 < len(L) and baglanti_mi(L[r["satir"] + 1])
             if r["id"] in baglantilar:
                 gorulen.add(r["id"])
-                if not var or L[r["satir"] + 1] != baglanti_satiri(baglantilar[r["id"]]):
+                if not var or L[r["satir"] + 1] != baglanti_satiri(baglantilar[r["id"]], uyarilar.get(r["id"])):
                     hatalar.append(f"{r['id']}: bağlantı satırı yok ya da yanlış")
             elif var:
                 hatalar.append(f"{r['id']}: kesin olmayan kayıtta bağlantı var")

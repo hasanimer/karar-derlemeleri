@@ -40,7 +40,7 @@ Kamulaştırma Kanunu'nun 10. maddesi; "Kamulaştırmanın satın alma usulü il
 
 ## Yargıtay HGK 2022/1154 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/825463200)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/825463200) ⚠ Bedesten künyesindeki karar tarihi (27.09.2022) metindeki hüküm tarihiyle (07.09.2022) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Bilindiği üzere 2942 sayılı Kamulaştırma Kanunu’nun “Tapuda kayıtlı olmayan taşınmaz malların idare adına tescili ve zilyedin hakları”na ilişkin hükümler içeren 19. maddesi, 24.04.2001 tarihli ve 4650 sayılı Kanunun 11. maddesi ile değiştirilmiş; tapuda kayıtlı olmayan taşınmaz malların kamulaştırılmalarında, kamu malı olan ve kamulaştırma konusu olamayacak yerlerin kamulaştırılmasının önlenmesi amacıyla, bu tür taşınmaz malların 3402 sayılı Kadastro Kanunu’nun 16. maddesinde sayılan yerlerden olup olmadığının ilgili yerlerden sorularak tespit edilmesi külfeti idarelere yükletilmiş; kamu malı olmadıkları belirlendikten sonra, bedel tespiti ve tescil istemiyle mahkemeye başvurulması ve taşınmaz malın idare adına tesciline karar verilebileceği belirtilmiştir.
 

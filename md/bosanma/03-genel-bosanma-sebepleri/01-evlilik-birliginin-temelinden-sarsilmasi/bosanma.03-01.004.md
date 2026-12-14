@@ -35,7 +35,7 @@ Adli Tıp Kurumu 4. İhtisas Kurulu’nun mezkur raporunu müteakip davacı tara
 
 ## Yargıtay 2. HD 2021/8687 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/723293000)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/723293000) ⚠ Bedesten künyesindeki karar tarihi (22.11.2021) metindeki hüküm tarihiyle (23.11.2021) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Yapılan yargılama ve toplanan delillerden, davalı kadının Kahramanmaraş'ta bulunan müşterek konutu terk ederek Ankara'ya gittiği, tarafların o tarihten beri fiilen ayrı yaşadıkları sabit ise de davacı erkeğin terk (TMK m.164) hukuksal nedenine dayalı olarak açılmış bir davası bulunmadığından bu vakıa davalı kadına kusur olarak yüklenemez. Türk Medeni Kanununun 166/1-2. maddesi uyarınca boşanma kararı verilebilmesi için; evlilik birliğinin, ortak hayatı sürdürmeleri eşlerden beklenmeyecek derecede temelinden sarsılmış olduğunun ve sonuçta davalının az da olsa kusurlu bir davranışının usulünce kanıtlanması gerekir. Hüküm davacı erkek tarafından istinaf ve temyiz de edilmediğinden davalı kadına başka bir kusur atfı da mümkün değildir. O halde, ispatlanamayan davanın reddine karar verilmesi gerekirken yazılı şekilde kabulü doğru görülmemiş, bozmayı gerektirmiştir.
 

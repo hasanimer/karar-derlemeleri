@@ -184,7 +184,7 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 11. HD 2024/2531 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1124787700)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1124787700) ⚠ Bedesten künyesindeki karar tarihi (27.03.2024) metindeki hüküm tarihiyle (03.04.2024) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalı vekili cevap dilekçesinde; hat kiralama işlemi nedeniyle hat kira bedelinin ödenmemesinden dolayı Güre Belediyesi tarafından icra takibine uğradığını ve Emitur Turizm şirketinin ortaklık dönemine ilişkin tüm borçlarını kendisinin ödediğini, davacının üstüne düşen yükümlülüğü yerine getirmediğini, davacı ve üçüncü kişinin hissesine düşen borca karşılık bu senedin verildiğini ve senet ödenmediği için icra takibine konu edildiğini, taraflar arasındaki ticaret ilişkisinden kaynaklanan alacağın olup olmadığı hususunun araştırılması gerektiğini, davanın haksız olduğunu savunarak reddini istemiştir.
 

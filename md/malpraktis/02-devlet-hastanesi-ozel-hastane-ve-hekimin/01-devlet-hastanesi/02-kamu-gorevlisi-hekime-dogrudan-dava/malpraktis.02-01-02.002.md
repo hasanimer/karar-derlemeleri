@@ -211,7 +211,7 @@ S O N U Ç : Davalılar vekillerinin temyiz itirazlarının kabulü ile direnme 
 
 ## Yargıtay HGK 2010/602 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77027100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77027100) ⚠ Bedesten künyesindeki karar tarihi (05.11.2010) metindeki hüküm tarihiyle (24.11.2010) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalılar, dava dilekçesinin usulüne uygun olarak tebliğine karşın cevap vermemişler ve delil de bildirmemişlerdir.
 

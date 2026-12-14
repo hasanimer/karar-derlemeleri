@@ -7,6 +7,8 @@ Derleme künyelerini UYAP Bedesten'deki özgün kararlarla eşleştirir ve doğr
 - `eslesmeler/parti-NN.jsonl`: 10.000'lik partilerin sonucu, kayıt başına bir satır (`id` ile derleme kaydına bağlanır). Alanlar: `id`, `match_status` (`kesin`, `olasi`, `eslesmedi`, `cok_aday`, `hatali_kunye`, `kapsam_disi`), `match_confidence` (alıntının 5'li sözcük dizilerinin tam metinde bulunma oranı), `match_method` (`mrfg_id` = bağlantı kimliği veri setinin `document_id` değeri), `bedesten_document_id`, `bedesten_url`, `verified_at` (yalnız Bedesten'de canlı kontrol edilen kayıtlarda dolu), `source_dataset`, `neden`, `bedesten_kontrol` (`tutar`, `tutar_numara_karartilmis`, `elle`). Belge kimliği ve adres yalnız `kesin` satırlarda bulunur.
 - `dogrulanmis.jsonl`: elle resmî kaynaktan doğrulanmış kayıtlar (pilot). Parti sonuçlarından önceliklidir.
 - `kaldirilan.jsonl`: bağlantısı sonradan geri alınan kayıtlar. Partide `kesin` ya da elle doğrulanmış olsa da bu kayıtlara bağlantı eklenmez; künye ve alıntı değişmez. Alanlar: `id`, `bedesten_document_id` (geri alınan bağlantı; eşleşmedekiyle aynı olmalıdır), `neden`, `ikiz_document_id`, `aciklama`, `kaynak`, `kontrol`. Neden şimdilik yalnız `bedesten_cift_kunye`: Bedesten aynı metni iki ayrı künyeyle yayımlıyor ve metindeki tarih ya da numara künyenin hangisine ait olduğunu şüpheli kılıyor; birden çok aday varken bağlantı vermeme kuralının uzantısıdır.
+- `tarih_denetimi.jsonl`: künye tarihi / hüküm tarihi denetimi (`araclar/bedesten_tarih_denetle.py`), bağlantılı ve tarihi uyuşmayan kayıt başına bir satır. Alanlar: `id`, `bedesten_document_id`, `sinif` (`ikiz_dogrulandi`, `supheli`, `yazim_farki`), `mahkeme`, `bedesten_kunye` (veri setindeki E./K.), `kunye_tarihi` (Bedesten künyesindeki karar tarihi), `hukum_tarihi` (metnin hüküm cümlesindeki tarih), ikizde `ikiz_document_id`, `ikiz_kunye`, `ikiz_tarihi`; birden çok aday varsa `ikiz_adaylari`; `kaynak`, `kontrol`. Kuralı aşağıda.
+- `cift_kunye_listesi.tsv`: Bedesten'de aynı metinle iki künyede yayımlanan kararların 29.11.2026 tarihli topluluk listesi (67 çift; doğru ve yanlış künye, tarihleriyle). `bedesten_tarih_denetle.py denetle` listedeki yanlış künyelerin hiçbirinin bağlantı taşımadığını sınar.
 - `ornekler/parti-NN.md`: her partiden rastgele 20 bağlantının Bedesten'de canlı kontrol sonucu (hukuki kontrol için).
 - `PROGRESS.md`, `ilerleme.json`: ilerleme istatistikleri; "bağlantılı (mrfg_id)" ile "Bedesten'de kontrol edilen" ayrı sayılır.
 
@@ -24,6 +26,20 @@ Bağlantı yalnız eşleşen belgenin metin başlığındaki karar numarası kü
 * BAM metninin başlığında (incelenen karar bölümünden önce) karar no yoksa ya da karartılmışsa kayıt `olasi`, `neden: metinde_karar_no_yok`; bağlantı yok.
 * Çelişkili kayıt için doğru karar veri setinde başka bir kimlikte bulunur, o belgenin başlığındaki daire ve karar no künyeyle birebir tutar, künyedeki esas/tarih metinde geçer, alıntı örtüşür ve bu koşulları sağlayan TEK belge varsa o kimliğe bağlanır (`yeniden_baglanan.jsonl`, `match_method: mrfg_id`, `verified_at: null`).
 * Sınamalar: `python3 test_bedesten.py`.
+
+## Künye tarihi / hüküm tarihi kuralı (çift künye taraması, 13.12.2026)
+
+Bedesten bazen aynı metni iki künyeyle yayımlar; yanlış künyede başka bir dosyanın kararı durur. Metnin hüküm cümlesindeki tarih ("… 26.02.2025 tarihinde oy birliğiyle karar verildi.", "karar verildi. 09/10/2025") yalnız doğru künyenin karar tarihine uyar. Topluluk listesinde veri setinde iki belgesi de bulunan 45 çiftin 44'ünde yanlış künyeli belgenin tarihi hüküm tarihiyle uyuşmadı, doğru künyelininki uyuştu (kaçan, hüküm cümlesi farklı kalıpta olan bir ilk derece kararıydı; kalıp eklendi).
+
+Bağlantılı her belge için Bedesten künyesindeki karar tarihi (veri setinin `karar_tarihi`) hüküm tarihiyle karşılaştırılır. Hüküm tarihi: karşı oy / muhalefet şerhi başlığından önceki SON hüküm cümlesi; "… TARİH tarihinde … karar verildi" biçiminde "karar verildi"ye en yakın tarih, yoksa "karar verildi. TARİH"; sonraki kâtip damgası ve "karar verildiği / verilmiştir" gibi olay anlatımları sayılmaz. Uyuşmazsa ve metnin kendisi künye tarihini "KARAR TARİHİ" / "İSTİNAF KARAR TARİHİ" etiketiyle vermiyorsa (BAM'de sondaki tarih çoğu zaman yazım/imza tarihidir), fark bir yıldan uzak değilse (uzak farklar çift künye değil, başlıksız şerhten ya da alıntıdan çıkarılmış tarihtir):
+
+* **`ikiz_dogrulandi`**: veri setinde gövdesi aynı (başlıktaki sayılar dışında), aynı daireden, başka karar numaralı ve künye tarihi hüküm tarihine eşit TEK bir belge vardır. İki belge Bedesten'de canlı alınır; gövdeler aynı, başlıklar künyelerle tutarlı ve hüküm tarihi ikizinkine eşitse bağlantı `kaldirilan.jsonl`'ye (`bedesten_cift_kunye`) eklenir. Künye derleyenindir, değiştirilmez.
+* **`supheli`**: uygun ikiz yok (ya da birden çok aday var) ve fark yazım hatası görünümünde değil. Bağlantı kalır; md'de bağlantı satırının sonuna `⚠ Bedesten künyesindeki karar tarihi (…) metindeki hüküm tarihiyle (…) uyuşmuyor; metin bu künyeye ait olmayabilir.` eklenir. İkizin veri setinden sonra yayımlanmış olması mümkündür; doğrulanmamış şüphedir.
+* **`yazim_farki`**: yalnız yıl (±1), yalnız ay farklı ya da gün ile ay yer değiştirmiş: büyük olasılıkla yazım hatası; kayda geçer, işaretlenmez.
+
+Teyit bekleyen (`canli` çalışmamış ya da teyit edilememiş) `ikiz_dogrulandi` kayıtları da `supheli` gibi uyarı alır.
+
+Hüküm tarihi bulunamayan, künye tarihi olmayan ve veri setinde bulunmayan belgeler denetlenmez; etiketli ve uzak tarihli farklar yalnız sayılır. Çalıştırma: `python3 araclar/bedesten_tarih_denetle.py tara --veri <veri seti kökü> --db <depo dışı>/tarih.duckdb`, ardından `canli --durum <depo dışı>`, `python3 araclar/bedesten_bagla.py` ve `denetle`.
 
 ## Bağlantı biçimi
 

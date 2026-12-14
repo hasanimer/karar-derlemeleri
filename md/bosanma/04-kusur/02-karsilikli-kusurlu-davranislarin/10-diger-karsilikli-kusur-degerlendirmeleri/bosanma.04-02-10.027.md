@@ -315,6 +315,6 @@ Mahkemece kabul edilen ve gerçekleşen kusurlu davranışlara göre boşanmaya 
 
 ## Yargıtay 2. HD 2020/6766 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/626709800)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/626709800) ⚠ Bedesten künyesindeki karar tarihi (22.12.2020) metindeki hüküm tarihiyle (14.12.2020) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Boşanmaya sebep olan olaylarda yukarıda 2. bentte açıklandığı üzere davacı erkek ağır kusurludur. Gerçekleşen kusurlu davranışlar aynı zamanda kadının kişilik haklarına saldırı teşkil eder niteliktedir. Davalı kadın yararına TMK'nın 174/1-2. maddesi koşullan oluşmuştur. O halde davalı kadın lehine tarafların sosyal ve ekonomik durumları, kusurun ağırlığı ve hakkaniyet ilkesi (TMK m. 4, TBK m. 50 ve 51) dikkate alınarak uygun miktarda maddi ve manevi tazminat takdir edilmesi gerekirken, yanılgılı kusur belirlemesine bağlı olarak kadının maddi ve manevi tazminat isteklerinin reddi doğru görülmemiş ve bozmayı gerektirmiştir.

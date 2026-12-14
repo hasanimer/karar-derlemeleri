@@ -264,7 +264,7 @@ Yapılan yargılama ve toplanan delillerden; mahkemenin sabit kabul edip kocaya 
 
 ## Yargıtay 2. HD 2013/22878 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/83383700)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/83383700) ⚠ Bedesten künyesindeki karar tarihi (01.10.2013) metindeki hüküm tarihiyle (07.10.2013) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Tarafların boşanmalarına dair mahkeme kararı ile, cinsel birlikteliği gerçekleştiremeyen koca, boşanmaya neden olaylarda tam kusurlu bulunmuş ve bu karar 01.07.2009 tarihinde kesinleşmiştir. Uzun evlilik süresi içerisinde, psikolojik nedenle de olsa, davalı kocanın cinsel birleştirmeyi gerçekleştirememesi davacının kişilik haklarına saldırı niteliğinde olup, Türk Medeni Kanununun 174/2. maddesi kapsamında davacı yararına manevi tazminata hükmedilmesi gerekecektir. O halde, tarafların sosyal ve ekonomik durumları, tazminata esas olan fiilin ağırlığı ve hakkaniyet kuralları (TMK md. 4, BK md. 42, 43, 44, 49) dikkate alınarak davacı yararına uygun miktarda manevi tazminata hükmedilmesi gerekirken, manevi tazminat talebinin reddi doğru görülmemiştir.
 

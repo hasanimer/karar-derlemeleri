@@ -105,7 +105,7 @@ Sözleşmede kira parasının ÜFE oranında artırılacağı kararlaştırılm�
 
 ## Yargıtay 13. HD 2013/2582 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/537111100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/537111100) ⚠ Bedesten künyesindeki karar tarihi (06.02.2013) metindeki hüküm tarihiyle (16.01.2013) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Öyle olunca, Mahkemece bu doğrultuda bir araştırma yapılmalıdır. Öncelikle Davacının dava dışı REKLAMCILIK AŞ ile imzaladığı sözleşme uyarınca düzenlenen faturalarla ilgili ödemeleri araştırılmalı ve varsa ödeme belgeleri istenmelidir. Taraflar arasında imzalanan sözleşmede borcun muaccel hale gelebilmesi için bağımsız bölümlerin kiraya verilmesi gerekmektedir. Kiraya verildiğinde de tahsilatın % 25'inden aşağı olmamak üzere bir ödeme öngörülmüştür. Davalılar taşınmazların bir kısmının kiraya verilmediğini ileri sürmüşse de, bir bölümünün de kiraya verildiği ve tahsilat yapıldığı 30.9.1998 tarihli cevabi ihtarnamelerden anlaşılmaktadır. Kaldı ki, kiraya verilmeyen bağımsız bölümler yönünden de gerekli araştırma ve inceleme yapılmamıştır. Zira davalının kiraya vermek için gerekli gayreti sarfedip etmediği araştırılmalı, ve ne kadar sürede kiraya verilebileceği ve makul kira bedeli belirlenmeli ve dürüstlük kuralı gözetilerek tahsilat varmış gibi bu bedelin % 25'inden aşağı olmamak üzere sorumlu oldukları miktarlar saptanmalıdır.
 

@@ -242,7 +242,7 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazları y
 
 ## Yargıtay 8. HD 2017/7562 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/346101700)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/346101700) ⚠ Bedesten künyesindeki karar tarihi (23.05.2017) metindeki hüküm tarihiyle (20.06.2017) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı ... vekili, davalının ev hanımı olup evlilik birliği içinde hiç çalışmadığını, davacının tarafların evlilik tarihinden boşanma tarihine kadar Amanyada çalıştığını ve kazandığı birikim ile malvarlığı edindiğini, davacının iyi niyeti nedeni ile taşınmazların davalı adına tapuya tescil edildiğini, ancak davalının Keçirörende satın alınan iki adet daire ve bir adet dükkanı mal kaçırmak amacıyla müşterek çocuk ...'e devrettiğini açıklayarak edinilmiş malların tasfiyesi ile fazlaya ilişkin hakları saklı kalmak suretiyle 10.000,00 TL katılma alacağının faiziyle birlikte tahsilini talep etmiş, 03.12.2015 tarihli harcını yatırdıkları dilekçe ile talep miktarını 260.000,00 TL olarak arttırmıştır.
 

@@ -283,7 +283,7 @@ Görev itirazı yapılmamış olsa bile re'sen mahkeme, ilk önce görevli olup 
 
 ## Yargıtay 8. HD 2018/18934 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/463288400)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/463288400) ⚠ Bedesten künyesindeki karar tarihi (20.11.2018) metindeki hüküm tarihiyle (13.11.2018) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Öte yandan; İİK'nin 269/b-4 maddesi hükmü gereğince borçluya gönderilen ihtarlı ödeme emri TBK'nin 315.maddesinde yazılı ihtar yerine geçer. Türk Borçlar Kanunu'nun 315. maddesinde konut ve çatılı işyeri kiralarında temerrüt ihtarında verilecek süre 30 gün olarak
 

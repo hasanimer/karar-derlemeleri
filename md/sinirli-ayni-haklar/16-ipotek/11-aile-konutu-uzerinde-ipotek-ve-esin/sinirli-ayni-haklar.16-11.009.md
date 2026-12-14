@@ -318,7 +318,7 @@ SONUÇ: Temyiz edilen hükmün yukarıda 1. ve 2. bentlerde gösterilen sebepler
 
 ## Yargıtay 2. HD 2018/14892 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/468896000)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/468896000) ⚠ Bedesten künyesindeki karar tarihi (19.12.2018) metindeki hüküm tarihiyle (25.12.2018) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Dava konusu 25.01.2006 tarihli ipotek, aile konutunun finansmanı için kullanılan "konut kredisinin'' güvencesi amacıyla tesis edilmiştir. Bu halde, ipoteğin güvenceye aldığı borç konutun borcudur. Böyle bir durumda, konut üzerindeki "Hakların sınırlanmasına" ilişkin tasarruf işlemi, diğer eşin açık rızasına bağlı değildir. Çünkü, davalı bankanın sağladığı kredi ile konut temin edilmiştir. Ayrıca dava konusu ipotek bedelinin, dava tarihinden önce 11.06.2012 tarihinde ödendiği ve davanın konusuz kaldığı anlaşılmaktadır. Buna göre, konusuz hale gelen dava hakkında karar verilmesine yer olmadığı kararı verilmesi, tarafların haklılık durumunun değerlendirilmesi, dava tarihindeki haklılık durumuna göre vekalet ücreti ve yargılama giderlerine hükmedilmesi gerekirken, yazılı şekilde hüküm kurulması doğru olmayıp, bozmayı gerektirmiştir.
 

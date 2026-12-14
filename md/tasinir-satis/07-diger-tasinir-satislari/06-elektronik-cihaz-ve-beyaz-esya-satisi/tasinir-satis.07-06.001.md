@@ -229,7 +229,7 @@ SONUÇ:Yukarıda 1.bentte açıklanan nedenle davacının sair temyiz itirazlar�
 
 ## Yargıtay 13. HD 2011/13155 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/757925600)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/757925600) ⚠ Bedesten künyesindeki karar tarihi (27.09.2011) metindeki hüküm tarihiyle (20.09.2011) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı, davalılardan ....’nin bayisi olan diğer davalılara ait “...” ünvanlı mağazadan, ... marka 1.630,00 TL tutarında 1 adet buzdolabı, 1.175,00 TL tutarında 1 adet fırın, 1.130,00 TL tutarında 1 adet bulaşık makinası, 1.115,00 tutarında 1 adet çamaşır makinesi satın aldığını, eşyaların bedellerini peşin ödemesine rağmen kendisine teslim edilmediğini, davalı şahısların mağazalarını kapatıp kaçtıklarını ileri sürerek, eşyaların bedeli olarak ... olduğu toplam 5.050,00 TL’nin 31.03.2009 tarihinden itibaren işleyecek avans faizi ile birlikte davalılardan müteselsilen tahsiline karar verilmesini istemiştir.
 

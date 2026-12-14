@@ -114,7 +114,7 @@ uyarlanmasına ilişkin kararı ,dairenin bozma ilamı kapsamında kalmadığın
 
 ## Yargıtay 13. HD 2006/16176 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/842130000)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/842130000) ⚠ Bedesten künyesindeki karar tarihi (04.12.2006) metindeki hüküm tarihiyle (11.12.2006) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 HUMK'nun 76. maddesi uyarınca maddi vakıaları bildirme görevi taraflara, olayın hukuki nitelendirmesini yapma ve uygulanacak kanun maddesini bularak olaya uygulama yetkisi mahkemeye aittir.Davacı dava dilekçesinde, kiralanan taşınmaz için ödediği kira bedelinin emsallerine göre çok yüksek olduğunu, günün ekonomik koşulları karşısında belirlenen kira bedelini ödemesinin mümkün olmadığını belirterek uyarlama talebinde bulunmuş mahkemecede davacının uyalama talebinde bulunduğu kabul edilmiştir. Davacı bu şekilde uyarlama talebine gerekçe olara ekonomik koşulları da ileri sürmüştür. Bu itibarla dava dilekçesinde ileri sürülen maddi olgularan ekonamik gerekçelere ve emsal kiralara dayandırıldığı ve bu suretle kira bedelinin günün ekonomik koşlların uyarlandırılmasının talep edildiği anlaşılmaktadır.
 

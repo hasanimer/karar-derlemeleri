@@ -269,7 +269,7 @@ Türk Medeni Kanununun 174/1. maddesi mevcut veya beklenen bir menfaati boşanma
 
 ## Yargıtay 2. HD 2013/17630 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/83601800)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/83601800) ⚠ Bedesten künyesindeki karar tarihi (20.06.2013) metindeki hüküm tarihiyle (24.06.2013) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Yukarıda 1. bentte açıklandığı gibi, boşanmaya sebep olan olaylarda davacı-davalı koca ağır kusurludur. Mahkemece tarafların eşit kusurlu kabulü ve bu hatalı kusur belirlemesine bağlı olarak davalı-davacı kadının maddi ve manevi tazminat taleplerinin (TMK m. 174/1-2) reddine karar verilmesi isabetsiz olmuş, bozmayı gerektirmiştir.
 

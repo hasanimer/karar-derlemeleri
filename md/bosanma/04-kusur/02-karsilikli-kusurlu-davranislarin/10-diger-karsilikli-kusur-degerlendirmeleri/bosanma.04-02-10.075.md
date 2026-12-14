@@ -175,7 +175,7 @@ Dosyadaki yazılara, bozmaya uygun işlem ve araştırma yapılmış olmasına, 
 
 ## Yargıtay 2. HD 2014/9324 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/87159500)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/87159500) ⚠ Bedesten künyesindeki karar tarihi (18.04.2014) metindeki hüküm tarihiyle (21.04.2014) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle boşanmaya neden olan olaylarda, davacının az, davalının daha ağır kusurlu olduğunun anlaşılmasına göre, davacının tüm, davalının ise aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yersizdir.
 

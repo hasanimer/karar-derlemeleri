@@ -179,7 +179,7 @@ Mahkemece, açıklanan hususlar göz önünde bulundurulmadan ve davacı ve enge
 
 ## Yargıtay 5. HD 2021/3109 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/680834700)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/680834700) ⚠ Bedesten künyesindeki karar tarihi (10.03.2021) metindeki hüküm tarihiyle (11.03.2021) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Kat Mülkiyeti Kanunun düzenlemesine göre, ortak gider ve avans borcundan ve gecikme tazminatından müşterek müteselsil sorumluluk düzenlenmiş iken, Kanunun 18. maddesinde anagayrimenkule yapılacak müdahaleler ve eski hale getirilmesi yönünden müteselsil sorumluluk kabul edilmiştir. Somut olayda mahkemece, ortak yerlere projeye aykırı imalatların kaldırılarak projeye uygun eski hale getirilmesine karar verildiğine göre, davalılar yönünden müteselsil sorumluluğa karar verilmesi ile yetinilmesi gerekirken, müştereken ve müteselsilen sorumluluk şeklinde hüküm kurulması doğru değil ise de, bu hususun düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden, hükmün B fıkrasının 1.bendindeki “…, Davaya konu yerin davalılar tarafından müştereken ve müteselsilen mimari projesine uygun hale getirilmesi için davalılara 30 gün süre verilmesine” ifadesindeki “müştereken ve” kelimelerinin hükümden çıkarılmasına,…
 

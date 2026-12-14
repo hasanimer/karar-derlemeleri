@@ -340,7 +340,7 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacılar vekilinin temyiz itirazları
 
 ## Yargıtay 17. HD 2018/3971 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/422003900)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/422003900) ⚠ Bedesten künyesindeki karar tarihi (10.04.2018) metindeki hüküm tarihiyle (13.03.2018) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili, borçlu ... hakkında takip başlatıldığını, takibin semeresiz kaldığını, dava konusu taşınmazlarını diğer davalı yakını ...'a sattığını, belirterek bu tasarrufların iptalini talep etmiştir.
 

@@ -192,8 +192,6 @@ Bu itibarla davacı tarafından ileri sürülen, ülkemizdeki belirli dönemlerd
 
 ## Konya BAM 3. HD 2025/2048 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182917900)
-
 Davalı vekili sunmuş olduğu cevap dilekçesinde özetle; dava dilekçesinin içeriği 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 119.
 
 …

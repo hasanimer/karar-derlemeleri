@@ -192,7 +192,7 @@ Temyiz olunan kararın yukarıda yazılı sebeplerden dolayı BOZULMASINA …
 
 ## Yargıtay 9. HD 2021/11969 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/690095000)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/690095000) ⚠ Bedesten künyesindeki karar tarihi (15.09.2021) metindeki hüküm tarihiyle (05.09.2021) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili, davalılar aleyhine açmış oldukları işe iade davasının kabul edildiğini ve Yargıtay denetiminden geçerek onandığını, davalılara işe başlatılması talebi ile başvurulduğunu, ancak davalı şirketin işe davet beyanının samimi olmadığını, bunun üzerine kararda belirtilen boşta geçen süre alacağı ile işe başlatmama tazminatının tahsili amacıyla ilamsız icra takibi başlatıldığını, davalıların haksız yere icra takibine itiraz edecek takibi durdurduklarını belirterek itirazın iptali ile alacağın %20'sinden aşağı olmamak üzere icra inkar tazminatına karar verilmesini talep etmiştir.
 

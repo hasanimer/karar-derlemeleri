@@ -33,7 +33,7 @@ Taraflar arasındaki uyuşmazlık eser sözleşmesinden kaynaklanmış olup, mah
 
 ## Sakarya BAM 5. HD 2022/804 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/768692100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/768692100) ⚠ Bedesten künyesindeki karar tarihi (02.06.2022) metindeki hüküm tarihiyle (03.06.2022) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Bu yasal çerçeve içerisinde alacaklı tarafın ihtiyati haciz talebi değerlendirildiğinde; davacının davalı ... ile aralarında eser sözleşmesi bulunduğu, işin tamamlanarak teslim edilmesine rağmen adi ortaklık ilişkisi olan davalıların bakiye iş bedelinin ödenmediği iddiası ile ihtiyati haciz talepli eldeki davanın açıldığı, sözleşme konusu işin yapılıp teslim edildiğine ve ücrete hak kazanıldığına ve davalılar arasında adi ortaklığın varlığına dair yaklaşık ispata yarar delillerin talep tarihi ile sunulmadığı, bu haliyle ihtiyati haciz isteyen tarafın alacağını yaklaşık olarak ispat edemediği ve uyuşmazlığın yargılamayı gerektirdiği anlaşılmakla, İİK'nın 257. vd. maddesindeki şartların varlığı ve yaklaşık ispat kuralı gereğince ihtiyati haciz koşullarının oluşmadığı kanaatine dayalı redde ilişkin mahkemenin kararında bir isabetsizlik bulunmamaktadır.
 

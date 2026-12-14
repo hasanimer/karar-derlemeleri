@@ -147,7 +147,7 @@ Arabuluculuk faaliyeti sonunda taraflara ulaşılamaması, taraflar katılmadı�
 
 ## İstanbul BAM 14. HD 2026/188 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195737500)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195737500) ⚠ Bedesten künyesindeki karar tarihi (05.02.2026) metindeki hüküm tarihiyle (06.02.2026) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Arabuluculuk Kanununun 18/A-(13).maddesi ve Hukuk Uyuşmazlıklarında Arabuluculuk Yönetmeliği’nin 26/2. Maddeleri ile AÜT uyarınca Adalet Bakanlığı bütçesinden ödenen 1.320,00 TL arabuluculuk ücretinin davalıdan tahsili ile Hazineye gelir kaydına,…
 

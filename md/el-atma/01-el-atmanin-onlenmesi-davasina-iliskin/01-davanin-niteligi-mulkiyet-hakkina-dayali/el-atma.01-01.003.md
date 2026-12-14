@@ -82,7 +82,7 @@ Davacının temyiz itirazları yerindedir. Kabulüyle hükmün açıklanan neden
 
 ## Yargıtay 1. HD 2017/3627 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/350015400)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/350015400) ⚠ Bedesten künyesindeki karar tarihi (19.06.2017) metindeki hüküm tarihiyle (16.09.2017) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı, maliki olduğu 246 ada 110 parsel sayılı taşınmazda yer alan 23 no.lu bağımsız bölüme davalının eşya koymak suretiyle müdahale ettiğini, ihtara rağmen işgalini sürdürdürüp ecrimisil de ödemediğini ileri sürerek, haksız el atmasının önlenmesine ve 10.500 TL ecrimisilin davalıdan tahsiline karar verilmesini istemiştir.
 

@@ -103,7 +103,7 @@ Maddesinin uygulanma koşullarının bulunmadığını, 4735 sayılı Yasa'nın 
 
 ## İzmir BAM 14. HD 2023/47 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/851688400)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/851688400) ⚠ Bedesten künyesindeki karar tarihi (16.01.2023) metindeki hüküm tarihiyle (12.01.2023) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili ıslah dilekçesinde ise; "... bloktaki 9 daireye karşılık gelen ... ada .. parseldeki arsa payının tapu kaydının iptali ile davacı adına tesciline ve haksız fesih nedeniyle mahrum kaldığı kârın tespit ve tahsiline karar verilmesini istemiştir.
 

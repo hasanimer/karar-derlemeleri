@@ -98,7 +98,7 @@ Dosya içindeki bilgi ve belgelerle, tapu kayıtlarının incelenmesinde; davaya
 
 ## Yargıtay 18. HD 2014/17884 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/796113200)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/796113200) ⚠ Bedesten künyesindeki karar tarihi (08.12.2014) metindeki hüküm tarihiyle (25.09.2014) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Tarafların beyanlarına başvurulup dava konusu anataşınmazın birden fazla parsel üzerinde kurulu olup olmadığı, kurulu ise diğer parsellerin ada ve parsel numarası tarafların açıklamalarına başvurulmak suretiyle düzenlenecek tutanakla tespit edilip sözü edilen sitenin üzerinde kurulduğu parsel ya da parsellerde kat mülkiyeti veya kat irtifakı kurulup kurulmadığı, birden fazla parselde kurulu ise 5711 sayılı Yasa ile değişik 634 sayılı Kat Mülkiyeti Yasası hükümlerine göre toplu yapı yönetimine geçilip geçilmediği, geçilmiş ise tarihi, 5711 sayılı Yasa ile değişik Kat Mülkiyeti Yasası'nın 66 ve 67. maddeleri gereğince toplu yapıyı oluşturan imar parselleri ve ortak yerlerin tapuda birbirleriyle bağlantıları sağlanmak suretiyle irtibatlandırılıp irtibatlandırılmadığı sorularak buna ilişkin tapu kayıtlarının ve toplu yapı yönetim planı örneğinin, toplu yapı kurulmamış ise ilgili ada ve parsellere ait yönetim planı örneklerinin ilgili tapu müdürlüğünden getirtilerek taranmadığı ve elektronik ortamdan gönderilen dosya içerisinde bulunmadığı anlaşılmaktadır. Ayrıca taranmış bir kısım evraklarda okunamamaktadır.
 
@@ -130,7 +130,7 @@ Tarafların beyanlarına başvurulup dava konusu sitenin birden fazla parsel üz
 
 ## Yargıtay 18. HD 2014/13232 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/794218400)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/794218400) ⚠ Bedesten künyesindeki karar tarihi (25.09.2014) metindeki hüküm tarihiyle (23.09.2014) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Dairemizin 15.04.2014 tarihli geri çevirme kararı ile dava konusu sitenin tapu kayıtlarının istenildiği ancak tapu kayıtlarının dosyaya konulmadığı anlaşılmaktadır. Taraf vekillerinin de bilgisine başvurularak dava konusu sitenin ada ve parsel numaraları tespit edilip sözü edilen sitenin üzerinde kurulduğu parsel ya da parsellerde kat mülkiyeti veya kat irtifakı
 

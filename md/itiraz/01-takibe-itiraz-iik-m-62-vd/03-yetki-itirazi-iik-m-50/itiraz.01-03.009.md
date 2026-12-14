@@ -297,7 +297,7 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, hükmün BOZULMAS
 
 ## Yargıtay 19. HD 2012/6918 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/808076300)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/808076300) ⚠ Bedesten künyesindeki karar tarihi (25.04.2012) metindeki hüküm tarihiyle (15.04.2012) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalı vekili; davanın reddini istemiştir.
 

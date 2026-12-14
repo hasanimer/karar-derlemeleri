@@ -196,7 +196,7 @@ Dava konusu edilen ve satışına karar verilen ... ada ... parsel Zemin kat ...
 
 ## Yargıtay 6. HD 2011/3478 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1058825200)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1058825200) ⚠ Bedesten künyesindeki karar tarihi (22.03.2011) metindeki hüküm tarihiyle (23.03.2011) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Paylı mülkiyet halindeki taşınmazın paydaşı payını karı-kocaya evlada veyahut akrabaya temlik ederse şeklen satış olarak gösterilen bu akdin gerçekte satış olmayıp miras hakkına bağlı veya hibe gibi maksada yönelik işlem olduğu iddia ve ispat edilirse önalım hakkının ileri sürülemeyeceği 27.3.1957 gün ve 12 / 2 sayılı İçtihadı Birleştirme Kararı’nda açıkça belirtilmiştir. Bu yöndeki savunmanın tanık dahil her türlü delille kanıtlanması mümkündür. Anılan İçtihadı Birleştirme Kararı sözleşmede taraf olan kişinin işlemde muvazaa savunmasında bulunamayacağı kuralının bir istinasıdır …
 

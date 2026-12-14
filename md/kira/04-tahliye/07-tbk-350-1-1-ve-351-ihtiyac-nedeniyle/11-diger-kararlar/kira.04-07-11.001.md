@@ -164,7 +164,7 @@ Türk Borçlar Kanununun 350/1 maddesine göre ihtiyaca dayalı olarak açılan 
 
 ## Yargıtay 3. HD 2017/16287 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/387314800)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/387314800) ⚠ Bedesten künyesindeki karar tarihi (21.11.2017) metindeki hüküm tarihiyle (14.11.2017) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 6098 Sayılı TBK.’nun 350/1. maddesi uyarınca ihtiyaç iddiasına dayalı olarak açılacak davalarda dava hakkı kural olarak kiraya verene aittir. Ancak kiraya veren durumunda olmayan malikin de bu davaları açabileceği içtihaden kabul edilmiştir. Kiralanan paylı mülkiyete konu ise pay ve paydaş çoğunluğunun sağlanması, elbirliği halinde mülkiyete konu teşkil ediyorsa tüm ortakların davaya katılmaları gerekir. Bu koşullar birlikte dava açma şeklinde gerçekleşebileceği gibi bir paydaş tarafından açılan davaya sonradan diğer paydaşların onaylarının alınması şeklinde de sağlanabilir. Elbirliği mülkiyetinde, ortakların davaya katılmaları sağlanamaz ise miras bırakanın terekesine temsilci atanması sağlanarak temsilci huzuruyla dava yürütülür. Dava hakkına ilişkin olan bu hususların mahkemece kendiliğinden gözönünde bulundurulması gerekir.
 

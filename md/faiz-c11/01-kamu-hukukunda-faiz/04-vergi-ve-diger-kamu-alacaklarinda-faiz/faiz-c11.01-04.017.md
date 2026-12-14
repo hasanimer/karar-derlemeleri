@@ -196,7 +196,7 @@ SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 21. HD 2007/19914 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/910801100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/910801100) ⚠ Bedesten künyesindeki karar tarihi (05.11.2007) metindeki hüküm tarihiyle (06.11.2007) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı, hem tarım ...'unu, hem de hiç ara vermeden devam ettirilen 1479 sayılı Yasa kapsamındaki ... sağlık sigortasından faydalanma hakkının tam olduğunun tesbitine, tarım ...'lusu olarak sağlık harcamalarıyla ilgili 6.380,00 YTL. borçlu bulunmadığının, yatırdığı 6.400,00 YTL.'nin 23.02.2005 tarihinden itibaren ve Kurum'a fuzulen ödediği primlerin ödeme tarihinden itibaren yasal faiziyle birlikte tahsiline karar verilmesini istemiştir.
 

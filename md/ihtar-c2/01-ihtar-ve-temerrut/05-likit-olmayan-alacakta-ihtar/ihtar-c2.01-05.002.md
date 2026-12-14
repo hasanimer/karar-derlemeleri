@@ -238,7 +238,7 @@ Somut olayda davacı banka ile asıl borçlu ... arasında 22/02/2017 tarihli ge
 
 ## Samsun BAM 3. HD 2023/321 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/868986800)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/868986800) ⚠ Bedesten künyesindeki karar tarihi (24.02.2023) metindeki hüküm tarihiyle (27.02.2023) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalı şirketçe süresi içerisinde cevap dilekçesi sunulmadığı anlaşılmıştır.
 

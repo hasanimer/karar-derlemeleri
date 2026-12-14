@@ -215,7 +215,7 @@ Temyiz olunan Mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2023/3922 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/954327500)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/954327500) ⚠ Bedesten künyesindeki karar tarihi (20.06.2023) metindeki hüküm tarihiyle (13.06.2023) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili dava dilekçesinde; davalıların, alacağı temlik eden Denizbank A.Ş. ile dava dışı Kültür.. Ltd. Şti. arasında imzalanan genel kredi sözleşmesini müteselsil kefil sıfatıyla imzaladıklarını, kredi borcunun ödenmemesi üzerine davalılar aleyhine iki ayrı icra takibi başlatıldığını, her iki takibin de davalıların haksız itirazı üzerine durduğunu ileri sürerek itirazın iptaline ve icra inkar tazminatının davalılardan tahsiline karar verilmesini talep etmiştir.
 

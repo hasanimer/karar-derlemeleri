@@ -294,7 +294,7 @@ yerine; " 28.6.2006-28.6.2007 dönemi için 948.00-TL, 28.6.2007-28.6.2008 döne
 
 ## Yargıtay 14. HD 2012/11034 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/758825400)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/758825400) ⚠ Bedesten künyesindeki karar tarihi (26.09.2012) metindeki hüküm tarihiyle (20.09.2012) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalı, davanın reddini istemiştir.
 

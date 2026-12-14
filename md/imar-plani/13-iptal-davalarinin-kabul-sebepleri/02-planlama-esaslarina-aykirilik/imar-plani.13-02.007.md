@@ -204,7 +204,7 @@ Dava konusu plan değişikliğinin Selçuk İlçesi Pamucak Bölge Parkı/Büyü
 
 ## Danıştay 6. D. 2023/1323 E., 2023/5811 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1000137600)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1000137600) ⚠ Bedesten künyesindeki karar tarihi (12.06.2023) metindeki hüküm tarihiyle (02.06.2023) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 …
 

@@ -180,7 +180,7 @@ Sulh Hukuk Mahkemesi, veraset belgesinin iptali ve yeni veraset belgesi verilmes
 
 ## Yargıtay 20. HD 2015/10670 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/129113000)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/129113000) ⚠ Bedesten künyesindeki karar tarihi (04.11.2015) metindeki hüküm tarihiyle (05.11.2015) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Dava, mirasın gerçek reddi istemine ilişkindir.
 

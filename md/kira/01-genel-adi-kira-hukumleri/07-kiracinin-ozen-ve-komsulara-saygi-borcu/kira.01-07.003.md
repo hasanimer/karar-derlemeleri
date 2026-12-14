@@ -72,7 +72,7 @@ Bilindiği gibi kusur, gerekli özenin gösterilmemesi sonucunda önceden tahmin
 
 ## Yargıtay 6. HD 2015/8008 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/123755600)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/123755600) ⚠ Bedesten künyesindeki karar tarihi (06.10.2015) metindeki hüküm tarihiyle (01.10.2015) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 TBK. nun 316. maddesi uyarınca; kiracı, kiralananı sözleşmeye uygun olarak özenle kullanmak ve kiralananın bulunduğu taşınmazda oturan kişiler ile komşulara gerekli saygıyı göstermekle yükümlüdür. Sözleşmenin kurulması için kira konusu malın teslimi şart değil ise de; sözleşmenin kurulmasıyla birlikte kiracının, kiralananı sözleşmeye uygun olarak özenle kullanmak borcu doğmuştur. Bu durumda kiracı kiralananı teslim alarak özenle kullanma borcunu yerine getirmekle yükümlüdür.
 

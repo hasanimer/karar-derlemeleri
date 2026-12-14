@@ -180,8 +180,6 @@ uğraşmakta olan davacının kaza tarihi itibariyle, bağlı olduğu sosyal gü
 
 ## Konya BAM 5. HD 2026/373 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199265500)
-
 Davacılar vekili dava dilekçesinde özetle; davalı ........'ın müvekkilleri ........ ve ........'in kızları, diğer müvekkillerinin kardeşi olan ........'ın ameliyatı sırasında komplikasyon yönetiminde tıbbi hata sonucu ölümüne sebebiyet verdiğini, olay neticesinde Konya .... Asliye Ceza Mahkemesinin ...
 
 …
@@ -215,8 +213,6 @@ Dosya içerisindeki bilgi ve belgelere, ilk derece mahkemesinin kararının gere
 Antalya 4. Asliye Ticaret Mahkemesi'nin ... Esas - ... Karar sayılı, 27/12/2022 tarihli kararının 6100 Sayılı HMK'nun 353/1 fıkra (a-6) bendi gereğince ESASI İNCELENMEDEN KALDIRILMASINA …
 
 ## Denizli BAM 4. HD 2026/166 K.
-
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200653800)
 
 Davacı vekili dava dilekçesinde özetle; kaza tarihi itibariyle davalı sigorta şirketi nezdinde ... numaralı zorunlu trafik sigorta poliçesi ile sigortalı olan ...plaka sayılı aracın kural ihlal ettiğini, tam ve asli kusurlu bulunduğunu, müvekkilinin hiçbir kusurunun bulunmadığını, kaza nedeniyle ... Cumhuriyet Başsavcılığınca ...soruşturma numarasıyla soruşturma başlatıldığını, kaza neticesinde ambulans ile Pamukkale Üniversitesi Hastanesine kaldırıldığını, basit tıbbi müdahale ile giderilemeyecek derecede yaralandığını ileri sürerek, davalı sigorta şirketi tarafından ödenmesi gereken hastane masraflarının, geçici iş göremezlik tazminatı ile sürekli iş göremezlik tazminatının tahsilini, davanın kabulünü, yargılama giderleri ve vekalet ücretinin karşı tarafa yükletilmesini talep ve dava etmiştir.
 

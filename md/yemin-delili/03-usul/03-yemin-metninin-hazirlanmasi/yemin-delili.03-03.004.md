@@ -22,7 +22,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2015/9096 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/144028800)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/144028800) ⚠ Bedesten künyesindeki karar tarihi (20.05.2015) metindeki hüküm tarihiyle (21.05.2015) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalı vekili, borcun, elden verilen paraya ilişkin olduğunu beyanla davanın reddini talep etmiştir .
 
@@ -214,7 +214,7 @@ Temyiz olunan kararın, yukarıda yazılı sebepten dolayı BOZULMASINA …
 
 ## Yargıtay 13. HD 2012/29399 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/668440300)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/668440300) ⚠ Bedesten künyesindeki karar tarihi (20.12.2012) metindeki hüküm tarihiyle (24.12.2012) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı, kardeşi olan davalının Türkiye ... Bankası'ndan çektiği kredinin ödemesini aksatması sebebi ile kredi taksitlerini ödediğini, ancak davalının davacıya ödeme yapmadığını bu nedenle 16.921,59 TL.'nin ödeme tarihlerinden itibaren yasal faiziyle birlikte tahsilini istemiştir.
 

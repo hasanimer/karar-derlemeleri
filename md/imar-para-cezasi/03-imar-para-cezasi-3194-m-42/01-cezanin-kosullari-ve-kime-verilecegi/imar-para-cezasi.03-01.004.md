@@ -170,7 +170,7 @@ Bu durumda, Danıştay Ondördüncü Dairesinin 03/04/2018 tarih ve E:2015/8987,
 
 ## Danıştay 6. D. 2019/14936 E., 2021/3010 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/669483700)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/669483700) ⚠ Bedesten künyesindeki karar tarihi (03.03.2021) metindeki hüküm tarihiyle (26.05.2021) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 İstanbul İli, … İlçesi, … Mahallesi, … Caddesi, … pafta, … parsel sayılı taşınmazda inşa edilmekte olan … Üniversitesi kampüs inşaatında, "fenni mesul" olarak görev yapan davacıya, ruhsat ve eklerine aykırı olarak yapı yapıldığından bahisle, 3194 sayılı İmar Kanununun 32. maddesi uyarınca yıkımına, aynı Kanunun 42. maddesi uyarınca 260.398,72-TL para cezası verilmesine ilişkin … günlü, … sayılı Tuzla Belediye Encümeni Kararı ve dayanağı … günlü, … sayılı yapı tatil tutanağının iptali istenilmiştir.
 

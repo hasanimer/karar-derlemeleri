@@ -22,7 +22,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 21. HD 2009/3482 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/861561500)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/861561500) ⚠ Bedesten künyesindeki karar tarihi (10.03.2009) metindeki hüküm tarihiyle (15.04.2008) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı, iş kazası sonucu maluliyetinden doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.
 

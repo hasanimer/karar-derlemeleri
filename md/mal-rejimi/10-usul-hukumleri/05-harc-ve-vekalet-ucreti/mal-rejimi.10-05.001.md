@@ -21,7 +21,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2014/991 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/255338200)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/255338200) ⚠ Bedesten künyesindeki karar tarihi (03.12.2014) metindeki hüküm tarihiyle (26.11.2014) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı ...'nin yukarıda açıklanan davasının boşanma dava dosyasından 04.05.2006 tarihinde tefrik edilerek temyiz konusu edilen bu dosyaya kaydedilmesinden sonra davacı ... vekili, 08.05.2008 hakim havale tarihli dilekçesiyle; 100 ada 4, 161 ada 1 ve 35 ada 1 parsellerin ve dava konusu ettikleri traktör ile sürgü, kaz ayağı, pulluk, çapa ve gübre makinesi, römork, set dolabı, sürgü vs. aksesuarlarının yarısının vekil edeni adına tescilini veya yarı bedellerinin vekil ededine verilmesini istemiş ve bilirkişi raporlarından sonra da 28.04.2010 tarihli makbuzla 450,85 TL tamamlama harcı yatırarak, davanın kabul edilmesini talep etmiştir.
 

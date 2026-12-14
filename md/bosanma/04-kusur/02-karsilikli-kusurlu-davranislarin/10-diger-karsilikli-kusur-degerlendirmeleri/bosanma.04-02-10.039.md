@@ -223,7 +223,7 @@ Mahkemece, taraflar eşit kusurlu kabul edilerek boşanmalarına karar verilmiş
 
 ## Yargıtay 2. HD 2018/13325 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/469489700)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/469489700) ⚠ Bedesten künyesindeki karar tarihi (22.11.2018) metindeki hüküm tarihiyle (21.11.2018) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Yukarıda 2. bentte de açıklandığı üzere boşanmaya sebep olan olaylarda davalı erkek tam kusurludur. Gerçekleşen kusurlu davranışlar aynı zamanda kadının kişilik haklarına saldırı teşkil eder niteliktedir. Davacı kadın yararına TMK m. 174/1-2 koşulları oluşmuştur. O halde davacı kadın lehine tarafların sosyal ve ekonomik durumları, kusurun ağırlığı ve hakkaniyet ilkesi dikkate alınarak uygun miktarda maddi ve manevi tazminat takdir edilmesi gerekirken yanılgılı kusur belirlemesine bağlı olarak kadının maddi ve manevi tazminat isteklerinin reddi doğru görülmemiş, bozmayı gerektirmiştir.
 

@@ -182,7 +182,7 @@ Açıklanan bu somut ve hukuki olgular karşısında hükmün bozulmasına karar
 
 ## Yargıtay 8. HD 2011/2071 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17097100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17097100) ⚠ Bedesten künyesindeki karar tarihi (14.04.2011) metindeki hüküm tarihiyle (11.04.2011) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili dava dilekçesinde; vekil edeninin Pınarhisar Asliye Hukuk Mahkemesi'nin 2005/22 E., 2005/38 K. sayılı ilamıyla boşandığını, evlenirken yanında götürdüğü çeyiz ve şahsi eşyalarının davalı eşin konutunda kaldığını, boşanmalarından bugüne kadar davalı tarafından eşyaların geri verilmediğini, hatta eşyalar ortak konuttan alınarak agabeyiyle annesinin evine götürdüğünü açıklayarak çeyiz ve şahsi eşyası olarak birlikte götürdüğü toplam 67 adet eşya ile dava dilekçesi ekinde sunulan ve vekil edeni tarafından 1/2 oranında katkısı bulunan 14 adet mobilya eşyasının aynen iadesine, aynen iadesi mümkün olmadığı takdirde dava tarihi itibariyle bedellerin tutarının yasal faiziyle birlikte davalıdan tahsiline karar verilmesini istemiştir.
 

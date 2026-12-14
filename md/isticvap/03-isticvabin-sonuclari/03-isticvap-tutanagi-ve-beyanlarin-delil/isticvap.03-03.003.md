@@ -220,7 +220,7 @@ Temyiz olunan kararın, yukarıda yazılı sebepten dolayı BOZULMASINA …
 
 ## Yargıtay 3. HD 2015/17255 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/143954000)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/143954000) ⚠ Bedesten künyesindeki karar tarihi (03.11.2015) metindeki hüküm tarihiyle (04.11.2015) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili dilekçesi ile; taraflar arasında Sincan 4.Aile Mahkemesinin 2012/335 Esas sayılı dava dosyası üzerinden boşanma davalarının devam ettiğini, düğün sırasında davacıya takılan ziynet eşyaları ile davacının kişisel birikimi ile alınan ziynetlerin davalı tarafından alınıp iade edilmediğini iddia ederek, 15.000 TL takı bedelinin yasal faizi ile davalıdan tahsilini talep ve dava edilmiştir.
 

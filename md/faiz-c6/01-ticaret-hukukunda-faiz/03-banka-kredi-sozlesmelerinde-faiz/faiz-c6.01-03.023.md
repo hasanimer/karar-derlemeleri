@@ -160,7 +160,7 @@ Davalılar vekilinin istinaf başvurusunun 6100 sayılı HMK'nun 353/1-b1 maddes
 
 ## İstanbul BAM 12. HD 2018/583 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/408039200)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/408039200) ⚠ Bedesten künyesindeki karar tarihi (17.05.2018) metindeki hüküm tarihiyle (18.05.2018) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 İcra ve İflas Kanunu'nun 67/2. maddesi çerçevesinde alacaklı yararına icra inkar tazminatına hükmedilebilmesi için, usulüne uygun şekilde yapılmış likit bir alacağa ilişkin icra takibinin bulunması, borçlunun süresi içerisinde itiraz etmesi ve itirazının haksız bulunması yeterlidir.Borçlu itirazının kötü niyetle yapılmış olması aranmaz. Dava konusu takibe konu alacak kredi sözleşmesine dayalı olup, alacak likit olması nedeni ile icra inkar tazminatına hükmedilemeyeceği yönünde ki istinaf sebebi de yerinde olmayıp ,temerrüt faizinin sözleşmenin 11.M(b) maddeside kararlaştırıldığı üzere ,temerrüt tarihinde ki bankaca uygulanan en yüksek oranda ki kredi faizine %50 ilave ile hesaplanacağının kararlaştırıldığı,en yüksek faiz oranının %24,24 olduğu %50 ilave ile %36,36 talep edildiği ,belirlenen bu oranın fahiş de olmadığı bilirkişi incelemesi ile tesbit edildiğine göre davanın kısmen kabulune ilişkin hükme yönelik istinaf sebebleri yerinde olmadığından davalılar vekilinin istinaf başvurusunun esastan reddine karar verilmiştir.
 

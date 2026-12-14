@@ -254,7 +254,7 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusun
 
 ## İstanbul BAM 14. HD 2018/855 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/433111300)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/433111300) ⚠ Bedesten künyesindeki karar tarihi (20.09.2018) metindeki hüküm tarihiyle (25.09.2018) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalı ... ve Dış Tic. Ltd.
 

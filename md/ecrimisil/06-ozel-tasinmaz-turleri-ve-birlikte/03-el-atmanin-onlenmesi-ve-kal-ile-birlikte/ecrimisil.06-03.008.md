@@ -88,7 +88,7 @@ Değinilen ilke ve yasa hükümleri gözardı edilerek mahkemece kısa kararda i
 
 ## Yargıtay 17. HD 2011/8881 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/791346200)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/791346200) ⚠ Bedesten künyesindeki karar tarihi (06.10.2011) metindeki hüküm tarihiyle (07.10.2011) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Dava el atmanın önlenmesi, kal ve ecrimisil istemine ilişkindir.
 
@@ -121,7 +121,7 @@ Hal böyle olunca, taraflar arasındaki çekişmenin halen geçerliliğini koruy
 
 ## Yargıtay 1. HD 2011/6481 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/79319800)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/79319800) ⚠ Bedesten künyesindeki karar tarihi (31.05.2011) metindeki hüküm tarihiyle (30.05.2011) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Dava; bağımsız bölüme elatmanın önlenmesi ve ecrimisil isteğine ilişkindir.
 

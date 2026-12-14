@@ -157,7 +157,7 @@ Kilise tarafından daha sonra 1.1.1992 ve 1.1.2002 başlangıç tarihli sözleş
 
 ## İstanbul BAM 9. HD 2026/366 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193844300)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193844300) ⚠ Bedesten künyesindeki karar tarihi (13.02.2026) metindeki hüküm tarihiyle (07.01.2026) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Gerek öğretide, gerekse uygulamada kiracının işleten sıfatının belirlenmesinde, kira sözleşmesinin uzun süreli olması, araç üzerinde fiili hâkimiyet ve ekonomik yararlanma unsurlarının birlikte bulunması gerektiğinden mahkemece; kaza tarihinde taraflar arasında uzun süreli ve üçüncü kişileri bağlayacak güçte bir kira sözleşmesinin bulunup bulunmadığının belirlenmesi amacıyla aracın fiilen teslim edilip edilmediği, ekonomik yararlanmanın kime ait olduğu, kira sözleşmesi ve kira bedelinin maliye ve vergi dairelerine bildirilip bildirilmediği, işleten ve kiracının ticari defter ve kayıtları üzerinde konusunda uzman bir bilirkişi marifetiyle inceleme yaptırılmak suretiyle, kira sözleşmesinin fatura, ruhsat ve cari hesap hareketleri gibi yan delillerle desteklenip desteklenmediği değerlendirilerek sonuca ulaşılmalıdır.Dosya kapsamından, 27/04/2010 tarihinde davalı sürücü ...'nın, yönetimindeki ... plakalı aracı ile seyri esnasında tek taraflı olarak meydana gelen trafik kazasında araçta yolcu olarak bulunan davacılar ... ve ...'nun yaralandıkları, bu yaranmaları nedeniyle maddi tazminat talep ettikleri anlaşılmıştır. Somut uyuşmazlıkta
 

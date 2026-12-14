@@ -28,7 +28,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2019/3683 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/515848200)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/515848200) ⚠ Bedesten künyesindeki karar tarihi (24.04.2019) metindeki hüküm tarihiyle (29.04.2019) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Aynı yasanın 305. maddesine göre; kiralananın önemli ayıplarla teslimi halinde kiracı, borçlunun temerrüdüne veya kiraya verenin kiralananın sonradan ayıplı hale gelmesinden doğan sorumluluğuna başvurabilir. Kiralanan sonradan ayıplı duruma gelirse kiracı, kiraya verenden ayıpların giderilmesini veya kira bedelinden ayıpla orantılı bir indirim yapılmasını ya da zararının giderilmesini isteyebilir. Önemli ayıp durumunda kiracının sözleşmeyi fesih hakkı saklıdır. Yine aynı yasanın 307. maddesine göre ise; kiracı, kiralananın kullanımını etkileyen ayıpların varlığı halinde, bu ayıpların giderilmesine kadar geçen süre için, kira bedelinden ayıba orantılı indirim isteyebilir.
 
@@ -148,7 +148,7 @@ Sözleşmeye bağlılık ilkesi uyarınca taraflar akdettikleri sözleşmedeki h
 
 ## Yargıtay 3. HD 2018/7141 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/430171600)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/430171600) ⚠ Bedesten künyesindeki karar tarihi (26.06.2018) metindeki hüküm tarihiyle (05.06.2018) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 6098 Sayılı Türk Borçlar Kanunu'nun 301. maddesi (mülga 818 Sayılı Borçlar Kanunu'nun 249/1 maddesi) hükmü gereği kiraya veren kiralananı kararlaştırılan tarihte, sözleşmede amaçlanan kullanıma elverişli bir durumda teslim etmek ve sözleşme süresince bu durumda bulundurmakla yükümlüdür. Kira, sürekli bir akit olduğundan hem sözleşmenin kurulmasından önce var olan, hem de akdin devamı süresince kiracının bir kusuru olmaksızın ortaya çıkan ayıplar kiralayanın tekeffülü altındadır. Bu yükümlülüğe aykırı davranıldığı takdirde kiracının bu nedenle oluşan zararının tazmini sorumluluğu gündeme gelir. Teslim borcunu gereği şekilde yerine getirmeyen ya da kiralananı tahsis amacına uygun surette arz etmeyen kiraya verene karşı borçlunun temerrütü hükümleri uygulanabileceği gibi, bundan dolayı doğan bir zarar varsa bunun da tazmini yoluna gidilebilir.
 

@@ -222,7 +222,7 @@ SONUÇ: Birinci bentte açıklanan nedenlerle davalı tarafın diğer temyiz iti
 
 ## Yargıtay 13. HD 2007/4783 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/838736900)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/838736900) ⚠ Bedesten künyesindeki karar tarihi (06.04.2007) metindeki hüküm tarihiyle (05.04.2007) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı, davalı bankadan alınan kredi ile diğer davalıların ithalatçısı, üreticisi ve satıcısı olduğu Megan marka araç satın aldığını, ancak araçta meydana gelen arızalar nedeniyle bir yıl içinde 12 kez yetkili servise gidildiğini, araçtan faydalanılamamanın süreklilik kazandığını ileri sürerek, ödenen toplam 45.326.531.734 Liranın tahsilini istemiştir.
 

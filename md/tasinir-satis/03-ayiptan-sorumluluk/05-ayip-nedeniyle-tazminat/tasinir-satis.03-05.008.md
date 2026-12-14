@@ -145,7 +145,7 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davacı vekilinin is
 
 ## İstanbul BAM 14. HD 2021/1437 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/717661500)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/717661500) ⚠ Bedesten künyesindeki karar tarihi (25.11.2021) metindeki hüküm tarihiyle (29.11.2021) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Tarafların iddia ve savunmalarının değerlendirilmesi yönünden uyuşmazılk konusu hakkında dosya üzerinden bilirkişi incelemesi yaptırılmasına karar verilmiş, teknik bilirkişi 02/06/2017 tarihli raporunda; ... plaka sayılı aracın 24/08/2015-12/10/2015 tarihleri arasında 47 gün serviste kaldığı, garanti kapsamındaki arıza için düzenlenen 46.022,07TL bedelli tamir faturasının diğer davalı üretici ...
 

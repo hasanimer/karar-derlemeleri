@@ -53,7 +53,7 @@ açıldıktan sonra senedin doldurularak takibe konulması olduğunu, şu anda d
 
 ## İzmir BAM 1. HD 2024/246 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1002219200)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1002219200) ⚠ Bedesten künyesindeki karar tarihi (27.02.2024) metindeki hüküm tarihiyle (28.02.2024) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Dava, muris muvazaası hukuksal nedenine dayalı şirket hissesinin devrine ilişkin işlemin iptali ile pay oranında tescil istemine ilişkindir.
 

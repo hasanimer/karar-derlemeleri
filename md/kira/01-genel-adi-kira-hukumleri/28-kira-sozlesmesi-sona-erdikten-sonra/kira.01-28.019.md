@@ -237,7 +237,7 @@ Kabule göre de, dava konusu taşınmaz üzerinde usulüne uygun keşif yapılar
 
 ## İzmir BAM 1. HD 2024/2177 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1102681100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1102681100) ⚠ Bedesten künyesindeki karar tarihi (27.12.2024) metindeki hüküm tarihiyle (30.12.2024) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Gerek öğretide ve gerekse yargısal uygulamalarda ifade edildiği üzere ecrimisil, diğer bir deyişle haksız işgal tazminatı, zilyet olmayan malikin, malik olmayan kötüniyetli zilyetten isteyebileceği bir tazminat olup, 08.03.1950 tarih 22/4 sayılı İçtihadı Birleştirme Kararında; fuzuli işgalin tarafların karşılıklı birbirine uygun iradeleri ile kurduğu kira sözleşmesine benzetilemeyeceği, niteliği itibarı ile haksız bir eylem sayılması gerektiği, haksız işgal nedeniyle oluşan zararın tazmin edilmesi gerekeceği vurgulanmıştır.
 

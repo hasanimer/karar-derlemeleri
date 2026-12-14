@@ -128,7 +128,7 @@ Mahkemece taraflar eşit kusurlu kabul edilerek boşanmaya karar verilmiştir. Y
 
 ## Yargıtay 2. HD 2012/30797 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/83057400)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/83057400) ⚠ Bedesten künyesindeki karar tarihi (19.12.2012) metindeki hüküm tarihiyle (18.12.2012) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Mahkemece evlilik birliğinin temelinden sarsılmasını gerektiren olaylarda davalının daha ağır kusurlu olduğu kabul edilmiş ise de; yapılan araştırma ve toplanan delillerden, davacı-davalı kocanın ortak konutu haklı kabul edilemeyecek nedenlerle eşyaları da alarak boşalttığı ve eşine hakaret içeren sözler söylediği; buna karşılık davalı-davacı kadının da kocası ve kocasının ilk eşinden olma kızına ağır sözlerle hakaret ettiği anlaşılmaktadır. Gerçekleşen bu olaylara göre; evlilik birliğinin temelinden sarsılmasını gerektiren olaylarda kadın daha ağır kusurlu olmayıp; tarafların eşit kusurlu olduklarının kabulü gerekir. Durum böyleyken; mahkemece kadının daha ağır kusurlu kabul edilmesi doğru olmadığı gibi; eşit kusurluluk durumu yoksulluk nafakası talebine engel olmayacağı (TMK.m.175) ve kadının elde ettiği gelire göre zaman zaman çalışmış olmasının onu yoksulluktan kurtarmayacağı halde; yoksulluk nafakası talebinin reddine karar verilmesi de isabetsiz olmuştur.
 

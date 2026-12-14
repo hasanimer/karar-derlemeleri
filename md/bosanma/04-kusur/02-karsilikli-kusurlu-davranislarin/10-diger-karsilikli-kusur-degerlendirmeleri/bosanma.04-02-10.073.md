@@ -78,7 +78,7 @@ Boşanmaya sebep olan olaylarda, davalı-karşı davacı kocanın yukarıda aç�
 
 ## Yargıtay 2. HD 2014/18931 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/88463300)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/88463300) ⚠ Bedesten künyesindeki karar tarihi (29.09.2014) metindeki hüküm tarihiyle (30.09.2014) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Mahkemece, taraflar eşit kusurlu kabul edilmek suretiyle boşanmaya karar verilmiş ise de; mahkemece taraflara atfedilen olaylar nazara alındığında boşanmaya neden olan olaylarda davacı-davalı kocanın ağır kusurlu olduğunun kabulü gerekir. Hal böyleyken, tarafların eşit kusurlu kabul edilmesi ve bu hatalı kusur tespitine bağlı olarak da kadının tazminat taleplerinin reddi doğru bulunmamıştır.
 

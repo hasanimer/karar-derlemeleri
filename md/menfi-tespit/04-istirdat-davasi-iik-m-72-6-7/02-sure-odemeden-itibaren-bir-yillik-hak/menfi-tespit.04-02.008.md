@@ -103,7 +103,7 @@ Mahkemece yazılı gerekçeyle, istirdat davasının hak düşürücü süre yö
 
 ## Samsun BAM 3. HD 2024/2321 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1113832300)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1113832300) ⚠ Bedesten künyesindeki karar tarihi (30.12.2024) metindeki hüküm tarihiyle (31.12.2024) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalı vekilinin cevap dilekçesinde özetle; müvekkili banka ile dava dışı asıl borçlu... arasında Kredi Genel Sözleşmesi imzalandığını, davacı müşterek borçlu ve müteselsil kefil ....'nun kefaletiyle dava dışı asıl borçlu ....'e krediler kullandırıldığını, ilgili kredilerin borçları ödenmediğinden kredi hesaplarının kat edilerek ödenmeyen bu borçlar ile ilgili olarak asıl borçlu ve kefiller hakkında icra takibinin başlatıldığını, tebliğe çıkarılan ödeme emrine itiraz olmadığından takibin kesinleştiğini, gerek 27/03/2013 gerekse de 16/12/2013 tarihli sözleşme altındaki imzaların da davacıya ait olduğunu, takip tarihi itibari ile olan borcun ve iadesi gereken bir miktar olup olmadığının bilirkişi incelemesi ile ortaya çıkacağını, yapılacak incelemede hesaplamanın TBK 100. maddesi dikkate alınarak yapılması gerektiğini belirterek davanın reddine karar verilmesini talep ettiği anlaşılmıştır.
 
@@ -145,7 +145,7 @@ Asıl ve birleşin davalı ... Yönetim A.Ş. vekili davanın zamanaşımı nede
 
 ## Samsun BAM 3. HD 2024/1794 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1078237100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1078237100) ⚠ Bedesten künyesindeki karar tarihi (25.10.2024) metindeki hüküm tarihiyle (26.10.2024) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalı vekili mahkememize sunduğu cevap dilekçesinde özetle; istirdat taleplerinin yasada öngörülen 1 yıllık hak düşürücü süre dolduğundan reddinin gerektiğini, mahkmenin aksi kanaatte olması halinde iki ayrı talebi içerir davanın ayrılmasını talep ettiklerini,....
 

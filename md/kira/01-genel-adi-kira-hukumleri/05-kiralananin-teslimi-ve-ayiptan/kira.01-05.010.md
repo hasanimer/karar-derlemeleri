@@ -123,7 +123,7 @@ Bilirkişi raporunda dosyada bulunan fotoğraflardan makinelerde arızalı ve ha
 
 ## Yargıtay 11. HD 2011/14618 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1032757500)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1032757500) ⚠ Bedesten künyesindeki karar tarihi (27.10.2011) metindeki hüküm tarihiyle (28.10.2011) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Bu durum karşısında mahkemece, davalı devralan şirketin dava konusu otelin tahliyesi dolayısıyla bir zarara uğrayıp uğramadığının, uğramışsa miktarının ne olduğunun incelenmesi, yine bu konuda görülmekte olan İstanbul 3. Asliye Ticaret Mahkemesi’nin 2004/867 E. sayılı dava dosyası da getirtilerek, anılan davanın sonucunun beklenmesinin veya işbu davanın anılan dava ile birleştirilmesinin gerekip gerekmediğinin değerlendirilmesi ve sonucuna göre bir karar verilmesi gerekirken, yazılı şekilde hüküm kurulması doğru olmadığından, kararın bu nedenle bozulması gerekmektedir. Ancak Dairemiz bozma ilamında anılan şirketin tek malvarlığı olduğu savunulan otelin tahliyesi devir tarihinden önce gerçekleşmediğinden, bu olaydan kaynaklanan zararın da teminat kapsamında olduğunun kabul edilemeyeceğinin ve dava konusu senedin paraya çevrilmesini gerektirir teminat altına alınmış somut bir zararın varlığının ispat edilemediği gözetilerek davanın kabulüne karar verilmesi gerektiğinin belirtilmesi de doğru olmadığından, Dairemizin 08.02.2011 tarih ve 2009/7298 E.-2011/1323 K. sayılı kararının kaldırılarak, mahkeme kararının yukarda açıklanan gerekçelerle bozulması gerekmiştir.
 

@@ -282,7 +282,7 @@ HUMK.'nun 428.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 17. HD 2011/8881 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/791346200)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/791346200) ⚠ Bedesten künyesindeki karar tarihi (06.10.2011) metindeki hüküm tarihiyle (07.10.2011) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Dava el atmanın önlenmesi, kal ve ecrimisil istemine ilişkindir.
 
@@ -347,7 +347,7 @@ Hükmüne uyulan bozma kararında, gösterildiği şekilde işlem yapılarak kar
 
 ## Yargıtay 1. HD 2011/6481 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/79319800)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/79319800) ⚠ Bedesten künyesindeki karar tarihi (31.05.2011) metindeki hüküm tarihiyle (30.05.2011) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı, 112 ada, 5 parselde yer alan 42 nolu bağımsız bölümün haklı ve geçerli bir neden olmaksızın davalı tarafından kullanılmak suretiyle işgal edildiğini, boş teslimi için noter aracılığıyla ihtarname keşide edildiği halde sonuç alınamadığını ileri sürerek elatmanın önlenmesine ve ecrimisile karar verilmesini istemiştir.
 

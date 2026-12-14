@@ -393,7 +393,7 @@ SONUÇ : Yukarıda açıklanan nedenlerle davalı ... vekilinin temyiz itirazlar
 
 ## Yargıtay 17. HD 2010/4686 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/792391000)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/792391000) ⚠ Bedesten künyesindeki karar tarihi (24.05.2010) metindeki hüküm tarihiyle (25.05.2010) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili, davalı ... aleyhine icra takibi yaptıklarını, borcu karşılayacak malı bulunmadığını ileri sürerek borçlunun dava konusu taşınmazları kendi parası ile davalılar ..., ..., ..., ..., ..., ... ve ...'a satın aldırmasına ve bu davalılardan ...'ın aldığı taşınmazı ...'ya, davalı ...'ın ise aldığı taşınmazı ...'a satışına ilişkin tasarrufların iptaline karar verilmesini talep ve dava etmiştir.
 

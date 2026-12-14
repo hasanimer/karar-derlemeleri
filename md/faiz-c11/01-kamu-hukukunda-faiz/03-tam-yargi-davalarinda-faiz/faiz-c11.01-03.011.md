@@ -237,7 +237,7 @@ Dosyanın incelenmesinden, Diyarbakır İl Jandarma Komutanlığı Hizmet ve Muh
 
 ## Danıştay 10. D. 2020/1551 E., 2021/3465 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/788822700)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/788822700) ⚠ Bedesten künyesindeki karar tarihi (21.06.2021) metindeki hüküm tarihiyle (17.06.2021) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 DÜŞÜNCESİ : İdare Mahkemesi kararının manevi tazminata ilişkin kısmının onanmasına, maddi tazminata ve faize ilişkin kısmının bozulmasına karar verilmesi gerektiği düşünülmektedir.
 

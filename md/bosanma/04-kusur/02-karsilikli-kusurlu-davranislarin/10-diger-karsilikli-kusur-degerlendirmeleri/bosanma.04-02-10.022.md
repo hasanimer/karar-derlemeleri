@@ -225,7 +225,7 @@ Yukarıda 2. bentde açıklandığı üzere; boşanmaya sebebiyet veren vakıala
 
 ## Yargıtay 2. HD 2022/810 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/735504200)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/735504200) ⚠ Bedesten künyesindeki karar tarihi (17.01.2022) metindeki hüküm tarihiyle (31.01.2022) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Boşanma yüzünden yoksulluğa düşecek taraf, kusuru daha ağır olmamak koşuluyla geçimi için diğer taraftan mali gücü oranında süresiz olarak nafaka isteyebilir. Nafaka yükümlüsünün kusuru aranmaz (TMK.m.175). Toplanan delillerle, boşanmaya sebep olan olaylarda davacı kadının kusursuz olduğu, her hangi bir geliri ve malvarlığının bulunmadığı, boşanma yüzünden yoksulluğa düşeceği gerçekleşmiştir. O halde, davacı kadın yararına geçimi için uygun miktarda yoksulluk nafakası takdiri gerekirken isteğin reddi doğru görülmemiştir.
 

@@ -54,7 +54,7 @@ Tarafların tespit edilen ekonomik ve sosyal durumlarına, boşanmaya yol açan 
 
 ## Yargıtay 2. HD 2025/12083 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205448400)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205448400) ⚠ Bedesten künyesindeki karar tarihi (29.12.2025) metindeki hüküm tarihiyle (30.12.2025) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Yukarıdaki paragrafta belirtildiği üzere boşanmaya sebebiyet veren olaylarda taraflar eşit kusurlu olup eşit kusurlu eş yararına tazminata hükmedilemez (4721 sayılı Türk Medeni Kanunu md.174/1-2 ). Kadın yararına maddî ve manevî tazminata hükmedilme koşulları oluşmamıştır. Hal böyle iken Mahkemece isteğin reddi gerekirken hatalı kusur belirlemesi sonucu olarak kadın yararına maddî ve manevî tazminata hükmedilmesi doğru görülmemiş, bozmayı gerektirmiştir.
 

@@ -35,7 +35,7 @@ Somut olayda; boşanmaya sebebiyet veren olaylarda davalı erkek tam kusurlu bul
 
 ## Yargıtay 2. HD 2019/7166 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/530632200)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/530632200) ⚠ Bedesten künyesindeki karar tarihi (17.06.2019) metindeki hüküm tarihiyle (11.06.2019) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Somut olayda; boşanmaya sebebiyet veren olaylarda davacı-karşı davalı erkek tam kusurlu bulunmuş, buna ilişkin gerekçeye dayalı olarak da boşanmaya ve fer'ilerine karar verilmiştir. Hüküm davacı-karşı davalı erkek tarafından açıkça kusur belirlemesi, nafaka ve tazminatlara ilişkin istinaf edildiğinden ilk derece mahkemesince tespit edilen kusur durumunun yazılı olduğu gerekçe bölümü aleyhine olağan kanun yoluna başvurulmuş olması nedeniyle şekli anlamda kesinleşmediği ve HMK m. 303/1 maddesi gereği şekli anlamda kesinleşmeyen bir hükmün maddi anlamda da kesin hüküm oluşturmadığı dikkate alınmaksızın kesin hükmün varlığına davalı olarak bölge adliye mahkemesince; davacı-karşı davalı erkeğin kusur belirlemesine ilişkin itirazının esası incelenmeksizin reddine karar verilmesi doğru olmamıştır. O halde; bölge adliye mahkemesince yapılacak iş; ilk derece mahkemesinin kusur belirlemesine ilişkin tüm deliller değerlendirilerek tarafların kusur durumunun belirlenmesi ve bu belirlemeye bağlı olarak boşanmanın fer'i niteliğinde bulunan nafakalar ve tazminatlar yönünden karar vermekten ibarettir.
 Bu husus gözetilmeden, yazılı şekilde karar verilmesi usul ve yasaya aykırı olup, bozmayı gerektirmiştir.

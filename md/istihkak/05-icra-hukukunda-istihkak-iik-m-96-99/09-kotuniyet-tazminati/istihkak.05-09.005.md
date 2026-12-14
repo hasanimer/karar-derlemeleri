@@ -198,7 +198,7 @@ Alacaklının kötü niyeti üçüncü kişi tarafından kanıtlanamamıştır.
 
 ## Yargıtay 21. HD 2009/2175 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/83388900)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/83388900) ⚠ Bedesten künyesindeki karar tarihi (17.02.2009) metindeki hüküm tarihiyle (12.02.2009) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı 3.kişi borçlu hakkında Nevşehir 2.İcra müdürlüğünün 2005/2052 sayılı takip dosyası ile icra takibine geçtiğini borçluya ait ev eşyalarının haczedilerek 19.10.2005 tarihinde gerçekleşen ihale sonucu alacağa mahsuben kendisi tarafından satın alındığını ve aynı ev eşyalarının 31.10.2005 tarihinde noterde düzenlenen sözleşme ile borçlunun eşi G.T.’a 5 yıl süreyle kiralandığını 04.09.2006 tarihinde yapılan haczin kaldırılmasını istemiştir. Mahkemece davanın kabulune karar verilmiş isede dosya içeriğine uygun düşmeyen gerekçelerle varılan sonuç doğru değildir.
 

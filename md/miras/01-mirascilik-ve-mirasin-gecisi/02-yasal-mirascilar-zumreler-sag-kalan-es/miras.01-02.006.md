@@ -70,7 +70,7 @@ Dosya kapsamından, davanın, yasal mirasçı hasım gösterilerek açılmış o
 
 ## Yargıtay 14. HD 2016/5023 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/228051200)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/228051200) ⚠ Bedesten künyesindeki karar tarihi (25.04.2016) metindeki hüküm tarihiyle (18.04.2016) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Dava, mirasçılık belgesi verilmesi istemine ilişkindir.
 
@@ -290,7 +290,7 @@ Hemen belirtmek gerekir ki, mirasçılık kanundan doğuyorsa bu “yasal miras�
 
 ## Yargıtay 14. HD 2015/6494 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/137265200)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/137265200) ⚠ Bedesten künyesindeki karar tarihi (11.06.2015) metindeki hüküm tarihiyle (25.06.2015) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Dava, daha önce düzenlenen mirasçılık belgesinin iptali ile yeniden mirasçılık belgesi verilmesi istemine ilişkindir.
 

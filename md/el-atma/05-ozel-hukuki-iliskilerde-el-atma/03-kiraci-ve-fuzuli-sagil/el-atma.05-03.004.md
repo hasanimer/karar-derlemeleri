@@ -162,7 +162,7 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan hükmün BOZULMASINA …
 
 ## Yargıtay 1. HD 2012/4800 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/923208700)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/923208700) ⚠ Bedesten künyesindeki karar tarihi (26.04.2012) metindeki hüküm tarihiyle (10.05.2012) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Mahkeme kararındaki nitelendirmeye göre davacı, tarafından çekişmeli taşınmazın vekil aracılığı ile vekalet görevi kötüye kullanılarak diğer davalıya kiraya verildiği, kira sözleşmesinin Borçlar Kanunu 19.ve 20.maddeleri gereğince feshi gerektiği ileri sürülerek fuzuli işgal nedeniyle davalının taşınmazdan tahliyesi suretiyle elatmanın önlenmesi ve ecrimisil isteklerinde bulunulduğu, vekil eliyle gerçekleştirilen temliki tasarruflara yönelik olarak vekaletin hile ile alındığı ve kötüye kullanıldığı iddiası ile açılan tapu iptali ve tescil davaları (BK.386. vd.maddelerinden kaynaklanan davalar) sonucu verilen hüküm ve kararlar Dairemizin görev alanına girdiği, eldeki davada vekalet görevinin kötüye kullanılması suretiyle her hangi bir temlikte bulunulmadığı, diğer taraftan elatmanın önlenmesi isteği yönünden de uyuşmazlığın sözü edilen kira sözleşmesinin geçerli olup olmadığı noktasında toplandığı anlaşılmaktadır.
 

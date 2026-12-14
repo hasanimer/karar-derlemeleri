@@ -51,7 +51,7 @@ Dava açmadan önce sigorta şirketine başvuru yapılmasına dair adı geçen y
 
 ## Samsun BAM 3. HD 2024/2304 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1113757200)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1113757200) ⚠ Bedesten künyesindeki karar tarihi (27.12.2024) metindeki hüküm tarihiyle (30.12.2024) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalı .... vekilinin cevap dilekçesinde özetle; Davaya konu alacağın zamanaşımına uğradığını, başvuru şartının yerine getirilmediğini, kazaya karışan aracın müvekkili şirket nezdinde Zorunlu Mali Mesuliyet sigorta poliçesi ile sigortalı olduğunu, müvekkili şirketin poliçe sebebiyle sorumluluğunun sigortalı araç sürücüsünün kusur oranı ve poliçe limiti ile sınırlı olduğunu, müvekkilinin hiçbir geçici iş göremezlik tazminatı ile geçici-sürekli bakıcı gideri ve tedavi gideri talebinden poliçe gereği sorumlu olmadığını, sigortalı araç sürücüsünün kazanın meydana gelmesinde kusurunun bulunup bulunmadığı, var ise kusur oranının Adli Tıp Kurumu Trafik İhtisas Dairesince belirlenmesini talep ettiklerini, maluliyetin varlığı ve oranının belirlenmesi hususunun Adli Tıp Kurumu 3.
 

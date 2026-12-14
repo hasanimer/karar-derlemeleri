@@ -104,7 +104,7 @@ Somut olayda; dava, davacı alacaklı ... tarafından açılmıştır. Ancak dav
 
 ## Yargıtay 8. HD 2022/6218 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/812615100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/812615100) ⚠ Bedesten künyesindeki karar tarihi (28.06.2022) metindeki hüküm tarihiyle (08.06.2022) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Ne var ki; kök muris ... 1987 yılında öldüğüne göre terekesinin elbirliği mülkiyeti hükümlerine tabi olduğu, TMK'nin 701. ve 702. maddeleri gereğince elbirliği mülkiyetine tabi taşınmazlar üzerinde mirasçıların belirlenmiş payları olmayıp, her birinin payının taşınmazın tamamı üzerinde söz konusu olması nedeniyle, bir kısım mirasçıların terekeye göre 3. kişi konumundaki bir şahsa karşı miras payına yönelik dava açmalarının mümkün bulunmadığı; ayrıca, davacılardan ..., muris ... ’ın mirasçısı olmaması nedeniyle da aktif dava ehliyetinen bulunmadığı gözetilerek, Mahkemece, davanın reddine karar verilmesi gerekirken, yazılı şekilde hüküm tesisi isabetsiz ise de, açıklanan hususun düzeltilmesi yeniden yargılamayı gerektirmediğinden ve ret kararı sonucu itibariyle doğru olduğundan, hükmün gerekçesinin düzelterek onanmasına karar verilmiştir.
 

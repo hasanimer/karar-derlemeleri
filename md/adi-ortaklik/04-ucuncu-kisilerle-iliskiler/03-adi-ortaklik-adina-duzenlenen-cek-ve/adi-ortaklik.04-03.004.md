@@ -97,7 +97,7 @@ beyan ve talepte bulunmasına rağmen mahkemece bu talep değerlendirilmemiş,me
 
 ## İstanbul BAM 3. HD 2020/557 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/580960900)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/580960900) ⚠ Bedesten künyesindeki karar tarihi (10.06.2020) metindeki hüküm tarihiyle (09.06.2020) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacının teminatsız olarak tedbir kararı verilmesi gerektiğine ilişkin istinaf sebeplerinin incelenmesiyle ; ,dava , taraflar arasında düzenlenen 19.09.2012 tarihli inşaat ortaklık sözleşmesinin fiilen ve tek taraflı sonlandırıldığı iddiası ile sözleşmenin ifa edilememesi nedeni ile uğranılan zararın tazmini istemine ilişkindir. Dosyadaki bilgi ve belgelere göre, dava konusu edilen 19/09/2012 tarihli inşaat ortaklık sözleşmesinde; sözleşme konusu inşaat işinde tarafların 1/3 hisse ile eşit oranda ortak oldukları, inşaat işinin resmi işlemlerinin davalı ... San. ve Tic. Ltd. Şti üzerinden yürütüleceği, inşaatın bitiminde gerçek kişi ortakların hisseleri oranında davalı şirketçe tapu devirlerinin yapılacağı kararlaştırılmıştır.Davalı ... San. Ve Tic. Ltd. Şti. ile dava dışı ... arasında , mülkiyeti ... ait olan ..., ...
 Mah. ... ada, ... parsel no.lu taşınmaz ile ilgili olarak 13.12.2013 tarihli kat karşılığı inşaat sözleşmesi düzenlendiği anlaşılmıştır.Taraflar arasında imzalanan 19/09/2012 tarihli sözleşme içeriğine göre, tarafların, birlikte inşaat yapımı hususunda anlaşmalarıyla bir adi ortaklık ilişkisinin kurulduğu; sözleşmedeki düzenleme ile ortakların ortaklıktaki hisse oranları ile kar payı alacağının (inşaatın bitiminde gerçek kişi ortakların hisseleri oranında tapu devri yapılacağı şeklinde ) kararlaştırıldığı anlaşılmaktadır.

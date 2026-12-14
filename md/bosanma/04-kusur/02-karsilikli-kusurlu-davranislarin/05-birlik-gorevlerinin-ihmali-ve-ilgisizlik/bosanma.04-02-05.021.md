@@ -42,7 +42,7 @@ Bunun dışında davalının, davacı kadının kişilik haklarına saldırı sa
 
 ## Yargıtay 2. HD 2016/10624 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/243581600)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/243581600) ⚠ Bedesten künyesindeki karar tarihi (30.05.2016) metindeki hüküm tarihiyle (23.05.2016) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Mahkemece taraflar eşit kusurlu kabul edilerek her iki tarafın davasının kabulü ile boşanmalarına karar verilmiş davacı-davalı kadına kusur olarak birlik görevlerini yapmadığı ve eşi ile ilgilenmediği yüklenmiştir. Yapılan yargılama ve toplanan delillerden her iki tarafında çalıştığı davacı-davalı kadının mesleğinde ilerlemek adına üniversite sınavına girdiği ve bu süreçte eşiyle fazla ilgilenemediği kabul edilse bile bu durumun geçici olup, tanık beyanlarına göre kadının genel olarak ilgili olduğu bu hususun kadına kusur olarak yansıtılamayacağı, böylelikle davalı-davacı erkeğin boşanmaya sebebiyet veren olaylarda ağır kusurlu bulunduğu erkeğin bu kusurlu davranışlarının kadının kişilik haklarına saldırı oluşturduğu anlaşılmakla, tarafların eşit kusurlu kabulü ve bu yanılgılı kusur belirlemesine bağlı olarak kadının maddi ve manevi tazminat (TMK m. 174/1-2) taleplerinin reddi bozmayı gerektirmiştir.
 
@@ -102,7 +102,7 @@ Mahkemece boşanmaya neden olan olaylarda davalı-davacı kadın ağır kusurlu 
 
 ## Yargıtay 2. HD 2016/9289 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/205605800)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/205605800) ⚠ Bedesten künyesindeki karar tarihi (04.05.2016) metindeki hüküm tarihiyle (05.05.2016) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Mahkemece, taraflar eşit kusurlu kabul edilerek her iki tarafın davası kabul edilip, boşanma kararı verilmiş ise de; toplanan delillerden, davacı-karşı davalı kadının 12.12.2011 tarihinde açtığı boşanma davasından 27.12.2011 tarihinde feragat ettiği. 02.07.2013 tarihinde ise eldeki boşanma davasını açtığı, feragat nedeniyle reddedilip kesinleşen davadan sonra tarafların barışıp bir araya gelmedikleri anlaşılmaktadır. Davacı-karşı davalı kadın, önceki boşanma davasından feragat etmekle, o davadan önceki olayları affetmiş en azından hoşgörü ile karşılamıştır. O davadan sonra davalı-karşı davacı erkekten kaynaklanan boşanmayı gerektirir somut bir olayın varlığı da kanıtlanmamıştır. O halde, evlilik birliğinin sarsılmasına neden olan olaylarda birlik görevlerini yerine getirmeyen davacı-karşı davalı kadın tam kusurludur. Gerçekleşen bu durum gözetilmeden tarafların eşit kusurlu kabul edilmesi ve bu yanılgılı kusur belirlemesine bağlı olarak davalı-karşı davacı erkeğin maddi tazminat (TMK m. 174/1) talebinin reddedilmesi doğru olmayıp, bozmayı gerektirmiştir.
 

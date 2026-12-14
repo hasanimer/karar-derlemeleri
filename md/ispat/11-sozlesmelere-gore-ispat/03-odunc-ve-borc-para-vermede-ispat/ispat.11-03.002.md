@@ -238,7 +238,7 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle taraf vekillerinin
 
 ## Yargıtay 13. HD 2011/7663 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/753486300)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/753486300) ⚠ Bedesten künyesindeki karar tarihi (10.05.2011) metindeki hüküm tarihiyle (05.05.2011) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı, davalıya araç satın alması için 28.000,00 TL ödünç verdiğini, parayı kendi banka hesabından, aracın satın alınacağı Honda bayisi olan dava dışı ... Otomotiv Limited Şirketinin banka hesabına EFT yoluyla gönderdiğini, alacağının ödenmediğini, tahsili için başlatmış olduğu icra takibine de itiraz edildiğini ileri sürerek, itirazın iptaline, %40 inkar tazminatının ödetilmesine karar verilmesini istemiştir.
 

@@ -39,7 +39,7 @@ Taraf vekillerinin istinaf itirazlarının KISMEN KABULÜ ile İzmir 4. Asliye T
 
 ## Kayseri BAM 3. HD 2026/798 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207382700)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207382700) ⚠ Bedesten künyesindeki karar tarihi (13.05.2026) metindeki hüküm tarihiyle (12.05.2026) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacılar vekili dava dilekçesinde özetle; davacıların müşterek çocuğu ...'nun sevk ve idaresindeki motosiklet ile sürücüsünün ..., malikinin ... olduğu araç arasında ... tarihinde meydana gelen trafik kazasında ...'nun vefat ettiğini, davalı sürücü ...'nun kusurlu bulunduğunu, kazaya sebebiyet veren karşı aracın, ...
 

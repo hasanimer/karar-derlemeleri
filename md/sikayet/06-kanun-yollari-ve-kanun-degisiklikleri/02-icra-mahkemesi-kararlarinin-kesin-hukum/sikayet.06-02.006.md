@@ -388,7 +388,7 @@ SONUÇ :Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukar�
 
 ## Yargıtay 12. HD 2011/7426 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/58412900)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/58412900) ⚠ Bedesten künyesindeki karar tarihi (25.04.2011) metindeki hüküm tarihiyle (21.04.2011) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki 3.kişi Ziraat Bankası A.Ş. tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü : Borçlunun icra mahkemesine başvurusu Sosyal Güvenlik Kurumu’ndan aldığı emekli maaşına konulan haczin kaldırılması istemine ilişkindir. Haczedilmezliğe yönelik bu istek, İİK. nun 16.maddesine göre yapılmış bir şikayet olup, HUMK'nun 178.maddesi anlamında bir dava değildir. Bu nedenle şikayet dilekçesinin HUMK'nun 179.maddesinde yazılı şartları taşıması zorunlu değildir. Şikayet sonucu mahkemece, yapılmış olan ve hatalı olduğu ileri sürülen işlemin hukuka uygun olup olmadığı araştırılır. Şikayet sonucu verilen karar, sadece taraflar için değil, tüm ilgililer için sonuç doğurur. Ayrıca şikayet sonucunda verilen karar maddi anlamda kesin hüküm teşkil etmeyeceğinden şikayetinde haksız çıkan taraf genel mahkemede diğer taraf aleyhine dava açabilir. Bu sebeplerle, şikayetin dava niteliği bulunmadığından şikayet dilekçesinde ilgililerin yanlış gösterilmesi veya hiç gösterilmemesi yapılan şikayetin husumet yokluğu sebebi ile reddini gerektirmez.
 

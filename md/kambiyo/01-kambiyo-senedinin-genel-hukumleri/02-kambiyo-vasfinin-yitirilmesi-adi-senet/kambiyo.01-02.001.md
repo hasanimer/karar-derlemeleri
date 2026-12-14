@@ -177,7 +177,7 @@ SONUÇ: Davalı vekilinin temyiz itirazlarının kabulü ile, direnme kararını
 
 ## Yargıtay HGK 2005/204 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76679600)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76679600) ⚠ Bedesten künyesindeki karar tarihi (23.03.2005) metindeki hüküm tarihiyle (30.03.2005) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı /borçlu vekili 10.11.2003 tarihli dilekçesinde özetle;Takibe konu senetlerden 30/04/2003 vade tarihli ve 3.000.000.000 TL bedelli bononun bedelinin, alacaklı tarafından ciro edilen ...Plastik A.Ş.ye tamamen ödendiğini, takibe konu 31/03/2003 tarihli ve 3.000.000.000 TL meblağlı bononun ise taraflarca geçersiz kılınarak bunun yerine tarafların karşılıklı anlaşmalarıyla işleyen faiz de ilave edilmek suretiyle 31/06/2003 vade tarihli ve 3.500.000.000 TL bedelli bono tanzim edilip alacaklı tarafa verildiğini, bu nedenle geçersiz 31/03/2003 tarih ve 3.000.000.000 TL bononun takibe konu edilmesinin yasal olmadığını, ifadeyle, takibin durdurulmasını ve iptaline karar verilmesini,karşı tarafın %40 tazminata mahkum edilmesini istemiştir.
 

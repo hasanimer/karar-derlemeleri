@@ -133,7 +133,7 @@ Taraflar arasındaki uyuşmazlık, iki haklı ihtar ve akde aykırılık nedeniy
 
 ## Yargıtay 3. HD 2017/1620 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/318327900)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/318327900) ⚠ Bedesten künyesindeki karar tarihi (20.02.2017) metindeki hüküm tarihiyle (13.02.2017) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili dilekçesinde; davalının 10.01.2013 başlangıç tarihli 1 yıl süreli, aylık 1.000 TL kira bedeli ile kiracısı olduğunu, 2014 yılı Ağustos ayı kirasını vaktinde ödemediğinden, davalıya 19.08.2014 tarihli ihtarname gönderildiğini, bu ay kirasının gecikmeli de olsa sonradan ödendiğini, 2014 yılı Eylül ayı kira bedelini de vaktinde ödememesi üzerine bu kez 18.09.2014 tarihli ihtarnamenin keşide edilerek gönderildiğini, 26.09.2014 tarihinde de Eylül ayı kira bedelinin ödendiğini, dava açılmasına sebebiyet vermeden taşınmazdan tahliyesi istenmesine rağmen davalının buna yanaşmadığını, bu sebeple davalı ile arasındaki akdin iki haklı ihtar nedeni ile feshi ile davalının taşınmazdan tahliyesine karar verilmesini talep etmiştir.
 

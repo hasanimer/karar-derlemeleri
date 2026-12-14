@@ -155,7 +155,7 @@ Bu itibarla, talebe konu borcun kefiller bakımından da istenebilir olduğu kab
 
 ## İstanbul BAM 45. HD 2026/667 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207142200)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207142200) ⚠ Bedesten künyesindeki karar tarihi (07.05.2026) metindeki hüküm tarihiyle (06.05.2026) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 2-)Teminat yatırıldığı takdirde davalının / borçlunun 11.690.748,09-TL tutarında taşınır ve taşınmaz malları ile üçüncü şahıslardaki hak ve alacakları üzerine İ.İ.K'nun 257. ve devamı maddeleri gereğince İHTİYATİ HACİZ KONULMASINA..'' dair karar verilmiş ve iş bu karara yönelik davalı vekili tarafından İstinaf yasa yoluna başvurulmuştur.Dosya kapsamında yapılan istinaf başvurusunun incelenebilmesi için (cari mutabakat mektupları, faturalar, dekontlar, cari hesap dökümü, ihtarnameler, taraflar arasında karşılıklı mutabakat neticesi hazırlandığı belirtilen sulh ve ibra protokolü, Whatsapp yazışmaları gibi) dosyada yer alan bilgi ve belgelerle birlikte dosyanın fiziken gönderilmesi gerekmektedir. Yukarıda belirtilen eksikliğin ikmali için dosyanın ilk derece mahkemesine geri çevrilmesine dair aşağıdaki şekilde hüküm kurulmuştur.
 

@@ -137,7 +137,7 @@ SONUÇ:Yukarıda açıklanan nedenlerle kararın temyiz eden davalı yararına B
 
 ## Yargıtay 13. HD 2013/31646 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/495990400)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/495990400) ⚠ Bedesten künyesindeki karar tarihi (18.12.2013) metindeki hüküm tarihiyle (17.12.2013) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı; Avukat olduğunu, davalı ve dava dışı diğer dosya borçlusu ... ile aralarında ücret sözleşmesi düzenlendiğini, avukatlık ücretinin 5.000 TL’sinin peşin ödendiğini, sözleşme konusu ihtilafın dava açılmaksızın giderilmesine rağmen bakiye kalan 10.000 TL’nin ödenmediğini, ... 5.icra müdürlüğünün 2012/1086 esas sayılı dosyası ile icra takibi yaptığını, davalının itiraz ettiğini ileri sürerek, davalının itirazının iptaline takip konusu alacağın %40'ından aşağı olmamak üzere inkar tazminata hükmedilmesine karar verilmesini istemiştir.
 

@@ -68,7 +68,7 @@ genel kurul kararları ile de kabul edilebilir “ ifadelerine yer verilmiştir.
 
 ## İstanbul BAM 17. HD 2020/983 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579990600)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579990600) ⚠ Bedesten künyesindeki karar tarihi (04.06.2020) metindeki hüküm tarihiyle (18.06.2020) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 İLK DERECE MAHKEME KARARI İlk derece mahkemesi; aidatların davalı kooperatifin ihtiyacının üzerinde olduğunun kanıtlanamadığı, genel kurulun 3 ve 6 nolu kararların yasaya, ana sözleşmeye ve iyiniyet kurallarına aykırı olmadığı, ancak ödemelerini zamanında yapmayanlardan aylık % 2 oranında gecikme faizi alınmasına ilişkin 5 nolu kararın, azami faiz miktarının üzerinde belirlenmesi nedeniyle yasaya aykırı olduğu gerekçesiyle, davanın kısmen kabulü ile, aylık % 2 oranında gecikme faizi alınmasına ilişkin 5 nolu kararının iptaline, fazlaya ilişkin talebin reddine karar verilmiştir.
 

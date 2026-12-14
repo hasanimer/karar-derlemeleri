@@ -22,7 +22,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Samsun BAM 3. HD 2024/2124 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108627000)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108627000) ⚠ Bedesten künyesindeki karar tarihi (05.12.2024) metindeki hüküm tarihiyle (06.12.2024) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalı tarafından davaya cevap verilmediği anlaşılmıştır.
 

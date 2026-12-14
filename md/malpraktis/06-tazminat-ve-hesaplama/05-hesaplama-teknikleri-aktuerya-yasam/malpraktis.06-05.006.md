@@ -63,8 +63,6 @@ Davacı vekilinin istinaf başvurusunun KABULÜ İLE, Ankara 6. Asliye Ticaret M
 
 ## Sakarya BAM 3. HD 2025/2341 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184471800)
-
 Davalı Corpus Sigorta A.Ş vekili cevap dilekçesinde; müvekkili şirkete KTK 97 maddesi uyarınca kanunda belirtilen belgelerle müracaat edilmediğini dava şartı yokluğu nedeniyle davanın usulden reddi gerektiğini, dava dilekçesinde bahsi geçen 24/05/2023 tarihli kazaya karıştığı belirtilen 41... plaka sayılı aracın müvekkili şirket nezdinde 747 848 69 nolu ZMMS poliçesiyle sigortalı olduğunu, müvekkili şirketin poliçe sebebiyle sorumluluğunun, sigortaladığı araç sürücüsünün kusur oranı ve poliçe limiti ile sınırlı olduğunu, kaza nedeniyle mağdurun tedavisinin tamamlanması sonrasında yetkili bir hastaneden alınacak özürlü sağlık kurulu raporu ile sürekli sakatlık oranının belirlenmesinden sonra ortaya çıkan bakıcı giderlerinin, bu teminat limitleri ile sınırlı olmak koşuluyla sürekli sakatlık teminatı kapsamında olduğunu, sağlık giderleri teminatının, sosyal güvenlik kurumunun sorumluluğunda olduğunu, ilgili teminat dolayısıyla sigorta şirketinin ve güvence hesabının sorumluluğunun 2918 sayılı KTK nın 98. maddesi hükmü gereğince sona erdiğini, davacının uygun yönetmelik kapsamında alınmış sürekli sakatlık kurulu raporunun bulunmadığını, tazminat hesaplama yoluna gidilecek ise
 hesaplamada TRH 2010 tablosunun kullanılması ve teknik faizin 91,65 olarak esas alınmasının gerektiğini, davacının kaza sebebiyle elde ettiği gelir ve tazminatların mahsubunun gerektiğini, bu sebeplerle davanın öncelikle usulden reddine, mahkeme aksi kanaatte ise esastan reddine karar verilmesini talep etmiştir.
 

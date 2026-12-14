@@ -109,7 +109,7 @@ Temyiz olunan kararın, yukarıda yazılı sebepten dolayı BOZULMASINA …
 
 ## Yargıtay 9. HD 2019/16523 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/536025000)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/536025000) ⚠ Bedesten künyesindeki karar tarihi (23.09.2019) metindeki hüküm tarihiyle (27.09.2019) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Yerel mahkemece, davanın kabulüne karar verilmiştir.
 

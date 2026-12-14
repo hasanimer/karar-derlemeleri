@@ -119,7 +119,7 @@ SONUÇ:Yukarıda (1) ve (2) nolu bentlerde açıklanan nedenlerle davacı alacak
 
 ## Yargıtay 17. HD 2018/8542 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/523991400)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/523991400) ⚠ Bedesten künyesindeki karar tarihi (03.10.2018) metindeki hüküm tarihiyle (26.09.2018) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili, ...
 

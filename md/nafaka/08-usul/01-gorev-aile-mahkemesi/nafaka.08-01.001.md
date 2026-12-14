@@ -292,7 +292,7 @@ SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenlerle davacı vekilini
 
 ## Yargıtay 2. HD 2015/19950 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/132164500)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/132164500) ⚠ Bedesten künyesindeki karar tarihi (26.10.2015) metindeki hüküm tarihiyle (27.10.2015) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Taraflar arasındaki davanın yapılan muhakemesi sonunda mahalli mahkemece verilen, yukarıda tarihi ve numarası gösterilen hüküm, davacı-davalı erkek tarafından kusur belirlemesi, hükmedilen tazminat ve nafaka miktarları yönünden; davalı kadın tarafından ise erkeğin kabul edilen davası, hükmedilen nafaka ve tazminat miktarları, görevsizlik ve tefrik kararı ile ziynet alacağı talebinin reddi yönünden temyiz edilerek; temyiz incelemesinin duruşmalı olarak yapılması istenilmekle; duruşma için belirlenen 22.06.2015 günü temyiz eden davalı-davacı O.. E.. ile vekili Av. H.. M.. geldiler. Karşı taraf davacı-davalı A.. E.. ve vekilleri gelmedi. Gelenin konuşması dinlendikten sonra işin incelenerek karara bağlanması için duruşmadan sonraya bırakılması uygun görüldü. Bugün dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü:
 

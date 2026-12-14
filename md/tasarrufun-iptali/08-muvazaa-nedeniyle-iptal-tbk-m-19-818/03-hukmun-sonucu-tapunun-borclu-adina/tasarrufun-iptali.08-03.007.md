@@ -266,7 +266,7 @@ kabulü ile hükmün 1 bendinin hükümden tamamen çıkarılarak yerine “Dava
 
 ## Yargıtay 8. HD 2015/1874 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/155231400)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/155231400) ⚠ Bedesten künyesindeki karar tarihi (30.01.2015) metindeki hüküm tarihiyle (14.01.2015) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili, tarafların 1977 yılında evlendiklerini, evlilik birliği içerisinde edinilen 260 ada 29 parselin edinilmesine ve üzerindeki binanın yapılmasına çalışmalarından elde ettiği gelirle katkıda bulunduğunu, davalının taşınmazı muvazaalı olarak teyzesi olan diğer davalı ...'e devrettiğini açıklayarak tapu kaydının katkısı oranında iptaliyle müvekkili adına tapuya tesciline, olmadığı takdirde fazlaya ilişkin haklar saklı kalmak üzere 30.000 TL katkı payı alacağının yasal faiziyle birlikte karşı taraftan alınmasına karar verilmesini istemiştir.
 

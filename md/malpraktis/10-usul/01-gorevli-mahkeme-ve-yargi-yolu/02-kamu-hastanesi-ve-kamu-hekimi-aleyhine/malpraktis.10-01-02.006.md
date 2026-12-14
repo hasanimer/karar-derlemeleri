@@ -47,8 +47,6 @@ SONUÇ: Temyiz edilen kararın yukarıda açıklanan nedenlerle BOZULMASINA ve d
 
 ## Yargıtay 4. HD 2018/4118 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/425210400)
-
 Davalılar, davanın reddine karar verilmesini savunmuştur.
 
 Mahkemece, bilirkişi raporu benimsenerek davalı doktorun kusurunun bulunmadığı gerekçesiyle davanın davalı ... yönünden esastan reddine; diğer davalı ... yönünden ise davanın yargı yolu nedeniyle reddine karar verilmiştir.

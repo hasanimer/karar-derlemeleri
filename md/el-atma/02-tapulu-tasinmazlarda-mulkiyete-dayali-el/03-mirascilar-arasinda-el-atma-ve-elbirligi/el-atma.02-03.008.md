@@ -33,7 +33,7 @@ Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak 
 
 ## Yargıtay 14. HD 2010/9804 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/654747400)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/654747400) ⚠ Bedesten künyesindeki karar tarihi (05.10.2010) metindeki hüküm tarihiyle (06.10.2010) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Dava, mülkiyet hakkına dayalı elatmanın önlenmesi istemine ilişkindir.
 

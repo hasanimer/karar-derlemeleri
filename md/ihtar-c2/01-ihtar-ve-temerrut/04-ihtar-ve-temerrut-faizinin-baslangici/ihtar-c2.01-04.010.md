@@ -67,7 +67,7 @@ Davalı vekilinin istinaf başvurusunun KABULÜ ile; Ankara 2. Asliye Ticaret Ma
 
 ## Gaziantep BAM 11. HD 2021/1833 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/707255700)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/707255700) ⚠ Bedesten künyesindeki karar tarihi (30.11.2021) metindeki hüküm tarihiyle (01.12.2021) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalı vekili, cevap dilekçesinde özetle; müvekkili şirket tarafından tek taraflı ve haksız bir fesih söz konusu olmadığını, iddia edildiği gibi haksız feshe dair delil niteliği taşıyabilecek herhangi bir ihtarname veyahut başkaca bir evrakın mevcut olmadığını, Davacı tarafın sözleşmenin edimini yerine getirmediğini, müvekkilinin mağdur olduğunu, zarara uğradığını, açıklanan bu nedenlerle; davanın reddine karar verilmesini talep ve dava etmiştir.
 

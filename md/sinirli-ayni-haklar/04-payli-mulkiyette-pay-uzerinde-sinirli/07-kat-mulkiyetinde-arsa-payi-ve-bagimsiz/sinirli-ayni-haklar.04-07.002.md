@@ -142,7 +142,7 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 14. HD 2015/7936 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/178780900)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/178780900) ⚠ Bedesten künyesindeki karar tarihi (08.09.2015) metindeki hüküm tarihiyle (14.10.2014) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Dava, satış vaadi sözleşmesine dayalı tapu iptali ve tescil istemine ilişkindir.
 

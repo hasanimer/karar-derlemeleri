@@ -126,7 +126,7 @@ Davacı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkeme
 
 ## Samsun BAM 3. HD 2025/1942 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181594700)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181594700) ⚠ Bedesten künyesindeki karar tarihi (03.12.2025) metindeki hüküm tarihiyle (04.12.2025) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalı sigorta şirketi vekilinin cevap dilekçesi ile özetle; davadan önce sigorta şirketine yapılan müracaatın usule uygun olmadığını ve buna göre dava şartı yokluğundan davanın reddi gerektiğini, ....plakalı aracın davalıya 21.02.2019-2020 vade tarihli ZMMS ile sigortalı olduğunu fakat sigortacının poliçeden kaynaklı sorumluluğunun sigortalısının kusuru ve poliçe limiti ile sınırlı olduğunu, davacı ....'in kaza tarihinde 17 yaşında olduğunu ve geçici işgöremezlik zararından söz edilemeyeceğini, kaldı ki geçici işgöremezlik zararının teminat kapsamında olmadığını, kusur, maluliyet ve aktüerya konularında tahkikat yürütülmesi ve rapor aldırılması gerektiğini, ayrıca davacıların kaza esnasında emniyet kemerleri takılı olmadığından müterafik kusurlu kabul edilmesi gerektiğini beyanla, davanın reddini talep ettiği anlaşılmıştır.
 

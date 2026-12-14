@@ -261,7 +261,7 @@ Haksız fiilden kaynaklanan davalarda, 6098 sayılı TBK’nın 74. maddesine g�
 
 ## İzmir BAM 20. HD 2021/975 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/697068900)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/697068900) ⚠ Bedesten künyesindeki karar tarihi (13.10.2021) metindeki hüküm tarihiyle (14.10.2021) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 6098 Sayılı TBK nın 74, maddesine göre hukuk hakimi ceza mahkemesinin beraat kararı ile bağlı değil ise de ceza mahkemesinde tespit edilen maddi olgularla bağlıdır. Davaya konu olayın yargılamasının gerçekleştiği İzmir 36. Asliye Ceza Mahkemesi de davalılardan sürücü hakkında açılan kamu davasında CMK nın 223/2-c maddesi uyarınca sanık olan sürücünün beraatine karar verilmiştir. Davaya konu kazanın oluşumunda davacının kendisine kırmızı ışık, davalı sürücüye yeşil ışık yanarken karşıdan karşıya geçmek istediği sırada gerçekleştiği sübut bulmuş, anılan ceza mahkemesi kararı da temyiz incelemesinden geçerek kesinleşmiştir.
 

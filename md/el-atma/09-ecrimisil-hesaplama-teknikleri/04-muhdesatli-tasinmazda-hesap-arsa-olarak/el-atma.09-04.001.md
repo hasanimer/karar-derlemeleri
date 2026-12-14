@@ -21,7 +21,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 7. HD 2024/4307 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1093095700)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1093095700) ⚠ Bedesten künyesindeki karar tarihi (07.10.2024) metindeki hüküm tarihiyle (14.10.2024) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili dava dilekçesinde, kendisine ait 1004 ada 5 parsel sayılı bahçeli ev niteliğindeki taşınmaza komşu olan 1004 ada 6 parsel sayılı taşınmaz üzerindeki binanın taşkın olduğunu ileri sürerek, el atmanın önlenmesini, taşkın yapıların kalini talep etmiştir.
 

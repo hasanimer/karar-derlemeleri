@@ -203,7 +203,7 @@ Anlaşmalı boşanma (TMK.md.166/3) dışında davalının davayı kabulü hukuk
 
 ## Yargıtay 2. HD 2013/25153 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/83029200)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/83029200) ⚠ Bedesten künyesindeki karar tarihi (11.11.2013) metindeki hüküm tarihiyle (05.11.2013) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle birbiriyle çatışmadığı sürece hem özel hem de genel boşanma hukuki sebeplerine dayalı olarak aynı davada boşanma talebinin ileri sürülmesinin mümkün bulunmasına, bu kapsamda davalı-davacı kadının hem Türk Medeni Kanununun 161. maddesinde düzenlenen "zina" hukuki sebebine, hem de Türk Medeni Kanununun 166/1-2 maddesinde düzenlenen "evlilik birliğinin temelinden sarsılması" hukuki sebebine dayalı olarak boşanma talep ettiğinin ve Türk Medeni Kanununun 161. maddesine dayalı talebin kabul edilmesi koşullarının oluşmadığının anlaşılmasına göre tarafların aşağıdaki bentlerin kapsamı dışında kalan temyiz itirazları yersizdir.
 

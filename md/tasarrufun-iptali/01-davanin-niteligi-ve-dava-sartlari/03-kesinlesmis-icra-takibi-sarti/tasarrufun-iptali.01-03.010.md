@@ -78,7 +78,7 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacılar vekilinin temyiz itirazları
 
 ## Yargıtay 17. HD 2017/11059 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/383774900)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/383774900) ⚠ Bedesten künyesindeki karar tarihi (29.11.2017) metindeki hüküm tarihiyle (28.11.2017) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vergi idaresi, davalı ...'ın vergi borcunu nedeni aleyhine takip yaptıklarını, takibin sonuçsuz kaldığını ve dava konusu taşınmazlarını diğer davalılara devrettiklerinden, tasarrufların iptaline karar verilmesini istemiştir.
 

@@ -260,7 +260,7 @@ SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 
 
 ## Yargıtay 6. HD 2013/6676 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/404802300)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/404802300) ⚠ Bedesten künyesindeki karar tarihi (10.04.2013) metindeki hüküm tarihiyle (11.04.2013) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Olayımıza gelince; Her ne kadar davalı tarafından 20.02.2012 tarihinde keşide edilen ihtarname ile 01.11.2009 tarihli kira sözleşmesi gereğince ödenmesi gereken 2011 yılı Kasım, Aralık ve 2012 Ocak ve Şubat ayı kira paralarını 30 gün içerisinde ödemesi davalıya ihtar edilmiş ve temerrüt ihtarı 21.02.2012 tarihinde davalı kiracıya tebliğ edilmiş ise de, Davacı sonrasında 12.04.2012 tarihinde ... 12. İcra Müdürlüğünün 2012/4257 Esas sayılı dosyasından ihtarnameye konu aylar ile takip eden 2012 Mart ve Nisan ayı kira paralarını da talep ederek, davalı borçluya yeniden ödeme süresi vermiştir. Bu durumda davacının gönderdiği temerrüt ihtarı yerine geçen ödeme emrinin de, BK.nun 260. maddesindeki şartları taşıması zorunludur. Aksi takdirde kiralananın tahliyesi talep edilemez. Temerüde esas alınan kira alacağının tahsili ve kiralananın tahliyesi istemli takip talebinde kira parasının ödenmesi akdi takdirde tahliye davası açılacağı belirtilmiş ise de temerrüt ihtarı yerine geçen ödeme emrinde kira parasının 30 gün içerisinde ödenmesi gerektiği hususu ihtar edilmediğinden, temerrüt ihtarı yerine geçen ödeme emri BK.nun 260. maddesine uygun olmadığından temerrüt olgusu gerçekleşmemiştir.
 Bu nedenle tahliye isteminin reddine karar verilmesi gerekirken yazılı şekilde kabulüne karar verilmesi doğru değildir.

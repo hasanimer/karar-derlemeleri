@@ -51,7 +51,7 @@ bir bütün olarak anlaşılmakla; ...' ye ait veriler usulünce teslim edilmemi
 
 ## Yargıtay 6. HD 2022/93 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/739714800)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/739714800) ⚠ Bedesten künyesindeki karar tarihi (18.01.2022) metindeki hüküm tarihiyle (19.01.2022) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Dava, eser sözleşmesinden kaynaklanan alacak davasıdır.
 

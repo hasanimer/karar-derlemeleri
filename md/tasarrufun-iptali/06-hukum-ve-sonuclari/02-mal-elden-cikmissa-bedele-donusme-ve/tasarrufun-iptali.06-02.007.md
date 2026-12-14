@@ -213,7 +213,7 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı ... vekilinin t
 
 ## Yargıtay 4. HD 2020/3267 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/624201300)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/624201300) ⚠ Bedesten künyesindeki karar tarihi (08.10.2020) metindeki hüküm tarihiyle (09.10.2020) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Dava, muvazaa hukuksal nedenine dayalı tapu iptali ve tescil istemine ilişkindir.
 

@@ -97,7 +97,7 @@ Davacı vekili ve davalı vekilinin tüm temyiz itirazlarının reddi ile temyiz
 
 ## Yargıtay 4. HD 2023/5651 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/955614200)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/955614200) ⚠ Bedesten künyesindeki karar tarihi (26.04.2023) metindeki hüküm tarihiyle (27.04.2023) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili, davacıya ait davalıya kasko sigortalı aracın hasarlandığını açıklayıp fazlaya dair hakları saklı kalmak kaydı ile 15.000,00 TL maddi tazminatın temerrüt tarihinden avans faiz ile tahsiline karar verilmesini talep etmiş, ıslah dilekçesi ile talebini artırmıştır.
 

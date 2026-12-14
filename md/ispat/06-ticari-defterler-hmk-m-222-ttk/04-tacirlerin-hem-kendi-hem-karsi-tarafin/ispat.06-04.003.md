@@ -117,7 +117,7 @@ SONUÇ:Yukarıda açıklanan gerekçelerle davacı vekilinin temyiz itirazların
 
 ## Yargıtay 11. HD 2015/10695 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/169604300)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/169604300) ⚠ Bedesten künyesindeki karar tarihi (19.10.2015) metindeki hüküm tarihiyle (15.10.2015) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili, müvekkilinin donatanı olduğu ... isimli gemiyle ...'in ...'ndan ...ı'na ... nolu konişmentoya tabi olarak taşınan konteynere havi yükün gemiden tahliye edildiğini, davalı şirketin yüke ilişkin ordinoyu 3.9.2008 tarihinde teslim aldığını, demuraj ücretine tabi olmayan ilk yedi günlük süre sonunda oluşan demurajın bir kısmını da ödediğini, ancak bu ödemeler sonrasında yükün bulunduğu konteynerin tahliye edilmemesi nedeniyle demuraj ücretinin oluşmaya devam ettiğini, davalı şirketin ordinoyu teslim almasına rağmen konteyneri tahliye etmemesi nedeniyle 362 günlük demuraj alacağının bulunduğunu ileri sürerek toplam 13.610,00 USD'lik demuraj alacağından fazlaya ilişkin haklar saklı kalmak koşuluyla şimdilik 2.000,00 USD 'nin karşılığı Türk Lirası bedelinin en yüksek reeskont faiziyle birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 

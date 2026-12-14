@@ -250,7 +250,7 @@ SONUÇ:Yukarıda açıklanan nedenlerle, davalıların temyiz itirazları yerind
 
 ## Yargıtay 17. HD 2008/5753 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/870198500)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/870198500) ⚠ Bedesten künyesindeki karar tarihi (25.12.2008) metindeki hüküm tarihiyle (18.12.2008) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili dava dilekçesiyle, davalı şirketin kullandığı kredilere, diğer davalı borçlu ... ...’nin müşterek borçlu ve müteselsil kefil olduğunu, borçlu hakkında yapılan takipte borca yetecek mal bulunamadığını ileri sürerek, borçlu ... tarafından dava konusu taşınmazların, davalı ...’e, bu davalı tarafından da davalı ...’a satışına ilişkin tasarrufların iptali ile taşınmazlar üzerinde cebri icra yetkisi tanınmasına karar verilmesini talep ve dava etmiştir.
 

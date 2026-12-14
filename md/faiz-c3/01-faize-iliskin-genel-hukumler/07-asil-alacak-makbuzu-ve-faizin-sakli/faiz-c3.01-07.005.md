@@ -106,7 +106,7 @@ Temyiz olunan kararın, yukarıda yazılı nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay 11. HD 2014/7580 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/363582500)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/363582500) ⚠ Bedesten künyesindeki karar tarihi (17.04.2014) metindeki hüküm tarihiyle (03.04.2014) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili, müvekkilinin zorunlu deprem sigortası ile sigortalı konutunun Van depreminde zarar gördüğünü, bir ay içinde ödeme yapılması gerekirken 7 ay 11 gün sona ödeme yapıldığını ileri sürerek, şimdilik 3.000 TL faiz alacağının davalıdan tahsilini talep ve dava etmiştir.
 

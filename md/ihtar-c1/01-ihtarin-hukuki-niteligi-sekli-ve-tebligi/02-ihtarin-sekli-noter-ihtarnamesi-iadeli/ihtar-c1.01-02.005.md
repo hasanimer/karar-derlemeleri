@@ -277,7 +277,7 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 1. HD 2011/13067 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/478844500)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/478844500) ⚠ Bedesten künyesindeki karar tarihi (19.12.2011) metindeki hüküm tarihiyle (16.12.2011) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 İlgisi yönünden; davalılara usulüne uygun olarak kararın tebliği ile temyiz için gerekli sürenin geçmesinin beklenmesi, noter kanalıyla keşide edilen 11/04/2007 tarihli ihtarnamenin onaylı bir örneğinin ilgili merciinden istenilmesi, gelen yanıtlara ilişkin belgelerin evrakına eklenerek dosyanın gönderilmesi için yerel mahkemesine GERİ ÇEVRİLMESİNE, 16/12/2011 tarihinde oybirliğiyle karar verildi..
 

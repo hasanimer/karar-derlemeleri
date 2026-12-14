@@ -105,7 +105,7 @@ olduğu, davalının 1 adet ürün haricinde diğer ürünleri bu nedenle bilirk
 
 ## Adana BAM 6. HD 2026/458 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195528300)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195528300) ⚠ Bedesten künyesindeki karar tarihi (26.02.2026) metindeki hüküm tarihiyle (27.02.2026) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 DAVALI VEKİLİ CEVAP DİLEKÇESİNDE ÖZETLE: Müvekkili şirketin davacı şikret aleyhine ... İcra Müdürlüğü'nün ...
 

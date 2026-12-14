@@ -22,7 +22,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 8. HD 2017/13463 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/383259300)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/383259300) ⚠ Bedesten künyesindeki karar tarihi (23.10.2017) metindeki hüküm tarihiyle (16.10.2017) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalı alacaklı vekili, davacının taraf sıfatı bulunmadığını,ayrıca gecikmiş itiraz iddiasının da yerinde olmadığını, birleşen dosya yönünden ise istihkak iddiasının yerinde olmadığını savunarak asıl ve birleşen davanın reddini istemiştir.
 

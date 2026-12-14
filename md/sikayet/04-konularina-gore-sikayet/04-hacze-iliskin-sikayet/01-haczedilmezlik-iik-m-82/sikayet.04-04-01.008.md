@@ -103,7 +103,7 @@ SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukar
 
 ## Yargıtay 8. HD 2013/17721 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/442553700)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/442553700) ⚠ Bedesten künyesindeki karar tarihi (26.11.2013) metindeki hüküm tarihiyle (06.11.2013) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Haczedilmezlik şikayeti İİK'nun 16/1. maddesine göre haczin öğrenildiği günden itibaren 7 günlük süreye tabidir. Asıl dava dosyası olan.........2013/171 E. sayılı dosyasında şikayet tarihi 12.02.2013, birleşen dosyada ise şikayet tarihi 21.02.2013 olup, asıl dosyadaki şikayet ile hacizden haberdar olunduğuna göre birleşen dosyada 21.02.2013 tarihinde yapılan şikayet yönünden 7 günlük süre geçirilmiştir. Öte yandan asıl dosyada vergi hesabı olması nedeniyle hesaptaki paranın 5393 sayılı Kanun'un 15/son fıkrası gereğince haczedilemeyeceğine yönelik şikayet Mahkemece incelenmemiştir.
 

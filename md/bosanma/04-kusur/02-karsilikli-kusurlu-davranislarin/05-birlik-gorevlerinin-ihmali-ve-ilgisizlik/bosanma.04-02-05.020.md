@@ -35,14 +35,14 @@ Mahkemece, evlilik birliğinin sarsılmasına yol açan olaylarda tarafların e�
 
 ## Yargıtay 2. HD 2016/14423 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/327368600)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/327368600) ⚠ Bedesten künyesindeki karar tarihi (01.11.2016) metindeki hüküm tarihiyle (03.11.2016) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Dava, Türk Medeni Kanununun 166/son maddesine yöneliktir. Fiili ayrılığa esas ilk boşanma davası; taraflardan davacı erkek tarafından, Türk Medeni Kanununun 166/1-2. maddesinde düzenlenen evlilik birliğinin sarsılması nedenine dayalı olarak açılmış ve dava, taraflar arasındaki geçimsizliğin ispatlanamadığından bahisle reddedilmiştir. Gerek ilk davada gerekse davalı kadın tarafından açılan tedbir nafakası talebine yönelik ... 1. Asliye (Aile) Hukuk Mahkemesinin 2013/453 esas ve 2014/190 karar sayılı dosyası ile temyize konu bu davada toplanan delillerle davacı erkeğin evi terk ederek gittiği ve birlik görevlerini yerine getirmediği anlaşılmaktadır. İlk davanın açılmasından sonra tarafların biraraya geldikleri iddia edilmediği gibi, fiili ayrılık döneminde kadından kaynaklanan ve ona kusur olarak yüklenebilecek yeni bir maddi olayın varlığı da kanıtlanamamıştır. Öyleyse davalı kadına bir kusur yüklenemez. Bu durumda; evlilik birliğinin sarsılmasını gerektiren olaylarda, ilk davayı da açarak boşanma sebebi yaratan davacı erkek tamamen kusurludur.
 Durum böyleyken; mahkeme gerekçesinde davalı kadın tarafından “Süresinde tanık bildirilmediğinden kusurun belirlenemediği” tespiti hatalı olup bozmayı gerektirmiştir.
 
 ## Yargıtay 2. HD 2016/14406 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/327366000)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/327366000) ⚠ Bedesten künyesindeki karar tarihi (01.11.2016) metindeki hüküm tarihiyle (03.11.2016) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı-davalı kadın, bu davadan önce 14/05/2014 tarihinde açtığı boşanma davasından, 04/06/2014 tarihinde barıştıkları gerekçesiyle feragat etmiştir. Mahkemece davalı- davacı erkek ağır kusurlu kabul edilerek tarafların boşanmalarına karar verilmiş ise de, yapılan yargılama ve toplanan delillerden; davalı-davacı erkeğe kusur olarak yüklenen “Eşine sinkaflı küfürler etmesi" vakıasının davacı kadının feragatından önce gerçekleştiği ve evlilik birliği bu olaydan sonra devam ettiğine göre davacı-davalı kadının, davalı-davacı erkeğin önceki döneme ait kusurlu davranışlarını affettiği, en azından hoşgörü ile karşıladığı kabul edilmelidir. Bu durumda affedilen veya hoşgörü ile karşılanan olaylar taraflara kusur olarak yüklenemez. Dosya kapsamından davalı-davacı erkeğin birlik görevlerini yerine getirmediği, eşi ve çocuklarına ilgisiz olduğu, davacı-davalı kadının da eşine mesajlarla hakaretler ettiği anlaşılmaktadır. Gerçekleşen bu durumda boşanmaya sebep olan olaylarda tarafların eşit kusurlu olduklarının kabulü ile davacı-davalı kadının tazminat taleplerinin reddine karar verilmesi gerekirken, bu hatalı kusur belirlemesine bağlı olarak kadın lehine maddi ve manevi tazminata ( TMK m.
 174/1-2) hükmedilmesi usul ve yasaya aykırı olup bozmayı gerektirmiştir.
@@ -191,7 +191,7 @@ Toplanan delillerden, boşanmaya sebep olan olaylarda, eşine müşterek çocuğ
 
 ## Yargıtay 2. HD 2016/12155 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/219317500)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/219317500) ⚠ Bedesten künyesindeki karar tarihi (22.06.2016) metindeki hüküm tarihiyle (23.06.2016) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Mahkemece taraflar eşit kusurlu kabul edilerek boşanma kararı verilmiştir. Davalı kadına mahkemece yüklenen eşine, eşinin annesine ve kayınbiraderine yönelik hakaret eylemleri erkek tarafından oluşturulan ses kaydına ilişkin cd çözüm tutanağında yer almaktadır. Hukuka aykırı nitelikteki bu delil dikkate alınamaz. Bu nedenle yukarıda bahsedilen hakaret eylemlerinin kadına kusur olarak yüklenmesi mümkün değildir. Yapılan yargılama ve toplanan delillerden; davacı erkeğin mahkemece kabul edilen kusurlu davranışları yanında; davalı kadının, erkeğin ailesini istemediği ve onları kovacağını söylediği, cinsel birliktelikten kaçındığı anlaşılmaktadır. Gerçekleşen bu olaylar karşısında evlilik birliğinin temelinden sarsılmasına sebebiyet veren olaylarda her iki taraf kusurlu olmakla birlikte, davacı erkeğin eşine göre daha fazla kusurlu olduğunun; gelişen olaylar karşısında evlilik birliğinin devamında taraflar bakımından yarar kalmadığının ve dava da Türk Medeni Kanununun 166/2. maddesindeki boşanma koşullarının gerçekleşmiş bulunduğunun kabulü gerekir.
 Hal böyle iken mahkemece tarafların eşit kusurlu kabul edilmeleri doğru değil ise de; verilen boşanma kararı sonucu itibariyle doğru olduğundan davalı kadının hükmün boşanmaya ilişkin bölümüne yönelik temyiz itirazının reddi ile boşanmaya ilişkin hükmün, gerekçesi değiştirilmek suretiyle onanmasına karar verilmesi gerekmiş (HUMK m. 438/son) ve davalı kadının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları da yerinde görülmemiştir.

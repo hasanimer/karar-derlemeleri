@@ -246,7 +246,7 @@ Uyuşmazlık, İİK'nın 277 ve devamı maddelerine dayalı olarak açılan tasa
 
 ## Yargıtay 4. HD 2023/5576 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/978221500)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/978221500) ⚠ Bedesten künyesindeki karar tarihi (25.04.2023) metindeki hüküm tarihiyle (28.02.2023) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalı ... vekili cevap dilekçesinde; iptal konusu tasarrufun borcun doğumundan önce yapıldığını, müvekkilinin, dava konusu gayrımenkulü iyi niyetle satın alan kişi olduğunu, dava konusu gayrımenkulü ipotek yükü ile beraber satın aldığını, bedelin bir kısmının peşin, geri kalan kısmının ise gayrımenkulün kredi borcunun müvekkili tarafından ödendiğini, davalı borçlu ile aralarında herhangi bir yakınlık, iş ilişkisi bulunmadığını, müvekkilinin davalı borçludan başkaca bir gayrımenkulü de satın aldığını, dava konusu gayrımenkulü işletmek maksadı ile satın aldığını ancak ekonomik sebeplerden ötürü diğer davalı ...'ya devrettiğini beyan ederek davanın reddini talep etmiştir.
 

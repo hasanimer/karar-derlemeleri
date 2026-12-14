@@ -30,7 +30,7 @@ Kefalet sözleşmesinin şekle aykırılık nedeniyle hükümsüzlüğünü hâk
 
 ## Yargıtay HGK 2023/232 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/889876100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/889876100) ⚠ Bedesten künyesindeki karar tarihi (22.03.2023) metindeki hüküm tarihiyle (08.03.2023) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Belirtmek gerekir ki, bir hukuki işlemin geçerli ve amacına uygun hukuki sonuçlar doğurabilmesi için o hukuki işlemi yapan kişi veya kişilerin sağlıklı bir şekilde oluşmuş iradelerinin bulunması ve yine bu iradelerinin istenilen hukuki sonuca uygun şekilde açıklanması gerekmektedir. Sözleşmelere egemen olan ilke şekil serbestisidir. Buna göre, kural olarak, kanunda tersine bir açıklık olmadıkça sözleşmeler herhangi bir şekil şartına tâbi değildir (BK m. 11/1; TBK m. 12/1). Bununla birlikte, bazı sözleşmelerin geçerli olabilmeleri kanun koyucu tarafından belirli bir şekle uygun olarak yapılmaları koşuluna bağlanmıştır. Taraflar da, kanunun herhangi bir şekil koşuluna tâbi tutmadığı bir sözleşmenin geçerliliğini, belli bir şekilde yapılmasını hükme bağlayabilirler. İlk belirtilen yasal şekil, ikincisinde ise “taraflarca kararlaştırılan şekil” (BK m. 16; TBK m. 17) söz konusudur.
 

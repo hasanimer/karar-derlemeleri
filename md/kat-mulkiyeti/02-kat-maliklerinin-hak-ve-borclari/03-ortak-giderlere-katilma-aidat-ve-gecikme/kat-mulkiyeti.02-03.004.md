@@ -206,7 +206,7 @@ Kat Mülkiyeti Kanununun 22.maddesine göre, kat malikinin 20. madde uyarınca p
 
 ## Yargıtay 18. HD 2014/18915 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/106983900)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/106983900) ⚠ Bedesten künyesindeki karar tarihi (24.12.2014) metindeki hüküm tarihiyle (25.12.2014) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Kat Mülkiyeti Kanunu'nun 20. maddesine göre kat maliklerinden her biri aralarında başka türlü anlaşma olmadıkça anagayrimenkulun bütün ortak yerlerinin bakım, koruma, güçlendirme ve onarım giderlerine arsa payı oranında katılmakla yükümlüdür. Kat Mülkiyeti Kanunu'nun 35. maddesine göre aidatları toplamak, yönetimle ilgili bütün ödemeleri kabul etmek yönetimin görevleri arasında olup, kat malikleri kurulunca aksine bir karar alınmadıkça kat malikleri ödemelerini apartman yönetimine yapmak zorundadır. Dosya içindeki bilgi ve belgelerin incelenmesinde, kat malikleri kurulunca doğrudan Ç... Yapı adına Ö.... Ç.'a ödeme yapılacağına ilişkin bir karar alınmadığı, anayapıda bağımsız bölüm maliki olan davalının ortak gider borçlarını başka ödeme biçimi öngörülmediği halde anayapının yönetim hesabına ödemeyip adı geçene ödeme yaptığı anlaşılmaktadır. Buna göre mahkemece bu husus dikkate alınarak yönetime olan borcu hesaplanarak sonucuna göre karar verilmesi gerekirken sadece davalının yönetim dışında üçüncü kişilere de yaptığı ödemelerin gerekçe gösterilerek davanın reddine karar verilmesi doğru görülmemiştir.
 

@@ -133,7 +133,7 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 2. HD 2023/5305 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/982938300)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/982938300) ⚠ Bedesten künyesindeki karar tarihi (09.11.2023) metindeki hüküm tarihiyle (02.11.2023) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalı banka cevap dilekçesinde özetle; ipotek tesisi sırasında tapuda aile konutu şerhi olmadığını, ödeme emri ve kıymet takdiri tebliğlerini, davacının bizzat kendisi aldığı halde itiraz etmediğini, 10 sene sonra dava açılmasının borçtan kurtulmaya yönelik olduğunu, taşınmazın niteliğinin arsa olduğunu, bir bina ve 3 kat daire olduğunu, hangisinin aile konutu olarak kullanıldığının belirtilmediğini, davanın haksız ve kötü niyetli olduğunu savunarak davanın reddine karar verilmesini talep etmiştir.
 

@@ -156,7 +156,7 @@ SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 
 
 ## Yargıtay 11. HD 2013/1079 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/251372100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/251372100) ⚠ Bedesten künyesindeki karar tarihi (18.01.2013) metindeki hüküm tarihiyle (24.01.2013) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili, müvekkili sigorta şirketi nezdinde “Nakliyat emtia sigorta poliçesi” ile sigortalı bulunan dava dışı sigortalısına ait taze mantar emtiasının Türkiye’den ...’a nakliyesini davalı şirketin gerçekleştirdiğini, nakliye sırasında emtianın -2 derecede taşınması sonucunda donarak hasara uğradığını, ortaya çıkan zarardan davalının sorumlu olduğunu ve hasar nedeniyle dava dışı sigortalıya 16.822,00 TL ödendiğini, TTK’nın 1301. maddesine göre dava dışı sigortalısının haklarına halef olduğunu ileri sürerek, bu bedelin ödenmesi talebini içeren icra takibine davalı tarafından yapılan haksız itirazın iptali ile takibin devamına, davalının %40 icra inkâr tazminatına mahkûm edilmesine karar verilmesini talep ve dava etmiştir.
 

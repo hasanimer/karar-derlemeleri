@@ -200,7 +200,7 @@ Yukarıda 2. bentte açıklandığı üzere boşanmaya sebebiyet veren vakıalar
 
 ## Yargıtay 2. HD 2018/7811 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/428702700)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/428702700) ⚠ Bedesten künyesindeki karar tarihi (19.06.2018) metindeki hüküm tarihiyle (21.06.2018) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Toplanan delillerden mahkemece kadına yüklenen "kayınvalide ve ortak çocuğa fiziksel şiddet uygulama" vakıalarına erkek tarafından dayanılmadığı, taraflara yüklenen ve gerçekleşen diğer eylemler dışında erkeğin ayrıca eşini aşağıladığı, eşine fiziksel şiddet uyguladığı anlaşılmaktadır. Tarafların kusurlu davranışlarının değerlendirilmesinde erkeğin boşanmaya sebep olan olaylarda kadına nazaran daha fazla kusurlu olduğunun kabulü gerekir. Bu husus gözetilmeden kadının ağır kusurlu olduğunun kabulü doğru olmamış ve bozmayı gerektirmiştir.
 

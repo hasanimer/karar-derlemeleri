@@ -116,7 +116,7 @@ SONUÇ : Borçlu vekilinin temyiz itirazlarının kabulü ile mahkeme kararını
 
 ## Yargıtay 13. HD 2009/8952 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/834695500)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/834695500) ⚠ Bedesten künyesindeki karar tarihi (29.06.2009) metindeki hüküm tarihiyle (26.06.2009) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı; davalı ile aralarındaki 15.6.2000 tarihli Avukatlık Ücret Sözleşmesine göre davalı avukatı olarak açacağı dava ya da icra takiplerinin %15'i oranında ücret ödenmesinin kararlaştırıldığını, davalı müvekkilinin talimatı üzerine 3.şahıs aleyhine ... 17.İcra Müdürlüğünde 2005/3388 ve 2005/4200 esas sayılı icra takip dosyaları ile başlattığı takiplere borçlunun itirazı üzerine ... 8.
 

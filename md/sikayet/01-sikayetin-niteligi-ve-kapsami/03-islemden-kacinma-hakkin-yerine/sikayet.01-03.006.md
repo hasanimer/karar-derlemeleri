@@ -58,7 +58,7 @@ SONUÇ: Alacaklının temyiz isteminin kısmen kabulü ile, ... Bölge Adliye Ma
 
 ## Yargıtay 12. HD 2023/5290 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/989329100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/989329100) ⚠ Bedesten künyesindeki karar tarihi (22.09.2023) metindeki hüküm tarihiyle (11.09.2023) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Somut olayda, davacının; 06.07.2021 tarihli ihalenin feshi istemiyle icra mahkemesine başvurduğu, ... 1. İcra Hukuk Mahkemesinin 01.02.2022 tarih ve 2021/484 E. 2022/71 K. sayılı kararı ile şikayetin usulden reddine karar verildiği, davacı tarafından, talebin reddine dair İlk Derece Mahkemesi kararına karşı istinaf yoluna başvurulduğu, Dairemizin 18.01.2023 tarih ve 2022/12453 Esas, 2023/276 Karar sayılı bozma kararımız doğrultusunda verilen ... Bölge Adliye Mahkemesi 8. Hukuk Dairesinin 15.06.2023 tarih ve 2023/458 E. 2023/843 K. sayılı kararı ile İlk Derece Mahkemesi kararı kaldırılarak, yeniden esas hakkında karar verildiği, bu kararın temyiz edilmesi üzerine Bölge Adliye Mahkemesince temyiz talebinin de süre yönünden reddine karar verildiği, bu kez son kararın temyiz konusu yapıldığı anlaşılmaktadır.
 

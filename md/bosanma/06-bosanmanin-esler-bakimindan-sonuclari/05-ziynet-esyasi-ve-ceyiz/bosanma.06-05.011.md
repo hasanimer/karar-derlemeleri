@@ -133,7 +133,7 @@ Hukuk Usulü Muhakemeleri Kanununun 388/5 maddesi, hükmün sonucu kısmında ge
 
 ## Yargıtay 2. HD 2009/13685 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/79968400)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/79968400) ⚠ Bedesten künyesindeki karar tarihi (09.07.2009) metindeki hüküm tarihiyle (08.07.2009) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Bozmaya uyulmakla, bozma lehine olan taraf yararına usuli kazanılmış hak doğar. Dairemizin 02.10.2006 tarihli bozma ilamı ile davacının bir kısım ziynet eşyaları ve biçki dikiş işlerinden elde ettiği gelir ile ...köyünde bulunan taşınmazlara katkıda bulunduğu kesinleşmiştir. Dairemizin bozma ilamı gereğince, mahkemece davacı vekiline verilen süre üzerine davacı vekili 31.05.2007 tarihli dilekçe ile ziynet eşyalarının cins ve miktarı ile biçki dikişten elde ettiği geliri belirterek, tüm bu gelirlerle 465 parselde hisse satın alınıp üzerine bina yapıldığını açıklamıştır. Gerçekleşen bu durum karşısında yapılacak iş, 465 parseldeki hissenin satın alındığı 10.05.1989 tarihindeki değerini bulmak, bu yer üzerine yapılan binanın yapım tarihindeki değerini saptamak, ziynetlerin bozdurulduğu 1989 yılındaki kıymetini tespit etmek, bu tespit edilen bedel ve davacının belirttiği biçki dikiş gelirinin taşınmaza katkı oranını belirlemek, yine taşınmazın dava tarihindeki değeri üzerinden, katkı oranınca tazminata hükmetmekten ibarettir. Bu yön üzerinde durulmadan yazılı şekilde hüküm kurulması usul ve yasaya aykırıdır.
 

@@ -205,7 +205,7 @@ Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeple
 
 ## Yargıtay 2. HD 2017/7954 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/364977200)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/364977200) ⚠ Bedesten künyesindeki karar tarihi (21.06.2017) metindeki hüküm tarihiyle (20.06.2017) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle mahkemece davalı erkeğe yüklenen ve gerçekleşen kusurlu davranışlar yanında, davacı kadının da, eşiyle istemeyerek evlendiğini söyleyip küçük düşürdüğü boşanmaya sebebiyet veren vakıalarda davalı erkeğin ağır kusurlu olduğunun anlaşılmasına göre temyiz itirazları yersizdir.
 

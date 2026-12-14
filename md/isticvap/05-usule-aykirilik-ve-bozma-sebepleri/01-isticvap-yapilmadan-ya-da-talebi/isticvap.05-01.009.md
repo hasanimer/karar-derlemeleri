@@ -80,7 +80,7 @@ SONUÇ: Yukarıda (1.) bendde açıklanan nedenlerle taraf vekillerinin diğer t
 
 ## Yargıtay 19. HD 2008/5653 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887429900)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887429900) ⚠ Bedesten künyesindeki karar tarihi (23.05.2008) metindeki hüküm tarihiyle (02.05.2008) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalı vekili, faturaya konu malların müvekkilince alınmadığını, böylece müvekkilinin davacıya borçlu olmadığını bildirerek davanın reddini savunmuştur.
 

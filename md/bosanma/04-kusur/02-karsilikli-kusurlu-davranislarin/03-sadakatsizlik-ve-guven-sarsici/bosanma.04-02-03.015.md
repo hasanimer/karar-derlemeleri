@@ -37,7 +37,7 @@ Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeple
 
 ## Yargıtay 2. HD 2018/11144 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/454465100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/454465100) ⚠ Bedesten künyesindeki karar tarihi (16.10.2018) metindeki hüküm tarihiyle (09.10.2018) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle mahkemece erkeğe kusur olarak yüklenen güven sarsıcı davranışlarda bulunduğu vakıasının ispatlanamadığının, bu nedenle kusur belirlemesinde dikkate alınamayacağı, ancak mahkemece kabul edilen ve gerçekleşen diğer kusurlu davranışlarına göre, erkeğin boşanmaya sebep olan olaylarda yine de tam kusurlu olduğu anlaşılmakla, davalı erkeğin tüm, davacı kadının ise aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yersizdir.
 

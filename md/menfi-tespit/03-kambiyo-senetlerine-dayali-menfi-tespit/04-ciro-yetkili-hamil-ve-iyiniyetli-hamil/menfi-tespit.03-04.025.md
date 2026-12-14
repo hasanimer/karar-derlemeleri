@@ -84,7 +84,7 @@ HÜKÜM :Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusun
 
 ## İstanbul BAM 14. HD 2018/1348 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/452715300)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/452715300) ⚠ Bedesten künyesindeki karar tarihi (20.11.2018) metindeki hüküm tarihiyle (21.11.2018) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Her ne kadar istinaf incelemesi için dosya Dairemize gönderilmiş ise de, dava, hukuki niteliği itibariyle, kambiyo senedine dayalı icra takibine karşı İİK'nın 72.maddesi uyarınca açılan bir menfi tespit davasıdır. Menfi tespit talebi çekteki ciro silsilesinin bozuk olduğu iddiasına dayanmaktadır. Menfi tespit talebi herhangi bir sözleşmeye dayalı olmayıp, kambiyo senedindeki ciro silsilesinin bozukluğuna dayalıdır. Dava, bu haliyle ticari dava niteliğinde menfi tespit davası olduğundan, Hakimler ve Savcılar Kurulunun 13.02.2018 gün ve 208 sayılı iş bölümü kararına göre istinaf talebini inceleme görevi İstanbul Bölge Adliye Mahkemesi 16. Hukuk Dairesine ait olduğundan, dava dosyasının görevli daireye gönderilmesine dair aşağıdaki karar verilmiştir.
 

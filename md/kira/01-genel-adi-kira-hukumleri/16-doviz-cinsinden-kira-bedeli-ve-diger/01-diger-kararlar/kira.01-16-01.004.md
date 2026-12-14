@@ -101,7 +101,7 @@ Davalının önceki malik ile düzenlenen 10.5.2010 tanzim tarihli ve 5 yıl sü
 
 ## Yargıtay 13. HD 2013/2582 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/537111100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/537111100) ⚠ Bedesten künyesindeki karar tarihi (06.02.2013) metindeki hüküm tarihiyle (16.01.2013) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Yanlar arasında imzalanan 1.7.1997 tarihli sözleşmenin 3. maddesinde, "Gayrimenkul kapsamındaki bağımsız bölümlerin satış ya da kiralanmasındaki birlikteliğin bir gereği
 
@@ -131,7 +131,7 @@ yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hü
 
 ## Yargıtay 15. HD 2012/6419 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/517269500)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/517269500) ⚠ Bedesten künyesindeki karar tarihi (11.10.2012) metindeki hüküm tarihiyle (12.10.2012) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Sözleşmenin 15'nci maddesinde ... mirasçıları davacılara evleri teslim edilene kadar bir daire için bir yıllık 1000 euro verileceği hükme bağlanmıştır. Bu durumda sözleşmenin 7'nci maddesi gereğince 30.09.2002 inşaata başlangıç tarihinden itibaren 01.08.2006 teslim tarihine kadar bir daire için yıllık 1000 euro hesabıyla gecikme bedeli kira alacağı hesaplanmalıdır. Davacılara verilmesi gereken 5 adet daire ile ilgili gecikme halinde ödenecek kira bedeliyle ilgili sözleşmede herhangi bir düzenleme yoktur. O halde bu daireler yönünden teslimi gereken 30.10.2005 tarihinden 01.08.2006 fiili teslim tarihine kadar rayiç kira bedeli hesaplanıp talep miktarı da gözetilerek hüküm altına alınmalıdır.
 

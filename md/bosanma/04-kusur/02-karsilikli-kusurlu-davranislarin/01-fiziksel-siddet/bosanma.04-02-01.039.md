@@ -66,7 +66,7 @@ Yapılan soruşturma ve toplanan delillerle davacı-davalı kocanın evlilik bir
 
 ## Yargıtay 2. HD 2014/22927 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/294497600)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/294497600) ⚠ Bedesten künyesindeki karar tarihi (17.11.2014) metindeki hüküm tarihiyle (27.11.2014) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Toplanan delillerden, davalı kocanın, eşini dövdüğü, davacı kadının da, davalının ilk evliliğinden olma çocuklara kötü davrandığı ve tarafların en son birbirlerini yaralamaktan mahkum oldukları anlaşılmaktadır. Evlilik birliğinin temelinden sarsılmasına neden olan olaylarda, taraflar eşit kusurlu oldukları halde, kusurun ağırlığının davalı kocada olduğundan bahsedilerek davacı kadın lehine maddi ve manevi tazminata karar verilmesi doğru görülmemiştir.
 

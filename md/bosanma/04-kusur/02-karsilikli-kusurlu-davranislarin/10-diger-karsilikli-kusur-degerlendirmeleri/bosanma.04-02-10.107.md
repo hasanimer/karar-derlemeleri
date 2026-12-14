@@ -267,7 +267,7 @@ Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeple
 
 ## Yargıtay 2. HD 2008/682 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/80081400)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/80081400) ⚠ Bedesten künyesindeki karar tarihi (30.01.2008) metindeki hüküm tarihiyle (31.01.2008) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Türk Medeni Kanununun 174/2 maddesi, boşanmaya sebebiyet vermiş olan olaylar yüzünden kişilik hakları saldırıya uğrayan tarafın, kusurlu olandan manevi tazminat isteyebileceğini öngörmüştür. Toplanan delillerden evlilik birliğinin temelinden sarsılmasına sebep olan olaylarda tazminat isteyen \* davacı-davalı kadının ağır yada eşit kusurlu olmadığı, bu olayların kişilik haklarına saldırı teşkil ettiği anlaşılmaktadır. O halde mahkemece, tarafların sosyal ve ekonomik durumları, tazminata esas olan fiilin ağırlığı ile hakkaniyet kuralları (TMK. 4 BK. 42,43,44,49) dikkate alınarak \* davacı-davalı kadın yararına uygun miktarda manevi tazminata hükmedilmesi gerekir. Bu yönün dikkate alınmaması doğru görülmemiştir.
 
@@ -327,6 +327,6 @@ Türk Medeni Kanununun 174/2 maddesi, boşanmaya sebebiyet vermiş olan olaylar 
 
 ## Yargıtay 2. HD 2007/17235 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/81373200)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/81373200) ⚠ Bedesten künyesindeki karar tarihi (15.11.2007) metindeki hüküm tarihiyle (10.12.2007) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Türk Medeni Kanununun 174/2 maddesi, boşanmaya sebebiyet vermiş olan olaylar yüzünden kişilik hakları saldırıya uğrayan tarafın, kusurlu olandan manevi tazminat isteyebileceğini öngörmüştür. Toplanan delillerden evlilik birliğinin temelinden sarsılmasına sebep olan olaylarda tazminat isteyen \*davacının (kadının) ağır yada eşit kusurlu olmadığı, bu olayların kişilik haklarına saldırı teşkil ettiği anlaşılmaktadır. O halde mahkemece, tarafların sosyal ve ekonomik durumları, tazminata esas olan fiilin ağırlığı ile hakkaniyet kuralları (TMK. 4 BK. 42,43,44,49) dikkate alınarak \*davacı (kadın) yararına uygun miktarda manevi tazminata hükmedilmesi gerekir. Bu yönün dikkate alınmaması doğru görülmemiştir.

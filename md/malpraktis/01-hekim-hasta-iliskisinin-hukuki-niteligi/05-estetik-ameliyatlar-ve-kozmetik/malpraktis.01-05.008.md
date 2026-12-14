@@ -21,8 +21,6 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 26. HD 2025/558 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1144052700)
-
 Davacı vekili dava dilekçesinde özetle; 10.05.2023 tarihinde, davalı sigorta şirketine zorunlu mali sorumluluk sigortası ile sigortalı ... plakalı aracın davacının idaresindeki ... plakalı araca tamamen kusurlu olarak çarpması sonucunda meydana gelen kazada davacının yaralandığını, yüzüne aldığı darbe nedeniyle tüm dişlerinin kırıldığını, diş tedavisi nedeniyle pek çok masraf yaptığını, davacının bir kısım tedavi giderleri Devlet hastanesince karşılanmış ise de kaza geçirdiği tarihten tamamen iyileşinceye kadar geçen sürede pek çok masraf yaptığını, iyileşme giderleri çok kapsamlı olduğundan belgelenmesinin mümkün olmadığını, davalı tarafça davacıya herhangi bir ödeme yapılmadığını, sigorta şirketine başvurudan ve arabuluculuk görüşmesinin sonuç alınamadığını, davanın 6100 sayılı HMK’nın 107. maddesi uyarınca belirsiz alacak davası olarak açıldığını belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla 10,00 TL tedavi giderinin kaza tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini istemiştir.
 
 Davalı vekili, davacının tedavi gideri talebinin trafik poliçesi teminatı kapsamında olmadığından davanın reddinin gerektiğini, tedavi giderinin sağlık gideri teminatı kapsamında olduğunu ve sağlık gideri teminatının ise SGK'nın sorumluluğunda bulunduğunu, sigorta şirketinin sorumluluğunun sigortalısının kusuru oranında olduğunu, sorumluluğa ilişkin kusur oranlarının tespit edilmesi için konusunda uzman bilirkişi aracılığıyla inceleme yapılması gerektiğini belirterek davanın reddini savunmuştur.

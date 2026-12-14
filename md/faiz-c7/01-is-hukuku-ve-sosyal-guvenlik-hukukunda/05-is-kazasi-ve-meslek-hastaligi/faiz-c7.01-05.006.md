@@ -390,7 +390,7 @@ SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 21. HD 2015/15870 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/135545000)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/135545000) ⚠ Bedesten künyesindeki karar tarihi (08.09.2015) metindeki hüküm tarihiyle (07.09.2015) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı, iş kazası sonucu maluliyetinden doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.
 

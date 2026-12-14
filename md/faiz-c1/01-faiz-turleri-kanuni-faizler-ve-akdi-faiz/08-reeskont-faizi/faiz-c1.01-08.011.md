@@ -171,7 +171,7 @@ SONUÇ:Yukarıda birinci bendde yazılı nedenlerle tarafların sair temyiz itir
 
 ## Yargıtay 19. HD 2009/6428 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/886811500)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/886811500) ⚠ Bedesten künyesindeki karar tarihi (29.06.2009) metindeki hüküm tarihiyle (26.09.2009) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalı vekili, tutanak tarihlerinde dava konusu yerde ... Tekstil…Ltd.Şti.’nin faaliyet gösterdiği halde şirket ortağı ... ... adına tutanaklar düzenlendiğini, enerjinin sayaçtan geçirilerek tüketildiğini, 12.06.2002 abonelik için davacı kuruma başvurduklarını, 22.07.2002’de gelen memurların niçin sayacı bağlamadıklarını anlamadıklarını, 29.08.2002 tarihli tutanağın gerçeği yansıtmadığını, abone iken ceza yazılmasının hatalı olduğunu, gecikme zammına faiz yürütülemeyeceğini, müvekkilinin ... elektrik kullanmadığını bildirerek davanın reddi gerektiğini savunmuştur.
 

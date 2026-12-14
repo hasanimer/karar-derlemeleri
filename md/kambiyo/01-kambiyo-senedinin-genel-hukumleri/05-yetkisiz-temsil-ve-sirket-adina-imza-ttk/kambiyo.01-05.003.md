@@ -222,7 +222,7 @@ SONUÇ : Yukarıda açıklanan nedenlerle; davalı vekilinin temyiz itirazların
 
 ## Yargıtay 12. HD 2011/13446 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/63579700)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/63579700) ⚠ Bedesten künyesindeki karar tarihi (28.06.2011) metindeki hüküm tarihiyle (21.06.2011) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Bu açıklamalardan sonra somut olayın incelenmesinde, ....Noterliğince düzenlenmiş 15.9.2009 tarih 9302 yevmiye nolu adi ortaklık sözleşmesinin 6.maddesi ile, ortaklığı temsil ve idare yetkisinin ortaklardan M.. A. ve R. A.'a münferiden verildiği, adı geçenlerin adi ortaklığı münferiden temsil ve ilzama yetkili kılındıkları, borç altına sokabilecekleri, diğer ortakların haklı sebeplerle temsil yetkisini geri alabilecekleri gibi, sınırlandırılabilecekleri hususlarının hüküm altına alındığı anlaşılmaktadır. Bu durumda takip dayanağı çekin keşidecisi konumunda, (M.. Pazarlama, R.A., M. A.) ibaresi altında sadece M. A..'ın imzasının bulunduğu, R. A..'ın imzasının bulunmadığı, açıklanan ilkeler doğrultusunda adi ortaklığı temsil yetkisi bulunan M. A.'ın adi ortaklık adına imzaladığı çekten dolayı diğer ortak R. A..'ın da müştereken ve müteselsilen sorumlu olduğunun kabulü ile itirazın reddine karar vermek gerekirken yazılı gerekçe ile takibin iptali yönünde hüküm tesisi isabetsizdir.
 

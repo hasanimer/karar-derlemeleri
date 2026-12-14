@@ -120,7 +120,7 @@ Davacı ... San. ve Tic. Ltd. Şti.'nin İlk Derece Mahkemesi kararına ilişkin
 
 ## Sakarya BAM 7. HD 2026/635 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204694300)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204694300) ⚠ Bedesten künyesindeki karar tarihi (08.04.2026) metindeki hüküm tarihiyle (09.04.2026) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 İlk derece mahkemesince asıl davanın kabulüne, birleşen davanın reddine karar verilmiş karara karşı asıl dava davalısı Tuncay Nakliyat Hayvancılık Seyahat Turizm Otomotiv Petrol İnşaat Sanayi ve Ticaret Limited Şirketi vekili ile birleşen dava davacısı ... vekili tarafından istinaf yoluna başvurulmuştur.
 

@@ -41,13 +41,13 @@ Yukarıda 1. bentte gösterilen sebeplerle boşanmaya neden olan olaylarda daval
 
 ## Yargıtay 2. HD 2019/1619 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/498997300)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/498997300) ⚠ Bedesten künyesindeki karar tarihi (25.02.2019) metindeki hüküm tarihiyle (18.02.2019) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 İstinaf incelemesini yapan Bölge Adliye Mahkemesince dosya üzerinden yapılan inceleme sonucunda; davalı-davacı erkeğin istinaf talebinin reddine, davacı-davalı kadının istinaf talebinin kısmen kabulüne, davalı-davacı erkeğin, davacı-davalı kadına nazaran daha ağır kusurlu olduğuna, davacı-davalı kadın lehine 20.000,00 TL maddi tazminat, 15.000,00 TL manevi tazminatın davalı-davacı erkekten alınarak davacı-davalı kadına verilmesine karar verilmiştir. Bölge adliye mahkemesince davacı-davalı kadının istinaf talebinin kısmen kabulüne karar verildiğine göre kabul edilen konuya ilişkin hükmün eda hükmü oluşturacak şekilde, ifa edilecek edimleri belirleyerek, istinaf talebi kabul edilen yönlerden yeniden esas hakkında karar verilmesi gerekirken ... Bölge Adliye Mahkemesinin 2017/273 esas, 2017/314 karar sayılı kararının ikinci bendinde eda hükmü oluşturulmadan (6100 s. HMK. m. 353/1-b-2) "İlk derece mahkemesi kararının düzeltilmesine" şeklinde karar verilmesi doğru değil ise de bu husus yeniden yargılama yapılmasını gerektirmediğinden, hükmün bu yönden düzeltilerek onanmasına karar vermek gerekmiştir. (HMK m. 370/2).
 
 ## Yargıtay 2. HD 2019/1618 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/498996800)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/498996800) ⚠ Bedesten künyesindeki karar tarihi (25.02.2019) metindeki hüküm tarihiyle (18.02.2019) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 İstinaf incelemesini yapan bölge adliye mahkemesince dosya üzerinden yapılan inceleme sonucunda; davalı-karşı davacı kadının istinaf taleplerinin reddine, davacı-karşı davalı erkeğin istinaf talebinin kısmen kabulüyle; davalı-karşı davacı kadının ağır kusurlu olduğunun tespitine, kadının yoksulluk nafakası ve tazminat istemlerinin reddine, davacı-karşı davalı erkek lehine 2.500 TL manevi tazminatın davalı- karşı davacı kadından alınarak davacı- karşı davalı erkeğe verilmesine karar verilmiştir. Bölge adliye mahkemesince davacı-karşı davalı erkeğin istinaf talebinin kabulüne karar verildiğine göre kabul edilen konuya ilişkin hükmün eda hükmü oluşturacak şekilde, ifa edilecek edimleri belirleyerek, istinaf talebi kabul edilen yönlerden yeniden esas hakkında karar verilmesi gerekirken, ... Bölge Adliye Mahkemesinin 2017/739 Esas, 2017/631 Karar sayılı kararının üçüncü dördüncü bentle…
 

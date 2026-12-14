@@ -48,7 +48,7 @@ Kat Mülkiyeti Kanununun Ek 1. maddesi hükmüne göre bu Yasadan doğan anlaşm
 
 ## Yargıtay 20. HD 2015/10662 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/128790500)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/128790500) ⚠ Bedesten künyesindeki karar tarihi (04.11.2015) metindeki hüküm tarihiyle (05.11.2015) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 634 sayılı Kanuna 2814 sayılı Kanun ile eklenen (Ek.1.) maddesinde “Değeri ne olursa olsun Kat Mülkiyeti Kanununun uygulanmasından doğan her türlü uyuşmazlıkların çözümünde Sulh Hukuk Mahkemelerinin görevli olacağı” düzenlemesine yer verilmiştir. Bu durumda görevli mahkeme Sivas 1. Sulh Hukuk Mahkemesidir.
 

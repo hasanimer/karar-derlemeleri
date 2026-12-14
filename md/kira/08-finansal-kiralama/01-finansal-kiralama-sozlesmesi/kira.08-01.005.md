@@ -131,6 +131,6 @@ taraflarının, temlikten vazgeçtiklerine ilişkin veya davacının bakiye borc
 
 ## İstanbul BAM 16. HD 2018/120 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/394472000)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/394472000) ⚠ Bedesten künyesindeki karar tarihi (29.01.2018) metindeki hüküm tarihiyle (02.02.2018) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 İhtiyati tedbire itiraz eden .. Finansal Kiralama A.Ş'nin itirazının kısmen kabulüne, ..isimli...marka 2015 model ..., ... gövde nolu teknenin tüm ekipman ve aksesuarları ile birlikte 900.000,00 TL nakdi veya banka teminat mektubu karşılığında itiraz eden ... finansal kiralama A.Ş'ye ihtiyati tedbir yoluyla teslimine,…

@@ -22,7 +22,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 2. HD 2013/18763 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/82256600)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/82256600) ⚠ Bedesten künyesindeki karar tarihi (02.07.2013) metindeki hüküm tarihiyle (03.07.2013) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Tarafların gerçekleşen sosyal ve ekonomik durumlarına, nafakanın niteliğine, günün ekonomik koşullarına göre müşterek çocuk Ü. E.nin ihtiyaçlarına nazaran takdir edilen iştirak nafakası azdır. Mahkemece Medeni Kanunun 4. maddesindeki hakkaniyet ilkesi de dikkate alınarak daha uygun nafakaya hükmedilmesi gerekir. Bu yön gözetilmeden yazılı şekilde hüküm kurulması usul ve yasaya aykırıdır.
 

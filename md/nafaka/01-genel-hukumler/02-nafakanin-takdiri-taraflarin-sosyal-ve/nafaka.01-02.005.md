@@ -100,7 +100,7 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davalının temyiz istem
 
 ## Yargıtay 3. HD 2019/8662 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/562217200)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/562217200) ⚠ Bedesten künyesindeki karar tarihi (04.11.2019) metindeki hüküm tarihiyle (31.10.2019) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı; davalı ile 16 yıl birlikte yaşadığını, bu birlikteliklerinden 04/07/2002 doğumlu ... adlı erkek çocuklarının dünyaya geldiğini, davalının evliliğe yanaşmadığını, aşırı kıskançlık içeren baskıcı tutum ve davranışlarda bulunduğunu, kendisine fiziksel şiddet uyguladığını, davalının kendisini evlenme vaadiyle kandırdığını, bunun üzerine davalıya karşı babalık davası açtığını, Küçükçekmece 5.
 

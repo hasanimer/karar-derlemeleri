@@ -175,7 +175,7 @@ SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenlerle BOZULMASINA …
 
 ## Yargıtay 3. HD 2012/6864 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/588518000)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/588518000) ⚠ Bedesten künyesindeki karar tarihi (14.03.2012) metindeki hüküm tarihiyle (07.03.2012) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Dava, reşit olan çocuk için fazladan ödenen iştirak nafakasının istirdatı davasıdır.
 

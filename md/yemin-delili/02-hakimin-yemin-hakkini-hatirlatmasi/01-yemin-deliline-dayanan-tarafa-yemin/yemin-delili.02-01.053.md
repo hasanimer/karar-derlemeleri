@@ -146,7 +146,7 @@ Davacının bu yönlere değinen temyiz itirazları yerindedir. Kabulüyle, hük
 
 ## Yargıtay 13. HD 2011/13176 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/755223100)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/755223100) ⚠ Bedesten künyesindeki karar tarihi (27.09.2011) metindeki hüküm tarihiyle (26.09.2011) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı, davalının, ... Ltd. Şti.ni temsilen kendisine 25.000 Amerikan Dolar borçlandığını, karşılığında da kayıtsız şartsız borç ikrarına havi belge verdiğini, ancak borcunu vadesinde ödemediğini ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla, 25.000 Dolar alacağından şimdilik 3.500 Dolarlık kısmının karşılığı olan 5.950,00 TL’nin, vade tarihi olan 30.6.2001 tarihinden itibaren işleyecek faiziyle birlikte tahsiline karar verilmesini istemiştir.
 

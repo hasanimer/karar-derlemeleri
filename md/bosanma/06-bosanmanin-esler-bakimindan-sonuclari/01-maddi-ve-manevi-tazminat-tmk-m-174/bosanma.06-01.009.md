@@ -347,7 +347,7 @@ Boşanmaya sebep olan olaylarda yukarıda 2. bentte açıklandığı üzere dava
 
 ## Yargıtay 2. HD 2022/810 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/735504200)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/735504200) ⚠ Bedesten künyesindeki karar tarihi (17.01.2022) metindeki hüküm tarihiyle (31.01.2022) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Yukarıda 2. bentte açıklandığı üzere davalı erkek boşanmaya sebebiyet veren olaylarda tam kusurlu olup, kadın boşanma sonucu eşinin maddi desteğini yitirecektir. Kadın yararına Türk Medeni Kanunu'nun 174/1. maddesi koşulları oluşmuştur. Davalı erkeğin kusursuz olduğunun kabulü ve bu hatalı kusur belirlemesine bağlı olarak davacı kadının maddi tazminat talebinin reddi doğru olmayıp, bozmayı gerektirmiştir.
 

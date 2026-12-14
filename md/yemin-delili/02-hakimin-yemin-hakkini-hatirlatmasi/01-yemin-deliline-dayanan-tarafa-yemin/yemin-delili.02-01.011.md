@@ -126,7 +126,7 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 .
 
 ## Yargıtay 7. HD 2024/1107 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044560200)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044560200) ⚠ Bedesten künyesindeki karar tarihi (26.02.2024) metindeki hüküm tarihiyle (27.02.2024) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili dava dilekçesinde özetle; tarafların paydaş olduğu 854 ada 1660 parsel sayılı taşınmaz hakkında devam eden ortaklığın giderilmesi davası bulunduğunu, taşınmaz üzerindeki muhdesatın vekil edeni tarafından meydana getirildiğini belirterek muhdesatın davacıya ait olduğunun tespitine karar verilmesini talep etmiş, 19.02.2019 havale tarihli dilekçe ile niza konusu taşınmazın 854 ada 1660 parsel olarak gösterilmişse de, 10580 ada 60 parsel olduğunu ve keşfin bu taşınmaz üzerinde yapılmasını istenmiştir.
 

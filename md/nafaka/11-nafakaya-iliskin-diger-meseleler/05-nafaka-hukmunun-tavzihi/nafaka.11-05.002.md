@@ -144,7 +144,7 @@ SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şek
 
 ## Yargıtay 2. HD 2015/23379 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/405064000)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/405064000) ⚠ Bedesten künyesindeki karar tarihi (08.12.2015) metindeki hüküm tarihiyle (07.12.2015) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Taraflar arasındaki davanın yapılan muhakemesi sonunda mahalli mahkemece verilen, yukarıda tarihi ve numarası gösterilen hüküm davacı-davalı kadın tarafından; bağımsız nafaka davası yönünden hükmolunan nafaka miktarı ile işbu dava harcını, karşı davanın kabulü, kusur belirlemesi, mahkemece hükmolunan tazminatlar ile nafakaların miktarları ve erkeğin tavzih talebinin kabulü yönünden, davalı-davacı erkek tarafından ise; kadının davasının kabulü, kusur belirlemesi, kadın yararına hükmolunan nafakalar ile tazminatlar yönünden temyiz edilmekle, evrak okunup gereği görüşülüp düşünüldü:
 
@@ -154,7 +154,7 @@ SONUC:Temviz olunan hükmün yukarıda 2. ve 3. bentlerde gösterilen sebeplerle
 
 ## Yargıtay 2. HD 2015/20010 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/399603400)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/399603400) ⚠ Bedesten künyesindeki karar tarihi (03.11.2015) metindeki hüküm tarihiyle (02.11.2015) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Mahkemece, kısa kararda, müşterek çocuklar için nafakaya karar verildiği halde, gerekçeli kararda nafakalara ilişkin hüküm kurulmamış, davacı tarafından tavzih talebinde bulunulması üzerine, mahkemece; "Mahkememizin 2014/510 Esas 2015/170 Karar sayılı dosyasının kısa kararında, tarafların müşterek çocukları için nafakaya hükmedilmiş olup, gerekçeli kararın hüküm fıkrasında sehven yazılmamış olduğundan, "müşterek çocuk .... için aylık 300,00 TL, müşterek çocuk .... ve ... .... için aylık 250,00'er TL den toplam aylık 800,00 TL nafakanın dava tarihinden itibaren davalıdan alınarak çocuklara harcanmak üzere davacıya verilmesine, fazla istemin reddine" şeklinde tavzihine karar verilerek, gerekçeli karara ilave edilmiştir …
 

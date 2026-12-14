@@ -267,7 +267,7 @@ SONUÇ :Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararını
 
 ## Yargıtay 11. HD 2015/11537 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/184846900)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/184846900) ⚠ Bedesten künyesindeki karar tarihi (03.11.2015) metindeki hüküm tarihiyle (04.11.2015) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili; müvekkili bankanın müşterisi olan dava dışı ... ve Ortakları'nın kullandıkları krediyi teminen ciro ederek verdikleri 20.000 TL'lik çekten dolayı alacaklı olduğunu, çekin yasal süresi içerisinde muhatap bankaya ibraz edilmediğini, zaman aşımına uğradığını, davalı keşidecinin bu durumda zaman aşımına uğramış bu çek nedeniyle sebepsiz zenginleştiğini ileri sürerek 6102 sayılı TTK'nın 818. maddesi uyarınca 23.817,00 TL tutarındaki alacağın 20.000,00 TL'sine %15 değişen oranlarda reeskont faizi uygulanmak suretiyle davalıdan tahsline karar verilmesini talep ve dava etmiştir.
 
