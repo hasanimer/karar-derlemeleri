@@ -111,11 +111,12 @@ Her satır bir JSON nesnesidir; anahtarlar bu sıradadır. Bir anahtarın adı y
 - Metinler derleyenin seçtiği ALINTILARDIR, kararın tamamı değildir. Tek başına `…` satırı atlanmış metni, metin içindeki `...` gizlenmiş adı gösterir. Kişisel veriler ayrıca (KVKK) `...` ile maskelendi; `id` ve `es` maskesiz metinden hesaplanır.
 - Künyelerin çoğunda esas numarası ve tarih yoktur (yalnız %5,5'inde E. vardır). Olmayan esas numarasını, tarihi, daireyi eklemeyin, künyeyi düzeltmeyin; bu depoda bulamadığınız bir kararı bu depoya dayandırmayın.
 - Alıntıdan kararın sonucu (onama, bozma) çıkmıyorsa sonucu bilmediğinizi söyleyin.
-- Altında metin olmayan künyeye (1.265 tane) kaynak metin koymamıştır; çoğu art arda sıralanmış seri karardır, hangi komşu alıntıyı paylaştıkları yazmaz. Önceki ya da sonraki metni onlara mal etmeyin.
+- Altında metin olmayan künyeye (1.265 tane) kaynak metin koymamıştır (çoğu art arda sıralanmış seri karar); önceki ya da sonraki metni onlara mal etmeyin.
 - Aynı alıntı birden çok konuda, aynı paragraf birçok künyenin altında tekrar eder (kayıtların yaklaşık %19'i). Künye sayısı bağımsız karar sayısı değildir; `es` değeri aynı olanları bir kez sayın.
 - Konu başlıkları derleyenin tasnifidir, mahkemenin cümlesi değildir.
+- `[UYAP – Kararın tam metni]` bağlantısı eşleştirilmiş metadata'dır. Sonunda `⚠` varsa Bedesten künye tarihi hüküm tarihine uymuyor: metni bu künyenin tam metni saymayın, uyarıyı aktarın.
 - Merciin düzeyini her zaman belirtin (İBK, HGK, daire, BAM, ilk derece, yabancı/hakem). Çelişen alıntılar varsa ikisini de gösterin, yeni tarihliyi belirtin.
-- Kararın güncelliği (içtihat ya da kanun değişikliği, sonraki İBK) bu depodan anlaşılamaz; bunu açıkça söyleyin. `ESKİ SÜRÜM` işaretli derlemeyi yalnız kullanıcı isterse kullanın.
+- Kararın güncelliği (içtihat, kanun değişikliği, sonraki İBK) bu depodan anlaşılamaz; bunu söyleyin. `ESKİ SÜRÜM` işaretli derlemeyi yalnız kullanıcı isterse kullanın.
 - Bulamazsanız "derlemelerde bulamadım" deyin; genel bilgi veriyorsanız derleme dışı olduğunu ayırın.
 - Her hukuki yanıtın sonuna şunu ekleyin: "Bu metinler Av. Hakan Dimdik'in derlemelerinden seçme alıntılardır; kararın tam metnini ve güncelliğini resmî kaynaktan doğrulayın (karararama.yargitay.gov.tr, emsal.uyap.gov.tr, karararama.danistay.gov.tr, kararlarbilgibankasi.anayasa.gov.tr, mevzuat.gov.tr). Hukuki görüş değildir."
 

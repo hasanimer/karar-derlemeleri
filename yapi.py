@@ -1076,11 +1076,12 @@ def hukuki_dogruluk(S):
     return f"""- Metinler derleyenin seçtiği ALINTILARDIR, kararın tamamı değildir. Tek başına `…` satırı atlanmış metni, metin içindeki `...` gizlenmiş adı gösterir.{S.get('maske_cumle', '')}
 - Künyelerin çoğunda esas numarası ve tarih yoktur (yalnız %{S['esas_yuzde']}'inde E. vardır). Olmayan esas numarasını, tarihi, daireyi eklemeyin, künyeyi düzeltmeyin; bu depoda bulamadığınız bir kararı bu depoya dayandırmayın.
 - Alıntıdan kararın sonucu (onama, bozma) çıkmıyorsa sonucu bilmediğinizi söyleyin.
-- Altında metin olmayan künyeye ({binlik(S['metinsiz'])} tane) kaynak metin koymamıştır; çoğu art arda sıralanmış seri karardır, hangi komşu alıntıyı paylaştıkları yazmaz. Önceki ya da sonraki metni onlara mal etmeyin.
+- Altında metin olmayan künyeye ({binlik(S['metinsiz'])} tane) kaynak metin koymamıştır (çoğu art arda sıralanmış seri karar); önceki ya da sonraki metni onlara mal etmeyin.
 - Aynı alıntı birden çok konuda, aynı paragraf birçok künyenin altında tekrar eder (kayıtların yaklaşık %{S['tekrar_yuzde']}'i). Künye sayısı bağımsız karar sayısı değildir; `es` değeri aynı olanları bir kez sayın.
 - Konu başlıkları derleyenin tasnifidir, mahkemenin cümlesi değildir.
+- `[UYAP – Kararın tam metni]` bağlantısı eşleştirilmiş metadata'dır. Sonunda `⚠` varsa Bedesten künye tarihi hüküm tarihine uymuyor: metni bu künyenin tam metni saymayın, uyarıyı aktarın.
 - Merciin düzeyini her zaman belirtin (İBK, HGK, daire, BAM, ilk derece, yabancı/hakem). Çelişen alıntılar varsa ikisini de gösterin, yeni tarihliyi belirtin.
-- Kararın güncelliği (içtihat ya da kanun değişikliği, sonraki İBK) bu depodan anlaşılamaz; bunu açıkça söyleyin. `ESKİ SÜRÜM` işaretli derlemeyi yalnız kullanıcı isterse kullanın.
+- Kararın güncelliği (içtihat, kanun değişikliği, sonraki İBK) bu depodan anlaşılamaz; bunu söyleyin. `ESKİ SÜRÜM` işaretli derlemeyi yalnız kullanıcı isterse kullanın.
 - Bulamazsanız "derlemelerde bulamadım" deyin; genel bilgi veriyorsanız derleme dışı olduğunu ayırın.
 - Her hukuki yanıtın sonuna şunu ekleyin: "{SON_CUMLE}"
 """
@@ -1092,13 +1093,13 @@ def agents_md(S):
     return f"""# Karar Derlemeleri: yapay zekâ araçları için kılavuz
 
 ## Bu depo nedir
-Av. Hakan Dimdik'in (x.com/hakandimdik) hazırlayıp X'te paylaştığı {S['derleme']} emsal karar derlemesinin Markdown çevirisi: {binlik(S['sayfa'])} sayfa, yaklaşık {S['bin']} bin karar alıntısı. Kararların seçimi, konulara göre tasnifi ve başlıklar derleyenin emeğidir; bu depo yalnız biçim dönüştürür. İndirme tarihi {S['tarih_tr']}'dır; sonraki kararlar ve mevzuat değişiklikleri burada yoktur.
+Av. Hakan Dimdik'in (x.com/hakandimdik) hazırlayıp X'te paylaştığı {S['derleme']} emsal karar derlemesinin Markdown çevirisi: {binlik(S['sayfa'])} sayfa, yaklaşık {S['bin']} bin karar alıntısı. Seçim, tasnif ve başlıklar derleyenin emeğidir; depo yalnız biçim dönüştürür. İndirme tarihi {S['tarih_tr']}'dır; sonraki kararlar ve mevzuat değişiklikleri burada yoktur.
 
 ## Yerleşim
 - `dizin/derlemeler.md`: {S['derleme']} derleme, hukuk alanına göre, ana bölümleriyle. İlk okunacak dosya.
 - `md/<kod>/00-icindekiler.md`: bir derlemenin konu başlıkları, karar ve dosya sayılarıyla.{S['iki_duzey']}
-- `md/<kod>/<NN-konu>/…/<kod>.<bölüm>.<NNN>.md`: metin. Her dosya tek konudur, en çok {S['kb']} KB'tır, tek seferde okunur. `#` konu başlığı, `##` karar künyesi; künyenin altındaki paragraflar o karardan alıntıdır. Uzun paragraf birkaç satıra bölünmüş olabilir; paragraf sınırı boş satırdır.
-- `dizin/konular.tsv`: bütün konu başlıkları. `ara` sütunu küçük harfli, Türkçe harfleri sadeleştirilmiş konu yoludur; boş başlıkta `yol` boştur.
+- `md/<kod>/<NN-konu>/…/<kod>.<bölüm>.<NNN>.md`: metin. Her dosya tek konudur, en çok {S['kb']} KB'tır, tek seferde okunur. `#` konu başlığı, `##` karar künyesi; künyenin altındaki paragraflar o karardan alıntıdır. Paragraf sınırı boş satırdır.
+- `dizin/konular.tsv`: bütün konu başlıkları. `ara` sütunu sadeleştirilmiş (küçük harf, ASCII) konu yoludur.
 - `dizin/kararlar/<kod>.tsv`: her künye numarası için bir satır (mahkeme, daire, karar no, yıl, dosya, satır). `anahtar` sütunu `<tür>|<birim>|k<karar no>` biçimindedir (ör. `3hd`, `hgk`, `istanbul-bam-12hd`).
 - `veri/kararlar/<kod>.jsonl.gz`: aynı içerik kayıt kayıt (RAG ve analiz için). Önce `veri/README.md` dosyasını okuyun; kararları ayıklamak için `md/` altını ayrıştırmayın.
 - `araclar/ara.py`: Türkçe harfe duyarsız, tekrarları birleştiren arama.
@@ -1109,7 +1110,7 @@ Av. Hakan Dimdik'in (x.com/hakandimdik) hazırlayıp X'te paylaştığı {S['der
 3. Künye araması: `rg -w '{S['ornek_anahtar_rg']}' dizin/kararlar/`; yalnız numarayla `rg -w '{S['ornek_anahtar']}' dizin/kararlar/` (`-w` şart) ya da `python3 araclar/ara.py -b "HGK 2021/164 K."`. Satırdaki `dosya` ve `satir` ile yalnız o kararı okuyun.
 4. Ham `rg`: `rg -i` Türkçe harfleri eşlemez. `[iİıI]`, `[aâ]`, `['’]` sınıflarını yazın; önce `rg -c` ile sayın; çıktıyı `rg -o '.{{0,150}}DESEN.{{0,150}}' -m 5` ile sınırlayın.
 5. Bir dosyadaki kararlar: `rg -n '^## ' <dosya>`.
-6. `dizin/*.tsv` dosyalarını baştan sona okumayın, yalnız aratın. Çok dosya varsa önce aramayla daraltın; kaç dosyadan kaçını okuduğunuzu söyleyin.
+6. `dizin/*.tsv` dosyalarını baştan sona okumayın, yalnız aratın. Çok dosyada önce aramayla daraltın, kaçını okuduğunuzu söyleyin.
 7. Kabuk yoksa (web'den okuma): `dizin/derlemeler.md` → `md/<kod>/00-icindekiler.md` → oradaki bağlantı; dosyalar `sonraki` alanıyla birbirine bağlıdır. Yükleme ciltleri: `python3 araclar/cilt.py <kod>`; ciltteki `[kod:no]` sıra numarasıdır, künye değildir.
 
 ## Nasıl atıf yapılır

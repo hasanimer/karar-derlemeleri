@@ -27,7 +27,7 @@ Metinler derleyenin seçtiği alıntılardır, kararın tamamı değildir; küny
 - 06 §6. YARGILAMA İLKELERİ — 105 karar
 
 ### Kira Hukuku Emsal Kararlar — [md/kira/](../md/kira/00-icindekiler.md)
-5.668 s. · 14.949 karar · 691 dosya · 21,6 MB · sürüm: V7
+5.668 s. · 14.949 karar · 691 dosya · 21,7 MB · sürüm: V7
 - 01 §1. GENEL (ADÎ) KİRA HÜKÜMLERİ — 4.839 karar
 - 02 §2. KONUT VE ÇATILI İŞYERİ KİRASI: GENEL HÜKÜMLER VE GÜVENCE BEDELİ — 1.191 karar
 - 03 §3. KONUT VE ÇATILI İŞYERİ KİRASINDA KİRA BEDELİNİN BELİRLENMESİ — 1.228 karar
@@ -336,7 +336,7 @@ Metinler derleyenin seçtiği alıntılardır, kararın tamamı değildir; küny
 ## Aile ve miras hukuku
 
 ### Boşanma Davalarına İlişkin Emsal Kararlar — [md/bosanma/](../md/bosanma/00-icindekiler.md)
-7.566 s. · 27.137 karar · 642 dosya · 27,3 MB · sürüm: –
+7.566 s. · 27.137 karar · 642 dosya · 27,4 MB · sürüm: –
 - 01 §1. GENEL HÜKÜMLER VE YARGILAMA USULÜ — 396 karar
 - 02 §2. ÖZEL BOŞANMA SEBEPLERİ — 273 karar
 - 03 §3. GENEL BOŞANMA SEBEPLERİ — 1.335 karar
@@ -429,7 +429,7 @@ Metinler derleyenin seçtiği alıntılardır, kararın tamamı değildir; küny
 - 10 §10. KANUN YOLLARI VE KESİNLİK — 246 karar
 
 ### İstihkak Davalarına İlişkin Emsal Kararlar — [md/istihkak/](../md/istihkak/00-icindekiler.md)
-1.861 s. · 3.194 karar · 162 dosya · 6,2 MB · sürüm: –
+1.861 s. · 3.194 karar · 162 dosya · 6,3 MB · sürüm: –
 - 01 §1. GENEL HÜKÜMLER — 67 karar
 - 02 §2. MÜLKİYETE DAYALI İSTİHKAK (TMK m. 683) — 398 karar
 - 03 §3. ZİLYETLİĞE DAYALI İSTİHKAK (TMK m. 988-991) — 43 karar
